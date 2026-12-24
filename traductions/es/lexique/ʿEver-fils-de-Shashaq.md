@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉvèř* / עֵבֶר). Es una palabra del hebreo: el otro lado, la orilla de enfrente.
 
@@ -16,7 +16,7 @@
 
 [[Shashaq|Shāshāq]] tiene once hijos. ʿÉvèř se nombra entre [[Yishpan|Yishpān]] y [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]] (*1 Crónicas* 8:22).
 
-En la misma tribu, Binyāmin, [[ʿEver-fils-d-ʾElpaʿal|un hijo de ʾÈlpaʿal]] se llama también ʿÉvèř (*1 Crónicas* 8:12). El más antiguo de este nombre vivía mucho antes que ʾAvřāhām: es [[ʿEver|un descendiente de Shém]], el hijo de Noaḥ (*Génesis* 10:21).
+En la misma tribu, [[Binyamin|Binyāmin]], [[ʿEver-fils-d-ʾElpaʿal|un hijo de ʾÈlpaʿal]] se llama también [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] (*1 Crónicas* 8:12). El más antiguo de este nombre vivía mucho antes que [[ʾAvraham|ʾAvřāhām]]: es [[ʿEver|un descendiente de Shém]], el hijo de [[Noaḥ]] (*Génesis* 10:21).
 
 ## Ver también
 

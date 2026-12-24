@@ -9,20 +9,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) significa «**YHWH** ha mostrado su favor». Es el mismo sentido que el nombre de su vecino en el versículo, [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh]]. Los dos nombres están hechos de las mismas palabras, en el orden inverso.
 
 ## Dos Yəhōḥānān en el mismo asunto
 
-[[Yehoḥanan-fils-d-ʾElyashiv|Uno]] tiene una habitación donde ʿÈzřāʾ se retira, al dejar la casa de Dios. ʿÈzřāʾ no come pan, no bebe agua, tan de duelo está por los matrimonios con extranjeras (*Esdras* 10:6). Ese Yəhōḥānān es hijo de ʾÈlyāshīv. El otro es el hombre de esta ficha: es de la familia de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], y ha hecho uno de esos matrimonios. Se lo nombra el primero de los suyos (*Esdras* 10:28).
+[[Yehoḥanan-fils-d-ʾElyashiv|Uno]] tiene una habitación donde [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se retira, al dejar la casa de Dios. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] no come pan, no bebe agua, tan de duelo está por los matrimonios con extranjeras (*Esdras* 10:6). Ese Yəhōḥānān es hijo de [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]. El otro es el hombre de esta ficha: es de la familia de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], y ha hecho uno de esos matrimonios. Se lo nombra el primero de los suyos (*Esdras* 10:28).
 
 ## El mismo nombre
 
-Otras nueve personas lo llevan.
+Otras ocho personas lo llevan.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařyāh]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, arquero de Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, jefe del ejército de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, hijo de ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]

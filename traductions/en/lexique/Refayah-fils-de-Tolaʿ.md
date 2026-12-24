@@ -8,13 +8,13 @@
 - *řuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řəfāyāh* / רְפָיָה). The name means “Yāh has healed”, from the verb *řāfāʾ*, to heal. Yāh is a short form of **YHWH**.
 
 ## The second of the six brothers
 
-Řəfāyāh is named second among the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], just after [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Chronicles* 7:2). The list then gives the children and grandchildren of ʿUzzī. Of those of Řəfāyāh, it says nothing. He is the head of his house, in the tribe of Yissākhāř.
+Řəfāyāh is named second among the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], just after [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Chronicles* 7:2). The list then gives the children and grandchildren of [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]. Of those of Řəfāyāh, it says nothing. He is the head of his house, in the tribe of [[Yissakhar|Yissākhāř]].
 
 ## See also
 

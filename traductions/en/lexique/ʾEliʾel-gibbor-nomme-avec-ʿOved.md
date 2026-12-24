@@ -6,15 +6,15 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is God”. The same word is in it twice.
 
 ## Nothing but his name
 
-The last verse of the list of Dāwid's strong men fits into four Hebrew words: “*ʾĔlīʾél, ʿŌvéd and Yaʿăsīʾél ha-Mətsovāyāh*” (*1 Chronicles* 11:47). ʾĔlīʾél is the first. No father, no town, no feat.
+The last verse of the list of [[Dawid|Dāwid]]'s strong men fits into four Hebrew words: “*ʾĔlīʾél, [[ʿOved-gibbor-de-Dawid|ʿŌvéd]] and [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]] ha-[[Metsovayah|Mətsovāyāh]]*” (*1 Chronicles* 11:47). ʾĔlīʾél is the first. No father, no town, no feat.
 
-In the verse before, another [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] had a surname. A third, of the tribe of Gād, will join Dāwid in the desert (*1 Chronicles* 12:12 (12:11)). Is he the same as this one? We cannot say.
+In the verse before, another [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] had a byname. A third, of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], will join [[Dawid|Dāwid]] in the desert (*1 Chronicles* 12:12 (12:11)). Is he the same as this one? We cannot say.
 
 ## The same name
 

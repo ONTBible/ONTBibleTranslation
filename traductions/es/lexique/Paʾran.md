@@ -8,11 +8,11 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Pāʾřān* / פָּארָן), un desierto al mediodía de [[Kenaʿan|Kənaʿan]], por el lado del [[Sinai|Sīnay]]. No se sabe qué significa el nombre.
 
-¿Dónde comienza, dónde termina? El texto no traza sus bordes. Lo nombra cerca de [[Qādésh]] (*Números* 13:26), en el camino de [[Mitsřayim]] (*1 Reyes* 11:18), y hasta del lado de Yəhūdāh. ==Es un nombre amplio, como el propio desierto.==
+¿Dónde comienza, dónde termina? El texto no traza sus bordes. Lo nombra cerca de [[Qādésh]] (*Números* 13:26), en el camino de [[Mitsřayim]] (*1 Reyes* 11:18), y hasta del lado de [[Yehudah|Yəhūdāh]]. ==Es un nombre amplio, como el propio desierto.==
 
 ## El desierto de los que ya no tienen lugar
 
@@ -23,11 +23,11 @@ A [[Hāgāř]] la echan con su hijo. Falta el agua, el niño va a morir, y una f
 Otros pasan por allí después de él:
 
 - el pueblo salido de [[Mitsřayim]] acampa allí, y es de allí de donde parten los exploradores (*Números* 12:16 y 13:3);
-- Dāwid baja allí, a la muerte de Shəmūʾél (*1 Samuel* 25:1).
+- [[Dawid|Dāwid]] baja allí, a la muerte de [[Shemuʾel|Shəmūʾél]] (*1 Samuel* 25:1).
 
 Y dos poemas ven llegar a **YHWH** por ese lado. «*Resplandeció desde el monte Pāʾřān*» (*Deuteronomio* 33:2); *Habacuc* 3:3 dice casi lo mismo. ==El desierto de los errantes es también aquel de donde viene la luz.==
 
-Los versículos no hacen ellos mismos esa relación. Los antiguos maestros la hicieron. El *Sifré* cuenta que antes de dar la *Tōřāh* a Yisřāʾél, Dios fue a proponérsela a los otros pueblos, y entre ellos a los hijos de [[Yishmāʿéʾl]]. Rashi reconoce esa visita en el versículo: en el monte Pāʾřān, «*fue allí, y abrió a los hijos de Yishmāʿéʾl, para que la recibieran*». Se negaron, dice. Pero la puerta se les había abierto, en su casa.
+Los versículos no hacen ellos mismos esa relación. Los antiguos maestros la hicieron. El *Sifré* cuenta que antes de dar la *Tōřāh* a [[Yisraʾel|Yisřāʾél]], Dios fue a proponérsela a los otros pueblos, y entre ellos a los hijos de [[Yishmāʿéʾl]]. Rashi reconoce esa visita en el versículo: en el monte Pāʾřān, «*fue allí, y abrió a los hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]], para que la recibieran*». Se negaron, dice. Pero la puerta se les había abierto, en su casa.
 
 ## Ver también
 

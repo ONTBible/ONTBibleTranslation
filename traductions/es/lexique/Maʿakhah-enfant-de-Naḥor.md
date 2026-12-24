@@ -8,7 +8,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). No se sabe qué significa este nombre. Hombres y mujeres lo llevan en la Biblia.
 
@@ -16,7 +16,7 @@
 
 Con Maʿăkhāh termina la lista de los hijos de [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. Su madre es [[Reʾumah|Řəʾūmāh]], la concubina (*Génesis* 22:24). De costumbre se cuenta a Maʿăkhāh entre los varones, pero el versículo no dice ni «hijo» ni «hija».
 
-Un pueblo lleva también este nombre, los Maʿăkhāthī, vecinos del país de Bāshān (*Deuteronomio* 3:14). El texto no dice si descienden de este descendiente de Nāḥōř.
+Un pueblo lleva también este nombre, los [[Maʿakhah-royaume-arameen|Maʿăkhāthī]], vecinos del país de [[Bashan|Bāshān]] (*Deuteronomio* 3:14). El texto no dice si descienden de este descendiente de [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
 ## Ver también
 

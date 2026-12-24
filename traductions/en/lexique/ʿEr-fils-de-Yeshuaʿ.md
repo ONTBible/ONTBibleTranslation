@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉř* / עֵר | *Ēr* / Ἤρ). Two letters in Greek, two in Hebrew. The name may mean “awake”, the one who does not sleep.
 
 ## The name of a son who died young
 
-The first [[ʿEr-fils-de-Yehudah|ʿÉř]] was the eldest son of Yəhūdāh. He died without a child, and Dāwid descends from another son of Yəhūdāh, Pèřèts (*Genesis* 38:7 and 38:29).
+The first [[ʿEr-fils-de-Yehudah|ʿÉř]] was the eldest son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. He died without a child, and [[Dawid|Dāwid]] descends from another son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Perets-fils-de-Yehudah|Pèřèts]] (*Genesis* 38:7 and 38:29).
 
-Centuries later, a descendant of Dāwid has this name in his turn. His father is a [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], his son is called [[Elmodam|Elmōdam]] (*Luke* 3:28-29).
+Centuries later, a descendant of [[Dawid|Dāwid]] has this name in his turn. His father is a [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], his son is called [[Elmodam|Elmōdam]] (*Luke* 3:28-29).
 
 ## See also
 

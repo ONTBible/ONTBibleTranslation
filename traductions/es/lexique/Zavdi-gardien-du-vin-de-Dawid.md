@@ -6,13 +6,13 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Zavdī* / זַבְדִּי). El nombre viene de una palabra que significa «regalo».
 
 ## De la viña a la bodega
 
-Dos hombres se siguen en el mismo versículo. [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī]] vela por las viñas. Zavdī vela por lo que dan, «*para las reservas de vino*» (*1 Crónicas* 27:27). Hay que prensar la uva, llenar las tinajas y guardarlas al fresco. A Zavdī lo llaman el *Shifmī*, probablemente por su aldea. No se sabe dónde estaba.
+Dos hombres se siguen en el mismo versículo. [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī]] vela por las viñas. Zavdī vela por lo que dan, «*para las reservas de vino*» (*1 Crónicas* 27:27). Hay que prensar la uva, llenar las tinajas y guardarlas al fresco. A Zavdī lo llaman el [[Shefam|Shifmī]], probablemente por su aldea. No se sabe dónde estaba.
 
 ## El mismo nombre
 

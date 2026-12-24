@@ -4,15 +4,15 @@
 
 *ZEEF* — a single syllable.
 
-## The shém
+## The **Shém**
 
 (*Zīf* / זִיף). We do not know what this name means.
 
 ## A town on the edge of the desert
 
-Zīf is the eldest, or the first named, of the sons of [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Chronicles* 4:16). It is also a town of Yəhūdāh, south of Ḥèvřōn (*Joshua* 15:55). The son and the town are perhaps one and the same thing: a family that settles and gives its name to the place.
+Zīf is the eldest, or the first named, of the sons of [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Chronicles* 4:16). It is also a town of [[Yehudah|Yəhūdāh]], south of [[Ḥevron|Ḥèvřōn]] (*Joshua* 15:55). The son and the town are perhaps one and the same thing: a family that settles and gives its name to the place.
 
-Later, Dāwid hides in the desert of Zīf. The people of the town go and tell king Shāʾūl, who is looking for him to kill him (*1 Samuel* 23:14 and 23:19).
+Later, [[Dawid|Dāwid]] hides in the desert of Zīf. The people of the town go and tell king [[Shaʾul-fils-de-Qish|Shāʾūl]], who is looking for him to kill him (*1 Samuel* 23:14 and 23:19).
 
 ## See also
 

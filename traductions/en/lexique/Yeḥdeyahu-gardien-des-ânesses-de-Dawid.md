@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yèḥdəyāhū* / יֶחְדְּיָהוּ) is probably a wish: “may **YHWH** give joy!”
 
 ## The king's donkeys
 
-The donkey carries loads, and people ride it. The female is worth a great deal, because she gives young. Yèḥdəyāhū keeps those of Dāwid (*1 Chronicles* 27:30). He is called the *Méřonothī*. Much later, another man from the same place will help to raise the wall of Yəřūshālayim again, beside the people of Givʿōn (*Nehemiah* 3:7). So their village must have been near that town.
+The donkey carries loads, and people ride it. The female is worth a great deal, because she gives young. Yèḥdəyāhū keeps those of [[Dawid|Dāwid]] (*1 Chronicles* 27:30). He is called the [[Meronot|Méřonothī]]. Much later, another man from the same place will help to raise the wall of [[Yerushalayim|Yəřūshālayim]] again, beside the people of [[Givʿon|Givʿōn]] (*Nehemiah* 3:7). So their village must have been near that town.
 
 ## The same name
 

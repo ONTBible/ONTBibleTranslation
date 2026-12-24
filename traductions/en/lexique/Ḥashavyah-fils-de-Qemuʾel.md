@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) means “Yāh has taken account”. *Yāh* is a short form of **YHWH**.
 
 ## Two leaders for Léwī
 
-Each tribe has its leader. The tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]] has two. Ḥăshavyāh, son of [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]], leads the tribe. Tsādōq leads separately the descendants of ʾAhăřon, the **kohănīm**, who serve at the altar (*1 Chronicles* 27:17). Another man of Léwī, with almost the same name, watches over the west of the Yařdén in the same period (*1 Chronicles* 26:30). The text does not say whether he is the same.
+Each tribe has its leader. The tribe of [[Lewi|Léwī]] has two. Ḥăshavyāh, son of [[Qemuʾel-de-la-tribu-de-Lewi|Qəmūʾél]], leads the tribe. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] leads separately the descendants of [[ʾAharon|ʾAhăřon]], the **kohănīm**, who serve at the altar (*1 Chronicles* 27:17). Another man of [[Lewi|Léwī]], with almost the same name, watches over the west of the [[Yarden|Yařdén]] in the same period (*1 Chronicles* 26:30). The text does not say whether he is the same.
 
 ## See also
 

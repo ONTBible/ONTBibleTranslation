@@ -9,15 +9,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד) means “**YHWH** has given”.
 
 ## The last of the five
 
-Yəhōzāvād closes the list of the commanders who serve the **mèlèkh** Yəhōshāfāt. He is from Binyāmin, like [[ʾElyadaʿ-gibbor-de-Binyamin|ʾÈlyādāʿ]], who comes before him. His troop is the smallest of the five: a hundred and eighty thousand men, “*equipped for the army*” (*2 Chronicles* 17:18).
+Yəhōzāvād closes the list of the commanders who serve the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. He is from [[Binyamin|Binyāmin]], like [[ʾElyadaʿ-gibbor-de-Binyamin|ʾÈlyādāʿ]], who comes before him. His troop is the smallest of the five: a hundred and eighty thousand men, “*equipped for the army*” (*2 Chronicles* 17:18).
 
-These men are not the only soldiers of the kingdom. The book adds that the **mèlèkh** placed others in the fortified towns, everywhere in Yəhūdāh (*2 Chronicles* 17:19).
+These men are not the only soldiers of the kingdom. The book adds that the **mèlèkh** placed others in the fortified towns, everywhere in [[Yehudah|Yəhūdāh]] (*2 Chronicles* 17:19).
 
 ## The same name
 

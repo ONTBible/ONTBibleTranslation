@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvītūv* / אֲבִיטוּב). The name means “my father is goodness”.
 

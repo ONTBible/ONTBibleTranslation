@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pəřūdāʾ* / פְּרוּדָא) viene quizá de *pāřad*, separar.
 

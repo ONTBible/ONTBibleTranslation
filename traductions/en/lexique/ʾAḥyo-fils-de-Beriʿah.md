@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾAḥyō* / אַחְיוֹ). The name comes from the word *ʾāḥ*, “brother”. It means “brotherly”.
 
 ## The first of nine brothers
 
-[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] put the people of Gath to flight. The list then names his nine sons, three to a verse, and ʾAḥyō opens the series (*1 Chronicles* 8:14).
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] put the people of [[Gat|Gath]] to flight. The list then names his nine sons, three to a verse, and ʾAḥyō opens the series (*1 Chronicles* 8:14).
 
-Two other men have the same name as he does. [[ʾAḥyo-fils-d-ʾAvinadav|One]] walked near the cart that carried the ark of **ʾĔlohīm** (*2 Samuel* 6:3). [[ʾAḥyo-fils-de-Maʿakhah|The other]] is at the end of this same chapter, in the family of king Shāʾūl (*1 Chronicles* 8:31).
+Two other men have the same name as he does. [[ʾAḥyo-fils-d-ʾAvinadav|One]] walked near the cart that carried the ark of **ʾĔlohīm** (*2 Samuel* 6:3). [[ʾAḥyo-fils-de-Maʿakhah|The other]] is at the end of this same chapter, in the family of king [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:31).
 
 ## See also
 

@@ -8,47 +8,47 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The scribe's gesture
+## What the scribe does
 
-A scribe is sitting before a scroll. He has just written the end of something: a story has been completed, an instruction has been given in full. He does not write a number. He ==leaves a blank==, and starts again further on.
+A scribe is sitting in front of a scroll. He has just come to the end of something: a story is complete, or an instruction has been given in full. He does not write a number. He ==leaves a blank==, and starts again further on.
 
-This empty space is the division. Nothing else.
+That empty space is the division. There is nothing else.
 
-When the blank runs to the edge and what follows starts on a new line, the **pāřāshāh** is ==open==, *pəthūḥāh*. When the break is less strong, the scribe leaves the space of nine letters in the middle of the line and goes on from there. It is ==closed==, *səthūmāh*.
+Sometimes the blank runs to the edge, and the text starts again on a new line. Then the **pāřāshāh** is ==open==, *pəthūḥāh*. When the break is lighter, the scribe leaves room for nine letters in the middle of the line, and goes on from there. Then it is ==closed==, *səthūmāh*.
 
-The division is not ==placed on== the text. It is ==in== the text, made of its very material: the ink that is not there.
+When we want to be exact, we give chapter and verse. Those numbers are ==put on== the text. The blank is ==in== the text, made of what the text is made of: ink, and here, no ink.
 
 ## One blank for each life
 
-Open chapter 5 of Genesis, the list of the fathers from before the waters. After each “*and he died*”, the manuscript leaves a blank. After [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], who does not die, it leaves one too. ==One life, one blank.==
+Open chapter 5 of Genesis, the list of the fathers who lived before the waters. After each “*and he died*”, the manuscript leaves a blank. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] does not die, and it leaves one after him too. ==One life, one blank.==
 
-So the scribe is not looking for a regular rhythm. The sentence on [[Ḥawwah|Ḥawwāh]] fits in a single verse, between two blanks (Genesis 3:16). At the other extreme, the stay of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] with Lāvān runs from Genesis 28:10 to 32:3 without a single break. ==You close when something is finished==, not when the page is full.
+So the scribe is not after a regular rhythm. The verdict on [[Ḥawwah|Ḥawwāh]] fits in a single verse, between two blanks (Genesis 3:16). At the other extreme, the years that [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] spends with [[Lavan|Lāvān]] run from Genesis 28:10 to 32:3 without one break. ==You close when something is finished==, not when the page is full.
 
 ## What the word says
 
-*Pāřāshāh* (*pāřāshāh* / פָּרָשָׁה) comes from the verb *pāřash*, ==to make distinct==. It is the word used when an obscure case is waiting to be decided: the man is kept under guard “*until it is made plain to them*” what **YHWH** wants (Leviticus 24:12).
+*Pāřāshāh* (*pāřāshāh* / פָּרָשָׁה) comes from the verb *pāřash*, ==to make distinct==. The verb is used when a case is unclear and waits for a decision: the man is kept under guard “*until it is made plain to them*” what **YHWH** wants (Leviticus 24:12).
 
-In the Bible, the noun appears only twice, in Esther, and there it means ==the exact account== of a matter. It is the tradition of the scribes that gave it to the piece of text. Ben-Yehuda even sees two distinct words in it, born of two roots that resemble each other.
+In the Bible, the noun appears only twice, in Esther, and there it means ==the exact account== of a matter. The tradition of the scribes gave it to the piece of text. Ben-Yehuda even sees two separate words here, born of two roots that look alike.
 
 ## Old blanks
 
-These blanks are ancient. The great scroll of *Isaiah* found at Qumran, more than a thousand years before our complete manuscripts, already marks its paragraphs this way.
+These blanks are very old. The great scroll of *Isaiah* found at Qumran is more than a thousand years older than our complete manuscripts, and it already marks its paragraphs this way.
 
-The rabbis made it a strict rule. A scribe must not close an open **pāřāshāh**, nor open a closed one. ==A scroll in which he has made a mistake can no longer be used for reading.== And yet the copies did not all agree: Maimonides, in the twelfth century, says he saw great confusion among the scrolls.
+The rabbis made it a strict rule. A scribe must not close an open **pāřāshāh**, and he must not open a closed one. ==If he gets one wrong, the scroll can no longer be used for reading.== Even so, the copies did not all agree. Maimonides, in the twelfth century, says that he saw great confusion among the scrolls.
 
 ## The chapters came later
 
-The ==chapters== of our Bibles do not come from there. They are from the thirteenth century, and we owe them to ==Stephen Langton==, an English master who taught in Paris. People needed to be able to cite a passage and find it again.
+The ==chapters== in our Bibles come from somewhere else. They date from the thirteenth century, and we owe them to ==Stephen Langton==, an English master who was teaching in Paris. People needed a way to quote a passage and find it again.
 
-The ==verses== are ancient: the Mishnah already counts them. It is their ==number== that is recent. It spreads with the Bibles printed by Robert Estienne, in the sixteenth century.
+The ==verses== are ancient: the Mishnah already counts them. What is recent is their ==number==. It spread with the Bibles that Robert Estienne printed in the sixteenth century.
 
-These markers are useful, but they are laid on top of the blanks, and they sometimes cut through the middle of something. Chapter 8 of Genesis begins when **ʾĔlohīm** remembers [[Noaḥ]]: ==the manuscript has no blank at that place==. The waters rise, then go down, and it is one single story.
+These markers are useful. But they were laid over the blanks, and sometimes they cut something in half. Chapter 8 of Genesis begins when **ʾĔlohīm** remembers [[Noaḥ]]: ==the manuscript has no blank there==. The waters rise, then the waters go down, and it is one story.
 
 ## What the ONT does with it
 
-The ONT counts its units the way the scribe did. A **pāřāshāh** closes when something is accomplished. That is why the seventh of Genesis brings together chapters 7 and 8.
+The ONT counts its units as the scribe did. A **pāřāshāh** closes when something is accomplished. That is why the seventh one in Genesis holds chapters 7 and 8 together.
 
-The usual reference stays displayed beside it, so that you can find “Genesis 9” when you look for it.
+The usual reference stays next to it on the page, so that you can find “Genesis 9” when you want it.
 
 ## How we know this
 

@@ -8,19 +8,19 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Řékhāv* / רֵכָב). El nombre significa quizá «tropa de jinetes». Viene de un verbo que significa «montar» en un animal o en un carro.
 
 ## Una cabeza llevada a Ḥèvřōn
 
-Řékhāv y su hermano [[Baʿanah-fils-de-Rimmon|Baʿănāh]] son dos jefes de banda al servicio de ʾĪsh-Boshèth, el hijo de Shāʾūl. Lo han matado en su casa, durante su descanso. Por la mañana, se presentan ante Dāwid, su rival.
+Řékhāv y su hermano [[Baʿanah-fils-de-Rimmon|Baʿănāh]] son dos jefes de banda al servicio de [[ʾIsh-Boshet|ʾĪsh-Boshèth]], el hijo de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Lo han matado en su casa, durante su descanso. Por la mañana, se presentan ante [[Dawid|Dāwid]], su rival.
 
-Han preparado su frase: «*He aquí la cabeza de ʾĪsh-Boshèth, hijo de Shāʾūl, tu enemigo, que quería tu vida*» (*2 Samuel* 4:8). Añaden que es **YHWH** quien ha vengado a Dāwid ese día.
+Han preparado su frase: «*He aquí la cabeza de [[ʾIsh-Boshet|ʾĪsh-Boshèth]], hijo de [[Shaʾul-fils-de-Qish|Shāʾūl]], tu enemigo, que quería tu vida*» (*2 Samuel* 4:8). Añaden que es **YHWH** quien ha vengado a [[Dawid|Dāwid]] ese día.
 
 ## La respuesta de Dāwid
 
-[[Dawid|Dāwid]] responde que **YHWH** mismo lo ha sacado de toda angustia. Luego les cuenta una historia. Un hombre había venido a Tsīqəlag a anunciarle la muerte de Shāʾūl. Creía traer una buena noticia, y Dāwid lo mandó matar.
+[[Dawid|Dāwid]] responde que **YHWH** mismo lo ha sacado de toda angustia. Luego les cuenta una historia. Un hombre había venido a [[Tsiqlag|Tsīqəlag]] a anunciarle la muerte de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Creía traer una buena noticia, y [[Dawid|Dāwid]] lo mandó matar.
 
 «*Con mayor razón*», continúa, cuando unos hombres malos han matado a «*un hombre justo, en su casa, en su cama*» (*2 Samuel* 4:11). Da una orden a sus soldados, y los dos hermanos mueren enseguida.
 

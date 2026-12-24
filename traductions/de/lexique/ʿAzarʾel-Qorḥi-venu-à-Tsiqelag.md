@@ -1,0 +1,39 @@
+# ʿĂzařʾél, Qořḥī, nach Tsīqəlag gekommen
+
+## Aussprache
+
+*ʿa-sař-ʾÉL* — betont wird *ʾÉL*.
+
+- *ʿ*: Die Kehle wird an derselben Stelle eng wie beim Anhauchen einer Fensterscheibe, und die Stimme klingt trotzdem durch. Der Laut ist voll, ein wenig gepresst.
+- *ř*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen. Nie das übliche deutsche *r*, das im Rachen entsteht.
+- *ʾ*: ein kleiner Stopp der Stimme, wie zwischen *be* und *achten* in „beachten“.
+
+## Der **Shém**
+
+(*ʿĂzařʾél* / עֲזַרְאֵל) bedeutet „**ʾÉl** ist zu Hilfe gekommen“.
+
+## Fünf Qořḥīm
+
+ʿĂzařʾél steht mitten in einer Gruppe von fünf Männern, die alle „*die [[Qoraḥ|Qořḥīm]]*“ genannt werden (*1. Chronik* 12:7 (12:6)). Das Wort bezeichnet gewöhnlich die Nachkommen von [[Qoraḥ|Qořaḥ]], die im Heiligtum singen und die Tore bewachen. Was sollten sie im Krieg tun, in einer Truppe von Bogenschützen?
+
+Manche denken deshalb an einen anderen Qořaḥ oder an einen Ort. Der Text erklärt es nicht. Er sagt, dass sie gekommen sind, um [[Dawid|Dāwid]] zu helfen.
+
+## Derselbe Name
+
+Drei weitere Personen tragen ihn.
+
+- [[ʿAzarʾel-de-la-seconde-famille-de-Bani|ʿĂzařʾél aus der zweiten Familie von Bānī]]
+- [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél, Sohn von Yəřoḥām]]
+- [[ʿAzarʾel-musicien-à-la-fête-du-mur|ʿĂzařʾél, Musiker beim Fest der Mauer]]
+
+## Woher wir das wissen
+
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort einmal.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עֲזַרְאֵל.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · עֲזַרְאֵל
+
+Mehrere Personen tragen diesen Namen; die Nummer 5832 gehört ihnen allen.

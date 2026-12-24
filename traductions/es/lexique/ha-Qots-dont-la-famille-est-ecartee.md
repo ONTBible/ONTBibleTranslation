@@ -9,13 +9,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ha-Qōts* / הַקּוֹץ) significa «la espina».
 
 ## ¿Apartada, y luego de vuelta?
 
-En tiempos de Dāwid, el séptimo grupo de **kohănīm**, los que sirven en el santuario, se llamaba ya [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Crónicas* 24:10). Pero a la vuelta de Bāvèl, la familia no encuentra su nombre en los registros. Se le retira el servicio (*Esdras* 2:61-62). Más tarde, un tal Məřémōth, hijo de ʾŪřiyyāh, hijo de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], repara la muralla (*Nehemías* 3:4). Ahora bien, un **kohén** llamado Məřémōth, hijo de ʾŪřiyyāh, pesa el oro del templo (*Esdras* 8:33). La familia quizá fue restablecida.
+En tiempos de [[Dawid|Dāwid]], el séptimo grupo de **kohănīm**, los que sirven en el santuario, se llamaba ya [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Crónicas* 24:10). Pero a la vuelta de [[Bavel|Bāvèl]], la familia no encuentra su nombre en los registros. Se le retira el servicio (*Esdras* 2:61-62). Más tarde, un tal [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], hijo de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], repara la muralla (*Nehemías* 3:4). Ahora bien, un **kohén** llamado [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], pesa el oro del templo (*Esdras* 8:33). La familia quizá fue restablecida.
 
 ## El mismo nombre
 

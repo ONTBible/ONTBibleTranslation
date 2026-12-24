@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
 
 ## Un hijo del rey
 
-El versículo lo llama «*el hijo del **mèlèkh***». El rey es entonces [[ʾAḥaz|ʾĀḥāz]]. Unos soldados del reino del septentrión han entrado en Yəhūdāh, y [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], uno de sus combatientes, lo mata (*2 Crónicas* 28:7). El texto no da su edad y no dice si debía reinar. Es otro hijo, [[Ḥizqiyyahu|Ḥizqiyyāhū]], quien subirá al trono después de su padre.
+El versículo lo llama «*el hijo del **mèlèkh***». El rey es entonces [[ʾAḥaz|ʾĀḥāz]]. Unos soldados del reino del septentrión han entrado en [[Yehudah|Yəhūdāh]], y [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], uno de sus combatientes, lo mata (*2 Crónicas* 28:7). El texto no da su edad y no dice si debía reinar. Es otro hijo, [[Ḥizqiyyahu|Ḥizqiyyāhū]], quien subirá al trono después de su padre.
 
 ## El mismo nombre
 

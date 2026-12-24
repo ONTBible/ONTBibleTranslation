@@ -6,19 +6,19 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). It is a Hebrew name written the Greek way. It means “he adds”.
 
 ## A member of the council
 
-Yōséf is rich. He comes from Harimathaia, a town of Yəhūdāh, and he sits on the council, in Yəřūshālayim. This council handed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] over to the governor. He did not agree. *Luke* calls him good and **tsaddīq**, an upright man (*Luke* 23:50-51).
+Yōséf is rich. He comes from [[Harimathaia]], a town of [[Yehudah|Yəhūdāh]], and he sits on the council, in [[Yerushalayim|Yəřūshālayim]]. This council handed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] over to the governor. He did not agree. *Luke* calls him good and **tsaddīq**, an upright man (*Luke* 23:50-51).
 
-*John* adds that he was a disciple of Yéshūaʿ, “*but in secret, for fear of the Yəhūdīm*” (*John* 19:38).
+*John* adds that he was a disciple of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], “*but in secret, for fear of the [[Yehudah|Yəhūdīm]]*” (*John* 19:38).
 
 ## He dares
 
-Yéshūaʿ is dead, and evening is falling. The Sabbath is about to begin. ==Yōséf “*dared to go in to [[Pilatos]], and asked for the body of Yéshūaʿ*”== (*Mark* 15:43). So the man who was hiding shows himself before the governor. Pilatos checks that Yéshūaʿ is really dead, then gives him the body.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is dead, and evening is falling. The Sabbath is about to begin. ==Yōséf “*dared to go in to [[Pilatos]], and asked for the body of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*”== (*Mark* 15:43). So the man who was hiding shows himself before the governor. [[Pilatos]] checks that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is really dead, then gives him the body.
 
 ## His own tomb
 

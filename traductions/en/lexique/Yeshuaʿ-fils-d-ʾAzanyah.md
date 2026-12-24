@@ -9,19 +9,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) means “**YHWH** is salvation”, **YHWH** saves. It is a short form of Yəhōshuaʿ.
 
 ## On the building site of the temple
 
-Yéshūaʿ is a man of Léwī, one of those who help with the service of the sanctuary. His name is also that of his family, which came back from Bāvèl with the first convoy (*Ezra* 2:40). In the second year, the rebuilding of the house of God begins. Yéshūaʿ, his sons and his brothers stand with [[Qadmiʾel|Qadmīʾél]], “*as one*”, to direct the workers (*Ezra* 3:9).
+Yéshūaʿ is a man of [[Lewi|Léwī]], one of those who help with the service of the sanctuary. His name is also that of his family, which came back from [[Bavel|Bāvèl]] with the first convoy (*Ezra* 2:40). In the second year, the rebuilding of the house of God begins. Yéshūaʿ, his sons and his brothers stand with [[Qadmiʾel|Qadmīʾél]], “*as one*”, to direct the workers (*Ezra* 3:9).
 
 ## Explaining the book
 
-Decades later, ʿÈzřāʾ opens the book of the law before the people, and everyone stands up. Thirteen men go among them to make them understand what is read. Yéshūaʿ is the first one named (*Nehemiah* 8:7). In the same month, the people fast, with earth on their heads. Yéshūaʿ goes up with others on the platform of the Ləwiyyim, and they cry out to **YHWH** “*with a loud voice*” (*Nehemiah* 9:4). Then they tell the people to stand up.
+Decades later, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] opens the book of the law before the people, and everyone stands up. Thirteen men go among them to make them understand what is read. Yéshūaʿ is the first one named (*Nehemiah* 8:7). In the same month, the people fast, with earth on their heads. Yéshūaʿ goes up with others on the platform of the [[Lewi|Ləwiyyim]], and they cry out to **YHWH** “*with a loud voice*” (*Nehemiah* 9:4). Then they tell the people to stand up.
 
-Finally the people sign a pledge. Among the Ləwiyyim, the first seal is that of Yéshūaʿ, son of ʾĂzanyāh (*Nehemiah* 10:10 (10:9)).
+Finally the people sign a pledge. Among the [[Lewi|Ləwiyyim]], the first seal is that of Yéshūaʿ, son of [[ʾAzanyah|ʾĂzanyāh]] (*Nehemiah* 10:10 (10:9)).
 
 ## One man or several?
 

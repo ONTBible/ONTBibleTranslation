@@ -7,17 +7,17 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Hōdawyāh* / הוֹדַוְיָה): se oye en él *hōd*, la majestad, y Yāh, una forma corta de **YHWH**. El nombre significa quizá «majestad de Yāh».
 
 ## Setenta y cuatro Ləwiyyim
 
-Los Ləwiyyim ayudan en el servicio del santuario. En el primer regreso de Bāvèl, más de cuatro mil **kohănīm** se ponen en camino. Los Ləwiyyim son solo 74. Son de dos familias, las de [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] y [[Qadmiʾel|Qadmīʾél]], y todos descienden de Hōdawyāh (*Esdras* 2:40).
+Los [[Lewi|Ləwiyyim]] ayudan en el servicio del santuario. En el primer regreso de [[Bavel|Bāvèl]], más de cuatro mil **kohănīm** se ponen en camino. Los [[Lewi|Ləwiyyim]] son solo 74. Son de dos familias, las de [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] y [[Qadmiʾel|Qadmīʾél]], y todos descienden de Hōdawyāh (*Esdras* 2:40).
 
 ## Tres maneras de escribir su nombre
 
-*Nehemías* copia la misma línea y lo llama Hōdəwāh (*Nehemías* 7:43). Un capítulo después de la lista, *Esdras* nombra otra vez a Yéshūaʿ, a Qadmīʾél y a sus hijos. Vigilan a los obreros que reconstruyen la casa de Dios, y el texto los llama «*hijos de Yəhūdāh*» (*Esdras* 3:9). Se esperaría «hijos de Hōdawyāh». En hebreo, los dos nombres tienen casi las mismas letras. Se trata probablemente de la misma familia, cuyo nombre se copió mal.
+*Nehemías* copia la misma línea y lo llama Hōdəwāh (*Nehemías* 7:43). Un capítulo después de la lista, *Esdras* nombra otra vez a [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], a [[Qadmiʾel|Qadmīʾél]] y a sus hijos. Vigilan a los obreros que reconstruyen la casa de Dios, y el texto los llama «*hijos de Yəhūdāh*» (*Esdras* 3:9). Se esperaría «hijos de Hōdawyāh». En hebreo, los dos nombres tienen casi las mismas letras. Se trata probablemente de la misma familia, cuyo nombre se copió mal.
 
 ## El mismo nombre
 

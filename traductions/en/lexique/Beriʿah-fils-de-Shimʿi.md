@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Bəřīʿāh* / בְּרִיעָה): we do not know what this name means. Another Bəřīʿāh receives his because misfortune, *řāʿāh*, entered the house of his father (*1 Chronicles* 7:23).
+(*Bəřīʿāh* / בְּרִיעָה): we do not know what this name means. Another [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] receives his because misfortune, *řāʿāh*, entered the house of his father (*1 Chronicles* 7:23).
 
 ## Too few sons
 
-Bəřīʿāh is the fourth and last son of [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*1 Chronicles* 23:10). Among the Ləwiyyim, each family forms a house and takes its share of the service. But Bəřīʿāh and his brother [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] “*did not have many sons*”. They are therefore counted together, as a single house (*1 Chronicles* 23:11). Their two elder brothers do not have this problem.
+Bəřīʿāh is the fourth and last son of [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*1 Chronicles* 23:10). Among the [[Lewi|Ləwiyyim]], each family forms a house and takes its share of the service. But Bəřīʿāh and his brother [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] “*did not have many sons*”. They are therefore counted together, as a single house (*1 Chronicles* 23:11). Their two elder brothers do not have this problem.
 
 ## See also
 

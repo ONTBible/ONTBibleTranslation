@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”.
 
 ## A perfumer among the stones
 
-The book calls him “*son of the perfumers*”: in Hebrew, it is a way of saying that he belongs to the trade (*Nehemiah* 3:8). Perfumers mixed spices and oil. Ḥănanyāh leaves that work to repair the wall, beside [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], who is a goldsmith. Their part goes as far as “*the broad wall*”. The same work site has another [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], son of Shèlèmyāh (*Nehemiah* 3:30).
+The book calls him “*son of the perfumers*”: in Hebrew, it is a way of saying that he belongs to the trade (*Nehemiah* 3:8). Perfumers mixed spices and oil. Ḥănanyāh leaves that work to repair the wall, beside [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], who is a goldsmith. Their part goes as far as “*the broad wall*”. The same work site has another [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], son of [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]] (*Nehemiah* 3:30).
 
 ## The same name
 

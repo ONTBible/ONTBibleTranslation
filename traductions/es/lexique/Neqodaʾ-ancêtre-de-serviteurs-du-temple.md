@@ -8,13 +8,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
-(*Nəqōdāʾ* / נְקוֹדָא) se parece a la palabra *nāqod*, «moteado». Es la de los animales que Yaʿăqov pide como salario a Lāvān (*Génesis* 30:32). Este sentido no es seguro.
+(*Nəqōdāʾ* / נְקוֹדָא) se parece a la palabra *nāqod*, «moteado». Es la de los animales que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] pide como salario a [[Lavan|Lāvān]] (*Génesis* 30:32). Este sentido no es seguro.
 
 ## No confundir las dos familias
 
-Una familia de Nəqōdāʾ forma parte de los servidores del templo que volvieron de Bāvèl. Viene después de la de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:48; *Nehemías* 7:50). Otra familia de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] aparece doce versículos más adelante. Aquella no logra probar que es de Yisřāʾél (*Esdras* 2:59-60). El libro no dice si las dos eran parientes.
+Una familia de Nəqōdāʾ forma parte de los servidores del templo que volvieron de [[Bavel|Bāvèl]]. Viene después de la de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:48; *Nehemías* 7:50). Otra familia de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] aparece doce versículos más adelante. Aquella no logra probar que es de [[Yisraʾel|Yisřāʾél]] (*Esdras* 2:59-60). El libro no dice si las dos eran parientes.
 
 ## El mismo nombre
 

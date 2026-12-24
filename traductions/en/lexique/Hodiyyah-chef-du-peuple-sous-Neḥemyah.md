@@ -7,15 +7,15 @@
 - *h*: a real breath, as in “house”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Hōdiyyāh* / הוֹדִיָּה) means “my splendor is Yāh”. Yāh is a short form of **YHWH**.
 
 ## Outside the Ləwiyyim
 
-Two Ləwiyyim called Hōdiyyāh have already sealed the pledge when we come to the chiefs of the people. This one is the fifteenth of these chiefs, before [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemiah* 10:19 (10:18)).
+Two [[Lewi|Ləwiyyim]] called Hōdiyyāh have already sealed the pledge when we come to the chiefs of the people. This one is the fifteenth of these chiefs, before [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemiah* 10:19 (10:18)).
 
-His two neighbors bear the names of families that came back from Bāvèl. He does not: no Hōdiyyāh family is counted among the people at the first return. So it is probably his own name.
+His two neighbors bear the names of families that came back from [[Bavel|Bāvèl]]. He does not: no Hōdiyyāh family is counted among the people at the first return. So it is probably his own name.
 
 ## The same name
 

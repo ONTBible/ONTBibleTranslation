@@ -4,15 +4,15 @@
 
 *mahl-KEE* — the stress is on *KEE*.
 
-## The shém
+## The **Shém**
 
 (*Malkī* / מַלְכִּי | *Melkhi* / Μελχί). *Luke* writes in Greek a Hebrew name, “my king”. It comes from **mèlèkh**, the king.
 
 ## From the time when there was still a king
 
-Malkī is the father of [[Neri|Néřī]] and the son of [[Addi]] (*Luke* 3:27-28). Judging by his place, he would have lived at the end of the kingdom, when a **mèlèkh** of Dāwid's family was still reigning in Yəřūshālayim.
+Malkī is the father of [[Neri|Néřī]] and the son of [[Addi]] (*Luke* 3:27-28). Judging by his place, he would have lived at the end of the kingdom, when a **mèlèkh** of [[Dawid|Dāwid]]'s family was still reigning in [[Yerushalayim|Yəřūshālayim]].
 
-He himself was of that family, according to the list, but he did not reign. [[Malki-fils-d-Ianna|Another Malkī]] comes long after him, five generations before Yéshūaʿ.
+He himself was of that family, according to the list, but he did not reign. [[Malki-fils-d-Ianna|Another Malkī]] comes long after him, five generations before [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## See also
 

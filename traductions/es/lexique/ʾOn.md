@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾŌn* / אוֹן). El nombre significa «vigor», la fuerza de un hombre.
 
 ## Nombrado, y luego nada más
 
-ʾŌn, hijo de [[Pelet-pere-de-ʾOn|Pèlèth]], es de la tribu de Řəʾūvén. Al principio de la rebelión contra Moshèh, se le cita con Qořaḥ, Dāthān y ʾĂvīřām (*Números* 16:1).
+ʾŌn, hijo de [[Pelet-pere-de-ʾOn|Pèlèth]], es de la tribu de [[Reʾuven|Řəʾūvén]]. Al principio de la rebelión contra [[Mosheh|Moshèh]], se le cita con [[Qoraḥ|Qořaḥ]], [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Números* 16:1).
 
-==Después, su nombre desaparece.== Moshèh no manda llamarlo. No está entre los que la tierra se traga, ni en los recuerdos que se harán de ello más tarde. ¿Se retiró a tiempo? ¿Pereció con los demás sin que lo nombraran? El texto no dice nada de ello.
+==Después, su nombre desaparece.== [[Mosheh|Moshèh]] no manda llamarlo. No está entre los que la tierra se traga, ni en los recuerdos que se harán de ello más tarde. ¿Se retiró a tiempo? ¿Pereció con los demás sin que lo nombraran? El texto no dice nada de ello.
 
 ## Ver también
 

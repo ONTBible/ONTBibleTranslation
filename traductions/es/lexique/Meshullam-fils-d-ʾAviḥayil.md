@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
 ## El único de Gād
 
-La mayoría de los Məshullām viven mucho más tarde, después de la vuelta de Bāvèl: reparan los muros, firman compromisos, sirven en el templo. Este es más antiguo. Es de la tribu de Gād, al oriente del Yařdén.
+La mayoría de los Məshullām viven mucho más tarde, después de la vuelta de [[Bavel|Bāvèl]]: reparan los muros, firman compromisos, sirven en el templo. Este es más antiguo. Es de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], al oriente del [[Yarden|Yařdén]].
 
 Es el segundo de los siete hijos de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], después de [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Crónicas* 5:13). El texto no dice nada más sobre él.
 

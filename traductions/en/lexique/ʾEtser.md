@@ -8,21 +8,21 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾÉtsèř* / אֵצֶר). The name means “treasure”, what is put aside. Others hear “pledge” in it.
 
 ## A leader in the mountain
 
-The mountain of Séʿīř is in the land of ʾĔdōm. Before ʿÉsāw arrives, it belongs to the Ḥořī, “*the inhabitants of the land*” (*Genesis* 36:20). ʾÉtsèř is one of the seven sons of [[Seʿir|Séʿīř]], from whom this people comes.
+The mountain of [[Seʿir|Séʿīř]] is in the land of [[ʾEdom|ʾĔdōm]]. Before [[ʿEsaw|ʿÉsāw]] arrives, it belongs to the [[Ḥorim|Ḥořī]], “*the inhabitants of the land*” (*Genesis* 36:20). ʾÉtsèř is one of the seven sons of [[Seʿir|Séʿīř]], from whom this people comes.
 
 The list puts him in sixth place, between two brothers whose names are almost alike, [[Dishan-pere-de-Ḥemdan|Dīshōn]] and [[Dishan-pere-de-ʿUts|Dīshān]] (*Genesis* 36:21). He is an *ʾallūf*, a clan chief (*Genesis* 36:30).
 
 ## Three sons, and a place in the desert
 
-His sons are [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] and a third whose name changes from one book to the other: ʿĂqān in *Genesis* 36:27, [[Yaʿaqan|Yaʿăqān]] in *1 Chronicles* 1:42.
+His sons are [[Bilhan-fils-de-ʾEtser|Bilhān]], [[Zaʿawan|Zaʿăwān]] and a third whose name changes from one book to the other: [[Yaʿaqan|ʿĂqān]] in *Genesis* 36:27, [[Yaʿaqan|Yaʿăqān]] in *1 Chronicles* 1:42.
 
-This last name is found again on the desert road. After leaving Mitsřayim, Yisřāʾél camps at Bəné Yaʿăqān, “the sons of Yaʿăqān” (*Numbers* 33:31). There were wells there (*Deuteronomy* 10:6). It was perhaps the territory of this family; the text does not say.
+This last name is found again on the desert road. After leaving [[Mitsrayim|Mitsřayim]], [[Yisraʾel|Yisřāʾél]] camps at [[Bene-Yaʿaqan|Bəné Yaʿăqān]], “the sons of [[Yaʿaqan|Yaʿăqān]]” (*Numbers* 33:31). There were wells there (*Deuteronomy* 10:6). It was perhaps the territory of this family; the text does not say.
 
 ## See also
 

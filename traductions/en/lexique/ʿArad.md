@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*ʿĂřād* / עֲרָד). We do not know what this name means. It is also the name of a city, in the Nègèv, in the far south of the land.
+(*ʿĂřād* / עֲרָד). We do not know what this name means. It is also the name of a city, in the [[Négev|Nègèv]], in the far south of the land.
 
 ## A man with the name of a city
 
-When Yisřāʾél was arriving from the desert, the king of the city of ʿĂřād attacked it and took prisoners (*Numbers* 21:1). Centuries later, a son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] has this name. He is the fifth of nine brothers, in the tribe of Binyāmin (*1 Chronicles* 8:15). Nothing says that his family had a connection with that city. He is the only man in the Bible with this name.
+When [[Yisraʾel|Yisřāʾél]] was arriving from the desert, the king of the city of ʿĂřād attacked it and took prisoners (*Numbers* 21:1). Centuries later, a son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] has this name. He is the fifth of nine brothers, in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:15). Nothing says that his family had a connection with that city. He is the only man in the Bible with this name.
 
 ## See also
 

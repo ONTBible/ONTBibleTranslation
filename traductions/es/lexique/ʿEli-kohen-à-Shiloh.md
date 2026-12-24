@@ -6,15 +6,15 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʿÉlī* / עֵלִי). No se sabe qué significa este nombre. Se parece al verbo *ʿālāh*, subir.
 
 ## Un anciano en la puerta
 
-ʿÉlī es **kohén** en Shiloh: sirve en la casa de **YHWH**, donde se guarda el arca, el cofre que marca la presencia de Dios. Casi siempre se lo ve sentado.
+ʿÉlī es **kohén** en [[Shiloh]]: sirve en la casa de **YHWH**, donde se guarda el arca, el cofre que marca la presencia de Dios. Casi siempre se lo ve sentado.
 
-Una mujer reza, y solo se mueven sus labios. Él la cree ebria y la regaña: «*¿Hasta cuándo estarás ebria?*» (*1 Samuel* 1:14). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] le responde que no ha bebido nada, que vacía su **nèfèsh**, todo su ser, delante de **YHWH**. ʿÉlī cambia enseguida de tono: «*Ve en **shālōm***», ve en paz (*1 Samuel* 1:17). Ella tendrá un hijo, Shəmūʾél, y se lo confiará muy pequeño.
+Una mujer reza, y solo se mueven sus labios. Él la cree ebria y la regaña: «*¿Hasta cuándo estarás ebria?*» (*1 Samuel* 1:14). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] le responde que no ha bebido nada, que vacía su **nèfèsh**, todo su ser, delante de **YHWH**. ʿÉlī cambia enseguida de tono: «*Ve en **shālōm***», ve en paz (*1 Samuel* 1:17). Ella tendrá un hijo, [[Shemuʾel|Shəmūʾél]], y se lo confiará muy pequeño.
 
 ## Hijos a los que no detiene
 
@@ -26,17 +26,17 @@ Un hombre de **ʾĔlohīm** viene entonces a verlo. ʿÉlī, dice, ha honrado a 
 
 ʿÉlī ya casi no ve. Una noche, el pequeño [[Shemuʾel|Shəmūʾél]] acude corriendo: «*Aquí estoy, me has llamado*». ʿÉlī no ha llamado. El niño vuelve dos veces. ==El anciano comprende, el primero, que es **YHWH** quien llama al niño==, y le enseña qué responder: «*Habla, **YHWH**, porque tu servidor escucha*» (*1 Samuel* 3:9).
 
-El mensaje es contra él: su casa está juzgada, porque él sabía y no refrenó a sus hijos. Por la mañana, obliga a Shəmūʾél a decírselo todo. Luego responde: «*Él es **YHWH**; que haga lo que es **tōv** a sus ojos*» (*1 Samuel* 3:18).
+El mensaje es contra él: su casa está juzgada, porque él sabía y no refrenó a sus hijos. Por la mañana, obliga a [[Shemuʾel|Shəmūʾél]] a decírselo todo. Luego responde: «*Él es **YHWH**; que haga lo que es **tōv** a sus ojos*» (*1 Samuel* 3:18).
 
 ## El día en que el arca es capturada
 
-Los Pəlishtīm, el pueblo de la costa, hacen la guerra a Yisřāʾél. Se lleva el arca al combate, y los hijos de ʿÉlī parten con ella. Él tiene noventa y ocho años y es ciego. Sentado al borde del camino, espera, «*porque su **lév** temblaba por el arca de **ʾĔlohīm***» (*1 Samuel* 4:13).
+Los [[Pelishtim|Pəlishtīm]], el pueblo de la costa, hacen la guerra a [[Yisraʾel|Yisřāʾél]]. Se lleva el arca al combate, y los hijos de ʿÉlī parten con ella. ʿÉlī tiene noventa y ocho años y es ciego. Sentado al borde del camino, espera, «*porque su **lév** temblaba por el arca de **ʾĔlohīm***» (*1 Samuel* 4:13).
 
-Un hombre llega corriendo. El ejército ha huido, tus dos hijos han muerto, el arca ha sido capturada. Al oír la palabra «arca», ʿÉlī cae de su asiento hacia atrás y se rompe la nuca. Había juzgado a Yisřāʾél cuarenta años (*1 Samuel* 4:18).
+Un hombre llega corriendo. El ejército ha huido, tus dos hijos han muerto, el arca ha sido capturada. Al oír la palabra «arca», ʿÉlī cae de su asiento hacia atrás y se rompe la nuca. Había juzgado a [[Yisraʾel|Yisřāʾél]] cuarenta años (*1 Samuel* 4:18).
 
 ## Lo que queda de su casa
 
-Mucho después, el **mèlèkh** Shəlomoh expulsa a ʾÈvyāthāř, el **kohén**. El texto ve cumplirse ahí la palabra de **YHWH** «*sobre la casa de ʿÉlī, en Shiloh*» (*1 Reyes* 2:27).
+Mucho después, el **mèlèkh** [[Shelomoh|Shəlomoh]] expulsa a [[ʾEvyatar|ʾÈvyāthāř]], el **kohén**. El texto ve cumplirse ahí la palabra de **YHWH** «*sobre la casa de ʿÉlī, en [[Shiloh]]*» (*1 Reyes* 2:27).
 
 ## Ver también
 

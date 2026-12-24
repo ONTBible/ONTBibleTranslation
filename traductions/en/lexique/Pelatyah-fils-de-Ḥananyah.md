@@ -7,13 +7,13 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pəlatyāh* / פְּלַטְיָה). The name means “Yāh has let escape”, he has pulled out of danger. *Yāh* is a short form of **YHWH**.
 
 ## A survivor's name
 
-His grandfather [[Zerubbavel|Zəřubbāvèl]] was born to a captive family and came home to Yəřūshālayim. Pəlatyāh, the first son named of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], grows up after this return (*1 Chronicles* 3:21). He bears a name that speaks of escaping. Later, among the leaders who sign the pledge in the time of Nəḥèmyāh, there is also a [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]. Nothing says that it is him.
+His grandfather [[Zerubbavel|Zəřubbāvèl]] was born to a captive family and came home to [[Yerushalayim|Yəřūshālayim]]. Pəlatyāh, the first son named of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], grows up after this return (*1 Chronicles* 3:21). He bears a name that speaks of escaping. Later, among the leaders who sign the pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], there is also a [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]. Nothing says that it is him.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾOhŏlīʾāv* / אׇהֳלִיאָב). El nombre significa «tienda del padre». Y es una tienda lo que va a fabricar.
 
 ## Dos hombres para una obra
 
-El pueblo está en el desierto. **YHWH** quiere una tienda donde morar en medio de él. Elige primero a [[Betsalʾel|Bətsalʾél]], de la tribu de Yəhūdāh, y luego añade: «*Mira, he puesto con él a ʾOhŏlīʾāv, hijo de ʾĂḥīsāmākh*» (*Éxodo* 31:6).
+El pueblo está en el desierto. **YHWH** quiere una tienda donde morar en medio de él. Elige primero a [[Betsalʾel|Bətsalʾél]], de la tribu de [[Yehudah|Yəhūdāh]], y luego añade: «*Mira, he puesto con él a ʾOhŏlīʾāv, hijo de [[ʾAḥisamakh|ʾĂḥīsāmākh]]*» (*Éxodo* 31:6).
 
-ʾOhŏlīʾāv es de la tribu de Dān. Sabe grabar, tejer dibujos y bordar, con hilos violetas, púrpuras y rojos y con lino fino (*Éxodo* 38:23).
+ʾOhŏlīʾāv es de la tribu de [[Dan|Dān]]. Sabe grabar, tejer dibujos y bordar, con hilos violetas, púrpuras y rojos y con lino fino (*Éxodo* 38:23).
 
 ## Enseñar a los demás
 
@@ -24,7 +24,7 @@ Los dos hombres no trabajan solos. **YHWH** ha puesto también en el **lév** de
 
 ## Demasiados regalos
 
-Moshèh les entrega lo que el pueblo ha dado para el trabajo. Cada mañana traen más. Los artesanos acaban dejando su labor para ir a decírselo: «*El pueblo trae demasiado*» (*Éxodo* 36:5). ==Moshèh tiene que mandar pregonar en el campamento que dejen de dar.==
+[[Mosheh|Moshèh]] les entrega lo que el pueblo ha dado para el trabajo. Cada mañana traen más. Los artesanos acaban dejando su labor para ir a decírselo: «*El pueblo trae demasiado*» (*Éxodo* 36:5). ==[[Mosheh|Moshèh]] tiene que mandar pregonar en el campamento que dejen de dar.==
 
 ## Ver también
 

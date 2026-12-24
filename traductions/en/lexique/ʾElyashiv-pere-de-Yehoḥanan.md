@@ -8,7 +8,7 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) means “**ʾÉl** restores”. **ʾÉl** is a name of God.
 
@@ -16,7 +16,7 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves the open space in front of the house of God and withdraws to a room. It is that of [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], son of ʾÈlyāshīv (*Ezra* 10:6). We know nothing more about this father.
 
-The high **kohén** of the time of Nəḥèmyāh is also called [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], and he has a Yōḥānān among his descendants. Many think that it is the same family. Yet the name is common, and the verse gives no title.
+The high **kohén** of the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is also called [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], and he has a [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] among his descendants. Many think that it is the same family. Yet the name is common, and the verse gives no title.
 
 ## See also
 

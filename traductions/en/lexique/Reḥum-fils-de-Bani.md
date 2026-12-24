@@ -10,13 +10,13 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Řəḥūm* / רְחוּם) may mean “compassion”, or “gentleness”.
 
 ## A Léwī at the wall
 
-Řəḥūm is of the tribe of Léwī. He and his brothers usually serve at the Temple. Here, they repair a piece of the wall, after the part that runs along the tombs of Dāwid (*Nehemiah* 3:17). Their neighbor is [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], a leader who has come from Qəʿīlāh. A [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] later signs the pledge to follow the Tōřāh, but among the leaders of the people, and not among the Ləwiyyim (*Nehemiah* 10:26 (10:25)). So he is probably another man.
+Řəḥūm is of the tribe of [[Lewi|Léwī]]. He and his brothers usually serve at the Temple. Here, they repair a piece of the wall, after the part that runs along the tombs of [[Dawid|Dāwid]] (*Nehemiah* 3:17). Their neighbor is [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], a leader who has come from [[Qeʿilah|Qəʿīlāh]]. A [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] later signs the pledge to follow the Tōřāh, but among the leaders of the people, and not among the [[Lewi|Ləwiyyim]] (*Nehemiah* 10:26 (10:25)). So he is probably another man.
 
 ## See also
 

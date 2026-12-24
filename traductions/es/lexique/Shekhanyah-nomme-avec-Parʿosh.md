@@ -10,15 +10,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) significa «Yāh ha establecido su morada». Yāh es una forma corta de **YHWH**.
 
 ## Un nombre que se quedó solo
 
-En la lista de los que parten con ʿÈzřāʾ, cada familia va seguida del nombre de su jefe. Aquí se lee «*de los hijos de Shəkhanyāh*», y nada después. El texto pasa enseguida a la familia de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] (*Esdras* 8:3).
+En la lista de los que parten con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], cada familia va seguida del nombre de su jefe. Aquí se lee «*de los hijos de Shəkhanyāh*», y nada después. El texto pasa enseguida a la familia de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] (*Esdras* 8:3).
 
-Estas palabras quizá terminan la frase anterior, que habla de Ḥattūsh, de la familia de Dāwid. Porque un [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] descendiente de Dāwid tiene justamente un Ḥattūsh en su familia (*1 Crónicas* 3:22). El texto no permite estar seguro.
+Estas palabras quizá terminan la frase anterior, que habla de [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]], de la familia de [[Dawid|Dāwid]]. Porque un [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] descendiente de [[Dawid|Dāwid]] tiene justamente un [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]] en su familia (*1 Crónicas* 3:22). El texto no permite estar seguro.
 
 ## El mismo nombre
 

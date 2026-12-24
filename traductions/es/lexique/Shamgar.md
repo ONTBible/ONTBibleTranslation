@@ -8,17 +8,17 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shamgař* / שַׁמְגַּר). No se sabe qué significa este nombre. No parece hebreo.
 
 ## Una vara de boyero
 
-Toda su historia cabe en un versículo. Shamgař derrota a seiscientos Pəlishtīm con una aguijada de bueyes, la larga vara puntiaguda con que se empuja a los animales. «*También él salvó a Yisřāʾél*» (*Jueces* 3:31).
+Toda su historia cabe en un versículo. Shamgař derrota a seiscientos [[Pelishtim|Pəlishtīm]] con una aguijada de bueyes, la larga vara puntiaguda con que se empuja a los animales. «*También él salvó a [[Yisraʾel|Yisřāʾél]]*» (*Jueces* 3:31).
 
 ## Caminos vacíos
 
-El canto de Dəvōřāh recuerda su época: «*En los días de Shamgař, hijo de [[ʿAnat|ʿĂnāth]], en los días de [[Yaʿel|Yāʿél]], los caminos estaban desiertos*» (*Jueces* 5:6). Los viajeros tomaban senderos apartados. Se evitaban los grandes caminos.
+El canto de [[Devorah|Dəvōřāh]] recuerda su época: «*En los días de Shamgař, hijo de [[ʿAnat|ʿĂnāth]], en los días de [[Yaʿel|Yāʿél]], los caminos estaban desiertos*» (*Jueces* 5:6). Los viajeros tomaban senderos apartados. Se evitaban los grandes caminos.
 
 ## Ver también
 

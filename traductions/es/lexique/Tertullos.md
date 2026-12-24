@@ -8,15 +8,15 @@
 - *ü*: los labios dicen *u* y la lengua dice *i*, como en el francés *lune*.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Tertullos* / Τέρτυλλος) es un nombre latino escrito a la griega. No se sabe bien qué significa.
 
 ## El abogado de los acusadores
 
-El **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] y unos ancianos bajan a Kaisareia para acusar a [[Shaʾul-de-Tarsos|Shāʾūl]]. Llevan a un hombre cuyo oficio es hablar: Tertullos.
+El **kohén gādōl** [[Ḥananyah-le-kohen-gadol|Ḥănanyāh]] y unos ancianos bajan a [[Kaisareia-au-bord-de-la-mer|Kaisareia]] para acusar a [[Shaʾul-de-Tarsos|Shāʾūl]]. Llevan a un hombre cuyo oficio es hablar: Tertullos.
 
-Empieza por adular al gobernador, a quien el país debe «*una gran paz*» (*Hechos de los Apóstoles* 24:2). Promete ser breve. Luego acusa: ese hombre es «*una peste*», subleva a los Yəhūdīm en todas partes, ha intentado manchar el Templo (*Hechos de los Apóstoles* 24:5-6). Shāʾūl responde que nadie puede probarlo. El gobernador no decide.
+Empieza por adular al gobernador, a quien el país debe «*una gran paz*» (*Hechos de los Apóstoles* 24:2). Promete ser breve. Luego acusa: ese hombre es «*una peste*», subleva a los [[Yehudah|Yəhūdīm]] en todas partes, ha intentado manchar el Templo (*Hechos de los Apóstoles* 24:5-6). [[Shaʾul-de-Tarsos|Shāʾūl]] responde que nadie puede probarlo. El gobernador no decide.
 
 ## Cómo lo sabemos
 

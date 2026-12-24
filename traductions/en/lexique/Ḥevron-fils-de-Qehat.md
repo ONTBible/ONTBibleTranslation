@@ -9,27 +9,27 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Ḥèvřōn* / חֶבְרוֹן). The name means “association”, “league”: people bound together. It is also the name of a famous city in the land of Yəhūdāh. The text does not connect the city with this man.
+(*Ḥèvřōn* / חֶבְרוֹן). The name means “association”, “league”: people bound together. It is also the name of a famous city in the land of [[Yehudah|Yəhūdāh]]. The text does not connect the city with this man.
 
 ## The brother whose sons are not named
 
 Ḥèvřōn is the third son of [[Qehat|Qəhāth]] (*Exodus* 6:18). The book of *Exodus* then mentions the children of his three brothers. For him, nothing.
 
-Yet he does have descendants. In the desert, “*the family of the Ḥèvřōnī*” is one of the four that carry the most precious objects of the tent of **YHWH** (*Numbers* 3:27-31). And in a list from the time of Dāwid, four names are at last given to him as sons, the first being [[Yeriyyahu|Yəřiyyāhū]] (*1 Chronicles* 23:19). Given the number of years, they are rather distant descendants.
+Yet he does have descendants. In the desert, “*the family of the Ḥèvřōnī*” is one of the four that carry the most precious objects of the tent of **YHWH** (*Numbers* 3:27-31). And in a list from the time of [[Dawid|Dāwid]], four names are at last given to him as sons, the first being [[Yeriyyahu|Yəřiyyāhū]] (*1 Chronicles* 23:19). Given the number of years, they are rather distant descendants.
 
 ## Carrying the ark to Yəřūshālayim
 
-Dāwid wants to have the ark of **YHWH** brought up to his city. The first time, it had been carried in the wrong way, and that had ended with a man dead. This time, he calls those whose work it is.
+[[Dawid|Dāwid]] wants to have the ark of **YHWH** brought up to his city. The first time, it had been carried in the wrong way, and that had ended with a man dead. This time, he calls those whose work it is.
 
 The family of Ḥèvřōn sends [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél]], its **sař**, its leader, with eighty men (*1 Chronicles* 15:9). They are among those who prepare to carry the ark on their shoulders, with poles.
 
 ## On both sides of the Yařdén
 
-Under Dāwid, this family receives great power. [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū]] and 1,700 men watch over the country to the west of the river, for the work of **YHWH** and for the service of the **mèlèkh** (*1 Chronicles* 26:30).
+Under [[Dawid|Dāwid]], this family receives great power. [[Ḥashavyahu-de-la-famille-de-Ḥevron|Ḥăshavyāhū]] and 1,700 men watch over the country to the west of the river, for the work of **YHWH** and for the service of the **mèlèkh** (*1 Chronicles* 26:30).
 
-In the last year of his reign, the fortieth, Dāwid has a search made for other people of Ḥèvřōn. Some are found at Yaʿzéř, in the land of Gilʿād. He places 2,700 of them to the east of the river, for the affairs of **ʾĔlohīm** and those of the **mèlèkh** (*1 Chronicles* 26:31-32).
+In the last year of his reign, the fortieth, [[Dawid|Dāwid]] has a search made for other people of Ḥèvřōn. Some are found at [[Yaʿzer|Yaʿzéř]], in the land of [[Gilʿad|Gilʿād]]. He places 2,700 of them to the east of the river, for the affairs of **ʾĔlohīm** and those of the **mèlèkh** (*1 Chronicles* 26:31-32).
 
 ## See also
 

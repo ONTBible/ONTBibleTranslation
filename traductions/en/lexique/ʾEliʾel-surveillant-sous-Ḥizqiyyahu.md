@@ -6,13 +6,13 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is **ʾÉl**”.
 
 ## What has to be watched over
 
-The gifts have been stored safely in the rooms of the Temple. They are to feed the **kohănīm** and the Ləwiyyim, who did not receive a territory like the other tribes. So reliable men are needed to guard them. ʾĔlīʾél is the seventh of the ten who are chosen (*2 Chronicles* 31:13). His direct superior is [[Konanyahu|Kōnanyāhū]]. We know neither his father nor his family.
+The gifts have been stored safely in the rooms of the Temple. They are to feed the **kohănīm** and the [[Lewi|Ləwiyyim]], who did not receive a territory like the other tribes. So reliable men are needed to guard them. ʾĔlīʾél is the seventh of the ten who are chosen (*2 Chronicles* 31:13). His direct superior is [[Konanyahu|Kōnanyāhū]]. We know neither his father nor his family.
 
 ## The same name
 

@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) means “God has heard”.
 
 ## One of the two kohănīm
 
-In the group sent by the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], there are only two **kohănīm**, men who serve at the altar: ʾĔlīshāmāʿ and [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (*2 Chronicles* 17:8). They close the list. Offering sacrifices is not their only task. A **kohén** must also teach the people what **YHWH** asks (*Leviticus* 10:11). That is what ʾĔlīshāmāʿ is going to do, far from the altar, in the towns of Yəhūdāh.
+In the group sent by the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], there are only two **kohănīm**, men who serve at the altar: ʾĔlīshāmāʿ and [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (*2 Chronicles* 17:8). They close the list. Offering sacrifices is not their only task. A **kohén** must also teach the people what **YHWH** asks (*Leviticus* 10:11). That is what ʾĔlīshāmāʿ is going to do, far from the altar, in the towns of [[Yehudah|Yəhūdāh]].
 
 ## The same name
 

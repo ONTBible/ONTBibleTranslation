@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥāřim* / חָרִם) means “consecrated”, set apart for God.
 
 ## In the middle of the towns
 
-The list of the return from Bāvèl arranges the people first by family, then by town: those of Béth Lèḥèm, those of Bèthʾél. The sons of Ḥāřim come late, in the middle of the names of towns: 320 men (*Ezra* 2:32; *Nehemiah* 7:35). A few lines further on, the list counts other sons of Ḥāřim, 1,017 men. Those are **kohănīm**, who serve in the sanctuary (*Ezra* 2:39). The two families must not be confused.
+The list of the return from [[Bavel|Bāvèl]] arranges people first by family, then by town: those of [[Beit-Leḥem|Béth Lèḥèm]], those of [[Bet-ʾEl|Béth-ʾÉl]]. The sons of Ḥāřim come late, in among the names of towns: 320 men (*Ezra* 2:32; *Nehemiah* 7:35). A few lines further on, the list counts other sons of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], 1,017 men. Those are **kohănīm**, who serve at the sanctuary (*Ezra* 2:39). The two families must not be confused.
 
 ## The same name
 

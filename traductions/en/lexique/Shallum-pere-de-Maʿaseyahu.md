@@ -9,15 +9,15 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallum* / שַׁלֻּם) is close to a word that means “what is given back to someone”. The meaning is not certain.
 
 ## At the entrance of the house
 
-His son [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]] has a room in the house of **YHWH**, just below the one where wine is offered to the Řékhāvīm. The words “*keeper of the threshold*” follow the name of Shallum (*Jeremiah* 35:4). They may speak of him, or of his son.
+His son [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]] has a room in the house of **YHWH**, just below the one where wine is offered to the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. The words “*keeper of the threshold*” follow the name of Shallum (*Jeremiah* 35:4). They may speak of him, or of his son.
 
-A family of keepers of the entrance did in fact bear this name: *1 Chronicles* 9:19 mentions a Shallum who guards the thresholds of the tent. The text does not connect the two men.
+A family of keepers of the entrance did in fact bear this name: *1 Chronicles* 9:19 mentions a [[Shallum-fils-de-Qoreʾ|Shallum]] who guards the thresholds of the tent. The text does not connect the two men.
 
 ## See also
 

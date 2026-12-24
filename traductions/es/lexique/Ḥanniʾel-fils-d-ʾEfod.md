@@ -8,15 +8,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥannīʾél* / חַנִּיאֵל). El nombre significa «favor de **ʾÉl**», favor de Dios.
 
 ## Por la mitad de una tribu
 
-Ḥannīʾél es el jefe elegido en [[Menashsheh-fils-de-Yosef|Mənashshèh]] para repartir Kənaʿan (*Números* 34:23). Su situación es un poco aparte: la mitad de su tribu ya tiene su tierra, al otro lado del Yařdén (*Números* 34:14).
+Ḥannīʾél es el jefe elegido en [[Menashsheh|Mənashshèh]] para repartir [[Kenaʿan|Kənaʿan]] (*Números* 34:23). Su situación es un poco aparte: la mitad de su tribu ya tiene su tierra, al otro lado del [[Yarden|Yařdén]] (*Números* 34:14).
 
-Representa, pues, a la otra mitad. Es en ese reparto donde cinco hermanas de su tribu, las hijas de Tsəlofḥād, vendrán a reclamar su parte (*Josué* 17:4).
+Representa, pues, a la otra mitad. Es en ese reparto donde cinco hermanas de su tribu, las hijas de [[Tselofḥad|Tsəlofḥād]], vendrán a reclamar su parte (*Josué* 17:4).
 
 ## Ver también
 
@@ -26,7 +26,7 @@ Su casa: [[ʾEfod-pere-de-Ḥanniʾel|ʾÉfod]], su padre.
 
 Otra persona lo lleva.
 
-- [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél, hijo de Shūʿāl]]
+- [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél, hijo de ʿUllāʾ]]
 
 ## Cómo lo sabemos
 

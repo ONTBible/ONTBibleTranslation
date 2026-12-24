@@ -9,7 +9,7 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”. **ʾÉl** is the name of God in the singular.
 

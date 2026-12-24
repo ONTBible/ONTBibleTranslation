@@ -6,7 +6,7 @@
 
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Filēmōn* / Φιλήμων). The name is Greek. It comes from the verb “to love”: “the one who is affectionate”.
 
@@ -14,7 +14,7 @@
 
 An assembly gathers in the house of Filēmōn (*Philemon* 1:2). [[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner, calls him “*our beloved, who works with us*” (*Philemon* 1:1). He has something delicate to tell him.
 
-Filēmōn's slave, [[Onesimos|Onēsimos]], is with him. Shāʾūl sends him back, and begs his master to welcome him as a brother: “*Receive him as if he were me*” (*Philemon* 1:17).
+Filēmōn's slave, [[Onesimos|Onēsimos]], is with him. [[Shaʾul-de-Tarsos|Shāʾūl]] sends him back, and begs his master to welcome him as a brother: “*Receive him as if he were me*” (*Philemon* 1:17).
 
 ==He could command; he prefers to ask.== He adds that Filēmōn owes him a great deal: “*You owe me your own self*” (*Philemon* 1:19). He also announces his visit: let a room be prepared for him. Filēmōn's answer is not written anywhere.
 

@@ -10,21 +10,21 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəvanyāh* / שְׁבַנְיָה). No se sabe exactamente qué significa este nombre. Termina en Yāh, una forma corta de **YHWH**.
 
 ## Clamar, y luego bendecir
 
-Shəvanyāh es un hombre de Léwī, de la tribu que sirve en el templo. Vive en Yəřūshālayim en tiempos de Nəḥèmyāh. El vigésimo cuarto día del séptimo mes, el pueblo ayuna, vestido de tela de saco. Ocho Ləwiyyim suben a las gradas y claman a **YHWH**. Shəvanyāh es el cuarto (*Nehemías* 9:4).
+Shəvanyāh es un hombre de [[Lewi|Léwī]], de la tribu que sirve en el templo. Vive en [[Yerushalayim|Yəřūshālayim]] en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. El vigésimo cuarto día del séptimo mes, el pueblo ayuna, vestido de tela de saco. Ocho [[Lewi|Ləwiyyim]] suben a las gradas y claman a **YHWH**. Shəvanyāh es el cuarto (*Nehemías* 9:4).
 
-Justo después, ocho Ləwiyyim dicen a la multitud que se levante para bendecir a **YHWH**. No todos son los mismos. Shəvanyāh, en cambio, está en los dos grupos, penúltimo esta vez, delante de [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Nehemías* 9:5).
+Justo después, ocho [[Lewi|Ləwiyyim]] dicen a la multitud que se levante para bendecir a **YHWH**. No todos son los mismos. Shəvanyāh, en cambio, está en los dos grupos, penúltimo esta vez, delante de [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Nehemías* 9:5).
 
 ## Una promesa por escrito
 
-Al final de la oración, se escribe un compromiso. Jefes, Ləwiyyim y **kohănīm** ponen en él su sello, que vale como firma. El nombre de Shəvanyāh viene justo después de los tres Ləwiyyim del principio, delante de [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemías* 10:11 (10:10)).
+Al final de la oración, se escribe un compromiso. Jefes, [[Lewi|Ləwiyyim]] y **kohănīm** ponen en él su sello, que vale como firma. El nombre de Shəvanyāh viene justo después de los tres [[Lewi|Ləwiyyim]] del principio, delante de [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemías* 10:11 (10:10)).
 
-Tres hombres llamados Shəvanyāh sellan este documento: este, [[Shevanyah-Lewi-nomme-apres-Shereveyah|otro hombre de Léwī]] y [[Shevanyah-kohen-chef-de-famille|un **kohén**]].
+Tres hombres llamados Shəvanyāh sellan este documento: este, [[Shevanyah-Lewi-nomme-apres-Shereveyah|otro hombre de Léwī]] y [[Shevanyah-kohen-chef-de-famille|un kohén]].
 
 ## El mismo nombre
 

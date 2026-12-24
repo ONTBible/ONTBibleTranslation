@@ -10,13 +10,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
-(*ʿAnthothiyyāh* / עַנְתֹתִיָּה). No se sabe con exactitud qué significa este nombre. Se parece al de una ciudad, ʿĂnāthōth.
+(*ʿAnthothiyyāh* / עַנְתֹתִיָּה). No se sabe con exactitud qué significa este nombre. Se parece al de una ciudad, [[ʿAnatot|ʿĂnāthōth]].
 
 ## ¿El nombre de una ciudad de Binyāmin?
 
-ʿĂnāthōth está muy cerca de Yəřūshālayim, en la tierra de Binyāmin. De allí vendrá el **nāvīʾ** Yiřməyāhū, enviado a llevar la palabra de Dios (*Jeremías* 1:1). ʿAnthothiyyāh es de la misma tribu: es el noveno hijo de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:24). Su nombre conserva quizá el de la ciudad. El texto no dice que su familia viviera allí; la sitúa en Yəřūshālayim.
+[[ʿAnatot|ʿĂnāthōth]] está muy cerca de [[Yerushalayim|Yəřūshālayim]], en la tierra de [[Binyamin|Binyāmin]]. De allí vendrá el **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], enviado a llevar la palabra de Dios (*Jeremías* 1:1). ʿAnthothiyyāh es de la misma tribu: es el noveno hijo de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:24). Su nombre conserva quizá el de la ciudad. El texto no dice que su familia viviera allí; la sitúa en [[Yerushalayim|Yəřūshālayim]].
 
 ## Ver también
 

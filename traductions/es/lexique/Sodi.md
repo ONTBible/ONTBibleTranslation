@@ -4,7 +4,7 @@
 
 *so-DI* — el acento va en *DI*.
 
-## El shém
+## El **Shém**
 
 (*Sōdī* / סוֹדִי). El nombre viene de *sōd*: el pequeño círculo donde se habla en confianza, y lo que allí se dice.
 
@@ -12,7 +12,7 @@
 
 En el libro de *Job*, estas mismas letras significan «mi círculo de íntimos». Job se queja de que todos esos allegados lo detestan (*Job* 19:19).
 
-El hombre que lo lleva es de la tribu de [[Zevulun|Zəvūlun]]. Solo se lo cita una vez, como padre de [[Gaddiʾel|Gaddīʾél]], en la lista de los doce exploradores de Kənaʿan (*Números* 13:10). Nadie más se llama así en la Biblia.
+El hombre que lo lleva es de la tribu de [[Zevulun|Zəvūlun]]. Solo se lo cita una vez, como padre de [[Gaddiʾel|Gaddīʾél]], en la lista de los doce exploradores de [[Kenaʿan|Kənaʿan]] (*Números* 13:10). Nadie más se llama así en la Biblia.
 
 ## Ver también
 

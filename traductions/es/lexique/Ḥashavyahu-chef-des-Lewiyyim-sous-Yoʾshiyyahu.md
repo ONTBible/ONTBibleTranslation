@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) significa «Yāhū ha tenido en cuenta». Yāhū es una forma corta de **YHWH**.
 
 ## Cinco mil animales
 
-Ḥăshavyāhū es uno de los seis jefes de los Ləwiyyim que dan animales para la fiesta de *pèsaḥ*. ==Ofrecen cinco mil de ganado menor, y quinientos de ganado mayor== (*2 Crónicas* 35:9). Es casi el doble que los jefes del Templo. Esos animales son para los Ləwiyyim, que tendrán mucho que hacer ese día: quitan las pieles, asan la carne y se la llevan corriendo a todo el pueblo (*2 Crónicas* 35:11-13).
+Ḥăshavyāhū es uno de los seis jefes de los [[Lewi|Ləwiyyim]] que dan animales para la fiesta de *pèsaḥ*. ==Ofrecen cinco mil de ganado menor, y quinientos de ganado mayor== (*2 Crónicas* 35:9). Es casi el doble que los jefes del Templo. Esos animales son para los [[Lewi|Ləwiyyim]], que tendrán mucho que hacer ese día: quitan las pieles, asan la carne y se la llevan corriendo a todo el pueblo (*2 Crónicas* 35:11-13).
 
 ## El mismo nombre
 

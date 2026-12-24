@@ -8,13 +8,13 @@
 - *tse*: una *e* brevísima, casi comida.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tsəřī* / צְרִי) se escribe como una palabra hebrea que significa «bálsamo», la resina perfumada que se pone en las heridas.
 
 ## ¿Tsəřī o Yitsřī?
 
-Es el segundo hijo de [[Yedutun|Yədūthūn]], el que toca la lira (*1 Crónicas* 25:3). Su nombre tiene solo tres letras en hebreo. Ocho versículos más adelante tiene una más. En efecto, el cuarto turno de canto le toca a Yitsřī, con sus hijos y sus hermanos, doce en total (*1 Crónicas* 25:11). Probablemente se trata del mismo hombre: ningún otro hijo de Yədūthūn corresponde. El texto no dice cuál de las dos formas es la buena.
+Es el segundo hijo de [[Yedutun|Yədūthūn]], el que toca la lira (*1 Crónicas* 25:3). Su nombre tiene solo tres letras en hebreo. Ocho versículos más adelante tiene una más. En efecto, el cuarto turno de canto le toca a Yitsřī, con sus hijos y sus hermanos, doce en total (*1 Crónicas* 25:11). Probablemente se trata del mismo hombre: ningún otro hijo de [[Yedutun|Yədūthūn]] corresponde. El texto no dice cuál de las dos formas es la buena.
 
 ## Ver también
 

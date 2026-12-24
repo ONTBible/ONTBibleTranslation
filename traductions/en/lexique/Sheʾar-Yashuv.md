@@ -11,17 +11,17 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Shəʾāř Yāshūv* / שְׁאָר יָשׁוּב) is a short sentence: “a remnant will return”.
 
 ## The child beside the channel
 
-Two kings are marching against Yəřūshālayim. The **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] and his people tremble “*like the trees of the forest before the wind*” (*Isaiah* 7:2).
+Two kings are marching against [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] and his people tremble “*like the trees of the forest before the wind*” (*Isaiah* 7:2).
 
 **YHWH** sends [[Yeshaʿyahu|Yəshaʿyāhū]] to meet him, at the end of the channel of the upper pool, on the road to the field where cloth is washed. He is precise: “*you, and Shəʾāř Yāshūv your son*”. The child says nothing, and the text does not explain why he must come.
 
-His name comes back later as an announcement: “*A remnant will return, a remnant of Yaʿăqov*” (*Isaiah* 10:21).
+His name comes back later as an announcement: “*A remnant will return, a remnant of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*” (*Isaiah* 10:21).
 
 ## See also
 

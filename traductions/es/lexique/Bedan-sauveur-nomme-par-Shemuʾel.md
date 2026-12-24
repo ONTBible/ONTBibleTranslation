@@ -7,7 +7,7 @@
 - *be*: una *e* brevísima, casi comida.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Bədān* / בְּדָן). No se sabe qué significa este nombre.
 

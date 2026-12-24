@@ -6,15 +6,15 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Baʿălīs* / בַּעֲלִיס). We do not know what this name means.
 
 ## A neighbor king behind a murder
 
-Baʿălīs is the **mèlèkh** of the sons of ʿAmmōn, east of the Yařdén. Troop commanders come to warn the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]: “*Do you really know that Baʿălīs has sent [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] to kill you?*” (*Jeremiah* 40:14).
+Baʿălīs is the **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]], east of the [[Yarden|Yařdén]]. Troop commanders come to warn the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]: “*Do you really know that Baʿălīs has sent [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] to kill you?*” (*Jeremiah* 40:14).
 
-Gədalyāhū does not believe them, and he is assassinated. The murderer then takes refuge with the sons of ʿAmmōn, which fits the accusation. The text does not say what Baʿălīs hoped to gain from it.
+[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] does not believe them, and he is assassinated. The murderer then takes refuge with the sons of [[ʿAmmon|ʿAmmōn]], which fits the accusation. The text does not say what Baʿălīs hoped to gain from it.
 
 ## How we know this
 

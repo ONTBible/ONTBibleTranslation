@@ -4,17 +4,17 @@
 
 *ma-GOG* — el acento va en *GOG*.
 
-## El shém
+## El **Shém**
 
 (*Māgōg* / מָגוֹג) es un pueblo del septentrión. ==¿Cuál? No se sabe.==
 
-En el siglo I, Flavio Josefo veía en él a los escitas, unos jinetes de las estepas. Muchos estudiosos miran más bien hacia Lidia, al occidente de Anatolia. Uno de sus reyes se llamaba Giges, *Gugu* en asirio, y ese nombre se parece al de Gōg. *Māgōg* sería entonces «el país de Gōg». Ninguna de las dos ideas está probada.
+En el siglo I, Flavio Josefo veía en él a los escitas, unos jinetes de las estepas. Muchos estudiosos miran más bien hacia Lidia, al occidente de Anatolia. Uno de sus reyes se llamaba Giges, *Gugu* en asirio, y ese nombre se parece al de [[Gog-du-pays-de-Magog|Gōg]]. *Māgōg* sería entonces «el país de [[Gog-du-pays-de-Magog|Gōg]]». Ninguna de las dos ideas está probada.
 
 ## Un hijo, luego un ejército
 
 En la tabla de los pueblos, Māgōg es ==un nombre en una lista==. Es el segundo hijo de [[Yafet|Yèfèth]] (*Génesis* 10:2), y no se dice nada más de él, ni bueno ni malo.
 
-El nombre vuelve en *Yəḥèzqéʾl*, y todo cambia: «*vuelve tu rostro hacia Gōg, la tierra del Māgōg*» (*Ezequiel* 38:2). Gōg es un jefe. Sube desde el fondo del septentrión contra un país que vive tranquilo, con [[Gomer|Gomèř]] y [[Togarmah|Togařmāh]] entre sus tropas. Luego el fuego cae sobre el propio Māgōg (*Ezequiel* 39:6).
+El nombre vuelve en *Yəḥèzqéʾl*, y todo cambia: «*vuelve tu rostro hacia [[Gog-du-pays-de-Magog|Gōg]], la tierra del Māgōg*» (*Ezequiel* 38:2). [[Gog-du-pays-de-Magog|Gōg]] es un jefe. Sube desde el fondo del septentrión contra un país que vive tranquilo, con [[Gomer|Gomèř]] y [[Togarmah|Togařmāh]] entre sus tropas. Luego el fuego cae sobre el propio Māgōg (*Ezequiel* 39:6).
 
 ==No leas la lista a través de la visión.== Cuando la tabla de los pueblos nombra a Māgōg, todavía no habla de guerra. Presenta a una familia.
 

@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Ḥobabish* / חובבש) — a name that is not Hebrew. To understand where it comes from, we have to go very far to the east.
 
 ## A giant from another story
 
-In the epic of [[Gilgamesh]], the great story of Mesopotamia, a terrible being guards the Forest of Cedars. His name is ==Humbaba==. Gilgamesh and his friend set out to fight him, and they kill him.
+In the epic of [[Gilgamesh]], the great story of Mesopotamia, a terrible being guards the Forest of Cedars. His name is ==Humbaba==. [[Gilgamesh]] and his friend set out to fight him, and they kill him.
 
-Centuries later, at Qumran, near the Salt Sea, people read an Aramaic book about the giants from before the waters. And in this book, beside Gilgamesh, there is a ==Ḥobabish==. Some scholars think that ==he is the same one==.
+Centuries later, at Qumran, near the Salt Sea, people read an Aramaic book about the giants from before the waters. And in this book, beside [[Gilgamesh]], there is a ==Ḥobabish==. Some scholars think that ==he is the same one==.
 
 The name shifted along the way. One fragment writes it with a *sh* at the end, another with an *s*. Later still, among the disciples of Mani, it becomes *Hōbābīsh*.
 

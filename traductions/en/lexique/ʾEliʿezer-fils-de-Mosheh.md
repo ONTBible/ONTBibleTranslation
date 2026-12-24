@@ -8,21 +8,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר). The name means “**ʾÉl** is help”. His father explains this choice: “*The **ʾĔlohīm** of my father is my help, and he delivered me from the sword of Pařʿoh*” (*Exodus* 18:4).
+(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר). The name means “**ʾÉl** is help”. His father explains this choice: “*The **ʾĔlohīm** of my father is my help, and he delivered me from the sword of [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]*” (*Exodus* 18:4).
 
 ## The son who is named later
 
-When [[Mosheh|Moshèh]] leaves Midyān for Mitsřayim, he puts his sons on the donkey (*Exodus* 4:20). At that point we know only one of them, Géřəshom. The name of the second appears only much later, in the desert, when his grandfather Yithřō brings him to Moshèh with his mother [[Tsipporah|Tsippořāh]].
+When [[Mosheh|Moshèh]] leaves [[Midyan|Midyān]] for [[Mitsrayim|Mitsřayim]], he puts his sons on the donkey (*Exodus* 4:20). At that point we know only one of them, [[Gereshom-fils-de-Mosheh|Géřəshom]]. The name of the second appears only much later, in the desert, when his grandfather [[Yitro|Yithřō]] brings him to [[Mosheh|Moshèh]] with his mother [[Tsipporah|Tsippořāh]].
 
-The eldest carries in his name the memory of exile. The second carries that of the successful escape: Pařʿoh wanted to kill Moshèh, and he failed.
+The eldest carries in his name the memory of exile. The second carries that of the successful escape: [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] wanted to kill [[Mosheh|Moshèh]], and he failed.
 
 ## A single son, a crowd of descendants
 
-ʾĔlīʿèzèř has only one son, [[Reḥavyah|Řəḥavyāh]]. But “*the sons of Řəḥavyāh were very numerous*” (*1 Chronicles* 23:17).
+ʾĔlīʿèzèř has only one son, [[Reḥavyah|Řəḥavyāh]]. But “*the sons of [[Reḥavyah|Řəḥavyāh]] were very numerous*” (*1 Chronicles* 23:17).
 
-In the time of Dāwid, one of them, [[Shelomot-fils-de-Zikhri|Shəlomōth]], guards a special treasure with his brothers. It is the spoils of war that Dāwid and his commanders set aside for the house of **YHWH** (*1 Chronicles* 26:25-27).
+In the time of [[Dawid|Dāwid]], one of them, [[Shelomot-fils-de-Zikhri|Shəlomōth]], guards a special treasure with his brothers. It is the spoils of war that [[Dawid|Dāwid]] and his commanders set aside for the house of **YHWH** (*1 Chronicles* 26:25-27).
 
 ## See also
 

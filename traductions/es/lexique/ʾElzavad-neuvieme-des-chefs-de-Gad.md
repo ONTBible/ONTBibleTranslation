@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlzāvād* / אֶלְזָבָד) significa «Dios ha dado», Dios ha hecho un regalo.
 
@@ -16,7 +16,7 @@
 
 Con [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān]], el octavo, ʾÈlzāvād ocupa un versículo de dos nombres y dos cifras (*1 Crónicas* 12:13 (12:12)). Así presenta el texto a toda la tropa: parece un oficial que pasa lista. Un nombre, un número, el siguiente.
 
-Es de Gād. Yaʿăqov había dicho de esta tribu: «*Gād, una banda lo ataca, y él la ataca en el talón*» (*Génesis* 49:19). Sus hombres están acostumbrados a combatir.
+Es de [[Gad-fils-de-Yaʿaqov|Gād]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] había dicho de esta tribu: «[[Gad-fils-de-Yaʿaqov|Gād]]*, una banda lo ataca, y él la ataca en el talón*» (*Génesis* 49:19). Sus hombres están acostumbrados a combatir.
 
 ## El mismo nombre
 

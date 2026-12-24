@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʿŌvéd* / עוֹבֵד) means “the one who serves”.
 
 ## The name of Dāwid's grandfather
 
-When Řūth gives birth to a son, at Béth Lèḥèm, the neighbor women call him [[ʿOved|ʿŌvéd]] (*Ruth* 4:17). This child will be the grandfather of Dāwid.
+When [[Rut|Řūth]] gives birth to a son, at [[Beit-Leḥem|Béth Lèḥèm]], the neighbor women call him [[ʿOved|ʿŌvéd]] (*Ruth* 4:17). This child will be the grandfather of [[Dawid|Dāwid]].
 
-Years later, another ʿŌvéd is one of the king's strong men. His name is the last but one in the list (*1 Chronicles* 11:47). Nothing says that he is from the same family. But each time someone called him, Dāwid heard the name of his grandfather.
+Years later, another ʿŌvéd is one of the king's strong men. His name is the last but one in the list (*1 Chronicles* 11:47). Nothing says that he is from the same family. But each time someone called him, [[Dawid|Dāwid]] heard the name of his grandfather.
 
 ## The same name
 

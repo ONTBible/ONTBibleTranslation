@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yālōn* / יָלוֹן). We do not know exactly what this name means. It brings to mind the verb *lūn*, to spend the night somewhere.
 
 ## The last son of ʿÈzřāh
 
-Yālōn closes the list of the four sons of [[ʿEzrah|ʿÈzřāh]], after Yèthèř, Mèřèd and [[ʿEfer-fils-de-ʿEzrah|ʿÉfèř]] (*1 Chronicles* 4:17). The sentence turns at once: “*and she conceived*”. Who is she? The text seems to have lost a few words at this place, right after the name of Yālōn. If his story went on, it has not come down to us.
+Yālōn closes the list of the four sons of [[ʿEzrah|ʿÈzřāh]], after [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[Mered|Mèřèd]] and [[ʿEfer-fils-de-ʿEzrah|ʿÉfèř]] (*1 Chronicles* 4:17). The sentence turns at once: “*and she conceived*”. Who is she? The text seems to have lost a few words at this place, right after the name of Yālōn. If his story went on, it has not come down to us.
 
 ## See also
 

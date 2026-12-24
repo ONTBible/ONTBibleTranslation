@@ -8,41 +8,41 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). Es un título, el de los reyes de Mitsřayim. El texto lo emplea como un nombre y no da nunca el verdadero nombre de este rey.
+(*Pařʿoh* / פַּרְעֹה). Es un título, el de los reyes de [[Mitsrayim|Mitsřayim]]. El texto lo emplea como un nombre y no da nunca el verdadero nombre de este rey.
 
 ## Una fiesta de cumpleaños
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]], vendido por sus hermanos, es esclavo y luego prisionero en Mitsřayim. Dos grandes servidores de Pařʿoh se reúnen con él en la cárcel: el que le sirve de beber, y el que hace su pan. El rey se ha enfadado con ellos (*Génesis* 40:2).
+[[Yosef-fils-de-Yaʿaqov|Yōséf]], vendido por sus hermanos, es esclavo y luego prisionero en [[Mitsrayim|Mitsřayim]]. Dos grandes servidores de Pařʿoh se reúnen con él en la cárcel: el que le sirve de beber, y el que hace su pan. El rey se ha enfadado con ellos (*Génesis* 40:2).
 
-Una noche, cada uno de los dos tiene un sueño. Tres días más tarde, es el cumpleaños de Pařʿoh. Ofrece una comida a todos sus servidores. Ese día, devuelve su puesto al primero y hace colgar al segundo (*Génesis* 40:20-22). Yōséf se lo había anunciado, al explicarles sus sueños.
+Una noche, cada uno de los dos tiene un sueño. Tres días más tarde, es el cumpleaños de Pařʿoh. Ofrece una comida a todos sus servidores. Ese día, devuelve su puesto al primero y hace colgar al segundo (*Génesis* 40:20-22). [[Yosef-fils-de-Yaʿaqov|Yōséf]] se lo había anunciado, al explicarles sus sueños.
 
 ## Las vacas y las espigas
 
 Pasan dos años. Pařʿoh sueña que está a la orilla del río. Siete vacas bellas y gordas salen de él, luego siete vacas feas y flacas, que se las comen. Se despierta, se vuelve a dormir. Siete espigas llenas son tragadas por siete espigas resecas.
 
-Por la mañana, «*su **řūaḥ** estaba agitada*» (*Génesis* 41:8). Convoca a todos los adivinos y a todos los sabios de Mitsřayim. Ninguno puede responderle. Entonces el hombre que le sirve de beber se acuerda de Yōséf.
+Por la mañana, «*su **řūaḥ** estaba agitada*» (*Génesis* 41:8). Convoca a todos los adivinos y a todos los sabios de [[Mitsrayim|Mitsřayim]]. Ninguno puede responderle. Entonces el hombre que le sirve de beber se acuerda de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
-Lo sacan de la cárcel, lo afeitan, le cambian la ropa. Pařʿoh le dice lo que ha oído de él. Yōséf responde que eso no viene de él: es **ʾĔlohīm** quien hablará para el **shālōm** de Pařʿoh (*Génesis* 41:16). Los dos sueños son uno solo. Habrá siete años de abundancia, luego siete años de hambre.
+Lo sacan de la cárcel, lo afeitan, le cambian la ropa. Pařʿoh le dice lo que ha oído de él. [[Yosef-fils-de-Yaʿaqov|Yōséf]] responde que eso no viene de él: es **ʾĔlohīm** quien hablará para el **shālōm** de Pařʿoh (*Génesis* 41:16). Los dos sueños son uno solo. Habrá siete años de abundancia, luego siete años de hambre.
 
 ## El anillo en el dedo
 
-Yōséf aconseja guardar grano. Pařʿoh pregunta a sus servidores: «*¿Encontraremos a un hombre como este, que tenga en él la **řūaḥ** de **ʾĔlohīm**?*» (*Génesis* 41:38).
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] aconseja guardar grano. Pařʿoh pregunta a sus servidores: «*¿Encontraremos a un hombre como este, que tenga en él la **řūaḥ** de **ʾĔlohīm**?*» (*Génesis* 41:38).
 
-==Se quita su anillo y lo pone en la mano de Yōséf.== Lo viste de lino fino, le pone un collar de oro, le da un nuevo nombre y una **ʾishshāh**. Solo guarda para sí el trono (*Génesis* 41:40). El prisionero de la mañana gobierna todo el país. Cuando llega el hambre y el pueblo clama, Pařʿoh solo tiene una respuesta: «*Vayan a Yōséf*» (*Génesis* 41:55).
+==Se quita su anillo y lo pone en la mano de [[Yosef-fils-de-Yaʿaqov|Yōséf]].== Lo viste de lino fino, le pone un collar de oro, le da un nuevo nombre y una **ʾishshāh**. Solo guarda para sí el trono (*Génesis* 41:40). El prisionero de la mañana gobierna todo el país. Cuando llega el hambre y el pueblo clama, Pařʿoh solo tiene una respuesta: «*Vayan a [[Yosef-fils-de-Yaʿaqov|Yōséf]]*» (*Génesis* 41:55).
 
 ## Un anciano ante el rey
 
-Pařʿoh se entera de que los hermanos de Yōséf están allí, y se alegra. Les envía carros para traer a su padre (*Génesis* 45:16-19).
+Pařʿoh se entera de que los hermanos de [[Yosef-fils-de-Yaʿaqov|Yōséf]] están allí, y se alegra. Les envía carros para traer a su padre (*Génesis* 45:16-19).
 
-Yaʿăqov entra ante él y lo bendice. El rey solo tiene una pregunta: «*¿Cuántos son los días de los años de tu vida?*» Ciento treinta años, dice Yaʿăqov, días «*pocos y malos*» (*Génesis* 47:8-9). Lo bendice otra vez, y sale. La familia recibe buenas tierras. A la muerte de Yaʿăqov, Pařʿoh dejará a Yōséf ir a enterrarlo a Kənaʿan (*Génesis* 50:6).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] entra ante él y lo bendice. El rey solo tiene una pregunta: «*¿Cuántos son los días de los años de tu vida?*» Ciento treinta años, dice [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], días «*pocos y malos*» (*Génesis* 47:8-9). Lo bendice otra vez, y sale. La familia recibe buenas tierras. A la muerte de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], Pařʿoh dejará a [[Yosef-fils-de-Yaʿaqov|Yōséf]] ir a enterrarlo a [[Kenaʿan|Kənaʿan]] (*Génesis* 50:6).
 
 ## Toda la tierra para Pařʿoh
 
-El hambre dura. Para tener pan, la gente de Mitsřayim da su dinero, luego sus animales, luego sus campos. Yōséf lo compra todo para el rey. En adelante, un quinto de las cosechas irá a Pařʿoh (*Génesis* 47:24). Solo los **kohănīm** conservan su tierra.
+El hambre dura. Para tener pan, la gente de [[Mitsrayim|Mitsřayim]] da su dinero, luego sus animales, luego sus campos. [[Yosef-fils-de-Yaʿaqov|Yōséf]] lo compra todo para el rey. En adelante, un quinto de las cosechas irá a Pařʿoh (*Génesis* 47:24). Solo los **kohănīm** conservan su tierra.
 
-Más tarde se levantará en Mitsřayim otro **mèlèkh**, «*que no había conocido a Yōséf*» (*Éxodo* 1:8).
+Más tarde se levantará en [[Mitsrayim|Mitsřayim]] otro **mèlèkh**, «*que no había conocido a [[Yosef-fils-de-Yaʿaqov|Yōséf]]*» (*Éxodo* 1:8).
 
 ## El mismo nombre
 

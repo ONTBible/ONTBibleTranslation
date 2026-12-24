@@ -7,25 +7,26 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) means “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**.
 
 ## The eighth
 
-The troop of Gād knows how to fight with two heavy weapons, the large shield and the spear (*1 Chronicles* 12:9 (12:8)). The people of Binyāmin had the bow and the sling. Dāwid now has what he needs to strike from far and from near.
+The troop of [[Gad-fils-de-Yaʿaqov|Gād]] knows how to fight with two heavy weapons, the large shield and the spear (*1 Chronicles* 12:9 (12:8)). The people of [[Binyamin|Binyāmin]] had the bow and the sling. [[Dawid|Dāwid]] now has what he needs to strike from far and from near.
 
-Yōḥānān is “*the eighth*” of the commanders of Gād, before [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]] (*1 Chronicles* 12:13 (12:12)). An archer of Binyāmin was also called [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]]. In the camp, people had to tell them apart somehow.
+Yōḥānān is “*the eighth*” of the commanders of [[Gad-fils-de-Yaʿaqov|Gād]], before [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]] (*1 Chronicles* 12:13 (12:12)). An archer of [[Binyamin|Binyāmin]] was also called [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]]. In the camp, people had to tell them apart somehow.
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]

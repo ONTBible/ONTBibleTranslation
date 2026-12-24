@@ -10,7 +10,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) means “attentive, considerate”. It comes from *ḥāshav*, to think.
 
@@ -18,7 +18,7 @@
 
 Ḥashshūv is the thirty-second of the leaders of the people, beside [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemiah* 10:24 (10:23)).
 
-Two men named Ḥashshūv worked on the wall. [[Ḥashshuv-fils-de-Paḥat-Moʾav|One]], of the family of Paḥath Mōʾāv, also repaired the Tower of the Ovens (*Nehemiah* 3:11). [[Ḥashshuv-voisin-de-Binyamin|The other]], with Binyāmin, repaired the wall in front of their house (*Nehemiah* 3:23). The leader in the document is perhaps one of the two. The text gives no father that would let us check.
+Two men named Ḥashshūv worked on the wall. [[Ḥashshuv-fils-de-Paḥat-Moʾav|One]], of the family of [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], also repaired the Tower of the Ovens (*Nehemiah* 3:11). [[Ḥashshuv-voisin-de-Binyamin|The other]], with [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], repaired the wall in front of their house (*Nehemiah* 3:23). The leader in the document is perhaps one of the two. The text gives no father that would let us check.
 
 ## The same name
 

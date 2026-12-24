@@ -7,15 +7,15 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-(*Kūshī* / כּוּשִׁי) means “man of Kūsh”, the country that lies south of Mitsřayim.
+(*Kūshī* / כּוּשִׁי) means “man of [[Koush|Kūsh]]”, the country that lies south of [[Mitsrayim|Mitsřayim]].
 
 ## Three generations in one sentence
 
-The high officials of the **mèlèkh** Yəhōyāqīm send a man to fetch Bāřūkh. This man is [[Yehudi|Yəhūdī]], “*son of Nəthanyāhū, son of Shèlèmyāhū, son of Kūshī*” (*Jeremiah* 36:14). It is rare to go back so far for a mere messenger.
+The high officials of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] send a man to fetch [[Barukh|Bāřūkh]]. This man is [[Yehudi|Yəhūdī]], “*son of [[Netanyahu-pere-de-Yehudi|Nəthanyāhū]], son of [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], son of Kūshī*” (*Jeremiah* 36:14). It is rare to go back so far for a mere messenger.
 
-Did Kūshī really come from Kūsh, or did he only bear this name? We cannot know. The father of the **nāvīʾ** Tsəfanyāh was called Kūshī too, and nothing connects the two men.
+Did Kūshī really come from [[Koush|Kūsh]], or did he only bear this name? We cannot know. The father of the **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] was called Kūshī too, and nothing connects the two men.
 
 ## See also
 

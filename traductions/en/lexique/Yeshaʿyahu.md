@@ -10,7 +10,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yəshaʿyāhū* / יְשַׁעְיָהוּ) — *yèshaʿ* and *Yāhū*. *Yèshaʿ* is ==deliverance==: a man is cornered, pressed on every side, and someone pulls him out. So the name says: ==deliverance is from **YHWH**==.
 
@@ -20,7 +20,7 @@ It is the root of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], of [[Hōshéaʿ]] and
 
 ## The nāvīʾ of four kings
 
-He is ==a **nāvīʾ** of [[Yerushalayim|Yəřūshālayim]]==, in the time of four kings of [[Yehudah|Yəhūdāh]]: [[ʿUzziyyāhū]], Yōthām, [[ʾĀḥāz]] and [[Ḥizqiyyāhū]] (*Isaiah* 1:1). It is the 8th century BCE, the hour when [[ʾAssur|ʾAshshūř]] swallows the small kingdoms one by one.
+He is ==a **nāvīʾ** of [[Yerushalayim|Yəřūshālayim]]==, in the time of four kings of [[Yehudah|Yəhūdāh]]: [[ʿUzziyyāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾĀḥāz]] and [[Ḥizqiyyāhū]] (*Isaiah* 1:1). It is the 8th century BCE, the hour when [[ʾAssur|ʾAshshūř]] swallows the small kingdoms one by one.
 
 ### The year the king dies
 
@@ -36,13 +36,13 @@ He does not only speak: ==his house speaks==. His wife is called *ha-nəvīʾāh
 
 He says so himself: “*I and the children whom* **YHWH** *has given me, we are signs*” (*Isaiah* 8:18). And for three years he walks naked and barefoot, ==a living sign== against [[Mitsřayim]] and [[Koush|Kūsh]] (*Isaiah* 20:3).
 
-When the army of [[ʾAssur|ʾAshshūř]] surrounds the city, King [[Ḥizqiyyāhū]] tears his clothes and sends for Yəshaʿyāhū (*2 Kings* 19:2). The answer comes: the city will not be taken. It is not.
+When the army of [[ʾAssur|ʾAshshūř]] surrounds the city, King [[Ḥizqiyyāhū]] tears his clothes and sends men to Yəshaʿyāhū (*2 Kings* 19:2). The answer comes: the city will not be taken. It is not.
 
 ## The book that bears this name
 
 *Yəshaʿyāhū*, which the ONT places in the **Nəvīʾīm** — after [[Yirmeyahu|Yiřməyāhū]] and [[Yeḥezqeʾl|Yəḥèzqéʾl]], so as to end on consolation. That is where we read of the six capacities of the **řūaḥ** of **YHWH**, which rest on the promised king: **ḥokhmāh** and **bīnāh**, **ʿétsāh** and **gəvūřāh**, **daʿath** and **yiřʾāh** (*Isaiah* 11:2-3).
 
-And it is his scroll that is handed to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in the assembly of [[Natsrat|Nātsəřath]]. He unrolls it and reads: *the* **řūaḥ** *is upon me… to announce* (*lə-vasséř* / לְבַשֵּׂר) *to the* **ʿănāwīm** — the verb of the **məvasséř** (*Luke* 4:17-21; *Isaiah* 61:1). ==A man named after deliverance reads the scroll of a man named after deliverance.== Lūqās does not point it out.
+And it is his scroll that is handed to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in the assembly of [[Natsrat|Nātsəřath]]. He unrolls it and reads: *the* **řūaḥ** *is upon me… to announce* (*lə-vasséř* / לְבַשֵּׂר) *to the* **ʿănāwīm** — the verb of the **məvasséř** (*Luke* 4:17-21; *Isaiah* 61:1). ==A man named after deliverance reads the scroll of a man named after deliverance.== [[Loukas|Lūqās]] does not point it out.
 
 We have this book in a copy older than our era. The great scroll found in 1947 in a cave at Qumrân was copied around the year 125 BCE: fifty-four columns, all sixty-six chapters, with almost nothing missing.
 
@@ -50,7 +50,7 @@ We have this book in a copy older than our era. The great scroll found in 1947 i
 
 Ben Sira, who writes in Hebrew in the 2nd century BCE, says that he ==saw the end== and comforted those who wept in [[Tsiyyōn]] (*Sirach* 48:24).
 
-An ancient tradition has it that he died sawn in two, under King Mənashshèh. The *ʾIggèřèth hā-ʿIvřīm* counts among the faithful men who were “*sawn*”, without naming them (*Hebrews* 11:37). ==The Hebrew Bible does not tell of his death.==
+An ancient tradition has it that he died sawn in two, under King [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]. The *ʾIggèřèth hā-ʿIvřīm* counts among the faithful men who were “*sawn*”, without naming them (*Hebrews* 11:37). ==The Hebrew Bible does not tell of his death.==
 
 ## See also
 

@@ -9,13 +9,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Pāřūaḥ* / פָּרוּחַ). El nombre significa «florido». Viene del verbo *pāřaḥ*, brotar, florecer.
 
 ## Un padre en Yissākhāř
 
-Pāřūaḥ aparece en un solo versículo. Su hijo [[Yehoshafat-fils-de-Paruaḥ|Yəhōshāfāt]] es el administrador de [[Shelomoh|Shəlomoh]] para la tribu de Yissākhāř (*1 Reyes* 4:17). La familia era quizá de esa tribu, pero no está escrito. El nombre del padre sirve sobre todo para reconocer al hijo, porque otro Yəhōshāfāt servía en la misma corte.
+Pāřūaḥ aparece en un solo versículo. Su hijo [[Yehoshafat-fils-de-Paruaḥ|Yəhōshāfāt]] es el administrador de [[Shelomoh|Shəlomoh]] para la tribu de [[Yissakhar|Yissākhāř]] (*1 Reyes* 4:17). La familia era quizá de esa tribu, pero no está escrito. El nombre del padre sirve sobre todo para reconocer al hijo, porque otro [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] servía en la misma corte.
 
 ## Ver también
 

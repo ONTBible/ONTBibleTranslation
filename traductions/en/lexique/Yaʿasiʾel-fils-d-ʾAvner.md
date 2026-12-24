@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yaʿăsīʾél* / יַעֲשִׂיאֵל) joins the verb *ʿāsāh*, to make, and **ʾÉl**, God: “God makes”.
 
 ## The son of the former enemy?
 
-Yaʿăsīʾél, “*son of ʾAvnéř*”, is the leader of the tribe of Binyāmin (*1 Chronicles* 27:21). One thinks at once of the great [[ʾAvner|ʾAvnéř]]. He was from this tribe, and he commanded Shāʾūl's army against Dāwid. In the end he made peace with him, then Yōʾāv killed him. If this is indeed his father, Dāwid gave an office to the son of his former opponent. The verse does not say.
+Yaʿăsīʾél, “*son of [[ʾAvner|ʾAvnéř]]*”, is the leader of the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 27:21). One thinks at once of the great [[ʾAvner|ʾAvnéř]]. He was from this tribe, and he commanded [[Shaʾul-fils-de-Qish|Shāʾūl]]'s army against [[Dawid|Dāwid]]. In the end he made peace with him, then [[Yoʾav|Yōʾāv]] killed him. If this is indeed his father, [[Dawid|Dāwid]] gave an office to the son of his former opponent. The verse does not say.
 
 ## See also
 

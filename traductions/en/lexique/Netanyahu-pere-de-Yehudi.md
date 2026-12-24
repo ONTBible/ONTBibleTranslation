@@ -10,15 +10,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanyāhū* / נְתַנְיָהוּ) means “Yāhū has given”. *Yāhū* is a short form of **YHWH**.
 
 ## The father of the reader
 
-Nəthanyāhū is the father of [[Yehudi|Yəhūdī]], the man who is sent to fetch the scroll of Yiřməyāhū, and who will read it before the **mèlèkh** while it is being burned.
+Nəthanyāhū is the father of [[Yehudi|Yəhūdī]], the man who is sent to fetch the scroll of [[Yirmeyahu|Yiřməyāhū]], and who will read it before the **mèlèkh** while it is being burned.
 
-The text also gives the name of his own father, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], and that of his grandfather, Kūshī (*Jeremiah* 36:14). The family must have been known at the palace. We know no more about it.
+The text also gives the name of his own father, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], and that of his grandfather, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jeremiah* 36:14). The family must have been known at the palace. We know no more about it.
 
 ## See also
 

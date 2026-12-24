@@ -8,7 +8,7 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pəlāʾyāh* / פְּלָאיָה) viene del verbo *pālāʾ*, que habla de lo que está aparte, de lo asombroso. El nombre dice que «Yāh ha distinguido» a alguien. Yāh es una forma corta de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Se nombra a trece hombres por haber hecho comprender la *tōřāh* al pueblo. Pəlāʾyāh es el decimotercero, justo después de [[Ḥanan-qui-explique-la-torah|Ḥānān]] (*Nehemías* 8:7). Ese día, la multitud vuelve a su casa a comer y beber con gran alegría, «*porque habían comprendido las palabras*» (*Nehemías* 8:12).
 
-Está también entre los Ləwiyyim que sellan el compromiso del pueblo. Ḥānān es otra vez su vecino, pero esta vez Pəlāʾyāh pasa delante (*Nehemías* 10:11 (10:10)).
+Está también entre los [[Lewi|Ləwiyyim]] que sellan el compromiso del pueblo. [[Ḥanan-qui-explique-la-torah|Ḥānān]] es otra vez su vecino, pero esta vez Pəlāʾyāh pasa delante (*Nehemías* 10:11 (10:10)).
 
 ## Cómo lo sabemos
 

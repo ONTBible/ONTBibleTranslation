@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂdoniyyāhū* / אֲדֹנִיָּהוּ) means “**YHWH** is my master”.
 
 ## Three names that look alike
 
-ʾĂdoniyyāhū is one of the nine men of [[Lewi-fils-de-Yaʿaqov|Léwī]] sent to teach in the cities of Yəhūdāh. Just after him come [[Toviyyahu|Tōviyyāhū]], then [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2 Chronicles* 17:8). The third name seems made of the first two. So some wonder whether it does not come from a copying mistake. ʾĂdoniyyāhū, for his part, bears the name of a son of Dāwid who had wanted to take the place of Shəlomoh (*1 Kings* 1:5).
+ʾĂdoniyyāhū is one of the nine men of [[Lewi|Léwī]] sent to teach in the cities of [[Yehudah|Yəhūdāh]]. Just after him come [[Toviyyahu|Tōviyyāhū]], then [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2 Chronicles* 17:8). The third name seems made of the first two. So some wonder whether it does not come from a copying mistake. ʾĂdoniyyāhū, for his part, bears the name of a son of [[Dawid|Dāwid]] who had wanted to take the place of [[Shelomoh|Shəlomoh]] (*1 Kings* 1:5).
 
 ## The same name
 

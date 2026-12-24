@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) significa «**YHWH** ha dado». *Yō* es una forma corta de **YHWH**.
 
 ## Guardián de los dones
 
-El nombre de Yōzāvād habla de don, y son dones lo que vigila: el grano, el vino y el aceite que el pueblo ha traído al Templo. Es el sexto de los diez hombres elegidos para eso bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Crónicas* 31:13). Rinde cuentas a [[Konanyahu|Kōnanyāhū]], el jefe de los almacenes. Unos cien años más tarde, otro [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] será jefe de los Ləwiyyim (*2 Crónicas* 35:9).
+El nombre de Yōzāvād habla de don, y son dones lo que vigila: el grano, el vino y el aceite que el pueblo ha traído al Templo. Es el sexto de los diez hombres elegidos para eso bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Crónicas* 31:13). Rinde cuentas a [[Konanyahu|Kōnanyāhū]], el jefe de los almacenes. Unos cien años más tarde, otro [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] será jefe de los [[Lewi|Ləwiyyim]] (*2 Crónicas* 35:9).
 
 ## El mismo nombre
 

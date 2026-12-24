@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Pənūʾél* / פְּנוּאֵל). El nombre significa «faz de Dios».
 
 ## El nombre que dio Yaʿăqov
 
-Yaʿăqov había llamado así a un lugar cerca del Yařdén, después de luchar allí toda una noche: «*he visto a* **ʾĔlohīm** *faz a faz*» (*Génesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] había llamado así a un lugar cerca del [[Yarden|Yařdén]], después de luchar allí toda una noche: «*he visto a* **ʾĔlohīm** *faz a faz*» (*Génesis* 32:31 (32:30)).
 
-Aquí es el nombre de un hombre, el último de los once hijos de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:25). Los antiguos escribas conservaron dos maneras de escribirlo, Pənīʾél y Pənūʾél. El relato de Yaʿăqov conoce también esas dos formas.
+Aquí es el nombre de un hombre, el último de los once hijos de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:25). Los antiguos escribas conservaron dos maneras de escribirlo, Pənīʾél y Pənūʾél. El relato de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] conoce también esas dos formas.
 
 ## Ver también
 

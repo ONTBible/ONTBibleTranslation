@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Ḥodèsh* / חֹדֶשׁ). It is an everyday word in Hebrew: the new moon, and the month that begins with it.
 
 ## The moon and the dawns
 
-[[Shaḥarayim|Shaḥăřayim]], whose name brings to mind the dawn, has as his **ʾishshāh** a woman who is called “new moon”. They are in the country of Mōʾāv. He sent away his two other wives before that.
+[[Shaḥarayim|Shaḥăřayim]], whose name brings to mind the dawn, has as his **ʾishshāh** a woman who is called “new moon”. They are in the country of [[Moʾav|Mōʾāv]]. He sent away his two other wives before that.
 
 Ḥodèsh gives birth to seven sons, from [[Yovav-fils-de-Shaḥarayim|Yōvāv]] to [[Mirmah|Miřmāh]] (*1 Chronicles* 8:9-10). The list adds that they are heads of families. Of the three wives, she is the one who has the most children. The text does not say which people she comes from.
 

@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ). The name means “Yāh has built”. *Yāhū* and *Yāh* are short forms of **YHWH**.
 
 ## Named twice with his son
 
-Bənāyāhū is the father of [[Pelatyahu|Pəlatyāhū]], one of the leaders of the people at Yəřūshālayim. His name opens and closes the same scene. The first time, his son is standing at the gate of the temple, with twenty-four other men (*Ezekiel* 11:1). The second time, his son falls dead (*Ezekiel* 11:13).
+Bənāyāhū is the father of [[Pelatyahu|Pəlatyāhū]], one of the leaders of the people at [[Yerushalayim|Yəřūshālayim]]. His name opens and closes the same scene. The first time, his son is standing at the gate of the temple, with twenty-four other men (*Ezekiel* 11:1). The second time, his son falls dead (*Ezekiel* 11:13).
 
 In this second verse, the name is written shorter: *Bənāyāh*. Of Bənāyāhū himself, nothing is told.
 

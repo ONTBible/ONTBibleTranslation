@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĀtéř* / אָטֵר): no se sabe con certeza qué significa este nombre. Viene quizá de un verbo que significa cerrar, atar.
 
 ## Una familia pequeña
 
-Hasta aquí, en la lista de la vuelta de Bāvèl, cada familia cuenta centenares o millares de hombres. La de ʾĀtéř solo tiene 98 (*Esdras* 2:16; *Nehemías* 7:21). El texto añade un nombre: «*los hijos de ʾĀtéř, de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*». Se trata probablemente de la rama de Ḥizqiyyāh, en la familia de ʾĀtéř. Otra familia de ʾĀtéř vuelve en el mismo momento, la [[ʾAter-le-portier|de los porteros]] (*Esdras* 2:42).
+Hasta aquí, en la lista de la vuelta de [[Bavel|Bāvèl]], cada familia cuenta centenares o millares de hombres. La de ʾĀtéř solo tiene 98 (*Esdras* 2:16; *Nehemías* 7:21). El texto añade un nombre: «*los hijos de ʾĀtéř, de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*». Se trata probablemente de la rama de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]], en la familia de ʾĀtéř. Otra familia de [[ʾAter-le-portier|ʾĀtéř]] vuelve en el mismo momento, la [[ʾAter-le-portier|de los porteros]] (*Esdras* 2:42).
 
 ## Ver también
 

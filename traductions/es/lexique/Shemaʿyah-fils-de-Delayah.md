@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
 
 ## Una advertencia pagada
 
-La muralla de Yəřūshālayim está casi terminada. Nəḥèmyāh, el gobernador, entra en casa de Shəmaʿyāh, que se queda encerrado allí. El texto no dice por qué. Shəmaʿyāh le propone que se escondan los dos en el fondo del templo: «*de noche vienen a matarte*» (*Nehemías* 6:10).
+La muralla de [[Yerushalayim|Yəřūshālayim]] está casi terminada. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el gobernador, entra en casa de Shəmaʿyāh, que se queda encerrado allí. El texto no dice por qué. Shəmaʿyāh le propone que se escondan los dos en el fondo del templo: «*de noche vienen a matarte*» (*Nehemías* 6:10).
 
-Nəḥèmyāh se niega. Un hombre como él no huye. Luego comprende: **ʾĔlohīm** no ha enviado a Shəmaʿyāh. ==Dos enemigos de la muralla, Tōviyyāh y Sanvallat, le pagaron para que le diera miedo== (*Nehemías* 6:12-13).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] se niega. Un hombre como él no huye. Luego comprende: **ʾĔlohīm** no ha enviado a Shəmaʿyāh. ==Dos enemigos de la muralla, [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] y [[Sanvallat]], le pagaron para que le diera miedo== (*Nehemías* 6:12-13).
 
 ## Ver también
 

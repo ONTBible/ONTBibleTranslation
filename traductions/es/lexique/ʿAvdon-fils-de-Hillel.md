@@ -8,17 +8,17 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). El nombre viene probablemente del verbo *ʿāvad*, servir.
 
 ## Setenta asnos
 
-ʿAvdōn juzga a Yisřāʾél ocho años, después de ʾÉlōn. Es de Piřʿāthōn, en el país de ʾÈfřayim (*Jueces* 12:13).
+ʿAvdōn juzga a [[Yisraʾel|Yisřāʾél]] ocho años, después de [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. Es de [[Pirʿaton|Piřʿāthōn]], en el país de [[ʾEfrayim|ʾÈfřayim]] (*Jueces* 12:13).
 
 ==Sus cuarenta hijos y sus treinta nietos tienen cada uno su montura: setenta asnillos== (*Jueces* 12:14). En un país donde se va a pie, es una señal de riqueza y de rango.
 
-Lo entierran en su tierra, en «*la montaña del ʿĂmāléqī*» (*Jueces* 12:15). ʿĂmāléq es un pueblo enemigo de Yisřāʾél, y el texto no explica ese nombre de lugar.
+Lo entierran en su tierra, en «*la montaña del [[ʿAmaleq|ʿĂmāléqī]]*» (*Jueces* 12:15). [[ʿAmaleq|ʿĂmāléq]] es un pueblo enemigo de [[Yisraʾel|Yisřāʾél]], y el texto no explica ese nombre de lugar.
 
 ## Ver también
 

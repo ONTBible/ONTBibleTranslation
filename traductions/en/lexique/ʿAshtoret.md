@@ -9,19 +9,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿAshtořèth* / עַשְׁתֹּרֶת) — Astarte, whom the whole Levant served: *ʿAshtart* at [[Tsīdon]] and at [[Tsoř]], *ʿAṯtart* at Ugarit, *Ishtar* in Mesopotamia. People asked her for love and fertility; at Ugarit, she was also a warrior and a huntress.
 
-At Tsīdon, in the time of the Persian kings, a queen still calls herself ==priestess of ʿAshtart, our lady==, on the sarcophagus of her son ʾÈshmūnʿāzāř; and both say that they built her a house.
+At [[Tsidon|Tsīdon]], in the time of the Persian kings, a queen still calls herself ==priestess of ʿAshtart, our lady==, on the sarcophagus of her son ʾÈshmūnʿāzāř; and both say that they built her a house.
 
 The Hebrew vowels are ==debated==. The name was pronounced *ʿAshtart* among the neighbors, and it is often thought that those who added the vowels gave it the vowels of *boshèth* (בֹּשֶׁת), shame — the same move as for [[Molèkh]]. The ONT does not decide.
 
 ## What the corpus does with it
 
-==The Hebrew of the text has no word for “goddess”.== When the text names ʿAshtořèth, it calls her *ʾĕlohé Tsīdonīm*, the **ʾĕlohīm** of the Tsīdonīm (*1 Kings* 11:5, 33) — the same word, in the masculine, as for any god. The feminine that the neighbors had for her is not found anywhere in the Hebrew text.
+==The Hebrew of the text has no word for “goddess”.== When the text names ʿAshtořèth, it calls her *ʾĕlohé [[Tsidon|Tsīdonīm]]*, the **ʾĕlohīm** of the [[Tsidon|Tsīdonīm]] (*1 Kings* 11:5, 33) — the same word, in the masculine, as for any god. The feminine that the neighbors had for her is not found anywhere in the Hebrew text.
 
-The singular appears only three times, and always with [[Shelomoh|Shəlomoh]]: the aging king goes after her (11:5), and [[Yoʾshiyyāhū]] defiles the high place he had built for her, “*the horror of the Tsīdonīm*” (*2 Kings* 23:13). In the plural, the *ʿAshtāřōth* go with the *Bəʿālīm*: they abandoned **YHWH** and served the Baʿal and the ʿAshtāřōth (*Judges* 2:13). [[Shemuʾel|Shəmūʾél]] asks for the ʿAshtāřōth to be removed from among the people (*1 Samuel* 7:3). And when [[Shaʾul-fils-de-Qish|Shāʾūl]] falls on the Gilboaʿ, the [[Pelishtim|Pəlishtīm]] place his weapons ==in the house of the ʿAshtāřōth== (*1 Samuel* 31:10).
+The singular appears only three times, and always with [[Shelomoh|Shəlomoh]]: the aging king goes after her (11:5), and [[Yoʾshiyyāhū]] defiles the high place that [[Shelomoh|Shəlomoh]] had built for her, “*the horror of the [[Tsidon|Tsīdonīm]]*” (*2 Kings* 23:13). In the plural, the [[ʿAshtarot|ʿAshtāřōth]] go with the [[Baʿal|Bəʿālīm]]: they abandoned **YHWH** and served the [[Baʿal]] and the [[ʿAshtarot|ʿAshtāřōth]] (*Judges* 2:13). [[Shemuʾel|Shəmūʾél]] asks for the [[ʿAshtarot|ʿAshtāřōth]] to be removed from among the people (*1 Samuel* 7:3). And when [[Shaʾul-fils-de-Qish|Shāʾūl]] falls on the [[Gilboaʿ]], the [[Pelishtim|Pəlishtīm]] place his weapons ==in the house of the [[ʿAshtarot|ʿAshtāřōth]]== (*1 Samuel* 31:10).
 
 ### The name that became a herder's word
 

@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīfālèt* / אֱלִיפָלֶט). The name means “**ʾÉl** is deliverance”: **ʾÉl** is a name of God, and the end of the name speaks of escaping from danger.
 
 ## The last on the list
 
-The sons that [[Dawid|Dāwid]] had in Yəřūshālayim are named in three places. The three lists are not the same length: eleven names in *2 Samuel* 5, thirteen in the two lists of *1 Chronicles*. All three end with ʾĔlīfālèt (*2 Samuel* 5:16; *1 Chronicles* 3:8; *1 Chronicles* 14:7).
+The sons that [[Dawid|Dāwid]] had in [[Yerushalayim|Yəřūshālayim]] are named in three places. The three lists are not the same length: eleven names in *2 Samuel* 5, thirteen in the two lists of *1 Chronicles*. All three end with ʾĔlīfālèt (*2 Samuel* 5:16; *1 Chronicles* 3:8; *1 Chronicles* 14:7).
 
 After him, *1 Chronicles* 3 counts up those whose mother is not named: “*nine*”.
 

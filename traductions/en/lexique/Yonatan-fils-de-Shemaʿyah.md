@@ -7,13 +7,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
 ## The father of the trumpet player
 
-On the day when the wall of Yəřūshālayim is celebrated, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], son of Yōnāthān, blows a trumpet. To introduce him, the text goes back six ancestors, to [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the great singer of the time of Dāwid (*Nehemiah* 12:35). Yōnāthān is the first.
+On the day when the wall of [[Yerushalayim|Yəřūshālayim]] is celebrated, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], son of Yōnāthān, blows a trumpet. To introduce him, the text goes back six ancestors, to [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the great singer of the time of [[Dawid|Dāwid]] (*Nehemiah* 12:35). Yōnāthān is the first.
 
 The next verse names eight musicians, “*his brothers*” (*Nehemiah* 12:36). If the word is taken in the strict sense, they too are sons of Yōnāthān. But “brothers” may mean here companions in service.
 

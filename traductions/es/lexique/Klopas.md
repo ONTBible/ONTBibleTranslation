@@ -6,15 +6,15 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Klōpas* / Κλωπᾶς). No se sabe qué significa este nombre. Viene probablemente del arameo, la lengua del país.
 
 ## «Miřyām de Klōpas»
 
-Unas mujeres están de pie cerca de la cruz de Yéshūaʿ. Una es «*[[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] de Klōpas*» (*Juan* 19:25). El griego no precisa el vínculo. Se entiende por lo común que es su **ʾishshāh**, pero podría ser su hija.
+Unas mujeres están de pie cerca de la cruz de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Una es «[[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] *de Klōpas*» (*Juan* 19:25). El griego no precisa el vínculo. Se entiende por lo común que es su **ʾishshāh**, pero podría ser su hija.
 
-El nombre se parece al de [[Kleopas]], el caminante de Emmaous. Uno se escribe con *ō*, el otro con *eo*. ¿Es el mismo hombre? Se ha pensado a menudo. Nada en el texto permite decirlo.
+El nombre se parece al de [[Kleopas]], el caminante de [[Emmaous]]. Uno se escribe con *ō*, el otro con *eo*. ¿Es el mismo hombre? Se ha pensado a menudo. Nada en el texto permite decirlo.
 
 ## Cómo lo sabemos
 

@@ -6,13 +6,13 @@
 
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Iounia* / Ἰουνία) is a Latin name written the Greek way. We do not know what it means. The verse writes *Iounian*. Depending on the accent placed on it, it is a woman, Iounia, or a man, Iounias. Iounia was a common woman's name in Rōmē.
+(*Iounia* / Ἰουνία) is a Latin name written the Greek way. We do not know what it means. The verse writes *Iounian*. Depending on the accent placed on it, it is a woman, Iounia, or a man, Iounias. Iounia was a common woman's name in [[Rome|Rōmē]].
 
 ## Remarkable among the envoys
 
-Shāʾūl greets her with [[Andronikos]]. Both of them have known prison as he has, and were following the Anointed One before him (*Romans* 16:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] greets her with [[Andronikos]]. Both of them have known prison as he has, and were following the Anointed One before him (*Romans* 16:7).
 
 He also says that they are “*remarkable*” among the **shəlīḥīm**, the envoys. We can understand that they are part of them, or that the **shəlīḥīm** think highly of them. In the first case, Iounia is the only woman in the Bible to have this title. The Greek leaves both readings open.
 

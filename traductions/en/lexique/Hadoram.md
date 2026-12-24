@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Hădōřām* / הֲדוֹרָם). ==We do not know what this name means.== One can think of *hādāř*, splendor. Nothing confirms it, and the text does not explain it.
 
@@ -18,8 +18,8 @@ He is the fifth of the sons of [[Yoqtān]] (*Genesis* 10:27; *1 Chronicles* 1:21
 
 Two other men bear this name in the Hebrew text, and their stories are very different:
 
-- ==a king's son==. His father reigns in Ḥămāth, to the north. He sends him to greet Dāwid after a victory, with objects of gold, silver and bronze (*1 Chronicles* 18:10). The book of *Samuel* calls him Yōřām (*2 Samuel* 8:10);
-- ==a head of forced labor==. King Řəḥavʿām sends him to the angry tribes, and they kill him with stones (*2 Chronicles* 10:18).
+- ==a king's son==. His father reigns in [[Ḥamat|Ḥămāth]], to the north. He sends him to greet [[Dawid|Dāwid]] after a victory, with objects of gold, silver and bronze (*1 Chronicles* 18:10). The book of *Samuel* calls him [[Yoram-fils-de-Toʿi|Yōřām]] (*2 Samuel* 8:10);
+- ==a head of forced labor==. King [[Reḥavʿam|Řəḥavʿām]] sends him to the angry tribes, and they kill him with stones (*2 Chronicles* 10:18).
 
 The first one, the son of [[Yoqtān]], has no story. Of him, we have only a name in a list.
 

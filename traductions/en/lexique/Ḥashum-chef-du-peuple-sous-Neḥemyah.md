@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥāshum* / חָשֻׁם). We do not know what this name means.
 
@@ -17,7 +17,7 @@
 
 Ḥāshum is the sixteenth of the leaders of the people on the written pledge (*Nehemiah* 10:19 (10:18)).
 
-At the first return from Bāvèl, a family called [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] numbered 223 men according to *Ezra* 2:19, and 328 according to *Nehemiah* 7:22. A few weeks before the pledge, a [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] stood on the left of ʿÈzřāʾ during the reading of the *tōřāh* (*Nehemiah* 8:4). This leader is perhaps the same man, and from this family. The text does not make the connection.
+At the first return from [[Bavel|Bāvèl]], a family called [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] numbered 223 men according to *Ezra* 2:19, and 328 according to *Nehemiah* 7:22. A few weeks before the pledge, a [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] stood on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] during the reading of the *tōřāh* (*Nehemiah* 8:4). This leader is perhaps the same man, and from this family. The text does not make the connection.
 
 ## The same name
 

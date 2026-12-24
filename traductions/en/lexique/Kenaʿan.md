@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 *Kənaʿan* (*Kənaʿan* / כְּנַעַן) is the name of a man, then that of a whole land. ==Its origin is not known for certain.== People have proposed “the low country”, or the color purple, which was made on that coast.
 
-A Hebrew ear hears something else: the verb *kānaʿ* (*kānaʿ* / כָּנַע), ==to bend, to be brought low==. *Judges* 4:23 puts the two words one after the other: **ʾĔlohīm** “*made Yāvīn, the king of Kənaʿan, bend*”. It is an echo, not the origin of the name.
+A Hebrew ear hears something else: the verb *kānaʿ* (*kānaʿ* / כָּנַע), ==to bend, to be brought low==. *Judges* 4:23 puts the two words one after the other: **ʾĔlohīm** “*made [[Yavin-maître-de-Siseraʾ|Yāvīn]], the king of Kənaʿan, bend*”. It is an echo, not the origin of the name.
 
-The name is ancient. We read it in letters sent to the king of Egypt more than thirteen hundred years BCE, in the form *Kinaḫḫi*.
+The name is ancient. We read it in letters sent to the king of [[Mitsrayim|Mitsřayim]] more than thirteen hundred years BCE, in the form *Kinaḫḫi*.
 
 ## The one who bears the word
 
@@ -36,7 +36,7 @@ Why wait? **YHWH** tells him: “*the ʿāwon of the [[ʾEmori|ʾĔmořī]] is n
 
 ## A people of merchants
 
-The people of the coast were great traders. The name ended up meaning ==“merchant”==. When *Zephaniah* 1:11 writes “*all the people of Kənaʿan are destroyed*”, it is speaking of the merchants of Yəřūshālayim.
+The people of the coast were great traders. The name ended up meaning ==“merchant”==. When *Zephaniah* 1:11 writes “*all the people of Kənaʿan are destroyed*”, it is speaking of the merchants of [[Yerushalayim|Yəřūshālayim]].
 
 ## See also
 

@@ -8,17 +8,17 @@
 - *h*: am Wortende hört man es nicht.
 - *nn*: man verweilt einen Augenblick auf dem Laut.
 
-## Der shém
+## Der **Shém**
 
 (*Ḥannāh* / חַנָּה) — Hanna in unseren Bibeln. Von *ḥānan* (חָנַן), ==sich zu jemandem hinneigen, um ihm zu geben==: Das ist die Wurzel von *ḥén*, der Gunst. Der Name sagt, dass der Anstoß von anderswo kam. Er sagt nichts darüber, was ihn verdient hätte.
 
 ## In Shiloh
 
-Sie geht jedes Jahr nach [[Shiloh]] hinauf, mit dem Haus von ʾÈlqānāh, ihrem **ʾīsh**. Sie hat kein Kind. Die andere Ehefrau, Pəninnāh, hat welche, und sie reizt sie, bis sie weint und nicht mehr isst. Das Hebräische nennt diese Frau *tsāřāthāh* — ihre Rivalin (*1. Samuel* 1:6).
+Sie geht jedes Jahr nach [[Shiloh]] hinauf, mit dem Haus von [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], ihrem **ʾīsh**. Sie hat kein Kind. Die andere Ehefrau, [[Peninnah|Pəninnāh]], hat welche, und sie reizt sie, bis sie weint und nicht mehr isst. Das Hebräische nennt diese Frau *tsāřāthāh* — ihre Rivalin (*1. Samuel* 1:6).
 
 Ḥannāh geht hinauf, um zu beten, und sie legt ein Gelübde ab. Ihre ersten Worte bitten um einen Blick: „*Wenn du siehst, ja siehst den* **ʿŏnī** *deiner Dienerin*“ (*1. Samuel* 1:11). Das Verb ist verdoppelt — die Grundform, dann die gebeugte Form: ==Das Hebräische betont==. Und der **ʿŏnī** ist ==die Last, unter der man sich krümmt==: genau das Wort, das der **malʾākh** in der Wüste zu [[Hāgāř]] gesagt hatte (*Genesis* 16:11).
 
-Sie betet ==auf ihrem **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ): Nur ihre Lippen bewegen sich, und ihre Stimme ist nicht zu hören. Der **kohén** ʿÉlī sieht sie an und hält sie für betrunken (*1. Samuel* 1:13).
+Sie betet ==auf ihrem **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ): Nur ihre Lippen bewegen sich, und ihre Stimme ist nicht zu hören. Der **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]] sieht sie an und hält sie für betrunken (*1. Samuel* 1:13).
 
 ## Das erbetene Kind
 

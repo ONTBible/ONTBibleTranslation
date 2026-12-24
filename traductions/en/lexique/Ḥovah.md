@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥōvāh* / חוֹבָה). We know neither what the name means nor where the place was.
 
 The text gives a single clue: Ḥōvāh is “*to the left of [[Dammeseq|Dammèsèq]]*” (*Genesis* 14:15). To the left? To find its bearings, Hebrew stands ==facing the sunrise==. So the left is the north.
 
-Several places have been proposed. In the fourth century, Eusebius knows a village with this name near Damascus. A scroll from Qumran replaces the name with *Helbon*, a city in the same region. Others think of the land of *Ube*, named in Egyptian tablets. ==None of these answers is certain.==
+Several places have been proposed. In the fourth century, Eusebius knows a village with this name near [[Dammeseq|Dammèsèq]]. A scroll from Qumran replaces the name with *Helbon*, a city in the same region. Others think of the land of *Ube*, named in tablets found in [[Mitsrayim|Mitsřayim]]. ==None of these answers is certain.==
 
 ## How far he went
 

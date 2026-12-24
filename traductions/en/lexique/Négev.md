@@ -7,7 +7,7 @@
 - *g*: always hard, as in “garden”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Nègèv* / נֶגֶב) — ==the dry land==. In Aramaic and in later Hebrew, the same root means “to dry”, “to wipe”.
 
@@ -17,7 +17,7 @@ It is first of all the name of a region, the lower part of the land of [[Kenaʿa
 
 [[ʾAvřāhām]] arrives by the upper part of the country and goes down, “*from camp to camp, toward the Nègèv*” (*Genesis* 12:9). Hunger drives him lower still, all the way to [[Mitsřayim]]. Then he goes back up by the same road: the Nègèv, and from there [[Bet-ʾEl|Béth-ʾÉl]], where his tent had been at the beginning (13:1-3).
 
-But he comes back to it, and he settles there between [[Qādésh]] and Shūř (20:1). His son [[Yitsḥāq]] lives there too, and it is there that [[Yitsḥāq]] will see Rivqāh arrive (24:62). ==The dry land is not an empty land.==
+But he comes back to it, and he settles there between [[Qādésh]] and [[Shur|Shūř]] (20:1). His son [[Yitsḥāq]] lives there too, and it is there that [[Yitsḥāq]] will see [[Rivqah|Řivqāh]] arrive (24:62). ==The dry land is not an empty land.==
 
 ## Water in the dry land
 

@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Zəvūdāh* / זְבוּדָה). El nombre viene probablemente del verbo *zāvad*, hacer un regalo. Léʾāh lo emplea en el nacimiento de un hijo: «*ʾĔlohīm me ha hecho un hermoso regalo*» (*Génesis* 30:20).
+(*Zəvūdāh* / זְבוּדָה). El nombre viene probablemente del verbo *zāvad*, hacer un regalo. [[Leʾah|Léʾāh]] lo emplea en el nacimiento de un hijo: «*ʾĔlohīm me ha hecho un hermoso regalo*» (*Génesis* 30:20).
 
 ## La otra esposa de Yoʾshiyyāhū
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] tuvo hijos de dos mujeres por lo menos. Zəvūdāh es la madre de [[Yehoyaqim|Yəhōyāqīm]] (*2 Reyes* 23:36). La otra mujer, Ḥămūtal, es la madre de Yəhōʾāḥāz y de Tsidqiyyāhū.
+[[Yoʾshiyyahu|Yoʾshiyyāhū]] tuvo hijos de dos mujeres por lo menos. Zəvūdāh es la madre de [[Yehoyaqim|Yəhōyāqīm]] (*2 Reyes* 23:36). La otra mujer, [[Ḥamutal|Ḥămūtal]], es la madre de [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] y de [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]].
 
-A la muerte del padre, el pueblo elige primero a un hijo de Ḥămūtal. El rey de Mitsřayim lo aparta e instala al de Zəvūdāh. El texto no dice nada de lo que pensaron de ello las dos madres.
+A la muerte del padre, el pueblo elige primero a un hijo de [[Ḥamutal|Ḥămūtal]]. El rey de [[Mitsrayim|Mitsřayim]] lo aparta e instala al de Zəvūdāh. El texto no dice nada de lo que pensaron de ello las dos madres.
 
 ## Ver también
 

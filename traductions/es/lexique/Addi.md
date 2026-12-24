@@ -4,15 +4,15 @@
 
 *ad-DI* — el acento va en *DI*.
 
-## El shém
+## El **Shém**
 
 (*Addi* / Ἀδδί). No se sabe qué significa este nombre. Viene probablemente de un nombre hebreo.
 
 ## Antes del exilio en Bāvèl
 
-Addi está situado tres generaciones antes de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Habría vivido, pues, al final del reino de Yəhūdāh, antes de que el pueblo fuera llevado a Bāvèl.
+Addi está situado tres generaciones antes de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Habría vivido, pues, al final del reino de [[Yehudah|Yəhūdāh]], antes de que el pueblo fuera llevado a [[Bavel|Bāvèl]].
 
-Su padre es [[Kosam|Kōsam]] y su hijo [[Malki-fils-d-Addi|Malkī]] (*Lucas* 3:28). En esa época, la Biblia cuenta sobre todo la vida de los reyes. No dice nada de esta otra rama de la familia de Dāwid.
+Su padre es [[Kosam|Kōsam]] y su hijo [[Malki-fils-d-Addi|Malkī]] (*Lucas* 3:28). En esa época, la Biblia cuenta sobre todo la vida de los reyes. No dice nada de esta otra rama de la familia de [[Dawid|Dāwid]].
 
 ## Ver también
 

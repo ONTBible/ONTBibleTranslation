@@ -9,13 +9,13 @@
 - *d*: heard, even at the end of the word.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīzāvād* / עַמִּיזָבָד) means “my kinsman has made a gift”. This kinsman is probably God.
 
 ## The son of the lion killer
 
-His father [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] is a famous fighter. On a day of snow, he went down into a pit and killed a lion there (*2 Samuel* 23:20). Dāwid entrusts him with the troop of the third month, 24,000 men. But Bənāyāhū has other duties, and the verse adds: “*and in his troop, ʿAmmīzāvād, his son*” (*1 Chronicles* 27:6). He probably leads it with him, or in his place.
+His father [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] is a famous fighter. On a day of snow, he went down into a pit and killed a lion there (*2 Samuel* 23:20). [[Dawid|Dāwid]] entrusts him with the troop of the third month, 24,000 men. But [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] has other duties, and the verse adds: “*and in his troop, ʿAmmīzāvād, his son*” (*1 Chronicles* 27:6). He probably leads it with him, or in his place.
 
 ## See also
 

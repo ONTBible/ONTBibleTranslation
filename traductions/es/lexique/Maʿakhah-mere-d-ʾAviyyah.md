@@ -8,9 +8,9 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Maʿăkhāh* / מַעֲכָה). No se sabe qué significa este nombre. La madre de ʾAvshālōm, una princesa de Gəshūř, ya lo llevaba.
+(*Maʿăkhāh* / מַעֲכָה). No se sabe qué significa este nombre. La madre de [[ʾAvshalom|ʾAvshālōm]], una princesa de [[Geshur|Gəshūř]], ya lo llevaba.
 
 ## La preferida
 
@@ -18,13 +18,13 @@
 
 ## ¿De quién es hija?
 
-El texto la llama hija de [[ʾAvshalom|ʾAvshālōm]]. Pero ʾAvshālōm solo tenía una hija, Tāmāř (*2 Samuel* 14:27). Y *2 Crónicas* 13:2 llama a la madre de ʾĂviyyāh Mīkhāyāhū, hija de [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. A menudo se piensa que Maʿăkhāh era la hija de Tāmāř y de ʾŪřīʾél. Sería entonces la nieta de ʾAvshālōm: en hebreo, «hija» puede decirlo también.
+El texto la llama hija de [[ʾAvshalom|ʾAvshālōm]]. Pero [[ʾAvshalom|ʾAvshālōm]] solo tenía una hija, [[Tamar-fille-d-ʾAvshalom|Tāmāř]] (*2 Samuel* 14:27). Y *2 Crónicas* 13:2 llama a la madre de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] Mīkhāyāhū, hija de [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. A menudo se piensa que Maʿăkhāh era la hija de [[Tamar-fille-d-ʾAvshalom|Tāmāř]] y de [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. Sería entonces la nieta de [[ʾAvshalom|ʾAvshālōm]]: en hebreo, «hija» puede decirlo también.
 
 ## El objeto quemado en el Qidřōn
 
-Maʿăkhāh conserva mucho tiempo el título de *gəvīřāh*, la gran señora, la madre del **mèlèkh**. Lo lleva todavía bajo [[ʾAsaʾ|ʾĀsāʾ]], de quien se la llama madre. Era más bien su abuela, si ʾĀsāʾ es en efecto el hijo de ʾĂviyyāh.
+Maʿăkhāh conserva mucho tiempo el título de *gəvīřāh*, la gran señora, la madre del **mèlèkh**. Lo lleva todavía bajo [[ʾAsaʾ|ʾĀsāʾ]], de quien se la llama madre. Era más bien su abuela, si [[ʾAsaʾ|ʾĀsāʾ]] es en efecto el hijo de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]].
 
-Mandó hacer un objeto horrible para ʾĂshéřāh, una diosa. ʾĀsāʾ le retira su rango. Derriba el objeto y lo quema en el valle del Qidřōn (*1 Reyes* 15:13).
+Mandó hacer un objeto horrible para [[ʾAsherah|ʾĂshéřāh]], una diosa. [[ʾAsaʾ|ʾĀsāʾ]] le retira su rango. Derriba el objeto y lo quema en el valle del [[Qidron|Qidřōn]] (*1 Reyes* 15:13).
 
 ## Ver también
 

@@ -8,9 +8,9 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*ʿŌvéd* / עוֹבֵד) — el participio de *ʿāvad* (*ʿāvad* / עָבַד), ==servir==. *ʿŌvéd*: ==el que sirve==. El verbo va del trabajo de la tierra al servicio del santuario: el **ʾĀdām** es puesto en el Jardín ==para servirlo y guardarlo== (*Génesis* 2:15), y los hijos de Léwī hacen el servicio de la tienda. De ahí que el diccionario de Brown, Driver y Briggs entienda el nombre como «el que adora».
+(*ʿŌvéd* / עוֹבֵד) — el participio de *ʿāvad* (*ʿāvad* / עָבַד), ==servir==. *ʿŌvéd*: ==el que sirve==. El verbo va del trabajo de la tierra al servicio del santuario: el **ʾĀdām** es puesto en el Jardín ==para servirlo y guardarlo== (*Génesis* 2:15), y los hijos de [[Lewi|Léwī]] hacen el servicio de la tienda. De ahí que el diccionario de Brown, Driver y Briggs entienda el nombre como «el que adora».
 
 El texto no dice a quién sirve. Otro nombre de la Biblia lo dice entero: [[ʿOvadyāh]], el que sirve a *Yāh*.
 
@@ -18,17 +18,17 @@ El texto no dice a quién sirve. Otro nombre de la Biblia lo dice entero: [[ʿOv
 
 Nace en la última página de *Řūth*. Su nacimiento cabe en medio versículo — **YHWH** concede a [[Rut|Řūth]] concebir, y ella da a luz —, y luego ==todo se dice del lado de [[Naʿomi|Noʿŏmī]]==.
 
-[[Naʿomi|Noʿŏmī]] toma al niño, lo pone en su regazo, y se convierte en la que lo cría. Las vecinas dicen: *le ha nacido un hijo a Noʿŏmī*. Y ==son ellas quienes le ponen nombre== — *wa-tiqřèʾnāh lō ha-shəkhénōth shém*, las vecinas le dieron un **shém**. Un niño nombrado ==por unas vecinas==: el texto hebreo no lo cuenta de ningún otro. No es la madre, ni el padre, ni [[Naʿomi|Noʿŏmī]]; son las mujeres de la ciudad.
+[[Naʿomi|Noʿŏmī]] toma al niño, lo pone en su regazo, y se convierte en la que lo cría. Las vecinas dicen: *le ha nacido un hijo a [[Naʿomi|Noʿŏmī]]*. Y ==son ellas quienes le ponen nombre== — *wa-tiqřèʾnāh lō ha-shəkhénōth shém*, las vecinas le dieron un **shém**. Un niño nombrado ==por unas vecinas==: el texto hebreo no lo cuenta de ningún otro. No es la madre, ni el padre, ni [[Naʿomi|Noʿŏmī]]; son las mujeres de la ciudad.
 
 ### Lo que sale de él
 
-El libro se cierra enseguida: ==es el padre de [[Yishai|Yishay]], padre de [[Dāwid]]==. Luego viene una lista, de Pèřèts a [[Dāwid]], donde ocupa el octavo lugar.
+El libro se cierra enseguida: ==es el padre de [[Yishai|Yishay]], padre de [[Dāwid]]==. Luego viene una lista, de [[Perets-fils-de-Yehudah|Pèřèts]] a [[Dāwid]], donde ocupa el octavo lugar.
 
 El relato ha trabajado para levantar el **shém** de un muerto en la casa de [[ʾĔlīmèlèkh]]. ==Llega a un niño que se llama *el que sirve*==, y cuyo nieto será **mèlèkh**. *Mateo* 1:5 y *Lucas* 3:32 lo conservan en el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Varios portadores
 
-Otros cuatro hombres llevan este **shém**, todos en *Divřé ha-Yāmīm*: un descendiente de Yəhūdāh (*1 Crónicas* 2:37), un guerrero de [[Dāwid]] (11:47), un portero de la casa de **YHWH** (26:7), y el padre de un jefe de cien hombres (*2 Crónicas* 23:1).
+Otros cuatro hombres llevan este **shém**, todos en *Divřé ha-Yāmīm*: un descendiente de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] (*1 Crónicas* 2:37), un guerrero de [[Dāwid]] (11:47), un portero de la casa de **YHWH** (26:7), y el padre de un jefe de cien hombres (*2 Crónicas* 23:1).
 
 ## Ver también
 

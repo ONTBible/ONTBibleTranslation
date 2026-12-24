@@ -7,7 +7,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
@@ -15,7 +15,7 @@
 
 His brother [[Yeter-fils-de-Yadaʿ|Yèthèř]] dies without a son. Yōnāthān, for his part, has two: [[Pelet-fils-de-Yonatan|Pèlèth]] and [[Zazaʾ|Zāzāʾ]] (*1 Chronicles* 2:32-33).
 
-After these two names, the book writes a closing sentence: “*These were the sons of Yəřaḥməʾél*”. We think the list is finished. Yet it starts again in the next verse, with the story of Shéshān and his servant.
+After these two names, the book writes a closing sentence: “*These were the sons of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]*”. We think the list is finished. Yet it starts again in the next verse, with the story of [[Sheshan|Shéshān]] and his servant.
 
 ## See also
 

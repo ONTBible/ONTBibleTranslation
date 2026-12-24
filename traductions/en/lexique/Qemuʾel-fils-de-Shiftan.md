@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Qəmūʾél* / קְמוּאֵל). The name probably joins the verb *qūm*, to stand up, and **ʾÉl**, God.
 
 ## The leader of ʾÈfřayim
 
-Qəmūʾél is appointed for [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], sixth in rank of the ten men who will share out Kənaʿan (*Numbers* 34:24). In his tribe, there is already someone better known: Yəhōshuaʿ, who will lead all the people. They will have to work together, for Yəhōshuaʿ and the **kohén** ʾÈlʿāzāř preside over the sharing (*Numbers* 34:17).
+Qəmūʾél is appointed for [[ʾEfrayim|ʾÈfřayim]], sixth in rank of the ten men who will share out [[Kenaʿan|Kənaʿan]] (*Numbers* 34:24). In his tribe, there is already someone better known: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who will lead all the people. They will have to work together, for [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] and the **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] preside over the sharing (*Numbers* 34:17).
 
-An older [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]] was a nephew of ʾAvřāhām.
+An older [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]] was a nephew of [[ʾAvraham|ʾAvřāhām]].
 
 ## See also
 

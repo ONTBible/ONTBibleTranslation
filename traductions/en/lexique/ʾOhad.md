@@ -8,15 +8,15 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾOhad* / אֹהַד). We do not know what this name means.
 
 ## The son who is missing afterward
 
-ʾOhad is the third of the six sons of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is named when the family leaves for Mitsřayim (*Genesis* 46:10), then in the list of families (*Exodus* 6:15).
+ʾOhad is the third of the six sons of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is named when the family leaves for [[Mitsrayim|Mitsřayim]] (*Genesis* 46:10), then in the list of families (*Exodus* 6:15).
 
-After that, nothing more. On the bank of the Yařdén, each son of Shimʿōn has given a clan, except him (*Numbers* 26:12-13). *1 Chronicles* 4:24 does not name him either. Did he die without a child, or did his family die out in the desert? The text does not say.
+After that, nothing more. On the bank of the [[Yarden|Yařdén]], each son of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] has given a clan, except him (*Numbers* 26:12-13). *1 Chronicles* 4:24 does not name him either. Did he die without a child, or did his family die out in the desert? The text does not say.
 
 ## See also
 

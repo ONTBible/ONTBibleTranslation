@@ -7,15 +7,15 @@
 - *ne*: una *e* brevísima, casi comida.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
-(*Pīnəḥās* / פִּינְחָס). El nombre viene de la lengua de Mitsřayim. Significa «el nubio», el hombre de piel negra.
+(*Pīnəḥās* / פִּינְחָס). El nombre viene de la lengua de [[Mitsrayim|Mitsřayim]]. Significa «el nubio», el hombre de piel negra.
 
 ## Un nombre ya célebre
 
-El primer [[Pinḥas|Pīnəḥās]] era el nieto de ʾAhăřon. Un día de desgracia, en el desierto, se había levantado, con una lanza en la mano (*Números* 25:7). Siglos después, todavía se pone su nombre a los niños.
+El primer [[Pinḥas|Pīnəḥās]] era el nieto de [[ʾAharon|ʾAhăřon]]. Un día de desgracia, en el desierto, se había levantado, con una lanza en la mano (*Números* 25:7). Siglos después, todavía se pone su nombre a los niños.
 
-Este es el padre de [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]], uno de los cuatro hombres que reciben el oro traído de Bāvèl por ʿÈzřāʾ (*Esdras* 8:33). «Hijo de Pīnəḥās» puede querer decir también: descendiente del primero. El versículo no lo precisa.
+Este es el padre de [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]], uno de los cuatro hombres que reciben el oro traído de [[Bavel|Bāvèl]] por [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:33). «Hijo de Pīnəḥās» puede querer decir también: descendiente del primero. El versículo no lo precisa.
 
 ## Ver también
 

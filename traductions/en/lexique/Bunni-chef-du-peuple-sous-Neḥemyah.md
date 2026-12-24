@@ -7,15 +7,15 @@
 - *oo*: as in “moon”.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Bunnī* / בֻּנִּי) may come from the verb *bānāh*, to build.
 
 ## The first one we do not know
 
-The first five leaders of the people bear names of families that came back from Bāvèl. Bunnī is the sixth (*Nehemiah* 10:16 (10:15)). No family of this name is counted in the list of the return. After him, [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] and [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]] are on it again.
+The first five leaders of the people bear names of families that came back from [[Bavel|Bāvèl]]. Bunnī is the sixth (*Nehemiah* 10:16 (10:15)). No family of this name is counted in the list of the return. After him, [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] and [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]] are on it again.
 
-A Léwī called [[Bunni-Lewi-sur-les-marches|Bunnī]] lives at the same time: he cries out to **YHWH** on the day of the fast (*Nehemiah* 9:4). But this one is placed with the people, not with the Ləwiyyim.
+A [[Lewi|Léwī]] called [[Bunni-Lewi-sur-les-marches|Bunnī]] lives at the same time: he cries out to **YHWH** on the day of the fast (*Nehemiah* 9:4). But this one is placed with the people, not with the [[Lewi|Ləwiyyim]].
 
 ## The same name
 

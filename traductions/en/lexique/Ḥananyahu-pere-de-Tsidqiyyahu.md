@@ -9,7 +9,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāhū* / חֲנַנְיָהוּ) means “**YHWH** has shown his favor”.
 
@@ -17,7 +17,7 @@
 
 In the scribe's room, in the palace, sit the **sāřīm**, the high officials of the kingdom. The last one named is [[Tsidqiyyahu-fils-de-Ḥananyahu|Tsidqiyyāhū]], “*son of Ḥănanyāhū*” (*Jeremiah* 36:12).
 
-They are about to hear the scroll of Yiřməyāhū and tremble. About Ḥănanyāhū himself, nothing is told. A man with almost the same name, Ḥănanyāh from Givʿōn, opposed Yiřməyāhū a few years later; the text does not connect him with this family.
+They are about to hear the scroll of [[Yirmeyahu|Yiřməyāhū]] and tremble. About Ḥănanyāhū himself, nothing is told. A man with almost the same name, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] from [[Givʿon|Givʿōn]], opposed [[Yirmeyahu|Yiřməyāhū]] a few years later; the text does not connect him with this family.
 
 ## See also
 

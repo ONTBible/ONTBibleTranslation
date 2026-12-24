@@ -7,15 +7,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
 ## From the family of ʿĀdīn
 
-Yōnāthān belongs to the family of [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]], exiled to Bāvèl. When ʿÈzřāʾ, a **kohén**, brings a group back to Yəřūshālayim, it is his son [[ʿEved-fils-de-Yonatan|ʿÈvèd]] who takes the lead of the fifty men of the family (*Ezra* 8:6).
+Yōnāthān belongs to the family of [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]], exiled to [[Bavel|Bāvèl]]. When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a **kohén**, brings a group back to [[Yerushalayim|Yəřūshālayim]], it is his son [[ʿEved-fils-de-Yonatan|ʿÈvèd]] who takes the lead of the fifty men of the family (*Ezra* 8:6).
 
-Yōnāthān is named only to say whose son ʿÈvèd is. We do not know whether he made the journey with him.
+Yōnāthān is named only to say whose son [[ʿEved-fils-de-Yonatan|ʿÈvèd]] is. We do not know whether he made the journey with him.
 
 ## See also
 

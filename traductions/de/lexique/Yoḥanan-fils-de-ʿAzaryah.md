@@ -1,0 +1,54 @@
+# Yōḥānān, Sohn von ʿĂzařyāh
+
+## Aussprache
+
+*jo-ḥa-NAN* — betont wird *NAN*.
+
+- *ḥ*: ein starkes, warmes *h*, tief aus der Kehle gehaucht, wie beim Anhauchen einer Fensterscheibe. Die Kehle wird ein wenig eng, aber nichts kratzt.
+- *n*: deutlich zu hören, wie im Deutschen: erst *a*, dann *n*.
+
+## Der **Shém**
+
+(*Yōḥānān* / יוֹחָנָן). Der Name bedeutet „**YHWH** hat seine Gunst gezeigt“. *Yō* ist eine Kurzform von **YHWH**, und *ḥānan* bedeutet, sich jemandem gütig zuneigen.
+
+## Zwischen zwei ʿĂzařyāh
+
+Yōḥānān ist aus der Familie der **kohănīm**. Sein Vater heißt [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]. Denselben Namen gibt er [[ʿAzaryah-fils-de-Yoḥanan|seinem Sohn]] (*1. Chronik* 5:35-36 (6:9-10)). Das Kind trägt also den Namen seines Großvaters.
+
+Der Tempel von [[Shelomoh|Shəlomoh]] ist noch neu: Der Vers sagt, dass einer dieser ʿĂzařyāh dort gedient hat. Über Yōḥānān selbst sagt er nichts.
+
+## Siehe auch
+
+Das Haus: [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]], der Vater.
+
+Der Sohn: [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]].
+
+## Derselbe Name
+
+Zwölf weitere Personen tragen ihn.
+
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, Bogenschütze aus Binyāmin]]
+- [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān aus der Familie des kohén gādōl]]
+- [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, Sohn von Qāřéaḥ]]
+- [[Yoḥanan-fils-de-Resa|Yōḥānān, Sohn von Rēsa]]
+- [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, Sohn von Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, Sohn von Yoʾshiyyāhū]]
+- [[Yoḥanan-fils-de-Zavdai|Yōḥānān, Sohn von Zavday]]
+- [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, Sohn von Zəkhařyāh]]
+- [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, Sohn von ha-Qātān]]
+- [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, Sohn von ʾÈlyōʿénay]]
+- [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān, das achte der Oberhäupter von Gād]]
+- [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, Vater von Kéfāʾ]]
+
+## Woher wir das wissen
+
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort zweimal.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יוֹחָנָן.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 3110.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · יוֹחָנָן
+
+Mehrere Personen tragen diesen Namen; die Nummer 3110 gehört ihnen allen.

@@ -7,19 +7,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥélon* / חֵלֹן). We do not know for certain what this name means. It has been compared with *ḥayil*, strength.
 
 ## Five times the same name
 
-Ḥélon is from the tribe of [[Zevulun|Zəvūlun]]. The Bible says nothing about his life. It mentions him five times, and only to introduce his son: “*ʾĔlīʾāv, son of Ḥélon*”.
+Ḥélon is from the tribe of [[Zevulun|Zəvūlun]]. The Bible says nothing about his life. It mentions him five times, and only to introduce his son: “[[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]]*, son of Ḥélon*”.
 
-In Hebrew, a man is often named with his father's name. Here, it is useful. At the same time, in the same camp, lives another ʾĔlīʾāv, the son of Pallūʾ, of the tribe of Řəʾūvén. Without their fathers, the two would be confused.
+In Hebrew, a man is often named with his father's name. Here, it is useful. At the same time, in the same camp, lives another [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], the son of [[Palluʾ|Pallūʾ]], of the tribe of [[Reʾuven|Řəʾūvén]]. Without their fathers, the two would be confused.
 
 ## What his son does
 
-[[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]] helps Moshèh to count the tribe. He sets it in place on the east side of the camp, brings an offering on the third day, then leads it at the departure from Sīnay (*Numbers* 10:16).
+[[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]] helps [[Mosheh|Moshèh]] to count the tribe. He sets it in place on the east side of the camp, brings an offering on the third day, then leads it at the departure from [[Sinai|Sīnay]] (*Numbers* 10:16).
 
 In this last verse, the name of Ḥélon is written with one more letter than in the others. It is read in the same way.
 

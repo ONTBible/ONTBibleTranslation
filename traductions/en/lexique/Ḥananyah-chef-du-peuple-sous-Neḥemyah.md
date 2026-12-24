@@ -8,7 +8,7 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”. Yāh, at the end, is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Ḥănanyāh is the thirty-first of the leaders of the people, after [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ]] (*Nehemiah* 10:24 (10:23)). The document gives only his name, and this name is common.
 
-We know of [[Ḥananyah-sar-de-la-forteresse|a Ḥănanyāh]] who commands the fortress of Yəřūshālayim (*Nehemiah* 7:2). A [[Ḥananyah-le-parfumeur|second]], of the perfumers' trade, and a [[Ḥananyah-fils-de-Shelemyah|third]], son of Shèlèmyāh, repaired the wall (*Nehemiah* 3:8 and 3:30). The leader who seals may be one of them.
+We know of [[Ḥananyah-sar-de-la-forteresse|a Ḥănanyāh]] who commands the fortress of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 7:2). A [[Ḥananyah-le-parfumeur|second]], of the perfumers' trade, and a [[Ḥananyah-fils-de-Shelemyah|third]], son of [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]], repaired the wall (*Nehemiah* 3:8 and 3:30). The leader who seals may be one of them.
 
 ## The same name
 

@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה). El nombre significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
 
 ## En medio de los cinco
 
-Los hijos de [[Zerubbavel|Zəřubbāvèl]] se dan en dos grupos. Hay primero dos hijos varones y su hermana. Luego vienen otros cinco nombres, contados aparte: «*cinco*», dice el final del versículo (*1 Crónicas* 3:20). Bèřèkhyāh es el tercero de esos cinco. El texto no dice por qué se los separa. Quizá tenían otra madre. En la misma época vive otro [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], el padre del **nāvīʾ** Zəkhařyāh (*Zacarías* 1:1).
+Los hijos de [[Zerubbavel|Zəřubbāvèl]] se dan en dos grupos. Hay primero dos hijos varones y su hermana. Luego vienen otros cinco nombres, contados aparte: «*cinco*», dice el final del versículo (*1 Crónicas* 3:20). Bèřèkhyāh es el tercero de esos cinco. El texto no dice por qué se los separa. Quizá tenían otra madre. En la misma época vive otro [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], el padre del **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zacarías* 1:1).
 
 ## Ver también
 

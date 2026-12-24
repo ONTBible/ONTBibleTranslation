@@ -6,17 +6,17 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yōyādāʿ* / יוֹיָדָע) means “**YHWH** knows”. *Yō* is a short form of **YHWH**.
 
 ## Fourth since the return
 
-Yéshūaʿ was high **kohén** when the exiles came back from Bāvèl. He was at the head of all those who serve in the sanctuary. After him come [[Yoyaqim|Yōyāqīm]], then [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], then Yōyādāʿ (*Nehemiah* 12:10). His own son is called Yōnāthān in one verse (*Nehemiah* 12:11). In another, in the same place, we read [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] (*Nehemiah* 12:22).
+[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] was high **kohén** when the exiles came back from [[Bavel|Bāvèl]]. He was at the head of all those who serve in the sanctuary. After him come [[Yoyaqim|Yōyāqīm]], then [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], then Yōyādāʿ (*Nehemiah* 12:10). His own son is called [[Yoḥanan-fils-de-Yoyadaʿ|Yōnāthān]] in one verse (*Nehemiah* 12:11). In another, in the same place, we read [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] (*Nehemiah* 12:22).
 
 ## The son sent away
 
-Another of his sons marries into the family of [[Sanvallat]] the Ḥořonī. This man had done everything to stop the work on the wall. Nəḥèmyāh, the governor, drives the young husband out (*Nehemiah* 13:28).
+Another of his sons marries into the family of [[Sanvallat]] the [[Ḥoroni|Ḥořonī]]. This man had done everything to stop the work on the wall. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the governor, drives the young husband out (*Nehemiah* 13:28).
 
 For him, it is serious, because the family of the high **kohén** is not a family like the others. The *tōřāh* asks him to choose a wife from among his people (*Leviticus* 21:14). The text keeps no word of Yōyādāʿ's.
 

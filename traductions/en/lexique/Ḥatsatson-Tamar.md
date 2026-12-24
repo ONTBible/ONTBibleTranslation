@@ -10,7 +10,7 @@
 - *n*: clearly sounded: say *oh*, then *n*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥatsətson Tāmāř* / חַצְצֹן תָּמָר). *Tāmāř* is ==the date palm==. The first word is no longer understood. So there had to be palm trees, and water to feed them.
 

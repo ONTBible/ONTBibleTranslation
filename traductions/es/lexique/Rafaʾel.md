@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 *Řāfāʾ* (*řāfāʾ* / רָפָא) — ==curar== — y *ʾÉl*. ==**ʾÉl** cura==. En el corpus hebreo, el nombre solo lo lleva un hombre, uno de los guardianes de las puertas del Bayith (*1 Crónicas* 26:7).
 
@@ -15,9 +15,9 @@
 
 Aparece en el *Sefar Gibbaraya*, y su cargo allí es doble: ==el juicio y la restauración de la Tierra==. Las dos cosas van juntas, y es eso lo que merece verse. En la carta que [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] escribe en la tablilla, se dice que ==las ataduras están preparadas== para los que dejaron su límite — y el **malʾākh** que las prepara se llama ==**ʾÉl** cura==. Atar no es, pues, aquí lo opuesto de curar: ==es lo que hace posible la curación==, porque la Tierra se ha vuelto pesada y hay que descargarla.
 
-El libro de *Ḥănōkh* dice lo mismo en dos órdenes, dadas de un solo aliento: «*Ata a ʿĂzāʾzél de pies y manos, y arrójalo a las tinieblas*», y luego «*cura la **ʾèřèts** que los **malʾākhīm** han corrompido, y anuncia la curación de la **ʾèřèts***» (*Ḥănōkh* 10:4-7). ==Atar, luego curar: la misma mano, la misma misión.==
+El libro de *Ḥănōkh* dice lo mismo en dos órdenes, dadas de un solo aliento: «*Ata a [[ʿAzaʾzel|ʿĂzāʾzél]] de pies y manos, y arrójalo a las tinieblas*», y luego «*cura la **ʾèřèts** que los **malʾākhīm** han corrompido, y anuncia la curación de la **ʾèřèts***» (*Ḥănōkh* 10:4-7). ==Atar, luego curar: la misma mano, la misma misión.==
 
-En ese libro son ==cuatro== los que miran desde arriba la sangre derramada: Mīkhāʾél, ʾŪřīʾél, Řāfāʾél y Gavřīʾél (9:1). Otra lista cuenta siete, y Řāfāʾél vela allí sobre el espíritu de los hombres (20:3).
+En ese libro son ==cuatro== los que miran desde arriba la sangre derramada: [[Mikhaʾel|Mīkhāʾél]], ʾŪřīʾél, Řāfāʾél y [[Gavriʾel|Gavřīʾél]] (9:1). Otra lista cuenta siete, y Řāfāʾél vela allí sobre el espíritu de los hombres (20:3).
 
 El libro de *Tobías* cuenta el mismo cargo en una casa. Un anciano ciego y una joven atormentada oran a la misma hora, y Řāfāʾél es enviado «*para curarlos a los dos*» (*Tobías* 3:16-17).
 

@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Baʿănāʾ* / בַּעֲנָא) means “son of distress”.
 
 ## The father of a builder
 
-After the Fish Gate, three men repair the wall side by side. The third is [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], son of Baʿănāʾ (*Nehemiah* 3:4). For the first two, the book goes back to the grandfather. For Tsādōq, it stops at the father. Five centuries earlier, two stewards of Shəlomoh were also called Baʿănāʾ (*1 Kings* 4:12 and 4:16).
+After the Fish Gate, three men repair the wall side by side. The third is [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], son of Baʿănāʾ (*Nehemiah* 3:4). For the first two, the book goes back to the grandfather. For [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], it stops at the father. Five centuries earlier, two stewards of [[Shelomoh|Shəlomoh]] were also called Baʿănāʾ (*1 Kings* 4:12 and 4:16).
 
 ## See also
 

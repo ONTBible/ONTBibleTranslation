@@ -1,0 +1,46 @@
+# Miřyām、Markosの母
+
+## 発音
+
+*miř-YAM* — *YAM*を強く発音します。
+
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+- *m*：はっきり聞こえます。「ア」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
+
+## **Shém**（名）
+
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία)。[[Mosheh|Moshèh]]の姉妹のヘブライ語の名を、ギリシア語風に書いたものです。意味は分かっていません。
+
+## 夜、祈りがささげられる家
+
+Miřyāmは[[Yerushalayim|Yəřūshālayim]]に住んでいます。家は、たくさんの人を迎えられる広さです。通りに面した戸口があり、それを開ける仕え女[[Rode|Rodē]]もいます。
+
+その夜、[[Kefaʾ|Kéfāʾ]]は牢にいます。**mèlèkh**は、次の日に彼を民の前に引き出すつもりです。多くの弟子が、彼女の家で祈っています。**malʾākh**、主に送られた者に解き放たれた[[Kefaʾ|Kéfāʾ]]は、気がつくと一人で通りにいます。==彼が向かうのは、この家です==（*使徒言行録* 12:12）。本文は、息子[[Markos]]の名でMiřyāmを紹介します。彼女の言葉は、一つも伝えていません。
+
+## あわせて読む
+
+息子：[[Markos]]。
+
+## 同じ名の人
+
+ほかに7人がこの名を持っています。
+
+- [[Miryam-de-Beit-Anyah|Béth-ʿAnyāhのMiřyām]]
+- [[Miryam-de-Migdal|MigdālのMiřyām]]
+- [[Miryam-de-Rome|RōmēのMiřyām]]
+- [[Miryam-enfant-de-la-famille-de-Mered|Miřyām、Mèřèdの一族の子]]
+- [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām、YaʿăqovとYōséの母]]
+- [[Miryam-mère-de-Yeshuaʿ|Miřyām、Yéshūaʿの母]]
+- [[Miryam-sœur-de-Mosheh|Miřyām、Moshèhの姉妹]]
+
+## どうして分かるのか
+
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、3137番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · מִרְיָם
+
+新約聖書はギリシア語で書かれ、この名をこの形でだけ記しています：Μαρία。ここに挙げたヘブライ語は、その背後にある名です。

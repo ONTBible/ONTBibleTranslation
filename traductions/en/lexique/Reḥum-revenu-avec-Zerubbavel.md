@@ -10,19 +10,19 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Řəḥūm* / רְחוּם) may mean “compassion”, or “gentleness”.
 
 ## At the head of the convoy
 
-Řəḥūm is the next to last of the eleven men named at the head of the first return from Bāvèl, with [[Zerubbavel|Zəřubbāvèl]] (*Ezra* 2:2). In the copy in *Nehemiah*, his name has lost its first letter to another: we read Nəḥūm (*Nehemiah* 7:7).
+Řəḥūm is the next to last of the eleven men named at the head of the first return from [[Bavel|Bāvèl]], with [[Zerubbavel|Zəřubbāvèl]] (*Ezra* 2:2). In the copy in *Nehemiah*, his name has lost its first letter to another: we read Nəḥūm (*Nehemiah* 7:7).
 
 ## A kohén of the same name
 
-Another list gives the leaders of the **kohănīm**, those who serve at the sanctuary, who also came up with Zəřubbāvèl. In it there is a Řəḥūm, between Shəkhanyāh and Məřémōth (*Nehemiah* 12:3). Is he the same man? It is possible. The text does not say.
+Another list gives the leaders of the **kohănīm**, those who serve at the sanctuary, who also came up with [[Zerubbavel|Zəřubbāvèl]]. In it there is a Řəḥūm, between Shəkhanyāh and Məřémōth (*Nehemiah* 12:3). Is he the same man? It is possible. The text does not say.
 
-The next generation opens another question. When the book goes back over these families one by one, we expect Řəḥūm. We read Ḥāřim, with [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] as its leader (*Nehemiah* 12:15). In Hebrew, the two names have the same letters, רחם and חרם. ==The first two have changed places.== Ḥāřim is also the name we read among the **kohănīm** who sign a pledge in the time of Nəḥèmyāh (*Nehemiah* 10:6 (10:5)). So the family was perhaps called Ḥāřim, and Řəḥūm would be a copying mistake.
+The next generation opens another question. When the book goes back over these families one by one, we expect Řəḥūm. We read [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], with [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] as its leader (*Nehemiah* 12:15). In Hebrew, the two names have the same letters, רחם and חרם. ==The first two have changed places.== [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] is also the name we read among the **kohănīm** who sign a pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 10:6 (10:5)). So the family was perhaps called [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], and Řəḥūm would be a copying mistake.
 
 ## The same name
 

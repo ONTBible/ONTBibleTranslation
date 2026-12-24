@@ -7,7 +7,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 Su madre acaba de darlo a luz, y dice:
 
@@ -23,7 +23,7 @@ El final de la frase es difícil. «Con **YHWH**» se entiende de ordinario como
 
 El juego con *qānīthī* es un juego de sonidos. El origen de la palabra está probablemente en otra parte. En árabe y en arameo, una palabra de la misma forma quiere decir ==«herrero»==. Uno de los descendientes de Qayin se llama precisamente [[Tūval-Qayin]], y trabaja el bronce y el hierro.
 
-En hebreo, *qayin* es también un nombre común, una sola vez: es la lanza de un guerrero (*2 Samuel* 21:16). Y es el nombre de un pueblo del desierto, los [[Qeni|quenitas]]: en *Números* 24:21-22, Bilʿām se dirige a ellos y los llama *Qāyin*.
+En hebreo, *qayin* es también un nombre común, una sola vez: es la lanza de un guerrero (*2 Samuel* 21:16). Y es el nombre de un pueblo del desierto, los [[Qeni|quenitas]]: en *Números* 24:21-22, [[Bilʿam|Bilʿām]] se dirige a ellos y los llama *Qāyin*.
 
 ## Los dos tributos
 

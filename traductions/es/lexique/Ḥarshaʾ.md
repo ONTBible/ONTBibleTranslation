@@ -9,13 +9,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥařshāʾ* / חַרְשָׁא): no se sabe qué significa este nombre.
 
 ## Una familia y un lugar
 
-Los hijos de Ḥařshāʾ son servidores del templo. Vuelven de Bāvèl después de los hijos de [[Meḥidaʾ|Məḥīdāʾ]] (*Esdras* 2:52; *Nehemías* 7:54). Unas líneas más adelante, el mismo libro nombra un sitio del país de Bāvèl de donde parten otros viajeros: Tél Ḥařshāʾ, «el montículo de Ḥařshāʾ» (*Esdras* 2:59). El nombre es el mismo. El texto no dice si la familia venía de allí.
+Los hijos de Ḥařshāʾ son servidores del templo. Vuelven de [[Bavel|Bāvèl]] después de los hijos de [[Meḥidaʾ|Məḥīdāʾ]] (*Esdras* 2:52; *Nehemías* 7:54). Unas líneas más adelante, el mismo libro nombra un sitio del país de [[Bavel|Bāvèl]] de donde parten otros viajeros: [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]], «el montículo de Ḥařshāʾ» (*Esdras* 2:59). El nombre es el mismo. El texto no dice si la familia venía de allí.
 
 ## Cómo lo sabemos
 

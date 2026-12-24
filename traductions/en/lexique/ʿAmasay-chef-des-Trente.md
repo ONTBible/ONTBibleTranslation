@@ -7,17 +7,17 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
-(*ʿĂmāsay* / עֲמָשַׂי). The meaning is not certain. We may recognize in it the verb *ʿāmas*, “to carry a load”.
+(*ʿĂmāsay* / עֲמָשַׂי). The meaning is not certain. We may recognize in it the verb *ʿāmas*, “to carry a load”, but that verb is written with a different letter.
 
 ## The answer at the gate of the refuge
 
-Some men of Binyāmin and Yəhūdāh come near Dāwid's refuge. He goes out to meet them. He has already been betrayed, and he asks: “*Is it in **shālōm** that you come to me?*” (*1 Chronicles* 12:18 (12:17)). **shālōm** is when nothing is missing between two people.
+Some men of [[Binyamin|Binyāmin]] and [[Yehudah|Yəhūdāh]] come near [[Dawid|Dāwid]]'s refuge. He goes out to meet them. He has already been betrayed, and he asks: “*Is it in **shālōm** that you come to me?*” (*1 Chronicles* 12:18 (12:17)). **shālōm** is when nothing is missing between two people.
 
-Then a **řūaḥ**, a breath, “*put on ʿĂmāsay*”, as you slip on a garment. And he says: “*To you, [[Dawid|Dāwid]]! And with you, son of Yishay: **shālōm**, **shālōm** to you, and **shālōm** to whoever helps you, for your God helps you*” (*1 Chronicles* 12:19 (12:18)). ==Dāwid receives them, and he makes them commanders of his band.==
+Then a **řūaḥ**, a breath, “*put on ʿĂmāsay*”, as you slip on a garment. And he says: “*To you, [[Dawid|Dāwid]]! And with you, son of [[Yishai|Yishay]]: **shālōm**, **shālōm** to you, and **shālōm** to whoever helps you, for your God helps you*” (*1 Chronicles* 12:19 (12:18)). ==[[Dawid|Dāwid]] receives them, and he makes them commanders of his band.==
 
-ʿĂmāsay is called “*chief of the Thirty*”, Dāwid's chosen band. Some think that he is [[ʿAmasaʾ|ʿĂmāsāʾ]], a relative of Dāwid. The text does not say so.
+ʿĂmāsay is called “*chief of the Thirty*”, [[Dawid|Dāwid]]'s chosen band. Some think that he is [[ʿAmasaʾ|ʿĂmāsāʾ]], a relative of [[Dawid|Dāwid]]. The text does not say so.
 
 ## The same name
 

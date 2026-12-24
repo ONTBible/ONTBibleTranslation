@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʿŌvāl* / עוֹבָל). The text does not explain this name, and ==the copyists themselves hesitated== over its form. *Genesis* 10:28 writes ʿŌvāl; *1 Chronicles* 1:22 writes ʿÉvāl. A single letter changes, a *wāw* becomes a *yōd*, and the two letters look very much alike to the eye.
 
@@ -19,7 +19,7 @@ Which of the two counts came first? Some think that the list originally had twel
 
 ʿŌvāl has been compared with a common place name in Yemen, *ʿAbīl*. It is a guess.
 
-There is, in the same book, another ʿÉvāl: a grandson of Séʿīř (*Genesis* 36:23). And a mountain also bears this name, facing Gərizzīm (*Deuteronomy* 11:29). Nothing links them to him.
+There is another [[ʿEval|ʿÉvāl]] in the same book: a grandson of [[Seʿir|Séʿīř]] (*Genesis* 36:23). And a mountain also bears this name, facing [[Gerizim|Gəřizīm]] (*Deuteronomy* 11:29). Nothing connects them to him.
 
 ## See also
 

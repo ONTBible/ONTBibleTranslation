@@ -9,19 +9,19 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥītūv* / אֲחִיטוּב). The name means “my brother is goodness”. It joins *ʾāḥ*, “brother”, and *tūv*, what is good, from the same family as **tōv**.
 
 ## The same three names, twice
 
-In the list of the **kohănīm**, we first read: ʾĂmařyāh, [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], Tsādōq (*1 Chronicles* 5:33-34 (6:7-8)). That Tsādōq serves under Dāwid. Four verses further on, the same three names come back, in the same order: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], ʾĂḥītūv, [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chronicles* 5:37-38 (6:11-12)). Here it is the second ʾĂḥītūv who is meant.
+In the list of the **kohănīm**, we first read: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]], [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Chronicles* 5:33-34 (6:7-8)). That [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] serves under [[Dawid|Dāwid]]. Four verses further on, the same three names come back, in the same order: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], ʾĂḥītūv, [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chronicles* 5:37-38 (6:11-12)). Here it is the second ʾĂḥītūv who is meant.
 
 In a family where the names of the elders were used again, this is possible. A copyist may also have written the same series twice. The text does not allow us to choose.
 
 ## An ancestor of ʿÈzřāʾ
 
-The line of ʿÈzřāʾ, the scribe who came back from Bāvèl, passes through him: “*son of Shallūm, son of Tsādōq, son of ʾĂḥītūv*” (*Ezra* 7:2). He would have lived in the time of the kings of Yəhūdāh, a few generations before the temple burned. Nothing is told of his life.
+The line of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], the scribe who came back from [[Bavel|Bāvèl]], passes through him: “*son of [[Shallum-fils-de-Tsadoq|Shallūm]], son of [[Tsadoq-pere-de-Shallum|Tsādōq]], son of ʾĂḥītūv*” (*Ezra* 7:2). He would have lived in the time of the kings of [[Yehudah|Yəhūdāh]], a few generations before the temple burned. Nothing is told of his life.
 
 ## See also
 

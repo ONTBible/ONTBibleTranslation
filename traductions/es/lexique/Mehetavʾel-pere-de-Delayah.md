@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Məhétavʾél* / מְהֵיטַבְאֵל) significa «**ʾÉl** hace bien». **ʾÉl** significa Dios.
 
 ## El abuelo
 
-Cuando Nəḥèmyāh habla de [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], el hombre pagado para asustarlo, da el nombre de su padre, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], y el de su abuelo, Məhétavʾél (*Nehemías* 6:10). Lo señala así con precisión, porque muchos hombres se llaman Shəmaʿyāh en esa época. El nombre de Məhétavʾél, en cambio, es muy raro. La única otra persona que lo lleva es [[Mehetavʾel-fille-de-Matred|una mujer]], la esposa de un rey de ʾĔdōm (*Génesis* 36:39).
+Cuando [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] habla de [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], el hombre pagado para asustarlo, da el nombre de su padre, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], y el de su abuelo, Məhétavʾél (*Nehemías* 6:10). Lo señala así con precisión, porque muchos hombres se llaman Shəmaʿyāh en esa época. El nombre de Məhétavʾél, en cambio, es muy raro. La única otra persona que lo lleva es [[Mehetavʾel-fille-de-Matred|una mujer]], la esposa de un rey de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:39).
 
 ## Ver también
 

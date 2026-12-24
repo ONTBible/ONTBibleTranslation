@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Bishlām* / בִּשְׁלָם). The name may mean “son of **shālōm**”. The word **shālōm** speaks of the state of someone who lacks nothing.
 
 ## A letter in Aramaic
 
-At the time when [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] reigns over Pāřas, three men and their companions send him a letter. Bishlām is named first, before [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] and [[Taveʾel|Tāvəʾél]]. It is written in Aramaic, the language of the kingdom's offices (*Ezra* 4:7).
+At the time when [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] reigns over [[Paras|Pāřas]], three men and their companions send him a letter. Bishlām is named first, before [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]] and [[Taveʾel|Tāvəʾél]]. It is written in Aramaic, the language of the kingdom's offices (*Ezra* 4:7).
 
-The book does not copy out this letter. It mentions it between two other complaints, both against the people of Yəřūshālayim. His probably went in the same direction.
+The book does not copy out this letter. It mentions it between two other complaints, both against the people of [[Yerushalayim|Yəřūshālayim]]. His probably went in the same direction.
 
 ## How we know this
 

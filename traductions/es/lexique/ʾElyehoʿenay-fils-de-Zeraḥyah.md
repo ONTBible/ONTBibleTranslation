@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) significa «mis ojos están vueltos hacia **YHWH**».
 
 ## Doscientos hombres que conducir
 
-ʾÈlyəhōʿénay, hijo de [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], deja Bāvèl con ʿÈzřāʾ. Conduce a doscientos hombres de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 8:4). Solo otras dos familias de ese viaje son más numerosas.
+ʾÈlyəhōʿénay, hijo de [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], deja [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Conduce a doscientos hombres de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Esdras* 8:4). Solo otras dos familias de ese viaje son más numerosas.
 
-Los suyos ya habían dado mucha gente al primer regreso: 2 812 hombres (*Esdras* 2:6). Los que conduce ʾÈlyəhōʿénay se habían quedado en Bāvèl hasta entonces.
+Los suyos ya habían dado mucha gente al primer regreso: 2 812 hombres (*Esdras* 2:6). Los que conduce ʾÈlyəhōʿénay se habían quedado en [[Bavel|Bāvèl]] hasta entonces.
 
 ## Ver también
 

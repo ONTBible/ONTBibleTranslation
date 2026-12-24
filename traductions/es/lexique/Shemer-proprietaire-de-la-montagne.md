@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shèmèř* / שֶׁמֶר). El nombre está cerca del verbo *shāmař*, guardar.
 
 ## La montaña vendida
 
-Shèmèř posee una montaña. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de Yisřāʾél, se la compra por dos *kikkāř* de plata, más de sesenta kilos. Construye allí una ciudad.
+Shèmèř posee una montaña. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], se la compra por dos *kikkāř* de plata, más de sesenta kilos. Construye allí una ciudad.
 
-Habría podido darle su propio nombre. Toma el del vendedor: «*según el **shém** de Shèmèř, el dueño de la montaña*», la llama Shoməřōn (*1 Reyes* 16:24). Será la capital del país.
+Habría podido darle su propio nombre. Toma el del vendedor: «*según el **shém** de Shèmèř, el dueño de la montaña*», la llama [[Shomron|Shoməřōn]] (*1 Reyes* 16:24). Será la capital del país.
 
 ## El mismo nombre
 

@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Bèřèd* / בֶּרֶד). El nombre se parece a *bāřād*, el granizo. No es seguro que venga de ahí.
 
 ## De padre a hijo
 
-La lista de ʾÈfřayim avanza una generación con cada nombre: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], «*Bèřèd su hijo, Taḥath su hijo*», y así sucesivamente (*1 Crónicas* 7:20). Bèřèd es, pues, un nieto de ʾÈfřayim, él mismo hijo de Yōséf.
+La lista de [[ʾEfrayim|ʾÈfřayim]] avanza una generación con cada nombre: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], «*Bèřèd su hijo, [[Taḥat-fils-de-Bered|Taḥath]] su hijo*», y así sucesivamente (*1 Crónicas* 7:20). Bèřèd es, pues, un nieto de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], él mismo hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
-Un lugar lleva también este nombre, en el desierto del mediodía. El pozo donde se detuvo Hāgāř se encuentra entre Qādésh y él (*Génesis* 16:14).
+Un lugar lleva también este nombre, en el desierto del mediodía. El pozo donde se detuvo [[Hagar|Hāgāř]] se encuentra entre [[Qadesh|Qādésh]] y él (*Génesis* 16:14).
 
 ## Ver también
 

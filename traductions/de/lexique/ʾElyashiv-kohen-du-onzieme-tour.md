@@ -1,0 +1,42 @@
+# ʾÈlyāshīv, kohén der elften Dienstabteilung
+
+## Aussprache
+
+*ʾäl-ja-SCHIW* — betont wird *SCHIW*.
+
+- *ʾ*: am Wortanfang hört man es kaum: Die Stimme setzt mit einem klaren Schlag ein.
+- *sch* (geschrieben *sh*): wie in „Schule“.
+- *w* (geschrieben *v*): wie das *w* in „Wasser“. Im Hebräischen ist es derselbe Buchstabe wie das *b*, ב, ohne seinen Punkt.
+
+## Der **Shém**
+
+(*ʾÈlyāshīv* / אֶלְיָשִׁיב) bedeutet „Gott stellt wieder her“, er bringt an seinen Platz zurück, was gefallen war.
+
+## Die elfte Dienstabteilung
+
+Ein **kohén** dient am Altar. Aber sie sind zu viele, um alle gleichzeitig dort zu sein. Das Los legt also die Reihenfolge von vierundzwanzig Gruppen fest, und die von ʾÈlyāshīv ist die elfte (*1. Chronik* 24:12). Ein anderer [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] ist viel bekannter. Er ist Hoher **kohén** zur Zeit von [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], und er baut mit seinen Brüdern das Schaftor in [[Yerushalayim|Yəřūshālayim]] wieder auf (*Nehemia* 3:1). Jahrhunderte trennen die beiden, und nichts sagt, dass sie verwandt sind.
+
+## Derselbe Name
+
+Acht weitere Personen tragen ihn.
+
+- [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv aus der Familie von Zattūʾ]]
+- [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv aus der zweiten Familie von Bānī]]
+- [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv, Sänger, verheiratet mit einer Fremden]]
+- [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv, Sohn von Yōyāqīm]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv, Sohn von ʾÈlyōʿénay]]
+- [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv, kohén, zuständig für die Vorratskammern]]
+- [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv, Vater von Yəhōḥānān]]
+- [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv, der das Schaftor baut]]
+
+## Woher wir das wissen
+
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort einmal.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort אֶלְיָשִׁיב.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · אֶלְיָשִׁיב
+
+Mehrere Personen tragen diesen Namen; die Nummer 475 gehört ihnen allen.

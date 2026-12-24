@@ -6,13 +6,13 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾÈflāl* / אֶפְלָל). The name may come from a Hebrew verb that means “to judge”, “to step in on someone's behalf”.
 
 ## A single verse, his name twice
 
-Lists of this kind repeat each name: once as a son, once as a father. “*Zāvād fathered ʾÈflāl, and ʾÈflāl fathered ʿŌvéd*” (*1 Chronicles* 2:37).
+Lists of this kind repeat each name: once as a son, once as a father. “[[Zavad-fils-de-Natan|Zāvād]] *fathered ʾÈflāl, and ʾÈflāl fathered [[ʿOved-fils-d-ʾEflal|ʿŌvéd]]*” (*1 Chronicles* 2:37).
 
 So ʾÈflāl is caught between [[Zavad-fils-de-Natan|Zāvād]] and [[ʿOved-fils-d-ʾEflal|ʿŌvéd]]. His father and his son have common names. His own is unique: no one else is called this in the Bible.
 

@@ -11,13 +11,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəvanyāhū* / שְׁבַנְיָהוּ): it is not clear what this name means. The end, Yāhū, is a short form of **YHWH**.
 
 ## The first of the seven
 
-Shəvanyāhū is a **kohén**: he serves in the sanctuary. When [[Dawid|Dāwid]] has the ark of **ʾĔlohīm** brought, seven **kohănīm** blow trumpets before it. Shəvanyāhū is named first (*1 Chronicles* 15:24). Most of the other names of that day are those of Ləwiyyim: carriers, singers, gatekeepers. This verse gives the part of the **kohănīm**. Their trumpets announce that the ark is coming.
+Shəvanyāhū is a **kohén**: he serves in the sanctuary. When [[Dawid|Dāwid]] has the ark of **ʾĔlohīm** brought, seven **kohănīm** blow trumpets before it. Shəvanyāhū is named first (*1 Chronicles* 15:24). Most of the other names of that day are those of [[Lewi|Ləwiyyim]]: carriers, singers, gatekeepers. This verse gives the part of the **kohănīm**. Their trumpets announce that the ark is coming.
 
 ## How we know this
 

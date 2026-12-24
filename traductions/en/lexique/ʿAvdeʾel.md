@@ -9,13 +9,13 @@
 - *duh*: a very short *uh*, almost swallowed.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿAvdəʾél* / עַבְדְּאֵל) means “servant of **ʾÉl**”.
 
 ## The father of a man sent to make an arrest
 
-The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has just burned the scroll of Yiřməyāhū. Now he wants the men who wrote it. He gives the order to three men, and the third is [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]], “*son of ʿAvdəʾél*” (*Jeremiah* 36:26).
+The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has just burned the scroll of [[Yirmeyahu|Yiřməyāhū]]. Now he wants the men who wrote it. He gives the order to three men, and the third is [[Shelemyahu-fils-de-ʿAvdeʾel|Shèlèmyāhū]], “*son of ʿAvdəʾél*” (*Jeremiah* 36:26).
 
 ʿAvdəʾél is named only there. No other man has this name in the Hebrew books.
 

@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה) significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
 
 ## La aldea de los cantores
 
-Bèřèkhyāh cierra la lista de los Ləwiyyim, antes de la de los porteros. El versículo termina con estas palabras: «*que vive en las aldeas de Nətofāthī*» (*1 Crónicas* 9:16). Pueden hablar de él, o de su abuelo [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+Bèřèkhyāh cierra la lista de los [[Lewi|Ləwiyyim]], antes de la de los porteros. El versículo termina con estas palabras: «*que vive en las aldeas de [[Netofah|Nətofāthī]]*» (*1 Crónicas* 9:16). Pueden hablar de él, o de su abuelo [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
 
-En esas aldeas vivían cantores. El día en que se celebra la muralla de Yəřūshālayim, por fin reconstruida, van a buscarlos hasta allí (*Nehemías* 12:28). El versículo no dice si Bèřèkhyāh cantaba.
+En esas aldeas vivían cantores. El día en que se celebra la muralla de [[Yerushalayim|Yəřūshālayim]], por fin reconstruida, van a buscarlos hasta allí (*Nehemías* 12:28). El versículo no dice si Bèřèkhyāh cantaba.
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿIddō* / עִדּוֹ). We do not know exactly what this name means.
 
 ## ʿIddō or ʿĂdāyāh?
 
-ʿIddō is from the tribe of Léwī, in the family of Géřəshōn. A list goes down from father to son: [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]], ʿIddō, [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Chronicles* 6:6 (6:21)).
+ʿIddō is from the tribe of [[Lewi|Léwī]], in the family of [[Gereshon|Géřəshōn]]. A list goes down from father to son: [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]], ʿIddō, [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Chronicles* 6:6 (6:21)).
 
-Twenty verses later, the same family is given going back up. Before Zèřaḥ, we read ʿĂdāyāh there, and not ʿIddō (*1 Chronicles* 6:26 (6:41)). It may be the same man, whose name was written down in two ways. The text does not say.
+Twenty verses later, the same family is given going back up. Before [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]], we read ʿĂdāyāh there, and not ʿIddō (*1 Chronicles* 6:26 (6:41)). It may be the same man, whose name was written down in two ways. The text does not say.
 
 ## See also
 

@@ -6,7 +6,7 @@
 
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Mākhī* / מָכִי). We do not know what this name means.
 
@@ -14,7 +14,7 @@
 
 Mākhī is the last father named on the list of the twelve explorers. His son [[Geʾuʾel|Gəʾūʾél]] represents [[Gad-fils-de-Yaʿaqov|Gād]] on it (*Numbers* 13:15).
 
-Later, this tribe will not settle in Kənaʿan itself. It will ask to stay on the other side of the Yařdén, to the east, because the land there is good for flocks (*Numbers* 32:1-5). Of Mākhī himself, we know only the name. No one else bears it in the Bible.
+Later, this tribe will not settle in [[Kenaʿan|Kənaʿan]] itself. It will ask to stay on the other side of the [[Yarden|Yařdén]], to the east, because the land there is good for flocks (*Numbers* 32:1-5). Of Mākhī himself, we know only the name. No one else bears it in the Bible.
 
 ## See also
 

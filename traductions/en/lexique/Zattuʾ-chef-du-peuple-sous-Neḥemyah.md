@@ -8,15 +8,15 @@
 - *ʾ*: written, but not heard here.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zattūʾ* / זַתּוּא). We do not know what this name means.
 
 ## An oath
 
-Zattūʾ is the fourth of the leaders of the people on the written pledge, between [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām]] and [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī]] (*Nehemiah* 10:15 (10:14)). A [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] family had come home from Bāvèl at the first return. He is perhaps its head.
+Zattūʾ is the fourth of the leaders of the people on the written pledge, between [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām]] and [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī]] (*Nehemiah* 10:15 (10:14)). A [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] family had come home from [[Bavel|Bāvèl]] at the first return. He is perhaps its head.
 
-Setting a seal is not a light act. Those who pledge themselves accept an oath, and a curse if they do not keep their word. They swear to walk in the *tōřāh* given by the hand of Moshèh (*Nehemiah* 10:30 (10:29)).
+Setting a seal is not a light act. Those who pledge themselves accept an oath, and a curse if they do not keep their word. They swear to walk in the *tōřāh* given by the hand of [[Mosheh|Moshèh]] (*Nehemiah* 10:30 (10:29)).
 
 ## The same name
 

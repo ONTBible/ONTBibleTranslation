@@ -4,15 +4,15 @@
 
 *ahp-FEE-ah* — the stress is on *FEE*.
 
-## The shém
+## The **Shém**
 
 (*Apfia* / Ἀπφία). This name probably does not come from Greek. We do not know what it means.
 
 ## “The sister”
 
-The letter to Filēmōn is not addressed to him alone. Shāʾūl also greets “*Apfia, the sister, and Arkhippos, our fellow soldier*” (*Philemon* 1:2). “Sister” here means that she is attached to Yéshūaʿ, like them.
+The letter to [[Filemon|Filēmōn]] is not addressed to him alone. [[Shaʾul-de-Tarsos|Shāʾūl]] also greets “*Apfia, the sister, and [[Arkhippos]], our fellow soldier*” (*Philemon* 1:2). “Sister” here means that she is attached to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], like them.
 
-Her name comes right after that of Filēmōn. She may have been his **ʾishshāh**, and [[Arkhippos]] their son. The text does not say. In any case she heard what Shāʾūl was asking for Onēsimos, the slave of the house.
+Her name comes right after that of [[Filemon|Filēmōn]]. She may have been his **ʾishshāh**, and [[Arkhippos]] their son. The text does not say. In any case she heard what [[Shaʾul-de-Tarsos|Shāʾūl]] was asking for [[Onesimos|Onēsimos]], the slave of the house.
 
 ## How we know this
 

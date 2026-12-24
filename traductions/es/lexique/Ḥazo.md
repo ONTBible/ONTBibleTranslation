@@ -6,13 +6,13 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Ḥăzō* / חֲזוֹ). No se sabe qué significa este nombre.
 
 ## Una noticia de la familia
 
-[[ʾAvraham|ʾAvřāhām]] acaba de bajar de la montaña con su hijo [[Yitsḥaq|Yitsḥāq]], vivo. Le anuncian entonces que [[Milkah|Milkāh]] «*ha dado a luz, también ella, hijos a Nāḥōř, tu hermano*» (*Génesis* 22:20).
+[[ʾAvraham|ʾAvřāhām]] acaba de bajar de la montaña con su hijo [[Yitsḥaq|Yitsḥāq]], vivo. Le anuncian entonces que [[Milkah|Milkāh]] «*ha dado a luz, también ella, hijos a [[Naḥor-fils-de-Teraḥ|Nāḥōř]], tu hermano*» (*Génesis* 22:20).
 
 Ḥăzō es el quinto de esos hijos (*Génesis* 22:22). Su nombre solo está escrito ahí. La Biblia no dice qué fue de él.
 

@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shammay* / שַׁמַּי). We do not know what this name means.
 
 ## A son with the name of a town
 
-Shammay is the son of [[Reqem-fils-de-Ḥevron|Řèqèm]] and the father of [[Maʿon-fils-de-Shammay|Māʿōn]] (*1 Chronicles* 2:44-45). The family is linked to Kālév, son of Ḥètsřōn, in the tribe of Yəhūdāh.
+Shammay is the son of [[Reqem-fils-de-Ḥevron|Řèqèm]] and the father of [[Maʿon-fils-de-Shammay|Māʿōn]] (*1 Chronicles* 2:44-45). The family is linked to [[Kalev-fils-de-Ḥetsron|Kālév]], son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], in the tribe of [[Yehudah|Yəhūdāh]].
 
-A few verses earlier, another [[Shammay-fils-d-ʾOnam|Shammay]] is the son of ʾŌnām. A third appears in chapter 4. All three are of Yəhūdāh. This one can be recognized by his son, whose name is also that of a town in the south.
+A few verses earlier, another [[Shammay-fils-d-ʾOnam|Shammay]] is the son of [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. A third appears in chapter 4. All three are of [[Yehudah|Yəhūdāh]]. This one can be recognized by his son, whose name is also that of a town in the south.
 
 ## See also
 

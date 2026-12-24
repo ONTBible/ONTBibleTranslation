@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Sumeōn* / Συμεών). This Hebrew name, written in Greek, comes from the verb *shāmaʿ*, to hear. Léʾāh had given it to her second son, because **YHWH** had heard her (*Genesis* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Sumeōn* / Συμεών). This Hebrew name, written in Greek, comes from the verb *shāmaʿ*, to hear. [[Leʾah|Léʾāh]] had given it to her second son, because **YHWH** had heard her (*Genesis* 29:33).
 
 ## Two ways of writing it in Greek
 
 Greek knows two forms of this name. *Sumeōn* stays close to the Hebrew. *Simōn* is shorter and already existed as a Greek name. *Luke* uses the first here, that of the ancestors.
 
-This Shimʿōn is the son of [[Yehudah-fils-de-Yosef|Yəhūdāh]] and the father of [[Lewi-fils-de-Shimʿon|Léwī]] (*Luke* 3:29-30). He would have lived in the time of the kings of Yəhūdāh.
+This Shimʿōn is the son of [[Yehudah-fils-de-Yosef|Yəhūdāh]] and the father of [[Lewi-fils-de-Shimʿon|Léwī]] (*Luke* 3:29-30). He would have lived in the time of the kings of [[Yehudah|Yəhūdāh]].
 
 ## See also
 

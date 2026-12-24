@@ -4,35 +4,37 @@
 
 *KEN* — una sola sílaba.
 
-- *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
+- *n*: se dice entera, con la punta de la lengua, como en «mano».
 
-## «No se hace así entre nosotros»
+## «Aquí no se hace así»
 
-Yaʿăqov trabajó siete años para casarse con Řāḥél. La mañana de la boda, descubre que le han dado a la hermana mayor. Protesta, y el padre responde: «*No se hace* kén *entre nosotros, dar a la pequeña antes que a la mayor*» (Génesis 29:26). Así. De esa manera.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] trabajó siete años para casarse con [[Raḥel|Řāḥél]]. La mañana después de la boda, descubre que le han dado a la hermana mayor. Protesta, y el padre responde: «*No se hace* kén *entre nosotros, dar a la pequeña antes que a la mayor*» (Génesis 29:26). Así. De esa manera.
 
-*Kén* (כֵּן) dice ==la manera==. Muestra una cosa ya puesta, una palabra, un gesto, un modelo, y dice: como eso.
+*Kén* (כֵּן) dice ==la manera==. Señala algo que ya está puesto, una palabra, un gesto, un modelo, y dice: como eso. Es nuestro *así*.
 
 ## Las seis veces del primer relato
 
-Génesis 1 lo coloca seis veces, en una frase de dos palabras: *wa-yəhī khén*, «*y así fue*» (versículos 7, 9, 11, 15, 24 y 30). **ʾĔlohīm** acaba de formular. Y la cosa está ahí, conforme a lo que se ha dicho.
+Génesis 1 lo coloca seis veces, en una frase de dos palabras: *wa-yəhī khén*, «*y así fue*» (versículos 7, 9, 11, 15, 24 y 30). **ʾĔlohīm** acaba de formular. Y la cosa está ahí, tal como se dijo.
 
-La ONT traduce esas dos palabras por una frase entera: «*y advino, y permaneció conforme a lo que había sido formulado*». «Advino» viene del verbo. «Conforme» viene de *kén*. «Permaneció» lo añade la ONT, para hacer oír que la cosa se sostiene.
+La ONT traduce esas dos palabras por una frase entera: «*y advino, y permaneció conforme a lo que había sido formulado*». «Advino» viene del verbo. «Conforme» viene de *kén*. «Permaneció» lo añade la ONT, para que se oiga que la cosa se sostiene.
 
-Quita *kén*, y queda «y fue»: algo tuvo lugar. Vuelve a ponerlo, y la palabra y el hecho se recubren.
+Quita *kén*, y queda «y fue»: algo tuvo lugar. Vuelve a ponerlo, y ==lo dicho y lo hecho coinciden==.
 
 Aquí se escribe *khén*, con un sonido más suave, porque la palabra anterior acaba en vocal. Es la misma palabra.
 
 ## Las frases que ayuda a construir
 
-- *ʿal kén*, «a causa de eso»: «*por eso un* **ʾīsh** *deja a su padre y a su madre*» (Génesis 2:24).
-- *lā-khén*, «por eso»: los **nəvīʾīm** lo emplean a menudo para pasar del reproche a la sentencia.
+- *ʿal kén*, «por eso»: «*por eso un* **ʾīsh** *deja a su padre y a su madre*» (Génesis 2:24).
+- *lā-khén*, «así que»: los **nəvīʾīm** lo emplean a menudo para pasar del reproche a la sentencia.
 - *ʾaḥăřé khén*, «después de eso» (Génesis 15:14).
 
-## Casi «sí»
+## Así es
 
-El hebreo bíblico no tiene una palabra corriente para «sí». *Kén* se acerca a veces. Le preguntan a una mujer de [[Yeriḥo|Yəřīḥō]] dónde están los hombres, y ella responde «kén, *esos hombres vinieron a mi casa*» (Josué 2:4). El diccionario de Brown, Driver y Briggs ve ahí otra palabra de la misma forma, *kén*, «justo, recto, exacto». Es la de los hermanos de Yōséf que se defienden: «*somos* kénīm, *gente recta*» (Génesis 42:11).
+El hebreo bíblico no tiene una palabra corriente para «sí». *Kén* se acerca a veces. A una mujer de [[Yeriḥo|Yəřīḥō]] le preguntan dónde están los hombres, y ella responde «kén, *esos hombres vinieron a mi casa*» (Josué 2:4). *Así es*, diríamos nosotros, y es un sí.
 
-Quizá sea también ella la que se oye en el vado del [[Yarden|Yařdén]]. Unos soldados hacen decir allí *shibbolèth* a cada fugitivo; uno responde *sibbolèth*, «*y no lograba hablar* kén» (Jueces 12:6). No pronunciaba bien, y eso le costó la vida.
+El diccionario de Brown, Driver y Briggs ve ahí otra palabra de la misma forma, *kén*, «justo, recto, exacto». Es la de los hermanos de [[Yosef-fils-de-Yaʿaqov|Yōséf]] cuando se defienden: «*somos* kénīm, *gente recta*» (Génesis 42:11).
+
+Quizá sea también ella la que se oye en el vado del [[Yarden|Yařdén]]. Unos soldados hacen decir allí *shibbolèth* a cada fugitivo; uno responde *sibbolèth*, «*y no lograba hablar* kén» (Jueces 12:6). No le salía como era, y eso le costó la vida.
 
 Más tarde, en hebreo, *kén* se volvió el «sí» de todos los días.
 

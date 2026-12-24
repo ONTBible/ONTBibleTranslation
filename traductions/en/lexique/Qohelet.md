@@ -8,7 +8,7 @@
 - *h*: a real breath, as in “house”.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Qohèlèth* / קֹהֶלֶת) — ==the one who gathers==. The word comes from the root of **qāhāl**, the assembly that is called together. But it has two oddities, and they need to be seen.
 
@@ -26,7 +26,7 @@ He gathers people: “*Qohèlèth also taught* **daʿath** *to the people*” (*
 
 ## What he says about himself
 
-“*Words of Qohèlèth, son of [[Dāwid]], king in [[Yerushalayim|Yəřūshālayim]]*” (*Ecclesiastes* 1:1). Then: “*I, Qohèlèth, was king over Yisřāʾél in Yəřūshālayim, and I set my* **lév** *to search and to explore through* **ḥokhmāh**” (*Ecclesiastes* 1:12-13). The text stops there. Tradition recognized [[Shelomoh|Shəlomoh]] in this; ==the book never says that name==.
+“*Words of Qohèlèth, son of [[Dāwid]], king in [[Yerushalayim|Yəřūshālayim]]*” (*Ecclesiastes* 1:1). Then: “*I, Qohèlèth, was king over [[Yisraʾel|Yisřāʾél]] in [[Yerushalayim|Yəřūshālayim]], and I set my* **lév** *to search and to explore through* **ḥokhmāh**” (*Ecclesiastes* 1:12-13). The text stops there. Tradition recognized [[Shelomoh|Shəlomoh]] in this; ==the book never says that name==.
 
 ## The word that frames everything
 

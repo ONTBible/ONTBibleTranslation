@@ -7,13 +7,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Tsōfaḥ* / צוֹפַח). We do not really know what this name means.
 
 ## Eleven sons
 
-Tsōfaḥ is the first son of [[Ḥotam-fils-de-Ḥever|Ḥōthām]], whom the verse here calls Hélèm (*1 Chronicles* 7:35). He is from the tribe of ʾĀshéř.
+Tsōfaḥ is the first son of [[Ḥotam-fils-de-Ḥever|Ḥōthām]], whom the verse here calls Hélèm (*1 Chronicles* 7:35). He is from the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ==He has eleven sons, more than any other father in this list.== It takes two verses to write them (*1 Chronicles* 7:36-37). Thanks to two of them, [[Shuʿal|Shūʿāl]] and [[Yitran-fils-de-Tsofaḥ|Yithřān]], the family seems to go on for one more generation.
 

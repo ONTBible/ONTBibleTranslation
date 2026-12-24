@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ss*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾAssīř* / אַסִּיר). In Hebrew, the same word means “prisoner”.
 
 ## The second of the name
 
-This ʾAssīř is from the tribe of Léwī, in the family of [[Qoraḥ|Qořaḥ]]. His father is [[ʾEvyasaf|ʾÈvyāsāf]] (*1 Chronicles* 6:8 (6:23)). A [[ʾAssir-fils-de-Qoraḥ|first ʾAssīř]], son of Qořaḥ, is named one verse earlier.
+This ʾAssīř is from the tribe of [[Lewi|Léwī]], in the family of [[Qoraḥ|Qořaḥ]]. His father is [[ʾEvyasaf|ʾÈvyāsāf]] (*1 Chronicles* 6:8 (6:23)). A [[ʾAssir-fils-de-Qoraḥ|first ʾAssīř]], son of [[Qoraḥ|Qořaḥ]], is named one verse earlier.
 
-The ancestors of the singer Hémān pass through him: “*son of Taḥath, son of ʾAssīř, son of ʾÈvyāsāf, son of Qořaḥ*” (*1 Chronicles* 6:22 (6:37)). Why call a child “prisoner”? The text says nothing about it.
+The ancestors of the singer [[Heman-le-chanteur|Hémān]] pass through him: “*son of [[Taḥat-fils-d-ʾAssir|Taḥath]], son of ʾAssīř, son of [[ʾEvyasaf|ʾÈvyāsāf]], son of [[Qoraḥ|Qořaḥ]]*” (*1 Chronicles* 6:22 (6:37)). Why call a child “prisoner”? The text says nothing about it.
 
 ## See also
 

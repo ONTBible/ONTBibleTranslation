@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”, from the verb *nāthan*, to give. **ʾÉl** is a name of God.
 
 ## Known through a son
 
-Nəthanʾél does nothing in the story. He is named once, to say whose son [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] is (*1 Chronicles* 24:6). This son is a scribe: he knows how to write, and he is entrusted with an important list, that of the twenty-four turns of the **kohănīm**. So Nəthanʾél is a Léwī, like him. In Hebrew, a man is often introduced by his father. This makes it possible to tell him apart from all the other Shəmaʿyāhs, and there are many of them.
+Nəthanʾél does nothing in the story. He is named once, to say whose son [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] is (*1 Chronicles* 24:6). This son is a scribe: he knows how to write, and he is entrusted with an important list, that of the twenty-four turns of the **kohănīm**. So Nəthanʾél is a [[Lewi|Léwī]], like him. In Hebrew, a man is often introduced by his father. This makes it possible to tell him apart from all the other Shəmaʿyāhs, and there are many of them.
 
 ## See also
 

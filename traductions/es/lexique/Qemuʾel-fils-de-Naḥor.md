@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Qəmūʾél* / קְמוּאֵל). No se sabe qué significa este nombre.
 
 ## El tercero de los ocho
 
-[[Milkah|Milkāh]] da ocho hijos a [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. De seis de ellos, la lista no cita ningún hijo. Qəmūʾél es una de las dos excepciones: es «*padre de ʾĂřām*» (*Génesis* 22:21). La otra es [[Betuʾel|Bəthūʾél]], padre de [[Rivqah|Řivqāh]].
+[[Milkah|Milkāh]] da ocho hijos a [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. De seis de ellos, la lista no cita ningún hijo. Qəmūʾél es una de las dos excepciones: es «*padre de [[ʾAram-fils-de-Qemuʾel|ʾĂřām]]*» (*Génesis* 22:21). La otra es [[Betuʾel|Bəthūʾél]], padre de [[Rivqah|Řivqāh]].
 
-La Biblia no dice más de él. Otros dos hombres llevan su nombre: uno de la tribu de ʾÈfřayim, el otro de la de Léwī.
+La Biblia no dice más de él. Otros dos hombres llevan su nombre: uno de la tribu de [[ʾEfrayim|ʾÈfřayim]], el otro de la de [[Lewi|Léwī]].
 
 ## Ver también
 

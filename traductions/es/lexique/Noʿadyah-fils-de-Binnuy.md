@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Nōʿadyāh* / נוֹעַדְיָה) significa «encuentro con Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Cuatro testigos para el oro
 
-El viaje de ʿÈzřāʾ ha terminado. Al cuarto día, en Yəřūshālayim, se pesan la plata, el oro y los objetos traídos de Bāvèl. Cuatro hombres están allí para recibirlos. A Nōʿadyāh, hijo de [[Binnuy-pere-de-Noʿadyah|Binnūy]], se lo nombra el último. Es de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]], como [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] (*Esdras* 8:33).
+El viaje de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] ha terminado. Al cuarto día, en [[Yerushalayim|Yəřūshālayim]], se pesan la plata, el oro y los objetos traídos de [[Bavel|Bāvèl]]. Cuatro hombres están allí para recibirlos. A Nōʿadyāh, hijo de [[Binnuy-pere-de-Noʿadyah|Binnūy]], se lo nombra el último. Es de la tribu de [[Lewi|Léwī]], como [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] (*Esdras* 8:33).
 
-Una mujer lleva también este nombre: [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]], que habla en nombre de Dios y trata de asustar a Nəḥèmyāh (*Nehemías* 6:14).
+Una mujer lleva también este nombre: [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]], que habla en nombre de Dios y trata de asustar a [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 6:14).
 
 ## Ver también
 

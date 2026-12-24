@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). The name means “**YHWH** holds firm”. It ends with *Yāh*, a short form of **YHWH**.
 
 ## The brother of ʿOthnīʾél
 
-[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] has two sons (*1 Chronicles* 4:13). [[ʿOtniʾel|ʿOthnīʾél]] takes a city and frees his people. Səřāyāh has no war story. But he is the father of Yōʾāv, the ancestor of the Valley of the Craftsmen, “*for they were craftsmen*” (*1 Chronicles* 4:14). In the same family, one brother left the name of a fighter, and the other left people with a craft.
+[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] has two sons (*1 Chronicles* 4:13). [[ʿOtniʾel|ʿOthnīʾél]] takes a city and frees his people. Səřāyāh has no war story. But he is the father of [[Yoʾav-fils-de-Serayah|Yōʾāv]], the ancestor of the Valley of the Craftsmen, “*for they were craftsmen*” (*1 Chronicles* 4:14). In the same family, one brother left the name of a fighter, and the other left people with a craft.
 
 ## See also
 

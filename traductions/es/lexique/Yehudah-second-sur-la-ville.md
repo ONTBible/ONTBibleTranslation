@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yəhūdāh* / יְהוּדָה). Cuando Léʾāh da este nombre a su hijo, lo relaciona con el verbo alabar: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה). Cuando [[Leʾah|Léʾāh]] da este nombre a su hijo, lo relaciona con el verbo alabar: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35).
 
 ## Un Yəhūdāh de la tribu de Binyāmin
 
-El nombre es el de una tribu, y este hombre es de otra: está puesto con la gente de Binyāmin. El texto lo llama «*hijo de ha-Sənūʾāh*». Es probablemente un nombre de familia ([[Senaʾah|Sənāʾāh]]).
+El nombre es el de una tribu, y este hombre es de otra: está puesto con la gente de [[Binyamin|Binyāmin]]. El texto lo llama «*hijo de ha-Sənūʾāh*». Es probablemente un nombre de familia ([[Senaʾah|Sənāʾāh]]).
 
-Tiene un cargo en Yəřūshālayim: «*sobre la ciudad, como segundo*» (*Nehemías* 11:9). Se puede entender también «*sobre la segunda ciudad*», pues un barrio llevaba ese nombre (*2 Reyes* 22:14).
+Tiene un cargo en [[Yerushalayim|Yəřūshālayim]]: «*sobre la ciudad, como segundo*» (*Nehemías* 11:9). Se puede entender también «*sobre la segunda ciudad*», pues un barrio llevaba ese nombre (*2 Reyes* 22:14).
 
 ## Ver también
 

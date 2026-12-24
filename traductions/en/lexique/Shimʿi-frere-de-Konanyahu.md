@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי) is related to *shāmaʿ*, to hear. The exact meaning is not certain.
 
 ## Second to his brother
 
-Two brothers are in charge of the storerooms of the Temple. [[Konanyahu|Kōnanyāhū]] commands. Shimʿī is “*second*” (*2 Chronicles* 31:12). They are entrusted with what the people have brought: the gifts, the tenth part of the harvests, the things set apart for **YHWH**. Ten overseers are “*under the hand of Kōnanyāhū and of Shimʿī his brother*” (*2 Chronicles* 31:13). So the verse always names the two together.
+Two brothers are in charge of the storerooms of the Temple. [[Konanyahu|Kōnanyāhū]] commands. Shimʿī is “*second*” (*2 Chronicles* 31:12). They are entrusted with what the people have brought: the gifts, the tenth part of the harvests, the things set apart for **YHWH**. Ten overseers are “*under the hand of [[Konanyahu|Kōnanyāhū]] and of Shimʿī his brother*” (*2 Chronicles* 31:13). So the verse always names the two together.
 
 ## See also
 

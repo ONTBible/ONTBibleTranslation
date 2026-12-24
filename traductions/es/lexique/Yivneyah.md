@@ -8,13 +8,13 @@
 - *ne*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yivnəyāh* / יִבְנְיָה). El nombre significa «Yāh construye». *Yāh* es una forma corta de **YHWH**.
 
 ## Un nombre que conviene al momento
 
-Yivnəyāh vive en Yəřūshālayim después de la vuelta de Bāvèl. Es el tiempo en que se levantan de nuevo los muros y las casas. La casualidad quiere que su nombre hable de construir. Es jefe de familia en la tribu de Binyāmin, y su padre es [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1 Crónicas* 9:8).
+Yivnəyāh vive en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]]. Es el tiempo en que se levantan de nuevo los muros y las casas. La casualidad quiere que su nombre hable de construir. Es jefe de familia en la tribu de [[Binyamin|Binyāmin]], y su padre es [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1 Crónicas* 9:8).
 
 Al final del mismo versículo, un nombre casi igual, [[Yivniyyah|Yivniyyāh]], es el de un antepasado de otra familia.
 

@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʿĪřād* / עִירָד). ==We do not know what this name means.== The dictionaries give no etymology for it.
 
@@ -22,7 +22,7 @@ He is ==a link in a chain==. The line passes through him to reach [[Lamekh-fils-
 
 ## A name that shifted
 
-The Greek translators write *Gaïdad*. The *g* at the beginning renders the *ʿayin*, as in “Gaza”, which Hebrew writes *ʿAzzāh*. The middle, *-dad* instead of *-řād*, probably comes from a ř read as a d: in Hebrew, ר and ד look very much alike.
+The Greek translators write *Gaïdad*. The *g* at the beginning stands for the *ʿayin*, as in “Gaza”, which Hebrew writes [[ʿAzzah|ʿAzzāh]]. The ending, *-dad* instead of *-řād*, probably comes from a ř read as a d: in Hebrew, ר and ד look very much alike.
 
 ## See also
 

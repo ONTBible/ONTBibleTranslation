@@ -9,15 +9,15 @@
 
 ## Un pueblo al que se golpea de paso
 
-(*ha-zūzīm* / הַזּוּזִים). Unos reyes venidos del oriente bajan hacia el mediodía, al oriente del Yařdén, y golpean todo lo que se encuentra en su camino. El texto cuenta los golpes: los **řəfāʾīm** en [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==los Zūzīm en [[Ham|Hām]]==, los [[ʾEmim|ʾÉmīm]] en [[Shaweh-Qiryatayim|Shāwéh Qiřyāthāyim]], luego los [[Ḥorim|Ḥořīm]] en la montaña (Génesis 14:5-6).
+(*ha-zūzīm* / הַזּוּזִים). Unos reyes venidos del oriente bajan hacia el mediodía, al oriente del [[Yarden|Yařdén]], y golpean todo lo que se encuentra en su camino. El texto cuenta los golpes: los **řəfāʾīm** en [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==los Zūzīm en [[Ham|Hām]]==, los [[ʾEmim|ʾÉmīm]] en [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], luego los [[Ḥorim|Ḥořīm]] en la montaña (Génesis 14:5-6).
 
-Estos cuatro nombres tienen un punto en común. Son, en el recuerdo de Yisřāʾél, ==los habitantes de antes==: los que tenían estas tierras cuando ʿAmmōn, Moʾāv y ʾĔdōm todavía no estaban allí. La guerra de los reyes atraviesa un mundo más viejo que el de los lectores.
+Estos cuatro nombres tienen un punto en común. Son, en el recuerdo de [[Yisraʾel|Yisřāʾél]], ==los habitantes de antes==: los que tenían estas tierras cuando [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] y [[ʾEdom|ʾĔdōm]] todavía no estaban allí. La guerra de los reyes atraviesa un mundo más viejo que el de los lectores.
 
 ## Un solo versículo, y quizá otro nombre
 
-No se lee ==Zūzīm== en ninguna otra parte. Pero otro libro habla de un pueblo de nombre casi semejante, en el mismo lugar: los ==Zamzummīm==. Así, dice, llamaban los ʿAmmonīm a los **řəfāʾīm** que habitaban allí antes que ellos, «*un pueblo grande, numeroso, de alta estatura*» (Deuteronomio 2:20-21).
+No se lee ==Zūzīm== en ninguna otra parte. Pero otro libro habla de un pueblo de nombre casi semejante, en el mismo lugar: los [[Zamzummim|Zamzummīm]]. Así, dice, llamaban los [[ʿAmmon|ʿAmmonīm]] a los **řəfāʾīm** que habitaban allí antes que ellos, «*un pueblo grande, numeroso, de alta estatura*» (Deuteronomio 2:20-21).
 
-¿Es el mismo pueblo? Se piensa desde hace mucho. Un rollo encontrado en Qumrān, que cuenta la misma guerra en arameo, escribe ya «los Zumzamim, que estaban en ʿAmmōn», allí donde *Génesis* 14 tiene ==Zūzīm==. Pero es quizá una explicación, y no un recuerdo.
+¿Es el mismo pueblo? Se piensa desde hace mucho. Un rollo encontrado en Qumrān, que cuenta la misma guerra en arameo, escribe ya «los Zumzamim, que estaban en [[ʿAmmon|ʿAmmōn]]», allí donde *Génesis* 14 tiene ==Zūzīm==. Pero es quizá una explicación, y no un recuerdo.
 
 ## Qué significa el nombre
 

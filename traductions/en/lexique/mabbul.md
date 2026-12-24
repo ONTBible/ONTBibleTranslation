@@ -9,36 +9,38 @@
 
 ## The waters that had been separated
 
-Remember the beginning. Everything was water. Then **ʾĔlohīm** put a vault, *řāqīaʿ*, between the waters above and the waters below, and he gathered those below so that the dry ground would appear (Genesis 1:6-9). We live in the space he cleared.
+Go back to the beginning. Everything was water. Then **ʾĔlohīm** put a vault, *řāqīaʿ*, between the waters above and the waters below, and he gathered those below so that dry ground would appear (Genesis 1:6-9). We live in the space he cleared.
 
 Now look at what happens in the days of [[Noaḥ]]:
 
 > “*On that day all the springs of the great* təhōm *split open, and the openings of the* **shāmayim** *were opened.*” (Genesis 7:11)
 
-The water comes from below. The water comes from above. It is not just heavy rain: what had been separated comes together again. For this, Hebrew has a word apart, **mabbūl** (מַבּוּל).
+Water comes from below. Water comes from above. This is more than heavy rain: ==what had been separated is closing in again==. Hebrew has a word of its own for it, **mabbūl** (מַבּוּל).
 
-## A reserved word
+## A word kept for one thing
 
-It appears thirteen times in the Hebrew Bible. Twelve are in the story of Noaḥ and his sons. Other floods, rivers that overflow, have other names.
+English says “flood”. A river can flood every spring, and so can a basement. **Mabbūl** is never used that way.
 
-The thirteenth is in a psalm of storm: “**YHWH** *sat at the* **mabbūl**, *and* **YHWH** *sits,* **mèlèkh**, **lə-ʿōlām**” (Psalm 29:10). The waters roar, and he is seated.
+It appears thirteen times in the Hebrew Bible. Twelve are in the story of [[Noaḥ]] and his sons. When other waters rise, when rivers overflow, the text uses other names.
 
-As for the origin of the word, ==we do not know it==. It has been compared with a Hebrew verb that means “to flow”, with an Akkadian verb that means “to destroy”, and with a Babylonian word for the flood, *bubbulu*. Nothing is proved.
+The thirteenth is in a psalm about a storm: “**YHWH** *sat at the* **mabbūl**, *and* **YHWH** *sits,* **mèlèkh**, **lə-ʿōlām**” (Psalm 29:10). He sits as king, with no end in sight. The waters roar, and he is seated.
 
-## The world turned upside down, then set right
+As for where the word comes from, ==we do not know==. It has been compared with a Hebrew verb that means “to flow”, with an Akkadian verb that means “to destroy”, and with a Babylonian word for a flood, *bubbulu*. Nothing is proved.
 
-Reread these chapters with the first page before your eyes. ==The creation comes undone in them, then it is made again==, and the words are the same.
+## The world undone, then made again
 
-- The *təhōm* of the second verse of Genesis comes back (7:11).
+Many of us first met this story as a toy boat full of animals. Read these chapters again with the first page of the Bible open beside them. ==Creation comes undone, and then it is made again==, in the same words.
+
+- The *təhōm* from the second verse of Genesis comes back (7:11).
 - **ʾĔlohīm** makes a **řūaḥ** pass over the **ʾèřèts**, and the waters go down (8:1). The two words were already together above the first waters (1:2).
 - The springs and the openings close again (8:2), and the ground dries (8:14).
-- The word of the beginning is said again: “*be fruitful, become many*”, and fill the **ʾèřèts** (9:1; compare 1:28).
+- What was said at the beginning is said again: “*be fruitful, become many*”, and fill the **ʾèřèts** (9:1; compare 1:28).
 
-Radaq, a commentator of the Middle Ages, already said it: covered by the waters, the earth had become *thohū wā-vohū* again, and after them “*the world was renewed*”.
+Radaq, a commentator of the Middle Ages, said it long ago: under the waters, the earth had become *thohū wā-vohū* again, and after them “*the world was renewed*”.
 
 ## The promise
 
-Then comes the **bəřīth**: “*there will be no more* **mabbūl**” to destroy the **ʾèřèts** (Genesis 9:11). Much later, to a people that believes itself abandoned, **YHWH** recalls this oath: “*as I swore that the waters of Noaḥ would never pass again* […]” (Isaiah 54:9).
+Then comes the **bəřīth**: “*there will be no more* **mabbūl**” to destroy the **ʾèřèts** (Genesis 9:11). Much later, to a people that believes itself abandoned, **YHWH** recalls this oath: “*as I swore that the waters of [[Noaḥ]] would never pass again* […]” (Isaiah 54:9).
 
 ## See also
 

@@ -8,7 +8,7 @@
 - *ʾ*: written, but not heard here.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 This is not his name. It is ==the name of his family==, or a nickname that became one. Josephus, the historian of the Second Temple, calls him “*Yōséf, who was also called Qayafa*”. So his first name was Yōséf, and *Qayyāfāʾ* said which house he was from.
 
@@ -18,15 +18,15 @@ The meaning of the word is not established.
 
 ## What the corpus does with it
 
-He is **kohén gādōl**, and for a long time. Josephus shows him appointed by the prefect Valerius Gratus and removed by Vitellius, the governor of Syria: this makes nearly eighteen years. He is the son-in-law of Ḥānan, who held the charge before him (*John* 18:13). *Luke* uses the two of them to date the moment when the word comes upon [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] in the desert (*Luke* 3:2).
+He is **kohén gādōl**, and for a long time. Josephus shows him appointed by the prefect Valerius Gratus and removed by Vitellius, the governor of Syria: this makes nearly eighteen years. He is the son-in-law of [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]], who held the charge before him (*John* 18:13). *Luke* uses the two of them to date the moment when the word comes upon [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] in the desert (*Luke* 3:2).
 
 The **kohén** is the one who keeps the domain of human beings and that of **YHWH** open to each other. The story places this man, with this charge, at the point where everything is decided.
 
 A council meets, worried about what [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is doing and about what Rome might conclude from it. Qayafa speaks up: “*you know nothing. You do not understand that it is better for you that a single man should die for the people, and that the whole nation should not perish*” (*John* 11:49-50).
 
-*John* at once adds a comment, and it is this comment that makes Qayafa a special case: ==he did not say it of himself==. Being **kohén gādōl** that year, he announced that Yéshūaʿ was going to die for the nation (*John* 11:51). The text ties the word to the charge, not to the man. “*That year*” cannot mean a term of one year, since he stayed in charge much longer: it is the year the story is speaking of.
+*John* at once adds a comment, and it is this comment that makes Qayafa a special case: ==he did not say it of himself==. Being **kohén gādōl** that year, he announced that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] was going to die for the nation (*John* 11:51). The text ties the word to the charge, not to the man. “*That year*” cannot mean a term of one year, since he stayed in charge much longer: it is the year the story is speaking of.
 
-It is in his courtyard that the leading **kohănīm** and the elders gather (*Matthew* 26:3), and it is to him that Ḥānan sends Yéshūaʿ, his hands bound (*John* 18:24). And in the *Gəvūřōth ha-Nəvīʾīm*, he is still among those who question [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Acts of the Apostles* 4:6).
+It is in his courtyard that the leading **kohănīm** and the elders gather (*Matthew* 26:3), and it is to him that [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] sends [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], his hands bound (*John* 18:24). And in the *Gəvūřōth ha-Nəvīʾīm*, he is still among those who question [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Acts of the Apostles* 4:6).
 
 ## See also
 

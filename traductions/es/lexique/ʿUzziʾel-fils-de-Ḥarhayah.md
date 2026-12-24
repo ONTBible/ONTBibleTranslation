@@ -9,13 +9,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** significa Dios.
 
 ## El orfebre
 
-ʿUzzīʾél funde y trabaja los metales preciosos. En la obra de la muralla, repara un tramo entre los hombres de Givʿōn y [[Ḥananyah-le-parfumeur|Ḥănanyāh]] el perfumista (*Nehemías* 3:8). No es el único de su oficio que acude: otros orfebres cierran la vuelta a la ciudad, con los comerciantes, cerca de la Puerta de las Ovejas (*Nehemías* 3:32). El libro no dice nada más de él.
+ʿUzzīʾél funde y trabaja los metales preciosos. En la obra de la muralla, repara un tramo entre los hombres de [[Givʿon|Givʿōn]] y [[Ḥananyah-le-parfumeur|Ḥănanyāh]] el perfumista (*Nehemías* 3:8). No es el único de su oficio que acude: otros orfebres cierran la vuelta a la ciudad, con los comerciantes, cerca de la Puerta de las Ovejas (*Nehemías* 3:32). El libro no dice nada más de él.
 
 ## Ver también
 

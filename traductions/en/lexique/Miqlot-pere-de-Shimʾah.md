@@ -7,25 +7,25 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Miqlōth* / מִקְלוֹת). In Hebrew, this word resembles the plural of “stick”. We do not know if that really is the meaning of the name.
 
 ## A name left unexplained
 
-The list of Binyāmin names the sons of the founder of Givʿōn, then it goes on: “*and Miqlōth fathered Shimʾāh*” (*1 Chronicles* 8:32). We do not know where this Miqlōth comes from, for he has not been introduced.
+The list of [[Binyamin|Binyāmin]] names the sons of the founder of [[Givʿon|Givʿōn]], then it goes on: “*and Miqlōth fathered [[Shimʾah-fils-de-Miqlot|Shimʾāh]]*” (*1 Chronicles* 8:32). We do not know where this Miqlōth comes from, for he has not been introduced.
 
-The next chapter gives the same list again. There, his name is in its proper place, at the end of the sons of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], after Zəkhařyāh (*1 Chronicles* 9:37). A copyist probably skipped it in the first passage.
+The next chapter gives the same list again. There, his name is in its proper place, at the end of the sons of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], after [[Zekher|Zəkhařyāh]] (*1 Chronicles* 9:37). A copyist probably skipped it in the first passage.
 
 ## Between Givʿōn and Yəřūshālayim
 
-His family comes from Givʿōn, but part of it did not stay there. It lives in Yəřūshālayim, with other people of the tribe, “*opposite their brothers*” (*1 Chronicles* 8:32 and 9:38). The two cities are close: you can walk from one to the other in a few hours.
+His family comes from [[Givʿon|Givʿōn]], but part of it did not stay there. It lives in [[Yerushalayim|Yəřūshālayim]], with other people of the tribe, “*opposite their brothers*” (*1 Chronicles* 8:32 and 9:38). The two cities are close: you can walk from one to the other in a few hours.
 
-Of Miqlōth, only one son is known, [[Shimʾah-fils-de-Miqlot|Shimʾāh]]. [[Miqlot-chef-dans-l-armee-de-Dawid|Another Miqlōth]] serves in the army of Dāwid (*1 Chronicles* 27:4).
+Of Miqlōth, only one son is known, [[Shimʾah-fils-de-Miqlot|Shimʾāh]]. [[Miqlot-chef-dans-l-armee-de-Dawid|Another Miqlōth]] serves in the army of [[Dawid|Dāwid]] (*1 Chronicles* 27:4).
 
 ## See also
 
-Parents: [[ʾAviʾel|ʾĂvīʾél]], the father, and [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], the mother.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]] and [[Zekher|Zèkhèř]].
 

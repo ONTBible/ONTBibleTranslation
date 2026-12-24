@@ -7,25 +7,25 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yōthām* / יוֹתָם). The name means “**YHWH** is whole”, without flaw. *Yō* is a short form of **YHWH**.
 
 ## The one who hid
 
-[[Gidʿon|Gidʿōn]], who is also called Yəřubbaʿal, leaves seventy sons. He has another, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], born of a woman of Shəkhèm. This one wants to reign alone. He pays men without scruples, goes to ʿOfřāh and kills his brothers on a single stone. ==Yōthām, the youngest, escapes because he hid== (*Judges* 9:5).
+[[Gidʿon|Gidʿōn]], who is also called [[Gidʿon|Yəřubbaʿal]], leaves seventy sons. He has another, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], born of a woman of [[Shekhem|Shəkhèm]]. This one wants to reign alone. He pays men without scruples, goes to [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] and kills his brothers on a single stone. ==Yōthām, the youngest, escapes because he hid== (*Judges* 9:5).
 
 ## The trees look for a king
 
-The people of Shəkhèm make ʾĂvīmèlèkh their **mèlèkh**. Yōthām climbs Mount Gəřizīm and shouts a story to them.
+The people of [[Shekhem|Shəkhèm]] make [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] their **mèlèkh**. Yōthām climbs Mount [[Gerizim|Gəřizīm]] and shouts a story to them.
 
-The trees wanted a **mèlèkh**. The olive tree refuses: it is not going to give up its oil. The fig tree keeps its fruit, the vine its wine. Only the thornbush accepts: “*Come and take shelter in my shade*”. If not, let a fire come out of it and burn the cedars of the Ləvānōn (*Judges* 9:15).
+The trees wanted a **mèlèkh**. The olive tree refuses: it is not going to give up its oil. The fig tree keeps its fruit, the vine its wine. Only the thornbush accepts: “*Come and take shelter in my shade*”. If not, let a fire come out of it and burn the cedars of the [[Levanon|Ləvānōn]] (*Judges* 9:15).
 
-Did you act rightly toward my father, asks Yōthām? If not, let a fire come out of ʾĂvīmèlèkh and devour you, and let a fire come out of you and devour him.
+Did you act rightly toward my father, asks Yōthām? If not, let a fire come out of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] and devour you, and let a fire come out of you and devour him.
 
 ## The fire comes
 
-Yōthām flees to Bəʾéř and stays there, for fear of his brother. Three years later, Shəkhèm and ʾĂvīmèlèkh destroy each other. ʾĂvīmèlèkh even burns the tower of the town with those who are hiding in it. The story concludes: “*the curse of Yōthām, son of Yəřubbaʿal, came upon them*” (*Judges* 9:57).
+Yōthām flees to [[Beʾer|Bəʾéř]] and stays there, for fear of his brother. Three years later, [[Shekhem|Shəkhèm]] and [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] destroy each other. [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] even burns the tower of the town with those who are hiding in it. The story concludes: “*the curse of Yōthām, son of [[Gidʿon|Yəřubbaʿal]], came upon them*” (*Judges* 9:57).
 
 ## See also
 

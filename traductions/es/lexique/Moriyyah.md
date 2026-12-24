@@ -8,9 +8,9 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
-(*Mořiyyāh* / מֹרִיָּה), que el español llama Moriah. El texto hebreo lo escribe dos veces, y las dos con el artículo: ==*ha-Mōřiyyāh*==, «la Mořiyyāh». Su sentido se ==discute==, y ninguno de los dos versículos lo explica con todas las letras. El final *-yah* puede ser el nombre divino abreviado. Delante de él se ha leído:
+(*Mořiyyāh* / מֹרִיָּה), que el español llama Moriah. El texto hebreo lo escribe dos veces, y las dos con el artículo: ==*ha-Mořiyyāh*==, «la Mořiyyāh». Su sentido se ==discute==, y ninguno de los dos versículos lo explica con todas las letras. El final *-yah* puede ser el nombre divino abreviado. Delante de él se ha leído:
 
 - *řāʾāh* — ==ver==: «lo que *Yāh* ve», o «allí donde *Yāh* se hace ver»;
 - *yāřāh* — ==indicar, señalar la dirección==, la raíz de *tōřāh* y de **mōřèh**;
@@ -18,7 +18,7 @@
 
 Los rabinos proponían las dos últimas, y otra más: la mirra que se quemaba en el Templo. La versión samaritana, por su parte, entendía «==la visión==».
 
-El griego de la Septuaginta, en *Génesis* 22:2, no transcribe el nombre: escribe ==«la tierra elevada»==. La tradición samaritana, por su parte, sitúa la escena en su propia montaña, cerca de [[Shekhem|Shəkhèm]], allí donde se encontraba la encina de *Mōřèh* (*Génesis* 12:6). La versión siríaca lee «la tierra de los amorreos». ==Ninguna se impone.==
+El griego de la Septuaginta, en *Génesis* 22:2, no transcribe el nombre: escribe ==«la tierra elevada»==. La tradición samaritana, por su parte, sitúa la escena en su propia montaña, cerca de [[Shekhem|Shəkhèm]], allí donde se encontraba la encina de [[Moreh|Mōřèh]] (*Génesis* 12:6). La versión siríaca lee «la tierra de los amorreos». ==Ninguna se impone.==
 
 ## Lo que el corpus hace con él
 

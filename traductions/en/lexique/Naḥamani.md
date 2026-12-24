@@ -6,13 +6,13 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Naḥămānī* / נַחֲמָנִי) means “who has compassion”. It comes from the verb *nāḥam*, which also means “to console”.
 
 ## The name missing from ʿÈzřāʾ
 
-Naḥămānī is one of the twelve men who come up from Bāvèl at the head of the people, with [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] (*Nehemiah* 7:7). He is the sixth, just before [[Mordokhay-revenu-avec-Zerubbavel|Mořdŏkhay]].
+Naḥămānī is one of the twelve men who come up from [[Bavel|Bāvèl]] at the head of the people, with [[Zerubbavel|Zəřubbāvèl]] and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] (*Nehemiah* 7:7). He is the sixth, just before [[Mordokhay-revenu-avec-Zerubbavel|Mořdŏkhay]].
 
 The same list can be read in the book of *Ezra* (*Ezra* 2:2). There, only eleven names are given: his is the one missing. Without *Nehemiah*, we would not know that he existed.
 

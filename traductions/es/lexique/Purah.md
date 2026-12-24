@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Puřāh* / פֻּרָה). No se sabe qué significa este nombre.
 
 ## Dos hombres en la noche
 
-Puřāh es el joven servidor de Gidʿōn. El campamento de Midyān llena el valle. Gidʿōn solo tiene trescientos hombres, y debe atacar.
+Puřāh es el joven servidor de [[Gidʿon|Gidʿōn]]. El campamento de [[Midyan|Midyān]] llena el valle. [[Gidʿon|Gidʿōn]] solo tiene trescientos hombres, y debe atacar.
 
-**YHWH** le dice: «*Si tienes miedo de bajar, baja con Puřāh, tu servidor*» (*Jueces* 7:10). Los dos hombres van, pues, hasta el borde del campamento enemigo. Allí oyen a un soldado contarle a otro un sueño que anuncia la derrota de Midyān. Gidʿōn vuelve a subir tranquilizado. De Puřāh, el relato no recoge ninguna palabra.
+**YHWH** le dice: «*Si tienes miedo de bajar, baja con Puřāh, tu servidor*» (*Jueces* 7:10). Los dos hombres van, pues, hasta el borde del campamento enemigo. Allí oyen a un soldado contarle a otro un sueño que anuncia la derrota de [[Midyan|Midyān]]. [[Gidʿon|Gidʿōn]] vuelve a subir tranquilizado. De Puřāh, el relato no recoge ninguna palabra.
 
 ## Cómo lo sabemos
 

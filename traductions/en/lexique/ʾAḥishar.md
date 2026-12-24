@@ -9,13 +9,13 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīshāř* / אֲחִישָׁר). The name means “my brother has sung”.
 
 ## Over the house
 
-Shəlomoh entrusts ʾĂḥīshāř with the charge of his house: he is “*over the house*” (*1 Kings* 4:6). So he runs the palace, its servants and its goods. Centuries later, the man who holds this office carries the key on his shoulder: what he opens, no one shuts (*Isaiah* 22:22).
+[[Shelomoh|Shəlomoh]] entrusts ʾĂḥīshāř with the charge of his house: he is “*over the house*” (*1 Kings* 4:6). So he runs the palace, its servants and its goods. Centuries later, the man who holds this office carries the key on his shoulder: what he opens, no one shuts (*Isaiah* 22:22).
 
 In the list, almost all the men have their father's name. ʾĂḥīshāř does not. So we do not know what family he came from.
 

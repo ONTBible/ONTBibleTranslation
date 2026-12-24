@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Tařshīsh* / תַּרְשִׁישׁ). No se sabe qué significa este nombre. La misma palabra designa una piedra preciosa, y un puerto muy lejano.
 
 ## Un niño con nombre de puerto
 
-Tařshīsh es el sexto de los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Crónicas* 7:10). Su tribu, Binyāmin, vive en las colinas, lejos de los grandes viajes.
+Tařshīsh es el sexto de los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Crónicas* 7:10). Su tribu, [[Binyamin|Binyāmin]], vive en las colinas, lejos de los grandes viajes.
 
-El puerto de Tařshīsh, en cambio, está al final del mar. Ya no se sabe exactamente dónde. Allí quiere huir Yōnāh cuando sube a un barco (*Jonás* 1:3). El texto no explica por qué un niño de Binyāmin recibió este nombre.
+El puerto de Tařshīsh, en cambio, está al final del mar. Ya no se sabe exactamente dónde. Allí quiere huir [[Yonah|Yōnāh]] cuando sube a un barco (*Jonás* 1:3). El texto no explica por qué un niño de [[Binyamin|Binyāmin]] recibió este nombre.
 
 ## Ver también
 

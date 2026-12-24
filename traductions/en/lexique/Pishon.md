@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 *Pīshōn* (*Pīshōn* / פִּישׁוֹן) is ==the first of the four rivers== that come out of [[ʿÉdèn]]. Its name is usually linked to the verb *pūsh* (*pūsh* / פּוּשׁ), but without certainty.
 
@@ -19,7 +19,7 @@ This verb is rare, and people do not agree on its meaning. Some read “to grow,
 
 It is the best described of the four rivers, and it is the one nobody can find. The text stops to look at what is found on its banks: gold, a scented resin, a precious stone.
 
-These materials come back further on. The shoham stone is set on the shoulders of the high **kohén** (*Exodus* 28:9). Dāwid also prepares some, with the gold, for the House of **ʾĔlohīm** (*1 Chronicles* 29:2). And the bdellium comes back only once, to say what the manna looked like (*Numbers* 11:7).
+These materials come back further on. The shoham stone is set on the shoulders of the high **kohén** (*Exodus* 28:9). [[Dawid|Dāwid]] also prepares some, with the gold, for the House of **ʾĔlohīm** (*1 Chronicles* 29:2). And the bdellium comes back only once, to say what the manna looked like (*Numbers* 11:7).
 
 The text does not make the link itself. A sage of the third century, Résh Lāqīsh, did: why was gold created? For the House of the sanctuary, he answers, and he quotes our verse. ==What will adorn the sanctuary is already named beside the garden.==
 
@@ -27,7 +27,7 @@ The text does not make the link itself. A sage of the third century, Résh Lāq�
 
 Nobody knows. The Pīshōn is named only ==once== in the Hebrew Bible, here. In the first century, Josephus thought of the Ganges, the great river of India. It was a guess, and others have been made since. None could be proven.
 
-A sage of Yəřūshālayim kept the image of it. To speak of abundance, he writes that **ḥokhmāh** overflows “*like the Pīshōn*” (*Sirach* 24:25).
+A sage of [[Yerushalayim|Yəřūshālayim]] kept the image of it. To speak of abundance, he writes that **ḥokhmāh** overflows “*like the Pīshōn*” (*Sirach* 24:25).
 
 ## See also
 

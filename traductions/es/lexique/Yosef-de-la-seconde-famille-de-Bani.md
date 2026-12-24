@@ -6,13 +6,13 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
-(*Yōséf* / יוֹסֵף) significa «él añade». Řāḥél da este nombre a su primer hijo, pidiendo que **YHWH** le añada otro (*Génesis* 30:24).
+(*Yōséf* / יוֹסֵף) significa «él añade». [[Raḥel|Řāḥél]] da este nombre a su primer hijo, pidiendo que **YHWH** le añada otro (*Génesis* 30:24).
 
 ## El último de los veintisiete
 
-Con Yōséf termina la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Como los otros veintiséis, tiene una mujer extranjera. El [[Yosef-fils-de-Yaʿaqov|primer Yōséf]], el hijo de Řāḥél, también se había casado con una mujer de otro pueblo: ʾĀsənath, de Mitsřayim (*Génesis* 41:45). Nadie se lo reprocha entonces. En tiempos de ʿÈzřāʾ, esos matrimonios se cuentan como una falta.
+Con Yōséf termina la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). Como los otros veintiséis, tiene una mujer extranjera. El [[Yosef-fils-de-Yaʿaqov|primer Yōséf]], el hijo de [[Raḥel|Řāḥél]], también se había casado con una mujer de otro pueblo: [[ʾAsenat|ʾĀsənath]], de [[Mitsrayim|Mitsřayim]] (*Génesis* 41:45). Nadie se lo reprocha entonces. En tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], esos matrimonios se cuentan como una falta.
 
 ## El mismo nombre
 

@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yəhōřām* / יְהוֹרָם) significa «**YHWH** es elevado».
 

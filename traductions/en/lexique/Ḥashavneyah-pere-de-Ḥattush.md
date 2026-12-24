@@ -10,13 +10,13 @@
 - *nuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) joins the verb *ḥāshav*, to think, to count, and Yāh, a short form of **YHWH**.
 
 ## Twice in Nehemiah
 
-The name appears only in this book, and there it refers to two men. The first is the father of [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]], one of the builders of the wall (*Nehemiah* 3:10). [[Ḥashavneyah-Lewi-qui-appelle-à-benir|The second]] is a man of Léwī. On a day of fasting, he calls the people to stand up and praise **YHWH** (*Nehemiah* 9:5). Nothing shows that it is the same man.
+The name appears only in this book, and there it refers to two men. The first is the father of [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]], one of the builders of the wall (*Nehemiah* 3:10). [[Ḥashavneyah-Lewi-qui-appelle-à-benir|The second]] is a man of [[Lewi|Léwī]]. On a day of fasting, he calls the people to stand up and praise **YHWH** (*Nehemiah* 9:5). Nothing shows that it is the same man.
 
 ## See also
 

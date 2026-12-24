@@ -6,21 +6,21 @@
 
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yaflét* / יַפְלֵט). El nombre significa «él librará», del verbo *pālat*, escapar, poner a salvo.
 
 ## En la tribu de ʾĀshéř
 
-Yaflét es el primer hijo nombrado de [[Ḥever-fils-de-Beriʿah|Ḥèvèř]]. Es, pues, de la tercera generación después de ʾĀshéř, uno de los doce hijos de Yaʿăqov (*1 Crónicas* 7:32). Tiene dos hermanos, y una hermana, [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]], a la que la lista también se ocupó de escribir.
+Yaflét es el primer hijo nombrado de [[Ḥever-fils-de-Beriʿah|Ḥèvèř]]. Es, pues, de la tercera generación después de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], uno de los doce hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*1 Crónicas* 7:32). Tiene dos hermanos, y una hermana, [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]], a la que la lista también se ocupó de escribir.
 
 Tiene tres hijos. El versículo los nombra, y luego se cierra con ellos: «*Estos son los hijos de Yaflét*» (*1 Crónicas* 7:33). Ninguno de esos tres nombres se lee en otra parte de la Biblia.
 
 ## ¿Un territorio que lleva su nombre?
 
-Cuando se reparte el país, se traza una frontera para los hijos de Yōséf. Baja hacia el mar. Toca «*el límite del Yaflétī*», es decir, de la gente de Yaflét, luego Béth Ḥořōn la baja, y luego la ciudad de Gèzèř (*Josué* 16:3).
+Cuando se reparte el país, se traza una frontera para los hijos de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Baja hacia el mar. Toca «*el límite del Yaflétī*», es decir, de la gente de Yaflét, luego [[Bet-Ḥoron|Béth Ḥōřōn]] la baja, y luego la ciudad de [[Gezer|Gèzèř]] (*Josué* 16:3).
 
-¿Viene de él esa gente? Su nombre hace pensarlo. Pero la tribu de ʾĀshéř vive mucho más al septentrión, cerca de Tsoř. Pudo haber otro Yaflét, o una familia que se fue a vivir lejos de los suyos. El texto no da la respuesta.
+¿Viene de él esa gente? Su nombre hace pensarlo. Pero la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] vive mucho más al septentrión, cerca de [[Tsor|Tsoř]]. Pudo haber otro Yaflét, o una familia que se fue a vivir lejos de los suyos. El texto no da la respuesta.
 
 ## Ver también
 

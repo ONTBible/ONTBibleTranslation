@@ -6,15 +6,15 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Klēmēs* / Κλήμης). It is a Latin name, Clemens, written in the Greek way. It means “gentle, lenient”.
 
 ## A name in the book of life
 
-At Filippoi, two women have fallen out. Shāʾūl recalls that they struggled at his side to make the news of Yéshūaʿ known, “*with Klēmēs too, and the others who work with me*” (*Philippians* 4:3).
+At [[Filippoi]], two women have fallen out. [[Shaʾul-de-Tarsos|Shāʾūl]] recalls that they struggled at his side to make the news of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] known, “*with Klēmēs too, and the others who work with me*” (*Philippians* 4:3).
 
-Klēmēs is the only one of these companions to be named. Of the others, Shāʾūl says only that their names “*are in the book of life*”. He does not need to write them: they are already written elsewhere.
+Klēmēs is the only one of these companions to be named. Of the others, [[Shaʾul-de-Tarsos|Shāʾūl]] says only that their names “*are in the book of life*”. He does not need to write them: they are already written elsewhere.
 
 ## How we know this
 

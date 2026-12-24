@@ -10,25 +10,25 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Řəʿūʾél* / רְעוּאֵל). “Friend of **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## Grandson of two brothers
 
-Řəʿūʾél is the son of [[ʾEdom|ʿÉsāw]] and of the daughter of Yishmāʿéʾl. The book calls this woman [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] in one passage, Bāsəmath in another (*Genesis* 28:9; 36:4).
+Řəʿūʾél is the son of [[ʿEsaw|ʿÉsāw]] and of the daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]]. The book calls this woman [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] in one passage, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] in another (*Genesis* 28:9; 36:4).
 
-So his two grandfathers are Yitsḥāq and Yishmāʿéʾl, the sons of ʾAvřāhām. As children, they had been separated. Their families come together again in him.
+So his two grandfathers are [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|Yishmāʿéʾl]], the sons of [[ʾAvraham|ʾAvřāhām]]. As children, they had been separated. Their families come together again in him.
 
 ## Four sons, four chiefs
 
-He has four boys: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] and [[Mizzah|Mizzāh]] (*Genesis* 36:13). None of them is left without a rank: all four are chiefs in the land of ʾĔdōm (*Genesis* 36:17). Of Řəʿūʾél himself, the text tells nothing.
+He has four boys: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] and [[Mizzah|Mizzāh]] (*Genesis* 36:13). None of them is left without a rank: all four are chiefs in the land of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:17). Of Řəʿūʾél himself, the text tells nothing.
 
-His name appears again in the time of Moshèh. In Midyān, the father of the seven daughters whom Moshèh helps near the well is also called Řəʿūʾél (*Exodus* 2:18). He is another man.
+His name appears again in the time of [[Mosheh|Moshèh]]. In [[Midyan|Midyān]], the father of the seven daughters whom [[Mosheh|Moshèh]] helps near the well is also called [[Yitro|Řəʿūʾél]] (*Exodus* 2:18). He is another man.
 
 ## See also
 
-Parents: [[ʾEdom|ʿÉsāw]], the father, and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], the mother.
+Parents: [[ʿEsaw|ʿÉsāw]], the father, and [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], the mother.
 
 Brothers: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]], [[Yaʿlam|Yaʿlām]] and [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 

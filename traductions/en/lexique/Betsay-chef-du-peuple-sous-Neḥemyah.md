@@ -6,15 +6,15 @@
 
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*Bétsāy* / בֵּצָי). We do not know what this name means.
 
 ## Nothing on the day of rest
 
-Bétsāy is the seventeenth of the leaders of the people, after [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemiah* 10:19 (10:18)). A family [[Betsay-ancêtre-d-une-famille-du-premier-retour|Bétsāy]], of 323 men, had returned from Bāvèl at the first return (*Ezra* 2:17). He may be its leader.
+Bétsāy is the seventeenth of the leaders of the people, after [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemiah* 10:19 (10:18)). A family [[Betsay-ancêtre-d-une-famille-du-premier-retour|Bétsāy]], of 323 men, had returned from [[Bavel|Bāvèl]] at the first return (*Ezra* 2:17). He may be its leader.
 
-He promises with the others not to buy anything on the day of the *shabbāth*, even if merchants of other peoples come to sell grain (*Nehemiah* 10:32 (10:31)). Later, however, Nəḥèmyāh will find fish sellers in the city on that day (*Nehemiah* 13:16).
+He promises with the others not to buy anything on the day of the *shabbāth*, even if merchants of other peoples come to sell grain (*Nehemiah* 10:32 (10:31)). Later, however, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] will find fish sellers in the city on that day (*Nehemiah* 13:16).
 
 ## The same name
 

@@ -7,15 +7,15 @@
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 
-## El shém
+## El **Shém**
 
 (*Sōpatros* / Σώπατρος) es un nombre griego. Reúne la idea de estar a salvo y *patēr*, el padre.
 
 ## El primero de los siete
 
-Shāʾūl iba a embarcarse hacia Siria. Se entera de que se prepara un golpe contra él, y cambia de ruta: vuelve a pasar por la Makedonia (*Hechos de los Apóstoles* 20:3). Siete hombres lo acompañan. A Sōpatros se lo cita el primero, con su padre [[Purros]] y su ciudad, Beroia (*Hechos de los Apóstoles* 20:4).
+[[Shaʾul-de-Tarsos|Shāʾūl]] iba a embarcarse hacia Siria. Se entera de que se prepara un golpe contra él, y cambia de ruta: vuelve a pasar por la [[Makedonia]] (*Hechos de los Apóstoles* 20:3). Siete hombres lo acompañan. A Sōpatros se lo cita el primero, con su padre [[Purros]] y su ciudad, [[Beroia]] (*Hechos de los Apóstoles* 20:4).
 
-En la carta enviada a Rōmē, un Sōsipatros saluda a los lectores con [[Iason|Iasōn]] y [[Loukios]]. Shāʾūl los llama «*mis parientes*» (*Romanos* 16:21). Sōpatros es una forma corta del mismo nombre. Es quizá el mismo hombre, pero el texto no lo dice.
+En la carta enviada a [[Rome|Rōmē]], un Sōsipatros saluda a los lectores con [[Iason|Iasōn]] y [[Loukios]]. [[Shaʾul-de-Tarsos|Shāʾūl]] los llama «*mis parientes*» (*Romanos* 16:21). Sōpatros es una forma corta del mismo nombre. Es quizá el mismo hombre, pero el texto no lo dice.
 
 ## Ver también
 

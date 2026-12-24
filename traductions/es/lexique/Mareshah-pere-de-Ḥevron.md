@@ -8,15 +8,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Māřéshāh* / מָרֵשָׁה). No se sabe qué significa este nombre. Es también el de una ciudad de Yəhūdāh, en las colinas bajas.
+(*Māřéshāh* / מָרֵשָׁה). No se sabe qué significa este nombre. Es también el de una ciudad de [[Yehudah|Yəhūdāh]], en las colinas bajas.
 
 ## Una frase que se salta un paso
 
-El versículo nombra a Méshāʿ, primogénito de [[Kalev-fils-de-Ḥetsron|Kālév]] y padre de Zīf. Luego continúa: «*y los hijos de Māřéshāh, padre de Ḥèvřōn*» (*1 Crónicas* 2:42). No dice de quién es hijo Māřéshāh. De ordinario se lo vincula a [[Meshaʿ-fils-de-Kalev|Méshāʿ]].
+El versículo nombra a [[Meshaʿ-fils-de-Kalev|Méshāʿ]], primogénito de [[Kalev-fils-de-Ḥetsron|Kālév]] y padre de [[Zif|Zīf]]. Luego continúa: «*y los hijos de Māřéshāh, padre de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]*» (*1 Crónicas* 2:42). No dice de quién es hijo Māřéshāh. De ordinario se lo vincula a [[Meshaʿ-fils-de-Kalev|Méshāʿ]].
 
-La ciudad del mismo nombre tenía murallas, construidas por el rey Řəḥavʿām (*2 Crónicas* 11:8). El libro nombra en otro lugar a otro padre de [[Mareshah-fils-de-Laʿdah|Māřéshāh]]: Laʿdāh (*1 Crónicas* 4:21).
+La ciudad del mismo nombre tenía murallas, construidas por el rey [[Reḥavʿam|Řəḥavʿām]] (*2 Crónicas* 11:8). El libro nombra en otro lugar a otro padre de [[Mareshah-fils-de-Laʿdah|Māřéshāh]]: [[Laʿdah|Laʿdāh]] (*1 Crónicas* 4:21).
 
 ## Ver también
 

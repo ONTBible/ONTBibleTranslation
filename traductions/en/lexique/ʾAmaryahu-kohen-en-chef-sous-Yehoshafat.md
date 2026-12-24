@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmařyāhū* / אֲמַרְיָהוּ) means “Yāhū has promised”, from *ʾāmař*, to say. Yāhū is a short form of **YHWH**.
 
 ## For the affairs of YHWH
 
-Yəhōshāfāt organizes justice. He puts judges in each fortified city, then a court in Yəřūshālayim, for the difficult cases: a murder, a disagreement about a rule.
+[[Yehoshafat|Yəhōshāfāt]] organizes justice. He puts judges in each fortified city, then a court in [[Yerushalayim|Yəřūshālayim]], for the difficult cases: a murder, a disagreement about a rule.
 
-There are two men in charge at its head. ʾĂmařyāhū, the chief **kohén**, takes care of “*every **dāvāř** of **YHWH***”, every matter that concerns him. [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]] takes care of those of the **mèlèkh** (*2 Chronicles* 19:11). Yəhōshāfāt ends with an encouragement: “*Be strong and act.*”
+There are two men in charge at its head. ʾĂmařyāhū, the chief **kohén**, takes care of “*every **dāvāř** of **YHWH***”, every matter that concerns him. [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]] takes care of those of the **mèlèkh** (*2 Chronicles* 19:11). [[Yehoshafat|Yəhōshāfāt]] ends with an encouragement: “*Be strong and act.*”
 
 ## The same name
 

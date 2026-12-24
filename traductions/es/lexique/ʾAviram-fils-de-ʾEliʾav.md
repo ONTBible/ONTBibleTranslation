@@ -9,23 +9,23 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīřām* / אֲבִירָם). El nombre significa «mi padre es elevado».
 
 ## Dos hermanos contra Moshèh
 
-ʾĂvīřām y [[Datan|Dāthān]] son de la tribu de Řəʾūvén. Con [[Qoraḥ|Qořaḥ]], de la tribu de Léwī, y doscientos cincuenta jefes, se alzan contra [[Mosheh|Moshèh]] y ʾAhăřon (*Números* 16:1-3).
+ʾĂvīřām y [[Datan|Dāthān]] son de la tribu de [[Reʾuven|Řəʾūvén]]. Con [[Qoraḥ|Qořaḥ]], de la tribu de [[Lewi|Léwī]], y doscientos cincuenta jefes, se alzan contra [[Mosheh|Moshèh]] y [[ʾAharon|ʾAhăřon]] (*Números* 16:1-3).
 
-Moshèh hace llamar a los dos hermanos. Su respuesta es corta: «*No subiremos*» (*Números* 16:12).
+[[Mosheh|Moshèh]] hace llamar a los dos hermanos. Su respuesta es corta: «*No subiremos*» (*Números* 16:12).
 
 ## Una tierra dejada atrás
 
-Tienen un reproche que hacer. Moshèh había prometido un país donde manan la leche y la miel. Ellos vuelven la frase contra él: ese país, dicen, era Mitsřayim, y tú nos sacaste de allí para matarnos en el desierto (*Números* 16:13). No han recibido ni campo ni viña.
+Tienen un reproche que hacer. [[Mosheh|Moshèh]] había prometido un país donde manan la leche y la miel. Ellos vuelven la frase contra él: ese país, dicen, era [[Mitsrayim|Mitsřayim]], y tú nos sacaste de allí para matarnos en el desierto (*Números* 16:13). No han recibido ni campo ni viña.
 
 ## El suelo se abre
 
-Moshèh va hasta sus tiendas y pide a todos que se alejen de ellas. ʾĂvīřām y su hermano salen. Se quedan de pie ante la entrada, con toda su familia, hasta los niños pequeños (*Números* 16:27).
+[[Mosheh|Moshèh]] va hasta sus tiendas y pide a todos que se alejen de ellas. ʾĂvīřām y su hermano salen. Se quedan de pie ante la entrada, con toda su familia, hasta los niños pequeños (*Números* 16:27).
 
 ==La tierra se parte y se los traga vivos, con todo lo que tienen.== Alrededor, la gente huye al oír sus gritos (*Números* 16:31-34). Un salmo se acuerda todavía: la tierra «*cubrió a la banda de ʾĂvīřām*» (*Salmos* 106:17).
 

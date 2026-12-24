@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yèřèd* / יֶרֶד). The name comes from the verb *yāřad*, to go down.
 
 ## One town, two founders
 
-Yèřèd is the eldest son of [[Yehudiyyah|the Yəhudiyyāh]]. He is called “*father of Gədōř*” (*1 Chronicles* 4:18). Gədōř is a town in the mountains (*Joshua* 15:58). But a few lines earlier, the “*father of Gədoř*” was another man, [[Penuʾel-pere-de-Gedor|Pənūʾél]] (*1 Chronicles* 4:4). Perhaps two families settled in the same place. Perhaps there were also two towns.
+Yèřèd is the eldest son of [[Yehudiyyah|the Yəhudiyyāh]]. He is called “*father of [[Gedor-ville-de-Yehudah|Gədōř]]*” (*1 Chronicles* 4:18). [[Gedor-ville-de-Yehudah|Gədōř]] is a town in the mountains (*Joshua* 15:58). But a few lines earlier, the “*father of [[Gedor-ville-de-Yehudah|Gədōř]]*” was another man, [[Penuʾel-pere-de-Gedor|Pənūʾél]] (*1 Chronicles* 4:4). Perhaps two families settled in the same place. Perhaps there were also two towns.
 
-[[Yered|The other Yèřèd]] lived before the great waters. He is the father of Ḥănōkh (*Genesis* 5:18).
+[[Yered|The other Yèřèd]] lived before the great waters. He is the father of [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Genesis* 5:18).
 
 ## See also
 

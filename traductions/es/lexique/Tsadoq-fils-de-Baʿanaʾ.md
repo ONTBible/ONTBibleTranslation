@@ -7,15 +7,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Tsādōq* / צָדוֹק) significa «justo», el que es recto.
 
 ## El vecino de la gente de Təqōaʿ
 
-Tsādōq repara un tramo de la muralla, a continuación de [[Meshullam-fils-de-Berekhyah|Məshullām]] (*Nehemías* 3:4). Al otro lado de él está la gente de Təqōaʿ, una ciudad pequeña. Sus jefes se negaron a bajar la nuca y a trabajar (*Nehemías* 3:5). Tsādōq, en cambio, hizo su parte.
+Tsādōq repara un tramo de la muralla, a continuación de [[Meshullam-fils-de-Berekhyah|Məshullām]] (*Nehemías* 3:4). Al otro lado de él está la gente de [[Teqoaʿ|Təqōaʿ]], una ciudad pequeña. Sus jefes se negaron a bajar la nuca y a trabajar (*Nehemías* 3:5). Tsādōq, en cambio, hizo su parte.
 
-Más tarde, un [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] firma el compromiso del pueblo, justo después de un Məshézavʾél (*Nehemías* 10:22 (10:21)). Es también el nombre del abuelo de Məshullām. ¿Es la misma familia de vecinos? No se puede saber.
+Más tarde, un [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] firma el compromiso del pueblo, justo después de un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Nehemías* 10:22 (10:21)). Es también el nombre del abuelo de [[Meshullam-fils-de-Berekhyah|Məshullām]]. ¿Es la misma familia de vecinos? No se puede saber.
 
 ## Ver también
 

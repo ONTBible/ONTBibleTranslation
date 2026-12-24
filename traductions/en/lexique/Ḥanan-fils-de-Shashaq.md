@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
 
 ## Two names that follow each other
 
-Ḥānān is the sixth of the eleven sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:23). The next name is that of his brother [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]. It is almost the same one: only *Yāh*, the short form of **YHWH**, has been added. The second says who bends toward someone; the first lets it be guessed. The chapter ends with [[Ḥanan-fils-d-ʾAtsel|another Ḥānān]], a descendant of King Shāʾūl (*1 Chronicles* 8:38).
+Ḥānān is the sixth of the eleven sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:23). The next name is that of his brother [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]. It is almost the same one: only *Yāh*, the short form of **YHWH**, has been added. The second says who bends toward someone; the first lets it be guessed. The chapter ends with [[Ḥanan-fils-d-ʾAtsel|another Ḥānān]], a descendant of King [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:38).
 
 ## See also
 

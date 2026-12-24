@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Qořaḥ* / קֹרַח). El nombre significa quizá «calvicie», una cabeza sin pelo.
 
 ## Un jefe que la primera lista olvida
 
-*Génesis* 36:11-12 da los hijos de [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]: ninguno se llama Qořaḥ. Cuatro versículos más adelante, entre los jefes salidos de ʾĔlīfaz, se lee sin embargo «*el ʾallūf Qořaḥ*», el jefe de clan Qořaḥ (*Génesis* 36:16).
+*Génesis* 36:11-12 da los hijos de [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]: ninguno se llama Qořaḥ. Cuatro versículos más adelante, entre los jefes salidos de [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], se lee sin embargo «*el ʾallūf Qořaḥ*», el jefe de clan Qořaḥ (*Génesis* 36:16).
 
-Otro [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] es hijo de ʿÉsāw, y *ʾallūf* también (*Génesis* 36:18). ¿Había dos hombres, el tío y el sobrino, o un solo clan contado en dos familias? El texto no lo decide.
+Otro [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] es hijo de [[ʿEsaw|ʿÉsāw]], y *ʾallūf* también (*Génesis* 36:18). ¿Había dos hombres, el tío y el sobrino, o un solo clan contado en dos familias? El texto no lo decide.
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) significa «**ʾÉl** es auxilio». **ʾÉl** es un nombre de Dios.
 
 ## El sexto Léwī
 
-Después de los **kohănīm**, la investigación sobre los matrimonios con extranjeras pasa a los Ləwiyyim, los hombres de [[Lewi-fils-de-Yaʿaqov|Léwī]] que los ayudan en el santuario. Encuentra seis. ʾĔlīʿèzèř es el último, después de [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
+Después de los **kohănīm**, la investigación sobre los matrimonios con extranjeras pasa a los [[Lewi|Ləwiyyim]], los hombres de [[Lewi|Léwī]] que los ayudan en el santuario. Encuentra seis. ʾĔlīʿèzèř es el último, después de [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
 
-Tres hombres de este nombre están implicados en este asunto: un [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|kohén]], este Léwī, y un [[ʾEliʿezer-de-la-famille-de-Ḥarim|hombre]] de la familia de Ḥāřim.
+Tres hombres de este nombre están implicados en este asunto: un [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|kohén]], este [[Lewi|Léwī]], y un [[ʾEliʿezer-de-la-famille-de-Ḥarim|hombre]] de la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]].
 
 ## El mismo nombre
 

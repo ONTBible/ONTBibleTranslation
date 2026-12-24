@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥāřim* / חָרִם) significa «consagrado»: puesto aparte para Dios.
 
 ## Un nombre de kohănīm entre los jefes del pueblo
 
-Ḥāřim es sobre todo el nombre de una gran familia de **kohănīm**, los que sirven en el santuario: 1 017 hombres en la vuelta de Bāvèl (*Esdras* 2:39). Firmó el compromiso con los suyos (*Nehemías* 10:6 (10:5)). Este otro Ḥāřim firma más abajo, con los jefes del pueblo, entre [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] y [[Baʿanah-dernier-à-signer-l-engagement|Baʿănāh]] (*Nehemías* 10:28 (10:27)). Una [[Ḥarim-ancêtre-de-320-hommes-revenus|familia del pueblo]] llevaba también este nombre (*Esdras* 2:32). Quizá él sea su representante. El texto no lo dice.
+Ḥāřim es sobre todo el nombre de una gran familia de **kohănīm**, los que sirven en el santuario: 1 017 hombres en la vuelta de [[Bavel|Bāvèl]] (*Esdras* 2:39). Firmó el compromiso con los suyos (*Nehemías* 10:6 (10:5)). Este otro Ḥāřim firma más abajo, con los jefes del pueblo, entre [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] y [[Baʿanah-dernier-à-signer-l-engagement|Baʿănāh]] (*Nehemías* 10:28 (10:27)). Una [[Ḥarim-ancêtre-de-320-hommes-revenus|familia del pueblo]] llevaba también este nombre (*Esdras* 2:32). Quizá él sea su representante. El texto no lo dice.
 
 ## El mismo nombre
 

@@ -8,19 +8,19 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shəlomōth* / שְׁלֹמוֹת) is linked to **shālōm**, the state of one who lacks nothing.
 
 ## A vowel that wavers
 
-Shəlomōth opens the list of the three sons of [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], Ləwiyyim of the branch of Géřəshōn (*1 Chronicles* 23:9). His name is written in two ways. The letters of the text give Shəlomōth. The reading noted in the margin by the copyists gives Shəlomīth. In Hebrew, a slightly longer or shorter stroke is enough to go from one to the other. [[Shelomot-fils-de-Zikhri|Another Shəlomōth]], a descendant of Moshèh, looks after the plunder of war given to **YHWH** (*1 Chronicles* 26:26).
+Shəlomōth opens the list of the three sons of [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], [[Lewi|Ləwiyyim]] of the branch of [[Gereshon|Géřəshōn]] (*1 Chronicles* 23:9). His name is written in two ways. The letters of the text give Shəlomōth. The reading noted in the margin by the copyists gives Shəlomīth. In Hebrew, a slightly longer or shorter stroke is enough to go from one to the other. [[Shelomot-fils-de-Zikhri|Another Shəlomōth]], a descendant of [[Mosheh|Moshèh]], looks after the plunder of war given to **YHWH** (*1 Chronicles* 26:26).
 
 ## See also
 
-House: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], the father.
+His house: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] his father, perhaps the ancestor of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
-Brothers: [[Zimmah-fils-de-Shimʿi|Zimmāh]], [[Ḥaziʾel|Ḥăzīʾél]] and [[Haran-fils-de-Shimʿi|Hāřān]].
+Brothers: [[Ḥaziʾel|Ḥăzīʾél]] and [[Haran-fils-de-Shimʿi|Hāřān]].
 
 ## The same name
 

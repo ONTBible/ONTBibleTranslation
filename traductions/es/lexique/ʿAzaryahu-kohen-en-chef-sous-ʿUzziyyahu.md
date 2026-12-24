@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Detiene a un mèlèkh
 
-ʿUzziyyāhū se ha vuelto poderoso. Un día entra en el Templo para quemar el incienso sobre el altar. Pero solo los **kohănīm**, los hijos de ʾAhăřon, tienen ese cargo.
+[[ʿUzziyyahu|ʿUzziyyāhū]] se ha vuelto poderoso. Un día entra en el Templo para quemar el incienso sobre el altar. Pero solo los **kohănīm**, los hijos de [[ʾAharon|ʾAhăřon]], tienen ese cargo.
 
 ʿĂzařyāhū entra detrás de él, con ochenta **kohănīm** valientes (*2 Crónicas* 26:17). Se plantan ante él: «*Sal del santuario*» (*2 Crónicas* 26:18). El **mèlèkh** se enfurece, con el incensario en la mano. ==En ese instante, una enfermedad de la piel aparece en su frente.== ʿĂzařyāhū y los demás la ven, y lo hacen salir deprisa. Él mismo se apresura a irse (*2 Crónicas* 26:20). Seguirá enfermo hasta su muerte.
 

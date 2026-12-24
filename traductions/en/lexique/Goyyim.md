@@ -6,7 +6,7 @@
 
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Gōyim* / גּוֹיִם) is the everyday word for ==“peoples”==, the plural of **gōy**. But here it is the name of a country, or of a particular people: [[Tidʿal|Tidʿāl]] is “*king of Gōyim*” (*Genesis* 14:1).
 
@@ -32,7 +32,7 @@ The five who rebelled: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|S
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it twice as a proper name, in *Genesis* 14:1 and 14:9.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under גּוֹיִם: probably a Babylonian or Elamite name that has been distorted; the proposal of the *Gutî*.
-- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Goiim), published by Zondervan, in the article “Goiim”: against the *Gutî*, and in favor of Syria, because of the name of Tidʿal. The article also considers the Akkadian word.
+- [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Goiim), published by Zondervan, in the article “Goiim”: against the *Gutî*, and in favor of Syria, because of the name of Tidʿāl. The article also considers the Akkadian word.
 
 ## Source
 

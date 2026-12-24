@@ -6,19 +6,19 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Nādāv* / נָדָב). El nombre significa «generoso», «noble».
 
 ## Un hijo de Givʿōn
 
-Nādāv crece en Givʿōn, en la casa del fundador de la ciudad y de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]. La lista de Binyāmin lo nombra dos veces. La primera, sigue a su hermano [[Baʿal-fils-de-Maʿakhah|Baʿal]] (*1 Crónicas* 8:30). La segunda, un nombre más se cuela entre ellos: Néř (*1 Crónicas* 9:36).
+Nādāv crece en [[Givʿon|Givʿōn]], en la casa del fundador de la ciudad y de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]. La lista de [[Binyamin|Binyāmin]] lo nombra dos veces. La primera, sigue a su hermano [[Baʿal-fils-de-Maʿakhah|Baʿal]] (*1 Crónicas* 8:30). La segunda, un nombre más se cuela entre ellos: [[Ner-fils-de-ʾAviʾel|Néř]] (*1 Crónicas* 9:36).
 
-[[Nadav-fils-de-Yarovʿam|Un rey de Yisřāʾél]] se llama también Nādāv. Reina solamente dos años (*1 Reyes* 15:25).
+[[Nadav-fils-de-Yarovʿam|Un rey de Yisřāʾél]] se llama también [[Nadav-fils-de-Yarovʿam|Nādāv]]. Reina solamente dos años (*1 Reyes* 15:25).
 
 ## Ver también
 
-Sus padres: [[ʾAviʾel|ʾĂvīʾél]], su padre, y [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre.
+Su casa: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], su padre.
 
 Sus hermanos: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] y [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

@@ -8,15 +8,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל). El nombre significa «mi pariente es **ʾÉl**».
 
 ## Como saltamontes
 
-ʿAmmīʾél es enviado a Kənaʿan por la tribu de Dān (*Números* 13:12).
+ʿAmmīʾél es enviado a [[Kenaʿan|Kənaʿan]] por la tribu de [[Dan|Dān]] (*Números* 13:12).
 
-A su regreso, él y sus compañeros cuentan lo que los asustó. Vieron a unos hombres muy altos, los hijos de ʿĂnāq: «*Éramos a nuestros ojos como saltamontes, y también lo éramos a los ojos de ellos*» (*Números* 13:33). Kālév y Yəhōshuaʿ dicen que no hay que tener miedo. ʿAmmīʾél y los otros nueve no los siguen. El pueblo llora toda la noche.
+A su regreso, él y sus compañeros cuentan lo que los asustó. Vieron a unos hombres muy altos, los hijos de [[ʿAnaq|ʿĂnāq]]: «*Éramos a nuestros ojos como saltamontes, y también lo éramos a los ojos de ellos*» (*Números* 13:33). [[Kalev|Kālév]] y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dicen que no hay que tener miedo. ʿAmmīʾél y los otros nueve no los siguen. El pueblo llora toda la noche.
 
 ## Ver también
 

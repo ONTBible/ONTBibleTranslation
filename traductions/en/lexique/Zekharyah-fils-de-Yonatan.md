@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. *Yāh* is a short form of **YHWH**.
 
 ## A trumpet on the wall
 
-The first procession walks along the top of the wall. Sons of **kohănīm** follow it “*with trumpets*”, and Zəkhařyāh is the first name among them (*Nehemiah* 12:35). With him go eight musicians with the instruments of Dāwid.
+The first procession walks along the top of the wall. Sons of **kohănīm** follow it “*with trumpets*”, and Zəkhařyāh is the first name among them (*Nehemiah* 12:35). With him go eight musicians with the instruments of [[Dawid|Dāwid]].
 
-His ancestors are given over six generations, back to [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. It is surprising, for the sons of ʾĀsāf are singers and not **kohănīm**. Perhaps we should understand that he walked behind the trumpets, at the head of the musicians. In the house of God, a [[Zekharyah-joueur-de-trompette-à-la-fête|second Zəkhařyāh]] will sound the trumpet in his turn (*Nehemiah* 12:41).
+His ancestors are given over six generations, back to [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. It is surprising, for the sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] are singers and not **kohănīm**. Perhaps we should understand that he walked behind the trumpets, at the head of the musicians. In the house of God, a [[Zekharyah-joueur-de-trompette-à-la-fête|second Zəkhařyāh]] will sound the trumpet in his turn (*Nehemiah* 12:41).
 
 ## See also
 

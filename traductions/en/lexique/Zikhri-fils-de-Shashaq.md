@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי). The name is connected with the verb *zākhař*, “to remember”.
 
 ## In the middle of the eleven
 
-Zikhřī is the fifth son of [[Shashaq|Shāshāq]], between [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]] and [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Chronicles* 8:23). The name is common: twelve men bear it in the Bible. One of them, in the tribe of ʾÈfřayim, is [[Zikhri-gibbor-d-ʾEfrayim|a fighter]] who kills the son of king ʾĀḥāz during a war (*2 Chronicles* 28:7). The son of Shāshāq is mentioned only for his family.
+Zikhřī is the fifth son of [[Shashaq|Shāshāq]], between [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]] and [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Chronicles* 8:23). The name is common: twelve men bear it in the Bible. One of them, in the tribe of [[ʾEfrayim|ʾÈfřayim]], is [[Zikhri-gibbor-d-ʾEfrayim|a fighter]] who kills the son of king [[ʾAḥaz|ʾĀḥāz]] during a war (*2 Chronicles* 28:7). The son of [[Shashaq|Shāshāq]] is mentioned only for his family.
 
 ## See also
 

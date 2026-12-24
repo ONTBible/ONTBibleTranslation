@@ -9,7 +9,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Baʿal Zəvūv* / בַּעַל זְבוּב) — Belcebú. *Baʿal*, el señor; *zəvūv* (זְבוּב), ==la mosca== — la palabra de las «moscas de muerte» que echan a perder el aceite del perfumista (*Eclesiastés* 10:1). ==El señor de las moscas.== La Septuaginta traduce la segunda palabra y escribe «Baʿal-mosca».
 
@@ -18,7 +18,7 @@ Lo que significaba el nombre está ==en discusión==, y la ONT no decide:
 - ==un verdadero título==: un dios al que sus fieles llamaban así, sin burla. No se sabe entonces qué decía de él la mosca;
 - ==una burla==: en la lengua de Ugarit, *zbl* significa «príncipe». Cambiar una letra hace del príncipe una mosca. La forma [[Baʿal-Zevul|Baʿal-Zəvūl]] de las *Bəsōřōth* conservaría entonces el título de antes de la burla.
 
-El texto no dice cuál de las dos entiende. En la misma ʿÈqřōn se ha encontrado un fragmento de tinaja del siglo VII antes de nuestra era, dedicado «a Baʿal y a Padi», el rey de la ciudad. Allí se servía, pues, a un Baʿal; el fragmento no dice nada de las moscas.
+El texto no dice cuál de las dos entiende. En la misma [[ʿEqron|ʿÈqřōn]] se ha encontrado un fragmento de tinaja del siglo VII antes de nuestra era, dedicado «a [[Baʿal]] y a Padi», el rey de la ciudad. Allí se servía, pues, a un [[Baʿal]]; el fragmento no dice nada de las moscas.
 
 ## Lo que el texto hace con él
 

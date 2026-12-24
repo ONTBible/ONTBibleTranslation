@@ -10,19 +10,19 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řəḥavyāh* / רְחַבְיָה) significa «Yāh ha puesto a sus anchas», ha dado espacio. Yāh es una forma corta de **YHWH**.
 
 ## Hijo único
 
-[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], el segundo hijo de Moshèh, solo tiene un hijo: Řəḥavyāh. El libro insiste: «*ʾĔlīʿèzèř no tuvo otros hijos, pero los hijos de Řəḥavyāh fueron muy numerosos*» (*1 Crónicas* 23:17). ==Toda una rama de la familia de Moshèh pasa por un solo niño.==
+[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], el segundo hijo de [[Mosheh|Moshèh]], solo tiene un hijo: Řəḥavyāh. El libro insiste: «[[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]] *no tuvo otros hijos, pero los hijos de Řəḥavyāh fueron muy numerosos*» (*1 Crónicas* 23:17). ==Toda una rama de la familia de [[Mosheh|Moshèh]] pasa por un solo niño.==
 
 ## Los que vienen después de él
 
-Cuando se reparte el servicio entre los Ləwiyyim, el jefe de los hijos de Řəḥavyāh se llama Yishshiyyāh (*1 Crónicas* 24:21).
+Cuando se reparte el servicio entre los [[Lewi|Ləwiyyim]], el jefe de los hijos de Řəḥavyāh se llama [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Crónicas* 24:21).
 
-Otra lista sigue su descendencia hasta el tiempo de [[Dawid|Dāwid]]: Yəshaʿyāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], y luego [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Crónicas* 26:25). Este último guarda los objetos de valor tomados en la guerra y dados a **YHWH** por Dāwid y sus jefes (*1 Crónicas* 26:26-27).
+Otra lista sigue su descendencia hasta el tiempo de [[Dawid|Dāwid]]: Yəshaʿyāhū, [[Yoram-fils-de-Yeshaʿyahu|Yořām]], [[Zikhri-fils-de-Yoram|Zikhřī]], y luego [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Crónicas* 26:25). Este último guarda los objetos de valor tomados en la guerra y dados a **YHWH** por [[Dawid|Dāwid]] y sus jefes (*1 Crónicas* 26:26-27).
 
 ## Ver también
 

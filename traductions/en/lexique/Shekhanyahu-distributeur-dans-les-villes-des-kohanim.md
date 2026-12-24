@@ -11,13 +11,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəkhanyāhū* / שְׁכַנְיָהוּ) means “**YHWH** has made his dwelling”, from *shākhan*, to dwell.
 
 ## The last of the six
 
-Shəkhanyāhū ends the list of the men sent to the towns of the **kohănīm** (*2 Chronicles* 31:15). They do not give at random. Registers say who has a right to a share: the **kohănīm** by family, the Ləwiyyim from the age of twenty, and also their wives, their sons and their daughters (*2 Chronicles* 31:17-18). Even those who live in the fields, around the towns, receive theirs (*2 Chronicles* 31:19).
+Shəkhanyāhū ends the list of the men sent to the towns of the **kohănīm** (*2 Chronicles* 31:15). They do not give at random. Registers say who has a right to a share: the **kohănīm** by family, the [[Lewi|Ləwiyyim]] from the age of twenty, and also their wives, their sons and their daughters (*2 Chronicles* 31:17-18). Even those who live in the fields, around the towns, receive theirs (*2 Chronicles* 31:19).
 
 ## The same name
 

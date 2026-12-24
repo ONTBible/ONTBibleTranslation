@@ -8,15 +8,15 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) means “God restores”, God puts back in place.
 
 ## The first at work
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has persuaded the inhabitants of Yəřūshālayim to rebuild the wall. The book then goes around the work site, gate after gate, and names those who build. The first is ʾÈlyāshīv, the **kohén gādōl**, the head of all the **kohănīm**.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has persuaded the inhabitants of [[Yerushalayim|Yəřūshālayim]] to rebuild the wall. The book then goes around the work site, gate after gate, and names those who build. The first is ʾÈlyāshīv, the **kohén gādōl**, the head of all the **kohănīm**.
 
-He rises with his people, and they build the Sheep Gate. They consecrate it, then they hang its doors (*Nehemiah* 3:1). They go on as far as two towers, that of Méʾāh and that of Ḥănanʾél.
+He rises with his people, and they build the Sheep Gate. They consecrate it, then they hang its doors (*Nehemiah* 3:1). They go on as far as two towers, that of Méʾāh and that of [[Ḥananʾel|Ḥănanʾél]].
 
 ## A long house
 

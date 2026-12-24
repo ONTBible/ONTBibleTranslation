@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Bāřūkh* / בָּרוּךְ) — the passive participle of *bāřakh* (בָּרַךְ), which the ONT renders as ==endow==: to transmit a capacity, and not to utter a wish. *Bāřūkh* is ==the one who has been endowed==. The same word opens many sentences — *bāřūkh* **YHWH** —, where it is **YHWH** who is declared so. Here, it is a man who bears it.
 
 ## What the corpus does with it
 
-He is ==the scribe of [[Yirmeyahu|Yiřməyāhū]]==, *ha-soféř*, son of [[Néřiyyāhū]], son of Maḥséyāh (Jeremiah 32:12; 36:32). A man of writing, in a city about to fall.
+He is ==the scribe of [[Yirmeyahu|Yiřməyāhū]]==, *ha-soféř*, son of [[Néřiyyāhū]], son of [[Maḥseyah|Maḥséyāh]] (Jeremiah 32:12; 36:32). A man of writing, in a city about to fall.
 
-A Səřāyāh, son of Néřiyyāh son of Maḥséyāh — the same ancestry, probably his brother —, goes with king [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] to [[Bāvèl]], and he too carries ==a writing of [[Yirmeyahu|Yiřməyāhū]]== (Jeremiah 51:59-64).
+A [[Serayah-fils-de-Neriyyah|Səřāyāh]], son of [[Neriyyahu|Néřiyyāh]] son of [[Maḥseyah|Maḥséyāh]] — the same ancestry, probably his brother —, goes with king [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] to [[Bāvèl]], and he too carries ==a writing of [[Yirmeyahu|Yiřməyāhū]]== (Jeremiah 51:59-64).
 
 ### The deed in the jar
 
@@ -46,13 +46,13 @@ After the fall, he is accused of having turned [[Yirmeyahu|Yiřməyāhū]] again
 
 ## What bears his name
 
-The *Ḥăzōn Bāřūkh*, which the ONT places among the **Nistāřōth**. This book puts under his name the lamentation after the fall of the city. It was written much later, in the first century CE or shortly after, when Yəřūshālayim had just fallen a second time. It comes to us in Syriac.
+The *Ḥăzōn Bāřūkh*, which the ONT places among the **Nistāřōth**. This book puts under his name the lamentation after the fall of the city. It was written much later, in the first century CE or shortly after, when [[Yerushalayim|Yəřūshālayim]] had just fallen a second time. It comes to us in Syriac.
 
-We also know two bullae, those little balls of clay that sealed a document. The same seal printed on them ==“to Bèřèkhyāhū son of Néřiyyāhū, the scribe”==. No one knows where they come from. In 2014, two researchers judged them modern; others answered them, without claiming to prove that they are genuine. The ONT does not lean on them.
+We also know two bullae, those little balls of clay that sealed a document. The same seal printed on them ==“to Bèřèkhyāhū son of [[Neriyyahu|Néřiyyāhū]], the scribe”==. No one knows where they come from. In 2014, two researchers judged them modern; others answered them, without claiming to prove that they are genuine. The ONT does not lean on them.
 
 ## Others who bear it
 
-The name comes back after the exile, in Nehemiah: a Bāřūkh repairs a stretch of wall (Nehemiah 3:20), a Bāřūkh seals the pledge (Nehemiah 10:7 (10:6)), and another is the father of a leader of Yəřūshālayim (Nehemiah 11:5).
+The name comes back after the exile, in Nehemiah: a Bāřūkh repairs a stretch of wall (Nehemiah 3:20), a Bāřūkh seals the pledge (Nehemiah 10:7 (10:6)), and another is the father of a leader of [[Yerushalayim|Yəřūshālayim]] (Nehemiah 11:5).
 
 ## See also
 
@@ -60,7 +60,7 @@ The one he serves: [[Yirmeyahu|Yiřməyāhū]]. His father: [[Néřiyyāhū]].
 
 The king who burns: [[Yehoyaqim|Yəhōyāqīm]].
 
-The one who hears his reading and reports it: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] son of Gəmařyāhū — ==a different man from the **nāvīʾ** of that name==, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū son of Yimlah]].
+The one who hears his reading and reports it: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] son of [[Gemaryahu|Gəmařyāhū]] — ==a different man from the **nāvīʾ** of that name==, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū son of Yimlah]].
 
 ## The same name
 

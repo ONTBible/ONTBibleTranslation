@@ -10,7 +10,7 @@
 - *u*: como en «luna».
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥăvaqqūq* / חֲבַקּוּק) — ==la etimología se discute==, y la ONT no decide. Se lee en él *ḥāvaq* (חָבַק), ==abrazar, estrechar en los brazos==, con la última consonante repetida: ==el abrazo==, o el que abraza. Otros oyen en él el nombre acadio de una planta, *ḫabbaqūqu*, que se cultivaba en los jardines de los reyes y se servía en su mesa. Las dos lecturas no dicen lo mismo, y el texto no se sirve de ello.
 

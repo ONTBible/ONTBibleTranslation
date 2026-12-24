@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 
-## El shém
+## El **Shém**
 
 Se lee ʾOhyah (*ʾOhyah* / אוהיה) en unos trozos de cuero arameos, sin vocales. ==Cómo se pronunciaba, nadie lo sabe.==
 
@@ -29,7 +29,7 @@ En *Daniel*, alguien viene a explicar la visión a quien la recibió. Aquí, uno
 
 ## Ver también
 
-Su hermano: [[Hahyah]] — o [[Ahyah]], según la vocalización.
+Su hermano: [[Hahyah]], cuyo nombre se lee también [[Ahyah]].
 
 Aquellos de quienes salen: los **ʿīřīn**, entre ellos [[Shemiḥazah]].
 

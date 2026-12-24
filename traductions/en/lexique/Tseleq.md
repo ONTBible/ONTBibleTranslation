@@ -7,15 +7,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Tsèlèq* / צֶלֶק). We do not know for certain what this name means.
 
 ## A foreigner in the troop
 
-Tsèlèq is one of the Thirty, Dāwid's elite troop, and he is “*the ʿAmmōnī*” (*2 Samuel* 23:37; *1 Chronicles* 11:39). ʿAmmōn is the neighboring people, east of the Yařdén. Dāwid fought a long war against it and took its capital.
+Tsèlèq is one of the Thirty, [[Dawid|Dāwid]]'s elite troop, and he is “*the [[ʿAmmon|ʿAmmōnī]]*” (*2 Samuel* 23:37; *1 Chronicles* 11:39). [[ʿAmmon|ʿAmmōn]] is the neighboring people, east of the [[Yarden|Yařdén]]. [[Dawid|Dāwid]] fought a long war against it and took its capital.
 
-How did this man come to be there? The text does not explain it. He is not the only foreigner in the troop: the first list ends with [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] the Ḥittī (*2 Samuel* 23:39).
+How did this man come to be there? The text does not explain it. He is not the only foreigner in the troop: the first list ends with [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] the [[Ḥitti|Ḥittī]] (*2 Samuel* 23:39).
 
 ## How we know this
 

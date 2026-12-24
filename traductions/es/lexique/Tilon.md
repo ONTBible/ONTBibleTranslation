@@ -6,7 +6,7 @@
 
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Tīlōn* / תִּילוֹן). No se sabe exactamente qué significa este nombre.
 
@@ -14,7 +14,7 @@
 
 El nombre de Tīlōn existe bajo dos formas. Las letras escritas en el texto dan más bien Tōlōn o Tūlōn. La tradición de lectura dice Tīlōn. En hebreo, las dos letras en cuestión, *wāw* y *yōd*, se parecen mucho: un trazo un poco más largo, y una se convierte en la otra.
 
-Tīlōn es el último de los hijos de [[Shimon|Shīmōn]], colocados en la tribu de Yəhūdāh (*1 Crónicas* 4:20).
+Tīlōn es el último de los hijos de [[Shimon|Shīmōn]], colocados en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:20).
 
 ## Ver también
 

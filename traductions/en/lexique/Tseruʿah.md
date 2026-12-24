@@ -11,7 +11,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Tsəřūʿāh* / צְרוּעָה). The word means a woman who has a skin disease. The text does not say whether she was ill, or why she was called this.
 
@@ -19,7 +19,7 @@
 
 Tsəřūʿāh is the widow of [[Nevat|Nəvāt]]. Her son [[Yarovʿam|Yāřovʿām]] is in the service of [[Shelomoh|Shəlomoh]], then he “*raised his hand against the **mèlèkh***” (*1 Kings* 11:26).
 
-The book of *Kings* often gives the mother's name when it speaks of the **məlākhīm** of Yəhūdāh. For those of the other tribes, this is very rare. So Tsəřūʿāh is an exception.
+The book of *Kings* often gives the mother's name when it speaks of the **məlākhīm** of [[Yehudah|Yəhūdāh]]. For those of the other tribes, this is very rare. So Tsəřūʿāh is an exception.
 
 ## See also
 

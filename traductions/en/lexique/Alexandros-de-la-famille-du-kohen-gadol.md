@@ -7,13 +7,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Alexandros* / Ἀλέξανδρος). A Greek name: “the one who defends men”. So even very near the **kohén gādōl**, the first of those who serve at the Temple, people bore Greek names.
 
 ## On the side of the judges
 
-Kéfāʾ and Yōḥānān have healed a man who could not walk. They were held for a night. The next day, the leaders meet at Yəřūshālayim: [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]], [[Qayafa|Qayyāfāʾ]], a Yōḥānān, Alexandros, and the whole family of the **kohén gādōl** (*Acts of the Apostles* 4:6).
+[[Kefaʾ|Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] have healed a man who could not walk. They were held for a night. The next day, the leaders meet at [[Yerushalayim|Yəřūshālayim]]: [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]], [[Qayafa|Qayyāfāʾ]], a [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān]], Alexandros, and the whole family of the **kohén gādōl** (*Acts of the Apostles* 4:6).
 
 The two disciples are placed in the middle: “*By what power, or by what name, did you do this?*” (*Acts of the Apostles* 4:7). The text names Alexandros as if we knew him. It does not say what his office was, or whether he spoke.
 

@@ -8,19 +8,19 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *pp*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Muppīm* / מֻפִּים). No se sabe qué significa este nombre.
 
 ## Un nombre que solo se lee una vez
 
-Muppīm es el octavo de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] que bajan a Mitsřayim (*Génesis* 46:21). Bajo esta forma, su nombre no vuelve en ninguna parte.
+Muppīm es el octavo de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] que bajan a [[Mitsrayim|Mitsřayim]] (*Génesis* 46:21). Bajo esta forma, su nombre no vuelve en ninguna parte.
 
 ## Shəfūfām, Shuppim, Shəfūfān
 
-En las otras listas de la tribu, un nombre cercano está al lado de [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]] o de su equivalente. Es Shəfūfām a la orilla del Yařdén, con un clan propio (*Números* 26:39). Es Shuppim en *1 Crónicas* 7:12, y Shəfūfān en *1 Crónicas* 8:5.
+En las otras listas de la tribu, un nombre cercano está al lado de [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]] o de su equivalente. Es Shəfūfām a la orilla del [[Yarden|Yařdén]], con un clan propio (*Números* 26:39). Es [[Shuppim-fils-de-ʿIr|Shuppim]] en *1 Crónicas* 7:12, y Shəfūfān en *1 Crónicas* 8:5.
 
-Se piensa a menudo que esos cuatro nombres designan al mismo hombre, o a la misma familia. En hebreo, Muppīm y Shuppim solo difieren en la primera letra. Pero la Biblia no lo dice en ninguna parte. Tampoco cuenta nada de su vida: hace el viaje con su padre y sus hermanos, y no se sabe más.
+Se piensa a menudo que esos cuatro nombres designan al mismo hombre, o a la misma familia. En hebreo, Muppīm y [[Shuppim-fils-de-ʿIr|Shuppim]] solo difieren en la primera letra. Pero la Biblia no lo dice en ninguna parte. Tampoco cuenta nada de su vida: hace el viaje con su padre y sus hermanos, y no se sabe más.
 
 ## Ver también
 

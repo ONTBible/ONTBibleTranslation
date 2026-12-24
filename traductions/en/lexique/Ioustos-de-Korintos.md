@@ -7,13 +7,13 @@
 - *oo*: as in “moon”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Ioustos* / Ἰοῦστος). It is a Latin name, *Justus*, “the just one”, written the Greek way. The man's full name is Titios Ioustos.
 
 ## The synagogue's neighbor
 
-In Korinthos, Shāʾūl speaks in the synagogue every shabbath. He says there that Yéshūaʿ is the Anointed One. People oppose him and insult him. He shakes out his clothes and leaves: from now on, he will go to the **gōyim**, the other peoples (*Acts of the Apostles* 18:6).
+In [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] speaks in the synagogue every Sabbath. He says there that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the Anointed One. People oppose him and insult him. He shakes out his clothes and leaves: from now on, he will go to the **gōyim**, the other peoples (*Acts of the Apostles* 18:6).
 
 He does not go far. He enters the house of Ioustos, “*a man who honors **ʾĔlohīm***”. The book speaks this way of people from the other nations who come to listen in the synagogue. ==His house touches the synagogue== (*Acts of the Apostles* 18:7).
 

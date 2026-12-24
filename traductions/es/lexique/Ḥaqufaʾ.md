@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăqūfāʾ* / חֲקוּפָא): no se sabe qué significa este nombre.
 
 ## Tres nombres que no cambian
 
-Entre *Esdras* y *Nehemías*, muchos nombres de la lista de la vuelta se escriben de forma un poco distinta. El versículo de Ḥăqūfāʾ, en cambio, es idéntico en los dos libros: [[Baqbuq|Baqbūq]], Ḥăqūfāʾ, [[Ḥarḥur|Ḥařḥūř]] (*Esdras* 2:51; *Nehemías* 7:53). Son tres familias de servidores del templo, que volvieron de Bāvèl. De esta no tenemos ningún otro dato.
+Entre *Esdras* y *Nehemías*, muchos nombres de la lista de la vuelta se escriben de forma un poco distinta. El versículo de Ḥăqūfāʾ, en cambio, es idéntico en los dos libros: [[Baqbuq|Baqbūq]], Ḥăqūfāʾ, [[Ḥarḥur|Ḥařḥūř]] (*Esdras* 2:51; *Nehemías* 7:53). Son tres familias de servidores del templo, que volvieron de [[Bavel|Bāvèl]]. De esta no tenemos ningún otro dato.
 
 ## Cómo lo sabemos
 

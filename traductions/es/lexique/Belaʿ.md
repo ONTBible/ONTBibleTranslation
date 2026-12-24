@@ -6,11 +6,11 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Bèlaʿ* / בֶּלַע), y el texto añade enseguida: «*es [[Tsoʿař]]*». Es el antiguo nombre de la ciudad.
 
-Las mismas letras hacen el verbo *bālaʿ*, ==tragar, engullir==. *Bereshit Rabbah* saca de ahí una historia: la ciudad se llamaba así porque sus habitantes habían sido tragados. El texto, en cambio, no cuenta nada parecido. Por otra parte, también hay hombres que llevan este nombre, como un rey de ʾĔdōm (*Génesis* 36:32).
+Las mismas letras hacen el verbo *bālaʿ*, ==tragar, engullir==. *Bereshit Rabbah* saca de ahí una historia: la ciudad se llamaba así porque sus habitantes habían sido tragados. El texto, en cambio, no cuenta nada parecido. Por otra parte, también hay hombres que llevan este nombre, como un rey de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:32).
 
 ## La ciudad sin rey nombrado
 

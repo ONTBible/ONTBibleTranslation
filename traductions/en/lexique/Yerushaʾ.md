@@ -10,7 +10,7 @@
 - *sh*: as in “ship”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yəřūshāʾ* / יְרוּשָׁא). The name means “taken in possession”, and perhaps “married”. *2 Chronicles* 27:1 writes it with a *hé* at the end.
 

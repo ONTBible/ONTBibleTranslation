@@ -8,7 +8,7 @@
 - *she*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado».
 

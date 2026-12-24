@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Bařzillay* / בַּרְזִלַּי). El nombre significa «hombre de hierro». El hierro, en hebreo, se dice *bařzèl*.
 
 ## El abuelo de cinco condenados
 
-Cinco de los siete hombres que [[Dawid|Dāwid]] entrega a la gente de Givʿōn son los hijos de [[ʿAdriʾel|ʿAdřīʾél]], «*hijo de Bařzillay el Məḥolāthī*», el hombre de Məḥōlāh (*2 Samuel* 21:8). Bařzillay es su abuelo por parte de padre. Su otro abuelo es [[Shaʾul-fils-de-Qish|Shāʾūl]].
+Cinco de los siete hombres que [[Dawid|Dāwid]] entrega a la gente de [[Givʿon|Givʿōn]] son los hijos de [[ʿAdriʾel|ʿAdřīʾél]], «*hijo de Bařzillay el [[ʾAvel-Meḥolah|Məḥolāthī]]*», el hombre de [[ʾAvel-Meḥolah|Məḥōlāh]] (*2 Samuel* 21:8). Bařzillay es su abuelo por parte de padre. Su otro abuelo es [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-El versículo da a Mīkhal como madre de ellos. Pero el relato decía antes que ʿAdřīʾél se había casado con la hermana de ella, [[Merav|Méřav]] (*1 Samuel* 18:19). Del propio Bařzillay no se sabe nada más.
+El versículo da a [[Mikhal|Mīkhal]] como madre de ellos. Pero el relato decía antes que [[ʿAdriʾel|ʿAdřīʾél]] se había casado con la hermana de ella, [[Merav|Méřav]] (*1 Samuel* 18:19). Del propio Bařzillay no se sabe nada más.
 
 ## Ver también
 

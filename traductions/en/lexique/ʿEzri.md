@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÈzřī* / עֶזְרִי) comes from the word *ʿézèř*, help, aid.
 
 ## Those who work the soil
 
-In the list of Dāwid's goods, all the other men look after things or animals. ʿÈzřī, son of [[Keluv-pere-de-ʿEzri|Kəlūv]], directs people. He is at the head of “*those who do the work of the fields, to farm the soil*” (*1 Chronicles* 27:26). Plowing, sowing, harvesting: all this takes many hands, at the right moment. The verse does not say whether these workers were paid or forced to work for the king.
+In the list of [[Dawid|Dāwid]]'s goods, all the other men look after things or animals. ʿÈzřī, son of [[Keluv-pere-de-ʿEzri|Kəlūv]], directs people. He is at the head of “*those who do the work of the fields, to farm the soil*” (*1 Chronicles* 27:26). Plowing, sowing, harvesting: all this takes many hands, at the right moment. The verse does not say whether these workers were paid or forced to work for the king.
 
 ## See also
 

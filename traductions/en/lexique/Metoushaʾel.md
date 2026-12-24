@@ -10,7 +10,7 @@
 - *sh*: as in “ship”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 *Məthūshāʾél* (*Məthūshāʾél* / מְתוּשָׁאֵל) divides into three pieces: *məthū*, the man; *shā*, “of”; and **ʾÉl**. The whole would give ==“the man of **ʾÉl**”==.
 

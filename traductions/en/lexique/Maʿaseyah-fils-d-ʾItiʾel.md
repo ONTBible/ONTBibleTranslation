@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of **YHWH**”.
 
 ## Two men named Maʿăséyāh, two verses apart
 
-In the list of the inhabitants of Yəřūshālayim, a [[Maʿaseyah-fils-de-Barukh|first Maʿăséyāh]] represents the tribe of Yəhūdāh (*Nehemiah* 11:5). He is alive, and he lives in the city. The second is of the tribe of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. He is an ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], five generations earlier (*Nehemiah* 11:7). Many men bear this name after the return from Bāvèl. This one is older.
+In the list of the inhabitants of [[Yerushalayim|Yəřūshālayim]], a [[Maʿaseyah-fils-de-Barukh|first Maʿăséyāh]] represents the tribe of [[Yehudah|Yəhūdāh]] (*Nehemiah* 11:5). He is alive, and he lives in the city. The second is of the tribe of [[Binyamin|Binyāmin]]. He is an ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], five generations earlier (*Nehemiah* 11:7). Many men bear this name after the return from [[Bavel|Bāvèl]]. This one is older.
 
 ## See also
 

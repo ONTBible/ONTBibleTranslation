@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה) means “Yāh blesses”. *Yāh* is a short form of **YHWH**.
 
 ## The village of the singers
 
-Bèřèkhyāh closes the list of the Ləwiyyim, before that of the gatekeepers. The verse ends with these words: “*who lives in the villages of Nətofāthī*” (*1 Chronicles* 9:16). They may speak of him, or of his grandfather [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
+Bèřèkhyāh closes the list of the [[Lewi|Ləwiyyim]], before that of the gatekeepers. The verse ends with these words: “*who lives in the villages of [[Netofah|Nətofāthī]]*” (*1 Chronicles* 9:16). They may speak of him, or of his grandfather [[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]].
 
-Singers lived in these villages. The day the wall of Yəřūshālayim, at last rebuilt, is celebrated, people go all that way to fetch them (*Nehemiah* 12:28). The verse does not say whether Bèřèkhyāh sang.
+Singers lived in these villages. The day the wall of [[Yerushalayim|Yəřūshālayim]], at last rebuilt, is celebrated, people go all that way to fetch them (*Nehemiah* 12:28). The verse does not say whether Bèřèkhyāh sang.
 
 ## See also
 

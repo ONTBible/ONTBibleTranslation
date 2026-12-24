@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 The village is known to us only by its Greek name, *Bēthania* (Βηθανία), which English calls Bethany. *Béth* (בֵּית) is ==the house of== — the form that *bayith* takes before another word. The rest is ==uncertain==. Three readings are possible:
 
 - *ʿanyah* — ==the house of the bowed one==, of the family of **ʿānī**, the one whom life has made bend;
 - *Ḥănanyāh* — ==the house of Ḥănanyāh==, a personal name;
-- or an echo of ʿĂnānəyāh, a town of [[Binyāmīn]] that *Nehemiah* 11:32 names in this area.
+- or an echo of [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], a town of [[Binyāmin]] that *Nehemiah* 11:32 names in this area.
 
 The Greek cannot decide: ==it writes neither the ʿayin nor the alef, and often not the ḥéth== — in Greek, Ḥănanyāh becomes *Ananias*. All three readings would give the same Greek word. The ONT writes *ʿAnyāh*, following the first; this is a choice, not a letter that a Hebrew text would have kept.
 
@@ -29,7 +29,7 @@ It is ==the house you come back to in the evening==. During the last days, [[Yes
 
 [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] falls ill, and his sisters send word to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “the one you love is ill”. He waits two days. When he arrives, ==the dead man has been in the tomb for four days==, and Marta warns that he already smells.
 
-The stone is rolled away. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cries out in a loud voice: ==“ʾÈlʿāzāř, come out!”== And the dead man comes out, his hands and feet bound with strips of cloth, his face wrapped in a cloth (*John* 11:1-44). It is ==because of what happened there== that they decide to put him to death (*John* 11:53).
+The stone is rolled away. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cries out in a loud voice: ==“[[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]], come out!”== And the dead man comes out, his hands and feet bound with strips of cloth, his face wrapped in a cloth (*John* 11:1-44). It is ==because of what happened there== that they decide to put him to death (*John* 11:53).
 
 ### The perfume
 
@@ -39,7 +39,7 @@ And *Luke* ends his *bəsōřāh* there (*Luke* 24:50): [[Yeshuaʿ-de-Natsrat|Y�
 
 ## Not to be confused
 
-*John* 1:28 names another Béth-ʿAnyāh, ==“beyond the [[Yařdén]]”==, where [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] was immersing. That is not this village. Eusebius, in the 4th century, read another name at that place, *Bēthabara*.
+*John* 1:28 names another Béth-ʿAnyāh, ==“beyond the [[Yařdén]]”==, where [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] was immersing. That is not this village. Eusebius, in the 4th century, read another name at that place, [[Bethabara|Bēthabara]].
 
 ## See also
 

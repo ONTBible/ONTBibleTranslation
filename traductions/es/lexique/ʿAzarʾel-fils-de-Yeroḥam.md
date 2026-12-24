@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) significa «**ʾÉl** ha ayudado». **ʾÉl** es el nombre de Dios en singular.
 
 ## La última tribu de la lista
 
-ʿĂzařʾél, hijo de [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], es el jefe de la tribu de Dān. Con él se detiene la lista: «*estos son los **sāřīm** de las tribus de Yisřāʾél*», sus jefes (*1 Crónicas* 27:22). Sin embargo, falta gente. Hemos leído el jefe de Řəʾūvén, el de Yəhūdāh, el de Binyāmin… pero no el de Gād, ni el de ʾĀshéř. El texto no dice por qué faltan esas dos tribus.
+ʿĂzařʾél, hijo de [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], es el jefe de la tribu de [[Dan|Dān]]. Con él se detiene la lista: «*estos son los **sāřīm** de las tribus de [[Yisraʾel|Yisřāʾél]]*», sus jefes (*1 Crónicas* 27:22). Sin embargo, falta gente. Hemos leído el jefe de [[Reʾuven|Řəʾūvén]], el de [[Yehudah|Yəhūdāh]], el de [[Binyamin|Binyāmin]]… pero no el de [[Gad-fils-de-Yaʿaqov|Gād]], ni el de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. El texto no dice por qué faltan esas dos tribus.
 
 ## Ver también
 

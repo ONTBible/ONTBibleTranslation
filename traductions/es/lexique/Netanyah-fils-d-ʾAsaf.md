@@ -9,13 +9,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Nəthanyāh* / נְתַנְיָה) significa «Yāh ha dado», de *nāthan*, dar. *Yāh* es una forma corta de **YHWH**.
 
 ## Bajo la mano de su padre
 
-Cuatro hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] cantan con él, y Nəthanyāh es el tercero. El texto dice que están «*bajo la mano de ʾĀsāf*»: es él quien los dirige. Él mismo habla como **nāvīʾ**, en nombre de Dios, por orden del **mèlèkh** (*1 Crónicas* 25:2). En el sorteo, a Nəthanyāh le toca el quinto turno de servicio. Su nombre se escribe entonces con una forma más larga, Nəthanyāhū (*1 Crónicas* 25:12).
+Cuatro hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] cantan con él, y Nəthanyāh es el tercero. El texto dice que están «*bajo la mano de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*»: es él quien los dirige. Él mismo habla como **nāvīʾ**, en nombre de Dios, por orden del **mèlèkh** (*1 Crónicas* 25:2). En el sorteo, a Nəthanyāh le toca el quinto turno de servicio. Su nombre se escribe entonces con una forma más larga, Nəthanyāhū (*1 Crónicas* 25:12).
 
 ## Ver también
 

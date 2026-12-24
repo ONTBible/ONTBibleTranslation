@@ -1,0 +1,53 @@
+# HarimathaiaのYōséf
+
+## 発音
+
+*yo-SEF* — *SEF*を強く発音します。
+
+- *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
+
+## **Shém**（名）
+
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ)。ヘブライ語の名を、ギリシア語ふうに書いたものです。「彼は加える」という意味です。
+
+## 議会の一員
+
+Yōséfは豊かな人です。[[Yehudah|Yəhūdāh]]の町[[Harimathaia]]の出で、[[Yerushalayim|Yəřūshālayim]]の議会に席があります。その議会が、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]を総督に引き渡しました。彼は賛成していませんでした。*ルカ福音書*は、彼をよい人で**tsaddīq**、まっすぐな人だと言います（*ルカ福音書* 23:50-51）。
+
+*ヨハネ福音書*は、彼が[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]の弟子だったと言い添えます。「*ただし、[[Yehudah|Yəhūdīm]]を恐れて、ひそかに*」（*ヨハネ福音書* 19:38）。
+
+## 彼は思い切る
+
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]は死に、日が暮れていきます。安息日が始まろうとしています。==Yōséfは「*思い切って[[Pilatos]]のところに入り、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]の体を求めた*」==（*マルコ福音書* 15:43）。隠していた人が、総督の前に姿を現すのです。[[Pilatos]]は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]が確かに死んだことを確かめ、それから体を渡します。
+
+## 自分の墓
+
+Yōséfは亜麻布を買い、体を包みます。[[Naqdimon|Nikodēmos]]が没薬と沈香を持って来ます（*ヨハネ福音書* 19:39）。二人は体を、岩を掘って作った墓に納めます。まだ誰も葬られたことのない墓です。
+
+*マタイ福音書*は、それがYōséf自身の新しい墓だったと書いています。彼は入り口に大きな石を転がし、「*そして立ち去った*」（*マタイ福音書* 27:60）。女性たちは、体がどこに置かれたのかを見ていました。
+
+## 同じ名の人
+
+ほかに9人がこの名を持っています。
+
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf、Shəvanyāhの一族の人]]
+- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf、Bānīの第二の一族の人]]
+- [[Yosef-appele-Barsabbas|Yōséf、Barsabbasと呼ばれる人]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf、ʾĀsāfの息子]]
+- [[Yosef-fils-de-Ionan|Yōséf、Iōnanの息子]]
+- [[Yosef-fils-de-Mattityah|Yōséf、Mattithyāhの息子]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf、Yaʿăqovの息子]]
+- [[Yosef-pere-de-Yigʾal|Yōséf、Yigʾālの父]]
+- [[Yosef-epoux-de-Miryam|Yōséf、Miřyāmの夫]]
+
+## どうして分かるのか
+
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、2501番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · יוֹסֵף
+
+新約聖書はギリシア語で書かれ、この名をこの形でだけ記しています：Ἰωσήφ。ここに挙げたヘブライ語は、その背後にある名です。

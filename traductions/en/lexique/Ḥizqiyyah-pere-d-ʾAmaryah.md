@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Ḥizqiyyāh* / חִזְקִיָּה). The name means “YHWH has strengthened”. *Yāh* is a short form of **YHWH**.
+(*Ḥizqiyyāh* / חִזְקִיָּה). The name means “Yāh has strengthened”. *Yāh* is a short form of **YHWH**.
 
 ## The king, or another?
 
-Ḥizqiyyāh is the earliest of the four fathers named by the book of [[Tsefanyah|Tsəfanyāh]] (*Zephaniah* 1:1). Going back so far is not usual. People have drawn an idea from it: this Ḥizqiyyāh would be the **mèlèkh** of Yəhūdāh, the one who stood up to ʾAshshūř, and Tsəfanyāh would be of royal blood.
+Ḥizqiyyāh is the earliest of the four fathers named by the book of [[Tsefanyah|Tsəfanyāh]] (*Zephaniah* 1:1). Going back so far is not usual. People have drawn an idea from it: this Ḥizqiyyāh would be the **mèlèkh** of [[Yehudah|Yəhūdāh]], the one who stood up to [[ʾAssur|ʾAshshūř]], and [[Tsefanyah|Tsəfanyāh]] would be of royal blood.
 
-The time that has passed allows it. But the verse does not call him **mèlèkh**, although it gives this title to Yoʾshiyyāhū right after. The question remains open.
+The time that has passed allows it. But the verse does not call him **mèlèkh**, although it gives this title to [[Yoʾshiyyahu|Yoʾshiyyāhū]] right after. The question remains open.
 
 ## See also
 

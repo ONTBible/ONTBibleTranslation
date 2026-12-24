@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yishpān* / יִשְׁפָּן). We do not know what this name means.
 
 ## The first of eleven brothers
 
-Yishpān is named at the head of the sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:22). The text does not say that he is the eldest, but in these lists the first one named often is. After him come ten brothers, down to [[Penuʾel-fils-de-Shashaq|Pənūʾél]]. The whole family is of the tribe of Binyāmin. It is counted among those that settled at Yəřūshālayim (*1 Chronicles* 8:28).
+Yishpān is named at the head of the sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:22). The text does not say that he is the eldest, but in these lists the first one named often is. After him come ten brothers, down to [[Penuʾel-fils-de-Shashaq|Pənūʾél]]. The whole family is of the tribe of [[Binyamin|Binyāmin]]. It is counted among those that settled at [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
 
 ## See also
 

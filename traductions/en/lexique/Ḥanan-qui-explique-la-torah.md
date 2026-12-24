@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
 
 ## Explaining, then pledging
 
-Ḥānān is the next to last of the thirteen men who help the people understand the *tōřāh*, in the square of Yəřūshālayim (*Nehemiah* 8:7).
+Ḥānān is the next to last of the thirteen men who help the people understand the *tōřāh*, in the square of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 8:7).
 
-The same month, the people put a pledge in writing. They promise to follow this *tōřāh*. A Ḥānān is among the Ləwiyyim who put their seal on it (*Nehemiah* 10:11 (10:10)). It is probably he: three of his neighbors, [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]], [[Qelitaʾ|Qəlītāʾ]] and [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], are also found on both lists.
+The same month, the people put a pledge in writing. They promise to follow this *tōřāh*. A Ḥānān is among the [[Lewi|Ləwiyyim]] who put their seal on it (*Nehemiah* 10:11 (10:10)). It is probably he: three of his neighbors, [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]], [[Qelitaʾ|Qəlītāʾ]] and [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], are also found on both lists.
 
 ## The same name
 

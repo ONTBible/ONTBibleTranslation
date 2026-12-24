@@ -6,13 +6,13 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
-(*Baʿal* / בַּעַל). In Hebrew, *baʿal* means “master”, “owner”. It is also the name of a god who was served in Kənaʿan.
+(*Baʿal* / בַּעַל). In Hebrew, *baʿal* means “master”, “owner”. It is also the name of a god who was served in [[Kenaʿan|Kənaʿan]].
 
 ## The father of the last leader
 
-Baʿal is of the tribe of Řəʾūvén (*1 Chronicles* 5:5). His father is called [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], “Yāh has seen”: a name turned toward **YHWH**. His own makes us think of the neighbors' god. But the word can also simply mean “master”, and the text does not say whom his parents had in mind.
+Baʿal is of the tribe of [[Reʾuven|Řəʾūvén]] (*1 Chronicles* 5:5). His father is called [[Reʾayah-fils-de-Mikhah|Řəʾāyāh]], “Yāh has seen”: a name turned toward **YHWH**. His own makes us think of the neighbors' god. But the word can also simply mean “master”, and the text does not say whom his parents had in mind.
 
 His son [[Beʾerah|Bəʾéřāh]] will be leader of the tribe, and will go into exile.
 

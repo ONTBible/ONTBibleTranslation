@@ -7,7 +7,7 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pəlatyāh* / פְּלַטְיָה) means “Yāh has let escape”, from *pālat*, to escape. Yāh is a short form of **YHWH**.
 
@@ -15,7 +15,7 @@
 
 Pəlatyāh is the twenty-seventh of the leaders of the people who seal the pledge, ahead of [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemiah* 10:23 (10:22)).
 
-Another [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] descends from Dāwid: he is a grandson of Zəřubbāvèl, the man of the first return (*1 Chronicles* 3:19-21). Nəḥèmyāh lives about two generations after this return. So the period may fit. But the document does not name this leader's father, and nothing confirms that it is him.
+Another [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] descends from [[Dawid|Dāwid]]: he is a grandson of [[Zerubbavel|Zəřubbāvèl]], the man of the first return (*1 Chronicles* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lives about two generations after this return. So the period may fit. But the document does not name this leader's father, and nothing confirms that it is him.
 
 ## The same name
 

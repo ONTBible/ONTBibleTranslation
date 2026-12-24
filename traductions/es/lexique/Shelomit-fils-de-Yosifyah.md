@@ -8,13 +8,13 @@
 - *she*: una *e* brevísima, casi comida.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Shəlōmīth* / שְׁלוֹמִית). El nombre se relaciona con **shālōm**, el estado de aquel a quien nada le falta. Lo llevan hombres y mujeres.
 
 ## Un nombre de familia
 
-Cuando ʿÈzřāʾ sale de Bāvèl, ciento sesenta hombres parten bajo el nombre de Shəlōmīth, «*hijo de Yōsifyāh*» (*Esdras* 8:10). El hebreo dice claramente «hijo»: aquí, Shəlōmīth sería, pues, un hombre.
+Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sale de [[Bavel|Bāvèl]], ciento sesenta hombres parten bajo el nombre de Shəlōmīth, «*hijo de [[Yosifyah|Yōsifyāh]]*» (*Esdras* 8:10). El hebreo dice claramente «hijo»: aquí, Shəlōmīth sería, pues, un hombre.
 
 Las otras líneas de la lista dan la familia, luego el jefe, luego su padre. Quizá a esta le falte un nombre. En ese caso, Shəlōmīth sería solo la familia, y el hijo de [[Yosifyah|Yōsifyāh]] un jefe que ya no se conoce.
 

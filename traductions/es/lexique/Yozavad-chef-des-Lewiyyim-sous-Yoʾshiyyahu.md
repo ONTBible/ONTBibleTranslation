@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) significa «**YHWH** ha dado». *Yō* es una forma corta de **YHWH**.
 
 ## El sexto donante
 
-Yōzāvād cierra la lista de los jefes que dan animales a los Ləwiyyim para *pèsaḥ*, el año dieciocho de Yoʾshiyyāhū (*2 Crónicas* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] y un [[Konanyahu|Kōnanyāhū]] se encontraban ya juntos en una lista del Templo, unos cien años antes (*2 Crónicas* 31:13). Son, pues, otros hombres. Los mismos nombres volvían a servir entre los Ləwiyyim.
+Yōzāvād cierra la lista de los jefes que dan animales a los [[Lewi|Ləwiyyim]] para *pèsaḥ*, el año dieciocho de [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Crónicas* 35:9). Un [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] y un [[Konanyahu|Kōnanyāhū]] se encontraban ya juntos en una lista del Templo, unos cien años antes (*2 Crónicas* 31:13). Son, pues, otros hombres. Los mismos nombres volvían a servir entre los [[Lewi|Ləwiyyim]].
 
 ## El mismo nombre
 

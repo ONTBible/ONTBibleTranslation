@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallūm* / שַׁלּוּם). El nombre significa quizá «retribución», lo que se le devuelve a alguien por lo que hizo.
 
 ## «Shallūm es el jefe»
 
-Cuatro porteros son nombrados en Yəřūshālayim, tras el regreso de Bāvèl. Shallūm es el primero, y el texto repite su nombre para decir su rango: «*Shallūm es el jefe*» (*1 Crónicas* 9:17). Su puesto está al oriente, en la puerta del **mèlèkh**, del rey (*1 Crónicas* 9:18).
+Cuatro porteros son nombrados en [[Yerushalayim|Yəřūshālayim]], tras el regreso de [[Bavel|Bāvèl]]. Shallūm es el primero, y el texto repite su nombre para decir su rango: «*Shallūm es el jefe*» (*1 Crónicas* 9:17). Su puesto está al oriente, en la puerta del **mèlèkh**, del rey (*1 Crónicas* 9:18).
 
 ## Un oficio de familia
 
@@ -23,7 +23,7 @@ Shallūm desciende de [[Qoraḥ|Qořaḥ]]. Él y sus hermanos guardan los umbra
 
 ## Una familia que regresa
 
-«*Los hijos de Shallūm*» abren la lista de los porteros que volvieron de Bāvèl (*Esdras* 2:42 y *Nehemías* 7:45). ¿Es la familia de este Shallūm, o la de un antepasado del mismo nombre? El texto no lo dice.
+«*Los hijos de Shallūm*» abren la lista de los porteros que volvieron de [[Bavel|Bāvèl]] (*Esdras* 2:42 y *Nehemías* 7:45). ¿Es la familia de este Shallūm, o la de un antepasado del mismo nombre? El texto no lo dice.
 
 ## Ver también
 

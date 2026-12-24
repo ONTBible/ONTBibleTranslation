@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) means “**ʾÉl** is help”. **ʾÉl** is a name of God.
 
 ## The first one called
 
-For three days, ʿÈzřāʾ's group has been waiting at the water's edge, on the way to Yəřūshālayim. It has no Ləwiyyim, the men of the tribe of Léwī who serve in the sanctuary. Not one has come.
+For three days, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s group has been waiting at the water's edge, on the way to [[Yerushalayim|Yəřūshālayim]]. It has no [[Lewi|Ləwiyyim]], the men of the tribe of [[Lewi|Léwī]] who serve in the sanctuary. Not one has come.
 
-ʿÈzřāʾ calls eleven men, and ʾĔlīʿèzèř first (*Ezra* 8:16). He tells them word for word what they are to ask ʾIddō, the leader of a place named Kāsifyāʾ. They will come back with about forty Ləwiyyim and two hundred and twenty servants of the sanctuary.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] calls eleven men, and ʾĔlīʿèzèř first (*Ezra* 8:16). He tells them word for word what they are to ask [[ʾIddo|ʾIddō]], the leader of a place named [[Kasifyaʾ|Kāsifyāʾ]]. They will come back with about forty [[Lewi|Ləwiyyim]] and two hundred and twenty servants of the sanctuary.
 
 ## The same name
 

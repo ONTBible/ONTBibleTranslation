@@ -10,13 +10,13 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Shəvūʾél* / שְׁבוּאֵל): we do not know what this name means. We only recognize **ʾÉl**, God, in it.
 
 ## Two men, two spellings
 
-The fourth son of [[Heman-le-chanteur|Hémān]] is called Shəvūʾél in the list of the brothers (*1 Chronicles* 25:4). He becomes Shūvāʾél at the thirteenth turn of singing (*1 Chronicles* 25:20). The same thing happens to another man of Léwī, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], a descendant of Moshèh. He is written one way in *1 Chronicles* 23:16, and the other way in 24:20. So these were two forms of a single name.
+The fourth son of [[Heman-le-chanteur|Hémān]] is called Shəvūʾél in the list of the brothers (*1 Chronicles* 25:4). He becomes [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]] at the thirteenth turn of singing (*1 Chronicles* 25:20). The same thing happens to another man of [[Lewi|Léwī]], [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], a descendant of [[Mosheh|Moshèh]]. He is written one way in *1 Chronicles* 23:16, and the other way in 24:20. So these were two forms of a single name.
 
 ## See also
 

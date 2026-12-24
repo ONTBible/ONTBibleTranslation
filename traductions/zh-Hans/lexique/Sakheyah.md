@@ -1,0 +1,33 @@
+# Sākhəyāh
+
+## 读音
+
+*sa-khe-YA*——重音在 *YA*。
+
+- *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
+- *khe*：里面的 *e* 非常短，几乎吞掉了。
+- *h*：在词尾，不发音。
+
+## **Shém**（名字）
+
+（*Sākhəyāh* / שָׂכְיָה）。我们不知道这个名字是什么意思。它在圣经里只写过一次。
+
+## 在两兄弟之间
+
+Sākhəyāh 的名字排在 [[Yeʿuts|Yəʿūts]] 和 [[Mirmah|Miřmāh]] 之间（*历代志上* 8:10）。他们的父亲属于 [[Binyamin|Binyāmin]] 支派，在 [[Moʾav|Mōʾāv]] 的乡间安了家。儿子们就在那里长大，离自己支派的城很远。名单仍然把他们算在 [[Binyamin|Binyāmin]] 里：父亲住在哪里都一样，一家人跟着父亲算。
+
+## 另见
+
+父母：父亲 [[Shaḥarayim|Shaḥăřayim]]，母亲 [[Ḥodesh|Ḥodèsh]]。
+
+兄弟：[[Yovav-fils-de-Shaḥarayim|Yōvāv]]、[[Tsivyaʾ|Tsivyāʾ]]、[[Meshaʾ-fils-de-Shaḥarayim|Méshāʾ]]、[[Malkam|Malkām]]、[[Yeʿuts|Yəʿūts]]、[[Mirmah|Miřmāh]]、[[ʾAvituv|ʾĂvītūv]] 和 [[ʾElpaʿal|ʾÈlpaʿal]]。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שָׂכְיָה 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 7634。
+
+## Source
+
+7634 · שָׂכְיָה

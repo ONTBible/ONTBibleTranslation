@@ -9,7 +9,7 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה) means “**YHWH** has made strong”. Yāh, at the end, is a short form of **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Ḥizqiyyāh is the thirteenth of the leaders of the people who seal the pledge. He comes after [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Nehemiah* 10:18 (10:17)).
 
-In the list of the first return, one family is called exactly “*sons of ʾĀtéř, of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*” (*Ezra* 2:16). So the leader who signs here is perhaps a descendant, who bears the name of the ancestor. A **mèlèkh** of Yəhūdāh was also called Ḥizqiyyāhū, much earlier.
+In the list of the first return, one family is called exactly “*sons of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*” (*Ezra* 2:16). So the leader who signs here is perhaps a descendant, who bears the name of the ancestor. A **mèlèkh** of [[Yehudah|Yəhūdāh]] was also called [[Ḥizqiyyahu|Ḥizqiyyāhū]], much earlier.
 
 ## The same name
 

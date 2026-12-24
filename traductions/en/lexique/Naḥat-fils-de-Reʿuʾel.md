@@ -7,19 +7,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Naḥath* / נַחַת). The same word exists in Hebrew and means “calm”, “rest”. It is found in *Ecclesiastes* 4:6 — better a handful of rest than two handfuls of work.
 
 ## First among the sons of Řəʿūʾél
 
-[[ʾEdom|ʿÉsāw]] has two sons who give him many grandchildren, ʾĔlīfaz and [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath is the first one named in the house of Řəʿūʾél (*Genesis* 36:13). His grandmother is Bāsəmath, daughter of Yishmāʿéʾl.
+[[ʿEsaw|ʿÉsāw]] has two sons who give him many grandchildren, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath is the first one named in the house of [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genesis* 36:13). His grandmother is [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]].
 
 ## A clan with his name
 
-*Genesis* 36:17 calls him *ʾallūf*, that is, clan chief. His three brothers are chiefs too, “*in the land of ʾĔdōm*”. In this family, each son formed his own group.
+*Genesis* 36:17 calls him *ʾallūf*, that is, clan chief. His three brothers are chiefs too, “*in the land of [[ʾEdom|ʾĔdōm]]*”. In this family, each son formed his own group.
 
-The list of *1 Chronicles* 1:37 keeps the same order and also begins with him. Men of Léwī will bear his name much later, in Yisřāʾél. They are from another family.
+The list of *1 Chronicles* 1:37 keeps the same order and also begins with him. Men of [[Lewi|Léwī]] will bear his name much later, in [[Yisraʾel|Yisřāʾél]]. They are from another family.
 
 ## See also
 

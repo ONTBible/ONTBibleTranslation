@@ -6,15 +6,15 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Ḥănānī* / חֲנָנִי) viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## Subir los escalones tocando
 
-Ḥănānī es el último de los ocho músicos nombrados en el primer cortejo (*Nehemías* 12:36). Su camino no es llano. Después de la Puerta de la Fuente, suben los escalones de la ciudad de Dāwid, hasta la Puerta de las Aguas, del lado de oriente (*Nehemías* 12:37).
+Ḥănānī es el último de los ocho músicos nombrados en el primer cortejo (*Nehemías* 12:36). Su camino no es llano. Después de la Puerta de la Fuente, suben los escalones de la ciudad de [[Dawid|Dāwid]], hasta la Puerta de las Aguas, del lado de oriente (*Nehemías* 12:37).
 
-Nəḥèmyāh tiene un [[Ḥanani-frere-de-Neḥemyah|hermano llamado Ḥănānī]]. Es él quien había traído la noticia del muro destruido (*Nehemías* 1:2-3). El músico es otro hombre, según la familia que le da el texto.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] tiene un [[Ḥanani-frere-de-Neḥemyah|hermano llamado Ḥănānī]]. Es él quien había traído la noticia del muro destruido (*Nehemías* 1:2-3). El músico es otro hombre, según la familia que le da el texto.
 
 ## Ver también
 

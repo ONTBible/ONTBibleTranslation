@@ -6,13 +6,13 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yōʾél* / יוֹאֵל). Se suele entender así: «**YHWH** es Dios». *Yō* es una forma corta de **YHWH**, y **ʾÉl** significa Dios.
 
 ## El responsable de la gente de Binyāmin
 
-La lista cuenta 928 hombres de Binyāmin en Yəřūshālayim. Y añade: «*Y Yōʾél, hijo de Zikhřī, era responsable de ellos*» (*Nehemías* 11:9). La palabra hebrea, *pāqīd*, designa a alguien a quien se le ha confiado un cargo. [[Yehudah-second-sur-la-ville|Yəhūdāh]], nombrado con él, es el segundo al mando de toda la ciudad. El texto no cuenta lo que hacían día a día.
+La lista cuenta 928 hombres de [[Binyamin|Binyāmin]] en [[Yerushalayim|Yəřūshālayim]]. Y añade: «*Y Yōʾél, hijo de [[Zikhri-pere-de-Yoʾel|Zikhřī]], era responsable de ellos*» (*Nehemías* 11:9). La palabra hebrea, *pāqīd*, designa a alguien a quien se le ha confiado un cargo. [[Yehudah-second-sur-la-ville|Yəhūdāh]], nombrado con él, es el segundo al mando de toda la ciudad. El texto no cuenta lo que hacían día a día.
 
 ## Ver también
 

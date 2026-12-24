@@ -1,0 +1,38 @@
+# Hōdiyyāh、Nəḥèmyāhの時代の民の長
+
+## 発音
+
+*ho-diy-YA* — *YA*を強く発音します。
+
+- *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
+- *yy*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Hōdiyyāh* / הוֹדִיָּה)は「わたしの輝きはYāh」という意味です。Yāhは**YHWH**の短い形です。
+
+## Ləwiyyimのほかに
+
+一覧が民の長たちのところに来るとき、Hōdiyyāhという名の二人の[[Lewi|Ləwiyyim]]が、もう誓約に印を押しています。この人は長たちの十五番目で、[[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]]の前にいます（*ネヘミヤ記* 10:19 (10:18)）。
+
+両隣の二人は、[[Bavel|Bāvèl]]から帰った家族の名を持っています。彼は違います。最初の帰還で、民の中にHōdiyyāhという家族は数えられていません。ですからこれは、おそらく彼自身の名です。
+
+## 同じ名の人
+
+ほかに3人がこの名を持っています。
+
+- [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh、Bənīnūとともに名を挙げられるLéwī]]
+- [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh、tōřāhを説き明かす人]]
+- [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh、Naḥamの姉妹]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、הוֹדִיָּהの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · הוֹדִיָּה
+
+この名を持つ人は何人もいます。1941番は、その全員に共通の番号です。

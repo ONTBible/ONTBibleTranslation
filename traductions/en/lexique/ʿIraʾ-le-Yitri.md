@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*ʿĪřāʾ* / עִירָא). We do not know for certain what this name means.
 
 ## From Qiřyath Yəʿāřīm
 
-ʿĪřāʾ serves among the Thirty, Dāwid's elite. His surname, Yithřī, links him to a family of Qiřyath Yəʿāřīm, west of Yəřūshālayim (*1 Chronicles* 2:53). [[Garev|Gāřév]], from the same clan, comes right after him (*2 Samuel* 23:38; *1 Chronicles* 11:40).
+ʿĪřāʾ serves among the Thirty, [[Dawid|Dāwid]]'s elite. His byname, [[Qiryat-Yeʿarim|Yithřī]], links him to a family of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], west of [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 2:53). [[Garev|Gāřév]], from the same clan, comes right after him (*2 Samuel* 23:38; *1 Chronicles* 11:40).
 
-The troop includes [[ʿIraʾ-fils-d-ʿIqqesh|another ʿĪřāʾ]], from Təqōaʿ, in the south. They are told apart by their town. No story tells what these two men did.
+The troop includes [[ʿIraʾ-fils-d-ʿIqqesh|another ʿĪřāʾ]], from [[Teqoaʿ|Təqōaʿ]], in the south. They are told apart by their town. No story tells what these two men did.
 
 ## The same name
 

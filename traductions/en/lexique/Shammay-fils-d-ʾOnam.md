@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shammay* / שַׁמַּי). We do not know what this name means.
 
 ## The elder of two brothers
 
-Shammay and [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] are the two sons of [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]] (*1 Chronicles* 2:28). The book first tells of the family of Shammay, then goes back to speak of the other, whom it calls “*Yādāʿ, brother of Shammay*” (*1 Chronicles* 2:32). So it is Shammay who serves as the point of reference.
+Shammay and [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] are the two sons of [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]] (*1 Chronicles* 2:28). The book first tells of the family of Shammay, then goes back to speak of the other, whom it calls “[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]*, brother of Shammay*” (*1 Chronicles* 2:32). So it is Shammay who serves as the point of reference.
 
-Another [[Shammay-fils-de-Reqem|Shammay]] appears a few verses further on, among the descendants of Kālév. His father is called Řèqèm.
+Another [[Shammay-fils-de-Reqem|Shammay]] appears a few verses further on, among the descendants of [[Kalev-fils-de-Ḥetsron|Kālév]]. His father is called [[Reqem-fils-de-Ḥevron|Řèqèm]].
 
 ## See also
 

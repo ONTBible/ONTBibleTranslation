@@ -7,15 +7,15 @@
 - *h*: a real breath, as in “house”.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Hillél* / הִלֵּל). The name means “he has praised”, in the sense of singing someone's praise.
 
 ## The father of the judge with seventy donkeys
 
-Hillél is named only to say whose son [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] is. The book writes it twice: when ʿAvdōn begins to judge Yisřāʾél, and when he dies (*Judges* 12:13 and 12:15).
+Hillél is named only to say whose son [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] is. The book writes it twice: when [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] begins to judge [[Yisraʾel|Yisřāʾél]], and when he dies (*Judges* 12:13 and 12:15).
 
-The family is from Piřʿāthōn, a town in the land of ʾÈfřayim. Through ʿAvdōn, Hillél had forty grandsons. That is all we know of him.
+The family is from [[Pirʿaton|Piřʿāthōn]], a town in the land of [[ʾEfrayim|ʾÈfřayim]]. Through [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], Hillél had forty grandsons. That is all we know of him.
 
 ## See also
 

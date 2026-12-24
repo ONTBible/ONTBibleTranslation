@@ -8,17 +8,17 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה) means “**YHWH** has judged”: he has given someone justice.
 
 ## The second family on the list
 
-When the people come home from Bāvèl with Zəřubbāvèl, the families are counted. That of Shəfatyāh comes second, after the sons of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 men (*Ezra* 2:4). Nəḥèmyāh, who copies out the list, gives the same number (*Nehemiah* 7:9). Further on, another family also bears this name, among [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|the servants of Shəlomoh]] (*Ezra* 2:57).
+When the people come home from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]], the families are counted. That of Shəfatyāh comes second, after the sons of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 men (*Ezra* 2:4). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], who copies out the list, gives the same number (*Nehemiah* 7:9). Further on, another family also bears this name, among [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|the servants of Shəlomoh]] (*Ezra* 2:57).
 
 ## Eighty more men
 
-Part of the family stayed in Bāvèl. Many years later, ʿÈzřāʾ prepares a second departure. [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], son of Mīkhāʾél, comes from the clan of Shəfatyāh with eighty men (*Ezra* 8:8). The book tells of the journey: enemies could be waiting in ambush, and yet the travelers arrive safe and sound in Yəřūshālayim (*Ezra* 8:31-32).
+Part of the family stayed in [[Bavel|Bāvèl]]. Many years later, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] prepares a second departure. [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], son of [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], comes from the clan of Shəfatyāh with eighty men (*Ezra* 8:8). The book tells of the journey: enemies could be waiting in ambush, and yet the travelers arrive safe and sound in [[Yerushalayim|Yəřūshālayim]] (*Ezra* 8:31-32).
 
 ## The same name
 

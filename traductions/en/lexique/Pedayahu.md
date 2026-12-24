@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Pədāyāhū* / פְּדָיָהוּ) means “**YHWH** has redeemed”, as one pays to set someone free.
 
 ## Father of Yōʾél
 
-Pədāyāhū is of the tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. His son [[Yoʾel-fils-de-Pedayahu|Yōʾél]] leads the half of this tribe that lives west of the Yařdén, in the time of Dāwid (*1 Chronicles* 27:20). Other men have almost the same name, in its short form, Pədāyāh. One of them is the grandfather of a **mèlèkh** of Yəhūdāh, Yəhōyāqīm (*2 Kings* 23:36). This one is the only one whose name ends in *-yāhū*.
+Pədāyāhū is of the tribe of [[Menashsheh|Mənashshèh]]. His son [[Yoʾel-fils-de-Pedayahu|Yōʾél]] leads the half of this tribe that lives west of the [[Yarden|Yařdén]], in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:20). Other men have almost the same name, in its short form, [[Pedayah-pere-de-Zevudah|Pədāyāh]]. One of them is the grandfather of a **mèlèkh** of [[Yehudah|Yəhūdāh]], [[Yehoyaqim|Yəhōyāqīm]] (*2 Kings* 23:36). This one is the only one whose name ends in *-yāhū*.
 
 ## See also
 

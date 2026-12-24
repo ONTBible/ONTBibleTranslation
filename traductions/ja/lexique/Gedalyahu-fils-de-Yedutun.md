@@ -1,0 +1,43 @@
+# Gədalyāhū、Yədūthūnの息子
+
+## 発音
+
+*ge-dal-YA-hu* — *YA*を強く発音します。
+
+- *g*：いつも「ガ」の最初の音です。「ジ」の音にはなりません。
+- *ge*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
+- *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
+
+## **Shém**（名）
+
+(*Gədalyāhū* / גְּדַלְיָהוּ)は「Yāhūは大きい」という意味です。*Yāhū*は**YHWH**の短い形です。
+
+## 二番目の組
+
+父の[[Yedutun|Yədūthūn]]は、**YHWH**に感謝し、ほめたたえるために竪琴を奏でます。六人の息子が彼の指揮のもとで奏で、Gədalyāhūは最初に名が挙がります（*歴代誌上* 25:3）。歌い手の順番をくじで決めると、彼は[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]の一族の[[Yosef-fils-d-ʾAsaf|Yōséf]]のすぐ後、二番目に出ます。本文は「*彼とその兄弟たちと息子たち、十二人*」とはっきり言います（*歴代誌上* 25:9）。この数が現れるのはこれが初めてです。この後の組も、みな同じ数になります。
+
+## あわせて読む
+
+家：父[[Yedutun|Yədūthūn]]。
+
+兄弟：[[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]、[[Mattityahu-le-Lewi-à-la-lyre|Mattithyāhū]]、[[Tseri|Tsəřī]]、[[Yeshaʿyahu-fils-de-Yedutun|Yəshaʿyāhū]]、[[Ḥashavyahu-fils-de-Yedutun|Ḥăshavyāhū]]。
+
+## 同じ名の人
+
+ほかに2人がこの名を持っています。
+
+- [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū、ʾĂḥīqāmの息子]]
+- [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū、Pashḥūřの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、גְּדַלְיָהוּの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · גְּדַלְיָהוּ
+
+この名を持つ人は何人もいます。1436番は、その全員に共通の番号です。

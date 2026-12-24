@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉvèř* / עֵבֶר) es una palabra corriente en hebreo: «el otro lado», la orilla de enfrente.
 
 ## Un nombre muy antiguo
 
-El primer [[ʿEver|ʿÉvèř]] de la Biblia es un antepasado de ʾAvřāhām (*Génesis* 11:16). Este vive mucho más tarde, después del regreso de Bāvèl. Es jefe de la familia de [[ʿAmoq|ʿĀmōq]], una de las que sirven en el santuario (*Nehemías* 12:20). Su nombre significa «la otra orilla», y el de la familia, «profundo». Puestos juntos, hacen pensar en un río. Es una casualidad: no se sabe por qué se llamaba así.
+El primer [[ʿEver|ʿÉvèř]] de la Biblia es un antepasado de [[ʾAvraham|ʾAvřāhām]] (*Génesis* 11:16). Este vive mucho más tarde, después del regreso de [[Bavel|Bāvèl]]. Es jefe de la familia de [[ʿAmoq|ʿĀmōq]], una de las que sirven en el santuario (*Nehemías* 12:20). Su nombre significa «la otra orilla», y el de la familia, «profundo». Puestos juntos, hacen pensar en un río. Es una casualidad: no se sabe por qué se llamaba así.
 
 ## El mismo nombre
 

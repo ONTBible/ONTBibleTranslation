@@ -1,0 +1,52 @@
+# Yaʿăqov，Ḥalfay 的儿子
+
+## 读音
+
+*ya-ʿa-QOV*——重音在 *QOV*。
+
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+- *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
+- *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
+
+## **Shém**（名字）
+
+（*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος）。这是一个希伯来名字，加了希腊文的词尾。*创世记*把它和脚跟连在一起：第一个 Yaʿăqov 出生的时候，手抓着哥哥的脚跟（*创世记* 25:26）。
+
+## 十二人里的第二个 Yaʿăqov
+
+十二人里有两个叫 Yaʿăqov。[[Yaʿaqov-fils-de-Zavdai|头一个]]是 [[Zavday]] 的儿子，常常看见他在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 身边。第二个是“*Yaʿăqov，[[Ḥalfay]] 家的那个*”（*马太福音* 10:3）。
+
+*马太福音*、*马可福音*、*路加福音*和*使徒行传*的名单都有他的名字。可是没有一份讲他做过什么，说过什么。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 离开以后，他在 [[Yerushalayim|Yəřūshālayim]]，和其他人一起待在楼上的屋子里（*使徒行传* 1:13）。
+
+## 他就是“小 Yaʿăqov”吗？
+
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 死的时候，有些女人远远望着。其中一个是 [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]，“*小 Yaʿăqov 和 [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] 的母亲*”（*马可福音* 15:40）。“小”可以说个子，也可以说年纪。后来，这个女人还带着香料去了坟墓（*马可福音* 16:1）。
+
+常有人认为，这个小 Yaʿăqov 就是 [[Ḥalfay]] 的儿子。文本哪里都没有这样说。Yaʿăqov 是很常见的名字，说的可能是另一个人。
+
+## 另见
+
+家人：父亲 [[Ḥalfay]]；母亲也许是 [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]。
+
+也许是他的兄弟：[[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] 和 [[Mattityahu|Mattithyāhū]]。
+
+## 同名的人
+
+另有四个人也叫这个名字。
+
+- [[Yaʿaqov-fils-de-Mattan|Yaʿăqov，Mattān 的儿子]]
+- [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov，Zavday 的儿子]]
+- [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov，Yéshūaʿ 的兄弟]]
+- [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov，shālīaḥ Yəhūdāh 的父亲]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 2385。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · יַעֲקֹב
+
+新约是用希腊文写的，这个名字只写成这样：Ἰάκωβος。这里给出的希伯来文，是它背后的那个名字。

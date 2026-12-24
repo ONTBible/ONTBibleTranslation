@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת): we do not know what this name means.
 
 ## Between ʿAvdī and ʾÉliyyāh
 
-Yəřémōth is the next to last of the six men of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] who took foreign wives (*Ezra* 10:26). We do not know his father, or his town, or his wife's people. In the next verse, another [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]] is mentioned in another family, that of Zattūʾ. A [[Yeremot-de-la-famille-de-Bani|third]] follows in Bānī's. They are three different men, listed by the same inquiry, after the return from Bāvèl.
+Yəřémōth is the next to last of the six men of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] who took foreign wives (*Ezra* 10:26). We do not know his father, or his town, or his wife's people. In the next verse, another [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]] is mentioned in another family, that of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]. A [[Yeremot-de-la-famille-de-Bani|third]] follows in [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]'s. They are three different men, listed by the same inquiry, after the return from [[Bavel|Bāvèl]].
 
 ## The same name
 

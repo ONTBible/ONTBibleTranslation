@@ -10,7 +10,7 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means. About twenty men bear it in the Bible.
 
@@ -20,9 +20,9 @@ Məshullām first takes his place near the Fish Gate, between [[Meremot-fils-d-�
 
 ## His daughter in the family of Tōviyyāh
 
-[[Toviyyah-l-ʿAmmoni|Tōviyyāh]], the ʿAmmonī, does everything to keep the wall from being finished. ==Yet his son [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] has married the daughter of Məshullām== (*Nehemiah* 6:18).
+[[Toviyyah-l-ʿAmmoni|Tōviyyāh]], the [[ʿAmmon|ʿAmmonī]], does everything to keep the wall from being finished. ==Yet his son [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] has married the daughter of Məshullām== (*Nehemiah* 6:18).
 
-The book mentions this marriage to explain why so many people of Yəhūdāh remain tied to Tōviyyāh, write to him and speak in his favor. It does not say what Məshullām thought of it. We know only that he built his share, twice.
+The book mentions this marriage to explain why so many people of [[Yehudah|Yəhūdāh]] remain tied to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], write to him and speak in his favor. It does not say what Məshullām thought of it. We know only that he built his share, twice.
 
 ## See also
 

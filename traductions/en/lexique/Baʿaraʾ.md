@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Baʿăřāʾ* / בַּעֲרָא). We do not know what this name means. No one else bears it in the Bible.
 
 ## A woman sent away
 
-Baʿăřāʾ is one of the wives of [[Shaḥarayim|Shaḥăřayim]], a man of the tribe of Binyāmin. He sends her away, at the same time as [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], his other wife (*1 Chronicles* 8:8). He then has children in the land of Mōʾāv, with a third.
+Baʿăřāʾ is one of the wives of [[Shaḥarayim|Shaḥăřayim]], a man of the tribe of [[Binyamin|Binyāmin]]. He sends her away, at the same time as [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], his other wife (*1 Chronicles* 8:8). He then has children in the land of [[Moʾav|Mōʾāv]], with a third.
 
-The list gives two sons to Ḥūshīm. To Baʿăřāʾ, it gives none. Nor does it say why her husband sent her away, or where she went.
+The list gives two sons to [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]]. To Baʿăřāʾ, it gives none. Nor does it say why her husband sent her away, or where she went.
 
 ## See also
 

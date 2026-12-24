@@ -9,13 +9,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəřaḥməʾél* / יְרַחְמְאֵל) means “may **ʾÉl** have tenderness”. **ʾÉl** is the name of God in the singular.
 
 ## The house next door had only daughters
 
-His father [[Qish-fils-de-Maḥli|Qīsh]] had a brother, ʾÈlʿāzāř. This brother died without sons, with only daughters. The sons of Qīsh, their cousins, took them as wives (*1 Chronicles* 23:22). Yəřaḥməʾél is the only son of Qīsh whose name we know. He is mentioned when Dāwid divides the men of Léwī by families, and when lots are drawn for their divisions of service (*1 Chronicles* 24:29-31).
+His father [[Qish-fils-de-Maḥli|Qīsh]] had a brother, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. This brother died without sons, with only daughters. The sons of [[Qish-fils-de-Maḥli|Qīsh]], their cousins, took them as wives (*1 Chronicles* 23:22). Yəřaḥməʾél is the only son of [[Qish-fils-de-Maḥli|Qīsh]] whose name we know. He is mentioned when [[Dawid|Dāwid]] divides the men of [[Lewi|Léwī]] by families, and when lots are drawn for their divisions of service (*1 Chronicles* 24:29-31).
 
 ## See also
 

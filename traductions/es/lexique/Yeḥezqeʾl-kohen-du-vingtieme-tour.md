@@ -9,13 +9,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yəḥèzqéʾl* / יְחֶזְקֵאל) significa «Dios fortalece», da fuerza.
 
 ## El nombre de un nāvīʾ
 
-Este **kohén** lleva el mismo nombre que Yəḥèzqéʾl, el **nāvīʾ**, el que lleva la palabra de **YHWH** a los exiliados de Bāvèl. El **nāvīʾ** es también de una familia de **kohănīm** (*Ezequiel* 1:3). Pero los separan unos cuatro siglos. Este vive en tiempos de [[Dawid|Dāwid]]. La suerte le da el vigésimo turno de servicio, después de [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh]] (*1 Crónicas* 24:16). No se sabe si son de la misma familia.
+Este **kohén** lleva el mismo nombre que [[Yeḥezqeʾl|Yəḥèzqéʾl]], el **nāvīʾ**, el que lleva la palabra de **YHWH** a los exiliados de [[Bavel|Bāvèl]]. El **nāvīʾ** es también de una familia de **kohănīm** (*Ezequiel* 1:3). Pero los separan unos cuatro siglos. Este vive en tiempos de [[Dawid|Dāwid]]. La suerte le da el vigésimo turno de servicio, después de [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh]] (*1 Crónicas* 24:16). No se sabe si son de la misma familia.
 
 ## El mismo nombre
 

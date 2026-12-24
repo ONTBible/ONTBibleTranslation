@@ -8,7 +8,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Tiřḥănāh* / תִּרְחֲנָה). We do not know what this name means.
 
@@ -22,7 +22,7 @@ The brothers born afterward are called fathers of villages. Tiřḥănāh has ne
 
 Parents: [[Kalev-fils-de-Ḥetsron|Kālév]], the father, and [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], the mother.
 
-Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] and [[Geshan|Géshān]], and others.
+Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]] and [[Shever|Shèvèř]], and others.
 
 ## How we know this
 

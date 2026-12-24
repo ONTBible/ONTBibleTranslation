@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
 

@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ře*: una *e* brevísima, casi comida.
 
-## El shém
+## El **Shém**
 
-(*Mithřədāth* / מִתְרְדָת) es un nombre de Pāřas, Persia. Por el texto no se sabe qué significa.
+(*Mithřədāth* / מִתְרְדָת) es un nombre de [[Paras|Pāřas]], Persia. Por el texto no se sabe qué significa.
 
 ## Cinco mil cuatrocientos objetos
 
-El rey de Bāvèl había vaciado la casa de **YHWH**, en Yəřūshālayim, y había puesto sus objetos en la casa de sus dioses. [[Koresh|Kōřèsh]], **mèlèkh** de Pāřas, decide devolverlos. Los confía a Mithřədāth, su tesorero. Mithřədāth los cuenta uno por uno ante Shéshbatstsař, el jefe de Yəhūdāh (*Esdras* 1:7-8). El libro conserva la cuenta: treinta tazones de oro, mil tazones de plata, copas. En total, 5 400 objetos de oro y de plata parten de vuelta hacia Yəřūshālayim (*Esdras* 1:9-11).
+El rey de [[Bavel|Bāvèl]] había vaciado la casa de **YHWH**, en [[Yerushalayim|Yəřūshālayim]], y había puesto sus objetos en la casa de sus dioses. [[Koresh|Kōřèsh]], **mèlèkh** de [[Paras|Pāřas]], decide devolverlos. Los confía a Mithřədāth, su tesorero. Mithřədāth los cuenta uno por uno ante [[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]], el jefe de [[Yehudah|Yəhūdāh]] (*Esdras* 1:7-8). El libro conserva la cuenta: treinta tazones de oro, mil tazones de plata, copas. En total, 5 400 objetos de oro y de plata parten de vuelta hacia [[Yerushalayim|Yəřūshālayim]] (*Esdras* 1:9-11).
 
 ## El mismo nombre
 

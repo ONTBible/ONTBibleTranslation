@@ -9,17 +9,17 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”, from *shāmaʿ*, to hear. *Yāh* is a short form of **YHWH**.
 
 ## The firstborn
 
-Shəmaʿyāh is the eldest of the eight sons of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chronicles* 26:4). The family is charged with guarding the gates and the storerooms of the house of **YHWH**. At the time when Dāwid organizes this service, it is by far the largest of the families of gatekeepers: sixty-two men, against eighteen and thirteen for the two others.
+Shəmaʿyāh is the eldest of the eight sons of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chronicles* 26:4). The family is charged with guarding the gates and the storerooms of the house of **YHWH**. At the time when [[Dawid|Dāwid]] organizes this service, it is by far the largest of the families of gatekeepers: sixty-two men, against eighteen and thirteen for the two others.
 
 ## Sons who command
 
-Of his brothers, we know only the name and the rank. Of him, we know something else. He has sons, and they rule their father's house, “*for they are **gibbōřīm** of worth*”, strong and capable men (*1 Chronicles* 26:6). The next verse gives their names: ʿOthnī, Řəfāʾél, ʿŌvéd and ʾÈlzāvād, then ʾĔlīhū and Səmakhyāhū (*1 Chronicles* 26:7). ==So three generations of the same family are counted together at the gates.== The grandfather, ʿOvéd ʾĔdōm, received the south side. His sons have the storerooms (*1 Chronicles* 26:15).
+Of his brothers, we know only the name and the rank. Of him, we know something else. He has sons, and they rule their father's house, “*for they are **gibbōřīm** of worth*”, strong and capable men (*1 Chronicles* 26:6). The next verse gives their names: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]] and [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], then [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] and [[Semakhyahu|Səmakhyāhū]] (*1 Chronicles* 26:7). ==So three generations of the same family are counted together at the gates.== The grandfather, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], received the south side. His sons have the storerooms (*1 Chronicles* 26:15).
 
 ## See also
 

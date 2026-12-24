@@ -8,7 +8,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Dəlāyāhū* / דְּלָיָהוּ) means “Yāhū has drawn”, as one pulls a bucket up from the well. *Yāhū* is a short form of **YHWH**.
 

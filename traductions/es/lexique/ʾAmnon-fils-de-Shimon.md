@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾAmnōn* / אַמְנוֹן). El nombre significa «fiel», aquel con quien se puede contar.
 
 ## El mismo nombre que un hijo de rey
 
-Este ʾAmnōn es el primero de los cuatro hijos de [[Shimon|Shīmōn]], colocados con la tribu de Yəhūdāh (*1 Crónicas* 4:20). El versículo da los nombres, y nada más.
+Este ʾAmnōn es el primero de los cuatro hijos de [[Shimon|Shīmōn]], colocados con la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:20). El versículo da los nombres, y nada más.
 
-[[ʾAmnon-fils-de-Dawid|El otro ʾAmnōn]] es el hijo mayor de Dāwid. Hizo violencia a su hermana Tāmāř, y su hermano ʾAvshālōm lo hizo matar durante una comida de fiesta (*2 Samuel* 13).
+[[ʾAmnon-fils-de-Dawid|El otro ʾAmnōn]] es el hijo mayor de Dāwid. Hizo violencia a su hermana [[Tamar-fille-de-Dawid|Tāmāř]], y su hermano ʾAvshālōm lo hizo matar durante una comida de fiesta (*2 Samuel* 13).
 
 ## Ver también
 

@@ -8,25 +8,25 @@
 - *h*: a real breath, as in “house”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yitshāř* / יִצְהָר). In Hebrew, the same word means “fresh oil”, the oil that comes from the year's olives. It is often named together with wheat and new wine (*Deuteronomy* 7:13).
 
 ## The father of Qořaḥ
 
-Yitshāř is the second of the four sons of [[Qehat|Qəhāth]]. So he is the uncle of Moshèh and ʾAhăřon. *Exodus* gives him three sons (*Exodus* 6:21).
+Yitshāř is the second of the four sons of [[Qehat|Qəhāth]]. So he is the uncle of [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]]. *Exodus* gives him three sons (*Exodus* 6:21).
 
-The eldest, [[Qoraḥ|Qořaḥ]], has remained famous. In the desert, he stands up against his two cousins with 250 men: why should they be above the others? The earth opens and swallows him. The story begins by introducing him with his whole line: “*Qořaḥ, son of Yitshāř, son of Qəhāth, son of Léwī*” (*Numbers* 16:1). About Yitshāř himself, it tells nothing.
+The eldest, [[Qoraḥ|Qořaḥ]], has remained famous. In the desert, he stands up against his two cousins with 250 men: why should they be above the others? The earth opens and swallows him. The story begins by introducing him with his whole line: “[[Qoraḥ|Qořaḥ]]*, son of Yitshāř, son of [[Qehat|Qəhāth]], son of [[Lewi-fils-de-Yaʿaqov|Léwī]]*” (*Numbers* 16:1). About Yitshāř himself, it tells nothing.
 
 ## One name in place of another
 
-A list in *Chronicles* raises a question. Where one expects Yitshāř, between Qəhāth and Qořaḥ, it writes ʿAmmīnādāv (*1 Chronicles* 6:7 (6:22)). Was it a second name of Yitshāř? A copying mistake? The text does not say.
+A list in *Chronicles* raises a question. Where one expects Yitshāř, between [[Qehat|Qəhāth]] and [[Qoraḥ|Qořaḥ]], it writes ʿAmmīnādāv (*1 Chronicles* 6:7 (6:22)). Was it a second name of Yitshāř? A copying mistake? The text does not say.
 
-A few lines further on, the same chapter does put Yitshāř back in his place. It goes back up the line of a singer from the time of Dāwid, Hémān, grandson of Shəmūʾél. ==So the great Shəmūʾél descends from Yitshāř, through Qořaḥ== (*1 Chronicles* 6:18-23 (6:33-38)).
+A few lines further on, the same chapter does put Yitshāř back in his place. It goes back up the line of a singer from the time of [[Dawid|Dāwid]], [[Heman-le-chanteur|Hémān]], grandson of [[Shemuʾel|Shəmūʾél]]. ==So the great [[Shemuʾel|Shəmūʾél]] descends from Yitshāř, through [[Qoraḥ|Qořaḥ]]== (*1 Chronicles* 6:18-23 (6:33-38)).
 
 ## His descendants in the time of Dāwid
 
-When Dāwid organizes the service of the house of **YHWH**, the family of Yitshāř has [[Shelomit-fils-de-Yitshar|Shəlomīth]] as its chief (*1 Chronicles* 23:18).
+When [[Dawid|Dāwid]] organizes the service of the house of **YHWH**, the family of Yitshāř has [[Shelomit-fils-de-Yitshar|Shəlomīth]] as its chief (*1 Chronicles* 23:18).
 
 Others work outside. [[Kenanyahu|Kənanyāhū]] and his sons are sent into the land as officials and as **shofətīm**: they listen to the people who are in dispute, and they decide (*1 Chronicles* 26:29).
 

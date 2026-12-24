@@ -4,15 +4,15 @@
 
 *GOHG* — a single syllable.
 
-## The shém
+## The **Shém**
 
 (*Gōg* / גּוֹג). We do not know what this name means.
 
 ## A name that became terrible
 
-This Gōg is a man of the tribe of Řəʾūvén. He is the grandson of [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], and we know nothing of his life (*1 Chronicles* 5:4).
+This Gōg is a man of the tribe of [[Reʾuven|Řəʾūvén]]. He is the grandson of [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], and we know nothing of his life (*1 Chronicles* 5:4).
 
-His name has remained famous because of someone else. In the book of *Ezekiel*, Gōg, “*from the land of the Māgōg*”, is a chief who comes from the north. He goes up with an immense army against Yisřāʾél (*Ezekiel* 38:2). Nothing connects the two, except the name.
+His name has remained famous because of someone else. In the book of *Ezekiel*, [[Gog-du-pays-de-Magog|Gōg]], “*from the land of the [[Magog|Māgōg]]*”, is a chief who comes from the north. He goes up with an immense army against [[Yisraʾel|Yisřāʾél]] (*Ezekiel* 38:2). Nothing connects the two, except the name.
 
 ## See also
 

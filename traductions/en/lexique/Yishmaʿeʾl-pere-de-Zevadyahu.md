@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yishmāʿéʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is the name of God in the singular.
 
 ## The father of a high official
 
-His name serves to introduce his son, [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]. The **mèlèkh** Yəhōshāfāt has just set up a court at Yəřūshālayim. He entrusts to Zəvadyāhū, “*son of Yishmāʿéʾl*”, the matters that concern the **mèlèkh** (*2 Chronicles* 19:11).
+His name serves to introduce his son, [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]. The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] has just set up a court at [[Yerushalayim|Yəřūshālayim]]. He entrusts to [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], “*son of Yishmāʿéʾl*”, the matters that concern the **mèlèkh** (*2 Chronicles* 19:11).
 
-So the family matters in [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. But we know nothing else about this father. He has the same name as ʾAvřāhām's first son, the one Hāgāř brought into the world (*Genesis* 16:15).
+So the family matters in [[Yehudah|Yəhūdāh]]. But we know nothing else about this father. He has the same name as [[ʾAvraham|ʾAvřāhām]]'s first son, the one [[Hagar|Hāgāř]] brought into the world (*Genesis* 16:15).
 
 ## See also
 

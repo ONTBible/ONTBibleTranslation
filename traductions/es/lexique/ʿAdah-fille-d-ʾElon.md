@@ -7,27 +7,27 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĀdāh* / עָדָה). El sentido no es seguro. El nombre se parece a la palabra hebrea para un adorno, una joya.
 
 ## Una hija de Ḥéth
 
-ʿĀdāh es hija de [[ʾElon-le-Ḥitti|ʾÉlon]], un hombre del pueblo de Ḥéth. [[ʾEdom|ʿÉsāw]] la toma por **ʾishshāh** entre las hijas de Kənaʿan (*Génesis* 36:2).
+ʿĀdāh es hija de [[ʾElon-le-Ḥitti|ʾÉlon]], un hombre del pueblo de [[Ḥet|Ḥéth]]. [[ʿEsaw|ʿÉsāw]] la toma por **ʾishshāh** entre las hijas de [[Kenaʿan|Kənaʿan]] (*Génesis* 36:2).
 
-Otro pasaje cuenta este matrimonio: ʿÉsāw tiene cuarenta años, y sus mujeres son una amargura para sus padres (*Génesis* 26:34-35). Pero allí la hija de ʾÉlon se llama Bāsəmath. ¿Tuvo dos nombres, o eran dos hermanas? El texto no lo dice.
+Otro pasaje cuenta este matrimonio: [[ʿEsaw|ʿÉsāw]] tiene cuarenta años, y sus mujeres son una amargura para sus padres (*Génesis* 26:34-35). Pero allí la hija de [[ʾElon-le-Ḥitti|ʾÉlon]] se llama [[Basemat-fille-d-ʾElon|Bāsəmath]]. ¿Tuvo dos nombres, o eran dos hermanas? El texto no lo dice.
 
 ## La madre del primogénito
 
-Le da a ʿÉsāw su primer hijo, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Génesis* 36:4). Por él, su familia llega a ser la más numerosa. Cuando la lista llega a los jefes del país de ʾĔdōm, cuenta siete de este lado, y termina con estas palabras: «*estos son los hijos de ʿĀdāh*» (*Génesis* 36:16).
+Le da a [[ʿEsaw|ʿÉsāw]] su primer hijo, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Génesis* 36:4). Por él, su familia llega a ser la más numerosa. Cuando la lista llega a los jefes del país de [[ʾEdom|ʾĔdōm]], cuenta siete de este lado, y termina con estas palabras: «*estos son los hijos de ʿĀdāh*» (*Génesis* 36:16).
 
-Entre sus nietos está [[ʿAmaleq|ʿĂmāléq]]. Su nombre será el de un pueblo que atacará a Yisřāʾél en el desierto (*Éxodo* 17:8).
+Entre sus nietos está [[ʿAmaleq|ʿĂmāléq]]. Su nombre será el de un pueblo que atacará a [[Yisraʾel|Yisřāʾél]] en el desierto (*Éxodo* 17:8).
 
 ## Ver también
 
 Su casa: [[ʾElon-le-Ḥitti|ʾÉlon]], su padre.
 
-Su **ʾīsh**: [[ʾEdom|ʿÉsāw]].
+Su **ʾīsh**: [[ʿEsaw|ʿÉsāw]].
 
 Su hijo: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]].
 

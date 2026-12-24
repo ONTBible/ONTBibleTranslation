@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Minyāmin* / מִנְיָמִן). You can hear in it *yāmīn*, the right hand. The name may mean “from the right hand”.
 
 ## Between ʿÉdèn and Yéshūaʿ
 
-Minyāmin is the second of the six assistants of [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] (*2 Chronicles* 31:15). They share out the gifts among the **kohănīm**, group by group, in the order of their service. Centuries later, a [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmin]] is a **kohén** and sounds the trumpet when the wall of Yəřūshālayim is inaugurated (*Nehemiah* 12:41). We do not know if they are from the same family.
+Minyāmin is the second of the six assistants of [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] (*2 Chronicles* 31:15). They share out the gifts among the **kohănīm**, group by group, in the order of their service. Centuries later, a [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmin]] is a **kohén** and sounds the trumpet when the wall of [[Yerushalayim|Yəřūshālayim]] is inaugurated (*Nehemiah* 12:41). We do not know if they are from the same family.
 
 ## The same name
 

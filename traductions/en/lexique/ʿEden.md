@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *eh*, then *n*.
 
-## The shém
+## The **Shém**
 
 *ʿÉdèn* (*ʿÉdèn* / עֵדֶן) is the name of the region where **YHWH** **ʾĔlohīm** plants his garden. A Hebrew ear hears ==delight== in it. A very similar word, *ʿădānīm*, is used to say to **YHWH**: “*you give them drink from the stream of your delights*” (*Psalms* 36:9 (36:8)).
 
@@ -31,11 +31,11 @@ Notice the word: ==the way is guarded==. The garden is not destroyed, and the te
 
 ## The name people keep in memory
 
-After these chapters, ʿÉdèn becomes ==an image==: that of a land full of life. The prophets use it to speak of a ruined land that will live again.
+After these chapters, ʿÉdèn becomes ==an image==: that of a land full of life. The **nəvīʾīm** use it to speak of a ruined land that will live again.
 
 > “*This land that was laid waste has become like the garden of ʿÉdèn.*” (*Ezekiel* 36:35)
 
-*Isaiah* 51:3 says it of Tsiyyōn: **YHWH** makes its desert “*like ʿÉdèn*”, and its steppe “*like the garden of* **YHWH**”. *Joel* 2:3 turns the image around. In front of the advancing army, the land is like the garden of ʿÉdèn; behind it, it is a desert.
+*Isaiah* 51:3 says it of [[Tsiyyon|Tsiyyōn]]: **YHWH** makes its desert “*like ʿÉdèn*”, and its steppe “*like the garden of* **YHWH**”. *Joel* 2:3 turns the image around. In front of the advancing army, the land is like the garden of ʿÉdèn; behind it, it is a desert.
 
 ## See also
 

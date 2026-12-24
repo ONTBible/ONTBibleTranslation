@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAzzūř* / עַזּוּר) comes from *ʿāzař*, to help: the one who is helped, or the one who helps.
 
@@ -17,7 +17,7 @@
 
 ʿAzzūř is the fourteenth of the leaders of the people, after [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]] (*Nehemiah* 10:18 (10:17)). No family with this name is counted among those of the first return.
 
-He and the others make a promise that costs a great deal. One year out of seven, they will not farm their fields, and they will not claim what is owed to them (*Nehemiah* 10:32 (10:31)). Two other men named ʿAzzūř are known, both before him. [[ʿAzzur-pere-de-Ḥananyah|One]] is from Givʿōn, and his son Ḥănanyāh is a **nāvīʾ** (*Jeremiah* 28:1).
+He and the others make a promise that costs a great deal. One year out of seven, they will not farm their fields, and they will not claim what is owed to them (*Nehemiah* 10:32 (10:31)). Two other men named ʿAzzūř are known, both before him. [[ʿAzzur-pere-de-Ḥananyah|One]] is from [[Givʿon|Givʿōn]], and his son [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] is a **nāvīʾ** (*Jeremiah* 28:1).
 
 ## The same name
 

@@ -8,15 +8,15 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammāʾ* / שַׁמָּא). No se está seguro del sentido de este nombre.
 
 ## Sin historia, al lado de un héroe
 
-Shammāʾ es el octavo hijo de [[Tsofaḥ|Tsōfaḥ]], en la tribu de ʾĀshéř (*1 Crónicas* 7:37).
+Shammāʾ es el octavo hijo de [[Tsofaḥ|Tsōfaḥ]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Crónicas* 7:37).
 
-Un hombre del mismo nombre siguió siendo célebre: [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ, hijo de ʾĀgéʾ]]. Todo el mundo huía ante los Pəlishtīm. Él se plantó en medio de un campo de lentejas y lo defendió (*2 Samuel* 23:11-12). Del hijo de Tsōfaḥ no se cuenta ninguna hazaña.
+Un hombre del mismo nombre siguió siendo célebre: [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ, hijo de ʾĀgéʾ]]. Todo el mundo huía ante los [[Pelishtim|Pəlishtīm]]. Él se plantó en medio de un campo de lentejas y lo defendió (*2 Samuel* 23:11-12). Del hijo de [[Tsofaḥ|Tsōfaḥ]] no se cuenta ninguna hazaña.
 
 ## Ver también
 

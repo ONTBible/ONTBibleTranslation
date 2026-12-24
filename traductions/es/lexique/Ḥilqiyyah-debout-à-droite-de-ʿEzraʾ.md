@@ -9,13 +9,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Ḥilqiyyāh* / חִלְקִיָּה) significa «mi parte es **YHWH**». La parte es lo que le toca a cada uno en un reparto. Yāh, al final, es una forma corta de **YHWH**.
 
 ## «ʾĀmén, ʾāmén»
 
-Ḥilqiyyāh es el quinto de los seis hombres que están de pie a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemías* 8:4). Antes de leer, ʿÈzřāʾ bendice a **YHWH**. Todo el pueblo levanta las manos y responde dos veces «*ʾāmén*»: es seguro, es verdad. Luego todos se inclinan, con el rostro en tierra (*Nehemías* 8:6).
+Ḥilqiyyāh es el quinto de los seis hombres que están de pie a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemías* 8:4). Antes de leer, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] bendice a **YHWH**. Todo el pueblo levanta las manos y responde dos veces «*ʾāmén*»: es seguro, es verdad. Luego todos se inclinan, con el rostro en tierra (*Nehemías* 8:6).
 
 Otro [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] es jefe de **kohănīm** en tiempos de la primera vuelta. Nada dice de qué familia es este.
 

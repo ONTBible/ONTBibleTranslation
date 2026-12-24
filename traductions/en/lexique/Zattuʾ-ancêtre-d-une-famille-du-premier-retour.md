@@ -8,17 +8,17 @@
 - *ʾ*: written, but not heard here.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zattūʾ* / זַתּוּא): we do not know what this name means.
 
 ## A hundred men apart
 
-The sons of Zattūʾ come home from Bāvèl with the first convoy. *Ezra* counts 945 of them (*Ezra* 2:8), *Nehemiah* 845 (*Nehemiah* 7:13). The difference is exactly a hundred. One copy must have written “nine hundred” where the other writes “eight hundred”. Later, six men of the family are recorded because they married foreign women. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] is the first (*Ezra* 10:27).
+The sons of Zattūʾ come home from [[Bavel|Bāvèl]] with the first convoy. *Ezra* counts 945 of them (*Ezra* 2:8), *Nehemiah* counts 845 (*Nehemiah* 7:13). The difference is exactly a hundred. One copy must have written “nine hundred” where the other writes “eight hundred”. Later, six men of the family are recorded because they married foreign women. [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] is the first (*Ezra* 10:27).
 
 ## A name that may have dropped out
 
-The list of ʿÈzřāʾ's companions follows a regular pattern: the name of the family, then the name of the man who leads it, then his father's. One line has only two names out of three: “*of the sons of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], son of Yaḥăzīʾél*”, with three hundred men (*Ezra* 8:5). One name is missing. Some think it was Zattūʾ. The Hebrew does not have it.
+The list of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s companions follows a regular pattern: the name of the family, then the name of the man who leads it, then his father's. One line has only two names out of three: “*of the sons of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], son of [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]*”, with three hundred men (*Ezra* 8:5). One name is missing. Some think it was Zattūʾ. The Hebrew does not have it.
 
 ## The same name
 

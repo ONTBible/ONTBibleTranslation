@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉřī* / עֵרִי). We do not know what this name means. It resembles the verb *ʿūř*, to wake up.
 
 ## In the middle of names that change
 
-Between the list of the departure for Mitsřayim and that of the return, several sons of [[Gad-fils-de-Yaʿaqov|Gād]] have changed names. The first, Tsifyōn, becomes Tsəfōn. The fourth, ʾÈtsbōn, gives way to ʾOznī.
+Between the list of the departure for [[Mitsrayim|Mitsřayim]] and that of the return, several sons of [[Gad-fils-de-Yaʿaqov|Gād]] have changed names. The first, [[Tsifyon|Tsifyōn]], becomes [[Tsifyon|Tsəfōn]]. The fourth, [[ʾEtsbon-fils-de-Gad|ʾÈtsbōn]], gives way to [[ʾEtsbon-fils-de-Gad|ʾOznī]].
 
-ʿÉřī, for his part, keeps the same name and the same rank, the fifth (*Genesis* 46:16; *Numbers* 26:16). His descendants form a clan, counted with the others on the bank of the Yařdén. No verse tells his life.
+ʿÉřī, for his part, keeps the same name and the same rank, the fifth (*Genesis* 46:16; *Numbers* 26:16). His descendants form a clan, counted with the others on the bank of the [[Yarden|Yařdén]]. No verse tells his life.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʿÈvèd* / עֶבֶד). The name means “servant”: probably servant of God.
 
 ## A small group
 
-ʿÈvèd, son of [[Yonatan-pere-de-ʿEved|Yōnāthān]], leaves Bāvèl with ʿÈzřāʾ. He leads fifty men of the family of [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] (*Ezra* 8:6). It is one of the smallest groups on the journey. Only one family has fewer.
+ʿÈvèd, son of [[Yonatan-pere-de-ʿEved|Yōnāthān]], leaves [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. He leads fifty men of the family of [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] (*Ezra* 8:6). It is one of the smallest groups on the journey. Only one family has fewer.
 
-At the first return, 454 men of ʿĀdīn had already come home (*Ezra* 2:15). So ʿÈvèd is joining relatives who settled in the land before him.
+At the first return, 454 men of [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] had already come home (*Ezra* 2:15). So ʿÈvèd is joining relatives who settled in the land before him.
 
 ## See also
 

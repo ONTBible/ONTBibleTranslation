@@ -7,15 +7,15 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Andronikos* / Ἀνδρόνικος) es un nombre griego: *anēr*, el hombre, y *nikē*, la victoria. «El hombre de la victoria».
 
 ## Antes que Shāʾūl
 
-Shāʾūl saluda juntos a Andronikos y a [[Iounia|Iounias]]. Quizá son una pareja, pero el texto no lo dice. Los llama «*mis parientes*»: gente de su familia, o de su pueblo. Estuvieron en la cárcel con él.
+[[Shaʾul-de-Tarsos|Shāʾūl]] saluda juntos a Andronikos y a [[Iounia|Iounias]]. Quizá son una pareja, pero el texto no lo dice. Los llama «*mis parientes*»: gente de su familia, o de su pueblo. Estuvieron en la cárcel con él.
 
-Añade: «*estaban en el Ungido antes que yo*» (*Romanos* 16:7). Andronikos seguía, pues, a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuando Shāʾūl aún perseguía a los discípulos. El versículo lo llama también «*notable*» entre los **shəlīḥīm**, los enviados, o bien a los ojos de ellos. El griego permite las dos cosas.
+Añade: «*estaban en el Ungido antes que yo*» (*Romanos* 16:7). Andronikos seguía, pues, a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cuando [[Shaʾul-de-Tarsos|Shāʾūl]] aún perseguía a los discípulos. El versículo lo llama también «*notable*» entre los **shəlīḥīm**, los enviados, o bien a los ojos de ellos. El griego permite las dos cosas.
 
 ## Cómo lo sabemos
 

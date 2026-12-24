@@ -9,11 +9,11 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Shinʿāř* / שִׁנְעָר) is the Hebrew name of ==the plain of southern Mesopotamia== — the land of the great rivers, the one we call Babylonia. *Genesis* places Bāvèl, ʾÈřèkh and ʾAkkad there (*Genesis* 10:10).
+(*Shinʿāř* / שִׁנְעָר) is the Hebrew name of ==the plain of southern Mesopotamia== — the land of the great rivers, the one we call Babylonia. *Genesis* places [[Bavel|Bāvèl]], [[ʾErekh|ʾÈřèkh]] and [[ʾAkkad]] there (*Genesis* 10:10).
 
-The meaning of the name is not known, and the corpus offers none. For a long time people thought they recognized “Sumer” in it; scholars have given this up. But the name is not an invention of the text. In the 2nd millennium BCE, the scribes of Egypt write *Sngr* and the Hittites *Shanḫara*, and today these are seen as ==the same word==. Hebrew has kept a very old name of the country.
+The meaning of the name is not known, and the corpus offers none. For a long time people thought they recognized “Sumer” in it; scholars have given this up. But the name is not an invention of the text. In the 2nd millennium BCE, the scribes of [[Mitsrayim|Mitsřayim]] write *Sngr* and the Hittites *Shanḫara*, and today these are seen as ==the same word==. Hebrew has kept a very old name of the country.
 
 ## The plain where people stop
 
@@ -25,9 +25,9 @@ The ark receives its rest. The men of the plain make their own.
 
 ## What the plain becomes
 
-It is from there that the scattering starts, and it is there that ==Bāvèl== receives its name from *bālal*, confusion. The people of the city heard it quite differently: *bāb-ili*, “the gate of the god”. The story turns their pride around.
+It is from there that the scattering starts, and it is there that [[Bavel|Bāvèl]] receives its name from *bālal*, confusion. The people of the city heard it quite differently: *bāb-ili*, “the gate of the god”. The story turns their pride around.
 
-The name comes back after that, and often with a threat. A king of Shinʿāř marches with the coalition of *Genesis* 14. At the capture of Yəřīḥō, a man hides under his tent “*a fine cloak from Shinʿāř*”, and he dies for it (*Joshua* 7:21). Then comes the empire: the king of Bāvèl carries off the **kélīm** of the Bayith “*to the land of Shinʿāř*” (*Daniel* 1:2). *Zəkhařyāh* sees leaving for Shinʿāř, shut up in a grain measure, the one who is called *ha-řishʿāh*, “crookedness”, and a house is built for her there (*Zechariah* 5:8-11).
+The name comes back after that, and often with a threat. A king of Shinʿāř marches with the coalition of *Genesis* 14. At the capture of [[Yeriḥo|Yəřīḥō]], a man hides under his tent “*a fine cloak from Shinʿāř*”, and he dies for it (*Joshua* 7:21). Then comes the empire: the king of [[Bavel|Bāvèl]] carries off the **kélīm** of the Bayith “*to the land of Shinʿāř*” (*Daniel* 1:2). *Zəkhařyāh* sees leaving for Shinʿāř, shut up in a grain measure, the one who is called *ha-řishʿāh*, “crookedness”, and a house is built for her there (*Zechariah* 5:8-11).
 
 ==The tower and this house are built in the same plain.== But *Yəshaʿyāhū* also counts Shinʿāř among the lands from which **YHWH** will bring back his people (*Isaiah* 11:11).
 

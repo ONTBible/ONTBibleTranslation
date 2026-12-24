@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). El nombre significa «*Yāh* ha ayudado». *Yāh* es una forma corta de **YHWH**.
 
 ## En medio de la bajada
 
-Partiendo de ʿAttay, el nieto de Shéshān, la lista cuenta trece nombres. ʿĂzařyāh es el séptimo: justo en medio. Su padre es [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]], su hijo [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] (*1 Crónicas* 2:38-39).
+Partiendo de [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], el nieto de [[Sheshan|Shéshān]], la lista cuenta trece nombres. ʿĂzařyāh es el séptimo: justo en medio. Su padre es [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]], su hijo [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] (*1 Crónicas* 2:38-39).
 
-El nombre era muy querido. Lo llevaron un rey de Yəhūdāh, varios **kohănīm** y un compañero de Dāniyyéʾl. El mismo capítulo cita ya a [[ʿAzaryah-fils-d-ʾEtan|otro]], hijo de ʾÉthān (*1 Crónicas* 2:8).
+El nombre era muy querido. Lo llevaron un rey de [[Yehudah|Yəhūdāh]], varios **kohănīm** y un compañero de [[Daniyyeʾl|Dāniyyéʾl]]. El mismo capítulo cita ya a [[ʿAzaryah-fils-d-ʾEtan|otro]], hijo de [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Crónicas* 2:8).
 
 ## Ver también
 

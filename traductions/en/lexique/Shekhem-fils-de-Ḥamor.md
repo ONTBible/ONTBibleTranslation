@@ -9,7 +9,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Shəkhèm* / שְׁכֶם). It is the name of his city, and the word that means “the shoulder”. His father, [[Ḥamor|Ḥămōř]], rules in the land around it.
 
@@ -23,13 +23,13 @@ Afterward he becomes attached to her. He loves her, he speaks to her **lév**, a
 
 He goes himself to speak to the father and the brothers: “*Ask me for a great deal, a bride price and gifts, I will give what you tell me*” (*Genesis* 34:12). He speaks of a price. He says nothing of what he has done.
 
-The brothers have their answer ready, and it is a trick: let all the men of the city first bear the sign of the **mīlāh** in their flesh. Shəkhèm does not wait. He was, says the story, “*the most honored of all his father's house*” (*Genesis* 34:19). He convinces the city together with Ḥămōř.
+The brothers have their answer ready, and it is a trick: let all the men of the city first bear the sign of the **mīlāh** in their flesh. Shəkhèm does not wait. He was, says the story, “*the most honored of all his father's house*” (*Genesis* 34:19). He convinces the city together with [[Ḥamor|Ḥămōř]].
 
 ## The third day
 
-While the men are still in pain, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] and [[Lewi-fils-de-Yaʿaqov|Léwī]] enter the city with their swords and kill all the men. Shəkhèm and his father die too. Dīnāh was in his house: her brothers bring her out of it (*Genesis* 34:25-26).
+While the men are still in pain, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] and [[Lewi-fils-de-Yaʿaqov|Léwī]] enter the city with their swords and kill all the men. Shəkhèm and his father die too. [[Dinah|Dīnāh]] was in his house: her brothers bring her out of it (*Genesis* 34:25-26).
 
-Yaʿăqov reproaches them for it. They answer with a question, and the story stops on it: “*Shall our sister be treated like a prostitute?*” (*Genesis* 34:31).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] reproaches them for it. They answer with a question, and the story stops on it: “*Shall our sister be treated like a prostitute?*” (*Genesis* 34:31).
 
 ## See also
 

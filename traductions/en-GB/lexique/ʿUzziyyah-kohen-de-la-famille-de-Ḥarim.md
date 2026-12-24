@@ -1,0 +1,39 @@
+# ʿUzziyyāh, kohén of the family of Ḥāřim
+
+## Pronunciation
+
+*ʿooz-zeey-YAH* — the stress is on *YAH*.
+
+- *ʿ*: the throat tightens in the same place as when you mist up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
+- *oo*: as in “moon”.
+- *h*: at the end of the word, it is silent.
+- *zz*: stay on the letter for a moment.
+
+## The **Shém**
+
+(*ʿUzziyyāh* / עֻזִּיָּה) means “my strength is Yāh”. Yāh is a short form of **YHWH**.
+
+## A king's name
+
+A **mèlèkh** of [[Yehudah|Yəhūdāh]] had had this name, three hundred years earlier. One day, he had gone into the temple to burn incense, which belonged to the **kohănīm** alone (*2 Chronicles* 26:16-18).
+
+Here, the name is borne by a **kohén**. ʿUzziyyāh is the last of the five men of the family of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] who married foreign women, after [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] (*Ezra* 10:21).
+
+## The same name
+
+Two other people bear it.
+
+- [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh, son of ʾŪřīʾél]]
+- [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziyyāh, son of Zəkhařyāh]]
+
+## How we know this
+
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֻזִּיָּה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
+
+## Source
+
+— · עֻזִּיָּה
+
+Several people bear this name; the number 5818 belongs to all of them.

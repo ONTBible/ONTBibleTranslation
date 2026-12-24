@@ -7,7 +7,7 @@
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Iōsēkh* / Ἰωσήχ). No se sabe qué significa este nombre. Ningún nombre hebreo conocido le corresponde de verdad.
 

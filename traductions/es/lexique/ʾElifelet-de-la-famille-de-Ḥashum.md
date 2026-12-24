@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīfèlèt* / אֱלִיפֶלֶט) significa «Dios es liberación».
 
 ## Dos ʾĔlīfèlèt en tiempos de ʿÈzřāʾ
 
-Un [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] hace el camino de Bāvèl a Yəřūshālayim con ʿÈzřāʾ, pero es de la familia de ʾĂdonīqām (*Esdras* 8:13). Este es de la familia de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Es el cuarto de los siete hombres de esa familia que se casaron con extranjeras (*Esdras* 10:33). Los suyos habían vuelto mucho antes, con Zəřubbāvèl: 223 hombres (*Esdras* 2:19). Un hijo de Dāwid llevaba ya este nombre (*2 Samuel* 5:16).
+Un [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] hace el camino de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], pero es de la familia de [[ʾAdoniqam|ʾĂdonīqām]] (*Esdras* 8:13). Este es de la familia de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Es el cuarto de los siete hombres de esa familia que se casaron con extranjeras (*Esdras* 10:33). Los suyos habían vuelto mucho antes, con [[Zerubbavel|Zəřubbāvèl]]: 223 hombres (*Esdras* 2:19). Un hijo de [[Dawid|Dāwid]] llevaba ya este nombre (*2 Samuel* 5:16).
 
 ## El mismo nombre
 

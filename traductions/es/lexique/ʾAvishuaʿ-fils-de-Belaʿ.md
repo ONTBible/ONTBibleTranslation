@@ -11,15 +11,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīshūaʿ* / אֲבִישׁוּעַ). El nombre significa «mi padre es socorro», o «mi padre es riqueza».
 
 ## Uno distinto del kohén
 
-ʾĂvīshūaʿ es un hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], en la tribu de Binyāmin. Abre el segundo versículo de la lista (*1 Crónicas* 8:4).
+ʾĂvīshūaʿ es un hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], en la tribu de [[Binyamin|Binyāmin]]. Abre el segundo versículo de la lista (*1 Crónicas* 8:4).
 
-El [[ʾAvishuaʿ-fils-de-Pineḥas|otro ʾĂvīshūaʿ]] es de la tribu de Léwī. Es el bisnieto de ʾAhăřon, en la familia de los **kohănīm**, los que sirven en el santuario. ʿÈzřāʾ lo cuenta entre sus antepasados (*Esdras* 7:5). Los dos hombres solo tienen en común su nombre.
+El [[ʾAvishuaʿ-fils-de-Pineḥas|otro ʾĂvīshūaʿ]] es de la tribu de [[Lewi|Léwī]]. Es el bisnieto de [[ʾAharon|ʾAhăřon]], en la familia de los **kohănīm**, los que sirven en el santuario. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lo cuenta entre sus antepasados (*Esdras* 7:5). Los dos hombres solo tienen en común su nombre.
 
 ## Ver también
 

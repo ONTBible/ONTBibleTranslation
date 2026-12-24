@@ -9,7 +9,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shəfatyāhū* / שְׁפַטְיָהוּ) significa «**YHWH** ha juzgado», en el sentido de que hace justicia a alguien.
 
@@ -17,7 +17,7 @@
 
 Shəfatyāhū termina la lista de los seis hermanos de [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2 Crónicas* 21:2). Su padre, [[Yehoshafat|Yəhōshāfāt]], había previsto una parte para cada uno: el reino para el primogénito, riquezas y ciudades fortificadas para los más jóvenes.
 
-Ese reparto no los protege. Yəhōřām los hace matar a todos, una vez asegurado su poder (*2 Crónicas* 21:4). Solo reina ocho años, y muere de una enfermedad del vientre (*2 Crónicas* 21:18-20).
+Ese reparto no los protege. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] los hace matar a todos, una vez asegurado su poder (*2 Crónicas* 21:4). Solo reina ocho años, y muere de una enfermedad del vientre (*2 Crónicas* 21:18-20).
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). El nombre significa «Yāh ha prometido», del verbo *ʾāmař*, decir. *Yāh* es una forma corta de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 ʾĂmařyāh es hijo de [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], en la familia de los **kohănīm** (*1 Crónicas* 5:37 (6:11)). Es también un antepasado de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 7:3).
 
-El **mèlèkh** Yəhōshāfāt instala jueces en Yəřūshālayim. Pone por encima de ellos a un «*ʾĂmařyāhū, **kohén** principal*», para todos los asuntos de **YHWH** (*2 Crónicas* 19:11). La época puede convenir. Pero ese versículo no da el nombre de su padre, y no se puede estar seguro de que sea él.
+El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] instala jueces en [[Yerushalayim|Yəřūshālayim]]. Pone por encima de ellos a un «[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*, **kohén** principal*», para todos los asuntos de **YHWH** (*2 Crónicas* 19:11). La época puede convenir. Pero ese versículo no da el nombre de su padre, y no se puede estar seguro de que sea él.
 
 ## Ver también
 

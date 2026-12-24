@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) is a question: “Who is like **ʾÉl**?” **ʾÉl** is a name of God.
 
 ## Against the band
 
-Mīkhāʾél commands a thousand men of the tribe of Mənashshèh. He joins [[Dawid|Dāwid]], who is going back to Tsīqəlag (*1 Chronicles* 12:21 (12:20)). He comes just in time. He and his six companions help Dāwid “*against the band*” (*1 Chronicles* 12:22 (12:21)). This probably means the ʿĂmāléqī raiders. They have just burned Tsīqəlag and carried off the women and children (*1 Samuel* 30:1-2). After that, the seven chiefs become **sāřīm**, commanders, in the army of Dāwid.
+Mīkhāʾél commands a thousand men of the tribe of [[Menashsheh|Mənashshèh]]. He joins [[Dawid|Dāwid]], who is going back to [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:21 (12:20)). He comes just in time. He and his six companions help [[Dawid|Dāwid]] “*against the band*” (*1 Chronicles* 12:22 (12:21)). This probably means the [[ʿAmaleq|ʿĂmāléqī]] raiders. They have just burned [[Tsiqlag|Tsīqəlag]] and carried off the women and children (*1 Samuel* 30:1-2). After that, the seven chiefs become **sāřīm**, commanders, in the army of [[Dawid|Dāwid]].
 
 ## The same name
 

@@ -7,19 +7,19 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yimnāh* / יִמְנָה). The name resembles the word *yāmīn*, the right hand. Its meaning is not certain.
 
 ## Always the first
 
-[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] has several sons and one daughter, [[Seraḥ|Sèřaḥ]]. Yimnāh comes at the head in all three lists: at the journey down to Mitsřayim (*Genesis* 46:17), at the count of the tribes (*Numbers* 26:44) and in *1 Chronicles* 7:30.
+[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] has several sons and one daughter, [[Seraḥ|Sèřaḥ]]. Yimnāh comes at the head in all three lists: at the journey down to [[Mitsrayim|Mitsřayim]] (*Genesis* 46:17), at the count of the tribes (*Numbers* 26:44) and in *1 Chronicles* 7:30.
 
 ## One name for the man and for the family
 
-Usually, the family takes a small ending: people say the Bəřīʿī for the people of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]. For him, nothing changes. The family is called “the Yimnāh”, exactly like its ancestor.
+Usually, the family takes a small ending: people say the [[Beriʿah-fils-d-ʾAsher|Bəřīʿī]] for the people of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]. For him, nothing changes. The family is called “the Yimnāh”, exactly like its ancestor.
 
-With his brothers, it makes ʾĀshéř a tribe of fifty-three thousand four hundred men (*Numbers* 26:47). Chronicles then goes on to tell of the children of Bəřīʿāh. Of those of Yimnāh, it says nothing.
+With his brothers, it makes [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] a tribe of fifty-three thousand four hundred men (*Numbers* 26:47). Chronicles then goes on to tell of the children of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]. Of those of Yimnāh, it says nothing.
 
 ## See also
 

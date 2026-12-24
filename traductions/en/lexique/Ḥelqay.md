@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Ḥèlqāy* / חֶלְקָי) is perhaps connected with *ḥélèq*, the share, what comes to someone when something is divided. No one else bears this name in the Bible.
 
 ## For the house of Məřāyōth
 
-Ḥèlqāy is mentioned with [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] in the list of the heads of families of **kohănīm**, under the high **kohén** Yōyāqīm (*Nehemiah* 12:15). He speaks for the house of Məřāyōth. The man who had come back from Bāvèl was called rather [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Nehemiah* 12:3). So the name of the family changed a little from one list to the other. As for the name of Ḥèlqāy, it is written only once.
+Ḥèlqāy is mentioned with [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] in the list of heads of families of **kohănīm**, under the high **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemiah* 12:15). He speaks for the house of [[Merayot|Məřāyōth]]. The man who had come home from [[Bavel|Bāvèl]] was instead called Məřémōth (*Nehemiah* 12:3). So the name of the family changed a little from one list to the other. The name of Ḥèlqāy, for its part, is written only once.
 
 ## How we know this
 

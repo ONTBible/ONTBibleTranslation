@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yədīʿăʾél* / יְדִיעֲאֵל). We recognize in it the verb *yādaʿ*, “to know”, and **ʾÉl**, “God”. The name probably means “known by God”.
 
-## Two brothers, a single surname
+## Two brothers, a single byname
 
-“*Yədīʿăʾél, son of Shimřī, and Yoḥāʾ, his brother, the Tītsī*” (*1 Chronicles* 11:45). Here are two of Dāwid's strong men. The surname comes at the end, after [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Does it hold for both brothers or only for the second? The sentence does not allow us to choose.
+“*Yədīʿăʾél, son of [[Shimri-pere-de-Yediʿaʾel|Shimřī]], and [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]], his brother, the Tītsī*” (*1 Chronicles* 11:45). Here are two of [[Dawid|Dāwid]]'s strong men. The byname comes at the end, after [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Does it hold for both brothers or only for the second? The sentence does not allow us to choose.
 
-A [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] of the tribe of Mənashshèh also joins Dāwid, at Tsīqəlag (*1 Chronicles* 12:21 (12:20)). Nothing says that it is he.
+A [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] of the tribe of [[Menashsheh|Mənashshèh]] also joins [[Dawid|Dāwid]], at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:21 (12:20)). Nothing says that it is he.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʿĪřām* / עִירָם). Se oye en él la palabra *ʿīř*, la ciudad, pero el sentido del nombre no es seguro.
 
 ## La última palabra del capítulo
 
-ʿĪřām es el undécimo y último jefe de clan de ʾĔdōm (*Génesis* 36:43; *1 Crónicas* 1:54). Después de él, el *Génesis* cierra la larga lista de esta familia: «*Estos son los jefes de ʾĔdōm, según sus moradas, en el país que les pertenece. Es [[ʾEdom|ʿÉsāw]], el padre de ʾĔdōm.*»
+ʿĪřām es el undécimo y último jefe de clan de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:43; *1 Crónicas* 1:54). Después de él, el *Génesis* cierra la larga lista de esta familia: «*Estos son los jefes de [[ʾEdom|ʾĔdōm]], según sus moradas, en el país que les pertenece. Es [[ʿEsaw|ʿÉsāw]], el padre de [[ʾEdom|ʾĔdōm]].*»
 
-El capítulo siguiente pasa a la casa de su gemelo, Yaʿăqov, y comienza la historia de Yōséf.
+El capítulo siguiente pasa a la casa de su gemelo, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], y comienza la historia de [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
 ## Cómo lo sabemos
 

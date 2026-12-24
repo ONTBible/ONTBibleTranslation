@@ -9,25 +9,25 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 This is Yéshūaʿ of [[Natsrat|Nātsəřath]], ==*ha-Māshīaḥ*, the Anointed One==. That is what [[Kéfāʾ]] answers when he is asked who he is (*Mark* 8:29).
 
 (*Yéshūaʿ* / יֵשׁוּעַ) is ==the same **shém**== as that of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], the successor of [[Moshèh]], in the form given to it by the Hebrew of the Second Temple. The Hebrew text shows this itself, and in two ways.
 
-The **kohén gādōl** who comes home from exile with [[Zerubbavel|Zəřubbāvèl]] is called *Yəhōshuaʿ* by the **nəvīʾīm** [[Ḥaggai|Ḥaggay]] and [[Zekharyah-le-naviʾ|Zəkhařyāh]], and *Yéshūaʿ* in the story of ʿÈzřāʾ and [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: he is [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ son of Yəhōtsādāq]]. ==One man, two ages of the language.==
+The **kohén gādōl** who comes home from exile with [[Zerubbavel|Zəřubbāvèl]] is called *Yəhōshuaʿ* by the **nəvīʾīm** [[Ḥaggai|Ḥaggay]] and [[Zekharyah-le-naviʾ|Zəkhařyāh]], and *Yéshūaʿ* in the story of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: he is [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ son of Yəhōtsādāq]]. ==One man, two ages of the language.==
 
-And *Nehemiah* 8:17, to say how long it had been since the feast of huts was celebrated this way, goes back “*to the days of Yéshūaʿ bin Nūn*”: the son of [[Nūn]] himself, called by the short form.
+And *Nehemiah* 8:17, to say how long it had been since the feast of huts was celebrated this way, goes back “*to the days of Yéshūaʿ bin [[Nun|Nūn]]*”: the son of [[Nūn]] himself, called by the short form.
 
 The root is that of *yāshaʿ* (יָשַׁע): ==to deliver, to pull out of danger==. It was long compared with an Arabic word that speaks of space, “to make room for someone who has none left”; this comparison is debated today.
 
 The long form begins with the name of **YHWH**: ==**YHWH** delivers==. The short form has squeezed that beginning. The subject of the sentence is still **YHWH**, and not the one who bears the name.
 
-Greek no longer makes any difference. *Hebrews* 4:8 and *Acts of the Apostles* 7:45, speaking of the son of Nūn, write Ἰησοῦς — the very word that, everywhere else in these books, names the man of [[Natsrat|Nātsəřath]]. ==“Joshua” and “Jesus” are a single name==, which the history of translations has cut in two.
+Greek no longer makes any difference. *Hebrews* 4:8 and *Acts of the Apostles* 7:45, speaking of the son of [[Nun|Nūn]], write Ἰησοῦς — the very word that, everywhere else in these books, names the man of [[Natsrat|Nātsəřath]]. ==“Joshua” and “Jesus” are a single name==, which the history of translations has cut in two.
 
 ## Everybody's name
 
-You have to picture how ordinary it was. The Hebrew text gives it to families who came back from exile (*Ezra* 2:6), to Levites (*Ezra* 2:40), to one of the classes of **kohănīm**, the ninth to be drawn by lot (*1 Chronicles* 24:11) — and even to a small town in the south (*Nehemiah* 11:26). The *ʾIggəřōth* and the *Gəvūřōth ha-Nəvīʾīm* show it just as common. [[Shaʾul-de-Tarsos|Shāʾūl]] greets a fellow worker, “*Yéshūaʿ, who is called* Ioustos” (Justus) (*Colossians* 4:11). On *Kupros* (Cyprus), a magician is called *Bař-Yéshūaʿ*, “son of Yéshūaʿ” (*Acts of the Apostles* 13:6).
+You have to picture how ordinary it was. The Hebrew text gives it to families who came back from exile (*Ezra* 2:6), to [[Lewi|Ləwiyyim]] (*Ezra* 2:40), to one of the classes of **kohănīm**, the ninth to be drawn by lot (*1 Chronicles* 24:11) — and even to a small town in the south (*Nehemiah* 11:26). The *ʾIggəřōth* and the *Gəvūřōth ha-Nəvīʾīm* show it just as common. [[Shaʾul-de-Tarsos|Shāʾūl]] passes on the greeting of a fellow worker, “*Yéshūaʿ, who is called* [[Ioustos-appele-aussi-Yeshuaʿ|Ioustos]]” (Justus) (*Colossians* 4:11). On [[Kupros|Kupros]] (Cyprus), a magician is called [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], “son of Yéshūaʿ” (*Acts of the Apostles* 13:6).
 
 Hence the way of pointing him out. People do not say only “Yéshūaʿ”: they say ==“Yéshūaʿ of [[Natsrat|Nātsəřath]]”== (*Mark* 1:24; 10:47), as a village man is named by his village. The name is not enough to say who; it is the place that says it.
 

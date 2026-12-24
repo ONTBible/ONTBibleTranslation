@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor».
 
 ## Catorce hijos y tres hijas
 
-«*Y **ʾĔlohīm** dio a Hémān catorce hijos y tres hijas*» (*1 Crónicas* 25:5). Ḥănanyāh es el sexto de los hijos. A las hijas no se las nombra. El versículo siguiente dice que todos cantan en la casa de **YHWH**, dirigidos por su padre [[Heman-le-chanteur|Hémān]]. El texto no precisa si las hijas cantan también. Ḥănanyāh recibe por sorteo el decimosexto turno. Su nombre se lee allí en su forma larga, Ḥănanyāhū (*1 Crónicas* 25:23).
+«*Y **ʾĔlohīm** dio a [[Heman-le-chanteur|Hémān]] catorce hijos y tres hijas*» (*1 Crónicas* 25:5). Ḥănanyāh es el sexto de los hijos. A las hijas no se las nombra. El versículo siguiente dice que todos cantan en la casa de **YHWH**, dirigidos por su padre [[Heman-le-chanteur|Hémān]]. El texto no precisa si las hijas cantan también. Ḥănanyāh recibe por sorteo el decimosexto turno. Su nombre se lee allí en su forma larga, Ḥănanyāhū (*1 Crónicas* 25:23).
 
 ## Ver también
 

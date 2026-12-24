@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Qəmūʾél* / קְמוּאֵל). We do not know what this name means. We recognize in it only **ʾÉl**, God.
 
 ## Three Qəmūʾéls
 
-The first is a nephew of ʾAvřāhām (*Genesis* 22:21). [[Qemuʾel-fils-de-Shiftan|The second]] is chosen, in the time of Moshèh, to help share out the land (*Numbers* 34:24). The third is this one. He is of the tribe of Léwī, which did not receive a share in that division. His son [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]] is its leader under Dāwid (*1 Chronicles* 27:17).
+The first is a nephew of [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21). [[Qemuʾel-fils-de-Shiftan|The second]] is chosen, in the time of [[Mosheh|Moshèh]], to help share out the land (*Numbers* 34:24). The third is this one. He is of the tribe of [[Lewi|Léwī]], which did not receive a share in that division. His son [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]] is its leader under [[Dawid|Dāwid]] (*1 Chronicles* 27:17).
 
 ## See also
 

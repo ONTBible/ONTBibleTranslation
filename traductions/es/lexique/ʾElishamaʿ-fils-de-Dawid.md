@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע). El nombre significa «**ʾÉl** ha oído». Se reconoce en él **ʾÉl**, un nombre de Dios, y el verbo *shāmaʿ*, oír, escuchar.
 
 ## Un hijo nacido en la nueva ciudad
 
-[[Dawid|Dāwid]] acaba de tomar Yəřūshālayim y de hacer de ella su ciudad. Allí le nacen hijos e hijas. ʾĔlīshāmāʿ abre el último grupo de la lista, con [[ʾElyadaʿ-fils-de-Dawid|ʾÈlyādāʿ]] y [[ʾElifalet|ʾĔlīfālèt]] (*2 Samuel* 5:16). Los nombres de estos tres hermanos empiezan todos por *ʾÉl* en esta lista.
+[[Dawid|Dāwid]] acaba de tomar [[Yerushalayim|Yəřūshālayim]] y de hacer de ella su ciudad. Allí le nacen hijos e hijas. ʾĔlīshāmāʿ abre el último grupo de la lista, con [[ʾElyadaʿ-fils-de-Dawid|ʾÈlyādāʿ]] y [[ʾElifalet|ʾĔlīfālèt]] (*2 Samuel* 5:16). Los nombres de estos tres hermanos empiezan todos por *ʾÉl* en esta lista.
 
 La Biblia no cuenta nada de él. No se sabe el nombre de su madre, ni si tuvo hijos.
 

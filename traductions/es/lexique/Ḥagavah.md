@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Ḥăgāvāh* / חֲגָבָה) significa «saltamontes». Es uno de los pocos insectos que la ley de Moshèh permite comer (*Levítico* 11:22).
+(*Ḥăgāvāh* / חֲגָבָה) significa «saltamontes». Es uno de los pocos insectos que la ley de [[Mosheh|Moshèh]] permite comer (*Levítico* 11:22).
 
 ## Dos saltamontes seguidos
 
-Los hijos de Ḥăgāvāh vuelven de Bāvèl con los demás servidores del templo (*Esdras* 2:45; *Nehemías* 7:48). Dos nombres más adelante, *Esdras* cita a los hijos de [[Ḥagav|Ḥāgāv]], que también significa «saltamontes» (*Esdras* 2:46). *Nehemías* solo conservó uno, Ḥăgāvāh. Esos dos nombres tan parecidos pudieron engañar al que copiaba. No se sabe si las dos familias eran parientes.
+Los hijos de Ḥăgāvāh vuelven de [[Bavel|Bāvèl]] con los demás servidores del templo (*Esdras* 2:45; *Nehemías* 7:48). Dos nombres más adelante, *Esdras* cita a los hijos de [[Ḥagav|Ḥāgāv]], que también significa «saltamontes» (*Esdras* 2:46). *Nehemías* solo conservó uno, Ḥăgāvāh. Esos dos nombres tan parecidos pudieron engañar al que copiaba. No se sabe si las dos familias eran parientes.
 
 ## Cómo lo sabemos
 

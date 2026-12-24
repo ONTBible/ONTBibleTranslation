@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Gədalyāhū* / גְּדַלְיָהוּ) means “Yāhū is great”. *Yāhū* is a short form of **YHWH**.
 
 ## He wants the death of the nāvīʾ
 
-Yiřməyāhū keeps telling the crowd that the city will be taken, and that only those who surrender will live. Four men hear him. Gədalyāhū, son of [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], is the second (*Jeremiah* 38:1).
+[[Yirmeyahu|Yiřməyāhū]] keeps telling the crowd that the city will be taken, and that only those who surrender will live. Four men hear him. Gədalyāhū, son of [[Pashḥur-pere-de-Gedalyahu|Pashḥūř]], is the second (*Jeremiah* 38:1).
 
-They go to the **mèlèkh** to ask for his death, then they throw Yiřməyāhū into a cistern. This man must not be confused with another Gədalyāhū, the one whom Bāvèl will name governor and with whom Yiřməyāhū will go to live.
+They go to the **mèlèkh** to ask for his death, then they throw [[Yirmeyahu|Yiřməyāhū]] into a cistern. This man must not be confused with another [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], the one whom [[Bavel|Bāvèl]] will name governor and with whom [[Yirmeyahu|Yiřməyāhū]] will go to live.
 
 ## See also
 

@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Nəthanyāh* / נְתַנְיָה) means “Yāh has given”, from *nāthan*, to give. *Yāh* is a short form of **YHWH**.
 
 ## Under his father's hand
 
-Four sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] sing with him, and Nəthanyāh is the third. The text says that they are “*under the hand of ʾĀsāf*”: it is he who directs them. ʾĀsāf himself speaks as a **nāvīʾ**, in the name of God, at the order of the **mèlèkh** (*1 Chronicles* 25:2). When lots are drawn, Nəthanyāh receives the fifth turn of service. His name is then written in a longer form, Nəthanyāhū (*1 Chronicles* 25:12).
+Four sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] sing with him, and Nəthanyāh is the third. The text says that they are “*under the hand of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*”: it is he who directs them. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] himself speaks as a **nāvīʾ**, in the name of God, at the order of the **mèlèkh** (*1 Chronicles* 25:2). When lots are drawn, Nəthanyāh receives the fifth turn of service. His name is then written in a longer form, Nəthanyāhū (*1 Chronicles* 25:12).
 
 ## See also
 

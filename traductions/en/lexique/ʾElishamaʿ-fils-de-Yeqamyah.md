@@ -8,15 +8,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) means “**ʾÉl** has heard”. **ʾÉl** is the name of God in the singular.
 
 ## The end of the list
 
-The long line of descent that began with the servant Yařḥāʿ stops here. ʾĔlīshāmāʿ, son of [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], is the thirteenth and last name (*1 Chronicles* 2:41).
+The long line of descent that began with the servant [[Yarḥaʿ|Yařḥāʿ]] stops here. ʾĔlīshāmāʿ, son of [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], is the thirteenth and last name (*1 Chronicles* 2:41).
 
-A list often stops at the moment when it was drawn up. ʾĔlīshāmāʿ, or his children, perhaps needed to show where they came from: from Yəhūdāh, through the daughter of Shéshān. This is a guess. The book moves on at once to the sons of Kālév.
+A list often stops at the moment when it was drawn up. ʾĔlīshāmāʿ, or his children, perhaps needed to show where they came from: from [[Yehudah|Yəhūdāh]], through the daughter of [[Sheshan|Shéshān]]. This is a guess. The book moves on at once to the sons of [[Kalev-fils-de-Ḥetsron|Kālév]].
 
 ## See also
 

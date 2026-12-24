@@ -9,23 +9,23 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Řətsīn* / רְצִין). We do not know what this name means.
 
 ## An alliance against Yəřūshālayim
 
-Řətsīn reigns in Dammèsèq. With [[Peqaḥ|Pèqaḥ]], **mèlèkh** of Yisřāʾél, he begins to attack Yəhūdāh under [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] (*2 Kings* 15:37). He goes on under [[ʾAḥaz|ʾĀḥāz]]. The two kings surround Yəřūshālayim, but they cannot take it (*2 Kings* 16:5).
+Řətsīn reigns in [[Dammeseq|Dammèsèq]]. With [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], he begins to attack [[Yehudah|Yəhūdāh]] under [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] (*2 Kings* 15:37). He goes on under [[ʾAḥaz|ʾĀḥāz]]. The two kings surround [[Yerushalayim|Yəřūshālayim]], but they cannot take it (*2 Kings* 16:5).
 
-Further south, he succeeds. He seizes ʾÉlath, a port on the Red Sea, and drives the people of Yəhūdāh out of it (*2 Kings* 16:6).
+Further south, he succeeds. He seizes [[ʾElat|ʾÉlath]], a port on the Red Sea, and drives the people of [[Yehudah|Yəhūdāh]] out of it (*2 Kings* 16:6).
 
 ## A smoking brand
 
-The **nāvīʾ** Yəshaʿyāhū reassures ʾĀḥāz. These two enemies are only pieces of wood that are almost burned out (*Isaiah* 7:4). “*The head of ʾĂřām is Dammèsèq, and the head of Dammèsèq is Řətsīn*” (*Isaiah* 7:8). So there is only a man there.
+The **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] reassures [[ʾAḥaz|ʾĀḥāz]]. These two enemies are only pieces of wood that are almost burned out (*Isaiah* 7:4). “*The head of [[ʾAram|ʾĂřām]] is [[Dammeseq|Dammèsèq]], and the head of [[Dammeseq|Dammèsèq]] is Řətsīn*” (*Isaiah* 7:8). So there is only a man there.
 
 ## The death of Řətsīn
 
-ʾĀḥāz prefers to call on the **mèlèkh** of ʾAshshūř for help, and to pay him. This powerful neighbor goes up against Dammèsèq and takes it. He carries off its inhabitants to Qīř ==and puts Řətsīn to death== (*2 Kings* 16:9). After him, the book of *Kings* names no other **mèlèkh** in Dammèsèq.
+[[ʾAḥaz|ʾĀḥāz]] prefers to call on the **mèlèkh** of [[ʾAssur|ʾAshshūř]] for help, and to pay him. This powerful neighbor goes up against [[Dammeseq|Dammèsèq]] and takes it. He carries off its inhabitants to [[Qir|Qīř]] ==and puts Řətsīn to death== (*2 Kings* 16:9). After him, the book of *Kings* names no other **mèlèkh** in [[Dammeseq|Dammèsèq]].
 
 ## The same name
 

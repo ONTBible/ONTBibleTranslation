@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The first name of the last king
 
-The last **mèlèkh** of Yəhūdāh, its last king, was first called Mattanyāh. The king of Bāvèl put him on the throne and gave him another name, Tsidqiyyāhū (*2 Kings* 24:17). After the return from Bāvèl, the name is still common. This Mattanyāh is the fifth of the eight men of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] who married foreign women (*Ezra* 10:30).
+The last **mèlèkh** of [[Yehudah|Yəhūdāh]], its last king, was first called Mattanyāh. The king of [[Bavel|Bāvèl]] put him on the throne and gave him another name, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] (*2 Kings* 24:17). After the return from [[Bavel|Bāvèl]], the name is still common. This Mattanyāh is the fifth of the eight men of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] who married foreign women (*Ezra* 10:30).
 
 ## The same name
 

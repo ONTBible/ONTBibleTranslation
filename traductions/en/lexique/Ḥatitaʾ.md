@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Ḥătītāʾ* / חֲטִיטָא): we do not know what this name means.
 
 ## The fifth family of gatekeepers
 
-The sons of Ḥătītāʾ are gatekeepers. They return from Bāvèl while the house of God is still in ruins: there are no longer any gates to keep. Their family is the fifth of six, between that of [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] and that of [[Shovay|Shovāy]] (*Ezra* 2:42; *Nehemiah* 7:45). ʿAqqūv, Talmōn and Shallūm are also named elsewhere, as gatekeepers in Yəřūshālayim (*1 Chronicles* 9:17). Ḥătītāʾ never is again.
+The sons of Ḥătītāʾ are gatekeepers. They return from [[Bavel|Bāvèl]] while the house of God is still in ruins: there are no longer any gates to keep. Their family is the fifth of six, between that of [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] and that of [[Shovay|Shovāy]] (*Ezra* 2:42; *Nehemiah* 7:45). [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], [[Talmon|Talmōn]] and [[Shallum-fils-de-Qoreʾ|Shallūm]] are also named elsewhere, as gatekeepers in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 9:17). Ḥătītāʾ never is again.
 
 ## How we know this
 

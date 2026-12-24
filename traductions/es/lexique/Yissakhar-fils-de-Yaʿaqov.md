@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ss*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Yissākhāř* / יִשָּׂשכָר) — de *sākhař* (*sākhāř* / שָׂכָר), ==el salario==: lo que se paga a un obrero por su trabajo. El nombre se ha leído *yésh sākhař*, ==hay un salario==, o *ʾīsh sākhař*, ==el hombre del salario==. El sentido primero sigue siendo incierto; el texto no elige, y la ONT tampoco.
 
@@ -24,7 +24,7 @@ Un niño nacido de un trato entre dos hermanas, y llamado con la palabra de la p
 
 En su lecho de muerte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] lo llama «*asno huesudo, echado entre los cercados*». La última palabra, *mishpəthayim*, es rara y discutida: los cercados de las ovejas, o los fogones del campamento. Ve que el descanso es **tōv** y que la tierra es agradable — «*y tendió el hombro para cargar, y se volvió hombre de trabajo forzado*» (*Génesis* 49:14-15). El hijo del salario acaba ==en el trabajo sin paga==. El texto no comenta.
 
-La palabra se dirige al hijo; mira ya hacia la tribu que saldrá de él. Baja a [[Mitsřayim]] con cuatro hijos, Tōlāʿ, Puwwāh, Yov y Shimron (*Génesis* 46:13), y sus nombres volverán en esa tribu.
+La palabra se dirige al hijo; mira ya hacia la tribu que saldrá de él. Baja a [[Mitsřayim]] con cuatro hijos, [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], [[Puwwah|Puwwāh]], Yov y Shimron (*Génesis* 46:13), y sus nombres volverán en esa tribu.
 
 ## Ver también
 
@@ -32,7 +32,7 @@ Su casa: [[Léʾāh]], su madre; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su pa
 
 Lo que llegará a ser su nombre: [[Yissākhāř]], la tribu.
 
-El mismo **shém**, llevado por otro: un portero, séptimo hijo de ʿOvéd ʾĔdōm (*1 Crónicas* 26:5).
+El mismo **shém**, llevado por otro: un portero, séptimo hijo de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Crónicas* 26:5).
 
 ## El mismo nombre
 

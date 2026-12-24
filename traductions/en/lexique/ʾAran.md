@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂřān* / אֲרָן). The name may mean “wild goat”.
 
 ## Last grandson of Séʿīř
 
-*Genesis* 36 goes through the seven sons of Séʿīř one by one and gives their children. The seventh is [[Dishan-pere-de-ʿUts|Dīshān]]. He has two sons, [[ʿUts-fils-de-Dishan|ʿŪts]] and ʾĂřān (*Genesis* 36:28).
+*Genesis* 36 goes through the seven sons of [[Seʿir|Séʿīř]] one by one and gives their children. The seventh is [[Dishan-pere-de-ʿUts|Dīshān]]. He has two sons, [[ʿUts-fils-de-Dishan|ʿŪts]] and ʾĂřān (*Genesis* 36:28).
 
-So ʾĂřān is the very last name of this part. Right after, the chapter goes through the leaders again from the beginning. *1 Chronicles* 1:42 also ends with him, before moving on to the kings of ʾĔdōm.
+So ʾĂřān is the very last name of this part. Right after, the chapter goes through the leaders again from the beginning. *1 Chronicles* 1:42 also ends with him, before moving on to the kings of [[ʾEdom|ʾĔdōm]].
 
 ## See also
 

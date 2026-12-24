@@ -8,13 +8,13 @@
 - *řuh*: a very short *uh*, almost swallowed.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Řəfāʾél* / רְפָאֵל) means “God has healed”, from *řāfāʾ*, to heal.
 
 ## A gatekeeper named Řəfāʾél
 
-Many people know this name without knowing that a gatekeeper bore it. Řəfāʾél is the second son of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chronicles* 26:7). He belongs to a large house of sixty-two men, that of his grandfather ʿOvéd ʾĔdōm. The lot gave them the south gate and the storerooms (*1 Chronicles* 26:15). Of this Řəfāʾél, the book says nothing more.
+Many people know this name without knowing that a gatekeeper bore it. Řəfāʾél is the second son of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chronicles* 26:7). He belongs to a large house of sixty-two men, that of his grandfather [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. The lot gave them the south gate and the storerooms (*1 Chronicles* 26:15). Of this Řəfāʾél, the book says nothing more.
 
 ## See also
 

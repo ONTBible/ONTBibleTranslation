@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾAshdōd* / אַשְׁדּוֹד) — Asdod en nuestras Biblias. El nombre ==no tiene etimología establecida==. Se lo ha relacionado con un verbo hebreo, *shādad*, devastar; nada lo prueba. Los reyes de [[ʾAssur|ʾAshshūř]] lo escribían *Asdudu*, y el griego la llama *Azōtos* (Ἄζωτος).
 
@@ -16,23 +16,23 @@ La ciudad es ==más antigua que los [[Pelishtim|Pəlishtīm]]==: unas tablillas 
 
 ## Lo que el corpus hace con él
 
-Es una de las cinco ciudades de los [[Pelishtim|Pəlishtīm]], en la llanura, cerca del mar (*Josué* 13:3). Es allí donde comienza la historia del arca cautiva. Los Pəlishtīm la tomaron en la batalla, y la hacen entrar en la casa de Dāgōn, su dios, al lado de él (*1 Samuel* 5:1-2).
+Es una de las cinco ciudades de los [[Pelishtim|Pəlishtīm]], en la llanura, cerca del mar (*Josué* 13:3). Es allí donde comienza la historia del arca de **YHWH** cautiva. Los [[Pelishtim|Pəlishtīm]] la tomaron en la batalla, y la hacen entrar en la casa de [[Dagon|Dāgōn]], su dios, al lado de él (*1 Samuel* 5:1-2).
 
-Por la mañana, Dāgōn ha ==caído sobre su rostro, en tierra, ante el arca de **YHWH**==. Lo levantan, lo vuelven a poner en su sitio. Al día siguiente ha caído de nuevo — y su cabeza y sus dos manos están cortadas, puestas sobre el umbral. De él solo queda el tronco (*1 Samuel* 5:3-4).
+Por la mañana, [[Dagon|Dāgōn]] ha ==caído sobre su rostro, en tierra, ante el arca de **YHWH**==. Lo levantan, lo vuelven a poner en su sitio. Al día siguiente ha caído de nuevo — y su cabeza y sus dos manos están cortadas, puestas sobre el umbral. De él solo queda el tronco (*1 Samuel* 5:3-4).
 
-El texto añade una observación de apariencia anodina: «*Por eso los **kohănīm** de Dāgōn y todos los que entran en su casa no pisan el umbral de Dāgōn en ʾAshdōd, hasta este día*» (*1 Samuel* 5:5). ==El rito mismo del dios guarda la huella de su caída.== El relato no se burla: cuenta, y deja hablar al umbral.
+El texto añade una observación de apariencia anodina: «*Por eso los **kohănīm** de [[Dagon|Dāgōn]] y todos los que entran en su casa no pisan el umbral de [[Dagon|Dāgōn]] en ʾAshdōd, hasta el día de hoy*» (*1 Samuel* 5:5). ==El rito mismo del dios guarda la huella de su caída.== El relato no se burla: cuenta, y deja hablar al umbral.
 
 Luego «*la mano de **YHWH** fue pesada*» sobre la ciudad (*1 Samuel* 5:6), y el arca parte hacia [[Gat|Gath]].
 
-La ciudad permanece en la palabra de los **nəvīʾīm**. Cuando el general de Sařgōn, **mèlèkh** de [[ʾAssur|ʾAshshūř]], viene a tomarla, [[Yeshaʿyahu|Yəshaʿyāhū]] anda tres años desnudo y descalzo, como un cautivo, ==señal viviente== de lo que espera a [[Mitsřayim]] y a [[Koush|Kūsh]], en quienes se ponía la confianza (*Isaías* 20:1-6). Las inscripciones de Sařgōn cuentan la misma campaña. Azuru, el rey de la ciudad, había dejado de pagar el tributo. Sařgōn sitió ʾAshdōd, la tomó, y ==puso en ella un gobernador==. Era hacia 712 antes de nuestra era. Antes, [[ʿUzziyyāhū]] había derribado su muralla (*2 Crónicas* 26:6). [[Tsefanyah|Tsəfanyāh]] anuncia que la expulsarán en pleno mediodía (*Sofonías* 2:4).
+La ciudad permanece en la palabra de los **nəvīʾīm**. Cuando el general de [[Sargon-melekh-d-ʾAshshur|Sařgōn]], **mèlèkh** de [[ʾAssur|ʾAshshūř]], viene a tomarla, [[Yeshaʿyahu|Yəshaʿyāhū]] anda tres años desnudo y descalzo, como un cautivo, ==señal viviente== de lo que espera a [[Mitsřayim]] y a [[Koush|Kūsh]], en quienes se ponía la confianza (*Isaías* 20:1-6). Las inscripciones de [[Sargon-melekh-d-ʾAshshur|Sařgōn]] cuentan la misma campaña. Azuru, el rey de la ciudad, había dejado de pagar el tributo. [[Sargon-melekh-d-ʾAshshur|Sařgōn]] sitió ʾAshdōd, la tomó, y ==puso en ella un gobernador==. Era hacia 712 antes de nuestra era. Antes, [[ʿUzziyyāhū]] había derribado su muralla (*2 Crónicas* 26:6). [[Tsefanyah|Tsəfanyāh]] anuncia que la expulsarán en pleno mediodía (*Sofonías* 2:4).
 
-A la vuelta del exilio, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] encuentra a hombres de Yəhūdāh casados con mujeres de ʾAshdōd. «*La mitad de sus hijos hablaba el ʾashdōdīth, y no sabían hablar el yəhūdīth*» (*Nehemías* 13:23-24). El verbo traducido por «saber» es **nākhař**, aquel por el cual ==se coloca una cosa dentro o fuera==. La ciudad ha entrado en las casas por la boca de los niños.
+A la vuelta del exilio, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] encuentra a hombres de [[Yehudah|Yəhūdāh]] casados con mujeres de ʾAshdōd. «*La mitad de sus hijos hablaba el ʾashdōdīth, y no sabían hablar el yəhūdīth*» (*Nehemías* 13:23-24). El verbo traducido por «saber» es **nākhař**, aquel por el cual ==se coloca una cosa dentro o fuera==. La ciudad ha entrado en las casas por la boca de los niños.
 
-En la *Bəřīth Ḥădāshāh*, Filippos, después de haber dejado al eunuco en el camino de [[ʿAzzāh]], «*se encontró en Azōtos*», y anunció la buena noticia de ciudad en ciudad a lo largo de la costa (*Hechos de los Apóstoles* 8:40).
+En la *Bəřīth Ḥădāshāh*, [[Filippos-un-des-Sept|Filippos]], después de haber dejado al eunuco en el camino de [[ʿAzzāh]], «*se encontró en Azōtos*», y anunció la buena noticia de ciudad en ciudad a lo largo de la costa (*Hechos de los Apóstoles* 8:40).
 
 ## Ver también
 
-Las cinco ciudades: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], ʾAshqəlōn y ʾAshdōd. El campeón que cae del mismo modo, sobre su rostro: [[Golyat|Golyāth]]. El **nāvīʾ** que anda desnudo por ella: [[Yeshaʿyahu|Yəshaʿyāhū]].
+Las cinco ciudades: [[ʿAzzāh]], [[Gat|Gath]], [[ʿÈqřōn]], [[ʾAshqelon|ʾAshqəlōn]] y ʾAshdōd. El campeón que cae del mismo modo, sobre su rostro: [[Golyat|Golyāth]]. El **nāvīʾ** que anda desnudo por ella: [[Yeshaʿyahu|Yəshaʿyāhū]].
 
 ## Cómo lo sabemos
 

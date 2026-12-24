@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. Yāhū is a short form of **YHWH**.
 
 ## The fourth name
 
-Under Ḥizqiyyāhū, the sharing out of the gifts is organized town by town. Shəmaʿyāhū is the fourth of the six men in charge of it, with [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] and [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] before him (*2 Chronicles* 31:15). They give to people whom the verse calls “*their brothers*”. So they themselves are probably **kohănīm** or Ləwiyyim.
+Under [[Ḥizqiyyahu|Ḥizqiyyāhū]], the sharing out of the gifts is organized town by town. Shəmaʿyāhū is the fourth of the six men in charge of it, with [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]], [[Minyamin-distributeur-dans-les-villes-des-kohanim|Minyāmin]] and [[Yeshuaʿ-distributeur-dans-les-villes-des-kohanim|Yéshūaʿ]] before him (*2 Chronicles* 31:15). They give to people whom the verse calls “*their brothers*”. So they themselves are probably **kohănīm** or [[Lewi|Ləwiyyim]].
 
 ## The same name
 

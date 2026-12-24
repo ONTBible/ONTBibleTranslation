@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Gilʿād* / גִּלְעָד). We do not know what this name means. It is first of all the name of a mountain country, to the east of the Yařdén.
+(*Gilʿād* / גִּלְעָד). We do not know what this name means. It is first of all the name of a mountain country, to the east of the [[Yarden|Yařdén]].
 
 ## He bears the name of his country
 
-Gilʿād's family is from the tribe of Gād, and that tribe lives precisely “*in Gilʿād*” (*1 Chronicles* 5:16). The man and the region have the same name.
+Gilʿād's family is from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], and that tribe lives precisely “*in Gilʿād*” (*1 Chronicles* 5:16). The man and the region have the same name.
 
-He is one of the ancestors of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:14). [[Gilʿad-fils-de-Makhir|Another Gilʿād]], older and better known, is from the tribe of Mənashshèh (*Numbers* 26:29).
+He is one of the ancestors of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:14). [[Gilʿad-fils-de-Makhir|Another Gilʿād]], older and better known, is from the tribe of [[Menashsheh|Mənashshèh]] (*Numbers* 26:29).
 
 ## See also
 

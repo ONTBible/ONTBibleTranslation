@@ -8,21 +8,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). Esta palabra es un título: el de los reyes de Mitsřayim. La Biblia la emplea como un nombre. No dice cómo se llamaba este rey.
+(*Pařʿoh* / פַּרְעֹה). Esta palabra es un título: el de los reyes de [[Mitsrayim|Mitsřayim]]. La Biblia la emplea como un nombre. No dice cómo se llamaba este rey.
 
 ## La mujer demasiado bella
 
-El hambre es dura en Kənaʿan. [[ʾAvraham|ʾAvřām]] baja a Mitsřayim con Sāřay, su **ʾishshāh**. Ella es bella, y él tiene miedo de que lo maten para quitársela. Le pide, pues, que diga que es su hermana.
+El hambre es dura en [[Kenaʿan|Kənaʿan]]. [[ʾAvraham|ʾAvřām]] baja a [[Mitsrayim|Mitsřayim]] con [[Sarai|Sāřay]], su **ʾishshāh**. Ella es bella, y él tiene miedo de que lo maten para quitársela. Le pide, pues, que diga que es su hermana.
 
-Los **sāřīm** de Pařʿoh, sus altos responsables, se fijan en ella y la alaban ante él. Se la llevan a su casa (*Génesis* 12:15). A causa de ella, ʾAvřām recibe ganado menor y mayor, asnos, siervos, siervas y camellos.
+Los **sāřīm** de Pařʿoh, sus altos responsables, se fijan en ella y la alaban ante él. Se la llevan a su casa (*Génesis* 12:15). A causa de ella, [[ʾAvram|ʾAvřām]] recibe ganado menor y mayor, asnos, siervos, siervas y camellos.
 
 ## «¿Por qué no me dijiste nada?»
 
-**YHWH** golpea entonces a Pařʿoh y a su casa «*con grandes golpes*», a causa de Sāřay (*Génesis* 12:17). El texto no dice ni qué golpes, ni cómo comprende Pařʿoh la razón.
+**YHWH** golpea entonces a Pařʿoh y a su casa «*con grandes golpes*», a causa de [[Sarai|Sāřay]] (*Génesis* 12:17). El texto no dice ni qué golpes, ni cómo comprende Pařʿoh la razón.
 
-Hace venir a ʾAvřām y le hace tres preguntas: ¿qué has hecho, por qué no me avisaste, por qué dijiste «*es mi hermana*»? No se refiere ninguna respuesta de ʾAvřām. Pařʿoh le devuelve a Sāřay: «*Toma, y vete*» (*Génesis* 12:19). Luego da órdenes a sus hombres. ==ʾAvřām es acompañado de vuelta con su **ʾishshāh** y todo lo que posee.==
+Hace venir a [[ʾAvram|ʾAvřām]] y le hace tres preguntas: ¿qué has hecho, por qué no me avisaste, por qué dijiste «*es mi hermana*»? No se refiere ninguna respuesta de [[ʾAvram|ʾAvřām]]. Pařʿoh le devuelve a [[Sarai|Sāřay]]: «*Toma, y vete*» (*Génesis* 12:19). Luego da órdenes a sus hombres. ==[[ʾAvram|ʾAvřām]] es acompañado de vuelta con su **ʾishshāh** y todo lo que posee.==
 
 ## El mismo nombre
 

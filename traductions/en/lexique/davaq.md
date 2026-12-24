@@ -11,13 +11,13 @@
 
 A city is under siege, and there is no water. A baby is so thirsty that his tongue no longer moves in his mouth: “*The tongue of the nursing child* **dāvaq** *to his palate, in thirst*” (*dāvaq ləshōn yōnéq* / דָּבַק לְשׁוֹן יוֹנֵק), Lamentations 4:4.
 
-**Dāvaq** (דָּבַק) is ==to stick, to cling==. It is said of things you touch with your hands.
+**Dāvaq** (דָּבַק) is ==to stick, to cling==. People say it of things they touch with their hands.
 
 - Clods of earth, when the rain welds them together (Job 38:38).
 - A stain left on the palm of the hand (Job 31:7).
 - A belt tight around the waist (Jeremiah 13:11).
 
-Nothing is added between the two surfaces, neither rope nor nail. They hold one against the other.
+There is no rope between the two surfaces, and no nail. They hold because they are pressed against each other.
 
 ## The same word for a couple and for YHWH
 
@@ -25,30 +25,32 @@ Nothing is added between the two surfaces, neither rope nor nail. They hold one 
 
 “*Him, you will serve, and to him you* **dāvaq**” (*ū-vō thidbāq* / וּבוֹ תִדְבָּק), Deuteronomy 10:20.
 
-The first verse speaks of a couple, the second of a people and **YHWH**. English has two languages for this, that of marriage and that of faith. ==Hebrew takes a single verb, and it is an everyday verb.==
+One verse speaks of a couple, the other of a people and **YHWH**. ==Hebrew takes a single verb for both, and it is an everyday verb.==
 
-The image of the belt makes the link. **YHWH** says to Yiřməyāhū: “*As the belt* **dāvaq** *to a man's waist, so I had made the whole house of Yisřāʾél* **dāvaq** *to me*” (Jeremiah 13:11).
+The King James Version has “cleave” in the first verse. It was a good, strong word, but it has gone out of daily use, and it has a twin that means the opposite: a butcher cleaves meat, and he is not joining anything. Today the plain word is *stick*. A wet shirt sticks to your back, and a friend sticks with you when things go wrong. English uses one verb for the shirt and for the friend, and so does Hebrew.
 
-## Loving, and not moving away
+The image of the belt ties the two verses together. **YHWH** says to [[Yirmeyahu|Yiřməyāhū]]: “*As the belt* **dāvaq** *to a man's waist, so I had made the whole house of [[Yisraʾel|Yisřāʾél]]* **dāvaq** *to me*” (Jeremiah 13:11).
 
-Love is not far from this word. The **nèfèsh** of Shəkhèm **dāvaq** to Dīnāh, “*and he loved the young woman*” (Genesis 34:3). Deuteronomy puts the two verbs one after the other: to love **YHWH**, to walk in his ways, and to **dāvaq** to him (Deuteronomy 11:22).
+## Loving, and staying
 
-But **dāvaq** adds something to love: you stay. When Noʿŏmī sends her two daughters-in-law away, both of them weep. ʿOřpāh kisses her and leaves. “*And Řūth* **dāvaq** *to her*” (*wə-Řūth dāvəqāh bāh* / וְרוּת דָּבְקָה בָּהּ), Ruth 1:14.
+Love is not far from this word. The **nèfèsh** of [[Shekhem-fils-de-Ḥamor|Shəkhèm]] **dāvaq** to [[Dinah|Dīnāh]], “*and he loved the young woman*” (Genesis 34:3). Deuteronomy puts the verbs in a row: to love **YHWH**, to walk in his ways, and to **dāvaq** to him (Deuteronomy 11:22).
 
-The book of Kings judges two kings with the same sentence.
+But **dāvaq** adds something to love: you stay. When [[Naʿomi|Noʿŏmī]] sends her two daughters-in-law away, both of them weep. [[ʿOrpah|ʿOřpāh]] kisses her and leaves. “*And [[Rut|Řūth]]* **dāvaq** *to her*” (*wə-Řūth dāvəqāh bāh* / וְרוּת דָּבְקָה בָּהּ), Ruth 1:14.
 
-- Yəhōřām **dāvaq** to the faults of Yāřovʿām: “*he did not turn away from them*” (*loʾ sāř mimmènnāh* / לֹא סָר מִמֶּנָּה), 2 Kings 3:3.
-- Ḥizqiyyāhū **dāvaq** to **YHWH**: “*he did not turn away from following him*” (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2 Kings 18:6.
+The book of Kings judges two kings with almost the same sentence.
 
-You can stick to the best as well as to the worst. ==The word says the grip, and the rest of the sentence says to what.==
+- [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] **dāvaq** to the faults of [[Yarovʿam|Yāřovʿām]]: “*he did not turn away from them*” (*loʾ sāř mimmènnāh* / לֹא סָר מִמֶּנָּה), 2 Kings 3:3.
+- [[Ḥizqiyyahu|Ḥizqiyyāhū]] **dāvaq** to **YHWH**: “*he did not turn away from following him*” (*loʾ sāř mé-ʾaḥăřāw* / לֹא סָר מֵאַחֲרָיו), 2 Kings 18:6.
 
-## What sticks to us against our will
+You can stick to the best things and to the worst. ==The word tells you how firm the grip is. The rest of the sentence tells you what is being held.==
 
-[[Lot|Lōt]] has to flee to the mountain, and he is afraid of not getting there: “*for fear that the* **řaʿ** *might* **dāvaq** *to me and I might die*” (*pèn tidbāqanī hā-řāʿāh* / פֶּן תִּדְבָּקַנִי הָרָעָה), Genesis 19:19. Disaster is running behind him.
+## When it is trouble that sticks
 
-Yiřməyāhū uses the same image for those who want to take refuge in [[Mitsrayim|Mitsřayim]]: famine will “**dāvaq** *behind you*”, all the way there (Jeremiah 42:16).
+[[Lot|Lōt]] has to flee to the mountain, and he is afraid that he will not make it: “*for fear that the* **řaʿ** *might* **dāvaq** *to me and I might die*” (*pèn tidbāqanī hā-řāʿāh* / פֶּן תִּדְבָּקַנִי הָרָעָה), Genesis 19:19. Disaster is running behind him.
 
-From this comes another meaning. In a form of the verb that means “to make stick”, **dāvaq** becomes ==to catch up with==. Lāvān pursues Yaʿăqov for seven days, and he catches up with him at the mountain of Gilʿād (*wa-yadbéq ʾothō* / וַיַּדְבֵּק אֹתוֹ), Genesis 31:23.
+[[Yirmeyahu|Yiřməyāhū]] uses the same image for those who want to take refuge in [[Mitsrayim|Mitsřayim]]: famine will “**dāvaq** *behind you*”, all the way there (Jeremiah 42:16).
+
+Another meaning grows out of this. In a form of the verb that means “to make stick”, **dāvaq** becomes ==to catch up with==. [[Lavan|Lāvān]] pursues [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] for seven days, and he catches up with him at the mountain of [[Gilʿad|Gilʿād]] (*wa-yadbéq ʾothō* / וַיַּדְבֵּק אֹתוֹ), Genesis 31:23.
 
 ## From the ground upward
 
@@ -58,7 +60,7 @@ Psalm 119 uses the verb twice, a few lines apart.
 
 “*I* **dāvaq** *to your testimonies*” (Psalms 119:31).
 
-It is the same person, in the same stanza. What held him to the ground and what he holds on to have the same name.
+It is the same person, in the same stanza. One word for what was holding him down, and for what he is now holding on to.
 
 ## See also
 
@@ -69,6 +71,7 @@ It is the same person, in the same stanza. What held him to the ground and what 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 54 uses of the verb are counted there one by one.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under דָּבַק: to stick, in the literal sense (bone and skin, hand and sword, belt and waist), then to attach oneself to someone, and in the hiphil to pursue closely, to catch up with. The entry cites the Arabic *dabiqa* and the Aramaic.
 - ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under דָּבַק, which also starts from the literal sense: “to stick”.
+- For “cleave”: [the King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), Genesis 2:24, and [*The American Heritage Dictionary*, *cleave*](https://www.ahdictionary.com/word/search.html?q=cleave), which gives two separate verbs, one “to split” and one “to adhere”.
 
 ## Formes
 

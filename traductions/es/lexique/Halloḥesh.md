@@ -9,13 +9,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Hallōḥésh* / הַלּוֹחֵשׁ) significa «el que susurra». La misma raíz sirve para los encantadores de serpientes, que les hablan muy bajo (*Salmos* 58:6 (58:5)).
 
 ## Un hijo jefe, y una firma
 
-Su hijo [[Shallum-fils-de-Halloḥesh|Shallūm]] está a la cabeza de la mitad del distrito de Yəřūshālayim. Repara la muralla con sus hijas (*Nehemías* 3:12). Después de las obras, los jefes del pueblo ponen su nombre en un compromiso escrito de seguir la Tōřāh. Hallōḥésh está en la lista, al lado de [[Pilḥaʾ|Pilḥāʾ]] (*Nehemías* 10:25 (10:24)). Es quizá el padre en persona, o un jefe que firma por toda su familia.
+Su hijo [[Shallum-fils-de-Halloḥesh|Shallūm]] está a la cabeza de la mitad del distrito de [[Yerushalayim|Yəřūshālayim]]. Repara la muralla con sus hijas (*Nehemías* 3:12). Después de las obras, los jefes del pueblo ponen su nombre en un compromiso escrito de seguir la Tōřāh. Hallōḥésh está en la lista, al lado de [[Pilḥaʾ|Pilḥāʾ]] (*Nehemías* 10:25 (10:24)). Es quizá el padre en persona, o un jefe que firma por toda su familia.
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmařyāh* / שְׁמַרְיָה) significa «Yāh ha guardado». *Yāh* es una forma corta de **YHWH**.
 
 ## Príncipes en las ciudades fuertes
 
-Shəmařyāh es el segundo hijo de [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] y del **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Crónicas* 11:19). Solo un hijo puede reinar. El rey dispersa a los demás por las ciudades fortificadas de Yəhūdāh y de Binyāmin. Les da mucho alimento y pide para ellos muchas esposas (*2 Crónicas* 11:23). Shəmařyāh probablemente vivió así, lejos de la capital.
+Shəmařyāh es el segundo hijo de [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] y del **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Crónicas* 11:19). Solo un hijo puede reinar. El rey dispersa a los demás por las ciudades fortificadas de [[Yehudah|Yəhūdāh]] y de [[Binyamin|Binyāmin]]. Les da mucho alimento y pide para ellos muchas esposas (*2 Crónicas* 11:23). Shəmařyāh probablemente vivió así, lejos de la capital.
 
 ## Ver también
 

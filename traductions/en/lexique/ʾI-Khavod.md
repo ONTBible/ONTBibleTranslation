@@ -9,19 +9,19 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĪ-Khāvōd* / אִי־כָבוֹד). The name means “no **kāvōd**”. **kāvōd** is weight, glory: what makes a presence count.
 
 ## Born on the day of the disaster
 
-The army of Yisřāʾél is beaten. Its enemies, the Pəlishtīm, have taken the ark, the ark of **YHWH**. [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], the child's father, has died in the fighting. His grandfather [[ʿEli-kohen-à-Shiloh|ʿÉlī]] has just died too.
+The army of [[Yisraʾel|Yisřāʾél]] is beaten. Its enemies, the [[Pelishtim|Pəlishtīm]], have taken the ark of **YHWH**. [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], the child's father, has died in the fighting. His grandfather [[ʿEli-kohen-à-Shiloh|ʿÉlī]] has just died too.
 
 His mother gives birth at the moment when she is told all this. The women encourage her: “*Do not be afraid, it is a son you have brought into the world*” (*1 Samuel* 4:20). She does not answer.
 
 ## The name given by his mother
 
-Before she dies, she names the boy and says why: ==“*The **kāvōd** has gone into exile far from Yisřāʾél, for the ark of **ʾĔlohīm** is taken*”== (*1 Samuel* 4:22).
+Before she dies, she names the boy and says why: ==“*The **kāvōd** has gone into exile far from [[Yisraʾel|Yisřāʾél]], for the ark of **ʾĔlohīm** is taken*”== (*1 Samuel* 4:22).
 
 We know nothing of his life. His name comes back once, to say who his brother [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]] is (*1 Samuel* 14:3).
 

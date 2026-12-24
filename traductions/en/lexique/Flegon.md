@@ -7,15 +7,15 @@
 - *g*: always hard, as in “garden”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Flegōn* / Φλέγων). The name is Greek and means “the one who burns”, like a flame.
 
 ## Between two names
 
-Flegōn comes second in a group of five, after [[Asunkritos]] and before [[Hermes|Hermēs]] (*Romans* 16:14). They live in Rōmē, and other brothers are with them.
+Flegōn comes second in a group of five, after [[Asunkritos]] and before [[Hermes|Hermēs]] (*Romans* 16:14). They live in [[Rome|Rōmē]], and other brothers are with them.
 
-Shāʾūl has never yet been to that city when he writes: he tells of his desire to come there at last (*Romans* 15:23). Did he meet Flegōn elsewhere, or has he only heard his name? The letter does not say.
+[[Shaʾul-de-Tarsos|Shāʾūl]] has never yet been to that city when he writes: he tells of his desire to come there at last (*Romans* 15:23). Did he meet Flegōn elsewhere, or has he only heard his name? The letter does not say.
 
 ## How we know this
 

@@ -4,15 +4,15 @@
 
 *kahl-KOHL* — the stress is on *KOHL*.
 
-## The shém
+## The **Shém**
 
 (*Kalkol* / כַּלְכֹּל). The name perhaps comes from the verb *kilkél*, to feed, to provide for someone.
 
 ## A measure of wisdom
 
-How can one say how wise [[Shelomoh|Shəlomoh]] is? The text compares him with four men: ʾÉthān, Hémān, Kalkol and Dařdaʿ. He was “*wiser than all men*”, wiser even than these (*1 Kings* 5:11 (4:31)). So their reputation must have been great. Of the two of them, Kalkol and [[Dardaʿ|Dařdaʿ]], not one word has been kept.
+How can one say how wise [[Shelomoh|Shəlomoh]] is? The text compares him with four men: [[ʾEtan-l-ʾEzraḥi|ʾÉthān]], [[Heman-fils-de-Maḥol|Hémān]], Kalkol and [[Dardaʿ|Dařdaʿ]]. He was “*wiser than all men*”, wiser even than these (*1 Kings* 5:11 (4:31)). So their reputation must have been great. Of the two of them, Kalkol and [[Dardaʿ|Dařdaʿ]], not one word has been kept.
 
-A [[Kalkol-fils-de-Zeraḥ|Kalkol]] is also a son of Zèřaḥ, in the tribe of Yəhūdāh (*1 Chronicles* 2:6). The same man, perhaps.
+A [[Kalkol-fils-de-Zeraḥ|Kalkol]] is also a son of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:6). The same man, perhaps.
 
 ## See also
 

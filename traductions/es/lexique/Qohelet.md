@@ -8,7 +8,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Qohèlèth* / קֹהֶלֶת) — ==el que reúne==. La palabra sale de la raíz del **qāhāl**, la asamblea que se convoca. Pero tiene dos singularidades, y hay que verlas.
 
@@ -26,7 +26,7 @@ Reúne a gente: «*Qohèlèth enseñó además la* **daʿath** *al pueblo*» (*E
 
 ## Lo que dice de sí mismo
 
-«*Palabras de Qohèlèth, hijo de [[Dāwid]], rey en [[Yerushalayim|Yəřūshālayim]]*» (*Eclesiastés* 1:1). Luego: «*yo, Qohèlèth, fui rey sobre Yisřāʾél en Yəřūshālayim, y apliqué mi* **lév** *a buscar y a explorar por la* **ḥokhmāh**» (*Eclesiastés* 1:12-13). El texto se detiene ahí. La tradición reconoció en él a [[Shelomoh|Shəlomoh]]; ==el libro no pronuncia nunca ese nombre==.
+«*Palabras de Qohèlèth, hijo de [[Dāwid]], rey en [[Yerushalayim|Yəřūshālayim]]*» (*Eclesiastés* 1:1). Luego: «*yo, Qohèlèth, fui rey sobre [[Yisraʾel|Yisřāʾél]] en [[Yerushalayim|Yəřūshālayim]], y apliqué mi* **lév** *a buscar y a explorar por la* **ḥokhmāh**» (*Eclesiastés* 1:12-13). El texto se detiene ahí. La tradición reconoció en él a [[Shelomoh|Shəlomoh]]; ==el libro no pronuncia nunca ese nombre==.
 
 ## La palabra que lo enmarca todo
 

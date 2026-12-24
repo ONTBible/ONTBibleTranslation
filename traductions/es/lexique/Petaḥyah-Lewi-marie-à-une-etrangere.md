@@ -9,15 +9,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pəthaḥyāh* / פְּתַחְיָה) significa «Yāh ha abierto», de *pāthaḥ*, abrir. Yāh es una forma corta de **YHWH**.
 
 ## Quizá en el estrado, más tarde
 
-Pəthaḥyāh es un hombre de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]]. La investigación de ʿÈzřāʾ lo encuentra casado con una extranjera. Se lo nombra entre [[Qelayah|Qélāyāh]] y [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
+Pəthaḥyāh es un hombre de la tribu de [[Lewi|Léwī]]. La investigación de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lo encuentra casado con una extranjera. Se lo nombra entre [[Qelayah|Qélāyāh]] y [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Esdras* 10:23).
 
-En tiempos de Nəḥèmyāh, el pueblo ayuna y reconoce sus faltas. Un [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]], también de Léwī, es de los que lo llaman a levantarse y a bendecir a Dios (*Nehemías* 9:5). Puede tratarse del mismo hombre.
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el pueblo ayuna y reconoce sus faltas. Un [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]], también de [[Lewi|Léwī]], es de los que lo llaman a levantarse y a bendecir a Dios (*Nehemías* 9:5). Puede tratarse del mismo hombre.
 
 ## El mismo nombre
 

@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yitsḥař* / יִצְחַר). The name perhaps comes from a word that speaks of whiteness, of brightness.
 
 ## A name written one way and read another
 
-In this verse, the copyists kept two forms. The written letters give Yitsḥař. The reading tradition, however, says “*and Tsoḥař*” (*1 Chronicles* 4:7). The difference comes down to a small stroke at the beginning of the word. Tsoḥař is a known name: a son of Shimʿōn bears it (*Genesis* 46:10).
+In this verse, the copyists kept two forms. The written letters give Yitsḥař. The reading tradition, however, says “*and Tsoḥař*” (*1 Chronicles* 4:7). The difference comes down to a small stroke at the beginning of the word. Tsoḥař is a known name: a son of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] bears it (*Genesis* 46:10).
 
-Whatever his exact name, he is the second son of [[Ḥelʾah|Ḥèlʾāh]] and [[ʾAshḥur|ʾAshḥūř]], in the tribe of Yəhūdāh.
+Whatever his exact name, he is the second son of [[Ḥelʾah|Ḥèlʾāh]] and [[ʾAshḥur|ʾAshḥūř]], in the tribe of [[Yehudah|Yəhūdāh]].
 
 ## See also
 

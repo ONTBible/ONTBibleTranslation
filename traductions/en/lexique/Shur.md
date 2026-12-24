@@ -8,9 +8,9 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Shūř* / שׁוּר). A common noun *shūř* means ==the wall==. So people have thought of a line of forts that closed off Egypt on the side of the desert.
+(*Shūř* / שׁוּר). A common noun *shūř* means ==the wall==. So people have thought of a line of forts that closed off [[Mitsrayim|Mitsřayim]] on the side of the desert.
 
 Such a line did exist. In an old Egyptian tale, Sinuhe flees and comes to the “*Walls of the Ruler*”, built to stop the people of the desert. He hides in a bush, for fear that the guard may see him. ==Was this Shūř?== Perhaps. Nothing proves it.
 

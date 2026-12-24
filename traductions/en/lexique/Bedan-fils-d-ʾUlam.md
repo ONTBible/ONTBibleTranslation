@@ -7,15 +7,15 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Bədān* / בְּדָן). We do not know what this name means.
 
 ## A name that recalls another
 
-Bədān is the son of [[ʾUlam-fils-de-Sharesh|ʾŪlām]], in the tribe of Mənashshèh. The list of the people of Gilʿād ends with him (*1 Chronicles* 7:17).
+Bədān is the son of [[ʾUlam-fils-de-Sharesh|ʾŪlām]], in the tribe of [[Menashsheh|Mənashshèh]]. The list of the people of [[Gilʿad|Gilʿād]] ends with him (*1 Chronicles* 7:17).
 
-A Bədān appears in a speech of Shəmūʾél. He reminds the people of those whom **YHWH** sent to deliver them from their enemies: Yəřubbaʿal, Bədān, Yiftāḥ (*1 Samuel* 12:11). No other book tells what this savior did. Is it the same man? The text does not say.
+A Bədān appears in a speech of [[Shemuʾel|Shəmūʾél]]. He reminds the people of those whom **YHWH** sent to deliver them from their enemies: [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]] (*1 Samuel* 12:11). No other book tells what this savior did. Is it the same man? The text does not say.
 
 ## See also
 

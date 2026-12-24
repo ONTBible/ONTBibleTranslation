@@ -7,23 +7,23 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-The people of Kaftōř (*Kaftořīm* / כַּפְתֹּרִים). And Kaftōř is ==almost certainly Crete==. The Egyptians said *Keftiu*, the scribes of Mari, on the Euphrates, *kaptaru*: languages very far apart kept the same name for the same island.
+The people of Kaftōř (*Kaftořīm* / כַּפְתֹּרִים). And Kaftōř is ==almost certainly Crete==. The [[Mitsrayim|Mitsřīm]] said *Keftiu*, the scribes of Mari, on the Euphrates, *kaptaru*: languages very far apart kept the same name for the same island.
 
-Yiřməyāhū knows it: he says “*the island of Kaftōř*”, or its coast, because the Hebrew word serves for both (*Jeremiah* 47:4).
+[[Yirmeyahu|Yiřməyāhū]] knows it: he says “*the island of Kaftōř*”, or its coast, because the Hebrew word serves for both (*Jeremiah* 47:4).
 
 ## Those who come from the sea
 
-They arrive by ship, and they do not leave again. The Torah tells it in one line: villagers, the ʿAwwīm, lived as far as [[ʿAzzah|ʿAzzāh]]. “*The Kaftořīm, who came out of Kaftōř, destroyed them and settled in their place*” (*Deuteronomy* 2:23).
+They arrive by ship, and they do not leave again. The *Tōřāh* tells it in one line: villagers, the [[ʿAwwim|ʿAwwīm]], lived as far as [[ʿAzzah|ʿAzzāh]]. “*The Kaftořīm, who came out of Kaftōř, destroyed them and settled in their place*” (*Deuteronomy* 2:23).
 
-*Amos* gives them a better-known name. In it **YHWH** asks: “*did I not bring Yisřāʾél up from the land of [[Mitsřayim]], and the [[Pelishtim|Pəlishtīm]] from Kaftōř?*” (*Amos* 9:7). The sentence must have hurt. ==Each people has its road, and it is the same one who opens them all.==
+*Amos* gives them a better-known name. In it **YHWH** asks: “*did I not bring [[Yisraʾel|Yisřāʾél]] up from the land of [[Mitsřayim]], and the [[Pelishtim|Pəlishtīm]] from Kaftōř?*” (*Amos* 9:7). The sentence must have hurt. ==Each people has its road, and it is the same one who opens them all.==
 
 ## A sentence that resists
 
 The table of the nations writes: “*and the [[Kasluḥīm]], from where the [[Pelishtim|Pəlishtīm]] came out, and the Kaftořīm*” (*Genesis* 10:14). So the [[Pelishtim|Pəlishtīm]] would come from another people, while *Amos* has them come from Kaftōř.
 
-Several modern translations move a word to make everyone agree. Other scholars keep the text and think of two journeys: from Egypt to Crete, then from Crete to [[Kenaʿan|Kənaʿan]]. ==The ONT leaves the sentence as it is.==
+Several modern translations move a word to make everyone agree. Other scholars keep the text and think of two journeys: from [[Mitsrayim|Mitsřayim]] to Crete, then from Crete to [[Kenaʿan|Kənaʿan]]. ==The ONT leaves the sentence as it is.==
 
 ## The “Sea Peoples”
 

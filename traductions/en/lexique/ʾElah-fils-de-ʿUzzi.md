@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÉlāh* / אֵלָה). The name means “terebinth”, a large tree whose shade served as a landmark.
 
 ## A family leader in Yəřūshālayim
 
-In the city where people are settling again, four family leaders of Binyāmin are named. ʾÉlāh is the third, with his father [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] and his grandfather [[Mikhri|Mikhřī]] (*1 Chronicles* 9:8).
+In the city where people are settling again, four family leaders of [[Binyamin|Binyāmin]] are named. ʾÉlāh is the third, with his father [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] and his grandfather [[Mikhri|Mikhřī]] (*1 Chronicles* 9:8).
 
 [[ʾElah-fils-de-Baʿshaʾ|A king of Yisřāʾél]] had this name long before him. He reigned two years, and one of his officers killed him while he was drinking (*1 Kings* 16:8-10).
 

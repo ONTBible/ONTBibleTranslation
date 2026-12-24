@@ -9,13 +9,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾIvtsān* / אִבְצָן). No se sabe qué significa este nombre.
 
 ## Treinta hijos, treinta hijas
 
-ʾIvtsān juzga a Yisřāʾél después de Yiftāḥ, durante siete años. Es de Béth Lèḥèm (*Jueces* 12:8). El libro recuerda sobre todo su gran familia.
+ʾIvtsān juzga a [[Yisraʾel|Yisřāʾél]] después de [[Yiftaḥ|Yiftāḥ]], durante siete años. Es de Béth Lèḥèm (*Jueces* 12:8). El libro recuerda sobre todo su gran familia.
 
 ==Tiene treinta hijos y treinta hijas.== Casa a sus hijas afuera y hace venir de afuera a treinta muchachas para sus hijos (*Jueces* 12:9). Son muchas familias unidas a la suya. El texto no precisa si «afuera» significa fuera de su clan o fuera de su tribu. Lo entierran en su ciudad.
 

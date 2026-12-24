@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Yōzāvād* / יוֹזָבָד). The name means “**YHWH** has given”. His accomplice is called Yəhōzāvād: it is the same name, a little longer. *2 Chronicles* 24:26 writes it simply *Zāvād*.
+(*Yōzāvād* / יוֹזָבָד). The name means “**YHWH** has given”. His accomplice is called [[Yehozavad-fils-de-Shomer|Yəhōzāvād]]: it is the same name, a little longer. *2 Chronicles* 24:26 writes it simply *Zāvād*.
 
 ## Two servants against their king
 
-Yōzāvād serves the **mèlèkh** [[Yoʾash|Yōʾāsh]] in Yəřūshālayim. One day, he agrees with [[Yehozavad-fils-de-Shomer|Yəhōzāvād]] to kill him. *2 Kings* 12:21-22 (12:20-21) sets the scene at Béth Milloʾ, a building in the city. *2 Chronicles* 24:25 says that the **mèlèkh** was lying down, wounded in the war, and that they killed him on his bed.
+Yōzāvād serves the **mèlèkh** [[Yoʾash|Yōʾāsh]] in [[Yerushalayim|Yəřūshālayim]]. One day, he agrees with [[Yehozavad-fils-de-Shomer|Yəhōzāvād]] to kill him. *2 Kings* 12:21-22 (12:20-21) sets the scene at [[Bet-Milloʾ|Béth Milloʾ]], a building in the city. *2 Chronicles* 24:25 says that the **mèlèkh** was lying down, wounded in the war, and that they killed him on his bed.
 
-It was, says this book, because of the blood of the sons of Yəhōyādāʿ, the **kohén**. *2 Chronicles* also tells us that Yōzāvād's mother, [[Shimʿat|Shimʿāth]], was from the people of ʿAmmōn. The next **mèlèkh** has him put to death.
+It was, says this book, because of the blood of the sons of [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], the **kohén**. *2 Chronicles* also tells us that Yōzāvād's mother, [[Shimʿat|Shimʿāth]], was from the people of [[ʿAmmon|ʿAmmōn]]. The next **mèlèkh** has him put to death.
 
 ## See also
 

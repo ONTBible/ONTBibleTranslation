@@ -9,15 +9,15 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). El nombre significa «hermano de *Yāh*». *Yāh* es una forma corta de **YHWH**.
 
 ## Dos hermanos que escriben
 
-En la lista de los hombres importantes que rodean a Shəlomoh vienen dos escribas: [[ʾEliḥoref|ʾĔlīḥořèf]] y ʾĂḥiyyāh, «*hijos de Shīshāʾ*» (*1 Reyes* 4:3). Un escriba escribe las cartas del rey y lleva sus cuentas.
+En la lista de los hombres importantes que rodean a [[Shelomoh|Shəlomoh]] vienen dos escribas: [[ʾEliḥoref|ʾĔlīḥořèf]] y ʾĂḥiyyāh, «*hijos de [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*» (*1 Reyes* 4:3). Un escriba escribe las cartas del rey y lleva sus cuentas.
 
-Su padre probablemente ya hacía ese oficio. El escriba de Dāwid se llama [[Serayah-le-secretaire-de-Dawid|Səřāyāh]] en una lista, y Shawshāʾ en otra (*1 Crónicas* 18:16). Shīshāʾ es muy probablemente otra forma de ese nombre. El rey cambió, y la familia conservó el cargo.
+Su padre probablemente ya hacía ese oficio. El escriba de [[Dawid|Dāwid]] se llama [[Serayah-le-secretaire-de-Dawid|Səřāyāh]] en una lista, y [[Serayah-le-secretaire-de-Dawid|Shawshāʾ]] en otra (*1 Crónicas* 18:16). [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]] es muy probablemente otra forma de ese nombre. El rey cambió, y la familia conservó el cargo.
 
 ## Ver también
 

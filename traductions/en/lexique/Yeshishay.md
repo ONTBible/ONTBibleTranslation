@@ -7,7 +7,7 @@
 - *yuh*: a very short *uh*, almost swallowed.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yəshīshay* / יְשִׁישַׁי). The name comes from *yāshīsh*, “old man”, a man advanced in age.
 
@@ -15,7 +15,7 @@
 
 It may seem surprising to give this name to a newborn. Perhaps his parents were wishing him a long life. The text explains nothing.
 
-Yəshīshay is of the tribe of Gād, east of the Yařdén. He is the father of [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] and one of the seven named ancestors of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:14). He is the only one in the Bible with this name.
+Yəshīshay is of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], east of the [[Yarden|Yařdén]]. He is the father of [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] and one of the seven named ancestors of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:14). He is the only one in the Bible with this name.
 
 ## See also
 

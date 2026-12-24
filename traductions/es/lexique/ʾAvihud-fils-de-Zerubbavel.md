@@ -10,15 +10,15 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīhūd* / אֲבִיהוּד | *Abioud* / Ἀβιούδ). El texto griego escribe aquí un nombre hebreo, con sus propias letras. Significa «mi padre es majestad».
 
 ## Un hijo que la otra lista no conoce
 
-[[Zerubbavel|Zəřubbāvèl]] trajo de vuelta de Bāvèl a una parte del pueblo. *1 Crónicas* 3:19-20 da los nombres de sus hijos, y ʾĂvīhūd no está entre ellos.
+[[Zerubbavel|Zəřubbāvèl]] trajo de vuelta de [[Bavel|Bāvèl]] a una parte del pueblo. *1 Crónicas* 3:19-20 da los nombres de sus hijos, y ʾĂvīhūd no está entre ellos.
 
-Sin embargo, *Mateo* lo nombra justo después de él, en la lista que va de ʾAvřāhām a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*Zəřubbāvèl engendró a ʾĂvīhūd*» (*Mateo* 1:13). Nada explica la diferencia. En estas listas, «engendrar» puede también saltarse una o varias generaciones. A partir de él, hasta el padre de Yōséf, todos los nombres de la lista son de desconocidos.
+Sin embargo, *Mateo* lo nombra justo después de él, en la lista que va de [[ʾAvraham|ʾAvřāhām]] a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «[[Zerubbavel|Zəřubbāvèl]] *engendró a ʾĂvīhūd*» (*Mateo* 1:13). Nada explica la diferencia. En estas listas, «engendrar» puede también saltarse una o varias generaciones. A partir de él, hasta el padre de [[Yosef-epoux-de-Miryam|Yōséf]], todos los nombres de la lista son de desconocidos.
 
 ## Ver también
 

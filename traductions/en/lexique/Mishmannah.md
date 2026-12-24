@@ -8,15 +8,15 @@
 - *h*: at the end of the word, it is silent.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mishmannāh* / מִשְׁמַנָּה) is perhaps related to a word that means “fat”, as one says of rich soil. This is not certain.
 
 ## The fourth
 
-Of Mishmannāh, we know the tribe and the rank: he is “*the fourth*” of the chiefs of Gād who came to Dāwid (*1 Chronicles* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] is the third, [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] the fifth.
+Of Mishmannāh, we know the tribe and the rank: he is “*the fourth*” of the chiefs of [[Gad-fils-de-Yaʿaqov|Gād]] who came to [[Dawid|Dāwid]] (*1 Chronicles* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] is the third, [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] the fifth.
 
-The tribe of Gād has good pastures, east of the Yařdén, and a great many livestock (*Numbers* 32:1). These men left their animals for the desert, where Dāwid is hiding.
+The tribe of [[Gad-fils-de-Yaʿaqov|Gād]] has good pastures, east of the [[Yarden|Yařdén]], and a great many livestock (*Numbers* 32:1). These men left their animals for the desert, where [[Dawid|Dāwid]] is hiding.
 
 ## How we know this
 

@@ -6,19 +6,19 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Baʿal* / בַּעַל). Es una palabra corriente: «el señor», «el dueño», «el marido». Es también el nombre del gran dios de los pueblos vecinos.
 
 ## Un nombre que se volvió incómodo
 
-Un hombre de Givʿōn, hijo de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], se llama simplemente Baʿal (*1 Crónicas* 8:30 y 9:36). En la misma lista, el rey Shāʾūl tiene un hijo llamado ʾÈshbāʿal y un nieto llamado Məřīv-Baʿal (*1 Crónicas* 8:33-34).
+Un hombre de [[Givʿon|Givʿōn]], hijo de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], se llama simplemente Baʿal (*1 Crónicas* 8:30 y 9:36). En la misma lista, el rey [[Shaʾul-fils-de-Qish|Shāʾūl]] tiene un hijo llamado [[ʾIsh-Boshet|ʾÈshbāʿal]] y un nieto llamado [[Mefivoshet|Məřīv-Baʿal]] (*1 Crónicas* 8:33-34).
 
 En aquel tiempo, la palabra probablemente podía decirse también de **YHWH**, el señor. Más tarde, Dios pide que ya no lo llamen así: «*ya no me llamarás: mi Baʿal*» (*Oseas* 2:18 (2:16)).
 
 ## Ver también
 
-Sus padres: [[ʾAviʾel|ʾĂvīʾél]], su padre, y [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre.
+Su casa: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], su padre.
 
 Sus hermanos: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] y [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

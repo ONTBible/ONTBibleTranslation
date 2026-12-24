@@ -6,15 +6,15 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל). The name means “my God is **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## The sixth son
 
-ʾĔlīʾél ends a verse of three names, after [[ʾEliʿenay|ʾĔlīʿénay]] and Tsilləthay (*1 Chronicles* 8:20). His father, [[Shimʿi-pere-de-Yaqim|Shimʿī]], is named only in the next verse.
+ʾĔlīʾél ends a verse of three names, after [[ʾEliʿenay|ʾĔlīʿénay]] and [[Tsilletay-fils-de-Shimʿi|Tsilləthay]] (*1 Chronicles* 8:20). His father, [[Shimʿi-pere-de-Yaqim|Shimʿī]], is named only in the next verse.
 
-Two verses further on, [[ʾEliʾel-fils-de-Shashaq|another ʾĔlīʾél]] comes among the sons of Shāshāq. The book of Chronicles likes this name: eight men bear it, and all of them are in this book. Three of them are fighters who came to join Dāwid.
+Two verses further on, [[ʾEliʾel-fils-de-Shashaq|another ʾĔlīʾél]] comes among the sons of [[Shashaq|Shāshāq]]. The book of Chronicles likes this name: eight men bear it, and all of them are in this book. Three of them are fighters who came to join [[Dawid|Dāwid]].
 
 ## See also
 

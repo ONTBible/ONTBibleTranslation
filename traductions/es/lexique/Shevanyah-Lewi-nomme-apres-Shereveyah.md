@@ -10,15 +10,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəvanyāh* / שְׁבַנְיָה). No se sabe exactamente qué significa este nombre. Termina en Yāh, una forma corta de **YHWH**.
 
 ## El tercero del mismo nombre
 
-En el compromiso del pueblo, Shəvanyāh está escrito tres veces. [[Shevanyah-kohen-chef-de-famille|El primero]] es un **kohén** (*Nehemías* 10:5 (10:4)). [[Shevanyah-Lewi-sur-les-marches|El segundo]] es un hombre de Léwī, ya visto en las gradas el día del ayuno (*Nehemías* 10:11 (10:10)).
+En el compromiso del pueblo, Shəvanyāh está escrito tres veces. [[Shevanyah-kohen-chef-de-famille|El primero]] es un **kohén** (*Nehemías* 10:5 (10:4)). [[Shevanyah-Lewi-sur-les-marches|El segundo]] es un hombre de [[Lewi|Léwī]], ya visto en las gradas el día del ayuno (*Nehemías* 10:11 (10:10)).
 
-Este viene dos versículos más adelante, después de [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] y [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Es también un hombre de Léwī, el decimocuarto de los diecisiete (*Nehemías* 10:13 (10:12)). No se da ningún padre para distinguir a los dos Ləwiyyim. Al último solo se lo conoce por esta línea.
+Este viene dos versículos más adelante, después de [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] y [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Es también un hombre de [[Lewi|Léwī]], el decimocuarto de los diecisiete (*Nehemías* 10:13 (10:12)). No se da ningún padre para distinguir a los dos [[Lewi|Ləwiyyim]]. Al último solo se lo conoce por esta línea.
 
 ## El mismo nombre
 

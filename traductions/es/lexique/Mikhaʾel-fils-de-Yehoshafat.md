@@ -7,7 +7,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) es una pregunta: «¿Quién es como **ʾÉl**?» **ʾÉl** es el nombre de Dios en singular.
 
@@ -15,7 +15,7 @@
 
 Mīkhāʾél es un hijo de [[Yehoshafat|Yəhōshāfāt]], el penúltimo de la lista (*2 Crónicas* 21:2). A la muerte de su padre, el primogénito, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], toma el reino. Hace morir a sus seis hermanos, y con ellos a unos **sāřīm**, jefes del país.
 
-Lo que sigue en el relato golpea a su vez a la familia de Yəhōřām. Unos enemigos entran en su casa y se llevan a sus mujeres y a sus hijos. Solo le queda el más joven (*2 Crónicas* 21:17).
+Lo que sigue en el relato golpea a su vez a la familia de [[Yoram-fils-de-Yehoshafat|Yəhōřām]]. Unos enemigos entran en su casa y se llevan a sus mujeres y a sus hijos. Solo le queda el más joven (*2 Crónicas* 21:17).
 
 ## Ver también
 

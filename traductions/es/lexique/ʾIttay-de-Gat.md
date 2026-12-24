@@ -7,27 +7,27 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾIttay* / אִתַּי). No se sabe qué significa este nombre.
 
 ## Llegado la víspera
 
-[[ʾAvshalom|ʾAvshālōm]] se ha sublevado contra su padre. [[Dawid|Dāwid]] deja Yəřūshālayim y mira pasar a los que lo siguen. Entre ellos marchan seiscientos hombres venidos de Gath, una ciudad de los Pəlishtīm. ʾIttay está con ellos.
+[[ʾAvshalom|ʾAvshālōm]] se ha sublevado contra su padre. [[Dawid|Dāwid]] deja [[Yerushalayim|Yəřūshālayim]] y mira pasar a los que lo siguen. Entre ellos marchan seiscientos hombres venidos de [[Gat|Gath]], una ciudad de los [[Pelishtim|Pəlishtīm]]. ʾIttay está con ellos.
 
-Dāwid le aconseja dar media vuelta. ʾIttay es un extranjero, exiliado de su país, y esa disputa no es la suya. «*Llegaste ayer*», le dice, y yo voy sin saber adónde (*2 Samuel* 15:20). Le desea **ḥèsèd**, una bondad fiel, y verdad.
+[[Dawid|Dāwid]] le aconseja dar media vuelta. ʾIttay es un extranjero, exiliado de su país, y esa disputa no es la suya. «*Llegaste ayer*», le dice, y yo voy sin saber adónde (*2 Samuel* 15:20). Le desea **ḥèsèd**, una bondad fiel, y verdad.
 
 ## «Para la muerte o para la vida»
 
-ʾIttay responde con un juramento: «*Por la vida de **YHWH** y por la vida de mi señor el **mèlèkh**, allí donde esté mi señor el **mèlèkh**, para la muerte o para la vida, allí estará tu servidor*» (*2 Samuel* 15:21). ==Un hombre de Gath jura por **YHWH** quedarse, cuando el propio hijo de Dāwid lo ha traicionado.==
+ʾIttay responde con un juramento: «*Por la vida de **YHWH** y por la vida de mi señor el **mèlèkh**, allí donde esté mi señor el **mèlèkh**, para la muerte o para la vida, allí estará tu servidor*» (*2 Samuel* 15:21). ==Un hombre de [[Gat|Gath]] jura por **YHWH** quedarse, cuando el propio hijo de [[Dawid|Dāwid]] lo ha traicionado.==
 
-Dāwid no insiste. «*Ve, pasa*», dice. ʾIttay pasa con todos sus hombres y todos los niños pequeños que lo acompañan.
+[[Dawid|Dāwid]] no insiste. «*Ve, pasa*», dice. ʾIttay pasa con todos sus hombres y todos los niños pequeños que lo acompañan.
 
 ## Un tercio del ejército
 
-Antes de la batalla, Dāwid divide sus tropas en tres. Confía un tercio a [[Yoʾav|Yōʾāv]], un tercio a [[ʾAvishay|ʾĂvīshay]] y un tercio a ʾIttay (*2 Samuel* 18:2). El extranjero manda, pues, en pie de igualdad con los dos sobrinos del **mèlèkh**.
+Antes de la batalla, [[Dawid|Dāwid]] divide sus tropas en tres. Confía un tercio a [[Yoʾav|Yōʾāv]], un tercio a [[ʾAvishay|ʾĂvīshay]] y un tercio a ʾIttay (*2 Samuel* 18:2). El extranjero manda, pues, en pie de igualdad con los dos sobrinos del **mèlèkh**.
 
-Los tres reciben la misma orden: tratar a ʾAvshālōm con suavidad (*2 Samuel* 18:5). Yōʾāv no la respetará. Después de la victoria, el texto ya no habla de ʾIttay.
+Los tres reciben la misma orden: tratar a [[ʾAvshalom|ʾAvshālōm]] con suavidad (*2 Samuel* 18:5). [[Yoʾav|Yōʾāv]] no la respetará. Después de la victoria, el texto ya no habla de ʾIttay.
 
 ## El mismo nombre
 

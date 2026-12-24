@@ -9,25 +9,25 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל | *Nathanaēl* / Ναθαναήλ). Es un nombre hebreo, que el griego sigue de cerca: «**ʾÉl** ha dado». **ʾÉl** es un nombre de Dios.
 
 ## «¿De Nātsəřath?»
 
-[[Filippos-l-un-des-Douze|Filippos]] acaba de encontrar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Corre a decírselo a Nəthanʾél: aquel de quien hablan Moshèh y los **nəvīʾīm**, los que llevaban la palabra de **YHWH**, lo hemos encontrado. Viene de Nātsəřath.
+[[Filippos-l-un-des-Douze|Filippos]] acaba de encontrar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Corre a decírselo a Nəthanʾél: aquel de quien hablan [[Mosheh|Moshèh]] y los **nəvīʾīm**, los que llevaban la palabra de **YHWH**, lo hemos encontrado. Viene de [[Natsrat|Nātsəřath]].
 
-Nəthanʾél no está convencido: «*¿De Nātsəřath puede venir algo bueno?*» (*Juan* 1:46). Él mismo es de Kana, un pueblo del mismo Gālīl (*Juan* 21:2). Filippos no discute: «*Ven y mira*».
+Nəthanʾél no está convencido: «*¿De [[Natsrat|Nātsəřath]] puede venir algo bueno?*» (*Juan* 1:46). Él mismo es de Kana, un pueblo del mismo [[Galil|Gālīl]] (*Juan* 21:2). [[Filippos-l-un-des-Douze|Filippos]] no discute: «*Ven y mira*».
 
 ## Bajo la higuera
 
-Yéshūaʿ lo ve acercarse y dice: «*Aquí está de verdad un hombre de Yisřāʾél, en quien no hay astucia*» (*Juan* 1:47). Nəthanʾél se asombra: ¿de dónde me conoces? «*Antes de que Filippos te llamara, cuando estabas bajo la higuera, te vi*» (*Juan* 1:48).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo ve acercarse y dice: «*Aquí está de verdad un hombre de [[Yisraʾel|Yisřāʾél]], en quien no hay astucia*» (*Juan* 1:47). Nəthanʾél se asombra: ¿de dónde me conoces? «*Antes de que [[Filippos-l-un-des-Douze|Filippos]] te llamara, cuando estabas bajo la higuera, te vi*» (*Juan* 1:48).
 
-No se sabe qué había pasado bajo esa higuera. Pero esas palabras le bastan a Nəthanʾél: «*Rabbi, tú eres el hijo de Dios, tú eres el **mèlèkh** de Yisřāʾél*», su rey (*Juan* 1:49). Yéshūaʿ le promete que verá cosas aún más grandes.
+No se sabe qué había pasado bajo esa higuera. Pero esas palabras le bastan a Nəthanʾél: «*Rabbi, tú eres el hijo de Dios, tú eres el **mèlèkh** de [[Yisraʾel|Yisřāʾél]]*», su rey (*Juan* 1:49). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le promete que verá cosas aún más grandes.
 
 ## A la orilla del lago
 
-Se lo vuelve a encontrar al final del libro. Yéshūaʿ ha muerto, y luego se ha mostrado vivo. Nəthanʾél pasa una noche pescando con [[Kefaʾ|Kéfāʾ]], [[Toma|Tōmāʾ]] y otros cuatro. No pescan nada. Por la mañana, Yéshūaʿ los espera en la orilla (*Juan* 21:2-4).
+Se lo vuelve a encontrar al final del libro. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ha muerto, y luego se ha mostrado vivo. Nəthanʾél pasa una noche pescando con [[Kefaʾ|Kéfāʾ]], [[Toma|Toma]] y otros cuatro. No pescan nada. Por la mañana, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] los espera en la orilla (*Juan* 21:2-4).
 
 Su nombre no está en ninguna lista de los Doce. Solo *Juan* habla de él.
 

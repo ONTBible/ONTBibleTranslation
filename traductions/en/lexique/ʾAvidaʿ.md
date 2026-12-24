@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīdāʿ* / אֲבִידָע). The name means “my father has known”, from *ʾāv*, father, and *yādaʿ*, to know.
 
@@ -16,7 +16,7 @@
 
 ʾĂvīdāʿ is the fourth son of [[Midyan|Midyān]]. The fifth is called [[ʾEldaʿah|ʾÈldāʿāh]] (*Genesis* 25:4). To the ear, the two names answer one another: *dāʿ* is heard in both. One begins with “my father”, the other with **ʾÉl**.
 
-Their grandmother is [[Qeturah|Qətūřāh]], and their grandfather ʾAvřāhām. The Bible says nothing else about ʾĂvīdāʿ.
+Their grandmother is [[Qeturah|Qətūřāh]], and their grandfather [[ʾAvraham|ʾAvřāhām]]. The Bible says nothing else about ʾĂvīdāʿ.
 
 ## See also
 

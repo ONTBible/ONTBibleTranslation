@@ -7,9 +7,9 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Yōshāfāt* / יוֹשָׁפָט) significa «**YHWH** ha juzgado». Es la forma corta de Yəhōshāfāt, el nombre de un **mèlèkh**, un rey, de Yəhūdāh.
+(*Yōshāfāt* / יוֹשָׁפָט) significa «**YHWH** ha juzgado». Es la forma corta de [[Yehoshafat|Yəhōshāfāt]], el nombre de un **mèlèkh**, un rey, de [[Yehudah|Yəhūdāh]].
 
 ## En el ruido de la fiesta
 

@@ -9,7 +9,7 @@
 - *ʾ*: written, but not heard here.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Bizzəthāʾ* / בִּזְּתָא). It is a name from Persia. We do not know what it means.
 
@@ -17,7 +17,7 @@
 
 Bizzəthāʾ comes right after [[Mehuman|Məhūmān]] in the list of the seven men “*who serve before the king*” (*Esther* 1:10). Their work is to be there, within call.
 
-King ʾĂḥashwéřōsh orders them to go and fetch Queen Washtī. He could have sent a single messenger. He sends seven, all of them named, for a woman who is in the same palace. She does not go with them.
+King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] orders them to go and fetch Queen [[Washti|Washtī]]. He could have sent a single messenger. He sends seven, all of them named, for a woman who is in the same palace. She does not go with them.
 
 ## How we know this
 

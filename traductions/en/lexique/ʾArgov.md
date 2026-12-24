@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*ʾAřgov* / אַרְגֹּב). We do not know what this name means. It is also the name of a region of Bāshān, east of the Yařdén (*Deuteronomy* 3:14).
+(*ʾAřgov* / אַרְגֹּב). We do not know what this name means. It is also the name of a region of [[Bashan|Bāshān]], east of the [[Yarden|Yařdén]] (*Deuteronomy* 3:14).
 
 ## A name in a plot
 
-[[Peqaḥ|Pèqaḥ]], an officer, kills the **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] in his palace in Shoməřōn. Fifty men from Gilʿād are with him. In the middle of the sentence stand two names, ʾAřgov and [[ʾAryeh|ʾAřyéh]] (*2 Kings* 15:25).
+[[Peqaḥ|Pèqaḥ]], an officer, kills the **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] in his palace in [[Shomron|Shoməřōn]]. Fifty men from [[Gilʿad|Gilʿād]] are with him. In the middle of the sentence stand two names, ʾAřgov and [[ʾAryeh|ʾAřyéh]] (*2 Kings* 15:25).
 
-The Hebrew does not state their role clearly. They may be two men loyal to the **mèlèkh**, killed with him. They may also be two accomplices of Pèqaḥ. Since ʾAřgov is a place name elsewhere, some even think that no person is meant here.
+The Hebrew does not state their role clearly. They may be two men loyal to the **mèlèkh**, killed with him. They may also be two accomplices of [[Peqaḥ|Pèqaḥ]]. Since ʾAřgov is a place name elsewhere, some even think that no person is meant here.
 
 ## How we know this
 

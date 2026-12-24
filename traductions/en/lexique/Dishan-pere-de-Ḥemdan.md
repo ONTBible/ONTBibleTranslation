@@ -7,21 +7,21 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Dīshān* / דִּישָׁן). This is how *Genesis* 36:26 writes it. Everywhere else, his name is Dīshōn. This word is also the name of an animal, a kind of antelope (*Deuteronomy* 14:5).
+(*Dīshān* / דִּישָׁן). This is how *Genesis* 36:26 writes it. Everywhere else, his name is [[Dishon|Dīshōn]]. This word is also the name of an animal, a kind of antelope (*Deuteronomy* 14:5).
 
 ## The fifth son of Séʿīř
 
-He is one of the seven sons of [[Seʿir|Séʿīř]] the Ḥořī, and an *ʾallūf*, a clan chief (*Genesis* 36:21 and 36:30). The Ḥořī are the people who lived in the mountain of Séʿīř before ʿÉsāw.
+He is one of the seven sons of [[Seʿir|Séʿīř]] the [[Ḥorim|Ḥořī]], and an *ʾallūf*, a clan chief (*Genesis* 36:21 and 36:30). The [[Ḥorim|Ḥořī]] are the people who lived in the mountain of [[Seʿir|Séʿīř]] before [[ʿEsaw|ʿÉsāw]].
 
 His youngest brother is called [[Dishan-pere-de-ʿUts|Dīshān]]. The two names are so much alike that the lists sometimes exchange them.
 
 ## Which one had these four sons?
 
-*Genesis* 36:26 gives him four sons: [[Ḥemdan|Ḥèmdān]], ʾÈshbān, Yithřān and Kəřān.
+*Genesis* 36:26 gives him four sons: [[Ḥemdan|Ḥèmdān]], [[ʾEshban|ʾÈshbān]], [[Yitran-fils-de-Dishan|Yithřān]] and [[Keran|Kəřān]].
 
-But there is yet another [[Dishon|Dīshōn]], his great-nephew, son of [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. The verse just before has named him. In *1 Chronicles* 1:41, the two phrases follow each other: “*Sons of ʿĂnāh: Dīshōn. Sons of Dīshōn: Ḥamřān…*”. So one could understand that these four boys are the children of the great-nephew.
+But there is yet another [[Dishon|Dīshōn]], his great-nephew, son of [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. The verse just before has named him. In *1 Chronicles* 1:41, the two phrases follow each other: “*Sons of [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]: [[Dishon|Dīshōn]]. Sons of [[Dishon|Dīshōn]]: [[Ḥemdan|Ḥamřān]]…*”. So one could understand that these four boys are the children of the great-nephew.
 
 As the list follows the order of the seven brothers, they are usually given to the fifth. The text does not say.
 

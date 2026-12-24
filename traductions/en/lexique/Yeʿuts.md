@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿūts* / יְעוּץ). The name perhaps comes from a verb that means “to take counsel”.
 
 ## The fifth son
 
-[[Ḥodesh|Ḥodèsh]] has seven sons. Four are named in one verse, three in the next. Yəʿūts opens the second line (*1 Chronicles* 8:10). It ends with these words: “*these are his sons, heads of families*”. So each of the seven is at the head of a house, with his children and his people. His father, [[Shaḥarayim|Shaḥăřayim]], is of the tribe of Binyāmin and lives in the land of Mōʾāv.
+[[Ḥodesh|Ḥodèsh]] has seven sons. Four are named in one verse, three in the next. Yəʿūts opens the second line (*1 Chronicles* 8:10). It ends with these words: “*these are his sons, heads of families*”. So each of the seven is at the head of a house, with his children and his people. His father, [[Shaḥarayim|Shaḥăřayim]], is of the tribe of [[Binyamin|Binyāmin]] and lives in the land of [[Moʾav|Mōʾāv]].
 
 ## See also
 

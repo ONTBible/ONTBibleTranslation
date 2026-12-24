@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*Pəřizzī* / פְּרִזִּי). En él se oye *pəřāzī* (פְּרָזִי), ==el de las aldeas abiertas==. *Deuteronomio* 3:5 opone las ciudades «*fortificadas, con una alta muralla, puertas y una barra*» y las ciudades del *pəřāzī*, que no tienen nada de todo eso.
 
@@ -16,11 +16,11 @@ El Pəřizzī sería entonces el hombre de los caseríos, el que duerme sin mura
 
 ## Los que ya estaban allí
 
-Los pastores de [[ʾAvřām]] y los de [[Lōt]] se disputan los pastos. Y la frase se interrumpe: «*el Kənaʿănī y el Pəřizzī habitaban entonces en el país*» (*Génesis* 13:7).
+Los pastores de [[ʾAvřām]] y los de [[Lōt]] se disputan los pastos. Y la frase se interrumpe: «*el [[Kenaʿani|Kənaʿănī]] y el Pəřizzī habitaban entonces en el país*» (*Génesis* 13:7).
 
 ¿Por qué decirlo aquí? El texto no lo explica. Se puede entender de dos maneras. ==La tierra ya está ocupada==, así que no hay bastante sitio. O bien: ==hay gente mirando==, y la disputa de dos hermanos ocurre delante de testigos. [[ʾAvřām]] responde enseguida: «*que no haya disputa entre tú y yo, porque somos hermanos*» (*Génesis* 13:8).
 
-Una generación tras otra, la mirada de los vecinos cuenta. Cuando sus hijos han masacrado a los hombres de Shəkhèm, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tiembla ante «*el Kənaʿănī y el Pəřizzī*»: somos pocos, se van a juntar contra nosotros (*Génesis* 34:30).
+Una generación tras otra, la mirada de los vecinos cuenta. Cuando sus hijos han masacrado a los hombres de [[Shekhem|Shəkhèm]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tiembla ante «*el [[Kenaʿani|Kənaʿănī]] y el Pəřizzī*»: somos pocos, se van a juntar contra nosotros (*Génesis* 34:30).
 
 ## Un nombre en las listas
 

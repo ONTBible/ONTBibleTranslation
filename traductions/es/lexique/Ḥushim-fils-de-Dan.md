@@ -9,25 +9,25 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥushīm* / חֻשִׁים). No se sabe qué significa este nombre. Tiene la forma de un plural, como si nombrara a un grupo.
 
 ## Un solo hijo
 
-La lista de la partida hacia Mitsřayim dice: «*Y los hijos de Dān: Ḥushīm*» (*Génesis* 46:23). Anuncia hijos, y solo nombra a uno. [[Dan|Dān]] es así, de los hermanos, el que tiene la familia más pequeña, mientras que Binyāmin tiene diez hijos.
+La lista de la partida hacia [[Mitsrayim|Mitsřayim]] dice: «*Y los hijos de [[Dan-fils-de-Yaʿaqov|Dān]]: Ḥushīm*» (*Génesis* 46:23). Anuncia hijos, y solo nombra a uno. [[Dan-fils-de-Yaʿaqov|Dān]] es así, de los hermanos, el que tiene la familia más pequeña, mientras que [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] tiene diez hijos.
 
 ## Una tribu inmensa
 
-A la orilla del Yařdén, el hijo de Dān se llama Shūḥām. Las letras son casi las mismas, en otro orden, y es probablemente el mismo hombre. Sigue habiendo un solo clan (*Números* 26:42).
+A la orilla del [[Yarden|Yařdén]], el hijo de [[Dan-fils-de-Yaʿaqov|Dān]] se llama Shūḥām. Las letras son casi las mismas, en otro orden, y es probablemente el mismo hombre. Sigue habiendo un solo clan (*Números* 26:42).
 
-==Ese clan único cuenta sesenta y cuatro mil cuatrocientos hombres== en edad de combatir (*Números* 26:43). Solo la tribu de Yəhūdāh tiene más.
+==Ese clan único cuenta sesenta y cuatro mil cuatrocientos hombres== en edad de combatir (*Números* 26:43). Solo la tribu de [[Yehudah|Yəhūdāh]] tiene más.
 
-*1 Crónicas* 7:12 nombra a otro Ḥushim, «*hijo de ʾAḥéř*», en medio de la gente de Binyāmin. *ʾAḥéř* significa «otro». Algunos se han preguntado si la palabra no escondía a Dān, a quien ese capítulo olvida nombrar.
+*1 Crónicas* 7:12 nombra a otro [[Ḥushim-fils-d-ʾAḥer|Ḥushim]], «*hijo de [[ʾAḥer|ʾAḥéř]]*», en medio de la gente de [[Binyamin|Binyāmin]]. *ʾAḥéř* significa «otro». Algunos se han preguntado si la palabra no escondía a [[Dan|Dān]], a quien ese capítulo olvida nombrar.
 
 ## Ver también
 
-Su casa: [[Dan|Dān]], su padre.
+Su casa: [[Dan-fils-de-Yaʿaqov|Dān]], su padre.
 
 ## El mismo nombre
 

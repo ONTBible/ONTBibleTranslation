@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōshāfāt* / יוֹשָׁפָט) means “**YHWH** has judged”. *Yō* is a short form of **YHWH**.
 
 ## Where does the Mithnī come from?
 
-In the list of Dāwid's men, Yōshāfāt follows [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]. He is “*the Mithnī*” (*1 Chronicles* 11:43). The word points to a place or a clan, but it appears nowhere else. No map can locate it.
+In the list of [[Dawid|Dāwid]]'s men, Yōshāfāt follows [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]. He is “*the Mithnī*” (*1 Chronicles* 11:43). The word points to a place or a clan, but it appears nowhere else. No map can locate it.
 
-Later, a **mèlèkh**, a king of Yəhūdāh, will bear almost the same name, with one more syllable: [[Yehoshafat|Yəhōshāfāt]]. The fighter, for his part, has only this half verse.
+Later, a **mèlèkh**, a king of [[Yehudah|Yəhūdāh]], will bear almost the same name, with one more syllable: [[Yehoshafat|Yəhōshāfāt]]. The fighter, for his part, has only this half verse.
 
 ## The same name
 

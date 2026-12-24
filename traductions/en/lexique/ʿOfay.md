@@ -6,13 +6,13 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʿŌfay* / עוֹפַי) makes one think of *ʿōf*, “bird”. The scribes noted that it should be read differently: ʿÉfay.
 
 ## The father of several commanders
 
-ʿŌfay comes from Nətofāh, a small town near Béth Lèḥèm. His sons command armed men who stayed in the countryside after the fall of Yəřūshālayim. They come to Mitspāh to see the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jeremiah* 40:8).
+ʿŌfay comes from [[Netofah|Nətofāh]], a small town near [[Beit-Leḥem|Béth Lèḥèm]]. His sons command armed men who stayed in the countryside after the fall of [[Yerushalayim|Yəřūshālayim]]. They come to [[Mitspah|Mitspāh]] to see the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jeremiah* 40:8).
 
 The text does not say their names, or how many they were. *2 Kings* 25:23 tells of the same visit without mentioning ʿŌfay.
 

@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʿÉřān* / עֵרָן). No se sabe qué significa este nombre.
 
@@ -16,7 +16,7 @@
 
 En el recuento de las tribus, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] tiene tres hijos, y por tanto tres familias. La lista añade una cuarta, en la generación siguiente: la de ʿÉřān, hijo de [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]] (*Números* 26:36).
 
-ʿÉřān es el bisnieto de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Solo se lo nombra en ese versículo. *1 Crónicas* 7:20, que enumera también a los descendientes de Shūthèlaḥ, no habla de él.
+ʿÉřān es el bisnieto de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Solo se lo nombra en ese versículo. *1 Crónicas* 7:20, que enumera también a los descendientes de [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], no habla de él.
 
 ## Ver también
 

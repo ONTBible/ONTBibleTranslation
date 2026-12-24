@@ -8,15 +8,15 @@
 - *be*: una *e* brevísima, casi comida.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
-(*Yishbō Bənov* / יִשְׁבּוֹ בְּנֹב). Se puede leer ahí «su morada está en Nov». ¿Es de verdad un nombre de hombre? Algunos lo dudan.
+(*Yishbō Bənov* / יִשְׁבּוֹ בְּנֹב). Se puede leer ahí «su morada está en [[Nov]]». ¿Es de verdad un nombre de hombre? Algunos lo dudan.
 
 ## El día en que Dāwid estaba cansado
 
-La guerra contra los Pəlishtīm ha vuelto a empezar. [[Dawid|Dāwid]] combate y se agota. Yishbō, un descendiente de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], quiere derribarlo. La punta de su lanza pesa trescientas pesas de bronce, y lleva un arma nueva (*2 Samuel* 21:16).
+La guerra contra los [[Pelishtim|Pəlishtīm]] ha vuelto a empezar. [[Dawid|Dāwid]] combate y se agota. Yishbō, un descendiente de [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], quiere derribarlo. La punta de su lanza pesa trescientas pesas de bronce, y lleva un arma nueva (*2 Samuel* 21:16).
 
-[[ʾAvishay|ʾĂvīshay]] llega en ayuda del rey y mata al hombre. Los soldados hacen entonces jurar a Dāwid que no vendrá más al combate: «*No apagarás la lámpara de Yisřāʾél*» (*2 Samuel* 21:17).
+[[ʾAvishay|ʾĂvīshay]] llega en ayuda del rey y mata al hombre. Los soldados hacen entonces jurar a [[Dawid|Dāwid]] que no vendrá más al combate: «*No apagarás la lámpara de [[Yisraʾel|Yisřāʾél]]*» (*2 Samuel* 21:17).
 
 ## Ver también
 

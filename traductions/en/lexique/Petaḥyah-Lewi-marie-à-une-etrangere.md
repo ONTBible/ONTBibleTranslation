@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pəthaḥyāh* / פְּתַחְיָה) means “Yāh has opened”, from *pāthaḥ*, to open. Yāh is a short form of **YHWH**.
 
 ## Perhaps on the platform, later
 
-Pəthaḥyāh is a man of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]]. ʿÈzřāʾ's inquiry finds him married to a foreign woman. He is named between [[Qelayah|Qélāyāh]] and [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Ezra* 10:23).
+Pəthaḥyāh is a man of the tribe of [[Lewi|Léwī]]. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s inquiry finds him married to a foreign woman. He is named between [[Qelayah|Qélāyāh]] and [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Ezra* 10:23).
 
-In the time of Nəḥèmyāh, the people fast and admit their faults. A [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]], also a Léwī, is one of those who call them to stand up and bless God (*Nehemiah* 9:5). It may be the same man.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the people fast and admit their faults. A [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]], also a [[Lewi|Léwī]], is one of those who call them to stand up and bless God (*Nehemiah* 9:5). It may be the same man.
 
 ## The same name
 

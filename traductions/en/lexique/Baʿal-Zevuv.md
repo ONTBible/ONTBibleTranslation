@@ -9,7 +9,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Baʿal Zəvūv* / בַּעַל זְבוּב) — Beelzebub. *Baʿal*, the master; *zəvūv* (זְבוּב), ==the fly== — the word of the “flies of death” that spoil the perfumer's oil (*Ecclesiastes* 10:1). ==The master of flies.== The Septuagint translates the second word and writes “Baʿal-fly”.
 
@@ -18,7 +18,7 @@ What the name meant is ==debated==, and the ONT does not decide:
 - ==a real title==: a god whom his worshipers called this, without mockery. We then do not know what the fly said of him;
 - ==a mockery==: in the language of Ugarit, *zbl* means “prince”. Changing one letter turns the prince into a fly. The form [[Baʿal-Zevul|Baʿal-Zəvūl]] of the *Bəsōřōth* would then keep the title from before the mockery.
 
-The text does not say which it means. At ʿÈqřōn itself, a jar shard of the 7th century BCE has been found, dedicated “to Baʿal and to Padi”, the king of the city. So a Baʿal was indeed served there; the shard says nothing of flies.
+The text does not say which it means. At [[ʿEqron|ʿÈqřōn]] itself, a jar shard of the 7th century BCE has been found, dedicated “to [[Baʿal]] and to Padi”, the king of the city. So a [[Baʿal]] was indeed served there; the shard says nothing of flies.
 
 ## What the text does with it
 

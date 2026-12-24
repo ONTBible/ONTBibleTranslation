@@ -11,13 +11,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yūshav Ḥèsèd* / יוּשַׁב חֶסֶד). The name is made of two words: “**ḥèsèd** will be given back”. **ḥèsèd** is faithful kindness, the kind that keeps its word.
 
 ## A sentence for a name
 
-Almost all the names in the list are a single word. This one is a short sentence. Yūshav comes from the verb to come back, *shūv*, the one also used for captives who return home. Now the child's father, [[Zerubbavel|Zəřubbāvèl]], is the very man who led the return from Bāvèl. The text does not make this connection itself. Yūshav Ḥèsèd is the last named of his sons (*1 Chronicles* 3:20).
+Almost all the names in the list are a single word. This one is a short sentence. Yūshav comes from the verb to come back, *shūv*, the one also used for captives who return home. Now the child's father, [[Zerubbavel|Zəřubbāvèl]], is the very man who led the return from [[Bavel|Bāvèl]]. The text does not make this connection itself. Yūshav Ḥèsèd is the last named of his sons (*1 Chronicles* 3:20).
 
 ## See also
 

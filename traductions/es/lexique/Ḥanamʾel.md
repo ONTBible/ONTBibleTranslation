@@ -8,19 +8,19 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Ḥănamʾél* / חֲנַמְאֵל). No se sabe qué significa este nombre. Solo se reconoce, al final, la palabra **ʾÉl**.
 
 ## Un campo en venta en plena guerra
 
-El ejército de Bāvèl rodea Yəřūshālayim. [[Yirmeyahu|Yiřməyāhū]] está encerrado en el patio de la guardia. **YHWH** lo avisa: tu primo va a venir a ofrecerte su campo.
+El ejército de [[Bavel|Bāvèl]] rodea [[Yerushalayim|Yəřūshālayim]]. [[Yirmeyahu|Yiřməyāhū]] está encerrado en el patio de la guardia. **YHWH** lo avisa: tu primo va a venir a ofrecerte su campo.
 
-Ḥănamʾél llega, en efecto. Tiene una tierra en ʿĂnāthōth, el pueblo de la familia, en el país de Binyāmin. Cuando un hombre debe vender, su pariente más cercano tiene derecho a rescatar, para que la tierra se quede en la familia. «*Compra mi campo, te lo ruego*» (*Jeremías* 32:8).
+Ḥănamʾél llega, en efecto. Tiene una tierra en [[ʿAnatot|ʿĂnāthōth]], el pueblo de la familia, en el país de [[Binyamin|Binyāmin]]. Cuando un hombre debe vender, su pariente más cercano tiene derecho a rescatar, para que la tierra se quede en la familia. «*Compra mi campo, te lo ruego*» (*Jeremías* 32:8).
 
 ## Diecisiete piezas de plata
 
-Yiřməyāhū pesa la plata, diecisiete siclos. Escribe el documento, lo sella y toma testigos. Ḥănamʾél está allí cuando entrega el documento a [[Barukh|Bāřūkh]], que debe guardarlo en una vasija de barro.
+[[Yirmeyahu|Yiřməyāhū]] pesa la plata, diecisiete siclos. Escribe el documento, lo sella y toma testigos. Ḥănamʾél está allí cuando entrega el documento a [[Barukh|Bāřūkh]], que debe guardarlo en una vasija de barro.
 
 La compra parece absurda: el enemigo va a tomarlo todo. Ahí está su sentido. «*Todavía se comprarán casas, campos y viñas en este país*» (*Jeremías* 32:15).
 

@@ -10,7 +10,7 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tsidqiyyāhū* / צִדְקִיָּהוּ) means “my justice is **YHWH**”.
 
@@ -18,7 +18,7 @@
 
 On a day of fasting, Tsidqiyyāhū is sitting in the palace with the other **sāřīm**, the high officials. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] comes in and repeats to them what [[Barukh|Bāřūkh]] has just read (*Jeremiah* 36:12).
 
-They send for the reader and his scroll, and they become afraid. Then three of them beg the **mèlèkh** not to burn it. The name of Tsidqiyyāhū is not in this list. The future **mèlèkh** of Yəhūdāh will bear the same name, but he is another man.
+They send for the reader and his scroll, and they become afraid. Then three of them beg the **mèlèkh** not to burn it. The name of Tsidqiyyāhū is not in this list. The future **mèlèkh** of [[Yehudah|Yəhūdāh]] will bear the same name, but he is another man.
 
 ## See also
 

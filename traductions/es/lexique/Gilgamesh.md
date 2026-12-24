@@ -7,9 +7,9 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
-(*Gilgamesh* / גלגמיש) — el nombre de un rey al que cantó toda Mesopotamia. Reina en [[ʾErekh|ʾÈřèkh]], la ciudad que el *Génesis* nombra junto con Bāvèl (Génesis 10:10).
+(*Gilgamesh* / גלגמיש) — el nombre de un rey al que cantó toda Mesopotamia. Reina en [[ʾErekh|ʾÈřèkh]], la ciudad que el *Génesis* nombra junto con [[Bavel|Bāvèl]] (Génesis 10:10).
 
 Esto es lo que cuenta su epopeya. Hace construir la gran muralla, y la ciudad gime bajo la carga. Parte con su amigo a matar a *Khumbaba*, el guardián del bosque de cedros. Luego el amigo muere. Entonces corre hasta el fin del mundo a preguntar cómo se escapa de la muerte. Le indican una planta que devuelve la juventud. ==La encuentra, y enseguida se la arrebatan.==
 

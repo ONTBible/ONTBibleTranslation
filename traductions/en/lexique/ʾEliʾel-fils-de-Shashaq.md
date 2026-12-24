@@ -6,13 +6,13 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל). The name means “my God is **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## The same name, two verses later
 
-The sons of Shimʿī have just been listed, and [[ʾEliʾel-fils-de-Shimʿi|one of them]] was called ʾĔlīʾél (*1 Chronicles* 8:20). The list moves on to the family of [[Shashaq|Shāshāq]]. His third son bears this name again (*1 Chronicles* 8:22). The two men are of Binyāmin, and their families live in the same city, Yəřūshālayim. Only their fathers' names tell them apart.
+The sons of [[Shimʿi-pere-de-Yaqim|Shimʿī]] have just been listed, and [[ʾEliʾel-fils-de-Shimʿi|one of them]] was called ʾĔlīʾél (*1 Chronicles* 8:20). The list moves on to the family of [[Shashaq|Shāshāq]]. His third son bears this name again (*1 Chronicles* 8:22). The two men are of [[Binyamin|Binyāmin]], and their families live in the same city, Yəřūshālayim. Only their fathers' names tell them apart.
 
 ## See also
 

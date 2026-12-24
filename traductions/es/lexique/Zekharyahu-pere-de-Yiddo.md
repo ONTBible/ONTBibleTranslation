@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. *Yāhū* es una forma corta de **YHWH**.
 
 ## Un hombre de Gilʿād
 
-Este Zəkhařyāhū es de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]], en la mitad que vive en Gilʿād, al oriente del Yařdén. Su hijo [[Yiddo-fils-de-Zekharyahu|Yiddō]] es el jefe de ella (*1 Crónicas* 27:21). Cerca de treinta hombres llevan este nombre en la Biblia. Muchos son gente de Léwī o **kohănīm**, que sirven en el santuario. Este no es ni lo uno ni lo otro.
+Este Zəkhařyāhū es de la tribu de [[Menashsheh|Mənashshèh]], en la mitad que vive en [[Gilʿad|Gilʿād]], al oriente del [[Yarden|Yařdén]]. Su hijo [[Yiddo-fils-de-Zekharyahu|Yiddō]] es el jefe de ella (*1 Crónicas* 27:21). Cerca de treinta hombres llevan este nombre en la Biblia. Muchos son gente de [[Lewi|Léwī]] o **kohănīm**, que sirven en el santuario. Este no es ni lo uno ni lo otro.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Maḥath* / מַחַת): no se sabe qué significa este nombre.
 
 ## Quizá ya visto
 
-Al comienzo del reinado, un [[Maḥat-fils-de-ʿAmasay|Maḥath]], hijo de ʿĂmāsay, se levantó el primero para limpiar el Templo (*2 Crónicas* 29:12). Cuando llegan los dones, se nombra a un Maḥath entre los diez vigilantes de los almacenes. Es el penúltimo (*2 Crónicas* 31:13). El rey y el lugar son los mismos, el nombre es raro: es quizá el mismo hombre. Pero este segundo versículo no da su padre.
+Al comienzo del reinado, un [[Maḥat-fils-de-ʿAmasay|Maḥath]], hijo de [[ʿAmasay-pere-de-Maḥat|ʿĂmāsay]], se levantó el primero para limpiar el Templo (*2 Crónicas* 29:12). Cuando llegan los dones, se nombra a un Maḥath entre los diez vigilantes de los almacenes. Es el penúltimo (*2 Crónicas* 31:13). El rey y el lugar son los mismos, el nombre es raro: es quizá el mismo hombre. Pero este segundo versículo no da su padre.
 
 ## El mismo nombre
 

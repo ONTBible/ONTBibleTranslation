@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן) significa «benévolo». Viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## Tres Ḥānān en un documento
 
-Ḥānān está escrito tres veces entre los que sellan el compromiso. [[Ḥanan-qui-explique-la-torah|El primero]] es un hombre de Léwī (*Nehemías* 10:11 (10:10)). Los otros dos son jefes del pueblo. Este está entre [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]] y [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]] (*Nehemías* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|El otro]] viene cuatro versículos más adelante.
+Ḥānān está escrito tres veces entre los que sellan el compromiso. [[Ḥanan-qui-explique-la-torah|El primero]] es un hombre de [[Lewi|Léwī]] (*Nehemías* 10:11 (10:10)). Los otros dos son jefes del pueblo. Este está entre [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]] y [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]] (*Nehemías* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|El otro]] viene cuatro versículos más adelante.
 
 No se sabe ni de quién es hijo ni qué familia dirige.
 

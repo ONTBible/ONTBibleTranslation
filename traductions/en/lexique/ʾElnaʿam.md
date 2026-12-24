@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlnāʿam* / אֶלְנָעַם) means “God is sweetness”. *Noʿam*, in Hebrew, is what is pleasant, what does good.
 
 ## The same root as Noʿŏmī
 
-A woman of Béth Lèḥèm has a name drawn from the same word: [[Naʿomi|Noʿŏmī]], Řūth's mother-in-law. Back in her country without a husband and without sons, she no longer wants to be called that (*Ruth* 1:20).
+A woman of [[Beit-Leḥem|Béth Lèḥèm]] has a name drawn from the same word: [[Naʿomi|Noʿŏmī]], [[Rut|Řūth]]'s mother-in-law. Back in her country without a husband and without sons, she no longer wants to be called that (*Ruth* 1:20).
 
-ʾÈlnāʿam has two sons, [[Yerivay|Yəřīvay]] and [[Yoshawyah|Yōshawyāh]]. They are among Dāwid's strong men (*1 Chronicles* 11:46). It is through them that the father's name has reached us.
+ʾÈlnāʿam has two sons, [[Yerivay|Yəřīvay]] and [[Yoshawyah|Yōshawyāh]]. They are among [[Dawid|Dāwid]]'s strong men (*1 Chronicles* 11:46). It is through them that the father's name has reached us.
 
 ## See also
 

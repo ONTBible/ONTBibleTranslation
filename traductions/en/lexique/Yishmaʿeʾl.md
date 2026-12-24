@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 From *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==to hear== — and from **ʾÉl**. ==**ʾÉl** hears==. It is a theophoric **shém**, which means a name that carries the name of God. It has also been found in inscriptions from South Arabia. And it is given before the birth: ==the very existence of this child will tell of an act of **YHWH**==.
 
@@ -22,9 +22,9 @@ The story plays this name again twice. [[ʾAvřāhām]] pleads for him, and **ʾ
 
 The **malʾākh** also announces what he will be: ==an onager of a man==, his hand against all and the hand of all against him, and he will dwell ==in the face of all his brothers== (*Genesis* 16:12). The onager is the wild donkey of the desert, the one no one harnesses. The text does not condemn him: it describes a freedom that resists. “In the face of” leaves two readings open: facing them, or against them.
 
-[[ʾAvřāhām]] circumcises him at thirteen, on the very day when he too is circumcised (*Genesis* 17:25-26). And it is with [[Yitsḥāq]] that he will bury his father, in the cave of Makhpélāh (*Genesis* 25:9). The two brothers are there, side by side.
+[[ʾAvřāhām]] circumcises him at thirteen, on the very day when he too is circumcised (*Genesis* 17:25-26). And it is with [[Yitsḥāq]] that he will bury his father, in the cave of [[Makhpelah|Makhpélāh]] (*Genesis* 25:9). The two brothers are there, side by side.
 
-Other men will bear this **shém**. One of them kills Gədalyāhū, the governor left by [[Bāvèl]] (*Jeremiah* 41:2).
+Other men will bear this **shém**. One of them kills [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], the governor left by [[Bāvèl]] (*Jeremiah* 41:2).
 
 ## See also
 

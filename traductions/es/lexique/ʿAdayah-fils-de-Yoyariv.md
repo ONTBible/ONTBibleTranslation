@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה) significa «**YHWH** se ha adornado», como quien se pone una joya.
 
 ## Un antepasado a medio camino
 
-[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], de la tribu de Yəhūdāh, es uno de los jefes que viven en Yəřūshālayim después de la vuelta de Bāvèl. El versículo remonta su familia a lo largo de siete nombres. ʿĂdāyāh es el cuarto partiendo de él (*Nehemías* 11:5). Un [[ʿAdayah-fils-de-Yeroḥam|kohén del mismo nombre]] vive en Yəřūshālayim en esa época y aparece en el mismo capítulo (*Nehemías* 11:12). No es ni la misma tribu ni la misma generación.
+[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], de la tribu de [[Yehudah|Yəhūdāh]], es uno de los jefes que viven en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]]. El versículo remonta su familia a lo largo de siete nombres. ʿĂdāyāh es el cuarto partiendo de él (*Nehemías* 11:5). Un [[ʿAdayah-fils-de-Yeroḥam|kohén del mismo nombre]] vive en [[Yerushalayim|Yəřūshālayim]] en esa época y aparece en el mismo capítulo (*Nehemías* 11:12). No es ni la misma tribu ni la misma generación.
 
 ## Ver también
 

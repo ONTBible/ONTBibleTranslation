@@ -6,15 +6,15 @@
 
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
-(*Zīzāʾ* / זִיזָא). No se sabe qué significa este nombre. Un hijo del **mèlèkh** Řəḥavʿām se llama también [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] (*2 Crónicas* 11:20).
+(*Zīzāʾ* / זִיזָא). No se sabe qué significa este nombre. Un hijo del **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] se llama también [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] (*2 Crónicas* 11:20).
 
 ## El jefe de los cinco antepasados
 
-Zīzāʾ es el último de los trece jefes de Shimʿōn. Es también aquel a quien el texto presenta con más cuidado: detrás de su nombre se leen los de cinco antepasados (*1 Crónicas* 4:37).
+Zīzāʾ es el último de los trece jefes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Es también aquel a quien el texto presenta con más cuidado: detrás de su nombre se leen los de cinco antepasados (*1 Crónicas* 4:37).
 
-En tiempos del **mèlèkh** Ḥizqiyyāhū, estos trece hombres llevan a sus clanes hacia la entrada de Gədoř. Encuentran allí una hierba abundante, derrotan a los habitantes y se quedan en el lugar (*1 Crónicas* 4:39-41).
+En tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], estos trece hombres llevan a sus clanes hacia la entrada de [[Gedor-ville-de-Yehudah|Gədoř]]. Encuentran allí una hierba abundante, derrotan a los habitantes y se quedan en el lugar (*1 Crónicas* 4:39-41).
 
 ## Ver también
 

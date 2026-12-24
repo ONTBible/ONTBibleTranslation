@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת): no se sabe qué significa este nombre.
 
 ## Tercero de tres
 
-[[Mushi|Mūshī]] es un nieto de Léwī. Tiene tres hijos, y el texto se toma el cuidado de contarlos: «*Maḥlī, ʿÉdèř y Yəřémōth, tres*» (*1 Crónicas* 23:23). Yəřémōth es otra manera de escribir el mismo nombre. Sus descendientes forman familias que sirven en el santuario. Cuando Dāwid se hace viejo, los hace contar, uno por uno, a partir de los veinte años. El nombre de Yəřīmōth vuelve en el capítulo siguiente, justo antes del sorteo de los turnos de servicio (*1 Crónicas* 24:30).
+[[Mushi|Mūshī]] es un nieto de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Tiene tres hijos, y el texto se toma el cuidado de contarlos: «[[Maḥli-fils-de-Mushi|Maḥlī]]*, [[ʿEder-fils-de-Mushi|ʿÉdèř]] y Yəřémōth, tres*» (*1 Crónicas* 23:23). Yəřémōth es otra manera de escribir el mismo nombre. Sus descendientes forman familias que sirven en el santuario. Cuando [[Dawid|Dāwid]] se hace viejo, los hace contar, uno por uno, a partir de los veinte años. El nombre de Yəřīmōth vuelve en el capítulo siguiente, justo antes del sorteo de los turnos de servicio (*1 Crónicas* 24:30).
 
 ## Ver también
 

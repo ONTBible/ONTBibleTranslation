@@ -8,27 +8,27 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shèvaʿ* / שֶׁבַע). In Hebrew, *shèvaʿ* means “seven”.
 
 ## A blast of the horn
 
-[[ʾAvshalom|ʾAvshālōm]] is dead and [[Dawid|Dāwid]] is coming back. The tribes are already quarreling around him. Shèvaʿ, a man of Binyāmin whom the text calls a scoundrel, blows the horn: “*We have no share with Dāwid*”. And he calls on everyone to go home, “*to his tents*” (*2 Samuel* 20:1).
+[[ʾAvshalom|ʾAvshālōm]] is dead and [[Dawid|Dāwid]] is coming back. The tribes are already quarreling around him. Shèvaʿ, a man of [[Binyamin|Binyāmin]] whom the text calls a scoundrel, blows the horn: “*We have no share with [[Dawid|Dāwid]]*”. And he calls on everyone to go home, “*to his tents*” (*2 Samuel* 20:1).
 
-The men of [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] follow him. Only those of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] stay loyal to their king.
+The men of [[Yisraʾel|Yisřāʾél]] follow him. Only those of [[Yehudah|Yəhūdāh]] stay loyal to their king.
 
 ## The pursuit
 
-Dāwid is worried. Shèvaʿ can do more harm than ʾAvshālōm, if he finds fortified cities (*2 Samuel* 20:6). He sends his best soldiers after him.
+[[Dawid|Dāwid]] is worried. Shèvaʿ can do more harm than [[ʾAvshalom|ʾAvshālōm]], if he finds fortified cities (*2 Samuel* 20:6). He sends his best soldiers after him.
 
-Shèvaʿ crosses the whole country toward the north and shuts himself up in the city of ʾĀvél Béth Maʿăkhāh. [[Yoʾav|Yōʾāv]] besieges it and has the wall attacked.
+Shèvaʿ crosses the whole country toward the north and shuts himself up in the city of [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. [[Yoʾav|Yōʾāv]] besieges it and has the wall attacked.
 
 ## The woman on the wall
 
-A wise woman calls to Yōʾāv from the city. Why destroy a whole city? Yōʾāv wants only one man, the one who “*raised his hand against the **mèlèkh***”. She answers: “*His head will be thrown to you over the wall*” (*2 Samuel* 20:21).
+A wise woman calls to [[Yoʾav|Yōʾāv]] from the city. Why destroy a whole city? [[Yoʾav|Yōʾāv]] wants only one man, the one who “*raised his hand against the **mèlèkh***”. She answers: “*His head will be thrown to you over the wall*” (*2 Samuel* 20:21).
 
-==She speaks to the people of the city, and they cut off Shèvaʿ's head.== Yōʾāv blows the horn in his turn. Everyone goes home to his tents (*2 Samuel* 20:22).
+==She speaks to the people of the city, and they cut off Shèvaʿ's head.== [[Yoʾav|Yōʾāv]] blows the horn in his turn. Everyone goes home to his tents (*2 Samuel* 20:22).
 
 ## See also
 

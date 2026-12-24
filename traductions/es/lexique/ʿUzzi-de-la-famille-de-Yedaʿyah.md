@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzī* / עֻזִּי) se relaciona con *ʿoz*, la fuerza.
 
 ## Una casa de casi mil hombres
 
-La familia de [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] cuenta con muchos **kohănīm**, los hombres que sirven en el santuario. Eran 973 al volver de Bāvèl (*Esdras* 2:36). Una generación más tarde, en tiempos del gran **kohén** Yōyāqīm, ʿUzzī está a su cabeza (*Nehemías* 12:19).
+La familia de [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]] cuenta con muchos **kohănīm**, los hombres que sirven en el santuario. Eran 973 al volver de [[Bavel|Bāvèl]] (*Esdras* 2:36). Una generación más tarde, en tiempos del gran **kohén** [[Yoyaqim|Yōyāqīm]], ʿUzzī está a su cabeza (*Nehemías* 12:19).
 
-Dos familias de esta lista llevan el nombre de Yədaʿyāh. La de ʿUzzī es la primera. La [[Yedaʿyah-dernier-des-vingt-deux-chefs|segunda]] tiene por jefe a Nəthanʾél, dos versículos más adelante (*Nehemías* 12:21).
+Dos familias de esta lista llevan el nombre de Yədaʿyāh. La de ʿUzzī es la primera. La [[Yedaʿyah-dernier-des-vingt-deux-chefs|segunda]] tiene por jefe a [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], dos versículos más adelante (*Nehemías* 12:21).
 
 ## El mismo nombre
 

@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) significa «don de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Cuatro veces en la misma lista
 
-Cuatro hombres llamados Mattanyāh son anotados por haberse casado con extranjeras, en cuatro familias diferentes (*Esdras* 10:26, 27, 30 y 37). Este es el primero. Es de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], y abre la línea de los suyos. Los otros están en la de [[Mattanyah-de-la-famille-de-Zattuʾ|Zattūʾ]], en la de [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv]] y en la de [[Mattanyah-de-la-seconde-famille-de-Bani|Bānī]]. La lista no da el nombre de los padres. Solo la familia permite saber de qué Mattanyāh se habla.
+Cuatro hombres llamados Mattanyāh son anotados por haberse casado con extranjeras, en cuatro familias diferentes (*Esdras* 10:26, 27, 30 y 37). Este es el primero. Es de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], y abre la línea de los suyos. Los otros están en la de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], en la de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] y en la de [[Mattanyah-de-la-seconde-famille-de-Bani|Bānī]]. La lista no da el nombre de los padres. Solo la familia permite saber de qué Mattanyāh se habla.
 
 ## El mismo nombre
 

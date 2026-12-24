@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא). El nombre significa «él es mi Dios».
 
 ## El que esperaba su turno
 
-[[ʾIyyov|ʾIyyōv]] y sus tres amigos discuten desde hace capítulos. Un cuarto hombre escuchaba, y nadie lo había señalado. ʾĔlīhūʾ se ha callado porque los otros eran mayores que él. Cuando los amigos se callan, estalla. Está encolerizado contra ʾIyyōv, que se cree más justo que Dios. Está encolerizado contra los amigos, que lo han condenado sin encontrar respuesta (*Job* 32:2-3).
+[[ʾIyyov|ʾIyyōv]] y sus tres amigos discuten desde hace capítulos. Un cuarto hombre escuchaba, y nadie lo había señalado. ʾĔlīhūʾ se ha callado porque los otros eran mayores que él. Cuando los amigos se callan, estalla. Está encolerizado contra [[ʾIyyov|ʾIyyōv]], que se cree más justo que Dios. Está encolerizado contra los amigos, que lo han condenado sin encontrar respuesta (*Job* 32:2-3).
 
 ## Un odre a punto de reventar
 
@@ -24,7 +24,7 @@ Habla durante seis capítulos, retomando varias veces el aliento (*Job* 34:1, 35
 
 ## Nadie le responde
 
-ʾIyyōv no replica. **YHWH** habla después, desde en medio de la tempestad, y es a ʾIyyōv a quien se dirige. Al final, reprende a los tres amigos. A ʾĔlīhūʾ no se lo reprende ni se lo aprueba: el libro ya no lo nombra.
+[[ʾIyyov|ʾIyyōv]] no replica. **YHWH** habla después, desde en medio de la tempestad, y es a [[ʾIyyov|ʾIyyōv]] a quien se dirige. Al final, reprende a los tres amigos. A ʾĔlīhūʾ no se lo reprende ni se lo aprueba: el libro ya no lo nombra.
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿād* / אֶלְעָד). El nombre significa «Dios ha dado testimonio».
 
 ## Muerto por unos rebaños
 
-Gath es una ciudad de los Pəlishtīm. Unos hombres de allí, «*los que habían nacido en el país*», matan a ʾÈlʿād y a [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] (*1 Crónicas* 7:21).
+[[Gat|Gath]] es una ciudad de los [[Pelishtim|Pəlishtīm]]. Unos hombres de allí, «*los que habían nacido en el país*», matan a ʾÈlʿād y a [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] (*1 Crónicas* 7:21).
 
-«*Porque habían bajado a tomar sus rebaños*», dice el texto. ¿Venían los dos hombres a robar el ganado de Gath? ¿O venía la gente de Gath a robar el de ellos? La frase permite las dos cosas. Su padre [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] los llora mucho tiempo, y sus hermanos vienen a consolarlo (*1 Crónicas* 7:22).
+«*Porque habían bajado a tomar sus rebaños*», dice el texto. ¿Venían los dos hombres a robar el ganado de [[Gat|Gath]]? ¿O venía la gente de [[Gat|Gath]] a robar el de ellos? La frase permite las dos cosas. Su padre [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] los llora mucho tiempo, y sus hermanos vienen a consolarlo (*1 Crónicas* 7:22).
 
 ## Ver también
 

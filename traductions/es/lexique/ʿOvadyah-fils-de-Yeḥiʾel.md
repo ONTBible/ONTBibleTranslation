@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) significa «servidor de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## A la cabeza de doscientos dieciocho hombres
 
-ʿOvadyāh, hijo de [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]], es uno de los jefes de familia que ʿÈzřāʾ reúne en Bāvèl para volver a subir a Yəřūshālayim. Conduce a la familia de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]: doscientos dieciocho hombres (*Esdras* 8:9).
+ʿOvadyāh, hijo de [[Yeḥiʾel-pere-de-ʿOvadyah|Yəḥīʾél]], es uno de los jefes de familia que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reúne en [[Bavel|Bāvèl]] para volver a subir a [[Yerushalayim|Yəřūshālayim]]. Conduce a la familia de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]: doscientos dieciocho hombres (*Esdras* 8:9).
 
-Un solo grupo es más grande que el suyo, el de Shəkhanyāh, que cuenta con trescientos. Entre los dos, son más de un tercio de los hombres de la lista.
+Un solo grupo es más grande que el suyo, el de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], que cuenta con trescientos. Entre los dos, son más de un tercio de los hombres de la lista.
 
 ## Ver también
 

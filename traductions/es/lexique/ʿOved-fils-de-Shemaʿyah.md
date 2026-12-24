@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿŌvéd* / עוֹבֵד) significa «el que sirve», el que rinde culto a Dios.
 
 ## El nombre del abuelo
 
-El abuelo se llama [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. El nieto lleva la primera mitad de ese nombre. Es el tercer hijo nombrado de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Crónicas* 26:7). ʿŌvéd y sus hermanos no son simples guardias: el versículo anterior dice que los hijos de Shəmaʿyāh dirigen la casa de su padre (*1 Crónicas* 26:6). Su servicio es guardar las puertas de la casa de **YHWH**.
+El abuelo se llama [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. El nieto lleva la primera mitad de ese nombre. Es el tercer hijo nombrado de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Crónicas* 26:7). ʿŌvéd y sus hermanos no son simples guardias: el versículo anterior dice que los hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] dirigen la casa de su padre (*1 Crónicas* 26:6). Su servicio es guardar las puertas de la casa de **YHWH**.
 
 ## Ver también
 

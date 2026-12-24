@@ -7,7 +7,7 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Tūvāl* / תּוּבָל) es un pueblo de las montañas de Anatolia, en la Turquía de hoy. Los reyes asirios lo llaman *Tabal* y le hacen la guerra durante siglos, en las alturas del Tauro. En 705 antes de nuestra era, el rey Sargón II pierde allí la vida.
 
@@ -17,7 +17,7 @@ Más tarde, el historiador griego Heródoto conoce a unos *Tibarenos*, que pagan
 
 Tūvāl y [[Meshekh|Mèshèkh]] van casi siempre de dos en dos: en la tabla de los pueblos (*Génesis* 10:2), y luego en *Yəḥèzqéʾl*. Y Heródoto, que era griego, nombra también a los moscos y a los tibarenos uno al lado del otro. ==El texto hebreo y el historiador griego vieron a los mismos vecinos.==
 
-*Ezequiel* 27:13 los muestra en el mercado de Tsoř, con [[Yawan|Yāwān]]. Allí cambian objetos de bronce, y seres humanos: el texto dice *nèfèsh ʾādām*, «una **nèfèsh** de **ʾādām**». En 32:26 están acostados entre los muertos, ellos que hacían temblar a los vivos. En 38:2 marchan detrás de Gōg.
+*Ezequiel* 27:13 los muestra en el mercado de [[Tsor|Tsoř]], con [[Yawan|Yāwān]]. Allí cambian objetos de bronce, y seres humanos: el texto dice *nèfèsh ʾādām*, «una **nèfèsh** de **ʾādām**». En 32:26 están acostados entre los muertos, ellos que hacían temblar a los vivos. En 38:2 marchan detrás de [[Gog-du-pays-de-Magog|Gōg]].
 
 Una vez, Tūvāl aparece sin su compañero: *Isaías* 66:19 lo nombra con [[Yawan|Yāwān]], entre los lejanos a quienes se anunciará la **kāvōd** de **YHWH**.
 

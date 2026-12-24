@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Arkhelaos* / Ἀρχέλαος). Es un nombre griego: *arkhō*, mandar, y *laos*, el pueblo. Significa «el que manda al pueblo».
 
 ## El hijo que da miedo
 
-[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], que había querido matar al niño Yéshūaʿ, ha muerto. [[Yosef-epoux-de-Miryam|Yōséf]] vuelve, pues, de Mitsřayim con el niño y su madre. En el camino se entera de que Arkhelaos «*reina sobre Yəhūdāh en lugar de su padre*» (*Mateo* 2:22).
+[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], que había querido matar al niño [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ha muerto. [[Yosef-epoux-de-Miryam|Yōséf]] vuelve, pues, de [[Mitsrayim|Mitsřayim]] con el niño y su madre. En el camino se entera de que Arkhelaos «*reina sobre [[Yehudah|Yəhūdāh]] en lugar de su padre*» (*Mateo* 2:22).
 
-Yōséf tiene miedo de ir allí. Un sueño lo advierte también, y sube a Gālīl, a Nātsəřath. Arkhelaos no hace nada en este relato: basta con que reine para que la familia cambie de camino.
+[[Yosef-epoux-de-Miryam|Yōséf]] tiene miedo de ir allí. Un sueño lo advierte también, y sube a [[Galil|Gālīl]], a [[Natsrat|Nātsəřath]]. Arkhelaos no hace nada en este relato: basta con que reine para que la familia cambie de camino.
 
 ## Ver también
 

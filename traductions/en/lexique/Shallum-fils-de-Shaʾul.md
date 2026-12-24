@@ -9,15 +9,15 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallum* / שַׁלֻּם). The name comes from a verb that means “to give back what is due”.
 
 ## The grandson of a woman of Kənaʿan
 
-His father is [[Shaʾul-fils-de-Shimʿon|Shāʾūl]], a son of Shimʿōn. *Genesis* adds that the mother of this Shāʾūl was a woman of Kənaʿan (*Genesis* 46:10). So Shallum has the blood of both peoples.
+His father is [[Shaʾul-fils-de-Shimʿon|Shāʾūl]], a son of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. *Genesis* adds that the mother of this [[Shaʾul-fils-de-Shimʿon|Shāʾūl]] was a woman of [[Kenaʿan|Kənaʿan]] (*Genesis* 46:10). So Shallum has the blood of both peoples.
 
-“*Shallum his son, [[Mivsam-fils-de-Shallum|Mivsām]] his son, Mishmāʿ his son*”: in six Hebrew words, we go down three generations (*1 Chronicles* 4:25). Many other men, and a king, bore the name of Shallum.
+“*Shallum his son, [[Mivsam-fils-de-Shallum|Mivsām]] his son, [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] his son*”: in six Hebrew words, we go down three generations (*1 Chronicles* 4:25). Many other men, and a king, bore the name of Shallum.
 
 ## See also
 

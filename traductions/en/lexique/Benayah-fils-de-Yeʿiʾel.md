@@ -7,15 +7,15 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāh* / בְּנָיָה) means “Yāh has built”. Yāh is a short form of **YHWH**.
 
 ## The grandfather of the one who speaks
 
-A great army marches against Yəhūdāh. All the people stand before the Temple, with the women and the little children, and wait for an answer from **YHWH**.
+A great army marches against [[Yehudah|Yəhūdāh]]. All the people stand before the Temple, with the women and the little children, and wait for an answer from **YHWH**.
 
-It is a man of Léwī who gives it: [[Yaḥaziʾel|Yaḥăzīʾél]], the grandson of Bənāyāh. Before reporting his words, the book traces his family back four generations (*2 Chronicles* 20:14). Bənāyāh is in the middle of it, between his son [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] and his father [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]]. We know nothing more about him.
+It is a man of [[Lewi|Léwī]] who gives it: [[Yaḥaziʾel|Yaḥăzīʾél]], the grandson of Bənāyāh. Before reporting his words, the book traces his family back four generations (*2 Chronicles* 20:14). Bənāyāh is in the middle of it, between his son [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] and his father [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]]. We know nothing more about him.
 
 ## See also
 

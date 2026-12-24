@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*ʿŪts* / עוּץ). No se sabe qué significa este nombre. Es también el de un país.
 
 ## Un nombre unido al país de ʾĔdōm
 
-ʿŪts es el primero de los dos hijos de [[Dishan-pere-de-ʿUts|Dīshān]], entre los Ḥořī de Séʿīř (*Génesis* 36:28; *1 Crónicas* 1:42).
+ʿŪts es el primero de los dos hijos de [[Dishan-pere-de-ʿUts|Dīshān]], entre los [[Ḥorim|Ḥořī]] de [[Seʿir|Séʿīř]] (*Génesis* 36:28; *1 Crónicas* 1:42).
 
-Tres hombres se llaman así en el *Génesis*. Este vive en la montaña que será ʾĔdōm. Ahora bien, las *Lamentaciones* se dirigen a la «*hija de ʾĔdōm, que habitas en el país de ʿŪts*» (*Lamentaciones* 4:21). Es también «*en el país de ʿŪts*» donde vive ʾIyyōv (*Job* 1:1). Ese país debe quizá su nombre al hijo de Dīshān, pero ningún versículo lo afirma.
+Tres hombres se llaman así en el *Génesis*. Este vive en la montaña que será [[ʾEdom|ʾĔdōm]]. Ahora bien, las *Lamentaciones* se dirigen a la «*hija de [[ʾEdom|ʾĔdōm]], que habitas en el país de ʿŪts*» (*Lamentaciones* 4:21). Es también «*en el país de [[ʿOuts|ʿŪts]]*» donde vive [[ʾIyyov|ʾIyyōv]] (*Job* 1:1). Ese país debe quizá su nombre al hijo de [[Dishan-pere-de-ʿUts|Dīshān]], pero ningún versículo lo afirma.
 
 ## Ver también
 

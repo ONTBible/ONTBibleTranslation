@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾAřd* / אַרְדְּ). No se sabe qué significa este nombre.
 
@@ -16,7 +16,7 @@
 
 En el recuento de las tribus, [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] tiene dos hijos, ʾAřd y [[Naʿaman-fils-de-Belaʿ|Naʿămān]], y cada uno está a la cabeza de una familia. La de ʾAřd se llama los ʾAřdī (*Números* 26:40).
 
-El *Génesis* da los dos mismos nombres, pero entre los hijos de Binyāmin, un escalón más arriba (*Génesis* 46:21). Puede tratarse de dos tíos y de dos sobrinos, o de los dos mismos hombres colocados de otro modo. El texto no lo precisa.
+El *Génesis* da los dos mismos nombres, pero entre los hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], un escalón más arriba (*Génesis* 46:21). Puede tratarse de dos tíos y de dos sobrinos, o de los dos mismos hombres colocados de otro modo. El texto no lo precisa.
 
 ## Ver también
 

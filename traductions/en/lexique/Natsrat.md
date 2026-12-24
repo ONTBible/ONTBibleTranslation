@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Nātsəřath*), which English calls Nazareth. The meaning of the name is ==debated==, and the ONT does not decide. Two roots are proposed, and the consonants allow both:
 
@@ -22,21 +22,21 @@
 
 A ==village without a past==. No book of the Hebrew Bible names it. Nor does Josephus, who held command in [[Gālīl]] and counts two hundred and forty towns and villages there.
 
-The village sits on a height in lower [[Gālīl]], above the plain of Yizřəʿèʾl, which stretches out to its south.
+The village sits on a height in lower [[Gālīl]], above the plain of [[Yizreʿeʾl|Yizřəʿèʾl]], which stretches out to its south.
 
-It is there that [[Gavřīʾél]] is sent, “to a town of [[Gālīl]] named Nātsəřath” (*Luke* 1:26). It is from there that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] goes down to the [[Yařdén]] (*Mark* 1:9), and it is its name that stays attached to his: *Yéshūaʿ of Nātsəřath*.
+It is there that [[Gavřīʾél]] is sent, “to a town of [[Gālīl]] named Nātsəřath” (*Luke* 1:26). It is from there that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] goes down to the [[Yařdén]] (*Mark* 1:9), and it is its name that stays attached to his: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *of Nātsəřath*.
 
 ### The village that knows him too well
 
-One Shabbat day, in the meeting house of his village, he is handed the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]], and he reads *Isaiah* 61. Then he says that what is written is being fulfilled ==today==, in front of them.
+One Sabbath day, in the meeting house of his village, he is handed the scroll of [[Yeshaʿyahu|Yəshaʿyāhū]], and he reads *Isaiah* 61. Then he says that what is written is being fulfilled ==today==, in front of them.
 
-The gathering admires him, then remembers where he comes from: ==“is this not the son of Yōséf?”== He answers that no **nāvīʾ** is welcomed in his homeland. Then they push him out of the town, ==to the edge of the height on which it is built==, to throw him down. He passes through the middle of them and goes away (*Luke* 4:16-30).
+The gathering admires him, then remembers where he comes from: ==“is this not the son of [[Yosef-epoux-de-Miryam|Yōséf]]?”== He answers that no **nāvīʾ** is welcomed in his homeland. Then they push him out of the town, ==to the edge of the height on which it is built==, to throw him down. He passes through the middle of them and goes away (*Luke* 4:16-30).
 
-The scorn also comes from next door. Nəthanʾél, from [[Qanah-de-Galil|Qānāh]], in the same region (*John* 21:2): “from Nātsəřath, can anything good come?” (*John* 1:46).
+The scorn also comes from next door. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], from [[Qanah-de-Galil|Qānāh]], in the same region (*John* 21:2): “from Nātsəřath, can anything good come?” (*John* 1:46).
 
 ## A name that becomes a title
 
-The sign placed on the cross says, in Hebrew, in Latin and in Greek: ==“Yéshūaʿ the *Nazōraios*, the **mèlèkh** of the Yəhūdīm”== (*John* 19:19-20). It is the word of *Matthew* 2:23, which Bibles usually render “of Nazareth”.
+The sign placed on the cross says, in Hebrew, in Latin and in Greek: ==“[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] the *Nazōraios*, the **mèlèkh** of the [[Yehudah|Yəhūdīm]]”== (*John* 19:19-20). It is the word of *Matthew* 2:23, which Bibles usually render “of Nazareth”.
 
 And those who follow him receive the same name: “the sect of the *Nazōraioi*” (*Acts of the Apostles* 24:5).
 

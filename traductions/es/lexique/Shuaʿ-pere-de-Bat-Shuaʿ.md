@@ -9,19 +9,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Shūaʿ* / שׁוּעַ). No se sabe qué significa este nombre.
 
 ## Un hombre de Kənaʿan
 
-Shūaʿ vive por la zona de ʿĂdullām, allí donde [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] se ha instalado, lejos de sus hermanos. Yəhūdāh ve a su hija y se casa con ella (*Génesis* 38:2). No se dice nada de una petición al padre, ni de un regalo, ni de un acuerdo entre las familias.
+Shūaʿ vive por la zona de [[ʿAdullam|ʿĂdullām]], allí donde [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] se ha instalado, lejos de sus hermanos. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ve a su hija y se casa con ella (*Génesis* 38:2). No se dice nada de una petición al padre, ni de un regalo, ni de un acuerdo entre las familias.
 
-ʾAvřāhām había hecho jurar a su servidor que no tomaría para su hijo una mujer de Kənaʿan (*Génesis* 24:3). Yəhūdāh, su bisnieto, lo hace sin que el relato se lo reproche.
+[[ʾAvraham|ʾAvřāhām]] había hecho jurar a su servidor que no tomaría para su hijo una mujer de [[Kenaʿan|Kənaʿan]] (*Génesis* 24:3). [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], su bisnieto, lo hace sin que el relato se lo reproche.
 
 ## Un nombre que sirve dos veces
 
-La hija no tiene un nombre propio en el texto. Cuando muere, se lee: «*la hija de Shūaʿ, **ʾishshāh** de Yəhūdāh, murió*» (*Génesis* 38:12). *1 Crónicas* 2:3 la llama también así. Es por ella por quien el nombre de su padre quedó en las listas de Yəhūdāh.
+La hija no tiene un nombre propio en el texto. Cuando muere, se lee: «*la hija de Shūaʿ, **ʾishshāh** de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], murió*» (*Génesis* 38:12). *1 Crónicas* 2:3 la llama también así. Es por ella por quien el nombre de su padre quedó en las listas de [[Yehudah|Yəhūdāh]].
 
 Shūaʿ tuvo tres nietos. Dos murieron jóvenes. El tercero, [[Shelah|Shélāh]], dejó descendientes.
 

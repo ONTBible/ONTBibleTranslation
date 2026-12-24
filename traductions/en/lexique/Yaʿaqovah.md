@@ -9,15 +9,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yaʿăqovāh* / יַעֲקֹבָה). It is the name of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], with one more syllable at the end. We do not know what this syllable adds.
 
 ## Almost the ancestor's name
 
-Yaʿăqov is the father of the twelve tribes. No other man from the time of the kings bears his name in the Bible. Yaʿăqovāh is the one who comes closest to it.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is the father of the twelve tribes. No other man from the time of the kings bears his name in the Bible. Yaʿăqovāh is the one who comes closest to it.
 
-He is the leader of a clan of Shimʿōn, one of these twelve tribes. His name is the second in a verse that has seven (*1 Chronicles* 4:36). He sets out with the other leaders to look for grass for the flocks, over toward Gədoř.
+He is the leader of a clan of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], one of these twelve tribes. His name is the second in a verse that has seven (*1 Chronicles* 4:36). He sets out with the other leaders to look for grass for the flocks, over toward [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## How we know this
 

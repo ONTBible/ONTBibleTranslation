@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzziyyāh* / עֻזִּיָּה) means “my strength is Yāh”. Yāh is a short form of **YHWH**.
 
 ## A king's name
 
-A **mèlèkh** of Yəhūdāh had had this name, three hundred years earlier. One day, he had gone into the temple to burn incense, which belonged to the **kohănīm** alone (*2 Chronicles* 26:16-18).
+A **mèlèkh** of [[Yehudah|Yəhūdāh]] had had this name, three hundred years earlier. One day, he had gone into the temple to burn incense, which belonged to the **kohănīm** alone (*2 Chronicles* 26:16-18).
 
 Here, the name is borne by a **kohén**. ʿUzziyyāh is the last of the five men of the family of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] who married foreign women, after [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] (*Ezra* 10:21).
 

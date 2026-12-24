@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like **ʾÉl**?” **ʾÉl** is the name of God in the singular.
 
 ## Taken up again five generations later
 
-Mīkhāʾél is from the tribe of Gād. His son is [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], and among his descendants is [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:14).
+Mīkhāʾél is from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]]. His son is [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], and among his descendants is [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:14).
 
-Now the first named son of ʾĂvīḥayil is also called [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chronicles* 5:13). So the name came back in the family after five generations. About ten men bear it in the Bible.
+Now the first named son of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] is also called [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chronicles* 5:13). So the name came back in the family after five generations. About ten men bear it in the Bible.
 
 ## See also
 

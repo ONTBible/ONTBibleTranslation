@@ -6,13 +6,13 @@
 
 - *kuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Kəlāl* / כְּלָל) means “complete”.
 
 ## A name read only here
 
-Kəlāl comes second in the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], just after [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] (*Ezra* 10:30). He married a woman from another people, after the return from Bāvèl. ʿÈzřāʾ and the heads of family examined his case during the winter, between the tenth month and the first (*Ezra* 10:16-17). No one else is called Kəlāl in the Bible.
+Kəlāl comes second in the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], just after [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] (*Ezra* 10:30). He married a woman from another people, after the return from [[Bavel|Bāvèl]]. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and the heads of family examined his case during the winter, between the tenth month and the first (*Ezra* 10:16-17). No one else is called Kəlāl in the Bible.
 
 ## How we know this
 

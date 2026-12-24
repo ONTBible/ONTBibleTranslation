@@ -6,15 +6,15 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʿĀmōs* / עָמוֹס | *Amōs* / Ἀμώς). El griego transcribe un nombre hebreo cuyo sentido no es seguro. Se parece al verbo *ʿāmas*, llevar una carga.
 
 ## El hijo de Naḥūm
 
-Dos libritos de la Biblia llevan los nombres de dos **nəvīʾīm**, hombres que llevaban la palabra de **YHWH**: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], el ganadero de Təqōaʿ, y [[Naḥum-le-naviʾ|Naḥūm]], que anunció la caída de Nīnəwéh.
+Dos libritos de la Biblia llevan los nombres de dos **nəvīʾīm**, hombres que llevaban la palabra de **YHWH**: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], el ganadero de [[Teqoaʿ|Təqōaʿ]], y [[Naḥum-le-naviʾ|Naḥūm]], que anunció la caída de [[Ninweh|Nīnəwéh]].
 
-Aquí los dos nombres van otra vez seguidos: ʿĀmōs, hijo de [[Naḥum-fils-d-Esli|Naḥūm]] (*Lucas* 3:25). Pero son otros hombres, un padre y un hijo, que vivieron mucho después de la vuelta de Bāvèl. Su familia eligió quizá estos nombres pensando en los libros. El texto no dice nada de ello.
+Aquí los dos nombres van otra vez seguidos: ʿĀmōs, hijo de [[Naḥum-fils-d-Esli|Naḥūm]] (*Lucas* 3:25). Pero son otros hombres, un padre y un hijo, que vivieron mucho después de la vuelta de [[Bavel|Bāvèl]]. Su familia eligió quizá estos nombres pensando en los libros. El texto no dice nada de ello.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Sīʿăhāʾ* / סִיעֲהָא): we do not know what this name means.
 
 ## One letter fewer in Nehemiah
 
-*Ezra* writes Sīʿăhāʾ (*Ezra* 2:44). *Nehemiah*, which copies the same list, writes Sīʿāʾ, without the ה (*Nehemiah* 7:47). It is the same family, in the same place, between [[Qeros|Qéřos]] and [[Padon|Pādōn]]. It is one of the *nəthīnīm*, the servants attached to the temple. At the end of the list, we learn the number of all these servants, with the descendants of those of Shəlomoh: 392 (*Ezra* 2:58).
+*Ezra* writes Sīʿăhāʾ (*Ezra* 2:44). *Nehemiah*, which copies the same list, writes Sīʿāʾ, without the ה (*Nehemiah* 7:47). It is the same family, in the same place, between [[Qeros|Qéřos]] and [[Padon|Pādōn]]. It is one of the [[Netinim|nəthīnīm]], the servants attached to the temple. At the end of the list, we learn the number of all these servants, with the descendants of those of [[Shelomoh|Shəlomoh]]: 392 (*Ezra* 2:58).
 
 ## How we know this
 

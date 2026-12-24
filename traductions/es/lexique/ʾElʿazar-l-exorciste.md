@@ -8,9 +8,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-==El mismo **shém**== que el del hijo de ʾAhăřon, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: ==**ʾÉl** ha socorrido==.
+==El mismo **shém**== que el del hijo de [[ʾAharon|ʾAhăřon]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: ==**ʾÉl** ha socorrido==.
 
 ## Fuera del corpus
 
@@ -20,13 +20,13 @@ Este hombre ==no está en ningún libro del corpus==. Solo se le conoce por un h
 
 Ocurre ante *Vespasianus* (Vespasiano), sus hijos, sus oficiales y la multitud de sus soldados. Él mandaba el ejército de Roma en la guerra contra los judíos, y fue emperador. ʾÈlʿāzāř libera a unos hombres de quienes se han apoderado los *daimonia*.
 
-El gesto es preciso. Acerca a las narices del poseído ==un anillo que tiene bajo su engaste una raíz== — una de las que [[Shelomoh|Shəlomoh]] había indicado, dice el historiador —, y saca la cosa afuera por las narices. El hombre cae. ʾÈlʿāzāř conjura a la cosa a no volver más a él, mencionando a Shəlomoh y diciendo los encantamientos que Shəlomoh, según el historiador, había compuesto.
+El gesto es preciso. Acerca a las narices del poseído ==un anillo que tiene bajo su engaste una raíz== — una de las que [[Shelomoh|Shəlomoh]] había indicado, dice el historiador —, y saca la cosa afuera por las narices. El hombre cae. ʾÈlʿāzāř conjura a la cosa a no volver más a él, mencionando a [[Shelomoh|Shəlomoh]] y diciendo los encantamientos que [[Shelomoh|Shəlomoh]], según el historiador, había compuesto.
 
 Luego quiere que los testigos lo vean. Pone no lejos ==una copa o una jofaina llena de agua==, y ordena a la cosa que, al salir, la vuelque. *Yōséf bén Mattithyāhū* escribe que eso ocurrió.
 
 ## Lo que el historiador quiere mostrar
 
-Cuenta la escena por una sola razón: hacer ver ==la inteligencia y la *sofia* de Shəlomoh==, son sus palabras, y decir que ese saber actuaba todavía en su tiempo. ==Es su tesis, no la del corpus.== El texto hebreo da a [[Shelomoh|Shəlomoh]] una **ḥokhmāh** inmensa — tres mil proverbios, mil cinco cantos, la palabra sobre los árboles, los animales, las aves y los peces (*1 Reyes* 5:9-14 (4:29-34)). No le atribuye ningún arte contra los espíritus.
+Cuenta la escena por una sola razón: hacer ver ==la inteligencia y la *sofia* de [[Shelomoh|Shəlomoh]]==, son sus palabras, y decir que ese saber actuaba todavía en su tiempo. ==Es su tesis, no la del corpus.== El texto hebreo da a [[Shelomoh|Shəlomoh]] una **ḥokhmāh** inmensa — tres mil proverbios, mil cinco cantos, la palabra sobre los árboles, los animales, las aves y los peces (*1 Reyes* 5:9-14 (4:29-34)). No le atribuye ningún arte contra los espíritus.
 
 ## Ver también
 

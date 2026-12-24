@@ -8,21 +8,21 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Sənāʾāh* / סְנָאָה): the meaning is not certain. Some have heard in it “the unloved one”, the one who is rejected.
 
 ## A family, a town, or something else?
 
-The list of the return from Bāvèl counts “*the sons of Sənāʾāh*” last, just before the **kohănīm**. ==It is the largest number in the whole list: 3,630 men== (*Ezra* 2:35). *Nehemiah* even gives 3,930 (*Nehemiah* 7:38). The name comes after several names of towns, such as Yəřīḥō. So Sənāʾāh is perhaps a town, and not a man. People have also thought of the poor families of Yəřūshālayim, the “unloved ones”. The text does not decide.
+The list of the return from [[Bavel|Bāvèl]] counts “*the sons of Sənāʾāh*” last, just before the **kohănīm**. ==It is the largest number in the whole list: 3,630 men== (*Ezra* 2:35). *Nehemiah* even gives 3,930 (*Nehemiah* 7:38). The name comes after several names of towns, such as [[Yeriḥo|Yəřīḥō]]. So Sənāʾāh is perhaps a town, and not a man. People have also thought of the poor families of [[Yerushalayim|Yəřūshālayim]], the “unloved ones”. The text does not decide.
 
 ## The Fish Gate
 
-In the time of Nəḥèmyāh, the sons of Sənāʾāh work on the wall of Yəřūshālayim. They build the Fish Gate. They set the beams in place, then the doors, the bolts and the bars (*Nehemiah* 3:3).
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the sons of Sənāʾāh work on the wall of [[Yerushalayim|Yəřūshālayim]]. They build the Fish Gate. They set the beams in place, then the doors, the bolts and the bars (*Nehemiah* 3:3).
 
 ## A name among the sons of Binyāmin
 
-Two men of the tribe of Binyāmin are linked to an almost identical name, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] is one of them (*1 Chronicles* 9:7). The other, [[Yehudah-second-sur-la-ville|Yəhūdāh]], is second in charge of the city (*Nehemiah* 11:9). We do not know whether Sənāʾāh and Sənūʾāh are the same name.
+Two men of the tribe of [[Binyamin|Binyāmin]] are linked to an almost identical name, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] is one of them (*1 Chronicles* 9:7). The other, [[Yehudah-second-sur-la-ville|Yəhūdāh]], is second in charge of the city (*Nehemiah* 11:9). We do not know whether Sənāʾāh and Sənūʾāh are the same name.
 
 ## See also
 

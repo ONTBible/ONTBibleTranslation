@@ -8,25 +8,25 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥořīm* / חֹרִים). Where does this name come from? Two answers are proposed, and neither is certain.
 
 The older one starts from the Hebrew. *Ḥoř* (חֹר) is ==a hole, a hollow in the rock==. The Ḥořīm would be the people of the caves.
 
-The other starts from history. The Egyptians called a region in the south of [[Kenaʿan|Kənaʿan]] *Haru*, and the name also resembles that of the Hurrians, a people known from the cuneiform tablets. But the Ḥořīm of the mountain of [[Séʿīř]] bear names that are not Hurrian. ==One and the same name can hide two peoples.==
+The other starts from history. The [[Mitsrayim|Mitsřīm]] called a region in the south of [[Kenaʿan|Kənaʿan]] *Haru*, and the name also resembles that of the Hurrians, a people known from the cuneiform tablets. But the Ḥořīm of the mountain of [[Séʿīř]] bear names that are not Hurrian. ==One and the same name can hide two peoples.==
 
 ## In their mountain
 
 They are the fourth people struck by the kings from the east: “*the Ḥořīm, in their mountain of [[Séʿīř]], as far as [[ʾÉl Pāʾřān]]*” (*Genesis* 14:6).
 
-Further on, *Genesis* stops to look at them. Chapter 36 gives them an ancestor, *Séʿīř the Ḥořī*, seven sons who are leaders of clans, grandsons with their names. And it calls them “*those who live in the land*” (36:20). ==They are not shadows at the side of the road, they are families.==
+Further on, *Genesis* stops to look at them. Chapter 36 gives them an ancestor, [[Seʿir|Séʿīř]] *the Ḥořī*, seven sons who are leaders of clans, grandsons with their names. And it calls them “*those who live in the land*” (36:20). ==They are not shadows at the side of the road, they are families.==
 
 ## Those who were there before
 
-Then they are replaced. *Deuteronomy* 2:12 says it plainly: the sons of ʿÉsāw “*dispossessed them, made them disappear before them, and lived in their place*”. And it adds: “*as Yisřāʾél did for the land of its possession*”.
+Then they are replaced. *Deuteronomy* 2:12 says it plainly: the sons of [[ʿEsaw|ʿÉsāw]] “*dispossessed them, made them disappear before them, and lived in their place*”. And it adds: “*as [[Yisraʾel|Yisřāʾél]] did for the land of its possession*”.
 
-The comparison is in the verse. ==Yisřāʾél tells of its own settling with the words it uses for its neighbors==, and it does not forget that there was someone there before.
+The comparison is in the verse. ==[[Yisraʾel|Yisřāʾél]] tells of its own settling with the words it uses for its neighbors==, and it does not forget that there was someone there before.
 
 ## See also
 

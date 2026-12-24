@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīhūd* / אֱלִיהוּד | *Elioud* / Ἐλιούδ). The text has only the Greek form. Two Hebrew words can be recognized in it: **ʾÉl**, God, and *hōd*, majesty.
 
@@ -17,7 +17,7 @@
 
 This name is written nowhere in the Hebrew books of the Bible. It is read only in *Matthew*, who places ʾĔlīhūd between [[Akheim]], his father, and [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], his son (*Matthew* 1:14-15).
 
-After him come ʾÈlʿāzāř, Mattān and Yaʿăqov. Then the list reaches [[Yosef-epoux-de-Miryam|Yōséf]], and at last we meet again someone whose story is told.
+After him come [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], [[Mattan-fils-d-ʾElʿazar|Mattān]] and [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]. Then the list reaches [[Yosef-epoux-de-Miryam|Yōséf]], and at last we meet again someone whose story is told.
 
 ## See also
 

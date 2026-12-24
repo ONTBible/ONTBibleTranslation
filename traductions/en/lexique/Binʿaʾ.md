@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Binʿāʾ* / בִּנְעָא). We do not know what this name means. No one else bears it.
 
 ## A series of “his son”
 
-Binʿāʾ is the son of [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]], in the family of King Shāʾūl. After his name, the text changes its way of writing. It no longer writes “fathered”, but “his son”, three times: [[Rafah-fils-de-Binʿaʾ|Řāfāh]], [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:37 and 9:43). So Binʿāʾ is the father of all three, or else the father of the first and the ancestor of the other two. The sentence allows both readings.
+Binʿāʾ is the son of [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]], in the family of King [[Shaʾul-fils-de-Qish|Shāʾūl]]. After his name, the text changes its way of writing. It no longer writes “fathered”, but “his son”, three times: [[Rafah-fils-de-Binʿaʾ|Řāfāh]], [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:37 and 9:43). So Binʿāʾ is the father of all three, or else the father of the first and the ancestor of the other two. The sentence allows both readings.
 
 ## See also
 

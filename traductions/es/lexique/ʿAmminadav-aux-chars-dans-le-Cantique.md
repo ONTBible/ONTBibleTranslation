@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīnādāv* / עַמִּינָדָב). El nombre significa «mi pueblo es generoso». En este versículo, el hebreo lo escribe en dos palabras: *ʿammī nādīv*.
 

@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Dəʿūʾél* / דְּעוּאֵל). The name joins the verb *yādaʿ*, to know, and **ʾÉl**, God. It may mean “known by **ʾÉl**”.
 
@@ -21,7 +21,7 @@ The whole difference lies in the first letter. In Hebrew, the *d* and the *r* ar
 
 ## The father of ʾÈlyāsāf
 
-Dəʿūʾél is from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]]. His son [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] is its leader in the time of Moshèh. The Bible mentions the father only to introduce the son, and tells nothing about him.
+Dəʿūʾél is from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]]. His son [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] is its leader in the time of [[Mosheh|Moshèh]]. The Bible mentions the father only to introduce the son, and tells nothing about him.
 
 ## See also
 

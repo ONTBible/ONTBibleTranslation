@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. *Yāhū* es una forma corta de **YHWH**.
 
 ## Dos porteros del mismo nombre
 
-El mismo capítulo nombra a dos Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|El primero]] es el primogénito de Məshèlèmyāhū. La suerte le da la puerta del septentrión (*1 Crónicas* 26:14). Este es el cuarto y último hijo de [[Ḥosah|Ḥosāh]], cuya casa guarda el occidente (*1 Crónicas* 26:11). Los dos hombres sirvieron, pues, en la misma época, cada uno en su puerta. El nombre del padre permite no confundirlos.
+El mismo capítulo nombra a dos Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|El primero]] es el primogénito de [[Meshelemyahu|Məshèlèmyāhū]]. La suerte le da la puerta del septentrión (*1 Crónicas* 26:14). Este es el cuarto y último hijo de [[Ḥosah|Ḥosāh]], cuya casa guarda el occidente (*1 Crónicas* 26:11). Los dos hombres sirvieron, pues, en la misma época, cada uno en su puerta. El nombre del padre permite no confundirlos.
 
 ## Ver también
 

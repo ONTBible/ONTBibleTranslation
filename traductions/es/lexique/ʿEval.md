@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʿÉvāl* / עֵיבָל). No se sabe qué significa este nombre.
 
@@ -15,7 +15,7 @@
 
 ʿÉvāl es el tercero de los cinco hijos de [[Shoval-fils-de-Seʿir|Shōvāl]] (*Génesis* 36:23). Vive entre los Ḥořī, en la montaña de Séʿīř.
 
-Otra montaña, lejos de allí, se llama también ʿÉvāl. Se alza en el centro de Kənaʿan. Yəhōshuaʿ construirá en ella un altar para **YHWH** (*Josué* 8:30). Ningún texto une a este hombre con la montaña. *1 Crónicas* 1:40 repite su nombre, en el mismo lugar entre sus hermanos.
+Otra montaña, lejos de allí, se llama también ʿÉvāl. Se alza en el centro de Kənaʿan. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] construirá en ella un altar para **YHWH** (*Josué* 8:30). Ningún texto une a este hombre con la montaña. *1 Crónicas* 1:40 repite su nombre, en el mismo lugar entre sus hermanos.
 
 ## Ver también
 

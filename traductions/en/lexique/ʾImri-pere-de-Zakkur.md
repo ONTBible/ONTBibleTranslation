@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾImřī* / אִמְרִי). The meaning is not certain. The name may mean “great”, or else “who speaks well”.
 
 ## Known through a son
 
-At the beginning of the work on the wall, very near the Sheep Gate, one man works alone at his share: [[Zakkur-fils-d-ʾImri|Zakkūř]], son of ʾImřī (*Nehemiah* 3:2). ʾImřī is named only there, to say whose son Zakkūř is. Another [[ʾImri-fils-de-Bani|ʾImřī]], of the tribe of Yəhūdāh, is the ancestor of an inhabitant of Yəřūshālayim (*1 Chronicles* 9:4).
+At the beginning of the work on the wall, very near the Sheep Gate, one man works alone at his share: [[Zakkur-fils-d-ʾImri|Zakkūř]], son of ʾImřī (*Nehemiah* 3:2). ʾImřī is named only there, to say whose son [[Zakkur-fils-d-ʾImri|Zakkūř]] is. Another [[ʾImri-fils-de-Bani|ʾImřī]], of the tribe of [[Yehudah|Yəhūdāh]], is the ancestor of an inhabitant of [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 9:4).
 
 ## See also
 

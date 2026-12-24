@@ -4,15 +4,15 @@
 
 *NEH-fehg* — the stress is on *NEH*.
 
-## The shém
+## The **Shém**
 
-(*Nèfèg* / נֶפֶג). We do not know what this name means. A son of Dāwid also bears it.
+(*Nèfèg* / נֶפֶג). We do not know what this name means. A son of [[Dawid|Dāwid]] also bears it.
 
 ## The brother of the rebel
 
-Nèfèg is named only once, between his two brothers: “*The sons of Yitshāř: Qořaḥ, Nèfèg and Zikhřī*” (*Exodus* 6:21).
+Nèfèg is named only once, between his two brothers: “*The sons of [[Yitshar|Yitshāř]]: [[Qoraḥ|Qořaḥ]], Nèfèg and [[Zikhri-fils-de-Yitshar|Zikhřī]]*” (*Exodus* 6:21).
 
-The eldest, [[Qoraḥ|Qořaḥ]], will rise up against Moshèh in the desert. The list goes on with the sons of Qořaḥ, then moves to others. It gives Nèfèg no child, and the story of the rebellion does not mention him. So we do not know which side he took.
+The eldest, [[Qoraḥ|Qořaḥ]], will rise up against [[Mosheh|Moshèh]] in the desert. The list goes on with the sons of [[Qoraḥ|Qořaḥ]], then moves to others. It gives Nèfèg no child, and the story of the rebellion does not mention him. So we do not know which side he took.
 
 ## See also
 

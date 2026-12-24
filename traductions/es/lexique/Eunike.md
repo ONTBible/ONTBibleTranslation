@@ -4,15 +4,15 @@
 
 *eu-NI-ke* — el acento va en *NI*.
 
-## El shém
+## El **Shém**
 
 (*Eunikē* / Εὐνίκη). El nombre es griego: *eu*, bien, y *nikē*, la victoria. Significa «hermosa victoria».
 
 ## De madre a hijo
 
-Shāʾūl piensa en Timotheos y en su **ʾĕmūnāh**, su manera de mantenerse firme apoyándose en **ʾĔlohīm**. Ella habitó primero, dice, «*en tu abuela [[Lois|Lōis]] y en tu madre Eunikē*» (*2 Timoteo* 1:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] piensa en [[Timoteos|Timotheos]] y en su **ʾĕmūnāh**, su manera de mantenerse firme apoyándose en **ʾĔlohīm**. Ella habitó primero, dice, «*en tu abuela [[Lois|Lōis]] y en tu madre Eunikē*» (*2 Timoteo* 1:5).
 
-El libro de los *Hechos* habla de esa madre sin nombrarla. Es una mujer de Yisřāʾél que se unió a Yéshūaʿ; su marido es griego (*Hechos de los Apóstoles* 16:1). [[Timoteos|Timotheos]] conoce los escritos desde muy pequeño (*2 Timoteo* 3:15). Alguien, en esa casa, se los enseñó, pues.
+El libro de los *Hechos* habla de esa madre sin nombrarla. Es una mujer de [[Yisraʾel|Yisřāʾél]] que se unió a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; su marido es griego (*Hechos de los Apóstoles* 16:1). [[Timoteos|Timotheos]] conoce los escritos desde muy pequeño (*2 Timoteo* 3:15). Alguien, en esa casa, se los enseñó, pues.
 
 ## Ver también
 

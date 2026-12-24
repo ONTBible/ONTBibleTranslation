@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mallūkh* / מַלּוּךְ) viene de *mālakh*, el verbo «reinar» en hebreo. La palabra **mèlèkh**, rey, tiene la misma raíz.
 
 ## El quinto de veintidós
 
-Mallūkh es un **kohén**, un hombre que sirve en el santuario. Cuando [[Zerubbavel|Zəřubbāvèl]] trae de Bāvèl a un primer grupo, veintidós jefes de **kohănīm** hacen el camino. Mallūkh es el quinto, entre [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] y [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemías* 12:2).
+Mallūkh es un **kohén**, un hombre que sirve en el santuario. Cuando [[Zerubbavel|Zəřubbāvèl]] trae de [[Bavel|Bāvèl]] a un primer grupo, veintidós jefes de **kohănīm** hacen el camino. Mallūkh es el quinto, entre [[ʾAmaryah-kohen-chef-de-famille|ʾĂmařyāh]] y [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemías* 12:2).
 
 Después de él, [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] dirige la familia. En ese versículo, el nombre de Mallūkh se escribe de otra manera, con una letra más, y la tradición de lectura propone todavía otra forma (*Nehemías* 12:14).
 

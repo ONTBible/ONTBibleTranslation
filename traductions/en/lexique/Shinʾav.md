@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Shinʾāv* / שִׁנְאָב), king of [[ʾAdmāh]]. We do not know what his name means.
 
 People have tried to hear it in Hebrew. The end resembles *ʾāv*, the father, and the beginning the verb *to hate*: Rashi, in the eleventh century, read “*he hates his Father who is in heaven*”. *Bereshit Rabbah* heard in it a man who draws in silver. ==These are plays of reading, not proofs.==
 
-One lead comes from elsewhere. An inscription of an Assyrian king, Tiglath-Pileser, names a king of ʿAmmōn called *Sanibu*. The name is close, and so is the country, on the other side of the [[Yařdén]]. But he is another man, and he lived much later.
+One lead comes from elsewhere. An inscription of an Assyrian king, Tiglath-Pileser, names a king of [[ʿAmmon|ʿAmmōn]] called *Sanibu*. The name is close, and so is the country, on the other side of the [[Yařdén]]. But he is another man, and he lived much later.
 
 ## One name, one time
 

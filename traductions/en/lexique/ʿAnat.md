@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
-(*ʿĂnāth* / עֲנָת). We are not sure of the meaning of this name. It is also the name of a warrior goddess who was served in Kənaʿan.
+(*ʿĂnāth* / עֲנָת). We are not sure of the meaning of this name. It is also the name of a warrior goddess who was served in [[Kenaʿan|Kənaʿan]].
 
 ## In his son's name
 
-We know ʿĂnāth only through [[Shamgar|Shamgař]], “*son of ʿĂnāth*”, who beat six hundred Pəlishtīm (*Judges* 3:31). The song of Dəvōřāh takes up these words again to speak of that time (*Judges* 5:6).
+We know ʿĂnāth only through [[Shamgar|Shamgař]], “*son of ʿĂnāth*”, who beat six hundred [[Pelishtim|Pəlishtīm]] (*Judges* 3:31). The song of [[Devorah|Dəvōřāh]] takes up these words again to speak of that time (*Judges* 5:6).
 
 ʿĂnāth may be his father. Some understand it differently: “son of ʿĂnāth” would tell the town he comes from, or would be a warrior's title. The text does not say enough about it to choose.
 

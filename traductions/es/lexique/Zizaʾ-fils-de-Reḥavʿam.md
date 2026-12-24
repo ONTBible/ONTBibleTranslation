@@ -6,13 +6,13 @@
 
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zīzāʾ* / זִיזָא): no se sabe qué significa este nombre.
 
 ## Bisnieto de Dāwid
 
-Zīzāʾ es el tercer hijo de [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (*2 Crónicas* 11:20). Su padre [[Reḥavʿam|Řəḥavʿām]] es hijo de Shəlomoh, y Shəlomoh es hijo de Dāwid. Cuando Zīzāʾ crece, el reino ya está partido en dos. Su padre ya solo reina sobre Yəhūdāh y Binyāmin. Una vez mayores, los hijos del rey reciben cada uno con qué vivir en una ciudad fortificada (*2 Crónicas* 11:23).
+Zīzāʾ es el tercer hijo de [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (*2 Crónicas* 11:20). Su padre [[Reḥavʿam|Řəḥavʿām]] es hijo de [[Shelomoh|Shəlomoh]], y [[Shelomoh|Shəlomoh]] es hijo de [[Dawid|Dāwid]]. Cuando Zīzāʾ crece, el reino ya está partido en dos. Su padre ya solo reina sobre [[Yehudah|Yəhūdāh]] y [[Binyamin|Binyāmin]]. Una vez mayores, los hijos del rey reciben cada uno con qué vivir en una ciudad fortificada (*2 Crónicas* 11:23).
 
 ## Ver también
 

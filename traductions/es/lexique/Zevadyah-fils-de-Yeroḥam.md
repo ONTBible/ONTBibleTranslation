@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) significa «Yāh ha dado». *Yāh* es una forma corta de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Zəvadyāh y [[Yozavad-de-Gederah|Yōzāvād]] están en la misma tropa. Sus nombres están hechos de los dos mismos trozos, el nombre de Dios y el verbo *zāvad*, «hacer un regalo». Uno pone a Dios al final, el otro al principio.
 
-Zəvadyāh vino a Tsīqəlag con su hermano [[Yoʿeʾlah|Yōʿéʾlāh]]. Son hijos de Yəřoḥām, «*de Gədōř*» (*1 Crónicas* 12:8 (12:7)). Después de él, el relato cambia de lugar: se pasa al desierto.
+Zəvadyāh vino a [[Tsiqlag|Tsīqəlag]] con su hermano [[Yoʿeʾlah|Yōʿéʾlāh]]. Son hijos de [[Yeroḥam-de-Gedor|Yəřoḥām]], «*de [[Gedor-ville-de-Yehudah|Gədōř]]*» (*1 Crónicas* 12:8 (12:7)). Después de él, el relato cambia de lugar: se pasa al desierto.
 
 ## Ver también
 

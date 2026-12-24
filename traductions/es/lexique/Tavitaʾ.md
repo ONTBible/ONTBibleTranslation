@@ -8,15 +8,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Tavīthāʾ* / טַבִיתָא | *Tabitha* / Ταβιθά). Es un nombre arameo, escrito en letras griegas. Significa «gacela». El propio texto lo traduce al griego: *Dorkas* (*Hechos de los Apóstoles* 9:36).
 
 ## Unas túnicas mostradas llorando
 
-Tavīthāʾ es una discípula de Yāfō, a orillas del mar. Hace mucho bien a su alrededor y da a los pobres. Cae enferma y muere. Lavan su cuerpo y lo ponen en la habitación de arriba.
+Tavīthāʾ es una discípula de [[Yafo|Yāfō]], a orillas del mar. Hace mucho bien a su alrededor y da a los pobres. Cae enferma y muere. Lavan su cuerpo y lo ponen en la habitación de arriba.
 
-Kéfāʾ está muy cerca, en Lod. Dos hombres corren a buscarlo. Cuando sube, las viudas lo rodean llorando. ==Le muestran las túnicas y los mantos que Tavīthāʾ cosía cuando estaba con ellas== (*Hechos de los Apóstoles* 9:39).
+[[Kefaʾ|Kéfāʾ]] está muy cerca, en [[Lod]]. Dos hombres corren a buscarlo. Cuando sube, las viudas lo rodean llorando. ==Le muestran las túnicas y los mantos que Tavīthāʾ cosía cuando estaba con ellas== (*Hechos de los Apóstoles* 9:39).
 
 ## «Levántate»
 

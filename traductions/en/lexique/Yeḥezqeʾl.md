@@ -9,7 +9,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yəḥèzqéʾl* / יְחֶזְקֵאל) — a verb in the imperfect, and **ʾÉl**. The verb is *ḥāzaq* (חָזַק): ==to be firm, to hold fast, to harden==. So the name says ==**ʾÉl** makes firm==, or ==may **ʾÉl** make firm== — the Hebrew leaves both open.
 
@@ -19,9 +19,9 @@ The text itself does not connect this word with the man's name. It uses the same
 
 ## Beside the canal
 
-He is a ==**kohén**==, son of Būzī, deported to [[Kasdīm]] with King Yəhōyākhīn. ==A **kohén** without a house of **YHWH**==, very far from the altar where he should have served. He lives beside the [[Kevar|Kəvāř]], a canal that is placed near Nippur.
+He is a ==**kohén**==, son of [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], deported to [[Kasdīm]] with King [[Yehoyakhin|Yəhōyākhīn]]. ==A **kohén** without a house of **YHWH**==, very far from the altar where he should have served. He lives beside the [[Kevar|Kəvāř]], a canal that is placed near Nippur.
 
-“*The thirtieth year*”: perhaps his own — the age at which the Ləwiyyim entered service (*Numbers* 4:3). The text does not say. That day, ==the **shāmayim** open== (*Ezekiel* 1:1).
+“*The thirtieth year*”: perhaps his own — the age at which the [[Lewi|Ləwiyyim]] entered service (*Numbers* 4:3). The text does not say. That day, ==the **shāmayim** open== (*Ezekiel* 1:1).
 
 What he sees, he never names directly. Everything is *like*, *the appearance of*, *the likeness of*. And when he reaches the summit, the words pile up: “*it was the appearance of the likeness of the* **kāvōd** *of* **YHWH**” (*Ezekiel* 1:28). ==Three screens before the thing itself.== Then he falls on his face.
 
@@ -51,7 +51,7 @@ One thing to know: ==the book never uses the word **mèřkāvāh**==. It is the 
 
 The Hebrew text has this name three times. The third is ==another man==: the head of the twentieth of the divisions of **kohén**, in the time of [[Dāwid]] (*1 Chronicles* 24:16).
 
-The book also speaks of a just and wise *Danʾel*, with [[Noaḥ]] and [[ʾIyyōv]] (*Ezekiel* 14:14; 28:3). Is it [[Dāniyyéʾl]], or an older sage? ==The ONT does not decide.==
+The book also speaks of a just and wise [[Daniyyeʾl|Danʾel]], with [[Noaḥ]] and [[ʾIyyōv]] (*Ezekiel* 14:14; 28:3). Is it [[Dāniyyéʾl]], or an older sage? ==The ONT does not decide.==
 
 ## See also
 

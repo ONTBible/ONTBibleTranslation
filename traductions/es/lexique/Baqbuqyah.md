@@ -8,23 +8,23 @@
 - *u*: como en «luna».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Baqbuqyāh* / בַּקְבֻּקְיָה). Se oye en él *baqbuq*, el cántaro, y *Yāh*, una forma corta de **YHWH**. Pero no se sabe qué significa el conjunto.
 
 ## Segundo en el canto
 
-Baqbuqyāh es un Léwī. Vive en Yəřūshālayim en tiempos de Nəḥèmyāh. [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], un descendiente del cantor ʾĀsāf, es el que empieza: entona la alabanza en el momento de la oración. Baqbuqyāh viene justo después de él, «*segundo entre sus hermanos*» (*Nehemías* 11:17).
+Baqbuqyāh es un [[Lewi|Léwī]]. Vive en [[Yerushalayim|Yəřūshālayim]] en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], un descendiente del cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], es el que empieza: entona la alabanza en el momento de la oración. Baqbuqyāh viene justo después de él, «*segundo entre sus hermanos*» (*Nehemías* 11:17).
 
 ## Cara a cara
 
-Otra lista habla de los Ləwiyyim que volvieron de Bāvèl con Zəřubbāvèl. Mattanyāh dirige allí los cantos. Baqbuqyāh y [[ʿUnni-en-face-des-chanteurs|ʿUnnī]] están «*frente a ellos*», cada uno en su turno de guardia (*Nehemías* 12:9). ==Se imagina uno dos grupos, el uno delante del otro.== El texto no dice si se respondían cantando.
+Otra lista habla de los [[Lewi|Ləwiyyim]] que volvieron de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]]. [[Mattanyah-qui-entonne-la-louange|Mattanyāh]] dirige allí los cantos. Baqbuqyāh y [[ʿUnni-en-face-des-chanteurs|ʿUnnī]] están «*frente a ellos*», cada uno en su turno de guardia (*Nehemías* 12:9). ==Se imagina uno dos grupos, el uno delante del otro.== El texto no dice si se respondían cantando.
 
 ## Guardián de los almacenes
 
-El nombre vuelve una tercera vez, siempre al lado del de Mattanyāh. Esta vez son seis los que velan como porteros «*sobre los almacenes de las puertas*» (*Nehemías* 12:25).
+El nombre vuelve una tercera vez, siempre al lado del de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]]. Esta vez son seis los que velan como porteros «*sobre los almacenes de las puertas*» (*Nehemías* 12:25).
 
-¿Cantor o portero? Pudo ser las dos cosas. Pero un largo tiempo separa el primer regreso y a Nəḥèmyāh. Puede ser, pues, que dos hombres llevaran este nombre, uno después del otro.
+¿Cantor o portero? Pudo ser las dos cosas. Pero un largo tiempo separa el primer regreso y a [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Puede ser, pues, que dos hombres llevaran este nombre, uno después del otro.
 
 ## Cómo lo sabemos
 

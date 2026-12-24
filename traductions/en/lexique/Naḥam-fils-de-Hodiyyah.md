@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Naḥam* / נַחַם). The name means “consolation”.
 
 ## A brother everyone knew
 
-To identify a woman, the text says that she is “*sister of Naḥam*” (*1 Chronicles* 4:19). So Naḥam must have been a well-known man in Yəhūdāh. The words that follow, “*father of Qəʿīlāh*”, may refer to him or to one of his sister's sons.
+To identify a woman, the text says that she is “*sister of Naḥam*” (*1 Chronicles* 4:19). So Naḥam must have been a well-known man in [[Yehudah|Yəhūdāh]]. The words that follow, “*father of [[Qeʿilah|Qəʿīlāh]]*”, may refer to him or to one of his sister's sons.
 
-Qəʿīlāh is a town of Yəhūdāh. Dāwid, with his small troop, saved it from the Pəlishtīm who were plundering its threshing floors (*1 Samuel* 23:1-5).
+[[Qeʿilah|Qəʿīlāh]] is a town of [[Yehudah|Yəhūdāh]]. [[Dawid|Dāwid]], with his small troop, saved it from the [[Pelishtim|Pəlishtīm]] who were plundering its threshing floors (*1 Samuel* 23:1-5).
 
 ## See also
 

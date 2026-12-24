@@ -9,21 +9,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה). The name means “Yāh has remembered”. *Yāh* is a short form of **YHWH**.
 
 ## Six months
 
-His father [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] reigned for forty-one years. Zəkhařyāh lasts only six months in Shoməřōn (*2 Kings* 15:8). The book says that he does what is **řaʿ**, like his fathers.
+His father [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] reigned for forty-one years. Zəkhařyāh lasts only six months in [[Shomron|Shoməřōn]] (*2 Kings* 15:8). The book says that he does what is **řaʿ**, like his fathers.
 
 A man named [[Shallum-fils-de-Yavesh|Shallūm]] plots against him. ==He strikes him in front of the people, kills him and takes his place== (*2 Kings* 15:10).
 
 ## The fourth generation
 
-The text then stops at an old promise. **YHWH** had said to Zəkhařyāh's great-great-grandfather, [[Yehuʾ|Yéhūʾ]]: “*Sons of the fourth generation will sit for you on the throne of Yisřāʾél*” (*2 Kings* 15:12).
+The text then stops at an old promise. **YHWH** had said to Zəkhařyāh's great-great-grandfather, [[Yehuʾ|Yéhūʾ]]: “*Sons of the fourth generation will sit for you on the throne of [[Yisraʾel|Yisřāʾél]]*” (*2 Kings* 15:12).
 
-The count is exact. After Yéhūʾ reigned Yəhōʾāḥāz, Yōʾāsh, Yāřovʿām and Zəkhařyāh. No other member of the family will come to the throne.
+The count is exact. After [[Yehuʾ|Yéhūʾ]] reigned [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] and Zəkhařyāh. No other member of the family will come to the throne.
 
 ## See also
 

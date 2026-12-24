@@ -6,15 +6,15 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Filippos* / Φίλιππος). Es un nombre griego: «que ama los caballos», de *filos*, amigo, y *hippos*, caballo.
 
 ## El hermano de al lado
 
-El año quince de [[Tiberios]], el país está repartido. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] tiene el Gālīl. Su hermano Filippos es tetrarca, pequeño príncipe bajo la autoridad de Rōmē, «*del país de Itouraia y de Trakhōnitis*» (*Lucas* 3:1). Esas tierras están al oriente del Yařdén, hacia el septentrión.
+El año quince de [[Tiberios]], el país está repartido. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] tiene el [[Galil|Gālīl]]. Su hermano Filippos es tetrarca, pequeño príncipe bajo la autoridad de [[Rome|Rōmē]], «*del país de Itouraia y de [[Trakhonitis|Trakhōnitis]]*» (*Lucas* 3:1). Esas tierras están al oriente del [[Yarden|Yařdén]], hacia el septentrión.
 
-Otro versículo habla de un [[Filippos-premier-mari-de-Herodias|Filippos]], hermano también él de Hērōdēs: Hērōdēs le quitó a Hērōdias, su **ʾishshāh** (*Mateo* 14:3). El texto no dice si es este o un segundo hermano con el mismo nombre.
+Otro versículo habla de un [[Filippos-premier-mari-de-Herodias|Filippos]], hermano también él de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]]: [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] le quitó a [[Herodias|Hērōdias]], su **ʾishshāh** (*Mateo* 14:3). El texto no dice si es este o un segundo hermano con el mismo nombre.
 
 ## Ver también
 

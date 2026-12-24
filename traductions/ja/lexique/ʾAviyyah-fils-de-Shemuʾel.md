@@ -1,0 +1,56 @@
+# ʾĂviyyāh、Shəmūʾélの息子
+
+## 発音
+
+*ʾa-viy-YA* — *YA*を強く発音します。
+
+- *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
+- *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
+- *h*：語の終わりでは聞こえません。
+- *yy*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*ʾĂviyyāh* / אֲבִיָּה)。この名は「*Yāh*はわたしの父だ」という意味です。*Yāh*は**YHWH**の短い形です。
+
+## Bəʾéř Shèvaʿの裁く人
+
+[[Shemuʾel|Shəmūʾél]]は年をとりました。二人の息子を、[[Yisraʾel|Yisřāʾél]]の裁く人に立てます。ʾĂviyyāhは、[[Yoʾel-fils-de-Shemuʾel|Yōʾél]]に次ぐ二番目です。二人は、この地の南の果ての[[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]で裁きの座につきます（*サムエル記上* 8:2）。
+
+二人の生き方は、父とは違います。もうけを追い、「*贈り物を取り、**mishpāt**を曲げた*」。まっすぐな裁きのことです（*サムエル記上* 8:3）。
+
+## 長老たちの願い
+
+[[Yisraʾel|Yisřāʾél]]の長老たちが、[[Shemuʾel|Shəmūʾél]]のところに来ます。==あなたは年をとり、息子たちはあなたの道を歩んでいない。わたしたちに**mèlèkh**を与えてほしい、と彼らは言います==（*サムエル記上* 8:5）。こうして[[Yisraʾel|Yisřāʾél]]は、最初の王[[Shaʾul-fils-de-Qish|Shāʾūl]]を持つことになります。
+
+ʾĂviyyāhは、[[Shemuʾel|Shəmūʾél]]の息子の一覧にもう一度出てきます（*歴代誌上* 6:13 (6:28)）。そこでは、この一件は語られません。
+
+## あわせて読む
+
+家：父[[Shemuʾel|Shəmūʾél]]。
+
+兄弟：[[Yoʾel-fils-de-Shemuʾel|Yōʾél]]。
+
+## 同じ名の人
+
+ほかに6人がこの名を持っています。
+
+- [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh、Ḥètsřōnの妻]]
+- [[ʾAviyyah-fils-de-Bekher|ʾĂviyyāh、Bèkhèřの息子]]
+- [[ʾAviyyah-fils-de-Yarovʿam|ʾĂviyyāh、Yāřovʿāmの息子]]
+- [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh、Řəḥavʿāmの息子]]
+- [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh、第八の組のkohén]]
+- [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh、Bāvèlから帰ったkohén]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲבִיָּהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、29番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · אֲבִיָּה
+
+この名を持つ人は何人もいます。29番は、その全員に共通の番号です。

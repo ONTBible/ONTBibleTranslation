@@ -10,7 +10,7 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Tsidqiyyāhū* / צִדְקִיָּהוּ) significa «mi justicia es **YHWH**». La palabra hebrea, *tsèdèq*, dice lo que es recto, lo que está en su lugar.
 
@@ -22,7 +22,7 @@ La carta de [[Yirmeyahu|Yiřməyāhū]] los desenmascara a los dos. **YHWH** dic
 
 ## El fuego
 
-El **mèlèkh** de Bāvèl los hará asar al fuego. La carta anuncia que su muerte se volverá un dicho entre los exiliados. Cuando se quiera desear una desgracia, se dirá: que **YHWH** te trate como a Tsidqiyyāhū y a ʾAḥʾāv (*Jeremías* 29:22).
+El **mèlèkh** de [[Bavel|Bāvèl]] los hará asar al fuego. La carta anuncia que su muerte se volverá un dicho entre los exiliados. Cuando se quiera desear una desgracia, se dirá: que **YHWH** te trate como a Tsidqiyyāhū y a [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] (*Jeremías* 29:22).
 
 ## Ver también
 

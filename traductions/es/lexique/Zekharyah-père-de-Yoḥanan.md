@@ -9,25 +9,25 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==acordarse==, y *Yāh*. ==**YHWH** se ha acordado.== Acordarse, en hebreo, es ==actuar por aquel de quien uno se acuerda==. ==Es el mismo **shém**== que el del **nāvīʾ** de la vuelta, [[Zekharyah-le-naviʾ|Zəkhařyāh, el nāvīʾ]], y el del **kohén** lapidado en el patio, [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, hijo de Yəhōyādāʿ]] — un nombre de **kohănīm** tanto como de **nəvīʾīm**. El griego lo escribe Ζαχαρίας; es el mismo nombre.
 
 ## El kohén en el hékhāl
 
-Zəkhařyāh, **kohén** de la clase de ʾĂviyyāh, en tiempos de *Hērōdēs* (Herodes), rey de Judea (*Lucas* 1:5). La clase de ʾĂviyyāh es ==el octavo de los veinticuatro turnos de servicio== que *1 Crónicas* atribuye a los **kohănīm** por sorteo (*1 Crónicas* 24:10). Su mujer, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], es ==de las hijas de ʾAhăřon==: las dos casas son de **kohănīm**. «*Los dos eran* **tsaddīqīm** *delante de* **ʾĔlohīm**», y no tienen hijos; están avanzados en sus días (*Lucas* 1:6-7).
+Zəkhařyāh, **kohén** de la clase de [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], en tiempos de [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] (Herodes), rey de [[Yehudah|Yəhūdāh]] (*Lucas* 1:5). La clase de [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] es ==el octavo de los veinticuatro turnos de servicio== que *1 Crónicas* atribuye a los **kohănīm** por sorteo (*1 Crónicas* 24:10). Su mujer, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], es ==de las hijas de [[ʾAharon|ʾAhăřon]]==: las dos casas son de **kohănīm**. «*Los dos eran* **tsaddīqīm** *delante de* **ʾĔlohīm**», y no tienen hijos; están avanzados en sus días (*Lucas* 1:6-7).
 
-La suerte lo designa para ofrecer el incienso en el *hékhāl* (*Lucas* 1:9). ==[[Gavřīʾél]] está allí de pie, a la derecha del altar==, y le anuncia un hijo. Él pregunta en qué conocerá la cosa (*Lucas* 1:18), y recibe el silencio: ==mudo hasta el nacimiento==. Cuando quieren llamar al niño como a su padre, pide una tablilla y escribe: «*Yōḥānān es su nombre*» (*Lucas* 1:63). Entonces su boca se abre.
+La suerte lo designa para ofrecer el incienso en el *hékhāl* (*Lucas* 1:9). ==[[Gavřīʾél]] está allí de pie, a la derecha del altar==, y le anuncia un hijo. Él pregunta en qué conocerá la cosa (*Lucas* 1:18), y recibe el silencio: ==mudo hasta el nacimiento==. Cuando quieren llamar al niño como a su padre, pide una tablilla y escribe: «[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *es su nombre*» (*Lucas* 1:63). Entonces su boca se abre.
 
 ## El canto de un hombre que se acuerda
 
 Es llenado de **Řūaḥ ha-Qodèsh**, y habla como hablan los **nəvīʾīm** (*Lucas* 1:67). Su canto dice, entre otras cosas, que **ʾĔlohīm** quiso ==acordarse de su **Bəřīth** santa, del juramento== hecho a [[ʾAvřāhām]] (*Lucas* 1:72-73).
 
-*Zəkhařyāh*, **YHWH** se acuerda. *ʾĔlīshèvaʿ*, su mujer, ==mi **ʾÉl** es juramento==. ==Los dos nombres están en la frase.== Lūqās escribe en griego y no lo señala; es el hebreo detrás de los nombres lo que se lo hace oír a la ONT.
+*Zəkhařyāh*, **YHWH** se acuerda. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], su mujer, ==mi **ʾÉl** es juramento==. ==Los dos nombres están en la frase.== [[Loukas|Lūqās]] escribe en griego y no lo señala; es el hebreo detrás de los nombres lo que se lo hace oír a la ONT.
 
 ## Ver también
 
-Su hijo: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Su mujer: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ, madre de Yōḥānān]], que lleva el nombre de la esposa de ʾAhăřon, [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ, hija de ʿAmmīnādāv]]. El que le habla en el *hékhāl*: [[Gavřīʾél]]. La pariente que viene a su casa: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
+Su hijo: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Su mujer: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ, madre de Yōḥānān]], que lleva el nombre de la esposa de [[ʾAharon|ʾAhăřon]], [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ, hija de ʿAmmīnādāv]]. El que le habla en el *hékhāl*: [[Gavřīʾél]]. La pariente que viene a su casa: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
 
 El mismo **shém**, llevado por otros: [[Zekharyah-le-naviʾ|Zəkhařyāh, el nāvīʾ]], [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, hijo de Yəhōyādāʿ]].
 

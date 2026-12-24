@@ -9,21 +9,21 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Bèřèkhyāhū* / בֶּרֶכְיָהוּ). The name means “Yāh blesses”. Yāh is a short form of **YHWH**.
 
 ## The father of a singer
 
-Dāwid has had the ark of the commitment with **ʾĔlohīm** brought to Yəřūshālayim. It has found a place to rest. Now men are needed to sing before it.
+[[Dawid|Dāwid]] has had the ark of the commitment with **ʾĔlohīm** brought to [[Yerushalayim|Yəřūshālayim]]. It has found a place to rest. Now men are needed to sing before it.
 
-Three singers are placed at the head. [[Heman-le-chanteur|Hémān]] is in the middle. On his right stands [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the son of Bèřèkhyāhū (*1 Chronicles* 6:24 (6:39)). The text then goes back from father to son, from Bèřèkhyāhū to Léwī, to say what family ʾĀsāf comes from.
+Three singers are placed at the head. [[Heman-le-chanteur|Hémān]] is in the middle. On his right stands [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the son of Bèřèkhyāhū (*1 Chronicles* 6:24 (6:39)). The text then goes back from father to son, from Bèřèkhyāhū to [[Lewi-fils-de-Yaʿaqov|Léwī]], to say what family [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] comes from.
 
 ## The day the ark goes up
 
-The name comes back on the day the ark is carried. The Ləwiyyim, the men of the tribe of Léwī, choose their musicians: ʾĀsāf, “*son of Bèřèkhyāhū*”, is one of them (*1 Chronicles* 15:17). He will play the bronze cymbals.
+The name comes back on the day the ark is carried. The [[Lewi|Ləwiyyim]], the men of the tribe of [[Lewi|Léwī]], choose their musicians: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], “*son of Bèřèkhyāhū*”, is one of them (*1 Chronicles* 15:17). He will play the bronze cymbals.
 
-A few lines further on, a Bèřèkhyāh guards the entrance by the ark with [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]]: they are “*gatekeepers for the ark*” (*1 Chronicles* 15:23). It is the same name, a little shorter. Is it the father of ʾĀsāf, or another man? The text does not say.
+A few lines further on, a Bèřèkhyāh guards the entrance by the ark with [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]]: they are “*gatekeepers for the ark*” (*1 Chronicles* 15:23). It is the same name, a little shorter. Is it the father of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], or another man? The text does not say.
 
 ## See also
 

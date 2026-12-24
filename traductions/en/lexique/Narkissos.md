@@ -7,15 +7,15 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Narkissos* / Νάρκισσος). It is the name of a flower, the narcissus.
 
 ## A divided house
 
-“*Greet those of the house of Narkissos who are in the Lord*” (*Romans* 16:11). Shāʾūl does not greet the whole house. He is precise: those who are “in the Lord”, that is, attached to Yéshūaʿ. There may have been, under the same roof, people who were not.
+“*Greet those of the house of Narkissos who are in the Lord*” (*Romans* 16:11). [[Shaʾul-de-Tarsos|Shāʾūl]] does not greet the whole house. He is precise: those who are “in the Lord”, that is, attached to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. There may have been, under the same roof, people who were not.
 
-Of Narkissos, the master of this house in Rōmē, we learn nothing. The letter does not greet him and does not say what he thought. [[Herodion|Hērōdiōn]] is named in the same sentence.
+Of Narkissos, the master of this house in [[Rome|Rōmē]], we learn nothing. The letter does not greet him and does not say what he thought. [[Herodion|Hērōdiōn]] is named in the same sentence.
 
 ## How we know this
 

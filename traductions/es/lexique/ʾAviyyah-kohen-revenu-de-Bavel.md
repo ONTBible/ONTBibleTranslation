@@ -9,19 +9,19 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה) significa «Yāh es mi padre». Yāh es una forma corta de **YHWH**.
 
 ## Una familia que dura
 
-Bajo Dāwid, los **kohănīm** estaban repartidos en veinticuatro grupos para servir por turnos. El octavo llevaba el nombre de un [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*1 Crónicas* 24:10).
+Bajo [[Dawid|Dāwid]], los **kohănīm** estaban repartidos en veinticuatro grupos para servir por turnos. El octavo llevaba el nombre de un [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*1 Crónicas* 24:10).
 
-Siglos más tarde, un ʾĂviyyāh figura entre los jefes de **kohănīm** que subieron de Bāvèl en el primer regreso. Es el duodécimo (*Nehemías* 12:4). El texto no dice si desciende del otro. Después de él, [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] dirige la familia (*Nehemías* 12:17).
+Siglos más tarde, un ʾĂviyyāh figura entre los jefes de **kohănīm** que subieron de [[Bavel|Bāvèl]] en el primer regreso. Es el duodécimo (*Nehemías* 12:4). El texto no dice si desciende del otro. Después de él, [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] dirige la familia (*Nehemías* 12:17).
 
 ## En el compromiso del pueblo
 
-En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un ʾĂviyyāh sella el documento donde el pueblo escribe sus promesas. Se encuentra entre [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] y [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] (*Nehemías* 10:8 (10:7)). Miyyāmin ya lo seguía en la lista del regreso. El orden de las familias no se movió mucho, pues, aunque los hombres probablemente cambiaron.
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un ʾĂviyyāh sella el documento donde el pueblo escribe sus promesas. Se encuentra entre [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] y [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] (*Nehemías* 10:8 (10:7)). [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] ya lo seguía en la lista del regreso. El orden de las familias no se movió mucho, pues, aunque los hombres probablemente cambiaron.
 
 ## El mismo nombre
 

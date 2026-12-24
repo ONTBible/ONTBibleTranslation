@@ -10,13 +10,13 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Pədāh-Tsūř* / פְּדָה־צוּר). The name means “the Rock has redeemed”. To redeem someone is to pay to set them free. The Rock is here a way of naming God.
 
 ## Names of stone
 
-On the list of the twelve leaders who help Moshèh, three names contain the word *tsūř*, rock: ʾĔlītsūř, of the tribe of Řəʾūvén; Tsūřīshaddāy, of Shimʿōn; and Pədāh-Tsūř, of [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Numbers* 1:5-10).
+On the list of the twelve leaders who help [[Mosheh|Moshèh]], three names contain the word *tsūř*, rock: [[ʾElitsur|ʾĔlītsūř]], of the tribe of [[Reʾuven|Řəʾūvén]]; [[Tsurishadday|Tsūřīshaddāy]], of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]; and Pədāh-Tsūř, of [[Menashsheh|Mənashshèh]] (*Numbers* 1:5-10).
 
 A rock, in the desert, gives shade and shelter. Families from several tribes chose this word to speak of their God.
 

@@ -6,13 +6,13 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Ḥadlāy* / חַדְלָי): we do not know what this name means. No other man bears it in the Bible.
 
 ## The father of the fourth leader
 
-Ḥadlāy is known through his son [[ʿAmasaʾ-fils-de-Ḥadlay|ʿĂmāsāʾ]], a leader of ʾÈfřayim. This son stands up against soldiers who are bringing back captives from Yəhūdāh (*2 Chronicles* 28:12). The book cites four leaders that day, each with his father's name. That of Ḥadlāy ends the line. He himself does not speak and does nothing in the story.
+Ḥadlāy is known through his son [[ʿAmasaʾ-fils-de-Ḥadlay|ʿĂmāsāʾ]], a leader of [[ʾEfrayim|ʾÈfřayim]]. This son stands up against soldiers who are bringing back captives from [[Yehudah|Yəhūdāh]] (*2 Chronicles* 28:12). The book cites four leaders that day, each with his father's name. That of Ḥadlāy ends the line. He himself does not speak and does nothing in the story.
 
 ## See also
 

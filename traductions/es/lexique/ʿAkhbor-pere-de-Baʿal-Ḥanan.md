@@ -8,19 +8,19 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*ʿAkhbōř* / עַכְבּוֹר). El nombre significa «ratón». Los nombres de animales no son raros en esta región: un hijo de Tsivʿōn, en el mismo capítulo, se llama «halcón».
+(*ʿAkhbōř* / עַכְבּוֹר). El nombre significa «ratón». Los nombres de animales no son raros en esta región: un hijo de [[Tsivʿon|Tsivʿōn]], en el mismo capítulo, se llama «halcón».
 
 ## Nombrado con su hijo
 
-ʿAkhbōř no reinó. Se lo conoce por [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]], el séptimo **mèlèkh** de ʾĔdōm (*Génesis* 36:38). Cuando muere un rey, la lista suele escribir solo su nombre. Para este, el *Génesis* repite también el del padre: «*Baʿal Ḥānān, hijo de ʿAkhbōř, murió*» (*Génesis* 36:39).
+ʿAkhbōř no reinó. Se lo conoce por [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]], el séptimo **mèlèkh** de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:38). Cuando muere un rey, la lista suele escribir solo su nombre. Para este, el *Génesis* repite también el del padre: «[[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]]*, hijo de ʿAkhbōř, murió*» (*Génesis* 36:39).
 
 La lista dice de dónde venían todos los demás reyes. Para ʿAkhbōř y su hijo, no da ni ciudad ni país.
 
 ## Otro ʿAkhbōř
 
-*1 Crónicas* 1:49 lo nombra una última vez. Siglos después, un [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servirá al **mèlèkh** Yoʾshiyyāhū en Yəřūshālayim (*2 Reyes* 22:12). Es de Yəhūdāh y no tiene nada que ver con el padre de Baʿal Ḥānān.
+*1 Crónicas* 1:49 lo nombra una última vez. Siglos después, un [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] servirá al **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 22:12). Es de [[Yehudah|Yəhūdāh]] y no tiene nada que ver con el padre de [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## Ver también
 

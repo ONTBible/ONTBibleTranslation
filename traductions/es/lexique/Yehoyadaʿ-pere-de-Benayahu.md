@@ -8,29 +8,29 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yəhōyādāʿ* / יְהוֹיָדָע). El nombre significa «**YHWH** sabe». *Yəhō* es una forma corta de **YHWH**, y *yādaʿ* significa saber, conocer.
 
 ## Siempre «hijo de Yəhōyādāʿ»
 
-Este nombre se lee unas veinte veces, y casi siempre en la misma expresión: «*Bənāyāhū, hijo de Yəhōyādāʿ*». Ese hijo, [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], es el jefe de la guardia de [[Dawid|Dāwid]], y luego el del ejército de [[Shelomoh|Shəlomoh]]. Otros hombres se llamaban Bənāyāhū en la misma época. El nombre del padre permitía saber de cuál se hablaba.
+Este nombre se lee unas veinte veces, y casi siempre en la misma expresión: «[[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]*, hijo de Yəhōyādāʿ*». Ese hijo, [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], es el jefe de la guardia de [[Dawid|Dāwid]], y luego el del ejército de [[Shelomoh|Shəlomoh]]. Otros hombres se llamaban Bənāyāhū en la misma época. El nombre del padre permitía saber de cuál se hablaba.
 
 ## Una familia de Qavtsəʾél
 
-Un versículo dice un poco más. Presenta a Bənāyāhū como «*hijo de Yəhōyādāʿ, hijo de un hombre valiente, de numerosas hazañas, de Qavtsəʾél*» (*1 Crónicas* 11:22). El valor parece, pues, venir de lejos en esta casa.
+Un versículo dice un poco más. Presenta a [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] como «*hijo de Yəhōyādāʿ, hijo de un hombre valiente, de numerosas hazañas, de [[Qavtseʾel|Qavtsəʾél]]*» (*1 Crónicas* 11:22). El valor parece, pues, venir de lejos en esta casa.
 
-La frase deja una duda. El hombre de numerosas hazañas puede ser el padre de Yəhōyādāʿ, o bien el propio Bənāyāhū. Qavtsəʾél, su ciudad, se encuentra al mediodía de Yəhūdāh, cerca de la frontera de ʾĔdōm (*Josué* 15:21).
+La frase deja una duda. El hombre de numerosas hazañas puede ser el padre de Yəhōyādāʿ, o bien el propio [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]]. [[Qavtseʾel|Qavtsəʾél]], su ciudad, se encuentra al mediodía de [[Yehudah|Yəhūdāh]], cerca de la frontera de [[ʾEdom|ʾĔdōm]] (*Josué* 15:21).
 
 ## ¿Era kohén?
 
-Una lista de los jefes de tropas lo da a pensar. En ella, Bənāyāhū es «*hijo de Yəhōyādāʿ, el **kohén***», el que sirve en el santuario (*1 Crónicas* 27:5). ==Es el único lugar que le da ese título.==
+Una lista de los jefes de tropas lo da a pensar. En ella, [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] es «*hijo de Yəhōyādāʿ, el **kohén***», el que sirve en el santuario (*1 Crónicas* 27:5). ==Es el único lugar que le da ese título.==
 
-Otro pasaje va quizá en el mismo sentido. Cuando las tribus vienen a Ḥèvřōn para hacer de Dāwid su **mèlèkh**, un Yəhōyādāʿ conduce a la gente de ʾAhăřon, la familia de los **kohănīm**. Trae a tres mil setecientos hombres (*1 Crónicas* 12:28 (12:27)). Nada prueba que sea la misma persona.
+Otro pasaje va quizá en el mismo sentido. Cuando las tribus vienen a [[Ḥevron|Ḥèvřōn]] para hacer de [[Dawid|Dāwid]] su **mèlèkh**, un Yəhōyādāʿ conduce a la gente de [[ʾAharon|ʾAhăřon]], la familia de los **kohănīm**. Trae a tres mil setecientos hombres (*1 Crónicas* 12:28 (12:27)). Nada prueba que sea la misma persona.
 
 ## El nombre vuelve
 
-Más tarde, un [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], «*hijo de Bənāyāhū*», aconseja al **mèlèkh** (*1 Crónicas* 27:34). Si se trata del mismo Bənāyāhū, le había dado a su hijo el nombre de su padre.
+Más tarde, un [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], «*hijo de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]]*», aconseja al **mèlèkh** (*1 Crónicas* 27:34). Si se trata del mismo [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], le había dado a su hijo el nombre de su padre.
 
 ## Ver también
 

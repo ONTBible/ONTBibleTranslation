@@ -8,15 +8,15 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). El nombre significa «Yāh ha hecho». *Yāh* es una forma corta de **YHWH**.
 
 ## Quizá un hombre del tiempo de Dāwid
 
-ʿĂsāyāh es el último de una lista de siete hombres de la familia de Məřāřī, en la tribu de Léwī (*1 Crónicas* 6:15 (6:30)). Su padre es [[Ḥaggiyyah|Ḥaggiyyāh]].
+ʿĂsāyāh es el último de una lista de siete hombres de la familia de [[Merari|Məřāřī]], en la tribu de [[Lewi|Léwī]] (*1 Crónicas* 6:15 (6:30)). Su padre es [[Ḥaggiyyah|Ḥaggiyyāh]].
 
-Cuando Dāwid hace subir el arca a Yəřūshālayim, el jefe de la familia de Məřāřī se llama justamente [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Lo acompañan doscientos veinte parientes (*1 Crónicas* 15:6). La lista se detiene quizá en él porque es el mismo hombre. El texto no lo dice.
+Cuando [[Dawid|Dāwid]] hace subir el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]], el jefe de la familia de [[Merari|Məřāřī]] se llama justamente [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Lo acompañan doscientos veinte parientes (*1 Crónicas* 15:6). La lista se detiene quizá en él porque es el mismo hombre. El texto no lo dice.
 
 ## Ver también
 

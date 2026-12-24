@@ -7,13 +7,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Theudas* / Θευδᾶς). No se sabe qué significa este nombre.
 
 ## Cuatrocientos hombres
 
-A Theudas solo se lo conoce por un discurso de Gamlīʾél, un maestro de la *tōřāh*. El gran consejo de Yəřūshālayim quiere matar a los enviados de Yéshūaʿ. Gamlīʾél aconseja esperar, y da este ejemplo.
+A Theudas solo se lo conoce por un discurso de [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], un maestro de la *tōřāh*. El gran consejo de [[Yerushalayim|Yəřūshālayim]] quiere matar a los enviados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] aconseja esperar, y da este ejemplo.
 
 Theudas se levantó diciendo «*que él era alguien*» (*Hechos de los Apóstoles* 5:36). Unos cuatrocientos hombres lo siguieron. Lo mataron, sus partidarios se dispersaron, y no quedó nada de aquello. El texto no dice ni de dónde venía, ni qué quería, ni quién lo mató.
 

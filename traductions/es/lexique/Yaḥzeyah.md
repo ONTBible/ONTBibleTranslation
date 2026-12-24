@@ -8,13 +8,13 @@
 - *ze*: una *e* brevísima, casi comida. La *z* zumba, como en el inglés *zoo*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yaḥzəyāh* / יַחְזְיָה) significa «Yāh ve». Yāh es una forma corta de **YHWH**.
 
 ## ¿A favor o en contra?
 
-Llueve sobre Yəřūshālayim. La multitud, sentada afuera, acepta despedir a las mujeres extranjeras, pero pide tiempo. Entonces Yaḥzəyāh, hijo de [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]], y [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] «*se pusieron en pie sobre esto*» (*Esdras* 10:15).
+Llueve sobre [[Yerushalayim|Yəřūshālayim]]. La multitud, sentada afuera, acepta despedir a las mujeres extranjeras, pero pide tiempo. Entonces Yaḥzəyāh, hijo de [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]], y [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] «*se pusieron en pie sobre esto*» (*Esdras* 10:15).
 
 ==El hebreo puede entenderse de dos maneras==: se levantaron contra la decisión, o se hicieron cargo del asunto. La palabrita que abre la frase, «pero», hace pensar más bien en un rechazo. El texto no decide.
 

@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsāhʾél* / עֲשָׂהאֵל) means “God has made”.
 
 ## After the runner
 
-The [[ʿAsahʾel|first ʿĂsāhʾél]] in the Bible ran “*like a gazelle*” and died in war, in the time of Dāwid (*2 Samuel* 2:18). This one has a calmer task. He watches over the storerooms of the Temple: the grain, the oil and the wine given by the people. He is the fourth of the ten men placed under [[Konanyahu|Kōnanyāhū]] (*2 Chronicles* 31:13).
+The [[ʿAsahʾel|first ʿĂsāhʾél]] in the Bible ran “*like a gazelle*” and died in war, in the time of [[Dawid|Dāwid]] (*2 Samuel* 2:18). This one has a calmer task. He watches over the storerooms of the Temple: the grain, the oil and the wine given by the people. He is the fourth of the ten men placed under [[Konanyahu|Kōnanyāhū]] (*2 Chronicles* 31:13).
 
 ## The same name
 

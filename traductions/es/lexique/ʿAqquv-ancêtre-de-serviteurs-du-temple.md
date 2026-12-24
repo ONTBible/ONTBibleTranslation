@@ -10,13 +10,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*ʿAqqūv* / עַקּוּב) viene quizá de *ʿāqav*, agarrar por el talón, el verbo que se oye también en el nombre de Yaʿăqov.
+(*ʿAqqūv* / עַקּוּב) viene quizá de *ʿāqav*, agarrar por el talón, el verbo que se oye también en el nombre de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Presente aquí, ausente allá
 
-Los hijos de ʿAqqūv son servidores del templo, contados a la vuelta de Bāvèl después de los de [[Levanah|Ləvānāh]] y de [[Ḥagavah|Ḥăgāvāh]] (*Esdras* 2:45). Cuando *Nehemías* copia la lista, ya no están (*Nehemías* 7:48). El ojo del copista se saltó quizá una línea. Tres versículos más arriba, unos porteros descienden de otro [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] (*Esdras* 2:42). El libro los cuenta aparte.
+Los hijos de ʿAqqūv son servidores del templo, contados a la vuelta de [[Bavel|Bāvèl]] después de los de [[Levanah|Ləvānāh]] y de [[Ḥagavah|Ḥăgāvāh]] (*Esdras* 2:45). Cuando *Nehemías* copia la lista, ya no están (*Nehemías* 7:48). El ojo del copista se saltó quizá una línea. Tres versículos más arriba, unos porteros descienden de otro [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] (*Esdras* 2:42). El libro los cuenta aparte.
 
 ## El mismo nombre
 

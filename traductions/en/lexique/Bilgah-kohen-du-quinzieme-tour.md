@@ -6,13 +6,13 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bilgāh* / בִּלְגָּה) means “cheerfulness”, the bright look of someone who is smiling again.
 
 ## The fifteenth division
 
-Bilgāh is a **kohén**. When lots are drawn for the twenty-four groups, his comes out fifteenth (*1 Chronicles* 24:14). This gives him his place in the year: his group goes on duty when the fourteenth goes off. The change takes place from one shabbath to the next (*2 Chronicles* 23:8). The name comes back after the exile. A [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] is one of the leaders of the **kohănīm** who came back from Bāvèl (*Nehemiah* 12:5).
+Bilgāh is a **kohén**. When lots are drawn for the twenty-four groups, his comes out fifteenth (*1 Chronicles* 24:14). This gives him his place in the year: his group goes on duty when the fourteenth goes off. The change takes place from one Sabbath to the next (*2 Chronicles* 23:8). The name comes back after the exile. A [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] is one of the leaders of the **kohănīm** who came back from [[Bavel|Bāvèl]] (*Nehemiah* 12:5).
 
 ## The same name
 

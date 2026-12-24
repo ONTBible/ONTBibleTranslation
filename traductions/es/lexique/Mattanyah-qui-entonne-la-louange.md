@@ -8,19 +8,19 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) significa «don de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El que empieza
 
-Mattanyāh es un hombre de Léwī, de la familia de los cantores de [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]. Vive en Yəřūshālayim después de la vuelta de Bāvèl (*1 Crónicas* 9:15). Cuando se ora, es él quien da la salida: es «*el jefe para empezar*», el que lanza la alabanza (*Nehemías* 11:17). ==Los demás esperan su voz.== [[Baqbuqyah|Baqbuqyāh]] viene después de él, «*el segundo entre sus hermanos*».
+Mattanyāh es un hombre de [[Lewi|Léwī]], de la familia de los cantores de [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]. Vive en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]] (*1 Crónicas* 9:15). Cuando se ora, es él quien da la salida: es «*el jefe para empezar*», el que lanza la alabanza (*Nehemías* 11:17). ==Los demás esperan su voz.== [[Baqbuqyah|Baqbuqyāh]] viene después de él, «*el segundo entre sus hermanos*».
 
 ## Otras dos listas
 
-Una lista nombra a los Ləwiyyim subidos de Bāvèl con Zəřubbāvèl. Un Mattanyāh está en ella a cargo de los cantos de alabanza, él y sus hermanos (*Nehemías* 12:8).
+Una lista nombra a los [[Lewi|Ləwiyyim]] subidos de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]]. Un Mattanyāh está en ella a cargo de los cantos de alabanza, él y sus hermanos (*Nehemías* 12:8).
 
-Otra lista cuenta a Mattanyāh y Baqbuqyāh entre los porteros. Guardan los almacenes, cerca de las puertas (*Nehemías* 12:25).
+Otra lista cuenta a Mattanyāh y [[Baqbuqyah|Baqbuqyāh]] entre los porteros. Guardan los almacenes, cerca de las puertas (*Nehemías* 12:25).
 
 El nombre y el vecino son los mismos. Pero estas listas no hablan todas de la misma época. ¿Es un solo hombre, que habría vivido mucho tiempo? ¿O una familia que conserva el nombre de su antepasado? El texto no lo dice.
 

@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי). The name is linked to the verb *zākhař*, to remember.
 
 ## The first of a series
 
-Twelve men are called Zikhřī in the Bible. This one is the oldest. He is the third son of [[Yitshar|Yitshāř]], and the cousin of Moshèh and ʾAhăřon (*Exodus* 6:21).
+Twelve men are called Zikhřī in the Bible. This one is the oldest. He is the third son of [[Yitshar|Yitshāř]], and the cousin of [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]] (*Exodus* 6:21).
 
-When the books of *Chronicles* take up the family of Yitshāř again, they name only one leader, [[Shelomit-fils-de-Yitshar|Shəlomīth]] (*1 Chronicles* 23:18). Zikhřī no longer appears there. The text does not say whether he had children.
+When the books of *Chronicles* take up the family of [[Yitshar|Yitshāř]] again, they name only one leader, [[Shelomit-fils-de-Yitshar|Shəlomīth]] (*1 Chronicles* 23:18). Zikhřī no longer appears there. The text does not say whether he had children.
 
 ## See also
 

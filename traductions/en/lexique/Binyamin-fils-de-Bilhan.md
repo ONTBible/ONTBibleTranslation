@@ -6,15 +6,15 @@
 
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Binyāmin* / בִּנְיָמִן) means “son of the right hand”.
 
 ## The ancestor's name
 
-[[Bilhan-fils-de-Yediʿaʾel|Bilhān]] has seven sons. He calls the second Binyāmin (*1 Chronicles* 7:10). It is the name of his own grandfather, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the son of Yaʿăqov, from whom the whole tribe descends.
+[[Bilhan-fils-de-Yediʿaʾel|Bilhān]] has seven sons. He calls the second Binyāmin (*1 Chronicles* 7:10). It is the name of his own grandfather, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], from whom the whole tribe descends.
 
-The first Binyāmin had received this name from his father, on the day his mother Řāḥél died giving birth to him (*Genesis* 35:18). Three generations later, the family gives it to a child again.
+The first Binyāmin had received this name from his father, on the day his mother [[Raḥel|Řāḥél]] died giving birth to him (*Genesis* 35:18). Three generations later, the family gives it to a child again.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל): no se sabe qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios.
 
 ## Tres jefes para sesenta hombres
 
-Por lo general, la lista de ʿÈzřāʾ da un solo jefe por familia. La de [[ʾAdoniqam|ʾĂdonīqām]] tiene tres, y el texto se cuida de anunciarlo: «*estos son sus nombres*» (*Esdras* 8:13). A Yəʿīʾél se lo nombra en medio, entre [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] y [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+Por lo general, la lista de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] da un solo jefe por familia. La de [[ʾAdoniqam|ʾĂdonīqām]] tiene tres, y el texto se cuida de anunciarlo: «*estos son sus nombres*» (*Esdras* 8:13). A Yəʿīʾél se lo nombra en medio, entre [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] y [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
 
 Su grupo es pequeño: sesenta hombres. No se indica el padre de ninguno de los tres.
 

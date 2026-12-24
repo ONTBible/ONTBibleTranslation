@@ -9,29 +9,29 @@
 
 ## La balanza del mercado
 
-Un comerciante tiene dos piedras en su bolsa. La grande, para comprar. La pequeña, para vender. El cliente no ve nada.
+Un vendedor lleva dos piedras en la bolsa. La grande, para comprar. La pequeña, para vender. El cliente no se da cuenta de nada.
 
 La ley conoce la trampa: «*No tendrás en tu bolsa piedra y piedra, una grande y una pequeña*» (*Deuteronomio* 25:13). Hacen falta «*balanzas de **tsèdèq**, piedras de **tsèdèq***» (*Levítico* 19:36).
 
-Esa es la palabra en su forma más sencilla. *Tsèdèq* (צֶדֶק), ==es lo que es justo como una balanza es justa==: la cosa es conforme a lo que debe ser, y ==eso se comprueba==.
+Esa es la palabra en su forma más sencilla. No pienses en el juez. Piensa en la pesa. El español lo sabe cuando dice «el kilo justo», «me queda justo», «justo ahí»: ni más, ni menos. *Tsèdèq* (צֶדֶק) es ==lo justo, como es justa una balanza==. La cosa es lo que debe ser, y ==eso se comprueba==.
 
 ## Tres palabras de una misma familia
 
 - El **tsèdèq** es la medida justa, el orden recto.
-- La **tsədāqāh** es de la misma raíz; dice a menudo el acto o el estado del que se mantiene en él.
+- La **tsədāqāh** es de la misma raíz; a menudo dice el acto o el estado del que se mantiene en él.
 - El **tsaddīq** es el hombre que está en ese orden.
 
-Las dos primeras están tan cerca que la Biblia las emplea a veces una por otra. Frente a ellas está el **řāshāʿ**, aquel a quien el juez quita la razón.
+Las dos primeras están tan cerca que la Biblia usa a veces una por otra. Enfrente está el **řāshāʿ**, aquel a quien el juez le quita la razón.
 
-Nuestra palabra «justicia» hace pensar en una idea, o en un tribunal. El **tsèdèq** puede estar en una piedra, en el fondo de una bolsa.
+En español, el adjetivo ha guardado la balanza, y el nombre la ha perdido: *justo* todavía pesa y mide; *justicia* nos lleva a una idea, o a un tribunal. El **tsèdèq** puede estar en una piedra, en el fondo de una bolsa.
 
 ## En la ciudad
 
-El juez tiene la misma obligación que el comerciante: «*Con **tsèdèq** juzgarás a tu prójimo*», sin favorecer ni al pobre ni al grande (*Levítico* 19:15). El *Deuteronomio* lo repite dos veces seguidas, como quien golpea con el puño: «**tsèdèq**, **tsèdèq**, *perseguirás*» (*Deuteronomio* 16:20).
+El juez tiene la misma obligación que el vendedor: «*Con **tsèdèq** juzgarás a tu prójimo*», sin favorecer ni al pobre ni al grande (*Levítico* 19:15). El *Deuteronomio* lo dice dos veces seguidas, como quien golpea la mesa: «**tsèdèq**, **tsèdèq**, *perseguirás*» (*Deuteronomio* 16:20).
 
-La palabra camina a menudo con el **mishpāt**, la decisión del juez: treinta versículos las tienen juntas. Mira cómo se ensamblan. Se dicta «*un* **mishpāt** *de* **tsèdèq**» (*Deuteronomio* 16:18). Y el versículo siguiente advierte que el **mishpāt**, por su parte, puede inclinarse: «*no harás inclinarse el* **mishpāt**» (16:19). Un salmo espera el movimiento inverso: «*hasta el* **tsèdèq** *volverá el* **mishpāt**» (*Salmos* 94:15). ==El **tsèdèq** es la medida, el **mishpāt** es la decisión que se pesa con ella.==
+La palabra va a menudo con el **mishpāt**, la decisión del juez: treinta versículos las tienen juntas. Mira cómo encajan. Se dicta «*un* **mishpāt** *de* **tsèdèq**» (*Deuteronomio* 16:18). Y el versículo siguiente avisa de que el **mishpāt** sí puede torcerse: «*no torcerás el* **mishpāt**» (16:19). Un salmo espera el movimiento inverso: «*hasta el* **tsèdèq** *volverá el* **mishpāt**» (*Salmos* 94:15). ==El **tsèdèq** es la medida; el **mishpāt**, la decisión que se pesa con ella.==
 
-Yəshaʿyāhū mira Yəřūshālayim y recuerda: «*El **tsèdèq** pasaba allí la noche, ¡y ahora asesinos!*» (*Isaías* 1:21) Habla de él como de un habitante que hubiera dejado la casa. Un día, dice, la llamarán de nuevo «*ciudad del* **tsèdèq**» (*Isaías* 1:26).
+[[Yeshaʿyahu|Yəshaʿyāhū]] mira [[Yerushalayim|Yəřūshālayim]] y recuerda: «*El **tsèdèq** pasaba allí la noche, ¡y ahora asesinos!*» (*Isaías* 1:21) Habla de él como de un vecino que se fue de la casa. Un día, dice, la llamarán de nuevo «*ciudad del* **tsèdèq**» (*Isaías* 1:26).
 
 ## Un rey que lleva ese nombre
 
@@ -47,6 +47,7 @@ Su nombre solo vuelve una vez en la Biblia hebrea, en un salmo dirigido a un rey
 
 - ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 119 veces, 49 de ellas en los *Salmos* y 25 en *Isaías*. Treinta versículos la tienen junto con **mishpāt**.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada צֶדֶק: lo que es recto, justo, conforme; las balanzas y los pesos justos son allí los primeros ejemplos.
+- [*Diccionario de la lengua española*, entrada «justo»](https://dle.rae.es/justo): lo que tiene, en número, peso o medida, ni más ni menos de lo que debe; y también lo que ajusta bien con otra cosa.
 
 ## Source
 

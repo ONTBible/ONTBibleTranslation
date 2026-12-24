@@ -8,7 +8,7 @@
 - *w*: as in “week”, with rounded lips.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Nīnəwéh* / נִינְוֵה) is the great city of [[ʾAssur|ʾAshshūř]], on the Tigris. Its ruins are across from Mosul, in Iraq. One of the two hills that cover them is still called *Nebi Yunus*, “the **nāvīʾ** Jonah”.
 
@@ -18,25 +18,25 @@ The city is very old. King Sennacherib made it the capital of Assyria, around th
 
 ## The city that turns around
 
-**YHWH** sends Yōnāh to Nīnəwéh. He runs away toward [[Tarshish|Tařshīsh]], at the other end of the world. A great fish brings him back.
+**YHWH** sends [[Yonah|Yōnāh]] to Nīnəwéh. He runs away toward [[Tarshish|Tařshīsh]], at the other end of the world. A great fish brings him back.
 
 He ends up going there, and he announces its ruin. Then the king comes down from his throne, takes off his robe and sits in the ashes (*Jonah* 3:6). ==Everyone changes course, and **YHWH** does **nāḥam**==: the harm he announced, he does not do (3:10).
 
-Yōnāh is furious. He knew it would end this way: “*you are an **ʾÉl** who shows favor and has compassion, slow to anger and great in* **ḥèsèd**” (4:2). That was why he had run away.
+[[Yonah|Yōnāh]] is furious. He knew it would end this way: “*you are an **ʾÉl** who shows favor and has compassion, slow to anger and great in* **ḥèsèd**” (4:2). That was why he had run away.
 
 The book closes on a question that **YHWH** asks him, without an answer: “*and I, should I not have pity on Nīnəwéh, the great city?*” There are more than a hundred and twenty thousand **ʾādām** there “*who cannot tell their right from their left, and animals in great number*” (4:11).
 
 ## The city that falls
 
-The other book is that of Naḥūm, and it is not gentle: “*woe, city of blood!*” (*Nahum* 3:1). Yəhūdāh had reasons to tremble. It is to Nīnəwéh that Sennacherib goes home after threatening Yəřūshālayim (*2 Kings* 19:36).
+The other book is that of [[Naḥum-le-naviʾ|Naḥūm]], and it is not gentle: “*woe, city of blood!*” (*Nahum* 3:1). [[Yehudah|Yəhūdāh]] had reasons to tremble. It is to Nīnəwéh that Sennacherib goes home after threatening [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 19:36).
 
-“*Nīnəwéh is laid waste, who will grieve for her?*” asks Naḥūm (3:7). ==The same city received both words.== The one that spares it, and the one that tells its end.
+“*Nīnəwéh is laid waste, who will grieve for her?*” asks [[Naḥum-le-naviʾ|Naḥūm]] (3:7). ==The same city received both words.== The one that spares it, and the one that tells its end.
 
 ## See also
 
 The cities named with it: [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kelaḥ|Kèlaḥ]] and [[Resen|Řèsèn]].
 
-The one who may have built it: [[Nimrod|Nimřod]]. The place Yōnāh was running to: [[Tarshish|Tařshīsh]].
+The one who may have built it: [[Nimrod|Nimřod]]. The place [[Yonah|Yōnāh]] was running to: [[Tarshish|Tařshīsh]].
 
 ## How we know this
 

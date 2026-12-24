@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yādōn* / יָדוֹן): we do not know what this name means.
 
 ## Come from another town
 
-Yādōn does not live in Yəřūshālayim. He is called “*the Méřonothī*”, from a place we know almost nothing about. He repairs the wall with [[Melatyah|Məlatyāh]] and men from Givʿōn and Mitspāh (*Nehemiah* 3:7). In the time of Dāwid, another man from the same place was in charge of the king's donkeys (*1 Chronicles* 27:30).
+Yādōn does not live in [[Yerushalayim|Yəřūshālayim]]. He is called “*the [[Meronot|Méřonothī]]*”, from a place we know almost nothing about. He repairs the wall with [[Melatyah|Məlatyāh]] and men from [[Givʿon|Givʿōn]] and [[Mitspah|Mitspāh]] (*Nehemiah* 3:7). In the time of [[Dawid|Dāwid]], another man from the same place was in charge of the king's donkeys (*1 Chronicles* 27:30).
 
 The end of the verse speaks of the seat of the governor of the land beyond the River. The Hebrew allows two readings: these men were under him, or else they repaired as far as his residence.
 

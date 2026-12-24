@@ -8,21 +8,21 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Řèqèm* / רֶקֶם). The name probably comes from a verb that means “to embroider”, to mix colored threads.
 
 ## After his brother
 
-Řèqèm is the third of the four sons of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chronicles* 2:43). In the next verse, the book follows the family of the fourth, [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], before coming back to him: “*and Řèqèm fathered Shammay*” (*1 Chronicles* 2:44).
+Řèqèm is the third of the four sons of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chronicles* 2:43). In the next verse, the book follows the family of the fourth, [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], before coming back to him: “*and Řèqèm fathered [[Shammay-fils-de-Reqem|Shammay]]*” (*1 Chronicles* 2:44).
 
-From [[Shammay-fils-de-Reqem|Shammay]] will come Māʿōn, then Béth Tsūř, two names of places south of Yəřūshālayim. The first two sons of Ḥèvřōn have no one after them in the list.
+From [[Shammay-fils-de-Reqem|Shammay]] will come [[Maʿon-fils-de-Shammay|Māʿōn]], then [[Bet-Tsur|Béth Tsūř]], two names of places south of [[Yerushalayim|Yəřūshālayim]]. The first two sons of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] have no one after them in the list.
 
 ## See also
 
 House: [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], the father.
 
-Brothers: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]] and [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Brothers: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]] and [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 Son: [[Shammay-fils-de-Reqem|Shammay]].
 

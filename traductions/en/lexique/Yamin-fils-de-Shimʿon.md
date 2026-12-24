@@ -6,19 +6,19 @@
 
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Yāmīn* / יָמִין). The name means “the right”, the right hand. You find this word again at the end of the name of Binyāmin, his uncle.
+(*Yāmīn* / יָמִין). The name means “the right”, the right hand. You find this word again at the end of the name of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], his uncle.
 
 ## Always the second
 
 There are four lists of the sons of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. From one list to the next, names change or disappear. Yāmīn does not move: he is the second everywhere, with the same name (*Genesis* 46:10; *Exodus* 6:15; *Numbers* 26:12; *1 Chronicles* 4:24).
 
-The Bible tells nothing about his life. He was part of the journey to Mitsřayim, with his grandfather Yaʿăqov.
+The Bible tells nothing about his life. He was part of the journey to [[Mitsrayim|Mitsřayim]], with his grandfather [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## A tribe that shrinks
 
-His descendants form “*the clan of the Yāmīnī*” (*Numbers* 26:12). At the beginning of the desert, the tribe of Shimʿōn had fifty-nine thousand three hundred men old enough to fight (*Numbers* 1:23). At the second count, near the Yařdén, only twenty-two thousand two hundred are left (*Numbers* 26:14). It is then the smallest of the tribes counted for war.
+His descendants form “*the clan of the Yāmīnī*” (*Numbers* 26:12). At the beginning of the desert, the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] had fifty-nine thousand three hundred men old enough to fight (*Numbers* 1:23). At the second count, near the [[Yarden|Yařdén]], only twenty-two thousand two hundred are left (*Numbers* 26:14). It is then the smallest of the tribes counted for war.
 
 ## See also
 

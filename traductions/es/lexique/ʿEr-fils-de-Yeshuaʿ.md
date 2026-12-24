@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉř* / עֵר | *Ēr* / Ἤρ). Dos letras en griego, dos en hebreo. El nombre quizá significa «despierto», el que no duerme.
 
 ## El nombre de un hijo muerto joven
 
-El primer [[ʿEr-fils-de-Yehudah|ʿÉř]] era el mayor de Yəhūdāh. Murió sin hijos, y Dāwid desciende de otro hijo de Yəhūdāh, Pèřèts (*Génesis* 38:7 y 38:29).
+El primer [[ʿEr-fils-de-Yehudah|ʿÉř]] era el mayor de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Murió sin hijos, y [[Dawid|Dāwid]] desciende de otro hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Perets-fils-de-Yehudah|Pèřèts]] (*Génesis* 38:7 y 38:29).
 
-Siglos más tarde, un descendiente de Dāwid lleva este nombre a su vez. Su padre es un [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], su hijo se llama [[Elmodam|Elmōdam]] (*Lucas* 3:28-29).
+Siglos más tarde, un descendiente de [[Dawid|Dāwid]] lleva este nombre a su vez. Su padre es un [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], su hijo se llama [[Elmodam|Elmōdam]] (*Lucas* 3:28-29).
 
 ## Ver también
 

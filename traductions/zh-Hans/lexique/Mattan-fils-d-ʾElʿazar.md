@@ -1,0 +1,41 @@
+# Mattān，ʾÈlʿāzāř 的儿子
+
+## 读音
+
+*mat-TAN*——重音在 *TAN*。
+
+- *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
+- *tt*：在这个字母上停留片刻。
+
+## **Shém**（名字）
+
+（*Mattān* / מַתָּן | *Matthan* / Ματθάν）。希腊文本写的是一个希伯来名字，意思是“礼物”。
+
+## Yōséf 的祖父
+
+Mattān 是 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] 的儿子，[[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] 的父亲（*马太福音* 1:15）。这样，他就是 [[Yosef-epoux-de-Miryam|Yōséf]] 的祖父。
+
+路加的名单给 [[Yosef-epoux-de-Miryam|Yōséf]] 列出的是另一位祖父，[[Mattat-pere-de-ʿEli|Matthat]]（*路加福音* 3:24）。两个名字很像，有人问过这是不是同一个人。但是他们的父亲不同：一个是 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]，另一个是 [[Lewi-fils-de-Malki|Léwī]]。文本没有办法让我们断定。
+
+## 另见
+
+家人：父亲 [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]。
+
+## 同名的人
+
+另有两个人也叫这个名字。
+
+- [[Mattan-kohen-du-Baʿal|Mattān，Baʿal 的 kohén]]
+- [[Mattan-pere-de-Shefatyah|Mattān，Shəfatyāh 的父亲]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 3157。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · מַתָּן
+
+新约是希腊文的，只这样写这个名字：Ματθάν。这里给出的希伯来文，是站在它背后的那个名字。

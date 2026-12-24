@@ -6,15 +6,15 @@
 
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Salmāʾ* / שַׂלְמָא). We do not know for certain what this name means. It resembles the word *salmāh*, the cloak.
 
 ## Two men named Salmāʾ around the same town
 
-This Salmāʾ is a son of [[Ḥur-de-Yehudah|Ḥūř]]. He is “*father of Béth Lèḥèm*”, that is, the ancestor or the founder of the town (*1 Chronicles* 2:51).
+This Salmāʾ is a son of [[Ḥur-de-Yehudah|Ḥūř]]. He is “*father of [[Beit-Leḥem|Béth Lèḥèm]]*”, that is, the ancestor or the founder of the town (*1 Chronicles* 2:51).
 
-Now another [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]], in the same chapter, is the father of Boʿaz, a rich man who lived in Béth Lèḥèm. The two must not be confused: the other is the son of Naḥshōn. Several villages say they come from this one, among them Nətofāh (*1 Chronicles* 2:54).
+Now another [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]], in the same chapter, is the father of [[Boʿaz]], a rich man who lived in [[Beit-Leḥem|Béth Lèḥèm]]. The two must not be confused: the other is the son of [[Naḥshon|Naḥshōn]]. Several villages say they come from this one, among them [[Netofah|Nətofāh]] (*1 Chronicles* 2:54).
 
 ## See also
 

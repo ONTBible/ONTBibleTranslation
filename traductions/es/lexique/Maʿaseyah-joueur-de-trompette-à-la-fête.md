@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de **YHWH**».
 
 ## El segundo de los siete
 
-Maʿăséyāh toca la trompeta en la casa de Dios, cuando los dos cortejos del muro se reúnen allí (*Nehemías* 12:41). Es **kohén**. El versículo siguiente empieza por el mismo nombre, el de [[Maʿaseyah-present-à-la-fête-du-mur|otro Maʿăséyāh]] (*Nehemías* 12:42). Eran, pues, al menos dos en el mismo patio, el mismo día. Unos años antes, tres **kohănīm** de este nombre habían sido inscritos en tiempos de ʿÈzřāʾ, en tres familias diferentes (*Esdras* 10:18, 21 y 22).
+Maʿăséyāh toca la trompeta en la casa de Dios, cuando los dos cortejos del muro se reúnen allí (*Nehemías* 12:41). Es **kohén**. El versículo siguiente empieza por el mismo nombre, el de [[Maʿaseyah-present-à-la-fête-du-mur|otro Maʿăséyāh]] (*Nehemías* 12:42). Eran, pues, al menos dos en el mismo patio, el mismo día. Unos años antes, tres **kohănīm** de este nombre habían sido inscritos en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], en tres familias diferentes (*Esdras* 10:18, 21 y 22).
 
 ## El mismo nombre
 

@@ -9,33 +9,33 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Shoməřōn* / שֹׁמְרוֹן) — el propio texto da su origen. ʿOmřī, rey de [[Yisřāʾél]], compra una colina a un hombre llamado *Shèmèř*, por dos talentos de plata; construye en ella una ciudad, ==y la llama con el nombre de Shèmèř, el dueño de la colina== (*1 Reyes* 16:24).
+(*Shoməřōn* / שֹׁמְרוֹן) — el propio texto da su origen. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], rey de [[Yisřāʾél]], compra una colina a un hombre llamado [[Shemer-proprietaire-de-la-montagne|Shèmèř]], por dos talentos de plata; construye en ella una ciudad, ==y la llama con el nombre de [[Shemer-proprietaire-de-la-montagne|Shèmèř]], el dueño de la colina== (*1 Reyes* 16:24).
 
 Bajo el nombre del hombre hay una raíz: *shāmař* (שָׁמַר), ==guardar, velar==. *Shoməřōn* es también ==el lugar de guardia, el puesto de vigía==. Las dos cosas no se excluyen — un hombre que se llamaba *guardia* vendió la colina que guarda.
 
 ## Una ciudad, luego un país
 
-El nombre designa primero ==una ciudad==, la capital del reino del septentrión desde ʿOmřī hasta su caída. Luego, por extensión, ==el país de alrededor==: el libro de los Reyes habla de las «ciudades de Shoməřōn» (*1 Reyes* 13:32), y en las *Bəsōřōth*, Shoməřōn es ==la región== que se atraviesa entre la [[Gālīl]] y [[Yehudah|Yəhūdāh]].
+El nombre designa primero ==una ciudad==, la capital del reino del septentrión desde [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] hasta su caída. Luego, por extensión, ==el país de alrededor==: el libro de los Reyes habla de las «ciudades de Shoməřōn» (*1 Reyes* 13:32), y en las *Bəsōřōth*, Shoməřōn es ==la región== que se atraviesa entre el [[Gālīl]] y [[Yehudah|Yəhūdāh]].
 
 ## Lo que el corpus hace con él
 
-Una colina de roca, alta y buena para defender. [[ʾAḥʾāv]] construye allí ==una casa para [[Baʿal]]==, y otra ==toda de marfil== (*1 Reyes* 22:39). Amós lo dirá: ==las casas de marfil perecerán== (*Amós* 3:15). Las excavaciones han encontrado cerca del palacio ==miles de trozos de marfil tallado==, sobre todo adornos de muebles.
+Una colina de roca, alta y buena para defender. [[ʾAḥʾāv]] construye allí ==una casa para [[Baʿal]]==, y otra ==toda de marfil== (*1 Reyes* 22:39). [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] lo dirá: ==las casas de marfil perecerán== (*Amós* 3:15). Las excavaciones han encontrado cerca del palacio ==miles de trozos de marfil tallado==, sobre todo adornos de muebles.
 
 Los **nəvīʾīm** ven en ella la seguridad de un pueblo que no teme nada. ==Las vacas del [[Bāshān]] en la montaña de Shoməřōn==, que aplastan a los pobres (*Amós* 4:1); ==los que se creen seguros en la montaña de Shoməřōn== (*Amós* 6:1). [[Hōshéaʿ]] le habla de frente: ==tu becerro, Shoməřōn, es rechazado== (*Oseas* 8:5).
 
 Un asedio la mata de hambre en tiempos de [[ʾĔlīshāʿ]]. Una cabeza de asno se vende allí por ochenta piezas de plata. El **nāvīʾ** anuncia que mañana, ==a la puerta de Shoməřōn==, la flor de harina se venderá a un siclo la medida; y son cuatro hombres afectados de *tsāřaʿath*, sentados afuera ante la puerta, quienes descubren vacío el campamento arameo.
 
-Luego el rey de [[ʾAssur|ʾAshshūř]] sube, asedia la ciudad tres años y la toma. Yisřāʾél es llevado al exilio: el rey Sargón se jacta, en sus inscripciones, de haber deportado de ella a 27 290 habitantes. En su lugar se hace venir a gente de [[Bāvèl]], de Kūthāh, de Ḥămāth y de otras partes, y se la instala ==en las ciudades de Shoməřōn==. El texto los describe con una frase: temían a **YHWH** — el verbo de la **yiřʾāh** — ==y servían a sus propios **ʾĕlohīm**==. Es allí, y una sola vez en toda la Biblia hebrea, donde aparece la palabra *ha-Shoməřonīm*, ==la gente de Shoməřōn== (*2 Reyes* 17:29).
+Luego el rey de [[ʾAssur|ʾAshshūř]] sube, asedia la ciudad tres años y la toma. [[Yisraʾel|Yisřāʾél]] es llevado al exilio: el rey Sargón se jacta, en sus inscripciones, de haber deportado de ella a 27 290 habitantes. En su lugar se hace venir a gente de [[Bāvèl]], de [[Kutah|Kūthāh]], de [[Ḥamat|Ḥămāth]] y de otras partes, y se la instala ==en las ciudades de Shoməřōn==. El texto los describe con una frase: temían a **YHWH** — el verbo de la **yiřʾāh** — ==y servían a sus propios **ʾĕlohīm**==. Es allí, y una sola vez en toda la Biblia hebrea, donde aparece la palabra *ha-Shoməřonīm*, ==la gente de Shoməřōn== (*2 Reyes* 17:29).
 
 ## Lo que hacen de ella las Bəsōřōth
 
-La palabra ha cambiado de lugar: nombra la región, y un pueblo al que la gente de Yəhūdāh no se acerca. «¿Cómo tú, ==que eres de Yəhūdāh==, me pides de beber a mí, ==una mujer de Shoməřōn==?», pregunta una mujer en el pozo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Juan* 4:9). Y señala la montaña vecina: ==nuestros padres adoraron en esta montaña==.
+La palabra ha cambiado de lugar: nombra la región, y un pueblo al que la gente de [[Yehudah|Yəhūdāh]] no se acerca. «¿Cómo tú, ==que eres de [[Yehudah|Yəhūdāh]]==, me pides de beber a mí, ==una mujer de Shoməřōn==?», pregunta una mujer en el pozo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Juan* 4:9). Y señala la montaña vecina: ==nuestros padres adoraron en esta montaña==.
 
 Las *Bəsōřōth* hacen de ese extranjero cercano el que actúa. El hombre de Shoməřōn se detiene junto al herido que otros han rodeado para no acercarse (*Lucas* 10:33). De diez hombres vueltos **tāhōř**, uno solo regresa a caer a los pies de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — ==y era de Shoməřōn== (*Lucas* 17:16).
 
-Luego las *Gəvūřōth* la ponen en el camino: en [[Yerushalayim|Yəřūshālayim]], en toda la Yəhūdāh ==y en Shoməřōn==, hasta el extremo de la tierra (*Hechos de los Apóstoles* 1:8). La palabra es recibida allí, y [[Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] bajan a ella (*Hechos de los Apóstoles* 8:14).
+Luego las *Gəvūřōth* la ponen en el camino: en [[Yerushalayim|Yəřūshālayim]], en toda la [[Yehudah|Yəhūdāh]] ==y en Shoməřōn==, hasta el extremo de la tierra (*Hechos de los Apóstoles* 1:8). La palabra es recibida allí, y [[Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] bajan a ella (*Hechos de los Apóstoles* 8:14).
 
 ## Ver también
 

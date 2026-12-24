@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yishbaḥ* / יִשְׁבַּח). The name means “he will praise”, he will speak well of someone out loud.
 
 ## The father of ʾÈshtəmoaʿ
 
-Yishbaḥ is “*father of ʾÈshtəmoaʿ*” (*1 Chronicles* 4:17). ʾÈshtəmoaʿ is a town in the mountains of Yəhūdāh. So he is its founder, or its ancestor. It was later given to the **kohănīm**, those who serve at the altar (*Joshua* 21:14). Dāwid sent it a share of his plunder (*1 Samuel* 30:28).
+Yishbaḥ is “*father of [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*” (*1 Chronicles* 4:17). [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]] is a town in the mountains of [[Yehudah|Yəhūdāh]]. So he is its founder, or its ancestor. It was later given to the **kohănīm**, those who serve at the altar (*Joshua* 21:14). [[Dawid|Dāwid]] sent it a share of his plunder (*1 Samuel* 30:28).
 
-The verse says “*she conceived*” without naming the mother. She is probably [[Bityah|Bithyāh]], the daughter of Pařʿoh, whom the next verse mentions.
+The verse says “*she conceived*” without naming the mother. She is probably [[Bityah|Bithyāh]], the daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]], whom the next verse mentions.
 
 ## See also
 
@@ -25,7 +25,7 @@ Brothers and sisters: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shamm
 
 **ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
 
-Son: Gařmī.
+Son: [[Garmi|Gařmī]].
 
 ## How we know this
 

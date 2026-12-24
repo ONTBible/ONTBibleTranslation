@@ -9,19 +9,19 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzāʾ* / עֻזָּא). El nombre viene de *ʿoz*, «la fuerza».
 
 ## ¿Nacido después de la partida?
 
-A la familia de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] se la acaban de llevar de Gèvaʿ a Mānāḥath. Justo después se lee: «*y engendró a ʿUzzāʾ y a ʾĂḥīḥud*» (*1 Crónicas* 8:7). El orden de las palabras hace pensar que los dos niños nacieron en la nueva ciudad. El texto no lo dice claramente. Tampoco dice si su padre es Géřāʾ o [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
+A la familia de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] se la acaban de llevar de [[Gevaʿ|Gèvaʿ]] a [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]. Justo después se lee: «*y engendró a ʿUzzāʾ y a [[ʾAḥiḥud|ʾĂḥīḥud]]*» (*1 Crónicas* 8:7). El orden de las palabras hace pensar que los dos niños nacieron en la nueva ciudad. El texto no lo dice claramente. Tampoco dice si su padre es [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] o [[ʾEḥud|ʾÉḥūd]].
 
-Otro [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conducía la carreta que llevaba el arca de **ʾĔlohīm**, en tiempos de Dāwid (*2 Samuel* 6:3).
+Otro [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conducía la carreta que llevaba el arca de **ʾĔlohīm**, en tiempos de [[Dawid|Dāwid]] (*2 Samuel* 6:3).
 
 ## Ver también
 
-Su casa: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], su padre.
+Su casa: [[ʾEḥud|ʾÉḥūd]], quizá su padre.
 
 Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] y [[ʾAḥiḥud|ʾĂḥīḥud]].
 

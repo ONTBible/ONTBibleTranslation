@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
 
 ## Three leaders for sixty men
 
-Usually, the list of ʿÈzřāʾ gives only one leader per family. The family of [[ʾAdoniqam|ʾĂdonīqām]] has three, and the text takes care to announce it: “*these are their names*” (*Ezra* 8:13). Yəʿīʾél is named in the middle, between [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] and [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
+Usually, the list of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gives only one leader per family. The family of [[ʾAdoniqam|ʾĂdonīqām]] has three, and the text takes care to announce it: “*these are their names*” (*Ezra* 8:13). Yəʿīʾél is named in the middle, between [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] and [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
 
 Their group is small: sixty men. No father is given for these three.
 

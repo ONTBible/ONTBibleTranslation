@@ -1,0 +1,48 @@
+# Yəhūdāh、よその国の女性をめとったLéwī
+
+## 発音
+
+*ye-hu-DA* — *DA*を強く発音します。
+
+- *ye*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
+- *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
+
+## **Shém**（名）
+
+(*Yəhūdāh* / יְהוּדָה)。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]の息子の一人の名です。母はこの名をこう説明していました。「*今度は、わたしは**YHWH**をほめたたえる*」（*創世記* 29:35）。
+
+## 名は一つの部族、血は別の部族
+
+[[Yehudah|Yəhūdāh]]は一つの部族の名、それから一つの国全体の名になりました。ところが、ここで取り上げる人はその部族の人ではありません。[[Lewi|Léwī]]部族の人で、聖所で仕えています。
+
+彼は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の時代によその国の女性と結婚した六人の[[Lewi|Ləwiyyim]]の一人で、[[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]]と[[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]]のあいだに挙げられています（*エズラ記* 10:23）。
+
+## 同じ名の人
+
+ほかに11人がこの名を持っています。
+
+- [[Yehudah-de-Galil|GālīlのYəhūdāh]]
+- [[Yehudah-de-la-rue-Droite|「まっすぐ」という通りのYəhūdāh]]
+- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]
+- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh、城壁の最初の行列にいた人]]
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh、Yaʿăqovの息子]]
+- [[Yehudah-fils-de-Yosef|Yəhūdāh、Yōséfの息子]]
+- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh、Yéshūaʿの兄弟]]
+- [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh、Yaʿăqovの息子であるshālīaḥ]]
+- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh、城壁の祝いの奏者]]
+- [[Yehudah-second-sur-la-ville|Yəhūdāh、町の第二の長]]
+- [[Yehudah-surnomme-Barsabbas|Yəhūdāh、またの名はBarsabbas]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְהוּדָהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3063番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · יְהוּדָה
+
+この名を持つ人は何人もいます。3063番は、その全員に共通の番号です。

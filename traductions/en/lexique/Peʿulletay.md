@@ -10,13 +10,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Pəʿulləthay* / פְּעֻלְּתַי) comes from a Hebrew word that means “work”.
 
 ## The eighth, and the reason
 
-With Pəʿulləthay, the list of the sons of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] ends. It is at this point that the text stops to explain such a large family: “*for **ʾĔlohīm** had blessed him*” (*1 Chronicles* 26:5). We then remember that the ark of **YHWH**, his sacred chest, had stayed three months in this man's house (*2 Samuel* 6:11). Pəʿulləthay is the youngest of the eight. No one else bears his name in the Bible.
+With Pəʿulləthay, the list of the sons of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] ends. It is at this point that the text stops to explain such a large family: “*for **ʾĔlohīm** had blessed him*” (*1 Chronicles* 26:5). We then remember that the sacred ark of **YHWH** had stayed three months in this man's house (*2 Samuel* 6:11). Pəʿulləthay is the youngest of the eight. No one else bears his name in the Bible.
 
 ## See also
 

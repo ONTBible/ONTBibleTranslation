@@ -8,13 +8,13 @@
 - *w*: as in “week”, with rounded lips.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăwīlāh* / חֲוִילָה). We do not know what this name means. It is also the name of a land, “*there where the gold is*” (*Genesis* 2:11).
 
 ## Two Ḥăwīlāh in the same list
 
-*Genesis* 10 arranges the peoples of the earth like one big family, after the waters of the time of Noaḥ. In it, Ḥăwīlāh is the second son of [[Koush|Kūsh]] (*Genesis* 10:7).
+*Genesis* 10 arranges the peoples of the earth like one big family, after the waters of the time of [[Noaḥ]]. In it, Ḥăwīlāh is the second son of [[Koush|Kūsh]] (*Genesis* 10:7).
 
 Twenty-two verses further on, the name comes back: this time, [[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]] is a son of [[Yoqtan|Yoqtān]]. The text does not say what link there is between the two, nor which one gave his name to the land of gold. *1 Chronicles* 1:9 copies the list without adding anything.
 

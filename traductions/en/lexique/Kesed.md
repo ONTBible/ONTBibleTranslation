@@ -7,13 +7,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Kèsèd* / כֶּשֶׂד). We do not know what this name means.
 
 ## Fourth of eight
 
-The list of the sons of [[Naḥor-fils-de-Teraḥ|Nāḥōř]] takes up two verses. The first gives a detail for each one: the eldest, his brother, the father of ʾĂřām. The second begins with Kèsèd, and there the names follow one another without one more word (*Genesis* 22:22).
+The list of the sons of [[Naḥor-fils-de-Teraḥ|Nāḥōř]] takes up two verses. The first gives a detail for each one: the eldest, his brother, the father of [[ʾAram-fils-de-Qemuʾel|ʾĂřām]]. The second begins with Kèsèd, and there the names follow one another without one more word (*Genesis* 22:22).
 
 So we know only that he was born of [[Milkah|Milkāh]] and that [[ʾAvraham|ʾAvřāhām]] was his uncle.
 

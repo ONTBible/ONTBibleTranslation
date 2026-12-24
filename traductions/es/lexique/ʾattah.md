@@ -8,27 +8,27 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## «Tú, tú eres ese hombre»
+## «Ese hombre eres tú»
 
-Un rey escucha una historia. Un rico le quitó a un pobre su única oveja. El rey se enciende: ¡ese hombre merece la muerte!
+Un rey escucha una historia. Un rico le quitó a un pobre la única oveja que tenía. El rey se enciende: ¡ese hombre merece la muerte!
 
-Nāthān responde: *ʾattāh hā-ʾīsh*.
+[[Natan-le-naviʾ|Nāthān]] responde: *ʾattāh hā-ʾīsh*.
 
-> «*Tú, tú eres ese hombre.*»
+> «*Ese hombre eres tú.*»
 
-Es *2 Samuel* 12:7. En hebreo bastan dos palabras. La primera es *ʾattāh* (*ʾattāh* / אַתָּה), ==«tú», cuando se le habla a un hombre==. Y todo se da la vuelta.
+Es *2 Samuel* 12:7. En hebreo bastan dos palabras, y la primera es *ʾattāh* (*ʾattāh* / אַתָּה), ==«tú», cuando se le habla a un hombre==. El rey creía estar juzgando a otro.
 
-## Una palabrita de la que se podría prescindir
+## Una palabra que casi siempre sobra
 
-En hebreo, el verbo ya dice a quién se le habla. *Tishmoř* significa «guardarás»: la *t* del principio es «tú». El español hace lo mismo: *hablas* ya dice «tú», sin que haga falta añadirlo.
+En español no hace falta decir «tú». *Guardarás* ya lo dice: la *s* del final te señala. En hebreo pasa lo mismo, solo que por el otro lado: en *tishmoř*, «guardarás», quien te señala es la *t* del principio.
 
-Así que, cuando *ʾattāh* se añade a un verbo, ==no es por la gramática. Es para mirar a alguien.==
+Por eso ya sabes lo que ocurre cuando alguien, de pronto, sí lo dice. *Lo harás* es una frase. *Lo harás tú* es una mirada. ==*ʾAttāh*, junto a un verbo, hace eso: mira a alguien.==
 
-*Génesis* 17 lo muestra bien. **ʾĔlohīm** le habla a [[ʾAvřāhām]]. Empieza por sí mismo: «*yo, aquí está mi **bəřīth** contigo*» (17:4). Dice lo que él hará. Luego se vuelve: «*y tú, tú guardarás mi **bəřīth**, tú y tu semilla después de ti*» (17:9). Yo. Y tú.
+*Génesis* 17 lo muestra bien. **ʾĔlohīm** le habla a [[ʾAvřāhām]]. Empieza por sí mismo: «*yo, aquí está mi **bəřīth** contigo*» (17:4). Dice lo que él hará. Después se vuelve hacia el otro: «*y tú, tú guardarás mi **bəřīth**, tú y tu semilla después de ti*» (17:9). Yo. Y tú.
 
 ## Abrir una lista
 
-A veces la palabra está ahí por una razón más sencilla. Se quiere decir a alguien que entre con los suyos. El verbo solo dice «tú». Hay que volver a decir «tú», para enganchar ahí a los demás.
+A veces la razón es más sencilla. Hay que decirle a alguien que entre con los suyos, y el verbo solo habla de él. Se repite «tú» para poder ir añadiendo a los demás.
 
 > «*Entrarás en el arca, tú, y tus hijos, y tu **ʾishshāh**, y las **nəshé** de tus hijos contigo.*»
 
@@ -36,36 +36,36 @@ Es *Génesis* 6:18. Lo mismo ocurre en la llamada (7:1) y en la salida (8:16). [
 
 ## Cuando no hay verbo
 
-El hebreo no necesita el verbo «ser» en presente. Pone dos palabras una junto a otra, y la frase está hecha.
+Aquí el español tiene que elegir: ¿*eres* o *estás*? El hebreo no elige, porque en presente no necesita ningún verbo. Pone dos palabras una junto a otra, y la frase está hecha.
 
-- *ʿāfāř ʾattāh*, «eres polvo», al **ʾādām** (*Génesis* 3:19).
-- *ʾāřūř ʾattāh*, «estás herido», al *nāḥāsh* (3:14); luego a [[Qayin]] (4:11).
+- *ʿāfāř ʾattāh*, «polvo eres», al **ʾādām** (*Génesis* 3:19).
+- *ʾāřūř ʾattāh*, «maldito eres», al *nāḥāsh* (3:14); después a [[Qayin]] (4:11).
 - *bənī ʾattāh*, «eres mi hijo» (*Salmos* 2:7).
 - *lī ʾāttāh*, «eres mío» (*Isaías* 43:1).
 
-==Las palabras más duras y las más dulces caben en el mismo molde.==
+==Las palabras más duras y las más tiernas caben en el mismo molde.==
 
-## Lo que dijo una sirvienta
+## Lo que dijo una criada
 
-[[Hāgāř]] ha huido. Está embarazada, sola, cerca de una fuente, en el camino del desierto. Alguien la ha encontrado y la ha llamado por su nombre.
+[[Hāgāř]] ha huido. Está embarazada, sola, junto a una fuente, en el camino del desierto. Alguien la ha encontrado y la ha llamado por su nombre.
 
 Entonces ella le da un nombre a él.
 
 > «*ʾattāh **ʾÉl Řŏʾī***»: «*tú eres el **ʾÉl** que me ve*».
 
-Es *Génesis* 16:13. No habla *de* él. ==Le dice «tú».==
+Es *Génesis* 16:13. No habla *de* él. ==Lo llama de tú.==
 
 ## Cuando «él» se vuelve «tú»
 
-Escucha un salmo que muchos saben de memoria. Al principio el pastor está lejos, se habla de él: *él* me hace acostar en la hierba, *él* me lleva junto a las aguas, *él* hace volver mi **nèfèsh**. Luego el camino baja al valle oscuro.
+Escucha un salmo que muchos se saben de memoria. Al principio el pastor está lejos y se habla de él: me hace descansar en la hierba, me lleva junto a las aguas, me devuelve la **nèfèsh**. Después el camino baja a un valle oscuro.
 
-> «*No temo ningún **řaʿ**, porque tú, tú estás conmigo.*»
+> «*No temo ningún **řaʿ**, porque tú estás conmigo.*»
 
-Es *Salmos* 23:4, *kī ʾattāh ʿimmādī*. ==En la oscuridad ya no se dice «él».==
+Es *Salmos* 23:4, *kī ʾattāh ʿimmādī*. ==En lo oscuro ya no se habla de él: se le habla.==
 
 ## A una mujer, a varios
 
-A una mujer se le dice *ʾatt* (אַתְּ). Así [[ʾAvřām]] a [[Sarai|Sāřay]]: «*eres una **ʾishshāh** hermosa de ver*» (*Génesis* 12:11). A varios se les dice *ʾattèm* (אַתֶּם). El español dice «tú» tanto a un hombre como a una mujer; el hebreo los distingue.
+Nuestro «tú» sirve igual para un hombre que para una mujer. El hebreo los distingue: a ella se le dice *ʾatt* (אַתְּ). Así [[ʾAvřām]] a [[Sarai|Sāřay]]: «*eres una **ʾishshāh** hermosa de ver*» (*Génesis* 12:11). A varios se les dice *ʾattèm* (אַתֶּם), «ustedes».
 
 También se encuentra *ʾāttāh*, con una *a* larga. Es la misma palabra, cuando la voz se detiene en ella.
 

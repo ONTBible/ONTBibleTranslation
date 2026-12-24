@@ -6,15 +6,15 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Zēnas* / Ζηνᾶς). It is probably the short form of a Greek name, *Zēnodōros*: “gift of Zeus”, the greatest god of the Greeks.
 
 ## A man of law on a journey
 
-Zēnas and [[Apollos|Apollōs]] pass through the island of Krētē. Perhaps they are the ones who bring Titos the letter from Shāʾūl. It asks that the rest of their journey be prepared with care, “*so that they lack nothing*” (*Titus* 3:13): food, money, a boat.
+Zēnas and [[Apollos|Apollōs]] pass through the island of [[Krete|Krētē]]. Perhaps they are the ones who bring [[Titos]] the letter from [[Shaʾul-de-Tarsos|Shāʾūl]]. It asks that the rest of their journey be prepared with care, “*so that they lack nothing*” (*Titus* 3:13): food, money, a boat.
 
-Zēnas is called “*the man of law*”. Did he know the law of Moshèh, or that of Rōmē? The Greek word is used of both, and the text does not say.
+Zēnas is called “*the man of law*”. Did he know the law of [[Mosheh|Moshèh]], or that of [[Rome|Rōmē]]? The Greek word is used of both, and the text does not say.
 
 ## How we know this
 

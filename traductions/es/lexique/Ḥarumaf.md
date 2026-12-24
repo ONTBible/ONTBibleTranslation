@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Ḥăřūmaf* / חֲרוּמַף) significa quizá «de nariz aplastada». El final del nombre se parece a *ʾaf*, la nariz.
 
 ## El padre del que construye en su casa
 
-Ḥăřūmaf tiene un hijo, [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]], que repara la muralla de Yəřūshālayim. Lo hace «*frente a su casa*» (*Nehemías* 3:10). La familia vivía, pues, contra el muro, o muy cerca. El libro no dice si Ḥăřūmaf vivía todavía allí. Su nombre no se encuentra en ningún otro pasaje.
+Ḥăřūmaf tiene un hijo, [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]], que repara la muralla de [[Yerushalayim|Yəřūshālayim]]. Lo hace «*frente a su casa*» (*Nehemías* 3:10). La familia vivía, pues, contra el muro, o muy cerca. El libro no dice si Ḥăřūmaf vivía todavía allí. Su nombre no se encuentra en ningún otro pasaje.
 
 ## Ver también
 

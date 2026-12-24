@@ -8,21 +8,21 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīshag* / אֲבִישַׁג). The name begins with *ʾăvī*, “my father”. The rest may mean “wandering”.
 
 ## To warm an old king
 
-[[Dawid|Dāwid]] is very old. He is covered with clothes, and he is always cold. His servants have a search made through all [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] for a beautiful young woman who will sleep against him. They find ʾĂvīshag, a Shūnammīth, that is, a young woman from Shūném (*1 Kings* 1:3).
+[[Dawid|Dāwid]] is very old. He is covered with clothes, and he is always cold. His servants have a search made through all [[Yisraʾel|Yisřāʾél]] for a beautiful young woman who will sleep against him. They find ʾĂvīshag, a [[Shunem|Shūnammīth]], that is, a young woman from [[Shunem|Shūném]] (*1 Kings* 1:3).
 
 She takes care of the king and serves him. The story adds: “*and the **mèlèkh** did not know her*” (*1 Kings* 1:4). He had no union with her. She is in the bedroom when [[Bat-Shevaʿ|Bath-Shèvaʿ]] comes to ask for the throne for her son [[Shelomoh|Shəlomoh]] (*1 Kings* 1:15).
 
 ## Asked for in marriage
 
-Dāwid is dead, and Shəlomoh is king. His older brother [[ʾAdoniyyah|ʾĂdoniyyāhū]], who wanted the throne, has someone ask for ʾĂvīshag as **ʾishshāh**, as a wife. Bath-Shèvaʿ carries the request. She speaks of a very small thing.
+[[Dawid|Dāwid]] is dead, and [[Shelomoh|Shəlomoh]] is king. His older brother [[ʾAdoniyyah|ʾĂdoniyyāhū]], who wanted the throne, has someone ask for ʾĂvīshag as **ʾishshāh**, as a wife. [[Bat-Shevaʿ|Bath-Shèvaʿ]] carries the request. She speaks of a very small thing.
 
-Shəlomoh answers: “*Ask for the kingship for him!*” (*1 Kings* 2:22). For him, to take the woman who slept beside the old king is to aim for his place. ==He has his brother killed that very day.== ʾĂvīshag has not said a word in the whole story. The text does not tell what became of her.
+[[Shelomoh|Shəlomoh]] answers: “*Ask for the kingship for him!*” (*1 Kings* 2:22). For him, to take the woman who slept beside the old king is to aim for his place. ==He has his brother killed that very day.== ʾĂvīshag has not said a word in the whole story. The text does not tell what became of her.
 
 ## How we know this
 

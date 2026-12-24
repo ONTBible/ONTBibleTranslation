@@ -9,13 +9,13 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Kařshənāʾ* / כַּרְשְׁנָא). It is a foreign name, probably Persian. We do not know what it means.
 
 ## The first one mentioned
 
-The queen has disobeyed. King ʾĂḥashwéřōsh gathers the learned men “*who know the times*” and the law. Those closest to him are seven men, and Kařshənāʾ is named at their head (*Esther* 1:14).
+The queen has disobeyed. King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] gathers the learned men “*who know the times*” and the law. Those closest to him are seven men, and Kařshənāʾ is named at their head (*Esther* 1:14).
 
 The king asks them what the law says (*Esther* 1:15). We would expect an answer from the first. Yet it is the last in the list, [[Memukhan|Məmūkhān]], who speaks. Kařshənāʾ approves with the others.
 

@@ -7,19 +7,19 @@
 - *h*: at the end of the word, it is silent.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mizzāh* / מִזָּה). We do not know what this name means.
 
 ## The last of the four
 
-[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] is a son of [[ʾEdom|ʿÉsāw]]. His mother, Bāsəmath, is a daughter of Yishmāʿéʾl (*Genesis* 36:3). So Mizzāh has the two sons of ʾAvřāhām as his great-grandfathers, Yitsḥāq on the side of ʿÉsāw, Yishmāʿéʾl on the side of Bāsəmath.
+[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] is a son of [[ʿEsaw|ʿÉsāw]]. His mother, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], is a daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 36:3). So Mizzāh has the two sons of [[ʾAvraham|ʾAvřāhām]] as his great-grandfathers, [[Yitsḥaq|Yitsḥāq]] on the side of [[ʿEsaw|ʿÉsāw]], [[Yishmaʿeʾl|Yishmāʿéʾl]] on the side of [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]].
 
-Řəʿūʾél has four sons, and Mizzāh closes the list (*Genesis* 36:13).
+[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] has four sons, and Mizzāh closes the list (*Genesis* 36:13).
 
 ## Chief in the land of ʾĔdōm
 
-The four brothers become *ʾallūf*, clan chiefs: “*the ʾallūf Naḥath, the ʾallūf Zèřaḥ, the ʾallūf Shammāh, the ʾallūf Mizzāh*” (*Genesis* 36:17). Being named last did not keep him from having his clan, like the others.
+The four brothers become *ʾallūf*, clan chiefs: “*the ʾallūf [[Naḥat-fils-de-Reʿuʾel|Naḥath]], the ʾallūf [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], the ʾallūf [[Shammah-fils-de-Reʿuʾel|Shammāh]], the ʾallūf Mizzāh*” (*Genesis* 36:17). Being named last did not keep him from having his clan, like the others.
 
 *1 Chronicles* 1:37 gives the four names again. After that, the Bible no longer speaks of Mizzāh or of his people.
 

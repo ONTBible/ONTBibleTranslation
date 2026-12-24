@@ -8,15 +8,15 @@
 - *w*: as in “week”, with rounded lips.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿAlwān* / עַלְוָן). We do not know what this name means.
 
 ## The first of five brothers
 
-[[Shoval-fils-de-Seʿir|Shōvāl]], a chief among the Ḥořī, has five sons. ʿAlwān is named at the head (*Genesis* 36:23). He is probably the eldest, but the verse does not say “firstborn”.
+[[Shoval-fils-de-Seʿir|Shōvāl]], a chief among the [[Ḥorim|Ḥořī]], has five sons. ʿAlwān is named at the head (*Genesis* 36:23). He is probably the eldest, but the verse does not say “firstborn”.
 
-In *1 Chronicles* 1:40, he is called ʿAlyān. A chief of ʾĔdōm has a very similar name, [[ʿAlwah|ʿAlwāh]] (*Genesis* 36:40). That one is in the list of the chiefs of ʿÉsāw, and not among the older inhabitants of the land.
+In *1 Chronicles* 1:40, he is called ʿAlyān. A chief of [[ʾEdom|ʾĔdōm]] has a very similar name, [[ʿAlwah|ʿAlwāh]] (*Genesis* 36:40). That one is in the list of the chiefs of [[ʿEsaw|ʿÉsāw]], and not among the older inhabitants of the land.
 
 ## See also
 

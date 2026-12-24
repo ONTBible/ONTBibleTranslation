@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Řav-Sāřīs* / רַב־סָרִיס). Es un título más que un nombre. *Řav* significa «jefe», y un *sāřīs* es un hombre al servicio del palacio, muchas veces un eunuco.
 
 ## El segundo de los tres
 
-[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** de ʾAshshūř, asedia Lākhīsh. Desde allí envía a tres hombres a Yəřūshālayim con un gran ejército: Tařtān, Řav-Sāřīs y Řavshāqéh (*2 Reyes* 18:17).
+[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** de [[ʾAssur|ʾAshshūř]], asedia [[Lakhish|Lākhīsh]]. Desde allí envía a tres hombres a [[Yerushalayim|Yəřūshālayim]] con un gran ejército: [[Tartan|Tařtān]], Řav-Sāřīs y [[Ravshaqeh|Řavshāqéh]] (*2 Reyes* 18:17).
 
-Se detienen cerca del canal del estanque de arriba, en el camino del campo donde se batanan las telas. Solo [[Ravshaqeh|Řavshāqéh]] toma la palabra. A Řav-Sāřīs no se lo oye. *Isaías* 36:2, que cuenta la misma jornada, solo cita incluso a Řavshāqéh.
+Se detienen cerca del canal del estanque de arriba, en el camino del campo donde se batanan las telas. Solo [[Ravshaqeh|Řavshāqéh]] toma la palabra. A Řav-Sāřīs no se lo oye. *Isaías* 36:2, que cuenta la misma jornada, solo cita incluso a [[Ravshaqeh|Řavshāqéh]].
 
 ## Cómo lo sabemos
 

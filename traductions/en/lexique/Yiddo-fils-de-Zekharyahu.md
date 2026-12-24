@@ -6,13 +6,13 @@
 
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yiddō* / יִדּוֹ): we do not know what this name means.
 
 ## On the other side of the river
 
-The tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]] lives on both banks of the Yařdén. Yiddō, son of [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], is the leader of the half that lives “*in Gilʿād*”, to the east (*1 Chronicles* 27:21). It is a country of flocks. In the time of Moshèh, the tribes that had many animals had asked to settle there (*Numbers* 32:1). Yiddō leads their descendants, under Dāwid.
+The tribe of [[Menashsheh|Mənashshèh]] lives on both banks of the [[Yarden|Yařdén]]. Yiddō, son of [[Zekharyahu-pere-de-Yiddo|Zəkhařyāhū]], is the leader of the half that lives “*in [[Gilʿad|Gilʿād]]*”, to the east (*1 Chronicles* 27:21). It is a country of flocks. In the time of [[Mosheh|Moshèh]], the tribes that had many animals had asked to settle there (*Numbers* 32:1). Yiddō leads their descendants, under [[Dawid|Dāwid]].
 
 ## See also
 

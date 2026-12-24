@@ -8,15 +8,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
 
 ## Perhaps a man of Dāwid's time
 
-ʿĂsāyāh is the last in a list of seven men of the family of Məřāřī, in the tribe of Léwī (*1 Chronicles* 6:15 (6:30)). His father is [[Ḥaggiyyah|Ḥaggiyyāh]].
+ʿĂsāyāh is the last in a list of seven men of the family of [[Merari|Məřāřī]], in the tribe of [[Lewi|Léwī]] (*1 Chronicles* 6:15 (6:30)). His father is [[Ḥaggiyyah|Ḥaggiyyāh]].
 
-When Dāwid brings the ark up to Yəřūshālayim, the leader of the family of Məřāřī is called precisely [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Two hundred and twenty kinsmen go with him (*1 Chronicles* 15:6). The list perhaps stops with him because he is the same man. The text does not say so.
+When [[Dawid|Dāwid]] brings the ark of **YHWH** up to [[Yerushalayim|Yəřūshālayim]], the leader of the family of [[Merari|Məřāřī]] is called precisely [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Two hundred and twenty kinsmen go with him (*1 Chronicles* 15:6). The list perhaps stops with him because he is the same man. The text does not say so.
 
 ## See also
 

@@ -6,13 +6,13 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Bésay* / בֵּסַי): no se sabe qué significa este nombre.
 
 ## Una línea más arriba, una línea más abajo
 
-La familia de Bésay sirve en el templo y vuelve de Bāvèl. En *Esdras*, cierra el versículo que empieza por [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49). En *Nehemías*, abre el versículo siguiente (*Nehemías* 7:52). El orden de las familias es, sin embargo, el mismo: solo ha cambiado el corte entre las líneas. Nadie más se llama Bésay en la Biblia.
+La familia de Bésay sirve en el templo y vuelve de [[Bavel|Bāvèl]]. En *Esdras*, cierra el versículo que empieza por [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49). En *Nehemías*, abre el versículo siguiente (*Nehemías* 7:52). El orden de las familias es, sin embargo, el mismo: solo ha cambiado el corte entre las líneas. Nadie más se llama Bésay en la Biblia.
 
 ## Cómo lo sabemos
 

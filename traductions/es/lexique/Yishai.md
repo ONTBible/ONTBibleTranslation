@@ -6,9 +6,9 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
-(*Yishay* / יִשַׁי) — Isaí o Jesé en las Biblias en español. El origen del nombre es ==incierto==. Se ha buscado en él *yésh* (יֵשׁ), «hay», seguido del nombre de *Yāh*. Pero las Crónicas lo escriben una vez *ʾĪshay* (*1 Crónicas* 2:13), y otros ven entonces en él la forma corta de *ʾĂvīshay*, que es también el nombre de uno de sus nietos. Ninguna de las dos explicaciones está establecida.
+(*Yishay* / יִשַׁי) — Isaí o Jesé en las Biblias en español. El origen del nombre es ==incierto==. Se ha buscado en él *yésh* (יֵשׁ), «hay», seguido del nombre de *Yāh*. Pero las Crónicas lo escriben una vez *ʾĪshay* (*1 Crónicas* 2:13), y otros ven entonces en él la forma corta de [[ʾAvishay|ʾĂvīshay]], que es también el nombre de uno de sus nietos. Ninguna de las dos explicaciones está establecida.
 
 ## Lo que el corpus hace con él
 
@@ -16,13 +16,13 @@ Es de [[Beit-Leḥem|Béth Lèḥèm]], hijo de [[ʿŌvéd]], nieto de [[Boʿaz]
 
 [[Shemuʾel|Shəmūʾél]] va a su casa para ungir a uno de sus hijos. Siete pasan ante él, y ninguno es el bueno. «*¿Son estos todos los muchachos?*» — «*Todavía queda el más pequeño; apacienta el rebaño*» (*1 Samuel* 16:11). El padre ==no lo había llamado==. El más joven está fuera, **řoʿèh**, con los animales.
 
-Es Yishay quien lo envía, cada vez. A [[Shaʾul-fils-de-Qish|Shāʾūl]], con un asno cargado de pan, un odre de vino y un cabrito (*1 Samuel* 16:20). Luego al campamento, con grano tostado, diez panes y diez quesos para el oficial: «*y visitarás a tus hermanos para el **shālōm***» (*1 Samuel* 17:17-18). Un padre envía a su hijo a ver si a los mayores no les falta nada — y así es como Dāwid llega al valle donde está [[Golyat|Golyāth]].
+Es Yishay quien lo envía, cada vez. A [[Shaʾul-fils-de-Qish|Shāʾūl]], con un asno cargado de pan, un odre de vino y un cabrito (*1 Samuel* 16:20). Luego al campamento, con grano tostado y diez panes para sus hermanos, y diez quesos para el oficial: «*y visitarás a tus hermanos para el **shālōm***» (*1 Samuel* 17:17-18). Un padre envía a su hijo a ver si a los mayores no les falta nada — y así es como [[Dawid|Dāwid]] llega al valle donde está [[Golyat|Golyāth]].
 
-Cuando Shāʾūl persigue a Dāwid, Dāwid lleva a su padre y a su madre ante el **mèlèkh** de Mōʾāv, para ponerlos a salvo (*1 Samuel* 22:3-4). La casa vuelve, mientras dura un peligro, al país de donde venía Řūth.
+Cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] persigue a [[Dawid|Dāwid]], [[Dawid|Dāwid]] lleva a su padre y a su madre ante el **mèlèkh** de [[Moʾav|Mōʾāv]], para ponerlos a salvo (*1 Samuel* 22:3-4). La casa vuelve, mientras dura un peligro, al país de donde venía [[Rut|Řūth]].
 
-Luego su nombre se convierte, en boca de los adversarios, en ==una manera de rebajar a su hijo==. Cuando le sube la cólera, Shāʾūl dice «*el hijo de Yishay*» (*1 Samuel* 20:27, 30-31; 22:7-8). Nāvāl responde a los mensajeros: «*¿Quién es Dāwid, quién es el hijo de Yishay?*» (*1 Samuel* 25:10). Y el grito de la revuelta es: «*No tenemos parte en el hijo de Yishay*» (*2 Samuel* 20:1), el mismo que romperá el reino (*1 Reyes* 12:16). El giro no es un insulto por sí mismo: «*Dāwid, hijo de Yishay*» abre sus últimas palabras (*2 Samuel* 23:1). Lo que hiere es quitar «Dāwid» y dejar solo al padre.
+Luego su nombre se convierte, en boca de los adversarios, en ==una manera de rebajar a su hijo==. Cuando le sube la cólera, [[Shaʾul-fils-de-Qish|Shāʾūl]] dice «*el hijo de Yishay*» (*1 Samuel* 20:27, 30-31; 22:7-8). [[Naval|Nāvāl]] responde a los mensajeros: «*¿Quién es [[Dawid|Dāwid]], quién es el hijo de Yishay?*» (*1 Samuel* 25:10). Y el grito de la revuelta es: «*No tenemos parte en el hijo de Yishay*» (*2 Samuel* 20:1), el mismo que romperá el reino (*1 Reyes* 12:16). El giro no es un insulto por sí mismo: «[[Dawid|Dāwid]]*, hijo de Yishay*» abre sus últimas palabras (*2 Samuel* 23:1). Lo que hiere es quitar «[[Dawid|Dāwid]]» y dejar solo al padre.
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] retoma precisamente ese nombre. «*Una rama saldrá del tocón de Yishay*» (*Isaías* 11:1): la *gèzaʿ*, lo que queda de un árbol talado. El **nāvīʾ** no dice «el tocón de Dāwid». Se remonta ==hasta el hombre de Béth Lèḥèm==, el de antes de la realeza, y es de ahí de donde hace brotar otra vez el retoño. Más adelante, «*la raíz de Yishay*» se alza como un estandarte para los pueblos (*Isaías* 11:10) — un versículo que *Romanos* 15:12 cita.
+[[Yeshaʿyahu|Yəshaʿyāhū]] retoma precisamente ese nombre. «*Una rama saldrá del tocón de Yishay*» (*Isaías* 11:1): la *gèzaʿ*, lo que queda de un árbol talado. El **nāvīʾ** no dice «el tocón de [[Dawid|Dāwid]]». Se remonta ==hasta el hombre de [[Beit-Leḥem|Béth Lèḥèm]]==, el de antes de la realeza, y es de ahí de donde hace brotar otra vez el retoño. Más adelante, «*la raíz de Yishay*» se alza como un estandarte para los pueblos (*Isaías* 11:10) — un versículo que *Romanos* 15:12 cita.
 
 ## Ver también
 

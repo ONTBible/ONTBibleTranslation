@@ -4,15 +4,15 @@
 
 *pal-TI* — el acento va en *TI*.
 
-## El shém
+## El **Shém**
 
 (*Paltī* / פַּלְטִי). El nombre viene del verbo *pālat*, escapar, ser puesto fuera de peligro. *2 Samuel* 3:15 lo llama Paltīʾél, una forma más larga: «liberación de **ʾÉl**».
 
 ## La sigue llorando
 
-Dāwid está huyendo. Shāʾūl recupera a su hija [[Mikhal|Mīkhal]], la **ʾishshāh** de Dāwid, y se la da a Paltī (*1 Samuel* 25:44). Pasan los años. Dāwid, que ha llegado a ser **mèlèkh**, rey, en Ḥèvřōn, reclama a Mīkhal. Un hijo de Shāʾūl, ʾĪsh-Boshèth, manda que la tomen de casa de su marido.
+[[Dawid|Dāwid]] está huyendo. [[Shaʾul-fils-de-Qish|Shāʾūl]] recupera a su hija [[Mikhal|Mīkhal]], la **ʾishshāh** de [[Dawid|Dāwid]], y se la da a Paltī (*1 Samuel* 25:44). Pasan los años. [[Dawid|Dāwid]], que ha llegado a ser **mèlèkh**, rey, en [[Ḥevron|Ḥèvřōn]], reclama a [[Mikhal|Mīkhal]]. Un hijo de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[ʾIsh-Boshet|ʾĪsh-Boshèth]], manda que la tomen de casa de su marido.
 
-==Paltī camina detrás de ella y llora a lo largo de todo el camino==, hasta Baḥuřīm. Allí, ʾAvnéř, el comandante del ejército, le dice: «*Anda, vuélvete*» (*2 Samuel* 3:16). Él se vuelve, y el texto no habla más de él.
+==Paltī camina detrás de ella y llora a lo largo de todo el camino==, hasta [[Baḥurim|Baḥūřīm]]. Allí, [[ʾAvner|ʾAvnéř]], el comandante del ejército, le dice: «*Anda, vuélvete*» (*2 Samuel* 3:16). Él se vuelve, y el texto no habla más de él.
 
 ## Ver también
 

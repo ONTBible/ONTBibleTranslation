@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăzāyāh* / חֲזָיָה) means “Yāh has seen”. *Yāh* is a short form of **YHWH**.
 
 ## A name used only once
 
-No one else is called Ḥăzāyāh in the Bible. He is found in the list of the people of Yəhūdāh settled in Yəřūshālayim, in the time of Nəḥèmyāh (*Nehemiah* 11:5). The inhabitant on record is his great-grandson, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]. To say where a man comes from, the list names his father, then his father's father, and goes back in this way. Ḥăzāyāh is the third.
+No one else is called Ḥăzāyāh in the Bible. He is found in the list of the people of [[Yehudah|Yəhūdāh]] settled in [[Yerushalayim|Yəřūshālayim]], in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 11:5). The inhabitant on record is his great-grandson, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]. To say where a man comes from, the list names his father, then his father's father, and goes back in this way. Ḥăzāyāh is the third.
 
 ## See also
 

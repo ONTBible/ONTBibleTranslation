@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*ʾAřwādī* / הָאַרְוָדִי) refers to the man of ==ʾAřwad==, a city built on ==an island==, facing the coast of Syria. It is today's Ruad.
 
@@ -18,7 +18,7 @@ The Greek geographer Strabo describes it around the turn of our era. A rock beat
 
 The kings of Assyria know it well. One writes that he went aboard ships of ʾAřwad, another that he received the tribute of this city “*which is in the midst of the sea*”.
 
-Genesis makes him a son of [[Kenaʿan|Kənaʿan]] (Genesis 10:18). Then Ezekiel shows the city at work, in his song about Tsoř, the great merchant city that he compares to a ship. ==The people of== [[Tsīdon]] ==and of ʾAřwad are its rowers== (Ezekiel 27:8).
+Genesis makes him a son of [[Kenaʿan|Kənaʿan]] (Genesis 10:18). Then Ezekiel shows the city at work, in his song about [[Tsor|Tsoř]], the great merchant city that he compares to a ship. ==The people of== [[Tsīdon]] ==and of ʾAřwad are its rowers== (Ezekiel 27:8).
 
 Three verses further on, the sons of ʾAřwad are on its walls, all around. Their shields hang there, and they are the ones who ==complete its beauty== (Ezekiel 27:11). A small island lends its neighbor its arms and its guard.
 

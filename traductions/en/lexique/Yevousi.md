@@ -9,9 +9,9 @@
 - *oo*: as in “moon”.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
-(*Yəvūsī* / הַיְבוּסִי) means “the one from Yəvūs”. Hebrew says “the Yəvūsī” in the singular to speak of the whole people. And *Yəvūs* is ==Yəřūshālayim==, as *Judges* 19:10 and *1 Chronicles* 11:4 explain.
+(*Yəvūsī* / הַיְבוּסִי) means “the one from Yəvūs”. Hebrew says “the Yəvūsī” in the singular to speak of the whole people. And *Yəvūs* is [[Yerushalayim|Yəřūshālayim]], as *Judges* 19:10 and *1 Chronicles* 11:4 explain.
 
 And yet the city already bore its great name. Letters on clay, written by one of its rulers in the 14th century BCE, call it *Urusalim*. So *Yəvūs* is rather a second name, taken from that of its inhabitants.
 
@@ -19,19 +19,19 @@ One dictionary places this name under *būs* (*būs* / בּוּס), ==“to tram
 
 ## Those who were not driven out
 
-Yəhōshuaʿ passes, and the Yəvūsī remain. The sons of Yəhūdāh cannot drive them out (*Joshua* 15:63). Nor can those of Binyāmin (*Judges* 1:21). Both times the text adds: they live there “*to this day*”.
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] passes, and the Yəvūsī remain. The sons of [[Yehudah|Yəhūdāh]] cannot drive them out (*Joshua* 15:63). Nor can those of [[Binyamin|Binyāmin]] (*Judges* 1:21). Both times the text adds: they live there “*to this day*”.
 
 One evening, a traveler arrives before their walls. Night is falling, and his servant wants to stop. He refuses: it is “*a city of foreigners*” (*Judges* 19:12).
 
-Then Dāwid comes, and takes the city. Its inhabitants had taunted him: even blind and lame men would be enough to drive you back (*2 Samuel* 5:6-7).
+Then [[Dawid|Dāwid]] comes, and takes the city. Its inhabitants had taunted him: even blind and lame men would be enough to drive you back (*2 Samuel* 5:6-7).
 
 ## The threshing floor
 
-The most beautiful scene comes afterward. Disaster strikes the land, and the **malʾākh** of **YHWH** stops near a floor where grain is threshed. It belongs to ʾĂřawnāh, a Yəvūsī (*2 Samuel* 24:16).
+The most beautiful scene comes afterward. Disaster strikes the land, and the **malʾākh** of **YHWH** stops near a floor where grain is threshed. It belongs to [[ʾOrnan|ʾĂřawnāh]], a Yəvūsī (*2 Samuel* 24:16).
 
-Dāwid wants to build an altar there. ʾĂřawnāh offers him everything, the floor, the oxen, the wood. Dāwid refuses: he will not offer to **YHWH** “*any **ʿolōth** that cost nothing*” (24:24). He pays.
+[[Dawid|Dāwid]] wants to build an altar there. [[ʾOrnan|ʾĂřawnāh]] offers him everything, the floor, the oxen, the wood. [[Dawid|Dāwid]] refuses: he will not offer to **YHWH** “*any **ʿolōth** that cost nothing*” (24:24). He pays.
 
-It is on this threshing floor that Shəlomoh will build the house of **YHWH** (*2 Chronicles* 3:1). ==The place of the Bayith was not torn away from a Yəvūsī. It was bought from him.==
+It is on this threshing floor that [[Shelomoh|Shəlomoh]] will build the house of **YHWH** (*2 Chronicles* 3:1). ==The place of the Bayith was not torn away from a Yəvūsī. It was bought from him.==
 
 ## See also
 

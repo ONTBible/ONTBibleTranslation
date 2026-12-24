@@ -8,23 +8,23 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) significa «Dios ha socorrido».
 
 ## Solo hijas
 
-ʾÈlʿāzāř es un hombre de Léwī, de la familia de Məřāřī. [[Maḥli-fils-de-Merari|Maḥlī]], su padre, tiene dos hijos: él y [[Qish-fils-de-Maḥli|Qīsh]] (*1 Crónicas* 23:21). «*ʾÈlʿāzāř murió, y no tuvo hijos varones, sino hijas*» (*1 Crónicas* 23:22).
+ʾÈlʿāzāř es un hombre de [[Lewi|Léwī]], de la familia de [[Merari|Məřāřī]]. [[Maḥli-fils-de-Merari|Maḥlī]], su padre, tiene dos hijos: él y [[Qish-fils-de-Maḥli|Qīsh]] (*1 Crónicas* 23:21). «*ʾÈlʿāzāř murió, y no tuvo hijos varones, sino hijas*» (*1 Crónicas* 23:22).
 
-En Yisřāʾél, el nombre y la parte de un hombre pasan por sus hijos varones. Sin ellos, su casa puede extinguirse.
+En [[Yisraʾel|Yisřāʾél]], el nombre y la parte de un hombre pasan por sus hijos varones. Sin ellos, su casa puede extinguirse.
 
 ## Los primos
 
-Las hijas de ʾÈlʿāzāř se casan con sus primos, los hijos de Qīsh (*1 Crónicas* 23:22). El libro no dice ni cuántas son ni cómo se llaman. Una regla antigua va en ese sentido: una hija que hereda de su padre se casa dentro de su propia tribu, para que sus bienes no salgan de ella (*Números* 36:8).
+Las hijas de ʾÈlʿāzāř se casan con sus primos, los hijos de [[Qish-fils-de-Maḥli|Qīsh]] (*1 Crónicas* 23:22). El libro no dice ni cuántas son ni cómo se llaman. Una regla antigua va en ese sentido: una hija que hereda de su padre se casa dentro de su propia tribu, para que sus bienes no salgan de ella (*Números* 36:8).
 
 ## Una casa sin jefe
 
-Cuando se reparte el servicio entre los Ləwiyyim, la rama de ʾÈlʿāzāř no tiene a nadie que presentar. La lista lo anota en pocas palabras: «*No tenía hijos varones*» (*1 Crónicas* 24:28). Pasa luego a Qīsh, cuyo hijo se llama [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Crónicas* 24:29).
+Cuando se reparte el servicio entre los [[Lewi|Ləwiyyim]], la rama de ʾÈlʿāzāř no tiene a nadie que presentar. La lista lo anota en pocas palabras: «*No tenía hijos varones*» (*1 Crónicas* 24:28). Pasa luego a [[Qish-fils-de-Maḥli|Qīsh]], cuyo hijo se llama [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Crónicas* 24:29).
 
 ## Ver también
 

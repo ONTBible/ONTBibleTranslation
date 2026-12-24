@@ -6,13 +6,13 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Bésay* / בֵּסַי): we do not know what this name means.
 
 ## One line up, one line down
 
-The family of Bésay serves at the temple and returns from Bāvèl. In *Ezra*, it closes the verse that begins with [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Ezra* 2:49). In *Nehemiah*, it opens the next verse (*Nehemiah* 7:52). The order of the families is still the same: only the break between the lines has changed. No one else is called Bésay in the Bible.
+The family of Bésay serves at the temple and returns from [[Bavel|Bāvèl]]. In *Ezra*, it closes the verse that begins with [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Ezra* 2:49). In *Nehemiah*, it opens the next verse (*Nehemiah* 7:52). The order of the families is still the same: only the break between the lines has changed. No one else is called Bésay in the Bible.
 
 ## How we know this
 

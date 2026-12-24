@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʿŌvéd* / עוֹבֵד). The name means “the one who serves”, in the sense of serving God.
 
 ## The same name as the king's grandfather
 
-[[ʿOved|Another ʿŌvéd]], the son of Řūth and Boʿaz, is the grandfather of Dāwid. He too is from the tribe of Yəhūdāh, and he is named in the same chapter (*1 Chronicles* 2:12).
+[[ʿOved|Another ʿŌvéd]], the son of Řūth and Boʿaz, is the grandfather of Dāwid. He too is from the tribe of [[Yehudah|Yəhūdāh]], and he is named in the same chapter (*1 Chronicles* 2:12).
 
-This one belongs to another branch, that of Yəřaḥməʾél. He descends from Yařḥāʿ, a man who was in service in the house of his father-in-law. The word “serve” is the same in Hebrew. His father is [[ʾEflal|ʾÈflāl]], his son [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Chronicles* 2:37-38).
+This one belongs to another branch, that of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. He descends from Yařḥāʿ, a man who was in service in the house of his father-in-law. The word “serve” is the same in Hebrew. His father is [[ʾEflal|ʾÈflāl]], his son [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Chronicles* 2:37-38).
 
 ## See also
 

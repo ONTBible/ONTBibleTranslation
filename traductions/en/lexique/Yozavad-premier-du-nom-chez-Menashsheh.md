@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) means “**YHWH** has given”. The name comes from the verb *zāvad*, to give a present.
 
 ## Two Yōzāvād in the same troop
 
-[[Dawid|Dāwid]] is living among the Pəlishtīm, far from Shāʾūl. Their leaders refuse to let him fight beside them and send him away. So he takes the road back to Tsīqəlag, the town where he lives. On the way, seven men of the tribe of Mənashshèh come over to his side. Each commands a thousand men. Yōzāvād is the second named, after [[ʿAdnaḥ]]. Three names later, [[Yozavad-second-du-nom-chez-Menashsheh|another Yōzāvād]] is mentioned in the same sentence (*1 Chronicles* 12:21 (12:20)). Nothing lets us tell them apart, except their place.
+[[Dawid|Dāwid]] is living among the [[Pelishtim|Pəlishtīm]], far from [[Shaʾul-fils-de-Qish|Shāʾūl]]. Their leaders refuse to let him fight beside them and send him away. So he takes the road back to [[Tsiqlag|Tsīqəlag]], the town where he lives. On the way, seven men of the tribe of [[Menashsheh|Mənashshèh]] come over to his side. Each commands a thousand men. Yōzāvād is the second named, after [[ʿAdnaḥ]]. Three names later, [[Yozavad-second-du-nom-chez-Menashsheh|another Yōzāvād]] is mentioned in the same sentence (*1 Chronicles* 12:21 (12:20)). Nothing lets us tell them apart, except their place.
 
 ## The same name
 

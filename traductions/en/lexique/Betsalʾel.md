@@ -8,7 +8,7 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 Three pieces, and a sentence: *b-* (בְּ), ==in==; *tsél* (צֵל), ==shadow==; and **ʾÉl**. *Bətsalʾél*: ==in the shadow of **ʾÉl**==.
 
@@ -16,7 +16,7 @@ You have to stand in the desert to hear it. In the middle of the day, shade is n
 
 ## Called by name
 
-**YHWH** says to Moshèh: “*see: I have called by his* **shém** *Bətsalʾél, son of ʾŪřī, son of Ḥūř, of the tribe of Yəhūdāh*” (*Exodus* 31:2). He is not a **nāvīʾ**, nor a **kohén**, nor a leader. He is ==a craftsman==. And the formula is the one that *Isaiah* will use for [[Yisřāʾél]] (43:1) and for [[Kōřèsh]] (45:3-4): to call by the **shém** (*qāřāʾ və-shém*).
+**YHWH** says to [[Mosheh|Moshèh]]: “*see: I have called by his* **shém** *Bətsalʾél, son of [[ʾUri-fils-de-Ḥur|ʾŪřī]], son of [[Ḥur-de-Yehudah|Ḥūř]], of the tribe of [[Yehudah|Yəhūdāh]]*” (*Exodus* 31:2). He is not a **nāvīʾ**, nor a **kohén**, nor a leader. He is ==a craftsman==. And the formula is the one that *Isaiah* will use for [[Yisřāʾél]] (43:1) and for [[Kōřèsh]] (45:3-4): to call by the **shém** (*qāřāʾ və-shém*).
 
 “*I have filled him with the* **řūaḥ** of **ʾĔlohīm**, *with* **ḥokhmāh**, *with discernment, with* **daʿath** *and with every work*” (*wā-ʾămalléʾ ʾothō řūaḥ ʾĔlohīm bə-ḥokhmāh ū-vi-thvūnāh ū-və-daʿath ū-və-khol məlāʾkhāh* / וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל מְלָאכָה), *Exodus* 31:3.
 
@@ -26,15 +26,15 @@ The **řūaḥ** of **ʾĔlohīm** here fills a man ==so that he may know how to
 
 ## What his hands made
 
-He receives ʾOhŏlīʾāv as his companion, of the tribe of [[Dān]]. And he receives one more gift: ==that of teaching== (*ū-le-hōřoth*, *Exodus* 35:34), from the root that gives *Tōřāh*. He does not build alone; he ==has others build==.
+He receives [[ʾOholiʾav|ʾOhŏlīʾāv]] as his companion, of the tribe of [[Dān]]. And he receives one more gift: ==that of teaching== (*ū-le-hōřoth*, *Exodus* 35:34), from the root that gives *Tōřāh*. He does not build alone; he ==has others build==.
 
-With his own hands he makes the ark, of acacia wood, two and a half cubits (*Exodus* 37:1). And the text sums up all his work in one sentence: “*he made all that* **YHWH** *had commanded Moshèh*” (*Exodus* 38:22). ==The order was given to another; he is the one who made it stand.==
+With his own hands he makes the ark of the **bəřīth**, of acacia wood, two and a half cubits (*Exodus* 37:1). And the text sums up all his work in one sentence: “*he made all that* **YHWH** *had commanded [[Mosheh|Moshèh]]*” (*Exodus* 38:22). ==The order was given to another; he is the one who made it stand.==
 
 ## What remains of him
 
-Several centuries later, the bronze altar ==that Bətsalʾél had made== is still there, before the *Mishkān*, at [[Givʿōn]]. [[Shelomoh|Shəlomoh]] and all the **qāhāl** come to find it there (*2 Chronicles* 1:5). The text ==names the altar by the one who made it==: not the altar of Moshèh, nor the altar of the desert, but the altar that Bətsalʾél made.
+Several centuries later, the bronze altar ==that Bətsalʾél had made== is still there, before the *Mishkān*, at [[Givʿōn]]. [[Shelomoh|Shəlomoh]] and all the **qāhāl** come to find it there (*2 Chronicles* 1:5). The text ==names the altar by the one who made it==: not the altar of [[Mosheh|Moshèh]], nor the altar of the desert, but the altar that Bətsalʾél made.
 
-Another Bətsalʾél appears at the return from exile, in a list (*Ezra* 10:30).
+Another [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] appears at the return from exile, in a list (*Ezra* 10:30).
 
 ## See also
 

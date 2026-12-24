@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Mishmāʿ* / מִשְׁמָע). El nombre viene del verbo *shāmaʿ*, oír. Significa «lo que se oye».
 
 ## Un punto de partida
 
-La lista de Shimʿōn baja de hijo en hijo, uno solo por generación: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. Ahí se detiene y vuelve a partir de él: «*y los hijos de Mishmāʿ*» (*1 Crónicas* 4:25-26). Siguen [[Ḥammuʾel|Ḥammūʾél]], Zakkūř y Shimʿī.
+La lista de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] baja de hijo en hijo, uno solo por generación: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. Ahí se detiene y vuelve a partir de él: «*y los hijos de Mishmāʿ*» (*1 Crónicas* 4:25-26). Siguen [[Ḥammuʾel|Ḥammūʾél]], [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] y [[Shimʿi-fils-de-Zakkur|Shimʿī]].
 
-Mishmāʿ debía de ser, pues, el antepasado que reivindicaba una rama de la tribu. Un hijo de Yishmāʿéʾl lleva el mismo nombre (*Génesis* 25:14).
+Mishmāʿ debía de ser, pues, el antepasado que reivindicaba una rama de la tribu. Un hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]] lleva el mismo nombre (*Génesis* 25:14).
 
 ## Ver también
 

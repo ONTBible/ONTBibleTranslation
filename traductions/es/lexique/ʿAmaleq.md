@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*ʿĂmāléq* / עֲמָלֵק) — ==nadie sabe qué significa este nombre==. El texto no lo explica, y los diccionarios no le dan origen.
 
@@ -15,11 +15,11 @@ El nombre designa primero a ==un hombre==, luego al ==pueblo que sale de él==: 
 
 ## El hombre
 
-Es nieto de [[ʿÉsāw]]. Su padre es [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], el primogénito; su madre es Timnāʿ, una concubina (*Génesis* 36:12). Llega a ser uno de los jefes de clan de [[ʾĔdōm]] (36:16). Es todo lo que el texto dice de él.
+Es nieto de [[ʿÉsāw]]. Su padre es [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], el primogénito; su madre es [[Timnaʿ|Timnāʿ]], una concubina (*Génesis* 36:12). Llega a ser uno de los jefes de clan de [[ʾĔdōm]] (36:16). Es todo lo que el texto dice de él.
 
 ## El pueblo, al primer paso fuera de Mitsřayim
 
-Los hijos de [[Yisřāʾél]] acaban de cruzar el mar y acampan en Řəfīdīm, en el desierto. «*Y vino ʿĂmāléq, y combatió contra [[Yisřāʾél]]*» (*Éxodo* 17:8).
+Los hijos de [[Yisřāʾél]] acaban de cruzar el mar y acampan en [[Refidim|Řəfīdīm]], en el desierto. «*Y vino ʿĂmāléq, y combatió contra [[Yisřāʾél]]*» (*Éxodo* 17:8).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] baja a combatir; [[Moshèh]] sube a la colina, con el bastón de **ʾĔlohīm** en la mano. «*Cuando [[Moshèh]] alzaba la mano, [[Yisřāʾél]] prevalecía; cuando la dejaba reposar, ʿĂmāléq prevalecía*» (17:11). El verbo es **gāvař**. Sus manos se vuelven pesadas; [[ʾAhăřon]] y [[Ḥur-de-Yehudah|Ḥūř]] las sostienen, uno a cada lado, hasta la puesta del sol.
 
@@ -39,9 +39,9 @@ Y el mandamiento se cierra con dos órdenes que parecen contradecirse: «*borrar
 
 [[Bilʿām]], desde lo alto de una colina, ve a ʿĂmāléq y dice: «*el primero de los **gōyim** es ʿĂmāléq; y su final, hasta la perdición*» (*Números* 24:20). *Řéʾshīth* y *ʾaḥăřīth*: el principio y el final en un solo versículo.
 
-El primer rey, Shāʾūl, hijo de [[Qīsh]], recibe la orden de entregar a ʿĂmāléq a la destrucción. Perdona la vida al rey ʾĂgāg y a lo mejor del rebaño (*1 Samuel* 15:9) — y [[Shemuʾel|Shəmūʾél]] le anuncia que la realeza le es retirada.
+El primer rey, [[Shaʾul-fils-de-Qish|Shāʾūl]], hijo de [[Qīsh]], recibe la orden de entregar a ʿĂmāléq a la destrucción. Perdona la vida al rey [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] y a lo mejor del rebaño (*1 Samuel* 15:9) — y [[Shemuʾel|Shəmūʾél]] le anuncia que la realeza le es retirada.
 
-Siglos más tarde, en la corte de Persia, el enemigo de los hijos de [[Yehudah|Yəhūdāh]] se llama [[Hāmān]], «*el ʾĂgāgī*» (*Ester* 3:1); y el que le hace frente, [[Mordekhai|Mořdŏkhay]], desciende de [[Qīsh]] (*Ester* 2:5). ==El libro no pronuncia el nombre de ʿĂmāléq.== Solo pone, cara a cara, el nombre de ʾĂgāg y la casa de [[Qīsh]]. Los lectores antiguos hicieron la relación: en el siglo I, Josefo escribe que [[Hāmān]] era ==amalecita de nacimiento==.
+Siglos más tarde, en la corte de Persia, el enemigo de los hijos de [[Yehudah|Yəhūdāh]] se llama [[Hāmān]], «*el ʾĂgāgī*» (*Ester* 3:1); y el que le hace frente, [[Mordekhai|Mořdŏkhay]], desciende de [[Qīsh]] (*Ester* 2:5). ==El libro no pronuncia el nombre de ʿĂmāléq.== Solo pone, cara a cara, el nombre de [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] y la casa de [[Qīsh]]. Los lectores antiguos hicieron la relación: en el siglo I, Josefo escribe que [[Hāmān]] era ==amalecita de nacimiento==.
 
 ## Ver también
 

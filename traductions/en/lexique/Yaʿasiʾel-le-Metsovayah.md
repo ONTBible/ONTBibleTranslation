@@ -8,15 +8,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yaʿăsīʾél* / יַעֲשִׂיאֵל) means “**ʾÉl** makes”, God acts. It comes from the verb *ʿāsāh*, “to make”.
 
 ## The very last name
 
-The list of Dāwid's strong men begins with Yāshovʿām and his spear. It ends with Yaʿăsīʾél (*1 Chronicles* 11:47). He is the only one of the three men in the verse to have a surname, “*ha-Mətsovāyāh*”. The word is obscure. Some have looked in it for the name of Tsovāh, a country in the north. Nothing is certain.
+The list of [[Dawid|Dāwid]]'s strong men begins with [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] and his spear. It ends with Yaʿăsīʾél (*1 Chronicles* 11:47). He is the only one of the three men in the verse to have a byname, “*ha-[[Metsovayah|Mətsovāyāh]]*”. The word is obscure. Some have looked in it for the name of [[Tsovah|Tsovāh]], a country in the north. Nothing is certain.
 
-Later, a [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] commands the tribe of Binyāmin (*1 Chronicles* 27:21). That one has a known father, ʾAvnéř.
+Later, a [[Yaʿasiʾel-fils-d-ʾAvner|Yaʿăsīʾél]] commands the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 27:21). That one has a known father, [[ʾAvner|ʾAvnéř]].
 
 ## The same name
 

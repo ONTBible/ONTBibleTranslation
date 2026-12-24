@@ -6,15 +6,15 @@
 
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Témāʾ* / תֵּימָא). We do not know what this name means. It is also that of a country in Arabia.
 
 ## Water for the thirsty
 
-Témāʾ is the ninth son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). His descendants live on the caravan route. ʾIyyōv speaks of travelers from Témāʾ who look for a torrent, and find it dry (*Job* 6:19).
+Témāʾ is the ninth son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). His descendants live on the caravan route. [[ʾIyyov|ʾIyyōv]] speaks of travelers from Témāʾ who look for a torrent, and find it dry (*Job* 6:19).
 
-Yəshaʿyāhū speaks to the “*inhabitants of the land of Témāʾ*”. People are fleeing from the sword. They are thirsty, and Témāʾ comes to meet them with water and bread (*Isaiah* 21:14-15).
+[[Yeshaʿyahu|Yəshaʿyāhū]] speaks to the “*inhabitants of the land of Témāʾ*”. People are fleeing from the sword. They are thirsty, and Témāʾ comes to meet them with water and bread (*Isaiah* 21:14-15).
 
 ## See also
 

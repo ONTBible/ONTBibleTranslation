@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). The name means “Yāh is my father”. *Yāh* is a short form of **YHWH**.
 
 ## The sick child
 
-ʾĂviyyāh, still young, falls ill (*1 Kings* 14:1). His father [[Yarovʿam|Yāřovʿām]] sends his mother, in disguise, to question the **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] in Shiloh. The old man is blind, but he recognizes her by the sound of her steps.
+ʾĂviyyāh, still young, falls ill (*1 Kings* 14:1). His father [[Yarovʿam|Yāřovʿām]] sends his mother, in disguise, to question the **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] in [[Shiloh]]. The old man is blind, but he recognizes her by the sound of her steps.
 
-The child will die at the moment when she comes back into the city. He will be the only one of the family to receive a tomb, because “*there was found in him something **tōv** toward **YHWH***” (*1 Kings* 14:13). She crosses the threshold of the house, and the boy dies. All Yisřāʾél weeps for him.
+The child will die at the moment when she comes back into the city. He will be the only one of the family to receive a tomb, because “*there was found in him something **tōv** toward **YHWH***” (*1 Kings* 14:13). She crosses the threshold of the house, and the boy dies. All [[Yisraʾel|Yisřāʾél]] weeps for him.
 
 ## See also
 

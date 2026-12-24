@@ -7,15 +7,15 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pədāyāh* / פְּדָיָה). The name means “Yāh has redeemed”, as one pays to set someone free. *Yāh* is a short form of **YHWH**.
 
 ## The father the other books do not name
 
-Pədāyāh is of the house of Dāwid, at the time when it is captive in Bāvèl. He has two sons: [[Zerubbavel|Zəřubbāvèl]] and [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1 Chronicles* 3:19).
+Pədāyāh is of the house of [[Dawid|Dāwid]], at the time when it is captive in [[Bavel|Bāvèl]]. He has two sons: [[Zerubbavel|Zəřubbāvèl]] and [[Shimʿi-fils-de-Pedayah|Shimʿī]] (*1 Chronicles* 3:19).
 
-The first will become the leader of the return to Yəřūshālayim. Yet everywhere else, he is called “*son of [[Sheʾaltiʾel|Shəʾaltīʾél]]*” (*Ezra* 3:2). ==A single verse of the Bible gives him Pədāyāh as his father.== Pədāyāh may have had this child in the name of Shəʾaltīʾél, who died without a son, as custom allowed. The text does not say so.
+The first will become the leader of the return to [[Yerushalayim|Yəřūshālayim]]. Yet everywhere else, he is called “*son of [[Sheʾaltiʾel|Shəʾaltīʾél]]*” (*Ezra* 3:2). ==A single verse of the Bible gives him Pədāyāh as his father.== Pədāyāh may have had this child in the name of [[Sheʾaltiʾel|Shəʾaltīʾél]], who died without a son, as custom allowed. The text does not say so.
 
 ## See also
 

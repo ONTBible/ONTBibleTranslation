@@ -8,21 +8,21 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). The Greek text writes this Hebrew name in the Greek way. It means “**YHWH** has shown his favor”.
 
 ## “I have heard about this man”
 
-Ḥănanyāh is a disciple in Dammèsèq. The Lord calls him in a vision: he is to get up, go to the street called Straight and ask for Shāʾūl, a man of Tarsos.
+Ḥănanyāh is a disciple in [[Dammeseq|Dammèsèq]]. The Lord calls him in a vision: he is to get up, go to the street called Straight and ask for [[Shaʾul-de-Tarsos|Shāʾūl]], a man of [[Tarsos]].
 
-Ḥănanyāh is afraid. ==Shāʾūl has come with the power to arrest the disciples of the city.== Ḥănanyāh answers that he has been told of all the harm that this man has done in Yəřūshālayim (*Acts of the Apostles* 9:13). The Lord insists: he has chosen Shāʾūl to carry his **shém** before the **gōyim**, the other peoples, and before kings.
+Ḥănanyāh is afraid. ==[[Shaʾul-de-Tarsos|Shāʾūl]] has come with the power to arrest the disciples of the city.== Ḥănanyāh answers that he has been told of all the harm that this man has done in [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 9:13). The Lord insists: he has chosen [[Shaʾul-de-Tarsos|Shāʾūl]] to carry his **shém** before the **gōyim**, the other peoples, and before kings.
 
 ## “Shāʾūl, my brother”
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] has been blind for three days. Ḥănanyāh enters the house, lays his hands on him and calls him “*Shāʾūl, brother*” (*Acts of the Apostles* 9:17). Something like scales falls from the eyes of Shāʾūl. He sees, gets up and receives the **təvīlāh**, the immersion.
+[[Shaʾul-de-Tarsos|Shāʾūl]] has been blind for three days. Ḥănanyāh enters the house, lays his hands on him and calls him “[[Shaʾul-de-Tarsos|Shāʾūl]]*, brother*” (*Acts of the Apostles* 9:17). Something like scales falls from the eyes of [[Shaʾul-de-Tarsos|Shāʾūl]]. He sees, gets up and receives the **təvīlāh**, the immersion.
 
-Shāʾūl will later tell of this visit before the crowd of Yəřūshālayim. He presents Ḥănanyāh as a man faithful to the *tōřāh*, of whom all the Yəhūdīm of Dammèsèq spoke well (*Acts of the Apostles* 22:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] will later tell of this visit before the crowd of [[Yerushalayim|Yəřūshālayim]]. He presents Ḥănanyāh as a man faithful to the *tōřāh*, of whom all the [[Yehudah|Yəhūdīm]] of [[Dammeseq|Dammèsèq]] spoke well (*Acts of the Apostles* 22:12).
 
 ## The same name
 

@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Zāvād* / זָבָד) significa «él ha dado», o bien «un don».
 
 ## Un nombre que vuelve tres veces
 
-Zāvād, de la familia de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], se casó con una extranjera (*Esdras* 10:27). Otros dos Zāvād están en el mismo caso, [[Zavad-de-la-famille-de-Ḥashum|uno]] entre los de Ḥāshum, [[Zavad-de-la-famille-de-Nevo|el otro]] entre los de Nəvō (*Esdras* 10:33 y 10:43). Mucho antes que ellos, un Zāvād tenía una madre extranjera: Shimʿāth, del pueblo de ʿAmmōn. Fue uno de los dos hombres que mataron al **mèlèkh** Yōʾāsh, rey de Yəhūdāh (*2 Crónicas* 24:25-26).
+Zāvād, de la familia de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], se casó con una extranjera (*Esdras* 10:27). Otros dos Zāvād están en el mismo caso, [[Zavad-de-la-famille-de-Ḥashum|uno]] entre los de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], [[Zavad-de-la-famille-de-Nevo|el otro]] entre los de [[Nevo|Nəvō]] (*Esdras* 10:33 y 10:43). Mucho antes que ellos, un Zāvād tenía una madre extranjera: [[Shimʿat|Shimʿāth]], del pueblo de [[ʿAmmon|ʿAmmōn]]. Fue uno de los dos hombres que mataron al **mèlèkh** [[Yoʾash|Yōʾāsh]], rey de [[Yehudah|Yəhūdāh]] (*2 Crónicas* 24:25-26).
 
 ## El mismo nombre
 

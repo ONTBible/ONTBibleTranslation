@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvagthāʾ* / אֲבַגְתָא). It is a name from Persia, and we do not know what it means. It closely resembles the one that comes before it in the list, [[Bigtaʾ|Bigthāʾ]].
 
 ## The fifth of the seven
 
-On the seventh day of the feast of Shūshan, King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] is merry with wine. He gives an order to seven men who serve before him. ʾĂvagthāʾ is the fifth (*Esther* 1:10).
+On the seventh day of the feast of [[Shushan|Shūshan]], King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] is merry with wine. He gives an order to seven men who serve before him. ʾĂvagthāʾ is the fifth (*Esther* 1:10).
 
 The Hebrew word for these men is *sāřīsīm*: servants of the palace, often eunuchs, who may go in to the king's women. That is why they are sent to the queen. They will come back without her.
 

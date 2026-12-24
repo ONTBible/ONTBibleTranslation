@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīnādāv* / אֲחִינָדָב). The name means “my brother is noble”.
 
-## In Maḥănāyim
+## In Maḥănayim
 
-ʾĂḥīnādāv, son of [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ]], is the seventh of the twelve stewards of [[Shelomoh|Shəlomoh]]. In Hebrew, four words are enough for him: his name, that of his father and his town, Maḥănāyim (*1 Kings* 4:14).
+ʾĂḥīnādāv, son of [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ]], is the seventh of the twelve stewards of [[Shelomoh|Shəlomoh]]. In Hebrew, four words are enough for him: his name, that of his father and his town, [[Maḥanayim|Maḥănayim]] (*1 Kings* 4:14).
 
-The town has a history. It is there that Dāwid had taken refuge when his son ʾAvshālōm had taken up arms against him (*2 Samuel* 17:24). One generation later, it sends its share of food to the table of Shəlomoh.
+The town has a history. It is there that [[Dawid|Dāwid]] had taken refuge when his son [[ʾAvshalom|ʾAvshālōm]] had taken up arms against him (*2 Samuel* 17:24). One generation later, it sends its share of food to the table of [[Shelomoh|Shəlomoh]].
 
 ## See also
 

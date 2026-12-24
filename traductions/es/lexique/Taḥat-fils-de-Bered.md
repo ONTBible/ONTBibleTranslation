@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Taḥath* / תַּחַת). La misma palabra significa «debajo», o «en lugar de». No se sabe qué quería decir como nombre.
 
 ## El primero de los dos
 
-Dos Taḥath se siguen en la familia de ʾÈfřayim, en el mismo versículo (*1 Crónicas* 7:20). Este es el más antiguo, hijo de [[Bered|Bèřèd]]. El otro es su [[Taḥat-fils-d-ʾElʿadah|nieto]].
+Dos Taḥath se siguen en la familia de [[ʾEfrayim|ʾÈfřayim]], en el mismo versículo (*1 Crónicas* 7:20). Este es el más antiguo, hijo de [[Bered|Bèřèd]]. El otro es su [[Taḥat-fils-d-ʾElʿadah|nieto]].
 
-Después de la salida de Mitsřayim, el pueblo acampa en un lugar del desierto que se llama también Taḥath (*Números* 33:26). Nada lo une a este hombre.
+Después de la salida de [[Mitsrayim|Mitsřayim]], el pueblo acampa en un lugar del desierto que se llama también [[Taḥat-etape-du-desert|Taḥath]] (*Números* 33:26). Nada lo une a este hombre.
 
 ## Ver también
 

@@ -9,7 +9,7 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) means “**ʾÉl** has made”. **ʾÉl** is the name of God in the singular.
 
@@ -17,7 +17,7 @@
 
 ʾÈlʿāsāh is the son of [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] and the father of [[Sismay]] (*1 Chronicles* 2:39-40).
 
-Three other men bear this name. [[ʾElʿasah-descendant-de-Shaʾul|One]] descends from king Shāʾūl. [[ʾElʿasah-fils-de-Shafan|Another]] carries a letter from Yiřməyāhū to Bāvèl (*Jeremiah* 29:3). [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|The last]] is a **kohén** of the time of ʿÈzřāʾ. This one descends from Yařḥāʿ, the servant who came from Mitsřayim, and he belongs to the tribe of Yəhūdāh.
+Three other men bear this name. [[ʾElʿasah-descendant-de-Shaʾul|One]] descends from king [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[ʾElʿasah-fils-de-Shafan|Another]] carries a letter from [[Yirmeyahu|Yiřməyāhū]] to [[Bavel|Bāvèl]] (*Jeremiah* 29:3). [[ʾElʿasah-kohen-de-la-famille-de-Pashḥur|The last]] is a **kohén** of the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. This one descends from [[Yarḥaʿ|Yařḥāʿ]], the servant who came from [[Mitsrayim|Mitsřayim]], and he belongs to the tribe of [[Yehudah|Yəhūdāh]].
 
 ## See also
 

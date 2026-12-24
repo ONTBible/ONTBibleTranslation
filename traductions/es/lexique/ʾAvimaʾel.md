@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīmāʾél* / אֲבִימָאֵל). Es una pequeña frase, y se puede abrir. *ʾĂvī*, el padre. **ʾÉl**, al final de todo. En medio, una sílaba, *mā*, como las que se encuentran en los nombres del mediodía de Arabia. ==«**ʾÉl** es un padre.»==
 
@@ -30,7 +30,7 @@ El nombre que lleva: **ʾÉl**.
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí dos veces.
-- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֲבִימָאֵל: «*un padre es Ēl; nombre de Arabia del Sur*», con el nombre *Abmi-ʿAthtar* como comparación.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֲבִימָאֵל: «*un padre es Ēl; nombre de Arabia meridional*», con el nombre *Abmi-ʿAthtar* como comparación.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 221: un nombre de tribu, formado exactamente como los de Saba, y nunca identificado.
 
 ## Source

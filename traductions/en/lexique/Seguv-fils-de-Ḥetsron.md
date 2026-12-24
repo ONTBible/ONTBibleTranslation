@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Səgūv* / שְׂגוּב). The name means “raised up”, set high, out of reach.
 
 ## The child of a man of sixty
 
-[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] already has grown sons when he marries again. He marries a daughter of [[Makhir-fils-de-Menashsheh|Mākhīř]], from another tribe, that of Mənashshèh. The text gives his age: sixty years. Səgūv is born of this union (*1 Chronicles* 2:21).
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] already has grown sons when he marries again. He marries a daughter of [[Makhir-fils-de-Menashsheh|Mākhīř]], from another tribe, that of [[Menashsheh|Mənashshèh]]. The text gives his age: sixty years. Səgūv is born of this union (*1 Chronicles* 2:21).
 
-Through his mother, he is linked to Gilʿād, east of the Yařdén. That is where his son [[Yaʾir-fils-de-Seguv|Yāʾīř]] will own twenty-three towns (*1 Chronicles* 2:22). So a branch of Yəhūdāh takes root far from its own people.
+Through his mother, he is linked to [[Gilʿad|Gilʿād]], east of the [[Yarden|Yařdén]]. That is where his son [[Yaʾir-fils-de-Seguv|Yāʾīř]] will own twenty-three towns (*1 Chronicles* 2:22). So a branch of [[Yehudah|Yəhūdāh]] takes root far from its own people.
 
 ## See also
 

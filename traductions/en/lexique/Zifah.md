@@ -6,13 +6,13 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Zīfāh* / זִיפָה). It is the name of the brother, Zīf, with a feminine ending. We do not know what it means.
+(*Zīfāh* / זִיפָה). It is the name of the brother, [[Zif|Zīf]], with a feminine ending. We do not know what it means.
 
 ## Two names almost alike
 
-“*Zīf and Zīfāh*”: the list puts the two side by side, at the head of the sons of [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Chronicles* 4:16). Is this a brother, or a sister? The line says “*sons*”, and this word can sometimes cover both. [[Zif|Zīf]] is also the name of a town. Zīfāh could be a neighboring hamlet. The text leaves all this open.
+“[[Zif|Zīf]] *and Zīfāh*”: the list puts the two side by side, at the head of the sons of [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Chronicles* 4:16). Is this a brother, or a sister? The line says “*sons*”, and this word can sometimes cover both. [[Zif|Zīf]] is also the name of a town. Zīfāh could be a neighboring hamlet. The text leaves all this open.
 
 ## See also
 

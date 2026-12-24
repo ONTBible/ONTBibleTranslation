@@ -10,15 +10,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Gənuvath* / גְּנֻבַת). The meaning is not certain. The name resembles the verb *gānav*, to steal, to take in secret.
 
 ## A child in the house of Pařʿoh
 
-His father, [[Hadad-adversaire-de-Shelomoh|Hădad]], fled ʾĔdōm when he was small. His mother is the sister of [[Taḥpenes|Taḥpənés]], the great lady of Mitsřayim. So Gənuvath is born far from his father's country, in a palace.
+His father, [[Hadad-adversaire-de-Shelomoh|Hădad]], fled [[ʾEdom|ʾĔdōm]] when he was small. His mother is the sister of [[Taḥpenes|Taḥpənés]], the great lady of [[Mitsrayim|Mitsřayim]]. So Gənuvath is born far from his father's country, in a palace.
 
-His aunt weans him. After that he lives “*among the sons of Pařʿoh*” (*1 Kings* 11:20). When Hădad asks to go back home, the story does not say whether the child makes the journey.
+His aunt weans him. After that he lives “*among the sons of [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]*” (*1 Kings* 11:20). When [[Hadad-adversaire-de-Shelomoh|Hădad]] asks to go back home, the story does not say whether the child makes the journey.
 
 ## See also
 

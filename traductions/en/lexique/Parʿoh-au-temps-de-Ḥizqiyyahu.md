@@ -8,19 +8,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). This word is a title, that of the kings of Mitsřayim. The text does not say what this particular king was called.
+(*Pařʿoh* / פַּרְעֹה). This word is a title, that of the kings of [[Mitsrayim|Mitsřayim]]. The text does not say what this particular king was called.
 
 ## The broken reed
 
-Yəřūshālayim is threatened by ʾAshshūř. Before the rampart, [[Ravshaqeh|Řavshāqéh]] mocks those who expect help from Mitsřayim. That country, he says, is a broken reed. If someone leans on it, the reed goes into his hand and pierces it. “*Such is Pařʿoh, **mèlèkh** of Mitsřayim, for all those who trust in him*” (*2 Kings* 18:21).
+[[Yerushalayim|Yəřūshālayim]] is threatened by [[ʾAssur|ʾAshshūř]]. Before the rampart, [[Ravshaqeh|Řavshāqéh]] mocks those who expect help from [[Mitsrayim|Mitsřayim]]. That country, he says, is a broken reed. If someone leans on it, the reed goes into his hand and pierces it. “*Such is Pařʿoh, **mèlèkh** of [[Mitsrayim|Mitsřayim]], for all those who trust in him*” (*2 Kings* 18:21).
 
 ## A shadow that gives no shelter
 
-An enemy says it, but **YHWH** says it too. People of Yəhūdāh go down to Mitsřayim without having consulted him. They look for the protection of Pařʿoh and want to take shelter in his shadow. “*The protection of Pařʿoh will be your shame*” (*Isaiah* 30:3).
+An enemy says it, but **YHWH** says it too. People of [[Yehudah|Yəhūdāh]] go down to [[Mitsrayim|Mitsřayim]] without having consulted him. They look for the protection of Pařʿoh and want to take shelter in his shadow. “*The protection of Pařʿoh will be your shame*” (*Isaiah* 30:3).
 
-Another passage mocks his advisers: “*The **sāřīm** of Tsoʿan are nothing but fools*” (*Isaiah* 19:11). The **sāřīm** are the men in charge, and Tsoʿan is a city of Mitsřayim. How do they dare to call themselves sons of wise men before Pařʿoh? This passage is not dated. It may be aimed at another king.
+Another passage mocks his advisers: “*The **sāřīm** of [[Tsoʿan]] are nothing but fools*” (*Isaiah* 19:11). The **sāřīm** are the men in charge, and [[Tsoʿan]] is a city of [[Mitsrayim|Mitsřayim]]. How do they dare to call themselves sons of wise men before Pařʿoh? This passage is not dated. It may be aimed at another king.
 
 ## The same name
 

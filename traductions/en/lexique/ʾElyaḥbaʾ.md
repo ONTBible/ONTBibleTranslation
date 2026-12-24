@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyaḥbāʾ* / אֶלְיַחְבָּא). The name means “**ʾÉl** hides”, probably in the sense of putting in a safe place. **ʾÉl** is a name of God.
 
 ## The Shaʿalvonī
 
-ʾÈlyaḥbāʾ is one of the Thirty, Dāwid's elite troop. The two lists name him in the same way: “*ʾÈlyaḥbāʾ the Shaʿalvonī*” (*2 Samuel* 23:32; *1 Chronicles* 11:33).
+ʾÈlyaḥbāʾ is one of the Thirty, [[Dawid|Dāwid]]'s elite troop. The two lists name him in the same way: “*ʾÈlyaḥbāʾ the [[Shaʿalvim|Shaʿalvonī]]*” (*2 Samuel* 23:32; *1 Chronicles* 11:33).
 
-So he probably comes from Shaʿalbīm, or Shaʿălabbīn. This town had been assigned to the tribe of Dān (*Joshua* 19:42). No battle is told about him. His name is placed after that of [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]].
+So he probably comes from [[Shaʿalvim|Shaʿalvīm]], or [[Shaʿalvim|Shaʿălabbīn]]. This town had been assigned to the tribe of [[Dan|Dān]] (*Joshua* 19:42). No battle is told about him. His name is placed after that of [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]].
 
 ## How we know this
 

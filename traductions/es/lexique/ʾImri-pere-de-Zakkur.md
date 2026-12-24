@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾImřī* / אִמְרִי). El sentido no es seguro. El nombre significa quizá «grande», o bien «que habla bien».
 
 ## Conocido por su hijo
 
-Al principio de la obra de la muralla, muy cerca de la Puerta de las Ovejas, un hombre trabaja solo en su parte: [[Zakkur-fils-d-ʾImri|Zakkūř]], hijo de ʾImřī (*Nehemías* 3:2). A ʾImřī solo se le nombra allí, para decir de quién es hijo Zakkūř. Otro [[ʾImri-fils-de-Bani|ʾImřī]], de la tribu de Yəhūdāh, es el antepasado de un habitante de Yəřūshālayim (*1 Crónicas* 9:4).
+Al principio de la obra de la muralla, muy cerca de la Puerta de las Ovejas, un hombre trabaja solo en su parte: [[Zakkur-fils-d-ʾImri|Zakkūř]], hijo de ʾImřī (*Nehemías* 3:2). A ʾImřī solo se le nombra allí, para decir de quién es hijo [[Zakkur-fils-d-ʾImri|Zakkūř]]. Otro [[ʾImri-fils-de-Bani|ʾImřī]], de la tribu de [[Yehudah|Yəhūdāh]], es el antepasado de un habitante de [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 9:4).
 
 ## Ver también
 

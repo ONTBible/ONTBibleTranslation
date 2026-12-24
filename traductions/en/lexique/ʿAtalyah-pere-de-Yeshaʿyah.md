@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂthalyāh* / עֲתַלְיָה). The name may mean “Yāh is raised high”. Yāh is a short form of **YHWH**.
 
 ## The name of a queen
 
-This name is used for men and for women. The best known is a queen of Yəhūdāh, ʿĂthalyāh, who took power by having the royal family killed (*2 Kings* 11:1).
+This name is used for men and for women. The best known is a queen of [[Yehudah|Yəhūdāh]], [[ʿAtalyah|ʿĂthalyāh]], who took power by having the royal family killed (*2 Kings* 11:1).
 
-This one is a man of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], in exile in Bāvèl. His son [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] brings back seventy men of it with ʿÈzřāʾ (*Ezra* 8:7). We know nothing else about him.
+This one is a man of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], in exile in [[Bavel|Bāvèl]]. His son [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] brings back seventy men of it with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:7). We know nothing else about him.
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
 
 ## ¿Es el nāvīʾ?
 
-La familia de [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] sirve en el santuario. En tiempos del gran **kohén** Yōyāqīm, Zəkhařyāh es su jefe (*Nehemías* 12:16).
+La familia de [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] sirve en el santuario. En tiempos del gran **kohén** [[Yoyaqim|Yōyāqīm]], Zəkhařyāh es su jefe (*Nehemías* 12:16).
 
-Un libro de la Biblia lleva el mismo nombre, el del [[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]. Él empujaba al pueblo a reconstruir la casa de Dios, y era también de la familia de un ʿIddōʾ (*Zacarías* 1:1). El nombre, la familia y la época concuerdan. Es posible, pues, que el **nāvīʾ** y este jefe sean una sola persona. El texto no lo confirma.
+Un libro de la Biblia lleva el mismo nombre, el del [[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]. Él empujaba al pueblo a reconstruir la casa de Dios, y era también de la familia de un [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zacarías* 1:1). El nombre, la familia y la época concuerdan. Es posible, pues, que el **nāvīʾ** y este jefe sean una sola persona. El texto no lo confirma.
 
 ## El mismo nombre
 

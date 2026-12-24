@@ -7,7 +7,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). Three small pieces: *mī*, “who”; *khā*, “like”; *ʾÉl*. ==Who is like **ʾÉl**?==
 
@@ -23,7 +23,7 @@ The other three are in *Daniel*, and there, everything changes.
 
 ## The one who stands for a people
 
-*Daniel* has a vision. A messenger explains to him why he is late: he was stopped by the **sař** of the kingdom of Pāřas, Persia. And someone came to help him, “[[Mīkhāʾél]]*, one of the first* **sāřīm**” (*Daniel* 10:13).
+[[Dāniyyéʾl]] has a vision. A messenger explains to him why he is late: he was held up by the **sař** of the kingdom of [[Paras|Pāřas]], Persia. And someone came to help him, “[[Mīkhāʾél]]*, one of the first* **sāřīm**” (*Daniel* 10:13).
 
 A little further on, he is “*your* **sař**” (10:21). Then comes the last scene, in the time of the great distress: “*in that time* [[Mīkhāʾél]] *will stand, the great* **sař***, the one who stands over the sons of your people*” (12:1).
 

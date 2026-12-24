@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) es una pregunta: «¿quién es como Dios?»
 
 ## De la tribu de Yissākhāř
 
-Mīkhāʾél es el padre de [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], jefe de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] en tiempos de Dāwid (*1 Crónicas* 27:18). Llevan su nombre once personas en la Biblia. El más conocido no es un hombre: en el libro de *Daniel*, [[Mikhaʾel|Mīkhāʾél]] es un **sař**, un jefe, que combate por el pueblo de Dāniyyéʾl (*Daniel* 10:13). Otro Mīkhāʾél es también de Yissākhāř (*1 Crónicas* 7:3). Nada vincula a los dos.
+Mīkhāʾél es el padre de [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], jefe de la tribu de [[Yissakhar|Yissākhāř]] en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:18). Llevan su nombre once personas en la Biblia. El más conocido no es un hombre: en el libro de *Daniel*, [[Mikhaʾel|Mīkhāʾél]] es un **sař**, un jefe, que combate por el pueblo de [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 10:13). Otro [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]] es también de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Nada vincula a los dos.
 
 ## Ver también
 

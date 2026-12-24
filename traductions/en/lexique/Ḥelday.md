@@ -6,13 +6,13 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Ḥèlday* / חֶלְדַּי). We do not know what this name means.
 
 ## The first to give
 
-Some men arrive in Yəřūshālayim from Bāvèl with silver and gold. **YHWH** tells Zəkhařyāh to receive some from Ḥèlday, from [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] and from Yədaʿyāh, that very day (*Zechariah* 6:10). With this metal, he is to make crowns and set them on the head of Yəhōshuaʿ, the **kohén gādōl**, the first among those who serve in the Temple.
+Some men arrive in [[Yerushalayim|Yəřūshālayim]] from [[Bavel|Bāvèl]] with silver and gold. **YHWH** tells [[Zekharyah-le-naviʾ|Zəkhařyāh]] to receive some from Ḥèlday, from [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] and from [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh]], that very day (*Zechariah* 6:10). With this metal, he is to make crowns and set them on the head of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], the **kohén gādōl**, the first among those who serve in the Temple.
 
 Four verses further on, the list of the givers comes back. In place of Ḥèlday, we read *Ḥélèm* (*Zechariah* 6:14). It is probably the same man, written differently.
 

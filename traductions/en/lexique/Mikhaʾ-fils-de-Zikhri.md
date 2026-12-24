@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾ* / מִיכָא) is probably a short form of Mīkhāyāh, “who is like Yāh?”. *Yāh* is a short form of **YHWH**.
 
 ## Three ways of writing a name
 
-Mīkhāʾ is the father of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], the man of Léwī who leads the praise in Yəřūshālayim after the return from Bāvèl. *1 Chronicles* 9:15 writes it Mīkhāʾ, *Nehemiah* 11:17 writes it Mīkhāh: the last letter changes.
+Mīkhāʾ is the father of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], the man of [[Lewi|Léwī]] who leads the praise in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. *1 Chronicles* 9:15 writes it Mīkhāʾ, *Nehemiah* 11:17 writes it Mīkhāh: the last letter changes.
 
-Further on, a trumpet player has as ancestors “*Mattanyāh, son of Mīkhāyāh, son of Zakkūř, son of ʾĀsāf*” (*Nehemiah* 12:35). It is probably the same family, with the name written in full.
+Further on, a trumpet player has as ancestors “[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*, son of [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], son of [[Zakkur-fils-d-ʾAsaf|Zakkūř]], son of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*” (*Nehemiah* 12:35). It is probably the same family, with the name written in full.
 
 ## See also
 

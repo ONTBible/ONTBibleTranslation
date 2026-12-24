@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Minyāmīn* / מִנְיָמִין) means “from the right hand”. For a Hebrew, the right hand is the hand of strength.
 
 ## A family that had lost its chief
 
-Minyāmīn is one of the seven **kohănīm** who sound the trumpet, in the house of God (*Nehemiah* 12:41). His name is also that of a family. In the list of chiefs, under the high **kohén** Yōyāqīm, we read “*for Minyāmīn*”, then nothing more: the man's name is missing (*Nehemiah* 12:17). The trumpet player was perhaps from that house. The text does not say.
+Minyāmīn is one of the seven **kohănīm** who sound the trumpet, in the house of God (*Nehemiah* 12:41). His name is also that of a family. In the list of chiefs, under the high **kohén** [[Yoyaqim|Yōyāqīm]], we read “*for Minyāmīn*”, then nothing more: the man's name is missing (*Nehemiah* 12:17). The trumpet player was perhaps from that house. The text does not say.
 
 ## The same name
 

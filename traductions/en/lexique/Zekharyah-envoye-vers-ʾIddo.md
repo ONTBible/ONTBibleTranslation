@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. Yāh is a short form of **YHWH**.
 
 ## Which of the two?
 
-Two heads of families called Zəkhařyāh leave Bāvèl with ʿÈzřāʾ: [[Zekharyah-de-la-famille-de-Parʿosh|one]] leads a hundred and fifty men, [[Zekharyah-fils-de-Bevay|the other]] twenty-eight. Soon after, ʿÈzřāʾ sends eleven men to look for Ləwiyyim, and the eighth is called Zəkhařyāh (*Ezra* 8:16).
+Two heads of families called Zəkhařyāh leave [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]: [[Zekharyah-de-la-famille-de-Parʿosh|one]] leads a hundred and fifty men, [[Zekharyah-fils-de-Bevay|the other]] twenty-eight. Soon after, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends eleven men to look for [[Lewi|Ləwiyyim]], and the eighth is called Zəkhařyāh (*Ezra* 8:16).
 
 He is a leader, says the verse. He may be one of the two, or a third. The text adds no detail.
 

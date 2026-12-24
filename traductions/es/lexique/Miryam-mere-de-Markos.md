@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Miřyām* / מִרְיָם | *Maria* / Μαρία). Es el nombre hebreo de la hermana de Moshèh, escrito a la griega. No se sabe qué significa.
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). Es el nombre hebreo de la hermana de [[Mosheh|Moshèh]], escrito a la griega. No se sabe qué significa.
 
 ## Una casa donde se reza de noche
 
-Miřyām vive en Yəřūshālayim. Su casa es lo bastante grande para recibir a mucha gente. Tiene una puerta a la calle, y una sirvienta, [[Rode|Rodē]], para abrirla.
+Miřyām vive en [[Yerushalayim|Yəřūshālayim]]. Su casa es lo bastante grande para recibir a mucha gente. Tiene una puerta a la calle, y una sirvienta, [[Rode|Rodē]], para abrirla.
 
-Aquella noche, Kéfāʾ está en la cárcel. El **mèlèkh** quiere presentarlo al pueblo al día siguiente. Muchos discípulos rezan en casa de ella. Kéfāʾ, liberado por un **malʾākh**, un enviado del Señor, se encuentra solo en la calle. ==Es hacia esa casa adonde se dirige== (*Hechos de los Apóstoles* 12:12). El texto presenta a Miřyām por su hijo [[Markos]]. De ella no recoge ninguna palabra.
+Aquella noche, [[Kefaʾ|Kéfāʾ]] está en la cárcel. El **mèlèkh** quiere presentarlo al pueblo al día siguiente. Muchos discípulos rezan en casa de ella. [[Kefaʾ|Kéfāʾ]], liberado por un **malʾākh**, un enviado del Señor, se encuentra solo en la calle. ==Es hacia esa casa adonde se dirige== (*Hechos de los Apóstoles* 12:12). El texto presenta a Miřyām por su hijo [[Markos]]. De ella no recoge ninguna palabra.
 
 ## Ver también
 

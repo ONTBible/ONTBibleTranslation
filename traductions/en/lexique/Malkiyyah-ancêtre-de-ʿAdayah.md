@@ -7,15 +7,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. *Yāh* is a short form of **YHWH**.
 
 ## Where the line stops
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is a **kohén** settled in Yəřūshālayim after the return from Bāvèl. Two lists give his ancestors, one short, the other long. Both stop at Malkiyyāh, father of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chronicles* 9:12 and *Nehemiah* 11:12).
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is a **kohén** settled in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. Two lists give his ancestors, one short, the other long. Both stop at Malkiyyāh, father of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chronicles* 9:12 and *Nehemiah* 11:12).
 
-Before the exile, the book of *Jeremiah* knows a “*Pashḥūř, son of Malkiyyāh*”, sent by the **mèlèkh**, the king, to the **nāvīʾ** Yiřməyāhū (*Jeremiah* 21:1). They are the same two names, father and son. The Bible does not say whether they are the same two men.
+Before the exile, the book of *Jeremiah* knows a “[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*, son of Malkiyyāh*”, sent by the **mèlèkh**, the king, to the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 21:1). They are the same two names, father and son. The Bible does not say whether they are the same two men.
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). El nombre es una pregunta: «¿Quién es como **ʾÉl**?» Nadie, por supuesto.
 
@@ -15,7 +15,7 @@
 
 Una decena de hombres de la Biblia se llaman Mīkhāʾél. En el libro de *Daniel* es también el nombre de un **sař** del cielo, un jefe que vela por el pueblo (*Daniel* 12:1).
 
-Este es el primero que se encuentra al leer la Biblia desde el comienzo. Es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], y su hijo [[Setur|Səthūř]] parte a explorar Kənaʿan (*Números* 13:13). No se dice nada más de él.
+Este es el primero que se encuentra al leer la Biblia desde el comienzo. Es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], y su hijo [[Setur|Səthūř]] parte a explorar [[Kenaʿan|Kənaʿan]] (*Números* 13:13). No se dice nada más de él.
 
 ## Ver también
 

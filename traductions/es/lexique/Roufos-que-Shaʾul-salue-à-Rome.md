@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Roufos* / Ῥοῦφος). Es un nombre latino escrito a la griega. Significa «el pelirrojo».
 
 ## Su madre, «y la mía»
 
-«*Saluden a Roufos, el elegido en el Señor, y a su madre, que es también la mía*» (*Romanos* 16:13). ==Una mujer de Rōmē, de quien no se sabe el nombre, fue entonces como una madre para Shāʾūl.== Él no cuenta ni dónde ni cómo.
+«*Saluden a Roufos, el elegido en el Señor, y a su madre, que es también la mía*» (*Romanos* 16:13). ==Una mujer de [[Rome|Rōmē]], de quien no se sabe el nombre, fue entonces como una madre para [[Shaʾul-de-Tarsos|Shāʾūl]].== Él no cuenta ni dónde ni cómo.
 
-*Marcos* 15:21 nombra a otro [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]], hijo de Shimʿōn, el hombre al que obligan a llevar la cruz de Yéshūaʿ. ¿Es el mismo? Es posible, pero ninguno de los dos textos lo dice, y el nombre era corriente.
+*Marcos* 15:21 nombra a otro [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]], hijo de [[Shimʿon-de-Kurene|Shimʿōn]], el hombre al que obligan a llevar la cruz de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. ¿Es el mismo? Es posible, pero ninguno de los dos textos lo dice, y el nombre era corriente.
 
 ## El mismo nombre
 

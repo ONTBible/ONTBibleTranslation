@@ -9,7 +9,7 @@
 - *h*: al final de la palabra, no se oye.
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Təḥinnāh* / תְּחִנָּה). El nombre es la palabra que dice la súplica, la petición que se dirige a alguien más grande que uno (*1 Reyes* 8:28).
 

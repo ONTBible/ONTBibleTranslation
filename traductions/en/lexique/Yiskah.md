@@ -6,7 +6,7 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yiskāh* / יִסְכָּה) — the etymology is uncertain. The *Talmud* hears in it a verb of looking, *sākhāh*: ==she who sees==, or she whom everyone looks at. It is a play on sounds, not an established origin.
 

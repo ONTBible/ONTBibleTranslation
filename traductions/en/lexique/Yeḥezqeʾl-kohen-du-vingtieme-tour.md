@@ -9,13 +9,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yəḥèzqéʾl* / יְחֶזְקֵאל) means “God strengthens”, he makes strong.
 
 ## The name of a nāvīʾ
 
-This **kohén** has the same name as Yəḥèzqéʾl, the **nāvīʾ**, the one who carries the word of **YHWH** to the exiles of Bāvèl. The **nāvīʾ** is also from a family of **kohănīm** (*Ezekiel* 1:3). But about four centuries separate them. This one lives in the time of [[Dawid|Dāwid]]. The lot gives him the twentieth division of service, after [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh]] (*1 Chronicles* 24:16). We do not know whether they are of the same family.
+This **kohén** has the same name as [[Yeḥezqeʾl|Yəḥèzqéʾl]], the **nāvīʾ**, the one who carries the word of **YHWH** to the exiles of [[Bavel|Bāvèl]]. The **nāvīʾ** is also from a family of **kohănīm** (*Ezekiel* 1:3). But about four centuries separate them. This one lives in the time of [[Dawid|Dāwid]]. The lot gives him the twentieth division of service, after [[Petaḥyah-kohen-du-dix-neuvieme-tour|Pəthaḥyāh]] (*1 Chronicles* 24:16). We do not know whether they are of the same family.
 
 ## The same name
 

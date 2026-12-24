@@ -7,7 +7,7 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Dāniyyéʾl* / דָּנִיֵּאל) — *dīn* (דִּין), ==juzgar, hacer justicia==, y **ʾÉl**. Dos lecturas, y el hebreo no decide entre ellas. La *-i-* del medio puede ser un posesivo: ==**ʾÉl** es mi juez==. Puede no ser más que una vocal de enlace: ==**ʾÉl** ha juzgado==.
 
@@ -43,7 +43,7 @@ Dos lecturas. ==Es nuestro Dāniyyéʾl==, contemporáneo de [[Yeḥezqeʾl|Yə�
 
 ## Otros que lo llevan
 
-Un hijo de [[Dāwid]], nacido de ʾĂvīgayil (*1 Crónicas* 3:1). Un **kohén** de la casa de ʾĪthāmāř, vuelto del exilio con ʿÈzřāʾ (*Esdras* 8:2); un Dāniyyéʾl cuenta también entre los **kohănīm** que sellan el compromiso (*Nehemías* 10:7 (10:6)).
+Un hijo de [[Dāwid]], nacido de [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Crónicas* 3:1). Un **kohén** de la casa de [[ʾItamar|ʾĪthāmāř]], vuelto del exilio con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:2); un Dāniyyéʾl cuenta también entre los **kohănīm** que sellan el compromiso (*Nehemías* 10:7 (10:6)).
 
 ## Ver también
 

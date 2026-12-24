@@ -1,0 +1,51 @@
+# Mīkhāʾél，ʾĂvīḥayil 的儿子
+
+## 读音
+
+*mi-kha-ʾÊL*——重音在 *ʾÊL*。
+
+- *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
+- *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
+
+## **Shém**（名字）
+
+（*Mīkhāʾél* / מִיכָאֵל）。这个名字是一个问句：“谁像 **ʾÉl**？”**ʾÉl** 是上帝的名称，用的是单数。
+
+## 一位祖先的名字
+
+[[Gad-fils-de-Yaʿaqov|Gād]] 支派的 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] 有七个儿子，第一个写到的是 Mīkhāʾél（*历代志上* 5:13）。
+
+下一节顺着父亲往上数这个家族。往上五代，就有[[Mikhaʾel-fils-de-Yeshishay|另一个 Mīkhāʾél]]（*历代志上* 5:14）。所以这个孩子和他的一位祖先同名。这是不是有意的，文本没有说。
+
+## 另见
+
+家人：父亲 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]。
+
+兄弟：[[Meshullam-fils-d-ʾAviḥayil|Məshullām]]、[[Shevaʿ-fils-d-ʾAviḥayil|Shèvaʿ]]、[[Yoray|Yōřay]]、[[Yaʿkan|Yaʿkān]]、[[Ziaʿ|Zīaʿ]] 和 [[ʿEver-fils-d-ʾAviḥayil|ʿÉvèř]]。
+
+## 同名的人
+
+另有十个人也叫这个名字。
+
+- [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél，Mənashshèh 的千夫长]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél，Baʿăséyāh 的儿子]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél，Bəřiʿāh 的儿子]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél，Yizřaḥyāh 的儿子]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél，Yəhōshāfāt 的儿子]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél，Yəshīshay 的儿子]]
+- [[Mikhaʾel|Mīkhāʾél，malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél，Səthūř 的父亲]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél，Zəvadyāh 的父亲]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél，ʿOmřī 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מִיכָאֵל 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · מִיכָאֵל
+
+叫这个名字的不止一个人；编号 4317 是他们共用的。

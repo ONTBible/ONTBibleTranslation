@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) significa «Dios es una ayuda».
 
 ## Al frente de las tribus
 
-Después de los comandantes del ejército, el libro da un jefe para cada tribu de Yisřāʾél. La lista empieza por Řəʾūvén, el hijo mayor de Yaʿăqov. Su jefe es ʾĔlīʿèzèř, hijo de [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Crónicas* 27:16). Esta tribu vive al oriente del Yařdén. La lista está colocada junto a un censo del pueblo que Yōʾāv empezó y nunca terminó (*1 Crónicas* 27:24).
+Después de los comandantes del ejército, el libro da un jefe para cada tribu de [[Yisraʾel|Yisřāʾél]]. La lista empieza por [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], el hijo mayor de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Su jefe es ʾĔlīʿèzèř, hijo de [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Crónicas* 27:16). Esta tribu vive al oriente del [[Yarden|Yařdén]]. La lista está colocada junto a un censo del pueblo que [[Yoʾav|Yōʾāv]] empezó y nunca terminó (*1 Crónicas* 27:24).
 
 ## Ver también
 

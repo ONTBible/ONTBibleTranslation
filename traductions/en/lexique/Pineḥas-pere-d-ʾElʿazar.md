@@ -7,15 +7,15 @@
 - *nuh*: a very short *uh*, almost swallowed.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
-(*Pīnəḥās* / פִּינְחָס). The name comes from the language of Mitsřayim. It means “the Nubian”, the man with black skin.
+(*Pīnəḥās* / פִּינְחָס). The name comes from the language of [[Mitsrayim|Mitsřayim]]. It means “the Nubian”, the man with black skin.
 
 ## A name already famous
 
-The first [[Pinḥas|Pīnəḥās]] was the grandson of ʾAhăřon. On a day of disaster, in the desert, he had stood up, a spear in his hand (*Numbers* 25:7). Centuries later, his name is still given to children.
+The first [[Pinḥas|Pīnəḥās]] was the grandson of [[ʾAharon|ʾAhăřon]]. On a day of disaster, in the desert, he had stood up, a spear in his hand (*Numbers* 25:7). Centuries later, his name is still given to children.
 
-This one is the father of [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]], one of the four men who receive the gold brought back from Bāvèl by ʿÈzřāʾ (*Ezra* 8:33). “Son of Pīnəḥās” may also mean: descendant of the first. The verse does not say.
+This one is the father of [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]], one of the four men who receive the gold brought back from [[Bavel|Bāvèl]] by [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:33). “Son of Pīnəḥās” may also mean: descendant of the first. The verse does not say.
 
 ## See also
 

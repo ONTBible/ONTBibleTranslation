@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**.
 
 ## El primero de 284
 
-Tras el regreso de Bāvèl, hacen falta habitantes en Yəřūshālayim. Se echa a suertes: un hombre de cada diez deja su aldea por la ciudad (*Nehemías* 11:1). Los Ləwiyyim, que sirven alrededor del santuario, son allí 284 (*Nehemías* 11:18).
+Tras el regreso de [[Bavel|Bāvèl]], hacen falta habitantes en [[Yerushalayim|Yəřūshālayim]]. Se echa a suertes: un hombre de cada diez deja su aldea por la ciudad (*Nehemías* 11:1). Los [[Lewi|Ləwiyyim]], que sirven alrededor del santuario, son allí 284 (*Nehemías* 11:18).
 
-Shəmaʿyāh es nombrado a la cabeza de ese grupo, en las dos listas de habitantes (*1 Crónicas* 9:14 y *Nehemías* 11:15). Es de la rama de [[Merari|Məřāřī]]. Dos versículos más adelante, en la primera lista, se lee otro [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], hijo de Gālāl.
+Shəmaʿyāh es nombrado a la cabeza de ese grupo, en las dos listas de habitantes (*1 Crónicas* 9:14 y *Nehemías* 11:15). Es de la rama de [[Merari|Məřāřī]]. Dos versículos más adelante, en la primera lista, se lee otro [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], hijo de [[Galal-fils-de-Yedutun|Gālāl]].
 
 ## Ver también
 

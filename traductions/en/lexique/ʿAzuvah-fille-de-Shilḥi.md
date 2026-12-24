@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzūvāh* / עֲזוּבָה). In Hebrew, this word means “abandonment”: it is said of a place that its inhabitants have left. The text does not explain why a daughter was given this name.
 
 ## The mother of a king of thirty-five
 
-When a **mèlèkh** of Yəhūdāh begins to reign, the book of *Kings* often gives his age, the length of his reign and the name of his mother. That is how we know ʿĂzūvāh. Her son, [[Yehoshafat|Yəhōshāfāt]], is thirty-five years old when he comes to the throne, and he reigns twenty-five years in Yəřūshālayim (*1 Kings* 22:42).
+When a **mèlèkh** of [[Yehudah|Yəhūdāh]] begins to reign, the book of *Kings* often gives his age, the length of his reign and the name of his mother. That is how we know ʿĂzūvāh. Her son, [[Yehoshafat|Yəhōshāfāt]], is thirty-five years old when he comes to the throne, and he reigns twenty-five years in [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 22:42).
 
 Her own father, [[Shilḥi|Shilḥī]], is named in the same verse. *2 Chronicles* 20:31 takes up the notice again almost word for word. Nothing is told of her life.
 

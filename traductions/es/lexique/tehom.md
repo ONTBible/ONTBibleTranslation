@@ -4,25 +4,27 @@
 
 *te-HOM* — el acento va en *HOM*.
 
-- *te*: una *e* brevísima, casi comida.
-- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
-- *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
+- *te*: una *e* brevísima, que apenas se oye.
+- *h*: aquí se sopla, como en el inglés *house*; en español calla.
+- *m*: la última letra también se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
 
 ## Lo que dice la palabra
 
-Antes de todo, hay agua. No un mar con orillas — agua sin fondo y sin borde, donde nada flota porque no hay ni arriba ni abajo. El hebreo la llama ==təhōm== (*thəhōm* / תְהוֹם). En el segundo versículo, «*tinieblas sobre la faz del* təhōm*, y la **Řūaḥ** de **ʾĔlohīm** planeaba sobre la faz de las aguas*» (*Génesis* 1:2).
+Antes que nada, hay agua. No es un mar con orillas: es agua sin fondo y sin borde, donde nada flota porque no hay arriba ni abajo. El hebreo la llama ==təhōm== (*thəhōm* / תְהוֹם). En el segundo versículo, «*tinieblas sobre la faz del* təhōm*, y la **Řūaḥ** de **ʾĔlohīm** planeaba sobre la faz de las aguas*» (*Génesis* 1:2).
 
-Los vecinos conocían esta palabra, o a su prima. En Ugarit, se escribía *thm*. En Babilonia, *tiamtu* o *tâmtu* es simplemente ==el mar==. Y en el gran poema babilónico de la creación, ese mar es una diosa, ==Tiamat==. El dios Marduk la mata, la parte en dos «*como un pez plano*», y con una de las mitades hace la bóveda del cielo. El parecido de los nombres no es casualidad: las lenguas son hermanas, y las dos palabras tienen el mismo origen.
+Muchas Biblias en español dicen *abismo*. Es una palabra griega que, al pie de la letra, significa «sin fondo», y hasta ahí acierta. Pero hoy, al oír *abismo*, uno se ve al borde de un precipicio, y los precipicios están secos. ==El *təhōm* es agua.==
 
-Mira entonces lo que hace este capítulo — y sobre todo lo que no hace. Ningún combate. Ninguna divinidad. Ni una palabra de hostilidad. El *təhōm* está ==ahí==, simplemente, y **ʾĔlohīm** no lo derriba: ==separa== las aguas de las aguas (*Génesis* 1:6), y despeja entre ellas un espacio habitable. Lo que era una guerra entre los vecinos se vuelve aquí ==una operación de orden==.
+Los vecinos conocían esta palabra, o a una prima suya. En Ugarit se escribía *thm*. En Babilonia, *tiamtu* o *tâmtu* es simplemente ==el mar==. Y en el gran poema babilónico de la creación, ese mar es una diosa, ==Tiamat==. El dios [[Merodakh|Marduk]] la mata, la parte en dos «*como un pez plano*», y con una de las mitades hace la bóveda del cielo. Los nombres no se parecen por casualidad: las lenguas son hermanas, y las dos palabras tienen el mismo origen.
 
-Otros textos hebreos, en cambio, conservaron el combate. Un salmo le dice a **ʾĔlohīm**: «*quebraste las cabezas de los* tannīnim *sobre las aguas*» (*Salmos* 74:13). *Isaías* llama al brazo de **YHWH**, que partió a Řahav y «*secó el mar, las aguas del gran* təhōm» (*Isaías* 51:9-10). ==El relato de los siete días, por su parte, no lo cuenta.==
+Mira entonces lo que hace este capítulo, y sobre todo lo que no hace. No hay combate. No hay otra divinidad. No hay una sola palabra hostil. El *təhōm* está ==ahí==, nada más. **ʾĔlohīm** no lo vence: ==separa== unas aguas de otras (*Génesis* 1:6), y abre entre ellas un espacio donde se pueda vivir. Lo que los vecinos contaban como una guerra es aquí ==poner orden==.
 
-Hace lo mismo con los otros poderes: los ==devuelve a su rango==. Los grandes *tannīnim*, que el salmo muestra combatidos, no son en el quinto día más que seres vivos entre otros (*Génesis* 1:21). El sol y la luna, a los que se quemaban ofrendas hasta en Yəhūdāh (*2 Reyes* 23:5), ni siquiera son nombrados: el texto dice «*la luminaria grande*» y «*la luminaria pequeña*» (*Génesis* 1:16), y les da un trabajo.
+Otros textos hebreos sí conservaron el combate. Un salmo le dice a **ʾĔlohīm**: «*quebraste las cabezas de los* tannīnim *sobre las aguas*» (*Salmos* 74:13). *Isaías* llama al brazo de **YHWH**, que partió a Řahav y «*secó el mar, las aguas del gran* təhōm» (*Isaías* 51:9-10). ==El relato de los siete días no lo cuenta.==
 
-Este *təhōm* no es, pues, un enemigo. Está echado bajo la tierra y la alimenta: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] bendice a Yōséf con «*bendiciones del* təhōm *que está echado debajo*» (*Génesis* 49:25). Pero uno puede perderse en él. «*El* təhōm *me rodea*», dice Yōnāh en el fondo del mar (*Jonás* 2:6 (2:5)).
+Con los otros poderes hace lo mismo: los ==devuelve a su sitio==. Los grandes *tannīnim*, que en el salmo reciben los golpes, son en el quinto día unos seres vivos más (*Génesis* 1:21). Al sol y a la luna se les quemaban ofrendas hasta en [[Yehudah|Yəhūdāh]] (*2 Reyes* 23:5); aquí ni siquiera se dice su nombre. El texto dice «*la luminaria grande*» y «*la luminaria pequeña*» (*Génesis* 1:16), y les da un trabajo.
 
-Eso le da al **mabbūl** su verdadera amplitud. «*Todas las fuentes del gran* təhōm *se partieron, y las esclusas de los **shāmayim** se abrieron*» (*Génesis* 7:11). Llueve, por supuesto. Pero el agua sube también desde abajo: es ==el agua de antes que vuelve==. La separación cede, y el mundo regresa al estado en que nada tiene borde.
+Este *təhōm* no es, pues, un enemigo. Está echado bajo la tierra y la alimenta: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] bendice a [[Yosef-fils-de-Yaʿaqov|Yōséf]] con «*bendiciones del* təhōm *que está echado debajo*» (*Génesis* 49:25). Pero uno puede perderse en él. «*El* təhōm *me rodea*», dice [[Yonah|Yōnāh]] en el fondo del mar (*Jonás* 2:6 (2:5)).
+
+Ahora se entiende el tamaño del **mabbūl**. «*Todas las fuentes del gran* təhōm *se partieron, y las esclusas de los **shāmayim** se abrieron*» (*Génesis* 7:11). Llueve, claro. Pero el agua sube también desde abajo: ==vuelve el agua de antes==. La separación cede, y el mundo regresa al estado en que nada tiene borde.
 
 ## Cómo lo sabemos
 
@@ -31,6 +33,7 @@ Eso le da al **mabbūl** su verdadera amplitud. «*Todas las fuentes del gran* t
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen T, páginas 150 y siguientes, en la entrada *tâmtu*, «mar, océano», incluido el Mar como divinidad.
 - [Leonard King, *The Seven Tablets of Creation*](https://archive.org/details/the-seven-tablets-of-creation.-vol.-1), 1902, volumen I, tablilla IV, línea 137 y siguientes, para Tiamat partida en dos.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas תְּהוֹם y תַּנִּין. Ve en Řahav y en el *tannīn* de *Isaías* 51:9 el caos hecho persona.
+- *Abismo* en *Génesis* 1:2: [Reina-Valera 1960](https://www.biblegateway.com/passage/?search=Genesis+1:2&version=RVR1960), [Nueva Versión Internacional](https://www.biblegateway.com/passage/?search=Genesis+1:2&version=NVI). El origen de la palabra está en el [*Diccionario de la lengua española*, «abismo»](https://dle.rae.es/abismo).
 
 ## Formes
 

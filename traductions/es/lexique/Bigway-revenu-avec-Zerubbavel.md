@@ -6,13 +6,13 @@
 
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Bigway* / בִּגְוַי) quizá significa «feliz». Este sentido no es seguro.
 
 ## Un jefe y una familia con el mismo nombre
 
-Bigway es uno de los hombres que marchan a la cabeza, con [[Zerubbavel|Zəřubbāvèl]], cuando el pueblo vuelve de Bāvèl (*Esdras* 2:2; *Nehemías* 7:7). Es el antepenúltimo de la lista. Doce versículos más abajo, una gran familia lleva el mismo nombre: [[Bigway-ancêtre-d-une-famille-du-premier-retour|los hijos de Bigway]], 2 056 hombres (*Esdras* 2:14). ¿Era el jefe de esa familia? El texto no lo dice.
+Bigway es uno de los hombres que marchan a la cabeza, con [[Zerubbavel|Zəřubbāvèl]], cuando el pueblo vuelve de [[Bavel|Bāvèl]] (*Esdras* 2:2; *Nehemías* 7:7). Es el antepenúltimo de la lista. Doce versículos más abajo, una gran familia lleva el mismo nombre: [[Bigway-ancêtre-d-une-famille-du-premier-retour|los hijos de Bigway]], 2 056 hombres (*Esdras* 2:14). ¿Era el jefe de esa familia? El texto no lo dice.
 
 ## El mismo nombre
 

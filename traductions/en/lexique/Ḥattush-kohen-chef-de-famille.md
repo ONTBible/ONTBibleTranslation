@@ -9,13 +9,13 @@
 - *sh*: as in “ship”.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). We do not know what this name means.
 
 ## Present, then absent
 
-Ḥattūsh is a leader of **kohănīm** who came up from Bāvèl at the first return, the sixth in the list (*Nehemiah* 12:2). A Ḥattūsh also puts his seal on the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 10:5 (10:4)). Two generations separate the two lists: he is perhaps a descendant.
+Ḥattūsh is a leader of **kohănīm** who came up from [[Bavel|Bāvèl]] at the first return, the sixth in the list (*Nehemiah* 12:2). A Ḥattūsh also puts his seal on the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 10:5 (10:4)). Two generations separate the two lists: he is perhaps a descendant.
 
 A third list gives, family by family, the leaders of the next generation (*Nehemiah* 12:12-21). [[Mallukh-kohen-chef-de-famille|Mallūkh]], his neighbor, is in it. Ḥattūsh is not. The text does not say why.
 

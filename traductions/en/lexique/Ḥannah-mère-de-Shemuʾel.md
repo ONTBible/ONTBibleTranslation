@@ -8,17 +8,17 @@
 - *h*: at the end of the word, it is silent.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥannāh* / חַנָּה) — Hannah in our Bibles. From *ḥānan* (חָנַן), ==to lean toward someone in order to give==: it is the root of *ḥén*, favor. The name says that an initiative came from elsewhere. It says nothing about what might have deserved it.
 
 ## At Shiloh
 
-She goes up every year to [[Shiloh]] with the house of ʾÈlqānāh, her **ʾīsh**. She has no child. The other wife, Pəninnāh, has some, and she provokes her until she weeps and no longer eats. The Hebrew calls this woman *tsāřāthāh* — her rival (*1 Samuel* 1:6).
+She goes up every year to [[Shiloh]] with the house of [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], her **ʾīsh**. She has no child. The other wife, [[Peninnah|Pəninnāh]], has some, and she provokes her until she weeps and no longer eats. The Hebrew calls this woman *tsāřāthāh* — her rival (*1 Samuel* 1:6).
 
 Ḥannāh goes up to pray, and she makes a vow. Her first words ask for a look: “*if, seeing, you see the* **ʿŏnī** *of your servant*” (*1 Samuel* 1:11). The verb is doubled — the infinitive, then the conjugated form: ==the Hebrew insists==. And **ʿŏnī** is ==the bending under which one is bowed down==: the very word the **malʾākh** had said to [[Hāgāř]] in the desert (*Genesis* 16:11).
 
-She prays ==upon her **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ): only her lips move, and her voice is not heard. The **kohén** ʿÉlī watches her and thinks she is drunk (*1 Samuel* 1:13).
+She prays ==upon her **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ): only her lips move, and her voice is not heard. The **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]] watches her and thinks she is drunk (*1 Samuel* 1:13).
 
 ## The child asked for
 

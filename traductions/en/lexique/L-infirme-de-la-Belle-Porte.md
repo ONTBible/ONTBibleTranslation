@@ -2,23 +2,23 @@
 
 ## Carried every day
 
-He has not walked since his birth. He is more than forty years old (*Acts of the Apostles* 4:22). Every day, he is carried to Yəřūshālayim, in front of the gate of the Temple called the Beautiful. There he begs from those who go in. The text does not say who carries him, or what he is called.
+He has not walked since his birth. He is more than forty years old (*Acts of the Apostles* 4:22). Every day, he is carried to [[Yerushalayim|Yəřūshālayim]], in front of the gate of the Temple called the Beautiful. There he begs from those who go in. The text does not say who carries him, or what he is called.
 
 ## Neither silver nor gold
 
-At about three o'clock in the afternoon, at the hour of prayer, [[Kefaʾ|Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] go up to the Temple. He asks them for a coin, as he asks the others. Kéfāʾ looks at him steadily: “*Look at us*” (*Acts of the Apostles* 3:4). He looks at them. He thinks that he is going to receive something.
+At about three o'clock in the afternoon, at the hour of prayer, [[Kefaʾ|Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] go up to the Temple. He asks them for a coin, as he asks the others. [[Kefaʾ|Kéfāʾ]] looks at him steadily: “*Look at us*” (*Acts of the Apostles* 3:4). He looks at them. He thinks that he is going to receive something.
 
-“*Silver and gold, I have none. But what I have, I give you: in the name of Yéshūaʿ the Anointed One, the Nazarene, walk!*” (*Acts of the Apostles* 3:6). Kéfāʾ takes his right hand and raises him up. His feet and his ankles become firm.
+“*Silver and gold, I have none. But what I have, I give you: in the name of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] the Anointed One, of [[Natsrat|Nātsəřath]], walk!*” (*Acts of the Apostles* 3:6). [[Kefaʾ|Kéfāʾ]] takes his right hand and raises him up. His feet and his ankles become firm.
 
 ## He leaps
 
 He springs up, stands, walks. Then he goes with them into the Temple, “*walking, leaping and praising **ʾĔlohīm***” (*Acts of the Apostles* 3:8). Until then, the story has always shown him sitting at the gate.
 
-The people recognizes him: he is the man who used to beg at the Beautiful Gate. They come running around him, in the porch that bears the name of Shəlomoh. He does not let go of Kéfāʾ and Yōḥānān (*Acts of the Apostles* 3:11).
+The people recognizes him: he is the man who used to beg at the Beautiful Gate. They come running around him, in the porch that bears the name of [[Shelomoh|Shəlomoh]]. He does not let go of [[Kefaʾ|Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Acts of the Apostles* 3:11).
 
 ## Standing before the judges
 
-Kéfāʾ speaks to the crowd about Yéshūaʿ. The Temple guards arrest him along with Yōḥānān, and they spend the night locked up. The next day, the leaders ask them in whose name they did this.
+[[Kefaʾ|Kéfāʾ]] speaks to the crowd about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The Temple guards arrest him along with [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], and they spend the night locked up. The next day, the leaders ask them in whose name they did this.
 
 The man is there too. ==“*Seeing the healed man standing with them, they had nothing to answer*”== (*Acts of the Apostles* 4:14). He does not say a word, and he is not asked for one. The leaders end up releasing the two disciples. Of him, the book does not speak again.
 

@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Naḥūm* / נַחוּם). The name means “comfort”.
 
 ## No one to console Nīnəwéh
 
-Naḥūm is from a place called ʾÈlqosh, which no one can locate anymore. His book is short and turned entirely against one city: “*Pronouncement on Nīnəwéh. Book of the vision of Naḥūm, the ʾÈlqoshī*” (*Nahum* 1:1). Nīnəwéh is the capital of ʾAshshūř, the empire that crushed the lands around it.
+Naḥūm is from a place called [[ʾElqosh|ʾÈlqosh]], which no one can locate anymore. His book is short and turned entirely against one city: “*Pronouncement on [[Ninweh|Nīnəwéh]]. Book of the vision of Naḥūm, the [[ʾElqosh|ʾÈlqoshī]]*” (*Nahum* 1:1). [[Ninweh|Nīnəwéh]] is the capital of [[ʾAssur|ʾAshshūř]], the empire that crushed the lands around it.
 
 The name of Naḥūm comes from the verb to console. He announces a city destroyed, and asks: “*Where would I look for consolers for you?*” (*Nahum* 3:7). In Hebrew, “consolers” is from the same family as his name.
 

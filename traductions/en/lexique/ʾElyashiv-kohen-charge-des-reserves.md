@@ -8,7 +8,7 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) means “God restores”, God puts back in place.
 
@@ -18,9 +18,9 @@ In the house of God, rooms are used to store the grain, the new wine, the oil an
 
 ## The furniture outside
 
-Nəḥèmyāh is not there: he has gone back to the king. When he returns, he understands what ʾÈlyāshīv has done (*Nehemiah* 13:7). “*I threw all the objects of the house of Tōviyyāh outside, out of the room*” (*Nehemiah* 13:8). Then he has the offerings and the incense put back in it.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is not there: he has gone back to the king. When he returns, he understands what ʾÈlyāshīv has done (*Nehemiah* 13:7). “*I threw all the objects of the house of [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] outside, out of the room*” (*Nehemiah* 13:8). Then he has the offerings and the incense put back in it.
 
-The [[ʾElyashiv-fils-de-Yoyaqim|high kohén]] of this period is also called ʾÈlyāshīv. Is it he? The book says here only “*the **kohén***”, and does not decide.
+The [[ʾElyashiv-fils-de-Yoyaqim|high kohén]] of this period is also called [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. Is it he? The book says here only “*the **kohén***”, and does not decide.
 
 ## The same name
 

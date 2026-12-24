@@ -1,0 +1,46 @@
+# Yishshiyyāh，Yizřaḥyāh 的儿子
+
+## 读音
+
+*yish-shiy-YA*——重音在 *YA*。
+
+- *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
+- *h*：在词尾，不发音。
+- *shsh*：在这个字母上停留片刻。
+
+## **Shém**（名字）
+
+（*Yishshiyyāh* / יִשִּׁיָּה）的意思是“Yāh 会借出”。Yāh 是 **YHWH** 的简短形式。
+
+## 一个让人奇怪的数目
+
+Yishshiyyāh 是 [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] 最后一个儿子。把儿子数一数，是四个。这一节的结尾却说：“*五个，都是首领*”（*历代志上* 7:3）。
+
+也许连父亲也数进去了：[[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] 和他的四个儿子，正好五个。文本没有解释。这家人属于 [[Yissakhar|Yissākhāř]] 支派。
+
+## 另见
+
+家人：父亲 [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]。
+
+兄弟：[[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]]、[[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh]] 和 [[Yoʾel-fils-de-Yizraḥyah|Yōʾél]]。
+
+## 同名的人
+
+另有三个人也叫这个名字。
+
+- [[Yishshiyyah-de-la-famille-de-Ḥarim|Ḥāřim 家族的 Yishshiyyāh]]
+- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh，Řəḥavyāh 的儿子]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh，ʿUzzīʾél 的儿子]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יִשִּׁיָּה 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 3449。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · יִשִּׁיָּה
+
+叫这个名字的不止一个人；编号 3449 是他们共用的。

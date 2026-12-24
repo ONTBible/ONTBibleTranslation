@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. Yāh es una forma corta de **YHWH**.
 
 ## Ciento cincuenta hombres detrás de él
 
-Zəkhařyāh está a la cabeza de la familia de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] cuando ʿÈzřāʾ trae de vuelta a un grupo desde Bāvèl. Es el primer jefe cuya gente cuenta la lista: ciento cincuenta hombres, inscritos según su familia (*Esdras* 8:3).
+Zəkhařyāh está a la cabeza de la familia de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] trae de vuelta a un grupo desde [[Bavel|Bāvèl]]. Es el primer jefe cuya gente cuenta la lista: ciento cincuenta hombres, inscritos según su familia (*Esdras* 8:3).
 
-Otro [[Zekharyah-fils-de-Bevay|Zəkhařyāh]] hace el mismo camino. Conduce a la familia de Bévay, la más pequeña del viaje, con veintiocho hombres (*Esdras* 8:11).
+Otro [[Zekharyah-fils-de-Bevay|Zəkhařyāh]] hace el mismo camino. Conduce a la familia de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], la más pequeña del viaje, con veintiocho hombres (*Esdras* 8:11).
 
 ## El mismo nombre
 

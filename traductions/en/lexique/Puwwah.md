@@ -9,19 +9,19 @@
 - *h*: at the end of the word, it is silent.
 - *ww*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Puwwāh* / פֻּוָּה). We do not know what this name means. *1 Chronicles* 7:1 writes it a little differently, Pūʾāh.
 
 ## Four brothers on the journey
 
-Puwwāh is the second of the four sons of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. With them, he goes down to Mitsřayim when hunger drives the family out of Kənaʿan (*Genesis* 46:13). Beside the Yařdén, his descendants are counted separately: they are “*the clan of the Pūnī*” (*Numbers* 26:23).
+Puwwāh is the second of the four sons of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. With them, he goes down to [[Mitsrayim|Mitsřayim]] when hunger drives the family out of [[Kenaʿan|Kənaʿan]] (*Genesis* 46:13). Beside the [[Yarden|Yařdén]], his descendants are counted separately: they are “*the clan of the Pūnī*” (*Numbers* 26:23).
 
 ## Two names that come back together
 
-In all the lists, Puwwāh comes just after his brother [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Now, much later, a man of the same tribe delivers Yisřāʾél and leads it for twenty-three years. He is called “*Tōlāʿ, son of Pūʾāh*” (*Judges* 10:1-2).
+In all the lists, Puwwāh comes just after his brother [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Now, much later, a man of the same tribe delivers [[Yisraʾel|Yisřāʾél]] and leads it for twenty-three years. He is called “[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, son of [[Puʾah-fils-de-Dodo|Pūʾāh]]*” (*Judges* 10:1-2).
 
-Out of the names of two brothers came a father and a son. So the tribe of Yissākhāř went on giving these names to its children. The book of *Judges* does not say if this family descended from our Puwwāh.
+Out of the names of two brothers came a father and a son. So the tribe of [[Yissakhar|Yissākhāř]] went on giving these names to its children. The book of *Judges* does not say if this family descended from our Puwwāh.
 
 ## See also
 

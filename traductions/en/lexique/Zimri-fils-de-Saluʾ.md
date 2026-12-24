@@ -7,15 +7,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zimřī* / זִמְרִי). The name probably comes from the verb *zāmař*, to sing while playing an instrument.
 
 ## In front of everyone
 
-In the camp at Shittīm, men of Yisřāʾél have attached themselves to the god Baʿal Pəʿōř. A plague is killing thousands of people. The people are weeping in front of the tent of **YHWH**.
+In the camp at [[Shittim|Shittīm]], men of [[Yisraʾel|Yisřāʾél]] have attached themselves to the god [[Peʿor|Baʿal Pəʿōř]]. A plague is killing thousands of people. The people are weeping in front of the tent of **YHWH**.
 
-At that moment, Zimřī, a leader of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], walks past before their eyes with [[Kozbi|Kozbī]], a woman of Midyān. [[Pinḥas|Pīnəḥās]], the grandson of ʾAhăřon, takes a spear, follows them and kills them both. ==The plague stops== (*Numbers* 25:6-8).
+At that moment, Zimřī, a leader of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], walks past before their eyes with [[Kozbi|Kozbī]], a woman of [[Midyan|Midyān]]. [[Pinḥas|Pīnəḥās]], the grandson of [[ʾAharon|ʾAhăřon]], takes a spear, follows them and kills them both. ==The plague stops== (*Numbers* 25:6-8).
 
 ## See also
 

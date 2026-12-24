@@ -8,13 +8,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmatsyāh* / אֲמַצְיָה). El nombre significa «**YHWH** ha sido fuerte». Termina en *Yāh*, una forma corta de **YHWH**.
 
 ## El padre de un jefe
 
-ʾĂmatsyāh es de la tribu de Shimʿōn. Solo se habla de él para presentar a su hijo: «*[[Yoshah|Yōshāh]], hijo de ʾĂmatsyāh*» (*1 Crónicas* 4:34). Ese hijo es uno de los jefes de familia que partieron en busca de nuevos pastos. Entre los trece jefes nombrados, solo algunos tienen a su padre al lado. ʾĂmatsyāh es el primer padre citado.
+ʾĂmatsyāh es de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Solo se habla de él para presentar a su hijo: «[[Yoshah|Yōshāh]]*, hijo de ʾĂmatsyāh*» (*1 Crónicas* 4:34). Ese hijo es uno de los jefes de familia que partieron en busca de nuevos pastos. Entre los trece jefes nombrados, solo algunos tienen a su padre al lado. ʾĂmatsyāh es el primer padre citado.
 
 ## Ver también
 

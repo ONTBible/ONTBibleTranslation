@@ -7,31 +7,31 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Miřyām* / מִרְיָם | *Maria* / Μαρία). Es un nombre hebreo escrito a la griega. No se sabe qué significa. La hermana de Moshèh ya lo llevaba.
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). Es un nombre hebreo escrito a la griega. No se sabe qué significa. La hermana de [[Mosheh|Moshèh]] ya lo llevaba.
 
 ## «La otra Miřyām»
 
-Varias Miřyām siguen a Yéshūaʿ. A esta se la reconoce por sus hijos: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] el pequeño y [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] (*Marcos* 15:40). *Mateo* la llama también «*la otra Miřyām*», al lado de [[Miryam-de-Migdal|la de Magdala]].
+Varias Miřyām siguen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. A esta se la reconoce por sus hijos: Yaʿăqov el pequeño y [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] (*Marcos* 15:40). *Mateo* la llama también «*la otra Miřyām*», al lado de [[Miryam-de-Migdal|la de Migdāl]].
 
-Ya seguía a Yéshūaʿ en Gālīl, con otras mujeres, y lo ayudaba. Cuando él muere en la cruz, ellas miran de lejos. Por la noche, las dos Miřyām se quedan sentadas frente al sepulcro (*Mateo* 27:61).
+Ya seguía a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Galil|Gālīl]], con otras mujeres, y lo ayudaba. Cuando él muere en la cruz, ellas miran de lejos. Por la noche, las dos Miřyām se quedan sentadas frente al sepulcro (*Mateo* 27:61).
 
 ## El sepulcro abierto
 
-Pasado el sábado, compra sustancias aromáticas con la de Magdala y Salōmē, para ponerlas en el cuerpo (*Marcos* 16:1). Por el camino, se preguntan quién les hará rodar la piedra. La piedra ya está corrida.
+Pasado el sábado, compra perfumes con la de [[Migdal|Migdāl]] y con [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]], para ponerlos sobre el cuerpo (*Marcos* 16:1). Por el camino, se preguntan quién les hará rodar la piedra. La piedra ya está rodada.
 
 En *Mateo*, un **malʾākh** les dice: «*No está aquí, se ha levantado*» (*Mateo* 28:6). Ellas corren a anunciarlo a los discípulos. En *Lucas*, los discípulos toman sus palabras por tonterías y no les creen (*Lucas* 24:10-11).
 
 ## ¿La de Klōpas?
 
-*Juan* nombra cerca de la cruz a una «*Miřyām, la de Klōpas*» (*Juan* 19:25). Suele entenderse: la **ʾishshāh** de [[Klopas|Klōpas]]. Quizá sea la misma mujer. El texto no lo dice.
+*Juan* nombra cerca de la cruz a una «*Miřyām, la de [[Klopas|Klōpas]]*» (*Juan* 19:25). Suele entenderse: la **ʾishshāh** de [[Klopas|Klōpas]]. Quizá sea la misma mujer. El texto no lo dice.
 
 ## Ver también
 
-Su **ʾīsh**: [[Ḥalfay]].
+Quizá su **ʾīsh**: [[Ḥalfay]].
 
-Sus hijos: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] y [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]].
+Sus hijos: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] el pequeño, quizá el hijo de [[Ḥalfay]], y [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]].
 
 ## El mismo nombre
 

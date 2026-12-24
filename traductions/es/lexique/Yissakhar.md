@@ -10,11 +10,11 @@
 
 ## Una letra que se escribe y no se dice
 
-El texto hebreo escribe este nombre יִשָּׂשכָר: ==dos *sin* seguidas==, y la segunda ==no lleva ningún punto==. Está escrita, y la lectura recibida no la pronuncia: se dice *Yissākhāř*. Está ahí en cada una de las cuarenta y tres veces que se emplea el nombre.
+El texto hebreo escribe este nombre יִשָּׂשכָר: ==dos *sin* seguidas==, y la segunda ==no lleva ningún punto==. Esta segunda letra está escrita, y la lectura recibida no la pronuncia: se dice *Yissākhāř*. Está ahí en cada una de las cuarenta y tres veces que se emplea el nombre.
 
 Los propios escribas no leían todos de la misma manera. En el siglo X, la escuela de Bèn ʾĀshéř decía *Yissākhāř*, y la de Bèn Naftālī *Yishsākhāř*, dando un sonido a cada una de las dos letras.
 
-## El shém
+## El **Shém**
 
 (*Yissākhāř* / יִשָּׂשכָר) — de *sākhař* (*sākhāř* / שָׂכָר), ==el salario==. El nombre se ha leído *yésh sākhař*, ==hay un salario==, o *ʾīsh sākhař*, ==el hombre del salario==; el texto no elige, y la ONT tampoco.
 
@@ -22,13 +22,13 @@ Es primero el nombre de un hijo de [[Léʾāh]], nacido de un trato entre dos he
 
 ## Lo que el texto hace con él
 
-==Los que vienen.== En el canto de [[Devorah|Dəvōřāh]], «*los jefes de Yissākhāř estaban con Dəvōřāh*» (*Jueces* 5:15) — mientras [[Reʾuven|Řəʾūvén]], en el mismo versículo, delibera y se queda entre los cercados.
+==Los que vienen.== En el canto de [[Devorah|Dəvōřāh]], «*los jefes de Yissākhāř estaban con [[Devorah|Dəvōřāh]]*» (*Jueces* 5:15) — mientras [[Reʾuven|Řəʾūvén]], en el mismo versículo, delibera y se queda entre los cercados.
 
-==Los nombres de los primeros hijos.== Después de ʾĂvīmèlèkh, se levanta para liberar a [[Yisřāʾél]] Tōlāʿ hijo de Pūʿāh, ==un hombre de Yissākhāř==, que será **shofét** durante veintitrés años (*Jueces* 10:1-2). Tōlāʿ y Puwwāh — escrito aquí Pūʿāh — son los nombres que *Génesis* 46:13 da a los hijos de Yissākhāř: siglos más tarde, la tribu todavía llama a sus hijos como a sus primeros padres.
+==Los nombres de los primeros hijos.== Después de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], se levanta para liberar a [[Yisřāʾél]] [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] hijo de [[Puʾah-fils-de-Dodo|Pūʾāh]], ==un hombre de Yissākhāř==, que será **shofét** durante veintitrés años (*Jueces* 10:1-2). Tōlāʿ y [[Puwwah|Puwwāh]] — escrito aquí [[Puʾah-fils-de-Dodo|Pūʾāh]] — son los nombres que *Génesis* 46:13 da a los hijos de Yissākhāř: siglos más tarde, la tribu todavía llama a sus hijos como a sus primeros padres.
 
 ==Los que conocen los tiempos.== Cuando las tribus vienen a hacer rey a [[Dāwid]], *1 Crónicas* nombra a «*los hijos de Yissākhāř, que sabían discernir los tiempos, para saber lo que debía hacer [[Yisřāʾél]]*» (*yodəʿé vīnāh la-ʿittīm*, *1 Crónicas* 12:33 (12:32)). La palabra es **bīnāh**: ==separar entre==, aquí entre las horas.
 
-Y da un rey al septentrión: Baʿshāʾ, ==de la casa de Yissākhāř==, que conspira y toma el trono (*1 Reyes* 15:27).
+Y da un rey al septentrión: [[Baʿshaʾ|Baʿshāʾ]], ==de la casa de Yissākhāř==, que conspira y toma el trono (*1 Reyes* 15:27).
 
 ## Ver también
 

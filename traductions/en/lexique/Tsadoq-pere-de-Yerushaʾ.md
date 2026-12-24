@@ -7,15 +7,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Tsādōq* / צָדוֹק). The name means “just”, one who is upright.
 
 ## A king's father-in-law
 
-Tsādōq has a daughter, [[Yerushaʾ|Yəřūshāʾ]]. She marries the **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], and their son [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] reigns sixteen years in Yəřūshālayim (*2 Kings* 15:33; *2 Chronicles* 27:1).
+Tsādōq has a daughter, [[Yerushaʾ|Yəřūshāʾ]]. She marries the **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], and their son [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] reigns sixteen years in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 15:33; *2 Chronicles* 27:1).
 
-A famous **kohén**, in the time of Dāwid, was also called Tsādōq, and this name stayed in his family. The father of Yəřūshāʾ perhaps came from it. The text does not say: it gives his name, without a trade and without an ancestor.
+A famous **kohén**, in the time of [[Dawid|Dāwid]], was also called [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], and this name stayed in his family. The father of [[Yerushaʾ|Yəřūshāʾ]] perhaps came from it. The text does not say: it gives his name, without a trade and without an ancestor.
 
 ## See also
 

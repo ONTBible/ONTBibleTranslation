@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Tsəlofḥād* / צְלׇפְחָד). We do not know what this name means.
 
 ## A man known through his daughters
 
-Tsəlofḥād is from the tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. The Bible tells nothing of his life. It repeats a single thing: he “*had no sons, only daughters*” (*Numbers* 26:33). There are five of them.
+Tsəlofḥād is from the tribe of [[Menashsheh|Mənashshèh]]. The Bible tells nothing of his life. It repeats a single thing: he “*had no sons, only daughters*” (*Numbers* 26:33). There are five of them.
 
-What else we know, it is they who say it. He died in the desert. He was not with the people of Qořaḥ, who had risen up against **YHWH**; he died for his own fault (*Numbers* 27:3). Which one? They do not say.
+What else we know, it is they who say it. He died in the desert. He was not with the people of [[Qoraḥ|Qořaḥ]], who had risen up against **YHWH**; he died for his own fault (*Numbers* 27:3). Which one? They do not say.
 
 ## His land passes to them
 

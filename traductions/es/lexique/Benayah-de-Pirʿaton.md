@@ -7,19 +7,19 @@
 - *be*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bənāyāh* / בְּנָיָה). El nombre significa «*Yāh* ha construido». *Yāh* es una forma corta de **YHWH**.
 
 ## Una ciudad de ʾÈfřayim
 
-Bənāyāh es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:30). Viene de Piřʿāthōn, una ciudad de la tribu de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Un jefe de otro tiempo, [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], estaba enterrado allí (*Jueces* 12:15).
+Bənāyāh es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:30). Viene de [[Pirʿaton|Piřʿāthōn]], una ciudad de la tribu de [[ʾEfrayim|ʾÈfřayim]]. Un jefe de otro tiempo, [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], estaba enterrado allí (*Jueces* 12:15).
 
-Otro Bənāyāh, mucho más célebre, vive en la misma época: [[Benayahu-fils-de-Yehoyadaʿ|el hijo de Yəhōyādāʿ]], comandante de la guardia del rey. La ciudad permite no confundirlos.
+Otro [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāh]], mucho más célebre, vive en la misma época: [[Benayahu-fils-de-Yehoyadaʿ|el hijo de Yəhōyādāʿ]], comandante de la guardia del rey. La ciudad permite no confundirlos.
 
 ## El undécimo mes
 
-El ejército de Dāwid está dividido en doce tropas de veinticuatro mil hombres. Cada una presta servicio un mes al año. Bənāyāh de Piřʿāthōn manda la del undécimo mes. La lista repite que es «*de los hijos de ʾÈfřayim*» (*1 Crónicas* 27:14).
+El ejército de [[Dawid|Dāwid]] está dividido en doce tropas de veinticuatro mil hombres. Cada una presta servicio un mes al año. Bənāyāh de [[Pirʿaton|Piřʿāthōn]] manda la del undécimo mes. La lista repite que es «*de los hijos de [[ʾEfrayim|ʾÈfřayim]]*» (*1 Crónicas* 27:14).
 
 ## El mismo nombre
 

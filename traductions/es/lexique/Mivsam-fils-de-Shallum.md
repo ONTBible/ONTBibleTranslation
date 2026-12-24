@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Mivsām* / מִבְשָׂם). El nombre viene de *bosèm*, el perfume, el bálsamo.
 
 ## ¿Dos nombres venidos del desierto?
 
-[[Mivsam-fils-de-Yishmaʿeʾl|Un hijo]] de Yishmāʿéʾl se llama Mivsām, y el siguiente se llama Mishmāʿ (*Génesis* 25:13-14). Ahora bien, en la tribu de Shimʿōn se encuentran de nuevo esos dos nombres juntos: Mivsām, hijo de [[Shallum-fils-de-Shaʾul|Shallum]], y luego su hijo [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Crónicas* 4:25).
+[[Mivsam-fils-de-Yishmaʿeʾl|Un hijo]] de [[Yishmaʿeʾl|Yishmāʿéʾl]] se llama Mivsām, y el siguiente se llama [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]] (*Génesis* 25:13-14). Ahora bien, en la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] se encuentran de nuevo esos dos nombres juntos: Mivsām, hijo de [[Shallum-fils-de-Shaʾul|Shallum]], y luego su hijo [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Crónicas* 4:25).
 
-Shimʿōn vivía en el mediodía, al borde del desierto por donde pasaba la gente de Yishmāʿéʾl. Quizá se mezclaron algunas familias. El texto no lo dice.
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivía en el mediodía, al borde del desierto por donde pasaba la gente de [[Yishmaʿeʾl|Yishmāʿéʾl]]. Quizá se mezclaron algunas familias. El texto no lo dice.
 
 ## Ver también
 

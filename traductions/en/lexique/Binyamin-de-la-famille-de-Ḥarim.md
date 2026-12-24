@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Binyāmin* / בִּנְיָמִן) means “son of the right hand”.
 
 ## A man, a tribe
 
-The best known [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the last son of Yaʿăqov, whose name a tribe bears. When ʿÈzřāʾ gathers the people about the marriages, it is precisely the men of Yəhūdāh and of that tribe who come (*Ezra* 10:9). The Binyāmin of this entry is a man of the family of Ḥāřim. He married a foreign woman. He is the sixth of his family, and his name opens a verse of three words (*Ezra* 10:32).
+The best known [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the last son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], whose name a tribe bears. When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gathers the people about the marriages, it is precisely the men of [[Yehudah|Yəhūdāh]] and of that tribe who come (*Ezra* 10:9). The Binyāmin of this entry is a man of the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]. He married a foreign woman. He is the sixth of his family, and his name opens a verse of three words (*Ezra* 10:32).
 
 ## The same name
 

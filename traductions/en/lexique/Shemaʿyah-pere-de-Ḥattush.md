@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה). The name means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
 
 ## One of the most widely borne names
 
-More than twenty men are called Shəmaʿyāh. To recognize this one, you need his family: he is the son of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]], in the house of Dāwid (*1 Chronicles* 3:22).
+More than twenty men are called Shəmaʿyāh. To recognize this one, you need his family: he is the son of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]], in the house of [[Dawid|Dāwid]] (*1 Chronicles* 3:22).
 
-When Nəḥèmyāh raises the wall of Yəřūshālayim again, a [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh son of Shəkhanyāh]] also works on it. He keeps the East Gate (*Nehemiah* 3:29). Same name, same father's name. The text does not say whether he is one and the same man.
+When [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] raises the wall of [[Yerushalayim|Yəřūshālayim]] again, a [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh son of Shəkhanyāh]] also works on it. He keeps the East Gate (*Nehemiah* 3:29). Same name, same father's name. The text does not say whether he is one and the same man.
 
 ## See also
 

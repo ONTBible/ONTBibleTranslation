@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל): no se sabe qué significa este nombre. Acaba en **ʾÉl**, un nombre de Dios.
 
@@ -20,7 +20,7 @@ Pero también tiene una lira, con otros cinco hombres (*1 Crónicas* 15:21). El 
 
 ## Un compañero fiel
 
-Donde está ʿOvéd ʾĔdōm, Yəʿīʾél no anda lejos. En el cortejo, dos porteros velan por el arca: ʿOvéd ʾĔdōm y un tal Yəḥiyyāh (*1 Crónicas* 15:24). Quizá es el mismo hombre, con un nombre un poco distinto. El texto no lo dice.
+Donde está [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], Yəʿīʾél no anda lejos. En el cortejo, dos porteros velan por el arca: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y un tal Yəḥiyyāh (*1 Crónicas* 15:24). Quizá es el mismo hombre, con un nombre un poco distinto. El texto no lo dice.
 
 Cuando el arca está en su tienda, los dos nombres siguen uno al lado del otro, al final de la lista de los músicos (*1 Crónicas* 16:5). Otro Yəʿīʾél es citado al principio del mismo versículo. Se trata probablemente de [[Yaʿaziʾel|Yaʿăzīʾél]], cuyo nombre habría sido mal copiado.
 

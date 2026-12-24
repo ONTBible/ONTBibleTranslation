@@ -9,7 +9,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Shəvāʾ* / שְׁבָא) is ==Sheba==, a kingdom in the south of Arabia, in the Yemen of today. It grew rich through the trade in incense and perfumes. Two Assyrian kings say that they received gold, incense and camels from it, in 733 and 715 BCE.
 
@@ -27,11 +27,11 @@ Is it a single people, or several? The text does not say. One explanation is pos
 
 ## The queen
 
-One day, the queen of Shəvāʾ hears about Shəlomoh. She comes with her camels, with gold, spices and precious stones. She has not come to sell. ==She has come to put riddles to him== (*1 Kings* 10:1-2).
+One day, the queen of Shəvāʾ hears about [[Shelomoh|Shəlomoh]]. She comes with her camels, with gold, spices and precious stones. She has not come to sell. ==She has come to put riddles to him== (*1 Kings* 10:1-2).
 
 He answers everything. She looks at the house, the table, the servants, and “*there was no more* **řūaḥ** *in her*” (10:5). It takes her breath away, as we would say in English. Hebrew says almost the same thing.
 
-Then she speaks, and it is **YHWH** whom she blesses: he has made Shəlomoh king “*to carry out* **mishpāt** *and* **tsədāqāh**” (10:9). ==The foreign woman tells the king what a king is for.==
+Then she speaks, and it is **YHWH** whom she blesses: he has made [[Shelomoh|Shəlomoh]] king “*to carry out* **mishpāt** *and* **tsədāqāh**” (10:9). ==The foreign woman tells the king what a king is for.==
 
 ## Incense is not enough
 
@@ -39,7 +39,7 @@ Then she speaks, and it is **YHWH** whom she blesses: he has made Shəlomoh king
 
 ## See also
 
-His house: [[Raʿamah|Řaʿmāh]] his father, [[Koush|Kūsh]] his grandfather; his brother [[Dedan|Dədān]].
+In *Genesis* 10:7, [[Raʿamah|Řaʿmāh]] his father, [[Koush|Kūsh]] his grandfather; his brother [[Dedan|Dədān]].
 
 The name that looks like his: [[Sevaʾ|Səvāʾ]].
 

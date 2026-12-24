@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). No se sabe qué significa este nombre.
 
 ## Madre de aldeas
 
-Maʿăkhāh está unida a [[Kalev-fils-de-Ḥetsron|Kālév]] con un rango más bajo que la esposa. Le da a [[Shever|Shèvèř]] y a [[Tirḥanah|Tiřḥănāh]]. Luego el texto añade: «*dio a luz también a [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], padre de Madmannāh*», y a [[Shewaʾ|Shəwāʾ]], padre de otros dos lugares (*1 Crónicas* 2:48-49).
+Maʿăkhāh está unida a [[Kalev-fils-de-Ḥetsron|Kālév]] con un rango más bajo que la esposa. Le da a [[Shever|Shèvèř]] y a [[Tirḥanah|Tiřḥănāh]]. Luego el texto añade: «*dio a luz también a [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], padre de [[Madmannah|Madmannāh]]*», y a [[Shewaʾ|Shəwāʾ]], padre de otros dos lugares (*1 Crónicas* 2:48-49).
 
-Madmannāh es una ciudad del mediodía de Yəhūdāh. Varias aldeas de esa región se decían, pues, salidas de sus hijos. Otras mujeres llevan este nombre, entre ellas la madre de ʾAvshālōm.
+[[Madmannah|Madmannāh]] es una ciudad del mediodía de [[Yehudah|Yəhūdāh]]. Varios pueblos de esa región se decían, pues, salidos de los hijos de Maʿăkhāh. Otras mujeres llevan este nombre, entre ellas la madre de [[ʾAvshalom|ʾAvshālōm]].
 
 ## Ver también
 

@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʿŌvāl* / עוֹבָל). El texto no explica este nombre, y ==los propios copistas dudaban== sobre su forma. *Génesis* 10:28 escribe ʿŌvāl; *1 Crónicas* 1:22 escribe ʿÉvāl. Cambia una sola letra, una *wāw* se convierte en una *yōd*, y las dos letras se parecen mucho a la vista.
 
@@ -19,7 +19,7 @@ Es el octavo de los hijos de [[Yoqtān]]. ==Muchos manuscritos de la antigua tra
 
 Se ha relacionado ʿŌvāl con un nombre de lugar corriente en Yemen, *ʿAbīl*. Es una suposición.
 
-Hay, en el mismo libro, otro ʿÉvāl: un nieto de Séʿīř (*Génesis* 36:23). Y una montaña lleva también este nombre, enfrente de Gərizzīm (*Deuteronomio* 11:29). Nada los une a él.
+Hay, en el mismo libro, otro [[ʿEval|ʿÉvāl]]: un nieto de [[Seʿir|Séʿīř]] (*Génesis* 36:23). Y una montaña lleva también este nombre, frente al [[Gerizim|Gəřizīm]] (*Deuteronomio* 11:29). Nada los relaciona con él.
 
 ## Ver también
 

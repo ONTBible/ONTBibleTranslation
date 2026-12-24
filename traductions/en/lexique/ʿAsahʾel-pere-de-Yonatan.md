@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsāhʾél* / עֲשָׂהאֵל) means “**ʾÉl** has made”. **ʾÉl** is a name of God.
 
 ## The name of a runner
 
-In the time of Dāwid, a warrior named [[ʿAsahʾel|ʿĂsāhʾél]] ran as fast as a gazelle (*2 Samuel* 2:18). Five hundred years later, his name is still in use in Yəřūshālayim.
+In the time of [[Dawid|Dāwid]], a warrior named [[ʿAsahʾel|ʿĂsāhʾél]] ran as fast as a gazelle (*2 Samuel* 2:18). Five hundred years later, his name is still in use in [[Yerushalayim|Yəřūshālayim]].
 
 This one is known only through his son, [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]. When the crowd decides to look into the marriages with foreign women, this son is one of the four men whom the story names separately (*Ezra* 10:15).
 

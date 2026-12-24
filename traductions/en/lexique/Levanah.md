@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ləvānāh* / לְבָנָה) is a Hebrew word that means “the moon”, literally “the white one”.
 
 ## In the service of the temple
 
-The sons of Ləvānāh are among the Nəthīnīm, families attached to the work of the temple. They come back from Bāvèl with the others, at the first return (*Ezra* 2:45).
+The sons of Ləvānāh are among the [[Netinim|Nəthīnīm]], families attached to the work of the temple. They come back from [[Bavel|Bāvèl]] with the others, at the first return (*Ezra* 2:45).
 
-In both copies of the list, Ləvānāh is followed by [[Ḥagavah|Ḥăgāvāh]] (*Nehemiah* 7:48). The family is not counted separately. We only know that all the Nəthīnīm, with the descendants of Shəlomoh's servants, number 392 (*Ezra* 2:58).
+In both copies of the list, Ləvānāh is followed by [[Ḥagavah|Ḥăgāvāh]] (*Nehemiah* 7:48). The family is not counted separately. We only know that all the [[Netinim|Nəthīnīm]], with the descendants of [[Shelomoh|Shəlomoh]]'s servants, number 392 (*Ezra* 2:58).
 
 ## How we know this
 

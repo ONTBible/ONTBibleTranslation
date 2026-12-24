@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Yaʿăziyyāhū* / יַעֲזִיָּהוּ): no se sabe bien qué significa este nombre. El final, Yāhū, es una forma corta de **YHWH**.
 
 ## Un tercer hijo inesperado
 
-[[Merari|Məřāřī]] tiene dos hijos, Maḥlī y Mūshī. Es lo que dicen *Éxodo* 6:19 y *Números* 3:33. Sin embargo, cuando [[Dawid|Dāwid]] hace echar a suertes el servicio de los Ləwiyyim, aparece una tercera rama, la de Yaʿăziyyāhū (*1 Crónicas* 24:26). Tiene incluso varios representantes: [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] y [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]] (*1 Crónicas* 24:27). Yaʿăziyyāhū es quizá un descendiente más lejano de Məřāřī. El libro no explica nada.
+[[Merari|Məřāřī]] tiene dos hijos, [[Maḥli-fils-de-Merari|Maḥlī]] y [[Mushi|Mūshī]]. Es lo que dicen *Éxodo* 6:19 y *Números* 3:33. Sin embargo, cuando [[Dawid|Dāwid]] hace echar a suertes el servicio de los [[Lewi|Ləwiyyim]], aparece una tercera rama, la de Yaʿăziyyāhū (*1 Crónicas* 24:26). Tiene incluso varios representantes: [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] y [[ʿIvri-fils-de-Yaʿaziyyahu|ʿIvřī]] (*1 Crónicas* 24:27). Yaʿăziyyāhū es quizá un descendiente más lejano de [[Merari|Məřāřī]]. El libro no explica nada.
 
 ## Ver también
 

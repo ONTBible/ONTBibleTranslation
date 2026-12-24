@@ -9,17 +9,17 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-El griego lo escribe Συμεών, ==la forma más cercana al hebreo== — la que la Septuaginta da al hijo de [[Léʾāh]], y aquella con la que [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] llama a [[Kéfāʾ]] en la asamblea de [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 15:14). Es ==el mismo **shém**== (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, ==oír==. Cuando Léʾāh se lo da a su hijo, lo explica: «**YHWH** *ha oído* que yo era mal amada» (*Génesis* 29:33). El nombre de **YHWH** no está en la palabra; está en la frase de la madre. La escena se cuenta en [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]].
+El griego lo escribe Συμεών, ==la forma más cercana al hebreo== — la que la Septuaginta da al hijo de [[Léʾāh]], y aquella con la que [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] llama a [[Kéfāʾ]] en la asamblea de [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 15:14). Es ==el mismo **shém**== (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, ==oír==. Cuando [[Leʾah|Léʾāh]] se lo da a su hijo, lo explica: «**YHWH** *ha oído* que yo era mal amada» (*Génesis* 29:33). El nombre de **YHWH** no está en la palabra; está en la frase de la madre. La escena se cuenta en [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]].
 
 Como el nombre no basta para decir quién es, el texto añade un apodo: ==«al que llaman Niger»==, una palabra latina que significa «el negro». No da la razón.
 
 ## En Antiokheia
 
-En el **qāhāl** de *Antiokheia* (Antioquía) hay **nəvīʾīm** y maestros, y las *Gəvūřōth* dan sus nombres: Barnabas, ==Shimʿōn, al que llaman Niger==, *Loukios* el *Kurēnaios* (Lucio de Cirene), [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], criado con *Hērōdēs* (Herodes) el tetrarca, y [[Shaʾul-de-Tarsos|Shāʾūl]] (*Hechos de los Apóstoles* 13:1).
+En el **qāhāl** de [[Antiokheia-de-Syrie|Antiokheia]] (Antioquía) hay **nəvīʾīm** y maestros, y las *Gəvūřōth* dan sus nombres: [[Barnabas]], ==Shimʿōn, al que llaman Niger==, [[Loukios|Loukios]] el [[Kurene|Kurēnaios]] (Lucio de Cirene), [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], criado con [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] (Herodes) el tetrarca, y [[Shaʾul-de-Tarsos|Shāʾūl]] (*Hechos de los Apóstoles* 13:1).
 
-Mientras cumplen el servicio y ayunan, la **Řūaḥ ha-Qodèsh** dice: «*pónganme aparte a Barnabas y a Shāʾūl para la obra a la que los he llamado*» (13:2). Entonces, después de haber ayunado y rezado, les imponen las manos, y los dejan partir (13:3). El texto no dice quién impone las manos: los que acaba de nombrar, o el **qāhāl** entero. Este versículo es el único que nombra a Shimʿōn Niger. Pero es de su asamblea de donde Barnabas y Shāʾūl salen a los caminos.
+Mientras cumplen el servicio y ayunan, la **Řūaḥ ha-Qodèsh** dice: «*pónganme aparte a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾūl]] para la obra a la que los he llamado*» (13:2). Entonces, después de haber ayunado y rezado, les imponen las manos, y los dejan partir (13:3). El texto no dice quién impone las manos: los que acaba de nombrar, o el **qāhāl** entero. Este versículo es el único que nombra a Shimʿōn Niger. Pero es de su asamblea de donde [[Barnabas]] y [[Shaʾul-de-Tarsos|Shāʾūl]] salen a los caminos.
 
 ## Ver también
 

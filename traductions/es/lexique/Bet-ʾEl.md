@@ -7,11 +7,11 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*Béth-ʾÉl* / בֵּית־אֵל). Dos palabras que el hebreo mantiene separadas: *béth*, la casa de, y **ʾÉl**. ==La casa de **ʾÉl**.==
 
-Era una ciudad de las alturas, a unos buenos quince kilómetros al septentrión de Yəřūshālayim. Se la reconoce de ordinario en la aldea de Beitin.
+Era una ciudad de las alturas, a unos buenos quince kilómetros al septentrión de [[Yerushalayim|Yəřūshālayim]]. Se la reconoce de ordinario en la aldea de Beitin.
 
 ## Una tienda y un altar
 
@@ -31,7 +31,7 @@ En tiempos de [[ʾAvřām]], la ciudad se llamaba, pues, todavía Lūz. El relat
 
 ## En qué se convirtió la casa
 
-Siglos más tarde, el reino se desgarra. El rey Yāřovʿām instala ==un becerro de oro en Béth-ʾÉl==, y otro en Dān (*1 Reyes* 12:28-29). La casa de **ʾÉl** se convierte en «*un santuario de rey*». Es lo que el sacerdote del lugar responde a ʿĀmōs, al echarlo (*Amós* 7:13).
+Siglos más tarde, el reino se desgarra. El rey [[Yarovʿam|Yāřovʿām]] instala ==un becerro de oro en Béth-ʾÉl==, y otro en [[Dan|Dān]] (*1 Reyes* 12:28-29). La casa de **ʾÉl** se convierte en «*un santuario de rey*». Es lo que el **kohén** del lugar responde a [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], al echarlo (*Amós* 7:13).
 
 El mismo nombre, la misma colina. ==Un lugar no conserva por sí solo lo que su nombre promete.==
 

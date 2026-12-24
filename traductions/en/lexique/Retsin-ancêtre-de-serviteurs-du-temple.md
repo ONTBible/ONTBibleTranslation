@@ -9,13 +9,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Řətsīn* / רְצִין): we do not know what this name means.
 
 ## The name of an enemy king
 
-[[Retsin-roi-d-ʾAram|Another Řətsīn]] was **mèlèkh** of ʾĂřām, north of Yisřāʾél. He went up to make war on Yəřūshālayim, in the time of King ʾĀḥāz, without being able to take it (*Isaiah* 7:1). And here is this name borne by a family that serves in the temple of that city. It comes back from Bāvèl with the others (*Ezra* 2:48; *Nehemiah* 7:50). Nothing says that it has a link with the king.
+[[Retsin-roi-d-ʾAram|Another Řətsīn]] was **mèlèkh** of [[ʾAram|ʾĂřām]], north of [[Yisraʾel|Yisřāʾél]]. He went up to make war on [[Yerushalayim|Yəřūshālayim]], in the time of King [[ʾAḥaz|ʾĀḥāz]], without being able to take it (*Isaiah* 7:1). And here is this name borne by a family that serves in the temple of that city. It comes back from [[Bavel|Bāvèl]] with the others (*Ezra* 2:48; *Nehemiah* 7:50). Nothing says that it has a link with the king.
 
 ## The same name
 

@@ -8,7 +8,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). Es un nombre hebreo, escrito a la griega. Significa «**ʾÉl** levantará»: Dios volverá a poner en pie.
 
@@ -16,7 +16,7 @@
 
 Un solo versículo contiene tres generaciones: [[Zerubbavel|Zəřubbāvèl]], luego [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], luego ʾÈlyāqīm, que engendra a su vez a [[Azor|Azōr]] (*Mateo* 1:13).
 
-Su abuelo era gobernador de Yəhūdāh bajo los reyes de Persia. De él no se conoce ni el cargo, ni la ciudad, ni la época exacta. Un [[ʾElyaqim|ʾÈlyāqīm]] mucho más conocido tenía a su cargo el palacio en tiempos del **mèlèkh** Ḥizqiyyāhū.
+Su abuelo era gobernador de [[Yehudah|Yəhūdāh]] bajo los reyes de Persia. De él no se conoce ni el cargo, ni la ciudad, ni la época exacta. Un [[ʾElyaqim|ʾÈlyāqīm]] mucho más conocido tenía a su cargo el palacio en tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 ## Ver también
 

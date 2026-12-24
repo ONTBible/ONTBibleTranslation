@@ -8,21 +8,21 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yoqshān* / יׇקְשָׁן). No se sabe qué significa este nombre.
 
 ## Hijo de un segundo matrimonio
 
-Después de la muerte de Sāřāh, [[ʾAvraham|ʾAvřāhām]] toma otra **ʾishshāh**, [[Qeturah|Qətūřāh]]. Ella le da seis hijos. Yoqshān es el segundo (*Génesis* 25:2).
+Después de la muerte de [[Sarah|Sāřāh]], [[ʾAvraham|ʾAvřāhām]] toma otra **ʾishshāh**, [[Qeturah|Qətūřāh]]. Ella le da seis hijos. Yoqshān es el segundo (*Génesis* 25:2).
 
-ʾAvřāhām deja todos sus bienes a [[Yitsḥaq|Yitsḥāq]]. A los hijos de sus concubinas les hace regalos. Luego, estando él todavía vivo, los envía lejos de Yitsḥāq, «*hacia el oriente, al país del oriente*» (*Génesis* 25:6).
+[[ʾAvraham|ʾAvřāhām]] deja todos sus bienes a [[Yitsḥaq|Yitsḥāq]]. A los hijos de sus concubinas les hace regalos. Luego, estando él todavía vivo, los envía lejos de [[Yitsḥaq|Yitsḥāq]], «*hacia el oriente, al país del oriente*» (*Génesis* 25:6).
 
 ## Hijos que llegan a ser pueblos
 
 Solo dos de los seis hermanos tienen hijos nombrados en la lista: Yoqshān y [[Midyan|Midyān]]. Los dos hijos de Yoqshān se llaman [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] y [[Dedan-fils-de-Yoqshan|Dədān]] (*Génesis* 25:3).
 
-Estos dos nombres son también los de pueblos mercaderes de Arabia. En otra lista, más antigua en el relato, un Shəvāʾ y un Dədān son también hermanos, pero hijos de Řaʿmāh (*Génesis* 10:7). La Biblia da las dos familias sin explicar cómo encajan.
+Estos dos nombres son también los de pueblos mercaderes de Arabia. En otra lista, más antigua en el relato, un [[Shevaʾ|Shəvāʾ]] y un [[Dedan|Dədān]] son también hermanos, pero hijos de [[Raʿamah|Řaʿmāh]] (*Génesis* 10:7). La Biblia da las dos familias sin explicar cómo encajan.
 
 ## Ver también
 

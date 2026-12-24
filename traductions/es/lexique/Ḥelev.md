@@ -7,19 +7,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Ḥélèv* / חֵלֶב). En hebreo, *ḥélèv* designa la grasa, y en imagen el mejor trozo de una cosa. No se sabe si el nombre tiene ese sentido.
 
 ## Tres maneras de escribirlo
 
-Ḥélèv, hijo de [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29). Viene de Nətofāh, cerca de Béth Lèḥèm.
+Ḥélèv, hijo de [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29). Viene de [[Netofah|Nətofāh]], cerca de [[Beit-Leḥem|Béth Lèḥèm]].
 
-La otra lista lo llama *Ḥélèd*, con el mismo padre y la misma aldea (*1 Crónicas* 11:30). En hebreo solo cambia una letra. Una tercera lista cita a *Ḥèlday*, también de Nətofāh. Es muy probablemente el mismo hombre.
+La otra lista lo llama *Ḥélèd*, con el mismo padre y la misma aldea (*1 Crónicas* 11:30). En hebreo solo cambia una letra. Una tercera lista cita a *Ḥèlday*, también de [[Netofah|Nətofāh]]. Es muy probablemente el mismo hombre.
 
 ## El último mes del año
 
-Ese Ḥèlday manda la duodécima tropa del ejército, la del duodécimo mes: veinticuatro mil hombres. Desciende de [[ʿOtniʾel|ʿOthnīʾél]] (*1 Crónicas* 27:15). ʿOthnīʾél había tomado una ciudad en tiempos de Yəhōshuaʿ, y luego librado a Yisřāʾél. La familia ya había dado, pues, un hombre de guerra.
+Ese Ḥèlday manda la duodécima tropa del ejército, la del duodécimo mes: veinticuatro mil hombres. Desciende de [[ʿOtniʾel|ʿOthnīʾél]] (*1 Crónicas* 27:15). [[ʿOtniʾel|ʿOthnīʾél]] había tomado una ciudad en tiempos de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], y luego librado a [[Yisraʾel|Yisřāʾél]]. La familia ya había dado, pues, un hombre de guerra.
 
 ## Ver también
 

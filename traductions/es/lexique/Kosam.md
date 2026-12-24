@@ -6,7 +6,7 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Kōsam* / Κωσάμ). No se sabe qué significa este nombre. Se lo ha relacionado con una palabra hebrea que designa la adivinación, *qèsèm*, sin poder probarlo.
 

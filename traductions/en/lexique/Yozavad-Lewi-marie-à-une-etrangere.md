@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) means “**YHWH** has given”. The name comes from the verb *zāvad*, to give a present.
 
 ## At the head of the Ləwiyyim
 
-Yōzāvād is the first of the six men of [[Lewi-fils-de-Yaʿaqov|Léwī]] whom ʿÈzřāʾ's inquiry finds married to foreign women (*Ezra* 10:23).
+Yōzāvād is the first of the six men of [[Lewi|Léwī]] whom [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s inquiry finds married to foreign women (*Ezra* 10:23).
 
-A few months earlier, a [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] of Léwī was watching over the weighing of the gold brought from Bāvèl (*Ezra* 8:33). And a [[Yozavad-qui-explique-la-torah|Yōzāvād]] later explains Moshèh's instructions to the people (*Nehemiah* 8:7). If it is the same man each time, he kept his place after the inquiry. But the name is common.
+A few months earlier, a [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] of [[Lewi|Léwī]] was watching over the weighing of the gold brought from [[Bavel|Bāvèl]] (*Ezra* 8:33). And a [[Yozavad-qui-explique-la-torah|Yōzāvād]] later explains [[Mosheh|Moshèh]]'s instructions to the people (*Nehemiah* 8:7). If it is the same man each time, he kept his place after the inquiry. But the name is common.
 
 ## The same name
 

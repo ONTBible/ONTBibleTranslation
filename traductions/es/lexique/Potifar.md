@@ -6,15 +6,15 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*Pōtīfař* / פּוֹטִיפַר). Es un nombre de Mitsřayim. La Biblia no da su sentido.
+(*Pōtīfař* / פּוֹטִיפַר). Es un nombre de [[Mitsrayim|Mitsřayim]]. La Biblia no da su sentido.
 
 ## El que compra a Yōséf
 
-Pōtīfař es un hombre de la corte de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]], el **sař** de sus guardias, su jefe. Unos mercaderes le venden un muchacho de Kənaʿan, [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Génesis* 37:36 y 39:1).
+Pōtīfař es un hombre de la corte de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]], el **sař** de sus guardias, su jefe. Unos mercaderes le venden un muchacho de [[Kenaʿan|Kənaʿan]], [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Génesis* 37:36 y 39:1).
 
-Todo le sale bien a ese joven esclavo, y su amo lo ve. Le confía su casa entera, y ya no se ocupa de nada, «*salvo del pan que comía*» (*Génesis* 39:6). Luego su **ʾishshāh** acusa a Yōséf de haber querido tomarla. Es falso. Pōtīfař monta en cólera y lo hace encerrar en la cárcel del rey (*Génesis* 39:20). El texto no dice si le pidió a Yōséf su versión.
+Todo le sale bien a ese joven esclavo, y su amo lo ve. Le confía su casa entera, y ya no se ocupa de nada, «*salvo del pan que comía*» (*Génesis* 39:6). Luego su **ʾishshāh** acusa a [[Yosef-fils-de-Yaʿaqov|Yōséf]] de haber querido tomarla. Es falso. Pōtīfař monta en cólera y lo hace encerrar en la cárcel del rey (*Génesis* 39:20). El texto no dice si le pidió a [[Yosef-fils-de-Yaʿaqov|Yōséf]] su versión.
 
 ## Cómo lo sabemos
 

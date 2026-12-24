@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
 
-## El shém
+## El **Shém**
 
 (*Ḥănokh* / חֲנֹךְ). No se sabe qué significa este nombre. El que camina con **ʾĔlohīm**, antes de las grandes aguas, lo lleva también (*Génesis* 5:22).
 
 ## En medio de los cinco
 
-Ḥănokh es el tercero de los cinco hijos de [[Midyan|Midyān]] (*Génesis* 25:4). Es, pues, nieto de ʾAvřāhām.
+Ḥănokh es el tercero de los cinco hijos de [[Midyan|Midyān]] (*Génesis* 25:4). Es, pues, nieto de [[ʾAvraham|ʾAvřāhām]].
 
-Cuatro hombres se llaman así en la Biblia. Los dos primeros viven en el comienzo mismo del mundo. Este es el tercero. El cuarto, [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh]], es el hijo primogénito de Řəʾūvén y es nieto de Yaʿăqov. Del hijo de Midyān solo tenemos el nombre, copiado en *1 Crónicas* 1:33.
+Cuatro hombres se llaman así en la Biblia. Los dos primeros viven en el comienzo mismo del mundo. Este es el tercero. El cuarto, [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh]], es el hijo primogénito de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] y es nieto de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Del hijo de [[Midyan|Midyān]] solo tenemos el nombre, copiado en *1 Crónicas* 1:33.
 
 ## Ver también
 

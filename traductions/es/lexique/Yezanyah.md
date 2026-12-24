@@ -8,21 +8,21 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Yəzanyāh* / יְזַנְיָה). El nombre significa «YHWH oye». *Yāh*, al final, es una forma corta de **YHWH**. También se escribe *Yaʾăzanyāhū*.
+(*Yəzanyāh* / יְזַנְיָה). El nombre significa «Yāh oye». *Yāh*, al final, es una forma corta de **YHWH**. También se escribe *Yaʾăzanyāhū*.
 
 ## Los hombres armados de Mitspāh
 
-Yəřūshālayim ha caído. El **mèlèkh** de Bāvèl ha puesto a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] al frente de los que quedan en el país. Yəzanyāh es un jefe de tropa que todavía resiste en el campo. Llega a Mitspāh con sus hombres, y el texto lo llama «*el hijo del Maʿăkhāthī*» (*Jeremías* 40:8).
+[[Yerushalayim|Yəřūshālayim]] ha caído. El **mèlèkh** de [[Bavel|Bāvèl]] ha puesto a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] al frente de los que quedan en el país. Yəzanyāh es un jefe de tropa que todavía resiste en el campo. Llega a [[Mitspah|Mitspāh]] con sus hombres, y el texto lo llama «*el hijo del [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*» (*Jeremías* 40:8).
 
-Gədalyāhū les jura que no tienen nada que temer: sirvan a Bāvèl, recojan el vino, la fruta y el aceite, vivan en sus ciudades. En el séptimo mes, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] lo asesina en la mesa.
+[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] les jura que no tienen nada que temer: sirvan a [[Bavel|Bāvèl]], recojan el vino, la fruta y el aceite, vivan en sus ciudades. En el séptimo mes, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] lo asesina en la mesa.
 
 ## «Que sea tōv o řaʿ»
 
-Un Yəzanyāh hijo de Hōshaʿyāh viene después, con los otros jefes, a pedirle a [[Yirmeyahu|Yiřməyāhū]] que ore por ellos (*Jeremías* 42:1). Prometen escuchar a **YHWH** «*sea **tōv** o sea **řaʿ***», agradable o no (*Jeremías* 42:6).
+Un Yəzanyāh hijo de [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] viene después, con los otros jefes, a pedirle a [[Yirmeyahu|Yiřməyāhū]] que ore por ellos (*Jeremías* 42:1). Prometen escuchar a **YHWH** «*sea **tōv** o sea **řaʿ***», agradable o no (*Jeremías* 42:6).
 
-==La respuesta es quedarse en el país, y ellos se van a Mitsřayim.== El que grita entonces que es mentira se llama ʿĂzařyāh, hijo también de un Hōshaʿyāh (*Jeremías* 43:2). ¿Es un hermano, o el mismo hombre con otro nombre? El texto no lo dice. Tampoco dice si el hijo del Maʿăkhāthī y el hijo de Hōshaʿyāh son una sola persona.
+==La respuesta es quedarse en el país, y ellos se van a [[Mitsrayim|Mitsřayim]].== El que grita entonces que es mentira se llama [[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]], hijo también de un [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] (*Jeremías* 43:2). ¿Es un hermano, o el mismo hombre con otro nombre? El texto no lo dice. Tampoco dice si el hijo del [[Maʿakhah-royaume-arameen|Maʿăkhāthī]] y el hijo de [[Hoshaʿyah-pere-de-Yezanyah|Hōshaʿyāh]] son una sola persona.
 
 ## Ver también
 

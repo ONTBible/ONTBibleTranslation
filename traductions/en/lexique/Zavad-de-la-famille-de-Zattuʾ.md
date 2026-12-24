@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Zāvād* / זָבָד) means “he has given”, or else “a gift”.
 
 ## A name that comes back three times
 
-Zāvād, of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], married a foreign woman (*Ezra* 10:27). Two other Zāvād are in the same situation, [[Zavad-de-la-famille-de-Ḥashum|one]] in Ḥāshum, [[Zavad-de-la-famille-de-Nevo|the other]] in Nəvō (*Ezra* 10:33 and 10:43). Long before them, a Zāvād had a foreign mother: Shimʿāth, from the people of ʿAmmōn. He was one of the two men who killed the **mèlèkh** Yōʾāsh, king of Yəhūdāh (*2 Chronicles* 24:25-26).
+Zāvād, of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], married a foreign woman (*Ezra* 10:27). Two other Zāvād are in the same situation, [[Zavad-de-la-famille-de-Ḥashum|one]] in [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], [[Zavad-de-la-famille-de-Nevo|the other]] in [[Nevo|Nəvō]] (*Ezra* 10:33 and 10:43). Long before them, a Zāvād had a foreign mother: [[Shimʿat|Shimʿāth]], from the people of [[ʿAmmon|ʿAmmōn]]. He was one of the two men who killed the **mèlèkh** [[Yoʾash|Yōʾāsh]], king of [[Yehudah|Yəhūdāh]] (*2 Chronicles* 24:25-26).
 
 ## The same name
 

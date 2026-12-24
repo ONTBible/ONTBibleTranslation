@@ -8,7 +8,7 @@
 - *w*: as in “week”, with rounded lips.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Tiqwāh* / תִּקְוָה). The name means “hope”, what one waits for.
 

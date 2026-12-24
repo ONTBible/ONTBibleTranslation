@@ -10,13 +10,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəḥařyāh* / שְׁחַרְיָה). The name ends with *Yāh*, the short form of **YHWH**. The beginning comes from a verb, *shāḥař*, to seek from early morning. The meaning would be: “Yāh has sought”.
 
 ## Seeking at dawn
 
-This verb comes from the word “dawn”. It tells of the eagerness of someone who gets up early to find. Shəḥařyāh is the second son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], in the tribe of Binyāmin (*1 Chronicles* 8:26). A man on the same list, [[Shaḥarayim|Shaḥăřayim]], also has a name close to dawn. We read nothing else about this son.
+This verb comes from the word “dawn”. It tells of the eagerness of someone who gets up early to find. Shəḥařyāh is the second son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:26). A man on the same list, [[Shaḥarayim|Shaḥăřayim]], also has a name close to dawn. We read nothing else about this son.
 
 ## See also
 

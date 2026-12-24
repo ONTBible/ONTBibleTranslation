@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
 
 ## The last of the seven
 
-Three men named Shimʿī are recorded in the inquiry of ʿÈzřāʾ. [[Shimʿi-Lewi-marie-à-une-etrangere|The first]] is a Léwī, one of those who help in the sanctuary (*Ezra* 10:23). [[Shimʿi-de-la-seconde-famille-de-Bani|The last]] is of the family of Bānī (*Ezra* 10:38). This one is between the two: his name closes the line of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] (*Ezra* 10:33). On the day when ʿÈzřāʾ reads the Tōřāh to the people, a Ḥāshum is standing on his left (*Nehemiah* 8:4). He may be the head of this family.
+Three men named Shimʿī are recorded in the inquiry of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. [[Shimʿi-Lewi-marie-à-une-etrangere|The first]] is a [[Lewi|Léwī]], one of those who help in the sanctuary (*Ezra* 10:23). [[Shimʿi-de-la-seconde-famille-de-Bani|The last]] is of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:38). This one is between the two: his name closes the line of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] (*Ezra* 10:33). On the day when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the Tōřāh to the people, a [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] is standing on his left (*Nehemiah* 8:4). He may be the head of this family.
 
 ## The same name
 

@@ -1,0 +1,36 @@
+# Shāřèsh
+
+## 発音
+
+*SHA-řesh* — *SHA*を強く発音します。
+
+- *sh*：「シャ」の最初の音です。
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+
+## **Shém**（名）
+
+(*Shāřèsh* / שָׁרֶשׁ)。この名は、植物の根を言う語*shořèsh*に似ています。
+
+## Pèřèshの兄弟
+
+Shāřèshは、[[Menashsheh|Mənashshèh]]族の[[Makhir-fils-de-Menashsheh|Mākhīř]]の息子です。節は、母の[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]がどのように[[Peresh|Pèřèsh]]に名をつけたかを語り、それからこう言い添えます。「*その兄弟の**shém**はShāřèshだった*」（*歴代誌上* 7:16）。
+
+[[Peresh|Pèřèsh]]の子は、一人も知られていません。家族が続いていくのは、Shāřèshとその二人の息子を通してです。
+
+## あわせて読む
+
+両親：父[[Makhir-fils-de-Menashsheh|Mākhīř]]、母[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]。
+
+兄弟姉妹：[[Gilʿad-fils-de-Makhir|Gilʿād]]、[[Peresh|Pèřèsh]]、[[ha-Molekhet|ha-Molèkhèth]]。
+
+子ども：[[ʾUlam-fils-de-Sharesh|ʾŪlām]]、[[Reqem-fils-de-Sharesh|Řèqèm]]。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שָׁרֶשׁの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、8329番。
+
+## Source
+
+8329 · שָׁרֶשׁ

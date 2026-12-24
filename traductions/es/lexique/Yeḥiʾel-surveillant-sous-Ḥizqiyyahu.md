@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios.
 
 ## El primero de los vigilantes
 
-Yəḥīʾél es el primer nombrado de los diez hombres que vigilan los almacenes del Templo (*2 Crónicas* 31:13). Un [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]] descendiente de Hémān ayudó a purificar la casa, al principio del mismo reinado (*2 Crónicas* 29:14). Quizá es él, pero el nombre es frecuente y el versículo no da ningún padre. Su trabajo depende de [[Konanyahu|Kōnanyāhū]], el jefe de los almacenes.
+Yəḥīʾél es el primer nombrado de los diez hombres que vigilan los almacenes del Templo (*2 Crónicas* 31:13). Un [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]] descendiente de [[Heman-le-chanteur|Hémān]] ayudó a purificar la casa, al principio del mismo reinado (*2 Crónicas* 29:14). Quizá es él, pero el nombre es frecuente y el versículo no da ningún padre. Su trabajo depende de [[Konanyahu|Kōnanyāhū]], el jefe de los almacenes.
 
 ## El mismo nombre
 

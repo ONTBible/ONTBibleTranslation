@@ -8,7 +8,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Hōthīř* / הוֹתִיר) means “abundance”, what you have beyond what you need.
 

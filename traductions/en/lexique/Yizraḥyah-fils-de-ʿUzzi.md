@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yizřaḥyāh* / יִזְרַחְיָה). The name means “Yāh will rise” or “Yāh will shine”, with the verb that is used for the sunrise. Yāh is a short form of **YHWH**.
 
 ## The only named son of ʿUzzī
 
-The verse begins with “*the sons of ʿUzzī*”, in the plural, and gives only one name: Yizřaḥyāh (*1 Chronicles* 7:3). It is through him that the family continues. He has four sons, and the text speaks of five leaders. Yizřaḥyāh is probably the fifth, counted with his children. They are of the tribe of Yissākhāř.
+The verse begins with “*the sons of [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]*”, in the plural, and gives only one name: Yizřaḥyāh (*1 Chronicles* 7:3). It is through him that the family continues. He has four sons, and the text speaks of five leaders. Yizřaḥyāh is probably the fifth, counted with his children. They are of the tribe of [[Yissakhar|Yissākhāř]].
 
 ## See also
 

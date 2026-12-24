@@ -13,11 +13,11 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Nəvūkhadnèʾtstsař* / נְבוּכַדְנֶאצַּר) — un nombre de [[Bāvèl]], no un nombre hebreo. El acadio dice *Nabû-kudurri-uṣur*: «Nabû, protege…». La palabra del medio se discute — *kudurru* es ==el heredero== para unos, ==el mojón== que marca un dominio para otros. El mismo signo cuneiforme servía para escribir las dos palabras. El nombre, en todo caso, es ==una oración dirigida a un dios==.
+(*Nəvūkhadnèʾtstsař* / נְבוּכַדְנֶאצַּר) — un nombre de [[Bāvèl]], no un nombre hebreo. El acadio dice *Nabû-kudurri-uṣur*: «[[Nevo-dieu-de-Bavel|Nabû]], protege…». La palabra del medio se discute — *kudurru* es ==el heredero== para unos, ==el mojón== que marca un dominio para otros. El mismo signo cuneiforme servía para escribir las dos palabras. El nombre, en todo caso, es ==una oración dirigida a un dios==.
 
-Nabû es el dios de la escritura, y el hebreo lo conoce con el nombre de *Nəvō*. Isaías 46:1 lo muestra encorvado, llevado a lomos de animales cansados: ==el dios a quien el nombre pide auxilio se ha vuelto una carga==.
+[[Nevo-dieu-de-Bavel|Nabû]] es el dios de la escritura, y el hebreo lo conoce con el nombre de [[Nevo-dieu-de-Bavel|Nəvō]]. Isaías 46:1 lo muestra encorvado, llevado a lomos de animales cansados: ==el dios a quien el nombre pide auxilio se ha vuelto una carga==.
 
 El hebreo escribe el nombre de dos maneras. Ezequiel pone siempre una *ř* en lugar de la segunda *n*: *Nəvūkhadřèʾttsař*, más cercano al acadio. Jeremías lo hace veintinueve veces de treinta y siete, y pasa a la *n* en algunos capítulos, del 27 al 29. Los otros libros dicen siempre *n*.
 
@@ -35,7 +35,7 @@ El corpus le lleva incluso las cuentas. Su ejército se desgasta contra [[Tsoř]
 
 Los primeros capítulos de Daniel lo siguen. Se lleva los **kélīm** de la casa a la casa de su dios (Daniel 1:2). Sueña con una estatua, luego levanta una de oro, y arroja al horno a los que no se inclinan.
 
-Después el libro hace algo extraño: le ==da la palabra==. El capítulo 4 se abre y se cierra con su propia voz — una carta del rey «*a todos los pueblos*». Se pasea por lo alto de su palacio, mira la ciudad y dice: «*¿no es esta Bāvèl la grande, que yo he construido?*» La palabra está todavía en su boca cuando es expulsado de entre los hombres, y come hierba como los bueyes, durante siete tiempos.
+Después el libro hace algo extraño: le ==da la palabra==. El capítulo 4 se abre y se cierra con su propia voz — una carta del rey «*a todos los pueblos*». Se pasea por lo alto de su palacio, mira la ciudad y dice: «*¿no es esta [[Bavel|Bāvèl]] la grande, que yo he construido?*» La palabra está todavía en su boca cuando es expulsado de entre los hombres, y come hierba como los bueyes, durante siete tiempos.
 
 Al final, ==levanta los ojos hacia los **shāmayim**, y la inteligencia vuelve a él==. Es él quien lo cuenta (Daniel 4).
 

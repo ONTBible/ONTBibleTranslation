@@ -7,15 +7,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Qōlāyāh* / קוֹלָיָה) means “voice of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The voice and the lie
 
-His son [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] is in Bāvèl and speaks to the exiles in the name of **YHWH**. [[Yirmeyahu|Yiřməyāhū]] accuses him of lying (*Jeremiah* 29:21). The father is called “voice of Yāh”, and the son puts in **YHWH**'s mouth words he did not say.
+His son [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] is in [[Bavel|Bāvèl]] and speaks to the exiles in the name of **YHWH**. [[Yirmeyahu|Yiřməyāhū]] accuses him of lying (*Jeremiah* 29:21). The father is called “voice of Yāh”, and the son puts in **YHWH**'s mouth words he did not say.
 
-The text does not point out this contrast. Nor does it say if Qōlāyāh was in Bāvèl with his son.
+The text does not point out this contrast. Nor does it say if Qōlāyāh was in [[Bavel|Bāvèl]] with his son.
 
 ## See also
 

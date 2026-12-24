@@ -1,0 +1,29 @@
+# Tèlèm
+
+## 発音
+
+*TE-lem* — *TE*を強く発音します。
+
+- *m*：はっきり聞こえます。「エ」と言ってから、唇を閉じて*m*で止めます。後ろに「ウ」はつけません。
+
+## **Shém**（名）
+
+(*Tèlèm* / טֶלֶם)。この名の意味は分かっていません。
+
+## 一人の人、一つの町
+
+Tèlèmは、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の時代に、[[Yerushalayim|Yəřūshālayim]]の聖所の門を守っています。よその国の女性と結婚していて、その名は、ほかの二人の門番、[[Shallum-portier-marie-à-une-etrangere|Shallum]]と[[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]]の間に記されています（*エズラ記* 10:24）。
+
+聖書の中に、この名の人はほかにいません。けれども、[[Yehudah|Yəhūdāh]]の地の南にある町の名でもあります（*ヨシュア記* 15:24）。つながりがあるのかどうか、本文は語っていません。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、טֶלֶםの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、2928番。
+
+## Source
+
+— · טֶלֶם
+
+2928番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。

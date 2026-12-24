@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂdāyāhū* / עֲדָיָהוּ) significa «**YHWH** se ha adornado», como quien se pone una joya o un hermoso vestido.
 
 ## El padre de uno de los cinco jefes
 
-ʿĂthalyāhū ha tomado el poder en Yəřūshālayim y ha hecho matar a la familia real. Un niño pequeño, Yōʾāsh, fue salvado y escondido en el Templo durante seis años. El séptimo año, el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] decide mostrárselo al pueblo.
+[[ʿAtalyah|ʿĂthalyāhū]] ha tomado el poder en [[Yerushalayim|Yəřūshālayim]] y ha hecho matar a la familia real. Un niño pequeño, [[Yoʾash|Yōʾāsh]], fue salvado y escondido en el Templo durante seis años. El séptimo año, el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] decide mostrárselo al pueblo.
 
 Primero se pone de acuerdo con cinco jefes de cien soldados. Uno de ellos es [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]], el hijo de ʿĂdāyāhū (*2 Crónicas* 23:1). El libro nombra a los cinco hombres con sus padres. El propio ʿĂdāyāhū no aparece en la acción.
 

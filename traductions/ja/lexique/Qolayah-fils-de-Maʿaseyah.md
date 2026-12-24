@@ -1,0 +1,40 @@
+# Qōlāyāh、Maʿăséyāhの息子
+
+## 発音
+
+*qo-la-YA* — *YA*を強く発音します。
+
+- *q*：口のいちばん奥、のどひこ（口蓋垂）のところで出す*k*です。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Qōlāyāh* / קוֹלָיָה)は「Yāhの声」という意味です。*Yāh*は**YHWH**の短い形です。
+
+## Sallūʾの四代前の先祖
+
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代、[[Binyamin|Binyāmin]]の男928人が[[Yerushalayim|Yəřūshālayim]]に住んでいます（*ネヘミヤ記* 11:8）。最初に名が挙がるのは[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]です。その家系をさかのぼると、四番目にQōlāyāhがいます（*ネヘミヤ記* 11:7）。[[Bavel|Bāvèl]]への捕囚の前か、その間に生きた人のはずです。年代は何も示されていません。[[Qolayah-pere-d-ʾAḥʾav|もう一人のQōlāyāh]]は、捕囚にいた男の父として、[[Yirmeyahu|Yiřməyāhū]]が名を挙げています（*エレミヤ書* 29:21）。
+
+## あわせて読む
+
+家：父[[Maʿaseyah-fils-d-ʾItiʾel|Maʿăséyāh]]。
+
+息子：[[Pedayah-fils-de-Qolayah|Pədāyāh]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh、ʾAḥʾāvの父]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、קוֹלָיָהの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · קוֹלָיָה
+
+この名を持つ人は何人もいます。6964番は、その全員に共通の番号です。

@@ -7,13 +7,13 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Hōd* / הוֹד). The name means “splendor”.
 
 ## Three letters
 
-Hōd is the seventh of the eleven sons of [[Tsofaḥ|Tsōfaḥ]], in the tribe of ʾĀshéř (*1 Chronicles* 7:37). His name is written with three letters. It is the word a psalm uses to say how **YHWH** is clothed: “*In splendor and brightness you have dressed yourself*” (*Psalms* 104:1). It is found inside other names, such as ʿAmmīhūd or ʾĪshəhōd. Alone, it serves as a name only for this man.
+Hōd is the seventh of the eleven sons of [[Tsofaḥ|Tsōfaḥ]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:37). His name is written with three letters. It is the word a psalm uses to say how **YHWH** is clothed: “*In splendor and brightness you have dressed yourself*” (*Psalms* 104:1). It is found inside other names, such as ʿAmmīhūd or [[ʾIshehod|ʾĪshəhōd]]. Alone, it serves as a name only for this man.
 
 ## See also
 

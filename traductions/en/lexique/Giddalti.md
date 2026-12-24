@@ -7,7 +7,7 @@
 - *g*: always hard, as in “garden”.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Giddaltī* / גִּדַּלְתִּי) means “I have made great”. We understand: I have told the greatness of God.
 

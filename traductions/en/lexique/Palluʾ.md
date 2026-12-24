@@ -8,19 +8,19 @@
 - *ʾ*: written, but not heard here.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Pallūʾ* / פַּלּוּא). We do not know what this name means.
 
 ## The second son of the eldest
 
-Pallūʾ is the second of the four sons of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. He goes down to Mitsřayim with his grandfather Yaʿăqov (*Genesis* 46:9). His family becomes a clan (*Numbers* 26:5). He is the only one of the four brothers whose descendants this passage follows, and what it tells is terrible.
+Pallūʾ is the second of the four sons of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. He goes down to [[Mitsrayim|Mitsřayim]] with his grandfather [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genesis* 46:9). His family becomes a clan (*Numbers* 26:5). He is the only one of the four brothers whose descendants this passage follows, and what it tells is terrible.
 
 ## The earth that opens
 
-“*The sons of Pallūʾ: ʾĔlīʾāv*” (*Numbers* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] has three sons: Nəmūʾél, Dāthān and ʾĂvīřām. In the desert, the last two rise up against Moshèh and ʾAhăřon, with Qořaḥ's group.
+“*The sons of Pallūʾ: [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]]*” (*Numbers* 26:8). [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]] has three sons: [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]]. In the desert, the last two rise up against [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]], with [[Qoraḥ|Qořaḥ]]'s group.
 
-==“*The earth opened its mouth and swallowed them*”== (*Numbers* 26:10). The book had already told the scene earlier, in chapter 16. There, it said only that these men were sons of ʾĔlīʾāv, of the tribe of Řəʾūvén. It is the list of clans that lets us go back as far as Pallūʾ.
+==“*The earth opened its mouth and swallowed them*”== (*Numbers* 26:10). The book had already told the scene earlier, in chapter 16. There, it said only that these men were sons of [[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], of the tribe of [[Reʾuven|Řəʾūvén]]. It is the list of clans that lets us go back as far as Pallūʾ.
 
 ## See also
 

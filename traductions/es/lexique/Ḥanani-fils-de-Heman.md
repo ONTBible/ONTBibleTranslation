@@ -6,13 +6,13 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Ḥănānī* / חֲנָנִי) viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## Dos hermanos, casi el mismo nombre
 
-En la lista de los hijos de [[Heman-le-chanteur|Hémān]], Ḥănānī sigue a [[Ḥananyah-fils-de-Heman|Ḥănanyāh]]. Sus nombres vienen del mismo verbo. El de su hermano dice además quién se inclina: Yāh, es decir, **YHWH** (*1 Crónicas* 25:4). El sorteo los mantiene casi vecinos. Ḥănanyāh tiene el decimosexto turno de canto, y Ḥănānī el decimoctavo (*1 Crónicas* 25:25). Entre ellos pasa otro de sus hermanos.
+En la lista de los hijos de [[Heman-le-chanteur|Hémān]], Ḥănānī sigue a [[Ḥananyah-fils-de-Heman|Ḥănanyāh]]. Sus nombres vienen del mismo verbo. El de su hermano dice además quién se inclina: Yāh, es decir, **YHWH** (*1 Crónicas* 25:4). El sorteo los mantiene casi vecinos. [[Ḥananyah-fils-de-Heman|Ḥănanyāh]] tiene el decimosexto turno de canto, y Ḥănānī el decimoctavo (*1 Crónicas* 25:25). Entre ellos pasa otro de sus hermanos.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĪřū* / עִירוּ). No se sabe exactamente qué significa este nombre.
 
 ## El primer hijo de Kālév
 
-[[Kalev|Kālév]], hijo de Yəfunnèh, recibió Ḥèvřōn para él y sus descendientes, porque había seguido a **YHWH** hasta el final (*Josué* 14:14). *1 Crónicas* 4:15 nombra a tres de sus hijos, y ʿĪřū viene a la cabeza. Es, pues, de los que heredaron esa montaña. Su hermana ʿAkhsāh tiene todo un relato. Él solo tiene esta línea.
+[[Kalev|Kālév]], hijo de [[Yefunneh-pere-de-Kalev|Yəfunnèh]], recibió [[Ḥevron|Ḥèvřōn]] para él y sus descendientes, porque había seguido a **YHWH** hasta el final (*Josué* 14:14). *1 Crónicas* 4:15 nombra a tres de sus hijos, y ʿĪřū viene a la cabeza. Es, pues, de los que heredaron esa montaña. Su hermana [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] tiene todo un relato. Él solo tiene esta línea.
 
 ## Ver también
 

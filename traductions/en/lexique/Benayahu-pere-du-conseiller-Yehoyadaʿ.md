@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ) means “Yāhū has built”. *Yāhū* is a short form of **YHWH**.
 
 ## A question of names
 
-The most famous Bənāyāhū is a [[Benayahu-fils-de-Yehoyadaʿ|fighter of Dāwid]], “son of Yəhōyādāʿ”. Here, it is the reverse. The counselor [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] is called “*son of Bənāyāhū*” (*1 Chronicles* 27:34). Two explanations are possible. The fighter may have had a son, and given him the name of his own father. Or else the two names were swapped by mistake when the text was copied. We cannot decide.
+The most famous Bənāyāhū is a [[Benayahu-fils-de-Yehoyadaʿ|fighter of Dāwid]], “son of [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]”. Here, it is the reverse. The counselor [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] is called “*son of Bənāyāhū*” (*1 Chronicles* 27:34). Two explanations are possible. The fighter may have had a son, and given him the name of his own father. Or else the two names were swapped by mistake when the text was copied. We cannot decide.
 
 ## See also
 

@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) means “Yāhū has taken into account”. Yāhū is a short form of **YHWH**.
 
 ## Five thousand animals
 
-Ḥăshavyāhū is one of the six leaders of the Ləwiyyim who give animals for the feast of *pèsaḥ*. ==They offer five thousand sheep and goats, and five hundred cattle== (*2 Chronicles* 35:9). That is almost twice as many as the leaders of the Temple. These animals are for the Ləwiyyim, who will have much to do that day: they take off the skins, roast the meat and run to carry it to all the people (*2 Chronicles* 35:11-13).
+Ḥăshavyāhū is one of the six leaders of the [[Lewi|Ləwiyyim]] who give animals for the feast of *pèsaḥ*. ==They offer five thousand sheep and goats, and five hundred cattle== (*2 Chronicles* 35:9). That is almost twice as many as the leaders of the Temple. These animals are for the [[Lewi|Ləwiyyim]], who will have much to do that day: they take off the skins, roast the meat and run to carry it to all the people (*2 Chronicles* 35:11-13).
 
 ## The same name
 

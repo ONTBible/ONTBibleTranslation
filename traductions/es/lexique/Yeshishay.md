@@ -7,7 +7,7 @@
 - *ye*: una *e* brevísima, casi comida. La *y*, suave, como la *i* de «bien».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yəshīshay* / יְשִׁישַׁי). El nombre viene de *yāshīsh*, «anciano», un hombre de edad avanzada.
 
@@ -15,7 +15,7 @@
 
 Dar este nombre a un recién nacido no deja de sorprender. Quizá sus padres le deseaban una larga vida. El texto no explica nada.
 
-Yəshīshay es de la tribu de Gād, al oriente del Yařdén. Es el padre de [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] y uno de los siete antepasados nombrados de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Crónicas* 5:14). Es el único de la Biblia que se llama así.
+Yəshīshay es de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], al oriente del [[Yarden|Yařdén]]. Es el padre de [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]] y uno de los siete antepasados nombrados de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Crónicas* 5:14). Es el único de la Biblia que se llama así.
 
 ## Ver también
 

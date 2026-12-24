@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
 
 ## Una trompeta sobre la muralla
 
-El primer cortejo camina en lo alto del muro. Lo siguen hijos de **kohănīm** «*con trompetas*», y Zəkhařyāh es el primer nombre de ellos (*Nehemías* 12:35). Con él van ocho músicos con los instrumentos de Dāwid.
+El primer cortejo camina en lo alto del muro. Lo siguen hijos de **kohănīm** «*con trompetas*», y Zəkhařyāh es el primer nombre de ellos (*Nehemías* 12:35). Con él van ocho músicos con los instrumentos de [[Dawid|Dāwid]].
 
-Se dan sus antepasados a lo largo de seis generaciones, hasta [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Es sorprendente, porque los hijos de ʾĀsāf son cantores y no **kohănīm**. Quizá haya que entender que caminaba detrás de las trompetas, a la cabeza de los músicos. En la casa de Dios, un [[Zekharyah-joueur-de-trompette-à-la-fête|segundo Zəkhařyāh]] tocará a su vez (*Nehemías* 12:41).
+Se dan sus antepasados a lo largo de seis generaciones, hasta [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. Es sorprendente, porque los hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] son cantores y no **kohănīm**. Quizá haya que entender que caminaba detrás de las trompetas, a la cabeza de los músicos. En la casa de Dios, un [[Zekharyah-joueur-de-trompette-à-la-fête|segundo Zəkhařyāh]] tocará a su vez (*Nehemías* 12:41).
 
 ## Ver también
 

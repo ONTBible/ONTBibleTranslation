@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*ʿĂřād* / עֲרָד). No se sabe qué significa este nombre. Es también el de una ciudad, en el Nègèv, en el extremo mediodía del país.
+(*ʿĂřād* / עֲרָד). No se sabe qué significa este nombre. Es también el de una ciudad, en el [[Négev|Nègèv]], en el extremo mediodía del país.
 
 ## Un hombre que lleva un nombre de ciudad
 
-Cuando Yisřāʾél llegaba del desierto, el rey de la ciudad de ʿĂřād lo atacó e hizo prisioneros (*Números* 21:1). Siglos más tarde, un hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] lleva ese nombre. Es el quinto de nueve hermanos, en la tribu de Binyāmin (*1 Crónicas* 8:15). Nada dice que su familia tuviera un vínculo con esa ciudad. Es el único hombre de la Biblia que se llama así.
+Cuando [[Yisraʾel|Yisřāʾél]] llegaba del desierto, el rey de la ciudad de ʿĂřād lo atacó e hizo prisioneros (*Números* 21:1). Siglos más tarde, un hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] lleva ese nombre. Es el quinto de nueve hermanos, en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:15). Nada dice que su familia tuviera un vínculo con esa ciudad. Es el único hombre de la Biblia que se llama así.
 
 ## Ver también
 

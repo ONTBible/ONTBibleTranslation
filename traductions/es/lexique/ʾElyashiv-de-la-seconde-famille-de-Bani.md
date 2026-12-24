@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «Dios restablece», Dios vuelve a poner en su lugar.
 
 ## Otro ʾÈlyāshīv en el mismo capítulo
 
-Antes de la investigación, ʿÈzřāʾ se retira a la sala de Yəhōḥānān, hijo de un [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]. Allí no come ni bebe, tan de luto está (*Esdras* 10:6). El ʾÈlyāshīv de esta ficha es otro hombre. Es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], el noveno de los que se casaron con extranjeras (*Esdras* 10:36). A otros dos del mismo nombre se los señala como a él: un [[ʾElyashiv-chanteur-marie-à-une-etrangere|cantor]], y un hombre de [[ʾElyashiv-de-la-famille-de-Zattuʾ|Zattūʾ]].
+Antes de la investigación, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se retira a la sala de [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], hijo de un [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]. Allí no come ni bebe, tan de luto está (*Esdras* 10:6). El ʾÈlyāshīv de esta ficha es otro hombre. Es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], el noveno de los que se casaron con extranjeras (*Esdras* 10:36). A otros dos del mismo nombre se los señala como a él: un [[ʾElyashiv-chanteur-marie-à-une-etrangere|cantor]], y un hombre de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]].
 
 ## El mismo nombre
 

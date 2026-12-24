@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīḥořèf* / אֱלִיחֹרֶף). The name may mean “**ʾÉl** of autumn”. **ʾÉl** is a name of God, and *ḥořèf* is the cold season.
 
 ## The king's scribe
 
-ʾĔlīḥořèf and his brother [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] are Shəlomoh's two scribes (*1 Kings* 4:3). Dāwid had only one. The kingdom had grown, and there was probably more to write.
+ʾĔlīḥořèf and his brother [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] are [[Shelomoh|Shəlomoh]]'s two scribes (*1 Kings* 4:3). [[Dawid|Dāwid]] had only one. The kingdom had grown, and there was probably more to write.
 
-They are “*sons of Shīshāʾ*”. It is probably another name of [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], Dāwid's scribe. The verse names beside them [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], in charge of keeping the memory of the king's affairs. He had already served under Dāwid.
+They are “*sons of [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*”. It is probably another name of [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], [[Dawid|Dāwid]]'s scribe. The verse names beside them [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], in charge of keeping the memory of the king's affairs. He had already served under [[Dawid|Dāwid]].
 
 ## See also
 

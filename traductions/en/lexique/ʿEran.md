@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿÉřān* / עֵרָן). We do not know what this name means.
 
@@ -16,7 +16,7 @@
 
 In the count of the tribes, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] has three sons, so three families. The list adds a fourth, in the next generation: that of ʿÉřān, son of [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]] (*Numbers* 26:36).
 
-ʿÉřān is the great-grandson of [[Yosef-fils-de-Yaʿaqov|Yōséf]]. He is named only in this verse. *1 Chronicles* 7:20, which also lists the descendants of Shūthèlaḥ, does not speak of him.
+ʿÉřān is the great-grandson of [[Yosef-fils-de-Yaʿaqov|Yōséf]]. He is named only in this verse. *1 Chronicles* 7:20, which also lists the descendants of [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], does not speak of him.
 
 ## See also
 

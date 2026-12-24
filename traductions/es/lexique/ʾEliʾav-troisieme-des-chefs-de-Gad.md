@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾāv* / אֱלִיאָב) significa «Dios es padre».
 
 ## Caras de león
 
-Dāwid se esconde en el desierto, en un refugio de difícil acceso. Unos hombres de Gād vienen a él, con el escudo grande y la lanza. El texto los describe: «*sus rostros son rostros de león*». En las montañas, son rápidos como gacelas (*1 Crónicas* 12:9 (12:8)).
+[[Dawid|Dāwid]] se esconde en el desierto, en un refugio de difícil acceso. Unos hombres de [[Gad-fils-de-Yaʿaqov|Gād]] vienen a él, con el escudo grande y la lanza. El texto los describe: «*sus rostros son rostros de león*». En las montañas, son rápidos como gacelas (*1 Crónicas* 12:9 (12:8)).
 
-Se nombra a once jefes, cada uno con un número. ʾĔlīʾāv es «*el tercero*» (*1 Crónicas* 12:10 (12:9)). El hermano mayor de Dāwid también se llamaba [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. Aquel se había enojado con él (*1 Samuel* 17:28).
+Se nombra a once jefes, cada uno con un número. ʾĔlīʾāv es «*el tercero*» (*1 Crónicas* 12:10 (12:9)). El hermano mayor de [[Dawid|Dāwid]] también se llamaba [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. Aquel se había enojado con él (*1 Samuel* 17:28).
 
 ## El mismo nombre
 

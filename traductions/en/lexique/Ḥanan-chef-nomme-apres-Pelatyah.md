@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
 
 ## Three Ḥānāns on one document
 
-Ḥānān is written three times among those who seal the pledge. [[Ḥanan-qui-explique-la-torah|The first]] is a man of Léwī (*Nehemiah* 10:11 (10:10)). The other two are leaders of the people. This one is between [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]] and [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]] (*Nehemiah* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|The other]] comes four verses further on.
+Ḥānān is written three times among those who seal the pledge. [[Ḥanan-qui-explique-la-torah|The first]] is a man of [[Lewi|Léwī]] (*Nehemiah* 10:11 (10:10)). The other two are leaders of the people. This one is between [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]] and [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]] (*Nehemiah* 10:23 (10:22)). [[Ḥanan-qui-signe-avant-ʿAnan|The other]] comes four verses further on.
 
 We know neither whose son he is, nor which family he leads.
 

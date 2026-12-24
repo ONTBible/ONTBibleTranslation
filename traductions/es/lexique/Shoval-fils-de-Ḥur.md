@@ -7,21 +7,21 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Shōvāl* / שׁוֹבָל). No se sabe con certeza qué significa este nombre.
 
 ## El padre de Qiřyath Yəʿāřīm
 
-[[Ḥur-de-Yehudah|Ḥūř]], hijo de Kālév y de [[ʾEfratah|ʾÈfřāthāh]], tiene tres hijos nombrados aquí. A cada uno se lo llama padre de una ciudad. [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] lo es de Béth Lèḥèm. Shōvāl lo es de Qiřyath Yəʿāřīm (*1 Crónicas* 2:50-51). Es su antepasado o su fundador. El nombre significa «la ciudad de los bosques».
+[[Ḥur-de-Yehudah|Ḥūř]], hijo de [[Kalev-fils-de-Ḥetsron|Kālév]] y de [[ʾEfratah|ʾÈfřāthāh]], tiene tres hijos nombrados aquí. A cada uno se lo llama padre de una ciudad. [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] lo es de [[Beit-Leḥem|Béth Lèḥèm]]. Shōvāl lo es de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Crónicas* 2:50-51). Es su antepasado o su fundador. El nombre significa «la ciudad de los bosques».
 
-En esa pequeña ciudad se guardó el arca de **YHWH**, después de volver de la tierra de los Pəlishtīm. Se quedó allí al menos veinte años (*1 Samuel* 7:1-2). Dāwid irá a buscarla para llevarla a Yəřūshālayim.
+En esa pequeña ciudad se guardó el arca de **YHWH**, después de volver de la tierra de los [[Pelishtim|Pəlishtīm]]. Se quedó allí al menos veinte años (*1 Samuel* 7:1-2). [[Dawid|Dāwid]] irá a buscarla para llevarla a [[Yerushalayim|Yəřūshālayim]].
 
 ## Familias que se extienden
 
-De Qiřyath Yəʿāřīm salen cuatro clanes, y luego la gente de Tsořʿāh y de ʾÈshtāʾol (*1 Crónicas* 2:53). Tsořʿāh es el pueblo de los padres de Shimshōn, el hombre de fuerza inmensa (*Jueces* 13:2).
+De [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] salen cuatro clanes, y luego la gente de [[Tsorʿah|Tsořʿāh]] y de [[ʾEshtaʾol|ʾÈshtāʾol]] (*1 Crónicas* 2:53). [[Tsorʿah|Tsořʿāh]] es el pueblo de los padres de [[Shimshon|Shimshōn]], el hombre de fuerza inmensa (*Jueces* 13:2).
 
-Más adelante, el libro coloca a Shōvāl entre los «*hijos de Yəhūdāh*» (*1 Crónicas* 4:1). En realidad es un descendiente lejano. En hebreo, «hijo» puede abarcar varias generaciones.
+Más adelante, el libro coloca a Shōvāl entre los «*hijos de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]*» (*1 Crónicas* 4:1). En realidad es un descendiente lejano. En hebreo, «hijo» puede abarcar varias generaciones.
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yishmaʿyāhū* / יִשְׁמַעְיָהוּ) means “**YHWH** hears”.
 
 ## The leader of Zəvūlun
 
-On the list of the tribes, [[Zevulun|Zəvūlun]] comes after Yissākhāř. The two are brothers, sons of Léʾāh. The leader of Zəvūlun is Yishmaʿyāhū, son of [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] (*1 Chronicles* 27:19). The father's name means “servant of Yāhū”, and the son's “**YHWH** hears”. So in this family, **YHWH** is named in each generation. A man from Givʿōn, with a very similar name, is one of Dāwid's fighters (*1 Chronicles* 12:4).
+On the list of the tribes, [[Zevulun|Zəvūlun]] comes after [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. The two are brothers, sons of [[Leʾah|Léʾāh]]. The leader of [[Zevulun|Zəvūlun]] is Yishmaʿyāhū, son of [[ʿOvadyahu-de-la-tribu-de-Zevulun|ʿOvadyāhū]] (*1 Chronicles* 27:19). The father's name means “servant of Yāhū”, and the son's “**YHWH** hears”. So in this family, **YHWH** is named in each generation. A man from [[Givʿon|Givʿōn]], with a very similar name, is one of [[Dawid|Dāwid]]'s fighters (*1 Chronicles* 12:4).
 
 ## See also
 

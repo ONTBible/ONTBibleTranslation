@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shimřī* / שִׁמְרִי) comes from the verb *shāmař*, “to guard”, to watch over something.
 
 ## Two sons at war
 
-Shimřī saw two sons leave, [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] and [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Both are counted among Dāwid's strong men (*1 Chronicles* 11:45).
+Shimřī saw two sons leave, [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] and [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. Both are counted among [[Dawid|Dāwid]]'s strong men (*1 Chronicles* 11:45).
 
-Of the man himself, we learn only his name and perhaps where he was from: the family is “Tītsī”, a word that no one can explain any more. A gatekeeper of the sanctuary is also called Shimřī (*1 Chronicles* 26:10). A guard named after the verb “to guard”: the name suits him well.
+Of the man himself, we learn only his name and perhaps where he was from: the family is “Tītsī”, a word that no one can explain any more. A gatekeeper of the sanctuary is also called [[Shimri-fils-de-Ḥosah|Shimřī]] (*1 Chronicles* 26:10). A guard named after the verb “to guard”: the name suits him well.
 
 ## See also
 

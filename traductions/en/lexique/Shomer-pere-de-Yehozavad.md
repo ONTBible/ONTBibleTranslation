@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shoméř* / שֹׁמֵר). The name means “guard”, the one who keeps watch.
 
@@ -15,7 +15,7 @@
 
 Shoméř is known only through [[Yehozavad-fils-de-Shomer|Yəhōzāvād]], one of the two servants who killed the **mèlèkh** [[Yoʾash|Yōʾāsh]]. The book of *Kings* calls him “son of Shoméř” (*2 Kings* 12:22 (12:21)). The name has a man's form, and people think of the father.
 
-*2 Chronicles* 24:26 tells of the same murder and says “*son of Shimřīth, the Mōʾāvīth*”. Shimřīth is a woman from Mōʾāv, and her name comes from the same verb, “to guard”. The two books may be naming two different parents. It may also be a single person, whose name was written in two ways.
+*2 Chronicles* 24:26 tells of the same murder and says “*son of [[Shimrit|Shimřīth]], the [[Moʾav|Mōʾāvīth]]*”. [[Shimrit|Shimřīth]] is a woman from [[Moʾav|Mōʾāv]], and her name comes from the same verb, “to guard”. The two books may be naming two different parents. It may also be a single person, whose name was written in two ways.
 
 ## See also
 

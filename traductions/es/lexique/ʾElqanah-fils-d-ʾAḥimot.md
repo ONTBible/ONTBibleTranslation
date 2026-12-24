@@ -8,15 +8,15 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). El nombre significa «**ʾÉl** ha creado», o «**ʾÉl** ha adquirido». El verbo hebreo tiene los dos sentidos.
 
 ## Un versículo difícil
 
-Esta es la frase donde aparece, palabra por palabra: «*ʾÈlqānāh, hijo de ʾÈlqānāh, Tsōfay su hijo*» (*1 Crónicas* 6:11 (6:26)). La lectura sigue siendo discutida. El nombre está escrito dos veces seguidas, y no se ve bien quién es el padre de quién.
+Esta es la frase donde aparece, palabra por palabra: «*ʾÈlqānāh, hijo de ʾÈlqānāh, [[Tsuf|Tsōfay]] su hijo*» (*1 Crónicas* 6:11 (6:26)). La lectura sigue siendo discutida. El nombre está escrito dos veces seguidas, y no se ve bien quién es el padre de quién.
 
-La otra lista es más clara. Allí este ʾÈlqānāh es el hijo de Maḥath, quizá el mismo que [[ʾAḥimot|ʾĂḥīmōth]], y el padre de [[Tsuf|Tsūf]] (*1 Crónicas* 6:20 (6:35)). Tsūf es un antepasado de Shəmūʾél.
+La otra lista es más clara. Allí este ʾÈlqānāh es el hijo de Maḥath, quizá el mismo que [[ʾAḥimot|ʾĂḥīmōth]], y el padre de [[Tsuf|Tsūf]] (*1 Crónicas* 6:20 (6:35)). [[Tsuf|Tsūf]] es un antepasado de [[Shemuʾel|Shəmūʾél]].
 
 ## Ver también
 

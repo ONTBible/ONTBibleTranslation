@@ -7,13 +7,13 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāh* / בְּנָיָה) means “Yāh has built”. Yāh is a short form of **YHWH**.
 
 ## One of the four Bənāyāh of the list
 
-Four men called Bənāyāh married foreign women, in four different families (*Ezra* 10:25, 30, 35 and 43). This one is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], one of the most numerous at the first return from Bāvèl: 2,812 men (*Ezra* 2:6). He is the third of the eight names of his line, after [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] and [[Kelal|Kəlāl]]. The Bible tells nothing else about him.
+Four men called Bənāyāh married foreign women, in four different families (*Ezra* 10:25, 30, 35 and 43). This one is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], one of the most numerous at the first return from [[Bavel|Bāvèl]]: 2,812 men (*Ezra* 2:6). He is the third of the eight names of his line, after [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] and [[Kelal|Kəlāl]]. The Bible tells nothing else about him.
 
 ## The same name
 

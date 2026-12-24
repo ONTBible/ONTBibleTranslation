@@ -7,19 +7,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Zèřaḥ* / זֶרַח). The name means “rising”, as we speak of the rising of the sun. The word tells the moment when the light appears.
 
 ## Two cousins with the same name
 
-[[ʾEdom|ʿÉsāw]] and Yaʿăqov are twins. On both sides, a grandson is called Zèřaḥ. On Yaʿăqov's side, the best known is [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], the son of Yəhūdāh. On ʿÉsāw's side, it is this one, the second son of [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genesis* 36:13).
+[[ʿEsaw|ʿÉsāw]] and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] are twins. On both sides, a grandson is called Zèřaḥ. On [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s side, the best known is [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], the son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. On [[ʿEsaw|ʿÉsāw]]'s side, it is this one, the second son of [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genesis* 36:13).
 
-He becomes *ʾallūf*, a clan chief, in the country of ʾĔdōm (*Genesis* 36:17). *1 Chronicles* 1:37 names him again between [[Naḥat-fils-de-Reʿuʾel|Naḥath]] and [[Shammah-fils-de-Reʿuʾel|Shammāh]].
+He becomes *ʾallūf*, a clan chief, in the country of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:17). *1 Chronicles* 1:37 names him again between [[Naḥat-fils-de-Reʿuʾel|Naḥath]] and [[Shammah-fils-de-Reʿuʾel|Shammāh]].
 
 ## The father of a mèlèkh?
 
-Further down in the same chapter, a **mèlèkh**, a king of ʾĔdōm, is called Yōvāv, “*son of Zèřaḥ, from Botsřāh*” (*Genesis* 36:33). This [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] is perhaps the same man, or someone of his clan. The text does not make the connection.
+Further down in the same chapter, a **mèlèkh**, a king of [[ʾEdom|ʾĔdōm]], is called [[Yovav-fils-de-Zeraḥ|Yōvāv]], “*son of [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], from [[Botsrah|Botsřāh]]*” (*Genesis* 36:33). This [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] is perhaps the same man, or someone of his clan. The text does not make the connection.
 
 ## See also
 

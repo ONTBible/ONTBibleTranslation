@@ -8,15 +8,15 @@
 - *ʾ*: written, but not heard here.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Sallūʾ* / סַלּוּא). We do not know for certain what this name means.
 
 ## The first of Binyāmin
 
-When Yəřūshālayim fills with people again, after the return from Bāvèl, the list first mentions people of Yəhūdāh, then those of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Sallūʾ opens this second group, with the names of his father [[Meshullam-fils-de-Hodawyah|Məshullām]] and his grandfather [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chronicles* 9:7).
+When [[Yerushalayim|Yəřūshālayim]] fills with people again, after the return from [[Bavel|Bāvèl]], the list first mentions people of [[Yehudah|Yəhūdāh]], then those of [[Binyamin|Binyāmin]]. Sallūʾ opens this second group, with the names of his father [[Meshullam-fils-de-Hodawyah|Məshullām]] and his grandfather [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] (*1 Chronicles* 9:7).
 
-In all, those of his tribe number 956 in the city (*1 Chronicles* 9:9). *Nehemiah* 11:7 also begins the group of Binyāmin with [[Salluʾ-descendant-de-Yoʿed|a Sallūʾ]], probably the same man.
+In all, those of his tribe number 956 in the city (*1 Chronicles* 9:9). *Nehemiah* 11:7 also begins the group of [[Binyamin|Binyāmin]] with [[Salluʾ-descendant-de-Yoʿed|a Sallūʾ]], probably the same man.
 
 ## See also
 

@@ -4,15 +4,15 @@
 
 *SAHF* — a single syllable.
 
-## The shém
+## The **Shém**
 
 (*Saf* / סַף). In Hebrew, the word *saf* means a threshold, or a basin. We do not know whether the name comes from it.
 
 ## Killed in battle
 
-Saf is a warrior of the Pəlishtīm, of the descendants of [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]. He dies in a battle against Dāwid's men, struck by [[Sibbekhay|Sibbəkhay]] (*2 Samuel* 21:18).
+Saf is a warrior of the [[Pelishtim|Pəlishtīm]], of the descendants of [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]]. He dies in a battle against [[Dawid|Dāwid]]'s men, struck by [[Sibbekhay|Sibbəkhay]] (*2 Samuel* 21:18).
 
-The other story of this fight changes two details. The man is called *Sippay* there, and the fighting is at Gèzèř, not at Gōv (*1 Chronicles* 20:4). It adds that the Pəlishtīm were subdued.
+The other story of this fight changes two details. The man is called *Sippay* there, and the fighting is at [[Gezer|Gèzèř]], not at [[Gov|Gōv]] (*1 Chronicles* 20:4). It adds that the [[Pelishtim|Pəlishtīm]] were subdued.
 
 ## See also
 

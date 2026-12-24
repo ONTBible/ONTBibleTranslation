@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה) significa «Yāh se ha adornado», como quien se pone una joya. *Yāh* es una forma corta de **YHWH**.
 
 ## Un linaje corto y un linaje largo
 
-ʿĂdāyāh es un **kohén**. Se instala en Yəřūshālayim después de la vuelta de Bāvèl. Dos listas dan sus antepasados. La primera nombra a tres: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], Pashḥūř y Malkiyyāh (*1 Crónicas* 9:12). La segunda desliza tres nombres más entre Yəřoḥām y Pashḥūř (*Nehemías* 11:12). En hebreo, «hijo de» también puede significar «descendiente de». ʿĂdāyāh no vino solo: sus hermanos, jefes de familias, son 242 (*Nehemías* 11:13).
+ʿĂdāyāh es un **kohén**. Se instala en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]]. Dos listas dan sus antepasados. La primera nombra a tres: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] y [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1 Crónicas* 9:12). La segunda desliza tres nombres más entre [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] y [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*Nehemías* 11:12). En hebreo, «hijo de» también puede significar «descendiente de». ʿĂdāyāh no vino solo: sus hermanos, jefes de familias, son 242 (*Nehemías* 11:13).
 
 ## Ver también
 

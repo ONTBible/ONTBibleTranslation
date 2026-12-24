@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר), de **ʾÉl** y de *ʿézèř* (עֵזֶר), la ayuda. ==Mi **ʾÉl** es mi ayuda.== La Biblia explica ella misma este nombre, a propósito de otro hombre, un hijo de [[Mosheh|Moshèh]]: «*porque el **ʾĔlohīm** de mi padre vino en mi ayuda*» (*Éxodo* 18:4).
 
@@ -24,9 +24,9 @@ La respuesta cae en el versículo siguiente: «*ese no te heredará*». Vendrá 
 
 ## Una frase dañada
 
-Entre las dos cosas hay unas palabras que nadie sabe leer de verdad: *bèn mèshèq béthī hūʾ Dammèsèq ʾĔlīʿèzèř*. Más o menos: «*el hijo de… de mi casa es [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř*». La palabra *mèshèq* no se encuentra en ningún otro lugar.
+Entre las dos cosas hay unas palabras que nadie sabe leer de verdad: *bèn mèshèq béthī hūʾ [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř*. Más o menos: «*el hijo de… de mi casa es [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř*». La palabra *mèshèq* no se encuentra en ningún otro lugar.
 
-De él se ha hecho un administrador, venido de Damasco. ==Es una buena suposición, no lo que está escrito.== A menudo también se lo reconoce en el viejo servidor que sale a buscar una **ʾishshāh** para [[Yitsḥāq]], en el capítulo 24. Pero allí el relato lo llama solo «*el servidor*», y nunca da su nombre.
+Se ha hecho de él un administrador, venido de [[Dammeseq|Dammèsèq]]. ==Es una buena suposición, no lo que está escrito.== A menudo se lo reconoce también en el viejo servidor que parte a buscar una **ʾishshāh** para [[Yitsḥāq]], en el capítulo 24. Pero allí el relato lo llama solo «*el servidor*», y nunca da su nombre.
 
 ## Ver también
 

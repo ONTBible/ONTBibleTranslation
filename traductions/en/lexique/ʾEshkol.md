@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*ʾÈshkol* / אֶשְׁכֹּל), ==the cluster==. It is the ordinary word for a cluster of grapes.
 
 ## The ally
 
-[[ʾAvřām]] lives by the oaks of [[Mamřéʾ]], near [[Ḥèvřōn]]. He has neighbors there: [[Mamřéʾ]] the [[ʾĔmořī]], and his two brothers, [[ʾÈshkol]] and [[ʿĀnéř]]. All three are bound to him by a **bəřīth** (*Genesis* 14:13). When [[Lōt]] is carried off, they set out with him, and on the return he makes sure that they have their share (14:24).
+[[ʾAvřām]] lives by the oaks of [[Mamřéʾ]], near [[Ḥèvřōn]]. He has neighbors there: [[Mamřéʾ]] the [[ʾĔmořī]], and his two brothers, ʾÈshkol and [[ʿĀnéř]]. All three are bound to him by a **bəřīth** (*Genesis* 14:13). When [[Lōt]] is carried off, they set out with him, and on the return he makes sure that they have their share (14:24).
 
 ## The cluster
 

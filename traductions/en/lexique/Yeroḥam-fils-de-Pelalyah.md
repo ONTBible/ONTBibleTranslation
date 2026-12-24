@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). The name is a wish: “may someone have pity on him”, may he find tenderness.
 
 ## His father depends on the page
 
-In *1 Chronicles* 9:12, Yəřoḥām is “*son of Pashḥūř*”. In *Nehemiah* 11:12, he is “*son of Pəlalyāh*”, and [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] comes only three names further up. The first list has probably been shortened: it jumped from the father to a known ancestor.
+In *1 Chronicles* 9:12, Yəřoḥām is “*son of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]*”. In *Nehemiah* 11:12, he is “*son of [[Pelalyah|Pəlalyāh]]*”, and [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] comes only three names further up. The first list has probably been shortened: it jumped from the father to a known ancestor.
 
-His son [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is a **kohén** who settles at Yəřūshālayim, after the return from Bāvèl. Of Yəřoḥām himself, the Bible tells nothing.
+His son [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is a **kohén** who settles at [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]]. Of Yəřoḥām himself, the Bible tells nothing.
 
 ## See also
 

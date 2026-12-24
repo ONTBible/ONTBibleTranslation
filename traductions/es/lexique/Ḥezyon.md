@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥèzyōn* / חֶזְיוֹן). El nombre significa «visión».
 
 ## Un nombre en una presentación
 
-Ḥèzyōn solo aparece en el momento en que se presenta a su nieto. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de Yəhūdāh, envía plata y oro a [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], «*hijo de Tavřimmon, hijo de Ḥèzyōn, **mèlèkh** de ʾĂřām, que vivía en Dammèsèq*» (*1 Reyes* 15:18).
+Ḥèzyōn solo aparece en el momento en que se presenta a su nieto. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** de [[Yehudah|Yəhūdāh]], envía plata y oro a [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], «*hijo de [[Tavrimmon|Tavřimmon]], hijo de Ḥèzyōn, **mèlèkh** de [[ʾAram|ʾĂřām]], que vivía en [[Dammeseq|Dammèsèq]]*» (*1 Reyes* 15:18).
 
-Así se nombran tres generaciones de una vez. El texto no dice claramente si Ḥèzyōn también reinó. ʾĂřām es el país vecino de Yisřāʾél, al septentrión.
+Así se nombran tres generaciones de una vez. El texto no dice claramente si Ḥèzyōn también reinó. [[ʾAram|ʾĂřām]] es el país vecino de [[Yisraʾel|Yisřāʾél]], al septentrión.
 
 ## Ver también
 

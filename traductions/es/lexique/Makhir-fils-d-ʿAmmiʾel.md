@@ -7,21 +7,21 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Mākhīř* / מָכִיר). El nombre viene quizá del verbo *mākhař*, «vender».
 
 ## Aloja a un heredero
 
-Shāʾūl, el primer **mèlèkh**, murió en combate. Su nieto [[Mefivoshet|Məfīvoshèth]] era entonces un niño de cinco años. Su nodriza lo dejó caer al huir, y ya no puede caminar.
+[[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**, murió en combate. Su nieto [[Mefivoshet|Məfīvoshèth]] era entonces un niño de cinco años. Su nodriza lo dejó caer al huir, y ya no puede caminar.
 
-Cuando [[Dawid|Dāwid]] pregunta dónde está, [[Tsivaʾ|Tsīvāʾ]] responde: «*Está en casa de Mākhīř, hijo de ʿAmmīʾél, en Loʾ Dəvāř*» (*2 Samuel* 9:4). Mākhīř daba, pues, refugio en su casa a un descendiente del **mèlèkh** caído. Dāwid lo hace venir, no para matarlo, sino para sentarlo a su mesa.
+Cuando [[Dawid|Dāwid]] pregunta dónde está, [[Tsivaʾ|Tsīvāʾ]] responde: «*Está en casa de Mākhīř, hijo de [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾél]], en [[Lo-Devar|Lō Dəvāř]]*» (*2 Samuel* 9:4). Mākhīř daba, pues, refugio en su casa a un descendiente del **mèlèkh** caído. [[Dawid|Dāwid]] lo hace venir, no para matarlo, sino para sentarlo a su mesa.
 
 ## Alimenta a un fugitivo
 
-Más tarde es Dāwid quien huye, de su hijo ʾAvshālōm. Llega agotado a Maḥănāyim, al otro lado del Yařdén. Tres hombres de la región lo esperan: [[Shovi|Shovī]], Mākhīř y [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] (*2 Samuel* 17:27).
+Más tarde es [[Dawid|Dāwid]] quien huye, de su hijo [[ʾAvshalom|ʾAvshālōm]]. Llega agotado a [[Maḥanayim|Maḥănayim]], al otro lado del [[Yarden|Yařdén]]. Tres hombres de la región lo esperan: [[Shovi|Shovī]], Mākhīř y [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] (*2 Samuel* 17:27).
 
-Traen camas, palanganas, vajilla de barro. Traen también trigo, cebada, habas, lentejas, miel y ovejas. Porque, dicen, «*el pueblo tiene hambre, está cansado, tiene sed en el desierto*» (*2 Samuel* 17:29). ==Mākhīř socorrió, una tras otra, a la casa de Shāʾūl y a la de Dāwid.==
+Traen camas, palanganas, vajilla de barro. Traen también trigo, cebada, habas, lentejas, miel y ovejas. Porque, dicen, «*el pueblo tiene hambre, está cansado, tiene sed en el desierto*» (*2 Samuel* 17:29). ==Mākhīř socorrió, una tras otra, a la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]] y a la de [[Dawid|Dāwid]].==
 
 ## Ver también
 

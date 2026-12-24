@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
 ## A leader picked from the camp
 
-ʿÈzřāʾ needs messengers. He chooses them from among the people gathered with him at the departure from Bāvèl. Shəmaʿyāh is the third, after [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]] and [[ʾAriʾel-envoye-vers-ʾIddo|ʾĂřīʾél]] (*Ezra* 8:16).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] needs messengers. He chooses them from among the people gathered with him at the departure from [[Bavel|Bāvèl]]. Shəmaʿyāh is the third, after [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]] and [[ʾAriʾel-envoye-vers-ʾIddo|ʾĂřīʾél]] (*Ezra* 8:16).
 
-A [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] has in fact just been named among the family leaders of the journey (*Ezra* 8:13). He may be the one ʿÈzřāʾ sends. The verse gives neither his father nor his family.
+A [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] has in fact just been named among the family leaders of the journey (*Ezra* 8:13). He may be the one [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends. The verse gives neither his father nor his family.
 
 ## The same name
 

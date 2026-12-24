@@ -9,15 +9,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). No se sabe qué significa este nombre.
 
 ## Un descendiente de Dāwid
 
-Los dos primeros jefes que dejan Bāvèl con ʿÈzřāʾ son **kohănīm**. El tercero, Ḥattūsh, es de la familia de [[Dawid|Dāwid]], el **mèlèkh** (*Esdras* 8:2). Ya no se habla de trono: el país obedece al rey de Pāřas, y Ḥattūsh vuelve como los demás.
+Los dos primeros jefes que dejan [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] son **kohănīm**. El tercero, Ḥattūsh, es de la familia de [[Dawid|Dāwid]], el **mèlèkh** (*Esdras* 8:2). Ya no se habla de trono: el país obedece al rey de [[Paras|Pāřas]], y Ḥattūsh vuelve como los demás.
 
-La lista de los descendientes de Dāwid contiene también a un [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], de la familia de un tal Shəkhanyāh (*1 Crónicas* 3:22). Ahora bien, ese nombre de Shəkhanyāh viene justo después del de Ḥattūsh en el libro de *Esdras*. Es quizá el mismo hombre.
+La lista de los descendientes de [[Dawid|Dāwid]] contiene también a un [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], de la familia de un tal [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Crónicas* 3:22). Ahora bien, ese nombre de [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] viene justo después del de Ḥattūsh en el libro de *Esdras*. Es quizá el mismo hombre.
 
 ## El mismo nombre
 

@@ -1,0 +1,32 @@
+# Yaʿăzīʾél
+
+## 発音
+
+*ya-ʿa-zi-ʾEL* — *ʾEL*を強く発音します。
+
+- *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
+- *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
+
+## **Shém**（名）
+
+(*Yaʿăzīʾél* / יַעֲזִיאֵל)。この名の意味は分かっていません。終わりは**ʾÉl**、神の名の一つです。
+
+## 三つの節、三つのつづり
+
+この[[Lewi|Léwī]]の人は、[[Dawid|Dāwid]]の楽人です。名が毎回変わるので、隣に並ぶ人たちを手がかりに、節から節へとたどります。
+
+楽人が選ばれるとき、彼の名はYaʿăzīʾélです（*歴代誌上* 15:18）。二節あとでは、同じ二人、[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]と[[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]]のあいだに、ʿĂzīʾélとあります（*歴代誌上* 15:20）。次の章では、その場所にYəʿīʾélと書かれています（*歴代誌上* 16:5）。書き写した人が間違えたこともありえます。本当の名は、[[Lewi|Ləwiyyim]]のあいだに多いʿUzzīʾélだったのかもしれません。
+
+## 彼の仕事
+
+**YHWH**の箱が[[Yerushalayim|Yəřūshālayim]]へ上って行くあいだ、彼は竪琴を弾きます。その後、[[Dawid|Dāwid]]は彼を、天幕の中の箱の前で仕える楽人の一人として残します。5節のYəʿīʾélが彼だとすれば、彼はそこで[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]と[[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]]に次ぐ三番目の位置にいます。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は5回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יַעֲזִיאֵלの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3268番。
+
+## Source
+
+3268 · יַעֲזִיאֵל

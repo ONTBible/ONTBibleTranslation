@@ -7,15 +7,15 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāh* / בְּנָיָה). The name means “Yāh has built”. *Yāh* is a short form of **YHWH**.
 
 ## The last of the seven
 
-Bənāyāh closes a line of seven names, all leaders of the tribe of Shimʿōn (*1 Chronicles* 4:36). He is named after [[Yesimiʾel|Yəsīmiʾél]].
+Bənāyāh closes a line of seven names, all leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:36). He is named after [[Yesimiʾel|Yəsīmiʾél]].
 
-The text says of these men that they “*came by their names*”: each is registered, one by one, as leader of his clan (*1 Chronicles* 4:38). That is all we know of Bənāyāh. The name was common. The most famous to bear it is one of Dāwid's fighters, more than two centuries before him.
+The text says of these men that they “*came by their names*”: each is registered, one by one, as leader of his clan (*1 Chronicles* 4:38). That is all we know of Bənāyāh. The name was common. The most famous to bear it is one of [[Dawid|Dāwid]]'s fighters, more than two centuries before him.
 
 ## The same name
 

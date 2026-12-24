@@ -7,7 +7,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Detrás del griego hay una palabra hebrea corriente: *mattāth*, «el don», lo que se ofrece.
 
@@ -15,7 +15,7 @@
 
 Este es el padre de [[ʿEli-fils-de-Mattat|ʿÉlī]]. Es, pues, el abuelo de [[Yosef-epoux-de-Miryam|Yōséf]], si se sigue la lista de *Lucas* (*Lucas* 3:24).
 
-Cinco versículos más adelante, se lee exactamente el mismo par: un [[Mattat-pere-de-Ioreim|Mattāth]], hijo de un Léwī (*Lucas* 3:29). Los separan veintiocho generaciones. Son en verdad dos hombres, pero las dos parejas de nombres se parecen tanto que uno puede confundirlas al leer.
+Cinco versículos más adelante, se lee exactamente el mismo par: un [[Mattat-pere-de-Ioreim|Mattāth]], hijo de un [[Lewi-fils-de-Shimʿon|Léwī]] (*Lucas* 3:29). Los separan veintiocho generaciones. Son en verdad dos hombres, pero las dos parejas de nombres se parecen tanto que uno puede confundirlas al leer.
 
 ## Ver también
 

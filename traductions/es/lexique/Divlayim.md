@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Divlayim* / דִּבְלַיִם). No se sabe qué significa este nombre. Se parece a la palabra *dəvélāh*, la torta de higos prensados, pero nada prueba que venga de ella.
 
 ## El padre de la novia
 
-Divlayim es el padre de [[Gomer-fille-de-Divlayim|Gomèř]], la mujer con la que se casa [[Hosheaʿ|Hōshéaʿ]]. Su nombre solo está escrito una vez, en el momento del matrimonio: «*Fue y tomó a Gomèř, hija de Divlayim*» (*Oseas* 1:3).
+Divlayim es el padre de [[Gomer-fille-de-Divlayim|Gomèř]], la mujer con la que se casa [[Hosheaʿ|Hōshéaʿ]]. Su nombre solo está escrito una vez, en el momento del matrimonio: «*Fue y tomó a [[Gomer-fille-de-Divlayim|Gomèř]], hija de Divlayim*» (*Oseas* 1:3).
 
-Los hijos de ese matrimonio tendrán nombres cargados de sentido, que **YHWH** elige y explica. Para Gomèř y para su padre, el texto no explica nada.
+Los hijos de ese matrimonio tendrán nombres cargados de sentido, que **YHWH** elige y explica. Para [[Gomer-fille-de-Divlayim|Gomèř]] y para su padre, el texto no explica nada.
 
 ## Ver también
 

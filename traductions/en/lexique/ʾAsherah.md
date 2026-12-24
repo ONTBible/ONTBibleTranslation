@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂshéřāh* / אֲשֵׁרָה) — Asherah. The word refers to ==two things==, and the corpus uses both:
 
@@ -20,17 +20,17 @@ The meaning of the name is ==debated==. It is often linked to a root *ʾ-sh-r*, 
 
 ## What the corpus does with it
 
-==It is mostly wood that the corpus makes of it.== The Torah says it in one sentence: “*You shall not plant for yourself an* ʾăshéřāh, *any tree, beside the altar of* **YHWH**” (Deuteronomy 16:21). The neighbor's sacred object is called there ==a tree==, among others.
+==It is mostly wood that the corpus makes of it.== The *Tōřāh* says it in one sentence: “*You shall not plant for yourself an* ʾăshéřāh, *any tree, beside the altar of* **YHWH**” (Deuteronomy 16:21). The neighbor's sacred object is called there ==a tree==, among others.
 
-The scene that shows it best takes place at night. **YHWH** says to [[Gidʿōn]]: overturn the altar of the Baʿal that belongs to your father, ==cut down the ʾăshéřāh that is on it==, build an altar to **YHWH**, and offer the bull as an **ʿolāh** ==with the wood of the ʾăshéřāh that you will have cut down== (Judges 6:25-26). The object that was served ends up as firewood under the offering. In the morning, the town wants to kill [[Gidʿōn]], and his father answers: if he is an **ʾĕlohīm**, let him plead for himself (6:31).
+The scene that shows it best takes place at night. **YHWH** says to [[Gidʿōn]]: overturn the altar of the [[Baʿal]] that belongs to your father, ==cut down the ʾăshéřāh that is on it==, build an altar to **YHWH**, and offer the bull as an **ʿolāh** ==with the wood of the ʾăshéřāh that you will have cut down== (Judges 6:25-26). The object that was served ends up as firewood under the offering. In the morning, the town wants to kill [[Gidʿōn]], and his father answers: if he is an **ʾĕlohīm**, let him plead for himself (6:31).
 
-==But the goddess is there too.== Four hundred **nəvīʾīm** of *hā-ʾĂshéřāh* eat at the table of [[ʾĪzèvèl]] (1 Kings 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] places the image of *hā-ʾĂshéřāh* in the house of **YHWH** (2 Kings 21:7). And [[Yoʾshiyyāhū]] takes it out of the Temple, burns it by the stream of the Qidřōn, ==grinds it to dust==, and tears down the houses where women wove for her (2 Kings 23:6-7).
+==But the goddess is there too.== Four hundred **nəvīʾīm** of *hā-ʾĂshéřāh* eat at the table of [[ʾĪzèvèl]] (1 Kings 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] places the image of *hā-ʾĂshéřāh* in the house of **YHWH** (2 Kings 21:7). And [[Yoʾshiyyāhū]] takes it out of the Temple, burns it by the stream of the [[Qidron|Qidřōn]], ==grinds it to dust==, and tears down the houses where women wove for her (2 Kings 23:6-7).
 
 The object had entered the very house of **YHWH**. The text does not hide it.
 
 ## What the inscriptions say
 
-About 800 BCE, at Kuntillet ʿAjrud, in the desert in the north of the Sīnay, someone wrote a greeting on a large jar: “*I have endowed you by* **YHWH** *of* [[Shomron|Shoməřōn]] ==*and by his* ʾăshéřāh==”. The verb is *bāřakh*, which the ONT renders as “endow”. In the eighth century, a tomb in [[Yehudah|Yəhūdāh]], at Khirbet el-Qom, also joins **YHWH** and “*his* ʾăshéřāh”.
+About 800 BCE, at Kuntillet ʿAjrud, in the desert in the north of the [[Sinai|Sīnay]], someone wrote a greeting on a large jar: “*I have endowed you by* **YHWH** *of* [[Shomron|Shoməřōn]] ==*and by his* ʾăshéřāh==”. The verb is *bāřakh*, which the ONT renders as “endow”. In the eighth century, a tomb in [[Yehudah|Yəhūdāh]], at Khirbet el-Qom, also joins **YHWH** and “*his* ʾăshéřāh”.
 
 A goddess who was associated with **YHWH**, or the wooden object of his sanctuary? ==It is still discussed.== Biblical Hebrew does not put a possessive on a proper name: that is a rule of its grammar, and it would tip the balance toward the object. Others read the goddess, his companion. The ONT does not decide.
 

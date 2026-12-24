@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «Dios restablece», Dios vuelve a poner en su lugar.
 
 ## Un cargo de padre a hijo
 
-El gran **kohén** es el primero de los que sirven en el santuario. Después de la vuelta de Bāvèl, ese cargo se queda en la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Su hijo es [[Yoyaqim|Yōyāqīm]], y el hijo de Yōyāqīm es ʾÈlyāshīv (*Nehemías* 12:10). El nombre de ʾÈlyāshīv sirve también para fechar: se inscribe a los jefes de los Ləwiyyim «*en los días de ʾÈlyāshīv*» (*Nehemías* 12:22).
+El gran **kohén** es el primero de los que sirven en el santuario. Después de la vuelta de [[Bavel|Bāvèl]], ese cargo se queda en la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. Su hijo es [[Yoyaqim|Yōyāqīm]], y el hijo de [[Yoyaqim|Yōyāqīm]] es ʾÈlyāshīv (*Nehemías* 12:10). El nombre de ʾÈlyāshīv sirve también para fechar: se inscribe a los jefes de los [[Lewi|Ləwiyyim]] «*en los días de ʾÈlyāshīv*» (*Nehemías* 12:22).
 
 ## El constructor de la puerta
 
@@ -22,7 +22,7 @@ Al principio de las obras de la muralla, un gran **kohén** llamado [[ʾElyashiv
 
 ## Un matrimonio que enoja al gobernador
 
-Uno de sus nietos se casa con la hija de [[Sanvallat]], el hombre que se había burlado de los constructores de la muralla. Nəḥèmyāh no lo acepta: «*Lo expulsé lejos de mí*» (*Nehemías* 13:28). El versículo no dice qué pensó ʾÈlyāshīv.
+Uno de sus nietos se casa con la hija de [[Sanvallat]], el hombre que se había burlado de los constructores de la muralla. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] no lo acepta: «*Lo expulsé lejos de mí*» (*Nehemías* 13:28). El versículo no dice qué pensó ʾÈlyāshīv.
 
 ## Ver también
 

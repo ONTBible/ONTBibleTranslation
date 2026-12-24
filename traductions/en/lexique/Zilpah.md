@@ -6,25 +6,25 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zilpāh* / זִלְפָּה). We do not know what this name means.
 
 ## Given on the evening of the wedding
 
-Zilpāh enters the story as a gift. [[Lavan|Lāvān]] marries off his daughter [[Leʾah|Léʾāh]] and gives her Zilpāh as a servant (*Genesis* 29:24). It is the night when Yaʿăqov believes he is marrying Řāḥél. In the morning, “*look, it was Léʾāh*” (*Genesis* 29:25).
+Zilpāh enters the story as a gift. [[Lavan|Lāvān]] marries off his daughter [[Leʾah|Léʾāh]] and gives her Zilpāh as a servant (*Genesis* 29:24). It is the night when [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] believes he is marrying [[Raḥel|Řāḥél]]. In the morning, “*look, it was [[Leʾah|Léʾāh]]*” (*Genesis* 29:25).
 
 ## Two sons, named by another woman
 
-A few years later, Léʾāh sees that she is having no more children. She takes Zilpāh and gives her to [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] “*as an **ʾishshāh***” (*Genesis* 30:9). Her sister has just done the same thing with [[Bilhah|Bilhāh]]. No one asks Zilpāh what she thinks of it.
+A few years later, [[Leʾah|Léʾāh]] sees that she is having no more children. She takes Zilpāh and gives her to [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] “*as an **ʾishshāh***” (*Genesis* 30:9). Her sister has just done the same thing with [[Bilhah|Bilhāh]]. No one asks Zilpāh what she thinks of it.
 
-She gives birth to [[Gad-fils-de-Yaʿaqov|Gād]], then to [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Both times, it is Léʾāh who chooses the name and who rejoices (*Genesis* 30:11-13).
+She gives birth to [[Gad-fils-de-Yaʿaqov|Gād]], then to [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Both times, it is [[Leʾah|Léʾāh]] who chooses the name and who rejoices (*Genesis* 30:11-13).
 
 ## In the front row of danger
 
-Yaʿăqov is coming back to the land. His brother ʿÉsāw arrives from the other side with four hundred men. Yaʿăqov is afraid, and he lines up his people: the two servants and their children in front, then Léʾāh, then Řāḥél at the very back (*Genesis* 33:1-2). So Zilpāh steps forward among the first and bows down (*Genesis* 33:6). ʿÉsāw does no harm to anyone.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is coming back to the land. His brother [[ʿEsaw|ʿÉsāw]] arrives from the other side with four hundred men. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is afraid, and he lines up his people: the two servants and their children in front, then [[Leʾah|Léʾāh]], then [[Raḥel|Řāḥél]] at the very back (*Genesis* 33:1-2). So Zilpāh steps forward among the first and bows down (*Genesis* 33:6). [[ʿEsaw|ʿÉsāw]] does no harm to anyone.
 
-When the family leaves for Mitsřayim, sixteen people descended from her are counted (*Genesis* 46:18).
+When the family leaves for [[Mitsrayim|Mitsřayim]], sixteen people descended from her are counted (*Genesis* 46:18).
 
 ## See also
 

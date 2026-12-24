@@ -1,0 +1,51 @@
+# שלום, אבי יחזקיהו
+
+## הגייה
+
+הוגים *shal-LUM*, וההטעמה על *LUM*.
+
+- האות שׁ (*sh*): כמו ב"שלום".
+- הצליל *u*: כמו ב"סוס".
+- האות מ (*m*) נשמעת: הוגים *u* ואחר כך *m*, כמו ב"קום".
+- האות ל בדגש חזק (*ll*): מתעכבים רגע על האות.
+
+## **Shém** — השם
+
+השם (*Shallum* / שַׁלֻּם): לא ידוע בדיוק מה פירושו. הוא דומה לפועל *שִׁלֵּם*, להשיב מה שחייבים.
+
+## שם שנישא באפרים
+
+שַׁלֻּם הוא אביו של [[Yeḥizqiyyahu|יחזקיהו]], אחד מראשי [[ʾEfrayim|אפרים]] שמביאים לשחרור שבויי [[Yehudah|יהודה]] (*דברי הימים ב׳* 28:12). לפני המלחמה הזאת, באותה ממלכה, [[Shallum-fils-de-Yavesh|שַׁלּוּם אחר]] הרג את ה־**mèlèkh** כדי לשבת במקומו. הוא החזיק מעמד חודש אחד בלבד (*מלכים ב׳* 15:10-13). אין דבר שמאפשר לקשור בין השניים. מאביו של [[Yeḥizqiyyahu|יחזקיהו]] נשאר לנו השם בלבד.
+
+## ראו גם
+
+הבן: [[Yeḥizqiyyahu|יחזקיהו]].
+
+## אותו השם
+
+עוד שנים־עשר אנשים נושאים אותו.
+
+- [[Shallum-fils-de-Shaʾul|שלום בן שאול]]
+- [[Shallum-fils-de-Tiqwah|שלום בן תקווה]]
+- [[Shallum-oncle-de-Yirmeyahu|שלום, דודו של ירמיהו]]
+- [[Shallum-portier-marie-à-une-etrangere|שלום, שוער נשוי לזרה]]
+- [[Shallum-pere-de-Maʿaseyahu|שלום, אבי מעשיהו]]
+- [[Shallum-de-la-seconde-famille-de-Bani|שלום, ממשפחת בני השנייה]]
+- [[Shallum-fils-de-Halloḥesh|שלום בן הלוחש]]
+- [[Shallum-fils-de-Qoreʾ|שלום בן קורא]]
+- [[Shallum-fils-de-Sismay|שלום בן ססמי]]
+- [[Shallum-fils-de-Tsadoq|שלום בן צדוק]]
+- [[Shallum-fils-de-Yoʾshiyyahu|שלום בן יאשיהו]]
+- [[Shallum-fils-de-Yavesh|שלום בן יבש]]
+
+## מניין אנחנו יודעים
+
+- ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
+- [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך שַׁלֻּם.
+- [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+
+## Source
+
+— · שַׁלֻּם
+
+כמה אנשים נושאים את השם הזה; המספר 7967 משותף לכולם.

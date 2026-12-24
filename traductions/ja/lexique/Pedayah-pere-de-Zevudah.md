@@ -1,0 +1,44 @@
+# Pədāyāh、Zəvūdāhの父
+
+## 発音
+
+*pe-da-YA* — *YA*を強く発音します。
+
+- *pe*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Pədāyāh* / פְּדָיָה)。この名は「Yāhは買い戻した」という意味です。人を自由にするために代価を払うような意味です。*Yāh*は**YHWH**の短い形です。
+
+## Řūmāhの人
+
+Pədāyāhは[[Rumah|Řūmāh]]の人です。聖書がこの地の名を挙げるのは、ここだけです。娘の[[Zevudah|Zəvūdāh]]は、**mèlèkh**である[[Yoʾshiyyahu|Yoʾshiyyāhū]]の家に入りました。
+
+二人の息子[[Yehoyaqim|Yəhōyāqīm]]は、[[Yerushalayim|Yəřūshālayim]]で11年治めます。本文は、この王を紹介するときに母の名を挙げ、それから母の父の名を挙げます（*列王記下* 23:36）。Pədāyāhについて、ほかには何も分かりません。
+
+## あわせて読む
+
+娘：[[Zevudah|Zəvūdāh]]。
+
+## 同じ名の人
+
+ほかに5人がこの名を持っています。
+
+- [[Pedayah-Lewi-gardien-des-reserves|Pədāyāh、倉の番人であるLéwī]]
+- [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh、ʿÈzřāʾの左に立つ人]]
+- [[Pedayah-fils-de-Parʿosh|Pədāyāh、Pařʿoshの息子]]
+- [[Pedayah-fils-de-Qolayah|Pədāyāh、Qōlāyāhの息子]]
+- [[Pedayah-pere-de-Zerubbavel|Pədāyāh、Zəřubbāvèlの父]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פְּדָיָהの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · פְּדָיָה
+
+この名を持つ人は何人もいます。6305番は、その全員に共通の番号です。

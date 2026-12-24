@@ -8,7 +8,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) is a wish: “may **ʾÉl** live!” **ʾÉl** is the name of God in the singular.
 

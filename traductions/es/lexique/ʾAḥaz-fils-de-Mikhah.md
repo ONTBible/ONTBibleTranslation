@@ -7,19 +7,19 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĀḥāz* / אָחָז). El nombre significa «él ha agarrado», tiene en su mano.
 
 ## Aquel por quien la familia continúa
 
-[[Mikhah-fils-de-Mefivoshet|Mīkhāh]] es un descendiente del rey Shāʾūl. Tiene cuatro hijos, y ʾĀḥāz es el último nombrado (*1 Crónicas* 8:35). Sin embargo, es a él a quien sigue la lista. Deja a sus tres hermanos y continúa: «*y ʾĀḥāz engendró a Yəhōʿaddāh*» (*1 Crónicas* 8:36). De ese hijo vendrán todas las generaciones siguientes.
+[[Mikhah-fils-de-Mefivoshet|Mīkhāh]] es un descendiente del rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. Tiene cuatro hijos, y ʾĀḥāz es el último nombrado (*1 Crónicas* 8:35). Sin embargo, es a él a quien sigue la lista. Deja a sus tres hermanos y continúa: «*y ʾĀḥāz engendró a [[Yehoʿaddah|Yəhōʿaddāh]]*» (*1 Crónicas* 8:36). De ese hijo vendrán todas las generaciones siguientes.
 
 ## Un nombre olvidado, luego recuperado
 
-La misma lista está escrita una segunda vez, un capítulo más adelante. El hebreo solo da allí tres hijos a Mīkhāh, sin ʾĀḥāz (*1 Crónicas* 9:41). Pero el versículo siguiente empieza por su nombre, como si acabara de citarse (*1 Crónicas* 9:42). Un copista debió de olvidarlo. En ese segundo pasaje, su hijo [[Yehoʿaddah|Yəhōʿaddāh]] se llama Yaʿřāh.
+La misma lista está escrita una segunda vez, un capítulo más adelante. El hebreo solo da allí tres hijos a [[Mikhah-fils-de-Mefivoshet|Mīkhāh]], sin ʾĀḥāz (*1 Crónicas* 9:41). Pero el versículo siguiente empieza por su nombre, como si acabara de citarse (*1 Crónicas* 9:42). Un copista debió de olvidarlo. En ese segundo pasaje, su hijo [[Yehoʿaddah|Yəhōʿaddāh]] se llama [[Yehoʿaddah|Yaʿřāh]].
 
-[[ʾAḥaz|Un rey de Yəhūdāh]] lleva también el nombre de ʾĀḥāz. Es de otra tribu y vive mucho más tarde que Shāʾūl.
+[[ʾAḥaz|Un rey de Yəhūdāh]] lleva también el nombre de [[ʾAḥaz|ʾĀḥāz]]. Es de otra tribu y vive mucho más tarde que [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 ## Ver también
 

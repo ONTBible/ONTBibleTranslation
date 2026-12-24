@@ -6,15 +6,15 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yōvāv* / יוֹבָב). We are not sure of the meaning of this name.
 
 ## He answers the call
 
-Yōvāv reigns in Mādōn, a town in the north of Kənaʿan. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], the **mèlèkh** of Ḥātsōř, sends him a message to unite against Yisřāʾél (*Joshua* 11:1). He is the only one of the invited kings whose name is given.
+Yōvāv reigns in [[Madon|Mādōn]], a town in the north of [[Kenaʿan|Kənaʿan]]. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], the **mèlèkh** of [[Ḥatsor|Ḥātsōř]], sends him a message to unite against [[Yisraʾel|Yisřāʾél]] (*Joshua* 11:1). He is the only one of the invited kings whose name is given.
 
-They camp together at the waters of Méřōm. Yəhōshuaʿ arrives suddenly and puts them to flight. He has the horses' hamstrings cut and the chariots burned (*Joshua* 11:9). The **mèlèkh** of Mādōn is counted among the defeated kings, without his name (*Joshua* 12:19).
+They camp together at the waters of [[Merom|Méřōm]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] arrives suddenly and puts them to flight. He has the horses' hamstrings cut and the chariots burned (*Joshua* 11:9). The **mèlèkh** of [[Madon|Mādōn]] is counted among the defeated kings, without his name (*Joshua* 12:19).
 
 ## The same name
 

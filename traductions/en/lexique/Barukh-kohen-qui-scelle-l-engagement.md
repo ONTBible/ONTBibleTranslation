@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Bāřūkh* / בָּרוּךְ) means “blessed”.
 
@@ -16,7 +16,7 @@
 
 Bāřūkh is the fifteenth of the **kohănīm** who seal the people's pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 10:7 (10:6)). His neighbor [[Ginneton|Ginnəthōn]] is known from other lists of **kohănīm**. He is not.
 
-A [[Barukh-fils-de-Zabbay|Bāřūkh]], son of Zabbay, repaired the wall with ardor, as far as the door of the house of the high **kohén** (*Nehemiah* 3:20). It could be him. Nothing proves it. The Bāřūkh who wrote at the dictation of Yiřməyāhū, for his part, lived long before.
+A [[Barukh-fils-de-Zabbay|Bāřūkh]], son of [[Zabbay-pere-de-Barukh|Zabbay]], repaired the wall with ardor, as far as the door of the house of the high **kohén** (*Nehemiah* 3:20). It could be him. Nothing proves it. The [[Barukh|Bāřūkh]] who wrote at the dictation of [[Yirmeyahu|Yiřməyāhū]], for his part, lived long before.
 
 ## The same name
 

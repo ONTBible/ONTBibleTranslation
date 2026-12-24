@@ -8,15 +8,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdāh* / יְהוּדָה). It is the name of a son of Yaʿăqov. His mother had explained it like this: “*This time, I will praise **YHWH**.*” (*Genesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה). It is the name of a son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. His mother had explained it like this: “*This time, I will praise **YHWH**.*” (*Genesis* 29:35).
 
 ## One tribe in the name, another in the blood
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] is the name of a tribe, then of a whole country. Yet the man spoken of here is not from that tribe. He is from the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]], and he serves in the sanctuary.
+[[Yehudah|Yəhūdāh]] is the name of a tribe, then of a whole country. Yet the man spoken of here is not from that tribe. He is from the tribe of [[Lewi|Léwī]], and he serves in the sanctuary.
 
-He is one of the six Ləwiyyim married to foreign women in the time of ʿÈzřāʾ, between [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] and [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]] (*Ezra* 10:23).
+He is one of the six [[Lewi|Ləwiyyim]] married to foreign women in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], between [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] and [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]] (*Ezra* 10:23).
 
 ## The same name
 

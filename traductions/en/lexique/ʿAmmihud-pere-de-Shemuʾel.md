@@ -10,15 +10,15 @@
 - *d*: heard, even at the end of the word.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). The name means “my kinsman is majesty”.
 
 ## The father of a chosen man
 
-Yisřāʾél is about to enter Kənaʿan. Men are needed to divide up the land, one for each tribe, and **YHWH** himself gives Moshèh the list. For [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], it will be “*Shəmūʾél, son of ʿAmmīhūd*” (*Numbers* 34:20).
+[[Yisraʾel|Yisřāʾél]] is about to enter [[Kenaʿan|Kənaʿan]]. Men are needed to divide up the land, one for each tribe, and **YHWH** himself gives [[Mosheh|Moshèh]] the list. For [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], it will be “[[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]*, son of ʿAmmīhūd*” (*Numbers* 34:20).
 
-ʿAmmīhūd is known only from this verse. Eight verses further on, another [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]] is the father of the leader chosen for Naftālī. Nothing connects the two men, except the name.
+ʿAmmīhūd is known only from this verse. Eight verses further on, another [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]] is the father of the leader chosen for [[Naftali|Naftālī]]. Nothing connects the two men, except the name.
 
 ## See also
 

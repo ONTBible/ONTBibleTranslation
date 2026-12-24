@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
-(*ʾÈřèkh* / אֶרֶךְ) es ==Uruk==, una ciudad del sur de la llanura de [[Shinʿāř]]. Sus ruinas se llaman hoy Warka.
+(*ʾÈřèkh* / אֶרֶךְ) es ==Uruk==, una ciudad del mediodía de la llanura de [[Shinʿāř]]. Sus ruinas se llaman hoy Warka.
 
 La arqueología la conoce bien. Hacia 3200 antes de nuestra era, era la ciudad más grande de la región, quizá del mundo. Allí se han encontrado tablillas de arcilla donde se anotaban raciones y bienes con pequeños dibujos: están ==entre los escritos más antiguos que se conocen==, y de ellos salió la escritura cuneiforme.
 
 ## Lo que establece su mención
 
-El Génesis la nombra una sola vez, en el reino de [[Nimřod]]: «*El comienzo de su* **mamlākhāh** *fue Bāvèl, ʾÈřèkh, ʾAkkad y Khalnéh*» (10:10).
+El Génesis la nombra una sola vez, en el reino de [[Nimřod]]: «*El comienzo de su* **mamlākhāh** *fue [[Bavel|Bāvèl]], ʾÈřèkh, [[ʾAkkad]] y Khalnéh*» (10:10).
 
 El texto no dice por qué elige esas ciudades. Pero da al primer reino que cuenta ==un suelo muy antiguo==. Una tradición de la ciudad atribuía, además, su muralla al rey [[Gilgamesh]].
 

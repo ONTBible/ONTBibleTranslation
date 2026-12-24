@@ -7,21 +7,21 @@
 - *oo*: as in “moon”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Loukas* / Λουκᾶς). It is probably the short form of a Latin name, Lucanus. We do not know what it means.
 
 ## The physician
 
-“*Loukas greets you, the physician, the beloved*” (*Colossians* 4:14). It is the only verse that gives his trade. A physician beside a man in prison: that matters. Yet the text does not say that he treated Shāʾūl.
+“*Loukas greets you, the physician, the beloved*” (*Colossians* 4:14). It is the only verse that gives his trade. A physician beside a man in prison: that matters. Yet the text does not say that he treated [[Shaʾul-de-Tarsos|Shāʾūl]].
 
-Shāʾūl has just named his only companions who come from Yisřāʾél, and Loukas is not one of them. So people often think that he came from another people.
+[[Shaʾul-de-Tarsos|Shāʾūl]] has just named his only companions who come from [[Yisraʾel|Yisřāʾél]], and Loukas is not one of them. So people often think that he came from another people.
 
 ## The last one left
 
-In the letter to Filēmōn, Loukas is one fellow worker among others, with [[Markos]], [[Aristarkhos]] and [[Demas|Dēmas]] (*Philemon* 1:24).
+In the letter to [[Filemon|Filēmōn]], Loukas is one fellow worker among others, with [[Markos]], [[Aristarkhos]] and [[Demas|Dēmas]] (*Philemon* 1:24).
 
-Later, it seems, Shāʾūl is a prisoner again and thinks his end is near. Dēmas has left him, the others are far away. He writes five words in Greek: ==“*Loukas alone is with me*”== (*2 Timothy* 4:11).
+Later, it seems, [[Shaʾul-de-Tarsos|Shāʾūl]] is a prisoner again and thinks his end is near. [[Demas|Dēmas]] has left him, the others are far away. He writes five words in Greek: ==“*Loukas alone is with me*”== (*2 Timothy* 4:11).
 
 ## Two books without an author's name
 

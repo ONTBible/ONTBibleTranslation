@@ -8,17 +8,17 @@
 - *she*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado»: ha hecho justicia a alguien.
 
 ## La segunda familia de la lista
 
-Cuando el pueblo vuelve de Bāvèl con Zəřubbāvèl, se cuentan las familias. La de Shəfatyāh viene en segundo lugar, después de los hijos de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 hombres (*Esdras* 2:4). Nəḥèmyāh, que copia la lista, da el mismo número (*Nehemías* 7:9). Más adelante, otra familia lleva también este nombre, entre [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|los sirvientes de Shəlomoh]] (*Esdras* 2:57).
+Cuando el pueblo vuelve de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]], se cuentan las familias. La de Shəfatyāh viene en segundo lugar, después de los hijos de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]: 372 hombres (*Esdras* 2:4). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], que copia la lista, da el mismo número (*Nehemías* 7:9). Más adelante, otra familia lleva también este nombre, entre [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|los sirvientes de Shəlomoh]] (*Esdras* 2:57).
 
 ## Ochenta hombres más
 
-Una parte de la familia se quedó en Bāvèl. Muchos años después, ʿÈzřāʾ prepara una segunda partida. [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], hijo de Mīkhāʾél, viene del clan de Shəfatyāh con ochenta hombres (*Esdras* 8:8). El libro cuenta el camino: podía haber enemigos emboscados, y sin embargo los viajeros llegan sanos y salvos a Yəřūshālayim (*Esdras* 8:31-32).
+Una parte de la familia se quedó en [[Bavel|Bāvèl]]. Muchos años después, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] prepara una segunda partida. [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], hijo de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], viene del clan de Shəfatyāh con ochenta hombres (*Esdras* 8:8). El libro cuenta el camino: podía haber enemigos emboscados, y sin embargo los viajeros llegan sanos y salvos a [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:31-32).
 
 ## El mismo nombre
 

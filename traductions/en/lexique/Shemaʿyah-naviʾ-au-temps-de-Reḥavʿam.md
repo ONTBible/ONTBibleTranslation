@@ -9,7 +9,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה). The name means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
 
@@ -17,17 +17,17 @@
 
 Ten tribes have just left [[Reḥavʿam|Řəḥavʿām]]. He gathers one hundred and eighty thousand men to bring them back by force.
 
-Shəmaʿyāh, “*man of **ʾĔlohīm***”, then receives a word for him and for the whole troop: “*You shall not go up and you shall not fight against your brothers*”. Let everyone go home, for “*it is from me that this has come*” (*1 Kings* 12:22-24). They listen, and they go back. The war does not take place.
+Shəmaʿyāh, “*man of **ʾĔlohīm***”, then receives a word for [[Reḥavʿam|Řəḥavʿām]] and for the whole troop: “*You shall not go up and you shall not fight against your brothers*”. Let everyone go home, for “*it is from me that this has come*” (*1 Kings* 12:22-24). They listen, and they go back. The war does not take place.
 
 ## Facing Shīshaq
 
-Five years later, the danger comes from Mitsřayim. [[Shishaq|Shīshaq]] has taken the fortified cities, and the **sāřīm** have taken refuge in Yəřūshālayim. Shəmaʿyāh, this time called **nāvīʾ**, comes to tell them why: they have abandoned **YHWH** (*2 Chronicles* 12:5).
+In the fifth year of [[Reḥavʿam|Řəḥavʿām]], the danger comes from [[Mitsrayim|Mitsřayim]]. [[Shishaq|Shīshaq]] has taken the fortified cities, and the **sāřīm** have taken refuge in [[Yerushalayim|Yəřūshālayim]]. Shəmaʿyāh, this time called **nāvīʾ**, comes to tell them why: they have abandoned **YHWH** (*2 Chronicles* 12:5).
 
 The **mèlèkh** and the leaders bow down and say: “***YHWH** is just*”. A second word comes, a gentler one: “*I will not destroy them*” (*2 Chronicles* 12:7). The city is plundered, but it remains standing.
 
 ## He also wrote
 
-The history of Řəḥavʿām, “*from beginning to end*”, could be read in the words of Shəmaʿyāh the **nāvīʾ** and of [[ʿIddo-celui-qui-voit|ʿIddō]] the seer (*2 Chronicles* 12:15). This book is lost.
+The history of [[Reḥavʿam|Řəḥavʿām]], “*from beginning to end*”, could be read in the words of Shəmaʿyāh the **nāvīʾ** and of [[ʿIddo-celui-qui-voit|ʿIddō]] the seer (*2 Chronicles* 12:15). This book is lost.
 
 ## The same name
 

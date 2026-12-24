@@ -8,15 +8,15 @@
 - *ře*: una *e* brevísima, casi comida.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Řəzōn* / רְזוֹן). El sentido no es seguro. Se lo relaciona con una palabra que significa «príncipe».
 
 ## De fugitivo a mèlèkh
 
-Řəzōn, hijo de [[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]], sirve primero a [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de Tsōvāh. Lo deja huyendo. Cuando Dāwid golpea Tsōvāh, reúne a unos hombres y llega a ser su **sař**, su jefe. La banda se instala en Dammèsèq y toma allí el poder (*1 Reyes* 11:23-24).
+Řəzōn, hijo de [[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]], sirve primero a [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** de [[Tsovah|Tsōvāh]]. Lo deja huyendo. Cuando [[Dawid|Dāwid]] golpea [[Tsovah|Tsōvāh]], reúne a unos hombres y llega a ser su **sař**, su jefe. La banda se instala en [[Dammeseq|Dammèsèq]] y toma allí el poder (*1 Reyes* 11:23-24).
 
-El relato dice que **ʾĔlohīm** lo hizo levantarse contra [[Shelomoh|Shəlomoh]]. Sigue siendo el enemigo de Yisřāʾél «*todos los días de Shəlomoh*», y reina sobre ʾĂřām (*1 Reyes* 11:25).
+El relato dice que **ʾĔlohīm** lo hizo levantarse contra [[Shelomoh|Shəlomoh]]. Sigue siendo el enemigo de [[Yisraʾel|Yisřāʾél]] «*todos los días de [[Shelomoh|Shəlomoh]]*», y reina sobre [[ʾAram|ʾĂřām]] (*1 Reyes* 11:25).
 
 ## Ver también
 

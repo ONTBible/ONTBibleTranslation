@@ -8,13 +8,13 @@
 - *řuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řəfāyāh* / רְפָיָה). The name means “Yāh has healed”. *Yāh* is a short form of **YHWH**.
 
 ## “*The sons of Řəfāyāh*”
 
-In the list of the house of Dāwid, after the return from Bāvèl, Řəfāyāh opens a series of four families: his own, then those of ʾAřnān, of ʿOvadyāh and of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chronicles* 3:21). His sons are announced, but their names are missing. Is he a son of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], mentioned at the beginning of the verse, or a cousin? The sentence leaves both readings open.
+In the list of the house of [[Dawid|Dāwid]], after the return from [[Bavel|Bāvèl]], Řəfāyāh opens a series of four families: his own, then those of [[ʾArnan|ʾAřnān]], of [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]] and of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chronicles* 3:21). His sons are announced, but their names are missing. Is he a son of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], mentioned at the beginning of the verse, or a cousin? The sentence leaves both readings open.
 
 ## See also
 

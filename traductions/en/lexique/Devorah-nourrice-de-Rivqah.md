@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Dəvořāh* / דְּבֹרָה). “Bee”.
 
@@ -17,7 +17,7 @@
 
 When [[Rivqah|Řivqāh]] left her family to be married, her nurse left with her (*Genesis* 24:59). The text did not name her. We learn her name on the day of her death, much later: Dəvořāh.
 
-By then she is traveling with Yaʿăqov, the son of Řivqāh. The Bible does not explain how she joined him. She is buried near Béth ʾÉl, under a great tree, and that tree is called ʾAllōn Bākhūth, “oak of weeping” (*Genesis* 35:8). So a nurse was wept for enough that a place kept the name of it.
+By then she is traveling with [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the son of [[Rivqah|Řivqāh]]. The Bible does not explain how she joined him. She is buried near [[Bet-ʾEl|Béth ʾÉl]], under a great tree, and that tree is called [[ʾAllon-Bakhut|ʾAllōn Bākhūth]], “oak of weeping” (*Genesis* 35:8). So a nurse was wept for enough that a place kept the name of it.
 
 ## The same name
 

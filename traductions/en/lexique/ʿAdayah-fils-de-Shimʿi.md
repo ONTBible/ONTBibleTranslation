@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה). The name means “Yāh has adorned himself”, as one puts on a jewel. *Yāh* is a short form of **YHWH**.
 
@@ -15,7 +15,7 @@
 
 [[Shimʿi-pere-de-Yaqim|Shimʿī]] has nine sons. The last three are in the same verse: ʿĂdāyāh, [[Beraʾyah|Bəřāʾyāh]] and [[Shimrat|Shimřāth]] (*1 Chronicles* 8:21). Two of these three names end in *Yāh*.
 
-[[ʿAdayah-pere-de-Yedidah|Another ʿĂdāyāh]] is the grandfather of a king of Yəhūdāh, Yoʾshiyyāhū. He lived in a small town, Botsqath (*2 Kings* 22:1).
+[[ʿAdayah-pere-de-Yedidah|Another ʿĂdāyāh]] is the grandfather of a king of [[Yehudah|Yəhūdāh]], [[Yoʾshiyyahu|Yoʾshiyyāhū]]. He lived in a small town, [[Botsqat|Botsqath]] (*2 Kings* 22:1).
 
 ## See also
 

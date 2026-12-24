@@ -9,7 +9,7 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Nəḥèmyāh* / נְחֶמְיָה) — from **nāḥam**, and from *-yah*, **YHWH**: ==Yāh consoles==, or ==Yāh has consoled==. It is also the name of the governor, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the one who raises the wall again.
 
@@ -17,11 +17,11 @@
 
 He does nothing in the story, and says nothing. He is ==a name in the list of those who come back==.
 
-When the king of [[Pāřas]] lets the exiles go, a list opens the return: “*those who came with Zəřubbāvèl*”. It gives the leaders first, and Nəḥèmyāh is the second after [[Zerubbavel|Zəřubbāvèl]], just after Yéshūaʿ, who will be **kohén gādōl** (*Ezra* 2:2; *Nehemiah* 7:7). The list appears twice, and the two copies do not say quite the same thing: *Nehemiah* 7:7 counts ==twelve names with Zəřubbāvèl==, *Ezra* 2:2 counts only eleven. Nəḥèmyāh is in both, in the same position.
+When the king of [[Pāřas]] lets the exiles go, a list opens the return: “*those who came with [[Zerubbavel|Zəřubbāvèl]]*”. It gives the leaders first, and Nəḥèmyāh is the second after [[Zerubbavel|Zəřubbāvèl]], just after [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], who will be **kohén gādōl** (*Ezra* 2:2; *Nehemiah* 7:7). The list appears twice, and the two copies do not say quite the same thing: *Nehemiah* 7:7 counts ==twelve names with [[Zerubbavel|Zəřubbāvèl]]==, *Ezra* 2:2 counts only eleven. Nəḥèmyāh is in both, in the same position.
 
 ## A man of the same name
 
-He comes back nearly a century before the governor who bears the same name and rebuilds the wall. The text does not confuse them: one comes ==with Zəřubbāvèl==, the other is ==son of Ḥăkhalyāh==. That is all that separates them in the writing, and it is enough.
+He comes back nearly a century before the governor who bears the same name and rebuilds the wall. The text does not confuse them: one comes ==with [[Zerubbavel|Zəřubbāvèl]]==, the other is ==son of [[Ḥakhalyah|Ḥăkhalyāh]]==. That is all that separates them in the writing, and it is enough.
 
 ## See also
 

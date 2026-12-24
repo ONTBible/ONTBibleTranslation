@@ -7,15 +7,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Kilʾāv* / כִּלְאָב). We do not know what this name means.
 
 ## One son, two names
 
-Kilʾāv is the second son of [[Dawid|Dāwid]], born in Ḥèvřōn. His mother is [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. The verse recalls that she had first been the **ʾishshāh** of Nāvāl, a rich herdsman who died before she married Dāwid (*2 Samuel* 3:3).
+Kilʾāv is the second son of [[Dawid|Dāwid]], born in [[Ḥevron|Ḥèvřōn]]. His mother is [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. The verse recalls that she had first been the **ʾishshāh** of [[Naval|Nāvāl]], a rich herdsman who died before she married [[Dawid|Dāwid]] (*2 Samuel* 3:3).
 
-The other list of Dāwid's sons gives another name in this place: “*the second, Dāniyyéʾl, of ʾĂvīgayil*” (*1 Chronicles* 3:1). Same rank, same mother: it is probably the same son.
+The other list of [[Dawid|Dāwid]]'s sons gives another name in this place: “*the second, Dāniyyéʾl, of [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]*” (*1 Chronicles* 3:1). Same rank, same mother: it is probably the same son.
 
 He is not named in any story, even when his brothers fight over the throne.
 

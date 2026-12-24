@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *n*: clearly sounded: say *oo*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānūn* / חָנוּן) means “the one who is shown favor”.
 
 ## A gate and a thousand cubits
 
-Ḥānūn arrives with the inhabitants of Zānōaḥ, a small town of Yəhūdāh. They build the Valley Gate. They set up its doors, its bolts and its bars. Then they go on with the wall for a thousand cubits, as far as the Dung Gate (*Nehemiah* 3:13). That is close to five hundred meters. It is the longest part whose measure the book gives. It was through this Valley Gate that [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] had gone out, one night, to see the ruins (*Nehemiah* 2:13).
+Ḥānūn arrives with the inhabitants of [[Zanoaḥ|Zānōaḥ]], a small town of [[Yehudah|Yəhūdāh]]. They build the Valley Gate. They set up its doors, its bolts and its bars. Then they go on with the wall for a thousand cubits, as far as the Dung Gate (*Nehemiah* 3:13). That is close to five hundred meters. It is the longest part whose measure the book gives. It was through this Valley Gate that [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] had gone out, one night, to see the ruins (*Nehemiah* 2:13).
 
 ## The same name
 

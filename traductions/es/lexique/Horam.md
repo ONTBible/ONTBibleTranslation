@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Hořām* / הֹרָם). El sentido de este nombre no es seguro.
 
 ## Venido en auxilio de Lākhīsh
 
-Hořām es el **mèlèkh**, el rey, de Gèzèř. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] asedia Lākhīsh, cuyo rey ya ha muerto. Hořām sube a ayudar a la ciudad. Es vencido con todo su pueblo, «*hasta no dejarle un sobreviviente*» (*Josué* 10:33).
+Hořām es el **mèlèkh**, el rey, de [[Gezer|Gèzèř]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] asedia [[Lakhish|Lākhīsh]], cuyo rey ya ha muerto. Hořām sube a ayudar a la ciudad. Es vencido con todo su pueblo, «*hasta no dejarle un sobreviviente*» (*Josué* 10:33).
 
-El texto no dice que la propia Gèzèř fuera tomada ese día. Gente de Kənaʿan vive allí todavía más tarde, en medio de ʾÈfřayim (*Josué* 16:10).
+El texto no dice que la propia [[Gezer|Gèzèř]] fuera tomada ese día. Gente de [[Kenaʿan|Kənaʿan]] vive allí todavía más tarde, en medio de [[ʾEfrayim|ʾÈfřayim]] (*Josué* 16:10).
 
 ## Cómo lo sabemos
 

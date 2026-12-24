@@ -7,15 +7,15 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Alexandros* / Ἀλέξανδρος). El nombre es griego: *alexein*, defender, y *anēr*, el hombre. Significa «el que defiende a los hombres».
 
 ## Aquel de quien hay que guardarse
 
-«*Alexandros, el herrero, me ha hecho mucho mal*», escribe Shāʾūl a Timotheos. No dice cómo. Solo advierte: «*Guárdate de él, tú también*», porque se opuso a sus palabras (*2 Timoteo* 4:14-15). La palabra griega designa a un hombre que trabaja el cobre y el bronce.
+«*Alexandros, el herrero, me ha hecho mucho mal*», escribe [[Shaʾul-de-Tarsos|Shāʾūl]] a [[Timoteos|Timotheos]]. No dice cómo. Solo advierte: «*Guárdate de él, tú también*», porque se opuso a sus palabras (*2 Timoteo* 4:14-15). La palabra griega designa a un hombre que trabaja el cobre y el bronce.
 
-En otra carta al mismo Timotheos, un Alexandros es echado fuera junto con [[Humenaios]], porque blasfemaba (*1 Timoteo* 1:20). ¿Es el herrero? Es probable, pero el nombre estaba muy extendido. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Otro]] es empujado ante la multitud en Efesos.
+En otra carta al mismo [[Timoteos|Timotheos]], un Alexandros es echado fuera junto con [[Humenaios]], porque blasfemaba (*1 Timoteo* 1:20). ¿Es el herrero? Es probable, pero el nombre estaba muy extendido. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Otro]] es empujado ante la multitud en [[Efesos]].
 
 ## El mismo nombre
 

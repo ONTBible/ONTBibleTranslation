@@ -7,9 +7,9 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Yōshāfāt* / יוֹשָׁפָט) means “**YHWH** has judged”. It is the short form of Yəhōshāfāt, the name of a **mèlèkh**, a king, of Yəhūdāh.
+(*Yōshāfāt* / יוֹשָׁפָט) means “**YHWH** has judged”. It is the short form of [[Yehoshafat|Yəhōshāfāt]], the name of a **mèlèkh**, a king, of [[Yehudah|Yəhūdāh]].
 
 ## In the noise of the feast
 

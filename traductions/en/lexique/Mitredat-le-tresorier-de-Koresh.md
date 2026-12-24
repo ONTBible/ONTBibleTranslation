@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *řuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
-(*Mithřədāth* / מִתְרְדָת) is a name from Pāřas, Persia. The text does not let us know what it means.
+(*Mithřədāth* / מִתְרְדָת) is a name from [[Paras|Pāřas]], Persia. The text does not let us know what it means.
 
 ## Five thousand four hundred objects
 
-The king of Bāvèl had emptied the house of **YHWH**, in Yəřūshālayim, and put its objects in the house of his gods. [[Koresh|Kōřèsh]], **mèlèkh** of Pāřas, decides to give them back. He entrusts them to Mithřədāth, his treasurer. Mithřədāth counts them one by one before Shéshbatstsař, the chief of Yəhūdāh (*Ezra* 1:7-8). The book keeps the count: thirty gold basins, a thousand silver basins, bowls. In all, 5,400 objects of gold and silver set out again for Yəřūshālayim (*Ezra* 1:9-11).
+The king of [[Bavel|Bāvèl]] had emptied the house of **YHWH**, in [[Yerushalayim|Yəřūshālayim]], and put its objects in the house of his gods. [[Koresh|Kōřèsh]], **mèlèkh** of [[Paras|Pāřas]], decides to give them back. He entrusts them to Mithřədāth, his treasurer. Mithřədāth counts them one by one before [[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]], the chief of [[Yehudah|Yəhūdāh]] (*Ezra* 1:7-8). The book keeps the count: thirty gold basins, a thousand silver basins, bowls. In all, 5,400 objects of gold and silver set out again for [[Yerushalayim|Yəřūshālayim]] (*Ezra* 1:9-11).
 
 ## The same name
 

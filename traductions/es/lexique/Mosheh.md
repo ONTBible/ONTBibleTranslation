@@ -25,7 +25,7 @@ Las dos cosas pueden ir juntas: un nombre de allá, ==que el hebreo oyó a su ma
 
 Ante la zarza que arde, **YHWH** lo llama, y él busca excusas. No soy hombre de palabras, dice, «*tengo la boca pesada y la lengua pesada*» (*Éxodo* 4:10). Y para terminar: envía a quien quieras (4:13).
 
-==Tiene ochenta años cuando le habla a Pařʿoh== (7:7).
+==Tiene ochenta años cuando le habla a [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]== (7:7).
 
 *Números* dirá que era el más **ʿānāw**, el más encorvado de todos los hombres (12:3). Y lo pagó caro. Un día, en el desierto, **YHWH** le dice que le ==hable== a la roca para que dé agua. Él la ==golpea==, dos veces. El agua sale, pero él no entrará en el país (*Números* 20:8-12).
 
@@ -39,9 +39,9 @@ Y sin embargo el mismo libro dice que **YHWH** le hablaba «*cara a cara, como u
 
 ## Nadie sabe dónde está
 
-Muere en el país de [[Mōʾāv]], a los ciento veinte años, con los ojos todavía claros. Ha visto el país de lejos. Está enterrado en un valle, y «*nadie ha conocido su tumba, hasta este día*» (*Deuteronomio* 34:6-7).
+Muere en el país de [[Mōʾāv]], a los ciento veinte años, con los ojos todavía claros. Ha visto el país de lejos. Está enterrado en un valle, y «*nadie ha conocido su tumba, hasta el día de hoy*» (*Deuteronomio* 34:6-7).
 
-«*No se ha vuelto a levantar en Yisřāʾél un **nāvīʾ** como Moshèh, a quien **YHWH** conoció cara a cara*» (34:10).
+«*No se ha vuelto a levantar en [[Yisraʾel|Yisřāʾél]] un **nāvīʾ** como Moshèh, a quien **YHWH** conoció cara a cara*» (34:10).
 
 ## Ver también
 

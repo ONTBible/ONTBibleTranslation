@@ -8,23 +8,23 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīmèlèkh* / אֲבִימֶלֶךְ). El nombre significa «mi padre es **mèlèkh**», mi padre es rey. Ahora bien, su padre, [[Gidʿon|Gidʿōn]], se había negado a serlo (*Jueces* 8:23).
 
 ## «Un solo hombre»
 
-Gidʿōn tiene setenta hijos, nacidos de varias mujeres. ʾĂvīmèlèkh, por su parte, nació de una concubina que vive en Shəkhèm (*Jueces* 8:31). Cuando muere el padre, va a ver a la familia de su madre y hace plantear una pregunta a toda la ciudad: ¿vale más que los gobiernen setenta hombres, o uno solo? «*Acuérdense de que soy hueso de ustedes y carne de ustedes*» (*Jueces* 9:2).
+[[Gidʿon|Gidʿōn]] tiene setenta hijos, nacidos de varias mujeres. ʾĂvīmèlèkh, por su parte, nació de una concubina que vive en [[Shekhem|Shəkhèm]] (*Jueces* 8:31). Cuando muere el padre, va a ver a la familia de su madre y hace plantear una pregunta a toda la ciudad: ¿vale más que los gobiernen setenta hombres, o uno solo? «*Acuérdense de que soy hueso de ustedes y carne de ustedes*» (*Jueces* 9:2).
 
 ## Una sola piedra
 
-Le dan setenta piezas de plata, tomadas de la casa de un dios de la ciudad. Paga a hombres dispuestos a todo. Va a ʿOfřāh, a casa de su padre, y mata a sus setenta hermanos «*sobre una sola piedra*» (*Jueces* 9:5). Uno solo escapa porque se ha escondido: [[Yotam-fils-de-Gidʿon|Yōthām]], el más joven.
+Le dan setenta piezas de plata, tomadas de la casa de un dios de la ciudad. Paga a hombres dispuestos a todo. Va a [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], a casa de su padre, y mata a sus setenta hermanos «*sobre una sola piedra*» (*Jueces* 9:5). Uno solo escapa porque se ha escondido: [[Yotam-fils-de-Gidʿon|Yōthām]], el más joven.
 
-Cerca de un árbol, en Shəkhèm, lo hacen **mèlèkh** (*Jueces* 9:6). ==Lleva por fin el nombre que su padre le dio.==
+Cerca de un árbol, en [[Shekhem|Shəkhèm]], lo hacen **mèlèkh** (*Jueces* 9:6). ==Lleva por fin el nombre que su padre le dio.==
 
 ## La ciudad se vuelve contra él
 
-Pasan tres años. El relato dice que **ʾĔlohīm** envía un mal soplo entre él y la gente de Shəkhèm (*Jueces* 9:22-23). [[Gaʿal]] empuja a la ciudad a la revuelta. [[Zevul|Zəvul]], que la tiene en nombre de ʾĂvīmèlèkh, lo avisa en secreto. Él ataca al alba, toma la ciudad, mata a los que están en ella, la arrasa y siembra sal sobre sus ruinas (*Jueces* 9:45).
+Pasan tres años. El relato dice que **ʾĔlohīm** envía un mal soplo entre él y la gente de [[Shekhem|Shəkhèm]] (*Jueces* 9:22-23). [[Gaʿal]] empuja a la ciudad a la revuelta. [[Zevul|Zəvul]], que la tiene en nombre de ʾĂvīmèlèkh, lo avisa en secreto. Él ataca al alba, toma la ciudad, mata a los que están en ella, la arrasa y siembra sal sobre sus ruinas (*Jueces* 9:45).
 
 ## La muela
 

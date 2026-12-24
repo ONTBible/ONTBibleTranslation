@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ | *Iēsous* / Ἰησοῦς). El nombre hebreo significa «**YHWH** es salvación», **YHWH** salva. El griego no tiene el sonido *sh* y añade una *s* al final.
 
 ## Un antepasado del mismo nombre
 
-La lista de *Lucas* da los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y he aquí uno de ellos que se llama como él, letra por letra (*Lucas* 3:29). ==Veintisiete generaciones separan a este hombre de Yōséf, el esposo de Miřyām.==
+La lista de *Lucas* da los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y he aquí uno de ellos que se llama como él, letra por letra (*Lucas* 3:29). ==Veintisiete generaciones separan a este hombre de [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]].==
 
 Otras ediciones del texto griego llevan aquí un nombre un poco diferente, *Iōsē*. Su padre es [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]], su hijo [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]. No se cuenta nada de él.
 

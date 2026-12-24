@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shèʾĕřāh* / שֶׁאֱרָה). La misma palabra designa a una parienta, una mujer de la misma sangre.
 
 ## Una mujer que construye ciudades
 
-El libro acaba de hablar de Bəřīʿāh. Continúa: «*y su hija, Shèʾĕřāh*» (*1 Crónicas* 7:24). Es la hija de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], o bien la de ʾÈfřayim; la frase permite las dos cosas.
+El libro acaba de hablar de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]. Continúa: «*y su hija, Shèʾĕřāh*» (*1 Crónicas* 7:24). Es la hija de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], o bien la de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]; la frase permite las dos cosas.
 
-==Construye tres ciudades==: Béth Ḥōřōn la baja, Béth Ḥōřōn la alta, y ʾUzzén Shèʾĕřāh, que lleva su nombre. Las dos Béth Ḥōřōn dominan un camino en cuesta, entre la montaña y la llanura. Por él pasarán a menudo ejércitos. Mucho más tarde, Shəlomoh las rodea de murallas, con puertas y cerrojos (*2 Crónicas* 8:5).
+==Construye tres ciudades==: [[Bet-Ḥoron|Béth Ḥōřōn]] la baja, [[Bet-Ḥoron|Béth Ḥōřōn]] la alta, y [[ʾUzzen-Sheʾerah|ʾUzzén Shèʾĕřāh]], que lleva su nombre. Las dos [[Bet-Ḥoron|Béth Ḥōřōn]] dominan un camino en cuesta, entre la montaña y la llanura. Por él pasarán a menudo ejércitos. Mucho más tarde, [[Shelomoh|Shəlomoh]] las rodea de murallas, con puertas y cerrojos (*2 Crónicas* 8:5).
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. Yāh is a short form of **YHWH**.
 
 ## A leader at the Dung Gate
 
-Through this gate, what was thrown away was taken out of the city. Yet the one who rebuilds it is a **sař**, a leader. Malkiyyāh is in charge of the district of Béth ha-Kāřèm, whose name means “house of the vineyard”. The verse shows him at work: “*he builds it, he sets up its doors, its bolts and its bars*” (*Nehemiah* 3:14). In the time of Yiřməyāhū, a fire was lit at Béth ha-Kāřèm to warn of danger (*Jeremiah* 6:1).
+Through this gate, what was thrown away was taken out of the city. Yet the one who rebuilds it is a **sař**, a leader. Malkiyyāh is in charge of the district of [[Bet-ha-Kerem|Béth ha-Kāřèm]], whose name means “house of the vineyard”. The verse shows him at work: “*he builds it, he sets up its doors, its bolts and its bars*” (*Nehemiah* 3:14). In the time of [[Yirmeyahu|Yiřməyāhū]], a fire was lit at [[Bet-ha-Kerem|Béth ha-Kāřèm]] to warn of danger (*Jeremiah* 6:1).
 
 ## See also
 

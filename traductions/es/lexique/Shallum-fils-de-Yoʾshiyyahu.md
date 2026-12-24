@@ -9,7 +9,7 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallūm* / שַׁלּוּם). El nombre quizá significa «retribución», lo que se devuelve a alguien.
 
@@ -17,9 +17,9 @@
 
 El rey [[Yoʾshiyyahu|Yoʾshiyyāhū]] tiene cuatro hijos. Shallūm es el último de la lista (*1 Crónicas* 3:15).
 
-Yiřməyāhū habla de él: Shallūm reinó después de su padre, y luego se lo llevaron lejos del país. «*Lloren al que se va, porque no volverá más*» (*Jeremías* 22:10).
+[[Yirmeyahu|Yiřməyāhū]] habla de él: Shallūm reinó después de su padre, y luego se lo llevaron lejos del país. «*Lloren al que se va, porque no volverá más*» (*Jeremías* 22:10).
 
-El libro de los *Reyes* cuenta lo mismo de un hijo llamado [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]. Reina tres meses, el rey de Mitsřayim se lo lleva, y muere allí (*2 Reyes* 23:31-34). Es probablemente el mismo hombre, con dos nombres. Ningún texto lo dice con todas las letras.
+El libro de los *Reyes* cuenta lo mismo de un hijo llamado [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]. Reina tres meses, el rey de [[Mitsrayim|Mitsřayim]] se lo lleva, y muere allí (*2 Reyes* 23:31-34). Es probablemente el mismo hombre, con dos nombres. Ningún texto lo dice con todas las letras.
 
 ## Ver también
 

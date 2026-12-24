@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shaʿaf* / שַׁעַף). We do not know what this name means.
 
@@ -15,13 +15,13 @@
 
 Shaʿaf is a son of [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], concubine of [[Kalev-fils-de-Ḥetsron|Kālév]]. He is named after his two elder brothers, in a separate sentence, with a title: “*father of [[Madmannah|Madmannāh]]*” (*1 Chronicles* 2:49).
 
-Madmannāh is a town in the far south of Yəhūdāh. Shaʿaf is its ancestor or its founder. The other [[Shaʿaf-fils-de-Yohday|Shaʿaf]], two verses earlier, has no town to his name.
+[[Madmannah|Madmannāh]] is a town in the far south of [[Yehudah|Yəhūdāh]]. Shaʿaf is its ancestor or its founder. The other [[Shaʿaf-fils-de-Yohday|Shaʿaf]], two verses earlier, has no town to his name.
 
 ## See also
 
 Parents: [[Kalev-fils-de-Ḥetsron|Kālév]], the father, and [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], the mother.
 
-Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]] and [[Yotam-fils-de-Yohday|Yōthām]], and others.
+His brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] and [[Tirḥanah|Tiřḥănāh]], and others.
 
 Son: [[Madmannah|Madmannāh]].
 

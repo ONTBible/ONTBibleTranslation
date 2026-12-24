@@ -9,13 +9,13 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Nəḥèmyāh* / נְחֶמְיָה) means “Yāh consoles”. Yāh is a short form of **YHWH**.
 
 ## Near the tombs
 
-This Nəḥèmyāh is not [[Neḥemyah-fils-de-Ḥakhalyah|the one who directs the work]]. He is the **sař**, the head, of half the district of Béth Tsūř, a town in the mountains of Yəhūdāh. His share of the wall runs through an old quarter. It goes as far as the place facing the tombs of the family of [[Dawid|Dāwid]], then to the “*pool that was made*”, and to the “*house of the **gibbōřīm***”, the warriors (*Nehemiah* 3:16). The book does not explain what this house was.
+This Nəḥèmyāh is not [[Neḥemyah-fils-de-Ḥakhalyah|the one who directs the work]]. He is the **sař**, the head, of half the district of [[Bet-Tsur|Béth Tsūř]], a town in the mountains of [[Yehudah|Yəhūdāh]]. His share of the wall runs through an old quarter. It goes as far as the place facing the tombs of the family of [[Dawid|Dāwid]], then to the “*pool that was made*”, and to the “*house of the **gibbōřīm***”, the warriors (*Nehemiah* 3:16). The book does not explain what this house was.
 
 ## See also
 

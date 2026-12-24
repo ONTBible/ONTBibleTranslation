@@ -8,7 +8,7 @@
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmōn* / עַמּוֹן) — de *ʿam* (*ʿam* / עַם), ==el pueblo==, y ante todo ==la parentela==, los que son de la misma sangre. Es la segunda palabra de [[Bèn-ʿAmmī]], *hijo de mi parentela*: el pueblo lleva el **shém** de su antepasado, y el **shém** dice ==la casa==.
 
@@ -18,7 +18,7 @@ El texto casi nunca dice «ʿAmmōn» a secas. De ciento seis usos, ==ciento cua
 
 ## El país
 
-Al oriente del [[Yařdén]], al borde del desierto, aguas arriba del torrente del Yabboq. Su ciudad es Řabbāh — *Řabbath bəné ʿAmmōn* —, a la que el corpus llama también ==la ciudad de la **məlūkhāh**==. Conserva su **shém** todavía hoy: es ʿAmman. Allí se mostraba la cama de hierro de [[ʿŌg]], el último de los **řəfāʾīm** (*Deuteronomio* 3:11).
+Al oriente del [[Yařdén]], al borde del desierto, aguas arriba del torrente del [[Yabboq]]. Su ciudad es [[Rabbah|Řabbāh]] — *Řabbath bəné ʿAmmōn* —, a la que el corpus llama también ==la ciudad de la **məlūkhāh**==. Conserva su **shém** todavía hoy: es ʿAmman. Allí se mostraba la cama de hierro de [[ʿŌg]], el último de los **řəfāʾīm** (*Deuteronomio* 3:11).
 
 Este pueblo dejó su propia escritura. Una botella de bronce hallada en Tell Siran, en ʿAmman, nombra a un «*ʿAmmīnādāv, rey de los hijos de ʿAmmōn*»: ==se llamaban a sí mismos como los llama el texto==. Una piedra de la ciudadela, del siglo IX antes de nuestra era, lleva el nombre de su dios, [[Milkom]].
 
@@ -26,15 +26,15 @@ Este pueblo dejó su propia escritura. Una botella de bronce hallada en Tell Sir
 
 Primero, ==un país dado==. Cuando [[Yisřāʾél]] bordea su frontera, **YHWH** dice: «*no los ataques, porque no te daré nada del país de los hijos de ʿAmmōn: a los hijos de* [[Lōt]] *se lo he dado*» (*Deuteronomio* 2:19). Los hijos de ʿAmmōn habían desposeído allí a su vez a un pueblo más antiguo, al que llamaban los [[Zamzummīm]].
 
-Luego, ==una puerta cerrada==. «*El ʿAmmōnī y el Mōʾāvī no entrarán en el* **qāhāl** *de* **YHWH**», porque no salieron al encuentro de [[Yisřāʾél]] con el pan y el agua, en el camino (*Deuteronomio* 23:4-5 (23:3-4)).
+Luego, ==una puerta cerrada==. «*El ʿAmmōnī y el [[Moʾav|Mōʾāvī]] no entrarán en el* **qāhāl** *de* **YHWH**», porque no salieron al encuentro de [[Yisřāʾél]] con el pan y el agua, en el camino (*Deuteronomio* 23:4-5 (23:3-4)).
 
-Luego, ==un adversario constante==. Yiftāḥ el Gilʿādī los combate (*Jueces* 11). El primer acto de Shāʾūl como rey es librar a Yāvésh de [[Gilʿād]], a cuya gente Nāḥāsh el ʿAmmōnī amenaza con reventarle el ojo derecho (*1 Samuel* 11). [[Dāwid]] manda sitiar Řabbāh, y es durante ese asedio, habiéndose quedado él en [[Yerushalayim|Yəřūshālayim]], cuando hace venir a [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
+Luego, ==un adversario constante==. [[Yiftaḥ|Yiftāḥ]] el [[Gilʿad|Gilʿādī]] los combate (*Jueces* 11). El primer acto de [[Shaʾul-fils-de-Qish|Shāʾūl]] como rey es librar a [[Yavesh|Yāvésh]] de [[Gilʿād]], a cuya gente [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] el ʿAmmōnī amenaza con reventarle el ojo derecho (*1 Samuel* 11). [[Dāwid]] manda sitiar [[Rabbah|Řabbāh]], y es durante ese asedio, habiéndose quedado él en [[Yerushalayim|Yəřūshālayim]], cuando hace venir a [[Bat-Shevaʿ|Bath-Shèvaʿ]] (*2 Samuel* 11).
 
 Y hasta el final. [[Yehoshafat|Yəhōshāfāt]] ve subir contra [[Yehudah|Yəhūdāh]] una coalición de los hijos de [[Mōʾāv]], de los hijos de ʿAmmōn y de la montaña de [[Séʿīř]] (*2 Crónicas* 20). Los **nəvīʾīm** los nombran entre los pueblos a los que se anuncia el **mishpāt**.
 
 ### Lo que entra a pesar de todo
 
-El corpus ==no cierra del todo==. [[Shelomoh|Shəlomoh]] toma mujeres ʿAmmŏniyyōth, y con ellas a su dios, [[Milkom]] — cosa que el texto le reprocha (*1 Reyes* 11:1-7). Pero una de ellas, Naʿămāh la ʿAmmōnīth, ==es la madre de Řəḥavʿām== (*1 Reyes* 14:21), y por ella pasa todo el linaje de los reyes de [[Yehudah|Yəhūdāh]].
+El corpus ==no cierra del todo==. [[Shelomoh|Shəlomoh]] toma mujeres ʿAmmŏniyyōth, y con ellas a su dios, [[Milkom]] — cosa que el texto le reprocha (*1 Reyes* 11:1-7). Pero una de ellas, [[Naʿamah-mere-de-Reḥavʿam|Naʿămāh]] la ʿAmmōnīth, ==es la madre de [[Reḥavʿam|Řəḥavʿām]]== (*1 Reyes* 14:21), y por ella pasa todo el linaje de los reyes de [[Yehudah|Yəhūdāh]].
 
 La misma historia que [[Mōʾāv]], y el corpus la deja en el mismo estado: ==un parentesco rechazado, y un parentesco que vuelve==.
 

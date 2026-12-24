@@ -8,7 +8,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) es un deseo: «¡que **ʾÉl** viva!» **ʾÉl** es el nombre de Dios en singular.
 

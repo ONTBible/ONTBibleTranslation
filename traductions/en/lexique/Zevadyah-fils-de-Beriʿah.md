@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה). The name means “Yāh has given a present”. *Yāh* is a short form of **YHWH**.
 
 ## Two cousins or an uncle?
 
-Zəvadyāh is the fourth son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Chronicles* 8:15). Two verses later, we read the same name again, among the sons of ʾÈlpaʿal (*1 Chronicles* 8:17). The two men are from the same tribe, Binyāmin. And if Bəřiʿāh is also a son of ʾÈlpaʿal, as the list suggests, [[Zevadyah-fils-d-ʾElpaʿal|the other Zəvadyāh]] is this one's uncle.
+Zəvadyāh is the fourth son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Chronicles* 8:15). Two verses later, we read the same name again, among the sons of [[ʾElpaʿal|ʾÈlpaʿal]] (*1 Chronicles* 8:17). The two men are from the same tribe, [[Binyamin|Binyāmin]]. And if [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] is also a son of [[ʾElpaʿal|ʾÈlpaʿal]], as the list suggests, [[Zevadyah-fils-d-ʾElpaʿal|the other Zəvadyāh]] is this one's uncle.
 
 ## See also
 

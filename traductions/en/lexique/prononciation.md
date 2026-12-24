@@ -1,22 +1,22 @@
 # How what is written is pronounced
 
-This page starts from zero. By the end, you will be able to say out loud any Hebrew word of the ONT, even without knowing a single Hebrew letter.
+This page starts from zero. By the end, you will be able to say out loud any Hebrew word of the ONT, even if you do not know a single Hebrew letter.
 
-It is long. Read it in several sittings, ==out loud==. A sound is learned with the mouth, not with the eyes.
+It is long. Read it in several sittings, ==out loud==. You learn a sound with your mouth, not with your eyes.
 
 ## Reading a word in three steps
 
 1. ==Cut== the word into pieces. A piece is a vowel and what surrounds it: *shā-lōm*.
-2. ==Find the piece where the voice presses==: *shah-LOHM*. It is almost always the last or the one before it.
+2. ==Find the piece that carries the stress==: *shah-LOHM*. It is almost always the last one or the one before it.
 3. ==Say== the stressed piece alone, then the whole word: *LOHM*, *shah-LOHM*.
 
-All the rest of this page serves to do these three steps without a mistake.
+Everything else on this page is there to help you take these three steps without a mistake.
 
 When we show how to say a word, we write it the English way, with the stressed piece in capitals. *oo* is read as in “moon”, and in *ah*, *eh*, *oh*, *uh* the *h* is silent. Only the letters whose sound needs a sign of its own keep it: *ř*, *ḥ*, *ʿ*, *kh*, *q*, *th*.
 
 ## A first word, step by step
 
-Take [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], חֲנוֹךְ. An English speaker is quick to read it “ha-nock”. Here is what the mouth has to do:
+Take [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], חֲנוֹךְ. English Bibles call him “Enoch”, and the first and last sounds of his name have been lost on the way. Here is what the mouth has to do:
 
 - *ḥ*: a warm breath from the bottom of the throat, as when you fog up a window;
 - *ă*: a very short *ah*;
@@ -28,7 +28,7 @@ You say *ḥah-NOHKH*, and the stress is on *NOHKH*.
 
 ## The sounds to learn one by one
 
-There are seven of them. Take them one at a time. Each has its gesture, an exercise and a word to practice with.
+There are seven of them. Some may already be yours: the *th* of “think” is English, and if you speak Arabic, you have almost all the others. Take them one at a time. Each has its gesture, an exercise and a word to practice with.
 
 ### ř — ר
 
@@ -44,9 +44,9 @@ The rolled *r*, as in Spanish, Italian or Arabic. The tip of the tongue taps beh
 
 A strong, warm *h*. It is the ح of Arabic.
 
-*The exercise.* Breathe on a window to fog it up. Do it again while tightening the bottom of your throat a little, where you feel what you swallow going down. The breath becomes stronger and warmer. That is the *ḥ*.
+*The exercise.* Breathe on a window to fog it up. Do it again while tightening the bottom of your throat a little, where you feel things go down when you swallow. The breath becomes stronger and warmer. That is the *ḥ*.
 
-*The check.* ==Nothing scrapes and nothing vibrates.== It is neither the Spanish *jota*, nor the *ch* of Scottish *loch*, nor the “ch” of “chat”. And it is stronger than the *h* of “house”.
+*The check.* ==Nothing scrapes and nothing vibrates.== If you hear the *ch* of Scottish *loch* or the *jota* of Spanish, you are too high in the mouth. If you hear the *h* of “house”, you are too gentle. And it is never the “ch” of “chat”.
 
 *A word.* **ḥèsèd**: *ḤEH-sehd*.
 
@@ -54,7 +54,7 @@ A strong, warm *h*. It is the ح of Arabic.
 
 The throat tightens in the same place as for the *ḥ*, but ==the voice comes through==. The sound is full, a little strangled. It is the ع of Arabic.
 
-*The exercise.* Say “aaah” as you do at the doctor's. Without stopping, tighten the bottom of your throat, as if you were about to swallow. The sound changes and is pinched. Let go: the passage between the two is the *ʿ*.
+*The exercise.* Say “aaah” as you do at the doctor's. Without stopping, tighten the bottom of your throat, as if you were about to swallow. The sound changes; it is pinched. Let go: the passage between the two is the *ʿ*.
 
 *A word.* **ʿōlām**: *ʿoh-LAHM*.
 
@@ -66,7 +66,7 @@ The *ch* of German *Bach*, or the *jota* of Spanish. The air rubs against the ba
 
 *The exercise.* Say *k* and hold the air back. Then let it through without quite lifting the tongue away: the *k* turns into a rubbing sound.
 
-*A word.* **mèlèkh**: *MEH-lehkh*. The sound is there at the end of a word too, and it is heard.
+*A word.* **mèlèkh**: *MEH-lehkh*. The sound is there at the end of a word too, and it does not turn into a *k*.
 
 ### q — ק
 
@@ -74,13 +74,13 @@ A *k* made at the very back of the mouth, against the uvula. It is the ق of Ara
 
 *The exercise.* Say “coo”, and feel where the tongue touches. Do it again, touching as far back as you can. The sound becomes duller and more hollow.
 
-*A word.* **qodèsh**: *QOH-dehsh*. It is not the “qu” of “queen”.
+*A word.* **qodèsh**: *QOH-dehsh*. It is not the “qu” of “queen”: no *w* comes after it.
 
 ### th — ת without a dot
 
 The *th* of “think”. The tip of the tongue touches the teeth, and the air passes.
 
-*The exercise.* You already have this sound. Say “think”, and hold the beginning.
+*The exercise.* Say “think”, and hold the beginning. Then keep the voice out of it: this is never the *th* of “this”.
 
 *A word.* **bəřīth**: *buh-ŘEETH*. With a dot, the same letter is said *t*: *tōřāh*.
 
@@ -105,12 +105,12 @@ And **ḥokhmāh** carries both breaths at once: *ḥohkh-MAH*. The *ḥ* is mad
 
 ## The letters that trick the eye
 
-These are said without effort. It is their spelling that can mislead.
+These are easy to say. Only the spelling can mislead you.
 
-- *sh*: as in “ship”. *Shabbāth* begins like “shut”.
-- *ts*: in a single movement, as at the end of “cats”.
+- *sh*: as in “ship”. *Shabbāth* begins like “shark”.
+- *ts*: in a single movement, as at the end of “cats”. English keeps it for the end of a word; Hebrew can begin with it.
 - *w*: the *w* of “week”, with rounded lips. *Dāwid*: *dah-WEED*.
-- *y*: as in “yes”. *Yisřāʾél*.
+- *y*: as in “yes”. [[Yisraʾel|Yisřāʾél]].
 - *h*: a real breath, as in “house”. It is heard in the middle of a word too: *ʾĔlohīm* is said *ʾeh-loh-HEEM*, and not “elo-eem”. At the end of a word, it is almost never heard.
 - *g*: always hard, as in “garden”, even before *i* and *é*: **gibbōř**.
 - *s*: always the one in “sun”, even between two vowels: **ḥèsèd** is not “hezed”.
@@ -135,6 +135,8 @@ One other letter splits in two by the place of a dot above it: שׁ is said *sh*
 ## The vowels
 
 In Hebrew, the consonant is a letter, and the vowel a small sign placed below it, above it or inside it. Here is each sign under the letter א.
+
+One warning before you start. ==The long vowels of English move.== Say “go” slowly, then “day”: your mouth does not finish where it began. In Hebrew, it stays still until the vowel is over.
 
 ### a — אַ pataḥ
 
@@ -172,28 +174,32 @@ A very short vowel, almost swallowed, like the *a* at the start of “about”. 
 
 The letters of the throat, ʾ, *h*, *ḥ* and *ʿ*, are hard to say with a swallowed vowel. So they take a short vowel: *ă*, *ĕ* or *ŏ*. It is an *ah*, an *eh* or an *oh* that is barely touched. *ʾĔlohīm*: the first piece goes by very fast.
 
-## The nose never speaks
+## Every vowel keeps its color
 
-In English, a vowel before an *m* or an *n* easily slips a little into the nose. In Hebrew, keep it in the mouth. An *a* followed by an *m* is said *ah*, then *m*:
+Say “banana”. There are three *a*'s, and you gave its full sound to only one. The other two became “uh”. English does this all day long: the voice leans on one piece of the word, and the vowels around it fade.
 
-- **ʾādām** ends like “calm”;
-- **shālōm** ends like “home”;
-- *ʾāmén* ends like “rain”.
+Hebrew leans on one piece too, but ==the other vowels stay what they are==:
 
-==English already closes these two consonants==, so this one is easy for you: close your lips on the *m*, touch your teeth on the *n*.
+- **shālōm** is *shah-LOHM*, not “shuh-LOHM”;
+- **ʾādām** is *ʾah-DAHM*, not “uh-DAHM”, and certainly not “AD-um”;
+- **ḥèsèd** is *ḤEH-sehd*, not “HEH-sud”.
+
+==This is the English mistake that is hardest to hear in yourself.== Only one Hebrew vowel is allowed to fade, and the ONT gives it its own sign: *ə*.
+
+The ends of these words are easy for you. **shālōm** closes like “home”, and **ʾādām** like “calm”: press your lips together on the *m*, touch the ridge behind your teeth on the *n*, and you are there.
 
 ## Holding a vowel, or passing over it quickly
 
 Two cases are enough.
 
-- ==You hold it== if the voice presses on it, or if its piece ends with it: *shā-LŌM*, both are held.
+- ==You hold it== if it is stressed, or if its piece ends with it: *shā-LŌM*, both are held.
 - ==You pass over it quickly== if its piece ends with a consonant and is not stressed: the *o* of *ḥohkh-MAH*, the *ee* of *meets-ŘAH-yeem*.
 
 The bar of *ī*, *ō*, *ū* says something else: that a letter, in the Hebrew text, goes with the vowel. The one of *ā* says that the sign is a qamets.
 
 ## Double letters
 
-A letter written twice is held for a moment, as in Italian, or as the *k* sound in “bookcase”. **mabbūl**: close your lips on the first *b*, wait, open on the second. *Shabbāth*: *shahb-BAHTH*.
+A letter written twice is held for a moment, as in Italian, or as the *k* sound in “bookcase”. In English, “rabbit” has two *b*'s on paper and one in the mouth. In Hebrew, you hear both. **mabbūl**: close your lips on the first *b*, wait, open on the second. *Shabbāth*: *shahb-BAHTH*.
 
 ==There is one double that is not written.== After *ha-*, which means “the”, the next consonant is held too. *ha-shāmayim*, the heavens, is said *hahsh-shah-MAH-yeem*. The same goes after *wa-* before a verb: *wa-yoʾmèř*, “and he said”, is said *wahy-YOH-mehř*. The letters of the throat and the *ř* are not doubled: *hā-ʾāřèts*, *hah-ʾAH-řehts*.
 
@@ -213,14 +219,14 @@ A letter written twice is held for a moment, as in Italian, or as the *k* sound 
 
 ## Where to stress
 
-The scribes noted, on each word, the syllable where the voice presses. It is ==the last one three times out of four, and the one before it one time out of four==. Four questions are enough to find it almost every time.
+The scribes marked, on each word, the syllable that carries the stress. It is ==the last one three times out of four, and the one before it one time out of four==. Four questions are enough to find it almost every time.
 
 1. ==Does the word end in *-ayim*?== Stress the *a*: *MAH-yeem*, *meets-ŘAH-yeem*, *shah-MAH-yeem*.
 2. ==Are its last two vowels *è-è*, *é-è* or *o-è*, with a consonant at the end?== Stress the first of the two: *MEH-lehkh*, *SAY-fehř*, *QOH-dehsh*. This is not true for *-èh*, nor for *-hèm*, *-khèm* and *-tèm*: there, the stress is on the end, as in *moh-SHEH*.
 3. ==Does it end in *-èkhā*, *-èhā*, *-énū* or *-āhū*?== Stress the vowel that opens the ending: *ʾeh-loh-HAY-noo*, *yeeř-muh-YAH-hoo*.
 4. ==If not, stress the last one==: *shah-LOHM*, *ʾahv-řah-HAHM*, *toh-ŘAH*. The little *ah* at the end does not count.
 
-We tried these four rules on the whole Hebrew text, more than two hundred thousand words. ==They are right 88 times out of 100.== For the others, you have to look: each entry of the lexicon writes in capitals the syllable that is stressed, as the text carries it.
+We tried these four rules on the whole Hebrew text, more than two hundred thousand words. ==They are right 88 times out of 100.== For the others, you have to look: each entry of the lexicon writes in capitals the syllable that is stressed, as the text marks it.
 
 ## Nine words taken apart
 
@@ -246,7 +252,7 @@ The first goes by very fast. The *h* of the third is breathed out: it is the one
 
 Two pieces: *bə*, *řīth*. The end is stressed.
 
-The first vowel is almost swallowed. The *ř* taps with the tip of the tongue. The tongue ends against the teeth, and the air passes.
+The first vowel is almost swallowed. The tip of the tongue taps the *ř*. The tongue ends against the teeth, and the air passes.
 
 *ŘEETH*. *buh-ŘEETH*.
 
@@ -328,22 +334,22 @@ Breathe after *ʾĔlohīm*: the scribes marked the great pause of the verse ther
 
 ## The seven mistakes to avoid
 
-- Saying the English *r*, where the tongue touches nothing. The *ř* taps with the tip of the tongue.
-- Letting a vowel slip into the nose before an *m* or an *n*.
-- Saying *u* as in “cut”. It is always “oo”.
-- Forgetting the *h* of *ʾĔlohīm* and of *ʾAvřāhām*.
+- Saying the English *r*, where the tongue touches nothing. The *ř* is a tap of the tip of the tongue.
+- Turning the unstressed vowels into “uh”. It is *shah-LOHM*, not “shuh-LOHM”.
+- Letting *é* and *o* slide, as in “day” and “go”. The mouth stays still.
+- Saying *u* as in “cut” or “music”. It is always “oo”.
+- Forgetting the *h* in the middle of *ʾĔlohīm* and of *ʾAvřāhām*.
 - Swallowing the last consonant.
 - Saying *z* for an *s* between two vowels.
-- Turning the unstressed vowels into “uh”, as English does. In Hebrew, one piece of the word stands above the others, but it is *shah-LOHM*, not “shuh-LOHM”.
 
 ## Practicing
 
 1. Take a single word. First say the stressed piece, then add what comes before it, piece by piece. That is how the nine words above are written.
 2. Say it slowly five times, then at normal speed.
 3. Record yourself with your phone, and listen again while following the entry.
-4. ==One new sound a day is enough.== Begin with the *m*, the *n* and the last consonant: they ask for no new gesture, and you will already be better understood.
+4. ==One new sound a day is enough.== Begin with the vowels that must not fade, and with the last consonant: they ask for no new gesture, and people will already understand you better.
 
-To hear a Hebrew that is very close, listen to [*Genesis* 1, verses 1 to 13, read by Alex Foreman](https://doi.org/10.11647/OBP.0163.06). It is the reading of Tiberias: the next section says how it differs from ours.
+To hear a Hebrew very close to this one, listen to [*Genesis* 1, verses 1 to 13, read by Alex Foreman](https://doi.org/10.11647/OBP.0163.06). It is the reading of Tiberias: the next section says how it differs from ours.
 
 ## Where Tiberias said it differently
 
@@ -359,8 +365,8 @@ The dots and accents of the text come from scribes who lived in Tiberias, at the
 
 ## How we know this
 
-No one recorded the voice of an ancient Hebrew. It is recovered by four paths: the sister languages, the Hebrew names written in Greek and in Latin, the treatises of the grammarians of the Middle Ages, and the Jewish readings that have stayed alive.
+No one recorded the voice of an ancient Hebrew. Four paths lead back to it: the sister languages, the Hebrew names written in Greek and in Latin, the treatises of the grammarians of the Middle Ages, and the Jewish readings that have stayed alive.
 
-- [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), volume I, 2020. It is the reference study on the reading of Tiberias, from which the dots of the text come. For each letter: *v* page 150, *w* page 171, *ḥ* page 193, *kh* page 204, *ʿ* page 209, *q* page 221, *ř* page 223, *th* page 237. The vowels are described on page 244, their length on page 268, the swallowed vowel on page 305, the little *ah* at the end on page 289. *Genesis* 1 is transcribed there sound by sound from page 614 on; there you can see the consonant doubled after *ha-* and *wa-*.
+- [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), volume I, 2020. This is the reference study on the reading of Tiberias, from which the dots of the text come. For each letter: *v* page 150, *w* page 171, *ḥ* page 193, *kh* page 204, *ʿ* page 209, *q* page 221, *ř* page 223, *th* page 237. The vowels are described on page 244, their length on page 268, the swallowed vowel on page 305, the little *ah* at the end on page 289. *Genesis* 1 is transcribed there sound by sound from page 614 on; there you can see the consonant doubled after *ha-* and *wa-*.
 - [Carlo Meloni, *The Resh Riddle*](https://en-humanities.tau.ac.il/sites/humanities_en.tau.ac.il/files/media_server/humanities/linguistics/Dissertations%20and%20Theses/%D7%A7%D7%A8%D7%9C%D7%95%20%D7%9E%D7%9C%D7%95%D7%A0%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%AA%20%D7%AA%D7%96%D7%94.pdf), Tel Aviv University, 2021. The rolled *r* of the origins, pages 61 to 67; its move toward the throat, pages 67 to 72. A contrary opinion is reported there on page 36: Gumpertz thought that the *r* of the throat was the first.
 - ==The Hebrew text== of the Leningrad Codex, about 1008. The accents have been counted word by word: 75% on the last syllable, 25% on the one before it. The four rules above were tried on these same accents.

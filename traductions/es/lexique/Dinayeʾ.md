@@ -6,7 +6,7 @@
 
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Dīnāyéʾ* / דִּינָיֵא). No se sabe qué significa este nombre.
 
@@ -14,7 +14,7 @@
 
 La palabra está en plural. Designa probablemente a la gente de un pueblo o de un país que ya no se sabe situar.
 
-Encabezan una larga lista, en una carta enviada al rey de Pāřas. [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] y [[Shimshay]] enumeran en ella a todos los que se quejan con ellos de Yəřūshālayim: los Dīnāyéʾ, y luego gente de Bāvèl, de Shūshan, de ʿÉlām y de otros lugares (*Esdras* 4:9). El versículo siguiente explica su presencia: un rey los había desplazado e instalado en Shoməřōn.
+Encabezan una larga lista, en una carta enviada al rey de [[Paras|Pāřas]]. [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] y [[Shimshay]] enumeran en ella a todos los que se quejan con ellos de [[Yerushalayim|Yəřūshālayim]]: los Dīnāyéʾ, y luego gente de [[Bavel|Bāvèl]], de [[Shushan|Shūshan]], de [[ʿElam|ʿÉlām]] y de otros lugares (*Esdras* 4:9). El versículo siguiente explica su presencia: un rey los había desplazado e instalado en [[Shomron|Shoməřōn]].
 
 ## Cómo lo sabemos
 

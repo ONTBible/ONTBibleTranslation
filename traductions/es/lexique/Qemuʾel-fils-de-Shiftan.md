@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Qəmūʾél* / קְמוּאֵל). El nombre une probablemente el verbo *qūm*, levantarse, y **ʾÉl**, Dios.
 
 ## El jefe de ʾÈfřayim
 
-A Qəmūʾél lo designan para [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], en el sexto lugar de los diez hombres que repartirán Kənaʿan (*Números* 34:24). En su tribu ya hay alguien más conocido: Yəhōshuaʿ, que conducirá a todo el pueblo. Tendrán que trabajar juntos, porque Yəhōshuaʿ y el **kohén** ʾÈlʿāzāř presiden el reparto (*Números* 34:17).
+A Qəmūʾél lo designan para [[ʾEfrayim|ʾÈfřayim]], en el sexto lugar de los diez hombres que repartirán [[Kenaʿan|Kənaʿan]] (*Números* 34:24). En su tribu ya hay alguien más conocido: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que conducirá a todo el pueblo. Tendrán que trabajar juntos, porque [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] y el **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] presiden el reparto (*Números* 34:17).
 
-Un [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]] más antiguo era sobrino de ʾAvřāhām.
+Un [[Qemuʾel-fils-de-Naḥor|Qəmūʾél]] más antiguo era sobrino de [[ʾAvraham|ʾAvřāhām]].
 
 ## Ver también
 

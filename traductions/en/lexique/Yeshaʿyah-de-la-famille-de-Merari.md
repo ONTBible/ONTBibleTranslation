@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yəshaʿyāh* / יְשַׁעְיָה) means “the deliverance of Yāh”. Yāh is a short form of **YHWH**.
 
 ## Come with Ḥăshavyāh
 
-Yəshaʿyāh descends from [[Merari|Məřāřī]], one of the three sons of Léwī. He is living at Kāsifyāʾ, or near there, when envoys from ʿÈzřāʾ come to ask for men for the sanctuary of Yəřūshālayim.
+Yəshaʿyāh descends from [[Merari|Məřāřī]], one of the three sons of [[Lewi-fils-de-Yaʿaqov|Léwī]]. He is living at [[Kasifyaʾ|Kāsifyāʾ]], or near there, when envoys from [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] come to ask for men for the sanctuary of [[Yerushalayim|Yəřūshālayim]].
 
 He leaves. The verse names him with [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], and counts twenty men of their kin, brothers and sons (*Ezra* 8:19).
 

@@ -9,25 +9,25 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==to remember==, and *Yāh*. ==**YHWH** has remembered.== To remember, in Hebrew, is ==to act for the one who is remembered==. ==It is the same **shém**== as that of the **nāvīʾ** of the return, [[Zekharyah-le-naviʾ|Zəkhařyāh, the nāvīʾ]], and of the **kohén** stoned in the courtyard, [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, son of Yəhōyādāʿ]] — a name of **kohănīm** as much as of **nəvīʾīm**. Greek writes it Ζαχαρίας; it is the same name.
 
 ## The kohén in the hékhāl
 
-Zəkhařyāh, **kohén** of the division of ʾĂviyyāh, in the time of *Hērōdēs* (Herod), king of Judea (*Luke* 1:5). The division of ʾĂviyyāh is ==the eighth of the twenty-four divisions== that *1 Chronicles* assigns to the **kohănīm** by lot (*1 Chronicles* 24:10). His wife, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], is ==of the daughters of ʾAhăřon==: both houses are of **kohănīm**. “*Both were* **tsaddīqīm** *before* **ʾĔlohīm**”, and they have no child; they are advanced in their days (*Luke* 1:6-7).
+Zəkhařyāh, **kohén** of the division of [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], in the time of [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] (Herod), king of [[Yehudah|Yəhūdāh]] (*Luke* 1:5). The division of [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] is ==the eighth of the twenty-four turns of service== that *1 Chronicles* assigns to the **kohănīm** by lot (*1 Chronicles* 24:10). His wife, [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], is ==of the daughters of [[ʾAharon|ʾAhăřon]]==: both houses are of **kohănīm**. “*Both were* **tsaddīqīm** *before* **ʾĔlohīm**”, and they have no child; they are advanced in their days (*Luke* 1:6-7).
 
-The lot chooses him to offer incense in the *hékhāl* (*Luke* 1:9). ==[[Gavřīʾél]] stands there, to the right of the altar==, and announces a son to him. He asks how he will know it (*Luke* 1:18), and he receives silence: ==mute until the birth==. When they want to name the child after his father, he asks for a tablet and writes: “*Yōḥānān is his name*” (*Luke* 1:63). Then his mouth opens.
+The lot chooses him to offer incense in the *hékhāl* (*Luke* 1:9). ==[[Gavřīʾél]] stands there, to the right of the altar==, and announces a son to him. He asks how he will know it (*Luke* 1:18), and he receives silence: ==mute until the birth==. When they want to name the child after his father, he asks for a tablet and writes: “[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *is his name*” (*Luke* 1:63). Then his mouth opens.
 
 ## The song of a man who remembers
 
 He is filled with **Řūaḥ ha-Qodèsh**, and he speaks as the **nəvīʾīm** speak (*Luke* 1:67). His song says, among other things, that **ʾĔlohīm** willed ==to remember his holy **Bəřīth**, the oath== sworn to [[ʾAvřāhām]] (*Luke* 1:72-73).
 
-*Zəkhařyāh*, **YHWH** remembers. *ʾĔlīshèvaʿ*, his wife, ==my **ʾÉl** is an oath==. ==Both names are in the sentence.== Lūqās writes in Greek and does not point it out; it is the Hebrew behind the names that lets the ONT hear it.
+*Zəkhařyāh*, **YHWH** remembers. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], his wife, ==my **ʾÉl** is an oath==. ==Both names are in the sentence.== [[Loukas|Lūqās]] writes in Greek and does not point it out; it is the Hebrew behind the names that lets the ONT hear it.
 
 ## See also
 
-His son: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. His wife: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ, mother of Yōḥānān]], who bears the name of ʾAhăřon's wife, [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ, daughter of ʿAmmīnādāv]]. The one who speaks to him in the *hékhāl*: [[Gavřīʾél]]. The relative who comes to their home: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
+His son: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. His wife: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ, mother of Yōḥānān]], who bears the name of [[ʾAharon|ʾAhăřon]]'s wife, [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ, daughter of ʿAmmīnādāv]]. The one who speaks to him in the *hékhāl*: [[Gavřīʾél]]. The relative who comes to their home: [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
 
 The same **shém**, borne by others: [[Zekharyah-le-naviʾ|Zəkhařyāh, the nāvīʾ]], [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, son of Yəhōyādāʿ]].
 

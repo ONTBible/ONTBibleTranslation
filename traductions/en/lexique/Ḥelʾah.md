@@ -8,13 +8,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥèlʾāh* / חֶלְאָה). The meaning of this name is not certain. A Hebrew word written in the same way means “rust”.
 
 ## Two wives, two lists of sons
 
-[[ʾAshḥur|ʾAshḥūř]], the father of Təqōaʿ, has two wives: “*Ḥèlʾāh and Naʿăřāh*” (*1 Chronicles* 4:5). Ḥèlʾāh is named first. Yet the list gives first the sons of [[Naʿarah|Naʿăřāh]], then hers: Tsèřèth, Yitsḥař and ʾÈthnan (*1 Chronicles* 4:7).
+[[ʾAshḥur|ʾAshḥūř]], the father of [[Teqoaʿ|Təqōaʿ]], has two wives: “*Ḥèlʾāh and [[Naʿarah|Naʿăřāh]]*” (*1 Chronicles* 4:5). Ḥèlʾāh is named first. Yet the list gives first the sons of [[Naʿarah|Naʿăřāh]], then hers: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] and [[ʾEtnan|ʾÈthnan]] (*1 Chronicles* 4:7).
 
 The next verse begins with [[Qots|Qōts]], without saying whose son he is. He is often counted among her children.
 

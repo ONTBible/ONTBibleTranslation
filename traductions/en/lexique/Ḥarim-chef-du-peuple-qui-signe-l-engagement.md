@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥāřim* / חָרִם) means “consecrated”: set apart for God.
 
 ## A name of kohănīm among the leaders of the people
 
-Ḥāřim is above all the name of a large family of **kohănīm**, those who serve in the sanctuary: 1,017 men at the return from Bāvèl (*Ezra* 2:39). It signed the pledge with its own people (*Nehemiah* 10:6 (10:5)). This other Ḥāřim signs further down, with the leaders of the people, between [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] and [[Baʿanah-dernier-à-signer-l-engagement|Baʿănāh]] (*Nehemiah* 10:28 (10:27)). A [[Ḥarim-ancêtre-de-320-hommes-revenus|family of the people]] also bore this name (*Ezra* 2:32). He is perhaps its representative. The text does not say.
+Ḥāřim is above all the name of a large family of **kohănīm**, those who serve in the sanctuary: 1,017 men at the return from [[Bavel|Bāvèl]] (*Ezra* 2:39). It signed the pledge with its own people (*Nehemiah* 10:6 (10:5)). This other Ḥāřim signs further down, with the leaders of the people, between [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] and [[Baʿanah-dernier-à-signer-l-engagement|Baʿănāh]] (*Nehemiah* 10:28 (10:27)). A [[Ḥarim-ancêtre-de-320-hommes-revenus|family of the people]] also bore this name (*Ezra* 2:32). He is perhaps its representative. The text does not say.
 
 ## The same name
 

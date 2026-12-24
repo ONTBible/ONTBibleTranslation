@@ -8,13 +8,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה): we do not know what this name means. Both men and women bear it.
 
 ## A father, or a mother?
 
-The chief of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] is called [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]], “*son of Maʿăkhāh*” (*1 Chronicles* 27:16). In this list, each chief is named with his father. So Maʿăkhāh is thought to be a man. But several women have this name, among them a wife of Dāwid, the mother of ʾAvshālōm (*2 Samuel* 3:3). The verse gives no other detail.
+The chief of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] is called [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]], “*son of Maʿăkhāh*” (*1 Chronicles* 27:16). In this list, each chief is named with his father. So Maʿăkhāh is thought to be a man. But several women have this name, among them a wife of [[Dawid|Dāwid]], the mother of [[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3). The verse gives no other detail.
 
 ## See also
 

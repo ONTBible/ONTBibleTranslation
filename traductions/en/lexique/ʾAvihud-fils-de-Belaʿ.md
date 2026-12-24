@@ -10,15 +10,15 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīhūd* / אֲבִיהוּד). The name means “my father is majesty”.
 
 ## A grandson of Binyāmin
 
-[[Belaʿ-fils-de-Binyamin|Bèlaʿ]] is the first son of Binyāmin. ʾĂvīhūd is the third of his sons in the list (*1 Chronicles* 8:3).
+[[Belaʿ-fils-de-Binyamin|Bèlaʿ]] is the first son of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. ʾĂvīhūd is the third of his sons in the list (*1 Chronicles* 8:3).
 
-His name joins two words: *ʾāv*, the father, and *hōd*, majesty. One of the sons of ʾAhăřon has almost the same name, ʾĂvīhūʾ (*Exodus* 6:23). To the ear, they could be confused. In Hebrew, the last letter separates them.
+His name joins two words: *ʾāv*, the father, and *hōd*, majesty. One of the sons of [[ʾAharon|ʾAhăřon]] has almost the same name, [[ʾAvihuʾ|ʾĂvīhūʾ]] (*Exodus* 6:23). To the ear, they could be confused. In Hebrew, the last letter separates them.
 
 ## See also
 

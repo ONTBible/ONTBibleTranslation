@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Sèřèd* / סֶרֶד). No se sabe qué significa este nombre.
 
 ## El primogénito de Zəvūlun
 
-Sèřèd es nombrado a la cabeza de los tres hijos de [[Zevulun|Zəvūlun]], entre los que bajan a Mitsřayim (*Génesis* 46:14). Su abuelo Yaʿăqov hace el viaje en uno de los carros enviados por Pařʿoh (*Génesis* 46:5).
+Sèřèd es nombrado a la cabeza de los tres hijos de [[Zevulun|Zəvūlun]], entre los que bajan a [[Mitsrayim|Mitsřayim]] (*Génesis* 46:14). Su abuelo [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hace el viaje en uno de los carros enviados por [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] (*Génesis* 46:5).
 
-Sus descendientes volverán de Mitsřayim a pie, a través del desierto. A orillas del Yařdén, son contados con el nombre de «*clan del Sařdī*» (*Números* 26:26). En hebreo, el nombre de Sèřèd se transforma un poco cuando pasa a ser el de una familia.
+Sus descendientes volverán de [[Mitsrayim|Mitsřayim]] a pie, a través del desierto. A orillas del [[Yarden|Yařdén]], son contados con el nombre de «*clan del Sařdī*» (*Números* 26:26). En hebreo, el nombre de Sèřèd se transforma un poco cuando pasa a ser el de una familia.
 
 ## Ver también
 

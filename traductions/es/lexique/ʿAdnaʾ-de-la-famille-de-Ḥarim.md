@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿAdnāʾ* / עַדְנָא) significa «placer».
 
 ## Jefe de una gran casa
 
-La familia de Ḥāřim es una de las más numerosas entre los **kohănīm**. Mil diecisiete de sus hombres habían vuelto de Bāvèl (*Esdras* 2:39). ʿAdnāʾ la dirige en tiempos del gran **kohén** Yōyāqīm (*Nehemías* 12:15). En la lista de la vuelta, en el mismo lugar, se lee [[Reḥum-revenu-avec-Zerubbavel|Řəḥum]] en vez de Ḥāřim (*Nehemías* 12:3). Los dos nombres tienen las mismas tres letras principales, en un orden distinto. Un copista pudo cambiarlas de sitio.
+La familia de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] es una de las más numerosas entre los **kohănīm**. Mil diecisiete de sus hombres habían vuelto de [[Bavel|Bāvèl]] (*Esdras* 2:39). ʿAdnāʾ la dirige en tiempos del gran **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemías* 12:15). En la lista de la vuelta, en el mismo lugar, se lee [[Reḥum-revenu-avec-Zerubbavel|Řəḥum]] en vez de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Nehemías* 12:3). Los dos nombres tienen las mismas tres letras principales, en un orden distinto. Un copista pudo cambiarlas de sitio.
 
 ## El mismo nombre
 

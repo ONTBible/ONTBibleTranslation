@@ -1,0 +1,42 @@
+# Ḥăshavyāh、Qəʿīlāhの長
+
+## 発音
+
+*ḥa-shav-YA* — *YA*を強く発音します。
+
+- *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
+- *sh*：「シャ」の最初の音です。
+- *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Ḥăshavyāh* / חֲשַׁבְיָה)は「Yāhは心にとめた」という意味です。誰かを数に入れて、忘れずにいることです。Yāhは**YHWH**の短い形です。
+
+## 自分の地区の名で
+
+Ḥăshavyāhは、[[Qeʿilah|Qəʿīlāh]]の地区の半分の**sař**、つまり長です。彼は「*自分の地区のために*」城壁を直します（*ネヘミヤ記* 3:17）。[[Qeʿilah|Qəʿīlāh]]は、すぐ近くではありません。[[Yehudah|Yəhūdāh]]の低い土地にある町です。何百年も前に、[[Dawid|Dāwid]]が、打ち場の穀物を奪う略奪者たちからこの町を救ったことがありました（*サムエル記上* 23:1-5）。地区のもう半分の長も、工事場に来ています。[[Bawway]]です。すぐ次のところで働いています。
+
+## 同じ名の人
+
+ほかに6人がこの名を持っています。
+
+- [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh、Ḥilqiyyāhの一族の人]]
+- [[Ḥashavyah-fils-d-ʾAmatsyah|Ḥăshavyāh、ʾĂmatsyāhの息子]]
+- [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh、Būnnīの息子]]
+- [[Ḥashavyah-fils-de-Mattanyah|Ḥăshavyāh、Mattanyāhの息子]]
+- [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh、Qəmūʾélの息子]]
+- [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh、Kāsifyāʾから来た人]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、חֲשַׁבְיָהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、2811番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · חֲשַׁבְיָה
+
+この名を持つ人は何人もいます。2811番は、その全員に共通の番号です。

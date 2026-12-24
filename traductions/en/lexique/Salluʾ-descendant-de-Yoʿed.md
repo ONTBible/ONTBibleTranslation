@@ -8,15 +8,15 @@
 - *ʾ*: written, but not heard here.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Salluʾ* / סַלֻּא). We do not know what this name means.
 
 ## The first of his tribe in the city
 
-Yəřūshālayim has its walls again, and people are needed to live there. Sallūʾ is one of those who live in it. ==For the tribe of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], he is the one the list names first==, with seven ancestors (*Nehemiah* 11:7).
+[[Yerushalayim|Yəřūshālayim]] has its walls again, and people are needed to live there. Sallūʾ is one of those who live in it. ==For the tribe of [[Binyamin|Binyāmin]], he is the one the list names first==, with seven ancestors (*Nehemiah* 11:7).
 
-The book of *Chronicles* gives a very similar list. It mentions a [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], also a son of Məshullām, but with other ancestors (*1 Chronicles* 9:7). He may be the same man.
+The book of *Chronicles* gives a very similar list. It mentions a [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], also a son of [[Meshullam-fils-de-Hodawyah|Məshullām]], but with other ancestors (*1 Chronicles* 9:7). He may be the same man.
 
 ## See also
 

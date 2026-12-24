@@ -8,11 +8,11 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥāřān* / חָרָן) is ==a city==, in the upper part of Mesopotamia, near the border between the Turkey and the Syria of today.
 
-Its name says what it is. In Akkadian, *ḫarrānu* means ==the road==, and also the caravan that walks on it. Look at a map: here, the road from Damascus joins the great road that goes from Nineveh to Carchemish. The city sits on the crossroads.
+Its name says what it is. In Akkadian, *ḫarrānu* means ==the road==, and also the caravan that travels on it. Look at a map: here, the way from [[Dammeseq|Dammèsèq]] joins the great road that runs from Nineveh to Carchemish. The city sits right on the crossroads.
 
 ==Watch out for the brother.== [[Hāřān]], the brother of [[ʾAvřām]], begins with a *hé* (ה), and the city with a *ḥét* (ח). They are two names.
 
@@ -32,11 +32,11 @@ Then the word comes, and the road begins again. [[ʾAvřām]] is seventy-five ye
 
 ## Two generations later
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has stolen his brother's blessing, and he has to flee. His mother tells him: go “*to Lāvān my brother, in Ḥāřān*” (*Genesis* 27:43). He travels his grandfather's road again, in the other direction.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has stolen his brother's blessing, and he has to flee. His mother tells him: go “*to [[Lavan|Lāvān]] my brother, in Ḥāřān*” (*Genesis* 27:43). He travels his grandfather's road again, in the other direction.
 
-Near a well, he asks some shepherds where they are from. “*From Ḥāřān, we are*” (*Genesis* 29:4). And Řāḥél arrives with the flock.
+Near a well, he asks some shepherds where they are from. “*From Ḥāřān, we are*” (*Genesis* 29:4). And [[Raḥel|Řāḥél]] arrives with the flock.
 
-The city appears again later in the prophets and in *Kings*. A king of [[ʾAssur|ʾAshshūř]] boasts that his fathers destroyed it (*2 Kings* 19:12). And its merchants sell in Tsoř (*Ezekiel* 27:23): the crossroads is still at work.
+The city appears again later in the **nəvīʾīm** and in *Kings*. A king of [[ʾAssur|ʾAshshūř]] boasts that his fathers destroyed it (*2 Kings* 19:12). And its merchants sell in [[Tsor|Tsoř]] (*Ezekiel* 27:23): the crossroads is still at work.
 
 ## See also
 

@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÉl Pāʾřān* / אֵיל פָּארָן). La segunda palabra es el desierto de [[Pāʾřān]]. La primera es ==un gran árbol==: la vieja traducción griega dice «*el terebinto de Faran*».
 

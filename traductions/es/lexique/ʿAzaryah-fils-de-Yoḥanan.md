@@ -8,23 +8,23 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). El nombre significa «Yāh ha ayudado». *Yāh* es una forma corta de **YHWH**.
 
 ## El único con un comentario
 
-La lista de los **kohănīm** alinea a padres e hijos, casi sin una palabra más. Al llegar a ʿĂzařyāh, se detiene: «*él fue quien sirvió de **kohén** en la casa que Shəlomoh había construido en Yəřūshālayim*» (*1 Crónicas* 5:36 (6:10)). ==Esa casa es el primer templo.==
+La lista de los **kohănīm** alinea a padres e hijos, casi sin una palabra más. Al llegar a ʿĂzařyāh, se detiene: «*él fue quien sirvió de **kohén** en la casa que [[Shelomoh|Shəlomoh]] había construido en [[Yerushalayim|Yəřūshālayim]]*» (*1 Crónicas* 5:36 (6:10)). ==Esa casa es el primer templo.==
 
 ## ¿Él, o su abuelo?
 
-Queda una dificultad. En tiempos de [[Shelomoh|Shəlomoh]], el **kohén** es otro ʿĂzařyāh, descendiente de Tsādōq (*1 Reyes* 4:2). Aquel es [[ʿAzaryah-fils-d-ʾAḥimaʿats|el abuelo]] de este (*1 Crónicas* 5:35-36 (6:9-10)).
+Queda una dificultad. En tiempos de [[Shelomoh|Shəlomoh]], el **kohén** es otro [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]], descendiente de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Reyes* 4:2). Aquel es [[ʿAzaryah-fils-d-ʾAḥimaʿats|el abuelo]] de este (*1 Crónicas* 5:35-36 (6:9-10)).
 
-La observación hablaba quizá del abuelo, y se habría deslizado una línea. También puede querer decir simplemente que el nieto sirvió en ese templo, una vez muerto Shəlomoh. El texto no decide.
+La observación hablaba quizá del abuelo, y se habría deslizado una línea. También puede querer decir simplemente que el nieto sirvió en ese templo, una vez muerto [[Shelomoh|Shəlomoh]]. El texto no decide.
 
 ## En una lista más corta
 
-El libro de *Esdras* lo pone entre los antepasados de ʿÈzřāʾ. Lo llama «*hijo de Məřāyōth*» (*Esdras* 7:3), cuando [[Merayot|Məřāyōth]] vivió varias generaciones antes. «Hijo» significa aquí probablemente «descendiente».
+El libro de *Esdras* lo pone entre los antepasados de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Lo llama «*hijo de [[Merayot|Məřāyōth]]*» (*Esdras* 7:3), cuando [[Merayot|Məřāyōth]] vivió varias generaciones antes. «Hijo» significa aquí probablemente «descendiente».
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yāfīaʿ* / יָפִיעַ). El nombre viene de un verbo que significa «brillar».
 
 ## Venido de Lākhīsh
 
-Yāfīaʿ reina en Lākhīsh, una ciudad fuerte de las colinas. Se une a la coalición de cinco reyes formada contra Givʿōn (*Josué* 10:3).
+Yāfīaʿ reina en [[Lakhish|Lākhīsh]], una ciudad fuerte de las colinas. Se une a la coalición de cinco reyes formada contra [[Givʿon|Givʿōn]] (*Josué* 10:3).
 
-La batalla se pierde en un día. Es aquella en que Yəhōshuaʿ pide al sol que se detenga sobre Givʿōn (*Josué* 10:12). Yāfīaʿ huye, se esconde en una cueva con los demás, y allí lo atrapan.
+La batalla se pierde en un día. Es aquella en que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] pide al sol que se detenga sobre [[Givʿon|Givʿōn]] (*Josué* 10:12). Yāfīaʿ huye, se esconde en una cueva con los demás, y allí lo atrapan.
 
 Su ciudad resiste un poco más que él: la toman al segundo día del asedio (*Josué* 10:32).
 

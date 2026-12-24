@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Zəvūdāh* / זְבוּדָה). The name probably comes from the verb *zāvad*, to give a present. Léʾāh uses it at the birth of a son: “*ʾĔlohīm has given me a fine present*” (*Genesis* 30:20).
+(*Zəvūdāh* / זְבוּדָה). The name probably comes from the verb *zāvad*, to give a present. [[Leʾah|Léʾāh]] uses it at the birth of a son: “*ʾĔlohīm has given me a fine present*” (*Genesis* 30:20).
 
 ## The other wife of Yoʾshiyyāhū
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] had sons by at least two women. Zəvūdāh is the mother of [[Yehoyaqim|Yəhōyāqīm]] (*2 Kings* 23:36). The other woman, Ḥămūtal, is the mother of Yəhōʾāḥāz and Tsidqiyyāhū.
+[[Yoʾshiyyahu|Yoʾshiyyāhū]] had sons by at least two women. Zəvūdāh is the mother of [[Yehoyaqim|Yəhōyāqīm]] (*2 Kings* 23:36). The other woman, [[Ḥamutal|Ḥămūtal]], is the mother of [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]].
 
-At the father's death, the people first choose a son of Ḥămūtal. The king of Mitsřayim removes him and puts Zəvūdāh's son in his place. The text says nothing of what the two mothers thought about it.
+At the father's death, the people first choose a son of [[Ḥamutal|Ḥămūtal]]. The king of [[Mitsrayim|Mitsřayim]] removes him and puts Zəvūdāh's son in his place. The text says nothing of what the two mothers thought about it.
 
 ## See also
 

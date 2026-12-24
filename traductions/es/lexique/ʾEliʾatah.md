@@ -8,7 +8,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾāthāh* / אֱלִיאָתָה) significa «Dios ha venido».
 

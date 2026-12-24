@@ -8,9 +8,9 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*Řāḥāv* / רָחָב) — from *řāḥav* (*řāḥav* / רָחַב), ==to be wide, to make room==. It is the root of *řəḥōv*, the open square of a town — that of [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] —, and that of the well that [[Yitsḥāq]] names Řəḥovōth: *now **YHWH** has made room for us*.
+(*Řāḥāv* / רָחָב) — from *řāḥav* (*řāḥav* / רָחַב), ==to be wide, to make room==. It is the root of *řəḥōv*, the open square of a town — that of [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] —, and that of the well that [[Yitsḥāq]] names [[Reḥovot|Řəḥovōth]]: *now **YHWH** has made room for us*.
 
 ==Not to be confused with *řahav*== (*řahav* / רַהַב), the monster of the waters whom **YHWH** strikes (*Psalms* 89:11, *Isaiah* 51:9), and whose name a psalm and a **nāvīʾ** use for [[Mitsřayim]] (*Psalms* 87:4, *Isaiah* 30:7). ==A he where hers has a het==: two words that Hebrew never confused, and that the English “Rahab” writes the same way.
 
@@ -24,7 +24,7 @@ Her house is ==in the very wall== of [[Yeriḥo|Yəřīḥō]]: she lives in the
 
 Then she goes up to the roof and speaks.
 
-*I know that **YHWH** has given you the land.* She has heard what happened at the Sea of Reeds, and what befell the two kings of the [[ʾĔmořī]], Sīḥōn and [[ʿŌg]]. *Our **lév** melted*, she says. And she concludes: “for **YHWH** your **ʾĔlohīm**, he is **ʾĔlohīm** in the **shāmayim** above and on the **ʾèřèts** below”. ==It is the very formula that *Deuteronomy* 4:39 puts in the mouth of [[Moshèh]]==, spoken here by a woman of the land they are coming to take.
+*I know that **YHWH** has given you the land.* She has heard what happened at the Sea of Reeds, and what befell the two kings of the [[ʾĔmořī]], [[Siḥon|Sīḥōn]] and [[ʿŌg]]. *Our **lév** melted*, she says. And she concludes: “for **YHWH** your **ʾĔlohīm**, he is **ʾĔlohīm** in the **shāmayim** above and on the **ʾèřèts** below”. ==It is the very formula that *Deuteronomy* 4:39 puts in the mouth of [[Moshèh]]==, spoken here by a woman of the land they are coming to take.
 
 And she asks for ==what she has given==: *I have shown you **ḥèsèd**; show, you too, **ḥèsèd** to my father's house*. A *zōnāh* of [[Kenaʿan|Kənaʿan]] speaks to the envoys of [[Yisřāʾél]] ==in the language of the **bəřīth**==.
 

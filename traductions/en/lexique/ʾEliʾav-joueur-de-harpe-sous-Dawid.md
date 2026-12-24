@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*ʾĔlīʾāv* / אֱלִיאָב) means “God is father”. Dāwid's eldest brother was also called [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]].
+(*ʾĔlīʾāv* / אֱלִיאָב) means “God is father”. [[Dawid|Dāwid]]'s eldest brother was also called [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]].
 
 ## Eight harps in the procession
 
-The ark of **YHWH** goes up to Yəřūshālayim, carried on the shoulder. In front walk the trumpets. The singers have their instruments. ʾĔlīʾāv is one of the eight harp players (*1 Chronicles* 15:20).
+The ark of **YHWH** goes up to [[Yerushalayim|Yəřūshālayim]], carried on the shoulder. In front walk the trumpets. The singers have their instruments. ʾĔlīʾāv is one of the eight harp players (*1 Chronicles* 15:20).
 
 The verse adds two words: *ʿal ʿălāmōth*. It is a musical instruction. We no longer know how to read it: perhaps a high voice, like that of young girls.
 
@@ -21,7 +21,7 @@ The verse adds two words: *ʿal ʿălāmōth*. It is a musical instruction. We n
 
 The ark is set down in the tent put up by [[Dawid|Dāwid]]. Each person receives bread and a raisin cake, and everyone goes home (*1 Chronicles* 16:3 and 16:43).
 
-ʾĔlīʾāv is kept in service. Dāwid chooses some Ləwiyyim to stay in front of the ark, “*to recall, to thank and to praise*” (*1 Chronicles* 16:4). Their leader is [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. ʾĔlīʾāv is the sixth named after him (*1 Chronicles* 16:5).
+ʾĔlīʾāv is kept in service. [[Dawid|Dāwid]] chooses some [[Lewi|Ləwiyyim]] to stay in front of the ark, “*to recall, to thank and to praise*” (*1 Chronicles* 16:4). Their leader is [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. ʾĔlīʾāv is the sixth named after him (*1 Chronicles* 16:5).
 
 ## The same name
 

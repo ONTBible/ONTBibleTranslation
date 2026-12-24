@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre.
 
 ## Dos Məshullām en la misma muralla
 
-Un [[Meshullam-fils-de-Berekhyah|Məshullām]], hijo de Bèřèkhyāh, trabaja cerca de la Puerta del Pescado (*Nehemías* 3:4). Dos versículos más adelante, aquí hay otro, en la puerta de la Yəshānāh. El nombre del padre evita confundirlos. Este forma equipo con [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. Entre los dos rehacen toda la puerta, desde las vigas hasta las barras que la cierran (*Nehemías* 3:6).
+Un [[Meshullam-fils-de-Berekhyah|Məshullām]], hijo de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], trabaja cerca de la Puerta del Pescado (*Nehemías* 3:4). Dos versículos más adelante, aquí hay otro, en la puerta de la Yəshānāh. El nombre del padre evita confundirlos. Este forma equipo con [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. Entre los dos rehacen toda la puerta, desde las vigas hasta las barras que la cierran (*Nehemías* 3:6).
 
 ## Ver también
 

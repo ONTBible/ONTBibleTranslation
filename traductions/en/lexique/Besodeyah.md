@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bəsōdəyāh* / בְּסוֹדְיָה) may mean “in the secret of Yāh”, in the small circle of those to whom he confides. Yāh is a short form of **YHWH**.
 
 ## His son at the old gate
 
-A gate of Yəřūshālayim was called the gate of the Yəshānāh, “the old one”. Two men repair it together: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] and [[Meshullam-fils-de-Besodeyah|Məshullām]], son of Bəsōdəyāh (*Nehemiah* 3:6). The name of Bəsōdəyāh is written only in this verse. No one else bears it in the Bible.
+A gate of [[Yerushalayim|Yəřūshālayim]] was called the gate of the Yəshānāh, “the old one”. Two men repair it together: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] and [[Meshullam-fils-de-Besodeyah|Məshullām]], son of Bəsōdəyāh (*Nehemiah* 3:6). The name of Bəsōdəyāh is written only in this verse. No one else bears it in the Bible.
 
 ## See also
 

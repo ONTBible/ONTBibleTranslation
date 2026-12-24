@@ -8,15 +8,15 @@
 - *řuh*: a very short *uh*, almost swallowed.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Řəzōn* / רְזוֹן). The meaning is not certain. It is compared with a word that means “prince”.
 
 ## From runaway to mèlèkh
 
-Řəzōn, son of [[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]], first serves [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** of Tsōvāh. He runs away from him. When Dāwid strikes Tsōvāh, he gathers men and becomes their **sař**, their chief. The band settles in Dammèsèq and takes power there (*1 Kings* 11:23-24).
+Řəzōn, son of [[ʾElyadaʿ-pere-de-Rezon|ʾÈlyādāʿ]], first serves [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** of [[Tsovah|Tsōvāh]]. He runs away from him. When [[Dawid|Dāwid]] strikes [[Tsovah|Tsōvāh]], he gathers men and becomes their **sař**, their chief. The band settles in [[Dammeseq|Dammèsèq]] and takes power there (*1 Kings* 11:23-24).
 
-The story says that **ʾĔlohīm** raised him up against [[Shelomoh|Shəlomoh]]. He remains the enemy of Yisřāʾél “*all the days of Shəlomoh*”, and he reigns over ʾĂřām (*1 Kings* 11:25).
+The story says that **ʾĔlohīm** raised him up against [[Shelomoh|Shəlomoh]]. He remains the enemy of [[Yisraʾel|Yisřāʾél]] “*all the days of [[Shelomoh|Shəlomoh]]*”, and he reigns over [[ʾAram|ʾĂřām]] (*1 Kings* 11:25).
 
 ## See also
 

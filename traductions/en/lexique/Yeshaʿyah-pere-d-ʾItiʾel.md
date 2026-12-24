@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yəshaʿyāh* / יְשַׁעְיָה) means “help of Yāh”: Yāh saves. *Yāh* is a short form of **YHWH**.
 
 ## At the very top of the line
 
-[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], of the tribe of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], is introduced with seven ancestors. Yəshaʿyāh is the seventh, the most distant (*Nehemiah* 11:7). The list stops at him. His name is a short form of that of the **nāvīʾ** Yəshaʿyāhū, who carried the word of **YHWH** in the time of the kings of Yəhūdāh. They are two different men: the **nāvīʾ** was the son of ʾĀmōts (*Isaiah* 1:1).
+[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], of the tribe of [[Binyamin|Binyāmin]], is introduced with seven ancestors. Yəshaʿyāh is the seventh, the most distant (*Nehemiah* 11:7). The list stops at him. His name is a short form of that of the **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], who carried the word of **YHWH** in the time of the kings of [[Yehudah|Yəhūdāh]]. They are two different men: the **nāvīʾ** was the son of [[ʾAmots|ʾĀmōts]] (*Isaiah* 1:1).
 
 ## See also
 

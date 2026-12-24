@@ -6,17 +6,17 @@
 
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Médād* / מֵידָד). We do not know what this name means.
 
 ## Left behind in the camp
 
-Moshèh cannot go on carrying the whole people alone. **YHWH** has him gather seventy elders around the tent. He takes some of the **řūaḥ**, the breath that is on Moshèh, and puts it on them.
+[[Mosheh|Moshèh]] cannot go on carrying the whole people alone. **YHWH** has him gather seventy elders around the tent. He takes some of the **řūaḥ**, the breath that is on [[Mosheh|Moshèh]], and puts it on them.
 
 Médād and [[ʾEldad|ʾÈldād]] were on the list, but they did not come. ==The **řūaḥ** settles on them all the same, in the middle of the camp==, and they begin to speak like **nəvīʾīm** (*Numbers* 11:26).
 
-A boy runs to tell Moshèh. Yəhōshuaʿ would like them to be stopped. Moshèh answers that he would love to see the whole people of **YHWH** become **nəvīʾīm** (*Numbers* 11:29).
+A boy runs to tell [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] would like them to be stopped. [[Mosheh|Moshèh]] answers that he would love to see the whole people of **YHWH** become **nəvīʾīm** (*Numbers* 11:29).
 
 ## How we know this
 

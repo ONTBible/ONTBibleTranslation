@@ -9,7 +9,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīfəléhū* / אֱלִיפְלֵהוּ) significa «que Dios lo distinga», que lo ponga aparte de los demás. Nadie más lleva este nombre en la Biblia.
 

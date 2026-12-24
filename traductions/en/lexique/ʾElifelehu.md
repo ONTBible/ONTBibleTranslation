@@ -9,7 +9,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīfəléhū* / אֱלִיפְלֵהוּ) means “may God distinguish him”, may he set him apart from the others. No one else in the Bible bears this name.
 

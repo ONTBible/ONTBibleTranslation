@@ -8,15 +8,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Buqqī* / בֻּקִּי). We are not sure of the meaning of this name.
 
 ## The leader of Dān
 
-Ten men are appointed to divide Kənaʿan among the tribes. The first three are listed with their name and their father's name, without a title. Buqqī comes fourth, for the tribe of Dān, and it is with him that the word “leader” appears in the list (*Numbers* 34:22).
+Ten men are appointed to divide [[Kenaʿan|Kənaʿan]] among the tribes. The first three are listed with their name and their father's name, without a title. Buqqī comes fourth, for the tribe of [[Dan|Dān]], and it is with him that the word “leader” appears in the list (*Numbers* 34:22).
 
-Dān will draw the last lot of all (*Joshua* 19:40). Its people will not manage to keep it and will go up and take a town in the north (*Joshua* 19:47).
+[[Dan|Dān]] will draw the last lot of all (*Joshua* 19:40). Its people will not manage to keep it and will go up and take a town in the north (*Joshua* 19:47).
 
 ## See also
 

@@ -6,15 +6,15 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Lōis* / Λωΐς). No se sabe qué significa este nombre.
 
 ## La abuela
 
-En toda la Biblia, Lōis es la única mujer a la que el texto llama «abuela». Shāʾūl escribe a su nieto Timotheos, cuyas lágrimas recuerda. Le habla de su **ʾĕmūnāh**, esa firmeza de quien se apoya en algo más sólido que él.
+En toda la Biblia, Lōis es la única mujer a la que el texto llama «abuela». [[Shaʾul-de-Tarsos|Shāʾūl]] escribe a su nieto [[Timoteos|Timotheos]], cuyas lágrimas recuerda. Le habla de su **ʾĕmūnāh**, esa firmeza de quien se apoya en algo más sólido que él.
 
-Ella «*habitó primero en tu abuela Lōis*», y luego en su madre [[Eunike|Eunikē]] (*2 Timoteo* 1:5). ==Lōis es la primera de los tres.== Shāʾūl no dice si la conoció, ni si vive todavía.
+Ella «*habitó primero en tu abuela Lōis*», y luego en su madre [[Eunike|Eunikē]] (*2 Timoteo* 1:5). ==Lōis es la primera de los tres.== [[Shaʾul-de-Tarsos|Shāʾūl]] no dice si la conoció, ni si vive todavía.
 
 ## Ver también
 

@@ -6,25 +6,25 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Filippos* / Φίλιππος). It is a Greek name, made of *filos*, friend, and *hippos*, horse: “the one who loves horses”. One of the [[Filippos-l-un-des-Douze|Twelve]] is also called Filippos.
 
 ## Chosen for the distribution
 
-In Yəřūshālayim, seven men are chosen so that the widows may receive their share of food. Filippos is named second, after [[Stefanos]] (*Acts of the Apostles* 6:5).
+In [[Yerushalayim|Yəřūshālayim]], seven men are chosen so that the widows may receive their share of food. Filippos is named second, after [[Stefanos]] (*Acts of the Apostles* 6:5).
 
-Stefanos is stoned to death. The same day, people begin to hunt down the disciples, and they scatter out of the city.
+[[Stefanos]] is stoned to death. The same day, people begin to hunt down the disciples, and they scatter out of the city.
 
 ## In Shoməřōn
 
-Filippos goes down to Shoməřōn. The people of that region and those of Yəřūshālayim do not like each other. Yet he announces to them the Anointed, the one whom all Yisřāʾél is waiting for. The crowds listen to him. Paralyzed men and lame men are healed, and “*there was great joy in that city*” (*Acts of the Apostles* 8:8).
+Filippos goes down to [[Shomron|Shoməřōn]]. The people of that region and those of [[Yerushalayim|Yəřūshālayim]] do not like each other. Yet he announces to them the Anointed, the one whom all [[Yisraʾel|Yisřāʾél]] is waiting for. The crowds listen to him. Paralyzed men and lame men are healed, and “*there was great joy in that city*” (*Acts of the Apostles* 8:8).
 
 Men and women have themselves immersed. Even [[Shimʿon-le-magicien|Shimʿōn]], a magician known to everyone, receives the **təvīlāh**, the immersion, and no longer leaves Filippos.
 
 ## A chariot on a deserted road
 
-A **malʾākh** of the Lord, an envoy, tells Filippos to take the road that goes down from Yəřūshālayim to ʿAzzāh. It is deserted. A chariot is traveling on it. Inside sits a man from Kūsh, a eunuch, who keeps the treasury of the queen of his country. He is reading aloud the book of [[Yeshaʿyahu|Yəshaʿyāhū]].
+A **malʾākh** of the Lord, an envoy, tells Filippos to take the road that goes down from [[Yerushalayim|Yəřūshālayim]] to [[ʿAzzah|ʿAzzāh]]. It is deserted. A chariot is traveling on it. Inside sits a man from [[Koush|Kūsh]], a eunuch, who keeps the treasury of the queen of his country. He is reading aloud the book of [[Yeshaʿyahu|Yəshaʿyāhū]].
 
 Filippos runs up to the chariot and asks: “*Do you understand what you are reading?*” The man answers: “*How could I, if no one guides me?*” (*Acts of the Apostles* 8:30-31). He invites him to climb up and sit beside him.
 
@@ -34,7 +34,7 @@ The passage speaks of a man led to death like a sheep, without opening his mouth
 
 ## A house in Kaisareia
 
-Filippos finds himself in ʾAshdōd, then goes from town to town as far as Kaisareia, by the sea.
+Filippos finds himself in [[ʾAshdod|ʾAshdōd]], then goes from town to town as far as [[Kaisareia-au-bord-de-la-mer|Kaisareia]], by the sea.
 
 Many years later, [[Shaʾul-de-Tarsos|Shāʾūl]] and his companions stay with him. He is called “*the one who carries the announcement, one of the Seven*” (*Acts of the Apostles* 21:8). He has four daughters, unmarried, who speak like **nəvīʾīm**: they carry the word of **ʾĔlohīm** (*Acts of the Apostles* 21:9).
 

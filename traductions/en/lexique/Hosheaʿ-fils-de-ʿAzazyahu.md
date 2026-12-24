@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Hōshéaʿ* / הוֹשֵׁעַ) means “deliverance”.
 
 ## A name from his tribe
 
-Hōshéaʿ leads the tribe of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] in Dāwid's time (*1 Chronicles* 27:20). In this tribe, a famous man had already borne this name. He is [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], the one who brought the people into the land. He was first called Hōshéaʿ, and Moshèh changed his name (*Numbers* 13:16). So the chief chosen under Dāwid bears the old name of his tribe's hero. The text does not say whether this was intended.
+Hōshéaʿ leads the tribe of [[ʾEfrayim|ʾÈfřayim]] in [[Dawid|Dāwid]]'s time (*1 Chronicles* 27:20). In this tribe, a famous man had already borne this name. He is [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], the one who brought the people into the land. He was first called Hōshéaʿ, and [[Mosheh|Moshèh]] changed his name (*Numbers* 13:16). So the chief chosen under [[Dawid|Dāwid]] bears the old name of his tribe's hero. The text does not say whether this was intended.
 
 ## See also
 

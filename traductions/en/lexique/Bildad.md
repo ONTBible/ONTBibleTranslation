@@ -6,9 +6,9 @@
 
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Bildad* / בִּלְדַּד). We do not know what this name means. He is called the Shūḥī, after the name of his tribe.
+(*Bildad* / בִּלְדַּד). We do not know what this name means. He is called the [[Shuaḥ|Shūḥī]], after the name of his tribe.
 
 ## Seven days without speaking
 
@@ -16,13 +16,13 @@
 
 ## Three speeches
 
-When ʾIyyōv begins to complain, Bildad answers. For him, God is never wrong: “*does **ʾÉl** twist the **mishpāt**?*” (*Job* 8:3). So, if the children of ʾIyyōv are dead, it is because they had done wrong. He says so to their father (*Job* 8:4).
+When [[ʾIyyov|ʾIyyōv]] begins to complain, Bildad answers. For him, God is never wrong: “*does **ʾÉl** twist the **mishpāt**?*” (*Job* 8:3). So, if the children of [[ʾIyyov|ʾIyyōv]] are dead, it is because they had done wrong. He says so to their father (*Job* 8:4).
 
 He speaks a second time, to describe the lamp of the wicked going out in their tent (*Job* 18:6). His last speech is the shortest in the book: six verses, in which man is nothing but a worm (*Job* 25:6).
 
 ## Seven bulls
 
-At the end, **YHWH** is angry with the three friends. They have not spoken of him as they should, while ʾIyyōv has. Bildad and the others bring seven bulls and seven rams for an **ʿolāh**, an offering that goes up in smoke. ==It is ʾIyyōv who prays for them== (*Job* 42:7-9).
+At the end, **YHWH** is angry with the three friends. They have not spoken of him as they should, while [[ʾIyyov|ʾIyyōv]] has. Bildad and the others bring seven bulls and seven rams for an **ʿolāh**, an offering that goes up in smoke. ==It is [[ʾIyyov|ʾIyyōv]] who prays for them== (*Job* 42:7-9).
 
 ## How we know this
 

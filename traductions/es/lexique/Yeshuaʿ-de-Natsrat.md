@@ -9,25 +9,25 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 Se trata aquí de Yéshūaʿ de [[Natsrat|Nātsəřath]], ==*ha-Māshīaḥ*, el Ungido==. Es lo que [[Kéfāʾ]] responde cuando le preguntan quién es él (*Marcos* 8:29).
 
 (*Yéshūaʿ* / יֵשׁוּעַ) es ==el mismo **shém**== que el de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], el sucesor de [[Moshèh]], en la forma que le da el hebreo del Segundo Templo. El propio texto hebreo lo muestra, y de dos maneras.
 
-El **kohén gādōl** que vuelve del exilio con [[Zerubbavel|Zəřubbāvèl]] se llama *Yəhōshuaʿ* en los **nəvīʾīm** [[Ḥaggai|Ḥaggay]] y [[Zekharyah-le-naviʾ|Zəkhařyāh]], y *Yéshūaʿ* en el relato de ʿÈzřāʾ y de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: es [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, hijo de Yəhōtsādāq]]. ==Un solo hombre, dos edades de la lengua.==
+El **kohén gādōl** que vuelve del exilio con [[Zerubbavel|Zəřubbāvèl]] se llama *Yəhōshuaʿ* en los **nəvīʾīm** [[Ḥaggai|Ḥaggay]] y [[Zekharyah-le-naviʾ|Zəkhařyāh]], y *Yéshūaʿ* en el relato de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]: es [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, hijo de Yəhōtsādāq]]. ==Un solo hombre, dos edades de la lengua.==
 
-Y *Nehemías* 8:17, para decir desde cuándo no se había celebrado así la fiesta de las cabañas, se remonta «*a los días de Yéshūaʿ bin Nūn*»: el propio hijo de [[Nūn]], llamado con la forma breve.
+Y *Nehemías* 8:17, para decir desde cuándo no se había celebrado así la fiesta de las cabañas, se remonta «*a los días de Yéshūaʿ bin [[Nun|Nūn]]*»: el propio hijo de [[Nūn]], llamado con la forma breve.
 
 La raíz es la de *yāshaʿ* (יָשַׁע): ==liberar, sacar de un peligro==. Durante mucho tiempo se la relacionó con una palabra árabe que dice el espacio, «hacer sitio a quien ya no lo tiene»; hoy esa relación se discute.
 
 La forma larga empieza con el nombre de **YHWH**: ==**YHWH** libera==. La forma breve ha apretado ese comienzo. El sujeto de la frase sigue siendo **YHWH**, y no aquel que lleva el nombre.
 
-El griego, por su parte, ya no distingue nada. *Hebreos* 4:8 y *Hechos de los Apóstoles* 7:45, al hablar del hijo de Nūn, escriben Ἰησοῦς — la misma palabra que, en todo el resto de esos libros, nombra al hombre de [[Natsrat|Nātsəřath]]. ==«Josué» y «Jesús» son un solo nombre==, que la historia de las traducciones cortó en dos.
+El griego, por su parte, ya no distingue nada. *Hebreos* 4:8 y *Hechos de los Apóstoles* 7:45, al hablar del hijo de [[Nun|Nūn]], escriben Ἰησοῦς — la misma palabra que, en todo el resto de esos libros, nombra al hombre de [[Natsrat|Nātsəřath]]. ==«Josué» y «Jesús» son un solo nombre==, que la historia de las traducciones cortó en dos.
 
 ## Un nombre de todo el mundo
 
-Hay que imaginarse lo corriente que era. El texto hebreo se lo da a familias vueltas del exilio (*Esdras* 2:6), a levitas (*Esdras* 2:40), a una de las clases de **kohănīm**, la novena que la suerte designa (*1 Crónicas* 24:11) — e incluso a una aldea del mediodía (*Nehemías* 11:26). Las *ʾIggəřōth* y los *Gəvūřōth ha-Nəvīʾīm* lo muestran igual de corriente. [[Shaʾul-de-Tarsos|Shāʾūl]] saluda a un compañero de trabajo, «*Yéshūaʿ, a quien llaman* Ioustos» (Justo) (*Colosenses* 4:11). En *Kupros* (Chipre), un mago se llama *Bař-Yéshūaʿ*, «hijo de Yéshūaʿ» (*Hechos de los Apóstoles* 13:6).
+Hay que imaginarse lo corriente que era. El texto hebreo se lo da a familias vueltas del exilio (*Esdras* 2:6), a [[Lewi|Ləwiyyim]] (*Esdras* 2:40), a una de las clases de **kohănīm**, la novena que la suerte designa (*1 Crónicas* 24:11) — e incluso a una aldea del mediodía (*Nehemías* 11:26). Las *ʾIggəřōth* y los *Gəvūřōth ha-Nəvīʾīm* lo muestran igual de corriente. [[Shaʾul-de-Tarsos|Shāʾūl]] transmite el saludo de un compañero de trabajo, «*Yéshūaʿ, a quien llaman* [[Ioustos-appele-aussi-Yeshuaʿ|Ioustos]]» (Justo) (*Colosenses* 4:11). En [[Kupros|Kupros]] (Chipre), un mago se llama [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], «hijo de Yéshūaʿ» (*Hechos de los Apóstoles* 13:6).
 
 De ahí la manera de designarlo. No se dice solo «Yéshūaʿ»: se dice ==«Yéshūaʿ de [[Natsrat|Nātsəřath]]»== (*Marcos* 1:24; 10:47), como se nombra a un hombre de pueblo por su pueblo. El nombre no basta para decir quién; es el lugar el que lo dice.
 

@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. Yāh is a short form of **YHWH**.
 
 ## Three Zəkhařyāh around ʿÈzřāʾ
 
-When ʿÈzřāʾ goes up from Bāvèl to Yəřūshālayim, two Zəkhařyāh make the journey with him. [[Zekharyah-de-la-famille-de-Parʿosh|One]] brings 150 men of the family of Pařʿosh, [[Zekharyah-fils-de-Bevay|the other]] 28 men of the family of Bévay (*Ezra* 8:3 and 8:11). The Zəkhařyāh of this entry is of a third family, that of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]. He appears only once, second of the six men of ʿÉlām married to foreign women (*Ezra* 10:26).
+When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] goes up from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]], two Zəkhařyāh make the journey with him. [[Zekharyah-de-la-famille-de-Parʿosh|One]] brings 150 men of the family of [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]], [[Zekharyah-fils-de-Bevay|the other]] 28 men of the family of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] (*Ezra* 8:3 and 8:11). The Zəkhařyāh of this entry is of a third family, that of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]. He appears only once, second of the six men of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] married to foreign women (*Ezra* 10:26).
 
 ## The same name
 

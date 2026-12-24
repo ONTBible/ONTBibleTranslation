@@ -8,13 +8,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος). Es un nombre hebreo con una terminación griega. El *Génesis* lo relaciona con el talón: el primer Yaʿăqov nació agarrando el talón de su hermano (*Génesis* 25:26).
 
 ## Un nombre añadido para evitar una confusión
 
-Entre los Doce que Yéshūaʿ elige, dos se llaman Yəhūdāh. Uno es el que lo entregará. Para que nadie los confunda, *Lucas* escribe del otro: «*[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] de Yaʿăqov*» (*Lucas* 6:16; *Hechos de los Apóstoles* 1:13).
+Entre los Doce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] elige, dos se llaman Yəhūdāh. Uno es el que lo entregará. Para que nadie los confunda, *Lucas* escribe del otro: «[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] *de Yaʿăqov*» (*Lucas* 6:16; *Hechos de los Apóstoles* 1:13).
 
 Este Yaʿăqov solo sirve para eso. El griego dice únicamente «de Yaʿăqov», lo que suele significar «hijo de». A veces se ha entendido «hermano de», pero es menos corriente. El texto no dice nada más de este hombre.
 

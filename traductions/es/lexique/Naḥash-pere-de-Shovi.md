@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Nāḥāsh* / נָחָשׁ). Es la palabra hebrea para «serpiente».
 
 ## De Řabbāh, entre los hijos de ʿAmmōn
 
-A Nāḥāsh se lo nombra una vez, como padre de [[Shovi|Shovī]], un hombre «*de Řabbāh de los hijos de ʿAmmōn*» (*2 Samuel* 17:27). Řabbāh es la capital de ese pueblo, al oriente del Yařdén.
+A Nāḥāsh se lo nombra una vez, como padre de [[Shovi|Shovī]], un hombre «*de [[Rabbah|Řabbāh]] de los hijos de [[ʿAmmon|ʿAmmōn]]*» (*2 Samuel* 17:27). [[Rabbah|Řabbāh]] es la capital de ese pueblo, al oriente del [[Yarden|Yařdén]].
 
-Un rey de ʿAmmōn se llamaba justamente Nāḥāsh. [[Dawid|Dāwid]] decía de él que había actuado con él con **ḥèsèd**, con fidelidad (*2 Samuel* 10:2). ¿Es el padre de Shovī? Es posible: la ciudad es la misma, y la amistad por Dāwid también. Pero el versículo no le da el título de **mèlèkh**.
+Un rey de [[ʿAmmon|ʿAmmōn]] se llamaba justamente Nāḥāsh. [[Dawid|Dāwid]] decía de él que había actuado con él con **ḥèsèd**, con fidelidad (*2 Samuel* 10:2). ¿Es el padre de [[Shovi|Shovī]]? Es posible: la ciudad es la misma, y la amistad por [[Dawid|Dāwid]] también. Pero el versículo no le da el título de **mèlèkh**.
 
 ## Ver también
 

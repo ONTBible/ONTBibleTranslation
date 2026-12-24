@@ -10,15 +10,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) means “Yāh has made his dwelling”. Yāh is a short form of **YHWH**.
 
 ## A name left alone
 
-In the list of those who leave with ʿÈzřāʾ, each family is followed by the name of its leader. Here, we read “*of the sons of Shəkhanyāh*”, and nothing after it. The text goes straight on to the family of [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] (*Ezra* 8:3).
+In the list of those who leave with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], each family is followed by the name of its leader. Here, we read “*of the sons of Shəkhanyāh*”, and nothing after it. The text goes straight on to the family of [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]] (*Ezra* 8:3).
 
-These words perhaps end the sentence before, which speaks of Ḥattūsh, of the family of Dāwid. For a [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] descended from Dāwid does in fact have a Ḥattūsh in his family (*1 Chronicles* 3:22). The text does not allow us to be sure of it.
+These words perhaps end the sentence before, which speaks of [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]], of the family of [[Dawid|Dāwid]]. For a [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] descended from [[Dawid|Dāwid]] does in fact have a [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]] in his family (*1 Chronicles* 3:22). The text does not allow us to be sure of it.
 
 ## The same name
 

@@ -5,33 +5,35 @@
 *ʾah-DOHN* — the stress is on *DOHN*.
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
-- *n*: clearly sounded: say *oh*, then *n*.
+- *DOHN* rhymes with “bone”.
 
 ## The servant's word
 
 A servant sets out on a long journey with ten of his master's camels. At the well, he prays, he speaks, he tells his story. And one word keeps coming back in his mouth: ==*ʾădonī*, my master== (Genesis 24). He says it nineteen times in the chapter.
 
-The word says ==whom one depends on==. The one who decides, for animals, a house, a journey. That is why it almost always goes with a possessive: *my* master, *his* master, *your* master.
+The word says ==whose decision it is==: about the animals, the house, the journey. That is why it almost always goes with a possessive: *my* master, *his* master, *your* master.
+
+In English, “master” is a hard word to read. Many people hear slavery in it, and they are right not to forget. The Hebrew word can name that master too. But it is used of many other people, as the next scenes show.
 
 ## In every mouth
 
-[[Sāřāh]] laughs to herself: “*And my* ʾādōn *is old*” (Genesis 18:12). She is speaking of her husband.
+[[Sāřāh]] laughs to herself: “*And my* ʾādōn *is old*” (Genesis 18:12). She is speaking of her husband. The older English “lord” could do this as well: dictionaries still list “husband” and “head of a household” among its meanings, marked as archaic.
 
-The sons of [[Ḥet|Ḥéth]] say *ʾădonī* to [[ʾAvřāhām]], who asks them for a tomb (Genesis 23:6). They do not obey him. It is how one speaks to someone one respects.
+The sons of [[Ḥet|Ḥéth]] say *ʾădonī* to [[ʾAvřāhām]], who asks them for a tomb (Genesis 23:6). They do not work for him, and they do not obey him. You might say “sir” in the same way, to a man you respect.
 
-Much later, Yəhūdāh pleads before the man who controls the grain of [[Mitsřayim]]. He says *ʾădonī* nine times (Genesis 44:16-34). ==He does not know that he is speaking to his brother.==
+Much later, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] pleads before the man who controls the grain of [[Mitsřayim]]. He says *ʾădonī* nine times (Genesis 44:16-34). ==He does not know that he is speaking to his brother.==
 
 ## A plural for one man
 
-Yōséf is thrown into prison by *ʾădoné Yōséf* (Genesis 39:20). The word is in the plural: “the masters of Yōséf”. But he has only one.
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] is thrown into prison by *ʾădoné [[Yosef-fils-de-Yaʿaqov|Yōséf]]* (Genesis 39:20). The word is in the plural: “the masters of [[Yosef-fils-de-Yaʿaqov|Yōséf]]”. But he has only one.
 
-Hebrew readily puts this word in the plural to mark rank. In the same way, Isaiah announces “*the hand of a hard masters*” (19:4): the noun is in the plural, the adjective in the singular. ==So the plural of honor is not reserved for God.== A powerful man has a right to it too.
+Hebrew readily puts this word in the plural to mark rank. Isaiah does it too, and the result will not go into good English: “*the hand of a hard masters*” (19:4). The noun is in the plural, the adjective in the singular. ==So the plural of honor is not reserved for God.== A powerful man has a right to it too.
 
 ## The word on its own
 
-Almost always, the word is held by another. Alone, it is rare: fifteen times in the Bible.
+Almost always, the word belongs to someone: my, your, his. Alone, it is rare: fifteen times in the Bible.
 
-In *Genesis*, it stands alone only in the mouth of Yōséf, two verses in a row: “*an* ʾādōn *for all his house*”, “*an* ʾādōn *for all* [[Mitsřayim]]” (45:8-9). Elsewhere, proud people ask: “*Who is master over us?*” (Psalm 12:5).
+In *Genesis*, only [[Yosef-fils-de-Yaʿaqov|Yōséf]] uses it alone, two verses in a row: “*an* ʾādōn *for all his house*”, “*an* ʾādōn *for all* [[Mitsřayim]]” (45:8-9). Elsewhere, proud people ask: “*Who is master over us?*” (Psalms 12:5 (12:4)).
 
 And with the article, *hā-ʾādōn*, “the Master”, it is **YHWH** (Exodus 23:17; Malachi 3:1). The book of Joshua calls him “the ʾādōn *of all* the **ʾèřèts**” (3:11).
 
@@ -43,7 +45,7 @@ The consonants אדני are read in three ways. Only the vowel under the *n* cha
 - אֲדֹנַי, *ʾădonay*: my masters, several. [[Lōt]] says it to his two visitors (Genesis 19:2);
 - אֲדֹנָי, **ʾĂdonāy**: the title kept for **YHWH**.
 
-==So **ʾĂdonāy** comes from the servant's word.== The vowel points were added long after the consonants, by the guardians of the reading. In this way they noted when the master is a man, and when it is God.
+==So **ʾĂdonāy** comes from the servant's word.== The vowel points were added long after the consonants, by the guardians of the reading. With them, they marked when the master is a man and when he is God. English does it with a capital letter: my lord, my Lord.
 
 ## Where we hesitate
 
@@ -60,6 +62,7 @@ Three men are standing before [[ʾAvřāhām]]. He runs toward them and says א�
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 328 times, 72 of them in *Genesis*, counted one by one.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אָדוֹן. For them, the three ways of pointing the word serve to distinguish God from men. They state their doubt about Genesis 18:3, 19:2 and 19:18.
 - [*Gesenius' Hebrew Grammar*, chapter 124](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/124), 1910, for the plural of honor, with Isaiah 19:4 and Genesis 42:30.
+- [*The American Heritage Dictionary*](https://www.ahdictionary.com/word/search.html?q=lord), fifth edition, under *lord*, for the archaic meanings “the male head of a household” and “a husband”.
 
 ## Formes
 

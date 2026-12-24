@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) significa «**YHWH** ha dado». El nombre viene del verbo *zāvad*, hacer un regalo.
 
 ## El quinto de los siete
 
-Siete jefes de Mənashshèh se unen a [[Dawid|Dāwid]] en el camino de Tsīqəlag. Este Yōzāvād es el quinto, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] y [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Crónicas* 12:21 (12:20)). Al [[Yozavad-premier-du-nom-chez-Menashsheh|primer Yōzāvād]] ya se lo ha nombrado en segundo lugar. Se podría creer en un error de copista, que habría escrito el nombre dos veces. Pero el texto hebreo los cuenta claramente a los dos, y los llama a todos «*cabezas de millares*»: cada uno tiene mil hombres a sus órdenes.
+Siete jefes de [[Menashsheh|Mənashshèh]] se unen a [[Dawid|Dāwid]] en el camino de [[Tsiqlag|Tsīqəlag]]. Este Yōzāvād es el quinto, entre [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] y [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Crónicas* 12:21 (12:20)). Al [[Yozavad-premier-du-nom-chez-Menashsheh|primer Yōzāvād]] ya se lo ha nombrado en segundo lugar. Se podría creer en un error de copista, que habría escrito el nombre dos veces. Pero el texto hebreo los cuenta claramente a los dos, y los llama a todos «*cabezas de millares*»: cada uno tiene mil hombres a sus órdenes.
 
 ## El mismo nombre
 

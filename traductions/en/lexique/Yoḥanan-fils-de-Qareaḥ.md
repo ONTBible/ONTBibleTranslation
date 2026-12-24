@@ -7,35 +7,35 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) means “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**, and *ḥānan* means to lean toward someone with kindness.
 
 ## The one who had given warning
 
-Yəřūshālayim has fallen. Yōḥānān commands a troop that is still holding out in the countryside. He comes to Mitspāh to present himself to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], the governor appointed by Bāvèl.
+[[Yerushalayim|Yəřūshālayim]] has fallen. Yōḥānān commands a troop that is still holding out in the countryside. He comes to [[Mitspah|Mitspāh]] to present himself to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], the governor appointed by [[Bavel|Bāvèl]].
 
-He soon comes back with the other commanders: one of their own, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], has been sent to kill the governor. Gədalyāhū does not believe them.
+He soon comes back with the other commanders: one of their own, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], has been sent to kill the governor. [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] does not believe them.
 
-Yōḥānān then speaks to him alone. He will kill Yishmāʿéʾl, and no one will know. Otherwise all Yəhūdāh will be scattered, and what is left of the people will perish (*Jeremiah* 40:15). “*Do not do that*”, Gədalyāhū answers. Soon after, Yishmāʿéʾl murders him.
+Yōḥānān then speaks to him alone. He will kill [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], and no one will know. Otherwise all [[Yehudah|Yəhūdāh]] will be scattered, and what is left of the people will perish (*Jeremiah* 40:15). “*Do not do that*”, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] answers. Soon after, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] murders him.
 
 ## He brings back the captives
 
-The murderer flees, taking all the people of Mitspāh with him. Yōḥānān and the commanders take their men and catch up with him near the great waters of Givʿōn. The captives see them, rejoice and run toward Yōḥānān (*Jeremiah* 41:13-14). Yishmāʿéʾl escapes him with eight men.
+The murderer flees, taking all the people of [[Mitspah|Mitspāh]] with him. Yōḥānān and the commanders take their men and catch up with him near the great waters of [[Givʿon|Givʿōn]]. The captives see them, rejoice and run toward Yōḥānān (*Jeremiah* 41:13-14). [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] escapes him with eight men.
 
-There are soldiers there, women and children. Yōḥānān does not take them back to Mitspāh. He stops near Béth Lèḥèm, on the road to Mitsřayim. He is afraid: the governor of Bāvèl is dead, and Bāvèl may take revenge (*Jeremiah* 41:17-18).
+There are soldiers there, women and children. Yōḥānān does not take them back to [[Mitspah|Mitspāh]]. He stops near [[Beit-Leḥem|Béth Lèḥèm]], on the road to [[Mitsrayim|Mitsřayim]]. He is afraid: the governor of [[Bavel|Bāvèl]] is dead, and [[Bavel|Bāvèl]] may take revenge (*Jeremiah* 41:17-18).
 
 ## The question put to Yiřməyāhū
 
 The commanders go to find the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], the one who carries the word of **YHWH**. Let him ask **YHWH** which way to take. They promise to obey, whether the answer pleases them or not (*Jeremiah* 42:6).
 
-The answer comes after ten days. Yiřməyāhū calls Yōḥānān, the commanders and all the people. Stay in the country, and do not be afraid of the **mèlèkh** of Bāvèl. If you go to Mitsřayim, the sword you fear will catch up with you there.
+The answer comes after ten days. [[Yirmeyahu|Yiřməyāhū]] calls Yōḥānān, the commanders and all the people. Stay in the country, and do not be afraid of the **mèlèkh** of [[Bavel|Bāvèl]]. If you go to [[Mitsrayim|Mitsřayim]], the sword you fear will catch up with you there.
 
 ## The road to Mitsřayim
 
-Yōḥānān and other men answer: “*What you say is a lie*” (*Jeremiah* 43:2). It is almost the sentence that Gədalyāhū had said to him, when he was telling the truth.
+Yōḥānān and other men answer: “*What you say is a lie*” (*Jeremiah* 43:2). It is almost the sentence that [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] had said to him, when he was telling the truth.
 
-==He takes everyone and leaves for Mitsřayim.== He takes along the men, the women, the children, the daughters of the **mèlèkh**, and even Yiřməyāhū and [[Barukh|Bāřūkh]]. They arrive at Taḥpanḥés (*Jeremiah* 43:5-7). After that, the text no longer names Yōḥānān.
+==He takes everyone and leaves for [[Mitsrayim|Mitsřayim]].== He takes along the men, the women, the children, the daughters of the **mèlèkh**, and even [[Yirmeyahu|Yiřməyāhū]] and [[Barukh|Bāřūkh]]. They arrive at [[Taḥpanḥes|Taḥpanḥés]] (*Jeremiah* 43:5-7). After that, the text no longer names Yōḥānān.
 
 ## See also
 
@@ -45,12 +45,13 @@ Brother: [[Yonatan-fils-de-Qareaḥ|Yōnāthān]].
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]

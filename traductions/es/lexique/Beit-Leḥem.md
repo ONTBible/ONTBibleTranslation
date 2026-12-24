@@ -8,17 +8,17 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Béth lèḥèm* / בֵּית לֶחֶם), que el español llama Belén. *Béth*, ==la casa de==; *lèḥèm* (לֶחֶם), ==el pan==, y más ampliamente el alimento. ==La casa del pan.== Así es como la oye el hebreo.
 
 Se ha propuesto leer en él, más antiguamente, el nombre de una divinidad, *Laḫmu*. Es ==una hipótesis==, poco seguida, y la ONT no decide. El texto hebreo, por su parte, deja oír el pan. El árabe de hoy, *Bayt Laḥm*, dice ==la casa de la carne==: la misma palabra, que cada lengua ha conservado para lo que se come.
 
-Otro nombre lo acompaña: ==ʾÈfřāthāh==, o ʾÈfřāth. *Génesis* 35:19 dice los dos de un mismo aliento: «*el camino de ʾÈfřāthāh — es Béth Lèḥèm*».
+Otro nombre lo acompaña: [[ʾEfratah|ʾÈfřāthāh]], o [[ʾEfratah|ʾÈfřāth]]. *Génesis* 35:19 dice los dos de un mismo aliento: «*el camino de [[ʾEfratah|ʾÈfřāthāh]] — es Béth Lèḥèm*».
 
 ## Lo que el corpus hace con él
 
-Un pueblo de las colinas de [[Yehudah|Yəhūdāh]], ==al mediodía de [[Yerushalayim|Yəřūshālayim]]==, a dos horas a pie, en el camino de [[Ḥèvřōn]]. Allí se siega la cebada, y luego el trigo (*Rut* 2:23), y hay un pozo cerca de la puerta. Existe otra Béth Lèḥèm, en Zəvūlun (*Josué* 19:15). El texto dice a menudo ==Béth Lèḥèm de [[Yehudah|Yəhūdāh]]==, y la precisión no es vana: hay dos casas del pan.
+Un pueblo de las colinas de [[Yehudah|Yəhūdāh]], ==al mediodía de [[Yerushalayim|Yəřūshālayim]]==, a dos horas a pie, en el camino de [[Ḥèvřōn]]. Allí se siega la cebada, y luego el trigo (*Rut* 2:23), y hay un pozo cerca de la puerta. Existe otra Béth Lèḥèm, en [[Zevulun|Zəvūlun]] (*Josué* 19:15). El texto dice a menudo ==Béth Lèḥèm de [[Yehudah|Yəhūdāh]]==, y la precisión no es vana: hay dos casas del pan.
 
 El relato pasa por allí con duelos y nacimientos:
 
@@ -32,7 +32,7 @@ Años más tarde, [[Dāwid]] está escondido en una cueva, y una guarnición de 
 
 ### La pequeña entre los millares
 
-*Miqueas* 5:1 (5:2) se dirige a ella: «*y tú, Béth Lèḥèm ʾÈfřāthāh, pequeña para contar entre los millares de* [[Yehudah|Yəhūdāh]], *de ti saldrá para mí el que gobernará* [[Yisřāʾél]] *— y sus orígenes son de antaño, de los días* de **ʿōlām**.» *Mateo* 2 cita este versículo para el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Lucas* 2:4 llama a Béth Lèḥèm «*la ciudad de* [[Dāwid]]». Y cuando el rey hace matar a los niños del pueblo, *Mateo* 2:18 retoma *Jeremías* 31:15 — ==[[Řāḥél]] llora a sus hijos== — la que está enterrada en ese camino.
+*Miqueas* 5:1 (5:2) se dirige a ella: «*y tú, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], pequeña para contar entre los millares de* [[Yehudah|Yəhūdāh]], *de ti saldrá para mí el que gobernará* [[Yisřāʾél]] *— y sus orígenes son de antaño, de los días* de **ʿōlām**.» *Mateo* 2 cita este versículo para el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Lucas* 2:4 llama a Béth Lèḥèm «*la ciudad de* [[Dāwid]]». Y cuando el rey hace matar a los niños del pueblo, *Mateo* 2:18 retoma *Jeremías* 31:15 — ==[[Řāḥél]] llora a sus hijos== — la que está enterrada en ese camino.
 
 ## Ver también
 

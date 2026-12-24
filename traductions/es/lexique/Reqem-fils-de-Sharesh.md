@@ -8,13 +8,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řèqèm* / רֶקֶם). El nombre viene probablemente de un verbo que significa «bordar», mezclar hilos de colores.
 
 ## El último que se nombra de su rama
 
-El versículo dice: «*y sus hijos: ʾŪlām y Řāqèm*» (*1 Crónicas* 7:16). «Sus hijos» remite probablemente al nombre que precede, [[Sharesh|Shāřèsh]]. Řèqèm sería, pues, un bisnieto de Mənashshèh.
+El versículo dice: «*y sus hijos: [[ʾUlam-fils-de-Sharesh|ʾŪlām]] y Řāqèm*» (*1 Crónicas* 7:16). «Sus hijos» remite probablemente al nombre que precede, [[Sharesh|Shāřèsh]]. Řèqèm sería, pues, un bisnieto de [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
 La lista continúa con su hermano [[ʾUlam-fils-de-Sharesh|ʾŪlām]], y luego se detiene. Un [[Reqem-melekh-de-Midyan|mèlèkh de Midyān]], un rey, lleva el mismo nombre (*Números* 31:8).
 

@@ -8,35 +8,35 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). Se reconoce en él el verbo *shāmaʿ*, oír. El sentido exacto del nombre no es seguro.
 
 ## Piedras y polvo
 
-[[Dawid|Dāwid]] huye de Yəřūshālayim, expulsado por su propio hijo. En Baḥūřīm, un hombre sale del pueblo. Es Shimʿī, del clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], el rey anterior. Maldice a Dāwid y le tira piedras, aunque a su derecha y a su izquierda marchan soldados.
+[[Dawid|Dāwid]] huye de [[Yerushalayim|Yəřūshālayim]], expulsado por su propio hijo. En [[Baḥurim|Baḥūřīm]], un hombre sale del pueblo. Es Shimʿī, del clan de [[Shaʾul-fils-de-Qish|Shāʾūl]], el rey anterior. Maldice a [[Dawid|Dāwid]] y le tira piedras, aunque a su derecha y a su izquierda marchan soldados.
 
-«*¡Vete, vete, hombre de sangre, canalla!*» (*2 Samuel* 16:7). Para él, **YHWH** hace pagar a Dāwid la sangre de la casa de Shāʾūl.
+«*¡Vete, vete, hombre de sangre, canalla!*» (*2 Samuel* 16:7). Para él, **YHWH** hace pagar a [[Dawid|Dāwid]] la sangre de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-[[ʾAvishay|ʾĂvīshay]] quiere cortarle la cabeza. Dāwid lo detiene. Su propio hijo busca matarlo; que este hombre maldiga, pues, si **YHWH** se lo ha dicho. Y la tropa avanza, con Shimʿī que la sigue por la ladera de la montaña, tirando piedras y tierra (*2 Samuel* 16:13).
+[[ʾAvishay|ʾĂvīshay]] quiere cortarle la cabeza. [[Dawid|Dāwid]] lo detiene. Su propio hijo busca matarlo; que este hombre maldiga, pues, si **YHWH** se lo ha dicho. Y la tropa avanza, con Shimʿī que la sigue por la ladera de la montaña, tirando piedras y tierra (*2 Samuel* 16:13).
 
 ## El primero en bajar
 
-Dāwid ha ganado y vuelve. Shimʿī se apresura a ir a su encuentro en el Yařdén, con mil hombres de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Cae ante él. Reconoce su falta: «*Tu servidor sabe que he errado*» (*2 Samuel* 19:21 (19:20)). Hace notar que ha venido el primero.
+[[Dawid|Dāwid]] ha ganado y vuelve. Shimʿī se apresura a ir a su encuentro en el [[Yarden|Yařdén]], con mil hombres de [[Binyamin|Binyāmin]]. Cae ante él. Reconoce su falta: «*Tu servidor sabe que he errado*» (*2 Samuel* 19:21 (19:20)). Hace notar que ha venido el primero.
 
-ʾĂvīshay pide otra vez su muerte: ha maldecido a aquel a quien **YHWH** hizo ungir. Dāwid no quiere matar a nadie ese día. «*No morirás*», dice, y se lo jura (*2 Samuel* 19:24 (19:23)).
+[[ʾAvishay|ʾĂvīshay]] pide otra vez su muerte: ha maldecido a aquel a quien **YHWH** hizo ungir. [[Dawid|Dāwid]] no quiere matar a nadie ese día. «*No morirás*», dice, y se lo jura (*2 Samuel* 19:24 (19:23)).
 
 ## Lo que Dāwid no olvidó
 
-Antes de morir, Dāwid habla a su hijo [[Shelomoh|Shəlomoh]] de aquella maldición. Él juró no matar a Shimʿī. Pero añade: «*No lo dejes sin castigo*» (*1 Reyes* 2:9).
+Antes de morir, [[Dawid|Dāwid]] habla a su hijo [[Shelomoh|Shəlomoh]] de aquella maldición. Él juró no matar a Shimʿī. Pero añade: «*No lo dejes sin castigo*» (*1 Reyes* 2:9).
 
-Shəlomoh hace construir a Shimʿī una casa en Yəřūshālayim, con prohibición de salir. El día en que cruce el barranco del Qidřōn, morirá. «*La cosa es **tōv***», está bien, responde Shimʿī (*1 Reyes* 2:38). Vive allí mucho tiempo.
+[[Shelomoh|Shəlomoh]] hace construir a Shimʿī una casa en [[Yerushalayim|Yəřūshālayim]], con prohibición de salir. El día en que cruce el barranco del [[Qidron|Qidřōn]], morirá. «*La cosa es **tōv***», está bien, responde Shimʿī (*1 Reyes* 2:38). Vive allí mucho tiempo.
 
 ## Dos esclavos en fuga
 
-Al cabo de tres años, dos de sus esclavos se escapan a Gath, a casa de [[ʾAkhish|ʾĀkhīsh]], el rey de la ciudad. Le dicen dónde están. Shimʿī ensilla su asno, va a buscarlos y los trae de vuelta (*1 Reyes* 2:40).
+Al cabo de tres años, dos de sus esclavos se escapan a [[Gat|Gath]], a casa de [[ʾAkhish|ʾĀkhīsh]], el rey de la ciudad. Le dicen dónde están. Shimʿī ensilla su asno, va a buscarlos y los trae de vuelta (*1 Reyes* 2:40).
 
-Shəlomoh se entera. Lo hace venir y le recuerda el juramento hecho por **YHWH**, y luego todo el **řaʿ**, el mal, que hizo a su padre. ==Da la orden, y Shimʿī es herido de muerte.== El relato concluye que la realeza está entonces firme en la mano de Shəlomoh (*1 Reyes* 2:46).
+[[Shelomoh|Shəlomoh]] se entera. Lo hace venir y le recuerda el juramento hecho por **YHWH**, y luego todo el **řaʿ**, el mal, que hizo a su padre. ==Da la orden, y Shimʿī es herido de muerte.== El relato concluye que la realeza está entonces firme en la mano de [[Shelomoh|Shəlomoh]] (*1 Reyes* 2:46).
 
 ## Ver también
 

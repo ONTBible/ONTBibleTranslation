@@ -9,25 +9,25 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥushīm* / חֻשִׁים). We do not know what this name means. It has the form of a plural, as if it named a group.
 
 ## An only son
 
-The list of the departure for Mitsřayim says: “*And the sons of Dān: Ḥushīm*” (*Genesis* 46:23). It announces sons, and names only one. So [[Dan|Dān]] is the one among the brothers who has the smallest family, while Binyāmin has ten sons.
+The list of the departure for [[Mitsrayim|Mitsřayim]] says: “*And the sons of [[Dan-fils-de-Yaʿaqov|Dān]]: Ḥushīm*” (*Genesis* 46:23). It announces sons, and names only one. So [[Dan-fils-de-Yaʿaqov|Dān]] is the one among the brothers who has the smallest family, while [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] has ten sons.
 
 ## An immense tribe
 
-Beside the Yařdén, the son of Dān is called Shūḥām. The letters are almost the same, in another order, and he is probably the same man. There is still only one clan (*Numbers* 26:42).
+Beside the [[Yarden|Yařdén]], the son of [[Dan-fils-de-Yaʿaqov|Dān]] is called Shūḥām. The letters are almost the same, in another order, and he is probably the same man. There is still only one clan (*Numbers* 26:42).
 
-==This single clan numbers sixty-four thousand four hundred men== of fighting age (*Numbers* 26:43). Only the tribe of Yəhūdāh has more.
+==This single clan numbers sixty-four thousand four hundred men== of fighting age (*Numbers* 26:43). Only the tribe of [[Yehudah|Yəhūdāh]] has more.
 
-*1 Chronicles* 7:12 names yet another Ḥushim, “*son of ʾAḥéř*”, in the middle of the people of Binyāmin. *ʾAḥéř* means “another”. People have wondered whether the word was hiding Dān, whom this chapter forgets to name.
+*1 Chronicles* 7:12 names yet another [[Ḥushim-fils-d-ʾAḥer|Ḥushim]], “*the sons of [[ʾAḥer|ʾAḥéř]]*”, in the middle of the people of [[Binyamin|Binyāmin]]. *ʾAḥéř* means “another”. People have wondered whether the word was hiding [[Dan|Dān]], whom this chapter forgets to name.
 
 ## See also
 
-House: [[Dan|Dān]], the father.
+House: [[Dan-fils-de-Yaʿaqov|Dān]], the father.
 
 ## The same name
 

@@ -10,21 +10,21 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה). The name means “flame of Yāh”, or else “my light is Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The design of an altar
 
-ʾŪřiyyāh is **kohén** in Yəřūshālayim. His **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], has gone to Dammèsèq to greet [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], the conqueror of the city. There, he sees an altar that he likes. He sends its model to ʾŪřiyyāh, with all the measurements.
+ʾŪřiyyāh is **kohén** in [[Yerushalayim|Yəřūshālayim]]. His **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], has gone to [[Dammeseq|Dammèsèq]] to greet [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], the conqueror of the city. There, he sees an altar that he likes. He sends its model to ʾŪřiyyāh, with all the measurements.
 
-==When ʾĀḥāz comes home, the altar is already built== (*2 Kings* 16:11). He goes up to it and offers his offerings there himself. The old bronze altar is pushed to the side, to the north of the new one.
+==When [[ʾAḥaz|ʾĀḥāz]] comes home, the altar is already built== (*2 Kings* 16:11). He goes up to it and offers his offerings there himself. The old bronze altar is pushed to the side, to the north of the new one.
 
-ʾĀḥāz then orders that everything be burned from now on upon the great altar. “*And ʾŪřiyyāh the **kohén** did all that the **mèlèkh** ʾĀḥāz had ordered*” (*2 Kings* 16:16). The text does not say what he thought of it.
+[[ʾAḥaz|ʾĀḥāz]] then orders that everything be burned from now on upon the great altar. “*And ʾŪřiyyāh the **kohén** did all that the **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] had ordered*” (*2 Kings* 16:16). The text does not say what he thought of it.
 
 ## A reliable witness
 
-In the same period, Yəshaʿyāhū, the **nāvīʾ**, has to write a strange name on a large tablet, *Mahéř Shālāl Ḥāsh Baz*, “quick to the spoil, in haste to the plunder”. He needs two witnesses who can be trusted. He takes ʾŪřiyyāh the **kohén** and [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Isaiah* 8:2).
+In the same period, [[Yeshaʿyahu|Yəshaʿyāhū]], the **nāvīʾ**, has to write a strange name on a large tablet, [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]], “quick to the spoil, in haste to the plunder”. He needs two witnesses who can be trusted. He takes ʾŪřiyyāh the **kohén** and [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Isaiah* 8:2).
 
 It is very probably the same man: same name, same charge, same reign.
 

@@ -7,7 +7,7 @@
 - *oo*: as in “moon”.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Binnūy* / בִּנּוּי) means “built”.
 
@@ -15,7 +15,7 @@
 
 Binnūy repairs a second section of the wall. He starts from the house of [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] and goes as far as the corner, where the wall turns (*Nehemiah* 3:24).
 
-A second section supposes a first, but the list gives none under this name. It mentions only [[Bawway]], who is also a son of Ḥénādād (*Nehemiah* 3:18). The two names may refer to one man. Later, a Binnūy “*of the sons of Ḥénādād*” signs among the Ləwiyyim (*Nehemiah* 10:10 (10:9)). It is very probably he.
+A second section supposes a first, but the list gives none under this name. It mentions only [[Bawway]], who is also a son of [[Ḥenadad-pere-de-Bawway|Ḥénādād]] (*Nehemiah* 3:18). The two names may refer to one man. Later, a Binnūy “*of the sons of [[Ḥenadad-dont-les-fils-dirigent-le-chantier|Ḥénādād]]*” signs among the [[Lewi|Ləwiyyim]] (*Nehemiah* 10:10 (10:9)). It is very probably he.
 
 ## See also
 

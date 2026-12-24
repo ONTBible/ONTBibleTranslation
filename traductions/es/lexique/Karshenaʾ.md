@@ -9,13 +9,13 @@
 - *she*: una *e* brevísima, casi comida.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Kařshənāʾ* / כַּרְשְׁנָא). Es un nombre extranjero, probablemente persa. No se sabe qué significa.
 
 ## El primero que se cita
 
-La reina ha desobedecido. El rey ʾĂḥashwéřōsh reúne a los sabios «*que conocen los tiempos*» y la ley. Los más cercanos a él son siete hombres, y a Kařshənāʾ se lo nombra en cabeza (*Ester* 1:14).
+La reina ha desobedecido. El rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] reúne a los sabios «*que conocen los tiempos*» y la ley. Los más cercanos a él son siete hombres, y a Kařshənāʾ se lo nombra en cabeza (*Ester* 1:14).
 
 El rey les pregunta qué dice la ley (*Ester* 1:15). Se esperaría la respuesta del primero. Es, sin embargo, el último de la lista, [[Memukhan|Məmūkhān]], quien habla. Kařshənāʾ aprueba con los demás.
 

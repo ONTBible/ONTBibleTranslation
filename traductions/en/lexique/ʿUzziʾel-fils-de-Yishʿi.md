@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל). The name means “my strength is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## The fourth commander
 
-ʿUzzīʾél is the last one named of the four sons of [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. They are “*at the head*” of five hundred men of Shimʿōn who set out to fight at Séʿīř (*1 Chronicles* 4:42).
+ʿUzzīʾél is the last one named of the four sons of [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. They are “*at the head*” of five hundred men of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] who set out to fight at [[Seʿir|Séʿīř]] (*1 Chronicles* 4:42).
 
 The text does not say how the four brothers shared the command. It gives only the order of their names and the result: the troop wins, and it lives in the mountain.
 

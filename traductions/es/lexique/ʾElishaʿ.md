@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāʿ* / אֱלִישָׁע) — el nombre que las Biblias en español escriben Eliseo. Se lee en él **ʾÉl** y la raíz *yāshaʿ* (יָשַׁע), ==liberar, sacar de donde se está atrapado==: ==**ʾÉl** ha liberado==. Los diccionarios coinciden en esta raíz: «Dios es liberación». El relato le pone esa raíz en la boca. Al rey que ha venido a llorar sobre él le hace tirar una flecha por la ventana, y dice: «*flecha de liberación para* **YHWH**» (*ḥéts təshūʿāh* / חֵץ תְּשׁוּעָה), *2 Reyes* 13:17.
 
@@ -20,15 +20,15 @@ La orden recibida en [[Ḥořév]] era ungirlo «**nāvīʾ** *en tu lugar*» (1
 
 El día de la partida, tres veces su maestro le dice que se quede, tres veces él se niega. A la orilla del [[Yařdén]], pide *pī shənayim* (פִּי שְׁנַיִם) en su **řūaḥ** — ==la parte doble== (*2 Reyes* 2:9). Es la fórmula de *Deuteronomio* 21:17 — ==la parte que la ley da al hijo mayor==. No pide ser más grande que su maestro; pide ser ==su heredero==.
 
-La condición es ver. Un carro de fuego separa a los dos hombres, y ʾĔlīshāʿ grita: «*ʾāvī, ʾāvī, řèkhèv Yisřāʾél ū-fāřāshāw*» — ==padre mío, padre mío, carro de [[Yisřāʾél]] y sus jinetes== (2:12). Recoge el manto caído, golpea el agua y pregunta: «*¿dónde está **YHWH**, el **ʾĔlohīm** de ʾÉliyyāhū?*» Las aguas se abren (2:14).
+La condición es ver. Un carro de fuego separa a los dos hombres, y ʾĔlīshāʿ grita: «*ʾāvī, ʾāvī, řèkhèv [[Yisraʾel|Yisřāʾél]] ū-fāřāshāw*» — ==padre mío, padre mío, carro de [[Yisřāʾél]] y sus jinetes== (2:12). Recoge el manto caído, golpea el agua y pregunta: «*¿dónde está **YHWH**, el **ʾĔlohīm** de [[ʾEliyyahu|ʾÉliyyāhū]]?*» Las aguas se abren (2:14).
 
-Luego el corpus pone en fila sus actos, uno tras otro: el aceite de la viuda, el hijo de la Shūnammīth, la olla donde estaba la muerte (capítulo 4), las siete zambullidas de [[Naʿămān]] en el [[Yařdén]] (5:14), el hierro del hacha que sube a flote (6:6). En [[Dotan|Dothān]], un ejército rodea la ciudad por la mañana; su sirviente se asusta. ʾĔlīshāʿ pide solamente que le abran los ojos — ==y la montaña está llena de caballos y carros de fuego==, como los que había visto el día en que su maestro fue llevado (6:17).
+Luego el corpus pone en fila sus actos, uno tras otro: el aceite de la viuda, el hijo de la [[Shunem|Shūnammīth]], la olla donde estaba la muerte (capítulo 4), las siete zambullidas de [[Naʿămān]] en el [[Yařdén]] (5:14), el hierro del hacha que sube a flote (6:6). En [[Dotan|Dothān]], un ejército rodea la ciudad por la mañana; su sirviente se asusta. ʾĔlīshāʿ pide solamente que le abran los ojos — ==y la montaña está llena de caballos y carros de fuego==, como los que había visto el día en que su maestro fue llevado (6:17).
 
-A él no se lo llevan: cae enfermo ==de la enfermedad de la que morirá==. El rey Yōʾāsh de Yisřāʾél baja a llorar sobre su rostro, y grita ==las mismas palabras== que ʾĔlīshāʿ había gritado cuando ʾÉliyyāhū se fue: *padre mío, padre mío, carro de Yisřāʾél y sus jinetes*. El discípulo recibe al morir la palabra que había dado (13:14).
+A él no se lo llevan: cae enfermo ==de la enfermedad de la que morirá==. El rey [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] de [[Yisraʾel|Yisřāʾél]] baja a llorar sobre su rostro, y grita ==las mismas palabras== que ʾĔlīshāʿ había gritado cuando [[ʾEliyyahu|ʾÉliyyāhū]] se fue: *padre mío, padre mío, carro de [[Yisraʾel|Yisřāʾél]] y sus jinetes*. El discípulo recibe al morir la palabra que había dado (13:14).
 
 Y el relato añade una cosa, sin comentarla: un muerto arrojado a toda prisa en su tumba toca sus huesos, ==y se levanta sobre sus pies== (13:21).
 
-En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo cita en [[Natsrat|Nātsəřath]]: había muchos hombres con *tsāřaʿath* en Yisřāʾél en tiempos del **nāvīʾ** ʾĔlīshāʿ, ==y ninguno fue vuelto **tāhōř**, sino Naʿămān el arameo== (*Lucas* 4:27).
+En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo cita en [[Natsrat|Nātsəřath]]: había muchos hombres con *tsāřaʿath* en [[Yisraʾel|Yisřāʾél]] en tiempos del **nāvīʾ** ʾĔlīshāʿ, ==y ninguno fue vuelto **tāhōř**, sino [[Naʿaman|Naʿămān]] el arameo== (*Lucas* 4:27).
 
 ## Ver también
 
@@ -39,7 +39,7 @@ No confundir con [[ʾĔlīshāh]], hijo de [[Yāwān]] — una he al final, all�
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 58 veces: tres en *1 Reyes*, 55 en *2 Reyes*.
-- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֱלִישָׁע: «Dios es liberación»; cita también un nombre de la misma forma en las inscripciones del sur de Arabia.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֱלִישָׁע: «Dios es liberación»; cita también un nombre de la misma forma en las inscripciones del mediodía de Arabia.
 - *Deuteronomio* 21:17, para la parte del hijo mayor. La misma fórmula significa «dos tercios» en *Zacarías* 13:8; es la escena, un discípulo que habla a su «padre», la que hace oír aquí la herencia.
 
 ## Source

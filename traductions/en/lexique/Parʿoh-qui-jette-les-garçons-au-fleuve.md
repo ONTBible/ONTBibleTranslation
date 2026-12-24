@@ -8,19 +8,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). This word is a title, that of the kings of Mitsřayim. The text does not say what this particular king was called.
+(*Pařʿoh* / פַּרְעֹה). This word is a title, that of the kings of [[Mitsrayim|Mitsřayim]]. The text does not say what this particular king was called.
 
 ## A people too numerous
 
-A new **mèlèkh** reigns over Mitsřayim. He did not know Yōséf, the man who had saved the country from hunger. He sees only that the sons of Yisřāʾél are everywhere, and he is afraid: in case of war, they would take the enemy's side. “*Come, let us be clever with them*”, he says, speaking of this people (*Exodus* 1:10).
+A new **mèlèkh** reigns over [[Mitsrayim|Mitsřayim]]. He did not know [[Yosef-fils-de-Yaʿaqov|Yōséf]], the man who had saved the country from hunger. He sees only that the sons of [[Yisraʾel|Yisřāʾél]] are everywhere, and he is afraid: in case of war, they would take the enemy's side. “*Come, let us be clever with them*”, he says, speaking of this people (*Exodus* 1:10).
 
-He sets over them **sāřīm**, heads of forced labor. The sons of Yisřāʾél build him two store cities, Pithom and Řaʿamsés (*Exodus* 1:11). Their life is made bitter with clay and bricks. But the more they are crushed, the more they multiply.
+He sets over them **sāřīm**, heads of forced labor. The sons of [[Yisraʾel|Yisřāʾél]] build him two store cities, [[Pitom|Pithom]] and [[Raʿamses|Řaʿamsés]] (*Exodus* 1:11). Their life is made bitter with clay and bricks. But the more they are crushed, the more they multiply.
 
 ## The order given to the midwives
 
-Pařʿoh then tries in secret. He sends for two midwives, [[Shifrah|Shifřāh]] and Pūʿāh: at birth, they are to kill the boys and let the girls live. They do not obey. When he questions them, they answer that those women give birth too quickly, before they arrive (*Exodus* 1:19).
+Pařʿoh then tries in secret. He sends for two midwives, [[Shifrah|Shifřāh]] and [[Puʿah-l-accoucheuse|Pūʿāh]]: at birth, they are to kill the boys and let the girls live. They do not obey. When he questions them, they answer that those women give birth too quickly, before they arrive (*Exodus* 1:19).
 
 So he gives the order to all his people: “*Every son who is born, you will throw him into the river*” (*Exodus* 1:22).
 
@@ -30,9 +30,9 @@ His own daughter goes down to wash in the river. She sees a box in the reeds, op
 
 ==So the child whom Pařʿoh's order condemned grows up as his daughter's son.==
 
-When he has become a man, Moshèh kills a Mitsřī who was beating one of his brothers. Pařʿoh learns of it and wants to have him put to death. Moshèh runs away to the land of Midyān (*Exodus* 2:15).
+When he has become a man, [[Mosheh|Moshèh]] kills a [[Mitsri|Mitsřī]] who was beating one of his brothers. Pařʿoh learns of it and wants to have him put to death. [[Mosheh|Moshèh]] runs away to the land of [[Midyan|Midyān]] (*Exodus* 2:15).
 
-The **mèlèkh** dies long afterward. The sons of Yisřāʾél are still slaves, and they cry out (*Exodus* 2:23).
+The **mèlèkh** dies long afterward. The sons of [[Yisraʾel|Yisřāʾél]] are still slaves, and they cry out (*Exodus* 2:23).
 
 ## The same name
 

@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Məḥīdāʾ* / מְחִידָא): no se sabe qué significa este nombre.
 
 ## Al servicio de los Ləwiyyim
 
-Məḥīdāʾ dio su nombre a una familia de *nəthīnīm*, una palabra que significa «dados». Según *Esdras* 8:20, Dāwid y sus **sāřīm**, sus jefes, los habían dado a los Ləwiyyim, que sirven en el templo. La familia vuelve de Bāvèl entre las de [[Batslut|Batslūth]] y [[Ḥarshaʾ|Ḥařshāʾ]] (*Esdras* 2:52; *Nehemías* 7:54).
+Məḥīdāʾ dio su nombre a una familia de [[Netinim|nəthīnīm]], una palabra que significa «dados». Según *Esdras* 8:20, [[Dawid|Dāwid]] y sus **sāřīm**, sus jefes, los habían dado a los [[Lewi|Ləwiyyim]], que sirven en el templo. La familia vuelve de [[Bavel|Bāvèl]] entre las de [[Batslut|Batslūth]] y [[Ḥarshaʾ|Ḥařshāʾ]] (*Esdras* 2:52; *Nehemías* 7:54).
 
 ## Cómo lo sabemos
 

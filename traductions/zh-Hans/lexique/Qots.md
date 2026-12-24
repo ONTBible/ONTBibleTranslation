@@ -1,0 +1,39 @@
+# Qōts
+
+## 读音
+
+*QOTS*——只有一个音节。
+
+- *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
+- *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Qōts* / קוֹץ）。这个名字就是一个普通的词：“荆棘”。
+
+## 一个没有写出父亲的人
+
+这一节一开头就是他，没有介绍：“*Qōts 生了 [[ʿAnuv|ʿĀnūv]] 和 [[Tsovevah|Tsovévāh]]*”，接着是一个个家族（*历代志上* 4:8）。就在这以前，读到的是 [[Ḥelʾah|Ḥèlʾāh]] 的儿子们。所以 Qōts 也许是其中一个，只是名字在前面漏掉了。
+
+紧接着是 [[Yaʿbets|Yaʿbéts]] 的故事，他“*比他的兄弟更受尊重*”（*历代志上* 4:9）。这些兄弟没有写出名字。他们也许就是 Qōts 的儿子。
+
+## 另见
+
+父母：父亲 [[ʾAshḥur|ʾAshḥūř]]，母亲 [[Ḥelʾah|Ḥèlʾāh]]。
+
+兄弟：[[ʾAḥuzzam|ʾĂḥuzzām]]、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]、[[Temeni|Témənī]]、[[ʾAḥashtari|ʾĂḥashtāřī]]、[[Tseret|Tsèřèth]]、[[Yitsḥar|Yitsḥař]] 和 [[ʾEtnan|ʾÈthnan]]。
+
+儿女：[[ʿAnuv|ʿĀnūv]]、[[Tsovevah|Tsovévāh]]、[[Harum|Hāřūm]] 和 [[Yaʿbets|Yaʿbéts]]。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 קוֹץ 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6976。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · קוֹץ
+
+叫这个名字的不止一个人；编号 6976 是他们共用的。

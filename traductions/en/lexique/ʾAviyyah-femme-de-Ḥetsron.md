@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). The name means “Yāh is my father”. *Yāh* is a short form of **YHWH**. Both men and women bore it.
 
 ## A child after the father's death
 
-ʾĂviyyāh is the **ʾishshāh** of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. The verse begins with the death of her husband, at Kālév ʾÈfřāthāh. This place is not named anywhere else.
+ʾĂviyyāh is the **ʾishshāh** of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. The verse begins with the death of her husband, at Kālév [[ʾEfratah|ʾÈfřāthāh]]. This place is not named anywhere else.
 
-Then it adds: “*she bore him ʾAshḥūř, father of Təqōaʿ*” (*1 Chronicles* 2:24). So the child seems to be born when Ḥètsřōn is no longer there. He is counted as his son all the same. The Hebrew sentence is rough, and some translators have understood it differently.
+Then it adds: “*she bore him [[ʾAshḥur|ʾAshḥūř]], father of [[Teqoaʿ|Təqōaʿ]]*” (*1 Chronicles* 2:24). So the child seems to be born when [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] is no longer there. He is counted as his son all the same. The Hebrew sentence is rough, and some translators have understood it differently.
 
 ## See also
 

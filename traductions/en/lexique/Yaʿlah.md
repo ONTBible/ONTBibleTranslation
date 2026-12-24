@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yaʿlāh* / יַעְלָה) resembles *yaʿălāh*, the female ibex, a mountain goat (*Proverbs* 5:19).
 
 ## One name, two spellings
 
-The sons of Yaʿlāh descend from a servant of King Shəlomoh. They come back from Bāvèl with the first convoy. *Ezra* writes their name with a ה at the end (*Ezra* 2:56), *Nehemiah* with an א (*Nehemiah* 7:58). To the ear, there is no difference. Their family is named before that of [[Darqon|Dařqōn]].
+The sons of Yaʿlāh descend from a servant of King [[Shelomoh|Shəlomoh]]. They come back from [[Bavel|Bāvèl]] with the first convoy. *Ezra* writes their name with a ה at the end (*Ezra* 2:56), *Nehemiah* with an א (*Nehemiah* 7:58). To the ear, there is no difference. Their family is named before that of [[Darqon|Dařqōn]].
 
 ## How we know this
 

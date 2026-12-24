@@ -11,13 +11,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yəvèřèkhyāhū* / יְבֶרֶכְיָהוּ) significa «Yāhū bendice», o más exactamente: da con qué vivir y dar fruto. *Yāhū* es una forma corta de **YHWH**.
 
 ## El nombre entero de un padre
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] debe escribir un mensaje en un gran tablero, y necesita dos testigos de confianza. Uno es [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], el **kohén**. El otro es Zəkhařyāhū, «*hijo de Yəvèřèkhyāhū*» (*Isaías* 8:2).
+[[Yeshaʿyahu|Yəshaʿyāhū]] debe escribir un mensaje en un gran tablero, y necesita dos testigos de confianza. Uno es [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], el **kohén**. El otro es [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]], «*hijo de Yəvèřèkhyāhū*» (*Isaías* 8:2).
 
 Es todo lo que se sabe de Yəvèřèkhyāhū. En otros lugares, este nombre se escribe casi siempre sin su primera sílaba: Bèřèkhyāh.
 

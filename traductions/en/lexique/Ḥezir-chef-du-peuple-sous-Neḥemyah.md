@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥézīř* / חֵזִיר) looks very much like *ḥăzīř*, the pig. We are not sure that this is the meaning of the name.
 
@@ -15,7 +15,7 @@
 
 Ḥézīř is the twenty-third of the leaders of the people, after [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām]] (*Nehemiah* 10:21 (10:20)). With the others, he promises to bring to the Temple every year the first produce of his land and the first fruits of every tree (*Nehemiah* 10:36 (10:35)).
 
-The other [[Ḥezir-kohen-du-dix-septieme-tour|Ḥézīř]] in the Bible is a **kohén** from the time of Dāwid, head of the seventeenth group (*1 Chronicles* 24:15).
+The other [[Ḥezir-kohen-du-dix-septieme-tour|Ḥézīř]] in the Bible is a **kohén** from the time of [[Dawid|Dāwid]], head of the seventeenth group (*1 Chronicles* 24:15).
 
 ## The same name
 

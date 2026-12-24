@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ss*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Yissākhāř* / יִשָּׂשכָר). Se oye ahí *sākhāř*, el salario. Al nacer el primer [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], hijo de Yaʿăqov, su madre Léʾāh juega con esa palabra: «*Dios me ha dado mi salario*» (*Génesis* 30:18).
+(*Yissākhāř* / יִשָּׂשכָר). Se oye ahí *sākhāř*, el salario. Al nacer el primer [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], hijo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su madre [[Leʾah|Léʾāh]] juega con esa palabra: «*Dios me ha dado mi salario*» (*Génesis* 30:18).
 
 ## El nombre de una tribu, llevado por un portero
 
-El primer Yissākhāř dio su nombre a una de las tribus de Yisřāʾél. Este no es de esa tribu. Se lo cuenta entre la gente de Léwī, que sirve en el santuario. Séptimo hijo de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], guarda las puertas con su padre y sus siete hermanos (*1 Crónicas* 26:5).
+El primer Yissākhāř dio su nombre a una de las tribus de [[Yisraʾel|Yisřāʾél]]. Este no es de esa tribu. Se lo cuenta entre la gente de [[Lewi|Léwī]], que sirve en el santuario. Séptimo hijo de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], guarda las puertas con su padre y sus siete hermanos (*1 Crónicas* 26:5).
 
 ## Ver también
 

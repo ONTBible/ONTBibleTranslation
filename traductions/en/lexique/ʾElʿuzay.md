@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿūzay* / אֶלְעוּזַי) means “God is my strength”.
 
 ## Names that answer one another
 
-Five men of Binyāmin are named in this verse, and ʾÈlʿūzay is the first (*1 Chronicles* 12:6 (12:5)). Four of these names speak of God. He is my strength, says this one. He is master, says [[Beʿalyah|Bəʿalyāh]]. He has kept, says [[Shemaryahu|Shəmařyāhū]]. He has judged, says [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]].
+Five men of [[Binyamin|Binyāmin]] are named in this verse, and ʾÈlʿūzay is the first (*1 Chronicles* 12:6 (12:5)). Four of these names speak of God. He is my strength, says this one. He is master, says [[Beʿalyah|Bəʿalyāh]]. He has kept, says [[Shemaryahu|Shəmařyāhū]]. He has judged, says [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]].
 
-These men come to Tsīqəlag to fight for Dāwid. Their parents had named them long before, without knowing which side they would go to.
+These men come to [[Tsiqlag|Tsīqəlag]] to fight for [[Dawid|Dāwid]]. Their parents had named them long before, without knowing which side they would go to.
 
 ## How we know this
 

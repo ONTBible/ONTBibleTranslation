@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Pənūʾél* / פְּנוּאֵל). The name means “face of God”.
 
 ## The name given by Yaʿăqov
 
-Yaʿăqov had given this name to a place near the Yařdén, after struggling there a whole night: “*I have seen* **ʾĔlohīm** *face to face*” (*Genesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had given this name to a place near the [[Yarden|Yařdén]], after struggling there a whole night: “*I have seen* **ʾĔlohīm** *face to face*” (*Genesis* 32:31 (32:30)).
 
-Here, it is the name of a man, the last of the eleven sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:25). The ancient scribes kept two ways of writing it, Pənīʾél and Pənūʾél. The story of Yaʿăqov also knows these two forms.
+Here, it is the name of a man, the last of the eleven sons of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:25). The ancient scribes kept two ways of writing it, Pənīʾél and Pənūʾél. The story of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] also knows these two forms.
 
 ## See also
 

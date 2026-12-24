@@ -25,7 +25,7 @@ Entonces cambia de escala y pasa a los elementos: el fuego, el agua, la tierra, 
 
 ## De quién era
 
-Los manuscritos no están de acuerdo. El más antiguo llama al dueño de este dios *Oron*, y se reconoce en él a [[Hāřān]]. Otros dicen *Naḥor*, el otro hermano. La ONT sigue al más antiguo.
+Los manuscritos no están de acuerdo. El más antiguo llama al dueño de este dios *Oron*, y se reconoce en él a [[Hāřān]]. Otros dicen *Nāḥōř*, el otro hermano. La ONT sigue al más antiguo.
 
 ## Un nombre venido de lejos
 
@@ -39,7 +39,7 @@ El nombre mismo cambia de una copia a otra: *zukhe*, *zukhej*, *zukhij*. El fina
 
 ## Lo que quizá quería decir
 
-Nadie lo sabe. Un editor del texto, Ryszard Rubinkiewicz, ve en él probablemente el nombre de *Kōřesh*, Ciro, el rey de los persas. Otros nombres de ídolos, en este libro, parecen esconder un país o una burla.
+Nadie lo sabe. Un editor del texto, Ryszard Rubinkiewicz, ve en él probablemente el nombre de [[Koresh|Kōřèsh]], Ciro, el rey de los persas. Otros nombres de ídolos, en este libro, parecen esconder un país o una burla.
 
 Por eso el nombre conserva aquí la forma que dan las traducciones del eslavo. Devolverle letras hebreas sería inventarlas.
 
@@ -49,9 +49,9 @@ Por eso el nombre conserva aquí la forma que dan las traducciones del eslavo. D
 
 ## Cómo lo sabemos
 
-- [G. H. Box y J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. El pasaje está en las páginas 40 y 41, con las variantes *Oron* y *Naḥor*. La historia del texto está en la introducción, a partir de la página X.
+- [G. H. Box y J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. El pasaje está en las páginas 40 y 41, con las variantes *Oron* y *Nāḥōř*. La historia del texto está en la introducción, a partir de la página X.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, en J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volumen 1, 1983, páginas 681 a 692. Para las fechas, las formas eslavas del nombre y la lectura «Ciro».
-- [Alexander Kulik, traducción inglesa del mismo libro](https://www.marquette.edu/maqom/kuliktranslation.html). Escribe el nombre *Zoukh*, y da este dios a Naḥor.
+- [Alexander Kulik, traducción inglesa del mismo libro](https://www.marquette.edu/maqom/kuliktranslation.html). Escribe el nombre *Zoukh*, y da este dios a Nāḥōř.
 
 ## Source
 

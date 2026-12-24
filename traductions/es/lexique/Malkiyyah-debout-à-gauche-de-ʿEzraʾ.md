@@ -7,7 +7,7 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «mi rey es Yāh». Yāh es una forma corta de **YHWH**.
 

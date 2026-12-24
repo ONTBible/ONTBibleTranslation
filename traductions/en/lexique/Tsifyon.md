@@ -7,15 +7,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Tsifyōn* / צִפְיוֹן). The name may mean “gaze”, that of the lookout who watches the distance.
 
 ## Gād's eldest
 
-Tsifyōn is named first of the seven sons of [[Gad-fils-de-Yaʿaqov|Gād]], in the list of the family that goes down to Mitsřayim (*Genesis* 46:16).
+Tsifyōn is named first of the seven sons of [[Gad-fils-de-Yaʿaqov|Gād]], in the list of the family that goes down to [[Mitsrayim|Mitsřayim]] (*Genesis* 46:16).
 
-On the bank of the Yařdén, the first clan of Gād is called “*the clan of the Tsəfōnī*”, and its ancestor Tsəfōn (*Numbers* 26:15). It is probably the same man. In Hebrew, a single small letter separates Tsifyōn from Tsəfōn.
+On the bank of the [[Yarden|Yařdén]], the first clan of [[Gad-fils-de-Yaʿaqov|Gād]] is called “*the clan of the Tsəfōnī*”, and its ancestor Tsəfōn (*Numbers* 26:15). It is probably the same man. In Hebrew, a single small letter separates Tsifyōn from Tsəfōn.
 
 ## See also
 

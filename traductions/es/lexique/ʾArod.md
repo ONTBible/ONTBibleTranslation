@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĂřōd* / אֲרוֹד). No se sabe qué significa este nombre.
 
 ## El sexto de los siete
 
-[[Gad-fils-de-Yaʿaqov|Gād]] tiene siete hijos cuando la familia parte hacia Mitsřayim. El sexto está escrito ʾĂřōdī (*Génesis* 46:16). Es la forma que designa de ordinario a toda la familia: «los de ʾĂřōd».
+[[Gad-fils-de-Yaʿaqov|Gād]] tiene siete hijos cuando la familia parte hacia [[Mitsrayim|Mitsřayim]]. El sexto está escrito ʾĂřōdī (*Génesis* 46:16). Es la forma que designa de ordinario a toda la familia: «los de ʾĂřōd».
 
-Al hombre mismo se lo nombra una sola vez con el nombre de ʾĂřōd. Es en el recuento de las tribus, a orillas del Yařdén: «*para ʾĂřōd, la familia de los ʾĂřōdī*» (*Números* 26:17). Junto con las de sus hermanos, forma una tribu de cuarenta mil quinientos hombres.
+Al hombre mismo se lo nombra una sola vez con el nombre de ʾĂřōd. Es en el recuento de las tribus, a orillas del [[Yarden|Yařdén]]: «*para ʾĂřōd, la familia de los ʾĂřōdī*» (*Números* 26:17). Junto con las de sus hermanos, forma una tribu de cuarenta mil quinientos hombres.
 
 ## Ver también
 

@@ -9,19 +9,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tsūʿāř* / צוּעָר). El nombre significa «pequeño».
 
 ## Pequeño como una ciudad
 
-Hay en el *Génesis* una ciudad cuyo nombre se escribe con las mismas letras: Tsoʿař. Lōt se refugia en ella cuando Sədom va a ser destruida. Pide que perdonen a esa ciudad porque es muy pequeña, y de ahí le viene su nombre (*Génesis* 19:20-22).
+Hay en el *Génesis* una ciudad cuyo nombre se escribe con las mismas letras: [[Tsoʿar|Tsoʿař]]. [[Lot|Lōt]] se refugia en ella cuando [[Sedom|Sədom]] va a ser destruida. Pide que perdonen a esa ciudad porque es muy pequeña, y de ahí le viene su nombre (*Génesis* 19:20-22).
 
 Para Tsūʿāř, la Biblia no da ninguna explicación.
 
 ## Citado con su hijo
 
-Es de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Su nombre vuelve cinco veces en los *Números*, y cada vez detrás del de [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]], su hijo: cuando se cuenta a los hombres, cuando se ordena el campamento, dos veces el día de la ofrenda, y luego al partir del Sīnay.
+Es de la tribu de [[Yissakhar|Yissākhāř]]. Su nombre vuelve cinco veces en los *Números*, y cada vez detrás del de [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]], su hijo: cuando se cuenta a los hombres, cuando se ordena el campamento, dos veces el día de la ofrenda, y luego al partir del [[Sinai|Sīnay]].
 
 Unos diez hombres de la Biblia se llaman Nəthanʾél. «*Hijo de Tsūʿāř*» basta para decir de cuál se habla.
 

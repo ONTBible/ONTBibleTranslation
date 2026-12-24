@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre.
 
 ## Dirige la casa de ʿÈzřāʾ
 
-La familia lleva el nombre de [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]], un **kohén** que volvió de Bāvèl con los primeros exiliados. No es el escriba del mismo nombre. En tiempos del gran **kohén** Yōyāqīm, Məshullām es su jefe (*Nehemías* 12:13).
+La familia lleva el nombre de [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]], un **kohén** que volvió de [[Bavel|Bāvèl]] con los primeros exiliados. No es el escriba del mismo nombre. En tiempos del gran **kohén** [[Yoyaqim|Yōyāqīm]], Məshullām es su jefe (*Nehemías* 12:13).
 
 Tres versículos más adelante, la misma lista cita a un [[Meshullam-de-la-famille-de-Ginneton|segundo Məshullām]], a la cabeza de otra familia (*Nehemías* 12:16). Para distinguirlos, solo se tiene el nombre de su casa.
 

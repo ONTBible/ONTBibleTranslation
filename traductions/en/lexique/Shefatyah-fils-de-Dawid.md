@@ -8,15 +8,15 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה). The name means “Yāh has judged”, in the sense of giving someone justice. *Yāh* is a short form of **YHWH**.
 
 ## A quiet brother
 
-Shəfatyāh is the fifth son of [[Dawid|Dāwid]], born at Ḥèvřōn. His mother is [[ʾAvital|ʾĂvītāl]] (*2 Samuel* 3:4).
+Shəfatyāh is the fifth son of [[Dawid|Dāwid]], born at [[Ḥevron|Ḥèvřōn]]. His mother is [[ʾAvital|ʾĂvītāl]] (*2 Samuel* 3:4).
 
-Three of his elder brothers have a violent story: ʾAmnōn is murdered, ʾAvshālōm rebels, ʾĂdoniyyāhū claims the throne. Of Shəfatyāh, the story tells nothing. He was perhaps at the feast to which ʾĂdoniyyāhū invited “*all his brothers, the sons of the **mèlèkh***” (*1 Kings* 1:9). But his name is not written there.
+Three of his elder brothers have a violent story: [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] is murdered, [[ʾAvshalom|ʾAvshālōm]] rebels, [[ʾAdoniyyah|ʾĂdoniyyāhū]] claims the throne. Of Shəfatyāh, the story tells nothing. He was perhaps at the feast to which [[ʾAdoniyyah|ʾĂdoniyyāhū]] invited “*all his brothers, the sons of the **mèlèkh***” (*1 Kings* 1:9). But his name is not written there.
 
 ## See also
 

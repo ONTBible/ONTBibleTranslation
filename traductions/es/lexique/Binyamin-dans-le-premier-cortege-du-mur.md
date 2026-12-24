@@ -6,13 +6,13 @@
 
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Binyāmin* / בִּנְיָמִן) significa «hijo de la mano derecha».
 
 ## ¿Un hombre, o una tribu?
 
-Un cortejo avanza sobre el muro reparado de Yəřūshālayim. Después de los jefes, el versículo nombra a «*Yəhūdāh, y Binyāmin, y Shəmaʿyāh, y Yiřməyāh*» (*Nehemías* 12:34). Shəmaʿyāh y [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] son hombres. Pero [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] y Binyāmin son también los nombres de las dos tribus que pueblan la ciudad. ¿Se trata de dos personas, o de la gente de esas tribus? El texto deja abiertas las dos lecturas. Por una feliz casualidad, el cortejo sale hacia el lado derecho.
+Un cortejo avanza sobre el muro reparado de [[Yerushalayim|Yəřūshālayim]]. Después de los jefes, el versículo nombra a «[[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]]*, y Binyāmin, y [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], y [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]]*» (*Nehemías* 12:34). [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] y [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] son hombres. Pero [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh]] y Binyāmin son también los nombres de las dos tribus que pueblan la ciudad. ¿Se trata de dos personas, o de la gente de esas tribus? El texto deja abiertas las dos lecturas. Y el nombre concuerda con la escena: en él se oye *yāmīn*, la derecha, y este cortejo sale «*hacia la derecha*» (*Nehemías* 12:31).
 
 ## El mismo nombre
 

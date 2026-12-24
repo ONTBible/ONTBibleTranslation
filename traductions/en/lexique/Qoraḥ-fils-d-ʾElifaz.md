@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Qořaḥ* / קֹרַח). The name may mean “baldness”, a head without hair.
 
 ## A chief the first list forgets
 
-*Genesis* 36:11-12 gives the sons of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], and none of them is called Qořaḥ. Yet four verses further on, among the chiefs descended from ʾĔlīfaz, we read “*the ʾallūf Qořaḥ*”, the clan chief Qořaḥ (*Genesis* 36:16).
+*Genesis* 36:11-12 gives the sons of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], and none of them is called Qořaḥ. Yet four verses further on, among the chiefs descended from [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], we read “*the ʾallūf Qořaḥ*”, the clan chief Qořaḥ (*Genesis* 36:16).
 
-Another [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] is the son of ʿÉsāw, and he too is an *ʾallūf* (*Genesis* 36:18). Were there two men, the uncle and the nephew, or a single clan counted in two families? The text does not decide.
+Another [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] is the son of [[ʿEsaw|ʿÉsāw]], and he too is an *ʾallūf* (*Genesis* 36:18). Were there two men, the uncle and the nephew, or a single clan counted in two families? The text does not decide.
 
 ## See also
 

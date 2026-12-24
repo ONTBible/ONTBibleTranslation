@@ -6,9 +6,9 @@
 
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Lōt* / לוֹט). Se oye en él un verbo poco frecuente, *lūt*, ==envolver==. La espada de Golyāth está «*envuelta en un manto*» (*1 Samuel* 21:10 (21:9)). ʾÉliyyāhū envuelve su rostro cuando oye la voz (*1 Reyes* 19:13). En *Isaías* 25:7, *lōt* es incluso un sustantivo: ==el velo== puesto sobre todos los pueblos.
+(*Lōt* / לוֹט). Se oye en él un verbo poco frecuente, *lūt*, ==envolver==. La espada de [[Golyat|Golyāth]] está «*envuelta en un manto*» (*1 Samuel* 21:10 (21:9)). [[ʾEliyyahu|ʾÉliyyāhū]] envuelve su rostro cuando oye la voz (*1 Reyes* 19:13). En *Isaías* 25:7, *lōt* es incluso un sustantivo: ==el velo== puesto sobre todos los pueblos.
 
 ==El texto nunca hace esta relación por sí mismo==, y el origen del nombre sigue siendo oscuro. Pero el oído la percibe, en un hombre que verá tan tarde dónde vive.
 
@@ -35,7 +35,7 @@ Esa noche, abre su casa a dos desconocidos. Los protege, hasta el punto de ofrec
 
 Al alba, hay que huir. ==Y él se demora.== Entonces los **malʾākhīm** lo toman de la mano, a él, a su **ʾishshāh** y a sus dos hijas, «*por la compasión de **YHWH** hacia él*» (*Génesis* 19:16). Él mismo dirá que un gran **ḥèsèd** ha guardado con vida su **nèfèsh** (*Génesis* 19:19).
 
-Termina en una cueva, con sus hijas. Ellas creen que ya no queda ningún hombre en la tierra, lo emborrachan, y tienen de él dos hijos: [[Moʾav|Mōʾāv]] y Bèn-ʿAmmī (*Génesis* 19:30-38). Dos pueblos saldrán de ellos. Y **YHWH** prohibirá a Yisřāʾél tocar su país, porque lo ha dado «*a los hijos de Lōt*» (*Deuteronomio* 2:9 y 2:19).
+Termina en una cueva, con sus hijas. Ellas creen que ya no queda ningún hombre en la tierra, lo emborrachan, y tienen de él dos hijos: [[Moʾav|Mōʾāv]] y [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Génesis* 19:30-38). Dos pueblos saldrán de ellos. Y **YHWH** prohibirá a [[Yisraʾel|Yisřāʾél]] tocar su país, porque lo ha dado «*a los hijos de Lōt*» (*Deuteronomio* 2:9 y 2:19).
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Mishʿām* / מִשְׁעָם). No se sabe qué significa este nombre.
 
 ## En medio del versículo
 
-Mishʿām es el segundo de los tres hijos de [[ʾElpaʿal|ʾÈlpaʿal]] nombrados juntos, después de [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] y antes de [[Shamed|Shāmèd]] (*1 Crónicas* 8:12). El versículo continúa con la fundación de dos ciudades, ʾŌnō y Lod. Pero dice «él», en singular: ese trabajo es el de un solo hombre, probablemente Shāmèd. Mishʿām solo tiene su nombre, y su lugar en una familia de Binyāmin.
+Mishʿām es el segundo de los tres hijos de [[ʾElpaʿal|ʾÈlpaʿal]] nombrados juntos, después de [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] y antes de [[Shamed|Shāmèd]] (*1 Crónicas* 8:12). El versículo continúa con la fundación de dos ciudades, [[ʾOno|ʾŌnō]] y [[Lod]]. Pero dice «él», en singular: ese trabajo es el de un solo hombre, probablemente [[Shamed|Shāmèd]]. Mishʿām solo tiene su nombre, y su lugar en una familia de [[Binyamin|Binyāmin]].
 
 ## Ver también
 

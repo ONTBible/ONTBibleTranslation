@@ -6,21 +6,21 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Nādāv* / נָדָב). El nombre significa «generoso», «noble».
 
 ## Dos años de reinado
 
-[[Yarovʿam|Yāřovʿām]] muere después de veintidós años en el trono. Nādāv, su hijo, llega a ser **mèlèkh** de Yisřāʾél (*1 Reyes* 14:20). Reina dos años y sigue como su padre: los becerros de oro se quedan en su sitio.
+[[Yarovʿam|Yāřovʿām]] muere después de veintidós años en el trono. Nādāv, su hijo, llega a ser **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Reyes* 14:20). Reina dos años y sigue como su padre: los becerros de oro se quedan en su sitio.
 
 ## Muerto a manos de uno de los suyos
 
-Nādāv parte a la guerra. Con todo su ejército, rodea Gibbəthōn, una ciudad en manos de los Pəlishtīm. Es allí, durante el asedio, donde [[Baʿshaʾ|Baʿshāʾ]], un hombre de la tribu de Yissākhāř, conspira contra él y lo hiere de muerte (*1 Reyes* 15:27).
+Nādāv sale a la guerra. Con todo su ejército, cerca [[Gibbeton|Gibbəthōn]], una ciudad en manos de los [[Pelishtim|Pəlishtīm]]. Es allí, durante el asedio, donde [[Baʿshaʾ|Baʿshāʾ]], un hombre de la tribu de [[Yissakhar|Yissākhāř]], conspira contra él y lo hiere de muerte (*1 Reyes* 15:27).
 
-Baʿshāʾ toma su lugar. Enseguida hace matar a toda la familia de Yāřovʿām: «*no dejó a nadie que respirara*» (*1 Reyes* 15:29). El **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] se lo había anunciado a la mujer de Yāřovʿām, el día en que ella había venido por su hijo enfermo.
+[[Baʿshaʾ|Baʿshāʾ]] toma su lugar. Enseguida hace matar a toda la familia de [[Yarovʿam|Yāřovʿām]]: «*no dejó a nadie que respirara*» (*1 Reyes* 15:29). El **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] se lo había anunciado a la mujer de [[Yarovʿam|Yāřovʿām]], el día en que ella había venido por su hijo enfermo.
 
-El linaje de Yāřovʿām se detiene, pues, en su hijo. En cuanto a Gibbəthōn, otro ejército de Yisřāʾél acampará ante sus muros muchos años más tarde (*1 Reyes* 16:15).
+El linaje de [[Yarovʿam|Yāřovʿām]] se detiene, pues, en su hijo. En cuanto a [[Gibbeton|Gibbəthōn]], otro ejército de [[Yisraʾel|Yisřāʾél]] acampará ante sus muros muchos años más tarde (*1 Reyes* 16:15).
 
 ## Ver también
 

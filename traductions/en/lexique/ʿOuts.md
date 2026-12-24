@@ -8,21 +8,21 @@
 - *oo*: as in “moon”.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ʿŪts* / עוּץ) — ==the land of ʿŪts==, somewhere east of [[Kenaʿan|Kənaʿan]]. The meaning of the name is not known.
 
-The corpus gives clues, and they do not all lead to the same place. Three men bear this name. One is a son of [[ʾĂřām]] (*Genesis* 10:23), another is the eldest son of [[Naḥor-fils-de-Teraḥ|Nāḥōř]], the brother of ʾAvřāhām (*Genesis* 22:21): that leads ==north, to the Arameans==. The third is from Séʿīř, in ʾĔdōm (*Genesis* 36:28), and *Lamentations* speaks of the “*daughter of ʾĔdōm who lives in the land of ʿŪts*” (4:21): that leads ==south==. The question remains open.
+The corpus gives clues, and they do not all lead to the same place. Three men bear this name. One is a son of [[ʾĂřām]] (*Genesis* 10:23), another is the eldest son of [[Naḥor-fils-de-Teraḥ|Nāḥōř]], the brother of [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21): that leads ==north, to the Arameans==. The third is from [[Seʿir|Séʿīř]], in [[ʾEdom|ʾĔdōm]] (*Genesis* 36:28), and *Lamentations* speaks of the “*daughter of [[ʾEdom|ʾĔdōm]] who lives in the land of ʿŪts*” (4:21): that leads ==south==. The question remains open.
 
 ## What the corpus does with it
 
-That is where ==ʾIyyōv== lives.
+That is where [[ʾIyyov|ʾIyyōv]] lives.
 
 The book that bears his **shém** opens like this: *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==there was an **ʾīsh** in the land of ʿŪts== (*Job* 1:1). Four words in Hebrew, and the book is open.
 
-This detail of geography is more than a detail. The hardest question of the corpus — that of the **tsaddīq** **ʾīsh** who suffers for no reason, and who demands an account — ==is not asked from Yisřāʾél==. It is asked ==from inside the Semitic world==, in the house of a man whom the book calls “*greater than all the sons of the east*” (*Job* 1:3).
+This detail of geography is more than a detail. The hardest question of the corpus — that of the **tsaddīq** **ʾīsh** who suffers for no reason, and who demands an account — ==is not asked from [[Yisraʾel|Yisřāʾél]]==. It is asked ==from inside the Semitic world==, in the house of a man whom the book calls “*greater than all the sons of the east*” (*Job* 1:3).
 
-The table of peoples had placed an ʿŪts with [[Shem-fils-de-Noaḥ|Shém]], long before. The ONT brings the two together: ==the suffering of the **tsaddīq** is a wider question than Yisřāʾél.==
+The table of peoples had placed an ʿŪts with [[Shem-fils-de-Noaḥ|Shém]], long before. The ONT brings the two together: ==the suffering of the **tsaddīq** is a wider question than [[Yisraʾel|Yisřāʾél]].==
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿAzgād* / עַזְגָּד). Se cree oír en él dos palabras hebreas, *ʿaz*, fuerte, y *gad*, la suerte. El sentido del conjunto no es seguro.
 
-## Mil hombres de diferencia
+## Mil cien hombres de diferencia
 
-ʿAzgād es el séptimo de los jefes del pueblo que sellan el compromiso (*Nehemías* 10:16 (10:15)). Una familia [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]] había vuelto de Bāvèl en el primer regreso.
+ʿAzgād es el séptimo de los jefes del pueblo que sellan el compromiso (*Nehemías* 10:16 (10:15)). Una familia [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]] había vuelto de [[Bavel|Bāvèl]] en el primer regreso.
 
 Las dos copias de la lista no se ponen de acuerdo sobre ella. Una cuenta 1 222 hombres (*Esdras* 2:12), la otra 2 322 (*Nehemías* 7:17). El jefe que pone su sello representa quizá a esa familia. No se sabe nada más de él.
 

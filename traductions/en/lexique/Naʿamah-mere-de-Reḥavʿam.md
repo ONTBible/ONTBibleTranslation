@@ -7,21 +7,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Naʿămāh* / נַעֲמָה). The name comes from a word that means “pleasant”, “pleasing”.
 
 ## An ʿAmmōnīth in Yəřūshālayim
 
-Naʿămāh comes from ʿAmmōn, a neighboring land, east of the Yařdén. She is one of the many foreign wives of [[Shelomoh|Shəlomoh]]. The book of *Kings* mentions women from ʿAmmōn among those he loved (*1 Kings* 11:1).
+Naʿămāh comes from [[ʿAmmon|ʿAmmōn]], a neighboring land, east of the [[Yarden|Yařdén]]. She is one of the many foreign wives of [[Shelomoh|Shəlomoh]]. The book of *Kings* mentions women from [[ʿAmmon|ʿAmmōn]] among those he loved (*1 Kings* 11:1).
 
-Her son [[Reḥavʿam|Řəḥavʿām]] is forty-one when he becomes **mèlèkh** (*1 Kings* 14:21). Now Shəlomoh reigned forty years. So the child was born before his father came to the throne, in the time of [[Dawid|Dāwid]].
+Her son [[Reḥavʿam|Řəḥavʿām]] is forty-one when he becomes **mèlèkh** (*1 Kings* 14:21). Now [[Shelomoh|Shəlomoh]] reigned forty years. So the child was born before his father came to the throne, in the time of [[Dawid|Dāwid]].
 
 ## Named twice
 
-For every **mèlèkh** of Yəhūdāh, or nearly, the story gives the name of the mother. For Naʿămāh, it does so twice: at the start of her son's reign, then when he is buried. “*And the **shém** of his mother was Naʿămāh, the ʿAmmōnīth*” (*1 Kings* 14:31). *2 Chronicles* 12:13 says it once more.
+For every **mèlèkh** of [[Yehudah|Yəhūdāh]], or nearly, the story gives the name of the mother. For Naʿămāh, it does so twice: at the start of her son's reign, then when he is buried. “*And the **shém** of his mother was Naʿămāh, the [[ʿAmmon|ʿAmmōnīth]]*” (*1 Kings* 14:31). *2 Chronicles* 12:13 says it once more.
 
-The text makes no comment. Yet it has told that Shəlomoh had built a place of worship for the god of ʿAmmōn, on the mountain facing Yəřūshālayim (*1 Kings* 11:7). It does not say whether it was for her.
+The text makes no comment. Yet it has told that [[Shelomoh|Shəlomoh]] had built a place of worship for the god of [[ʿAmmon|ʿAmmōn]], on the mountain facing [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 11:7). It does not say whether it was for her.
 
 ## See also
 

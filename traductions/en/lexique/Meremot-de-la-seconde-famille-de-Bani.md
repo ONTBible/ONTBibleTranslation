@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Məřémōth* / מְרֵמוֹת): we do not know what this name means.
 
 ## The other Məřémōth weighed the gold
 
-At the same time there lives a better-known [[Meremot-fils-d-ʾUriyyah|Məřémōth]], a **kohén**, who serves in the sanctuary. It is into his hands that the silver and gold brought back from Bāvèl are weighed (*Ezra* 8:33). This one belongs to the rest of the people. He comes from the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], eighth out of twenty-seven, between Wanyāh and ʾÈlyāshīv. Of him, the book says only that his wife was a foreigner (*Ezra* 10:36).
+At the same time there lives a better-known [[Meremot-fils-d-ʾUriyyah|Məřémōth]], a **kohén**, who serves in the sanctuary. It is into his hands that the silver and gold brought back from [[Bavel|Bāvèl]] are weighed (*Ezra* 8:33). This one belongs to the rest of the people. He comes from the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], eighth out of twenty-seven, between [[Wanyah|Wanyāh]] and [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv]]. Of him, the book says only that his wife was a foreigner (*Ezra* 10:36).
 
 ## The same name
 

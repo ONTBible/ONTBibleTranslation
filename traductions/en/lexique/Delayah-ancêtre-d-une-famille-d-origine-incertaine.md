@@ -7,13 +7,13 @@
 - *duh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Dəlāyāh* / דְּלָיָה) means “Yāh has drawn”, as one draws water from a well. Yāh is a short form of **YHWH**.
 
 ## Come from the mound of salt
 
-Travelers arrive from five places in the land of Bāvèl, such as Tél Mèlaḥ, “the mound of salt”. They are asked what family they come from. They cannot say “*whether they are of Yisřāʾél*” (*Ezra* 2:59). The sons of Dəlāyāh are the first named, before those of [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] and of Nəqōdāʾ. The three families make 652 people (*Ezra* 2:60), or 642 (*Nehemiah* 7:62). They go home with the others all the same.
+Travelers arrive from five places in the land of [[Bavel|Bāvèl]], such as [[Tel-Melaḥ|Tél Mèlaḥ]], “the mound of salt”. They are asked what family they come from. They cannot say “*whether they are of [[Yisraʾel|Yisřāʾél]]*” (*Ezra* 2:59). The sons of Dəlāyāh are the first named, before those of [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] and of [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. The three families make 652 people (*Ezra* 2:60), or 642 (*Nehemiah* 7:62). They go home with the others all the same.
 
 ## The same name
 

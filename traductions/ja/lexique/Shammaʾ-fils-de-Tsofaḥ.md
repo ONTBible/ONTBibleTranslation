@@ -1,0 +1,44 @@
+# Shammāʾ、Tsōfaḥの息子
+
+## 発音
+
+*sham-MA* — *MA*を強く発音します。
+
+- *sh*：「シャ」の最初の音です。
+- *ʾ*：文字としては書きますが、ここでは聞こえません。
+- *mm*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Shammāʾ* / שַׁמָּא)。この名の意味は確かではありません。
+
+## 英雄と同じ名、物語のない人
+
+Shammāʾは、[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]族の[[Tsofaḥ|Tsōfaḥ]]の八番目の息子です（*歴代誌上* 7:37）。
+
+同じ名の男が、長く語りつがれています。[[Shammaʾ-fils-d-ʾAgeʾ|ʾĀgéʾの子Shammāʾ]]です。誰もが[[Pelishtim|Pəlishtīm]]の前から逃げていました。彼だけはレンズ豆の畑の真ん中に踏みとどまり、そこを守りました（*サムエル記下* 23:11-12）。[[Tsofaḥ|Tsōfaḥ]]の息子のほうには、手柄の話は一つもありません。
+
+## あわせて読む
+
+家：父[[Tsofaḥ|Tsōfaḥ]]。
+
+兄弟：[[Suaḥ|Sūaḥ]]、[[Ḥarnefer|Ḥařnèfèř]]、[[Shuʿal|Shūʿāl]]、[[Beri|Béřī]]、[[Yimrah|Yimřāh]]、[[Betser|Bètsèř]]、[[Hod|Hōd]]、[[Shilshah|Shilshāh]]、[[Yitran-fils-de-Tsofaḥ|Yithřān]]、[[Beʾeraʾ|Bəʾéřāʾ]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ、ʾĀgéʾの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שַׁמָּאの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、8037番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · שַׁמָּא
+
+この名を持つ人は何人もいます。8037番は、その全員に共通の番号です。

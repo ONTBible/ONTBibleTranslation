@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Laʿdān* / לַעְדָּן). We do not know what this name means.
 
 ## The grandfather of a leader in the desert
 
-Laʿdān is the son of [[Taḥan-fils-de-Telaḥ|Taḥan]] and the father of [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]], in the tribe of ʾÈfřayim (*1 Chronicles* 7:26).
+Laʿdān is the son of [[Taḥan-fils-de-Telaḥ|Taḥan]] and the father of [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]], in the tribe of [[ʾEfrayim|ʾÈfřayim]] (*1 Chronicles* 7:26).
 
-His grandson [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] is known from another book. When Moshèh counts the people in the desert, one man per tribe stands near him. For ʾÈfřayim, it is “*ʾĔlīshāmāʿ, son of ʿAmmīhūd*” (*Numbers* 1:10). The grandson of this ʾĔlīshāmāʿ will be Yəhōshuaʿ.
+His grandson [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] is known from another book. When [[Mosheh|Moshèh]] counts the people in the desert, one man per tribe stands near him. For [[ʾEfrayim|ʾÈfřayim]], it is “[[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]*, son of [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]*” (*Numbers* 1:10). The grandson of this [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] will be [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
 ## See also
 

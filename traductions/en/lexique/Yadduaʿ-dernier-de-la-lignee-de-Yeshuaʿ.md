@@ -9,13 +9,13 @@
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yaddūaʿ* / יַדּוּעַ) comes from the verb *yādaʿ*, to know.
 
 ## The last high kohén named
 
-The book of *Nehemiah* follows the family of the high **kohănīm** for six generations. It begins with Yéshūaʿ, at the return from Bāvèl, and stops at Yaddūaʿ (*Nehemiah* 12:11). ==No later high **kohén** is named in the Hebrew Bible.==
+The book of *Nehemiah* follows the family of the high **kohănīm** for six generations. It begins with [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], at the return from [[Bavel|Bāvèl]], and stops at Yaddūaʿ (*Nehemiah* 12:11). ==No later high **kohén** is named in the Hebrew Bible.==
 
 The family registers also go as far as him, in the reign of [[Dareyawesh-roi-de-Perse-au-temps-de-Yadduaʿ|Dāřəyāwèsh]] the Persian (*Nehemiah* 12:22). It is thought that he may have lived until the arrival of Alexander, the Greek king who put an end to Persia. The book says nothing about it.
 

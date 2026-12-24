@@ -1,0 +1,51 @@
+# ʾÈlʿāzāř，ʾĔlīhūd 的儿子
+
+## 读音
+
+*ʾêl-ʿa-ZAŘ*——重音在 *ZAŘ*。
+
+- *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+
+## **Shém**（名字）
+
+（*ʾÈlʿāzāř* / אֶלְעָזָר | *Eleazar* / Ἐλεάζαρ）。希腊文几乎原样保留了这个希伯来名字。意思是“**ʾÉl** 救助了”：上帝来帮忙了。
+
+## Yōséf 的曾祖父
+
+从 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] 的丈夫 [[Yosef-epoux-de-Miryam|Yōséf]] 往上数，先是他的父亲 [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]，再是祖父 [[Mattan-fils-d-ʾElʿazar|Mattān]]，再上去就是 ʾÈlʿāzāř（*马太福音* 1:15-16）。
+
+叫这个名字的人很多。头一个是 [[ʾAharon|ʾAhăřon]] 的儿子，接他父亲作 **kohén**。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 提到或遇见的人里，有两个也叫这个名字，用的是希腊文的简短形式，*Lazaros*：一个是他讲的故事里的[[ʾElʿazar-le-pauvre|穷人]]，一个是 [[Miryam-de-Beit-Anyah|Miřyām]] 和 Marta 的[[ʾElʿazar-de-Beit-Anyah|兄弟]]。
+
+## 另见
+
+家人：父亲 [[ʾElihud|ʾĔlīhūd]]。
+
+儿子：[[Mattan-fils-d-ʾElʿazar|Mattān]]。
+
+## 同名的人
+
+另有九个人也叫这个名字。
+
+- [[ʾElʿazar-de-Beit-Anyah|Béth-ʿAnyāh 的 ʾÈlʿāzāř]]
+- [[ʾElʿazar-de-la-famille-de-Parʿosh|Pařʿosh 家族的 ʾÈlʿāzāř]]
+- [[ʾElʿazar-fils-d-ʾAvinadav|ʾÈlʿāzāř，ʾĂvīnādāv 的儿子]]
+- [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř，Dōdō 的儿子]]
+- [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř，Maḥlī 的儿子]]
+- [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř，Pīnəḥās 的儿子]]
+- [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř，ʾAhăřon 的儿子]]
+- [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř，那个穷人]]
+- [[ʾElʿazar-present-à-la-fête-du-mur|ʾÈlʿāzāř，出席城墙庆典的人]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 1648。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · אֶלְעָזָר
+
+新约是用希腊文写的，这个名字只有一种写法：Ἐλεάζαρ。这里给出的希伯来文，是站在它背后的那个名字。

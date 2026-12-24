@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉvèř* / עֵבֶר). It is a Hebrew word: the other side, the opposite bank.
 
 ## The first of three brothers
 
-The list of the families of Binyāmin gives [[ʾElpaʿal|ʾÈlpaʿal]] three sons in a single verse: ʿÉvèř, [[Mishʿam|Mishʿām]] and [[Shamed|Shāmèd]] (*1 Chronicles* 8:12). The third builds towns. Of the first, we read only the name.
+The list of the families of [[Binyamin|Binyāmin]] gives [[ʾElpaʿal|ʾÈlpaʿal]] three sons in a single verse: ʿÉvèř, [[Mishʿam|Mishʿām]] and [[Shamed|Shāmèd]] (*1 Chronicles* 8:12). The third builds towns. Of the first, we read only the name.
 
-A much older man had this name: [[ʿEver|ʿÉvèř]], a descendant of Shém, son of Noaḥ (*Genesis* 10:21). Ten verses further down, [[ʿEver-fils-de-Shashaq|yet another]] appears among the sons of Shāshāq.
+A much older man had this name: [[ʿEver|ʿÉvèř]], a descendant of [[Shem-fils-de-Noaḥ|Shém]], son of [[Noaḥ]] (*Genesis* 10:21). Ten verses further down, [[ʿEver-fils-de-Shashaq|yet another]] appears among the sons of [[Shashaq|Shāshāq]].
 
 ## See also
 

@@ -9,7 +9,7 @@
 - *sh*: as in “ship”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Mahéř Shālāl Ḥāsh Baz* / מַהֵר שָׁלָל חָשׁ בַּז) is made of four words: “quick is the plunder, swift is the pillage”. It is the cry of an army helping itself in a captured city.
 
@@ -17,7 +17,7 @@
 
 **YHWH** asks [[Yeshaʿyahu|Yəshaʿyāhū]] to take a large panel and write these four words on it, in ordinary letters that everyone can read. Two reliable men serve as witnesses.
 
-Only then is a son conceived and born. **YHWH** says: call him that. Before the child knows how to say “*my father*” and “*my mother*”, the riches of Dammèsèq and the plunder of Shoməřōn will be carried before the **mèlèkh** of ʾAshshūř (*Isaiah* 8:4). These are the two cities that were threatening Yəřūshālayim at the time. ==You only have to watch the child grow to know how much time they have left.==
+Only then is a son conceived and born. **YHWH** says: call him that. Before the child knows how to say “*my father*” and “*my mother*”, the riches of [[Dammeseq|Dammèsèq]] and the plunder of [[Shomron|Shoməřōn]] will be carried before the **mèlèkh** of [[ʾAssur|ʾAshshūř]] (*Isaiah* 8:4). These are the two cities that were threatening [[Yerushalayim|Yəřūshālayim]] at the time. ==You only have to watch the child grow to know how much time they have left.==
 
 ## How we know this
 

@@ -7,13 +7,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řāfāʾ* / רָפָא). Son las letras del verbo «curar».
 
 ## El quinto
 
-Cierra la lista de los hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]: «*[[Noḥah-fils-de-Binyamin|Nōḥāh]] el cuarto, y Řāfāʾ el quinto*» (*1 Crónicas* 8:2). Después de él, el texto pasa a los hijos del primogénito, [[Belaʿ-fils-de-Binyamin|Bèlaʿ]].
+Cierra la lista de los hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]: «[[Noḥah-fils-de-Binyamin|Nōḥāh]] *el cuarto, y Řāfāʾ el quinto*» (*1 Crónicas* 8:2). Después de él, el texto pasa a los hijos del primogénito, [[Belaʿ-fils-de-Binyamin|Bèlaʿ]].
 
 Las otras listas de la familia no lo nombran (*Génesis* 46:21; *Números* 26:38-39). De él solo se sabe, pues, su nombre y su lugar.
 

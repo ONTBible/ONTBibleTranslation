@@ -4,15 +4,15 @@
 
 *FOHEE-beh* — the stress is on *FOHEE*.
 
-## The shém
+## The **Shém**
 
 (*Foibē* / Φοίβη) is a Greek name: “the bright one”.
 
 ## Recommended to Rōmē
 
-Foibē is the first person named at the end of the letter sent to Rōmē. Shāʾūl introduces her: “*our sister*”, the one who serves the **qāhāl**, the assembly, of Kenkhreai (*Romans* 16:1). It is a port of Korinthos.
+Foibē is the first person named at the end of the letter sent to [[Rome|Rōmē]]. [[Shaʾul-de-Tarsos|Shāʾūl]] introduces her: “*our sister*”, the one who serves the **qāhāl**, the assembly, of [[Kenkhreai]] (*Romans* 16:1). It is a port of [[Korinthos]].
 
-He asks that she be received and helped in everything she may need. She herself has protected and supported many people, “*and me too*”, he says (*Romans* 16:2). So she is leaving for Rōmē. Did she carry the letter in her baggage? It is possible. The text does not say.
+He asks that she be received and helped in everything she may need. She herself has protected and supported many people, “*and me too*”, he says (*Romans* 16:2). So she is leaving for [[Rome|Rōmē]]. Did she carry the letter in her baggage? It is possible. The text does not say.
 
 ## How we know this
 

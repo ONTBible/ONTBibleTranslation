@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) perhaps means “Yāhū unties”. *Yāhū* is a short form of **YHWH**.
 
 ## The tenth
 
-“*Yiřməyāhū, the tenth; Makhbannay, the eleventh*” (*1 Chronicles* 12:14 (12:13)). The list of the leaders of Gād ends on these two names.
+“*Yiřməyāhū, the tenth; [[Makhbannay]], the eleventh*” (*1 Chronicles* 12:14 (12:13)). The list of the leaders of [[Gad-fils-de-Yaʿaqov|Gād]] ends on these two names.
 
 The fifth leader was already called [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]. Hebrew writes the short name for one and the long name for the other. Is it chance, or a way of not mixing them up? The text does not say. Both are called “*commanders of the army*” (*1 Chronicles* 12:15 (12:14)).
 

@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Shīmōn* / שִׁימוֹן). We do not know what this name means. Do not confuse it with Shimʿōn, the son of Yaʿăqov: one letter is missing, the *ʿayin*.
+(*Shīmōn* / שִׁימוֹן). We do not know what this name means. Do not confuse it with [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], the son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: one letter is missing, the *ʿayin*.
 
 ## A family without an address
 
-Shīmōn has three or four sons, depending on how the line is read: [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]], Bèn-Ḥānān and [[Tilon|Tīlōn]] (*1 Chronicles* 4:20). Around him, almost all the men on the list are “fathers” of a town. Not he. He is placed with the tribe of Yəhūdāh because of where the verse stands. His own father is not named.
+Shīmōn has three or four sons, depending on how the line is read: [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]], [[Ben-Ḥanan|Bèn-Ḥānān]] and [[Tilon|Tīlōn]] (*1 Chronicles* 4:20). Around him, almost all the men on the list are “fathers” of a town. Not he. He is placed with the tribe of [[Yehudah|Yəhūdāh]] because of where the verse stands. His own father is not named.
 
 ## See also
 

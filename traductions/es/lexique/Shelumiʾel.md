@@ -9,19 +9,19 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Shəlumīʾél* / שְׁלֻמִיאֵל). El nombre reúne dos palabras: **shālōm**, el estado de aquello a lo que nada le falta, y **ʾÉl**, Dios. Se puede entender «**shālōm** de **ʾÉl**».
 
 ## Contar a los hombres de Shimʿōn
 
-Desde la salida de Mitsřayim ha pasado un año. En el desierto de Sīnay, **YHWH** pide a Moshèh que cuente a los hombres de veinte años o más, los que pueden ir a la guerra. En cada tribu, un jefe debe ayudarlo. Para [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], es Shəlumīʾél (*Números* 1:6).
+Desde la salida de [[Mitsrayim|Mitsřayim]] ha pasado un año. En el desierto de [[Sinai|Sīnay]], **YHWH** pide a [[Mosheh|Moshèh]] que cuente a los hombres de veinte años o más, los que pueden ir a la guerra. En cada tribu, un jefe debe ayudarlo. Para [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], es Shəlumīʾél (*Números* 1:6).
 
-Resultan 59 300 hombres (*Números* 1:23). Solo dos tribus tienen más: Yəhūdāh y Dān.
+Resultan 59 300 hombres (*Números* 1:23). Solo dos tribus tienen más: [[Yehudah|Yəhūdāh]] y [[Dan|Dān]].
 
 ## Del lado del mediodía
 
-El campamento rodea la tienda de **YHWH** por sus cuatro lados. Shəlumīʾél instala a los suyos al mediodía, al lado de Řəʾūvén (*Números* 2:12). El quinto día de las ofrendas, lleva la suya para el altar (*Números* 7:36). Cuando el pueblo se pone en marcha, conduce a su tribu (*Números* 10:19).
+El campamento rodea la tienda de **YHWH** por sus cuatro lados. Shəlumīʾél instala a los suyos al mediodía, al lado de [[Reʾuven|Řəʾūvén]] (*Números* 2:12). El quinto día de las ofrendas, lleva la suya para el altar (*Números* 7:36). Cuando el pueblo se pone en marcha, conduce a su tribu (*Números* 10:19).
 
 Años más tarde, se vuelve a contar. ==La tribu ya solo tiene 22 200 hombres== (*Números* 26:14). A Shəlumīʾél ya no se lo nombra.
 

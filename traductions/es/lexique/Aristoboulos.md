@@ -8,7 +8,7 @@
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Aristoboulos* / Ἀριστόβουλος). El nombre es griego: *aristos*, el mejor, y *boulē*, el consejo. Significa «el mejor consejo».
 
@@ -16,7 +16,7 @@
 
 «*Saluden a los de la casa de Aristoboulos*» (*Romanos* 16:10). El saludo va a la gente de su casa: una casa incluía entonces a la familia, y a menudo a sirvientes y esclavos.
 
-==El propio Aristoboulos no es saludado.== ¿Estaba muerto, ausente, o era ajeno a lo que creían los suyos? El texto no lo dice. Su nombre solo sirve para decir de qué casa se habla. Viene justo después del de [[Apelles|Apellēs]], en la lista que Shāʾūl dirige a Rōmē.
+==El propio Aristoboulos no es saludado.== ¿Estaba muerto, ausente, o era ajeno a lo que creían los suyos? El texto no lo dice. Su nombre solo sirve para decir de qué casa se habla. Viene justo después del de [[Apelles|Apellēs]], en la lista que [[Shaʾul-de-Tarsos|Shāʾūl]] dirige a [[Rome|Rōmē]].
 
 ## Cómo lo sabemos
 

@@ -8,13 +8,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥèlʾāh* / חֶלְאָה). El sentido de este nombre no es seguro. Una palabra hebrea que se escribe de la misma manera significa «herrumbre».
 
 ## Dos mujeres, dos listas de hijos
 
-[[ʾAshḥur|ʾAshḥūř]], el padre de Təqōaʿ, tiene dos mujeres: «*Ḥèlʾāh y Naʿăřāh*» (*1 Crónicas* 4:5). A Ḥèlʾāh se la nombra primero. Sin embargo, la lista da antes los hijos de [[Naʿarah|Naʿăřāh]], y luego los suyos: Tsèřèth, Yitsḥař y ʾÈthnan (*1 Crónicas* 4:7).
+[[ʾAshḥur|ʾAshḥūř]], el padre de [[Teqoaʿ|Təqōaʿ]], tiene dos mujeres: «*Ḥèlʾāh y [[Naʿarah|Naʿăřāh]]*» (*1 Crónicas* 4:5). A Ḥèlʾāh se la nombra primero. Sin embargo, la lista da antes los hijos de [[Naʿarah|Naʿăřāh]], y luego los suyos: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] y [[ʾEtnan|ʾÈthnan]] (*1 Crónicas* 4:7).
 
 El versículo siguiente empieza con [[Qots|Qōts]], sin decir de quién es hijo. A menudo se lo cuenta entre los hijos de ella.
 

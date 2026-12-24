@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
 
 ## Una familia que subió de rango
 
-Shəmaʿyāh conduce a doscientos hombres, los hijos de [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Crónicas* 15:8). En el desierto, ese ʾĔlītsāfān estaba a la cabeza de todas las familias de Qəhāth, las que guardaban el arca de **YHWH** (*Números* 3:30-31). Mucho más tarde, sus descendientes forman un grupo aparte, con su propio **sař**, su jefe. [[Dawid|Dāwid]] pide a Shəmaʿyāh y a los suyos que se preparen, y luego que hagan subir el arca a Yəřūshālayim (*1 Crónicas* 15:11-12).
+Shəmaʿyāh conduce a doscientos hombres, los hijos de [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Crónicas* 15:8). En el desierto, ese [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] estaba a la cabeza de todas las familias de [[Qehat|Qəhāth]], las que guardaban el arca de **YHWH** (*Números* 3:30-31). Mucho más tarde, sus descendientes forman un grupo aparte, con su propio **sař**, su jefe. [[Dawid|Dāwid]] pide a Shəmaʿyāh y a los suyos que se preparen, y luego que hagan subir el arca a [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 15:11-12).
 
 ## El mismo nombre
 

@@ -5,32 +5,34 @@
 *ʾE-řets* — el acento va en *ʾE*.
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
-- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *ř*: la *rr* de «perro», aunque vaya entre dos vocales y se escriba una sola.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El país y toda la tierra
+## «Mi tierra»
 
-Una sola palabra, y dos tamaños. *ʾÈřèts* es la tierra entera, bajo el cielo. Y *ʾèřèts* es también un país: el de [[Kenaʿan|Kənaʿan]], el de [[Mitsřayim]].
+*Mi tierra*, dice el que vive lejos, y habla de su pueblo o de su país. *En toda la tierra*, dice otro, y habla del mundo. El español usa una sola palabra para los dos tamaños. El hebreo también: *ʾèřèts* es la tierra entera, bajo el cielo, y *ʾèřèts* es un país, el de [[Kenaʿan|Kənaʿan]], el de [[Mitsřayim]].
 
-El texto pasa de uno a otro sin avisar. **YHWH** dice a [[ʾAvřām]]: «*Vete de tu* **ʾèřèts**… *hacia* la **ʾèřèts** *que te haré ver*» (Génesis 12:1). Dos países. Pero en el primer versículo de la Biblia, es el mundo.
+El texto pasa de uno a otro sin avisar. **YHWH** le dice a [[ʾAvřām]]: «*Vete de tu* **ʾèřèts**… *hacia* la **ʾèřèts** *que te haré ver*» (Génesis 12:1). Son dos países. Pero en el primer versículo de la Biblia, es el mundo.
 
 ## Abajo, frente a los shāmayim
 
-«*En el principio,* **ʾĔlohīm** *orquestó los* **shāmayim** *y* la **ʾèřèts**» (Génesis 1:1). Lo alto y lo bajo: entre los dos, lo dicen todo.
+«*En el principio,* **ʾĔlohīm** *orquestó los* **shāmayim** *y* la **ʾèřèts**» (Génesis 1:1). Lo de arriba y lo de abajo: entre los dos, está todo.
 
-No pienses en un planeta. Piensa en lo que se tiene bajo los pies, con el cielo encima. Un salmo reparte los dos: «*Los* **shāmayim** *son de* **YHWH**, *y* la **ʾèřèts**, *se la ha dado a los hijos* de **ʾādām**» (Salmo 115:16).
+No pienses en el planeta. Piensa en lo que tienes bajo los pies, con el cielo encima. Un salmo hace el reparto: «*Los* **shāmayim** *son de* **YHWH**, *y* la **ʾèřèts**, *se la dio a los hijos* de **ʾādām**» (Salmo 115:16).
 
 ## Cuando el agua se retira
 
-El tercer día, abajo solo hay agua. «*Que las aguas se junten, y que aparezca lo seco*» (Génesis 1:9). Luego: «**ʾĔlohīm** *llamó a lo seco* **ʾèřèts**» (1:10).
+El tercer día, abajo solo hay agua. «*Que las aguas se junten, y que aparezca lo seco*» (Génesis 1:9). Y luego: «**ʾĔlohīm** *llamó a lo seco* **ʾèřèts**» (1:10).
 
-==La **ʾèřèts** no se fabrica ese día. Aparece.== Estaba debajo. Es el lugar que deja el agua, y por fin se puede estar de pie en él.
+==La **ʾèřèts** no se fabrica ese día. Aparece.== Estaba debajo, como la playa cuando baja la marea. Es el lugar que deja el agua, y por fin hay dónde ponerse de pie.
 
-Esto ayuda a entender el **mabbūl**. Se abren las fuentes de abajo, y las ventanas de arriba (7:11). El agua vuelve a tomar el lugar. La paloma regresa, «*porque había aguas sobre la faz de toda* la **ʾèřèts**» (8:9).
+Esto ayuda a entender el **mabbūl**. Se abren las fuentes de abajo y las ventanas de arriba (7:11), y el agua recupera su sitio. La paloma regresa, «*porque había aguas sobre la faz de toda* la **ʾèřèts**» (8:9).
 
 ## Su vecina, la ʾădāmāh
 
-La **ʾădāmāh** es el suelo que se trabaja. La **ʾèřèts** es más amplia: el país, la extensión. Pero ==la frontera no es un muro==. Cuando la tierra se abre bajo los hombres de Qořaḥ, el relato dice primero **ʾădāmāh**, luego **ʾèřèts** (Números 16:30-32). Y la palabra también puede decir el suelo, sin más: uno se postra *ʾařtsāh*, «a tierra» (Génesis 18:2).
+En español también es *tierra* la que se te mete en las uñas. Para esa, el hebreo suele usar otra palabra: la **ʾădāmāh**, el suelo que se trabaja. La **ʾèřèts** es más ancha: el país, la extensión.
+
+Pero ==la frontera no es un muro==. Cuando la tierra se abre bajo los hombres de [[Qoraḥ|Qořaḥ]], el relato dice primero **ʾădāmāh** y después **ʾèřèts** (Números 16:30-32). Y la palabra puede decir también el suelo, sin más: uno se postra *ʾařtsāh*, «hasta el suelo» (Génesis 18:2).
 
 ## Una tierra que baja muy hondo
 

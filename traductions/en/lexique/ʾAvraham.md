@@ -10,7 +10,7 @@
 - *h*: a real breath, as in “house”.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 He is ninety-nine years old when his name is changed. “*You will no longer be called [[ʾAvřām]]; your **shém** will be ʾAvřāhām, for I make you father of a multitude of* **gōyim**” (*Genesis* 17:5).
 

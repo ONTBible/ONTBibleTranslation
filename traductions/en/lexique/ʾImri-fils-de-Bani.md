@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾImřī* / אִמְרִי). The meaning is not certain: perhaps “great”, or “who speaks well”.
 
 ## Three generations before ʿŪthay
 
-The verse goes back from son to father: [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], then [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd]], then [[ʿOmri-fils-d-ʾImri|ʿOmřī]], then ʾImřī, son of [[Bani-pere-d-ʾImri|Bānī]] (*1 Chronicles* 9:4). ʾImřī is therefore the great-grandfather of the man who lives in Yəřūshālayim. He lived before him, at a time that the text does not state.
+The verse goes back from son to father: [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], then [[ʿAmmihud-fils-de-ʿOmri|ʿAmmīhūd]], then [[ʿOmri-fils-d-ʾImri|ʿOmřī]], then ʾImřī, son of [[Bani-pere-d-ʾImri|Bānī]] (*1 Chronicles* 9:4). ʾImřī is therefore the great-grandfather of the man who lives in [[Yerushalayim|Yəřūshālayim]]. He lived before him, at a time that the text does not state.
 
-[[ʾImri-pere-de-Zakkur|Another ʾImřī]] has a son, Zakkūř, who helps to rebuild the wall of the city (*Nehemiah* 3:2).
+[[ʾImri-pere-de-Zakkur|Another ʾImřī]] has a son, [[Zakkur-fils-d-ʾImri|Zakkūř]], who helps to rebuild the wall of the city (*Nehemiah* 3:2).
 
 ## See also
 

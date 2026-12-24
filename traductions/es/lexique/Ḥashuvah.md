@@ -10,13 +10,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăshuvāh* / חֲשֻׁבָה). El nombre significa «consideración», la atención que se presta a alguien.
 
 ## Abre el segundo grupo
 
-[[Zerubbavel|Zəřubbāvèl]] condujo la vuelta de Bāvèl. La lista de sus hijos cita primero a [[Meshullam-fils-de-Zerubbavel|Məshullām]], Ḥănanyāh y la hermana de ambos. En el versículo siguiente vuelve a empezar con Ḥăshuvāh y otros cuatro, y se detiene para contar: «*cinco*» (*1 Crónicas* 3:20). Ḥăshuvāh es el primero de esos cinco. Solo aparece ahí. No se sabe si nació en Bāvèl o en Yəřūshālayim, ni qué fue de él.
+[[Zerubbavel|Zəřubbāvèl]] condujo la vuelta de [[Bavel|Bāvèl]]. La lista de sus hijos cita primero a [[Meshullam-fils-de-Zerubbavel|Məshullām]], [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] y la hermana de ambos. En el versículo siguiente vuelve a empezar con Ḥăshuvāh y otros cuatro, y se detiene para contar: «*cinco*» (*1 Crónicas* 3:20). Ḥăshuvāh es el primero de esos cinco. Solo aparece ahí. No se sabe si nació en [[Bavel|Bāvèl]] o en [[Yerushalayim|Yəřūshālayim]], ni qué fue de él.
 
 ## Ver también
 

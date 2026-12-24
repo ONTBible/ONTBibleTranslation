@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Pādōn* / פָּדוֹן) means “ransom”, the price paid to set someone free.
 
 ## A name of deliverance on the return from Bāvèl
 
-The family of Pādōn serves in the temple. It is among the *nəthīnīm*, the “given ones”, who are counted on the return from Bāvèl, after those of [[Qeros|Qéřos]] and of Sīʿăhāʾ (*Ezra* 2:44; *Nehemiah* 7:47). Pādōn, the ancestor, lived before this return, we do not know when. No one can say why his parents had called him “ransom”. No other man bears this name in the Bible.
+The family of Pādōn serves in the temple. It is among the [[Netinim|nəthīnīm]], the “given ones”, who are counted on the return from [[Bavel|Bāvèl]], after those of [[Qeros|Qéřos]] and of [[Siʿahaʾ|Sīʿăhāʾ]] (*Ezra* 2:44; *Nehemiah* 7:47). Pādōn, the ancestor, lived before this return, we do not know when. No one can say why his parents had called him “ransom”. No other man bears this name in the Bible.
 
 ## How we know this
 

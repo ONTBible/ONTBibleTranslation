@@ -10,7 +10,7 @@
 - *h*: ein richtiger Hauch, wie in „Haus“.
 - *m*: deutlich zu hören, wie im Deutschen: erst *a*, dann *m*.
 
-## Der shém
+## Der **Shém**
 
 Er ist neunundneunzig Jahre alt, als man ihm seinen Namen ändert. „*Man wird dich nicht mehr [[ʾAvřām]] nennen; dein **shém** wird ʾAvřāhām sein, denn ich mache dich zum Vater einer Menge von* **gōyim**“ (*Genesis* 17:5).
 

@@ -7,13 +7,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Parmenas* / Παρμενᾶς). It is a Greek name, perhaps shortened. It would then come from *paramenō*, “to stay beside someone”.
 
 ## Forgotten widows
 
-It all starts with a complaint. In Yəřūshālayim, some disciples speak Greek, others the language of the country. The first group protests: their widows are being forgotten in the daily distribution (*Acts of the Apostles* 6:1).
+It all starts with a complaint. In [[Yerushalayim|Yəřūshālayim]], some disciples speak Greek, others the language of the country. The first group protests: their widows are being forgotten in the daily distribution (*Acts of the Apostles* 6:1).
 
 Seven men are chosen to see to it. Parmenas is the sixth, just before [[Nikolaos]] (*Acts of the Apostles* 6:5). The Twelve had set only three conditions: a good reputation, the **řūaḥ** and wisdom. We know nothing else about him.
 

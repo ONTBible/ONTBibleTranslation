@@ -7,13 +7,13 @@
 - *tuh*: a very short *uh*, almost swallowed.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattənay* / מַתְּנַי) is a short form of Mattanyāh, “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The first of Ḥāshum
 
-When ʿÈzřāʾ has the men married to foreign women sought out, seven are found in the family of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Mattənay is named at the head (*Ezra* 10:33). A second [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]] is on the same list, four verses further on, in the family of Bānī. A [[Mattenay-de-la-famille-de-Yoyariv|third]] is a **kohén**, a man who serves at the sanctuary (*Nehemiah* 12:19). All three live after the return from Bāvèl.
+When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has the men married to foreign women sought out, seven are found in the family of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]]. Mattənay is named at the head (*Ezra* 10:33). A second [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]] is on the same list, four verses further on, in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]. A [[Mattenay-de-la-famille-de-Yoyariv|third]] is a **kohén**, a man who serves at the sanctuary (*Nehemiah* 12:19). All three live after the return from [[Bavel|Bāvèl]].
 
 ## The same name
 

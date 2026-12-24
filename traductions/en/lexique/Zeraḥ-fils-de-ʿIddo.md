@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Zèřaḥ* / זֶרַח). The name comes from the verb *zāřaḥ*, to rise, to shine. It is said of the sun in the morning.
 
 ## The name that does not change
 
-Two lists give the same family of the tribe of Léwī, one going down, the other going back up. Around Zèřaḥ, the names differ. His father is [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] in the first, ʿĂdāyāh in the second. His son is [[Yeʾotray|Yəʾothřay]], then ʾÈthnī (*1 Chronicles* 6:6 (6:21); *1 Chronicles* 6:26 (6:41)).
+Two lists give the same family of the tribe of [[Lewi|Léwī]], one going down, the other going back up. Around Zèřaḥ, the names differ. His father is [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] in the first, ʿĂdāyāh in the second. His son is [[Yeʾotray|Yəʾothřay]], then [[Yeʾotray|ʾÈthnī]] (*1 Chronicles* 6:6 (6:21); *1 Chronicles* 6:26 (6:41)).
 
-His own is written the same way in both. ==It is his name that lets us see that the same people are meant.== Among his descendants is ʾĀsāf, the singer.
+His own is written the same way in both. ==It is his name that lets us see that the same people are meant.== Among his descendants is [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer.
 
 ## See also
 

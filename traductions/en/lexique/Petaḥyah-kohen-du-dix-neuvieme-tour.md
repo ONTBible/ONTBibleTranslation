@@ -9,13 +9,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pəthaḥyāh* / פְּתַחְיָה) means “Yāh has opened”. Yāh is a short form of **YHWH**.
 
 ## The nineteenth turn
 
-The drawing of lots for the **kohănīm** is coming to an end. The name of Pəthaḥyāh comes out nineteenth (*1 Chronicles* 24:16). Being far down the list changes nothing about the work: each group enters the house of **YHWH** when its turn comes, and follows the same rule, received from ʾAhăřon (*1 Chronicles* 24:19). After the exile, a [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī]] also bears this name (*Ezra* 10:23). He is not a **kohén**.
+The drawing of lots for the **kohănīm** is coming to an end. The name of Pəthaḥyāh comes out nineteenth (*1 Chronicles* 24:16). Being far down the list changes nothing about the work: each group enters the house of **YHWH** when its turn comes, and follows the same rule, received from [[ʾAharon|ʾAhăřon]] (*1 Chronicles* 24:19). After the exile, a [[Petaḥyah-Lewi-marie-à-une-etrangere|Léwī]] also bears this name (*Ezra* 10:23). He is not a **kohén**.
 
 ## The same name
 

@@ -9,15 +9,15 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) significa «**ʾÉl** ha hecho». **ʾÉl** es un nombre de Dios.
 
 ## El último de los kohănīm
 
-La lista de los hombres casados con extranjeras nombra a diecisiete **kohănīm**. ʾÈlʿāsāh es el decimoséptimo. Pertenece a la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], y viene después de [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22). Después de él, el texto pasa a los Ləwiyyim.
+La lista de los hombres casados con extranjeras nombra a diecisiete **kohănīm**. ʾÈlʿāsāh es el decimoséptimo. Pertenece a la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], y viene después de [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Esdras* 10:22). Después de él, el texto pasa a los [[Lewi|Ləwiyyim]].
 
-En tiempos de Yiřməyāhū, otro [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] había llevado una carta de Yəřūshālayim a los exiliados de Bāvèl (*Jeremías* 29:3).
+En tiempos de [[Yirmeyahu|Yiřməyāhū]], otro [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] había llevado una carta de [[Yerushalayim|Yəřūshālayim]] a los exiliados de [[Bavel|Bāvèl]] (*Jeremías* 29:3).
 
 ## El mismo nombre
 

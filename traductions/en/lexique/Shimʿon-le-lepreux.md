@@ -9,23 +9,23 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). This is a Hebrew name in Greek letters. It comes from *shāmaʿ*, to hear.
 
 ## Perfume in his house
 
-A few days before his death, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is eating at Béth-ʿAnyāh, “*in the house of Shimʿōn the leper*” (*Mark* 14:3). Shimʿōn had probably been healed: a leper lived apart and received no one. The story does not explain it.
+A few days before his death, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is eating at [[Beit-Anyah|Béth-ʿAnyāh]], “*in the house of Shimʿōn the leper*” (*Mark* 14:3). Shimʿōn had probably been healed: a leper lived apart and received no one. The story does not explain it.
 
-A woman comes in, breaks a flask of very costly perfume and pours it on the head of Yéshūaʿ. Some are outraged at this waste. Yéshūaʿ defends her. From Shimʿōn, we do not hear a word.
+A woman comes in, breaks a flask of very costly perfume and pours it on the head of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Some are outraged at this waste. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defends her. From Shimʿōn, we do not hear a word.
 
 ## The other meal
 
-*Luke* tells of a meal that resembles this one, in the house of a Shimʿōn who is a *Farisaios*, a member of a group very attached to the law. A woman looked down on in the town weeps over the feet of Yéshūaʿ and puts perfume on them. Shimʿōn says to himself that a **nāvīʾ** would know who she is.
+*Luke* tells of a meal that resembles this one, in the house of a Shimʿōn who is a *Farisaios*, a member of a group very attached to the law. A woman looked down on in the town weeps over the feet of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and puts perfume on them. Shimʿōn says to himself that a **nāvīʾ** would know who she is.
 
-Yéshūaʿ speaks to him of two men whose debts are forgiven, one large and one small. Which of them will love more? “*The one to whom he forgave more, I suppose*”, says Shimʿōn (*Luke* 7:43). Then Yéshūaʿ compares: “*You gave me no water for my feet*”, she wet them with her tears (*Luke* 7:44).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks to him of two men whose debts are forgiven, one large and one small. Which of them will love more? “*The one to whom he forgave more, I suppose*”, says Shimʿōn (*Luke* 7:43). Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compares: “*You gave me no water for my feet*”, she wet them with her tears (*Luke* 7:44).
 
-Is it the same Shimʿōn? *Luke* speaks neither of leprosy nor of Béth-ʿAnyāh, and places the scene much earlier. The text does not allow us to say that it is.
+Is it the same Shimʿōn? *Luke* speaks neither of leprosy nor of [[Beit-Anyah|Béth-ʿAnyāh]], and places the scene much earlier. The text does not allow us to say that it is.
 
 ## The same name
 

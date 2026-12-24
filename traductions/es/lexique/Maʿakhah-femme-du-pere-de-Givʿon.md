@@ -8,19 +8,19 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). No se sabe qué significa este nombre. Hombres y mujeres lo llevan en la Biblia.
 
 ## Una madre nombrada en Givʿōn
 
-«*En Givʿōn habitaba el padre de Givʿōn, y el nombre de su* **ʾishshāh** *era Maʿăkhāh*» (*1 Crónicas* 8:29). «Padre» de una ciudad significa aquí el que la fundó, o el que la dirige. El primer pasaje no da su nombre. El segundo lo llama Yəʿīʾél (*1 Crónicas* 9:35).
+«*En [[Givʿon|Givʿōn]] habitaba el padre de [[Givʿon|Givʿōn]], y el nombre de su* **ʾishshāh** *era Maʿăkhāh*» (*1 Crónicas* 8:29). «Padre» de una ciudad significa aquí el que la fundó, o el que la dirige. El primer pasaje no da su nombre. El segundo lo llama [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] (*1 Crónicas* 9:35).
 
-Su primogénito es [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Entre los otros hijos hay un Qīsh y un Néř: son nombres de la familia del rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. Maʿăkhāh es, pues, quizá una de sus antepasadas, pero el texto no relaciona claramente a las dos familias.
+Su primogénito es [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Entre los otros hijos hay un Qīsh y un [[Ner-fils-de-ʾAviʾel|Néř]]: son nombres de la familia del rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. Maʿăkhāh es, pues, quizá una de sus antepasadas, pero el texto no relaciona claramente a las dos familias.
 
 ## Ver también
 
-Su **ʾīsh**: [[ʾAviʾel|ʾĂvīʾél]].
+Su **ʾīsh**: [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]].
 
 Sus hijos: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] y [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

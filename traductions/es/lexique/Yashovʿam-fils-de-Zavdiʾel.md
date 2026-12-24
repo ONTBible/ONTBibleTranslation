@@ -9,19 +9,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yāshovʿām* / יָשׇׁבְעָם) significa quizá «el pueblo volverá». Se reconoce en él la palabra *ʿam*, «pueblo».
 
 ## Una lanza contra trescientos
 
-Unos hombres ayudaron a Dāwid a llegar a ser **mèlèkh**, rey. Su lista empieza por él. Blandió su lanza contra trescientos hombres, y cayeron «*de una sola vez*» (*1 Crónicas* 11:11). Es un **gibbōř**, un hombre cuya fuerza inclina la balanza.
+Unos hombres ayudaron a [[Dawid|Dāwid]] a llegar a ser **mèlèkh**, rey. Su lista empieza por él. Blandió su lanza contra trescientos hombres, y cayeron «*de una sola vez*» (*1 Crónicas* 11:11). Es un **gibbōř**, un hombre cuya fuerza inclina la balanza.
 
 *2 Samuel* 23:8 cuenta casi lo mismo, con diferencias. Los muertos son allí ochocientos. Y el nombre no es el mismo: se lee Yoshév ba-Shèvèth. Los dos nombres empiezan por las mismas letras. Un copista pudo leer mal.
 
 ## El primer mes
 
-Más tarde, [[Dawid|Dāwid]] reparte su ejército en doce divisiones. Cada una sirve un mes. Yāshovʿām manda la primera, en el primer mes del año: 24 000 hombres (*1 Crónicas* 27:2). Es ahí donde se conoce el nombre de su padre, [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]]. Desciende de Pèrèts, como Dāwid (*1 Crónicas* 27:3).
+Más tarde, [[Dawid|Dāwid]] reparte su ejército en doce divisiones. Cada una sirve un mes. Yāshovʿām manda la primera, en el primer mes del año: 24 000 hombres (*1 Crónicas* 27:2). Es ahí donde se conoce el nombre de su padre, [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]]. Desciende de Pèrèts, como [[Dawid|Dāwid]] (*1 Crónicas* 27:3).
 
 ## Ver también
 

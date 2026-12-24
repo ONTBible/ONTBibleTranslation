@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəvadyāhū* / זְבַדְיָהוּ) significa «Yāhū ha hecho un don». *Yāhū* es una forma corta de **YHWH**.
 
 ## Guardar una puerta
 
-Un portero del santuario duerme muy cerca, por la noche. Tiene la llave. Abre cada mañana (*1 Crónicas* 9:27). Es el oficio de la familia de Qořaḥ, donde nació Zəvadyāhū. Es el tercero de los siete hijos de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Crónicas* 26:2). Su casa guarda el lado del oriente, allí donde sale el sol.
+Un portero del santuario duerme muy cerca, por la noche. Tiene la llave. Abre cada mañana (*1 Crónicas* 9:27). Es el oficio de la familia de [[Qoraḥ|Qořaḥ]], donde nació Zəvadyāhū. Es el tercero de los siete hijos de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Crónicas* 26:2). Su casa guarda el lado del oriente, allí donde sale el sol.
 
 ## Ver también
 

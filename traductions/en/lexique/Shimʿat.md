@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shimʿāth* / שִׁמְעָת). The name comes from the verb that means “to hear”. It can be understood as “what is heard”, a piece of news.
 
 ## The mother of a murderer
 
-Shimʿāth has a son, [[Yozavad-fils-de-Shimʿat|Yōzāvād]], a servant at the court of Yəřūshālayim. He is one of the two men who kill the **mèlèkh** [[Yoʾash|Yōʾāsh]].
+Shimʿāth has a son, [[Yozavad-fils-de-Shimʿat|Yōzāvād]], a servant at the court of [[Yerushalayim|Yəřūshālayim]]. He is one of the two men who kill the **mèlèkh** [[Yoʾash|Yōʾāsh]].
 
-*2 Kings* 12:22 (12:21) says only “son of Shimʿāth”, without saying if this is the father or the mother. *2 Chronicles* 24:26 makes it clear: Shimʿāth is an ʿAmmōnīth, a woman of the people of ʿAmmōn, east of the Yařdén. The other murderer also has a foreign mother, according to the same verse. The text points this out without explaining it.
+*2 Kings* 12:22 (12:21) says only “son of Shimʿāth”, without saying if this is the father or the mother. *2 Chronicles* 24:26 makes it clear: Shimʿāth is an [[ʿAmmon|ʿAmmōnīth]], a woman of the people of [[ʿAmmon|ʿAmmōn]], east of the [[Yarden|Yařdén]]. The other murderer also has a foreign mother, according to the same verse. The text points this out without explaining it.
 
 ## See also
 

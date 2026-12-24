@@ -8,19 +8,19 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Bèn-Hădad* / בֶּן־הֲדַד). The name means “son of Hădad”. Hădad is a god. Before him, other kings of ʾĂřām bore this name, and his father took the place of one of them.
+(*Bèn-Hădad* / בֶּן־הֲדַד). The name means “son of Hădad”. Hădad is a god. Before him, other kings of [[ʾAram|ʾĂřām]] bore this name, and his father took the place of one of them.
 
 ## Three defeats
 
-For years, [[Ḥazaʾel|Ḥăzāʾél]] and then his son Bèn-Hădad hold Yisřāʾél under their hand (*2 Kings* 13:3). Cities change masters, and the army of Yisřāʾél is almost nothing.
+For years, [[Ḥazaʾel|Ḥăzāʾél]] and then his son Bèn-Hădad hold [[Yisraʾel|Yisřāʾél]] under their hand (*2 Kings* 13:3). Cities change masters, and the army of [[Yisraʾel|Yisřāʾél]] is almost nothing.
 
-At the death of his father, Bèn-Hădad becomes **mèlèkh** at Dammèsèq. The tide turns. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** of Yisřāʾél, beats him three times and retakes the cities that Ḥăzāʾél had taken from his father (*2 Kings* 13:24-25).
+At the death of his father, Bèn-Hădad becomes **mèlèkh** at [[Dammeseq|Dammèsèq]]. The tide turns. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], beats him three times and retakes the cities that [[Ḥazaʾel|Ḥăzāʾél]] had taken from the father of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] (*2 Kings* 13:24-25).
 
 ## Palaces on fire
 
-The **nāvīʾ** ʿĀmōs announces a fire against Dammèsèq. **YHWH** says in it: “*I will send a fire into the house of Ḥăzāʾél, and it will devour the palaces of Bèn-Hădad*” (*Amos* 1:4). He reproaches it for having crushed the land of Gilʿād with iron threshing sledges. The verse may be about this **mèlèkh**. It may also speak of all those who bore this name.
+The **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] announces a fire against [[Dammeseq|Dammèsèq]]. **YHWH** says in it: “*I will send a fire into the house of [[Ḥazaʾel|Ḥăzāʾél]], and it will devour the palaces of Bèn-Hădad*” (*Amos* 1:4). He reproaches it for having crushed the land of [[Gilʿad|Gilʿād]] with iron threshing sledges. The verse may be about this **mèlèkh**. It may also speak of all those who bore this name.
 
 ## See also
 

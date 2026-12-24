@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*ʾĂřām* / אֲרָם). It is the name of a people and of a land, north of Yisřāʾél. We are not sure what it means.
+(*ʾĂřām* / אֲרָם). It is the name of a people and of a land, north of [[Yisraʾel|Yisřāʾél]]. We are not sure what it means.
 
 ## The name of a land for a child of ʾĀshéř
 
-ʾĂřām is the last of the four sons of [[Shomer-fils-de-Ḥever|Shōméř]] (*1 Chronicles* 7:34). His name is that of the neighbors to the north, the people of Dammèsèq. They descend from [[ʾAram|another ʾĂřām]], a son of Shém (*Genesis* 10:22).
+ʾĂřām is the last of the four sons of [[Shomer-fils-de-Ḥever|Shōméř]] (*1 Chronicles* 7:34). His name is that of the neighbors to the north, the people of [[Dammeseq|Dammèsèq]]. They descend from [[ʾAram|another ʾĂřām]], a son of [[Shem-fils-de-Noaḥ|Shém]] (*Genesis* 10:22).
 
-The tribe of ʾĀshéř lived on that side of the land. Does the name come from there? It is possible, but the book does not say so.
+The tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] lived on that side of the land. Does the name come from there? It is possible, but the book does not say so.
 
 ## See also
 

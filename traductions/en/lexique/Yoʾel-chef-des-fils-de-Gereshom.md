@@ -6,13 +6,13 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל) means “**YHWH** is God”.
 
 ## “The first time, you were not there”
 
-Yōʾél is the **sař**, the leader, of a hundred and thirty men of the family of [[Gereshon|Géřəshōm]] (*1 Chronicles* 15:7). [[Dawid|Dāwid]] summons him with five other leaders. He explains to them why the ark's first journey failed: “*The first time, it was not you*” (*1 Chronicles* 15:13). It is for the Ləwiyyim to carry it. [[Yoʾel-gardien-des-tresors-avec-Zetam|Another Yōʾél]] of the same family later guards the treasures of the house of **YHWH** (*1 Chronicles* 26:22). He is perhaps the same man.
+Yōʾél is the **sař**, the leader, of a hundred and thirty men of the family of [[Gereshon|Géřəshōm]] (*1 Chronicles* 15:7). [[Dawid|Dāwid]] summons him with five other leaders. He explains to them why the ark's first journey failed: “*The first time, it was not you*” (*1 Chronicles* 15:13). It is for the [[Lewi|Ləwiyyim]] to carry it. [[Yoʾel-gardien-des-tresors-avec-Zetam|Another Yōʾél]] of the same family later guards the treasures of the house of **YHWH** (*1 Chronicles* 26:22). He is perhaps the same man.
 
 ## The same name
 

@@ -9,13 +9,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shūḥāh* / שׁוּחָה). Una palabra hebrea escrita de la misma manera significa «fosa», un agujero profundo (*Proverbios* 22:14).
 
 ## El hermano que sirve de referencia
 
-De Shūḥāh se dice una sola cosa: tiene por hermano a [[Keluv-pere-de-Meḥir|Kəlūv]] (*1 Crónicas* 4:11). Y es él quien sirve para presentar al otro. Cuando se escribió la lista de Yəhūdāh, su nombre debía de ser, pues, bien conocido. Ya no lo es. No se conoce ni a su padre ni a sus hijos. El nombre termina como un nombre de mujer o de aldea, y el texto no lo precisa.
+De Shūḥāh se dice una sola cosa: tiene por hermano a [[Keluv-pere-de-Meḥir|Kəlūv]] (*1 Crónicas* 4:11). Y es él quien sirve para presentar al otro. Cuando se escribió la lista de [[Yehudah|Yəhūdāh]], su nombre debía de ser, pues, bien conocido. Ya no lo es. No se conoce ni a su padre ni a sus hijos. El nombre termina como un nombre de mujer o de aldea, y el texto no lo precisa.
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *h*: al final de la palabra, no se oye.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿAzzāh* / עַזָּה) es ==Gaza==. La ciudad lleva todavía su nombre.
 
@@ -16,19 +16,19 @@ Se la explica a menudo por *ʿaz*, «fuerte». Es posible, pero no seguro. Los �
 
 ## La puerta del mediodía
 
-La ruta entre Egipto y Siria pasa por allí. Quien tiene Gaza tiene el paso. En el siglo XV antes de nuestra era, el faraón Tutmosis III hizo de ella su base. La tabla de los pueblos pone allí el límite del país del [[Kenaʿani|Kənaʿănī]] (*Génesis* 10:19).
+La ruta entre [[Mitsrayim|Mitsřayim]] y Siria pasa por allí. Quien tiene Gaza tiene el paso. En el siglo XV antes de nuestra era, el faraón Tutmosis III hizo de ella su base. La tabla de los pueblos pone allí el límite del país del [[Kenaʿani|Kənaʿănī]] (*Génesis* 10:19).
 
 Después, los [[Pelishtim|Pəlishtīm]] se instalan en ella. De sus cinco ciudades, es la que está más al mediodía.
 
 ## Shimshōn
 
-Una noche, la ciudad cree tenerlo atrapado. Lo esperan en la puerta hasta la mañana. Él se levanta a medianoche, arranca los batientes con los postes, se los echa a los hombros y los sube a la cima de la montaña que mira a Ḥèvřōn (*Jueces* 16:1-3).
+Una noche, la ciudad cree tener atrapado a [[Shimshon|Shimshōn]]. Lo esperan en la puerta hasta la mañana. Él se levanta a medianoche, arranca los batientes con los postes, se los echa a los hombros y los sube a la cima de la montaña que mira a [[Ḥevron|Ḥèvřōn]] (*Jueces* 16:1-3).
 
-Volverá allí encadenado, con los ojos arrancados, para hacer girar la muela de la prisión (16:21). Luego lo colocan entre las columnas de la casa donde se hace la fiesta. Se apoya en ellas, y todo se derrumba (16:29-30). ==La ciudad cuya puerta se había llevado es aquella donde muere.==
+[[Shimshon|Shimshōn]] volverá allí encadenado, con los ojos arrancados, para hacer girar la muela de la prisión (16:21). Luego lo colocan entre las columnas de la casa donde se hace la fiesta. Se apoya en ellas, y todo se derrumba (16:29-30). ==La ciudad cuya puerta se había llevado es aquella donde muere.==
 
 ## Lo que dicen los *Nəvīʾīm*
 
-*Amós* 1:6 le reprocha una cosa precisa: haber deportado a una población entera para entregarla a ʾĔdōm.
+*Amós* 1:6 le reprocha una cosa precisa: haber deportado a una población entera para entregarla a [[ʾEdom|ʾĔdōm]].
 
 *Sofonías* 2:4 juega con su nombre: *ʿAzzāh ʿăzūvāh thihyèh*, «*ʿAzzāh será abandonada*». Al oído, las dos palabras se tocan. ==Si el nombre hacía pensar en la fuerza, el **nāvīʾ** hace oír en él el abandono.==
 

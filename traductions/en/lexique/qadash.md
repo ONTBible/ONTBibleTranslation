@@ -9,34 +9,40 @@
 
 ## A day taken out from the others
 
-Everything is made. The sky, the earth, the animals, man. One day remains, and **ʾĔlohīm** makes nothing in it. “*He blessed the seventh day and he* qādash *it*” (*Genesis* 2:3).
+Everything is made: the sky, the earth, the animals, the first human beings. One day remains, and **ʾĔlohīm** makes nothing in it. “*He blessed the seventh day and he* qādash *it*” (*Genesis* 2:3).
 
-It is the first time the Bible uses this verb, and ==the only time in all of *Genesis*==. The first thing set apart is not a temple, nor an object, nor a man. ==It is a day.==
+This is the first time the Bible uses the verb, and ==the only time in all of *Genesis*==. The first thing set apart is not a temple, or an object, or a person. ==It is a day.==
 
-*Qādash* (קָדַשׁ) means ==to be or to become **qodèsh**==, reserved. In the intensive form, the one in this verse, the verb means ==to make it so==: to set apart.
+*Qādash* (קָדַשׁ) means ==to be or to become **qodèsh**==, reserved. In the intensive form, the one in this verse, it means ==to make something so==: to set it apart.
+
+## “Sanctify”
+
+English Bibles often say “sanctify”. Today the word seldom leaves church, and it can sound like something that happens inside a person, who slowly becomes better.
+
+But the first meaning in the dictionary is plainer: ==to set apart for sacred use==. A piece of ground is sanctified, and from that day it is a cemetery. Nobody thinks that the soil has improved. Start from there, and you are close to the Hebrew.
 
 ## How do you set something apart?
 
 The verb is frequent, and each time there is something to do.
 
 - The people come near [[Sinai|Sīnay]]. They must wash their clothes (*Exodus* 19:10). And the mountain is given a limit, which no one crosses (19:12, 23).
-- The Dwelling is set up in the desert. The anointing oil is poured on it, on it and on its utensils, and everything becomes **qodèsh** (*Exodus* 40:9).
-- Towns are chosen where someone who has killed without meaning to can take refuge. The text says that they are *qādash* (*Joshua* 20:7).
+- The Dwelling is set up in the desert. The anointing oil is poured on it and on its utensils, and everything becomes **qodèsh** (*Exodus* 40:9).
+- Towns are chosen where someone who has killed without meaning to can take refuge. The text says that people *qādash* them (*Joshua* 20:7).
 - Before a child is born, **YHWH** sets him apart: “*Before you came out of the womb, I set you apart, I gave you as a **nāvīʾ** to the **gōyim***” (*Jeremiah* 1:5).
 
-Water, a limit, oil, a word. ==What changes is to whom the thing belongs from now on.==
+Water, a limit, oil, a word. ==What changes is whose the thing is from now on.==
 
 ## To wash, to reserve
 
-Akkadian has the same verb. There it means ==to clean, to purify for a rite==, and also ==to consecrate to a god==. The Babylonians purified a temple this way, a golden axe, and even the potter's clay.
+Akkadian, the language of Babylon, has the same verb. There it means ==to clean, to purify for a rite==, and also ==to consecrate to a god==. The Babylonians did this to a temple, to a golden axe, and even to the potter's clay.
 
-Hebrew keeps a little of both: at [[Sinai|Sīnay]], people wash and they keep their distance. What was the very first meaning, to be clean or to be separate? The dictionaries say “to separate”, with a “perhaps”.
+Hebrew keeps a little of both: at [[Sinai|Sīnay]], people wash, and they keep their distance. Which meaning came first, to be clean or to be separate? The dictionaries say “to separate”, with a “perhaps”.
 
 ## Keeping a day
 
-In the ten words, the verb comes back, and this time it is for man: “*Remember the day of the* shabbāth, *to* qaddésh *it*” (*Exodus* 20:8).
+In the “ten words”, which English calls the Ten Commandments, the verb comes back, and this time it is people who have to do it: “*Remember the day of the* shabbāth, *to* qaddésh *it*” (*Exodus* 20:8).
 
-**ʾĔlohīm** had set this day apart at the beginning. ==Of man, he asks that he not put it back with the others.==
+**ʾĔlohīm** had set this day apart at the beginning. ==He asks people not to put it back with the others.==
 
 ## See also
 
@@ -47,6 +53,7 @@ In the ten words, the verb comes back, and this time it is for man: “*Remember
 - ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The verb appears in it 173 times. In *Genesis*, only once, in 2:3.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the root קדשׁ: perhaps, originally, the idea of separating; then the verb: to be set apart, to consecrate.
 - [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume Q, 1982, page 46, under *qadāšu*: to clean, to purify for a rite, to consecrate.
+- [*The American Heritage Dictionary of the English Language*](https://www.ahdictionary.com/word/search.html?q=sanctify), fifth edition, under “sanctify”: to set apart for sacred use; the cemetery is its example.
 
 ## Source
 

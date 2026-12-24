@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Pəthūʾél* / פְּתוּאֵל). The end of the name is **ʾÉl**, God. We do not know what the beginning means.
 
 ## The only landmark in the book
 
-Pəthūʾél is the father of [[Yoʾel|Yōʾél]]. The book opens with these words: “*Word of YHWH that came to Yōʾél, son of Pəthūʾél*” (*Joel* 1:1).
+Pəthūʾél is the father of [[Yoʾel|Yōʾél]]. The book opens with these words: “*Word of YHWH that came to [[Yoʾel|Yōʾél]], son of Pəthūʾél*” (*Joel* 1:1).
 
 Other books of this kind add a town, or the kings of the time. This one gives only the father's name, then goes straight on to the locusts that have devoured the land. So we do not know when Pəthūʾél lived.
 

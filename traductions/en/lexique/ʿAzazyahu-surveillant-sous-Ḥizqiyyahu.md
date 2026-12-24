@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzazyāhū* / עֲזַזְיָהוּ) means “**YHWH** is mighty”.
 
 ## Second out of ten
 
-To guard the people's gifts, king [[Ḥizqiyyahu|Ḥizqiyyāhū]] and the head of the Temple appoint ten overseers. ʿĂzazyāhū comes second, after [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] (*2 Chronicles* 31:13). He must not be confused with an older [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]], who played the lyre before the ark of **YHWH** in the time of Dāwid (*1 Chronicles* 15:21).
+To guard the people's gifts, king [[Ḥizqiyyahu|Ḥizqiyyāhū]] and the head of the Temple appoint ten overseers. ʿĂzazyāhū comes second, after [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] (*2 Chronicles* 31:13). He must not be confused with an older [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]], who played the lyre before the ark of **YHWH** in the time of [[Dawid|Dāwid]] (*1 Chronicles* 15:21).
 
 ## The same name
 

@@ -8,7 +8,7 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshāʿ* / אֱלִישָׁע) — the name that English Bibles write Elisha. In it you can read **ʾÉl** and the root *yāshaʿ* (יָשַׁע), ==to deliver, to pull out of where one is trapped==: ==**ʾÉl** has delivered==. The dictionaries agree on this root: “God is deliverance”. The story puts this root in his mouth. When the king comes to weep over him, he has him shoot an arrow through the window, and he says: “*arrow of deliverance for* **YHWH**” (*ḥéts təshūʿāh* / חֵץ תְּשׁוּעָה), *2 Kings* 13:17.
 
@@ -20,15 +20,15 @@ The order received at [[Ḥořév]] was to anoint him “**nāvīʾ** *in your p
 
 On the day of the departure, three times his master tells him to stay, three times he refuses. At the edge of the [[Yařdén]], he asks for *pī shənayim* (פִּי שְׁנַיִם) in his **řūaḥ** — ==the double share== (*2 Kings* 2:9). It is the phrase of *Deuteronomy* 21:17, ==the share the law gives to the eldest son==. He is not asking to be greater than his master; he is asking to be ==his heir==.
 
-The condition is to see. A chariot of fire separates the two men, and ʾĔlīshāʿ cries out: “*ʾāvī, ʾāvī, řèkhèv Yisřāʾél ū-fāřāshāw*” — ==my father, my father, chariot of [[Yisřāʾél]] and its horsemen== (2:12). He picks up the fallen cloak, strikes the water and asks: “*where is **YHWH**, the **ʾĔlohīm** of ʾÉliyyāhū?*” The waters open (2:14).
+The condition is to see. A chariot of fire separates the two men, and ʾĔlīshāʿ cries out: “*ʾāvī, ʾāvī, řèkhèv [[Yisraʾel|Yisřāʾél]] ū-fāřāshāw*” — ==my father, my father, chariot of [[Yisřāʾél]] and its horsemen== (2:12). He picks up the fallen cloak, strikes the water and asks: “*where is **YHWH**, the **ʾĔlohīm** of [[ʾEliyyahu|ʾÉliyyāhū]]?*” The waters open (2:14).
 
-Then the corpus lines up his acts, one after another: the widow's oil, the son of the Shūnammīth, the pot with death in it (chapter 4), the seven plunges of [[Naʿămān]] in the [[Yařdén]] (5:14), the iron axe head that floats up (6:6). At [[Dotan|Dothān]], an army surrounds the town in the morning; his servant is afraid. ʾĔlīshāʿ asks only that his eyes be opened — ==and the mountain is full of horses and chariots of fire==, like those he had seen on the day his master was taken (6:17).
+Then the corpus lines up his acts, one after another: the widow's oil, the son of the [[Shunem|Shūnammīth]], the pot with death in it (chapter 4), the seven plunges of [[Naʿămān]] in the [[Yařdén]] (5:14), the iron axe head that floats up (6:6). At [[Dotan|Dothān]], an army surrounds the town in the morning; his servant is afraid. ʾĔlīshāʿ asks only that his eyes be opened — ==and the mountain is full of horses and chariots of fire==, like those he had seen on the day his master was taken (6:17).
 
-He himself is not carried away: he falls ill ==with the illness he will die of==. King Yōʾāsh of Yisřāʾél comes down to weep over his face, and he cries out ==the very words== that ʾĔlīshāʿ had cried when ʾÉliyyāhū left: *my father, my father, chariot of Yisřāʾél and its horsemen*. At his death the disciple receives the words he had given (13:14).
+He himself is not carried away: he falls ill ==with the illness he will die of==. King [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] of [[Yisraʾel|Yisřāʾél]] comes down to weep over his face, and he cries out ==the very words== that ʾĔlīshāʿ had cried when [[ʾEliyyahu|ʾÉliyyāhū]] left: *my father, my father, chariot of [[Yisraʾel|Yisřāʾél]] and its horsemen*. At his death the disciple receives the words he had given (13:14).
 
 And the story adds one thing, without comment: a dead man thrown hastily into his grave touches his bones, ==and rises to his feet== (13:21).
 
-In the *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mentions him at [[Natsrat|Nātsəřath]]: there were many men with *tsāřaʿath* in Yisřāʾél in the time of the **nāvīʾ** ʾĔlīshāʿ, ==and none was made **tāhōř**, except Naʿămān the Aramean== (*Luke* 4:27).
+In the *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mentions him at [[Natsrat|Nātsəřath]]: there were many men with *tsāřaʿath* in [[Yisraʾel|Yisřāʾél]] in the time of the **nāvīʾ** ʾĔlīshāʿ, ==and none was made **tāhōř**, except [[Naʿaman|Naʿămān]] the Aramean== (*Luke* 4:27).
 
 ## See also
 

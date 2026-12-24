@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). The name means “brother of *Yāh*”. *Yāh* is a short form of **YHWH**.
 
 ## Two brothers who write
 
-In the list of the important men around Shəlomoh come two scribes: [[ʾEliḥoref|ʾĔlīḥořèf]] and ʾĂḥiyyāh, “*sons of Shīshāʾ*” (*1 Kings* 4:3). A scribe writes the king's letters and keeps his accounts.
+In the list of the important men around [[Shelomoh|Shəlomoh]] come two scribes: [[ʾEliḥoref|ʾĔlīḥořèf]] and ʾĂḥiyyāh, “*sons of [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*” (*1 Kings* 4:3). A scribe writes the king's letters and keeps his accounts.
 
-Their father probably did this work already. Dāwid's scribe is named [[Serayah-le-secretaire-de-Dawid|Səřāyāh]] in one list, and Shawshāʾ in another (*1 Chronicles* 18:16). Shīshāʾ is very probably another form of it. The king changed, and the family kept the office.
+Their father probably did this work already. [[Dawid|Dāwid]]'s scribe is named [[Serayah-le-secretaire-de-Dawid|Səřāyāh]] in one list, and [[Serayah-le-secretaire-de-Dawid|Shawshāʾ]] in another (*1 Chronicles* 18:16). [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]] is very probably another form of it. The king changed, and the family kept the office.
 
 ## See also
 

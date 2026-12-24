@@ -9,41 +9,41 @@
 
 ## Behind the flock
 
-ʿĀmōs speaks too loudly, and the **kohén** of [[Bet-ʾEl|Béth-ʾÉl]] orders him to go back home. He answers:
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] speaks too loudly, and the **kohén** of [[Bet-ʾEl|Béth-ʾÉl]] orders him to go back home. He answers:
 
-> “*I am not a* **nāvīʾ**, *I am not the son of a* **nāvīʾ**. *I am a herdsman and I tend sycamores. And* **YHWH** **lāqaḥ** *me from behind the flock, and* **YHWH** *said to me: go, speak as a* **nāvīʾ** *to my people Yisřāʾél.*” (Amos 7:14-15)
+> “*I am not a* **nāvīʾ**, *I am not the son of a* **nāvīʾ**. *I am a herdsman and I tend sycamores. And* **YHWH** **lāqaḥ** *me from behind the flock, and* **YHWH** *said to me: go, speak as a* **nāvīʾ** *to my people [[Yisraʾel|Yisřāʾél]].*” (Amos 7:14-15)
 
-**Lāqaḥ** (לָקַח) is ==to take==. To reach out the hand, to seize, to lead away.
+**Lāqaḥ** (לָקַח) is ==to take==. You reach out, you close your hand, you lead away.
 
 ## An everyday verb
 
-There is nothing solemn about the word. One **lāqaḥ** water, wood, a city. A man **lāqaḥ** an **ʾishshāh**: he gets married. Hebrew uses it nearly a thousand times.
+There is nothing solemn about the word. You **lāqaḥ** water, or wood, or a city. A man **lāqaḥ** an **ʾishshāh**: he takes a wife. Hebrew uses it nearly a thousand times.
 
-And it is this verb, with nothing lofty about it, that is used when **YHWH** lays his hand on someone.
+And this plain verb is the one the text uses when **YHWH** lays his hand on someone.
 
 - The **ʾādām**, taken and set down in the garden (Genesis 2:15).
 - [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]: “*and he was no more, for* **ʾĔlohīm** *had* **lāqaḥ** *him*” (Genesis 5:24).
-- Dāwid, “*taken from the pasture, from behind the flock*”, almost the words of ʿĀmōs (2 Samuel 7:8).
-- The sons of Léwī, taken from among their brothers for the service of the tent (Numbers 18:6).
+- [[Dawid|Dāwid]], “*taken from the pasture, from behind the flock*”, almost the words of [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] (2 Samuel 7:8).
+- The sons of [[Lewi|Léwī]], taken from among their brothers for the service of the tent (Numbers 18:6).
 - A whole people: “*I will* **lāqaḥ** *you for myself as a people*” (Exodus 6:7).
 
 ## Called, chosen, taken
 
-Hebrew also has a word for calling, *qāřāʾ*, and a word for choosing, *bāḥař*. It uses them, and sometimes beside ours: “*he chose Dāwid his servant, and he* **lāqaḥ** *him from the folds of the flock*” (Psalm 78:70).
+In English, a person who gives a life to a task may say “I have a calling”. Hebrew has a word for calling too, *qāřāʾ*, and a word for choosing, *bāḥař*. It uses them, sometimes right beside **lāqaḥ**: “*he chose [[Dawid|Dāwid]] his servant, and he* **lāqaḥ** *him from the folds of the flock*” (Psalm 78:70).
 
-The three do not say the same thing. One answers a call. One chooses among several. **Lāqaḥ** shows the action: a hand, and someone who is no longer where he was.
+The three do not say the same thing. You can answer a call, or let it go by. You choose one among several. **Lāqaḥ** shows a hand, and someone who is no longer where he was.
 
-## And if one does not want to?
+## And if he does not want to go?
 
-Being taken does not prevent one from speaking. [[Mosheh|Moshèh]] argues for a long time, until he says: “*then send whomever you will*” (Exodus 4:13). Yiřməyāhū protests that he is too young (Jeremiah 1:6). Yəshaʿyāhū, on the contrary, raises his hand: “*here I am, send me*” (Isaiah 6:8). Yōnāh takes a boat in the other direction (Jonah 1:3).
+Someone who has been taken can still speak. [[Mosheh|Moshèh]] argues for a long time, until he says: “*then send whomever you will*” (Exodus 4:13). [[Yirmeyahu|Yiřməyāhū]] protests that he is too young (Jeremiah 1:6). [[Yeshaʿyahu|Yəshaʿyāhū]], on the contrary, raises his hand: “*here I am, send me*” (Isaiah 6:8). [[Yonah|Yōnāh]] takes a boat going the other way (Jonah 1:3).
 
-But none of them appointed himself. In each of these scenes, ==the **nāvīʾ** is seized before he does anything at all==. What he is comes neither from a school nor from a family; ʿĀmōs says so of himself in plain words.
+But none of them appointed himself. In each of these scenes, ==the **nāvīʾ** is seized before he does anything at all==. No school made him what he is, and no family did; [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] says so of himself in plain words.
 
-His word, however, can be mistaken. One evening, Nāthān encourages Dāwid to build a house for **YHWH**; that very night, he is corrected, and he has to come back and say the opposite (2 Samuel 7:3-5). He remains a **nāvīʾ**.
+What he says can be mistaken, though. One evening, [[Natan-le-naviʾ|Nāthān]] encourages [[Dawid|Dāwid]] to build a house for **YHWH**. That very night he is corrected, and he has to come back and say the opposite (2 Samuel 7:3-5). He is still a **nāvīʾ**.
 
 ## See also
 
-**nāvīʾ**, the one who is taken to carry a word. **shālīaḥ**, the one who is sent. *qāřāʾ*, to call and to name. *nāthan*, to give, the opposite action.
+**nāvīʾ**, the one who is taken to carry a word. **shālīaḥ**, the one who is sent. *qāřāʾ*, to call and to name. *nāthan*, to give, the opposite gesture.
 
 ## How we know this
 

@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yəhōyāřīv* / יְהוֹיָרִיב) significa «**YHWH** defiende la causa», como se defiende a alguien en un juicio.
 
 ## El primer nombre que sale
 
-Veinticuatro familias de **kohănīm** esperan. Todas servirán en la casa de **YHWH**, pero hace falta un orden. Para no favorecer a nadie, se echa a suertes. «*La primera suerte salió para Yəhōyāřīv*» (*1 Crónicas* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] lo escribe en lo alto de su lista. Después de la vuelta de Bāvèl, el mismo nombre, un poco acortado en Yōyāřīv, lo lleva todavía una familia de **kohănīm** (*Nehemías* 12:19).
+Veinticuatro familias de **kohănīm** esperan. Todas servirán en la casa de **YHWH**, pero hace falta un orden. Para no favorecer a nadie, se echa a suertes. «*La primera suerte salió para Yəhōyāřīv*» (*1 Crónicas* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] lo escribe en lo alto de su lista. Después de la vuelta de [[Bavel|Bāvèl]], el mismo nombre, un poco acortado en [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], lo lleva todavía una familia de **kohănīm** (*Nehemías* 12:19).
 
 ## Cómo lo sabemos
 

@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīshāʾél* / מִישָׁאֵל). The name is a question: “Who is what **ʾÉl** is?”
 
 ## Carrying the dead outside
 
-Mīshāʾél is a cousin of [[ʾAharon|ʾAhăřon]] and Moshèh. Two sons of ʾAhăřon, Nādāv and ʾĂvīhūʾ, have just died before **YHWH**, killed by a fire.
+Mīshāʾél is a cousin of [[ʾAharon|ʾAhăřon]] and [[Mosheh|Moshèh]]. Two sons of [[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] and [[ʾAvihuʾ|ʾĂvīhūʾ]], have just died before **YHWH**, killed by a fire.
 
-Moshèh calls Mīshāʾél and his brother [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: “*Come near, carry your brothers away from the sanctuary, outside the camp*” (*Leviticus* 10:4). They come near and carry them away, still dressed in their tunics. ʾAhăřon and his two other sons, however, are not allowed to leave the tent.
+[[Mosheh|Moshèh]] calls Mīshāʾél and his brother [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: “*Come near, carry your brothers away from the sanctuary, outside the camp*” (*Leviticus* 10:4). They come near and carry them away, still dressed in their tunics. [[ʾAharon|ʾAhăřon]] and his two other sons, however, are not allowed to leave the tent.
 
 ## See also
 

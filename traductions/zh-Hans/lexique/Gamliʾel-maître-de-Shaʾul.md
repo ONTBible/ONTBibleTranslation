@@ -1,0 +1,40 @@
+# Gamlīʾél，Shāʾūl 所跟从的人
+
+## 读音
+
+*gam-li-ʾÊL*——重音在 *ʾÊL*。
+
+- *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
+- *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
+
+## **Shém**（名字）
+
+（*Gamlīʾél* / גַּמְלִיאֵל | *Gamaliēl* / Γαμαλιήλ）。希腊文本用希腊文的写法写下这个希伯来名字。意思是“**ʾÉl** 的报偿”。荒漠时期还有[[Gamliʾel-fils-de-Pedah-Tsur|另一个 Gamlīʾél]]。
+
+## “由他们去吧”
+
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 派出的人站在 [[Yerushalayim|Yəřūshālayim]] 的大议会面前。审判的人怒气冲冲，想杀他们。Gamlīʾél 站了起来。他是法利赛人，教导 *tōřāh* 的老师，受全体百姓敬重。他叫人把被告带出去一会儿（*使徒行传* 5:34）。
+
+他提起两个人，他们都曾鼓动过一大批人，后来死了，跟从的人也散了。他说，这件事若是出于人，自己就会垮掉。“*若是出于* **ʾĔlohīm**，*你们就不能把他们打倒*”（*使徒行传* 5:39）。议会听了他的话：叫人打了他们一顿，就把他们放了。
+
+## 在他脚前
+
+后来，[[Shaʾul-de-Tarsos|Shāʾūl]] 说自己是在 [[Yerushalayim|Yəřūshālayim]] 长大的，“*在 Gamlīʾél 脚前*”受教（*使徒行传* 22:3）。那时，学生就坐在地上，在老师面前。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Gamliʾel-fils-de-Pedah-Tsur|Gamlīʾél，Pədāh-Tsūř 的儿子]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 1059。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · גַּמְלִיאֵל
+
+新约是希腊文的，只这样写这个名字：Γαμαλιήλ。这里给出的希伯来文，是藏在它背后的那个名字。

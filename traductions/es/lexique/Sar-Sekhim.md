@@ -9,15 +9,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Sař-Səkhīm* / שַׂרְ־סְכִים) es un nombre de Bāvèl. No se sabe qué significa.
+(*Sař-Səkhīm* / שַׂרְ־סְכִים) es un nombre de [[Bavel|Bāvèl]]. No se sabe qué significa.
 
 ## Sentado en la Puerta del Medio
 
-La muralla de Yəřūshālayim está abierta. Los jefes del **mèlèkh** de Bāvèl entran y se sientan en la Puerta del Medio (*Jeremías* 39:3). Sentarse a la puerta de una ciudad es mandar en ella.
+La muralla de [[Yerushalayim|Yəřūshālayim]] está abierta. Los jefes del **mèlèkh** de [[Bavel|Bāvèl]] entran y se sientan en la Puerta del Medio (*Jeremías* 39:3). Sentarse a la puerta de una ciudad es mandar en ella.
 
-Sař-Səkhīm está en la lista, seguido del título *řav-sāřīs*, «jefe de la gente del palacio». Los nombres extranjeros se siguen sin corte claro. Algunos unen al suyo la palabra anterior, *Nəvō*, un dios de Bāvèl: se llamaría entonces Nəvū-Sař-Səkhīm.
+Sař-Səkhīm está en la lista, seguido del título *řav-sāřīs*, «jefe de la gente del palacio». Los nombres extranjeros se siguen sin corte claro. Algunos unen al suyo la palabra anterior, [[Nevo-dieu-de-Bavel|Nəvō]], un dios de [[Bavel|Bāvèl]]: se llamaría entonces Nəvū-Sař-Səkhīm.
 
 ## Cómo lo sabemos
 

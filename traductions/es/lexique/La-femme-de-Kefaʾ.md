@@ -6,7 +6,7 @@ Ningún relato la muestra. Se sabe que [[Kefaʾ|Kéfāʾ]] está casado porque [
 
 ## Por los caminos
 
-Vuelve a aparecer años más tarde, en una carta de Shāʾūl a la gente de Korinthos. En ella defiende los derechos de los que viajan para llevar el anuncio. Pregunta: «*¿No tenemos derecho a llevar con nosotros a una hermana, una mujer, como los otros **shəlīḥīm**, los hermanos del Señor y Kéfāʾ?*» (*1 Corintios* 9:5). Los **shəlīḥīm** son los enviados. «Hermana» quiere decir que ella también se apoya en Yéshūaʿ. Acompañaba, pues, a su marido en sus viajes. Shāʾūl no dice adónde fueron, ni qué hacía ella allí.
+Vuelve a aparecer años más tarde, en una carta de [[Shaʾul-de-Tarsos|Shāʾūl]] a la gente de [[Korinthos]]. En ella defiende los derechos de los que viajan para llevar el anuncio. Pregunta: «*¿No tenemos derecho a llevar con nosotros a una hermana, una mujer, como los otros **shəlīḥīm**, los hermanos del Señor y [[Kefaʾ|Kéfāʾ]]?*» (*1 Corintios* 9:5). Los **shəlīḥīm** son los enviados. «Hermana» quiere decir que ella también se apoya en [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Acompañaba, pues, a su marido en sus viajes. [[Shaʾul-de-Tarsos|Shāʾūl]] no dice adónde fueron, ni qué hacía ella allí.
 
 ## Cómo lo sabemos
 

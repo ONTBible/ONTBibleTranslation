@@ -2,9 +2,9 @@
 
 ## A part to play
 
-[[Yoʾav|Yōʾāv]], the commander of the army, sees that King Dāwid is thinking of his son [[ʾAvshalom|ʾAvshālōm]]. This son had his half-brother killed, and he fled. Yōʾāv wants to bring him back. He sends to Təqōaʿ for “*a wise woman*” (*2 Samuel* 14:2). The text does not give her name.
+[[Yoʾav|Yōʾāv]], the commander of the army, sees that King [[Dawid|Dāwid]] is thinking of his son [[ʾAvshalom|ʾAvshālōm]]. This son had his half-brother killed, and he fled. [[Yoʾav|Yōʾāv]] wants to bring him back. He sends to [[Teqoaʿ|Təqōaʿ]] for “*a wise woman*” (*2 Samuel* 14:2). The text does not give her name.
 
-“Wise” here means skillful, able to succeed in what she undertakes. He tells her to pass herself off as a woman who has long been in mourning: mourning clothes, no oil on her skin. And “*Yōʾāv put the words in her mouth*” (*2 Samuel* 14:3).
+“Wise” here means skillful, able to succeed in what she undertakes. He tells her to pass herself off as a woman who has long been in mourning: mourning clothes, no oil on her skin. And “[[Yoʾav|Yōʾāv]] *put the words in her mouth*” (*2 Samuel* 14:3).
 
 ## The last ember
 
@@ -16,15 +16,15 @@ The king wants to send her away with a vague promise. She does not leave. She sp
 
 ## And now, you
 
-She has his oath. Then she asks: may I say one more word? “*In saying this, the king is like a guilty man, since he does not bring back the one he has banished*” (*2 Samuel* 14:13). The story of the two brothers was the king's own story.
+She now has the king's oath. So she asks: may I say one more word? “*In speaking this word, the king is as good as guilty, since he does not bring back the one he has banished*” (*2 Samuel* 14:13). The story of the two brothers was the king's own.
 
 She goes on with an image: “*Die, we will die. We are like water poured out on the ground, which cannot be gathered up*” (*2 Samuel* 14:14). But **ʾĔlohīm**, she says, looks for a way not to leave the banished one far away.
 
 ## Is it the hand of Yōʾāv?
 
-The king has understood. “*Is the hand of Yōʾāv with you in all this?*” She does not deny it: “*It is your servant Yōʾāv who gave me the order*” (*2 Samuel* 14:19). She adds that the king is wise like a **malʾākh** of **ʾĔlohīm**, one who is sent.
+The king has understood. “*Is the hand of [[Yoʾav|Yōʾāv]] with you in all this?*” She does not deny it: “*It is your servant [[Yoʾav|Yōʾāv]] who gave me the order*” (*2 Samuel* 14:19). She adds that the king is wise like a **malʾākh** of **ʾĔlohīm**, one who is sent.
 
-The text does not say what came from Yōʾāv and what she found on the spot, face to face with the king. But she obtained what he wanted. Yōʾāv goes to get ʾAvshālōm and brings him back to Yəřūshālayim. The king, however, refuses to see his son (*2 Samuel* 14:24). Of her, we know nothing more.
+The text does not say what came from [[Yoʾav|Yōʾāv]] and what she found on the spot, face to face with the king. But she obtained what he wanted. [[Yoʾav|Yōʾāv]] goes to get [[ʾAvshalom|ʾAvshālōm]] and brings him back to [[Yerushalayim|Yəřūshālayim]]. The king, however, refuses to see his son (*2 Samuel* 14:24). Of her, we know nothing more.
 
 ## How we know this
 

@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Bařzillay* / בַּרְזִלַּי) means “man of iron”. Iron, in Hebrew, is *bařzèl*.
 
 ## He took the name of his in-laws
 
-This man is a **kohén**: he serves in the sanctuary. We do not know his first name. He married a daughter of [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] the Gilʿādī, and “*he was called by their name*” (*Ezra* 2:61; *Nehemiah* 7:63). That Bařzillay was a very important man. He had fed Dāwid in flight (*2 Samuel* 17:27-29 and 19:33).
+This man is a **kohén**: he serves in the sanctuary. We do not know his first name. He married a daughter of [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] the [[Gilʿad|Gilʿādī]], and “*he was called by their name*” (*Ezra* 2:61; *Nehemiah* 7:63). That [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] was a very important man. He had fed [[Dawid|Dāwid]] in flight (*2 Samuel* 17:27-29 and 19:33 (19:32)).
 
-At the return from Bāvèl, his descendants look for their names in the registers of the **kohănīm**. They do not find them, and they are kept out of the service (*Ezra* 2:62).
+At the return from [[Bavel|Bāvèl]], his descendants look for their names in the registers of the **kohănīm**. They do not find them, and they are kept out of the service (*Ezra* 2:62).
 
 ## The same name
 

@@ -4,15 +4,15 @@
 
 *mal-KI* — el acento va en *KI*.
 
-## El shém
+## El **Shém**
 
 (*Malkī* / מַלְכִּי | *Melkhi* / Μελχί). *Lucas* escribe en griego un nombre hebreo, «mi rey». Viene de **mèlèkh**, el rey.
 
 ## Del tiempo en que todavía había un rey
 
-Malkī es el padre de [[Neri|Néřī]] y el hijo de [[Addi]] (*Lucas* 3:27-28). Según su lugar en la lista, habría vivido al final del reino, cuando un **mèlèkh** de la familia de Dāwid reinaba todavía en Yəřūshālayim.
+Malkī es el padre de [[Neri|Néřī]] y el hijo de [[Addi]] (*Lucas* 3:27-28). Según su lugar en la lista, habría vivido al final del reino, cuando un **mèlèkh** de la familia de [[Dawid|Dāwid]] reinaba todavía en [[Yerushalayim|Yəřūshālayim]].
 
-Él mismo era de esa familia, según la lista, pero no reinó. [[Malki-fils-d-Ianna|Otro Malkī]] viene mucho después de él, cinco generaciones antes de Yéshūaʿ.
+Él mismo era de esa familia, según la lista, pero no reinó. [[Malki-fils-d-Ianna|Otro Malkī]] viene mucho después de él, cinco generaciones antes de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Ver también
 

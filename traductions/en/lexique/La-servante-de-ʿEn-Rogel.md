@@ -1,10 +1,10 @@
-# The servant woman of ʿÉn-Rogél
+# The servant woman of ʿÉn-Řogél
 
 ## A servant woman who goes to the spring
 
-[[Dawid|Dāwid]] has fled Yəřūshālayim, which his son ʾAvshālōm has taken. His friends who stayed in the city have to keep him informed. Two young men, [[Yonatan|Yəhōnāthān]] and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], are waiting outside, at ʿÉn-Rogél, a spring at the foot of the city. They cannot let themselves be seen.
+[[Dawid|Dāwid]] has fled [[Yerushalayim|Yəřūshālayim]], which his son [[ʾAvshalom|ʾAvshālōm]] has taken. His friends who stayed in the city have to warn him. Two young men, [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], are waiting outside, at [[ʿEn-Rogel|ʿÉn-Řogél]], a spring at the foot of the city. They cannot let themselves be seen.
 
-“*The servant woman would go and bring them the news, and they would go and bring it to King Dāwid*” (*2 Samuel* 17:17). A servant woman going out to a spring, no one pays attention to that.
+“*The servant woman would go and bring them the news, and they would go and bring it to King [[Dawid|Dāwid]]*” (*2 Samuel* 17:17). A servant woman going out to a spring, no one pays attention to that.
 
 ## All that we know
 

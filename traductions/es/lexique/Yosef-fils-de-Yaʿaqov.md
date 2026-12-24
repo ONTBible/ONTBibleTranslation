@@ -6,7 +6,7 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Yōséf* / יוֹסֵף). «Él añade». [[Raḥel|Řāḥél]] esperó a este hijo durante años. Apenas ha nacido, pide otro: «*Que **YHWH** me añada otro hijo*» (*Génesis* 30:24).
 
@@ -16,39 +16,39 @@ Yōséf tiene diecisiete años y guarda el rebaño con sus hermanos. Su padre [[
 
 Y Yōséf sueña. Unas gavillas se inclinan ante la suya. Luego son el sol, la luna y once estrellas. Lo cuenta todo, y lo odian todavía más.
 
-Un día, va a reunirse con ellos lejos de la casa. Lo ven venir: «*Ahí llega el señor de los sueños*» (*Génesis* 37:19). Le arrancan la túnica y lo echan en una cisterna vacía. Luego se sientan a comer. Pasa una caravana, y [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] propone venderlo. Parte para Mitsřayim, a cambio de veinte piezas de plata (*Génesis* 37:23-28).
+Un día, va a reunirse con ellos lejos de la casa. Lo ven venir: «*Ahí llega el señor de los sueños*» (*Génesis* 37:19). Le arrancan la túnica y lo echan en una cisterna vacía. Luego se sientan a comer. Pasa una caravana, y [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] propone venderlo. Parte para [[Mitsrayim|Mitsřayim]], a cambio de veinte piezas de plata (*Génesis* 37:23-28).
 
-Al padre le llevan la túnica empapada en la sangre de un macho cabrío. Yaʿăqov la reconoce, y se niega a que lo consuelen (*Génesis* 37:31-35).
+Al padre le llevan la túnica empapada en la sangre de un macho cabrío. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] la reconoce, y se niega a que lo consuelen (*Génesis* 37:31-35).
 
 ## Esclavo y prisionero
 
-En Mitsřayim, un oficial llamado Pōtīfař compra al muchacho y acaba por confiarle toda su casa. Su mujer quiere acostarse con Yōséf. Él se niega, día tras día. Ella lo agarra por la ropa; él huye dejándosela en la mano. Ella lo acusa, y lo encierran (*Génesis* 39:7-20).
+En [[Mitsrayim|Mitsřayim]], un oficial llamado [[Potifar|Pōtīfař]] compra al muchacho y acaba por confiarle toda su casa. Su mujer quiere acostarse con Yōséf. Él se niega, día tras día. Ella lo agarra por la ropa; él huye dejándosela en la mano. Ella lo acusa, y lo encierran (*Génesis* 39:7-20).
 
-En la cárcel, explica sus sueños a dos servidores de Pařʿoh. Todo ocurre como él lo ha dicho. A uno de ellos le pide que hable de él fuera. El hombre sale y lo olvida, durante dos años (*Génesis* 40:23; 41:1).
+En la cárcel, explica sus sueños a dos servidores de [[Parʿoh-au-temps-de-Yosef|Pařʿoh]]. Todo ocurre como él lo ha dicho. A uno de ellos le pide que hable de él fuera. El hombre sale y lo olvida, durante dos años (*Génesis* 40:23; 41:1).
 
 ## El granero de Mitsřayim
 
-Entonces Pařʿoh sueña a su vez: siete vacas gordas, comidas por siete vacas flacas. Nadie entiende. Se acuerdan del prisionero. Lo sacan a toda prisa, se afeita, se cambia de ropa y entra. Anuncia siete años de abundancia, luego siete años de hambre, y dice qué hacer: guardar grano aparte.
+Entonces [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] sueña a su vez: siete vacas gordas, comidas por siete vacas flacas. Nadie entiende. Se acuerdan del prisionero. Lo sacan a toda prisa, se afeita, se cambia de ropa y entra. Anuncia siete años de abundancia, luego siete años de hambre, y dice qué hacer: guardar grano aparte.
 
-Pařʿoh le da su anillo y todo el país para que lo gobierne. Yōséf tiene treinta años (*Génesis* 41:42-46). Se casa con [[ʾAsenat|ʾĀsənath]]. Llama a su primer hijo [[Menashsheh-fils-de-Yosef|Mənashshèh]], «*porque **ʾĔlohīm** me ha hecho olvidar toda mi pena*» (*Génesis* 41:51).
+[[Parʿoh-au-temps-de-Yosef|Pařʿoh]] le da su anillo y todo el país para que lo gobierne. Yōséf tiene treinta años (*Génesis* 41:42-46). Se casa con [[ʾAsenat|ʾĀsənath]]. Llama a su primer hijo [[Menashsheh-fils-de-Yosef|Mənashshèh]], «*porque **ʾĔlohīm** me ha hecho olvidar toda mi pena*» (*Génesis* 41:51).
 
 ## «Soy Yōséf»
 
-El hambre llega también a Kənaʿan. Diez hermanos vienen a comprar grano, y se inclinan hasta el suelo ante el señor del país. Él los reconoce. Ellos a él, no (*Génesis* 42:6-8). Les habla con dureza, los pone a prueba, y sale de la habitación para llorar.
+El hambre llega también a [[Kenaʿan|Kənaʿan]]. Diez hermanos vienen a comprar grano, y se inclinan hasta el suelo ante el señor del país. Él los reconoce. Ellos a él, no (*Génesis* 42:6-8). Les habla con dureza, los pone a prueba, y sale de la habitación para llorar.
 
-La última prueba toca a [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], el otro hijo de Řāḥél. Esconden una copa en su saco y lo acusan de robo. Yəhūdāh, el que había tenido la idea de la venta, se adelanta y se ofrece como esclavo en su lugar (*Génesis* 44:33).
+La última prueba toca a [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], el otro hijo de [[Raḥel|Řāḥél]]. Esconden una copa en su saco y lo acusan de robo. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], el que había tenido la idea de la venta, se adelanta y se ofrece como esclavo en su lugar (*Génesis* 44:33).
 
 Yōséf ya no puede más. «*Soy Yōséf. ¿Vive todavía mi padre?*» (*Génesis* 45:3). Sus hermanos están demasiado conmocionados para responder. Más tarde les dirá: «*Ustedes habían pensado contra mí el mal; **ʾĔlohīm** lo pensó para bien*» (*Génesis* 50:20).
 
 ## Huesos que viajan
 
-Muere a los ciento diez años. Ha hecho jurar a los suyos que se llevarán sus huesos el día en que partan (*Génesis* 50:25-26). Pasan generaciones. La noche de la salida, Moshèh los toma consigo (*Éxodo* 13:19). Los entierran en Shəkhèm, en el campo que su padre había comprado (*Josué* 24:32).
+Muere a los ciento diez años. Ha hecho jurar a los suyos que se llevarán sus huesos el día en que partan (*Génesis* 50:25-26). Pasan generaciones. La noche de la salida, [[Mosheh|Moshèh]] los toma consigo (*Éxodo* 13:19). Los entierran en [[Shekhem|Shəkhèm]], en el campo que su padre había comprado (*Josué* 24:32).
 
 ## Ver también
 
 Sus padres: [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], su padre, y [[Raḥel|Řāḥél]], su madre.
 
-Sus hermanos y hermanas: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
+Sus hermanos y hermanas: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], [[Lewi-fils-de-Yaʿaqov|Léwī]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], [[Dan-fils-de-Yaʿaqov|Dān]], [[Naftali|Naftālī]], [[Gad-fils-de-Yaʿaqov|Gād]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], [[Zevulun|Zəvūlun]], [[Dinah|Dīnāh]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]].
 
 Su **ʾishshāh**: [[ʾAsenat|ʾĀsənath]].
 

@@ -8,13 +8,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mallūkh* / מַלּוּךְ) comes from *mālakh*, the verb “to reign” in Hebrew.
 
 ## The same pair, twice
 
-A [[Mallukh-kohen-chef-de-famille|first Mallūkh]] signs the pledge among the **kohănīm**, those who serve at the sanctuary. The name that follows his is Ḥāřim (*Nehemiah* 10:5-6 (10:4-5)). Further down, in the group of the leaders of the people, the two names come back side by side: Mallūkh, then [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]] (*Nehemiah* 10:28 (10:27)). Yet these are other men, since they sign in another group. Of the second Mallūkh, we know neither the father nor the town.
+A [[Mallukh-kohen-chef-de-famille|first Mallūkh]] signs the pledge among the **kohănīm**, those who serve at the sanctuary. The name that follows his is [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Nehemiah* 10:5-6 (10:4-5)). Further down, in the group of the leaders of the people, the two names come back side by side: Mallūkh, then [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]] (*Nehemiah* 10:28 (10:27)). Yet these are other men, since they sign in another group. Of the second Mallūkh, we know neither the father nor the town.
 
 ## The same name
 

@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīnādāv* / עַמִּינָדָב) significa «mi pariente es noble».
 
 ## El último de los seis jefes
 
-ʿAmmīnādāv trae a ciento doce hombres, los hijos de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Crónicas* 15:10). Con él, la cuenta de los portadores está completa: seis jefes, y ochocientos sesenta y dos hombres. [[Dawid|Dāwid]] los llama junto con los dos **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y [[ʾEvyatar|ʾÈvyāthāř]] (*1 Crónicas* 15:11). Un hombre más antiguo lleva el mismo nombre: el [[ʿAmminadav-fils-de-Ram|suegro]] de ʾAhăřon, en el tiempo de la salida de Mitsřayim (*Éxodo* 6:23).
+ʿAmmīnādāv trae a ciento doce hombres, los hijos de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Crónicas* 15:10). Con él, la cuenta de los portadores está completa: seis jefes, y ochocientos sesenta y dos hombres. [[Dawid|Dāwid]] los llama junto con los dos **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y [[ʾEvyatar|ʾÈvyāthāř]] (*1 Crónicas* 15:11). Un hombre más antiguo lleva el mismo nombre: el [[ʿAmminadav-fils-de-Ram|suegro]] de [[ʾAharon|ʾAhăřon]], en el tiempo de la salida de [[Mitsrayim|Mitsřayim]] (*Éxodo* 6:23).
 
 ## El mismo nombre
 

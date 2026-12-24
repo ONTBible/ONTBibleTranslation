@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. Yāh es una forma corta de **YHWH**.
 
 ## Los carpinteros y los albañiles
 
-Hay que rehacer el armazón de madera de los edificios que los reyes de Yəhūdāh dejaron caer en ruinas (*2 Crónicas* 34:11). Zəkhařyāh dirige una parte del trabajo. Es de la rama de [[Qehat|Qəhāth]], como [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2 Crónicas* 34:12). El mismo año, un [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]] es uno de los jefes del Templo (*2 Crónicas* 35:8). El nombre es casi el mismo, pero probablemente se trata de otro hombre.
+Hay que rehacer el armazón de madera de los edificios que los reyes de [[Yehudah|Yəhūdāh]] dejaron caer en ruinas (*2 Crónicas* 34:11). Zəkhařyāh dirige una parte del trabajo. Es de la rama de [[Qehat|Qəhāth]], como [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2 Crónicas* 34:12). El mismo año, un [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]] es uno de los jefes del Templo (*2 Crónicas* 35:8). El nombre es casi el mismo, pero probablemente se trata de otro hombre.
 
 ## El mismo nombre
 

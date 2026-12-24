@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈshbān* / אֶשְׁבָּן). No se sabe qué significa este nombre.
 
 ## Segundo de la lista
 
-A ʾÈshbān se le nombra después de [[Ḥemdan|Ḥèmdān]] entre los cuatro hijos de [[Dishan-pere-de-Ḥemdan|Dīshān]] (*Génesis* 36:26). Su abuelo es Séʿīř el Ḥořī, cuyo nombre lleva la montaña.
+A ʾÈshbān se le nombra después de [[Ḥemdan|Ḥèmdān]] entre los cuatro hijos de [[Dishan-pere-de-Ḥemdan|Dīshān]] (*Génesis* 36:26). Su abuelo es [[Seʿir|Séʿīř]] el [[Ḥorim|Ḥořī]], cuyo nombre lleva la montaña.
 
 Nadie más se llama así en la Biblia. *1 Crónicas* 1:41, que cambia el nombre de su hermano mayor, conserva el suyo tal cual.
 

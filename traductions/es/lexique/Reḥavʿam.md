@@ -11,15 +11,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řəḥavʿām* / רְחַבְעָם). El nombre significa «el pueblo se ha ensanchado». Su reinado empieza, sin embargo, por la pérdida de casi todo el pueblo.
 
 ## «Aligera nuestra carga»
 
-[[Shelomoh|Shəlomoh]] ha muerto. Su hijo Řəḥavʿām tiene cuarenta y un años. Va a Shəkhèm, adonde todo Yisřāʾél ha venido para hacerlo **mèlèkh**.
+[[Shelomoh|Shəlomoh]] ha muerto. Su hijo Řəḥavʿām tiene cuarenta y un años. Va a [[Shekhem|Shəkhèm]], adonde todo [[Yisraʾel|Yisřāʾél]] ha venido para hacerlo **mèlèkh**.
 
-El pueblo pone una condición. Shəlomoh les impuso duros trabajos: «*Tu padre hizo penoso nuestro yugo*». Que lo aligere, y lo servirán (*1 Reyes* 12:4). Un yugo es la pieza de madera que se pone sobre el cuello de los bueyes. Řəḥavʿām pide tres días.
+El pueblo pone una condición. [[Shelomoh|Shəlomoh]] les impuso duros trabajos: «*Tu padre hizo penoso nuestro yugo*». Que lo aligere, y lo servirán (*1 Reyes* 12:4). Un yugo es la pieza de madera que se pone sobre el cuello de los bueyes. Řəḥavʿām pide tres días.
 
 Consulta primero a los ancianos, que aconsejaban a su padre. Respóndeles con palabras de **tōv**, dicen, con bondad, y serán tuyos para siempre. Luego consulta a los jóvenes con quienes creció. Estos le sugieren que responda más fuerte.
 
@@ -27,23 +27,23 @@ Consulta primero a los ancianos, que aconsejaban a su padre. Respóndeles con pa
 
 Al tercer día, [[Yarovʿam|Yāřovʿām]] y el pueblo vuelven. Řəḥavʿām habla como los jóvenes: «*Mi padre los corrigió con látigos; yo los corregiré con escorpiones*» (*1 Reyes* 12:14).
 
-La respuesta es inmediata: «*¿Qué parte tenemos en Dāwid? ¡A tus tiendas, Yisřāʾél!*» (*1 Reyes* 12:16). Y cada uno vuelve a su casa.
+La respuesta es inmediata: «*¿Qué parte tenemos en [[Dawid|Dāwid]]? ¡A tus tiendas, [[Yisraʾel|Yisřāʾél]]!*» (*1 Reyes* 12:16). Y cada uno vuelve a su casa.
 
-Řəḥavʿām les envía a [[ʾAdoram|ʾĂdořām]], el jefe de los trabajos forzados. Lo matan a pedradas. ==El **mèlèkh** salta a su carro y huye a Yəřūshālayim.== Ya solo le queda Yəhūdāh, con Binyāmin. El relato añade que eso venía de **YHWH**, que se lo había anunciado a Yāřovʿām.
+Řəḥavʿām les envía a [[ʾAdoram|ʾĂdořām]], el jefe de los trabajos forzados. Lo matan a pedradas. ==El **mèlèkh** salta a su carro y huye a [[Yerushalayim|Yəřūshālayim]].== Ya solo le queda [[Yehudah|Yəhūdāh]], con [[Binyamin|Binyāmin]]. El relato añade que eso venía de **YHWH**, que se lo había anunciado a [[Yarovʿam|Yāřovʿām]].
 
 ## Una guerra detenida con una palabra
 
 Reúne a ciento ochenta mil hombres para recuperar lo que ha perdido. Un hombre de **ʾĔlohīm**, [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]], viene a decirle que no combata contra sus hermanos. Řəḥavʿām escucha, y todos vuelven a sus casas (*1 Reyes* 12:24).
 
-Fortifica entonces quince ciudades, entre ellas Béth Lèḥèm y Ḥèvřōn. Pone en ellas jefes, víveres y armas (*2 Crónicas* 11:5-12). Tiene dieciocho mujeres y sesenta concubinas. A la que más ama es a [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. Prepara a su hijo [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] para reinar después de él.
+Fortifica entonces quince ciudades, entre ellas [[Beit-Leḥem|Béth Lèḥèm]] y [[Ḥevron|Ḥèvřōn]]. Pone en ellas jefes, víveres y armas (*2 Crónicas* 11:5-12). Tiene dieciocho mujeres y sesenta concubinas. A la que más ama es a [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]. Prepara a su hijo [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] para reinar después de él.
 
 ## Escudos de bronce
 
-El quinto año, [[Shishaq|Shīshaq]], rey de Mitsřayim, sube contra Yəřūshālayim. Se lleva los tesoros y los escudos de oro de Shəlomoh.
+El quinto año, [[Shishaq|Shīshaq]], rey de [[Mitsrayim|Mitsřayim]], sube contra [[Yerushalayim|Yəřūshālayim]]. Se lleva los tesoros y los escudos de oro de [[Shelomoh|Shəlomoh]].
 
 Řəḥavʿām manda hacer otros, de bronce. Cuando va a la casa de **YHWH**, los guardias los llevan delante de él, y luego los guardan en su sala (*1 Reyes* 14:27-28).
 
-Reina diecisiete años. *2 Crónicas* lo juzga en una frase: hizo el **řaʿ**, «*porque no había afirmado su **lév** para buscar a **YHWH***» (*2 Crónicas* 12:14). Su nombre está también en la lista de los antepasados de Yéshūaʿ (*Mateo* 1:7).
+Reina diecisiete años. *2 Crónicas* lo juzga en una frase: hizo el **řaʿ**, «*porque no había afirmado su **lév** para buscar a **YHWH***» (*2 Crónicas* 12:14). Su nombre está también en la lista de los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 1:7).
 
 ## Ver también
 

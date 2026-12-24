@@ -8,15 +8,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). The Greek writes down a Hebrew name that a mother explained: “*This time, I will praise **YHWH***”, says Léʾāh when she names her son (*Genesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). The Greek writes down a Hebrew name that a mother explained: “*This time, I will praise **YHWH***”, says [[Leʾah|Léʾāh]] when she names her son (*Genesis* 29:35).
 
 ## He bears the name of his tribe
 
-Dāwid and all his descendants are from the tribe of Yəhūdāh. The ancestor of the tribe, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] son of Yaʿăqov, is in fact in the same list, three verses further on (*Luke* 3:33).
+[[Dawid|Dāwid]] and all his descendants are from the tribe of Yəhūdāh. The ancestor of the tribe, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], is in fact in the same list, three verses further on (*Luke* 3:33).
 
-This one is much more recent. He comes after Dāwid, in the time of the kings. His father is [[Yosef-fils-de-Ionan|Yōséf]] and his son [[Shimʿon-fils-de-Yehudah|Shimʿōn]] (*Luke* 3:30).
+This one is much more recent. He comes after [[Dawid|Dāwid]], in the time of the kings. His father is [[Yosef-fils-de-Ionan|Yōséf]] and his son [[Shimʿon-fils-de-Yehudah|Shimʿōn]] (*Luke* 3:30).
 
 ## See also
 

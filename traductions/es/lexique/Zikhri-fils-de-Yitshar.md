@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי). El nombre se relaciona con el verbo *zākhař*, acordarse.
 
 ## El primero de una serie
 
-Doce hombres se llaman Zikhřī en la Biblia. Este es el más antiguo. Es el tercer hijo de [[Yitshar|Yitshāř]], y el primo de Moshèh y de ʾAhăřon (*Éxodo* 6:21).
+Doce hombres se llaman Zikhřī en la Biblia. Este es el más antiguo. Es el tercer hijo de [[Yitshar|Yitshāř]], y el primo de [[Mosheh|Moshèh]] y de [[ʾAharon|ʾAhăřon]] (*Éxodo* 6:21).
 
-Cuando los libros de las *Crónicas* retoman la familia de Yitshāř, nombran a un solo jefe, [[Shelomit-fils-de-Yitshar|Shəlomīth]] (*1 Crónicas* 23:18). Zikhřī ya no aparece allí. El texto no dice si tuvo hijos.
+Cuando los libros de las *Crónicas* retoman la familia de [[Yitshar|Yitshāř]], nombran a un solo jefe, [[Shelomit-fils-de-Yitshar|Shəlomīth]] (*1 Crónicas* 23:18). Zikhřī ya no aparece allí. El texto no dice si tuvo hijos.
 
 ## Ver también
 

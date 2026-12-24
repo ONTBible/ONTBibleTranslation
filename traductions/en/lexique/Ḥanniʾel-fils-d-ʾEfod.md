@@ -8,15 +8,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥannīʾél* / חַנִּיאֵל). The name means “favor of **ʾÉl**”, favor of God.
 
 ## For half of a tribe
 
-Ḥannīʾél is the leader chosen in [[Menashsheh-fils-de-Yosef|Mənashshèh]] to divide up Kənaʿan (*Numbers* 34:23). His situation is a little different: half of his tribe already has its land, on the other side of the Yařdén (*Numbers* 34:14).
+Ḥannīʾél is the leader chosen in [[Menashsheh|Mənashshèh]] to divide up [[Kenaʿan|Kənaʿan]] (*Numbers* 34:23). His situation is a little different: half of his tribe already has its land, on the other side of the [[Yarden|Yařdén]] (*Numbers* 34:14).
 
-So he represents the other half. It is in that division that five sisters of his tribe, the daughters of Tsəlofḥād, will come to claim their share (*Joshua* 17:4).
+So he represents the other half. It is in that division that five sisters of his tribe, the daughters of [[Tselofḥad|Tsəlofḥād]], will come to claim their share (*Joshua* 17:4).
 
 ## See also
 
@@ -26,7 +26,7 @@ House: [[ʾEfod-pere-de-Ḥanniʾel|ʾÉfod]], the father.
 
 One other person bears it.
 
-- [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél, son of Shūʿāl]]
+- [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél, son of ʿUllāʾ]]
 
 ## How we know this
 

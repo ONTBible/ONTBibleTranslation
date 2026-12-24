@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## A secret shared by five
 
-A woman, ʿĂthalyāhū, reigns in Yəhūdāh after having the heirs killed. Only one child escaped, and the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] is hiding him. To put him in his place, he needs soldiers he can trust.
+A woman, [[ʿAtalyah|ʿĂthalyāhū]], reigns in [[Yehudah|Yəhūdāh]] after having the heirs killed. Only one child escaped, and the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] is hiding him. To put him in his place, he needs soldiers he can trust.
 
-He chooses five commanders of a hundred men and makes with them a **bəřīth**, a commitment. ʿĂzařyāhū, son of [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], is the first named (*2 Chronicles* 23:1). Then they go through Yəhūdāh to gather the Ləwiyyim and the heads of families in Yəřūshālayim (*2 Chronicles* 23:2).
+He chooses five commanders of a hundred men and makes with them a **bəřīth**, a commitment. ʿĂzařyāhū, son of [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], is the first named (*2 Chronicles* 23:1). Then they go through [[Yehudah|Yəhūdāh]] to gather the [[Lewi|Ləwiyyim]] and the heads of families in [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 23:2).
 
 ## See also
 

@@ -9,9 +9,9 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-*ʾŪř* (*ʾŪř* / אוּר) is a city, and the [[Kasdīm]] (*Kasdīm* / כַּשְׂדִּים) are a people. Together: ==the ʾŪř of the Kasdīm==. English says “the Chaldeans”, after the Greek.
+*ʾŪř* (*ʾŪř* / אוּר) is a city, and the [[Kasdīm]] (*Kasdīm* / כַּשְׂדִּים) are a people. Together: ==the ʾŪř of the [[Kasdim|Kasdīm]]==. English says “the Chaldeans”, after the Greek.
 
 Most scholars place it at *Tell el-Muqayyar*, in the south of Iraq. The name of the city, *Uri*, has been read there on several buildings. There were crowded houses, merchants, a harbor on a canal, tablets in great number. Above the roofs rose ==a tower in stages, the house of the moon god==.
 
@@ -21,13 +21,13 @@ Others look for it much farther north, near [[Ḥaran|Ḥāřān]], because [[ʾ
 
 In Hebrew, *ʾūř* also means ==fire==, the fire of a hearth (*Isaiah* 31:9). Nothing says that the city takes its name from it. But the rabbis heard it, and they made a story of it: the young [[ʾAvřāhām]] breaks his father's idols, he is thrown into a furnace, and he comes out of it alive.
 
-It is a beautiful story. ==The Torah does not tell it==; it speaks only of a city.
+It is a beautiful story. ==The *Tōřāh* does not tell it==; it speaks only of a city.
 
 ## A name younger than the story
 
-The [[Kasdīm]] appear in Assyrian texts in the ninth century BCE. Their great moment comes later still, with Nəvūkhadnètstsař. That is well after the time in which the story places [[Tèřaḥ]].
+The [[Kasdīm]] appear in Assyrian texts in the ninth century BCE. Their great moment comes later still, with [[Nevukhadnettsar|Nəvūkhadnètstsař]]. That is well after the time in which the story places [[Tèřaḥ]].
 
-So the one who tells the story names the city ==as his listeners named it==, so that people would know which ʾŪř he is speaking of. *Genesis* does this elsewhere: it speaks of the country of the [[ʿĂmāléqīm]] (*Genesis* 14:7) when ʿĂmāléq has not yet been born.
+So the one who tells the story names the city ==as his listeners named it==, so that people would know which ʾŪř he is speaking of. *Genesis* does this elsewhere: it speaks of the country of the [[ʿĂmāléqīm]] (*Genesis* 14:7) when [[ʿAmaleq|ʿĂmāléq]] has not yet been born.
 
 ## A house in mourning
 
@@ -39,9 +39,9 @@ Then [[Tèřaḥ]] gathers what is left: his son [[ʾAvřām]], his daughter-in-
 
 Years later, [[ʾAvřām]] asks for an assurance. **YHWH** answers him: “*I am **YHWH**, who brought you out of ʾŪř Kasdīm to give you this land*” (*Genesis* 15:7).
 
-You know this sentence. It will come back at Sīnay, almost word for word: “*I am **YHWH** your **ʾĔlohīm**, who brought you out of the land of [[Mitsřayim]]*” (*Exodus* 20:2). The same verb, the same way of introducing himself. ==Before the going out from [[Mitsřayim]], there was this one.==
+You know this sentence. It will come back at [[Sinai|Sīnay]], almost word for word: “*I am **YHWH** your **ʾĔlohīm**, who brought you out of the land of [[Mitsřayim]]*” (*Exodus* 20:2). The same verb, the same way of introducing himself. ==Before the going out from [[Mitsřayim]], there was this one.==
 
-And what were they leaving? Neither the whip nor the bricks. Yəhōshuaʿ will say it to the people: beyond the River, your fathers, and [[Tèřaḥ]] himself, “*served other* **ʾĕlohīm**” (*Joshua* 24:2).
+And what were they leaving? Neither the whip nor the bricks. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] will say it to the people: beyond the River, your fathers, and [[Tèřaḥ]] himself, “*served other* **ʾĕlohīm**” (*Joshua* 24:2).
 
 ## See also
 

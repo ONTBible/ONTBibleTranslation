@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Taḥash* / תַּחַשׁ). We do not know what this name means.
 

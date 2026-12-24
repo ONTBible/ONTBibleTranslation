@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## Fourth to stand up
 
-The **mèlèkh** ʾĀḥāz had closed the doors of the Temple. His son [[Ḥizqiyyahu|Ḥizqiyyāhū]] opens them again in the very first month of his reign. He gathers the **kohănīm** and the Ləwiyyim in the square on the east and says to them: “*My sons, do not be careless any longer*” (*2 Chronicles* 29:11). ʿĂzařyāhū is from the branch of Məřāřī. He is the fourth of the fourteen Ləwiyyim who stand up to answer (*2 Chronicles* 29:12).
+The **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] had closed the doors of the Temple. His son [[Ḥizqiyyahu|Ḥizqiyyāhū]] opens them again in the very first month of his reign. He gathers the **kohănīm** and the [[Lewi|Ləwiyyim]] in the square on the east and says to them: “*My sons, do not be careless any longer*” (*2 Chronicles* 29:11). ʿĂzařyāhū is from the branch of [[Merari|Məřāřī]]. He is the fourth of the fourteen [[Lewi|Ləwiyyim]] who stand up to answer (*2 Chronicles* 29:12).
 
 ## See also
 

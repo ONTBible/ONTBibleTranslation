@@ -8,15 +8,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÉthān* / אֵיתָן). El nombre significa «duradero», lo que no se agota.
 
 ## ¿Es el sabio?
 
-ʾÉthān es el nieto de Yəhūdāh. Su padre [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] es uno de los dos gemelos de Tāmāř (*1 Crónicas* 2:4-6).
+ʾÉthān es el nieto de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Su padre [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] es uno de los dos gemelos de [[Tamar-belle-fille-de-Yehudah|Tāmāř]] (*1 Crónicas* 2:4-6).
 
-Un [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] quedó célebre por su sabiduría. Lo llaman hā-ʾÈzřāḥī (*1 Reyes* 5:11 (4:31)). En hebreo, en ese sobrenombre se encuentran las tres letras de Zèřaḥ. Eso es lo que hace pensar en el mismo hombre, o en un hombre de su familia. El texto no establece él mismo la relación. De este, solo dice una cosa más: tiene un hijo, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Crónicas* 2:8).
+Un [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] quedó célebre por su sabiduría. Lo llaman hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1 Reyes* 5:11 (4:31)). En hebreo, en ese sobrenombre se encuentran las tres letras de Zèřaḥ. Eso es lo que hace pensar en el mismo hombre, o en un hombre de su familia. El texto no establece él mismo la relación. De este, solo dice una cosa más: tiene un hijo, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Crónicas* 2:8).
 
 ## Ver también
 

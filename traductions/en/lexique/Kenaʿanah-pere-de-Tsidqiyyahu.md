@@ -8,19 +8,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Kənaʿănāh* / כְּנַעֲנָה). It is the feminine form of Kənaʿan, the name of the land. Here, a man bears it. We do not know what it meant for his family.
+(*Kənaʿănāh* / כְּנַעֲנָה). It is the feminine form of [[Kenaʿan|Kənaʿan]], the name of the land. Here, a man bears it. We do not know what it meant for his family.
 
 ## Horns of iron
 
-We know Kənaʿănāh only through his son, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]]. This son is one of the four hundred **nəvīʾīm** gathered before ʾAḥʾāv, at the gate of Shoməřōn. He has made himself horns of iron. He promises the **mèlèkh** that he will strike ʾĂřām with them, like a bull, until he has finished it off (*1 Kings* 22:11).
+We know Kənaʿănāh only through his son, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]]. This son is one of the four hundred **nəvīʾīm** gathered before [[ʾAḥʾav|ʾAḥʾāv]], at the gate of [[Shomron|Shoməřōn]]. He has made himself horns of iron. He promises the **mèlèkh** that he will strike [[ʾAram|ʾĂřām]] with them, like a bull, until he has finished it off (*1 Kings* 22:11).
 
 ## A slap
 
 Another **nāvīʾ**, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], announces the opposite: these men have in their mouths a **řūaḥ** of lies.
 
-The son of Kənaʿănāh then comes up and strikes him on the cheek. He asks him which way the **řūaḥ** of **YHWH** went to pass from him to Mīkhāyhū (*1 Kings* 22:24). *2 Chronicles* 18:10 and 18:23 tell the same thing. Of the father, we learn nothing else. A man of the tribe of Binyāmin also bears this name (*1 Chronicles* 7:10).
+The son of Kənaʿănāh then comes up and strikes him on the cheek. He asks him which way the **řūaḥ** of **YHWH** went to pass from him to [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] (*1 Kings* 22:24). *2 Chronicles* 18:10 and 18:23 tell the same thing. Of the father, we learn nothing else. A man of the tribe of [[Binyamin|Binyāmin]] also bears this name (*1 Chronicles* 7:10).
 
 ## See also
 

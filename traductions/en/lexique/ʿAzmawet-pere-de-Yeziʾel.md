@@ -8,15 +8,15 @@
 - *w*: as in “week”, with rounded lips.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿAzmāwèth* / עַזְמָוֶת). We do not know for certain what this name means. You can recognize *māwèth*, “death”, in it.
 
 ## Father, or village?
 
-Two archers come to Dāwid at Tsīqəlag: [[Yeziʾel|Yəzīʾél]] and [[Pelet-fils-de-ʿAzmawet|Pèlèt]], “*sons of ʿAzmāwèth*” (*1 Chronicles* 12:3).
+Two archers come to [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]]: [[Yeziʾel|Yəzīʾél]] and [[Pelet-fils-de-ʿAzmawet|Pèlèt]], “*sons of ʿAzmāwèth*” (*1 Chronicles* 12:3).
 
-ʿAzmāwèth is perhaps their father. It is also the name of a village near Yəřūshālayim: 42 men from there will come home from Bāvèl (*Ezra* 2:24). “Sons of” a village, in Hebrew, means “people of that village”. Finally, one of Dāwid's strong men is also called [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]] (*2 Samuel* 23:31).
+ʿAzmāwèth is perhaps their father. It is also the name of a village near [[Yerushalayim|Yəřūshālayim]]: 42 men from there will come home from [[Bavel|Bāvèl]] (*Ezra* 2:24). “Sons of” a village, in Hebrew, means “people of that village”. Finally, one of [[Dawid|Dāwid]]'s strong men is also called [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]] (*2 Samuel* 23:31).
 
 ## See also
 

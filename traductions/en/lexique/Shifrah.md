@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shifřāh* / שִׁפְרָה). The name may mean “brightness”, “beauty”. The word is found again in *Job* 26:13, about the sky.
 
 ## The woman who does not obey
 
-Shifřāh is a midwife, like [[Puʿah-l-accoucheuse|Pūʿāh]]. One day, the **mèlèkh** of Mitsřayim speaks to the two of them. When a woman of the ʿIvřīm gives birth, they are to look at the child: “*If it is a son, you will put him to death*” (*Exodus* 1:16). A daughter may live.
+Shifřāh is a midwife, like [[Puʿah-l-accoucheuse|Pūʿāh]]. One day, the **mèlèkh** of [[Mitsrayim|Mitsřayim]] speaks to the two of them. When a woman of the ʿIvřīm gives birth, they are to look at the child: “*If it is a son, you will put him to death*” (*Exodus* 1:16). A daughter may live.
 
 The two women fear **ʾĔlohīm** more than him. They let the boys live.
 

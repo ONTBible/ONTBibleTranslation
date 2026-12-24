@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) significa «siervo de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El segundo
 
-En la lista de los jefes de Gād, ʿOvadyāh es «*el segundo*», justo después de [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Crónicas* 12:10 (12:9)). El texto dice lo que valen esos hombres: «*uno por cien, el pequeño, y el grande por mil*» (*1 Crónicas* 12:15 (12:14)). El más débil hace frente a cien enemigos, o bien manda a cien. El hebreo permite las dos cosas.
+En la lista de los jefes de [[Gad-fils-de-Yaʿaqov|Gād]], ʿOvadyāh es «*el segundo*», justo después de [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Crónicas* 12:10 (12:9)). El texto dice lo que valen esos hombres: «*uno por cien, el pequeño, y el grande por mil*» (*1 Crónicas* 12:15 (12:14)). El más débil hace frente a cien enemigos, o bien manda a cien. El hebreo permite las dos cosas.
 
-El país de Gād está al oriente del Yařdén. Hubo, pues, que pasar el río para llegar hasta Dāwid.
+El país de [[Gad-fils-de-Yaʿaqov|Gād]] está al oriente del [[Yarden|Yařdén]]. Hubo, pues, que pasar el río para llegar hasta [[Dawid|Dāwid]].
 
 ## El mismo nombre
 

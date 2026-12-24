@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzziyyāh* / עֻזִּיָּה) means “my strength is **YHWH**”.
 
 ## The father of the one who settles there
 
-The son of ʿUzziyyāh, [[ʿAtayah|ʿĂthāyāh]], comes to live in Yəřūshālayim after the return from Bāvèl. The text does not say whether ʿUzziyyāh already lived there, or even whether he was still alive (*Nehemiah* 11:4). It gives only his place: first of the five ancestors named, in the tribe of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. A **mèlèkh** of Yəhūdāh, a king, had borne the same name, three centuries earlier.
+The son of ʿUzziyyāh, [[ʿAtayah|ʿĂthāyāh]], comes to live in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The text does not say whether ʿUzziyyāh already lived there, or even whether he was still alive (*Nehemiah* 11:4). It gives only his place: first of the five ancestors named, in the tribe of [[Yehudah|Yəhūdāh]]. A **mèlèkh** of [[Yehudah|Yəhūdāh]], a king, had borne the same name, three centuries earlier.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Nāthān* / נָתָן) means “he has given”.
 
 ## Another Nāthān around ʿÈzřāʾ
 
-The best known is [[Natan-le-naviʾ|Nāthān]] the **nāvīʾ**, who brought the word of **YHWH** to Dāwid. But ʿÈzřāʾ too had a [[Natan-envoye-vers-ʾIddo|Nāthān]] among the leaders he sent to look for servants for the Temple (*Ezra* 8:16-17). Is he the man of this entry? Nothing suggests it. This one is from the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], and he married a foreign woman (*Ezra* 10:39).
+The best known is [[Natan-le-naviʾ|Nāthān]] the **nāvīʾ**, who brought the word of **YHWH** to [[Dawid|Dāwid]]. But [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] too had a [[Natan-envoye-vers-ʾIddo|Nāthān]] among the leaders he sent to look for servants for the Temple (*Ezra* 8:16-17). Is he the man of this entry? Nothing suggests it. This one is from the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], and he married a foreign woman (*Ezra* 10:39).
 
 ## The same name
 

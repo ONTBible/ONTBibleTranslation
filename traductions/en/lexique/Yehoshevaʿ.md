@@ -10,13 +10,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yəhōshèvaʿ* / יְהוֹשֶׁבַע). The name means “**YHWH** is an oath”. *2 Chronicles* 22:11 gives it a slightly longer form, *Yəhōshavʿath*.
 
 ## The stolen child
 
-[[ʿAtalyah|ʿĂthalyāhū]] learns of the death of her son, the **mèlèkh** of Yəhūdāh. She has the whole royal family killed and takes power.
+[[ʿAtalyah|ʿĂthalyāhū]] learns of the death of her son, the **mèlèkh** of [[Yehudah|Yəhūdāh]]. She has the whole royal family killed and takes power.
 
 Yəhōshèvaʿ is the sister of the dead **mèlèkh**. In the middle of the massacre, she takes a little boy, [[Yoʾash|Yōʾāsh]], and hides him with his nurse in the bedchamber (*2 Kings* 11:2). ==The child stays hidden for six years in the house of **YHWH**.==
 

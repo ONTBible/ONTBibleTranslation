@@ -7,13 +7,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Nāthān* / נָתָן) significa «él ha dado».
 
 ## Otro Nāthān en torno a ʿÈzřāʾ
 
-El más conocido es [[Natan-le-naviʾ|Nāthān]] el **nāvīʾ**, que llevaba a Dāwid la palabra de **YHWH**. Pero también ʿÈzřāʾ tenía un [[Natan-envoye-vers-ʾIddo|Nāthān]] entre los jefes que envió a buscar servidores para el Templo (*Esdras* 8:16-17). ¿Es el hombre de esta ficha? Nada lo indica. Este es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], y se casó con una extranjera (*Esdras* 10:39).
+El más conocido es [[Natan-le-naviʾ|Nāthān]] el **nāvīʾ**, que llevaba a [[Dawid|Dāwid]] la palabra de **YHWH**. Pero también [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] tenía un [[Natan-envoye-vers-ʾIddo|Nāthān]] entre los jefes que envió a buscar servidores para el Templo (*Esdras* 8:16-17). ¿Es el hombre de esta ficha? Nada lo indica. Este es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], y se casó con una extranjera (*Esdras* 10:39).
 
 ## El mismo nombre
 

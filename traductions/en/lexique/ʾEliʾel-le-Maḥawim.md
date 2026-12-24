@@ -6,15 +6,15 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is God”. The same word is in it twice.
 
-## A surname in the plural
+## A byname in the plural
 
 ʾĔlīʾél is called “*ha-Maḥăwīm*” (*1 Chronicles* 11:46). *Ha-* is the article, “the”. But *-īm* is the mark of the plural. “The” with a plural: for a single man, that is odd. The word may have been badly copied. We do not know what place it refers to.
 
-He remains one of Dāwid's strong men. A second [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél]] comes in the next verse, without any surname. So it is this strange word that keeps us from confusing them.
+He remains one of [[Dawid|Dāwid]]'s strong men. A second [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél]] comes in the next verse, without any byname. So it is this strange word that keeps us from confusing them.
 
 ## The same name
 

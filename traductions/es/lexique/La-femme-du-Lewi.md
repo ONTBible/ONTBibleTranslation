@@ -2,7 +2,7 @@
 
 ## Se va
 
-Es de Béth Lèḥèm. [[Le-Lewi-de-Givʿah|Un hombre de la tribu de Léwī]] la tomó por **ʾishshāh** de segundo rango, una esposa que tiene menos derechos. El texto no da su nombre.
+Es de [[Beit-Leḥem|Béth Lèḥèm]]. [[Le-Lewi-de-Givʿah|Un hombre de la tribu de Léwī]] la tomó por **ʾishshāh** de segundo rango, una esposa que tiene menos derechos. El texto no da su nombre.
 
 Ella lo deja y vuelve a casa de su padre. El versículo hebreo dice que se prostituyó, o que le fue infiel. Una antigua traducción griega dice que se enojó con él. Existen las dos lecturas.
 
@@ -10,7 +10,7 @@ Se queda cuatro meses. Cuando él viene a buscarla, es ella quien lo hace entrar
 
 ## La puerta de Givʿāh
 
-En el camino de vuelta, duermen en Givʿāh, en casa de [[Le-vieil-homme-de-Givʿah|un anciano]]. Unos hombres de la ciudad rodean la casa. Quieren a su marido. El anciano les ofrece a su propia hija y a ella. Ellos no escuchan.
+En el camino de vuelta, duermen en [[Givʿah-de-Binyamin|Givʿāh]], en casa de [[Le-vieil-homme-de-Givʿah|un anciano]]. Unos hombres de la ciudad rodean la casa. Quieren a su marido. El anciano les ofrece a su propia hija y a ella. Ellos no escuchan.
 
 Entonces su marido la agarra y la empuja fuera. «*La conocieron y la maltrataron toda la noche, hasta la mañana*» (*Jueces* 19:25). «Conocer» quiere decir aquí que la violan. La dejan ir cuando despunta el día.
 
@@ -22,7 +22,7 @@ Entonces su marido la agarra y la empuja fuera. «*La conocieron y la maltrataro
 
 ## Doce pedazos
 
-Él corta su cuerpo en doce y envía los pedazos por todo [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Ella no tiene tumba en el relato.
+Él corta su cuerpo en doce y envía los pedazos por todo [[Yisraʾel|Yisřāʾél]]. Ella no tiene tumba en el relato.
 
 Los que lo ven dicen: «*Piensen en ella, tomen consejo y hablen*» (*Jueces* 19:30). Más adelante, el narrador la llama «*la mujer asesinada*» (*Jueces* 20:4).
 

@@ -8,19 +8,19 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsūř* / צוּר). The name means “rock”.
 
 ## The second son
 
-Tsūř comes right after the eldest, [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], among the children of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chronicles* 8:30 and 9:36). Their father is called “the father of Givʿōn”, a city built on a height.
+Tsūř comes right after the eldest, [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], among the children of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chronicles* 8:30 and 9:36). Their father is called “the father of [[Givʿon|Givʿōn]]”, a city built on a height.
 
-[[Tsur-pere-de-Kozbi|Another Tsūř]] lived in the time of Moshèh. He was a leader of the people of Midyān. His daughter Kozbī was killed along with a man of Yisřāʾél (*Numbers* 25:15).
+[[Tsur-pere-de-Kozbi|Another Tsūř]] lived in the time of [[Mosheh|Moshèh]]. He was a leader of the people of [[Midyan|Midyān]]. His daughter [[Kozbi|Kozbī]] was killed along with a man of [[Yisraʾel|Yisřāʾél]] (*Numbers* 25:15).
 
 ## See also
 
-Parents: [[ʾAviʾel|ʾĂvīʾél]], the father, and [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], the mother.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

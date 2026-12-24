@@ -10,13 +10,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) means “thoughtful”, one who thinks of others.
 
 ## The great-grandfather's verb
 
-In this family of Ləwiyyim, we read Ḥashshūv, son of [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], son of [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] (*1 Chronicles* 9:14 and *Nehemiah* 11:15). Ḥashshūv and his grandfather have names drawn from the same verb, *ḥāshav*: to think, to count. The grandson was perhaps given a name that recalls the older man's. His own son, Shəmaʿyāh, is the first man of Léwī named among the inhabitants of Yəřūshālayim, after the return from Bāvèl.
+In this family of [[Lewi|Ləwiyyim]], we read Ḥashshūv, son of [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], son of [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] (*1 Chronicles* 9:14 and *Nehemiah* 11:15). Ḥashshūv and his grandfather have names drawn from the same verb, *ḥāshav*: to think, to count. The grandson was perhaps given a name that recalls the older man's. His own son, [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], is the first man of [[Lewi|Léwī]] named among the inhabitants of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]].
 
 ## See also
 

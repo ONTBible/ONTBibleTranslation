@@ -7,13 +7,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Pāsakh* / פָּסַךְ). No se sabe qué significa este nombre.
 
 ## Un nombre, luego el silencio
 
-A Pāsakh se lo nombra el primero de los hijos de [[Yaflet|Yaflét]] (*1 Crónicas* 7:33). No hay que confundir su nombre con *pèsaḥ*, la palabra de la fiesta de la salida de Mitsřayim. Al oído, los dos se parecen; en hebreo, la última letra no es la misma. Su familia es de la tribu de ʾĀshéř.
+A Pāsakh se lo nombra el primero de los hijos de [[Yaflet|Yaflét]] (*1 Crónicas* 7:33). No hay que confundir su nombre con *pèsaḥ*, la palabra de la fiesta de la salida de [[Mitsrayim|Mitsřayim]]. Al oído, los dos se parecen; en hebreo, la última letra no es la misma. Su familia es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ## Ver también
 

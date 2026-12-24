@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Kəlūv* / כְּלוּב). The name is also a common word, the one for a basket or a woven cage. People put birds in it (*Jeremiah* 5:27), or the summer fruit (*Amos* 8:1).
 
 ## Known by his brother
 
-Usually, a man is identified by his father. Kəlūv is “*the brother of [[Shuḥah|Shūḥāh]]*” (*1 Chronicles* 4:11). His father is not named: the list of Yəhūdāh does not say which branch he belongs to. He has a son, [[Meḥir|Məḥīř]], and a grandson, ʾÈshtōn. Their descendants are “*the men of Řékhāh*”, a place that no one can locate (*1 Chronicles* 4:12).
+Usually, a man is identified by his father. Kəlūv is “*the brother of [[Shuḥah|Shūḥāh]]*” (*1 Chronicles* 4:11). His father is not named: the list of [[Yehudah|Yəhūdāh]] does not say which branch he belongs to. He has a son, [[Meḥir|Məḥīř]], and a grandson, [[ʾEshton|ʾÈshtōn]]. Their descendants are “*the men of [[Rekhah|Řékhāh]]*”, a place that no one can locate (*1 Chronicles* 4:12).
 
 ## See also
 

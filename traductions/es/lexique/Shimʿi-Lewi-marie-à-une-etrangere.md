@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). El nombre se relaciona con el verbo *shāmaʿ*, oír.
 
 ## Un viejo nombre de Léwī
 
-En la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]], este nombre viene de lejos. Un nieto de Léwī se llamaba ya [[Shimʿi-fils-de-Gereshon|Shimʿī]], y toda una familia descendía de él (*Números* 3:18).
+En la tribu de [[Lewi|Léwī]], este nombre viene de lejos. Un nieto de [[Lewi-fils-de-Yaʿaqov|Léwī]] se llamaba ya [[Shimʿi-fils-de-Gereshon|Shimʿī]], y toda una familia descendía de él (*Números* 3:18).
 
-Este vive en tiempos de ʿÈzřāʾ. Se casó con una extranjera. Es el segundo de los seis Ləwiyyim de la lista, después de [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). Otros dos Shimʿī figuran más abajo, en familias que no son de Léwī.
+Este vive en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Se casó con una extranjera. Es el segundo de los seis [[Lewi|Ləwiyyim]] de la lista, después de [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). Otros dos Shimʿī figuran más abajo, en familias que no son de [[Lewi|Léwī]].
 
 ## El mismo nombre
 

@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Shimshay* / שִׁמְשַׁי). El nombre se saca de la palabra «sol».
 
@@ -19,9 +19,9 @@ Su carta al **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] está copiada
 
 ## «Busca en el libro»
 
-El escriba sabe lo que guardan los archivos. La carta propone al **mèlèkh** que haga buscar en ellos lo que sus padres anotaron sobre Yəřūshālayim. Verá allí que esa ciudad se rebeló a menudo, y que por eso fue destruida (*Esdras* 4:15).
+El escriba sabe lo que guardan los archivos. La carta propone al **mèlèkh** que haga buscar en ellos lo que sus padres anotaron sobre [[Yerushalayim|Yəřūshālayim]]. Verá allí que esa ciudad se rebeló a menudo, y que por eso fue destruida (*Esdras* 4:15).
 
-El **mèlèkh** manda buscar, y se encuentra. Su respuesta se lee ante Řəḥūm y Shimshay. Ellos van enseguida a Yəřūshālayim a hacer parar la obra (*Esdras* 4:23).
+El **mèlèkh** manda buscar, y se encuentra. Su respuesta se lee ante [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] y Shimshay. Ellos van enseguida a [[Yerushalayim|Yəřūshālayim]] a hacer parar la obra (*Esdras* 4:23).
 
 ## Cómo lo sabemos
 

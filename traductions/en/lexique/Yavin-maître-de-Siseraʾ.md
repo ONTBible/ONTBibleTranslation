@@ -7,27 +7,27 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yāvīn* / יָבִין). The name means “he discerns”: the one who understands.
 
 ## Nine hundred iron chariots
 
-Yāvīn is called the **mèlèkh**, the king, of Kənaʿan. He reigns in Ḥātsōř, a city that Yəhōshuaʿ had nevertheless burned, after defeating another [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]. Perhaps the name was handed down in the royal family. The text does not say.
+Yāvīn is called the **mèlèkh**, the king, of [[Kenaʿan|Kənaʿan]]. He reigns in [[Ḥatsor|Ḥātsōř]], a city that [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had nevertheless burned, after defeating another [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]]. Perhaps the name was handed down in the royal family. The text does not say.
 
-He has nine hundred iron chariots, and he crushes Yisřāʾél for twenty years (*Judges* 4:3).
+He has nine hundred iron chariots, and he crushes [[Yisraʾel|Yisřāʾél]] for twenty years (*Judges* 4:3).
 
 ## A king we do not see
 
 Yāvīn himself never appears. It is [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], the commander of his army, who fights and who loses.
 
-Yet there is an important detail. Yāvīn is in **shālōm**, at peace, with the house of [[Ḥever-le-Qeni|Ḥèvèř]] the Qénī (*Judges* 4:17). So Sīsəřāʾ, on the run, thinks he is safe in this family's tent. [[Yaʿel|Yāʿél]], Ḥèvèř's wife, kills him.
+Yet there is an important detail. Yāvīn is in **shālōm**, at peace, with the house of [[Ḥever-le-Qeni|Ḥèvèř]] the [[Qeni|Qénī]] (*Judges* 4:17). So [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], on the run, thinks he is safe in this family's tent. [[Yaʿel|Yāʿél]], [[Ḥever-le-Qeni|Ḥèvèř]]'s wife, kills him.
 
 ## Little by little
 
-That day, Yāvīn is brought low. He is not yet destroyed. The hand of Yisřāʾél weighs on him more and more, until his end (*Judges* 4:24).
+That day, Yāvīn is brought low. He is not yet destroyed. The hand of [[Yisraʾel|Yisřāʾél]] weighs on him more and more, until his end (*Judges* 4:24).
 
-A psalm asks **ʾĔlohīm** to treat other enemies “*like Sīsəřāʾ, like Yāvīn, at the torrent of Qīshōn*” (*Psalms* 83:10 (83:9)).
+A psalm asks **ʾĔlohīm** to treat other enemies “*like [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], like Yāvīn, at the torrent of [[Qishon|Qīshōn]]*” (*Psalms* 83:10 (83:9)).
 
 ## The same name
 

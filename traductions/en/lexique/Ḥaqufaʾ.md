@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Ḥăqūfāʾ* / חֲקוּפָא): we do not know what this name means.
 
 ## Three names that do not change
 
-Between *Ezra* and *Nehemiah*, many names in the list of the return are written a little differently. The verse of Ḥăqūfāʾ, though, is identical in the two books: [[Baqbuq|Baqbūq]], Ḥăqūfāʾ, [[Ḥarḥur|Ḥařḥūř]] (*Ezra* 2:51; *Nehemiah* 7:53). They are three families of Temple servants, back from Bāvèl. We have no other information about this one.
+Between *Ezra* and *Nehemiah*, many names in the list of the return are written a little differently. The verse of Ḥăqūfāʾ, though, is identical in the two books: [[Baqbuq|Baqbūq]], Ḥăqūfāʾ, [[Ḥarḥur|Ḥařḥūř]] (*Ezra* 2:51; *Nehemiah* 7:53). They are three families of Temple servants, back from [[Bavel|Bāvèl]]. We have no other information about this one.
 
 ## How we know this
 

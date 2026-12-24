@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
-(*ʾĀsāf* / אָסָף) — de *ʾāsāf*, ==reunir, recoger==: el nombre dice ==él ha reunido==, o ==el que reúne==. Es también el del cantor de Dāwid, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]].
+(*ʾĀsāf* / אָסָף) — de *ʾāsāf*, ==reunir, recoger==: el nombre dice ==él ha reunido==, o ==el que reúne==. Es también el del cantor de [[Dawid|Dāwid]], [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]].
 
 ## La madera de las puertas
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] es copero del rey de [[Pāřas]], en Shūshan. El rey le pregunta qué quiere, y él pide cartas: para los gobernadores de más allá del río, que lo dejen pasar hasta Yəhūdāh; ==y una carta para ʾĀsāf, el guardián del *pařdés* del rey==, «*para que me dé madera, para hacer la armazón de las puertas de la ciudadela de la casa, para el muro de la ciudad, y para la casa donde entraré*». «*Y el rey me las dio, según la mano* **tōv** *de mi* **ʾĔlohīm** *sobre mí*» (*Nehemías* 2:7-8).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] es copero del rey de [[Pāřas]], en [[Shushan|Shūshan]]. El rey le pregunta qué quiere, y él pide cartas: para los gobernadores de más allá del río, que lo dejen pasar hasta [[Yehudah|Yəhūdāh]]; ==y una carta para ʾĀsāf, el guardián del *pařdés* del rey==, «*para que me dé madera, para hacer la armazón de las puertas de la ciudadela de la casa, para el muro de la ciudad, y para la casa donde entraré*». «*Y el rey me las dio, según la mano* **tōv** *de mi* **ʾĔlohīm** *sobre mí*» (*Nehemías* 2:7-8).
 
 Eso es todo. ʾĀsāf no aparece en otro lugar. El capítulo siguiente coloca las armazones de las puertas, una a una (*Nehemías* 3:3, 6); no dice de dónde viene la madera.
 
@@ -25,11 +25,11 @@ El título de ʾĀsāf dice su cargo: *shoméř*, ==el que guarda==. Es el verbo
 
 ## ¿Un hombre de quién?
 
-El texto no dice de dónde viene. Guarda los árboles de un rey de Pāřas, y lleva ==el nombre del cantor de Dāwid==. No hay nada más escrito.
+El texto no dice de dónde viene. Guarda los árboles de un rey de [[Paras|Pāřas]], y lleva ==el nombre del cantor de [[Dawid|Dāwid]]==. No hay nada más escrito.
 
 ## Ver también
 
-El mismo **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]], el cantor; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, padre de Yōʾāḥ]], en tiempos de Ḥizqiyyāhū.
+El mismo **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, hijo de Bèřèkhyāhū]], el cantor; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, padre de Yōʾāḥ]], en tiempos de [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 El que le escribe: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. El rey al que sirve: [[Pāřas]].
 

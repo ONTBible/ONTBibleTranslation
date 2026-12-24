@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*ʿAzřīʾél* / עַזְרִיאֵל) significa «mi ayuda es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
 
 ## En el septentrión del país
 
-La tribu de [[Naftali|Naftālī]] vive en el septentrión, del lado de las montañas. Su jefe, bajo Dāwid, es Yəřīmōth, «*hijo de ʿAzřīʾél*» (*1 Crónicas* 27:19). A ʿAzřīʾél solo se lo conoce por ese hijo. Otro [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] es un jefe de familia de la tribu de Mənashshèh, al oriente del Yařdén (*1 Crónicas* 5:24).
+La tribu de [[Naftali|Naftālī]] vive en el septentrión, del lado de las montañas. Su jefe, bajo [[Dawid|Dāwid]], es [[Yerimot-fils-de-ʿAzriʾel|Yəřīmōth]], «*hijo de ʿAzřīʾél*» (*1 Crónicas* 27:19). A ʿAzřīʾél solo se lo conoce por ese hijo. Otro [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] es un jefe de familia de la tribu de [[Menashsheh|Mənashshèh]], al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24).
 
 ## Ver también
 

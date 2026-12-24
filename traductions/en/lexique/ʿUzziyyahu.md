@@ -9,7 +9,7 @@
 - *h*: a real breath, as in “house”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzziyyāhū* / עֻזִּיָּהוּ) — from *ʿoz* (*ʿoz* / עֹז), ==strength==, and from *-yahu*, **YHWH**: ==my strength is Yāh==.
 
@@ -17,7 +17,7 @@ He has ==a second name==. *2 Kings* almost everywhere calls him *ʿĂzařyāh* (
 
 ## The king who was helped
 
-He becomes king at sixteen, and he reigns fifty-two years at [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 26:3) — one of the longest reigns of Yəhūdāh. He seeks **ʾĔlohīm** as long as a certain Zəkhařyāhū lives, ==who understood the visions of **ʾĔlohīm**== (26:5). He builds towers in the desert, digs cisterns, has plowmen in the plain and vine growers in the mountains — ==for he loved the **ʾădāmāh**== (26:10).
+He becomes king at sixteen, and he reigns fifty-two years at [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 26:3) — one of the longest reigns of [[Yehudah|Yəhūdāh]]. He seeks **ʾĔlohīm** as long as a certain [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū]] lives, ==who understood the visions of **ʾĔlohīm**== (26:5). He builds towers in the desert, digs cisterns, has plowmen in the plain and vine growers in the mountains — ==for he loved the **ʾădāmāh**== (26:10).
 
 His name goes far, ==for he was wonderfully helped until he became strong== (26:15). *Helped*: the verb is *ʿāzař*, that of his other name. *Strong* is said here with another word than *ʿoz*, but the meaning answers the first.
 
@@ -25,31 +25,31 @@ His name goes far, ==for he was wonderfully helped until he became strong== (26:
 
 ==When he was strong, his **lév** rose high== — the verb is **gāvah** (26:16). He goes into the *hékhāl* of **YHWH** to burn incense on the altar of incense.
 
-A **kohén** goes in behind him, with eighty **kohănīm**. He is called *ʿĂzařyāhū* — ==the king's other name==. The text does not point it out.
+A **kohén** goes in behind him, with eighty **kohănīm**. He is called [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū]] — ==the king's other name==. The text does not point it out.
 
 They stand up before him: “*It is not for you, ʿUzziyyāhū, to burn incense — it is for the **kohănīm**, the sons of [[ʾAhăřon]], set apart for this. Go out of the holy place*”; this will not be a **kāvōd** for you (26:18).
 
 He becomes angry, the censer in his hand. And while he is raging at them, ==the *tsāřaʿath* breaks out on his forehead== — what English Bibles have long called leprosy —, before the **kohănīm**, in the house of **YHWH**, beside the altar of incense (26:19). They rush him out, and ==he himself hurries==, because **YHWH** has struck him (26:20).
 
-He lives until his death in a house apart, ==cut off from the house of **YHWH**==; his son Yōthām governs in his place (26:21). He is buried with his fathers, but in the field that belongs to the kings: ==he is a leper==, they say (26:23).
+He lives until his death in a house apart, ==cut off from the house of **YHWH**==; his son [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] governs in his place (26:21). He is buried with his fathers, but in the field that belongs to the kings: ==he is a leper==, they say (26:23).
 
 ### The year of his death
 
 The books use him as a date. [[Yeshaʿyahu|Yəshaʿyāhū]] begins like this: ==the year the king ʿUzziyyāhū died, I saw **ʾĂdonāy** sitting on a throne high and lifted up, and the hem of his garment filled the *hékhāl*== (*Isaiah* 6:1). The vision takes place in the *hékhāl* — the very place the king had entered with the censer. The text puts the two before the reader's eyes, books apart, and ==it does not link them itself==.
 
-The **nəvīʾīm** date by him. [[Hōshéaʿ]] speaks ==in the days of ʿUzziyyāh== (*Hosea* 1:1). ʿĀmōs, the shepherd of [[Teqoaʿ|Təqōaʿ]], speaks ==two years before the earthquake== (*Amos* 1:1). And much later, the book of [[Zekharyah-le-naviʾ|Zəkhařyāh]] still remembers it: ==you will flee as you fled from the earthquake in the days of ʿUzziyyāh== (*Zechariah* 14:5).
+The **nəvīʾīm** date by him. [[Hōshéaʿ]] speaks ==in the days of ʿUzziyyāh== (*Hosea* 1:1). [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], the shepherd of [[Teqoaʿ|Təqōaʿ]], speaks ==two years before the earthquake== (*Amos* 1:1). And much later, the book of [[Zekharyah-le-naviʾ|Zəkhařyāh]] still remembers it: ==you will flee as you fled from the earthquake in the days of ʿUzziyyāh== (*Zechariah* 14:5).
 
-The ground may have kept the trace of it. At Ḥātsōř, at Lākhīsh, at Gèzèř, geologists and archaeologists have recorded walls leaning or lying flat in one piece, which they date to the middle of the 8th century BCE.
+The ground may have kept the trace of it. At [[Ḥatsor|Ḥātsōř]], at [[Lakhish|Lākhīsh]], at [[Gezer|Gèzèř]], geologists and archaeologists have recorded walls leaning or lying flat in one piece, which they date to the middle of the 8th century BCE.
 
 ### The same day, according to Josephus
 
-The Bible tells of the censer on one side, of the earthquake on the other. The historian Flavius Josephus, in the 1st century, ==brings them together in a single scene==: the king threatens the priests, the earth shakes, the Temple splits open, and a ray of sunlight falls on his face. That is his version; neither *Kings* nor *Chronicles* gives it.
+The Bible tells of the censer on one side, of the earthquake on the other. The historian Flavius Josephus, in the 1st century, ==brings them together in a single scene==: the king threatens the **kohănīm**, the earth shakes, the Temple splits open, and a ray of sunlight falls on his face. That is his version; neither *Kings* nor *Chronicles* gives it.
 
 ## Traces in stone
 
 Two ancient seals bear the name of a “*servant of ʿUzziyyō*”, that is, of a minister of the king. We do not know where they were found.
 
-A plaque from the 1st century, carved in Aramaic, also says: “*Here were brought the bones of ʿUzziyyāh, king of Yəhūdāh. Do not open.*” ==Seven centuries after his death, people were still taking care of his bones.==
+A plaque from the 1st century, carved in Aramaic, also says: “*Here were brought the bones of ʿUzziyyāh, king of [[Yehudah|Yəhūdāh]]. Do not open.*” ==Seven centuries after his death, people were still taking care of his bones.==
 
 ## See also
 

@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ) probably means “he comes to help”.
 
 ## Counted with his brother
 
-Yəʿūsh is the third son of [[Shimʿi-fils-de-Gereshon|Shimʿī]], a man of Léwī from the branch of Géřəshōn (*1 Chronicles* 23:10). His descendants are few, like those of [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]. When the work is shared out, the two groups make only one: “*a single house, a single count*” (*1 Chronicles* 23:11). The same name had been given to a [[Yeʿush-fils-de-ʿEsaw|son]] of ʿÉsāw, long before (*Genesis* 36:5).
+Yəʿūsh is the third son of [[Shimʿi-fils-de-Gereshon|Shimʿī]], a man of [[Lewi|Léwī]] from the branch of [[Gereshon|Géřəshōn]] (*1 Chronicles* 23:10). His descendants are few, like those of [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]. When the work is shared out, the two groups make only one: “*a single house, a single count*” (*1 Chronicles* 23:11). The same name had been given to a [[Yeʿush-fils-de-ʿEsaw|son]] of [[ʿEsaw|ʿÉsāw]], long before (*Genesis* 36:5).
 
 ## See also
 

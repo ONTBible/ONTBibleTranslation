@@ -10,7 +10,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado». *Yāhū* es una forma corta de **YHWH**.
 
@@ -18,11 +18,11 @@
 
 Zəkhařyāhū es el hijo primogénito de [[Meshelemyahu|Məshèlèmyāhū]] (*1 Crónicas* 26:2). Su puesto está en la entrada de la tienda del encuentro, allí donde se viene hacia Dios (*1 Crónicas* 9:21).
 
-En tiempos de Dāwid, las puertas se echan a suertes. Su padre recibe el oriente, él el septentrión. El texto añade una palabra sobre el hijo, y solo sobre él: es un «*consejero sensato*» (*1 Crónicas* 26:14). ==En esa puerta se encontraba, pues, a alguien a quien pedir consejo.==
+En tiempos de [[Dawid|Dāwid]], las puertas se echan a suertes. Su padre recibe el oriente, él el septentrión. El texto añade una palabra sobre el hijo, y solo sobre él: es un «*consejero sensato*» (*1 Crónicas* 26:14). ==En esa puerta se encontraba, pues, a alguien a quien pedir consejo.==
 
 ## ¿El mismo hombre, con un arpa?
 
-Dāwid hace subir el arca de Dios a Yəřūshālayim. En la fiesta, un Zəkhařyāhū es nombrado entre los hermanos «*de segundo rango*» (*1 Crónicas* 15:18). Toca un instrumento de cuerdas (*1 Crónicas* 15:20). Después, delante del arca, es el segundo, justo detrás del cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 16:5).
+[[Dawid|Dāwid]] hace subir el arca de Dios a [[Yerushalayim|Yəřūshālayim]]. En la fiesta, un Zəkhařyāhū es nombrado entre los hermanos «*de segundo rango*» (*1 Crónicas* 15:18). Toca un instrumento de cuerdas (*1 Crónicas* 15:20). Después, delante del arca, es el segundo, justo detrás del cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 16:5).
 
 Ese día también un Zəkhařyāhū toca la trompeta, pero es **kohén**, sirve en el santuario (*1 Crónicas* 15:24). Probablemente es otra persona. El nombre era muy corriente. Y nada prueba que el portero y el músico sean un solo hombre.
 

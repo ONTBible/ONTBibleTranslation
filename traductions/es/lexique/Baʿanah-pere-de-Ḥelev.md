@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Baʿănāh* / בַּעֲנָה). No se sabe con certeza qué significa este nombre.
 
 ## Un hombre de Nətofāh
 
-Baʿănāh es conocido por su hijo [[Ḥelev|Ḥélèv]], un combatiente de élite de Dāwid (*2 Samuel* 23:29). La familia es de Nətofāh, una aldea citada al lado de Béth Lèḥèm.
+Baʿănāh es conocido por su hijo [[Ḥelev|Ḥélèv]], un combatiente de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29). La familia es de [[Netofah|Nətofāh]], una aldea citada al lado de [[Beit-Leḥem|Béth Lèḥèm]].
 
-El mismo libro habla de [[Baʿanah-fils-de-Rimmon|otro Baʿănāh]], que había matado a un hijo de Shāʾūl en su cama y llevado su cabeza a Dāwid (*2 Samuel* 4:8). Dāwid lo había hecho matar. Los dos hombres solo tienen en común el nombre.
+El mismo libro habla de [[Baʿanah-fils-de-Rimmon|otro Baʿănāh]], que había matado a un hijo de [[Shaʾul-fils-de-Qish|Shāʾūl]] en su cama y llevado su cabeza a [[Dawid|Dāwid]] (*2 Samuel* 4:8). [[Dawid|Dāwid]] lo había hecho matar. Los dos hombres solo tienen en común el nombre.
 
 ## Ver también
 

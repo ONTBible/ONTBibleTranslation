@@ -6,21 +6,21 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Kařmī* / כַּרְמִי). El nombre viene de *kèřèm*, la viña. Significa quizá «viñador».
 
 ## El último de los cuatro
 
-[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] es el primogénito de los hijos de Yaʿăqov. Tiene cuatro varones, y Kařmī cierra siempre la lista (*Génesis* 46:9; *Éxodo* 6:14; *1 Crónicas* 5:3). Ningún versículo cuenta lo que hizo.
+[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] es el primogénito de los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Tiene cuatro varones, y Kařmī cierra siempre la lista (*Génesis* 46:9; *Éxodo* 6:14; *1 Crónicas* 5:3). Ningún versículo cuenta lo que hizo.
 
-Está en el viaje cuando toda la familia deja Kənaʿan, empujada por el hambre, para reunirse con Yōséf en Mitsřayim. Ese día se cuentan setenta personas.
+Está en el viaje cuando toda la familia deja [[Kenaʿan|Kənaʿan]], empujada por el hambre, para reunirse con [[Yosef-fils-de-Yaʿaqov|Yōséf]] en [[Mitsrayim|Mitsřayim]]. Ese día se cuentan setenta personas.
 
 ## Un clan con su nombre
 
-Muchos años más tarde, el pueblo ha vuelto a salir de Mitsřayim y acampa junto al Yařdén. [[Mosheh|Moshèh]] hace contar a los hombres capaces de combatir. Los descendientes de Kařmī forman entonces «*el clan del Kařmī*» (*Números* 26:6).
+Muchos años más tarde, el pueblo ha vuelto a salir de [[Mitsrayim|Mitsřayim]] y acampa junto al [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] hace contar a los hombres capaces de combatir. Los descendientes de Kařmī forman entonces «*el clan del Kařmī*» (*Números* 26:6).
 
-Otro [[Karmi-fils-de-Zavdi|Kařmī]] es de la tribu de Yəhūdāh. Su hijo ʿĀkhān robó una parte del botín de Yəřīḥō (*Josué* 7:1). No hay que confundir las dos familias.
+Otro [[Karmi-fils-de-Zavdi|Kařmī]] es de la tribu de [[Yehudah|Yəhūdāh]]. Su hijo [[ʿAkhan|ʿĀkhān]] robó una parte del botín de [[Yeriḥo|Yəřīḥō]] (*Josué* 7:1). No hay que confundir las dos familias.
 
 ## Ver también
 

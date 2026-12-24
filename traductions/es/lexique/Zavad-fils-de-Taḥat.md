@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Zāvād* / זָבָד) significa «él ha dado», o bien «un don».
 
 ## El penúltimo del linaje
 
-Zāvād es un descendiente de ʾÈfřayim, hijo de Yōséf. Su padre es [[Taḥat-fils-d-ʾElʿadah|Taḥath]], el segundo de ese nombre, y su hijo [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]] (*1 Crónicas* 7:20-21).
+Zāvād es un descendiente de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Su padre es [[Taḥat-fils-d-ʾElʿadah|Taḥath]], el segundo de ese nombre, y su hijo [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]] (*1 Crónicas* 7:20-21).
 
-Seis hombres se llaman Zāvād. Tres de ellos son conocidos por haberse casado con una extranjera, después de la vuelta de Bāvèl. Este es de un tiempo mucho más antiguo.
+Seis hombres se llaman Zāvād. Tres de ellos son conocidos por haberse casado con una extranjera, después de la vuelta de [[Bavel|Bāvèl]]. Este es de un tiempo mucho más antiguo.
 
 ## Ver también
 

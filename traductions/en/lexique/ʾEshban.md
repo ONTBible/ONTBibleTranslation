@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈshbān* / אֶשְׁבָּן). We do not know what this name means.
 
 ## Second on the list
 
-ʾÈshbān is named after [[Ḥemdan|Ḥèmdān]] among the four sons of [[Dishan-pere-de-Ḥemdan|Dīshān]] (*Genesis* 36:26). His grandfather is Séʿīř the Ḥořī, whose name the mountain bears.
+ʾÈshbān is named after [[Ḥemdan|Ḥèmdān]] among the four sons of [[Dishan-pere-de-Ḥemdan|Dīshān]] (*Genesis* 36:26). His grandfather is [[Seʿir|Séʿīř]] the [[Ḥorim|Ḥořī]], whose name the mountain bears.
 
 No one else in the Bible is called this. *1 Chronicles* 1:41, which changes the name of his eldest brother, keeps his as it is.
 

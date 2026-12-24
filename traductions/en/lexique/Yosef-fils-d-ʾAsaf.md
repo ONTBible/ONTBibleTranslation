@@ -6,7 +6,7 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Yōséf* / יוֹסֵף) means “he adds”.
 

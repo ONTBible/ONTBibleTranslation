@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 *Shéth* (*Shéth* / שֵׁת) deja oír el verbo *shīth* (*shīth* / שִׁית), ==poner==. Se pone una piedra en un muro, en el lugar donde falta una. Así explica su madre su nombre:
 

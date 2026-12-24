@@ -6,33 +6,33 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Zavday* / זַבְדַּי | *Zebedaios* / Ζεβεδαῖος). It is a Hebrew name written the Greek way. It comes from a word that means “present”.
 
 ## The father left in the boat
 
-Zavday is a fisherman on the sea of Gālīl. He has a boat, nets and paid workers. That morning, he is mending the nets with his two sons, [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
+Zavday is a fisherman on the sea of [[Galil|Gālīl]]. He has a boat, nets and paid workers. That morning, he is mending the nets with his two sons, [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passes along the shore and calls the two brothers. They leave at once. “*Leaving their father Zavday in the boat with the workers, they went off behind him*” (*Mark* 1:20). ==It is the only scene where we see Zavday himself.== We do not know what he said, or what he thought.
 
 ## Two boats that work together
 
-In *Luke*, the call comes after a catch of fish. All night long, they have caught nothing. At Yéshūaʿ's word, Shimʿōn lets down his nets again, and there are so many fish that the nets tear.
+In *Luke*, the call comes after a catch of fish. All night long, they have caught nothing. At [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]'s word, [[Kefaʾ|Shimʿōn]] lets down his nets again, and there are so many fish that the nets tear.
 
-He signals to the other boat to come and help him. The sons of Zavday were the partners of Shimʿōn, the future [[Kefaʾ|Kéfāʾ]] (*Luke* 5:10). The two boats fill up so much that they begin to sink.
+He signals to the other boat to come and help him. The sons of Zavday were the partners of [[Kefaʾ|Shimʿōn]], the future [[Kefaʾ|Kéfāʾ]] (*Luke* 5:10). The two boats fill up so much that they begin to sink.
 
 ## A name that follows his sons
 
-After that, Zavday is mentioned only to refer to his family. Yéshūaʿ gives the two brothers a nickname, *Boanērges*, “*sons of thunder*” (*Mark* 3:17). But people go on calling them the sons of Zavday.
+After that, Zavday is mentioned only to refer to his family. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gives the two brothers a nickname, *Boanērges*, “*sons of thunder*” (*Mark* 3:17). But people go on calling them the sons of Zavday.
 
-One day, “*the mother of the sons of Zavday*” comes and bows down before Yéshūaʿ. She would like her two boys to be seated on his right and on his left in his kingdom (*Matthew* 20:20-21). This woman is also among those who watch from a distance when Yéshūaʿ dies (*Matthew* 27:56).
+One day, “*the mother of the sons of Zavday*” comes and bows down before [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. She would like her two boys to be seated on his right and on his left in his kingdom (*Matthew* 20:20-21). This woman is also among those who watch from a distance when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dies (*Matthew* 27:56).
 
 At the same place in his story, *Mark* names a [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]] (*Mark* 15:40). Perhaps it is she, the **ʾishshāh** of Zavday, but no verse says so.
 
 ## Back on the water
 
-After the death of Yéshūaʿ and his rising again, seven disciples go back to fishing one night. The sons of Zavday are among them (*John* 21:2). Their father is not mentioned. Nothing shows whether he was still alive.
+After the death of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] and his rising again, seven disciples go back to fishing one night. The sons of Zavday are among them (*John* 21:2). Their father is not mentioned. Nothing shows whether he was still alive.
 
 ## See also
 

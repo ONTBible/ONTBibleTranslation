@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ay*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shillém* / שִׁלֵּם). In Hebrew, the same word means “what is given back to someone”, the payment of what is owed to him.
 
 ## The last of the four
 
-Shillém closes the list of the sons of [[Naftali|Naftālī]] (*Genesis* 46:24). This list names the family that goes down to Mitsřayim with Yaʿăqov. In it, the sons of Naftālī are placed with their cousin, the son of Dān, under the name of their grandmother [[Bilhah|Bilhāh]]: seven people in all.
+Shillém closes the list of the sons of [[Naftali|Naftālī]] (*Genesis* 46:24). This list names the family that goes down to [[Mitsrayim|Mitsřayim]] with [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. In it, the sons of [[Naftali|Naftālī]] are placed with their cousin, the son of [[Dan-fils-de-Yaʿaqov|Dān]], under the name of their grandmother [[Bilhah|Bilhāh]]: seven people in all.
 
 ## Two ways of writing his name
 

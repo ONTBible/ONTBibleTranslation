@@ -8,17 +8,17 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). The verb *shāmaʿ*, “to hear”, can be recognized in it. The exact meaning of the name is not certain.
 
 ## On the right side
 
-When [[ʾAdoniyyah|ʾĂdoniyyāhū]] proclaims himself king before Dāwid's death, a Shimʿī is among those who do not follow him (*1 Kings* 1:8).
+When [[ʾAdoniyyah|ʾĂdoniyyāhū]] proclaims himself king before [[Dawid|Dāwid]]'s death, a Shimʿī is among those who do not follow him (*1 Kings* 1:8).
 
-Under Shəlomoh, twelve stewards feed the king's house, each for one month a year. The one for [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is “*Shimʿī, son of ʾÉlāʾ*” (*1 Kings* 4:18). He may be the same man, rewarded for his loyalty. The first verse does not give his father's name.
+Under [[Shelomoh|Shəlomoh]], twelve stewards feed the king's house, each for one month a year. The one for [[Binyamin|Binyāmin]] is “*Shimʿī, son of [[ʾElaʾ|ʾÉlāʾ]]*” (*1 Kings* 4:18). He may be the same man, rewarded for his loyalty. The first verse does not give his father's name.
 
-Do not confuse him with [[Shimʿi-fils-de-Geraʾ|the other Shimʿī]], who had cursed Dāwid.
+Do not confuse him with [[Shimʿi-fils-de-Geraʾ|the other Shimʿī]], who had cursed [[Dawid|Dāwid]].
 
 ## See also
 

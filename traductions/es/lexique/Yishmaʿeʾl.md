@@ -8,9 +8,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
-De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==oír== — y de **ʾÉl**. ==**ʾÉl** oye==. Es un **shém** teóforo, es decir, un nombre que lleva el de Dios. También se lo ha encontrado en inscripciones de Arabia del Sur. Y se da antes del nacimiento: ==la existencia misma de este niño dirá un acto de **YHWH**==.
+De *shāmaʿ* (*shāmaʿ* / שָׁמַע) — ==oír== — y de **ʾÉl**. ==**ʾÉl** oye==. Es un **shém** teóforo, es decir, un nombre que lleva el de Dios. También se lo ha encontrado en inscripciones de Arabia meridional. Y se da antes del nacimiento: ==la existencia misma de este niño dirá un acto de **YHWH**==.
 
 ## Lo que el corpus hace con él
 
@@ -22,9 +22,9 @@ El relato vuelve a hacer sonar este nombre dos veces. [[ʾAvřāhām]] aboga por
 
 El **malʾākh** anuncia también lo que será: ==un onagro de hombre==, su mano contra todos y la mano de todos contra él, y habitará ==de cara a todos sus hermanos== (*Génesis* 16:12). El onagro es el asno salvaje del desierto, el que nadie engancha. El texto no lo condena: describe una libertad arisca. «De cara a» deja abiertas dos lecturas: frente a ellos, o contra ellos.
 
-[[ʾAvřāhām]] lo circuncida a los trece años, el mismo día en que él también lo es (*Génesis* 17:25-26). Y con [[Yitsḥāq]] enterrará a su padre, en la cueva de Makhpélāh (*Génesis* 25:9). Los dos hermanos están allí, uno al lado del otro.
+[[ʾAvřāhām]] lo circuncida a los trece años, el mismo día en que él también lo es (*Génesis* 17:25-26). Y con [[Yitsḥāq]] enterrará a su padre, en la cueva de [[Makhpelah|Makhpélāh]] (*Génesis* 25:9). Los dos hermanos están allí, uno al lado del otro.
 
-Otros hombres llevarán este **shém**. Uno de ellos mata a Gədalyāhū, el gobernador dejado por [[Bāvèl]] (*Jeremías* 41:2).
+Otros hombres llevarán este **shém**. Uno de ellos mata a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], el gobernador dejado por [[Bāvèl]] (*Jeremías* 41:2).
 
 ## Ver también
 

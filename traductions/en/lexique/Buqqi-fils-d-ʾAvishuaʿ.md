@@ -8,21 +8,21 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Buqqī* / בֻּקִּי). We are not sure of the meaning of this name.
 
 ## The fifth from ʾAhăřon
 
-The **kohănīm** hand down their office from father to son. Buqqī is the fifth in the chain: ʾAhăřon, ʾÈlʿāzāř, Pīnəḥās, [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]], then he (*1 Chronicles* 5:31 (6:5)). A second list gives the same names in the same order (*1 Chronicles* 6:36 (6:51)).
+The **kohănīm** hand down their office from father to son. Buqqī is the fifth in the chain: [[ʾAharon|ʾAhăřon]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], [[Pinḥas|Pīnəḥās]], [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]], then he (*1 Chronicles* 5:31 (6:5)). A second list gives the same names in the same order (*1 Chronicles* 6:36 (6:51)).
 
 His son is [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]. The text tells nothing of his life and does not say where he served.
 
 ## Centuries later
 
-The name of Buqqī comes back in the book of *Ezra*. ʿÈzřāʾ arrives from Bāvèl with a letter from the **mèlèkh** of Persia. The book says where he comes from: fifteen ancestors, one by one, back to ʾAhăřon. Buqqī is one of them (*Ezra* 7:4).
+The name of Buqqī comes back in the book of *Ezra*. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrives from [[Bavel|Bāvèl]] with a letter from the **mèlèkh** of Persia. The book says where he comes from: fifteen ancestors, one by one, back to [[ʾAharon|ʾAhăřon]]. Buqqī is one of them (*Ezra* 7:4).
 
-Another [[Buqqi-fils-de-Yogli|Buqqī]], of the tribe of Dān, is given the task of dividing the land in the time of Moshèh (*Numbers* 34:22).
+Another [[Buqqi-fils-de-Yogli|Buqqī]], of the tribe of [[Dan|Dān]], is given the task of dividing the land in the time of [[Mosheh|Moshèh]] (*Numbers* 34:22).
 
 ## See also
 

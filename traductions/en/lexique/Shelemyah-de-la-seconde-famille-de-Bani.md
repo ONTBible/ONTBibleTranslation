@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) contains Yāh, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is not certain.
 
 ## Two in the same family
 
-The family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] has two men of this name married to foreign women, two verses apart. This one is the sixteenth on the list (*Ezra* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|The other]] is the twenty-third, and his name is written in its long form, Shèlèmyāhū (*Ezra* 10:41). It is the same name. This small difference helps us not to confuse them.
+The family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] has two men of this name married to foreign women, two verses apart. This one is the sixteenth on the list (*Ezra* 10:39). [[Shelemyahu-de-la-seconde-famille-de-Bani|The other]] is the twenty-third, and his name is written in its long form, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]] (*Ezra* 10:41). It is the same name. This small difference helps us not to confuse them.
 
 ## The same name
 

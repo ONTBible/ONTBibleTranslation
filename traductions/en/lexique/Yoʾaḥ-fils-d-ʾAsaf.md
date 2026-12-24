@@ -7,7 +7,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāḥ* / יוֹאָח). The name means “**YHWH** is a brother”. The beginning, *Yō*, is a short form of **YHWH**; *ʾāḥ* means “brother”.
 
@@ -15,11 +15,11 @@
 
 Yōʾāḥ is the *mazkīř* of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]: the man whose task is to recall events and keep a record of them. The word comes from the verb “to remember”.
 
-The army of ʾAshshūř is in front of Yəřūshālayim. Three men go out to hear it: the head of the palace, the scribe, and Yōʾāḥ (*2 Kings* 18:18). He is always named third.
+The army of [[ʾAssur|ʾAshshūř]] is in front of [[Yerushalayim|Yəřūshālayim]]. Three men go out to hear it: the head of the palace, the scribe, and Yōʾāḥ (*2 Kings* 18:18). He is always named third.
 
 ## A request, then silence
 
-With the two others, he asks [[Ravshaqeh|Řavshāqéh]] to speak Aramaic, so that the people sitting on the wall will not understand (*2 Kings* 18:26). The request backfires: Řavshāqéh shouts louder, in the language of Yəhūdāh.
+With the two others, he asks [[Ravshaqeh|Řavshāqéh]] to speak Aramaic, so that the people sitting on the wall will not understand (*2 Kings* 18:26). The request backfires: [[Ravshaqeh|Řavshāqéh]] shouts louder, in the language of [[Yehudah|Yəhūdāh]].
 
 The **mèlèkh** has forbidden them to answer. So the three men go back in without a word, “*their clothes torn*”, and report everything to him (*2 Kings* 18:37). Tearing one's clothes is a gesture of mourning and dread.
 

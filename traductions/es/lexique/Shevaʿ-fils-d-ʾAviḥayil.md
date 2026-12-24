@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shèvaʿ* / שֶׁבַע). En hebreo, *shèvaʿ* significa «siete».
 
 ## Un hermano de siete
 
-ʾĂvīḥayil, de la tribu de Gād, tiene siete hijos. Uno de ellos se llama justamente «Siete» (*1 Crónicas* 5:13). No es, sin embargo, el séptimo: en la lista, viene en tercer lugar, después de [[Meshullam-fils-d-ʾAviḥayil|Məshullām]].
+[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], tiene siete hijos. Uno de ellos se llama justamente «Siete» (*1 Crónicas* 5:13). No es, sin embargo, el séptimo: en la lista, viene en tercer lugar, después de [[Meshullam-fils-d-ʾAviḥayil|Məshullām]].
 
-Otro [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] ha quedado en los relatos. Aquel toca el cuerno y subleva a una parte del pueblo contra Dāwid (*2 Samuel* 20:1). El de Gād solo ha dejado su nombre.
+Otro [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] ha quedado en los relatos. Aquel toca el cuerno y subleva a una parte del pueblo contra [[Dawid|Dāwid]] (*2 Samuel* 20:1). El de [[Gad-fils-de-Yaʿaqov|Gād]] solo ha dejado su nombre.
 
 ## Ver también
 

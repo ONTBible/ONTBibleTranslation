@@ -7,7 +7,7 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. Yāh is a short form of **YHWH**.
 
@@ -15,7 +15,7 @@
 
 With [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], Malkiyyāh repairs “*a second section*” of the wall, and the Tower of the Ovens (*Nehemiah* 3:11).
 
-A few years earlier, a [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] of the family of Ḥāřim was on the list of men married to foreign women, in the time of ʿÈzřāʾ (*Ezra* 10:31). It may be him, for the name and the family are the same. Two other men named Malkiyyāh work on this building site (*Nehemiah* 3:14 and 3:31).
+A few years earlier, a [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] of the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] was on the list of men married to foreign women, in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 10:31). It may be him, for the name and the family are the same. Two other men named Malkiyyāh work on this building site (*Nehemiah* 3:14 and 3:31).
 
 ## See also
 

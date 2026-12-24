@@ -9,15 +9,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řəʾāyāh* / רְאָיָה). The name means “Yāh has seen”. *Yāh* is a short form of **YHWH**.
 
 ## The same verb as Řəʾūvén
 
-Řəʾāyāh is of the tribe of Řəʾūvén (*1 Chronicles* 5:5). His name begins like that of the ancestor, with the verb *řāʾāh*, to see. At the birth of Řəʾūvén, his mother Léʾāh had said: “*Yes, **YHWH** has seen my sorrow*” (*Genesis* 29:32).
+Řəʾāyāh is of the tribe of [[Reʾuven|Řəʾūvén]] (*1 Chronicles* 5:5). His name begins like that of the ancestor, with the verb *řāʾāh*, to see. At the birth of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], his mother [[Leʾah|Léʾāh]] had said: “*Yes, **YHWH** has seen my sorrow*” (*Genesis* 29:32).
 
-Řəʾāyāh is the grandfather of [[Beʾerah|Bəʾéřāh]], the leader whom the **mèlèkh** of ʾAshshūř will carry off far from the land.
+Řəʾāyāh is the grandfather of [[Beʾerah|Bəʾéřāh]], the leader whom the **mèlèkh** of [[ʾAssur|ʾAshshūř]] will carry off far from the land.
 
 ## See also
 

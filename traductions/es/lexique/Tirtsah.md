@@ -8,19 +8,19 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Tiřtsāh* / תִּרְצָה). El nombre significa «placer», o «belleza». Una ciudad de Kənaʿan lo lleva también. Un canto de amor la cita: «*Eres hermosa, amiga mía, como Tiřtsāh*» (*Cantar de los Cantares* 6:4).
+(*Tiřtsāh* / תִּרְצָה). El nombre significa «placer», o «belleza». Una ciudad de [[Kenaʿan|Kənaʿan]] lo lleva también. Un canto de amor la cita: «*Eres hermosa, amiga mía, como [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]*» (*Cantar de los Cantares* 6:4).
 
 ## La quinta, luego la segunda
 
-Tiřtsāh cierra la lista de las hijas de [[Tselofḥad|Tsəlofḥād]]. Así es en el recuento de las tribus, ante Moshèh, y luego en el reparto del país. Una sola vez cambia el orden: en el momento de la boda, viene justo después de [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] (*Números* 36:11). El texto no dice por qué.
+Tiřtsāh cierra la lista de las hijas de [[Tselofḥad|Tsəlofḥād]]. Así es en el recuento de las tribus, ante [[Mosheh|Moshèh]], y luego en el reparto del país. Una sola vez cambia el orden: en el momento de la boda, viene justo después de [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] (*Números* 36:11). El texto no dice por qué.
 
 Todas se casan con un hijo de sus tíos. La tierra que obtuvieron se queda así en la tribu.
 
 ## Todavía hay que reclamarla
 
-Moshèh les había prometido una parte, pero murió antes de la entrada en Kənaʿan. Cuando se echan las suertes, las cinco hermanas se presentan, pues, una vez más, ante el **kohén** ʾÈlʿāzāř y Yəhōshuaʿ. **YHWH**, dicen ellas, «*ordenó a Moshèh que nos diera una tierra en medio de nuestros hermanos*» (*Josué* 17:4). Se la dan.
+[[Mosheh|Moshèh]] les había prometido una parte, pero murió antes de la entrada en [[Kenaʿan|Kənaʿan]]. Cuando se echan las suertes, las cinco hermanas se presentan, pues, una vez más, ante el **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. **YHWH**, dicen ellas, «*ordenó a [[Mosheh|Moshèh]] que nos diera una tierra en medio de nuestros hermanos*» (*Josué* 17:4). Se la dan.
 
 ## Ver también
 

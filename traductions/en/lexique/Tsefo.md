@@ -7,15 +7,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *tsuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Tsəfō* / צְפוֹ). The name perhaps means “gaze”, that of someone watching into the distance.
 
 ## Third son, third leader
 
-Tsəfō is one of the sons of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], the eldest of [[ʾEdom|ʿÉsāw]]. In the list of births, he comes third, after [[Teman|Témān]] and [[ʾOmar|ʾŌmāř]] (*Genesis* 36:11).
+Tsəfō is one of the sons of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], the eldest of [[ʿEsaw|ʿÉsāw]]. In the list of births, he comes third, after [[Teman|Témān]] and [[ʾOmar|ʾŌmāř]] (*Genesis* 36:11).
 
-The list of chiefs follows the same order. Tsəfō is *ʾallūf* in it, at the head of a clan, in the land of ʾĔdōm (*Genesis* 36:15). We learn neither the names of his sons, nor that of his village.
+The list of chiefs follows the same order. Tsəfō is *ʾallūf* in it, at the head of a clan, in the land of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:15). We learn neither the names of his sons, nor that of his village.
 
 ## A letter that changes
 

@@ -9,19 +9,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). The name is a wish: “may someone have pity on him”, may he find tenderness.
 
 ## The grandfather of Shəmūʾél
 
-Yəřoḥām is the father of [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]. The first verse of the book names him to place this family from the mountains of ʾÈfřayim (*1 Samuel* 1:1). So his grandson is Shəmūʾél, the man who will pour the oil on the heads of the first two kings of Yisřāʾél. The story does not say whether he lived long enough to know him.
+Yəřoḥām is the father of [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]]. The first verse of the book names him to place this family from the mountains of [[ʾEfrayim|ʾÈfřayim]] (*1 Samuel* 1:1). So his grandson is [[Shemuʾel|Shəmūʾél]], the man who will pour the oil on the heads of the first two kings of [[Yisraʾel|Yisřāʾél]]. The story does not say whether he lived long enough to know him.
 
 ## The only name that does not move
 
 The family is written down three times: in *1 Samuel* 1:1, then twice in *Chronicles* (*1 Chronicles* 6:12 (6:27) and 6:19 (6:34)). From one list to another, his father and his grandfather change names. But Yəřoḥām is written the same way everywhere, like his son.
 
-*Chronicles* places him among the sons of Léwī. It wants to show where Hémān comes from, a singer in the time of Dāwid: he descends from Yəřoḥām.
+*Chronicles* places him among the sons of [[Lewi|Léwī]]. It wants to show where [[Heman-le-chanteur|Hémān]] comes from, a singer in the time of [[Dawid|Dāwid]]: he descends from Yəřoḥām.
 
 ## See also
 

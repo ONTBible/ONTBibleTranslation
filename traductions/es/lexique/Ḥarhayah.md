@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 
-## El shém
+## El **Shém**
 
 (*Ḥařhăyāh* / חַרְהֲיָה) termina en Yāh, una forma corta de **YHWH**. No se sabe qué significa el comienzo.
 
 ## Una familia de orfebres
 
-Ḥařhăyāh es el padre de [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], que repara una parte de la muralla de Yəřūshālayim. Justo después de sus dos nombres viene una palabra en plural: «*orfebres*» (*Nehemías* 3:8). Quizá, pues, el padre trabajaba el oro y la plata, como su hijo. El oficio pasaba a menudo de uno a otro. Este nombre solo se lee una vez en la Biblia.
+Ḥařhăyāh es el padre de [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], que repara una parte de la muralla de [[Yerushalayim|Yəřūshālayim]]. Justo después de sus dos nombres viene una palabra en plural: «*orfebres*» (*Nehemías* 3:8). Quizá, pues, el padre trabajaba el oro y la plata, como su hijo. El oficio pasaba a menudo de uno a otro. Este nombre solo se lee una vez en la Biblia.
 
 ## Ver también
 

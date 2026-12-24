@@ -7,13 +7,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Tsādōq* / צָדוֹק). The name means “just”, one who is upright.
 
 ## The one who can count and write
 
-Wheat, new wine and oil arrive in the storerooms of the house of God. They must be put away, and then each person must be given his share. Nəḥèmyāh puts three men in charge of this work: a **kohén**, a scribe and a Léwī (*Nehemiah* 13:13).
+Wheat, new wine and oil arrive in the storerooms of the house of God. They must be put away, and then each person must be given his share. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] puts three men in charge of this work: a **kohén**, a scribe and a [[Lewi|Léwī]] (*Nehemiah* 13:13).
 
 Tsādōq is the scribe, the man of writing. The verse does not describe his task in detail. It says only that all these keepers were judged trustworthy. Several other men named Tsādōq live at the same time. Nothing says whether he is one of them.
 

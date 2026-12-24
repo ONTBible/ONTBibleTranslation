@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Shèlaḥ* / שֶׁלַח). We hear in it *shālaḥ* (שָׁלַח), ==to send==. It is the verb of **shālīaḥ**, the one who is sent with a charge.
 
@@ -21,7 +21,7 @@ He is the son of [[ʾAřpakhshad]], and the father of [[ʿÉvèř]] (*Genesis* 1
 
 It is through him that the line passes to reach [[ʾAvřām]]. The ancient Greek translation even adds a man before him, named Kainan. The Hebrew text does not know him.
 
-The ONT likes to hear *to send* in his name. The verb will come back everywhere afterward: **YHWH** will send Moshèh, then the **nəvīʾīm**. This is a reading, and it proves nothing about the origin of the name.
+The ONT likes to hear *to send* in his name. The verb will come back everywhere afterward: **YHWH** will send [[Mosheh|Moshèh]], then the **nəvīʾīm**. This is a reading, and it proves nothing about the origin of the name.
 
 ## See also
 

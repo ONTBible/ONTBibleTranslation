@@ -7,7 +7,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Léʾāh* / לֵאָה) — ==the text does not explain it==, and the readings are divided:
 
@@ -23,19 +23,19 @@ None of these readings is certain, and the ONT does not choose.
 
 ==The night.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has served seven years for [[Řāḥél]]. On the evening of the wedding, [[Lāvān]] brings him Léʾāh. “*And in the morning, look: it was Léʾāh*” (*wa-yəhī va-boqèř wə-hinnéh-hīʾ Léʾāh*, 29:25). [[Lāvān]] answers that people do not give ==the younger before the elder== (*ha-bəkhīřāh*) — a word from the root of *bəkhořāh*, the birthright that [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had taken from his brother.
 
-==The one who is loved less.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] “*loved Řāḥél more than Léʾāh*” (29:30). And the next verse: “*and **YHWH** saw that Léʾāh was sənūʾāh, and he opened her womb*” (29:31). *Sənūʾāh* means, in a house with two wives, ==the one who is not the favorite==.
+==The one who is loved less.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] “*loved [[Raḥel|Řāḥél]] more than Léʾāh*” (29:30). And the next verse: “*and **YHWH** saw that Léʾāh was sənūʾāh, and he opened her womb*” (29:31). *Sənūʾāh* means, in a house with two wives, ==the one who is not the favorite==.
 
-==The names of her sons tell of her waiting.== [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]: **YHWH** has seen my **ʿŏnī**, now my **ʾīsh** will love me. Shimʿōn: **YHWH** has heard that I was not loved. [[Lewi-fils-de-Yaʿaqov|Léwī]]: this time my **ʾīsh** will attach himself to me. Then [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] — and there, ==she no longer speaks of him==: this time, it is to **YHWH** that she gives homage.
+==The names of her sons tell of her waiting.== [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]: **YHWH** has seen my **ʿŏnī**, now my **ʾīsh** will love me. [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: **YHWH** has heard that I was not loved. [[Lewi-fils-de-Yaʿaqov|Léwī]]: this time my **ʾīsh** will attach himself to me. Then [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] — and there, ==she no longer speaks of him==: this time, it is to **YHWH** that she gives homage.
 
 ==The mandrakes.== [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] brings some back from the fields. [[Řāḥél]] asks for some; Léʾāh lets her have them in exchange for a night, and goes out to meet [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] in the evening: “*it is to me that you will come; hire, I have hired you, with my son's mandrakes*” (*Genesis* 30:16). To hire as one hires a workman: it is *sākhař*, the word for wages. She gives birth to [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
 
 ### Where she rests
 
-The story does not tell of her death. It speaks of it only once, in the mouth of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] as he is dying, when he asks to be buried at Makhpélāh with [[ʾAvřāhām]], [[Sāřāh]], [[Yitsḥāq]] and [[Řivqāh]] — “*and there I buried Léʾāh*” (*Genesis* 49:31).
+The story does not tell of her death. It speaks of it only once, in the mouth of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] as he is dying, when he asks to be buried at [[Makhpelah|Makhpélāh]] with [[ʾAvřāhām]], [[Sāřāh]], [[Yitsḥāq]] and [[Řivqāh]] — “*and there I buried Léʾāh*” (*Genesis* 49:31).
 
 ==The one he had not chosen rests beside him.== [[Řāḥél]] stayed by the side of the road.
 
-From her come [[Lewi-fils-de-Yaʿaqov|Léwī]], from whom the **kohănīm** will come, and [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], from whom the kings will come. The elders of [[Beit-Leḥem|Béth Lèḥèm]] name her with her sister: “*Řāḥél and Léʾāh, who both built the house of [[Yisřāʾél]]*” (*Ruth* 4:11).
+From her come [[Lewi-fils-de-Yaʿaqov|Léwī]], from whom the **kohănīm** will come, and [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], from whom the kings will come. The elders of [[Beit-Leḥem|Béth Lèḥèm]] name her with her sister: “[[Raḥel|Řāḥél]] *and Léʾāh, who both built the house of [[Yisřāʾél]]*” (*Ruth* 4:11).
 
 ## See also
 

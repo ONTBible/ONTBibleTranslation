@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yivsām* / יִבְשָׂם). El nombre viene quizá de *bosèm*, el perfume sacado de las plantas.
 
 ## En la tribu de Yissākhāř
 
-Yivsām es el quinto de los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], que era a su vez el primer hijo de Yissākhāř. Los seis son jefes de familia, y sus hombres son **gibbōřīm**, combatientes sólidos. En tiempos de [[Dawid|Dāwid]], se cuentan 22 600 solo en la familia de Tōlāʿ (*1 Crónicas* 7:2). El nombre de Yivsām solo se lee ahí.
+Yivsām es el quinto de los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], que era a su vez el primer hijo de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Los seis son jefes de familia, y sus hombres son **gibbōřīm**, combatientes sólidos. En tiempos de [[Dawid|Dāwid]], se cuentan 22 600 solo en la familia de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] (*1 Crónicas* 7:2). El nombre de Yivsām solo se lee ahí.
 
 ## Ver también
 

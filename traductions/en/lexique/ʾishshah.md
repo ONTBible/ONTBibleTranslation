@@ -4,48 +4,52 @@
 
 *ʾeesh-SHAH* — the stress is on *SHAH*.
 
-- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *ʾ*: the small catch in the middle of “uh-oh”. At the start of a word you hardly hear it: the voice simply begins cleanly.
 - *sh*: as in “ship”.
+- *shsh*: hold the sound for a moment, as in “fish shop”.
 - *h*: at the end of the word, it is silent.
-- *shsh*: stay on the letter for a moment.
 
 ## Bone of my bones
 
-The **ʾādām** is asleep. When he wakes, someone is before him. He says: “*This time, it is the bone of my bones and the* **bāsāř** *of my* **bāsāř**. *This one will be called* **ʾishshāh**, *for it is from an* **ʾīsh** *that she was taken*” (Genesis 2:23).
+The **ʾādām** is asleep. When he wakes, someone is there in front of him. He says: “*This time, it is the bone of my bones and the* **bāsāř** *of my* **bāsāř**. *This one will be called* **ʾishshāh**, *for it is from an* **ʾīsh** *that she was taken*” (Genesis 2:23).
 
-“This time”: the animals had passed before him, and none of them stood facing him. ==These are the first words that the Bible puts in the mouth of a human.==
+“This time”: the animals had passed before him, and none of them could stand and face him. ==These are the first words that the Bible puts in a human mouth.==
 
 ## She is built
 
-The **ʾādām** was *shaped*, like a pot. For her, the verb changes: **YHWH** **ʾĔlohīm** “*built the side that he had taken*” (2:22). *Bānāh* is the verb of towns, of towers, of altars. In *Genesis*, God “builds” no other living being.
+The **ʾādām** was *shaped*, like a pot. For her, the verb changes. **YHWH** **ʾĔlohīm** “*built the side that he had taken*” (2:22). *Bānāh* is what you do to a town, a tower, an altar. In *Genesis*, God “builds” no other living being.
 
-Two women will take it up again. [[Sarai|Sāřay]] has no child and says: “*Perhaps I will be built through her*” (16:2). Řāḥél will say the same (30:3). To have a son is to be built, like a house.
+Two women will use the word of themselves. [[Sarai|Sāřay]] has no child, and she says: “*Perhaps I will be built through her*” (16:2). [[Raḥel|Řāḥél]] will say the same (30:3). To have a son is to be built, the way a house goes up.
 
-## A help, face to face
+## Not an assistant
 
-Before her, **YHWH** **ʾĔlohīm** had said: “*I will make for him a* ʿézèř kə-nègdō” (2:18).
+Before she was there, **YHWH** **ʾĔlohīm** had said: “*I will make for him a* ʿézèř kə-nègdō” (2:18).
 
-*ʿÉzèř* is help. There is nothing second-rate about the word. In the Bible, ==it is most often God himself==: “*Our help and our shield is he*” (Psalm 33:20). A help is someone without whom one does not stand.
+Many English Bibles say “helper”, and the King James Version says “an help meet for him”. In English, a helper is someone who hands you the tools. *ʿÉzèř* is another kind of help, the kind you shout for when you are drowning. In the Bible, ==it is most often God himself==: “*Our help and our shield is he*” (Psalm 33:20). Without this help, you go under.
 
-*Kə-nègdō* means “as facing him”. Not behind, not below. The expression is found only in this story, twice (2:18 and 2:20).
+*Kə-nègdō* means “as facing him”. Not behind him, and not below. The expression is found only in this story, twice (2:18 and 2:20).
 
 ## ʾĪsh, ʾishshāh
 
-The verse plays with two sounds that resemble each other. One would think that the one is the feminine of the other. ==Scholars say it is not==: the two words do not have the same origin. The cousins of *ʾIshshāh* are *aššatu* in Akkadian, *ʾittətā* in Aramaic, *ʾunthā* in Arabic.
+Say the two words aloud, and the second seems to be the first with an ending added. ==Scholars say it is not==: they do not have the same origin. The cousins of *ʾIshshāh* are *aššatu* in Akkadian, *ʾittətā* in Aramaic, *ʾunthā* in Arabic.
 
-So the wordplay is intended. The text brings together two words that are strangers to each other, as it brings together two beings. “Woman” and “man” sound a little alike too, but the ONT keeps the Hebrew words.
+English has an echo very like this one, and it plays the same trick on the ear. “Woman” sounds as if it were made from “man”. In fact it goes back to an old compound, *wīf*, a woman, and *man*, which then meant a person of either kind. That is a fact about English. Hebrew came to its echo by its own road.
+
+So the verse is playing, and it knows it. It brings together two words that are strangers to each other, as it brings together two beings.
 
 ## Woman, wife, each one
 
-**ʾIshshāh** means the woman, and the wife: *ʾishtō*, “his **ʾishshāh**”. In the plural, the word changes: *nāshīm*. It also serves to say “each one”: in the desert, the hangings are fastened “**ʾishshāh** *to her sister*”, one to the other (Exodus 26:6).
+English has two words, “woman” and “wife”, and a translator has to pick. Hebrew has one. **ʾIshshāh** is the woman, and *ʾishtō*, “his **ʾishshāh**”, is his wife. In the plural, the word changes: *nāshīm*.
 
-In French, the ONT writes “*sa* **ʾishshāh**”, “*ma* **ʾishshāh**”, with the feminine “his” and “my”, never “son” or “mon”, even in front of the vowel, where French usually requires them. The ear stumbles a little. But we do not forget who is there.
+It can even mean “each one”. In the desert, the hangings of the great tent are fastened “**ʾishshāh** *to her sister*”, one to the other (Exodus 26:6).
 
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 781 times, 152 of them in *Genesis*. The 21 uses of *ʿézèř* and the 16 uses of *bānāh* in *Genesis* were read one by one.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under אִשָּׁה. He cites the related words and makes clear that they are not related to *ʾīsh*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אִשָּׁה: the woman, the wife, the female, each one.
+- [*American Heritage Dictionary*, under *woman*](https://www.ahdictionary.com/word/search.html?q=woman), fifth edition, 2022: from *wīf*, woman, and *man*, person.
+- [English Bibles compared at Genesis 2:18](https://biblehub.com/genesis/2-18.htm): “help meet”, “helper”, “partner”.
 
 ## Formes
 

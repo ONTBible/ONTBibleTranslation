@@ -6,7 +6,7 @@
 
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Dīnāyéʾ* / דִּינָיֵא). We do not know what this name means.
 
@@ -14,7 +14,7 @@
 
 The word is in the plural. It probably refers to the people of a nation or a country that can no longer be located.
 
-They come at the head of a long list, in a letter sent to the king of Pāřas. In it [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] and [[Shimshay]] list all those who complain with them about Yəřūshālayim: the Dīnāyéʾ, then people from Bāvèl, from Shūshan, from ʿÉlām and from elsewhere (*Ezra* 4:9). The next verse explains their presence: a king had moved them and settled them in Shoməřōn.
+They come at the head of a long list, in a letter sent to the king of [[Paras|Pāřas]]. In it [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] and [[Shimshay]] list all those who complain with them about [[Yerushalayim|Yəřūshālayim]]: the Dīnāyéʾ, then people from [[Bavel|Bāvèl]], from [[Shushan|Shūshan]], from [[ʿElam|ʿÉlām]] and from elsewhere (*Ezra* 4:9). The next verse explains their presence: a king had moved them and settled them in [[Shomron|Shoməřōn]].
 
 ## How we know this
 

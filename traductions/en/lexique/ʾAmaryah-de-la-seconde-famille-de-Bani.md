@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) means “Yāh has promised”, from the verb *ʾāmař*, to say. Yāh is a short form of **YHWH**.
 
 ## The next to last of Bānī
 
-The long line of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] ends with three names: [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]], ʾĂmařyāh, [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]] (*Ezra* 10:42). ʾĂmařyāh is the twenty-sixth. Several **kohănīm** bore this name, and it is also that of an ancestor of the **nāvīʾ** Tsəfanyāh (*Zephaniah* 1:1). He himself belongs to the rest of the people. All we know of him is his family and his marriage to a foreign woman.
+The long line of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] ends with three names: [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]], ʾĂmařyāh, [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]] (*Ezra* 10:42). ʾĂmařyāh is the twenty-sixth. Several **kohănīm** bore this name, and it is also that of an ancestor of the **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] (*Zephaniah* 1:1). He himself belongs to the rest of the people. All we know of him is his family and his marriage to a foreign woman.
 
 ## The same name
 

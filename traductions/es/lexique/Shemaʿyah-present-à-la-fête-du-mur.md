@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**.
 
 ## Oír y hacerse oír
 
-Shəmaʿyāh es el segundo de los ocho hombres citados después de los que tocan la trompeta (*Nehemías* 12:42). Su nombre contiene el verbo *shāmaʿ*, oír. Ese verbo vuelve dos veces en lo que sigue del relato: los cantores «se hacen oír», y la alegría de Yəřūshālayim «se oye» de lejos (*Nehemías* 12:42-43). Es posible que el autor no buscara este acercamiento. En voz alta, en hebreo, sin embargo, se nota.
+Shəmaʿyāh es el segundo de los ocho hombres citados después de los que tocan la trompeta (*Nehemías* 12:42). Su nombre contiene el verbo *shāmaʿ*, oír. Ese verbo vuelve dos veces en lo que sigue del relato: los cantores «se hacen oír», y la alegría de [[Yerushalayim|Yəřūshālayim]] «se oye» de lejos (*Nehemías* 12:42-43). Es posible que el autor no buscara este acercamiento. En voz alta, en hebreo, sin embargo, se nota.
 
 ## El mismo nombre
 

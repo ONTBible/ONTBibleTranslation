@@ -1,0 +1,54 @@
+# Tiřtsāh、Kənaʿanの町
+
+## 発音
+
+*tiř-TSA* — *TSA*を強く発音します。
+
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+- *ts*：「ツ」の最初の音。一息で出します。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Tiřtsāh* / תִּרְצָה)。この名はおそらく、「喜びとする」という意味の動詞から来ています。とすれば「喜び」「好ましいもの」です。[[Tselofḥad|Tsəlofḥād]]の娘の一人も、この名を持っています。
+
+## 王たちの町
+
+初めに[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]が、この町の王を打ち破ります（*ヨシュア記* 12:24）。ずっと後に、[[Yisraʾel|Yisřāʾél]]の王国が[[Yehudah|Yəhūdāh]]から分かれます。その最初の**mèlèkh**、つまり王が[[Yarovʿam|Yāřovʿām]]です。彼の息子の一人が病気になります。[[Yarovʿam|Yāřovʿām]]の**ʾishshāh**、[[La-femme-de-Yarovʿam|その妻]]は、息子が助かるかどうかを**nāvīʾ**の[[ʾAḥiyyah|ʾĂḥiyyāh]]にたずねに行きます。そしてTiřtsāhに帰って来ます。彼女が家の敷居をまたいだそのとき、子どもは死にます（*列王記上* 14:17）。
+
+[[Baʿshaʾ|Baʿshāʾ]]はここで24年治め、ここに葬られます（*列王記上* 15:33、16:6）。その息子[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]]は、宮殿の管理人[[ʾArtsaʾ|ʾAřtsāʾ]]の家で、酔いつぶれるまで飲みます。戦車隊の半分を率いる[[Zimri-melekh-pendant-sept-jours|Zimřī]]が入って来て、彼を殺します（*列王記上* 16:9-10）。
+
+## 七日間
+
+[[Zimri-melekh-pendant-sept-jours|Zimřī]]は、殺した王の座につきます。その座を守れたのは七日でした。[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]が軍勢を率いて来て、町を囲みます。町が落ちたのを見た[[Zimri-melekh-pendant-sept-jours|Zimřī]]は、宮殿に閉じこもり、火を放って、その中で死にます（*列王記上* 16:15-18）。
+
+[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]はTiřtsāhで6年治めます。それから[[Shemer-proprietaire-de-la-montagne|Shèmèř]]に銀二タラントを払って何もない山を買い、そこに[[Shomron|Shoməřōn]]を建てます（*列王記上* 16:23-24）。王たちはそちらへ移り住みます。
+
+## 町のように美しい
+
+ある恋の歌が、その美しさの記憶をとどめています。「*わたしの愛する人よ、あなたはTiřtsāhのように美しく、[[Yerushalayim|Yəřūshālayim]]のように愛らしい*」（*雅歌* 6:4）。
+
+## どこにあったのか
+
+[[Shekhem|Shəkhèm]]の北東の高地です。ふつうは、遺跡の丘Tell el-Far'ahがそれだとされています。発掘で城壁や家々が見つかりました。その中には、この王たちよりずっと古いものもあります。いちばん広く受け入れられている意見ですが、確かではありません。
+
+## あわせて読む
+
+この町の王たち：[[Yarovʿam|Yāřovʿām]]、[[Baʿshaʾ|Baʿshāʾ]]、[[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]]、[[Zimri-melekh-pendant-sept-jours|Zimřī]]、[[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]。
+
+[[Menaḥem-fils-de-Gadi|Mənaḥém]]はここから出て行って、[[Shallum-fils-de-Yavesh|Shallūm]]を殺し、その座を奪います（*列王記下* 15:14）。
+
+この町に取って代わる町：[[Shomron|Shoməřōn]]。
+
+同じ名の女性：[[Tselofḥad|Tsəlofḥād]]の娘[[Tirtsah|Tiřtsāh]]。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。町の名は14回現れます。ほかの4回は、女性の名です。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、תִּרְצָהの項。
+- [「Tirzah」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tirzah.html)、James Orr編：1915年頃に提案されていた場所。
+- [「Tirzah (ancient city)」、英語版ウィキペディア](https://en.wikipedia.org/wiki/Tirzah_(ancient_city))：Tell el-Far'ahとその発掘。
+
+## Source
+
+8656 · תִּרְצָה

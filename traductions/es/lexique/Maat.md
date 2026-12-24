@@ -6,15 +6,15 @@
 
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Maath* / Μαάθ). No se sabe qué significa este nombre. Viene probablemente del hebreo.
 
 ## Entre dos generaciones desconocidas
 
-Maath es el nombre número trece si se sube desde [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de Miřyām. Tiene por hijo a [[Nangai]] y por padre a [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Lucas* 3:25-26).
+Maath es el nombre número trece si se sube desde [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. Tiene por hijo a [[Nangai]] y por padre a [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Lucas* 3:25-26).
 
-Debió de vivir entre la vuelta de Bāvèl y el nacimiento de Yéshūaʿ. Para ese período, *Mateo* da una lista enteramente diferente. En ella no figura ningún Maath.
+Debió de vivir entre la vuelta de [[Bavel|Bāvèl]] y el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Para ese período, *Mateo* da una lista enteramente diferente. En ella no figura ningún Maath.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Tiberios* / Τιβέριος). It is a Latin name, *Tiberius*. It probably comes from the Tiber, the river that runs through Rōmē.
+(*Tiberios* / Τιβέριος). It is a Latin name, *Tiberius*. It probably comes from the Tiber, the river that runs through [[Rome|Rōmē]].
 
 ## The year fifteen
 
-Tiberios is the second emperor of Rōmē. He reigns from the year 14 to the year 37. The Bible writes his name only once, to give a date: “*the fifteenth year of the reign of Tiberios Kaisar*” (*Luke* 3:1). In that year, the word of God comes upon [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], in the desert.
+Tiberios is the second emperor of [[Rome|Rōmē]]. He reigns from the year 14 to the year 37. The Bible writes his name only once, to give a date: “*the fifteenth year of the reign of Tiberios Kaisar*” (*Luke* 3:1). In that year, the word of God comes upon [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], in the desert.
 
 Everywhere else, we read only *Kaisar*. That is what the emperor was called. Since everything happens during his reign, this Kaisar is Tiberios.
 
@@ -27,11 +27,11 @@ The same scene is told three times, in *Matthew*, *Mark* and *Luke*. The emperor
 
 ## The answer turned around
 
-Yéshūaʿ is arrested and led before [[Pilatos]], the governor. He is accused of preventing people “*from giving taxes to Kaisar*”, and of calling himself the Anointed One, a **mèlèkh** (*Luke* 23:2). A **mèlèkh** is a king: before a man of Rōmē, the accusation is serious.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is arrested and led before [[Pilatos]], the governor. He is accused of preventing people “*from giving taxes to Kaisar*”, and of calling himself the Anointed One, a **mèlèkh** (*Luke* 23:2). A **mèlèkh** is a king: before a man of [[Rome|Rōmē]], the accusation is serious.
 
 ## “The friend of Kaisar”
 
-Pilatos tries to release Yéshūaʿ. Outside, people shout: “*If you release him, you are not the friend of Kaisar*” (*John* 19:12). Pilatos owes his position to the emperor. At these words, he has Yéshūaʿ brought out and sits down to judge.
+[[Pilatos]] tries to release [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Outside, people shout: “*If you release him, you are not the friend of Kaisar*” (*John* 19:12). [[Pilatos]] owes his position to the emperor. At these words, he has [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] brought out and sits down to judge.
 
 He asks once more if he should put their **mèlèkh** on the cross. The chief **kohănīm**, those who serve in the Temple, answer: “*We have no **mèlèkh** except Kaisar*” (*John* 19:15). Then he hands him over. Tiberios probably knew nothing of that day; the text does not say that he was told of it.
 

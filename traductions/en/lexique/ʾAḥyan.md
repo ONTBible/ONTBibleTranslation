@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾAḥyān* / אַחְיָן). The name means “brotherly”. It comes from *ʾāḥ*, the brother.
 
 ## The first son of Shəmīdāʿ
 
-ʾAḥyān is the first of the four sons of [[Shemidaʿ|Shəmīdāʿ]] (*1 Chronicles* 7:19). Shəmīdāʿ's family is part of the tribe of Mənashshèh. It received its share when the land was divided, west of the Yařdén (*Joshua* 17:2). He is the only one in the Bible to bear this name.
+ʾAḥyān is the first of the four sons of [[Shemidaʿ|Shəmīdāʿ]] (*1 Chronicles* 7:19). [[Shemidaʿ|Shəmīdāʿ]]'s family is part of the tribe of [[Menashsheh|Mənashshèh]]. It received its share when the land was divided, west of the [[Yarden|Yařdén]] (*Joshua* 17:2). He is the only one in the Bible to bear this name.
 
 ## See also
 

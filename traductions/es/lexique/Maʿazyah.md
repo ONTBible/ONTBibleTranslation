@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿazyāh* / מַעַזְיָה). No se sabe exactamente qué significa este nombre. Termina en Yāh, una forma corta de **YHWH**.
 
 ## El último turno de servicio
 
-Bajo Dāwid, los **kohănīm** sirven por turnos, en veinticuatro grupos sorteados. El vigésimo cuarto, el último, se llama Maʿazyāhū, una forma larga del mismo nombre (*1 Crónicas* 24:18).
+Bajo [[Dawid|Dāwid]], los **kohănīm** sirven por turnos, en veinticuatro grupos sorteados. El vigésimo cuarto, el último, se llama [[Maʿazyahu|Maʿazyāhū]], una forma larga del mismo nombre (*1 Crónicas* 24:18).
 
-En el primer regreso de Bāvèl, el decimocuarto jefe de **kohănīm** se llama Maʿadyāh (*Nehemías* 12:5). En la generación siguiente, la familia se llama Mōʿadyāh, y [[Piltay|Piltāy]] la dirige (*Nehemías* 12:17). Se piensa que se trata siempre de Maʿazyāh: una sola letra cambia en el medio, y el lugar en la lista es el mismo. El texto no lo precisa.
+En la primera vuelta de [[Bavel|Bāvèl]], el decimocuarto jefe de **kohănīm** se llama Maʿadyāh (*Nehemías* 12:5). En la generación siguiente, la familia se llama Mōʿadyāh, y la dirige [[Piltay|Piltāy]] (*Nehemías* 12:17). Se piensa que se trata siempre de Maʿazyāh: los tres nombres se escriben casi igual, y el lugar en la lista es el mismo. El texto no lo precisa.
 
 ## Su sello
 

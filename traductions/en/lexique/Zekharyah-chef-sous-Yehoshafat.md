@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. *Yāh* is a short form of **YHWH**.
 
 ## A teaching campaign
 
-Zəkhařyāh is named in the middle of the five **sāřīm**, the leaders whom [[Yehoshafat|Yəhōshāfāt]] sends into the towns of Yəhūdāh (*2 Chronicles* 17:7). The text tells at once what follows. The neighboring kingdoms are afraid of **YHWH**, and none of them makes war on the king (*2 Chronicles* 17:10). This Zəkhařyāh is not the king's son, who has almost the same name and whom his brother will have killed (*2 Chronicles* 21:2-4).
+Zəkhařyāh is named in the middle of the five **sāřīm**, the leaders whom [[Yehoshafat|Yəhōshāfāt]] sends into the towns of [[Yehudah|Yəhūdāh]] (*2 Chronicles* 17:7). The text tells at once what follows. The neighboring kingdoms are afraid of **YHWH**, and none of them makes war on the king (*2 Chronicles* 17:10). This Zəkhařyāh is not the king's son, who has almost the same name and whom his brother will have killed (*2 Chronicles* 21:2-4).
 
 ## The same name
 

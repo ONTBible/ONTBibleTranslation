@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*ʿIvřī* / עִבְרִי) means “Hebrew”. It is the word used for ʾAvřām when a fugitive comes to find him (*Genesis* 14:13).
+(*ʿIvřī* / עִבְרִי) means “Hebrew”. It is the word used for [[ʾAvram|ʾAvřām]] when a fugitive comes to find him (*Genesis* 14:13).
 
 ## A Hebrew named Hebrew
 
-All the people of Yisřāʾél can be called Hebrews, especially by foreigners. Only one man bears this word as his name. ʿIvřī is a man of Léwī, of the family of Məřāřī. He is the last one named in the house of [[Yaʿaziyyahu|Yaʿăziyyāhū]], after [[Shoham]] and [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] (*1 Chronicles* 24:27). He is in the list of the families who draw lots for their service. We do not know why his parents chose this name.
+All the people of [[Yisraʾel|Yisřāʾél]] can be called Hebrews, especially by foreigners. Only one man bears this word as his name. ʿIvřī is a man of [[Lewi|Léwī]], of the family of [[Merari|Məřāřī]]. He is the last one named in the house of [[Yaʿaziyyahu|Yaʿăziyyāhū]], after [[Shoham]] and [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř]] (*1 Chronicles* 24:27). He is in the list of the families who draw lots for their service. We do not know why his parents chose this name.
 
 ## See also
 

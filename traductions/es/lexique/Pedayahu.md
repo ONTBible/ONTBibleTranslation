@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Pədāyāhū* / פְּדָיָהוּ) significa «**YHWH** ha rescatado», como se paga para que alguien quede libre.
 
 ## Padre de Yōʾél
 
-Pədāyāhū es de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Su hijo [[Yoʾel-fils-de-Pedayahu|Yōʾél]] dirige la mitad de esa tribu que vive al occidente del Yařdén, en tiempos de Dāwid (*1 Crónicas* 27:20). Otros hombres tienen casi el mismo nombre, en su forma corta, Pədāyāh. Uno de ellos es el abuelo de un **mèlèkh** de Yəhūdāh, Yəhōyāqīm (*2 Reyes* 23:36). Este es el único cuyo nombre termina en *-yāhū*.
+Pədāyāhū es de la tribu de [[Menashsheh|Mənashshèh]]. Su hijo [[Yoʾel-fils-de-Pedayahu|Yōʾél]] dirige la mitad de esa tribu que vive al occidente del [[Yarden|Yařdén]], en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:20). Otros hombres tienen casi el mismo nombre, en su forma corta, [[Pedayah-pere-de-Zevudah|Pədāyāh]]. Uno de ellos es el abuelo de un **mèlèkh** de [[Yehudah|Yəhūdāh]], [[Yehoyaqim|Yəhōyāqīm]] (*2 Reyes* 23:36). Este es el único cuyo nombre termina en *-yāhū*.
 
 ## Ver también
 

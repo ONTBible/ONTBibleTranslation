@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). The name means “Yāh has promised”, from the verb *ʾāmař*, to say. *Yāh* is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 ʾĂmařyāh is the son of [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]], in the family of the **kohănīm** (*1 Chronicles* 5:37 (6:11)). He is also an ancestor of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 7:3).
 
-The **mèlèkh** Yəhōshāfāt sets up judges in Yəřūshālayim. Over them he puts an “*ʾĂmařyāhū, head **kohén***”, for all the affairs of **YHWH** (*2 Chronicles* 19:11). The period may fit. But this verse does not give the name of his father, and one cannot be sure that it is he.
+The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sets up judges in [[Yerushalayim|Yəřūshālayim]]. Over them he puts an “[[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]]*, head **kohén***”, for all the affairs of **YHWH** (*2 Chronicles* 19:11). The period may fit. But this verse does not give the name of his father, and one cannot be sure that it is he.
 
 ## See also
 

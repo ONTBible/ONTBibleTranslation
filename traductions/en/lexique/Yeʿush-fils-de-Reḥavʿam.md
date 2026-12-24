@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). The name probably means “he comes to help”.
 
 ## The first one named
 
-Yəʿūsh opens the list of the sons of [[Reḥavʿam|Řəḥavʿām]]. His mother is [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], the first wife named (*2 Chronicles* 11:19). So he is perhaps the eldest. Yet he will not become **mèlèkh**. His father prefers ʾĂviyyāh, the son of another wife, and puts him at the head of his brothers so that he may reign (*2 Chronicles* 11:22). The Bible does not say how Yəʿūsh took it.
+Yəʿūsh opens the list of the sons of [[Reḥavʿam|Řəḥavʿām]]. His mother is [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], the first wife named (*2 Chronicles* 11:19). So he is perhaps the eldest. Yet he will not become **mèlèkh**. His father prefers [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], the son of another wife, and puts him at the head of his brothers so that he may reign (*2 Chronicles* 11:22). The Bible does not say how Yəʿūsh took it.
 
 ## See also
 

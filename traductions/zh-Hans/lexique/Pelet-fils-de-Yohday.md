@@ -1,0 +1,44 @@
+# Pèlèt，Yohday 的儿子
+
+## 读音
+
+*PÊ-lêt*——重音在 *PÊ*。
+
+- *t*：要发出来，在词尾也一样。
+
+## **Shém**（名字）
+
+（*Pèlèt* / פֶּלֶט）。这个名字来自一个动词，意思是“逃脱”，或“把人带到安全的地方”。
+
+## 第四个儿子
+
+Pèlèt 是 [[Yohday]] 六个儿子中的一个（*历代志上* 2:47）。名单写下他的名字，就转到下一个了。
+
+另一个 [[Pelet-fils-de-ʿAzmawet|Pèlèt]]，留下的事稍多一点。他属于 [[Binyamin|Binyāmin]] 支派，和 [[Shaʾul-fils-de-Qish|Shāʾūl]] 王同一个支派。可是当 [[Dawid|Dāwid]] 躲避这位王的时候，他却到 [[Tsiqlag|Tsīqəlag]] 投奔了 [[Dawid|Dāwid]]（*历代志上* 12:3）。
+
+## 另见
+
+家人：[[Yohday]]，也许还有 [[Kalev-fils-de-Ḥetsron|Kālév]]。
+
+兄弟：[[Regem|Řègèm]]、[[Yotam-fils-de-Yohday|Yōthām]]、[[Geshan|Géshān]]、[[ʿEfah-fils-de-Yohday|ʿÉfāh]] 和 [[Shaʿaf-fils-de-Yohday|Shaʿaf]]。
+
+## 同名的人
+
+另有三个人也叫这个名字。
+
+- [[Pelet-fils-de-ʿAzmawet|Pèlèt，ʿAzmāwèth 的儿子]]
+- [[Pelet-fils-de-Yonatan|Pèlèth，Yōnāthān 的儿子]]
+- [[Pelet-pere-de-ʾOn|Pèlèth，ʾŌn 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 פֶּלֶט 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6404。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · פֶּלֶט
+
+叫这个名字的不止一个人；编号 6404 是他们共用的。

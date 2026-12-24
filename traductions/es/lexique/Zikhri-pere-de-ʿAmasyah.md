@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי) viene de *zākhař*, acordarse.
 
 ## El único padre nombrado
 
-El libro de las *Crónicas* enumera a los cinco comandantes del ejército de Yəhōshāfāt, **mèlèkh** de Yəhūdāh. De cuatro de ellos no dice de quién son hijos. El tercero es la excepción: es [[ʿAmasyah|ʿĂmasyāh]], «*hijo de Zikhřī*» (*2 Crónicas* 17:16).
+El libro de las *Crónicas* enumera a los cinco comandantes del ejército de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. De cuatro de ellos no dice de quién son hijos. El tercero es la excepción: es [[ʿAmasyah|ʿĂmasyāh]], «*hijo de Zikhřī*» (*2 Crónicas* 17:16).
 
 A Zikhřī solo se lo conoce por esta línea. Una generación más tarde, más o menos, otro jefe de tropa tiene también un padre llamado [[Zikhri-pere-d-ʾElishafat|Zikhřī]] (*2 Crónicas* 23:1). El texto no establece ningún vínculo entre los dos.
 

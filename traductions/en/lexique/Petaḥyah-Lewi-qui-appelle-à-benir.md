@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pəthaḥyāh* / פְּתַחְיָה) means “Yāh has opened”, from *pāthaḥ*, to open. Yāh is a short form of **YHWH**.
 
 ## The last of the eight
 
-The people are fasting and have just confessed their faults. Eight Ləwiyyim invite them to stand up and to bless the **shém** of God, his name, full of **kāvōd**. Pəthaḥyāh is the eighth (*Nehemiah* 9:5).
+The people are fasting and have just confessed their faults. Eight [[Lewi|Ləwiyyim]] invite them to stand up and to bless the **shém** of God, his name, full of **kāvōd**. Pəthaḥyāh is the eighth (*Nehemiah* 9:5).
 
-Shortly before, in the time of ʿÈzřāʾ, a Léwī named [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] had married a foreign woman (*Ezra* 10:23). On the day of the fast, the people present had in fact separated from the foreigners (*Nehemiah* 9:2). It may be the same man. The text does not say so.
+Shortly before, in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a [[Lewi|Léwī]] named [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] had married a foreign woman (*Ezra* 10:23). On the day of the fast, the people present had in fact separated from the foreigners (*Nehemiah* 9:2). It may be the same man. The text does not say so.
 
 ## The same name
 

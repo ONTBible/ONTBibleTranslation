@@ -7,17 +7,17 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾ* / מִיכָא) is another way of writing Mīkhāh: “who is like **YHWH**?”.
 
 ## A tithe of the tithe
 
-Mīkhāʾ is the ninth of the seventeen Ləwiyyim who seal the people's pledge. [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] follows him (*Nehemiah* 10:12 (10:11)).
+Mīkhāʾ is the ninth of the seventeen [[Lewi|Ləwiyyim]] who seal the people's pledge. [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] follows him (*Nehemiah* 10:12 (10:11)).
 
-One of the promises concerns them directly. Everyone will give the Ləwiyyim a tenth of what his land produces. They, in their turn, will bring a tenth of that tenth to the storerooms of the temple (*Nehemiah* 10:38-39 (10:37-38)).
+One of the promises concerns them directly. Everyone will give the [[Lewi|Ləwiyyim]] a tenth of what his land produces. They, in their turn, will bring a tenth of that tenth to the storerooms of the temple (*Nehemiah* 10:38-39 (10:37-38)).
 
-[[Mikhaʾ-fils-de-Zikhri|Another Mīkhāʾ]], also a man of Léwī, is the ancestor of a singer (*Nehemiah* 11:17).
+[[Mikhaʾ-fils-de-Zikhri|Another Mīkhāʾ]], also a man of [[Lewi|Léwī]], is the ancestor of a singer (*Nehemiah* 11:17).
 
 ## The same name
 

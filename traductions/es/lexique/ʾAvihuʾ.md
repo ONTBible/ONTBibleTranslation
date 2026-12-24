@@ -9,7 +9,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 Dos palabras, y una frase: *ʾāvī* (אָבִי), ==mi padre==, y *hūʾ* (הוּא), ==él==. *ʾĂvīhūʾ*: ==él es mi padre==, o ==mi padre es él==.
 
@@ -21,15 +21,15 @@ Es el segundo hijo de [[ʾAhăřon]] y de [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾ�
 
 ## Lo que vio
 
-Suben juntos con Moshèh, ʾAhăřon y setenta ancianos, y el texto dice lo que ven: bajo los pies del **ʾĔlohīm** de Yisřāʾél, ==como una obra de losas de zafiro==, como los **shāmayim** por la claridad. **ʾĔlohīm** no extiende la mano sobre ellos. «*Contemplaron a* **ʾĔlohīm** *y comieron, y bebieron*» (*Éxodo* 24:9-11).
+Suben juntos con [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] y setenta ancianos, y el texto dice lo que ven: bajo los pies del **ʾĔlohīm** de [[Yisraʾel|Yisřāʾél]], ==como una obra de losas de zafiro==, como los **shāmayim** por la claridad. **ʾĔlohīm** no extiende la mano sobre ellos. «*Contemplaron a* **ʾĔlohīm** *y comieron, y bebieron*» (*Éxodo* 24:9-11).
 
 Un hijo que se llama *Él es mi padre* es de los que ==han visto== — y que volvieron a bajar.
 
 ## El fuego
 
-Consagrados **kohănīm**, los dos hermanos acercan ante **YHWH** ==un fuego extraño, que él no les había ordenado==. Un fuego sale de delante de **YHWH** y los devora, y mueren ante **YHWH** (*Levítico* 10:1-2). Moshèh transmite entonces a su padre una palabra: «*por los que se me acercan seré puesto aparte*». Y ʾAhăřon calla (*Levítico* 10:3). El texto no dice en qué era extraño el fuego, y la ONT no decide (ver [[Nādāv]]).
+Consagrados **kohănīm**, los dos hermanos acercan ante **YHWH** ==un fuego extraño, que él no les había ordenado==. Un fuego sale de delante de **YHWH** y los devora, y mueren ante **YHWH** (*Levítico* 10:1-2). [[Mosheh|Moshèh]] transmite entonces a su padre una palabra: «*por los que se me acercan seré puesto aparte*». Y [[ʾAharon|ʾAhăřon]] calla (*Levítico* 10:3). El texto no dice en qué era extraño el fuego, y la ONT no decide (ver [[Nādāv]]).
 
-==No tenían hijos== (*Números* 3:4). El cargo pasa a sus hermanos, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y ʾĪthāmāř. Y la ley del día en que se entra en el lugar más puesto aparte se abre con la muerte de ellos: «*después de la muerte de los dos hijos de ʾAhăřon, cuando se acercaron ante* **YHWH** *y murieron*» (*Levítico* 16:1).
+==No tenían hijos== (*Números* 3:4). El cargo pasa a sus hermanos, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y [[ʾItamar|ʾĪthāmāř]]. Y la ley del día en que se entra en el lugar más puesto aparte se abre con la muerte de ellos: «*después de la muerte de los dos hijos de [[ʾAharon|ʾAhăřon]], cuando se acercaron ante* **YHWH** *y murieron*» (*Levítico* 16:1).
 
 ## Ver también
 

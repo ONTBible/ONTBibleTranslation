@@ -6,23 +6,23 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Pīkhol* / פִּיכֹל). No se sabe qué significa este nombre.
 
 ## Al lado de su mèlèkh
 
-Pīkhol es el **sař** del ejército, su jefe, al servicio de [[ʾAvimelekh|ʾĂvīmèlèkh]], **mèlèkh** de Gəřāř. Cada vez que lo vemos, acompaña a su señor.
+Pīkhol es el **sař** del ejército, su jefe, al servicio de [[ʾAvimelekh|ʾĂvīmèlèkh]], **mèlèkh** de [[Gerar|Gəřāř]]. Cada vez que lo vemos, acompaña a su señor.
 
-La primera vez, van a ver a [[ʾAvraham|ʾAvřāhām]]. **ʾĔlohīm** está «*contigo en todo lo que haces*», le dicen (*Génesis* 21:22). Quieren un juramento de lealtad. Una **bəřīth**, un compromiso, se concluye en Bəʾéř Shèvaʿ. Luego Pīkhol y su **mèlèkh** vuelven al país de los Pəlishtīm (*Génesis* 21:32).
+La primera vez, van a ver a [[ʾAvraham|ʾAvřāhām]]. **ʾĔlohīm** está «*contigo en todo lo que haces*», le dicen (*Génesis* 21:22). Quieren un juramento de lealtad. Una **bəřīth**, un compromiso, se concluye en [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]. Luego Pīkhol y su **mèlèkh** vuelven al país de los [[Pelishtim|Pəlishtīm]] (*Génesis* 21:32).
 
 ## La misma visita, en casa del hijo
 
-ʾAvřāhām ha muerto. Su hijo [[Yitsḥaq|Yitsḥāq]] vive a su vez en Bəʾéř Shèvaʿ. ʾĂvīmèlèkh llega allí con ʾĂḥuzzath, su compañero, y «*Pīkhol, **sař** de su ejército*» (*Génesis* 26:26).
+[[ʾAvraham|ʾAvřāhām]] ha muerto. Su hijo [[Yitsḥaq|Yitsḥāq]] vive a su vez en [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]. [[ʾAvimelekh|ʾĂvīmèlèkh]] llega allí con [[ʾAḥuzzat|ʾĂḥuzzath]], su compañero, y «*Pīkhol, **sař** de su ejército*» (*Génesis* 26:26).
 
-Yitsḥāq se extraña: esa gente lo echó, ¿a qué vienen? Piden lo mismo que en otro tiempo a su padre, una **bəřīth**. Yitsḥāq les sirve una comida, y se separan en **shālōm** al día siguiente.
+[[Yitsḥaq|Yitsḥāq]] se extraña: esa gente lo echó, ¿a qué vienen? Piden lo mismo que en otro tiempo a su padre, una **bəřīth**. [[Yitsḥaq|Yitsḥāq]] les sirve una comida, y se separan en **shālōm** al día siguiente.
 
-¿Es el mismo Pīkhol que en tiempos de ʾAvřāhām, u otro jefe del mismo nombre? El texto no lo decide.
+¿Es el mismo Pīkhol que en tiempos de [[ʾAvraham|ʾAvřāhām]], u otro jefe del mismo nombre? El texto no lo decide.
 
 ## Cómo lo sabemos
 

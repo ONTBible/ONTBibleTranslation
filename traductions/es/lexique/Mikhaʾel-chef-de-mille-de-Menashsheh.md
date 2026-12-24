@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) es una pregunta: «¿Quién es como **ʾÉl**?» **ʾÉl** es un nombre de Dios.
 
 ## Contra la banda
 
-Mīkhāʾél manda a mil hombres de la tribu de Mənashshèh. Se une a [[Dawid|Dāwid]], que vuelve a Tsīqəlag (*1 Crónicas* 12:21 (12:20)). Llega a tiempo. Él y sus seis compañeros ayudan a Dāwid «*contra la banda*» (*1 Crónicas* 12:22 (12:21)). Se trata probablemente de los saqueadores ʿĂmāléqī. Acaban de quemar Tsīqəlag y de llevarse a las mujeres y a los niños (*1 Samuel* 30:1-2). Después de eso, los siete jefes se convierten en **sāřīm**, jefes, en el ejército de Dāwid.
+Mīkhāʾél manda a mil hombres de la tribu de [[Menashsheh|Mənashshèh]]. Se une a [[Dawid|Dāwid]], que vuelve a [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:21 (12:20)). Llega a tiempo. Él y sus seis compañeros ayudan a [[Dawid|Dāwid]] «*contra la banda*» (*1 Crónicas* 12:22 (12:21)). Se trata probablemente de los saqueadores [[ʿAmaleq|ʿĂmāléqī]]. Acaban de quemar [[Tsiqlag|Tsīqəlag]] y de llevarse a las mujeres y a los niños (*1 Samuel* 30:1-2). Después de eso, los siete jefes se convierten en **sāřīm**, jefes, en el ejército de [[Dawid|Dāwid]].
 
 ## El mismo nombre
 

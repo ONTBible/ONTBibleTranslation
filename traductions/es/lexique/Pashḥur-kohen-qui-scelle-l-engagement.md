@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). No se sabe qué significa este nombre.
 
@@ -17,7 +17,7 @@
 
 Pashḥūř es el cuarto de los **kohănīm** que sellan el compromiso del pueblo (*Nehemías* 10:4 (10:3)). Un sello vale como una firma.
 
-En la primera vuelta de Bāvèl, habían regresado cuatro familias de **kohănīm**. Una de ellas, «*los hijos de Pashḥūř*», contaba 1 247 hombres (*Nehemías* 7:41). El hombre del documento la representa probablemente, ya sea que lleve él mismo ese nombre o que firme por ella. Antes del exilio, otro [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], **kohén** también él, había hecho golpear y encerrar a Yiřməyāhū (*Jeremías* 20:2).
+En la primera vuelta de [[Bavel|Bāvèl]], habían regresado cuatro familias de **kohănīm**. Una de ellas, «*los hijos de Pashḥūř*», contaba 1 247 hombres (*Nehemías* 7:41). El hombre del documento la representa probablemente, ya sea que lleve él mismo ese nombre o que firme por ella. Antes del exilio, otro [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], **kohén** también él, había hecho golpear y encerrar a [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 20:2).
 
 ## El mismo nombre
 

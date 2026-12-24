@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥasbay* / אֲחַסְבַּי). We do not know what this name means.
 
 ## Come from Maʿăkhāh
 
-ʾĂḥasbay is named once, as the father of [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]], one of Dāwid's Thirty. The verse adds “*son of the Maʿăkhāthī*” (*2 Samuel* 23:34).
+ʾĂḥasbay is named once, as the father of [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]], one of [[Dawid|Dāwid]]'s Thirty. The verse adds “*son of the [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*” (*2 Samuel* 23:34).
 
-This surname means “from Maʿăkhāh”. There was a small kingdom of that name in the north of the land. Its king had sent a thousand men against Dāwid (*2 Samuel* 10:6). But a town of Yisřāʾél was also called ʾĀvél Béth Maʿăkhāh. We do not know where the family came from.
+This byname means “from [[Maʿakhah-royaume-arameen|Maʿăkhāh]]”. There was a small kingdom of that name in the north of the land. Its king had sent a thousand men against [[Dawid|Dāwid]] (*2 Samuel* 10:6). But a town of [[Yisraʾel|Yisřāʾél]] was also called [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. We do not know where the family came from.
 
 ## See also
 

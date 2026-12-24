@@ -10,13 +10,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullèmèth* / מְשֻׁלֶּמֶת). Es la forma femenina de Məshullām, un nombre muy común. No se sabe con exactitud qué significa.
 
 ## Madre en la corte de Yəřūshālayim
 
-Məshullèmèth es la **ʾishshāh** de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], el **mèlèkh** que reinó más tiempo sobre Yəhūdāh. Viene de Yotvāh. Su hijo [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] reina a los veintidós años (*2 Reyes* 21:19).
+Məshullèmèth es la **ʾishshāh** de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], el **mèlèkh** que reinó más tiempo sobre [[Yehudah|Yəhūdāh]]. Viene de [[Yotvah|Yotvāh]]. Su hijo [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] reina a los veintidós años (*2 Reyes* 21:19).
 
 Dos años más tarde lo asesinan en su casa. El texto no dice si Məshullèmèth vivía todavía. *2 Crónicas* 33:21, que cuenta el mismo reinado, no da su nombre.
 

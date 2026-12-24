@@ -9,7 +9,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāhū* / עֹבַדְיָהוּ). The name means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
 
@@ -21,15 +21,15 @@ He takes a hundred of them and hides them in caves, fifty at a time. He brings t
 
 ## A meeting on the road
 
-It has not rained for a long time. ʾAḥʾāv and he divide the land between them to look for grass and save the horses. Each sets out alone, in his own direction.
+It has not rained for a long time. [[ʾAḥʾav|ʾAḥʾāv]] and he divide the land between them to look for grass and save the horses. Each sets out alone, in his own direction.
 
-On his road, ʿOvadyāhū comes upon [[ʾEliyyahu|ʾÉliyyāhū]], for whom the **mèlèkh** is having people search everywhere. He throws himself face down on the ground: “*Is it really you, my master ʾÉliyyāhū?*” (*1 Kings* 18:7).
+On his road, ʿOvadyāhū comes upon [[ʾEliyyahu|ʾÉliyyāhū]], for whom the **mèlèkh** is having people search everywhere. He throws himself face down on the ground: “*Is it really you, my master [[ʾEliyyahu|ʾÉliyyāhū]]?*” (*1 Kings* 18:7).
 
 ## “He will kill me”
 
-The **nāvīʾ** asks him to go and announce him to ʾAḥʾāv. ʿOvadyāhū takes fright. If I leave you, he says, the **řūaḥ** of **YHWH**, his breath, will carry you I do not know where. ʾAḥʾāv will not find you, and “*he will kill me*” (*1 Kings* 18:12).
+The **nāvīʾ** asks him to go and announce him to [[ʾAḥʾav|ʾAḥʾāv]]. ʿOvadyāhū takes fright. If I leave you, he says, the **řūaḥ** of **YHWH**, his breath, will carry you I do not know where. [[ʾAḥʾav|ʾAḥʾāv]] will not find you, and “*he will kill me*” (*1 Kings* 18:12).
 
-ʾÉliyyāhū swears to him that he will show himself that very day. So ʿOvadyāhū goes to tell the **mèlèkh** (*1 Kings* 18:16). The story does not speak of him again.
+[[ʾEliyyahu|ʾÉliyyāhū]] swears to him that he will show himself that very day. So ʿOvadyāhū goes to tell the **mèlèkh** (*1 Kings* 18:16). The story does not speak of him again.
 
 ## The same name
 

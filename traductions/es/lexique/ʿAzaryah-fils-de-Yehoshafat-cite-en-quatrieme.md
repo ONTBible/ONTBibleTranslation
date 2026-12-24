@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה) significa «**YHWH** ha ayudado». En el versículo está escrito en su forma larga, ʿĂzařyāhū.
 

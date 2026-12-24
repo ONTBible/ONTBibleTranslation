@@ -8,15 +8,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
-(*Sařʾètsèř* / שַׂרְאֶצֶר). We do not know what this name means. It comes from the language of ʾAshshūř.
+(*Sařʾètsèř* / שַׂרְאֶצֶר). We do not know what this name means. It comes from the language of [[ʾAssur|ʾAshshūř]].
 
 ## The other murderer
 
 Sařʾètsèř is named second, after his brother [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]]. Together, they kill their father [[Sanḥeriv|Sanḥéřīv]] while he is bowing down before his god (*2 Kings* 19:37).
 
-Then they escape to the land of ʾĂřāřāt, in the north. *2 Kings* says only their two names. *Isaiah* 37:38 makes clear what they are to him: “*his sons*”. The text gives neither the reason for the murder, nor what became of them.
+Then they escape to the land of [[ʾArarat|ʾĂřāřāt]], in the north. *2 Kings* says only their two names. *Isaiah* 37:38 makes clear what they are to him: “*his sons*”. The text gives neither the reason for the murder, nor what became of them.
 
 ## See also
 

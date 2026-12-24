@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yoḥāʾ* / יֹחָא). We do not know what this name means.
 
 ## The Tītsī
 
-Yoḥāʾ comes second, after his brother [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. So he is probably the younger of the two. It is to him that the verse attaches the family's surname: “*the Tītsī*” (*1 Chronicles* 11:45).
+Yoḥāʾ comes second, after his brother [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. So he is probably the younger of the two. It is to him that the verse attaches the family's byname: “*the Tītsī*” (*1 Chronicles* 11:45).
 
-Tītsī refers to a place or a clan. We read it only once, and we do not know where to put it on a map. There are several pairs of brothers in this list who set out together to join Dāwid: war was also a family affair.
+Tītsī refers to a place or a clan. We read it only once, and we do not know where to put it on a map. There are several pairs of brothers in this list who set out together to join [[Dawid|Dāwid]]: war was also a family affair.
 
 ## See also
 

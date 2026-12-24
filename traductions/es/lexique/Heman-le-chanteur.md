@@ -7,25 +7,25 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Hémān* / הֵימָן). El nombre significa «fiel». Es de la familia de la palabra *ʾāmén*.
 
 ## El nieto de Shəmūʾél
 
-Hémān es de la tribu de Léwī. Su padre se llama [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], y su abuelo es [[Shemuʾel|Shəmūʾél]], el **nāvīʾ** (*1 Crónicas* 6:18 (6:33)). Yōʾél había acabado mal: juez en Bəʾéř Shèvaʿ, aceptaba dinero para torcer sus juicios (*1 Samuel* 8:2-3).
+Hémān es de la tribu de [[Lewi|Léwī]]. Su padre se llama [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], y su abuelo es [[Shemuʾel|Shəmūʾél]], el **nāvīʾ** (*1 Crónicas* 6:18 (6:33)). [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] había acabado mal: juez en [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], aceptaba dinero para torcer sus juicios (*1 Samuel* 8:2-3).
 
-Un antepasado más lejano es Qořaḥ, tragado por la tierra por haberse levantado contra Moshèh. El libro remonta así más de veinte nombres, de Hémān hasta Yisřāʾél, el padre de las doce tribus.
+Un antepasado más lejano es [[Qoraḥ|Qořaḥ]], tragado por la tierra por haberse levantado contra [[Mosheh|Moshèh]]. El libro remonta así más de veinte nombres, de Hémān hasta [[Yisraʾel|Yisřāʾél]], el padre de las doce tribus.
 
 ## Címbalos de bronce
 
-[[Dawid|Dāwid]] quiere traer el arca a Yəřūshālayim con música y alegría. Los Ləwiyyim eligen a tres hombres para dirigir a los cantores: Hémān, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y ʾÉthān. Los tres hacen sonar címbalos de bronce (*1 Crónicas* 15:17-19).
+[[Dawid|Dāwid]] quiere traer el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]] con música y alegría. Los [[Lewi|Ləwiyyim]] eligen a tres hombres para dirigir a los cantores: Hémān, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y [[ʾEtan-fils-de-Qishi|ʾÉthān]]. Los tres hacen sonar címbalos de bronce (*1 Crónicas* 15:17-19).
 
-Una vez el arca en su lugar, cada uno tiene su puesto. A Hémān se lo nombra el primero. ʾĀsāf está de pie a su derecha, y ʾÉthān a la izquierda (*1 Crónicas* 6:24 (6:39); *1 Crónicas* 6:29 (6:44)).
+Una vez el arca en su lugar, cada uno tiene su puesto. A Hémān se lo nombra el primero. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] está de pie a su derecha, y [[ʾEtan-fils-de-Qishi|ʾÉthān]] a la izquierda (*1 Crónicas* 6:24 (6:39); *1 Crónicas* 6:29 (6:44)).
 
 ## En Givʿōn
 
-El arca está en Yəřūshālayim, pero el altar de las ofrendas se quedó en Givʿōn, en una altura. Hémān sirve allí con [[Yedutun|Yədūthūn]]. Hay trompetas, címbalos, instrumentos para los cantos de **ʾĔlohīm**. Su trabajo cabe en una frase: alabar a **YHWH**, «*porque su **ḥèsèd** es para **ʿōlām***» (*1 Crónicas* 16:41-42). Su fidelidad no tiene un fin que se pueda ver.
+El arca está en [[Yerushalayim|Yəřūshālayim]], pero el altar de las ofrendas se quedó en [[Givʿon|Givʿōn]], en una altura. Hémān sirve allí con [[Yedutun|Yədūthūn]]. Hay trompetas, címbalos, instrumentos para los cantos de **ʾĔlohīm**. Su trabajo cabe en una frase: alabar a **YHWH**, «*porque su **ḥèsèd** es para **ʿōlām***» (*1 Crónicas* 16:41-42). Su fidelidad no tiene un fin que se pueda ver.
 
 ## Catorce hijos y tres hijas
 
@@ -35,13 +35,13 @@ Hémān no solo canta. Lo llaman *ḥozéh* del **mèlèkh**: un vidente, alguie
 
 ## El día de la nube
 
-Cuando el templo de Shəlomoh está listo, los cantores están allí, Hémān con ellos, sus hijos y sus parientes. Llevan lino fino. Están de pie al oriente del altar. Ciento veinte **kohănīm** soplan trompetas. Todos acaban por hacer oír una sola voz, y la casa se llena de una nube (*2 Crónicas* 5:12-13).
+Cuando el templo de [[Shelomoh|Shəlomoh]] está listo, los cantores están allí, Hémān con ellos, sus hijos y sus parientes. Llevan lino fino. Están de pie al oriente del altar. Ciento veinte **kohănīm** soplan trompetas. Todos acaban por hacer oír una sola voz, y la casa se llena de una nube (*2 Crónicas* 5:12-13).
 
-Casi tres siglos más tarde, dos de sus descendientes ayudan a purificar ese templo, bajo el **mèlèkh** Ḥizqiyyāhū (*2 Crónicas* 29:14). Todavía bajo Yoʾshiyyāhū, los cantores ocupan su lugar como Hémān y los otros lo habían ordenado (*2 Crónicas* 35:15).
+Casi tres siglos más tarde, dos de sus descendientes ayudan a purificar ese templo, bajo el **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Crónicas* 29:14). Todavía bajo [[Yoʾshiyyahu|Yoʾshiyyāhū]], los cantores ocupan su lugar como Hémān y los otros lo habían ordenado (*2 Crónicas* 35:15).
 
 ## ¿Y el salmo 88?
 
-Este salmo se atribuye a «*Hémān el ʾÈzřāḥī*» (*Salmos* 88:1). Su título habla también de los hijos de Qořaḥ, la familia del cantor. Pero la palabra *ʾÈzřāḥī* hace pensar más bien en [[Heman-fils-de-Maḥol|otro Hémān]], un sabio con quien se compara a Shəlomoh. No se sabe a cuál de los dos se nombra ahí.
+Este salmo se atribuye a «*Hémān el [[ʾEzraḥi|ʾÈzřāḥī]]*» (*Salmos* 88:1). Su título habla también de los hijos de [[Qoraḥ|Qořaḥ]], la familia del cantor. Pero la palabra [[ʾEzraḥi|ʾÈzřāḥī]] hace pensar más bien en [[Heman-fils-de-Maḥol|otro Hémān]], un sabio con quien se compara a [[Shelomoh|Shəlomoh]]. No se sabe a cuál de los dos se nombra ahí.
 
 ## Ver también
 

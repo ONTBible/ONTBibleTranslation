@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי). El nombre está vinculado al verbo *zākhař*, «acordarse».
 
 ## El último nombre antes de la conclusión
 
-Zikhřī es el sexto y último hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Crónicas* 8:27). Después de él, la lista se detiene para decir dónde viven todas estas familias de Binyāmin: «*esos habitaron en Yəřūshālayim*» (*1 Crónicas* 8:28). Luego cambia de ciudad y pasa a Givʿōn. Otros dos Zikhřī son nombrados antes que él en el capítulo, [[Zikhri-fils-de-Shimʿi|un hijo de Shimʿī]] y [[Zikhri-fils-de-Shashaq|un hijo de Shāshāq]].
+Zikhřī es el sexto y último hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Crónicas* 8:27). Después de él, la lista se detiene para decir dónde viven todas estas familias de [[Binyamin|Binyāmin]]: «*esos habitaron en [[Yerushalayim|Yəřūshālayim]]*» (*1 Crónicas* 8:28). Luego cambia de ciudad y pasa a [[Givʿon|Givʿōn]]. Otros dos Zikhřī son nombrados antes que él en el capítulo, [[Zikhri-fils-de-Shimʿi|un hijo de Shimʿī]] y [[Zikhri-fils-de-Shashaq|un hijo de Shāshāq]].
 
 ## Ver también
 

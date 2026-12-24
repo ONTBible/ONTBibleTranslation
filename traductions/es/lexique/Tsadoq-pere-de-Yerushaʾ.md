@@ -7,15 +7,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Tsādōq* / צָדוֹק). El nombre significa «justo», el que es recto.
 
 ## El suegro de un rey
 
-Tsādōq tiene una hija, [[Yerushaʾ|Yəřūshāʾ]]. Ella se casa con el **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], y el hijo de ambos, [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], reina dieciséis años en Yəřūshālayim (*2 Reyes* 15:33; *2 Crónicas* 27:1).
+Tsādōq tiene una hija, [[Yerushaʾ|Yəřūshāʾ]]. Ella se casa con el **mèlèkh** [[ʿUzziyyahu|ʿUzziyyāhū]], y el hijo de ambos, [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], reina dieciséis años en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 15:33; *2 Crónicas* 27:1).
 
-Un **kohén** célebre, en tiempos de Dāwid, se llamaba también Tsādōq, y ese nombre se quedó en su familia. El padre de Yəřūshāʾ quizá venía de ella. El texto no lo dice: da su nombre, sin oficio y sin antepasado.
+Un **kohén** célebre, en tiempos de [[Dawid|Dāwid]], se llamaba también [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], y ese nombre se quedó en su familia. El padre de [[Yerushaʾ|Yəřūshāʾ]] quizá venía de ella. El texto no lo dice: da su nombre, sin oficio y sin antepasado.
 
 ## Ver también
 

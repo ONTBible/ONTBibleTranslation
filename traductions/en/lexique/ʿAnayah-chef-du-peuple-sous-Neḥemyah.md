@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂnāyāh* / עֲנָיָה) means “Yāh has answered”, from *ʿānāh*, to answer. Yāh is a short form of **YHWH**.
 
@@ -15,7 +15,7 @@
 
 ʿĂnāyāh is the twenty-ninth of the leaders of the people, after [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemiah* 10:23 (10:22)).
 
-This name appears only twice in the Bible, and only a few weeks apart. On the first day of the seventh month, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|an ʿĂnāyāh]] stands to the right of ʿÈzřāʾ, who reads the *tōřāh* before the whole people (*Nehemiah* 8:4). Then comes the written pledge to follow this *tōřāh*. It is tempting to see the same man there. The text does not say so.
+This name appears only twice in the Bible, and only a few weeks apart. On the first day of the seventh month, [[ʿAnayah-debout-à-droite-de-ʿEzraʾ|an ʿĂnāyāh]] stands to the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], who reads the *tōřāh* before the whole people (*Nehemiah* 8:4). Then comes the written pledge to follow this *tōřāh*. It is tempting to see the same man there. The text does not say so.
 
 ## The same name
 

@@ -9,19 +9,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʿOkhřān* / עׇכְרָן). El nombre viene probablemente de *ʿākhař*, enturbiar, como se enturbia un agua al removerla. Significaría «el que enturbia».
 
 ## Un nombre difícil de llevar
 
-El mismo verbo vuelve en una historia del libro de *Josué*. Un hombre, ʿĀkhān, escondió un botín bajo su tienda. Yəhōshuaʿ le reprocha haber enturbiado a todo Yisřāʾél, y el lugar donde muere se llama el valle de ʿĀkhōř, «la turbación» (*Josué* 7:25-26).
+El mismo verbo vuelve en una historia del libro de *Josué*. Un hombre, [[ʿAkhan|ʿĀkhān]], escondió un botín bajo su tienda. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] le reprocha haber enturbiado a todo [[Yisraʾel|Yisřāʾél]], y el lugar donde muere se llama el valle de [[ʿEmeq-ʿAkhor|ʿĀkhōř]], «la turbación» (*Josué* 7:25-26).
 
 Nada explica por qué habían llamado así a ʿOkhřān. Sus padres pensaban quizá en una desgracia del momento, o en otra cosa muy distinta.
 
 ## Padre del jefe de ʾĀshéř
 
-Es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Su hijo [[Pagʿiʾel|Pagʿīʾél]] la representa ante Moshèh (*Números* 1:13). A ʿOkhřān se lo cita siempre con él, cinco veces en total, y nunca por sí mismo.
+Es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Su hijo [[Pagʿiʾel|Pagʿīʾél]] la representa ante [[Mosheh|Moshèh]] (*Números* 1:13). A ʿOkhřān se lo cita siempre con él, cinco veces en total, y nunca por sí mismo.
 
 ## Ver también
 

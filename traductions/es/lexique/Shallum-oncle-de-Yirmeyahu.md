@@ -9,15 +9,15 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallum* / שַׁלֻּם) se parece a una palabra hebrea que significa «lo que se devuelve a alguien, lo que se le debe». No es seguro.
 
 ## La familia de ʿĂnāthōth
 
-«*He aquí que Ḥănamʾél, hijo de tu tío Shallum, viene hacia ti*» (*Jeremías* 32:7). Así anuncia **YHWH** una visita a [[Yirmeyahu|Yiřməyāhū]]. Shallum es, pues, hermano de su padre Ḥilqiyyāhū.
+«*He aquí que [[Ḥanamʾel|Ḥănamʾél]], hijo de tu tío Shallum, viene hacia ti*» (*Jeremías* 32:7). Así anuncia **YHWH** una visita a [[Yirmeyahu|Yiřməyāhū]]. Shallum es, pues, hermano de su padre [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]].
 
-Su hijo [[Ḥanamʾel|Ḥănamʾél]] viene a vender un campo en ʿĂnāthōth. No se habla de un reparto con Shallum. Quizá ya estaba muerto.
+Su hijo [[Ḥanamʾel|Ḥănamʾél]] viene a vender un campo en [[ʿAnatot|ʿĂnāthōth]]. No se habla de un reparto con Shallum. Quizá ya estaba muerto.
 
 ## Ver también
 

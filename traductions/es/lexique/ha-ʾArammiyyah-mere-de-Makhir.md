@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*ʾĂřammī* / אֲרַמִּי) significa «del pueblo de ʾĂřām». Para una mujer, se dice *ʾĂřammiyyāh*. La Biblia no da el nombre propio de esta.
+(*ʾĂřammī* / אֲרַמִּי) significa «del pueblo de [[ʾAram|ʾĂřām]]». Para una mujer, se dice [[ʾAram|ʾĂřammiyyāh]]. La Biblia no da el nombre propio de esta.
 
 ## Una extranjera en el origen de una tribu
 
-[[Menashsheh-fils-de-Yosef|Mənashshèh]] es el hijo primogénito de Yōséf. Tiene una concubina, una esposa de segundo rango. Ella viene de ʾĂřām, al septentrión.
+[[Menashsheh-fils-de-Yosef|Mənashshèh]] es el hijo primogénito de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Tiene una concubina, una esposa de segundo rango. Ella viene de [[ʾAram|ʾĂřām]], al septentrión.
 
-Trae al mundo a [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], luego a «*Mākhīř, padre de Gilʿād*» (*1 Crónicas* 7:14). ==La gente de Gilʿād desciende, pues, de una extranjera cuyo nombre se ignora.== Es a Mākhīř a quien Moshèh da esa región, al otro lado del Yařdén (*Números* 32:40).
+Trae al mundo a [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], luego a «[[Makhir-fils-de-Menashsheh|Mākhīř]]*, padre de [[Gilʿad-fils-de-Makhir|Gilʿād]]*» (*1 Crónicas* 7:14). ==La gente de [[Gilʿad|Gilʿād]] desciende, pues, de una extranjera cuyo nombre se ignora.== Es a [[Makhir-fils-de-Menashsheh|Mākhīř]] a quien [[Mosheh|Moshèh]] da esa región, al otro lado del [[Yarden|Yařdén]] (*Números* 32:40).
 
 ## Ver también
 

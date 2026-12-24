@@ -10,15 +10,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
-(*Malkath Shəvāʾ* / מַלְכַּת־שְׁבָא), “the **malkāh** of Shəvāʾ”: the queen of that country. The Bible never gives her own name. It always calls her this way.
+(*Malkath Shəvāʾ* / מַלְכַּת־שְׁבָא), “the **malkāh** of [[Shevaʾ|Shəvāʾ]]”: the queen of that country. The Bible never gives her own name. It always calls her this way.
 
 ## Riddles for a mèlèkh
 
 The fame of [[Shelomoh|Shəlomoh]] has reached her in her own land. She does not quite believe it. So she decides to go and see, and to “*put him to the test with riddles*” (*1 Kings* 10:1).
 
-She enters Yəřūshālayim with a very large following. Her camels carry spices, a great deal of gold and precious stones. She goes to the **mèlèkh** and tells him “*everything that was on her **lév***”, everything that occupied her thoughts (*1 Kings* 10:2). He answers every question. Nothing remains hidden from him.
+She enters [[Yerushalayim|Yəřūshālayim]] with a very large following. Her camels carry spices, a great deal of gold and precious stones. She goes to the **mèlèkh** and tells him “*everything that was on her **lév***”, everything that occupied her thoughts (*1 Kings* 10:2). He answers every question. Nothing remains hidden from him.
 
 The riddles themselves are not reported. One would like to know them.
 
@@ -30,19 +30,19 @@ Then she speaks. So it was true, she says, what I had heard in my country. “*I
 
 ## What she says of YHWH
 
-This foreign queen also speaks of **YHWH**. She blesses him for having put Shəlomoh on the throne of Yisřāʾél. She even says why he put him there: “*to do **mishpāt** and **tsədāqāh***”, to judge rightly and act with justice (*1 Kings* 10:9).
+This foreign queen also speaks of **YHWH**. She blesses him for having put [[Shelomoh|Shəlomoh]] on the throne of [[Yisraʾel|Yisřāʾél]]. She even says why he put him there: “*to do **mishpāt** and **tsədāqāh***”, to judge rightly and act with justice (*1 Kings* 10:9).
 
-The text does not say whether she began to serve **YHWH**. She calls him “*your **ʾĔlohīm***”, speaking to Shəlomoh.
+The text does not say whether she began to serve **YHWH**. She calls him “*your **ʾĔlohīm***”, speaking to [[Shelomoh|Shəlomoh]].
 
 ## The gifts and the departure
 
 She offers a hundred and twenty *kikkař* of gold, an enormous weight, several tons. She also gives precious stones and spices. Never again did so much arrive, says the story (*1 Kings* 10:10).
 
-Shəlomoh gives her in return everything she desires and everything she asks for. Then she goes back to her country with her servants (*1 Kings* 10:13). *2 Chronicles* 9 tells of the same visit, almost in the same words.
+[[Shelomoh|Shəlomoh]] gives her in return everything she desires and everything she asks for. Then she goes back to her country with her servants (*1 Kings* 10:13). *2 Chronicles* 9 tells of the same visit, almost in the same words.
 
 ## Yéshūaʿ speaks of her
 
-Many centuries later, Yéshūaʿ holds her up as an example to the people of his time. He calls her the queen of the south. She came from the end of the world to hear the wisdom of Shəlomoh, he says, “*and there is more than Shəlomoh here*” (*Matthew* 12:42; *Luke* 11:31).
+Many centuries later, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] holds her up as an example to the people of his time. He calls her the queen of the south. She came from the end of the world to hear the wisdom of [[Shelomoh|Shəlomoh]], he says, “*and there is more than [[Shelomoh|Shəlomoh]] here*” (*Matthew* 12:42; *Luke* 11:31).
 
 ## How we know this
 

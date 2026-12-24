@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yishmāʿéʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is the name of God in the singular.
 
@@ -16,7 +16,7 @@
 
 Son of [[Yehoḥanan-pere-de-Yishmaʿeʾl|Yəhōḥānān]], Yishmāʿéʾl is an officer: he has a hundred soldiers under his orders. He is the second of the five whom the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] brings “*with him into the **bəřīth***”, the commitment (*2 Chronicles* 23:1).
 
-The affair is dangerous. ʿĂthalyāhū is reigning, and they want to put in her place a hidden child, Yōʾāsh. Yəhōyādāʿ divides the guards into three groups: one at the gates of the Temple, one at the house of the **mèlèkh**, one at another gate (*2 Chronicles* 23:4-5).
+The affair is dangerous. [[ʿAtalyah|ʿĂthalyāhū]] is reigning, and they want to put in her place a hidden child, [[Yoʾash|Yōʾāsh]]. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] divides the guards into three groups: one at the gates of the Temple, one at the house of the **mèlèkh**, one at another gate (*2 Chronicles* 23:4-5).
 
 ## See also
 

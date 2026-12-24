@@ -9,27 +9,27 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). The name probably means “he comes to help”.
 
 ## Born in Kənaʿan
 
-[[ʾEdom|ʿÉsāw]] has three wives. [[ʾOholivamah|ʾOhŏlīvāmāh]] gives him three sons, and Yəʿūsh is the first (*Genesis* 36:5). They are born in Kənaʿan, at the time when ʿÉsāw is still living there.
+[[ʿEsaw|ʿÉsāw]] has three wives. [[ʾOholivamah|ʾOhŏlīvāmāh]] gives him three sons, and Yəʿūsh is the first (*Genesis* 36:5). They are born in [[Kenaʿan|Kənaʿan]], at the time when [[ʿEsaw|ʿÉsāw]] is still living there.
 
-Then the family goes away. ʿÉsāw and his brother Yaʿăqov both have too many animals: “*the land where they were staying could not support them*” (*Genesis* 36:7). ʿÉsāw takes everyone into the mountains of Séʿīř. So Yəʿūsh is among those who leave, at an age the text does not give.
+Then the family goes away. [[ʿEsaw|ʿÉsāw]] and his brother [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] both have too many animals: “*the land where they were staying could not support them*” (*Genesis* 36:7). [[ʿEsaw|ʿÉsāw]] takes everyone into the mountains of [[Seʿir|Séʿīř]]. So Yəʿūsh is among those who leave, at an age the text does not give.
 
 ## A chief, without waiting for his sons
 
-Among his half-brothers ʾĔlīfaz and Řəʿūʾél, the title of *ʾallūf*, clan chief, goes to the children. Among the sons of ʾOhŏlīvāmāh, they bear it themselves: “*the ʾallūf Yəʿūsh, the ʾallūf Yaʿlām, the ʾallūf Qořaḥ*” (*Genesis* 36:18).
+Among his half-brothers [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] and [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], the title of *ʾallūf*, clan chief, goes to the children. Among the sons of [[ʾOholivamah|ʾOhŏlīvāmāh]], they bear it themselves: “*the ʾallūf Yəʿūsh, the ʾallūf [[Yaʿlam|Yaʿlām]], the ʾallūf [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]]*” (*Genesis* 36:18).
 
 ## A name written in two ways
 
-Twice, the Hebrew text writes this name with the letters of *Yəʿīsh*, and a note in the margin asks us to read *Yəʿūsh* (*Genesis* 36:5 and 36:14). *1 Chronicles* 1:35 writes *Yəʿūsh* directly.
+Twice, the Hebrew text writes this name with the letters of [[Yeʿush-fils-de-Bilhan|Yəʿīsh]], and a note in the margin asks us to read *Yəʿūsh* (*Genesis* 36:5 and 36:14). *1 Chronicles* 1:35 writes *Yəʿūsh* directly.
 
 ## See also
 
-Parents: [[ʾEdom|ʿÉsāw]], the father, and [[ʾOholivamah|ʾOhŏlīvāmāh]], the mother.
+Parents: [[ʿEsaw|ʿÉsāw]], the father, and [[ʾOholivamah|ʾOhŏlīvāmāh]], the mother.
 
 Brothers: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yaʿlam|Yaʿlām]] and [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 

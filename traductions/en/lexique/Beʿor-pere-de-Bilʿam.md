@@ -8,25 +8,25 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bəʿōř* / בְּעוֹר). The name comes from a verb that means to burn. It can be heard as “what burns”.
 
 ## Far away, near the river
 
-Bəʿōř is the father of [[Bilʿam|Bilʿām]], the man whom [[Balaq|Bālāq]] sends for to curse Yisřāʾél. The family lives in Pəthōř, on the bank of the great river, in ʾĂřam Nahăřayim (*Numbers* 22:5; *Deuteronomy* 23:5 (23:4)). It is a long journey to Mōʾāv.
+Bəʿōř is the father of [[Bilʿam|Bilʿām]], the man whom [[Balaq|Bālāq]] sends for to curse [[Yisraʾel|Yisřāʾél]]. The family lives in [[Petor|Pəthōř]], on the bank of the great river, in [[ʾAram-Naharayim|ʾĂřam Nahăřayim]] (*Numbers* 22:5; *Deuteronomy* 23:5 (23:4)). It is a long journey to [[Moʾav|Mōʾāv]].
 
 The father never acts in the story. We do not know whether he had the same trade as his son.
 
 ## At the start of the poems
 
-Bilʿām speaks two of his poems by introducing himself. He begins with his own name and his father's: “*Word of Bilʿām, son of Bəʿōř*” (*Numbers* 24:3; 24:15). It is in his son's mouth that Bəʿōř is named with the most honor.
+[[Bilʿam|Bilʿām]] speaks two of his poems by introducing himself. He begins with his own name and his father's: “*Word of [[Bilʿam|Bilʿām]], son of Bəʿōř*” (*Numbers* 24:3; 24:15). It is in his son's mouth that Bəʿōř is named with the most honor.
 
 ## A name that stays attached to the son
 
-Bilʿām dies by the sword, with five **məlākhīm** of Midyān, men who reigned there (*Numbers* 31:8). The book of *Joshua* calls him “*Bilʿām, son of Bəʿōř, the diviner*” (*Joshua* 13:22).
+[[Bilʿam|Bilʿām]] dies by the sword, with five **məlākhīm** of [[Midyan|Midyān]], men who reigned there (*Numbers* 31:8). The book of *Joshua* calls him “[[Bilʿam|Bilʿām]]*, son of Bəʿōř, the diviner*” (*Joshua* 13:22).
 
-Much later, the book of *Micah* asks the people to remember what he had answered Bālāq (*Micah* 6:5). In *2 Peter*, he is cited as a man who loved ill-gotten money (*2 Peter* 2:15).
+Much later, the book of *Micah* asks the people to remember what he had answered [[Balaq|Bālāq]] (*Micah* 6:5). In *2 Peter*, he is cited as a man who loved ill-gotten money (*2 Peter* 2:15).
 
 ## See also
 

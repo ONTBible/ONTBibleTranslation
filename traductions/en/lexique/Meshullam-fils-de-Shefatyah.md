@@ -10,15 +10,15 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means.
 
 ## A family that counts its ancestors
 
-This Məshullām lives in Yəřūshālayim. He is one of the family chiefs of Binyāmin, and in the whole verse, he is the one with the longest string of ancestors: [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], [[Yivniyyah|Yivniyyāh]] (*1 Chronicles* 9:8).
+This Məshullām lives in [[Yerushalayim|Yəřūshālayim]]. He is one of the family chiefs of [[Binyamin|Binyāmin]], and in the whole verse, he is the one with the longest string of ancestors: [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], [[Yivniyyah|Yivniyyāh]] (*1 Chronicles* 9:8).
 
-The verse before named [[Meshullam-fils-de-Hodawyah|another Məshullām]], the father of Sallūʾ. So two neighboring families, in the same tribe, each had their own.
+The verse before named [[Meshullam-fils-de-Hodawyah|another Məshullām]], the father of [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]]. So two neighboring families, in the same tribe, each had their own.
 
 ## See also
 

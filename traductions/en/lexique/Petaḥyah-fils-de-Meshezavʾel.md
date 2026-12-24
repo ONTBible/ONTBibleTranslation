@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pəthaḥyāh* / פְּתַחְיָה) means “Yāh has opened”. *Yāh* is a short form of **YHWH**.
 
 ## The voice of the people before the king
 
-After the return from Bāvèl, there is no longer a king in Yəřūshālayim. The land obeys the **mèlèkh** of Persia, who lives very far away. Pəthaḥyāh is the link. He is “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). “At the hand”, in Hebrew, means at his side, in his service. The text does not say if he lived at the court or in Yəřūshālayim.
+After the return from [[Bavel|Bāvèl]], there is no longer a king in [[Yerushalayim|Yəřūshālayim]]. The land obeys the **mèlèkh** of Persia, who lives very far away. Pəthaḥyāh is the link. He is “*at the hand of the **mèlèkh**, for every matter of the people*” (*Nehemiah* 11:24). “At the hand”, in Hebrew, means at his side, in his service. The text does not say if he lived at the court or in [[Yerushalayim|Yəřūshālayim]].
 
-He is of the tribe of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], through [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
+He is of the tribe of [[Yehudah|Yəhūdāh]], through [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 ## See also
 

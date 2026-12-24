@@ -10,15 +10,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥuzzath* / אֲחֻזַּת). The name means “possession”, what one holds, above all land.
 
 ## The friend of the mèlèkh
 
-Three men come from Gəřāř to [[Yitsḥaq|Yitsḥāq]]: [[ʾAvimelekh|ʾĂvīmèlèkh]], the **mèlèkh**, “*ʾĂḥuzzath, his companion*”, and [[Pikhol|Pīkhol]], the commander of the army (*Genesis* 26:26).
+Three men come from [[Gerar|Gəřāř]] to [[Yitsḥaq|Yitsḥāq]]: [[ʾAvimelekh|ʾĂvīmèlèkh]], the **mèlèkh**, “*ʾĂḥuzzath, his companion*”, and [[Pikhol|Pīkhol]], the commander of the army (*Genesis* 26:26).
 
-Yitsḥāq is wary: these people drove him out. Yet they come to ask for a **bəřīth**, an engagement between them and him. Everyone eats and drinks. In the morning, they swear and go away in **shālōm** (*Genesis* 26:31). At the first visit, in the time of ʾAvřāhām, ʾĂḥuzzath was not named (*Genesis* 21:22).
+[[Yitsḥaq|Yitsḥāq]] is wary: these people drove him out. Yet they come to ask for a **bəřīth**, an engagement between them and him. Everyone eats and drinks. In the morning, they swear and go away in **shālōm** (*Genesis* 26:31). At the first visit, in the time of [[ʾAvraham|ʾAvřāhām]], ʾĂḥuzzath was not named (*Genesis* 21:22).
 
 ## How we know this
 

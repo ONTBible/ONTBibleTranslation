@@ -1,0 +1,43 @@
+# Yōḥāʾ、Bəřiʿāhの息子
+
+## 発音
+
+*yo-ḤA* — *ḤA*を強く発音します。
+
+- *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
+- *ʾ*：文字としては書きますが、ここでは聞こえません。
+
+## **Shém**（名）
+
+(*Yōḥāʾ* / יוֹחָא)。この名の意味は分かっていません。
+
+## 一覧を締めくくる人
+
+Yōḥāʾは、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]の息子九人の最後です。彼の後で、本文はようやく父の名を挙げます。「[[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]*の息子たち*」（*歴代誌上* 8:16）。ですから、前の八人が誰の息子なのかを知るには、Yōḥāʾまで読み進めなければなりません。
+
+この名を持つ人は、ほかに一人だけです。兄弟の[[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]とともに名の挙がる、[[Yoḥaʾ-fils-de-Shimri|Dāwidの戦士]]です（*歴代誌上* 11:45）。
+
+## あわせて読む
+
+家：父[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]。
+
+兄弟：[[ʿArad|ʿĂřād]]、[[ʾAḥyo-fils-de-Beriʿah|ʾAḥyō]]、[[Shashaq|Shāshāq]]、[[Yeremot-fils-de-Beriʿah|Yəřémōth]]、[[Zevadyah-fils-de-Beriʿah|Zəvadyāh]]、[[ʿEder-fils-de-Beriʿah|ʿÈdèř]]、[[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]]、[[Yishpah|Yishpāh]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ、Shimřīの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יוֹחָאの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3109番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · יוֹחָא
+
+この名を持つ人は何人もいます。3109番は、その全員に共通の番号です。

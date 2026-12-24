@@ -7,23 +7,23 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-La gente de Kaftōř (*Kaftořīm* / כַּפְתֹּרִים). Y Kaftōř es ==casi con seguridad Creta==. Los egipcios decían *Keftiu*, los escribas de Mari, junto al Éufrates, *kaptaru*: lenguas muy alejadas conservaron el mismo nombre para la misma isla.
+La gente de Kaftōř (*Kaftořīm* / כַּפְתֹּרִים). Y Kaftōř es ==casi con seguridad Creta==. Los [[Mitsrayim|Mitsřīm]] decían *Keftiu*, los escribas de Mari, junto al Éufrates, *kaptaru*: lenguas muy alejadas conservaron el mismo nombre para la misma isla.
 
-Yiřməyāhū lo sabe: dice «*la isla de Kaftōř*», o su costa, porque la palabra hebrea vale para las dos (*Jeremías* 47:4).
+[[Yirmeyahu|Yiřməyāhū]] lo sabe: dice «*la isla de Kaftōř*», o su costa, porque la palabra hebrea vale para las dos (*Jeremías* 47:4).
 
 ## Los que vienen del mar
 
-Llegan en barco, y no vuelven a irse. La Torá lo cuenta en una línea: unos aldeanos, los ʿAwwīm, vivían hasta [[ʿAzzah|ʿAzzāh]]. «*Los Kaftořīm, salidos de Kaftōř, los destruyeron y se establecieron en su lugar*» (*Deuteronomio* 2:23).
+Llegan en barco, y no vuelven a irse. La *Tōřāh* lo cuenta en una línea: unos aldeanos, los [[ʿAwwim|ʿAwwīm]], vivían hasta [[ʿAzzah|ʿAzzāh]]. «*Los Kaftořīm, salidos de Kaftōř, los destruyeron y se establecieron en su lugar*» (*Deuteronomio* 2:23).
 
-*Amós* les da un nombre más conocido. **YHWH** pregunta allí: «*¿no hice subir a Yisřāʾél del país de [[Mitsřayim]], y a los [[Pelishtim|Pəlishtīm]] de Kaftōř?*» (*Amós* 9:7). La frase debía de doler. ==Cada pueblo tiene su camino, y es el mismo quien los abre todos.==
+*Amós* les da un nombre más conocido. **YHWH** pregunta allí: «*¿no hice subir a [[Yisraʾel|Yisřāʾél]] del país de [[Mitsřayim]], y a los [[Pelishtim|Pəlishtīm]] de Kaftōř?*» (*Amós* 9:7). La frase debía de doler. ==Cada pueblo tiene su camino, y es el mismo quien los abre todos.==
 
 ## Una frase que se resiste
 
 La tabla de las naciones escribe: «*y los [[Kasluḥīm]], de donde salieron los [[Pelishtim|Pəlishtīm]], y los Kaftořīm*» (*Génesis* 10:14). Los [[Pelishtim|Pəlishtīm]] vendrían, pues, de otro pueblo, mientras que *Amós* los hace venir de Kaftōř.
 
-Varias traducciones modernas mueven una palabra para poner a todos de acuerdo. Otros estudiosos conservan el texto y piensan en dos viajes: de Egipto a Creta, y luego de Creta a [[Kenaʿan|Kənaʿan]]. ==La ONT deja la frase como está.==
+Varias traducciones modernas mueven una palabra para poner a todos de acuerdo. Otros estudiosos conservan el texto y piensan en dos viajes: de [[Mitsrayim|Mitsřayim]] a Creta, y luego de Creta a [[Kenaʿan|Kənaʿan]]. ==La ONT deja la frase como está.==
 
 ## Los «Pueblos del Mar»
 

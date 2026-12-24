@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
 ## Guardar lo que se ha apartado
 
-Cerca de las puertas hay cuartos donde se guardan provisiones. Hace falta alguien que los vigile. Məshullām es uno de los seis porteros que montan guardia «*sobre los almacenes de las puertas*» (*Nehemías* 12:25). Se lo nombra entre [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] y [[Talmon|Talmōn]]. En otra lista de porteros, con Talmōn y [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], se encuentra a un tal Shallūm (*1 Crónicas* 9:17). Los dos nombres se parecen, y quizá sea el mismo hombre.
+Cerca de las puertas hay cuartos donde se guardan provisiones. Hace falta alguien que los vigile. Məshullām es uno de los seis porteros que montan guardia «*sobre los almacenes de las puertas*» (*Nehemías* 12:25). Se lo nombra entre [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] y [[Talmon|Talmōn]]. En otra lista de porteros, con [[Talmon|Talmōn]] y [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], se encuentra a un tal [[Shallum-fils-de-Qoreʾ|Shallūm]] (*1 Crónicas* 9:17). Los dos nombres se parecen, y quizá sea el mismo hombre.
 
 ## El mismo nombre
 

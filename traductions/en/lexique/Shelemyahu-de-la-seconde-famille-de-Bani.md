@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contains Yāhū, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is not certain.
 
 ## The long form of the name
 
-Two verses earlier, a man of the same family is called [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Ezra* 10:39). It is the same name, only shorter. This one, with the long form, is the twenty-third of the men of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] who married foreign women (*Ezra* 10:41). The same long form is found before the exile, in the time of Yiřməyāhū (*Jeremiah* 36:14 and 36:26).
+Two verses earlier, a man of the same family is called [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Ezra* 10:39). It is the same name, only shorter. This one, with the long form, is the twenty-third of the men of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] who married foreign women (*Ezra* 10:41). The same long form is found before the exile, in the time of [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 36:14 and 36:26).
 
 ## The same name
 

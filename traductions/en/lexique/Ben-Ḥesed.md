@@ -9,13 +9,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Bèn-Ḥèsèd* / בֶּן־חֶסֶד). The name means “son of Ḥèsèd”. Now **ḥèsèd** is also a common word: faithful goodness toward those to whom one is bound.
+(*Bèn-Ḥèsèd* / בֶּן־חֶסֶד). The name means “son of [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]]”. Now **ḥèsèd** is also a common word: faithful goodness toward those to whom one is bound.
 
 ## The land of Ḥéfèř
 
-Bèn-Ḥèsèd is the third of the twelve stewards of [[Shelomoh|Shəlomoh]]. He is stationed at ʾĂřubbōth. “*To him, Sokhoh and all the land of Ḥéfèř*”, the list says (*1 Kings* 4:10).
+Bèn-Ḥèsèd is the third of the twelve stewards of [[Shelomoh|Shəlomoh]]. He is stationed at [[ʾArubbot|ʾĂřubbōth]]. “*To him, Sokhoh and all the land of [[Ḥefer-ville-de-Kenaʿan|Ḥéfèř]]*”, the list says (*1 Kings* 4:10).
 
 He must find there, one month a year, the food for the house of the **mèlèkh**. The stewards also supply the barley and the straw for the horses (*1 Kings* 5:8 (4:28)).
 

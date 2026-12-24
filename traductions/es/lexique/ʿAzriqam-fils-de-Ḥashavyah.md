@@ -9,13 +9,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʿAzřīqām* / עַזְרִיקָם). Se reconoce en él la palabra *ʿézèř*, «ayuda», y quizá el verbo *qām*, «levantarse». El sentido del conjunto no es seguro.
 
 ## Abuelo del primer hombre de Léwī de la lista
 
-Dos listas dicen quién vive en Yəřūshālayim después del regreso de Bāvèl. Después de los **kohănīm** vienen los Ləwiyyim, que los ayudan en el santuario. El primero es [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], y ʿAzřīqām es su abuelo (*1 Crónicas* 9:14 y *Nehemías* 11:15). Esta vez las dos listas están de acuerdo: Shəmaʿyāh, Ḥashshūv, ʿAzřīqām, Ḥăshavyāh, en el mismo orden. La familia desciende de [[Merari|Məřāřī]], un hijo de Léwī.
+Dos listas dicen quién vive en [[Yerushalayim|Yəřūshālayim]] después del regreso de [[Bavel|Bāvèl]]. Después de los **kohănīm** vienen los [[Lewi|Ləwiyyim]], que los ayudan en el santuario. El primero es [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], y ʿAzřīqām es su abuelo (*1 Crónicas* 9:14 y *Nehemías* 11:15). Esta vez las dos listas están de acuerdo: [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], [[Ḥashshuv-fils-de-ʿAzriqam|Ḥashshūv]], ʿAzřīqām, [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]], en el mismo orden. La familia desciende de [[Merari|Məřāřī]], un hijo de [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## Ver también
 

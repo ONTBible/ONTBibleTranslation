@@ -8,7 +8,7 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) contiene Yāh, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida ofrecida a Dios para darle las gracias. El sentido del conjunto no es seguro.
 

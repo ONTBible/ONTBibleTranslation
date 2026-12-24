@@ -7,7 +7,7 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Diotrefēs* / Διοτρεφής). The name is Greek and means “fed by Zeus”, the greatest god of the Greeks.
 

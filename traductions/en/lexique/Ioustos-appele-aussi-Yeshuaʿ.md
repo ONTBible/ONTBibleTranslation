@@ -7,15 +7,15 @@
 - *oo*: as in “moon”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Ioustos* / Ἰοῦστος). It is a Latin name written the Greek way. It means “just”.
 
 ## Another Yéshūaʿ
 
-“*Yéshūaʿ, the one called Ioustos*” (*Colossians* 4:11): this man has two names, one Hebrew and one Latin. Yéshūaʿ was then a common name in Yisřāʾél. The second name probably kept him from being confused with another.
+“*Yéshūaʿ, the one called Ioustos*” (*Colossians* 4:11): this man has two names, one Hebrew and one Latin. Yéshūaʿ was then a common name in [[Yisraʾel|Yisřāʾél]]. The second name probably kept him from being confused with another.
 
-Shāʾūl is in prison. Among those who bear the **mīlāh**, that is, the men of Yisřāʾél, only three are working with him: Aristarkhos, Markos and Ioustos. He says of them: “*They have been a comfort to me.*” Another [[Ioustos-de-Korintos|Ioustos]] lives in Korinthos, next to the synagogue.
+[[Shaʾul-de-Tarsos|Shāʾūl]] is in prison. Among those who bear the **mīlāh**, that is, the men of [[Yisraʾel|Yisřāʾél]], only three are working with him: [[Aristarkhos]], [[Markos]] and Ioustos. He says of them: “*They have been a comfort to me.*” Another [[Ioustos-de-Korintos|Ioustos]] lives in [[Korinthos]], next to the synagogue.
 
 ## The same name
 

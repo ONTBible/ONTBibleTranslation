@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿAmřām* / עַמְרָם). We do not know for certain what this name means. We may recognize in it *ʿam*, the people, and *řām*, raised high.
 
 ## Like the father of Moshèh
 
-Only one other man has this name in the Bible: [[ʿAmram-fils-de-Qehat|ʿAmřām]], the father of ʾAhăřon and Moshèh (*Exodus* 6:20). Centuries lie between them. This one came back from Bāvèl, or his parents did before him. He took a wife from another people, and he is found in second place in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:34).
+Only one other man has this name in the Bible: [[ʿAmram-fils-de-Qehat|ʿAmřām]], the father of [[ʾAharon|ʾAhăřon]] and [[Mosheh|Moshèh]] (*Exodus* 6:20). Centuries lie between them. This one came back from [[Bavel|Bāvèl]], or his parents did before him. He took a wife from another people, and he is found in second place in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:34).
 
 ## The same name
 

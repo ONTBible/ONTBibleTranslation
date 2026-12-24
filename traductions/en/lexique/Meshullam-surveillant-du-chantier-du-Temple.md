@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם): we do not know exactly what this name means. About twenty men bear it in the Bible.
 
 ## The fourth foreman
 
-Məshullām is a man of Léwī from the branch of [[Qehat|Qəhāth]]. With [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]], he directs the repairs of the Temple under Yoʾshiyyāhū (*2 Chronicles* 34:12). Another [[Meshullam-grand-pere-de-Shafan|Məshullām]] has to do with the same story: he is the grandfather of Shāfān, the scribe who brings the money for the work (*2 Kings* 22:3). Nothing says that the two men are related.
+Məshullām is a man of [[Lewi|Léwī]] from the branch of [[Qehat|Qəhāth]]. With [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]], he directs the repairs of the Temple under [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Chronicles* 34:12). Another [[Meshullam-grand-pere-de-Shafan|Məshullām]] has to do with the same story: he is the grandfather of [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], the scribe who brings the money for the work (*2 Kings* 22:3). Nothing says that the two men are related.
 
 ## The same name
 

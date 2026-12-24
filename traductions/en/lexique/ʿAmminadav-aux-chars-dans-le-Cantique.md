@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīnādāv* / עַמִּינָדָב). The name means “my people is generous”. In this verse, the Hebrew writes it as two words: *ʿammī nādīv*.
 

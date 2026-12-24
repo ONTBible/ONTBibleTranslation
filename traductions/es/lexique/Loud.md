@@ -7,7 +7,7 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Lūd* / לוּד). Lo más frecuente es ver en él a ==los lidios==, un pueblo del occidente de Asia Menor, en la Turquía de hoy. Flavio Josefo ya lo decía en el siglo I. El texto no explica el nombre.
 
@@ -21,11 +21,11 @@ Nadie ha explicado nunca bien por qué. Algunos han buscado, pues, otro Lūd, un
 
 En los demás lugares, Lūd tiene siempre ==un arma en la mano==.
 
-- *Ezequiel* 27:10 — sirve en el ejército de Tsoř, con Pāřas y [[Pūt]]. Esos hombres «*colgaban en ti el escudo y el casco*»: la ciudad llevaba sus armas como un adorno.
+- *Ezequiel* 27:10 — sirve en el ejército de [[Tsor|Tsoř]], con [[Paras|Pāřas]] y [[Pūt]]. Esos hombres «*colgaban en ti el escudo y el casco*»: la ciudad llevaba sus armas como un adorno.
 - *Ezequiel* 30:5 — cae por la espada, con los que sostenían a [[Mitsřayim]].
 - *Isaías* 66:19 — es «*tirador de arco*», entre los pueblos lejanos a los que irán a contar la **kāvōd** de **YHWH**.
 
-Otro pueblo tiene casi el mismo nombre: los [[Loudim|Lūdīm]], hijos de [[Mitsřayim]] (*Génesis* 10:13). La tabla los coloca en otra casa. ==Son dos pueblos.== No siempre se sabe de cuál de ellos hablan los profetas.
+Otro pueblo tiene casi el mismo nombre: los [[Loudim|Lūdīm]], hijos de [[Mitsřayim]] (*Génesis* 10:13). La tabla los coloca en otra casa. ==Son dos pueblos.== No siempre se sabe de cuál de ellos hablan los **nəvīʾīm**.
 
 ## Ver también
 

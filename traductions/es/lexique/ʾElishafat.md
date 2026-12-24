@@ -8,15 +8,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāfāt* / אֱלִישָׁפָט) significa «Dios ha juzgado».
 
 ## El último de los cinco jefes
 
-ʾĔlīshāfāt, hijo de [[Zikhri-pere-d-ʾElishafat|Zikhřī]], manda a cien hombres. Es el quinto oficial que se compromete con el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] para devolver el reino al joven Yōʾāsh (*2 Crónicas* 23:1).
+ʾĔlīshāfāt, hijo de [[Zikhri-pere-d-ʾElishafat|Zikhřī]], manda a cien hombres. Es el quinto oficial que se compromete con el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] para devolver el reino al joven [[Yoʾash|Yōʾāsh]] (*2 Crónicas* 23:1).
 
-El plan tiene éxito. La reina ʿĂthalyāhū llega al Templo, ve al niño coronado y grita que es una conjura. Yəhōyādāʿ da entonces una orden a estos jefes: hacerla salir entre las filas, porque no debe ser matada en la casa de **YHWH** (*2 Crónicas* 23:14). Nadie más lleva el nombre de ʾĔlīshāfāt en la Biblia.
+El plan tiene éxito. La reina [[ʿAtalyah|ʿĂthalyāhū]] llega al Templo, ve al niño coronado y grita que es una conjura. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] da entonces una orden a estos jefes: hacerla salir entre las filas, porque no debe ser matada en la casa de **YHWH** (*2 Crónicas* 23:14). Nadie más lleva el nombre de ʾĔlīshāfāt en la Biblia.
 
 ## Ver también
 

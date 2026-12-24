@@ -6,17 +6,17 @@
 
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Bigway* / בִּגְוַי) quizá significa «feliz». Este sentido no es seguro.
 
 ## Más de dos mil hombres
 
-Pocas familias de las que volvieron de Bāvèl pasan de dos mil hombres. La de Bigway es una de ellas: 2 056 según *Esdras* 2:14, 2 067 según *Nehemías* 7:19. A la cabeza de la misma caravana marcha un [[Bigway-revenu-avec-Zerubbavel|hombre]] que lleva ese nombre (*Esdras* 2:2). Quizá venía de esa familia, pero el libro no lo dice.
+Pocas familias de las que volvieron de [[Bavel|Bāvèl]] pasan de dos mil hombres. La de Bigway es una de ellas: 2 056 según *Esdras* 2:14, 2 067 según *Nehemías* 7:19. A la cabeza de la misma caravana marcha un [[Bigway-revenu-avec-Zerubbavel|hombre]] que lleva ese nombre (*Esdras* 2:2). Quizá venía de esa familia, pero el libro no lo dice.
 
 ## Setenta hombres con ʿÈzřāʾ
 
-Unos hijos de Bigway siguen en Bāvèl cuando ʿÈzřāʾ prepara la segunda partida. Setenta se ponen en camino. [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]] es nombrado el primero. Con el segundo nombre, los copistas dudaron: el texto escribe Zāvūd, y una nota pide leer [[Zakkur-de-la-famille-de-Bigway|Zakkūř]] (*Esdras* 8:14). Es la última familia de esta lista.
+Unos hijos de Bigway siguen en [[Bavel|Bāvèl]] cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] prepara la segunda partida. Setenta se ponen en camino. [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]] es nombrado el primero. Con el segundo nombre, los copistas dudaron: el texto escribe Zāvūd, y una nota pide leer [[Zakkur-de-la-famille-de-Bigway|Zakkūř]] (*Esdras* 8:14). Es la última familia de esta lista.
 
 ## El mismo nombre
 

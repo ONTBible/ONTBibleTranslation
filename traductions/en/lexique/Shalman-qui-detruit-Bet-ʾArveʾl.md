@@ -7,17 +7,17 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Shalman* / שַׁלְמָן). We do not know what this name means.
 
 ## A memory of war
 
-[[Hosheaʿ|Hōshéaʿ]] announces ruin to Yisřāʾél. To make himself understood, he recalls a horror his listeners know: all the fortresses will fall, “*as Shalman destroyed Béth ʾAřvéʾl, on the day of war, when the mother was crushed on top of her children*” (*Hosea* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] announces ruin to [[Yisraʾel|Yisřāʾél]]. To make himself understood, he recalls a horror his listeners know: all the fortresses will fall, “*as Shalman destroyed [[Bet-ʾArveʾl|Béth ʾAřvéʾl]], on the day of war, when the mother was crushed on top of her children*” (*Hosea* 10:14).
 
 ## Who was he?
 
-At the time, it was enough to say his name. Today, no one knows anymore. People have thought of [[Shalmanʾeser|Shalmanʾèsèř]], a **mèlèkh** of ʾAshshūř, under a shortened name. They have also thought of a **mèlèkh** of Mōʾāv called Salamanu. Nor do we know where the city was. ==All that remains is the fear this name caused.==
+At the time, it was enough to say his name. Today, no one knows anymore. People have thought of [[Shalmanʾeser|Shalmanʾèsèř]], a **mèlèkh** of [[ʾAssur|ʾAshshūř]], under a shortened name. They have also thought of a **mèlèkh** of [[Moʾav|Mōʾāv]] called Salamanu. Nor do we know where the city was. ==All that remains is the fear this name caused.==
 
 ## How we know this
 

@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Řāfāʾ* / רָפָא). These are the letters of the verb “to heal”.
 
 ## The fifth
 
-He closes the list of the sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]: “*[[Noḥah-fils-de-Binyamin|Nōḥāh]] the fourth, and Řāfāʾ the fifth*” (*1 Chronicles* 8:2). After him, the text goes on to the children of the eldest, [[Belaʿ-fils-de-Binyamin|Bèlaʿ]].
+He closes the list of the sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]: “[[Noḥah-fils-de-Binyamin|Nōḥāh]] *the fourth, and Řāfāʾ the fifth*” (*1 Chronicles* 8:2). After him, the text goes on to the children of the eldest, [[Belaʿ-fils-de-Binyamin|Bèlaʿ]].
 
 The other lists of the family do not name him (*Genesis* 46:21; *Numbers* 26:38-39). So we know only his name and his rank.
 

@@ -7,15 +7,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Hillél* / הִלֵּל). El nombre significa «él ha alabado», en el sentido de cantar la alabanza de alguien.
 
 ## El padre del juez de los setenta asnillos
 
-A Hillél solo se lo nombra para decir de quién es hijo [[ʿAvdon-fils-de-Hillel|ʿAvdōn]]. El libro lo escribe dos veces: cuando ʿAvdōn empieza a juzgar a Yisřāʾél, y cuando muere (*Jueces* 12:13 y 12:15).
+A Hillél solo se lo nombra para decir de quién es hijo [[ʿAvdon-fils-de-Hillel|ʿAvdōn]]. El libro lo escribe dos veces: cuando [[ʿAvdon-fils-de-Hillel|ʿAvdōn]] empieza a juzgar a [[Yisraʾel|Yisřāʾél]], y cuando muere (*Jueces* 12:13 y 12:15).
 
-La familia es de Piřʿāthōn, una ciudad del país de ʾÈfřayim. Por ʿAvdōn, Hillél tuvo cuarenta nietos. Es todo lo que se sabe de él.
+La familia es de [[Pirʿaton|Piřʿāthōn]], una ciudad del país de [[ʾEfrayim|ʾÈfřayim]]. Por [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], Hillél tuvo cuarenta nietos. Es todo lo que se sabe de él.
 
 ## Ver también
 

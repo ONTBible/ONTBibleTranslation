@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת): we do not know what this name means.
 
 ## One name written, another read
 
-He is the last of the six men of the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] married to foreign women (*Ezra* 10:29). In the Hebrew text, the letters of his name are those of Yəřémōth. But the copyists added a note: it should be read “and Řāmoth”. Only one letter changes, the first: ו in place of י, two small strokes that look alike. ==So we do not know for certain what this man was called.== Two men with the same name are mentioned just before, in the families of [[Yeremot-de-la-famille-de-ʿElam|ʿÉlām]] and of [[Yeremot-de-la-famille-de-Zattuʾ|Zattūʾ]].
+He is the last of the six men of the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] married to foreign women (*Ezra* 10:29). In the Hebrew text, the letters of his name are those of Yəřémōth. But the copyists added a note: it should be read “and Řāmoth”. Only one letter changes, the first: ו in place of י, two small strokes that look alike. ==So we do not know for certain what this man was called.== Two men with the same name are mentioned just before, in the families of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] and of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]].
 
 ## The same name
 

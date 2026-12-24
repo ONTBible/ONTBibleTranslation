@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Miřyām* / מִרְיָם). We do not know what this name means.
 
 ## A daughter, or a son?
 
-[[Miryam-sœur-de-Mosheh|The sister]] of Moshèh is also called Miřyām. She is the one who takes a tambourine and leads the women in dancing after the crossing of the sea (*Exodus* 15:20).
+[[Miryam-sœur-de-Mosheh|The sister]] of [[Mosheh|Moshèh]] is also called [[Miryam-sœur-de-Mosheh|Miřyām]]. She is the one who takes a tambourine and leads the women in dancing after the crossing of the sea (*Exodus* 15:20).
 
-The other Miřyām fits into a few words: “*and she conceived Miřyām, Shammay and Yishbaḥ*” (*1 Chronicles* 4:17). The mother is probably [[Bityah|Bithyāh]], and the father [[Mered|Mèřèd]]. The name makes you think of a girl. But the list does not say so, and some see a boy there.
+The other Miřyām fits into a few words: “*and she conceived Miřyām, [[Shammay-fils-de-Mered|Shammay]] and [[Yishbaḥ]]*” (*1 Chronicles* 4:17). The mother is probably [[Bityah|Bithyāh]], and the father [[Mered|Mèřèd]]. The name makes you think of a girl. But the list does not say so, and some see a boy there.
 
 ## See also
 

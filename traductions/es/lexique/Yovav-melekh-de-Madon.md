@@ -6,15 +6,15 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yōvāv* / יוֹבָב). No se está seguro del sentido de este nombre.
 
 ## Responde a la llamada
 
-Yōvāv reina en Mādōn, una ciudad del septentrión de Kənaʿan. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], el **mèlèkh** de Ḥātsōř, le envía un mensaje para unirse contra Yisřāʾél (*Josué* 11:1). Es el único de los reyes invitados cuyo nombre se da.
+Yōvāv reina en [[Madon|Mādōn]], una ciudad del septentrión de [[Kenaʿan|Kənaʿan]]. [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], el **mèlèkh** de [[Ḥatsor|Ḥātsōř]], le envía un mensaje para unirse contra [[Yisraʾel|Yisřāʾél]] (*Josué* 11:1). Es el único de los reyes invitados cuyo nombre se da.
 
-Acampan juntos junto a las aguas de Méřōm. Yəhōshuaʿ llega de repente y los pone en fuga. Hace cortar los jarretes de los caballos y quemar los carros (*Josué* 11:9). Al **mèlèkh** de Mādōn se lo cuenta entre los reyes vencidos, sin su nombre (*Josué* 12:19).
+Acampan juntos junto a las aguas de [[Merom|Méřōm]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] llega de repente y los pone en fuga. Hace cortar los jarretes de los caballos y quemar los carros (*Josué* 11:9). Al **mèlèkh** de [[Madon|Mādōn]] se lo cuenta entre los reyes vencidos, sin su nombre (*Josué* 12:19).
 
 ## El mismo nombre
 

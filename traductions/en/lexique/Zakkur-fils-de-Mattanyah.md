@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *kk*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zakkūř* / זַכּוּר). The name comes from the verb *zākhař*, to remember.
 
@@ -16,7 +16,7 @@
 
 Zakkūř does nothing in this story. He is named to say whose son [[Ḥanan-fils-de-Zakkur|Ḥānān]] is.
 
-Nəḥèmyāh has just chosen three men to guard the storerooms of the house of God. Ḥānān is to help them. He alone is introduced with his father and his grandfather: “*Ḥānān, son of Zakkūř, son of Mattanyāh*” (*Nehemiah* 13:13). The verse gives the reason for all these choices: they were held to be reliable men.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has just chosen three men to guard the storerooms of the house of God. [[Ḥanan-fils-de-Zakkur|Ḥānān]] is to help them. He alone is introduced with his father and his grandfather: “[[Ḥanan-fils-de-Zakkur|Ḥānān]]*, son of Zakkūř, son of [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]*” (*Nehemiah* 13:13). The verse gives the reason for all these choices: they were held to be reliable men.
 
 ## See also
 

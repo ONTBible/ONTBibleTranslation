@@ -6,15 +6,15 @@
 
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Sōkhō* / שׂוֹכוֹ). This is first of all the name of a town. It is compared with a verb that means “to surround with a hedge”.
 
 ## A son who is a town
 
-“*[[Ḥever-pere-de-Sokho|Ḥèvèř]], father of Sōkhō*”, writes the list (*1 Chronicles* 4:18). In this passage, each “father” is followed by the name of a place. So Sōkhō is probably a town, and Ḥèvèř the one who founded it.
+“[[Ḥever-pere-de-Sokho|Ḥèvèř]]*, father of Sōkhō*”, writes the list (*1 Chronicles* 4:18). In this passage, each “father” is followed by the name of a place. So Sōkhō is probably a town, and [[Ḥever-pere-de-Sokho|Ḥèvèř]] the one who founded it.
 
-Yəhūdāh had two of this name (*Joshua* 15:35 and 15:48). It is near one of them that the Pəlishtīm gathered, with Golyāth, the giant whom Dāwid was about to strike down (*1 Samuel* 17:1).
+[[Yehudah|Yəhūdāh]] had two of this name (*Joshua* 15:35 and 15:48). It is near one of them that the [[Pelishtim|Pəlishtīm]] gathered, with [[Golyat|Golyāth]], the giant whom [[Dawid|Dāwid]] was about to strike down (*1 Samuel* 17:1).
 
 ## See also
 

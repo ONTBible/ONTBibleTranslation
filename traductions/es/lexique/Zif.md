@@ -4,15 +4,15 @@
 
 *ZIF* — una sola sílaba.
 
-## El shém
+## El **Shém**
 
 (*Zīf* / זִיף). No se sabe qué significa este nombre.
 
 ## Una ciudad al borde del desierto
 
-Zīf es el primogénito, o el primero nombrado, de los hijos de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Crónicas* 4:16). Es también una ciudad de Yəhūdāh, al mediodía de Ḥèvřōn (*Josué* 15:55). El hijo y la ciudad son quizá una sola y misma cosa: una familia que se instala y da su nombre al lugar.
+Zīf es el primogénito, o el primero nombrado, de los hijos de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Crónicas* 4:16). Es también una ciudad de [[Yehudah|Yəhūdāh]], al mediodía de [[Ḥevron|Ḥèvřōn]] (*Josué* 15:55). El hijo y la ciudad son quizá una sola y misma cosa: una familia que se instala y da su nombre al lugar.
 
-Más tarde, Dāwid se esconde en el desierto de Zīf. La gente de la ciudad va a decírselo al rey Shāʾūl, que lo busca para matarlo (*1 Samuel* 23:14 y 23:19).
+Más tarde, [[Dawid|Dāwid]] se esconde en el desierto de Zīf. La gente de la ciudad va a decírselo al rey [[Shaʾul-fils-de-Qish|Shāʾūl]], que lo busca para matarlo (*1 Samuel* 23:14 y 23:19).
 
 ## Ver también
 

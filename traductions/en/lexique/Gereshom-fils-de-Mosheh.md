@@ -10,23 +10,23 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *oh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Géřəshom* / גֵּרְשֹׁם). The text connects this name with the word *géř*, the stranger who lives among others. [[Mosheh|Moshèh]] explains his choice: “*I have been a stranger in a foreign land*” (*Exodus* 2:22).
 
 ## Born far from his people
 
-Moshèh has fled Mitsřayim, where they want to kill him. In the land of Midyān, he marries [[Tsipporah|Tsippořāh]]. Géřəshom is their first child. When Moshèh and the people are camping in the desert, the boy's grandfather Yithřō brings him there with his mother and his brother (*Exodus* 18:3-5).
+[[Mosheh|Moshèh]] has fled [[Mitsrayim|Mitsřayim]], where they want to kill him. In the land of [[Midyan|Midyān]], he marries [[Tsipporah|Tsippořāh]]. Géřəshom is their first child. When [[Mosheh|Moshèh]] and the people are camping in the desert, the boy's grandfather [[Yitro|Yithřō]] brings him there with his mother and his brother (*Exodus* 18:3-5).
 
 ## A descendant before an idol
 
-The tribe of Dān seizes a town and sets up a statue there. The **kohén** who serves it is called [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], “*son of Géřəshom, son of Mənashshèh*” (*Judges* 18:30).
+The tribe of [[Dan|Dān]] seizes a town and sets up a statue there. The **kohén** who serves it is called [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], “*son of Géřəshom, son of Mənashshèh*” (*Judges* 18:30).
 
-But Géřəshom is the son of Moshèh. In Hebrew, a single letter separates the two names, and some manuscripts write it above the line, as if added. So many read “son of Moshèh”: this **kohén** would come from the family of Moshèh himself.
+But Géřəshom is the son of [[Mosheh|Moshèh]]. In Hebrew, a single letter separates the two names, and some manuscripts write it above the line, as if added. So many read “son of [[Mosheh|Moshèh]]”: this **kohén** would come from the family of [[Mosheh|Moshèh]] himself.
 
 ## The keepers of the treasuries
 
-In Dāwid's time, another descendant, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], is in charge of the treasuries of the house of **YHWH** (*1 Chronicles* 26:24). “Son of Géřəshom” means here that he is from his family, several generations later.
+In [[Dawid|Dāwid]]'s time, another descendant, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], is in charge of the treasuries of the house of **YHWH** (*1 Chronicles* 26:24). “Son of Géřəshom” means here that he is from his family, several generations later.
 
 ## See also
 

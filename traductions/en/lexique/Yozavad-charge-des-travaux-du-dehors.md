@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) begins with *Yō*, a short form of **YHWH**. The rest is connected with the verb *zāvad*, to give a present: “**YHWH** has given”.
 
 ## The work outside
 
-Yōzāvād is one of the leaders of the Ləwiyyim, the men of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]]. With [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]], he is in charge “*of the outside work of the house of God*” (*Nehemiah* 11:16). The text does not say which work. It is not the singing or the service inside, which are entrusted to others in the same list.
+Yōzāvād is one of the leaders of the [[Lewi|Ləwiyyim]], the men of the tribe of [[Lewi|Léwī]]. With [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]], he is in charge “*of the outside work of the house of God*” (*Nehemiah* 11:16). The text does not say which work. It is not the singing or the service inside, which are entrusted to others in the same list.
 
-A [[Yozavad-qui-explique-la-torah|Yōzāvād]] and a Shabbəthay also help to explain the *tōřāh* to the assembled people (*Nehemiah* 8:7). They are perhaps the same two men.
+A [[Yozavad-qui-explique-la-torah|Yōzāvād]] and a [[Shabbetay-qui-explique-la-torah|Shabbəthay]] also help to explain the *tōřāh* to the assembled people (*Nehemiah* 8:7). They are perhaps the same two men.
 
 ## The same name
 

@@ -1,0 +1,61 @@
+# Kūsh
+
+## 读音
+
+*KUSH*——只有一个音节。
+
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+- *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+沿着尼罗河往上走，走过 [[Mitsřayim]]，过了最后一座城 [[Seweneh|Səwénéh]]，就到了 Kūsh（*Kūsh* / כּוּשׁ）。这就是==努比亚==，今天的苏丹北部。希腊人把它叫作埃塞俄比亚，但不是现在叫这个名字的国家。
+
+经书没有解释这个名字。周围的民族也用它：[[Mitsrayim|Mitsřīm]] 和亚述人都说 Kush。
+
+## 一个让人羡慕的地方
+
+这是==世界的一端==：波斯帝国“*从印度直到 Kūsh*”（*以斯帖记* 1:1）。那里出产一种宝石，美得让 [[ʾIyyov|ʾIyyōv]] 用它来说明智慧有多贵重（*约伯记* 28:19）。[[Yeshaʿyahu|Yəshaʿyāhū]] 讲到那里的纸莎草船，讲到那里的人身材修长、皮肤光滑，“*一个远近都惧怕的民族*”（*以赛亚书* 18:2）。
+
+它也不只是一个遥远的地方。公元前七世纪，有一位 Kūsh 王也统治着 [[Mitsřayim]]。经书提到了他的名字：亚述人围攻 [[Yehudah|Yəhūdāh]] 王国的时候，有消息说“*Kūsh 王 [[Tirhaqah|Tiřhāqāh]] 出来和你交战了*”（*列王纪下* 19:9）。他就是法老塔哈尔卡。==他的金字塔已经找到了。==
+
+[[Moshèh]] 的妻子被称为 *kūshīth*（*民数记* 12:1）。[[Miryam-sœur-de-Mosheh|Miřyām]] 说她的坏话，**YHWH** 责备的是 [[Miryam-sœur-de-Mosheh|Miřyām]]。
+
+## 在列国名单里
+
+他是 [[Ḥām]] 的第一个儿子，排在 [[Mitsřayim]]、[[Put|Pūt]] 和 [[Kenaʿan|Kənaʿan]] 前面（*创世记* 10:6）。
+
+接下来却有件让人意外的事。“*Kūsh 生了 [[Nimrod|Nimřod]]；他在地上开始成为 **gibbōř***”（*创世记* 10:8）。可是 [[Nimrod|Nimřod]] 的王国不在尼罗河边。它从 [[Bāvèl]] 开始，在东方的两条大河之间，亚述的各城又从那里出来（*创世记* 10:10-11）。
+
+有些学者认为这里有==两个 Kūsh==：一个在尼罗河边，另一个是加喜特人，巴比伦尼亚的一个民族，名字的读音差不多。文本自己只写了一个。==ONT 把名字留下，也把问题留下。==
+
+## **nəvīʾīm** 怎样说他们
+
+经书说到 Kūsh，并没有把它当作无可挽回的敌人。“*Kūsh 要赶快向* **ʾĔlohīm** *伸出双手*”（*诗篇* 68:32 (68:31)）。*阿摩司书* 也用它来压下自己人的骄傲：“[[Yisraʾel|Yisřāʾél]] *的子孙啊，在我看来，你们不就像 Kūshiyyīm 的子孙吗？*”（*阿摩司书* 9:7）
+
+## 另见
+
+他的家：父亲 [[Ḥām]]，兄弟 [[Mitsřayim]] 和 [[Kenaʿan|Kənaʿan]]。
+
+从他出来的：[[Nimrod|Nimřod]]，以及和他相连的 [[Bāvèl]] 和 [[Ninweh|Nīnəwéh]]。
+
+## 同名的人
+
+也有一个男人叫这个名字。
+
+- [[Kush-homme-de-Binyamin|Kūsh，Binyāmin 人]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现 29 次，是一次一次数出来的。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כּוּשׁ 条：Syene 以南的尼罗河谷，希腊人叫它埃塞俄比亚。关于 *创世记* 10:8，书里也提到加喜特人（*Kaššu*）的假设。
+- [Timothy Kendall，*Jebel Barkal and Ancient Napata: An Historical Overview*](https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf)：关于苏丹的 Kush 王国、塔哈尔卡王，以及他在 Nuri 的金字塔。
+- [Daniel David Luckenbill，*Ancient Records of Assyria and Babylonia*，II](https://archive.org/details/LuckenbillAncientRecordsAssyria02)，1927 年，其中亚述诸王称塔哈尔卡为“埃及和 Kush 的王”。
+
+## Formes
+
+Kūsh
+
+## Source
+
+3568 a · כּוּשׁ

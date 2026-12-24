@@ -7,7 +7,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 *Řāfāʾ* (*řāfāʾ* / רָפָא) — ==to heal== — and *ʾÉl*. ==**ʾÉl** heals==. In the Hebrew corpus, the name is borne by only one man, one of the keepers of the gates of the Bayith (*1 Chronicles* 26:7).
 
@@ -15,9 +15,9 @@
 
 He appears in the *Sefar Gibbaraya*, and there his charge is double: ==judgment and the restoring of the Earth==. The two go together, and this is what is worth seeing. In the letter that [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] writes on the tablet, it is said that ==the bonds are prepared== for those who left their boundary — and the **malʾākh** who prepares them is called ==**ʾÉl** heals==. So to bind is not here the opposite of to heal: ==it is what makes healing possible==, because the Earth has been weighed down and must be unburdened.
 
-The book of *Ḥănōkh* says the same thing in two orders, given in a single breath: “*Bind ʿĂzāʾzél hand and foot, and throw him into the darkness*”, then “*heal the **ʾèřèts** that the **malʾākhīm** have corrupted, and announce the healing of the **ʾèřèts***” (*Ḥănōkh* 10:4-7). ==To bind, then to heal: the same hand, the same mission.==
+The book of *Ḥănōkh* says the same thing in two orders, given in a single breath: “*Bind [[ʿAzaʾzel|ʿĂzāʾzél]] hand and foot, and throw him into the darkness*”, then “*heal the **ʾèřèts** that the **malʾākhīm** have corrupted, and announce the healing of the **ʾèřèts***” (*Ḥănōkh* 10:4-7). ==To bind, then to heal: the same hand, the same mission.==
 
-In this book, there are ==four== of them looking down from above at the blood that is shed: Mīkhāʾél, ʾŪřīʾél, Řāfāʾél and Gavřīʾél (9:1). Another list counts seven of them, and there Řāfāʾél watches over the spirit of human beings (20:3).
+In this book, there are ==four== of them looking down from above at the blood that is shed: [[Mikhaʾel|Mīkhāʾél]], ʾŪřīʾél, Řāfāʾél and [[Gavriʾel|Gavřīʾél]] (9:1). Another list counts seven of them, and there Řāfāʾél watches over the spirit of human beings (20:3).
 
 The book of *Tobit* tells of the same charge in a house. A blind old man and a young woman in torment pray at the same hour, and Řāfāʾél is sent “*to heal them both*” (*Tobit* 3:16-17).
 

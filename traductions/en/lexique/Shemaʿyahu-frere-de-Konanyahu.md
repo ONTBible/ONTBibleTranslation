@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. Yāhū is a short form of **YHWH**.
 
 ## A gift from the leaders
 
-For the feast of *pèsaḥ* of Yoʾshiyyāhū, everyone gives. The king gives to the people, the leaders of the Temple give to the **kohănīm**, the leaders of the Ləwiyyim to the Ləwiyyim. Shəmaʿyāhū is one of these last. He is named second, right after his brother [[Konanyahu|Kōnanyāhū]] and before [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Chronicles* 35:9).
+For the feast of *pèsaḥ* of [[Yoʾshiyyahu|Yoʾshiyyāhū]], everyone gives. The king gives to the people, the leaders of the Temple give to the **kohănīm**, the leaders of the [[Lewi|Ləwiyyim]] to the [[Lewi|Ləwiyyim]]. Shəmaʿyāhū is one of these last. He is named second, right after his brother [[Konanyahu|Kōnanyāhū]] and before [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Chronicles* 35:9).
 
 ## The same name
 

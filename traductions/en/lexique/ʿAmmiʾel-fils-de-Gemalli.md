@@ -8,15 +8,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל). The name means “my kinsman is **ʾÉl**”.
 
 ## Like grasshoppers
 
-ʿAmmīʾél is sent into Kənaʿan by the tribe of Dān (*Numbers* 13:12).
+ʿAmmīʾél is sent into [[Kenaʿan|Kənaʿan]] by the tribe of [[Dan|Dān]] (*Numbers* 13:12).
 
-When they return, he and his companions tell what frightened them. They saw very tall men, the sons of ʿĂnāq: “*In our own eyes we were like grasshoppers, and so we were in their eyes*” (*Numbers* 13:33). Kālév and Yəhōshuaʿ say that there is no need to be afraid. ʿAmmīʾél and the nine others do not follow them. The people weep all night.
+When they return, he and his companions tell what frightened them. They saw very tall men, the sons of [[ʿAnaq|ʿĂnāq]]: “*In our own eyes we were like grasshoppers, and so we were in their eyes*” (*Numbers* 13:33). [[Kalev|Kālév]] and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] say that there is no need to be afraid. ʿAmmīʾél and the nine others do not follow them. The people weep all night.
 
 ## See also
 

@@ -10,7 +10,7 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Hammədāthāʾ* / הַמְּדָתָא). Es un nombre de Persia. No se sabe qué significa.
 
@@ -18,11 +18,11 @@
 
 Hammədāthāʾ no hace nada en el relato. Es el padre de [[Haman|Hāmān]], el hombre a quien el rey pone por encima de todos los demás **sāřīm** (*Ester* 3:1). Su nombre está escrito cinco veces, y siempre al lado del de su hijo.
 
-Son momentos graves. Hāmān recibe el anillo del rey, que le permite firmar la muerte de todo un pueblo (*Ester* 3:10). ʾÈstéř pide que se anulen sus cartas (*Ester* 8:5). Matan a los diez hijos de Hāmān (*Ester* 9:10). Al final, se resume todo el asunto: Hāmān había echado el *pūř*, la suerte, para elegir el día de la matanza (*Ester* 9:24).
+Son momentos graves. [[Haman|Hāmān]] recibe el anillo del rey, que le permite firmar la muerte de todo un pueblo (*Ester* 3:10). [[ʾEster|ʾÈstéř]] pide que se anulen sus cartas (*Ester* 8:5). Matan a los diez hijos de [[Haman|Hāmān]] (*Ester* 9:10). Al final, se resume todo el asunto: [[Haman|Hāmān]] había echado el *pūř*, la suerte, para elegir el día de la matanza (*Ester* 9:24).
 
 ## La palabra ʾĂgāgī
 
-A Hāmān lo llaman «*hijo de Hammədāthāʾ, el ʾĂgāgī*». Esta palabra puede hacer pensar en [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], el **mèlèkh** de ʿĂmāléq a quien Shāʾūl había vencido (*1 Samuel* 15:8). Hammədāthāʾ descendería entonces de un viejo enemigo de Yisřāʾél. El libro deja la palabra sin explicación.
+A [[Haman|Hāmān]] lo llaman «*hijo de Hammədāthāʾ, el ʾĂgāgī*». Esta palabra puede hacer pensar en [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], el **mèlèkh** de [[ʿAmaleq|ʿĂmāléq]] a quien [[Shaʾul-fils-de-Qish|Shāʾūl]] había vencido (*1 Samuel* 15:8). Hammədāthāʾ descendería entonces de un viejo enemigo de [[Yisraʾel|Yisřāʾél]]. El libro deja la palabra sin explicación.
 
 ## Ver también
 

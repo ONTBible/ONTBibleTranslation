@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה). El nombre significa «Yāh se ha acordado». *Yāh* es una forma corta de **YHWH**.
 
 ## El abuelo de un rey
 
-Muchos hombres llevan este nombre en la Biblia. Este tiene una hija, [[ʾAvi|ʾĂvī]], con quien se casó [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de Yəhūdāh. Su nieto es el **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Muchos hombres llevan este nombre en la Biblia. Este tiene una hija, [[ʾAvi|ʾĂvī]], con quien se casó [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Su nieto es el **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
-Se lo conoce por una sola frase, la que presenta el nuevo reinado: la edad del **mèlèkh**, su duración, y luego «*el nombre de su madre era ʾĂvī, hija de Zəkhařyāh*» (*2 Reyes* 18:2). *2 Crónicas* 29:1 dice lo mismo. Nadie precisa si vivía en Yəřūshālayim, ni cuál era su trabajo.
+Se lo conoce por una sola frase, la que presenta el nuevo reinado: la edad del **mèlèkh**, su duración, y luego «*el nombre de su madre era [[ʾAvi|ʾĂvī]], hija de Zəkhařyāh*» (*2 Reyes* 18:2). *2 Crónicas* 29:1 dice lo mismo. Nadie precisa si vivía en [[Yerushalayim|Yəřūshālayim]], ni cuál era su trabajo.
 
 ## Ver también
 

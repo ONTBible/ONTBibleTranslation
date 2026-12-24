@@ -9,19 +9,19 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) means “**YHWH** has given”. *Yəhō* is a short form of **YHWH**.
 
 ## The long name and the short name
 
-Four verses earlier, the same list mentions a [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Nehemiah* 12:14). It is the same name, a little shortened. The long form lets us see that this is another man. Yəhōnāthān is the leader of the family of [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], which has served in the sanctuary since the return from Bāvèl (*Nehemiah* 12:18). He is named between [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] and Mattənay.
+Four verses earlier, the same list mentions a [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Nehemiah* 12:14). It is the same name, a little shortened. The long form lets us see that this is another man. Yəhōnāthān is the leader of the family of [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], which has served in the sanctuary since the return from [[Bavel|Bāvèl]] (*Nehemiah* 12:18). He is named between [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] and [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]].
 
 ## The same name
 
 Six other people bear it.
 
-- [[Yonatan|Yōnāthān, son of ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, son of ʾÈvyāthāř]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, sent by Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, son of Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, son of Shāʾūl]]

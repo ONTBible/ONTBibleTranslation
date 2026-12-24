@@ -7,19 +7,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Ḥélèv* / חֵלֶב). In Hebrew, *ḥélèv* means fat, and by extension the best part of a thing. We do not know whether the name has this meaning.
 
 ## Three ways to write it
 
-Ḥélèv, son of [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], is one of the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:29). He comes from Nətofāh, near Béth Lèḥèm.
+Ḥélèv, son of [[Baʿanah-pere-de-Ḥelev|Baʿănāh]], is one of the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:29). He comes from [[Netofah|Nətofāh]], near [[Beit-Leḥem|Béth Lèḥèm]].
 
-The other list calls him *Ḥélèd*, with the same father and the same village (*1 Chronicles* 11:30). In Hebrew, only one letter changes. A third list mentions *Ḥèlday*, also from Nətofāh. It is very probably the same man.
+The other list calls him *Ḥélèd*, with the same father and the same village (*1 Chronicles* 11:30). In Hebrew, only one letter changes. A third list mentions *Ḥèlday*, also from [[Netofah|Nətofāh]]. It is very probably the same man.
 
 ## The last month of the year
 
-This Ḥèlday commands the twelfth division of the army, that of the twelfth month: twenty-four thousand men. He descends from [[ʿOtniʾel|ʿOthnīʾél]] (*1 Chronicles* 27:15). ʿOthnīʾél had taken a town in the time of Yəhōshuaʿ, then delivered Yisřāʾél. So the family had already given one man of war.
+This Ḥèlday commands the twelfth division of the army, that of the twelfth month: twenty-four thousand men. He descends from [[ʿOtniʾel|ʿOthnīʾél]] (*1 Chronicles* 27:15). [[ʿOtniʾel|ʿOthnīʾél]] had taken a town in the time of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], then delivered [[Yisraʾel|Yisřāʾél]]. So the family had already given one man of war.
 
 ## See also
 

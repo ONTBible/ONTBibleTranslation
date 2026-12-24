@@ -9,21 +9,21 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Nəḥèmyāh* / נְחֶמְיָה) — de **nāḥam**, y de *-yah*, **YHWH**: ==Yāh consuela==, o ==Yāh ha consolado==. **nāḥam** no es un consuelo superficial: es ==ser alcanzado en lo más hondo de uno mismo, y retomar las cosas desde ahí==. El libro que lleva este nombre se abre con unos muros derribados y un hombre que llora.
 
 ## El hombre y su libro
 
-El libro comienza por su nombre: *divřé Nəḥèmyāh bèn Ḥăkhalyāh*, ==las palabras de Nəḥèmyāh, hijo de Ḥăkhalyāh== (*Nehemías* 1:1). Por eso se dice «el libro de Nəḥèmyāh»: en él habla a menudo en primera persona, y es él quien cuenta.
+El libro comienza por su nombre: *divřé Nəḥèmyāh bèn [[Ḥakhalyah|Ḥăkhalyāh]]*, ==las palabras de Nəḥèmyāh, hijo de [[Ḥakhalyah|Ḥăkhalyāh]]== (*Nehemías* 1:1). Por eso se dice «el libro de Nəḥèmyāh»: en él habla a menudo en primera persona, y es él quien cuenta.
 
-El texto le da dos títulos del gobierno de [[Pāřas]]: *ha-tiřshāthāʾ*, el título de un gobernador en el reino de Pāřas, cuyo origen se discute (8:9; 10:2 (10:1)), y *ha-pèḥāh*, el gobernador (12:26).
+El texto le da dos títulos del gobierno de [[Pāřas]]: *ha-tiřshāthāʾ*, el título de un gobernador en el reino de [[Paras|Pāřas]], cuyo origen se discute (8:9; 10:2 (10:1)), y *ha-pèḥāh*, el gobernador (12:26).
 
 ## La noticia
 
-Está en Shūshan, la ciudadela del rey de Pāřas, en el mes de Kisləw. Llegan unos hombres de [[Yehudah|Yəhūdāh]], y entre ellos [[Ḥănānī]], su hermano. Les pregunta cómo están los que se quedaron, y cómo está la ciudad.
+Está en [[Shushan|Shūshan]], la ciudadela del rey de [[Paras|Pāřas]], en el mes de Kisləw. Llegan unos hombres de [[Yehudah|Yəhūdāh]], y entre ellos [[Ḥănānī]], su hermano. Les pregunta cómo están los que se quedaron, y cómo está la ciudad.
 
-==El muro de Yəřūshālayim está abierto, y sus puertas están quemadas por el fuego== (1:3).
+==El muro de [[Yerushalayim|Yəřūshālayim]] está abierto, y sus puertas están quemadas por el fuego== (1:3).
 
 ==Cuando oí estas palabras, me senté, y lloré==; está de duelo días enteros, ayuna y ora ante el **ʾĔlohīm** de los **shāmayim** (1:4).
 
@@ -31,7 +31,7 @@ Añade, al final de su oración, una línea que dice todo su poder y toda su fra
 
 ## Ante el rey
 
-En el mes de Nisan, lleva el vino a ʾAřtaḥshastāʾ. Nunca se había mostrado triste ante él. El rey lo ve: ==¿por qué está mal tu rostro? No estás enfermo: esto no es otra cosa que un **řaʿ** del **lév**==. ==Y tuve mucho miedo== (2:1-2).
+En el mes de Nisan, lleva el vino a [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. Nunca se había mostrado triste ante él. El rey lo ve: ==¿por qué está mal tu rostro? No estás enfermo: esto no es otra cosa que un **řaʿ** del **lév**==. ==Y tuve mucho miedo== (2:1-2).
 
 El rey pregunta: ¿qué quieres? Y entre la pregunta y la respuesta, el texto pone una línea: ==oré al **ʾĔlohīm** de los **shāmayim**== (2:4). Luego responde.
 
@@ -51,15 +51,15 @@ Es gobernador doce años, y no come el pan del gobernador. Los anteriores a él 
 
 ## La alegría
 
-Se lee la Torá ante todo el pueblo, y el pueblo llora al oírla. Nəḥèmyāh, el gobernador, con ʿÈzřāʾ el **kohén** y escriba: ==este día está consagrado a **YHWH**; no estén de duelo, no lloren==. Vayan a comer, beban, envíen porciones a quien no tiene nada preparado, ==porque la alegría de **YHWH** es la fuerza de ustedes== (8:9-10).
+Se lee la *tōřāh* ante todo el pueblo, y el pueblo llora al oírla. Nəḥèmyāh, el gobernador, con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el **kohén** y escriba: ==este día está consagrado a **YHWH**; no estén de duelo, no lloren==. Vayan a comer, beban, envíen porciones a quien no tiene nada preparado, ==porque la alegría de **YHWH** es la fuerza de ustedes== (8:9-10).
 
-El hombre que había llorado días enteros en Shūshan detiene el llanto de todo un pueblo.
+El hombre que había llorado días enteros en [[Shushan|Shūshan]] detiene el llanto de todo un pueblo.
 
 El libro termina con su voz: ==acuérdate de mí, mi **ʾĔlohīm**, para el **tōv**== (13:31).
 
 ## Ver también
 
-El mismo **shém**: [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], vuelto del exilio casi un siglo antes. Otro Nəḥèmyāh más, hijo de ʿAzbūq, jefe de medio distrito de Béth-Tsūř, repara el muro ==hasta enfrente de las tumbas de [[Dāwid]]== (*Nehemías* 3:16).
+El mismo **shém**: [[Neḥemyah-venu-avec-Zerubbavel|Nəḥèmyāh]], vuelto del exilio casi un siglo antes. Otro [[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]] más, hijo de [[ʿAzbuq|ʿAzbūq]], jefe de medio distrito de [[Bet-Tsur|Béth-Tsūř]], repara el muro ==hasta enfrente de las tumbas de [[Dāwid]]== (*Nehemías* 3:16).
 
 Su hermano: [[Ḥănānī]]. Su pueblo y su ciudad: [[Yehudah|Yəhūdāh]], [[Yerushalayim|Yəřūshālayim]]. El reino al que sirve: [[Pāřas]].
 
@@ -78,7 +78,7 @@ Otras dos personas lo llevan.
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí ocho veces, para tres hombres. A este se lo nombra cinco veces; en otras partes dice «yo».
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en las entradas נְחֶמְיָה, «Yāh consuela», y תִּרְשָׁתָא, el título del gobernador persa en Judá.
-- [«Tirshatha», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tirshatha.html), 1915, para las explicaciones del título, persas o babilónicas.
+- [«Tirshatha», *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tirshatha.html), 1939, para las explicaciones del título, persas o babilónicas.
 - [*Trésor de la langue française*, «paradis»](https://www.cnrtl.fr/etymologie/paradis): el griego *paradeisos*, el parque de los reyes persas, está tomado del iranio.
 
 ## Source

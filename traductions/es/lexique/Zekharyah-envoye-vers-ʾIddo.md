@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. Yāh es una forma corta de **YHWH**.
 
 ## ¿Cuál de los dos?
 
-Dos jefes de familia llamados Zəkhařyāh dejan Bāvèl con ʿÈzřāʾ: [[Zekharyah-de-la-famille-de-Parʿosh|uno]] conduce a ciento cincuenta hombres, [[Zekharyah-fils-de-Bevay|el otro]] a veintiocho. Poco después, ʿÈzřāʾ envía a once hombres a buscar Ləwiyyim, y el octavo se llama Zəkhařyāh (*Esdras* 8:16).
+Dos jefes de familia llamados Zəkhařyāh dejan [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]: [[Zekharyah-de-la-famille-de-Parʿosh|uno]] conduce a ciento cincuenta hombres, [[Zekharyah-fils-de-Bevay|el otro]] a veintiocho. Poco después, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envía a once hombres a buscar [[Lewi|Ləwiyyim]], y el octavo se llama Zəkhařyāh (*Esdras* 8:16).
 
 Es un jefe, dice el versículo. Puede tratarse de uno de los dos, o de un tercero. El texto no añade ningún detalle.
 

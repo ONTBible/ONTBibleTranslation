@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. Yāh is a short form of **YHWH**.
 
 ## Twenty-eight men
 
-Zəkhařyāh, son of [[Bevay-pere-de-Zekharyah|Bévay]], comes back from Bāvèl with ʿÈzřāʾ. ==He leads the smallest group in the list: twenty-eight men== (*Ezra* 8:11). Yet the family is not small. At the first return, it counted 623 men (*Ezra* 2:11).
+Zəkhařyāh, son of [[Bevay-pere-de-Zekharyah|Bévay]], comes back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. ==He leads the smallest group in the list: twenty-eight men== (*Ezra* 8:11). Yet the family is not small. At the first return, it counted 623 men (*Ezra* 2:11).
 
-Another leader on the same journey is also called [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]. That one leads a hundred and fifty, of the family of Pařʿosh.
+Another leader on the same journey is also called [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]]. That one leads a hundred and fifty, of the family of [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]].
 
 ## See also
 

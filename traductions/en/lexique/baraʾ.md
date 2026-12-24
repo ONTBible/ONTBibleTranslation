@@ -9,21 +9,27 @@
 
 ## What the word says
 
-Here is a verb that humans do not have. People *make*, *fashion*, *build*, and so does **ʾĔlohīm**. But when the text writes *bāřāʾ* (*bāřāʾ* / בָּרָא) in this sense, ==he is always the one who acts==. Never a king, never a craftsman.
+In English, anyone can create. A painter creates, a cook creates, a company creates jobs. Hebrew has a verb here that humans do not get to use. People *make*, *fashion*, *build*, and so does **ʾĔlohīm**. But when the text writes *bāřāʾ* (*bāřāʾ* / בָּרָא) in this sense (there is another, at the end of this page), ==he is always the one who acts==. Never a king, never a craftsman.
 
-A second surprise: the text never says ==with what==. The potter has his clay, the builder his stones. With *bāřāʾ*, no material is named, neither in the first verse nor anywhere else. That does not mean the verb says “out of nothing”. It does not speak of it.
+There is a second surprise: the text never says ==with what==. The potter has his clay, the builder his stones. With *bāřāʾ*, no material is named, neither in the first verse nor anywhere else. That does not mean that the verb says “out of nothing”. It does not speak of it.
+
+“Out of what, and how long ago?” Many readers bring that question to the first page of the Bible, and some have had to argue about it. ==This verb takes no side.== It is busy with something else.
 
 ### What it brings about
 
-Look at what it is given as its object. The **shāmayim** and the **ʾèřèts**, *Genesis* 1:1. Darkness, *Isaiah* 45:7. A people, *Isaiah* 43:1. An event no one has ever seen: the ground opening under men, *Numbers* 16:30. Or this, asked for by someone who has ruined everything: “bāřāʾ *for me a **lév** **tāhōř**, **ʾĔlohīm***”, *Psalms* 51:12 (51:10).
+Look at what comes after it. The **shāmayim** and the **ʾèřèts**, *Genesis* 1:1. Darkness, *Isaiah* 45:7. A people, *Isaiah* 43:1. An event no one has ever seen: the ground opening under men, *Numbers* 16:30. Or this, asked for by someone who has ruined everything: “bāřāʾ *for me a **lév** **tāhōř**, **ʾĔlohīm***”, *Psalms* 51:12 (51:10).
 
-These are not objects that someone manufactures. ==Each time, it is something new that begins to be.== *Isaiah* 65:17 says so with the word itself: “*see, I* bōřéʾ *new **shāmayim** and a new **ʾèřèts***”.
+You could not put these things on a workbench. ==Each time, something new begins to be.== *Isaiah* 65:17 says so with the word itself: “*see, I* bōřéʾ *new **shāmayim** and a new **ʾèřèts***”.
 
 ### Why “orchestrate”
 
-The ONT renders *bāřāʾ* as ==orchestrate==. It is a choice, and it follows a precise reading. John Walton, a specialist in the ancient Near East, proposes that this first chapter tells less about how things were made than about how they started to function: what receives a place, a name, a role, begins to exist. An orchestra conductor makes no sound. He gives each player a rank and a moment, and something begins.
+English has kept an old use of “create” that helps here. In Britain a man could be “created a baron”. No one made his body that morning. He was given a place, and from then on there was a baron where there had been none.
 
-Not all scholars follow him. Some answer that the great animals of the waters, in verse 21, receive no role, and that the verb may very well mean “to bring into existence” there. The two ideas do not necessarily exclude each other. ==The verse itself says who acts and what appears, and it stops there.==
+The ONT renders *bāřāʾ* as ==orchestrate==, and it follows a precise reading that runs in this direction. John Walton, a specialist in the ancient Near East, proposes that this first chapter tells less about how things were made than about how they started to function: what receives a place, a name, a role, begins to exist. So do not think of someone pulling strings behind a campaign. Think of a real orchestra. The conductor makes no sound. She gives each player a place and a moment, and something begins.
+
+The baron only takes you part of the way. A king can create a baron, and no king is ever the subject of *bāřāʾ*. And we know that the man was there beforehand, while the verse does not say what was.
+
+Not all scholars follow Walton. Some answer that the great animals of the waters, in verse 21, receive no role, and that the verb may very well mean “to bring into existence” there. The two ideas do not necessarily exclude each other. ==The verse itself says who acts and what appears, and it stops there.==
 
 ### On the first page
 
@@ -31,7 +37,7 @@ The verb marks three thresholds. The **shāmayim** and the **ʾèřèts**, *Gene
 
 Between these moments, the text prefers ʿāsāh, “to make”, and other verbs. Then *bāřāʾ* returns to close the page, on the seventh day, *Genesis* 2:3.
 
-It appears one last time in Genesis on the threshold of the waters, and it is in order to undo: “*I will wipe out the **ʾādām** whom I* bāřāʾ *from the face of the **ʾădāmāh***”, *Genesis* 6:7. After the **mabbūl**, when everything begins again, we expect it. ==The book does not write it again.==
+In Genesis it appears one last time when the waters are about to come, and there it is about undoing: “*I will wipe out the **ʾādām** whom I* bāřāʾ *from the face of the **ʾădāmāh***”, *Genesis* 6:7. After the **mabbūl**, when everything begins again, you expect to meet it. ==The book does not write it again.==
 
 ### The same sound, another action
 
@@ -42,6 +48,7 @@ In another form, the same letters mean ==to cut, to clear trees==, and there the
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb appears in it 53 times, 21 of them in *Isaiah*. Five of these uses mean “to cut”: *Joshua* 17:15 and 17:18, *Ezekiel* 21:24 (21:19), twice, and 23:47. In the other 48, no human acts.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בָּרָא. It notes that this meaning is reserved for divine action, and compares the verb with an Arabic verb that means “to fashion by cutting”.
 - [Peter Leithart, “Genesis 1 in Ancient Perspective?”, *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/), June 20, 2014. He sums up John Walton's reading in *The Lost World of Genesis One*, with its page numbers, and discusses it: the objection about verse 21 comes from him.
+- [*American Heritage Dictionary*, under *create*](https://www.ahdictionary.com/word/search.html?q=create), fifth edition, 2022: “to invest with an office or title”, with the example “he was created a baron”.
 
 ## Source
 

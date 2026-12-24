@@ -7,7 +7,7 @@
 - *w*: as in “week”, with rounded lips.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yāwān* / יָוָן) is ==Greece==. More exactly the Ionians, Greeks who lived on the coast of Asia Minor. In ancient Greek, their name was *Iaones*, with a *w* in the middle that dropped out later: *Iāwones*. You can hear *Yāwān* in it.
 
@@ -17,9 +17,9 @@ The neighbors to the east did the same. The Persians said *Yaunā* for all the G
 
 In the table of the nations, Yāwān is a son of [[Yafet|Yèfèth]] (*Genesis* 10:2). He has four sons: [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]] and [[Dodanim|Dodānīm]] (*Genesis* 10:4). From them come “*the islands of the **gōyim***”, in the next verse: people of the sea.
 
-After that, we meet him from far off. *Ezekiel* 27:13 shows him at the market of Tsoř, where he trades objects of bronze and human beings. In *Joel* 4:6 (3:6), a reproach is made to the people of Tsoř and Tsīdon: they sold the children of Yəhūdāh to the *Yəwānīm*, to send them far from their country. *Isaiah* 66:19 places him among the distant islands that have not heard of **YHWH**.
+After that, we meet him from far off. *Ezekiel* 27:13 shows him at the market of [[Tsor|Tsoř]], where he trades objects of bronze and human beings. In *Joel* 4:6 (3:6), a reproach is made to the people of [[Tsor|Tsoř]] and [[Tsidon|Tsīdon]]: they sold the children of [[Yehudah|Yəhūdāh]] to the *Yəwānīm*, to send them far from their country. *Isaiah* 66:19 places him among the distant islands that have not heard of **YHWH**.
 
-Then he comes closer. *Zechariah* 9:13 sets the sons of Tsiyyōn against the sons of Yāwān. And *Daniel* 8:21 makes him a kingdom: the hairy goat of the vision, “*it is the **mèlèkh** of Yāwān*”.
+Then he comes closer. *Zechariah* 9:13 sets the sons of [[Tsiyyon|Tsiyyōn]] against the sons of Yāwān. And *Daniel* 8:21 makes him a kingdom: the hairy goat of the vision, “*it is the **mèlèkh** of Yāwān*”.
 
 ## What this name touches in the ONT
 

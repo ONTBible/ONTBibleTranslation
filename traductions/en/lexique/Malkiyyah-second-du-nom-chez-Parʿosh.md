@@ -7,13 +7,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. Yāh is a short form of **YHWH**.
 
 ## The sixth of seven
 
-The family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] is large: 2,172 men at the first return from Bāvèl (*Ezra* 2:3). Later, seven of its men are listed because they married foreign women. This Malkiyyāh is the sixth, between [[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]] and [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh]] (*Ezra* 10:25). Another [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh]] is already mentioned three names earlier. A [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|third]] comes further on, in the family of Ḥāřim (*Ezra* 10:31). So the name was common at that time.
+The family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] is large: 2,172 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:3). Later, seven of its men are listed because they married foreign women. This Malkiyyāh is the sixth, between [[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]] and [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh]] (*Ezra* 10:25). Another [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh]] is already mentioned three names earlier. A [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|third]] comes further on, in the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Ezra* 10:31). So the name was common at that time.
 
 ## The same name
 

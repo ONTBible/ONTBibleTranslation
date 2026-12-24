@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) significa «**YHWH** ha dado». *Yō* es una forma corta de **YHWH**.
 
 ## El Gədéřāthī
 
-El nombre era corriente. En el mismo capítulo, dos jefes de Mənashshèh se llaman también Yōzāvād, y se los nombra en una sola frase. A nuestro hombre se lo reconoce por su ciudad: es «*el Gədéřāthī*», el hombre de Gədéřāh (*1 Crónicas* 12:5 (12:4)).
+El nombre era corriente. En el mismo capítulo, dos jefes de [[Menashsheh|Mənashshèh]] se llaman también Yōzāvād, y se los nombra en una sola frase. A nuestro hombre se lo reconoce por su ciudad: es «*el [[Gederah|Gədéřāthī]]*», el hombre de [[Gederah|Gədéřāh]] (*1 Crónicas* 12:5 (12:4)).
 
-Una Gədéřāh se encuentra en las colinas de Yəhūdāh (*Josué* 15:36). Pero la tropa en la que se lo cuenta viene de Binyāmin. Había, pues, quizá otra Gədéřāh, cuyo emplazamiento se ha perdido. A [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]] se lo cita justo antes que a él.
+Una [[Gederah|Gədéřāh]] se encuentra en las colinas de [[Yehudah|Yəhūdāh]] (*Josué* 15:36). Pero la tropa en la que se lo cuenta viene de [[Binyamin|Binyāmin]]. Había, pues, quizá otra [[Gederah|Gədéřāh]], cuyo emplazamiento se ha perdido. A [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]] se lo cita justo antes que a él.
 
 ## El mismo nombre
 

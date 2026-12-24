@@ -8,7 +8,7 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Béth-Tsaydāʾ*), que el español llama Betsaida. *Béth*, ==la casa de==. *Tsaida* es de la raíz *tsūd* (צוּד) — ==acechar, atrapar con red o en la caza==. El hebreo saca de ella *tsayid*, la presa de caza, y *tsayyād*, el que caza (Jeremías 16:16). El arameo tiene del mismo modo *tsédāʾ*, la captura, la presa.
 
@@ -16,9 +16,9 @@ El nombre sería, pues, ==la casa de la captura==, la del cazador o la del pesca
 
 ## Lo que el corpus hace con él
 
-Una aldea ==al septentrión del lago de *Kinnèřèth*==, cerca del lugar donde entra en él el [[Yařdén]] — al oriente del río, en la tierra que gobernaba Filippos, uno de los hijos del rey. Josefo cuenta que este Filippos elevó la aldea al rango de ciudad y la llamó Julias, por el nombre de la hija del emperador. ==Dónde estaba exactamente está en discusión==: dos sitios se la disputan, et-Tell, en una altura tierra adentro, y el-Araj, a la orilla del agua.
+Una aldea ==al septentrión del lago de [[Kinneret|Kinnèřèth]]==, cerca del lugar donde entra en él el [[Yařdén]] — al oriente del río, en la tierra que gobernaba [[Filippos-tetrarque-de-l-Itouraia|Filippos]], uno de los hijos del rey. Josefo cuenta que este [[Filippos-tetrarque-de-l-Itouraia|Filippos]] elevó la aldea al rango de ciudad y la llamó Julias, por el nombre de la hija del emperador. ==Dónde estaba exactamente está en discusión==: dos sitios se la disputan, et-Tell, en una altura tierra adentro, y el-Araj, a la orilla del agua.
 
-Tres de los primeros que siguen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vienen de allí: Filippos — otro distinto del príncipe —, Andreas, y su hermano [[Kéfāʾ]] (Juan 1:44). Pescadores, en una aldea cuyo nombre dice quizá la pesca.
+Tres de los primeros que siguen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vienen de allí: [[Filippos-l-un-des-Douze|Filippos]] — otro distinto del príncipe —, [[Andreas]], y su hermano [[Kéfāʾ]] (Juan 1:44). Pescadores, en una aldea cuyo nombre dice quizá la pesca.
 
 ### El ciego a quien llevan fuera
 

@@ -1,0 +1,32 @@
+# Bař-Talmay
+
+## 读音
+
+*BAŘ tal-MAI*——重音在大写的音节上。
+
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+
+## **Shém**（名字）
+
+（*Bař-Talmay* / בַּר־תַּלְמַי | *Bartholomaios* / Βαρθολομαῖος）。希腊文把一个阿拉米语的名字连成一个词来写。*Bař* 的意思是“儿子”。合起来的意思是“Talmay 的儿子”。
+
+## 因父亲的名字而为人所知
+
+这个名字说的是他是谁的儿子。他也许还有自己的名字，只是名单没有写出来。Talmay 这个名字很古老：[[Geshur|Gəshūř]] 有一个王就叫这个名字，他的女儿嫁给了 [[Dawid|Dāwid]]（*撒母耳记下* 3:3）。
+
+## 四份名单，没有一个故事
+
+Bař-Talmay 是 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 选出的十二人之一，要他们和他在一起，也要差他们奉他的名去讲话。有三份名单把他排在 [[Filippos-l-un-des-Douze|Filippos]] 后面（*马太福音* 10:3；*马可福音* 3:18；*路加福音* 6:14）。
+
+第四份名单在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 升到天上以后。剩下的十一个门徒聚在 [[Yerushalayim|Yəřūshālayim]]，在楼上的房间里。在那里，Bař-Talmay 和 [[Mattityahu|Mattithyāhū]] 写在一起（*使徒行传* 1:13）。没有哪一卷书记下他的一句话或一个动作。
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 918。
+
+## Source
+
+— · בַּר־תַּלְמַי
+
+新约是用希腊文写的，这个名字只写成：Βαρθολομαῖος。这里给出的希伯来字母，写的是它背后的那个阿拉米语名字。

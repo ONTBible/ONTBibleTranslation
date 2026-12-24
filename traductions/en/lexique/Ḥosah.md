@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥosāh* / חֹסָה) means “refuge”, the place where one runs to find shelter.
 
 ## Gatekeeper in front of a tent
 
-The ark of **YHWH** is in Yəřūshālayim, but its house is not yet built. It has been set under a tent. [[Dawid|Dāwid]] leaves singers there for the service of each day, and gatekeepers. Ḥosāh is a gatekeeper, with [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] and his sixty-eight brothers (*1 Chronicles* 16:38). He is of the family of [[Merari|Məřāřī]], a son of Léwī.
+The ark of **YHWH** is in [[Yerushalayim|Yəřūshālayim]], but its house is not yet built. It has been set under a tent. [[Dawid|Dāwid]] leaves singers there for the service of each day, and gatekeepers. Ḥosāh is a gatekeeper, with [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] and his sixty-eight brothers (*1 Chronicles* 16:38). He is of the family of [[Merari|Məřāřī]], a son of [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## A leader who is not the eldest
 
@@ -22,7 +22,7 @@ The ark of **YHWH** is in Yəřūshālayim, but its house is not yet built. It h
 
 ## The west gate
 
-Dāwid prepares the service of the future house of **YHWH**. The gates are divided by lot, for the small as for the great. Ḥosāh receives the west, with the Shallèkhèth gate, “*on the road that goes up*”. The guards stand there facing one another (*1 Chronicles* 26:16).
+[[Dawid|Dāwid]] prepares the service of the future house of **YHWH**. The gates are divided by lot, for the small as for the great. Ḥosāh receives the west, with the Shallèkhèth gate, “*on the road that goes up*”. The guards stand there facing one another (*1 Chronicles* 26:16).
 
 ## See also
 

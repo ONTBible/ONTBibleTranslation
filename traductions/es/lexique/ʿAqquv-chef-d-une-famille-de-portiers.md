@@ -10,15 +10,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAqqūv* / עַקּוּב) viene de la misma palabra que Yaʿăqov: *ʿāqév*, el talón. No se sabe con exactitud qué significa el nombre.
 
 ## Está ahí cada vez
 
-Cinco versículos lo nombran, y cada vez entre los porteros, después de la vuelta de Bāvèl. «*Los hijos de ʿAqqūv*» son una de las seis familias de porteros que vuelven: 139 hombres para las seis, según *Esdras* 2:42. *Nehemías* 7:45 cuenta 138.
+Cinco versículos lo nombran, y cada vez entre los porteros, después de la vuelta de [[Bavel|Bāvèl]]. «*Los hijos de ʿAqqūv*» son una de las seis familias de porteros que vuelven: 139 hombres para las seis, según *Esdras* 2:42. *Nehemías* 7:45 cuenta 138.
 
-En Yəřūshālayim, se lo cita entre los cuatro porteros de *1 Crónicas* 9:17. En *Nehemías* 11:19 pasa a ser el primero: «*ʿAqqūv, Talmōn y sus hermanos, que guardan en las puertas*». Son entonces 172.
+En [[Yerushalayim|Yəřūshālayim]], se lo cita entre los cuatro porteros de *1 Crónicas* 9:17. En *Nehemías* 11:19 pasa a ser el primero: «*ʿAqqūv, [[Talmon|Talmōn]] y sus hermanos, que guardan en las puertas*». Son entonces 172.
 
 ## Lo que hay detrás de la puerta
 

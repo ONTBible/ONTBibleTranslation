@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). The name is a wish: “may someone have pity on him”, may he find tenderness.
 
 ## The one who sees his sons leave
 
-Yəřoḥām is from Gədōř. He has two sons, [[Yoʿeʾlah|Yōʿéʾlāh]] and [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], and both went to join Dāwid at Tsīqəlag (*1 Chronicles* 12:8 (12:7)). They are the last names of the band.
+Yəřoḥām is from [[Gedor-ville-de-Yehudah|Gədōř]]. He has two sons, [[Yoʿeʾlah|Yōʿéʾlāh]] and [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], and both went to join [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:8 (12:7)). They are the last names of the band.
 
-There is a town called Gədōř in the mountains of Yəhūdāh (*Joshua* 15:58). The band, however, is from Binyāmin. So it is perhaps another place. A father with the same name, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], is the grandfather of Shəmūʾél.
+There is a town called [[Gedor-ville-de-Yehudah|Gədōř]] in the mountains of [[Yehudah|Yəhūdāh]] (*Joshua* 15:58). The band, however, is from [[Binyamin|Binyāmin]]. So it is perhaps another place. A father with the same name, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], is the grandfather of [[Shemuʾel|Shəmūʾél]].
 
 ## See also
 

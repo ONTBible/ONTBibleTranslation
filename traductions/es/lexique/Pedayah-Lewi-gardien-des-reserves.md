@@ -7,15 +7,15 @@
 - *pe*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pədāyāh* / פְּדָיָה) significa «**YHWH** ha rescatado», como se paga para dejar libre a alguien.
 
 ## Un hombre de Léwī para los Ləwiyyim
 
-Nəḥèmyāh descubre que los Ləwiyyim no han recibido su parte, y que se han ido a vivir de sus campos. «*¿Por qué está abandonada la casa de Dios?*», pregunta a los responsables (*Nehemías* 13:11).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] descubre que los [[Lewi|Ləwiyyim]] no han recibido su parte, y que se han ido a vivir de sus campos. «*¿Por qué está abandonada la casa de Dios?*», pregunta a los responsables (*Nehemías* 13:11).
 
-Confía, pues, los almacenes a tres hombres. [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] es un **kohén**, [[Tsadoq-le-scribe|Tsādōq]] es un escriba, y Pədāyāh es un hombre de Léwī (*Nehemías* 13:13). Esta vez, los que habían sido olvidados tienen a uno de los suyos ante los sacos de grano.
+Confía, pues, los almacenes a tres hombres. [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] es un **kohén**, [[Tsadoq-le-scribe|Tsādōq]] es un escriba, y Pədāyāh es un hombre de [[Lewi|Léwī]] (*Nehemías* 13:13). Esta vez, los que habían sido olvidados tienen a uno de los suyos ante los sacos de grano.
 
 ## El mismo nombre
 

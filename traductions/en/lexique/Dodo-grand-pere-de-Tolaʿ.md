@@ -4,15 +4,15 @@
 
 *doh-DOH* — the stress is on *DOH*.
 
-## The shém
+## The **Shém**
 
 (*Dōdō* / דּוֹדוֹ). The name means “his beloved”.
 
 ## Two generations further up
 
-A man rises to save Yisřāʾél after the death of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]. The book of *Judges* introduces him with his father and his grandfather: “*Tōlāʿ, son of Pūʾāh, son of Dōdō*” (*Judges* 10:1).
+A man rises to save [[Yisraʾel|Yisřāʾél]] after the death of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]. The book of *Judges* introduces him with his father and his grandfather: “[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, son of [[Puʾah-fils-de-Dodo|Pūʾāh]], son of Dōdō*” (*Judges* 10:1).
 
-Dōdō is this grandfather. He is from the tribe of Yissākhāř. The verse says nothing else about him, and his name is written only there. Two fighters of Dāwid's time have a father who is also called Dōdō.
+Dōdō is this grandfather. He is from the tribe of [[Yissakhar|Yissākhāř]]. The verse says nothing else about him, and his name is written only there. Two fighters of [[Dawid|Dāwid]]'s time have a father who is also called Dōdō.
 
 ## See also
 

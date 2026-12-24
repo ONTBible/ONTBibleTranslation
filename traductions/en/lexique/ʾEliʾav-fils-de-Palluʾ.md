@@ -7,23 +7,23 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾāv* / אֱלִיאָב). The name means “**ʾÉl** is father”.
 
 ## A family of the eldest
 
-ʾĔlīʾāv is of the tribe of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], the eldest of Yaʿăqov's sons. His father is [[Palluʾ|Pallūʾ]], and he is the only son the list gives him (*Numbers* 26:8).
+ʾĔlīʾāv is of the tribe of [[Reʾuven|Řəʾūvén]], the eldest of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s sons. His father is [[Palluʾ|Pallūʾ]], and he is the only son the list gives him (*Numbers* 26:8).
 
-He himself has three sons: Nəmūʾél, Dāthān and ʾĂvīřām (*Numbers* 26:9).
+He himself has three sons: [[Nemuʾel|Nəmūʾél]], [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Numbers* 26:9).
 
 ## The name the rebels carry
 
-Two of his sons, [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], refuse to obey Moshèh. Each time their story is told in the Tōřāh, we are reminded whose sons they are: “*the sons of ʾĔlīʾāv*” (*Numbers* 16:12; *Deuteronomy* 11:6).
+Two of his sons, [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], refuse to obey [[Mosheh|Moshèh]]. Each time their story is told in the Tōřāh, we are reminded whose sons they are: “*the sons of ʾĔlīʾāv*” (*Numbers* 16:12; *Deuteronomy* 11:6).
 
 The earth swallows up these two sons with their houses. The text does not say whether their father was still alive on that day. It does not blame him for anything.
 
-At the same time, another [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]], son of Ḥélon, is the leader of the tribe of Zəvūlun.
+At the same time, another [[ʾEliʾav-fils-de-Ḥelon|ʾĔlīʾāv]], son of [[Ḥelon|Ḥélon]], is the leader of the tribe of [[Zevulun|Zəvūlun]].
 
 ## See also
 

@@ -2,21 +2,21 @@
 
 ## A forbidden trade
 
-She lives at ʿÉn-Dōř. She makes the dead speak. It is forbidden: King [[Shaʾul-fils-de-Qish|Shāʾūl]] himself has driven out of the country those who do it. The text does not give her name.
+She lives at [[ʿEn-Dor|ʿÉn-Dōř]]. She makes the dead speak. It is forbidden: King [[Shaʾul-fils-de-Qish|Shāʾūl]] himself has driven out of the country those who do it. The text does not give her name.
 
-Now the king is afraid. The army of the Pəlishtīm is there, and **YHWH** no longer answers him. He asks his servants to find him a woman who questions the dead. They know at once where to go.
+Now the king is afraid. The army of the [[Pelishtim|Pəlishtīm]] is there, and **YHWH** no longer answers him. He asks his servants to find him a woman who questions the dead. They know at once where to go.
 
 ## The visit by night
 
-He changes his clothes and comes by night, with two men. She is wary: “*You know what Shāʾūl has done. Why are you setting a trap for my **nèfèsh**, to have me killed?*” (*1 Samuel* 28:9). Her **nèfèsh** is her very life. He swears to her by **YHWH** that nothing will happen to her.
+He changes his clothes and comes by night, with two men. She is wary: “*You know what [[Shaʾul-fils-de-Qish|Shāʾūl]] has done. Why are you setting a trap for my **nèfèsh**, to have me killed?*” (*1 Samuel* 28:9). Her **nèfèsh** is her very life. He swears to her by **YHWH** that nothing will happen to her.
 
-“*Whom shall I bring up for you?*” He answers: [[Shemuʾel|Shəmūʾél]]. She sees him, and she cries out: “*Why have you deceived me? You are Shāʾūl!*” (*1 Samuel* 28:12). The text does not explain how she understands it at that moment.
+“*Whom shall I bring up for you?*” He answers: [[Shemuʾel|Shəmūʾél]]. She sees him, and she cries out: “*Why have you deceived me? You are [[Shaʾul-fils-de-Qish|Shāʾūl]]!*” (*1 Samuel* 28:12). The text does not explain how she understands it at that moment.
 
 ## What she sees
 
-The king himself sees nothing. He has to ask her. “*I saw **ʾĕlohīm** coming up from the earth*” (*1 Samuel* 28:13). The word, in the plural, here means what comes from the other world. What does he look like? “*An old man is coming up, wrapped in a cloak*” (*1 Samuel* 28:14). Shāʾūl recognizes Shəmūʾél.
+The king himself sees nothing. He has to ask her. “*I saw **ʾĕlohīm** coming up from the earth*” (*1 Samuel* 28:13). The word, in the plural, here means what comes from the other world. What does he look like? “*An old man is coming up, wrapped in a cloak*” (*1 Samuel* 28:14). [[Shaʾul-fils-de-Qish|Shāʾūl]] recognizes [[Shemuʾel|Shəmūʾél]].
 
-The dead man announces the defeat to the king: “*Tomorrow, you and your sons will be with me*” (*1 Samuel* 28:19). Shāʾūl falls full length on the ground. He has eaten nothing for a day and a night.
+The dead man announces the defeat to the king: “*Tomorrow, you and your sons will be with me*” (*1 Samuel* 28:19). [[Shaʾul-fils-de-Qish|Shāʾūl]] falls full length on the ground. He has eaten nothing for a day and a night.
 
 ## A piece of bread
 

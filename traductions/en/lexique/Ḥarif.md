@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥāřīf* / חָרִיף) probably comes from *ḥořèf*, the cold season, autumn and winter.
 
@@ -15,7 +15,7 @@
 
 Ḥāřīf is the eighteenth of the leaders of the people who seal the pledge, before [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]] (*Nehemiah* 10:20 (10:19)).
 
-At the first return from Bāvèl, a family called Ḥāřīf numbered 112 men (*Nehemiah* 7:24). The book of *Ezra* also gives a family of 112 men, but it calls it Yōřāh (*Ezra* 2:18). In Hebrew, *yōřèh* is the first rain of autumn. The two names perhaps speak of the same season, and of the same family.
+At the first return from [[Bavel|Bāvèl]], a family called Ḥāřīf numbered 112 men (*Nehemiah* 7:24). The book of *Ezra* also gives a family of 112 men, but it calls it [[Yorah|Yōřāh]] (*Ezra* 2:18). In Hebrew, *yōřèh* is the first rain of autumn. The two names perhaps speak of the same season, and of the same family.
 
 ## How we know this
 

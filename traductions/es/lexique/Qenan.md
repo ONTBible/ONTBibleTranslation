@@ -7,9 +7,9 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-*Qénān* (*Qénān* / קֵינָן) se parece mucho a [[Qayin]]: ==es casi el mismo nombre, un poco alargado==. Si tienen el mismo origen, quizá significaría también «herrero». No es seguro. En Arabia del sur, el mismo nombre es el de una divinidad.
+*Qénān* (*Qénān* / קֵינָן) se parece mucho a [[Qayin]]: ==es casi el mismo nombre, un poco alargado==. Si tienen el mismo origen, quizá significaría también «herrero». No es seguro. En Arabia meridional, el mismo nombre es el de una divinidad.
 
 ## Dos listas que se responden
 
@@ -50,7 +50,7 @@ Otra persona lo lleva.
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí seis veces: cinco en *Génesis* 5, una en *1 Crónicas* 1:2.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, páginas 131 a 138, para el vínculo con Qayin y para la comparación de las dos listas.
-- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קֵינָן, para la divinidad de Arabia del sur.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קֵינָן, para la divinidad de Arabia meridional.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), la gran recopilación de los antiguos maestros sobre el Génesis: Naʿămāh, mujer de Noaḥ según uno, otra Naʿămāh según sus colegas.
 
 ## Source

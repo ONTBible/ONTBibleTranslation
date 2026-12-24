@@ -9,7 +9,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) — un verbo, y *Yāhū*. Pero ==¿qué verbo? El nombre no lo dice==, y la ONT no decide. Se lee en él *řūm* (רוּם) — ==**YHWH** eleva==. Se lee también *řāmāh* (רָמָה), el verbo de lo que se lanza, el del caballo y su jinete arrojados al mar: ==**YHWH** lanza==, o ==**YHWH** funda==, como se echa una piedra angular. Otros más entienden ==**YHWH** desata==.
 
@@ -17,7 +17,7 @@ Todas las lecturas dicen un gesto de **YHWH**, y ==ninguna habla de aquel que ll
 
 ## El niño que no sabe hablar
 
-Es hijo de Ḥilqiyyāhū, ==de una familia de **kohén**== establecida en [[ʿAnatot|ʿĂnāthōth]], en el país de [[Binyāmīn]], a una hora de camino más o menos al septentrión de [[Yerushalayim|Yəřūshālayim]] (*Jeremías* 1:1). La palabra le llega el año trece del rey [[Yoʾshiyyāhū]].
+Es hijo de [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]], ==de una familia de **kohén**== establecida en [[ʿAnatot|ʿĂnāthōth]], en el país de [[Binyāmin]], a una hora de camino más o menos al septentrión de [[Yerushalayim|Yəřūshālayim]] (*Jeremías* 1:1). La palabra le llega el año trece del rey [[Yoʾshiyyāhū]].
 
 Ella empieza antes que él: «*antes de moldearte en el vientre, te conocí*» — *yātsař*, el gesto del alfarero, y *yādaʿ*, el conocer desde dentro. «*Te he instalado* **nāvīʾ** *para los* **gōyim**» (*Jeremías* 1:5).
 
@@ -29,9 +29,9 @@ Luego, una escena de aprendizaje. «*¿Qué ves?*» — una rama de almendro, *s
 
 Su cargo cabe en seis verbos, ==cuatro para deshacer y dos para hacer==: arrancar, derribar, perder, volcar — construir, plantar (*Jeremías* 1:10). Pasará casi toda su vida en los cuatro primeros.
 
-Anuncia la caída de la ciudad durante cuarenta años, bajo cinco reyes. Lo golpean, lo ponen en el cepo, lo bajan con cuerdas a una cisterna sin agua donde ==se hunde en el barro== (*Jeremías* 38:6). Un extranjero, ʿÈvèd-Mèlèkh el Kūshī, lo saca de allí con trapos viejos.
+Anuncia la caída de la ciudad durante cuarenta años, bajo cinco reyes. Lo golpean, lo ponen en el cepo, lo bajan con cuerdas a una cisterna sin agua donde ==se hunde en el barro== (*Jeremías* 38:6). Un extranjero, [[ʿEved-Melekh|ʿÈvèd Mèlèkh]] el Kūshī, lo saca de allí con trapos viejos.
 
-Un día, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] anuncia delante de todo el pueblo que el exilio terminará en dos años. Yiřməyāhū responde «*ʾāmén*»: que así sea, si es verdad (*Jeremías* 28:6). Entonces Ḥănanyāh le quita el yugo de madera que llevaba al cuello, y lo rompe. ==Él no responde nada, y se va== (28:10-11). Luego le llega la palabra, y vuelve a decirla: en lugar de la madera, ==un yugo de hierro== (28:13).
+Un día, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] anuncia delante de todo el pueblo que el exilio terminará en dos años. Yiřməyāhū responde «*ʾāmén*»: que así sea, si es verdad (*Jeremías* 28:6). Entonces [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] le quita el yugo de madera que llevaba al cuello, y lo rompe. ==Él no responde nada, y se va== (28:10-11). Luego le llega la palabra, y vuelve a decirla: en lugar de la madera, ==un yugo de hierro== (28:13).
 
 Y durante el asedio, ==compra un campo== en [[ʿAnatot|ʿĂnāthōth]], ==en un país ya perdido==. Pesa la plata, escribe el acta, la sella ante testigos, y hace que [[Bāřūkh]] la deposite en un **kəlī** de barro, ==para que dure muchos días==. El texto dice por qué: «*todavía se comprarán casas, campos y viñas en este país*» (*Jeremías* 32:15).
 

@@ -6,19 +6,19 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Filippos* / Φίλιππος). Es un nombre griego: *filos*, el amigo, y *hippos*, el caballo. Significa «que ama los caballos».
 
 ## El hermano al que le quitan su mujer
 
-Filippos es el hermano de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], que gobierna el Gālīl. Estaba casado con [[Herodias|Hērōdias]]. Hērōdēs la tomó para sí. El relato no cuenta ni cómo ocurrió, ni lo que Filippos pensó de ello.
+Filippos es el hermano de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], que gobierna el [[Galil|Gālīl]]. Estaba casado con [[Herodias|Hērōdias]]. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] la tomó para sí. El relato no cuenta ni cómo ocurrió, ni lo que Filippos pensó de ello.
 
-Es [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] quien protesta. La ley de Moshèh prohíbe tomar a la **ʾishshāh** del propio hermano (*Levítico* 20:21). Se lo dice a Hērōdēs, y lo meten en la cárcel (*Mateo* 14:3-4). *Lucas* cuenta el mismo asunto, sin dar el nombre del hermano (*Lucas* 3:19).
+Es [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] quien protesta. La ley de [[Mosheh|Moshèh]] prohíbe tomar a la **ʾishshāh** del propio hermano (*Levítico* 20:21). Se lo dice a [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], y lo meten en la cárcel (*Mateo* 14:3-4). *Lucas* cuenta el mismo asunto, sin dar el nombre del hermano (*Lucas* 3:19).
 
 ## ¿Uno o dos Filippos?
 
-*Lucas* cita también a un [[Filippos-tetrarque-de-l-Itouraia|Filippos]], hermano de Hērōdēs, que gobierna unas regiones al oriente del Yařdén (*Lucas* 3:1). ¿Es el mismo hombre? Nada lo dice en los relatos. A menudo se piensa que se trata de dos hermanos distintos.
+*Lucas* cita también a un [[Filippos-tetrarque-de-l-Itouraia|Filippos]], hermano de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], que gobierna unas regiones al oriente del [[Yarden|Yařdén]] (*Lucas* 3:1). ¿Es el mismo hombre? Nada lo dice en los relatos. A menudo se piensa que se trata de dos hermanos distintos.
 
 ## Ver también
 

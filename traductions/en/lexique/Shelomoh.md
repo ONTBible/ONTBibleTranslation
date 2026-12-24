@@ -8,9 +8,9 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Shəlomoh* / שְׁלֹמֹה) — built on the root ש־ל־ם, that of **shālōm**: what is whole, what lacks nothing. The corpus itself reads the name this way. Before the birth, **YHWH** says to [[Dāwid]] that his son will be an **ʾīsh** of rest, ==for Shəlomoh will be his name, and I will give **shālōm** and quiet to Yisřāʾél in his days== (*1 Chronicles* 22:9).
+(*Shəlomoh* / שְׁלֹמֹה) — built on the root ש־ל־ם, that of **shālōm**: what is whole, what lacks nothing. The corpus itself reads the name this way. Before the birth, **YHWH** says to [[Dāwid]] that his son will be an **ʾīsh** of rest, ==for Shəlomoh will be his name, and I will give **shālōm** and quiet to [[Yisraʾel|Yisřāʾél]] in his days== (*1 Chronicles* 22:9).
 
 Another reading has been proposed, from the verb of the same root, *shillém* — ==to restore, to make up for==. The child is born after the death of the first son of [[Bat-Shevaʿ|Bath-Shèvaʿ]], and his name would say ==what makes up for== that loss. The story of the birth does not say so.
 
@@ -28,7 +28,7 @@ He is young, and he is king. At [[Givʿōn]], at night, **YHWH** speaks to him i
 
 Two women come before him with a living child and a dead child. Each one says: the living one is mine. He asks for a sword and orders the child to be cut in two. One of them cries out, because ==her insides burn for her son==: give him to her, but do not kill him (3:26).
 
-All Yisřāʾél hears of it, and sees ==that the **ḥokhmāh** of **ʾĔlohīm** is in him to do **mishpāt**== (3:28). Here **ḥokhmāh** is not knowledge: it is ==what brings a judgment to its right end==.
+All [[Yisraʾel|Yisřāʾél]] hears of it, and sees ==that the **ḥokhmāh** of **ʾĔlohīm** is in him to do **mishpāt**== (3:28). Here **ḥokhmāh** is not knowledge: it is ==what brings a judgment to its right end==.
 
 ## The house he builds
 
@@ -46,7 +46,7 @@ After him, the **mamlākhāh** is torn apart. [[ʾĂḥiyyāh]] the **nāvīʾ**
 
 ## What is attributed to him
 
-*Mishlé* opens with ==the proverbs of Shəlomoh, son of Dāwid== (*Proverbs* 1:1), and part of it was copied out by the men of [[Ḥizqiyyāhū]] (25:1). The Song of Songs is said to be ==of Shəlomoh== (*Song of Songs* 1:1), and two psalms bear his name (*Psalms* 72 and 127). [[Qohelet|Qohèlèth]] calls himself ==son of Dāwid, king in Yəřūshālayim== (*Ecclesiastes* 1:1). ==He does not say his name.== Tradition has read him as Shəlomoh; the text does not name him.
+*Mishlé* opens with ==the proverbs of Shəlomoh, son of [[Dawid|Dāwid]]== (*Proverbs* 1:1), and part of it was copied out by the men of [[Ḥizqiyyāhū]] (25:1). The Song of Songs is said to be ==of Shəlomoh== (*Song of Songs* 1:1), and two psalms bear his name (*Psalms* 72 and 127). [[Qohelet|Qohèlèth]] calls himself ==son of [[Dawid|Dāwid]], king in [[Yerushalayim|Yəřūshālayim]]== (*Ecclesiastes* 1:1). ==He does not say his name.== Tradition has read him as Shəlomoh; the text does not name him.
 
 ## In the Bəsōřōth
 

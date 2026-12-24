@@ -7,7 +7,7 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Tsādōq* / צָדוֹק) significa «justo». Es de la misma familia que **tsədāqāh**, lo que es recto.
 
@@ -15,7 +15,7 @@
 
 Tsādōq es el vigésimo quinto de los jefes del pueblo. Su vecino es [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Nehemías* 10:22 (10:21)).
 
-En la muralla, un [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], hijo de Baʿănāʾ, trabajaba justo al lado del nieto de un Məshézavʾél (*Nehemías* 3:4). Así que las dos familias quizá eran vecinas, y sería el mismo Tsādōq. Pero otro reparó el muro delante de su casa, y un tercero es escriba (*Nehemías* 3:29 y 13:13). No se puede decidir.
+En la muralla, un [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], hijo de [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], trabajaba justo al lado del nieto de un [[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]] (*Nehemías* 3:4). Así que las dos familias quizá eran vecinas, y sería el mismo Tsādōq. Pero otro reparó el muro delante de su casa, y un tercero es escriba (*Nehemías* 3:29 y 13:13). No se puede decidir.
 
 ## El mismo nombre
 

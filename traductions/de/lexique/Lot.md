@@ -6,9 +6,9 @@
 
 - *t*: deutlich zu hören, auch am Wortende.
 
-## Der shém
+## Der **Shém**
 
-(*Lōt* / לוֹט). Man hört darin ein seltenes Verb, *lūt*, ==einhüllen==. Das Schwert von Golyāth ist „*in einen Mantel eingehüllt*“ (*1. Samuel* 21:10 (21:9)). ʾÉliyyāhū hüllt sein Gesicht ein, als er die Stimme hört (*1. Könige* 19:13). In *Jesaja* 25:7 ist *lōt* sogar ein Hauptwort: ==der Schleier==, der auf allen Völkern liegt.
+(*Lōt* / לוֹט). Man hört darin ein seltenes Verb, *lūt*, ==einhüllen==. Das Schwert von [[Golyat|Golyāth]] ist „*in einen Mantel eingehüllt*“ (*1. Samuel* 21:10 (21:9)). [[ʾEliyyahu|ʾÉliyyāhū]] hüllt sein Gesicht ein, als er die Stimme hört (*1. Könige* 19:13). In *Jesaja* 25:7 ist *lōt* sogar ein Hauptwort: ==der Schleier==, der auf allen Völkern liegt.
 
 ==Der Text stellt diese Verbindung nie selbst her==, und die Herkunft des Namens bleibt dunkel. Aber das Ohr hört sie, bei einem Mann, der so spät sehen wird, wo er wohnt.
 
@@ -35,7 +35,7 @@ An jenem Abend öffnet er zwei Unbekannten sein Haus. Er schützt sie so sehr, d
 
 Im Morgengrauen muss man fliehen. ==Und er zögert.== Da nehmen die **malʾākhīm** ihn an der Hand, ihn, seine **ʾishshāh** und seine beiden Töchter, „*durch das Mitleid von **YHWH** mit ihm*“ (*Genesis* 19:16). Er selbst wird sagen, dass ein großer **ḥèsèd** seine **nèfèsh** am Leben erhalten hat (*Genesis* 19:19).
 
-Er endet in einer Höhle, mit seinen Töchtern. Sie glauben, dass kein Mann mehr auf der Erde ist, machen ihn betrunken und bekommen von ihm zwei Söhne: [[Moʾav|Mōʾāv]] und Bèn-ʿAmmī (*Genesis* 19:30-38). Zwei Völker werden daraus hervorgehen. Und **YHWH** wird Yisřāʾél verbieten, ihr Land anzurühren, denn er hat es „*den Söhnen von Lōt*“ gegeben (*Deuteronomium* 2:9 und 2:19).
+Er endet in einer Höhle, mit seinen Töchtern. Sie glauben, dass kein Mann mehr auf der Erde ist, machen ihn betrunken und bekommen von ihm zwei Söhne: [[Moʾav|Mōʾāv]] und [[Ben-ʿAmmi|Bèn-ʿAmmī]] (*Genesis* 19:30-38). Zwei Völker werden daraus hervorgehen. Und **YHWH** wird [[Yisraʾel|Yisřāʾél]] verbieten, ihr Land anzurühren, denn er hat es „*den Söhnen von Lōt*“ gegeben (*Deuteronomium* 2:9 und 2:19).
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *shsh*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾAshshūř* / אַשּׁוּר) es el nombre de una ciudad a orillas del Tigris, y luego del país que creció a su alrededor: ==Asiria==. Es también el nombre de su dios.
 
@@ -24,13 +24,13 @@ El texto hebreo, en cambio, habla del país, del pueblo y del antepasado. No hab
 
 Vuelve dos veces en la tabla de las naciones. La primera es difícil: *min hā-ʾāřèts ha-hīʾ yātsāʾ ʾAshshūř* (מִן הָאָרֶץ הַהִוא יָצָא אַשּׁוּר), *Génesis* 10:11. ==El hebreo se lee de dos maneras.== O bien «de aquel país salió ʾAshshūř», y es él quien construye. O bien «de aquel país salió hacia ʾAshshūř», y es [[Nimřod]], de quien se hablaba justo antes, quien sube desde [[Shinʿāř]] y construye al septentrión. La Biblia griega eligió la primera. Otros lectores siguen la segunda. El versículo no decide.
 
-Lo que se construye, en todo caso, tiene nombre: [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kèlaḥ]], y Řèsèn entre las dos.
+Lo que se construye, en todo caso, tiene nombre: [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kèlaḥ]], y [[Resen|Řèsèn]] entre las dos.
 
-La segunda vez, en el versículo 22, ʾAshshūř es ==un hijo de [[Shem-fils-de-Noaḥ|Shém]]==. El mismo nombre toca, pues, dos casas: la de [[Ḥām]], por [[Nimřod]], y la de Shém. La tabla lo escribe y no lo explica.
+La segunda vez, en el versículo 22, ʾAshshūř es ==un hijo de [[Shem-fils-de-Noaḥ|Shém]]==. El mismo nombre toca, pues, dos casas: la de [[Ḥām]], por [[Nimřod]], y la de [[Shem-fils-de-Noaḥ|Shém]]. La tabla lo escribe y no lo explica.
 
 ## Lo que llegará a ser
 
-El *Génesis* no dice más. El resto vendrá mucho después, y será duro. En *2 Reyes* 17:6, el **mèlèkh** de ʾAshshūř toma Shoməřōn y ==se lleva a Yisřāʾél lejos de su país==.
+El *Génesis* no dice más. El resto vendrá mucho después, y será duro. En *2 Reyes* 17:6, el **mèlèkh** de ʾAshshūř toma [[Shomron|Shoməřōn]] y ==se lleva a [[Yisraʾel|Yisřāʾél]] lejos de su país==.
 
 Sin embargo, *Isaías* 10:5 le da un nombre extraño: «*ʾAshshūř, vara de mi ira*» (*shévèt ʾappī* / שֵׁבֶט אַפִּי). El imperio cree marchar para sí mismo. En boca de **YHWH**, no es más que una vara en una mano.
 

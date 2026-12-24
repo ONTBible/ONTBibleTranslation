@@ -9,13 +9,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Bèn-Ḥèsèd* / בֶּן־חֶסֶד). El nombre significa «hijo de Ḥèsèd». Ahora bien, **ḥèsèd** es también una palabra corriente: la bondad fiel hacia aquellos con quienes se está vinculado.
+(*Bèn-Ḥèsèd* / בֶּן־חֶסֶד). El nombre significa «hijo de [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]]». Ahora bien, **ḥèsèd** es también una palabra corriente: la bondad fiel hacia aquellos con quienes se está vinculado.
 
 ## El país de Ḥéfèř
 
-Bèn-Ḥèsèd es el tercero de los doce administradores de [[Shelomoh|Shəlomoh]]. Tiene su puesto en ʾĂřubbōth. «*Suyos, Sokhoh y todo el país de Ḥéfèř*», precisa la lista (*1 Reyes* 4:10).
+Bèn-Ḥèsèd es el tercero de los doce administradores de [[Shelomoh|Shəlomoh]]. Tiene su puesto en [[ʾArubbot|ʾĂřubbōth]]. «*Suyos, Sokhoh y todo el país de [[Ḥefer-ville-de-Kenaʿan|Ḥéfèř]]*», precisa la lista (*1 Reyes* 4:10).
 
 Debe encontrar allí, un mes al año, el alimento de la casa del **mèlèkh**. Los administradores suministran también la cebada y la paja de los caballos (*1 Reyes* 5:8 (4:28)).
 

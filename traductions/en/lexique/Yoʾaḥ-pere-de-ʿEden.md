@@ -7,13 +7,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāḥ* / יוֹאָח) means “**YHWH** is brother”.
 
 ## The same as his neighbor?
 
-The verse gives one after the other: “*Yōʾāḥ son of Zimmāh, and ʿÉdèn son of Yōʾāḥ*” (*2 Chronicles* 29:12). The father of [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]] is perhaps [[Yoʾaḥ-fils-de-Zimmah|the man just named]]. Father and son would then have gone off to work together. It may also be another man, for the name comes back several times among the Ləwiyyim. The text does not decide.
+The verse gives one after the other: “*Yōʾāḥ son of [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]], and [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]] son of Yōʾāḥ*” (*2 Chronicles* 29:12). The father of [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]] is perhaps [[Yoʾaḥ-fils-de-Zimmah|the man just named]]. Father and son would then have gone off to work together. It may also be another man, for the name comes back several times among the [[Lewi|Ləwiyyim]]. The text does not decide.
 
 ## See also
 

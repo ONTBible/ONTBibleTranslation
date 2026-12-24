@@ -9,11 +9,11 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥèvřōn* / חֶבְרוֹן). Se oye en él *ḥāvéř* (חָבֵר), el compañero, aquel con quien se está unido. ==El lugar donde la gente se une.==
 
-El nombre antiguo era *Qiřyath ʾAřbaʿ*, y el texto lo recuerda varias veces (*Génesis* 23:2). Se puede oír «la ciudad de los cuatro». Pero *Josué* 14:15 lo explica por un hombre, ʾAřbaʿ, el más grande de los ʿĂnāqīm.
+El nombre antiguo era *Qiřyath ʾAřbaʿ*, y el texto lo recuerda varias veces (*Génesis* 23:2). Se puede oír «la ciudad de los cuatro». Pero *Josué* 14:15 lo explica por un hombre, [[ʾArbaʿ|ʾAřbaʿ]], el más grande de los [[ʿAnaqim|ʿĂnāqīm]].
 
 ## La tienda, luego la tumba
 
@@ -21,13 +21,13 @@ El nombre antiguo era *Qiřyath ʾAřbaʿ*, y el texto lo recuerda varias veces 
 
 Es allí donde se une a sus vecinos, y allí donde vienen a decirle que [[Lōt]] está prisionero. ==El nombre de la ciudad va bien con lo que ocurre en ella==, aunque el texto no hace la relación.
 
-Mucho más tarde, compra allí un campo y una cueva, en Makhpélāh, para enterrar a [[Sāřāh]] (23:19). A él también lo acostarán allí (25:9), y luego a [[Yitsḥāq]], Řivqāh, Léʾāh y Yaʿăqov. ==El hombre a quien se le había prometido todo el país posee en él, primero, una tumba.==
+Mucho más tarde, compra allí un campo y una cueva, en [[Makhpelah|Makhpélāh]], para enterrar a [[Sāřāh]] (23:19). A él también lo acostarán allí (25:9), y luego a [[Yitsḥāq]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]] y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==El hombre a quien se le había prometido todo el país posee en él, primero, una tumba.==
 
 ## La ciudad de Dāwid
 
-*Números* 13:22 dice que fue construida siete años antes que Tsoʿan, en [[Mitsřayim]]. Era una manera de decir: es muy vieja. Las excavaciones están de acuerdo. En la colina de Tell er-Rumeida se ha encontrado una ciudad fortificada ya en la Edad del Bronce.
+*Números* 13:22 dice que fue construida siete años antes que [[Tsoʿan]], en [[Mitsřayim]]. Era una manera de decir: es muy vieja. Las excavaciones están de acuerdo. En la colina de Tell er-Rumeida se ha encontrado una ciudad fortificada ya en la Edad del Bronce.
 
-Es en Ḥèvřōn donde Dāwid reina primero, siete años y seis meses (*2 Samuel* 2:11). Y es allí adonde todo Yisřāʾél viene a él. «*El rey Dāwid cortó para ellos una **bəřīth** en Ḥèvřōn*» (5:3). ==Una vez más, allí la gente se une.==
+Es en Ḥèvřōn donde [[Dawid|Dāwid]] reina primero, siete años y seis meses (*2 Samuel* 2:11). Y es allí adonde todo [[Yisraʾel|Yisřāʾél]] viene a él. «*El rey [[Dawid|Dāwid]] cortó para ellos una **bəřīth** en Ḥèvřōn*» (5:3). ==Una vez más, allí la gente se une.==
 
 ## Ver también
 

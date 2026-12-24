@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzīzāʾ* / עֲזִיזָא) comes from a Hebrew verb that means “to be strong”. No one else has this name in the Bible.
 
 ## In the rain
 
-It is the ninth month, in the middle of the rainy season. All the men have three days to come to Yəřūshālayim. Whoever does not come will lose his goods. They sit down in the square, in front of the house of God. They tremble, because of the matter and because of the rain (*Ezra* 10:8-9). The matter is the marriages with foreign women. ʿĂzīzāʾ, of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], is one of the men concerned (*Ezra* 10:27).
+It is the ninth month, in the middle of the rainy season. All the men have three days to come to [[Yerushalayim|Yəřūshālayim]]. Whoever does not come will lose his goods. They sit down in the square, in front of the house of God. They tremble, because of the matter and because of the rain (*Ezra* 10:8-9). The matter is the marriages with foreign women. ʿĂzīzāʾ, of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], is one of the men concerned (*Ezra* 10:27).
 
 ## How we know this
 

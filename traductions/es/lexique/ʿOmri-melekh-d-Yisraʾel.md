@@ -8,39 +8,39 @@
 - *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿOmřī* / עׇמְרִי). No se sabe bien qué significa este nombre.
 
 ## Elegido por los soldados
 
-ʿOmřī es el general del ejército de Yisřāʾél. Acampa con sus hombres delante de Gibbəthōn, una ciudad de los Pəlishtīm. Se enteran de que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un oficial de los carros, ha matado al **mèlèkh** en Tiřtsāh. Ese mismo día, en pleno campamento, los soldados hacen de ʿOmřī su **mèlèkh** (*1 Reyes* 16:16).
+ʿOmřī es el general del ejército de [[Yisraʾel|Yisřāʾél]]. Acampa con sus hombres delante de [[Gibbeton|Gibbəthōn]], una ciudad de los [[Pelishtim|Pəlishtīm]]. Se enteran de que [[Zimri-melekh-pendant-sept-jours|Zimřī]], un oficial de los carros, ha matado al **mèlèkh** en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Ese mismo día, en pleno campamento, los soldados hacen de ʿOmřī su **mèlèkh** (*1 Reyes* 16:16).
 
-Levanta el sitio y marcha sobre Tiřtsāh. La ciudad cae. Zimřī arde con el palacio.
+Levanta el sitio y marcha sobre [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. La ciudad cae. [[Zimri-melekh-pendant-sept-jours|Zimřī]] arde con el palacio.
 
 ## Un país partido en dos
 
-Todavía no hay nada ganado. La mitad del pueblo quiere otro **mèlèkh**, [[Tivni|Tivnī]], hijo de [[Ginat|Gīnath]]. El texto no cuenta la lucha. Da su resultado: «*Tivnī murió, y ʿOmřī reinó*» (*1 Reyes* 16:22).
+Todavía no hay nada ganado. La mitad del pueblo quiere otro **mèlèkh**, [[Tivni|Tivnī]], hijo de [[Ginat|Gīnath]]. El texto no cuenta la lucha. Da su resultado: «[[Tivni|Tivnī]] *murió, y ʿOmřī reinó*» (*1 Reyes* 16:22).
 
-Según las fechas, esa división duró varios años. Zimřī muere el año vigésimo séptimo de [[ʾAsaʾ|ʾĀsāʾ]], y el reinado de ʿOmřī se cuenta a partir del trigésimo primero (*1 Reyes* 16:15.23).
+Según las fechas, esta división duró varios años. [[Zimri-melekh-pendant-sept-jours|Zimřī]] muere en el año veintisiete de [[ʾAsaʾ|ʾĀsāʾ]], y el reinado de ʿOmřī se cuenta a partir del treinta y uno (*1 Reyes* 16:15 y 16:23).
 
 ## Compra una montaña
 
-Durante seis años, ʿOmřī reina en Tiřtsāh. Luego se da una capital nueva.
+Durante seis años, ʿOmřī reina en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Luego se da una capital nueva.
 
-Elige una montaña y se la compra a su dueño, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], por dos *kikkāř* de plata. Un *kikkāř* pesa más de treinta kilos. ==Construye en ella una ciudad y la llama Shoməřōn, por el nombre del vendedor== (*1 Reyes* 16:24). Los **məlākhīm** de Yisřāʾél reinarán en ella hasta el fin del país, y allí lo entierran.
+Elige una montaña y se la compra a su dueño, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], por dos *kikkāř* de plata. Un *kikkāř* pesa más de treinta kilos. ==Construye en ella una ciudad y la llama [[Shomron|Shoməřōn]], por el nombre del vendedor== (*1 Reyes* 16:24). Los **məlākhīm** de [[Yisraʾel|Yisřāʾél]] reinarán en ella hasta el fin del país, y allí lo entierran.
 
 ## Lo que el libro recuerda de él
 
-El libro de los *Reyes* habla de su poder, pero no cuenta nada de él. Remite al lector a otro libro, hoy perdido. Su juicio cabe en una frase: ʿOmřī hizo el **řaʿ**, lo que destruye, «*más que todos los que habían sido antes de él*» (*1 Reyes* 16:25). Conservó los becerros de oro de Yāřovʿām.
+El libro de los *Reyes* habla de su poder, pero no cuenta nada de él. Remite al lector a otro libro, hoy perdido. Su juicio cabe en una frase: ʿOmřī hizo el **řaʿ**, lo que destruye, «*más que todos los que habían sido antes de él*» (*1 Reyes* 16:25). Conservó los becerros de oro de [[Yarovʿam|Yāřovʿām]].
 
 Su hijo [[ʾAḥʾav|ʾAḥʾāv]] le sucede. El texto dirá de él lo mismo, en peor (*1 Reyes* 16:30).
 
 ## Hasta Yəřūshālayim
 
-Su familia entra también en la casa de Dāwid. A [[ʿAtalyah|ʿĂthalyāhū]], madre de un **mèlèkh** de Yəhūdāh, se la llama «*hija de ʿOmřī*» (*2 Reyes* 8:26). Otro versículo dice que el marido se había casado con una hija de ʾAḥʾāv (*2 Reyes* 8:18). Sería, pues, la nieta de ʿOmřī: en hebreo, «hija» también puede decir eso.
+Su familia entra también en la casa de [[Dawid|Dāwid]]. A [[ʿAtalyah|ʿĂthalyāhū]], madre de un **mèlèkh** de [[Yehudah|Yəhūdāh]], se la llama «*hija de ʿOmřī*» (*2 Reyes* 8:26). Otro versículo dice que el marido se había casado con una hija de [[ʾAḥʾav|ʾAḥʾāv]] (*2 Reyes* 8:18). Sería, pues, la nieta de ʿOmřī: en hebreo, «hija» también puede decir eso.
 
-Más de un siglo después de su muerte, todavía se habla de él. El **nāvīʾ** Mīkhāh reprocha a la gente de su tiempo que guarde «*las reglas de ʿOmřī*» y que haga como la casa de ʾAḥʾāv (*Miqueas* 6:16).
+Más de un siglo después de su muerte, todavía se habla de él. El **nāvīʾ** [[Mikhah|Mīkhāh]] reprocha a la gente de su tiempo que guarde «*las reglas de ʿOmřī*» y que haga como la casa de [[ʾAḥʾav|ʾAḥʾāv]] (*Miqueas* 6:16).
 
 ## Ver también
 

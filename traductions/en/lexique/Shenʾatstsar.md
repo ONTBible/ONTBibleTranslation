@@ -11,15 +11,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Shènʾatstsař* / שֶׁנְאַצַּר). This is not a Hebrew name. It probably comes from the language of Bāvèl, and its meaning is not certain.
+(*Shènʾatstsař* / שֶׁנְאַצַּר). This is not a Hebrew name. It probably comes from the language of [[Bavel|Bāvèl]], and its meaning is not certain.
 
 ## A name from the land of the victors
 
-In the same verse, four names out of six have a short form of **YHWH** in them: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], Yəqamyāh, Yəhōshāmāʿ and Nədavyāh. Shènʾatstsař, in the middle of them, has a name from Bāvèl (*1 Chronicles* 3:18). This family of the house of Dāwid is living there in captivity at the time.
+In the same verse, four names out of six have a short form of **YHWH** in them: [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], [[Yeqamyah-de-la-maison-de-Dawid|Yəqamyāh]], [[Yehoshamaʿ|Yəhōshāmāʿ]] and [[Nedavyah|Nədavyāh]]. Shènʾatstsař, in the middle of them, has a name from [[Bavel|Bāvèl]] (*1 Chronicles* 3:18). This family of the house of [[Dawid|Dāwid]] is living there in captivity at the time.
 
-At the return, the objects of the house of **YHWH** are handed over to a leader of Yəhūdāh named Shéshbatstsař (*Ezra* 1:8). The two names look alike. Is it the same man? No verse says so.
+At the return, the objects of the house of **YHWH** are handed over to a leader of [[Yehudah|Yəhūdāh]] named [[Sheshbatstsar-chef-de-Yehudah|Shéshbatstsař]] (*Ezra* 1:8). The two names look alike. Is it the same man? No verse says so.
 
 ## See also
 

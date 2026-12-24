@@ -10,7 +10,7 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means. About twenty men bear it in the Bible.
 
@@ -18,7 +18,7 @@
 
 Məshullām is the twenty-second of the chiefs of the people on the written pledge (*Nehemiah* 10:21 (10:20)). Higher up, [[Meshullam-kohen-qui-scelle-l-engagement|a Məshullām]] has already put his seal, among the **kohănīm**.
 
-Two men of this name worked on the wall: [[Meshullam-fils-de-Berekhyah|the son of Bèřèkhyāh]] and [[Meshullam-fils-de-Besodeyah|the son of Bəsōdəyāh]] (*Nehemiah* 3:4 and 3:6). Another stood beside ʿÈzřāʾ for the great reading (*Nehemiah* 8:4). The chief may be one of the three, or a fourth. The document gives only his name.
+Two men of this name worked on the wall: [[Meshullam-fils-de-Berekhyah|the son of Bèřèkhyāh]] and [[Meshullam-fils-de-Besodeyah|the son of Bəsōdəyāh]] (*Nehemiah* 3:4 and 3:6). Another stood beside [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] for the great reading (*Nehemiah* 8:4). The chief may be one of the three, or a fourth. The document gives only his name.
 
 ## The same name
 

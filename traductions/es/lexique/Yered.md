@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 *Yèřèd* (*Yèřèd* / יֶרֶד) hace oír un verbo muy corriente, *yāřad* (*yāřad* / יָרַד), ==descender==. **YHWH** desciende para ver la ciudad y la torre (*Génesis* 11:5). [[ʾAvraham|ʾAvřām]] desciende a [[Mitsřayim]] cuando hay hambre en el país (*Génesis* 12:10). El verbo no dice nada bueno ni malo. Solo dice el sentido de la marcha.
 
@@ -15,7 +15,7 @@ El texto no explica por qué este hombre se llama así.
 
 ## ¿Quién descendía en aquel tiempo?
 
-Unos libros antiguos dieron una respuesta. Según los *Jubileos*, lo llamaron Yèřèd porque ==en sus días, los enviados de **YHWH** descendieron a la tierra==. El libro de Henoc cuenta lo mismo en más sombrío: eran doscientos, y descendieron «*en los días de Yèřèd*» sobre el monte Ḥeřmōn, para tomar mujeres entre las hijas de los hombres.
+Unos libros antiguos dieron una respuesta. Según los *Jubileos*, lo llamaron Yèřèd porque ==en sus días, los enviados de **YHWH** descendieron a la tierra==. El libro de Henoc cuenta lo mismo en más sombrío: eran doscientos, y descendieron «*en los días de Yèřèd*» sobre el monte [[Ḥermon|Ḥèřmōn]], para tomar mujeres entre las hijas de los hombres.
 
 Estos relatos releen *Génesis* 6:1-4. El *Génesis*, por su parte, no sitúa esta historia en tiempos de Yèřèd.
 

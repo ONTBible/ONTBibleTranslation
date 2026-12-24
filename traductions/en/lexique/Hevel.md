@@ -7,7 +7,7 @@
 - *h*: a real breath, as in “house”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 Say it in a low voice: *Hèvèl* (*Hèvèl* / הֶבֶל). It is hardly more than a breath. In Hebrew, the same word means ==mist, breath==: what you see for a moment in cold air, and which is already gone.
 
@@ -19,7 +19,7 @@ The name perhaps had another meaning at first. It has been compared with a word 
 
 The word often comes back in another book, which begins almost with it:
 
-> “*Mist of mists, says Qohèlèth, mist of mists, everything is mist.*” (*Ecclesiastes* 1:2)
+> “*Mist of mists, says [[Qohelet|Qohèlèth]], mist of mists, everything is mist.*” (*Ecclesiastes* 1:2)
 
 Our Bibles often translate it “vanity”. The Hebrew word is simpler and more concrete: ==what you cannot hold in your hand==. Of its 73 uses in the Hebrew Bible, 38 are in this little book.
 

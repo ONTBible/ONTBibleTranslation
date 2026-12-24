@@ -7,7 +7,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Mīkhāyāh* / מִיכָיָה) es una pregunta: «¿Quién es como Yāh?» *Yāh* es una forma corta de **YHWH**.
 

@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Bāřèd* / בָּרֶד). No se sabe qué significa el nombre. Sus tres letras forman también la palabra «granizo», *bāřād*, pero con otras vocales, y nada dice que el lugar venga de ella.
 
@@ -19,7 +19,7 @@ Hacía falta, pues, que el lector conociera los dos. ==Nosotros conocemos todav�
 
 En el siglo IV, sin embargo, se mostraba el pozo a los viajeros. ==La señal se había borrado, el agua había quedado.==
 
-Un hombre se llama casi igual, *Bèřèd*, en una lista de la tribu de ʾÈfřayim (*1 Crónicas* 7:20). Nada lo une al lugar.
+Un hombre se llama casi igual, [[Bered|Bèřèd]], en una lista de la tribu de [[ʾEfrayim|ʾÈfřayim]] (*1 Crónicas* 7:20). Nada lo une al lugar.
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥuppāh* / חֻפָּה) means “canopy”. It is the tent or the room from which the bride comes out on the day of the wedding (*Joel* 2:16).
 
 ## The thirteenth division
 
-This beautiful name is that of a **kohén**, a man who serves at the altar. With him the lot opens the second half of the twenty-four divisions: he has the thirteenth (*1 Chronicles* 24:13). The scribe [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] writes him down, then goes on to [[Yeshevʾav|Yèshèvʾāv]]. No other man in the Bible is called Ḥuppāh. His family is not named among those who come back from Bāvèl.
+This beautiful name is that of a **kohén**, a man who serves at the altar. With him the lot opens the second half of the twenty-four divisions: he has the thirteenth (*1 Chronicles* 24:13). The scribe [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] writes him down, then goes on to [[Yeshevʾav|Yèshèvʾāv]]. No other man in the Bible is called Ḥuppāh. His family is not named among those who come back from [[Bavel|Bāvèl]].
 
 ## How we know this
 

@@ -9,25 +9,25 @@
 
 ## What the word says
 
-Set a stone on a table. It holds. Now ask yourself ==what makes it hold==. Not “where it is”: that, you can see.
+Set a stone on a table. It stays. Now ask yourself ==what is holding it up==. Not where it is: you can see that.
 
-**Māqōm** (*māqōm* / מָקוֹם) comes from *qūm* (*qūm* / קוּם), ==to get up, to stand==. It is the verb for someone who gets up again after falling. So the word means, literally, ==the place where one stands==.
+“Place”, in English, mostly answers the question “where?”. The Hebrew word has feet in it. **Māqōm** (*māqōm* / מָקוֹם) comes from *qūm* (*qūm* / קוּם), ==to get up, to stand==, the verb for someone who has fallen and gets up again. So the word means, literally, ==a place to stand==.
 
-Most of the time, it is an everyday word: a spot, a town, a place at table. But the root can still be heard in it, and some verses make it ring.
+Most of the time, it is an everyday word: a spot, a town, a seat at the table. But the root can still be heard in it, and some verses make it ring.
 
 ## A peg in a wall
 
-**YHWH** speaks of a steward he is going to appoint: “*I will drive him in like a peg in a firm **māqōm***” (*Isaiah* 22:23). The whole weight of the house will come to hang on this peg. If it is well driven in, it holds, and what is hung on it holds with it.
+**YHWH** speaks of a steward he is going to appoint: “*I will drive him in like a peg in a firm **māqōm***” (*Isaiah* 22:23). The whole weight of the house will come to hang on this peg. If it is driven in well, it holds, and everything hung on it holds too.
 
-The reverse exists too. Of the one who goes down to **Shəʾōl**, ʾIyyōv says: “*he no longer comes back to his house, and his **māqōm** no longer recognizes him*” (*Job* 7:10). The place is still there. There is no longer anyone to stand in it. ==A **māqōm** knows the one it carries.==
+The opposite also happens. Of the one who goes down to **Shəʾōl**, [[ʾIyyov|ʾIyyōv]] says: “*he no longer comes back to his house, and his **māqōm** no longer recognizes him*” (*Job* 7:10). The place is still there. No one stands in it any more. ==A **māqōm** knows the one it carries.==
 
 ## “There is a māqōm near me”
 
 [[Moshèh]] asks to see the **kāvōd** of **YHWH**. The answer begins with a place: “*here is a **māqōm** near me, you shall stand on the rock*” (*Exodus* 33:21).
 
-Before seeing anything at all, he needs a place to stand. And this place, ==he does not find it himself: it is given to him==.
+Before he sees anything at all, he needs somewhere to put his feet. And ==he does not find it himself: it is given to him==.
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] experiences it differently. He falls asleep on a stone, at a chance spot on the road, and wakes up saying: “*truly, **YHWH** is in this **māqōm**, and I did not know it*” (*Genesis* 28:16).
+For [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] it happens differently. He falls asleep on a stone, somewhere along the road, and wakes up saying: “*truly, **YHWH** is in this **māqōm**, and I did not know it*” (*Genesis* 28:16).
 
 ## The Place, a name that came later
 
@@ -35,15 +35,15 @@ Long after the Hebrew Bible, the rabbis made the word a title of **YHWH**: *ha-M
 
 > “*He is the place of his world, and his world is not his place.*”
 
-The Bible itself never calls him that. It even seems to say the opposite: “*behold, **YHWH** is coming out of his* **māqōm**” (*Isaiah* 26:21). So the title is ==a reading==, made by men who had listened to the word for a long time.
+The Bible itself never calls him that. It even seems to say the opposite: “*look, **YHWH** is coming out of his* **māqōm**” (*Isaiah* 26:21). So the title is ==a reading==, made by men who had listened to the word for a long time.
 
-But it rests on something true. Through the mouth of Yiřməyāhū, **YHWH** asks: “*am I an **ʾĔlohīm** from near, and not an **ʾĔlohīm** from far away?*” (*Jeremiah* 23:23). And he answers in the next verse: the **shāmayim** and the **ʾèřèts**, ==he fills them==.
+But it rests on something true. Through the mouth of [[Yirmeyahu|Yiřməyāhū]], **YHWH** asks: “*am I an **ʾĔlohīm** from near, and not an **ʾĔlohīm** from far away?*” (*Jeremiah* 23:23). And he answers in the next verse: the **shāmayim** and the **ʾèřèts**, ==he fills them==.
 
 ## The Greek word
 
-Greek says *topos*. It is sometimes said that this is an empty box, indifferent to what is put into it. That is not what Aristotle writes: for him too, place exerts a certain force, since fire rises and a stone goes down.
+Greek says *topos*. People sometimes describe it as an empty box that does not care what you put in it. Aristotle does not say that. For him too, a place has a kind of pull, since fire goes up and a stone goes down.
 
-The difference is in the image at the start. Aristotle compares place to a vessel, ==what surrounds==. Hebrew starts from a man on his feet: ==what carries==.
+The difference is in the picture each one starts from. Aristotle compares a place to a vessel: ==it surrounds you==. Hebrew begins with a man on his feet: ==it holds him up==.
 
 ## How we know this
 

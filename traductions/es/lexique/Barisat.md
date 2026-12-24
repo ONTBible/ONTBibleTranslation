@@ -29,7 +29,7 @@ Un dios al que se reemplaza en el mismo día, y cuyo cargo es calentar una comid
 
 ## La misma madera
 
-Yəshaʿyāhū había contado la misma escena, sin dar nombre al dios. Un hombre corta un árbol: «*toma de él y se calienta, enciende y cuece pan; hace también de él un **ʾÉl** y se postra*» (*Isaías* 44:15). El mismo árbol, la misma tarde. ==Una mitad calienta la sopa, la otra mitad recibe la oración.==
+[[Yeshaʿyahu|Yəshaʿyāhū]] había contado la misma escena, sin dar nombre al dios. Un hombre corta un árbol: «*toma de él y se calienta, enciende y cuece pan; hace también de él un **ʾÉl** y se postra*» (*Isaías* 44:15). El mismo árbol, la misma tarde. ==Una mitad calienta la sopa, la otra mitad recibe la oración.==
 
 ## Ver también
 

@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yishshiyyāhū* / יִשִּׁיָּהוּ). We do not know what this name means. It ends with *Yāhū*, a short form of **YHWH**.
 
 ## On the way to Tsīqəlag
 
-Yishshiyyāhū is the second of the five Qořḥīm who come to Dāwid (*1 Chronicles* 12:7 (12:6)). [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh]] is before him, [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] after. The text says of the whole band that it is counted “*among the **gibbōřīm***”, the strong men (*1 Chronicles* 12:1).
+Yishshiyyāhū is the second of the five [[Qoraḥ|Qořḥīm]] who come to [[Dawid|Dāwid]] (*1 Chronicles* 12:7 (12:6)). [[ʾElqanah-Qorḥi-venu-à-Tsiqelag|ʾÈlqānāh]] is before him, [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] after. The text says of the whole band that it is counted “*among the **gibbōřīm***”, the strong men (*1 Chronicles* 12:1).
 
-Several Ləwiyyim are also called Yishshiyyāh, a slightly shorter form of the same name. The Qořḥīm of the sanctuary are Ləwiyyim. That is not enough to say who he was.
+Several [[Lewi|Ləwiyyim]] are also called Yishshiyyāh, a slightly shorter form of the same name. The [[Qoraḥ|Qořḥīm]] of the sanctuary are [[Lewi|Ləwiyyim]]. That is not enough to say who he was.
 
 ## How we know this
 

@@ -7,7 +7,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) significa «**YHWH** ha dado». El nombre viene del verbo *zāvad*, hacer un regalo.
 
@@ -15,7 +15,7 @@
 
 Yōzāvād es un **kohén** de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. La investigación sobre los matrimonios con extranjeras recoge su nombre, el quinto de seis, después de [[Netanʾel-kohen-de-la-famille-de-Pashḥur|Nəthanʾél]] (*Esdras* 10:22).
 
-En el versículo siguiente empieza la lista de los Ləwiyyim, los hombres de Léwī que ayudan a los **kohănīm**. Se abre con otro [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). El texto los coloca claramente en dos grupos distintos.
+En el versículo siguiente empieza la lista de los [[Lewi|Ləwiyyim]], los hombres de [[Lewi|Léwī]] que ayudan a los **kohănīm**. Se abre con otro [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Esdras* 10:23). El texto los coloca claramente en dos grupos distintos.
 
 ## El mismo nombre
 

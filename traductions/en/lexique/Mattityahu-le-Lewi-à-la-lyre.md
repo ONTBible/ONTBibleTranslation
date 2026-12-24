@@ -9,19 +9,19 @@
 - *oo*: as in “moon”.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattithyāhū* / מַתִּתְיָהוּ) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## At the head of the lyres
 
-When [[Dawid|Dāwid]] has the ark of **YHWH** brought up to Yəřūshālayim, six Ləwiyyim play the lyre to lead the singing. Mattithyāhū is named first (*1 Chronicles* 15:21). Once the ark is in its tent, he stays among the musicians of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 16:5).
+When [[Dawid|Dāwid]] has the ark of **YHWH** brought up to [[Yerushalayim|Yəřūshālayim]], six [[Lewi|Ləwiyyim]] play the lyre to lead the singing. Mattithyāhū is named first (*1 Chronicles* 15:21). Once the ark is in its tent, he stays among the musicians of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 16:5).
 
 ## A father who plays the same instrument
 
-Dāwid then organizes the singing for the future house of **YHWH**. A Mattithyāhū is counted at that time among the sons of [[Yedutun|Yədūthūn]] (*1 Chronicles* 25:3). It is probably the same man. The father leads his sons with a lyre, and carries the word of God as he plays, “*to thank and praise*” **YHWH**.
+[[Dawid|Dāwid]] then organizes the singing for the future house of **YHWH**. A Mattithyāhū is counted at that time among the sons of [[Yedutun|Yədūthūn]] (*1 Chronicles* 25:3). It is probably the same man. The father leads his sons with a lyre, and carries the word of God as he plays, “*to thank and praise*” **YHWH**.
 
-The verse announces six sons, but it names only five of them. The sixth appears further on: he is Shimʿī (*1 Chronicles* 25:17).
+The verse announces six sons, but it names only five of them. The sixth appears further on: he is [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] (*1 Chronicles* 25:17).
 
 ## The fourteenth turn
 

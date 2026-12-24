@@ -8,15 +8,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Shāʾūl* / שָׁאוּל). The name means “asked for”: a child who was asked for. It is also that of the first **mèlèkh** of Yisřāʾél.
+(*Shāʾūl* / שָׁאוּל). The name means “asked for”: a child who was asked for. It is also that of the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]].
 
 ## Shāʾūl or Yōʾél?
 
-This Shāʾūl is of the tribe of Léwī, in the family of Qəhāth. His father is [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]] (*1 Chronicles* 6:9 (6:24)).
+This Shāʾūl is of the tribe of [[Lewi|Léwī]], in the family of [[Qehat|Qəhāth]]. His father is [[ʿUzziyyah-fils-d-ʾUriʾel|ʿUzziyyāh]] (*1 Chronicles* 6:9 (6:24)).
 
-The same family is given a second time, going back from the singer Hémān. In place of Shāʾūl, we read Yōʾél there, son of ʿĂzařyāh (*1 Chronicles* 6:21 (6:36)). Is this one man with two names, or a copying mistake? The text does not allow us to choose.
+The same family is given a second time, going back from the singer [[Heman-le-chanteur|Hémān]]. In place of Shāʾūl, we read [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]] there, son of ʿĂzařyāh (*1 Chronicles* 6:21 (6:36)). Is this one man with two names, or a copying mistake? The text does not allow us to choose.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yaʿkān* / יַעְכָּן). We do not know what this name means. It appears only once in the Bible.
 
 ## One of the seven
 
-The leaders of the tribe of Gād have just been named. Then the text adds “*their brothers, according to the house of their fathers*”, that is, their relatives (*1 Chronicles* 5:13). There are seven of them, and Yaʿkān is the fifth.
+The leaders of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] have just been named. Then the text adds “*their brothers, according to the house of their fathers*”, that is, their relatives (*1 Chronicles* 5:13). There are seven of them, and Yaʿkān is the fifth.
 
-Their father, [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], is given a whole line of ancestors in the next verse. The family lives in Gilʿād and Bāshān, lands of pasture east of the Yařdén (*1 Chronicles* 5:16).
+Their father, [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], is given a whole line of ancestors in the next verse. The family lives in [[Gilʿad|Gilʿād]] and [[Bashan|Bāshān]], lands of pasture east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:16).
 
 ## See also
 

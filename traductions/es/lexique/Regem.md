@@ -8,7 +8,7 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řègèm* / רֶגֶם). No se sabe con certeza qué significa este nombre.
 
@@ -16,13 +16,13 @@
 
 A Řègèm se lo nombra el primero de los seis hijos de [[Yohday]]; es, pues, probablemente el mayor (*1 Crónicas* 2:47). La lista se encuentra en medio de los hijos de [[Kalev-fils-de-Ḥetsron|Kālév]], sin que se explique el vínculo.
 
-La misma palabra forma la primera parte de otro nombre, Řègèm Mèlèkh. Es el de un hombre enviado a Yəřūshālayim, a la vuelta de Bāvèl, para hacer una pregunta sobre los días de ayuno (*Zacarías* 7:2). Sola, no sirve más que aquí.
+La misma palabra forma la primera parte de otro nombre, [[Regem-Melekh|Řègèm Mèlèkh]]. Es el de un hombre enviado a [[Yerushalayim|Yəřūshālayim]], a la vuelta de [[Bavel|Bāvèl]], para hacer una pregunta sobre los días de ayuno (*Zacarías* 7:2). Sola, no sirve más que aquí.
 
 ## Ver también
 
-Sus padres: [[Kalev-fils-de-Ḥetsron|Kālév]], su padre, y [[Yohday]], su madre.
+Su casa: [[Yohday]], y quizá [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Sus hermanos y hermanas: [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]], [[Shaʿaf-fils-de-Yohday|Shaʿaf]], [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]] y [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], y otros.
+Sus hermanos: [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]] y [[Shaʿaf-fils-de-Yohday|Shaʿaf]].
 
 ## Cómo lo sabemos
 

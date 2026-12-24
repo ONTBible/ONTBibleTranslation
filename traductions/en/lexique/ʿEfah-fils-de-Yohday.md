@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿÉfāh* / עֵיפָה). The name means “darkness”.
 
@@ -19,9 +19,9 @@ A third [[ʿEfah-fils-de-Midyan|ʿÉfāh]] is much older. He is a grandson of ʾ
 
 ## See also
 
-Parents: [[Kalev-fils-de-Ḥetsron|Kālév]], the father, and [[Yohday]], the mother.
+His house: [[Yohday]], and perhaps [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Brothers and sisters: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[Shaʿaf-fils-de-Yohday|Shaʿaf]], [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]] and [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], and others.
+Brothers: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]] and [[Shaʿaf-fils-de-Yohday|Shaʿaf]].
 
 ## The same name
 

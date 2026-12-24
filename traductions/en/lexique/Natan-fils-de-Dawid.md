@@ -7,21 +7,21 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Nāthān* / נָתָן). The name means “he has given”.
 
 ## A brother of Shəlomoh
 
-Nāthān is one of the sons [[Dawid|Dāwid]] had in Yəřūshālayim (*2 Samuel* 5:14). According to *1 Chronicles* 3:5, he has the same mother as Shəlomoh, [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Shəlomoh becomes **mèlèkh**. Nāthān has no part in any story.
+Nāthān is one of the sons [[Dawid|Dāwid]] had in [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 5:14). According to *1 Chronicles* 3:5, he has the same mother as [[Shelomoh|Shəlomoh]], [[Bat-Shevaʿ|Bath-Shèvaʿ]]. [[Shelomoh|Shəlomoh]] becomes **mèlèkh**. Nāthān has no part in any story.
 
 He bears the same name as his father's **nāvīʾ**, who is another man.
 
 ## A family found again later
 
-The book of *Zechariah* describes a great mourning in the land. Each family weeps on its own: the house of Dāwid, then “*the family of the house of Nāthān*” (*Zechariah* 12:12). These are probably his descendants, but the verse does not say which Nāthān it is speaking of.
+The book of *Zechariah* describes a great mourning in the land. Each family weeps on its own: the house of [[Dawid|Dāwid]], then “*the family of the house of Nāthān*” (*Zechariah* 12:12). These are probably his descendants, but the verse does not say which Nāthān it is speaking of.
 
-The gospel of *Luke* gives the list of the ancestors of Yéshūaʿ. It goes back to Dāwid by way of Nāthān (*Luke* 3:31). The one in *Matthew* goes by way of Shəlomoh (*Matthew* 1:6).
+The gospel of *Luke* gives the list of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. It goes back to [[Dawid|Dāwid]] by way of Nāthān (*Luke* 3:31). The one in *Matthew* goes by way of [[Shelomoh|Shəlomoh]] (*Matthew* 1:6).
 
 ## See also
 

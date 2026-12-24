@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿAzzūř* / עַזּוּר) viene de *ʿāzař*, ayudar: el que es ayudado, o el que ayuda.
 
@@ -17,7 +17,7 @@
 
 ʿAzzūř es el decimocuarto de los jefes del pueblo, después de [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]] (*Nehemías* 10:18 (10:17)). Ninguna familia de este nombre se cuenta entre las del primer regreso.
 
-Él y los demás hacen una promesa que cuesta cara. Un año de cada siete no cultivarán sus campos, y no reclamarán lo que se les debe (*Nehemías* 10:32 (10:31)). Se conocen otros dos ʿAzzūř, ambos anteriores a él. [[ʿAzzur-pere-de-Ḥananyah|Uno]] es de Givʿōn, y su hijo Ḥănanyāh es un **nāvīʾ** (*Jeremías* 28:1).
+Él y los demás hacen una promesa que cuesta cara. Un año de cada siete no cultivarán sus campos, y no reclamarán lo que se les debe (*Nehemías* 10:32 (10:31)). Se conocen otros dos ʿAzzūř, ambos anteriores a él. [[ʿAzzur-pere-de-Ḥananyah|Uno]] es de [[Givʿon|Givʿōn]], y su hijo [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] es un **nāvīʾ** (*Jeremías* 28:1).
 
 ## El mismo nombre
 

@@ -11,7 +11,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīshūaʿ* / אֲבִישׁוּעַ). El nombre significa «mi padre es socorro», o «mi padre es abundancia». Se duda entre los dos.
 
@@ -19,13 +19,13 @@
 
 [[Pinḥas|Pīnəḥās]], su padre, siguió siendo célebre por un golpe de lanza dado en el desierto (*Números* 25:7-8). **YHWH** le hace entonces una promesa: una **bəřīth**, un compromiso, «*para él y para su descendencia después de él*». Su familia servirá siempre en el santuario (*Números* 25:13).
 
-ʾĂvīshūaʿ es el primero de esa descendencia. Es el nieto de [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y el bisnieto de ʾAhăřon, el primer **kohén**.
+ʾĂvīshūaʿ es el primero de esa descendencia. Es el nieto de [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y el bisnieto de [[ʾAharon|ʾAhăřon]], el primer **kohén**.
 
 ## Tres listas, ningún relato
 
-Su nombre está escrito en tres listas de **kohănīm**. Dos bajan de padre a hijo, desde ʾAhăřon (*1 Crónicas* 5:30-31 (6:4-5) ; *1 Crónicas* 6:35 (6:50)). La tercera sube en el otro sentido, para presentar a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], que volvió de Bāvèl mucho más tarde (*Esdras* 7:5).
+Su nombre está escrito en tres listas de **kohănīm**. Dos bajan de padre a hijo, desde [[ʾAharon|ʾAhăřon]] (*1 Crónicas* 5:30-31 (6:4-5) ; *1 Crónicas* 6:35 (6:50)). La tercera sube en el otro sentido, para presentar a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], que volvió de [[Bavel|Bāvèl]] mucho más tarde (*Esdras* 7:5).
 
-Ninguna dice lo que hizo ʾĂvīshūaʿ. Debió de vivir en tiempos de los jueces, cuando Yisřāʾél todavía no tenía rey.
+Ninguna dice lo que hizo ʾĂvīshūaʿ. Debió de vivir en tiempos de los jueces, cuando [[Yisraʾel|Yisřāʾél]] todavía no tenía rey.
 
 ## Ver también
 

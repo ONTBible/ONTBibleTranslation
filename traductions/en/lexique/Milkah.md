@@ -6,7 +6,7 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Milkāh* / מִלְכָּה). You can hear in it *malkāh* (מַלְכָּה), ==the queen==. The family seems to give itself court names: her sister-in-law is called [[Sarai|Sāřay]], and in that one you can hear *sāřāh*, the princess.
 
@@ -18,13 +18,13 @@ Her father [[Hāřān]] is dead. Her uncle [[Naḥor-fils-de-Teraḥ|Nāḥōř]
 
 The years go by. One day, news is brought to [[ʾAvřāhām]]: “*look, Milkāh too has borne sons to [[Naḥor-fils-de-Teraḥ|Nāḥōř]] your brother*” (*Genesis* 22:20). ==“She too.”== [[ʾAvřāhām]] has just come back from the mountain, where he nearly lost his own.
 
-There are eight of them. The last, Bəthūʾél, is the father of Řivqāh (*Genesis* 22:23). When the young woman comes out with her jug on her shoulder, the text will introduce her this way: daughter of Bəthūʾél, “*son of Milkāh*” (*Genesis* 24:15). ==The grandmother is named before the grandfather.==
+There are eight of them. The last, [[Betuʾel|Bəthūʾél]], is the father of [[Rivqah|Řivqāh]] (*Genesis* 22:23). When the young woman comes out with her jug on her shoulder, the text will introduce her this way: daughter of [[Betuʾel|Bəthūʾél]], “*son of Milkāh*” (*Genesis* 24:15). ==The grandmother is named before the grandfather.==
 
-Milkāh does not say a word in the whole book. But Řivqāh, Yitsḥāq and everything that follows pass through her.
+Milkāh does not say a word in the whole book. But [[Rivqah|Řivqāh]], [[Yitsḥaq|Yitsḥāq]] and everything that follows pass through her.
 
 ## Another Milkāh
 
-Much later, five sisters without a brother claim their father's inheritance, and they obtain it. One of them is called Milkāh, daughter of Tsəlofḥād (*Numbers* 27:1-7).
+Much later, five sisters without a brother claim their father's inheritance, and they obtain it. One of them is called [[Milkah-fille-de-Tselofḥad|Milkāh]], daughter of [[Tselofḥad|Tsəlofḥād]] (*Numbers* 27:1-7).
 
 ## See also
 

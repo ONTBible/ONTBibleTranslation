@@ -8,7 +8,7 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shāʾūl* / שָׁאוּל). El nombre significa «pedido». Uno imagina a unos padres que han pedido un hijo.
 
@@ -20,7 +20,7 @@ El de ʾĔdōm es el sexto de la lista. Sucede a [[Samlah|Samlāh]] (*Génesis* 
 
 ## «Las plazas del río»
 
-Viene de *Řəḥovōth ha-Nāhāř*, un nombre que significa «las plazas del río», lugares anchos al borde del agua. ¿De qué río se trata? A menudo, en la Biblia, «el río» a secas es el Éufrates, muy lejos al septentrión. Puede ser también una corriente de agua de ʾĔdōm. El texto no decide.
+Viene de [[Reḥovot-ha-Nahar|Řəḥovōth ha-Nāhāř]], un nombre que significa «las plazas del río», lugares anchos al borde del agua. ¿De qué río se trata? A menudo, en la Biblia, «el río» a secas es el Éufrates, muy lejos al septentrión. Puede ser también una corriente de agua de [[ʾEdom|ʾĔdōm]]. El texto no decide.
 
 A su muerte, [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]] reina en su lugar (*Génesis* 36:38). *1 Crónicas* 1:48-49 da los mismos hechos.
 

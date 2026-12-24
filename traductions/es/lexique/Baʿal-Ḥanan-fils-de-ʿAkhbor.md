@@ -8,21 +8,21 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Baʿal Ḥānān* / בַּעַל חָנָן). El nombre significa «Baʿal es favorable». Baʿal, «el señor», es el nombre de un dios honrado por los pueblos vecinos de Yisřāʾél.
+(*Baʿal Ḥānān* / בַּעַל חָנָן). El nombre significa «[[Baʿal]] es favorable». [[Baʿal]], «el señor», es el nombre de un dios honrado por los pueblos vecinos de [[Yisraʾel|Yisřāʾél]].
 
 ## El séptimo mèlèkh
 
-Baʿal Ḥānān se convierte en **mèlèkh**, rey de ʾĔdōm, cuando muere [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] (*Génesis* 36:38). La lista cuenta ocho reyes, y él es el penúltimo.
+Baʿal Ḥānān se convierte en **mèlèkh**, rey de [[ʾEdom|ʾĔdōm]], cuando muere [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] (*Génesis* 36:38). La lista cuenta ocho reyes, y él es el penúltimo.
 
 Se conoce el nombre de su padre, [[ʿAkhbor-pere-de-Baʿal-Ḥanan|ʿAkhbōř]]. Pero falta lo que la lista dice de todos los demás: de dónde venía, o en qué ciudad vivía. El olvido es el mismo en *1 Crónicas* 1:49.
 
 ## El que viene después
 
-A su muerte, el trono pasa a Hădař (*Génesis* 36:39), a quien *1 Crónicas* 1:50 llama [[Hadad-mari-de-Mehetavʾel|Hădad]]. Este último rey no es su hijo. Ningún rey de esta lista dejó el trono a un hijo.
+A su muerte, el trono pasa a [[Hadad-mari-de-Mehetavʾel|Hădař]] (*Génesis* 36:39), a quien *1 Crónicas* 1:50 llama [[Hadad-mari-de-Mehetavʾel|Hădad]]. Este último rey no es su hijo. Ningún rey de esta lista dejó el trono a un hijo.
 
-Otro [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]] servirá a Dāwid: se ocupará de los olivos y de los sicómoros (*1 Crónicas* 27:28).
+Otro [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]] servirá a [[Dawid|Dāwid]]: se ocupará de los olivos y de los sicómoros (*1 Crónicas* 27:28).
 
 ## Ver también
 

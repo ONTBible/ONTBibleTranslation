@@ -2,9 +2,9 @@
 
 ## Un anciano se entera de la noticia
 
-Es **nāvīʾ**: su papel es llevar la palabra de **YHWH**. Es viejo y vive en Béth-ʾÉl, allí donde el rey ha levantado un altar que **YHWH** rechaza. El texto no da su nombre.
+Es **nāvīʾ**: su papel es llevar la palabra de **YHWH**. Es viejo y vive en [[Bet-ʾEl|Béth-ʾÉl]], allí donde el rey ha levantado un altar que **YHWH** rechaza. El texto no da su nombre.
 
-Sus hijos le cuentan lo que ha pasado ese día. [[L-homme-d-ʾElohim-venu-de-Yehudah|Un hombre]] ha venido de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] y ha gritado contra el altar. Él pregunta enseguida: «*¿Por qué camino se ha ido?*» (*1 Reyes* 13:12). Hace preparar su asno.
+Sus hijos le cuentan lo que ha pasado ese día. [[L-homme-d-ʾElohim-venu-de-Yehudah|Un hombre]] ha venido de [[Yehudah|Yəhūdāh]] y ha gritado contra el altar. Él pregunta enseguida: «*¿Por qué camino se ha ido?*» (*1 Reyes* 13:12). Hace preparar su asno.
 
 ## La mentira
 
@@ -24,7 +24,7 @@ Va sin embargo a buscar el cuerpo él mismo, al lado del león y del asno. Lo tr
 
 Después pide a sus hijos: «*Cuando yo muera, entiérrenme en la tumba donde está enterrado el hombre de **ʾĔlohīm**. Pongan mis huesos al lado de sus huesos*» (*1 Reyes* 13:31). Está seguro de que lo que el hombre gritó contra el altar sucederá.
 
-Siglos más tarde, un rey abre las tumbas de Béth-ʾÉl para quemar los huesos sobre el altar. Respeta esa. Los huesos del anciano quedan en paz, con los del otro (*2 Reyes* 23:18).
+Siglos más tarde, un rey abre las tumbas de [[Bet-ʾEl|Béth-ʾÉl]] para quemar los huesos sobre el altar. Respeta esa. Los huesos del anciano quedan en paz, con los del otro (*2 Reyes* 23:18).
 
 ## Cómo lo sabemos
 

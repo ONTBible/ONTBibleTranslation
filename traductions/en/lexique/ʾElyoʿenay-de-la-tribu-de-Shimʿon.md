@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). The name is a short sentence: “toward **YHWH** are my eyes”. *Yō*, in the middle, is a short form of **YHWH**.
 
 ## Shepherds short of space
 
-ʾÈlyōʿénay opens a line of seven names, in the list of the leaders of the tribe of Shimʿōn (*1 Chronicles* 4:36). These men live from their flocks, in the south of the country.
+ʾÈlyōʿénay opens a line of seven names, in the list of the leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:36). These men live from their flocks, in the south of the country.
 
-Their families “*spread out in great number*” (*1 Chronicles* 4:38). There are more animals to feed. So ʾÈlyōʿénay and the other leaders go to look for new lands, in the time of the **mèlèkh** Ḥizqiyyāhū.
+Their families “*spread out in great number*” (*1 Chronicles* 4:38). There are more animals to feed. So ʾÈlyōʿénay and the other leaders go to look for new lands, in the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 ## The same name
 

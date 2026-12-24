@@ -1,0 +1,43 @@
+# בני הגדי
+
+## הגייה
+
+הוגים *ba-NI*, וההטעמה על *NI*.
+
+## **Shém** — השם
+
+השם (*Bānī* / בָּנִי) בא אולי מן הפועל *בָּנָה*, לבנות.
+
+## מעבר לירדן
+
+בני הוא אחד מן השלושים, יחידת העילית של [[Dawid|דוד]]. קוראים לו "*הַגָּדִי*": הוא משבט [[Gad-fils-de-Yaʿaqov|גד]] (*שמואל ב׳* 23:36). השבט הזה ישב ממזרח ל[[Yarden|ירדן]].
+
+אנשים משבט [[Gad-fils-de-Yaʿaqov|גד]] הצטרפו ל[[Dawid|דוד]] מוקדם מאוד, כשהתחבא במדבר. מתארים אותם כמהירים: "*וְכִצְבָאיִם עַל הֶהָרִים לְמַהֵר*" (*דברי הימים א׳* 12:9 (12:8)). בני לא נמצא ברשימה שלהם, ושום דבר לא אומר מתי בא.
+
+## אותו השם
+
+עוד עשרה אנשים נושאים אותו.
+
+- [[Bani-de-la-seconde-famille-de-Bani|בני, ממשפחת בני השנייה]]
+- [[Bani-ancêtre-d-une-famille-du-premier-retour|בני, אבי משפחה מן השיבה הראשונה]]
+- [[Bani-ancêtre-de-la-famille-de-Maʿaday|בני, אבי משפחת מעדי]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|בני, מראשי העם בימי נחמיה]]
+- [[Bani-fils-de-Shemer|בני בן שמר]]
+- [[Bani-fils-de-Ḥashavyah|בני בן חשביה]]
+- [[Bani-pere-d-ʾImri|בני, אבי אמרי]]
+- [[Bani-pere-de-Reḥum|בני, אבי רחום]]
+- [[Bani-qui-explique-la-torah|בני, שמסביר את התורה]]
+- [[Bani-second-du-nom-sur-les-marches|בני, השני בשם הזה על המדרגות]]
+
+## מניין אנחנו יודעים
+
+- ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
+- [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך בָּנִי.
+- [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 1137.
+- [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+
+## Source
+
+— · בָּנִי
+
+כמה אנשים נושאים את השם הזה; המספר 1137 משותף לכולם.

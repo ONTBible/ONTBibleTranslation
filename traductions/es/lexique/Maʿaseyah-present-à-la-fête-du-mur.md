@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de **YHWH**».
 
 ## Sin trompeta
 
-En la casa de Dios, siete **kohănīm** tienen una trompeta. Después se cita a otros ocho hombres, y Maʿăséyāh es el primero (*Nehemías* 12:42). El texto no les pone nada en las manos. ¿Eran **kohănīm**, cantores, Ləwiyyim? No se sabe realmente. Hay [[Maʿaseyah-joueur-de-trompette-à-la-fête|otro Maʿăséyāh]] entre los siete, en el versículo anterior (*Nehemías* 12:41). El nombre estaba muy extendido en estas familias.
+En la casa de Dios, siete **kohănīm** tienen una trompeta. Después se cita a otros ocho hombres, y Maʿăséyāh es el primero (*Nehemías* 12:42). El texto no les pone nada en las manos. ¿Eran **kohănīm**, cantores, [[Lewi|Ləwiyyim]]? No se sabe realmente. Hay [[Maʿaseyah-joueur-de-trompette-à-la-fête|otro Maʿăséyāh]] entre los siete, en el versículo anterior (*Nehemías* 12:41). El nombre estaba muy extendido en estas familias.
 
 ## El mismo nombre
 

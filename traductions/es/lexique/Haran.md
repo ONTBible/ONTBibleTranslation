@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Hāřān* / הָרָן). El texto no lo explica. Se oye en él *hař* (הַר), ==la montaña==, y se ha propuesto «el montañés». No es seguro.
 
@@ -16,11 +16,11 @@
 
 ## Delante de su padre
 
-Cabe en cinco versículos, y uno de ellos es su muerte: «*Hāřān murió delante de Tèřaḥ su padre, en el país de su nacimiento, en [[ʾŪř Kasdīm]]*» (*Génesis* 11:28).
+Cabe en cinco versículos, y uno de ellos es su muerte: «*Hāřān murió delante de [[Teraḥ|Tèřaḥ]] su padre, en el país de su nacimiento, en [[ʾŪř Kasdīm]]*» (*Génesis* 11:28).
 
 *ʿAl-pəné*, dice el hebreo: «sobre el rostro de». Su padre está ahí. ==Lo ve.==
 
-Por lo común, un hijo entierra a su padre. Toma su lugar, guarda sus animales y su suelo, y la casa sigue adelante. Aquí, la vida va en el sentido equivocado. También Hèvèl había muerto antes que sus padres, pero matado por su hermano (*Génesis* 4:8). Para Hāřān, el texto no da ninguna causa. Solo dice el lugar, y la mirada del padre.
+Por lo común, un hijo entierra a su padre. Toma su lugar, guarda sus animales y su suelo, y la casa sigue adelante. Aquí, la vida va en el sentido equivocado. También [[Hevel|Hèvèl]] había muerto antes que sus padres, pero matado por su hermano (*Génesis* 4:8). Para Hāřān, el texto no da ninguna causa. Solo dice el lugar, y la mirada del padre.
 
 Una palabra de este versículo va a volver. *Bə-ʾèřèts mōladtō*, «en el país de su nacimiento». Cinco versículos más adelante, **YHWH** dice a [[ʾAvřām]]: vete «*mi-mōladtəkhā*», de tu nacimiento (*Génesis* 12:1). ==El hermano muere allí de donde el otro tendrá que partir.==
 

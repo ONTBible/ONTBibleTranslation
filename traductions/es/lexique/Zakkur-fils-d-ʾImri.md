@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kk*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zakkūř* / זַכּוּר) viene del verbo *zākhař*, acordarse.
 
 ## Entre Yəřīḥō y el Pescado
 
-En la muralla de Yəřūshālayim, cada uno tiene su parte. El **kohén gādōl** y los suyos hacen la Puerta de las Ovejas. Junto a ellos trabajan hombres venidos de Yəřīḥō, en el valle del Yařdén. Y junto a estos está Zakkūř (*Nehemías* 3:2). La puerta siguiente es la del Pescado. Zakkūř es el segundo constructor designado por su nombre, después de [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. Un hombre de Léwī llamado [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] se compromete más tarde a seguir la Tōřāh (*Nehemías* 10:13 (10:12)), pero nada dice que sea él.
+En la muralla de [[Yerushalayim|Yəřūshālayim]], cada uno tiene su parte. El **kohén gādōl** y los suyos hacen la Puerta de las Ovejas. Junto a ellos trabajan hombres venidos de [[Yeriḥo|Yəřīḥō]], en el valle del [[Yarden|Yařdén]]. Y junto a estos está Zakkūř (*Nehemías* 3:2). La puerta siguiente es la del Pescado. Zakkūř es el segundo constructor designado por su nombre, después de [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. Un hombre de [[Lewi|Léwī]] llamado [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] se compromete más tarde a seguir la Tōřāh (*Nehemías* 10:13 (10:12)), pero nada dice que sea él.
 
 ## Ver también
 

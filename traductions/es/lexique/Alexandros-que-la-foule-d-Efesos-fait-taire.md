@@ -7,13 +7,13 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Alexandros* / Ἀλέξανδρος) es un nombre griego: «el que defiende a los hombres». Un gran conquistador lo había hecho célebre.
 
 ## Levanta la mano, y nadie escucha
 
-El teatro de Efesos está lleno de gente enfadada con Shāʾūl. Los Yəhūdīm de la ciudad, los del pueblo de Yisřāʾél, empujan a Alexandros hacia delante. Él hace una seña con la mano: quiere presentar una defensa ante el pueblo (*Hechos de los Apóstoles* 19:33).
+El teatro de [[Efesos]] está lleno de gente enfadada con [[Shaʾul-de-Tarsos|Shāʾūl]]. Los [[Yehudah|Yəhūdīm]] de la ciudad, los del pueblo de [[Yisraʾel|Yisřāʾél]], empujan a Alexandros hacia delante. Él hace una seña con la mano: quiere presentar una defensa ante el pueblo (*Hechos de los Apóstoles* 19:33).
 
 La multitud reconoce entonces que es Yəhūdī. Una sola voz se alza, durante casi dos horas: «*¡Grande es la Artemisa de los efesios!*» (*Hechos de los Apóstoles* 19:34). Alexandros no pudo decir nada. No se sabe qué quería explicar.
 

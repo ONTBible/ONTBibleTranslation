@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾAmnōn* / אַמְנוֹן). The name means “faithful”, someone who can be relied on.
 
 ## The same name as a king's son
 
-This ʾAmnōn is the first of the four sons of [[Shimon|Shīmōn]], listed with the tribe of Yəhūdāh (*1 Chronicles* 4:20). The verse gives the names, and nothing else.
+This ʾAmnōn is the first of the four sons of [[Shimon|Shīmōn]], listed with the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:20). The verse gives the names, and nothing else.
 
-[[ʾAmnon-fils-de-Dawid|The other ʾAmnōn]] is the eldest son of Dāwid. He did violence to his sister Tāmāř, and his brother ʾAvshālōm had him killed during a festive meal (*2 Samuel* 13).
+[[ʾAmnon-fils-de-Dawid|The other ʾAmnōn]] is the eldest son of Dāwid. He did violence to his sister [[Tamar-fille-de-Dawid|Tāmāř]], and his brother ʾAvshālōm had him killed during a festive meal (*2 Samuel* 13).
 
 ## See also
 

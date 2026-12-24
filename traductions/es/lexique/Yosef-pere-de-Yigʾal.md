@@ -6,15 +6,15 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Yōséf* / יוֹסֵף). El nombre significa «él añade».
 
 ## Dos Yōséf a una línea de distancia
 
-Este Yōséf es de la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Lleva el nombre del más célebre de los hijos de Yaʿăqov, el que gobernó Mitsřayim.
+Este Yōséf es de la tribu de [[Yissakhar|Yissākhāř]]. Lleva el nombre del más célebre de los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el que gobernó [[Mitsrayim|Mitsřayim]].
 
-A su hijo [[Yigʾal-fils-de-Yosef|Yigʾāl]] lo envían a explorar Kənaʿan (*Números* 13:7). En el versículo siguiente viene el hombre de ʾÈfřayim, una tribu nacida del otro [[Yosef-fils-de-Yaʿaqov|Yōséf]]. No hay que confundirlos: varios siglos los separan. Del padre de Yigʾāl, la Biblia solo da el nombre.
+A su hijo [[Yigʾal-fils-de-Yosef|Yigʾāl]] lo envían a explorar [[Kenaʿan|Kənaʿan]] (*Números* 13:7). En el versículo siguiente viene el hombre de [[ʾEfrayim|ʾÈfřayim]], una tribu nacida del otro [[Yosef-fils-de-Yaʿaqov|Yōséf]]. No hay que confundirlos: varios siglos los separan. Del padre de [[Yigʾal-fils-de-Yosef|Yigʾāl]], la Biblia solo da el nombre.
 
 ## Ver también
 

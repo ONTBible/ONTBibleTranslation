@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shaʿăshgaz* / שַׁעֲשְׁגַז). It is a name from Persia. We do not know what it means.
 
 ## The second house
 
-The young women chosen for the king live at first in the care of Hégay. One evening, one of them is taken to the king. In the morning, she does not go back to Hégay. She enters another house, that of the concubines, which Shaʿăshgaz guards (*Esther* 2:14).
+The young women chosen for the king live at first in the care of [[Hegay|Hégay]]. One evening, one of them is taken to the king. In the morning, she does not go back to [[Hegay|Hégay]]. She enters another house, that of the concubines, which Shaʿăshgaz guards (*Esther* 2:14).
 
-She stays there. She will see the king again only if he desires her and “*calls her by her name*”. So Shaʿăshgaz guards all those who were not chosen as queen. ʾÈstéř will escape this fate.
+She stays there. She will see the king again only if he desires her and “*calls her by her name*”. So Shaʿăshgaz guards all those who were not chosen as queen. [[ʾEster|ʾÈstéř]] will escape this fate.
 
 ## How we know this
 

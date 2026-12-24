@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÈzřī* / עֶזְרִי) viene de la palabra *ʿézèř*, la ayuda, el socorro.
 
 ## Los que trabajan el suelo
 
-En la lista de los bienes de Dāwid, todos los demás hombres guardan cosas o animales. ʿÈzřī, hijo de [[Keluv-pere-de-ʿEzri|Kəlūv]], dirige a personas. Está a la cabeza de «*los que hacen el trabajo de los campos, para cultivar el suelo*» (*1 Crónicas* 27:26). Labrar, sembrar, cosechar: todo eso pide muchos brazos, en el momento justo. El versículo no dice si a esos obreros se les pagaba o si estaban obligados a trabajar para el rey.
+En la lista de los bienes de [[Dawid|Dāwid]], todos los demás hombres guardan cosas o animales. ʿÈzřī, hijo de [[Keluv-pere-de-ʿEzri|Kəlūv]], dirige a personas. Está a la cabeza de «*los que hacen el trabajo de los campos, para cultivar el suelo*» (*1 Crónicas* 27:26). Labrar, sembrar, cosechar: todo eso pide muchos brazos, en el momento justo. El versículo no dice si a esos obreros se les pagaba o si estaban obligados a trabajar para el rey.
 
 ## Ver también
 

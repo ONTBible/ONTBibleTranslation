@@ -8,13 +8,13 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿIddoʾ* / עִדֹּא). No se sabe qué significa este nombre.
 
 ## Su hijo tiene un cargo
 
-A ʿIddoʾ se lo nombra una sola vez. [[ʾAḥinadav|ʾĂḥīnādāv]], su hijo, es administrador en Maḥănāyim, al oriente del Yařdén (*1 Reyes* 4:14). De los doce administradores, la mayoría se presenta así, por el nombre de su padre. Eso evitaba confundirlos: dos de ellos se llaman Baʿănāʾ.
+A ʿIddoʾ se lo nombra una sola vez. [[ʾAḥinadav|ʾĂḥīnādāv]], su hijo, es administrador en [[Maḥanayim|Maḥănayim]], al oriente del [[Yarden|Yařdén]] (*1 Reyes* 4:14). De los doce administradores, la mayoría se presenta así, por el nombre de su padre. Eso evitaba confundirlos: dos de ellos se llaman Baʿănāʾ.
 
 ## Ver también
 

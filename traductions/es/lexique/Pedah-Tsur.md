@@ -10,13 +10,13 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Pədāh-Tsūř* / פְּדָה־צוּר). El nombre significa «la Roca ha rescatado». Rescatar a alguien es pagar para dejarlo libre. La Roca es aquí una manera de nombrar a Dios.
 
 ## Nombres de piedra
 
-En la lista de los doce jefes que ayudan a Moshèh, tres nombres contienen la palabra *tsūř*, roca: ʾĔlītsūř, de la tribu de Řəʾūvén; Tsūřīshaddāy, de Shimʿōn; y Pədāh-Tsūř, de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Números* 1:5-10).
+En la lista de los doce jefes que ayudan a [[Mosheh|Moshèh]], tres nombres contienen la palabra *tsūř*, roca: [[ʾElitsur|ʾĔlītsūř]], de la tribu de [[Reʾuven|Řəʾūvén]]; [[Tsurishadday|Tsūřīshaddāy]], de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]; y Pədāh-Tsūř, de [[Menashsheh|Mənashshèh]] (*Números* 1:5-10).
 
 Una roca, en el desierto, da sombra y un abrigo. Familias de varias tribus eligieron esta palabra para hablar de su Dios.
 

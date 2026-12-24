@@ -6,15 +6,15 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Tèlaḥ* / תֶּלַח). No se sabe qué significa este nombre.
 
 ## Una lista que baja hacia Yəhōshuaʿ
 
-Tèlaḥ pertenece a la tribu de ʾÈfřayim. Su nombre viene justo después del de [[Reshef|Řèshèf]], y el texto añade «*su hijo*» (*1 Crónicas* 7:25). El padre es, pues, Řèshèf, o bien [[Refaḥ|Řèfaḥ]], nombrado antes que él.
+Tèlaḥ pertenece a la tribu de [[ʾEfrayim|ʾÈfřayim]]. Su nombre viene justo después del de [[Reshef|Řèshèf]], y el texto añade «*su hijo*» (*1 Crónicas* 7:25). El padre es, pues, [[Reshef|Řèshèf]], o bien [[Refaḥ|Řèfaḥ]], nombrado antes que él.
 
-El hijo de Tèlaḥ se llama [[Taḥan-fils-de-Telaḥ|Taḥan]]. Cinco generaciones más, y se llega a Yəhōshuaʿ, hijo de Nūn (*1 Crónicas* 7:27).
+El hijo de Tèlaḥ se llama [[Taḥan-fils-de-Telaḥ|Taḥan]]. Cinco generaciones más, y se llega a [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nun|Nūn]] (*1 Crónicas* 7:27).
 
 ## Ver también
 

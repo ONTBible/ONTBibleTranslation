@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Məhūmān* / מְהוּמָן). Es probablemente un nombre de Persia. No se sabe qué significa.
 
@@ -17,7 +17,7 @@
 
 «*El séptimo día, cuando el **lév** del rey estaba alegre por el vino, dijo a Məhūmān…*» (*Ester* 1:10). El **lév** es el interior del hombre, allí donde decide. El de [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] lo decide la bebida.
 
-Məhūmān es el primero de los siete servidores que reciben la orden: traer a la reina Washtī, con la corona en la cabeza, para que todos la vean. La orden pasa por ellos, y la negativa también. Es la única vez que se escribe su nombre.
+Məhūmān es el primero de los siete servidores que reciben la orden: traer a la reina [[Washti|Washtī]], con la corona en la cabeza, para que todos la vean. La orden pasa por ellos, y la negativa también. Es la única vez que se escribe su nombre.
 
 ## Cómo lo sabemos
 

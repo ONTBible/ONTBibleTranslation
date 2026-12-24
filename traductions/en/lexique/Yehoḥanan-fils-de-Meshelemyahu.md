@@ -9,13 +9,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) means “**YHWH** has shown his favor”.
 
 ## Small and great in the same draw
 
-To give the gates to the families, lots are cast “*for the small as for the great*”, house by house (*1 Chronicles* 26:13). The house of [[Meshelemyahu|Məshèlèmyāhū]] has eighteen men, and Yəhōḥānān is his sixth son (*1 Chronicles* 26:3). That of ʿOvéd ʾĔdōm has sixty-two. This changes nothing in the draw. The small house gets the east, the most guarded side.
+To give the gates to the families, lots are cast “*for the small as for the great*”, house by house (*1 Chronicles* 26:13). The house of [[Meshelemyahu|Məshèlèmyāhū]] has eighteen men, and Yəhōḥānān is his sixth son (*1 Chronicles* 26:3). That of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] has sixty-two. This changes nothing in the draw. The small house gets the east, the most guarded side.
 
 ## See also
 
@@ -25,11 +25,10 @@ Brothers: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], [[Yediʿaʾel-fils
 
 ## The same name
 
-Nine other people bear it.
+Eight other people bear it.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer of Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of Tōviyyāh]]

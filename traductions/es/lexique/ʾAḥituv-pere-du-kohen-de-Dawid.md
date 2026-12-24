@@ -9,21 +9,21 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥītūv* / אֲחִיטוּב). El nombre significa «mi hermano es bondad». Reúne *ʾāḥ*, «hermano», y *tūv*, lo que es bueno, de la misma familia que **tōv**.
 
 ## El padre de Tsādōq
 
-ʾĂḥītūv tiene un hijo célebre, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], **kohén** en tiempos de Dāwid. Es para presentar a ese hijo por lo que su nombre aparece en la lista de los hombres de la corte (*2 Samuel* 8:17).
+ʾĂḥītūv tiene un hijo célebre, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], **kohén** en tiempos de [[Dawid|Dāwid]]. Es para presentar a ese hijo por lo que su nombre aparece en la lista de los hombres de la corte (*2 Samuel* 8:17).
 
-De él mismo solo se conoce su lugar en la familia. Esta se remonta a ʾÈlʿāzāř, hijo de ʾAhăřon, el primer **kohén**. ʾĂḥītūv es hijo de [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] y nieto de [[Merayot|Məřāyōth]] (*1 Crónicas* 5:33 (6:7)). Una segunda lista da los mismos nombres en el mismo orden (*1 Crónicas* 6:37 (6:52)).
+De él mismo solo se conoce su lugar en la familia. Esta se remonta a [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], hijo de [[ʾAharon|ʾAhăřon]], el primer **kohén**. ʾĂḥītūv es hijo de [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] y nieto de [[Merayot|Məřāyōth]] (*1 Crónicas* 5:33 (6:7)). Una segunda lista da los mismos nombres en el mismo orden (*1 Crónicas* 6:37 (6:52)).
 
 ## Nombres que se repiten
 
-No hay que confundirlo con otro [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥītūv]], nieto de ʿÉlī, que pertenece a la familia de los **kohănīm** de Shiloh (*1 Samuel* 14:3).
+No hay que confundirlo con otro [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥītūv]], nieto de [[ʿEli-kohen-à-Shiloh|ʿÉlī]], que pertenece a la familia de los **kohănīm** de [[Shiloh]] (*1 Samuel* 14:3).
 
-Más adelante en la lista de *1 Crónicas*, la misma serie vuelve: un [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], hijo de un ʾĂmařyāh, es padre de un Tsādōq (*1 Crónicas* 5:37-38 (6:11-12)). En esta familia, a menudo se daba a un niño el nombre de un antepasado.
+Más adelante en la lista de *1 Crónicas*, la misma serie vuelve: un [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], hijo de un [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], es padre de un [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Crónicas* 5:37-38 (6:11-12)). En esta familia, a menudo se daba a un niño el nombre de un antepasado.
 
 ## Ver también
 

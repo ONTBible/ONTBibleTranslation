@@ -6,13 +6,13 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Sāřāf* / שָׂרָף). The name means “burning”. The same word means the snake that Moshèh shapes in the desert (*Numbers* 21:8), and the beings with six wings that Yəshaʿyāhū sees (*Isaiah* 6:2).
+(*Sāřāf* / שָׂרָף). The name means “burning”. The same word means the snake that [[Mosheh|Moshèh]] shapes in the desert (*Numbers* 21:8), and the beings with six wings that [[Yeshaʿyahu|Yəshaʿyāhū]] sees (*Isaiah* 6:2).
 
 ## With Yōʾāsh, in Mōʾāv
 
-Sāřāf descends from [[Shelah|Shélāh]], the son of Yəhūdāh. One line links him to [[Yoʾash-fils-de-Shelah|Yōʾāsh]] and to the land of Mōʾāv. Either the two were masters there, or else they found their wives there: the Hebrew allows both readings (*1 Chronicles* 4:22). The rest of the story is lost.
+Sāřāf descends from [[Shelah|Shélāh]], the son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. One line links him to [[Yoʾash-fils-de-Shelah|Yōʾāsh]] and to the land of [[Moʾav|Mōʾāv]]. Either the two were masters there, or else they found their wives there: the Hebrew allows both readings (*1 Chronicles* 4:22). The rest of the story is lost.
 
 ## See also
 

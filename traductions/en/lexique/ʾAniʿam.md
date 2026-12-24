@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂnīʿām* / אֲנִיעָם). The name means “lament of the people”: the cry of people who are suffering.
 
 ## A dark name, with no story
 
-ʾĂnīʿām is the last of the four sons of [[Shemidaʿ|Shəmīdāʿ]], in the tribe of Mənashshèh (*1 Chronicles* 7:19). A name like that makes one think of some misfortune at the time of his birth. But the book does not speak of one. It writes the four names on a single line and moves on to the tribe of ʾÈfřayim.
+ʾĂnīʿām is the last of the four sons of [[Shemidaʿ|Shəmīdāʿ]], in the tribe of [[Menashsheh|Mənashshèh]] (*1 Chronicles* 7:19). A name like that makes one think of some misfortune at the time of his birth. But the book does not speak of one. It writes the four names on a single line and moves on to the tribe of [[ʾEfrayim|ʾÈfřayim]].
 
 ## See also
 

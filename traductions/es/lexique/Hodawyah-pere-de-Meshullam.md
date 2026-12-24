@@ -7,13 +7,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Hōdawyāh* / הוֹדַוְיָה). El nombre termina con *Yāh*, una forma corta de **YHWH**. El principio hace pensar en *hōd*, «el brillo», «la majestad».
 
 ## El abuelo de Sallūʾ
 
-[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], de la tribu de Binyāmin, vive en Yəřūshālayim después del regreso de Bāvèl. Para presentarlo, el texto se remonta a su padre [[Meshullam-fils-de-Hodawyah|Məshullām]], y luego a Hōdawyāh, «*hijo de ha-Sənuʾāh*» (*1 Crónicas* 9:7). Este último nombre es quizá el de un grupo más que el de un hombre. [[Senaʾah|Los hijos de ha-Sənāʾāh]] construyen una de las puertas de la ciudad (*Nehemías* 3:3), y los dos nombres son muy parecidos.
+[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], de la tribu de [[Binyamin|Binyāmin]], vive en [[Yerushalayim|Yəřūshālayim]] después del regreso de [[Bavel|Bāvèl]]. Para presentarlo, el texto se remonta a su padre [[Meshullam-fils-de-Hodawyah|Məshullām]], y luego a Hōdawyāh, «*hijo de ha-Sənuʾāh*» (*1 Crónicas* 9:7). Este último nombre es quizá el de un grupo más que el de un hombre. [[Senaʾah|Los hijos de ha-Sənāʾāh]] construyen una de las puertas de la ciudad (*Nehemías* 3:3), y los dos nombres son muy parecidos.
 
 ## Ver también
 

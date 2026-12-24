@@ -11,13 +11,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shəkhanyāhū* / שְׁכַנְיָהוּ) significa «**YHWH** ha establecido su morada». El nombre termina en Yāhū, una forma corta de **YHWH**.
 
 ## El décimo turno
 
-Las veinticuatro familias de **kohănīm** se echan a suertes. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] tiene el noveno turno y Shəkhanyāhū el décimo (*1 Crónicas* 24:11). Su nombre conviene al momento. [[Dawid|Dāwid]] prepara la casa donde **YHWH** hará su morada, y esas familias servirán en ella por turnos. Un Shəkhanyāh es citado más tarde entre los jefes de los **kohănīm** que volvieron de Bāvèl (*Nehemías* 12:3). Quizá venga de la misma familia.
+Las veinticuatro familias de **kohănīm** se echan a suertes. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] tiene el noveno turno y Shəkhanyāhū el décimo (*1 Crónicas* 24:11). Su nombre conviene al momento. [[Dawid|Dāwid]] prepara la casa donde **YHWH** hará su morada, y esas familias servirán en ella por turnos. Un Shəkhanyāh es citado más tarde entre los jefes de los **kohănīm** que volvieron de [[Bavel|Bāvèl]] (*Nehemías* 12:3). Quizá venga de la misma familia.
 
 ## El mismo nombre
 

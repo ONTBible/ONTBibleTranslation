@@ -9,15 +9,15 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Tsidqiyyāh* / צִדְקִיָּה) significa «**YHWH** es justicia»: lo que es recto viene de él.
 
 ## «Su hijo», pero ¿de quién?
 
-El versículo es muy corto: «*Los hijos de Yəhōyāqīm: Yəkhonyāh su hijo, Tsidqiyyāh su hijo*» (*1 Crónicas* 3:16). El segundo «su» puede referirse a [[Yehoyaqim|Yəhōyāqīm]], o a Yəkhonyāh, que es otro nombre del rey [[Yehoyakhin|Yəhōyākhīn]].
+El versículo es muy corto: «*Los hijos de [[Yehoyaqim|Yəhōyāqīm]]: [[Yehoyakhin|Yəkhonyāh]] su hijo, Tsidqiyyāh su hijo*» (*1 Crónicas* 3:16). El segundo «su» puede referirse a [[Yehoyaqim|Yəhōyāqīm]], o a [[Yehoyakhin|Yəkhonyāh]], que es otro nombre del rey [[Yehoyakhin|Yəhōyākhīn]].
 
-El último rey de Yəhūdāh se llama también [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Un libro lo hace tío de Yəhōyākhīn (*2 Reyes* 24:17), otro su hermano (*2 Crónicas* 36:10). Si «hermano» es exacto, podría ser él. Si no, es un príncipe del que no se sabe nada.
+El último rey de [[Yehudah|Yəhūdāh]] se llama también [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Un libro lo hace tío de [[Yehoyakhin|Yəhōyākhīn]] (*2 Reyes* 24:17), otro su hermano (*2 Crónicas* 36:10). Si «hermano» es exacto, podría ser él. Si no, es un príncipe del que no se sabe nada.
 
 ## Ver también
 

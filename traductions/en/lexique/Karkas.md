@@ -6,7 +6,7 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Kařkas* / כַּרְכַּס). It is a name from Persia. We do not know what it means.
 
@@ -14,7 +14,7 @@
 
 Kařkas closes the list of the servants whom King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] sends to the queen (*Esther* 1:10). Seven days of feasting, seven servants, and a little further on seven advisers: this beginning of the book of *Esther* counts in sevens.
 
-Kařkas is named only here. With the six others, he has to bring Washtī before the guests. He does not manage it, and the book does not say whether the king held it against them.
+Kařkas is named only here. With the six others, he has to bring [[Washti|Washtī]] before the guests. He does not manage it, and the book does not say whether the king held it against them.
 
 ## How we know this
 

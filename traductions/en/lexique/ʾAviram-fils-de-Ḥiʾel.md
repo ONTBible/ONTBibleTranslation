@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīřām* / אֲבִירָם). The name means “the one who is exalted is my father”.
 
 ## The firstborn of Yəřīḥoh
 
-[[Ḥiʾel|Ḥīʾél]] rebuilds the city of Yəřīḥoh. ʾĂvīřām is his eldest son. “*At the price of ʾĂvīřām, his firstborn, he laid its foundations*” (*1 Kings* 16:34).
+[[Ḥiʾel|Ḥīʾél]] rebuilds the city of [[Yeriḥo|Yəřīḥoh]]. ʾĂvīřām is his eldest son. “*At the price of ʾĂvīřām, his firstborn, he laid its foundations*” (*1 Kings* 16:34).
 
 So the boy dies at the beginning of the work. Was it an accident, an illness? Was he killed for the building? The text does not say. It only recalls an ancient word of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who had announced it.
 

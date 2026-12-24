@@ -6,15 +6,15 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Nādāv* / נָדָב). The name means “generous”, “noble”.
 
 ## Two sons
 
-Nādāv is the eldest son of [[Shammay-fils-d-ʾOnam|Shammay]]. He has two boys, [[Seled|Sèlèd]] and ʾAppāyim. Sèlèd dies without having a son (*1 Chronicles* 2:30).
+Nādāv is the eldest son of [[Shammay-fils-d-ʾOnam|Shammay]]. He has two boys, [[Seled|Sèlèd]] and [[ʾAppayim|ʾAppāyim]]. [[Seled|Sèlèd]] dies without having a son (*1 Chronicles* 2:30).
 
-Everything then rests on ʾAppāyim. After him, each father has only one named child. Two generations later Shéshān is born, who will have only daughters. So Nādāv's line nearly came to an end several times.
+Everything then rests on [[ʾAppayim|ʾAppāyim]]. After him, each father has only one named child. Two generations later [[Sheshan|Shéshān]] is born, who will have only daughters. So Nādāv's line nearly came to an end several times.
 
 ## See also
 
@@ -22,7 +22,7 @@ House: [[Shammay-fils-d-ʾOnam|Shammay]], the father.
 
 Brother: [[ʾAvishur|ʾĂvīshūř]].
 
-His children: [[Seled|Sèlèd]] and ʾAppāyim.
+His children: [[Seled|Sèlèd]] and [[ʾAppayim|ʾAppāyim]].
 
 ## The same name
 

@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). El nombre significa probablemente «él viene en auxilio».
 
 ## El primero en ser nombrado
 
-Yəʿūsh abre la lista de los hijos de [[Reḥavʿam|Řəḥavʿām]]. Su madre es [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], la primera esposa nombrada (*2 Crónicas* 11:19). Quizá es, pues, el primogénito. Sin embargo, no llegará a ser **mèlèkh**. Su padre prefiere a ʾĂviyyāh, el hijo de otra esposa, y lo pone a la cabeza de sus hermanos para que reine (*2 Crónicas* 11:22). La Biblia no dice cómo lo aceptó Yəʿūsh.
+Yəʿūsh abre la lista de los hijos de [[Reḥavʿam|Řəḥavʿām]]. Su madre es [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], la primera esposa nombrada (*2 Crónicas* 11:19). Quizá es, pues, el primogénito. Sin embargo, no llegará a ser **mèlèkh**. Su padre prefiere a [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], el hijo de otra esposa, y lo pone a la cabeza de sus hermanos para que reine (*2 Crónicas* 11:22). La Biblia no dice cómo lo aceptó Yəʿūsh.
 
 ## Ver también
 

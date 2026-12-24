@@ -7,7 +7,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Savtāʾ* / סַבְתָּא) es el tercer hijo de [[Koush|Kūsh]]. ==No se sabe con certeza dónde vivía este pueblo.==
 

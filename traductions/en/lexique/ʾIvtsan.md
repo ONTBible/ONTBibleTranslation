@@ -9,13 +9,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾIvtsān* / אִבְצָן). We do not know what this name means.
 
 ## Thirty sons, thirty daughters
 
-ʾIvtsān judges Yisřāʾél after Yiftāḥ, for seven years. He is from Béth Lèḥèm (*Judges* 12:8). What the book remembers above all is his large family.
+ʾIvtsān judges [[Yisraʾel|Yisřāʾél]] after [[Yiftaḥ|Yiftāḥ]], for seven years. He is from Béth Lèḥèm (*Judges* 12:8). What the book remembers above all is his large family.
 
 ==He has thirty sons and thirty daughters.== He marries his daughters to men from outside and brings in from outside thirty young women for his sons (*Judges* 12:9). That makes many families tied to his own. The text does not say whether “outside” means outside his clan or outside his tribe. He is buried in his town.
 

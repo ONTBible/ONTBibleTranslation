@@ -7,15 +7,15 @@
 - *yuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yədāyāh* / יְדָיָה). The name may mean “Yāh is praised”. *Yāh* is a short form of **YHWH**.
 
 ## Zīzāʾ's great-grandfather
 
-When the book of *Chronicles* introduces [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], leader of a clan of Shimʿōn, it does not stop at his father. It goes back from son to father. Yədāyāh is the third ancestor in the series (*1 Chronicles* 4:37).
+When the book of *Chronicles* introduces [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], leader of a clan of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], it does not stop at his father. It goes back from son to father. Yədāyāh is the third ancestor in the series (*1 Chronicles* 4:37).
 
-Another [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] lives after the return from Bāvèl. That one repairs a piece of the wall of Yəřūshālayim, right in front of his house (*Nehemiah* 3:10).
+Another [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] lives after the return from [[Bavel|Bāvèl]]. That one repairs a piece of the wall of [[Yerushalayim|Yəřūshālayim]], right in front of his house (*Nehemiah* 3:10).
 
 ## See also
 

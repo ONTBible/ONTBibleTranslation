@@ -4,15 +4,15 @@
 
 *do-DO* — el acento va en *DO*.
 
-## El shém
+## El **Shém**
 
 (*Dodō* / דֹּדוֹ). El nombre significa «su amado».
 
 ## Un padre de Béth Lèḥèm
 
-[[ʾElḥanan-fils-de-Dodo|ʾÈlḥānān]], «*hijo de Dodō, de Béth Lèḥèm*», forma parte de los Treinta, la tropa escogida de Dāwid (*2 Samuel* 23:24). A Dodō solo se lo conoce por él.
+[[ʾElḥanan-fils-de-Dodo|ʾÈlḥānān]], «*hijo de Dodō, de [[Beit-Leḥem|Béth Lèḥèm]]*», forma parte de los Treinta, la tropa escogida de [[Dawid|Dāwid]] (*2 Samuel* 23:24). A Dodō solo se lo conoce por él.
 
-Béth Lèḥèm es la ciudad donde creció Dāwid. Dodō era, pues, quizá un vecino de su familia. En la misma lista, otro padre lleva este nombre: [[Dodo-pere-d-ʾElʿazar|el de ʾÈlʿāzāř]]. Los dos son de clanes distintos.
+[[Beit-Leḥem|Béth Lèḥèm]] es la ciudad donde creció [[Dawid|Dāwid]]. Dodō era, pues, quizá un vecino de su familia. En la misma lista, otro padre lleva este nombre: [[Dodo-pere-d-ʾElʿazar|el de ʾÈlʿāzāř]]. Los dos son de clanes distintos.
 
 ## Ver también
 

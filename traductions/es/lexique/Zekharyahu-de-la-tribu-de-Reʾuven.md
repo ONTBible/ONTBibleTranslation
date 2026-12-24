@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ). El nombre significa «Yāh se ha acordado», del verbo *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
 
 ## El segundo del registro
 
-Los clanes de Řəʾūvén fueron inscritos en un registro, familia por familia. [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]] es allí el jefe. Zəkhařyāhū viene justo después de él (*1 Crónicas* 5:7).
+Los clanes de [[Reʾuven|Řəʾūvén]] fueron inscritos en un registro, familia por familia. [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]] es allí el jefe. Zəkhařyāhū viene justo después de él (*1 Crónicas* 5:7).
 
 El versículo no da ni su padre ni su ciudad. El siguiente describe las tierras de un tercer hombre, [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]. De Zəkhařyāhū solo tenemos el nombre y el lugar.
 

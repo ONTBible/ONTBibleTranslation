@@ -8,19 +8,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĀřaḥ* / אָרַח) significa quizá «viajero», de un verbo que significa ir de camino.
 
 ## Dos números para una familia
 
-La familia de ʾĀřaḥ es la tercera de la lista de la vuelta de Bāvèl. *Esdras* cuenta 775 hombres (*Esdras* 2:5). *Nehemías* copia la misma lista y solo encuentra 652 (*Nehemías* 7:10). Faltan 123 hombres, y ninguno de los dos libros explica por qué. Más tarde, una hija de Shəkhanyāh, hijo de [[ʾAraḥ-pere-de-Shekhanyah|un ʾĀřaḥ]], está casada con Tōviyyāh, el adversario de Nəḥèmyāh (*Nehemías* 6:18). Era quizá de esta familia.
+La familia de ʾĀřaḥ es la tercera de la lista de la vuelta de [[Bavel|Bāvèl]]. *Esdras* cuenta 775 hombres (*Esdras* 2:5). *Nehemías* copia la misma lista y solo encuentra 652 (*Nehemías* 7:10). Faltan 123 hombres, y ninguno de los dos libros explica por qué. Más tarde, una hija de [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], hijo de [[ʾAraḥ-pere-de-Shekhanyah|un ʾĀřaḥ]], está casada con [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], el adversario de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 6:18). Era quizá de esta familia.
 
 ## El mismo nombre
 
 Otras dos personas lo llevan.
 
-- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, hijo de Shūʿāl]]
+- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, hijo de ʿUllāʾ]]
 - [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, padre de Shəkhanyāh]]
 
 ## Cómo lo sabemos

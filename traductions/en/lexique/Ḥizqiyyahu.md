@@ -10,27 +10,27 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥizqiyyāhū* / חִזְקִיָּהוּ) — from *ḥāzaq* (*ḥāzaq* / חָזַק), ==to be strong, to hold firm==, and from *-yahu*, **YHWH**. The name says ==Yāh is my strength==, or ==Yāh has made strong==; the form allows both, and the text does not explain which one.
 
-The text writes it in ==four ways== for the same man: with the long ending *-yahu* or the short one *-yah*, with or without the prefix *ye-*. *Ḥizqiyyāhū* is the most frequent. *Ḥizqiyyāh*, shorter, opens his reign in *2 Kings* 18:1 and appears in *Proverbs* 25:1. And *Yəḥizqiyyāhū* (יְחִזְקִיָּהוּ) adds at the front the prefix of the unfinished action: ==Yāh makes strong==, an action that goes on.
+The text writes it in ==four ways== for the same man: with the long ending *-yahu* or the short one *-yah*, with or without the prefix *ye-*. *Ḥizqiyyāhū* is the most frequent. *Ḥizqiyyāh*, shorter, opens his reign in *2 Kings* 18:1 and appears in *Proverbs* 25:1. And [[Yeḥizqiyyahu|Yəḥizqiyyāhū]] (יְחִזְקִיָּהוּ) adds at the front the prefix of the unfinished action: ==Yāh makes strong==, an action that goes on.
 
 ## What the corpus does with it
 
 He is the son of [[ʾĀḥāz]], and he reigns twenty-nine years in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 18:2). His first act is to demolish. He tears down the high places, and he breaks to pieces ==the bronze snake that [[Moshèh]] had made==: people had been burning incense to it up to those days (18:4). It was called *Nəḥushtān* — the word sounds at once like *nāḥāsh*, the snake, and *nəḥoshèth*, bronze.
 
-The text says of him what it says of almost no one: ==he put his trust in **YHWH**==, and no king of Yəhūdāh was like him (18:5). The verb is *bātaḥ*, to lean on.
+The text says of him what it says of almost no one: ==he put his trust in **YHWH**==, and no king of [[Yehudah|Yəhūdāh]] was like him (18:5). The verb is *bātaḥ*, to lean on.
 
 ### The siege
 
-[[ʾAssur|ʾAshshūř]] arrives. Sanḥéřīv sends his officers right up to the foot of the wall, and they take their stand ==at the canal of the upper pool, on the road of the fuller's field== (18:17) — the exact spot where [[Yeshaʿyahu|Yəshaʿyāhū]] had come to find his father [[ʾĀḥāz]], a generation earlier.
+[[ʾAssur|ʾAshshūř]] arrives. [[Sanḥeriv|Sanḥéřīv]] sends his officers right up to the foot of the wall, and they take their stand ==at the canal of the upper pool, on the road of the fuller's field== (18:17) — the exact spot where [[Yeshaʿyahu|Yəshaʿyāhū]] had come to find his father [[ʾĀḥāz]], a generation earlier.
 
-The officer speaks loudly, and he speaks the language of the country so that the people will hear. He has only one question, and it is the king's own verb: ==what is this trust that you are leaning on?== (18:19). Three of the king's men — [[ʾÈlyāqīm]], [[Shèvnāʾ]], and Yōʾāḥ son of [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] — ask him to speak Aramaic (18:26). He goes on, louder, in the language of Yəhūdāh.
+The officer speaks loudly, and he speaks the language of the country so that the people will hear. He has only one question, and it is the king's own verb: ==what is this trust that you are leaning on?== (18:19). Three of the king's men — [[ʾÈlyāqīm]], [[Shèvnāʾ]], and [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] son of [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]] — ask him to speak Aramaic (18:26). He goes on, louder, in the language of [[Yehudah|Yəhūdāh]].
 
-Sanḥéřīv has letters brought to him to make him give in. Ḥizqiyyāhū takes them from the hand of the messengers, reads them, goes up to the house of **YHWH**, ==and opens them before **YHWH**== (19:14). That night, the **malʾākh** of **YHWH** goes out and strikes the camp of ʾAshshūř; in the morning, they are nothing but corpses (19:35).
+[[Sanḥeriv|Sanḥéřīv]] has letters brought to him to make him give in. Ḥizqiyyāhū takes them from the hand of the messengers, reads them, goes up to the house of **YHWH**, ==and opens them before **YHWH**== (19:14). That night, the **malʾākh** of **YHWH** goes out and strikes the camp of [[ʾAssur|ʾAshshūř]]; in the morning, they are nothing but corpses (19:35).
 
-Sanḥéřīv left his own account. He boasts of having taken forty-six strong cities, and of having shut up Ḥizqiyyāhū in Yəřūshālayim ==“like a bird in a cage”==. He counts the tribute he received. ==He does not say that he took the city.==
+[[Sanḥeriv|Sanḥéřīv]] left his own account. He boasts of having taken forty-six strong cities, and of having shut up Ḥizqiyyāhū in [[Yerushalayim|Yəřūshālayim]] ==“like a bird in a cage”==. He counts the tribute he received. ==He does not say that he took the city.==
 
 ### The illness
 
@@ -42,7 +42,7 @@ Once healed, he writes. One sentence of his song says what death is for him: ==t
 
 ### What he leaves
 
-Envoys from [[Bāvèl]] come to congratulate him, and he shows them ==everything he has==, leaving nothing out (*2 Kings* 20:13). [[Yeshaʿyahu|Yəshaʿyāhū]] announces that everything will go to Bāvèl one day. Ḥizqiyyāhū answers that the **dāvāř** of **YHWH** is **tōv** — ==will there not be **shālōm** and faithfulness in my days?== (20:19). The text reports the answer and does not comment on it.
+Envoys from [[Bāvèl]] come to congratulate him, and he shows them ==everything he has==, leaving nothing out (*2 Kings* 20:13). [[Yeshaʿyahu|Yəshaʿyāhū]] announces that everything will go to [[Bavel|Bāvèl]] one day. Ḥizqiyyāhū answers that the **dāvāř** of **YHWH** is **tōv** — ==will there not be **shālōm** and faithfulness in my days?== (20:19). The text reports the answer and does not comment on it.
 
 He has a canal dug that brings the water into the city (20:20): he stops up the upper spring of the [[Gīḥōn]] and leads it to the west of the city of [[Dāwid]] (*2 Chronicles* 32:30). The book counts this work as part of ==all his **gəvūřāh**==. This canal still exists, cut into the rock. An inscription found where it comes out tells of the meeting of the two teams, “pick against pick”, then of the water flowing over twelve hundred cubits; it does not name the king. And it was the men of *Ḥizqiyyāh* who copied out part of the proverbs of [[Shelomoh|Shəlomoh]] (*Proverbs* 25:1).
 
@@ -54,7 +54,7 @@ His line: [[ʾĀḥāz]] his father, [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashsh
 
 Around him: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Mīkhāh]], [[ʾÈlyāqīm]], [[Shèvnāʾ]].
 
-Others bear the same **shém**: an ancestor of the **nāvīʾ** Tsəfanyāh (*Zephaniah* 1:1), who is perhaps the king, a son of Nəʿařyāh (*1 Chronicles* 3:23), a head of a family of the return (*Ezra* 2:16), a leader of ʾÈfřayim (*2 Chronicles* 28:12).
+Others bear the same **shém**: an ancestor of the **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] (*Zephaniah* 1:1), who is perhaps the king, a son of [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] (*1 Chronicles* 3:23), a head of a family of the return (*Ezra* 2:16), a leader of [[ʾEfrayim|ʾÈfřayim]] (*2 Chronicles* 28:12).
 
 ## How we know this
 

@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Yishbāq* / יִשְׁבָּק). No se sabe qué significa este nombre.
 

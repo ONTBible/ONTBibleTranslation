@@ -8,19 +8,19 @@
 - *h*: al final de la palabra, no se oye.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammāh* / שַׁמָּה). En hebreo, la misma palabra significa «ruina», «lugar devastado». No se sabe por qué lo habría recibido un niño, ni si es de verdad esa palabra la que hay que oír.
 
 ## Nieto de ʿÉsāw y de Bāsəmath
 
-Shammāh es el tercer hijo de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Su abuelo es [[ʾEdom|ʿÉsāw]]; su abuela, Bāsəmath (*Génesis* 36:13). La lista nombra con cuidado a la abuela, porque ʿÉsāw tuvo tres mujeres y sus descendientes están ordenados según ellas.
+Shammāh es el tercer hijo de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Su abuelo es [[ʿEsaw|ʿÉsāw]]; su abuela, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] (*Génesis* 36:13). La lista nombra con cuidado a la abuela, porque [[ʿEsaw|ʿÉsāw]] tuvo tres mujeres y sus descendientes están ordenados según ellas.
 
 ## Un jefe entre otros
 
-Es *ʾallūf*, jefe de clan, en el país de ʾĔdōm (*Génesis* 36:17). *1 Crónicas* 1:37 recuerda su nombre con el de sus tres hermanos.
+Es *ʾallūf*, jefe de clan, en el país de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:17). *1 Crónicas* 1:37 recuerda su nombre con el de sus tres hermanos.
 
-En Yisřāʾél, llevarán este nombre en tiempos de Dāwid uno de los hermanos de este y varios hombres de su tropa. El Shammāh de ʾĔdōm vivió siglos antes que ellos.
+En [[Yisraʾel|Yisřāʾél]], llevarán este nombre en tiempos de [[Dawid|Dāwid]] uno de los hermanos de este y varios hombres de su tropa. El Shammāh de [[ʾEdom|ʾĔdōm]] vivió siglos antes que ellos.
 
 ## Ver también
 

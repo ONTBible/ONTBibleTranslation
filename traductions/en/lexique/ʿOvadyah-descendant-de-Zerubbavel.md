@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה). The name means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## A house, not a story
 
-At least nine men have this name in the Bible. One of them is a **nāvīʾ**, and a small book bears his name, *Obadiah*. This one belongs to the house of Dāwid, after the return from Bāvèl. The verse does not even speak of him directly: it says “*the sons of ʿOvadyāh*”, without naming them (*1 Chronicles* 3:21). He has his place in the branch of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], as his son or as a more distant relative.
+About a dozen men have this name in the Bible. One of them is a **nāvīʾ**, and a small book bears his name, *Obadiah*. This one belongs to the house of [[Dawid|Dāwid]], after the return from [[Bavel|Bāvèl]]. The verse does not even speak of him directly: it says “*the sons of ʿOvadyāh*”, without naming them (*1 Chronicles* 3:21). He has his place in the branch of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], as his son or as a more distant relative.
 
 ## See also
 

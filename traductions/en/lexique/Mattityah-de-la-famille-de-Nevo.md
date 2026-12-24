@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## Another one stands near ʿÈzřāʾ
 
-On the day when ʿÈzřāʾ reads the Tōřāh to the people, standing on a wooden platform, a [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] is on his right (*Nehemiah* 8:4). It is not known whether he is the same man. The one in this entry comes from Nəvō. He is the second of the seven men of that place who married foreign women, after [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] (*Ezra* 10:43).
+On the day when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the Tōřāh to the people, standing on a wooden platform, a [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh]] is on his right (*Nehemiah* 8:4). It is not known whether he is the same man. The one in this entry comes from [[Nevo|Nəvō]]. He is the second of the seven men of that place who married foreign women, after [[Yeʿiʾel-de-la-famille-de-Nevo|Yəʿīʾél]] (*Ezra* 10:43).
 
 ## The same name
 

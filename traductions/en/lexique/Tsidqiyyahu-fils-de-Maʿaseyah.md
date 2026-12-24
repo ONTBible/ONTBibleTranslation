@@ -10,7 +10,7 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tsidqiyyāhū* / צִדְקִיָּהוּ) means “my justice is **YHWH**”. The Hebrew word, *tsèdèq*, tells what is right, what is in its place.
 
@@ -22,7 +22,7 @@ The letter of [[Yirmeyahu|Yiřməyāhū]] unmasks them both. **YHWH** says of th
 
 ## The fire
 
-The **mèlèkh** of Bāvèl will have them roasted in the fire. The letter announces that their death will become a saying among the exiles. When people want to wish someone harm, they will say: may **YHWH** treat you like Tsidqiyyāhū and ʾAḥʾāv (*Jeremiah* 29:22).
+The **mèlèkh** of [[Bavel|Bāvèl]] will have them roasted in the fire. The letter announces that their death will become a saying among the exiles. When people want to wish someone harm, they will say: may **YHWH** treat you like Tsidqiyyāhū and [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] (*Jeremiah* 29:22).
 
 ## See also
 

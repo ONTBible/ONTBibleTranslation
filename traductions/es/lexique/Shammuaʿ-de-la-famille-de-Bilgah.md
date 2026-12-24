@@ -10,13 +10,13 @@
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammūaʿ* / שַׁמּוּעַ). Se reconocen en él las letras del verbo *shāmaʿ*, oír. El sentido exacto del nombre no es seguro.
 
 ## Cuando llega el turno de Bilgāh
 
-Las familias de **kohănīm** no sirven todas al mismo tiempo en el santuario. Cada una tiene su turno, y el orden se había echado a suertes en tiempos de Dāwid (*1 Crónicas* 24:5). A la de [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] le había tocado el decimoquinto puesto. Tras el regreso de Bāvèl, bajo el gran **kohén** Yōyāqīm, es Shammūaʿ quien la dirige (*Nehemías* 12:18). Un hijo de [[Shammuaʿ-fils-de-Dawid|Dāwid]] llevaba el mismo nombre.
+Las familias de **kohănīm** no sirven todas al mismo tiempo en el santuario. Cada una tiene su turno, y el orden se había echado a suertes en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 24:5). A la de [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] le había tocado el decimoquinto puesto. Tras el regreso de [[Bavel|Bāvèl]], bajo el gran **kohén** [[Yoyaqim|Yōyāqīm]], es Shammūaʿ quien la dirige (*Nehemías* 12:18). Un hijo de [[Dawid|Dāwid]] llevaba el mismo nombre.
 
 ## El mismo nombre
 

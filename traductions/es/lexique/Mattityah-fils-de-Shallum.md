@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה) significa «don de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El hombre de las tortas
 
-Su padre, [[Shallum-fils-de-Qoreʾ|Shallūm]], es el jefe de los porteros de Yəřūshālayim. Mattithyāh es el primogénito, pero su trabajo no está en la puerta: le confían «*la labor de las tortas cocidas en la plancha*» (*1 Crónicas* 9:31). Hay, pues, cerca del santuario un lugar caliente, que huele a harina y a aceite.
+Su padre, [[Shallum-fils-de-Qoreʾ|Shallūm]], es el jefe de los porteros de [[Yerushalayim|Yəřūshālayim]]. Mattithyāh es el primogénito, pero su trabajo no está en la puerta: le confían «*la labor de las tortas cocidas en la plancha*» (*1 Crónicas* 9:31). Hay, pues, cerca del santuario un lugar caliente, que huele a harina y a aceite.
 
 El versículo emplea para él la palabra *ʾĕmūnāh*, lo que es firme, aquello en lo que uno puede apoyarse. Le dieron este cargo porque se podía contar con él.
 

@@ -1,0 +1,48 @@
+# Zakkūř, Vater von Shammūaʿ
+
+## Aussprache
+
+*sak-KUŘ* — betont wird *KUŘ*.
+
+- *u*: wie in „gut“.
+- *ř*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen. Nie das übliche deutsche *r*, das im Rachen entsteht.
+- *kk*: man verweilt einen Augenblick auf dem Laut.
+
+## Der **Shém**
+
+(*Zakkūř* / זַכּוּר). Der Name kommt vom Verb *zākhař*, sich erinnern.
+
+## Ein Vater aus dem Stamm Řəʾūvén
+
+Zakkūř ist der erste Vater, der auf der Liste der zwölf Männer genannt wird, die [[Mosheh|Moshèh]] aussendet, um [[Kenaʿan|Kənaʿan]] zu erkunden. Sein Sohn [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]] vertritt dort [[Reʾuven|Řəʾūvén]] (*Numeri* 13:4).
+
+Sonst weiß man nichts über ihn. Sein Name wurde oft gebraucht: Sieben andere Männer tragen ihn in der Bibel, fast alle viel später, unter denen, die im Tempel dienen oder aus [[Bavel|Bāvèl]] zurückkehren.
+
+## Siehe auch
+
+Der Sohn: [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]].
+
+## Derselbe Name
+
+Sieben weitere Personen tragen ihn.
+
+- [[Zakkur-de-la-famille-de-Bigway|Zakkūř aus der Familie von Bigway]]
+- [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř, Léwī, der die Verpflichtung besiegelt]]
+- [[Zakkur-fils-d-ʾImri|Zakkūř, Sohn von ʾImřī]]
+- [[Zakkur-fils-d-ʾAsaf|Zakkūř, Sohn von ʾĀsāf]]
+- [[Zakkur-fils-de-Mattanyah|Zakkūř, Sohn von Mattanyāh]]
+- [[Zakkur-fils-de-Yaʿaziyyahu|Zakkūř, Sohn von Yaʿăziyyāhū]]
+- [[Zakkur-fils-de-Ḥammuʾel|Zakkūř, Sohn von Ḥammūʾél]]
+
+## Woher wir das wissen
+
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort einmal.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort זַכּוּר.
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 2139.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · זַכּוּר
+
+Mehrere Personen tragen diesen Namen; die Nummer 2139 gehört ihnen allen.

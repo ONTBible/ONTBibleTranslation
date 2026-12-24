@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). El nombre significa «YHWH oye». *Yāhū* es una forma corta de **YHWH**.
+(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). El nombre significa «Yāhū oye». *Yāhū* es una forma corta de **YHWH**.
 
 ## En la cámara oscura
 
-Yəḥèzqéʾl está en Bāvèl, y se ve transportado al templo de Yəřūshālayim. Cava un agujero en un muro, encuentra una puerta, entra. Todo alrededor, hay animales que se arrastran e ídolos grabados en la pared.
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] está en [[Bavel|Bāvèl]], y se ve transportado al templo de [[Yerushalayim|Yəřūshālayim]]. Cava un agujero en un muro, encuentra una puerta, entra. Todo alrededor, hay animales que se arrastran e ídolos grabados en la pared.
 
-Setenta ancianos de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] están de pie ante esas imágenes, cada uno con su incensario en la mano. En medio de ellos, a uno solo se lo nombra: Yaʾăzanyāhū (*Ezequiel* 8:11). Se dicen: «*YHWH no nos ve*» (*Ezequiel* 8:12). ==El hombre cuyo nombre dice que YHWH oye está entre ellos.==
+Setenta ancianos de [[Yisraʾel|Yisřāʾél]] están de pie ante esas imágenes, cada uno con su incensario en la mano. En medio de ellos, a uno solo se lo nombra: Yaʾăzanyāhū (*Ezequiel* 8:11). Se dicen: «**YHWH** *no nos ve*» (*Ezequiel* 8:12). ==El hombre cuyo nombre dice que **YHWH** oye está entre ellos.==
 
 ## Ver también
 

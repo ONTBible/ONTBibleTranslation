@@ -11,15 +11,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīshūaʿ* / אֲבִישׁוּעַ). The name means “my father is help”, or “my father is wealth”.
 
 ## Not the same as the kohén
 
-ʾĂvīshūaʿ is a son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], in the tribe of Binyāmin. He opens the second verse of the list (*1 Chronicles* 8:4).
+ʾĂvīshūaʿ is a son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], in the tribe of [[Binyamin|Binyāmin]]. He opens the second verse of the list (*1 Chronicles* 8:4).
 
-The [[ʾAvishuaʿ-fils-de-Pineḥas|other ʾĂvīshūaʿ]] is from the tribe of Léwī. He is the great-grandson of ʾAhăřon, in the family of the **kohănīm**, those who serve at the sanctuary. ʿÈzřāʾ counts him among his ancestors (*Ezra* 7:5). The two men have only their name in common.
+The [[ʾAvishuaʿ-fils-de-Pineḥas|other ʾĂvīshūaʿ]] is from the tribe of [[Lewi|Léwī]]. He is the great-grandson of [[ʾAharon|ʾAhăřon]], in the family of the **kohănīm**, those who serve at the sanctuary. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] counts him among his ancestors (*Ezra* 7:5). The two men have only their name in common.
 
 ## See also
 

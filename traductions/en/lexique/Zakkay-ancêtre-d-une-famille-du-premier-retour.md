@@ -6,13 +6,13 @@
 
 - *kk*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zakkay* / זַכַּי) means “pure”, from a verb that means to be clear, to be clean.
 
 ## Seven hundred and sixty, twice
 
-The sons of Zakkay are the seventh family counted at the return from Bāvèl: 760 men (*Ezra* 2:9). For many families, *Ezra* and *Nehemiah* give different numbers. For this one, they agree (*Nehemiah* 7:14). After that, the family disappears. It is not among those that go up later with ʿÈzřāʾ, nor on the list of marriages with foreign women. Of Zakkay, the ancestor, the Bible keeps only the name.
+The sons of Zakkay are the seventh family counted at the return from [[Bavel|Bāvèl]]: 760 men (*Ezra* 2:9). For many families, *Ezra* and *Nehemiah* give different numbers. For this one, they agree (*Nehemiah* 7:14). After that, the family disappears. It is not among those that go up later with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], nor on the list of marriages with foreign women. Of Zakkay, the ancestor, the Bible keeps only the name.
 
 ## The same name
 

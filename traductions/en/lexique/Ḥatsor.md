@@ -8,11 +8,11 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥātsōř* / חָצוֹר) — from *ḥātséř* (*ḥātséř* / חָצֵר), ==the enclosure==, the space surrounded by a fence: the courtyard of a house, the court of the tent, or the hamlet that has no rampart. *Ḥātsōř*: ==the enclosed place==.
 
-The name is common, and the text gives it to ==several places==: villages of [[Yehudah|Yəhūdāh]] and of [[Binyāmīn]], and, in [[Yirmeyahu|Yiřməyāhū]], “kingdoms of Ḥātsōř” deep in the desert, among the sons of Qédāř. The best known is ==the great city of the north==, and that is the one we follow here.
+The name is common, and the text gives it to ==several places==: villages of [[Yehudah|Yəhūdāh]] and of [[Binyāmin]], and, in [[Yirmeyahu|Yiřməyāhū]], “kingdoms of Ḥātsōř” deep in the desert, among the sons of [[Qedar|Qédāř]]. The best known is ==the great city of the north==, and that is the one we follow here.
 
 ## The place
 
@@ -20,11 +20,11 @@ An immense city for its time, in the north of the country, above the valley of t
 
 ## What the corpus does with it
 
-Its **mèlèkh**, Yāvīn, gathers all the kings of the north against [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. They are beaten. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] comes back, takes the city, strikes its king with the sword — and ==he burns it==. The text insists on this detail, and it is unique: all the other cities that stood on their mounds, [[Yisřāʾél]] did not burn — ==Ḥātsōř alone, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] burned== (11:13).
+Its **mèlèkh**, [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], gathers all the kings of the north against [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. They are beaten. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] comes back, takes the city, strikes its king with the sword — and ==he burns it==. The text insists on this detail, and it is unique: all the other cities that stood on their mounds, [[Yisřāʾél]] did not burn — ==Ḥātsōř alone, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] burned== (11:13).
 
 ### The second Yāvīn
 
-Then, later, the book of *Shofətīm* brings back ==a Yāvīn, king of [[Kenaʿan|Kənaʿan]], who reigns in Ḥātsōř==. The commander of his army is called Sīsəřāʾ; his nine hundred iron chariots oppress [[Yisřāʾél]] for twenty years. It is against him that [[Devorah|Dəvōřāh]] rises up. The same royal **shém**, the same city, after it was burned. ==The text does not explain it==: a name of a dynasty, a city rebuilt, two stories of one same memory — these readings exist, and the ONT does not decide.
+Then, later, the book of *Shofətīm* brings back ==a [[Yavin-maître-de-Siseraʾ|Yāvīn]], king of [[Kenaʿan|Kənaʿan]], who reigns in Ḥātsōř==. The commander of his army is called [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]; his nine hundred iron chariots oppress [[Yisřāʾél]] for twenty years. It is against him that [[Devorah|Dəvōřāh]] rises up. The same royal **shém**, the same city, after it was burned. ==The text does not explain it==: a name of a dynasty, a city rebuilt, two stories of one same memory — these readings exist, and the ONT does not decide.
 
 ### What follows
 
@@ -32,9 +32,9 @@ Then, later, the book of *Shofətīm* brings back ==a Yāvīn, king of [[Kenaʿa
 
 ### What the ground has kept
 
-The ==archives of Mari, on the [[Prat|Pəřāth]]==, already name it, centuries before [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Later, its king writes to the pharaoh to assure him of his loyalty, and letters from this correspondence have been found in Mitsřayim, at Amarna.
+The ==archives of Mari, on the [[Prat|Pəřāth]]==, already name it, centuries before [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Later, its king writes to the pharaoh to assure him of his loyalty, and letters from this correspondence have been found in [[Mitsrayim|Mitsřayim]], at Amarna.
 
-The mound is called Tell al-Qidāḥ today. With its lower city, it covers more than eighty hectares: in the fourteenth century BCE, it was the largest city in the land of Kənaʿan. Its last city of Kənaʿan is destroyed ==before the end of the thirteenth century==. Who destroyed it, the ground does not say.
+The mound is called Tell al-Qidāḥ today. With its lower city, it covers more than eighty hectares: in the fourteenth century BCE, it was the largest city in the land of [[Kenaʿan|Kənaʿan]]. Its last city of [[Kenaʿan|Kənaʿan]] is destroyed ==before the end of the thirteenth century==. Who destroyed it, the ground does not say.
 
 ## See also
 

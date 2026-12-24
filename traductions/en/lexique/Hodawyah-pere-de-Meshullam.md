@@ -7,13 +7,13 @@
 - *h*: a real breath, as in “house”.
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*Hōdawyāh* / הוֹדַוְיָה). The name ends with *Yāh*, a short form of **YHWH**. The beginning brings to mind *hōd*, “brightness”, “majesty”.
 
 ## The grandfather of Sallūʾ
 
-[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], of the tribe of Binyāmin, lives in Yəřūshālayim after the return from Bāvèl. To introduce him, the text goes back to his father [[Meshullam-fils-de-Hodawyah|Məshullām]], then to Hōdawyāh, “*son of ha-Sənuʾāh*” (*1 Chronicles* 9:7). This last name is perhaps that of a group rather than of a man. [[Senaʾah|The sons of ha-Sənāʾāh]] build one of the gates of the city (*Nehemiah* 3:3), and the two names are very close.
+[[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]], of the tribe of [[Binyamin|Binyāmin]], lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. To introduce him, the text goes back to his father [[Meshullam-fils-de-Hodawyah|Məshullām]], then to Hōdawyāh, “*son of ha-Sənuʾāh*” (*1 Chronicles* 9:7). This last name is perhaps that of a group rather than of a man. [[Senaʾah|The sons of ha-Sənāʾāh]] build one of the gates of the city (*Nehemiah* 3:3), and the two names are very close.
 
 ## See also
 

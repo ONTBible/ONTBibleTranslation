@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīmèlèkh* / אֱלִימֶלֶךְ) — un nombre compuesto y transparente: *ʾélī*, ==mi **ʾÉl**==, y **mèlèkh**. ==Mi **ʾÉl** es **mèlèkh**.==
 
@@ -21,7 +21,7 @@ El tiempo en que vive es el que *Jueces* 21:25 resume como última palabra: ==no
 
 ### Lo que queda de él
 
-Todo el resto del libro ==trabaja por sus muertos==. Deja una parcela de campo, y una casa que corre el riesgo de extinguirse: sus dos hijos, Maḥlōn y Kilyōn, han muerto sin hijos. En la puerta de la ciudad, [[Boʿaz]] rescata «*todo lo que era de ʾĔlīmèlèkh*», y toma a [[Rut|Řūth]], viuda de Maḥlōn, por **ʾishshāh** ==para levantar el **shém** del muerto sobre su herencia, y que ese **shém** no sea cortado de entre sus hermanos==.
+Todo el resto del libro ==trabaja por sus muertos==. Deja una parcela de campo, y una casa que corre el riesgo de extinguirse: sus dos hijos, [[Maḥlon|Maḥlōn]] y [[Kilyon|Kilyōn]], han muerto sin hijos. En la puerta de la ciudad, [[Boʿaz]] rescata «*todo lo que era de ʾĔlīmèlèkh*», y toma a [[Rut|Řūth]], viuda de [[Maḥlon|Maḥlōn]], por **ʾishshāh** ==para levantar el **shém** del muerto sobre su herencia, y que ese **shém** no sea cortado de entre sus hermanos==.
 
 No pronuncia una palabra en todo el relato. ==Y es su casa la que el relato levanta.==
 

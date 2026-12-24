@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Kəlūv* / כְּלוּב) is written like the word for a basket, or a bird cage. We do not know whether the name comes from there.
 
 ## The father of a head of farming
 
-His son [[ʿEzri|ʿÈzřī]] directs the men who work the land of the **mèlèkh** Dāwid (*1 Chronicles* 27:26). Kəlūv is named only on this occasion. The word “basket” is found in the **nāvīʾ** ʿĀmōs, who sees “*a basket of summer fruit*” (*Amos* 8:1). [[Keluv-pere-de-Meḥir|Another Kəlūv]] lives in the tribe of Yəhūdāh (*1 Chronicles* 4:11).
+His son [[ʿEzri|ʿÈzřī]] directs the men who work the land of the **mèlèkh** [[Dawid|Dāwid]] (*1 Chronicles* 27:26). Kəlūv is named only on this occasion. The word “basket” is found in the **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], who sees “*a basket of summer fruit*” (*Amos* 8:1). [[Keluv-pere-de-Meḥir|Another Kəlūv]] lives in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:11).
 
 ## See also
 

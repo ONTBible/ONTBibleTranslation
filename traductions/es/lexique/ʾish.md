@@ -9,33 +9,33 @@
 
 ## La palabra espera a alguien
 
-En el Jardín está primero el **ʾĀdām**. El relato no lo llama todavía **ʾīsh**. Está solo, y nada entre los vivientes está frente a él.
+En el Jardín está primero el **ʾĀdām**. El relato todavía no lo llama **ʾīsh**. Está solo, y entre todos los vivientes no hay nadie que esté frente a él.
 
-Luego se despierta ante alguien, y habla: «*Esta será llamada* **ʾishshāh**, *porque de un* **ʾīsh** *ha sido tomada*» (Génesis 2:23). ==Es la primera vez que la palabra aparece en la Biblia.== La dice de sí mismo en el momento en que la nombra a ella.
+Entonces despierta delante de alguien, y habla: «*Esta será llamada* **ʾishshāh**, *porque de un* **ʾīsh** *fue tomada*» (Génesis 2:23). ==Es la primera vez que la palabra aparece en la Biblia.== La dice de sí mismo justo cuando le pone nombre a ella.
 
 ## Dos palabras que se responden
 
-*ʾĪsh*, *ʾishshāh*: al oído, una parece el femenino de la otra. El versículo juega con ese parecido, y la ONT conserva las dos palabras para que se oiga.
+*ʾĪsh*, *ʾishshāh*: al oído, una parece el femenino de la otra. El versículo juega con ese parecido, y hubo quien quiso salvarlo en español. La Reina-Valera de 1909 escribe: «*ésta será llamada Varona, porque del varón fue tomada*». La ONT deja las dos palabras en hebreo, para que se oigan.
 
-Los especialistas dicen, sin embargo, que ==no son palabras de la misma familia==. *ʾIshshāh* tiene primas por todas partes: *aššatu* en acadio, *ʾittətā* en arameo, *ʾunthā* en árabe. *ʾĪsh*, en cambio, es de origen incierto; el fenicio y el moabita también la tenían.
+Solo que *varona* sale de verdad de *varón*, y en hebreo no es así. Los especialistas dicen que ==*ʾīsh* y *ʾishshāh* no son de la misma familia==. *ʾIshshāh* tiene primas por todas partes: *aššatu* en acadio, *ʾittətā* en arameo, *ʾunthā* en árabe. *ʾĪsh*, en cambio, es de origen incierto; el fenicio y el moabita también la tenían.
 
-El vínculo no viene, pues, del diccionario. ==Es el versículo el que lo crea.==
+El lazo, entonces, no viene del diccionario. ==Lo crea el versículo.==
 
 ## Un hombre, un marido, cada uno
 
-La palabra está por todas partes: 2184 veces. Dice un hombre, y a menudo el marido: «*Le dio también a su* **ʾīsh**» (Génesis 3:6). En español también se dice a veces «mi hombre».
+La palabra está por todas partes: 2184 veces. Nombra a un hombre, y a menudo al marido: «*Le dio también a su* **ʾīsh**» (Génesis 3:6). Es lo que hace en español la que dice *mi hombre*.
 
-Dice también «alguien», y «cada uno». Los hermanos de Yōséf vacían sus sacos: «**ʾīsh**, *su bolsa de plata en su saco*», cada uno la suya (42:35). Y sirve incluso para los animales del arca, «*un* **ʾīsh** *y su* **ʾishshāh**» (7:2): el macho con su hembra.
+Significa también «alguien», y «cada uno». Los hermanos de [[Yosef-fils-de-Yaʿaqov|Yōséf]] vacían sus sacos: «**ʾīsh**, *su bolsa de plata en su saco*», cada uno la suya (42:35). Y sirve hasta para los animales del arca, «*un* **ʾīsh** *y su* **ʾishshāh**» (7:2): el macho con su hembra.
 
-El **ʾādām** es el ser humano sacado del suelo. El **ʾīsh** es ==alguien, con otros==.
+El **ʾādām** es el ser humano, sacado del suelo. El **ʾīsh** es ==alguien, entre otros y con otros==.
 
-## Él deja y él se une
+## Deja y se une
 
-«*Por eso un* **ʾīsh** *deja a su padre y a su madre y* **dāvaq** *a su* **ʾishshāh**» (Génesis 2:24). El versículo sigue enseguida al encuentro. Empieza por una separación: para entrar en un vínculo hay que aflojar otro.
+«*Por eso un* **ʾīsh** *deja a su padre y a su madre y* **dāvaq** *a su* **ʾishshāh**» (Génesis 2:24). El versículo viene justo después del encuentro. Y empieza por una despedida: para atarse a alguien hay que aflojar otro lazo.
 
 ## Hombres: ʾănāshīm
 
-En plural, la palabra cambia de cara: *ʾănāshīm*. Está tomada de otra raíz. Así es como [[ʾAvřāhām]] ve venir a «*tres* ʾănāshīm» (Génesis 18:2), y el texto no se apresura a decir quiénes son.
+En plural, la palabra cambia de cara: *ʾănāshīm*. La toma prestada de otra raíz. Así ve venir [[ʾAvřāhām]] a «*tres* ʾănāshīm» (Génesis 18:2), y el texto no tiene prisa por decir quiénes son.
 
 ## Cómo lo sabemos
 
@@ -43,6 +43,7 @@ En plural, la palabra cambia de cara: *ʾănāshīm*. Está tomada de otra raíz
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en las entradas אִישׁ y אִשָּׁה. Dice que el origen de *ʾīsh* es incierto, y que las dos palabras no tienen parentesco.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אִישׁ: el hombre, el marido, el macho de un animal, cada uno. Derivan el plural de otra raíz.
 - ==La Septuaginta==, por el alineamiento hebreo-griego del proyecto MACULA. De 1899 usos alineados, dice *anēr*, el hombre, 1086 veces, *anthrōpos*, el ser humano, 452 veces, y *hekastos*, cada uno, 215 veces. El alineamiento es automático: uno puede fiarse de él para un recuento general.
+- [La Reina-Valera de 1909](https://api.getbible.net/v2/valera.json), *Génesis* 2:23, para «Varona».
 
 ## Formes
 

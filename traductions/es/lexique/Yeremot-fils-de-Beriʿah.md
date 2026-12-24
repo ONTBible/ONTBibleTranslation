@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת). No se sabe qué significa este nombre.
 
 ## Un nombre que vuelve en Binyāmin
 
-Yəřémōth es el tercer hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], un jefe de la ciudad de ʾAyyālōn (*1 Crónicas* 8:14). En la misma tribu, [[Yeremot-fils-de-Bekher|un nieto de Binyāmin]] llevaba ya ese nombre (*1 Crónicas* 7:8).
+Yəřémōth es el tercer hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], un jefe de la ciudad de [[ʾAyyalon|ʾAyyālōn]] (*1 Crónicas* 8:14). En la misma tribu, [[Yeremot-fils-de-Bekher|un nieto de Binyāmin]] llevaba ya ese nombre (*1 Crónicas* 7:8).
 
-Los otros Yəřémōth de la Biblia son más tardíos. Son tres hombres casados con extranjeras, después de la vuelta de Bāvèl (*Esdras* 10:26, 27 y 29).
+Los otros Yəřémōth de la Biblia son más tardíos. Son tres hombres casados con extranjeras, después de la vuelta de [[Bavel|Bāvèl]] (*Esdras* 10:26, 27 y 29).
 
 ## Ver también
 

@@ -7,7 +7,7 @@
 - *yuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yəmīmāh* / יְמִימָה). The name means “dove”.
 

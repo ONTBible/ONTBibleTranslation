@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) means “Yāh has given a present”. Yāh is a short form of **YHWH**.
 
 ## Eighty men on the road
 
-Zəvadyāh, son of [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], leads eighty men of the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], from Bāvèl to Yəřūshālayim (*Ezra* 8:8). The list counts only the men. But children also make the journey, with all the families' possessions (*Ezra* 8:21).
+Zəvadyāh, son of [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], leads eighty men of the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]] (*Ezra* 8:8). The list counts only the men. But children also make the journey, with all the families' possessions (*Ezra* 8:21).
 
 Before leaving, they camped for three days beside a river. Then they fasted to ask for a safe road.
 

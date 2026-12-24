@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) significa «siervo de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Dieciséis hombres para un libro
 
-ʿOvadyāh parte con un grupo de dieciséis hombres: cinco jefes del rey, de los que él es el segundo, nueve hombres de [[Lewi-fils-de-Yaʿaqov|Léwī]] y dos **kohănīm**, que sirven en el altar (*2 Crónicas* 17:7-8). La gente del palacio y la del santuario viajan, pues, juntas. La orden viene del **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], en el tercer año de su reinado. Llevan consigo el libro de la *tōřāh*, la enseñanza de **YHWH**.
+ʿOvadyāh parte con un grupo de dieciséis hombres: cinco jefes del rey, de los que él es el segundo, nueve hombres de [[Lewi|Léwī]] y dos **kohănīm**, que sirven en el altar (*2 Crónicas* 17:7-8). La gente del palacio y la del santuario viajan, pues, juntas. La orden viene del **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], en el tercer año de su reinado. Llevan consigo el libro de la *tōřāh*, la enseñanza de **YHWH**.
 
 ## El mismo nombre
 

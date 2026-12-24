@@ -7,21 +7,21 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *quh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Qənaz* / קְנַז). We do not know what this name means.
 
 ## A name that stays in the family
 
-Kālév is called “*the Qənizzī*”, the man of the clan of Qənaz (*Joshua* 14:6). His relative [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] is the father of ʿOthnīʾél. And here is a grandson of Kālév, through [[ʾElah-fils-de-Kalev|ʾÉlāh]], who bears this name once more.
+[[Kalev|Kālév]] is called “*the Qənizzī*”, the man of the clan of Qənaz (*Joshua* 14:6). His relative [[Qenaz-pere-de-ʿOtniʾel|Qənaz]] is the father of [[ʿOtniʾel|ʿOthnīʾél]]. And here is a grandson of [[Kalev|Kālév]], through [[ʾElah-fils-de-Kalev|ʾÉlāh]], who bears this name once more.
 
-The sentence is odd. It says: “*and the sons of ʾÉlāh, and Qənaz*” (*1 Chronicles* 4:15). A name may have dropped out before “*and*”.
+The sentence is odd. It says: “*and the sons of [[ʾElah-fils-de-Kalev|ʾÉlāh]], and Qənaz*” (*1 Chronicles* 4:15). A name may have dropped out before “*and*”.
 
 ## See also
 
 House: [[ʾElah-fils-de-Kalev|ʾÉlāh]], the father.
 
-Brother: [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
+Perhaps his brother: [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
 
 ## The same name
 

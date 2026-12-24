@@ -7,7 +7,7 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Yōʾāḥ* / יוֹאָח). El nombre significa «**YHWH** es un hermano». El principio, *Yō*, es una forma corta de **YHWH**; *ʾāḥ* significa «hermano».
 
@@ -15,11 +15,11 @@
 
 Yōʾāḥ es el *mazkīř* del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]: el hombre encargado de recordar los hechos y de dejar constancia de ellos. La palabra viene del verbo «acordarse».
 
-El ejército de ʾAshshūř está ante Yəřūshālayim. Tres hombres salen a oírlo: el jefe del palacio, el escriba, y Yōʾāḥ (*2 Reyes* 18:18). Siempre se lo nombra el tercero.
+El ejército de [[ʾAssur|ʾAshshūř]] está ante [[Yerushalayim|Yəřūshālayim]]. Tres hombres salen a oírlo: el jefe del palacio, el escriba, y Yōʾāḥ (*2 Reyes* 18:18). Siempre se lo nombra el tercero.
 
 ## Una petición, luego el silencio
 
-Con los otros dos, ruega a [[Ravshaqeh|Řavshāqéh]] que hable arameo, para que el pueblo sentado en la muralla no entienda (*2 Reyes* 18:26). La petición sale mal: Řavshāqéh grita más fuerte, en la lengua de Yəhūdāh.
+Con los otros dos, ruega a [[Ravshaqeh|Řavshāqéh]] que hable arameo, para que el pueblo sentado en la muralla no entienda (*2 Reyes* 18:26). La petición sale mal: [[Ravshaqeh|Řavshāqéh]] grita más fuerte, en la lengua de [[Yehudah|Yəhūdāh]].
 
 El **mèlèkh** ha prohibido responder. Los tres hombres vuelven, pues, sin una palabra, «*con la ropa rasgada*», y le cuentan todo (*2 Reyes* 18:37). Rasgarse la ropa es un gesto de duelo y de espanto.
 

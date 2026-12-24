@@ -10,19 +10,19 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה) significa «llama de Yāh», o bien «mi luz es Yāh». Yāh es una forma corta de **YHWH**.
 
 ## El padre del que recibe el oro
 
-A ʾŪřiyyāh se le nombra siempre por causa de su hijo, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. La primera vez, ʿÈzřāʾ acaba de llegar de Bāvèl. Se pesan la plata y el oro en la casa de Dios, y se los entregan a «*Məřémōth, hijo de ʾŪřiyyāh*», con el título de **kohén** (*Esdras* 8:33). Ese título puede ir con el padre o con el hijo. En una familia de **kohănīm**, conviene a los dos.
+A ʾŪřiyyāh se le nombra siempre por causa de su hijo, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. La primera vez, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] acaba de llegar de [[Bavel|Bāvèl]]. Se pesan la plata y el oro en la casa de Dios, y se los entregan a «[[Meremot-fils-d-ʾUriyyah|Məřémōth]]*, hijo de ʾŪřiyyāh*», con el título de **kohén** (*Esdras* 8:33). Ese título puede ir con el padre o con el hijo. En una familia de **kohănīm**, conviene a los dos.
 
 ## En las cuentas de la obra
 
-Su nombre se encuentra de nuevo en la lista de los que levantan otra vez la muralla de Yəřūshālayim. Su hijo repara allí un tramo, y luego un segundo (*Nehemías* 3:4; 3:21). Las dos veces, la lista se remonta más arriba: Məřémōth, hijo de ʾŪřiyyāh, hijo de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
+Su nombre se encuentra de nuevo en la lista de los que levantan otra vez la muralla de [[Yerushalayim|Yəřūshālayim]]. Su hijo repara allí un tramo, y luego un segundo (*Nehemías* 3:4; 3:21). Las dos veces, la lista se remonta más arriba: [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de ʾŪřiyyāh, hijo de [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
 
-Ese ha-Qōts es o bien el padre de ʾŪřiyyāh, o bien el antepasado cuyo nombre lleva la familia. El texto no dice si ʾŪřiyyāh vivía todavía durante las obras.
+Ese [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]] es o bien el padre de ʾŪřiyyāh, o bien el antepasado cuyo nombre lleva la familia. El texto no dice si ʾŪřiyyāh vivía todavía durante las obras.
 
 ## Ver también
 

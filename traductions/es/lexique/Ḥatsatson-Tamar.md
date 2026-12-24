@@ -10,7 +10,7 @@
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥatsətson Tāmāř* / חַצְצֹן תָּמָר). *Tāmāř* es ==la palmera datilera==. La primera palabra ya no se entiende. Hacían falta, pues, palmeras, y agua para alimentarlas.
 

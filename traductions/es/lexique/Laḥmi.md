@@ -6,15 +6,15 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
-(*Laḥmī* / לַחְמִי) recuerda a *lèḥèm*, el pan. Es también el final de *Béth ha-Laḥmī*, «el hombre de Béth Lèḥèm».
+(*Laḥmī* / לַחְמִי) recuerda a *lèḥèm*, el pan. Es también el final de *Béth ha-Laḥmī*, «el hombre de [[Beit-Leḥem|Béth Lèḥèm]]».
 
 ## ¿El hermano de Golyath, o Golyath?
 
-Laḥmī combate por los Pəlishtīm. La madera de su lanza es gruesa «*como un rodillo de tejedores*». [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] lo mata. Laḥmī es, según este relato, el «*hermano de Golyath*» (*1 Crónicas* 20:5).
+Laḥmī combate por los [[Pelishtim|Pəlishtīm]]. La madera de su lanza es gruesa «*como un rodillo de tejedores*». [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] lo mata. Laḥmī es, según este relato, el «*hermano de Golyath*» (*1 Crónicas* 20:5).
 
-Otro libro cuenta el mismo combate, y Laḥmī no está en él. Allí, ʾÈlḥānān es «*de Béth Lèḥèm*», en hebreo *Béth ha-Laḥmī*, y es al propio [[Golyat|Golyath]] a quien mata (*2 Samuel* 21:19). Las dos frases se parecen mucho. Un copista pudo leer mal el final de *Béth ha-Laḥmī* y hacer de él un nombre de hombre. O bien el error está en el otro libro. No se puede decidir.
+Otro libro cuenta el mismo combate, y Laḥmī no está en él. Allí, [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] es «*de [[Beit-Leḥem|Béth Lèḥèm]]*», en hebreo *Béth ha-Laḥmī*, y es al propio [[Golyat|Golyath]] a quien mata (*2 Samuel* 21:19). Las dos frases se parecen mucho. Un copista pudo leer mal el final de *Béth ha-Laḥmī* y hacer de él un nombre de hombre. O bien el error está en el otro libro. No se puede decidir.
 
 ## Ver también
 

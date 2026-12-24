@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yořqŏʿām* / יָרְקֳעָם). No se sabe qué significa este nombre.
 
 ## Una persona, o una aldea
 
-A [[Raḥam|Řaḥam]] lo llaman «*padre de Yořqŏʿām*» (*1 Crónicas* 2:44). En este capítulo, el mismo giro sirve a menudo para un lugar: padre de Zīf, padre de Béth Tsūř, padre de Béth Lèḥèm.
+A [[Raḥam|Řaḥam]] lo llaman «*padre de Yořqŏʿām*» (*1 Crónicas* 2:44). En este capítulo, el mismo giro sirve a menudo para un lugar: padre de [[Zif|Zīf]], padre de [[Bet-Tsur|Béth Tsūř]], padre de [[Beit-Leḥem|Béth Lèḥèm]].
 
-Yořqŏʿām puede ser, pues, un hijo, o una aldea que Řaḥam habría fundado. El nombre solo se lee aquí. Ninguna lista de ciudades lo contiene con esta forma, y no se puede decidir.
+Yořqŏʿām puede ser, pues, un hijo, o una aldea que [[Raḥam|Řaḥam]] habría fundado. El nombre solo se lee aquí. Ninguna lista de ciudades lo contiene con esta forma, y no se puede decidir.
 
 ## Ver también
 

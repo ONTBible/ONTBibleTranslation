@@ -8,19 +8,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). Esta palabra es un título, el de los reyes de Mitsřayim. El texto no dice cómo se llamaba este rey.
+(*Pařʿoh* / פַּרְעֹה). Esta palabra es un título, el de los reyes de [[Mitsrayim|Mitsřayim]]. El texto no dice cómo se llamaba este rey.
 
 ## La caña rota
 
-Yəřūshālayim está amenazada por ʾAshshūř. Ante la muralla, [[Ravshaqeh|Řavshāqéh]] se burla de los que esperan auxilio de Mitsřayim. Ese país, dice, es una caña rota. A quien se apoya en ella, la caña le entra en la mano y se la atraviesa. «*Así es Pařʿoh, **mèlèkh** de Mitsřayim, para todos los que confían en él*» (*2 Reyes* 18:21).
+[[Yerushalayim|Yəřūshālayim]] está amenazada por [[ʾAssur|ʾAshshūř]]. Ante la muralla, [[Ravshaqeh|Řavshāqéh]] se burla de los que esperan auxilio de [[Mitsrayim|Mitsřayim]]. Ese país, dice, es una caña rota. A quien se apoya en ella, la caña le entra en la mano y se la atraviesa. «*Así es Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]], para todos los que confían en él*» (*2 Reyes* 18:21).
 
 ## Una sombra que no protege
 
-Un enemigo lo dice, pero **YHWH** lo dice también. Gente de Yəhūdāh baja a Mitsřayim sin haberlo consultado. Buscan la protección de Pařʿoh y quieren ponerse a su sombra. «*La protección de Pařʿoh será la vergüenza de ustedes*» (*Isaías* 30:3).
+Un enemigo lo dice, pero **YHWH** lo dice también. Gente de [[Yehudah|Yəhūdāh]] baja a [[Mitsrayim|Mitsřayim]] sin haberlo consultado. Buscan la protección de Pařʿoh y quieren ponerse a su sombra. «*La protección de Pařʿoh será la vergüenza de ustedes*» (*Isaías* 30:3).
 
-Otro pasaje se burla de sus consejeros: «*Los **sāřīm** de Tsoʿan no son más que necios*» (*Isaías* 19:11). Los **sāřīm** son los hombres con cargo, y Tsoʿan es una ciudad de Mitsřayim. ¿Cómo se atreven a llamarse hijos de sabios ante Pařʿoh? Este pasaje no está fechado. Puede referirse a otro rey.
+Otro pasaje se burla de sus consejeros: «*Los **sāřīm** de [[Tsoʿan]] no son más que necios*» (*Isaías* 19:11). Los **sāřīm** son los hombres con cargo, y [[Tsoʿan]] es una ciudad de [[Mitsrayim|Mitsřayim]]. ¿Cómo se atreven a llamarse hijos de sabios ante Pařʿoh? Este pasaje no está fechado. Puede referirse a otro rey.
 
 ## El mismo nombre
 

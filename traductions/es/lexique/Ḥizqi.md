@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Ḥizqī* / חִזְקִי). El nombre viene del verbo *ḥāzaq*, «ser fuerte».
 
 ## Un solo Ḥizqī
 
-Esta raíz se encuentra en nombres más largos, como el del rey Ḥizqiyyāhū. Con esta forma corta, solo hay un hombre en toda la Biblia. Es hijo de [[ʾElpaʿal|ʾÈlpaʿal]], el tercero de siete hermanos nombrados juntos (*1 Crónicas* 8:17-18). El capítulo pone a esos hermanos entre los jefes de familia de Binyāmin que vivieron en Yəřūshālayim (*1 Crónicas* 8:28).
+Esta raíz se encuentra en nombres más largos, como el del rey [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Con esta forma corta, solo hay un hombre en toda la Biblia. Es hijo de [[ʾElpaʿal|ʾÈlpaʿal]], el tercero de siete hermanos nombrados juntos (*1 Crónicas* 8:17-18). El capítulo pone a esos hermanos entre los jefes de familia de [[Binyamin|Binyāmin]] que vivieron en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 8:28).
 
 ## Ver también
 

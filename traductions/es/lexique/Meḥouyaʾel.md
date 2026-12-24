@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 El nombre termina en **ʾÉl**. Es ==el primero de este linaje== en llevar esa palabra. El comienzo es más difícil, y se discute.
 

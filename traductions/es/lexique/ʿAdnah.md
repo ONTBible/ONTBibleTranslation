@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿAdnāh* / עַדְנָה) viene quizá de una palabra hebrea que significa «placer».
 
 ## Al frente de la tropa más grande
 
-El **mèlèkh** Yəhōshāfāt ha reunido hombres de guerra en Yəřūshālayim. El libro da la lista de sus cinco jefes: tres de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], dos de Binyāmin.
+El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] ha reunido hombres de guerra en [[Yerushalayim|Yəřūshālayim]]. El libro da la lista de sus cinco jefes: tres de [[Yehudah|Yəhūdāh]], dos de [[Binyamin|Binyāmin]].
 
 ʿAdnāh viene primero. Lo llaman «*el **sař***», el jefe, y tiene con él trescientos mil combatientes (*2 Crónicas* 17:14). ==Ninguno de los otros cuatro tiene tantos.== El libro suma después tropas tan numerosas que el total pasa de un millón de hombres. No se sabe cómo hay que entender estos números tan grandes.
 

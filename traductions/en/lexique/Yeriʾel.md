@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəřīʾél* / יְרִיאֵל). The name ends with **ʾÉl**, God. The beginning may come from the verb *yāřāh*, to throw. The meaning is not certain.
 
 ## The third son of Tōlāʿ
 
-Yəřīʾél is a grandson of Yissākhāř through his father [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. The book places him among the six heads of this family (*1 Chronicles* 7:2).
+Yəřīʾél is a grandson of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] through his father [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. The book places him among the six heads of this family (*1 Chronicles* 7:2).
 
-The text says “sons”, but it counts their people in the time of [[Dawid|Dāwid]], a very long time after Tōlāʿ. So each of these six names probably also stands for the branch that descends from him.
+The text says “sons”, but it counts their people in the time of [[Dawid|Dāwid]], a very long time after [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. So each of these six names probably also stands for the branch that descends from him.
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Qəmūʾél* / קְמוּאֵל). We do not know what this name means.
 
 ## The third of the eight
 
-[[Milkah|Milkāh]] gives eight sons to [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. For six of them, the list mentions no child. Qəmūʾél is one of the two exceptions: he is the “*father of ʾĂřām*” (*Genesis* 22:21). The other is [[Betuʾel|Bəthūʾél]], father of [[Rivqah|Řivqāh]].
+[[Milkah|Milkāh]] gives eight sons to [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. For six of them, the list mentions no child. Qəmūʾél is one of the two exceptions: he is the “*father of [[ʾAram-fils-de-Qemuʾel|ʾĂřām]]*” (*Genesis* 22:21). The other is [[Betuʾel|Bəthūʾél]], father of [[Rivqah|Řivqāh]].
 
-The Bible says no more about him. Two other men bear his name: one from the tribe of ʾÈfřayim, the other from that of Léwī.
+The Bible says no more about him. Two other men bear his name: one from the tribe of [[ʾEfrayim|ʾÈfřayim]], the other from that of [[Lewi|Léwī]].
 
 ## See also
 

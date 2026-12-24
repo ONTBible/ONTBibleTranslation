@@ -6,23 +6,23 @@
 
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Pīkhol* / פִּיכֹל). We do not know what this name means.
 
 ## At his mèlèkh's side
 
-Pīkhol is the **sař** of the army, its commander, in the service of [[ʾAvimelekh|ʾĂvīmèlèkh]], **mèlèkh** of Gəřāř. Every time we see him, he is with his master.
+Pīkhol is the **sař** of the army, its commander, in the service of [[ʾAvimelekh|ʾĂvīmèlèkh]], **mèlèkh** of [[Gerar|Gəřāř]]. Every time we see him, he is with his master.
 
-The first time, they go to find [[ʾAvraham|ʾAvřāhām]]. **ʾĔlohīm** is “*with you in everything you do*”, they tell him (*Genesis* 21:22). They want an oath of loyalty. A **bəřīth**, a commitment, is concluded at Bəʾéř Shèvaʿ. Then Pīkhol and his **mèlèkh** go home to the land of the Pəlishtīm (*Genesis* 21:32).
+The first time, they go to find [[ʾAvraham|ʾAvřāhām]]. **ʾĔlohīm** is “*with you in everything you do*”, they tell him (*Genesis* 21:22). They want an oath of loyalty. A **bəřīth**, a commitment, is concluded at [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]. Then Pīkhol and his **mèlèkh** go home to the land of the [[Pelishtim|Pəlishtīm]] (*Genesis* 21:32).
 
 ## The same visit, to the son
 
-ʾAvřāhām has died. His son [[Yitsḥaq|Yitsḥāq]] in turn lives at Bəʾéř Shèvaʿ. ʾĂvīmèlèkh arrives there with ʾĂḥuzzath, his companion, and “*Pīkhol, **sař** of his army*” (*Genesis* 26:26).
+[[ʾAvraham|ʾAvřāhām]] has died. His son [[Yitsḥaq|Yitsḥāq]] in turn lives at [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]. [[ʾAvimelekh|ʾĂvīmèlèkh]] arrives there with [[ʾAḥuzzat|ʾĂḥuzzath]], his companion, and “*Pīkhol, **sař** of his army*” (*Genesis* 26:26).
 
-Yitsḥāq is surprised: these people drove him away, what have they come for? They ask for the same thing they once asked of his father, a **bəřīth**. Yitsḥāq serves them a meal, and they part in **shālōm** the next day.
+[[Yitsḥaq|Yitsḥāq]] is surprised: these people drove him away, what have they come for? They ask for the same thing they once asked of his father, a **bəřīth**. [[Yitsḥaq|Yitsḥāq]] serves them a meal, and they part in **shālōm** the next day.
 
-Is this the same Pīkhol as in the time of ʾAvřāhām, or another commander with the same name? The text does not decide.
+Is this the same Pīkhol as in the time of [[ʾAvraham|ʾAvřāhām]], or another commander with the same name? The text does not decide.
 
 ## How we know this
 

@@ -6,9 +6,9 @@
 
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Gāmūl* / גָּמוּל) means “weaned”. It is the child who no longer nurses. ʾAvřāhām gives a great meal on the day when Yitsḥāq is weaned (*Genesis* 21:8).
+(*Gāmūl* / גָּמוּל) means “weaned”. It is the child who no longer nurses. [[ʾAvraham|ʾAvřāhām]] gives a great meal on the day when [[Yitsḥaq|Yitsḥāq]] is weaned (*Genesis* 21:8).
 
 ## The twenty-second division
 

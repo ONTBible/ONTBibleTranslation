@@ -10,13 +10,13 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *oh*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Géřəshom* / גֵּרְשֹׁם). A son of Moshèh was called [[Gereshom-fils-de-Mosheh|Géřəshom]]. For him, the text connects the name with *géř*, the stranger who lives among others (*Exodus* 2:22).
+(*Géřəshom* / גֵּרְשֹׁם). A son of [[Mosheh|Moshèh]] was called [[Gereshom-fils-de-Mosheh|Géřəshom]]. For him, the text connects the name with *géř*, the stranger who lives among others (*Exodus* 2:22).
 
 ## The first on the list
 
-When ʿÈzřāʾ comes back up from Bāvèl, he writes down the names of the chiefs who go with him. Géřəshom comes first. He descends from [[Pinḥas|Pīnəḥās]], ʾAhăřon's grandson (*Ezra* 8:2). ʿÈzřāʾ too descends from Pīnəḥās: they are from the same branch of **kohănīm**, those who serve in the sanctuary.
+When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] comes back up from [[Bavel|Bāvèl]], he writes down the names of the chiefs who go with him. Géřəshom comes first. He descends from [[Pinḥas|Pīnəḥās]], [[ʾAharon|ʾAhăřon]]'s grandson (*Ezra* 8:2). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] too descends from [[Pinḥas|Pīnəḥās]]: they are from the same branch of **kohănīm**, those who serve in the sanctuary.
 
 For the families that follow, the list counts the men. For Géřəshom's, it gives no number.
 

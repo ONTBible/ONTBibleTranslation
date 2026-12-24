@@ -6,15 +6,15 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Bèlaʿ* / בֶּלַע). La misma palabra significa «lo que se traga». No se sabe si es el sentido del nombre.
 
 ## Demasiados rebaños
 
-Bèlaʿ, de la tribu de Řəʾūvén, vive al oriente del mar de la Sal, desde ʿĂřoʿéř hasta Nəvō (*1 Crónicas* 5:8). Nəvō es también el nombre de la montaña desde donde Moshèh miró el país antes de morir.
+Bèlaʿ, de la tribu de [[Reʾuven|Řəʾūvén]], vive al oriente del mar de la Sal, desde [[ʿAroʿer|ʿĂřoʿéř]] hasta [[Nevo|Nəvō]] (*1 Crónicas* 5:8). [[Nevo|Nəvō]] es también el nombre de la montaña desde donde [[Mosheh|Moshèh]] miró el país antes de morir.
 
-Hacia el oriente, llega hasta la entrada del desierto, el que se extiende desde el río Pəřāth. El texto da la razón: «*sus rebaños se habían multiplicado en el país de Gilʿād*» (*1 Crónicas* 5:9). El versículo habla de él, y luego de todos los suyos.
+Hacia el oriente, llega hasta la entrada del desierto, el que se extiende desde el río [[Prat|Pəřāth]]. El texto da la razón: «*sus rebaños se habían multiplicado en el país de [[Gilʿad|Gilʿād]]*» (*1 Crónicas* 5:9). El versículo habla de él, y luego de todos los suyos.
 
 ## Ver también
 

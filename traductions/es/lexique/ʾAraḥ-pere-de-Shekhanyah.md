@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĀřaḥ* / אָרַח) significa quizá «viajero». En hebreo, *ʾořaḥ* es un camino.
 
 ## El abuelo de una recién casada
 
-ʾĀřaḥ es nombrado para decir de quién es hijo [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]. La hija de Shəkhanyāh se casó con Tōviyyāh, el hombre que intenta detener la muralla de Yəřūshālayim (*Nehemías* 6:18).
+ʾĀřaḥ es nombrado para decir de quién es hijo [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]]. La hija de [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] se casó con [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], el hombre que intenta detener la muralla de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 6:18).
 
-Una gran familia vuelta de Bāvèl se llama también [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Nehemías* 7:10 cuenta en ella 652 hombres, *Esdras* 2:5 cuenta 775. Shəkhanyāh formaba quizá parte de ella. «Hijo de ʾĀřaḥ» significaría entonces «de la familia de ʾĀřaḥ». El texto no decide.
+Una gran familia vuelta de [[Bavel|Bāvèl]] se llama también [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Nehemías* 7:10 cuenta en ella 652 hombres, *Esdras* 2:5 cuenta 775. [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] formaba quizá parte de ella. «Hijo de ʾĀřaḥ» significaría entonces «de la familia de ʾĀřaḥ». El texto no decide.
 
 ## Ver también
 
@@ -27,7 +27,7 @@ Su hijo: [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]].
 Otras dos personas lo llevan.
 
 - [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ, antepasado de una familia del primer regreso]]
-- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, hijo de Shūʿāl]]
+- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, hijo de ʿUllāʾ]]
 
 ## Cómo lo sabemos
 

@@ -8,13 +8,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Hermas* / Ἑρμᾶς). It is probably a short form of a name built on *Hermēs*, a god of the Greeks.
 
 ## The last of the five
 
-Hermas closes a small group of men in Rōmē. Two names before his, we read [[Hermes|Hermēs]]: a single letter separates them. Between the two, there is [[Patrobas]]. They are indeed two people: Shāʾūl greets them both in the same sentence (*Romans* 16:14).
+Hermas closes a small group of men in [[Rome|Rōmē]]. Two names before his, we read [[Hermes|Hermēs]]: a single letter separates them. Between the two, there is [[Patrobas]]. They are indeed two people: [[Shaʾul-de-Tarsos|Shāʾūl]] greets them both in the same sentence (*Romans* 16:14).
 
 After Hermas come “*the brothers who are with them*”. Their names are not written.
 

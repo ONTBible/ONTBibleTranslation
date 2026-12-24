@@ -4,21 +4,21 @@
 
 *gah-ZAYZ* — the stress is on *ZAYZ*.
 
-## The shém
+## The **Shém**
 
 (*Gāzéz* / גָּזֵז). The name comes from the verb *gāzaz*, to shear. It is the one who cuts the wool of the sheep.
 
 ## The uncle
 
-Gāzéz is the last of the three sons whom [[ʿEfah-concubine-de-Kalev|ʿÉfāh]] gives to [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Chronicles* 2:46). His brother [[Ḥaran|Ḥāřān]] gives his own son the same name.
+Gāzéz is the last of the three sons whom [[ʿEfah-concubine-de-Kalev|ʿÉfāh]] gives to [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Chronicles* 2:46). His brother [[Ḥaran-fils-de-Kalev|Ḥāřān]] gives his own son the same name.
 
-So the uncle and the nephew follow each other in a single verse. The country of Kālév was a country of flocks: it is near there that Nāvāl sheared his three thousand sheep (*1 Samuel* 25:2). The text does not say whether the two men had this trade.
+So the uncle and the nephew follow each other in a single verse. The country of Kālév was a country of flocks: it is near there that [[Naval|Nāvāl]] sheared his three thousand sheep (*1 Samuel* 25:2). The text does not say whether the two men had this trade.
 
 ## See also
 
 Parents: [[Kalev-fils-de-Ḥetsron|Kālév]], the father, and [[ʿEfah-concubine-de-Kalev|ʿÉfāh]], the mother.
 
-Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] and [[Geshan|Géshān]], and others.
+His brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Shever|Shèvèř]] and [[Tirḥanah|Tiřḥănāh]], and others.
 
 ## The same name
 

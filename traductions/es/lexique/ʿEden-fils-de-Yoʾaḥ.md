@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʿÉdèn* / עֵדֶן). La misma palabra significa «placer» en hebreo. Es también el nombre del país donde crece el Jardín, al comienzo de la Biblia (*Génesis* 2:8).
 
 ## El nombre de un país
 
-ʿÉdèn es un hombre de Léwī de la rama de Géřəshōn. Su padre se llama [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. Cuando [[Ḥizqiyyahu|Ḥizqiyyāhū]] pide que se restaure el Templo, ʿÉdèn es uno de los catorce que se levantan (*2 Crónicas* 29:12). Un [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] reparte víveres a los **kohănīm** un poco más tarde, bajo el mismo rey (*2 Crónicas* 31:15). Quizá sea el mismo hombre. El texto no lo dice.
+ʿÉdèn es un hombre de [[Lewi|Léwī]] de la rama de [[Gereshon|Géřəshōn]]. Su padre se llama [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. Cuando [[Ḥizqiyyahu|Ḥizqiyyāhū]] pide que se restaure el Templo, ʿÉdèn es uno de los catorce que se levantan (*2 Crónicas* 29:12). Un [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] reparte víveres a los **kohănīm** un poco más tarde, bajo el mismo rey (*2 Crónicas* 31:15). Quizá sea el mismo hombre. El texto no lo dice.
 
 ## Ver también
 

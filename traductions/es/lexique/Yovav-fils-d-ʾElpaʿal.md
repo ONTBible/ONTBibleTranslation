@@ -6,13 +6,13 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yōvāv* / יוֹבָב). No se sabe qué significa este nombre.
 
 ## El nombre del tío
 
-[[ʾElpaʿal|ʾÈlpaʿal]] tenía un medio hermano llamado [[Yovav-fils-de-Shaḥarayim|Yōvāv]], nacido en el país de Mōʾāv (*1 Crónicas* 8:9). Uno de sus hijos lleva el mismo nombre. Se lo nombra el último, justo antes de las palabras «*hijos de ʾÈlpaʿal*» (*1 Crónicas* 8:18). El texto no dice si al niño lo llamaron así por su tío. Los dos se cuentan en la tribu de Binyāmin.
+[[ʾElpaʿal|ʾÈlpaʿal]] tenía un medio hermano llamado [[Yovav-fils-de-Shaḥarayim|Yōvāv]], nacido en el país de [[Moʾav|Mōʾāv]] (*1 Crónicas* 8:9). Uno de sus hijos lleva el mismo nombre. Se lo nombra el último, justo antes de las palabras «*hijos de [[ʾElpaʿal|ʾÈlpaʿal]]*» (*1 Crónicas* 8:18). El texto no dice si al niño lo llamaron así por su tío. Los dos se cuentan en la tribu de [[Binyamin|Binyāmin]].
 
 ## Ver también
 

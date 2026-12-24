@@ -7,15 +7,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yèthèř* / יֶתֶר). El nombre significa «abundancia», lo que se tiene de más.
 
 ## Un primogénito a la sombra de su hermano
 
-Yèthèř es el primero de los cuatro hijos de [[ʿEzrah|ʿÈzřāh]] (*1 Crónicas* 4:17). Sin embargo, la lista pasa pronto a su hermano [[Mered|Mèřèd]], que tomó por **ʾishshāh** a una hija de Pařʿoh.
+Yèthèř es el primero de los cuatro hijos de [[ʿEzrah|ʿÈzřāh]] (*1 Crónicas* 4:17). Sin embargo, la lista pasa pronto a su hermano [[Mered|Mèřèd]], que tomó por **ʾishshāh** a una hija de [[Parʿoh-pere-de-Bityah|Pařʿoh]].
 
-Otros hombres llevaron este nombre. [[Yeter-fils-de-Gidʿon|El hijo mayor]] de Gidʿōn se llamaba así. Siendo muy joven, no se atrevió a sacar la espada cuando su padre se lo pidió (*Jueces* 8:20).
+Otros hombres llevaron este nombre. [[Yeter-fils-de-Gidʿon|El hijo mayor]] de [[Gidʿon|Gidʿōn]] se llamaba así. Siendo muy joven, no se atrevió a sacar la espada cuando su padre se lo pidió (*Jueces* 8:20).
 
 ## Ver también
 

@@ -9,19 +9,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Shimřōn* / שִׁמְרוֹן). No se sabe qué significa este nombre. Una ciudad de Kənaʿan también lo lleva. Su **mèlèkh** luchó contra Yəhōshuaʿ (*Josué* 11:1).
+(*Shimřōn* / שִׁמְרוֹן). No se sabe qué significa este nombre. Una ciudad de [[Kenaʿan|Kənaʿan]] también lo lleva. Su **mèlèkh** luchó contra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 11:1).
 
 ## El cuarto hijo
 
-[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] tiene cuatro hijos, y Shimřōn viene siempre el último (*Génesis* 46:13; *1 Crónicas* 7:1). La Biblia no recoge de él ni una palabra ni un gesto. Es de los que dejan Kənaʿan por Mitsřayim con su abuelo Yaʿăqov.
+[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] tiene cuatro hijos, y Shimřōn viene siempre el último (*Génesis* 46:13; *1 Crónicas* 7:1). La Biblia no recoge de él ni una palabra ni un gesto. Es de los que dejan [[Kenaʿan|Kənaʿan]] por [[Mitsrayim|Mitsřayim]] con su abuelo [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Su clan, a orillas del Yařdén
 
-Sus descendientes forman «*el clan del Shimřonī*» (*Números* 26:24). Se los cuenta por dos razones: saber quién puede luchar, y repartir pronto el país según el tamaño de las familias. La tribu de Yissākhāř tiene sesenta y cuatro mil trescientos hombres (*Números* 26:25).
+Sus descendientes forman «*el clan del Shimřonī*» (*Números* 26:24). Se los cuenta por dos razones: saber quién puede luchar, y repartir pronto el país según el tamaño de las familias. La tribu de [[Yissakhar|Yissākhāř]] tiene sesenta y cuatro mil trescientos hombres (*Números* 26:25).
 
-La ciudad de Shimřōn, en cambio, le toca a la tribu vecina, Zəvūlun (*Josué* 19:15). Nada indica que deba su nombre a este hombre.
+La ciudad de Shimřōn, en cambio, le toca a la tribu vecina, [[Zevulun|Zəvūlun]] (*Josué* 19:15). Nada indica que deba su nombre a este hombre.
 
 ## Ver también
 

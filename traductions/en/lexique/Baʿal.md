@@ -6,7 +6,7 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*baʿal* / בַּעַל) is first of all ==an everyday word==: the master, the one to whom a thing belongs. The *baʿal ha-bayith* (בַּעַל הַבַּיִת) is the master of the house; the *baʿal* of an ox is its owner; the *baʿal* of a woman is her husband.
 
@@ -24,9 +24,9 @@ The narrator does not comment. He notes: *wə-ʾén qōl wə-ʾén ʿonèh* — 
 
 ==He takes his title from him.== In [[Hōshéaʿ]], **YHWH** speaks to his people as to a wife: you will call me *ʾīshī* (אִישִׁי), my **ʾīsh**, and no longer *baʿlī* (בַּעְלִי), my master; and I will remove from your mouth the names of the *Bəʿālīm* (*Hosea* 2:18-19 (2:16-17)). The title becomes a common word again — and **YHWH** refuses even that word for himself.
 
-==He replaces it with shame.== Sons of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]] bore the title in their names: *ʾÈshbāʿal*, *Məřīv-baʿal* (*1 Chronicles* 8:33-34). The text of *Shəmūʾél* writes them *ʾĪsh-boshèth* and [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 2:8; 4:4): *boshèth* (בֹּשֶׁת), ==shame==, where the Master had been. [[Gidʿōn]], called *Yəřubbaʿal*, becomes *Yəřubbèshèth* there (*2 Samuel* 11:21). And [[Yirmeyahu|Yiřməyāhū]] sets the two words in parallel: altars “for shame”, altars “for Baʿal” (*Jeremiah* 11:13).
+==He replaces it with shame.== Sons of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]] bore the title in their names: [[ʾIsh-Boshet|ʾÈshbāʿal]], *Məřīv-baʿal* (*1 Chronicles* 8:33-34). The text of *Shəmūʾél* writes them *ʾĪsh-boshèth* and [[Mefivoshet|Məfīvoshèth]] (*2 Samuel* 2:8; 4:4): *boshèth* (בֹּשֶׁת), ==shame==, where the Master had been. [[Gidʿōn]], called [[Gidʿon|Yəřubbaʿal]], becomes [[Gidʿon|Yəřubbèshèth]] there (*2 Samuel* 11:21). And [[Yirmeyahu|Yiřməyāhū]] sets the two words in parallel: altars “for shame”, altars “for Baʿal” (*Jeremiah* 11:13).
 
-==And he puts it in the plural.== *Ha-Bəʿālīm*, the Baʿals (*Judges* 2:11): the title that each place gave to its master — Baʿal-Pəʿōř, Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] at [[ʿÈqřōn]]. A personal name, in Hebrew, takes neither article nor plural; this one has both. It behaves like *ha-mèlèkh*, “the king”: ==it is a rank==, not someone.
+==And he puts it in the plural.== *Ha-Bəʿālīm*, the Baʿals (*Judges* 2:11): the title that each place gave to its master — [[Peʿor|Baʿal-Pəʿōř]], Baʿal-Bəřīth, [[Baʿal-Zevuv|Baʿal Zəvūv]] at [[ʿÈqřōn]]. A personal name, in Hebrew, takes neither article nor plural; this one has both. It behaves like *ha-mèlèkh*, “the king”: ==it is a rank==, not someone.
 
 ## See also
 

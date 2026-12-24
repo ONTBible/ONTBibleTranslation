@@ -9,7 +9,7 @@
 - *she*: una *e* brevísima, casi comida.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shamshəřay* / שַׁמְשְׁרַי). No se sabe bien qué significa este nombre. Empieza como *shèmèsh*, «el sol».
 

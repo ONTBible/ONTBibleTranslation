@@ -9,15 +9,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Məfivoshèth* / מְפִבֹשֶׁת). No se sabe con certeza qué significa este nombre.
 
 ## Entregado con su hermano
 
-Después de tres años de hambre, la gente de Givʿōn reclama a siete hombres de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]], que había querido hacerlos desaparecer. [[Dawid|Dāwid]] les entrega a los dos hijos que [[Ritspah|Řitspāh]] había tenido de Shāʾūl: [[ʾArmoni|ʾAřmonī]] y Məfivoshèth (*2 Samuel* 21:8). Los matan en la montaña, y su madre guarda los cuerpos.
+Después de tres años de hambre, la gente de [[Givʿon|Givʿōn]] reclama a siete hombres de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]], que había querido hacerlos desaparecer. [[Dawid|Dāwid]] les entrega a los dos hijos que [[Ritspah|Řitspāh]] había tenido de [[Shaʾul-fils-de-Qish|Shāʾūl]]: [[ʾArmoni|ʾAřmonī]] y Məfivoshèth (*2 Samuel* 21:8). Los matan en la montaña, y su madre guarda los cuerpos.
 
-En el versículo anterior, Dāwid perdonó la vida a [[Mefivoshet|otro Məfivoshèth]], hijo de [[Yehonatan|Yəhōnāthān]], a causa de un juramento. El tío y el sobrino llevaban el mismo nombre. Uno muere, el otro se salva.
+En el versículo anterior, [[Dawid|Dāwid]] perdonó la vida a [[Mefivoshet|otro Məfivoshèth]], hijo de [[Yehonatan|Yəhōnāthān]], a causa de un juramento. El tío y el sobrino llevaban el mismo nombre. Uno muere, el otro se salva.
 
 ## Ver también
 

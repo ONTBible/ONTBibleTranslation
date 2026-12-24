@@ -8,13 +8,13 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה) means “**YHWH** has judged”: he has given someone justice.
 
 ## The only clear name on its line
 
-A large family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], 372 men, is counted at the beginning of the list of the return (*Ezra* 2:4). This one is different. It descends from the servants of king Shəlomoh, and it comes much further down, before that of [[Ḥattil|Ḥattīl]] (*Ezra* 2:57; *Nehemiah* 7:59). Around it, the names are rare or foreign. Its own carries that of **YHWH**.
+A large family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], 372 men, is counted at the beginning of the list of the return (*Ezra* 2:4). This one is different. It descends from the servants of king [[Shelomoh|Shəlomoh]], and it comes much further down, before that of [[Ḥattil|Ḥattīl]] (*Ezra* 2:57; *Nehemiah* 7:59). Around it, the names are rare or foreign. Its own carries that of **YHWH**.
 
 ## The same name
 

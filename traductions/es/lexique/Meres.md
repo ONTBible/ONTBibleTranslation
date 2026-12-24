@@ -6,15 +6,15 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Mèřès* / מֶרֶס). Es un nombre extranjero, probablemente persa. No se sabe qué significa.
 
 ## Sentado en primera fila
 
-Mèřès es el quinto de los siete **sāřīm** que «*se sientan los primeros en el reino*» (*Ester* 1:14). Ese reino va desde la India hasta el país de Kūsh.
+Mèřès es el quinto de los siete **sāřīm** que «*se sientan los primeros en el reino*» (*Ester* 1:14). Ese reino va desde la India hasta el país de [[Koush|Kūsh]].
 
-Esos siete hombres tienen una cuestión que resolver: la reina Washtī no vino cuando el rey la llamó. Solo uno de los siete, [[Memukhan|Məmūkhān]], da su opinión. «*La cosa le gustó al rey y a los **sāřīm***» (*Ester* 1:21): es todo lo que se sabe de la opinión de Mèřès.
+Esos siete hombres tienen una cuestión que resolver: la reina [[Washti|Washtī]] no vino cuando el rey la llamó. Solo uno de los siete, [[Memukhan|Məmūkhān]], da su opinión. «*La cosa le gustó al rey y a los **sāřīm***» (*Ester* 1:21): es todo lo que se sabe de la opinión de Mèřès.
 
 ## Cómo lo sabemos
 

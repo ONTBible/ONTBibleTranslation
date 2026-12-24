@@ -7,7 +7,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Qédāř* / קֵדָר). El nombre quizá significa «el oscuro», o «el de las tiendas negras».
 
@@ -19,21 +19,21 @@ Del hombre mismo no se sabe nada más. En todas las demás partes, Qédāř es e
 
 ## Tiendas negras
 
-Esta gente vive en tiendas oscuras. Una joven tostada por el sol se sirve de ellas para describirse: «*Soy negra y hermosa, hijas de Yəřūshālayim, como las tiendas de Qédāř*» (*Cantar de los Cantares* 1:5).
+Esta gente vive en tiendas oscuras. Una joven tostada por el sol se sirve de ellas para describirse: «*Soy negra y hermosa, hijas de [[Yerushalayim|Yəřūshālayim]], como las tiendas de Qédāř*» (*Cantar de los Cantares* 1:5).
 
 En un salmo, un hombre se queja de vivir como extranjero, «*cerca de las tiendas de Qédāř*» (*Salmos* 120:5). Él habla de **shālōm**, de paz, dice, y a su alrededor quieren la guerra.
 
 ## Rebaños en el mercado
 
-Qédāř cría ganado menor. Sus jefes comercian con Tsoř, el gran puerto: le venden corderos, carneros y machos cabríos (*Ezequiel* 27:21).
+Qédāř cría ganado menor. Sus jefes comercian con [[Tsor|Tsoř]], el gran puerto: le venden corderos, carneros y machos cabríos (*Ezequiel* 27:21).
 
-Yəshaʿyāhū imagina esos rebaños en camino hacia Yəřūshālayim: «*Todo el ganado menor de Qédāř se reunirá junto a ti*» (*Isaías* 60:7). En otro lugar, invita a las aldeas de Qédāř a alzar la voz, con el desierto entero (*Isaías* 42:11).
+[[Yeshaʿyahu|Yəshaʿyāhū]] imagina esos rebaños en camino hacia [[Yerushalayim|Yəřūshālayim]]: «*Todo el ganado menor de Qédāř se reunirá junto a ti*» (*Isaías* 60:7). En otro lugar, invita a las aldeas de Qédāř a alzar la voz, con el desierto entero (*Isaías* 42:11).
 
 ## El final anunciado
 
-Qédāř tiene también arqueros, **gibbōřīm**, combatientes temidos. Yəshaʿyāhū anuncia, sin embargo, que en un año, contado día por día, «*toda la **kāvōd** de Qédāř se acabará*»: todo lo que hace su peso y su fuerza. De los arqueros quedarán pocos (*Isaías* 21:16-17).
+Qédāř tiene también arqueros, **gibbōřīm**, combatientes temidos. [[Yeshaʿyahu|Yəshaʿyāhū]] anuncia, sin embargo, que en un año, contado día por día, «*toda la **kāvōd** de Qédāř se acabará*»: todo lo que hace su peso y su fuerza. De los arqueros quedarán pocos (*Isaías* 21:16-17).
 
-Yiřməyāhū habla del golpe que les da [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de Bāvèl. Se da la orden de tomar sus tiendas, sus rebaños y sus camellos (*Jeremías* 49:28-29). ==Es un pueblo que vive tranquilo, dice el texto, sin puertas ni cerrojos== (*Jeremías* 49:31).
+[[Yirmeyahu|Yiřməyāhū]] habla del golpe que les da [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** de [[Bavel|Bāvèl]]. Se da la orden de tomar sus tiendas, sus rebaños y sus camellos (*Jeremías* 49:28-29). ==Es un pueblo que vive tranquilo, dice el texto, sin puertas ni cerrojos== (*Jeremías* 49:31).
 
 ## Ver también
 

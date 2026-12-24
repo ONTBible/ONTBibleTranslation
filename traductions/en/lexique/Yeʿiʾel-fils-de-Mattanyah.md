@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means. It ends with **ʾÉl**, God.
 
 ## A family of singers
 
-Yəʿīʾél descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer of the time of Dāwid. He is the great-grandfather of [[Yaḥaziʾel|Yaḥăzīʾél]], the man on whom the **řūaḥ** of **YHWH**, his breath, comes on a day of great danger (*2 Chronicles* 20:14).
+Yəʿīʾél descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer of the time of [[Dawid|Dāwid]]. He is the great-grandfather of [[Yaḥaziʾel|Yaḥăzīʾél]], the man on whom the **řūaḥ** of **YHWH**, his breath, comes on a day of great danger (*2 Chronicles* 20:14).
 
-Yaḥăzīʾél announces that the people will not have to fight. The next day, singers walk in front of the soldiers (*2 Chronicles* 20:21). The book does not say whether people of the family of Yəʿīʾél were among them.
+[[Yaḥaziʾel|Yaḥăzīʾél]] announces that the people will not have to fight. The next day, singers walk in front of the soldiers (*2 Chronicles* 20:21). The book does not say whether people of the family of Yəʿīʾél were among them.
 
 ## See also
 

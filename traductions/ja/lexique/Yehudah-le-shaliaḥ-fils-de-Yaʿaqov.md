@@ -1,0 +1,61 @@
+# Yəhūdāh、Yaʿăqovの息子であるshālīaḥ
+
+## 発音
+
+*ye-hu-DA* — *DA*を強く発音します。
+
+- *ye*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
+- *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
+
+## **Shém**（名）
+
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας)。とても多かったヘブライ語の名を、ギリシア語がその流儀で書いたものです。[[Leʾah|Léʾāh]]は息子にこの名をつけるとき、こう説明しました。「*今度は、わたしは**YHWH**をほめたたえる*」（*創世記* 29:35）。
+
+## もう一人のYəhūdāh
+
+山で一晩祈った後、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]は十二人の弟子を選びます。彼らを**shəlīḥīm**、送られた者、と呼びます。*ルカ福音書*は、同じ名の二人で一覧を終えます。「[[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]]*のYəhūdāh*」と、やがて彼を引き渡す[[Yehudah-ʾIsh-Qeriyyot|もう一人]]です（*ルカ福音書* 6:16）。
+
+この二人は、いつも区別しなければなりませんでした。*ヨハネ福音書*は彼の名を挙げると、すぐに言い添えます。「[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]*ではないほう*」（*ヨハネ福音書* 14:22）。
+
+## 最後の食事での問い
+
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]は、自分を愛する人々に自分を現すと言ったところです。Yəhūdāhは不思議に思います。「*どうして、世にではなく、わたしたちに自分を現そうとするのですか*」（*ヨハネ福音書* 14:22）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]は、父と自分は、自分の言葉を守る人のところに来て住むと答えます。この弟子の声が聞こえるのは、このときだけです。
+
+## 二つ目の名？
+
+*マタイ福音書* 10:3と*マルコ福音書* 3:18も、十二人の一覧を載せています。そこに[[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]]のYəhūdāhはいません。その名のかわりに*Thaddaios*とあります。別の名で呼ばれた同じ人なのかもしれません。そうだと言い切る本文は一つもありません。
+
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]が去った後、彼は[[Yerushalayim|Yəřūshālayim]]の階上の部屋に、ほかの人々といっしょにいます（*使徒言行録* 1:13）。
+
+## あわせて読む
+
+家：父[[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]]。
+
+## 同じ名の人
+
+ほかに11人がこの名を持っています。
+
+- [[Yehudah-de-Galil|GālīlのYəhūdāh]]
+- [[Yehudah-de-la-rue-Droite|「まっすぐ」という通りのYəhūdāh]]
+- [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]
+- [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh、よその国の女性をめとったLéwī]]
+- [[Yehudah-dans-le-premier-cortege-du-mur|Yəhūdāh、城壁の最初の行列にいた人]]
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh、Yaʿăqovの息子]]
+- [[Yehudah-fils-de-Yosef|Yəhūdāh、Yōséfの息子]]
+- [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh、Yéshūaʿの兄弟]]
+- [[Yehudah-musicien-à-la-fête-du-mur|Yəhūdāh、城壁の祝いの奏者]]
+- [[Yehudah-second-sur-la-ville|Yəhūdāh、町の第二の長]]
+- [[Yehudah-surnomme-Barsabbas|Yəhūdāh、またの名はBarsabbas]]
+
+## どうして分かるのか
+
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、2455番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · יְהוּדָה
+
+新約聖書はギリシア語で書かれ、この名をこの形でだけ記しています：Ἰούδας。ここに挙げたヘブライ語は、その背後にある名です。

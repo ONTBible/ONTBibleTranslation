@@ -7,7 +7,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Theofilos* / Θεόφιλος). Es un nombre griego, hecho de *theos*, Dios, y de *filos*, amigo: «amigo de Dios», o «amado por Dios».
 

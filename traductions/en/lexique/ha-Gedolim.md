@@ -9,13 +9,13 @@
 - *guh*: a very short *uh*, almost swallowed.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ha-Gədōlīm* / הַגְּדוֹלִים) is a common word in Hebrew: “the great ones”. It is a very strange name for a man, and perhaps it is not one.
 
 ## A man, or the great?
 
-[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] leads 128 **kohănīm** in Yəřūshālayim. The verse calls him “*son of ha-Gədōlīm*” (*Nehemiah* 11:14). This may be the name of his father. It can also be translated “son of the great”: a man born into an important family. The Hebrew is written the same way in both cases, and the text gives no other detail.
+[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] leads 128 **kohănīm** in [[Yerushalayim|Yəřūshālayim]]. The verse calls him “*son of ha-Gədōlīm*” (*Nehemiah* 11:14). This may be the name of his father. It can also be translated “son of the great”: a man born into an important family. The Hebrew is written the same way in both cases, and the text gives no other detail.
 
 ## See also
 

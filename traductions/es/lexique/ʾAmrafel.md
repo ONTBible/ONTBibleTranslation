@@ -8,7 +8,7 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 Él abre el relato de la guerra de los reyes: «*en los días de ʾAmřāfèl, rey de [[Shinʿāř]]…*» (*Génesis* 14:1). Luego vienen [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] y [[Tidʿal|Tidʿāl]].
 

@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Mishʿām* / מִשְׁעָם). We do not know what this name means.
 
 ## In the middle of the verse
 
-Mishʿām is the second of the three sons of [[ʾElpaʿal|ʾÈlpaʿal]] who are named together, after [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] and before [[Shamed|Shāmèd]] (*1 Chronicles* 8:12). The verse goes on with the founding of two towns, ʾŌnō and Lod. But it says “he”, in the singular: this work is that of one man only, probably Shāmèd. Mishʿām has only his name, and his place in a family of Binyāmin.
+Mishʿām is the second of the three sons of [[ʾElpaʿal|ʾÈlpaʿal]] who are named together, after [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] and before [[Shamed|Shāmèd]] (*1 Chronicles* 8:12). The verse goes on with the founding of two towns, [[ʾOno|ʾŌnō]] and [[Lod]]. But it says “he”, in the singular: this work is that of one man only, probably [[Shamed|Shāmèd]]. Mishʿām has only his name, and his place in a family of [[Binyamin|Binyāmin]].
 
 ## See also
 

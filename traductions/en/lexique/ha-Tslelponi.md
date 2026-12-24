@@ -7,13 +7,13 @@
 - *h*: a real breath, as in “house”.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ha-Tslèlpōnī* / הַצְלֶלְפּוֹנִי). The name looks like a little prayer: “give shade, you who turn toward me!”
 
 ## The sister who was not forgotten
 
-The verse mentions three brothers, connected with the city of ʿÉtām, in Yəhūdāh: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], Yishmāʾ and Yidbāsh. Then it adds: “*and the **shém** of their sister was ha-Tslèlpōnī*” (*1 Chronicles* 4:3).
+The verse mentions three brothers, connected with the city of [[ʿEtam|ʿÉtām]], in [[Yehudah|Yəhūdāh]]: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]] and [[Yidbash|Yidbāsh]]. Then it adds: “*and the **shém** of their sister was ha-Tslèlpōnī*” (*1 Chronicles* 4:3).
 
 In these lists, women are rare. Usually, they are named as mothers or as wives. She is named without a husband and without a child. The text does not give the reason.
 

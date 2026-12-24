@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
 
-## El shém
+## El **Shém**
 
 (*Ḥakhmōnī* / חַכְמוֹנִי) viene de la palabra «sabio».
 
 ## ¿Un hombre, o una familia?
 
-[[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]], que vive junto a los hijos de Dāwid, es llamado «*hijo de Ḥakhmōnī*» (*1 Crónicas* 27:32). A un combatiente célebre, Yāshovʿām, se lo llama de la misma manera (*1 Crónicas* 11:11). Quizá tienen, pues, el mismo padre. Pero ese nombre puede ser también el de una familia. «Hijo de Ḥakhmōnī» querría decir entonces: un hombre de esa familia. El texto deja posibles las dos cosas.
+[[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]], que vive junto a los hijos de [[Dawid|Dāwid]], es llamado «*hijo de Ḥakhmōnī*» (*1 Crónicas* 27:32). A un combatiente célebre, [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], se lo llama de la misma manera (*1 Crónicas* 11:11). Quizá tienen, pues, el mismo padre. Pero ese nombre puede ser también el de una familia. «Hijo de Ḥakhmōnī» querría decir entonces: un hombre de esa familia. El texto deja posibles las dos cosas.
 
 ## Ver también
 

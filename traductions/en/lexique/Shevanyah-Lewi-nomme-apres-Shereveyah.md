@@ -10,15 +10,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəvanyāh* / שְׁבַנְיָה). We do not know exactly what this name means. It ends with Yāh, a short form of **YHWH**.
 
 ## The third with the same name
 
-On the pledge of the people, Shəvanyāh is written three times. [[Shevanyah-kohen-chef-de-famille|The first]] is a **kohén** (*Nehemiah* 10:5 (10:4)). [[Shevanyah-Lewi-sur-les-marches|The second]] is a Léwī, already seen on the steps on the day of the fast (*Nehemiah* 10:11 (10:10)).
+On the pledge of the people, Shəvanyāh is written three times. [[Shevanyah-kohen-chef-de-famille|The first]] is a **kohén** (*Nehemiah* 10:5 (10:4)). [[Shevanyah-Lewi-sur-les-marches|The second]] is a [[Lewi|Léwī]], already seen on the steps on the day of the fast (*Nehemiah* 10:11 (10:10)).
 
-This one comes two verses further on, after [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] and [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. He is also a Léwī, the fourteenth of the seventeen (*Nehemiah* 10:13 (10:12)). No father is given to tell the two Ləwiyyim apart. The last one is known only from this line.
+This one comes two verses further on, after [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] and [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. He is also a [[Lewi|Léwī]], the fourteenth of the seventeen (*Nehemiah* 10:13 (10:12)). No father is given to tell the two [[Lewi|Ləwiyyim]] apart. The last one is known only from this line.
 
 ## The same name
 

@@ -9,13 +9,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʿAzřīqām* / עַזְרִיקָם). Se oye *ʿézèř*, «ayuda», al comienzo del nombre. El sentido del conjunto no es seguro.
 
 ## Muerto en la guerra
 
-En tiempos del **mèlèkh** [[ʾAḥaz|ʾĀḥāz]], los ejércitos del reino del septentrión invaden Yəhūdāh. ʿAzřīqām es «*el jefe de la casa*»: dirige todo lo que toca al palacio. [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], un combatiente de ʾÈfřayim, lo mata. El mismo hombre mata también a un hijo del **mèlèkh** y al segundo del reino (*2 Crónicas* 28:7). La corte pierde así a tres de sus hombres más cercanos al trono.
+En tiempos del **mèlèkh** [[ʾAḥaz|ʾĀḥāz]], los ejércitos del reino del septentrión invaden [[Yehudah|Yəhūdāh]]. ʿAzřīqām es «*el jefe de la casa*»: dirige todo lo que toca al palacio. [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], un combatiente de [[ʾEfrayim|ʾÈfřayim]], lo mata. El mismo hombre mata también a un hijo del **mèlèkh** y al segundo del reino (*2 Crónicas* 28:7). La corte pierde así a tres de sus hombres más cercanos al trono.
 
 ## El mismo nombre
 

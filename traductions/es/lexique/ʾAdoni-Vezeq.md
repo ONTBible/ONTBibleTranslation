@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
-(*ʾĂdonī-Vèzèq* / אֲדֹנִי־בֶזֶק). El nombre significa «señor de Bèzèq». Bèzèq es la ciudad donde es vencido. Es, pues, quizá un título más que un nombre.
+(*ʾĂdonī-Vèzèq* / אֲדֹנִי־בֶזֶק). El nombre significa «señor de [[Bezeq|Bèzèq]]». [[Bezeq|Bèzèq]] es la ciudad donde es vencido. Es, pues, quizá un título más que un nombre.
 
 ## La huida
 
-Yəhōshuaʿ ha muerto. Yəhūdāh y Shimʿōn suben juntos contra la gente de Kənaʿan y derrotan a diez mil hombres en Bèzèq. ʾĂdonī-Vèzèq está allí. Huye, lo persiguen, lo alcanzan. Le cortan los pulgares de las manos y los dedos gordos de los pies (*Jueces* 1:6).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] ha muerto. [[Yehudah|Yəhūdāh]] y [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] suben juntos contra la gente de [[Kenaʿan|Kənaʿan]] y derrotan a diez mil hombres en [[Bezeq|Bèzèq]]. ʾĂdonī-Vèzèq está allí. Huye, lo persiguen, lo alcanzan. Le cortan los pulgares de las manos y los dedos gordos de los pies (*Jueces* 1:6).
 
 El texto no explica ese gesto. Sin pulgar, un hombre ya casi no puede sostener un arma.
 
@@ -24,7 +24,7 @@ Es el vencido quien habla, y no se queja: «*Setenta **məlākhīm**, con los pu
 
 Setenta reyes, pues, mutilados y alimentados con migajas. Reconoce en su herida lo que hizo a los demás.
 
-Lo llevan a Yəřūshālayim, y allí muere.
+Lo llevan a [[Yerushalayim|Yəřūshālayim]], y allí muere.
 
 ## Cómo lo sabemos
 

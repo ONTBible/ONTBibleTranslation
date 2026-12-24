@@ -7,15 +7,15 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattattāh* / מַתַּתָּה | *Mattatha* / Ματταθά). The Greek renders a Hebrew name, probably a short form of Mattithyāh, “gift of Yāh”. Yāh is itself a short form of **YHWH**.
 
 ## Dāwid's grandson
 
-Among the sons of Dāwid born in Yəřūshālayim, there is Shəlomoh, who becomes **mèlèkh**, and [[Natan-fils-de-Dawid|Nāthān]], his brother. *Matthew* takes his list through Shəlomoh. *Luke* chooses Nāthān, and so Mattattāh, his son (*Luke* 3:31).
+Among the sons of [[Dawid|Dāwid]] born in [[Yerushalayim|Yəřūshālayim]], there is [[Shelomoh|Shəlomoh]], who becomes **mèlèkh**, and [[Natan-fils-de-Dawid|Nāthān]], his brother. *Matthew* takes his list through [[Shelomoh|Shəlomoh]]. *Luke* chooses [[Natan-fils-de-Dawid|Nāthān]], and so Mattattāh, his son (*Luke* 3:31).
 
-==It is here that the two lists part.== The Hebrew books do not follow the descendants of Nāthān. *Luke* is the only one to speak of this Mattattāh.
+==It is here that the two lists part.== The Hebrew books do not follow the descendants of [[Natan-fils-de-Dawid|Nāthān]]. *Luke* is the only one to speak of this Mattattāh.
 
 ## See also
 

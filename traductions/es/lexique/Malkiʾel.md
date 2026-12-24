@@ -6,19 +6,19 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Malkīʾél* / מַלְכִּיאֵל). El nombre significa «Mi **mèlèkh** es **ʾÉl**»: mi rey es Dios.
 
 ## Entre los más jóvenes del viaje
 
-Malkīʾél es el segundo hijo de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], y el nieto de ʾĀshéř. Yaʿăqov, que lleva a toda la familia a Mitsřayim, es su bisabuelo (*Génesis* 46:17).
+Malkīʾél es el segundo hijo de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], y el nieto de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que lleva a toda la familia a [[Mitsrayim|Mitsřayim]], es su bisabuelo (*Génesis* 46:17).
 
-Nadie es todavía **mèlèkh** en Yisřāʾél en esa época. El niño lleva sin embargo esa palabra en su nombre, y la refiere a Dios.
+Nadie es todavía **mèlèkh** en [[Yisraʾel|Yisřāʾél]] en esa época. El niño lleva sin embargo esa palabra en su nombre, y la refiere a Dios.
 
 ## Padre de Biřzāyith
 
-A la orilla del Yařdén, su familia es un clan de la tribu de ʾĀshéř, al lado del de su hermano [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] (*Números* 26:45).
+A la orilla del [[Yarden|Yařdén]], su familia es un clan de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], al lado del de su hermano [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] (*Números* 26:45).
 
 *1 Crónicas* 7:31 añade que es «*el padre de [[Birzayit|Biřzāyith]]*». ¿Es un hijo, o una aldea fundada por sus descendientes? Las listas emplean la palabra «padre» en los dos casos. *Zayith* significa «olivo», y el nombre le iría bien a un lugar. El texto no decide.
 

@@ -7,13 +7,13 @@
 - *de*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Dəlīlāh* / דְּלִילָה) — ==nadie sabe de dónde viene este nombre==. El relato no lo explica, y se han propuesto tres lecturas:
 
 - *dālal* (*dālal* / דָּלַל), ==estar abajo, menguar, debilitarse==. Es lo que oían los rabinos: ella debilita la fuerza de él;
 - un verbo árabe de igual sonido, que significa ==seducir==;
-- un nombre de Bāvèl acortado, *Dalīl-Ishtar*, «==alabanza de Ishtar==», una diosa.
+- un nombre de [[Bavel|Bāvèl]] acortado, *Dalīl-Ishtar*, «==alabanza de Ishtar==», una diosa.
 
 El hebreo tiene también *dallāh* (*dallāh* / דַּלָּה), ==la cabellera que cuelga==: es la palabra de *Cantar de los Cantares* 7:6 (7:5) para el pelo de una mujer. En un relato que se decide por un pelo cortado, la comparación tienta. Nada la demuestra.
 
@@ -21,7 +21,7 @@ Y el oído hebreo oye otra cosa, que ==no es una etimología==: *lilah* suena co
 
 ## Lo que el corpus hace con él
 
-«*Amó a una **ʾishshāh** en el torrente de Sořéq, y su **shém** era Dəlīlāh*» (*Jueces* 16:4). Es todo lo que se sabe de ella antes del asunto. ==El texto nunca dice de qué pueblo es==: se la ha creído de los [[Pelishtim|Pəlishtīm]] porque sus príncipes vienen a su casa, pero ningún versículo lo dice.
+«*Amó a una **ʾishshāh** en el torrente de [[Soreq|Sořéq]], y su **shém** era Dəlīlāh*» (*Jueces* 16:4). Es todo lo que se sabe de ella antes del asunto. ==El texto nunca dice de qué pueblo es==: se la ha creído de los [[Pelishtim|Pəlishtīm]] porque sus príncipes vienen a su casa, pero ningún versículo lo dice.
 
 Esos príncipes le ofrecen cada uno mil cien piezas de plata por saber ==dónde está la fuerza de él==. Ella se lo pregunta sin rodeos, y él miente tres veces: siete cuerdas frescas, unas cuerdas nuevas, siete trenzas tejidas en la trama. Cada vez ella grita «*los* [[Pelishtim|Pəlishtīm]] *están sobre ti*», y cada vez él se levanta.
 

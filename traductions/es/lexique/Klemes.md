@@ -6,15 +6,15 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Klēmēs* / Κλήμης). Es un nombre latino, Clemens, escrito a la griega. Significa «apacible, indulgente».
 
 ## Un nombre en el libro de la vida
 
-En Filippoi, dos mujeres se han enfadado. Shāʾūl recuerda que lucharon a su lado para dar a conocer el anuncio de Yéshūaʿ, «*también con Klēmēs, y los demás que trabajan conmigo*» (*Filipenses* 4:3).
+En [[Filippoi]], dos mujeres se han enfadado. [[Shaʾul-de-Tarsos|Shāʾūl]] recuerda que lucharon a su lado para dar a conocer el anuncio de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*también con Klēmēs, y los demás que trabajan conmigo*» (*Filipenses* 4:3).
 
-Klēmēs es el único de esos compañeros al que se nombra. De los demás, Shāʾūl dice solamente que sus nombres «*están en el libro de la vida*». No necesita escribirlos: ya lo están en otra parte.
+Klēmēs es el único de esos compañeros al que se nombra. De los demás, [[Shaʾul-de-Tarsos|Shāʾūl]] dice solamente que sus nombres «*están en el libro de la vida*». No necesita escribirlos: ya lo están en otra parte.
 
 ## Cómo lo sabemos
 

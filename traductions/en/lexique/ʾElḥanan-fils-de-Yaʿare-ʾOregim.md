@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlḥānān* / אֶלְחָנָן). The name means “**ʾÉl** has shown his favor”. **ʾÉl** is a name of God.
 
 ## Two accounts of one fight
 
-A first account says that ʾÈlḥānān, of Béth Lèḥèm, killed [[Golyat|Golyath]] of Gath, the shaft of whose spear was “*like a weavers' beam*” (*2 Samuel* 21:19). Now it is [[Dawid|Dāwid]], also from Béth Lèḥèm, who strikes down Golyath in the best-known story (*1 Samuel* 17:50).
+A first account says that ʾÈlḥānān, of [[Beit-Leḥem|Béth Lèḥèm]], killed [[Golyat|Golyath]] of [[Gat|Gath]], the shaft of whose spear was “*like a weavers' beam*” (*2 Samuel* 21:19). Now it is [[Dawid|Dāwid]], also from [[Beit-Leḥem|Béth Lèḥèm]], who strikes down Golyath in the best-known story (*1 Samuel* 17:50).
 
 A second account of the same fight says something else: ʾÈlḥānān killed [[Laḥmi|Laḥmī]], “*the brother of Golyath*” (*1 Chronicles* 20:5). A copyist may have made a mistake in one of the two texts. We cannot say which one with certainty.
 

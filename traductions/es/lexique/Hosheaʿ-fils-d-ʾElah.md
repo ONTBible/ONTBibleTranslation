@@ -9,21 +9,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
-(*Hōshéaʿ* / הוֹשֵׁעַ). El nombre significa «liberación». Yəhōshuaʿ lo llevaba antes de que Moshèh cambiara su nombre (*Números* 13:16).
+(*Hōshéaʿ* / הוֹשֵׁעַ). El nombre significa «liberación». [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] lo llevaba antes de que [[Mosheh|Moshèh]] cambiara su nombre (*Números* 13:16).
 
 ## Entre dos grandes reinos
 
-Hōshéaʿ toma el poder matando a [[Peqaḥ|Pèqaḥ]] (*2 Reyes* 15:30). Reina nueve años en Shoməřōn. Hace lo que es **řaʿ**, «*solo que no como los reyes de Yisřāʾél que hubo antes de él*» (*2 Reyes* 17:2). El libro no explica esa diferencia.
+Hōshéaʿ toma el poder matando a [[Peqaḥ|Pèqaḥ]] (*2 Reyes* 15:30). Reina nueve años en [[Shomron|Shoməřōn]]. Hace lo que es **řaʿ**, «*solo que no como los reyes de [[Yisraʾel|Yisřāʾél]] que hubo antes de él*» (*2 Reyes* 17:2). El libro no explica esa diferencia.
 
-[[Shalmanʾeser|Shalmanʾèsèř]], **mèlèkh** de ʾAshshūř, marcha contra él. Hōshéaʿ se somete y le paga un tributo cada año. Luego cambia de bando. Envía mensajeros a [[Soʾ|Sōʾ]], **mèlèkh** de Mitsřayim, y deja de pagar. Shalmanʾèsèř lo descubre, lo detiene y lo mete en la cárcel, atado (*2 Reyes* 17:4).
+[[Shalmanʾeser|Shalmanʾèsèř]], **mèlèkh** de [[ʾAssur|ʾAshshūř]], marcha contra él. Hōshéaʿ se somete y le paga un tributo cada año. Luego cambia de bando. Envía mensajeros a [[Soʾ|Sōʾ]], **mèlèkh** de [[Mitsrayim|Mitsřayim]], y deja de pagar. [[Shalmanʾeser|Shalmanʾèsèř]] lo descubre, lo detiene y lo mete en la cárcel, atado (*2 Reyes* 17:4).
 
 ## La caída de Shoməřōn
 
-El ejército de ʾAshshūř cubre todo el país y rodea la capital. La ciudad resiste tres años. ==El noveno año de Hōshéaʿ, cae, y no habrá ya **mèlèkh** en Yisřāʾél.==
+El ejército de [[ʾAssur|ʾAshshūř]] cubre todo el país y rodea la capital. La ciudad resiste tres años. ==El noveno año de Hōshéaʿ, cae, y no habrá ya **mèlèkh** en [[Yisraʾel|Yisřāʾél]].==
 
-A los habitantes se los llevan a Ḥălaḥ, junto al Ḥāvōř, el río de Gōzān, y a las ciudades de Māday (*2 Reyes* 17:6). *2 Reyes* 18:9-11 repite estas fechas, vistas desde Yəřūshālayim. El texto no dice qué es de Hōshéaʿ después de su cárcel.
+A los habitantes se los llevan a [[Ḥalaḥ|Ḥălaḥ]], junto al [[Ḥavor|Ḥāvōř]], el río de [[Gozan|Gōzān]], y a las ciudades de [[Madai|Māday]] (*2 Reyes* 17:6). *2 Reyes* 18:9-11 repite estas fechas, vistas desde [[Yerushalayim|Yəřūshālayim]]. El texto no dice qué es de Hōshéaʿ después de su cárcel.
 
 ## Ver también
 

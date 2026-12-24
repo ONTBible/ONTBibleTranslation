@@ -6,13 +6,13 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yōʾél* / יוֹאֵל). Este nombre se suele entender así: «**YHWH** es Dios».
 
 ## Un jefe de guerra de Yissākhāř
 
-Yōʾél es el tercer hijo de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]. Su abuelo es [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], de la tribu de Yissākhāř (*1 Crónicas* 7:3). Es jefe, como sus hermanos. Juntos tienen a sus órdenes «*tropas de ejército para la guerra*» (*1 Crónicas* 7:4).
+Yōʾél es el tercer hijo de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]. Su abuelo es [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]], de la tribu de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Es jefe, como sus hermanos. Juntos tienen a sus órdenes «*tropas de ejército para la guerra*» (*1 Crónicas* 7:4).
 
 El nombre es uno de los más extendidos: catorce hombres de la Biblia lo llevan.
 

@@ -7,7 +7,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Lāvān* / לָבָן) — ==white==. It is the everyday adjective: the color of milk (*Genesis* 49:12), of manna (*Exodus* 16:31), of festive clothes (*Ecclesiastes* 9:8). The moon is sometimes called *ləvānāh*, the white one (*Song of Songs* 6:10). The text does not comment on this name. But once, it seems to play on it, and it is against the one who bears it.
 
@@ -25,19 +25,19 @@ Not to be confused with another *Lāvān*, which is a place in the desert, named
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] obtains as his wages the striped and speckled animals. He takes rods of *livnèh* — a tree with light-colored bark —, peels white strips in them (*pətsālōth ləvānoth*), and lays bare ==the white== of the wood (*maḥsof ha-lāvān*), *Genesis* 30:37. Three times the root of *lāvān* in a single verse. ==It is with white that [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] defeats Lāvān.== The text does not say it; it writes it.
 
-### The pursuit, and the only words of Aramaic in the Torah
+### The pursuit, and the only words of Aramaic in the *Tōřāh*
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] flees with Lāvān's daughters and his own herds. Lāvān pursues him for seven days. At night, **ʾĔlohīm** comes to Lāvān “*the ʾĂřammī*” in a dream: “*be careful not to speak with [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*” — *mi-tōv ʿad-řaʿ*, from **tōv** to **řaʿ** (*Genesis* 31:24). The two ends, to say ==nothing at all==.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] flees with Lāvān's daughters and his own herds. Lāvān pursues him for seven days. At night, **ʾĔlohīm** comes to Lāvān “*the [[ʾAram|ʾĂřammī]]*” in a dream: “*be careful not to speak with [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*” — *mi-tōv ʿad-řaʿ*, from **tōv** to **řaʿ** (*Genesis* 31:24). The two ends, to say ==nothing at all==.
 
-He ends with the question that burns him: “*why did you steal my **ʾĕlohīm**?*” (31:30). He searches the tent of [[Řāḥél]], who is sitting on them.
+He ends with the question that is burning in him: “*why did you steal my **ʾĕlohīm**?*” (*Genesis* 31:30). He searches the tent of [[Řāḥél]], who is sitting on them.
 
-At last they raise a heap of stones as a witness between them. Lāvān names it in his language, *Yəgař Sāhădūthāʾ*; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] in his own, *Galʿéd* — ==the same meaning, the heap of the witness, in two languages== (*Genesis* 31:47). These two words are ==the only Aramaic in the whole *Tōřāh*==, and they are in the mouth of Lāvān. The Hebrew name is close to that of the land of [[Gilʿād]].
+At last they raise a heap of stones as a witness between them. Lāvān names it in his language, [[Gilʿad|Yəgař Sāhădūthāʾ]]; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] in his own, [[Gilʿad|Galʿéd]] — ==the same meaning, the heap of the witness, in two languages== (*Genesis* 31:47). These two words are ==the only Aramaic in the whole *Tōřāh*==, and they are in the mouth of Lāvān. The Hebrew name is close to that of the land of [[Gilʿād]].
 
 ## See also
 
 His house: [[Řivqāh]] his sister; [[Léʾāh]] and [[Řāḥél]] his daughters; [[Naḥor-fils-de-Teraḥ|Nāḥōř]] and [[Milkāh]] his grandparents; [[Ḥāřān]] where he lives.
 
-His people: [[ʾĂřām]], from which he is called *hā-ʾĂřammī*.
+His people: [[ʾĂřām]], from which he is called *hā-[[ʾAram|ʾĂřammī]]*.
 
 The one he welcomes and who leaves him: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 

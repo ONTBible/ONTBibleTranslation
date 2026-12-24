@@ -10,15 +10,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) means “**YHWH** has settled his dwelling”. Yāh, at the end, is a short form of **YHWH**.
 
 ## The father-in-law of Tōviyyāh
 
-Letters go back and forth between the leading men of Yəhūdāh and [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], who does not want the wall. Why do they write to him? Nəḥèmyāh explains it: Tōviyyāh is “*the son-in-law of Shəkhanyāh, son of ʾĀřaḥ*” (*Nehemiah* 6:18).
+Letters go back and forth between the leading men of [[Yehudah|Yəhūdāh]] and [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], who does not want the wall. Why do they write to him? [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] explains it: [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] is “*the son-in-law of Shəkhanyāh, son of [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]*” (*Nehemiah* 6:18).
 
-So Shəkhanyāh gave his daughter to this man. Many, in Yəhūdāh, are bound to Tōviyyāh by an oath. They praise his qualities in front of Nəḥèmyāh, then report to him what Nəḥèmyāh answered (*Nehemiah* 6:19).
+So Shəkhanyāh gave his daughter to this man. Many, in [[Yehudah|Yəhūdāh]], are bound to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] by an oath. They praise his qualities in front of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], then report to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] what [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] answered (*Nehemiah* 6:19).
 
 ## See also
 

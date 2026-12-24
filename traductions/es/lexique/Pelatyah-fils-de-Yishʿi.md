@@ -7,15 +7,15 @@
 - *pe*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pəlatyāh* / פְּלַטְיָה). El nombre significa «Yāh ha liberado», ha hecho que alguien escape del peligro. *Yāh* es una forma corta de **YHWH**.
 
 ## El primero de los cuatro hermanos
 
-Pəlatyāh es el primero que se nombra de los cuatro hijos de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] que llevan a quinientos hombres de Shimʿōn hacia la montaña de Séʿīř (*1 Crónicas* 4:42).
+Pəlatyāh es el primero que se nombra de los cuatro hijos de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] que llevan a quinientos hombres de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] hacia la montaña de [[Seʿir|Séʿīř]] (*1 Crónicas* 4:42).
 
-El versículo siguiente contiene una palabra de la misma familia que su nombre. La tropa golpea «*al resto de los escapados de ʿĂmāléq*» (*1 Crónicas* 4:43). *Pəlétāh*, en hebreo, son los que se han librado. Esta vez, no escapan.
+El versículo siguiente contiene una palabra de la misma familia que su nombre. La tropa golpea «*al resto de los escapados de [[ʿAmaleq|ʿĂmāléq]]*» (*1 Crónicas* 4:43). *Pəlétāh*, en hebreo, son los que se han librado. Esta vez, no escapan.
 
 ## Ver también
 

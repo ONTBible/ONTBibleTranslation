@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Maḥălath* / מַחֲלַת): no se sabe qué significa este nombre.
 
 ## Una nieta de Dāwid
 
-Maḥălath es la hija de Yəřīmōth, un hijo de Dāwid. Llega a ser la **ʾishshāh**, la esposa, del **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], nieto de Dāwid como ella (*2 Crónicas* 11:18). Le da tres hijos. Pero el rey toma después a otra esposa, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], y la ama más que a todas las demás (*2 Crónicas* 11:21). Será un hijo de Maʿăkhāh quien reine después de él, y no un hijo de Maḥălath.
+Maḥălath es la hija de [[Yerimot-fils-de-Dawid|Yəřīmōth]], un hijo de [[Dawid|Dāwid]]. Llega a ser la **ʾishshāh**, la esposa, del **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], nieto de [[Dawid|Dāwid]] como ella (*2 Crónicas* 11:18). Le da tres hijos. Pero el rey toma después a otra esposa, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], y la ama más que a todas las demás (*2 Crónicas* 11:21). Será un hijo de [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] quien reine después de él, y no un hijo de Maḥălath.
 
 ## Ver también
 

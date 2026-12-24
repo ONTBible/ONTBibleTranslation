@@ -7,7 +7,7 @@
 - *me*: una *e* brevísima, casi comida.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Mədān* / מְדָן). No se sabe qué significa este nombre.
 
@@ -15,7 +15,7 @@
 
 Mədān es el tercer hijo que [[Qeturah|Qətūřāh]] da a [[ʾAvraham|ʾAvřāhām]]. El cuarto se llama [[Midyan|Midyān]] (*Génesis* 25:2). En hebreo, una sola letra pequeña separa los dos nombres.
 
-El relato de Yōséf los acerca todavía más. Los que pasan cerca del pozo son Midyānīm, gente de Midyān (*Génesis* 37:28). Ocho versículos más adelante, a los que lo venden en Mitsřayim los llaman Mədānīm (*Génesis* 37:36). El texto no explica este cambio.
+El relato de [[Yosef-fils-de-Yaʿaqov|Yōséf]] los acerca todavía más. Los que pasan cerca del pozo son [[Midyan|Midyānīm]], gente de [[Midyan|Midyān]] (*Génesis* 37:28). Ocho versículos más adelante, a los que lo venden en [[Mitsrayim|Mitsřayim]] los llaman Mədānīm (*Génesis* 37:36). El texto no explica este cambio.
 
 ## Ver también
 

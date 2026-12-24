@@ -9,23 +9,22 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) means “**YHWH** has shown his favor”.
 
 ## Beside the first
 
-When the book presents the army of the **mèlèkh** Yəhōshāfāt, it begins with ʿAdnāh, then it goes on to Yəhōḥānān, placed “*at his side*” (*2 Chronicles* 17:15). He is the second commander for the men of Yəhūdāh.
+When the book presents the army of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], it begins with [[ʿAdnah|ʿAdnāh]], then it goes on to Yəhōḥānān, placed “*at his side*” (*2 Chronicles* 17:15). He is the second commander for the men of [[Yehudah|Yəhūdāh]].
 
 He too is called “*the **sař***”, the commander. Of the five commanders in the list, the text adds this word only to these two names. Yəhōḥānān leads two hundred and eighty thousand men. His father and his town are not named.
 
 ## The same name
 
-Nine other people bear it.
+Eight other people bear it.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer of Binyāmin]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]
 - [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, son of Tōviyyāh]]

@@ -6,13 +6,13 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). El griego escribe un nombre hebreo, «él añade». El hombre tiene otros dos nombres: Barsabbas, en arameo, e Ioustos, del latín *Justus*, «el justo».
 
 ## Aquel a quien la suerte no designó
 
-Falta un hombre entre los Doce, porque Yəhūdāh el Iskariōtēs ha muerto. Kéfāʾ propone reemplazarlo. Hace falta alguien que haya seguido a Yéshūaʿ desde la **təvīlāh** de Yōḥānān, la inmersión en el agua, hasta el último día.
+Falta un hombre entre los Doce, porque [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] el [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]] ha muerto. [[Kefaʾ|Kéfāʾ]] propone reemplazarlo. Hace falta alguien que haya seguido a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] desde la **təvīlāh** de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], la inmersión en el agua, hasta el último día.
 
 Dos hombres sirven: Yōséf y [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Hechos de los Apóstoles* 1:23). Oran, y luego echan suertes. La suerte cae sobre el otro. Así que Yōséf lo había visto todo desde el principio. Ningún libro habla de él antes de ese día, ni después.
 

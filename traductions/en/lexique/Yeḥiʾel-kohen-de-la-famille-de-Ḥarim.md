@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
 
 ## Serving at the sanctuary
 
-Yəḥīʾél is a **kohén** of the family of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]. He has married a foreign woman. The inquiry of ʿÈzřāʾ lists his name with four others of his family, between [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]] and [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Ezra* 10:21).
+Yəḥīʾél is a **kohén** of the family of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]. He has married a foreign woman. The inquiry of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lists his name with four others of his family, between [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]] and [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Ezra* 10:21).
 
 For a **kohén**, the rule of marriage was stricter than for others, because of his service (*Leviticus* 21:7). That is perhaps why the list begins with them.
 

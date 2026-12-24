@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥézīř* / חֵזִיר): we do not know what this name means. It has the same letters as *ḥăzīř*, the pig, but other vowels.
 
 ## The seventeenth turn
 
-The pig is an animal that Yisřāʾél does not eat (*Leviticus* 11:7). If the name Ḥézīř comes from it, it is surprising for a **kohén**, a man of the altar. We cannot be sure of it. What is sure is his place: the seventeenth division out of twenty-four (*1 Chronicles* 24:15). [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Another Ḥézīř]] signs a pledge in the time of Nəḥèmyāh, among the leaders of the people (*Nehemiah* 10:21 (10:20)).
+The pig is an animal that [[Yisraʾel|Yisřāʾél]] does not eat (*Leviticus* 11:7). If the name Ḥézīř comes from it, it is surprising for a **kohén**, a man of the altar. We cannot be sure of it. What is sure is his place: the seventeenth division out of twenty-four (*1 Chronicles* 24:15). [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Another Ḥézīř]] signs a pledge in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], among the leaders of the people (*Nehemiah* 10:21 (10:20)).
 
 ## The same name
 

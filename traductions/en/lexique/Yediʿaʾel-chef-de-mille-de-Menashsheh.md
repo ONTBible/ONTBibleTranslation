@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yədīʿăʾél* / יְדִיעֲאֵל). We recognize in it the verb *yādaʿ*, “to know”, and **ʾÉl**, “God”. The name probably means “known by God”.
 
 ## Every day, more men
 
-Yədīʿăʾél is the commander of a thousand men in the tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. He goes over to Dāwid's side with [[ʿAdnaḥ]] and five others (*1 Chronicles* 12:21 (12:20)). Shortly after, Shāʾūl dies in battle.
+Yədīʿăʾél is the commander of a thousand men in the tribe of [[Menashsheh|Mənashshèh]]. He goes over to [[Dawid|Dāwid]]'s side with [[ʿAdnaḥ]] and five others (*1 Chronicles* 12:21 (12:20)). Shortly after, [[Shaʾul-fils-de-Qish|Shāʾūl]] dies in battle.
 
-The story shows the troop growing: “*day after day, people came to Dāwid to help him*”, until they formed a huge camp (*1 Chronicles* 12:23 (12:22)). One of Dāwid's strong men is also called [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. It may be he.
+The story shows the troop growing: “*day after day, people came to [[Dawid|Dāwid]] to help him*”, until they formed a huge camp (*1 Chronicles* 12:23 (12:22)). One of [[Dawid|Dāwid]]'s strong men is also called [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]]. It may be he.
 
 ## The same name
 

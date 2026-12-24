@@ -8,17 +8,17 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾAyyāh* / אַיָּה). El nombre significa «halcón».
 
 ## Un nombre unido al de su hija
 
-A ʾAyyāh solo se lo conoce por su hija, [[Ritspah|Řitspāh]]. Ella vive junto a Shāʾūl, el primer **mèlèkh** de Yisřāʾél, como su concubina: una compañera de rango inferior al de una esposa. El texto la presenta así: «*su nombre era Řitspāh, hija de ʾAyyāh*» (*2 Samuel* 3:7).
+A ʾAyyāh solo se lo conoce por su hija, [[Ritspah|Řitspāh]]. Ella vive junto a [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh** de [[Yisraʾel|Yisřāʾél]], como su concubina: una compañera de rango inferior al de una esposa. El texto la presenta así: «*su nombre era [[Ritspah|Řitspāh]], hija de ʾAyyāh*» (*2 Samuel* 3:7).
 
 ## Nombrado hasta en el duelo
 
-Muchos años más tarde, los dos hijos de Řitspāh son ejecutados. Ella vela sus cuerpos durante semanas. Cada vez que el relato habla de ella, repite el nombre de su padre. Van a contarle a [[Dawid|Dāwid]] «*lo que había hecho Řitspāh, hija de ʾAyyāh*» (*2 Samuel* 21:11).
+Muchos años más tarde, los dos hijos de [[Ritspah|Řitspāh]] son ejecutados. Ella vela sus cuerpos durante semanas. Cada vez que el relato habla de ella, repite el nombre de su padre. Van a contarle a [[Dawid|Dāwid]] «*lo que había hecho [[Ritspah|Řitspāh]], hija de ʾAyyāh*» (*2 Samuel* 21:11).
 
 ¿De qué ciudad era este hombre? ¿Vivía todavía? Ningún versículo lo dice.
 

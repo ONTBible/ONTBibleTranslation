@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīshāʾél* / מִישָׁאֵל). El nombre es una pregunta: «¿Quién es lo que es **ʾÉl**?»
 
 ## Llevar a los muertos afuera
 
-Mīshāʾél es primo de [[ʾAharon|ʾAhăřon]] y de Moshèh. Dos hijos de ʾAhăřon, Nādāv y ʾĂvīhūʾ, acaban de morir ante **YHWH**, muertos por un fuego.
+Mīshāʾél es primo de [[ʾAharon|ʾAhăřon]] y de [[Mosheh|Moshèh]]. Dos hijos de [[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] y [[ʾAvihuʾ|ʾĂvīhūʾ]], acaban de morir ante **YHWH**, muertos por un fuego.
 
-Moshèh llama a Mīshāʾél y a su hermano [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: «*Acérquense, lleven a sus hermanos lejos del santuario, fuera del campamento*» (*Levítico* 10:4). Ellos se acercan y se los llevan, vestidos todavía con sus túnicas. ʾAhăřon y sus otros dos hijos, en cambio, no tienen derecho a salir de la tienda.
+[[Mosheh|Moshèh]] llama a Mīshāʾél y a su hermano [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: «*Acérquense, lleven a sus hermanos lejos del santuario, fuera del campamento*» (*Levítico* 10:4). Ellos se acercan y se los llevan, vestidos todavía con sus túnicas. [[ʾAharon|ʾAhăřon]] y sus otros dos hijos, en cambio, no tienen derecho a salir de la tienda.
 
 ## Ver también
 

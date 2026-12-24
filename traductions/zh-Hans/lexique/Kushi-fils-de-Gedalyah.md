@@ -1,0 +1,42 @@
+# Kūshī，Gədalyāh 的儿子
+
+## 读音
+
+*ku-SHI*——重音在 *SHI*。
+
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+- *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Kūshī* / כּוּשִׁי）。这个名字的意思是“[[Koush|Kūsh]] 人”。[[Koush|Kūsh]] 在 [[Mitsrayim|Mitsřayim]] 的南边，沿着尼罗河。
+
+## Tsəfanyāh 的父亲
+
+Kūshī 是 [[Tsefanyah|Tsəfanyāh]] 的父亲。[[Tsefanyah|Tsəfanyāh]] 在 **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] 的时候传达 **YHWH** 的话（*西番雅书* 1:1）。
+
+他的名字会让人以为他是外族出身。可是他父亲和祖父的名字都是地道的希伯来名字，以 *Yāh* 结尾。他是从母亲那边出自 [[Koush|Kūsh]]，还是这不过是人们喜欢取的一个名字？这一节没有说。再往后，同一卷书讲到了 [[Koush|Kūsh]] 的人（*西番雅书* 2:12）。
+
+## 另见
+
+家人：父亲 [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]]。
+
+儿子：[[Tsefanyah|Tsəfanyāh]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Kushi-ancêtre-de-Yehudi|Kūshī，Yəhūdī 的祖先]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כּוּשִׁי 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 3569。
+
+## Source
+
+— · כּוּשִׁי
+
+编号 3569 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。

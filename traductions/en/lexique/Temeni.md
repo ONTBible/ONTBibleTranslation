@@ -6,13 +6,13 @@
 
 - *muh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Témənī* / תֵּימְנִי). The name resembles *témān*, the south. It may have meant “the man of the south”.
 
 ## The third of Naʿăřāh
 
-The family of [[ʾAshḥur|ʾAshḥūř]] lives around Təqōaʿ, at the edge of the desert. The town is in Yəhūdāh, south of Béth Lèḥèm. Témənī is the third of the four sons that [[Naʿarah|Naʿăřāh]] gives her husband (*1 Chronicles* 4:6). Its form suggests the name of a family or a people more than a first name. The one who follows him, ʾĂḥashtāřī, is in the same situation.
+The family of [[ʾAshḥur|ʾAshḥūř]] lives around [[Teqoaʿ|Təqōaʿ]], at the edge of the desert. The town is in [[Yehudah|Yəhūdāh]], south of [[Beit-Leḥem|Béth Lèḥèm]]. Témənī is the third of the four sons that [[Naʿarah|Naʿăřāh]] gives her husband (*1 Chronicles* 4:6). Its form suggests the name of a family or a people more than a first name. The one who follows him, [[ʾAḥashtari|ʾĂḥashtāřī]], is in the same situation.
 
 ## See also
 

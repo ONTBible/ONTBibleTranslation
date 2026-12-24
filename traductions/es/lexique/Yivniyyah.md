@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Yivniyyāh* / יִבְנִיָּה). El nombre significa «Yāh construye». *Yāh* es una forma corta de **YHWH**.
 
 ## El extremo de la cadena
 
-A un habitante de Yəřūshālayim, [[Meshullam-fils-de-Shefatyah|Məshullām]], lo presentan con tres antepasados: su padre [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], su abuelo [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], y Yivniyyāh, su bisabuelo (*1 Crónicas* 9:8). Este vivió probablemente antes de la vuelta, quizá en Bāvèl. El texto no lo precisa. Lo nombra para mostrar que la familia es de verdad de Binyāmin.
+A un habitante de [[Yerushalayim|Yəřūshālayim]], [[Meshullam-fils-de-Shefatyah|Məshullām]], lo presentan con tres antepasados: su padre [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], su abuelo [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], y Yivniyyāh, su bisabuelo (*1 Crónicas* 9:8). Este vivió probablemente antes de la vuelta, quizá en [[Bavel|Bāvèl]]. El texto no lo precisa. Lo nombra para mostrar que la familia es de verdad de [[Binyamin|Binyāmin]].
 
 ## Ver también
 

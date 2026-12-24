@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Pèřèsh* / פֶּרֶשׁ). We do not know what this name means.
 
 ## Named by his mother
 
-“*Maʿăkhāh, the **ʾishshāh** of Mākhīř, gave birth to a son and called his **shém** Pèřèsh*” (*1 Chronicles* 7:16). In these long lists, you read of almost nothing but fathers. Here, we see a mother give her child a name: [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]].
+“[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]*, the **ʾishshāh** of [[Makhir-fils-de-Menashsheh|Mākhīř]], gave birth to a son and called his **shém** Pèřèsh*” (*1 Chronicles* 7:16). In these long lists, you read of almost nothing but fathers. Here, we see a mother give her child a name: [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]].
 
-So Pèřèsh is a grandson of Mənashshèh. The text moves on at once to his brother [[Sharesh|Shāřèsh]], whose name rhymes with his.
+So Pèřèsh is a grandson of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. The text moves on at once to his brother [[Sharesh|Shāřèsh]], whose name rhymes with his.
 
 ## See also
 

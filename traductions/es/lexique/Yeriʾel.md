@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəřīʾél* / יְרִיאֵל). El nombre termina en **ʾÉl**, Dios. El comienzo viene quizá del verbo *yāřāh*, lanzar. El sentido no es seguro.
 
 ## El tercer hijo de Tōlāʿ
 
-Yəřīʾél es un nieto de Yissākhāř por su padre [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. El libro lo coloca entre los seis jefes de esa familia (*1 Crónicas* 7:2).
+Yəřīʾél es un nieto de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] por su padre [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. El libro lo coloca entre los seis jefes de esa familia (*1 Crónicas* 7:2).
 
-El texto dice «hijos», pero cuenta a su gente en tiempos de [[Dawid|Dāwid]], muchísimo después de Tōlāʿ. Así que cada uno de esos seis nombres designa probablemente también a la rama que desciende de él.
+El texto dice «hijos», pero cuenta a su gente en tiempos de [[Dawid|Dāwid]], muchísimo después de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Así que cada uno de esos seis nombres designa probablemente también a la rama que desciende de él.
 
 ## Ver también
 

@@ -7,7 +7,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāyāh* / מִיכָיָה) is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
 

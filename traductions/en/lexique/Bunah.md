@@ -7,13 +7,13 @@
 - *oo*: as in “moon”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Būnāh* / בּוּנָה). The name means “understanding”. It comes from the verb *bīn*, to know how to tell one thing from another.
 
 ## The second son
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] is the eldest son of Ḥètsřōn. In his house, Būnāh comes right after [[Ram-fils-de-Yeraḥmeʾel|Řām]], the firstborn (*1 Chronicles* 2:25). The children of Řām are named two verses later. For Būnāh, the list stops with him, without saying whether he had sons. His name is read only in this place in the Bible.
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] is the eldest son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. In his house, Būnāh comes right after [[Ram-fils-de-Yeraḥmeʾel|Řām]], the firstborn (*1 Chronicles* 2:25). The children of [[Ram-fils-de-Yeraḥmeʾel|Řām]] are named two verses later. For Būnāh, the list stops with him, without saying whether he had sons. His name is read only in this place in the Bible.
 
 ## See also
 

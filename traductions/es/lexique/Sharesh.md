@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shāřèsh* / שָׁרֶשׁ). El nombre se parece a la palabra *shořèsh*, la raíz de una planta.
 
 ## El hermano de Pèřèsh
 
-Shāřèsh es hijo de [[Makhir-fils-de-Menashsheh|Mākhīř]], en la tribu de Mənashshèh. El versículo cuenta cómo su madre [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]] puso nombre a Pèřèsh, y luego añade: «*y el **shém** de su hermano era Shāřèsh*» (*1 Crónicas* 7:16).
+Shāřèsh es hijo de [[Makhir-fils-de-Menashsheh|Mākhīř]], en la tribu de [[Menashsheh|Mənashshèh]]. El versículo cuenta cómo su madre [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]] puso nombre a [[Peresh|Pèřèsh]], y luego añade: «*y el **shém** de su hermano era Shāřèsh*» (*1 Crónicas* 7:16).
 
-De Pèřèsh no se conoce ningún hijo. Es por Shāřèsh por quien continúa la familia, con dos hijos.
+De [[Peresh|Pèřèsh]] no se conoce ningún hijo. Es por Shāřèsh por quien continúa la familia, con dos hijos.
 
 ## Ver también
 

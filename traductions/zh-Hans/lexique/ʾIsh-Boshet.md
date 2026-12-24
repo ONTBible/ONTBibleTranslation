@@ -1,0 +1,51 @@
+# ʾĪsh-Boshèth
+
+## 读音
+
+*ʾISH BO-shêth*——重音在大写的音节上。
+
+- *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
+- *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
+- *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
+
+## **Shém**（名字）
+
+（*ʾĪsh-Boshèth* / אִישׁ־בֹּשֶׁת）。这个名字的意思是“羞耻的人”。*历代志*用的是另一个名字：*ʾÈshbāʿal*（*历代志上* 8:33）。这个名字的后半是 *Baʿal*，意思是“主人”，也是邻近各族的一个神的名字。常有人认为，“羞耻”是用来顶替这个神名的。文本没有解释。
+
+## 别人把他扶上王位
+
+[[Shaʾul-fils-de-Qish|Shāʾūl]] 和三个儿子战死了。军队的统领 [[ʾAvner|ʾAvnéř]] 带着 ʾĪsh-Boshèth 过了 [[Yarden|Yařdén]] 河，到 [[Maḥanayim|Maḥănayim]]，立他作 [[Yisraʾel|Yisřāʾél]] 的 **mèlèkh**。他四十岁。他在位两年（*撒母耳记下* 2:10）。
+
+[[Yehudah|Yəhūdāh]] 支派不认他。他们跟从 [[Dawid|Dāwid]]，[[Dawid|Dāwid]] 在 [[Ḥevron|Ḥèvřōn]] 作王。两家之间打了很久的仗。
+
+## 不该问的一句话
+
+[[ʾAvner|ʾAvnéř]] 的势力越来越大。有一天，ʾĪsh-Boshèth 责备他，说他亲近了自己父亲的女人 [[Ritspah|Řitspāh]]。[[ʾAvner|ʾAvnéř]] 大怒，扬言要把国交给 [[Dawid|Dāwid]]。==ʾĪsh-Boshèth 再也答不出一个字，“*因为怕他*”==（*撒母耳记下* 3:11）。
+
+后来 [[Dawid|Dāwid]] 要讨回自己的 **ʾishshāh** [[Mikhal|Mīkhal]]，她是 ʾĪsh-Boshèth 的姐妹，[[Shaʾul-fils-de-Qish|Shāʾūl]] 曾经把她给了别人。ʾĪsh-Boshèth 照办，派人到她丈夫那里把她接走，那丈夫一路跟着，一路哭。
+
+## 睡午觉的时候
+
+[[ʾAvner|ʾAvnéř]] 在 [[Ḥevron|Ḥèvřōn]] 被杀了。听到消息，ʾĪsh-Boshèth 的手“*发软了*”（*撒母耳记下* 4:1）：他没了胆气。
+
+他自己队伍里的两个头目，[[Baʿanah-fils-de-Rimmon|Baʿănāh]] 和 [[Rekhav-fils-de-Rimmon|Řékhāv]]，在一天最热的时候来到他家。他正躺着。他们装作来取麦子，进去把他杀死在床上，带走了他的头。
+
+## 葬在 Ḥèvřōn
+
+他们走了一整夜，把头献给 [[Dawid|Dāwid]]，等着领赏。[[Dawid|Dāwid]] 很愤怒：他们杀了“*一个正直的人，在他自己家里，在他自己床上*”（*撒母耳记下* 4:11）。他下令把他们处死。ʾĪsh-Boshèth 的头葬在 [[Ḥevron|Ḥèvřōn]]，在 [[ʾAvner|ʾAvnéř]] 的坟墓里。
+
+## 另见
+
+家人：父亲 [[Shaʾul-fils-de-Qish|Shāʾūl]]。
+
+兄弟姐妹：[[Yehonatan|Yəhōnāthān]]、[[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]、[[Malki-Shuaʿ|Malkī-Shūaʿ]]、[[Merav|Méřav]]、[[Mikhal|Mīkhal]]、[[ʾArmoni|ʾAřmonī]] 和 [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]]。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 24 次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אִישׁ־בֹּשֶׁת 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 378。
+
+## Source
+
+378 · אִישׁ־בֹּשֶׁת

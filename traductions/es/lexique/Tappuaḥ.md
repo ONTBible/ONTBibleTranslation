@@ -9,7 +9,7 @@
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 - *pp*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Tappuaḥ* / תַּפֻּחַ). El nombre significa «manzana», o «manzano». Es el árbol del que una mujer dice, en el *Cantar*, que su fruto es dulce a su paladar (*Cantar de los Cantares* 2:3).
 
@@ -17,7 +17,7 @@
 
 Tappūaḥ es el segundo hijo de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Crónicas* 2:43).
 
-La ciudad de Ḥèvřōn tenía por vecina una aldea llamada Béth Tappūaḥ, «casa de la manzana». Las dos están en el mismo grupo de ciudades (*Josué* 15:53-54). Es, pues, bastante probable que el hijo y la aldea estén ligados. La lista contaría entonces, con palabras de familia, que una aldea depende de una ciudad.
+La ciudad de [[Ḥevron|Ḥèvřōn]] tenía por vecina una aldea llamada [[Bet-Tappuaḥ|Béth Tappūaḥ]], «casa de la manzana». Las dos están en el mismo grupo de ciudades (*Josué* 15:53-54). Es, pues, bastante probable que el hijo y la aldea estén ligados. La lista contaría entonces, con palabras de familia, que una aldea depende de una ciudad.
 
 ## Ver también
 

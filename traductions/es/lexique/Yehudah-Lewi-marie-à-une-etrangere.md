@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yəhūdāh* / יְהוּדָה). Es el nombre de un hijo de Yaʿăqov. Su madre lo había explicado así: «*Esta vez, alabaré a **YHWH**.*» (*Génesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה). Es el nombre de un hijo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Su madre lo había explicado así: «*Esta vez, alabaré a **YHWH**.*» (*Génesis* 29:35).
 
 ## Una tribu en el nombre, otra en la sangre
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] es el nombre de una tribu, y luego de todo un país. Sin embargo, el hombre del que se trata aquí no es de esa tribu. Es de la de [[Lewi-fils-de-Yaʿaqov|Léwī]], y sirve en el santuario.
+[[Yehudah|Yəhūdāh]] es el nombre de una tribu, y luego de todo un país. Sin embargo, el hombre del que se trata aquí no es de esa tribu. Es de la de [[Lewi|Léwī]], y sirve en el santuario.
 
-Es uno de los seis Ləwiyyim casados con extranjeras en tiempos de ʿÈzřāʾ, entre [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] y [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]] (*Esdras* 10:23).
+Es uno de los seis [[Lewi|Ləwiyyim]] casados con extranjeras en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], entre [[Petaḥyah-Lewi-marie-à-une-etrangere|Pəthaḥyāh]] y [[ʾEliʿezer-Lewi-marie-à-une-etrangere|ʾĔlīʿèzèř]] (*Esdras* 10:23).
 
 ## El mismo nombre
 

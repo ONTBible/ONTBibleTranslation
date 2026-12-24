@@ -8,47 +8,49 @@
 
 ## ¿Venir o entrar?
 
-«*Ven, tú y toda tu casa, hacia el arca*» (*Génesis* 7:1). ¿O bien: entra en el arca?
+«*Ven, tú y toda tu casa, al arca*» (*Génesis* 7:1). ¿O será: entra en el arca?
 
-El español obliga a elegir. El hebreo, no. *Bōʾ* (בּוֹא) dice ==que uno estaba en otra parte y que ahora está ahí==. Que ese *ahí* sea una tienda, un país o una persona, es el mismo verbo.
+El español obliga a elegir. El hebreo, no. *Bōʾ* (בּוֹא) dice ==que uno estaba en otra parte y ahora está ahí==. Ese *ahí* puede ser una tienda, un país o una persona: el verbo es el mismo.
 
-Los griegos tuvieron el mismo apuro que nosotros. Para traducir esta palabra, ponen unas veces «venir», otras veces «entrar».
+A los griegos les pasó lo que a nosotros. Para traducir esta palabra, unas veces ponen «venir» y otras «entrar».
 
-Es uno de los verbos más frecuentes de la Biblia: más de 2 500 usos. Y a menudo abre una escena. ==Alguien llega, y todo empieza.==
+Es uno de los verbos más frecuentes de la Biblia: más de 2 500 usos. Y muchas veces abre una escena. ==Alguien llega, y todo empieza.==
 
-## El sol vuelve a entrar
+## El sol entra
 
-[[ʾAvřām]] espera ante los animales partidos. «*El sol estaba a punto de entrar*», dice el versículo (*Génesis* 15:12). Un poco más adelante: «*el sol había entrado*» (*ha-shèmèsh bāʾāh*, 15:17).
+[[ʾAvřām]] espera junto a los animales partidos. «*El sol estaba a punto de entrar*», dice el versículo (*Génesis* 15:12). Un poco más adelante: «*el sol había entrado*» (*ha-shèmèsh bāʾāh*, 15:17).
 
-¿Entrado dónde? El texto no lo dice. Nosotros decimos que el sol «se pone». En hebreo, entra. Y por la mañana, sale: «*el sol salió sobre la **ʾèřèts**, y [[Lot|Lōt]] llegó a [[Tsoʿar]]*» (19:23). En ese versículo, el mismo verbo hace llegar a [[Lot|Lōt]]: ==uno sale, el otro entra==.
+¿Dónde entró? El texto no lo dice. En español el sol se pone, y también hay quien dice que *se mete*: esos ya hablan casi en hebreo. Por la mañana, en las dos lenguas, el sol sale: «*el sol salió sobre la **ʾèřèts**, y [[Lot|Lōt]] llegó a [[Tsoʿar|Tsoʿař]]*» (19:23). Ese «llegó» es otra vez *bōʾ*: ==uno sale, el otro entra==.
 
-La gente de Babilonia hablaba igual. Decían «la entrada del sol» para la tarde, y también para el occidente. El hebreo sacó del mismo verbo una palabra semejante, *māvōʾ*: «*desde la salida del sol hasta su entrada*» (*Malaquías* 1:11).
+La gente de Babilonia hablaba igual. Decían «la entrada del sol» para la caída de la tarde, y también para el occidente. El hebreo sacó del mismo verbo una palabra parecida, *māvōʾ*: «*desde la salida del sol hasta su entrada*» (*Malaquías* 1:11).
 
 Un salmo dice de dónde sale: como un recién casado, de su alcoba (*Salmos* 19:6 (19:5)).
 
-## Un mapa a la altura del caminante
+## Un mapa para el que va a pie
 
-¿Dónde termina el país del Kənaʿănī? El texto no muestra una línea. Dice: desde Tsīdon, *boʾăkhāh Gəřāřāh*, «==a tu llegada a Gəřāř==» (*Génesis* 10:19).
+¿Dónde termina la tierra del [[Kenaʿani|Kənaʿănī]]? El texto no traza una línea. Dice: desde [[Tsidon|Tsīdon]], *boʾăkhāh [[Gerar|Gəřāřāh]]*, «==cuando llegas a [[Gerar|Gəřāř]]==» (*Génesis* 10:19).
 
-*Tu* llegada. La frontera se le da a alguien que camina, como cuando se explica un camino: vas hasta el pozo, y ahí ya es de ellos. El giro vuelve en *Génesis* 10:30, 13:10 y 25:18.
+*Llegas* tú. La frontera se le explica a alguien que camina, como cuando te dan señas: sigues hasta el pozo, y de ahí en adelante ya es de ellos. La expresión vuelve en *Génesis* 10:30, 13:10 y 25:18.
 
-Es un giro hecho, y uno acaba por no oírlo. Sin embargo, guarda a alguien en el camino.
+Es una frase hecha, y uno acaba por no oírla. Pero dentro sigue habiendo alguien en el camino.
 
 ## Hacer venir
 
-En otra forma, *hévīʾ*, el verbo se convierte en ==traer==.
+En otra forma, *hévīʾ*, el verbo pasa a ser ==traer==.
 
-**YHWH** **ʾĔlohīm** modela a los vivientes, luego se los trae al **ʾĀdām**, «*para ver cómo los nombraría*» (*Génesis* 2:19). En el versículo 22, trae a alguien más: la **ʾishshāh**. Esta vez, el **ʾĀdām** se pone a hablar.
+**YHWH** **ʾĔlohīm** modela a los vivientes y se los trae al **ʾĀdām**, «*para ver qué nombre les pondría*» (*Génesis* 2:19). En el versículo 22 trae a alguien más: la **ʾishshāh**. Y esta vez el **ʾĀdām** se pone a hablar.
 
-Es también el verbo de [[Qayin]] y de [[Hevel|Hèvèl]] (4:3-4). Nosotros decimos que «ofrecen». El texto dice más sencillamente ==que traen==: uno, frutos del suelo; el otro, primogénitos de su rebaño. Se los ve caminar, con los brazos cargados.
+Es también el verbo de [[Qayin]] y de [[Hevel|Hèvèl]] (4:3-4). Solemos decir que «ofrecen». El texto es más sencillo: ==traen==. Uno, frutos del suelo; el otro, primogénitos de su rebaño. Se los ve venir, con los brazos cargados.
 
-## Entrar en sus días
+## Entrado en días
 
-Cuando [[ʾAvřāhām]] es viejo, el hebreo tiene una manera propia de decirlo: ha «*entrado en los días*» (*bāʾ ba-yāmīm*, *Génesis* 24:1). Ahí no se pierden años. ==Se ha ido lejos hacia adentro.==
+Cuando [[ʾAvřāhām]] es viejo, el hebreo dice que ha «*entrado en los días*» (*bāʾ ba-yāmīm*, *Génesis* 24:1).
 
-Y el día en que debe morir se le anuncia con el mismo verbo: «*tú vendrás hacia tus padres, en **shālōm***» (15:15). Hay alguien al final.
+==Tú ya tienes esa frase.== De una persona mayor decimos que está *entrada en años*, y la Reina-Valera de 1909 escribe aquí «*bien entrado en días*». La usamos sin mirarla. Mírala: no dice que los años se pierden. Dice que uno se ha metido en ellos, muy adentro.
 
-Un salmo toma toda una vida entre estos dos verbos, salir y entrar:
+Y el día de su muerte se le anuncia con el mismo verbo: «*tú vendrás a tus padres, en **shālōm***» (15:15). Hay alguien al final.
+
+Un salmo pone una vida entera entre estos dos verbos, salir y entrar:
 
 > «***YHWH** guardará tu salida y tu entrada, desde ahora y hasta **ʿōlām**.*»
 
@@ -56,7 +58,7 @@ Es *Salmos* 121:8.
 
 ## Ver también
 
-*yātsāʾ*, salir, que va con él. *ʿèřèv*, la tarde. *bayith*, la casa donde se entra.
+*yātsāʾ*, salir, que va con él. *ʿèřèv*, el anochecer. *bayith*, la casa donde se entra.
 
 ## Cómo lo sabemos
 
@@ -64,6 +66,7 @@ Es *Salmos* 121:8.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בוא: venir y entrar; el sol que «entra», con la lista de los versículos; «entrado en los días», para la edad.
 - [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Chicago, volumen E, páginas 258-259: *erēbu*, «entrar», y *ereb šamši*, «entrada del sol», para la puesta y para el occidente.
 - ==La Septuaginta==, según el alineamiento hebreo-griego del proyecto MACULA, sobre 2 064 usos: *erkhomai*, venir, 664 veces; *eiserkhomai*, entrar, 504 veces. El alineamiento es automático: sirve para el conjunto, no para un versículo solo.
+- Para el español: la [Reina-Valera de 1909](https://api.getbible.net/v2/valera.json), *Génesis* 24:1; y el [*Diccionario de la lengua española*](https://dle.rae.es/a%C3%B1o), en la entrada *año*, para *entrado en años*.
 
 ## Formes
 

@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yaḥdīʾél* / יַחְדִּיאֵל). The name means “**ʾÉl** gives joy”. **ʾÉl** is the name of God in the singular.
 
 ## The last of the seven leaders
 
-Yaḥdīʾél closes the list of the leaders of the half-tribe of Mənashshèh that lives east of the Yařdén (*1 Chronicles* 5:24). Right after his name come the compliments, for all seven: strong and well-known men.
+Yaḥdīʾél closes the list of the leaders of the half-tribe of [[Menashsheh|Mənashshèh]] that lives east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24). Right after his name come the compliments, for all seven: strong and well-known men.
 
-What follows is less joyful than his name. The half-tribe is taken into exile by ʾAshshūř, as far as the river of Gōzān (*1 Chronicles* 5:26). No one else is called Yaḥdīʾél in the Bible.
+What follows is less joyful than his name. The half-tribe is taken into exile by [[ʾAssur|ʾAshshūř]], as far as the river of [[Gozan|Gōzān]] (*1 Chronicles* 5:26). No one else is called Yaḥdīʾél in the Bible.
 
 ## How we know this
 

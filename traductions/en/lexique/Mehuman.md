@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Məhūmān* / מְהוּמָן). It is probably a name from Persia. We do not know what it means.
 
@@ -17,7 +17,7 @@
 
 “*On the seventh day, as the king's **lév** was merry with wine, he said to Məhūmān…*” (*Esther* 1:10). The **lév** is the inside of a person, the place where one decides. That of [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] is decided by drink.
 
-Məhūmān is the first of the seven servants to receive the order: bring queen Washtī, crown on her head, so that everyone may see her. The order passes through them, and so does the refusal. It is the only time his name is written.
+Məhūmān is the first of the seven servants to receive the order: bring queen [[Washti|Washtī]], crown on her head, so that everyone may see her. The order passes through them, and so does the refusal. It is the only time his name is written.
 
 ## How we know this
 

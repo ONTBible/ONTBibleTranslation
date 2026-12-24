@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Sixteen men for one book
 
-ʿOvadyāh sets out with a group of sixteen men: five of the king's leaders, of whom he is the second, nine men of [[Lewi-fils-de-Yaʿaqov|Léwī]] and two **kohănīm**, who serve at the altar (*2 Chronicles* 17:7-8). So the people of the palace and those of the sanctuary travel together. The order comes from the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], in the third year of his reign. They carry with them the book of the *tōřāh*, the teaching of **YHWH**.
+ʿOvadyāh sets out with a group of sixteen men: five of the king's leaders, of whom he is the second, nine men of [[Lewi|Léwī]] and two **kohănīm**, who serve at the altar (*2 Chronicles* 17:7-8). So the people of the palace and those of the sanctuary travel together. The order comes from the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], in the third year of his reign. They carry with them the book of the *tōřāh*, the teaching of **YHWH**.
 
 ## The same name
 

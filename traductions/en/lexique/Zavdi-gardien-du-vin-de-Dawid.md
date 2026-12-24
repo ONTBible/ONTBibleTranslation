@@ -6,13 +6,13 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Zavdī* / זַבְדִּי). The name comes from a word that means “present”.
 
 ## From the vine to the cellar
 
-Two men follow each other in the same verse. [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī]] watches over the vineyards. Zavdī watches over what they yield, “*for the stores of wine*” (*1 Chronicles* 27:27). The grapes have to be pressed, the jars filled and kept cool. Zavdī is called the *Shifmī*, probably after his village. We do not know where it was.
+Two men follow each other in the same verse. [[Shimʿi-gardien-des-vignes-de-Dawid|Shimʿī]] watches over the vineyards. Zavdī watches over what they yield, “*for the stores of wine*” (*1 Chronicles* 27:27). The grapes have to be pressed, the jars filled and kept cool. Zavdī is called the [[Shefam|Shifmī]], probably after his village. We do not know where it was.
 
 ## The same name
 

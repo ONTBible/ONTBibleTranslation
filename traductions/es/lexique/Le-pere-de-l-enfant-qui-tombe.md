@@ -8,19 +8,19 @@ Pidió ayuda a los discípulos. No pudieron hacer nada. Hay allí unos escribas,
 
 ## «Desde la infancia»
 
-Le llevan el niño a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Enseguida cae y se revuelca por el suelo. Yéshūaʿ pregunta al padre cuánto tiempo hace que le pasa. «*Desde la infancia*, responde. *Muchas veces lo ha tirado al fuego y al agua para hacerlo morir*» (*Marcos* 9:21-22). El fuego de la casa, el agua a la orilla de un lago: todo es un peligro para él.
+Le llevan el niño a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Enseguida cae y se revuelca por el suelo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pregunta al padre cuánto tiempo hace que le pasa. «*Desde la infancia*, responde. *Muchas veces lo ha tirado al fuego y al agua para hacerlo morir*» (*Marcos* 9:21-22). El fuego de la casa, el agua a la orilla de un lago: todo es un peligro para él.
 
 Luego añade: «*Pero si puedes algo, ven a socorrernos, ten compasión de nosotros*» (*Marcos* 9:22). Dice «nosotros»: él también lo necesita.
 
 ## «Socorre mi falta»
 
-Yéshūaʿ repite sus palabras: «*¡Si puedes!… Todo es posible para el que se apoya*» (*Marcos* 9:23). Apoyarse, sostenerse firme en alguien, eso es la **ʾĕmūnāh**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] repite sus palabras: «*¡Si puedes!… Todo es posible para el que se apoya*» (*Marcos* 9:23). Apoyarse, sostenerse firme en alguien, eso es la **ʾĕmūnāh**.
 
 ==El padre grita al instante: «*¡Me apoyo! ¡Socorre mi falta de **ʾĕmūnāh**!*»== (*Marcos* 9:24). Dice las dos cosas en el mismo aliento. Se apoya, y sabe que eso no se sostiene bien. Pide ayuda también para eso.
 
 ## La mano
 
-Yéshūaʿ ordena al soplo que salga y no vuelva más. El niño es sacudido, y luego ya no se mueve. Muchos dicen: «*Está muerto*» (*Marcos* 9:26). Yéshūaʿ le toma la mano y lo pone en pie.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ordena al soplo que salga y no vuelva más. El niño es sacudido, y luego ya no se mueve. Muchos dicen: «*Está muerto*» (*Marcos* 9:26). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le toma la mano y lo pone en pie.
 
 *Lucas* 9:42 termina la historia con un gesto hacia el padre: le devuelve a su hijo.
 

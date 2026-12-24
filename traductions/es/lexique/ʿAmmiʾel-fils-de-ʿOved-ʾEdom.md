@@ -8,7 +8,7 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל) significa «Dios es de mi parentela».
 

@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿŌvéd* / עוֹבֵד) significa «el que sirve»: aquí, el que sirve a Dios.
 
 ## Padre de un oficial
 
-El hijo de ʿŌvéd se llama [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]]. Manda a cien hombres, y es el tercero de los oficiales que se comprometen con [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] para poner fin al reinado de ʿĂthalyāhū (*2 Crónicas* 23:1).
+El hijo de ʿŌvéd se llama [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū]]. Manda a cien hombres, y es el tercero de los oficiales que se comprometen con [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] para poner fin al reinado de [[ʿAtalyah|ʿĂthalyāhū]] (*2 Crónicas* 23:1).
 
-No se sabe nada más de este ʿŌvéd. Su nombre se conoce sobre todo por [[ʿOved|un antepasado de Dāwid]], el hijo que Řūth da a luz en Béth Lèḥèm (*Rut* 4:17). Este vive mucho más tarde, cuando un descendiente de Dāwid está en peligro.
+No se sabe nada más de este ʿŌvéd. Su nombre se conoce sobre todo por [[ʿOved|un antepasado de Dāwid]], el hijo que [[Rut|Řūth]] da a luz en [[Beit-Leḥem|Béth Lèḥèm]] (*Rut* 4:17). Este vive mucho más tarde, cuando un descendiente de [[Dawid|Dāwid]] está en peligro.
 
 ## Ver también
 

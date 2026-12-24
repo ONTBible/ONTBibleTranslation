@@ -7,19 +7,19 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Qédmāh* / קֵדְמָה). The name is written like the word “toward the east”, used nine verses earlier (*Genesis* 25:6).
 
 ## The youngest of the twelve
 
-Qédmāh closes the list of the sons of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). After him, the text adds them up: “*twelve chiefs, according to their peoples*” (*Genesis* 25:16). The promise made to ʾAvřāhām is kept (*Genesis* 17:20).
+Qédmāh closes the list of the sons of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). After him, the text adds them up: “*twelve chiefs, according to their peoples*” (*Genesis* 25:16). The promise made to [[ʾAvraham|ʾAvřāhām]] is kept (*Genesis* 17:20).
 
-*1 Chronicles* 1:31 also names him last, before concluding: “*These are the sons of Yishmāʿéʾl*”.
+*1 Chronicles* 1:31 also names him last, before concluding: “*These are the sons of [[Yishmaʿeʾl|Yishmāʿéʾl]]*”.
 
 ## Missing from the war
 
-Three brothers follow one another at the end of the list: [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], then Qédmāh. The first two come back in a war against the tribes from beyond the Yařdén. In the place where you would expect Qédmāh, you read another name, Nōdāv (*1 Chronicles* 5:19).
+Three brothers follow one another at the end of the list: [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], then Qédmāh. The first two come back in a war against the tribes from beyond the [[Yarden|Yařdén]]. In the place where you would expect Qédmāh, you read another name, [[Nodav|Nōdāv]] (*1 Chronicles* 5:19).
 
 Is it the same people under another name, or a different people? The text gives no explanation.
 

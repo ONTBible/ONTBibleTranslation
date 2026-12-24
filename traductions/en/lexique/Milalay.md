@@ -4,13 +4,13 @@
 
 *mee-lah-LAHY* — the stress is on *LAHY*.
 
-## The shém
+## The **Shém**
 
 (*Milălay* / מִלֲלַי). We do not know what this name means. No one else in the Bible bears it.
 
 ## Almost the same as his neighbor's
 
-Milălay is named just before [[Gilalay|Gilălay]] (*Nehemiah* 12:36). A single letter separates the two names. You may wonder whether a copyist did not write the same one twice. But nothing proves it, and the text does count eight musicians. They play as they walk on the wall of Yəřūshālayim, in the procession led by [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] the scribe.
+Milălay is named just before [[Gilalay|Gilălay]] (*Nehemiah* 12:36). A single letter separates the two names. You may wonder whether a copyist did not write the same one twice. But nothing proves it, and the text does count eight musicians. They play as they walk on the wall of [[Yerushalayim|Yəřūshālayim]], in the procession led by [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] the scribe.
 
 ## See also
 

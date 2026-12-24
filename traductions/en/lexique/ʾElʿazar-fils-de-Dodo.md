@@ -8,17 +8,17 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר). The name means “**ʾÉl** has helped”. **ʾÉl** is a name of God.
 
 ## The hand stuck to the sword
 
-ʾÈlʿāzāř, son of [[Dodo-pere-d-ʾElʿazar|Dōdō]], is one of the three greatest fighters of [[Dawid|Dāwid]]. One day, facing the Pəlishtīm, the men of Yisřāʾél fall back. He stays. He strikes “*until his hand grew tired, and his hand stayed stuck to the sword*” (*2 Samuel* 23:10).
+ʾÈlʿāzāř, son of [[Dodo-pere-d-ʾElʿazar|Dōdō]], is one of the three greatest fighters of [[Dawid|Dāwid]]. One day, facing the [[Pelishtim|Pəlishtīm]], the men of [[Yisraʾel|Yisřāʾél]] fall back. He stays. He strikes “*until his hand grew tired, and his hand stayed stuck to the sword*” (*2 Samuel* 23:10).
 
 **YHWH** gave a great victory that day, the story says. The troop came back behind him, only to gather the spoils.
 
-The book of *Chronicles* also places him at Pas Dammīm, with Dāwid, near a field of barley that the people had abandoned (*1 Chronicles* 11:13).
+The book of *Chronicles* also places him at [[Pas-Dammim|Pas Dammīm]], with [[Dawid|Dāwid]], near a field of barley that the people had abandoned (*1 Chronicles* 11:13).
 
 ## See also
 

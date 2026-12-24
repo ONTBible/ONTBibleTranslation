@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל). The name means “**ʾÉl** has given”. It comes from the verb *nāthan*, to give.
 
 ## Without a name before Shəmūʾél
 
-The **nāvīʾ** Shəmūʾél comes to Béth Lèḥèm to choose a king among the sons of [[Yishai|Yishay]]. The father has them pass by one at a time. The first three are named. The others go by without the story saying what they are called (*1 Samuel* 16:6-10).
+The **nāvīʾ** [[Shemuʾel|Shəmūʾél]] comes to [[Beit-Leḥem|Béth Lèḥèm]] to choose a king among the sons of [[Yishai|Yishay]]. The father has them pass by one at a time. The first three are named. The others go by without the story saying what they are called (*1 Samuel* 16:6-10).
 
 A list fills this gap: “*Nəthanʾél, the fourth*” (*1 Chronicles* 2:14). So he is the first of those the story leaves without a name. The one who is chosen is their little brother, [[Dawid|Dāwid]].
 

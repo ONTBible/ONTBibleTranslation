@@ -10,7 +10,7 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řəḥūm* / רְחוּם) significa quizá «compasión», o «dulzura».
 
@@ -18,7 +18,7 @@
 
 Řəḥūm es el trigésimo sexto de los jefes del pueblo, delante de [[Ḥashavnah|Ḥăshavnāh]] (*Nehemías* 10:26 (10:25)).
 
-Los otros tres son de la misma gran época, la de los reyes de Persia. [[Reḥum-revenu-avec-Zerubbavel|Uno]] vuelve de Bāvèl con Zəřubbāvèl (*Esdras* 2:2). [[Reḥum-fils-de-Bani|Otro]], un hombre de Léwī, repara la muralla (*Nehemías* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|El último]] es un oficial del **mèlèkh**: escribe una carta contra Yəřūshālayim (*Esdras* 4:8). Al jefe del compromiso no se lo relaciona con ninguno de ellos.
+Los otros tres son de la misma gran época, la de los reyes de Persia. [[Reḥum-revenu-avec-Zerubbavel|Uno]] vuelve de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). [[Reḥum-fils-de-Bani|Otro]], un hombre de [[Lewi|Léwī]], repara la muralla (*Nehemías* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|El último]] es un oficial del **mèlèkh**: escribe una carta contra [[Yerushalayim|Yəřūshālayim]] (*Esdras* 4:8). Al jefe del compromiso no se lo relaciona con ninguno de ellos.
 
 ## El mismo nombre
 

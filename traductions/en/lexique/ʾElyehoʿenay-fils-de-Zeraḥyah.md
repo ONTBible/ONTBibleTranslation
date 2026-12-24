@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) means “my eyes are turned toward **YHWH**”.
 
 ## Two hundred men to lead
 
-ʾÈlyəhōʿénay, son of [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], leaves Bāvèl with ʿÈzřāʾ. He leads two hundred men of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Ezra* 8:4). Only two other families on this journey are larger.
+ʾÈlyəhōʿénay, son of [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]], leaves [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. He leads two hundred men of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Ezra* 8:4). Only two other families on this journey are larger.
 
-His people had already given many men to the first return: 2,812 (*Ezra* 2:6). Those whom ʾÈlyəhōʿénay leads had stayed in Bāvèl until then.
+His people had already given many men to the first return: 2,812 (*Ezra* 2:6). Those whom ʾÈlyəhōʿénay leads had stayed in [[Bavel|Bāvèl]] until then.
 
 ## See also
 

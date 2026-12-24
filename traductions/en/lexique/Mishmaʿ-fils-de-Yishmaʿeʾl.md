@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Mishmāʿ* / מִשְׁמָע). The word means “what is heard”. It comes from the verb *shāmaʿ*, to hear.
 
@@ -15,7 +15,7 @@
 
 You can hear *shāmaʿ* in the son's name, and also in the father's: [[Yishmaʿeʾl|Yishmāʿéʾl]] means “**ʾÉl** hears” (*Genesis* 16:11).
 
-Mishmāʿ is the fifth of the twelve brothers. He opens a verse made of only three names: “*Mishmāʿ, Dūmāh, Massāʾ*” (*Genesis* 25:14). Another [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] lives later in the tribe of Shimʿōn (*1 Chronicles* 4:25).
+Mishmāʿ is the fifth of the twelve brothers. He opens a verse made of only three names: “*Mishmāʿ, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*” (*Genesis* 25:14). Another [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] lives later in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:25).
 
 ## See also
 

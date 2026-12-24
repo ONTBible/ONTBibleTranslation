@@ -7,31 +7,31 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
-(*Yōʾāsh* / יוֹאָשׁ). El nombre significa «**YHWH** es fuerte». Se encuentra también la forma larga, *Yəhōʾāsh*. En el mismo momento, otro Yōʾāsh reina en Yəřūshālayim, y *2 Reyes* 13:10 los nombra a los dos en la misma frase.
+(*Yōʾāsh* / יוֹאָשׁ). El nombre significa «**YHWH** es fuerte». Se encuentra también la forma larga, *Yəhōʾāsh*. En el mismo momento, otro [[Yoʾash|Yōʾāsh]] reina en [[Yerushalayim|Yəřūshālayim]], y *2 Reyes* 13:10 los nombra a los dos en la misma frase.
 
 ## Las flechas
 
-Yōʾāsh es **mèlèkh** de Yisřāʾél, en Shoməřōn, durante dieciséis años. [[ʾElishaʿ|ʾĔlīshāʿ]], el viejo **nāvīʾ**, va a morir. El **mèlèkh** baja a su casa y llora sobre su rostro: «*¡Padre mío, padre mío! ¡Carro de Yisřāʾél y sus jinetes!*» (*2 Reyes* 13:14).
+Yōʾāsh es **mèlèkh** de [[Yisraʾel|Yisřāʾél]], en [[Shomron|Shoməřōn]], durante dieciséis años. [[ʾElishaʿ|ʾĔlīshāʿ]], el viejo **nāvīʾ**, va a morir. El **mèlèkh** baja a su casa y llora sobre su rostro: «*¡Padre mío, padre mío! ¡Carro de [[Yisraʾel|Yisřāʾél]] y sus jinetes!*» (*2 Reyes* 13:14).
 
-ʾĔlīshāʿ le hace tomar un arco. Pone sus manos sobre las manos del **mèlèkh**. La ventana se abre hacia el oriente, del lado de ʾĂřām, y la flecha sale. Es, dice ʾĔlīshāʿ, una flecha de victoria.
+[[ʾElishaʿ|ʾĔlīshāʿ]] le hace tomar un arco. Pone sus manos sobre las manos del **mèlèkh**. La ventana se abre hacia el oriente, del lado de [[ʾAram|ʾĂřām]], y la flecha sale. Es, dice [[ʾElishaʿ|ʾĔlīshāʿ]], una flecha de victoria.
 
-Luego le pide que golpee la tierra con las otras flechas. ==Yōʾāsh golpea tres veces y se detiene.== ʾĔlīshāʿ se enoja: había que golpear cinco o seis veces. Yōʾāsh solo derrotará, pues, a ʾĂřām tres veces (*2 Reyes* 13:19).
+Luego le pide que golpee la tierra con las otras flechas. ==Yōʾāsh golpea tres veces y se detiene.== [[ʾElishaʿ|ʾĔlīshāʿ]] se enoja: había que golpear cinco o seis veces. Yōʾāsh solo derrotará, pues, a [[ʾAram|ʾĂřām]] tres veces (*2 Reyes* 13:19).
 
 ## Tres victorias
 
-Es lo que sucede. Yōʾāsh derrota tres veces a [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] y devuelve a Yisřāʾél las ciudades que su padre [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]] había perdido (*2 Reyes* 13:25).
+Es lo que sucede. Yōʾāsh derrota tres veces a [[Ben-Hadad-fils-de-Ḥazaʾel|Bèn-Hădad]] y devuelve a [[Yisraʾel|Yisřāʾél]] las ciudades que su padre [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]] había perdido (*2 Reyes* 13:25).
 
 ## El espino y el cedro
 
-[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], **mèlèkh** de Yəhūdāh, acaba de ganar una guerra contra ʾĔdōm. Manda decir a Yōʾāsh: ven, veámonos cara a cara. Es una provocación.
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], acaba de ganar una guerra contra [[ʾEdom|ʾĔdōm]]. Manda decir a Yōʾāsh: ven, veámonos cara a cara. Es una provocación.
 
-Yōʾāsh responde con una pequeña historia. Un espino del Ləvānōn pide al cedro la mano de su hija para su hijo. Pasa una bestia salvaje y pisotea el espino (*2 Reyes* 14:9). Quédate en tu casa, concluye, ¿por qué buscar la desgracia?
+Yōʾāsh responde con una pequeña historia. Un espino del [[Levanon|Ləvānōn]] pide al cedro la mano de su hija para su hijo. Pasa una bestia salvaje y pisotea el espino (*2 Reyes* 14:9). Quédate en tu casa, concluye, ¿por qué buscar la desgracia?
 
-ʾĂmatsyāhū no escucha. Los dos ejércitos se encuentran en Béth Shèmèsh, y el de Yəhūdāh huye. Yōʾāsh captura a ʾĂmatsyāhū, marcha sobre Yəřūshālayim y derriba cuatrocientos codos de su muralla, unos doscientos metros. Se lleva el oro, la plata y rehenes, y luego regresa a Shoməřōn (*2 Reyes* 14:13-14).
+[[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] no escucha. Los dos ejércitos se encuentran en [[Bet-Shemesh|Béth Shèmèsh]], y el de [[Yehudah|Yəhūdāh]] huye. Yōʾāsh captura a [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], marcha sobre [[Yerushalayim|Yəřūshālayim]] y derriba cuatrocientos codos de su muralla, unos doscientos metros. Se lleva el oro, la plata y rehenes, y luego regresa a [[Shomron|Shoməřōn]] (*2 Reyes* 14:13-14).
 
-El libro dice, sin embargo, de él que hizo «*lo que es **řaʿ** a los ojos de **YHWH***» (*2 Reyes* 13:11). Lo entierran en Shoməřōn, con los reyes de Yisřāʾél. Su hijo [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] le sucede. Es el nombre de Yōʾāsh el que ayuda a fechar dos libros de **nəvīʾīm**: ellos hablaron bajo «*Yāřovʿām, hijo de Yōʾāsh*» (*Oseas* 1:1; *Amós* 1:1).
+El libro dice, sin embargo, de él que hizo «*lo que es **řaʿ** a los ojos de **YHWH***» (*2 Reyes* 13:11). Lo entierran en [[Shomron|Shoməřōn]], con los reyes de [[Yisraʾel|Yisřāʾél]]. Su hijo [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] le sucede. Es el nombre de Yōʾāsh el que ayuda a fechar dos libros de **nəvīʾīm**: ellos hablaron bajo «[[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]]*, hijo de Yōʾāsh*» (*Oseas* 1:1; *Amós* 1:1).
 
 ## Ver también
 

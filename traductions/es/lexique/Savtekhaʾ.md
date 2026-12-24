@@ -9,7 +9,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Savtəkhāʾ* / סַבְתְּכָא) es el quinto y último hijo de [[Koush|Kūsh]]. ==¿Dónde vivía? Nadie lo sabe.==
 

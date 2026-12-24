@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʿAdnaḥ* / עַדְנַח). We do not know exactly what this name means.
 
 ## The day Dāwid is sent away
 
-The Pəlishtīm are going to war against Shāʾūl. Dāwid is with them, but their leaders do not trust him and send him away (*1 Chronicles* 12:20 (12:19)). He takes the road back to Tsīqəlag.
+The [[Pelishtim|Pəlishtīm]] are going to war against [[Shaʾul-fils-de-Qish|Shāʾūl]]. [[Dawid|Dāwid]] is with them, but their leaders do not trust him and send him away (*1 Chronicles* 12:20 (12:19)). He takes the road back to [[Tsiqlag|Tsīqəlag]].
 
-During this march, seven leaders of [[Menashsheh-fils-de-Yosef|Mənashshèh]] come over to his side. ʿAdnaḥ is the first named (*1 Chronicles* 12:21 (12:20)). Each one commands a thousand men. Dāwid is going to need them: at Tsīqəlag, a band has burned the town and carried off the families (*1 Samuel* 30:1-2).
+During this march, seven leaders of [[Menashsheh|Mənashshèh]] come over to his side. ʿAdnaḥ is the first named (*1 Chronicles* 12:21 (12:20)). Each one commands a thousand men. [[Dawid|Dāwid]] is going to need them: at [[Tsiqlag|Tsīqəlag]], a band has burned the town and carried off the families (*1 Samuel* 30:1-2).
 
 ## How we know this
 

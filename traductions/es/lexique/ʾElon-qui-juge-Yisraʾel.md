@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÉlōn* / אֵלוֹן). Es también una palabra del hebreo: un árbol grande, como el roble.
 
 ## Diez años sin historia
 
-ʾÉlōn es de la tribu de Zəvūlun. Viene después de ʾIvtsān y juzga a Yisřāʾél diez años (*Jueces* 12:11). El libro no cuenta nada de esos años: ni guerra, ni familia, ni palabra.
+ʾÉlōn es de la tribu de [[Zevulun|Zəvūlun]]. Viene después de [[ʾIvtsan|ʾIvtsān]] y juzga a [[Yisraʾel|Yisřāʾél]] diez años (*Jueces* 12:11). El libro no cuenta nada de esos años: ni guerra, ni familia, ni palabra.
 
-Lo entierran en ʾAyyālōn, en el país de [[Zevulun|Zəvūlun]] (*Jueces* 12:12). En hebreo, su nombre y el de ese lugar pueden escribirse con las mismas letras. El antepasado Zəvūlun ya tenía un hijo llamado ʾÉlōn (*Génesis* 46:14): el nombre se quedó en la tribu.
+Lo entierran en [[ʾAyyalon|ʾAyyālōn]], en el país de [[Zevulun|Zəvūlun]] (*Jueces* 12:12). En hebreo, su nombre y el de ese lugar pueden escribirse con las mismas letras. El antepasado [[Zevulun|Zəvūlun]] ya tenía un hijo llamado ʾÉlōn (*Génesis* 46:14): el nombre se quedó en la tribu.
 
 ## El mismo nombre
 

@@ -7,29 +7,29 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Naʿămān* / נַעֲמָן) — from *nāʿém* (נָעֵם), ==to be sweet, to be pleasant==. The name speaks of ==pleasantness==, what is pleasing to see and to have near you. A son of the house of Binyāmin also bears it (*Genesis* 46:21; *Numbers* 26:40). This one is someone else: ==an Aramean==.
+(*Naʿămān* / נַעֲמָן) — from *nāʿém* (נָעֵם), ==to be sweet, to be pleasant==. The name speaks of ==pleasantness==, what is pleasing to see and to have near you. A son of the house of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] also bears it (*Genesis* 46:21; *Numbers* 26:40). This one is someone else: ==an Aramean==.
 
 ## What the text does with it
 
-The first verse sets him up like a statue. Commander of the army of the king of [[ʾĂřām]], ==great before his master==, held in high honor; and the text adds something you cannot read without stopping: ==it was through him that **YHWH** had given deliverance to ʾĂřām==. The word is *təshūʿāh* — the very root of the name of [[ʾĔlīshāʿ]]. Then the sentence ends on a single word, which overturns all that came before: *gibbōř ḥayil, mətsořāʿ* — a man of worth, ==struck with *tsāřaʿath*==, the disease of the skin that makes a person **loʾ tāhōř**.
+The first verse sets him up like a statue. Commander of the army of the king of [[ʾĂřām]], ==great before his master==, held in high honor; and the text adds something you cannot read without stopping: ==it was through him that **YHWH** had given deliverance to [[ʾAram|ʾĂřām]]==. The word is *təshūʿāh* — the very root of the name of [[ʾĔlīshāʿ]]. Then the sentence ends on a single word, which overturns all that came before: *gibbōř ḥayil, mətsořāʿ* — a man of worth, ==struck with *tsāřaʿath*==, the disease of the skin that makes a person **loʾ tāhōř**.
 
 The remedy comes from below. An Aramean raid has brought back from [[Yisřāʾél]] a ==little girl==, who serves Naʿămān's wife. It is she who speaks: “If my master were before the **nāvīʾ** who is in [[Shomron|Shoməřōn]]…”
 
-The king of ʾĂřām writes to the king of Yisřāʾél, who tears his clothes: am I **ʾĔlohīm**, to make die and to make live? ʾĔlīshāʿ sends word: let him come, ==and he will know that there is a **nāvīʾ** in Yisřāʾél==.
+The king of [[ʾAram|ʾĂřām]] writes to the king of [[Yisraʾel|Yisřāʾél]], who tears his clothes: am I **ʾĔlohīm**, to make die and to make live? [[ʾElishaʿ|ʾĔlīshāʿ]] sends word: let him come, ==and he will know that there is a **nāvīʾ** in [[Yisraʾel|Yisřāʾél]]==.
 
-Naʿămān arrives with his horses and his chariot, and stops at the door. ʾĔlīshāʿ ==does not come out==. He sends a messenger: go, plunge seven times in the [[Yařdén]], your **bāsāř** will come back to you, and you will be **tāhōř**.
+Naʿămān arrives with his horses and his chariot, and stops at the door. [[ʾElishaʿ|ʾĔlīshāʿ]] ==does not come out==. He sends a messenger: go, plunge seven times in the [[Yařdén]], your **bāsāř** will come back to you, and you will be **tāhōř**.
 
-Naʿămān goes away angry, and he says what he was expecting: “I said to myself: he will come out, stand there, call on the **shém** of **YHWH** his **ʾĔlohīm**, wave his hand over the place…” He was expecting ==a gesture==. And the rivers of [[Dammeseq|Dammèsèq]], the Amanah and the Parpar, are they not worth all the waters of Yisřāʾél? His servants bring him round: “My father, if the **nāvīʾ** had asked you for something great, would you not have done it?”
+Naʿămān goes away angry, and he says what he was expecting: “I said to myself: he will come out, stand there, call on the **shém** of **YHWH** his **ʾĔlohīm**, wave his hand over the place…” He was expecting ==a gesture==. And the rivers of [[Dammeseq|Dammèsèq]], the Amanah and the Parpar, are they not worth all the waters of [[Yisraʾel|Yisřāʾél]]? His servants bring him round: “My father, if the **nāvīʾ** had asked you for something great, would you not have done it?”
 
 He goes down and plunges seven times — the verb is *tāval*, from which **təvīlāh** comes. And his **bāsāř** becomes again ==like the **bāsāř** of a little boy==. The Hebrew says *naʿař qāton*; at the beginning of the story, the captive was a *naʿăřāh qətannāh*. ==The great commander is given back to childhood by the word of a child.==
 
-He comes back to stand before the **nāvīʾ**: “I know now that there is no **ʾĔlohīm** in all the **ʾèřèts**, except in Yisřāʾél.” The gift is refused. He then asks for ==two mule loads of **ʾădāmāh**== — soil from this land, to offer the **ʿolāh** to **YHWH** alone, back home. And he asks in advance to be forgiven one thing: when his master goes in to bow down in the house of Rimmon, leaning on his arm, he will have to bow with him.
+He comes back to stand before the **nāvīʾ**: “I know now that there is no **ʾĔlohīm** in all the **ʾèřèts**, except in [[Yisraʾel|Yisřāʾél]].” The gift is refused. He then asks for ==two mule loads of **ʾădāmāh**== — soil from this land, to offer the **ʿolāh** to **YHWH** alone, back home. And he asks in advance to be forgiven one thing: when his master goes in to bow down in the house of Rimmon, leaning on his arm, he will have to bow with him.
 
-ʾĔlīshāʿ answers with two words: “Go lə-**shālōm**.” He settles nothing more.
+[[ʾElishaʿ|ʾĔlīshāʿ]] answers with two words: “Go lə-**shālōm**.” He settles nothing more.
 
-In the *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] names him in [[Natsrat|Nātsəřath]]: in the time of ʾĔlīshāʿ, many men of Yisřāʾél had *tsāřaʿath*, ==and none was made **tāhōř**, except Naʿămān the Aramean== (*Luke* 4:27).
+In the *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] names him in [[Natsrat|Nātsəřath]]: in the time of [[ʾElishaʿ|ʾĔlīshāʿ]], many men of [[Yisraʾel|Yisřāʾél]] had *tsāřaʿath*, ==and none was made **tāhōř**, except Naʿămān the Aramean== (*Luke* 4:27).
 
 ## See also
 

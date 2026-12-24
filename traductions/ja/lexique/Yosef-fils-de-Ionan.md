@@ -1,0 +1,49 @@
+# Yōséf、Iōnanの息子
+
+## 発音
+
+*yo-SEF* — *SEF*を強く発音します。
+
+- *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
+
+## **Shém**（名）
+
+(*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ)。ギリシア語がほとんど変えずに書いているヘブライ語の名。「彼は加える」。
+
+## 血筋の最初のYōséf
+
+この一覧には、Yōséfという名の人が三人います。この人がいちばん古く、[[Dawid|Dāwid]]の七代後に来ます（*ルカ福音書* 3:30）。最後の人は[[Yosef-epoux-de-Miryam|Miřyāmの夫]]です。
+
+彼は[[Ionan|Iōnan]]の息子で、自分の息子を[[Yehudah-fils-de-Yosef|Yəhūdāh]]と名づけます。*創世記*では、Yōséfと[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]は兄弟です。一人が、もう一人を売ろうと言い出したのでした（*創世記* 37:26-27）。
+
+## あわせて読む
+
+家：父[[Ionan|Iōnan]]。
+
+息子：[[Yehudah-fils-de-Yosef|Yəhūdāh]]。
+
+## 同じ名の人
+
+ほかに9人がこの名を持っています。
+
+- [[Yosef-de-Harimataia|HarimathaiaのYōséf]]
+- [[Yosef-de-la-famille-de-Shevanyah|Yōséf、Shəvanyāhの一族の人]]
+- [[Yosef-de-la-seconde-famille-de-Bani|Yōséf、Bānīの第二の一族の人]]
+- [[Yosef-appele-Barsabbas|Yōséf、Barsabbasと呼ばれる人]]
+- [[Yosef-fils-d-ʾAsaf|Yōséf、ʾĀsāfの息子]]
+- [[Yosef-fils-de-Mattityah|Yōséf、Mattithyāhの息子]]
+- [[Yosef-fils-de-Yaʿaqov|Yōséf、Yaʿăqovの息子]]
+- [[Yosef-pere-de-Yigʾal|Yōséf、Yigʾālの父]]
+- [[Yosef-epoux-de-Miryam|Yōséf、Miřyāmの夫]]
+
+## どうして分かるのか
+
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、2501番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · יוֹסֵף
+
+新約聖書はギリシア語で書かれ、この名をこの形でだけ記しています：Ἰωσήφ。ここに挙げたヘブライ語は、その背後にある名です。

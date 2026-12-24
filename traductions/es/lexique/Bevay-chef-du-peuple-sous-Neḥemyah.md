@@ -6,7 +6,7 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Bévay* / בֵּבַי). No se sabe qué significa este nombre. Viene quizá de una lengua distinta del hebreo.
 
@@ -14,7 +14,7 @@
 
 Bévay es el octavo de los jefes del pueblo en el compromiso escrito, después de [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] (*Nehemías* 10:16 (10:15)).
 
-La familia [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] había vuelto de Bāvèl con 623 hombres (*Esdras* 2:11). Mucho tiempo después, otros veintiocho hacen el viaje con ʿÈzřāʾ (*Esdras* 8:11). El Bévay del documento es quizá su jefe, o un hombre que firma por todos ellos.
+La familia [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] había vuelto de [[Bavel|Bāvèl]] con 623 hombres (*Esdras* 2:11). Mucho tiempo después, otros veintiocho hacen el viaje con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:11). El Bévay del documento es quizá su jefe, o un hombre que firma por todos ellos.
 
 ## El mismo nombre
 

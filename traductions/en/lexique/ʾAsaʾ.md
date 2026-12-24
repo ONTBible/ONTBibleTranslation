@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*ʾĀsāʾ* / אָסָא) — ==a name whose meaning is not certain==. It has been compared with the Aramaic *ʾāsāʾ*, ==to heal==, from which comes *ʾasyaʾ*, the physician: the name would say *healer*. This is the reading most often proposed; it is only a proposal, and the text does not explain the name.
 
@@ -15,15 +15,15 @@
 
 He reigns forty-one years in [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 15:10). He drives out of the land the *qədéshīm*, usually understood as people attached to the sanctuaries, and removes the idols his fathers had made (15:12).
 
-And he does something the text tells of no other king: he removes his own mother from office. Maʿăkhāh — the text calls her his mother, and also gives her as his father's mother (15:2, 10) — held the office of *gəvīřāh*, ==the king's mother==, a position at court. She had made ==a horror== for [[ʾĂshéřāh]]. ʾĀsāʾ takes the office away from her, cuts down the object, and burns it by the stream of the Qidřōn (15:13).
+And he does something the text tells of no other king: he removes his own mother from office. [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] — the text calls her his mother, and also gives her as his father's mother (15:2, 10) — held the office of *gəvīřāh*, ==the king's mother==, a position at court. She had made ==a horror== for [[ʾĂshéřāh]]. ʾĀsāʾ takes the office away from her, cuts down the object, and burns it by the stream of the [[Qidron|Qidřōn]] (15:13).
 
 ### What he leans on
 
 *2 Chronicles* tells his reign around ==a single verb==, *shāʿan*: to lean on.
 
-Zèřaḥ, a man of [[Koush|Kūsh]], comes up against him with an immense army. ʾĀsāʾ cries out: ==there is none but you to help, between the strong and the one who has no strength; help us, **YHWH**, for it is on you that we lean== (*2 Chronicles* 14:10 (14:11)). The army is routed.
+[[Zeraḥ-de-Kush|Zèřaḥ]], a man of [[Koush|Kūsh]], comes up against him with an immense army. ʾĀsāʾ cries out: ==there is none but you to help, between the strong and the one who has no strength; help us, **YHWH**, for it is on you that we lean== (*2 Chronicles* 14:10 (14:11)). The army is routed.
 
-Years later, threatened by the king of [[Yisřāʾél]], he takes ==the silver and the gold of the house of **YHWH**==, and those of his own house (16:2), and sends them to the king of [[ʾĂřām]] to buy his alliance. [[Ḥănānī]] the **řoʾèh** comes to find him: ==because you leaned on the king of ʾĂřām, and not on **YHWH**==… (16:7). And he adds: ==the eyes of **YHWH** range over the whole **ʾèřèts**, to support those whose **lévāv** is whole toward him== (16:9). ʾĀsāʾ becomes angry and has the **řoʾèh** put in the stocks (16:10).
+Years later, threatened by the king of [[Yisřāʾél]], he takes ==the silver and the gold of the house of **YHWH**==, and those of his own house (16:2), and sends them to the king of [[ʾĂřām]] to buy his alliance. [[Ḥănānī]] the **řoʾèh** comes to find him: ==because you leaned on the king of [[ʾAram|ʾĂřām]], and not on **YHWH**==… (16:7). And he adds: ==the eyes of **YHWH** range over the whole **ʾèřèts**, to support those whose **lévāv** is whole toward him== (16:9). ʾĀsāʾ becomes angry and has the **řoʾèh** put in the stocks (16:10).
 
 ### The feet
 

@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥařnèfèř* / חַרְנֶפֶר). We do not know what this name means. It does not look like a Hebrew name.
 
 ## A name unlike the others
 
-Ḥařnèfèř is the second of the eleven sons of [[Tsofaḥ|Tsōfaḥ]], in the tribe of ʾĀshéř (*1 Chronicles* 7:36). Several of his brothers have an everyday word for a name: Shūʿāl is the fox, Bètsèř the fortress, Hōd splendor. His own, which is longer, is not connected with any known word. It is read nowhere else in the Bible.
+Ḥařnèfèř is the second of the eleven sons of [[Tsofaḥ|Tsōfaḥ]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:36). Several of his brothers have an everyday word for a name: [[Shuʿal|Shūʿāl]] is the fox, [[Betser|Bètsèř]] the fortress, [[Hod|Hōd]] splendor. His own, which is longer, is not connected with any known word. It is read nowhere else in the Bible.
 
 ## See also
 

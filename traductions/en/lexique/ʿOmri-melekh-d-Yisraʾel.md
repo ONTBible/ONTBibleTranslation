@@ -8,39 +8,39 @@
 - *m*: clearly sounded: say *oh*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿOmřī* / עׇמְרִי). We do not really know what this name means.
 
 ## Chosen by the soldiers
 
-ʿOmřī is the general of the army of Yisřāʾél. He is camped with his men before Gibbəthōn, a city of the Pəlishtīm. News comes that [[Zimri-melekh-pendant-sept-jours|Zimřī]], an officer of the chariots, has killed the **mèlèkh** at Tiřtsāh. That same day, right there in the camp, the soldiers make ʿOmřī their **mèlèkh** (*1 Kings* 16:16).
+ʿOmřī is the general of the army of [[Yisraʾel|Yisřāʾél]]. He is camped with his men before [[Gibbeton|Gibbəthōn]], a city of the [[Pelishtim|Pəlishtīm]]. News comes that [[Zimri-melekh-pendant-sept-jours|Zimřī]], an officer of the chariots, has killed the **mèlèkh** at [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. That same day, right there in the camp, the soldiers make ʿOmřī their **mèlèkh** (*1 Kings* 16:16).
 
-He lifts the siege and marches on Tiřtsāh. The city falls. Zimřī burns with the palace.
+He lifts the siege and marches on [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. The city falls. [[Zimri-melekh-pendant-sept-jours|Zimřī]] burns with the palace.
 
 ## A country cut in two
 
-Nothing is won yet. Half the people want another **mèlèkh**, [[Tivni|Tivnī]], son of [[Ginat|Gīnath]]. The text does not tell of the struggle. It gives the result: “*Tivnī died, and ʿOmřī reigned*” (*1 Kings* 16:22).
+Nothing is won yet. Half the people want another **mèlèkh**, [[Tivni|Tivnī]], son of [[Ginat|Gīnath]]. The text does not tell of the struggle. It gives the result: “[[Tivni|Tivnī]] *died, and ʿOmřī reigned*” (*1 Kings* 16:22).
 
-Going by the dates, this division lasted several years. Zimřī dies in the twenty-seventh year of [[ʾAsaʾ|ʾĀsāʾ]], and the reign of ʿOmřī is counted from the thirty-first (*1 Kings* 16:15.23).
+Going by the dates, this division lasted several years. [[Zimri-melekh-pendant-sept-jours|Zimřī]] dies in the twenty-seventh year of [[ʾAsaʾ|ʾĀsāʾ]], and the reign of ʿOmřī is counted from the thirty-first (*1 Kings* 16:15 and 16:23).
 
 ## He buys a mountain
 
-For six years, ʿOmřī reigns at Tiřtsāh. Then he gives himself a new capital.
+For six years, ʿOmřī reigns at [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Then he gives himself a new capital.
 
-He chooses a mountain and buys it from its owner, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], for two *kikkāř* of silver. A *kikkāř* weighs more than thirty kilos. ==He builds a city there and calls it Shoməřōn, after the name of the seller== (*1 Kings* 16:24). The **məlākhīm** of Yisřāʾél will reign there until the end of the country, and that is where he is buried.
+He chooses a mountain and buys it from its owner, [[Shemer-proprietaire-de-la-montagne|Shèmèř]], for two *kikkāř* of silver. A *kikkāř* weighs more than thirty kilos. ==He builds a city there and calls it [[Shomron|Shoməřōn]], after the name of the seller== (*1 Kings* 16:24). The **məlākhīm** of [[Yisraʾel|Yisřāʾél]] will reign there until the end of the country, and that is where he is buried.
 
 ## What the book remembers of him
 
-The book of *Kings* speaks of his might, but tells nothing about it. It sends the reader to another book, now lost. Its judgment fits in one sentence: ʿOmřī did **řaʿ**, what destroys, “*more than all those who were before him*” (*1 Kings* 16:25). He kept the golden calves of Yāřovʿām.
+The book of *Kings* speaks of his might, but tells nothing about it. It sends the reader to another book, now lost. Its judgment fits in one sentence: ʿOmřī did **řaʿ**, what destroys, “*more than all those who were before him*” (*1 Kings* 16:25). He kept the golden calves of [[Yarovʿam|Yāřovʿām]].
 
 His son [[ʾAḥʾav|ʾAḥʾāv]] succeeds him. The text will say the same thing of him, only worse (*1 Kings* 16:30).
 
 ## As far as Yəřūshālayim
 
-His family also enters the house of Dāwid. [[ʿAtalyah|ʿĂthalyāhū]], mother of a **mèlèkh** of Yəhūdāh, is called “*daughter of ʿOmřī*” (*2 Kings* 8:26). Another verse says that her husband had married a daughter of ʾAḥʾāv (*2 Kings* 8:18). So she would be the granddaughter of ʿOmřī: in Hebrew, “daughter” can also mean that.
+His family also enters the house of [[Dawid|Dāwid]]. [[ʿAtalyah|ʿĂthalyāhū]], mother of a **mèlèkh** of [[Yehudah|Yəhūdāh]], is called “*daughter of ʿOmřī*” (*2 Kings* 8:26). Another verse says that her husband had married a daughter of [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 8:18). So she would be the granddaughter of ʿOmřī: in Hebrew, “daughter” can also mean that.
 
-More than a century after his death, people still speak of him. The **nāvīʾ** Mīkhāh blames the people of his time for keeping “*the rules of ʿOmřī*” and doing as the house of ʾAḥʾāv did (*Micah* 6:16).
+More than a century after his death, people still speak of him. The **nāvīʾ** [[Mikhah|Mīkhāh]] blames the people of his time for keeping “*the rules of ʿOmřī*” and doing as the house of [[ʾAḥʾav|ʾAḥʾāv]] did (*Micah* 6:16).
 
 ## See also
 

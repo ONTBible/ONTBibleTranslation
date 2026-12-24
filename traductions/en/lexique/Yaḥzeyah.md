@@ -8,13 +8,13 @@
 - *zuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yaḥzəyāh* / יַחְזְיָה) means “Yāh sees”. Yāh is a short form of **YHWH**.
 
 ## For or against?
 
-It is raining on Yəřūshālayim. The crowd, sitting outside, agrees to send the foreign wives away, but asks for time. Then Yaḥzəyāh, son of [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]], and [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] “*stood over this*” (*Ezra* 10:15).
+It is raining on [[Yerushalayim|Yəřūshālayim]]. The crowd, sitting outside, agrees to send the foreign wives away, but asks for time. Then Yaḥzəyāh, son of [[Tiqwah-pere-de-Yaḥzeyah|Tiqwāh]], and [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] “*stood over this*” (*Ezra* 10:15).
 
 ==The Hebrew can be understood in two ways==: they stood up against the decision, or they took charge of the matter. The little word that opens the sentence, “but”, rather suggests a refusal. The text does not decide.
 

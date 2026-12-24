@@ -9,35 +9,35 @@
 
 ## Seventeen pieces of silver
 
-Yəřūshālayim is under siege. The king has had Yiřməyāhū locked up. A cousin comes to see him, and offers to sell him a field. Yiřməyāhū buys it: he weighs the silver, seventeen pieces, he signs, he calls in witnesses (*Jeremiah* 32:9-10).
+[[Yerushalayim|Yəřūshālayim]] is under siege. The king has had [[Yirmeyahu|Yiřməyāhū]] locked up. A cousin comes to see him, and offers to sell him a field. [[Yirmeyahu|Yiřməyāhū]] buys it: he weighs the silver, seventeen pieces, he signs, he calls in witnesses (*Jeremiah* 32:9-10).
 
 The verb is *qānāh* (קָנָה): ==to acquire, to buy==. It is a market word. You *qānāh* a field, an ox, a clay pot. And even wisdom: “*Acquire* **ḥokhmāh**” (*Proverbs* 4:7).
 
-## A woman's son
+## A mother's word
 
-The first occurrence is in the mouth of a mother. [[Ḥawwah|Ḥawwāh]] has just given birth, and she says: “Qānīthī *an **ʾīsh** with **YHWH***” (*Genesis* 4:1). She names the child [[Qayin]], and the two words sound almost alike.
+The first person in the Bible to use it is a mother. [[Ḥawwah|Ḥawwāh]] has just given birth, and she says: “Qānīthī *an **ʾīsh** with **YHWH***” (*Genesis* 4:1). She names the child [[Qayin]], and the two words sound almost alike.
 
-What exactly is she saying? I have acquired a man. Or else: I have made a man. ==We do not know.== She has just given life, and she says that it was not all by herself.
+What exactly is she saying? I have acquired a man. Or else: I have made a man. ==We do not know.== She has just given life, and she says that she did not do it alone.
 
 ## The *qonéh* of heaven and earth
 
 [[Malki-tsedeq|Malkī-Tsèdèq]] blesses [[ʾAvram|ʾAvřām]] “*by **ʾÉl ʿÈlyōn**,* qonéh *of the **shāmayim** and of the* **ʾèřèts**” (*Genesis* 14:19).
 
-Should we read “the one who possesses”, or “the one who made”? Scholars have been discussing it for a long time.
+Is that “the one who owns”, or “the one who made”? Scholars have been discussing it for a long time.
 
 - Almost everywhere, *qānāh* means to acquire, to possess.
 - But in a few lines of poetry, with God as the subject, it seems to mean ==to create==. “*It is you who* qānāh *my kidneys, you wove me in my mother's womb*” (*Psalms* 139:13). And *Deuteronomy* 32:6 — “*Is he not your father, your* qonéh? *It is he who made you.*”
-- At Ugarit, an old city on the Syrian coast, the neighboring verb *qny* means to create, to produce.
+- At Ugarit, an old city on the Syrian coast, a sister verb, *qny*, means to create, to produce.
 
-The title itself was known to the neighbors. At Karatepe, in the south of Turkey, a leader had a curse carved in Phoenician against anyone who would tear out his gate. It calls on *ʾl qn ʾrṣ*, “==El, who made the earth==”. These are almost the words of [[Malki-tsedeq|Malkī-Tsèdèq]].
+The neighbors knew the title too. At Karatepe, in the south of Turkey, a leader had a curse carved in Phoenician against anyone who would tear out his gate. It calls on *ʾl qn ʾrṣ*, “==El, who made the earth==”. These are almost the words of [[Malki-tsedeq|Malkī-Tsèdèq]].
 
-The ONT keeps both meanings. ==The one who made a thing, and to whom it belongs.==
+Think of a potter who points to a jar on the shelf and says: “That one is mine.” Did she make it, or does she own it? In her workshop, you would not think to ask. The ONT keeps both meanings in the same way. ==The one who made a thing, and whose it is.==
 
 ## The ox knows its own
 
-The book of Isaiah opens almost on this word: “*The ox knows its* qonéh, *and the donkey its master's manger. Yisřāʾél does not know*” (*Isaiah* 1:3).
+The book of Isaiah opens almost on this word: “*The ox knows its* qonéh, *and the donkey its master's manger. [[Yisraʾel|Yisřāʾél]] does not know*” (*Isaiah* 1:3).
 
-The ox has not read the scholars. ==It knows to whom it belongs, and who feeds it.==
+The ox has not read the scholars. ==It knows whose it is, and who feeds it.==
 
 ## See also
 

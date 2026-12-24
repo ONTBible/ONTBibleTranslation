@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾOřèn* / אֹרֶן) es un nombre de árbol, probablemente una especie de pino.
 
@@ -16,7 +16,7 @@
 
 La palabra se lee otra vez en la Biblia, para el árbol mismo. Un hombre quiere madera para fabricarse un dios: «*planta un ʾořèn, y la lluvia lo hace crecer*» (*Isaías* 44:14).
 
-El hombre que lleva este nombre es el tercer hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], en la tribu de Yəhūdāh (*1 Crónicas* 2:25). No se sabe nada de su vida.
+El hombre que lleva este nombre es el tercer hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:25). No se sabe nada de su vida.
 
 ## Ver también
 

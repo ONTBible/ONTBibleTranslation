@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). Se reconoce en él el verbo *shāmaʿ*, oír. El sentido exacto del nombre no es seguro.
 
 ## En medio de un linaje de jefes
 
-Shimʿī es de la tribu de Řəʾūvén. Su bisabuelo [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] abre una lista de ocho hombres, cada uno hijo del anterior. Él es el cuarto (*1 Crónicas* 5:4).
+Shimʿī es de la tribu de [[Reʾuven|Řəʾūvén]]. Su bisabuelo [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] abre una lista de ocho hombres, cada uno hijo del anterior. Él es el cuarto (*1 Crónicas* 5:4).
 
-Su abuelo se llamaba Shəmaʿyāh, «Yāh ha oído». El mismo verbo se encuentra, pues, en los dos nombres, a dos generaciones de distancia. Unos quince Shimʿī más aparecen en la Biblia.
+Su abuelo se llamaba [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], «Yāh ha oído». El mismo verbo se encuentra, pues, en los dos nombres, a dos generaciones de distancia. Unos quince Shimʿī más aparecen en la Biblia.
 
 ## Ver también
 

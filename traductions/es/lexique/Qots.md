@@ -7,13 +7,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Qōts* / קוֹץ). El nombre es una palabra sencilla: «espina».
 
 ## Un hombre sin padre nombrado
 
-El versículo comienza con él, sin presentarlo: «*Y Qōts engendró a ʿĀnūv y a la Tsovévāh*», y luego vienen familias enteras (*1 Crónicas* 4:8). Justo antes se leían los hijos de [[Ḥelʾah|Ḥèlʾāh]]. Qōts es, pues, quizá uno de ellos, cuyo nombre se habría saltado más arriba.
+El versículo comienza con él, sin presentarlo: «*Y Qōts engendró a [[ʿAnuv|ʿĀnūv]] y a la [[Tsovevah|Tsovévāh]]*», y luego vienen familias enteras (*1 Crónicas* 4:8). Justo antes se leían los hijos de [[Ḥelʾah|Ḥèlʾāh]]. Qōts es, pues, quizá uno de ellos, cuyo nombre se habría saltado más arriba.
 
 Justo después viene la historia de [[Yaʿbets|Yaʿbéts]], «*más honrado que sus hermanos*» (*1 Crónicas* 4:9). A esos hermanos no se los nombra. Quizá son los hijos de Qōts.
 

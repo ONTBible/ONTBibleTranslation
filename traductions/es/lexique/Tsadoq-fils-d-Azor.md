@@ -7,13 +7,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Tsādōq* / צָדוֹק | *Sadōk* / Σαδώκ). Es un nombre hebreo pasado a letras griegas. Significa «justo», el que es recto.
 
 ## Un nombre de kohén entre los hijos de Dāwid
 
-El [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] más conocido era el **kohén** de Dāwid: servía en el santuario. Este no es de su familia. *Mateo* lo cuenta entre los descendientes del propio Dāwid, y por tanto en la tribu de Yəhūdāh.
+El [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] más conocido era el **kohén** de [[Dawid|Dāwid]]: servía en el santuario. Este no es de su familia. *Mateo* lo cuenta entre los descendientes del propio [[Dawid|Dāwid]], y por tanto en la tribu de [[Yehudah|Yəhūdāh]].
 
 Es hijo de [[Azor|Azōr]] y padre de [[Akheim]] (*Mateo* 1:14). El texto no dice nada más de él.
 

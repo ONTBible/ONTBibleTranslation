@@ -6,15 +6,15 @@
 
 - *ke*: una *e* brevísima, casi comida.
 
-## El shém
+## El **Shém**
 
 (*Kənānī* / כְּנָנִי). No se sabe con certeza qué significa este nombre. Nadie más lo lleva en la Biblia.
 
 ## La octava voz
 
-A Kənānī se lo nombra una sola vez. Es el último de los ocho Ləwiyyim de pie en los escalones, el día en que el pueblo ayuna (*Nehemías* 9:4). Con [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] en cabeza, gritan «*con voz fuerte hacia **YHWH** su Dios*».
+A Kənānī se lo nombra una sola vez. Es el último de los ocho [[Lewi|Ləwiyyim]] de pie en los escalones, el día en que el pueblo ayuna (*Nehemías* 9:4). Con [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] en cabeza, gritan «*con voz fuerte hacia **YHWH** su Dios*».
 
-En el versículo siguiente, ocho Ləwiyyim llaman a la multitud a levantarse. Cinco nombres son los mismos, tres son nuevos. El de Kənānī ya no está (*Nehemías* 9:5).
+En el versículo siguiente, ocho [[Lewi|Ləwiyyim]] llaman a la multitud a levantarse. Cinco nombres son los mismos, tres son nuevos. El de Kənānī ya no está (*Nehemías* 9:5).
 
 ## Cómo lo sabemos
 

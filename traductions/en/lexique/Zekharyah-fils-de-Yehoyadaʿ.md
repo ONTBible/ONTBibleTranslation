@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==to remember==, and *Yāh*. ==**YHWH** has remembered.== His whole story is held in this verb. ==It is the same **shém**== as that of the **nāvīʾ** of the return, [[Zekharyah-le-naviʾ|Zəkhařyāh, the nāvīʾ]], and of the **kohén** who is the father of Yōḥānān, [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, father of Yōḥānān]].
+(*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==to remember==, and *Yāh*. ==**YHWH** has remembered.== His whole story is held in this verb. ==It is the same **shém**== as that of the **nāvīʾ** of the return, [[Zekharyah-le-naviʾ|Zəkhařyāh, the nāvīʾ]], and of the **kohén** who is the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, father of Yōḥānān]].
 
 ## The son of the man who had saved the king
 
-Zəkhařyāh son of Yəhōyādāʿ, the **kohén**. He lives long before the exile, under king [[Yōʾāsh]] of [[Yehudah|Yəhūdāh]].
+Zəkhařyāh son of [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], the **kohén**. He lives long before the exile, under king [[Yōʾāsh]] of [[Yehudah|Yəhūdāh]].
 
-His father had saved this king. As a child, Yōʾāsh had been hidden for six years in the house of **YHWH**, while the royal descendants were being massacred; then Yəhōyādāʿ had made him king (*2 Kings* 11; *2 Chronicles* 22-23). As long as the old **kohén** lives, the king does what is right (*2 Chronicles* 24:2). After his death, he turns away (*2 Chronicles* 24:15-18).
+His father had saved this king. As a child, [[Yoʾash|Yōʾāsh]] had been hidden for six years in the house of **YHWH**, while the royal descendants were being massacred; then [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] had made him king (*2 Kings* 11; *2 Chronicles* 22-23). As long as the old **kohén** lives, the king does what is right (*2 Chronicles* 24:2). After his death, he turns away (*2 Chronicles* 24:15-18).
 
 ## Clothed with the Řūaḥ
 
@@ -31,11 +31,11 @@ They stone him, on the king's order, ==in the courtyard of the house of **YHWH**
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] names him: ==from the blood of [[Hèvèl]] to the blood of Zəkhařyāh==, killed between the altar and the house (*Luke* 11:51). *Luke* places him among the **nəvīʾīm** whose blood will be required of this generation (*Luke* 11:49-51); the dying man had said: **YHWH** will call to account.
 
-The *bəsōřāh* of [[Mattityahu|Mattithyāhū]] calls him *son of Bèřèkhyāh* — the father of the **nāvīʾ** —, for the murder of the **kohén** (*Matthew* 23:35). ==There are two ways to understand it.== Either two fathers were confused. *Luke* names no father, and the place of the murder is indeed that of *Chronicles*. Or it is another man. Josephus tells that a certain Zacharias, “*son of Baruch*”, was killed in the middle of the temple by the zealots, during the war against Rome.
+The *bəsōřāh* of [[Mattityahu|Mattithyāhū]] calls him *son of [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]* — the father of the **nāvīʾ** —, for the murder of the **kohén** (*Matthew* 23:35). ==There are two ways to understand it.== Either two fathers were confused. *Luke* names no father, and the place of the murder is indeed that of *Chronicles*. Or it is another man. Josephus tells that a certain Zacharias, “*son of Baruch*”, was killed in the middle of the temple by the zealots, during the war against Rome.
 
 ## The blood that boils
 
-The Talmud kept the memory of this blood (*Gittin* 57b). When the commander of the guards of Bāvèl enters the house, he sees ==blood boiling on the ground==. In the end they admit it to him: “*there was among us a* **nāvīʾ** *who rebuked us; we rose up against him, and we killed him*”. So this story too holds him to be a **nāvīʾ**, and it shows what “to call to account” means: the blood does not rest.
+The Talmud kept the memory of this blood (*Gittin* 57b). When the commander of the guards of [[Bavel|Bāvèl]] enters the house, he sees ==blood boiling on the ground==. In the end they admit it to him: “*there was among us a* **nāvīʾ** *who rebuked us; we rose up against him, and we killed him*”. So this story too holds him to be a **nāvīʾ**, and it shows what “to call to account” means: the blood does not rest.
 
 ## See also
 

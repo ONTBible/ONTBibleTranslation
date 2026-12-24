@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). The name means “*Yāh* has helped”. *Yāh* is a short form of **YHWH**.
 
 ## A verse of three words
 
-In Hebrew, his verse fits into three words: “*And the sons of ʾÉthān: ʿĂzařyāh*” (*1 Chronicles* 2:8). The text writes “the sons”, in the plural, and gives only one.
+In Hebrew, his verse fits into three words: “*And the sons of [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]: ʿĂzařyāh*” (*1 Chronicles* 2:8). The text writes “the sons”, in the plural, and gives only one.
 
-He is a great-grandson of Yəhūdāh, through [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] and Zèřaḥ. The verse before speaks of a much better-known relative, ʿĀkhāř, who took forbidden goods for himself. About ʿĂzařyāh, no story. The list moves on at once to the sons of Ḥètsřōn, the branch from which Dāwid will come.
+He is a great-grandson of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], through [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] and [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. The verse before speaks of a much better-known relative, [[ʿAkhan|ʿĀkhāř]], who took forbidden goods for himself. About ʿĂzařyāh, no story. The list moves on at once to the sons of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], the branch from which [[Dawid|Dāwid]] will come.
 
 ## See also
 

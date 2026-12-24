@@ -10,21 +10,21 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה). El nombre significa «llama de Yāh», o bien «mi luz es Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El dibujo de un altar
 
-ʾŪřiyyāh es **kohén** en Yəřūshālayim. Su **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], ha ido a Dammèsèq a saludar a [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], el vencedor de la ciudad. Allí ve un altar que le gusta. Envía su modelo a ʾŪřiyyāh, con todas las medidas.
+ʾŪřiyyāh es **kohén** en [[Yerushalayim|Yəřūshālayim]]. Su **mèlèkh**, [[ʾAḥaz|ʾĀḥāz]], ha ido a [[Dammeseq|Dammèsèq]] a saludar a [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], el vencedor de la ciudad. Allí ve un altar que le gusta. Envía su modelo a ʾŪřiyyāh, con todas las medidas.
 
-==Cuando ʾĀḥāz vuelve, el altar ya está construido== (*2 Reyes* 16:11). Sube a él y ofrece él mismo sus ofrendas. El antiguo altar de bronce queda apartado a un lado, al septentrión del nuevo.
+==Cuando [[ʾAḥaz|ʾĀḥāz]] vuelve, el altar ya está construido== (*2 Reyes* 16:11). Sube a él y ofrece él mismo sus ofrendas. El antiguo altar de bronce queda apartado a un lado, al septentrión del nuevo.
 
-ʾĀḥāz ordena después quemarlo todo en adelante sobre el altar grande. «*Y ʾŪřiyyāh el **kohén** hizo todo lo que el **mèlèkh** ʾĀḥāz había ordenado*» (*2 Reyes* 16:16). El texto no dice lo que él pensaba.
+[[ʾAḥaz|ʾĀḥāz]] ordena después quemarlo todo en adelante sobre el altar grande. «*Y ʾŪřiyyāh el **kohén** hizo todo lo que el **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] había ordenado*» (*2 Reyes* 16:16). El texto no dice lo que él pensaba.
 
 ## Un testigo seguro
 
-En la misma época, Yəshaʿyāhū, el **nāvīʾ**, debe escribir en una gran tablilla un nombre extraño, *Mahéř Shālāl Ḥāsh Baz*, «rápido al botín, deprisa al saqueo». Necesita dos testigos dignos de confianza. Toma a ʾŪřiyyāh el **kohén** y a [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Isaías* 8:2).
+En la misma época, [[Yeshaʿyahu|Yəshaʿyāhū]], el **nāvīʾ**, debe escribir en una gran tablilla un nombre extraño, [[Maher-Shalal-Ḥash-Baz|Mahéř Shālāl Ḥāsh Baz]], «rápido al botín, deprisa al saqueo». Necesita dos testigos dignos de confianza. Toma a ʾŪřiyyāh el **kohén** y a [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]] (*Isaías* 8:2).
 
 Es muy probablemente el mismo hombre: el mismo nombre, el mismo cargo, el mismo reinado.
 

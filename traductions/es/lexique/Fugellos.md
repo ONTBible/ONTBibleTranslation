@@ -8,15 +8,15 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Fugellos* / Φύγελλος). No se sabe bien qué significa este nombre. Se parece al verbo griego que significa «huir».
 
 ## Nombrado por su ausencia
 
-Fugellos es un hombre de Asia, la región de Efesos. Todo lo que se sabe de él cabe en una frase: con [[Hermogenes|Hermogenēs]], se apartó de Shāʾūl prisionero (*2 Timoteo* 1:15).
+Fugellos es un hombre de [[Asia]], la región de [[Efesos]]. Todo lo que se sabe de él cabe en una frase: con [[Hermogenes|Hermogenēs]], se apartó de [[Shaʾul-de-Tarsos|Shāʾūl]] prisionero (*2 Timoteo* 1:15).
 
-Shāʾūl no dice que haya dejado de estar unido a Yéshūaʿ. Dice: «*Se apartaron de mí.*» El versículo siguiente muestra lo contrario: Onēsiforos, en cambio, no se avergonzó de las cadenas.
+[[Shaʾul-de-Tarsos|Shāʾūl]] no dice que haya dejado de estar unido a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Dice: «*Se apartaron de mí.*» El versículo siguiente nombra a un hombre que hizo lo contrario: [[Onesiforos|Onēsiforos]] no se avergonzó de las cadenas de [[Shaʾul-de-Tarsos|Shāʾūl]].
 
 ## Cómo lo sabemos
 

@@ -7,13 +7,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Yōʾāḥ* / יוֹאָח) significa «**YHWH** es hermano».
 
 ## La rama de Géřəshōn
 
-Los Ləwiyyim se dividen en tres grandes ramas: Qəhāth, Məřāřī y Géřəshōn. Cada una envía a dos hombres para limpiar el Templo. Por Géřəshōn, el primero es Yōʾāḥ, hijo de [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]] (*2 Crónicas* 29:12). El otro es [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]], cuyo padre se llama también [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. ¿Es ʿÉdèn hijo de este, o de un hombre del mismo nombre? El versículo deja abiertas las dos posibilidades.
+Los [[Lewi|Ləwiyyim]] se dividen en tres grandes ramas: [[Qehat|Qəhāth]], [[Merari|Məřāřī]] y [[Gereshon|Géřəshōn]]. Cada una envía a dos hombres para limpiar el Templo. Por [[Gereshon|Géřəshōn]], el primero es Yōʾāḥ, hijo de [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]] (*2 Crónicas* 29:12). El otro es [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]], cuyo padre se llama también [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. ¿Es [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]] hijo de este, o de un hombre del mismo nombre? El versículo deja abiertas las dos posibilidades.
 
 ## Ver también
 

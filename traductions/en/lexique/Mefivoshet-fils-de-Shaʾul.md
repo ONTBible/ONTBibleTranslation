@@ -9,15 +9,15 @@
 - *sh*: as in “ship”.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Məfivoshèth* / מְפִבֹשֶׁת). We do not know for certain what this name means.
 
 ## Handed over with his brother
 
-After three years of hunger, the people of Givʿōn demand seven men from the house of [[Shaʾul-fils-de-Qish|Shāʾūl]], who had wanted to wipe them out. [[Dawid|Dāwid]] hands over to them the two sons that [[Ritspah|Řitspāh]] had had by Shāʾūl: [[ʾArmoni|ʾAřmonī]] and Məfivoshèth (*2 Samuel* 21:8). They are killed on the mountain, and their mother guards the bodies.
+After three years of hunger, the people of [[Givʿon|Givʿōn]] demand seven men from the house of [[Shaʾul-fils-de-Qish|Shāʾūl]], who had wanted to wipe them out. [[Dawid|Dāwid]] hands over to them the two sons that [[Ritspah|Řitspāh]] had had by [[Shaʾul-fils-de-Qish|Shāʾūl]]: [[ʾArmoni|ʾAřmonī]] and Məfivoshèth (*2 Samuel* 21:8). They are killed on the mountain, and their mother guards the bodies.
 
-In the verse before, Dāwid spared [[Mefivoshet|another Məfivoshèth]], son of [[Yehonatan|Yəhōnāthān]], because of an oath. The uncle and the nephew bore the same name. One dies, the other is saved.
+In the verse before, [[Dawid|Dāwid]] spared [[Mefivoshet|another Məfivoshèth]], son of [[Yehonatan|Yəhōnāthān]], because of an oath. The uncle and the nephew bore the same name. One dies, the other is saved.
 
 ## See also
 

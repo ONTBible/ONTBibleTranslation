@@ -1,0 +1,45 @@
+# Midyān
+
+## 读音
+
+*mid-YAN*——重音在 *YAN*。
+
+- *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
+
+## **Shém**（名字）
+
+（*Midyān* / מִדְיָן）。我们不知道这个名字是什么意思。
+
+## 被打发往东方去
+
+[[ʾAvraham|ʾAvřāhām]] 和 [[Qeturah|Qətūřāh]] 有六个儿子，Midyān 是第四个（*创世记* 25:2）。他自己后来有五个儿子，个个都写了名字（*创世记* 25:4）。在名单里，他的兄弟没有一个有这么多儿子。
+
+他没有留在继承人 [[Yitsḥaq|Yitsḥāq]] 身边。父亲给妾生的儿子们送了礼物，打发他们“*往东方之地*”去（*创世记* 25:6）。
+
+## 一个民族，一片土地
+
+关于他这个人，圣经没有讲什么故事。他的名字却经常出现：那是阿拉伯地区一个民族的名字，也是他们所住的地方的名字。
+
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] 在坑底的时候，路过的有 Midyān 的商人（*创世记* 37:28）。后来 [[Mosheh|Moshèh]] 躲避 [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]，在“*Midyān 地*”一口井旁边停下（*出埃及记* 2:15）。那地方的 **kohén** 有七个女儿，其中一个成了 [[Mosheh|Moshèh]] 的 **ʾishshāh**。
+
+到了 [[Gidʿon|Gidʿōn]] 的时代，就是这个民族，田里刚撒完种，就上来攻打 [[Yisraʾel|Yisřāʾél]]（*士师记* 6:3）。==照名单说，这些人都出自 [[ʾAvraham|ʾAvřāhām]] 的一个儿子。==
+
+## 另见
+
+父母：父亲 [[ʾAvraham|ʾAvřāhām]]，母亲 [[Qeturah|Qətūřāh]]。
+
+兄弟：[[Yishmaʿeʾl|Yishmāʿéʾl]]、[[Yitsḥaq|Yitsḥāq]]、[[Zimran|Zimřān]]、[[Yoqshan|Yoqshān]]、[[Medan|Mədān]]、[[Yishbaq|Yishbāq]] 和 [[Shuaḥ|Shūaḥ]]。
+
+儿女：[[ʿEfah-fils-de-Midyan|ʿÉfāh]]、[[ʿEfer-fils-de-Midyan|ʿÉfèř]]、[[Ḥanokh-fils-de-Midyan|Ḥănokh]]、[[ʾAvidaʿ|ʾĂvīdāʿ]] 和 [[ʾEldaʿah|ʾÈldāʿāh]]。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现四次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מִדְיָן 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 4080。
+
+## Source
+
+— · מִדְיָן
+
+编号 4080 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。

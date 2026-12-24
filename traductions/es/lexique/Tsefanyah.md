@@ -9,15 +9,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) y *Yāh*. *Tsāfan* es ==esconder lo que se quiere guardar==: poner en reserva, poner a salvo. La madre de [[Moshèh]] *tsāfan* a su hijo tres meses para librarlo de la muerte (*Éxodo* 2:2). Y el salmo dice: «*en mi* **lév** *he guardado tu palabra en reserva*» (*Salmos* 119:11). El nombre dice, pues, ==**YHWH** ha puesto a salvo==.
+(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) y *Yāh*. *Tsāfan* es ==esconder lo que se quiere guardar==, ponerlo a salvo. La madre de [[Moshèh]] *tsāfan* a su hijo tres meses para librarlo de la muerte (*Éxodo* 2:2). Y el salmo dice: «*en mi* **lév** *he puesto tu palabra a salvo*» (*Salmos* 119:11). El nombre dice, pues, ==**YHWH** ha puesto a salvo==.
 
-Los diccionarios ponen bajo la misma raíz *tsāfōn*, el septentrión, quizá ==el lado escondido==, el lado oscuro. El mismo nombre se ha encontrado en antiguos sellos hebreos, y el fenicio tiene uno igual, con [[Baʿal]] en lugar de *Yāh*: «Baʿal ha puesto a salvo».
+Los diccionarios ponen bajo la misma raíz *tsāfōn*, el septentrión, quizá ==el lado escondido==, el lado oscuro. El mismo nombre se ha encontrado en antiguos sellos hebreos, y el fenicio tiene uno igual, con [[Baʿal]] en lugar de *Yāh*: «[[Baʿal]] ha puesto a salvo».
 
 ## Lo que el corpus hace con él
 
-Habla ==en tiempos del rey [[Yoʾshiyyāhū]]==, y es, de todos los **nəvīʾīm** que tienen un libro, aquel cuyo primer versículo da ==la genealogía más larga== — cuatro generaciones: hijo de Kūshī, hijo de Gədalyāh, hijo de ʾĂmařyāh, hijo de Ḥizqiyyāh (*Sofonías* 1:1). Ese último nombre es el de un rey. ==El texto no dice que sea él.== Que la genealogía suba tan alto lo hace pensar, porque las demás se detienen en el padre, o en el abuelo. En contra hay un silencio: el mismo versículo escribe «*rey de Yəhūdāh*» para [[Yoʾshiyyāhū]], y nada para Ḥizqiyyāh.
+Habla ==en tiempos del rey [[Yoʾshiyyāhū]]==, y es, de todos los **nəvīʾīm** que tienen un libro, aquel cuyo primer versículo da ==la genealogía más larga== — cuatro generaciones: hijo de [[Kushi-fils-de-Gedalyah|Kūshī]], hijo de [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], hijo de [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], hijo de [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Sofonías* 1:1). Ese último nombre es el de un rey. ==El texto no dice que sea él.== Que la genealogía suba tan alto lo hace pensar, porque las demás se detienen en el padre, o en el abuelo. En contra hay un silencio: el mismo versículo escribe «*rey de [[Yehudah|Yəhūdāh]]*» para [[Yoʾshiyyāhū]], y nada para [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]].
 
 ### El día de YHWH
 
@@ -39,7 +39,7 @@ El libro termina con **YHWH** que canta. «**YHWH** *tu* **ʾĔlohīm** *está e
 
 ## Otro que lo lleva
 
-Tsəfanyāh, hijo de Maʿăséyāh, ==el segundo **kohén**== bajo el rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Por medio de él el rey consulta a [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 21:1; 37:3), y es él quien le lee a [[Yirmeyahu|Yiřməyāhū]] la carta escrita contra él desde [[Bāvèl]] (*Jeremías* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] manda matarlo en Řivlāh, después de la caída (*Jeremías* 52:24-27). ==Otro hombre, bajo el último rey de Yəřūshālayim.==
+[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], hijo de [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]], ==el segundo **kohén**== bajo el rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Por medio de él el rey consulta a [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 21:1; 37:3), y es él quien le lee a [[Yirmeyahu|Yiřməyāhū]] la carta escrita contra él desde [[Bāvèl]] (*Jeremías* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] manda matarlo en [[Rivlah|Řivlāh]], después de la caída (*Jeremías* 52:24-27). ==Otro hombre, bajo el último rey de [[Yerushalayim|Yəřūshālayim]].==
 
 ## El libro que lleva su nombre
 

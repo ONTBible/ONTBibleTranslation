@@ -9,7 +9,7 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallum* / שַׁלֻּם). We do not know exactly what this name means. It resembles a Hebrew verb that means “to give back, to pay what one owes”.
 
@@ -17,7 +17,7 @@
 
 Shallum has an office: he is “*keeper of the clothes*” (*2 Kings* 22:14). Are these the garments of the **mèlèkh**, or those of the **kohănīm** who serve at the temple? The text does not say.
 
-He lives in Yəřūshālayim, in the second quarter, with his **ʾishshāh** [[Ḥuldah|Ḥuldāh]]. On the day when five high-ranking men come to their house on behalf of the king, she is the one they want to hear. The story does not show Shallum. *2 Chronicles* 34:22 repeats his office and his family.
+He lives in [[Yerushalayim|Yəřūshālayim]], in the second quarter, with his **ʾishshāh** [[Ḥuldah|Ḥuldāh]]. On the day when five high-ranking men come to their house on behalf of the king, she is the one they want to hear. The story does not show Shallum. *2 Chronicles* 34:22 repeats his office and his family.
 
 ## See also
 

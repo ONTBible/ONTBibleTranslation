@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Bāřīaḥ* / בָּרִיחַ). The name is the same as the Hebrew word for “the one who flees”.
 
 ## A word also used of the serpent
 
-Elsewhere, *bāřīaḥ* describes a serpent, the “*fleeing serpent*” that the hand of God has pierced (*Job* 26:13). Why give this name to a child? The text does not explain. Bāřīaḥ is the third named son of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], in the house of Dāwid, several generations after the return from Bāvèl (*1 Chronicles* 3:22). The list gives him no child: it continues with his brother [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
+Elsewhere, *bāřīaḥ* describes a serpent, the “*fleeing serpent*” that the hand of God has pierced (*Job* 26:13). Why give this name to a child? The text does not explain. Bāřīaḥ is the third named son of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], in the house of [[Dawid|Dāwid]], several generations after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 3:22). The list gives him no child: it continues with his brother [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]].
 
 ## See also
 

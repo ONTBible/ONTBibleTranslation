@@ -6,7 +6,7 @@
 
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Shélèsh* / שֵׁלֶשׁ). The name is linked to *shālosh*, the number three.
 
@@ -14,7 +14,7 @@
 
 Shélèsh has a name that recalls the number three, and he is the third of the four sons of [[Ḥotam-fils-de-Ḥever|Ḥōthām]] (*1 Chronicles* 7:35). It may be by chance. The book makes no remark about it.
 
-In the same family of ʾĀshéř, a son of his brother [[Tsofaḥ|Tsōfaḥ]] is called Shilshāh. This name comes from the same word (*1 Chronicles* 7:37).
+In the same family of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], a son of his brother [[Tsofaḥ|Tsōfaḥ]] is called [[Shilshah|Shilshāh]]. This name comes from the same word (*1 Chronicles* 7:37).
 
 ## See also
 

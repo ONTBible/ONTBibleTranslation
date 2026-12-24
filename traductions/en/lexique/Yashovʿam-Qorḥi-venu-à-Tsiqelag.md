@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yāshovʿām* / יָשׇׁבְעָם) may mean “the people will return”. We recognize in it the word *ʿam*, “people”.
 
 ## A hero's name
 
-One chapter earlier, the list of Dāwid's men opened with a [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] who swung his spear against three hundred enemies. This one closes a group of five Qořḥīm (*1 Chronicles* 12:7 (12:6)).
+One chapter earlier, the list of [[Dawid|Dāwid]]'s men opened with a [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] who swung his spear against three hundred enemies. This one closes a group of five [[Qoraḥ|Qořḥīm]] (*1 Chronicles* 12:7 (12:6)).
 
-Could it be the same man? The other is the son of Zavdīʾél, from the tribe of Yəhūdāh. This one is counted with [[Yoʿezer|Yōʿèzèř]] and the people who came from Binyāmin. So they are held to be two persons.
+Could it be the same man? The other is the son of [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]], from the tribe of [[Yehudah|Yəhūdāh]]. This one is counted with [[Yoʿezer|Yōʿèzèř]] and the people who came from [[Binyamin|Binyāmin]]. So they are held to be two persons.
 
 ## The same name
 

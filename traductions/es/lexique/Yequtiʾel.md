@@ -10,13 +10,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəqūthīʾél* / יְקוּתִיאֵל). El nombre termina en **ʾÉl**, Dios. No se conoce el sentido del comienzo.
 
 ## El padre de Zānōaḥ
 
-Yəqūthīʾél es el tercer hijo de [[Yehudiyyah|la Yəhudiyyāh]] y de [[Mered|Mèřèd]]. Es «*padre de Zānōaḥ*» (*1 Crónicas* 4:18). Yəhūdāh tiene dos ciudades de ese nombre, una en las colinas bajas, la otra en las montañas (*Josué* 15:34 y 15:56). No se sabe de cuál se trata. Mucho más tarde, unos habitantes de Zānōaḥ ayudan a levantar de nuevo la muralla de Yəřūshālayim (*Nehemías* 3:13).
+Yəqūthīʾél es el tercer hijo de [[Yehudiyyah|la Yəhudiyyāh]] y de [[Mered|Mèřèd]]. Es «*padre de [[Zanoaḥ|Zānōaḥ]]*» (*1 Crónicas* 4:18). [[Yehudah|Yəhūdāh]] tiene dos ciudades de ese nombre, una en las colinas bajas, la otra en las montañas (*Josué* 15:34 y 15:56). No se sabe de cuál se trata. Mucho más tarde, unos habitantes de [[Zanoaḥ|Zānōaḥ]] ayudan a levantar de nuevo la muralla de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:13).
 
 ## Ver también
 

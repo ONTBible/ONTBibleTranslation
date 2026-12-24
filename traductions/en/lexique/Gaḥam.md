@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Gaḥam* / גַּחַם). We do not know what this name means. Some have looked in it for the word “flame”, without certainty.
 

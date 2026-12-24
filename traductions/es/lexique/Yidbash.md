@@ -6,13 +6,13 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yidbāsh* / יִדְבָּשׁ). El nombre viene quizá de *dəvash*, la miel.
 
 ## Un hermano de ʿÉtām
 
-Yidbāsh es el tercero de tres hermanos, con [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] y [[Yishmaʾ|Yishmāʾ]] (*1 Crónicas* 4:3). El principio del versículo es oscuro. Dice palabra por palabra: «*y estos, el padre de ʿÉtām*». Se entiende que los tres son hijos del hombre que fundó ʿÉtām, o que la fundaron juntos. ʿÉtām es una ciudad de Yəhūdāh. Más tarde, el rey Řəḥavʿām la rodeó de muros (*2 Crónicas* 11:6).
+Yidbāsh es el tercero de tres hermanos, con [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] y [[Yishmaʾ|Yishmāʾ]] (*1 Crónicas* 4:3). El principio del versículo es oscuro. Dice palabra por palabra: «*y estos, el padre de [[ʿEtam|ʿÉtām]]*». Se entiende que los tres son hijos del hombre que fundó [[ʿEtam|ʿÉtām]], o que la fundaron juntos. [[ʿEtam|ʿÉtām]] es una ciudad de [[Yehudah|Yəhūdāh]]. Más tarde, el rey [[Reḥavʿam|Řəḥavʿām]] la rodeó de muros (*2 Crónicas* 11:6).
 
 ## Ver también
 

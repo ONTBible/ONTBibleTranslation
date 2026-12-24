@@ -10,15 +10,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
-(*Bath* / בַּת). Esta palabra significa «hija». La Biblia no ha conservado el nombre de esta mujer: la llama solamente «*la hija de Shūaʿ*» (*Génesis* 38:12).
+(*Bath* / בַּת). Esta palabra significa «hija». La Biblia no ha conservado el nombre de esta mujer: la llama solamente «*la hija de [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]]*» (*Génesis* 38:12).
 
 ## La ʾishshāh de Yəhūdāh
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] se ha alejado de sus hermanos. Ve a la hija de un hombre de Kənaʿan, [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]], y la toma por **ʾishshāh** (*Génesis* 38:2).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] se ha alejado de sus hermanos. Ve a la hija de un hombre de [[Kenaʿan|Kənaʿan]], [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]], y la toma por **ʾishshāh** (*Génesis* 38:2).
 
-Ella le da tres hijos. El padre pone nombre al primogénito; es ella quien da nombre a los dos siguientes (*Génesis* 38:4-5). Ve morir a sus dos primeros hijos varones, y muere a su vez muchos días después. Yəhūdāh pasa su duelo, y luego sube al esquileo de sus ovejas (*Génesis* 38:12). *1 Crónicas* 2:3 recuerda que ella era de Kənaʿan.
+Ella le da tres hijos. El padre pone nombre al primogénito; es ella quien da nombre a los dos siguientes (*Génesis* 38:4-5). Ve morir a sus dos primeros hijos varones, y muere a su vez muchos días después. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] pasa su duelo, y luego sube al esquileo de sus ovejas (*Génesis* 38:12). *1 Crónicas* 2:3 recuerda que ella era de [[Kenaʿan|Kənaʿan]].
 
 ## Ver también
 

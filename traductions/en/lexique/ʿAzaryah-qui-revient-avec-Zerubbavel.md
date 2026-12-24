@@ -8,23 +8,23 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה) means “**YHWH** has helped”. Yāh, at the end, is a short form of **YHWH**.
 
 ## One of the twelve names at the head of the list
 
-Nəḥèmyāh, the governor, finds an old list. It is the list of the families who were the first to come up from Bāvèl. It begins with twelve men, with [[Zerubbavel|Zəřubbāvèl]] in first place. ʿĂzařyāh is the fourth (*Nehemiah* 7:7).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the governor, finds an old list. It is the list of the families who were the first to come up from [[Bavel|Bāvèl]]. It begins with twelve men, with [[Zerubbavel|Zəřubbāvèl]] in first place. ʿĂzařyāh is the fourth (*Nehemiah* 7:7).
 
 The book of *Ezra* gives the same list. But in place of this name, it writes [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] (*Ezra* 2:2). The text does not explain the difference.
 
 ## A seal, then a walk on the wall
 
-The name comes back twice in the time of Nəḥèmyāh. An ʿĂzařyāh, a **kohén**, puts his seal on the written pledge of the people. He is named between Səřāyāh and [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Nehemiah* 10:3 (10:2)).
+The name comes back twice in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. An ʿĂzařyāh, a **kohén**, puts his seal on the written pledge of the people. He is named between [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] and [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Nehemiah* 10:3 (10:2)).
 
 An ʿĂzařyāh also walks in the celebration of the finished wall. Two great choirs share the way around the city, on the wall itself. He is in the first, with [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] and [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] (*Nehemiah* 12:33).
 
-Is it always the same man? It is uncertain. Between the first return and Nəḥèmyāh, many years went by. The name is perhaps that of a family, passed from grandfather to grandson.
+Is it always the same man? It is uncertain. Between the first return and [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], many years went by. The name is perhaps that of a family, passed from grandfather to grandson.
 
 ## The same name
 

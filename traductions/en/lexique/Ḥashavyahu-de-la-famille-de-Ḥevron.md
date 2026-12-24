@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) means “Yāhū has taken into account”. *Yāhū* is a short form of **YHWH**.
 
 ## One thousand seven hundred men
 
-Not all the people of Léwī work in the sanctuary. Ḥăshavyāhū, of the family of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], is at the head of 1,700 men of worth. With them, he watches over the land of Yisřāʾél to the west of the river Yařdén. There they take care of two things at once: “*all the work of **YHWH** and the service of the **mèlèkh***” (*1 Chronicles* 26:30). On the other side of the river, the same task falls to [[Yeriyyah|Yəřiyyāh]].
+Not all the people of [[Lewi|Léwī]] work in the sanctuary. Ḥăshavyāhū, of the family of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], is at the head of 1,700 men of worth. With them, he watches over the land of [[Yisraʾel|Yisřāʾél]] to the west of the river [[Yarden|Yařdén]]. There they take care of two things at once: “*all the work of **YHWH** and the service of the **mèlèkh***” (*1 Chronicles* 26:30). On the other side of the river, the same task falls to [[Yeriyyah|Yəřiyyāh]].
 
 ## The same name
 

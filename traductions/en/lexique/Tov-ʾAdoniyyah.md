@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tōv ʾĂdoniyyāh* / טוֹב אֲדֹנִיָּה) means “he is good, my Lord **YHWH**”. It is a name in two words, which is rare.
 
 ## Two neighbors in a single name
 
-He is the last of the nine Ləwiyyim whom the **mèlèkh** Yəhōshāfāt sends to teach in Yəhūdāh (*2 Chronicles* 17:8). Just before him, the list gives [[ʾAdoniyyahu-de-la-tribu-de-Lewi|ʾĂdoniyyāhū]], then [[Toviyyahu|Tōviyyāhū]]. His own name looks like the other two joined end to end.
+He is the last of the nine [[Lewi|Ləwiyyim]] whom the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sends to teach in [[Yehudah|Yəhūdāh]] (*2 Chronicles* 17:8). Just before him, the list gives [[ʾAdoniyyahu-de-la-tribu-de-Lewi|ʾĂdoniyyāhū]], then [[Toviyyahu|Tōviyyāhū]]. His own name looks like the other two joined end to end.
 
 Some therefore wonder whether a copyist did not write the same names twice. The text we have does count one more man, and nothing further can be said about it.
 

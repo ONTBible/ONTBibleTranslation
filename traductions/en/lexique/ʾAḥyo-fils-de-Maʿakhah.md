@@ -7,19 +7,19 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾAḥyō* / אַחְיוֹ). The name comes from the word *ʾāḥ*, “brother”. It means “brotherly”.
 
 ## A name, or “his brothers”?
 
-ʾAḥyō is named between [[Gedor|Gədōř]] and [[Zekher|Zèkhèř]], in the family of Givʿōn (*1 Chronicles* 8:31 and 9:37). Without the vowel points, the same letters can be read “his brother”. So a reader of long ago could hesitate. The scribes who wrote down the vowels understood a man's name, in both passages.
+ʾAḥyō is named between [[Gedor|Gədōř]] and [[Zekher|Zèkhèř]], in the family of [[Givʿon|Givʿōn]] (*1 Chronicles* 8:31 and 9:37). Without the vowel points, the same letters can be read “his brother”. So a reader of long ago could hesitate. The scribes who wrote down the vowels understood a man's name, in both passages.
 
 His mother is [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]. We know nothing of his life.
 
 ## See also
 
-Parents: [[ʾAviʾel|ʾĂvīʾél]], the father, and [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], the mother.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[Zekher|Zèkhèř]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

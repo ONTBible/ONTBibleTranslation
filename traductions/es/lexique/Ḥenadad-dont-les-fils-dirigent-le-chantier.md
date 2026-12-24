@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Ḥénādād* / חֵנָדָד) significa «favor de Hădad». Hădad es el nombre de un dios de los pueblos vecinos.
 
 ## Unos Ləwiyyim de nombre sorprendente
 
-El segundo año después de la vuelta de Bāvèl se empieza a reedificar la casa de Dios. Unos Ləwiyyim, que ayudan en el servicio del santuario, vigilan a los obreros. Los hijos de Ḥénādād están entre ellos, con [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] y Qadmīʾél (*Esdras* 3:9). ==Su antepasado llevaba el nombre de un dios extranjero, y ellos trabajan en el templo de **YHWH**.== Más tarde, Binnūy, «*de los hijos de Ḥénādād*», firma el compromiso del pueblo (*Nehemías* 10:10 (10:9)).
+El segundo año después de la vuelta de [[Bavel|Bāvèl]] se empieza a reedificar la casa de Dios. Unos [[Lewi|Ləwiyyim]], que ayudan en el servicio del santuario, vigilan a los obreros. Los hijos de Ḥénādād están entre ellos, con [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] y [[Qadmiʾel|Qadmīʾél]] (*Esdras* 3:9). ==Su antepasado llevaba el nombre de un dios extranjero, y ellos trabajan en el templo de **YHWH**.== Más tarde, [[Binnuy-fils-de-Ḥenadad|Binnūy]], «*de los hijos de Ḥénādād*», firma el compromiso del pueblo (*Nehemías* 10:10 (10:9)).
 
 ## El mismo nombre
 

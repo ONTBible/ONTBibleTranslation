@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Mivḥāř* / מִבְחָר) significa «lo escogido», lo mejor que se tiene.
 
 ## Lo que se elige primero
 
-Cuando ʾAvřāhām busca una tumba para Sāřāh, sus vecinos le ofrecen «*la mejor de nuestras tumbas*» (*Génesis* 23:6). La palabra hebrea es *mivḥař*. Un padre dio esa palabra como nombre a su hijo.
+Cuando [[ʾAvraham|ʾAvřāhām]] busca una tumba para [[Sarah|Sāřāh]], sus vecinos le ofrecen «*la mejor de nuestras tumbas*» (*Génesis* 23:6). La palabra hebrea es *mivḥař*. Un padre dio esa palabra como nombre a su hijo.
 
-Mivḥāř es uno de los hombres fuertes de Dāwid. Es «*hijo de [[Hagri|Hagřī]]*» (*1 Crónicas* 11:38), un nombre que lleva también un pueblo del oriente. *2 Samuel* 23:36 no tiene este nombre. En su lugar se lee «*Bānī el Gādī*».
+Mivḥāř es uno de los hombres fuertes de [[Dawid|Dāwid]]. Es «*hijo de [[Hagri|Hagřī]]*» (*1 Crónicas* 11:38), un nombre que lleva también un pueblo del oriente. *2 Samuel* 23:36 no tiene este nombre. En su lugar se lee «[[Bani-le-Gadi|Bānī]] *el [[Gad-fils-de-Yaʿaqov|Gādī]]*».
 
 ## Ver también
 

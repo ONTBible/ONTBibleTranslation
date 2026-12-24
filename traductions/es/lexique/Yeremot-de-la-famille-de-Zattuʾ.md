@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת): no se sabe qué significa este nombre.
 
 ## Una regla ya conocida
 
-Su nombre es el cuarto de la familia de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], en la lista de los hombres casados con extranjeras (*Esdras* 10:27). La regla era conocida: «*a sus hijas, no las den a los hijos de ellos, y a las hijas de ellos, no las tomen para los hijos de ustedes*» (*Esdras* 9:12). ʿÈzřāʾ la repite al orar, de rodillas, con la ropa rasgada. Es después de esa oración cuando empieza la investigación. De este hombre, no se sabe nada más.
+Su nombre es el cuarto de la familia de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], en la lista de los hombres casados con extranjeras (*Esdras* 10:27). La regla era conocida: «*a sus hijas, no las den a los hijos de ellos, y a las hijas de ellos, no las tomen para los hijos de ustedes*» (*Esdras* 9:12). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] la repite al orar, de rodillas, con la ropa rasgada. Es después de esa oración cuando empieza la investigación. De este hombre, no se sabe nada más.
 
 ## El mismo nombre
 

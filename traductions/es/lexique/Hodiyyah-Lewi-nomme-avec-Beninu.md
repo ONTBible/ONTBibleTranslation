@@ -7,13 +7,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Hōdiyyāh* / הוֹדִיָּה) significa «mi esplendor es Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Tres Hōdiyyāh bajo el mismo sello
 
-El compromiso escrito del pueblo lleva tres veces este nombre. [[Hodiyyah-qui-explique-la-torah|El primero]] es un hombre de Léwī que había explicado la *tōřāh* a la multitud (*Nehemías* 10:11 (10:10)). Este es también un hombre de Léwī, el decimoquinto de diecisiete (*Nehemías* 10:14 (10:13)). [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|El tercero]] es un jefe del pueblo (*Nehemías* 10:19 (10:18)).
+El compromiso escrito del pueblo lleva tres veces este nombre. [[Hodiyyah-qui-explique-la-torah|El primero]] es un hombre de [[Lewi|Léwī]] que había explicado la *tōřāh* a la multitud (*Nehemías* 10:11 (10:10)). Este es también un hombre de [[Lewi|Léwī]], el decimoquinto de diecisiete (*Nehemías* 10:14 (10:13)). [[Hodiyyah-chef-du-peuple-sous-Neḥemyah|El tercero]] es un jefe del pueblo (*Nehemías* 10:19 (10:18)).
 
 A ninguno se lo presenta por su padre. Hay que mirar en qué parte de la lista se encuentran para distinguirlos.
 

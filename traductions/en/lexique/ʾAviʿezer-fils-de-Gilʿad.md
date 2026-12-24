@@ -9,23 +9,23 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīʿèzèř* / אֲבִיעֶזֶר). The name means “my father is help”. In one list, it is written in a shorter form: ʾĪʿèzèř (*Numbers* 26:30).
 
 ## A family that receives its land
 
-ʾĂvīʿèzèř is counted among the sons of [[Gilʿad-fils-de-Makhir|Gilʿād]], in the tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. When Kənaʿan is divided up, he is named first among six families (*Joshua* 17:2). His own settles in ʿOfřāh.
+ʾĂvīʿèzèř is counted among the sons of [[Gilʿad-fils-de-Makhir|Gilʿād]], in the tribe of [[Menashsheh|Mənashshèh]]. When [[Kenaʿan|Kənaʿan]] is divided up, he is named first among six families (*Joshua* 17:2). His own settles in [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]].
 
 ## The family of Gidʿōn
 
-Generations later, a man of this family beats his wheat in hiding, in a winepress, for fear that Midyān will take it from him. He is [[Gidʿon|Gidʿōn]]. A **malʾākh**, one sent by **YHWH**, sits down under his father's tree (*Judges* 6:11). When Gidʿōn at last blows the shofar, the people of ʾĂvīʿèzèř are the first to follow him (*Judges* 6:34).
+Generations later, a man of this family beats his wheat in hiding, in a winepress, for fear that [[Midyan|Midyān]] will take it from him. He is [[Gidʿon|Gidʿōn]]. A **malʾākh**, one sent by **YHWH**, sits down under his father's tree (*Judges* 6:11). When [[Gidʿon|Gidʿōn]] at last blows the shofar, the people of ʾĂvīʿèzèř are the first to follow him (*Judges* 6:34).
 
 ## The grapes of ʾĂvīʿèzèř
 
-After the victory, the men of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] are furious: they were not called at the beginning. Gidʿōn answers them with an image: “*Is not the gleaning of ʾÈfřayim better than the grape harvest of ʾĂvīʿèzèř?*” (*Judges* 8:2). Your leftovers are worth more than our whole harvest. The anger dies down.
+After the victory, the men of [[ʾEfrayim|ʾÈfřayim]] are furious: they were not called at the beginning. [[Gidʿon|Gidʿōn]] answers them with an image: “*Is not the gleaning of [[ʾEfrayim|ʾÈfřayim]] better than the grape harvest of ʾĂvīʿèzèř?*” (*Judges* 8:2). Your leftovers are worth more than our whole harvest. The anger dies down.
 
-Gidʿōn is buried in ʿOfřāh, in his father's tomb (*Judges* 8:32).
+[[Gidʿon|Gidʿōn]] is buried in [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], in his father's tomb (*Judges* 8:32).
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). El texto griego escribe a la griega el nombre hebreo Yəhūdāh. Es primero el de un hijo de Yaʿăqov. Su madre lo había explicado así: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). El texto griego escribe a la griega el nombre hebreo Yəhūdāh. Es primero el de un hijo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Su madre lo había explicado así: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35).
 
 ## En tiempos del censo
 
-Los romanos cuentan a los habitantes del país. Es en ese momento cuando Yəhūdāh, un hombre de Gālīl, se levanta y arrastra gente tras de sí (*Hechos de los Apóstoles* 5:37).
+Los romanos cuentan a los habitantes del país. Es en ese momento cuando Yəhūdāh, un hombre de [[Galil|Gālīl]], se levanta y arrastra gente tras de sí (*Hechos de los Apóstoles* 5:37).
 
-Es Gamlīʾél, un maestro de la *tōřāh*, quien lo cuenta ante el gran consejo de Yəřūshālayim. Lo añade a un primer ejemplo, el de [[Teudas|Theudas]]. También Yəhūdāh pereció, y todos los que lo seguían fueron dispersados. El texto no dice cómo murió.
+Es [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], un maestro de la *tōřāh*, quien lo cuenta ante el gran consejo de [[Yerushalayim|Yəřūshālayim]]. Lo añade a un primer ejemplo, el de [[Teudas|Theudas]]. También Yəhūdāh pereció, y todos los que lo seguían fueron dispersados. El texto no dice cómo murió.
 
 ## El mismo nombre
 

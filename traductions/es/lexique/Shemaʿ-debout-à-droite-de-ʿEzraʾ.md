@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shèmaʿ* / שֶׁמַע) viene del verbo *shāmaʿ*, oír. Es «lo que se oye», una noticia, un ruido.
 

@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Ḥèlèts* / חֶלֶץ). El nombre significa «vigor».
 
 ## Padre e hijo en el mismo versículo
 
-«*ʿĂzařyāh engendró a Ḥèlèts, y Ḥèlèts engendró a ʾÈlʿāsāh*» (*1 Crónicas* 2:39). Es el único versículo en que aparece. En él es a la vez el hijo de [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] y el padre de [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
+«[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] *engendró a Ḥèlèts, y Ḥèlèts engendró a [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]*» (*1 Crónicas* 2:39). Es el único versículo en que aparece. En él es a la vez el hijo de [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] y el padre de [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 
-[[Ḥelets-le-Peloni|El otro Ḥèlèts]] de la Biblia es un combatiente de Dāwid. «Vigor» le iba bien a un soldado. De este se ignora el oficio.
+[[Ḥelets-le-Peloni|El otro Ḥèlèts]] de la Biblia es un combatiente de [[Dawid|Dāwid]]. «Vigor» le iba bien a un soldado. De este se ignora el oficio.
 
 ## Ver también
 

@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Néřiyyāhū* / נֵרִיָּהוּ) — *néř* (נֵר), ==la lámpara==, y *Yāhū*. ==Mi lámpara es **YHWH**==, o ==lámpara de **YHWH**==.
 
@@ -19,11 +19,11 @@ Y el canto de [[Dāwid]] dice casi el nombre, con todas sus letras: *kī ʾattā
 
 ## Lo que el corpus hace con él
 
-No se conoce de él ==más que a sus hijos y a su padre==. Es hijo de Maḥséyāh — ==**YHWH** es un refugio== (*Jeremías* 32:12). Y es el padre de dos hombres que llevaron los escritos de [[Yirmeyahu|Yiřməyāhū]].
+No se conoce de él ==más que a sus hijos y a su padre==. Es hijo de [[Maḥseyah|Maḥséyāh]] — ==**YHWH** es un refugio== (*Jeremías* 32:12). Y es el padre de dos hombres que llevaron los escritos de [[Yirmeyahu|Yiřməyāhū]].
 
 [[Bāřūkh]], el escriba, escribe el rollo al dictado, lo lee ante el pueblo, lo vuelve a escribir cuando el rey lo ha quemado (*Jeremías* 36).
 
-Səřāyāh, por su parte, sale hacia [[Bāvèl]] con el rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. [[Yirmeyahu|Yiřməyāhū]] le confía un libro donde están escritas las desgracias que vendrán sobre [[Bāvèl]]. ==Cuando lo hayas leído, átale una piedra y arrójalo en medio del [[Prat|Pəřāth]]==: así se hundirá [[Bāvèl]] (*Jeremías* 51:59-64). Se conoce un sello antiguo a nombre de ==Səřāyāhū, hijo de Néřiyyāhū==. Es quizá el suyo.
+[[Serayah-fils-de-Neriyyah|Səřāyāh]], por su parte, sale hacia [[Bāvèl]] con el rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. [[Yirmeyahu|Yiřməyāhū]] le confía un libro donde están escritas las desgracias que vendrán sobre [[Bāvèl]]. ==Cuando lo hayas leído, átale una piedra y arrójalo en medio del [[Prat|Pəřāth]]==: así se hundirá [[Bāvèl]] (*Jeremías* 51:59-64). Se conoce un sello antiguo a nombre de ==[[Serayah-fils-de-Neriyyah|Səřāyāhū]], hijo de Néřiyyāhū==. Es quizá el suyo.
 
 El texto no dice con todas las letras que los dos sean hermanos. Les da ==el mismo padre y el mismo abuelo==.
 
@@ -35,7 +35,7 @@ El corpus no dice nada más de Néřiyyāhū. Está ==detrás de sus hijos==, co
 
 ## Ver también
 
-Sus hijos: [[Bāřūkh]], y Səřāyāh.
+Sus hijos: [[Bāřūkh]], y [[Serayah-fils-de-Neriyyah|Səřāyāh]].
 
 Aquel a quien sirven: [[Yirmeyahu|Yiřməyāhū]].
 
@@ -45,7 +45,7 @@ Donde se hunde el libro: el [[Prat|Pəřāth]], en [[Bāvèl]].
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí diez veces, todas en *Jeremías*: siete veces *Néřiyyāh*, tres veces *Néřiyyāhū*.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada נֵרִיָּהוּ: el padre de Bāřūkh y de Səřāyāh.
-- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/), para el sello de Səřāyāhū, publicado por Nahman Avigad en 1978. Se conocen también dos improntas a nombre de «*Bèrèkhyāhū hijo de Néřiyyāhū, el escriba*». Su autenticidad está [en disputa desde 2014](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf), y no nos apoyamos en ellas.
+- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/), para el sello de Səřāyāhū, publicado por Nahman Avigad en 1978. Se conocen también dos improntas a nombre de «*Bèřèkhyāhū hijo de Néřiyyāhū, el escriba*». Su autenticidad está [en disputa desde 2014](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf), y no nos apoyamos en ellas.
 
 ## Formes
 

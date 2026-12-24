@@ -7,9 +7,9 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Nāḥōř* / נָחוֹר). ==The meaning of the name is obscure.== People hear in it a rare root that speaks of ==the noisy breath of horses==: *Jeremiah* 8:16 speaks of the “*naḥřath* of his horses”, their snorting, which is heard from as far as Dān. The link with this man is not established, and the text explains nothing.
+(*Nāḥōř* / נָחוֹר). ==The meaning of the name is obscure.== People hear in it a rare root that speaks of ==the noisy breath of horses==: *Jeremiah* 8:16 speaks of the “*naḥřath* of his horses”, their snorting, which is heard from as far as [[Dan|Dān]]. The link with this man is not established, and the text explains nothing.
 
 ## The grandfather
 

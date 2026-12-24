@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzziyyāhū* / עֻזִּיָּהוּ) significa «mi fuerza es Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## Antes del rey del mismo nombre
 
-A este ʿUzziyyāhū solo se lo nombra como padre. Su hijo [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] supervisa los almacenes de Dāwid en los campos (*1 Crónicas* 27:25). No se conoce ni su tribu, ni su oficio. Mucho más tarde, un **mèlèkh** de Yəhūdāh llevará el mismo nombre: [[ʿUzziyyahu|ʿUzziyyāhū]]. También él tendrá muchas tierras, viñas y animales (*2 Crónicas* 26:10).
+A este ʿUzziyyāhū solo se lo nombra como padre. Su hijo [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]] supervisa los almacenes de [[Dawid|Dāwid]] en los campos (*1 Crónicas* 27:25). No se conoce ni su tribu, ni su oficio. Mucho más tarde, un **mèlèkh** de [[Yehudah|Yəhūdāh]] llevará el mismo nombre: [[ʿUzziyyahu|ʿUzziyyāhū]]. También él tendrá muchas tierras, viñas y animales (*2 Crónicas* 26:10).
 
 ## Ver también
 

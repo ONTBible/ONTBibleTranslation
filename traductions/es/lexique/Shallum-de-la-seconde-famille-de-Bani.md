@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallūm* / שַׁלּוּם) quizá significa «retribución», lo que se devuelve a alguien por lo que ha hecho.
 
 ## Un portero y él
 
-Dos Shallūm son anotados por haberse casado con extranjeras. [[Shallum-portier-marie-à-une-etrangere|Uno]] guarda las puertas del Templo (*Esdras* 10:24). El otro es este, vigésimo quinto de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). El nombre es uno de los más corrientes de la Biblia: trece hombres lo llevan, entre ellos [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de Yisřāʾél, un rey que solo reinó un mes (*2 Reyes* 15:13).
+Dos Shallūm son anotados por haberse casado con extranjeras. [[Shallum-portier-marie-à-une-etrangere|Uno]] guarda las puertas del Templo (*Esdras* 10:24). El otro es este, vigésimo quinto de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:42). El nombre es uno de los más corrientes de la Biblia: trece hombres lo llevan, entre ellos [[Shallum-fils-de-Yavesh|Shallūm]], un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], un rey que solo reinó un mes (*2 Reyes* 15:13).
 
 ## El mismo nombre
 

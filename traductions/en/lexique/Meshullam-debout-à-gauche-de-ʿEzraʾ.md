@@ -10,7 +10,7 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means. About twenty men bear it in the Bible.
 
@@ -18,7 +18,7 @@
 
 To the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], six men. To the left, seven. Məshullām is the seventh, and his name closes the list (*Nehemiah* 8:4).
 
-There are men called Məshullām everywhere around ʿÈzřāʾ and Nəḥèmyāh. [[Meshullam-envoye-vers-ʾIddo|One]] helps find Ləwiyyim for the journey (*Ezra* 8:16). [[Meshullam-fils-de-Berekhyah|Another]] repairs the wall (*Nehemiah* 3:4). This one could be one of them. The text does not give his father's name, and the question stays open.
+There are men called Məshullām everywhere around [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. [[Meshullam-envoye-vers-ʾIddo|One]] helps find [[Lewi|Ləwiyyim]] for the journey (*Ezra* 8:16). [[Meshullam-fils-de-Berekhyah|Another]] repairs the wall (*Nehemiah* 3:4). This one could be one of them. The text does not give his father's name, and the question stays open.
 
 ## The same name
 

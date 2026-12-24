@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīhū* / אֱלִיהוּ) means “he is my God”.
 
 ## A brother found nowhere else
 
-The leader of the tribe of Yəhūdāh is called ʾĔlīhū. He is “*one of Dāwid's brothers*” (*1 Chronicles* 27:18). Now the same book gives the names of the sons of [[Yishai|Yishay]], Dāwid's father, and there is no ʾĔlīhū (*1 Chronicles* 2:13-15). The eldest is called ʾĔlīʾāv. The two names are alike, and perhaps it is he. But *1 Samuel* 16:10-11 counts eight sons, and the list names only seven. ʾĔlīhū may be the eighth. The text does not decide.
+The leader of the tribe of [[Yehudah|Yəhūdāh]] is called ʾĔlīhū. He is “*one of [[Dawid|Dāwid]]'s brothers*” (*1 Chronicles* 27:18). Now the same book gives the names of the sons of [[Yishai|Yishay]], [[Dawid|Dāwid]]'s father, and there is no ʾĔlīhū (*1 Chronicles* 2:13-15). The eldest is called [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. The two names are alike, and perhaps it is he. But *1 Samuel* 16:10-11 counts eight sons, and the list names only seven. ʾĔlīhū may be the eighth. The text does not decide.
 
 ## See also
 

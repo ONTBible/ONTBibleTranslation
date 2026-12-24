@@ -7,21 +7,21 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Dīshān* / דִּישָׁן). It is perhaps another form of Dīshōn. That word is also the name of an animal, a kind of antelope (*Deuteronomy* 14:5).
 
 ## The seventh son
 
-[[Seʿir|Séʿīř]] the Ḥořī has seven sons, and Dīshān is the last (*Genesis* 36:21). The fifth bears almost the same name, [[Dishan-pere-de-Ḥemdan|Dīshōn]]. In Hebrew, a single vowel separates them.
+[[Seʿir|Séʿīř]] the [[Ḥorim|Ḥořī]] has seven sons, and Dīshān is the last (*Genesis* 36:21). The fifth bears almost the same name, [[Dishan-pere-de-Ḥemdan|Dīshōn]]. In Hebrew, a single vowel separates them.
 
-Each is an *ʾallūf*, a clan chief. The list of chiefs names them both, one place apart: “*the ʾallūf Dīshōn, the ʾallūf ʾÉtsèř, the ʾallūf Dīshān*” (*Genesis* 36:30).
+Each is an *ʾallūf*, a clan chief. The list of chiefs names them both, one place apart: “*the ʾallūf [[Dishan-pere-de-Ḥemdan|Dīshōn]], the ʾallūf [[ʾEtser|ʾÉtsèř]], the ʾallūf Dīshān*” (*Genesis* 36:30).
 
 ## Brothers who are easy to confuse
 
 Dīshān has two sons, [[ʿUts-fils-de-Dishan|ʿŪts]] and [[ʾAran|ʾĂřān]] (*Genesis* 36:28). When *1 Chronicles* 1:42 copies the list, the same two sons are those of “Dīshōn”. The name slipped from one brother to the other.
 
-The children allow us to find our way: the father of ʿŪts and ʾĂřān is indeed the seventh son of Séʿīř.
+The children allow us to find our way: the father of [[ʿUts-fils-de-Dishan|ʿŪts]] and [[ʾAran|ʾĂřān]] is indeed the seventh son of [[Seʿir|Séʿīř]].
 
 ## See also
 

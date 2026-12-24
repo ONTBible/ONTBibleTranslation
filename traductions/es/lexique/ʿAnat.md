@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
-(*ʿĂnāth* / עֲנָת). El sentido de este nombre no es seguro. Es también el de una diosa guerrera a la que se servía en Kənaʿan.
+(*ʿĂnāth* / עֲנָת). El sentido de este nombre no es seguro. Es también el de una diosa guerrera a la que se servía en [[Kenaʿan|Kənaʿan]].
 
 ## En el nombre de su hijo
 
-A ʿĂnāth solo se lo conoce por [[Shamgar|Shamgař]], «*hijo de ʿĂnāth*», que derrotó a seiscientos Pəlishtīm (*Jueces* 3:31). El canto de Dəvōřāh retoma esas palabras para hablar de aquel tiempo (*Jueces* 5:6).
+A ʿĂnāth solo se lo conoce por [[Shamgar|Shamgař]], «*hijo de ʿĂnāth*», que derrotó a seiscientos [[Pelishtim|Pəlishtīm]] (*Jueces* 3:31). El canto de [[Devorah|Dəvōřāh]] retoma esas palabras para hablar de aquel tiempo (*Jueces* 5:6).
 
 ʿĂnāth puede ser su padre. Algunos entienden otra cosa: «hijo de ʿĂnāth» diría la ciudad de donde viene, o sería un título de guerrero. El texto no dice lo suficiente para elegir.
 

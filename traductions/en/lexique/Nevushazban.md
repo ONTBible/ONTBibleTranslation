@@ -10,15 +10,15 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Nəvūshazbān* / נְבוּשַׁזְבָּן) is a name from Bāvèl. It means “Nəvō delivers me”. Nəvō was the god of scribes.
+(*Nəvūshazbān* / נְבוּשַׁזְבָּן) is a name from [[Bavel|Bāvèl]]. It means “[[Nevo-dieu-de-Bavel|Nəvō]] delivers me”. [[Nevo-dieu-de-Bavel|Nəvō]] was the god of scribes.
 
 ## He delivers a prisoner
 
-Nəvūshazbān is *řav-sāřīs*, chief of the trusted men of the palace. Yəřūshālayim is burning, and the captives are being sorted. With [[Nevuzarʾadan|Nəvūzařʾădān]] and other leaders, he sends for [[Yirmeyahu|Yiřməyāhū]] in the courtyard of the guard (*Jeremiah* 39:13-14).
+Nəvūshazbān is *řav-sāřīs*, chief of the trusted men of the palace. [[Yerushalayim|Yəřūshālayim]] is burning, and the captives are being sorted. With [[Nevuzarʾadan|Nəvūzařʾădān]] and other leaders, he sends for [[Yirmeyahu|Yiřməyāhū]] in the courtyard of the guard (*Jeremiah* 39:13-14).
 
-They entrust him to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], so that he may go home. Yiřməyāhū, whom his own people had locked up, is set free by the conquerors.
+They entrust him to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], so that he may go home. [[Yirmeyahu|Yiřməyāhū]], whom his own people had locked up, is set free by the conquerors.
 
 ## How we know this
 

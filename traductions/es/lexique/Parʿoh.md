@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 No es un nombre. Es un edificio.
 
@@ -26,11 +26,11 @@ Mira quién recibe un nombre en estos capítulos, y el silencio se vuelve audibl
 
 A [[Malkī-Tsèdèq]] se lo nombra, y su **shém** se deja leer: **mèlèkh** y **tsèdèq**. A [[Kedorlaʿomer|Kədořlāʿomèř]] se lo nombra, y a [[ʾAmřāfèl]], y a [[ʾAřyōkh]], y a [[Tidʿāl]] — cuatro reyes del oriente cuyos nombres el relato no tenía ninguna necesidad de retener, y que los llevan. A [[Bèřaʿ]] y a [[Biřshaʿ]] se los nombra, y en sus *shémōth* se ha oído **řaʿ** y **řāshāʿ**, sin que el texto lo diga.
 
-Al rey de [[Mitsřayim]], no. En *Génesis* y en *Éxodo*, ==ningún Pařʿoh lleva nombre==. Ni el que toma a [[Sarai|Sāřay]], ni el que eleva a Yōséf, ni el «*rey nuevo*» de *Éxodo* 1:8, ni aquel a quien habla [[Moshèh]].
+Al rey de [[Mitsřayim]], no. En *Génesis* y en *Éxodo*, ==ningún Pařʿoh lleva nombre==. Ni el que toma a [[Sarai|Sāřay]], ni el que eleva a [[Yosef-fils-de-Yaʿaqov|Yōséf]], ni el «*rey nuevo*» de *Éxodo* 1:8, ni aquel a quien habla [[Moshèh]].
 
-Más tarde, dos tendrán uno: Pařʿoh Nəkhoh, que sube hacia el Éufrates (*2 Reyes* 23:29), y Pařʿoh Ḥofřaʿ (*Jeremías* 44:30).
+Más tarde, dos tendrán uno: [[Nekho|Pařʿoh]] [[Nekho|Nəkhoh]], que sube hacia el Éufrates (*2 Reyes* 23:29), y Pařʿoh [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Ḥofřaʿ]] (*Jeremías* 44:30).
 
-El silencio de los primeros libros puede no ser más que ==el uso egipcio==. En Egipto también se dijo durante mucho tiempo «Faraón» a secas: el nombre propio solo se añade al título a partir del siglo X, aproximadamente. Los dos reyes nombrados vienen después. El texto, por su parte, no dice por qué calla.
+El silencio de los primeros libros puede no ser más que ==el uso egipcio==. En [[Mitsrayim|Mitsřayim]] también se dijo durante mucho tiempo «Faraón» a secas: el nombre propio solo se añade al título a partir del siglo X, aproximadamente. Los dos reyes nombrados vienen después. El texto, por su parte, no dice por qué calla.
 
 Pero este silencio tiene un efecto, y se lo puede leer. El que pregunta «*¿quién es **YHWH**, para que yo escuche su voz?*» (*Éxodo* 5:2) no tiene nombre él mismo. Es ==su casa==. Y el nombre que dice no conocer sí está escrito.
 
@@ -42,7 +42,7 @@ Es breve y da el tono.
 
 El eco está en las consonantes, y no sobrevive a ninguna traducción. שָׂרֵי, «los **sāřīm** de», y שָׂרַי, el **shém** de [[Sarai|Sāřay]], se escriben ==con las mismas tres letras==. El vínculo de su **shém** con *sař* es la explicación más extendida, no una certeza. El eco, en cambio, está en la página.
 
-Luego la casa es golpeada: «**YHWH** *golpeó a Pařʿoh con grandes* nəgāʿīm*, y a su casa*» (*Génesis* 12:17). La palabra (*nègaʿ* / נֶגַע) volverá en singular para ==el último golpe== dado a ese mismo país, generaciones más abajo: «*todavía un* nègaʿ*, lo haré venir sobre Pařʿoh y sobre [[Mitsřayim]]*» (*Éxodo* 11:1). ==El primer Pařʿoh del corpus sufre ya, en pequeño, lo que el último sufrirá en grande.==
+Luego la casa es golpeada: «**YHWH** *golpeó a [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] con grandes* nəgāʿīm*, y a su casa*» (*Génesis* 12:17). La palabra (*nègaʿ* / נֶגַע) volverá en singular para ==el último golpe== dado a ese mismo país, generaciones más abajo: «*todavía un* nègaʿ*, lo haré venir sobre [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] y sobre [[Mitsřayim]]*» (*Éxodo* 11:1). ==El primer [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] del corpus sufre ya, en pequeño, lo que el último sufrirá en grande.==
 
 ## Ver también
 

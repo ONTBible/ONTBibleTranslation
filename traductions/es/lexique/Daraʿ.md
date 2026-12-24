@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Dāřaʿ* / דָּרַע). No se sabe qué significa este nombre.
 
@@ -15,7 +15,7 @@
 
 Dāřaʿ cierra la lista de los hijos de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. El texto hace luego la cuenta: «*cinco en total*» (*1 Crónicas* 2:6).
 
-El libro de los *Reyes* conoce a un hombre de nombre muy cercano, Dařdaʿ. Lo cita junto a ʾÉthān, Hémān y Kalkol, entre los sabios a los que Shəlomoh superó (*1 Reyes* 5:11 (4:31)). Los tres compañeros llevan los mismos nombres que los hermanos de Dāřaʿ. Por eso se piensa a menudo en un solo hombre, escrito de dos maneras. Pero el padre no es el mismo en los dos libros.
+El libro de los *Reyes* conoce a un hombre de nombre muy cercano, [[Dardaʿ|Dařdaʿ]]. Lo cita junto a [[ʾEtan-l-ʾEzraḥi|ʾÉthān]], [[Heman-fils-de-Maḥol|Hémān]] y [[Kalkol-fils-de-Maḥol|Kalkol]], entre los sabios a los que [[Shelomoh|Shəlomoh]] superó (*1 Reyes* 5:11 (4:31)). Los tres compañeros llevan los mismos nombres que los hermanos de Dāřaʿ. Por eso se piensa a menudo en un solo hombre, escrito de dos maneras. Pero el padre no es el mismo en los dos libros.
 
 ## Ver también
 

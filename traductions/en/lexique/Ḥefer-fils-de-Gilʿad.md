@@ -7,21 +7,21 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Ḥéfèř* / חֵפֶר). We do not know what this name means. A town of Kənaʿan bears it too: its **mèlèkh**, its king, is defeated by Yəhōshuaʿ (*Joshua* 12:17).
+(*Ḥéfèř* / חֵפֶר). We do not know what this name means. A town of [[Kenaʿan|Kənaʿan]] bears it too: its **mèlèkh**, its king, is defeated by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Joshua* 12:17).
 
 ## One son, five granddaughters
 
 Ḥéfèř is named last of the six sons of [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Numbers* 26:32). Yet the list pauses on him, because of his son. [[Tselofḥad|Tsəlofḥād]] “*had no sons, but daughters*”, and their five names are given (*Numbers* 26:33).
 
-The land passes from father to son: so the share of Tsəlofḥād is going to be lost. The five granddaughters of Ḥéfèř go to see Moshèh. They ask for their father's share and obtain it (*Numbers* 27:7).
+The land passes from father to son: so the share of [[Tselofḥad|Tsəlofḥād]] is going to be lost. The five granddaughters of Ḥéfèř go to see [[Mosheh|Moshèh]]. They ask for their father's share and obtain it (*Numbers* 27:7).
 
 ## The day of the division
 
-When the land of [[Menashsheh-fils-de-Yosef|Mənashshèh]] is divided by lot, the sons of Ḥéfèř are in the list with the others (*Joshua* 17:2). In the next verse, the text says again that Tsəlofḥād has only daughters.
+When the land of [[Menashsheh|Mənashshèh]] is divided by lot, the sons of Ḥéfèř are in the list with the others (*Joshua* 17:2). In the next verse, the text says again that [[Tselofḥad|Tsəlofḥād]] has only daughters.
 
-The tribe receives ten lots on this side of the Yařdén (*Joshua* 17:5). People usually count one lot for each of the five other families, and one for each daughter. The text does not make this calculation itself.
+The tribe receives ten lots on this side of the [[Yarden|Yařdén]] (*Joshua* 17:5). People usually count one lot for each of the five other families, and one for each daughter. The text does not make this calculation itself.
 
 ## See also
 

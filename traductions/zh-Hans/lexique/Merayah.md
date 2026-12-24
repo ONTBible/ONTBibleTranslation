@@ -1,0 +1,27 @@
+# Məřāyāh
+
+## 读音
+
+*me-řa-YA*——重音在 *YA*。
+
+- *me*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+- *h*：在词尾，不发音。
+
+## **Shém**（名字）
+
+（*Məřāyāh* / מְרָיָה）。我们不知道这个名字是什么意思。圣经里没有别的人叫这个名字。
+
+## 新一代的第一个
+
+从 [[Bavel|Bāvèl]] 回来的 **kohănīm**，有二十二个首领。时间过去，[[Yoyaqim|Yōyāqīm]] 当了大 **kohén**。书上又把各家的名单列了一遍，次序相同，或者几乎相同，写的是如今带领各家的人。头一次排在最前面的是 [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]]。所以第二份名单的开头，就是他家的首领 Məřāyāh（*尼希米记* 12:12）。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מְרָיָה 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 4811。
+
+## Source
+
+4811 · מְרָיָה

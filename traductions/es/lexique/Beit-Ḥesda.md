@@ -8,11 +8,11 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Béth-Ḥèsdāʾ*), que el español llama Betesda. *Juan* 5:2 dice que el lugar se llama así ==«en hebreo»==, sin decir qué significa el nombre. Se lee en él la mayoría de las veces *béth ḥèsdāʾ*, en arameo — ==la casa del **ḥèsèd**==, la fidelidad que se debe a aquel con quien se está vinculado.
 
-Pero ==el nombre mismo no es seguro==, y la ONT no decide. Los manuscritos griegos de este versículo no lo escriben todos igual. Las ediciones se dividen: unas imprimen *Bēthesda*, otras *Bēthzatha*, y hay manuscritos que llevan incluso *Bēthsaida*. Un rollo de cobre encontrado en Qumrán, una lista de escondites de tesoros, nombra también un lugar que la mayoría de los estudiosos reconocen como este.
+Pero ==el nombre mismo no es seguro==, y la ONT no decide. Los manuscritos griegos de este versículo no lo escriben todos igual. Las ediciones se dividen: unas imprimen *Bēthesda*, otras *Bēthzatha*, y hay manuscritos que llevan incluso [[Beit-Tsaida|Bēthsaida]]. Un rollo de cobre encontrado en Qumrán, una lista de escondites de tesoros, nombra también un lugar que la mayoría de los estudiosos reconocen como este.
 
 ## Lo que el texto hace con él
 

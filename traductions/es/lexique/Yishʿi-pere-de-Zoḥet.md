@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yishʿī* / יִשְׁעִי). El nombre viene de una raíz que habla de la ayuda, de lo que salva.
 
 ## En la línea de Shīmōn
 
-Un mismo versículo reúne a dos padres: [[Shimon|Shīmōn]], con sus hijos, y luego Yishʿī, con [[Zoḥet|Zōḥéth]] y Bèn-Zōḥéth (*1 Crónicas* 4:20). El texto no dice si los dos hombres eran parientes. Están colocados justo antes de los hijos de Shélāh, un hijo de Yəhūdāh.
+Un mismo versículo reúne a dos padres: [[Shimon|Shīmōn]], con sus hijos, y luego Yishʿī, con [[Zoḥet|Zōḥéth]] y [[Ben-Zoḥet|Bèn-Zōḥéth]] (*1 Crónicas* 4:20). El texto no dice si los dos hombres eran parientes. Están colocados justo antes de los hijos de [[Shelah|Shélāh]], un hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
-El nombre vuelve más adelante en el capítulo, entre la gente de Shimʿōn: [[Yishʿi-de-la-tribu-de-Shimʿon|otro Yishʿī]] tiene cuatro hijos que llevan a quinientos hombres de expedición (*1 Crónicas* 4:42).
+El nombre vuelve más adelante en el capítulo, entre la gente de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: [[Yishʿi-de-la-tribu-de-Shimʿon|otro Yishʿī]] tiene cuatro hijos que llevan a quinientos hombres de expedición (*1 Crónicas* 4:42).
 
 ## Ver también
 

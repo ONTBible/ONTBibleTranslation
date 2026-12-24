@@ -6,27 +6,27 @@
 
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Qénī* / קֵינִי). The name has the letters of *qayin* (קַיִן), which once means ==a spear== (*2 Samuel* 21:16). In Arabic, a similar word means “blacksmith”. From this came the picture of ==a people of blacksmiths==, who carried their forge from camp to camp.
 
 The picture is beautiful, and it may be true. But no verse shows a Qénī in front of an anvil. What we see of them is tents.
 
-The name also touches that of [[Qayin]]. *Judges* 4:11 even calls their people *Qayin*. The text tells of no link between them and the son of the **ʾĀdām**.
+The name also touches that of [[Qayin]]. *Judges* 4:11 even calls their people [[Qayin|Qayin]]. The text tells of no link between them and the son of the **ʾĀdām**.
 
 ## The first on the list
 
 When **YHWH** promises the land to [[ʾAvřām]], he names ten peoples who live in it. ==The Qénī come first== (*Genesis* 15:19). They live in the south, on the edge of the desert.
 
-Bilʿām, from the top of a mountain, plays on their name. *Qén* is a nest: “*your dwelling is solid, your nest is set in the rock*” (*Numbers* 24:21).
+[[Bilʿam|Bilʿām]], from the top of a mountain, plays on their name. *Qén* is a nest: “*your dwelling is solid, your nest is set in the rock*” (*Numbers* 24:21).
 
 ## Faithful neighbors
 
-We find them always very close to Yisřāʾél, and almost never mixed in with it:
+We find them always very close to [[Yisraʾel|Yisřāʾél]], and almost never mixed in with it:
 
 - the family of [[Mosheh|Moshèh]]'s father-in-law is called *Qénī* (*Judges* 1:16);
-- Yāʿél, the **ʾishshāh** of Ḥèvèř the Qénī, takes a fleeing enemy commander into her tent, and kills him with a tent peg (*Judges* 4:17-21);
-- Shāʾūl, before attacking their neighbors, tells them to move away: “*you acted with **ḥèsèd** toward all the sons of Yisřāʾél, when they were coming up from [[Mitsřayim]]*” (*1 Samuel* 15:6).
+- [[Yaʿel|Yāʿél]], the **ʾishshāh** of [[Ḥever-le-Qeni|Ḥèvèř]] the Qénī, takes a fleeing enemy commander into her tent, and kills him with a tent peg (*Judges* 4:17-21);
+- [[Shaʾul-fils-de-Qish|Shāʾūl]], before attacking their neighbors, tells them to move away: “*you acted with **ḥèsèd** toward all the sons of [[Yisraʾel|Yisřāʾél]], when they were coming up from [[Mitsřayim]]*” (*1 Samuel* 15:6).
 
 A people on the list, and yet a friend. ==What they did on the road is remembered.==
 

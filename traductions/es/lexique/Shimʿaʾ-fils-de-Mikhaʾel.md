@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shimʿāʾ* / שִׁמְעָא). No se sabe qué significa este nombre.
 
 ## El abuelo de ʾĀsāf
 
-Shimʿāʾ es el padre de [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] y el abuelo de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], uno de los tres grandes cantores del tiempo de Dāwid (*1 Crónicas* 6:24 (6:39)).
+Shimʿāʾ es el padre de [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] y el abuelo de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], uno de los tres grandes cantores del tiempo de [[Dawid|Dāwid]] (*1 Crónicas* 6:24 (6:39)).
 
-Cuando el libro presenta a ʾĀsāf, escribe a su padre y a su abuelo en la misma frase que a él. Los demás antepasados vienen en los versículos siguientes. No se cuenta nada más de Shimʿāʾ.
+Cuando el libro presenta a [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], escribe a su padre y a su abuelo en la misma frase que a él. Los demás antepasados vienen en los versículos siguientes. No se cuenta nada más de Shimʿāʾ.
 
 ## Ver también
 

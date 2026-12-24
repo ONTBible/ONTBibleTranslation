@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Zāvād* / זָבָד) means “he has given”, or else “a gift”.
 
 ## After the last name
 
-The list of Dāwid's strong men exists in two copies. The one in *2 Samuel* 23 stops at [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] the Ḥittī, the man Dāwid will have killed in order to take his wife. The one in *1 Chronicles* goes on, and the first name added is “*Zāvād, son of ʾAḥlāy*” (*1 Chronicles* 11:41).
+The list of [[Dawid|Dāwid]]'s strong men exists in two copies. The one in *2 Samuel* 23 stops at [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] the [[Ḥitti|Ḥittī]], the man [[Dawid|Dāwid]] will have killed in order to take his wife. The one in *1 Chronicles* goes on, and the first name added is “*Zāvād, son of [[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]*” (*1 Chronicles* 11:41).
 
-Sixteen men are named in this way, from Zāvād to the end of the chapter. Without *1 Chronicles*, we would never have read their names beside Dāwid's.
+Sixteen men are named in this way, from Zāvād to the end of the chapter. Without *1 Chronicles*, we would never have read their names beside [[Dawid|Dāwid]]'s.
 
 ## See also
 

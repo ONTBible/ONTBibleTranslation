@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios.
 
 ## Animales para la fiesta
 
-Yoʾshiyyāhū prepara *pèsaḥ*, la fiesta que recuerda la salida de Mitsřayim. Cada familia come un cordero o un cabrito. El rey da treinta mil (*2 Crónicas* 35:7). Yəḥīʾél es uno de los tres «*jefes de la casa de **ʾĔlohīm***», con [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] y [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]]. Juntos dan a los **kohănīm** dos mil seiscientas cabezas de ganado menor y trescientas de ganado mayor (*2 Crónicas* 35:8).
+[[Yoʾshiyyahu|Yoʾshiyyāhū]] prepara *pèsaḥ*, la fiesta que recuerda la salida de [[Mitsrayim|Mitsřayim]]. Cada familia come un cordero o un cabrito. El rey da treinta mil (*2 Crónicas* 35:7). Yəḥīʾél es uno de los tres «*jefes de la casa de **ʾĔlohīm***», con [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] y [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]]. Juntos dan a los **kohănīm** dos mil seiscientas cabezas de ganado menor y trescientas de ganado mayor (*2 Crónicas* 35:8).
 
 ## El mismo nombre
 

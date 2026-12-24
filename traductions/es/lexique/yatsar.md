@@ -5,19 +5,19 @@
 *ya-TSAŘ* — el acento va en *TSAŘ*.
 
 - *ts*: de un solo golpe, como en «pizza».
-- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *ř*: la *rr* de «perro», también al final. Ya la tienes.
 
 ## Lo que dice la palabra
 
-Yiřməyāhū baja a la casa del alfarero. El hombre trabaja en su torno. La vasija que hace se estropea en su mano. No tira la arcilla: «*hizo con ella otra vasija, como a él le parecía bien*» (Jeremías 18:3-4).
+[[Yirmeyahu|Yiřməyāhū]] baja a la casa del alfarero. El hombre trabaja en el torno. La vasija se le estropea en la mano. No tira el barro: «*hizo con él otra vasija, como a él le parecía bien*» (Jeremías 18:3-4).
 
-El artesano de esta escena se llama *yōtsér*, el alfarero, y ese nombre viene de nuestro verbo: *yātsař* (יָצַר), ==modelar==, dar una forma con las manos.
+En hebreo, ese alfarero se llama *yōtsér*, y su nombre viene de nuestro verbo: *yātsař* (יָצַר), ==modelar==, dar una forma con las manos.
 
 ## El hombre modelado
 
 «*Y **YHWH** **ʾĔlohīm** modeló al **ʾĀdām**, polvo tomado de la **ʾădāmāh**, y sopló en sus narices un soplo de vida*» (Génesis 2:7).
 
-El verbo es el del alfarero, y se nombra la materia. En el primer capítulo, **ʾĔlohīm** hablaba, y las cosas eran. Aquí se acerca lo bastante para soplar en un rostro. Las bestias también son modeladas, de la misma **ʾădāmāh** (Génesis 2:19).
+El verbo es el del alfarero, y el texto dice de qué está hecho el hombre. En el primer capítulo, **ʾĔlohīm** hablaba, y las cosas eran. Aquí se acerca tanto que puede soplarle en la cara. Las bestias también son modeladas, de la misma **ʾădāmāh** (Génesis 2:19).
 
 ==Modelado con tierra, el hombre no está hecho de otra cosa que el mundo que lo rodea.==
 
@@ -27,17 +27,17 @@ El verbo es el del alfarero, y se nombra la materia. En el primer capítulo, **�
 - *yātsař*, ==modelar==: el gesto del alfarero, que da una forma.
 - *bānāh*, ==construir==: el gesto del albañil. Es el que el texto elige para la **ʾishshāh** (Génesis 2:22).
 
-No hay que hacer de ellos casillas cerradas. Un mismo versículo pone los dos primeros lado a lado: «*modelo la* ʾōř *y creo el* ḥoshèkh» (Isaías 45:7). La luz no es una arcilla, y sin embargo es «modelada». El verano y el invierno lo son también (Salmos 74:17).
+No son cajones cerrados. Un mismo versículo pone los dos primeros lado a lado: «*modelo la* ʾōř *y creo el* ḥoshèkh», la luz y la oscuridad (Isaías 45:7). La luz no es barro, y sin embargo está «modelada». El verano y el invierno, también (Salmos 74:17).
 
 ## Modelar un proyecto
 
-También se modela con el pensamiento. El nombre *yétsèř*, de la misma raíz, designa lo que el **lév** del hombre fabrica por dentro: «*todo el yétsèř de los pensamientos de su **lév** no era más que **řaʿ**, todo el día*» (Génesis 6:5). ==El corazón también es un taller.==
+También se modela con el pensamiento, como cuando decimos que un plan *va tomando forma*. El nombre *yétsèř*, de la misma raíz, designa lo que el **lév** del hombre fabrica por dentro: «*todo el yétsèř de los pensamientos de su **lév** no era más que **řaʿ**, todo el día*» (Génesis 6:5). ==El corazón también es un taller.==
 
 ## En la mano del alfarero
 
-«*Como la arcilla en la mano del alfarero, así están ustedes en mi mano, casa de Yisřāʾél*» (Jeremías 18:6). La palabra avisa: el alfarero puede deshacer. Deja también una puerta abierta, porque la vasija fallida fue ==hecha de nuevo==, y no tirada.
+«*Como el barro en la mano del alfarero, así están ustedes en mi mano, casa de [[Yisraʾel|Yisřāʾél]]*» (Jeremías 18:6). La frase avisa: el alfarero puede deshacer. Y deja una puerta abierta, porque la vasija que salió mal ==volvió al torno==; nadie la tiró.
 
-Yəshaʿyāhū se ríe de ello: ¿va a decir la arcilla al que la modela «*¿qué haces?*» (Isaías 45:9)? Y más adelante hace de ello una oración: «*nosotros somos la arcilla, y tú eres nuestro alfarero*» (Isaías 64:7 (64:8)).
+[[Yeshaʿyahu|Yəshaʿyāhū]] se ríe: ¿va a decirle el barro al que lo modela «*¿qué haces?*» (Isaías 45:9)? Y más adelante hace de ello una oración: «*nosotros somos el barro, y tú eres nuestro alfarero*» (Isaías 64:7 (64:8)).
 
 ## Cómo lo sabemos
 

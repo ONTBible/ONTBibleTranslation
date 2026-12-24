@@ -6,15 +6,15 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾÈzbāy* / אֶזְבָּי). No se sabe qué significa este nombre. Se parece un poco a *ʾézōv*, el hisopo, una planta pequeña y perfumada.
 
 ## ¿Padre, o aldea?
 
-ʾÈzbāy es el padre de [[Naʿaray|Naʿăřay]], un combatiente de Dāwid. Es lo que dice *1 Crónicas* 11:37 — «*Naʿăřay, hijo de ʾÈzbāy*».
+ʾÈzbāy es el padre de [[Naʿaray|Naʿăřay]], un combatiente de [[Dawid|Dāwid]]. Es lo que dice *1 Crónicas* 11:37 — «[[Naʿaray|Naʿăřay]]*, hijo de ʾÈzbāy*».
 
-La otra lista da en el mismo lugar «*Paʿăřay, el ʾAřbī*» (*2 Samuel* 23:35). El ʾAřbī es el hombre de ʾĂřav, una aldea de montaña. En hebreo, «hijo de ʾÈzbāy» y «el ʾAřbī» se escriben con letras bastante parecidas. ʾÈzbāy es, pues, quizá un padre. Quizá también el nombre de una aldea mal copiado.
+La otra lista da en el mismo lugar «[[Paʿaray|Paʿăřay]]*, el [[ʾArav|ʾAřbī]]*» (*2 Samuel* 23:35). El [[ʾArav|ʾAřbī]] es el hombre de [[ʾArav|ʾĂřav]], una aldea de montaña. En hebreo, «hijo de ʾÈzbāy» y «el [[ʾArav|ʾAřbī]]» se escriben con letras bastante parecidas. ʾÈzbāy es, pues, quizá un padre. Quizá también el nombre de una aldea mal copiado.
 
 ## Ver también
 

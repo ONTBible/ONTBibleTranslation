@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīʿèzèř* / אֲחִיעֶזֶר) significa «mi hermano es socorro».
 
 ## El jefe de los arqueros
 
-Shāʾūl quiere la muerte de Dāwid. Dāwid se ha refugiado en Tsīqəlag, una ciudad que le dio un rey de los Pəlishtīm. Y he aquí que hombres de Binyāmin, la tribu misma de Shāʾūl, vienen a ponerse de su lado (*1 Crónicas* 12:1-2). Tiran con arco y lanzan piedras, con la mano derecha igual que con la izquierda.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] quiere la muerte de [[Dawid|Dāwid]]. [[Dawid|Dāwid]] se ha refugiado en [[Tsiqlag|Tsīqəlag]], una ciudad que le dio un rey de los [[Pelishtim|Pəlishtīm]]. Y he aquí que hombres de [[Binyamin|Binyāmin]], la tribu misma de [[Shaʾul-fils-de-Qish|Shāʾūl]], vienen a ponerse de su lado (*1 Crónicas* 12:1-2). Tiran con arco y lanzan piedras, con la mano derecha igual que con la izquierda.
 
-ʾĂḥīʿèzèř es «*el jefe*» (*1 Crónicas* 12:3). Su hermano [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] lo sigue. Su familia es de Givʿāh, como Shāʾūl.
+ʾĂḥīʿèzèř es «*el jefe*» (*1 Crónicas* 12:3). Su hermano [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] lo sigue. Su familia es de [[Givʿah-de-Binyamin|Givʿāh]], como [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 ## Ver también
 

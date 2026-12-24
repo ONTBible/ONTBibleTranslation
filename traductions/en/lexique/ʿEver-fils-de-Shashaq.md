@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉvèř* / עֵבֶר). It is a Hebrew word: the other side, the opposite bank.
 
@@ -16,7 +16,7 @@
 
 [[Shashaq|Shāshāq]] has eleven sons. ʿÉvèř is named between [[Yishpan|Yishpān]] and [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]] (*1 Chronicles* 8:22).
 
-In the same tribe, Binyāmin, [[ʿEver-fils-d-ʾElpaʿal|a son of ʾÈlpaʿal]] is also called ʿÉvèř (*1 Chronicles* 8:12). The oldest man with this name lived well before ʾAvřāhām: he is [[ʿEver|a descendant of Shém]], the son of Noaḥ (*Genesis* 10:21).
+In the same tribe, [[Binyamin|Binyāmin]], [[ʿEver-fils-d-ʾElpaʿal|a son of ʾÈlpaʿal]] is also called [[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]] (*1 Chronicles* 8:12). The oldest man with this name lived well before [[ʾAvraham|ʾAvřāhām]]: he is [[ʿEver|a descendant of Shém]], the son of [[Noaḥ]] (*Genesis* 10:21).
 
 ## See also
 

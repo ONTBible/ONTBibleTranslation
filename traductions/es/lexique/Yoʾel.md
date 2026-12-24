@@ -6,17 +6,17 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yōʾél* / יוֹאֵל) — dos nombres divinos juntos. *Yo-*, la forma breve del Nombre que abre tantos **shémōth**, y **ʾÉl**. ==**YHWH** es **ʾÉl**.== Es la lectura más corriente; algunos estudiosos buscan el nombre en otra parte, por el lado del fenicio o del árabe.
 
-Es el nombre de [[ʾÉliyyāhū]] ==al revés==. Aquel dice *ʾÉliyyāhū*, mi **ʾÉl** es **YHWH**. Este dice *Yōʾél*: **YHWH** es **ʾÉl**. Las dos mismas piezas, en el otro orden, y ==la misma frase==.
+Es el nombre de [[ʾÉliyyāhū]] ==al revés==. Aquel dice [[ʾEliyyahu|ʾÉliyyāhū]], mi **ʾÉl** es **YHWH**. Este dice *Yōʾél*: **YHWH** es **ʾÉl**. Las dos mismas piezas, en el otro orden, y ==la misma frase==.
 
 ## Un nombre que muchos llevan
 
-El texto hebreo lo escribe para ==una docena de hombres por lo menos==, casi todos en las listas de las *Crónicas*, de *ʿÈzřāʾ* y de *Nəḥèmyāh*: hombres de Léwī, jefes de familia, un guerrero de [[Dāwid]]. El primero que se encuentra es ==el hijo primogénito de [[Shemuʾel|Shəmūʾél]]==, establecido como juez en Bəʾéř-Shèvaʿ con su hermano, y que ==acepta regalos y tuerce el derecho== (*1 Samuel* 8:2-3). Es por culpa de él y de su hermano por lo que el pueblo pide un rey.
+El texto hebreo lo escribe para ==una docena de hombres por lo menos==, casi todos en las listas de las *Crónicas*, de *ʿÈzřāʾ* y de *Nəḥèmyāh*: [[Lewi|Ləwiyyim]], jefes de familia, un guerrero de [[Dāwid]]. El primero que se encuentra es ==el hijo primogénito de [[Shemuʾel|Shəmūʾél]]==, establecido como juez en [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] con su hermano, y que ==acepta regalos y tuerce el derecho== (*1 Samuel* 8:2-3). Es por culpa de él y de su hermano por lo que el pueblo pide un rey.
 
-Aquel del que se habla aquí es ==el **nāvīʾ**==, hijo de Pəthūʾél (*Joel* 1:1).
+Aquel del que se habla aquí es ==el **nāvīʾ**==, hijo de [[Petuʾel|Pəthūʾél]] (*Joel* 1:1).
 
 ## Un libro sin fecha
 

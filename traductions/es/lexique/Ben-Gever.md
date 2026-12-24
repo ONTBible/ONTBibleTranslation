@@ -9,15 +9,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*Bèn-Gèvèř* / בֶּן־גֶּבֶר). El nombre significa «hijo de Gèvèř». *Gèvèř* es también una palabra corriente: el hombre, en su fuerza.
+(*Bèn-Gèvèř* / בֶּן־גֶּבֶר). El nombre significa «hijo de [[Gever-fils-de-ʾUri|Gèvèř]]». *Gèvèř* es también una palabra corriente: el hombre, en su fuerza.
 
 ## Sesenta ciudades fortificadas
 
-Bèn-Gèvèř es el sexto administrador de [[Shelomoh|Shəlomoh]]. Tiene su puesto en Řāmoth Gilʿād, al otro lado del Yařdén. Tiene las aldeas de [[Yaʾir-fils-de-Seguv|Yāʾīř]] y la región de ʾAřgov, en el país de Bāshān: «*sesenta grandes ciudades, con muralla y cerrojo de bronce*» (*1 Reyes* 4:13).
+Bèn-Gèvèř es el sexto administrador de [[Shelomoh|Shəlomoh]]. Tiene su puesto en [[Ramot-Gilʿad|Řāmoth Gilʿād]], al otro lado del [[Yarden|Yařdén]]. Tiene las aldeas de [[Yaʾir-fils-de-Seguv|Yāʾīř]] y la región de [[ʾArgov|ʾAřgov]], en el país de [[Bashan|Bāshān]]: «*sesenta grandes ciudades, con muralla y cerrojo de bronce*» (*1 Reyes* 4:13).
 
-Al final de la lista, un tal [[Gever-fils-de-ʾUri|Gèvèř]] tiene también un cargo en el país de Gilʿād. ¿Es su padre? El texto no lo dice.
+Al final de la lista, un tal [[Gever-fils-de-ʾUri|Gèvèř]] tiene también un cargo en el país de [[Gilʿad|Gilʿād]]. ¿Es su padre? El texto no lo dice.
 
 ## Cómo lo sabemos
 

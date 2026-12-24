@@ -7,9 +7,9 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
-*Yūvāl* (*Yūvāl* / יוּבָל) se dice casi como *yōvél* (*yōvél* / יוֹבֵל), ==el carnero==. Con el cuerno del carnero se hace un instrumento. Es el que suena en el monte Sīnay (*Éxodo* 19:13), y es el que se oye ante Yəřīḥō (*Josué* 6:5). Para el padre de los músicos, el nombre es justo el que conviene.
+*Yūvāl* (*Yūvāl* / יוּבָל) se dice casi como *yōvél* (*yōvél* / יוֹבֵל), ==el carnero==. Con el cuerno del carnero se hace un instrumento. Es el que suena en el monte [[Sinai|Sīnay]] (*Éxodo* 19:13), y es el que se oye ante [[Yeriḥo|Yəřīḥō]] (*Josué* 6:5). Para el padre de los músicos, el nombre es justo el que conviene.
 
 Existe también una palabra *yūval*, ==«la corriente»==: el árbol de *Jeremías* 17:8 «*extiende sus raíces hacia la corriente*». El texto no explica el nombre, y los dos ecos son posibles.
 
@@ -17,7 +17,7 @@ Existe también una palabra *yūval*, ==«la corriente»==: el árbol de *Jerem�
 
 > «*El **shém** de su hermano era Yūvāl: él fue el padre de todos los que tocan la lira y la flauta.*» (*Génesis* 4:21)
 
-La lira, *kinnōř* (*kinnōř* / כִּנּוֹר), es un instrumento de cuerda. Es la que Dāwid toma para calmar al rey Shāʾūl (*1 Samuel* 16:23). La flauta, *ʿūgāv* (*ʿūgāv* / עוּגָב), es un instrumento de viento. No se sabe exactamente a qué se parecía: la palabra solo está escrita cuatro veces en la Biblia hebrea.
+La lira, *kinnōř* (*kinnōř* / כִּנּוֹר), es un instrumento de cuerda. Es la que [[Dawid|Dāwid]] toma para calmar al rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 16:23). La flauta, *ʿūgāv* (*ʿūgāv* / עוּגָב), es un instrumento de viento. No se sabe exactamente a qué se parecía: la palabra solo está escrita cuatro veces en la Biblia hebrea.
 
 ==Cuerdas y soplo==: con los dos se tiene casi toda la música. Quizá por eso el texto nombra precisamente estos dos.
 

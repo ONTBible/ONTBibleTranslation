@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʾĂřīdāthāʾ* / אֲרִידָתָא). Es un nombre de Persia. No se sabe qué significa. Uno de sus hermanos lleva un nombre muy cercano, [[ʾAriday|ʾĂřiday]].
 
 ## El sexto hijo
 
-ʾĂřīdāthāʾ es nombrado una vez, en medio de los diez hijos de [[Haman|Hāmān]] a los que mataron en Shūshan (*Ester* 9:8).
+ʾĂřīdāthāʾ es nombrado una vez, en medio de los diez hijos de [[Haman|Hāmān]] a los que mataron en [[Shushan|Shūshan]] (*Ester* 9:8).
 
-Esa misma tarde llevan al rey el número de los muertos. Él se lo repite a ʾÈstéř: quinientos hombres, «*y los diez hijos de Hāmān*». Luego le pregunta qué más quiere (*Ester* 9:12).
+Esa misma tarde llevan al rey el número de los muertos. Él se lo repite a [[ʾEster|ʾÈstéř]]: quinientos hombres, «*y los diez hijos de [[Haman|Hāmān]]*». Luego le pregunta qué más quiere (*Ester* 9:12).
 
 ## Ver también
 

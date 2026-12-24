@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĀtéř* / אָטֵר): we do not know for certain what this name means. It may come from a verb that means to close, to bind.
 
 ## A small family
 
-Up to this point, in the list of the return from Bāvèl, each family counts hundreds or thousands of men. That of ʾĀtéř has only 98 (*Ezra* 2:16; *Nehemiah* 7:21). The text adds a name: “*the sons of ʾĀtéř, of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*”. This is probably the branch of Ḥizqiyyāh, within the family of ʾĀtéř. Another family of ʾĀtéř comes back at the same time, that [[ʾAter-le-portier|of the gatekeepers]] (*Ezra* 2:42).
+Up to this point, in the list of the return from [[Bavel|Bāvèl]], each family counts hundreds or thousands of men. That of ʾĀtéř has only 98 (*Ezra* 2:16; *Nehemiah* 7:21). The text adds a name: “*the sons of ʾĀtéř, of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*”. This is probably the branch of [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]], within the family of ʾĀtéř. Another family of [[ʾAter-le-portier|ʾĀtéř]] comes back at the same time, that [[ʾAter-le-portier|of the gatekeepers]] (*Ezra* 2:42).
 
 ## See also
 

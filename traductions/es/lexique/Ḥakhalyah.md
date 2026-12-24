@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăkhalyāh* / חֲכַלְיָה). El sentido de este nombre se discute. Quizá significa «espera a **YHWH**». El final del nombre, Yāh, es una forma corta de **YHWH**.
 
 ## El padre de Nəḥèmyāh
 
-Su nombre se lee desde la primera frase de un libro: «*Palabras de Nəḥèmyāh, hijo de Ḥăkhalyāh*» (*Nehemías* 1:1). Su hijo [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sirve entonces la bebida al **mèlèkh** de Pāřas, el rey, en la fortaleza de Shūshan. Obtiene de él permiso para ir a reedificar Yəřūshālayim.
+Su nombre se lee desde la primera frase de un libro: «*Palabras de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], hijo de Ḥăkhalyāh*» (*Nehemías* 1:1). Su hijo [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sirve entonces la bebida al **mèlèkh** de [[Paras|Pāřas]], el rey, en la fortaleza de [[Shushan|Shūshan]]. Obtiene de él permiso para ir a reedificar [[Yerushalayim|Yəřūshālayim]].
 
-Más tarde, Yisřāʾél se compromete por escrito a seguir la Tōřāh. La primera firma es la de Nəḥèmyāh, y el nombre de Ḥăkhalyāh está ahí otra vez (*Nehemías* 10:2 (10:1)). Del propio Ḥăkhalyāh, la Biblia no cuenta nada.
+Más tarde, [[Yisraʾel|Yisřāʾél]] se compromete por escrito a seguir la Tōřāh. La primera firma es la de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], y el nombre de Ḥăkhalyāh está ahí otra vez (*Nehemías* 10:2 (10:1)). Del propio Ḥăkhalyāh, la Biblia no cuenta nada.
 
 ## Ver también
 

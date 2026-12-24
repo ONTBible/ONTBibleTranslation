@@ -8,13 +8,13 @@
 - *me*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yiřməyāh* / יִרְמְיָה) quizá significa «Yāh desata». *Yāh* es una forma corta de **YHWH**.
 
 ## El río crecido
 
-Yiřməyāh es «*el quinto*» de los once jefes de Gād (*1 Crónicas* 12:11 (12:10)). Para venir, su tropa cruzó el Yařdén en el primer mes del año. Es la primavera: la nieve se derrite, y el río «*llena todas sus orillas*» (*1 Crónicas* 12:16 (12:15)). En esa estación, cruzar es peligroso. Ellos cruzaron.
+Yiřməyāh es «*el quinto*» de los once jefes de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 12:11 (12:10)). Para venir, su tropa cruzó el [[Yarden|Yařdén]] en el primer mes del año. Es la primavera: la nieve se derrite, y el río «*llena todas sus orillas*» (*1 Crónicas* 12:16 (12:15)). En esa estación, cruzar es peligroso. Ellos cruzaron.
 
 El décimo jefe tiene casi el mismo nombre, con una sílaba más: [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]]. Es el número lo que los distingue.
 

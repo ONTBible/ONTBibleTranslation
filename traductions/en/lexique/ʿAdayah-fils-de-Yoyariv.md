@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה) means “**YHWH** has adorned himself”, as one puts on jewels.
 
 ## An ancestor halfway along
 
-[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], of the tribe of Yəhūdāh, is one of the leaders who live in Yəřūshālayim after the return from Bāvèl. The verse traces his family back over seven names. ʿĂdāyāh is the fourth, starting from him (*Nehemiah* 11:5). A [[ʿAdayah-fils-de-Yeroḥam|kohén of the same name]] lives in Yəřūshālayim at that time and appears in the same chapter (*Nehemiah* 11:12). It is neither the same tribe nor the same generation.
+[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], of the tribe of [[Yehudah|Yəhūdāh]], is one of the leaders who live in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The verse traces his family back over seven names. ʿĂdāyāh is the fourth, starting from him (*Nehemiah* 11:5). A [[ʿAdayah-fils-de-Yeroḥam|kohén of the same name]] lives in [[Yerushalayim|Yəřūshālayim]] at that time and appears in the same chapter (*Nehemiah* 11:12). It is neither the same tribe nor the same generation.
 
 ## See also
 

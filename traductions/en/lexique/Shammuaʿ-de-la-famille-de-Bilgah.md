@@ -10,13 +10,13 @@
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shammūaʿ* / שַׁמּוּעַ). We recognize in it the letters of the verb *shāmaʿ*, to hear. The exact meaning of the name is not certain.
 
 ## When the turn of Bilgāh comes
 
-The families of **kohănīm** do not all serve at the sanctuary at the same time. Each has its turn, and the order had been drawn by lot in the time of Dāwid (*1 Chronicles* 24:5). That of [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] had received the fifteenth place. After the return from Bāvèl, under the high **kohén** Yōyāqīm, it is Shammūaʿ who leads it (*Nehemiah* 12:18). A son of [[Shammuaʿ-fils-de-Dawid|Dāwid]] bore the same name.
+The families of **kohănīm** do not all serve at the sanctuary at the same time. Each has its turn, and the order had been drawn by lot in the time of [[Dawid|Dāwid]] (*1 Chronicles* 24:5). That of [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] had received the fifteenth place. After the return from [[Bavel|Bāvèl]], under the high **kohén** [[Yoyaqim|Yōyāqīm]], it is Shammūaʿ who leads it (*Nehemiah* 12:18). [[Dawid|A son of Dāwid]] bore the same name.
 
 ## The same name
 

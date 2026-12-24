@@ -6,19 +6,19 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Zavdī* / זַבְדִּי). The name comes from a word that means “present”.
 
 ## The house pointed out
 
-After the defeat at ʿAy, Yəhōshuaʿ gets up early and has Yisřāʾél come forward, tribe by tribe. Yəhūdāh is taken. Then, in Yəhūdāh, the clan of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Then, in this clan, the house of Zavdī (*Joshua* 7:17).
+After the defeat at [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] gets up early and has [[Yisraʾel|Yisřāʾél]] come forward, tribe by tribe. [[Yehudah|Yəhūdāh]] is taken. Then, in [[Yehudah|Yəhūdāh]], the clan of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Then, in this clan, the house of Zavdī (*Joshua* 7:17).
 
-What remains is to bring forward the men of this house, one by one. The lot falls on [[ʿAkhan|ʿĀkhān]], “*son of Kařmī, son of Zavdī, son of Zèřaḥ, of the tribe of Yəhūdāh*” (*Joshua* 7:18). He is the one who stole what belonged to **YHWH**. Zavdī is his grandfather; he is not accused himself.
+What remains is to bring forward the men of this house, one by one. The lot falls on [[ʿAkhan|ʿĀkhān]], “*son of [[Karmi-fils-de-Zavdi|Kařmī]], son of Zavdī, son of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], of the tribe of [[Yehudah|Yəhūdāh]]*” (*Joshua* 7:18). He is the one who stole what belonged to **YHWH**. Zavdī is his grandfather; he is not accused himself.
 
 ## Zavdī or Zimřī
 
-*1 Chronicles* 2:6 counts five sons of Zèřaḥ. The first is called Zimřī there, and no Zavdī is found. In Hebrew, the two names look alike, and it is often thought that this is the same man. The four others bear the names of well-known wise men, [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] and [[Heman-fils-de-Zeraḥ|Hémān]] for example. The text does not explain the difference.
+*1 Chronicles* 2:6 counts five sons of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. The first is called Zimřī there, and no Zavdī is found. In Hebrew, the two names look alike, and it is often thought that this is the same man. The four others bear the names of well-known wise men, [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] and [[Heman-fils-de-Zeraḥ|Hémān]] for example. The text does not explain the difference.
 
 ## See also
 

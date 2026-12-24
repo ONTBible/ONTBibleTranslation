@@ -9,25 +9,25 @@
 - *ʿ*: Die Kehle wird an derselben Stelle eng wie beim Anhauchen einer Fensterscheibe, und die Stimme klingt trotzdem durch. Der Laut ist voll, ein wenig gepresst.
 - *a*: Das kleine *a* am Ende kommt von selbst, weil sich der Mund vor dem letzten Laut öffnen muss. Man betont es nicht.
 
-## Der shém
+## Der **Shém**
 
 Hier geht es um Yéshūaʿ von [[Natsrat|Nātsəřath]], ==*ha-Māshīaḥ*, den Gesalbten==. So antwortet [[Kéfāʾ]], als man ihn fragt, wer er ist (*Markus* 8:29).
 
 (*Yéshūaʿ* / יֵשׁוּעַ) ist ==derselbe **shém**== wie der von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], dem Nachfolger von [[Moshèh]], in der Form, die ihm das Hebräisch des Zweiten Tempels gibt. Der hebräische Text zeigt es selbst, und zwar auf zwei Arten.
 
-Der **kohén gādōl**, der mit [[Zerubbavel|Zəřubbāvèl]] aus dem Exil heimkehrt, heißt bei den **nəvīʾīm** [[Ḥaggai|Ḥaggay]] und [[Zekharyah-le-naviʾ|Zəkhařyāh]] *Yəhōshuaʿ* und in der Erzählung von ʿÈzřāʾ und [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] *Yéshūaʿ*: Es ist [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, Sohn von Yəhōtsādāq]]. ==Ein einziger Mann, zwei Zeitalter der Sprache.==
+Der **kohén gādōl**, der mit [[Zerubbavel|Zəřubbāvèl]] aus dem Exil heimkehrt, heißt bei den **nəvīʾīm** [[Ḥaggai|Ḥaggay]] und [[Zekharyah-le-naviʾ|Zəkhařyāh]] *Yəhōshuaʿ* und in der Erzählung von [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] und [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] *Yéshūaʿ*: Es ist [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ, Sohn von Yəhōtsādāq]]. ==Ein einziger Mann, zwei Zeitalter der Sprache.==
 
-Und *Nehemia* 8:17 will sagen, seit wann das Hüttenfest nicht mehr so gefeiert worden war, und geht zurück „*bis zu den Tagen von Yéshūaʿ bin Nūn*“: der Sohn von [[Nūn]] selbst, mit der kurzen Form genannt.
+Und *Nehemia* 8:17 will sagen, seit wann das Hüttenfest nicht mehr so gefeiert worden war, und geht zurück „*bis zu den Tagen von Yéshūaʿ bin [[Nun|Nūn]]*“: der Sohn von [[Nūn]] selbst, mit der kurzen Form genannt.
 
 Die Wurzel ist die von *yāshaʿ* (יָשַׁע): ==befreien, aus einer Gefahr herausholen==. Lange hat man sie mit einem arabischen Wort zusammengebracht, das den Raum meint, „dem Platz machen, der keinen mehr hat“; diese Verbindung ist heute umstritten.
 
 Die lange Form beginnt mit dem Namen von **YHWH**: ==**YHWH** befreit==. Die kurze Form hat diesen Anfang zusammengezogen. Das Subjekt des Satzes bleibt **YHWH** und nicht der, der den Namen trägt.
 
-Das Griechische unterscheidet gar nichts mehr. *Hebräer* 4:8 und *Apostelgeschichte* 7:45 sprechen vom Sohn von Nūn und schreiben Ἰησοῦς — genau das Wort, das überall sonst in diesen Büchern den Mann aus [[Natsrat|Nātsəřath]] nennt. ==„Josua“ und „Jesus“ sind ein einziger Name==, den die Geschichte der Übersetzungen in zwei Teile geschnitten hat.
+Das Griechische unterscheidet gar nichts mehr. *Hebräer* 4:8 und *Apostelgeschichte* 7:45 sprechen vom Sohn von [[Nun|Nūn]] und schreiben Ἰησοῦς — genau das Wort, das überall sonst in diesen Büchern den Mann aus [[Natsrat|Nātsəřath]] nennt. ==„Josua“ und „Jesus“ sind ein einziger Name==, den die Geschichte der Übersetzungen in zwei Teile geschnitten hat.
 
 ## Ein Name für jedermann
 
-Man muss sich vorstellen, wie gewöhnlich er war. Der hebräische Text gibt ihn Familien, die aus dem Exil heimgekehrt sind (*Esra* 2:6), Leviten (*Esra* 2:40), einer der Abteilungen der **kohănīm**, der neunten, die das Los bestimmt (*1. Chronik* 24:11) — und sogar einem kleinen Ort im Süden (*Nehemia* 11:26). Die *ʾIggəřōth* und die *Gəvūřōth ha-Nəvīʾīm* zeigen ihn genauso verbreitet. [[Shaʾul-de-Tarsos|Shāʾūl]] grüßt einen Mitarbeiter, „*Yéshūaʿ, genannt* Ioustos“ (Justus) (*Kolosser* 4:11). Auf *Kupros* (Zypern) heißt ein Magier *Bař-Yéshūaʿ*, „Sohn von Yéshūaʿ“ (*Apostelgeschichte* 13:6).
+Man muss sich klarmachen, wie gewöhnlich er war. Im hebräischen Text tragen ihn Familien, die aus dem Exil zurückgekehrt sind (*Esra* 2:6), [[Lewi|Ləwiyyim]] (*Esra* 2:40), eine der Abteilungen der **kohănīm**, die neunte, die das Los bestimmt (*1. Chronik* 24:11) — und sogar ein kleiner Ort im Süden (*Nehemia* 11:26). Die *ʾIggəřōth* und die *Gəvūřōth ha-Nəvīʾīm* zeigen ihn genauso alltäglich. [[Shaʾul-de-Tarsos|Shāʾūl]] übermittelt den Gruß eines Mitarbeiters, „*Yéshūaʿ, genannt* [[Ioustos-appele-aussi-Yeshuaʿ|Ioustos]]“ (Justus) (*Kolosser* 4:11). Auf [[Kupros|Kupros]] (Zypern) heißt ein Zauberer [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]], „Sohn von Yéshūaʿ“ (*Apostelgeschichte* 13:6).
 
 Daher die Art, ihn zu bezeichnen. Man sagt nicht nur „Yéshūaʿ“: Man sagt ==„Yéshūaʿ von [[Natsrat|Nātsəřath]]“== (*Markus* 1:24; 10:47), so wie man einen Mann vom Dorf nach seinem Dorf nennt. Der Name reicht nicht, um zu sagen, wer gemeint ist; der Ort sagt es.
 

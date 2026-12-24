@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zamzummīm* / זַמְזֻמִּים) — ==la etimología no se conoce==, y la ONT no decide.
 
@@ -25,13 +25,13 @@ Un solo versículo los nombra, y ==no habla primero de ellos, sino de quién los
 
 El versículo forma parte de un pasaje que ==repite tres veces el mismo gesto==, para tres pueblos vecinos de [[Yisřāʾél]]:
 
-- [[Mōʾāv]] tomó el país de los [[ʾÉmīm]], a quienes los Mōʾāvīm llamaban así;
+- [[Mōʾāv]] tomó el país de los [[ʾÉmīm]], a quienes los [[Moʾav|Mōʾāvīm]] llamaban así;
 - los hijos de [[ʿAmmōn]] tomaron el de los Zamzummīm;
 - los hijos de [[ʿÉsāw]] tomaron [[Séʿīř]] a los [[Ḥořīm]].
 
-Se añade un cuarto caso, en una frase: los Kaftořīm, salidos de Kaftōř, destruyeron a los ʿAwwīm cerca de ʿAzzāh, y habitaron en su lugar (2:23).
+Se añade un cuarto caso, en una frase: los [[Kaftorim|Kaftořīm]], salidos de [[Kaftorim|Kaftōř]], destruyeron a los [[ʿAwwim|ʿAwwīm]] cerca de [[ʿAzzah|ʿAzzāh]], y habitaron en su lugar (2:23).
 
-Para los dos primeros, el texto nombra al pueblo antiguo ==en la lengua del que lo reemplazó==. Y para los tres vecinos, **YHWH** dice haber ==dado== el país: *ʿĀř* a los hijos de [[Lōt]], [[Séʿīř]] a [[ʿÉsāw]]. Justo antes, *Deuteronomio* 2:19 ha dado la orden: no toques a los hijos de [[ʿAmmōn]], *porque es a los hijos de [[Lōt]] a quienes di este país*.
+Para los dos primeros, el texto nombra al pueblo antiguo ==en la lengua del que lo reemplazó==. Y para los tres vecinos, **YHWH** dice haber ==dado== el país: [[ʿAr|ʿĀř]] a los hijos de [[Lōt]], [[Séʿīř]] a [[ʿÉsāw]]. Justo antes, *Deuteronomio* 2:19 ha dado la orden: no toques a los hijos de [[ʿAmmōn]], *porque es a los hijos de [[Lōt]] a quienes di este país*.
 
 ==El texto reconoce a los vecinos una historia propia==, con sus propios pueblos de antes, y el mismo **YHWH** por encima.
 

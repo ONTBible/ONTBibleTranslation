@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yaḥzéřāh* / יַחְזֵרָה). We do not know what this name means. No one else bears it in the Bible.
 
 ## Read only once
 
-Yaḥzéřāh is in the middle of a line of **kohănīm**: son of [[Meshullam-fils-de-Meshillemit|Məshullām]], father of [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] (*1 Chronicles* 9:12). The line belongs to Maʿsay, who lives in Yəřūshālayim after the return from Bāvèl.
+Yaḥzéřāh is in the middle of a line of **kohănīm**: son of [[Meshullam-fils-de-Meshillemit|Məshullām]], father of [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] (*1 Chronicles* 9:12). The line belongs to [[Maʿsay]], who lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]].
 
 *Nehemiah* 11:13 copies more or less the same sequence. Where Yaḥzéřāh is expected, we read ʾAḥzay. The two names have letters in common. One is perhaps another form of the other.
 

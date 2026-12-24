@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Pāséaḥ* / פָּסֵחַ). El nombre significa «el cojo».
 
 ## Un nombre sacado del cuerpo
 
-¿Cojeaba de verdad? El texto no lo dice. El nombre podía venir también de un antepasado. Pāséaḥ es el segundo de los tres hijos de [[ʾEshton|ʾÈshtōn]], en la tribu de Yəhūdāh (*1 Crónicas* 4:12).
+¿Cojeaba de verdad? El texto no lo dice. El nombre podía venir también de un antepasado. Pāséaḥ es el segundo de los tres hijos de [[ʾEshton|ʾÈshtōn]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:12).
 
-El mismo nombre vuelve siglos más tarde. [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Una familia]] que sirve en el templo lo lleva en la vuelta de Bāvèl (*Esdras* 2:49). El hijo de [[Paseaḥ-pere-de-Yoyadaʿ|otro Pāséaḥ]] repara una puerta de Yəřūshālayim (*Nehemías* 3:6).
+El mismo nombre vuelve siglos más tarde. [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Una familia]] que sirve en el templo lo lleva en la vuelta de [[Bavel|Bāvèl]] (*Esdras* 2:49). El hijo de [[Paseaḥ-pere-de-Yoyadaʿ|otro Pāséaḥ]] repara una puerta de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:6).
 
 ## Ver también
 

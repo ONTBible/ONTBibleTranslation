@@ -7,15 +7,15 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Qōlāyāh* / קוֹלָיָה) significa «voz de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## La voz y la mentira
 
-Su hijo [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] está en Bāvèl y habla a los exiliados en nombre de **YHWH**. [[Yirmeyahu|Yiřməyāhū]] lo acusa de mentir (*Jeremías* 29:21). El padre se llama «voz de Yāh», y el hijo atribuye a **YHWH** palabras que él no ha dicho.
+Su hijo [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]] está en [[Bavel|Bāvèl]] y habla a los exiliados en nombre de **YHWH**. [[Yirmeyahu|Yiřməyāhū]] lo acusa de mentir (*Jeremías* 29:21). El padre se llama «voz de Yāh», y el hijo atribuye a **YHWH** palabras que él no ha dicho.
 
-El texto no subraya este contraste. Tampoco dice si Qōlāyāh estaba en Bāvèl con su hijo.
+El texto no subraya este contraste. Tampoco dice si Qōlāyāh estaba en [[Bavel|Bāvèl]] con su hijo.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yishshiyyāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
 
 ## “The brother of Mīkhāh”
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] is an uncle of Moshèh. His house has two chiefs in the time of [[Dawid|Dāwid]]: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] the first, Yishshiyyāh the second (*1 Chronicles* 23:20). In the next list, he is introduced by his elder brother: “*the brother of Mīkhāh, Yishshiyyāh*”. A [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]] is mentioned after him, as his son (*1 Chronicles* 24:25). In the same place, [[Yishshiyyah-fils-de-Reḥavyah|another Yishshiyyāh]] is the chief of a family that descends from Moshèh (*1 Chronicles* 24:21).
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] is an uncle of [[Mosheh|Moshèh]]. His house has two chiefs in the time of [[Dawid|Dāwid]]: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] the first, Yishshiyyāh the second (*1 Chronicles* 23:20). In the next list, he is introduced by his elder brother: “*the brother of [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], Yishshiyyāh*”. A [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]] is mentioned after him, as his son (*1 Chronicles* 24:25). In the same place, [[Yishshiyyah-fils-de-Reḥavyah|another Yishshiyyāh]] is the chief of a family that descends from [[Mosheh|Moshèh]] (*1 Chronicles* 24:21).
 
 ## See also
 

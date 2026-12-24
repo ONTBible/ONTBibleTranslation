@@ -1,0 +1,45 @@
+# Tsilləthay、Shimʿīの息子
+
+## 発音
+
+*tsil-le-THAI* — *THAI*を強く発音します。
+
+- *ts*：「ツ」の最初の音。一息で出します。
+- *le*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
+- *ll*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Tsilləthay* / צִלְּתַי)。この名は*tsél*、「影」から来ています。日ざしの強い国では、影は守ってくれるものです。
+
+## 九人兄弟の五番目
+
+Tsilləthayは、[[Binyamin|Binyāmin]]の部族の[[Shimʿi-pere-de-Yaqim|Shimʿī]]の息子です（*歴代誌上* 8:20）。その家族は、[[Yerushalayim|Yəřūshālayim]]に住む家族の一つです（*歴代誌上* 8:28）。
+
+[[Tsilletay-chef-de-mille-de-Menashsheh|もう一人のTsilləthay]]は、[[Menashsheh|Mənashshèh]]の部族の人で、千人の長です。[[Dawid|Dāwid]]が[[Tsiqlag|Tsīqəlag]]へ戻るとき、仲間を離れて彼に加わります（*歴代誌上* 12:21 (12:20)）。
+
+## あわせて読む
+
+家：父[[Shimʿi-pere-de-Yaqim|Shimʿī]]。
+
+兄弟：[[Yaqim-fils-de-Shimʿi|Yāqīm]]、[[Zikhri-fils-de-Shimʿi|Zikhřī]]、[[Zavdi-fils-de-Shimʿi|Zavdī]]、[[ʾEliʿenay|ʾĔlīʿénay]]、[[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél]]、[[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh]]、[[Beraʾyah|Bəřāʾyāh]]、[[Shimrat|Shimřāth]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Tsilletay-chef-de-mille-de-Menashsheh|Tsilləthay、Mənashshèhの千人の長]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、צִלְּתַיの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6769番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · צִלְּתַי
+
+この名を持つ人は何人もいます。6769番は、その全員に共通の番号です。

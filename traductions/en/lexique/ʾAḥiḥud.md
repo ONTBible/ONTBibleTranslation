@@ -9,19 +9,19 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīḥud* / אֲחִיחֻד). The beginning of the name is *ʾāḥ*, the brother. The end is not clear.
 
 ## A family moved away
 
-The sons of ʾÉḥūd are family leaders at Gèvaʿ, a town of Binyāmin. They are taken by force to Mānāḥath (*1 Chronicles* 8:6). The text adds, about [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] it seems: “*it was he who took them away, and he fathered ʿUzzāʾ and ʾĂḥīḥud*” (*1 Chronicles* 8:7).
+The sons of [[ʾEḥud|ʾÉḥūd]] are family leaders at [[Gevaʿ|Gèvaʿ]], a town of [[Binyamin|Binyāmin]]. They are taken by force to [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Chronicles* 8:6). The text adds, about [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] it seems: “*it was he who took them away, and he fathered [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and ʾĂḥīḥud*” (*1 Chronicles* 8:7).
 
-Who then is ʾĂḥīḥud's father? Géřāʾ, if we follow the sentence. He is also placed among the sons of [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]. The passage is so tightly packed that both readings exist.
+Who then is ʾĂḥīḥud's father? [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], if we follow the sentence. He is also placed among the sons of [[ʾEḥud|ʾÉḥūd]]. The passage is so tightly packed that both readings exist.
 
 ## See also
 
-House: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], the father.
+His house: [[ʾEḥud|ʾÉḥūd]], perhaps his father.
 
 Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] and [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
 

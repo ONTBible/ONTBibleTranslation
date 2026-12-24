@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי) viene de *zākhař*, acordarse. El sentido exacto no es seguro.
 
 ## Tres muertos alrededor del trono
 
-Zikhřī es un **gibbōř**, un combatiente poderoso, de la tribu de ʾÈfřayim. Lucha en el ejército del septentrión contra Yəhūdāh. ==Mata a tres hombres de la corte de ʾĀḥāz==: [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], hijo del **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], jefe del palacio, y [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], el segundo del reino (*2 Crónicas* 28:7). El texto no dice dónde, ni si fue el mismo día. Zikhřī no vuelve a aparecer después en el relato.
+Zikhřī es un **gibbōř**, un combatiente poderoso, de la tribu de [[ʾEfrayim|ʾÈfřayim]]. Lucha en el ejército del septentrión contra [[Yehudah|Yəhūdāh]]. ==Mata a tres hombres de la corte de [[ʾAḥaz|ʾĀḥāz]]==: [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], hijo del **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], jefe del palacio, y [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], el segundo del reino (*2 Crónicas* 28:7). El texto no dice dónde, ni si fue el mismo día. Zikhřī no vuelve a aparecer después en el relato.
 
 ## El mismo nombre
 

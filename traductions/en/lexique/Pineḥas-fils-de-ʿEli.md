@@ -7,15 +7,15 @@
 - *nuh*: a very short *uh*, almost swallowed.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
-(*Pīnəḥās* / פִּינְחָס). The name comes from the language of Mitsřayim and means “the man with black skin”, the man from the land of Kūsh. A grandson of [[ʾAharon|ʾAhăřon]] already bore it.
+(*Pīnəḥās* / פִּינְחָס). The name comes from the language of [[Mitsrayim|Mitsřayim]] and means “the man with black skin”, the man from the land of [[Koush|Kūsh]]. A grandson of [[ʾAharon|ʾAhăřon]] already bore it.
 
 ## Kohén at Shiloh
 
 Pīnəḥās serves in the house of **YHWH** with his brother [[Ḥofni|Ḥofnī]]. Both take the meat of the sacrifices before the time and by force. Their father reproaches them. They do not listen to him (*1 Samuel* 2:25).
 
-When Yisřāʾél fights against the Pəlishtīm, the people of the coast, they follow the ark, the chest of **YHWH**, right onto the battlefield. They die there on the same day.
+When [[Yisraʾel|Yisřāʾél]] fights against the [[Pelishtim|Pəlishtīm]], the people of the coast, they follow the ark of **YHWH** right onto the battlefield. They die there on the same day.
 
 ## The birth of a son
 
@@ -25,7 +25,7 @@ She dies after calling him [[ʾI-Khavod|ʾĪ-Khāvōd]], “without glory” (*1
 
 ## His descendants
 
-Pīnəḥās has another son, [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]. So the family goes on giving **kohănīm**. In the time of Shāʾūl, one of them is introduced as “*son of ʾĂḥitūv, brother of ʾĪ-Khāvōd, son of Pīnəḥās, son of ʿÉlī*” (*1 Samuel* 14:3).
+Pīnəḥās has another son, [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]. So the family goes on giving **kohănīm**. In the time of [[Shaʾul-fils-de-Qish|Shāʾūl]], one of them is introduced as “*son of [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]], brother of [[ʾI-Khavod|ʾĪ-Khāvōd]], son of Pīnəḥās, son of [[ʿEli-kohen-à-Shiloh|ʿÉlī]]*” (*1 Samuel* 14:3).
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shèmaʿ* / שֶׁמַע) comes from the verb *shāmaʿ*, to hear. It is “what is heard”, a piece of news, a sound.
 

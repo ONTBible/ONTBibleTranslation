@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*ʿĂmāléq* / עֲמָלֵק) — ==no one knows what this name means==. The text does not explain it, and the dictionaries give no origin for it.
 
@@ -15,11 +15,11 @@ The name first means ==a man==, then ==the people that comes from him==: the tex
 
 ## The man
 
-He is the grandson of [[ʿÉsāw]]. His father is [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], the eldest son; his mother is Timnāʿ, a concubine (*Genesis* 36:12). He becomes one of the clan chiefs of [[ʾĔdōm]] (36:16). That is all the text says about him.
+He is the grandson of [[ʿÉsāw]]. His father is [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], the eldest son; his mother is [[Timnaʿ|Timnāʿ]], a concubine (*Genesis* 36:12). He becomes one of the clan chiefs of [[ʾĔdōm]] (36:16). That is all the text says about him.
 
 ## The people, at the first step out of Mitsřayim
 
-The sons of [[Yisřāʾél]] have just crossed the sea and are camping at Řəfīdīm, in the desert. “*And ʿĂmāléq came, and fought [[Yisřāʾél]]*” (*Exodus* 17:8).
+The sons of [[Yisřāʾél]] have just crossed the sea and are camping at [[Refidim|Řəfīdīm]], in the desert. “*And ʿĂmāléq came, and fought [[Yisřāʾél]]*” (*Exodus* 17:8).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] goes down to fight; [[Moshèh]] goes up the hill, the staff of **ʾĔlohīm** in his hand. “*When [[Moshèh]] raised his hand, [[Yisřāʾél]] had the upper hand; when he let it rest, ʿĂmāléq had the upper hand*” (17:11). The verb is **gāvař**. His hands grow heavy; [[ʾAhăřon]] and [[Ḥur-de-Yehudah|Ḥūř]] hold them up, one on each side, until sunset.
 
@@ -39,9 +39,9 @@ And the commandment closes on two orders that seem to contradict each other: “
 
 [[Bilʿām]], from the top of a hill, sees ʿĂmāléq and says: “*the first of the **gōyim** is ʿĂmāléq; and his end, all the way to ruin*” (*Numbers* 24:20). *Řéʾshīth* and *ʾaḥăřīth*: the beginning and the end in a single verse.
 
-The first king, Shāʾūl, son of [[Qīsh]], is ordered to devote ʿĂmāléq to destruction. He spares king ʾĂgāg and the best of the flock (*1 Samuel* 15:9) — and [[Shemuʾel|Shəmūʾél]] announces to him that the kingship is taken away from him.
+The first king, [[Shaʾul-fils-de-Qish|Shāʾūl]], son of [[Qīsh]], is ordered to devote ʿĂmāléq to destruction. He spares king [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] and the best of the flock (*1 Samuel* 15:9) — and [[Shemuʾel|Shəmūʾél]] announces to him that the kingship is taken away from him.
 
-Centuries later, at the court of Persia, the enemy of the sons of [[Yehudah|Yəhūdāh]] is called [[Hāmān]], “*the ʾĂgāgī*” (*Esther* 3:1); and the one who stands up to him, [[Mordekhai|Mořdŏkhay]], descends from [[Qīsh]] (*Esther* 2:5). ==The book does not speak the name of ʿĂmāléq.== It only sets, face to face, the name of ʾĂgāg and the house of [[Qīsh]]. The ancient readers made the connection: in the first century, Josephus writes that [[Hāmān]] was ==an Amalekite by birth==.
+Centuries later, at the court of Persia, the enemy of the sons of [[Yehudah|Yəhūdāh]] is called [[Hāmān]], “*the ʾĂgāgī*” (*Esther* 3:1); and the one who stands up to him, [[Mordekhai|Mořdŏkhay]], descends from [[Qīsh]] (*Esther* 2:5). ==The book does not speak the name of ʿĂmāléq.== It only sets, face to face, the name of [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]] and the house of [[Qīsh]]. The ancient readers made the connection: in the first century, Josephus writes that [[Hāmān]] was ==an Amalekite by birth==.
 
 ## See also
 

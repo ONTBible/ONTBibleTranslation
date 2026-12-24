@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yèḥdəyāhū* / יֶחְדְּיָהוּ) means “may **YHWH** give joy”. It ends with Yāhū, a short form of **YHWH**.
 
 ## Among the descendants of Moshèh
 
-The **kohănīm** have received their divisions. The text moves on to the “*rest of the sons of Léwī*”. Yèḥdəyāhū is the first new name. He is of the family of [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]], who descends from [[Mosheh|Moshèh]] (*1 Chronicles* 24:20). Here “son” can mean descendant. [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Another Yèḥdəyāhū]] lives at the same time. He looks after the female donkeys of [[Dawid|Dāwid]] (*1 Chronicles* 27:30).
+The **kohănīm** have received their divisions. The text moves on to the “*rest of the sons of [[Lewi|Léwī]]*”. Yèḥdəyāhū is the first new name. He is of the family of [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]], who descends from [[Mosheh|Moshèh]] (*1 Chronicles* 24:20). Here “son” can mean descendant. [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Another Yèḥdəyāhū]] lives at the same time. He looks after the female donkeys of [[Dawid|Dāwid]] (*1 Chronicles* 27:30).
 
 ## See also
 

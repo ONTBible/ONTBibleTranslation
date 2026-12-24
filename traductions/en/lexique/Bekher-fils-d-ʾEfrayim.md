@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bèkhèř* / בֶּכֶר). The name means “young camel”.
 
 ## Present in one list, missing from the other
 
-Bèkhèř is the second of the three sons of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] counted at the edge of the Yařdén, before the entry into Kənaʿan. His family is called the Bakhřī (*Numbers* 26:35).
+Bèkhèř is the second of the three sons of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] counted at the edge of the [[Yarden|Yařdén]], before the entry into [[Kenaʿan|Kənaʿan]]. His family is called the Bakhřī (*Numbers* 26:35).
 
-*1 Chronicles* 7:20 gives another list of the descendants of ʾÈfřayim. Bèkhèř is not in it. A son of Binyāmin, [[Bekher-fils-de-Binyamin|Bèkhèř]], bears the same name. He, on the contrary, is missing from the count in the book of *Numbers*. The Bible does not explain these absences.
+*1 Chronicles* 7:20 gives another list of the descendants of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Bèkhèř is not in it. A son of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], [[Bekher-fils-de-Binyamin|Bèkhèř]], bears the same name. He, on the contrary, is missing from the count in the book of *Numbers*. The Bible does not explain these absences.
 
 ## See also
 

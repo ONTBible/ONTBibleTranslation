@@ -7,7 +7,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Qātān* / קָטָן) significa «pequeño».
 
@@ -15,7 +15,7 @@
 
 En el versículo, el nombre está escrito con el artículo: *ha-Qātān*, «el pequeño» (*Esdras* 8:12). Quizá era al principio un apodo, por la estatura o por la edad, el del más joven. El texto no lo explica.
 
-Este hombre es de la familia de [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]], exiliada en Bāvèl. Su hijo [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān]] trae de allí a ciento diez hombres hacia Yəřūshālayim, con ʿÈzřāʾ.
+Este hombre es de la familia de [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]], exiliada en [[Bavel|Bāvèl]]. Su hijo [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān]] trae de allí a ciento diez hombres hacia [[Yerushalayim|Yəřūshālayim]], con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]].
 
 ## Ver también
 

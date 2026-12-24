@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי) está vinculado al verbo *zākhař*, acordarse.
 
 ## Nombrado por su hijo
 
-El hijo de Zikhřī, [[Yoʾel-fils-de-Zikhri|Yōʾél]], es responsable de los hombres de Binyāmin que habitan en Yəřūshālayim (*Nehemías* 11:9). Yōʾél es un nombre extendido, y el del padre dice de cuál se habla. El libro de las *Crónicas* cita a tres Zikhřī en la tribu de Binyāmin (*1 Crónicas* 8:19, 23 y 27). El nombre era, pues, corriente en ella. A ninguno de ellos se lo da como padre de un Yōʾél.
+El hijo de Zikhřī, [[Yoʾel-fils-de-Zikhri|Yōʾél]], es responsable de los hombres de [[Binyamin|Binyāmin]] que habitan en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 11:9). Yōʾél es un nombre extendido, y el del padre dice de cuál se habla. El libro de las *Crónicas* cita a tres Zikhřī en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:19, 23 y 27). El nombre era, pues, corriente en ella. A ninguno de ellos se lo da como padre de un Yōʾél.
 
 ## Ver también
 

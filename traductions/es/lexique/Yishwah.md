@@ -8,7 +8,7 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yishwāh* / יִשְׁוָה). No se sabe qué significa este nombre. Se parece al verbo *shāwāh*, ser igual.
 
@@ -16,7 +16,7 @@
 
 [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] tiene un hijo llamado Yishwāh, y luego otro llamado [[Yishwi-fils-d-ʾAsher|Yishwī]] (*Génesis* 46:17; *1 Crónicas* 7:30). En hebreo solo cambia la última letra.
 
-A la orilla del Yařdén se cuentan los clanes de ʾĀshéř. El de Yishwī está, el de Yishwāh falta (*Números* 26:44). Quizá no tuvo descendencia. Quizá también el mismo nombre fue copiado dos veces. El texto no permite elegir.
+A la orilla del [[Yarden|Yařdén]] se cuentan los clanes de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. El de [[Yishwi-fils-d-ʾAsher|Yishwī]] está, el de Yishwāh falta (*Números* 26:44). Quizá no tuvo descendencia. Quizá también el mismo nombre fue copiado dos veces. El texto no permite elegir.
 
 ## Ver también
 

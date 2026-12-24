@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *shuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Shəfō* / שְׁפוֹ). We do not know what this name means.
 
 ## Not to be confused with Tsəfō
 
-In the same chapter of *Genesis*, two men have names that sound almost alike. [[Tsefo|Tsəfō]] is a grandson of ʿÉsāw, among the newcomers. Shəfō is a son of [[Shoval-fils-de-Seʿir|Shōvāl]], among the earlier inhabitants, the Ḥořī (*Genesis* 36:23).
+In the same chapter of *Genesis*, two men have names that sound almost alike. [[Tsefo|Tsəfō]] is a grandson of [[ʿEsaw|ʿÉsāw]], among the newcomers. Shəfō is a son of [[Shoval-fils-de-Seʿir|Shōvāl]], among the earlier inhabitants, the [[Ḥorim|Ḥořī]] (*Genesis* 36:23).
 
-Their names went through the same change: *1 Chronicles* writes Tsəfī for one (*1 Chronicles* 1:36) and Shəfī for the other (*1 Chronicles* 1:40).
+Their names went through the same change: *1 Chronicles* writes [[Tsefo|Tsəfī]] for one (*1 Chronicles* 1:36) and Shəfī for the other (*1 Chronicles* 1:40).
 
 ## See also
 

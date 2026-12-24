@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) means “**YHWH** is salvation”, **YHWH** saves. It is a short form of Yəhōshuaʿ.
 
 ## A man of Léwī
 
-Yéshūaʿ is of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]]. His son [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] is one of the four men present at the weighing of the gold, at the return of ʿÈzřāʾ (*Ezra* 8:33).
+Yéshūaʿ is of the tribe of [[Lewi|Léwī]]. His son [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] is one of the four men present at the weighing of the gold, at the return of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:33).
 
-The name is very common in those years. A [[Yeshuaʿ-fils-d-ʾAzanyah|family]] of Léwī has borne it since the first return (*Ezra* 2:40). “Son of Yéshūaʿ” could mean: of that family.
+The name is very common in those years. A [[Yeshuaʿ-fils-d-ʾAzanyah|family]] of [[Lewi|Léwī]] has borne it since the first return (*Ezra* 2:40). “Son of Yéshūaʿ” could mean: of that family.
 
 ## See also
 

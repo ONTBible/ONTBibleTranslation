@@ -10,15 +10,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Yəhōʿaddān* / יְהוֹעַדָּן). El comienzo del nombre, *Yəhō*, es una forma corta de **YHWH**. El sentido del resto no es seguro. Recuerda a una palabra hebrea que significa «placer».
 
 ## La madre de un mèlèkh
 
-Yəhōʿaddān es de Yəřūshālayim. Su hijo [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] se convierte en **mèlèkh** de Yəhūdāh a los veinticinco años (*2 Crónicas* 25:1). El libro nombra a la madre junto al hijo, como hace con la mayoría de los **məlākhīm** de Yəhūdāh.
+Yəhōʿaddān es de [[Yerushalayim|Yəřūshālayim]]. Su hijo [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] se convierte en **mèlèkh** de [[Yehudah|Yəhūdāh]] a los veinticinco años (*2 Crónicas* 25:1). El libro nombra a la madre junto al hijo, como hace con la mayoría de los **məlākhīm** de [[Yehudah|Yəhūdāh]].
 
-El reinado empieza después de un asesinato. Al padre, [[Yoʾash|Yōʾāsh]], lo mataron en su cama sus servidores. ʾĂmatsyāhū da muerte a los culpables, pero deja vivir a sus hijos (*2 Crónicas* 25:3-4). *2 Reyes* 14:2 cita también a Yəhōʿaddān, con una ortografía un poco diferente.
+El reinado empieza después de un asesinato. Al padre, [[Yoʾash|Yōʾāsh]], lo mataron en su cama sus servidores. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] da muerte a los culpables, pero deja vivir a sus hijos (*2 Crónicas* 25:3-4). *2 Reyes* 14:2 cita también a Yəhōʿaddān, con una ortografía un poco diferente.
 
 ## Ver también
 

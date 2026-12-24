@@ -7,15 +7,15 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Krēskēs* / Κρήσκης). It is a Latin name written in the Greek way. It means “the one who grows”.
 
 ## Gone to Galatia
 
-Shāʾūl, a prisoner, counts those who are no longer near him. [[Demas|Dēmas]] has abandoned him. Then come two names and two countries: “*Krēskēs to Galatia, [[Titos]] to Dalmatia*” (*2 Timothy* 4:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner, counts those who are no longer near him. [[Demas|Dēmas]] has abandoned him. Then come two names and two countries: “*Krēskēs to [[Galatia]], [[Titos]] to [[Dalmatia]]*” (*2 Timothy* 4:10).
 
-For Krēskēs, there is no reproach. He has probably gone to work, perhaps at Shāʾūl's request. Galatia is in the center of present-day Turkey. Assemblies were already living there: Shāʾūl wrote them the letter to the *Galatians*.
+For Krēskēs, there is no reproach. He has probably gone to work, perhaps at [[Shaʾul-de-Tarsos|Shāʾūl]]'s request. [[Galatia]] is in the center of present-day Turkey. Assemblies were already living there: [[Shaʾul-de-Tarsos|Shāʾūl]] wrote them the letter to the *Galatians*.
 
 ## How we know this
 

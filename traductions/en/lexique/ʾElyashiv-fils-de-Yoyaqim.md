@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) means “God restores”, God puts back in place.
 
 ## An office from father to son
 
-The high **kohén** is the first of those who serve in the sanctuary. After the return from Bāvèl, this office stays in the family of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. His son is [[Yoyaqim|Yōyāqīm]], and Yōyāqīm's son is ʾÈlyāshīv (*Nehemiah* 12:10). ʾÈlyāshīv's name is also used for dating: the leaders of the Ləwiyyim are written down “*in the days of ʾÈlyāshīv*” (*Nehemiah* 12:22).
+The high **kohén** is the first of those who serve in the sanctuary. After the return from [[Bavel|Bāvèl]], this office stays in the family of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. His son is [[Yoyaqim|Yōyāqīm]], and [[Yoyaqim|Yōyāqīm]]'s son is ʾÈlyāshīv (*Nehemiah* 12:10). ʾÈlyāshīv's name is also used for dating: the leaders of the [[Lewi|Ləwiyyim]] are written down “*in the days of ʾÈlyāshīv*” (*Nehemiah* 12:22).
 
 ## The builder of the gate
 
@@ -22,7 +22,7 @@ At the beginning of the work on the wall, a high **kohén** named [[ʾElyashiv-q
 
 ## A marriage that angers the governor
 
-One of his grandsons marries the daughter of [[Sanvallat]], the man who had mocked the builders of the wall. Nəḥèmyāh does not accept it: “*I drove him away from me*” (*Nehemiah* 13:28). The verse does not say what ʾÈlyāshīv thought of it.
+One of his grandsons marries the daughter of [[Sanvallat]], the man who had mocked the builders of the wall. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] does not accept it: “*I drove him away from me*” (*Nehemiah* 13:28). The verse does not say what ʾÈlyāshīv thought of it.
 
 ## See also
 

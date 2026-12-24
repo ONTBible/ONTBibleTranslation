@@ -7,13 +7,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Miqlōth* / מִקְלוֹת): we do not know what this name means.
 
 ## Two names for one month
 
-The troop of the second month belongs to Dōday, a man from the family of [[ʾAḥoaḥ|ʾĂḥōaḥ]]. But the verse adds at once: “*and Miqlōth, the chief*” (*1 Chronicles* 27:4). The sentence is short, and we do not know how the two men share the task. Miqlōth perhaps commands in the field, under the orders of Dōday. Their troop numbers 24,000 men, like the eleven others.
+The troop of the second month belongs to [[Dodo-pere-d-ʾElʿazar|Dōday]], a man from the family of [[ʾAḥoaḥ|ʾĂḥōaḥ]]. But the verse adds at once: “*and Miqlōth, the chief*” (*1 Chronicles* 27:4). The sentence is short, and we do not know how the two men share the task. Miqlōth perhaps commands in the field, under the orders of [[Dodo-pere-d-ʾElʿazar|Dōday]]. Their troop numbers 24,000 men, like the eleven others.
 
 ## The same name
 

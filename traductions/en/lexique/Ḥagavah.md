@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Ḥăgāvāh* / חֲגָבָה) means “locust”. It is one of the few insects that the law of Moshèh allows people to eat (*Leviticus* 11:22).
+(*Ḥăgāvāh* / חֲגָבָה) means “locust”. It is one of the few insects that the law of [[Mosheh|Moshèh]] allows people to eat (*Leviticus* 11:22).
 
 ## Two locusts in a row
 
-The sons of Ḥăgāvāh come back from Bāvèl with the other temple servants (*Ezra* 2:45; *Nehemiah* 7:48). Two names further on, *Ezra* cites the sons of [[Ḥagav|Ḥāgāv]], which also means “locust” (*Ezra* 2:46). *Nehemiah* has kept only one, Ḥăgāvāh. These two names, so close, may have misled the one who was copying. We do not know whether the two families were related.
+The sons of Ḥăgāvāh come back from [[Bavel|Bāvèl]] with the other temple servants (*Ezra* 2:45; *Nehemiah* 7:48). Two names further on, *Ezra* cites the sons of [[Ḥagav|Ḥāgāv]], which also means “locust” (*Ezra* 2:46). *Nehemiah* has kept only one, Ḥăgāvāh. These two names, so close, may have misled the one who was copying. We do not know whether the two families were related.
 
 ## How we know this
 

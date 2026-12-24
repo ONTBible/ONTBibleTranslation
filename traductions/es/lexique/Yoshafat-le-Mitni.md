@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōshāfāt* / יוֹשָׁפָט) significa «**YHWH** ha juzgado». *Yō* es una forma corta de **YHWH**.
 
 ## ¿De dónde viene el Mithnī?
 
-En la lista de los hombres de Dāwid, Yōshāfāt sigue a [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]. Es «*el Mithnī*» (*1 Crónicas* 11:43). La palabra indica un lugar o un clan, pero no aparece en ningún otro sitio. Ningún mapa puede situarlo.
+En la lista de los hombres de [[Dawid|Dāwid]], Yōshāfāt sigue a [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]. Es «*el Mithnī*» (*1 Crónicas* 11:43). La palabra indica un lugar o un clan, pero no aparece en ningún otro sitio. Ningún mapa puede situarlo.
 
-Más tarde, un **mèlèkh**, un rey de Yəhūdāh, llevará casi el mismo nombre, con una sílaba más: [[Yehoshafat|Yəhōshāfāt]]. El combatiente, en cambio, solo tiene este medio versículo.
+Más tarde, un **mèlèkh**, un rey de [[Yehudah|Yəhūdāh]], llevará casi el mismo nombre, con una sílaba más: [[Yehoshafat|Yəhōshāfāt]]. El combatiente, en cambio, solo tiene este medio versículo.
 
 ## El mismo nombre
 

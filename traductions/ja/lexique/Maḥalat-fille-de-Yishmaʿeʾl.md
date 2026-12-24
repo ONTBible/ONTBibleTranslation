@@ -1,0 +1,53 @@
+# Maḥălath、Yishmāʿéʾlの娘
+
+## 発音
+
+*ma-ḥa-LATH* — *LATH*を強く発音します。
+
+- *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
+- *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
+
+## **Shém**（名）
+
+(*Maḥălath* / מַחֲלַת)。この名の意味は分かっていません。
+
+## 父に喜ばれるための、三人目の妻
+
+[[ʿEsaw|ʿÉsāw]]には、もう二人の妻がいます。[[Kenaʿan|Kənaʿan]]の人々の中からめとった妻です。ある日彼は、父[[Yitsḥaq|Yitsḥāq]]が彼女たちに我慢できないのだと気づきます（*創世記* 28:8）。兄弟は、身内の中に**ʾishshāh**を探しに出たばかりです。[[ʿEsaw|ʿÉsāw]]も、少し似たことをします。おじの[[Yishmaʿeʾl|Yishmāʿéʾl]]のところへ行き、その娘Maḥălathを「*自分の妻たちに加えて*」めとるのです（*創世記* 28:9）。
+
+つまり、ほかの二人を去らせるわけではありません。そして、父が喜んだのかどうか、本文は語っていません。
+
+## もっと先に、別の名
+
+聖書がもう一度[[ʿEsaw|ʿÉsāw]]の家族を取り上げるとき、[[Yishmaʿeʾl|Yishmāʿéʾl]]の娘はBāsəmathという名です。やはり「[[Nevayot|Nəvāyōth]]*の姉妹*」です（*創世記* 36:3）。ですからおそらく、二つの名を持つ同じ女性なのでしょう。けれども本文は説明していません。
+
+彼女には、[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]という息子がいます（*創世記* 36:4）。孫のうち四人が、[[ʾEdom|ʾĔdōm]]の地で長になります（*創世記* 36:17）。彼女を通して、彼らは[[Yishmaʿeʾl|Yishmāʿéʾl]]と[[Yitsḥaq|Yitsḥāq]]の両方の、つまり[[ʾAvraham|ʾAvřāhām]]の二人の息子の子孫です。
+
+## あわせて読む
+
+家：父[[Yishmaʿeʾl|Yishmāʿéʾl]]。
+
+兄弟：[[Nevayot|Nəvāyōth]]、[[Qedar|Qédāř]]、[[ʾAdbeʾel|ʾAdbəʾél]]、[[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]]、[[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]]、[[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]]、[[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]、[[Ḥadad|Ḥădad]]、[[Temaʾ|Témāʾ]]、[[Yetur|Yətūř]]、[[Nafish|Nāfīsh]]、[[Qedmah|Qédmāh]]。
+
+この人の**ʾīsh**：[[ʿEsaw|ʿÉsāw]]。
+
+息子：[[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath、Řəḥavʿāmの妻]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は6回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מַחֲלַתの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、4258番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · מַחֲלַת
+
+この名を持つ人は何人もいます。4258番は、その全員に共通の番号です。

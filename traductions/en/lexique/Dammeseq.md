@@ -8,11 +8,11 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Dammèsèq* / דַּמֶּשֶׂק), ==Damascus==. When the word falls at a pause in the sentence, its vowel becomes longer and one says *Dammèsèq*. Where does the name come from? No one knows: it is older than the texts that carry it.
+(*Dammèsèq* / דַּמֶּשֶׂק), ==Damascus==. When the word falls at a pause in the sentence, its vowel becomes longer and one says *Dammāsèq*. Where does the name come from? No one knows: it is older than the texts that carry it.
 
-The city is built in an oasis, at the edge of the desert. Two rivers keep it alive, and an Aramean general is so proud of them that he prefers them to all the waters of Yisřāʾél (*2 Kings* 5:12). A king of Egypt, Thutmose III, already names it in the fifteenth century BCE.
+The city is built in an oasis, at the edge of the desert. Two rivers keep it alive, and an Aramean general is so proud of them that he prefers them to all the waters of [[Yisraʾel|Yisřāʾél]] (*2 Kings* 5:12). A king of [[Mitsrayim|Mitsřayim]], Thutmose III, already names it in the fifteenth century BCE.
 
 ## Twice in Genesis
 
@@ -20,7 +20,7 @@ It appears only twice in this book, and always from far off.
 
 The first time, it is a distance: [[ʾAvřām]] pursues the kings as far as [[Ḥōvāh]], north of Dammèsèq (*Genesis* 14:15). The second time, it is a name in a complaint: the man who might inherit from him is “*Dammèsèq [[ʾĔlīʿèzèř]]*” (15:2).
 
-Later, it becomes the head of a kingdom. “*The head of [[ʾĂřām]] is Dammèsèq*” (*Isaiah* 7:8). Its kings make war on Yisřāʾél, then treaties with it, and we even see a market of Yisřāʾél in its streets (*1 Kings* 20:34).
+Later, it becomes the head of a kingdom. “*The head of [[ʾĂřām]] is Dammèsèq*” (*Isaiah* 7:8). Its kings make war on [[Yisraʾel|Yisřāʾél]], then treaties with it, and we even see a market of [[Yisraʾel|Yisřāʾél]] in its streets (*1 Kings* 20:34).
 
 ## See also
 

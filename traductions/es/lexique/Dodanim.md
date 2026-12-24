@@ -6,7 +6,7 @@
 
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Dodānīm* / דֹּדָנִים), el cuarto hijo de [[Yawan|Yāwān]], lleva quizá ==un nombre mal copiado==.
 

@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*ʾAřtsāʾ* / אַרְצָא). El nombre parece venir de *ʾèřèts*, la tierra.
 
 ## La casa donde se bebía
 
-ʾAřtsāʾ es administrador: está «*sobre la casa*», es decir, dirige el palacio de Tiřtsāh. El **mèlèkh** [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] ha venido a beber a su casa y está ebrio. [[Zimri-melekh-pendant-sept-jours|Zimřī]], un oficial de los carros, elige ese momento para entrar y matarlo (*1 Reyes* 16:9-10).
+ʾAřtsāʾ es administrador: está «*sobre la casa*», es decir, dirige el palacio de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. El **mèlèkh** [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] ha venido a beber a su casa y está ebrio. [[Zimri-melekh-pendant-sept-jours|Zimřī]], un oficial de los carros, elige ese momento para entrar y matarlo (*1 Reyes* 16:9-10).
 
 ¿Estaba ʾAřtsāʾ en la conspiración? El texto no lo dice. Tampoco dice qué fue de él después.
 

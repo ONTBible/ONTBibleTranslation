@@ -9,19 +9,19 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ). The meaning is debated. The name perhaps means “Yāh unties, lets go”. *Yāhū*, at the end, is a form of **YHWH**.
 
 ## The same name as the nāvīʾ
 
-This man is not the famous **nāvīʾ**, the one who speaks in the book of *Jeremiah*. The other is from ʿĂnāthōth. This one is from Livnāh, a town of Yəhūdāh that the army of ʾAshshūř had attacked in the time of Ḥizqiyyāhū (*2 Kings* 19:8). The two men may have crossed paths: they belong to the same period.
+This man is not the famous **nāvīʾ**, the one who speaks in the book of *Jeremiah*. The other is from [[ʿAnatot|ʿĂnāthōth]]. This one is from Livnāh, a town of [[Yehudah|Yəhūdāh]] that the army of ʾAshshūř had attacked in the time of Ḥizqiyyāhū (*2 Kings* 19:8). The two men may have crossed paths: they belong to the same period.
 
 ## Two grandsons on the throne
 
-His daughter [[Ḥamutal|Ḥămūtal]] married the **mèlèkh** Yoʾshiyyāhū. Through her, he is the grandfather of two kings: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], who reigns three months (*2 Kings* 23:31), and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], who reigns eleven years (*2 Kings* 24:18).
+His daughter [[Ḥamutal|Ḥămūtal]] married the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Through her, he is the grandfather of two kings: [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], who reigns three months (*2 Kings* 23:31), and [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], who reigns eleven years (*2 Kings* 24:18).
 
-Each time, the text repeats the same phrase: “*Ḥămūtal, daughter of Yiřməyāhū, from Livnāh*”. That is all it tells about him.
+Each time, the text repeats the same phrase: “[[Ḥamutal|Ḥămūtal]]*, daughter of Yiřməyāhū, from [[Livnah|Livnāh]]*”. That is all it tells about him.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Zavdīʾél* / זַבְדִּיאֵל) significa «mi regalo es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
 
 ## El padre del primer mes
 
-El ejército de Dāwid está repartido en doce tropas. Cada una sirve un mes y luego vuelve a casa. La primera tropa, la del primer mes, tiene por jefe a [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], «*hijo de Zavdīʾél*» (*1 Crónicas* 27:2). Cuenta con 24 000 hombres. A Zavdīʾél solo se lo conoce por este hijo. El versículo siguiente añade que la familia desciende de Pèřèts, un hijo de Yəhūdāh. Dāwid también desciende de él.
+El ejército de [[Dawid|Dāwid]] está repartido en doce tropas. Cada una sirve un mes y luego vuelve a casa. La primera tropa, la del primer mes, tiene por jefe a [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], «*hijo de Zavdīʾél*» (*1 Crónicas* 27:2). Cuenta con 24 000 hombres. A Zavdīʾél solo se lo conoce por este hijo. El versículo siguiente añade que la familia desciende de [[Perets-fils-de-Yehudah|Pèřèts]], un hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. [[Dawid|Dāwid]] también desciende de él.
 
 ## Ver también
 

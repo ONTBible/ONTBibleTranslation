@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yəhōyādāʿ* / יְהוֹיָדָע) means “**YHWH** knows”.
 
 ## After ʾĂḥīthofèl
 
-The counselor to whom Dāwid listened most was [[ʾAḥitofel|ʾĂḥīthofèl]]. He betrayed him to follow ʾAvshālōm, the rebel son. Then, seeing that his advice was no longer listened to, he hanged himself (*2 Samuel* 17:23). He had to be replaced. “*After ʾĂḥīthofèl, Yəhōyādāʿ, son of Bənāyāhū, and ʾÈvyāthāř*” (*1 Chronicles* 27:34). So there are two men to take his place. ʾÈvyāthāř is a **kohén**, a man who serves at the altar. Of Yəhōyādāʿ, we know only his name and his father.
+The counselor to whom [[Dawid|Dāwid]] listened most was [[ʾAḥitofel|ʾĂḥīthofèl]]. He betrayed him to follow [[ʾAvshalom|ʾAvshālōm]], the rebel son. Then, seeing that his advice was no longer listened to, he hanged himself (*2 Samuel* 17:23). He had to be replaced. “*After [[ʾAḥitofel|ʾĂḥīthofèl]], Yəhōyādāʿ, son of [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], and [[ʾEvyatar|ʾÈvyāthāř]]*” (*1 Chronicles* 27:34). So there are two men to take his place. [[ʾEvyatar|ʾÈvyāthāř]] is a **kohén**, a man who serves at the altar. Of Yəhōyādāʿ, we know only his name and his father.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉfèř* / עֵפֶר). We do not know exactly what this name means. It resembles *ʿofèř*, the young of the doe.
 
 ## The third of the four
 
-[[ʿEzrah|ʿÈzřāh]] has four sons: Yèthèř, Mèřèd, ʿÉfèř and Yālōn (*1 Chronicles* 4:17). The rest of the list speaks only of the second, [[Mered|Mèřèd]], of his wives and of the villages that came from him. ʿÉfèř is left without known descendants. The family is placed with the tribe of Yəhūdāh. A grandson of ʾAvřāhām, much older, was also called ʿÉfèř (*Genesis* 25:4).
+[[ʿEzrah|ʿÈzřāh]] has four sons: [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[Mered|Mèřèd]], ʿÉfèř and [[Yalon|Yālōn]] (*1 Chronicles* 4:17). The rest of the list speaks only of the second, [[Mered|Mèřèd]], of his wives and of the villages that came from him. ʿÉfèř is left without known descendants. The family is placed with the tribe of [[Yehudah|Yəhūdāh]]. A grandson of [[ʾAvraham|ʾAvřāhām]], much older, was also called [[ʿEfer-fils-de-Midyan|ʿÉfèř]] (*Genesis* 25:4).
 
 ## See also
 

@@ -8,23 +8,23 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ) significa «Yāh ha construido». Yāh y Yāhū son formas cortas de **YHWH**.
 
 ## Un arpa
 
-[[Dawid|Dāwid]] quiere que el arca de **YHWH** entre en Yəřūshālayim con música. Pide a los jefes de los Ləwiyyim que coloquen cantores con arpas, liras y címbalos (*1 Crónicas* 15:16). Bənāyāhū está en segunda fila, detrás de los tres maestros. Toca el arpa con otros siete (*1 Crónicas* 15:20).
+[[Dawid|Dāwid]] quiere que el arca de **YHWH** entre en [[Yerushalayim|Yəřūshālayim]] con música. Pide a los jefes de los [[Lewi|Ləwiyyim]] que coloquen cantores con arpas, liras y címbalos (*1 Crónicas* 15:16). Bənāyāhū está en segunda fila, detrás de los tres maestros. Toca el arpa con otros siete (*1 Crónicas* 15:20).
 
 Cuando el arca es puesta en su tienda, él sigue a su servicio. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] dirige con sus címbalos, y Bənāyāhū toca bajo sus órdenes (*1 Crónicas* 16:5).
 
 ## Una trompeta
 
-En el mismo cortejo, un Bənāyāhū camina delante del arca y toca la trompeta (*1 Crónicas* 15:24). Ese es **kohén**: sirve en el santuario. Dāwid lo conserva después con [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél]], para tocar «*sin cesar*» delante del arca de la **bəřīth**, el compromiso de **ʾĔlohīm** (*1 Crónicas* 16:6).
+En el mismo cortejo, un Bənāyāhū camina delante del arca y toca la trompeta (*1 Crónicas* 15:24). Ese es **kohén**: sirve en el santuario. [[Dawid|Dāwid]] lo conserva después con [[Yaḥaziʾel-kohen-à-la-trompette|Yaḥăzīʾél]], para tocar «*sin cesar*» delante del arca de la **bəřīth**, el compromiso de **ʾĔlohīm** (*1 Crónicas* 16:6).
 
 ## ¿Un hombre o dos?
 
-En el capítulo 16, los dos empleos se siguen: un Bənāyāhū al arpa en el versículo 5, un Bənāyāhū a la trompeta en el versículo 6. Se trata, pues, probablemente de dos hombres, un músico de Léwī y un **kohén**. El texto no lo dice claramente, y no da el padre ni de uno ni del otro.
+En el capítulo 16, los dos empleos se siguen: un Bənāyāhū al arpa en el versículo 5, un Bənāyāhū a la trompeta en el versículo 6. Se trata, pues, probablemente de dos hombres, un músico de [[Lewi|Léwī]] y un **kohén**. El texto no lo dice claramente, y no da el padre ni de uno ni del otro.
 
 ## El mismo nombre
 

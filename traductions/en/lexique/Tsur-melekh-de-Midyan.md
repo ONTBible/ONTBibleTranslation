@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsūř* / צוּר). The name means “rock”.
 
 ## The third of the five
 
-Tsūř is one of the five **məlākhīm** of Midyān, kings, killed by the army of [[Mosheh|Moshèh]] (*Numbers* 31:8; *Joshua* 13:21).
+Tsūř is one of the five **məlākhīm** of [[Midyan|Midyān]], kings, killed by the army of [[Mosheh|Moshèh]] (*Numbers* 31:8; *Joshua* 13:21).
 
-Shortly before, a leader of Midyān of the same name, [[Tsur-pere-de-Kozbi|Tsūř]], had lost his daughter Kozbī, run through by Pīnəḥās (*Numbers* 25:15). The war comes precisely from this affair. It is perhaps the same man: the name, the people and the rank agree. The text itself does not make the connection.
+Shortly before, a leader of [[Midyan|Midyān]] of the same name, [[Tsur-pere-de-Kozbi|Tsūř]], had lost his daughter [[Kozbi|Kozbī]], run through by [[Pinḥas|Pīnəḥās]] (*Numbers* 25:15). The war comes precisely from this affair. It is perhaps the same man: the name, the people and the rank agree. The text itself does not make the connection.
 
 ## The same name
 

@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂnanyāh* / עֲנַנְיָה) significa quizá «Yāh cubre», como una nube: *ʿānān* es la palabra para la nube. Yāh es una forma corta de **YHWH**.
 
 ## Un abuelo, y una ciudad
 
-[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] repara la muralla junto a su casa. El versículo nombra a su padre, [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]], y luego a su abuelo, ʿĂnanyāh (*Nehemías* 3:23). ʿĂnanyāh es también el nombre de una ciudad donde se instala gente de Binyāmin, no lejos de Yəřūshālayim (*Nehemías* 11:32). El hombre y la ciudad tienen quizá un vínculo. El libro no lo dice.
+[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] repara la muralla junto a su casa. El versículo nombra a su padre, [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]], y luego a su abuelo, ʿĂnanyāh (*Nehemías* 3:23). ʿĂnanyāh es también el nombre de una ciudad donde se instala gente de [[Binyamin|Binyāmin]], no lejos de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 11:32). El hombre y la ciudad tienen quizá un vínculo. El libro no lo dice.
 
 ## Ver también
 

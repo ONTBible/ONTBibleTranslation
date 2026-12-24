@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Taḥan* / תַּחַן). No se sabe qué significa este nombre.
 
@@ -15,7 +15,7 @@
 
 Taḥan cierra la corta lista de los hijos de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]: tres hombres, tres familias, contadas antes del reparto del país. La suya se llama los Taḥănī (*Números* 26:35).
 
-La misma tribu tuvo otro [[Taḥan-fils-de-Telaḥ|Taḥan]], varias generaciones más abajo en la lista de *1 Crónicas*. Es uno de los antepasados de Yəhōshuaʿ, el que conduce al pueblo a Kənaʿan (*1 Crónicas* 7:25-27).
+La misma tribu tuvo otro [[Taḥan-fils-de-Telaḥ|Taḥan]], varias generaciones más abajo en la lista de *1 Crónicas*. Es uno de los antepasados de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], el que conduce al pueblo a [[Kenaʿan|Kənaʿan]] (*1 Crónicas* 7:25-27).
 
 ## Ver también
 

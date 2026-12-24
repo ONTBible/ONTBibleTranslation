@@ -7,13 +7,13 @@
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Miyyāmin* / מִיָּמִן): no se sabe qué significa este nombre.
 
 ## Un nombre llevado sobre todo por kohănīm
 
-Los otros Miyyāmin de la Biblia son **kohănīm**, los que sirven en el santuario. [[Miyyamin-kohen-du-sixieme-tour|Uno]] vive en tiempos de Dāwid (*1 Crónicas* 24:9), [[Miyyamin-kohen-revenu-de-Bavel|el otro]] después de la vuelta de Bāvèl (*Nehemías* 10:8 (10:7)). Este no lo es. Se lo cuenta con el resto del pueblo, en la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Su nombre está escrito porque tomó por mujer a una extranjera, después de la vuelta de Bāvèl (*Esdras* 10:25). Es el cuarto de su familia en esa lista.
+Los otros Miyyāmin de la Biblia son **kohănīm**, los que sirven en el santuario. [[Miyyamin-kohen-du-sixieme-tour|Uno]] vive en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 24:9), [[Miyyamin-kohen-revenu-de-Bavel|el otro]] después de la vuelta de [[Bavel|Bāvèl]] (*Nehemías* 10:8 (10:7)). Este no lo es. Se lo cuenta con el resto del pueblo, en la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Su nombre está escrito porque tomó por mujer a una extranjera, después de la vuelta de [[Bavel|Bāvèl]] (*Esdras* 10:25). Es el cuarto de su familia en esa lista.
 
 ## El mismo nombre
 

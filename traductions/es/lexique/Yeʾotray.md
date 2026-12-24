@@ -9,15 +9,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yəʾothřay* / יְאָתְרַי). No se sabe qué significa este nombre. Solo aparece una vez en la Biblia.
 
 ## El último nombre de una rama
 
-Una lista sigue a la familia de Géřəshōn, hijo de Léwī, a lo largo de ocho generaciones. Se detiene en Yəʾothřay, hijo de [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Crónicas* 6:6 (6:21)).
+Una lista sigue a la familia de [[Gereshon|Géřəshōn]], hijo de [[Lewi-fils-de-Yaʿaqov|Léwī]], a lo largo de ocho generaciones. Se detiene en Yəʾothřay, hijo de [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Crónicas* 6:6 (6:21)).
 
-La lista de los antepasados del cantor ʾĀsāf pasa por las mismas personas. Pero en ese lugar, el hijo de Zèřaḥ se llama ʾÈthnī (*1 Crónicas* 6:26 (6:41)). En hebreo, los dos nombres tienen letras en común. A menudo se piensa que se trata de un solo hombre, sin poder probarlo.
+La lista de los antepasados del cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] pasa por las mismas personas. Pero en ese lugar, el hijo de [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] se llama ʾÈthnī (*1 Crónicas* 6:26 (6:41)). En hebreo, los dos nombres tienen letras en común. A menudo se piensa que se trata de un solo hombre, sin poder probarlo.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *duh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Dəlāyāh* / דְּלָיָה). The name means “**YHWH** has drawn”, as one pulls a bucket out of the well. It is usually seen as the image of someone being pulled out of danger.
 
 ## A name borne among the last kings
 
-Before the capture of Yəřūshālayim, a leader named Dəlāyāhū had begged the king not to burn the scroll of Yiřməyāhū. The king did not listen to him (*Jeremiah* 36:25). The Dəlāyāh of this entry bears the same name, in a shorter form. He lives well after. He descends from the kings of Yəhūdāh, and he is the sixth of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chronicles* 3:24).
+Before the capture of [[Yerushalayim|Yəřūshālayim]], a leader named [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]] had begged the king not to burn the scroll of [[Yirmeyahu|Yiřməyāhū]]. The king did not listen to him (*Jeremiah* 36:25). The Dəlāyāh of this entry bears the same name, in a shorter form. He lives well after. He descends from the kings of [[Yehudah|Yəhūdāh]], and he is the sixth of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chronicles* 3:24).
 
 ## See also
 

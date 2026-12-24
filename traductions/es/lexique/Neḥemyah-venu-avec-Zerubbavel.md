@@ -9,7 +9,7 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Nəḥèmyāh* / נְחֶמְיָה) — de **nāḥam**, y de *-yah*, **YHWH**: ==Yāh consuela==, o ==Yāh ha consolado==. Es también el nombre del gobernador, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el que levanta de nuevo la muralla.
 
@@ -17,11 +17,11 @@
 
 No hace nada en el relato, y no dice nada. Es ==un nombre en la lista de los que vuelven==.
 
-Cuando el rey de [[Pāřas]] deja partir a los exiliados, una lista abre la vuelta: «*los que vinieron con Zəřubbāvèl*». Da primero los jefes, y Nəḥèmyāh es el segundo después de [[Zerubbavel|Zəřubbāvèl]], justo después de Yéshūaʿ, que será **kohén gādōl** (*Esdras* 2:2; *Nehemías* 7:7). La lista aparece dos veces, y las dos copias no dicen exactamente lo mismo: *Nehemías* 7:7 cuenta ==doce nombres con Zəřubbāvèl==, *Esdras* 2:2 solo cuenta once. Nəḥèmyāh está en las dos, en el mismo lugar.
+Cuando el rey de [[Pāřas]] deja partir a los exiliados, una lista abre la vuelta: «*los que vinieron con [[Zerubbavel|Zəřubbāvèl]]*». Da primero los jefes, y Nəḥèmyāh es el segundo después de [[Zerubbavel|Zəřubbāvèl]], justo después de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], que será **kohén gādōl** (*Esdras* 2:2; *Nehemías* 7:7). La lista aparece dos veces, y las dos copias no dicen exactamente lo mismo: *Nehemías* 7:7 cuenta ==doce nombres con [[Zerubbavel|Zəřubbāvèl]]==, *Esdras* 2:2 solo cuenta once. Nəḥèmyāh está en las dos, en el mismo lugar.
 
 ## Un homónimo
 
-Vuelve casi un siglo antes que el gobernador que lleva el mismo nombre y reconstruye el muro. El texto no los confunde: uno viene ==con Zəřubbāvèl==, el otro es ==hijo de Ḥăkhalyāh==. Es todo lo que los separa en la escritura, y es suficiente.
+Vuelve casi un siglo antes que el gobernador que lleva el mismo nombre y reconstruye el muro. El texto no los confunde: uno viene ==con [[Zerubbavel|Zəřubbāvèl]]==, el otro es ==hijo de [[Ḥakhalyah|Ḥăkhalyāh]]==. Es todo lo que los separa en la escritura, y es suficiente.
 
 ## Ver también
 

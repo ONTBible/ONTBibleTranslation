@@ -7,17 +7,17 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yāvīn* / יָבִין). The name means “he discerns”: the one who understands.
 
 ## The last great gathering
 
-Yāvīn is the **mèlèkh**, the king, of Ḥātsōř, in the north. He learns that Yəhōshuaʿ has taken the whole south. He then calls [[Yovav-melekh-de-Madon|Yōvāv]] and all the kings of the region (*Joshua* 11:1). Their army is as numerous “*as the sand on the seashore*”, with horses and chariots.
+Yāvīn is the **mèlèkh**, the king, of [[Ḥatsor|Ḥātsōř]], in the north. He learns that [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has taken the whole south. He then calls [[Yovav-melekh-de-Madon|Yōvāv]] and all the kings of the region (*Joshua* 11:1). Their army is as numerous “*as the sand on the seashore*”, with horses and chariots.
 
-Yəhōshuaʿ takes them by surprise near the waters of Méřōm. The king of Ḥātsōř is killed, and his city burned (*Joshua* 11:10-11).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] takes them by surprise near the waters of [[Merom|Méřōm]]. The king of [[Ḥatsor|Ḥātsōř]] is killed, and his city burned (*Joshua* 11:10-11).
 
-Later, another [[Yavin-maître-de-Siseraʾ|Yāvīn]] reigns in Ḥātsōř.
+Later, another [[Yavin-maître-de-Siseraʾ|Yāvīn]] reigns in [[Ḥatsor|Ḥātsōř]].
 
 ## The same name
 

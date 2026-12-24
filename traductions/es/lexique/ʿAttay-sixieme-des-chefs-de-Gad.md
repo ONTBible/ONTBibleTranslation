@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAttay* / עַתַּי). No se sabe qué significa este nombre.
 
@@ -15,7 +15,7 @@
 
 ʿAttay es «*el sexto*» (*1 Crónicas* 12:12 (12:11)). Hay cinco jefes delante de él y cinco detrás. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél]] lo sigue.
 
-Al llegar del Yařdén, la tropa de Gād puso en fuga a la gente de los valles, «*al oriente y al occidente*» (*1 Crónicas* 12:16 (12:15)). Dāwid los ve venir, pues, con una fama ya hecha. Otro [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], más antiguo, tenía por padre a un servidor de Mitsřayim (*1 Crónicas* 2:34-35).
+Al llegar del [[Yarden|Yařdén]], la tropa de [[Gad-fils-de-Yaʿaqov|Gād]] puso en fuga a la gente de los valles, «*al oriente y al occidente*» (*1 Crónicas* 12:16 (12:15)). [[Dawid|Dāwid]] los ve venir, pues, con una fama ya hecha. Otro [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], más antiguo, tenía por padre a un servidor de [[Mitsrayim|Mitsřayim]] (*1 Crónicas* 2:34-35).
 
 ## El mismo nombre
 

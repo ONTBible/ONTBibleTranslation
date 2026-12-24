@@ -10,15 +10,15 @@
 - *d*: heard, even at the end of the word.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). The name means “my kinsman is majesty”. The kinsman, here, is someone from the family; it is probably God.
 
 ## The father of a man living in Yəřūshālayim
 
-After the return from Bāvèl, *1 Chronicles* 9 names people settled in Yəřūshālayim. The first is [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], and ʿAmmīhūd is his father (*1 Chronicles* 9:4). The family is from the tribe of Yəhūdāh.
+After the return from [[Bavel|Bāvèl]], *1 Chronicles* 9 names people settled in [[Yerushalayim|Yəřūshālayim]]. The first is [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], and ʿAmmīhūd is his father (*1 Chronicles* 9:4). The family is from the tribe of [[Yehudah|Yəhūdāh]].
 
-[[ʿAmmihud-fils-de-Laʿdan|Another ʿAmmīhūd]] lived in the time of the desert, in the tribe of ʾÈfřayim. His grandson will be the father of Yəhōshuaʿ.
+[[ʿAmmihud-fils-de-Laʿdan|Another ʿAmmīhūd]] lived in the time of the desert, in the tribe of [[ʾEfrayim|ʾÈfřayim]]. His grandson will be the father of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
 ## See also
 

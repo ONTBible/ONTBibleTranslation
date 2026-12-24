@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה). El nombre significa «Yāh ha tenido en cuenta». Yāh es una forma corta de **YHWH**.
 
 ## Tres nombres con Yāh
 
-Un versículo de la lista de los cantores contiene solo tres nombres: Ḥăshavyāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] su padre, [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]] su abuelo (*1 Crónicas* 6:30 (6:45)). Los tres terminan en Yāh. Durante tres generaciones, pues, esta familia de Léwī puso el nombre de **YHWH** en el de uno de sus hijos.
+Un versículo de la lista de los cantores contiene solo tres nombres: Ḥăshavyāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] su padre, [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]] su abuelo (*1 Crónicas* 6:30 (6:45)). Los tres terminan en Yāh. Durante tres generaciones, pues, esta familia de [[Lewi|Léwī]] puso el nombre de **YHWH** en el de uno de sus hijos.
 
 ## Ver también
 

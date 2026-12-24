@@ -6,7 +6,7 @@
 
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Pèlèt* / פֶּלֶט). El nombre viene de un verbo que significa «escapar», o «poner a alguien a salvo».
 
@@ -14,13 +14,13 @@
 
 Pèlèt es uno de los seis hijos de [[Yohday]] (*1 Crónicas* 2:47). La lista lo nombra y pasa al siguiente.
 
-Otro [[Pelet-fils-de-ʿAzmawet|Pèlèt]] tiene un poco más de historia. Es de la tribu de Binyāmin, como el rey Shāʾūl. Y sin embargo se une a Dāwid en Tsīqəlag, cuando Dāwid se esconde de ese rey (*1 Crónicas* 12:3).
+Otro [[Pelet-fils-de-ʿAzmawet|Pèlèt]] tiene un poco más de historia. Es de la tribu de [[Binyamin|Binyāmin]], como el rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. Y sin embargo se une a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], cuando [[Dawid|Dāwid]] se esconde de ese rey (*1 Crónicas* 12:3).
 
 ## Ver también
 
-Sus padres: [[Kalev-fils-de-Ḥetsron|Kālév]], su padre, y [[Yohday]], su madre.
+Su casa: [[Yohday]], y quizá [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Sus hermanos y hermanas: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]], [[Shaʿaf-fils-de-Yohday|Shaʿaf]], [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]] y [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], y otros.
+Sus hermanos: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]] y [[Shaʿaf-fils-de-Yohday|Shaʿaf]].
 
 ## El mismo nombre
 

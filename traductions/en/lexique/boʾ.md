@@ -6,49 +6,49 @@
 
 - *ʾ*: written, but not heard here.
 
-## To come or to go in?
+## Come, or go in?
 
-“*Come, you and all your house, to the ark*” (*Genesis* 7:1). Or is it: go into the ark?
+“*Come, you and all your house, to the ark*” (*Genesis* 7:1). Or is it: *go into* the ark?
 
-English forces us to choose. Hebrew does not. *Bōʾ* (בּוֹא) says ==that someone was elsewhere and is now there==. Whether that *there* is a tent, a country or a person, it is the same verb.
+English makes you choose, and the choice says where the speaker is standing. If I say “come in”, I am already inside. If I say “go in”, I am out here with you. The Hebrew verb leaves that open. *Bōʾ* (בּוֹא) says ==that someone was elsewhere and is now there==. That *there* can be a tent, a country or a person. The verb stays the same.
 
-The Greeks had the same difficulty as we do. To translate this word, they sometimes have “to come”, sometimes “to go in”.
+The Greeks had the same difficulty. When they translated this word, they sometimes wrote “to come” and sometimes “to go in”.
 
-It is one of the most frequent verbs in the Bible: more than 2,500 uses. And often it opens a scene. ==Someone arrives, and everything begins.==
+It is one of the most frequent verbs in the Bible, with more than 2,500 uses. And often it opens a scene. ==Someone arrives, and everything begins.==
 
 ## The sun goes in
 
 [[ʾAvřām]] is waiting in front of the split animals. “*The sun was about to go in*”, says the verse (*Genesis* 15:12). A little further on: “*the sun had gone in*” (*ha-shèmèsh bāʾāh*, 15:17).
 
-Gone in where? The text does not say. We say that the sun “sets”. In Hebrew, it goes in. And in the morning, it comes out: “*the sun came out over the **ʾèřèts**, and [[Lot|Lōt]] arrived at [[Tsoʿar]]*” (19:23). In this verse, the same verb makes [[Lot|Lōt]] arrive: ==one comes out, the other goes in==.
+No cloud is hiding it. This is nightfall. Where we say that the sun sets, Hebrew says that it goes in. In where? The text does not say. And in the morning, it comes out: “*the sun came out over the **ʾèřèts**, and [[Lot|Lōt]] arrived at [[Tsoʿar|Tsoʿař]]*” (19:23). “Arrived” is our verb again: ==one comes out, the other goes in==.
 
-The people of Babylon spoke the same way. They said “the entrance of the sun” for the evening, and also for the west. Hebrew drew a similar word from the same verb, *māvōʾ*: “*from the rising of the sun to its going in*” (*Malachi* 1:11).
+The people of Babylon spoke the same way. They said “the entrance of the sun” for the evening, and also for the west. From this verb Hebrew made a similar word, *māvōʾ*: “*from the rising of the sun to its going in*” (*Malachi* 1:11).
 
 A psalm says where it comes out from: like a bridegroom, from his chamber (*Psalms* 19:6 (19:5)).
 
-## A map at walking height
+## A map for someone on foot
 
-Where does the land of the Kənaʿănī end? The text does not show a line. It says: from Tsīdon, *boʾăkhāh Gəřāřāh*, “==as you arrive at Gəřāř==” (*Genesis* 10:19).
+Where does the land of the [[Kenaʿani|Kənaʿănī]] end? The text does not draw a line. It says: from [[Tsidon|Tsīdon]], *boʾăkhāh [[Gerar|Gəřāřāh]]*, “==as you arrive at [[Gerar|Gəřāř]]==” (*Genesis* 10:19).
 
-As *you* arrive. The border is given to someone who is walking, as when you explain the way: you go as far as the well, and there, it is their land. The turn of phrase comes back in *Genesis* 10:30, 13:10 and 25:18.
+As *you* arrive. The border is given to someone who is walking, the way you give directions: keep going until the well, and from there on it is their land. The phrase comes back in *Genesis* 10:30, 13:10 and 25:18.
 
-It is a set phrase, and in the end we no longer hear it. Yet it keeps someone on the road.
+It is a set phrase, and after a while people stop hearing it. But it still has someone on the road.
 
-## Making someone come
+## To bring
 
-In another form, *hévīʾ*, the verb becomes ==to bring==.
+In another form, *hévīʾ*, to make someone come, the verb means ==to bring==.
 
 **YHWH** **ʾĔlohīm** fashions the living beings, then he brings them to the **ʾĀdām**, “*to see what he would name them*” (*Genesis* 2:19). In verse 22, he brings someone else: the **ʾishshāh**. This time, the **ʾĀdām** begins to speak.
 
-It is also the verb of [[Qayin]] and [[Hevel|Hèvèl]] (4:3-4). We say that they “offer”. The text says more simply ==that they bring==: one, some of the fruits of the ground, the other, some of the firstborn of his flock. We see them walking, their arms full.
+[[Qayin]] and [[Hevel|Hèvèl]] have the same verb (4:3-4). We tend to say that they “offer”. The text says something plainer, ==that they bring==: one, some of the fruits of the ground, the other, some of the firstborn of his flock. You can see them walking, their arms full.
 
-## Going into one's days
+## Well on in days
 
-When [[ʾAvřāhām]] is old, Hebrew has its own way of saying so: he has “*gone into the days*” (*bāʾ ba-yāmīm*, *Genesis* 24:1). In this phrase no one loses years. ==One has gone far into them.==
+In English, an old man is “well on in years”. Hebrew has a phrase that is close to it. When [[ʾAvřāhām]] is old, he has “*gone into the days*” (*bāʾ ba-yāmīm*, *Genesis* 24:1). The days are like a country he has entered, ==and by now he is deep inside==.
 
-And the day when he must die is announced to him with the same verb: “*you, you will come to your fathers, in **shālōm***” (15:15). There is someone at the end.
+The day when he must die is announced to him with the same verb: “*you, you will come to your fathers, in **shālōm***” (15:15). There is someone at the end of the road.
 
-A psalm holds a whole life between these two verbs, to go out and to come in:
+And a psalm holds a whole life between two verbs, to go out and to come in:
 
 > “***YHWH** will keep your going out and your coming in, from now and until **ʿōlām**.*”
 

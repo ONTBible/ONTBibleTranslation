@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾAḥlāy* / אַחְלָי). We are not sure of the meaning. The name looks like a small Hebrew word that expresses a wish: “if only!”
 
 ## Son or daughter?
 
-The verse says: “*And the sons of Shéshān: ʾAḥlāy*” (*1 Chronicles* 2:31). We expect a boy. But three verses later, we learn that [[Sheshan|Shéshān]] had only daughters. ʾAḥlāy would then be one of them.
+The verse says: “*And the sons of [[Sheshan|Shéshān]]: ʾAḥlāy*” (*1 Chronicles* 2:31). We expect a boy. But three verses later, we learn that [[Sheshan|Shéshān]] had only daughters. ʾAḥlāy would then be one of them.
 
 Her father gives one of his daughters to his servant [[Yarḥaʿ|Yařḥāʿ]]. Is it ʾAḥlāy? People often think so, because she is the only one named. The text does not say.
 

@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*ʾĂřīʾél* / אֲרִיאֵל) means “lion of **ʾÉl**”. **ʾÉl** is a name of God. The book of *Isaiah* also gives this name to Yəřūshālayim (*Isaiah* 29:1).
+(*ʾĂřīʾél* / אֲרִיאֵל) means “lion of **ʾÉl**”. **ʾÉl** is a name of God. The book of *Isaiah* also gives this name to [[Yerushalayim|Yəřūshālayim]] (*Isaiah* 29:1).
 
 ## A mission at the departure
 
-Those who are coming back from Bāvèl camp beside a river. ʿÈzřāʾ reviews the people. He finds **kohănīm**, but not a single man of the tribe of Léwī to help them at the sanctuary.
+Those who are coming back from [[Bavel|Bāvèl]] camp beside a river. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reviews the people. He finds **kohănīm**, but not a single man of the tribe of [[Lewi|Léwī]] to help them at the sanctuary.
 
-So he sends eleven men to fetch some, from a certain ʾIddō. ʾĂřīʾél is the second one named, right after [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. He is one of the nine whom the text calls leaders (*Ezra* 8:16).
+So he sends eleven men to fetch some, from a certain [[ʾIddo|ʾIddō]]. ʾĂřīʾél is the second one named, right after [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]]. He is one of the nine whom the text calls leaders (*Ezra* 8:16).
 
 ## How we know this
 

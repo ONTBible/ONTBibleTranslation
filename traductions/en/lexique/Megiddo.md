@@ -8,37 +8,37 @@
 - *g*: always hard, as in “garden”.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məgiddō* / מְגִדּוֹ) — ==the etymology is not known==. The root *gādad* has been proposed, to cut, to gather in a band; the dictionaries judge the link unclear. The Hebrew text also writes it *Məgiddōn* (*Məgiddōn* / מְגִדּוֹן), with a final *n*, only once, in *Zechariah* 12:11. It is that form that will travel through the centuries.
 
 ## The place
 
-A city on a mound, at the edge of a great open plain, ==where the coast road crosses the mountain== to go down toward the interior. It was the great road from Egypt to Mesopotamia. In the 15th century BCE, the king of Egypt Thutmose III besieges the city, and his annals have him say: “*to take Məgiddō is to take a thousand cities*”.
+A city on a mound, at the edge of a great open plain, ==where the coast road crosses the mountain== to go down toward the interior. It was the great road from [[Mitsrayim|Mitsřayim]] to Mesopotamia. In the 15th century BCE, the king of [[Mitsrayim|Mitsřayim]] Thutmose III besieges the city, and his annals have him say: “*to take Məgiddō is to take a thousand cities*”.
 
 Hence what the corpus does with it: ==a place of battles==.
 
 ## What the corpus does with it
 
-The kings of [[Kenaʿan|Kənaʿan]] fight there against [[Devorah|Dəvōřāh]] and Bāřāq, ==at Taʿnakh, near the waters of Məgiddō==, and take no silver (*Judges* 5:19).
+The kings of [[Kenaʿan|Kənaʿan]] fight there against [[Devorah|Dəvōřāh]] and [[Baraq|Bāřāq]], ==at [[Taʿnakh]], near the waters of Məgiddō==, and take no silver (*Judges* 5:19).
 
-[[Shelomoh|Shəlomoh]] builds it, with [[Ḥātsōř]] and Gèzèř (*1 Kings* 9:15).
+[[Shelomoh|Shəlomoh]] builds it, with [[Ḥātsōř]] and [[Gezer|Gèzèř]] (*1 Kings* 9:15).
 
-Two kings of [[Yehudah|Yəhūdāh]] are struck there, or die there. ʾĂḥazyāh, wounded, flees there and dies there (*2 Kings* 9:27). And [[Yoʾshiyyāhū]] goes up there to meet [[Pařʿoh]] Nəkhō, ==who sends him word not to stand in the way==. He goes all the same, in disguise, and the archers hit him ==in the plain of Məgiddō== (*2 Chronicles* 35:21-23).
+Two kings of [[Yehudah|Yəhūdāh]] are struck there, or die there. [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], wounded, flees there and dies there (*2 Kings* 9:27). And [[Yoʾshiyyāhū]] goes up there to meet [[Pařʿoh]] [[Nekho|Nəkhō]], ==who sends him word not to stand in the way==. He goes all the same, in disguise, and the archers hit him ==in the plain of Məgiddō== (*2 Chronicles* 35:21-23).
 
 The two accounts do not tell the same end. *2 Kings* 23:29-30 has him die at Məgiddō, and brought back dead. *2 Chronicles* 35:24 brings him back wounded to [[Yerushalayim|Yəřūshālayim]], where he dies, and all [[Yehudah|Yəhūdāh]] weeps for him.
 
 ### The plain of mourning
 
-The **nāvīʾ** Zəkhařyāh announces a day when people will weep in [[Yerushalayim|Yəřūshālayim]] ==like the mourning of Hădad-Řimmōn in the plain of Məgiddōn== (*Zechariah* 12:11), with the form in *n*. Which mourning is this? ==The text does not say.==
+The **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] announces a day when people will weep in [[Yerushalayim|Yəřūshālayim]] ==like the mourning of [[Hadad-Rimmon|Hădad-Řimmōn]] in the plain of Məgiddōn== (*Zechariah* 12:11), with the form in *n*. Which mourning is this? ==The text does not say.==
 
-The Targum puts two mournings there: that of king [[ʾAḥʾav|ʾAḥʾāv]], killed by a man named Hădad-Řimmōn, and that of [[Yoʾshiyyāhū]], killed in the plain of Məgiddō. Others think of a rite for a god, because the name joins two names of storm gods: Hădad, and *Rammânu*, as the Assyrians called him.
+The Targum puts two mournings there: that of king [[ʾAḥʾav|ʾAḥʾāv]], killed by a man named [[Hadad-Rimmon|Hădad-Řimmōn]], and that of [[Yoʾshiyyāhū]], killed in the plain of Məgiddō. Others think of a rite for a god, because the name joins two names of storm gods: Hădad, and *Rammânu*, as the Assyrians called him.
 
 ### Har Məgiddō
 
 Then one last text takes up the **shém** again. *Revelation* 16:16 gathers the kings of the whole earth ==at the place called in Hebrew== Ἁρμαγεδών — *Hař Məgiddōn*, ==the mountain of Məgiddōn==. The word raises a question that the text does not settle: Məgiddō is a mound at the edge of a plain, not a mountain. So other readings have been proposed, among them *hař mōʿéd*, ==the mountain of the assembly== of *Isaiah* 14:13, where the king of [[Bāvèl]] wants to sit above the stars.
 
-The first reading has the letters on its side: the Greek writes the name almost as *Zechariah* does, with its *n*. The second has the mountain on its side, and the *g* of the Greek can stand there for the ayin of *mōʿéd*, as it does in the name of ʿAzzāh, Gaza. ==The text says that the name is Hebrew, and it does not explain it.==
+The first reading has the letters on its side: the Greek writes the name almost as *Zechariah* does, with its *n*. The second has the mountain on its side, and the *g* of the Greek can stand there for the ayin of *mōʿéd*, as it does in the name of [[ʿAzzah|ʿAzzāh]], Gaza. ==The text says that the name is Hebrew, and it does not explain it.==
 
 ## See also
 

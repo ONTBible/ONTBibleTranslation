@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). The name probably means “he comes to help”.
 
 ## A vowel that wavers
 
-Yəʿūsh is named first among the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], in the tribe of Binyāmin (*1 Chronicles* 7:10). In the text copied by hand, the letters give rather Yəʿīsh. The readers read Yəʿūsh.
+Yəʿūsh is named first among the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:10). In the text copied by hand, the letters give rather Yəʿīsh. The readers read Yəʿūsh.
 
-The same hesitation exists for a [[Yeʿush-fils-de-ʿEsaw|son of ʿÉsāw]] (*Genesis* 36:5). Another [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]], much later, is also of the tribe of Binyāmin (*1 Chronicles* 8:39).
+The same hesitation exists for a [[Yeʿush-fils-de-ʿEsaw|son of ʿÉsāw]] (*Genesis* 36:5). Another [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]], much later, is also of the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:39).
 
 ## See also
 

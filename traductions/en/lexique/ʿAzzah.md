@@ -8,7 +8,7 @@
 - *h*: at the end of the word, it is silent.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAzzāh* / עַזָּה) is ==Gaza==. The city still has its name.
 
@@ -16,19 +16,19 @@ It is often explained by *ʿaz*, “strong”. That is possible, but not certain
 
 ## The gateway of the south
 
-The road between Egypt and Syria passes through there. Whoever holds Gaza holds the passage. In the fifteenth century BCE, the pharaoh Thutmose III made it his base. The table of peoples sets there the border of the land of the [[Kenaʿani|Kənaʿănī]] (*Genesis* 10:19).
+The road between [[Mitsrayim|Mitsřayim]] and Syria passes through there. Whoever holds Gaza holds the passage. In the fifteenth century BCE, the pharaoh Thutmose III made it his base. The table of peoples sets there the border of the land of the [[Kenaʿani|Kənaʿănī]] (*Genesis* 10:19).
 
 Later, the [[Pelishtim|Pəlishtīm]] settle there. It is the southernmost of their five cities.
 
 ## Shimshōn
 
-One night, the city thinks it has him. They wait for him at the gate until morning. He gets up at midnight, tears out the doors along with the posts, puts them on his shoulders and carries them up to the top of the mountain that looks toward Ḥèvřōn (*Judges* 16:1-3).
+One night, the city thinks it holds [[Shimshon|Shimshōn]]. They wait for him at the gate until morning. He gets up at midnight, tears out the doors along with the posts, puts them on his shoulders and carries them up to the top of the mountain that looks toward [[Ḥevron|Ḥèvřōn]] (*Judges* 16:1-3).
 
-He will come back in chains, his eyes put out, to turn the millstone of the prison (16:21). Then he is placed between the columns of the house where they are celebrating. He leans on them, and everything collapses (16:29-30). ==The city whose gate he had carried off is the one where he dies.==
+[[Shimshon|Shimshōn]] will come back in chains, his eyes put out, to turn the millstone of the prison (16:21). Then he is placed between the columns of the house where they are celebrating. He leans on them, and everything collapses (16:29-30). ==The city whose gate he had carried off is the one where he dies.==
 
 ## What the *Nəvīʾīm* say
 
-*Amos* 1:6 reproaches it with one precise thing: deporting a whole population to hand it over to ʾĔdōm.
+*Amos* 1:6 reproaches it with one precise thing: deporting a whole population to hand it over to [[ʾEdom|ʾĔdōm]].
 
 *Zephaniah* 2:4 plays on its name: *ʿAzzāh ʿăzūvāh thihyèh*, “*ʿAzzāh will be abandoned*”. To the ear, the two words touch. ==If the name made people think of strength, the **nāvīʾ** makes them hear abandonment in it.==
 

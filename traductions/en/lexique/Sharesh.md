@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shāřèsh* / שָׁרֶשׁ). The name resembles the word *shořèsh*, the root of a plant.
 
 ## The brother of Pèřèsh
 
-Shāřèsh is a son of [[Makhir-fils-de-Menashsheh|Mākhīř]], in the tribe of Mənashshèh. The verse tells how his mother [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]] gave Pèřèsh his name, then it adds: “*and the **shém** of his brother was Shāřèsh*” (*1 Chronicles* 7:16).
+Shāřèsh is a son of [[Makhir-fils-de-Menashsheh|Mākhīř]], in the tribe of [[Menashsheh|Mənashshèh]]. The verse tells how his mother [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]] gave [[Peresh|Pèřèsh]] his name, then it adds: “*and the **shém** of his brother was Shāřèsh*” (*1 Chronicles* 7:16).
 
-Of Pèřèsh, no child is known. It is through Shāřèsh that the family goes on, with two sons.
+Of [[Peresh|Pèřèsh]], no child is known. It is through Shāřèsh that the family goes on, with two sons.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Tařtān* / תַּרְתָּן). This is a title from the land of ʾAshshūř: that of the commander in chief of the army. The Bible uses it as a name.
+(*Tařtān* / תַּרְתָּן). This is a title from the land of [[ʾAssur|ʾAshshūř]]: that of the commander in chief of the army. The Bible uses it as a name.
 
 ## Two campaigns
 
-Under the **mèlèkh** Sařgōn, a Tařtān attacks the city of ʾAshdōd and takes it. That year, [[Yeshaʿyahu|Yəshaʿyāhū]] receives the order to walk without clothes or sandals (*Isaiah* 20:1-2).
+Under the **mèlèkh** [[Sargon-melekh-d-ʾAshshur|Sařgōn]], a Tařtān attacks the city of [[ʾAshdod|ʾAshdōd]] and takes it. That year, [[Yeshaʿyahu|Yəshaʿyāhū]] receives the order to walk without clothes or sandals (*Isaiah* 20:1-2).
 
-Under [[Sanḥeriv|Sanḥéřīv]], a Tařtān arrives before Yəřūshālayim with a large army. He is the first of the three envoys, but he lets [[Ravshaqeh|Řavshāqéh]] speak (*2 Kings* 18:17). Since it is a title, these may be two men. The text does not say.
+Under [[Sanḥeriv|Sanḥéřīv]], a Tařtān arrives before [[Yerushalayim|Yəřūshālayim]] with a large army. He is the first of the three envoys, but he lets [[Ravshaqeh|Řavshāqéh]] speak (*2 Kings* 18:17). Since it is a title, these may be two men. The text does not say.
 
 ## How we know this
 

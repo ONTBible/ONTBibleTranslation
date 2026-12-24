@@ -6,15 +6,15 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾÉlāʾ* / אֵלָא). The name may mean “large tree”, like the word *ʾélāh*, to which it is very close.
 
 ## The father of Shimʿī
 
-ʾÉlāʾ is named to introduce his son, [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], steward in the tribe of Binyāmin (*1 Kings* 4:18).
+ʾÉlāʾ is named to introduce his son, [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], steward in the tribe of [[Binyamin|Binyāmin]] (*1 Kings* 4:18).
 
-The detail is useful. Another Shimʿī, also of Binyāmin, had cursed Dāwid and thrown stones at him. But that one was a son of Géřāʾ (*2 Samuel* 16:5). The son of ʾÉlāʾ is another man, whom [[Shelomoh|Shəlomoh]] trusts.
+The detail is useful. Another [[Shimʿi-fils-de-Geraʾ|Shimʿī]], also of [[Binyamin|Binyāmin]], had cursed [[Dawid|Dāwid]] and thrown stones at him. But that one was a son of [[Geraʾ-pere-de-Shimʿi|Géřāʾ]] (*2 Samuel* 16:5). The son of ʾÉlāʾ is another man, whom [[Shelomoh|Shəlomoh]] trusts.
 
 ## See also
 

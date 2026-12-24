@@ -9,13 +9,13 @@
 - *ʾ*: written, but not heard here.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzāʾ* / עֻזָּא) comes from *ʿoz*, “strength”.
 
 ## The same name as the man of the ark
 
-In the time of Dāwid, an [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] drives the cart that carries the sacred ark. He steadies it with his hand and he dies (*2 Samuel* 6:6-7). The ʿUzzāʾ of this entry is the ancestor of a family of temple servants. It comes home from Bāvèl between those of [[Gazzam|Gazzām]] and [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Ezra* 2:48-49; *Nehemiah* 7:51). Only the name brings the two men together.
+In the time of Dāwid, an [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] drives the cart that carries the sacred ark of **YHWH**. He steadies it with his hand and he dies (*2 Samuel* 6:6-7). The ʿUzzāʾ of this entry is the ancestor of a family of temple servants. It comes home from Bāvèl between those of [[Gazzam|Gazzām]] and [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Ezra* 2:48-49; *Nehemiah* 7:51). Only the name brings the two men together.
 
 ## The same name
 

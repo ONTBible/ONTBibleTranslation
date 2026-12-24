@@ -8,19 +8,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). Esta palabra es un título, el de los reyes de Mitsřayim. El texto no dice cómo se llamaba este rey.
+(*Pařʿoh* / פַּרְעֹה). Esta palabra es un título, el de los reyes de [[Mitsrayim|Mitsřayim]]. El texto no dice cómo se llamaba este rey.
 
 ## Un pueblo demasiado numeroso
 
-Un nuevo **mèlèkh** reina sobre Mitsřayim. No conoció a Yōséf, el hombre que había salvado al país del hambre. Solo ve que los hijos de Yisřāʾél están por todas partes, y tiene miedo: en caso de guerra, se pondrían del lado del enemigo. «*Vamos, seamos hábiles con él*», dice hablando de ese pueblo (*Éxodo* 1:10).
+Un nuevo **mèlèkh** reina sobre [[Mitsrayim|Mitsřayim]]. No conoció a [[Yosef-fils-de-Yaʿaqov|Yōséf]], el hombre que había salvado al país del hambre. Solo ve que los hijos de [[Yisraʾel|Yisřāʾél]] están por todas partes, y tiene miedo: en caso de guerra, se pondrían del lado del enemigo. «*Vamos, seamos hábiles con él*», dice hablando de ese pueblo (*Éxodo* 1:10).
 
-Pone sobre ellos **sāřīm**, jefes de trabajos forzados. Los hijos de Yisřāʾél le construyen dos ciudades de almacenes, Pithom y Řaʿamsés (*Éxodo* 1:11). Les amargan la vida con la arcilla y los ladrillos. Pero cuanto más los aplastan, más se multiplican.
+Pone sobre ellos **sāřīm**, jefes de trabajos forzados. Los hijos de [[Yisraʾel|Yisřāʾél]] le construyen dos ciudades de almacenes, [[Pitom|Pithom]] y [[Raʿamses|Řaʿamsés]] (*Éxodo* 1:11). Les amargan la vida con la arcilla y los ladrillos. Pero cuanto más los aplastan, más se multiplican.
 
 ## La orden dada a las parteras
 
-Pařʿoh lo intenta entonces en secreto. Hace venir a dos parteras, [[Shifrah|Shifřāh]] y Pūʿāh: al nacer, que maten a los niños y dejen vivir a las niñas. Ellas no obedecen. Cuando él las interroga, responden que esas mujeres dan a luz demasiado deprisa, antes de que ellas lleguen (*Éxodo* 1:19).
+Pařʿoh lo intenta entonces en secreto. Hace venir a dos parteras, [[Shifrah|Shifřāh]] y [[Puʿah-l-accoucheuse|Pūʿāh]]: al nacer, que maten a los niños y dejen vivir a las niñas. Ellas no obedecen. Cuando él las interroga, responden que esas mujeres dan a luz demasiado deprisa, antes de que ellas lleguen (*Éxodo* 1:19).
 
 Da, pues, la orden a todo su pueblo: «*A todo hijo que nazca, lo arrojarán al río*» (*Éxodo* 1:22).
 
@@ -30,9 +30,9 @@ Su propia hija baja a lavarse al río. Ve una cesta entre las cañas, la abre, y
 
 ==El niño a quien la orden de Pařʿoh condenaba crece así como el hijo de su hija.==
 
-Ya hombre, Moshèh mata a un Mitsřī que golpeaba a uno de sus hermanos. Pařʿoh se entera y quiere hacerlo morir. Moshèh huye al país de Midyān (*Éxodo* 2:15).
+Ya hombre, [[Mosheh|Moshèh]] mata a un [[Mitsri|Mitsřī]] que golpeaba a uno de sus hermanos. Pařʿoh se entera y quiere hacerlo morir. [[Mosheh|Moshèh]] huye al país de [[Midyan|Midyān]] (*Éxodo* 2:15).
 
-El **mèlèkh** muere mucho tiempo después. Los hijos de Yisřāʾél, por su parte, siguen siendo esclavos, y claman (*Éxodo* 2:23).
+El **mèlèkh** muere mucho tiempo después. Los hijos de [[Yisraʾel|Yisřāʾél]], por su parte, siguen siendo esclavos, y claman (*Éxodo* 2:23).
 
 ## El mismo nombre
 

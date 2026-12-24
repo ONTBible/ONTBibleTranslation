@@ -9,15 +9,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *u* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yədūthūn* / יְדוּתוּן). No se sabe qué significa este nombre.
 
 ## El nombre de un músico
 
-Una línea de Ləwiyyim de Yəřūshālayim se remonta a él, por su hijo [[Galal-fils-de-Yedutun|Gālāl]] (*1 Crónicas* 9:16 y *Nehemías* 11:17). No hay nada más sobre él en esos dos versículos.
+Una línea de [[Lewi|Ləwiyyim]] de [[Yerushalayim|Yəřūshālayim]] se remonta a él, por su hijo [[Galal-fils-de-Yedutun|Gālāl]] (*1 Crónicas* 9:16 y *Nehemías* 11:17). No hay nada más sobre él en esos dos versículos.
 
-En tiempos de Dāwid, un [[Yedutun|Yədūthūn]] tocaba y cantaba ante **YHWH** (*1 Crónicas* 16:41). Su nombre se lee también al comienzo de algunos salmos. El padre de Gālāl es quizá ese músico, puesto ahí como antepasado de la familia. También puede ser un descendiente con el mismo nombre.
+En tiempos de [[Dawid|Dāwid]], un [[Yedutun|Yədūthūn]] tocaba y cantaba ante **YHWH** (*1 Crónicas* 16:41). Su nombre se lee también al comienzo de algunos salmos. El padre de [[Galal-fils-de-Yedutun|Gālāl]] es quizá ese músico, puesto ahí como antepasado de la familia. También puede ser un descendiente con el mismo nombre.
 
 ## Ver también
 

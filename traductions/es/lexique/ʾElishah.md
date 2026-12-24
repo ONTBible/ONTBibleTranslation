@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāh* / אֱלִישָׁה) es probablemente ==la isla de Chipre==, o una parte de la isla. Los reinos vecinos conocían un país llamado *Alashiya*. Figura en cartas encontradas en Egipto y en los archivos de la ciudad de Ugarit. Allí se compraba cobre.
 
@@ -16,15 +16,15 @@ No todos opinan lo mismo. Flavio Josefo pensaba en los eolios, unos griegos. Otr
 
 ## El color del barco
 
-*Yəḥèzqéʾl* canta la ciudad de Tsoř como un navío magnífico, justo antes de hacerla hundirse. Cada pueblo ha aportado una pieza. La vela es de lino de Egipto. ¿Y la tela tendida sobre el puente? «*El violeta y la púrpura de las islas de ʾĔlīshāh te cubrían*» (*Ezequiel* 27:7).
+*Yəḥèzqéʾl* canta la ciudad de [[Tsor|Tsoř]] como un navío magnífico, justo antes de hacerla hundirse. Cada pueblo ha aportado una pieza. La vela es de lino de [[Mitsrayim|Mitsřayim]]. ¿Y la tela tendida sobre el puente? «*El violeta y la púrpura de las islas de ʾĔlīshāh te cubrían*» (*Ezequiel* 27:7).
 
-Las dos palabras son *təkhélèth*, un azul violeta, y *ʾařgāmān*, un rojo púrpura. ==Yisřāʾél emplea los mismos dos tintes para la morada que construye en el desierto== (*Éxodo* 26:1). Vestían, pues, un santuario, y aquí un barco de mercaderes.
+Las dos palabras son *təkhélèth*, un azul violeta, y *ʾařgāmān*, un rojo púrpura. ==[[Yisraʾel|Yisřāʾél]] emplea los mismos dos tintes para la morada que construye en el desierto== (*Éxodo* 26:1). Vestían, pues, un santuario, y aquí un barco de mercaderes.
 
 ## Ver también
 
 Su casa: [[Yawan|Yāwān]], su padre; [[Yafet|Yèfèth]], su abuelo; sus hermanos [[Tarshish|Tařshīsh]], [[Kittim|Kittīm]] y [[Dodanim|Dodānīm]].
 
-En el mismo canto sobre Tsoř: [[ʾArwadi|ʾAřwādī]] a los remos, [[Togarmah|Togařmāh]] con sus caballos.
+En el mismo canto sobre [[Tsor|Tsoř]]: [[ʾArwadi|ʾAřwādī]] a los remos, [[Togarmah|Togařmāh]] con sus caballos.
 
 ## Cómo lo sabemos
 

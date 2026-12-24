@@ -7,13 +7,13 @@
 - *g*: always hard, as in “garden”.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Giddél* / גִּדֵּל) means “very great”.
 
 ## Two families of Giddél in the same list
 
-On the return from Bāvèl, the *nəthīnīm* are counted, the servants “given” to the temple. One of their families descends from Giddél. In *Ezra*, it opens a line, before that of [[Gaḥar|Gaḥař]] (*Ezra* 2:47). In *Nehemiah*, it is in the middle (*Nehemiah* 7:49). Nine verses further on, *Ezra* names a second family of [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]]. That one descends from the servants of Shəlomoh (*Ezra* 2:56).
+On the return from [[Bavel|Bāvèl]], the [[Netinim|nəthīnīm]] are counted, the servants “given” to the temple. One of their families descends from Giddél. In *Ezra*, it opens a line, before that of [[Gaḥar|Gaḥař]] (*Ezra* 2:47). In *Nehemiah*, it is in the middle (*Nehemiah* 7:49). Nine verses further on, *Ezra* names a second family of [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]]. That one descends from the servants of [[Shelomoh|Shəlomoh]] (*Ezra* 2:56).
 
 ## The same name
 

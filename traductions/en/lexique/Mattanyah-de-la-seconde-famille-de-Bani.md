@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## His neighbor has almost the same name
 
-“*Mattanyāh, Mattənay*”: in the Hebrew verse, the two names follow each other (*Ezra* 10:37). [[Mattenay-de-la-seconde-famille-de-Bani|The second]] is a short form of the first. Both are of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]. Were they close relatives? The book says nothing about it.
+“*Mattanyāh, [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]]*”: in the Hebrew verse, the two names follow each other (*Ezra* 10:37). [[Mattenay-de-la-seconde-famille-de-Bani|The second]] is a short form of the first. Both are of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]. Were they close relatives? The book says nothing about it.
 
 Mattanyāh is the tenth of this family. He is also the fourth of that name on the list of men married to foreign women.
 

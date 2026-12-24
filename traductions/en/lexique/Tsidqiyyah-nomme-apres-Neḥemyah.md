@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tsidqiyyāh* / צִדְקִיָּה) means “**YHWH** is justice”. The Hebrew word, *tsèdèq*, tells what is right, what is in its place. Yāh, at the end, is a short form of **YHWH**.
 
 ## The second seal
 
-The people of Yəřūshālayim write down what they commit themselves to do. More than eighty names are under the seal. The first is [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the governor. ==The second is Tsidqiyyāh== (*Nehemiah* 10:2 (10:1)).
+The people of [[Yerushalayim|Yəřūshālayim]] write down what they commit themselves to do. More than eighty names are under the seal. The first is [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the governor. ==The second is Tsidqiyyāh== (*Nehemiah* 10:2 (10:1)).
 
-So he must have mattered in the city. Yet the text gives neither his father nor his office. The list goes on with **kohănīm**, those who serve in the sanctuary. Perhaps he was one of them. The last **mèlèkh** of Yəhūdāh had borne the same name.
+So he must have mattered in the city. Yet the text gives neither his father nor his office. The list goes on with **kohănīm**, those who serve in the sanctuary. Perhaps he was one of them. The last **mèlèkh** of [[Yehudah|Yəhūdāh]] had borne the same name.
 
 ## The same name
 

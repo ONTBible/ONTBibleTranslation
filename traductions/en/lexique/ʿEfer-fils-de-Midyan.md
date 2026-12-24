@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉfèř* / עֵפֶר). We do not know what this name means. It has been compared with *ʿofèř*, the young deer or the young gazelle, without certainty.
 
@@ -15,7 +15,7 @@
 
 ʿÉfèř is the second son of [[Midyan|Midyān]], just after [[ʿEfah-fils-de-Midyan|ʿÉfāh]] (*Genesis* 25:4). The two names begin with the same sound.
 
-He lives toward Arabia, where his grandfather ʾAvřāhām sent the sons of [[Qeturah|Qətūřāh]]. Much later, two men of Yisřāʾél have the same name, one in Yəhūdāh (*1 Chronicles* 4:17), the other in Mənashshèh (*1 Chronicles* 5:24).
+He lives toward Arabia, where his grandfather [[ʾAvraham|ʾAvřāhām]] sent the sons of [[Qeturah|Qətūřāh]]. Much later, two men of [[Yisraʾel|Yisřāʾél]] have the same name, one in [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:17), the other in [[Menashsheh|Mənashshèh]] (*1 Chronicles* 5:24).
 
 ## See also
 

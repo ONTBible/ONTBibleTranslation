@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Un secreto entre cinco
 
-Una mujer, ʿĂthalyāhū, reina en Yəhūdāh después de haber hecho matar a los herederos. Un solo niño escapó, y el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] lo esconde. Para ponerlo en su lugar necesita soldados de confianza.
+Una mujer, [[ʿAtalyah|ʿĂthalyāhū]], reina en [[Yehudah|Yəhūdāh]] después de haber hecho matar a los herederos. Un solo niño escapó, y el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] lo esconde. Para ponerlo en su lugar necesita soldados de confianza.
 
-Elige a cinco jefes de cien hombres y establece con ellos una **bəřīth**, un compromiso. ʿĂzařyāhū, hijo de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], es el primero que se nombra (*2 Crónicas* 23:1). Después recorren Yəhūdāh para reunir a los Ləwiyyim y a los jefes de familia en Yəřūshālayim (*2 Crónicas* 23:2).
+Elige a cinco jefes de cien hombres y establece con ellos una **bəřīth**, un compromiso. ʿĂzařyāhū, hijo de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], es el primero que se nombra (*2 Crónicas* 23:1). Después recorren [[Yehudah|Yəhūdāh]] para reunir a los [[Lewi|Ləwiyyim]] y a los jefes de familia en [[Yerushalayim|Yəřūshālayim]] (*2 Crónicas* 23:2).
 
 ## Ver también
 

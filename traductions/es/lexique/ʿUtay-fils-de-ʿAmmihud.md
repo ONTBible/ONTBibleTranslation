@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʿŪthay* / עוּתַי). No se sabe con certeza qué significa este nombre.
 
 ## De vuelta en una ciudad por repoblar
 
-Gente de Yəhūdāh fue deportada a Bāvèl. Cuando vuelven, Yəřūshālayim es grande y está casi vacía. *1 Crónicas* 9 da la lista de los que se instalan en ella, y ʿŪthay es el primero nombrado (*1 Crónicas* 9:4). Desciende de [[Perets-fils-de-Yehudah|Pèřèts]], un hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
+Gente de [[Yehudah|Yəhūdāh]] fue deportada a [[Bavel|Bāvèl]]. Cuando vuelven, [[Yerushalayim|Yəřūshālayim]] es grande y está casi vacía. *1 Crónicas* 9 da la lista de los que se instalan en ella, y ʿŪthay es el primero nombrado (*1 Crónicas* 9:4). Desciende de [[Perets-fils-de-Yehudah|Pèřèts]], un hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
-*Nehemías* 11:4 tiene una lista muy cercana. En el mismo lugar se lee otro nombre, ʿĂthāyāh, y otros antepasados. Quizá sea el mismo hombre, o un pariente.
+*Nehemías* 11:4 tiene una lista muy cercana. En el mismo lugar se lee otro nombre, [[ʿAtayah|ʿĂthāyāh]], y otros antepasados. Quizá sea el mismo hombre, o un pariente.
 
 ## Ver también
 

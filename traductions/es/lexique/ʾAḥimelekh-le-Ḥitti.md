@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīmèlèkh* / אֲחִימֶלֶךְ). El nombre significa «hermano de Mèlèkh». Aquí, Mèlèkh sería el nombre de un dios; en hebreo, la misma palabra significa «rey».
 
 ## El que no bajó
 
-Dāwid observa de lejos el campamento de [[Shaʾul-fils-de-Qish|Shāʾūl]], que lo busca para matarlo. Hay dos hombres cerca de él: ʾĂḥīmèlèkh, un Ḥittī, es decir, un hombre del pueblo de Ḥéth, y [[ʾAvishay|ʾĂvīshay]]. Dāwid les pregunta quién quiere bajar con él a ese campamento (*1 Samuel* 26:6).
+[[Dawid|Dāwid]] observa de lejos el campamento de [[Shaʾul-fils-de-Qish|Shāʾūl]], que lo busca para matarlo. Hay dos hombres cerca de él: ʾĂḥīmèlèkh, un [[Ḥitti|Ḥittī]], es decir, un hombre del pueblo de [[Ḥet|Ḥéth]], y [[ʾAvishay|ʾĂvīshay]]. [[Dawid|Dāwid]] les pregunta quién quiere bajar con él a ese campamento (*1 Samuel* 26:6).
 
-ʾĂvīshay acepta. De ʾĂḥīmèlèkh, el versículo no da ninguna respuesta. Solo se sabe que un extranjero se encontraba entre los compañeros cercanos de Dāwid.
+[[ʾAvishay|ʾĂvīshay]] acepta. De ʾĂḥīmèlèkh, el versículo no da ninguna respuesta. Solo se sabe que un extranjero se encontraba entre los compañeros cercanos de [[Dawid|Dāwid]].
 
 ## El mismo nombre
 

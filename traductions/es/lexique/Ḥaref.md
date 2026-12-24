@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥāřéf* / חָרֵף). No se sabe qué significa este nombre.
 
 ## Padre de Béth Gādéř
 
-Tres hermanos, tres ciudades. [[Shoval-fils-de-Ḥur|Shōvāl]] es padre de Qiřyath Yəʿāřīm, [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] es padre de Béth Lèḥèm, y Ḥāřéf es «*padre de Béth Gādéř*» (*1 Crónicas* 2:51). El padre de todos ellos es [[Ḥur-de-Yehudah|Ḥūř]].
+Tres hermanos, tres ciudades. [[Shoval-fils-de-Ḥur|Shōvāl]] es padre de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] es padre de [[Beit-Leḥem|Béth Lèḥèm]], y Ḥāřéf es «*padre de [[Bet-Gader|Béth Gādéř]]*» (*1 Crónicas* 2:51). El padre de todos ellos es [[Ḥur-de-Yehudah|Ḥūř]].
 
 Las dos primeras ciudades son célebres. La tercera solo se nombra aquí. Su nombre significa «casa de la cerca». La lista da después descendientes a sus dos hermanos, y nada más a Ḥāřéf.
 

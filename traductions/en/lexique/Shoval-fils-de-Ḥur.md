@@ -7,21 +7,21 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Shōvāl* / שׁוֹבָל). We do not know for certain what this name means.
 
 ## The father of Qiřyath Yəʿāřīm
 
-[[Ḥur-de-Yehudah|Ḥūř]], son of Kālév and [[ʾEfratah|ʾÈfřāthāh]], has three sons named here. Each one is called father of a town. [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] is that of Béth Lèḥèm. Shōvāl is that of Qiřyath Yəʿāřīm (*1 Chronicles* 2:50-51). He is its ancestor or its founder. The name means “the town of the forests”.
+[[Ḥur-de-Yehudah|Ḥūř]], son of [[Kalev-fils-de-Ḥetsron|Kālév]] and [[ʾEfratah|ʾÈfřāthāh]], has three sons named here. Each one is called father of a town. [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] is that of [[Beit-Leḥem|Béth Lèḥèm]]. Shōvāl is that of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chronicles* 2:50-51). He is its ancestor or its founder. The name means “the town of the forests”.
 
-It is in this small town that the ark of **YHWH** was kept, after it came back from the Pəlishtīm. It stayed there at least twenty years (*1 Samuel* 7:1-2). Dāwid will come there to get it and lead it to Yəřūshālayim.
+It is in this small town that the ark of **YHWH** was kept, after it came back from the [[Pelishtim|Pəlishtīm]]. It stayed there at least twenty years (*1 Samuel* 7:1-2). [[Dawid|Dāwid]] will come there to get it and lead it to [[Yerushalayim|Yəřūshālayim]].
 
 ## Families that spread
 
-From Qiřyath Yəʿāřīm come four clans, then the people of Tsořʿāh and ʾÈshtāʾol (*1 Chronicles* 2:53). Tsořʿāh is the village of the parents of Shimshōn, the man of immense strength (*Judges* 13:2).
+From [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] come four clans, then the people of [[Tsorʿah|Tsořʿāh]] and [[ʾEshtaʾol|ʾÈshtāʾol]] (*1 Chronicles* 2:53). [[Tsorʿah|Tsořʿāh]] is the village of the parents of [[Shimshon|Shimshōn]], the man of immense strength (*Judges* 13:2).
 
-Further on, the book places Shōvāl among the “*sons of Yəhūdāh*” (*1 Chronicles* 4:1). He is really a distant descendant. In Hebrew, “son” can cover several generations.
+Further on, the book places Shōvāl among the “*sons of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]*” (*1 Chronicles* 4:1). He is really a distant descendant. In Hebrew, “son” can cover several generations.
 
 ## See also
 

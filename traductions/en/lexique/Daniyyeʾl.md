@@ -7,7 +7,7 @@
 - *ʾ*: written, but not heard here.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Dāniyyéʾl* / דָּנִיֵּאל) — *dīn* (דִּין), ==to judge, to give justice==, and **ʾÉl**. Two readings, and Hebrew does not choose between them. The *-i-* in the middle can be a possessive: ==**ʾÉl** is my judge==. It can be only a linking vowel: ==**ʾÉl** has judged==.
 
@@ -43,7 +43,7 @@ Two readings. ==It is our Dāniyyéʾl==, a contemporary of [[Yeḥezqeʾl|Yə�
 
 ## Others who bear it
 
-A son of [[Dāwid]], born of ʾĂvīgayil (*1 Chronicles* 3:1). A **kohén** of the house of ʾĪthāmāř, back from exile with ʿÈzřāʾ (*Ezra* 8:2); a Dāniyyéʾl is also counted among the **kohănīm** who seal the pledge (*Nehemiah* 10:7 (10:6)).
+A son of [[Dāwid]], born of [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Chronicles* 3:1). A **kohén** of the house of [[ʾItamar|ʾĪthāmāř]], back from exile with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:2); a Dāniyyéʾl is also counted among the **kohănīm** who seal the pledge (*Nehemiah* 10:7 (10:6)).
 
 ## See also
 

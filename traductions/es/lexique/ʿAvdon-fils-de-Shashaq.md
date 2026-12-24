@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). El nombre viene probablemente del verbo *ʿāvad*, «servir».
 
 ## Dos ʿAvdōn en un capítulo
 
-ʿAvdōn es el cuarto hijo de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:23). Siete versículos más adelante, [[ʿAvdon-fils-aîne-de-Maʿakhah|otro ʿAvdōn]] es el primogénito de una familia de Givʿōn, también ella de la tribu de Binyāmin (*1 Crónicas* 8:30).
+ʿAvdōn es el cuarto hijo de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:23). Siete versículos más adelante, [[ʿAvdon-fils-aîne-de-Maʿakhah|otro ʿAvdōn]] es el primogénito de una familia de [[Givʿon|Givʿōn]], también ella de la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:30).
 
-[[ʿAvdon-fils-de-Hillel|El más conocido]] dirigió a Yisřāʾél durante ocho años. De él se contaba que sus cuarenta hijos y sus treinta nietos montaban setenta asnos (*Jueces* 12:14).
+[[ʿAvdon-fils-de-Hillel|El más conocido]] dirigió a [[Yisraʾel|Yisřāʾél]] durante ocho años. De él se contaba que sus cuarenta hijos y sus treinta nietos montaban setenta asnos (*Jueces* 12:14).
 
 ## Ver también
 

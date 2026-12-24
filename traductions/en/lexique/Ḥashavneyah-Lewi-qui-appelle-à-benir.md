@@ -10,13 +10,13 @@
 - *nuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) may mean “thought of Yāh”, from *ḥāshav*, to think, to count. Yāh is a short form of **YHWH**.
 
 ## A long prayer
 
-Ḥăshavnəyāh is the fourth of the eight Ləwiyyim who say to the people: “*Stand up, bless **YHWH** your God*” (*Nehemiah* 9:5). The prayer that follows fills all the rest of the chapter. It starts from the sky and the earth, passes through ʾAvřāhām and the going out from Mitsřayim, and ends in the present: “*here we are today, servants*” (*Nehemiah* 9:36).
+Ḥăshavnəyāh is the fourth of the eight [[Lewi|Ləwiyyim]] who say to the people: “*Stand up, bless **YHWH** your God*” (*Nehemiah* 9:5). The prayer that follows fills all the rest of the chapter. It starts from the sky and the earth, passes through [[ʾAvraham|ʾAvřāhām]] and the going out from [[Mitsrayim|Mitsřayim]], and ends in the present: “*here we are today, servants*” (*Nehemiah* 9:36).
 
 We do not know which of the eight speaks it, nor whether they say it together. The other [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] is the father of a man who repaired the wall.
 

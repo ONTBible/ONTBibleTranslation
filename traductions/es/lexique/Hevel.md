@@ -7,7 +7,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 Dilo en voz baja: *Hèvèl* (*Hèvèl* / הֶבֶל). Es apenas más que un soplo. En hebreo, la misma palabra significa ==el vaho, el aliento==: lo que se ve un instante en el aire frío, y que ya no está.
 
@@ -19,7 +19,7 @@ El nombre tenía quizá otro sentido al principio. Se lo ha relacionado con una 
 
 La palabra vuelve a menudo en otro libro, que empieza casi con ella:
 
-> «*Vaho de vahos, dice Qohèlèth, vaho de vahos, todo es vaho.*» (*Eclesiastés* 1:2)
+> «*Vaho de vahos, dice [[Qohelet|Qohèlèth]], vaho de vahos, todo es vaho.*» (*Eclesiastés* 1:2)
 
 Nuestras Biblias traducen a menudo «vanidad». La palabra hebrea es más sencilla y más concreta: ==lo que no se puede retener en la mano==. De los 73 usos en la Biblia hebrea, 38 están en ese pequeño libro.
 

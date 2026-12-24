@@ -7,15 +7,15 @@
 - *u*: como en «luna».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Ioustos* / Ἰοῦστος). Es un nombre latino escrito a la griega. Significa «justo».
 
 ## Otro Yéshūaʿ
 
-«*Yéshūaʿ, al que llaman Ioustos*» (*Colosenses* 4:11): este hombre tiene dos nombres, uno hebreo y uno latino. Yéshūaʿ era entonces un nombre corriente en Yisřāʾél. El segundo nombre evitaba probablemente confundirlo con otro.
+«*Yéshūaʿ, al que llaman Ioustos*» (*Colosenses* 4:11): este hombre tiene dos nombres, uno hebreo y uno latino. Yéshūaʿ era entonces un nombre corriente en [[Yisraʾel|Yisřāʾél]]. El segundo nombre evitaba probablemente confundirlo con otro.
 
-Shāʾūl está en la cárcel. Entre los que llevan la **mīlāh**, es decir, los hombres de Yisřāʾél, solo tres trabajan con él: Aristarkhos, Markos e Ioustos. Dice de ellos: «*Han sido para mí un consuelo.*» Otro [[Ioustos-de-Korintos|Ioustos]] vive en Korinthos, al lado de la sinagoga.
+[[Shaʾul-de-Tarsos|Shāʾūl]] está en la cárcel. Entre los que llevan la **mīlāh**, es decir, los hombres de [[Yisraʾel|Yisřāʾél]], solo tres trabajan con él: [[Aristarkhos]], [[Markos]] e Ioustos. Dice de ellos: «*Han sido para mí un consuelo.*» Otro [[Ioustos-de-Korintos|Ioustos]] vive en [[Korinthos]], al lado de la sinagoga.
 
 ## El mismo nombre
 

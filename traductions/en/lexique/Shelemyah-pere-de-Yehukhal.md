@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) combines *Yāh*, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. We are not sure of the exact meaning.
 
 ## His son before Yiřməyāhū
 
-Shèlèmyāh has a son in the service of the **mèlèkh** Tsidqiyyāhū: [[Yehukhal|Yəhūkhal]]. This son is first sent to ask [[Yirmeyahu|Yiřməyāhū]] to pray for the city (*Jeremiah* 37:3). He appears again afterward among those who want to have him put to death (*Jeremiah* 38:1).
+Shèlèmyāh has a son in the service of the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]: [[Yehukhal|Yəhūkhal]]. This son is first sent to ask [[Yirmeyahu|Yiřməyāhū]] to pray for the city (*Jeremiah* 37:3). He appears again afterward among those who want to have him put to death (*Jeremiah* 38:1).
 
-In the same chapter, the officer who arrests Yiřməyāhū is also the son of a Shèlèmyāh. That Shèlèmyāh is introduced as the son of Ḥănanyāh, and the text does not say that he is the same man.
+In chapter 37, the officer who arrests [[Yirmeyahu|Yiřməyāhū]] is also the son of a [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]. That [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]] is introduced as the son of [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], and the text does not say that he is the same man.
 
 ## See also
 

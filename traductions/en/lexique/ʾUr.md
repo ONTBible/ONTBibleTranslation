@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*ʾŪř* / אוּר) means “flame”. It is also the name of a very ancient city, from which the family of ʾAvřāhām came (*Genesis* 11:31).
+(*ʾŪř* / אוּר) means “flame”. It is also the name of a very ancient city, from which the family of [[ʾAvraham|ʾAvřāhām]] came (*Genesis* 11:31).
 
 ## A flame in a list
 
-ʾŪř is a well-known name of a city. As the name of a man, it is used only once: for the father of [[ʾElifal|ʾĔlīfal]], one of Dāwid's strong men (*1 Chronicles* 11:35).
+ʾŪř is a well-known name of a city. As the name of a man, it is used only once: for the father of [[ʾElifal|ʾĔlīfal]], one of [[Dawid|Dāwid]]'s strong men (*1 Chronicles* 11:35).
 
-The other copy of the list does not know ʾŪř. It gives the son a father named ʾĂḥasbay (*2 Samuel* 23:34). If the text was damaged at this point, ʾŪř is perhaps only what is left of a longer name. We cannot decide.
+The other copy of the list does not know ʾŪř. It gives the son a father named [[ʾAḥasbay|ʾĂḥasbay]] (*2 Samuel* 23:34). If the text was damaged at this point, ʾŪř is perhaps only what is left of a longer name. We cannot decide.
 
 ## See also
 

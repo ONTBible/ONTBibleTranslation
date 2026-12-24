@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Dəvīř* / דְּבִיר). It is the same word as the room at the back of the Temple, the most hidden one. A town in Yəhūdāh is also called Dəvīř.
+(*Dəvīř* / דְּבִיר). It is the same word as the room at the back of the Temple, the most hidden one. A town in [[Yehudah|Yəhūdāh]] is also called [[Devir-ville-de-Yehudah|Dəvīř]].
 
 ## The mèlèkh of ʿÈglōn
 
-Dəvīř reigns over ʿÈglōn, a town in the hills. [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] asks him to come and attack Givʿōn with him, and he comes (*Joshua* 10:3).
+Dəvīř reigns over [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]], a town in the hills. [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] asks him to come and attack [[Givʿon|Givʿōn]] with him, and he comes (*Joshua* 10:3).
 
-The five allied kings are defeated and put to death near the cave of Maqqédāh. ʿÈglōn falls soon after, in a single day (*Joshua* 10:35). In this last story, the king's name is no longer given.
+The five allied kings are defeated and put to death near the cave of [[Maqqedah|Maqqédāh]]. [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] falls soon after, in a single day (*Joshua* 10:35). In this last story, the king's name is no longer given.
 
 ## How we know this
 

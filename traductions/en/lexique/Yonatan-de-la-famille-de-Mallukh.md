@@ -7,13 +7,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
 ## A family name badly copied?
 
-Yōnāthān is the head of a family of **kohănīm**, in the time of the high **kohén** Yōyāqīm (*Nehemiah* 12:14). Which family? The Hebrew letters give *Məlūkhī*, a name found nowhere else. In the list of the return, in that place, there was [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Nehemiah* 12:2). So it is probably his house that is meant. The name that followed, Ḥattūsh, is not taken up in the new list.
+Yōnāthān is the head of a family of **kohănīm**, in the time of the high **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemiah* 12:14). Which family? The Hebrew letters give [[Mallukh-kohen-chef-de-famille|Məlūkhī]], a name found nowhere else. In the list of the return, in that place, there was [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Nehemiah* 12:2). So it is probably his house that is meant. The name that followed, [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]], is not taken up in the new list.
 
 ## The same name
 

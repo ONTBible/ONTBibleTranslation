@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is the name of God in the singular.
 
 ## The father of the one who spoke?
 
-A man of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], Shəkhanyāh, speaks up before ʿÈzřāʾ, who is in tears. He proposes sending away the foreign wives and their children (*Ezra* 10:2-3). Now [[Yeḥiʾel-pere-de-Shekhanyah|the father]] of Shəkhanyāh has the same name as the man of this entry, and he is of the same family. And here is this name on the list of the men married to foreign women (*Ezra* 10:26). ==Shəkhanyāh was perhaps speaking of his father's house.== The text does not say whether it is the same man.
+A man of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]], speaks up before [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], who is in tears. He proposes sending away the foreign wives and their children (*Ezra* 10:2-3). Now [[Yeḥiʾel-pere-de-Shekhanyah|the father]] of [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] has the same name as the man of this entry, and he is of the same family. And here is this name on the list of the men married to foreign women (*Ezra* 10:26). ==[[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] was perhaps speaking of his father's house.== The text does not say whether it is the same man.
 
 ## The same name
 

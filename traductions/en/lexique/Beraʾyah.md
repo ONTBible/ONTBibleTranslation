@@ -9,7 +9,7 @@
 - *ʾ*: written, but not heard here.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bəřāʾyāh* / בְּרָאיָה). The name means “Yāh has created”. *Yāh* is a short form of **YHWH**.
 
@@ -17,7 +17,7 @@
 
 In this name, you can hear *bāřāʾ*, the verb of the first verse of the Bible: “*in the beginning*, **ʾĔlohīm** *created*” (*Genesis* 1:1). Parents gave it to their child, perhaps to say whom he came from.
 
-The man himself is almost unknown. He is the eighth son of [[Shimʿi-pere-de-Yaqim|Shimʿī]], of the tribe of Binyāmin (*1 Chronicles* 8:21). No one else bears this name in the Bible.
+The man himself is almost unknown. He is the eighth son of [[Shimʿi-pere-de-Yaqim|Shimʿī]], of the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:21). No one else bears this name in the Bible.
 
 ## See also
 

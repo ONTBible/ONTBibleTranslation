@@ -7,17 +7,17 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Shalman* / שַׁלְמָן). No se sabe qué significa este nombre.
 
 ## Un recuerdo de guerra
 
-[[Hosheaʿ|Hōshéaʿ]] anuncia la ruina a Yisřāʾél. Para que se entienda, recuerda un horror que sus oyentes conocen: todas las fortalezas caerán, «*como Shalman destruyó Béth ʾAřvéʾl, el día de la guerra, cuando la madre fue aplastada sobre sus hijos*» (*Oseas* 10:14).
+[[Hosheaʿ|Hōshéaʿ]] anuncia la ruina a [[Yisraʾel|Yisřāʾél]]. Para que se entienda, recuerda un horror que sus oyentes conocen: todas las fortalezas caerán, «*como Shalman destruyó [[Bet-ʾArveʾl|Béth ʾAřvéʾl]], el día de la guerra, cuando la madre fue aplastada sobre sus hijos*» (*Oseas* 10:14).
 
 ## ¿Quién era?
 
-Bastaba entonces con decir su nombre. Hoy ya nadie lo sabe. Se ha pensado en [[Shalmanʾeser|Shalmanʾèsèř]], un **mèlèkh** de ʾAshshūř, con el nombre acortado. Se ha pensado también en un **mèlèkh** de Mōʾāv llamado Salamanu. Tampoco se sabe dónde estaba la ciudad. ==Solo queda el miedo que daba ese nombre.==
+Bastaba entonces con decir su nombre. Hoy ya nadie lo sabe. Se ha pensado en [[Shalmanʾeser|Shalmanʾèsèř]], un **mèlèkh** de [[ʾAssur|ʾAshshūř]], con el nombre acortado. Se ha pensado también en un **mèlèkh** de [[Moʾav|Mōʾāv]] llamado Salamanu. Tampoco se sabe dónde estaba la ciudad. ==Solo queda el miedo que daba ese nombre.==
 
 ## Cómo lo sabemos
 

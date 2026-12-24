@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*Yishwī* / יִשְׁוִי). The name perhaps comes from a verb that means “to be equal”.
 
@@ -17,9 +17,9 @@ When [[Shaʾul-fils-de-Qish|Shāʾūl]] becomes **mèlèkh**, the story introduc
 
 ## A name that disappears
 
-Three sons of Shāʾūl die with him in battle: Yōnāthān, [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] and Malkī-Shūaʿ (*1 Samuel* 31:2). The place of Yishwī is taken by ʾĂvīnādāv. The long list of the family does not know a Yishwī either (*1 Chronicles* 8:33).
+Three sons of [[Shaʾul-fils-de-Qish|Shāʾūl]] die with him in battle: [[Yehonatan|Yōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] and [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 31:2). The place of Yishwī is taken by [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]. The long list of the family does not know a Yishwī either (*1 Chronicles* 8:33).
 
-Some think that it is another name for ʾĂvīnādāv, others that of a fourth son. ==No passage says so.==
+Some think that it is another name for [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]], others that of a fourth son. ==No passage says so.==
 
 ## See also
 

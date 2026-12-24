@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Gaḥam* / גַּחַם). No se sabe qué significa este nombre. Algunos han buscado en él la palabra «llama», sin certeza.
 

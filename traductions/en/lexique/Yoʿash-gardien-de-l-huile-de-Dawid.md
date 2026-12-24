@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yōʿāsh* / יוֹעָשׁ) means “**YHWH** has come to help”.
 
 ## The oil
 
-Olive oil is used for everything: eating, giving light, caring for the skin. Yōʿāsh is in charge of the oil stores of the **mèlèkh** Dāwid (*1 Chronicles* 27:28). The verse first names the man who looks after the trees, [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]], then the one who guards the oil. Yōʿāsh is named on his own, without his father or his town. In this list, all the others have one or the other.
+Olive oil is used for everything: eating, giving light, caring for the skin. Yōʿāsh is in charge of the oil stores of the **mèlèkh** [[Dawid|Dāwid]] (*1 Chronicles* 27:28). The verse first names the man who looks after the trees, [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]], then the one who guards the oil. Yōʿāsh is named on his own, without his father or his town. In this list, all the others have one or the other.
 
 ## The same name
 

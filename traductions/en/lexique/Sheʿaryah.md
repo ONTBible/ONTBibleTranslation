@@ -10,13 +10,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəʿařyāh* / שְׁעַרְיָה). The end of the name is *Yāh*, a short form of **YHWH**. The meaning of the beginning is not certain.
 
 ## The fourth of six brothers
 
-Shəʿařyāh is one of the sons of [[ʾAtsel|ʾĀtsél]], among the descendants of Shāʾūl. He comes after [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]] (*1 Chronicles* 8:38). The list is copied again in the next chapter, and his name is written there in the same way (*1 Chronicles* 9:44). Other names in the family changed from one copy to the other; those of the six brothers stayed the same.
+Shəʿařyāh is one of the sons of [[ʾAtsel|ʾĀtsél]], among the descendants of [[Shaʾul-fils-de-Qish|Shāʾūl]]. He comes after [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]] (*1 Chronicles* 8:38). The list is copied again in the next chapter, and his name is written there in the same way (*1 Chronicles* 9:44). Other names in the family changed from one copy to the other; those of the six brothers stayed the same.
 
 ## See also
 

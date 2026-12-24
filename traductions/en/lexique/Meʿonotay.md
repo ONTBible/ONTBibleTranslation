@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Məʿōnothay* / מְעוֹנֹתַי). The name resembles a word that means “my dwellings”. This meaning is not certain.
 
 ## A name without a father
 
-Verse 13 says: “*the sons of ʿOthnīʾél: Ḥăthath*”. Verse 14 goes on: “*and Məʿōnothay fathered ʿOfřāh*” (*1 Chronicles* 4:14). Where does Məʿōnothay come from? He is perhaps a second son of [[ʿOtniʾel|ʿOthnīʾél]], left out of the verse before. The Hebrew in fact writes “the sons”, in the plural, and names only one. He may also be the son of [[Ḥatat|Ḥăthath]]. The text does not say.
+Verse 13 says: “*the sons of [[ʿOtniʾel|ʿOthnīʾél]]: [[Ḥatat|Ḥăthath]]*”. Verse 14 goes on: “*and Məʿōnothay fathered [[ʿOfrah|ʿOfřāh]]*” (*1 Chronicles* 4:14). Where does Məʿōnothay come from? He is perhaps a second son of [[ʿOtniʾel|ʿOthnīʾél]], left out of the verse before. The Hebrew in fact writes “the sons”, in the plural, and names only one. He may also be the son of [[Ḥatat|Ḥăthath]]. The text does not say.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Tsādōq* / צָדוֹק) means “just”, one who is upright.
 
 ## Along the houses
 
-On the east side, near the Horse Gate, the houses are close to the wall. Each man raises again the part he can see from his home. Tsādōq makes repairs “*opposite his house*” (*Nehemiah* 3:29). He comes after the **kohănīm** and before [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], the keeper of a gate. So he is probably a **kohén** himself. Another [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], son of Baʿănāʾ, builds near the Fish Gate (*Nehemiah* 3:4).
+On the east side, near the Horse Gate, the houses are close to the wall. Each man raises again the part he can see from his home. Tsādōq makes repairs “*opposite his house*” (*Nehemiah* 3:29). He comes after the **kohănīm** and before [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], the keeper of a gate. So he is probably a **kohén** himself. Another [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], son of [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], builds near the Fish Gate (*Nehemiah* 3:4).
 
 ## See also
 

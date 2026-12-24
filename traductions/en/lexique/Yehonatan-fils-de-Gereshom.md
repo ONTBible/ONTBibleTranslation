@@ -9,15 +9,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן). The name means “**YHWH** has given”. *Yəhō* is a short form of **YHWH**.
 
 ## The kohén of the statue
 
-The tribe of Dān has stolen a statue and set it up in its new city. Yəhōnāthān and his sons serve there as **kohănīm**, until the day when the country is taken into exile (*Judges* 18:30). He is probably the young Léwī whom Dān took from Mīkhāh, but the story gives his name only here.
+The tribe of [[Dan|Dān]] has stolen a statue and set it up in its new city. Yəhōnāthān and his sons serve there as **kohănīm**, until the day when the country is taken into exile (*Judges* 18:30). He is probably the young [[Lewi|Léwī]] whom [[Dan|Dān]] took from [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]], but the story gives his name only here.
 
-He is the son of [[Gereshom-fils-de-Mosheh|Géřəshom]], “*son of Mənashshèh*”. But the Géřəshom we know is the son of [[Mosheh|Moshèh]] (*Exodus* 2:22). In Hebrew, a single letter separates the two names, a *nūn*, and some Hebrew manuscripts write it a little above the line. It is thought that it was added to spare the name of Moshèh.
+He is the son of [[Gereshom-fils-de-Mosheh|Géřəshom]], “*son of Mənashshèh*”. But the [[Gereshom-fils-de-Mosheh|Géřəshom]] we know is the son of [[Mosheh|Moshèh]] (*Exodus* 2:22). In Hebrew, a single letter separates the two names, a *nūn*, and some Hebrew manuscripts write it a little above the line. It is thought that it was added to spare the name of [[Mosheh|Moshèh]].
 
 ## See also
 
@@ -27,7 +27,7 @@ House: [[Gereshom-fils-de-Mosheh|Géřəshom]], the father.
 
 Six other people bear it.
 
-- [[Yonatan|Yōnāthān, son of ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, son of ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of Shəmaʿyāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, sent by Yəhōshāfāt]]
 - [[Yehonatan|Yəhōnāthān, son of Shāʾūl]]

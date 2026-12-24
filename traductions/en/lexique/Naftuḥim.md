@@ -8,17 +8,17 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Naftuḥīm* / נַפְתֻּחִים) may be ==the people of the Nile delta==, in the north of Egypt. The name would then come from Egyptian, from an expression that means “the land of the north”.
+(*Naftuḥīm* / נַפְתֻּחִים) may be ==the people of the Nile delta==, in the north of [[Mitsrayim|Mitsřayim]]. The name would then come from Egyptian, from an expression that means “the land of the north”.
 
 But to reach this meaning, one has to suppose that a letter has changed. Other scholars have thought of the people of Memphis, the city of the god Ptaḥ. ==There are at least five explanations, and none is certain.==
 
 ## Two lands in one
 
-If it really is the delta, the list becomes very telling. A little further on come the [[Patrusim|Pathřusīm]], the people of the south of Egypt. And the Hebrew name of the country, [[Mitsrayim|Mitsřayim]], has the form of words that go in twos, like “the two hands”.
+If it really is the delta, the list becomes very telling. A little further on come the [[Patrusim|Pathřusīm]], the people of the south of the same country. And its Hebrew name, [[Mitsrayim|Mitsřayim]], has the form of words that go in twos, like “the two hands”.
 
-Egypt saw itself this way: the delta on one side, the long valley on the other. ==The table of peoples would then have given the father a double name, and two of his sons to the two halves.== It is a beautiful reading. It holds as long as the first meaning holds.
+[[Mitsrayim|Mitsřayim]] saw itself this way: the delta on one side, the long valley on the other. ==The table of peoples would then have given the father a double name, and two of his sons to the two halves.== It is a beautiful reading. It holds as long as the first meaning holds.
 
 ## See also
 

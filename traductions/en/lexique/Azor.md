@@ -6,7 +6,7 @@
 
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 
-## The shém
+## The **Shém**
 
 (*Azōr* / Ἀζώρ). We do not know what this name means. It probably comes from Hebrew, but we do not know its original form for certain.
 
@@ -14,7 +14,7 @@
 
 Azōr is the son of [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]] and the father of [[Tsadoq-fils-d-Azor|Tsādōq]] (*Matthew* 1:13-14).
 
-He would have lived between the return from Bāvèl and the birth of Yéshūaʿ. For those centuries, the Hebrew books of the Bible tell almost nothing. *Matthew* does not indicate where he gets the names of this period. Azōr is cited nowhere else.
+He would have lived between the return from [[Bavel|Bāvèl]] and the birth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. For those centuries, the Hebrew books of the Bible tell almost nothing. *Matthew* does not indicate where he gets the names of this period. Azōr is cited nowhere else.
 
 ## See also
 

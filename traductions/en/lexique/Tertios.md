@@ -7,15 +7,15 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Tertios* / Τέρτιος). It is a Latin name written in the Greek way. It means “the third”.
 
 ## The hand that writes
 
-Almost the whole letter to the *Romans* says “I”, and this “I” is Shāʾūl. But once, at the end, it is someone else who speaks: “*I greet you, I, Tertios, who wrote the letter, in the Lord*” (*Romans* 16:22).
+Almost the whole letter to the *Romans* says “I”, and this “I” is [[Shaʾul-de-Tarsos|Shāʾūl]]. But once, at the end, it is someone else who speaks: “*I greet you, I, Tertios, who wrote the letter, in the Lord*” (*Romans* 16:22).
 
-==Shāʾūl was dictating, and Tertios was holding the pen.== This was common practice: writing a long letter was a trade. This man uses a corner of the page to give his name and to greet the people of Rōmē himself.
+==[[Shaʾul-de-Tarsos|Shāʾūl]] was dictating, and Tertios was holding the pen.== This was common practice: writing a long letter was a trade. This man uses a corner of the page to give his name and to greet the people of [[Rome|Rōmē]] himself.
 
 ## How we know this
 

@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
 ## Two families of Ḥāřim
 
-Two families that came back from Bāvèl are called Ḥāřim. [[Ḥarim-kohen-du-troisieme-tour|One]] is made up of **kohănīm**, those who serve at the sanctuary. The other is from the rest of the people (*Ezra* 2:32 and 2:39). Each has a Shəmaʿyāh married to a foreign woman. [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|The one]] of the **kohănīm** is mentioned first (*Ezra* 10:21). This one comes ten verses further on. He is the fourth of the second family, between [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] and [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]] (*Ezra* 10:31).
+Two families that came back from [[Bavel|Bāvèl]] are called Ḥāřim. [[Ḥarim-kohen-du-troisieme-tour|One]] is made up of **kohănīm**, those who serve at the sanctuary (*Ezra* 2:39). The other is from the rest of the people (*Ezra* 2:32). Each has a Shəmaʿyāh married to a foreign woman. [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|The one]] of the **kohănīm** is mentioned first (*Ezra* 10:21). This one comes ten verses further on. He is the fourth of the second family, between [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] and [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]] (*Ezra* 10:31).
 
 ## The same name
 

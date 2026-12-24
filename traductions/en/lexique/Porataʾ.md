@@ -8,7 +8,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Pōřāthāʾ* / פּוֹרָתָא). It is a name from Persia. We do not know what it means.
 
@@ -16,7 +16,7 @@
 
 Pōřāthāʾ is the fourth of the ten sons of [[Haman|Hāmān]] (*Esther* 9:8). He is killed on the thirteenth of ʾĂdāř.
 
-Queen ʾÈstéř then asks for one thing more: a second day of fighting in Shūshan, and the ten sons “*hung on the pole*” (*Esther* 9:13). They are already dead. Their bodies are put on display, as their father had been hung. The king grants it, and it is done (*Esther* 9:14).
+Queen [[ʾEster|ʾÈstéř]] then asks for one thing more: a second day of fighting in [[Shushan|Shūshan]], and the ten sons “*hung on the pole*” (*Esther* 9:13). They are already dead. Their bodies are put on display, as their father had been hung. The king grants it, and it is done (*Esther* 9:14).
 
 ## See also
 

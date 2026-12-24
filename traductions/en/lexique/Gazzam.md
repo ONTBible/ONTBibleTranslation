@@ -7,13 +7,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Gazzām* / גַּזָּם) resembles *gāzām*, the name of a locust that devours plants (*Joel* 1:4). We do not know whether the name comes from it.
 
 ## A family of the temple
 
-The sons of Gazzām serve at the temple. They come back from Bāvèl with the other families of servants, just after the sons of [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] (*Ezra* 2:48; *Nehemiah* 7:51). Other names in the same list bring animals to mind: Ḥăgāvāh and Ḥāgāv mean “locust”. Gazzām is not named anywhere else.
+The sons of Gazzām serve at the temple. They come back from [[Bavel|Bāvèl]] with the other families of servants, just after the sons of [[Neqodaʾ-ancêtre-de-serviteurs-du-temple|Nəqōdāʾ]] (*Ezra* 2:48; *Nehemiah* 7:51). Other names in the same list bring animals to mind: [[Ḥagavah|Ḥăgāvāh]] and [[Ḥagav|Ḥāgāv]] mean “locust”. Gazzām is not named anywhere else.
 
 ## How we know this
 

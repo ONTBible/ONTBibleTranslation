@@ -8,17 +8,17 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Mitsřayim* / מִצְרַיִם) termina en *-ayim*, como las palabras de lo que va de dos en dos, las manos o los ojos. Por eso a menudo se ha leído en él ==los dos países==, el valle Alto y el valle Bajo del río. Los propios egipcios decían «las Dos Tierras».
+(*Mitsřayim* / מִצְרַיִם) termina en *-ayim*, como las palabras de lo que va de dos en dos, las manos o los ojos. Por eso a menudo se ha leído en él ==los dos países==, el valle Alto y el valle Bajo del río. Los propios Mitsřīm decían «las Dos Tierras».
 
 Pero no es seguro. Otros estudiosos ven en ello ==solo una terminación de nombre de lugar==. Los vecinos, por su parte, decían la palabra sin ese final: *Muṣur* o *Miṣir* en Asiria, y *Miṣr* todavía hoy en árabe. Qué significa la raíz, no se sabe.
 
-Los egipcios, en cambio, llamaban a su país *Kemet*, ==la tierra negra==, la que el Nilo deposita al retirarse.
+Los Mitsřīm, en cambio, llamaban a su país *Kemet*, ==la tierra negra==, la que el Nilo deposita al retirarse.
 
 ## El hijo de Ḥām
 
-La tabla de las naciones hace de Mitsřayim un hijo de [[Ḥām]], con [[Koush|Kūsh]] y [[Kenaʿan|Kənaʿan]] por hermanos (Génesis 10:6). Los salmos lo recuerdan. Para decir que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vino a establecerse allí, uno de ellos canta que residió «*en el país de* Ḥām» (Salmos 105:23).
+La tabla de las naciones hace de Mitsřayim un hijo de [[Ḥām]], con [[Koush|Kūsh]] y [[Kenaʿan|Kənaʿan]] por hermanos (Génesis 10:6). Los salmos lo recuerdan. Para decir que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vino a establecerse allí, uno de ellos canta que residió «*en el país de* [[Ḥam|Ḥām]]» (Salmos 105:23).
 
 ## El país al que se baja
 
@@ -28,7 +28,7 @@ A Mitsřayim no se va, se ==baja==. Es el verbo *yāřad*, el mismo que para dej
 
 ## El mismo verbo, de los dos lados
 
-[[Sarai|Sāřay]] ==maltrata== a Hāgāř la Mitsřīth, y esta huye (Génesis 16:6). El verbo es **ʿānāh**, doblegar a alguien.
+[[Sarai|Sāřay]] ==maltrata== a [[Hagar|Hāgāř]] la Mitsřīth, y esta huye (Génesis 16:6). El verbo es **ʿānāh**, doblegar a alguien.
 
 Un capítulo antes se anuncia que los descendientes de [[ʾAvřām]] serán extranjeros en un país que no es suyo, y que allí los ==doblegarán== cuatrocientos años (Génesis 15:13). Cuando el Éxodo cuenta el trabajo forzado en Mitsřayim, es otra vez ese verbo (Éxodo 1:11). ==Lo que se hizo a la Mitsřīth lo hará Mitsřayim.==
 

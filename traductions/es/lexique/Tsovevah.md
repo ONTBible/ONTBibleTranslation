@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Tsovévāh* / צֹבֵבָה). No se sabe qué significa este nombre.
 
 ## «*La Tsovévāh*»
 
-[[Qots|Qōts]], de la tribu de Yəhūdāh, tiene dos hijos: «*ʿĀnūv y la Tsovévāh*» (*1 Crónicas* 4:8). El segundo nombre lleva un artículo, y tiene una terminación de nombre femenino. ¿Es una hija, un hombre, o el nombre de una familia? El versículo no decide. Su vecino [[ʿAnuv|ʿĀnūv]] tiene un nombre sin artículo, como los de los hombres.
+[[Qots|Qōts]], de la tribu de [[Yehudah|Yəhūdāh]], tiene dos hijos: «[[ʿAnuv|ʿĀnūv]] *y la Tsovévāh*» (*1 Crónicas* 4:8). El segundo nombre lleva un artículo, y tiene una terminación de nombre femenino. ¿Es una hija, un hombre, o el nombre de una familia? El versículo no decide. Su vecino [[ʿAnuv|ʿĀnūv]] tiene un nombre sin artículo, como los de los hombres.
 
 ## Ver también
 

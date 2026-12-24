@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Naʿămān* / נַעֲמָן). The name comes from a word that means “pleasantness”, what is pleasant. A commander of the army of ʾĂřām, healed in the Yařdén, will also bear it (*2 Kings* 5:1).
+(*Naʿămān* / נַעֲמָן). The name comes from a word that means “pleasantness”, what is pleasant. A commander of the army of [[ʾAram|ʾĂřām]], healed in the [[Yarden|Yařdén]], will also bear it (*2 Kings* 5:1).
 
 ## A family of Binyāmin
 
-Naʿămān is the second son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], after [[ʾArd-fils-de-Belaʿ|ʾAřd]]. When Moshèh counts the tribes, his descendants form a separate family, the Naʿămī (*Numbers* 26:40).
+Naʿămān is the second son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], after [[ʾArd-fils-de-Belaʿ|ʾAřd]]. When [[Mosheh|Moshèh]] counts the tribes, his descendants form a separate family, the Naʿămī (*Numbers* 26:40).
 
-*1 Chronicles* 8:4 also names him among the sons of Bèlaʿ, who are nine at that point. ʾAřd is missing from this list; in it there is an ʾAddāř, whose name is written with the same letters, in a different order.
+*1 Chronicles* 8:4 also names him among the sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], who are nine at that point. [[ʾArd-fils-de-Belaʿ|ʾAřd]] is missing from this list; in it there is an [[ʾAddar|ʾAddāř]], whose name is written with the same letters, in a different order.
 
 ## See also
 

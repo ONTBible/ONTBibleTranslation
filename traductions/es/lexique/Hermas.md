@@ -8,13 +8,13 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Hermas* / Ἑρμᾶς). Es probablemente una forma corta de un nombre formado sobre *Hermēs*, un dios de los griegos.
 
 ## El último de los cinco
 
-Hermas cierra un pequeño grupo de hombres de Rōmē. Dos nombres antes del suyo se lee [[Hermes|Hermēs]]: una sola letra los separa. Entre los dos está [[Patrobas]]. Son, en efecto, dos personas: Shāʾūl los saluda a los dos en la misma frase (*Romanos* 16:14).
+Hermas cierra un pequeño grupo de hombres de [[Rome|Rōmē]]. Dos nombres antes del suyo se lee [[Hermes|Hermēs]]: una sola letra los separa. Entre los dos está [[Patrobas]]. Son, en efecto, dos personas: [[Shaʾul-de-Tarsos|Shāʾūl]] los saluda a los dos en la misma frase (*Romanos* 16:14).
 
 Después de Hermas vienen «*los hermanos que están con ellos*». Los nombres de estos no están escritos.
 

@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yéhūʾ* / יֵהוּא). The name means “**YHWH** is he”, that is: it is he who is **ʾĔlohīm**.
 
@@ -16,7 +16,7 @@
 
 [[Yehuʾ|A king of Yisřāʾél]] is named Yéhūʾ. He is known for driving his chariot like a madman (*2 Kings* 9:20). This one has no chariot and no story.
 
-He is the son of [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] and the father of [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], in a family of Yəhūdāh (*1 Chronicles* 2:38). His name and that of his son both speak of **YHWH**. Until then, no name in this line had done so since ʿAttay.
+He is the son of [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] and the father of [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], in a family of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:38). His name and that of his son both speak of **YHWH**. Until then, no name in this line had done so since [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
 
 ## See also
 

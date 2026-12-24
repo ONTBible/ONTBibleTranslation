@@ -7,15 +7,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yèthèř* / יֶתֶר). The name means “abundance”, what one has over and above.
 
 ## An eldest son in his brother's shadow
 
-Yèthèř is the first of the four sons of [[ʿEzrah|ʿÈzřāh]] (*1 Chronicles* 4:17). Yet the list quickly moves on to his brother [[Mered|Mèřèd]], who took a daughter of Pařʿoh as his **ʾishshāh**.
+Yèthèř is the first of the four sons of [[ʿEzrah|ʿÈzřāh]] (*1 Chronicles* 4:17). Yet the list quickly moves on to his brother [[Mered|Mèřèd]], who took a daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]] as his **ʾishshāh**.
 
-Other men have borne this name. [[Yeter-fils-de-Gidʿon|The eldest son]] of Gidʿōn was called this. While still very young, he did not dare to draw the sword when his father asked him to (*Judges* 8:20).
+Other men have borne this name. [[Yeter-fils-de-Gidʿon|The eldest son]] of [[Gidʿon|Gidʿōn]] was called this. While still very young, he did not dare to draw the sword when his father asked him to (*Judges* 8:20).
 
 ## See also
 

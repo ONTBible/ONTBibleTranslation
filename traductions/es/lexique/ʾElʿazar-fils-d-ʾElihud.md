@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר | *Eleazar* / Ἐλεάζαρ). El griego conserva el nombre hebreo casi tal cual. Significa «**ʾÉl** ha socorrido»: Dios ha venido en ayuda.
 
 ## El bisabuelo de Yōséf
 
-Contando desde [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de Miřyām, se remonta a Yaʿăqov, su padre, luego a [[Mattan-fils-d-ʾElʿazar|Mattān]], su abuelo, y luego a ʾÈlʿāzāř (*Mateo* 1:15-16).
+Contando desde [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], se remonta a [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]], su padre, luego a [[Mattan-fils-d-ʾElʿazar|Mattān]], su abuelo, y luego a ʾÈlʿāzāř (*Mateo* 1:15-16).
 
-Su nombre era muy común. El primero en tenerlo es un hijo de ʾAhăřon, **kohén** después de su padre. Dos hombres a los que Yéshūaʿ nombra o encuentra tienen ese mismo nombre en una forma griega más corta, *Lazaros*: el [[ʾElʿazar-le-pauvre|pobre]] de uno de sus relatos, y el [[ʾElʿazar-de-Beit-Anyah|hermano]] de Miřyām y de Marta.
+Su nombre era muy común. El primero en tenerlo es un hijo de [[ʾAharon|ʾAhăřon]], **kohén** después de su padre. Dos hombres a los que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nombra o encuentra tienen ese mismo nombre en una forma griega más corta, *Lazaros*: el [[ʾElʿazar-le-pauvre|pobre]] de uno de sus relatos, y el [[ʾElʿazar-de-Beit-Anyah|hermano]] de [[Miryam-de-Beit-Anyah|Miřyām]] y de Marta.
 
 ## Ver también
 

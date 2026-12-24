@@ -7,7 +7,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Mahaway* / מהוי) — la etimología no es segura en los fragmentos arameos. Es hijo de [[Bařaqel]]. Los **gibbarayaʾ** lo llaman y lo envían a llevar su pregunta: por eso la ONT lo nombra ==su **malʾākh**==, su enviado.
 
@@ -15,7 +15,7 @@
 
 Y este título toca ==el corazón del asunto==. Un **malʾākh** se define por el envío, no por la naturaleza. El de **YHWH** baja con un acto que cumplir. Aquí, ==el envío parte de abajo==, sin ningún mandato, y sube.
 
-Esto es lo que los fragmentos arameos de Qumrán dejan leer. Los **gibbarayaʾ** han tenido sueños que los espantan. Llaman a Mahaway, le suplican, y lo envían ==hacia [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]==, el escriba, para que diga lo que los sueños significan. Sube por el aire como los vientos fuertes. Vuela, ==con sus manos, como las águilas==. Deja atrás las tierras habitadas y cruza el gran desierto. Ḥănōkh lo ve, y lo llama. Es la segunda vez que viene.
+Esto es lo que los fragmentos arameos de Qumrán dejan leer. Los **gibbarayaʾ** han tenido sueños que los espantan. Llaman a Mahaway, le suplican, y lo envían ==hacia [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]==, el escriba, para que diga lo que los sueños significan. Sube por el aire como los vientos fuertes. Vuela, ==con sus manos, como las águilas==. Deja atrás las tierras habitadas y cruza el gran desierto. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] lo ve, y lo llama. Es la segunda vez que viene.
 
 El resto se ha perdido, y la ONT lo ha restituido: los lugares donde el camino se pierde, la morada ==lejos de la asamblea de los violentos==, y la manera en que Mahaway se dirige al escriba, ==no como se llama a un adivino de las naciones==.
 
@@ -25,7 +25,7 @@ Los que han roto los dominios envían, pues, a uno de los suyos a ==pedir un ver
 
 ## Ver también
 
-Su padre: [[Bařaqel]], uno de los **ʿīřīn**. Un fragmento le hace decir: «*Bařaqel, mi padre, estaba conmigo*».
+Su padre: [[Bařaqel]], uno de los **ʿīřīn**. Un fragmento le hace decir: «[[Baraqel|Bařaqel]]*, mi padre, estaba conmigo*».
 
 Los que lo envían: los **gibbarayaʾ**, entre ellos [[ʾOhyah]] y [[Hahyah]].
 

@@ -8,15 +8,15 @@
 - *ʾ*: written, but not heard here.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yōʿéʾlāh* / יוֹעֵאלָה) perhaps means “may he be useful!”. It would be a wish made by parents. No one else bears this name.
 
 ## The first of the two brothers
 
-Yōʿéʾlāh and [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]] close the list of the first men who came to Tsīqəlag (*1 Chronicles* 12:8 (12:7)). They are from Gədōř, and their father is called [[Yeroḥam-de-Gedor|Yəřoḥām]].
+Yōʿéʾlāh and [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]] close the list of the first men who came to [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:8 (12:7)). They are from [[Gedor-ville-de-Yehudah|Gədōř]], and their father is called [[Yeroḥam-de-Gedor|Yəřoḥām]].
 
-Dāwid is still only a man on the run. He has neither palace nor kingdom to offer. Brothers arrive all the same, two by two, and enter his service. If Yōʿéʾlāh's name is indeed a wish, here it is granted.
+[[Dawid|Dāwid]] is still only a man on the run. He has neither palace nor kingdom to offer. Brothers arrive all the same, two by two, and enter his service. If Yōʿéʾlāh's name is indeed a wish, here it is granted.
 
 ## See also
 

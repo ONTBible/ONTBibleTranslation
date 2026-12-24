@@ -4,7 +4,7 @@
 
 *mah-DAHY* — the stress is on *DAHY*.
 
-## The shém
+## The **Shém**
 
 (*Māday* / מָדַי) are ==the Medes==. They lived in the west of what is now Iran, in the Zagros Mountains and around the city of Hamadan. The Assyrian kings speak of them from the ninth century BCE.
 
@@ -14,11 +14,11 @@ At that time they are clans, each with its own chiefs. Later they have a king. I
 
 He is the third son of [[Yafet|Yèfèth]] (*Genesis* 10:2). After that, we find him again at two grave moments.
 
-The first is an exile. When the king of [[ʾAssur|ʾAshshūř]] takes Shoməřōn, he carries off the people of Yisřāʾél and settles them, among other places, “*in the towns of Māday*” (*2 Kings* 17:6). ==So the table of peoples names a country where the children of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] will go to live by force.==
+The first is an exile. When the king of [[ʾAssur|ʾAshshūř]] takes [[Shomron|Shoməřōn]], he carries off the people of [[Yisraʾel|Yisřāʾél]] and settles them, among other places, “*in the towns of Māday*” (*2 Kings* 17:6). ==So the table of peoples names a country where the children of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] will go to live by force.==
 
 The second is a fall, that of [[Bavel|Bāvèl]]. *Isaiah* 13:17 announces it: “*look, I am stirring up Māday against them, who do not count silver and take no pleasure in gold*”. So it will not be possible to buy them. *Jeremiah* 51:11 says the same thing in another way: **YHWH** “*has awakened the **řūaḥ** of the kings of Māday*”.
 
-So the **mishpāt** on [[Bavel|Bāvèl]] comes through a people that perhaps knows nothing of it. When the day comes, *Daniel* 5:28 says it in one sentence: the kingdom is “*given to Māday and to Pāřas*”.
+So the **mishpāt** on [[Bavel|Bāvèl]] comes through a people that perhaps knows nothing of it. When the day comes, *Daniel* 5:28 says it in one sentence: the kingdom is “*given to Māday and to [[Paras|Pāřas]]*”.
 
 ## See also
 

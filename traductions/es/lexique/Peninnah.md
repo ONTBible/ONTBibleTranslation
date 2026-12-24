@@ -8,19 +8,19 @@
 - *h*: al final de la palabra, no se oye.
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Pəninnāh* / פְּנִנָּה). No hay seguridad sobre el sentido de este nombre. Se parece a una palabra que designa perlas o coral.
 
 ## Dos mujeres en la misma mesa
 
-[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] tiene dos mujeres. Pəninnāh tiene hijos e hijas. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] no tiene hijos. Cada año, la familia ofrece un sacrificio en Shiloh, y luego se reparte la carne. Pəninnāh recibe una parte para ella y una para cada uno de sus hijos (*1 Samuel* 1:4).
+[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] tiene dos mujeres. Pəninnāh tiene hijos e hijas. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] no tiene hijos. Cada año, la familia ofrece un sacrificio en [[Shiloh]], y luego se reparte la carne. Pəninnāh recibe una parte para ella y una para cada uno de sus hijos (*1 Samuel* 1:4).
 
 ## La rival
 
-El relato ya no la llama entonces por su nombre. Dice «*su rival*». Ella hiere a Ḥannāh para hacerla temblar de cólera, porque **YHWH** no le ha dado hijos (*1 Samuel* 1:6). Eso vuelve a empezar en cada viaje. Ḥannāh llora y deja de comer.
+El relato ya no la llama entonces por su nombre. Dice «*su rival*». Ella hiere a [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] para hacerla temblar de cólera, porque **YHWH** no le ha dado hijos (*1 Samuel* 1:6). Eso vuelve a empezar en cada viaje. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] llora y deja de comer.
 
-Se adivina una razón sin que el texto la dé: es a Ḥannāh a quien ama el marido de ambas (*1 Samuel* 1:5). Pəninnāh no dice una palabra, y no se la vuelve a ver después.
+Se adivina una razón sin que el texto la dé: es a [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] a quien ama el marido de ambas (*1 Samuel* 1:5). Pəninnāh no dice una palabra, y no se la vuelve a ver después.
 
 ## Ver también
 

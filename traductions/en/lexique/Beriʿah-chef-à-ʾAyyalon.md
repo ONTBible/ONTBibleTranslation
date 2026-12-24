@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Bəřiʿāh* / בְּרִעָה). We do not know what this name means. For [[Beriʿah-fils-d-ʾEfrayim|another Bəřīʿāh]], a son of ʾÈfřayim, the text hears it as “in misfortune” (*1 Chronicles* 7:23).
+(*Bəřiʿāh* / בְּרִעָה). We do not know what this name means. For [[Beriʿah-fils-d-ʾEfrayim|another Bəřīʿāh]], a son of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], the text hears it as “in misfortune” (*1 Chronicles* 7:23).
 
 ## Those of Gath flee
 
-Bəřiʿāh and [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]] are heads of families at ʾAyyālōn. Gath is a city of the Pəlishtīm, toward the plain. The two men “*put the inhabitants of Gath to flight*” (*1 Chronicles* 8:13). The story stops there: no date, no battle.
+Bəřiʿāh and [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]] are heads of families at [[ʾAyyalon|ʾAyyālōn]]. [[Gat|Gath]] is a city of the [[Pelishtim|Pəlishtīm]], toward the plain. The two men “*put the inhabitants of [[Gat|Gath]] to flight*” (*1 Chronicles* 8:13). The story stops there: no date, no battle.
 
-The men of Gath had killed sons of ʾÈfřayim, and it was after this mourning that the other Bəřīʿāh received his name (*1 Chronicles* 7:21-23). The text does not link the two stories. Nine sons of our Bəřiʿāh are then named (*1 Chronicles* 8:14-16).
+The men of [[Gat|Gath]] had killed sons of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], and it was after this mourning that the other [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] received his name (*1 Chronicles* 7:21-23). The text does not link the two stories. Nine sons of our Bəřiʿāh are then named (*1 Chronicles* 8:14-16).
 
 ## See also
 

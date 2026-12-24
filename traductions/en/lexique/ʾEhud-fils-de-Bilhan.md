@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾÉhūd* / אֵהוּד). We are not sure of the meaning of this name.
 
@@ -17,7 +17,7 @@
 
 ʾÉhūd is the third of the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chronicles* 7:10).
 
-In the same tribe, [[ʾEhud-fils-de-Geraʾ|another ʾÉhūd]] has remained famous. A son of Géřāʾ, he did not use his right hand. He hid a sword under his clothes, against his right thigh, and freed his people from the **mèlèkh** of Mōʾāv (*Judges* 3:15-16). Of the one here, nothing of the kind is told.
+In the same tribe, [[ʾEhud-fils-de-Geraʾ|another ʾÉhūd]] has remained famous. A son of [[Geraʾ-fils-de-Binyamin|Géřāʾ]], he did not use his right hand. He hid a sword under his clothes, against his right thigh, and freed his people from the **mèlèkh** of [[Moʾav|Mōʾāv]] (*Judges* 3:15-16). Of the one here, nothing of the kind is told.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *guh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Gədalyāh* / גְּדַלְיָה). The name means “Yāh is great”. *Yāh* is a short form of **YHWH**.
 
 ## The grandfather
 
-Gədalyāh is the grandfather of [[Tsefanyah|Tsəfanyāh]]. He is named only once, in the first line of the book, between his son [[Kushi-fils-de-Gedalyah|Kūshī]] and his father ʾĂmařyāh (*Zephaniah* 1:1).
+Gədalyāh is the grandfather of [[Tsefanyah|Tsəfanyāh]]. He is named only once, in the first line of the book, between his son [[Kushi-fils-de-Gedalyah|Kūshī]] and his father [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]] (*Zephaniah* 1:1).
 
-Tsəfanyāh speaks under Yoʾshiyyāhū. So his grandfather probably lived under the long reign of Mənashshèh, two kings earlier. This is a calculation: the text gives neither date, nor town, nor trade for him.
+[[Tsefanyah|Tsəfanyāh]] speaks under [[Yoʾshiyyahu|Yoʾshiyyāhū]]. So his grandfather probably lived under the long reign of [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], two kings earlier. This is a calculation: the text gives neither date, nor town, nor trade for him.
 
 ## See also
 

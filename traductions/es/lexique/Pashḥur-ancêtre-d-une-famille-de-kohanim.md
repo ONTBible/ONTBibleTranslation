@@ -9,23 +9,23 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). No se sabe qué significa este nombre.
 
 ## 1 247 hombres en el camino
 
-Cuando el pueblo vuelve de Bāvèl, se cuentan las familias. Los **kohănīm**, que sirven en el santuario, forman cuatro. ==«*Los hijos de Pashḥūř*» son 1 247: es la más numerosa de las cuatro== (*Esdras* 2:38). *Nehemías* 7:41 copia el mismo número.
+Cuando el pueblo vuelve de [[Bavel|Bāvèl]], se cuentan las familias. Los **kohănīm**, que sirven en el santuario, forman cuatro. ==«*Los hijos de Pashḥūř*» son 1 247: es la más numerosa de las cuatro== (*Esdras* 2:38). *Nehemías* 7:41 copia el mismo número.
 
 ## Los que se quedan en la ciudad
 
-Un hombre de esta familia, [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], se instala en Yəřūshālayim. Las dos listas de habitantes hacen remontar su linaje a Pashḥūř, hijo de [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1 Crónicas* 9:12 y *Nehemías* 11:12).
+Un hombre de esta familia, [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], se instala en [[Yerushalayim|Yəřūshālayim]]. Las dos listas de habitantes hacen remontar su linaje a Pashḥūř, hijo de [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1 Crónicas* 9:12 y *Nehemías* 11:12).
 
 ## Seis matrimonios
 
-En tiempos de ʿÈzřāʾ, se busca a los hombres que se han casado con mujeres de otros pueblos. Seis **kohănīm** de la casa de Pashḥūř están en la lista. El primero es [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] (*Esdras* 10:22).
+En tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], se busca a los hombres que se han casado con mujeres de otros pueblos. Seis **kohănīm** de la casa de Pashḥūř están en la lista. El primero es [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] (*Esdras* 10:22).
 
-El propio Pashḥūř vivió antes. El libro de *Jeremías* habla de un [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], hijo de Malkiyyāh también él, antes de la toma de la ciudad (*Jeremías* 21:1). La familia desciende quizá de él. Ningún versículo lo afirma.
+El propio Pashḥūř vivió antes. El libro de *Jeremías* habla de un [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], hijo de [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]] también él, antes de la toma de la ciudad (*Jeremías* 21:1). La familia desciende quizá de él. Ningún versículo lo afirma.
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) significa «**ʾÉl** libra». **ʾÉl** significa Dios. La primera parte del nombre viene de un verbo arameo, la lengua que se hablaba en Bāvèl.
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל) significa «**ʾÉl** libra». **ʾÉl** significa Dios. La primera parte del nombre viene de un verbo arameo, la lengua que se hablaba en [[Bavel|Bāvèl]].
 
 ## Tres generaciones en una línea
 
-El libro presenta así a un hombre que repara la muralla: «*[[Meshullam-fils-de-Berekhyah|Məshullām]], hijo de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], hijo de Məshézavʾél*» (*Nehemías* 3:4). Məshézavʾél solo aparece aquí. Quizá vivió en Bāvèl, como su nombre hace pensar, pero el texto no lo dice. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] firma más tarde el compromiso del pueblo de seguir la Tōřāh (*Nehemías* 10:22 (10:21)).
+El libro presenta así a un hombre que repara la muralla: «[[Meshullam-fils-de-Berekhyah|Məshullām]]*, hijo de [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], hijo de Məshézavʾél*» (*Nehemías* 3:4). Məshézavʾél solo aparece aquí. Quizá vivió en [[Bavel|Bāvèl]], como su nombre hace pensar, pero el texto no lo dice. Un [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] firma más tarde el compromiso del pueblo de seguir la Tōřāh (*Nehemías* 10:22 (10:21)).
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *gue*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Gədalyāh* / גְּדַלְיָה). El nombre significa «Yāh es grande». *Yāh* es una forma corta de **YHWH**.
 
 ## El abuelo
 
-Gədalyāh es el abuelo de [[Tsefanyah|Tsəfanyāh]]. Se lo nombra una sola vez, en la primera línea del libro, entre su hijo [[Kushi-fils-de-Gedalyah|Kūshī]] y su padre ʾĂmařyāh (*Sofonías* 1:1).
+Gədalyāh es el abuelo de [[Tsefanyah|Tsəfanyāh]]. Se lo nombra una sola vez, en la primera línea del libro, entre su hijo [[Kushi-fils-de-Gedalyah|Kūshī]] y su padre [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]] (*Sofonías* 1:1).
 
-Tsəfanyāh habla bajo Yoʾshiyyāhū. Su abuelo vivió, pues, probablemente bajo el largo reinado de Mənashshèh, dos reyes antes. Es un cálculo: el texto no da para él ni fecha, ni ciudad, ni oficio.
+[[Tsefanyah|Tsəfanyāh]] habla bajo [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Su abuelo vivió, pues, probablemente bajo el largo reinado de [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], dos reyes antes. Es un cálculo: el texto no da para él ni fecha, ni ciudad, ni oficio.
 
 ## Ver también
 

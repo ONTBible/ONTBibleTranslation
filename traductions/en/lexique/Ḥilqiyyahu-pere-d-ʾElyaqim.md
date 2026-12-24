@@ -10,21 +10,21 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥilqiyyāhū* / חִלְקִיָּהוּ). The name means “my share is Yāh”. *Yāh* is a short form of **YHWH**. The share is what comes to someone when something is divided.
 
 ## Known through a son
 
-About Ḥilqiyyāhū, the Bible tells nothing. His name serves to say who his son is: “*ʾÈlyāqīm, son of Ḥilqiyyāhū, who was over the house*” (*2 Kings* 18:18). To be over the house is to run the palace.
+About Ḥilqiyyāhū, the Bible tells nothing. His name serves to say who his son is: “[[ʾElyaqim|ʾÈlyāqīm]]*, son of Ḥilqiyyāhū, who was over the house*” (*2 Kings* 18:18). To be over the house is to run the palace.
 
-[[ʾElyaqim|ʾÈlyāqīm]] goes out of Yəřūshālayim with two other men to hear the threats of ʾAshshūř. He comes back with his clothes torn (*2 Kings* 18:37). At every stage, or almost, the story says the father's name again.
+[[ʾElyaqim|ʾÈlyāqīm]] goes out of [[Yerushalayim|Yəřūshālayim]] with two other men to hear the threats of [[ʾAssur|ʾAshshūř]]. He comes back with his clothes torn (*2 Kings* 18:37). At every stage, or almost, the story says the father's name again.
 
 ## In the mouth of YHWH
 
-The book of *Isaiah* names him once more, and this time it is **YHWH** who speaks: “*I will call my servant, ʾÈlyāqīm son of Ḥilqiyyāhū*” (*Isaiah* 22:20).
+The book of *Isaiah* names him once more, and this time it is **YHWH** who speaks: “*I will call my servant, [[ʾElyaqim|ʾÈlyāqīm]] son of Ḥilqiyyāhū*” (*Isaiah* 22:20).
 
-==This son will receive on his shoulder the key of the house of Dāwid.== What he opens, no one will shut (*Isaiah* 22:22). Nothing is said of Ḥilqiyyāhū's trade, nor of his ancestors.
+==This son will receive on his shoulder the key of the house of [[Dawid|Dāwid]].== What he opens, no one will shut (*Isaiah* 22:22). Nothing is said of Ḥilqiyyāhū's trade, nor of his ancestors.
 
 ## See also
 

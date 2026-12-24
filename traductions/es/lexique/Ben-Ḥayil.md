@@ -7,13 +7,13 @@
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Bèn-Ḥayil* / בֶּן־חַיִל) significa «hijo de fuerza», es decir, un hombre fuerte.
 
 ## El rey envía a enseñar
 
-El tercer año de su reinado, [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de Yəhūdāh, toma una decisión rara. Envía a cinco de sus **sāřīm**, hombres que tienen un cargo junto a él, «*para enseñar en las ciudades de Yəhūdāh*» (*2 Crónicas* 17:7). Bèn-Ḥayil es el primero nombrado. Su nombre le va bien a un soldado, pero lo envían con un libro, el de la *tōřāh*, la enseñanza de **YHWH** (*2 Crónicas* 17:9).
+El tercer año de su reinado, [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]], toma una decisión rara. Envía a cinco de sus **sāřīm**, hombres que tienen un cargo junto a él, «*para enseñar en las ciudades de [[Yehudah|Yəhūdāh]]*» (*2 Crónicas* 17:7). Bèn-Ḥayil es el primero nombrado. Su nombre le va bien a un soldado, pero lo envían con un libro, el de la *tōřāh*, la enseñanza de **YHWH** (*2 Crónicas* 17:9).
 
 ## Cómo lo sabemos
 

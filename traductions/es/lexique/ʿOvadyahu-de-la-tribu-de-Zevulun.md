@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāhū* / עֹבַדְיָהוּ) significa «servidor de Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## Padre de un jefe
 
-ʿOvadyāhū es de la tribu de [[Zevulun|Zəvūlun]]. Su hijo [[Yishmaʿyahu|Yishmaʿyāhū]] la dirige en tiempos de Dāwid (*1 Crónicas* 27:19). Al padre solo se lo nombra para decir de quién es hijo el jefe. Más tarde, otro [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] se ocupará de la casa del **mèlèkh** ʾAḥʾāv, y esconderá a cien **nəvīʾīm** en cuevas para salvarles la vida (*1 Reyes* 18:4).
+ʿOvadyāhū es de la tribu de [[Zevulun|Zəvūlun]]. Su hijo [[Yishmaʿyahu|Yishmaʿyāhū]] la dirige en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:19). Al padre solo se lo nombra para decir de quién es hijo el jefe. Más tarde, otro [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] se ocupará de la casa del **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]], y esconderá a cien **nəvīʾīm** en cuevas para salvarles la vida (*1 Reyes* 18:4).
 
 ## Ver también
 

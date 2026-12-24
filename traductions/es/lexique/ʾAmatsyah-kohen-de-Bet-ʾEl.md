@@ -8,31 +8,31 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==estar firme, resistir==, y de *-yāh*, **YHWH**: ==Yāh es firme==, o ==Yāh ha dado firmeza==. Es el verbo de *ḥăzaq wè-ʾĕmāts*, ==sé fuerte y mantente firme==, dicho a Yəhōshuaʿ antes de cruzar el [[Yařdén]] (*Josué* 1:6). El texto no le da ni padre ni ciudad. ==Lo nombra por su función y por su lugar==: *ʾĂmatsyāh kohén Béth-ʾÉl* (*Amós* 7:10). El texto escribe su nombre tres veces, todas en este capítulo, y siempre en la forma corta.
+(*ʾĂmatsyāh* / אֲמַצְיָה) — de *ʾāméts* (*ʾāméts* / אָמֵץ), ==estar firme, resistir==, y de *-yāh*, **YHWH**: ==Yāh es firme==, o ==Yāh ha dado firmeza==. Es el verbo de *ḥăzaq wè-ʾĕmāts*, ==sé fuerte y mantente firme==, dicho a [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] antes de cruzar el [[Yařdén]] (*Josué* 1:6). El texto no le da ni padre ni ciudad. ==Lo nombra por su función y por su lugar==: *ʾĂmatsyāh kohén [[Bet-ʾEl|Béth-ʾÉl]]* (*Amós* 7:10). El texto escribe su nombre tres veces, todas en este capítulo, y siempre en la forma corta.
 
 ## El kohén de Béth-ʾÉl
 
-[[Bet-ʾEl|Béth-ʾÉl]] es un santuario del reino del septentrión. ʾĂmatsyāh lo dirá él mismo: el del rey (7:13). Un hombre de Yəhūdāh habla allí: ʿĀmōs, venido de [[Teqoaʿ|Təqōaʿ]]. ʾĂmatsyāh, ==**kohén** de Béth-ʾÉl==, manda decir al rey Yāřovʿām — el segundo de ese nombre, hijo de Yōʾāsh: ʿĀmōs conspira contra ti en medio de la casa de Yisřāʾél; ==la **ʾèřèts** ya no puede contener todas sus palabras== (*Amós* 7:10).
+[[Bet-ʾEl|Béth-ʾÉl]] es un santuario del reino del septentrión. ʾĂmatsyāh lo dirá él mismo: el del rey (7:13). Un hombre de [[Yehudah|Yəhūdāh]] habla allí: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], venido de [[Teqoaʿ|Təqōaʿ]]. ʾĂmatsyāh, ==**kohén** de [[Bet-ʾEl|Béth-ʾÉl]]==, manda decir al rey [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] — el segundo de ese nombre, hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]]: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] conspira contra ti en medio de la casa de [[Yisraʾel|Yisřāʾél]]; ==la **ʾèřèts** ya no puede contener todas sus palabras== (*Amós* 7:10).
 
-Y transmite lo que ha oído: «*Porque así habla ʿĀmōs: Yāřovʿām morirá por la espada*» (7:11). ʿĀmōs había dicho, dos versículos antes, ==me levantaré contra la casa de Yāřovʿām con la espada==, y era **YHWH** quien hablaba (7:9). En boca del **kohén**, la palabra ha cambiado de autor — y de blanco: ya no la casa, sino el rey.
+Y transmite lo que ha oído: «*Porque así habla [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]]: [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] morirá por la espada*» (7:11). [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] había dicho, dos versículos antes, ==me levantaré contra la casa de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] con la espada==, y era **YHWH** quien hablaba (7:9). En boca del **kohén**, la palabra ha cambiado de autor — y de blanco: ya no la casa, sino el rey.
 
-Luego se vuelve hacia el propio ʿĀmōs, y lo llama **ḥozèh**: vete, huye al país de Yəhūdāh; come allí tu pan, y profetiza allí. Pero en Béth-ʾÉl no profetices más, ==porque es el santuario del rey, una casa de la **mamlākhāh**== (7:12-13).
+Luego se vuelve hacia el propio [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], y lo llama **ḥozèh**: vete, huye al país de [[Yehudah|Yəhūdāh]]; come allí tu pan, y profetiza allí. Pero en [[Bet-ʾEl|Béth-ʾÉl]] no profetices más, ==porque es el santuario del rey, una casa de la **mamlākhāh**== (7:12-13).
 
 ## La respuesta
 
-ʿĀmōs responde diciendo de dónde viene: ==no soy **nāvīʾ**, ni hijo de **nāvīʾ**; soy boyero, y punzo los higos de los sicómoros== (7:14). ==Y **YHWH** me tomó de detrás del rebaño==, y **YHWH** me dijo: ve, profetiza a mi pueblo Yisřāʾél (7:15). El verbo es **lāqaḥ**, la toma que no se negocia. *2 Samuel* 7:8 dice casi lo mismo de [[Dāwid]]: ==tomado de detrás de las ovejas==, con el mismo verbo.
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] responde diciendo de dónde viene: ==no soy **nāvīʾ**, ni hijo de **nāvīʾ**; soy boyero, y punzo los higos de los sicómoros== (7:14). ==Y **YHWH** me tomó de detrás del rebaño==, y **YHWH** me dijo: ve, profetiza a mi pueblo [[Yisraʾel|Yisřāʾél]] (7:15). El verbo es **lāqaḥ**, la toma que no se negocia. *2 Samuel* 7:8 dice casi lo mismo de [[Dāwid]]: ==tomado de detrás de las ovejas==, con el mismo verbo.
 
-Luego le devuelve sus propias palabras: ==tú dices: no profetices contra Yisřāʾél== (7:16). Y viene la palabra para ʾĂmatsyāh. Cae sobre todo lo que tiene: su **ʾishshāh**, sus hijos y sus hijas, su **ʾădāmāh** repartida a cordel; ==y tú morirás en una **ʾădāmāh** impura==. Yisřāʾél irá al exilio lejos de su **ʾădāmāh** (7:17).
+Luego le devuelve sus propias palabras: ==tú dices: no profetices contra [[Yisraʾel|Yisřāʾél]]== (7:16). Y viene la palabra para ʾĂmatsyāh. Cae sobre todo lo que tiene: su **ʾishshāh**, sus hijos y sus hijas, su **ʾădāmāh** repartida a cordel; ==y tú morirás en una **ʾădāmāh** impura==. [[Yisraʾel|Yisřāʾél]] irá al exilio lejos de su **ʾădāmāh** (7:17).
 
 El texto se detiene ahí. ==No se sabe qué fue de ʾĂmatsyāh.==
 
 ## Ver también
 
-El mismo **shém**, llevado por otro: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] — el rey de [[Yehudah|Yəhūdāh]], padre de [[ʿUzziyyāhū]]. Es en el reinado de ʿUzziyyāhū donde ʿĀmōs fecha su palabra (*Amós* 1:1).
+El mismo **shém**, llevado por otro: [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] — el rey de [[Yehudah|Yəhūdāh]], padre de [[ʿUzziyyāhū]]. Es en el reinado de [[ʿUzziyyahu|ʿUzziyyāhū]] donde [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] fecha su palabra (*Amós* 1:1).
 
-El lugar: [[Bet-ʾEl|Béth-ʾÉl]]. El que hizo de él el santuario del rey: [[Yarovʿam|Yāřovʿām]], hijo de Nəvāt, que levanta allí un becerro de oro (*1 Reyes* 12:29). El pueblo de aquel a quien expulsa: [[Teqoaʿ|Təqōaʿ]].
+El lugar: [[Bet-ʾEl|Béth-ʾÉl]]. El que hizo de él el santuario del rey: [[Yarovʿam|Yāřovʿām]], hijo de [[Nevat|Nəvāt]], que levanta allí un becerro de oro (*1 Reyes* 12:29). El pueblo de aquel a quien expulsa: [[Teqoaʿ|Təqōaʿ]].
 
 Lo que nombra y lo que rechaza: **ḥozèh**, **nāvīʾ**, **lāqaḥ**. El otro hombre tomado de detrás de las ovejas: [[Dāwid]].
 

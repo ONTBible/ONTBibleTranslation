@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Nədavyāh* / נְדַבְיָה). El nombre significa «aquel a quien Yāh impulsa a actuar». *Yāh* es una forma corta de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 El verbo escondido en este nombre, *nādav*, dice el impulso del que da sin que nadie lo obligue. En el desierto, sirve para la gente a quien su **řūaḥ** impulsaba a traer lo necesario para hacer la tienda de **YHWH** (*Éxodo* 35:21).
 
-Nədavyāh es el último de los seis nombres citados después de [[Sheʾaltiʾel|Shəʾaltīʾél]], en la casa de Dāwid, en tiempos de Bāvèl (*1 Crónicas* 3:18). La lista no le da ningún hijo, y la Biblia no vuelve a nombrarlo.
+Nədavyāh es el último de los seis nombres citados después de [[Sheʾaltiʾel|Shəʾaltīʾél]], en la casa de [[Dawid|Dāwid]], en tiempos de [[Bavel|Bāvèl]] (*1 Crónicas* 3:18). La lista no le da ningún hijo, y la Biblia no vuelve a nombrarlo.
 
 ## Ver también
 

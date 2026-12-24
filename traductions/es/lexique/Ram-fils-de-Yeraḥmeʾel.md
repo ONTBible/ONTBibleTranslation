@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řām* / רָם). El nombre significa «elevado», «alto».
 
 ## El primogénito de un primogénito
 
-Su padre [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] es el primogénito de Ḥètsřōn. Él mismo es el primogénito de Yəřaḥməʾél. El versículo repite la palabra dos veces seguidas (*1 Crónicas* 2:25).
+Su padre [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] es el primogénito de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Él mismo es el primogénito de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. El versículo repite la palabra dos veces seguidas (*1 Crónicas* 2:25).
 
-Lleva el nombre de su tío, otro [[Ram-fils-de-Ḥetsron|Řām]], el antepasado de Dāwid. No hay que confundirlos. Los hijos de este son [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] y [[ʿEqer|ʿÉqèř]] (*1 Crónicas* 2:27). Su rama se detiene ahí en el libro.
+Lleva el nombre de su tío, otro [[Ram-fils-de-Ḥetsron|Řām]], el antepasado de [[Dawid|Dāwid]]. No hay que confundirlos. Los hijos de Řām, hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], son [[Maʿats]], [[Yamin-fils-de-Ram|Yāmīn]] y [[ʿEqer|ʿÉqèř]] (*1 Crónicas* 2:27). Su rama termina ahí en el libro.
 
 ## Ver también
 

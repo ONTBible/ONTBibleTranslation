@@ -7,7 +7,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattāth* / מַתָּת | *Matthat* / Ματθάτ). Behind the Greek, there is a common Hebrew word: *mattāth*, “the gift”, what one offers.
 
@@ -15,7 +15,7 @@
 
 This one is the father of [[ʿEli-fils-de-Mattat|ʿÉlī]]. So he is the grandfather of [[Yosef-epoux-de-Miryam|Yōséf]], if we follow the list in *Luke* (*Luke* 3:24).
 
-Five verses further on, we read exactly the same pair: a [[Mattat-pere-de-Ioreim|Mattāth]], son of a Léwī (*Luke* 3:29). Twenty-eight generations separate them. They are indeed two men, but the two pairs of names are so alike that one can confuse them while reading.
+Five verses further on, we read exactly the same pair: a [[Mattat-pere-de-Ioreim|Mattāth]], son of a [[Lewi-fils-de-Shimʿon|Léwī]] (*Luke* 3:29). Twenty-eight generations separate them. They are indeed two men, but the two pairs of names are so alike that one can confuse them while reading.
 
 ## See also
 

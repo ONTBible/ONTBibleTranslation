@@ -10,13 +10,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəʿařyāh* / שְׁעַרְיָה). El final del nombre es *Yāh*, una forma corta de **YHWH**. El sentido del principio no es seguro.
 
 ## El cuarto de seis hermanos
 
-Shəʿařyāh es uno de los hijos de [[ʾAtsel|ʾĀtsél]], en la descendencia de Shāʾūl. Viene después de [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]] (*1 Crónicas* 8:38). La lista se copia otra vez en el capítulo siguiente, y su nombre está escrito allí de la misma manera (*1 Crónicas* 9:44). Otros nombres de la familia cambiaron de una copia a otra; los de los seis hermanos quedaron idénticos.
+Shəʿařyāh es uno de los hijos de [[ʾAtsel|ʾĀtsél]], en la descendencia de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Viene después de [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl]] (*1 Crónicas* 8:38). La lista se copia otra vez en el capítulo siguiente, y su nombre está escrito allí de la misma manera (*1 Crónicas* 9:44). Otros nombres de la familia cambiaron de una copia a otra; los de los seis hermanos quedaron idénticos.
 
 ## Ver también
 

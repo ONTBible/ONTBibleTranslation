@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) means “**YHWH** has given”. *Yō*, at the beginning, is a short form of **YHWH**.
 
 ## Three Yōzāvād among the Ləwiyyim
 
-Yōzāvād is the eleventh of those who make the people understand the *tōřāh* (*Nehemiah* 8:7). In the same period, we know of other Ləwiyyim with this name. [[Yozavad-fils-de-Yeshuaʿ|One]], son of Yéshūaʿ, is present at the weighing of the silver and gold brought back from Bāvèl (*Ezra* 8:33). [[Yozavad-charge-des-travaux-du-dehors|The other]] takes care of the outside work of the temple, with a Shabbəthay (*Nehemiah* 11:16).
+Yōzāvād is the eleventh of those who make the people understand the *tōřāh* (*Nehemiah* 8:7). In the same period, we know of other [[Lewi|Ləwiyyim]] with this name. [[Yozavad-fils-de-Yeshuaʿ|One]], son of [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], is present at the weighing of the silver and gold brought back from [[Bavel|Bāvèl]] (*Ezra* 8:33). [[Yozavad-charge-des-travaux-du-dehors|The other]] takes care of the outside work of the temple, with a [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]] (*Nehemiah* 11:16).
 
 Now a [[Shabbetay-qui-explique-la-torah|Shabbəthay]] also explains the *tōřāh*. So they are perhaps the same two men. The text does not state it.
 

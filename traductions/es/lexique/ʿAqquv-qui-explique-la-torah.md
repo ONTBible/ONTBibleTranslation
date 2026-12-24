@@ -10,15 +10,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAqqūv* / עַקּוּב). No se sabe con exactitud qué significa este nombre. Se escribe con las mismas letras que *ʿāqév*, el talón.
 
 ## Leer no basta
 
-ʿÈzřāʾ lee la *tōřāh* desde lo alto de la tarima. Trece hombres nombrados, «*y los Ləwiyyim*», se la hacen comprender al pueblo, que permanece en su sitio. ʿAqqūv es el quinto (*Nehemías* 8:7).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lee la *tōřāh* desde lo alto de la tarima. Trece hombres nombrados, «*y los [[Lewi|Ləwiyyim]]*», se la hacen comprender al pueblo, que permanece en su sitio. ʿAqqūv es el quinto (*Nehemías* 8:7).
 
-En la misma época, [[ʿAqquv-chef-d-une-famille-de-portiers|otro ʿAqqūv]] guarda las puertas. Es de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Nehemías* 11:19). El portero y el que explica son quizá uno solo. El texto no lo dice.
+En la misma época, [[ʿAqquv-chef-d-une-famille-de-portiers|otro ʿAqqūv]] guarda las puertas. Es de la tribu de [[Lewi|Léwī]] (*Nehemías* 11:19). El portero y el que explica son quizá uno solo. El texto no lo dice.
 
 ## El mismo nombre
 

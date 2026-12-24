@@ -4,13 +4,13 @@
 
 *ga-LAL* — el acento va en *LAL*.
 
-## El shém
+## El **Shém**
 
 (*Gālāl* / גָּלָל). No se sabe qué significa este nombre.
 
 ## Un antepasado seguro
 
-Las dos listas de habitantes de Yəřūshālayim, después de la vuelta de Bāvèl, nombran a un mismo Léwī con nombres un poco distintos. *1 Crónicas* 9:16 dice ʿOvadyāh, hijo de Shəmaʿyāh. *Nehemías* 11:17 dice ʿAvdāʾ, hijo de Shammūaʿ. Pero después coinciden palabra por palabra: «*hijo de Gālāl, hijo de Yədūthūn*». Gālāl es, pues, el primer nombre de ese linaje que las dos listas escriben igual. Es hijo de [[Yedutun-pere-de-Galal|Yədūthūn]], cuyo nombre es el de una familia de músicos.
+Las dos listas de habitantes de [[Yerushalayim|Yəřūshālayim]], después de la vuelta de [[Bavel|Bāvèl]], nombran a un mismo [[Lewi|Léwī]] con nombres un poco distintos. *1 Crónicas* 9:16 dice [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], hijo de [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]]. *Nehemías* 11:17 dice [[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]], hijo de [[Shemaʿyah-fils-de-Galal|Shammūaʿ]]. Pero después coinciden palabra por palabra: «*hijo de Gālāl, hijo de [[Yedutun-pere-de-Galal|Yədūthūn]]*». Gālāl es, pues, el primer nombre de ese linaje que las dos listas escriben igual. Es hijo de [[Yedutun-pere-de-Galal|Yədūthūn]], cuyo nombre es el de una familia de músicos.
 
 ## Ver también
 

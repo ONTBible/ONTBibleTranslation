@@ -1,0 +1,34 @@
+# Məshillémōth
+
+## 発音
+
+*me-shil-le-MOTH* — *MOTH*を強く発音します。
+
+- *me*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *sh*：「シャ」の最初の音です。
+- *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
+- *ll*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Məshillémōth* / מְשִׁלֵּמוֹת)。この名の意味は、はっきりとは分かっていません。借りているものを返す、という動詞*shillém*に似ています。
+
+## ʾÈfřayimの長の父
+
+[[Shomron|Shoməřōn]]で、四人の男が立ち上がり、捕らわれた人々をかばいます。その一人が、「*Məshillémōthの子*」[[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]]です（*歴代誌下* 28:12）。父について分かるのはこれだけです。けれども息子のしたことには、続きがあります。捕らわれた人々は、「*なつめやしの町*」[[Yeriḥo|Yəřīḥō]]で、兄弟たちのもとへ帰るのです（*歴代誌下* 28:15）。
+
+## あわせて読む
+
+息子：[[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]]。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מְשִׁלֵּמוֹתの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、4919番。
+
+## Source
+
+— · מְשִׁלֵּמוֹת
+
+4919番は、町や民など、同じ語のほかの使い方にも使われます。この人だけの番号ではありません。

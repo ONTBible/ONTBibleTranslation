@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥōřī* / חוֹרִי). The name probably means “the one who lives in a cave”.
 
 ## The name of an old people
 
-Before the family of ʿÉsāw, a people called the Ḥořī lived in the mountain of Séʿīř, in the land of ʾĔdōm (*Genesis* 36:20). A grandson of Séʿīř was also called [[Ḥorim|Ḥořī]].
+Before the family of [[ʿEsaw|ʿÉsāw]], a people called the [[Ḥorim|Ḥořī]] lived in the mountain of [[Seʿir|Séʿīř]], in the land of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:20). A grandson of [[Seʿir|Séʿīř]] was also called [[Ḥorim|Ḥořī]].
 
-And here is the same name in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], in the time of Moshèh. The Bible does not explain how it got there. It mentions this man only once, as the father of [[Shafat-fils-de-Ḥori|Shāfāt]], one of the twelve sent into Kənaʿan (*Numbers* 13:5).
+And here is the same name in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], in the time of [[Mosheh|Moshèh]]. The Bible does not explain how it got there. It mentions this man only once, as the father of [[Shafat-fils-de-Ḥori|Shāfāt]], one of the twelve sent into [[Kenaʿan|Kənaʿan]] (*Numbers* 13:5).
 
 ## See also
 

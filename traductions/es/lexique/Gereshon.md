@@ -10,15 +10,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Géřəshōn* / גֵּרְשׁוֹן). No se sabe qué significa este nombre. Se parece al verbo *gāřash*, expulsar. *1 Crónicas* lo escribe a menudo Géřəshōm. Es también el nombre que Moshèh da a su primer hijo (*Éxodo* 2:22).
+(*Géřəshōn* / גֵּרְשׁוֹן). No se sabe qué significa este nombre. Se parece al verbo *gāřash*, expulsar. *1 Crónicas* lo escribe a menudo Géřəshōm. Es también el nombre que [[Mosheh|Moshèh]] da a su primer hijo (*Éxodo* 2:22).
 
 ## El primer hijo de Léwī
 
-[[Lewi-fils-de-Yaʿaqov|Léwī]] tiene tres hijos: Géřəshōn, [[Qehat|Qəhāth]] y [[Merari|Məřāřī]]. Bajan a Mitsřayim con su abuelo Yaʿăqov (*Génesis* 46:11). De la vida de Géřəshōn solo se sabe eso, y el nombre de sus dos hijos, [[Livni-fils-de-Gereshon|Livnī]] y [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*Éxodo* 6:17).
+[[Lewi-fils-de-Yaʿaqov|Léwī]] tiene tres hijos: Géřəshōn, [[Qehat|Qəhāth]] y [[Merari|Məřāřī]]. Bajan a [[Mitsrayim|Mitsřayim]] con su abuelo [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Génesis* 46:11). De la vida de Géřəshōn solo se sabe eso, y el nombre de sus dos hijos, [[Livni-fils-de-Gereshon|Livnī]] y [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*Éxodo* 6:17).
 
-Lo que sigue habla de sus descendientes. **YHWH** pone aparte a la tribu de Léwī para que se ocupe de su Morada, una gran tienda que se desmonta en cada etapa del desierto. Cada rama de la tribu recibe su parte del trabajo.
+Lo que sigue habla de sus descendientes. **YHWH** pone aparte a la tribu de [[Lewi|Léwī]] para que se ocupe de su Morada, una gran tienda que se desmonta en cada etapa del desierto. Cada rama de la tribu recibe su parte del trabajo.
 
 ## Los que cargan las telas
 
@@ -26,19 +26,19 @@ Lo que sigue habla de sus descendientes. **YHWH** pone aparte a la tribu de Léw
 
 Los cuentan. Son siete mil quinientos, si se toma a todos los varones desde la edad de un mes (*Números* 3:22). Entre ellos, dos mil seiscientos treinta tienen entre treinta y cincuenta años, la edad de este servicio (*Números* 4:39-40).
 
-Los jefes de las tribus ofrecen seis carros para el transporte. Géřəshōn recibe dos, con cuatro bueyes, «*según su servicio*» (*Números* 7:7). Cuando el campamento parte de nuevo, se baja la Morada, y ellos se ponen en camino con los hijos de Məřāřī (*Números* 10:17).
+Los jefes de las tribus ofrecen seis carros para el transporte. Géřəshōn recibe dos, con cuatro bueyes, «*según su servicio*» (*Números* 7:7). Cuando el campamento parte de nuevo, se baja la Morada, y ellos se ponen en camino con los hijos de [[Merari|Məřāřī]] (*Números* 10:17).
 
 ## Trece ciudades
 
-En el país de Kənaʿan, la tribu de Léwī no recibe un territorio propio. Las otras tribus le ceden ciudades, con pastos alrededor. Se echa a suertes. Los hijos de Géřəshōn obtienen trece ciudades, en el septentrión del país y en el Bāshān (*Josué* 21:6).
+En el país de [[Kenaʿan|Kənaʿan]], la tribu de [[Lewi|Léwī]] no recibe un territorio propio. Las otras tribus le ceden ciudades, con pastos alrededor. Se echa a suertes. Los hijos de Géřəshōn obtienen trece ciudades, en el septentrión del país y en el [[Bashan|Bāshān]] (*Josué* 21:6).
 
-Una de ellas es Qèdèsh, en Gālīl. Es una ciudad de refugio: quien ha matado a alguien puede correr a ponerse a salvo en ella (*Josué* 21:32).
+Una de ellas es [[Qedesh-de-Naftali|Qèdèsh]], en [[Galil|Gālīl]]. Es una ciudad de refugio: quien ha matado a alguien puede correr a ponerse a salvo en ella (*Josué* 21:32).
 
 ## Cantores y guardianes del tesoro
 
-En tiempos de Dāwid, son ciento treinta los que vienen con su **sař**, Yōʾél, para hacer subir el arca de **YHWH** a Yəřūshālayim (*1 Crónicas* 15:7). ʾĀsāf, un gran cantor, es de esta familia (*1 Crónicas* 6:24-28 (6:39-43)).
+En tiempos de [[Dawid|Dāwid]], son ciento treinta los que vienen con su **sař**, [[Yoʾel-chef-des-fils-de-Gereshom|Yōʾél]], para hacer subir el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 15:7). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], un gran cantor, es de esta familia (*1 Crónicas* 6:24-28 (6:39-43)).
 
-Otros guardan los tesoros de la casa de **YHWH**. Cuando el pueblo da piedras preciosas para construirla, se le entregan a uno de ellos, Yəḥīʾél (*1 Crónicas* 29:8). Mucho después, bajo el **mèlèkh** Yəḥizqiyyāhū, dos hombres de Géřəshōn ayudan todavía a limpiar esa casa (*2 Crónicas* 29:12).
+Otros guardan los tesoros de la casa de **YHWH**. Cuando el pueblo da piedras preciosas para construirla, se le entregan a uno de ellos, [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] (*1 Crónicas* 29:8). Mucho después, bajo el **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], dos hombres de Géřəshōn ayudan todavía a limpiar esa casa (*2 Crónicas* 29:12).
 
 ## Ver también
 

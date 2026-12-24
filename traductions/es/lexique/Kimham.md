@@ -7,21 +7,21 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 
-## El shém
+## El **Shém**
 
 (*Kimhām* / כִּמְהָם). No se sabe qué significa este nombre. El mismo relato lo escribe una vez *Kimhān*.
 
 ## En lugar de un anciano
 
-[[Dawid|Dāwid]] quiere llevar a Yəřūshālayim a [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]], que lo alimentó durante su huida. A los ochenta años, Bařzillay se niega. Presenta a otro: «*Aquí está tu servidor Kimhām: que pase con mi señor el **mèlèkh***» (*2 Samuel* 19:38 (19:37)).
+[[Dawid|Dāwid]] quiere llevar a [[Yerushalayim|Yəřūshālayim]] a [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]], que lo alimentó durante su huida. A los ochenta años, [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] se niega. Presenta a otro: «*Aquí está tu servidor Kimhām: que pase con mi señor el **mèlèkh***» (*2 Samuel* 19:38 (19:37)).
 
-Dāwid acepta. Promete hacer por Kimhām todo lo que a Bařzillay le parezca **tōv**, bueno. Y Kimhām cruza el Yařdén a su lado, hasta el Gilgāl (*2 Samuel* 19:41 (19:40)).
+[[Dawid|Dāwid]] acepta. Promete hacer por Kimhām todo lo que a [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] le parezca **tōv**, bueno. Y Kimhām cruza el [[Yarden|Yařdén]] a su lado, hasta el [[Gilgal|Gilgāl]] (*2 Samuel* 19:41 (19:40)).
 
 ## Su hijo, probablemente
 
-El texto no indica qué es él para Bařzillay. Se piensa en un hijo: al final de su vida, Dāwid pide que «*los hijos de Bařzillay*» coman a la mesa real (*1 Reyes* 2:7).
+El texto no indica qué es él para [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]. Se piensa en un hijo: al final de su vida, [[Dawid|Dāwid]] pide que «*los hijos de [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]*» coman a la mesa real (*1 Reyes* 2:7).
 
-Unos cuatro siglos después, unas personas que huyen hacia Mitsřayim se detienen cerca de Béth Lèḥèm, la ciudad de Dāwid, en un lugar llamado Géřūth Kimhām (*Jeremías* 41:17). Quizá Kimhām había recibido allí una tierra. El libro de *Jeremías* no explica ese nombre.
+Unos cuatro siglos después, unas personas que huyen hacia [[Mitsrayim|Mitsřayim]] se detienen cerca de [[Beit-Leḥem|Béth Lèḥèm]], la ciudad de [[Dawid|Dāwid]], en un lugar llamado [[Gerut-Kimham|Géřūth Kimhām]] (*Jeremías* 41:17). Quizá Kimhām había recibido allí una tierra. El libro de *Jeremías* no explica ese nombre.
 
 ## Cómo lo sabemos
 

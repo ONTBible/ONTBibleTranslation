@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉzèř* / עֵזֶר). The name means “help”, “aid”.
 
 ## Two brothers killed together
 
-ʿÉzèř and [[ʾElʿad|ʾÈlʿād]] die together, over a matter of herds. Men from Gath, a city of the Pəlishtīm, killed them (*1 Chronicles* 7:21).
+ʿÉzèř and [[ʾElʿad|ʾÈlʿād]] die together, over a matter of herds. Men from [[Gat|Gath]], a city of the [[Pelishtim|Pəlishtīm]], killed them (*1 Chronicles* 7:21).
 
-Their father is [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Is he the son of Yōséf himself, who lived in Mitsřayim, or a descendant who had his name? The text does not explain it. It shows a father in mourning “*for long days*”, then a new child who is born in this house (*1 Chronicles* 7:22-23).
+Their father is [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Is he the son of [[Yosef-fils-de-Yaʿaqov|Yōséf]] himself, who lived in [[Mitsrayim|Mitsřayim]], or a descendant who had his name? The text does not explain it. It shows a father in mourning “*for long days*”, then a new child who is born in this house (*1 Chronicles* 7:22-23).
 
 ## See also
 

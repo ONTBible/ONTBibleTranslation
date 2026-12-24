@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿÉfāh* / עֵיפָה). El nombre significa «oscuridad».
 
@@ -19,9 +19,9 @@ Un tercer [[ʿEfah-fils-de-Midyan|ʿÉfāh]] es mucho más antiguo. Es un nieto 
 
 ## Ver también
 
-Sus padres: [[Kalev-fils-de-Ḥetsron|Kālév]], su padre, y [[Yohday]], su madre.
+Su casa: [[Yohday]], y quizá [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Sus hermanos y hermanas: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[Shaʿaf-fils-de-Yohday|Shaʿaf]], [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]] y [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], y otros.
+Sus hermanos: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]] y [[Shaʿaf-fils-de-Yohday|Shaʿaf]].
 
 ## El mismo nombre
 

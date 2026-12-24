@@ -10,7 +10,7 @@
 
 The people of the city read its name *Bāb-ili*, ==the gate of the god==. It was a claim: what comes from above passes through here. The name may be older than this reading, and then we do not know what it meant at the start.
 
-Hebrew hears it differently. It lets you hear *bālal* (*bālal* / בָּלַל) in it, ==to mix, to scramble==: “*that is why its* **shém** *was called Bāvèl, for there* **YHWH** *scrambled the language of all the earth*” (Genesis 11:9). It is not the origin of the word, it is a retort. ==Where the city says “gate of the god”, the Torah answers “scrambling”.==
+Hebrew hears it differently. It lets you hear *bālal* (*bālal* / בָּלַל) in it, ==to mix, to scramble==: “*that is why its* **shém** *was called Bāvèl, for there* **YHWH** *scrambled the language of all the earth*” (Genesis 11:9). It is not the origin of the word, it is a retort. ==Where the city says “gate of the god”, the *Tōřāh* answers “scrambling”.==
 
 ## Two appearances, and the gap between them
 
@@ -22,7 +22,7 @@ In the next chapter, a city and a tower are built there to ==make themselves a *
 
 ## What it becomes
 
-It becomes ==the name of the empire that deports==. Its king takes Yəhūdāh away from its land (2 Kings 25:21), and the book of Jeremiah alone names it 169 times.
+It becomes ==the name of the empire that deports==. Its king takes [[Yehudah|Yəhūdāh]] away from its land (2 Kings 25:21), and the book of Jeremiah alone names it 169 times.
 
 The **nəvīʾīm** then announce what rises against it: [[Madai|Māday]] (Isaiah 13:17), then [[ʾĂřāřāt]] and [[ʾAshkenaz|ʾAshkənaz]] (Jeremiah 51:27). And Jeremiah takes up again the old image of the tower: “*even if Bāvèl went up to the* **shāmayim** […], *devastators would come to it from me*” (51:53).
 

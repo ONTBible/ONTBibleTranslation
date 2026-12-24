@@ -8,7 +8,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל) means “God is of my kin”.
 

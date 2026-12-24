@@ -12,9 +12,9 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Shāwéh Qiřyāthayim* / שָׁוֵה קִרְיָתַיִם). Se traduce a menudo por ==la llanura de Qiřyāthayim==. La primera palabra viene de una raíz que dice lo que es igual, lo que está al mismo nivel: de ahí, un terreno llano. Es una buena suposición, no una certeza.
+(*Shāwéh Qiřyāthayim* / שָׁוֵה קִרְיָתַיִם). Se traduce a menudo por ==la llanura de [[Qiryatayim|Qiřyāthayim]]==. La primera palabra viene de una raíz que dice lo que es igual, lo que está al mismo nivel: de ahí, un terreno llano. Es una buena suposición, no una certeza.
 
 *Qiřyāthayim* es un dual, la forma de lo que va de dos en dos: quizá ==la ciudad doble==. Esta forma se encuentra también en [[Mitsřayim]].
 
@@ -22,7 +22,7 @@
 
 El ejército de los reyes golpea allí a los [[ʾÉmīm]] (*Génesis* 14:5). El versículo no dice más, pero la ciudad se conoce por otros textos.
 
-Está en la meseta, al oriente del mar de la Sal. Los hijos de Řəʾūvén la reconstruyen (*Números* 32:37). Más tarde es de [[Mōʾāv]], y *Jeremías* 48:1 llora su caída: «*tiene vergüenza, ha sido tomada, Qiřyāthayim*». *Ezequiel* 25:9 la cuenta entre las ciudades que son ==el adorno del país==.
+Está en la meseta, al oriente del mar de la Sal. Los hijos de [[Reʾuven|Řəʾūvén]] la reconstruyen (*Números* 32:37). Más tarde es de [[Mōʾāv]], y *Jeremías* 48:1 llora su caída: «*tiene vergüenza, ha sido tomada, [[Qiryatayim|Qiřyāthayim]]*». *Ezequiel* 25:9 la cuenta entre las ciudades que son ==el adorno del país==.
 
 *Deuteronomio* 2:10 cuenta lo mismo por el otro extremo: los [[ʾÉmīm]] vivían allí antes que [[Mōʾāv]]. ==Los dos textos se encuentran en el mapa.==
 

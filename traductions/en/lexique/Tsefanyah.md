@@ -9,15 +9,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) and *Yāh*. *Tsāfan* is ==to hide what you want to keep==: to put in store, to put in a safe place. The mother of [[Moshèh]] *tsāfan* her son for three months to save him from death (*Exodus* 2:2). And the psalm says: “*in my* **lév** *I have put your word in store*” (*Psalms* 119:11). So the name says ==**YHWH** has put in a safe place==.
+(*Tsəfanyāh* / צְפַנְיָה) — *tsāfan* (צָפַן) and *Yāh*. *Tsāfan* is ==to hide what you want to keep==, to put it in a safe place. The mother of [[Moshèh]] *tsāfan* her son for three months to save him from death (*Exodus* 2:2). And the psalm says: “*in my* **lév** *I have put your word in a safe place*” (*Psalms* 119:11). So the name says ==**YHWH** has put in a safe place==.
 
-The dictionaries place under the same root *tsāfōn*, the north, perhaps ==the hidden side==, the dark side. The same name has been found on ancient Hebrew seals, and Phoenician has one just like it, with [[Baʿal]] in place of *Yāh*: “Baʿal has put in a safe place”.
+The dictionaries place under the same root *tsāfōn*, the north, perhaps ==the hidden side==, the dark side. The same name has been found on ancient Hebrew seals, and Phoenician has one just like it, with [[Baʿal]] in place of *Yāh*: “[[Baʿal]] has put in a safe place”.
 
 ## What the corpus does with it
 
-He speaks ==in the time of king [[Yoʾshiyyāhū]]==, and of all the **nəvīʾīm** who have a book, he is the one whose first verse gives ==the longest genealogy== — four generations: son of Kūshī, son of Gədalyāh, son of ʾĂmařyāh, son of Ḥizqiyyāh (*Zephaniah* 1:1). This last name is that of a king. ==The text does not say that it is he.== That the genealogy goes back so far suggests it, for the others stop at the father, or at the grandfather. Against it, there is a silence: the same verse writes “*king of Yəhūdāh*” for [[Yoʾshiyyāhū]], and nothing for Ḥizqiyyāh.
+He speaks ==in the time of king [[Yoʾshiyyāhū]]==, and of all the **nəvīʾīm** who have a book, he is the one whose first verse gives ==the longest genealogy== — four generations: son of [[Kushi-fils-de-Gedalyah|Kūshī]], son of [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], son of [[ʾAmaryah-fils-de-Ḥizqiyyah|ʾĂmařyāh]], son of [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Zephaniah* 1:1). This last name is that of a king. ==The text does not say that it is he.== That the genealogy goes back so far suggests it, for the others stop at the father, or at the grandfather. Against it, there is a silence: the same verse writes “*king of [[Yehudah|Yəhūdāh]]*” for [[Yoʾshiyyāhū]], and nothing for [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]].
 
 ### The day of YHWH
 
@@ -39,7 +39,7 @@ The book ends with **YHWH** singing. “**YHWH** *your* **ʾĔlohīm** *is in th
 
 ## Another man of this name
 
-Tsəfanyāh son of Maʿăséyāh, ==the second **kohén**== under king [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. It is through him that the king questions [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 21:1; 37:3), and it is he who reads to [[Yirmeyahu|Yiřməyāhū]] the letter written against him from [[Bāvèl]] (*Jeremiah* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] has him put to death at Řivlāh, after the fall (*Jeremiah* 52:24-27). ==Another man, under the last king of Yəřūshālayim.==
+[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] son of [[Maʿaseyah-pere-de-Tsefanyah|Maʿăséyāh]], ==the second **kohén**== under king [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. It is through him that the king questions [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 21:1; 37:3), and it is he who reads to [[Yirmeyahu|Yiřməyāhū]] the letter written against him from [[Bāvèl]] (*Jeremiah* 29:29). [[Nevukhadnettsar|Nəvūkhadnètstsař]] has him put to death at [[Rivlah|Řivlāh]], after the fall (*Jeremiah* 52:24-27). ==Another man, under the last king of [[Yerushalayim|Yəřūshālayim]].==
 
 ## The book that bears this name
 

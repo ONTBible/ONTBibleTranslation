@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Pèřèsh* / פֶּרֶשׁ). No se sabe qué significa este nombre.
 
 ## Nombrado por su madre
 
-«*Maʿăkhāh, la **ʾishshāh** de Mākhīř, dio a luz un hijo y llamó su **shém** Pèřèsh*» (*1 Crónicas* 7:16). En esas largas listas casi solo se leen padres. Aquí se ve a una madre poner nombre a su hijo: [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]].
+«[[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]]*, la **ʾishshāh** de [[Makhir-fils-de-Menashsheh|Mākhīř]], dio a luz un hijo y llamó su **shém** Pèřèsh*» (*1 Crónicas* 7:16). En esas largas listas casi solo se leen padres. Aquí se ve a una madre poner nombre a su hijo: [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]].
 
-Pèřèsh es, pues, un nieto de Mənashshèh. El texto pasa enseguida a su hermano [[Sharesh|Shāřèsh]], cuyo nombre rima con el suyo.
+Pèřèsh es, pues, un nieto de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. El texto pasa enseguida a su hermano [[Sharesh|Shāřèsh]], cuyo nombre rima con el suyo.
 
 ## Ver también
 

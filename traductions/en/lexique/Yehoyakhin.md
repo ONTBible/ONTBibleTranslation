@@ -9,7 +9,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōyākhīn* / יְהוֹיָכִין). The name means “**YHWH** establishes, makes solid”. He is also called Yəkhonyāh, or Konyāhū. These are the same elements, in another order.
 
@@ -17,31 +17,31 @@
 
 Yəhōyākhīn is eighteen years old when his father [[Yehoyaqim|Yəhōyāqīm]] dies and he becomes **mèlèkh** (*2 Kings* 24:8). *2 Chronicles* 36:9 writes “eight years”. The two books agree on what follows: he reigns for three months.
 
-The army of Bāvèl surrounds Yəřūshālayim, and [[Nevukhadnettsar|Nəvūkhadnètstsař]] comes in person. Yəhōyākhīn goes out and surrenders, with his mother, his servants and his **sāřīm**, the men in charge (*2 Kings* 24:12).
+The army of [[Bavel|Bāvèl]] surrounds [[Yerushalayim|Yəřūshālayim]], and [[Nevukhadnettsar|Nəvūkhadnètstsař]] comes in person. Yəhōyākhīn goes out and surrenders, with his mother, his servants and his **sāřīm**, the men in charge (*2 Kings* 24:12).
 
-The city is not burned that time. But the victor takes the treasures of the temple and of the palace. He takes the young **mèlèkh**, the soldiers and the craftsmen away to Bāvèl. Only the poor remain.
+The city is not burned that time. But the victor takes the treasures of the temple and of the palace. He takes the young **mèlèkh**, the soldiers and the craftsmen away to [[Bavel|Bāvèl]]. Only the poor remain.
 
 ## The ring torn off
 
 [[Yirmeyahu|Yiřməyāhū]], the **nāvīʾ**, had foretold this end. A king wears on his hand an engraved ring that serves as his signature. **YHWH** declares: even if Konyāhū were “*a seal on my right hand*”, I would tear you off from there (*Jeremiah* 22:24). He will die in a country where he was not born.
 
-In Yəřūshālayim, some still hope. A man named Ḥănanyāh promises his return within two years (*Jeremiah* 28:3-4). Yiřməyāhū says that this is false. Yəhōyākhīn does not come back.
+In [[Yerushalayim|Yəřūshālayim]], some still hope. A man named [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] promises his return within two years (*Jeremiah* 28:3-4). [[Yirmeyahu|Yiřməyāhū]] says that this is false. Yəhōyākhīn does not come back.
 
 ## The years are counted from him
 
-The people of Yəhūdāh who were taken away to Bāvèl use his departure as a point of reference. Yəḥèzqéʾl dates his first vision to “*the fifth year of the exile of the **mèlèkh** Yōyākhīn*” (*Ezekiel* 1:2). In *Esther* 2:6, those who left with him are still remembered.
+The people of [[Yehudah|Yəhūdāh]] who were taken away to [[Bavel|Bāvèl]] use his departure as a point of reference. [[Yeḥezqeʾl|Yəḥèzqéʾl]] dates his first vision to “*the fifth year of the exile of the **mèlèkh** Yōyākhīn*” (*Ezekiel* 1:2). In *Esther* 2:6, those who left with him are still remembered.
 
 ## The door opens
 
-Thirty-seven years after his departure, a new **mèlèkh** reigns in Bāvèl: [[ʾEwil-Merodakh|ʾĔwīl Məřodakh]]. He brings Yəhōyākhīn out of prison and speaks to him with kindness (*2 Kings* 25:27-28).
+Thirty-seven years after his departure, a new **mèlèkh** reigns in [[Bavel|Bāvèl]]: [[ʾEwil-Merodakh|ʾĔwīl Məřodakh]]. He brings Yəhōyākhīn out of prison and speaks to him with kindness (*2 Kings* 25:27-28).
 
 ==The man who went into prison at eighteen is fifty-five.== He takes off his prisoner's clothes. He eats every day at the king's table, until his death. The book of *Kings* ends on this meal.
 
 ## His descendants
 
-His son [[Sheʾaltiʾel|Shəʾaltīʾél]] was born in this family in exile (*1 Chronicles* 3:17). Later, Zəřubbāvèl, son of Shəʾaltīʾél, governs Yəhūdāh after the return. **YHWH** says to him: “*I will make you like a seal*” (*Haggai* 2:23). It is the very word that had been spoken against Yəhōyākhīn.
+His son [[Sheʾaltiʾel|Shəʾaltīʾél]] was born in this family in exile (*1 Chronicles* 3:17). Later, [[Zerubbavel|Zəřubbāvèl]], son of [[Sheʾaltiʾel|Shəʾaltīʾél]], governs [[Yehudah|Yəhūdāh]] after the return. **YHWH** says to him: “*I will make you like a seal*” (*Haggai* 2:23). It is the very word that had been spoken against Yəhōyākhīn.
 
-The Gospel of *Matthew* names Yəkhonyāh among the ancestors of Yéshūaʿ (*Matthew* 1:11-12).
+The Gospel of *Matthew* names Yəkhonyāh among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:11-12).
 
 ## See also
 

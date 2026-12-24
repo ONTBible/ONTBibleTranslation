@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 *ʾĔnōsh* (*ʾĔnōsh* / אֱנוֹשׁ) is a proper name, and it is also an ordinary word: ==the human being==. In this it is like **ʾādām**, which is both at once.
 

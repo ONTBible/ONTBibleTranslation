@@ -8,23 +8,23 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řitspāh* / רִצְפָּה). La misma palabra designa una piedra ardiente, como la que se toma del altar en *Isaías* 6:6. Designa también un suelo pavimentado. No se sabe cuál de los dos sentidos dio este nombre.
 
 ## Una mujer por la que se disputa
 
-Řitspāh es la concubina de [[Shaʾul-fils-de-Qish|Shāʾūl]], una compañera de rango inferior al de una esposa. Después de la muerte del **mèlèkh**, su hijo ʾĪsh-Boshèth acusa a ʾAvnéř, el comandante del ejército, de haber ido a ella (*2 Samuel* 3:7). ʾAvnéř se enfada y cambia de bando. Nadie le pregunta a Řitspāh qué pasó.
+Řitspāh es la concubina de [[Shaʾul-fils-de-Qish|Shāʾūl]], una compañera de rango inferior al de una esposa. Después de la muerte del **mèlèkh**, su hijo [[ʾIsh-Boshet|ʾĪsh-Boshèth]] acusa a [[ʾAvner|ʾAvnéř]], el comandante del ejército, de haber ido a ella (*2 Samuel* 3:7). [[ʾAvner|ʾAvnéř]] se enfada y cambia de bando. Nadie le pregunta a Řitspāh qué pasó.
 
 ## Siete hombres entregados
 
-Bajo Dāwid, el hambre dura tres años. **YHWH** da la causa: Shāʾūl hizo morir a gente de Givʿōn. Los supervivientes reclaman siete hombres de su familia. Dāwid les entrega a los dos hijos de Řitspāh, [[ʾArmoni|ʾAřmonī]] y [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]], con cinco nietos de Shāʾūl. Los ejecutan en la montaña, al comienzo de la siega de la cebada.
+Bajo [[Dawid|Dāwid]], el hambre dura tres años. **YHWH** da la causa: [[Shaʾul-fils-de-Qish|Shāʾūl]] hizo morir a gente de [[Givʿon|Givʿōn]]. Los supervivientes reclaman siete hombres de su familia. [[Dawid|Dāwid]] les entrega a los dos hijos de Řitspāh, [[ʾArmoni|ʾAřmonī]] y [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]], con cinco nietos de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Los ejecutan en la montaña, al comienzo de la siega de la cebada.
 
 ## La vela sobre la roca
 
 Řitspāh toma una tela de saco, la extiende sobre la roca y se queda allí. ==De día espanta a los pájaros; de noche, a los animales salvajes.== Resiste hasta que la lluvia cae por fin sobre los cuerpos (*2 Samuel* 21:10).
 
-Se lo cuentan a [[Dawid|Dāwid]]. Él manda entonces buscar los huesos de Shāʾūl y de Yəhōnāthān, y se recogen los de los siete hombres. Los huesos del **mèlèkh** y de su hijo son enterrados en la tumba de su familia.
+Se lo cuentan a [[Dawid|Dāwid]]. Él manda entonces buscar los huesos de [[Shaʾul-fils-de-Qish|Shāʾūl]] y de [[Yehonatan|Yəhōnāthān]], y se recogen los de los siete hombres. Los huesos del **mèlèkh** y de su hijo son enterrados en la tumba de su familia.
 
 ## Ver también
 

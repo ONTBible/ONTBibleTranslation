@@ -8,23 +8,23 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע). El nombre significa «**ʾÉl** ha oído». Viene del verbo *shāmaʿ*, oír.
 
 ## El lado del occidente
 
-[[Yosef-fils-de-Yaʿaqov|Yōséf]] tenía dos hijos, y cada uno dio una tribu. Para la de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], el jefe es ʾĔlīshāmāʿ (*Números* 1:10). Cuenta a 40 500 hombres con Moshèh.
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] tenía dos hijos, y cada uno dio una tribu. Para la de [[ʾEfrayim|ʾÈfřayim]], el jefe es ʾĔlīshāmāʿ (*Números* 1:10). Cuenta a 40 500 hombres con [[Mosheh|Moshèh]].
 
-Alrededor de la tienda de **YHWH**, cada lado del campamento tiene su estandarte. Al occidente, es el de ʾÈfřayim (*Números* 2:18). Las tribus de Mənashshèh y de Binyāmin acampan cerca de él. ʾĔlīshāmāʿ trae su ofrenda el séptimo día (*Números* 7:48).
+Alrededor de la tienda de **YHWH**, cada lado del campamento tiene su estandarte. Al occidente, es el de [[ʾEfrayim|ʾÈfřayim]] (*Números* 2:18). Las tribus de [[Menashsheh|Mənashshèh]] y de [[Binyamin|Binyāmin]] acampan cerca de él. ʾĔlīshāmāʿ trae su ofrenda el séptimo día (*Números* 7:48).
 
 ## Detrás de los objetos de la tienda
 
-Al partir del Sīnay, la gente de Qəhāth pasa primero, con los objetos más preciosos de la tienda sobre los hombros. El estandarte de ʾÈfřayim se pone en marcha justo después de ellos, y ʾĔlīshāmāʿ va a la cabeza de su tropa (*Números* 10:21-22).
+Al partir del [[Sinai|Sīnay]], la gente de [[Qehat|Qəhāth]] pasa primero, con los objetos más preciosos de la tienda sobre los hombros. El estandarte de [[ʾEfrayim|ʾÈfřayim]] se pone en marcha justo después de ellos, y ʾĔlīshāmāʿ va a la cabeza de su tropa (*Números* 10:21-22).
 
 ## El abuelo de Yəhōshuaʿ
 
-*1 Crónicas* 7:26-27 da su descendencia: su hijo es [[Nun|Nūn]], y el hijo de Nūn es Yəhōshuaʿ, que sucederá a Moshèh. En el desierto, el abuelo manda la tribu mientras el nieto está al servicio de Moshèh.
+*1 Crónicas* 7:26-27 da su descendencia: su hijo es [[Nun|Nūn]], y el hijo de [[Nun|Nūn]] es [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que sucederá a [[Mosheh|Moshèh]]. En el desierto, el abuelo manda la tribu mientras el nieto está al servicio de [[Mosheh|Moshèh]].
 
 ## Ver también
 

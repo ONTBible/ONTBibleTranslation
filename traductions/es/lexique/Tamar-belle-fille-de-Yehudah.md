@@ -6,33 +6,33 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tāmāř* / תָּמָר). El nombre significa «palmera», el árbol que da los dátiles.
 
 ## Viuda dos veces
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] da a Tāmāř a su hijo mayor, [[ʿEr-fils-de-Yehudah|ʿÉř]]. Él muere. El segundo, ʾŌnān, debe darle un hijo en nombre de su hermano. Se las arregla para no hacerlo, y muere también.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] da a Tāmāř a su hijo mayor, [[ʿEr-fils-de-Yehudah|ʿÉř]]. Él muere. El segundo, [[ʾOnan|ʾŌnān]], debe darle un hijo en nombre de su hermano. Se las arregla para no hacerlo, y muere también.
 
-Yəhūdāh la envía de vuelta a casa de su padre. Que espere a que el tercero, [[Shelah|Shélāh]], sea mayor (*Génesis* 38:11). Tāmāř espera. Shélāh crece, y nadie viene a buscarla.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] la envía de vuelta a casa de su padre. Que espere a que el tercero, [[Shelah|Shélāh]], sea mayor (*Génesis* 38:11). Tāmāř espera. [[Shelah|Shélāh]] crece, y nadie viene a buscarla.
 
 ## El velo, el sello y el bastón
 
-Un día, le dicen que su suegro sube a Timnāh para la esquila. Ella se quita la ropa de viuda, se cubre con un velo y se sienta al borde del camino. Yəhūdāh no la reconoce. La toma por una prostituta y le promete un cabrito. En prenda, ella pide su sello, su cordón y su bastón (*Génesis* 38:18).
+Un día, le dicen que su suegro sube a [[Timnah|Timnāh]] para la esquila. Ella se quita la ropa de viuda, se cubre con un velo y se sienta al borde del camino. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] no la reconoce. La toma por una prostituta y le promete un cabrito. En prenda, ella pide su sello, su cordón y su bastón (*Génesis* 38:18).
 
 Luego vuelve a casa y se pone otra vez la ropa de viuda. Está encinta.
 
 ## «¿De quién son?»
 
-Tres meses después, avisan a Yəhūdāh. Él ordena: «*¡Háganla salir, y que sea quemada!*» (*Génesis* 38:24).
+Tres meses después, avisan a [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Él ordena: «*¡Háganla salir, y que sea quemada!*» (*Génesis* 38:24).
 
-Se la llevan. Ella no lo acusa delante de los demás. Le hace llegar los tres objetos: «*Reconoce, pues: ¿de quién son este sello, estos cordones y este bastón?*» (*Génesis* 38:25). ==Yəhūdāh los reconoce y dice: «*Ella está en su derecho más que yo*»== (*Génesis* 38:26).
+Se la llevan. Ella no lo acusa delante de los demás. Le hace llegar los tres objetos: «*Reconoce, pues: ¿de quién son este sello, estos cordones y este bastón?*» (*Génesis* 38:25). ==[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] los reconoce y dice: «*Ella está en su derecho más que yo*»== (*Génesis* 38:26).
 
-Ella da a luz gemelos, [[Perets-fils-de-Yehudah|Pèřèts]] y Zèřaḥ.
+Ella da a luz gemelos, [[Perets-fils-de-Yehudah|Pèřèts]] y [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 ## Un nombre que se desea
 
-Generaciones más tarde, en Béth Lèḥèm, se bendice la boda de Boʿaz citando «*la casa de Pèřèts, que Tāmāř dio a luz a Yəhūdāh*» (*Rut* 4:12). El **mèlèkh** Dāwid desciende de ella. *Mateo* 1:3 la nombra entre los antepasados de Yéshūaʿ.
+Generaciones más tarde, en [[Beit-Leḥem|Béth Lèḥèm]], se bendice la boda de [[Boʿaz]] citando «*la casa de [[Perets-fils-de-Yehudah|Pèřèts]], que Tāmāř dio a luz a [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]*» (*Rut* 4:12). El **mèlèkh** [[Dawid|Dāwid]] desciende de ella. *Mateo* 1:3 la nombra entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Ver también
 

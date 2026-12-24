@@ -6,15 +6,15 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Zavdī* / זַבְדִּי). El nombre viene de una palabra que significa «regalo».
 
 ## El tercer hijo
 
-Zavdī es hijo de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de Binyāmin. Cierra un versículo de tres nombres, después de [[Yaqim-fils-de-Shimʿi|Yāqīm]] y [[Zikhri-fils-de-Shimʿi|Zikhřī]] (*1 Crónicas* 8:19).
+Zavdī es hijo de [[Shimʿi-pere-de-Yaqim|Shimʿī]], de la tribu de [[Binyamin|Binyāmin]]. Cierra un versículo de tres nombres, después de [[Yaqim-fils-de-Shimʿi|Yāqīm]] y [[Zikhri-fils-de-Shimʿi|Zikhřī]] (*1 Crónicas* 8:19).
 
-En la tribu de Yəhūdāh, [[Zavdi-fils-de-Zeraḥ|otro Zavdī]] es el antepasado de ʿĀkhān, el hombre que tomó para sí una parte del botín prohibido de Yəřīḥō (*Josué* 7:1). Los dos hombres no son de la misma familia.
+En la tribu de [[Yehudah|Yəhūdāh]], [[Zavdi-fils-de-Zeraḥ|otro Zavdī]] es el antepasado de [[ʿAkhan|ʿĀkhān]], el hombre que tomó para sí una parte del botín prohibido de [[Yeriḥo|Yəřīḥō]] (*Josué* 7:1). Los dos hombres no son de la misma familia.
 
 ## Ver también
 

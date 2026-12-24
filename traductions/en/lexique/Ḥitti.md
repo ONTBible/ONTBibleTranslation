@@ -7,17 +7,17 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Ḥittī* / הַחִתִּי) — ==the one from [[Ḥet|Ḥéth]]==. The **shém** of the people is that of its father: the table of the nations makes [[Ḥet|Ḥéth]] the second son of [[Kenaʿan|Kənaʿan]], and the corpus says *bəné Ḥéth*, ==the sons of Ḥéth==, where elsewhere it will say “the Ḥittī”. A single word, the name of a people in the singular, for a whole house.
+(*Ḥittī* / הַחִתִּי) — ==the one from [[Ḥet|Ḥéth]]==. The **shém** of the people is that of its father: the table of the nations makes [[Ḥet|Ḥéth]] the second son of [[Kenaʿan|Kənaʿan]], and the corpus says *bəné [[Ḥet|Ḥéth]]*, ==the sons of [[Ḥet|Ḥéth]]==, where elsewhere it will say “the Ḥittī”. A single word, the name of a people in the singular, for a whole house.
 
 The name seems to cover two things, and it is better to know it.
 
 There are the ==Hittites of Anatolia==, in the Turkey of today, one of the great powers of their time. They fought [[Mitsřayim]] at Qadesh. Sixteen years later, in the thirteenth century BCE, their king Hattusili III and Ramesses II made ==one of the oldest peace treaties that have been kept==. The clay copy of it was found at Hattusa, their capital, and another is carved at Karnak.
 
-And there are the ==sons of Ḥéth== of [[Kenaʿan|Kənaʿan]] — a group settled in the hill country, around [[Ḥèvřōn]], which the story of the patriarchs often meets at close range.
+And there are the ==sons of [[Ḥet|Ḥéth]]== of [[Kenaʿan|Kənaʿan]] — a group settled in the hill country, around [[Ḥèvřōn]], which the story of the patriarchs often meets at close range.
 
-The text lets us see both. In the plural, *ha-ḥittīm* refers to kings and to a country in the north: the “*kings of the ḥittīm*” go with those of [[ʾĂřām]] (*1 Kings* 10:29) and with those of [[Mitsřayim]] (*2 Kings* 7:6). Around [[Ḥèvřōn]], we read rather *bəné Ḥéth*.
+The text lets us see both. In the plural, *ha-ḥittīm* refers to kings and to a country in the north: the “*kings of the ḥittīm*” go with those of [[ʾĂřām]] (*1 Kings* 10:29) and with those of [[Mitsřayim]] (*2 Kings* 7:6). Around [[Ḥèvřōn]], we read rather *bəné [[Ḥet|Ḥéth]]*.
 
 What connects the ones to the others, ==we do not know==. Perhaps people who came from the north; perhaps a name that had become broad, given to other inhabitants of the country. The text uses the same name for both and does not explain itself.
 
@@ -27,11 +27,11 @@ They are the fourth name in the list of the ten peoples that **YHWH** names to [
 
 ## The tomb that was bought
 
-In chapter 23 of *Genesis*, the *bəné Ḥéth* receive the first request to buy land that the corpus tells of. [[Sāřāh]] dies in [[Ḥèvřōn]], and [[ʾAvřāhām]] — to whom the whole land has just been promised — stands before them: “*I am a stranger and a resident among you*” (*géř wə-thōshāv* / גֵּר וְתוֹשָׁב), *Genesis* 23:4. He needs a place to bury his dead. He buys the cave of Makhpélāh from ʿÈfřōn the Ḥittī: four hundred shekels of silver, weighed before witnesses, at the gate of the city (*Genesis* 23:10-18).
+In chapter 23 of *Genesis*, the *bəné [[Ḥet|Ḥéth]]* receive the first request to buy land that the corpus tells of. [[Sāřāh]] dies in [[Ḥèvřōn]], and [[ʾAvřāhām]] — to whom the whole land has just been promised — stands before them: “*I am a stranger and a resident among you*” (*géř wə-thōshāv* / גֵּר וְתוֹשָׁב), *Genesis* 23:4. He needs a place to bury his dead. He buys the cave of [[Makhpelah|Makhpélāh]] from [[ʿEfron|ʿÈfřōn]] the Ḥittī: four hundred shekels of silver, weighed before witnesses, at the gate of the city (*Genesis* 23:10-18).
 
 Look at what the story has just done: ==the only piece of the promised land that the patriarch really owns is a tomb, and he paid for it==. The promise is about the whole country; what he holds of it in his lifetime fits into a burial cave bought from that very people.
 
-We meet them again further on. ʿÉsāw takes two wives from among them (*Genesis* 26:34). And the man whom Dāwid sends to his death in order to take his wife is one of them: ʾŪřiyyāh ha-ḥittī (*2 Samuel* 11:3).
+We meet them again further on. [[ʿEsaw|ʿÉsāw]] takes two wives from among them (*Genesis* 26:34). And the man whom [[Dawid|Dāwid]] sends to his death in order to take his wife is one of them: [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] ha-ḥittī (*2 Samuel* 11:3).
 
 ## See also
 

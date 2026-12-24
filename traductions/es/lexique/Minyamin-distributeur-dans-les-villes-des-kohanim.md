@@ -6,13 +6,13 @@
 
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Minyāmin* / מִנְיָמִן). Se oye en él *yāmīn*, la mano derecha. El nombre significa quizá «de la mano derecha».
 
 ## Entre ʿÉdèn y Yéshūaʿ
 
-Minyāmin es el segundo de los seis ayudantes de [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] (*2 Crónicas* 31:15). Reparten las ofrendas entre los **kohănīm**, grupo por grupo, según el orden de su servicio. Siglos después, un [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmin]] es **kohén** y toca la trompeta cuando se inaugura la muralla de Yəřūshālayim (*Nehemías* 12:41). No se sabe si son de la misma familia.
+Minyāmin es el segundo de los seis ayudantes de [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] (*2 Crónicas* 31:15). Reparten las ofrendas entre los **kohănīm**, grupo por grupo, según el orden de su servicio. Siglos después, un [[Minyamin-joueur-de-trompette-à-la-fête|Minyāmin]] es **kohén** y toca la trompeta cuando se inaugura la muralla de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 12:41). No se sabe si son de la misma familia.
 
 ## El mismo nombre
 

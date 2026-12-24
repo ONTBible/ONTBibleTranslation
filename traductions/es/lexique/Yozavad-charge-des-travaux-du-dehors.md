@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) empieza por *Yō*, una forma corta de **YHWH**. El resto se vincula con el verbo *zāvad*, hacer un regalo: «**YHWH** ha dado».
 
 ## El trabajo de fuera
 
-Yōzāvād es uno de los jefes de los Ləwiyyim, los hombres de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Junto con [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]], está encargado «*del trabajo exterior de la casa de Dios*» (*Nehemías* 11:16). El texto no precisa cuál. No es el canto ni el servicio del interior, confiados a otros en la misma lista.
+Yōzāvād es uno de los jefes de los [[Lewi|Ləwiyyim]], los hombres de la tribu de [[Lewi|Léwī]]. Junto con [[Shabbetay-charge-des-travaux-du-dehors|Shabbəthay]], está encargado «*del trabajo exterior de la casa de Dios*» (*Nehemías* 11:16). El texto no precisa cuál. No es el canto ni el servicio del interior, confiados a otros en la misma lista.
 
-Un [[Yozavad-qui-explique-la-torah|Yōzāvād]] y un Shabbəthay ayudan también a explicar la *tōřāh* al pueblo reunido (*Nehemías* 8:7). Son quizá los dos mismos hombres.
+Un [[Yozavad-qui-explique-la-torah|Yōzāvād]] y un [[Shabbetay-qui-explique-la-torah|Shabbəthay]] ayudan también a explicar la *tōřāh* al pueblo reunido (*Nehemías* 8:7). Son quizá los dos mismos hombres.
 
 ## El mismo nombre
 

@@ -7,21 +7,21 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Maḥălath* / מַחֲלַת). We do not know what this name means.
 
 ## A third wife to please the father
 
-[[ʾEdom|ʿÉsāw]] already has two wives, taken from the people of Kənaʿan. One day, he understands that his father Yitsḥāq cannot bear them (*Genesis* 28:8). His brother has just left to look for an **ʾishshāh** among their relatives. ʿÉsāw does something rather similar: he goes to his uncle [[Yishmaʿeʾl|Yishmāʿéʾl]] and takes his daughter Maḥălath, “*in addition to his wives*” (*Genesis* 28:9).
+[[ʿEsaw|ʿÉsāw]] already has two wives, taken from the people of [[Kenaʿan|Kənaʿan]]. One day, he understands that his father [[Yitsḥaq|Yitsḥāq]] cannot bear them (*Genesis* 28:8). His brother has just left to look for an **ʾishshāh** among their relatives. [[ʿEsaw|ʿÉsāw]] does something rather similar: he goes to his uncle [[Yishmaʿeʾl|Yishmāʿéʾl]] and takes his daughter Maḥălath, “*in addition to his wives*” (*Genesis* 28:9).
 
 So he does not send the two others away. And the text does not say whether his father was pleased.
 
 ## Another name, further on
 
-When the Bible comes back to the family of ʿÉsāw, the daughter of Yishmāʿéʾl is called Bāsəmath. She is still “*sister of Nəvāyōth*” (*Genesis* 36:3). So this is probably the same woman under two names, but the text does not explain it.
+When the Bible comes back to the family of [[ʿEsaw|ʿÉsāw]], the daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]] is called Bāsəmath. She is still “*sister of [[Nevayot|Nəvāyōth]]*” (*Genesis* 36:3). So this is probably the same woman under two names, but the text does not explain it.
 
-She has a son, [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genesis* 36:4). Four of her grandsons become chiefs in the land of ʾĔdōm (*Genesis* 36:17). Through her, they descend both from Yishmāʿéʾl and from Yitsḥāq, the two sons of ʾAvřāhām.
+She has a son, [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Genesis* 36:4). Four of her grandsons become chiefs in the land of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:17). Through her, they descend both from [[Yishmaʿeʾl|Yishmāʿéʾl]] and from [[Yitsḥaq|Yitsḥāq]], two sons of [[ʾAvraham|ʾAvřāhām]].
 
 ## See also
 
@@ -29,7 +29,7 @@ House: [[Yishmaʿeʾl|Yishmāʿéʾl]], the father.
 
 Brothers: [[Nevayot|Nəvāyōth]], [[Qedar|Qédāř]], [[ʾAdbeʾel|ʾAdbəʾél]], [[Mivsam-fils-de-Yishmaʿeʾl|Mivsām]], [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]], [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], [[Ḥadad|Ḥădad]], [[Temaʾ|Témāʾ]], [[Yetur|Yətūř]], [[Nafish|Nāfīsh]] and [[Qedmah|Qédmāh]].
 
-**ʾīsh**: [[ʾEdom|ʿÉsāw]].
+**ʾīsh**: [[ʿEsaw|ʿÉsāw]].
 
 Son: [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]].
 

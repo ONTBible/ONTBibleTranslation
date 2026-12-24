@@ -7,21 +7,21 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
-Una noche, en el vado del Yabboq. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ha hecho pasar al otro lado a su casa, sus rebaños, todo lo que tiene. Él se queda atrás, ==solo== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Y un **ʾīsh** lucha con él hasta que sube el alba.
+Una noche, en el vado del [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ha hecho pasar al otro lado a su casa, sus rebaños, todo lo que tiene. Él se queda atrás, ==solo== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Y un **ʾīsh** lucha con él hasta que sube el alba.
 
-El verbo de la lucha es *wa-yéʾāvéq* (וַיֵּאָבֵק) — de *ʾāvāq*, el polvo: se agarran a ras del suelo, ruedan. Y el texto hace sonar juntas tres palabras: *Yabboq* el vado, *yéʾāvéq* él lucha, *Yaʿăqov* el hombre.
+El verbo de la lucha es *wa-yéʾāvéq* (וַיֵּאָבֵק) — de *ʾāvāq*, el polvo: se agarran a ras del suelo, ruedan. Y el texto hace sonar juntas tres palabras: [[Yabboq|Yabboq]] el vado, *yéʾāvéq* él lucha, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] el hombre.
 
-El **ʾīsh** no vence. Toca el hueco de la cadera, y la cadera se disloca. Pide irse, porque sube el alba; Yaʿăqov se niega: «*no te dejaré ir si no me has dotado*».
+El **ʾīsh** no vence. Toca el hueco de la cadera, y la cadera se disloca. Pide irse, porque sube el alba; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se niega: «*no te dejaré ir si no me has dotado*».
 
-Entonces viene la pregunta: «*¿cuál es tu **shém**?*» Y el hombre debe responder «*Yaʿăqov*» — es decir, ==el talón, el que suplanta==. Debe decir su nombre antes de recibir otro.
+Entonces viene la pregunta: «*¿cuál es tu **shém**?*» Y el hombre debe responder «[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]» — es decir, ==el talón, el que suplanta==. Debe decir su nombre antes de recibir otro.
 
 כִּי שָׂרִיתָ עִם אֱלֹהִים וְעִם אֲנָשִׁים וַתּוּכָל
 
 *kī sāřīthā ʿim ʾĔlohīm wə-ʿim ʾănāshīm wa-tūkhāl*
 
-«*Ya no será Yaʿăqov como se diga tu **shém**, sino Yisřāʾél: porque has luchado con **ʾĔlohīm** y con los hombres, y has podido.*» (*Génesis* 32:29 (32:28)).
+«*Ya no será [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] como se diga tu **shém**, sino Yisřāʾél: porque has luchado con **ʾĔlohīm** y con los hombres, y has podido.*» (*Génesis* 32:29 (32:28)).
 
 ## Lo que significa el nombre — las lecturas
 
@@ -39,17 +39,17 @@ Se han propuesto otras lecturas:
 
 ## Quién es el ʾīsh de la noche
 
-El texto dice ==un **ʾīsh**==. Por la mañana, Yaʿăqov llama al lugar [[Peniʾel|Pənīʾél]]: «*porque he visto a **ʾĔlohīm** cara a cara, y mi **nèfèsh** ha sido librada*». Y *Oseas* 12:4-5 (12:3-4) retoma la escena con una tercera palabra: «*luchó con un **malʾākh**, y venció; lloró, y le suplicó*».
+El texto dice ==un **ʾīsh**==. Por la mañana, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] llama al lugar [[Peniʾel|Pənīʾél]]: «*porque he visto a **ʾĔlohīm** cara a cara, y mi **nèfèsh** ha sido librada*». Y *Oseas* 12:4-5 (12:3-4) retoma la escena con una tercera palabra: «*luchó con un **malʾākh**, y venció; lloró, y le suplicó*».
 
 ==Tres nombres para un solo adversario==, y ningún versículo los reduce a uno solo. La ONT conserva los tres.
 
-Un detalle sostiene la escena. Yaʿăqov pregunta a su vez: «*dime tu* **shém**». El otro responde: «*¿por qué preguntas mi **shém**?*» — y lo dota, y eso es todo. ==El que acaba de dar un nombre no da ninguno suyo.==
+Un detalle sostiene la escena. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] pregunta a su vez: «*dime tu* **shém**». El otro responde: «*¿por qué preguntas mi **shém**?*» — y lo dota, y eso es todo. ==El que acaba de dar un nombre no da ninguno suyo.==
 
 Es el mismo gesto que en *Jueces* 13:18, donde un **malʾākh** le niega su nombre a [[Mānōaḥ]]. El texto no dice que sea el mismo caso; hace el mismo gesto, y deja al lector delante. Lo que es seguro es la otra mitad: ==aquí, un **shém** cambia porque quien lo lleva ha cambiado==.
 
 ## Un nombre dado dos veces, y que no reemplaza
 
-Se le vuelve a dar en [[Bet-ʾEl|Béth-ʾÉl]] (*Génesis* 35:10), esta vez por **ʾĔlohīm** mismo, y ==sin explicación==. Y no expulsa al antiguo. Cuando [[ʾAvřām]] pasa a ser [[ʾAvřāhām]], el relato ya no dice *ʾAvřām*. Aquí, los dos nombres ==se alternan hasta el final==: en *Génesis* 46:2, **ʾĔlohīm** habla «*a Yisřāʾél*» en una visión de la noche, y es «*Yaʿăqov, Yaʿăqov*» lo que llama.
+Se le vuelve a dar en [[Bet-ʾEl|Béth-ʾÉl]] (*Génesis* 35:10), esta vez por **ʾĔlohīm** mismo, y ==sin explicación==. Y no expulsa al antiguo. Cuando [[ʾAvřām]] pasa a ser [[ʾAvřāhām]], el relato ya no dice [[ʾAvram|ʾAvřām]]. Aquí, los dos nombres ==se alternan hasta el final==: en *Génesis* 46:2, **ʾĔlohīm** habla «*a Yisřāʾél*» en una visión de la noche, y es «[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]» lo que llama.
 
 El talón y la lucha ==permanecen juntos en el mismo hombre==. El relato no hace olvidar de dónde viene.
 
@@ -57,13 +57,13 @@ El talón y la lucha ==permanecen juntos en el mismo hombre==. El relato no hace
 
 El vuelco se produce ==desde el versículo que sigue a la noche==. *Génesis* 32:33 (32:32) — «*por eso los hijos de Yisřāʾél no comen el nervio del muslo, hasta el día de hoy*». Lo primero que el texto dice de los hijos de Yisřāʾél es ==una prohibición que guarda la memoria de una herida==.
 
-Luego Yaʿăqov levanta un altar en [[Shekhem|Shəkhèm]] y lo llama «**ʾÉl**, **ʾĔlohīm** de Yisřāʾél» (*Génesis* 33:20). Pone su nombre nuevo en lo que construye.
+Luego [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] levanta un altar en [[Shekhem|Shəkhèm]] y lo llama «**ʾÉl**, **ʾĔlohīm** de Yisřāʾél» (*Génesis* 33:20). Pone su nombre nuevo en lo que construye.
 
 *Shəmōth* se abre con eso: «*y estos son los **shémōth** de los hijos de Yisřāʾél*» (*Éxodo* 1:1). El libro de los nombres empieza por este nombre. Y ante [[Pařʿoh]], **YHWH** lo dice de todo el pueblo: «*mi hijo, mi primogénito, Yisřāʾél*» (*Éxodo* 4:22).
 
 Los doce nombres de los hijos están grabados en dos piedras de hombro y en el pectoral del **mishpāt**. [[ʾAhăřon]] los lleva ==sobre su **lév**== cuando entra en el **qodèsh** (*Éxodo* 28:12, 29). Y la palabra de los **kohănīm** pone sobre ellos otro **Shém**, el de **YHWH**: «*pondrán mi* **Shém** *sobre los hijos de Yisřāʾél, y yo los dotaré*» (*Números* 6:27).
 
-Hasta [[Bilʿām]], pagado para deshacerlo, dice los dos nombres de un solo aliento: «*qué **tōv** son tus tiendas, Yaʿăqov, tus moradas, Yisřāʾél*» (*Números* 24:5).
+Hasta [[Bilʿām]], pagado para deshacerlo, dice los dos nombres de un solo aliento: «*qué **tōv** son tus tiendas, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], tus moradas, Yisřāʾél*» (*Números* 24:5).
 
 ## Una tierra, luego un reino
 
@@ -75,11 +75,11 @@ Después de [[Shelomoh|Shəlomoh]], el reino se parte (*1 Reyes* 12). Yisřāʾ�
 
 El nombre permanece, y conserva su extensión. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es enviado «*a las ovejas perdidas de la casa de Yisřāʾél*» (*Mateo* 15:24), y los doce se sentarán para juzgar a las doce tribus (*Mateo* 19:28; *Lucas* 22:30).
 
-*Juan* 1:47-51 deja ver al trasluz la noche de Yaʿăqov. Ante Nəthanʾél, Yéshūaʿ dice: «*este es de verdad un hombre de Yisřāʾél, en quien no hay astucia*». Luego promete que verán ==a los **malʾākhīm** subir y bajar== — la escalera de [[Bet-ʾEl|Béth-ʾÉl]]. La astucia es la palabra del robo de la dotación (*miřmāh*, *Génesis* 27:35). Muchos leen el versículo como un recuerdo de Yaʿăqov; ==el texto no lo dice==.
+*Juan* 1:47-51 deja ver al trasluz la noche de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Ante [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice: «*este es de verdad un hombre de Yisřāʾél, en quien no hay astucia*». Luego promete que verán ==a los **malʾākhīm** subir y bajar== — la escalera de [[Bet-ʾEl|Béth-ʾÉl]]. La astucia es la palabra del robo de la dotación (*miřmāh*, *Génesis* 27:35). Muchos leen el versículo como un recuerdo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]; ==el texto no lo dice==.
 
 ## Fuera de la Biblia
 
-El nombre aparece en una estela de [[Mitsřayim]], la del [[Pařʿoh]] Merneptah, hacia 1208 antes de nuestra era. Está escrito allí con el signo que marca ==un pueblo, y no un país==. En el siglo IX antes de nuestra era, la estela de Méshaʿ, **mèlèkh** de [[Mōʾāv]], nombra a ʿOmřī, **mèlèkh** de Yisřāʾél.
+El nombre aparece en una estela de [[Mitsřayim]], la del [[Pařʿoh]] Merneptah, hacia 1208 antes de nuestra era. Está escrito allí con el signo que marca ==un pueblo, y no un país==. En el siglo IX antes de nuestra era, la estela de [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** de [[Mōʾāv]], nombra a [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** de Yisřāʾél.
 
 ## Ver también
 

@@ -6,13 +6,13 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Antipas* / Ἀντίπας). Es probablemente la forma corta de un nombre griego, *Antipatros*, donde se reconoce *patēr*, el padre.
 
 ## Muerto en Pergamos
 
-En una visión, Yéshūaʿ dicta a Yōḥānān un mensaje para la asamblea de Pergamos, una gran ciudad de Asia. Sabe dónde vive ella: allí «*donde está el trono de ha-sātān*», el acusador.
+En una visión, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dicta a [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] un mensaje para la asamblea de [[Pergamos]], una gran ciudad de [[Asia]]. Sabe dónde vive ella: allí «*donde está el trono de ha-sātān*», el acusador.
 
 Alguien murió allí: «*Antipas, mi testigo, mi fiel, a quien mataron entre ustedes*» (*Apocalipsis* 2:13). ==En aquellos días, sin embargo, los demás se mantuvieron firmes.== No renegaron de su **ʾĕmūnāh**, aquello en lo que se apoyaban. ¿Quién lo mató, y cómo? El texto no lo cuenta.
 

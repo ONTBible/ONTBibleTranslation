@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Taḥath* / תַּחַת). In Hebrew, the same word means “under”, or “in the place of”. We do not know whether this is the meaning of the name.
 
@@ -15,7 +15,7 @@
 
 Parents may have given this name to a child born after the death of a first one. This is only a guess, and the text explains nothing.
 
-Taḥath is of the tribe of Léwī. He descends from Qořaḥ through his father [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]] (*1 Chronicles* 6:9 (6:24)). His name is in both lists of the family, the one that goes down and the one that goes back up from Hémān, the singer (*1 Chronicles* 6:22 (6:37)).
+Taḥath is of the tribe of [[Lewi|Léwī]]. He descends from [[Qoraḥ|Qořaḥ]] through his father [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]] (*1 Chronicles* 6:9 (6:24)). His name is in both lists of the family, the one that goes down and the one that goes back up from [[Heman-le-chanteur|Hémān]], the singer (*1 Chronicles* 6:22 (6:37)).
 
 ## See also
 

@@ -4,15 +4,15 @@
 
 *NE-feg* — el acento va en *NE*.
 
-## El shém
+## El **Shém**
 
 (*Nèfèg* / נֶפֶג). No se sabe qué significa este nombre.
 
 ## Un vecino de lista que desaparece
 
-Nèfèg es un hijo de [[Dawid|Dāwid]], nacido en Yəřūshālayim de una mujer cuyo nombre no se da. En *2 Samuel* 5:15 viene justo después de ʾĔlīshūaʿ.
+Nèfèg es un hijo de [[Dawid|Dāwid]], nacido en [[Yerushalayim|Yəřūshālayim]] de una mujer cuyo nombre no se da. En *2 Samuel* 5:15 viene justo después de [[ʾElishuaʿ|ʾĔlīshūaʿ]].
 
-Las dos listas de las *Crónicas* intercalan entre los dos a otros hermanos, como [[Nogah]] (*1 Crónicas* 3:7; 14:6). Nogah está ausente de la primera lista. Nèfèg, en cambio, está en las tres, siempre seguido de Yāfīaʿ. Ningún relato lo muestra.
+Las dos listas de las *Crónicas* intercalan entre los dos a otros hermanos, como [[Nogah]] (*1 Crónicas* 3:7; 14:6). [[Nogah]] está ausente de la primera lista. Nèfèg, en cambio, está en las tres, siempre seguido de [[Yafiaʿ-fils-de-Dawid|Yāfīaʿ]]. Ningún relato lo muestra.
 
 ## Ver también
 

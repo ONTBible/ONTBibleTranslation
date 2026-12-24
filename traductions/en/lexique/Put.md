@@ -7,9 +7,9 @@
 - *oo*: as in “moon”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Pūt* / פּוּט) is a people of Africa, very probably ==the Libyans==, to the west of Egypt.
+(*Pūt* / פּוּט) is a people of Africa, very probably ==the Libyans==, to the west of [[Mitsrayim|Mitsřayim]].
 
 The Persian king Darius counts them among his subjects. In the inscription on his tomb, they are called *Putāya*. The Greek translation of the Bible often writes “Libyans” where the Hebrew writes Pūt. A few scholars have thought of another country, *Punt*, further south, on the Red Sea.
 
@@ -17,10 +17,10 @@ The Persian king Darius counts them among his subjects. In the inscription on hi
 
 In the *Nəvīʾīm*, we see Pūt only at war.
 
-- He serves in the army of Tsoř, with Pāřas and [[Loud|Lūd]]: “*they hung shield and helmet in you*” (*Ezekiel* 27:10).
-- He fights for Egypt, with [[Koush|Kūsh]]: “*those who hold the shield*” (*Jeremiah* 46:9).
-- He comes to the aid of the great city of Thebes, *Noʾ ʾĀmōn*, which falls all the same (*Nahum* 3:8-10).
-- He is in the army of Gōg, with Pāřas and [[Koush|Kūsh]] (*Ezekiel* 38:5).
+- He serves in the army of [[Tsor|Tsoř]], with [[Paras|Pāřas]] and [[Loud|Lūd]]: “*they hung shield and helmet in you*” (*Ezekiel* 27:10).
+- He fights for [[Mitsrayim|Mitsřayim]], with [[Koush|Kūsh]]: “*those who hold the shield*” (*Jeremiah* 46:9).
+- He comes to the aid of the great city of Thebes, [[Noʾ-ʾAmon|Noʾ ʾĀmōn]], which falls all the same (*Nahum* 3:8-10).
+- He is in the army of [[Gog-du-pays-de-Magog|Gōg]], with [[Paras|Pāřas]] and [[Koush|Kūsh]] (*Ezekiel* 38:5).
 
 Read the list again: ==he always fights for someone else.==
 

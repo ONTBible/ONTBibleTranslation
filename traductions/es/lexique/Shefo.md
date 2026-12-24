@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *she*: una *e* brevísima, casi comida.
 
-## El shém
+## El **Shém**
 
 (*Shəfō* / שְׁפוֹ). No se sabe qué significa este nombre.
 
 ## No confundir con Tsəfō
 
-En el mismo capítulo del *Génesis*, dos hombres tienen nombres que suenan casi igual. [[Tsefo|Tsəfō]] es un nieto de ʿÉsāw, entre los recién llegados. Shəfō es un hijo de [[Shoval-fils-de-Seʿir|Shōvāl]], entre los antiguos habitantes, los Ḥořī (*Génesis* 36:23).
+En el mismo capítulo del *Génesis*, dos hombres tienen nombres que suenan casi igual. [[Tsefo|Tsəfō]] es un nieto de [[ʿEsaw|ʿÉsāw]], entre los recién llegados. Shəfō es un hijo de [[Shoval-fils-de-Seʿir|Shōvāl]], entre los antiguos habitantes, los [[Ḥorim|Ḥořī]] (*Génesis* 36:23).
 
-Sus nombres sufrieron el mismo cambio: *1 Crónicas* escribe Tsəfī para uno (*1 Crónicas* 1:36) y Shəfī para el otro (*1 Crónicas* 1:40).
+Sus nombres sufrieron el mismo cambio: *1 Crónicas* escribe [[Tsefo|Tsəfī]] para uno (*1 Crónicas* 1:36) y Shəfī para el otro (*1 Crónicas* 1:40).
 
 ## Ver también
 

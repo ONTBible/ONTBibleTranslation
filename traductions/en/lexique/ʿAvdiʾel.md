@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿAvdīʾél* / עַבְדִּיאֵל). The name means “servant of **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## The father of a leader of Gād
 
-The son of ʿAvdīʾél, [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]], is “*leader of the house of their fathers*” in the tribe of Gād (*1 Chronicles* 5:15). A “house of fathers” is a large family, with everyone who descends from the same ancestor.
+The son of ʿAvdīʾél, [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]], is “*leader of the house of their fathers*” in the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chronicles* 5:15). A “house of fathers” is a large family, with everyone who descends from the same ancestor.
 
 So of ʿAvdīʾél we know a father, [[Guni-pere-de-ʿAvdiʾel|Gūnī]], and a son who did well. The text goes no further.
 

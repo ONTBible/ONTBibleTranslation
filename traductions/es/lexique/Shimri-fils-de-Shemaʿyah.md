@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shimřī* / שִׁמְרִי). El nombre viene quizá del verbo *shāmař*, guardar, velar por algo.
 
 ## Una familia de pastores
 
-Shimřī es de la tribu de Shimʿōn. Es el cuarto antepasado de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], uno de los jefes que parten en busca de pastos cerca de Gədoř (*1 Crónicas* 4:37-39).
+Shimřī es de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Es el cuarto antepasado de [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], uno de los jefes que parten en busca de pastos cerca de [[Gedor-ville-de-Yehudah|Gədoř]] (*1 Crónicas* 4:37-39).
 
-De todos esos jefes, Zīzāʾ es aquel cuya familia se da hasta más lejos. Así es como Shimřī, muerto desde hace mucho, tiene su nombre en la lista. El texto no cuenta nada de él.
+De todos esos jefes, [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] es aquel cuya familia se da hasta más lejos. Así es como Shimřī, muerto desde hace mucho, tiene su nombre en la lista. El texto no cuenta nada de él.
 
 ## Ver también
 

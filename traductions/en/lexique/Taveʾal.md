@@ -8,15 +8,15 @@
 - *vuh*: a very short *uh*, almost swallowed.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
-(*Tāvəʾal* / טָבְאַל), written this way, seems to mean “good for nothing”. A single vowel separates it from Tāvəʾél, a name in which we hear “**ʾÉl** is good” (*Ezra* 4:7).
+(*Tāvəʾal* / טָבְאַל), written this way, seems to mean “good for nothing”. A single vowel separates it from [[Taveʾel|Tāvəʾél]], a name in which we hear “**ʾÉl** is good” (*Ezra* 4:7).
 
 ## A replacement king
 
-The **mèlèkh** of ʾĂřām and that of Yisřāʾél have a plan: to go up against Yəhūdāh, open a breach, and make “*the son of Tāvəʾal*” reign there (*Isaiah* 7:6). He would take the place of ʾĀḥāz, the **mèlèkh** of Yəřūshālayim.
+The **mèlèkh** of [[ʾAram|ʾĂřām]] and that of [[Yisraʾel|Yisřāʾél]] have a plan: to go up against [[Yehudah|Yəhūdāh]], open a breach, and make “*the son of Tāvəʾal*” reign there (*Isaiah* 7:6). He would take the place of [[ʾAḥaz|ʾĀḥāz]], the **mèlèkh** of [[Yerushalayim|Yəřūshālayim]].
 
-We do not know who Tāvəʾal is, nor even what his son is called. He was perhaps a man of ʾĂřām. The answer of **YHWH** follows at once: “*It will not stand, it will not be*” (*Isaiah* 7:7).
+We do not know who Tāvəʾal is, nor even what his son is called. He was perhaps a man of [[ʾAram|ʾĂřām]]. The answer of **YHWH** follows at once: “*It will not stand, it will not be*” (*Isaiah* 7:7).
 
 ## How we know this
 

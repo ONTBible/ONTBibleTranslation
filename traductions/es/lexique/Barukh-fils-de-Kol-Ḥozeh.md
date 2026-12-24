@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Bāřūkh* / בָּרוּךְ) significa «bendito».
 
 ## Padre de un nuevo habitante
 
-Un sorteo designa a los que dejarán su aldea para vivir en Yəřūshālayim. Los jefes, en cambio, se instalan allí por sí mismos (*Nehemías* 11:1). [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], el hijo de Bāřūkh, es uno de ellos (*Nehemías* 11:5).
+Un sorteo designa a los que dejarán su aldea para vivir en [[Yerushalayim|Yəřūshālayim]]. Los jefes, en cambio, se instalan allí por sí mismos (*Nehemías* 11:1). [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], el hijo de Bāřūkh, es uno de ellos (*Nehemías* 11:5).
 
-El padre de Bāřūkh lleva un nombre raro, [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]. El padre de Shallūn, que reparó la puerta de la Fuente, se llama de la misma manera (*Nehemías* 3:15). Si es el mismo hombre, Bāřūkh y Shallūn son hermanos. El texto no lo dice.
+El padre de Bāřūkh lleva un nombre raro, [[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]. El padre de [[Shallun|Shallūn]], que reparó la puerta de la Fuente, se llama de la misma manera (*Nehemías* 3:15). Si es el mismo hombre, Bāřūkh y [[Shallun|Shallūn]] son hermanos. El texto no lo dice.
 
 ## Ver también
 

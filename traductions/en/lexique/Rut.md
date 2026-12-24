@@ -8,29 +8,29 @@
 - *oo*: as in “moon”.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Řūth* / רוּת) — ==the etymology is debated==, and the ONT does not decide.
 
 - People often read in it *řəʿūth* (*řəʿūth* / רְעוּת), ==friendship, companion==. That is how Syriac writes the name. The letter ayin must then have dropped out in Hebrew.
-- People also read in it a root *řāwāh* (*řāwāh* / רָוָה), ==to be given one's fill of drink, to be satisfied==. This is the reading of a master of the Talmud, Rabbi Yōḥānān: from Řūth came Dāwid, who gave God his fill of songs.
+- People also read in it a root *řāwāh* (*řāwāh* / רָוָה), ==to be given one's fill of drink, to be satisfied==. This is the reading of a master of the Talmud, Rabbi Yōḥānān: from Řūth came [[Dawid|Dāwid]], who gave God his fill of songs.
 
 Both suit the story. ==That is exactly why neither can be proved by it.==
 
 ## What the corpus does with it
 
-An **ʾishshāh** from [[Mōʾāv]], widow of a son of [[ʾĔlīmèlèkh]]. Her mother-in-law [[Naʿomi|Noʿŏmī]] goes home to [[Beit-Leḥem|Béth Lèḥèm]] without an **ʾīsh** and without sons, and sends her two daughters-in-law back to their mothers. ʿOřpāh kisses her and leaves.
+An **ʾishshāh** from [[Mōʾāv]], widow of a son of [[ʾĔlīmèlèkh]]. Her mother-in-law [[Naʿomi|Noʿŏmī]] goes home to [[Beit-Leḥem|Béth Lèḥèm]] without an **ʾīsh** and without sons, and sends her two daughters-in-law back to their mothers. [[ʿOrpah|ʿOřpāh]] kisses her and leaves.
 
 ==And Řūth **dāvaq** to her== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Ruth* 1:14. It is the verb of the **ʾīsh** who **dāvaq** to his **ʾishshāh**, and of [[Yisřāʾél]] who **dāvaq** to **YHWH**: the clinging that cannot be undone without tearing.
 
-Then she says it, and it is an oath: “*where you go, I will go; where you spend the night, I will spend it; your people will be my people, and your **ʾĔlohīm** my **ʾĔlohīm**; where you die, I will die*” (1:16-17). She changes house, people and **ʾĔlohīm** ==in a single movement==, and the text goes on calling her ==the Mōʾăviyyāh==.
+Then she says it, and it is an oath: “*where you go, I will go; where you spend the night, I will spend it; your people will be my people, and your **ʾĔlohīm** my **ʾĔlohīm**; where you die, I will die*” (1:16-17). She changes house, people and **ʾĔlohīm** ==in a single movement==, and the text goes on calling her ==the [[Moʾav|Mōʾăviyyāh]]==.
 
 ### The place of ḥèsèd
 
 Why was this book written? An ancient master, Rabbi Zeʿeira, asked himself the question: there is no law in it, neither about what is pure nor about what is permitted. His answer: to teach what is received by those who do **ḥèsèd** — loyal faithfulness toward the one you are bound to, kept up over time. The book proves him right: the word appears in it three times, and each time ==it passes from one hand to another==:
 
 - [[Naʿomi|Noʿŏmī]] wishes it for her daughters-in-law: “*may **YHWH** do **ḥèsèd** with you, as you have done with the dead and with me*” (1:8);
-- she recognizes it when Řūth comes back from the field of [[Boʿaz]]: “*may he be endowed by **YHWH**, he who has not abandoned his **ḥèsèd** toward the living and the dead*” (2:20). ==Who has not abandoned it?== **YHWH**, or [[Boʿaz]]. The servant of [[ʾAvřāhām]] says the same words about **YHWH** (*Genesis* 24:27). But [[Dāwid]] blesses the men of Yāvésh with the same turn of phrase, and there, they are the ones who did the **ḥèsèd** (*2 Samuel* 2:5). The ONT does not decide;
+- she recognizes it when Řūth comes back from the field of [[Boʿaz]]: “*may he be endowed by **YHWH**, he who has not abandoned his **ḥèsèd** toward the living and the dead*” (2:20). ==Who has not abandoned it?== **YHWH**, or [[Boʿaz]]. The servant of [[ʾAvřāhām]] says the same words about **YHWH** (*Genesis* 24:27). But [[Dāwid]] blesses the men of [[Yavesh|Yāvésh]] with the same turn of phrase, and there, they are the ones who did the **ḥèsèd** (*2 Samuel* 2:5). The ONT does not decide;
 - [[Boʿaz]] recognizes it in Řūth, at night on the threshing floor: “*your last **ḥèsèd** is more **tōv** than the first*” (3:10).
 
 A foreign woman from [[Mōʾāv]] does, toward a house to which nothing binds her anymore, ==what the **bəřīth** asks of those who are in it==.
@@ -41,9 +41,9 @@ She gleans in a field, and ==her chance fell== — the text insists — on the p
 
 ### What comes of it
 
-[[Boʿaz]] takes her as **ʾishshāh** at the gate of the town, ==to raise up the **shém** of the dead man on his inheritance== (4:10). She gives birth to [[ʿŌvéd]], father of [[Yishai|Yishay]], father of [[Dāwid]]. And the text does not resolve what it has just done: *Deuteronomy* 23:4 (23:3) closes the entrance of the **qāhāl** of **YHWH** to the Mōʾāvī. The book ==does not quote the rule, and does not apologize for it==. It names the Mōʾăviyyāh in the king's line.
+[[Boʿaz]] takes her as **ʾishshāh** at the gate of the town, ==to raise up the **shém** of the dead man on his inheritance== (4:10). She gives birth to [[ʿŌvéd]], father of [[Yishai|Yishay]], father of [[Dāwid]]. And the text does not resolve what it has just done: *Deuteronomy* 23:4 (23:3) closes the entrance of the **qāhāl** of **YHWH** to the [[Moʾav|Mōʾāvī]]. The book ==does not quote the rule, and does not apologize for it==. It names the [[Moʾav|Mōʾăviyyāh]] in the king's line.
 
-*Matthew* 1:5 keeps her in the line of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Boʿaz fathered ʿŌvéd, by Řūth*”.
+*Matthew* 1:5 keeps her in the line of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “[[Boʿaz]] *fathered [[ʿOved|ʿŌvéd]], by Řūth*”.
 
 ## See also
 

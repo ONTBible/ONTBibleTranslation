@@ -9,23 +9,23 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīʿèzèř* / אֲבִיעֶזֶר). El nombre significa «mi padre es socorro». En una lista, está escrito más corto: ʾĪʿèzèř (*Números* 26:30).
 
 ## Una familia que recibe su tierra
 
-ʾĂvīʿèzèř se cuenta entre los hijos de [[Gilʿad-fils-de-Makhir|Gilʿād]], en la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Cuando se reparte Kənaʿan, es nombrado el primero de seis familias (*Josué* 17:2). La suya se instala en ʿOfřāh.
+ʾĂvīʿèzèř se cuenta entre los hijos de [[Gilʿad-fils-de-Makhir|Gilʿād]], en la tribu de [[Menashsheh|Mənashshèh]]. Cuando se reparte [[Kenaʿan|Kənaʿan]], es nombrado el primero de seis familias (*Josué* 17:2). La suya se instala en [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]].
 
 ## La de Gidʿōn
 
-Generaciones más tarde, un hombre de esta familia golpea su trigo a escondidas, en un lagar, por miedo a que Midyān se lo quite. Es [[Gidʿon|Gidʿōn]]. Un **malʾākh**, un enviado de **YHWH**, se sienta bajo el árbol de su padre (*Jueces* 6:11). Cuando Gidʿōn toca por fin el shofar, la gente de ʾĂvīʿèzèř es la primera en seguirlo (*Jueces* 6:34).
+Generaciones más tarde, un hombre de esta familia golpea su trigo a escondidas, en un lagar, por miedo a que [[Midyan|Midyān]] se lo quite. Es [[Gidʿon|Gidʿōn]]. Un **malʾākh**, un enviado de **YHWH**, se sienta bajo el árbol de su padre (*Jueces* 6:11). Cuando [[Gidʿon|Gidʿōn]] toca por fin el shofar, la gente de ʾĂvīʿèzèř es la primera en seguirlo (*Jueces* 6:34).
 
 ## Las uvas de ʾĂvīʿèzèř
 
-Después de la victoria, los hombres de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] están furiosos: no los llamaron al principio. Gidʿōn les responde con una imagen: «*¿No vale más el rebusco de ʾÈfřayim que la vendimia de ʾĂvīʿèzèř?*» (*Jueces* 8:2). Las sobras de ustedes valen más que toda nuestra cosecha. La cólera se apaga.
+Después de la victoria, los hombres de [[ʾEfrayim|ʾÈfřayim]] están furiosos: no los llamaron al principio. [[Gidʿon|Gidʿōn]] les responde con una imagen: «*¿No vale más el rebusco de [[ʾEfrayim|ʾÈfřayim]] que la vendimia de ʾĂvīʿèzèř?*» (*Jueces* 8:2). Las sobras de ustedes valen más que toda nuestra cosecha. La cólera se apaga.
 
-Gidʿōn es enterrado en ʿOfřāh, en la tumba de su padre (*Jueces* 8:32).
+[[Gidʿon|Gidʿōn]] es enterrado en [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], en la tumba de su padre (*Jueces* 8:32).
 
 ## Ver también
 

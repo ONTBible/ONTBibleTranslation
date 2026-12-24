@@ -6,35 +6,35 @@
 
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Bālāq* / בָּלָק) — ==the text does not explain it==. It is linked with a rare verb, *bālaq* (בָּלַק), ==to empty, to devastate==: “**YHWH** *empties the earth and devastates it*” (*Isaiah* 24:1). *Bālāq* would then be ==the devastator==. The link is proposed by dictionaries, not established, and the ONT does not decide.
 
-His father is called Tsippōř — ==the bird==.
+His father is called [[Tsippor|Tsippōř]] — ==the bird==.
 
 ## A king who is afraid
 
-He is the **mèlèkh** of [[Mōʾāv]] “*at that time*” (*Numbers* 22:4). [[Yisřāʾél]] is camped in the plains, opposite Yəřīḥō. Mōʾāv has seen what happened to the [[ʾĔmořī]], and the text says it with two verbs of fear: Mōʾāv ==is terrified==, Mōʾāv ==is nauseated== before this people (22:3). And the image comes from Mōʾāv himself, who says to the elders of Midyān: “*now this* **qāhāl** *will graze on everything around us, as the ox grazes on the grass of the fields*” (22:4).
+He is the **mèlèkh** of [[Mōʾāv]] “*at that time*” (*Numbers* 22:4). [[Yisřāʾél]] is camped in the plains, opposite [[Yeriḥo|Yəřīḥō]]. [[Moʾav|Mōʾāv]] has seen what happened to the [[ʾĔmořī]], and the text says it with two verbs of fear: [[Moʾav|Mōʾāv]] ==is terrified==, [[Moʾav|Mōʾāv]] ==is nauseated== before this people (22:3). And the image comes from [[Moʾav|Mōʾāv]] himself, who says to the elders of [[Midyan|Midyān]]: “*now this* **qāhāl** *will graze on everything around us, as the ox grazes on the grass of the fields*” (22:4).
 
 Bālāq does not begin by raising an army. ==He goes looking for a word.==
 
 ## Buying a word
 
-He sends for [[Bilʿām]] far away, and he means to pay him — “*he hired Bilʿām against you*”, says *Deuteronomy* 23:5 (23:4). His message is short: “*come, strike this people for me, for it is stronger than I*” (22:6). And when Bilʿām delays, he is astonished: “*can I not honor you, then?*” (22:37). The verb is *kabbéd* — ==to give weight==, from the same root as **kāvōd**.
+He sends for [[Bilʿām]] far away, and he means to pay him — “*he hired [[Bilʿam|Bilʿām]] against you*”, says *Deuteronomy* 23:5 (23:4). His message is short: “*come, strike this people for me, for it is stronger than I*” (22:6). And when [[Bilʿam|Bilʿām]] delays, he is astonished: “*can I not honor you, then?*” (22:37). The verb is *kabbéd* — ==to give weight==, from the same root as **kāvōd**.
 
-He leads him to three heights, from which the camp can be seen: Bamot-[[Baʿal]], then the field of the watchers ==at the top of the Pisgah==, then the summit of Pəʿōř. On each, seven altars, a bull and a ram on each altar (*Numbers* 22:41; 23:14, 28). *Deuteronomy* 34:1 names the same summit: the [[Nevo|Nəvō]], “*at the top of the Pisgah*”. ==From there, where Bālāq wanted to have Yisřāʾél defeated, Moshèh will see the land given to Yisřāʾél.==
+He leads him to three heights, from which the camp can be seen: Bamot-[[Baʿal]], then the field of the watchers ==at the top of the [[Pisgah]]==, then the summit of [[Peʿor|Pəʿōř]]. On each, seven altars, a bull and a ram on each altar (*Numbers* 22:41; 23:14, 28). *Deuteronomy* 34:1 names the same summit: the [[Nevo|Nəvō]], “*at the top of the [[Pisgah]]*”. ==From there, where Bālāq wanted to have [[Yisraʾel|Yisřāʾél]] defeated, [[Mosheh|Moshèh]] will see the land given to [[Yisraʾel|Yisřāʾél]].==
 
 ## What he obtains
 
-Three times, Bilʿām endows instead of striking. Bālāq flies into a rage: “*what have you done to me? I took you to strike my enemies, and look: to endow, you have endowed them!*” (*Numbers* 23:11) — the Hebrew doubles the verb. The third time, he strikes his hands together and drives him away: “*flee to your place! I had said: to honor, I will honor you; and look,* **YHWH** *has deprived you of* **kāvōd**” (24:11).
+Three times, [[Bilʿam|Bilʿām]] endows instead of striking. Bālāq flies into a rage: “*what have you done to me? I took you to strike my enemies, and look: to endow, you have endowed them!*” (*Numbers* 23:11) — the Hebrew doubles the verb. The third time, he strikes his hands together and drives him away: “*flee to your place! I had said: to honor, I will honor you; and look,* **YHWH** *has deprived you of* **kāvōd**” (24:11).
 
 ==He wanted to pay in weight; he sends the man away without weight.== The **kāvōd** he promised is exactly what the text says is withdrawn.
 
 ## How the corpus remembers him
 
-*Joshua* 24:9 says that he “*rose and made war on Yisřāʾél*” — through Bilʿām. *Judges* 11:25 asks the opposite, through the mouth of Yiftāḥ: “*did he ever fight Yisřāʾél?*” ==The two memories stay side by side==, and the text does not reconcile them.
+*Joshua* 24:9 says that he “*rose and made war on [[Yisraʾel|Yisřāʾél]]*” — through [[Bilʿam|Bilʿām]]. *Judges* 11:25 asks the opposite, through the mouth of [[Yiftaḥ|Yiftāḥ]]: “*did he ever fight [[Yisraʾel|Yisřāʾél]]?*” ==The two memories stay side by side==, and the text does not reconcile them.
 
-In *Micah* 6:5, we read: “*my people, remember what Bālāq, the **mèlèkh** of Mōʾāv, had resolved, and what Bilʿām answered him*”. The verb, *yāʿats*, is that of the **ʿétsāh**, the settled plan. And *Revelation* 2:14 remembers the teaching of Bilʿām, “*who taught Bālāq to throw a stumbling block before the sons of Yisřāʾél*”.
+In *Micah* 6:5, we read: “*my people, remember what Bālāq, the **mèlèkh** of [[Moʾav|Mōʾāv]], had resolved, and what [[Bilʿam|Bilʿām]] answered him*”. The verb, *yāʿats*, is that of the **ʿétsāh**, the settled plan. And *Revelation* 2:14 remembers the teaching of [[Bilʿam|Bilʿām]], “*who taught Bālāq to throw a stumbling block before the sons of [[Yisraʾel|Yisřāʾél]]*”.
 
 ## See also
 

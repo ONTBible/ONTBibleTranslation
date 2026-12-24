@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה) es un título más que un nombre. En la lengua de Mitsřayim, quería decir «la gran casa», es decir, el palacio, y luego el rey que lo habita.
+(*Pařʿoh* / פַּרְעֹה) es un título más que un nombre. En la lengua de [[Mitsrayim|Mitsřayim]], quería decir «la gran casa», es decir, el palacio, y luego el rey que lo habita.
 
 ## La copa que se hace pasar
 
 **YHWH** tiende a [[Yirmeyahu|Yiřməyāhū]] una copa de vino: es su ira. Todas las naciones tienen que beber de ella. Se tambalearán, a causa de la espada que viene (*Jeremías* 25:15-16).
 
-Yəřūshālayim bebe la primera. Justo después viene «*Pařʿoh, **mèlèkh** de Mitsřayim, sus servidores, sus **sāřīm** y todo su pueblo*» (*Jeremías* 25:19). Los **sāřīm** son sus altos responsables. El texto no da el nombre de este rey.
+[[Yerushalayim|Yəřūshālayim]] bebe la primera. Justo después viene «*Pařʿoh, **mèlèkh** de [[Mitsrayim|Mitsřayim]], sus servidores, sus **sāřīm** y todo su pueblo*» (*Jeremías* 25:19). Los **sāřīm** son sus altos responsables. El texto no da el nombre de este rey.
 
 ## El mismo nombre
 

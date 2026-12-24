@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shūnī* / שׁוּנִי). We do not know what this name means.
 
 ## Third in both lists
 
-Shūnī is the third son of [[Gad-fils-de-Yaʿaqov|Gād]]. He is named twice, at two important moments: when the family leaves for Mitsřayim (*Genesis* 46:16), and when the people are counted before entering Kənaʿan (*Numbers* 26:15).
+Shūnī is the third son of [[Gad-fils-de-Yaʿaqov|Gād]]. He is named twice, at two important moments: when the family leaves for [[Mitsrayim|Mitsřayim]] (*Genesis* 46:16), and when the people are counted before entering [[Kenaʿan|Kənaʿan]] (*Numbers* 26:15).
 
-The first time, he is one grandson of Yaʿăqov among others. The second time, his name is that of a whole clan. The Bible says nothing of what happened to him between the two.
+The first time, he is one grandson of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] among others. The second time, his name is that of a whole clan. The Bible says nothing of what happened to him between the two.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל) ends with **ʾÉl**, God. We do not know what the beginning means.
 
 ## The men of Nəvō
 
-Nəvō is probably a town. The list of the first return from Bāvèl mentions it right after Béth-ʾÉl and ʿAy, two other towns, and gives it only 52 men (*Ezra* 2:28-29). Seven of its men later married foreign women. Yəʿīʾél is the first of the seven, ahead of [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] (*Ezra* 10:43). A [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|man]] of the same name came back with ʿÈzřāʾ, but in another family (*Ezra* 8:13).
+[[Nevo|Nəvō]] is probably a town. The list of the first return from [[Bavel|Bāvèl]] mentions it right after [[Bet-ʾEl|Béth-ʾÉl]] and [[ʿAi|ʿAy]], two other towns, and gives it only 52 men (*Ezra* 2:28-29). Seven of its men later married foreign women. Yəʿīʾél is the first of the seven, ahead of [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] (*Ezra* 10:43). A [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|man]] of the same name came back with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], but in another family (*Ezra* 8:13).
 
 ## The same name
 

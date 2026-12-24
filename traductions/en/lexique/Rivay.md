@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Řīvay* / רִיבַי). The name resembles the verb *řīv*, “to dispute, to plead a case”. Its exact meaning is not certain.
 
 ## Father of one of the Thirty
 
-Řīvay lives in Givʿāh, on the land of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. His son [[ʾIttay-fils-de-Rivay|ʾIttay]] joins Dāwid's elite troop (*2 Samuel* 23:29; *1 Chronicles* 11:31).
+Řīvay lives in [[Givʿah-de-Binyamin|Givʿāh]], on the land of [[Binyamin|Binyāmin]]. His son [[ʾIttay-fils-de-Rivay|ʾIttay]] joins [[Dawid|Dāwid]]'s elite troop (*2 Samuel* 23:29; *1 Chronicles* 11:31).
 
-Givʿāh was the city of King Shāʾūl. So Řīvay may have known him, and then seen his own son serve the man who took his place. The text says nothing about it: it gives only the name and the city.
+[[Givʿah-de-Binyamin|Givʿāh]] was the city of King [[Shaʾul-fils-de-Qish|Shāʾūl]]. So Řīvay may have known him, and then seen his own son serve the man who took his place. The text says nothing about it: it gives only the name and the city.
 
 ## See also
 

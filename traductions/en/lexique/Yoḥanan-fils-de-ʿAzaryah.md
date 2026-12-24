@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן). The name means “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**, and *ḥānan* means to lean toward someone with kindness.
 
@@ -15,7 +15,7 @@
 
 Yōḥānān is of the family of the **kohănīm**. His father is called [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]. He gives the same name to [[ʿAzaryah-fils-de-Yoḥanan|his son]] (*1 Chronicles* 5:35-36 (6:9-10)). So the child bears his grandfather's name.
 
-Shəlomoh's temple is still new: the verse says that one of these ʿĂzařyāh served in it. Of Yōḥānān himself, it says nothing.
+[[Shelomoh|Shəlomoh]]'s temple is still new: the verse says that one of these ʿĂzařyāh served in it. Of Yōḥānān himself, it says nothing.
 
 ## See also
 
@@ -25,13 +25,14 @@ Son: [[ʿAzaryah-fils-de-Yoḥanan|ʿĂzařyāh]].
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]

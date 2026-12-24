@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Kəlūv* / כְּלוּב) se escribe como la palabra que designa una canasta, o una jaula de pájaros. No se sabe si el nombre viene de ahí.
 
 ## El padre de un jefe de cultivos
 
-Su hijo [[ʿEzri|ʿÈzřī]] dirige a los hombres que trabajan la tierra del **mèlèkh** Dāwid (*1 Crónicas* 27:26). A Kəlūv solo se lo nombra en esa ocasión. La palabra «canasta», por su parte, se lee en el **nāvīʾ** ʿĀmōs, que ve «*una canasta de frutos de verano*» (*Amós* 8:1). [[Keluv-pere-de-Meḥir|Otro Kəlūv]] vive en la tribu de Yəhūdāh (*1 Crónicas* 4:11).
+Su hijo [[ʿEzri|ʿÈzřī]] dirige a los hombres que trabajan la tierra del **mèlèkh** [[Dawid|Dāwid]] (*1 Crónicas* 27:26). A Kəlūv solo se lo nombra en esa ocasión. La palabra «canasta», por su parte, se lee en el **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], que ve «*una canasta de frutos de verano*» (*Amós* 8:1). [[Keluv-pere-de-Meḥir|Otro Kəlūv]] vive en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:11).
 
 ## Ver también
 

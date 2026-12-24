@@ -8,19 +8,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Səřāyāh* / שְׂרָיָה) means “Yāh holds firm”. Yāh is a short form of **YHWH**.
 
 ## Among the first
 
-Səřāyāh is the fourth of the eleven men who lead the first return from Bāvèl (*Ezra* 2:2). In the copy in *Nehemiah*, another name holds this place: [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] (*Nehemiah* 7:7). We do not know whether it is a second name of the same man or a mistake.
+Səřāyāh is the fourth of the eleven men who lead the first return from [[Bavel|Bāvèl]] (*Ezra* 2:2). In the copy in *Nehemiah*, another name holds this place: [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh]] (*Nehemiah* 7:7). We do not know whether it is a second name of the same man or a mistake.
 
 ## A family of kohănīm
 
 A Səřāyāh also opens the list of the **kohănīm**, those who serve at the sanctuary, who came up with [[Zerubbavel|Zəřubbāvèl]] (*Nehemiah* 12:1). He may be the same man. In the next generation, his family bears his name, and [[Merayah|Məřāyāh]] is its leader (*Nehemiah* 12:12).
 
-Later still, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] the governor, the people pledge themselves in writing. The leaders put their seal on it. Among the **kohănīm**, the first name is Səřāyāh (*Nehemiah* 10:3 (10:2)). Many years have passed since the return. The seal is probably that of the family, and not that of the man who came back from Bāvèl.
+Later still, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] the governor, the people pledge themselves in writing. The leaders put their seal on it. Among the **kohănīm**, the first name is Səřāyāh (*Nehemiah* 10:3 (10:2)). Many years have passed since the return. The seal is probably that of the family, and not that of the man who came back from [[Bavel|Bāvèl]].
 
 ## The same name
 

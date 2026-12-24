@@ -10,7 +10,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. *Yāhū* is a short form of **YHWH**.
 
@@ -18,7 +18,7 @@
 
 [[Yeshaʿyahu|Yəshaʿyāhū]] writes on a large panel four words that announce a plundering. He does not say yet who is meant. Zəkhařyāhū is there, with the **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]]. They are, says the text, “*reliable witnesses*” (*Isaiah* 8:2).
 
-Their role is simple: to be able to say later that these words were written before the events, and not after. Another Zəkhařyāh, much better known, left a book; he lived long after this one.
+Their role is simple: to be able to say later that these words were written before the events, and not after. Another [[Zekharyah-le-naviʾ|Zəkhařyāh]], much better known, left a book; he lived long after this one.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥōthām* / חוֹתָם) significa «sello»: el pequeño objeto grabado que se aprieta contra la arcilla para firmar.
 
 ## Un segundo nombre, tres versículos más adelante
 
-Ḥōthām es el tercer hijo de [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], en la tribu de ʾĀshéř (*1 Crónicas* 7:32). La lista da después los hijos de cada hermano. Empieza por los de [[Yaflet|Yaflét]], y luego pasa a los de Shōméř.
+Ḥōthām es el tercer hijo de [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Crónicas* 7:32). La lista da después los hijos de cada hermano. Empieza por los de [[Yaflet|Yaflét]], y luego pasa a los de [[Shomer-fils-de-Ḥever|Shōméř]].
 
 Se espera entonces a Ḥōthām. El texto escribe: «*el hijo de Hélèm, su hermano*» (*1 Crónicas* 7:35). Hélèm ocupa su lugar, con cuatro hijos. Es probablemente el mismo hombre con otro nombre. El libro no lo explica.
 

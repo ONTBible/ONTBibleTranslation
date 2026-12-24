@@ -8,7 +8,7 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Biřshaʿ* / בִּרְשַׁע), king of [[ʿĂmořāh]]. The meaning and the root are unknown.
 

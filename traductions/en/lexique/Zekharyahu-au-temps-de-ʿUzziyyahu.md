@@ -10,15 +10,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. Yāhū is a short form of **YHWH**.
 
 ## As long as he was there
 
-ʿUzziyyāhū becomes **mèlèkh** of Yəhūdāh at sixteen. At first, he seeks **ʾĔlohīm**, “*in the days of Zəkhařyāhū*” (*2 Chronicles* 26:5). This man knows how to understand the visions that come from **ʾĔlohīm**. It can also be translated: he teaches others to understand them. The **mèlèkh** then succeeds in everything he does.
+[[ʿUzziyyahu|ʿUzziyyāhū]] becomes **mèlèkh** of [[Yehudah|Yəhūdāh]] at sixteen. At first, he seeks **ʾĔlohīm**, “*in the days of Zəkhařyāhū*” (*2 Chronicles* 26:5). This man knows how to understand the visions that come from **ʾĔlohīm**. It can also be translated: he teaches others to understand them. The **mèlèkh** then succeeds in everything he does.
 
-We can guess that Zəkhařyāhū advised him, but the book tells of none of their meetings. Later, ʿUzziyyāhū thinks he is allowed everything, and he enters the Temple to burn the incense himself (*2 Chronicles* 26:16).
+We can guess that Zəkhařyāhū advised him, but the book tells of none of their meetings. Later, [[ʿUzziyyahu|ʿUzziyyāhū]] thinks he is allowed everything, and he enters the Temple to burn the incense himself (*2 Chronicles* 26:16).
 
 ## The same name
 

@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāh has heard”, from *shāmaʿ*, to hear. Yāh is a short form of **YHWH**.
+(*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”, from *shāmaʿ*, to hear. *Yāhū* is a short form of **YHWH**.
 
 ## Teaching from town to town
 
-Yəhōshāfāt has been **mèlèkh** of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] for three years. He sends sixteen men to teach in his towns: five **sāřīm**, his officials, then nine Ləwiyyim and two **kohănīm**, who serve at the sanctuary. Shəmaʿyāhū is the first of the nine Ləwiyyim (*2 Chronicles* 17:8).
+[[Yehoshafat|Yəhōshāfāt]] has been **mèlèkh** of [[Yehudah|Yəhūdāh]] for three years. He sends sixteen men to teach in his towns: five **sāřīm**, his officials, then nine [[Lewi|Ləwiyyim]] and two **kohănīm**, who serve at the sanctuary. Shəmaʿyāhū is the first of the nine [[Lewi|Ləwiyyim]] (*2 Chronicles* 17:8).
 
 They do not arrive empty-handed. They have with them “*the book of the tōřāh of **YHWH***” (*2 Chronicles* 17:9), his teaching put in writing. They go around all the towns, and they teach the people.
 

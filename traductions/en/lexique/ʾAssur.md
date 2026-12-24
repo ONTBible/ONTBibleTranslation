@@ -10,7 +10,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾAshshūř* / אַשּׁוּר) is the name of a city on the banks of the Tigris, then of the country that grew up around it: ==Assyria==. It is also the name of its god.
 
@@ -24,13 +24,13 @@ The Hebrew text speaks of the country, the people and the ancestor. It does not 
 
 It comes back twice in the table of nations. The first time is difficult: *min hā-ʾāřèts ha-hīʾ yātsāʾ ʾAshshūř* (מִן הָאָרֶץ הַהִוא יָצָא אַשּׁוּר), *Genesis* 10:11. ==The Hebrew can be read in two ways.== Either “from that land ʾAshshūř went out”, and he is the one who builds. Or “from that land he went out to ʾAshshūř”, and it is [[Nimřod]], who was mentioned just before, who goes up from [[Shinʿāř]] and builds in the north. The Greek Bible chose the first. Other readers follow the second. The verse does not decide.
 
-What is built, in any case, is named: [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kèlaḥ]], and Řèsèn between the two.
+What is built, in any case, is named: [[Ninweh|Nīnəwéh]], [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kèlaḥ]], and [[Resen|Řèsèn]] between the two.
 
-The second time, in verse 22, ʾAshshūř is ==a son of [[Shem-fils-de-Noaḥ|Shém]]==. So the same name touches two houses: that of [[Ḥām]], through [[Nimřod]], and that of Shém. The table writes it and does not explain it.
+The second time, in verse 22, ʾAshshūř is ==a son of [[Shem-fils-de-Noaḥ|Shém]]==. So the same name touches two houses: that of [[Ḥām]], through [[Nimřod]], and that of [[Shem-fils-de-Noaḥ|Shém]]. The table writes it and does not explain it.
 
 ## What it will become
 
-*Genesis* says no more about it. The rest will come much later, and it will be hard. In *2 Kings* 17:6, the **mèlèkh** of ʾAshshūř takes Shoməřōn and ==carries Yisřāʾél away, far from its land==.
+*Genesis* says no more about it. The rest will come much later, and it will be hard. In *2 Kings* 17:6, the **mèlèkh** of ʾAshshūř takes [[Shomron|Shoməřōn]] and ==carries [[Yisraʾel|Yisřāʾél]] away, far from its land==.
 
 Yet *Isaiah* 10:5 gives it a strange name: “*ʾAshshūř, rod of my anger*” (*shévèt ʾappī* / שֵׁבֶט אַפִּי). The empire believes it is marching for itself. In the mouth of **YHWH**, it is only a rod in a hand.
 

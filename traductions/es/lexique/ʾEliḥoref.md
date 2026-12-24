@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīḥořèf* / אֱלִיחֹרֶף). El nombre significa quizá «**ʾÉl** del otoño». **ʾÉl** es un nombre de Dios, y *ḥořèf* es la estación fría.
 
 ## Escriba del rey
 
-ʾĔlīḥořèf y su hermano [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] son los dos escribas de Shəlomoh (*1 Reyes* 4:3). Dāwid solo tenía uno. El reino había crecido, y probablemente había más que escribir.
+ʾĔlīḥořèf y su hermano [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]] son los dos escribas de [[Shelomoh|Shəlomoh]] (*1 Reyes* 4:3). [[Dawid|Dāwid]] solo tenía uno. El reino había crecido, y probablemente había más que escribir.
 
-Son «*hijos de Shīshāʾ*». Es probablemente otro nombre de [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], el escriba de Dāwid. El versículo nombra junto a ellos a [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], encargado de guardar la memoria de los asuntos del rey. Él ya servía en tiempos de Dāwid.
+Son «*hijos de [[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]*». Es probablemente otro nombre de [[Serayah-le-secretaire-de-Dawid|Səřāyāh]], el escriba de [[Dawid|Dāwid]]. El versículo nombra junto a ellos a [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], encargado de guardar la memoria de los asuntos del rey. Él ya servía en tiempos de [[Dawid|Dāwid]].
 
 ## Ver también
 

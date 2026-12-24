@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾAřd* / אַרְדְּ). No se sabe qué significa este nombre.
 
 ## El último de los diez
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] es el hijo más joven de Yaʿăqov. Sin embargo, el *Génesis* le da diez hijos en la partida hacia Mitsřayim, más que a ninguno de sus hermanos. ʾAřd cierra la lista (*Génesis* 46:21).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] es el hijo más joven de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Sin embargo, el *Génesis* le da diez hijos en la partida hacia [[Mitsrayim|Mitsřayim]], más que a ninguno de sus hermanos. ʾAřd cierra la lista (*Génesis* 46:21).
 
-A orillas del Yařdén, un [[ʾArd-fils-de-Belaʿ|ʾAřd]] es contado entre los hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*Números* 26:40). Sería entonces nieto de Binyāmin. ¿Es el mismo hombre, colocado de otro modo, o un sobrino que lleva el nombre de su tío? El texto no lo dice.
+A orillas del [[Yarden|Yařdén]], un [[ʾArd-fils-de-Belaʿ|ʾAřd]] es contado entre los hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*Números* 26:40). Sería entonces nieto de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. ¿Es el mismo hombre, colocado de otro modo, o un sobrino que lleva el nombre de su tío? El texto no lo dice.
 
 ## Ver también
 

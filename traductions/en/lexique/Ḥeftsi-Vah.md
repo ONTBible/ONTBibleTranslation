@@ -9,15 +9,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is heard: a light breath.
 
-## The shém
+## The **Shém**
 
 (*Ḥèftsī-Vāh* / חֶפְצִי־בָהּ). The name means “my delight is in her”.
 
 ## A name also given to a city
 
-Ḥèftsī-Vāh is the **ʾishshāh** of [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Her son [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] becomes **mèlèkh** at twelve years old and reigns fifty-five years in Yəřūshālayim. It is on this occasion that the text gives the mother's name (*2 Kings* 21:1). It says nothing else about her.
+Ḥèftsī-Vāh is the **ʾishshāh** of [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Her son [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] becomes **mèlèkh** at twelve years old and reigns fifty-five years in [[Yerushalayim|Yəřūshālayim]]. It is on this occasion that the text gives the mother's name (*2 Kings* 21:1). It says nothing else about her.
 
-The book of *Isaiah* takes up these words for Yəřūshālayim. She will no longer be called “Abandoned”. “*You will be called Ḥèftsī-Vāh*”, for **YHWH** takes delight in you (*Isaiah* 62:4).
+The book of *Isaiah* takes up these words for [[Yerushalayim|Yəřūshālayim]]. She will no longer be called “Abandoned”. “*You will be called Ḥèftsī-Vāh*”, for **YHWH** takes delight in you (*Isaiah* 62:4).
 
 ## See also
 

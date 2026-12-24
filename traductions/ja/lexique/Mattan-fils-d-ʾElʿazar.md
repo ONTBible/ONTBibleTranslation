@@ -1,0 +1,41 @@
+# Mattān、ʾÈlʿāzāřの息子
+
+## 発音
+
+*mat-TAN* — *TAN*を強く発音します。
+
+- *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
+- *tt*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Mattān* / מַתָּן | *Matthan* / Ματθάν)。ギリシア語本文は、「贈り物」という意味のヘブライ語の名を写しています。
+
+## Yōséfの祖父
+
+Mattānは[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]の息子で、[[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]の父です（*マタイ福音書* 1:15）。つまり、[[Yosef-epoux-de-Miryam|Yōséf]]の祖父です。
+
+*ルカ福音書*の一覧は、[[Yosef-epoux-de-Miryam|Yōséf]]に別の祖父を挙げています。[[Mattat-pere-de-ʿEli|Matthat]]です（*ルカ福音書* 3:24）。二つの名は似ていて、同じ人ではないかと言われてきました。けれども、父が違います。一方は[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]、もう一方は[[Lewi-fils-de-Malki|Léwī]]です。本文からは、決めることができません。
+
+## あわせて読む
+
+家：父[[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]]。
+
+## 同じ名の人
+
+ほかに2人がこの名を持っています。
+
+- [[Mattan-kohen-du-Baʿal|Mattān、Baʿalのkohén]]
+- [[Mattan-pere-de-Shefatyah|Mattān、Shəfatyāhの父]]
+
+## どうして分かるのか
+
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、3157番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · מַתָּן
+
+新約聖書はギリシア語で書かれていて、この名をこの形でしか書いていません：Ματθάν。ここに示したヘブライ語は、その後ろにある名です。

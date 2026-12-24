@@ -7,13 +7,13 @@
 - *oo*: as in “moon”.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Sallū* / סַלּוּ). We do not know what this name means.
 
 ## Sallū or Sallay
 
-Sallū comes home from Bāvèl with the first exiles. He is the leader of a family of **kohănīm**, the men who serve at the sanctuary (*Nehemiah* 12:7). One generation passes, and the same family is called *Sallay*. Its leader is then [[Qallay]] (*Nehemiah* 12:20). In Hebrew, the two forms differ only at the end. It is likely that this is indeed the same house, since it is in the same place in both lists, just before [[ʿAmoq|ʿĀmōq]].
+Sallū comes home from [[Bavel|Bāvèl]] with the first exiles. He is the leader of a family of **kohănīm**, the men who serve at the sanctuary (*Nehemiah* 12:7). One generation passes, and the same family is called *Sallay*. Its leader is then [[Qallay]] (*Nehemiah* 12:20). In Hebrew, the two forms differ only at the end. It is likely that this is indeed the same house, since it is in the same place in both lists, just before [[ʿAmoq|ʿĀmōq]].
 
 ## How we know this
 

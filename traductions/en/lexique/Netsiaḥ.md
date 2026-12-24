@@ -9,13 +9,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Nətsīaḥ* / נְצִיחַ): the meaning is not certain. It has the letters of a verb that means to shine, or to direct a work.
 
 ## Next to last
 
-The verse about Nətsīaḥ is very short: “*the sons of Nətsīaḥ, the sons of [[Ḥatifaʾ|Ḥătīfāʾ]]*” (*Ezra* 2:54). *Nehemiah* 7:56 repeats it without changing anything. These two families close the list of the temple servants who come back from Bāvèl. Of the life of Nətsīaḥ, nothing has been left in writing.
+The verse about Nətsīaḥ is very short: “*the sons of Nətsīaḥ, the sons of [[Ḥatifaʾ|Ḥătīfāʾ]]*” (*Ezra* 2:54). *Nehemiah* 7:56 repeats it without changing anything. These two families close the list of the temple servants who come back from [[Bavel|Bāvèl]]. Of the life of Nətsīaḥ, nothing has been left in writing.
 
 ## How we know this
 

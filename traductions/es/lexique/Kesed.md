@@ -7,13 +7,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Kèsèd* / כֶּשֶׂד). No se sabe qué significa este nombre.
 
 ## El cuarto de ocho
 
-La lista de los hijos de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] ocupa dos versículos. El primero da un detalle de cada uno: el primogénito, su hermano, el padre de ʾĂřām. El segundo empieza con Kèsèd, y ahí los nombres se siguen sin una palabra más (*Génesis* 22:22).
+La lista de los hijos de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] ocupa dos versículos. El primero da un detalle de cada uno: el primogénito, su hermano, el padre de [[ʾAram-fils-de-Qemuʾel|ʾĂřām]]. El segundo empieza con Kèsèd, y ahí los nombres se siguen sin una palabra más (*Génesis* 22:22).
 
 Solo se sabe, pues, que nació de [[Milkah|Milkāh]] y que [[ʾAvraham|ʾAvřāhām]] era su tío.
 

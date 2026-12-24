@@ -10,13 +10,13 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yəřiyyāhū* / יְרִיָּהוּ): we do not really know what this name means. The end, Yāhū, is a short form of **YHWH**.
 
 ## Found in Gilʿād
 
-Yəřiyyāhū is “*the chief*” of the sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], who are Ləwiyyim (*1 Chronicles* 23:19). Another passage probably speaks of him, under the name of Yəřiyyāh. In the fortieth year of his reign, [[Dawid|Dāwid]] has the people of Ḥèvřōn searched for. Among them are found **gibbōřīm**, powerful men, at Yaʿzéř in Gilʿād. Yəřiyyāh is their chief. Dāwid entrusts to his brothers, two thousand seven hundred men, two and a half tribes on the other side of the Yařdén (*1 Chronicles* 26:31-32).
+Yəřiyyāhū is “*the chief*” of the sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], who are [[Lewi|Ləwiyyim]] (*1 Chronicles* 23:19). Another passage probably speaks of him, under the name of [[Yeriyyah|Yəřiyyāh]]. In the fortieth year of his reign, [[Dawid|Dāwid]] has the people of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] searched for. Among them are found **gibbōřīm**, powerful men, at [[Yaʿzer|Yaʿzéř]] in [[Gilʿad|Gilʿād]]. [[Yeriyyah|Yəřiyyāh]] is their chief. [[Dawid|Dāwid]] entrusts to his brothers, two thousand seven hundred men, two and a half tribes on the other side of the [[Yarden|Yařdén]] (*1 Chronicles* 26:31-32).
 
 ## See also
 

@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Bəʾéř Laḥay řoʾī* / בְּאֵר לַחַי רֹאִי). Un nombre en tres piezas: *bəʾéř*, ==el pozo==; *laḥay*, ==del Viviente==; *řoʾī*, ==que me ve==.
 
@@ -23,7 +23,7 @@ El lugar recibe su nombre después: «*por eso se llamó al pozo Bəʾéř Laḥ
 
 El pozo conserva, pues, ==la huella de un encuentro== que nadie vio. El relato no muestra allí ningún *mizbéaḥ*. Solo queda el nombre.
 
-Y el corpus vuelve allí dos veces. [[Yitsḥāq]] viene de allí cuando ve llegar a Řivqāh (*Génesis* 24:62), y allí se instala después de la muerte de su padre (*Génesis* 25:11). ==El hijo de la promesa vive allí donde la sirvienta en fuga había sido vista.==
+Y el corpus vuelve allí dos veces. [[Yitsḥāq]] viene de allí cuando ve llegar a [[Rivqah|Řivqāh]] (*Génesis* 24:62), y allí se instala después de la muerte de su padre (*Génesis* 25:11). ==El hijo de la promesa vive allí donde la sirvienta en fuga había sido vista.==
 
 ## Ver también
 

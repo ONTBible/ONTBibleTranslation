@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל) means “my father is strength”.
 
 ## Mother or wife?
 
-ʾĂvīḥayil is the daughter of [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], Dāwid's eldest brother. The verse says that the **mèlèkh** Řəḥavʿām marries Maḥălath, “*daughter of Yəřīmōth, son of Dāwid, ʾĂvīḥayil, daughter of ʾĔlīʾāv*” (*2 Chronicles* 11:18). In Hebrew, nothing connects the two women. We can understand that Maḥălath is also the daughter of ʾĂvīḥayil. The king would then have only one wife here. We can also understand that he takes two. What follows speaks of only one woman, “she”, which goes better with the first reading.
+ʾĂvīḥayil is the daughter of [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[Dawid|Dāwid]]'s eldest brother. The verse says that the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] marries [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], “*daughter of [[Yerimot-fils-de-Dawid|Yəřīmōth]], son of [[Dawid|Dāwid]], ʾĂvīḥayil, daughter of [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]*” (*2 Chronicles* 11:18). In Hebrew, nothing connects the two women. We can understand that [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] is also the daughter of ʾĂvīḥayil. The king would then have only one wife here. We can also understand that he takes two. What follows speaks of only one woman, “she”, which goes better with the first reading.
 
 ## See also
 

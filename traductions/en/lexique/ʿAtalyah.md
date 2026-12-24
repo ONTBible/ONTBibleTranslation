@@ -8,29 +8,29 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂthalyāh* / עֲתַלְיָה) — the end is certain: *-yah*, the short form of **YHWH**. The beginning is not. The Hebrew Bible knows no root *ʿatal*. This beginning is compared with an Akkadian word, *etellu*, ==the prince, the lord==: the name would then say ==**YHWH** is lord==. Others translate “**YHWH** is raised high”. The comparison is not proven, and the ONT does not take it as settled.
 
-The name is not kept for women: the text also gives it to a man of [[Binyāmīn]] and to the father of a family that came back with ʿÈzřāʾ. The one we know is ==the only woman who ever reigned over [[Yehudah|Yəhūdāh]]==.
+The name is not kept for women: the text also gives it to a man of [[Binyāmin]] and to the father of a family that came back with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. The one we know is ==the only woman who ever reigned over [[Yehudah|Yəhūdāh]]==.
 
 ## What the story does with it
 
-She is of the house of [[ʾAḥʾāv]], and the text gives her descent in two ways: ==daughter of ʾAḥʾāv== (*2 Kings* 8:18), ==daughter of ʿOmřī== (*2 Kings* 8:26). The word *bath* can mean the daughter or the granddaughter; the text keeps both. She carries **YHWH** in her name, ==in a house that serves [[Baʿal]]==.
+She is of the house of [[ʾAḥʾāv]], and the text gives her descent in two ways: ==daughter of [[ʾAḥʾav|ʾAḥʾāv]]== (*2 Kings* 8:18), ==daughter of [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]== (*2 Kings* 8:26). The word *bath* can mean the daughter or the granddaughter; the text keeps both. She carries **YHWH** in her name, ==in a house that serves [[Baʿal]]==.
 
-She is given as wife to [[Yoram-fils-de-Yehoshafat|Yōřām]], son of [[Yehoshafat|Yəhōshāfāt]], king of Yəhūdāh. Their son [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] reigns one year, ==and she is his counselor in doing evil==.
+She is given as wife to [[Yoram-fils-de-Yehoshafat|Yōřām]], son of [[Yehoshafat|Yəhōshāfāt]], king of [[Yehudah|Yəhūdāh]]. Their son [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] reigns one year, ==and she is his counselor in doing evil==.
 
 Then [[Yéhūʾ]] strikes her son. The verse fits into three verbs: ==she saw that her son was dead, she rose, and she destroyed all the seed of the **mamlākhāh**==. Her own grandsons.
 
-Only one escapes. Yəhōshèvaʿ, sister of the dead king, ==steals the child [[Yōʾāsh]]== from among the sons who are being put to death, and hides him with his nurse in the room of the beds. For six years, he grows up hidden in the house of **YHWH**, while ʿĂthalyāh ==reigns over the land==.
+Only one escapes. [[Yehoshevaʿ|Yəhōshèvaʿ]], sister of the dead king, ==steals the child [[Yōʾāsh]]== from among the sons who are being put to death, and hides him with his nurse in the room of the beds. For six years, he grows up hidden in the house of **YHWH**, while ʿĂthalyāh ==reigns over the land==.
 
 The text does not give her what it gives to every king: neither the age at which she began to reign, nor the announced length, nor the judgment, nor the tomb. ==Her reign has no frame.== It is only what happens while a child is growing up.
 
-In the seventh year, the **kohén** Yəhōyādāʿ sends for the commanders of the guard, makes a **bəřīth** with them in the house of **YHWH**, and shows them ==the king's son==. He hands them the spears and the shields ==of king [[Dāwid]]==, which were kept there. The child is brought out, the crown and the testimony are placed on him, he is anointed. They clap their hands: “==Long live the king!==”
+In the seventh year, the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] sends for the commanders of the guard, makes a **bəřīth** with them in the house of **YHWH**, and shows them ==the king's son==. He hands them the spears and the shields ==of king [[Dāwid]]==, which were kept there. The child is brought out, the crown and the testimony are placed on him, he is anointed. They clap their hands: “==Long live the king!==”
 
 ʿĂthalyāh hears the noise of the guard and the people. She enters the house of **YHWH**, and she sees: ==the king standing by the column, according to the custom==, the commanders, the trumpets, the whole people of the land rejoicing. She tears her clothes and cries out: “*Qèshèř, qèshèř!*” — ==Conspiracy! Conspiracy!==
 
-“Not in the house of **YHWH**”, says the **kohén**. She is taken out by the horses' entrance, and she dies there, in the king's house. The house of Baʿal is torn down the same day. And the text concludes with one sentence: ==the city was quiet==.
+“Not in the house of **YHWH**”, says the **kohén**. She is taken out by the horses' entrance, and she dies there, in the king's house. The house of [[Baʿal]] is torn down the same day. And the text concludes with one sentence: ==the city was quiet==.
 
 *2 Chronicles* 24:7 gives her one last word, which the Hebrew Bible uses for no one else: ==*ha-miřshaʿath*== — the word of the **řāshāʿ**, put in the feminine, only once.
 

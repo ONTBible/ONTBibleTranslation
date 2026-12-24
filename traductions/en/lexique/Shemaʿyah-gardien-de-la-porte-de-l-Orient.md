@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
 ## The keeper repairs
 
-Shəmaʿyāh keeps the East Gate, the one that faces the rising sun (*Nehemiah* 3:29). It is probably a gate of the Temple. A keeper opens in the morning, closes in the evening and watches who goes through. During the work, he also repairs a piece of the wall, following [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. His father is called [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]. Another [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], at the same period, takes money to frighten Nəḥèmyāh (*Nehemiah* 6:10-12).
+Shəmaʿyāh keeps the East Gate, the one that faces the rising sun (*Nehemiah* 3:29). It is probably a gate of the Temple. A keeper opens in the morning, closes in the evening and watches who goes through. During the work, he also repairs a piece of the wall, following [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. His father is called [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]. Another [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], at the same period, takes money to frighten [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 6:10-12).
 
 ## See also
 

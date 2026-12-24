@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾĀřaḥ* / אָרַח) may mean “traveler”. In Hebrew, *ʾořaḥ* is a road.
 
 ## The grandfather of a bride
 
-ʾĀřaḥ is named to say whose son [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] is. The daughter of Shəkhanyāh married Tōviyyāh, the man who tries to stop the wall of Yəřūshālayim (*Nehemiah* 6:18).
+ʾĀřaḥ is named to say whose son [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] is. The daughter of [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] married [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], the man who tries to stop the wall of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 6:18).
 
-A large family that came back from Bāvèl is also called [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Nehemiah* 7:10 counts 652 men in it, *Ezra* 2:5 counts 775. Shəkhanyāh may have been part of it. “Son of ʾĀřaḥ” would then mean “from the family of ʾĀřaḥ”. The text does not decide.
+A large family that came back from [[Bavel|Bāvèl]] is also called [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ]]. *Nehemiah* 7:10 counts 652 men in it, *Ezra* 2:5 counts 775. [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]] may have been part of it. “Son of ʾĀřaḥ” would then mean “from the family of ʾĀřaḥ”. The text does not decide.
 
 ## See also
 
@@ -27,7 +27,7 @@ Son: [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]].
 Two other people bear it.
 
 - [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|ʾĀřaḥ, ancestor of a family of the first return]]
-- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, son of Shūʿāl]]
+- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, son of ʿUllāʾ]]
 
 ## How we know this
 

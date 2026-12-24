@@ -1,0 +1,42 @@
+# ʿĂdāyāh，Yəřoḥām 的儿子
+
+## 读音
+
+*ʿa-da-YA*——重音在 *YA*。
+
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+- *h*：在词尾，不发音。
+
+## **Shém**（名字）
+
+（*ʿĂdāyāh* / עֲדָיָה）的意思是“Yāh 打扮了自己”，就像戴上一件首饰。*Yāh* 是 **YHWH** 的简短形式。
+
+## 一份短家谱，一份长家谱
+
+ʿĂdāyāh 是一位 **kohén**。从 [[Bavel|Bāvèl]] 归来以后，他住在 [[Yerushalayim|Yəřūshālayim]]。有两份名单写了他的祖先。第一份写了三个：[[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]]、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] 和 [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]]（*历代志上* 9:12）。第二份在 [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] 和 [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] 之间又多出三个名字（*尼希米记* 11:12）。在希伯来文里，“某人的儿子”也可以是“某人的后代”。ʿĂdāyāh 不是一个人来的：他的弟兄，各家的首领，有 242 人（*尼希米记* 11:13）。
+
+## 另见
+
+家人：父亲 [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]]。
+
+## 同名的人
+
+另有五个人也叫这个名字。
+
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|第一个 Bānī 家族的 ʿĂdāyāh]]
+- [[ʿAdayah-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 ʿĂdāyāh]]
+- [[ʿAdayah-fils-de-Shimʿi|ʿĂdāyāh，Shimʿī 的儿子]]
+- [[ʿAdayah-fils-de-Yoyariv|ʿĂdāyāh，Yōyāřīv 的儿子]]
+- [[ʿAdayah-pere-de-Yedidah|ʿĂdāyāh，Yədīdāh 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现两次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עֲדָיָה 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · עֲדָיָה
+
+叫这个名字的不止一个人；编号 5718 是他们共用的。

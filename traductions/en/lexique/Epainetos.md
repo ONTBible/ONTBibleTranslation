@@ -6,15 +6,15 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Epainetos* / Ἐπαίνετος) is a Greek name: “the one of whom people speak well”, from *epaineō*, to praise.
 
 ## The first fruit of Asia
 
-Shāʾūl greets Epainetos right after Priskilla and Akulas, who gather disciples in their house. He calls him “*my beloved*”, and he says why he matters so much: he is “*the first fruits of Asia for the Anointed*” (*Romans* 16:5).
+[[Shaʾul-de-Tarsos|Shāʾūl]] greets Epainetos right after [[Priskilla]] and [[Akulas]], who gather disciples in their house. He calls him “*my beloved*”, and he says why he matters so much: he is “*the first fruits of [[Asia]] for the Anointed*” (*Romans* 16:5).
 
-The first fruits are the first produce of a harvest. Asia is the province of Efesos. So Epainetos is the first one there to have followed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He now lives in Rōmē. Some editions of the Greek text write Akhaia here, the province of Korinthos, instead of Asia.
+The first fruits are the first produce of a harvest. [[Asia]] is the province of [[Efesos]]. So Epainetos is the first one there to have followed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He now lives in [[Rome|Rōmē]]. Some editions of the Greek text write [[Akhaia]] here, the province of [[Korinthos]], instead of [[Asia]].
 
 ## How we know this
 

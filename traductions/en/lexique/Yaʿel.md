@@ -6,13 +6,13 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yāʿél* / יָעֵל). The name means “ibex”, the wild goat of the rocks.
 
 ## The man on the run
 
-A battle has just been lost at the torrent of Qīshōn. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], the commander of the defeated army, arrives on foot in front of Yāʿél's tent. He thinks he is safe there: his **mèlèkh** is in **shālōm**, at peace, with the house of [[Ḥever-le-Qeni|Ḥèvèř]], Yāʿél's husband.
+A battle has just been lost at the torrent of [[Qishon|Qīshōn]]. [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], the commander of the defeated army, arrives on foot in front of Yāʿél's tent. He thinks he is safe there: his **mèlèkh** is in **shālōm**, at peace, with the house of [[Ḥever-le-Qeni|Ḥèvèř]], Yāʿél's husband.
 
 She comes out to meet him: “*Turn aside to me, my lord, turn aside to me, do not be afraid*” (*Judges* 4:18). He goes in, and she covers him. He asks for a little water. She opens the milk skin and gives him a drink. He asks her to stand at the entrance and to say that there is no one there.
 
@@ -24,7 +24,7 @@ The story does not say why she did this, when her house was at peace with the en
 
 ## In the song
 
-Dəvōřāh sings of her: “*More than women, may Yāʿél be blessed*” (*Judges* 5:24). The song goes over the actions one by one: the water asked for, the milk given in a fine bowl, the hand toward the peg. One verse also speaks of the “*days of Yāʿél*”, when the roads were deserted and travelers took winding paths (*Judges* 5:6).
+[[Devorah|Dəvōřāh]] sings of her: “*More than women, may Yāʿél be blessed*” (*Judges* 5:24). The song goes over the actions one by one: the water asked for, the milk given in a fine bowl, the hand toward the peg. One verse also speaks of the “*days of Yāʿél*”, when the roads were deserted and travelers took winding paths (*Judges* 5:6).
 
 ## See also
 

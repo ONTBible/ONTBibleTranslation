@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾAřʾélī* / אַרְאֵלִי). No se sabe qué significa este nombre.
 
 ## El séptimo hijo de Gād
 
-[[Gad-fils-de-Yaʿaqov|Gād]] tiene siete hijos cuando la familia de Yaʿăqov parte hacia Mitsřayim. ʾAřʾélī es el último (*Génesis* 46:16).
+[[Gad-fils-de-Yaʿaqov|Gād]] tiene siete hijos cuando la familia de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] parte hacia [[Mitsrayim|Mitsřayim]]. ʾAřʾélī es el último (*Génesis* 46:16).
 
-Es también el último en el recuento hecho a orillas del Yařdén: «*para ʾAřʾélī, el clan del ʾAřʾélī*» (*Números* 26:17). De ordinario, el nombre del clan es un poco más largo que el del hombre. Aquí los dos son iguales. Los siete clanes de Gād reunidos tienen cuarenta mil quinientos hombres (*Números* 26:18).
+Es también el último en el recuento hecho a orillas del [[Yarden|Yařdén]]: «*para ʾAřʾélī, el clan del ʾAřʾélī*» (*Números* 26:17). De ordinario, el nombre del clan es un poco más largo que el del hombre. Aquí los dos son iguales. Los siete clanes de [[Gad-fils-de-Yaʿaqov|Gād]] reunidos tienen cuarenta mil quinientos hombres (*Números* 26:18).
 
 ## Ver también
 

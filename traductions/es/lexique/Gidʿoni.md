@@ -7,19 +7,19 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
-(*Gidʿonī* / גִּדְעֹנִי). El nombre viene quizá de *gādaʿ*, derribar, como se derriba un árbol. Se parece mucho al de Gidʿōn, el hombre que vencerá a Midyān en tiempos de los *Jueces*.
+(*Gidʿonī* / גִּדְעֹנִי). El nombre viene quizá de *gādaʿ*, derribar, como se derriba un árbol. Se parece mucho al de [[Gidʿon|Gidʿōn]], el hombre que vencerá a [[Midyan|Midyān]] en tiempos de los *Jueces*.
 
 ## Un padre del que no se sabe nada
 
-Gidʿonī es de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Su hijo [[ʾAvidan|ʾĂvīdān]] es uno de los doce jefes que rodean a Moshèh en el desierto de Sīnay.
+Gidʿonī es de la tribu de [[Binyamin|Binyāmin]]. Su hijo [[ʾAvidan|ʾĂvīdān]] es uno de los doce jefes que rodean a [[Mosheh|Moshèh]] en el desierto de [[Sinai|Sīnay]].
 
 Cada vez que el libro de los *Números* llama a ese hijo, añade el nombre del padre. Eso ocurre cinco veces: en el recuento de los hombres (1:11), en la disposición del campamento (2:22), al principio y al final de la ofrenda (7:60 y 7:65), y en el momento de la partida (10:24).
 
 ## Lo que lleva su hijo
 
-Gidʿonī no tiene, pues, ni palabra ni gesto en la Biblia. No se sabe si vio a su hijo a la cabeza de 35 400 hombres, o si ya había muerto en Mitsřayim. El texto no lo dice.
+Gidʿonī no tiene, pues, ni palabra ni gesto en la Biblia. No se sabe si vio a su hijo a la cabeza de 35 400 hombres, o si ya había muerto en [[Mitsrayim|Mitsřayim]]. El texto no lo dice.
 
 ## Ver también
 

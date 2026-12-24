@@ -1,0 +1,51 @@
+# Ḥănanyāh, der kohén gādōl
+
+## Aussprache
+
+*ḥa-nan-JA* — betont wird *JA*.
+
+- *ḥ*: ein starkes, warmes *h*, tief aus der Kehle gehaucht, wie beim Anhauchen einer Fensterscheibe. Die Kehle wird ein wenig eng, aber nichts kratzt.
+- *n*: deutlich zu hören, wie im Deutschen: erst *a*, dann *n*.
+- *h*: am Wortende hört man es nicht.
+
+## Der **Shém**
+
+(*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). Der griechische Text schreibt diesen hebräischen Namen auf griechische Art. Er bedeutet „Yāh hat Gunst erwiesen“. *Yāh* ist eine Kurzform von **YHWH**.
+
+## „Schlagt ihn auf den Mund“
+
+Ḥănanyāh ist **kohén gādōl**, der Erste unter denen, die im Tempel dienen. [[Shaʾul-de-Tarsos|Shāʾūl]] beginnt vor dem Rat zu sprechen. Ḥănanyāh befiehlt, ihn auf den Mund zu schlagen. [[Shaʾul-de-Tarsos|Shāʾūl]] antwortet, dass **ʾĔlohīm** nun ihn schlagen wird, und nennt ihn „*getünchte Wand*“ (*Apostelgeschichte* 23:3). Man wirft ihm vor, den **kohén gādōl** zu beleidigen. Er sagt, er habe nicht gewusst, dass er es war.
+
+Fünf Tage später kommt Ḥănanyāh mit Ältesten und einem Anwalt, [[Tertullos]], nach [[Kaisareia-au-bord-de-la-mer|Kaisareia]] hinab. Er will [[Shaʾul-de-Tarsos|Shāʾūl]] vor dem Statthalter anklagen (*Apostelgeschichte* 24:1).
+
+## Derselbe Name
+
+Fünfzehn weitere Personen tragen ihn.
+
+- [[Ḥananyah-de-Dammaseq|Ḥănanyāh von Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh aus der Familie von Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh aus der Familie von Yiřməyāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, Gefährte von Dāniyyéʾl]]
+- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, Sohn von Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, Sohn von Shèlèmyāh]]
+- [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh, Sohn von Shāshāq]]
+- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, Sohn von Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, Sohn von ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, Großvater von Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, Trompeter beim Fest]]
+- [[Ḥananyah-le-parfumeur|Ḥănanyāh, der Salbenmacher]]
+- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař der Festung]]
+- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh von Shappīřāʾ]]
+
+## Woher wir das wissen
+
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, griechisches Wörterbuch, Nummer 367.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · חֲנַנְיָה
+
+Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἀνανίας. Das Hebräische, das hier steht, ist der Name, der dahintersteht.

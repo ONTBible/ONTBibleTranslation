@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means.
 
 ## He leads the house of ʿÈzřāʾ
 
-The family bears the name of [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]], a **kohén** who came back from Bāvèl with the first exiles. He is not the scribe of the same name. In the time of the high **kohén** Yōyāqīm, Məshullām is its chief (*Nehemiah* 12:13).
+The family bears the name of [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]], a **kohén** who came back from [[Bavel|Bāvèl]] with the first exiles. He is not the scribe of the same name. In the time of the high **kohén** [[Yoyaqim|Yōyāqīm]], Məshullām is its chief (*Nehemiah* 12:13).
 
 Three verses later, the same list mentions a [[Meshullam-de-la-famille-de-Ginneton|second Məshullām]], at the head of another family (*Nehemiah* 12:16). To tell them apart, we have only the name of their house.
 

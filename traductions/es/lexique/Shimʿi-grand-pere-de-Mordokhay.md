@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). En este nombre se oye el verbo *shāmaʿ*, escuchar. Su sentido exacto no es seguro.
 
 ## Un nombre corriente en Binyāmin
 
-Shimʿī es el abuelo de [[Mordekhai|Mořdŏkhay]], que vive en Shūshan, en la corte de Persia. El texto lo coloca entre [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], su hijo, y Qīsh, su padre (*Ester* 2:5).
+Shimʿī es el abuelo de [[Mordekhai|Mořdŏkhay]], que vive en [[Shushan|Shūshan]], en la corte de Persia. El texto lo coloca entre [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], su hijo, y [[Qish-ancêtre-de-Mordokhay|Qīsh]], su padre (*Ester* 2:5).
 
-Otro [[Shimʿi-fils-de-Geraʾ|Shimʿī]] de la misma tribu quedó célebre: pariente de Shāʾūl, había lanzado piedras a Dāwid maldiciéndolo (*2 Samuel* 16:5-6). Algunos piensan que la lista se remonta hasta él saltando generaciones. El versículo no lo dice.
+Otro [[Shimʿi-fils-de-Geraʾ|Shimʿī]] de la misma tribu quedó célebre: pariente de [[Shaʾul-fils-de-Qish|Shāʾūl]], había lanzado piedras a [[Dawid|Dāwid]] maldiciéndolo (*2 Samuel* 16:5-6). Algunos piensan que la lista se remonta hasta él saltando generaciones. El versículo no lo dice.
 
 ## Ver también
 

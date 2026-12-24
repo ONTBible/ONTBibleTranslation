@@ -7,29 +7,29 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*ʾĀsāf* / אָסָף) — from *ʾāsāf*, ==to gather, to collect==: the name says ==he has gathered==, or ==the one who gathers==.
 
 ## A name beneath the wall
 
-He does nothing in the story, and says nothing: he is ==the father of Yōʾāḥ==, and the text names him only in order to name his son.
+He does nothing in the story, and says nothing: he is ==the father of [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]]==, and the text names him only in order to name his son.
 
-The scene is that of the wall. The army of [[ʾAssur|ʾAshshūř]] is before [[Yerushalayim|Yəřūshālayim]], and the king's officer, the Řav-Shāqéh, calls for [[Ḥizqiyyāhū]]. Three men come out: [[ʾÈlyāqīm]], son of Ḥilqiyyāhū, ==who is over the house==; [[Shèvnāʾ]], the scribe; ==and Yōʾāḥ, son of ʾĀsāf, the *mazkīř*== (*2 Kings* 18:18; *Isaiah* 36:3).
+The scene is that of the wall. The army of [[ʾAssur|ʾAshshūř]] is before [[Yerushalayim|Yəřūshālayim]], and the king's officer, the [[Ravshaqeh|Řav-Shāqéh]], calls for [[Ḥizqiyyāhū]]. Three men come out: [[ʾÈlyāqīm]], son of [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]], ==who is over the house==; [[Shèvnāʾ]], the scribe; ==and [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]], son of ʾĀsāf, the *mazkīř*== (*2 Kings* 18:18; *Isaiah* 36:3).
 
 They ask the officer to speak to them in Aramaic, ==and not in *yəhūdīth*, in the ears of the people who are on the wall== (*2 Kings* 18:26). He refuses, and speaks louder. The three go back to the king ==with their clothes torn== (18:37; *Isaiah* 36:22).
 
 ## The son's title
 
-*Mazkīř* is a participle of *zākhāř*, ==to remember==: the one who causes to remember. It is usually taken to mean the man who keeps the king's annals, or who brings matters before him. The text gives the title and never describes the work.
+*Mazkīř* is a participle of *zākhař*, ==to remember==: the one who causes to remember. It is usually taken to mean the man who keeps the king's annals, or who brings matters before him. The text gives the title and never describes the work.
 
 ## Son of an ʾĀsāf, or of the house of ʾĀsāf?
 
-*Bén ʾĀsāf* can mean ==son of a man named ʾĀsāf==, or ==of the house of ʾĀsāf==, just as the singers are called “*sons of ʾĀsāf*” centuries after the singer (*Ezra* 2:41). ==The text does not say.== The ONT takes the father of Yōʾāḥ to be a man distinct from the singer, without being able to prove it.
+*Bén ʾĀsāf* can mean ==son of a man named ʾĀsāf==, or ==of the house of ʾĀsāf==, just as the singers are called “*sons of ʾĀsāf*” centuries after the singer (*Ezra* 2:41). ==The text does not say.== The ONT takes the father of [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] to be a man distinct from the singer, without being able to prove it.
 
 ## See also
 
-The same **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]], Dāwid's singer; [[ʾAsaf-gardien-du-parc]], in the time of Nəḥèmyāh.
+The same **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]], [[Dawid|Dāwid]]'s singer; [[ʾAsaf-gardien-du-parc|ʾĀsāf, keeper of the park]], in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]].
 
 Those who come out with his son: [[ʾÈlyāqīm]], [[Shèvnāʾ]]. The king they serve: [[Ḥizqiyyāhū]].
 

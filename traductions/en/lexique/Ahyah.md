@@ -6,13 +6,13 @@
 
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
 (*Ahyah* / ההיה) — ==the other form== of the **shém** of [[Hahyah]].
 
-The Aramaic fragments from Qumrân write the name with an *h* at the beginning. They do not carry the vowels, and *Hahyah* is the reading closest to the letters. ==*Ahyah*, without the first *h*, comes from elsewhere==: it is the form kept by the Manichaeans of Central Asia, who were still reading the book centuries later.
+The Aramaic fragments from Qumrân write the name with an *h* at the beginning. They do not carry the vowels, and [[Hahyah|Hahyah]] is the reading closest to the letters. ==*Ahyah*, without the first *h*, comes from elsewhere==: it is the form kept by the Manichaeans of Central Asia, who were still reading the book centuries later.
 
-The Talmud has almost the same one. It names Sīḥōn and ʿŌg, two kings whom Moshèh defeated, “*sons of ʾĂḥiyyāh, son of Shamḥazaʾy*”. We recognize in it Shemiḥazah, the father of our two brothers. ==So the name had survived in two worlds that did not read each other.== The ONT keeps both forms.
+The Talmud has almost the same one. It names [[Siḥon|Sīḥōn]] and [[ʿOg|ʿŌg]], two kings whom [[Mosheh|Moshèh]] defeated, “*sons of ʾĂḥiyyāh, son of [[Shemiḥazah|Shamḥazaʾy]]*”. We recognize in it [[Shemiḥazah]], the father of our two brothers. ==So the name had survived in two worlds that did not read each other.== The ONT keeps both forms.
 
 ## Two ways of reading, one character
 

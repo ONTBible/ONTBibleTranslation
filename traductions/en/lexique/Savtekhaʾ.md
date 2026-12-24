@@ -9,7 +9,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Savtəkhāʾ* / סַבְתְּכָא) is the fifth and last son of [[Koush|Kūsh]]. ==Where did he live? No one knows.==
 

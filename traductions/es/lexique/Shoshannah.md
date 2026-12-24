@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shōshannāh* / שׁוֹשַׁנָּה | *Sousanna* / Σουσάννα). El griego transcribe una palabra hebrea, que es un nombre de flor: el lirio.
 
 ## Ella paga con sus bienes
 
-Unas mujeres caminan con Yéshūaʿ y los Doce. *Lucas* nombra a tres, y Shōshannāh es la tercera, después de [[Yoḥanah|Yōḥānāh]] (*Lucas* 8:3). Hay «*muchas otras*», dice.
+Unas mujeres caminan con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y los Doce. *Lucas* nombra a tres, y Shōshannāh es la tercera, después de [[Yoḥanah|Yōḥānāh]] (*Lucas* 8:3). Hay «*muchas otras*», dice.
 
 Todas ayudan al grupo con lo que poseen. *Lucas* dice que esas mujeres habían sido curadas de espíritus malos o de enfermedades. ¿De qué fue curada Shōshannāh? No lo dice. Después ya no habla de ella.
 

@@ -4,19 +4,19 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי) may come from the verb *bānāh*, to build.
 
 ## Bānī or Binnūy
 
-*Ezra* counts 642 men among the sons of Bānī, at the return from Bāvèl (*Ezra* 2:10). In the same place, *Nehemiah* writes another name, Binnūy, and another number, 648 (*Nehemiah* 7:15). The two names look very much alike in Hebrew: בני and בנוי, one letter more. It is probably the same family.
+*Ezra* counts 642 men among the sons of Bānī, at the return from [[Bavel|Bāvèl]] (*Ezra* 2:10). In the same place, *Nehemiah* writes another name, Binnūy, and another number, 648 (*Nehemiah* 7:15). The two names look very much alike in Hebrew: בני and בנוי, one letter more. It is probably the same family.
 
 ## Those who come after
 
 On the list of men married to foreign women, six are of Bānī. [[Meshullam-de-la-famille-de-Bani|Məshullām]] is the first (*Ezra* 10:29). Five verses later, the list names yet another family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], a longer one (*Ezra* 10:34). The book does not say what connects them.
 
-At the second return, with ʿÈzřāʾ, a line speaks of “*the sons of [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], son of Yōsifyāh*”, with 160 men (*Ezra* 8:10). The other lines first give the name of the family. Here it is missing, and some think it was Bānī.
+At the second return, with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a line speaks of “*the sons of [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], son of [[Yosifyah|Yōsifyāh]]*”, with 160 men (*Ezra* 8:10). The other lines first give the name of the family. Here it is missing, and some think it was Bānī.
 
 ## The same name
 

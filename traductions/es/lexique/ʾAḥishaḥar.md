@@ -9,13 +9,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīshāḥař* / אֲחִישָׁחַר). El nombre significa «hermano del alba». *Shaḥař* es la primera luz, antes de la salida del sol.
 
 ## El más joven, quizá
 
-ʾĂḥīshāḥař es el último nombrado de los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], en la tribu de Binyāmin (*1 Crónicas* 7:10). ¿Nació al alba? El nombre hace pensar en ello, pero el libro no cuenta nada de su nacimiento. Es el único hombre de la Biblia que se llama así.
+ʾĂḥīshāḥař es el último nombrado de los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 7:10). ¿Nació al alba? El nombre hace pensar en ello, pero el libro no cuenta nada de su nacimiento. Es el único hombre de la Biblia que se llama así.
 
 ## Ver también
 

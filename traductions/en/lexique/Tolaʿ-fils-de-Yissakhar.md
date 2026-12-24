@@ -6,21 +6,21 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Tōlāʿ* / תּוֹלָע). The name means “worm”. The same word means a color, bright red, because this dye was made from a tiny insect. It is used that way in *Isaiah* 1:18.
 
 ## The first of the four
 
-Tōlāʿ is the eldest of the sons of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. He leaves for Mitsřayim with his three brothers (*Genesis* 46:13). On the bank of the Yařdén, the people are counted, and his family forms “*the clan of the Tōlāʿī*” (*Numbers* 26:23).
+Tōlāʿ is the eldest of the sons of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. He leaves for [[Mitsrayim|Mitsřayim]] with his three brothers (*Genesis* 46:13). On the bank of the [[Yarden|Yařdén]], the people are counted, and his family forms “*the clan of the Tōlāʿī*” (*Numbers* 26:23).
 
 ## Six heads of families
 
 *1 Chronicles* 7:2 gives him six sons, of whom [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] is the first. All are heads of houses. The verse calls them **gibbōřīm**, men who are solid in battle.
 
-==In the time of [[Dawid|Dāwid]], twenty-two thousand six hundred men descended from Tōlāʿ are counted.== Centuries separate him from Dāwid: his “sons” here are all those who claim him as their ancestor.
+==In the time of [[Dawid|Dāwid]], twenty-two thousand six hundred men descended from Tōlāʿ are counted.== Centuries separate him from [[Dawid|Dāwid]]: his “sons” here are all those who claim him as their ancestor.
 
-Another [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], from the same tribe, led Yisřāʾél for twenty-three years (*Judges* 10:1-2).
+Another [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], from the same tribe, led [[Yisraʾel|Yisřāʾél]] for twenty-three years (*Judges* 10:1-2).
 
 ## See also
 

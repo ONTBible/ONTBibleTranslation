@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Zèřaḥ* / זֶרַח). El nombre viene del verbo *zāřaḥ*, salir, brillar. Se dice del sol por la mañana.
 
 ## El nombre que no cambia
 
-Dos listas dan la misma familia de la tribu de Léwī, una bajando, la otra subiendo. Alrededor de Zèřaḥ, los nombres difieren. Su padre es [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] en la primera, ʿĂdāyāh en la segunda. Su hijo es [[Yeʾotray|Yəʾothřay]], y luego ʾÈthnī (*1 Crónicas* 6:6 (6:21); *1 Crónicas* 6:26 (6:41)).
+Dos listas dan la misma familia de la tribu de [[Lewi|Léwī]], una bajando, la otra subiendo. Alrededor de Zèřaḥ, los nombres difieren. Su padre es [[ʿIddo-fils-de-Yoʾaḥ|ʿIddō]] en la primera, ʿĂdāyāh en la segunda. Su hijo es [[Yeʾotray|Yəʾothřay]], y luego [[Yeʾotray|ʾÈthnī]] (*1 Crónicas* 6:6 (6:21); *1 Crónicas* 6:26 (6:41)).
 
-El suyo está escrito igual en las dos. ==Es él quien permite ver que se habla de la misma gente.== Entre sus descendientes está ʾĀsāf, el cantor.
+El suyo está escrito igual en las dos. ==Es él quien permite ver que se habla de la misma gente.== Entre sus descendientes está [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el cantor.
 
 ## Ver también
 

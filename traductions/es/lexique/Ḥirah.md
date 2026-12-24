@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥīřāh* / חִירָה). No se sabe qué significa este nombre.
 
 ## El amigo de Yəhūdāh
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] deja a sus hermanos y se instala cerca de un hombre de ʿĂdullām: es Ḥīřāh (*Génesis* 38:1). Años más tarde, todavía suben juntos al esquileo de las ovejas (*Génesis* 38:12).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] deja a sus hermanos y se instala cerca de un hombre de [[ʿAdullam|ʿĂdullām]]: es Ḥīřāh (*Génesis* 38:1). Años más tarde, todavía suben juntos al esquileo de las ovejas (*Génesis* 38:12).
 
-Yəhūdāh le confía entonces un encargo incómodo. Debe llevar un cabrito a una mujer que encontró al borde del camino, y recuperar lo que Yəhūdāh le dejó en prenda. Ḥīřāh pregunta a la gente del lugar, no encuentra a nadie y vuelve con el cabrito (*Génesis* 38:20-22). No sabe que esa mujer era [[Tamar-belle-fille-de-Yehudah|Tāmāř]], la nuera de su amigo.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] le confía entonces un encargo incómodo. Debe llevar un cabrito a una mujer que encontró al borde del camino, y recuperar lo que [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] le dejó en prenda. Ḥīřāh pregunta a la gente del lugar, no encuentra a nadie y vuelve con el cabrito (*Génesis* 38:20-22). No sabe que esa mujer era [[Tamar-belle-fille-de-Yehudah|Tāmāř]], la nuera de su amigo.
 
 ## Cómo lo sabemos
 

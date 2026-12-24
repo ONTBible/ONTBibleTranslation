@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Magpīʿāsh* / מַגְפִּיעָשׁ). We do not know what this name means. No one else bears it.
 
@@ -15,7 +15,7 @@
 
 Magpīʿāsh is the twenty-first of the leaders of the people who seal the pledge. He is named before [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām]] (*Nehemiah* 10:21 (10:20)).
 
-In the list of the first return from Bāvèl, there are 156 “*sons of Magbīsh*” (*Ezra* 2:30). To the ear, Magbīsh and Magpīʿāsh are close. The leader in the document may come from this group. In the other copy of the list, the one in *Nehemiah* 7, Magbīsh is missing.
+In the list of the first return from [[Bavel|Bāvèl]], there are 156 “*sons of [[Magbish|Magbīsh]]*” (*Ezra* 2:30). To the ear, [[Magbish|Magbīsh]] and Magpīʿāsh are close. The leader in the document may come from this group. In the other copy of the list, the one in *Nehemiah* 7, [[Magbish|Magbīsh]] is missing.
 
 ## How we know this
 

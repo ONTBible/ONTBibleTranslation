@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Qōřéʾ* / קוֹרֵא) means “the one who calls”, “the one who cries out”.
 
 ## Between two gatekeepers
 
-Qōřéʾ is of the family of [[Qoraḥ|Qořaḥ]], the man who had risen up against Moshèh in the desert. The ground had opened under his feet. His sons had survived (*Numbers* 26:11), and their descendants guard the gates of the sanctuary.
+Qōřéʾ is of the family of [[Qoraḥ|Qořaḥ]], the man who had risen up against [[Mosheh|Moshèh]] in the desert. The ground had opened under his feet. His sons had survived (*Numbers* 26:11), and their descendants guard the gates of the sanctuary.
 
-The Bible gives Qōřéʾ two sons, in two lists. One is [[Shallum-fils-de-Qoreʾ|Shallūm]], leader of the gatekeepers (*1 Chronicles* 9:19). The other is [[Meshelemyahu|Məshèlèmyāhū]], a gatekeeper in the time of Dāwid (*1 Chronicles* 26:1). The two names look alike. Some think it is a single man, or a single family.
+The Bible gives Qōřéʾ two sons, in two lists. One is [[Shallum-fils-de-Qoreʾ|Shallūm]], leader of the gatekeepers (*1 Chronicles* 9:19). The other is [[Meshelemyahu|Məshèlèmyāhū]], a gatekeeper in the time of [[Dawid|Dāwid]] (*1 Chronicles* 26:1). The two names look alike. Some think it is a single man, or a single family.
 
 ## See also
 

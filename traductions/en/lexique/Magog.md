@@ -4,17 +4,17 @@
 
 *mah-GOHG* — the stress is on *GOHG*.
 
-## The shém
+## The **Shém**
 
 (*Māgōg* / מָגוֹג) is a people of the north. ==Which one? We do not know.==
 
-In the first century, Flavius Josephus saw in it the Scythians, horsemen of the steppes. Many scholars look instead toward Lydia, in the west of Anatolia. One of its kings was called Gyges, *Gugu* in Assyrian, and this name resembles that of Gōg. *Māgōg* would then be “the land of Gōg”. Neither of the two ideas is proven.
+In the first century, Flavius Josephus saw in it the Scythians, horsemen of the steppes. Many scholars look instead toward Lydia, in the west of Anatolia. One of its kings was called Gyges, *Gugu* in Assyrian, and this name resembles that of [[Gog-du-pays-de-Magog|Gōg]]. *Māgōg* would then be “the land of [[Gog-du-pays-de-Magog|Gōg]]”. Neither of the two ideas is proven.
 
 ## A son, then an army
 
 In the table of peoples, Māgōg is ==a name in a list==. He is the second son of [[Yafet|Yèfèth]] (*Genesis* 10:2), and nothing else is said of him, neither good nor bad.
 
-The name comes back in *Yəḥèzqéʾl*, and everything changes: “*turn your face toward Gōg, the land of the Māgōg*” (*Ezekiel* 38:2). Gōg is a leader. He comes up from the far north against a land that lives in peace, with [[Gomer|Gomèř]] and [[Togarmah|Togařmāh]] in his troops. Then the fire falls on Māgōg itself (*Ezekiel* 39:6).
+The name comes back in *Yəḥèzqéʾl*, and everything changes: “*turn your face toward [[Gog-du-pays-de-Magog|Gōg]], the land of the Māgōg*” (*Ezekiel* 38:2). [[Gog-du-pays-de-Magog|Gōg]] is a leader. He comes up from the far north against a land that lives in peace, with [[Gomer|Gomèř]] and [[Togarmah|Togařmāh]] in his troops. Then the fire falls on Māgōg itself (*Ezekiel* 39:6).
 
 ==Do not read the list through the vision.== When the table of peoples names Māgōg, it is not yet speaking of war. It is introducing a family.
 

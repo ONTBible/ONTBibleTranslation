@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yishpāh* / יִשְׁפָּה). We do not know what this name means. It appears only once in the Bible.
 
 ## The eighth son
 
-[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], a leader of the tribe of Binyāmin, has nine sons. Yishpāh is the next to last, between [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]] (*1 Chronicles* 8:16). His name resembles that of one of his nephews, Yishpān, the first son of Shāshāq (*1 Chronicles* 8:22). Only one letter separates them, at the end.
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], a leader of the tribe of [[Binyamin|Binyāmin]], has nine sons. Yishpāh is the next to last, between [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél]] and [[Yoḥaʾ-fils-de-Beriʿah|Yōḥāʾ]] (*1 Chronicles* 8:16). His name resembles that of one of his nephews, [[Yishpan|Yishpān]], the first son of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:22). Only one letter separates them, at the end.
 
 ## See also
 

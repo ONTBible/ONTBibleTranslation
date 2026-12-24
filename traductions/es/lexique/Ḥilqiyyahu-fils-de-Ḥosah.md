@@ -10,7 +10,7 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Ḥilqiyyāhū* / חִלְקִיָּהוּ) significa «mi parte es Yāhū». *Yāhū* es una forma corta de **YHWH**.
 

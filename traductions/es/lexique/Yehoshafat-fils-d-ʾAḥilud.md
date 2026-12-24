@@ -9,21 +9,21 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yəhōshāfāt* / יְהוֹשָׁפָט). El nombre significa «**YHWH** ha juzgado». *Yəhō* es una forma corta de **YHWH**, y *shāfat* significa juzgar, dictar una decisión.
 
 ## El que hace recordar
 
-Cuando [[Dawid|Dāwid]] reina sobre todo Yisřāʾél, el texto hace la lista de los hombres que lo rodean. [[Yoʾav|Yōʾāv]] manda el ejército. Yəhōshāfāt, por su parte, es *mazkīř* (*2 Samuel* 8:16).
+Cuando [[Dawid|Dāwid]] reina sobre todo [[Yisraʾel|Yisřāʾél]], el texto hace la lista de los hombres que lo rodean. [[Yoʾav|Yōʾāv]] manda el ejército. Yəhōshāfāt, por su parte, es *mazkīř* (*2 Samuel* 8:16).
 
 Esta palabra viene del verbo «recordar». El *mazkīř* es el que recuerda las cosas a los demás. La Biblia no describe su trabajo. Se piensa que tenía al **mèlèkh** al corriente de los asuntos, o que guardaba la huella escrita de lo que se hacía.
 
 ## De un reinado al otro
 
-Una segunda lista, hacia el final del reinado, lo muestra en el mismo puesto (*2 Samuel* 20:24). Luego Dāwid muere y su hijo Shəlomoh lo reemplaza. En la corte ruedan varias cabezas. Al comandante del ejército lo matan, a un **kohén** lo despiden.
+Una segunda lista, hacia el final del reinado, lo muestra en el mismo puesto (*2 Samuel* 20:24). Luego [[Dawid|Dāwid]] muere y su hijo [[Shelomoh|Shəlomoh]] lo reemplaza. En la corte ruedan varias cabezas. Al comandante del ejército lo matan, a un **kohén** lo despiden.
 
-Yəhōshāfāt se queda. ==Sigue siendo *mazkīř* bajo Shəlomoh== (*1 Reyes* 4:3). El texto no recoge de él ninguna palabra ni ningún acto.
+Yəhōshāfāt se queda. ==Sigue siendo *mazkīř* bajo [[Shelomoh|Shəlomoh]]== (*1 Reyes* 4:3). El texto no recoge de él ninguna palabra ni ningún acto.
 
 ## Ver también
 

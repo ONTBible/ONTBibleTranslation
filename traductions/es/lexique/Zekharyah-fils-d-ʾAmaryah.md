@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
 
 ## El mismo nombre, un versículo más adelante
 
-Zəkhařyāh es el abuelo de [[ʿAtayah|ʿĂthāyāh]], un hombre de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] que viene a habitar en Yəřūshālayim (*Nehemías* 11:4). El versículo siguiente presenta a otro habitante de la misma tribu, Maʿăséyāh, y entre sus antepasados hay también un [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]]. Para no confundirlos, hay que mirar al padre. Este es hijo de ʾĂmařyāh. El otro es «*hijo del Shilonī*» (*Nehemías* 11:5).
+Zəkhařyāh es el abuelo de [[ʿAtayah|ʿĂthāyāh]], un hombre de [[Yehudah|Yəhūdāh]] que viene a habitar en Yəřūshālayim (*Nehemías* 11:4). El versículo siguiente presenta a otro habitante de la misma tribu, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], y entre sus antepasados hay también un [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]]. Para no confundirlos, hay que mirar al padre. Este es hijo de ʾĂmařyāh. El otro es «*hijo del Shilonī*» (*Nehemías* 11:5).
 
 ## Ver también
 

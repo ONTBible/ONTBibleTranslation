@@ -11,13 +11,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yəhōshuaʿ* / יְהוֹשֻׁעַ). El nombre significa «**YHWH** es salvación», es decir, socorro. *Yəhō*, al principio, es una forma de **YHWH**.
 
 ## Una puerta con su nombre
 
-Yəhōshuaʿ es «*el **sař** de la ciudad*»: la tiene a su cargo. Una puerta se llama «*la puerta de Yəhōshuaʿ*». El versículo no nombra la ciudad. Se piensa en Yəřūshālayim, donde ocurre todo el relato.
+Yəhōshuaʿ es «*el **sař** de la ciudad*»: la tiene a su cargo. Una puerta se llama «*la puerta de Yəhōshuaʿ*». El versículo no nombra la ciudad. Se piensa en [[Yerushalayim|Yəřūshālayim]], donde ocurre todo el relato.
 
 A la entrada de esa puerta, a la izquierda, había unas *bāmōth*, lugares donde se ofrecían sacrificios. El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] las hace demoler (*2 Reyes* 23:8). El texto no dice qué pensó de ello Yəhōshuaʿ, ni siquiera si vivía aún.
 

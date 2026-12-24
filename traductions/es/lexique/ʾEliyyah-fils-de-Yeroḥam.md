@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾÉliyyāh* / אֵלִיָּה) significa «Yāh es Dios». *Yāh* es una forma corta de **YHWH**.
 
 ## No es el hombre del monte Kařmèl
 
-Ante este nombre, se piensa en [[ʾEliyyahu|ʾÉliyyāhū]], el **nāvīʾ** que hablaba en nombre de Dios y que volvió a levantar su altar en el monte Kařmèl (*1 Reyes* 18:30). Aquí se trata de otro hombre. Es de la tribu de Binyāmin, quinto hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Crónicas* 8:27). Otros dos llevan también este nombre, después del regreso de Bāvèl; se habían casado con extranjeras (*Esdras* 10:21 et 10:26).
+Ante este nombre se piensa en [[ʾEliyyahu|ʾÉliyyāhū]], el **nāvīʾ** que hablaba en nombre de Dios y que volvió a levantar el altar de **YHWH** en el monte [[Karmel|Kařmèl]] (*1 Reyes* 18:30). Aquí es otro hombre. Es de la tribu de [[Binyamin|Binyāmin]], quinto hijo de [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Crónicas* 8:27). Otros dos más llevan este nombre, después de la vuelta de [[Bavel|Bāvèl]]; se habían casado con extranjeras (*Esdras* 10:21 y 10:26).
 
 ## Ver también
 

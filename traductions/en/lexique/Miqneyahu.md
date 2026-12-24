@@ -8,7 +8,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Miqnéyāhū* / מִקְנֵיָהוּ) means “possession of Yāhū”, what belongs to him. Yāhū is a short form of **YHWH**. No one else in the Bible bears this name.
 

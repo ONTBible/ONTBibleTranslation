@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
 
 ## A common name, a quiet family
 
-At least nine men are called Ḥānān in the Bible. [[Ḥanan-enfant-de-Maʿakhah|One of them]] is a fighter of Dāwid (*1 Chronicles* 11:43). This one gave his name to a family of temple servants. It comes home from Bāvèl with the first convoy, and the list names it just before that of [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] (*Ezra* 2:46-47; *Nehemiah* 7:49). Neither its exact work nor its number is given.
+At least nine men are called Ḥānān in the Bible. [[Ḥanan-enfant-de-Maʿakhah|One of them]] is a fighter of [[Dawid|Dāwid]] (*1 Chronicles* 11:43). This one gave his name to a family of temple servants. It comes home from [[Bavel|Bāvèl]] with the first convoy, and the list names it just before that of [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] (*Ezra* 2:46-47; *Nehemiah* 7:49). Neither its exact work nor its number is given.
 
 ## The same name
 

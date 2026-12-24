@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yəhōyādāʿ* / יְהוֹיָדָע) significa «**YHWH** conoce».
 
 ## Aquel a quien reemplazaron
 
-Llega una carta de Bāvèl para el **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]. Empieza así: «**YHWH** *te ha establecido **kohén** en lugar de Yəhōyādāʿ, el **kohén***» (*Jeremías* 29:26). Tsəfanyāh debe vigilar la casa de **YHWH** y hacer encerrar a los alborotadores.
+Llega una carta de [[Bavel|Bāvèl]] para el **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]. Empieza así: «**YHWH** *te ha establecido **kohén** en lugar de Yəhōyādāʿ, el **kohén***» (*Jeremías* 29:26). [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] debe vigilar la casa de **YHWH** y hacer encerrar a los alborotadores.
 
 ¿Quién es este Yəhōyādāʿ? Quizá simplemente el que tenía el cargo justo antes. Quizá el célebre **kohén** que, más de dos siglos antes, había puesto guardias en la casa de **YHWH** (*2 Reyes* 11:18). La frase se entiende de las dos maneras.
 

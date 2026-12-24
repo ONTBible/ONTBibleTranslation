@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Pənūʾél* / פְּנוּאֵל). El nombre significa «la faz de **ʾÉl**», de Dios.
 
 ## El mismo nombre que a orillas del río
 
-Yaʿăqov había luchado toda una noche a orillas de un río. Por la mañana, llamó al lugar con un nombre casi igual, Pənīʾél, «*porque he visto a **ʾĔlohīm** faz a faz*» (*Génesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] había luchado toda una noche a orillas de un río. Por la mañana, llamó al lugar con un nombre casi igual, Pənīʾél, «*porque he visto a **ʾĔlohīm** faz a faz*» (*Génesis* 32:31 (32:30)).
 
-El hombre de esta ficha vive en la tribu de Yəhūdāh. Es «*padre de Gədoř*», una ciudad de las montañas, y se cuenta entre los hijos de [[Ḥur-de-Yehudah|Ḥūř]] (*1 Crónicas* 4:4). Es, pues, su fundador, o su antepasado.
+El hombre de esta ficha vive en la tribu de [[Yehudah|Yəhūdāh]]. Es «*padre de Gədoř*», una ciudad de las montañas, y se cuenta entre los hijos de [[Ḥur-de-Yehudah|Ḥūř]] (*1 Crónicas* 4:4). Es, pues, su fundador, o su antepasado.
 
 ## Ver también
 

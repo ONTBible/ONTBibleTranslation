@@ -1,0 +1,41 @@
+# Yiřməyāhū，Binyāmin 的弓箭手
+
+## 读音
+
+*yiř-me-YA-hu*——重音在 *YA*。
+
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+- *me*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
+- *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+
+## **Shém**（名字）
+
+（*Yiřməyāhū* / יִרְמְיָהוּ）的意思也许是“Yāhū 解开”。*Yāhū* 是 **YHWH** 的简短形式。这一节把它写得更短：Yiřməyāh。
+
+## 三个 Yiřməyāh 来跟从 Dāwid
+
+[[Dawid|Dāwid]] 逃亡的时候，有三个叫这个名字的人来投奔他。另外两个是 [[Gad-fils-de-Yaʿaqov|Gād]] 支派的首领，在他们的名单上排第五和第十。这一个属于 [[Binyamin|Binyāmin]]（*历代志上* 12:5 (12:4)）。
+
+他和 [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] 还有别的弓箭手一起来到 [[Tsiqlag|Tsīqəlag]]。三个人都不是*耶利米书*里的 [[Yirmeyahu|Yiřməyāhū]]，那一位生活的年代要晚得多。
+
+## 同名的人
+
+另有四个人也叫这个名字。
+
+- [[Yirmeyahu-de-Livnah|Livnāh 的 Yiřməyāhū]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū，Gād 的第十位首领]]
+- [[Yirmeyahu|Yiřməyāhū，Ḥilqiyyāhū 的儿子]]
+- [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū，Ḥăvatstsinyāh 的儿子]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יִרְמְיָהוּ 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · יִרְמְיָהוּ
+
+叫这个名字的不止一个人；编号 3414 是他们共用的。

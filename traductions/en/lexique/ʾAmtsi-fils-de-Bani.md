@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ʾAmtsī* / אַמְצִי). The name comes from the verb *ʾāmats*, “to be strong”.
 
 ## Seven generations before ʾÉthān
 
-To introduce ʾÉthān, the singer placed on the left before the ark, the book goes back through thirteen names, as far as Léwī. ʾAmtsī is the seventh, exactly in the middle. He is the son of [[Bani-fils-de-Shemer|Bānī]] and the grandson of [[Shemer-fils-de-Maḥli|Shèmèř]] (*1 Chronicles* 6:31 (6:46)).
+To introduce [[ʾEtan-fils-de-Qishi|ʾÉthān]], the singer placed on the left before the ark of **YHWH**, the book goes back through thirteen names, as far as [[Lewi-fils-de-Yaʿaqov|Léwī]]. ʾAmtsī is the seventh, exactly in the middle. He is the son of [[Bani-fils-de-Shemer|Bānī]] and the grandson of [[Shemer-fils-de-Maḥli|Shèmèř]] (*1 Chronicles* 6:31 (6:46)).
 
 Only one other man bears this name: [[ʾAmtsi-fils-de-Zekharyah|a later ʾAmtsī]], in a family of **kohănīm**, those who serve at the sanctuary (*Nehemiah* 11:12).
 

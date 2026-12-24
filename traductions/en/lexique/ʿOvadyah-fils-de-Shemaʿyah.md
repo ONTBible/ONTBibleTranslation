@@ -8,19 +8,19 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## One man, two names
 
-ʿOvadyāh is a man of Léwī. He settles at Yəřūshālayim after the return from Bāvèl. *1 Chronicles* 9:16 gives his line: son of [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], son of Gālāl, son of Yədūthūn.
+ʿOvadyāh is a man of [[Lewi|Léwī]]. He settles at [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. *1 Chronicles* 9:16 gives his line: son of [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], son of [[Galal-fils-de-Yedutun|Gālāl]], son of [[Yedutun-pere-de-Galal|Yədūthūn]].
 
-*Nehemiah* 11:17 follows the same line, but calls the man ʿAvdāʾ, son of Shammūaʿ. ʿAvdāʾ comes from the same word as ʿOvadyāh, “servant”. It is simply shorter: the name of God is no longer in it. It is very probably the same person.
+*Nehemiah* 11:17 follows the same line, but calls the man ʿAvdāʾ, son of [[Shemaʿyah-fils-de-Galal|Shammūaʿ]]. ʿAvdāʾ comes from the same word as ʿOvadyāh, “servant”. It is simply shorter: the name of God is no longer in it. It is very probably the same person.
 
 ## At the gates
 
-An ʿOvadyāh is mentioned a third time, with five others. They stand guard near the gates, where the storerooms are (*Nehemiah* 12:25). Three of these neighbors are also in the lists of inhabitants: [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], Talmōn and ʿAqqūv. So people think of the same ʿOvadyāh, without being able to be certain, because the verse gives no father.
+An ʿOvadyāh is mentioned a third time, with five others. They stand guard near the gates, where the storerooms are (*Nehemiah* 12:25). Three of these neighbors are also in the lists of inhabitants: [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], [[Talmon|Talmōn]] and [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]. So people think of the same ʿOvadyāh, without being able to be certain, because the verse gives no father.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿĪřī* / עִירִי). The name looks like the word *ʿīř*, the city. We are not sure that it comes from it.
 
 ## The fifth leader
 
-The book gives five sons to [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], and ʿĪřī comes last (*1 Chronicles* 7:7). They lead the families of Bèlaʿ, in the tribe of Binyāmin.
+The book gives five sons to [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], and ʿĪřī comes last (*1 Chronicles* 7:7). They lead the families of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], in the tribe of [[Binyamin|Binyāmin]].
 
-Five verses later, we read the name of a certain ʿĪř, father of two sons (*1 Chronicles* 7:12). It is almost the same name, give or take one letter. Is it ʿĪřī? We may think so, but the text does not give enough to be sure.
+Five verses later, we read the name of a certain [[ʿIr-pere-de-Shuppim|ʿĪř]], father of two sons (*1 Chronicles* 7:12). It is almost the same name, give or take one letter. Is it ʿĪřī? We may think so, but the text does not give enough to be sure.
 
 ## See also
 

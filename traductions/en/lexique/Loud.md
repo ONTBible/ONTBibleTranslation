@@ -7,7 +7,7 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Lūd* / לוּד). Most often this is taken to be ==the Lydians==, a people from the west of Asia Minor, in what is now Turkey. Flavius Josephus was already saying so in the first century. The text does not explain the name.
 
@@ -21,11 +21,11 @@ No one has ever really explained why. So some have looked for another Lūd, a co
 
 Elsewhere, Lūd always has ==a weapon in his hand==.
 
-- *Ezekiel* 27:10 — he serves in the army of Tsoř, with Pāřas and [[Pūt]]. These men “*hung up shield and helmet in you*”: the city wore their weapons like an ornament.
+- *Ezekiel* 27:10 — he serves in the army of [[Tsor|Tsoř]], with [[Paras|Pāřas]] and [[Pūt]]. These men “*hung up shield and helmet in you*”: the city wore their weapons like an ornament.
 - *Ezekiel* 30:5 — he falls by the sword, with those who supported [[Mitsřayim]].
 - *Isaiah* 66:19 — he is an “*archer*”, among the distant peoples to whom the **kāvōd** of **YHWH** will be told.
 
-Another people has almost the same name: the [[Loudim|Lūdīm]], sons of [[Mitsřayim]] (*Genesis* 10:13). The table places them in another house. ==They are two peoples.== We do not always know which one the prophets are speaking of.
+Another people has almost the same name: the [[Loudim|Lūdīm]], sons of [[Mitsřayim]] (*Genesis* 10:13). The table places them in another house. ==They are two peoples.== We do not always know which one the **nəvīʾīm** are speaking of.
 
 ## See also
 

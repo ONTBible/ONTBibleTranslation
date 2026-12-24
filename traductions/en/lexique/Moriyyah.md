@@ -8,9 +8,9 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Mořiyyāh* / מֹרִיָּה), which English calls Moriah. The Hebrew text writes it twice, and both times with the article: ==*ha-Mōřiyyāh*==, “the Mořiyyāh”. Its meaning is ==debated==, and neither of the two verses explains it in so many words. The ending *-yah* may be the shortened divine name. In front of it, people have read:
+(*Mořiyyāh* / מֹרִיָּה), which English calls Moriah. The Hebrew text writes it twice, and both times with the article: ==*ha-Mořiyyāh*==, “the Mořiyyāh”. Its meaning is ==debated==, and neither of the two verses explains it in so many words. The ending *-yah* may be the shortened divine name. In front of it, people have read:
 
 - *řāʾāh* — ==to see==: “what *Yāh* sees”, or “where *Yāh* lets himself be seen”;
 - *yāřāh* — ==to show, to point out the direction==, the root of *tōřāh* and of **mōřèh**;
@@ -18,7 +18,7 @@
 
 The rabbis proposed the last two, and one more: the myrrh that was burned in the Temple. The Samaritan version understood “==the vision==”.
 
-The Greek of the Septuagint, in *Genesis* 22:2, does not transcribe the name: it writes ==“the high land”==. The Samaritan tradition places the scene on its own mountain, near [[Shekhem|Shəkhèm]], where the oak of *Mōřèh* stood (*Genesis* 12:6). The Syriac version reads “the land of the Amorites”. ==None of them is certain.==
+The Greek of the Septuagint, in *Genesis* 22:2, does not transcribe the name: it writes ==“the high land”==. The Samaritan tradition places the scene on its own mountain, near [[Shekhem|Shəkhèm]], where the oak of [[Moreh|Mōřèh]] stood (*Genesis* 12:6). The Syriac version reads “the land of the Amorites”. ==None of them is certain.==
 
 ## What the corpus does with it
 

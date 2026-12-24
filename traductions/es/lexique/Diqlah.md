@@ -7,7 +7,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Diqlāh* / דִּקְלָה). Se oye en él ==la palmera datilera==. El arameo la llama *diqlā*, y el árabe tiene una palabra cercana.
 
@@ -15,7 +15,7 @@ El hebreo de la Biblia, en cambio, nunca emplea esa palabra para el árbol. Dice
 
 ## Bajo las palmeras
 
-Piensa en un camino en la arena. Se camina, y luego se ven palmas: allí hay agua. Así es como Yisřāʾél llega a ʾÉlim, donde lo esperan doce fuentes y «*setenta palmeras*» (*Éxodo* 15:27).
+Piensa en un camino en la arena. Se camina, y luego se ven palmas: allí hay agua. Así es como [[Yisraʾel|Yisřāʾél]] llega a [[ʾElim|ʾÉlim]], donde lo esperan doce fuentes y «*setenta palmeras*» (*Éxodo* 15:27).
 
 Un lugar llamado «palmera» es probablemente ==un oasis==. ¿Cuál? Se ha propuesto el del Jawf, al septentrión de Arabia. Otros son prudentes: el lugar es desconocido.
 

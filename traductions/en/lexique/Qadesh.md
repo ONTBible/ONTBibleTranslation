@@ -7,7 +7,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Qādésh* / קָדֵשׁ), from the same root as *qādōsh* and **qodèsh**: ==what is set apart==. A place that was not treated like the others. The text does not say why.
 
@@ -15,15 +15,15 @@
 
 In *Genesis*, it is above all a landmark. [[Hāgāř]]'s well is “*between [[Qādésh]] and [[Bāřèd]]*” (16:14). [[ʾAvřāhām]] camps for a time “*between [[Qādésh]] and [[Shūř]]*” (20:1). And its old name was [[ʿÉn Mishpāt]], the spring of judgment (14:7).
 
-The place is looked for about eighty kilometers south of Bəʾéř Shèvaʿ, where several springs come out of the desert. One of them is still called ʿAin Qudeis, and keeps the name. Another, ʿAin el-Qudeirat, gives much more water. Three fortresses have been uncovered there, built one on top of another in the time of the kings.
+The place is looked for about eighty kilometers south of [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], where several springs come out of the desert. One of them is still called ʿAin Qudeis, and keeps the name. Another, ʿAin el-Qudeirat, gives much more water. Three fortresses have been uncovered there, built one on top of another in the time of the kings.
 
 ## Where they stop
 
 The people who came out of [[Mitsřayim]] stay there “*many days*” (*Deuteronomy* 1:46). Everything is decided there:
 
 - the scouts come back there, with the fruits of the land and fear in their bellies (*Numbers* 13:26);
-- Miřyām dies there, and she is buried there (*Numbers* 20:1);
-- [[Mosheh|Moshèh]] and ʾAhăřon lose their entry into the land there, because they did not “*set apart*” **YHWH** before the people (*Numbers* 20:12).
+- [[Miryam-sœur-de-Mosheh|Miřyām]] dies there, and she is buried there (*Numbers* 20:1);
+- [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]] lose their entry into the land there, because they did not “*set apart*” **YHWH** before the people (*Numbers* 20:12).
 
 This last verse plays on the name. The verb is *qādash*, the root of [[Qādésh]], and verse 13 takes it up again: “*he showed himself set apart in the midst of them*”. ==The place says what happened there.==
 

@@ -7,17 +7,17 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Hémān* / הֵימָן). El nombre significa «fiel».
 
 ## Un sabio conocido por todos
 
-Hémān es el segundo de los cuatro sabios con quienes se compara a [[Shelomoh|Shəlomoh]] (*1 Reyes* 5:11 (4:31)). Su vecino en la lista es [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Hay también un [[Heman-le-chanteur|Hémān]] cantor en tiempos de Dāwid, pero su padre se llama Yōʾél.
+Hémān es el segundo de los cuatro sabios con quienes se compara a [[Shelomoh|Shəlomoh]] (*1 Reyes* 5:11 (4:31)). Su vecino en la lista es [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. Hay también un [[Heman-le-chanteur|Hémān]] cantor en tiempos de [[Dawid|Dāwid]], pero su padre se llama [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
 
 ## El salmo de la noche
 
-El salmo 88 se atribuye a «*Hémān el ʾÈzřāḥī*» (*Salmos* 88:1). Es uno de los más oscuros de la Biblia. Alguien grita día y noche a **YHWH**: «*mi **nèfèsh** está saciada de desgracias*» (*Salmos* 88:4 (88:3)). Sus amigos se han alejado. ==La última palabra del salmo es «tinieblas».==
+El salmo 88 se atribuye a «*Hémān el [[ʾEzraḥi|ʾÈzřāḥī]]*» (*Salmos* 88:1). Es uno de los más oscuros de la Biblia. Alguien grita día y noche a **YHWH**: «*mi **nèfèsh** está saciada de desgracias*» (*Salmos* 88:4 (88:3)). Sus amigos se han alejado. ==La última palabra del salmo es «tinieblas».==
 
 ## Ver también
 

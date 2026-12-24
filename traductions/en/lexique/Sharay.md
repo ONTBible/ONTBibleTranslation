@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shāřāy* / שָׁרָי): we do not know what this name means.
 
 ## One shade away from Sāřāy
 
-Written without its points, this name has the same letters as that of Sāřāy, the **ʾishshāh** of ʾAvřām, before she is called Sāřāh. Only one dot changes sides, and *sh* becomes *s*. Yet they are two different names. Shāřāy is a man of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], the twenty-first. He married a foreign woman after the return from Bāvèl (*Ezra* 10:40).
+Written without its points, this name has the same letters as that of [[Sarai|Sāřāy]], the **ʾishshāh** of [[ʾAvram|ʾAvřām]], before she is called [[Sarah|Sāřāh]]. Only one dot changes sides, and *sh* becomes *s*. Yet they are two different names. Shāřāy is a man of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], the twenty-first. He married a foreign woman after the return from [[Bavel|Bāvèl]] (*Ezra* 10:40).
 
 ## How we know this
 

@@ -15,15 +15,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 Es ==el mismo **shém**== que el del hijo de [[Léʾāh]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]: de *yādāh*, ==rendir homenaje== (Génesis 29:35). Es también el nombre de la tribu y del país, [[Yehudah|Yəhūdāh]]. El español lo ha puesto aparte con la forma «Judas». El griego no lo pone aparte: es *Ioudas* para todos.
 
 ## El apodo
 
-Marcos lo llama Ἰσκαριώθ, *Iskariōth* (Marcos 3:19), Juan Ἰσκαριώτης, *Iskariōtēs*. Lo más frecuente es leerlo *ʾīsh Qəřiyyōth*, ==el hombre de Qəřiyyōth==, una ciudad del mediodía de [[Yehudah|Yəhūdāh]] (Josué 15:25). Existen otras lecturas; ninguna es segura, y las *Bəsōřōth* no comentan su nombre.
+Marcos lo llama Ἰσκαριώθ, *Iskariōth* (Marcos 3:19), Juan Ἰσκαριώτης, *Iskariōtēs*. Lo más frecuente es leerlo *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, ==el hombre de [[Qeriyyot|Qəřiyyōth]]==, una ciudad del mediodía de [[Yehudah|Yəhūdāh]] (Josué 15:25). Existen otras lecturas; ninguna es segura, y las *Bəsōřōth* no comentan su nombre.
 
-Juan lo llama también ==hijo de Shimʿōn==, y el apodo se dice a veces del padre: en Juan 6:71, las ediciones no se ponen de acuerdo sobre quién lo lleva, pues unas lo hacen concordar con el padre, otras con el hijo. Este apodo es lo que lo separa del otro Yəhūdāh de los Doce: «*Yəhūdāh, no el Iskariōtēs*», escribe Juan 14:22.
+Juan lo llama también ==hijo de [[Shimʿon-pere-de-Yehudah-l-Iskariotes|Shimʿōn]]==, y el apodo se dice a veces del padre: en Juan 6:71, las ediciones no se ponen de acuerdo sobre quién lo lleva, pues unas lo hacen concordar con el padre, otras con el hijo. Este apodo es lo que lo separa del otro [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] de los Doce: «[[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]]*, no el Iskariōtēs*», escribe Juan 14:22.
 
 ## El que tiene la bolsa
 
@@ -39,7 +39,7 @@ Es el precio que nombra [[Zekharyah-le-naviʾ|Zəkhařyāh]]: «*pesaron mi sala
 
 ## El bocado, y la noche
 
-En la última cena, Yéshūaʿ moja un bocado y se lo da. «*Lo que haces, hazlo pronto.*» Él toma el bocado y sale enseguida. El versículo se detiene en tres palabras griegas: «*y era de noche*» (*ēn de nux*), Juan 13:26-30.
+En la última cena, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] moja un bocado y se lo da. «*Lo que haces, hazlo pronto.*» Él toma el bocado y sale enseguida. El versículo se detiene en tres palabras griegas: «*y era de noche*» (*ēn de nux*), Juan 13:26-30.
 
 Mateo le atribuye una pregunta, en la mesa: «*¿soy yo, rabbi?*» — y la respuesta: «*tú lo has dicho*» (Mateo 26:25).
 
@@ -51,7 +51,7 @@ Lucas lo presenta con un verbo: ==se volvió== traidor (*hos egeneto prodotēs*,
 
 ## Dos finales
 
-Mateo cuenta uno. Al ver condenado a Yéshūaʿ, le entra el pesar, devuelve las treinta monedas y dice: «*he* **ḥātāʾ** *al entregar sangre inocente*» — el griego dice *hēmarton*, el verbo con el que la Septuaginta traduce **ḥātāʾ** en la gran mayoría de los casos. Le responden: «*¿qué nos importa? Allá tú.*»
+Mateo cuenta uno. Al ver condenado a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le entra el pesar, devuelve las treinta monedas y dice: «*he* **ḥātāʾ** *al entregar sangre inocente*» — el griego dice *hēmarton*, el verbo con el que la Septuaginta traduce **ḥātāʾ** en la gran mayoría de los casos. Le responden: «*¿qué nos importa? Allá tú.*»
 
 Arroja el dinero en el santuario, se va y se ahorca. Los grandes **kohănīm** no pueden echarlo en el tesoro — el griego dice *korbanas*, del hebreo *qořbān* — porque es ==precio de sangre==; compran con él el campo del alfarero, para enterrar allí a los extranjeros, y lo llaman ==el campo de sangre== (Mateo 27:3-8). Mateo refiere la palabra a [[Yirmeyahu|Yiřməyāhū]]; las palabras que cita son, en lo esencial, las de Zacarías 11:12-13.
 
@@ -61,7 +61,7 @@ Los dos relatos no dicen lo mismo, y la ONT no los pone de acuerdo. Coinciden en
 
 ## Ver también
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, hijo de Yaʿăqov]], el hijo de Léʾāh cuyo **shém** lleva; [[Yehudah|Yəhūdāh]], la tribu y el país; [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, hermano de Yéshūaʿ]], que no hay que confundir con él.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh, hijo de Yaʿăqov]], el hijo de [[Leʾah|Léʾāh]] cuyo **shém** lleva; [[Yehudah|Yəhūdāh]], la tribu y el país; [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh, hermano de Yéshūaʿ]], que no hay que confundir con él.
 
 Los que lo rodean: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], a quien entrega; [[Miryam-de-Beit-Anyah|Miřyām]], cuyo perfume juzga desperdiciado. Los lugares: [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Shemanim|Gath-Shəmānīm]], [[Yerushalayim|Yəřūshālayim]].
 

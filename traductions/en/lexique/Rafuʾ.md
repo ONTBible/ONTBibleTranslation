@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Řāfūʾ* / רָפוּא). The name means “healed”. It comes from the verb *řāfāʾ*, to heal.
 
 ## The same word, one chapter earlier
 
-Just before the scouts set out, Miřyām, the sister of Moshèh, falls ill: her skin becomes white as snow. Moshèh cries out to **YHWH**: “***ʾÉl**, heal her, I beg you*” (*Numbers* 12:13). It is the verb that gave Řāfūʾ his name.
+Just before the scouts set out, [[Miryam-sœur-de-Mosheh|Miřyām]], the sister of [[Mosheh|Moshèh]], falls ill: her skin becomes white as snow. [[Mosheh|Moshèh]] cries out to **YHWH**: “***ʾÉl**, heal her, I beg you*” (*Numbers* 12:13). It is the verb that gave Řāfūʾ his name.
 
-Perhaps this man had been ill as a child. The Bible does not say. He is of the tribe of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], and his son [[Palti-fils-de-Rafuʾ|Paltī]] is one of the twelve sent into Kənaʿan (*Numbers* 13:9).
+Perhaps this man had been ill as a child. The Bible does not say. He is of the tribe of [[Binyamin|Binyāmin]], and his son [[Palti-fils-de-Rafuʾ|Paltī]] is one of the twelve sent into [[Kenaʿan|Kənaʿan]] (*Numbers* 13:9).
 
 ## See also
 

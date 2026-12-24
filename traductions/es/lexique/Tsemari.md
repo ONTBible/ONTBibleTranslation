@@ -8,7 +8,7 @@
 - *tse*: una *e* brevísima, casi comida.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tsəmāřī* / צְמָרִי) nombra a ==la gente de una ciudad==. Se piensa en la que los asirios llaman *Ṣimirra* y que las tablillas de Amarna, más antiguas, llaman *Ṣumura*: una ciudad de la costa, al septentrión del Líbano. Se la sitúa en Tell Kazel, en Siria.
 

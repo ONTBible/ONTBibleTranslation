@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Arkhelaos* / Ἀρχέλαος). It is a Greek name: *arkhō*, to command, and *laos*, the people. It means “the one who commands the people”.
 
 ## The son who frightens
 
-[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], who had wanted to kill the child Yéshūaʿ, is dead. So [[Yosef-epoux-de-Miryam|Yōséf]] comes back from Mitsřayim with the child and his mother. On the way, he learns that Arkhelaos “*reigns over Yəhūdāh in place of his father*” (*Matthew* 2:22).
+[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], who had wanted to kill the child [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], is dead. So [[Yosef-epoux-de-Miryam|Yōséf]] comes back from [[Mitsrayim|Mitsřayim]] with the child and his mother. On the way, he learns that Arkhelaos “*reigns over [[Yehudah|Yəhūdāh]] in place of his father*” (*Matthew* 2:22).
 
-Yōséf is afraid to go there. A dream also warns him, and he goes up to Gālīl, to Nātsəřath. Arkhelaos does nothing in this story: it is enough that he reigns for the family to change its route.
+[[Yosef-epoux-de-Miryam|Yōséf]] is afraid to go there. A dream also warns him, and he goes up to [[Galil|Gālīl]], to [[Natsrat|Nātsəřath]]. Arkhelaos does nothing in this story: it is enough that he reigns for the family to change its route.
 
 ## See also
 

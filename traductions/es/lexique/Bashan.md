@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Bāshān* / בָּשָׁן) — el texto lo trata ==casi como un nombre común==: cuarenta y ocho veces de sesenta, dice *ha-Bāshān*, «el Bāshān», con el artículo. La palabra debía de entenderse todavía. Los diccionarios leen en ella ==una tierra llana y fértil==, según una palabra árabe, *bathneh*, la tierra blanda y rica. La relación está propuesta, no demostrada, y la ONT no decide.
 
@@ -17,9 +17,9 @@ Es ==la alta meseta que se extiende al oriente del lago de Kinneret== y del alto
 
 ## El reino de ʿŌg
 
-Cuando llega Yisřāʾél, el Bāshān es el reino de [[ʿŌg]], ==el último de los **řəfāʾīm**== (*Deuteronomio* 3:11), que reina desde [[ʿAshtarot|ʿAshtāřōth]] y [[ʾÈdřèʿī]]. Sesenta ciudades, de altas murallas, en la región de ʾAřgov (*Deuteronomio* 3:4-5). Y el texto da al país el nombre de los que lo habitaban: «*todo aquel Bāshān se llamaba país de los* **řəfāʾīm**» (*Deuteronomio* 3:13). *Génesis* 14:5 ya situaba a unos **řəfāʾīm** en la misma comarca, en [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
+Cuando llega [[Yisraʾel|Yisřāʾél]], el Bāshān es el reino de [[ʿŌg]], ==el último de los **řəfāʾīm**== (*Deuteronomio* 3:11), que reina desde [[ʿAshtarot|ʿAshtāřōth]] y [[ʾÈdřèʿī]]. Sesenta ciudades, de altas murallas, en la región de [[ʾArgov|ʾAřgov]] (*Deuteronomio* 3:4-5). Y el texto da al país el nombre de los que lo habitaban: «*todo aquel Bāshān se llamaba país de los* **řəfāʾīm**» (*Deuteronomio* 3:13). *Génesis* 14:5 ya situaba a unos **řəfāʾīm** en la misma comarca, en [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]].
 
-Tomado el país, Moshèh lo da a la mitad de la tribu de [[Menashsheh|Mənashshèh]] (*Números* 32:33; *Deuteronomio* 3:13). Golan, en el Bāshān, se convierte en una de las ciudades de refugio (*Deuteronomio* 4:43; *Josué* 20:8).
+Tomado el país, [[Mosheh|Moshèh]] lo da a la mitad de la tribu de [[Menashsheh|Mənashshèh]] (*Números* 32:33; *Deuteronomio* 3:13). Golan, en el Bāshān, se convierte en una de las ciudades de refugio (*Deuteronomio* 4:43; *Josué* 20:8).
 
 ## En qué se convierte el nombre en boca de los nəvīʾīm
 
@@ -27,7 +27,7 @@ El Bāshān se convierte en ==una imagen==, y dice siempre lo mismo: ==lo que es
 
 - ==Las encinas==: «*contra todas las encinas del Bāshān*», con los cedros del [[Levanon|Ləvānōn]], cuando **YHWH** abaja todo lo que se eleva (*Isaías* 2:13). De ellas se hacen los remos de las naves de [[Tsoř]] (*Ezequiel* 27:6).
 - ==Los toros==: «*toros numerosos me rodean, los poderosos del Bāshān me cercan*» (*Salmos* 22:13 (22:12)).
-- ==Las vacas==: «*escuchen esta palabra, vacas del Bāshān, que están en la montaña de Shoməřōn, que oprimen a los débiles*» (*Amós* 4:1). El **nāvīʾ** habla a las mujeres ricas de la capital.
+- ==Las vacas==: «*escuchen esta palabra, vacas del Bāshān, que están en la montaña de [[Shomron|Shoməřōn]], que oprimen a los débiles*» (*Amós* 4:1). El **nāvīʾ** habla a las mujeres ricas de la capital.
 
 Y una montaña. «*¡Montaña* de **ʾĔlohīm**, *montaña del Bāshān, montaña de cumbres numerosas, montaña del Bāshān!*» Luego la pregunta: «*¿por qué miran con envidia, montañas de cumbres numerosas, la montaña* que **ʾĔlohīm** *deseó para habitar en ella?*» (*Salmos* 68:16-17 (68:15-16)).
 

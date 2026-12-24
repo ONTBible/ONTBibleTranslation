@@ -7,25 +7,25 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Hădad* / הֲדַד). No se sabe qué significa este nombre. Es también el de un dios adorado en ʾĂřām, y el de dos antiguos **məlākhīm** de ʾĔdōm.
+(*Hădad* / הֲדַד). No se sabe qué significa este nombre. Es también el de un dios adorado en [[ʾAram|ʾĂřām]], y el de dos antiguos **məlākhīm** de [[ʾEdom|ʾĔdōm]].
 
 ## El niño que se escapa
 
-Hădad es de la familia real de ʾĔdōm. Es todavía un niño pequeño cuando el ejército de [[Dawid|Dāwid]] invade su país. [[Yoʾav|Yōʾāv]], el comandante del ejército, se queda allí seis meses y hace matar a los hombres (*1 Reyes* 11:16).
+Hădad es de la familia real de [[ʾEdom|ʾĔdōm]]. Es todavía un niño pequeño cuando el ejército de [[Dawid|Dāwid]] invade su país. [[Yoʾav|Yōʾāv]], el comandante del ejército, se queda allí seis meses y hace matar a los hombres (*1 Reyes* 11:16).
 
-Algunos servidores de su padre se lo llevan. Pasan por Midyān, luego por Pāʾřān, y llegan a Mitsřayim. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] da al niño una casa, pan y una tierra.
+Algunos servidores de su padre se lo llevan. Pasan por [[Midyan|Midyān]], luego por [[Paʾran|Pāʾřān]], y llegan a [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] da al niño una casa, pan y una tierra.
 
 ## «Déjame partir»
 
-Hădad crece allí. Pařʿoh lo quiere mucho y le da por **ʾishshāh** a la hermana de su propia mujer, [[Taḥpenes|Taḥpənés]] (*1 Reyes* 11:19).
+Hădad crece allí. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] lo quiere mucho y le da por **ʾishshāh** a la hermana de su propia mujer, [[Taḥpenes|Taḥpənés]] (*1 Reyes* 11:19).
 
-Un día se entera de que Dāwid ha muerto, y Yōʾāv también. Pide volver a su tierra. Pařʿoh se extraña: «*¿Qué te falta a mi lado?*» «*Nada, pero déjame partir*» (*1 Reyes* 11:22).
+Un día se entera de que [[Dawid|Dāwid]] ha muerto, y [[Yoʾav|Yōʾāv]] también. Pide volver a su tierra. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] se extraña: «*¿Qué te falta a mi lado?*» «*Nada, pero déjame partir*» (*1 Reyes* 11:22).
 
 ## Contra Shəlomoh
 
-Es **YHWH** quien «*hizo levantarse a un adversario*» contra [[Shelomoh|Shəlomoh]], dice el relato: Hădad el ʾĂdomī (*1 Reyes* 11:14). En hebreo, adversario se dice *sātān*. El texto habla del mal que hizo, sin dar detalles (*1 Reyes* 11:25).
+Es **YHWH** quien «*hizo levantarse a un adversario*» contra [[Shelomoh|Shəlomoh]], dice el relato: Hădad el [[ʾEdom|ʾĂdomī]] (*1 Reyes* 11:14). En hebreo, adversario se dice *sātān*. El texto habla del mal que hizo, sin dar detalles (*1 Reyes* 11:25).
 
 ## Ver también
 

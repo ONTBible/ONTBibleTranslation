@@ -9,7 +9,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Məmūkhān* / מְמוּכָן). It is a name from Persia. We do not know what it means.
 
@@ -19,13 +19,13 @@ King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] has seven advisers, who sit close b
 
 ## A quarrel turned into law
 
-He makes the matter bigger. Washtī, he says, has not wronged “*the king alone*”, but all the chiefs and all the peoples (*Esther* 1:16). When the women hear of it, they will despise their husbands. This very day, the wives of the **sāřīm** will answer as she did.
+He makes the matter bigger. [[Washti|Washtī]], he says, has not wronged “*the king alone*”, but all the chiefs and all the peoples (*Esther* 1:16). When the women hear of it, they will despise their husbands. This very day, the wives of the **sāřīm** will answer as she did.
 
-He proposes writing a law that can no longer be changed. Washtī loses her place, and another woman receives it (*Esther* 1:19). Then, he assures them, all the women will respect their husbands.
+He proposes writing a law that can no longer be changed. [[Washti|Washtī]] loses her place, and another woman receives it (*Esther* 1:19). Then, he assures them, all the women will respect their husbands.
 
 ## Letters in every language
 
-The advice pleases the king, who acts “*according to the word of Məmūkhān*” (*Esther* 1:21). Letters go out to the hundred and twenty-seven provinces: let every man command in his own house (*Esther* 1:22). Without knowing it, Məmūkhān has just freed the place where ʾÈstéř will sit.
+The advice pleases the king, who acts “*according to the word of Məmūkhān*” (*Esther* 1:21). Letters go out to the hundred and twenty-seven provinces: let every man command in his own house (*Esther* 1:22). Without knowing it, Məmūkhān has just freed the place where [[ʾEster|ʾÈstéř]] will sit.
 
 ## How we know this
 

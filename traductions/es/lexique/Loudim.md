@@ -7,17 +7,17 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Lūdīm* / לוּדִים) es el primer hijo de [[Mitsrayim|Mitsřayim]]. Como sus hermanos, lleva un nombre en plural: ==no es un hombre, es un pueblo==. Vivía en África, cerca de Egipto. No se sabe exactamente dónde.
+(*Lūdīm* / לוּדִים) es el primer hijo de [[Mitsrayim|Mitsřayim]]. Como sus hermanos, lleva un nombre en plural: ==no es un hombre, es un pueblo==. Vivía en África, cerca de [[Mitsrayim|Mitsřayim]]. No se sabe exactamente dónde.
 
 La tabla de los pueblos conoce también a [[Loud|Lūd]], en singular, un hijo de [[Shem-fils-de-Noaḥ|Shém]]. Ese hace pensar en los lidios de Anatolia. El texto coloca a los dos en dos familias, y no los relaciona.
 
 ## Los que tensan el arco
 
-Se los vuelve a ver una vez, y están armados. *Jeremías* 46:9 describe el ejército de Egipto que se pone en marcha. Ahí están [[Koush|Kūsh]] y [[Put|Pūt]], «*que sostienen el escudo*». Y ahí están «*los Lūdīm, que manejan y tensan el arco*».
+Se los vuelve a ver una vez, y están armados. *Jeremías* 46:9 describe el ejército de [[Mitsrayim|Mitsřayim]] que se pone en marcha. Ahí están [[Koush|Kūsh]] y [[Put|Pūt]], «*que sostienen el escudo*». Y ahí están «*los Lūdīm, que manejan y tensan el arco*».
 
-Cada uno tiene su arma. ==El **nāvīʾ** los miró pasar como se mira un desfile.== Pero la batalla ya está perdida: Egipto será vencido cerca del Éufrates.
+Cada uno tiene su arma. ==El **nāvīʾ** los miró pasar como se mira un desfile.== Pero la batalla ya está perdida: [[Mitsrayim|Mitsřayim]] será vencido cerca del Éufrates.
 
 ## Ver también
 

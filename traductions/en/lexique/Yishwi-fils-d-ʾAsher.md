@@ -7,19 +7,19 @@
 - *sh*: as in “ship”.
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*Yishwī* / יִשְׁוִי). We do not know what this name means. It resembles the verb *shāwāh*, to be equal.
 
 ## A son of ʾĀshéř
 
-Yishwī is the third of the four sons of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] who go down to Mitsřayim. Their sister [[Seraḥ|Sèřaḥ]] is on the journey (*Genesis* 46:17). Just before him comes [[Yishwah|Yishwāh]], whose name differs only by the last letter.
+Yishwī is the third of the four sons of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] who go down to [[Mitsrayim|Mitsřayim]]. Their sister [[Seraḥ|Sèřaḥ]] is on the journey (*Genesis* 46:17). Just before him comes [[Yishwah|Yishwāh]], whose name differs only by the last letter.
 
 ## The one whose clan remains
 
-When the people are counted near the Yařdén, only one of the two brothers still has descendants in the list. “*For Yishwī, the clan of the Yishwī*” (*Numbers* 26:44). Yishwāh is no longer there.
+When the people are counted near the [[Yarden|Yařdén]], only one of the two brothers still has descendants in the list. “*For Yishwī, the clan of the Yishwī*” (*Numbers* 26:44). [[Yishwah|Yishwāh]] is no longer there.
 
-*1 Chronicles* 7:30 gives the four brothers and their sister again, in the same order as *Genesis*. Then the chapter follows the family of Bəřīʿāh and says nothing of Yishwī's. Much later, a son of the **mèlèkh** Shāʾūl is also called Yishwī (*1 Samuel* 14:49).
+*1 Chronicles* 7:30 gives the four brothers and their sister again, in the same order as *Genesis*. Then the chapter follows the family of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]] and says nothing of Yishwī's. Much later, a son of the **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]] is also called [[Yishwi-fils-de-Shaʾul|Yishwī]] (*1 Samuel* 14:49).
 
 ## See also
 

@@ -7,19 +7,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
-(*Ḥămāthī* / הַחֲמָתִי), son ==las gentes de Ḥămāth==. La ciudad existe todavía. Se llama Hama, en Siria, a orillas del río Orontes. Es conocida por sus ruedas gigantes, que suben el agua del río hasta los huertos.
+(*Ḥămāthī* / הַחֲמָתִי), son ==las gentes de [[Ḥamat|Ḥămāth]]==. La ciudad existe todavía. Se llama Hama, en Siria, a orillas del río Orontes. Es conocida por sus ruedas gigantes, que suben el agua del río hasta los huertos.
 
-*Amós* 6:2 la llama «*Ḥămath la grande*». Tenía su rey. Uno de ellos, Toʿī, manda a saludar a Dāwid después de una victoria sobre su enemigo común (*2 Samuel* 8:9-10).
+*Amós* 6:2 la llama «[[Ḥamat|Ḥămath]] *la grande*». Tenía su rey. Uno de ellos, [[Toʿi|Toʿī]], manda a saludar a [[Dawid|Dāwid]] después de una victoria sobre su enemigo común (*2 Samuel* 8:9-10).
 
 ## El extremo del país
 
-En el texto, Ḥămāth sirve sobre todo de punto de referencia. *Ləvōʾ Ḥămāth*, «la entrada de Ḥămāth», es ==el límite del septentrión==. Los hombres enviados a explorar el país llegan hasta allí (*Números* 13:21). La frontera pasa por ahí (*Números* 34:8). Y cuando Shəlomoh celebra la fiesta, vienen «*desde Ləvōʾ Ḥămāth hasta el torrente de Mitsřayim*» (*1 Reyes* 8:65).
+En el texto, [[Ḥamat|Ḥămāth]] sirve sobre todo de punto de referencia. [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]], «la entrada de [[Ḥamat|Ḥămāth]]», es ==el límite del septentrión==. Los hombres enviados a explorar el país llegan hasta allí (*Números* 13:21). La frontera pasa por ahí (*Números* 34:8). Y cuando [[Shelomoh|Shəlomoh]] celebra la fiesta, vienen «*desde [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]] hasta el torrente de [[Mitsrayim|Mitsřayim]]*» (*1 Reyes* 8:65).
 
 ## El ir y venir de los exiliados
 
-Más tarde, Asiria desplaza a los pueblos. Gentes de Ḥămāth son instaladas en Shoməřōn, en lugar de los hijos de Yisřāʾél (*2 Reyes* 17:24). Y *Isaías* 11:11 habla de aquellos que **YHWH** irá a buscar, justamente a Ḥămāth.
+Más tarde, Asiria desplaza a los pueblos. Gentes de [[Ḥamat|Ḥămāth]] son instaladas en [[Shomron|Shoməřōn]], en lugar de los hijos de [[Yisraʾel|Yisřāʾél]] (*2 Reyes* 17:24). Y *Isaías* 11:11 habla de aquellos que **YHWH** irá a buscar, justamente a [[Ḥamat|Ḥămāth]].
 
 ==El mojón del país se ha convertido en un lugar de exilio.== Y en un lugar del que se vuelve.
 

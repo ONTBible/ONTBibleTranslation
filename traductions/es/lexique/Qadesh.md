@@ -7,7 +7,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Qādésh* / קָדֵשׁ), de la misma raíz que *qādōsh* y **qodèsh**: ==lo que está puesto aparte==. Un lugar que no se trataba como los demás. El texto no dice por qué.
 
@@ -15,15 +15,15 @@
 
 En el *Génesis* es sobre todo un punto de referencia. El pozo de [[Hāgāř]] está «*entre [[Qādésh]] y [[Bāřèd]]*» (16:14). [[ʾAvřāhām]] acampa un tiempo «*entre [[Qādésh]] y [[Shūř]]*» (20:1). Y su viejo nombre era [[ʿÉn Mishpāt]], la fuente del juicio (14:7).
 
-Se busca el lugar a unos ochenta kilómetros al mediodía de Bəʾéř Shèvaʿ, allí donde varias fuentes brotan del desierto. Una de ellas se llama todavía ʿAin Qudeis, y conserva el nombre. Otra, ʿAin el-Qudeirat, da mucha más agua. Allí se han sacado a la luz tres fortalezas, construidas una sobre otra en tiempos de los reyes.
+Se busca el lugar a unos ochenta kilómetros al mediodía de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], allí donde varias fuentes brotan del desierto. Una de ellas se llama todavía ʿAin Qudeis, y conserva el nombre. Otra, ʿAin el-Qudeirat, da mucha más agua. Allí se han sacado a la luz tres fortalezas, construidas una sobre otra en tiempos de los reyes.
 
 ## Allí donde uno se detiene
 
 El pueblo salido de [[Mitsřayim]] se queda allí «*muchos días*» (*Deuteronomio* 1:46). Todo se decide allí:
 
 - los exploradores vuelven allí, con los frutos del país y el miedo en el cuerpo (*Números* 13:26);
-- Miřyām muere allí, y allí la entierran (*Números* 20:1);
-- [[Mosheh|Moshèh]] y ʾAhăřon pierden allí la entrada en el país, porque no han «*puesto aparte*» a **YHWH** delante del pueblo (*Números* 20:12).
+- [[Miryam-sœur-de-Mosheh|Miřyām]] muere allí, y allí la entierran (*Números* 20:1);
+- [[Mosheh|Moshèh]] y [[ʾAharon|ʾAhăřon]] pierden allí la entrada en el país, porque no han «*puesto aparte*» a **YHWH** delante del pueblo (*Números* 20:12).
 
 Este último versículo juega con el nombre. El verbo es *qādash*, la raíz de [[Qādésh]], y el versículo 13 lo retoma: «*se mostró puesto aparte en medio de ellos*». ==El lugar dice lo que pasó en él.==
 

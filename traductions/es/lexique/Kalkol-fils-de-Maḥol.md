@@ -4,15 +4,15 @@
 
 *kal-KOL* — el acento va en *KOL*.
 
-## El shém
+## El **Shém**
 
 (*Kalkol* / כַּלְכֹּל). El nombre viene quizá del verbo *kilkél*, alimentar, mantener a alguien.
 
 ## Una medida de la sabiduría
 
-¿Cómo decir hasta qué punto es sabio [[Shelomoh|Shəlomoh]]? El texto lo compara con cuatro hombres: ʾÉthān, Hémān, Kalkol y Dařdaʿ. Era «*más sabio que todos los hombres*», más sabio incluso que esos (*1 Reyes* 5:11 (4:31)). Su fama debía de ser, pues, grande. Ninguna de las palabras de ellos dos, Kalkol y [[Dardaʿ|Dařdaʿ]], se ha conservado.
+¿Cómo decir hasta qué punto es sabio [[Shelomoh|Shəlomoh]]? El texto lo compara con cuatro hombres: [[ʾEtan-l-ʾEzraḥi|ʾÉthān]], [[Heman-fils-de-Maḥol|Hémān]], Kalkol y [[Dardaʿ|Dařdaʿ]]. Era «*más sabio que todos los hombres*», más sabio incluso que esos (*1 Reyes* 5:11 (4:31)). Su fama debía de ser, pues, grande. Ninguna de las palabras de ellos dos, Kalkol y [[Dardaʿ|Dařdaʿ]], se ha conservado.
 
-Un [[Kalkol-fils-de-Zeraḥ|Kalkol]] es también hijo de Zèřaḥ, en la tribu de Yəhūdāh (*1 Crónicas* 2:6). El mismo hombre, quizá.
+Un [[Kalkol-fils-de-Zeraḥ|Kalkol]] es también hijo de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:6). El mismo hombre, quizá.
 
 ## Ver también
 

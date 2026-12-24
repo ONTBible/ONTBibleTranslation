@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉzèř* / עֵזֶר) means “help”, “aid”.
 
 ## The ascent to the weapons
 
-ʿÉzèř is the **sař**, the ruler, of Mitspāh. He repairs a second section of the wall, “*opposite the ascent to the weapons, at the corner*” (*Nehemiah* 3:19). So there was an armory there, and a sloping path to go up to it. Mitspāh sends many people to the work: inhabitants of the town (*Nehemiah* 3:7), ʿÉzèř, and [[Shallun|Shallūn]], who commands the district around it (*Nehemiah* 3:15).
+ʿÉzèř is the **sař**, the ruler, of [[Mitspah|Mitspāh]]. He repairs a second section of the wall, “*opposite the ascent to the weapons, at the corner*” (*Nehemiah* 3:19). So there was an armory there, and a sloping path to go up to it. [[Mitspah|Mitspāh]] sends many people to the work: inhabitants of the town (*Nehemiah* 3:7), ʿÉzèř, and [[Shallun|Shallūn]], who commands the district around it (*Nehemiah* 3:15).
 
 ## See also
 

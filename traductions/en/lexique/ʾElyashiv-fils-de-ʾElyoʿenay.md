@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב). The name means “God restores”, he puts back in place what was lost.
 
 ## In a family without a throne
 
-ʾÈlyāshīv is the second of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chronicles* 3:24). His ancestors reigned in Yəřūshālayim until the captivity. He is born under the kings of Persia. The name was well liked at that time. Another [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] is then the high **kohén**, the first of those who serve in the sanctuary. It is he who begins to rebuild the wall, at the Sheep Gate (*Nehemiah* 3:1).
+ʾÈlyāshīv is the second of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Chronicles* 3:24). His ancestors reigned in [[Yerushalayim|Yəřūshālayim]] until the captivity. He is born under the kings of Persia. The name was well liked at that time. Another [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] is then the high **kohén**, the first of those who serve in the sanctuary. It is he who begins to rebuild the wall, at the Sheep Gate (*Nehemiah* 3:1).
 
 ## See also
 

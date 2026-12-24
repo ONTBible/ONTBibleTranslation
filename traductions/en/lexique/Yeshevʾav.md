@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yèshèvʾāv* / יֶשֶׁבְאָב): the meaning is not certain. At the end, we recognize *ʾāv*, the father.
 
 ## The fourteenth turn
 
-The **kohănīm** descend from the two sons of ʾAhăřon who had children, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] and [[ʾItamar|ʾĪthāmāř]]. The first has sixteen families, the second eight (*1 Chronicles* 24:4). The lot mixes everything. Yèshèvʾāv receives the fourteenth division (*1 Chronicles* 24:13), and the list does not say which side he comes from. No one else bears his name in the Bible, and it appears there only this once.
+The **kohănīm** descend from the two sons of [[ʾAharon|ʾAhăřon]] who had children, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] and [[ʾItamar|ʾĪthāmāř]]. The first has sixteen families, the second eight (*1 Chronicles* 24:4). The lot mixes everything. Yèshèvʾāv receives the fourteenth division (*1 Chronicles* 24:13), and the list does not say which side he comes from. No one else bears his name in the Bible, and it appears there only this once.
 
 ## How we know this
 

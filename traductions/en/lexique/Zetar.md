@@ -7,13 +7,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zéthař* / זֵתַר). It is a name from Persia. We do not know what it means.
 
 ## Next to last
 
-Zéthař is the sixth of the seven men who personally serve king [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], in Shūshan. With them, he is sent to queen Washtī on the last day of the banquet (*Esther* 1:10).
+Zéthař is the sixth of the seven men who personally serve king [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], in [[Shushan|Shūshan]]. With them, he is sent to queen [[Washti|Washtī]] on the last day of the banquet (*Esther* 1:10).
 
 At that moment, the queen has guests of her own: she has invited the women. So the seven servants walk into another feast, with an order from the king. Zéthař and his companions have no words in the story.
 

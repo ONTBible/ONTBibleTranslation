@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
 
 ## The same verb, without Yāh
 
-Shəmaʿyāh is named in order to introduce his son [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], a Léwī of Yəřūshālayim after the return from Bāvèl (*1 Chronicles* 9:16). *Nehemiah* 11:17 calls him Shammūaʿ. The two names come from the verb *shāmaʿ*, to hear. One says who has heard, the other does not.
+Shəmaʿyāh is named in order to introduce his son [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], a [[Lewi|Léwī]] of [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 9:16). *Nehemiah* 11:17 calls him Shammūaʿ. The two names come from the verb *shāmaʿ*, to hear. One says who has heard, the other does not.
 
-The same difference is seen in his son: ʿOvadyāh in one list, ʿAvdāʾ in the other. So father and son both have a long name and a short name.
+The same difference is seen in his son: [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] in one list, [[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]] in the other. So father and son both have a long name and a short name.
 
 ## See also
 

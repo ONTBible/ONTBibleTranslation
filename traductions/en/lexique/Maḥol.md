@@ -6,7 +6,7 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Māḥōl* / מָחוֹל). The name means “dance”, dancing in a ring.
 
@@ -14,7 +14,7 @@
 
 The wisdom of [[Shelomoh|Shəlomoh]] was greater than that of four famous men. The text calls them “*sons of Māḥōl*” (*1 Kings* 5:11 (4:31)). Does it mean all four, or only the last two, [[Kalkol-fils-de-Maḥol|Kalkol]] and [[Dardaʿ|Dařdaʿ]]? The sentence allows both.
 
-*1 Chronicles* 2:6 gives almost the same names to sons of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. So it is sometimes supposed that Māḥōl belonged to that family, between Zèřaḥ and them. No verse says so.
+*1 Chronicles* 2:6 gives almost the same names to sons of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. So it is sometimes supposed that Māḥōl belonged to that family, between [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] and them. No verse says so.
 
 ## See also
 

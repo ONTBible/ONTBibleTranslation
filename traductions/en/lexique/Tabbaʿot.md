@@ -8,13 +8,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *bb*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tabbāʿōth* / טַבָּעוֹת) means “rings”. It is the word used for the four gold rings of the sacred chest, in the desert (*Exodus* 25:12).
 
 ## A family in the service of the temple
 
-The sons of Tabbāʿōth are *nəthīnīm*, “given ones”: families attached to the temple to help the Ləwiyyim. They come back from Bāvèl with the first convoy. That of Tabbāʿōth is the third, just behind that of [[Ḥasufaʾ|Ḥăsūfāʾ]] (*Ezra* 2:43; *Nehemiah* 7:46). Later, an order of the king of Pāřas exempts these servants from all taxes, like the **kohănīm** (*Ezra* 7:24).
+The sons of Tabbāʿōth are [[Netinim|nəthīnīm]], “given ones”: families attached to the temple to help the [[Lewi|Ləwiyyim]]. They come back from [[Bavel|Bāvèl]] with the first convoy. That of Tabbāʿōth is the third, just behind that of [[Ḥasufaʾ|Ḥăsūfāʾ]] (*Ezra* 2:43; *Nehemiah* 7:46). Later, an order of the king of [[Paras|Pāřas]] exempts these servants from all taxes, like the **kohănīm** (*Ezra* 7:24).
 
 ## How we know this
 

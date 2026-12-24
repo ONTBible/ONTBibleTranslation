@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥī* / אֲחִי). Se puede entender «mi hermano». Quizá sea también la forma corta de un nombre que significa «hermano de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## ¿Un nombre o una palabra corriente?
 
-El versículo dice: «*Los hijos de Shāmèř: ʾĂḥī, Řohgāh, Ḥubbāh y ʾĂřām*» (*1 Crónicas* 7:34). En hebreo, la primera de estas palabras se escribe como «mi hermano» o «el hermano de». Por eso algunos se preguntan si de verdad es un nombre.
+El versículo dice: «*Los hijos de [[Shomer-fils-de-Ḥever|Shāmèř]]: ʾĂḥī, [[Rohgah|Řohgāh]], [[Ḥubbah|Ḥubbāh]] y [[ʾAram-fils-de-Shomer|ʾĂřām]]*» (*1 Crónicas* 7:34). En hebreo, la primera de estas palabras se escribe como «mi hermano» o «el hermano de». Por eso algunos se preguntan si de verdad es un nombre.
 
-La tradición lo lee como el del primer hijo de [[Shomer-fils-de-Ḥever|Shōméř]], en la tribu de ʾĀshéř. Un [[ʾAḥi-fils-de-ʿAvdiʾel|otro ʾĂḥī]] dirige familias de Gād (*1 Crónicas* 5:15).
+La tradición lo lee como el del primer hijo de [[Shomer-fils-de-Ḥever|Shōméř]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Un [[ʾAḥi-fils-de-ʿAvdiʾel|otro ʾĂḥī]] dirige familias de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 5:15).
 
 ## Ver también
 

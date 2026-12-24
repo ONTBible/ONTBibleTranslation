@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל). El nombre significa «mi padre es fuerza».
 
@@ -16,7 +16,7 @@
 
 ʾĂvīḥayil ya ha muerto cuando empieza la historia, y su mujer también. Su hija [[ʾEster|ʾÈstéř]] es huérfana. Su primo [[Mordekhai|Mořdŏkhay]] la ha tomado en su casa como hija (*Ester* 2:7).
 
-Sin embargo, se nombra a ʾĂvīḥayil en dos momentos importantes. El día en que ʾÈstéř entra donde el rey, ella es «*hija de ʾĂvīḥayil*» (*Ester* 2:15). Y cuando, ya **malkāh**, escribe a su pueblo para fijar la fiesta de Fūřīm, lo sigue siendo (*Ester* 9:29). ==La reina de Persia lleva el nombre de su padre.==
+Sin embargo, se nombra a ʾĂvīḥayil en dos momentos importantes. El día en que [[ʾEster|ʾÈstéř]] entra donde el rey, ella es «*hija de ʾĂvīḥayil*» (*Ester* 2:15). Y cuando, ya **malkāh**, escribe a su pueblo para fijar la fiesta de Fūřīm, lo sigue siendo (*Ester* 9:29). ==La reina de Persia lleva el nombre de su padre.==
 
 ## Ver también
 

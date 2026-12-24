@@ -9,13 +9,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yəqamʿām* / יְקַמְעָם): the meaning is not certain. We recognize *qūm*, to rise, and *ʿam*, the people: perhaps “the people will rise”.
 
 ## Fourth of four
 
-Yəqamʿām closes the same list twice, the list of the sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chronicles* 23:19 and 24:23). [[Yeriyyahu|Yəřiyyāhū]] opens it. They are Ləwiyyim whom [[Dawid|Dāwid]] enrolls, at the end of his life, for the service of the house of **YHWH**. Being the fourth matters little: when lots are drawn, “*the chief is on equal footing with his youngest brother*” (*1 Chronicles* 24:31). No one else bears his name in the Bible.
+Yəqamʿām closes the same list twice, the list of the sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chronicles* 23:19 and 24:23). [[Yeriyyahu|Yəřiyyāhū]] opens it. They are [[Lewi|Ləwiyyim]] whom [[Dawid|Dāwid]] enrolls, at the end of his life, for the service of the house of **YHWH**. Being the fourth matters little: when lots are drawn, “*the chief is on equal footing with his youngest brother*” (*1 Chronicles* 24:31). No one else bears his name in the Bible.
 
 ## See also
 

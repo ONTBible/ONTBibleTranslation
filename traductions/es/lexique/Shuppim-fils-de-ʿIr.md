@@ -9,17 +9,17 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *pp*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shuppim* / שֻׁפִּם). No se sabe qué significa este nombre.
 
 ## Siempre con Ḥuppim
 
-Nunca se lee a este Shuppim sin su hermano [[Ḥuppim-fils-de-ʿIr|Ḥuppim]]. Primero son los hijos de [[ʿIr-pere-de-Shuppim|ʿĪř]] (*1 Crónicas* 7:12). Luego aparecen en el matrimonio de Mākhīř, una de cuyas esposas parece venir de su familia (*1 Crónicas* 7:15).
+Nunca se lee a este Shuppim sin su hermano [[Ḥuppim-fils-de-ʿIr|Ḥuppim]]. Primero son los hijos de [[ʿIr-pere-de-Shuppim|ʿĪř]] (*1 Crónicas* 7:12). Luego aparecen en el matrimonio de [[Makhir-fils-de-Menashsheh|Mākhīř]], una de cuyas esposas parece venir de su familia (*1 Crónicas* 7:15).
 
-El libro de los *Números* da a Binyāmin dos hijos de nombres parecidos, Shəfūfām y Ḥūfām (*Números* 26:39). Son quizá las mismas familias.
+El libro de los *Números* da a [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] dos hijos de nombres parecidos, [[Muppim|Shəfūfām]] y [[Ḥuppim-fils-de-Binyamin|Ḥūfām]] (*Números* 26:39). Son quizá las mismas familias.
 
-[[Shuppim-le-portier|Otro Shuppim]] guarda una puerta a occidente, en tiempos de Dāwid (*1 Crónicas* 26:16).
+[[Shuppim-le-portier|Otro Shuppim]] guarda una puerta a occidente, en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 26:16).
 
 ## Ver también
 

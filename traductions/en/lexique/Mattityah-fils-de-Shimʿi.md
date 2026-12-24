@@ -8,7 +8,7 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας). A Hebrew name in the Greek fashion: “gift of Yāh”. Yāh is a short form of **YHWH**.
 

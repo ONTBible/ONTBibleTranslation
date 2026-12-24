@@ -8,7 +8,7 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) means “**ʾÉl** has heard”.
 
@@ -16,13 +16,13 @@
 
 ʾĔlīshāmāʿ is the scribe of the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: he keeps the kingdom's writings. The **sāřīm**, the high officials, meet in his room, in the palace.
 
-It is there that people come to tell them that [[Barukh|Bāřūkh]] is reading in public a scroll by [[Yirmeyahu|Yiřməyāhū]]. He is sent for, he reads, and they are all afraid. They advise him to hide with Yiřməyāhū, and to let no one know where (*Jeremiah* 36:19).
+It is there that people come to tell them that [[Barukh|Bāřūkh]] is reading in public a scroll by [[Yirmeyahu|Yiřməyāhū]]. He is sent for, he reads, and they are all afraid. They advise him to hide with [[Yirmeyahu|Yiřməyāhū]], and to let no one know where (*Jeremiah* 36:19).
 
 ## The scroll put aside
 
 Before going to speak to the **mèlèkh**, they leave the scroll with ʾĔlīshāmāʿ. They tell what is in it, but they do not bring the object (*Jeremiah* 36:20). Did they want to protect it? The text does not say.
 
-Yəhōyāqīm sends for it. [[Yehudi|Yəhūdī]] takes it from ʾĔlīshāmāʿ's room and reads it in front of him. It ends up in the brazier. ʾĔlīshāmāʿ's name is not among those who begged the **mèlèkh** to stop.
+[[Yehoyaqim|Yəhōyāqīm]] sends for it. [[Yehudi|Yəhūdī]] takes it from ʾĔlīshāmāʿ's room and reads it in front of him. It ends up in the brazier. ʾĔlīshāmāʿ's name is not among those who begged the **mèlèkh** to stop.
 
 ## The same name
 

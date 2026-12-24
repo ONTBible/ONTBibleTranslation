@@ -6,7 +6,7 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʿĂdīnō* / עֲדִינוֹ). No se sabe qué significa este nombre, ni siquiera si es un nombre.
 

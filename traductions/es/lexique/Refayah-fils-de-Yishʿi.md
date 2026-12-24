@@ -8,15 +8,15 @@
 - *ře*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řəfāyāh* / רְפָיָה). El nombre significa «Yāh ha curado». *Yāh* es una forma corta de **YHWH**, y *řāfāʾ* significa curar.
 
-## Instalados «hasta este día»
+## Instalados «hasta el día de hoy»
 
 Řəfāyāh es el tercero de los cuatro hermanos que mandan a quinientos hombres de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:42).
 
-No hacen una simple incursión. Después de derrotar a la gente de ʿĂmāléq, se quedan: «*habitaron allí hasta este día*» (*1 Crónicas* 4:43). «Este día» es aquel en que se escribieron estas líneas. Unas familias de Shimʿōn vivían, pues, todavía en la montaña de Séʿīř.
+No hacen una simple incursión. Después de derrotar a la gente de [[ʿAmaleq|ʿĂmāléq]], se quedan: «*habitaron allí hasta el día de hoy*» (*1 Crónicas* 4:43). «El día de hoy» es aquel en que se escribieron estas líneas. Unas familias de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] vivían, pues, todavía en la montaña de [[Seʿir|Séʿīř]].
 
 ## Ver también
 

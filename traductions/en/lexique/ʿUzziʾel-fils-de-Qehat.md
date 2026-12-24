@@ -9,7 +9,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל). The name means “My strength is **ʾÉl**”.
 
@@ -17,21 +17,21 @@
 
 ʿUzzīʾél is the last of the four sons of [[Qehat|Qəhāth]], and the uncle of [[ʾAharon|ʾAhăřon]].
 
-In the desert, a calamity strikes the house of ʾAhăřon. Two of his sons bring before **YHWH** a fire that he had not asked for. A fire comes out and kills them. The bodies have to be taken away, and their father must not leave the tent.
+In the desert, a calamity strikes the house of [[ʾAharon|ʾAhăřon]]. Two of his sons bring before **YHWH** a fire that he had not asked for. A fire comes out and kills them. The bodies have to be taken away, and their father must not leave the tent.
 
-Moshèh then calls [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] and ʾÈltsāfān, “*sons of ʿUzzīʾél, uncle of ʾAhăřon*” (*Leviticus* 10:4). The two cousins come near and carry the dead out of the camp, in their tunics.
+[[Mosheh|Moshèh]] then calls [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]] and [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]], “*sons of ʿUzzīʾél, uncle of [[ʾAharon|ʾAhăřon]]*” (*Leviticus* 10:4). The two cousins come near and carry the dead out of the camp, in their tunics.
 
 ## The youngest branch at the head of the others
 
-The descendants of the four brothers form a single group, that of Qəhāth. They camp south of the tent of **YHWH**. At each departure, they carry the ark, the table and the lampstand.
+The descendants of the four brothers form a single group, that of [[Qehat|Qəhāth]]. They camp south of the tent of **YHWH**. At each departure, they carry the ark, the table and the lampstand.
 
-You would expect a son of the eldest at their head. Yet it is [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], “*son of ʿUzzīʾél*” (*Numbers* 3:30), who commands them. He is the same man as ʾÈltsāfān: his name is written in two ways. The text does not explain this choice.
+You would expect a son of the eldest at their head. Yet it is [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], “*son of ʿUzzīʾél*” (*Numbers* 3:30), who commands them. He is the same man as [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]]: his name is written in two ways. The text does not explain this choice.
 
 ## A hundred and twelve men for the ark
 
-In the time of Dāwid, the family still exists. When the ark of **YHWH** goes up to Yəřūshālayim, it sends [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv]], its **sař**, its leader, with a hundred and twelve men (*1 Chronicles* 15:10). The people of ʾĔlītsāfān are counted separately: there are two hundred of them.
+In the time of [[Dawid|Dāwid]], the family still exists. When the ark of **YHWH** goes up to [[Yerushalayim|Yəřūshālayim]], it sends [[ʿAmminadav-chef-des-fils-de-ʿUzziʾel|ʿAmmīnādāv]], its **sař**, its leader, with a hundred and twelve men (*1 Chronicles* 15:10). The people of [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] are counted separately: there are two hundred of them.
 
-Then Dāwid divides up the work for the house that his son is going to build. Two leaders are written down for ʿUzzīʾél: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], the first, and Yishshiyyāh, the second (*1 Chronicles* 23:20).
+Then [[Dawid|Dāwid]] divides up the work for the house that his son is going to build. Two leaders are written down for ʿUzzīʾél: [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]], the first, and [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]], the second (*1 Chronicles* 23:20).
 
 ## See also
 

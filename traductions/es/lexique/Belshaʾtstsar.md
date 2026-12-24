@@ -11,23 +11,23 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Bélshaʾtstsař* / בֵּלְשַׁאצַּר) es un nombre de Bāvèl. Significa «Bél, protege al rey». Bél es un dios de Bāvèl.
+(*Bélshaʾtstsař* / בֵּלְשַׁאצַּר) es un nombre de [[Bavel|Bāvèl]]. Significa «[[Merodakh|Bél]], protege al rey». [[Merodakh|Bél]] es un dios de [[Bavel|Bāvèl]].
 
 ## Las copas del templo
 
-Bélshaʾtstsař es **mèlèkh**, rey, en Bāvèl. Da un gran banquete a mil de sus grandes, y bebe vino delante de ellos. El vino le da una idea: que traigan las copas de oro y de plata tomadas en otro tiempo de la casa de Dios, en Yəřūshālayim. Es [[Nevukhadnettsar|Nəvūkhadnètstsař]] quien se las había llevado. El rey, sus mujeres y sus grandes beben en ellas. Cantan a sus dioses de oro, de plata, de bronce, de hierro, de madera y de piedra (*Daniel* 5:1-4).
+Bélshaʾtstsař es **mèlèkh**, rey, en [[Bavel|Bāvèl]]. Da un gran banquete a mil de sus grandes, y bebe vino delante de ellos. El vino le da una idea: que traigan las copas de oro y de plata tomadas en otro tiempo de la casa de Dios, en [[Yerushalayim|Yəřūshālayim]]. Es [[Nevukhadnettsar|Nəvūkhadnètstsař]] quien se las había llevado. El rey, sus mujeres y sus grandes beben en ellas. Cantan a sus dioses de oro, de plata, de bronce, de hierro, de madera y de piedra (*Daniel* 5:1-4).
 
 ## La mano en la pared
 
 Aparecen entonces los dedos de una mano de hombre, y escriben en el yeso de la pared, frente a la lámpara. El rey palidece. Sus rodillas chocan una contra otra. Ninguno de sus sabios sabe leer las palabras.
 
-Hacen venir a [[Daniyyeʾl|Dāniyyéʾl]]. Él lee: contado, pesado, dividido. Los días del reinado están contados. El rey ha sido pesado en la balanza, y es demasiado ligero. Su reino está dividido (*Daniel* 5:25-28). Bélshaʾtstsař cumple su promesa: viste a Dāniyyéʾl de púrpura y le pone un collar de oro. ==Lo matan esa misma noche== (*Daniel* 5:29-30).
+Hacen venir a [[Daniyyeʾl|Dāniyyéʾl]]. Él lee: contado, pesado, dividido. Los días del reinado están contados. El rey ha sido pesado en la balanza, y es demasiado ligero. Su reino está dividido (*Daniel* 5:25-28). Bélshaʾtstsař cumple su promesa: viste a [[Daniyyeʾl|Dāniyyéʾl]] de púrpura y le pone un collar de oro. ==Lo matan esa misma noche== (*Daniel* 5:29-30).
 
 ## ¿De quién es hijo?
 
-El libro lo llama hijo de Nəvūkhadnètstsař (*Daniel* 5:22). Las tablillas de Bāvèl lo dicen hijo de otro rey, Nabonido. Lo conocen como príncipe, y no como rey.
+El libro lo llama hijo de [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Daniel* 5:22). Las tablillas de [[Bavel|Bāvèl]] lo dicen hijo de otro rey, Nabonido. Lo conocen como príncipe, y no como rey.
 
 ## Ver también
 

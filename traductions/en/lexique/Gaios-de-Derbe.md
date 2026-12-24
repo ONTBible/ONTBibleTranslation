@@ -7,15 +7,15 @@
 - *g*: always hard, as in “garden”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Gaios* / Γάϊος) is a Latin name, Gaius, written the Greek way. We do not know what it means.
 
 ## The traveler from Derbē
 
-Derbē is a small town in Lukaonia, inland. Shāʾūl taught there and made many disciples (*Acts of the Apostles* 14:21). Gaios comes from there. He is one of the seven men who go with Shāʾūl toward Yəřūshālayim (*Acts of the Apostles* 20:4). The text names him just before [[Timoteos|Timotheos]], who is from the same region.
+[[Derbe|Derbē]] is a small town in [[Lukaonia]], inland. [[Shaʾul-de-Tarsos|Shāʾūl]] taught there and made many disciples (*Acts of the Apostles* 14:21). Gaios comes from there. He is one of the seven men who go with [[Shaʾul-de-Tarsos|Shāʾūl]] toward [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 20:4). The text names him just before [[Timoteos|Timotheos]], who is from the same region.
 
-The seven go on ahead and wait in Trōas, a port on the coast (*Acts of the Apostles* 20:5). After that, nothing more is read about this Gaios. [[Gaios-de-Makedonia|The one]] whom the crowd seized in Efesos came from Makedonia.
+The seven go on ahead and wait in [[Troas|Trōas]], a port on the coast (*Acts of the Apostles* 20:5). After that, nothing more is read about this Gaios. [[Gaios-de-Makedonia|The one]] whom the crowd seized in [[Efesos]] came from [[Makedonia]].
 
 ## The same name
 

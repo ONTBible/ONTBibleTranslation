@@ -9,15 +9,15 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallum* / שַׁלֻּם). The name has the same root as **shālōm**, the state of one who lacks nothing. Its exact meaning is not certain.
 
 ## A gatekeeper's name
 
-The gatekeepers guard the entrances of the sanctuary. Shallum is the first of the three whom the inquiry of ʿÈzřāʾ finds married to foreign women, with [[Telem|Tèlèm]] and [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Ezra* 10:24).
+The gatekeepers guard the entrances of the sanctuary. Shallum is the first of the three whom the inquiry of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] finds married to foreign women, with [[Telem|Tèlèm]] and [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Ezra* 10:24).
 
-The name comes back often in this trade. A family of gatekeepers is called this at the first return from Bāvèl (*Ezra* 2:42), and the leader of the gatekeepers of Yəřūshālayim is also a [[Shallum-fils-de-Qoreʾ|Shallum]] (*1 Chronicles* 9:17). He may be the same man.
+The name comes back often in this trade. A family of gatekeepers is called this at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:42), and the leader of the gatekeepers of [[Yerushalayim|Yəřūshālayim]] is also a [[Shallum-fils-de-Qoreʾ|Shallum]] (*1 Chronicles* 9:17). He may be the same man.
 
 ## The same name
 

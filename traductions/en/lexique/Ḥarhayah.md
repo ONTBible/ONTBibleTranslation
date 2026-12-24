@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
 (*Ḥařhăyāh* / חַרְהֲיָה) ends with Yāh, a short form of **YHWH**. We do not know what the beginning means.
 
 ## A family of goldsmiths
 
-Ḥařhăyāh is the father of [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], who repairs a part of the wall of Yəřūshālayim. Right after their two names comes a word in the plural: “*goldsmiths*” (*Nehemiah* 3:8). So the father perhaps worked gold and silver, like his son. The trade often passed from one to the other. This name is read only once in the Bible.
+Ḥařhăyāh is the father of [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], who repairs a part of the wall of [[Yerushalayim|Yəřūshālayim]]. Right after their two names comes a word in the plural: “*goldsmiths*” (*Nehemiah* 3:8). So the father perhaps worked gold and silver, like his son. The trade often passed from one to the other. This name is read only once in the Bible.
 
 ## See also
 

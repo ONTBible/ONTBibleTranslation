@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Məshullām* / מְשֻׁלָּם). No se sabe con exactitud qué significa este nombre. Es muy frecuente después de la vuelta de Bāvèl.
+(*Məshullām* / מְשֻׁלָּם). No se sabe con exactitud qué significa este nombre. Es muy frecuente después de la vuelta de [[Bavel|Bāvèl]].
 
 ## El primero en ser nombrado
 
-Məshullām va a la cabeza de los hijos de [[Zerubbavel|Zəřubbāvèl]] (*1 Crónicas* 3:19). Por lo general, ese lugar es el del primogénito. El versículo no lo dice, y no le da ningún hijo. La continuación de la lista pasa por su hermano [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. Su padre dirigió Yəhūdāh para el rey de Persia, pero no reinó. Məshullām, descendiente de reyes, no es pues hijo de rey.
+Məshullām va a la cabeza de los hijos de [[Zerubbavel|Zəřubbāvèl]] (*1 Crónicas* 3:19). Por lo general, ese lugar es el del primogénito. El versículo no lo dice, y no le da ningún hijo. La continuación de la lista pasa por su hermano [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. Su padre dirigió [[Yehudah|Yəhūdāh]] para el rey de Persia, pero no reinó. Məshullām, descendiente de reyes, no es pues hijo de rey.
 
 ## Ver también
 

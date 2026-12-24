@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿĀzèř* / עָזֶר) is linked to *ʿézèř*, help.
 
@@ -15,7 +15,7 @@
 
 The book lists those who stand in the house of God, at the end of the celebration of the wall. ʿĀzèř is the very last (*Nehemiah* 12:42). Right after his name, the story starts up again: “*and the singers made themselves heard*”.
 
-A man with a very similar name, ʿÉzèř son of Yéshūaʿ, had repaired a section of the same wall (*Nehemiah* 3:19). We cannot know whether the workman and the man of the celebration are one person.
+A man with a very similar name, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]] son of [[Yeshuaʿ-pere-de-ʿEzer|Yéshūaʿ]], had repaired a section of the same wall (*Nehemiah* 3:19). We cannot know whether the workman and the man of the celebration are one person.
 
 ## How we know this
 

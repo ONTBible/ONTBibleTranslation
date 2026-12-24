@@ -8,15 +8,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
 
 ## Who are the Shīlōnī?
 
-Among the inhabitants of Yəřūshālayim, after the return from Bāvèl, we find “*of the Shīlōnī, ʿĂsāyāh, the firstborn, and his sons*” (*1 Chronicles* 9:5).
+Among the inhabitants of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]], we find “*of the [[Shiloh|Shīlōnī]], ʿĂsāyāh, the firstborn, and his sons*” (*1 Chronicles* 9:5).
 
-Usually, a Shīlōnī is a man from the town of Shiloh. But the names around this one are those of families of Yəhūdāh. So these are perhaps the descendants of Shélāh, a son of Yəhūdāh. In Hebrew, the two words look alike. *Nehemiah* 11:5 names in the same place a certain Maʿăséyāh, perhaps the same man.
+Usually, a [[Shiloh|Shīlōnī]] is a man from the town of [[Shiloh]]. But the names around this one are those of families of [[Yehudah|Yəhūdāh]]. So these are perhaps the descendants of [[Shelah|Shélāh]], a son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. In Hebrew, the two words look alike. *Nehemiah* 11:5 names in the same place a certain [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], perhaps the same man.
 
 ## The same name
 

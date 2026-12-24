@@ -6,21 +6,21 @@
 
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Talmōn* / טַלְמוֹן). No se sabe qué significa este nombre. En la Biblia, solo lo llevan porteros.
 
 ## Guardar una puerta
 
-Talmōn es uno de los cuatro porteros nombrados en Yəřūshālayim después de la vuelta de Bāvèl (*1 Crónicas* 9:17). Sus puestos están en los cuatro lados: oriente, occidente, septentrión y mediodía (*1 Crónicas* 9:24). De noche, unos porteros se quedan alrededor de la casa de Dios. Tienen a su cargo la llave, mañana tras mañana (*1 Crónicas* 9:27).
+Talmōn es uno de los cuatro porteros nombrados en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]] (*1 Crónicas* 9:17). Sus puestos están en los cuatro lados: oriente, occidente, septentrión y mediodía (*1 Crónicas* 9:24). De noche, unos porteros se quedan alrededor de la casa de Dios. Tienen a su cargo la llave, mañana tras mañana (*1 Crónicas* 9:27).
 
 En *Nehemías* 11:19, solo le queda un compañero nombrado, [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]. Con sus hermanos, son 172 los que velan en las puertas. Los dos nombres se encuentran también en el equipo que guarda los almacenes (*Nehemías* 12:25).
 
 ## Un grupo en el camino
 
-«*Los hijos de Talmōn*» habían hecho el viaje desde Bāvèl con las otras familias de porteros (*Esdras* 2:42 y *Nehemías* 7:45). El número de ellos no se da: se contó a las seis familias juntas.
+«*Los hijos de Talmōn*» habían hecho el viaje desde [[Bavel|Bāvèl]] con las otras familias de porteros (*Esdras* 2:42 y *Nehemías* 7:45). El número de ellos no se da: se contó a las seis familias juntas.
 
-Talmōn es, pues, ante todo el nombre de una familia. El portero de Yəřūshālayim lleva ese nombre, quizá porque es su jefe.
+Talmōn es, pues, ante todo el nombre de una familia. El portero de [[Yerushalayim|Yəřūshālayim]] lleva ese nombre, quizá porque es su jefe.
 
 ## Cómo lo sabemos
 

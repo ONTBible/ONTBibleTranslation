@@ -9,19 +9,19 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *gg*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥaggīth* / חַגִּית). The name means “the one of the feast”. It comes from the word *ḥag*, the feast. She was perhaps born on a feast day, but the text does not tell of it.
 
 ## Mother of the fourth son
 
-Ḥaggīth is one of the wives that [[Dawid|Dāwid]] had at Ḥèvřōn. She gives birth to his fourth son, [[ʾAdoniyyah|ʾĂdoniyyāhū]] (*2 Samuel* 3:4). Where she comes from and who her father is, we do not know.
+Ḥaggīth is one of the wives that [[Dawid|Dāwid]] had at [[Ḥevron|Ḥèvřōn]]. She gives birth to his fourth son, [[ʾAdoniyyah|ʾĂdoniyyāhū]] (*2 Samuel* 3:4). Where she comes from and who her father is, we do not know.
 
 ## Two mothers, a single throne
 
-Dāwid has become very old. “*ʾĂdoniyyāh, son of Ḥaggīth, was lifting himself up, saying: I am the one who will reign*” (*1 Kings* 1:5). He gets himself a chariot and runners.
+[[Dawid|Dāwid]] has become very old. “[[ʾAdoniyyah|ʾĂdoniyyāh]]*, son of Ḥaggīth, was lifting himself up, saying: I am the one who will reign*” (*1 Kings* 1:5). He gets himself a chariot and runners.
 
-The **nāvīʾ** Nāthān goes at once to warn another wife of Dāwid, [[Bat-Shevaʿ|Bath-Shèvaʿ]], the mother of Shəlomoh. He tells her that “*the son of Ḥaggīth*” is already reigning, without Dāwid knowing it (*1 Kings* 1:11). Bath-Shèvaʿ acts for her son, and Shəlomoh becomes **mèlèkh**.
+The **nāvīʾ** [[Natan-le-naviʾ|Nāthān]] goes at once to warn another wife of [[Dawid|Dāwid]], [[Bat-Shevaʿ|Bath-Shèvaʿ]], the mother of [[Shelomoh|Shəlomoh]]. He tells her that “*the son of Ḥaggīth*” is already reigning, without [[Dawid|Dāwid]] knowing it (*1 Kings* 1:11). [[Bat-Shevaʿ|Bath-Shèvaʿ]] acts for her son, and [[Shelomoh|Shəlomoh]] becomes **mèlèkh**.
 
 Ḥaggīth does not appear in this struggle. We do not even know whether she was still alive.
 

@@ -8,15 +8,15 @@
 - *w*: as in “week”, with rounded lips.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿAlwāh* / עַלְוָה). We do not know what this name means.
 
 ## Second chief out of eleven
 
-*Genesis* 36 ends with eleven names of chiefs, arranged “*by their families, by their places*” (*Genesis* 36:40). ʿAlwāh is the second, after [[Timnaʿ|Timnāʿ]]. He is an *ʾallūf*, a clan chief in the land of ʾĔdōm.
+*Genesis* 36 ends with eleven names of chiefs, arranged “*by their families, by their places*” (*Genesis* 36:40). ʿAlwāh is the second, after [[Timnaʿ|Timnāʿ]]. He is an *ʾallūf*, a clan chief in the land of [[ʾEdom|ʾĔdōm]].
 
-He is not given a father. In *1 Chronicles* 1:51, his name is written with the letters of ʿAlyāh. A son of Shōvāl, [[ʿAlwan|ʿAlwān]], has a name close to his and goes through the same change.
+He is not given a father. In *1 Chronicles* 1:51, his name is written with the letters of ʿAlyāh. A son of [[Shoval-fils-de-Seʿir|Shōvāl]], [[ʿAlwan|ʿAlwān]], has a name close to his and goes through the same change.
 
 ## How we know this
 

@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Mamřéʾ* / מַמְרֵא). ==We do not know what the name means.== The text does not explain it, and neither do the dictionaries.
 
@@ -18,7 +18,7 @@ First it names ==a man==: Mamřéʾ the [[ʾEmori|ʾĕmořī]], brother of [[ʾE
 
 *ʾÉlōn* is a great tree, an oak or a terebinth: no one is sure which. The Greeks translated it as “the oak”.
 
-These trees serve as landmarks, and often people stand there before **YHWH**. Already at Shəkhèm, ʾAvřām had stopped near an *ʾélōn* (Genesis 12:6). At ==Mamřéʾ==, he pitches his tent and builds an altar (Genesis 13:18).
+These trees serve as landmarks, and often people stand there before **YHWH**. Already at [[Shekhem|Shəkhèm]], [[ʾAvram|ʾAvřām]] had stopped near an *ʾélōn* (Genesis 12:6). At ==Mamřéʾ==, he pitches his tent and builds an altar (Genesis 13:18).
 
 ## What happens there
 
@@ -26,17 +26,17 @@ These trees serve as landmarks, and often people stand there before **YHWH**. Al
 
 It is there that the promise of a son is spoken aloud, and that [[Sarah|Sāřāh]] laughs behind the entrance. It is from there that he walks with them on the road to [[Sedom|Sədom]]. On the way, he remains standing before **YHWH** and discusses the **mishpāt** of the city, from fifty **tsaddīqīm** down to ten.
 
-Later, the place becomes an address. The field and the cave where he buries Sāřāh are “*facing Mamřéʾ, that is [[Ḥevron|Ḥèvřōn]]*” (Genesis 23:19). Yitsḥāq ends his days there (Genesis 35:27).
+Later, the place becomes an address. The field and the cave where he buries [[Sarah|Sāřāh]] are “*facing Mamřéʾ, that is [[Ḥevron|Ḥèvřōn]]*” (Genesis 23:19). [[Yitsḥaq|Yitsḥāq]] ends his days there (Genesis 35:27).
 
 ## The tree people came to see
 
-For a long time, people were shown this tree. In the first century, the historian Josephus speaks of an enormous terebinth, six stadia from Ḥèvřōn: it was said to have been there since the creation of the world.
+For a long time, people were shown this tree. In the first century, the historian Josephus speaks of an enormous terebinth, six stadia from [[Ḥevron|Ḥèvřōn]]: it was said to have been there since the creation of the world.
 
 Around 325, the emperor Constantine learns that people of several religions are offering sacrifices there. He has the altar destroyed and a church built. The place is called Ramat al-Khalil today, north of the city, and it is still being excavated.
 
 ## See also
 
-[[Ḥevron|Ḥèvřōn]], the city; [[ʾEshkol|ʾÈshkol]] and [[ʿAner|ʿĀnéř]], his brothers; [[Sedom|Sədom]], which is spoken of that day.
+[[Ḥevron|Ḥèvřōn]], the city; [[ʾEshkol|ʾÈshkol]] and [[ʿAner|ʿĀnéř]], the brothers of Mamréʾ; [[Sedom|Sədom]], which is spoken of that day.
 
 ## How we know this
 

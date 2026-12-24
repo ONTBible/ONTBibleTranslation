@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉzèř* / עֵזֶר). The name is a common word: “help”.
 
 ## The founder of a village
 
-“*And ʿÉzèř, father of Ḥūshāh*”: the verse says no more about him (*1 Chronicles* 4:4). [[Ḥushah|Ḥūshāh]] is a place in Yəhūdāh. So “father” probably means here the man who founded the village, or the ancestor of those who live in it.
+“*And ʿÉzèř, father of [[Ḥushah|Ḥūshāh]]*”: the verse says no more about him (*1 Chronicles* 4:4). [[Ḥushah|Ḥūshāh]] is a place in [[Yehudah|Yəhūdāh]]. So “father” probably means here the man who founded the village, or the ancestor of those who live in it.
 
-ʿÉzèř is placed among the sons of [[Ḥur-de-Yehudah|Ḥūř]], who are all connected with the region of Béth Lèḥèm. His brother [[Penuʾel-pere-de-Gedor|Pənūʾél]] is presented in the same way, as father of Gədoř.
+ʿÉzèř is placed among the sons of [[Ḥur-de-Yehudah|Ḥūř]], who are all connected with the region of [[Beit-Leḥem|Béth Lèḥèm]]. His brother [[Penuʾel-pere-de-Gedor|Pənūʾél]] is presented in the same way, as father of [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## See also
 

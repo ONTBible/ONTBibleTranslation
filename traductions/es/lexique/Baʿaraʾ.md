@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Baʿăřāʾ* / בַּעֲרָא). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
 
 ## Una mujer repudiada
 
-Baʿăřāʾ es una de las mujeres de [[Shaḥarayim|Shaḥăřayim]], un hombre de la tribu de Binyāmin. Él la repudia, al mismo tiempo que a [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], su otra mujer (*1 Crónicas* 8:8). Tiene después hijos en el país de Mōʾāv, con una tercera.
+Baʿăřāʾ es una de las mujeres de [[Shaḥarayim|Shaḥăřayim]], un hombre de la tribu de [[Binyamin|Binyāmin]]. Él la repudia, al mismo tiempo que a [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], su otra mujer (*1 Crónicas* 8:8). Tiene después hijos en el país de [[Moʾav|Mōʾāv]], con una tercera.
 
-La lista da dos hijos a Ḥūshīm. A Baʿăřāʾ no le da ninguno. Tampoco dice por qué la repudió su marido, ni adónde fue ella.
+La lista da dos hijos a [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]]. A Baʿăřāʾ no le da ninguno. Tampoco dice por qué la repudió su marido, ni adónde fue ella.
 
 ## Ver también
 

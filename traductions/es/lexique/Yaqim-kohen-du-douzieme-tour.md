@@ -7,13 +7,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yāqīm* / יָקִים) significa «él levanta», él hace mantenerse en pie.
 
 ## En medio de la lista
 
-Con Yāqīm queda asignada la mitad de los turnos. Su grupo de **kohănīm** sale el duodécimo de veinticuatro, después del de [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv]] (*1 Crónicas* 24:12). Los dos nombres se siguen en el versículo y se responden: uno dice «restablecer», el otro «levantar». Es una casualidad, puesto que lo decidió la suerte. Yāqīm no aparece en ninguna otra parte. [[Yaqim-fils-de-Shimʿi|Otro Yāqīm]] es de la tribu de Binyāmin (*1 Crónicas* 8:19).
+Con Yāqīm queda asignada la mitad de los turnos. Su grupo de **kohănīm** sale el duodécimo de veinticuatro, después del de [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv]] (*1 Crónicas* 24:12). Los dos nombres se siguen en el versículo y se responden: uno dice «restablecer», el otro «levantar». Es una casualidad, puesto que lo decidió la suerte. Yāqīm no aparece en ninguna otra parte. [[Yaqim-fils-de-Shimʿi|Otro Yāqīm]] es de la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:19).
 
 ## El mismo nombre
 

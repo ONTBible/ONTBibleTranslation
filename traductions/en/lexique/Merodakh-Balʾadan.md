@@ -10,15 +10,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Məřodakh Balʾădān* / מְרֹדַךְ בַּלְאֲדָן) is a name from Bāvèl. It means “Marduk has given a son”. Marduk, in Hebrew Məřodakh, was the great god of that city. *2 Kings* 20:12 writes the name with a *b*: Bəřoʾdakh.
+(*Məřodakh Balʾădān* / מְרֹדַךְ בַּלְאֲדָן) is a name from [[Bavel|Bāvèl]]. It means “[[Merodakh|Marduk]] has given a son”. [[Merodakh|Marduk]], in Hebrew Məřodakh, was the great god of that city. *2 Kings* 20:12 writes the name with a *b*: Bəřoʾdakh.
 
 ## Letters and a gift
 
-Məřodakh Balʾădān is **mèlèkh** of Bāvèl. He learns that [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** of Yəhūdāh, has been ill and has recovered. He sends him letters and a gift (*Isaiah* 39:1).
+Məřodakh Balʾădān is **mèlèkh** of [[Bavel|Bāvèl]]. He learns that [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** of [[Yehudah|Yəhūdāh]], has been ill and has recovered. He sends him letters and a gift (*Isaiah* 39:1).
 
-Ḥizqiyyāhū is delighted and shows the envoys everything: the silver, the gold, the spices, the fine oil, the weapons. The **nāvīʾ** Yəshaʿyāhū questions him: what did they see? Everything. ==Then everything will be carried off to Bāvèl, nothing will be left== (*Isaiah* 39:6).
+[[Ḥizqiyyahu|Ḥizqiyyāhū]] is delighted and shows the envoys everything: the silver, the gold, the spices, the fine oil, the weapons. The **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] questions him: what did they see? Everything. ==Then everything will be carried off to [[Bavel|Bāvèl]], nothing will be left== (*Isaiah* 39:6).
 
 ## See also
 

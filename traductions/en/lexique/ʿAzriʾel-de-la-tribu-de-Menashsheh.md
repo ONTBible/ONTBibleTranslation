@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿAzřīʾél* / עַזְרִיאֵל). The name means “my help is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## Helped in battle
 
-ʿAzřīʾél is one of the seven leaders of the half of Mənashshèh that lives east of the Yařdén (*1 Chronicles* 5:24).
+ʿAzřīʾél is one of the seven leaders of the half of [[Menashsheh|Mənashshèh]] that lives east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24).
 
-A few verses earlier, this half-tribe makes war alongside Řəʾūvén and Gād. The men cry out to **ʾĔlohīm** in the middle of the battle, and they are “*helped*” (*1 Chronicles* 5:20). It is the same verb as in the name of ʿAzřīʾél. The text does not say whether he was there.
+A few verses earlier, this half-tribe makes war alongside [[Reʾuven|Řəʾūvén]] and [[Gad-fils-de-Yaʿaqov|Gād]]. The men cry out to **ʾĔlohīm** in the middle of the battle, and they are “*helped*” (*1 Chronicles* 5:20). It is the same verb as in the name of ʿAzřīʾél. The text does not say whether he was there.
 
 ## The same name
 

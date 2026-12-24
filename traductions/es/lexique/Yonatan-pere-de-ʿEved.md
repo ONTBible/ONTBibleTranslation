@@ -7,15 +7,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) significa «**YHWH** ha dado». *Yō* es una forma corta de **YHWH**.
 
 ## De la familia de ʿĀdīn
 
-Yōnāthān pertenece a la familia de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]], exiliada en Bāvèl. Cuando ʿÈzřāʾ, un **kohén**, lleva un grupo de vuelta a Yəřūshālayim, es su hijo [[ʿEved-fils-de-Yonatan|ʿÈvèd]] quien se pone al frente de los cincuenta hombres de la familia (*Esdras* 8:6).
+Yōnāthān pertenece a la familia de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]], exiliada en [[Bavel|Bāvèl]]. Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un **kohén**, lleva un grupo de vuelta a [[Yerushalayim|Yəřūshālayim]], es su hijo [[ʿEved-fils-de-Yonatan|ʿÈvèd]] quien se pone al frente de los cincuenta hombres de la familia (*Esdras* 8:6).
 
-A Yōnāthān solo se lo nombra para decir de quién es hijo ʿÈvèd. No se sabe si hizo el camino con él.
+A Yōnāthān solo se lo nombra para decir de quién es hijo [[ʿEved-fils-de-Yonatan|ʿÈvèd]]. No se sabe si hizo el camino con él.
 
 ## Ver también
 

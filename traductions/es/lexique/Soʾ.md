@@ -6,15 +6,15 @@
 
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Sōʾ* / סוֹא). Es un nombre extranjero. No se sabe qué significa.
 
 ## La ayuda que no viene
 
-El pequeño reino de Yisřāʾél paga cada año un tributo a ʾAshshūř. Su **mèlèkh**, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], quiere librarse de él. Envía mensajeros a Sōʾ, **mèlèkh** de Mitsřayim, y deja de pagar (*2 Reyes* 17:4).
+El pequeño reino de [[Yisraʾel|Yisřāʾél]] paga cada año un tributo a [[ʾAssur|ʾAshshūř]]. Su **mèlèkh**, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], quiere librarse de él. Envía mensajeros a Sōʾ, **mèlèkh** de [[Mitsrayim|Mitsřayim]], y deja de pagar (*2 Reyes* 17:4).
 
-ʾAshshūř se entera y mete a Hōshéaʿ en prisión. Luego Shoməřōn queda cercada durante tres años. El texto no habla de ninguna respuesta de Sōʾ, ni de ningún ejército venido de Mitsřayim. No se sabe con certeza qué **mèlèkh** se esconde detrás de este nombre tan corto. Ningún otro versículo lo nombra.
+[[ʾAssur|ʾAshshūř]] se entera y mete a [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] en prisión. Luego [[Shomron|Shoməřōn]] queda cercada durante tres años. El texto no habla de ninguna respuesta de Sōʾ, ni de ningún ejército venido de [[Mitsrayim|Mitsřayim]]. No se sabe con certeza qué **mèlèkh** se esconde detrás de este nombre tan corto. Ningún otro versículo lo nombra.
 
 ## Cómo lo sabemos
 

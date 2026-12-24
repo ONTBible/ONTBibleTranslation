@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yəshaʿyāh* / יְשַׁעְיָה). El nombre significa «la liberación de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El nieto del jefe de la vuelta
 
-Yəshaʿyāh lleva, más corto, el nombre del gran **nāvīʾ** Yəshaʿyāhū, que hablaba a los reyes de Yəhūdāh mucho antes del cautiverio. Él viene después. Su abuelo [[Zerubbavel|Zəřubbāvèl]] trajo de vuelta a unos cautivos de Bāvèl. Su padre es [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], y a su hermano Pəlatyāh se lo cita justo antes que a él (*1 Crónicas* 3:21). Es todo lo que se sabe de su vida.
+Yəshaʿyāh lleva, más corto, el nombre del gran **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], que hablaba a los reyes de [[Yehudah|Yəhūdāh]] mucho antes del cautiverio. Él viene después. Su abuelo [[Zerubbavel|Zəřubbāvèl]] trajo de vuelta a unos cautivos de [[Bavel|Bāvèl]]. Su padre es [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], y a su hermano [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] se lo cita justo antes que a él (*1 Crónicas* 3:21). Es todo lo que se sabe de su vida.
 
 ## Ver también
 

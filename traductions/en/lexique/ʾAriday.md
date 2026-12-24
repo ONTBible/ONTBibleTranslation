@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂřiday* / אֲרִדַי). It is a name from Persia. We do not know what it means.
 
 ## Next to last
 
-ʾĂřiday is the ninth of the ten sons of [[Haman|Hāmān]] (*Esther* 9:9). He comes between [[ʾArisay|ʾĂřīsay]], whose name differs by only a letter or two, and Wayzāthāʾ.
+ʾĂřiday is the ninth of the ten sons of [[Haman|Hāmān]] (*Esther* 9:9). He comes between [[ʾArisay|ʾĂřīsay]], whose name differs by only a letter or two, and [[Wayzataʾ|Wayzāthāʾ]].
 
-All are killed on the same day in Shūshan. The book gives them no age, no office, no words. We know only whose sons they were.
+All are killed on the same day in [[Shushan|Shūshan]]. The book gives them no age, no office, no words. We know only whose sons they were.
 
 ## See also
 

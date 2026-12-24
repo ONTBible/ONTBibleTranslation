@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīman* / אֲחִימַן). El nombre quizá significa «mi hermano es un don».
 
 ## Visto en Ḥèvřōn
 
-Doce hombres enviados por Moshèh entran en Kənaʿan. Llegan a Ḥèvřōn, una ciudad muy antigua. Allí ven a tres hermanos: ʾĂḥīman, [[Sheshay|Shéshay]] y [[Talmay-fils-de-ʿAnaq|Talmay]], de la familia de [[ʿAnaq|ʿĂnāq]] (*Números* 13:22).
+Doce hombres enviados por [[Mosheh|Moshèh]] entran en [[Kenaʿan|Kənaʿan]]. Llegan a [[Ḥevron|Ḥèvřōn]], una ciudad muy antigua. Allí ven a tres hermanos: ʾĂḥīman, [[Sheshay|Shéshay]] y [[Talmay-fils-de-ʿAnaq|Talmay]], de la familia de [[ʿAnaq|ʿĂnāq]] (*Números* 13:22).
 
 Son hombres tan grandes que los enviados se sintieron pequeños como saltamontes (*Números* 13:33). El miedo que traen al campamento detiene a todo el pueblo. ==Se quedará cuarenta años en el desierto.==
 
@@ -22,7 +22,7 @@ Son hombres tan grandes que los enviados se sintieron pequeños como saltamontes
 
 Uno de los doce no había tenido miedo: [[Kalev|Kālév]]. Cuarenta y cinco años más tarde, tiene ochenta y cinco años, y pide justamente esa montaña.
 
-Sube a ella, y expulsa de allí a los tres hermanos (*Josué* 15:14). El libro de los *Jueces* cuenta la misma victoria dándosela a toda la tribu de Yəhūdāh (*Jueces* 1:10), y luego nombra a Kālév a su vez (*Jueces* 1:20).
+Sube a ella, y expulsa de allí a los tres hermanos (*Josué* 15:14). El libro de los *Jueces* cuenta la misma victoria dándosela a toda la tribu de [[Yehudah|Yəhūdāh]] (*Jueces* 1:10), y luego nombra a [[Kalev|Kālév]] a su vez (*Jueces* 1:20).
 
 ## Ver también
 

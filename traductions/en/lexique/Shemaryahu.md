@@ -10,7 +10,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəmařyāhū* / שְׁמַרְיָהוּ) means “Yāhū has kept”, he has protected. *Yāhū* is a short form of **YHWH**.
 
@@ -18,7 +18,7 @@
 
 The verb *shāmař* is said of a shepherd who watches over his animals, or of a guard at a gate. This is the verb that the name of Shəmařyāhū carries.
 
-He is of Binyāmin. He joins Dāwid at Tsīqəlag, with [[Beʿalyah|Bəʿalyāh]] and three others (*1 Chronicles* 12:6 (12:5)). The town will be burned soon after, on a day when Dāwid and his men had gone away (*1 Samuel* 30:1). We do not know whether Shəmařyāhū was among those who had gone.
+He is of [[Binyamin|Binyāmin]]. He joins [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]], with [[Beʿalyah|Bəʿalyāh]] and three others (*1 Chronicles* 12:6 (12:5)). The town will be burned soon after, on a day when [[Dawid|Dāwid]] and his men had gone away (*1 Samuel* 30:1). We do not know whether Shəmařyāhū was among those who had gone.
 
 ## How we know this
 

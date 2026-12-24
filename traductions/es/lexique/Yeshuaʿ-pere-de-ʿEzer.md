@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) significa «**YHWH** es salvación», **YHWH** salva. Es una forma corta de Yəhōshuaʿ.
 
 ## El padre del jefe de Mitspāh
 
-El hijo de Yéshūaʿ, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]], manda en la ciudad de Mitspāh y repara un ángulo de la muralla (*Nehemías* 3:19). Después de la caída de Yəřūshālayim, casi un siglo y medio antes, fue en Mitspāh donde se reunieron los que quedaban en el país (*Jeremías* 40:6). No se sabe si la familia de Yéshūaʿ ya vivía allí. Muchos hombres llevan este nombre después de la vuelta de Bāvèl, y este solo aparece aquí.
+El hijo de Yéshūaʿ, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]], manda en la ciudad de [[Mitspah|Mitspāh]] y repara un ángulo de la muralla (*Nehemías* 3:19). Después de la caída de [[Yerushalayim|Yəřūshālayim]], casi un siglo y medio antes, fue en [[Mitspah|Mitspāh]] donde se reunieron los que quedaban en el país (*Jeremías* 40:6). No se sabe si la familia de Yéshūaʿ ya vivía allí. Muchos hombres llevan este nombre después de la vuelta de [[Bavel|Bāvèl]], y este solo aparece aquí.
 
 ## Ver también
 

@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yāshovʿām* / יָשׇׁבְעָם) significa quizá «el pueblo volverá». Se reconoce en él la palabra *ʿam*, «pueblo».
 
 ## El nombre de un héroe
 
-Un capítulo antes, la lista de los hombres de Dāwid se abría con un [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] que blandió su lanza contra trescientos enemigos. Este cierra un grupo de cinco Qořḥīm (*1 Crónicas* 12:7 (12:6)).
+Un capítulo antes, la lista de los hombres de [[Dawid|Dāwid]] se abría con un [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]] que blandió su lanza contra trescientos enemigos. Este cierra un grupo de cinco [[Qoraḥ|Qořḥīm]] (*1 Crónicas* 12:7 (12:6)).
 
-¿Podría tratarse del mismo hombre? El otro es hijo de Zavdīʾél, de la tribu de Yəhūdāh. A este se lo cuenta con [[Yoʿezer|Yōʿèzèř]] y la gente venida de Binyāmin. Por eso se los considera dos personas.
+¿Podría tratarse del mismo hombre? El otro es hijo de [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]], de la tribu de [[Yehudah|Yəhūdāh]]. A este se lo cuenta con [[Yoʿezer|Yōʿèzèř]] y la gente venida de [[Binyamin|Binyāmin]]. Por eso se los considera dos personas.
 
 ## El mismo nombre
 

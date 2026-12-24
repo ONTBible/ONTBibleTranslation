@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdīnāʾ* / עֲדִינָא) may be connected with a word that means “delicate”, used to soft living. It is not certain.
 
 ## Thirty men behind him
 
-ʿĂdīnāʾ does not come to Dāwid alone. He is “*leader of the Řəʾūvénī, and thirty with him*” (*1 Chronicles* 11:42). These men come from the other side of the Yařdén, where the tribe of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] grazes its animals. To join Dāwid, they have to cross the river.
+ʿĂdīnāʾ does not come to [[Dawid|Dāwid]] alone. He is “*leader of the [[Reʾuven|Řəʾūvénī]], and thirty with him*” (*1 Chronicles* 11:42). These men come from the other side of the [[Yarden|Yařdén]], where the tribe of [[Reʾuven|Řəʾūvén]] grazes its animals. To join [[Dawid|Dāwid]], they have to cross the river.
 
 His name suggests softness, his father is called [[Shizaʾ|Shīzāʾ]], and he leads a war band. The text stops there.
 

@@ -8,21 +8,23 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
 
 ## Eleven generations before the singer
 
-Going back up the family of ʾĀsāf, Dāwid's singer, you come to Shimʿī, father of [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chronicles* 6:27 (6:42)). His father is [[Yeḥiʾel-le-gardien-du-tresor|Yaḥath]], and you are already close to Géřəshom, one of the sons of Léwī (*1 Chronicles* 6:28 (6:43)).
+Going back up the family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Dawid|Dāwid]]'s singer, you come to Shimʿī, father of [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Chronicles* 6:27 (6:42)). His father is [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]], and you are already close to [[Gereshon|Géřəshom]], one of the sons of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*1 Chronicles* 6:28 (6:43)).
 
-A Shimʿī also appears when Dāwid divides up the work of the Ləwiyyim, the men of Léwī. He has three sons, counted among the leaders of the house of Laʿdān (*1 Chronicles* 23:9). The text does not say if he is the same man. In the next verse, a Shimʿī has other sons again: the name was common in this family.
+A Shimʿī also appears when [[Dawid|Dāwid]] divides up the work of the [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]]. He has three sons, counted among the leaders of the house of [[Livni-fils-de-Gereshon|Laʿdān]] (*1 Chronicles* 23:9). The text does not say if he is the same man. In the next verse, a Shimʿī has other sons again: the name was common in this family.
 
 ## See also
 
-House: [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]], the father.
+House: [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]], the father.
 
-Children: [[Zimmah-fils-de-Shimʿi|Zimmāh]], [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] and [[Haran-fils-de-Shimʿi|Hāřān]].
+Son: [[Zimmah-fils-de-Shimʿi|Zimmāh]].
+
+Perhaps his children: [[Shelomot-fils-de-Shimʿi|Shəlomōth]], [[Ḥaziʾel|Ḥăzīʾél]] and [[Haran-fils-de-Shimʿi|Hāřān]].
 
 ## The same name
 

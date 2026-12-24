@@ -7,25 +7,25 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Shōvāl* / שׁוֹבָל). We do not know what this name means.
 
 ## A chief of the Ḥořī
 
-The Ḥořī live in the mountain country of Séʿīř before ʿÉsāw arrives. *Genesis* 36 sorts them into seven families, one for each son of [[Seʿir|Séʿīř]]. Shōvāl is the second, after [[Lotan|Lōtān]] (*Genesis* 36:20).
+The [[Ḥorim|Ḥořī]] live in the mountain country of [[Seʿir|Séʿīř]] before [[ʿEsaw|ʿÉsāw]] arrives. *Genesis* 36 sorts them into seven families, one for each son of [[Seʿir|Séʿīř]]. Shōvāl is the second, after [[Lotan|Lōtān]] (*Genesis* 36:20).
 
 Like his brothers, he is an *ʾallūf*, a clan chief (*Genesis* 36:29).
 
 ## The largest house
 
-Shōvāl has five sons (*Genesis* 36:23). None of his brothers has as many in this list: Lōtān has two, ʾÉtsèř has three.
+Shōvāl has five sons (*Genesis* 36:23). None of his brothers has as many in this list: [[Lotan|Lōtān]] has two, [[ʾEtser|ʾÉtsèř]] has three.
 
-Two of these five names change a little in *1 Chronicles* 1:40. ʿAlwān becomes ʿAlyān, and Shəfō becomes Shəfī. Each time, only one letter is different, and they are two letters that look alike.
+Two of these five names change a little in *1 Chronicles* 1:40. [[ʿAlwan|ʿAlwān]] becomes [[ʿAlwan|ʿAlyān]], and [[Shefo|Shəfō]] becomes [[Shefo|Shəfī]]. Each time, only one letter is different, and they are two letters that look alike.
 
 ## Another Shōvāl
 
-The name appears again in the tribe of Yəhūdāh: [[Shoval-fils-de-Ḥur|Shōvāl]], son of Ḥūř, is called father of Qiřyath Yəʿāřīm (*1 Chronicles* 2:50). He lives in Yisřāʾél, and nothing in the text connects him to the Ḥořī chief.
+The name appears again in the tribe of [[Yehudah|Yəhūdāh]]: [[Shoval-fils-de-Ḥur|Shōvāl]], son of [[Ḥur-de-Yehudah|Ḥūř]], is called father of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chronicles* 2:50). He lives in [[Yisraʾel|Yisřāʾél]], and nothing in the text connects him to the [[Ḥorim|Ḥořī]] chief.
 
 ## See also
 

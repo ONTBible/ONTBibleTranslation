@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥèmdān* / חֶמְדָּן). The name may mean “pleasant”. It resembles the verb *ḥāmad*, to desire, to find beautiful.
 
 ## Ḥèmdān becomes Ḥamřān
 
-He is the first one named of the sons of [[Dishan-pere-de-Ḥemdan|Dīshān]], a leader of the Ḥořī in the land of Séʿīř (*Genesis* 36:26).
+He is the first one named of the sons of [[Dishan-pere-de-Ḥemdan|Dīshān]], a leader of the [[Ḥorim|Ḥořī]] in the land of [[Seʿir|Séʿīř]] (*Genesis* 36:26).
 
 The book of *Chronicles* copies this family again, but it calls him Ḥamřān (*1 Chronicles* 1:41). In Hebrew, the *dālèt* (ד) and the *řésh* (ר) differ only by a small corner of the letter. A copyist must have taken one for the other. The three brothers who follow are the same, in the same order.
 

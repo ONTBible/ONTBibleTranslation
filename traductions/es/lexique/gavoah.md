@@ -10,51 +10,52 @@
 
 ## Hasta por encima de las montañas
 
-Las aguas del **mabbūl** suben. Llevan el arca, cubren el suelo, siguen subiendo. Para decir hasta dónde, el texto nombra lo más alto que hay: «*todas las montañas altas que están bajo todos los **shāmayim***» (*Génesis* 7:19).
+Las aguas del **mabbūl** suben. Levantan el arca, cubren el suelo, siguen subiendo. Para decir hasta dónde, el texto nombra lo más alto que hay: «*todas las montañas altas que están bajo todos los **shāmayim***» (*Génesis* 7:19).
 
-*Hè-hāřīm ha-gəvohīm* (הֶהָרִים הַגְּבֹהִים), las montañas altas. **Gāvoah** (*gāvoah* / גָּבֹהַּ) es ==alto==. La palabra no vuelve en ningún otro lugar del Génesis. Está ahí para que levantes los ojos, y para que entiendas que el agua pasó por encima.
+*Hè-hāřīm ha-gəvohīm* (הֶהָרִים הַגְּבֹהִים), las montañas altas. **Gāvoah** (*gāvoah* / גָּבֹהַּ) es ==alto==. La palabra no vuelve a salir en el Génesis. Está ahí para que levantes los ojos y entiendas que el agua pasó por encima.
 
 ## Lo que es alto
 
-Mira lo que la palabra acompaña de ordinario. Murallas, las de las ciudades del Bāshān (*Deuteronomio* 3:5). Puertas, torres, colinas. Un poste de cincuenta codos levantado para colgar a un hombre (*Ester* 5:14). El altar de madera visto por Yəḥèzqéʾl, «*tres codos de alto*» (*Ezequiel* 41:22).
+Mira a qué suele acompañar. Murallas, las de las ciudades del [[Bashan|Bāshān]] (*Deuteronomio* 3:5). Puertas, torres, colinas. Un poste de cincuenta codos levantado para colgar a un hombre (*Ester* 5:14). El altar de madera que ve [[Yeḥezqeʾl|Yəḥèzqéʾl]], de «*tres codos de alto*» (*Ezequiel* 41:22).
 
-Y este versículo, en un canto que da la vuelta al mundo y da a cada uno su lugar:
+Y este versículo, en un canto que da la vuelta al mundo y le da a cada uno su sitio:
 
-> «*Las montañas altas son para los íbices, las rocas son el refugio de los damanes.*»
+> «*Las montañas altas son para las cabras monteses, las rocas son el refugio de los damanes.*»
 
 Es *Salmos* 104:18. La altura no es ahí un trono. ==Es la casa de un animal que trepa.==
 
-## Los que se mantienen altos
+## Los que miran desde arriba
 
-La palabra sirve también para las personas, y ahí cambia de tono. «*No multipliquen las palabras altas, altas*», canta Ḥannāh, a quien humillaron durante mucho tiempo (*1 Samuel* 2:3). Repite la palabra, como quien imita a alguien que habla desde arriba.
+Como en español, la palabra vale para una montaña, para un hombre de buena estatura y para el que tiene un puesto. Y con las personas puede cambiar de tono. «*No multipliquen las palabras altas, altas*», canta [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], a quien humillaron durante mucho tiempo (*1 Samuel* 2:3). Repite la palabra, como quien imita a alguien que mira por encima del hombro.
 
-*Eclesiastés* 5:7 (5:8) mira a un pobre al que aplastan en una provincia, y explica cómo se sostiene eso: «*por encima de un alto vela otro más alto, y otros más altos aún por encima de ellos*». Nosotros decimos «los altos funcionarios».
+*Eclesiastés* 5:7 (5:8) mira a un pobre al que aplastan en una provincia, y explica cómo se sostiene eso: «*por encima de un alto vela otro más alto, y otros más altos aún por encima de ellos*». Nosotros seguimos diciendo «los altos cargos».
 
-Cuando el orgullo está por dentro, el hebreo añade el lugar: «*alto de **lév***» (*gəvah lév* / גְּבַהּ לֵב), *Proverbios* 16:5. O los ojos, o la **řūaḥ**: «*más vale una **řūaḥ** paciente que una **řūaḥ** alta*» (*Eclesiastés* 7:8).
+Cuando la altura está por dentro, el hebreo señala el lugar: «*alto de **lév***» (*gəvah lév* / גְּבַהּ לֵב), *Proverbios* 16:5. La Reina-Valera de 1909 traduce «*altivo de corazón*». O son los ojos, o la **řūaḥ**: «*más vale una **řūaḥ** paciente que una **řūaḥ** alta*» (*Eclesiastés* 7:8).
 
 ## El error de Shəmūʾél
 
-Shəmūʾél va a casa de Yishay a designar un rey. Ve entrar al hijo mayor, alto, fuerte, y se dice que es él. **YHWH** lo detiene:
+[[Shemuʾel|Shəmūʾél]] va a casa de [[Yishai|Yishay]] a designar un rey. Ve entrar al hijo mayor, alto, fuerte, y piensa: es este. **YHWH** lo detiene:
 
 > «*No mires su apariencia, ni su alta **qōmāh**, porque lo he descartado. El **ʾādām** ve lo que está ante los ojos, y **YHWH** ve el **lévāv**.*»
 
-Es *1 Samuel* 16:7. El lector sabe por qué la advertencia cae ahí. El rey al que hay que reemplazar, Shāʾūl, había entrado en el relato con esta misma palabra: «*más alto que todo el pueblo, desde el hombro*» (*1 Samuel* 9:2).
+Es *1 Samuel* 16:7. El lector sabe por qué el aviso llega justo ahora. El rey que hay que reemplazar, [[Shaʾul-fils-de-Qish|Shāʾūl]], había entrado en el relato con esta misma palabra: «*más alto que todo el pueblo, desde el hombro*» (*1 Samuel* 9:2).
 
-Una vez ya se había elegido por la talla. ==La altura decía la verdad: Shāʾūl era alto. No decía nada de su **lév**.==
+Ya una vez se había elegido por la estatura. ==La altura no mentía: [[Shaʾul-fils-de-Qish|Shāʾūl]] era alto. Pero de su **lév** no decía nada.==
 
 ## Visto desde más arriba
 
-Un último versículo da la vuelta a la mirada. «*Sí, **YHWH** es elevado, y ve al que está abajo; y al alto, lo conoce de lejos*» (*Salmos* 138:6). Uno cree que subiendo se acerca a él. ==Es al hombre de abajo al que ve de cerca.==
+Un último versículo le da la vuelta a la mirada. «*Sí, **YHWH** es elevado, y ve al que está abajo; y al alto, lo conoce de lejos*» (*Salmos* 138:6). Uno cree que subiendo se le acerca. ==Al que ve de cerca es al de abajo.==
 
 ## Ver también
 
-**gāvah**, el verbo: subir. **govah**, la altura que se mide. **qōmāh**, la talla de lo que se tiene en pie.
+**gāvah**, el verbo: subir. **govah**, la altura que se mide. **qōmāh**, la estatura de lo que está en pie.
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 37 veces, tres de ellas en la Torá: *Génesis* 7:19, *Deuteronomio* 3:5 y 28:52. Hay que añadir cuatro usos de la forma corta *gəvah*, que se cuenta aparte; tres dicen el orgullo, el del **lév**, el de la **řūaḥ** o el de los ojos, y el cuarto un cedro.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 37 veces, tres de ellas en la *Tōřāh*: *Génesis* 7:19, *Deuteronomio* 3:5 y 28:52. Hay que añadir cuatro usos de la forma corta *gəvah*, que se cuenta aparte; tres dicen el orgullo, el del **lév**, el de la **řūaḥ** o el de los ojos, y el cuarto un cedro.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada גָּבֹהַּ: alto, de posición alta, altivo.
 - ==La Septuaginta==, según el alineamiento hebreo-griego del proyecto MACULA: *hupsēlos*, «elevado», 25 veces de 27. El alineamiento es automático: sirve para el conjunto, no para un versículo solo.
+- [*Reina-Valera*](https://api.getbible.net/v2/valera.json), 1909, en *Proverbios* 16:5, para «altivo de corazón».
 
 ## Formes
 

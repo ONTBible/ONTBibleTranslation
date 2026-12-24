@@ -8,21 +8,21 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řèqèm* / רֶקֶם). El nombre viene probablemente de un verbo que significa «bordar», mezclar hilos de colores.
 
 ## Después de su hermano
 
-Řèqèm es el tercero de los cuatro hijos de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Crónicas* 2:43). En el versículo siguiente, el libro sigue a la familia del cuarto, [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], antes de volver a él: «*y Řèqèm engendró a Shammay*» (*1 Crónicas* 2:44).
+Řèqèm es el tercero de los cuatro hijos de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Crónicas* 2:43). En el versículo siguiente, el libro sigue a la familia del cuarto, [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], antes de volver a él: «*y Řèqèm engendró a [[Shammay-fils-de-Reqem|Shammay]]*» (*1 Crónicas* 2:44).
 
-De [[Shammay-fils-de-Reqem|Shammay]] vendrán Māʿōn y luego Béth Tsūř, dos nombres de lugares al mediodía de Yəřūshālayim. Los dos primeros hijos de Ḥèvřōn, en cambio, no tienen continuación en la lista.
+De [[Shammay-fils-de-Reqem|Shammay]] vendrán [[Maʿon-fils-de-Shammay|Māʿōn]] y luego [[Bet-Tsur|Béth Tsūř]], dos nombres de lugares al mediodía de [[Yerushalayim|Yəřūshālayim]]. Los dos primeros hijos de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], en cambio, no tienen continuación en la lista.
 
 ## Ver también
 
 Su casa: [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], su padre.
 
-Sus hermanos: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]] y [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Sus hermanos: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]] y [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 Su hijo: [[Shammay-fils-de-Reqem|Shammay]].
 

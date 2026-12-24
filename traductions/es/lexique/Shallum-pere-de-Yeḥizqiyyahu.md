@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallum* / שַׁלֻּם): no se sabe exactamente qué significa este nombre. Se parece al verbo *shillém*, devolver lo que se debe.
 
 ## Un nombre llevado en ʾÈfřayim
 
-Shallum es el padre de [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], uno de los jefes de ʾÈfřayim que hacen liberar a los cautivos de Yəhūdāh (*2 Crónicas* 28:12). Antes de esa guerra, en el mismo reino, [[Shallum-fils-de-Yavesh|otro Shallum]] mató al **mèlèkh** para ocupar su lugar. Solo aguantó un mes (*2 Reyes* 15:10-13). Nada permite relacionar a los dos hombres. Del padre de Yəḥizqiyyāhū solo tenemos el nombre.
+Shallum es el padre de [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], uno de los jefes de [[ʾEfrayim|ʾÈfřayim]] que hacen liberar a los cautivos de [[Yehudah|Yəhūdāh]] (*2 Crónicas* 28:12). Antes de esa guerra, en el mismo reino, [[Shallum-fils-de-Yavesh|otro Shallum]] mató al **mèlèkh** para ocupar su lugar. Solo aguantó un mes (*2 Reyes* 15:10-13). Nada permite relacionar a los dos hombres. Del padre de [[Yeḥizqiyyahu|Yəḥizqiyyāhū]] solo tenemos el nombre.
 
 ## Ver también
 

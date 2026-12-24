@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammay* / שַׁמַּי). No se sabe qué significa este nombre.
 
 ## Un hijo con nombre de ciudad
 
-Shammay es hijo de [[Reqem-fils-de-Ḥevron|Řèqèm]] y padre de [[Maʿon-fils-de-Shammay|Māʿōn]] (*1 Crónicas* 2:44-45). La familia se vincula a Kālév, hijo de Ḥètsřōn, en la tribu de Yəhūdāh.
+Shammay es hijo de [[Reqem-fils-de-Ḥevron|Řèqèm]] y padre de [[Maʿon-fils-de-Shammay|Māʿōn]] (*1 Crónicas* 2:44-45). La familia se vincula a [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], en la tribu de [[Yehudah|Yəhūdāh]].
 
-Unos versículos más arriba, otro [[Shammay-fils-d-ʾOnam|Shammay]] es hijo de ʾŌnām. Un tercero aparece en el capítulo 4. Los tres son de Yəhūdāh. A este se lo reconoce por su hijo, cuyo nombre es también el de una ciudad del mediodía.
+Unos versículos más arriba, otro [[Shammay-fils-d-ʾOnam|Shammay]] es hijo de [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. Un tercero aparece en el capítulo 4. Los tres son de [[Yehudah|Yəhūdāh]]. A este se lo reconoce por su hijo, cuyo nombre es también el de una ciudad del mediodía.
 
 ## Ver también
 

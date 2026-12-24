@@ -7,13 +7,13 @@
 - *pe*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pədāyāh* / פְּדָיָה) significa «**YHWH** ha rescatado», como se paga para dejar libre a alguien.
 
 ## Una familia de Binyāmin
 
-Pədāyāh es el tercer antepasado de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Nehemías* 11:7). Su tribu, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], vive muy cerca de Yəřūshālayim, por el lado del septentrión. Después de la vuelta de Bāvèl, una parte de su gente se queda en los pueblos, en Gèvaʿ, en Béth ʾÉl, en ʿĂnāthōth (*Nehemías* 11:31-32). Otros vienen a habitar la ciudad, como Sallūʾ. El texto no dice dónde había vivido Pədāyāh.
+Pədāyāh es el tercer antepasado de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Nehemías* 11:7). Su tribu, [[Binyamin|Binyāmin]], vive muy cerca de [[Yerushalayim|Yəřūshālayim]], por el lado del septentrión. Después de la vuelta de [[Bavel|Bāvèl]], una parte de su gente se queda en los pueblos, en [[Gevaʿ|Gèvaʿ]], en [[Bet-ʾEl|Béth ʾÉl]], en [[ʿAnatot|ʿĂnāthōth]] (*Nehemías* 11:31-32). Otros vienen a habitar la ciudad, como [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. El texto no dice dónde había vivido Pədāyāh.
 
 ## Ver también
 

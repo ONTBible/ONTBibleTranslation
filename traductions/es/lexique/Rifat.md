@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Řīfath* / רִיפַת) es el segundo hijo de [[Gomer|Gomèř]]. Flavio Josefo veía en él a los paflagonios, un pueblo de la orilla del mar Negro, al septentrión de la Turquía de hoy. Otros han pensado en un río de la misma costa, o en unas montañas lejanas. ==Nada es seguro.==
 

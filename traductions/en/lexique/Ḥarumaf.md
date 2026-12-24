@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Ḥăřūmaf* / חֲרוּמַף) may mean “with a flattened nose”. The end of the name looks like *ʾaf*, the nose.
 
 ## The father of the one who builds at home
 
-Ḥăřūmaf has a son, [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]], who repairs the wall of Yəřūshālayim. He does it “*opposite his house*” (*Nehemiah* 3:10). So the family lived against the wall, or very close to it. The book does not say whether Ḥăřūmaf still lived there. His name is not found in any other passage.
+Ḥăřūmaf has a son, [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]], who repairs the wall of [[Yerushalayim|Yəřūshālayim]]. He does it “*opposite his house*” (*Nehemiah* 3:10). So the family lived against the wall, or very close to it. The book does not say whether Ḥăřūmaf still lived there. His name is not found in any other passage.
 
 ## See also
 

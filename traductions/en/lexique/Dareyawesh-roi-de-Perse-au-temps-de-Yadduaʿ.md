@@ -9,13 +9,13 @@
 - *w*: as in “week”, with rounded lips.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Dāřəyāwèsh* / דָּרְיָוֶשׁ) is a Persian name. Hebrew does not give its meaning.
 
 ## A king to date registers
 
-The names of the heads of families are written down, among the Ləwiyyim and among the **kohănīm**. The book says up to when: the Ləwiyyim up to the high **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], the **kohănīm** up to the “*reign of Dāřəyāwèsh the Persian*” (*Nehemiah* 12:22).
+The names of the heads of families are written down, among the [[Lewi|Ləwiyyim]] and among the **kohănīm**. The book says up to when: the [[Lewi|Ləwiyyim]] up to the high **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], the **kohănīm** up to the “*reign of Dāřəyāwèsh the Persian*” (*Nehemiah* 12:22).
 
 Which one? Three kings of Persia bore this name. The [[Dareyawesh-melekh-de-Paras|first]] was reigning when the house of God was rebuilt. This one is more recent: he is the second or the third. The text does not allow us to choose.
 

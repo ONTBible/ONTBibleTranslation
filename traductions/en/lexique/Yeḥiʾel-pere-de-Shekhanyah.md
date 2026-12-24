@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
 
 ## His name, twice in the affair
 
-His son [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] stands up before ʿÈzřāʾ and proposes sending away the foreign wives (*Ezra* 10:2). He is of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]].
+His son [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] stands up before [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and proposes sending away the foreign wives (*Ezra* 10:2). He is of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]].
 
-A little further on comes the list of the men who have married a foreign woman. In this same family of ʿÉlām, we read: [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél]] (*Ezra* 10:26). ==It may be that this is his father.== Shəkhanyāh would then have spoken against a marriage in his own house. The text does not say so.
+A little further on comes the list of the men who have married a foreign woman. In this same family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], we read: [[Yeḥiʾel-mari-d-une-etrangere-chez-ʿElam|Yəḥīʾél]] (*Ezra* 10:26). ==It may be that this is his father.== [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] would then have spoken against a marriage in his own house. The text does not say so.
 
 ## See also
 

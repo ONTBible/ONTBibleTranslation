@@ -8,21 +8,21 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Buqqī* / בֻּקִּי). El sentido de este nombre no es seguro.
 
 ## El quinto desde ʾAhăřon
 
-Los **kohănīm** se transmiten su cargo de padre a hijo. Buqqī es el quinto de la cadena: ʾAhăřon, ʾÈlʿāzāř, Pīnəḥās, [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]], y luego él (*1 Crónicas* 5:31 (6:5)). Una segunda lista da los mismos nombres en el mismo orden (*1 Crónicas* 6:36 (6:51)).
+Los **kohănīm** se transmiten su cargo de padre a hijo. Buqqī es el quinto de la cadena: [[ʾAharon|ʾAhăřon]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], [[Pinḥas|Pīnəḥās]], [[ʾAvishuaʿ-fils-de-Pineḥas|ʾĂvīshūaʿ]], y luego él (*1 Crónicas* 5:31 (6:5)). Una segunda lista da los mismos nombres en el mismo orden (*1 Crónicas* 6:36 (6:51)).
 
 Tiene por hijo a [[ʿUzzi-fils-de-Buqqi|ʿUzzī]]. El texto no cuenta nada de su vida ni dice dónde servía.
 
 ## Siglos más tarde
 
-El nombre de Buqqī vuelve en el libro de *Esdras*. ʿÈzřāʾ llega de Bāvèl con una carta del **mèlèkh** de Persia. El libro dice de dónde viene: quince antepasados, uno por uno, hasta ʾAhăřon. Buqqī es uno de ellos (*Esdras* 7:4).
+El nombre de Buqqī vuelve en el libro de *Esdras*. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llega de [[Bavel|Bāvèl]] con una carta del **mèlèkh** de Persia. El libro dice de dónde viene: quince antepasados, uno por uno, hasta [[ʾAharon|ʾAhăřon]]. Buqqī es uno de ellos (*Esdras* 7:4).
 
-Otro [[Buqqi-fils-de-Yogli|Buqqī]], de la tribu de Dān, recibe el encargo de repartir el país en tiempos de Moshèh (*Números* 34:22).
+Otro [[Buqqi-fils-de-Yogli|Buqqī]], de la tribu de [[Dan|Dān]], recibe el encargo de repartir el país en tiempos de [[Mosheh|Moshèh]] (*Números* 34:22).
 
 ## Ver también
 

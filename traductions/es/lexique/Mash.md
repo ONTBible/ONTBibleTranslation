@@ -6,7 +6,7 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Mash* / מַשׁ) — ==no se sabe== qué pueblo o qué lugar designa este nombre. Se lo ha relacionado con el monte Masius, una cadena al septentrión de Mesopotamia, en la Turquía de hoy. El vínculo solo se apoya en el parecido de los nombres, y los textos asirios llaman a esa montaña de otra manera. Josefo pensaba en un país muy distinto, a la orilla del golfo Pérsico.
 
@@ -14,9 +14,9 @@
 
 Aparece una vez, el último de los cuatro hijos de [[ʾĂřām]] (*Génesis* 10:23), y eso es todo.
 
-Y ni siquiera el nombre es seguro. *1 Crónicas* 1:17 copia la lista y escribe ==Mèshèkh==. La Septuaginta lee lo mismo en *Génesis*: *Mosokh*. Ahora bien, [[Mèshèkh]] es también el nombre de un hijo de [[Yafet|Yèfèth]] (*Génesis* 10:2). Un copista pudo añadir una letra para dar con un nombre conocido, o perder una; el texto no permite decirlo. Se conserva aquí lo que escribe el hebreo de *Génesis*.
+Y ni siquiera el nombre es seguro. *1 Crónicas* 1:17 copia la lista y escribe [[Meshekh|Mèshèkh]]. La Septuaginta lee lo mismo en *Génesis*: *Mosokh*. Ahora bien, [[Mèshèkh]] es también el nombre de un hijo de [[Yafet|Yèfèth]] (*Génesis* 10:2). Un copista pudo añadir una letra para dar con un nombre conocido, o perder una; el texto no permite decirlo. Se conserva aquí lo que escribe el hebreo de *Génesis*.
 
-Lo mismo le ocurrió a [[Rifat|Řīfath]], que *1 Crónicas* 1:6 escribe *Dīfath*: ==las listas genealógicas varían de un libro a otro, y esa variación es un hecho del corpus==, no un error que haya que corregir.
+Lo mismo le ocurrió a [[Rifat|Řīfath]], que *1 Crónicas* 1:6 escribe [[Rifat|Dīfath]]: ==las listas genealógicas varían de un libro a otro, y esa variación es un hecho del corpus==, no un error que haya que corregir.
 
 ## Ver también
 

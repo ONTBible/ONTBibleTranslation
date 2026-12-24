@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shūnī* / שׁוּנִי). No se sabe qué significa este nombre.
 
 ## Tercero en las dos listas
 
-Shūnī es el tercer hijo de [[Gad-fils-de-Yaʿaqov|Gād]]. Se lo nombra dos veces, en dos momentos importantes: la partida de la familia hacia Mitsřayim (*Génesis* 46:16), y el recuento del pueblo antes de la entrada en Kənaʿan (*Números* 26:15).
+Shūnī es el tercer hijo de [[Gad-fils-de-Yaʿaqov|Gād]]. Se lo nombra dos veces, en dos momentos importantes: la partida de la familia hacia [[Mitsrayim|Mitsřayim]] (*Génesis* 46:16), y el recuento del pueblo antes de la entrada en [[Kenaʿan|Kənaʿan]] (*Números* 26:15).
 
-La primera vez, es un nieto de Yaʿăqov entre otros. La segunda, su nombre es el de un clan entero. La Biblia no dice nada de lo que le pasó entre las dos.
+La primera vez, es un nieto de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] entre otros. La segunda, su nombre es el de un clan entero. La Biblia no dice nada de lo que le pasó entre las dos.
 
 ## Ver también
 

@@ -4,13 +4,13 @@
 
 *pah-LAHL* — the stress is on *LAHL*.
 
-## The shém
+## The **Shém**
 
 (*Pālāl* / פָּלָל) probably comes from the verb *pālal*, to judge, to decide between two people.
 
 ## At the foot of the king's tower
 
-Pālāl works in a place full of history. He repairs the wall facing the angle and the tower “*that comes out from the king's house, the upper one*”, near the courtyard of the guard (*Nehemiah* 3:25). There has been no king in Yəřūshālayim for a long time, but the place keeps its name. It was in the courtyard of the guard that Yiřməyāhū, the **nāvīʾ**, who carried the word of **YHWH**, had been locked up while the army of Bāvèl surrounded the city (*Jeremiah* 32:2). After Pālāl comes [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
+Pālāl works in a place full of history. He repairs the wall facing the angle and the tower “*that comes out from the king's house, the upper one*”, near the courtyard of the guard (*Nehemiah* 3:25). There has been no king in [[Yerushalayim|Yəřūshālayim]] for a long time, but the place keeps its name. It was in the courtyard of the guard that [[Yirmeyahu|Yiřməyāhū]], the **nāvīʾ**, who carried the word of **YHWH**, had been locked up while the army of [[Bavel|Bāvèl]] surrounded the city (*Jeremiah* 32:2). After Pālāl comes [[Pedayah-fils-de-Parʿosh|Pədāyāh]].
 
 ## See also
 

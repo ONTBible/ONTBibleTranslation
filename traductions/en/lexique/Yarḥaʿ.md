@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
-(*Yařḥāʿ* / יַרְחָע). We do not know what this name means. It probably comes from the language of Mitsřayim.
+(*Yařḥāʿ* / יַרְחָע). We do not know what this name means. It probably comes from the language of [[Mitsrayim|Mitsřayim]].
 
 ## From service to the family
 
-[[Sheshan|Shéshān]], a man of Yəhūdāh, has a servant who comes from Mitsřayim: Yařḥāʿ. He has no son to leave his house to. So he gives his daughter to Yařḥāʿ as his **ʾishshāh**, his wife (*1 Chronicles* 2:34-35).
+[[Sheshan|Shéshān]], a man of [[Yehudah|Yəhūdāh]], has a servant who comes from [[Mitsrayim|Mitsřayim]]: Yařḥāʿ. He has no son to leave his house to. So he gives his daughter to Yařḥāʿ as his **ʾishshāh**, his wife (*1 Chronicles* 2:34-35).
 
-==The people of Yisřāʾél had been slaves in Mitsřayim; here, it is the man from Mitsřayim who serves a son of Yisřāʾél.== He becomes his son-in-law. The son who is born, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], enters the list of Yəhūdāh, and thirteen generations are written there starting from him.
+==The people of [[Yisraʾel|Yisřāʾél]] had been slaves in [[Mitsrayim|Mitsřayim]]; here, it is the man from [[Mitsrayim|Mitsřayim]] who serves a son of [[Yisraʾel|Yisřāʾél]].== He becomes his son-in-law. The son who is born, [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], enters the list of [[Yehudah|Yəhūdāh]], and thirteen generations are written there starting from him.
 
 ## See also
 

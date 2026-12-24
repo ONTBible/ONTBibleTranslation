@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Shèlaḥ* / שֶׁלַח). Se oye en él *shālaḥ* (שָׁלַח), ==enviar==. Es el verbo de **shālīaḥ**, aquel a quien se envía con un encargo.
 
@@ -21,7 +21,7 @@ Es hijo de [[ʾAřpakhshad]], y padre de [[ʿÉvèř]] (*Génesis* 10:24). El te
 
 Es por él por donde pasa la línea para llegar a [[ʾAvřām]]. La antigua traducción griega añade incluso a un hombre antes de él, llamado Kainán. El texto hebreo no lo conoce.
 
-A la ONT le gusta oír *enviar* en su nombre. El verbo volverá por todas partes después: **YHWH** enviará a Moshèh, y luego a los **nəvīʾīm**. Es una lectura, y no prueba nada sobre el origen del nombre.
+A la ONT le gusta oír *enviar* en su nombre. El verbo volverá por todas partes después: **YHWH** enviará a [[Mosheh|Moshèh]], y luego a los **nəvīʾīm**. Es una lectura, y no prueba nada sobre el origen del nombre.
 
 ## Ver también
 

@@ -6,17 +6,17 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל) — two divine names side by side. *Yo-*, the short form of the Name that opens so many **shémōth**, and **ʾÉl**. ==**YHWH** is **ʾÉl**.== This is the most common reading; a few scholars look for the name elsewhere, in Phoenician or Arabic.
 
-It is the name of [[ʾÉliyyāhū]] ==the other way round==. He says *ʾÉliyyāhū*, my **ʾÉl** is **YHWH**. This one says *Yōʾél*: **YHWH** is **ʾÉl**. The same two pieces, in the other order, and ==the same sentence==.
+It is the name of [[ʾÉliyyāhū]] ==the other way round==. He says [[ʾEliyyahu|ʾÉliyyāhū]], my **ʾÉl** is **YHWH**. This one says *Yōʾél*: **YHWH** is **ʾÉl**. The same two pieces, in the other order, and ==the same sentence==.
 
 ## A very common name
 
-The Hebrew text writes it for ==at least a dozen men==, almost all in the lists of *Chronicles*, *ʿÈzřāʾ* and *Nəḥèmyāh*: Levites, heads of families, a warrior of [[Dāwid]]. The first one we meet is ==the eldest son of [[Shemuʾel|Shəmūʾél]]==, appointed judge in Bəʾéř-Shèvaʿ with his brother, and who ==takes gifts and bends the law== (*1 Samuel* 8:2-3). It is because of him and his brother that the people ask for a king.
+The Hebrew text writes it for ==at least a dozen men==, almost all in the lists of *Chronicles*, *ʿÈzřāʾ* and *Nəḥèmyāh*: [[Lewi|Ləwiyyim]], heads of families, a warrior of [[Dāwid]]. The first one we meet is ==the eldest son of [[Shemuʾel|Shəmūʾél]]==, appointed judge in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] with his brother, and who ==takes gifts and bends the law== (*1 Samuel* 8:2-3). It is because of him and his brother that the people ask for a king.
 
-The one this entry is about is ==the **nāvīʾ**==, son of Pəthūʾél (*Joel* 1:1).
+The one this entry is about is ==the **nāvīʾ**==, son of [[Petuʾel|Pəthūʾél]] (*Joel* 1:1).
 
 ## A book without a date
 

@@ -8,23 +8,23 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾĔlītsāfān* / אֱלִיצָפָן). El nombre significa «**ʾÉl** ha protegido». Se encuentra también bajo una forma más corta, *ʾÈltsāfān*.
 
 ## Dos muertos que llevar
 
-Dos hijos de ʾAhăřon, Nādāv y ʾĂvīhūʾ, acaban de morir. Habían presentado ante **YHWH** un fuego que él no había pedido, y un fuego los quemó.
+Dos hijos de [[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] y [[ʾAvihuʾ|ʾĂvīhūʾ]], acaban de morir. Habían presentado ante **YHWH** un fuego que él no había pedido, y un fuego los quemó.
 
-Moshèh llama a dos de sus parientes, ʾĔlītsāfān y su hermano [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]: «*Acérquense, llévense a sus hermanos de delante del santuario*» (*Levítico* 10:4). Los toman en sus túnicas y los sacan fuera del campamento. ʾAhăřon, por su parte, guarda silencio.
+[[Mosheh|Moshèh]] llama a dos de sus parientes, ʾĔlītsāfān y su hermano [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]: «*Acérquense, llévense a sus hermanos de delante del santuario*» (*Levítico* 10:4). Los toman en sus túnicas y los sacan fuera del campamento. [[ʾAharon|ʾAhăřon]], por su parte, guarda silencio.
 
 ## Los objetos más preciosos
 
-ʾĔlītsāfān llega a ser el jefe de las familias de [[Qehat|Qəhāth]] (*Números* 3:30). Acampan al mediodía de la tienda de **YHWH**. Velan por el arca, la mesa, el candelabro y los altares, y los llevan al hombro durante la marcha.
+ʾĔlītsāfān llega a ser el jefe de las familias de [[Qehat|Qəhāth]] (*Números* 3:30). Acampan al mediodía de la tienda de **YHWH**. Velan por el arca de **YHWH**, la mesa, el candelabro y los altares, y los llevan al hombro durante la marcha.
 
 ## Su familia, siglos después
 
-Sus descendientes siguen sirviendo. Cuando Dāwid hace subir el arca a Yəřūshālayim, son doscientos, conducidos por [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Crónicas* 15:8). Más tarde aún, en tiempos del **mèlèkh** Yəḥizqiyyāhū, dos de ellos ayudan a limpiar el Templo (*2 Crónicas* 29:13).
+Sus descendientes siguen sirviendo. Cuando [[Dawid|Dāwid]] hace subir el arca a [[Yerushalayim|Yəřūshālayim]], son doscientos, conducidos por [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Crónicas* 15:8). Más tarde aún, en tiempos del **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], dos de ellos ayudan a limpiar el Templo (*2 Crónicas* 29:13).
 
 ## Ver también
 

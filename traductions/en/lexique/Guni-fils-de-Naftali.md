@@ -6,19 +6,19 @@
 
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Gūnī* / גּוּנִי). We do not know what this name means.
 
 ## Grandson of Bilhāh
 
-Gūnī is the second of the four sons of [[Naftali|Naftālī]] (*Genesis* 46:24). His grandmother is [[Bilhah|Bilhāh]], the servant whom Lāvān had given to his daughter Řāḥél. The list arranges the family by its mothers, and counts seven people who came from Bilhāh (*Genesis* 46:25).
+Gūnī is the second of the four sons of [[Naftali|Naftālī]] (*Genesis* 46:24). His grandmother is [[Bilhah|Bilhāh]], the servant whom [[Lavan|Lāvān]] had given to his daughter [[Raḥel|Řāḥél]]. The list arranges the family by its mothers, and counts seven people who came from [[Bilhah|Bilhāh]] (*Genesis* 46:25).
 
-*1 Chronicles* 7:13 remembers it too. It names the four brothers, then adds only: “*sons of Bilhāh*”. For the tribe of Naftālī, it gives nothing else.
+*1 Chronicles* 7:13 remembers it too. It names the four brothers, then adds only: “*sons of [[Bilhah|Bilhāh]]*”. For the tribe of [[Naftali|Naftālī]], it gives nothing else.
 
 ## The clan
 
-On the banks of the Yařdén, Gūnī's descendants form “*the clan of the Gūnī*” (*Numbers* 26:48). Another [[Guni-pere-de-ʿAvdiʾel|Gūnī]], of the tribe of Gād, lived to the east of the river (*1 Chronicles* 5:15).
+On the banks of the [[Yarden|Yařdén]], Gūnī's descendants form “*the clan of the Gūnī*” (*Numbers* 26:48). Another [[Guni-pere-de-ʿAvdiʾel|Gūnī]], of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], lived to the east of the river (*1 Chronicles* 5:15).
 
 ## See also
 

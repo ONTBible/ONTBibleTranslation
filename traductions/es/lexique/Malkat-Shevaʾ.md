@@ -10,15 +10,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
-(*Malkath Shəvāʾ* / מַלְכַּת־שְׁבָא), «la **malkāh** de Shəvāʾ»: la reina de ese país. La Biblia no da nunca el nombre de ella. Siempre la llama así.
+(*Malkath Shəvāʾ* / מַלְכַּת־שְׁבָא), «la **malkāh** de [[Shevaʾ|Shəvāʾ]]»: la reina de ese país. La Biblia no da nunca el nombre de ella. Siempre la llama así.
 
 ## Enigmas para un mèlèkh
 
 La fama de [[Shelomoh|Shəlomoh]] ha llegado hasta ella. No se la cree demasiado. Decide, pues, ir a ver, y «*ponerlo a prueba con enigmas*» (*1 Reyes* 10:1).
 
-Entra en Yəřūshālayim con un séquito muy grande. Sus camellos llevan aromas, mucho oro y piedras preciosas. Va al encuentro del **mèlèkh** y le dice «*todo lo que tenía en el **lév***», todo lo que ocupaba sus pensamientos (*1 Reyes* 10:2). Él responde a cada pregunta. Nada se le escapa.
+Entra en [[Yerushalayim|Yəřūshālayim]] con un séquito muy grande. Sus camellos llevan aromas, mucho oro y piedras preciosas. Va al encuentro del **mèlèkh** y le dice «*todo lo que tenía en el **lév***», todo lo que ocupaba sus pensamientos (*1 Reyes* 10:2). Él responde a cada pregunta. Nada se le escapa.
 
 Los enigmas mismos no se recogen. Nos gustaría conocerlos.
 
@@ -30,19 +30,19 @@ Entonces habla. Así que era verdad, dice, lo que había oído en mi país. «*N
 
 ## Lo que dice de YHWH
 
-Esta reina extranjera habla también de **YHWH**. Lo bendice por haber puesto a Shəlomoh en el trono de Yisřāʾél. Dice incluso por qué lo puso allí: «*para hacer **mishpāt** y **tsədāqāh***», para juzgar rectamente y actuar con justicia (*1 Reyes* 10:9).
+Esta reina extranjera habla también de **YHWH**. Lo bendice por haber puesto a [[Shelomoh|Shəlomoh]] en el trono de [[Yisraʾel|Yisřāʾél]]. Dice incluso por qué lo puso allí: «*para hacer **mishpāt** y **tsədāqāh***», para juzgar rectamente y actuar con justicia (*1 Reyes* 10:9).
 
-El texto no dice si ella se puso a servir a **YHWH**. Lo llama «*tu **ʾĔlohīm***», hablando a Shəlomoh.
+El texto no dice si ella se puso a servir a **YHWH**. Lo llama «*tu **ʾĔlohīm***», hablando a [[Shelomoh|Shəlomoh]].
 
 ## Los regalos y la partida
 
 Ofrece ciento veinte *kikkař* de oro, un peso enorme, varias toneladas. Da también piedras preciosas y aromas. Nunca más llegaron tantos, dice el relato (*1 Reyes* 10:10).
 
-Shəlomoh le da a cambio todo lo que ella desea y todo lo que pide. Luego regresa a su país con sus siervos (*1 Reyes* 10:13). *2 Crónicas* 9 cuenta la misma visita, casi con las mismas palabras.
+[[Shelomoh|Shəlomoh]] le da a cambio todo lo que ella desea y todo lo que pide. Luego regresa a su país con sus siervos (*1 Reyes* 10:13). *2 Crónicas* 9 cuenta la misma visita, casi con las mismas palabras.
 
 ## Yéshūaʿ habla de ella
 
-Muchos siglos más tarde, Yéshūaʿ la pone de ejemplo a la gente de su tiempo. La llama la reina del mediodía. Vino del fin del mundo para oír la sabiduría de Shəlomoh, dice, «*y aquí hay más que Shəlomoh*» (*Mateo* 12:42; *Lucas* 11:31).
+Muchos siglos más tarde, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la pone de ejemplo a la gente de su tiempo. La llama la reina del mediodía. Vino del fin del mundo para oír la sabiduría de [[Shelomoh|Shəlomoh]], dice, «*y aquí hay más que [[Shelomoh|Shəlomoh]]*» (*Mateo* 12:42; *Lucas* 11:31).
 
 ## Cómo lo sabemos
 

@@ -9,19 +9,19 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥītūv* / אֲחִיטוּב). El nombre significa «mi hermano es bondad». Reúne *ʾāḥ*, «hermano», y *tūv*, lo que es bueno, de la misma familia que **tōv**.
 
 ## Los mismos tres nombres, dos veces
 
-En la lista de los **kohănīm** se lee primero: ʾĂmařyāh, [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], Tsādōq (*1 Crónicas* 5:33-34 (6:7-8)). Ese Tsādōq sirve bajo Dāwid. Cuatro versículos más adelante, los mismos tres nombres vuelven, en el mismo orden: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], ʾĂḥītūv, [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Crónicas* 5:37-38 (6:11-12)). Aquí se trata del segundo ʾĂḥītūv.
+En la lista de los **kohănīm** se lee primero: [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]], [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Crónicas* 5:33-34 (6:7-8)). Ese [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] sirve bajo [[Dawid|Dāwid]]. Cuatro versículos más adelante, los mismos tres nombres vuelven, en el mismo orden: [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], ʾĂḥītūv, [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Crónicas* 5:37-38 (6:11-12)). Aquí se trata del segundo ʾĂḥītūv.
 
 En una familia donde se repetían los nombres de los antepasados, es posible. También pudo un copista escribir dos veces la misma serie. El texto no permite elegir.
 
 ## Un antepasado de ʿÈzřāʾ
 
-El linaje de ʿÈzřāʾ, el escriba que volvió de Bāvèl, pasa por él: «*hijo de Shallūm, hijo de Tsādōq, hijo de ʾĂḥītūv*» (*Esdras* 7:2). Habría vivido en tiempos de los reyes de Yəhūdāh, unas generaciones antes de que ardiera el templo. No se cuenta nada de su vida.
+El linaje de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el escriba que volvió de [[Bavel|Bāvèl]], pasa por él: «*hijo de [[Shallum-fils-de-Tsadoq|Shallūm]], hijo de [[Tsadoq-pere-de-Shallum|Tsādōq]], hijo de ʾĂḥītūv*» (*Esdras* 7:2). Habría vivido en tiempos de los reyes de [[Yehudah|Yəhūdāh]], unas generaciones antes de que ardiera el templo. No se cuenta nada de su vida.
 
 ## Ver también
 

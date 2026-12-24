@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Řèfaḥ* / רֶפַח). No se sabe qué significa este nombre.
 
 ## Hacia Yəhōshuaʿ
 
-Después de hablar de Shèʾĕřāh, la mujer que construye ciudades, la lista de ʾÈfřayim prosigue: «*y Řèfaḥ, su hijo*» (*1 Crónicas* 7:25). Su padre es probablemente [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]].
+Después de hablar de [[Sheʾerah|Shèʾĕřāh]], la mujer que construye ciudades, la lista de [[ʾEfrayim|ʾÈfřayim]] prosigue: «*y Řèfaḥ, su hijo*» (*1 Crónicas* 7:25). Su padre es probablemente [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]].
 
-Esta serie de nombres lleva a alguna parte. Termina dos versículos más adelante con Yəhōshuaʿ, hijo de Nūn, el que hará entrar al pueblo en el país (*1 Crónicas* 7:27).
+Esta serie de nombres lleva a alguna parte. Termina dos versículos más adelante con [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nun|Nūn]], el que hará entrar al pueblo en el país (*1 Crónicas* 7:27).
 
 ## Ver también
 

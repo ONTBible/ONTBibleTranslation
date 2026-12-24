@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Mikhřī* / מִכְרִי). The name resembles the verb *mākhař*, “to sell”. The meaning remains uncertain.
 
 ## A grandfather from Binyāmin
 
-Mikhřī is the father of [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] and the grandfather of [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], who lives in Yəřūshālayim after the return from Bāvèl (*1 Chronicles* 9:8). No other man in the Bible has this name. We do not know where he himself lived. Two generations before the grandson, he was perhaps still among the deported.
+Mikhřī is the father of [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] and the grandfather of [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], who lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 9:8). No other man in the Bible has this name. We do not know where he himself lived. Two generations before the grandson, he was perhaps still among the deported.
 
 ## See also
 

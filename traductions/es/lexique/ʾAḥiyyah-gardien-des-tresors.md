@@ -9,13 +9,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה) significa «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Dos clases de tesoros
 
-Después de los porteros, el libro pasa a los guardianes de las riquezas. El primero nombrado es ʾĂḥiyyāh, un hombre de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Tiene a su cargo los tesoros de la casa de Dios, y los de las cosas dadas a **YHWH** (*1 Crónicas* 26:20). Estas últimas vienen en parte de las guerras, como el botín ofrecido por Dāwid (*1 Crónicas* 26:26-27). El versículo no da ni su padre ni su ciudad.
+Después de los porteros, el libro pasa a los guardianes de las riquezas. El primero nombrado es ʾĂḥiyyāh, un hombre de [[Lewi|Léwī]]. Tiene a su cargo los tesoros de la casa de Dios, y los de las cosas dadas a **YHWH** (*1 Crónicas* 26:20). Estas últimas vienen en parte de las guerras, como el botín ofrecido por [[Dawid|Dāwid]] (*1 Crónicas* 26:26-27). El versículo no da ni su padre ni su ciudad.
 
 ## El mismo nombre
 

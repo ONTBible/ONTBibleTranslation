@@ -6,15 +6,15 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Paltīʾél* / פַּלְטִיאֵל). El nombre significa «liberación de **ʾÉl**», liberación de Dios.
 
 ## Uno de los diez
 
-«*Estos son los nombres de los hombres que repartirán para ustedes la tierra*», dice **YHWH** a Moshèh (*Números* 34:17). Paltīʾél, hijo de [[ʿAzzan|ʿAzzān]], es uno de ellos. Responde por la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] (*Números* 34:26).
+«*Estos son los nombres de los hombres que repartirán para ustedes la tierra*», dice **YHWH** a [[Mosheh|Moshèh]] (*Números* 34:17). Paltīʾél, hijo de [[ʿAzzan|ʿAzzān]], es uno de ellos. Responde por la tribu de [[Yissakhar|Yissākhāř]] (*Números* 34:26).
 
-El reparto se hace por sorteo: el jefe no elige el lote de su tribu. El de Yissākhāř sale el cuarto entre los siete últimos (*Josué* 19:17).
+El reparto se hace por sorteo: el jefe no elige el lote de su tribu. El de [[Yissakhar|Yissākhāř]] sale el cuarto entre los siete últimos (*Josué* 19:17).
 
 ## Ver también
 

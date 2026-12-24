@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Səřāyāhū* / שְׂרָיָהוּ) significa «Yāhū se mantiene firme». *Yāhū* es una forma corta de **YHWH**.
 
 ## Una orden que fracasa
 
-Səřāyāhū es «*hijo de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]*». El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le encarga, con otros dos hombres, ir a prender a Bāřūkh y a Yiřməyāhū (*Jeremías* 36:26).
+Səřāyāhū es «*hijo de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]*». El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] le encarga, con otros dos hombres, ir a prender a [[Barukh|Bāřūkh]] y a [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:26).
 
 Los dos hombres ya se habían puesto a salvo: unos responsables del palacio les habían aconsejado esconderse sin decir dónde. El texto añade que el propio **YHWH** los ocultaba.
 

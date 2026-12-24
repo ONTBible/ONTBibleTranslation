@@ -8,15 +8,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdāh* / יְהוּדָה). When Léʾāh gives her son this name, she links it to the verb “to praise”: “*This time, I will praise **YHWH***” (*Genesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה). When [[Leʾah|Léʾāh]] gives her son this name, she links it to the verb “to praise”: “*This time, I will praise **YHWH***” (*Genesis* 29:35).
 
 ## A Yəhūdāh from the tribe of Binyāmin
 
-The name is that of one tribe, and this man is from another: he is listed with the people of Binyāmin. The text calls him “*son of ha-Sənūʾāh*”. It is probably a family name ([[Senaʾah|Sənāʾāh]]).
+The name is that of one tribe, and this man is from another: he is listed with the people of [[Binyamin|Binyāmin]]. The text calls him “*son of ha-Sənūʾāh*”. It is probably a family name ([[Senaʾah|Sənāʾāh]]).
 
-He has a charge in Yəřūshālayim: “*over the city, as second*” (*Nehemiah* 11:9). It can also be understood as “*over the second city*”, for a district had that name (*2 Kings* 22:14).
+He has a charge in [[Yerushalayim|Yəřūshālayim]]: “*over the city, as second*” (*Nehemiah* 11:9). It can also be understood as “*over the second city*”, for a district had that name (*2 Kings* 22:14).
 
 ## See also
 

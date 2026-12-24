@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Shimshay* / שִׁמְשַׁי). The name is taken from the word “sun”.
 
@@ -19,9 +19,9 @@ Their letter to the **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] is co
 
 ## “Search in the book”
 
-The scribe knows what the archives hold. The letter suggests that the **mèlèkh** have a search made there for what his fathers noted about Yəřūshālayim. He will see there that this city has often rebelled, and that this is why it was destroyed (*Ezra* 4:15).
+The scribe knows what the archives hold. The letter suggests that the **mèlèkh** have a search made there for what his fathers noted about [[Yerushalayim|Yəřūshālayim]]. He will see there that this city has often rebelled, and that this is why it was destroyed (*Ezra* 4:15).
 
-The **mèlèkh** has a search made, and it is found. His answer is read before Řəḥūm and Shimshay. They go at once to Yəřūshālayim to have the building work stopped (*Ezra* 4:23).
+The **mèlèkh** has a search made, and it is found. His answer is read before [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] and Shimshay. They go at once to [[Yerushalayim|Yəřūshālayim]] to have the building work stopped (*Ezra* 4:23).
 
 ## How we know this
 

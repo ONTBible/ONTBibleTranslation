@@ -6,13 +6,13 @@
 
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Zīfāh* / זִיפָה). Es el nombre de su hermano Zīf, con un final de palabra femenino. No se sabe qué significa.
+(*Zīfāh* / זִיפָה). Es el nombre de su hermano [[Zif|Zīf]], con un final de palabra femenino. No se sabe qué significa.
 
 ## Dos nombres casi iguales
 
-«*Zīf y Zīfāh*»: la lista pone a los dos lado a lado, a la cabeza de los hijos de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Crónicas* 4:16). ¿Se trata de un hermano, o de una hermana? La línea dice «*hijos*», y esta palabra puede a veces abarcar a los dos. [[Zif|Zīf]] es también el nombre de una ciudad. Zīfāh podría ser una pequeña aldea vecina. El texto deja todo esto abierto.
+«[[Zif|Zīf]] *y Zīfāh*»: la lista pone a los dos lado a lado, a la cabeza de los hijos de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]] (*1 Crónicas* 4:16). ¿Se trata de un hermano, o de una hermana? La línea dice «*hijos*», y esta palabra puede a veces abarcar a los dos. [[Zif|Zīf]] es también el nombre de una ciudad. Zīfāh podría ser una pequeña aldea vecina. El texto deja todo esto abierto.
 
 ## Ver también
 

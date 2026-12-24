@@ -9,13 +9,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל) significa «mi fuerza es **ʾÉl**». **ʾÉl** es un nombre de Dios.
 
 ## El nombre número catorce
 
-La lista se detiene con él. ʿUzzīʾél desciende de [[Yedutun|Yədūthūn]], un maestro de canto de tiempos de Dāwid (*2 Crónicas* 29:14). Los catorce hombres no trabajan solos: cada uno va primero a buscar a sus hermanos (*2 Crónicas* 29:15). Traen también los objetos que ʾĀḥāz había desechado. Los vuelven a poner en buen estado y los colocan delante del altar de **YHWH** (*2 Crónicas* 29:19).
+La lista se detiene con él. ʿUzzīʾél desciende de [[Yedutun|Yədūthūn]], un maestro de canto de tiempos de [[Dawid|Dāwid]] (*2 Crónicas* 29:14). Los catorce hombres no trabajan solos: cada uno va primero a buscar a sus hermanos (*2 Crónicas* 29:15). Traen también los objetos que [[ʾAḥaz|ʾĀḥāz]] había desechado. Los vuelven a poner en buen estado y los colocan delante del altar de **YHWH** (*2 Crónicas* 29:19).
 
 ## Ver también
 

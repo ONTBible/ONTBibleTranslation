@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shāmīř* / שָׁמִיר) es también un nombre común: la zarza, que invade las viñas abandonadas (*Isaías* 5:6). No se sabe si el nombre del hombre viene de ahí.
 
 ## Una letra que hay que corregir
 
-Las letras escritas en el versículo dan Shāmūř. Pero los copistas anotaron en el margen que había que leer Shāmīř (*1 Crónicas* 24:24). Las dos letras en cuestión se parecen: una es apenas más larga que la otra. Shāmīř es un hombre de Léwī, de la casa de [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]. Es nombrado cuando las familias echan a suertes su lugar en el servicio de **YHWH**. Una ciudad de la montaña de ʾÈfřayim lleva el mismo nombre (*Jueces* 10:1).
+Las letras escritas en el versículo dan Shāmūř. Pero los copistas anotaron en el margen que había que leer Shāmīř (*1 Crónicas* 24:24). Las dos letras en cuestión se parecen: una es apenas más larga que la otra. Shāmīř es un hombre de [[Lewi|Léwī]], de la casa de [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]. Es nombrado cuando las familias echan a suertes su lugar en el servicio de **YHWH**. Una ciudad de la montaña de [[ʾEfrayim|ʾÈfřayim]] lleva el mismo nombre (*Jueces* 10:1).
 
 ## Ver también
 

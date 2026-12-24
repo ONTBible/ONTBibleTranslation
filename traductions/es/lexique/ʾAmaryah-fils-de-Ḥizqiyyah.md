@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). El nombre significa «Yāh ha prometido». *Yāh* es una forma corta de **YHWH**.
 
 ## En medio de cuatro padres
 
-El libro de [[Tsefanyah|Tsəfanyāh]] empieza con una larga serie de padres: Kūshī, Gədalyāh, ʾĂmařyāh, Ḥizqiyyāh (*Sofonías* 1:1). ʾĂmařyāh es el bisabuelo. De ordinario, un libro de este tipo nombra al padre y se detiene ahí.
+El libro de [[Tsefanyah|Tsəfanyāh]] empieza con una larga serie de padres: [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], ʾĂmařyāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Sofonías* 1:1). ʾĂmařyāh es el bisabuelo. De ordinario, un libro de este tipo nombra al padre y se detiene ahí.
 
 Si su propio padre, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]], es el **mèlèkh** que llevaba ese nombre, entonces ʾĂmařyāh era hijo de rey. El texto no lo dice. Ningún otro libro da a ese rey un hijo con ese nombre.
 

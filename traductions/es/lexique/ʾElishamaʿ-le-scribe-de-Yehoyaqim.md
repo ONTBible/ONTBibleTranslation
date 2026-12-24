@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) significa «**ʾÉl** ha oído».
 
@@ -16,13 +16,13 @@
 
 ʾĔlīshāmāʿ es el escriba del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: lleva los escritos del reino. Los **sāřīm**, los altos responsables, se reúnen en su sala, en el palacio.
 
-Es allí donde vienen a decirles que [[Barukh|Bāřūkh]] lee en público un rollo de [[Yirmeyahu|Yiřməyāhū]]. Lo hacen venir, él lee, y todos tienen miedo. Le aconsejan que se esconda con Yiřməyāhū, y que nadie sepa dónde (*Jeremías* 36:19).
+Es allí donde vienen a decirles que [[Barukh|Bāřūkh]] lee en público un rollo de [[Yirmeyahu|Yiřməyāhū]]. Lo hacen venir, él lee, y todos tienen miedo. Le aconsejan que se esconda con [[Yirmeyahu|Yiřməyāhū]], y que nadie sepa dónde (*Jeremías* 36:19).
 
 ## El rollo puesto aparte
 
 Antes de ir a hablar con el **mèlèkh**, dejan el rollo en la sala de ʾĔlīshāmāʿ. Cuentan el contenido, pero no llevan el objeto (*Jeremías* 36:20). ¿Querían protegerlo? El texto no lo dice.
 
-Yəhōyāqīm manda a buscarlo. [[Yehudi|Yəhūdī]] lo toma en la sala de ʾĔlīshāmāʿ y lo lee ante él. Termina en el brasero. El nombre de ʾĔlīshāmāʿ no figura entre los que suplicaron al **mèlèkh** que se detuviera.
+[[Yehoyaqim|Yəhōyāqīm]] manda a buscarlo. [[Yehudi|Yəhūdī]] lo toma en la sala de ʾĔlīshāmāʿ y lo lee ante él. Termina en el brasero. El nombre de ʾĔlīshāmāʿ no figura entre los que suplicaron al **mèlèkh** que se detuviera.
 
 ## El mismo nombre
 

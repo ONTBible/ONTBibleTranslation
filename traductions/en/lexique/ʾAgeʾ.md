@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *g*: always hard, as in “garden”.
 
-## The shém
+## The **Shém**
 
 (*ʾĀgéʾ* / אָגֵא). The name may mean “fugitive”.
 
 ## His son did not flee
 
-ʾĀgéʾ is named once, as the father of [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], one of the first three fighters of Dāwid (*2 Samuel* 23:11). He is a Hăřāřī: this name may come from the word *hař*, the mountain.
+ʾĀgéʾ is named once, as the father of [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], one of the first three fighters of [[Dawid|Dāwid]] (*2 Samuel* 23:11). He is a [[Harari|Hăřāřī]]: this name may come from the word *hař*, the mountain.
 
-The Pəlishtīm had gathered near a field of lentils, and everyone was fleeing before them. His son stayed alone in the middle of the field and defended it. Of ʾĀgéʾ himself, nothing is told.
+The [[Pelishtim|Pəlishtīm]] had gathered near a field of lentils, and everyone was fleeing before them. His son stayed alone in the middle of the field and defended it. Of ʾĀgéʾ himself, nothing is told.
 
 ## See also
 

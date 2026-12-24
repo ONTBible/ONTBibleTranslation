@@ -6,17 +6,17 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Ḥănānī* / חֲנָנִי) viene del verbo *ḥānan*, mostrar su favor a alguien.
 
 ## La noticia que hace llorar
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] está en Shūshan, lejos de Yəřūshālayim. Ḥănānī, «*uno de mis hermanos*», llega de Yəhūdāh con algunos hombres (*Nehemías* 1:2). Nəḥèmyāh les pide noticias. Son malas: la muralla tiene brechas, las puertas se han quemado. Nəḥèmyāh se sienta y llora. ==Unos meses más tarde, pide al **mèlèkh**, el rey, permiso para ir a reedificar la ciudad== (*Nehemías* 2:5).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] está en [[Shushan|Shūshan]], lejos de [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, «*uno de mis hermanos*», llega de [[Yehudah|Yəhūdāh]] con algunos hombres (*Nehemías* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] les pide noticias. Son malas: la muralla tiene brechas, las puertas se han quemado. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] se sienta y llora. ==Unos meses más tarde, pide al **mèlèkh**, el rey, permiso para ir a reedificar la ciudad== (*Nehemías* 2:5).
 
 ## Guardián de Yəřūshālayim
 
-La muralla está rehecha. Nəḥèmyāh confía la guardia de la ciudad a dos hombres: Ḥănānī, «*mi hermano*», y [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]], el **sař** de la fortaleza, su jefe (*Nehemías* 7:2). Las puertas solo se abrirán cuando el sol caliente (*Nehemías* 7:3). En hebreo, «hermano» puede designar también a un pariente más lejano. Aquí la palabra vuelve dos veces, y nada obliga a entenderla de otro modo.
+La muralla está rehecha. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] confía la guardia de la ciudad a dos hombres: Ḥănānī, «*mi hermano*», y [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]], el **sař** de la fortaleza, su jefe (*Nehemías* 7:2). Las puertas solo se abrirán cuando el sol caliente (*Nehemías* 7:3). En hebreo, «hermano» puede designar también a un pariente más lejano. Aquí la palabra vuelve dos veces, y nada obliga a entenderla de otro modo.
 
 ## Ver también
 

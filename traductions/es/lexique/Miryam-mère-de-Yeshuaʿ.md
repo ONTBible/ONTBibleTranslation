@@ -7,41 +7,41 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Miřyām* / מִרְיָם) — el nombre de la hermana de [[Moshèh]] y de [[ʾAhăřon]], la primera mujer a la que el corpus llama *nəvīʾāh*. El texto no lo explica. Se ha leído en él la amada, la rebelión, lo amargo, la elevada; cada una de estas lecturas se da con [[Miryam-sœur-de-Mosheh|Miřyām]].
 
-==Es el mismo **shém**.== El español hizo de una «Miriam» y de la otra «María», y el lector ya no ve que se trata de un solo nombre. *Lucas* lo escribe casi siempre Μαριάμ, exactamente como la Septuaginta escribía a la hermana de ʾAhăřon; *Mateo* y *Marcos* escriben casi siempre Μαρία, una forma griega del mismo nombre.
+==Es el mismo **shém**.== El español hizo de una «Miriam» y de la otra «María», y el lector ya no ve que se trata de un solo nombre. *Lucas* lo escribe casi siempre Μαριάμ, exactamente como la Septuaginta escribía a la hermana de [[ʾAharon|ʾAhăřon]]; *Mateo* y *Marcos* escriben casi siempre Μαρία, una forma griega del mismo nombre.
 
-En Judea, hacia el siglo I, es ==uno de los dos nombres de mujer más llevados==, con Shəlomīth y sus formas — se sabe por los textos y las inscripciones de aquel tiempo. Por eso las *Bəsōřōth* tienen que decir de cuál hablan, y en el caso de esta lo hacen por su hijo.
+En [[Yehudah|Yəhūdāh]], hacia el siglo I, es ==uno de los dos nombres de mujer más corrientes==, junto con Shəlomīth y sus formas — se sabe por los textos y las inscripciones de aquel tiempo. Las *Bəsōřōth* tienen que decir, pues, de cuál hablan, y en el caso de esta lo hacen por su hijo.
 
 ## El anuncio
 
-En [[Natsrat|Nātsəřath]], en [[Gālīl]], [[Gavřīʾél]] viene hacia una joven prometida a un hombre llamado Yōséf, ==de la casa de [[Dāwid]]== (*Lucas* 1:26-27). Le anuncia un hijo, y el nombre que llevará: Yéshūaʿ. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], unos meses antes, había preguntado en qué conocería la cosa (*Lucas* 1:18). Ella pregunta cómo se hará (*Lucas* 1:34). Luego se llama sierva, y consiente a la palabra (*Lucas* 1:38).
+En [[Natsrat|Nātsəřath]], en [[Gālīl]], [[Gavřīʾél]] viene hacia una joven prometida a un hombre llamado [[Yosef-epoux-de-Miryam|Yōséf]], ==de la casa de [[Dāwid]]== (*Lucas* 1:26-27). Le anuncia un hijo, y el nombre que llevará: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], unos meses antes, había preguntado en qué conocería la cosa (*Lucas* 1:18). Ella pregunta cómo se hará (*Lucas* 1:34). Luego se llama sierva, y consiente a la palabra (*Lucas* 1:38).
 
-*Mateo* cuenta la misma espera desde el lado de Yōséf, a quien un sueño le dice que la reciba en su casa (*Mateo* 1:18-25).
+*Mateo* cuenta la misma espera desde el lado de [[Yosef-epoux-de-Miryam|Yōséf]], a quien un sueño le dice que la reciba en su casa (*Mateo* 1:18-25).
 
 ## En casa de ʾĔlīshèvaʿ
 
-Se va de prisa hacia una ciudad de la montaña de [[Yehudah|Yəhūdāh]], a casa de su parienta [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. Al oír su voz, el niño que lleva ʾĔlīshèvaʿ — [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] — se estremece, y ʾĔlīshèvaʿ queda llena de **Řūaḥ ha-Qodèsh** (*Lucas* 1:39-41).
+Se va de prisa hacia una ciudad de la montaña de [[Yehudah|Yəhūdāh]], a casa de su parienta [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. Al oír su voz, el niño que lleva [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] — [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] — se estremece, y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] queda llena de **Řūaḥ ha-Qodèsh** (*Lucas* 1:39-41).
 
 Y Miřyām responde con un canto (*Lucas* 1:46-55). Retoma el de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] (*1 Samuel* 2:1-10): los poderosos derribados, los de abajo levantados, los hambrientos saciados. ==La primera Miřyām también había cantado==, al otro lado del mar, cuando el caballo y su jinete fueron arrojados a las aguas (*Éxodo* 15:21). Dos mujeres con el mismo nombre, y dos cantos sobre lo que **YHWH** derriba.
 
 ## El niño
 
-Trae al mundo a su hijo en [[Beit-Leḥem|Béth Lèḥèm]], y lo acuesta en un pesebre (*Lucas* 2:7). Guarda lo que dicen del niño (*Lucas* 2:19, 51). En el Templo, un hombre viejo, Shimʿōn, toma al niño en sus brazos, y luego se vuelve hacia ella sola: «*una espada te atravesará la* **nèfèsh**» (*Lucas* 2:34-35).
+Da a luz a su hijo en [[Beit-Leḥem|Béth Lèḥèm]], y lo acuesta en un pesebre (*Lucas* 2:7). Guarda lo que se dice del niño (*Lucas* 2:19, 51). En el Templo, un hombre, [[Shimʿon-qui-attend-au-Temple|Shimʿōn]], toma al niño en brazos, y luego se vuelve solo hacia ella: «*una espada te atravesará la* **nèfèsh**» (*Lucas* 2:34-35).
 
 ## La que Juan no nombra
 
-*Juan* nunca la llama por su nombre. Dice ==la madre de Yéshūaʿ==, y nada más. En las bodas de [[Qanah-de-Galil|Qānāh]], es ella quien ve que falta el vino, y quien dice a los sirvientes: «*todo lo que él les diga, háganlo*» (*Juan* 2:1-5). Y al pie de la ejecución, ella está allí de pie, y Yéshūaʿ la confía al discípulo a quien amaba (*Juan* 19:25-27).
+*Juan* nunca la llama por su nombre. Dice ==la madre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]==, y nada más. En las bodas de [[Qanah-de-Galil|Qānāh]], es ella quien ve que falta el vino, y quien dice a los sirvientes: «*todo lo que él les diga, háganlo*» (*Juan* 2:1-5). Y al pie de la ejecución, ella está allí de pie, y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la confía al discípulo a quien amaba (*Juan* 19:25-27).
 
-La gente de su pueblo, en cambio, sí la nombra, cuando se asombra de él: «*¿no es el carpintero, el hijo de Miřyām?*» (*Marcos* 6:3). Y después de la subida, ella está en [[Yerushalayim|Yəřūshālayim]], con los discípulos y con los hermanos de Yéshūaʿ, en la habitación alta donde se reza (*Hechos de los Apóstoles* 1:14).
+La gente de su pueblo, en cambio, sí la nombra, cuando se asombra de él: «*¿no es el carpintero, el hijo de Miřyām?*» (*Marcos* 6:3). Y después de la subida, ella está en [[Yerushalayim|Yəřūshālayim]], con los discípulos y con los hermanos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], en la habitación alta donde se reza (*Hechos de los Apóstoles* 1:14).
 
 ## Ver también
 
 El mismo **shém**, llevado por otras personas: [[Miryam-sœur-de-Mosheh|Miřyām, hermana de Moshèh]], la primera; [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]]; [[Miryam-de-Migdal|Miřyām de Migdāl]].
 
-Su hijo: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Su parienta: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], y el niño que se estremece, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. El que le habla: [[Gavřīʾél]]. El pueblo: [[Natsrat|Nātsəřath]]. La casa de Yōséf: [[Dāwid]].
+Su hijo: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Su parienta: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], y el niño que se estremece, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. El que le habla: [[Gavřīʾél]]. El pueblo: [[Natsrat|Nātsəřath]]. La casa de [[Yosef-epoux-de-Miryam|Yōséf]]: [[Dāwid]].
 
 Aquella cuyo canto retoma: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]. Los que el pueblo nombra con ella: [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
 

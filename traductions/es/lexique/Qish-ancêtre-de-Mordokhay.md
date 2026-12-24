@@ -7,15 +7,15 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Qīsh* / קִישׁ). No se sabe qué significa este nombre.
 
 ## ¿A quién se llevaron?
 
-Qīsh es el más antiguo de los tres padres que se nombran para [[Mordekhai|Mořdŏkhay]] (*Ester* 2:5). El versículo siguiente añade: «*que fue exiliado de Yəřūshālayim*», en tiempos del **mèlèkh** Yəkhonyāh (*Ester* 2:6). La frase puede hablar de Qīsh. Puede hablar también de Mořdŏkhay, que sería entonces muy viejo.
+Qīsh es el más antiguo de los tres padres que se nombran para [[Mordekhai|Mořdŏkhay]] (*Ester* 2:5). El versículo siguiente añade: «*que fue exiliado de [[Yerushalayim|Yəřūshālayim]]*», en tiempos del **mèlèkh** [[Yehoyakhin|Yəkhonyāh]] (*Ester* 2:6). La frase puede hablar de Qīsh. Puede hablar también de [[Mordekhai|Mořdŏkhay]], que sería entonces muy viejo.
 
-El primer **mèlèkh** de Yisřāʾél, Shāʾūl, era también de Binyāmin, y su padre se llamaba [[Qish|Qīsh]]. Nuestro Qīsh es quizá ese hombre, citado como antepasado lejano. El texto no lo dice.
+El primer **mèlèkh** de [[Yisraʾel|Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], era también de [[Binyamin|Binyāmin]], y su padre se llamaba [[Qish|Qīsh]]. Nuestro Qīsh es quizá ese hombre, citado como antepasado lejano. El texto no lo dice.
 
 ## Ver también
 

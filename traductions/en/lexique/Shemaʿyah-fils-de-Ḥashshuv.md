@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
 
 ## The first of 284
 
-After the return from Bāvèl, Yəřūshālayim needs inhabitants. Lots are drawn: one man in ten leaves his village for the city (*Nehemiah* 11:1). The Ləwiyyim, who serve around the sanctuary, are 284 there (*Nehemiah* 11:18).
+After the return from [[Bavel|Bāvèl]], [[Yerushalayim|Yəřūshālayim]] needs inhabitants. Lots are drawn: one man in ten leaves his village for the city (*Nehemiah* 11:1). The [[Lewi|Ləwiyyim]], who serve around the sanctuary, are 284 there (*Nehemiah* 11:18).
 
-Shəmaʿyāh is named at the head of this group, in both lists of inhabitants (*1 Chronicles* 9:14 and *Nehemiah* 11:15). He is of the branch of [[Merari|Məřāřī]]. Two verses further on, in the first list, we read another [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], son of Gālāl.
+Shəmaʿyāh is named at the head of this group, in both lists of inhabitants (*1 Chronicles* 9:14 and *Nehemiah* 11:15). He is of the branch of [[Merari|Məřāřī]]. Two verses further on, in the first list, we read another [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], son of [[Galal-fils-de-Yedutun|Gālāl]].
 
 ## See also
 

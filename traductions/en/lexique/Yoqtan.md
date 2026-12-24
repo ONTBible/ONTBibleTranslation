@@ -7,7 +7,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yoqtān* / יָקְטָן). We hear in it *qātān* (קָטָן), ==small==. And he is indeed named second, after his brother [[Pèlèg]].
 
@@ -15,7 +15,7 @@ Yet the origin of the name remains uncertain. It has also been derived from an A
 
 ## The small one with thirteen sons
 
-Listen to the list: ʾAlmōdād, Shālèf, Ḥătsařmāwèth, Yèřaḥ, and nine others besides (*Genesis* 10:26-29). ==Thirteen names.== No man in this chapter has so many sons. The nearest is [[Kenaʿan|Kənaʿan]], with eleven.
+Listen to the list: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shālèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], and nine others besides (*Genesis* 10:26-29). ==Thirteen names.== No man in this chapter has so many sons. The nearest is [[Kenaʿan|Kənaʿan]], with eleven.
 
 Yet he is the brother who will not be spoken of again. In the next chapter, the line passes through [[Pèlèg]], and it leads to [[ʾAvřām]]. Before taking that road, the text stops and counts the other house, name after name.
 
@@ -23,7 +23,7 @@ Yet he is the brother who will not be spoken of again. In the next chapter, the 
 
 ## A house of Arabia
 
-Several of these names are found again in the south of Arabia. Ḥătsařmāwèth is Hadhramaut. [[Shevaʾ|Shəvāʾ]] is the kingdom of Saba. Shālèf is also the name of a tribe in Yemen. For others, nothing is known.
+Several of these names are found again in the south of Arabia. [[Ḥatsarmawet|Ḥătsařmāwèth]] is Hadhramaut. [[Shevaʾ|Shəvāʾ]] is the kingdom of Saba. [[Shelef|Shālèf]] is also the name of a tribe in Yemen. For others, nothing is known.
 
 Much later, Arab scholars recognized in Yoqtān their own Qaḥtān, the ancestor of the Arabs of Yemen. This is their tradition, and it is much later than the text.
 

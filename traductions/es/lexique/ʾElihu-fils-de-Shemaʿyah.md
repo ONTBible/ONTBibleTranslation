@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīhū* / אֱלִיהוּ) significa «él es mi Dios».
 
 ## ¿Hermano o hijo?
 
-El versículo da primero cuatro hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]. Añade: «*sus hermanos, hombres de valor, ʾĔlīhū y Səmakhyāhū*» (*1 Crónicas* 26:7). La frase es apretada, y se entiende de dos maneras. ʾĔlīhū puede ser otro hijo de Shəmaʿyāh, hermano de los cuatro primeros. También puede ser un pariente más lejano. En los dos casos, es de la casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], y guarda las puertas del santuario.
+El versículo da primero cuatro hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]. Añade: «*sus hermanos, hombres de valor, ʾĔlīhū y [[Semakhyahu|Səmakhyāhū]]*» (*1 Crónicas* 26:7). La frase es apretada, y se entiende de dos maneras. ʾĔlīhū puede ser otro hijo de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], hermano de los cuatro primeros. También puede ser un pariente más lejano. En los dos casos, es de la casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], y guarda las puertas del santuario.
 
 ## Ver también
 

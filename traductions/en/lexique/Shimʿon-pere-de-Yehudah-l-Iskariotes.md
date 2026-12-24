@@ -9,21 +9,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Behind the Greek form, there is a Hebrew name made with *shāmaʿ*, to hear. Léʾāh gives it to her second son because **YHWH** has heard her (*Genesis* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Behind the Greek form, there is a Hebrew name made with *shāmaʿ*, to hear. [[Leʾah|Léʾāh]] gives it to her second son because **YHWH** has heard her (*Genesis* 29:33).
 
 ## The father of the one who handed over Yéshūaʿ
 
-Shimʿōn never appears himself. *John* mentions him to say which Yəhūdāh he is speaking of: “*Yəhūdāh, son of Shimʿōn Iskariōtēs*” (*John* 6:71). He is the disciple who will hand over Yéshūaʿ, and *John* announces it from this verse on.
+Shimʿōn never appears himself. *John* mentions him to say which [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] he is speaking of: “[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]*, son of Shimʿōn [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]*” (*John* 6:71). He is the disciple who will hand over [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and *John* announces it from this verse on.
 
-His name comes back at the last meal. Yéshūaʿ dips a piece of bread and holds it out to “*Yəhūdāh, son of Shimʿōn Iskariōtēs*” (*John* 13:26). Yəhūdāh takes it and goes out into the night. The other books do not name this father.
+His name comes back at the last meal. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dips a piece of bread and holds it out to “[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]*, son of Shimʿōn [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]*” (*John* 13:26). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] takes it and goes out into the night. The other books do not name this father.
 
 ## Whose nickname is it?
 
-People usually call the son “the Iskariōtēs”, and *John* does so too (*John* 12:4). But in Greek, in *John* 6:71 and 13:26, the nickname refers to the father. So it belonged to the whole family.
+People usually call the son “the [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]”, and *John* does so too (*John* 12:4). But in Greek, in *John* 6:71 and 13:26, the nickname refers to the father. So it belonged to the whole family.
 
-It is often read as the Hebrew *ʾīsh Qəřiyyōth*, “man of Qəřiyyōth”, a town in the south of Yəhūdāh. The father and the son would come from there. This meaning is debated, and the text does not explain it.
+It is often read as the Hebrew *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, “man of [[Qeriyyot|Qəřiyyōth]]”, a town in the south of [[Yehudah|Yəhūdāh]]. The father and the son would come from there. This meaning is debated, and the text does not explain it.
 
 ## See also
 

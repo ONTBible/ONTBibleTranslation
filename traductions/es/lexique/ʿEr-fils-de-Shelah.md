@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉř* / עֵר). El nombre significa «despierto».
 
 ## El nombre de un tío muerto joven
 
-Yəhūdāh había tenido un primer hijo llamado [[ʿEr-fils-de-Yehudah|ʿÉř]]. Murió sin hijos, «**řaʿ** *a los ojos de* **YHWH**», malo ante él (*Génesis* 38:7). El hermano más joven, [[Shelah|Shélāh]], sobrevivió. Y resulta que Shélāh tiene a su vez un hijo llamado ʿÉř (*1 Crónicas* 4:21).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] había tenido un primer hijo llamado [[ʿEr-fils-de-Yehudah|ʿÉř]]. Murió sin hijos, «**řaʿ** *a los ojos de* **YHWH**», malo ante él (*Génesis* 38:7). El hermano más joven, [[Shelah|Shélāh]], sobrevivió. Y resulta que [[Shelah|Shélāh]] tiene a su vez un hijo llamado ʿÉř (*1 Crónicas* 4:21).
 
 ¿Quiso conservar el nombre de su hermano? Es posible, pero el texto no lo dice. Este ʿÉř sí tiene descendencia: es «*padre de [[Lekhah|Lékhāh]]*», probablemente un pueblo.
 

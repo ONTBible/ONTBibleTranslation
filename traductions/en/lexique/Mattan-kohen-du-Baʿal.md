@@ -7,15 +7,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattān* / מַתָּן). The name means “gift”.
 
 ## Killed in front of his altars
 
-There is in Yəřūshālayim a house of the Baʿal, with its altars and its statues. Mattān is its **kohén**: he is the one who does the service there. As long as ʿĂthalyāhū reigns, no one troubles him.
+There is in [[Yerushalayim|Yəřūshālayim]] a house of the [[Baʿal]], with its altars and its statues. Mattān is its **kohén**: he is the one who does the service there. As long as [[ʿAtalyah|ʿĂthalyāhū]] reigns, no one troubles him.
 
-On the day when she is put to death and little Yōʾāsh becomes **mèlèkh**, all the people go to that house. It is torn down, the altars and the statues are broken. Mattān is killed on the spot, “*in front of the altars*” (*2 Kings* 11:18). *2 Chronicles* 23:17 tells it in almost the same words. The Bible says nothing of his family or his country.
+On the day when she is put to death and little [[Yoʾash|Yōʾāsh]] becomes **mèlèkh**, all the people go to that house. It is torn down, the altars and the statues are broken. Mattān is killed on the spot, “*in front of the altars*” (*2 Kings* 11:18). *2 Chronicles* 23:17 tells it in almost the same words. The Bible says nothing of his family or his country.
 
 ## The same name
 

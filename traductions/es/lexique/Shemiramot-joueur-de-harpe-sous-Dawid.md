@@ -9,21 +9,21 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Shəmīřāmōth* / שְׁמִירָמוֹת): no se sabe qué significa este nombre.
 
 ## Tercera arpa
 
-Shəmīřāmōth es uno de los Ləwiyyim que [[Dawid|Dāwid]] hace elegir para el gran día. El arca de **YHWH** va a entrar en Yəřūshālayim. Los tres maestros golpean címbalos de bronce. Detrás de ellos, Shəmīřāmōth toca el arpa, el tercero de los ocho (*1 Crónicas* 15:20).
+Shəmīřāmōth es uno de los [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] hace elegir para el gran día. El arca de **YHWH** va a entrar en [[Yerushalayim|Yəřūshālayim]]. Los tres maestros golpean címbalos de bronce. Detrás de ellos, Shəmīřāmōth toca el arpa, el tercero de los ocho (*1 Crónicas* 15:20).
 
-Dāwid danza delante de todo el mundo. Desde una ventana, su **ʾishshāh** Mīkhal lo mira y lo desprecia (*1 Crónicas* 15:29).
+[[Dawid|Dāwid]] danza delante de todo el mundo. Desde una ventana, su **ʾishshāh** [[Mikhal|Mīkhal]] lo mira y lo desprecia (*1 Crónicas* 15:29).
 
 ## Se queda
 
 Después de la fiesta, no se conserva a todos los músicos. A Shəmīřāmōth sí. Toca en adelante ante la tienda del arca, en el equipo de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 16:5). En las tres listas, lo sigue el mismo hombre, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]].
 
-Más de un siglo después, [[Shemiramot-Lewi-envoye-par-Yehoshafat|otro hombre de Léwī]] del mismo nombre recorre las ciudades de Yəhūdāh para enseñar al pueblo (*2 Crónicas* 17:8).
+Más de un siglo después, [[Shemiramot-Lewi-envoye-par-Yehoshafat|otro hombre de Léwī]] del mismo nombre recorre las ciudades de [[Yehudah|Yəhūdāh]] para enseñar al pueblo (*2 Crónicas* 17:8).
 
 ## El mismo nombre
 

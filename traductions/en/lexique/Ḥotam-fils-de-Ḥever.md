@@ -8,13 +8,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥōthām* / חוֹתָם) means “seal”: the small engraved object that is pressed into clay to sign.
 
 ## A second name, three verses further on
 
-Ḥōthām is the third son of [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], in the tribe of ʾĀshéř (*1 Chronicles* 7:32). The list then gives the children of each brother. It begins with those of [[Yaflet|Yaflét]], then goes on to those of Shōméř.
+Ḥōthām is the third son of [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:32). The list then gives the children of each brother. It begins with those of [[Yaflet|Yaflét]], then goes on to those of [[Shomer-fils-de-Ḥever|Shōméř]].
 
 We then expect Ḥōthām. The text writes: “*the son of Hélèm, his brother*” (*1 Chronicles* 7:35). Hélèm holds his place, with four sons. He is probably the same man under another name. The book does not explain it.
 

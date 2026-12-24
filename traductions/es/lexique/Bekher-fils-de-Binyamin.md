@@ -7,19 +7,19 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Bèkhèř* / בֶּכֶר). El nombre significa «camello joven».
 
 ## Presente aquí, ausente allá
 
-Bèkhèř es el segundo de los hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] que bajan a Mitsřayim (*Génesis* 46:21). A orillas del Yařdén, su familia debería contarse con las otras. No está allí (*Números* 26:38-41).
+Bèkhèř es el segundo de los hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] que bajan a [[Mitsrayim|Mitsřayim]] (*Génesis* 46:21). A orillas del [[Yarden|Yařdén]], su familia debería contarse con las otras. No está allí (*Números* 26:38-41).
 
-Un clan del mismo nombre se encuentra en otra tribu, la de ʾÈfřayim (*Números* 26:35). ¿Había cambiado de tribu la familia, por un matrimonio, por ejemplo? Algunos lo han supuesto. El texto no habla de ello.
+Un clan del mismo nombre se encuentra en otra tribu, la de [[ʾEfrayim|ʾÈfřayim]] (*Números* 26:35). ¿Había cambiado de tribu la familia, por un matrimonio, por ejemplo? Algunos lo han supuesto. El texto no habla de ello.
 
 ## Nueve hijos y dos aldeas
 
-*1 Crónicas* 7:6 lo vuelve a poner entre los hijos de Binyāmin, y luego le da nueve hijos. Dos de ellos, [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] y [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]], llevan nombres de aldeas del país de Binyāmin. En ʿĂnāthōth nacerá el **nāvīʾ** Yiřməyāhū (*Jeremías* 1:1).
+*1 Crónicas* 7:6 lo vuelve a poner entre los hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], y luego le da nueve hijos. Dos de ellos, [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] y [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]], llevan nombres de aldeas del país de [[Binyamin|Binyāmin]]. En [[ʿAnatot|ʿĂnāthōth]] nacerá el **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 1:1).
 
 Sus descendientes son veinte mil doscientos, todos **gibbōřīm**, dispuestos a combatir (*1 Crónicas* 7:9).
 

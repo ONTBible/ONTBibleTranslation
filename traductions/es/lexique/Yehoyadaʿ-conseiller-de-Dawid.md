@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yəhōyādāʿ* / יְהוֹיָדָע) significa «**YHWH** sabe».
 
 ## Después de ʾĂḥīthofèl
 
-El consejero más escuchado de Dāwid era [[ʾAḥitofel|ʾĂḥīthofèl]]. Lo traicionó para seguir a ʾAvshālōm, el hijo rebelde. Luego, viendo que ya no se escuchaba su consejo, se ahorcó (*2 Samuel* 17:23). Había que reemplazarlo. «*Después de ʾĂḥīthofèl, Yəhōyādāʿ, hijo de Bənāyāhū, y ʾÈvyāthāř*» (*1 Crónicas* 27:34). Son, pues, dos los que ocupan su lugar. ʾÈvyāthāř es un **kohén**, un hombre que sirve en el altar. De Yəhōyādāʿ, solo se sabe el nombre y el padre.
+El consejero más escuchado de [[Dawid|Dāwid]] era [[ʾAḥitofel|ʾĂḥīthofèl]]. Lo traicionó para seguir a [[ʾAvshalom|ʾAvshālōm]], el hijo rebelde. Luego, viendo que ya no se escuchaba su consejo, se ahorcó (*2 Samuel* 17:23). Había que reemplazarlo. «*Después de [[ʾAḥitofel|ʾĂḥīthofèl]], Yəhōyādāʿ, hijo de [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], y [[ʾEvyatar|ʾÈvyāthāř]]*» (*1 Crónicas* 27:34). Son, pues, dos los que ocupan su lugar. [[ʾEvyatar|ʾÈvyāthāř]] es un **kohén**, un hombre que sirve en el altar. De Yəhōyādāʿ, solo se sabe el nombre y el padre.
 
 ## Ver también
 

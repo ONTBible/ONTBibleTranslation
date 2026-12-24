@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי). The name is linked to the verb *zākhař*, to remember.
 
 ## Zikhřī, Zavdī or Zakkūř
 
-Zikhřī is the grandfather of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], the man of Léwī who leads the praise after the return from Bāvèl. *1 Chronicles* 9:15 names him “*Zikhřī, son of ʾĀsāf*”. In the same place, *Nehemiah* 11:17 writes Zavdī. In Hebrew, the two names look very much alike: זכרי and זבדי. A copyist may have confused them.
+Zikhřī is the grandfather of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], the man of [[Lewi|Léwī]] who leads the praise after the return from [[Bavel|Bāvèl]]. *1 Chronicles* 9:15 names him “*Zikhřī, son of [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*”. In the same place, *Nehemiah* 11:17 writes Zavdī. In Hebrew, the two names look very much alike: זכרי and זבדי. A copyist may have confused them.
 
-A very similar line, in *Nehemiah* 12:35, has Zakkūř. That name also comes from the verb “to remember”.
+A very similar line, in *Nehemiah* 12:35, has [[Zakkur-fils-d-ʾAsaf|Zakkūř]]. That name also comes from the verb “to remember”.
 
 ## See also
 

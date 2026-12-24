@@ -9,13 +9,13 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīshāḥař* / אֲחִישָׁחַר). The name means “brother of the dawn”. *Shaḥař* is the first light, before sunrise.
 
 ## The youngest, perhaps
 
-ʾĂḥīshāḥař is the last named of the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], in the tribe of Binyāmin (*1 Chronicles* 7:10). Was he born at dawn? The name suggests it, but the book tells nothing of his birth. He is the only man in the Bible to be called this.
+ʾĂḥīshāḥař is the last named of the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:10). Was he born at dawn? The name suggests it, but the book tells nothing of his birth. He is the only man in the Bible to be called this.
 
 ## See also
 

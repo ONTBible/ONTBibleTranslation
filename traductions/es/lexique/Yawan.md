@@ -7,7 +7,7 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yāwān* / יָוָן) es ==Grecia==. Más exactamente los jonios, unos griegos que vivían en la costa de Asia Menor. En griego antiguo, su nombre se decía *Iaones*, con una *w* en medio, que más tarde cayó: *Iāwones*. Se oye en él *Yāwān*.
 
@@ -17,9 +17,9 @@ Los vecinos de oriente hicieron lo mismo. Los persas decían *Yaunā* para todos
 
 En la tabla de las naciones, Yāwān es hijo de [[Yafet|Yèfèth]] (*Génesis* 10:2). Tiene cuatro hijos: [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]] y [[Dodanim|Dodānīm]] (*Génesis* 10:4). De ellos salen «*las islas de los **gōyim***», en el versículo siguiente: gente del mar.
 
-Después se lo encuentra a lo lejos. *Ezequiel* 27:13 lo muestra en el mercado de Tsoř, donde cambia objetos de bronce y seres humanos. En *Joel* 4:6 (3:6) se hace un reproche a la gente de Tsoř y de Tsīdon: vendieron los hijos de Yəhūdāh a los *Yəwānīm*, para alejarlos de su país. *Isaías* 66:19 lo pone entre las islas lejanas que no han oído hablar de **YHWH**.
+Después se lo encuentra a lo lejos. *Ezequiel* 27:13 lo muestra en el mercado de [[Tsor|Tsoř]], donde cambia objetos de bronce y seres humanos. En *Joel* 4:6 (3:6) se hace un reproche a la gente de [[Tsor|Tsoř]] y de [[Tsidon|Tsīdon]]: vendieron los hijos de [[Yehudah|Yəhūdāh]] a los *Yəwānīm*, para alejarlos de su país. *Isaías* 66:19 lo pone entre las islas lejanas que no han oído hablar de **YHWH**.
 
-Luego se acerca. *Zacarías* 9:13 levanta a los hijos de Tsiyyōn contra los hijos de Yāwān. Y *Daniel* 8:21 hace de él un reino: el macho cabrío velludo de la visión, «*es el **mèlèkh** de Yāwān*».
+Luego se acerca. *Zacarías* 9:13 levanta a los hijos de [[Tsiyyon|Tsiyyōn]] contra los hijos de Yāwān. Y *Daniel* 8:21 hace de él un reino: el macho cabrío velludo de la visión, «*es el **mèlèkh** de Yāwān*».
 
 ## Lo que este nombre toca en la ONT
 

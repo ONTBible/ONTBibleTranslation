@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה | *Mattathias* / Ματταθίας). The Greek slightly lengthens this Hebrew name, which means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The name comes back six places higher
 
-Mattithyāh is the son of [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] and the father of the second [[Yosef-fils-de-Mattityah|Yōséf]] in the list (*Luke* 3:24-25). He is in eighth place going back from [[Yosef-epoux-de-Miryam|Yōséf]], the husband of Miřyām.
+Mattithyāh is the son of [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] and the father of the second [[Yosef-fils-de-Mattityah|Yōséf]] in the list (*Luke* 3:24-25). He is in eighth place going back from [[Yosef-epoux-de-Miryam|Yōséf]], the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
 
 A [[Mattityah-fils-de-Shimʿi|second Mattithyāh]] is found in the next verse. He is an ancestor of this one. Only their fathers let us tell them apart.
 

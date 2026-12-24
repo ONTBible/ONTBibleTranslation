@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). El nombre significa «**YHWH** se mantiene firme». Termina en *Yāh*, una forma corta de **YHWH**.
 
 ## El hermano de ʿOthnīʾél
 
-[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] tiene dos hijos (*1 Crónicas* 4:13). [[ʿOtniʾel|ʿOthnīʾél]] toma una ciudad y libera a su pueblo. Səřāyāh no tiene relato de guerra. Pero es el padre de Yōʾāv, el antepasado del valle de los Artesanos, «*porque eran artesanos*» (*1 Crónicas* 4:14). En la misma familia, un hermano dejó un nombre de combatiente, y el otro, gente de oficio.
+[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] tiene dos hijos (*1 Crónicas* 4:13). [[ʿOtniʾel|ʿOthnīʾél]] toma una ciudad y libera a su pueblo. Səřāyāh no tiene relato de guerra. Pero es el padre de [[Yoʾav-fils-de-Serayah|Yōʾāv]], el antepasado del valle de los Artesanos, «*porque eran artesanos*» (*1 Crónicas* 4:14). En la misma familia, un hermano dejó un nombre de combatiente, y el otro, gente de oficio.
 
 ## Ver también
 

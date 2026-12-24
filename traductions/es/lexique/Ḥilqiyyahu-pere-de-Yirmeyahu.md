@@ -10,15 +10,15 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Ḥilqiyyāhū* / חִלְקִיָּהוּ) significa «mi parte es **YHWH**». Una parte es el lote de tierra o de bienes que le toca a cada uno.
 
 ## Un pueblo de kohănīm
 
-El libro de *Jeremías* se abre con su nombre: «*Palabras de Yiřməyāhū hijo de Ḥilqiyyāhū, de los **kohănīm** que estaban en ʿĂnāthōth*» (*Jeremías* 1:1). Los **kohănīm** sirven en el santuario. Su pueblo está en la tierra de Binyāmin.
+El libro de *Jeremías* se abre con su nombre: «*Palabras de [[Yirmeyahu|Yiřməyāhū]] hijo de Ḥilqiyyāhū, de los **kohănīm** que estaban en [[ʿAnatot|ʿĂnāthōth]]*» (*Jeremías* 1:1). Los **kohănīm** sirven en el santuario. Su pueblo está en la tierra de [[Binyamin|Binyāmin]].
 
-En la misma época, otro Ḥilqiyyāhū es **kohén gādōl**, el primero de los **kohănīm**, en Yəřūshālayim. Lleva el mismo nombre, pero nada dice que sea el mismo hombre. Al padre de [[Yirmeyahu|Yiřməyāhū]] se lo presenta como un hombre de ʿĂnāthōth, sin otro título.
+En la misma época, otro [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] es **kohén gādōl**, el primero de los **kohănīm**, en [[Yerushalayim|Yəřūshālayim]]. Lleva el mismo nombre, pero nada dice que sea el mismo hombre. Al padre de [[Yirmeyahu|Yiřməyāhū]] se lo presenta como un hombre de [[ʿAnatot|ʿĂnāthōth]], sin otro título.
 
 ## Ver también
 

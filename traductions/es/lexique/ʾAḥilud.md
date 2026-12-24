@@ -9,17 +9,17 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīlūd* / אֲחִילוּד). El nombre quizá significa «hermano de un niño». La primera palabra, *ʾāḥ*, es sin discusión «hermano». Lo que sigue es menos seguro.
 
 ## El padre de un hombre de confianza
 
-A ʾĂḥīlūd solo se lo conoce por sus hijos. [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] tiene junto a [[Dawid|Dāwid]] un cargo importante: es el que recuerda al **mèlèkh** los asuntos en curso. Cada lista de los hombres de la corte lo nombra con su padre, «*hijo de ʾĂḥīlūd*» (*2 Samuel* 8:16 ; *2 Samuel* 20:24). Conserva su puesto en el reinado siguiente, el de Shəlomoh (*1 Reyes* 4:3).
+A ʾĂḥīlūd solo se lo conoce por sus hijos. [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] tiene junto a [[Dawid|Dāwid]] un cargo importante: es el que recuerda al **mèlèkh** los asuntos en curso. Cada lista de los hombres de la corte lo nombra con su padre, «*hijo de ʾĂḥīlūd*» (*2 Samuel* 8:16 ; *2 Samuel* 20:24). Conserva su puesto en el reinado siguiente, el de [[Shelomoh|Shəlomoh]] (*1 Reyes* 4:3).
 
 ## ¿Un segundo hijo?
 
-Shəlomoh reparte el país entre doce responsables. Cada uno debe alimentar a la casa del **mèlèkh** un mes al año. Uno de ellos es [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], también «*hijo de ʾĂḥīlūd*». Tiene a su cargo Taʿnakh, Məgiddō y toda la región de Béth Shəʾān (*1 Reyes* 4:12).
+[[Shelomoh|Shəlomoh]] reparte el país entre doce responsables. Cada uno debe alimentar a la casa del **mèlèkh** un mes al año. Uno de ellos es [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], también «*hijo de ʾĂḥīlūd*». Tiene a su cargo [[Taʿnakh]], [[Megiddo|Məgiddō]] y toda la región de [[Bet-Sheʾan|Béth Shəʾān]] (*1 Reyes* 4:12).
 
 ¿Es el mismo padre? Es probable, porque los dos nombres se leen a pocas líneas uno del otro. Sin embargo, el texto no lo dice.
 

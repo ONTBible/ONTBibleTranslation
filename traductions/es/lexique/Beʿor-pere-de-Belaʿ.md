@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Bəʿōř* / בְּעוֹר). El nombre significa «fuego que arde».
 
 ## Dos padres con el mismo nombre
 
-A Bəʿōř se lo nombra para decir de quién nació [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], el primer **mèlèkh** de ʾĔdōm (*Génesis* 36:32; *1 Crónicas* 1:43). Él mismo no es rey.
+A Bəʿōř se lo nombra para decir de quién nació [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], el primer **mèlèkh** de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:32; *1 Crónicas* 1:43). Él mismo no es rey.
 
-Otro [[Beʿor-pere-de-Bilʿam|Bəʿōř]] tiene por hijo a Bilʿām, el hombre al que el **mèlèkh** de Mōʾāv hace venir para maldecir a Yisřāʾél (*Números* 22:5). Bèlaʿ hijo de Bəʿōř, Bilʿām hijo de Bəʿōř: los nombres se parecen mucho. Pero uno reina en Dinhāvāh, y el otro vive en Pəthōř, cerca del río. El texto no hace de ellos una sola familia.
+Otro [[Beʿor-pere-de-Bilʿam|Bəʿōř]] tiene por hijo a [[Bilʿam|Bilʿām]], el hombre al que el **mèlèkh** de [[Moʾav|Mōʾāv]] hace venir para maldecir a [[Yisraʾel|Yisřāʾél]] (*Números* 22:5). [[Belaʿ-fils-de-Beʿor|Bèlaʿ]] hijo de Bəʿōř, [[Bilʿam|Bilʿām]] hijo de Bəʿōř: los nombres se parecen mucho. Pero uno reina en [[Dinhavah|Dinhāvāh]], y el otro vive en [[Petor|Pəthōř]], cerca del río. El texto no hace de ellos una sola familia.
 
 ## Ver también
 

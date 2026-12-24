@@ -7,15 +7,15 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-(*Kūshī* / כּוּשִׁי). The name means “the one from Kūsh”. Kūsh is the country south of Mitsřayim, along the Nile.
+(*Kūshī* / כּוּשִׁי). The name means “the one from [[Koush|Kūsh]]”. [[Koush|Kūsh]] is the country south of [[Mitsrayim|Mitsřayim]], along the Nile.
 
 ## The father of Tsəfanyāh
 
 Kūshī is the father of [[Tsefanyah|Tsəfanyāh]], who carries the word of **YHWH** in the time of the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*Zephaniah* 1:1).
 
-His name may suggest a foreign origin. Yet his father and his grandfather bear thoroughly Hebrew names, which end in *Yāh*. Did he come from Kūsh through his mother, or is it only a name that people liked to give? The verse says nothing about it. Further on, the same book speaks of the people of Kūsh (*Zephaniah* 2:12).
+His name may suggest a foreign origin. Yet his father and his grandfather bear thoroughly Hebrew names, which end in *Yāh*. Did he come from [[Koush|Kūsh]] through his mother, or is it only a name that people liked to give? The verse says nothing about it. Further on, the same book speaks of the people of [[Koush|Kūsh]] (*Zephaniah* 2:12).
 
 ## See also
 

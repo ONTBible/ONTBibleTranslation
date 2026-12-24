@@ -8,13 +8,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈthnan* / אֶתְנַן). Una palabra hebrea escrita del mismo modo significa «un pago», «un regalo para pagar». No se sabe si el nombre viene de ahí.
 
 ## El tercero de Ḥèlʾāh
 
-ʾÈthnan cierra el versículo de los hijos de [[Ḥelʾah|Ḥèlʾāh]], después de [[Tseret|Tsèřèth]] y [[Yitsḥar|Yitsḥař]] (*1 Crónicas* 4:7). Su padre es ʾAshḥūř, el antepasado del pueblo de Təqōaʿ. A veces se relaciona su nombre con el de una ciudad del mediodía de Yəhūdāh, Yithnān (*Josué* 15:23). Los hijos de estas listas llevan a menudo el nombre de un lugar. En su caso, es solo una suposición.
+ʾÈthnan cierra el versículo de los hijos de [[Ḥelʾah|Ḥèlʾāh]], después de [[Tseret|Tsèřèth]] y [[Yitsḥar|Yitsḥař]] (*1 Crónicas* 4:7). Su padre es [[ʾAshḥur|ʾAshḥūř]], el antepasado del pueblo de [[Teqoaʿ|Təqōaʿ]]. A veces se relaciona su nombre con el de una ciudad del mediodía de [[Yehudah|Yəhūdāh]], [[Yitnan|Yithnān]] (*Josué* 15:23). Los hijos de estas listas llevan a menudo el nombre de un lugar. En su caso, es solo una suposición.
 
 ## Ver también
 

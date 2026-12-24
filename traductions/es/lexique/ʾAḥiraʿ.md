@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīřaʿ* / אֲחִירַע). El nombre parece decir «mi hermano es **řaʿ**», es decir, malo. Es un nombre sorprendente para un niño, y el texto no lo explica.
 
 ## El último de los doce
 
-ʾĂḥīřaʿ es el jefe de la tribu de [[Naftali|Naftālī]]. En todas las listas de ese tiempo llega el último: cuando se nombra a los jefes que ayudarán a Moshèh (*Números* 1:15), cuando se ordena el campamento (*Números* 2:29), cuando se ponen en camino (*Números* 10:27). Está al frente de 53 400 hombres.
+ʾĂḥīřaʿ es el jefe de la tribu de [[Naftali|Naftālī]]. En todas las listas de ese tiempo llega el último: cuando se nombra a los jefes que ayudarán a [[Mosheh|Moshèh]] (*Números* 1:15), cuando se ordena el campamento (*Números* 2:29), cuando se ponen en camino (*Números* 10:27). Está al frente de 53 400 hombres.
 
 ## El día en que se hace el total
 

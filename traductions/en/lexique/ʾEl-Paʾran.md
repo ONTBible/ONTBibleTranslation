@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÉl Pāʾřān* / אֵיל פָּארָן). The second word is the desert of [[Pāʾřān]]. The first is ==a large tree==: the old Greek translation says “*the terebinth of Faran*”.
 

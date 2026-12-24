@@ -8,21 +8,21 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yoqshān* / יׇקְשָׁן). We do not know what this name means.
 
 ## Son of a second marriage
 
-After the death of Sāřāh, [[ʾAvraham|ʾAvřāhām]] takes another **ʾishshāh**, [[Qeturah|Qətūřāh]]. She gives him six sons. Yoqshān is the second (*Genesis* 25:2).
+After the death of [[Sarah|Sāřāh]], [[ʾAvraham|ʾAvřāhām]] takes another **ʾishshāh**, [[Qeturah|Qətūřāh]]. She gives him six sons. Yoqshān is the second (*Genesis* 25:2).
 
-ʾAvřāhām leaves all his goods to [[Yitsḥaq|Yitsḥāq]]. To the sons of his concubines, he gives gifts. Then, while he is still alive, he sends them far from Yitsḥāq, “*toward the east, to the land of the east*” (*Genesis* 25:6).
+[[ʾAvraham|ʾAvřāhām]] leaves all his goods to [[Yitsḥaq|Yitsḥāq]]. To the sons of his concubines, he gives gifts. Then, while he is still alive, he sends them far from [[Yitsḥaq|Yitsḥāq]], “*toward the east, to the land of the east*” (*Genesis* 25:6).
 
 ## Sons who become peoples
 
 Only two of the six brothers have children named in the list: Yoqshān and [[Midyan|Midyān]]. The two sons of Yoqshān are called [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]] and [[Dedan-fils-de-Yoqshan|Dədān]] (*Genesis* 25:3).
 
-These two names are also those of trading peoples of Arabia. In another list, earlier in the story, a Shəvāʾ and a Dədān are brothers too, but sons of Řaʿmāh (*Genesis* 10:7). The Bible gives the two families without explaining how they fit together.
+These two names are also those of trading peoples of Arabia. In another list, earlier in the story, a [[Shevaʾ|Shəvāʾ]] and a [[Dedan|Dədān]] are brothers too, but sons of [[Raʿamah|Řaʿmāh]] (*Genesis* 10:7). The Bible gives the two families without explaining how they fit together.
 
 ## See also
 

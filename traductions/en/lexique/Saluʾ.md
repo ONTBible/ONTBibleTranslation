@@ -7,7 +7,7 @@
 - *oo*: as in “moon”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Salūʾ* / סַלוּא). We do not know what this name means.
 
@@ -15,7 +15,7 @@
 
 Salūʾ is of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. His son [[Zimri-fils-de-Saluʾ|Zimřī]] is the leader of a house there, that is, of a whole group of related families.
 
-This son is killed at the camp of Shittīm, with a woman of Midyān, while a plague is striking the people. At first the story hides his name: it says only “*a man*”. When everything is over, it gives it at last, and his father's name with it (*Numbers* 25:14). Salūʾ is mentioned only there.
+This son is killed at the camp of [[Shittim|Shittīm]], with a woman of [[Midyan|Midyān]], while a plague is striking the people. At first the story hides his name: it says only “*a man*”. When everything is over, it gives it at last, and his father's name with it (*Numbers* 25:14). Salūʾ is mentioned only there.
 
 ## See also
 

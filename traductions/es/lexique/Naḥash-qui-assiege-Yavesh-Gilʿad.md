@@ -7,25 +7,25 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Nāḥāsh* / נָחָשׁ). El nombre significa «serpiente».
 
 ## El ojo derecho
 
-Nāḥāsh es **mèlèkh** de los hijos de ʿAmmōn, al oriente del río Yařdén. Acampa ante la ciudad de Yāvésh, en el país de Gilʿād. Los habitantes están dispuestos a someterse: haz con nosotros una **bəřīth**, un compromiso, y te serviremos.
+Nāḥāsh es **mèlèkh** de los hijos de [[ʿAmmon|ʿAmmōn]], al oriente del río [[Yarden|Yařdén]]. Acampa ante la ciudad de [[Yavesh|Yāvésh]], en el país de [[Gilʿad|Gilʿād]]. Los habitantes están dispuestos a someterse: haz con nosotros una **bəřīth**, un compromiso, y te serviremos.
 
-Él pone una condición: ==«*que les saque a todos el ojo derecho*»==. Quiere humillar a todo Yisřāʾél (*1 Samuel* 11:2). Los ancianos piden siete días para buscar ayuda, y él los deja hacer.
+Él pone una condición: ==«*que les saque a todos el ojo derecho*»==. Quiere humillar a todo [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 11:2). Los ancianos piden siete días para buscar ayuda, y él los deja hacer.
 
 ## Vencido antes del mediodía
 
-Los mensajeros llegan a casa de [[Shaʾul-fils-de-Qish|Shāʾūl]], que vuelve de los campos detrás de sus bueyes. Él reúne al pueblo. Por la mañana entra en el campamento de Nāḥāsh y golpea a ʿAmmōn hasta la hora del calor (*1 Samuel* 11:11).
+Los mensajeros llegan a casa de [[Shaʾul-fils-de-Qish|Shāʾūl]], que vuelve de los campos detrás de sus bueyes. Él reúne al pueblo. Por la mañana entra en el campamento de Nāḥāsh y golpea a [[ʿAmmon|ʿAmmōn]] hasta la hora del calor (*1 Samuel* 11:11).
 
-Más tarde, Shəmūʾél dirá que fue al ver venir a Nāḥāsh cuando el pueblo reclamó un rey (*1 Samuel* 12:12).
+Más tarde, [[Shemuʾel|Shəmūʾél]] dirá que fue al ver venir a Nāḥāsh cuando el pueblo reclamó un rey (*1 Samuel* 12:12).
 
 ## ¿Un amigo de Dāwid?
 
-Un [[Naḥash-pere-de-Ḥanun|Nāḥāsh]] de ʿAmmōn mostró **ḥèsèd**, fidelidad, hacia Dāwid (*2 Samuel* 10:2). Es quizá el mismo hombre. El texto no lo precisa.
+Un [[Naḥash-pere-de-Ḥanun|Nāḥāsh]] de [[ʿAmmon|ʿAmmōn]] mostró **ḥèsèd**, fidelidad, hacia [[Dawid|Dāwid]] (*2 Samuel* 10:2). Es quizá el mismo hombre. El texto no lo precisa.
 
 ## El mismo nombre
 

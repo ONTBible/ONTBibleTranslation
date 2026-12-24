@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). We do not know what this name means. It is also the name of a town, near Yəřūshālayim.
+(*ʿĂnāthōth* / עֲנָתוֹת). We do not know what this name means. It is also the name of a town, near [[Yerushalayim|Yəřūshālayim]].
 
 ## The name of a famous village
 
-ʿĂnāthōth is the eighth of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chronicles* 7:8). The town of the same name is in the land of his tribe, Binyāmin. It is there that, centuries later, the **nāvīʾ** Yiřməyāhū will be born, who will carry the word of **YHWH** (*Jeremiah* 1:1).
+ʿĂnāthōth is the eighth of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chronicles* 7:8). The town of the same name is in the land of his tribe, [[Binyamin|Binyāmin]]. It is there that, centuries later, the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] will be born, who will carry the word of **YHWH** (*Jeremiah* 1:1).
 
 Did the town take this man's name, or his family the name of the town? The text does not explain it.
 

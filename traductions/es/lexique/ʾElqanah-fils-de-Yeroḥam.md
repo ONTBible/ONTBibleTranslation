@@ -8,31 +8,31 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). El nombre significa «**ʾÉl** ha creado», o «**ʾÉl** ha adquirido»: el mismo verbo dice las dos cosas.
 
 ## Dos mujeres en una casa
 
-ʾÈlqānāh vive en Řāmāh, en la montaña de ʾÈfřayim. Tiene dos mujeres. [[Peninnah|Pəninnāh]] tiene hijos, [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] no los tiene.
+ʾÈlqānāh vive en [[Ramah|Řāmāh]], en la montaña de [[ʾEfrayim|ʾÈfřayim]]. Tiene dos mujeres. [[Peninnah|Pəninnāh]] tiene hijos, [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] no los tiene.
 
-Cada año sube con los suyos a Shiloh a ofrecer un sacrificio a **YHWH**. En la comida, reparte las porciones de carne. Pəninnāh recibe para ella y para todos sus hijos. A Ḥannāh le da una porción especial, «*porque amaba a Ḥannāh*» (*1 Samuel* 1:5). La palabra hebrea que describe esa porción es difícil, y no se sabe si era doble.
+Cada año sube con los suyos a [[Shiloh]] a ofrecer un sacrificio a **YHWH**. En la comida, reparte las porciones de carne. [[Peninnah|Pəninnāh]] recibe para ella y para todos sus hijos. A [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] le da una porción especial, «*porque amaba a [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]]*» (*1 Samuel* 1:5). La palabra hebrea que describe esa porción es difícil, y no se sabe si era doble.
 
 ## «¿No soy yo mejor que diez hijos?»
 
-Pəninnāh humilla a Ḥannāh, y eso vuelve a empezar cada año. Ḥannāh llora y ya no come. ʾÈlqānāh intenta consolarla: «*¿Por qué lloras, por qué no comes, por qué está triste tu **lév**? ¿No soy yo para ti más **tōv** que diez hijos?*» (*1 Samuel* 1:8).
+[[Peninnah|Pəninnāh]] humilla a [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], y eso vuelve a empezar cada año. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] llora y ya no come. ʾÈlqānāh intenta consolarla: «*¿Por qué lloras, por qué no comes, por qué está triste tu **lév**? ¿No soy yo para ti más **tōv** que diez hijos?*» (*1 Samuel* 1:8).
 
-El texto no recoge ninguna respuesta. Ḥannāh se levanta y va a orar sola. A la vuelta queda encinta, y nace [[Shemuʾel|Shəmūʾél]].
+El texto no recoge ninguna respuesta. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] se levanta y va a orar sola. A la vuelta queda encinta, y nace [[Shemuʾel|Shəmūʾél]].
 
 ## Un padre que deja partir a su hijo
 
-Ḥannāh ha prometido el niño a **YHWH**. Quiere esperar a que esté destetado antes de subir a Shiloh. ʾÈlqānāh la deja decidir: «*Haz lo que es **tōv** a tus ojos*» (*1 Samuel* 1:23).
+[[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] ha prometido el niño a **YHWH**. Quiere esperar a que esté destetado antes de subir a [[Shiloh]]. ʾÈlqānāh la deja decidir: «*Haz lo que es **tōv** a tus ojos*» (*1 Samuel* 1:23).
 
-==Cuando el niño es entregado al **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]], ʾÈlqānāh vuelve a su casa, a Řāmāh, sin él== (*1 Samuel* 2:11). Cada año, la pareja regresa. ʿÉlī bendice a ʾÈlqānāh y a su **ʾishshāh**, y Ḥannāh da a luz todavía a tres hijos y dos hijas (*1 Samuel* 2:21).
+==Cuando el niño es entregado al **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]], ʾÈlqānāh vuelve a su casa, a [[Ramah|Řāmāh]], sin él== (*1 Samuel* 2:11). Cada año, la pareja regresa. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] bendice a ʾÈlqānāh y a su **ʾishshāh**, y [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] da a luz todavía a tres hijos y dos hijas (*1 Samuel* 2:21).
 
 ## ¿ʾÈfřayim o Léwī?
 
-*1 Samuel* 1:1 vincula la familia al país de ʾÈfřayim. Las listas de las *Crónicas* ponen a ʾÈlqānāh entre los hijos de Léwī, la tribu que sirve en el santuario (*1 Crónicas* 6:12 (6:27) y 6:19 (6:34)). La gente de Léwī no tenía país propio y vivía entre las otras tribus. Podía, pues, ser de Léwī y vivir en [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], pero ningún texto lo dice claramente.
+*1 Samuel* 1:1 vincula la familia al país de [[ʾEfrayim|ʾÈfřayim]]. Las listas de las *Crónicas* ponen a ʾÈlqānāh entre los hijos de [[Lewi|Léwī]], la tribu que sirve en el santuario (*1 Crónicas* 6:12 (6:27) y 6:19 (6:34)). La gente de [[Lewi|Léwī]] no tenía país propio y vivía entre las otras tribus. Podía, pues, ser de [[Lewi|Léwī]] y vivir en [[ʾEfrayim|ʾÈfřayim]], pero ningún texto lo dice claramente.
 
 ## Ver también
 

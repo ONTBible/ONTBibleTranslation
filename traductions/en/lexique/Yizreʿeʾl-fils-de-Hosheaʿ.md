@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
-(*Yizřəʿèʾl* / יִזְרְעֶאל). The name means “ʾÉl sows”. It is also that of a town and its valley.
+(*Yizřəʿèʾl* / יִזְרְעֶאל). The name means “**ʾÉl** sows”. It is also that of a town and its valley.
 
 ## A name stained with blood, then with wheat
 
-[[Hosheaʿ|Hōshéaʿ]] has a first son, and **YHWH** chooses his name. At Yizřəʿèʾl, the army commander [[Yehuʾ|Yéhūʾ]] had killed the whole house of the **mèlèkh** ʾAḥʾāv (*2 Kings* 10:11). That blood will be demanded from his descendants, who are still reigning (*Hosea* 1:4). The child bears the name of the place.
+[[Hosheaʿ|Hōshéaʿ]] has a first son, and **YHWH** chooses his name. At [[Yizreʿeʾl|Yizřəʿèʾl]], the army commander [[Yehuʾ|Yéhūʾ]] had killed the whole house of the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 10:11). That blood will be demanded from his descendants, who are still reigning (*Hosea* 1:4). The child bears the name of the place.
 
 Further on, the same name recovers its meaning of sowing. The earth will answer the wheat, the wine and the oil, “*and they shall answer Yizřəʿèʾl*”. Then **YHWH** promises: “*I will sow her for myself in the land*” (*Hosea* 2:24-25, that is, 2:22-23 in English Bibles).
 

@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Naḥūm* / נַחוּם | *Naoum* / Ναούμ). Es un nombre hebreo, «consuelo». El griego no tiene letra para el sonido del medio, la *ḥ*, y la deja caer.
 
@@ -16,7 +16,7 @@
 
 Naḥūm es el hijo de [[Esli]]. Llama a su hijo [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] (*Lucas* 3:25). Padre e hijo tienen, pues, cada uno el nombre de un **nāvīʾ**, un hombre que lleva la palabra de **YHWH**.
 
-El [[Naḥum-le-naviʾ|Naḥūm]] cuyo libro conserva la Biblia es otro hombre. Venía de una ciudad llamada ʾÈlqosh, y hablaba contra Nīnəwéh.
+El [[Naḥum-le-naviʾ|Naḥūm]] cuyo libro conserva la Biblia es otro hombre. Venía de una ciudad llamada [[ʾElqosh|ʾÈlqosh]], y hablaba contra [[Ninweh|Nīnəwéh]].
 
 ## Ver también
 

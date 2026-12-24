@@ -7,15 +7,15 @@
 - *ne*: una *e* brevísima, casi comida.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
-(*Pīnəḥās* / פִּינְחָס). El nombre viene de la lengua de Mitsřayim y significa «el hombre de piel negra», el hombre del país de Kūsh. Un nieto de [[ʾAharon|ʾAhăřon]] ya lo llevaba.
+(*Pīnəḥās* / פִּינְחָס). El nombre viene de la lengua de [[Mitsrayim|Mitsřayim]] y significa «el hombre de piel negra», el hombre del país de [[Koush|Kūsh]]. Un nieto de [[ʾAharon|ʾAhăřon]] ya lo llevaba.
 
 ## Kohén en Shiloh
 
 Pīnəḥās sirve en la casa de **YHWH** con su hermano [[Ḥofni|Ḥofnī]]. Los dos toman la carne de los sacrificios antes de tiempo y por la fuerza. Su padre se lo reprocha. Ellos no lo escuchan (*1 Samuel* 2:25).
 
-Cuando Yisřāʾél combate contra los Pəlishtīm, el pueblo de la costa, ellos siguen el arca, el cofre de **YHWH**, hasta el campo de batalla. Allí mueren el mismo día.
+Cuando [[Yisraʾel|Yisřāʾél]] combate contra los [[Pelishtim|Pəlishtīm]], el pueblo de la costa, ellos siguen el arca, el cofre de **YHWH**, hasta el campo de batalla. Allí mueren el mismo día.
 
 ## El nacimiento de un hijo
 
@@ -25,7 +25,7 @@ Muere después de llamarlo [[ʾI-Khavod|ʾĪ-Khāvōd]], «sin gloria» (*1 Samu
 
 ## Sus descendientes
 
-Pīnəḥās tiene otro hijo, [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]. La familia sigue, pues, dando **kohănīm**. En tiempos de Shāʾūl, a uno de ellos se lo presenta como «*hijo de ʾĂḥitūv, hermano de ʾĪ-Khāvōd, hijo de Pīnəḥās, hijo de ʿÉlī*» (*1 Samuel* 14:3).
+Pīnəḥās tiene otro hijo, [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]]. La familia sigue, pues, dando **kohănīm**. En tiempos de [[Shaʾul-fils-de-Qish|Shāʾūl]], a uno de ellos se lo presenta como «*hijo de [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]], hermano de [[ʾI-Khavod|ʾĪ-Khāvōd]], hijo de Pīnəḥās, hijo de [[ʿEli-kohen-à-Shiloh|ʿÉlī]]*» (*1 Samuel* 14:3).
 
 ## Ver también
 

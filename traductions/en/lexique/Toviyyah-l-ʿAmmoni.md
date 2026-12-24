@@ -8,27 +8,27 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Tōviyyāh* / טוֹבִיָּה) means “Yāh is my good”. You can hear in it the word **tōv**, good. Yāh is a short form of **YHWH**. ==So this opponent of Yəřūshālayim bears the name of **YHWH** within his own.==
+(*Tōviyyāh* / טוֹבִיָּה) means “Yāh is my good”. You can hear in it the word **tōv**, good. Yāh is a short form of **YHWH**. ==So this opponent of [[Yerushalayim|Yəřūshālayim]] bears the name of **YHWH** within his own.==
 
 ## The fox on the wall
 
-Tōviyyāh is from ʿAmmōn, a neighboring people, east of the Yařdén. The book also calls him “*the servant*”, without explaining whose (*Nehemiah* 2:10). With [[Sanvallat]], he is displeased at the arrival of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], who wants to raise the city wall again.
+Tōviyyāh is from [[ʿAmmon|ʿAmmōn]], a neighboring people, east of the [[Yarden|Yařdén]]. The book also calls him “*the servant*”, without explaining whose (*Nehemiah* 2:10). With [[Sanvallat]], he is displeased at the arrival of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], who wants to raise the city wall again.
 
 When the work moves forward, he jokes: “*Even what they are building, if a fox climbs on it, he will make a breach in their wall of stones*” (*Nehemiah* 3:35 (4:3)). Then the breaches close, and he no longer laughs. He joins those who want to attack the city (*Nehemiah* 4:1-2 (4:7-8)).
 
 ## Friends inside the city
 
-Tōviyyāh has an advantage over the others: he is related to important people. He is the son-in-law of [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], son of ʾĀřaḥ. His son [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] has married the daughter of Məshullām, a man who himself works on the wall (*Nehemiah* 3:4 and 6:18).
+Tōviyyāh has an advantage over the others: he is related to important people. He is the son-in-law of [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], son of [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]. His son [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]] has married the daughter of [[Meshullam-fils-de-Berekhyah|Məshullām]], a man who himself works on the wall (*Nehemiah* 3:4 and 6:18).
 
-Many people in Yəhūdāh are bound to him by oath. The great men of the country write to him, and he answers them. They praise his good deeds in front of Nəḥèmyāh, then they report to Tōviyyāh what Nəḥèmyāh said. He himself sends letters to frighten him (*Nehemiah* 6:17-19). He also paid a man to push him to hide in the Temple (*Nehemiah* 6:12). Nəḥèmyāh does not give in. He asks his God to remember what Tōviyyāh has done (*Nehemiah* 6:14).
+Many people in [[Yehudah|Yəhūdāh]] are bound to him by oath. The great men of the country write to him, and he answers them. They praise his good deeds in front of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], then they report to Tōviyyāh what [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] said. He himself sends letters to frighten him (*Nehemiah* 6:17-19). He also paid a man to push him to hide in the Temple (*Nehemiah* 6:12). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] does not give in. He asks his God to remember what Tōviyyāh has done (*Nehemiah* 6:14).
 
 ## His furniture thrown out
 
-Nəḥèmyāh goes back for a time to the **mèlèkh**, the king. During his absence, the **kohén** [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv]], who is close to Tōviyyāh, gives Tōviyyāh a large room in the courtyards of the Temple. Before that, the offerings were kept there, the incense, and the share of wheat, wine and oil of the servants of the Temple (*Nehemiah* 13:4-5).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] goes back for a time to the **mèlèkh**, the king. During his absence, the **kohén** [[ʾElyashiv-kohen-charge-des-reserves|ʾÈlyāshīv]], who is close to Tōviyyāh, gives Tōviyyāh a large room in the courtyards of the Temple. Before that, the offerings were kept there, the incense, and the share of wheat, wine and oil of the servants of the Temple (*Nehemiah* 13:4-5).
 
-Nəḥèmyāh comes back and discovers it. He tells the story: “*I threw all the furniture of the house of Tōviyyāh out of the room*” (*Nehemiah* 13:8). He has the rooms cleaned, and he puts back the objects of the Temple, the offerings and the incense. The Bible does not speak of Tōviyyāh again after this.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] comes back and discovers it. He tells the story: “*I threw all the furniture of the house of Tōviyyāh out of the room*” (*Nehemiah* 13:8). He has the rooms cleaned, and he puts back the objects of the Temple, the offerings and the incense. The Bible does not speak of Tōviyyāh again after this.
 
 ## See also
 

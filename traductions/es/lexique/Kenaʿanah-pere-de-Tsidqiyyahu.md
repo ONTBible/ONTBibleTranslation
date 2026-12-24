@@ -8,19 +8,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Kənaʿănāh* / כְּנַעֲנָה). Es la forma femenina de Kənaʿan, el nombre del país. Aquí la lleva un hombre. No se sabe qué significaba para su familia.
+(*Kənaʿănāh* / כְּנַעֲנָה). Es la forma femenina de [[Kenaʿan|Kənaʿan]], el nombre del país. Aquí la lleva un hombre. No se sabe qué significaba para su familia.
 
 ## Unos cuernos de hierro
 
-A Kənaʿănāh solo se lo conoce por su hijo, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]]. Este forma parte de los cuatrocientos **nəvīʾīm** reunidos ante ʾAḥʾāv, a la puerta de Shoməřōn. Se ha fabricado unos cuernos de hierro. Promete al **mèlèkh** que golpeará a ʾĂřām con ellos, como un toro, hasta acabar con él (*1 Reyes* 22:11).
+A Kənaʿănāh solo se lo conoce por su hijo, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāhū]]. Este forma parte de los cuatrocientos **nəvīʾīm** reunidos ante [[ʾAḥʾav|ʾAḥʾāv]], a la puerta de [[Shomron|Shoməřōn]]. Se ha fabricado unos cuernos de hierro. Promete al **mèlèkh** que golpeará a [[ʾAram|ʾĂřām]] con ellos, como un toro, hasta acabar con él (*1 Reyes* 22:11).
 
 ## Una bofetada
 
 Otro **nāvīʾ**, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], anuncia lo contrario: esos hombres tienen en la boca una **řūaḥ** de mentira.
 
-El hijo de Kənaʿănāh se acerca entonces y lo golpea en la mejilla. Le pregunta por dónde pasó la **řūaḥ** de **YHWH** para ir de él a Mīkhāyhū (*1 Reyes* 22:24). *2 Crónicas* 18:10 y 18:23 cuentan lo mismo. Del padre no se sabe nada más. Un hombre de la tribu de Binyāmin lleva también este nombre (*1 Crónicas* 7:10).
+El hijo de Kənaʿănāh se acerca entonces y lo golpea en la mejilla. Le pregunta por dónde pasó la **řūaḥ** de **YHWH** para ir de él a [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] (*1 Reyes* 22:24). *2 Crónicas* 18:10 y 18:23 cuentan lo mismo. Del padre no se sabe nada más. Un hombre de la tribu de [[Binyamin|Binyāmin]] lleva también este nombre (*1 Crónicas* 7:10).
 
 ## Ver también
 

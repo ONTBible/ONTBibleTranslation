@@ -7,23 +7,23 @@
 - *te*: una *e* brevísima, casi comida.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Tattənay* / תַּתְּנַי). Este nombre viene de una lengua extranjera. La Biblia no da su sentido.
 
 ## El gobernador viene a ver
 
-Tattənay gobierna, para el rey de Pāřas, todo el país a occidente del gran río. Yəřūshālayim forma parte de él. Allí se levantan unos muros. Él acude con [[Shetar-Bozenay|Shəthař Bōzənay]] y pregunta: «*¿Quién les ha dado la orden de construir esta casa?*» (*Esdras* 5:3).
+Tattənay gobierna, para el rey de [[Paras|Pāřas]], todo el país a occidente del gran río. [[Yerushalayim|Yəřūshālayim]] forma parte de él. Allí se levantan unos muros. Él acude con [[Shetar-Bozenay|Shəthař Bōzənay]] y pregunta: «*¿Quién les ha dado la orden de construir esta casa?*» (*Esdras* 5:3).
 
-Los ancianos responden que el **mèlèkh** Kōřèsh lo permitió. Tattənay los deja continuar mientras lo verifica.
+Los ancianos responden que el **mèlèkh** [[Koresh|Kōřèsh]] lo permitió. Tattənay los deja continuar mientras lo verifica.
 
 ## Una carta honesta
 
-Otros antes que él habían escrito para acusar a la ciudad. Él le cuenta a [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] lo que ha visto y lo que le han dicho. La obra se hace con cuidado y avanza, escribe (*Esdras* 5:8). Copia la respuesta de los ancianos, y luego pide que se busque en los archivos de Bāvèl si la orden de Kōřèsh existe (*Esdras* 5:17).
+Otros antes que él habían escrito para acusar a la ciudad. Él le cuenta a [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] lo que ha visto y lo que le han dicho. La obra se hace con cuidado y avanza, escribe (*Esdras* 5:8). Copia la respuesta de los ancianos, y luego pide que se busque en los archivos de [[Bavel|Bāvèl]] si la orden de [[Koresh|Kōřèsh]] existe (*Esdras* 5:17).
 
 ## La orden aparece
 
-El rollo se descubre en ʾAḥməthāʾ, en el país de Māday. Dāřəyāwèsh lo confirma: que el gobernador se quede al margen, y que el impuesto de su región pague los trabajos. ==Tattənay había venido a controlar la obra; es él quien debe financiarla.== Lo hace con cuidado (*Esdras* 6:13).
+El rollo se descubre en [[ʾAḥmetaʾ|ʾAḥməthāʾ]], en el país de [[Madai|Māday]]. [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] lo confirma: que el gobernador se quede al margen, y que el impuesto de su región pague los trabajos. ==Tattənay había venido a controlar la obra; es él quien debe financiarla.== Lo hace con cuidado (*Esdras* 6:13).
 
 ## Cómo lo sabemos
 

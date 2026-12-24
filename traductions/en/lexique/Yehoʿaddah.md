@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yəhōʿaddāh* / יְהוֹעַדָּה). The name begins with *Yəhō*, a short form of **YHWH**. The meaning of the end is not certain; perhaps “**YHWH** has adorned”.
 
 ## Two names for a single man
 
-Yəhōʿaddāh is the son of [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]], in the family of King Shāʾūl (*1 Chronicles* 8:36). When the list is written a second time, he is called Yaʿřāh (*1 Chronicles* 9:42).
+Yəhōʿaddāh is the son of [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]], in the family of King [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:36). When the list is written a second time, he is called Yaʿřāh (*1 Chronicles* 9:42).
 
 In Hebrew, *d* and *ř* are written almost the same way. A copyist may have confused them, and also lost the beginning of the name. Yet we recognize the same man: he has the same father and the same three sons.
 

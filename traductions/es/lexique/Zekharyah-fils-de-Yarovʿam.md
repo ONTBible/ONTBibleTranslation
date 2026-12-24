@@ -9,21 +9,21 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה). El nombre significa «Yāh se ha acordado». *Yāh* es una forma corta de **YHWH**.
 
 ## Seis meses
 
-Su padre [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] reinó cuarenta y un años. Zəkhařyāh, en cambio, solo aguanta seis meses en Shoməřōn (*2 Reyes* 15:8). El libro dice que hace lo que es **řaʿ**, como sus padres.
+Su padre [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] reinó cuarenta y un años. Zəkhařyāh, en cambio, solo aguanta seis meses en [[Shomron|Shoməřōn]] (*2 Reyes* 15:8). El libro dice que hace lo que es **řaʿ**, como sus padres.
 
 Un hombre llamado [[Shallum-fils-de-Yavesh|Shallūm]] conspira contra él. ==Lo golpea delante del pueblo, lo mata y toma su lugar== (*2 Reyes* 15:10).
 
 ## La cuarta generación
 
-El texto se detiene entonces en una vieja promesa. **YHWH** había dicho al tatarabuelo de Zəkhařyāh, [[Yehuʾ|Yéhūʾ]]: «*Hijos de la cuarta generación se sentarán por ti en el trono de Yisřāʾél*» (*2 Reyes* 15:12).
+El texto se detiene entonces en una vieja promesa. **YHWH** había dicho al tatarabuelo de Zəkhařyāh, [[Yehuʾ|Yéhūʾ]]: «*Hijos de la cuarta generación se sentarán por ti en el trono de [[Yisraʾel|Yisřāʾél]]*» (*2 Reyes* 15:12).
 
-La cuenta es exacta. Después de Yéhūʾ reinaron Yəhōʾāḥāz, Yōʾāsh, Yāřovʿām y Zəkhařyāh. Ningún otro miembro de la familia subirá al trono.
+La cuenta es exacta. Después de [[Yehuʾ|Yéhūʾ]] reinaron [[Yehoʾaḥaz-fils-de-Yehuʾ|Yəhōʾāḥāz]], [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] y Zəkhařyāh. Ningún otro miembro de la familia subirá al trono.
 
 ## Ver también
 

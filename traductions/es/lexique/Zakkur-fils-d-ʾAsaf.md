@@ -8,17 +8,17 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kk*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zakkūř* / זַכּוּר) viene de *zākhař*, acordarse.
 
 ## Primero de la lista, tercero por sorteo
 
-Dāwid y los comandantes de su ejército ponen aparte a tres familias para cantar delante de **YHWH**, con liras, arpas y címbalos. La de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] se nombra primero, y Zakkūř es el primero de sus hijos (*1 Crónicas* 25:1-2). Luego se echa a suertes el orden de los grupos. El primer turno va a su hermano Yōséf. Zakkūř recibe el tercero (*1 Crónicas* 25:10).
+[[Dawid|Dāwid]] y los comandantes de su ejército ponen aparte a tres familias para cantar delante de **YHWH**, con liras, arpas y címbalos. La de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] se nombra primero, y Zakkūř es el primero de sus hijos (*1 Crónicas* 25:1-2). Luego se echa a suertes el orden de los grupos. El primer turno va a su hermano [[Yosef-fils-d-ʾAsaf|Yōséf]]. Zakkūř recibe el tercero (*1 Crónicas* 25:10).
 
 ## Siglos después, sobre la muralla
 
-Yəřūshālayim fue destruida y luego reconstruida. El día en que se celebra la muralla nueva, dos grandes coros caminan sobre ella. En el primero avanza [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]. El texto remonta la lista de sus padres: Yōnāthān, Shəmaʿyāh, Mattanyāh, Mīkhāyāh, y luego «*hijo de Zakkūř, hijo de ʾĀsāf*» (*Nehemías* 12:35). La familia de Zakkūř sigue, pues, haciendo música para **YHWH**.
+[[Yerushalayim|Yəřūshālayim]] fue destruida y luego reconstruida. El día en que se celebra la muralla nueva, dos grandes coros caminan sobre ella. En el primero avanza [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]]. El texto remonta la lista de sus padres: [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]], [[Shemaʿyah-fils-de-Mattanyah|Shəmaʿyāh]], [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]], [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]], y luego «*hijo de Zakkūř, hijo de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*» (*Nehemías* 12:35). La familia de Zakkūř sigue, pues, haciendo música para **YHWH**.
 
 ## Ver también
 

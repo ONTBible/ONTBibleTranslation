@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Pənūʾél* / פְּנוּאֵל). The name means “the face of **ʾÉl**”, of God.
 
 ## The same name as beside the river
 
-Yaʿăqov had struggled a whole night beside a river. In the morning, he called the spot by an almost identical name, Pənīʾél, “*for I have seen **ʾĔlohīm** face to face*” (*Genesis* 32:31 (32:30)).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had struggled a whole night beside a river. In the morning, he called the spot by an almost identical name, Pənīʾél, “*for I have seen **ʾĔlohīm** face to face*” (*Genesis* 32:31 (32:30)).
 
-The man of this entry lives in the tribe of Yəhūdāh. He is “*father of Gədoř*”, a town in the mountains, and he counts among the sons of [[Ḥur-de-Yehudah|Ḥūř]] (*1 Chronicles* 4:4). So he is its founder, or its ancestor.
+The man of this entry lives in the tribe of [[Yehudah|Yəhūdāh]]. He is “*father of Gədoř*”, a town in the mountains, and he counts among the sons of [[Ḥur-de-Yehudah|Ḥūř]] (*1 Chronicles* 4:4). So he is its founder, or its ancestor.
 
 ## See also
 

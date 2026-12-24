@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Mīkhāyāh* / מִיכָיָה). El nombre es una pregunta: «¿Quién es como Yāh?» *Yāh* es una forma corta de **YHWH**.
 
 ## Un nombre, dos ortografías
 
-Mīkhāyāh aparece detrás de su hijo [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], uno de los cinco hombres enviados a casa de Ḥuldāh por [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Reyes* 22:12).
+Mīkhāyāh aparece detrás de su hijo [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], uno de los cinco hombres enviados a casa de [[Ḥuldah|Ḥuldāh]] por [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Reyes* 22:12).
 
-El libro de las *Crónicas* acorta su nombre a Mīkhāh, y llama a su hijo ʿAvdōn (*2 Crónicas* 34:20). Mīkhāh es la misma pregunta, sin el nombre de **YHWH** escrito al final. Del padre no se sabe nada más: ni su ciudad, ni su oficio.
+El libro de las *Crónicas* acorta su nombre a Mīkhāh, y llama a su hijo [[ʿAkhbor-fils-de-Mikhayah|ʿAvdōn]] (*2 Crónicas* 34:20). Mīkhāh es la misma pregunta, sin el nombre de **YHWH** escrito al final. Del padre no se sabe nada más: ni su ciudad, ni su oficio.
 
 ## Ver también
 

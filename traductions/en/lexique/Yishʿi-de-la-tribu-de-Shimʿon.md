@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yishʿī* / יִשְׁעִי). The name means “saving”: one who brings help. It belongs to the family of the Hebrew verb that means to save.
 
 ## Four sons at the head of five hundred men
 
-Five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] go to war toward the mountains of Séʿīř. Four brothers march in front: “*Pəlatyāh, Nəʿařyāh, Řəfāyāh and ʿUzzīʾél, sons of Yishʿī*” (*1 Chronicles* 4:42).
+Five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] go to war toward the mountains of [[Seʿir|Séʿīř]]. Four brothers march in front: “[[Pelatyah-fils-de-Yishʿi|Pəlatyāh]]*, [[Neʿaryah-fils-de-Yishʿi|Nəʿařyāh]], [[Refayah-fils-de-Yishʿi|Řəfāyāh]] and [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél]], sons of Yishʿī*” (*1 Chronicles* 4:42).
 
-Yishʿī is not said to be present. The text names him because his four sons command together. They defeat what was left of the people of ʿĂmāléq and settle in the mountains.
+Yishʿī is not said to be present. The text names him because his four sons command together. They defeat what was left of the people of [[ʿAmaleq|ʿĂmāléq]] and settle in the mountains.
 
 ## See also
 

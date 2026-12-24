@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Sūaḥ* / סוּחַ). No se sabe bien qué significa este nombre.
 
 ## A la cabeza de los once
 
-Cuando el libro enumera a los hijos de [[Tsofaḥ|Tsōfaḥ]], empieza por Sūaḥ (*1 Crónicas* 7:36). De costumbre es el lugar del mayor, pero el versículo no lo precisa. La familia pertenece a la tribu de ʾĀshéř. Después de Sūaḥ vienen diez hermanos, y ninguno lleva un nombre que se parezca al suyo.
+Cuando el libro enumera a los hijos de [[Tsofaḥ|Tsōfaḥ]], empieza por Sūaḥ (*1 Crónicas* 7:36). De costumbre es el lugar del mayor, pero el versículo no lo precisa. La familia pertenece a la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Después de Sūaḥ vienen diez hermanos, y ninguno lleva un nombre que se parezca al suyo.
 
 ## Ver también
 

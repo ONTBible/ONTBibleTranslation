@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Bèřaʿ* / בֶּרַע) — rey de [[Sedom|Sədom]]. No se conoce el sentido del nombre. Los rabinos oyeron en él *bèn řaʿ*, ==«hijo malo»==, como oyeron «hijo malvado» en el de su vecino [[Biřshaʿ]]. Es una manera de juzgar al hombre por su nombre. El texto, por su parte, no lo explica.
 
@@ -15,9 +15,9 @@
 
 Dirige a los cinco rebeldes, es derrotado, y en la huida ==se cae en los pozos de betún== del valle de [[Siddīm]] (*Génesis* 14:10).
 
-Luego el rey de Sədom vuelve a aparecer. El texto no repite su nombre. Después de la victoria de [[ʾAvřāhām]], ==sale a su encuentro== y le ofrece un trato: «*dame las **nèfèsh**, y toma los bienes para ti*» (*Génesis* 14:21). Y [[ʾAvřāhām]] lo rechaza todo — ==hasta un hilo y una correa de sandalia== — «*para que no digas: soy yo quien enriqueció a [[ʾAvřāhām]]*» (*Génesis* 14:23).
+Luego el rey de [[Sedom|Sədom]] vuelve a aparecer. El texto no repite su nombre. Después de la victoria de [[ʾAvřāhām]], ==sale a su encuentro== y le ofrece un trato: «*dame las **nèfèsh**, y toma los bienes para ti*» (*Génesis* 14:21). Y [[ʾAvřāhām]] lo rechaza todo — ==hasta un hilo y una correa de sandalia== — «*para que no digas: soy yo quien enriqueció a [[ʾAvřāhām]]*» (*Génesis* 14:23).
 
-La escena está tejida con la de [[Malkī-Tsèdèq]]. El rey de Sədom sale al encuentro (14:17), el otro rey llega con pan (14:18), y luego el rey de Sədom habla (14:21). El contraste es el tema. ==Un rey trae pan y vino y dota en nombre de **ʾÉl ʿÈlyōn**; el otro propone un reparto.== [[ʾAvřāhām]] recibe del primero y no toma nada del segundo.
+La escena está tejida con la de [[Malkī-Tsèdèq]]. El rey de [[Sedom|Sədom]] sale al encuentro (14:17), el otro rey llega con pan (14:18), y luego el rey de [[Sedom|Sədom]] habla (14:21). El contraste es el tema. ==Un rey trae pan y vino y dota en nombre de **ʾÉl ʿÈlyōn**; el otro propone un reparto.== [[ʾAvřāhām]] recibe del primero y no toma nada del segundo.
 
 ## Ver también
 

@@ -9,21 +9,21 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל). El nombre significa «**ʾÉl** ha dado». Viene del verbo *nāthan*, dar.
 
 ## El segundo día
 
-Moshèh ha derramado el aceite sobre el altar. Durante doce días, un jefe por día viene a traer una ofrenda. Naḥshōn, de la tribu de Yəhūdāh, abre la serie. Nəthanʾél viene al día siguiente, en nombre de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] (*Números* 7:18).
+[[Mosheh|Moshèh]] ha derramado el aceite sobre el altar. Durante doce días, un jefe por día viene a traer una ofrenda. [[Naḥshon|Naḥshōn]], de la tribu de [[Yehudah|Yəhūdāh]], abre la serie. Nəthanʾél viene al día siguiente, en nombre de [[Yissakhar|Yissākhāř]] (*Números* 7:18).
 
 Trae un plato de plata y una copa de plata, llenos de harina fina mezclada con aceite, y una pequeña copa de oro llena de incienso. Trae también animales. Los otros once traen exactamente lo mismo, y el texto vuelve a copiar la lista cada vez.
 
 ## Entre los primeros en partir
 
-Nəthanʾél ayudó primero a Moshèh a contar a los hombres de su tribu: son 54 400 (*Números* 1:29). En el campamento, levantan sus tiendas al oriente, al lado de Yəhūdāh (*Números* 2:5).
+Nəthanʾél ayudó primero a [[Mosheh|Moshèh]] a contar a los hombres de su tribu: son 54 400 (*Números* 1:29). En el campamento, levantan sus tiendas al oriente, al lado de [[Yehudah|Yəhūdāh]] (*Números* 2:5).
 
-Ese lado parte siempre el primero. Cuando la nube se levanta y el pueblo deja el desierto de Sīnay, Nəthanʾél camina, pues, a la cabeza, justo detrás de la gente de Yəhūdāh (*Números* 10:15).
+Ese lado parte siempre el primero. Cuando la nube se levanta y el pueblo deja el desierto de [[Sinai|Sīnay]], Nəthanʾél camina, pues, a la cabeza, justo detrás de la gente de [[Yehudah|Yəhūdāh]] (*Números* 10:15).
 
 ## Ver también
 

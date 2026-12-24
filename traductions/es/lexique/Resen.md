@@ -8,7 +8,7 @@
 - *s*: la de «sol», también entre dos vocales.
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Řèsèn* / רֶסֶן) es una ciudad de [[ʾAssur|ʾAshshūř]], «*entre* [[Ninweh|Nīnəwéh]] *y* [[Kelaḥ|Kèlaḥ]]» (*Génesis* 10:12). El texto dice exactamente dónde está. ==Y sin embargo, no se la ha encontrado.==
 
@@ -22,7 +22,7 @@ El versículo termina con estas palabras: *hīʾ hā-ʿīř ha-gədolāh*, «*es
 - [[Kelaḥ|Kèlaḥ]], el último nombre antes de esas palabras, que fue durante mucho tiempo más importante que [[Ninweh|Nīnəwéh]];
 - el conjunto de las cuatro, como una sola ciudad inmensa.
 
-==La ONT deja las tres abiertas.== En el libro de Yōnāh, la expresión «la gran ciudad» volverá, y esta vez sin vacilar: es [[Ninweh|Nīnəwéh]] (*Jonás* 1:2).
+==La ONT deja las tres abiertas.== En el libro de [[Yonah|Yōnāh]], la expresión «la gran ciudad» volverá, y esta vez sin vacilar: es [[Ninweh|Nīnəwéh]] (*Jonás* 1:2).
 
 ## Ver también
 

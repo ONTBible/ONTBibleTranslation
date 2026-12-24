@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Pèřèts* / פֶּרֶץ). El nombre significa «brecha», la abertura que se fuerza en un muro. Cuenta su nacimiento.
 
@@ -17,23 +17,23 @@
 
 Pero el niño retira la mano, y es su hermano quien sale. La partera exclama: «*¡Qué brecha te has abierto!*» (*Génesis* 38:29). ==Por eso lo llaman Pèřèts, Brecha.== El niño del hilo rojo llega después, y lo llaman [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
-Ya había habido en la familia un nacimiento de gemelos disputado: Yaʿăqov, el padre de Yəhūdāh, había nacido agarrando el talón de su hermano.
+Ya había habido en la familia un nacimiento de gemelos disputado: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el padre de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], había nacido agarrando el talón de su hermano.
 
 ## Una gran familia de Yəhūdāh
 
 Pèřèts tiene dos hijos, [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] y [[Ḥamul|Ḥāmūl]] (*Génesis* 46:12). En el desierto, cuando se cuenta al pueblo, cada uno de los dos tiene su propio clan, junto al clan de los Pařtsī, la gente de Pèřèts (*Números* 26:20-21).
 
-Sus descendientes conservan su nombre mucho tiempo. En tiempos de Dāwid, uno de ellos manda sobre los comandantes del ejército en el primer mes del año (*1 Crónicas* 27:3).
+Sus descendientes conservan su nombre mucho tiempo. En tiempos de [[Dawid|Dāwid]], uno de ellos manda sobre los comandantes del ejército en el primer mes del año (*1 Crónicas* 27:3).
 
-Después de la vuelta de Bāvèl, hay que repoblar Yəřūshālayim. Se cuentan entonces cuatrocientos sesenta y ocho hombres de valor entre «*todos los hijos de Pèřèts que habitaban en Yəřūshālayim*» (*Nehemías* 11:6).
+Después de la vuelta de [[Bavel|Bāvèl]], hay que repoblar [[Yerushalayim|Yəřūshālayim]]. Se cuentan entonces cuatrocientos sesenta y ocho hombres de valor entre «*todos los hijos de Pèřèts que habitaban en [[Yerushalayim|Yəřūshālayim]]*» (*Nehemías* 11:6).
 
 ## De Pèřèts a Dāwid
 
-En Béth Lèḥèm, Boʿaz se casa con Řūth, una viuda extranjera venida de Mōʾāv. La gente reunida a la puerta de la ciudad le desea que su casa sea «*como la casa de Pèřèts*» (*Rut* 4:12). La comparación viene muy a propósito: también allí, una viuda sin hijos había dado descendencia a una casa que iba a apagarse. Y el propio Boʿaz desciende de Pèřèts.
+En [[Beit-Leḥem|Béth Lèḥèm]], [[Boʿaz]] se casa con [[Rut|Řūth]], una viuda extranjera venida de [[Moʾav|Mōʾāv]]. La gente reunida a la puerta de la ciudad le desea que su casa sea «*como la casa de Pèřèts*» (*Rut* 4:12). La comparación viene muy a propósito: también allí, una viuda sin hijos había dado descendencia a una casa que iba a apagarse. Y el propio [[Boʿaz]] desciende de Pèřèts.
 
-El libro de *Rut* termina con esta lista. Comienza por Pèřèts y cuenta diez nombres. El último es Dāwid (*Rut* 4:18-22).
+El libro de *Rut* termina con esta lista. Comienza por Pèřèts y cuenta diez nombres. El último es [[Dawid|Dāwid]] (*Rut* 4:18-22).
 
-*Mateo* 1:3 y *Lucas* 3:33 ponen también a Pèřèts entre los antepasados de Yéshūaʿ.
+*Mateo* 1:3 y *Lucas* 3:33 ponen también a Pèřèts entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Ver también
 

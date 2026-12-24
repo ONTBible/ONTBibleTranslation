@@ -11,11 +11,11 @@
 
 ## Una cosa que gira
 
-ʾĂdoniyyāhū acaba de perder. Su hermano menor Shəlomoh está en el trono, y él va a ver a la madre del vencedor para pedirle un favor. Empieza así:
+[[ʾAdoniyyah|ʾĂdoniyyāhū]] acaba de perder. En el trono está [[Shelomoh|Shəlomoh]], su hermano menor, y él va a ver a la madre del vencedor para pedirle un favor. Empieza así:
 
 > «*Tú sabes que la* **məlūkhāh** *era mía* […] *y la* **məlūkhāh** *giró, y vino a ser de mi hermano.*» (1 Reyes 2:15)
 
-No dice que se la hayan robado. Ella ==giró==, como una cosa que cambia de cara y se encuentra delante de otro. **Məlūkhāh** (מְלוּכָה) es ==la realeza que pasa de uno a otro==.
+No dice que se la hayan robado. Dice que ==giró==, como algo que da la vuelta y queda de cara a otro. Del poder decimos que *cambia de manos*. La **məlūkhāh** (מְלוּכָה) es justamente eso: ==la realeza que pasa de uno a otro==.
 
 ## Nadie dice «mi məlūkhāh»
 
@@ -27,33 +27,33 @@ El hebreo tiene tres palabras para la realeza, y la gramática las separa.
 | mamlākhāh | más de dos veces de cada cinco | a veces |
 | məlūkhāh | nunca | nunca |
 
-La **məlūkhāh** aparece veinticuatro veces. Veinte veces es «*la* **məlūkhāh**», con el artículo. Ningún rey la llama suya. Es la cosa misma, vista en el momento en que cambia de mano.
+La **məlūkhāh** aparece veinticuatro veces. Veinte veces es «*la* **məlūkhāh**», con el artículo. Ningún rey la llama suya. Es la cosa misma, vista en el momento en que cambia de manos.
 
-## Lo que se le hace
+## Lo que le hacen
 
-Síguela de versículo en versículo, en la historia de los reyes.
+Síguela de versículo en versículo, por la historia de los reyes.
 
-- Shāʾūl la «*conquista*» (1 Samuel 14:47).
-- A su muerte, **YHWH** la «*hace girar*» hacia Dāwid (1 Crónicas 10:14).
-- Durante la revuelta, le gritan a Dāwid que ha sido «*dada en la mano*» de su hijo ʾAvshālōm (2 Samuel 16:8).
-- Es «*tomada de la mano*» del hijo de Shəlomoh, y dada a Yāřovʿām (1 Reyes 11:35).
-- Řəḥavʿām levanta un ejército para «*hacerla volver*», y debe renunciar a ello (1 Reyes 12:21).
+- [[Shaʾul-fils-de-Qish|Shāʾūl]] la «*conquista*» (1 Samuel 14:47).
+- Cuando él muere, **YHWH** la «*hace girar*» hacia [[Dawid|Dāwid]] (1 Crónicas 10:14).
+- Durante la revuelta, le gritan a [[Dawid|Dāwid]] que ha sido «*puesta en la mano*» de su hijo [[ʾAvshalom|ʾAvshālōm]] (2 Samuel 16:8).
+- Al hijo de [[Shelomoh|Shəlomoh]] se la «*quitan de la mano*», y se la dan a [[Yarovʿam|Yāřovʿām]] (1 Reyes 11:35).
+- [[Reḥavʿam|Řəḥavʿām]] levanta un ejército para «*hacerla volver*», y tiene que desistir (1 Reyes 12:21).
 
-Tomar, dar, girar, traer de vuelta. Una vez, sin embargo, alguien la «hace», en el sentido de ejercerla. Es ʾĪzèvèl, que se burla de su marido: «*¿eres tú, ahora, quien hace la* **məlūkhāh** *sobre Yisřāʾél?*» (1 Reyes 21:7). Y es ella la que va a actuar en su lugar.
+Tomar, dar, girar, traer de vuelta. Una sola vez alguien la «hace». Es [[ʾIzevel|ʾĪzèvèl]], burlándose de su marido: «*¿eres tú, ahora, quien hace la* **məlūkhāh** *sobre [[Yisraʾel|Yisřāʾél]]?*» (1 Reyes 21:7). En español, *hacer de rey* suena a teatro. En hebreo quiere decir ejercer de verdad. Y es ella la que va a actuar en su lugar.
 
 ## La semilla de la məlūkhāh
 
-Cuatro veces se habla de «*la semilla de la* **məlūkhāh**», *zèřaʿ ha-məlūkhāh*: la gente de sangre real. Y las cuatro veces, el reino se ha derrumbado.
+Cuatro veces se habla de «*la semilla de la* **məlūkhāh**», *zèřaʿ ha-məlūkhāh*: la gente de sangre real. Y las cuatro veces, el reino ya se ha derrumbado.
 
-El rey de Babilonia toma a uno de ellos, y corta una **bəřīth** con él (Ezequiel 17:13). Se elige a otros para servir en la corte del vencedor (Daniel 1:3). Un hombre de esa semilla asesina al gobernador dejado en el país (2 Reyes 25:25; Jeremías 41:1).
+El rey de Babilonia toma a uno de ellos, y corta una **bəřīth** con él (Ezequiel 17:13). A otros los escogen para servir en la corte del vencedor (Daniel 1:3). Un hombre de esa semilla asesina al gobernador que habían dejado en el país (2 Reyes 25:25; Jeremías 41:1).
 
-*Zèřaʿ* dice la semilla y la descendencia. Mientras quede una semilla, la cosa puede volver a brotar, y el vencedor lo sabe.
+*Zèřaʿ* dice la semilla y dice también la descendencia. Mientras quede una, la cosa puede volver a brotar, y el vencedor lo sabe.
 
 ## Dónde se detiene
 
-El pequeño libro de ʿOvadyāh termina con tres palabras hebreas: «*y la* **məlūkhāh** *será de* **YHWH**» (Abdías 21). Un salmo empezado en la angustia lo dice en presente: «*porque de* **YHWH** *es la* **məlūkhāh**» (Salmo 22:29 (22:28)).
+El pequeño libro de [[ʿOvadyah|ʿOvadyāh]] termina con tres palabras hebreas: «*y la* **məlūkhāh** *será de* **YHWH**» (Abdías 21). Un salmo que empieza en la angustia lo dice en presente: «*porque de* **YHWH** *es la* **məlūkhāh**» (Salmo 22:29 (22:28)).
 
-Vuelve a escuchar a ʾĂdoniyyāhū: «*era mía*», «*vino a ser de mi hermano*». En hebreo es el mismo giro, *la-* y un nombre. Ella ha girado mucho. Aquí ha encontrado dónde posarse.
+Vuelve a escuchar a [[ʾAdoniyyah|ʾĂdoniyyāhū]]: «*era mía*», «*vino a ser de mi hermano*». En hebreo es el mismo giro: la palabrita *lə-*, «a», y aquel de quien es la cosa. Ha dado muchas vueltas. Aquí ha encontrado dónde posarse.
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾAḥéř* / אַחֵר). La palabra significa «otro».
 
 ## ¿Un hombre, u «otro»?
 
-El versículo es muy corto: «*Ḥushim, los hijos de ʾAḥéř*» (*1 Crónicas* 7:12). Se puede leer ahí un nombre de hombre. También se puede entender «los hijos de otro», como si el libro evitara decir de quién.
+El versículo es muy corto: «[[Ḥushim-fils-d-ʾAḥer|Ḥushim]]*, los hijos de ʾAḥéř*» (*1 Crónicas* 7:12). Se puede leer ahí un nombre de hombre. También se puede entender «los hijos de otro», como si el libro evitara decir de quién.
 
-En el *Génesis*, [[Ḥushim-fils-de-Dan|Ḥushīm]] es el hijo de Dān (*Génesis* 46:23). Y la tribu de Dān falta en las listas de este capítulo. ¿Ocupa ʾAḥéř el lugar de Dān? Es posible. El texto no lo dice.
+En el *Génesis*, [[Ḥushim-fils-de-Dan|Ḥushīm]] es el hijo de [[Dan-fils-de-Yaʿaqov|Dān]] (*Génesis* 46:23). Y la tribu de [[Dan|Dān]] falta en las listas de este capítulo. ¿Ocupa ʾAḥéř el lugar de [[Dan|Dān]]? Es posible. El texto no lo dice.
 
 ## Ver también
 

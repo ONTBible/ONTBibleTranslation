@@ -9,13 +9,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה). El nombre significa «**YHWH** ha hecho fuerte».
 
 ## El nombre de un antepasado rey
 
-Diez versículos más arriba, la misma lista cita a Ḥizqiyyāhū, **mèlèkh** de Yəhūdāh, uno de los reyes más estimados (*1 Crónicas* 3:13). Ḥizqiyyāh, hijo de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], desciende de él y lleva el mismo nombre, más corto. Es el segundo de tres hermanos (*1 Crónicas* 3:23). Entre el antepasado y él estuvieron la toma de Yəřūshālayim, el cautiverio en Bāvèl y la vuelta. Él no es rey.
+Diez versículos más arriba, la misma lista cita a [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], uno de los reyes más estimados (*1 Crónicas* 3:13). Ḥizqiyyāh, hijo de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], desciende de él y lleva el mismo nombre, más corto. Es el segundo de tres hermanos (*1 Crónicas* 3:23). Entre el antepasado y él estuvieron la toma de [[Yerushalayim|Yəřūshālayim]], el cautiverio en [[Bavel|Bāvèl]] y la vuelta. Él no es rey.
 
 ## Ver también
 

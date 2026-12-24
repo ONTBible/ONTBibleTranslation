@@ -6,7 +6,7 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Mākhī* / מָכִי). No se sabe qué significa este nombre.
 
@@ -14,7 +14,7 @@
 
 Mākhī es el último padre nombrado en la lista de los doce exploradores. Su hijo [[Geʾuʾel|Gəʾūʾél]] representa en ella a [[Gad-fils-de-Yaʿaqov|Gād]] (*Números* 13:15).
 
-Más tarde, esta tribu no se instalará en Kənaʿan mismo. Pedirá quedarse al otro lado del Yařdén, a oriente, porque la tierra es allí buena para los rebaños (*Números* 32:1-5). Del propio Mākhī solo se conoce el nombre. Nadie más lo lleva en la Biblia.
+Más tarde, esta tribu no se instalará en [[Kenaʿan|Kənaʿan]] mismo. Pedirá quedarse al otro lado del [[Yarden|Yařdén]], a oriente, porque la tierra es allí buena para los rebaños (*Números* 32:1-5). Del propio Mākhī solo se conoce el nombre. Nadie más lo lleva en la Biblia.
 
 ## Ver también
 

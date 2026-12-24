@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי). The name is connected with the verb *zākhař*, “to remember”.
 
 ## The last name before the conclusion
 
-Zikhřī is the sixth and last son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chronicles* 8:27). After him, the list stops to say where all these families of Binyāmin live: “*these lived in Yəřūshālayim*” (*1 Chronicles* 8:28). Then it changes cities and moves on to Givʿōn. Two other men called Zikhřī are named before him in the chapter, [[Zikhri-fils-de-Shimʿi|a son of Shimʿī]] and [[Zikhri-fils-de-Shashaq|a son of Shāshāq]].
+Zikhřī is the sixth and last son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chronicles* 8:27). After him, the list stops to say where all these families of [[Binyamin|Binyāmin]] live: “*these lived in [[Yerushalayim|Yəřūshālayim]]*” (*1 Chronicles* 8:28). Then it changes cities and moves on to [[Givʿon|Givʿōn]]. Two other men called Zikhřī are named before him in the chapter, [[Zikhri-fils-de-Shimʿi|a son of Shimʿī]] and [[Zikhri-fils-de-Shashaq|a son of Shāshāq]].
 
 ## See also
 

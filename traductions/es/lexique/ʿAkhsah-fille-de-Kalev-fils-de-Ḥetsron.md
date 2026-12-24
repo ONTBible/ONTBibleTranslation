@@ -8,21 +8,21 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿAkhsāh* / עַכְסָה). El nombre viene de la palabra que designa un aro llevado en el tobillo. Esos aros tintineaban al caminar.
 
 ## «La hija de Kālév»
 
-La lista de los hijos de [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de Ḥètsřōn, se cierra con estas palabras: «*La hija de Kālév es ʿAkhsāh*» (*1 Crónicas* 2:49).
+La lista de los hijos de [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], se cierra con estas palabras: «*La hija de [[Kalev-fils-de-Ḥetsron|Kālév]] es ʿAkhsāh*» (*1 Crónicas* 2:49).
 
-Ahora bien, el libro de *Josué* cuenta la historia de una [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], hija de Kālév el explorador. Ella baja de su asno y pide a su padre fuentes de agua (*Josué* 15:18-19). El mismo nombre, el mismo nombre de padre, la misma región. ¿Es la misma mujer? Los dos Kālév no tienen el mismo padre, y el texto no los reúne.
+Ahora bien, el libro de *Josué* cuenta la historia de una [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], hija de [[Kalev|Kālév]] el explorador. Ella baja de su asno y pide a su padre fuentes de agua (*Josué* 15:18-19). El mismo nombre, el mismo nombre de padre, la misma región. ¿Es la misma mujer? Los dos Kālév no tienen el mismo padre, y el texto no los reúne.
 
 ## Ver también
 
 Su casa: [[Kalev-fils-de-Ḥetsron|Kālév]], su padre.
 
-Sus hermanos: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]] y [[Yotam-fils-de-Yohday|Yōthām]], y otros.
+Sus hermanos: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] y [[Tirḥanah|Tiřḥănāh]], y otros más.
 
 ## El mismo nombre
 

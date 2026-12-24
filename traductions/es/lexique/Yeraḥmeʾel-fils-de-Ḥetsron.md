@@ -9,21 +9,21 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəřaḥməʾél* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga compasión». **ʾÉl** es el nombre de Dios en singular.
 
 ## El primogénito
 
-[[Ḥetsron-fils-de-Perets|Ḥètsřōn]], nieto de Yəhūdāh, tiene tres hijos nombrados juntos: Yəřaḥməʾél, [[Ram-fils-de-Ḥetsron|Řām]] y Kəlūvay, que es otro nombre de [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Crónicas* 2:9). Yəřaḥməʾél es el primogénito. Sin embargo, es de Řām, su hermano, de quien desciende Dāwid.
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]], nieto de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], tiene tres hijos nombrados juntos: Yəřaḥməʾél, [[Ram-fils-de-Ḥetsron|Řām]] y [[Kalev-fils-de-Ḥetsron|Kəlūvay]], que es otro nombre de [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Crónicas* 2:9). Yəřaḥməʾél es el primogénito. Sin embargo, es de [[Ram-fils-de-Ḥetsron|Řām]], su hermano, de quien desciende [[Dawid|Dāwid]].
 
 El primogénito tiene dos mujeres. La primera le da cinco hijos, y su nombre no se dice claramente. La otra se llama [[ʿAtarah|ʿĂtāřāh]]. El texto sigue a sus hijos durante varias generaciones. Anota incluso a los que mueren sin hijos. Luego cierra la lista: «*Esos fueron los hijos de Yəřaḥməʾél*» (*1 Crónicas* 2:33).
 
 ## Unas aldeas en el mediodía
 
-En tiempos de [[Dawid|Dāwid]], este nombre es el de un clan. Ocupa unas aldeas en el mediodía de la tierra de Yəhūdāh.
+En tiempos de [[Dawid|Dāwid]], este nombre es el de un clan. Ocupa unas aldeas en el mediodía de la tierra de [[Yehudah|Yəhūdāh]].
 
-Dāwid vive entonces entre los Pəlishtīm, al servicio de [[ʾAkhish|ʾĀkhīsh]]. Este le pregunta adónde ha ido a saquear. Dāwid responde: donde la gente de Yəhūdāh, donde los de Yəřaḥməʾél, donde los Qénī (*1 Samuel* 27:10). ==Es una mentira.== En realidad atacaba a otros pueblos, y no dejaba a nadie con vida para contarlo.
+[[Dawid|Dāwid]] vive entonces entre los [[Pelishtim|Pəlishtīm]], al servicio de [[ʾAkhish|ʾĀkhīsh]]. Este le pregunta adónde ha ido a saquear. [[Dawid|Dāwid]] responde: donde la gente de [[Yehudah|Yəhūdāh]], donde los de Yəřaḥməʾél, donde los [[Qeni|Qénī]] (*1 Samuel* 27:10). ==Es una mentira.== En realidad atacaba a otros pueblos, y no dejaba a nadie con vida para contarlo.
 
 Más tarde, envía una parte de su botín «*a los de las ciudades de Yəřaḥməʾél*» (*1 Samuel* 30:29). Los trata como amigos.
 

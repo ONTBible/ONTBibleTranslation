@@ -7,7 +7,7 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Nimshī* / נִמְשִׁי). We do not know what this name means.
 
@@ -15,11 +15,11 @@
 
 Nimshī is the grandfather of [[Yehuʾ|Yéhūʾ]], the officer who overthrows the house of [[ʾAḥʾav|ʾAḥʾāv]]. The father is called [[Yehoshafat-fils-de-Nimshi|Yəhōshāfāt]]: *2 Kings* 9:2 gives the three generations.
 
-Most often, though, the father is skipped and people say “*Yéhūʾ, son of Nimshī*”. This is possible, because in Hebrew “son” can mean a grandson. **YHWH** himself calls him this when he speaks to ʾÉliyyāhū (*1 Kings* 19:16). Nimshī may have been better known than his son. There was also a **mèlèkh** of Yəhūdāh called Yəhōshāfāt: saying “son of Nimshī” avoided confusion.
+Most often, though, the father is skipped and people say “[[Yehuʾ|Yéhūʾ]]*, son of Nimshī*”. This is possible, because in Hebrew “son” can mean a grandson. **YHWH** himself calls him this when he speaks to [[ʾEliyyahu|ʾÉliyyāhū]] (*1 Kings* 19:16). Nimshī may have been better known than his son. There was also a **mèlèkh** of [[Yehudah|Yəhūdāh]] called [[Yehoshafat|Yəhōshāfāt]]: saying “son of Nimshī” avoided confusion.
 
 ## Recognized from afar
 
-A lookout is standing on the tower of Yizřəʿèʾl. He sees a troop coming and a chariot racing at full speed. Two horsemen sent to meet it do not come back. He shouts: “*He drives like Yéhūʾ, son of Nimshī, for he drives like a madman*” (*2 Kings* 9:20).
+A lookout is standing on the tower of [[Yizreʿeʾl|Yizřəʿèʾl]]. He sees a troop coming and a chariot racing at full speed. Two horsemen sent to meet it do not come back. He shouts: “*He drives like [[Yehuʾ|Yéhūʾ]], son of Nimshī, for he drives like a madman*” (*2 Kings* 9:20).
 
 So the family was well known enough for a simple soldier to name it. Of Nimshī himself, nothing is told.
 

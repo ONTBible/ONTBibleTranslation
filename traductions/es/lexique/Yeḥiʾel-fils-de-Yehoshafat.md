@@ -8,7 +8,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es el nombre de Dios en singular.
 
@@ -16,7 +16,7 @@
 
 Yəḥīʾél es el segundo de los seis hijos que [[Yehoshafat|Yəhōshāfāt]] tuvo después del primogénito (*2 Crónicas* 21:2). Ese primogénito, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], llega a ser **mèlèkh** y los mata a todos.
 
-Más tarde, Yəhōřām recibe una carta de ʾÉliyyāhū, el **nāvīʾ**, el hombre que lleva la palabra de **YHWH**. La carta le recuerda lo que hizo: «*A tus hermanos, la casa de tu padre, mejores que tú, los mataste*» (*2 Crónicas* 21:13). Es todo lo que se sabe del carácter de Yəḥīʾél y de los demás.
+Más tarde, [[Yoram-fils-de-Yehoshafat|Yəhōřām]] recibe una carta de [[ʾEliyyahu|ʾÉliyyāhū]], el **nāvīʾ**, el hombre que lleva la palabra de **YHWH**. La carta le recuerda lo que hizo: «*A tus hermanos, la casa de tu padre, mejores que tú, los mataste*» (*2 Crónicas* 21:13). Es todo lo que se sabe del carácter de Yəḥīʾél y de los demás.
 
 ## Ver también
 

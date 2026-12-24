@@ -6,17 +6,17 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Ḥănānī* / חֲנָנִי) comes from the verb *ḥānan*, to show one's favor to someone.
 
 ## The news that brings tears
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is in Shūshan, far from Yəřūshālayim. Ḥănānī, “*one of my brothers*”, arrives from Yəhūdāh with a few men (*Nehemiah* 1:2). Nəḥèmyāh asks them for news. It is bad: the wall is breached, the gates have burned. Nəḥèmyāh sits down and weeps. ==A few months later, he asks the **mèlèkh**, the king, for permission to go and rebuild the city== (*Nehemiah* 2:5).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is in [[Shushan|Shūshan]], far from [[Yerushalayim|Yəřūshālayim]]. Ḥănānī, “*one of my brothers*”, arrives from [[Yehudah|Yəhūdāh]] with a few men (*Nehemiah* 1:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] asks them for news. It is bad: the wall is breached, the gates have burned. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] sits down and weeps. ==A few months later, he asks the **mèlèkh**, the king, for permission to go and rebuild the city== (*Nehemiah* 2:5).
 
 ## Guardian of Yəřūshālayim
 
-The wall is rebuilt. Nəḥèmyāh entrusts the guarding of the city to two men: Ḥănānī, “*my brother*”, and [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]], the **sař** of the fortress, its commander (*Nehemiah* 7:2). The gates will open only when the sun is hot (*Nehemiah* 7:3). In Hebrew, “brother” can also refer to a more distant relative. Here, the word comes back twice, and nothing requires us to understand it otherwise.
+The wall is rebuilt. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] entrusts the guarding of the city to two men: Ḥănānī, “*my brother*”, and [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh]], the **sař** of the fortress, its commander (*Nehemiah* 7:2). The gates will open only when the sun is hot (*Nehemiah* 7:3). In Hebrew, “brother” can also refer to a more distant relative. Here, the word comes back twice, and nothing requires us to understand it otherwise.
 
 ## See also
 

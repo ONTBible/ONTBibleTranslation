@@ -7,23 +7,23 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Hădad* / הֲדַד). It is the name of a god of the neighboring peoples. Several men of ʾĔdōm bore it.
+(*Hădad* / הֲדַד). It is the name of a god of the neighboring peoples. Several men of [[ʾEdom|ʾĔdōm]] bore it.
 
 ## The one who defeated Midyān
 
-Eight kings follow one another in the list of ʾĔdōm. Hădad is the fourth. ==He is the only one of whom the list tells an action==: he is the one “*who defeated Midyān in the countryside of Mōʾāv*” (*Genesis* 36:35).
+Eight kings follow one another in the list of [[ʾEdom|ʾĔdōm]]. Hădad is the fourth. ==He is the only one of whom the list tells an action==: he is the one “*who defeated [[Midyan|Midyān]] in the countryside of [[Moʾav|Mōʾāv]]*” (*Genesis* 36:35).
 
-Midyān is a people of the desert, descended from a son of ʾAvřāhām. Mōʾāv is ʾĔdōm's neighbor, to the north. So Hădad went to fight away from home. The text does not say why, nor whether he was helping the people of Mōʾāv or passing through their land.
+[[Midyan|Midyān]] is a people of the desert, descended from a son of [[ʾAvraham|ʾAvřāhām]]. [[Moʾav|Mōʾāv]] is [[ʾEdom|ʾĔdōm]]'s neighbor, to the north. So Hădad went to fight away from home. The text does not say why, nor whether he was helping the people of [[Moʾav|Mōʾāv]] or passing through their land.
 
-His town was called ʿĂwīth. We do not know where it was.
+His town was called [[ʿAwit|ʿĂwīth]]. We do not know where it was.
 
 ## A name that comes back
 
 Hădad dies, and [[Samlah|Samlāh]] reigns in his place (*Genesis* 36:36). *1 Chronicles* 1:46-47 says all of this again.
 
-The last king in the list is also called [[Hadad-mari-de-Mehetavʾel|Hădad]] in *Chronicles*. Much later, a [[Hadad-adversaire-de-Shelomoh|Hădad]] “*from the descendants of the **mèlèkh***” of ʾĔdōm will rise up against Shəlomoh (*1 Kings* 11:14).
+The last king in the list is also called [[Hadad-mari-de-Mehetavʾel|Hădad]] in *Chronicles*. Much later, a [[Hadad-adversaire-de-Shelomoh|Hădad]] “*from the descendants of the **mèlèkh***” of [[ʾEdom|ʾĔdōm]] will rise up against [[Shelomoh|Shəlomoh]] (*1 Kings* 11:14).
 
 ## See also
 

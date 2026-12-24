@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי) comes from *zākhař*, to remember. The exact meaning is not certain.
 
 ## Three deaths around the throne
 
-Zikhřī is a **gibbōř**, a powerful fighter, from the tribe of ʾÈfřayim. He fights in the army of the north against Yəhūdāh. ==He kills three men of the court of ʾĀḥāz==: [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], son of the **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], head of the palace, and [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], the second man in the kingdom (*2 Chronicles* 28:7). The text does not say where, nor whether it was on the same day. Zikhřī does not come back in the story after that.
+Zikhřī is a **gibbōř**, a powerful fighter, from the tribe of [[ʾEfrayim|ʾÈfřayim]]. He fights in the army of the north against [[Yehudah|Yəhūdāh]]. ==He kills three men of the court of [[ʾAḥaz|ʾĀḥāz]]==: [[Maʿaseyahu-fils-d-ʾAḥaz|Maʿăséyāhū]], son of the **mèlèkh**, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]], head of the palace, and [[ʾElqanah-second-du-melekh-ʾAḥaz|ʾÈlqānāh]], the second man in the kingdom (*2 Chronicles* 28:7). The text does not say where, nor whether it was on the same day. Zikhřī does not come back in the story after that.
 
 ## The same name
 

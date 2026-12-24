@@ -6,7 +6,7 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Nāfīsh* / נָפִישׁ). No se sabe qué significa este nombre. Tiene las mismas consonantes que **nèfèsh**, el aliento de vida de un ser.
 
@@ -16,7 +16,7 @@ Nāfīsh es el penúltimo de los doce hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]] (
 
 ## Cuando las tribus rezan en el combate
 
-La gente de Nāfīsh vive en tiendas, al oriente del Gilʿād, con camellos y ovejas por millares. Unas tribus de Yisřāʾél les hacen la guerra, a ellos y a sus aliados (*1 Crónicas* 5:19).
+La gente de Nāfīsh vive en tiendas, al oriente del [[Gilʿad|Gilʿād]], con camellos y ovejas por millares. Unas tribus de [[Yisraʾel|Yisřāʾél]] les hacen la guerra, a ellos y a sus aliados (*1 Crónicas* 5:19).
 
 En plena batalla, los atacantes claman a **ʾĔlohīm**, y él los escucha (*1 Crónicas* 5:20). Nāfīsh pierde sus animales y su tierra. Los vencedores viven en ella «*hasta el exilio*» (*1 Crónicas* 5:22).
 

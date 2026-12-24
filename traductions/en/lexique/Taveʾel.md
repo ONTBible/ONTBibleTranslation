@@ -8,7 +8,7 @@
 - *vuh*: a very short *uh*, almost swallowed.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Tāvəʾél* / טָבְאֵל). We hear in it the word *tāv*, “good” in Aramaic, and **ʾÉl**, a name of God: “**ʾÉl** is good”.
 
@@ -16,7 +16,7 @@
 
 Tāvəʾél is the third name on a letter sent to the **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. The first two are [[Bishlam|Bishlām]] and [[Mitredat-qui-ecrit-à-ʾArtaḥshastaʾ|Mithřədāth]]. After him, the verse says only “*and the rest of his companions*” (*Ezra* 4:7).
 
-It is the time when Yəřūshālayim is being rebuilt, and when its neighbors complain of it to the king of Pāřas. We do not have the text of this particular letter.
+It is the time when [[Yerushalayim|Yəřūshālayim]] is being rebuilt, and when its neighbors complain of it to the king of [[Paras|Pāřas]]. We do not have the text of this particular letter.
 
 ## How we know this
 

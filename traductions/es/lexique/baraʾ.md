@@ -4,38 +4,42 @@
 
 *ba-ŘA* — el acento va en *ŘA*.
 
-- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *ř*: la *rr* de «perro», con la punta de la lengua. Ya la tienes.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## Lo que dice la palabra
+## Un verbo que no es para nosotros
 
-He aquí un verbo que los humanos no tienen. Se *hace*, se *modela*, se *construye*, y **ʾĔlohīm** también. Pero cuando el texto escribe *bāřāʾ* (*bāřāʾ* / בָּרָא) en este sentido, ==siempre es él quien actúa==. Nunca un rey, nunca un artesano.
+En español *crea* cualquiera: crea un cocinero, crea una costurera, y hasta se crean empresas y problemas. En la primera línea de la Biblia, donde muchos leemos «*creó Dios*», hay un verbo más celoso.
 
-Segunda sorpresa: el texto nunca dice ==con qué==. El alfarero tiene su arcilla, el constructor sus piedras. Con *bāřāʾ* no se nombra ninguna materia, ni en el primer versículo ni en otra parte. El verbo no dice por eso «a partir de nada». No habla de ello.
+Los humanos *hacen*, *modelan*, *construyen*, y **ʾĔlohīm** también. Pero cuando el texto escribe *bāřāʾ* (*bāřāʾ* / בָּרָא) en este sentido, ==siempre es él quien actúa==. Nunca un rey, nunca un artesano.
+
+Y hay otra sorpresa: el texto nunca dice ==con qué==. El alfarero tiene su arcilla; el albañil, sus piedras. Con *bāřāʾ* no se nombra ningún material, ni en el primer versículo ni en ningún otro. Tampoco dice «de la nada». De eso no habla.
 
 ### Lo que hace venir
 
-Miren lo que se le da por objeto. Los **shāmayim** y la **ʾèřèts**, *Génesis* 1:1. La oscuridad, *Isaías* 45:7. Un pueblo, *Isaías* 43:1. Un acontecimiento que nadie ha visto nunca: el suelo que se abre bajo unos hombres, *Números* 16:30. O esto, pedido por alguien que lo ha echado todo a perder: «bāřāʾ *para mí un **lév** **tāhōř**, **ʾĔlohīm***», *Salmos* 51:12 (51:10).
+Mira qué cosas lleva detrás. Los **shāmayim** y la **ʾèřèts**, *Génesis* 1:1. La oscuridad, *Isaías* 45:7. Un pueblo, *Isaías* 43:1. Algo que nadie ha visto nunca: el suelo que se abre bajo unos hombres, *Números* 16:30. O esto, que pide alguien que lo ha echado todo a perder: «bāřāʾ *para mí un **lév** **tāhōř**, **ʾĔlohīm***», *Salmos* 51:12 (51:10).
 
-No son objetos que se fabrican. ==Es, cada vez, algo nuevo que empieza a ser.== *Isaías* 65:17 lo dice con la palabra misma: «*he aquí que yo* bōřéʾ *unos **shāmayim** nuevos y una **ʾèřèts** nueva*».
+No son objetos de taller. ==Cada vez, algo nuevo empieza a ser.== *Isaías* 65:17 lo dice con este mismo verbo: «*miren, yo* bōřéʾ *unos **shāmayim** nuevos y una **ʾèřèts** nueva*».
 
 ### Por qué «orquestar»
 
-La ONT traduce *bāřāʾ* por ==orquestar==. Es una elección, y sigue una lectura precisa. John Walton, especialista en el Próximo Oriente antiguo, propone que este primer capítulo cuenta menos la fabricación de las cosas que su entrada en función: lo que recibe un lugar, un nombre, un papel, empieza a existir. Un director de orquesta no fabrica ningún sonido. Da a cada uno su puesto y su momento, y algo comienza.
+La ONT traduce *bāřāʾ* por ==orquestar==. No pienses en una campaña orquestada, que se trama a escondidas. Piensa en el director, de pie delante de los músicos. Él no produce ningún sonido. Le da a cada uno su sitio y su momento, y algo comienza.
 
-No todos los estudiosos lo siguen. Se le responde que los grandes animales de las aguas, en el versículo 21, no reciben ningún papel, y que el verbo puede muy bien significar ahí «hacer existir». Las dos ideas no se excluyen necesariamente. ==El versículo, por su parte, dice quién actúa y qué aparece, y ahí se detiene.==
+Es una elección, y sigue una lectura precisa. John Walton, especialista en el Próximo Oriente antiguo, propone que este primer capítulo cuenta menos la fabricación de las cosas que su entrada en función: lo que recibe un lugar, un nombre, un papel, empieza a existir.
+
+No todos los estudiosos lo siguen. Le responden que los grandes animales de las aguas, en el versículo 21, no reciben ningún papel, y que ahí el verbo puede muy bien significar «hacer existir». Las dos ideas no se excluyen por fuerza. ==El versículo dice quién actúa y qué aparece, y ahí se para.==
 
 ### En la primera página
 
-El verbo marca tres umbrales. Los **shāmayim** y la **ʾèřèts**, *Génesis* 1:1. Los primeros vivientes, los de las aguas y los de los aires, *Génesis* 1:21. El **ʾādām**, *Génesis* 1:27, donde está escrito tres veces en la misma frase.
+El verbo marca tres umbrales. Los **shāmayim** y la **ʾèřèts**, *Génesis* 1:1. Los primeros vivientes, los del agua y los del aire, *Génesis* 1:21. El **ʾādām**, *Génesis* 1:27, donde está escrito tres veces en la misma frase.
 
-Entre esos momentos, el texto prefiere ʿāsāh, «hacer», y otros verbos. Luego *bāřāʾ* vuelve para cerrar la página, en el séptimo día, *Génesis* 2:3.
+Entre esos momentos, el texto prefiere ʿāsāh, «hacer», y otros verbos. Al final *bāřāʾ* vuelve para cerrar la página, en el séptimo día, *Génesis* 2:3.
 
-Aparece una última vez en el Génesis en el umbral de las aguas, y es para deshacer: «*borraré al **ʾādām** que he* bāřāʾ *de sobre la faz de la **ʾădāmāh***», *Génesis* 6:7. Después del **mabbūl**, cuando todo vuelve a comenzar, uno lo espera. ==El libro ya no lo escribe.==
+En el *Génesis* reaparece justo antes de las aguas, y es para deshacer: «*borraré de la faz de la **ʾădāmāh** al **ʾādām** que he* bāřāʾ», *Génesis* 6:7. Después del **mabbūl** todo vuelve a empezar, y uno espera el verbo. ==El libro ya no lo escribe.==
 
 ### El mismo sonido, otro gesto
 
-En otra forma, las mismas letras dicen ==cortar, talar==, y ahí el sujeto es un humano: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envía a una tribu demasiado numerosa a desmontar el bosque, *Josué* 17:15. ¿Es el mismo verbo, salido de la idea de tallar, u otro? Los diccionarios los acercan. El texto no lo dice.
+En otra forma, las mismas letras dicen ==cortar, talar==, y ahí sí actúa un humano: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] manda a una tribu demasiado numerosa a desmontar el bosque, *Josué* 17:15. ¿Es el mismo verbo, nacido de la idea de tallar, o es otro? Los diccionarios los acercan. El texto no lo dice.
 
 ## Cómo lo sabemos
 

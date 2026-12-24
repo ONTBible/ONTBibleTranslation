@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzī* / עֻזִּי) is linked to *ʿoz*, strength.
 
 ## In the house of God
 
-Before the feast, the **kohănīm** and the Ləwiyyim prepared themselves. They made pure, in the sense of ready to come near God, the people, the gates and the wall (*Nehemiah* 12:30). Then everyone walked. On arrival, ʿUzzī is one of the eight men named after the trumpets (*Nehemiah* 12:42). [[ʿUzzi-fils-de-Bani|Another ʿUzzī]] was leading the Ləwiyyim of the city at that time (*Nehemiah* 11:22). It could be him.
+Before the feast, the **kohănīm** and the [[Lewi|Ləwiyyim]] prepared themselves. They made pure, in the sense of ready to come near God, the people, the gates and the wall (*Nehemiah* 12:30). Then everyone walked. On arrival, ʿUzzī is one of the eight men named after the trumpets (*Nehemiah* 12:42). [[ʿUzzi-fils-de-Bani|Another ʿUzzī]] was leading the [[Lewi|Ləwiyyim]] of the city at that time (*Nehemiah* 11:22). It could be him.
 
 ## The same name
 

@@ -8,7 +8,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה) means “God has created”, or “God has acquired”: the same Hebrew verb says both.
 

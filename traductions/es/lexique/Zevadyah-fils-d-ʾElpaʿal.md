@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה). El nombre significa «Yāh ha hecho un regalo». *Yāh* es una forma corta de **YHWH**.
 
 ## A la cabeza de siete hermanos
 
-Después de los hijos de Bəřiʿāh, la lista pasa a los de [[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh es nombrado el primero, y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] el último (*1 Crónicas* 8:17-18). Dos versículos más arriba, [[Zevadyah-fils-de-Beriʿah|un hijo de Bəřiʿāh]] ya se llamaba así (*1 Crónicas* 8:15).
+Después de los hijos de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], la lista pasa a los de [[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh es nombrado el primero, y [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] el último (*1 Crónicas* 8:17-18). Dos versículos más arriba, [[Zevadyah-fils-de-Beriʿah|un hijo de Bəřiʿāh]] ya se llamaba así (*1 Crónicas* 8:15).
 
-Un tercer hombre de este nombre se une a Dāwid en Tsīqəlag, cuando este huye del rey Shāʾūl. Es [[Zevadyah-fils-de-Yeroḥam|el hijo de Yəřoḥām]] (*1 Crónicas* 12:8 (12:7)).
+Un tercer hombre de este nombre se une a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], cuando este huye del rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. Es [[Zevadyah-fils-de-Yeroḥam|el hijo de Yəřoḥām]] (*1 Crónicas* 12:8 (12:7)).
 
 ## Ver también
 

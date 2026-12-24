@@ -8,15 +8,15 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Two branches of musicians
 
-Mattanyāh is a descendant of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer. We find him at the start of two branches. On one side, there is [[ʿUzzi-fils-de-Bani|ʿUzzī]], who leads the Ləwiyyim of Yəřūshālayim (*Nehemiah* 11:22). On the other, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], who blows a trumpet on the day the repaired wall is celebrated (*Nehemiah* 12:35).
+Mattanyāh is a descendant of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer. We find him at the start of two branches. On one side, there is [[ʿUzzi-fils-de-Bani|ʿUzzī]], who leads the [[Lewi|Ləwiyyim]] of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:22). On the other, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], who blows a trumpet on the day the repaired wall is celebrated (*Nehemiah* 12:35).
 
-A [[Mattanyah-qui-entonne-la-louange|Mattanyāh son of Mīkhāʾ]] begins the praise in the time of Nəḥèmyāh (*Nehemiah* 11:17). The father has the same name, and so does the ancestor. One man, or two? Nothing allows us to say for sure.
+A [[Mattanyah-qui-entonne-la-louange|Mattanyāh son of Mīkhāʾ]] begins the praise in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 11:17). The father has the same name, and so does the ancestor. One man, or two? Nothing allows us to say for sure.
 
 ## See also
 

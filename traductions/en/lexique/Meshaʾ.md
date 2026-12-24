@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Méshāʾ* / מֵשָׁא). ==It is a place, and we do not know where it is.== The text does not explain its name, and names it only once.
 
@@ -22,7 +22,7 @@ The word for dwelling is *mōshāv* (מוֹשָׁב), ==the place where one sits
 The other marker, [[Sefar|Səfāř]], is perhaps Zafar, in the south of Arabia. So Méshāʾ would rather be ==toward the north==. Two solutions have been proposed:
 
 - *Mesene*, at the mouth of the Euphrates and the Tigris;
-- *Massāʾ*, a desert tribe, descended from Yishmāʿéʾl (*Genesis* 25:14). The consonants are the same; only the vowels are changed.
+- [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], a desert tribe, descended from [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:14). The consonants are the same; only the vowels are changed.
 
 Neither is proven. ==We know the sentence, and we have lost both ends of the line.==
 

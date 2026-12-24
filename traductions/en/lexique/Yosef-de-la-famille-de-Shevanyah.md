@@ -6,13 +6,13 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Yōséf* / יוֹסֵף) means “he adds”.
 
 ## A Yōséf among the kohănīm
 
-The best known Yōséf is the [[Yosef-fils-de-Yaʿaqov|son of Yaʿăqov]], sold by his brothers, who became powerful in Mitsřayim. This one lives more than a thousand years later. He serves in the sanctuary of Yəřūshālayim, and he is the head of his family, that of [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] (*Nehemiah* 12:14). The list of the leaders who came back from Bāvèl writes Shəkhanyāh instead in this place (*Nehemiah* 12:3). In Hebrew, only one letter changes, and the two look very much alike.
+The best known Yōséf is the [[Yosef-fils-de-Yaʿaqov|son of Yaʿăqov]], sold by his brothers, who became powerful in [[Mitsrayim|Mitsřayim]]. This one lives more than a thousand years later. He serves in the sanctuary of [[Yerushalayim|Yəřūshālayim]], and he is the head of his family, that of [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] (*Nehemiah* 12:14). The list of the leaders who came back from [[Bavel|Bāvèl]] writes Shəkhanyāh instead in this place (*Nehemiah* 12:3). In Hebrew, only one letter changes, and the two look very much alike.
 
 ## The same name
 

@@ -8,15 +8,15 @@
 - *gue*: una *e* brevísima, casi comida.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Gəmallī* / גְּמַלִּי). No se sabe con certeza qué significa este nombre. Se parece a *gāmāl*, el camello.
 
 ## En el versículo doce
 
-Gəmallī es de la tribu de Dān. La Biblia lo nombra una sola vez, en el momento en que Moshèh elige a doce hombres para explorar Kənaʿan. Su hijo [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]] es uno de ellos (*Números* 13:12).
+Gəmallī es de la tribu de [[Dan|Dān]]. La Biblia lo nombra una sola vez, en el momento en que [[Mosheh|Moshèh]] elige a doce hombres para explorar [[Kenaʿan|Kənaʿan]]. Su hijo [[ʿAmmiʾel-fils-de-Gemalli|ʿAmmīʾél]] es uno de ellos (*Números* 13:12).
 
-Dān es entonces la tribu más numerosa después de la de Yəhūdāh. Ser el padre del hombre que envía es pertenecer a una de sus familias importantes: cada uno de los doce debía ser un jefe (*Números* 13:2).
+[[Dan|Dān]] es entonces la tribu más numerosa después de la de [[Yehudah|Yəhūdāh]]. Ser el padre del hombre que envía es pertenecer a una de sus familias importantes: cada uno de los doce debía ser un jefe (*Números* 13:2).
 
 ## Ver también
 

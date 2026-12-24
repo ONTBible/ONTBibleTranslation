@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Mānōaḥ* / מָנוֹחַ) — de *nūaḥ* (*nūaḥ* / נוּחַ), ==posarse, descansar==. La palabra corriente *mānōaḥ* dice ==el lugar donde uno se posa==: es la que la paloma no encuentra para la planta de su pie, cuando vuelve a la *tévāh* de [[Noaḥ]] — y se oyen esas letras en el **shém** del propio [[Noaḥ]]. La palabra vuelve para [[Rut|Řūth]]: «*hija mía, ¿no buscaré para ti un* mānōaḥ*?*», pregunta [[Naʿomi|Noʿŏmī]] (*Rut* 3:1). Un lugar donde posarse, después del camino.
 
 ## Lo que el corpus hace con él
 
-Un **ʾīsh** de Tsořʿāh, del clan de los Dānī (*Jueces* 13:2). Su **ʾishshāh** no da a luz, y el texto ==no le da a ella ningún **shém**==. Es a ella a quien viene el **malʾākh** de **YHWH**, y solo a ella. Ella le cuenta a su **ʾīsh**: ha venido un **ʾīsh** de **ʾĔlohīm**, su aspecto era el de un **malʾākh**, terrible; «*no le pregunté de dónde era, y su **shém**, no me lo dijo*».
+Un **ʾīsh** de [[Tsorʿah|Tsořʿāh]], del clan de los [[Dan|Dānī]] (*Jueces* 13:2). Su **ʾishshāh** no da a luz, y el texto ==no le da a ella ningún **shém**==. Es a ella a quien viene el **malʾākh** de **YHWH**, y solo a ella. Ella le cuenta a su **ʾīsh**: ha venido un **ʾīsh** de **ʾĔlohīm**, su aspecto era el de un **malʾākh**, terrible; «*no le pregunté de dónde era, y su **shém**, no me lo dijo*».
 
 Mānōaḥ ora para que vuelva y les enseñe qué hacer con el niño. Él vuelve — ==de nuevo a ella, en un campo, sin que Mānōaḥ esté allí==. Ella corre a buscarlo.
 
@@ -31,7 +31,7 @@ Mānōaḥ pone el cabrito y la *minḥāh* sobre la roca. Cuando la llama sube 
 
 Mānōaḥ dice entonces: *mōth nāmūth* (מוֹת נָמוּת) — ==morir, moriremos==, porque hemos visto a **ʾĔlohīm**. Es su **ʾishshāh** quien responde, y ella razona: si **YHWH** quisiera hacernos morir, no habría recibido de nuestras manos **ʿolāh** y *minḥāh*, y no nos habría hecho ver todo esto. ==El texto le da a ella la última palabra==, y no la comenta.
 
-El niño se llamará [[Shimshōn]]. Lo sepultarán, años más tarde, ==en la tumba de Mānōaḥ su padre==, entre Tsořʿāh y ʾÈshtāʾol (*Jueces* 16:31).
+El niño se llamará [[Shimshōn]]. Lo sepultarán, años más tarde, ==en la tumba de Mānōaḥ su padre==, entre [[Tsorʿah|Tsořʿāh]] y [[ʾEshtaʾol|ʾÈshtāʾol]] (*Jueces* 16:31).
 
 ## Ver también
 

@@ -7,17 +7,17 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔmořī* / הָאֱמֹרִי) is ==a name that came from the east==. In Babylonia, *Amurru* meant “the west”, the land where the sun sets. This was what they called the peoples of Syria. The word already existed more than two thousand years BCE.
 
-In the Hebrew text, its use has changed. “The ʾĔmořī” there refers sometimes to one people among those of [[Kenaʿan|Kənaʿan]], sometimes to all the inhabitants of the land at once. They are found in the mountains, and also on the other side of the Yařdén, where Sīḥon and ʿŌg reign.
+In the Hebrew text, its use has changed. “The ʾĔmořī” there refers sometimes to one people among those of [[Kenaʿan|Kənaʿan]], sometimes to all the inhabitants of the land at once. They are found in the mountains, and also on the other side of the [[Yarden|Yařdén]], where [[Siḥon|Sīḥōn]] and [[ʿOg|ʿŌg]] reign.
 
 *Amos* 2:9 remembers them as giants: tall as cedars, strong as oaks.
 
 ## At first, friends
 
-[[ʾAvraham|ʾAvřāhām]] lives under the oaks of [[Mamreʾ|Mamřéʾ]], an ʾĔmořī. He and his two brothers are “*masters of a **bəřīth** with ʾAvřām*” (*Genesis* 14:13). When [[Lot|Lōt]] is captured, they set out with him. On the return, he makes sure that they have their share (14:24).
+[[ʾAvraham|ʾAvřāhām]] lives under the oaks of [[Mamreʾ|Mamřéʾ]], an ʾĔmořī. He and his two brothers are “*masters of a **bəřīth** with [[ʾAvram|ʾAvřām]]*” (*Genesis* 14:13). When [[Lot|Lōt]] is captured, they set out with him. On the return, he makes sure that they have their share (14:24).
 
 ==So the first ʾĔmořī we meet are allies.==
 

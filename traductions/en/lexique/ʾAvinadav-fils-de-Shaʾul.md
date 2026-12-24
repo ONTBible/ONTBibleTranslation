@@ -7,19 +7,19 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīnādāv* / אֲבִינָדָב). The name means “my father is noble”.
 
 ## Absent from the first list
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] is the first **mèlèkh** of Yisřāʾél. When the story lists his sons, it writes: Yōnāthān, Yishwī and Malkī-Shūaʿ (*1 Samuel* 14:49). ʾĂvīnādāv is not there. Some think that Yishwī is another name for him. The text does not say so.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] is the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. When the story lists his sons, it writes: [[Yehonatan|Yōnāthān]], [[Yishwi-fils-de-Shaʾul|Yishwī]] and [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 14:49). ʾĂvīnādāv is not there. Some think that [[Yishwi-fils-de-Shaʾul|Yishwī]] is another name for him. The text does not say so.
 
 The two lists in *Chronicles* give four sons, and this time ʾĂvīnādāv is the third (*1 Chronicles* 8:33; 9:39).
 
 ## Dead with his father
 
-We see him only once outside the lists, and it is to die. The Pəlishtīm crush the army of Yisřāʾél at the mountain of Gilboaʿ. They catch up with Shāʾūl and kill three of his sons: [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv and Malkī-Shūaʿ (*1 Samuel* 31:2).
+We see him only once outside the lists, and it is to die. The [[Pelishtim|Pəlishtīm]] crush the army of [[Yisraʾel|Yisřāʾél]] at the mountain of [[Gilboaʿ]]. They catch up with [[Shaʾul-fils-de-Qish|Shāʾūl]] and kill three of his sons: [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv and [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 31:2).
 
 A fourth, [[ʾIsh-Boshet|ʾĪsh-Boshèth]], is still alive. He is the one who will reign after their father.
 

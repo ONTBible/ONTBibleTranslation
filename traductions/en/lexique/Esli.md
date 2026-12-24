@@ -6,13 +6,13 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Esli* / Ἐσλί). We do not know what this name means. It is probably a Hebrew name that Greek has distorted.
 
 ## A single small word to say “son of”
 
-In the list in *Luke*, the word “son” is written only once, at the very beginning. After that, each name is only preceded by a small Greek word, *tou*, “of”: of Naḥūm, of Esli, of Nangai (*Luke* 3:25).
+In the list in *Luke*, the word “son” is written only once, at the very beginning. After that, each name is only preceded by a small Greek word, *tou*, “of”: of [[Naḥum-fils-d-Esli|Naḥūm]], of Esli, of [[Nangai]] (*Luke* 3:25).
 
 That is all we have about Esli. He is the son of [[Nangai]] and the father of [[Naḥum-fils-d-Esli|Naḥūm]]. No other man in the Bible has this name.
 

@@ -8,7 +8,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÉthān* / אֵיתָן). Es también una palabra del hebreo: lo que dura, lo que no se agota. Se dice de un torrente que corre todo el año.
 
@@ -16,11 +16,11 @@
 
 [[Dawid|Dāwid]] coloca a tres jefes para cantar en la casa de **YHWH**. [[Heman-le-chanteur|Hémān]] está en medio. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] está a su derecha. ʾÉthān, de la familia de [[Merari|Məřāřī]], está a la izquierda (*1 Crónicas* 6:29 (6:44)).
 
-El día en que el arca sube a Yəřūshālayim, los tres van delante, con címbalos de bronce (*1 Crónicas* 15:19). Allí, a su padre lo llaman Qūshāyāhū en lugar de [[Qishi|Qīshī]]: es el mismo nombre, más largo.
+El día en que el arca sube a [[Yerushalayim|Yəřūshālayim]], los tres van delante, con címbalos de bronce (*1 Crónicas* 15:19). Allí, a su padre lo llaman [[Qishi|Qūshāyāhū]] en lugar de [[Qishi|Qīshī]]: es el mismo nombre, más largo.
 
 ## ¿Un nombre que esconde otro?
 
-Después, a ʾÉthān ya no se le nombra. Los tres jefes se llaman entonces ʾĀsāf, Hémān y [[Yedutun|Yədūthūn]] (*1 Crónicas* 25:1). Muchos piensan que ʾÉthān y Yədūthūn son el mismo hombre. El texto no lo dice.
+Después, a ʾÉthān ya no se le nombra. Los tres jefes se llaman entonces [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Heman-le-chanteur|Hémān]] y [[Yedutun|Yədūthūn]] (*1 Crónicas* 25:1). Muchos piensan que ʾÉthān y [[Yedutun|Yədūthūn]] son el mismo hombre. El texto no lo dice.
 
 ## Ver también
 

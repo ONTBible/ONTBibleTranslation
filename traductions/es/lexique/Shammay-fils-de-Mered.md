@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammay* / שַׁמַּי). No se sabe exactamente qué significa este nombre.
 
 ## ¿Nieto de un rey de Mitsřayim?
 
-Shammay es nombrado entre [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] y [[Yishbaḥ]] (*1 Crónicas* 4:17). El versículo siguiente habla de los «*hijos de [[Bityah|Bithyāh]], hija de Pařʿoh*». Si son de verdad estos tres, Shammay tenía por abuelo al rey de Mitsřayim, y por padre a un hombre incluido en la tribu de Yəhūdāh. El texto no dice nada de su vida. Otros dos hombres de la misma tribu llevan este nombre.
+Shammay es nombrado entre [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] y [[Yishbaḥ]] (*1 Crónicas* 4:17). El versículo siguiente habla de los «*hijos de [[Bityah|Bithyāh]], hija de [[Parʿoh-pere-de-Bityah|Pařʿoh]]*». Si son de verdad estos tres, Shammay tenía por abuelo al rey de [[Mitsrayim|Mitsřayim]], y por padre a un hombre incluido en la tribu de [[Yehudah|Yəhūdāh]]. El texto no dice nada de su vida. Otros dos hombres de la misma tribu llevan este nombre.
 
 ## Ver también
 

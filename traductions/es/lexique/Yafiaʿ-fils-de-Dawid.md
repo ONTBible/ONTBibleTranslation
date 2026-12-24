@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yāfīaʿ* / יָפִיעַ). El nombre se parece a un verbo que significa «brillar, aparecer con resplandor». Querría decir «él brilla».
 
 ## Un nombre de hijo, de rey y de aldea
 
-Yāfīaʿ es uno de los hijos de [[Dawid|Dāwid]] nacidos en Yəřūshālayim. Sigue siempre a [[Nefeg-fils-de-Dawid|Nèfèg]] en las listas (*2 Samuel* 5:15; *1 Crónicas* 3:7). A su madre no se la nombra, y no se cuenta nada de él.
+Yāfīaʿ es uno de los hijos de [[Dawid|Dāwid]] nacidos en [[Yerushalayim|Yəřūshālayim]]. Sigue siempre a [[Nefeg-fils-de-Dawid|Nèfèg]] en las listas (*2 Samuel* 5:15; *1 Crónicas* 3:7). A su madre no se la nombra, y no se cuenta nada de él.
 
-El nombre existía en el país mucho antes que él. Lo llevaba un **mèlèkh** de Lākhīsh en tiempos de Yəhōshuaʿ (*Josué* 10:3), y también una aldea.
+El nombre existía en el país mucho antes que él. Lo llevaba un **mèlèkh** de [[Lakhish|Lākhīsh]] en tiempos de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 10:3), y también una aldea.
 
 ## Ver también
 

@@ -12,23 +12,25 @@
 
 The sun is going down. Outside the city, near the well, a traveler makes his camels kneel. “*It was the hour of evening, the hour when the women who draw water go out*” (*Genesis* 24:11). The heat drops, and the women come to fetch water.
 
-This moment is called *ʿèřèv* (עֶרֶב). ==The word speaks of the setting of the sun.== Akkadian, the language of Babylon, has the same verb: *erēbu*, to enter. In the evening, the sun “enters”, and the expression *ereb šamši*, the entering of the sun, means both the sunset and the west. In Arabic, *gharb* is the west.
+This moment is called *ʿèřèv* (עֶרֶב). ==The word is about the sun going down.== Akkadian, the language of Babylon, has the same verb: *erēbu*, to enter. In English, night falls. In Akkadian, the sun “goes in”, and *ereb šamši*, the going in of the sun, means both the sunset and the west. In Arabic too, *gharb* is the west.
 
-You sometimes read that *ʿèřèv* means “mixture”, because everything blurs together when night comes. The image is beautiful. There is indeed a word written the same way that means a mixture: the crowd of every origin that leaves [[Mitsrayim|Mitsřayim]] (*Exodus* 12:38). But the dictionaries see in it ==another root==.
+You sometimes read that *ʿèřèv* means “mixture”, because everything blurs together when night comes. It is a beautiful image. And there is indeed a word written the same way that means a mixture: the crowd of every origin that leaves [[Mitsrayim|Mitsřayim]] (*Exodus* 12:38). But the dictionaries see in it ==another root==.
 
 ## The day begins in the evening
 
 “*There was an evening, there was a morning*” (*Genesis* 1:5). The sentence comes back six times in the first chapter, and ==the evening is always named first==.
 
-The calendar of the feasts counts in the same way. For the day of Kippurim, it is written: “*From one evening to the next evening, you shall keep your* shabbāth” (*Leviticus* 23:32). And when Nehemiah wants to protect the *shabbāth*, he has the gates of the city closed the day before, as soon as the shadow comes down on them (*Nehemiah* 13:19).
+If your day starts with an alarm clock, that order feels backward. Yet English keeps a small trace of it. On New Year's Eve, the feast has begun before the date has changed, and “eve” is an old word for evening. On most calendars, though, it is only the night before. ==In the Bible's calendar of feasts, the evening is already the day itself.==
 
-The first chapter also goes from darkness to light. The ONT likes to see in it the movement of the whole story. But the text does not explain it: it simply counts the days.
+For the day of Kippurim, it is written: “*From one evening to the next evening, you shall keep your* shabbāth” (*Leviticus* 23:32). And when Nehemiah wants to protect the *shabbāth*, he has the gates of the city closed the day before, as soon as the shadow comes down on them (*Nehemiah* 13:19).
+
+The first chapter also goes from darkness to light. The ONT likes to think that the whole story of creation moves in that direction. But the text does not explain it. It simply counts the days.
 
 ## What the evening ends
 
-The evening closes things. Whoever has touched certain dead animals is *tāméʾ* “*until the evening*” (*Leviticus* 11:24): he cannot come near what is **qodèsh**. The sun sets, and the prohibition falls away.
+The evening closes things. Whoever has touched certain dead animals is *tāméʾ* “*until the evening*” (*Leviticus* 11:24), and cannot come near what is **qodèsh**. Then the sun sets, and the prohibition is over.
 
-It also governs work. A psalm describes the day of the world: at night, the beasts of the forest stir; in the morning, they go back in; then the human being goes out “*to his work, until the evening*” (*Psalms* 104:20-23). ==The beasts and the human being share the earth by turns.==
+It also governs work. A psalm describes the day of the world. At night, the beasts of the forest stir. In the morning, they go back in, and the human being goes out “*to his work, until the evening*” (*Psalms* 104:20-23). ==The beasts and the human being take turns with the earth.==
 
 ## Between the two evenings
 
@@ -44,6 +46,7 @@ The Passover lamb is slaughtered *bén hā-ʿařbāyim*, “*between the two eve
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֶרֶב: evening, originally the setting of the sun. The word for mixture has another entry there. “Between the two evenings”: probably between sunset and night.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under the root ערב I, to set: the Akkadian *erēbu*, to enter, and the Arabic *gharb*, the west.
 - [*The Assyrian Dictionary*, Oriental Institute, Chicago](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume E, 1958, pages 258-259, under *erbu* and *erēbu*: the setting of the sun, the west; to enter.
+- [*American Heritage Dictionary*, under *eve*](https://www.ahdictionary.com/word/search.html?q=eve), fifth edition, 2022: the evening or day before a special day; evening.
 
 ## Formes
 

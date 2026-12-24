@@ -4,19 +4,19 @@
 
 *ha-řo-ʾE* — el acento va en *ʾE*.
 
-- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
-- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *h*: en español calla; aquí sopla, como en el inglés *house*. No es la *j* de «jamón»: no raspa.
+- *ř*: rodada con la punta de la lengua, como la *rr* de «perro».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*hā-Řoʾèh* / הָרֹאֶה) significa «el que ve», «el vidente».
 
 ## Un nombre que parece un título
 
-hā-Řoʾèh es un hijo de [[Shoval-fils-de-Ḥur|Shōvāl]], el padre de Qiřyath Yəʿāřīm (*1 Crónicas* 2:52). En hebreo, su nombre empieza por el artículo, «el». Es raro en un nombre de persona.
+hā-Řoʾèh es un hijo de [[Shoval-fils-de-Ḥur|Shōvāl]], el padre de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Crónicas* 2:52). Su nombre empieza por el artículo: *hā-*, «el». En algunos países se oye *el Juan*, *la María*; en hebreo, un nombre de persona casi nunca lo lleva.
 
-Dos capítulos más adelante, Shōvāl tiene un hijo llamado Řəʾāyāh, «Yāh ha visto» (*1 Crónicas* 4:2). Los dos nombres vienen del mismo verbo, ver. Se piensa, pues, que se trata del mismo hombre. El final del versículo, «*la mitad de los Mənuḥōth*», designa probablemente una parte de un clan. Sigue siendo oscuro.
+Dos capítulos más adelante, [[Shoval-fils-de-Ḥur|Shōvāl]] tiene un hijo llamado Řəʾāyāh, «Yāh ha visto» (*1 Crónicas* 4:2). Los dos nombres vienen del mismo verbo, ver. Por eso se piensa que es el mismo hombre. El final del primer versículo, «*la mitad de los [[Menuḥot|Mənuḥōth]]*», designa probablemente una parte de un clan. Sigue siendo oscuro.
 
 ## Ver también
 

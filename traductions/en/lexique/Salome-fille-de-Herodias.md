@@ -6,15 +6,15 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Salōmē* / Σαλώμη). This name is often compared with **shālōm**, but its exact meaning is not certain. The stories in *Matthew* and *Mark* say only “the daughter of Hērōdias”. Her name comes from Josephus, a historian of the first century.
+(*Salōmē* / Σαλώμη). This name is often compared with **shālōm**, but its exact meaning is not certain. The stories in *Matthew* and *Mark* say only “the daughter of [[Herodias|Hērōdias]]”. Her name comes from Josephus, a historian of the first century.
 
 ## A dance and an oath
 
 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] is celebrating his birthday. She dances in the middle of the guests and he is pleased with her (*Matthew* 14:6). He swears to give her whatever she wants.
 
-She does not choose for herself: she goes and asks [[Herodias|Hērōdias]], her mother. Then she comes back to demand the head of Yōḥānān, the one who immerses. *Mark* calls her “*korasion*”, a word that means a young girl. The head is handed to her on a platter, and she takes it to her mother (*Mark* 6:28).
+She does not choose for herself: she goes and asks [[Herodias|Hērōdias]], her mother. Then she comes back to demand the head of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immerses. *Mark* calls her “*korasion*”, a word that means a young girl. The head is handed to her on a platter, and she takes it to her mother (*Mark* 6:28).
 
 ## See also
 

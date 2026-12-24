@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
-(*ʿAthlay* / עַתְלַי) significa quizá «**YHWH** es elevado». Se parece al nombre de ʿĂthalyāh, la mujer que reinó seis años en Yəřūshālayim (*2 Reyes* 11:3).
+(*ʿAthlay* / עַתְלַי) significa quizá «**YHWH** es elevado». Se parece al nombre de [[ʿAtalyah|ʿĂthalyāh]], la mujer que reinó seis años en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 11:3).
 
 ## El último de Bévay
 
-En la familia de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], solo se anota a cuatro hombres por haberse casado con una extranjera. Es la línea más corta de esa parte de la lista. ʿAthlay es el cuarto, después de [[Zabbay-de-la-famille-de-Bevay|Zabbay]] (*Esdras* 10:28). La familia contaba 623 hombres en la primera vuelta de Bāvèl (*Esdras* 2:11). Su nombre, con esta forma, solo se lee aquí.
+En la familia de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], solo se anota a cuatro hombres por haberse casado con una extranjera. Es la línea más corta de esa parte de la lista. ʿAthlay es el cuarto, después de [[Zabbay-de-la-famille-de-Bevay|Zabbay]] (*Esdras* 10:28). La familia contaba 623 hombres en la primera vuelta de [[Bavel|Bāvèl]] (*Esdras* 2:11). Su nombre, con esta forma, solo se lee aquí.
 
 ## Cómo lo sabemos
 

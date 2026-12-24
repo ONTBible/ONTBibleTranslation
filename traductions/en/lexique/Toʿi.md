@@ -6,21 +6,21 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Toʿī* / תֹּעִי). We do not know what this name means. *1 Chronicles* writes it Toʿū.
 
 ## His enemy's enemy
 
-Toʿī is **mèlèkh** of Ḥămāth, a city north of Yisřāʾél. His neighbor is [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** of Tsōvāh, with whom he is constantly at war. One day, he learns that [[Dawid|Dāwid]] has crushed this neighbor's whole army (*2 Samuel* 8:9).
+Toʿī is **mèlèkh** of [[Ḥamat|Ḥămāth]], a city north of [[Yisraʾel|Yisřāʾél]]. His neighbor is [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** of [[Tsovah|Tsōvāh]], with whom he is constantly at war. One day, he learns that [[Dawid|Dāwid]] has crushed this neighbor's whole army (*2 Samuel* 8:9).
 
-Dāwid has done him a favor without knowing it. Toʿī reacts at once.
+[[Dawid|Dāwid]] has done him a favor without knowing it. Toʿī reacts at once.
 
 ## Gifts brought by his son
 
-He does not send a mere messenger. He sends [[Yoram-fils-de-Toʿi|Yōřām]], his own son. Yōřām is to greet Dāwid, ask him if he is in **shālōm**, and congratulate him on his victory. He brings objects of silver, gold and bronze (*2 Samuel* 8:10).
+He does not send a mere messenger. He sends [[Yoram-fils-de-Toʿi|Yōřām]], his own son. [[Yoram-fils-de-Toʿi|Yōřām]] is to greet [[Dawid|Dāwid]], ask him if he is in **shālōm**, and congratulate him on his victory. He brings objects of silver, gold and bronze (*2 Samuel* 8:10).
 
-Dāwid does not keep them for himself. He sets them apart for **YHWH**, with the silver and gold taken from the peoples he has subdued (*2 Samuel* 8:11). The text does not say whether Toʿī became his ally or his subject.
+[[Dawid|Dāwid]] does not keep them for himself. He sets them apart for **YHWH**, with the silver and gold taken from the peoples he has subdued (*2 Samuel* 8:11). The text does not say whether Toʿī became his ally or his subject.
 
 ## See also
 

@@ -8,25 +8,25 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ay*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Mənaḥém* / מְנַחֵם) — the participle of **nāḥam**, in the intensive form, the *piel*: ==the one who consoles==. The verb first means to be seized deep inside, then to reconsider from there; *mənaḥém* is ==the one who takes someone else along that road==. The Greek writes *Manaēn* (Μαναήν). It is usually read as the Greek form of Mənaḥém; that is the name the ONT gives back to him. ==It is the same **shém**== as that of a king of Shoməřōn, eight centuries earlier.
+(*Mənaḥém* / מְנַחֵם) — the participle of **nāḥam**, in the intensive form, the *piel*: ==the one who consoles==. The verb first means to be seized deep inside, then to reconsider from there; *mənaḥém* is ==the one who takes someone else along that road==. The Greek writes *Manaēn* (Μαναήν). It is usually read as the Greek form of Mənaḥém; that is the name the ONT gives back to him. ==It is the same **shém**== as that of a king of [[Shomron|Shoməřōn]], eight centuries earlier.
 
 ## In Antiokheia
 
-He appears only once, in the *Gəvūřōth ha-Nəvīʾīm*. In *Antiokheia* (Antioch), in the **qāhāl**, there are **nəvīʾīm** and teachers: Barnabas, [[Shimʿon-appelé-Niger|Shimʿōn]] who is called Niger, *Loukios* the *Kurēnaios*, ==Mənaḥém==, and [[Shaʾul-de-Tarsos|Shāʾūl]] (*Acts of the Apostles* 13:1).
+He appears only once, in the *Gəvūřōth ha-Nəvīʾīm*. In [[Antiokheia-de-Syrie|Antiokheia]] (Antioch), in the **qāhāl**, there are **nəvīʾīm** and teachers: [[Barnabas]], [[Shimʿon-appelé-Niger|Shimʿōn]] who is called Niger, [[Loukios|Loukios]] the [[Kurene|Kurēnaios]], ==Mənaḥém==, and [[Shaʾul-de-Tarsos|Shāʾūl]] (*Acts of the Apostles* 13:1).
 
-The text adds only one thing about him, and it is enough: he is ==the *suntrofos* of *Hērōdēs* (Herod) the tetrarch== (Ἡρῴδου τοῦ τετραάρχου σύντροφος) — fed with him. The word means a child nursed by the same woman, or more broadly a childhood companion. We do not know which of the two he was. This tetrarch is the one who had the head of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] the immerser cut off, and before whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] was sent, on the day of his death.
+The text adds only one thing about him, and it is enough: he is ==the *suntrofos* of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] (Herod) the tetrarch== (Ἡρῴδου τοῦ τετραάρχου σύντροφος) — fed with him. The word means a child nursed by the same woman, or more broadly a childhood companion. We do not know which of the two he was. This tetrarch is the one who had the head of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] the immerser cut off, and before whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] was sent, on the day of his death.
 
-A man who grew up at that table now stands among those who fast and serve. And it is while they are serving that the **Řūaḥ ha-Qodèsh** speaks: ==set apart for me Barnabas and Shāʾūl== (13:2). Mənaḥém is one of those who lay their hands on them and let them go (13:3). ==He stays.== The text does not name him again.
+A man who grew up at that table now stands among those who fast and serve. And it is while they are serving that the **Řūaḥ ha-Qodèsh** speaks: ==set apart for me [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]]== (13:2). Mənaḥém is one of those who lay their hands on them and let them go (13:3). ==He stays.== The text does not name him again.
 
 ## See also
 
-In *Antiokheia*: [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-appelé-Niger]]. The one *Hērōdēs* had put to death: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+In [[Antiokheia-de-Syrie|Antiokheia]]: [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-appelé-Niger|Shimʿōn, called Niger]]. The one [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] had put to death: [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 The root of his name: **nāḥam**, and [[Noaḥ]].
 
-The same **shém**, borne by another man: [[Menaḥem-fils-de-Gadi|Mənaḥém]], king of Yisřāʾél in [[Shomron|Shoməřōn]].
+The same **shém**, borne by another man: [[Menaḥem-fils-de-Gadi|Mənaḥém]], king of [[Yisraʾel|Yisřāʾél]] in [[Shomron|Shoməřōn]].
 
 ## The same name
 

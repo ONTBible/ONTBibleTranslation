@@ -7,13 +7,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāḥāz* / יוֹאָחָז) means “**YHWH** has taken hold”. *Yō* is a short form of **YHWH**.
 
 ## Two names almost alike
 
-Yōʾāḥāz called his son [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]. The two names begin with the same letters and do not say the same thing: in the son's, *ʾāḥ* means “brother”. The son works at the court of the **mèlèkh** Yoʾshiyyāhū, and he is sent to repair the Temple (*2 Chronicles* 34:8). The father is named only there. Three kings also bore this name, in one form or another.
+Yōʾāḥāz called his son [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]]. The two names begin with the same letters and do not say the same thing: in the son's, *ʾāḥ* means “brother”. The son works at the court of the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], and he is sent to repair the Temple (*2 Chronicles* 34:8). The father is named only there. Three kings also bore this name, in one form or another.
 
 ## See also
 

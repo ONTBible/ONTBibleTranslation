@@ -4,7 +4,7 @@
 
 *tahl-MAHY* — the stress is on *MAHY*.
 
-## The shém
+## The **Shém**
 
 (*Talmay* / תַּלְמַי). We do not know for certain what this name means. It resembles *tèlèm*, the furrow that the plow traces.
 
@@ -12,13 +12,13 @@
 
 The Bible names the sons of [[ʿAnaq|ʿĂnāq]] three times. The order of the first two changes. Talmay comes at the end each time.
 
-We see him first at Ḥèvřōn, when Moshèh's explorers pass through the city (*Numbers* 13:22). They come back speaking of cities closed in by walls and of immense men.
+We see him first at [[Ḥevron|Ḥèvřōn]], when [[Mosheh|Moshèh]]'s explorers pass through the city (*Numbers* 13:22). They come back speaking of cities closed in by walls and of immense men.
 
 ## A lost city
 
-Years later, the people enter the land. Yəhōshuaʿ has given Ḥèvřōn to [[Kalev|Kālév]], who takes it and drives out Talmay and his two brothers (*Joshua* 15:14). The book of *Judges* also reports this defeat (*Judges* 1:10).
+Years later, the people enter the land. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] has given [[Ḥevron|Ḥèvřōn]] to [[Kalev|Kālév]], who takes it and drives out Talmay and his two brothers (*Joshua* 15:14). The book of *Judges* also reports this defeat (*Judges* 1:10).
 
-Another [[Talmay-roi-de-Geshur|Talmay]] will be **mèlèkh** at Gəshūř, in the time of Dāwid. His daughter will be the mother of ʾAvshālōm (*2 Samuel* 3:3).
+Another [[Talmay-roi-de-Geshur|Talmay]] will be **mèlèkh** at [[Geshur|Gəshūř]], in the time of [[Dawid|Dāwid]]. His daughter will be the mother of [[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3).
 
 ## See also
 

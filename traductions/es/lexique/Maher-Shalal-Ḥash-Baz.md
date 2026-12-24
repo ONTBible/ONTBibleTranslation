@@ -9,7 +9,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Mahéř Shālāl Ḥāsh Baz* / מַהֵר שָׁלָל חָשׁ בַּז) está hecho de cuatro palabras: «rápido es el botín, pronto es el saqueo». Es el grito de un ejército que se sirve en una ciudad tomada.
 
@@ -17,7 +17,7 @@
 
 **YHWH** pide a [[Yeshaʿyahu|Yəshaʿyāhū]] que tome un gran panel y escriba en él estas cuatro palabras, en letras corrientes, que cualquiera puede leer. Dos hombres de confianza sirven de testigos.
 
-Solo después es concebido y nace un hijo. **YHWH** dice: llámalo así. Antes de que el niño sepa decir «*mi padre*» y «*mi madre*», las riquezas de Dammèsèq y el botín de Shoməřōn serán llevados ante el **mèlèkh** de ʾAshshūř (*Isaías* 8:4). Son las dos ciudades que amenazaban entonces a Yəřūshālayim. ==Basta con mirar crecer al niño para saber cuánto tiempo les queda.==
+Solo después es concebido y nace un hijo. **YHWH** dice: llámalo así. Antes de que el niño sepa decir «*mi padre*» y «*mi madre*», las riquezas de [[Dammeseq|Dammèsèq]] y el botín de [[Shomron|Shoməřōn]] serán llevados ante el **mèlèkh** de [[ʾAssur|ʾAshshūř]] (*Isaías* 8:4). Son las dos ciudades que amenazaban entonces a [[Yerushalayim|Yəřūshālayim]]. ==Basta con mirar crecer al niño para saber cuánto tiempo les queda.==
 
 ## Cómo lo sabemos
 

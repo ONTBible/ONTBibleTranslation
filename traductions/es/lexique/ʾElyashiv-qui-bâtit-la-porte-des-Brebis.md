@@ -8,15 +8,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «Dios restablece», Dios vuelve a poner en su lugar.
 
 ## El primero en el trabajo
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ha convencido a los habitantes de Yəřūshālayim de levantar de nuevo la muralla. El libro recorre entonces la obra, puerta tras puerta, y nombra a los que construyen. El primero es ʾÈlyāshīv, el **kohén gādōl**, jefe de todos los **kohănīm**.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ha convencido a los habitantes de [[Yerushalayim|Yəřūshālayim]] de levantar de nuevo la muralla. El libro recorre entonces la obra, puerta tras puerta, y nombra a los que construyen. El primero es ʾÈlyāshīv, el **kohén gādōl**, jefe de todos los **kohănīm**.
 
-Se levanta con los suyos, y construyen la Puerta de las Ovejas. La consagran, y luego colocan sus hojas (*Nehemías* 3:1). Continúan hasta dos torres, la de Méʾāh y la de Ḥănanʾél.
+Se levanta con los suyos, y construyen la Puerta de las Ovejas. La consagran, y luego colocan sus hojas (*Nehemías* 3:1). Continúan hasta dos torres, la de Méʾāh y la de [[Ḥananʾel|Ḥănanʾél]].
 
 ## Una casa larga
 

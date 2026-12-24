@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Binyāmin* / בִּנְיָמִן) means “son of the right hand”.
 
 ## One house for two
 
-Binyāmin and [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] repair the wall “*opposite their house*” (*Nehemiah* 3:23). The word is in the singular: they probably lived together, or in two homes in the same building. The verse does not name their fathers and does not say whether they are related. Binyāmin bears the name of the last son of Yaʿăqov, which is also that of [[Binyamin-fils-de-Yaʿaqov|a tribe]]. When the wall is finished, a [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] walks in the procession of the celebration (*Nehemiah* 12:34).
+Binyāmin and [[Ḥashshuv-voisin-de-Binyamin|Ḥashshūv]] repair the wall “*opposite their house*” (*Nehemiah* 3:23). The word is in the singular: they probably lived together, or in two homes in the same building. The verse does not name their fathers and does not say whether they are related. Binyāmin bears the name of the last son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], which is also that of [[Binyamin|a tribe]]. When the wall is finished, a [[Binyamin-dans-le-premier-cortege-du-mur|Binyāmin]] walks in the procession of the celebration (*Nehemiah* 12:34).
 
 ## The same name
 

@@ -8,25 +8,25 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*ʿĂzařyāh* / עֲזַרְיָה). The name means “YHWH has helped”. *Yāh* is a short form of **YHWH**. In Bāvèl, he will be called ʿĂvéd Nəgō. In the first word you can hear “servant”.
+(*ʿĂzařyāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**. In [[Bavel|Bāvèl]], he will be called ʿĂvéd Nəgō. In the first word you can hear “servant”.
 
 ## A name that was changed
 
-ʿĂzařyāh is a boy from Yəhūdāh. King [[Nevukhadnettsar|Nəvūkhadnètstsař]] has taken Yəřūshālayim and had young men of good family taken away. They will be trained for three years, then they will serve in the palace.
+ʿĂzařyāh is a boy from [[Yehudah|Yəhūdāh]]. King [[Nevukhadnettsar|Nəvūkhadnètstsař]] has taken [[Yerushalayim|Yəřūshālayim]] and had young men of good family taken away. They will be trained for three years, then they will serve in the palace.
 
-They are four friends: [[Daniyyeʾl|Dāniyyéʾl]], Ḥănanyāh, Mīshāʾél and ʿĂzařyāh (*Daniel* 1:6). The chief of the servants begins by replacing their names. ʿĂzařyāh's name spoke of **YHWH**. The new one no longer speaks of him (*Daniel* 1:7).
+They are four friends: [[Daniyyeʾl|Dāniyyéʾl]], [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]], [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] and ʿĂzařyāh (*Daniel* 1:6). The chief of the servants begins by replacing their names. ʿĂzařyāh's name spoke of **YHWH**. The new one no longer speaks of him (*Daniel* 1:7).
 
 ## One night to save their heads
 
-The king has a dream that frightens him. He demands that his wise men guess it. They are not able to, and he orders all the wise men of Bāvèl to be killed. The four friends are among them.
+The king has a dream that frightens him. He demands that his wise men guess it. They are not able to, and he orders all the wise men of [[Bavel|Bāvèl]] to be killed. The four friends are among them.
 
-Dāniyyéʾl goes home and warns his three companions. He asks them to plead with the God of heaven together with him (*Daniel* 2:17-18). The answer comes during the night. Dāniyyéʾl then obtains for his friends the charge of the affairs of the province of Bāvèl (*Daniel* 2:49).
+[[Daniyyeʾl|Dāniyyéʾl]] goes home and warns his three companions. He asks them to plead with the God of heaven together with him (*Daniel* 2:17-18). The answer comes during the night. [[Daniyyeʾl|Dāniyyéʾl]] then obtains for his friends the charge of the affairs of the province of [[Bavel|Bāvèl]] (*Daniel* 2:49).
 
 ## The gold statue
 
-The king sets up a gold statue sixty cubits high, nearly thirty meters. At the sound of the music, everyone must throw themselves to the ground before it. Some Kasdīm come to denounce three men who do not. ʿĂvéd Nəgō is one of them (*Daniel* 3:12).
+The king sets up a gold statue sixty cubits high, nearly thirty meters. At the sound of the music, everyone must throw themselves to the ground before it. Some [[Kasdim|Kasdīm]] come to denounce three men who do not. ʿĂvéd Nəgō is one of them (*Daniel* 3:12).
 
 The king leaves them one last chance. They answer that they have no need to defend themselves. Their God can free them from the fire. “*And if not, know, O king, that we will not serve your gods*” (*Daniel* 3:18). ==They do not know if they will be saved, and they refuse all the same.==
 

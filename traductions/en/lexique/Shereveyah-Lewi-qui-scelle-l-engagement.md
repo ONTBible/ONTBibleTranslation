@@ -10,21 +10,21 @@
 - *vuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shéřévəyāh* / שֵׁרֵבְיָה) may mean “Yāh has sent a burning heat”. Yāh is a short form of **YHWH**.
 
 ## A seal
 
-Shéřévəyāh is a Léwī, of the tribe that serves in the temple. In the time of Nəḥèmyāh, the people of Yəřūshālayim put their promises to God in writing. Seventeen Ləwiyyim set their seal on it, which counts as a signature. Shéřévəyāh is the thirteenth, between [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] and [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh]] (*Nehemiah* 10:13 (10:12)).
+Shéřévəyāh is a [[Lewi|Léwī]], of the tribe that serves in the temple. In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the people of [[Yerushalayim|Yəřūshālayim]] put their promises to God in writing. Seventeen [[Lewi|Ləwiyyim]] set their seal on it, which counts as a signature. Shéřévəyāh is the thirteenth, between [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] and [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh]] (*Nehemiah* 10:13 (10:12)).
 
 ## Singing face to face
 
-His name is also on the list of the Ləwiyyim of the first return from Bāvèl (*Nehemiah* 12:8), and on that of their leaders, later. There, we learn what they do. With [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] and [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ]], he stands before his brothers, one group facing the other, to praise and thank **YHWH**. This is how Dāwid had asked for it to be done (*Nehemiah* 12:24).
+His name is also on the list of the [[Lewi|Ləwiyyim]] of the first return from [[Bavel|Bāvèl]] (*Nehemiah* 12:8), and on that of their leaders, later. There, we learn what they do. With [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] and [[Yeshuaʿ-fils-de-Qadmiʾel|Yéshūaʿ]], he stands before his brothers, one group facing the other, to praise and thank **YHWH**. This is how [[Dawid|Dāwid]] had asked for it to be done (*Nehemiah* 12:24).
 
 ## One or several?
 
-A [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] came from Bāvèl with ʿÈzřāʾ, long after the first return. He guards the silver of the temple, then he explains the *tōřāh* to the people. He may be the one who seals and who sings. The one in *Nehemiah* 12:8 would then be an ancestor with the same name. The text does not sort them out.
+A [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] came from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], long after the first return. He guards the silver of the temple, then he explains the *tōřāh* to the people. He may be the one who seals and who sings. The one in *Nehemiah* 12:8 would then be an ancestor with the same name. The text does not sort them out.
 
 ## The same name
 

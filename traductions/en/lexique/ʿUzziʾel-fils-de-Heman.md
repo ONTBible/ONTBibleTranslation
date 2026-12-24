@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל) means “my strength is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## ʿUzzīʾél or ʿĂzařʾél?
 
-ʿUzzīʾél is the third son of [[Heman-le-chanteur|Hémān]] (*1 Chronicles* 25:4). But when lots are drawn, his name does not come out. In its place, the eleventh turn falls to an ʿĂzařʾél who had not been mentioned (*1 Chronicles* 25:18). All the other sons of Hémān are there. So it is thought to be the same man. The two names look alike. One says “my strength”, the other says “has helped”. The text does not explain the difference.
+ʿUzzīʾél is the third son of [[Heman-le-chanteur|Hémān]] (*1 Chronicles* 25:4). But when lots are drawn, his name does not come out. In its place, the eleventh turn falls to an ʿĂzařʾél who had not been mentioned (*1 Chronicles* 25:18). All the other sons of [[Heman-le-chanteur|Hémān]] are there. So it is thought to be the same man. The two names look alike. One says “my strength”, the other says “has helped”. The text does not explain the difference.
 
 ## See also
 

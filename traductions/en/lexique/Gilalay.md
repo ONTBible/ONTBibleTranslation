@@ -6,13 +6,13 @@
 
 - *g*: always hard, as in “garden”.
 
-## The shém
+## The **Shém**
 
 (*Gilălay* / גִּלֲלַי). We do not know what this name means. No one else bears it in the Bible.
 
 ## A name to say out loud
 
-[[Milalay|Milălay]], Gilălay, [[Maʿay|Māʿay]]: these three names follow one another in the list of the musicians, and they all end with the same sound (*Nehemiah* 12:36). Out loud, it is almost like a refrain. The three men play on the wall of Yəřūshālayim, on the day of the feast. Ahead of them walks ʿÈzřāʾ, the scribe who read the *tōřāh* to the people. Gilălay is mentioned only there.
+[[Milalay|Milălay]], Gilălay, [[Maʿay|Māʿay]]: these three names follow one another in the list of the musicians, and they all end with the same sound (*Nehemiah* 12:36). Out loud, it is almost like a refrain. The three men play on the wall of [[Yerushalayim|Yəřūshālayim]], on the day of the feast. Ahead of them walks [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], the scribe who read the *tōřāh* to the people. Gilălay is mentioned only there.
 
 ## See also
 

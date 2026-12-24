@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Baʿal Ḥānān* / בַּעַל חָנָן) means “Baʿal has shown his favor”. *Baʿal*, “the master”, is the name of a god of Kənaʿan.
+(*Baʿal Ḥānān* / בַּעַל חָנָן) means “[[Baʿal]] has shown his favor”. [[Baʿal|Baʿal]], “the master”, is the name of a god of [[Kenaʿan|Kənaʿan]].
 
 ## Trees in the lowland
 
-Baʿal Ḥānān comes from Gédèř or from Gədéřāh. Dāwid entrusts to him the olive trees and sycamores of the lowland, between the mountains and the sea (*1 Chronicles* 27:28). The olive tree gives oil. The sycamore gives small figs and useful wood. There were so many of them in this region that people used them as a way to say “many” (*1 Kings* 10:27). An old king of ʾĔdōm bore the same name (*Genesis* 36:38).
+Baʿal Ḥānān comes from [[Geder|Gédèř]] or from [[Gederah|Gədéřāh]]. [[Dawid|Dāwid]] entrusts to him the olive trees and sycamores of the lowland, between the mountains and the sea (*1 Chronicles* 27:28). The olive tree gives oil. The sycamore gives small figs and useful wood. There were so many of them in this region that people used them as a way to say “many” (*1 Kings* 10:27). An old king of [[ʾEdom|ʾĔdōm]] bore the same name (*Genesis* 36:38).
 
 ## The same name
 

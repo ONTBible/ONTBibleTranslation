@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shilshāh* / שִׁלְשָׁה). The name is related to *shālosh*, the number three.
 
 ## The uncle's name, slightly changed
 
-Shilshāh is the ninth of the eleven sons of [[Tsofaḥ|Tsōfaḥ]] (*1 Chronicles* 7:37). His father has a brother called Shélèsh (*1 Chronicles* 7:35). The two names come from the same word, three. Perhaps they wanted to recall the uncle when naming the nephew. All of them are of the tribe of ʾĀshéř.
+Shilshāh is the ninth of the eleven sons of [[Tsofaḥ|Tsōfaḥ]] (*1 Chronicles* 7:37). His father has a brother called [[Shelesh|Shélèsh]] (*1 Chronicles* 7:35). The two names come from the same word, three. Perhaps they wanted to recall the uncle when naming the nephew. All of them are of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ## See also
 

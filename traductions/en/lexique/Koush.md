@@ -7,19 +7,19 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-Go up the Nile beyond [[Mitsřayim]], pass Səwénéh, the last city: there Kūsh begins (*Kūsh* / כּוּשׁ). It is ==Nubia==, today the north of Sudan. The Greeks called it Ethiopia; it is not the country that bears that name now.
+Go up the Nile beyond [[Mitsřayim]], pass [[Seweneh|Səwénéh]], the last city: there Kūsh begins (*Kūsh* / כּוּשׁ). It is ==Nubia==, today the north of Sudan. The Greeks called it Ethiopia; it is not the country that bears that name now.
 
-The corpus does not explain the name. It was in use among the neighbors too: the Egyptians and the Assyrians said Kush.
+The corpus does not explain the name. It was in use among the neighbors too: the [[Mitsrayim|Mitsřīm]] and the Assyrians said Kush.
 
 ## A country people envy
 
-It is ==an end of the world==: the empire of Persia goes “*from India to Kūsh*” (*Esther* 1:1). A precious stone is brought back from there, so beautiful that ʾIyyōv uses it to say what wisdom is worth (*Job* 28:19). Yəshaʿyāhū speaks of its papyrus boats, and of tall, slender people with smooth skin, “*a people feared near and far*” (*Isaiah* 18:2).
+It is ==an end of the world==: the empire of Persia goes “*from India to Kūsh*” (*Esther* 1:1). A precious stone is brought back from there, so beautiful that [[ʾIyyov|ʾIyyōv]] uses it to say what wisdom is worth (*Job* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] speaks of its papyrus boats, and of tall, slender people with smooth skin, “*a people feared near and far*” (*Isaiah* 18:2).
 
-And it is not only a distant country. In the seventh century BCE, a king of Kūsh also reigns over [[Mitsřayim]]. The corpus names him: when the Assyrians are besieging the kingdom of Yəhūdāh, word goes around that “*Tiřhāqāh, king of Kūsh, has come out to fight you*” (*2 Kings* 19:9). He is the pharaoh Taharqa. ==His pyramid has been found.==
+And it is not only a distant country. In the seventh century BCE, a king of Kūsh also reigns over [[Mitsřayim]]. The corpus names him: when the Assyrians are besieging the kingdom of [[Yehudah|Yəhūdāh]], word goes around that “[[Tirhaqah|Tiřhāqāh]]*, king of Kūsh, has come out to fight you*” (*2 Kings* 19:9). He is the pharaoh Taharqa. ==His pyramid has been found.==
 
-The wife of [[Moshèh]] is called *kūshīth* (*Numbers* 12:1). Miřyām speaks ill of her, and it is Miřyām whom **YHWH** rebukes.
+The wife of [[Moshèh]] is called *kūshīth* (*Numbers* 12:1). [[Miryam-sœur-de-Mosheh|Miřyām]] speaks ill of her, and it is [[Miryam-sœur-de-Mosheh|Miřyām]] whom **YHWH** rebukes.
 
 ## In the table of the nations
 
@@ -29,9 +29,9 @@ Then comes a surprise. “*Kūsh fathered [[Nimrod|Nimřod]]; he was the first t
 
 Some scholars think that there are ==two Kūsh== here: the one of the Nile, and the Kassites, a people of Babylonia whose name sounded almost the same. The text itself writes only one. ==The ONT keeps the name and the question.==
 
-## What the prophets say about it
+## What the **nəvīʾīm** say about it
 
-The corpus does not speak of Kūsh as a lost enemy. “*Kūsh will soon stretch out its hands toward* **ʾĔlohīm**” (*Psalms* 68:32 (68:31)). And *Amos* uses it to bring down the pride of his own people: “*are you not to me like the sons of the Kūshiyyīm, sons of Yisřāʾél?*” (*Amos* 9:7).
+The corpus does not speak of Kūsh as a lost enemy. “*Kūsh will soon stretch out its hands toward* **ʾĔlohīm**” (*Psalms* 68:32 (68:31)). And *Amos* uses it to bring down the pride of his own people: “*are you not to me like the sons of the Kūshiyyīm, sons of [[Yisraʾel|Yisřāʾél]]?*” (*Amos* 9:7).
 
 ## See also
 

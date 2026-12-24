@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzī* / עֻזִּי). El nombre se une a la palabra *ʿoz*, la fuerza.
 
 ## Dos hermanos con casi el mismo nombre
 
-ʿUzzī es el segundo hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. El tercero se llama [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]: la misma palabra, con el nombre de Dios añadido (*1 Crónicas* 7:7). Su familia, en la tribu de Binyāmin, cuenta con 22 034 combatientes.
+ʿUzzī es el segundo hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. El tercero se llama [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]: la misma palabra, con el nombre de Dios añadido (*1 Crónicas* 7:7). Su familia, en la tribu de [[Binyamin|Binyāmin]], cuenta con 22 034 combatientes.
 
-Unas líneas más arriba, otro [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] dirige una familia de Yissākhāř (*1 Crónicas* 7:2).
+Unas líneas más arriba, otro [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] dirige una familia de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:2).
 
 ## Ver también
 

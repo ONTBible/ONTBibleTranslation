@@ -9,17 +9,17 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Las dos palabras se leen «fosa de Mōʾāv». Mōʾāv es un país vecino de Yisřāʾél, al otro lado del mar Muerto. El texto no explica este nombre extraño.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). Las dos palabras se leen «fosa de [[Moʾav|Mōʾāv]]». [[Moʾav|Mōʾāv]] es un país vecino de [[Yisraʾel|Yisřāʾél]], al otro lado del mar Muerto. El texto no explica este nombre extraño.
 
 ## Una de las familias más grandes
 
-La lista de la vuelta de Bāvèl cuenta 2 812 hombres entre los hijos de Paḥath Mōʾāv (*Esdras* 2:6). *Nehemías* cuenta seis más, 2 818 (*Nehemías* 7:11). La familia tiene dos ramas, la de [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] y la de [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Más tarde, [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] trae de allí a otros doscientos hombres, con ʿÈzřāʾ (*Esdras* 8:4).
+La lista de la vuelta de [[Bavel|Bāvèl]] cuenta 2 812 hombres entre los hijos de Paḥath Mōʾāv (*Esdras* 2:6). *Nehemías* cuenta seis más, 2 818 (*Nehemías* 7:11). La familia tiene dos ramas, la de [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] y la de [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Más tarde, [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] trae de allí a otros doscientos hombres, con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:4).
 
 ## Ocho matrimonios
 
-Ante ʿÈzřāʾ, los jefes se quejan: el pueblo toma mujeres entre los vecinos, y citan a la gente de Mōʾāv entre esos pueblos (*Esdras* 9:1-2). En la lista de los hombres afectados, la familia de Paḥath Mōʾāv tiene ocho nombres, de [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] a Mənashshèh (*Esdras* 10:30). El libro no dice de qué pueblo venían sus mujeres.
+Ante [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], los jefes se quejan: el pueblo toma mujeres entre los vecinos, y citan a la gente de [[Moʾav|Mōʾāv]] entre esos pueblos (*Esdras* 9:1-2). En la lista de los hombres afectados, la familia de Paḥath Mōʾāv tiene ocho nombres, de [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] a [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Esdras* 10:30). El libro no dice de qué pueblo venían sus mujeres.
 
 ## Ver también
 

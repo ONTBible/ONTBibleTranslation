@@ -7,13 +7,13 @@
 - *pe*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pəlalyāh* / פְּלַלְיָה) significa «**YHWH** se ha interpuesto»: ha intervenido entre dos partes. Nadie más lleva este nombre en la Biblia.
 
 ## Abuelo de ʿĂdāyāh
 
-Pəlalyāh desciende de un Pashḥūř. Es también el nombre de una de las cuatro familias de **kohănīm** que volvieron de Bāvèl con los primeros exiliados: 1 247 hombres (*Esdras* 2:38). Su nieto [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] sirve en el santuario de Yəřūshālayim (*Nehemías* 11:12). Es el único versículo donde encontramos a Pəlalyāh. La lista parecida del libro de las *Crónicas* no lo menciona (*1 Crónicas* 9:12).
+Pəlalyāh desciende de un [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. Es también el nombre de una de las cuatro familias de **kohănīm** que volvieron de [[Bavel|Bāvèl]] con los primeros exiliados: 1 247 hombres (*Esdras* 2:38). Su nieto [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] sirve en el santuario de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 11:12). Es el único versículo donde encontramos a Pəlalyāh. La lista parecida del libro de las *Crónicas* no lo menciona (*1 Crónicas* 9:12).
 
 ## Ver también
 

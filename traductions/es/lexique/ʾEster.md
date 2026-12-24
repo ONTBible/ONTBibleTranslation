@@ -9,21 +9,21 @@
 
 ## Dos nombres
 
-El texto le da dos, en el mismo versículo: «*él criaba a Hădassāh — es ʾÈstéř*» (*Ester* 2:7). *Hădassāh* (הֲדַסָּה) es hebreo: ==el mirto==, el arbusto de hojas siempre verdes. *ʾÈstéř* (*ʾÈstéř* / אֶסְתֵּר) probablemente no lo es. Se oye en él la palabra que en la lengua de [[Pāřas]] dice ==la estrella==, o el nombre de Ishtar, la diosa de Bāvèl. ==Las dos lecturas se defienden==, y el texto no propone ninguna.
+El texto le da dos, en el mismo versículo: «*él criaba a Hădassāh — es ʾÈstéř*» (*Ester* 2:7). *Hădassāh* (הֲדַסָּה) es hebreo: ==el mirto==, el arbusto de hojas siempre verdes. *ʾÈstéř* (*ʾÈstéř* / אֶסְתֵּר) probablemente no lo es. Se oye en él la palabra que en la lengua de [[Pāřas]] dice ==la estrella==, o el nombre de Ishtar, la diosa de [[Bavel|Bāvèl]]. ==Las dos lecturas se defienden==, y el texto no propone ninguna.
 
 Los maestros del Talmud ya lo discutían. Para uno, el nombre viene de la estrella de la tarde; para otro, se llama así porque ==ocultaba== quién era. Y oían en *ʾÈstéř* una palabra de *Deuteronomio* 31:18 — *ʾastīř*, «ocultaré». Es un juego de sonidos, no una etimología, pero toca algo verdadero del libro: ==nunca nombra a **YHWH**, ni a **ʾĔlohīm**==.
 
 ## La que calla
 
-Es huérfana, criada por [[Mordekhai|Mořdŏkhay]], el hijo de su tío. La toman con las otras jóvenes para la casa del rey ʾĂḥashwéřōsh. No pide nada, salvo lo que le aconseja el hombre que guarda a las mujeres; y ==gana el favor — el *ḥén* — de todos los que la ven== (*Ester* 2:15). El rey pone sobre su cabeza la corona de la **malkhūth**.
+Es huérfana, criada por [[Mordekhai|Mořdŏkhay]], el hijo de su tío. La toman con las otras jóvenes para la casa del rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]]. No pide nada, salvo lo que le aconseja el hombre que guarda a las mujeres; y ==gana el favor — el *ḥén* — de todos los que la ven== (*Ester* 2:15). El rey pone sobre su cabeza la corona de la **malkhūth**.
 
-Y no dice de dónde viene. ==Mořdŏkhay se lo ha ordenado== (*Ester* 2:10).
+Y no dice de dónde viene. ==[[Mordekhai|Mořdŏkhay]] se lo ha ordenado== (*Ester* 2:10).
 
 ## La que entra
 
-Cuando [[Hāmān]] obtiene el decreto que debe hacer desaparecer a su pueblo, Mořdŏkhay le pide que vaya ante el rey. Ella responde con la ley: quien entra en el patio interior sin ser llamado muere, salvo si el rey tiende hacia él su cetro de oro. ==Y a ella no la han llamado desde hace treinta días== (*Ester* 4:11).
+Cuando [[Hāmān]] obtiene el decreto que debe hacer desaparecer a su pueblo, [[Mordekhai|Mořdŏkhay]] le pide que vaya ante el rey. Ella responde con la ley: quien entra en el patio interior sin ser llamado muere, salvo si el rey tiende hacia él su cetro de oro. ==Y a ella no la han llamado desde hace treinta días== (*Ester* 4:11).
 
-Luego ella decide. «*Ve, reúne a todos los Yəhūdīm de Shūshan, y ayunen por mí tres días, noche y día… y así entraré a ver al rey, lo que no es según la ley; y si perezco, perezco*» (*Ester* 4:16).
+Luego ella decide. «*Ve, reúne a todos los [[Yehudah|Yəhūdīm]] de [[Shushan|Shūshan]], y ayunen por mí tres días, noche y día… y así entraré a ver al rey, lo que no es según la ley; y si perezco, perezco*» (*Ester* 4:16).
 
 Al tercer día, el texto dice: *wa-tilbash ʾÈstéř malkhūth* — «*ʾÈstéř se vistió la* **malkhūth**» (*Ester* 5:1). No dice «vestido»: ==se viste del cargo mismo==, y entra.
 

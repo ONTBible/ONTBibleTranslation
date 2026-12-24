@@ -7,17 +7,17 @@
 - *sh*: as in “ship”.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Mèshèkh* / מֶשֶׁךְ) is ==a people of Anatolia==, in what is Turkey today. The Assyrians call it *Mushki* and fight it from the twelfth century BCE on. The Greeks say *Moskhoi*, the Moschians. In their time, this people lives farther east, near the Black Sea.
 
-It almost always appears with [[Tuval|Tūvāl]]. *Yəḥèzqéʾl* sees them at the market of Tsoř (*Ezekiel* 27:13), among the dead (32:26), and in the army of Gōg (38:2).
+It almost always appears with [[Tuval|Tūvāl]]. *Yəḥèzqéʾl* sees them at the market of [[Tsor|Tsoř]] (*Ezekiel* 27:13), among the dead (32:26), and in the army of [[Gog-du-pays-de-Magog|Gōg]] (38:2).
 
 ## Too long far away
 
-Only once, the name appears without [[Tuval|Tūvāl]] in the middle of a prayer. *Psalms* 120:5, “*woe to me, for I have stayed in Mèshèkh, I have lived near the tents of Qédāř*”.
+Only once, the name appears without [[Tuval|Tūvāl]] in the middle of a prayer. *Psalms* 120:5, “*woe to me, for I have stayed in Mèshèkh, I have lived near the tents of [[Qedar|Qédāř]]*”.
 
-Take a map. Mèshèkh is in the north, in Anatolia. Qédāř is a people of the desert, which *Ezekiel* 27:21 names together with Arabia. ==No one lives in both at once.== The one who speaks is not giving his address. He names two ends of the world to say: I live among people who are not my own.
+Take a map. Mèshèkh is in the north, in Anatolia. [[Qedar|Qédāř]] is a people of the desert, which *Ezekiel* 27:21 names together with Arabia. ==No one lives in both at once.== The one who speaks is not giving his address. He names two ends of the world to say: I live among people who are not my own.
 
 What follows says what weighs on him. “*Too long has my **nèfèsh** lived with those who hate **shālōm**. I am **shālōm**; but as soon as I speak, they are for war*” (120:6-7). ==The farness he complains of is not a distance. It is living in the midst of hatred.==
 

@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
-(*ʾĂdonī-Vèzèq* / אֲדֹנִי־בֶזֶק). The name means “lord of Bèzèq”. Bèzèq is the city where he is defeated. So it may be a title rather than a name.
+(*ʾĂdonī-Vèzèq* / אֲדֹנִי־בֶזֶק). The name means “lord of [[Bezeq|Bèzèq]]”. [[Bezeq|Bèzèq]] is the city where he is defeated. So it may be a title rather than a name.
 
 ## The flight
 
-Yəhōshuaʿ is dead. Yəhūdāh and Shimʿōn go up together against the people of Kənaʿan and defeat ten thousand men at Bèzèq. ʾĂdonī-Vèzèq is there. He flees, he is pursued, he is caught. His thumbs and his big toes are cut off (*Judges* 1:6).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is dead. [[Yehudah|Yəhūdāh]] and [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] go up together against the people of [[Kenaʿan|Kənaʿan]] and defeat ten thousand men at [[Bezeq|Bèzèq]]. ʾĂdonī-Vèzèq is there. He flees, he is pursued, he is caught. His thumbs and his big toes are cut off (*Judges* 1:6).
 
 The text does not explain this act. Without a thumb, a man can hardly hold a weapon anymore.
 
@@ -24,7 +24,7 @@ It is the defeated man who speaks, and he does not complain: “*Seventy **məl�
 
 Seventy kings, then, maimed and fed on crumbs. He recognizes in his wound what he did to others.
 
-He is taken to Yəřūshālayim, and he dies there.
+He is taken to [[Yerushalayim|Yəřūshālayim]], and he dies there.
 
 ## How we know this
 

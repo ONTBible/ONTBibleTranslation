@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Las lanzas de Dāwid
 
-De los cinco jefes que ayudan a [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], dos se llaman ʿĂzařyāhū. Se los distingue por su padre: [[ʿAzaryahu-fils-de-Yeroḥam|el primero]] es hijo de Yəřoḥām, y este es hijo de [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Crónicas* 23:1).
+De los cinco jefes que ayudan a [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], dos se llaman ʿĂzařyāhū. Se los distingue por su padre: [[ʿAzaryahu-fils-de-Yeroḥam|el primero]] es hijo de [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], y este es hijo de [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Crónicas* 23:1).
 
-Llegado el día, el **kohén** Yəhōyādāʿ entrega a esos jefes unas armas guardadas en el Templo: lanzas y escudos «*del **mèlèkh** Dāwid*» (*2 Crónicas* 23:9). Con ellas se protege a un niño de siete años, Yōʾāsh, mientras lo hacen **mèlèkh**.
+Llegado el día, el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] entrega a esos jefes unas armas guardadas en el Templo: lanzas y escudos «*del **mèlèkh** [[Dawid|Dāwid]]*» (*2 Crónicas* 23:9). Con ellas se protege a un niño de siete años, [[Yoʾash|Yōʾāsh]], mientras lo hacen **mèlèkh**.
 
 ## Ver también
 

@@ -7,19 +7,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Naʿămān* / נַעֲמָן). The name comes from a word that means “pleasantness”, what is pleasant.
 
 ## A name in Binyāmin
 
-This name is old in the tribe of Binyāmin. It is already that of [[Naʿaman-fils-de-Binyamin|a son]] of Binyāmin himself (*Genesis* 46:21). Three verses before our man, the same list names [[Naʿaman-fils-de-Belaʿ|another Naʿămān]], among the sons of Bèlaʿ (*1 Chronicles* 8:4).
+This name is old in the tribe of [[Binyamin|Binyāmin]]. It is already that of [[Naʿaman-fils-de-Binyamin|a son]] of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] himself (*Genesis* 46:21). Three verses before our man, the same list names [[Naʿaman-fils-de-Belaʿ|another Naʿămān]], among the sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chronicles* 8:4).
 
-This one comes first of the three men linked to the departure from Gèvaʿ to Mānāḥath (*1 Chronicles* 8:7). Outside Binyāmin, the name is known above all from [[Naʿaman|a commander of the army of ʾĂřām]] (*2 Kings* 5:1).
+This one comes first of the three men linked to the departure from [[Gevaʿ|Gèvaʿ]] to [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Chronicles* 8:7). Outside [[Binyamin|Binyāmin]], the name is known above all from [[Naʿaman|a commander of the army of ʾĂřām]] (*2 Kings* 5:1).
 
 ## See also
 
-House: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], the father.
+His house: [[ʾEḥud|ʾÉḥūd]], perhaps his father.
 
 Brothers: [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
 

@@ -8,21 +8,21 @@
 - *u*: como en «luna».
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*ʿŪts* / עוּץ) — ==el país de ʿŪts==, en algún lugar al oriente de [[Kenaʿan|Kənaʿan]]. No se conoce el sentido del nombre.
 
-El corpus da indicios, y no todos van al mismo lugar. Tres hombres llevan este nombre. Uno es hijo de [[ʾĂřām]] (*Génesis* 10:23), otro es el primogénito de [[Naḥor-fils-de-Teraḥ|Nāḥōř]], el hermano de ʾAvřāhām (*Génesis* 22:21): eso lleva ==al septentrión, entre los arameos==. El tercero es de Séʿīř, en ʾĔdōm (*Génesis* 36:28), y las *Lamentaciones* hablan de la «*hija de ʾĔdōm que habita en el país de ʿŪts*» (4:21): eso lleva ==al mediodía==. La cuestión sigue abierta.
+El corpus da indicios, y no todos van al mismo lugar. Tres hombres llevan este nombre. Uno es hijo de [[ʾĂřām]] (*Génesis* 10:23), otro es el primogénito de [[Naḥor-fils-de-Teraḥ|Nāḥōř]], el hermano de [[ʾAvraham|ʾAvřāhām]] (*Génesis* 22:21): eso lleva ==al septentrión, entre los arameos==. El tercero es de [[Seʿir|Séʿīř]], en [[ʾEdom|ʾĔdōm]] (*Génesis* 36:28), y las *Lamentaciones* hablan de la «*hija de [[ʾEdom|ʾĔdōm]] que habita en el país de ʿŪts*» (4:21): eso lleva ==al mediodía==. La cuestión sigue abierta.
 
 ## Lo que el corpus hace con él
 
-Es allí donde vive ==ʾIyyōv==.
+Es allí donde vive [[ʾIyyov|ʾIyyōv]].
 
 El libro que lleva su **shém** se abre así: *ʾīsh hāyāh bə-ʾèřèts-ʿŪts* — ==un **ʾīsh** había en el país de ʿŪts== (*Job* 1:1). Cuatro palabras en hebreo, y el libro está abierto.
 
-Este detalle geográfico no es un detalle. La pregunta más dura del corpus — la del **ʾīsh** **tsaddīq** que sufre sin razón, y que pide cuentas — ==no se plantea desde Yisřāʾél==. Se plantea ==desde el interior del mundo semítico==, en un hombre del que el libro dice que era «*más grande que todos los hijos de oriente*» (*Job* 1:3).
+Este detalle geográfico no es un detalle. La pregunta más dura del corpus — la del **ʾīsh** **tsaddīq** que sufre sin razón, y que pide cuentas — ==no se plantea desde [[Yisraʾel|Yisřāʾél]]==. Se plantea ==desde el interior del mundo semítico==, en un hombre del que el libro dice que era «*más grande que todos los hijos de oriente*» (*Job* 1:3).
 
-La tabla de los pueblos había colocado a un ʿŪts con [[Shem-fils-de-Noaḥ|Shém]], mucho antes. La ONT relaciona los dos: ==el sufrimiento del **tsaddīq** es una pregunta más amplia que Yisřāʾél.==
+La tabla de los pueblos había colocado a un ʿŪts con [[Shem-fils-de-Noaḥ|Shém]], mucho antes. La ONT relaciona los dos: ==el sufrimiento del **tsaddīq** es una pregunta más amplia que [[Yisraʾel|Yisřāʾél]].==
 
 ## Ver también
 

@@ -10,15 +10,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”. *Yāhū* is a short form of **YHWH**.
 
 ## The father of a man who was killed
 
-Shəmaʿyāhū is the father of [[ʾUriyyahu|ʾŪřiyyāhū]], who spoke in the name of **YHWH** against Yəřūshālayim. The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] had him put to death by the sword.
+Shəmaʿyāhū is the father of [[ʾUriyyahu|ʾŪřiyyāhū]], who spoke in the name of **YHWH** against [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] had him put to death by the sword.
 
-The family came from Qiřyath Yəʿāřīm, “the city of the forests” (*Jeremiah* 26:20). That is where the ark of **YHWH** had stayed for a long time, before Dāwid had it brought up to Yəřūshālayim. The text says nothing more about the father.
+The family came from [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], “the city of the forests” (*Jeremiah* 26:20). That is where the ark of **YHWH** had stayed for a long time, before [[Dawid|Dāwid]] had it brought up to [[Yerushalayim|Yəřūshālayim]]. The text says nothing more about the father.
 
 ## See also
 

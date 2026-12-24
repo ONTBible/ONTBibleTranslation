@@ -8,35 +8,35 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
-(*ʾĂvīshay* / אֲבִישַׁי). El nombre significa «mi padre es Yishay». Yishay es justamente su abuelo, el padre de Dāwid. Se encuentra también una forma corta, *ʾAvshay*.
+(*ʾĂvīshay* / אֲבִישַׁי). El nombre significa «mi padre es [[Yishai|Yishay]]». [[Yishai|Yishay]] es justamente su abuelo, el padre de [[Dawid|Dāwid]]. Se encuentra también una forma corta, *ʾAvshay*.
 
 ## En el campamento dormido
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] persigue a Dāwid y acampa con sus soldados. Dāwid quiere acercarse de noche: «*¿Quién bajará conmigo?*» ʾĂvīshay responde enseguida: «*Yo bajaré contigo*» (*1 Samuel* 26:6).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] persigue a [[Dawid|Dāwid]] y acampa con sus soldados. [[Dawid|Dāwid]] quiere acercarse de noche: «*¿Quién bajará conmigo?*» ʾĂvīshay responde enseguida: «*Yo bajaré contigo*» (*1 Samuel* 26:6).
 
-Llegan hasta Shāʾūl, que duerme. Su lanza está clavada en tierra cerca de su cabeza. ʾĂvīshay pide permiso para matarlo: «*Una sola vez, y no tendré que repetir*» (*1 Samuel* 26:8). Dāwid se niega, porque Shāʾūl ha recibido el aceite de **YHWH**. Se van con la lanza y un jarro de agua.
+Llegan hasta [[Shaʾul-fils-de-Qish|Shāʾūl]], que duerme. Su lanza está clavada en tierra cerca de su cabeza. ʾĂvīshay pide permiso para matarlo: «*Una sola vez, y no tendré que repetir*» (*1 Samuel* 26:8). [[Dawid|Dāwid]] se niega, porque [[Shaʾul-fils-de-Qish|Shāʾūl]] ha recibido el aceite de **YHWH**. Se van con la lanza y un jarro de agua.
 
 ## Tres hermanos
 
-ʾĂvīshay tiene dos hermanos, [[Yoʾav|Yōʾāv]] y ʿĂsāhʾél. En la batalla de Givʿōn, ʾAvnéř mata a ʿĂsāhʾél. ʾĂvīshay y Yōʾāv lo persiguen hasta la puesta del sol. Más tarde, Yōʾāv lo lleva aparte y lo mata. El relato pone esta muerte en la cuenta de los dos hermanos (*2 Samuel* 3:30).
+ʾĂvīshay tiene dos hermanos, [[Yoʾav|Yōʾāv]] y [[ʿAsahʾel|ʿĂsāhʾél]]. En la batalla de [[Givʿon|Givʿōn]], [[ʾAvner|ʾAvnéř]] mata a [[ʿAsahʾel|ʿĂsāhʾél]]. ʾĂvīshay y [[Yoʾav|Yōʾāv]] lo persiguen hasta la puesta del sol. Más tarde, [[Yoʾav|Yōʾāv]] lo lleva aparte y lo mata. El relato pone esta muerte en la cuenta de los dos hermanos (*2 Samuel* 3:30).
 
-Contra los ʿAmmōn, los dos hombres se reparten el ejército. Cada uno promete socorrer al otro si el enemigo es demasiado fuerte. Ese día, los ʿAmmōn huyen ante ʾĂvīshay (*2 Samuel* 10:14).
+Contra los [[ʿAmmon|ʿAmmōn]], los dos hombres se reparten el ejército. Cada uno promete socorrer al otro si el enemigo es demasiado fuerte. Ese día, los [[ʿAmmon|ʿAmmōn]] huyen ante ʾĂvīshay (*2 Samuel* 10:14).
 
 ## «Que le corte la cabeza»
 
-Expulsado por su hijo ʾAvshālōm, Dāwid deja Yəřūshālayim. Un hombre de la familia de Shāʾūl, [[Shimʿi-fils-de-Geraʾ|Shimʿī]], lo sigue lanzándole piedras e insultos. ʾĂvīshay se indigna: «*¿Por qué ese perro muerto maldeciría a mi señor, el **mèlèkh**? Déjame pasar, que le corte la cabeza*» (*2 Samuel* 16:9). Dāwid lo retiene.
+Expulsado por su hijo [[ʾAvshalom|ʾAvshālōm]], [[Dawid|Dāwid]] deja [[Yerushalayim|Yəřūshālayim]]. Un hombre de la familia de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Shimʿi-fils-de-Geraʾ|Shimʿī]], lo sigue lanzándole piedras e insultos. ʾĂvīshay se indigna: «*¿Por qué ese perro muerto maldeciría a mi señor, el **mèlèkh**? Déjame pasar, que le corte la cabeza*» (*2 Samuel* 16:9). [[Dawid|Dāwid]] lo retiene.
 
-A la vuelta, Shimʿī viene a pedir perdón. ʾĂvīshay quiere todavía su muerte. Dāwid se niega por segunda vez: hoy no se matará a nadie en Yisřāʾél (*2 Samuel* 19:22-23 (19:21-22)).
+A la vuelta, [[Shimʿi-fils-de-Geraʾ|Shimʿī]] viene a pedir perdón. ʾĂvīshay quiere todavía su muerte. [[Dawid|Dāwid]] se niega por segunda vez: hoy no se matará a nadie en [[Yisraʾel|Yisřāʾél]] (*2 Samuel* 19:22-23 (19:21-22)).
 
-En la batalla contra ʾAvshālōm, manda un tercio del ejército. Recibe como los demás jefes la orden de perdonar la vida al joven. Es Yōʾāv quien desobedece.
+En la batalla contra [[ʾAvshalom|ʾAvshālōm]], manda un tercio del ejército. Recibe como los demás jefes la orden de perdonar la vida al joven. Es [[Yoʾav|Yōʾāv]] quien desobedece.
 
 ## Salva a Dāwid
 
-Un día, en combate, [[Dawid|Dāwid]] está agotado. Un gigante de los Pəlishtīm, armado con una pesada lanza de bronce, quiere derribarlo. ==ʾĂvīshay llega a tiempo y mata al gigante.== Los hombres de Dāwid le hacen jurar entonces que no volverá a ir a la guerra con ellos (*2 Samuel* 21:17).
+Un día, en combate, [[Dawid|Dāwid]] está agotado. Un gigante de los [[Pelishtim|Pəlishtīm]], armado con una pesada lanza de bronce, quiere derribarlo. ==ʾĂvīshay llega a tiempo y mata al gigante.== Los hombres de [[Dawid|Dāwid]] le hacen jurar entonces que no volverá a ir a la guerra con ellos (*2 Samuel* 21:17).
 
-La lista de los **gibbōřīm**, los combatientes de élite, guarda otra hazaña: blandió su lanza contra trescientos hombres (*2 Samuel* 23:18). *1 Crónicas* 18:12 le atribuye también una gran victoria sobre ʾĔdōm, en el valle de la Sal.
+La lista de los **gibbōřīm**, los combatientes de élite, guarda otra hazaña: blandió su lanza contra trescientos hombres (*2 Samuel* 23:18). *1 Crónicas* 18:12 le atribuye también una gran victoria sobre [[ʾEdom|ʾĔdōm]], en el valle de la Sal.
 
 ## Ver también
 

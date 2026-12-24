@@ -7,13 +7,13 @@
 - *be*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bənāyāh* / בְּנָיָה) significa «Yāh ha construido». Yāh es una forma corta de **YHWH**.
 
 ## Uno de los cuatro Bənāyāh de la lista
 
-Cuatro hombres llamados Bənāyāh se casaron con extranjeras, en cuatro familias diferentes (*Esdras* 10:25, 30, 35 y 43). Este es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], una de las más numerosas en el primer regreso de Bāvèl: 2812 hombres (*Esdras* 2:6). Es el tercero de los ocho nombres de su línea, después de [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] y [[Kelal|Kəlāl]]. La Biblia no cuenta nada más de él.
+Cuatro hombres llamados Bənāyāh se casaron con extranjeras, en cuatro familias diferentes (*Esdras* 10:25, 30, 35 y 43). Este es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], una de las más numerosas en el primer regreso de [[Bavel|Bāvèl]]: 2812 hombres (*Esdras* 2:6). Es el tercero de los ocho nombres de su línea, después de [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] y [[Kelal|Kəlāl]]. La Biblia no cuenta nada más de él.
 
 ## El mismo nombre
 

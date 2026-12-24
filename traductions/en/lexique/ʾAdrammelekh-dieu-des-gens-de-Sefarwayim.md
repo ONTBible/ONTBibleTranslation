@@ -9,15 +9,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). The name may mean “Adar is prince”, Adar being a god. The word *mèlèkh* is heard in it, the one who reigns.
 
 ## A god who came with the displaced
 
-ʾAdřammèlèkh is not a man. He is a god. The **mèlèkh** of ʾAshshūř has emptied Shoməřōn of its inhabitants. In their place, he settles people taken from other lands. Some come from Səfařwayim (*2 Kings* 17:24).
+ʾAdřammèlèkh is not a man. He is a god. The **mèlèkh** of [[ʾAssur|ʾAshshūř]] has emptied [[Shomron|Shoməřōn]] of its inhabitants. In their place, he settles people taken from other lands. Some come from [[Sefarwayim|Səfařwayim]] (*2 Kings* 17:24).
 
-Each people keeps its gods. Those of Səfařwayim have two, ʾAdřammèlèkh and [[ʿAnammelekh-dieu-des-gens-de-Sefarwayim|ʿĂnammèlèkh]]. For them, they burn their own children in the fire (*2 Kings* 17:31). A son of the **mèlèkh** Sanḥéřīv bears the same name (*Isaiah* 37:38).
+Each people keeps its gods. Those of [[Sefarwayim|Səfařwayim]] have two, ʾAdřammèlèkh and [[ʿAnammelekh-dieu-des-gens-de-Sefarwayim|ʿĂnammèlèkh]]. For them, they burn their own children in the fire (*2 Kings* 17:31). A son of the **mèlèkh** [[Sanḥeriv|Sanḥéřīv]] bears the same name (*Isaiah* 37:38).
 
 ## The same name
 

@@ -7,7 +7,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 *Mahălalʾél* (*Mahălalʾél* / מַהֲלַלְאֵל) reúne dos palabras: *mahălāl*, la alabanza, y **ʾÉl**. ==«La alabanza de **ʾÉl**»==. También se puede entender, con la Septuaginta: «el que alaba a **ʾÉl**».
 
@@ -25,7 +25,7 @@ El otro linaje conoce también nombres con **ʾÉl**: [[Meḥouyaʾel|Məḥūy�
 
 Engendró a [[Yèřèd]] a los sesenta y cinco años, y murió a los ochocientos noventa y cinco (*Génesis* 5:15-17). El texto no añade nada.
 
-Su nombre siguió vivo. Mucho más tarde, en tiempos de Nəḥèmyāh, un hombre de Yəhūdāh tiene un antepasado que se llama también Mahălalʾél (*Nehemías* 11:4).
+Su nombre siguió vivo. Mucho más tarde, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], un hombre de [[Yehudah|Yəhūdāh]] tiene un antepasado que se llama también [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] (*Nehemías* 11:4).
 
 ## Ver también
 

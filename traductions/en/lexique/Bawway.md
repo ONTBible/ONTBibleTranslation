@@ -7,15 +7,15 @@
 - *w*: as in “week”, with rounded lips.
 - *ww*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Bawway* / בַּוַּי). We do not know what this name means. It may come from the language of Pāřas.
+(*Bawway* / בַּוַּי). We do not know what this name means. It may come from the language of [[Paras|Pāřas]].
 
 ## The other half of Qəʿīlāh
 
-Bawway is the **sař**, the leader, of half of the district of Qəʿīlāh. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] commands the other. The two halves repair the wall of Yəřūshālayim side by side (*Nehemiah* 3:17-18).
+Bawway is the **sař**, the leader, of half of the district of [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] commands the other. The two halves repair the wall of [[Yerushalayim|Yəřūshālayim]] side by side (*Nehemiah* 3:17-18).
 
-Six verses further on, [[Binnuy-fils-de-Ḥenadad|Binnūy]], also a son of Ḥénādād, repairs “*a second section*” (*Nehemiah* 3:24). In Hebrew, the two names look alike. It may be the same man, whose name was miscopied, or two brothers.
+Six verses further on, [[Binnuy-fils-de-Ḥenadad|Binnūy]], also a son of [[Ḥenadad-pere-de-Binnuy|Ḥénādād]], repairs “*a second section*” (*Nehemiah* 3:24). In Hebrew, the two names look alike. It may be the same man, whose name was miscopied, or two brothers.
 
 ## See also
 

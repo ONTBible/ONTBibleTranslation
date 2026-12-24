@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥèvèř* / חֶבֶר). El nombre es una palabra corriente: «grupo», «compañía».
 
 ## Un hijo de la Yəhudiyyāh
 
-Ḥèvèř nació de [[Yehudiyyah|la Yəhudiyyāh]], una de las dos mujeres de [[Mered|Mèřèd]] (*1 Crónicas* 4:18). Es «*padre de [[Sokho|Sōkhō]]*», una ciudad de Yəhūdāh. Así que la fundó, o sus habitantes descendían de él.
+Ḥèvèř nació de [[Yehudiyyah|la Yəhudiyyāh]], una de las dos mujeres de [[Mered|Mèřèd]] (*1 Crónicas* 4:18). Es «*padre de [[Sokho|Sōkhō]]*», una ciudad de [[Yehudah|Yəhūdāh]]. Así que la fundó, o sus habitantes descendían de él.
 
-[[Ḥever-le-Qeni|Otro Ḥèvèř]] es más conocido, a causa de su **ʾishshāh** Yāʿél, que mató al comandante de un ejército en su tienda (*Jueces* 4:21).
+[[Ḥever-le-Qeni|Otro Ḥèvèř]] es más conocido, a causa de su **ʾishshāh** [[Yaʿel|Yāʿél]], que mató al comandante de un ejército en su tienda (*Jueces* 4:21).
 
 ## Ver también
 

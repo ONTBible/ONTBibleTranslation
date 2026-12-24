@@ -8,15 +8,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾAyyāh* / אַיָּה). The name means “falcon”. This bird of prey is known for its sharp sight (*Job* 28:7).
 
 ## The brother about whom nothing is told
 
-[[Tsivʿon|Tsivʿōn]], a leader among the Ḥořī, has two sons, ʾAyyāh and [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. The verse that names them dwells on the second: while keeping his father's donkeys in the desert, he made a discovery (*Genesis* 36:24). ʾAyyāh receives only his place, the first.
+[[Tsivʿon|Tsivʿōn]], a leader among the [[Ḥorim|Ḥořī]], has two sons, ʾAyyāh and [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. The verse that names them dwells on the second: while keeping his father's donkeys in the desert, he made a discovery (*Genesis* 36:24). ʾAyyāh receives only his place, the first.
 
-*1 Chronicles* 1:40 gives the two names without the story of the donkeys. Another [[ʾAyyah-pere-de-Ritspah|ʾAyyāh]] is the father of Řitspāh, the concubine of the **mèlèkh** Shāʾūl (*2 Samuel* 3:7).
+*1 Chronicles* 1:40 gives the two names without the story of the donkeys. Another [[ʾAyyah-pere-de-Ritspah|ʾAyyāh]] is the father of [[Ritspah|Řitspāh]], the concubine of the **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]] (*2 Samuel* 3:7).
 
 ## See also
 

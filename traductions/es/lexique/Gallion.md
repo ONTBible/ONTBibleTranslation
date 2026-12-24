@@ -7,15 +7,15 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Galliōn* / Γαλλίων). Es un nombre latino, *Gallio*, escrito a la griega. No se sabe qué significa.
 
 ## Un juicio que no tiene lugar
 
-Galliōn gobierna Akhaia, el mediodía de Grecia, en nombre de Rōmē. En Korinthos, unos Yəhūdīm llevan a [[Shaʾul-de-Tarsos|Shāʾūl]] ante su tribunal. Dicen que empuja a la gente a servir a **ʾĔlohīm** de una manera contraria a la *tōřāh* (*Hechos de los Apóstoles* 18:12-13).
+Galliōn gobierna [[Akhaia]], el mediodía de Grecia, en nombre de [[Rome|Rōmē]]. En [[Korinthos]], unos [[Yehudah|Yəhūdīm]] llevan a [[Shaʾul-de-Tarsos|Shāʾūl]] ante su tribunal. Dicen que empuja a la gente a servir a **ʾĔlohīm** de una manera contraria a la *tōřāh* (*Hechos de los Apóstoles* 18:12-13).
 
-Shāʾūl va a abrir la boca, pero Galliōn habla antes que él. Si se tratara de un crimen, escucharía. Pero son disputas de palabras, de nombres, y de la *tōřāh* de ustedes: «*Yo no quiero ser juez de eso*» (*Hechos de los Apóstoles* 18:15). Y los echa.
+[[Shaʾul-de-Tarsos|Shāʾūl]] va a abrir la boca, pero Galliōn habla antes que él. Si se tratara de un crimen, escucharía. Pero son disputas de palabras, de nombres, y de la *tōřāh* de ustedes: «*Yo no quiero ser juez de eso*» (*Hechos de los Apóstoles* 18:15). Y los echa.
 
 ## Golpes ante el tribunal
 

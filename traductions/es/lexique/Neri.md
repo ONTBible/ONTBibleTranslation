@@ -6,15 +6,15 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*Néřī* / נֵרִי | *Nēri* / Νηρί). El texto griego transcribe un nombre hebreo hecho con *néř*, la lámpara. Significa «mi lámpara», o bien es una forma corta de *Néřiyyāh*, «lámpara de Yāh». Yāh es una forma corta de **YHWH**.
+(*Néřī* / נֵרִי | *Nēri* / Νηρί). El texto griego transcribe un nombre hebreo hecho con *néř*, la lámpara. Significa «mi lámpara», o bien es una forma corta de [[Neriyyahu|Néřiyyāh]], «lámpara de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## El padre que Lucas da a Shəʾaltīʾél
 
-¿Quién era el padre de [[Sheʾaltiʾel|Shəʾaltīʾél]]? *1 Crónicas* 3:17 lo pone entre los hijos del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]], el rey llevado a Bāvèl. *Mateo* 1:12 dice lo mismo.
+¿Quién era el padre de [[Sheʾaltiʾel|Shəʾaltīʾél]]? *1 Crónicas* 3:17 lo pone entre los hijos del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]], el rey llevado a [[Bavel|Bāvèl]]. *Mateo* 1:12 dice lo mismo.
 
-*Lucas* escribe: «*de Shəʾaltīʾél, de Néřī*» (*Lucas* 3:27). Según él, la familia no pasa, pues, por los reyes de Yəhūdāh. El texto no explica esta diferencia.
+*Lucas* escribe: «*de [[Sheʾaltiʾel|Shəʾaltīʾél]], de Néřī*» (*Lucas* 3:27). Según él, la familia no pasa, pues, por los reyes de [[Yehudah|Yəhūdāh]]. El texto no explica esta diferencia.
 
 ## Ver también
 

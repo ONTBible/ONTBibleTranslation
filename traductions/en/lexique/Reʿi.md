@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Řéʿī* / רֵעִי). The name recalls the word *řéaʿ*, “companion”. Its exact meaning is not certain.
 
 ## He stayed faithful
 
-Dāwid is old and in bed. His son [[ʾAdoniyyah|ʾĂdoniyyāhū]] is already having himself treated as king, without asking him anything. The commander of the army follows him. The story then names those who refuse: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī and the **gibbōřīm**, Dāwid's elite fighters (*1 Kings* 1:8).
+[[Dawid|Dāwid]] is old and in bed. His son [[ʾAdoniyyah|ʾĂdoniyyāhū]] is already having himself treated as king, without asking him anything. The commander of the army follows him. The story then names those who refuse: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]], [[Natan-le-naviʾ|Nāthān]], [[Shimʿi-fils-d-ʾElaʾ|Shimʿī]], Řéʿī and the **gibbōřīm**, [[Dawid|Dāwid]]'s elite fighters (*1 Kings* 1:8).
 
-This is all we know of Řéʿī. His office is not told. But his name is placed on the side that won, that of Shəlomoh.
+This is all we know of Řéʿī. His office is not told. But his name is placed on the side that won, that of [[Shelomoh|Shəlomoh]].
 
 ## How we know this
 

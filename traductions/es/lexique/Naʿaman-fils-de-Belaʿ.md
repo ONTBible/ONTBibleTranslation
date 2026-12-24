@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Naʿămān* / נַעֲמָן). El nombre viene de una palabra que significa «encanto», lo que es agradable. Un comandante del ejército de ʾĂřām, curado en el Yařdén, lo llevará también (*2 Reyes* 5:1).
+(*Naʿămān* / נַעֲמָן). El nombre viene de una palabra que significa «encanto», lo que es agradable. Un comandante del ejército de [[ʾAram|ʾĂřām]], curado en el [[Yarden|Yařdén]], lo llevará también (*2 Reyes* 5:1).
 
 ## Una familia de Binyāmin
 
-Naʿămān es el segundo hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], después de [[ʾArd-fils-de-Belaʿ|ʾAřd]]. Cuando Moshèh cuenta las tribus, sus descendientes forman una familia aparte, los Naʿămī (*Números* 26:40).
+Naʿămān es el segundo hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], después de [[ʾArd-fils-de-Belaʿ|ʾAřd]]. Cuando [[Mosheh|Moshèh]] cuenta las tribus, sus descendientes forman una familia aparte, los Naʿămī (*Números* 26:40).
 
-*1 Crónicas* 8:4 lo cita también entre los hijos de Bèlaʿ, que son entonces nueve. ʾAřd falta en esa lista; se encuentra en ella un ʾAddāř, cuyo nombre se escribe con las mismas letras, en otro orden.
+*1 Crónicas* 8:4 lo cita también entre los hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], que son entonces nueve. [[ʾArd-fils-de-Belaʿ|ʾAřd]] falta en esa lista; se encuentra en ella un [[ʾAddar|ʾAddāř]], cuyo nombre se escribe con las mismas letras, en otro orden.
 
 ## Ver también
 

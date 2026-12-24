@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīshāʾél* / מִישָׁאֵל) is a question: “Who is what God is?” **ʾÉl**, at the end, is the name of God in the singular.
 
@@ -15,7 +15,7 @@
 
 Mīshāʾél is the second of the seven men standing on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4).
 
-When the reading is over, the people are sent home, and the instruction is a joyful one: “*eat rich food, drink sweet drinks*”, and send some to those who have nothing ready (*Nehemiah* 8:10). In Bāvèl, a companion of Dāniyyéʾl bore the same name (*Daniel* 1:6).
+When the reading is over, the people are sent home, and the instruction is a joyful one: “*eat rich food, drink sweet drinks*”, and send some to those who have nothing ready (*Nehemiah* 8:10). In [[Bavel|Bāvèl]], a companion of [[Daniyyeʾl|Dāniyyéʾl]] bore the same name (*Daniel* 1:6).
 
 ## The same name
 

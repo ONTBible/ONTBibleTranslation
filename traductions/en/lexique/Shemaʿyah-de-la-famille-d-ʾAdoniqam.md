@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
 ## Perhaps named twice
 
-Shəmaʿyāh is the last of the three leaders of the family of [[ʾAdoniqam|ʾĂdonīqām]]. With [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] and [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]], he leads sixty men out of Bāvèl (*Ezra* 8:13).
+Shəmaʿyāh is the last of the three leaders of the family of [[ʾAdoniqam|ʾĂdonīqām]]. With [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] and [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]], he leads sixty men out of [[Bavel|Bāvèl]] (*Ezra* 8:13).
 
-Three verses further on, ʿÈzřāʾ chooses leaders in the camp for a mission. One of them is called [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] (*Ezra* 8:16). It may be he, but the text gives no other detail.
+Three verses further on, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] chooses leaders in the camp for a mission. One of them is called [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] (*Ezra* 8:16). It may be he, but the text gives no other detail.
 
 ## The same name
 

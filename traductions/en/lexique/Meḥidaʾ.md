@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Məḥīdāʾ* / מְחִידָא): we do not know what this name means.
 
 ## In the service of the Ləwiyyim
 
-Məḥīdāʾ gave his name to a family of *nəthīnīm*, a word that means “given”. According to *Ezra* 8:20, Dāwid and his **sāřīm**, his chiefs, had given them to the Ləwiyyim, who serve in the temple. The family comes back from Bāvèl between those of [[Batslut|Batslūth]] and [[Ḥarshaʾ|Ḥařshāʾ]] (*Ezra* 2:52; *Nehemiah* 7:54).
+Məḥīdāʾ gave his name to a family of [[Netinim|nəthīnīm]], a word that means “given”. According to *Ezra* 8:20, [[Dawid|Dāwid]] and his **sāřīm**, his chiefs, had given them to the [[Lewi|Ləwiyyim]], who serve in the temple. The family comes back from [[Bavel|Bāvèl]] between those of [[Batslut|Batslūth]] and [[Ḥarshaʾ|Ḥařshāʾ]] (*Ezra* 2:52; *Nehemiah* 7:54).
 
 ## How we know this
 

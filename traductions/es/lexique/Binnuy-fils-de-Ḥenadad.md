@@ -7,7 +7,7 @@
 - *u*: como en «luna».
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Binnūy* / בִּנּוּי) significa «construido».
 
@@ -15,7 +15,7 @@
 
 Binnūy repara un segundo tramo de la muralla. Parte de la casa de [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] y llega hasta la esquina, allí donde el muro gira (*Nehemías* 3:24).
 
-Un segundo tramo supone uno primero, pero la lista no da ninguno con este nombre. Solo cita a [[Bawway]], que es también hijo de Ḥénādād (*Nehemías* 3:18). Los dos nombres designan quizá a un solo hombre. Más tarde, un Binnūy «*de los hijos de Ḥénādād*» firma entre los Ləwiyyim (*Nehemías* 10:10 (10:9)). Es muy probablemente él.
+Un segundo tramo supone uno primero, pero la lista no da ninguno con este nombre. Solo cita a [[Bawway]], que es también hijo de [[Ḥenadad-pere-de-Bawway|Ḥénādād]] (*Nehemías* 3:18). Los dos nombres designan quizá a un solo hombre. Más tarde, un Binnūy «*de los hijos de [[Ḥenadad-dont-les-fils-dirigent-le-chantier|Ḥénādād]]*» firma entre los [[Lewi|Ləwiyyim]] (*Nehemías* 10:10 (10:9)). Es muy probablemente él.
 
 ## Ver también
 

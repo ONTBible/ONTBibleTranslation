@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta». *Yāh* es una forma corta de **YHWH**.
 
 ## Hacia el final de la lista
 
-Bajo el gran **kohén** Yōyāqīm, cada familia que sirve en el santuario tiene su jefe. Ḥăshavyāh conduce la de [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemías* 12:21). Es el penúltimo nombrado. Después de él viene [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], y la lista se detiene. Tres versículos más adelante se cita a otro [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], pero es jefe entre los Ləwiyyim (*Nehemías* 12:24).
+Bajo el gran **kohén** [[Yoyaqim|Yōyāqīm]], cada familia que sirve en el santuario tiene su jefe. Ḥăshavyāh conduce la de [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemías* 12:21). Es el penúltimo nombrado. Después de él viene [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], y la lista se detiene. Tres versículos más adelante se cita a otro [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], pero es jefe entre los [[Lewi|Ləwiyyim]] (*Nehemías* 12:24).
 
 ## El mismo nombre
 

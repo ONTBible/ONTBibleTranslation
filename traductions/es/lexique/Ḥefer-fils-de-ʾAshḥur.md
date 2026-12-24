@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥéfèř* / חֵפֶר). No se sabe exactamente qué significa este nombre.
 
 ## Un nombre, tres hombres y un país
 
-Este Ḥéfèř es el segundo hijo de [[ʾAshḥur|ʾAshḥūř]] y de [[Naʿarah|Naʿăřāh]], en la tribu de Yəhūdāh (*1 Crónicas* 4:6). [[Ḥefer-fils-de-Gilʿad|Otro]], de la tribu de Mənashshèh, es más conocido a causa de sus nietas, que reclamaron su parte de tierra. [[Ḥefer-le-Mekherati|Un tercero]] combatía por Dāwid. En tiempos de Shəlomoh se habla también del «*país de Ḥéfèř*» (*1 Reyes* 4:10).
+Este Ḥéfèř es el segundo hijo de [[ʾAshḥur|ʾAshḥūř]] y de [[Naʿarah|Naʿăřāh]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:6). [[Ḥefer-fils-de-Gilʿad|Otro]], de la tribu de [[Menashsheh|Mənashshèh]], es más conocido a causa de sus nietas, que reclamaron su parte de tierra. [[Ḥefer-le-Mekherati|Un tercero]] combatía por [[Dawid|Dāwid]]. En tiempos de [[Shelomoh|Shəlomoh]] se habla también del «*país de [[Ḥefer-ville-de-Kenaʿan|Ḥéfèř]]*» (*1 Reyes* 4:10).
 
 ## Ver también
 

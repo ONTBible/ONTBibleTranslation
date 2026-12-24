@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי) está vinculado al verbo *zākhař*, acordarse.
 
 ## Una familia que dura
 
-Zikhřī está a la cabeza de la familia de [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], en tiempos del gran **kohén** Yōyāqīm (*Nehemías* 12:17). Un grupo de **kohănīm** llevaba este nombre desde Dāwid: había recibido el octavo turno de servicio (*1 Crónicas* 24:10).
+Zikhřī está a la cabeza de la familia de [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], en tiempos del gran **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemías* 12:17). Un grupo de **kohănīm** llevaba este nombre desde [[Dawid|Dāwid]]: había recibido el octavo turno de servicio (*1 Crónicas* 24:10).
 
-El grupo de ʾĂviyyāh sirve todavía siglos más tarde. El padre de Yōḥānān, el que sumergirá a la gente en el agua del Yařdén, forma parte de él (*Lucas* 1:5).
+El grupo de [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] sirve todavía siglos más tarde. El padre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumergirá a la gente en el agua del [[Yarden|Yařdén]], forma parte de él (*Lucas* 1:5).
 
 ## El mismo nombre
 

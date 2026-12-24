@@ -10,19 +10,19 @@
 - *s*: as in “sun”, even between two vowels.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Shalmanʾèsèř* / שַׁלְמַנְאֶסֶר). It is a name from ʾAshshūř. Hebrew does not allow us to give its meaning.
+(*Shalmanʾèsèř* / שַׁלְמַנְאֶסֶר). It is a name from [[ʾAssur|ʾAshshūř]]. Hebrew does not allow us to give its meaning.
 
 ## A tribute that stops
 
-Shalmanʾèsèř is **mèlèkh** of ʾAshshūř. He marches against [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** of Yisřāʾél, who becomes his servant and brings him tribute (*2 Kings* 17:3). One year, the tribute does not come. He learns that Hōshéaʿ has asked Mitsřayim for help. He has him locked up.
+Shalmanʾèsèř is **mèlèkh** of [[ʾAssur|ʾAshshūř]]. He marches against [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], who becomes his servant and brings him tribute (*2 Kings* 17:3). One year, the tribute does not come. He learns that [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] has asked [[Mitsrayim|Mitsřayim]] for help. He has him locked up.
 
 ## Three years before Shoməřōn
 
-He then surrounds Shoməřōn (*2 Kings* 18:9). The city falls after three years, and its inhabitants are deported. The verse that tells of its capture says only “the **mèlèkh** of ʾAshshūř”, with no name (*2 Kings* 17:6). So we do not know whether Shalmanʾèsèř saw the end of the siege, or whether another man finished it.
+He then surrounds [[Shomron|Shoməřōn]] (*2 Kings* 18:9). The city falls after three years, and its inhabitants are deported. The verse that tells of its capture says only “the **mèlèkh** of [[ʾAssur|ʾAshshūř]]”, with no name (*2 Kings* 17:6). So we do not know whether Shalmanʾèsèř saw the end of the siege, or whether another man finished it.
 
-*Hosea* 10:14 speaks of a Shalman who destroyed Béth ʾAřvéʾl on a day of war. It may be he, under a shortened name.
+*Hosea* 10:14 speaks of a [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] who destroyed [[Bet-ʾArveʾl|Béth ʾAřvéʾl]] on a day of war. It may be he, under a shortened name.
 
 ## How we know this
 

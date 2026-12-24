@@ -11,21 +11,21 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *ay*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Řəʾūvén* / רְאוּבֵן) — *řəʾū bén*: ==see, a son!== It is first the name of the firstborn of [[Léʾāh]], she who said that **YHWH** had seen how she was bent low (*Genesis* 29:32). Then the name passes from the man, [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], to his descendants: ==a tribe, settled east of the [[Yařdén]]==.
 
 ## The land of the herds
 
-At the end of the desert, the sons of Řəʾūvén and the sons of Gad have ==a great deal of livestock, a huge amount==. They look at the land of Yaʿzéř and the land of [[Gilʿād]], “*and see: the place was a place for herds*” (*Numbers* 32:1). They ask to stay there, on that side of the river. [[Moshèh]] at first sees a desertion in this, and they promise to cross over armed, ahead of their brothers, until the land is taken. They will keep their word, and come back.
+At the end of the desert, the sons of Řəʾūvén and the sons of Gad have ==a great deal of livestock, a huge amount==. They look at the land of [[Yaʿzer|Yaʿzéř]] and the land of [[Gilʿād]], “*and see: the place was a place for herds*” (*Numbers* 32:1). They ask to stay there, on that side of the river. [[Moshèh]] at first sees a desertion in this, and they promise to cross over armed, ahead of their brothers, until the land is taken. They will keep their word, and come back.
 
-*Numbers* 32:37-38 gives the list of the towns they rebuild. A king of [[Mōʾāv]], Mesha, names two of them on a stone carved in the 9th century BCE: Baʿal-Məʿōn and Qiřyāthayim. He says that he is the one who built them. He speaks of the people of Gad, settled in the land for a long time; ==he does not name Řəʾūvén==.
+*Numbers* 32:37-38 gives the list of the towns they rebuild. A king of [[Mōʾāv]], Mesha, names two of them on a stone carved in the 9th century BCE: [[Baʿal-Meʿon|Baʿal-Məʿōn]] and [[Qiryatayim|Qiřyāthayim]]. He says that he is the one who built them. He speaks of the people of Gad, settled in the land for a long time; ==he does not name Řəʾūvén==.
 
-Dāthān and ʾĂvīřām, who rise up with [[Qořaḥ]] against Moshèh, are of this tribe (*Numbers* 16:1).
+[[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], who rise up with [[Qořaḥ]] against [[Mosheh|Moshèh]], are of this tribe (*Numbers* 16:1).
 
 ## An altar at the river's edge
 
-On their way back, with Gad and the half-tribe of [[Menashsheh|Mənashshèh]], they build near the [[Yařdén]] ==a great altar, made to be seen== (*Joshua* 22:10). The other tribes believe it is a revolt and gather for war. Pīnəḥās the **kohén** is sent to demand an account.
+On their way back, with Gad and the half-tribe of [[Menashsheh|Mənashshèh]], they build near the [[Yařdén]] ==a great altar, made to be seen== (*Joshua* 22:10). The other tribes believe it is a revolt and gather for war. [[Pinḥas|Pīnəḥās]] the **kohén** is sent to demand an account.
 
 The answer is a fear: that later the sons of the other bank may say to theirs “*you have no share in **YHWH***”, because a river separates them. The altar is not for sacrificing; it is there ==to bear witness==. And they name it so: “*for it is a witness between us that **YHWH** is the **ʾĔlohīm***” (*kī ʿéd hūʾ bénothénū kī YHWH hā-ʾĔlohīm* / כִּי עֵד הוּא בֵּינֹתֵינוּ כִּי יְהוָה הָאֱלֹהִים), *Joshua* 22:34.
 
@@ -35,7 +35,7 @@ The song of [[Devorah|Dəvōřāh]] reproaches the tribe for having deliberated 
 
 Then the song repeats the reproach, ==changing a single letter==: the *ḥiqəqé lév*, the ==resolutions== of the **lév**, become *ḥiqřé lév*, ==deliberations== of the **lév**. What was decided is now only discussed.
 
-“Among the sheepfolds” translates *bén ha-mishpəthayim*. The word is rare, and its meaning is not certain. *Genesis* 49:14 uses it for Yissākhāř lying down.
+“Among the sheepfolds” translates *bén ha-mishpəthayim*. The word is rare, and its meaning is not certain. *Genesis* 49:14 uses it for [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] lying down.
 
 And *Deuteronomy* 33:6 says to it only: “*may Řəʾūvén live, and not die*”.
 

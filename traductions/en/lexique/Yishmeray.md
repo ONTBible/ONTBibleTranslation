@@ -8,13 +8,13 @@
 - *muh*: a very short *uh*, almost swallowed.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yishməřay* / יִשְׁמְרַי). The name comes from the verb *shāmař*, “to keep”, to watch over someone.
 
 ## The fifth of seven
 
-Yishməřay is one of the sons of [[ʾElpaʿal|ʾÈlpaʿal]], with [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] in the same verse (*1 Chronicles* 8:18). This chapter lists the families of Binyāmin, the tribe of the first king, Shāʾūl. This one settled at Yəřūshālayim. The name of Yishməřay is found nowhere else in the Bible, and nothing he did is told.
+Yishməřay is one of the sons of [[ʾElpaʿal|ʾÈlpaʿal]], with [[Yizliʾah|Yizlīʾāh]] and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] in the same verse (*1 Chronicles* 8:18). This chapter lists the families of [[Binyamin|Binyāmin]], the tribe of the first king, [[Shaʾul-fils-de-Qish|Shāʾūl]]. This one settled at [[Yerushalayim|Yəřūshālayim]]. The name of Yishməřay is found nowhere else in the Bible, and nothing he did is told.
 
 ## See also
 

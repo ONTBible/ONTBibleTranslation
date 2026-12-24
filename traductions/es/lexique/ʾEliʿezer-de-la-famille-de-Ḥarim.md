@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) significa «Dios es auxilio».
 
 ## Tres ʾĔlīʿèzèř, tres grupos
 
-La lista de los hombres casados con extranjeras nombra a tres ʾĔlīʿèzèř. [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|El primero]] es un **kohén**, que sirve en el santuario (*Esdras* 10:18). [[ʾEliʿezer-Lewi-marie-à-une-etrangere|El segundo]] es un Léwī (*Esdras* 10:23). El tercero, este, es del resto del pueblo. Abre la línea de la familia de Ḥāřim, que cuenta ocho nombres en dos versículos (*Esdras* 10:31-32). El grupo es el único medio de distinguirlos.
+La lista de los hombres casados con extranjeras nombra a tres ʾĔlīʿèzèř. [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|El primero]] es un **kohén**, que sirve en el santuario (*Esdras* 10:18). [[ʾEliʿezer-Lewi-marie-à-une-etrangere|El segundo]] es un [[Lewi|Léwī]] (*Esdras* 10:23). El tercero, este, es del resto del pueblo. Abre la línea de la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], que cuenta ocho nombres en dos versículos (*Esdras* 10:31-32). El grupo es el único medio de distinguirlos.
 
 ## El mismo nombre
 

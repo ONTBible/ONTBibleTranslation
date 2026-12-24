@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yithřān* / יִתְרָן). The name is related to a verb that means “to be left over”, “to exceed”.
 
 ## Yithřān or Yèthèř?
 
-Yithřān is the tenth of the eleven sons of [[Tsofaḥ|Tsōfaḥ]] (*1 Chronicles* 7:37). The next verse begins like this: “*And the sons of Yèthèř*” (*1 Chronicles* 7:38). Yèthèř comes from the same verb, and the list knows no one else of that name. So it is thought that it is him. He would have three sons, in the tribe of ʾĀshéř.
+Yithřān is the tenth of the eleven sons of [[Tsofaḥ|Tsōfaḥ]] (*1 Chronicles* 7:37). The next verse begins like this: “*And the sons of Yèthèř*” (*1 Chronicles* 7:38). Yèthèř comes from the same verb, and the list knows no one else of that name. So it is thought that it is him. He would have three sons, in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
-The [[Yitran-fils-de-Dishan|other Yithřān]] lives among the people of Séʿīř, in the south (*Genesis* 36:26).
+The [[Yitran-fils-de-Dishan|other Yithřān]] lives among the people of [[Seʿir|Séʿīř]], in the south (*Genesis* 36:26).
 
 ## See also
 

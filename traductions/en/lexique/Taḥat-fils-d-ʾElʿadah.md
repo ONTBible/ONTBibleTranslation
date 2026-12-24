@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Taḥath* / תַּחַת). The same word means “under”, or “in the place of”. We do not know what it meant as a name.
 
 ## The grandfather's name
 
-This Taḥath is the second in the verse. His father is [[ʾElʿadah|ʾÈlʿādāh]], and his grandfather was already called [[Taḥat-fils-de-Bered|Taḥath]] (*1 Chronicles* 7:20). His family descends from ʾÈfřayim, son of Yōséf.
+This Taḥath is the second in the verse. His father is [[ʾElʿadah|ʾÈlʿādāh]], and his grandfather was already called [[Taḥat-fils-de-Bered|Taḥath]] (*1 Chronicles* 7:20). His family descends from [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], son of [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
-Another name comes back after that: the grandson of this Taḥath is called Shūthèlaḥ, like the first of the line (*1 Chronicles* 7:21).
+Another name comes back after that: the grandson of this Taḥath is called [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]], like the first of the line (*1 Chronicles* 7:21).
 
 ## See also
 

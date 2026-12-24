@@ -7,13 +7,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Zèřaḥ* / זֶרַח). El nombre significa «salida», como la salida del sol.
 
 ## Un ejército inmenso
 
-Zèřaḥ es un Kūshī, un hombre de Kūsh, el país al mediodía de Mitsřayim. Ataca Yəhūdāh con «*mil millares de hombres y trescientos carros*», y llega hasta Māřéshāh (*2 Crónicas* 14:8 (14:9)). El **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] tiene muchos menos soldados. Llama a **YHWH** en su ayuda, y los Kūshīm huyen (*2 Crónicas* 14:10-11 (14:11-12)). El texto no dice qué fue de Zèřaḥ. Tampoco dice que fuera rey.
+Zèřaḥ es un Kūshī, un hombre de [[Koush|Kūsh]], el país al mediodía de [[Mitsrayim|Mitsřayim]]. Ataca [[Yehudah|Yəhūdāh]] con «*mil millares de hombres y trescientos carros*», y llega hasta [[Mareshah-ville-de-Yehudah|Māřéshāh]] (*2 Crónicas* 14:8 (14:9)). El **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] tiene muchos menos soldados. Llama a **YHWH** en su ayuda, y los [[Koush|Kūshīm]] huyen (*2 Crónicas* 14:10-11 (14:11-12)). El texto no dice qué fue de Zèřaḥ. Tampoco dice que fuera rey.
 
 ## El mismo nombre
 

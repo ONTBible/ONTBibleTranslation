@@ -7,13 +7,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. Yāh is a short form of **YHWH**.
 
 ## The fifth division
 
-A name like this one is spoken in a country that has a king. On the day the lots are drawn, that king is present: [[Dawid|Dāwid]] watches as the **kohănīm**, those who serve at the altar, are divided up. Malkiyyāh receives the fifth of the twenty-four divisions (*1 Chronicles* 24:9). [[Miyyamin-kohen-du-sixieme-tour|Miyyāmin]] comes right after, in the same verse. Much later, in Yəřūshālayim, a **kohén** traces his family back to a Malkiyyāh (*1 Chronicles* 9:12). It may be this one.
+A name like this one is spoken in a country that has a king. On the day the lots are drawn, that king is present: [[Dawid|Dāwid]] watches as the **kohănīm**, those who serve at the altar, are divided up. Malkiyyāh receives the fifth of the twenty-four divisions (*1 Chronicles* 24:9). [[Miyyamin-kohen-du-sixieme-tour|Miyyāmin]] comes right after, in the same verse. Much later, in [[Yerushalayim|Yəřūshālayim]], a **kohén** traces his family back to a Malkiyyāh (*1 Chronicles* 9:12). It may be this one.
 
 ## The same name
 

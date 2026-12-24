@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yōshivyāh* / יוֹשִׁבְיָה). The name means “Yāh makes someone dwell”: Yāh settles someone somewhere. *Yāh* is a short form of **YHWH**.
 
 ## The father of a leader of Shimʿōn
 
-Thirteen leaders of the tribe of Shimʿōn are named one after another, in the time of the **mèlèkh** Ḥizqiyyāhū. For almost all of them, the text mentions no relative. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] is one of the exceptions: with him we go back as far as his great-grandfather. Yōshivyāh is his father (*1 Chronicles* 4:35).
+Thirteen leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] are named one after another, in the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]]. For almost all of them, the text mentions no relative. [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] is one of the exceptions: with him we go back as far as his great-grandfather. Yōshivyāh is his father (*1 Chronicles* 4:35).
 
 These leaders were looking for grass for their flocks. They settled in a broad and quiet valley (*1 Chronicles* 4:39-41). For the family of Yōshivyāh, the name fits well.
 

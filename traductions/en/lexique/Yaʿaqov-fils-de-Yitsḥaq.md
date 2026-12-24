@@ -8,13 +8,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 A woman gives birth to twins. The first comes out. Then comes the second, and ==his hand is holding his brother's heel== (*Genesis* 25:26).
 
 The heel is called *ʿāqév* (*ʿāqév* / עָקֵב). So he is named *Yaʿăqov* (*Yaʿăqov* / יַעֲקֹב). His name tells of his birth: ==the one of the heel==.
 
-The same root gives a verb, *ʿāqav*: to come from behind, to take someone's place. And one day, his brother ʿÉsāw will throw it in his face: “*is it because he was called Yaʿăqov that he has supplanted me twice?*” (27:36).
+The same root gives a verb, *ʿāqav*: to come from behind, to take someone's place. And one day, his brother [[ʿEsaw|ʿÉsāw]] will throw it in his face: “*is it because he was called Yaʿăqov that he has supplanted me twice?*” (27:36).
 
 Many scholars think that the name first had another meaning. Very similar names existed in Babylon, long before: *Yaʿqub-ʾÉl*, probably ==“may **ʾÉl** protect”==. *Genesis* does not speak of that meaning. It hears the heel.
 
@@ -38,17 +38,17 @@ On the way back, he is alone beside a ford. A man wrestles with him until dawn, 
 
 What is your name? asks the other. He has to say it: *Yaʿăqov*. ==The one who supplants.==
 
-“*Your name will no longer be called Yaʿăqov, but* ==Yisřāʾél==*, for you have wrestled with **ʾĔlohīm** and with men, and you have held*” (*Genesis* 32:29 (32:28)).
+“*Your name will no longer be called Yaʿăqov, but* [[Yisraʾel|Yisřāʾél]]*, for you have wrestled with **ʾĔlohīm** and with men, and you have held*” (*Genesis* 32:29 (32:28)).
 
-He asks the other for his, and gets only a question: “*why do you ask my name?*” A **malʾākh** of **YHWH** will give the same answer, word for word, to Shimshōn's father (*Judges* 13:18). Who was it? *Genesis* says “a man”. *Hosea* will say a **malʾākh** (12:5 (12:4)).
+He asks the other for his, and gets only a question: “*why do you ask my name?*” A **malʾākh** of **YHWH** will give the same answer, word for word, to [[Shimshon|Shimshōn]]'s father (*Judges* 13:18). Who was it? *Genesis* says “a man”. *Hosea* will say a **malʾākh** (12:5 (12:4)).
 
 At sunrise, ==he is limping==.
 
 ## Both names remain
 
-When ʾAvřām becomes [[ʾAvřāhām]], *Genesis* never calls him anything else again. For Yaʿăqov, it is not so. Much later, at night, **ʾĔlohīm** still calls him “*Yaʿăqov, Yaʿăqov*” (*Genesis* 46:2).
+When [[ʾAvram|ʾAvřām]] becomes [[ʾAvřāhām]], *Genesis* never calls him anything else again. For Yaʿăqov, it is not so. Much later, at night, **ʾĔlohīm** still calls him “*Yaʿăqov, Yaʿăqov*” (*Genesis* 46:2).
 
-==Yisřāʾél became a people. And the man of the heel stayed underneath.==
+==[[Yisraʾel|Yisřāʾél]] became a people. And the man of the heel stayed underneath.==
 
 ## See also
 
@@ -61,7 +61,7 @@ His stopping places: [[Bet-ʾEl|Béth-ʾÉl]], [[Ḥāřān]], [[Shekhem|Shəkh�
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, read for all the verses quoted. His name appears in it three hundred and forty-nine times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עָקֵב and under עָקַב, for the heel and for the verb. For the meaning “to supplant”: ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987.
 - [“Jacob”, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/jacob), for the other meaning of the name, “God protects”, and for the similar Babylonian names.
-- [*International Standard Bible Encyclopedia*, article “Dew”](https://www.internationalstandardbible.com/D/dew.html), 1915, for the summer dew.
+- [*International Standard Bible Encyclopedia*, article “Dew”](https://www.internationalstandardbible.com/D/dew.html), 1939, for the summer dew.
 
 ## Source
 

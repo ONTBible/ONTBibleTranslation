@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==acordarse==, y *Yāh*. ==**YHWH** se ha acordado.== Su relato cabe entero en este verbo. ==Es el mismo **shém**== que el del **nāvīʾ** de la vuelta, [[Zekharyah-le-naviʾ|Zəkhařyāh, el nāvīʾ]], y el del **kohén** padre de Yōḥānān, [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, padre de Yōḥānān]].
+(*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==acordarse==, y *Yāh*. ==**YHWH** se ha acordado.== Su relato cabe entero en este verbo. ==Es el mismo **shém**== que el del **nāvīʾ** de la vuelta, [[Zekharyah-le-naviʾ|Zəkhařyāh, el nāvīʾ]], y el del **kohén** padre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, padre de Yōḥānān]].
 
 ## El hijo del que había salvado al rey
 
-Zəkhařyāh, hijo de Yəhōyādāʿ, el **kohén**. Vive mucho antes del exilio, bajo el rey [[Yōʾāsh]] de [[Yehudah|Yəhūdāh]].
+Zəkhařyāh, hijo de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], el **kohén**. Vive mucho antes del exilio, bajo el rey [[Yōʾāsh]] de [[Yehudah|Yəhūdāh]].
 
-Su padre había salvado a este rey. De niño, Yōʾāsh había estado escondido seis años en la casa de **YHWH**, mientras masacraban a la descendencia real; luego Yəhōyādāʿ lo había hecho rey (*2 Reyes* 11; *2 Crónicas* 22-23). Mientras el viejo **kohén** vive, el rey hace lo que es recto (*2 Crónicas* 24:2). Después de su muerte, se aparta (*2 Crónicas* 24:15-18).
+Su padre había salvado a este rey. De niño, [[Yoʾash|Yōʾāsh]] había estado escondido seis años en la casa de **YHWH**, mientras masacraban a la descendencia real; luego [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] lo había hecho rey (*2 Reyes* 11; *2 Crónicas* 22-23). Mientras el viejo **kohén** vive, el rey hace lo que es recto (*2 Crónicas* 24:2). Después de su muerte, se aparta (*2 Crónicas* 24:15-18).
 
 ## Revestido de la Řūaḥ
 
@@ -31,11 +31,11 @@ Lo lapidan, por orden del rey, ==en el patio de la casa de **YHWH**== (*2 Cróni
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo nombra: ==de la sangre de [[Hèvèl]] hasta la sangre de Zəkhařyāh==, muerto entre el altar y la casa (*Lucas* 11:51). *Lucas* lo coloca entre los **nəvīʾīm** de cuya sangre se pedirán cuentas a esta generación (*Lucas* 11:49-51); el que moría había dicho: **YHWH** pedirá cuentas.
 
-La *bəsōřāh* de [[Mattityahu|Mattithyāhū]] lo llama *hijo de Bèřèkhyāh* — el padre del **nāvīʾ** —, para el asesinato del **kohén** (*Mateo* 23:35). ==Hay dos maneras de entenderlo.== O bien se confundieron dos padres. *Lucas*, por su parte, no nombra a ningún padre, y el lugar del asesinato es en efecto el de las *Crónicas*. O bien se trata de otro. Josefo cuenta que un tal Zacarías, «*hijo de Baruc*», fue muerto en medio del templo por los zelotes, durante la guerra contra Roma.
+La *bəsōřāh* de [[Mattityahu|Mattithyāhū]] lo llama *hijo de [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]]* — el padre del **nāvīʾ** —, para el asesinato del **kohén** (*Mateo* 23:35). ==Hay dos maneras de entenderlo.== O bien se confundieron dos padres. *Lucas*, por su parte, no nombra a ningún padre, y el lugar del asesinato es en efecto el de las *Crónicas*. O bien se trata de otro. Josefo cuenta que un tal Zacarías, «*hijo de Baruc*», fue muerto en medio del templo por los zelotes, durante la guerra contra Roma.
 
 ## La sangre que hierve
 
-El Talmud guardó la memoria de esta sangre (*Gittin* 57b). Cuando el jefe de los guardias de Bāvèl entra en la casa, ve ==sangre que hierve en el suelo==. Acaban por confesárselo: «*había entre nosotros un* **nāvīʾ** *que nos reprendía; nos levantamos contra él, y lo matamos*». El relato lo tiene, pues, también por un **nāvīʾ**, y hace ver lo que «pedir cuentas» quiere decir: la sangre no descansa.
+El Talmud guardó la memoria de esta sangre (*Gittin* 57b). Cuando el jefe de los guardias de [[Bavel|Bāvèl]] entra en la casa, ve ==sangre que hierve en el suelo==. Acaban por confesárselo: «*había entre nosotros un* **nāvīʾ** *que nos reprendía; nos levantamos contra él, y lo matamos*». El relato lo tiene, pues, también por un **nāvīʾ**, y hace ver lo que «pedir cuentas» quiere decir: la sangre no descansa.
 
 ## Ver también
 

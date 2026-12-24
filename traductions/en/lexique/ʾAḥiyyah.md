@@ -9,31 +9,31 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה) — *ʾāḥ* (אָח), ==the brother==, and *Yāh*, the short form of **YHWH**: ==brother of Yāh==, or ==my brother is Yāh==. Both readings hold: the Hebrew puts the two words side by side, without saying which one is the subject. The text also writes the long form, *ʾĂḥiyyāhū*.
 
-Several men bear the name. A **kohén** of the house of ʿÉlī, at [[Shiloh]], in the time of king Shāʾūl (*1 Samuel* 14:3); a scribe of [[Shelomoh|Shəlomoh]] (*1 Kings* 4:3); the father of king Baʿshāʾ (15:27). The best known is ==the **nāvīʾ** of Shiloh==, *ʾĂḥiyyāh ha-Shīlonī*.
+Several men bear the name. A **kohén** of the house of [[ʿEli-kohen-à-Shiloh|ʿÉlī]], at [[Shiloh]], in the time of king [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:3); a scribe of [[Shelomoh|Shəlomoh]] (*1 Kings* 4:3); the father of king [[Baʿshaʾ|Baʿshāʾ]] (15:27). The best known is ==the **nāvīʾ** of [[Shiloh]]==, *ʾĂḥiyyāh ha-[[Shiloh|Shīlonī]]*.
 
 ## What the text does with it
 
-He comes from Shiloh, ==the town where the sanctuary stood== before [[Yerushalayim|Yəřūshālayim]], the one where the child [[Shemuʾel|Shəmūʾél]] had heard his name in the night (*1 Samuel* 3).
+He comes from [[Shiloh]], ==the town where the sanctuary stood== before [[Yerushalayim|Yəřūshālayim]], the one where the child [[Shemuʾel|Shəmūʾél]] had heard his name in the night (*1 Samuel* 3).
 
 He waits for [[Yarovʿam|Yāřovʿām]] on a road, outside the city. They are ==alone in a field== (*1 Kings* 11:29). There is a new cloak, and the verse says only that “*he*” was covered with it: ==the Hebrew does not say which of the two==. The Septuagint chose: the cloak is ʾĂḥiyyāh's. The **nāvīʾ** takes hold of it and tears it ==into twelve pieces==: “*take ten of them*” (11:30-31).
 
-The act has a precedent. When Shəmūʾél was turning away from king Shāʾūl, the edge of a cloak was torn between them; Shəmūʾél had said: **YHWH** ==has torn the kingship of Yisřāʾél== from upon you (*1 Samuel* 15:27-28). A cloak that tears, a kingship that is divided: ==the two stories use the same verb==, *qāřaʿ*, and the second makes us think of the first.
+The act has a precedent. When [[Shemuʾel|Shəmūʾél]] was turning away from king [[Shaʾul-fils-de-Qish|Shāʾūl]], the edge of a cloak was torn between them; [[Shemuʾel|Shəmūʾél]] had said: **YHWH** ==has torn the kingship of [[Yisraʾel|Yisřāʾél]]== from upon you (*1 Samuel* 15:27-28). A cloak that tears, a kingship that is divided: ==the two stories use the same verb==, *qāřaʿ*, and the second makes us think of the first.
 
-The promise is conditional. If Yāřovʿām walks in the ways of **YHWH** like [[Dāwid]], ==a sure house== will be built for him (*1 Kings* 11:38). He will not walk in them.
+The promise is conditional. If [[Yarovʿam|Yāřovʿām]] walks in the ways of **YHWH** like [[Dāwid]], ==a sure house== will be built for him (*1 Kings* 11:38). He will not walk in them.
 
-Years later, the king's child falls ill. Yāřovʿām sends his wife to the man who made him king — ==in disguise==, so that she will not be recognized. Now ʾĂḥiyyāh can no longer see: his eyes have become fixed with old age (14:4). But **YHWH** has warned him (14:5).
+Years later, the king's child falls ill. [[Yarovʿam|Yāřovʿām]] sends his wife to the man who made him king — ==in disguise==, so that she will not be recognized. Now ʾĂḥiyyāh can no longer see: his eyes have become fixed with old age (14:4). But **YHWH** has warned him (14:5).
 
-He hears her steps on the threshold, and he speaks first: “*Come in, wife of Yāřovʿām. Why do you make yourself a stranger?*” (14:6) The verb is **nākhař**, in the form that turns back on oneself: the woman who wanted not to be recognized ==places herself on the outside==. And it is a blind man who recognizes her.
+He hears her steps on the threshold, and he speaks first: “*Come in, wife of [[Yarovʿam|Yāřovʿām]]. Why do you make yourself a stranger?*” (14:6) The verb is **nākhař**, in the form that turns back on oneself: the woman who wanted not to be recognized ==places herself on the outside==. And it is a blind man who recognizes her.
 
 The word is hard, and he says so: “*I am sent to you with a hard word*”. When her feet enter the city, the child will die. ==He alone will be mourned== in this house, because in him was found ==a **dāvāř** **tōv**== toward **YHWH** (14:12-13).
 
-The house of Yāřovʿām is struck down by Baʿshāʾ, “*according to the word that **YHWH** had spoken through his servant ʾĂḥiyyāh of Shiloh*” (15:29). The text notes, two verses earlier, that Baʿshāʾ is ==the son of an ʾĂḥiyyāh==; it does not remark on the meeting of the names.
+The house of [[Yarovʿam|Yāřovʿām]] is struck down by [[Baʿshaʾ|Baʿshāʾ]], “*according to the word that **YHWH** had spoken through his servant ʾĂḥiyyāh of [[Shiloh]]*” (15:29). The text notes, two verses earlier, that [[Baʿshaʾ|Baʿshāʾ]] is ==the son of an ʾĂḥiyyāh==; it does not remark on the meeting of the names.
 
-Finally, the *Divřé ha-Yāmīm* cite, among the writings where the acts of Shəlomoh can be read, ==the word of ʾĂḥiyyāh of Shiloh== (*2 Chronicles* 9:29).
+Finally, the *Divřé ha-Yāmīm* cite, among the writings where the acts of [[Shelomoh|Shəlomoh]] can be read, ==the word of ʾĂḥiyyāh of [[Shiloh]]== (*2 Chronicles* 9:29).
 
 ## See also
 

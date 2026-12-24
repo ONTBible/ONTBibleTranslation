@@ -7,19 +7,19 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÉlāh* / אֵלָה). The name means “terebinth”, a large tree of the hills of the land.
 
 ## The father of the last king
 
-ʾÉlāh has a son, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]. This son kills the **mèlèkh** [[Peqaḥ|Pèqaḥ]] and reigns over Yisřāʾél in his place (*2 Kings* 15:30). He will be the last to reign at Shoməřōn.
+ʾÉlāh has a son, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]. This son kills the **mèlèkh** [[Peqaḥ|Pèqaḥ]] and reigns over [[Yisraʾel|Yisřāʾél]] in his place (*2 Kings* 15:30). He will be the last to reign at [[Shomron|Shoməřōn]].
 
-The father's name goes with the son in the official dates. It opens the account of his reign (*2 Kings* 17:1). It is then used to date the reign of [[Ḥizqiyyahu|Ḥizqiyyāhū]], in Yəřūshālayim (*2 Kings* 18:1).
+The father's name goes with the son in the official dates. It opens the account of his reign (*2 Kings* 17:1). It is then used to date the reign of [[Ḥizqiyyahu|Ḥizqiyyāhū]], in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 18:1).
 
 ## The last mention
 
-We read “Hōshéaʿ, son of ʾÉlāh” one last time when the army of ʾAshshūř goes up against Shoməřōn and surrounds it (*2 Kings* 18:9). The siege lasts three years. Nothing is said of ʾÉlāh's life, or of his tribe. Another ʾÉlāh had reigned over Yisřāʾél, long before: the text makes no link between them.
+We read “[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], son of ʾÉlāh” one last time when the army of [[ʾAssur|ʾAshshūř]] goes up against [[Shomron|Shoməřōn]] and surrounds it (*2 Kings* 18:9). The siege lasts three years. Nothing is said of ʾÉlāh's life, or of his tribe. Another [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] had reigned over [[Yisraʾel|Yisřāʾél]], long before: the text makes no link between them.
 
 ## See also
 

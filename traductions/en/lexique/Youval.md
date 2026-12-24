@@ -7,9 +7,9 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-*Yūvāl* (*Yūvāl* / יוּבָל) sounds almost like *yōvél* (*yōvél* / יוֹבֵל), ==the ram==. From the ram's horn, an instrument is made. It is the one that sounds at Mount Sīnay (*Exodus* 19:13), and it is the one heard before Yəřīḥō (*Joshua* 6:5). For the father of musicians, the name is just right.
+*Yūvāl* (*Yūvāl* / יוּבָל) sounds almost like *yōvél* (*yōvél* / יוֹבֵל), ==the ram==. From the ram's horn, an instrument is made. It is the one that sounds at Mount [[Sinai|Sīnay]] (*Exodus* 19:13), and it is the one heard before [[Yeriḥo|Yəřīḥō]] (*Joshua* 6:5). For the father of musicians, the name is just right.
 
 There is also a word *yūval*, ==“the stream”==: the tree in *Jeremiah* 17:8 “*stretches out its roots toward the stream*”. The text does not explain the name, and both echoes are possible.
 
@@ -17,7 +17,7 @@ There is also a word *yūval*, ==“the stream”==: the tree in *Jeremiah* 17:8
 
 > “*The **shém** of his brother was Yūvāl: he was the father of all those who play the lyre and the flute.*” (*Genesis* 4:21)
 
-The lyre, *kinnōř* (*kinnōř* / כִּנּוֹר), is a stringed instrument. It is the one Dāwid takes up to calm king Shāʾūl (*1 Samuel* 16:23). The flute, *ʿūgāv* (*ʿūgāv* / עוּגָב), is a wind instrument. We do not know exactly what it looked like: the word is written only four times in the Hebrew Bible.
+The lyre, *kinnōř* (*kinnōř* / כִּנּוֹר), is a stringed instrument. It is the one [[Dawid|Dāwid]] takes up to calm king [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 16:23). The flute, *ʿūgāv* (*ʿūgāv* / עוּגָב), is a wind instrument. We do not know exactly what it looked like: the word is written only four times in the Hebrew Bible.
 
 ==Strings and breath==: with the two, you have almost all of music. Perhaps that is why the text names these two.
 

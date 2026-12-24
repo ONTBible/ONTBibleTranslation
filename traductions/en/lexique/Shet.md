@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 *Shéth* (*Shéth* / שֵׁת) makes you hear the verb *shīth* (*shīth* / שִׁית), ==to set, to put in place==. You set a stone in a wall, at the spot where one is missing. This is how his mother explains his name:
 

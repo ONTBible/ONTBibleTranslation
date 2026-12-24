@@ -9,19 +9,19 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīḥud* / אֲחִיחֻד). El comienzo del nombre es *ʾāḥ*, el hermano. El final no está claro.
 
 ## Una familia desplazada
 
-Los hijos de ʾÉḥūd son jefes de familia en Gèvaʿ, una ciudad de Binyāmin. Se los llevan por la fuerza a Mānāḥath (*1 Crónicas* 8:6). El texto añade, a propósito de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], al parecer: «*es él quien se los llevó, y engendró a ʿUzzāʾ y a ʾĂḥīḥud*» (*1 Crónicas* 8:7).
+Los hijos de [[ʾEḥud|ʾÉḥūd]] son jefes de familia en [[Gevaʿ|Gèvaʿ]], una ciudad de [[Binyamin|Binyāmin]]. Se los llevan por la fuerza a [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Crónicas* 8:6). El texto añade, a propósito de [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], al parecer: «*es él quien se los llevó, y engendró a [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y a ʾĂḥīḥud*» (*1 Crónicas* 8:7).
 
-¿Quién es entonces el padre de ʾĂḥīḥud? Géřāʾ, si se sigue la frase. También se lo coloca entre los hijos de [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]. El pasaje es tan apretado que existen las dos lecturas.
+¿Quién es entonces el padre de ʾĂḥīḥud? [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], si se sigue la frase. También se lo coloca entre los hijos de [[ʾEḥud|ʾÉḥūd]]. El pasaje es tan apretado que existen las dos lecturas.
 
 ## Ver también
 
-Su casa: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], su padre.
+Su casa: [[ʾEḥud|ʾÉḥūd]], quizá su padre.
 
 Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] y [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]].
 

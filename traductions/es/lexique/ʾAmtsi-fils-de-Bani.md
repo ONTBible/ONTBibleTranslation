@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*ʾAmtsī* / אַמְצִי). El nombre viene del verbo *ʾāmats*, «ser fuerte».
 
 ## Siete generaciones antes de ʾÉthān
 
-Para presentar a ʾÉthān, el cantor colocado a la izquierda ante el arca, el libro remonta trece nombres, hasta Léwī. ʾAmtsī es el séptimo, justo en medio. Es hijo de [[Bani-fils-de-Shemer|Bānī]] y nieto de [[Shemer-fils-de-Maḥli|Shèmèř]] (*1 Crónicas* 6:31 (6:46)).
+Para presentar a [[ʾEtan-fils-de-Qishi|ʾÉthān]], el cantor colocado a la izquierda ante el arca de **YHWH**, el libro remonta trece nombres, hasta [[Lewi-fils-de-Yaʿaqov|Léwī]]. ʾAmtsī es el séptimo, justo en medio. Es hijo de [[Bani-fils-de-Shemer|Bānī]] y nieto de [[Shemer-fils-de-Maḥli|Shèmèř]] (*1 Crónicas* 6:31 (6:46)).
 
 Solo otro hombre lleva este nombre: [[ʾAmtsi-fils-de-Zekharyah|un ʾAmtsī]] más tardío, en una familia de **kohănīm**, los que sirven en el santuario (*Nehemías* 11:12).
 

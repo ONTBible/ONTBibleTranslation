@@ -6,15 +6,15 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל). The name means “**YHWH** is God”. *Yō* is a short form of **YHWH**.
 
 ## The leader and his second
 
-Yōʾél is “*the leader*” of the tribe of Gād, in the country of Bāshān. [[Shafam|Shāfām]] is “*the second*” (*1 Chronicles* 5:12).
+Yōʾél is “*the leader*” of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], in the country of [[Bashan|Bāshān]]. [[Shafam|Shāfām]] is “*the second*” (*1 Chronicles* 5:12).
 
-Their families were counted and registered. The text says when: in the days of Yōthām, **mèlèkh** of Yəhūdāh, and in the days of Yāřovʿām, **mèlèkh** of Yisřāʾél (*1 Chronicles* 5:17). Not long after, the **mèlèkh** of ʾAshshūř took the tribe away into exile (*1 Chronicles* 5:26).
+Their families were counted and registered. The text says when: in the days of [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], **mèlèkh** of [[Yehudah|Yəhūdāh]], and in the days of [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*1 Chronicles* 5:17). Not long after, the **mèlèkh** of [[ʾAssur|ʾAshshūř]] took the tribe away into exile (*1 Chronicles* 5:26).
 
 ## The same name
 

@@ -6,7 +6,7 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Kèlaḥ* / כֶּלַח) is the city that the Assyrians called ==*Kalḫu*==, on the Tigris. The text does not explain this **shém**. The verse names it in the form *Kālaḥ*, with the long vowel of the end of a sentence.
 

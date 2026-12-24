@@ -9,15 +9,15 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). El nombre significa «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Una palabrita que falta
 
-El versículo enumera a los hijos de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]: Řām, «*y Būnāh, y ʾOřèn, y ʾOtsèm, ʾĂḥiyyāh*» (*1 Crónicas* 2:25). Delante del último nombre no hay «y».
+El versículo enumera a los hijos de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]: [[Ram-fils-de-Yeraḥmeʾel|Řām]], «*y [[Bunah|Būnāh]], y [[ʾOren|ʾOřèn]], y [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], ʾĂḥiyyāh*» (*1 Crónicas* 2:25). Delante del último nombre no hay «y».
 
-En el versículo siguiente se lee que Yəřaḥməʾél tenía «*otra*» **ʾishshāh**, otra mujer. ¿Otra además de cuál? Algunos piensan que ʾĂḥiyyāh era el nombre de la primera, la madre de los muchachos. Lo más frecuente es ver en él simplemente al quinto hijo. El hebreo, tal como está escrito, deja abierta la pregunta.
+En el versículo siguiente se lee que [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] tenía «*otra*» **ʾishshāh**, otra mujer. ¿Otra además de cuál? Algunos piensan que ʾĂḥiyyāh era el nombre de la primera, la madre de los muchachos. Lo más frecuente es ver en él simplemente al quinto hijo. El hebreo, tal como está escrito, deja abierta la pregunta.
 
 ## Ver también
 

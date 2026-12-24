@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». *Yāhū* es una forma corta de **YHWH**.
 
 ## Una cuestión de nombres
 
-El Bənāyāhū más célebre es un [[Benayahu-fils-de-Yehoyadaʿ|combatiente de Dāwid]], «hijo de Yəhōyādāʿ». Aquí es al revés. El consejero [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] es llamado «*hijo de Bənāyāhū*» (*1 Crónicas* 27:34). Hay dos explicaciones posibles. El combatiente quizá tuvo un hijo, y le dio el nombre de su propio padre. O bien los dos nombres se intercambiaron por error al copiar el texto. No se puede decidir.
+El Bənāyāhū más célebre es un [[Benayahu-fils-de-Yehoyadaʿ|combatiente de Dāwid]], «hijo de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]]». Aquí es al revés. El consejero [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]] es llamado «*hijo de Bənāyāhū*» (*1 Crónicas* 27:34). Hay dos explicaciones posibles. El combatiente quizá tuvo un hijo, y le dio el nombre de su propio padre. O bien los dos nombres se intercambiaron por error al copiar el texto. No se puede decidir.
 
 ## Ver también
 

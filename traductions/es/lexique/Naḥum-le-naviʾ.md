@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Naḥūm* / נַחוּם). El nombre significa «consuelo».
 
 ## Nadie para consolar a Nīnəwéh
 
-Naḥūm es de un lugar llamado ʾÈlqosh, que ya no se sabe situar. Su libro es corto y va entero contra una ciudad: «*Anuncio sobre Nīnəwéh. Libro de la visión de Naḥūm, el ʾÈlqoshī*» (*Nahúm* 1:1). Nīnəwéh es la capital de ʾAshshūř, el imperio que aplastó a los países que lo rodeaban.
+Naḥūm es de un lugar llamado [[ʾElqosh|ʾÈlqosh]], que ya no se sabe situar. Su libro es corto y va entero contra una ciudad: «*Anuncio sobre [[Ninweh|Nīnəwéh]]. Libro de la visión de Naḥūm, el [[ʾElqosh|ʾÈlqoshī]]*» (*Nahúm* 1:1). [[Ninweh|Nīnəwéh]] es la capital de [[ʾAssur|ʾAshshūř]], el imperio que aplastó a los países que lo rodeaban.
 
 El nombre de Naḥūm viene del verbo consolar. Anuncia una ciudad destruida, y pregunta: «*¿Dónde te buscaría consoladores?*» (*Nahúm* 3:7). En hebreo, «consoladores» es de la misma familia que su nombre.
 

@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Tsūřīʾél* / צוּרִיאֵל). El nombre significa «mi roca es **ʾÉl**».
 
 ## El armazón de la tienda
 
-Tsūřīʾél es el jefe de las familias de [[Merari|Məřāřī]], en la tribu de Léwī. Acampan al septentrión de la tienda de **YHWH** (*Números* 3:35).
+Tsūřīʾél es el jefe de las familias de [[Merari|Məřāřī]], en la tribu de [[Lewi|Léwī]]. Acampan al septentrión de la tienda de **YHWH** (*Números* 3:35).
 
-Su carga es pesada: son los tablones, las barras, las columnas y sus bases, con las estacas y las cuerdas del patio (*Números* 3:36-37). Cuando se reparten los carros ofrecidos por los jefes, Moshèh les da cuatro, con ocho bueyes: el doble que a la gente de Géřəshōn, que lleva las telas (*Números* 7:7-8).
+Su carga es pesada: son los tablones, las barras, las columnas y sus bases, con las estacas y las cuerdas del patio (*Números* 3:36-37). Cuando se reparten los carros ofrecidos por los jefes, [[Mosheh|Moshèh]] les da cuatro, con ocho bueyes: el doble que a la gente de [[Gereshon|Géřəshōn]], que lleva las telas (*Números* 7:7-8).
 
 ## Ver también
 

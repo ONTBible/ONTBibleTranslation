@@ -7,13 +7,13 @@
 - *u*: como en «luna».
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Bunnī* / בֻּנִּי) viene quizá del verbo *bānāh*, construir.
 
 ## Un día de duelo
 
-Es el día veinticuatro del séptimo mes. La gente llega en ayunas, vestida de tela de saco, con tierra encima: son las señales del duelo (*Nehemías* 9:1). Bunnī es uno de los ocho Ləwiyyim que suben a los escalones y claman a **YHWH** delante de todos. Es el quinto, entre [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]] y [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] (*Nehemías* 9:4).
+Es el día veinticuatro del séptimo mes. La gente llega en ayunas, vestida de tela de saco, con tierra encima: son las señales del duelo (*Nehemías* 9:1). Bunnī es uno de los ocho [[Lewi|Ləwiyyim]] que suben a los escalones y claman a **YHWH** delante de todos. Es el quinto, entre [[Shevanyah-Lewi-sur-les-marches|Shəvanyāh]] y [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]] (*Nehemías* 9:4).
 
 Con los dos [[Bani-qui-explique-la-torah|Bānī]] del mismo versículo, son tres nombres casi iguales de un total de ocho.
 

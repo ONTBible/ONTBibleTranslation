@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Řadday* / רַדַּי). We do not know what this name means.
 
 ## The fifth brother
 
-When war breaks out against the Pəlishtīm, the three eldest sons of [[Yishai|Yishay]] go off to the army. The youngest, [[Dawid|Dāwid]], looks after the sheep (*1 Samuel* 17:13-15). Of the brothers in the middle, the story does not speak.
+When war breaks out against the [[Pelishtim|Pəlishtīm]], the three eldest sons of [[Yishai|Yishay]] go off to the army. The youngest, [[Dawid|Dāwid]], looks after the sheep (*1 Samuel* 17:13-15). Of the brothers in the middle, the story does not speak.
 
 Řadday is one of them. We know his name from the list of the family, where he is “*the fifth*” (*1 Chronicles* 2:14). No other man has this name in the Bible.
 

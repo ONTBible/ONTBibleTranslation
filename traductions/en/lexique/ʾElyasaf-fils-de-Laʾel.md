@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāsāf* / אֶלְיָסָף). The name means “**ʾÉl** has added”.
 
 ## The cloths of the tent
 
-ʾÈlyāsāf is at the head of the families of [[Gereshon|Géřəshōn]], in the tribe of Léwī (*Numbers* 3:24). They camp on the west, behind the tent of **YHWH**.
+ʾÈlyāsāf is at the head of the families of [[Gereshon|Géřəshōn]], in the tribe of [[Lewi|Léwī]] (*Numbers* 3:24). They camp on the west, behind the tent of **YHWH**.
 
 They are in charge of everything that is cloth and leather: the tent cloths, the coverings, the curtain of the entrance, the hangings of the courtyard and their ropes (*Numbers* 3:25-26). At each departure, everything has to be folded. To carry this load, they are given two wagons and four oxen (*Numbers* 7:7).
 

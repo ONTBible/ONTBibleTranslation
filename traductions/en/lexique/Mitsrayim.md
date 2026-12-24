@@ -8,17 +8,17 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Mitsřayim* / מִצְרַיִם) ends in *-ayim*, like the words for things that come in pairs, the hands or the eyes. So people have often read in it ==the two lands==, the Upper and the Lower valley of the river. The Egyptians themselves said “the Two Lands”.
+(*Mitsřayim* / מִצְרַיִם) ends in *-ayim*, like the words for things that come in pairs, the hands or the eyes. So people have often read in it ==the two lands==, the Upper and the Lower valley of the river. The Mitsřīm themselves said “the Two Lands”.
 
 But this is not certain. Other scholars see in it ==only a place-name ending==. The neighbors, for their part, said the word without this ending: *Muṣur* or *Miṣir* in Assyria, and *Miṣr* still today in Arabic. What the root means, we do not know.
 
-The Egyptians themselves called their land *Kemet*, ==the black earth==, the earth that the Nile leaves behind as it withdraws.
+The Mitsřīm themselves called their land *Kemet*, ==the black earth==, the earth that the Nile leaves behind as it withdraws.
 
 ## The son of Ḥām
 
-The table of the nations makes Mitsřayim a son of [[Ḥām]], with [[Koush|Kūsh]] and [[Kenaʿan|Kənaʿan]] as brothers (Genesis 10:6). The psalms remember it. To say that [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] came to settle there, one of them sings that he stayed “*in the land of* Ḥām” (Psalms 105:23).
+The table of the nations makes Mitsřayim a son of [[Ḥām]], with [[Koush|Kūsh]] and [[Kenaʿan|Kənaʿan]] as brothers (Genesis 10:6). The psalms remember it. To say that [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] came to settle there, one of them sings that he stayed “*in the land of* [[Ḥam|Ḥām]]” (Psalms 105:23).
 
 ## The land you go down to
 
@@ -28,7 +28,7 @@ People do not go to Mitsřayim, they ==go down== to it. The verb is *yāřad*, t
 
 ## The same verb, on both sides
 
-[[Sarai|Sāřay]] ==mistreats== Hāgāř the Mitsřīth, and Hāgāř runs away (Genesis 16:6). The verb is **ʿānāh**, to bend someone down.
+[[Sarai|Sāřay]] ==mistreats== [[Hagar|Hāgāř]] the Mitsřīth, and [[Hagar|Hāgāř]] runs away (Genesis 16:6). The verb is **ʿānāh**, to bend someone down.
 
 One chapter earlier, it is announced that the descendants of [[ʾAvřām]] will be strangers in a land that is not theirs, and that they will be ==bent down== there for four hundred years (Genesis 15:13). When Exodus tells of the forced labor in Mitsřayim, it is this verb again (Exodus 1:11). ==What was done to the Mitsřīth will be done by Mitsřayim.==
 

@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈldāʿāh* / אֶלְדָּעָה). The name may mean “**ʾÉl** has called”. **ʾÉl** is a name of God.
 
 ## The last name on the list
 
-The family of [[Qeturah|Qətūřāh]] fits into three verses. ʾÈldāʿāh, fifth son of [[Midyan|Midyān]], is named last in it. Right after him, the list closes: “*All these are the sons of Qətūřāh*” (*Genesis* 25:4).
+The family of [[Qeturah|Qətūřāh]] fits into three verses. ʾÈldāʿāh, fifth son of [[Midyan|Midyān]], is named last in it. Right after him, the list closes: “*All these are the sons of [[Qeturah|Qətūřāh]]*” (*Genesis* 25:4).
 
 So the word “sons” here counts the grandsons with the sons. ʾÈldāʿāh appears again in the same place in *1 Chronicles* 1:33.
 

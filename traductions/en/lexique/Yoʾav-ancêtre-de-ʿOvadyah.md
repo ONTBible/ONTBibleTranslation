@@ -7,15 +7,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāv* / יוֹאָב) means “**YHWH** is father”. *Yō* is a short form of **YHWH**.
 
 ## A family counted separately
 
-Yōʾāv is the ancestor who gives his name to a family. Two hundred and eighteen of its men come back from Bāvèl with ʿÈzřāʾ, led by [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Ezra* 8:9). It is the second largest group of the journey.
+Yōʾāv is the ancestor who gives his name to a family. Two hundred and eighteen of its men come back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], led by [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] (*Ezra* 8:9). It is the second largest group of the journey.
 
-At the first return, a [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] family was counted with a larger one, that of Paḥath Mōʾāv (*Ezra* 2:6). It is probably the same. This time, it has its own line.
+At the first return, a [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]] family was counted with a larger one, that of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] (*Ezra* 2:6). It is probably the same. This time, it has its own line.
 
 ## The same name
 

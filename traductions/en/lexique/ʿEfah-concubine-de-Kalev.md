@@ -7,21 +7,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿÉfāh* / עֵיפָה). The name means “darkness”.
 
 ## Three sons who are named
 
-A concubine is a woman joined to a man with a lower rank than the wife. ʿÉfāh is the concubine of [[Kalev-fils-de-Ḥetsron|Kālév]]. She “*gave birth to Ḥāřān, Mōtsāʾ and Gāzéz*” (*1 Chronicles* 2:46).
+A concubine is a woman joined to a man with a lower rank than the wife. ʿÉfāh is the concubine of [[Kalev-fils-de-Ḥetsron|Kālév]]. She “*gave birth to [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] and [[Gazez-fils-de-Kalev|Gāzéz]]*” (*1 Chronicles* 2:46).
 
-The next verse gives another series of six names. One of them is again [[ʿEfah-fils-de-Yohday|ʿÉfāh]], but this is a son, the son of Yohday. So the name was used for a woman and for a man, one line apart.
+The next verse gives another series of six names. One of them is again [[ʿEfah-fils-de-Yohday|ʿÉfāh]], but this is a son, the son of [[Yohday]]. So the name was used for a woman and for a man, one line apart.
 
 ## See also
 
 **ʾīsh**: [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Children: [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] and [[Gazez-fils-de-Kalev|Gāzéz]].
+Children: [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]] and [[Gazez-fils-de-Kalev|Gāzéz]].
 
 ## The same name
 

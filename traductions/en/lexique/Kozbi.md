@@ -4,15 +4,15 @@
 
 *kohz-BEE* — the stress is on *BEE*.
 
-## The shém
+## The **Shém**
 
 (*Kozbī* / כָּזְבִּי). The name resembles the verb *kāzav*, to lie. We do not know whether it really comes from there.
 
 ## The daughter of a leader
 
-Kozbī is a woman of Midyān. Her father, [[Tsur-pere-de-Kozbi|Tsūř]], is the leader of several clans there. [[Zimri-fils-de-Saluʾ|Zimřī]], a leader of Yisřāʾél, brings her into the camp, and they die together, pierced by one thrust of a spear (*Numbers* 25:8; 25:15).
+Kozbī is a woman of [[Midyan|Midyān]]. Her father, [[Tsur-pere-de-Kozbi|Tsūř]], is the leader of several clans there. [[Zimri-fils-de-Saluʾ|Zimřī]], a leader of [[Yisraʾel|Yisřāʾél]], brings her into the camp, and they die together, pierced by one thrust of a spear (*Numbers* 25:8; 25:15).
 
-The story does not report any word of hers. But her name comes back right afterward: **YHWH** orders war against Midyān, because of what happened at Pəʿōř and “*because of Kozbī*” (*Numbers* 25:18).
+The story does not report any word of hers. But her name comes back right afterward: **YHWH** orders war against [[Midyan|Midyān]], because of what happened at [[Peʿor|Pəʿōř]] and “*because of Kozbī*” (*Numbers* 25:18).
 
 ## See also
 

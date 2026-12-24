@@ -7,7 +7,7 @@
 - *be*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bənāyāh* / בְּנָיָה) significa «Yāh ha construido». Yāh es una forma corta de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 La lista de los hombres casados con extranjeras cuenta cuatro Bənāyāh, en cuatro familias. Este es el primero. Es de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], una de las más grandes, y viene en ella en séptimo y último lugar, después de [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]] (*Esdras* 10:25).
 
-El [[Benayah-de-la-famille-de-Paḥat-Moʾav|siguiente]] es de la familia de Paḥath Mōʾāv. El nombre se daba mucho en aquellos años en que se reconstruía. El texto no establece la relación.
+El [[Benayah-de-la-famille-de-Paḥat-Moʾav|siguiente]] es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. El nombre se daba mucho en aquellos años en que se reconstruía. El texto no establece la relación.
 
 ## El mismo nombre
 

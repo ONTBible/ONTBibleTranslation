@@ -1,0 +1,54 @@
+# Řām，Ḥètsřōn 的儿子
+
+## 读音
+
+*ŘAM*——只有一个音节。
+
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+- *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
+
+## **Shém**（名字）
+
+（*Řām* / רָם）。这个名字的意思是“被举起的”“高的”。
+
+## 十个名字里的第三个
+
+*路得记*的末尾是一份父子相承的名单。它从 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] 的儿子 [[Perets-fils-de-Yehudah|Pèřèts]] 开始，经过十个名字，到了 [[Dawid|Dāwid]]。Řām 是第三个：“[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] *生 Řām，Řām 生 [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]*”（*路得记* 4:19）。
+
+他自己没有故事，他的后代却有。他的孙子 [[Naḥshon|Naḥshōn]] 是 [[Yehudah|Yəhūdāh]] 子孙的首领（*历代志上* 2:10）。同一份名单再往下，是 [[Rut|Řūth]] 的丈夫 [[Boʿaz]]。
+
+## 在两兄弟之间
+
+*历代志上* 2:9 给 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] 三个儿子：[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]、Řām 和 [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]。所以 Řām 不是长子。[[Dawid|Dāwid]] 的家族却是从他传下来的，这卷书也先讲他的后代。长子 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] 也有一个儿子，给他起名叫 [[Ram-fils-de-Yeraḥmeʾel|Řām]]（*历代志上* 2:25）。叔叔和侄子同名。
+
+## 一直到 Yéshūaʿ
+
+*马太福音* 1:3-4 用这份名单介绍 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的家族。*路加福音* 3:33 也用了，只是从儿子往父亲倒着数。希腊文里，这个名字在*马太福音*中成了 Aram。在*路加福音*中，各种希腊文版本的写法不完全相同。
+
+## 另见
+
+家人：父亲 [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]。
+
+兄弟：[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]、[[Kalev-fils-de-Ḥetsron|Kālév]]、[[Seguv-fils-de-Ḥetsron|Səgūv]] 和 [[ʾAshḥur|ʾAshḥūř]]。
+
+儿子：[[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]。
+
+## 同名的人
+
+另有两个人也叫这个名字。
+
+- [[Ram-de-la-famille-d-ʾElihuʾ|ʾĔlīhūʾ 家族的 Řām]]
+- [[Ram-fils-de-Yeraḥmeʾel|Řām，Yəřaḥməʾél 的儿子]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现四次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 רָם 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 7410。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · רָם
+
+叫这个名字的不止一个人；编号 7410 是他们共用的。

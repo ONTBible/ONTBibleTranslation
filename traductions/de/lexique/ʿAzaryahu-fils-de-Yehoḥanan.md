@@ -1,0 +1,47 @@
+# ʿĂzařyāhū, Sohn von Yəhōḥānān
+
+## Aussprache
+
+*ʿa-sař-JA-hu* — betont wird *JA*.
+
+- *ʿ*: Die Kehle wird an derselben Stelle eng wie beim Anhauchen einer Fensterscheibe, und die Stimme klingt trotzdem durch. Der Laut ist voll, ein wenig gepresst.
+- *ř*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen. Nie das übliche deutsche *r*, das im Rachen entsteht.
+- *h*: ein richtiger Hauch, wie in „Haus“.
+- *u*: wie in „gut“.
+
+## Der **Shém**
+
+(*ʿĂzařyāhū* / עֲזַרְיָהוּ) bedeutet „**YHWH** hat geholfen“.
+
+## Er hält seine eigenen Soldaten auf
+
+ʿĂzařyāhū ist ein Oberhaupt des Stammes [[ʾEfrayim|ʾÈfřayim]]. Sein Lager hat gerade den Krieg gegen [[Yehudah|Yəhūdāh]] gewonnen. Das Heer will seine Gefangenen nach [[Shomron|Shoməřōn]] hineinführen, um sie zu Sklaven zu machen. Der **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] hat gerade gesagt, dass das eine Schuld ist. ʿĂzařyāhū wird als Erster der vier Männer genannt, die sich nun den Siegern entgegenstellen (*2. Chronik* 28:12). Sie sagen: „*Groß ist unsere Schuld*“ (*2. Chronik* 28:13). Die Gefangenen werden zurückgegeben.
+
+## Siehe auch
+
+Das Haus: [[Yehoḥanan-pere-de-ʿAzaryahu|Yəhōḥānān]], der Vater.
+
+## Derselbe Name
+
+Acht weitere Personen tragen ihn.
+
+- [[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū, Sohn von Nāthān]]
+- [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū, Sohn von Yəhallèlʾél]]
+- [[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū, Sohn von Yəřoḥām]]
+- [[ʿAzaryahu-fils-de-ʿOded|ʿĂzařyāhū, Sohn von ʿŌdéd]]
+- [[ʿAzaryahu-fils-de-ʿOved|ʿĂzařyāhū, Sohn von ʿŌvéd]]
+- [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū, oberster kohén unter ʿUzziyyāhū]]
+- [[ʿAzaryahu-kohen-en-chef-sous-Ḥizqiyyahu|ʿĂzařyāhū, oberster kohén unter Ḥizqiyyāhū]]
+- [[ʿAzaryahu-pere-de-Yoʾel|ʿĂzařyāhū, Vater von Yōʾél]]
+
+## Woher wir das wissen
+
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort einmal.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עֲזַרְיָהוּ.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · עֲזַרְיָהוּ
+
+Mehrere Personen tragen diesen Namen; die Nummer 5838 gehört ihnen allen.

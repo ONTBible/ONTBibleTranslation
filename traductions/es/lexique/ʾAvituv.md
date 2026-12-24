@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾĂvītūv* / אֲבִיטוּב). El nombre significa «mi padre es bondad».
 

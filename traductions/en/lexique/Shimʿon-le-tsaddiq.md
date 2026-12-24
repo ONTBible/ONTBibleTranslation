@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-It is ==the same **shém**== as that of the son of [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), from *shāmaʿ*, to hear: ==**YHWH** has heard==. This is the explanation that Léʾāh gives of it at the birth of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]] (*Genesis* 29:33).
+It is ==the same **shém**== as that of the son of [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), from *shāmaʿ*, to hear: ==**YHWH** has heard==. This is the explanation that [[Leʾah|Léʾāh]] gives of it at the birth of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]] (*Genesis* 29:33).
 
-The memory of Yisřāʾél sets him apart by what he was: *Shimʿōn ha-tsaddīq*, the one who is **tsaddīq** — fitted to the order. Not “the Just” in the sense of a virtue that one cultivates: a man who held his place in the order.
+The memory of [[Yisraʾel|Yisřāʾél]] sets him apart by what he was: *Shimʿōn ha-tsaddīq*, the one who is **tsaddīq** — fitted to the order. Not “the Just” in the sense of a virtue that one cultivates: a man who held his place in the order.
 
 ## The kohén gādōl who is remembered
 
-The *Mishnah* almost begins with him the chain of those who handed down the Torah. He was, it says, ==one of the last of the Great Assembly==, and it credits him with a single sentence: the world stands on three things — ==the Torah, the service of the Temple, and acts of **ḥèsèd**== (*Avot* 1:2). After him, the chain passes to *Antigonos* of Sokho (*Avot* 1:3).
+The *Mishnah* almost begins with him the chain of those who handed down the *tōřāh*. He was, it says, ==one of the last of the Great Assembly==, and it credits him with a single sentence: the world stands on three things — ==the *tōřāh*, the service of the Temple, and acts of **ḥèsèd**== (*Avot* 1:2). After him, the chain passes to *Antigonos* of Sokho (*Avot* 1:3).
 
 The Talmud keeps a sign of his service: during the forty years when he was **kohén gādōl**, on the day of atonement, the lot that marks out the goat “for **YHWH**” always came up in his right hand (*Yoma* 39a). After him, says the Talmud, it came up sometimes on the right, sometimes on the left.
 
@@ -29,7 +29,7 @@ Two men named Shimʿōn, each the son of a Ḥonyo, were **kohén gādōl** abou
 
 ## See also
 
-The same **shém**, borne by others: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]], the first; [[Kéfāʾ]]; [[Shimʿon-le-magicien|Shimʿōn, the magician]]; [[Shimʿon-appelé-Niger]].
+The same **shém**, borne by others: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]], the first; [[Kéfāʾ]]; [[Shimʿon-le-magicien|Shimʿōn, the magician]]; [[Shimʿon-appelé-Niger|Shimʿōn, called Niger]].
 
 **tsaddīq**, for the name that memory gives him; **ḥèsèd**, for his sentence; **kohén**, for his office.
 

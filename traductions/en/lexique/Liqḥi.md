@@ -7,13 +7,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Liqḥī* / לִקְחִי). The name resembles the verb *lāqaḥ*, “to take”. Its meaning is not certain.
 
 ## On a line of four names
 
-Liqḥī is the third son of [[Shemidaʿ|Shəmīdāʿ]]. He comes after [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]] and before ʾĂnīʿām (*1 Chronicles* 7:19). They are of the tribe of Mənashshèh, descended from Yōséf's eldest son. No number, no town, no child goes with their names.
+Liqḥī is the third son of [[Shemidaʿ|Shəmīdāʿ]]. He comes after [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]] and before [[ʾAniʿam|ʾĂnīʿām]] (*1 Chronicles* 7:19). They are of the tribe of [[Menashsheh|Mənashshèh]], descended from [[Yosef-fils-de-Yaʿaqov|Yōséf]]'s eldest son. No number, no town, no child goes with their names.
 
 ## See also
 

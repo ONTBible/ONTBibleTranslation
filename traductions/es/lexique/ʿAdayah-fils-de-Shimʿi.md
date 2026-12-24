@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה). El nombre significa «Yāh se ha adornado», como quien se pone una joya. *Yāh* es una forma corta de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 [[Shimʿi-pere-de-Yaqim|Shimʿī]] tiene nueve hijos. Los tres últimos están en el mismo versículo: ʿĂdāyāh, [[Beraʾyah|Bəřāʾyāh]] y [[Shimrat|Shimřāth]] (*1 Crónicas* 8:21). Dos de estos tres nombres terminan en *Yāh*.
 
-[[ʿAdayah-pere-de-Yedidah|Otro ʿĂdāyāh]] es el abuelo de un rey de Yəhūdāh, Yoʾshiyyāhū. Vivía en una ciudad pequeña, Botsqath (*2 Reyes* 22:1).
+[[ʿAdayah-pere-de-Yedidah|Otro ʿĂdāyāh]] es el abuelo de un rey de [[Yehudah|Yəhūdāh]], [[Yoʾshiyyahu|Yoʾshiyyāhū]]. Vivía en una ciudad pequeña, [[Botsqat|Botsqath]] (*2 Reyes* 22:1).
 
 ## Ver también
 

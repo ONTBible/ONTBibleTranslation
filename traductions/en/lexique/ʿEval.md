@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʿÉvāl* / עֵיבָל). We do not know what this name means.
 
@@ -15,7 +15,7 @@
 
 ʿÉvāl is the third of the five sons of [[Shoval-fils-de-Seʿir|Shōvāl]] (*Genesis* 36:23). He lives among the Ḥořī, in the mountains of Séʿīř.
 
-Another mountain, far from there, is also called ʿÉvāl. It stands in the center of Kənaʿan. Yəhōshuaʿ will build an altar for **YHWH** there (*Joshua* 8:30). No text links this man to the mountain. *1 Chronicles* 1:40 gives his name again, in the same place among his brothers.
+Another mountain, far from there, is also called ʿÉvāl. It stands in the center of Kənaʿan. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] will build an altar for **YHWH** there (*Joshua* 8:30). No text links this man to the mountain. *1 Chronicles* 1:40 gives his name again, in the same place among his brothers.
 
 ## See also
 

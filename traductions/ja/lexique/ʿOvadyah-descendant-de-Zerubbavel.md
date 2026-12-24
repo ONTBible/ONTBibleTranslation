@@ -1,0 +1,48 @@
+# ʿOvadyāh、Zəřubbāvèlの子孫
+
+## 発音
+
+*ʿo-vad-YA* — *YA*を強く発音します。
+
+- *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
+- *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*ʿOvadyāh* / עֹבַדְיָה)。この名は「Yāhに仕える者」という意味です。*Yāh*は**YHWH**の短い形です。
+
+## 物語ではなく、家
+
+聖書には、この名の人が十二人ほどいます。その一人は**nāvīʾ**で、小さな書*オバデヤ書*が彼の名を持っています。こちらのʿOvadyāhは、[[Bavel|Bāvèl]]から帰ったあとの、[[Dawid|Dāwid]]の家の人です。節は、彼のことを直接に語りさえしません。「*ʿOvadyāhの子ら*」と言うだけで、その名も挙げません（*歴代誌上* 3:21）。彼は[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]の枝にいます。その息子なのか、もっと遠い身内なのかは分かりません。
+
+## あわせて読む
+
+家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]。
+
+兄弟：[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]、[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]、[[ʾArnan|ʾAřnān]]、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]。
+
+## 同じ名の人
+
+ほかに8人がこの名を持っています。
+
+- [[ʿOvadyah-chef-sous-Yehoshafat|ʿOvadyāh、Yəhōshāfātの時代の長]]
+- [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh、Gādの長たちの二番目]]
+- [[ʿOvadyah-fils-d-ʾAtsel|ʿOvadyāh、ʾĀtsélの息子]]
+- [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh、Shəmaʿyāhの息子]]
+- [[ʿOvadyah-fils-de-Yizraḥyah|ʿOvadyāh、Yizřaḥyāhの息子]]
+- [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh、Yəḥīʾélの息子]]
+- [[ʿOvadyah-kohen-qui-scelle-l-engagement|ʿOvadyāh、誓約に印を押したkohén]]
+- [[ʿOvadyah|ʿOvadyāh、nāvīʾ]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עֹבַדְיָהの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · עֹבַדְיָה
+
+この名を持つ人は何人もいます。5662番は、その全員に共通の番号です。

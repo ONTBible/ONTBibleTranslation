@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʾĪthīʾél* / אִיתִיאֵל). It is not certain what this name means. It ends with **ʾÉl**, God.
 
 ## Called twice
 
-[[ʾAgur|ʾĀgūř]] speaks in *Proverbs*. He addresses “*ʾĪthīʾél, ʾĪthīʾél and ʾUkhāl*” (*Proverbs* 30:1). The first name is said twice. People think of a son or a pupil.
+[[ʾAgur|ʾĀgūř]] speaks in *Proverbs*. He addresses “*ʾĪthīʾél, ʾĪthīʾél and [[ʾUkhal|ʾUkhāl]]*” (*Proverbs* 30:1). The first name is said twice. People think of a son or a pupil.
 
 What he hears is surprising from a teacher: “*I am too stupid for a man*”, and I have not learned wisdom (*Proverbs* 30:2-3). But some people divide the letters differently and no longer read a name. It would be a complaint, “I am tired, O God”. The verse is obscure.
 

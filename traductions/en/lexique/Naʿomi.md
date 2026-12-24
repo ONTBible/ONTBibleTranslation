@@ -6,7 +6,7 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Noʿŏmī* / נָעֳמִי) — from *noʿam* (*noʿam* / נֹעַם), ==what is sweet, pleasant to live with==. *Noʿŏmī*: ==my sweetness==, or ==my pleasantness==. The ending *-ī* may be the one that says “my”. The same root gives the **shém** of [[Naʿămāh]], and the adjective in *Psalms* 133:1, when it says that it is good and sweet to live together.
 
@@ -14,7 +14,7 @@
 
 The story follows her from the first chapter to the last.
 
-In the time when the **shofətīm** judged (*Ruth* 1:1), famine drives her house from [[Beit-Leḥem|Béth Lèḥèm]] to the fields of [[Mōʾāv]]. There [[ʾĔlīmèlèkh]], her **ʾīsh**, dies. Her two sons marry Mōʾăviyyōth, and die in turn. She is left ==without an **ʾīsh** and without sons==, with two foreign daughters-in-law.
+In the time when the **shofətīm** judged (*Ruth* 1:1), famine drives her house from [[Beit-Leḥem|Béth Lèḥèm]] to the fields of [[Mōʾāv]]. There [[ʾĔlīmèlèkh]], her **ʾīsh**, dies. Her two sons marry [[Moʾav|Mōʾăviyyōth]], and die in turn. She is left ==without an **ʾīsh** and without sons==, with two foreign daughters-in-law.
 
 She goes home. [[Rut|Řūth]] clings to her and does not leave her.
 

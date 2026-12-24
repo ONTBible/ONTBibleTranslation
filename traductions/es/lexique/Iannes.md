@@ -6,15 +6,15 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Iannēs* / Ἰαννῆς). No se sabe qué significa este nombre.
 
 ## El bastón tragado
 
-«*Iannēs e Iambrēs se opusieron a Moshèh*» (*2 Timoteo* 3:8). La carta no explica quiénes son: Timotheos conocía la historia. Son los magos de Pařʿoh. El *Éxodo* los hace actuar sin nombrarlos; sus nombres circulaban en otros relatos.
+«*Iannēs e [[Iambres|Iambrēs]] se opusieron a [[Mosheh|Moshèh]]*» (*2 Timoteo* 3:8). La carta no explica quiénes son: [[Timoteos|Timotheos]] conocía la historia. Son los magos de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]. El *Éxodo* los hace actuar sin nombrarlos; sus nombres circulaban en otros relatos.
 
-El bastón de ʾAhăřon, hermano de [[Mosheh|Moshèh]], se convierte en serpiente. Ellos también arrojan sus bastones, que cambian del mismo modo. ==Pero el de ʾAhăřon se traga los suyos== (*Éxodo* 7:12). La carta compara con ellos a unos hombres que combaten la verdad: eso se verá, como pasó con [[Iambres|Iambrēs]] y con él.
+El bastón de [[ʾAharon|ʾAhăřon]], hermano de [[Mosheh|Moshèh]], se convierte en serpiente. Ellos también arrojan sus bastones, que cambian del mismo modo. ==Pero el de [[ʾAharon|ʾAhăřon]] se traga los suyos== (*Éxodo* 7:12). La carta compara con ellos a unos hombres que combaten la verdad: eso se verá, como pasó con [[Iambres|Iambrēs]] y con él.
 
 ## Cómo lo sabemos
 

@@ -8,23 +8,23 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה) significa «**YHWH** ha ayudado». Yāh, al final, es una forma corta de **YHWH**.
 
 ## Uno de los doce nombres al comienzo de la lista
 
-Nəḥèmyāh, el gobernador, encuentra una vieja lista. Es la de las familias que subieron primero de Bāvèl. Empieza por doce hombres, con [[Zerubbavel|Zəřubbāvèl]] en primer lugar. ʿĂzařyāh es el cuarto (*Nehemías* 7:7).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el gobernador, encuentra una vieja lista. Es la de las familias que subieron primero de [[Bavel|Bāvèl]]. Empieza por doce hombres, con [[Zerubbavel|Zəřubbāvèl]] en primer lugar. ʿĂzařyāh es el cuarto (*Nehemías* 7:7).
 
 El libro de *Esdras* da la misma lista. Pero en el lugar de este nombre escribe [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] (*Esdras* 2:2). El texto no explica la diferencia.
 
 ## Un sello, y luego una marcha sobre la muralla
 
-El nombre vuelve dos veces en tiempos de Nəḥèmyāh. Un ʿĂzařyāh, **kohén**, pone su sello en el compromiso escrito del pueblo. Se lo nombra entre Səřāyāh y [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Nehemías* 10:3 (10:2)).
+El nombre vuelve dos veces en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. Un ʿĂzařyāh, **kohén**, pone su sello en el compromiso escrito del pueblo. Se lo nombra entre [[Serayah-revenu-avec-Zerubbavel|Səřāyāh]] y [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]] (*Nehemías* 10:3 (10:2)).
 
 Un ʿĂzařyāh marcha también en la fiesta de la muralla terminada. Dos grandes coros se reparten la vuelta a la ciudad, sobre el muro mismo. Él está en el primero, con [[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]] y [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] (*Nehemías* 12:33).
 
-¿Es siempre el mismo hombre? No es seguro. Entre el primer regreso y Nəḥèmyāh pasaron largos años. El nombre es quizá el de una familia, llevado de abuelo a nieto.
+¿Es siempre el mismo hombre? No es seguro. Entre el primer regreso y [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] pasaron largos años. El nombre es quizá el de una familia, llevado de abuelo a nieto.
 
 ## El mismo nombre
 

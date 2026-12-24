@@ -7,13 +7,13 @@
 - *h*: a real breath, as in “house”.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Hidday* / הִדַּי). We do not know for certain what this name means.
 
 ## From the ravines of Gāʿash
 
-Hidday serves in the Thirty, Dāwid's elite troop. The list says where he comes from: “*from the ravines of Gāʿash*” (*2 Samuel* 23:30). These are gullies where water runs after rain. Gāʿash is a mountain of ʾÈfřayim. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is buried very near it (*Joshua* 24:30).
+Hidday serves in the Thirty, [[Dawid|Dāwid]]'s elite troop. The list says where he comes from: “*from the ravines of [[Gaʿash|Gāʿash]]*” (*2 Samuel* 23:30). These are gullies where water runs after rain. [[Gaʿash|Gāʿash]] is a mountain of [[ʾEfrayim|ʾÈfřayim]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is buried very near it (*Joshua* 24:30).
 
 The other list writes *Ḥūřay* instead of Hidday (*1 Chronicles* 11:32). The place is the same. In Hebrew, the two names look alike, and one may have been copied wrongly.
 

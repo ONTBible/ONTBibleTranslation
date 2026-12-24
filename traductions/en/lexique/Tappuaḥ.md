@@ -9,7 +9,7 @@
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tappuaḥ* / תַּפֻּחַ). The name means “apple”, or “apple tree”. It is the tree of which a woman says, in the *Song of Songs*, that its fruit is sweet to her taste (*Song of Songs* 2:3).
 
@@ -17,7 +17,7 @@
 
 Tappūaḥ is the second son of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chronicles* 2:43).
 
-The city of Ḥèvřōn had as its neighbor a village called Béth Tappūaḥ, “house of the apple”. The two are in the same group of towns (*Joshua* 15:53-54). So there is a good chance that the son and the village are linked. The list would then be telling, in family words, that a village depends on a city.
+The city of [[Ḥevron|Ḥèvřōn]] had as its neighbor a village called [[Bet-Tappuaḥ|Béth Tappūaḥ]], “house of the apple”. The two are in the same group of towns (*Joshua* 15:53-54). So there is a good chance that the son and the village are linked. The list would then be telling, in family words, that a village depends on a city.
 
 ## See also
 

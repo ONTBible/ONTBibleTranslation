@@ -8,15 +8,15 @@
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Tsiyyōn* / צִיּוֹן), que el español llama Sion. El sentido del nombre es ==incierto==, y la ONT no decide. Se lo relaciona con *tsiyyāh* (צִיָּה), la tierra seca; o con *tsiyyūn* (צִיּוּן), ==la señal levantada en un camino== (*Jeremías* 31:21); o con una raíz que diría la fortaleza. Ninguna lectura se impone.
 
 ## Lo que el texto hace con él
 
-Al comienzo es ==una fortaleza y nada más==. *2 Samuel* 5:7 — «[[Dāwid]] *tomó la* mətsūdāh *de Tsiyyōn, que es la ciudad de Dāwid*». Un espolón de roca, al mediodía de la altura donde se alzará el Bayith, en manos de los [[Yevousi|Yəvūsī]] hasta ese día.
+Al comienzo es ==una fortaleza y nada más==. *2 Samuel* 5:7 — «[[Dāwid]] *tomó la* mətsūdāh *de Tsiyyōn, que es la ciudad de [[Dawid|Dāwid]]*». Un espolón de roca, al mediodía de la altura donde se alzará el Bayith, en manos de los [[Yevousi|Yəvūsī]] hasta ese día.
 
-Cuando se construye el Bayith, el nombre todavía no llega hasta él: hacen ==subir== el arca «*de la ciudad de Dāwid, que es Tsiyyōn*» (*1 Reyes* 8:1).
+Cuando se construye el Bayith, el nombre todavía no llega hasta él: hacen ==subir== el arca de **YHWH** «*de la ciudad de [[Dawid|Dāwid]], que es Tsiyyōn*» (*1 Reyes* 8:1).
 
 Luego el nombre ==sube y se ensancha==. Pasa del espolón a la colina del Bayith, luego a la ciudad entera, luego a sus habitantes: *bath Tsiyyōn*, ==la hija de Tsiyyōn==, es la ciudad cuando se le habla como a alguien.
 
@@ -26,13 +26,13 @@ El texto dice por qué cuenta este lugar: «**YHWH** *ha elegido Tsiyyōn, la ha
 
 *Salmos* 48:3 (48:2) llama a Tsiyyōn *yařkəthé tsāfōn*, «*los confines del septentrión*». Pero Tsiyyōn no está en los confines del septentrión: es una colina de [[Yehudah|Yəhūdāh]].
 
-En Ugarit, en la costa de Siria, *Tsāfōn* es el nombre de una montaña. Es allí donde tiene su sede [[Baʿal]]. *Isaías* 14:13 conoce ese sentido: un **mèlèkh** que quiere sentarse más alto que las estrellas nombra allí la montaña de la asamblea, «*en los confines del* tsāfōn». Son las palabras del salmo.
+En Ugarit, en la costa de Siria, [[Tsafon|Tsāfōn]] es el nombre de una montaña. Es allí donde tiene su sede [[Baʿal]]. *Isaías* 14:13 conoce ese sentido: un **mèlèkh** que quiere sentarse más alto que las estrellas nombra allí la montaña de la asamblea, «*en los confines del* tsāfōn». Son las palabras del salmo.
 
 El salmo toma, pues, ==el nombre de la montaña del dios vecino==, y se lo da al lugar donde tiene su sede **YHWH**. No lo comenta.
 
 ### El nombre que se canta lejos de ella
 
-El nombre no está ==ni una sola vez en la Torá==. Vive en los salmos, en los **nəvīʾīm** — cuarenta y seis veces en [[Yeshaʿyahu|Yəshaʿyāhū]] — y en las *Lamentaciones*, donde vuelve quince veces sobre una ciudad en ruinas.
+El nombre no está ==ni una sola vez en la *Tōřāh*==. Vive en los salmos, en los **nəvīʾīm** — cuarenta y seis veces en [[Yeshaʿyahu|Yəshaʿyāhū]] — y en las *Lamentaciones*, donde vuelve quince veces sobre una ciudad en ruinas.
 
 Y sobrevive al exilio como un canto que uno se niega a cantar: «*a orillas de los ríos de* [[Bāvèl]]… *llorábamos al acordarnos de Tsiyyōn*». Los vencedores piden: «*cántennos uno de los cantos de Tsiyyōn*» (*Salmos* 137:1-3).
 
@@ -46,7 +46,7 @@ El que la toma: [[Dāwid]]. Los que la tenían: los [[Yevousi|Yəvūsī]].
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre está escrito allí 153 veces, 46 de ellas en *Isaías*, 38 en los *Salmos* y 15 en las *Lamentaciones*, y nunca en la Torá.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre está escrito allí 153 veces, 46 de ellas en *Isaías*, 38 en los *Salmos* y 15 en las *Lamentaciones*, y nunca en la *Tōřāh*.
 - [«Zion», *New Catholic Encyclopedia*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zion): la fortaleza de los Yəvūsī, luego el nombre extendido a la colina, a la ciudad y al Bayith; el sentido sigue siendo incierto.
 - [Mark S. Smith, «Ancient Syria and the Bible»](https://eupt.uni-goettingen.de/assets/images-content/Smith_Ancient-Syria-and-the-Bible_Handout.pdf), universidad de Gotinga, páginas 2 y 3: la montaña *Tsāfōn* de Ugarit, *Salmos* 48:3 y *Isaías* 14:13.
 - [«Baal», *Encyclopedia of Religion*](https://www.encyclopedia.com/philosophy-and-religion/ancient-religions/ancient-religion/baal): la morada de Baʿal en el monte Tsāfōn, hoy el Djebel el-Aqra.

@@ -8,13 +8,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן) means “**ʾÉl** has given”. **ʾÉl** is a name of God.
 
 ## A man who understands
 
-To persuade Ləwiyyim to leave their homes, ʿÈzřāʾ does not send only leaders. He adds two *məvīnīm*: men who understand and know how to make others understand. The first is [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv]], the second is this ʾÈlnāthān (*Ezra* 8:16).
+To persuade [[Lewi|Ləwiyyim]] to leave their homes, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] does not send only leaders. He adds two *məvīnīm*: men who understand and know how to make others understand. The first is [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv]], the second is this ʾÈlnāthān (*Ezra* 8:16).
 
 He is the third of the name in the list, and the last of the eleven who are sent. The two others, [[ʾElnatan-premier-envoye-de-ce-nom|the first]] and [[ʾElnatan-deuxieme-envoye-de-ce-nom|the second]], are placed among the leaders.
 

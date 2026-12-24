@@ -6,60 +6,68 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
+Suena casi como nuestro «él». Es pura casualidad: no tiene nada que ver con el pronombre ni con el artículo.
+
 ## La palabra que todo el mundo decía
 
-Vas de Ugarit, en la costa de Siria, hasta Babilonia. Las lenguas cambian, la palabra sigue siendo casi la misma: *ʾil* en Ugarit, *ilu* en Babilonia, *ʾél* (*ʾÉl* / אֵל) en hebreo. ==Significa «dios».== En Babilonia se dice de cualquier dios.
+Vas de Ugarit, en la costa de Siria, hasta Babilonia. Cambian las lenguas, y la palabra sigue siendo casi la misma: *ʾil* en Ugarit, *ilu* en Babilonia, *ʾél* (*ʾÉl* / אֵל) en hebreo. ==Significa «dios», con minúscula.== En Babilonia se dice de cualquiera de ellos.
 
-En Ugarit llegó a ser también ==el nombre de alguien==. Las tablillas muestran allí a **ʾÉl** como un viejo padre de barba gris. Lo llaman «*padre de los dioses*» y «*creador de las criaturas*». Tiene una compañera, ʾAthirat. Preside el consejo de los dioses, y es él quien consiente en que otro reine.
+En Ugarit llegó a ser también ==el nombre de alguien==. Las tablillas muestran a **ʾÉl** como un padre anciano de barba gris. Lo llaman «*padre de los dioses*» y «*creador de las criaturas*». Tiene una compañera, [[ʾAsherah|ʾAthirat]]. Preside el consejo de los dioses, y sin su consentimiento no reina otro.
 
-==La palabra puede, pues, nombrar una clase de ser, o a uno solo.== El hebreo heredó los dos empleos. Dice *ʾÉl* del Dios de Yisřāʾél, y lo dice también de la estatua que un artesano acaba de fundir (Isaías 44:10).
+==La palabra puede, pues, nombrar una clase de ser, o a uno solo.== El español conoce ese doble uso: *un dios*, *Dios*. El hebreo también lo heredó. Dice *ʾÉl* del Dios de [[Yisraʾel|Yisřāʾél]], y lo dice de la estatua que un artesano acaba de fundir (Isaías 44:10).
 
-De dónde viene la palabra misma, nadie lo sabe. Se ha propuesto «ser fuerte», «estar delante», «aquel hacia quien se tiende». Ninguna de estas lecturas se ha impuesto.
+De dónde viene la palabra, nadie lo sabe. Se ha propuesto «ser fuerte», «estar delante», «aquel hacia quien se tiende». Ninguna de estas lecturas se ha impuesto.
 
-## Por qué el corpus conserva una palabra que emplean los vecinos
+## Por qué el corpus conserva una palabra de los vecinos
 
-Se esperaría que un texto que rechaza a los dioses de las naciones rechazara también su vocabulario. Hace lo contrario: ==conserva la palabra== y le disputa su ocupante.
+Uno esperaría que un texto que no sigue a los dioses de las naciones evitara también su vocabulario. Hace lo contrario: ==conserva la palabra==, y discute a quién le toca.
 
-Mira *Bə-řéʾshīth* 14. [[Malki-tsedeq|Malkī-Tsèdèq]], rey de [[Shālém]], sale al encuentro de [[ʾAvřām]] y lo bendice por **ʾÉl ʿÈlyōn**, «*fundador de los Cielos y de la Tierra*». Es un rey del país quien habla, y es **kohén** de ese dios. Y [[ʾAvřām]] responde levantando la mano: «*he levantado la mano hacia* **YHWH**, **ʾÉl ʿÈlyōn**, *fundador de los Cielos y de la Tierra*» (Génesis 14:22).
+Mira *Bə-řéʾshīth* 14. [[Malki-tsedeq|Malkī-Tsèdèq]], rey de [[Shālém]], sale al encuentro de [[ʾAvřām]] y lo bendice por **ʾÉl ʿÈlyōn**, «*fundador de los Cielos y de la Tierra*». Habla un rey del país, y es **kohén** de ese dios. [[ʾAvřām]] responde: «*he levantado la mano hacia* **YHWH**, **ʾÉl ʿÈlyōn**, *fundador de los Cielos y de la Tierra*» (Génesis 14:22).
 
-No corrige el vocabulario del rey. ==Añade un nombre delante.== El intercambio solo tiene sentido porque ==los dos hombres emplean la misma palabra== — uno lo nombra desde lo alto, el otro dice quién es.
+No le corrige las palabras al rey. ==Pone un nombre delante.== Los dos se entienden porque ==usan la misma palabra==: uno dice lo alto que está, el otro dice quién es.
 
-Un texto que hubiera forjado su propio término no habría podido hacer nada con esta escena.
+Un texto que se hubiera inventado un término propio no habría podido contar esta escena.
 
 ## **ʾĔlohīm**, y por qué no es lo mismo
 
-**ʾĔlohīm** tiene la forma de un plural, y el texto lo concuerda casi siempre en singular cuando habla del Dios de Yisřāʾél. Su singular es *ʾĕlōah*, y no *ʾÉl*. Las dos palabras se parecen; todavía se discute si salen de la misma raíz.
+**ʾĔlohīm** tiene forma de plural, y el texto lo concuerda casi siempre en singular cuando habla del Dios de [[Yisraʾel|Yisřāʾél]]. Su singular es *ʾĕlōah*, y no *ʾÉl*. Las dos palabras se parecen; todavía se discute si salen de la misma raíz.
 
-No viven en los mismos lugares. *ʾÉl* aparece 245 veces. Le gusta la poesía: 77 veces en los *Salmos*, 56 veces en *Job*. En el relato, viene casi siempre con una palabra que lo precisa: **ʾÉl ʿÈlyōn**, **ʾÉl Shadday**, **ʾÉl Řŏʾī**. **ʾĔlohīm** es la palabra de todos los días.
+No viven en los mismos sitios. *ʾÉl* aparece 245 veces, y le gusta la poesía: 77 veces en los *Salmos*, 56 en *Job*. En los relatos viene casi siempre acompañado de una palabra que lo precisa: **ʾÉl ʿÈlyōn**, **ʾÉl Shadday**, **ʾÉl Řŏʾī**. **ʾĔlohīm** es la palabra de todos los días.
 
 ## Donde vive de verdad: en los nombres
 
-*ʾÉl* vive sobre todo en los **shémōth**. Un nombre que lleva el de un dios es a menudo una frase corta:
+Miguel. Rafael. Ismael. Seguramente conoces a alguno. ==Llevas toda la vida diciendo **ʾÉl** en la última sílaba.==
 
-[[Mīkhāʾél]] — ¿==quién es como **ʾÉl**==? Una pregunta, no una afirmación, y espera que se responda «nadie». [[Řāfāʾél]] — ==**ʾÉl** cura==. [[Yishmāʿéʾl]] — ==**ʾÉl** oye==, y el relato de [[Hāgāř]] en el desierto lo prueba incluso antes de que nazca el niño. [[Bařaqel]] — ==relámpago de **ʾÉl**==, y es un padre de **gibbarayaʾ** quien lo lleva. [[Bet-ʾEl|Béth-ʾÉl]] — ==casa de **ʾÉl**==, un lugar y no una persona.
+En hebreo, un nombre así es a menudo una frase corta:
 
-Cada vez que se llama a alguien por su nombre en estos relatos, ==se enuncia una frase sobre **ʾÉl** sin pensar en ello==. Un pueblo entero lleva en sus nombres propios la memoria de lo que cree — y la lleva tan abajo en la lengua que ya no la oye, como nosotros no pensamos en la luz al decir Clara.
+- [[Mīkhāʾél]], Miguel: ==¿quién es como **ʾÉl**?== Es una pregunta, y espera que respondas «nadie».
+- [[Řāfāʾél]], Rafael: ==**ʾÉl** cura==.
+- [[Yishmāʿéʾl]], Ismael: ==**ʾÉl** oye==. El relato de [[Hāgāř]] en el desierto lo prueba antes de que nazca el niño.
+- [[Bařaqel]]: ==relámpago de **ʾÉl**==. Lo lleva un padre de **gibbarayaʾ**.
+- [[Bet-ʾEl|Béth-ʾÉl]]: ==casa de **ʾÉl**==. Es un lugar, no una persona.
 
-## Las nadas
+Cada vez que alguien llama a alguien en estos relatos, ==dice una frase sobre **ʾÉl** sin pensarlo==. Un pueblo entero guarda en sus nombres lo que cree, tan adentro que ya no lo oye. Tampoco nosotros, al llamar a Miguel para que venga a comer, le estamos haciendo una pregunta a nadie.
 
-Una palabra se le parece, *ʾĕlīlīm*, los falsos dioses, «las nadas». *Yəshaʿyāhū* la emplea diez veces. Al oído, se parece a *ʾÉl* y a **ʾĔlohīm**: «*porque todos los* **ʾĕlohīm** *de los pueblos son* ʾĕlīlīm» (Salmos 96:5). El español pierde este juego de sonidos.
+## Las naderías
+
+Hay una palabra que se le parece, *ʾĕlīlīm*: naderías, cosas de nada. Así llama el texto a dioses que para él no cuentan. *Yəshaʿyāhū* la emplea diez veces. Al oído recuerda a *ʾÉl* y a **ʾĔlohīm**: «*porque todos los* **ʾĕlohīm** *de los pueblos son* ʾĕlīlīm» (Salmos 96:5). «Dioses» y «naderías» no suenan igual, y en español el juego se pierde.
 
 ## Ver también
 
-Los compuestos, que tienen cada uno su entrada: **ʾÉl ʿÈlyōn** — el de lo alto, que [[Malki-tsedeq|Malkī-Tsèdèq]] pronuncia; **ʾÉl Řŏʾī** — *el **ʾÉl** que me ve*, dado una sola vez, por [[Hāgāř]] (Génesis 16:13); **ʾÉl Shadday**, que acompaña lo imposible.
+Los compuestos, cada uno con su entrada: **ʾÉl ʿÈlyōn**, el de lo alto, que pronuncia [[Malki-tsedeq|Malkī-Tsèdèq]]; **ʾÉl Řŏʾī**, *el* **ʾÉl** *que me ve*, dado una sola vez, por [[Hāgāř]] (Génesis 16:13); **ʾÉl Shadday**, que acompaña lo imposible.
 
 El plural: **ʾĔlohīm**, y la distancia que los separa.
 
-Los portadores: [[Mīkhāʾél]], [[Řāfāʾél]], [[Yishmāʿéʾl]], [[Bařaqel]], [[Bet-ʾEl|Béth-ʾÉl]] — y todos aquellos cuyo nombre termina en esta sílaba.
+Los que lo llevan: [[Mīkhāʾél]], [[Řāfāʾél]], [[Yishmāʿéʾl]], [[Bařaqel]], [[Bet-ʾEl|Béth-ʾÉl]], y todos aquellos cuyo nombre termina en esta sílaba.
 
-Lo que no es: *ʾĕlīlīm*, las nadas.
+Lo que no es: *ʾĕlīlīm*, las naderías.
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 245 usos están contados allí uno por uno.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 245 empleos se han contado allí uno por uno.
 - [Neal H. Walls, *El*, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/el), 2005. Para **ʾÉl** en Ugarit: sus títulos, su compañera, el consejo que preside.
 - [*The Assyrian Dictionary of the Oriental Institute of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen I/J, página 91, en la entrada *ilu*: un dios, una divinidad, en singular y en plural.
-- ==Klein==, diccionario etimológico del hebreo, en la entrada אֵל. Repasa las etimologías propuestas y no encuentra convincente ninguna.
+- ==Klein==, diccionario etimológico del hebreo, en la entrada אֵל. Repasa las etimologías propuestas y ninguna le parece convincente.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada אֵל. Para la prosa, donde la palabra viene casi siempre acompañada, y para los empleos que apuntan a ídolos.
 
 ## Source

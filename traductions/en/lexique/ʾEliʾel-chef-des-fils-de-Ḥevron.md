@@ -6,13 +6,13 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is **ʾÉl**”.
 
 ## The smallest of the six groups
 
-Eighty men follow ʾĔlīʾél (*1 Chronicles* 15:9). That is few beside the two hundred and twenty of [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. They descend from [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], a grandson of Léwī. This name is also that of the city where [[Dawid|Dāwid]] first reigned, but here it is the ancestor. ʾĔlīʾél is called like the other leaders, and receives the same order: to set himself apart, he and his brothers, then to bring up the ark of **YHWH** (*1 Chronicles* 15:11-12).
+Eighty men follow ʾĔlīʾél (*1 Chronicles* 15:9). That is few beside the two hundred and twenty of [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. They descend from [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], a grandson of [[Lewi-fils-de-Yaʿaqov|Léwī]]. This name is also that of the city where [[Dawid|Dāwid]] first reigned, but here it is the ancestor. ʾĔlīʾél is called like the other leaders, and receives the same order: to set himself apart, he and his brothers, then to bring up the ark of **YHWH** (*1 Chronicles* 15:11-12).
 
 ## The same name
 

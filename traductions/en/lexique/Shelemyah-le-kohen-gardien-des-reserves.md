@@ -8,7 +8,7 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) joins *Yāh*, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is debated.
 
@@ -16,7 +16,7 @@
 
 The people were supposed to bring a share of their grain, their wine and their oil for those who serve in the house of God. They were no longer given anything. They had gone back to work their fields (*Nehemiah* 13:10).
 
-Nəḥèmyāh brings them back, and the storerooms fill up. Reliable people are then needed to guard them. Shèlèmyāh, a **kohén**, is the first one named. With the others, he is charged “*with sharing among their brothers*” (*Nehemiah* 13:13).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] brings them back, and the storerooms fill up. Reliable people are then needed to guard them. Shèlèmyāh, a **kohén**, is the first one named. With the others, he is charged “*with sharing among their brothers*” (*Nehemiah* 13:13).
 
 ## The same name
 

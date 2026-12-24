@@ -7,15 +7,15 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pəlatyāh* / פְּלַטְיָה). The name means “Yāh has delivered”, he has let someone escape from danger. *Yāh* is a short form of **YHWH**.
 
 ## The first of the four brothers
 
-Pəlatyāh is named first of the four sons of [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] who lead five hundred men of Shimʿōn toward the mountain of Séʿīř (*1 Chronicles* 4:42).
+Pəlatyāh is named first of the four sons of [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]] who lead five hundred men of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] toward the mountain of [[Seʿir|Séʿīř]] (*1 Chronicles* 4:42).
 
-The next verse contains a word from the same family as his name. The troop strikes “*the rest of those of ʿĂmāléq who had escaped*” (*1 Chronicles* 4:43). *Pəlétāh*, in Hebrew, is those who got away. This time, they do not escape.
+The next verse contains a word from the same family as his name. The troop strikes “*the rest of those of [[ʿAmaleq|ʿĂmāléq]] who had escaped*” (*1 Chronicles* 4:43). *Pəlétāh*, in Hebrew, is those who got away. This time, they do not escape.
 
 ## See also
 

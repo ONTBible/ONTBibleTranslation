@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shèmèř* / שֶׁמֶר). The name is close to the verb *shāmař*, to keep.
 
 ## The mountain sold
 
-Shèmèř owns a mountain. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** of Yisřāʾél, buys it from him for two *kikkāř* of silver, more than sixty kilos. He builds a city there.
+Shèmèř owns a mountain. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], buys it from him for two *kikkāř* of silver, more than sixty kilos. He builds a city there.
 
-He could have given it his own name. He takes that of the seller: “*after the **shém** of Shèmèř, the master of the mountain*”, he calls it Shoməřōn (*1 Kings* 16:24). It will be the capital of the country.
+He could have given it his own name. He takes that of the seller: “*after the **shém** of Shèmèř, the master of the mountain*”, he calls it [[Shomron|Shoməřōn]] (*1 Kings* 16:24). It will be the capital of the country.
 
 ## The same name
 

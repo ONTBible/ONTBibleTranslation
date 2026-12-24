@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*Řəḥōv* / רְחוֹב) is a common Hebrew word: the square, the wide place in a town. It is on a *řəḥōv* of Yəřūshālayim that ʿÈzřāʾ reads the *tōřāh* to all the people (*Nehemiah* 8:1).
+(*Řəḥōv* / רְחוֹב) is a common Hebrew word: the square, the wide place in a town. It is on a *řəḥōv* of [[Yerushalayim|Yəřūshālayim]] that [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the *tōřāh* to all the people (*Nehemiah* 8:1).
 
 ## A name, a seal
 
-Řəḥōv is known only by his seal. He is the tenth of the Ləwiyyim who pledge themselves in writing, between [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] and [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Nehemiah* 10:12 (10:11)).
+Řəḥōv is known only by his seal. He is the tenth of the [[Lewi|Ləwiyyim]] who pledge themselves in writing, between [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] and [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Nehemiah* 10:12 (10:11)).
 
-Long before, another [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] had as his son Hădadʿèzèř, a **mèlèkh** whom Dāwid defeated (*2 Samuel* 8:3). The Léwī and this man from the land of ʾĂřām have only the name in common.
+Long before, another [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] had as his son [[Hadadʿezer|Hădadʿèzèř]], a **mèlèkh** whom [[Dawid|Dāwid]] defeated (*2 Samuel* 8:3). The [[Lewi|Léwī]] and this man from the land of [[ʾAram|ʾĂřām]] have only the name in common.
 
 ## The same name
 

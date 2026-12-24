@@ -8,19 +8,19 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*ʿAkhbōř* / עַכְבּוֹר). The name means “mouse”. Animal names are not rare in this region: a son of Tsivʿōn, in the same chapter, is called “falcon”.
+(*ʿAkhbōř* / עַכְבּוֹר). The name means “mouse”. Animal names are not rare in this region: a son of [[Tsivʿon|Tsivʿōn]], in the same chapter, is called “falcon”.
 
 ## Named with his son
 
-ʿAkhbōř did not reign. He is known through [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]], the seventh **mèlèkh** of ʾĔdōm (*Genesis* 36:38). When a king dies, the list usually writes only his name. For this one, *Genesis* also repeats the father: “*Baʿal Ḥānān, son of ʿAkhbōř, died*” (*Genesis* 36:39).
+ʿAkhbōř did not reign. He is known through [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]], the seventh **mèlèkh** of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:38). When a king dies, the list usually writes only his name. For this one, *Genesis* also repeats the father: “[[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]]*, son of ʿAkhbōř, died*” (*Genesis* 36:39).
 
 The list says where all the other kings came from. For ʿAkhbōř and his son, it gives neither town nor country.
 
 ## Another ʿAkhbōř
 
-*1 Chronicles* 1:49 names him one last time. Centuries later, an [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] will serve the **mèlèkh** Yoʾshiyyāhū in Yəřūshālayim (*2 Kings* 22:12). He is from Yəhūdāh and has nothing to do with the father of Baʿal Ḥānān.
+*1 Chronicles* 1:49 names him one last time. Centuries later, an [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] will serve the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 22:12). He is from [[Yehudah|Yəhūdāh]] and has nothing to do with the father of [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉfèř* / עֵפֶר). We do not know what this name means. It has been compared with *ʿofèř*, the young deer or the young gazelle, without certainty.
 
 ## A name lost before his?
 
-ʿÉfèř is the first of the seven leaders of the half-tribe of Mənashshèh, east of the Yařdén (*1 Chronicles* 5:24).
+ʿÉfèř is the first of the seven leaders of the half-tribe of [[Menashsheh|Mənashshèh]], east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:24).
 
-In Hebrew, the list begins in a strange way: “*These are the leaders of the house of their fathers: and ʿÉfèř, and Yishʿī…*” We do not expect this first “and”. A name may have fallen out just before it, when the book was copied. This is only a guess.
+In Hebrew, the list begins in a strange way: “*These are the leaders of the house of their fathers: and ʿÉfèř, and [[Yishʿi-de-la-tribu-de-Menashsheh|Yishʿī]]…*” We do not expect this first “and”. A name may have fallen out just before it, when the book was copied. This is only a guess.
 
 ## The same name
 

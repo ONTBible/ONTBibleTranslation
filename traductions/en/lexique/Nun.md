@@ -7,7 +7,7 @@
 - *oo*: as in “moon”.
 - *n*: clearly sounded: say *oo*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Nūn* / נוּן) — ==the text does not explain it==, and two readings present themselves. The ONT does not decide:
 
@@ -18,21 +18,21 @@
 
 He does nothing, says nothing, appears in no scene. ==We know him only as a father==: that of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
-And the text says it in a way of its own. Out of thirty uses, ==twenty-nine== are written *bin Nūn* — *Yəhōshuaʿ bin Nūn*, or *Hōshéaʿ bin Nūn* before the change of name, and once *Yéshūaʿ bin Nūn* (*Nehemiah* 8:17) —, with *bin* instead of the ordinary *bén*, “son of”. Outside this name, this form appears only four times in the whole Hebrew text, and only one of them is before a man's name: *ʾĀgūř bin Yāqèh* (*Proverbs* 30:1). ==The whole phrase has become a name.==
+And the text says it in a way of its own. Out of thirty uses, ==twenty-nine== are written *bin Nūn* — [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *bin Nūn*, or [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]] *bin Nūn* before the change of name, and once *Yéshūaʿ bin Nūn* (*Nehemiah* 8:17) —, with *bin* instead of the ordinary *bén*, “son of”. Outside this name, this form appears only four times in the whole Hebrew text, and only one of them is before a man's name: [[ʾAgur|ʾĀgūř]] *bin [[Yaqeh|Yāqèh]]* (*Proverbs* 30:1). ==The whole phrase has become a name.==
 
-The thirtieth use is the only one where he has a place of his own. A genealogy of the tribe of [[ʾÈfřayim]] goes down from father to son and stops at two names: “*Non, his son; Yəhōshuaʿ, his son*” (*1 Chronicles* 7:27). There the name is written *Non*, with an *o*.
+The thirtieth use is the only one where he has a place of his own. A genealogy of the tribe of [[ʾÈfřayim]] goes down from father to son and stops at two names: “*Non, his son; [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], his son*” (*1 Chronicles* 7:27). There the name is written *Non*, with an *o*.
 
 ## What the name accompanies
 
-It is there when Moshèh changes his son's name: “*Moshèh called Hōshéaʿ, son of Nūn, Yəhōshuaʿ*” (*Numbers* 13:16). The son receives a new **shém**; ==the father keeps his==, and it is through him that we recognize that this is the same man.
+It is there when [[Mosheh|Moshèh]] changes his son's name: “[[Mosheh|Moshèh]] *called [[Yehoshuaʿ-fils-de-Nun|Hōshéaʿ]], son of Nūn, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]*” (*Numbers* 13:16). The son receives a new **shém**; ==the father keeps his==, and it is through him that we recognize that this is the same man.
 
-It is there when the young man does not leave the tent: “*his servant, Yəhōshuaʿ son of Nūn, a young man, did not move away from inside the tent*” (*Exodus* 33:11).
+It is there when the young man does not leave the tent: “*his servant, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] son of Nūn, a young man, did not move away from inside the tent*” (*Exodus* 33:11).
 
-And it is there in the last verses of the Torah, when the office is passed on: “*Yəhōshuaʿ son of Nūn was filled with* **řūaḥ** *of* **ḥokhmāh**” (*Deuteronomy* 34:9).
+And it is there in the last verses of the *Tōřāh*, when the office is passed on: “[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *son of Nūn was filled with* **řūaḥ** *of* **ḥokhmāh**” (*Deuteronomy* 34:9).
 
 ## What the Greek made of it
 
-The Septuagint writes it Ναυη, *Nauē*. The simplest explanation is ==a copying mistake==. In capitals, the name was written ΝΑΥΝ; a copyist read ΝΑΥΗ, and the last letter changed. The error came down through the centuries, and the father of Yəhōshuaʿ is “Navé” in Greek Bibles. ==A single stroke misread, and a name can no longer be recognized.==
+The Septuagint writes it Ναυη, *Nauē*. The simplest explanation is ==a copying mistake==. In capitals, the name was written ΝΑΥΝ; a copyist read ΝΑΥΗ, and the last letter changed. The error came down through the centuries, and the father of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is “Navé” in Greek Bibles. ==A single stroke misread, and a name can no longer be recognized.==
 
 ## See also
 

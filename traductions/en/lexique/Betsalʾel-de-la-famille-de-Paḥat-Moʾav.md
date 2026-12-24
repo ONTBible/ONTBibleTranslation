@@ -8,13 +8,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Bətsalʾél* / בְּצַלְאֵל) means “in the shadow of **ʾÉl**”, that is, under the protection of God.
 
 ## The name of the craftsman in the desert
 
-Only one other man has this name in the Bible. He is [[Betsalʾel|the craftsman]] who works the gold, silver, bronze, stone and wood for the sanctuary in the desert, in the time of Moshèh (*Exodus* 31:2-5). The second Bətsalʾél lives after the return from Bāvèl. He is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. We know his name because he married a foreign woman (*Ezra* 10:30). We do not know what his trade was.
+Only one other man has this name in the Bible. He is [[Betsalʾel|the craftsman]] who works the gold, silver, bronze, stone and wood for the sanctuary in the desert, in the time of [[Mosheh|Moshèh]] (*Exodus* 31:2-5). The second Bətsalʾél lives after the return from [[Bavel|Bāvèl]]. He is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. We know his name because he married a foreign woman (*Ezra* 10:30). We do not know what his trade was.
 
 ## The same name
 

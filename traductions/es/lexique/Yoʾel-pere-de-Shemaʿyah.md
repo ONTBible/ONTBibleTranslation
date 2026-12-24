@@ -6,15 +6,15 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yōʾél* / יוֹאֵל). El nombre significa «**YHWH** es Dios». *Yō* es una forma corta de **YHWH**.
 
 ## Un linaje que acaba en el exilio
 
-El libro de las *Crónicas* acaba de nombrar a los cuatro hijos de Řəʾūvén. Luego pasa a Yōʾél, sin decir de cuál de los cuatro desciende.
+El libro de las *Crónicas* acaba de nombrar a los cuatro hijos de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Luego pasa a Yōʾél, sin decir de cuál de los cuatro desciende.
 
-Siguen siete generaciones, de padre a hijo (*1 Crónicas* 5:4-6). La última es la de [[Beʾerah|Bəʾéřāh]], el jefe de la tribu. ==El **mèlèkh** de ʾAshshūř se lo lleva al exilio.== Probablemente es para llegar a él por lo que la lista parte de Yōʾél.
+Siguen siete generaciones, de padre a hijo (*1 Crónicas* 5:4-6). La última es la de [[Beʾerah|Bəʾéřāh]], el jefe de la tribu. ==El **mèlèkh** de [[ʾAssur|ʾAshshūř]] se lo lleva al exilio.== Probablemente es para llegar a él por lo que la lista parte de Yōʾél.
 
 ## Ver también
 

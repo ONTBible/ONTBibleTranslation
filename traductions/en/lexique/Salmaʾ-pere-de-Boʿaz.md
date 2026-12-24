@@ -6,7 +6,7 @@
 
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Salmāʾ* / שַׂלְמָא). We do not know for certain what this name means. It resembles the word *salmāh*, the cloak.
 
@@ -14,13 +14,13 @@
 
 *1 Chronicles* 2:11 calls him Salmāʾ. The book of *Ruth* writes Salmāh in one verse, and Salmōn in the next (*Ruth* 4:20-21). He is indeed the same man: each time, he is the son of [[Naḥshon|Naḥshōn]] and the father of [[Boʿaz]].
 
-These verses form the list that leads to Dāwid. It closes the book of *Ruth*. Boʿaz married Řūth, a foreign woman, and their son [[ʿOved|ʿŌvéd]] will be the king's grandfather. So Salmāʾ is the father of Boʿaz, and the great-great-grandfather of Dāwid.
+These verses form the list that leads to [[Dawid|Dāwid]]. It closes the book of *Ruth*. [[Boʿaz]] married [[Rut|Řūth]], a foreign woman, and their son [[ʿOved|ʿŌvéd]] will be the king's grandfather. So Salmāʾ is the father of [[Boʿaz]], and the great-great-grandfather of [[Dawid|Dāwid]].
 
 ## A woman named much later
 
 The lists in Hebrew do not say with whom Salmāʾ had this son. A text written in Greek, centuries later, gives a name: [[Raḥav|Řāḥāv]] (*Matthew* 1:5).
 
-One thinks at once of the woman of Yəřīḥō who hid the two men sent by Yəhōshuaʿ. *Matthew* gives no details. ==If it is she, Boʿaz would have had a foreign mother before marrying a foreign woman.==
+One thinks at once of the woman of [[Yeriḥo|Yəřīḥō]] who hid the two men sent by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. *Matthew* gives no details. ==If it is she, [[Boʿaz]] would have had a foreign mother before marrying a foreign woman.==
 
 ## See also
 

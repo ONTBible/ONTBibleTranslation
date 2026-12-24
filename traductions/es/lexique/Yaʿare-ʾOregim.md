@@ -11,13 +11,13 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yaʿăřé ʾOřəgīm* / יַעֲרֵי אֹרְגִים). La segunda palabra, *ʾořəgīm*, significa «tejedores». El sentido de la primera no es seguro.
 
 ## El padre de un vencedor
 
-Se lo conoce por su hijo [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]], de Béth Lèḥèm, que mató a un gigante de Gath (*2 Samuel* 21:19).
+Se lo conoce por su hijo [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]], de [[Beit-Leḥem|Béth Lèḥèm]], que mató a un gigante de [[Gat|Gath]] (*2 Samuel* 21:19).
 
 La palabra «tejedores» vuelve al final del mismo versículo: el asta de la lanza era «*como un rodillo de tejedores*». El otro libro que cuenta este combate le da al padre un nombre más corto, sin esa palabra (*1 Crónicas* 20:5). Quizá un copista la escribió dos veces por error.
 

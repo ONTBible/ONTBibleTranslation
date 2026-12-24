@@ -10,19 +10,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *zuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Shəthař Bōzənay* / שְׁתַר בּוֹזְנַי). This name comes from a foreign language. The Bible does not give its meaning.
 
 ## A visit to the building site
 
-In Yəřūshālayim, people have started building the house of God again. Men of the king of Pāřas arrive. [[Tattenay|Tattənay]], the governor, walks at their head. Shəthař Bōzənay is named just after him, with their companions.
+In [[Yerushalayim|Yəřūshālayim]], people have started building the house of God again. Men of the king of [[Paras|Pāřas]] arrive. [[Tattenay|Tattənay]], the governor, walks at their head. Shəthař Bōzənay is named just after him, with their companions.
 
 They ask two questions: who gave you the order to build, and what are the names of those in charge (*Ezra* 5:3-4)? They see large stones, and timber being set in the walls. They stop nothing. They write to the **mèlèkh** [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] to find out if the builders are telling the truth.
 
 ## “Keep away from there”
 
-Dāřəyāwèsh finds the order given long ago by the **mèlèkh** Kōřèsh: this house is to be rebuilt. His answer names Shəthař Bōzənay. He and the others must keep their distance and let the work go on (*Ezra* 6:6). They must even pay for it with the tax of the region.
+[[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] finds the order given long ago by the **mèlèkh** [[Koresh|Kōřèsh]]: this house is to be rebuilt. His answer names Shəthař Bōzənay. He and the others must keep their distance and let the work go on (*Ezra* 6:6). They must even pay for it with the tax of the region.
 
 Anyone who changed this order would be fastened to a beam torn from his own house (*Ezra* 6:11). Shəthař Bōzənay and his companions obey with care (*Ezra* 6:13).
 

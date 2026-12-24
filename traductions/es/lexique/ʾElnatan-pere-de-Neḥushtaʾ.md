@@ -8,15 +8,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן). El nombre significa «**ʾÉl** ha dado». **ʾÉl** es un nombre de Dios.
 
 ## Un hombre de la ciudad
 
-Su hija [[Neḥushtaʾ|Nəḥushtāʾ]] es la madre del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]]. Otras madres de reyes vienen de ciudades pequeñas. Esta es «*hija de ʾÈlnāthān, de Yəřūshālayim*» (*2 Reyes* 24:8).
+Su hija [[Neḥushtaʾ|Nəḥushtāʾ]] es la madre del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]]. Otras madres de reyes vienen de ciudades pequeñas. Esta es «*hija de ʾÈlnāthān, de [[Yerushalayim|Yəřūshālayim]]*» (*2 Reyes* 24:8).
 
-En la misma época, otro pasaje nombra a ʾÈlnāthān, hijo de ʿAkhbōř, uno de los **sāřīm** del palacio, los hombres con un cargo (*Jeremías* 36:12). ¿Es el mismo hombre? Es posible. El texto no los relaciona.
+En la misma época, otro pasaje nombra a [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]], hijo de [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], uno de los **sāřīm** del palacio, los hombres con un cargo (*Jeremías* 36:12). ¿Es el mismo hombre? Es posible. El texto no los relaciona.
 
 ## Ver también
 

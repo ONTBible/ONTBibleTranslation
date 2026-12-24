@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה) comes from *yādaʿ*, to know. It means “Yāh has known”. *Yāh* is a short form of **YHWH**.
 
 ## The second Yədaʿyāh
 
-Twenty-two leaders of **kohănīm** came home from Bāvèl with Zəřubbāvèl. The list contains two Yədaʿyāhs. The [[Yedaʿyah-fils-de-Yoyariv|first]] follows Yōyāřīv (*Nehemiah* 12:6). This one closes the list, one verse further down (*Nehemiah* 12:7).
+Twenty-two leaders of **kohănīm** came home from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]]. The list contains two Yədaʿyāhs. The [[Yedaʿyah-fils-de-Yoyariv|first]] follows [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemiah* 12:6). This one closes the list, one verse further down (*Nehemiah* 12:7).
 
-It is not a copying mistake, for the list of the next generation also has two. The first is replaced by ʿUzzī, and the second by [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Nehemiah* 12:19 and 21).
+It is not a copying mistake, for the list of the next generation also has two. The first is replaced by [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], and the second by [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Nehemiah* 12:19 and 21).
 
 ## The same name
 

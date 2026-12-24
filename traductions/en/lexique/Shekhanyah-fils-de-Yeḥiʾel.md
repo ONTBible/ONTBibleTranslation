@@ -10,15 +10,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) means “Yāh has made his dwelling”. Yāh is a short form of **YHWH**.
 
 ## The one who speaks up
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is on the ground in front of the house of God. He is weeping: men of the people have married foreign women, despite the instructions of Moshèh. A large crowd weeps with him.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is on the ground in front of the house of God. He is weeping: men of the people have married foreign women, despite the instructions of [[Mosheh|Moshèh]]. A large crowd weeps with him.
 
-Then Shəkhanyāh, son of [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]], speaks. “*Now, there is hope for Yisřāʾél*”, he says (*Ezra* 10:2). He proposes that they pledge before God to send away these women and their children. Then he urges ʿÈzřāʾ on: “*Get up, for the matter is yours*” (*Ezra* 10:4). ʿÈzřāʾ gets up.
+Then Shəkhanyāh, son of [[Yeḥiʾel-pere-de-Shekhanyah|Yəḥīʾél]], speaks. “*Now, there is hope for [[Yisraʾel|Yisřāʾél]]*”, he says (*Ezra* 10:2). He proposes that they pledge before God to send away these women and their children. Then he urges [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] on: “*Get up, for the matter is yours*” (*Ezra* 10:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] gets up.
 
 Later, a son of Shəkhanyāh, [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], keeper of the East Gate, repairs the wall (*Nehemiah* 3:29). We do not know whether this is the same Shəkhanyāh.
 

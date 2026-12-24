@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Dəlāyāhū* / דְּלָיָהוּ) means “Yāhū has drawn”, as one pulls a bucket up from the well. Yāhū is a short form of **YHWH**.
 
 ## Next to last
 
-Only two names are left when Dəlāyāhū's is drawn. He will have the twenty-third turn of service of the **kohănīm**, and [[Maʿazyahu|Maʿazyāhū]] the last (*1 Chronicles* 24:18). The verb hidden in his name is the one used by the daughters of Midyān. They tell how a stranger drew water for them and for their animals (*Exodus* 2:19). The stranger was [[Mosheh|Moshèh]].
+Only two names are left when Dəlāyāhū's is drawn. He will have the twenty-third turn of service of the **kohănīm**, and [[Maʿazyahu|Maʿazyāhū]] the last (*1 Chronicles* 24:18). The verb hidden in his name is the one used by the daughters of [[Midyan|Midyān]]. They tell how a stranger drew water for them and for their animals (*Exodus* 2:19). The stranger was [[Mosheh|Moshèh]].
 
 ## The same name
 

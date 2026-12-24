@@ -13,13 +13,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Pokhèřèth ha-Tsəvāyim* / פֹּכֶרֶת הַצְּבָיִם) means “she who ties up the gazelles”.
 
 ## A trade that became a name?
 
-This name looks like a trade: catching gazelles and tying them up. It has the form of a feminine word, but Hebrew sometimes gives this form to a job, even one held by a man. The family descends from the servants of King Shəlomoh. It comes back from Bāvèl with the first group, just before that of [[ʾAmi|ʾĀmī]] (*Ezra* 2:57; *Nehemiah* 7:59). Perhaps gazelles were hunted for the king's table, but the text says nothing about it here.
+This name looks like a trade: catching gazelles and tying them up. It has the form of a feminine word, but Hebrew sometimes gives this form to a job, even one held by a man. The family descends from the servants of King [[Shelomoh|Shəlomoh]]. It comes back from [[Bavel|Bāvèl]] with the first group, just before that of [[ʾAmi|ʾĀmī]] (*Ezra* 2:57; *Nehemiah* 7:59). Perhaps gazelles were hunted for the king's table, but the text says nothing about it here.
 
 ## How we know this
 

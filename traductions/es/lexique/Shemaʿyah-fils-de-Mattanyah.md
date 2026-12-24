@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**.
 
 ## Una familia donde se hace música
 
-En esta familia, se toca y se canta de padre a hijo. El antepasado es [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], a quien Dāwid había elegido para el canto. [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], el nieto de Shəmaʿyāh, toca la trompeta sobre el muro de Yəřūshālayim (*Nehemías* 12:35). En el mismo cortejo, [[Shemaʿyah-musicien-à-la-fête-du-mur|otro Shəmaʿyāh]] toca un instrumento. Si es el hermano de Zəkhařyāh, lleva el nombre de su abuelo (*Nehemías* 12:36).
+En esta familia, se toca y se canta de padre a hijo. El antepasado es [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], a quien [[Dawid|Dāwid]] había elegido para el canto. [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], el nieto de Shəmaʿyāh, toca la trompeta sobre el muro de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 12:35). En el mismo cortejo, [[Shemaʿyah-musicien-à-la-fête-du-mur|otro Shəmaʿyāh]] toca un instrumento. Si es el hermano de [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], lleva el nombre de su abuelo (*Nehemías* 12:36).
 
 ## Ver también
 

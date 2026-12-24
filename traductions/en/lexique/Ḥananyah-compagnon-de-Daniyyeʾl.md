@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==to bend toward==, the verb of *ḥén*, and *Yāh*. ==**YHWH** has bent down.==
 
 ==It is taken away from him.== The chief of the eunuchs of [[Nevukhadnettsar|Nəvūkhadnètstsař]] sets other **shémōth** on the four young men of [[Yehudah|Yəhūdāh]] — the verb is *sām*, to set at a post: on Ḥănanyāh, *Shadřakh* (*Shadřakh* / שַׁדְרַךְ) (*Daniel* 1:7). The name that is set on him no longer bears *Yāh*. The text does not say what it means. The Akkadian *Shudur-Aku*, “command of Aku”, has been proposed; nothing is certain.
 
-From then on, the story calls him Shadřakh. The name of Ḥănanyāh appears only once more after the first chapter, ==in the mouth of Dāniyyéʾl, at home, among companions== (*Daniel* 2:17).
+From then on, the story calls him Shadřakh. The name of Ḥănanyāh appears only once more after the first chapter, ==in the mouth of [[Daniyyeʾl|Dāniyyéʾl]], at home, among companions== (*Daniel* 2:17).
 
 ## The four from Yəhūdāh
 
@@ -22,11 +22,11 @@ From then on, the story calls him Shadřakh. The name of Ḥănanyāh appears on
 
 They are to be fed from the king's table. [[Dāniyyéʾl]] asks, for the four of them, for ten days of vegetables and water; at the end of the ten days, their face is more handsome, ==and their **bāsāř** fatter== than that of the young men who eat from the king's table (1:11-15).
 
-At the end of the time, the king speaks with them, ==and no one is found among them all like Dāniyyéʾl, Ḥănanyāh, Mīshāʾél and ʿĂzařyāh== (1:19). In every matter of **ḥokhmāh** and **bīnāh**, he finds them ==ten times above== the diviners of his whole kingdom (1:20).
+At the end of the time, the king speaks with them, ==and no one is found among them all like [[Daniyyeʾl|Dāniyyéʾl]], Ḥănanyāh, [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] and [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]]== (1:19). In every matter of **ḥokhmāh** and **bīnāh**, he finds them ==ten times above== the diviners of his whole kingdom (1:20).
 
 ## His companions
 
-When the king has had a dream and wants to put to death all the wise men of [[Bāvèl]], Dāniyyéʾl goes home ==and makes the matter known to Ḥănanyāh, Mīshāʾél and ʿĂzařyāh, his companions== — *ḥavřōhī*, says the Aramaic (*Daniel* 2:17). He asks them to beg for the compassion of the ʾĔlāh of the *shəmayyāʾ*, so that they will not perish with the other wise men (2:18).
+When the king has had a dream and wants to put to death all the wise men of [[Bāvèl]], [[Daniyyeʾl|Dāniyyéʾl]] goes home ==and makes the matter known to Ḥănanyāh, [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] and [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]], his companions== — *ḥavřōhī*, says the Aramaic (*Daniel* 2:17). He asks them to beg for the compassion of the ʾĔlāh of the *shəmayyāʾ*, so that they will not perish with the other wise men (2:18).
 
 ## And if not
 
@@ -46,9 +46,9 @@ Then the text falls silent about him. ==We do not know what becomes of him.==
 
 The same **shém**, borne by others: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, son of ʿAzzūř]], the **nāvīʾ** of [[Givʿōn]] who breaks the yoke of [[Yirmeyahu|Yiřməyāhū]] at [[Yerushalayim|Yəřūshālayim]], seven years before the fall of the city; [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh of Shappīřāʾ]], in the *Gəvūřōth ha-Nəvīʾīm*.
 
-His companions: [[Dāniyyéʾl]], Mīshāʾél and ʿĂzařyāh, renamed with him — Bélətshaʾttsař, Méshakh and ʿĀvèd Nəgō. The king: [[Nevukhadnettsar|Nəvūkhadnètstsař]]. The city: [[Bāvèl]].
+His companions: [[Dāniyyéʾl]], [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] and [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]], renamed with him — [[Daniyyeʾl|Bélətshaʾttsař]], Méshakh and [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĀvèd Nəgō]]. The king: [[Nevukhadnettsar|Nəvūkhadnètstsař]]. The city: [[Bāvèl]].
 
-Another name set by Bāvèl: that of [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. To one, Bāvèl gives a name that says *Yāh*; from the other, it takes one away. The text does not link the two.
+Another name set by [[Bavel|Bāvèl]]: that of [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. To one, [[Bavel|Bāvèl]] gives a name that says *Yāh*; from the other, it takes one away. The text does not link the two.
 
 What is recognized in the four: **ḥokhmāh**, **bīnāh**, **daʿath**.
 
@@ -75,7 +75,7 @@ Fifteen other people bear it.
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This man's name appears in it five times: four in Hebrew (*Daniel* 1:6, 1:7, 1:11 and 1:19), one in Aramaic (2:17). The story of the furnace, in chapter 3, is entirely in Aramaic, and calls him only Shadřakh.
-- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חֲנַנְיָה, “Yāh has been gracious”, where they separate about a dozen men; and under שַׁדְרַךְ: form and meaning uncertain, with the explanations proposed.
+- [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חֲנַנְיָה, “Yāh has shown favor”, where they separate about a dozen men; and under שַׁדְרַךְ: form and meaning uncertain, with the explanations proposed.
 
 ## Source
 

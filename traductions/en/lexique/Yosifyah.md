@@ -7,15 +7,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Yōsifyāh* / יוֹסִפְיָה) means “Yāh adds”. Yāh is a short form of **YHWH**. It is the same verb as in Yōséf, the son of Řāḥél: “*May **YHWH** add another son for me*”, says his mother as she names him (*Genesis* 30:24).
+(*Yōsifyāh* / יוֹסִפְיָה) means “Yāh adds”. Yāh is a short form of **YHWH**. It is the same verb as in [[Yosef-fils-de-Yaʿaqov|Yōséf]], the son of [[Raḥel|Řāḥél]]: “*May **YHWH** add another son for me*”, says his mother as she names him (*Genesis* 30:24).
 
 ## A name used only once
 
-No other man in the Bible is called Yōsifyāh. He is mentioned as a father, in the family of [[Shelomit-fils-de-Yosifyah|Shəlōmīth]]. A hundred and sixty men of this family come back from Bāvèl with ʿÈzřāʾ (*Ezra* 8:10).
+No other man in the Bible is called Yōsifyāh. He is mentioned as a father, in the family of [[Shelomit-fils-de-Yosifyah|Shəlōmīth]]. A hundred and sixty men of this family come back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:10).
 
-Is he the father of Shəlōmīth, or of the leader of the group, whose name would be missing? The sentence leaves both possible.
+Is he the father of [[Shelomit-fils-de-Yosifyah|Shəlōmīth]], or of the leader of the group, whose name would be missing? The sentence leaves both possible.
 
 ## See also
 

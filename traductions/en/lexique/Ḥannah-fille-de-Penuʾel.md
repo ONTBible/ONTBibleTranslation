@@ -8,17 +8,17 @@
 - *h*: at the end of the word, it is silent.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Ḥannāh* / חַנָּה) — from *ḥānan* (חָנַן), ==to lean toward someone in order to give==: it is the root of *ḥén*, favor. The name says that a first step came from elsewhere. It says nothing about what might have deserved it. The Greek of Lūqās writes *Hanna* (Ἅννα), and ==it is the same **shém**== as that of the mother of [[Shemuʾel|Shəmūʾél]], a thousand years earlier: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]].
+(*Ḥannāh* / חַנָּה) — from *ḥānan* (חָנַן), ==to lean toward someone in order to give==: it is the root of *ḥén*, favor. The name says that a first step came from elsewhere. It says nothing about what might have deserved it. The Greek of [[Loukas|Lūqās]] writes *Hanna* (Ἅννα), and ==it is the same **shém**== as that of the mother of [[Shemuʾel|Shəmūʾél]], a thousand years earlier: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]].
 
 ## In the Temple
 
-She appears in the *bəsōřāh* of Lūqās. Daughter of [[Penuʾel|Pənūʾél]], of the tribe of ʾĂshèř, she lived seven years with her husband, then remained a widow. The text says that she is eighty-four years old — or that she has been a widow for eighty-four years: ==the Greek allows both==, and the ONT does not decide (*Luke* 2:36-37). It says that she is ==far along in many days==, almost the words that *Luke* 1:7 uses for [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] and [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
+She appears in the *bəsōřāh* of [[Loukas|Lūqās]]. Daughter of [[Penuʾel|Pənūʾél]], of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], she lived seven years with her husband, then remained a widow. The text says that she is eighty-four years old — or that she has been a widow for eighty-four years: ==the Greek allows both==, and the ONT does not decide (*Luke* 2:36-37). It says that she is ==far along in many days==, almost the words that *Luke* 1:7 uses for [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] and [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
 
-She no longer leaves the house of **YHWH**, fasting and praying night and day. She comes up at the very hour when a child forty days old is being presented there (*Luke* 2:22; *Leviticus* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. She gives praise, and she speaks of him to all those who are waiting for the deliverance of [[Yerushalayim|Yəřūshālayim]] (*Luke* 2:38). Lūqās gives her the title (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — the feminine of **nāvīʾ**.
+She no longer leaves the house of **YHWH**, fasting and praying night and day. She comes up at the very hour when a child forty days old is being presented there (*Luke* 2:22; *Leviticus* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. She gives praise, and she speaks of him to all those who are waiting for the deliverance of [[Yerushalayim|Yəřūshālayim]] (*Luke* 2:38). [[Loukas|Lūqās]] gives her the title (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — the feminine of **nāvīʾ**.
 
-The first chapters of Lūqās are written in the language of *1 Samuel*: the song of [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Luke* 1:46-55) takes up that of the first Ḥannāh. It is in this setting that the second one appears. The text does not connect the two women; it places them in the same house.
+The first chapters of [[Loukas|Lūqās]] are written in the language of *1 Samuel*: the song of [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Luke* 1:46-55) takes up that of the first Ḥannāh. It is in this setting that the second one appears. The text does not connect the two women; it places them in the same house.
 
 ## See also
 

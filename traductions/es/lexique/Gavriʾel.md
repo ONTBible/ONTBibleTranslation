@@ -10,7 +10,7 @@
 
 ## A orillas del ʾŪlāy
 
-Dāniyyéʾl acaba de ver una visión, y no la comprende. Está a orillas del ʾŪlāy, un curso de agua del país de ʿÉlām. Delante de él se alza alguien que tiene *como el aspecto de un hombre fuerte* (*kə-mařʾéh gāvèř* / כְּמַרְאֵה גָבֶר). Luego sube una voz entre las orillas: «==Gavřīʾél==, *haz comprender a este la visión*» (Daniel 8:15-16).
+[[Daniyyeʾl|Dāniyyéʾl]] acaba de ver una visión, y no la comprende. Está a orillas del [[ʾUlay|ʾŪlāy]], un curso de agua del país de [[ʿElam|ʿÉlām]]. Delante de él se alza alguien que tiene *como el aspecto de un hombre fuerte* (*kə-mařʾéh gāvèř* / כְּמַרְאֵה גָבֶר). Luego sube una voz entre las orillas: «==Gavřīʾél==, *haz comprender a este la visión*» (Daniel 8:15-16).
 
 Es la primera vez que aparece este nombre. Y el texto ya juega con él: ha dicho *gāvèř* justo antes de decir *Gavřīʾél*.
 
@@ -26,11 +26,11 @@ En las dos lecturas, el nombre mira hacia otro lugar que su portador. Es tambié
 
 ## Lo que viene a hacer
 
-En Daniel tiene una sola tarea, y vuelve con el mismo verbo: ==hacer comprender==. La voz le dice *hāvén*, «haz comprender» (8:16). Él se lo dice a su vez a Dāniyyéʾl: «*comprende, hijo de hombre*» (8:17). Y cuando vuelve: «*he salido ahora para darte la inteligencia de la* **bīnāh**» (9:22).
+En Daniel tiene una sola tarea, y vuelve con el mismo verbo: ==hacer comprender==. La voz le dice *hāvén*, «haz comprender» (8:16). Él se lo dice a su vez a [[Daniyyeʾl|Dāniyyéʾl]]: «*comprende, hijo de hombre*» (8:17). Y cuando vuelve: «*he salido ahora para darte la inteligencia de la* **bīnāh**» (9:22).
 
-Lo que explica es cada vez un tiempo que se acaba: el *tiempo del fin* en el capítulo 8, las setenta semanas en el capítulo 9. Dāniyyéʾl no lo llama **malʾākh**. Dice «*el hombre Gavřīʾél*» (9:21).
+Lo que explica es cada vez un tiempo que se acaba: el *tiempo del fin* en el capítulo 8, las setenta semanas en el capítulo 9. [[Daniyyeʾl|Dāniyyéʾl]] no lo llama **malʾākh**. Dice «*el hombre Gavřīʾél*» (9:21).
 
-Lucas lo nombra dos veces. En el Templo, él mismo se presenta a Zəkhařyāh: «*Soy Gavřīʾél, el que está de pie delante de* **ʾĔlohīm**» (Lucas 1:19). Luego es enviado a Nazaret, a casa de Miřyām (Lucas 1:26). También allí viene a decir a alguien que se abre un tiempo.
+Lucas lo nombra dos veces. En el Templo, él mismo se presenta a [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: «*Soy Gavřīʾél, el que está de pie delante de* **ʾĔlohīm**» (Lucas 1:19). Luego es enviado a [[Natsrat|Nātsəřath]], a casa de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (Lucas 1:26). También allí viene a decir a alguien que se abre un tiempo.
 
 Fuera de estos libros, 1 Henoc lo cuenta entre los santos que velan. Tiene allí a su cargo el jardín y los **kəřuvīm**, y es enviado contra los hijos de los **ʿīřīn** (20:7; 10:9).
 
@@ -38,9 +38,9 @@ Fuera de estos libros, 1 Henoc lo cuenta entre los santos que velan. Tiene allí
 
 Cuando lees [[ʾAvraham|ʾAvřāhām]], hay un hombre detrás del nombre: tuvo miedo, rio, envejeció. De Gavřīʾél, ninguno de estos textos cuenta nada parecido. Está ahí cuando lo envían, habla, y el relato no lo sigue después.
 
-Los antiguos lectores judíos lo dijeron de los **malʾākhīm**: «*no tenemos nombre fijo; nuestros nombres cambian, todo sigue el servicio para el que nos envían*». Es Rashi quien hace hablar así a aquel a quien Yaʿăqov interroga (Génesis 32:30 (32:29)). Su **shém** sería, pues, ==el nombre de un cargo==. Un **nāvīʾ** lleva también un **dāvāř**, pero tiene una vida entre dos palabras, y su **bāsāř** envejece. Del **malʾākh**, el texto solo muestra la misión.
+Los antiguos lectores judíos lo dijeron de los **malʾākhīm**: «*no tenemos nombre fijo; nuestros nombres cambian, todo sigue el servicio para el que nos envían*». Es Rashi quien hace hablar así a aquel a quien [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] interroga (Génesis 32:30 (32:29)). Su **shém** sería, pues, ==el nombre de un cargo==. Un **nāvīʾ** lleva también un **dāvāř**, pero tiene una vida entre dos palabras, y su **bāsāř** envejece. Del **malʾākh**, el texto solo muestra la misión.
 
-Otro relato va en ese sentido. Mānōaḥ pregunta su nombre al **malʾākh** de **YHWH**, y oye que le responde: «*¿Por qué preguntas mi* **shém**? *Es* pèlīʾ», fuera de lo que se puede captar (Jueces 13:17-18). Aquel se guarda su nombre. Gavřīʾél, en cambio, lleva el mismo en Daniel y en Lucas; dice el suyo, y ==ese nombre habla de **ʾÉl**==.
+Otro relato va en ese sentido. [[Manoaḥ|Mānōaḥ]] pregunta su nombre al **malʾākh** de **YHWH**, y oye que le responde: «*¿Por qué preguntas mi* **shém**? *Es* pèlīʾ», fuera de lo que se puede captar (Jueces 13:17-18). Aquel se guarda su nombre. Gavřīʾél, en cambio, lleva el mismo en Daniel y en Lucas; dice el suyo, y ==ese nombre habla de **ʾÉl**==.
 
 ## Cómo lo sabemos
 
@@ -48,7 +48,7 @@ Otro relato va en ese sentido. Mānōaḥ pregunta su nombre al **malʾākh** de
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada *Gavřīʾél*. De ahí viene «el hombre de **ʾÉl**».
 - Marcus Jastrow, *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*, 1903, en la misma entrada. De ahí viene «fuerza divina».
 - [R. H. Charles, *The Book of Enoch*, capítulo 20](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_20) y [capítulo 10](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10). Es la traducción leída aquí para el cargo de Gavřīʾél en 1 Henoc.
-- [Rashi, *Comentario del Génesis*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), siglo XI, para los nombres que cambian con el servicio. [*Bəřéʾshīth Rabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), una colección rabínica más antigua, ya lo decía, citando Jueces 13:18.
+- [Rashi, *Comentario del Génesis*, 32:30](https://www.sefaria.org/Rashi_on_Genesis.32.30), siglo XI, para los nombres que cambian con el servicio. [*Bəřéʾshīth Řabbāh*, 78:4](https://www.sefaria.org/Bereishit_Rabbah.78.4), una colección rabínica más antigua, ya lo decía, citando Jueces 13:18.
 
 ## Source
 

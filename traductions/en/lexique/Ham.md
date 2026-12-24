@@ -7,17 +7,17 @@
 - *h*: a real breath, as in “house”.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Hām* / הָם) is ==a place to the east of the Yařdén==. The text names it only once, and it does not explain its name.
+(*Hām* / הָם) is ==a place to the east of the [[Yarden|Yařdén]]==. The text names it only once, and it does not explain its name.
 
 Do not confuse it with [[Ḥām]], the son of [[Noaḥ]]. ==Hebrew writes them with two different letters==: here an *h* that is only breath, there an *ḥ* that comes from deep in the throat.
 
 ## What the corpus does with it
 
-It is there that Kədořlāʿomèř and his allies strike the [[Zouzim|Zūzīm]] (Genesis 14:5). The name is part of ==a route==, which this chapter traces stage by stage.
+It is there that [[Kedorlaʿomer|Kədořlāʿomèř]] and his allies strike the [[Zouzim|Zūzīm]] (Genesis 14:5). The name is part of ==a route==, which this chapter traces stage by stage.
 
-The army goes down toward the south: ʿAshtəřoth Qařnayim, Hām, Shāwéh Qiřyāthayim, the mountain of Séʿīř, as far as ʾÉl Pāʾřān, at the edge of the desert. Then it comes back by ʿÉn Mishpāt, and it strikes again at Ḥatsətson Tāmāř (14:5-7).
+The army goes down toward the south: [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], Hām, [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], the mountain of [[Seʿir|Séʿīř]], as far as [[ʾEl-Paʾran|ʾÉl Pāʾřān]], at the edge of the desert. Then it comes back by [[ʿEn-Mishpat|ʿÉn Mishpāt]], and it strikes again at [[Ḥatsatson-Tamar|Ḥatsətson Tāmāř]] (14:5-7).
 
 ==Eight place names in three verses==, in a book that sometimes crosses centuries in one line. The story wants us to be able to follow the road.
 

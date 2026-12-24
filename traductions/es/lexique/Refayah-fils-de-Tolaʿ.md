@@ -8,13 +8,13 @@
 - *ře*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řəfāyāh* / רְפָיָה). El nombre significa «Yāh ha curado», del verbo *řāfāʾ*, curar. Yāh es una forma corta de **YHWH**.
 
 ## El segundo de los seis hermanos
 
-A Řəfāyāh se lo nombra en segundo lugar entre los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], justo después de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Crónicas* 7:2). La lista da después los hijos y los nietos de ʿUzzī. De los de Řəfāyāh no dice nada. Es jefe de su casa, en la tribu de Yissākhāř.
+A Řəfāyāh se lo nombra en segundo lugar entre los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], justo después de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]] (*1 Crónicas* 7:2). La lista da después los hijos y los nietos de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]. De los de Řəfāyāh no dice nada. Es jefe de su casa, en la tribu de [[Yissakhar|Yissākhāř]].
 
 ## Ver también
 

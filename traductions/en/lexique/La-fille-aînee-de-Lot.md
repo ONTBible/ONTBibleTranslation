@@ -2,15 +2,15 @@
 
 ## Offered to the crowd
 
-She is the firstborn daughter of [[Lot|Lōt]], in Sədom. The text calls her “the elder” and does not give her name.
+She is the firstborn daughter of [[Lot|Lōt]], in [[Sedom|Sədom]]. The text calls her “the elder” and does not give her name.
 
-One evening, all the men of the city surround the house. They want the two visitors Lōt has taken in. Lōt goes out and offers something else: “*I have two daughters who have not known a man. I will bring them out to you, and do to them what is good in your eyes*” (*Genesis* 19:8). The crowd refuses and wants to break down the door. The visitors pull Lōt inside and close it. The text says nothing of what the two daughters heard.
+One evening, all the men of the city surround the house. They want the two visitors [[Lot|Lōt]] has taken in. [[Lot|Lōt]] goes out and offers something else: “*I have two daughters who have not known a man. I will bring them out to you, and do to them what is good in your eyes*” (*Genesis* 19:8). The crowd refuses and wants to break down the door. The visitors pull [[Lot|Lōt]] inside and close it. The text says nothing of what the two daughters heard.
 
-Lōt also goes to warn his sons-in-law. They think he is joking (*Genesis* 19:14). The two daughters leave the city at dawn, without them.
+[[Lot|Lōt]] also goes to warn his sons-in-law. They think he is joking (*Genesis* 19:14). The two daughters leave the city at dawn, without them.
 
 ## The cave
 
-The city is burning, their mother has died on the way. Lōt is afraid to stay in Tsoʿař. He goes up to live in the mountains, in a cave, with his two daughters (*Genesis* 19:30).
+The city is burning, their mother has died on the way. [[Lot|Lōt]] is afraid to stay in [[Tsoʿar|Tsoʿař]]. He goes up to live in the mountains, in a cave, with his two daughters (*Genesis* 19:30).
 
 It is the elder who speaks: “*Our father is old, and there is no man in the land to come to us*” (*Genesis* 19:31). The word translated “land”, **ʾèřèts**, can also mean the whole earth. So we do not know whether she thinks she is alone in the region or alone in the world.
 
@@ -24,7 +24,7 @@ The narrator tells this without a word of judgment. He states only the elder dau
 
 ## Her son
 
-She gives birth to a boy and gives him his name, [[Moʾav|Mōʾāv]]. To the ear, this name resembles the Hebrew words for “come from the father”. The people of Mōʾāv, a neighbor of Yisřāʾél, traces its origin back to him (*Genesis* 19:37).
+She gives birth to a boy and gives him his name, [[Moʾav|Mōʾāv]]. To the ear, this name resembles the Hebrew words for “come from the father”. The people of [[Moʾav|Mōʾāv]], a neighbor of [[Yisraʾel|Yisřāʾél]], traces its origin back to him (*Genesis* 19:37).
 
 ## How we know this
 

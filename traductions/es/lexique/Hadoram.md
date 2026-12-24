@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Hădōřām* / הֲדוֹרָם). ==No se sabe qué significa este nombre.== Se puede pensar en *hādāř*, el esplendor. Nada lo confirma, y el texto no lo explica.
 
@@ -18,8 +18,8 @@ Es el quinto de los hijos de [[Yoqtān]] (*Génesis* 10:27; *1 Crónicas* 1:21).
 
 Otros dos hombres llevan este nombre en el texto hebreo, y sus historias son muy diferentes:
 
-- ==un hijo de rey==. Su padre reina en Ḥămāth, al septentrión. Lo envía a saludar a Dāwid después de una victoria, con objetos de oro, de plata y de bronce (*1 Crónicas* 18:10). El libro de *Samuel* lo llama Yōřām (*2 Samuel* 8:10);
-- ==un jefe de trabajos forzados==. El rey Řəḥavʿām lo envía a las tribus enfurecidas, y ellas lo matan a pedradas (*2 Crónicas* 10:18).
+- ==un hijo de rey==. Su padre reina en [[Ḥamat|Ḥămāth]], al septentrión. Lo envía a saludar a [[Dawid|Dāwid]] después de una victoria, con objetos de oro, de plata y de bronce (*1 Crónicas* 18:10). El libro de *Samuel* lo llama [[Yoram-fils-de-Toʿi|Yōřām]] (*2 Samuel* 8:10);
+- ==un jefe de trabajos forzados==. El rey [[Reḥavʿam|Řəḥavʿām]] lo envía a las tribus enfurecidas, y ellas lo matan a pedradas (*2 Crónicas* 10:18).
 
 El primero, el hijo de [[Yoqtān]], no tiene historia. De él solo tenemos un nombre en una lista.
 

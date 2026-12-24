@@ -6,17 +6,17 @@
 
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 
-## El shém
+## El **Shém**
 
 (*Bernikē* / Βερνίκη) es un nombre griego: *ferō*, llevar, y *nikē*, la victoria. «La que trae la victoria».
 
 ## ¿Quién es?
 
-Llega a Kaisareia con el rey [[Agrippas]], para saludar al nuevo gobernador, [[Festos|Fēstos]] (*Hechos de los Apóstoles* 25:13). El texto da su nombre y nada más. No dice que sea la **ʾishshāh** del rey. El historiador Josefo, que vivía en la misma época, dice que es su hermana. Los dos son de la familia de los Hērōdēs.
+Llega a [[Kaisareia-au-bord-de-la-mer|Kaisareia]] con el rey [[Agrippas]], para saludar al nuevo gobernador, [[Festos|Fēstos]] (*Hechos de los Apóstoles* 25:13). El texto da su nombre y nada más. No dice que sea la **ʾishshāh** del rey. El historiador Josefo, que vivía en la misma época, dice que es su hermana. Los dos son de la familia de los Hērōdēs.
 
 ## Tres veces presente, nunca oída
 
-Al día siguiente, entra con Agrippas en la sala de audiencias, «*con gran pompa*» (*Hechos de los Apóstoles* 25:23). Traen a [[Shaʾul-de-Tarsos|Shāʾūl]] encadenado. Él habla largamente y se dirige al rey, nunca a ella.
+Al día siguiente, entra con [[Agrippas]] en la sala de audiencias, «*con gran pompa*» (*Hechos de los Apóstoles* 25:23). Traen a [[Shaʾul-de-Tarsos|Shāʾūl]] encadenado. Él habla largamente y se dirige al rey, nunca a ella.
 
 Cuando ha terminado, el rey se levanta, luego el gobernador, luego Bernikē (*Hechos de los Apóstoles* 26:30). Salen y discuten entre ellos: este hombre no merece ni la muerte ni la cárcel. Ella está, pues, entre los que lo dicen, pero el libro no le atribuye ninguna palabra a ella sola.
 

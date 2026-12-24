@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 De *gādaʿ* (*gādaʿ* / גָּדַע) — ==derribar, cortar en seco==, el gesto que tala un tronco o quiebra un cuerno. El texto no explica este nombre. Pero es el verbo que *Deuteronomio* 7:5 emplea para los postes sagrados de los pueblos del país: *sus ʾăshéřīm, los derribarán*. Y la misma noche de su llamada, este hombre recibe la orden de cortar la *ʾăshéřāh* levantada junto al altar de su padre (*Jueces* 6:25). Allí el verbo es otro, *kāřath*; el gesto es el mismo. ==El que derriba==: el nombre lo dice, y el relato se lo hace hacer.
 
 ## Lo que el corpus hace con él
 
-Lo encontramos ==escondido==. Golpea el trigo en el lagar, en el fondo de la cuba donde se pisa la uva, para que Midyān no vea que queda grano. Es ahí donde el **malʾākh** de **YHWH** se sienta bajo el terebinto de ʿOfřāh y le dice: «**YHWH** está contigo, **gibbōř** de fuerza». Al hombre que se esconde lo saludan con el nombre de lo que todavía no es. Él objeta: su millar es el más débil de [[Menashsheh|Mənashshèh]], y él el más pequeño de la casa de su padre.
+Lo encontramos ==escondido==. Golpea el trigo en el lagar, en el fondo de la cuba donde se pisa la uva, para que [[Midyan|Midyān]] no vea que queda grano. Es ahí donde el **malʾākh** de **YHWH** se sienta bajo el terebinto de [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] y le dice: «**YHWH** está contigo, **gibbōř** de fuerza». Al hombre que se esconde lo saludan con el nombre de lo que todavía no es. Él objeta: su millar es el más débil de [[Menashsheh|Mənashshèh]], y él el más pequeño de la casa de su padre.
 
 Construye un *mizbéaḥ* y lo llama ==**YHWH** **shālōm**==.
 
@@ -24,15 +24,15 @@ Luego, esa misma noche, hace lo que dice su **shém**. Derriba el *mizbéaḥ* d
 
 Por la mañana, la ciudad quiere su muerte. Su padre responde: si [[Baʿal]] es un dios, que pleitee él mismo. De ahí un segundo **shém**, *Yəřubbaʿal* (*Yəřubbaʿal* / יְרֻבַּעַל): ==que [[Baʿal]] pleitee contra él== (*Jueces* 6:32).
 
-Es la explicación del relato. Varios estudiosos piensan que el nombre quería decir al principio otra cosa: «*que Baʿal sea grande*». En todo caso existía en tiempos de los jueces: se ha leído, escrito con tinta, en un cantarito encontrado cerca de Lākhīsh, que data de hacia 1100 antes de nuestra era. ==Nada dice que sea el cántaro de Gidʿōn==; es el mismo nombre, en la misma época.
+Es la explicación del relato. Varios estudiosos piensan que el nombre quería decir al principio otra cosa: «*que [[Baʿal]] sea grande*». En todo caso existía en tiempos de los jueces: se ha leído, escrito con tinta, en un cantarito encontrado cerca de [[Lakhish|Lākhīsh]], que data de hacia 1100 antes de nuestra era. ==Nada dice que sea el cántaro de Gidʿōn==; es el mismo nombre, en la misma época.
 
-Cuando Midyān y sus aliados cruzan y acampan en el valle de Yizřəʿèʾl, *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — el verbo de la ropa, con la **řūaḥ** como sujeto. Él toca el *shōfāř*, y el clan de ʾĂvīʿèzèř se levanta detrás de él. El mismo giro vuelve para ʿĂmāsay (*1 Crónicas* 12:19 (12:18)) y para Zəkhařyāh, hijo de Yəhōyādāʿ, el **kohén** (*2 Crónicas* 24:20), cada vez justo antes de que un hombre hable o actúe por los demás.
+Cuando [[Midyan|Midyān]] y sus aliados cruzan y acampan en el valle de [[Yizreʿeʾl|Yizřəʿèʾl]], *wə-řūaḥ YHWH lāvəshāh ʾèth-Gidʿōn* (*lāvəshāh* / לָבְשָׁה) — el verbo de la ropa, con la **řūaḥ** como sujeto. Él toca el *shōfāř*, y el clan de [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]] se levanta detrás de él. El mismo giro vuelve para [[ʿAmasay-chef-des-Trente|ʿĂmāsay]] (*1 Crónicas* 12:19 (12:18)) y para [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]], hijo de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], el **kohén** (*2 Crónicas* 24:20), cada vez justo antes de que un hombre hable o actúe por los demás.
 
 ### Lo que sigue
 
 Pide señales, y el corpus se las concede: el vellón mojado sobre la era seca, luego seco sobre la era mojada — la **gizzāh** sostiene la escena.
 
-Su ejército es reducido de treinta y dos mil hombres a trescientos, para que [[Yisřāʾél]] no diga: *mi mano me ha salvado*. De noche, los trescientos rompen cántaros donde arden antorchas, y el campamento de Midyān se vuelve contra sí mismo.
+Su ejército es reducido de treinta y dos mil hombres a trescientos, para que [[Yisřāʾél]] no diga: *mi mano me ha salvado*. De noche, los trescientos rompen cántaros donde arden antorchas, y el campamento de [[Midyan|Midyān]] se vuelve contra sí mismo.
 
 Cuando le ofrecen reinar, a él y a sus hijos después de él, se niega en tres tiempos: «no gobernaré sobre ustedes, y mi hijo no gobernará sobre ustedes: **YHWH** gobernará sobre ustedes» (*Jueces* 8:23). Luego se hace un efod con el oro del botín, y ==eso se convierte en una trampa para su casa==. El corpus sostiene las dos cosas juntas, sin hacerlas concordar.
 

@@ -7,21 +7,21 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) means “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**.
 
 ## One man, two names?
 
-The list of the high **kohănīm** says: “*Yōyādāʿ fathered Yōnāthān, and Yōnāthān fathered Yaddūaʿ*” (*Nehemiah* 12:11). Eleven verses further down, the same family is given again: [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], [[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]], Yōḥānān, [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]] (*Nehemiah* 12:22). So in the place of Yōnāthān, we read Yōḥānān. In Hebrew, the two names look alike. It is probably the same man, and a copyist may have taken one name for the other.
+The list of the high **kohănīm** says: “[[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]] *fathered Yōnāthān, and Yōnāthān fathered [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]]*” (*Nehemiah* 12:11). Eleven verses further down, the same family is given again: [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], [[Yoyadaʿ-fils-d-ʾElyashiv|Yōyādāʿ]], Yōḥānān, [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]] (*Nehemiah* 12:22). So in the place of Yōnāthān, we read Yōḥānān. In Hebrew, the two names look alike. It is probably the same man, and a copyist may have taken one name for the other.
 
 ## Son or grandson?
 
-The next verse calls him “*Yōḥānān, son of ʾÈlyāshīv*” (*Nehemiah* 12:23). According to the list, he would rather be his grandson. In Hebrew, *ben*, “son”, can also refer to a descendant. So the two texts can be true together.
+The next verse calls him “*Yōḥānān, son of [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]]*” (*Nehemiah* 12:23). According to the list, he would rather be his grandson. In Hebrew, *ben*, “son”, can also refer to a descendant. So the two texts can be true together.
 
 ## The end of a lost book
 
-The heads of the Ləwiyyim were registered in a book, “*down to the days of Yōḥānān*” (*Nehemiah* 12:23). This book served as a register: events were noted in it as time went by. It has not come down to us in that form. Yōḥānān's name marks the place where it stopped.
+The heads of the [[Lewi|Ləwiyyim]] were registered in a book, “*down to the days of Yōḥānān*” (*Nehemiah* 12:23). This book served as a register: events were noted in it as time went by. It has not come down to us in that form. Yōḥānān's name marks the place where it stopped.
 
 ## See also
 
@@ -31,8 +31,9 @@ Son: [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]].
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]

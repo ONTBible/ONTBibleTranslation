@@ -9,13 +9,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). No se sabe qué significa este nombre.
 
 ## Una parte sin dirección
 
-El libro de Nehemías sigue la muralla de Yəřūshālayim tramo a tramo, y dice quién repara cada uno. Su vecino [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] trabaja frente a su propia casa. Para Ḥattūsh, el versículo solo da el nombre de su padre, [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] (*Nehemías* 3:10). No se sabe, pues, dónde vivía. Un [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] figura más tarde entre los **kohănīm** que firman un compromiso (*Nehemías* 10:5 (10:4)). Nada dice que sea él.
+El libro de Nehemías sigue la muralla de [[Yerushalayim|Yəřūshālayim]] tramo a tramo, y dice quién repara cada uno. Su vecino [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] trabaja frente a su propia casa. Para Ḥattūsh, el versículo solo da el nombre de su padre, [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] (*Nehemías* 3:10). No se sabe, pues, dónde vivía. Un [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] figura más tarde entre los **kohănīm** que firman un compromiso (*Nehemías* 10:5 (10:4)). Nada dice que sea él.
 
 ## Ver también
 

@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Shimʿāth* / שִׁמְעָת). El nombre viene del verbo que significa «oír». Se puede entender como «lo que se oye», una noticia.
 
 ## La madre de un asesino
 
-Shimʿāth tiene un hijo, [[Yozavad-fils-de-Shimʿat|Yōzāvād]], servidor en la corte de Yəřūshālayim. Es uno de los dos hombres que matan al **mèlèkh** [[Yoʾash|Yōʾāsh]].
+Shimʿāth tiene un hijo, [[Yozavad-fils-de-Shimʿat|Yōzāvād]], servidor en la corte de [[Yerushalayim|Yəřūshālayim]]. Es uno de los dos hombres que matan al **mèlèkh** [[Yoʾash|Yōʾāsh]].
 
-*2 Reyes* 12:22 (12:21) dice solamente «hijo de Shimʿāth», sin precisar si se trata del padre o de la madre. *2 Crónicas* 24:26 lo indica: Shimʿāth es una ʿAmmōnīth, una mujer del pueblo de ʿAmmōn, a oriente del Yařdén. El otro asesino tiene también una madre extranjera, según el mismo versículo. El texto lo señala sin explicarlo.
+*2 Reyes* 12:22 (12:21) dice solamente «hijo de Shimʿāth», sin precisar si se trata del padre o de la madre. *2 Crónicas* 24:26 lo indica: Shimʿāth es una [[ʿAmmon|ʿAmmōnīth]], una mujer del pueblo de [[ʿAmmon|ʿAmmōn]], a oriente del [[Yarden|Yařdén]]. El otro asesino tiene también una madre extranjera, según el mismo versículo. El texto lo señala sin explicarlo.
 
 ## Ver también
 

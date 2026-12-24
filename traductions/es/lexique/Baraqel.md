@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 En este nombre se oyen dos palabras. *Bāřāq* (*bāřāq* / בָּרָק) es ==el relámpago==; el árabe y el acadio lo dicen casi igual. Y *ʾèl* es **ʾÉl**. ==Relámpago de **ʾÉl**.==
 
@@ -17,7 +17,7 @@ En Qumrán, cerca del mar de la Sal, se han encontrado los fragmentos de un libr
 
 Bařaqel es, pues, uno de los **ʿīřīn**, los que velan, los que bajaron y tuvieron hijos con mujeres. ==Su hijo es mitad del cielo, mitad de la tierra.==
 
-Siglos más tarde, los discípulos de Mani seguían contando esta historia en lengua persa. Daban al padre de Mahaway un nombre de su lengua, *Wirōgdād*.
+Siglos más tarde, los discípulos de Mani seguían contando esta historia en lengua persa. Daban al padre de [[Mahaway]] un nombre de su lengua, *Wirōgdād*.
 
 ## Lo que enseñó
 
@@ -27,7 +27,7 @@ El libro de *Ḥănōkh* hace la lista de los jefes que bajaron con [[Shemiḥaz
 
 Relee la lista de los que bajaron: casi todos sus nombres terminan en **ʾÉl**. Dejaron su lugar, y ==su nombre sigue hablando de aquel a quien dejaron==.
 
-El *Génesis* da otro ejemplo de ello, sin comentarlo. En la casa de [[Qayin]], dos hombres se llaman [[Meḥouyaʾel|Məḥūyāʾél]] y [[Metoushaʾel|Məthūshāʾél]] (*Génesis* 4:18). Su linaje acaba con un canto de venganza (4:23-24). Un maestro antiguo, Rabbi Yehoshua ben Lévi, oyó en *Məḥūyāʾél* el verbo *māḥāh*, borrar, y es Dios quien habla: «*los borro del mundo*». Es un juego de palabras, no una etimología. Pero dice lo que muestran los dos relatos: ==llevar **ʾÉl** en el nombre no protegió a nadie==.
+El *Génesis* da otro ejemplo de ello, sin comentarlo. En la casa de [[Qayin]], dos hombres se llaman [[Meḥouyaʾel|Məḥūyāʾél]] y [[Metoushaʾel|Məthūshāʾél]] (*Génesis* 4:18). Su linaje acaba con un canto de venganza (4:23-24). Un maestro antiguo, Rabbi Yehoshua ben Lévi, oyó en [[Meḥouyaʾel|Məḥūyāʾél]] el verbo *māḥāh*, borrar, y es Dios quien habla: «*los borro del mundo*». Es un juego de palabras, no una etimología. Pero dice lo que muestran los dos relatos: ==llevar **ʾÉl** en el nombre no protegió a nadie==.
 
 ## Ver también
 

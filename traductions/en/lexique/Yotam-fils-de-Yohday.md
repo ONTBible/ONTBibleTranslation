@@ -7,7 +7,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yōthām* / יוֹתָם) means “**YHWH** is perfect”, without flaw. *Yō* is a short form of **YHWH**.
 
@@ -19,9 +19,9 @@ This one is the second of the six sons of [[Yohday]] (*1 Chronicles* 2:47). He i
 
 ## See also
 
-Parents: [[Kalev-fils-de-Ḥetsron|Kālév]], the father, and [[Yohday]], the mother.
+His house: [[Yohday]], and perhaps [[Kalev-fils-de-Ḥetsron|Kālév]].
 
-Brothers and sisters: [[Regem|Řègèm]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]], [[Shaʿaf-fils-de-Yohday|Shaʿaf]], [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]] and [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], and others.
+Brothers: [[Regem|Řègèm]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]] and [[Shaʿaf-fils-de-Yohday|Shaʿaf]].
 
 ## The same name
 

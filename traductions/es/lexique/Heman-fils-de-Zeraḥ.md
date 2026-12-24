@@ -7,15 +7,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Hémān* / הֵימָן). El nombre significa «fiel».
 
 ## Tres Hémān
 
-Este es el tercero de los cinco hijos de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], en la familia de Yəhūdāh (*1 Crónicas* 2:6). Su nombre es todo lo que se sabe de él.
+Este es el tercero de los cinco hijos de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], en la familia de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:6). Su nombre es todo lo que se sabe de él.
 
-Está también [[Heman-fils-de-Maḥol|el sabio]], a quien Shəlomoh supera en sabiduría (*1 Reyes* 5:11 (4:31)). Quizá es él, porque sus compañeros llevan los nombres de sus hermanos. Y está [[Heman-le-chanteur|el cantor]] de tiempos de Dāwid. Ese es otro hombre: desciende de Léwī, y su padre se llama Yōʾél (*1 Crónicas* 6:18 (6:33)).
+Está también [[Heman-fils-de-Maḥol|el sabio]], a quien [[Shelomoh|Shəlomoh]] supera en sabiduría (*1 Reyes* 5:11 (4:31)). Quizá es él, porque sus compañeros llevan los nombres de sus hermanos. Y está [[Heman-le-chanteur|el cantor]] de tiempos de [[Dawid|Dāwid]]. Ese es otro hombre: desciende de [[Lewi-fils-de-Yaʿaqov|Léwī]], y su padre se llama [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] (*1 Crónicas* 6:18 (6:33)).
 
 ## Ver también
 

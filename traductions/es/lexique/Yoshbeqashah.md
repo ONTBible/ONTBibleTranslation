@@ -9,13 +9,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yoshbəqāshāh* / יׇשְׁבְּקָשָׁה): no se sabe qué significa este nombre. Nadie más lo lleva.
 
 ## El turno decimoséptimo
 
-Yoshbəqāshāh es el undécimo de los catorce hijos de [[Heman-le-chanteur|Hémān]], un jefe de canto en tiempos de Dāwid (*1 Crónicas* 25:4). Como sus hermanos, está formado para cantar a **YHWH**. En total, 288 hombres conocen este oficio (*1 Crónicas* 25:7). Los reparten en veinticuatro grupos de doce. El suyo pasa en decimoséptimo lugar (*1 Crónicas* 25:24).
+Yoshbəqāshāh es el undécimo de los catorce hijos de [[Heman-le-chanteur|Hémān]], un jefe de canto en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 25:4). Como sus hermanos, está formado para cantar a **YHWH**. En total, 288 hombres conocen este oficio (*1 Crónicas* 25:7). Los reparten en veinticuatro grupos de doce. El suyo pasa en decimoséptimo lugar (*1 Crónicas* 25:24).
 
 ## Ver también
 

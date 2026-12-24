@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾŪlām* / אוּלָם). We do not know what this name means.
 
@@ -16,7 +16,7 @@
 
 ʾŪlām is a son of [[Sharesh|Shāřèsh]] and a grandson of [[Makhir-fils-de-Menashsheh|Mākhīř]] (*1 Chronicles* 7:16). His son is called [[Bedan-fils-d-ʾUlam|Bədān]].
 
-The book then concludes: “*These are the sons of Gilʿād*” (*1 Chronicles* 7:17). That is surprising, because Gilʿād is rather the uncle of ʾŪlām. But Gilʿād is also the name of a country. The sentence perhaps refers to all those who live there.
+The book then concludes: “*These are the sons of Gilʿād*” (*1 Chronicles* 7:17). That is surprising, because [[Gilʿad-fils-de-Makhir|Gilʿād]] is rather the uncle of ʾŪlām. But [[Gilʿad|Gilʿād]] is also the name of a country. The sentence perhaps refers to all those who live there.
 
 ## See also
 

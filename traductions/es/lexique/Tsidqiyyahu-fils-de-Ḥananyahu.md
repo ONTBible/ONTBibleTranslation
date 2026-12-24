@@ -10,7 +10,7 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Tsidqiyyāhū* / צִדְקִיָּהוּ) significa «mi justicia es **YHWH**».
 
@@ -18,7 +18,7 @@
 
 Un día de ayuno, Tsidqiyyāhū está sentado en el palacio con los demás **sāřīm**, los altos responsables. [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] entra y les repite lo que [[Barukh|Bāřūkh]] acaba de leer (*Jeremías* 36:12).
 
-Hacen venir al lector con su rollo, y les entra miedo. Después, tres de ellos suplican al **mèlèkh** que no lo queme. El nombre de Tsidqiyyāhū no está en esa lista. El futuro **mèlèkh** de Yəhūdāh llevará el mismo nombre, pero es otro hombre.
+Hacen venir al lector con su rollo, y les entra miedo. Después, tres de ellos suplican al **mèlèkh** que no lo queme. El nombre de Tsidqiyyāhū no está en esa lista. El futuro **mèlèkh** de [[Yehudah|Yəhūdāh]] llevará el mismo nombre, pero es otro hombre.
 
 ## Ver también
 

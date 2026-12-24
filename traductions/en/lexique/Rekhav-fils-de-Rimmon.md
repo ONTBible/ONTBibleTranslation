@@ -8,19 +8,19 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Řékhāv* / רֵכָב). The name may mean “troop of riders”. It comes from a verb that means “to ride”, on an animal or in a chariot.
 
 ## A head brought to Ḥèvřōn
 
-Řékhāv and his brother [[Baʿanah-fils-de-Rimmon|Baʿănāh]] are two leaders of raiding bands in the service of ʾĪsh-Boshèth, the son of Shāʾūl. They killed him in his home, while he was resting. In the morning, they present themselves before Dāwid, his rival.
+Řékhāv and his brother [[Baʿanah-fils-de-Rimmon|Baʿănāh]] are two leaders of raiding bands in the service of [[ʾIsh-Boshet|ʾĪsh-Boshèth]], the son of [[Shaʾul-fils-de-Qish|Shāʾūl]]. They killed him in his home, while he was resting. In the morning, they present themselves before [[Dawid|Dāwid]], his rival.
 
-They have prepared their sentence: “*Here is the head of ʾĪsh-Boshèth, son of Shāʾūl, your enemy, who sought your life*” (*2 Samuel* 4:8). They add that it is **YHWH** who has avenged Dāwid that day.
+They have prepared their sentence: “*Here is the head of [[ʾIsh-Boshet|ʾĪsh-Boshèth]], son of [[Shaʾul-fils-de-Qish|Shāʾūl]], your enemy, who sought your life*” (*2 Samuel* 4:8). They add that it is **YHWH** who has avenged [[Dawid|Dāwid]] that day.
 
 ## Dāwid's answer
 
-[[Dawid|Dāwid]] answers that **YHWH** himself has brought him out of every distress. Then he tells them a story. A man had come to him at Tsīqəlag to announce the death of Shāʾūl. He thought he was bringing good news, and Dāwid had him killed.
+[[Dawid|Dāwid]] answers that **YHWH** himself has brought him out of every distress. Then he tells them a story. A man had come to him at [[Tsiqlag|Tsīqəlag]] to announce the death of [[Shaʾul-fils-de-Qish|Shāʾūl]]. He thought he was bringing good news, and [[Dawid|Dāwid]] had him killed.
 
 “*How much more*”, he goes on, when wicked men have killed “*a just man, in his house, on his bed*” (*2 Samuel* 4:11). He gives an order to his soldiers, and the two brothers die at once.
 

@@ -11,13 +11,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yəvèřèkhyāhū* / יְבֶרֶכְיָהוּ) means “Yāhū blesses”, or more exactly: he gives what is needed to live and bear fruit. *Yāhū* is a short form of **YHWH**.
 
 ## A father's name in full
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] has to write a message on a large panel, and he needs two trustworthy witnesses. One is [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], the **kohén**. The other is Zəkhařyāhū, “*son of Yəvèřèkhyāhū*” (*Isaiah* 8:2).
+[[Yeshaʿyahu|Yəshaʿyāhū]] has to write a message on a large panel, and he needs two trustworthy witnesses. One is [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]], the **kohén**. The other is [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]], “*son of Yəvèřèkhyāhū*” (*Isaiah* 8:2).
 
 That is all we know of Yəvèřèkhyāhū. Elsewhere, this name is almost always written without its first syllable: Bèřèkhyāh.
 

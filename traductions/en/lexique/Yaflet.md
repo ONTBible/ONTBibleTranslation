@@ -6,21 +6,21 @@
 
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yaflét* / יַפְלֵט). The name means “he will deliver”, from the verb *pālat*, to escape, to bring to safety.
 
 ## In the tribe of ʾĀshéř
 
-Yaflét is the first child named of [[Ḥever-fils-de-Beriʿah|Ḥèvèř]]. So he is of the third generation after ʾĀshéř, one of the twelve sons of Yaʿăqov (*1 Chronicles* 7:32). He has two brothers, and a sister, [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]], whom the list took care to write down too.
+Yaflét is the first child named of [[Ḥever-fils-de-Beriʿah|Ḥèvèř]]. So he is of the third generation after [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], one of the twelve sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*1 Chronicles* 7:32). He has two brothers, and a sister, [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]], whom the list took care to write down too.
 
 He has three sons. The verse names them, then closes on them: “*These are the sons of Yaflét*” (*1 Chronicles* 7:33). None of these three names can be read anywhere else in the Bible.
 
 ## A territory with his name?
 
-When the country is divided, a border is drawn for the sons of Yōséf. It goes down toward the sea. It touches “*the boundary of the Yaflétī*”, that is, of the people of Yaflét, then lower Béth Ḥořōn, then the city of Gèzèř (*Joshua* 16:3).
+When the country is divided, a border is drawn for the sons of [[Yosef-fils-de-Yaʿaqov|Yōséf]]. It goes down toward the sea. It touches “*the boundary of the Yaflétī*”, that is, of the people of Yaflét, then lower [[Bet-Ḥoron|Béth Ḥōřōn]], then the city of [[Gezer|Gèzèř]] (*Joshua* 16:3).
 
-Do these people come from him? Their name suggests it. But the tribe of ʾĀshéř lives much further north, near Tsoř. There may have been another Yaflét, or a family that went to settle far from its own people. The text does not give the answer.
+Do these people come from him? Their name suggests it. But the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] lives much further north, near [[Tsor|Tsoř]]. There may have been another Yaflét, or a family that went to settle far from its own people. The text does not give the answer.
 
 ## See also
 

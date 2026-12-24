@@ -8,23 +8,23 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). The name means “Yāh holds firm”. *Yāh* is a short form of **YHWH**.
 
 ## The last before the fire
 
-Səřāyāh is “*head **kohén***”: the first of those who serve at the temple of Yəřūshālayim. When Bāvèl takes the city, the temple burns. [[Nevuzarʾadan|Nəvūzařʾădān]], the commander of the guard, arrests Səřāyāh, the second **kohén** and three keepers of the entrance (*2 Kings* 25:18).
+Səřāyāh is “*head **kohén***”: the first of those who serve at the temple of [[Yerushalayim|Yəřūshālayim]]. When [[Bavel|Bāvèl]] takes the city, the temple burns. [[Nevuzarʾadan|Nəvūzařʾădān]], the commander of the guard, arrests Səřāyāh, the second **kohén** and three keepers of the entrance (*2 Kings* 25:18).
 
-They are led to Řivlāh, before the **mèlèkh** of Bāvèl. ==He has them put to death== (*2 Kings* 25:21).
+They are led to [[Rivlah|Řivlāh]], before the **mèlèkh** of [[Bavel|Bāvèl]]. ==He has them put to death== (*2 Kings* 25:21).
 
 ## The family goes on
 
-His son [[Yehotsadaq|Yəhōtsādāq]] goes into exile (*1 Chronicles* 5:40-41 (6:14-15)). His grandson Yəhōshuaʿ will be the high **kohén** of the return, when the temple is rebuilt (*Haggai* 1:1).
+His son [[Yehotsadaq|Yəhōtsādāq]] goes into exile (*1 Chronicles* 5:40-41 (6:14-15)). His grandson [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] will be the high **kohén** of the return, when the temple is rebuilt (*Haggai* 1:1).
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] also introduces himself as “*son of Səřāyāh*” (*Ezra* 7:1). He lives much later: “son” here probably means “descendant”.
 
-A Səřāyāh lives in Yəřūshālayim in a list of the return (*Nehemiah* 11:11). His ancestors have almost the same names as those of this one. The text does not say whether he is the one being recalled, or another man of the family.
+A Səřāyāh lives in [[Yerushalayim|Yəřūshālayim]] in a list of the return (*Nehemiah* 11:11). His ancestors have almost the same names as those of this one. The text does not say whether he is the one being recalled, or another man of the family.
 
 ## See also
 

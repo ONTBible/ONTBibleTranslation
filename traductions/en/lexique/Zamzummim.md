@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zamzummīm* / זַמְזֻמִּים) — ==the etymology is not known==, and the ONT does not decide.
 
@@ -25,13 +25,13 @@ Only one verse names them, and it ==does not speak first of them, but of who nam
 
 The verse belongs to a passage that ==repeats the same act three times==, for three peoples who are neighbors of [[Yisřāʾél]]:
 
-- [[Mōʾāv]] took the country of the [[ʾÉmīm]], as the Mōʾāvīm called them;
+- [[Mōʾāv]] took the country of the [[ʾÉmīm]], as the [[Moʾav|Mōʾāvīm]] called them;
 - the sons of [[ʿAmmōn]] took that of the Zamzummīm;
 - the sons of [[ʿÉsāw]] took [[Séʿīř]] from the [[Ḥořīm]].
 
-A fourth case is added, in one sentence: the Kaftořīm, who came out of Kaftōř, destroyed the ʿAwwīm near ʿAzzāh, and lived in their place (2:23).
+A fourth case is added, in one sentence: the [[Kaftorim|Kaftořīm]], who came out of [[Kaftorim|Kaftōř]], destroyed the [[ʿAwwim|ʿAwwīm]] near [[ʿAzzah|ʿAzzāh]], and lived in their place (2:23).
 
-For the first two, the text names the ancient people ==in the language of the one who replaced it==. And for the three neighbors, **YHWH** says that he ==gave== the country: *ʿĀř* to the sons of [[Lōt]], [[Séʿīř]] to [[ʿÉsāw]]. Just before, *Deuteronomy* 2:19 gave the order — do not touch the sons of [[ʿAmmōn]], *for it is to the sons of [[Lōt]] that I have given this country*.
+For the first two, the text names the ancient people ==in the language of the one who replaced it==. And for the three neighbors, **YHWH** says that he ==gave== the country: [[ʿAr|ʿĀř]] to the sons of [[Lōt]], [[Séʿīř]] to [[ʿÉsāw]]. Just before, *Deuteronomy* 2:19 gave the order — do not touch the sons of [[ʿAmmōn]], *for it is to the sons of [[Lōt]] that I have given this country*.
 
 ==The text recognizes that the neighbors have a history of their own==, with its own peoples from before, and the same **YHWH** above it.
 

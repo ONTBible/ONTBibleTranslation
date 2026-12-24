@@ -7,9 +7,9 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-*Naʿămāh* (*Naʿămāh* / נַעֲמָה) means ==the pleasant one, the sweet one==. The verb is used of a land where life is good (*Genesis* 49:15). It is used of a friend: Dāwid weeps for Yəhōnāthān and says to him “*you were so sweet to me*” (*2 Samuel* 1:26).
+*Naʿămāh* (*Naʿămāh* / נַעֲמָה) means ==the pleasant one, the sweet one==. The verb is used of a land where life is good (*Genesis* 49:15). It is used of a friend: [[Dawid|Dāwid]] weeps for [[Yehonatan|Yəhōnāthān]] and says to him “*you were so sweet to me*” (*2 Samuel* 1:26).
 
 ## One sentence, and nothing else
 
@@ -27,7 +27,7 @@ The biblical text says nothing of this. The ONT stops where it stops. The last n
 
 ## Other women named Naʿămāh
 
-A woman of ʿAmmōn bears the same name: she is the mother of King Řəḥavʿām, the son of Shəlomoh (*1 Kings* 14:21). And a small town of Yəhūdāh is also called Naʿămāh (*Joshua* 15:41).
+A woman of [[ʿAmmon|ʿAmmōn]] bears the same name: she is the mother of King [[Reḥavʿam|Řəḥavʿām]], the son of [[Shelomoh|Shəlomoh]] (*1 Kings* 14:21). And a small town of [[Yehudah|Yəhūdāh]] is also called Naʿămāh (*Joshua* 15:41).
 
 ## See also
 

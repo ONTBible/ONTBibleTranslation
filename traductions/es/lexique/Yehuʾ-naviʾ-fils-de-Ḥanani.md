@@ -8,27 +8,27 @@
 - *u*: como en «luna».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yéhūʾ* / יֵהוּא). El nombre significa «**YHWH** es él», es decir: es él quien es **ʾĔlohīm**.
 
 ## Una palabra contra Baʿshāʾ
 
-[[Baʿshaʾ|Baʿshāʾ]] reina sobre Yisřāʾél. Tomó el trono matando a toda la casa del **mèlèkh** anterior. Yéhūʾ recibe una palabra de **YHWH** para él: estabas en el polvo, te levanté, y seguiste el mismo camino que Yāřovʿām. Tu casa será barrida como la suya (*1 Reyes* 16:1-4).
+[[Baʿshaʾ|Baʿshāʾ]] reina sobre [[Yisraʾel|Yisřāʾél]]. Tomó el trono matando a toda la casa del **mèlèkh** anterior. Yéhūʾ recibe una palabra de **YHWH** para él: estabas en el polvo, te levanté, y seguiste el mismo camino que [[Yarovʿam|Yāřovʿām]]. Tu casa será barrida como la suya (*1 Reyes* 16:1-4).
 
-Lo que sigue le da la razón. Unos años más tarde, [[Zimri-melekh-pendant-sept-jours|Zimřī]] hace morir a toda esa familia, «*según la palabra de **YHWH**, que había dicho a Baʿshāʾ por Yéhūʾ el **nāvīʾ***» (*1 Reyes* 16:12).
+Lo que sigue le da la razón. Unos años más tarde, [[Zimri-melekh-pendant-sept-jours|Zimřī]] hace morir a toda esa familia, «*según la palabra de **YHWH**, que había dicho a [[Baʿshaʾ|Baʿshāʾ]] por Yéhūʾ el **nāvīʾ***» (*1 Reyes* 16:12).
 
 ## Ante otro mèlèkh
 
-Encontramos de nuevo a Yéhūʾ mucho después, en el otro país, en Yəhūdāh. [[Yehoshafat|Yəhōshāfāt]] vuelve de una guerra en la que ha ayudado a [[ʾAḥʾav|ʾAḥʾāv]]. Yéhūʾ, llamado aquí «el vidente», sale a su encuentro: «*¿Hay que ayudar al que está torcido, y amar a los que odian a **YHWH**?*» (*2 Crónicas* 19:2).
+Encontramos de nuevo a Yéhūʾ mucho después, en el otro país, en [[Yehudah|Yəhūdāh]]. [[Yehoshafat|Yəhōshāfāt]] vuelve de una guerra en la que ha ayudado a [[ʾAḥʾav|ʾAḥʾāv]]. Yéhūʾ, llamado aquí «el vidente», sale a su encuentro: «*¿Hay que ayudar al que está torcido, y amar a los que odian a **YHWH**?*» (*2 Crónicas* 19:2).
 
 No se detiene en el reproche. También se encuentran en ti cosas **tōv**, dice: has decidido buscar a **ʾĔlohīm**.
 
-Su padre [[Ḥanani|Ḥănānī]] había tenido el mismo oficio. Por palabras igual de francas, el padre de Yəhōshāfāt lo había echado en prisión (*2 Crónicas* 16:10).
+Su padre [[Ḥanani|Ḥănānī]] había tenido el mismo oficio. Por palabras igual de francas, el padre de [[Yehoshafat|Yəhōshāfāt]] lo había echado en prisión (*2 Crónicas* 16:10).
 
 ## Unos escritos perdidos
 
-Yéhūʾ también escribió. La historia de Yəhōshāfāt se leía «*en las palabras de Yéhūʾ, hijo de Ḥănānī*» (*2 Crónicas* 20:34). Ya no tenemos ese texto.
+Yéhūʾ también escribió. La historia de [[Yehoshafat|Yəhōshāfāt]] se leía «*en las palabras de Yéhūʾ, hijo de [[Ḥanani|Ḥănānī]]*» (*2 Crónicas* 20:34). Ya no tenemos ese texto.
 
 ## Ver también
 

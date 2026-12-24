@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shaʿaf* / שַׁעַף). No se sabe qué significa este nombre.
 
@@ -15,13 +15,13 @@
 
 Shaʿaf es un hijo de [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], concubina de [[Kalev-fils-de-Ḥetsron|Kālév]]. Es nombrado después de sus dos hermanos mayores, en una frase aparte, con un título: «*padre de [[Madmannah|Madmannāh]]*» (*1 Crónicas* 2:49).
 
-Madmannāh es una ciudad en el extremo mediodía de Yəhūdāh. Shaʿaf es su antepasado o su fundador. El otro [[Shaʿaf-fils-de-Yohday|Shaʿaf]], dos versículos más arriba, no tiene ninguna ciudad a su nombre.
+[[Madmannah|Madmannāh]] es una ciudad en el extremo mediodía de [[Yehudah|Yəhūdāh]]. Shaʿaf es su antepasado o su fundador. El otro [[Shaʿaf-fils-de-Yohday|Shaʿaf]], dos versículos más arriba, no tiene ninguna ciudad a su nombre.
 
 ## Ver también
 
 Sus padres: [[Kalev-fils-de-Ḥetsron|Kālév]], su padre, y [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], su madre.
 
-Sus hermanos y hermanas: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]] y [[Yotam-fils-de-Yohday|Yōthām]], y otros.
+Sus hermanos y hermanas: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] y [[Tirḥanah|Tiřḥănāh]], y otros más.
 
 Su hijo: [[Madmannah|Madmannāh]].
 

@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʿÉlām* / עֵילָם): no se sabe con certeza qué significa este nombre.
 
 ## El nombre de un país lejano
 
-ʿÉlām es también un país, al oriente de Bāvèl. Su ciudad, Shūshan, es aquella donde Nəḥèmyāh servía al rey antes de venir a reparar el muro (*Nehemías* 1:1). Un hombre de este nombre está ahora en la casa de Dios, en Yəřūshālayim, el día de la fiesta. Es el séptimo de una lista de ocho, que sigue a la de los trompetistas (*Nehemías* 12:42). Nada dice que su familia viniera de allá.
+ʿÉlām es también un país, al oriente de [[Bavel|Bāvèl]]. Su ciudad, [[Shushan|Shūshan]], es aquella donde [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] servía al rey antes de venir a reparar el muro (*Nehemías* 1:1). Un hombre de este nombre está ahora en la casa de Dios, en [[Yerushalayim|Yəřūshālayim]], el día de la fiesta. Es el séptimo de una lista de ocho, que sigue a la de los trompetistas (*Nehemías* 12:42). Nada dice que su familia viniera de allá.
 
 ## El mismo nombre
 

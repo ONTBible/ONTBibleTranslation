@@ -7,7 +7,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mallōthī* / מַלּוֹתִי) means “I have spoken”.
 

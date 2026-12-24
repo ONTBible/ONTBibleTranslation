@@ -8,13 +8,13 @@
 - *tsuh*: a very short *uh*, almost swallowed.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsəřī* / צְרִי) is written like a Hebrew word that means “balm”, the scented resin put on wounds.
 
 ## Tsəřī or Yitsřī?
 
-He is the second son of [[Yedutun|Yədūthūn]], the lyre player (*1 Chronicles* 25:3). His name has only three letters in Hebrew. Eight verses later, it has one more. The fourth turn of singing in fact falls to Yitsřī, with his sons and his brothers, twelve in all (*1 Chronicles* 25:11). It is probably the same man: no other son of Yədūthūn matches. The text does not say which of the two forms is the right one.
+He is the second son of [[Yedutun|Yədūthūn]], the lyre player (*1 Chronicles* 25:3). His name has only three letters in Hebrew. Eight verses later, it has one more. The fourth turn of singing in fact falls to Yitsřī, with his sons and his brothers, twelve in all (*1 Chronicles* 25:11). It is probably the same man: no other son of [[Yedutun|Yədūthūn]] matches. The text does not say which of the two forms is the right one.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Zāvād* / זָבָד) means “he has given”, or else “a gift”.
 
 ## A fighter of Dāwid's?
 
-Zāvād is the great-grandson of Yařḥāʿ, the servant who came from Mitsřayim. His father is [[Natan-fils-d-ʿAttay|Nāthān]] and his son [[ʾEflal|ʾÈflāl]] (*1 Chronicles* 2:36-37).
+Zāvād is the great-grandson of [[Yarḥaʿ|Yařḥāʿ]], the servant who came from [[Mitsrayim|Mitsřayim]]. His father is [[Natan-fils-d-ʿAttay|Nāthān]] and his son [[ʾEflal|ʾÈflāl]] (*1 Chronicles* 2:36-37).
 
-Among Dāwid's fighters, we find “*[[Zavad-fils-d-ʾAḥlay|Zāvād]], son of ʾAḥlāy*” (*1 Chronicles* 11:41). Now ʾAḥlāy is the name of the daughter of Shéshān, this man's ancestor. So people have wondered whether he was the same man, called by the name of his ancestress. The texts do not say.
+Among [[Dawid|Dāwid]]'s fighters, we find “[[Zavad-fils-d-ʾAḥlay|Zāvād]]*, son of [[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]*” (*1 Chronicles* 11:41). Now [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] is the name of the daughter of [[Sheshan|Shéshān]], this man's ancestor. So people have wondered whether he was the same man, called by the name of his ancestress. The texts do not say.
 
 ## See also
 

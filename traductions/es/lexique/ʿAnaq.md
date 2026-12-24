@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*ʿĂnāq* / עֲנָק) — la palabra corriente *ʿănāq* dice ==el collar==, lo que se lleva alrededor del cuello. El sentido del nombre no es seguro. Un gran diccionario oye en él ==el cuello largo==, es decir, el hombre de gran estatura. El Talmud juega con el collar: esos hombres eran tan altos que parecían llevar el sol alrededor del cuello. La ONT no decide.
 
@@ -15,9 +15,9 @@ El texto lo escribe casi siempre ==con el artículo==, siete veces de nueve — 
 
 ## Lo que el corpus hace con él
 
-Unos hombres enviados a reconocer el país suben por el [[Nègèv]] hasta [[Ḥèvřōn]]. Allí viven tres hombres, ʾĂḥīman, Shéshay y Talmay — ==los hijos del ʿĂnāq== (*Números* 13:22). El texto añade, como para decir la antigüedad del lugar, que [[Ḥèvřōn]] fue construida siete años antes que Tsoʿan de [[Mitsřayim]].
+Unos hombres enviados a reconocer el país suben por el [[Nègèv]] hasta [[Ḥèvřōn]]. Allí viven tres hombres, [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]], [[Sheshay|Shéshay]] y [[Talmay-fils-de-ʿAnaq|Talmay]] — ==los hijos del ʿĂnāq== (*Números* 13:22). El texto añade, como para decir la antigüedad del lugar, que [[Ḥèvřōn]] fue construida siete años antes que [[Tsoʿan]] de [[Mitsřayim]].
 
-El ʿĂnāq tiene a su vez un padre. [[Ḥèvřōn]] se llamaba Qiřyath-ʾAřbaʿ, ==la ciudad de ʾAřbaʿ==, y ʾAřbaʿ es ==el padre del ʿĂnāq== — el **ʾĀdām** más grande entre los [[ʿĂnāqīm]], dice el texto (*Josué* 14:15; 15:13).
+El ʿĂnāq tiene a su vez un padre. [[Ḥèvřōn]] se llamaba [[Ḥevron|Qiřyath-ʾAřbaʿ]], ==la ciudad de [[ʾArbaʿ|ʾAřbaʿ]]==, y [[ʾArbaʿ|ʾAřbaʿ]] es ==el padre del ʿĂnāq== — el **ʾĀdām** más grande entre los [[ʿĂnāqīm]], dice el texto (*Josué* 14:15; 15:13).
 
 ### Lo que dicen de él los enviados
 
@@ -29,7 +29,7 @@ Más tarde se cita una frase que todo el mundo conoce: «*¿quién se mantendrá
 
 ### Lo que queda de él
 
-[[Kālév]] es uno de los dos enviados que no cedieron al miedo, con [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Números* 14:6-9). Recibe [[Ḥèvřōn]] como parte, y ==expulsa de ella a los tres hijos del ʿĂnāq== (*Josué* 15:14; *Jueces* 1:20). *Jueces* 1:10 dice también que la tribu de Yəhūdāh los golpeó. La ciudad del padre del ʿĂnāq pasa a ser la de [[Kālév]].
+[[Kālév]] es uno de los dos enviados que no cedieron al miedo, con [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Números* 14:6-9). Recibe [[Ḥèvřōn]] como parte, y ==expulsa de ella a los tres hijos del ʿĂnāq== (*Josué* 15:14; *Jueces* 1:20). *Jueces* 1:10 dice también que la tribu de [[Yehudah|Yəhūdāh]] los golpeó. La ciudad del padre del ʿĂnāq pasa a ser la de [[Kālév]].
 
 ## Ver también
 

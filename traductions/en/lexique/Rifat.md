@@ -7,7 +7,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Řīfath* / רִיפַת) is the second son of [[Gomer|Gomèř]]. Flavius Josephus saw in him the Paphlagonians, a people on the shore of the Black Sea, in the north of what is now Turkey. Others have thought of a river on the same seashore, or of faraway mountains. ==Nothing is certain.==
 

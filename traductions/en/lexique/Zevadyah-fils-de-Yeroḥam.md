@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) means “Yāh has given”. *Yāh* is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Zəvadyāh and [[Yozavad-de-Gederah|Yōzāvād]] are in the same troop. Their names are made of the same two pieces, the name of God and the verb *zāvad*, “to give a present”. One puts God at the end, the other at the beginning.
 
-Zəvadyāh came to Tsīqəlag with his brother [[Yoʿeʾlah|Yōʿéʾlāh]]. They are sons of Yəřoḥām, “*from Gədōř*” (*1 Chronicles* 12:8 (12:7)). After him, the story changes place: it moves to the desert.
+Zəvadyāh came to [[Tsiqlag|Tsīqəlag]] with his brother [[Yoʿeʾlah|Yōʿéʾlāh]]. They are sons of [[Yeroḥam-de-Gedor|Yəřoḥām]], “*from [[Gedor-ville-de-Yehudah|Gədōř]]*” (*1 Chronicles* 12:8 (12:7)). After him, the story changes place: it moves to the desert.
 
 ## See also
 

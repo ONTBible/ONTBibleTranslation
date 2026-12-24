@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *kk*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zakkūř* / זַכּוּר). The name comes from the verb *zākhař*, to remember.
 
 ## A father from the tribe of Řəʾūvén
 
-Zakkūř is the first father mentioned in the list of the twelve men whom Moshèh sends to explore Kənaʿan. His son [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]] represents [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] in it (*Numbers* 13:4).
+Zakkūř is the first father mentioned in the list of the twelve men whom [[Mosheh|Moshèh]] sends to explore [[Kenaʿan|Kənaʿan]]. His son [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]] represents [[Reʾuven|Řəʾūvén]] in it (*Numbers* 13:4).
 
-We know nothing else about him. His name was much used: seven other men bear it in the Bible, almost all of them much later, among those who serve in the Temple or who come back from Bāvèl.
+We know nothing else about him. His name was much used: seven other men bear it in the Bible, almost all of them much later, among those who serve in the Temple or who come back from [[Bavel|Bāvèl]].
 
 ## See also
 

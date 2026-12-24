@@ -9,15 +9,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Məhétavʾél* / מְהֵיטַבְאֵל). The name means “**ʾÉl** does good”. You can recognize in it the family of the word **tōv**.
 
 ## The only wife on the list
 
-Eight kings of ʾĔdōm follow one another in *Genesis* 36. For seven of them, no wife is named. The eighth, [[Hadad-mari-de-Mehetavʾel|Hădad]], lives in the city of Pāʿū, and the text adds: “*the **shém** of his **ʾishshāh** was Məhétavʾél*” (*Genesis* 36:39).
+Eight kings of [[ʾEdom|ʾĔdōm]] follow one another in *Genesis* 36. For seven of them, no wife is named. The eighth, [[Hadad-mari-de-Mehetavʾel|Hădad]], lives in the city of [[Paʿu|Pāʿū]], and the text adds: “*the **shém** of his **ʾishshāh** was Məhétavʾél*” (*Genesis* 36:39).
 
-It then gives her mother, [[Matred|Matřéd]], then Mé Zāhāv. *1 Chronicles* 1:50 keeps these three names. No child of hers is known.
+It then gives her mother, [[Matred|Matřéd]], then [[Me-Zahav|Mé Zāhāv]]. *1 Chronicles* 1:50 keeps these three names. No child of hers is known.
 
 ## See also
 

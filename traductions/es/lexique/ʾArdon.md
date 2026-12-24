@@ -8,21 +8,21 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾAřdōn* / אַרְדּוֹן). No se sabe qué significa este nombre.
 
 ## «Los hijos de ella»
 
-El versículo nombra a [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de Ḥètsřōn, y luego a dos mujeres: [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] y [[Yeriʿot|Yəřīʿōth]]. Continúa: «*Y estos son sus hijos: Yéshèř, Shōvāv y ʾAřdōn*» (*1 Crónicas* 2:18).
+El versículo nombra a [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], y luego a dos mujeres: [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] y [[Yeriʿot|Yəřīʿōth]]. Continúa: «*Y estos son sus hijos: [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]] y ʾAřdōn*» (*1 Crónicas* 2:18).
 
-En hebreo, «sus» designa a una mujer: son los hijos de una de las dos. ¿De cuál? Se piensa las más de las veces en ʿĂzūvāh, porque el versículo siguiente habla de su muerte. ʾAřdōn es el último de los tres muchachos. La lista no le da hijos.
+En hebreo, «sus» designa a una mujer: son los hijos de una de las dos. ¿De cuál? Se piensa las más de las veces en [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], porque el versículo siguiente habla de su muerte. ʾAřdōn es el último de los tres muchachos. La lista no le da hijos.
 
 ## Ver también
 
 Sus padres: [[Kalev-fils-de-Ḥetsron|Kālév]], su padre, y [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], su madre.
 
-Sus hermanos y hermanas: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] y [[Geshan|Géshān]], y otros.
+Sus hermanos y hermanas: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] y [[Tirḥanah|Tiřḥănāh]], y otros más.
 
 ## Cómo lo sabemos
 

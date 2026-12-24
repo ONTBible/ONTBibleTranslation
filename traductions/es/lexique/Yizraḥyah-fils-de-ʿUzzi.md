@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yizřaḥyāh* / יִזְרַחְיָה). El nombre significa «Yāh se alzará» o «Yāh brillará», con el verbo que sirve para la salida del sol. Yāh es una forma corta de **YHWH**.
 
 ## El único hijo nombrado de ʿUzzī
 
-El versículo empieza con «*los hijos de ʿUzzī*», en plural, y solo da un nombre: Yizřaḥyāh (*1 Crónicas* 7:3). Por él continúa la familia. Tiene cuatro hijos, y el texto habla de cinco jefes. Yizřaḥyāh es probablemente el quinto, contado con sus hijos. Son de la tribu de Yissākhāř.
+El versículo empieza con «*los hijos de [[ʿUzzi-fils-de-Tolaʿ|ʿUzzī]]*», en plural, y solo da un nombre: Yizřaḥyāh (*1 Crónicas* 7:3). Por él continúa la familia. Tiene cuatro hijos, y el texto habla de cinco jefes. Yizřaḥyāh es probablemente el quinto, contado con sus hijos. Son de la tribu de [[Yissakhar|Yissākhāř]].
 
 ## Ver también
 

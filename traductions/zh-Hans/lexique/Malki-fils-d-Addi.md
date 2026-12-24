@@ -1,0 +1,39 @@
+# Malkī，Addi 的儿子
+
+## 读音
+
+*mal-KI*——重音在 *KI*。
+
+## **Shém**（名字）
+
+（*Malkī* / מַלְכִּי | *Melkhi* / Μελχί）。*路加福音* 用希腊文写下一个希伯来名字，“我的王”。它来自 **mèlèkh**，王。
+
+## 还有王的时候
+
+Malkī 是 [[Neri|Néřī]] 的父亲，[[Addi]] 的儿子（*路加福音* 3:27-28）。按他的位置来看，他应该活在王国末期，那时还有一位 [[Dawid|Dāwid]] 家的 **mèlèkh** 在 [[Yerushalayim|Yəřūshālayim]] 作王。
+
+按名单，他自己也属于这一家，但是没有作过王。[[Malki-fils-d-Ianna|另一个 Malkī]] 比他晚得多，在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 以前五代。
+
+## 另见
+
+家人：父亲 [[Addi]]。
+
+儿子：[[Neri|Néřī]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Malki-fils-d-Ianna|Malkī，Ianna 的儿子]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 3197。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · מַלְכִּי
+
+新约是希腊文的，只这样写这个名字：Μελχί。这里给出的希伯来文，是站在它背后的那个名字。

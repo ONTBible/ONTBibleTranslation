@@ -9,19 +9,19 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallūm* / שַׁלּוּם). El nombre significa quizá «retribución», lo que se le devuelve a alguien por lo que hizo.
 
 ## Un asesinato delante de todos
 
-En Shoməřōn reina desde hace seis meses [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]], último heredero de una familia que está en el poder desde hace cuatro generaciones. Shallūm conspira contra él. No lo mata en secreto: lo hiere delante del pueblo, y luego reina en su lugar (*2 Reyes* 15:10). El libro no explica qué quería.
+En [[Shomron|Shoməřōn]] reina desde hace seis meses [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]], último heredero de una familia que está en el poder desde hace cuatro generaciones. Shallūm conspira contra él. No lo mata en secreto: lo hiere delante del pueblo, y luego reina en su lugar (*2 Reyes* 15:10). El libro no explica qué quería.
 
 ## Un mes de reinado
 
-==Aguanta un mes.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], hijo de [[Gadi|Gādī]], sube de Tiřtsāh, la antigua capital. Entra en Shoməřōn, mata a Shallūm y llega a ser **mèlèkh** (*2 Reyes* 15:13-14).
+==Aguanta un mes.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], hijo de [[Gadi|Gādī]], sube de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], la antigua capital. Entra en [[Shomron|Shoməřōn]], mata a Shallūm y llega a ser **mèlèkh** (*2 Reyes* 15:13-14).
 
-El libro de los *Reyes* juzga a cada **mèlèkh** de Yisřāʾél, casi siempre mal. Sobre Shallūm no da ninguna opinión. Solo remite a otro libro, hoy perdido, para «*la conspiración que urdió*» (*2 Reyes* 15:15).
+El libro de los *Reyes* juzga a cada **mèlèkh** de [[Yisraʾel|Yisřāʾél]], casi siempre mal. Sobre Shallūm no da ninguna opinión. Solo remite a otro libro, hoy perdido, para «*la conspiración que urdió*» (*2 Reyes* 15:15).
 
 ## Ver también
 

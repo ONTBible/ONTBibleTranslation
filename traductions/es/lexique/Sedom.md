@@ -7,7 +7,7 @@
 - *se*: una *e* brevísima, casi comida.
 - *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Sədom* / סְדֹם) es una de las ciudades de la llanura del [[Yarden|Yařdén]]. No se sabe qué significa su nombre. ==Tampoco se sabe dónde estaba.==
 

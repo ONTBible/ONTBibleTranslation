@@ -6,15 +6,15 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Bèlaʿ* / בֶּלַע). The same word means “what is swallowed”. We do not know whether that is the meaning of the name.
 
 ## Too many flocks
 
-Bèlaʿ, of the tribe of Řəʾūvén, lives east of the Salt Sea, from ʿĂřoʿéř to Nəvō (*1 Chronicles* 5:8). Nəvō is also the name of the mountain from which Moshèh looked at the land before dying.
+Bèlaʿ, of the tribe of [[Reʾuven|Řəʾūvén]], lives east of the Salt Sea, from [[ʿAroʿer|ʿĂřoʿéř]] to [[Nevo|Nəvō]] (*1 Chronicles* 5:8). [[Nevo|Nəvō]] is also the name of the mountain from which [[Mosheh|Moshèh]] looked at the land before dying.
 
-Toward the east, he goes as far as the entrance of the desert, the one that stretches from the river Pəřāth. The text gives the reason: “*their flocks had multiplied in the land of Gilʿād*” (*1 Chronicles* 5:9). The verse speaks of him, then of all his people.
+Toward the east, he goes as far as the entrance of the desert, the one that stretches from the river [[Prat|Pəřāth]]. The text gives the reason: “*their flocks had multiplied in the land of [[Gilʿad|Gilʿād]]*” (*1 Chronicles* 5:9). The verse speaks of him, then of all his people.
 
 ## See also
 

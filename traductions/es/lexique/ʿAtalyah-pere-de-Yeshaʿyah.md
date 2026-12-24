@@ -8,15 +8,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂthalyāh* / עֲתַלְיָה). El nombre significa quizá «Yāh es elevado». Yāh es una forma corta de **YHWH**.
 
 ## El nombre de una reina
 
-Este nombre sirve para los hombres y para las mujeres. La más conocida es una reina de Yəhūdāh, ʿĂthalyāh, que tomó el poder haciendo matar a la familia real (*2 Reyes* 11:1).
+Este nombre sirve para los hombres y para las mujeres. La más conocida es una reina de [[Yehudah|Yəhūdāh]], [[ʿAtalyah|ʿĂthalyāh]], que tomó el poder haciendo matar a la familia real (*2 Reyes* 11:1).
 
-Este es un hombre de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], exiliada en Bāvèl. Su hijo [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] trae de allí a setenta hombres con ʿÈzřāʾ (*Esdras* 8:7). No se sabe nada más de él.
+Este es un hombre de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], exiliada en [[Bavel|Bāvèl]]. Su hijo [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] trae de allí a setenta hombres con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:7). No se sabe nada más de él.
 
 ## Ver también
 

@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Pəřūdāʾ* / פְּרוּדָא) may come from *pāřad*, to separate.
 

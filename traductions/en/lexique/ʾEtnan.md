@@ -8,13 +8,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈthnan* / אֶתְנַן). A Hebrew word written in the same way means “a payment”, “a present given as payment”. We do not know if the name comes from it.
 
 ## The third son of Ḥèlʾāh
 
-ʾÈthnan closes the verse of the sons of [[Ḥelʾah|Ḥèlʾāh]], after [[Tseret|Tsèřèth]] and [[Yitsḥar|Yitsḥař]] (*1 Chronicles* 4:7). Their father is ʾAshḥūř, the ancestor of the town of Təqōaʿ. His name is sometimes compared with that of a town in the south of Yəhūdāh, Yithnān (*Joshua* 15:23). The sons in these lists often bear the name of a place. For him, it is only a guess.
+ʾÈthnan closes the verse of the sons of [[Ḥelʾah|Ḥèlʾāh]], after [[Tseret|Tsèřèth]] and [[Yitsḥar|Yitsḥař]] (*1 Chronicles* 4:7). Their father is [[ʾAshḥur|ʾAshḥūř]], the ancestor of the town of [[Teqoaʿ|Təqōaʿ]]. His name is sometimes compared with that of a town in the south of [[Yehudah|Yəhūdāh]], [[Yitnan|Yithnān]] (*Joshua* 15:23). The sons in these lists often bear the name of a place. For him, it is only a guess.
 
 ## See also
 

@@ -10,7 +10,7 @@
 - *oo*: as in “moon”.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥăvaqqūq* / חֲבַקּוּק) — ==the etymology is debated==, and the ONT does not decide. Some read in it *ḥāvaq* (חָבַק), ==to embrace, to hold tight in one's arms==, with the last consonant doubled: ==the embrace==, or the one who embraces. Others hear in it the Akkadian name of a plant, *ḫabbaqūqu*, which was grown in the gardens of kings and served at their table. The two readings do not say the same thing, and the text makes no use of either.
 

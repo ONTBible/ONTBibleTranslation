@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
 
-## El shém
+## El **Shém**
 
 Una casa está terminada. Los muros aguantan, el techo está puesto, y sin embargo nadie vive todavía en ella. Falta el día en que se entra. Ese día se llama *ḥānakh* (*ḥānakh* / חָנַךְ).
 
@@ -75,4 +75,4 @@ Otras tres personas lo llevan.
 
 — · חֲנוֹךְ
 
-Los diccionarios dan un solo número a este nombre, 2585, y dos hombres lo llevan en el *Génesis*. Ninguna de las dos páginas lo lleva, porque designa tanto a uno como al otro.
+Los diccionarios dan un solo número a este nombre, 2585, y cuatro hombres llevan este nombre en el *Génesis*. El número es el de todos ellos.

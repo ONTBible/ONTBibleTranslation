@@ -9,19 +9,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
 
 ## ¿Quién es el Shilonī?
 
-Zəkhařyāh es un antepasado de [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], un jefe de Yəhūdāh que habita en Yəřūshālayim. Por encima de él, el versículo ya no da un nombre sino un apodo. Es «*hijo del Shilonī*» (*Nehemías* 11:5).
+Zəkhařyāh es un antepasado de [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], un jefe de [[Yehudah|Yəhūdāh]] que habita en [[Yerushalayim|Yəřūshālayim]]. Por encima de él, el versículo ya no da un nombre sino un apodo. Es «*hijo del [[Shiloh|Shilonī]]*» (*Nehemías* 11:5).
 
-Esta palabra se entiende de dos maneras. Puede designar a un hombre de la ciudad de Shiloh. Puede designar también a la familia de Shélāh, uno de los hijos de Yəhūdāh: esta lleva un nombre muy cercano, Shélānī (*Números* 26:20). El texto no decide.
+Esta palabra se entiende de dos maneras. Puede designar a un hombre de la ciudad de [[Shiloh]]. Puede designar también a la familia de [[Shelah|Shélāh]], uno de los hijos de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]: esta lleva un nombre muy cercano, [[Shelah|Shélānī]] (*Números* 26:20). El texto no decide.
 
 ## Ver también
 
-Su casa: Shilonī, su antepasado.
+Su casa: [[Shiloh|Shilonī]], su antepasado.
 
 Su hijo: [[Yoyariv-fils-de-Zekharyah|Yōyāřīv]].
 

@@ -6,27 +6,27 @@
 
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Qénī* / קֵינִי). El nombre tiene las letras de *qayin* (קַיִן), que designa una vez ==una lanza== (*2 Samuel* 21:16). En árabe, una palabra vecina significa «herrero». De ahí se sacó la imagen de ==un pueblo de herreros==, que llevaba su fragua de campamento en campamento.
 
 La imagen es hermosa, y quizá sea verdadera. Pero ningún versículo muestra a un Qénī delante de un yunque. Lo que se ve de ellos son tiendas.
 
-El nombre toca también el de [[Qayin]]. *Jueces* 4:11 llama incluso a su pueblo *Qayin*. El texto no cuenta ningún vínculo entre ellos y el hijo del **ʾĀdām**.
+El nombre toca también el de [[Qayin]]. *Jueces* 4:11 llama incluso a su pueblo [[Qayin|Qayin]]. El texto no cuenta ningún vínculo entre ellos y el hijo del **ʾĀdām**.
 
 ## Los primeros de la lista
 
 Cuando **YHWH** promete el país a [[ʾAvřām]], nombra diez pueblos que lo habitan. ==Los Qénī van a la cabeza== (*Génesis* 15:19). Viven al mediodía, al borde del desierto.
 
-Bilʿām, desde lo alto de una montaña, juega con su nombre. *Qén* es un nido: «*tu morada es sólida, tu nido está puesto en la roca*» (*Números* 24:21).
+[[Bilʿam|Bilʿām]], desde lo alto de una montaña, juega con su nombre. *Qén* es un nido: «*tu morada es sólida, tu nido está puesto en la roca*» (*Números* 24:21).
 
 ## Unos vecinos fieles
 
-Los encontramos siempre muy cerca de Yisřāʾél, y casi nunca mezclados con él:
+Los encontramos siempre muy cerca de [[Yisraʾel|Yisřāʾél]], y casi nunca mezclados con él:
 
 - a la familia del suegro de [[Mosheh|Moshèh]] la llaman *Qénī* (*Jueces* 1:16);
-- Yāʿél, la **ʾishshāh** de Ḥèvèř el Qénī, recibe en su tienda a un comandante enemigo que huye, y lo mata con una estaca (*Jueces* 4:17-21);
-- Shāʾūl, antes de atacar a los vecinos de ellos, les dice que se alejen: «*tú actuaste con **ḥèsèd** con todos los hijos de Yisřāʾél, cuando subían de [[Mitsřayim]]*» (*1 Samuel* 15:6).
+- [[Yaʿel|Yāʿél]], la **ʾishshāh** de [[Ḥever-le-Qeni|Ḥèvèř]] el Qénī, recibe en su tienda a un comandante enemigo que huye, y lo mata con una estaca (*Jueces* 4:17-21);
+- [[Shaʾul-fils-de-Qish|Shāʾūl]], antes de atacar a los vecinos de ellos, les dice que se alejen: «*tú actuaste con **ḥèsèd** con todos los hijos de [[Yisraʾel|Yisřāʾél]], cuando subían de [[Mitsřayim]]*» (*1 Samuel* 15:6).
 
 Un pueblo de la lista, y sin embargo un amigo. ==Se recuerda lo que hicieron en el camino.==
 

@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Səřāyāh* / שְׂרָיָה). The name means “YHWH persists”. *Yāh* is a short form of **YHWH**. [[Barukh|Bāřūkh]], who writes at the dictation of Yiřməyāhū, is his brother.
+(*Səřāyāh* / שְׂרָיָה). The name means “Yāh persists”. *Yāh* is a short form of **YHWH**. [[Barukh|Bāřūkh]], who writes at the dictation of [[Yirmeyahu|Yiřməyāhū]], is his brother.
 
 ## A stone in the Pəřāth
 
-Səřāyāh is the **sař** of the halts: he is in charge of the stages of the journey. He goes with [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] to Bāvèl, in the fourth year of his reign (*Jeremiah* 51:59).
+Səřāyāh is the **sař** of the halts: he is in charge of the stages of the journey. He goes with [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] to [[Bavel|Bāvèl]], in the fourth year of his reign (*Jeremiah* 51:59).
 
-[[Yirmeyahu|Yiřməyāhū]] entrusts him with a scroll in which he has written all the disaster that will come upon Bāvèl. Once there, Səřāyāh is to read it, tie a stone to it, throw it into the middle of the river Pəřāth and say: “*So shall Bāvèl sink, and it will not rise again*” (*Jeremiah* 51:64). The story stops on this order. It does not tell how Səřāyāh carried it out.
+[[Yirmeyahu|Yiřməyāhū]] entrusts him with a scroll in which he has written all the disaster that will come upon [[Bavel|Bāvèl]]. Once there, Səřāyāh is to read it, tie a stone to it, throw it into the middle of the river [[Prat|Pəřāth]] and say: “*So shall [[Bavel|Bāvèl]] sink, and it will not rise again*” (*Jeremiah* 51:64). The story stops on this order. It does not tell how Səřāyāh carried it out.
 
 ## See also
 

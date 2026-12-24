@@ -7,9 +7,9 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Nāḥōř* / נָחוֹר). ==The meaning of the name is obscure.== People hear in it a rare root that speaks of ==the noisy breath of horses==: *Jeremiah* 8:16 speaks of the “*naḥřath* of his horses”, their snorting, which is heard from as far as Dān. The link with this man is not established, and the text explains nothing.
+(*Nāḥōř* / נָחוֹר). ==The meaning of the name is obscure.== People hear in it a rare root that speaks of ==the noisy breath of horses==: *Jeremiah* 8:16 speaks of the “*naḥřath* of his horses”, their snorting, which is heard from as far as [[Dan|Dān]]. The link with this man is not established, and the text explains nothing.
 
 This name was already that of his grandfather, [[Naḥor-fils-de-Serug|Nāḥōř]], son of [[Serug|Səřūg]] (*Genesis* 11:22-26). The grandson received it.
 
@@ -17,15 +17,15 @@ This name was already that of his grandfather, [[Naḥor-fils-de-Serug|Nāḥō�
 
 [[Tèřaḥ]] leaves [[ʾŪř Kasdīm]]. The text names those he takes with him: [[ʾAvřām]], [[Lōt]], [[Sarai|Sāřay]] (*Genesis* 11:31). ==Nāḥōř is not in the sentence.==
 
-He does not disappear for all that. He has taken as his **ʾishshāh** his niece [[Milkāh]], and one day the news reaches his brother: she has given him eight sons (*Genesis* 22:20-23). One of them, Bəthūʾél, is the father of Řivqāh.
+He does not disappear for all that. He has taken as his **ʾishshāh** his niece [[Milkāh]], and one day the news reaches his brother: she has given him eight sons (*Genesis* 22:20-23). One of them, [[Betuʾel|Bəthūʾél]], is the father of [[Rivqah|Řivqāh]].
 
-Then people come back to him. The servant of [[ʾAvřāhām]] loads ten camels and leaves for “*the city of Nāḥōř*”, to look for an **ʾishshāh** for Yitsḥāq (*Genesis* 24:10). Later, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] asks some shepherds: “*do you know Lāvān, son of Nāḥōř?*” (*Genesis* 29:5).
+Then people come back to him. The servant of [[ʾAvřāhām]] loads ten camels and leaves for “*the city of Nāḥōř*”, to look for an **ʾishshāh** for [[Yitsḥaq|Yitsḥāq]] (*Genesis* 24:10). Later, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] asks some shepherds: “*do you know [[Lavan|Lāvān]], son of Nāḥōř?*” (*Genesis* 29:5).
 
 ==The house that did not come becomes the one where they go to find wives.==
 
 ## The god of Nāḥōř
 
-The two branches do not merge. When Lāvān and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] make a covenant, each has his guarantor: “*the God of [[ʾAvřāhām]] and the god of Nāḥōř*” (*Genesis* 31:53). And *Joshua* 24:2 says it plainly: beyond the river, the fathers “*served other **ʾĕlohīm***”.
+The two branches do not merge. When [[Lavan|Lāvān]] and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] make a covenant, each has his guarantor: “*the God of [[ʾAvřāhām]] and the god of Nāḥōř*” (*Genesis* 31:53). And *Joshua* 24:2 says it plainly: beyond the river, the fathers “*served other **ʾĕlohīm***”.
 
 ## A city of the same name
 

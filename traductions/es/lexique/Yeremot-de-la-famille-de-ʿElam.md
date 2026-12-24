@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת): no se sabe qué significa este nombre.
 
 ## Entre ʿAvdī y ʾÉliyyāh
 
-Yəřémōth es el penúltimo de los seis hombres de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] que tomaron mujeres extranjeras (*Esdras* 10:26). No se conoce ni a su padre, ni su ciudad, ni el pueblo de su mujer. En el versículo siguiente, se cita a otro [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]] en otra familia, la de Zattūʾ. Un [[Yeremot-de-la-famille-de-Bani|tercero]] sigue en la de Bānī. Son tres hombres distintos, anotados por la misma investigación, después de la vuelta de Bāvèl.
+Yəřémōth es el penúltimo de los seis hombres de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] que tomaron mujeres extranjeras (*Esdras* 10:26). No se conoce ni a su padre, ni su ciudad, ni el pueblo de su mujer. En el versículo siguiente, se cita a otro [[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]] en otra familia, la de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]. Un [[Yeremot-de-la-famille-de-Bani|tercero]] sigue en la de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]. Son tres hombres distintos, anotados por la misma investigación, después de la vuelta de [[Bavel|Bāvèl]].
 
 ## El mismo nombre
 

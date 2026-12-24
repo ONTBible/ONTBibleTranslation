@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי) comes from *zākhař*, to remember.
 
 ## A common name, a distant tribe
 
-Twelve men are called Zikhřī in the Bible. To know which one this is, you have to look at his tribe and his son. He is from [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], east of the Yařdén, and his son [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]] is its leader under Dāwid (*1 Chronicles* 27:16). That is all the text tells us about him. Several of the others are from Binyāmin or from Léwī.
+Twelve men are called Zikhřī in the Bible. To know which one this is, you have to look at his tribe and his son. He is from [[Reʾuven|Řəʾūvén]], east of the [[Yarden|Yařdén]], and his son [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]] is its leader under [[Dawid|Dāwid]] (*1 Chronicles* 27:16). That is all the text tells us about him. Several of the others are from [[Binyamin|Binyāmin]] or from [[Lewi|Léwī]].
 
 ## See also
 

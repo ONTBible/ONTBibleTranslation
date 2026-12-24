@@ -8,15 +8,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) means “**ʾÉl** has heard”.
 
 ## Of royal descent
 
-He is named only to introduce his grandson, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], the man who kills the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] at Mitspāh. Usually, the father's name is enough. Here, the text adds ʾĔlīshāmāʿ's, then: “*of royal descent*” (*2 Kings* 25:25).
+He is named only to introduce his grandson, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], the man who kills the governor [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] at [[Mitspah|Mitspāh]]. Usually, the father's name is enough. Here, the text adds ʾĔlīshāmāʿ's, then: “*of royal descent*” (*2 Kings* 25:25).
 
-So the murderer was of the blood of the kings of Yəhūdāh. A son of Dāwid was also called ʾĔlīshāmāʿ, and a scribe of king Yəhōyāqīm had this name. The text does not connect this man to either of them.
+So the murderer was of the blood of the kings of [[Yehudah|Yəhūdāh]]. A son of [[Dawid|Dāwid]] was also called [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ]], and a scribe of king [[Yehoyaqim|Yəhōyāqīm]] had this name. The text does not connect this man to either of them.
 
 ## See also
 

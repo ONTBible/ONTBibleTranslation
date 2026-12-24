@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת): we do not know what this name means.
 
 ## Leader of Naftālī
 
-When Dāwid reigns over all Yisřāʾél, each tribe keeps a leader of its own. For [[Naftali|Naftālī]], it is Yəřīmōth, son of [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]] (*1 Chronicles* 27:19). The same book names four other men called Yəřīmōth, including [[Yerimot-fils-de-Heman|a son of Hémān]] who sings at the sanctuary at the same time (*1 Chronicles* 25:4). One is a singer, the other leads a tribe of the north.
+When [[Dawid|Dāwid]] reigns over all [[Yisraʾel|Yisřāʾél]], each tribe keeps a leader of its own. For [[Naftali|Naftālī]], it is Yəřīmōth, son of [[ʿAzriʾel-de-la-tribu-de-Naftali|ʿAzřīʾél]] (*1 Chronicles* 27:19). The same book names four other men called Yəřīmōth, including [[Yerimot-fils-de-Heman|a son of Hémān]] who sings at the sanctuary at the same time (*1 Chronicles* 25:4). One is a singer, the other leads a tribe of the north.
 
 ## See also
 

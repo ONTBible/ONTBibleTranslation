@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂsařʾél* / אֲשַׂרְאֵל). El nombre termina en **ʾÉl**, Dios. El sentido del comienzo no es seguro.
 
 ## El último de cuatro hermanos
 
-ʾĂsařʾél es hijo de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], y cierra la línea después de Zīf, Zīfāh y [[Tireyaʾ|Tīřəyāʾ]] (*1 Crónicas* 4:16). El primero de esos hermanos lleva el nombre de una ciudad de Yəhūdāh, cerca de Ḥèvřōn. La familia vivía, pues, probablemente por ese lado. El padre y este hijo tienen los dos la palabra **ʾÉl** en su nombre. Los otros tres no la tienen.
+ʾĂsařʾél es hijo de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], y cierra la línea después de [[Zif|Zīf]], [[Zifah|Zīfāh]] y [[Tireyaʾ|Tīřəyāʾ]] (*1 Crónicas* 4:16). El primero de esos hermanos lleva el nombre de una ciudad de [[Yehudah|Yəhūdāh]], cerca de [[Ḥevron|Ḥèvřōn]]. La familia vivía, pues, probablemente por ese lado. El padre y este hijo tienen los dos la palabra **ʾÉl** en su nombre. Los otros tres no la tienen.
 
 ## Ver también
 

@@ -6,15 +6,15 @@
 
 - *g*: always hard, as in “garden”.
 
-## The shém
+## The **Shém**
 
-(*Nangai* / Ναγγαί). We do not know what this name means. Some connect it with *Nogah*, “brightness”. A son of Dāwid was called that (*1 Chronicles* 3:7). But this is not proven.
+(*Nangai* / Ναγγαί). We do not know what this name means. Some connect it with [[Nogah|Nogah]], “brightness”. A son of [[Dawid|Dāwid]] was called that (*1 Chronicles* 3:7). But this is not proven.
 
 ## At the end of the verse
 
 The text places Nangai last in *Luke* 3:25, after [[Esli]], his son. His father [[Maat|Maath]] opens the next verse.
 
-The division into verses is recent: it dates from the 16th century. In the text of *Luke*, the names follow one another without any break, and Nangai leads straight to Maath.
+The division into verses is recent: it dates from the 16th century. In the text of *Luke*, the names follow one another without any break, and Nangai leads straight to [[Maat|Maath]].
 
 ## See also
 

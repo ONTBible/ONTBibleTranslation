@@ -9,17 +9,17 @@
 - *s*: la de «sol», también entre dos vocales.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīsāmākh* / אֲחִיסָמָךְ). El nombre significa «Mi hermano ha sostenido».
 
 ## El padre del artesano
 
-ʾĂḥīsāmākh es de la tribu de Dān. Se lo conoce por su hijo, [[ʾOholiʾav|ʾOhŏlīʾāv]], uno de los dos hombres que dirigen la obra de la tienda de **YHWH**.
+ʾĂḥīsāmākh es de la tribu de [[Dan|Dān]]. Se lo conoce por su hijo, [[ʾOholiʾav|ʾOhŏlīʾāv]], uno de los dos hombres que dirigen la obra de la tienda de **YHWH**.
 
-Su nombre vuelve tres veces, siempre de la misma manera: «*ʾOhŏlīʾāv, hijo de ʾĂḥīsāmākh, de la tribu de Dān*». La primera vez, **YHWH** elige a los artesanos (*Éxodo* 31:6). La segunda, Moshèh los presenta al pueblo (*Éxodo* 35:34). La tercera, el trabajo está terminado y se hacen las cuentas (*Éxodo* 38:23).
+Su nombre vuelve tres veces, siempre de la misma manera: «[[ʾOholiʾav|ʾOhŏlīʾāv]]*, hijo de ʾĂḥīsāmākh, de la tribu de [[Dan|Dān]]*». La primera vez, **YHWH** elige a los artesanos (*Éxodo* 31:6). La segunda, [[Mosheh|Moshèh]] los presenta al pueblo (*Éxodo* 35:34). La tercera, el trabajo está terminado y se hacen las cuentas (*Éxodo* 38:23).
 
-¿Ejercía el mismo oficio que su hijo? El texto no lo precisa. Solo dice que la habilidad de ʾOhŏlīʾāv le viene de **YHWH**.
+¿Ejercía el mismo oficio que su hijo? El texto no lo precisa. Solo dice que la habilidad de [[ʾOholiʾav|ʾOhŏlīʾāv]] le viene de **YHWH**.
 
 ## Ver también
 

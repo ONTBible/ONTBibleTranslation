@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾŌfīř* / אוֹפִיר). The text does not explain this name. But it attaches a word to it, almost every time: ==gold==.
 
@@ -15,15 +15,15 @@
 
 When a poet looks for the most precious thing there is, he says ʾŌfīř. In *Job* 28:16, **ḥokhmāh** “*is not weighed against the gold of ʾŌfīř*”. In *Psalm* 45:10 (45:9), a queen stands at the right hand of the king, dressed in this gold.
 
-It was not only an image. At Tell Qasile, in present-day Tel Aviv, a broken piece of pottery was found. A scribe had noted on it, around the year 700 BCE: ==“*gold of ʾŌfīř, for Béth-Ḥořōn, 30 shekels*”==. So the gold of ʾŌfīř passed from hand to hand, and it was entered in the accounts.
+It was not only an image. At Tell Qasile, in present-day Tel Aviv, a broken piece of pottery was found. A scribe had noted on it, around the year 700 BCE: ==“*gold of ʾŌfīř, for [[Bet-Ḥoron|Béth-Ḥōřōn]], 30 shekels*”==. So the gold of ʾŌfīř passed from hand to hand, and it was entered in the accounts.
 
 ## The ships of Shəlomoh
 
-Shəlomoh has ships built at ʿÈtsyōn-Gèvèř, on the Red Sea. Sailors from Tsoř go on board, because they know the sea. They go to ʾŌfīř and bring back four hundred and twenty talents of gold (*1 Kings* 9:26-28). They also bring back a rare wood, from which the king makes supports for the House of **YHWH**, lyres and harps (*1 Kings* 10:11-12).
+[[Shelomoh|Shəlomoh]] has ships built at [[ʿEtsyon-Gever|ʿÈtsyōn-Gèvèř]], on the Red Sea. Sailors from [[Tsor|Tsoř]] go on board, because they know the sea. They go to ʾŌfīř and bring back four hundred and twenty talents of gold (*1 Kings* 9:26-28). They also bring back a rare wood, from which the king makes supports for the House of **YHWH**, lyres and harps (*1 Kings* 10:11-12).
 
-And the gold, did it go to the House? *Chronicles* tells that Dāwid had already given “*three thousand talents of gold, of the gold of ʾŌfīř*”, ==to cover its walls with it== (*1 Chronicles* 29:4).
+And the gold, did it go to the House? *Chronicles* tells that [[Dawid|Dāwid]] had already given “*three thousand talents of gold, of the gold of ʾŌfīř*”, ==to cover its walls with it== (*1 Chronicles* 29:4).
 
-Later, Yəhōshāfāt wanted to make the voyage again. His ships were wrecked before they had even set out (*1 Kings* 22:49 (22:48)).
+Later, [[Yehoshafat|Yəhōshāfāt]] wanted to make the voyage again. His ships were wrecked before they had even set out (*1 Kings* 22:49 (22:48)).
 
 ## Where is ʾŌfīř?
 

@@ -9,33 +9,33 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Yāřovʿām* / יָרָבְעָם). The name perhaps means “the people pleads its cause”. It contains the word *ʿam*, the people. The first **mèlèkh** of Yisřāʾél after the separation from Yəhūdāh already had this name.
+(*Yāřovʿām* / יָרָבְעָם). The name perhaps means “the people pleads its cause”. It contains the word *ʿam*, the people. The first **mèlèkh** of [[Yisraʾel|Yisřāʾél]] after the separation from [[Yehudah|Yəhūdāh]] already had this name.
 
 ## Forty-one years
 
-Yāřovʿām succeeds his father [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] and reigns forty-one years at Shoməřōn (*2 Kings* 14:23). No other **mèlèkh** of Yisřāʾél reigned so long.
+Yāřovʿām succeeds his father [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] and reigns forty-one years at [[Shomron|Shoməřōn]] (*2 Kings* 14:23). No other **mèlèkh** of [[Yisraʾel|Yisřāʾél]] reigned so long.
 
 The book of *Kings* judges him in one line. He did what is **řaʿ**, like the first Yāřovʿām, the one of the golden calves.
 
 ## The borders recovered
 
-And yet, in his reign, the country recovers its old limits, from Ləvōʾ Ḥămāth, in the north, to the Sea of Salt, the Dead Sea. A **nāvīʾ** had announced it: Yōnāh, son of [[ʾAmittay|ʾĂmittay]] (*2 Kings* 14:25).
+And yet, in his reign, the country recovers its old limits, from [[Levoʾ-Ḥamat|Ləvōʾ Ḥămāth]], in the north, to the Sea of Salt, the Dead Sea. A **nāvīʾ** had announced it: [[Yonah|Yōnāh]], son of [[ʾAmittay|ʾĂmittay]] (*2 Kings* 14:25).
 
-The text gives the reason for it. ==**YHWH** saw the misery of Yisřāʾél, “*very bitter*”, and no one to help it.== He saved them by the hand of Yāřovʿām (*2 Kings* 14:26-27). *2 Kings* 14:28 adds that he took back Dammèsèq and Ḥămāth.
+The text gives the reason for it. ==**YHWH** saw the misery of [[Yisraʾel|Yisřāʾél]], “*very bitter*”, and no one to help it.== He saved them by the hand of Yāřovʿām (*2 Kings* 14:26-27). *2 Kings* 14:28 adds that he took back [[Dammeseq|Dammèsèq]] and [[Ḥamat|Ḥămāth]].
 
 ## A shepherd at Béth ʾÉl
 
-It is in these years that [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] speaks, a man who raises livestock, come from Yəhūdāh. At Béth ʾÉl, where the **mèlèkh** has his place of worship, he repeats a word of **YHWH**: “*I will rise against the house of Yāřovʿām with the sword*” (*Amos* 7:9).
+It is in these years that [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] speaks, a man who raises livestock, come from [[Yehudah|Yəhūdāh]]. At [[Bet-ʾEl|Béth ʾÉl]], where the **mèlèkh** has his place of worship, he repeats a word of **YHWH**: “*I will rise against the house of Yāřovʿām with the sword*” (*Amos* 7:9).
 
-[[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]], the **kohén** of the place, warns the **mèlèkh** at once. He changes the sentence a little: “*By the sword Yāřovʿām will die*” (*Amos* 7:11). ʿĀmōs had spoken of his house, that is, of his family. Then the **kohén** orders ʿĀmōs to go back home. The text reports no answer from Yāřovʿām.
+[[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]], the **kohén** of the place, warns the **mèlèkh** at once. He changes the sentence a little: “*By the sword Yāřovʿām will die*” (*Amos* 7:11). [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] had spoken of his house, that is, of his family. Then the **kohén** orders [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] to go back home. The text reports no answer from Yāřovʿām.
 
 He dies without the book speaking of a sword. It is his son [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] who is murdered, after six months of reign (*2 Kings* 15:8-10).
 
 ## A date for others
 
-*Hosea* 1:1 and *Amos* 1:1 use his reign to say in what period they are set. *1 Chronicles* 5:17 recalls that in his time a count was made of the families settled east of the Yařdén.
+*Hosea* 1:1 and *Amos* 1:1 use his reign to say in what period they are set. *1 Chronicles* 5:17 recalls that in his time a count was made of the families settled east of the [[Yarden|Yařdén]].
 
 ## See also
 

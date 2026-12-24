@@ -9,7 +9,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *oo*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yədūthūn* / יְדוּתוּן) — a name usually connected with *yādāh* (*yādāh* / יָדָה), ==to give thanks, to celebrate, to acknowledge==: the root of *hōdū*, *celebrate*, and of *tōdāh*, thanksgiving. Exactly how the name was formed remains uncertain, and the text does not explain it. But twice, when the text says what Yədūthūn does, it puts the root very close to the name: he is there ==to celebrate== **YHWH**, *lə-hodōth* (1 Chronicles 16:41; likewise 25:3).
 
@@ -17,21 +17,21 @@
 
 ## What the corpus does with it
 
-He is one of the ==three leaders of the singing== whom [[Dāwid]] sets before **YHWH**, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and Hémān. When the ark is in Yəřūshālayim, Hémān and Yədūthūn are with the trumpets and the cymbals, ==to celebrate **YHWH**, for his **ḥèsèd** is for the **ʿōlām**== (1 Chronicles 16:41-42).
+He is one of the ==three leaders of the singing== whom [[Dāwid]] sets before **YHWH**, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and [[Heman-le-chanteur|Hémān]]. When the ark of **YHWH** is in [[Yerushalayim|Yəřūshālayim]], [[Heman-le-chanteur|Hémān]] and Yədūthūn are with the trumpets and the cymbals, ==to celebrate **YHWH**, for his **ḥèsèd** is for the **ʿōlām**== (1 Chronicles 16:41-42).
 
-His six sons play under his direction, and the text says of him that he ==prophesies with the lyre, to celebrate and praise **YHWH**== (1 Chronicles 25:3). As for ʾĀsāf, singing is placed among the ways of prophesying.
+His six sons play under his direction, and the text says of him that he ==prophesies with the lyre, to celebrate and praise **YHWH**== (1 Chronicles 25:3). As for [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], singing is placed among the ways of prophesying.
 
-When the ark goes up to the city, another list gives another name for the third leader, ʾÉthān (1 Chronicles 15:17 and 15:19). Many readers think it is the same man under two names; the text does not say so.
+When the ark goes up to the city, another list gives another name for the third leader, [[ʾEtan-fils-de-Qishi|ʾÉthān]] (1 Chronicles 15:17 and 15:19). Many readers think it is the same man under two names; the text does not say so.
 
 ### The house filled
 
-On the day when [[Shelomoh|Shəlomoh]] consecrates the house, the Ləwiyyim who sing are there, those of ʾĀsāf, of Hémān and of Yədūthūn, dressed in linen, with the cymbals, the harps and the lyres, standing to the east of the altar; with them, a hundred and twenty **kohănīm** sounding trumpets (2 Chronicles 5:12).
+On the day when [[Shelomoh|Shəlomoh]] consecrates the house, the [[Lewi|Ləwiyyim]] who sing are there, those of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], of [[Heman-le-chanteur|Hémān]] and of Yədūthūn, dressed in linen, with the cymbals, the harps and the lyres, standing to the east of the altar; with them, a hundred and twenty **kohănīm** sounding trumpets (2 Chronicles 5:12).
 
 ==And they were as one, to make a single voice heard==, to praise and celebrate **YHWH**: for he is **tōv**, for his **ḥèsèd** is for the **ʿōlām** (5:13). Then the house was filled with a cloud, ==and the **kohănīm** could no longer stand to serve==, for the **kāvōd** of **YHWH** filled the house (5:14).
 
 ### The king's ḥozèh
 
-At the great Pèsaḥ of [[Yoʾshiyyāhū]], the singers are at their post ==according to the order of Dāwid, of ʾĀsāf, of Hémān and of Yədūthūn, the king's **ḥozèh**== (2 Chronicles 35:15). The title follows his name; the Hebrew allows it to be applied to him alone, or to all three. Elsewhere Hémān is called ==the king's **ḥozèh**== (1 Chronicles 25:5), and ʾĀsāf ==the **ḥozèh**== (2 Chronicles 29:30).
+At the great Pèsaḥ of [[Yoʾshiyyāhū]], the singers are at their post ==according to the order of [[Dawid|Dāwid]], of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], of [[Heman-le-chanteur|Hémān]] and of Yədūthūn, the king's **ḥozèh**== (2 Chronicles 35:15). The title follows his name; the Hebrew allows it to be applied to him alone, or to all three. Elsewhere [[Heman-le-chanteur|Hémān]] is called ==the king's **ḥozèh**== (1 Chronicles 25:5), and [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] ==the **ḥozèh**== (2 Chronicles 29:30).
 
 ### The psalms
 

@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Pařnākh* / פַּרְנָךְ). No se sabe qué significa este nombre. No se parece a ninguna palabra hebrea conocida.
 
 ## Un nombre raro
 
-Pařnākh es de la tribu de [[Zevulun|Zəvūlun]]. Su hijo [[ʾElitsafan-fils-de-Parnakh|ʾĔlītsāfān]] es elegido como jefe para el reparto de Kənaʿan, y es así como se nombra al padre, una sola vez (*Números* 34:25).
+Pařnākh es de la tribu de [[Zevulun|Zəvūlun]]. Su hijo [[ʾElitsafan-fils-de-Parnakh|ʾĔlītsāfān]] es elegido como jefe para el reparto de [[Kenaʿan|Kənaʿan]], y es así como se nombra al padre, una sola vez (*Números* 34:25).
 
-El nombre no vuelve en nadie más en la Biblia. Viene quizá de otra lengua: las familias de Yisřāʾél vivieron mucho tiempo en Mitsřayim, luego en el desierto. El texto no da ningún indicio.
+El nombre no vuelve en nadie más en la Biblia. Viene quizá de otra lengua: las familias de [[Yisraʾel|Yisřāʾél]] vivieron mucho tiempo en [[Mitsrayim|Mitsřayim]], luego en el desierto. El texto no da ningún indicio.
 
 ## Ver también
 

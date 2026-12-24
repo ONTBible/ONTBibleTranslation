@@ -6,7 +6,7 @@ Es la noche en que detienen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Todos los disc
 
 ## La sábana se queda
 
-«*Pero él, dejando la sábana, huyó desnudo*» (*Marcos* 14:52). Es todo. *Marcos* es el único que cuenta esta escena, y no la explica. No dice quién es ese joven, de dónde sale a esa hora, ni por qué va tan poco vestido. Algunos lectores han pensado que era el propio Markos, el autor del relato. Nada en el texto permite saberlo.
+«*Pero él, dejando la sábana, huyó desnudo*» (*Marcos* 14:52). Es todo. *Marcos* es el único que cuenta esta escena, y no la explica. No dice quién es ese joven, de dónde sale a esa hora, ni por qué va tan poco vestido. Algunos lectores han pensado que era el propio [[Markos]], el autor del relato. Nada en el texto permite saberlo.
 
 ## Cómo lo sabemos
 

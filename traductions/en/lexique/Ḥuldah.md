@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥuldāh* / חֻלְדָּה) — ==the etymology is debated==, and the ONT does not decide. Most often people read in it *ḥolèd* (חֹלֶד), ==a small burrowing animal== — the weasel or the mole —, which *Leviticus* 11:29 places among what swarms on the ground. Names of animals are not rare for the women of the corpus: [[Řāḥél]] is the ewe, [[Devorah|Dəvōřāh]] the bee.
 
@@ -18,13 +18,13 @@ The text does not explain the name.
 
 ## What the corpus does with it
 
-She is ==*ha-nəvīʾāh*==, the feminine form of **nāvīʾ**. She is married to Shallum, son of Tiqwāh, ==the keeper of the garments== — probably those of the king, or those of the house of **YHWH**. And she lives in [[Yerushalayim|Yəřūshālayim]], ==in the *mishnèh*==, the second quarter — the new city that had been added to the old one (*2 Kings* 22:14).
+She is ==*ha-nəvīʾāh*==, the feminine form of **nāvīʾ**. She is married to [[Shallum-fils-de-Tiqwah|Shallum]], son of [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]], ==the keeper of the garments== — probably those of the king, or those of the house of **YHWH**. And she lives in [[Yerushalayim|Yəřūshālayim]], ==in the *mishnèh*==, the second quarter — the new city that had been added to the old one (*2 Kings* 22:14).
 
 She appears only once. And that one time, ==a kingdom is waiting for her==.
 
 ### The book that was found
 
-In the eighteenth year of King [[Yoʾshiyyāhū]], the house of **YHWH** is being repaired. And the **kohén gādōl** Ḥilqiyyāhū finds, during the works, ==the book of the *tōřāh*== (*2 Kings* 22:8). It is read to the king. He tears his clothes. He sends five men — the **kohén gādōl**, the scribe, servants — ==to ask **YHWH**== about the words of this book.
+In the eighteenth year of King [[Yoʾshiyyāhū]], the house of **YHWH** is being repaired. And the **kohén gādōl** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] finds, during the works, ==the book of the *tōřāh*== (*2 Kings* 22:8). It is read to the king. He tears his clothes. He sends five men — the **kohén gādōl**, the scribe, servants — ==to ask **YHWH**== about the words of this book.
 
 They do not go to [[Yirmeyahu|Yiřməyāhū]], who has nevertheless been speaking for five years already. They do not go to [[Tsefanyah|Tsəfanyāh]]. ==They go to her.== The text does not say why. The sages of the Talmud proposed reasons: she was a relative of his, he was away, or else women have more compassion.
 
@@ -38,7 +38,7 @@ The king then gathers all the people, reads the book before them, and ==cuts the
 
 ### What the text does not comment on
 
-Thirteen years later, [[Yoʾshiyyāhū]] dies at [[Megiddo|Məgiddō]], killed by [[Pařʿoh]] Nəkhoh (*2 Kings* 23:29). ==A violent death==, for the one who had been promised **shālōm**. The text puts the two sentences a few pages apart, and ==it does not bring them together==. The **shālōm** promised is perhaps ==not to see== the fall of the city, which will come after him. But the text does not say so.
+Thirteen years later, [[Yoʾshiyyāhū]] dies at [[Megiddo|Məgiddō]], killed by [[Pařʿoh]] [[Nekho|Nəkhoh]] (*2 Kings* 23:29). ==A violent death==, for the one who had been promised **shālōm**. The text puts the two sentences a few pages apart, and ==it does not bring them together==. The **shālōm** promised is perhaps ==not to see== the fall of the city, which will come after him. But the text does not say so.
 
 ## What keeps her name
 

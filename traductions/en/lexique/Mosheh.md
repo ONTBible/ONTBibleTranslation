@@ -25,7 +25,7 @@ Both can hold together: a name from over there, ==which Hebrew heard in its own 
 
 In front of the burning bush, **YHWH** calls him, and he looks for excuses. I am not a man of words, he says, “*my mouth is heavy and my tongue is heavy*” (*Exodus* 4:10). And finally: send whoever you like (4:13).
 
-==He is eighty years old when he speaks to Pařʿoh== (7:7).
+==He is eighty years old when he speaks to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]== (7:7).
 
 *Numbers* will say that he was the most **ʿānāw**, the most bent low of all men (12:3). And he paid dearly. One day, in the desert, **YHWH** tells him to ==speak== to the rock so that it will give water. He ==strikes== it, twice. The water comes out, but he will not enter the land (*Numbers* 20:8-12).
 
@@ -41,7 +41,7 @@ Yet the same book says that **YHWH** spoke to him “*face to face, as a man spe
 
 He dies in the land of [[Mōʾāv]], at a hundred and twenty, his eyes still clear. He has seen the land from afar. He is buried in a valley, and “*no one has known his grave, to this day*” (*Deuteronomy* 34:6-7).
 
-“*No **nāvīʾ** like Moshèh has risen again in Yisřāʾél, one whom **YHWH** knew face to face*” (34:10).
+“*No **nāvīʾ** like Moshèh has risen again in [[Yisraʾel|Yisřāʾél]], one whom **YHWH** knew face to face*” (34:10).
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *tsuh*: a very short *uh*, almost swallowed.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsəřōř* / צְרוֹר). It is also a Hebrew word: a tied purse, a small bundle. The same word can mean a pebble.
 
 ## Three generations before Shāʾūl
 
-Tsəřōř is the father of [[ʾAviʾel|ʾĂvīʾél]], who is the grandfather of Shāʾūl. He is from the tribe of Binyāmin.
+Tsəřōř is the father of [[ʾAviʾel|ʾĂvīʾél]], who is the grandfather of [[Shaʾul-fils-de-Qish|Shāʾūl]]. He is from the tribe of [[Binyamin|Binyāmin]].
 
-The verse that names him introduces Qīsh, the father of Shāʾūl. It ends with two words, *gibbōř ḥāyil*: a strong man, or a man of property and weight in his town (*1 Samuel* 9:1). The praise is probably meant for Qīsh. The next verse can begin: some donkeys have gone missing.
+The verse that names him introduces [[Qish|Qīsh]], the father of [[Shaʾul-fils-de-Qish|Shāʾūl]]. It ends with two words, *gibbōř ḥāyil*: a strong man, or a man of property and weight in his town (*1 Samuel* 9:1). The praise is probably meant for [[Qish|Qīsh]]. The next verse can begin: some donkeys have gone missing.
 
 ## See also
 

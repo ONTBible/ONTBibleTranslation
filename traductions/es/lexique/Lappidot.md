@@ -7,7 +7,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *pp*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Lappīdōth* / לַפִּידוֹת) — el plural de *lappīd* (*lappīd* / לַפִּיד), ==la antorcha==. *Lappīdōth*: ==antorchas==. El plural es curioso. En todos los demás lugares, *lappīd* hace *lappidīm*, en masculino; solo aquí toma la terminación *-ōth*, la del femenino. ==Un **shém** en plural, y en un plural inusual== — si es que es un **shém**.
 
@@ -15,10 +15,10 @@
 
 Aparece ==una sola vez==, y no como alguien: como un título de [[Devorah|Dəvōřāh]]. *ʾishshāh nəvīʾāh, ʾéshèth Lappīdōth* — una **ʾishshāh** que es **nāvīʾ**, *ʾéshèth Lappīdōth*. Y esa expresión ==se lee de dos maneras==, que el hebreo deja abiertas tanto una como la otra:
 
-- *ʾéshèth* es la forma constructa de **ʾishshāh**, y *ʾéshèth X* dice de ordinario ==la **ʾishshāh** de X== — es el giro del mismo capítulo para Yāʿél, *ʾéshèth Ḥèvèř*. Lappīdōth es entonces ==su **ʾīsh**==, y el texto no dice nada más de él;
+- *ʾéshèth* es la forma constructa de **ʾishshāh**, y *ʾéshèth X* dice de ordinario ==la **ʾishshāh** de X== — es el giro del mismo capítulo para [[Yaʿel|Yāʿél]], *ʾéshèth [[Ḥever-le-Qeni|Ḥèvèř]]*. Lappīdōth es entonces ==su **ʾīsh**==, y el texto no dice nada más de él;
 - pero *ʾéshèth* dice también ==una **ʾishshāh** de== tal cualidad — *ʾéshèth ḥayil*, la **ʾishshāh** de fuerza. *ʾéshèth Lappīdōth* sería entonces ==una **ʾishshāh** de antorchas==, una **ʾishshāh** de llama.
 
-Una tradición rabínica encontró un tercer camino: hace de Lappīdōth ==otro nombre de Bāřāq==, cuyo **shém** dice *el relámpago* — antorchas y relámpago, el fuego de abajo y el fuego de arriba. ==El texto no hace esa relación==, y la ONT no la hace en su lugar.
+Una tradición rabínica encontró un tercer camino: hace de Lappīdōth ==otro nombre de [[Baraq|Bāřāq]]==, cuyo **shém** dice *el relámpago* — antorchas y relámpago, el fuego de abajo y el fuego de arriba. ==El texto no hace esa relación==, y la ONT no la hace en su lugar.
 
 ## Las antorchas del mismo libro
 

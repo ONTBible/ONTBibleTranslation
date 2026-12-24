@@ -8,7 +8,7 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Wanyāh* / וַנְיָה): we do not know what this name means.
 

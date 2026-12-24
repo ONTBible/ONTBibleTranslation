@@ -7,15 +7,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zimřī* / זִמְרִי). El nombre viene probablemente del verbo *zāmař*, cantar tocando un instrumento.
 
 ## Delante de todo el mundo
 
-En el campamento de Shittīm, unos hombres de Yisřāʾél se han apegado al dios Baʿal Pəʿōř. Una plaga mata a miles de personas. El pueblo llora ante la tienda de **YHWH**.
+En el campamento de [[Shittim|Shittīm]], unos hombres de [[Yisraʾel|Yisřāʾél]] se han apegado al dios [[Peʿor|Baʿal Pəʿōř]]. Una plaga mata a miles de personas. El pueblo llora ante la tienda de **YHWH**.
 
-En ese momento, Zimřī, un jefe de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], pasa ante sus ojos con [[Kozbi|Kozbī]], una mujer de Midyān. [[Pinḥas|Pīnəḥās]], el nieto de ʾAhăřon, toma una lanza, los sigue y los mata a los dos. ==La plaga se detiene== (*Números* 25:6-8).
+En ese momento, Zimřī, un jefe de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], pasa ante sus ojos con [[Kozbi|Kozbī]], una mujer de [[Midyan|Midyān]]. [[Pinḥas|Pīnəḥās]], el nieto de [[ʾAharon|ʾAhăřon]], toma una lanza, los sigue y los mata a los dos. ==La plaga se detiene== (*Números* 25:6-8).
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *w*: as in “week”, with rounded lips.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 *Ḥăwīlāh* (*Ḥăwīlāh* / חֲוִילָה) is the land that the river [[Pīshōn]] surrounds. The meaning of the name is not certain. People often think of *ḥōl*, “sand”: ==the land of sands==. It is possible, no more.
 
@@ -24,7 +24,7 @@ The gold there is **tōv**: it is the word of the first chapter of *Genesis*, th
 
 The name comes back in the table of the nations, and ==twice==: once among the sons of [[Koush|Kūsh]] (*Genesis* 10:7), once among the sons of [[Yoqtān]] (*Genesis* 10:29). [[Koush|Kūsh]] descends from [[Ḥām]], and [[Yoqtān]] from [[Shem-fils-de-Noaḥ|Shém]]. So the same name is found in two families.
 
-It also serves as a boundary mark on the map. The sons of Yishmāʿéʾl live “*from Ḥăwīlāh to [[Shūř]]*”, facing [[Mitsřayim]] (*Genesis* 25:18). King Shāʾūl beats ʿĂmāléq over the same stretch of land (*1 Samuel* 15:7).
+It also serves as a boundary mark on the map. The sons of [[Yishmaʿeʾl|Yishmāʿéʾl]] live “*from Ḥăwīlāh to [[Shūř]]*”, facing [[Mitsřayim]] (*Genesis* 25:18). King [[Shaʾul-fils-de-Qish|Shāʾūl]] beats [[ʿAmaleq|ʿĂmāléq]] over the same stretch of land (*1 Samuel* 15:7).
 
 Is it always the same place? The text does not say. Researchers have suggested Arabia, the Syrian desert or the coast of Africa, and the question remains open. ==The ONT keeps the name as it is, without choosing==.
 

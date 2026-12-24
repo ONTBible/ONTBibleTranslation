@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yōḥānān* / יוֹחָנָן). El nombre significa «**YHWH** ha mostrado su favor».
 
 ## Un nombre ya leído más arriba
 
-La lista de los descendientes de Dāwid contiene dos Yōḥānān. Uno es el primogénito del rey Yoʾshiyyāhū, y nunca se lo ve reinar (*1 Crónicas* 3:15). El otro, este, viene nueve versículos más adelante, varias generaciones después del cautiverio en Bāvèl. Es el quinto de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], entre ʿAqqūv y [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] (*1 Crónicas* 3:24).
+La lista de los descendientes de [[Dawid|Dāwid]] contiene dos Yōḥānān. Uno es el primogénito del rey [[Yoʾshiyyahu|Yoʾshiyyāhū]], y nunca se lo ve reinar (*1 Crónicas* 3:15). El otro, este, viene nueve versículos más adelante, varias generaciones después del cautiverio en [[Bavel|Bāvèl]]. Es el quinto de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], entre [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] y [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] (*1 Crónicas* 3:24).
 
 ## Ver también
 
@@ -23,13 +23,14 @@ Sus hermanos: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de
 
 ## El mismo nombre
 
-Otras once personas lo llevan.
+Otras doce personas lo llevan.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, arquero de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la familia del kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, hijo de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]

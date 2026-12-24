@@ -7,25 +7,25 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ). The name means “**YHWH** is strong”. *Yō* is a short form of **YHWH**.
 
 ## An altar for Baʿal
 
-Yōʾāsh lives in ʿOfřāh. He is of the clan of ʾĂvīʿèzèř. A large tree belongs to him, and it is there that the **malʾākh** of **YHWH**, his envoy, comes to sit down and speak to his son [[Gidʿon|Gidʿōn]] (*Judges* 6:11).
+Yōʾāsh lives in [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]]. He is of the clan of [[ʾAviʿezer-fils-de-Gilʿad|ʾĂvīʿèzèř]]. A large tree belongs to him, and it is there that the **malʾākh** of **YHWH**, his envoy, comes to sit down and speak to his son [[Gidʿon|Gidʿōn]] (*Judges* 6:11).
 
-Yōʾāsh also has at home an altar of the god Baʿal, and beside it a wooden pole set up for the goddess ʾĂshéřāh. At night, on the order of **YHWH**, Gidʿōn overturns his father's altar and cuts down the pole.
+Yōʾāsh also has at home an altar of the god [[Baʿal]], and beside it a wooden pole set up for the goddess [[ʾAsherah|ʾĂshéřāh]]. At night, on the order of **YHWH**, [[Gidʿon|Gidʿōn]] overturns his father's altar and cuts down the pole.
 
 ## “If he is a god, let him defend himself”
 
 In the morning, the people of the town look for the culprit. They come to Yōʾāsh: “*Bring your son out, and let him die*” (*Judges* 6:30).
 
-The altar was his, and yet he takes his son's side. Is it for you to defend Baʿal, he asks them? ==“*If he is an **ʾĕlohīm**, let him defend himself, since someone has overturned his altar*”== (*Judges* 6:31). This is where Gidʿōn gets his other name, Yəřubbaʿal: “let Baʿal bring a case against him”.
+The altar was his, and yet he takes his son's side. Is it for you to defend [[Baʿal]], he asks them? ==“*If he is an **ʾĕlohīm**, let him defend himself, since someone has overturned his altar*”== (*Judges* 6:31). This is where [[Gidʿon|Gidʿōn]] gets his other name, [[Gidʿon|Yəřubbaʿal]]: “let [[Baʿal]] bring a case against him”.
 
 ## The father's tomb
 
-We do not see Yōʾāsh again, but people go on calling Gidʿōn by his name. Even an enemy soldier, explaining a dream to his companion, speaks of “*the sword of Gidʿōn, son of Yōʾāsh*” (*Judges* 7:14). At the end of his life, Gidʿōn is buried in ʿOfřāh, in his father's tomb (*Judges* 8:32).
+We do not see Yōʾāsh again, but people go on calling [[Gidʿon|Gidʿōn]] by his name. Even an enemy soldier, explaining a dream to his companion, speaks of “*the sword of [[Gidʿon|Gidʿōn]], son of Yōʾāsh*” (*Judges* 7:14). At the end of his life, [[Gidʿon|Gidʿōn]] is buried in [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], in his father's tomb (*Judges* 8:32).
 
 ## See also
 

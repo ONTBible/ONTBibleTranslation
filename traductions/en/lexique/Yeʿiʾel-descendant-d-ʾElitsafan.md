@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means. In this verse, the letters of the text read rather as *Yəʿūʾél*.
 
 ## The sons of ʾĔlītsāfān
 
-Yəʿīʾél descends from [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], a leader of the Ləwiyyim of Qəhāth in the time of the desert. His family then had to guard the great ark of the sanctuary, the table and the lampstand (*Numbers* 3:30-31). Centuries later, it again sends two men to clean the Temple: [[Shimri-descendant-d-ʾElitsafan|Shimřī]] and Yəʿīʾél (*2 Chronicles* 29:13).
+Yəʿīʾél descends from [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], a leader of the [[Lewi|Ləwiyyim]] of [[Qehat|Qəhāth]] in the time of the desert. His family then had to guard the great ark of the sanctuary, the table and the lampstand (*Numbers* 3:30-31). Centuries later, it again sends two men to clean the Temple: [[Shimri-descendant-d-ʾElitsafan|Shimřī]] and Yəʿīʾél (*2 Chronicles* 29:13).
 
 ## The same name
 

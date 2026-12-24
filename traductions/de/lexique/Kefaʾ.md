@@ -6,7 +6,7 @@
 
 - *ʾ*: wird geschrieben, ist hier aber nicht zu hören.
 
-## Der shém
+## Der **Shém**
 
 (*Kéfāʾ* / כֵּיפָא) ist ein aramäisches Wort, aus der Sprache, die man in [[Gālīl]] sprach: ==der Fels, der Stein==. Das Griechische hat es auf zwei Arten aufgenommen. Es hat es in seine Buchstaben übertragen — Κηφᾶς, *Kēfas* —, und es hat es übersetzt — Πέτρος, *Petros*, der Stein. *Johannes* 1:42 tut beides auf einmal: „*Du wirst Kéfāʾ genannt werden — das heißt übersetzt* Petros“. Das Deutsche hat die Übersetzung behalten, „Petrus“, und den Namen verloren.
 
@@ -16,11 +16,11 @@ Das Hebräische hat ein verwandtes Wort, *kéf* (כֵּף), das nur in der Mehrz
 
 ## Ein shém für einen Mann, der schon einen hatte
 
-Er hieß Shimʿōn. Die Texte geben ihm einen Vater und sind sich über dessen Namen nicht einig: „*Sohn von Yōḥānān*“ bei *Johannes* (*Johannes* 1:42; 21:15), *Bař-Yōnāh*, „Sohn von Yōnāh“, bei *Matthäus* (*Matthäus* 16:17). Eine der griechischen Ausgaben hat auch bei *Johannes* *Yōnāh*. Die ONT legt sich nicht fest.
+Er hieß Shimʿōn. Die Texte geben ihm einen Vater und sind sich über dessen Namen nicht einig: „*Sohn von [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*“ bei *Johannes* (*Johannes* 1:42; 21:15), *Bař-Yōnāh*, „Sohn von [[Yonah|Yōnāh]]“, bei *Matthäus* (*Matthäus* 16:17). Eine der griechischen Ausgaben hat auch bei *Johannes* *Yōnāh*. Die ONT legt sich nicht fest.
 
-Drei *Bəsōřōth* erzählen von dem neuen Namen, und sie setzen ihn nicht an denselben Zeitpunkt. Bei *Johannes* wird er ==bei der ersten Begegnung== gegeben: Sein Bruder Andreas bringt ihn, Yéshūaʿ sieht ihn an und spricht (*Johannes* 1:42). Bei *Markus*, als die Zwölf eingesetzt werden (*Markus* 3:16). Bei *Matthäus* später, in der Gegend von *Kaisareia* des *Filippos*, mit dem Wortspiel vom Stein (*Matthäus* 16:18).
+Drei *Bəsōřōth* erzählen von dem neuen Namen, und sie setzen ihn nicht an denselben Zeitpunkt. Bei *Johannes* wird er ==bei der ersten Begegnung== gegeben: Sein Bruder [[Andreas]] bringt ihn, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sieht ihn an und spricht (*Johannes* 1:42). Bei *Markus*, als die Zwölf eingesetzt werden (*Markus* 3:16). Bei *Matthäus* später, in der Gegend von [[Kaisareia-de-Filippos|Kaisareia]] des [[Filippos-tetrarque-de-l-Itouraia|Filippos]], mit dem Wortspiel vom Stein (*Matthäus* 16:18).
 
-Das Korpus kennt **shémōth**, die sich ändern: Aus [[ʾAvřām]] wird [[ʾAvřāhām]], aus [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] wird [[Yisřāʾél]]. Hier wird nichts ausgelöscht. Im letzten Kapitel von *Johannes*, am Ufer des Sees, nennt Yéshūaʿ ihn noch dreimal „*Shimʿōn, Sohn von Yōḥānān*“ (*Johannes* 21:15-17). ==Der neue Name kommt zum alten hinzu, er ersetzt ihn nicht.==
+Das Korpus kennt **shémōth**, die sich ändern: Aus [[ʾAvřām]] wird [[ʾAvřāhām]], aus [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] wird [[Yisřāʾél]]. Hier wird nichts ausgelöscht. Im letzten Kapitel von *Johannes*, am Ufer des Sees, nennt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn noch dreimal „*Shimʿōn, Sohn von [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*“ (*Johannes* 21:15-17). ==Der neue Name kommt zum alten hinzu, er ersetzt ihn nicht.==
 
 ## Der Fischer
 
@@ -28,15 +28,15 @@ Man begegnet ihm im Wasser. Er und sein Bruder werfen das Netz in den See von [[
 
 In der Nacht der Verhaftung geht er in den Hof des **kohén gādōl** und wärmt sich mit den Dienern am Feuer. Eine Dienerin erkennt ihn. Er leugnet, dreimal. Ein Hahn kräht, und er weint (*Markus* 14:66-72).
 
-*Johannes* gibt ihm die Szene wie in einem Spiegel zurück. Am Ufer des Sees, nach einer Mahlzeit mit Fisch, stellt Yéshūaʿ ihm dreimal dieselbe Frage und vertraut ihm dreimal die Herde an: „*Weide meine Lämmer*“, „*Sei der Hirte meiner Schafe*“ (*Johannes* 21:15-17). ==Der Fischer wird **řoʿèh**== — das hebräische Wort für den, der eine Herde weiden lässt.
+*Johannes* gibt ihm die Szene wie in einem Spiegel zurück. Am Ufer des Sees, nach einer Mahlzeit mit Fisch, stellt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihm dreimal dieselbe Frage und vertraut ihm dreimal die Herde an: „*Weide meine Lämmer*“, „*Sei der Hirte meiner Schafe*“ (*Johannes* 21:15-17). ==Der Fischer wird **řoʿèh**== — das hebräische Wort für den, der eine Herde weiden lässt.
 
 ## Der, den man besucht
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] nennt ihn fast immer bei seinem aramäischen Namen, auch wenn er auf Griechisch an die Leute von *Korinthos* oder *Galatia* schreibt: achtmal *Kēfas*, zweimal *Petros*. Drei Jahre nach Dammāsèq geht er hinauf nach [[Yerushalayim|Yəřūshālayim]], um ihn kennenzulernen, und bleibt fünfzehn Tage bei ihm (*Galater* 1:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] nennt ihn fast immer mit seinem aramäischen Namen, auch wenn er auf Griechisch an die Leute in [[Korinthos|Korinthos]] oder in [[Galatia|Galatia]] schreibt: *Kēfas* achtmal, *Petros* zweimal. Drei Jahre nach [[Dammeseq|Dammèsèq]] zieht er nach [[Yerushalayim|Yəřūshālayim]] hinauf, um ihn kennenzulernen, und bleibt fünfzehn Tage bei ihm (*Galater* 1:18).
 
-Er zählt ihn zu den dreien, die als ==Säulen== gelten, mit [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galater* 2:9). Und er erzählt, ohne es zu mildern, von dem Tag, an dem er ihm in *Antiokheia* ins Gesicht widersprach: Kéfāʾ aß mit den **gōyim** und zog sich von ihrem Tisch zurück, als Leute von Yaʿăqov kamen (*Galater* 2:11-12). ==Das Korpus erzählt auch, wo er zurückweicht.==
+Er zählt ihn zu den dreien, die als ==Säulen== gelten, mit [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galater* 2:9). Und er erzählt, ohne es zu mildern, von dem Tag, an dem er ihm in [[Antiokheia-de-Syrie|Antiokheia]] ins Gesicht widersprach: Kéfāʾ aß mit den **gōyim** und zog sich von ihrem Tisch zurück, als Leute von [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] kamen (*Galater* 2:11-12). ==Das Korpus erzählt auch, wo er zurückweicht.==
 
-In der Versammlung in [[Yerushalayim|Yəřūshālayim]] nennt Yaʿăqov ihn Συμεών (*Apostelgeschichte* 15:14) — die Form, die dem Hebräischen am nächsten ist, die, die die Septuaginta dem Sohn von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] gibt, und nicht Σίμων, der griechische Name, den man ihm sonst gibt. In [[Yāfō]], auf einem Dach, sieht er ein Tuch herabkommen, und von dort schickt man ihn in das Haus eines römischen Offiziers (*Apostelgeschichte* 10).
+In der Versammlung in [[Yerushalayim|Yəřūshālayim]] nennt [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] ihn Συμεών (*Apostelgeschichte* 15:14) — die Form, die dem Hebräischen am nächsten ist, die, die die Septuaginta dem Sohn von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] gibt, und nicht Σίμων, der griechische Name, den man ihm sonst gibt. In [[Yāfō]], auf einem Dach, sieht er ein Tuch herabkommen, und von dort schickt man ihn in das Haus eines römischen Offiziers (*Apostelgeschichte* 10).
 
 Zwei *ʾIggəřōth* tragen seinen Namen. Die ONT ordnet die erste vor der Zerstörung des Tempels ein und die zweite danach. Sein Name würde dann anzeigen, ==woher die Lehre kommt==, eher als die Hand, die sie geschrieben hat. Die zweite beginnt mit Συμεὼν Πέτρος (*2. Petrus* 1:1; eine der griechischen Ausgaben liest Σίμων): die beiden Namen nebeneinander.
 

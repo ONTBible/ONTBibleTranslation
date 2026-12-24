@@ -10,7 +10,7 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה) significa «llama de Yāh», o bien «mi luz es Yāh». Yāh es una forma corta de **YHWH**.
 
@@ -18,7 +18,7 @@
 
 ʾŪřiyyāh está a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], cuarto de seis (*Nehemías* 8:4). La lectura empezó al amanecer.
 
-En esa época, otro [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] es el padre de Məřémōth, un **kohén**. Ese Məřémōth recibe y pesa la plata y el oro traídos de Bāvèl (*Esdras* 8:33), y luego repara dos trozos de la muralla (*Nehemías* 3:4 y 3:21). ¿Es el hombre del estrado? El texto da el nombre solo, sin padre ni oficio.
+En esa época, otro [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] es el padre de [[Meremot-fils-d-ʾUriyyah|Məřémōth]], un **kohén**. Ese [[Meremot-fils-d-ʾUriyyah|Məřémōth]] recibe y pesa la plata y el oro traídos de [[Bavel|Bāvèl]] (*Esdras* 8:33), y luego repara dos trozos de la muralla (*Nehemías* 3:4 y 3:21). ¿Es el hombre del estrado? El texto da el nombre solo, sin padre ni oficio.
 
 ## El mismo nombre
 

@@ -6,19 +6,19 @@
 
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Dān* / דָּן), from *dīn*, ==to do justice==. It is Řāḥél who gives the name. She has no child, her servant gives birth to one for her, and she says: “**ʾĔlohīm** *has done me justice*”, *dānannī ʾĔlohīm* (*Genesis* 30:6). The son is called Dān, then the tribe, then ==a city==.
+(*Dān* / דָּן), from *dīn*, ==to do justice==. It is [[Raḥel|Řāḥél]] who gives the name. She has no child, her servant gives birth to one for her, and she says: “**ʾĔlohīm** *has done me justice*”, *dānannī ʾĔlohīm* (*Genesis* 30:6). The son is called Dān, then the tribe, then ==a city==.
 
 ## The city before its name
 
 It is the city we meet first. [[ʾAvřām]] pursues the kings “*as far as [[Dān]]*” (*Genesis* 14:14).
 
-But the son of Řāḥél is not born yet, and the city had another name then. *Judges* 18:29 says so: the tribe took it, “*and they called the city Dān, after the name of Dān their father; but before that, the name of the city was Layish*”. ==So the story gives the city the name its readers knew==, as one might say “New York” when telling a story from before that name.
+But the son of [[Raḥel|Řāḥél]] is not born yet, and the city had another name then. *Judges* 18:29 says so: the tribe took it, “*and they called the city Dān, after the name of Dān their father; but before that, the name of the city was Layish*”. ==So the story gives the city the name its readers knew==, as one might say “New York” when telling a story from before that name.
 
 ## The end of the country
 
-The city is in the far north, near a spring of the [[Yařdén]]. It is used to measure the country: “*from Dān to Bəʾéř Shèvaʿ*”, that is, from one end to the other (*Judges* 20:1). It is also there that a king, Yāřovʿām, will have a golden calf set up (*1 Kings* 12:29).
+The city is in the far north, near a spring of the [[Yařdén]]. It is used to measure the country: “*from Dān to [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]*”, that is, from one end to the other (*Judges* 20:1). It is also there that a king, [[Yarovʿam|Yāřovʿām]], will have a golden calf set up (*1 Kings* 12:29).
 
 We know where it was. In 1976, the excavators found on the hill a stone written in Greek and Aramaic: “*to the God who is in Dān*”. Further down they uncovered a city gate made of bricks, with three arches, almost four thousand years old. ==It was already there in the time of Layish.==
 

@@ -6,7 +6,7 @@
 
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Kalnéh* / כַּלְנֵה) es la cuarta ciudad del reino de [[Nimřod]], después de [[Bāvèl]], [[ʾÈřèkh]] y [[ʾAkkad]], «*en el país de* [[Shinʿāř]]» (Génesis 10:10). No se sabe qué significa su nombre.
 
@@ -14,13 +14,13 @@
 
 Las otras tres ciudades se conocen por las tablillas. ==Esta, no.== Ningún texto de Babilonia da una ciudad de ese nombre en ese lugar. El Talmud veía en ella Nippur, y unos estudiosos han propuesto otros lugares. Nada es seguro.
 
-Algunos se preguntan incluso si es una ciudad. Con las mismas consonantes y otras vocales, se leería *kullānāh*, ==«todas ellas»==. El versículo diría entonces: [[Bāvèl]], [[ʾÈřèkh]] y [[ʾAkkad]], ==todas en el país de Shinʿāř==. El texto tal como lo transmitieron los escribas lleva sí un nombre de ciudad. La otra lectura es una propuesta.
+Algunos se preguntan incluso si es una ciudad. Con las mismas consonantes y otras vocales, se leería *kullānāh*, ==«todas ellas»==. El versículo diría entonces: [[Bāvèl]], [[ʾÈřèkh]] y [[ʾAkkad]], ==todas en el país de [[Shinʿar|Shinʿāř]]==. El texto tal como lo transmitieron los escribas lleva sí un nombre de ciudad. La otra lectura es una propuesta.
 
 ## La otra Kalnéh
 
-Amós nombra también una Kalnéh. Dice a la gente tranquila de Yisřāʾél: «*Pasen a* Kalnéh *y vean*» (Amós 6:2). ==Probablemente no es la misma ciudad.== La pone en fila con Ḥămāth, lejos al septentrión, en Siria.
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] nombra también una Kalnéh. Dice a la gente tranquila de [[Yisraʾel|Yisřāʾél]]: «*Pasen a* Kalnéh *y vean*» (Amós 6:2). ==Probablemente no es la misma ciudad.== La pone en fila con [[Ḥamat|Ḥămāth]], lejos al septentrión, en Siria.
 
-Isaías la llama *Kalnō*, junto a ʾAřpad y a Ḥămāth (Isaías 10:9). Los textos asirios conocen allí una *Kullani*, tomada por el rey Tiglatpileser III en 738 antes de nuestra era. ==Una ciudad poderosa, caída de golpe==: a Amós le basta con señalarla con el dedo.
+Isaías la llama *Kalnō*, junto a [[ʾArpad|ʾAřpad]] y a [[Ḥamat|Ḥămāth]] (Isaías 10:9). Los textos asirios conocen allí una *Kullani*, tomada por el rey Tiglatpileser III en 738 antes de nuestra era. ==Una ciudad poderosa, caída de golpe==: a [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] le basta con señalarla con el dedo.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Tiberios* / Τιβέριος). Es un nombre latino, *Tiberius*. Viene probablemente del Tíber, el río que atraviesa Rōmē.
+(*Tiberios* / Τιβέριος). Es un nombre latino, *Tiberius*. Viene probablemente del Tíber, el río que atraviesa [[Rome|Rōmē]].
 
 ## El año quince
 
-Tiberios es el segundo emperador de Rōmē. Reina del año 14 al año 37. La Biblia solo escribe su nombre una vez, para dar una fecha: «*el año decimoquinto del reinado de Tiberios Kaisar*» (*Lucas* 3:1). Ese año, la palabra de Dios viene sobre [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], en el desierto.
+Tiberios es el segundo emperador de [[Rome|Rōmē]]. Reina del año 14 al año 37. La Biblia solo escribe su nombre una vez, para dar una fecha: «*el año decimoquinto del reinado de Tiberios Kaisar*» (*Lucas* 3:1). Ese año, la palabra de Dios viene sobre [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], en el desierto.
 
 En todos los demás lugares se lee solo *Kaisar*. Así se llamaba al emperador. Como todo sucede durante su reinado, ese Kaisar es Tiberios.
 
@@ -27,11 +27,11 @@ La misma escena se cuenta tres veces, en *Mateo*, *Marcos* y *Lucas*. El emperad
 
 ## La respuesta vuelta del revés
 
-A Yéshūaʿ lo detienen y lo llevan ante [[Pilatos]], el gobernador. Lo acusan de impedir a la gente «*dar impuestos a Kaisar*», y de decirse el Ungido, un **mèlèkh** (*Lucas* 23:2). Un **mèlèkh** es un rey: ante un hombre de Rōmē, la acusación es grave.
+A [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo detienen y lo llevan ante [[Pilatos]], el gobernador. Lo acusan de impedir a la gente «*dar impuestos a Kaisar*», y de decirse el Ungido, un **mèlèkh** (*Lucas* 23:2). Un **mèlèkh** es un rey: ante un hombre de [[Rome|Rōmē]], la acusación es grave.
 
 ## «El amigo de Kaisar»
 
-Pilatos busca soltar a Yéshūaʿ. Fuera, gritan: «*Si lo sueltas, no eres amigo de Kaisar*» (*Juan* 19:12). Pilatos debe su puesto al emperador. Al oír esas palabras, hace salir a Yéshūaʿ y se sienta para juzgar.
+[[Pilatos]] busca soltar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Fuera, gritan: «*Si lo sueltas, no eres amigo de Kaisar*» (*Juan* 19:12). [[Pilatos]] debe su puesto al emperador. Al oír esas palabras, hace salir a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y se sienta para juzgar.
 
 Pregunta otra vez si debe poner en la cruz al **mèlèkh** de ellos. Los primeros de los **kohănīm**, los que sirven en el Templo, responden: «*No tenemos **mèlèkh**, sino Kaisar*» (*Juan* 19:15). Entonces lo entrega. Tiberios probablemente no supo nada de aquel día; el texto no dice que lo hayan avisado.
 

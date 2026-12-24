@@ -7,13 +7,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ). El nombre significa «**YHWH** es fuerte».
 
 ## Del lado de Mōʾāv
 
-Yōʾāsh es de la casa de [[Shelah|Shélāh]]. Junto con [[Saraf-fils-de-Shelah|Sāřāf]], tuvo que ver con Mōʾāv, el país al oriente del mar de la Sal. Pero el verbo hebreo tiene dos sentidos. Los dos hombres «dominaron» Mōʾāv, o bien «tomaron mujer» allí (*1 Crónicas* 4:22).
+Yōʾāsh es de la casa de [[Shelah|Shélāh]]. Junto con [[Saraf-fils-de-Shelah|Sāřāf]], tuvo que ver con [[Moʾav|Mōʾāv]], el país al oriente del mar de la Sal. Pero el verbo hebreo tiene dos sentidos. Los dos hombres «dominaron» [[Moʾav|Mōʾāv]], o bien «tomaron mujer» allí (*1 Crónicas* 4:22).
 
 El autor de la lista añade una nota poco común: «*y estas cosas son antiguas*». Sabía ya que copiaba viejos recuerdos.
 

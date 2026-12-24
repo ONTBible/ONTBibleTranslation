@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīfèlèt* / אֱלִיפֶלֶט). The name means “**ʾÉl** is deliverance”. **ʾÉl** is a name of God.
 
 ## One of the Thirty
 
-ʾĔlīfèlèt is part of Dāwid's elite troop. His father is [[ʾAḥasbay|ʾĂḥasbay]], and his family comes from a place named Maʿăkhāh (*2 Samuel* 23:34). The verse names with him [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], the son of one of the king's counselors.
+ʾĔlīfèlèt is part of [[Dawid|Dāwid]]'s elite troop. His father is [[ʾAḥasbay|ʾĂḥasbay]], and his family comes from a place named [[Maʿakhah-royaume-arameen|Maʿăkhāh]] (*2 Samuel* 23:34). The verse names with him [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], the son of one of the king's counselors.
 
-Dāwid gave this same name to [[ʾElifalet|one of his sons]], born in Yəřūshālayim (*2 Samuel* 5:16). In about this place, the other list of the fighters has [[ʾElifal|ʾĔlīfal]], son of ʾŪř (*1 Chronicles* 11:35). He may be the same man, with a name badly copied.
+[[Dawid|Dāwid]] gave this same name to [[ʾElifalet|one of his sons]], born in [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 5:16). In about this place, the other list of the fighters has [[ʾElifal|ʾĔlīfal]], son of [[ʾUr|ʾŪř]] (*1 Chronicles* 11:35). He may be the same man, with a name badly copied.
 
 ## See also
 

@@ -6,15 +6,15 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yōřay* / יוֹרַי). El nombre significa «aquel a quien Yāh instruye». *Yāh* es una forma corta de **YHWH**.
 
 ## Inscrito en el registro de Gād
 
-Yōřay es el cuarto de los siete hijos de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], en la tribu de Gād (*1 Crónicas* 5:13).
+Yōřay es el cuarto de los siete hijos de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], en la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 5:13).
 
-Su nombre viene de un registro. «*Todos fueron inscritos*», dice el texto, en tiempos de dos reyes: Yōthām, que reina sobre Yəhūdāh, y Yāřovʿām, que reina sobre Yisřāʾél (*1 Crónicas* 5:17). Gād pertenece entonces al reino de Yisřāʾél, el del septentrión.
+Su nombre viene de un registro. «*Todos fueron inscritos*», dice el texto, en tiempos de dos reyes: [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], que reina sobre [[Yehudah|Yəhūdāh]], y [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], que reina sobre [[Yisraʾel|Yisřāʾél]] (*1 Crónicas* 5:17). [[Gad-fils-de-Yaʿaqov|Gād]] pertenece entonces al reino de [[Yisraʾel|Yisřāʾél]], el del septentrión.
 
 ## Ver también
 

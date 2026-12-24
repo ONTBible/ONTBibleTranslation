@@ -8,13 +8,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Řèqèm* / רֶקֶם). The name probably comes from a verb that means “to embroider”, to mix colored threads.
 
 ## The last named of his branch
 
-The verse says: “*and his sons: ʾŪlām and Řāqèm*” (*1 Chronicles* 7:16). “His sons” probably refers to the name just before, [[Sharesh|Shāřèsh]]. Řèqèm would then be a great-grandson of Mənashshèh.
+The verse says: “*and his sons: [[ʾUlam-fils-de-Sharesh|ʾŪlām]] and Řāqèm*” (*1 Chronicles* 7:16). “His sons” probably refers to the name just before, [[Sharesh|Shāřèsh]]. Řèqèm would then be a great-grandson of [[Menashsheh-fils-de-Yosef|Mənashshèh]].
 
 The list goes on with his brother [[ʾUlam-fils-de-Sharesh|ʾŪlām]], then stops. A [[Reqem-melekh-de-Midyan|mèlèkh of Midyān]], a king, bears the same name (*Numbers* 31:8).
 

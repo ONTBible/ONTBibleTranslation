@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי). El nombre se relaciona con el verbo *zākhař*, acordarse.
 
 ## Tres Zikhřī en nueve versículos
 
-Zikhřī es el segundo hijo de [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Crónicas* 8:19). Cuatro versículos más abajo, [[Zikhri-fils-de-Shashaq|un hijo de Shāshāq]] se llama como él. Otros cuatro versículos, y es [[Zikhri-fils-de-Yeroḥam|un hijo de Yəřoḥām]]. Los tres son de la tribu de Binyāmin, y sus familias habitan en Yəřūshālayim (*1 Crónicas* 8:28). En la misma ciudad hacía falta, pues, el nombre del padre para saber de qué Zikhřī se hablaba.
+Zikhřī es el segundo hijo de [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Crónicas* 8:19). Cuatro versículos más abajo, [[Zikhri-fils-de-Shashaq|un hijo de Shāshāq]] se llama como él. Otros cuatro versículos, y es [[Zikhri-fils-de-Yeroḥam|un hijo de Yəřoḥām]]. Los tres son de la tribu de [[Binyamin|Binyāmin]], y sus familias habitan en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 8:28). En la misma ciudad hacía falta, pues, el nombre del padre para saber de qué Zikhřī se hablaba.
 
 ## Ver también
 

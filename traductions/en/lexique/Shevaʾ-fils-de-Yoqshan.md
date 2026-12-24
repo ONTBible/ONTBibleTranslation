@@ -9,7 +9,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Shəvāʾ* / שְׁבָא). We do not know what this name means. It is also the name of a people of Arabia.
 
@@ -17,7 +17,7 @@
 
 Three men are called Shəvāʾ in *Genesis*. This one is the only one who descends from [[ʾAvraham|ʾAvřāhām]]: he is the son of [[Yoqshan|Yoqshān]], and so his grandson (*Genesis* 25:3).
 
-He has a brother, [[Dedan-fils-de-Yoqshan|Dədān]]. The list gives children to Dədān, and none to Shəvāʾ. *1 Chronicles* 1:32 repeats their two names, then moves on to the family of Midyān.
+He has a brother, [[Dedan-fils-de-Yoqshan|Dədān]]. The list gives children to [[Dedan-fils-de-Yoqshan|Dədān]], and none to Shəvāʾ. *1 Chronicles* 1:32 repeats their two names, then moves on to the family of [[Midyan|Midyān]].
 
 ## See also
 

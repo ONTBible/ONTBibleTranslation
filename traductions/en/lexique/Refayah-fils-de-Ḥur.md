@@ -8,13 +8,13 @@
 - *řuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řəfāyāh* / רְפָיָה) means “Yāh has healed”, from the verb *řāfāʾ*, to heal. Yāh is a short form of **YHWH**.
 
 ## A sař on the building site
 
-Řəfāyāh is the **sař**, the chief, of half the district of Yəřūshālayim (*Nehemiah* 3:9). The other half has as its chief [[Shallum-fils-de-Halloḥesh|Shallūm]], son of Hallōḥésh. Both are on the wall, three verses apart, and both repair their part (*Nehemiah* 3:12). Řəfāyāh comes after the goldsmith and the perfumer. His name does not come back later in the book.
+Řəfāyāh is the **sař**, the chief, of half the district of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:9). The other half has as its chief [[Shallum-fils-de-Halloḥesh|Shallūm]], son of [[Halloḥesh|Hallōḥésh]]. Both are on the wall, three verses apart, and both repair their part (*Nehemiah* 3:12). Řəfāyāh comes after the goldsmith and the perfumer. His name does not come back later in the book.
 
 ## See also
 

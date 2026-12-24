@@ -9,15 +9,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן). El nombre significa «**YHWH** ha dado». *Yəhō* es una forma corta de **YHWH**.
 
 ## El kohén de la estatua
 
-La tribu de Dān ha robado una estatua y la ha levantado en su nueva ciudad. Yəhōnāthān y sus hijos sirven allí como **kohănīm**, hasta el día en que la gente del país es llevada al exilio (*Jueces* 18:30). Es probablemente el joven de Léwī que Dān le quitó a Mīkhāh, pero el relato solo da su nombre aquí.
+La tribu de [[Dan|Dān]] ha robado una estatua y la ha levantado en su nueva ciudad. Yəhōnāthān y sus hijos sirven allí como **kohănīm**, hasta el día en que la gente del país es llevada al exilio (*Jueces* 18:30). Es probablemente el joven de [[Lewi|Léwī]] que [[Dan|Dān]] le quitó a [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]], pero el relato solo da su nombre aquí.
 
-Es hijo de [[Gereshom-fils-de-Mosheh|Géřəshom]], «*hijo de Mənashshèh*». Ahora bien, el Géřəshom que conocemos es hijo de [[Mosheh|Moshèh]] (*Éxodo* 2:22). En hebreo, una sola letra separa los dos nombres, una *nūn*, y unos manuscritos hebreos la escriben un poco por encima de la línea. Se piensa que fue añadida para proteger el nombre de Moshèh.
+Es hijo de [[Gereshom-fils-de-Mosheh|Géřəshom]], «*hijo de Mənashshèh*». Ahora bien, el [[Gereshom-fils-de-Mosheh|Géřəshom]] que conocemos es hijo de [[Mosheh|Moshèh]] (*Éxodo* 2:22). En hebreo, una sola letra separa los dos nombres, una *nūn*, y unos manuscritos hebreos la escriben un poco por encima de la línea. Se piensa que fue añadida para proteger el nombre de [[Mosheh|Moshèh]].
 
 ## Ver también
 
@@ -27,7 +27,7 @@ Su casa: [[Gereshom-fils-de-Mosheh|Géřəshom]], su padre.
 
 Otras seis personas lo llevan.
 
-- [[Yonatan|Yōnāthān, hijo de ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, hijo de ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de Shəmaʿyāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, enviado por Yəhōshāfāt]]
 - [[Yehonatan|Yəhōnāthān, hijo de Shāʾūl]]

@@ -7,15 +7,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattān* / מַתָּן) means “gift”.
 
 ## One father among four
 
-Four men ask for the death of Yiřməyāhū, and each is named with his father. The first is [[Shefatyah-fils-de-Mattan|Shəfatyāh]], “*son of Mattān*” (*Jeremiah* 38:1). We know nothing else about the father.
+Four men ask for the death of [[Yirmeyahu|Yiřməyāhū]], and each is named with his father. The first is [[Shefatyah-fils-de-Mattan|Shəfatyāh]], “*son of Mattān*” (*Jeremiah* 38:1). We know nothing else about the father.
 
-Much earlier, another Mattān was **kohén** of Baʿal in Yəřūshālayim; he had been killed in front of his altars (*2 Kings* 11:18).
+Much earlier, another [[Mattan-kohen-du-Baʿal|Mattān]] was **kohén** of [[Baʿal]] in [[Yerushalayim|Yəřūshālayim]]; he had been killed in front of his altars (*2 Kings* 11:18).
 
 ## See also
 

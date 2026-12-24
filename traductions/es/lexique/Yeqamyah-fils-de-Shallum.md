@@ -9,7 +9,7 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yəqamyāh* / יְקַמְיָה) significa «Yāh se levantará», de *qūm*, levantarse, mantenerse en pie. *Yāh* es una forma corta de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Yəqamyāh es hijo de [[Shallum-fils-de-Sismay|Shallūm]] y padre de [[ʾElishamaʿ-fils-de-Yeqamyah|ʾĔlīshāmāʿ]], el último nombre de la línea (*1 Crónicas* 2:41).
 
-Un solo hombre más se llama como él: [[Yeqamyah-de-la-maison-de-Dawid|un descendiente del rey Yəkhonyāh]], llevado cautivo a Bāvèl. Se lo nombra en el capítulo siguiente (*1 Crónicas* 3:18). Los dos son de la tribu de Yəhūdāh, pero de dos ramas distintas.
+Un solo hombre más se llama como él: [[Yeqamyah-de-la-maison-de-Dawid|un descendiente del rey Yəkhonyāh]], llevado cautivo a [[Bavel|Bāvèl]]. Se lo nombra en el capítulo siguiente (*1 Crónicas* 3:18). Los dos son de la tribu de [[Yehudah|Yəhūdāh]], pero de dos ramas distintas.
 
 ## Ver también
 

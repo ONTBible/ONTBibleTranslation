@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾĂvī-ʿAlvōn* / אֲבִי־עַלְבוֹן). El nombre empieza por *ʾăvī*, «mi padre». No se sabe qué significa lo que sigue.
 
 ## El ʿAřvāthī
 
-ʾĂvī-ʿAlvōn es uno de los Treinta, la tropa de élite de Dāwid. Se lo llama «*el ʿAřvāthī*» (*2 Samuel* 23:31). Ese sobrenombre viene quizá de un lugar llamado así por la *ʿăřāvāh*, la llanura seca del bajo Yařdén.
+ʾĂvī-ʿAlvōn es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]]. Se lo llama «*el [[Bet-ha-ʿAravah|ʿAřvāthī]]*» (*2 Samuel* 23:31). Ese sobrenombre viene quizá de un lugar llamado así por la *ʿăřāvāh*, la llanura seca del bajo [[Yarden|Yařdén]].
 
-La otra lista da, en el mismo lugar, «*ʾĂvīʾél el ʿAřvāthī*» (*1 Crónicas* 11:32). Es probablemente el mismo hombre. No se sabe cuál de las dos formas es la primera.
+La otra lista da, en el mismo lugar, «*ʾĂvīʾél el [[Bet-ha-ʿAravah|ʿAřvāthī]]*» (*1 Crónicas* 11:32). Es probablemente el mismo hombre. No se sabe cuál de las dos formas es la primera.
 
 ## Cómo lo sabemos
 

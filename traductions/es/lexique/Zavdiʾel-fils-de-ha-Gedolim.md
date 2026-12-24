@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Zavdīʾél* / זַבְדִּיאֵל) significa «mi regalo es **ʾÉl**». **ʾÉl** es un nombre de Dios.
 
 ## A la cabeza de ciento veintiocho hombres
 
-Zavdīʾél es responsable de un grupo de **kohănīm**, los que sirven en el santuario de Yəřūshālayim. Son 128, y el texto los llama «***gibbōřīm** de valor*» (*Nehemías* 11:14). La palabra designa a menudo a combatientes. Aquí se trata de hombres sólidos, capaces de un trabajo duro: el libro de las *Crónicas* lo dice de **kohănīm** empleados en «*el trabajo del servicio de la casa de Dios*» (*1 Crónicas* 9:13).
+Zavdīʾél es responsable de un grupo de **kohănīm**, los que sirven en el santuario de [[Yerushalayim|Yəřūshālayim]]. Son 128, y el texto los llama «***gibbōřīm** de valor*» (*Nehemías* 11:14). La palabra designa a menudo a combatientes. Aquí se trata de hombres sólidos, capaces de un trabajo duro: el libro de las *Crónicas* lo dice de **kohănīm** empleados en «*el trabajo del servicio de la casa de Dios*» (*1 Crónicas* 9:13).
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *oo*: as in “moon”.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Sūsī* / סוּסִי). The name comes from *sūs*, the horse.
 
 ## A horse in the desert
 
-In the story of the coming out of Mitsřayim, the horses are those of Pařʿoh. They pull the chariots that chase the people as far as the sea (*Exodus* 14:9). Nothing says why a man of the people bore this name.
+In the story of the coming out of [[Mitsrayim|Mitsřayim]], the horses are those of [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]. They pull the chariots that chase the people as far as the sea (*Exodus* 14:9). Nothing says why a man of the people bore this name.
 
-Sūsī is of the tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. His son [[Gaddi|Gaddī]] is chosen to go and see Kənaʿan with eleven others (*Numbers* 13:11). This is all we know of him.
+Sūsī is of the tribe of [[Menashsheh|Mənashshèh]]. His son [[Gaddi|Gaddī]] is chosen to go and see [[Kenaʿan|Kənaʿan]] with eleven others (*Numbers* 13:11). This is all we know of him.
 
 ## See also
 

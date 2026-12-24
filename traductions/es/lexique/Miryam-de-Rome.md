@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Miřyām* / מִרְיָם | *Maria* / Μαρία). El texto griego escribe este nombre hebreo a la griega. No se sabe qué significa.
 
 ## «Ella ha trabajado mucho por ustedes»
 
-Shāʾūl todavía no ha ido nunca a Rōmē, pero conoce a gente allí. Saluda una por una a más de veinte personas. Miřyām es la cuarta, con una frase para ella: «*ella ha trabajado mucho por ustedes*» (*Romanos* 16:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] todavía no ha ido nunca a [[Rome|Rōmē]], pero conoce a gente allí. Saluda una por una a más de veinte personas. Miřyām es la cuarta, con una frase para ella: «*ella ha trabajado mucho por ustedes*» (*Romanos* 16:6).
 
-La palabra griega es la del trabajo que cansa. Shāʾūl no dice qué hizo ella: la gente de Rōmē probablemente lo sabía. Varias mujeres llevan este nombre alrededor de Yéshūaʿ, entre ellas [[Miryam-mère-de-Yeshuaʿ|su madre]]. Nada permite decir que esta sea una de ellas.
+La palabra griega es la del trabajo que cansa. [[Shaʾul-de-Tarsos|Shāʾūl]] no dice qué hizo ella: la gente de [[Rome|Rōmē]] probablemente lo sabía. Varias mujeres llevan este nombre alrededor de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], entre ellas [[Miryam-mère-de-Yeshuaʿ|su madre]]. Nada permite decir que esta sea una de ellas.
 
 ## El mismo nombre
 

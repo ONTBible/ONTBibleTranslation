@@ -6,13 +6,13 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es **ʾÉl**».
 
 ## La más pequeña de las seis tropas
 
-Ochenta hombres siguen a ʾĔlīʾél (*1 Crónicas* 15:9). Es poco al lado de los doscientos veinte de [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Descienden de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], un nieto de Léwī. Ese nombre es también el de la ciudad donde [[Dawid|Dāwid]] reinó primero, pero aquí se trata del antepasado. ʾĔlīʾél es llamado como los otros jefes, y recibe la misma orden: ponerse aparte, él y sus hermanos, y luego hacer subir el arca de **YHWH** (*1 Crónicas* 15:11-12).
+Ochenta hombres siguen a ʾĔlīʾél (*1 Crónicas* 15:9). Es poco al lado de los doscientos veinte de [[ʿAsayah-chef-des-fils-de-Merari|ʿĂsāyāh]]. Descienden de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], un nieto de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Ese nombre es también el de la ciudad donde [[Dawid|Dāwid]] reinó primero, pero aquí se trata del antepasado. ʾĔlīʾél es llamado como los otros jefes, y recibe la misma orden: ponerse aparte, él y sus hermanos, y luego hacer subir el arca de **YHWH** (*1 Crónicas* 15:11-12).
 
 ## El mismo nombre
 

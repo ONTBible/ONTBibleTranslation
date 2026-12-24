@@ -8,15 +8,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pūʾāh* / פּוּאָה). No se sabe qué significa este nombre.
 
 ## Nombres de familia que vuelven
 
-Pūʾāh es el padre de [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], el hombre que juzga a Yisřāʾél durante veintitrés años. De él solo se sabe eso, y el nombre de su tribu, Yissākhāř (*Jueces* 10:1).
+Pūʾāh es el padre de [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]], el hombre que juzga a [[Yisraʾel|Yisřāʾél]] durante veintitrés años. De él solo se sabe eso, y el nombre de su tribu, [[Yissakhar|Yissākhāř]] (*Jueces* 10:1).
 
-Su nombre y el de su hijo son antiguos en la tribu. Mucho antes que ellos, [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], el antepasado de la tribu, había llamado a sus dos primeros hijos Tōlāʿ y Puwwāh, casi el mismo nombre que Pūʾāh (*Génesis* 46:13). El padre y el hijo llevan, pues, aquí los nombres de dos hermanos de otro tiempo.
+Su nombre y el de su hijo son antiguos en la tribu. Mucho antes que ellos, [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], el antepasado de la tribu, había llamado a sus dos primeros hijos [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] y [[Puwwah|Puwwāh]], casi el mismo nombre que Pūʾāh (*Génesis* 46:13). El padre y el hijo llevan, pues, aquí los nombres de dos hermanos de otro tiempo.
 
 ## Ver también
 

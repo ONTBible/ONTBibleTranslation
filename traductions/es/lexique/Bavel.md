@@ -10,7 +10,7 @@
 
 La gente de la ciudad leía su nombre *Bāb-ili*, ==la puerta del dios==. Era una reivindicación: por aquí pasa lo que viene de lo alto. El nombre es quizá más antiguo que esta lectura, y entonces no se sabe qué significaba al principio.
 
-El hebreo lo oye de otra manera. Hace sonar en él *bālal* (*bālal* / בָּלַל), ==mezclar, confundir==: «*por eso se llamó su* **shém** *Bāvèl, porque allí* **YHWH** *confundió la lengua de toda la tierra*» (Génesis 11:9). No es el origen de la palabra, es una réplica. ==Allí donde la ciudad dice «puerta del dios», la Torá responde «confusión».==
+El hebreo lo oye de otra manera. Hace sonar en él *bālal* (*bālal* / בָּלַל), ==mezclar, confundir==: «*por eso se llamó su* **shém** *Bāvèl, porque allí* **YHWH** *confundió la lengua de toda la tierra*» (Génesis 11:9). No es el origen de la palabra, es una réplica. ==Allí donde la ciudad dice «puerta del dios», la *Tōřāh* responde «confusión».==
 
 ## Dos apariciones, y la distancia entre ellas
 
@@ -22,7 +22,7 @@ En el capítulo siguiente, se construyen allí una ciudad y una torre para ==hac
 
 ## En qué se convierte
 
-Se convierte en ==el nombre del imperio que deporta==. Su rey se lleva a Yəhūdāh lejos de su tierra (2 Reyes 25:21), y el libro de Jeremías la nombra, él solo, 169 veces.
+Se convierte en ==el nombre del imperio que deporta==. Su rey se lleva a [[Yehudah|Yəhūdāh]] lejos de su tierra (2 Reyes 25:21), y el libro de Jeremías la nombra, él solo, 169 veces.
 
 Los **nəvīʾīm** anuncian entonces lo que sube contra ella: [[Madai|Māday]] (Isaías 13:17), luego [[ʾĂřāřāt]] y [[ʾAshkenaz|ʾAshkənaz]] (Jeremías 51:27). Y Jeremías retoma la vieja imagen de la torre: «*aunque Bāvèl subiera al* **shāmayim** […], *de mi parte le vendrían devastadores*» (51:53).
 

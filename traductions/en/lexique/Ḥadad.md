@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Ḥădad* / חֲדַד). We do not really know what this name means. It looks like a Hebrew verb that means “to be sharpened”.
 
 ## The eighth of the twelve
 
-[[Yishmaʿeʾl|Yishmāʿéʾl]], the son that ʾAvřāhām had by Hāgāř, has twelve sons. Ḥădad is the eighth (*Genesis* 25:15). Each one gives his name to a group, with its villages and its camps: “*twelve leaders, according to their peoples*” (*Genesis* 25:16).
+[[Yishmaʿeʾl|Yishmāʿéʾl]], the son that [[ʾAvraham|ʾAvřāhām]] had by [[Hagar|Hāgāř]], has twelve sons. Ḥădad is the eighth (*Genesis* 25:15). Each one gives his name to a group, with its villages and its camps: “*twelve leaders, according to their peoples*” (*Genesis* 25:16).
 
-The list stops there for him. It is copied again in *1 Chronicles* 1:30. Be careful not to confuse him with the Hădads of ʾĔdōm: in Hebrew, the first letter is not the same.
+The list stops there for him. It is copied again in *1 Chronicles* 1:30. Be careful not to confuse him with the Hădads of [[ʾEdom|ʾĔdōm]]: in Hebrew, the first letter is not the same.
 
 ## See also
 

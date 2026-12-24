@@ -7,7 +7,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 With the brother of [[ʾAshkenaz|ʾAshkənaz]] and [[Rifat|Řīfath]] (*Togařmāh* / תֹּגַרְמָה), we go up toward the north, ==into the mountains of Anatolia==. We do not know what the name means.
 
@@ -15,19 +15,19 @@ We have a better idea of where to look for him. The kings of Assyria knew a city
 
 ## A horse market
 
-Yəḥèzqéʾl describes the port of Tsoř in the days of its wealth. Each people brings the best it has: silver, ivory, wheat. And then hooves are heard: “*from the house of Togařmāh, horses, war horses and mules*” (*Ezekiel* 27:14).
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] describes the port of [[Tsor|Tsoř]] in the days of its wealth. Each people brings the best it has: silver, ivory, wheat. And then hooves are heard: “*from the house of Togařmāh, horses, war horses and mules*” (*Ezekiel* 27:14).
 
-Further on, the same **nāvīʾ** sees this house again, and it is no longer selling anything. It comes down “*from the far north*” with all its troops, in the army of Gōg (*Ezekiel* 38:6). ==The horses that were bought at the port now arrive with their riders.==
+Further on, the same **nāvīʾ** sees this house again, and it is no longer selling anything. It comes down “*from the far north*” with all its troops, in the army of [[Gog-du-pays-de-Magog|Gōg]] (*Ezekiel* 38:6). ==The horses that were bought at the port now arrive with their riders.==
 
 ## Those who claim him
 
-Josephus, in the first century, says that the Greeks called this people the Phrygians. Later, the Armenians took him as their ancestor: their historian John Catholicos, in the tenth century, calls him “our first leader Thorgoma”. ==The Torah had given a name; a people came and sat down in it.==
+Josephus, in the first century, says that the Greeks called this people the Phrygians. Later, the Armenians took him as their ancestor: their historian John Catholicos, in the tenth century, calls him “our first leader Thorgoma”. ==The *Tōřāh* had given a name; a people came and sat down in it.==
 
 ## See also
 
 House: [[Gomèř]], the father; [[Yafet|Yèfèth]], the grandfather; the brothers [[ʾAshkenaz|ʾAshkənaz]] and [[Rifat|Řīfath]].
 
-Where the corpus takes him up again: *Yəḥèzqéʾl* 27 for the market, 38 for the army of Gōg — with [[Gomèř]] and [[Māgōg]].
+Where the corpus takes him up again: *Yəḥèzqéʾl* 27 for the market, 38 for the army of [[Gog-du-pays-de-Magog|Gōg]] — with [[Gomèř]] and [[Māgōg]].
 
 ## How we know this
 

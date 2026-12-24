@@ -8,31 +8,31 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). No es un nombre de nacimiento. Es el título que llevan los reyes de Mitsřayim, como quien dice «el rey». El texto no da el nombre propio de este.
+(*Pařʿoh* / פַּרְעֹה). No es un nombre de nacimiento. Es el título que llevan los reyes de [[Mitsrayim|Mitsřayim]], como quien dice «el rey». El texto no da el nombre propio de este.
 
 ## Una hija casada en Yəřūshālayim
 
 [[Shelomoh|Shəlomoh]] acaba de tomar el poder. Se convierte en yerno de Pařʿoh y lleva a su hija a la ciudad de [[Dawid|Dāwid]] (*1 Reyes* 3:1). No ha terminado todavía su propia casa, ni la de **YHWH**, ni el muro de la ciudad.
 
-Más tarde, le construye una casa aparte (*1 Reyes* 7:8). El libro de las *Crónicas* da una razón. El arca de **YHWH** había entrado en la casa de Dāwid, y Shəlomoh no quería que su **ʾishshāh**, su esposa, habitara allí (*2 Crónicas* 8:11).
+Más tarde, le construye una casa aparte (*1 Reyes* 7:8). El libro de las *Crónicas* da una razón. El arca de **YHWH** había entrado en la casa de [[Dawid|Dāwid]], y [[Shelomoh|Shəlomoh]] no quería que su **ʾishshāh**, su esposa, habitara allí (*2 Crónicas* 8:11).
 
 ## Una ciudad de regalo
 
-Pařʿoh sube con su ejército contra Gèzèř, una ciudad que Yisřāʾél nunca había vaciado de sus antiguos habitantes. ==La toma, la quema, mata a los que viven en ella, y luego se la da a su hija para su boda== (*1 Reyes* 9:16). A Shəlomoh solo le quedará reconstruirla.
+Pařʿoh sube con su ejército contra [[Gezer|Gèzèř]], una ciudad que [[Yisraʾel|Yisřāʾél]] nunca había vaciado de sus antiguos habitantes. ==La toma, la quema, mata a los que viven en ella, y luego se la da a su hija para su boda== (*1 Reyes* 9:16). A [[Shelomoh|Shəlomoh]] solo le quedará reconstruirla.
 
 ## El niño refugiado
 
-El mismo libro cuenta otra historia, comenzada en tiempos de Dāwid. El ejército de Yisřāʾél ha matado a los hombres de ʾĔdōm. Un niño pequeño de la familia real, [[Hadad-adversaire-de-Shelomoh|Hădad]], huye con unos servidores de su padre y llega a Mitsřayim.
+El mismo libro cuenta otra historia, comenzada en tiempos de [[Dawid|Dāwid]]. El ejército de [[Yisraʾel|Yisřāʾél]] ha matado a los hombres de [[ʾEdom|ʾĔdōm]]. Un niño pequeño de la familia real, [[Hadad-adversaire-de-Shelomoh|Hădad]], huye con unos servidores de su padre y llega a [[Mitsrayim|Mitsřayim]].
 
 Pařʿoh le da una casa, pan y una tierra (*1 Reyes* 11:18). Se encariña con él y le da por esposa a la hermana de [[Taḥpenes|Taḥpənés]], su reina. El niño que nace, [[Genuvat|Gənuvath]], crece en el palacio con los hijos de Pařʿoh.
 
-Un día, Hădad se entera de que Dāwid ha muerto, y [[Yoʾav|Yōʾāv]] también. Pide partir. Pařʿoh se asombra: «*¿Qué te falta a mi lado?*» Nada, responde Hădad, «*pero déjame partir*» (*1 Reyes* 11:22). Llegará a ser un enemigo de Shəlomoh.
+Un día, [[Hadad-adversaire-de-Shelomoh|Hădad]] se entera de que [[Dawid|Dāwid]] ha muerto, y [[Yoʾav|Yōʾāv]] también. Pide partir. Pařʿoh se asombra: «*¿Qué te falta a mi lado?*» Nada, responde [[Hadad-adversaire-de-Shelomoh|Hădad]], «*pero déjame partir*» (*1 Reyes* 11:22). Llegará a ser un enemigo de [[Shelomoh|Shəlomoh]].
 
 ## ¿Uno o varios reyes?
 
-El mismo título sirve cada vez, y el texto no dice si se trata siempre del mismo hombre. Al niño refugiado y la boda de Shəlomoh los separan muchos años. Dos reyes pudieron sucederse.
+El mismo título sirve cada vez, y el texto no dice si se trata siempre del mismo hombre. Al niño refugiado y la boda de [[Shelomoh|Shəlomoh]] los separan muchos años. Dos reyes pudieron sucederse.
 
 El *Cantar de los Cantares* habla también de los carros de Pařʿoh. Un hombre compara a la que ama con una yegua que tira de ellos (*Cantar de los Cantares* 1:9). Es una imagen de belleza, no un rey concreto.
 

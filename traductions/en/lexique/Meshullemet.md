@@ -10,13 +10,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullèmèth* / מְשֻׁלֶּמֶת). It is the feminine form of Məshullām, a very common name. We do not know exactly what it means.
 
 ## A mother at the court of Yəřūshālayim
 
-Məshullèmèth is the **ʾishshāh** of [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], the **mèlèkh** who reigned over Yəhūdāh the longest. She comes from Yotvāh. Her son [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] reigns at twenty-two (*2 Kings* 21:19).
+Məshullèmèth is the **ʾishshāh** of [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], the **mèlèkh** who reigned over [[Yehudah|Yəhūdāh]] the longest. She comes from [[Yotvah|Yotvāh]]. Her son [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] reigns at twenty-two (*2 Kings* 21:19).
 
 Two years later, he is murdered in his house. The text does not say whether Məshullèmèth was still alive. *2 Chronicles* 33:21, which tells of the same reign, does not give her name.
 

@@ -9,27 +9,27 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yəhōshāfāt* / יְהוֹשָׁפָט) — *Yəhō-*, la forma que toma **YHWH** al comienzo de los nombres, y *shāfat* (שָׁפַט), ==juzgar, dictar la decisión que devuelve cada cosa a su lugar==: ==**YHWH** ha juzgado==. Es la raíz del **mishpāt** y del **shofét**. El nombre no dice que el rey juzgue; dice ==quién juzga==.
 
-Varios hombres llevan el nombre: el *mazkīř* de [[Dāwid]] y de [[Shelomoh|Shəlomoh]], el que guarda la memoria del reinado (*2 Samuel* 8:16); un administrador de Shəlomoh (*1 Reyes* 4:17); el padre de [[Yéhūʾ]] (*2 Reyes* 9:2). El más conocido es ==el rey de [[Yehudah|Yəhūdāh]]==, hijo de [[ʾĀsāʾ]], veinticinco años en el trono de [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 22:42).
+Varios hombres llevan el nombre: el *mazkīř* de [[Dāwid]] y de [[Shelomoh|Shəlomoh]], el que guarda la memoria del reinado (*2 Samuel* 8:16); un administrador de [[Shelomoh|Shəlomoh]] (*1 Reyes* 4:17); el padre de [[Yéhūʾ]] (*2 Reyes* 9:2). El más conocido es ==el rey de [[Yehudah|Yəhūdāh]]==, hijo de [[ʾĀsāʾ]], veinticinco años en el trono de [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 22:42).
 
 ## Lo que el texto hace con él
 
-Empieza por ==hacer enseñar==. Envía a las ciudades de Yəhūdāh a jefes, hombres de Léwī y **kohănīm**, con el libro de la Torá de **YHWH**, y ellos recorren las ciudades, y enseñan al pueblo (*2 Crónicas* 17:7-9).
+Empieza por ==hacer enseñar==. Envía a las ciudades de [[Yehudah|Yəhūdāh]] a jefes, [[Lewi|Ləwiyyim]] y **kohănīm**, con el libro de la *tōřāh* de **YHWH**, y ellos recorren las ciudades, y enseñan al pueblo (*2 Crónicas* 17:7-9).
 
-Luego hace ==lo que dice su nombre==. Recorre el país desde Bəʾéř-Shèvaʿ hasta la montaña de [[ʾÈfřayim]], y establece **shofətīm** en cada ciudad fuerte. Les habla: «*Miren lo que hacen. No es para* el **ʾādām** *para quien juzgan, es para* **YHWH**, *y él está con ustedes cuando dictan el* **mishpāt**» (19:4-6).
+Luego hace ==lo que dice su nombre==. Recorre el país desde [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]] hasta la montaña de [[ʾÈfřayim]], y establece **shofətīm** en cada ciudad fuerte. Les habla: «*Miren lo que hacen. No es para* el **ʾādām** *para quien juzgan, es para* **YHWH**, *y él está con ustedes cuando dictan el* **mishpāt**» (19:4-6).
 
-Tiene ==la riqueza y la **kāvōd** en abundancia== — y se alía por matrimonio con [[ʾAḥʾāv]] (18:1). Su hijo [[Yoram-fils-de-Yehoshafat|Yōřām]] se casa con [[ʿAtalyah|ʿĂthalyāh]], de la casa de ʾAḥʾāv (*2 Reyes* 8:18, 26). Es por ese matrimonio como la casa del septentrión entra en Yəřūshālayim: más tarde, ʿĂthalyāh reinará allí (*2 Reyes* 11:3).
+Tiene ==la riqueza y la **kāvōd** en abundancia== — y se alía por matrimonio con [[ʾAḥʾāv]] (18:1). Su hijo [[Yoram-fils-de-Yehoshafat|Yōřām]] se casa con [[ʿAtalyah|ʿĂthalyāh]], de la casa de [[ʾAḥʾav|ʾAḥʾāv]] (*2 Reyes* 8:18, 26). Es por ese matrimonio como la casa del septentrión entra en [[Yerushalayim|Yəřūshālayim]]: más tarde, [[ʿAtalyah|ʿĂthalyāh]] reinará allí (*2 Reyes* 11:3).
 
-Va a la guerra con ʾAḥʾāv: «*Yo como tú, mi pueblo como tu pueblo*» (*1 Reyes* 22:4). Pero en el momento de partir, pregunta: ¿no hay aquí ==todavía un **nāvīʾ** de **YHWH**== (22:7)? Y así es como llaman a [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. En la batalla, los jefes de los carros lo toman por el rey de [[Yisřāʾél]]; él grita, y ellos se apartan de él (22:32-33). A la vuelta, el **ḥozèh** Yéhūʾ, hijo de Ḥănānī, sale a su encuentro: ¿hay que ayudar al **řāshāʿ** (*2 Crónicas* 19:2)?
+Va a la guerra con [[ʾAḥʾav|ʾAḥʾāv]]: «*Yo como tú, mi pueblo como tu pueblo*» (*1 Reyes* 22:4). Pero en el momento de partir, pregunta: ¿no hay aquí ==todavía un **nāvīʾ** de **YHWH**== (22:7)? Y así es como llaman a [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. En la batalla, los jefes de los carros lo toman por el rey de [[Yisřāʾél]]; él grita, y ellos se apartan de él (22:32-33). A la vuelta, el **ḥozèh** [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ]], hijo de [[Ḥanani|Ḥănānī]], sale a su encuentro: ¿hay que ayudar al **řāshāʿ** (*2 Crónicas* 19:2)?
 
-Un día, una coalición de [[Mōʾāv]], de [[ʿAmmōn]] y de la gente de [[Séʿīř]] marcha contra Yəhūdāh. ==Tiene miedo== (20:3). Proclama un ayuno, y se pone de pie en medio del **qāhāl**, en la casa de **YHWH**. Su oración termina en una pregunta donde vuelve el verbo de su nombre: «*Nuestro* **ʾĔlohīm**, *¿no los juzgarás?*» (*hă-loʾ thishpot bām* / הֲלֹא תִשְׁפָּט בָּם), 20:12. ==El rey que se llama «**YHWH** ha juzgado» le pide a **YHWH** que juzgue.== Y añade: «*no sabemos lo que debemos hacer, pero nuestros ojos están sobre ti*».
+Un día, una coalición de [[Mōʾāv]], de [[ʿAmmōn]] y de la gente de [[Séʿīř]] marcha contra [[Yehudah|Yəhūdāh]]. ==Tiene miedo== (20:3). Proclama un ayuno, y se pone de pie en medio del **qāhāl**, en la casa de **YHWH**. Su oración termina en una pregunta donde vuelve el verbo de su nombre: «*Nuestro* **ʾĔlohīm**, *¿no los juzgarás?*» (*hă-loʾ thishpot bām* / הֲלֹא תִשְׁפָּט בָּם), 20:12. ==El rey que se llama «**YHWH** ha juzgado» le pide a **YHWH** que juzgue.== Y añade: «*no sabemos lo que debemos hacer, pero nuestros ojos están sobre ti*».
 
-La **řūaḥ** de **YHWH** viene sobre un hombre de Léwī, [[Yaḥăzīʾél]] (20:14), y el rey coloca cantores delante del ejército. Cantan: «*celebren a* **YHWH**, *porque su* **ḥèsèd** *es* **lə-ʿōlām**» (20:21). Los ejércitos enemigos se vuelven unos contra otros. El lugar toma un nombre: ==el valle de *Bəřākhāh*==, del verbo *bāřakh* que ellos dirigen allí a **YHWH** (20:26).
+La **řūaḥ** de **YHWH** viene sobre un hombre de [[Lewi|Léwī]], [[Yaḥăzīʾél]] (20:14), y el rey coloca cantores delante del ejército. Cantan: «*celebren a* **YHWH**, *porque su* **ḥèsèd** *es* **lə-ʿōlām**» (20:21). Los ejércitos enemigos se vuelven unos contra otros. El lugar toma un nombre: ==el valle de [[ʿEmeq-Berakhah|Bəřākhāh]]==, del verbo *bāřakh* que ellos dirigen allí a **YHWH** (20:26).
 
-El propio [[ʾĔlīshāʿ]] solo le habla al rey de Yisřāʾél ==a causa del rostro de Yəhōshāfāt== (*2 Reyes* 3:14).
+El propio [[ʾĔlīshāʿ]] solo le habla al rey de [[Yisraʾel|Yisřāʾél]] ==a causa del rostro de Yəhōshāfāt== (*2 Reyes* 3:14).
 
 ## Un valle con su nombre
 

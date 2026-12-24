@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Shāfāt* / שָׁפָט). The name means “he has judged”.
 
 ## Questions to answer
 
-Shāfāt goes to explore Kənaʿan for the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Numbers* 13:5). Moshèh gives the twelve men he sends a list of precise questions.
+Shāfāt goes to explore [[Kenaʿan|Kənaʿan]] for the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Numbers* 13:5). [[Mosheh|Moshèh]] gives the twelve men he sends a list of precise questions.
 
 Are the people of the land strong or weak? Many or few? Are their cities open or surrounded by walls? Is the soil rich or poor? Are there trees? He also asks them to bring back fruit (*Numbers* 13:18-20). They come back with all the answers, and with fear.
 

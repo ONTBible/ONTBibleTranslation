@@ -7,21 +7,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
-One night, at the ford of the Yabboq. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has taken his house across to the other side, his flocks, everything he has. He himself stays behind, ==alone== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). And an **ʾīsh** wrestles with him until the dawn comes up.
+One night, at the ford of the [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has taken his house across to the other side, his flocks, everything he has. He himself stays behind, ==alone== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). And an **ʾīsh** wrestles with him until the dawn comes up.
 
-The verb for the struggle is *wa-yéʾāvéq* (וַיֵּאָבֵק) — from *ʾāvāq*, dust: they grab each other close to the ground, they roll. And the text makes three words ring together: *Yabboq* the ford, *yéʾāvéq* he wrestles, *Yaʿăqov* the man.
+The verb for the struggle is *wa-yéʾāvéq* (וַיֵּאָבֵק) — from *ʾāvāq*, dust: they grab each other close to the ground, they roll. And the text makes three words ring together: [[Yabboq|Yabboq]] the ford, *yéʾāvéq* he wrestles, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] the man.
 
-The **ʾīsh** does not win. He touches the hollow of the hip, and the hip goes out of joint. He asks to leave, because the dawn is coming up; Yaʿăqov refuses: “*I will not let you go unless you have endowed me*”.
+The **ʾīsh** does not win. He touches the hollow of the hip, and the hip goes out of joint. He asks to leave, because the dawn is coming up; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] refuses: “*I will not let you go unless you have endowed me*”.
 
-Then comes the question: “*what is your **shém**?*” And the man has to answer “*Yaʿăqov*” — that is, ==the heel, the one who supplants==. He has to say his name before he receives another.
+Then comes the question: “*what is your **shém**?*” And the man has to answer “[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]” — that is, ==the heel, the one who supplants==. He has to say his name before he receives another.
 
 כִּי שָׂרִיתָ עִם אֱלֹהִים וְעִם אֲנָשִׁים וַתּוּכָל
 
 *kī sāřīthā ʿim ʾĔlohīm wə-ʿim ʾănāshīm wa-tūkhāl*
 
-“*Your **shém** shall no longer be said Yaʿăqov, but Yisřāʾél: for you have wrestled with **ʾĔlohīm** and with men, and you were able.*” (*Genesis* 32:29 (32:28)).
+“*Your **shém** shall no longer be said [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], but Yisřāʾél: for you have wrestled with **ʾĔlohīm** and with men, and you were able.*” (*Genesis* 32:29 (32:28)).
 
 ## What the name means — the readings
 
@@ -39,17 +39,17 @@ Other readings have been proposed:
 
 ## Who is the ʾīsh of the night
 
-The text says ==an **ʾīsh**==. In the morning, Yaʿăqov names the place [[Peniʾel|Pənīʾél]]: “*for I have seen **ʾĔlohīm** face to face, and my **nèfèsh** has been delivered*”. And *Hosea* 12:4-5 (12:3-4) takes up the scene with a third word: “*he wrestled with a **malʾākh**, and he won; he wept, and he pleaded with him*”.
+The text says ==an **ʾīsh**==. In the morning, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] names the place [[Peniʾel|Pənīʾél]]: “*for I have seen **ʾĔlohīm** face to face, and my **nèfèsh** has been delivered*”. And *Hosea* 12:4-5 (12:3-4) takes up the scene with a third word: “*he wrestled with a **malʾākh**, and he won; he wept, and he pleaded with him*”.
 
 ==Three names for a single opponent==, and no verse reduces them to one. The ONT keeps all three.
 
-One detail holds the scene together. Yaʿăqov asks in his turn: “*tell me your* **shém**”. The other answers: “*why do you ask for my **shém**?*” — and he endows him, and that is all. ==The one who has just given a name does not give one.==
+One detail holds the scene together. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] asks in his turn: “*tell me your* **shém**”. The other answers: “*why do you ask for my **shém**?*” — and he endows him, and that is all. ==The one who has just given a name does not give one.==
 
 It is the same gesture as in *Judges* 13:18, where a **malʾākh** refuses his name to [[Mānōaḥ]]. The text does not say that it is the same case; it makes the same gesture, and it leaves the reader in front of it. What is certain is the other half: ==here, a **shém** changes because the one who bears it has changed==.
 
 ## A name given twice, and that does not replace
 
-It is given again at [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 35:10), by **ʾĔlohīm** himself this time, and ==without explanation==. And it does not drive out the old one. When [[ʾAvřām]] becomes [[ʾAvřāhām]], the story no longer says *ʾAvřām*. Here, the two names ==alternate to the end==: in *Genesis* 46:2, **ʾĔlohīm** speaks “*to Yisřāʾél*” in a vision of the night, and it is “*Yaʿăqov, Yaʿăqov*” that he calls.
+It is given again at [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 35:10), by **ʾĔlohīm** himself this time, and ==without explanation==. And it does not drive out the old one. When [[ʾAvřām]] becomes [[ʾAvřāhām]], the story no longer says [[ʾAvram|ʾAvřām]]. Here, the two names ==alternate to the end==: in *Genesis* 46:2, **ʾĔlohīm** speaks “*to Yisřāʾél*” in a vision of the night, and it is “[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]” that he calls.
 
 The heel and the struggle ==remain together in the same man==. The story does not let us forget where he comes from.
 
@@ -57,13 +57,13 @@ The heel and the struggle ==remain together in the same man==. The story does no
 
 The shift happens ==in the very verse that follows the night==. *Genesis* 32:33 (32:32) says, “*that is why the sons of Yisřāʾél do not eat the sinew of the thigh, to this day*”. The first thing the text says of the sons of Yisřāʾél is ==a prohibition that keeps the memory of a wound==.
 
-Then Yaʿăqov sets up an altar at [[Shekhem|Shəkhèm]] and calls it “**ʾÉl**, **ʾĔlohīm** of Yisřāʾél” (*Genesis* 33:20). He puts his new name on what he builds.
+Then [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sets up an altar at [[Shekhem|Shəkhèm]] and calls it “**ʾÉl**, **ʾĔlohīm** of Yisřāʾél” (*Genesis* 33:20). He puts his new name on what he builds.
 
 *Shəmōth* opens with this: “*and these are the **shémōth** of the sons of Yisřāʾél*” (*Exodus* 1:1). The book of names begins with this name. And before [[Pařʿoh]], **YHWH** says it of the whole people: “*my son, my firstborn, Yisřāʾél*” (*Exodus* 4:22).
 
 The twelve names of the sons are engraved on two shoulder stones and on the breastpiece of **mishpāt**. [[ʾAhăřon]] carries them ==on his **lév**== when he enters the **qodèsh** (*Exodus* 28:12, 29). And the word of the **kohănīm** places on them another **Shém**, that of **YHWH**: “*they shall put my* **Shém** *on the sons of Yisřāʾél, and I myself will endow them*” (*Numbers* 6:27).
 
-Even [[Bilʿām]], paid to undo him, says both names in a single breath: “*how **tōv** they are, your tents, Yaʿăqov, your dwellings, Yisřāʾél*” (*Numbers* 24:5).
+Even [[Bilʿām]], paid to undo him, says both names in a single breath: “*how **tōv** they are, your tents, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], your dwellings, Yisřāʾél*” (*Numbers* 24:5).
 
 ## A land, then a kingdom
 
@@ -75,11 +75,11 @@ After [[Shelomoh|Shəlomoh]], the kingdom splits (*1 Kings* 12). Yisřāʾél th
 
 The name remains, and it keeps its full extent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is sent “*to the lost sheep of the house of Yisřāʾél*” (*Matthew* 15:24), and the twelve will sit to judge the twelve tribes (*Matthew* 19:28; *Luke* 22:30).
 
-*John* 1:47-51 lets Yaʿăqov's night show through. In front of Nəthanʾél, Yéshūaʿ says: “*here truly is a man of Yisřāʾél, in whom there is no deceit*”. Then he promises that they will see ==the **malʾākhīm** going up and coming down== — the ladder of [[Bet-ʾEl|Béth-ʾÉl]]. Deceit is the word for the theft of the endowment (*miřmāh*, *Genesis* 27:35). Many read the verse as a reminder of Yaʿăqov; ==the text does not say so==.
+*John* 1:47-51 lets [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s night show through. In front of [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*here truly is a man of Yisřāʾél, in whom there is no deceit*”. Then he promises that they will see ==the **malʾākhīm** going up and coming down== — the ladder of [[Bet-ʾEl|Béth-ʾÉl]]. Deceit is the word for the theft of the endowment (*miřmāh*, *Genesis* 27:35). Many read the verse as a reminder of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]; ==the text does not say so==.
 
 ## Outside the Bible
 
-The name appears on a stele from [[Mitsřayim]], that of the [[Pařʿoh]] Merneptah, about 1208 BCE. It is written there with the sign that marks ==a people, and not a country==. In the 9th century BCE, the stele of Méshaʿ, **mèlèkh** of [[Mōʾāv]], names ʿOmřī, **mèlèkh** of Yisřāʾél.
+The name appears on a stele from [[Mitsřayim]], that of the [[Pařʿoh]] Merneptah, about 1208 BCE. It is written there with the sign that marks ==a people, and not a country==. In the 9th century BCE, the stele of [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], **mèlèkh** of [[Mōʾāv]], names [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], **mèlèkh** of Yisřāʾél.
 
 ## See also
 

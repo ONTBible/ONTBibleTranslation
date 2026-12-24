@@ -6,13 +6,13 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Tāmaḥ* / תָּמַח): no se sabe qué significa este nombre.
 
 ## Hacia el final de la lista
 
-La lista de los servidores del templo que volvieron de Bāvèl cuenta más de treinta familias. La de Tāmaḥ es una de las tres últimas. Sigue a la de [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] y precede a la de [[Netsiaḥ|Nətsīaḥ]] (*Esdras* 2:53-54; *Nehemías* 7:55-56). La Biblia nunca habla de Tāmaḥ fuera de esas dos listas.
+La lista de los servidores del templo que volvieron de [[Bavel|Bāvèl]] cuenta más de treinta familias. La de Tāmaḥ es una de las tres últimas. Sigue a la de [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] y precede a la de [[Netsiaḥ|Nətsīaḥ]] (*Esdras* 2:53-54; *Nehemías* 7:55-56). La Biblia nunca habla de Tāmaḥ fuera de esas dos listas.
 
 ## Cómo lo sabemos
 

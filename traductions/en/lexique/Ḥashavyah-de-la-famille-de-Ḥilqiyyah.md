@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) means “Yāh has taken account”. *Yāh* is a short form of **YHWH**.
 
 ## Toward the end of the list
 
-Under the high **kohén** Yōyāqīm, each family that serves in the sanctuary has its leader. Ḥăshavyāh leads that of [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemiah* 12:21). He is the last but one to be named. After him comes [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], and the list stops. Three verses further on, another [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] is mentioned, but he is a leader among the Ləwiyyim (*Nehemiah* 12:24).
+Under the high **kohén** [[Yoyaqim|Yōyāqīm]], each family that serves in the sanctuary has its leader. Ḥăshavyāh leads that of [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] (*Nehemiah* 12:21). He is the last but one to be named. After him comes [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]], and the list stops. Three verses further on, another [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] is mentioned, but he is a leader among the [[Lewi|Ləwiyyim]] (*Nehemiah* 12:24).
 
 ## The same name
 

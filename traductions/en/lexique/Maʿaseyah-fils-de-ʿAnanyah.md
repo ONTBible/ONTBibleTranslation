@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of Yāh”, what Yāh has made. Yāh is a short form of **YHWH**.
 
 ## Between a father and a son
 
-Maʿăséyāh is named once, in the middle of his family: “*ʿĂzařyāh, son of Maʿăséyāh, son of ʿĂnanyāh*” (*Nehemiah* 3:23). It is the son, [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]], who repairs the wall near his house. The name is very common at this time. A [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] stands on the right of ʿÈzřāʾ on the day when he reads the Tōřāh to the people (*Nehemiah* 8:4). No one can say whether it is him.
+Maʿăséyāh is named once, in the middle of his family: “[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]]*, son of Maʿăséyāh, son of [[ʿAnanyah|ʿĂnanyāh]]*” (*Nehemiah* 3:23). It is the son, [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]], who repairs the wall near his house. The name is very common at this time. A [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] stands on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] on the day when he reads the Tōřāh to the people (*Nehemiah* 8:4). No one can say whether it is him.
 
 ## See also
 

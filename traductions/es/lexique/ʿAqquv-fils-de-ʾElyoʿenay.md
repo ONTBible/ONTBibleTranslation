@@ -10,13 +10,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*ʿAqqūv* / עַקּוּב). El nombre se parece al verbo *ʿāqav*, agarrar por el talón o engañar. Es también el verbo que se oye en el nombre de Yaʿăqov.
+(*ʿAqqūv* / עַקּוּב). El nombre se parece al verbo *ʿāqav*, agarrar por el talón o engañar. Es también el verbo que se oye en el nombre de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## En medio de siete hermanos
 
-[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] tiene siete hijos. ʿAqqūv es el cuarto, es decir, el de en medio: tres antes que él, tres después (*1 Crónicas* 3:24). Son de la casa de Dāwid, mucho después de la vuelta de Bāvèl. En esa época, otros ʿAqqūv sirven en Yəřūshālayim. [[ʿAqquv-chef-d-une-famille-de-portiers|Uno]] es portero (*1 Crónicas* 9:17), [[ʿAqquv-qui-explique-la-torah|otro]] explica la ley al pueblo (*Nehemías* 8:7).
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] tiene siete hijos. ʿAqqūv es el cuarto, es decir, el de en medio: tres antes que él, tres después (*1 Crónicas* 3:24). Son de la casa de [[Dawid|Dāwid]], mucho después de la vuelta de [[Bavel|Bāvèl]]. En esa época, otros ʿAqqūv sirven en [[Yerushalayim|Yəřūshālayim]]. [[ʿAqquv-chef-d-une-famille-de-portiers|Uno]] es portero (*1 Crónicas* 9:17), [[ʿAqquv-qui-explique-la-torah|otro]] explica la ley al pueblo (*Nehemías* 8:7).
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). The name means “Yāh has promised”, from the verb *ʾāmař*, to say. *Yāh* is a short form of **YHWH**.
 
 ## The grandfather of the kohén of Dāwid
 
-ʾĂmařyāh is the son of [[Merayot|Məřāyōth]], in the family of the **kohănīm**. His son is [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], and his grandson is Tsādōq, who will serve at the sanctuary under Dāwid (*1 Chronicles* 5:33-34 (6:7-8)).
+ʾĂmařyāh is the son of [[Merayot|Məřāyōth]], in the family of the **kohănīm**. His son is [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], and his grandson is [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], who will serve at the sanctuary under [[Dawid|Dāwid]] (*1 Chronicles* 5:33-34 (6:7-8)).
 
-Seven generations further on, the same list has a second [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], who is also the father of an ʾĂḥītūv and the grandfather of a Tsādōq (*1 Chronicles* 5:37-38 (6:11-12)).
+Seven generations further on, the same list has a second [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], who is also the father of an [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] and the grandfather of a [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chronicles* 5:37-38 (6:11-12)).
 
 ## See also
 

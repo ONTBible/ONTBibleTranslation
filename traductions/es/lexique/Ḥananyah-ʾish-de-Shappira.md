@@ -8,15 +8,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==inclinarse hacia==, el verbo del *ḥén*, y *Yāh*. ==**YHWH** se ha inclinado.== Es ==el mismo **shém**== que el del **nāvīʾ** de [[Givʿōn]] y el del compañero de [[Dāniyyéʾl]]. Las *Gəvūřōth ha-Nəvīʾīm* lo escriben en griego, y el griego ha conservado el nombre: la edición SBLGNT lo escribe *Hananias* (Ἁνανίας), ==con un soplo al comienzo==; la edición bizantina escribe *Ananias* (Ἀνανίας), sin soplo.
 
-El texto solo lo nombra por su mujer: *con Shappīřāʾ, su* **ʾishshāh** (*Hechos de los Apóstoles* 5:1). Y cuando después habla de ella, dice de él ==su **ʾīsh**== (5:9-10). Ella lleva un nombre arameo: *shappīř* (שַׁפִּיר) significa ==hermoso==, es el adjetivo que *Daniel* 4:9 (4:12) da al follaje del árbol, y *Shappīřāʾ* (Σαπφίρη, *Sapfirē*) es su femenino.
+El texto solo lo nombra por su mujer: *con [[Shappiraʾ|Shappīřāʾ]], su* **ʾishshāh** (*Hechos de los Apóstoles* 5:1). Y cuando después habla de ella, dice de él ==su **ʾīsh**== (5:9-10). Ella lleva un nombre arameo: *shappīř* (שַׁפִּיר) significa ==hermoso==, es el adjetivo que *Daniel* 4:9 (4:12) da al follaje del árbol, y [[Shappiraʾ|Shappīřāʾ]] (Σαπφίρη, *Sapfirē*) es su femenino.
 
 ## El campo vendido
 
-El capítulo anterior termina con un hombre que vende un campo, trae su precio y lo deposita a los pies de los **shəlīḥīm** (*Hechos de los Apóstoles* 4:36-37). Ḥănanyāh, con Shappīřāʾ su **ʾishshāh**, ==entre los primeros discípulos de [[Yerushalayim|Yəřūshālayim]]==, vende también una propiedad. Se queda con una parte del precio — ==ella lo sabe== —, y trae el resto a los pies de los **shəlīḥīm** ==como si fuera todo== (*Hechos de los Apóstoles* 5:1-2).
+El capítulo anterior termina con un hombre que vende un campo, trae su precio y lo deposita a los pies de los **shəlīḥīm** (*Hechos de los Apóstoles* 4:36-37). Ḥănanyāh, con [[Shappiraʾ|Shappīřāʾ]] su **ʾishshāh**, ==entre los primeros discípulos de [[Yerushalayim|Yəřūshālayim]]==, vende también una propiedad. Se queda con una parte del precio — ==ella lo sabe== —, y trae el resto a los pies de los **shəlīḥīm** ==como si fuera todo== (*Hechos de los Apóstoles* 5:1-2).
 
 [[Kéfāʾ]] le dice: «*Ḥănanyāh, ¿por qué* **ha-sātān** *ha llenado tu* **lév**, *para que mientas a la* **Řūaḥ ha-Qodèsh**?» El campo seguía siendo tuyo, y una vez vendido, el precio estaba en tu poder. ==No has mentido a los hombres, sino a **ʾĔlohīm**== (*Hechos de los Apóstoles* 5:3-4).
 
@@ -28,11 +28,11 @@ Tres horas después viene su mujer, sin saber lo que ha pasado, y dice la misma 
 
 ## Lo que el texto no dice
 
-Kéfāʾ no pronuncia ninguna sentencia sobre él: le hace dos preguntas, y Ḥănanyāh cae. ==El texto no dice quién lo golpeó==, y no lo comenta.
+[[Kefaʾ|Kéfāʾ]] no pronuncia ninguna sentencia sobre él: le hace dos preguntas, y Ḥănanyāh cae. ==El texto no dice quién lo golpeó==, y no lo comenta.
 
 ## Ver también
 
-El mismo **shém**, llevado por otros: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]], el **nāvīʾ** de [[Givʿōn]] que rompe el yugo; [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]], a quien ponen el nombre de Shadřakh en [[Bāvèl]]. ==El griego ha conservado el nombre: es el mismo.==
+El mismo **shém**, llevado por otros: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]], el **nāvīʾ** de [[Givʿōn]] que rompe el yugo; [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compañero de Dāniyyéʾl]], a quien ponen el nombre de [[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]] en [[Bāvèl]]. ==El griego ha conservado el nombre: es el mismo.==
 
 Aquel que lo confronta: [[Kéfāʾ]]. Su nombre corto: [[Ḥănānī]].
 

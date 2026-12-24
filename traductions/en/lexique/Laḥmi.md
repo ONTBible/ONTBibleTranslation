@@ -6,15 +6,15 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
-(*Laḥmī* / לַחְמִי) recalls *lèḥèm*, bread. It is also the end of *Béth ha-Laḥmī*, “the man of Béth Lèḥèm”.
+(*Laḥmī* / לַחְמִי) recalls *lèḥèm*, bread. It is also the end of *Béth ha-Laḥmī*, “the man of [[Beit-Leḥem|Béth Lèḥèm]]”.
 
 ## The brother of Golyath, or Golyath?
 
-Laḥmī fights for the Pəlishtīm. The wood of his spear is as thick “*as a weavers' beam*”. [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] kills him. Laḥmī is, according to this story, the “*brother of Golyath*” (*1 Chronicles* 20:5).
+Laḥmī fights for the [[Pelishtim|Pəlishtīm]]. The wood of his spear is as thick “*as a weavers' beam*”. [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] kills him. Laḥmī is, according to this story, the “*brother of Golyath*” (*1 Chronicles* 20:5).
 
-Another book tells of the same fight, and Laḥmī is not in it. There, ʾÈlḥānān is “*of Béth Lèḥèm*”, in Hebrew *Béth ha-Laḥmī*, and it is [[Golyat|Golyath]] himself whom he kills (*2 Samuel* 21:19). The two sentences are very much alike. A copyist may have misread the end of *Béth ha-Laḥmī* and made it into a man's name. Or else the mistake is in the other book. We cannot decide.
+Another book tells of the same fight, and Laḥmī is not in it. There, [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] is “*of [[Beit-Leḥem|Béth Lèḥèm]]*”, in Hebrew *Béth ha-Laḥmī*, and it is [[Golyat|Golyath]] himself whom he kills (*2 Samuel* 21:19). The two sentences are very much alike. A copyist may have misread the end of *Béth ha-Laḥmī* and made it into a man's name. Or else the mistake is in the other book. We cannot decide.
 
 ## See also
 

@@ -2,9 +2,9 @@
 
 ## She came in without being invited
 
-A man named [[Shimʿon-le-lepreux|Shimʿōn]] has invited [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to eat. Shimʿōn is a *Farisaios*: he is one of those who want to keep the *tōřāh*, the teaching received from Moshèh, even in the small things. During the meal, a woman comes in.
+A man named [[Shimʿon-le-Farisaios|Shimʿōn]] has invited [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to eat. [[Shimʿon-le-Farisaios|Shimʿōn]] is a *Farisaios*: he is one of those who want to keep the *tōřāh*, the teaching received from [[Mosheh|Moshèh]], even in the small things. During the meal, a woman comes in.
 
-The whole town knows her for her failings (*Luke* 7:37). The text does not say which ones. It does not give her name either. She has learned that Yéshūaʿ was there, and she has brought a jar of alabaster, a soft white stone, full of perfume.
+The whole town knows her for her failings (*Luke* 7:37). The text does not say which ones. It does not give her name either. She has learned that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] was there, and she has brought a jar of alabaster, a soft white stone, full of perfume.
 
 ## Her tears and her hair
 
@@ -14,9 +14,9 @@ She does not say a word, neither then nor afterward.
 
 ## What Shimʿōn thinks
 
-Shimʿōn says to himself that if this man were a **nāvīʾ**, he would know who is touching him. He does not say it aloud. Yéshūaʿ answers him all the same, with a question. Two men owe money to the same lender: one five hundred denarii, the other fifty. Neither can pay, and the lender cancels both debts. Which one will love him more? “*The one, I suppose, for whom he canceled the most*”, says Shimʿōn (*Luke* 7:43).
+[[Shimʿon-le-Farisaios|Shimʿōn]] says to himself that if this man were a **nāvīʾ**, he would know who is touching him. He does not say it aloud. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers him all the same, with a question. Two men owe money to the same lender: one five hundred denarii, the other fifty. Neither can pay, and the lender cancels both debts. Which one will love him more? “*The one, I suppose, for whom he canceled the most*”, says [[Shimʿon-le-Farisaios|Shimʿōn]] (*Luke* 7:43).
 
-Then Yéshūaʿ turns toward the woman, while speaking to his host: “*Do you see this woman?*” (*Luke* 7:44). And he counts. Shimʿōn gave no water for the feet: she gave her tears. He gave no kiss: she has not stopped giving them. He poured no oil on the head: she poured perfume on the feet.
+Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] turns toward the woman, while speaking to his host: “*Do you see this woman?*” (*Luke* 7:44). And he counts. [[Shimʿon-le-Farisaios|Shimʿōn]] gave no water for the feet: she gave her tears. He gave no kiss: she has not stopped giving them. He poured no oil on the head: she poured perfume on the feet.
 
 ## “Go in peace”
 
@@ -24,7 +24,7 @@ Then Yéshūaʿ turns toward the woman, while speaking to his host: “*Do you s
 
 Then he speaks to her: “*Your failings are canceled*”, and “*Your **ʾĕmūnāh** has saved you, go in peace*” (*Luke* 7:48 and 7:50). **ʾĕmūnāh** is leaning on someone who holds firm.
 
-A later tradition said that she was Miřyām of Magdala. *Luke* does not say so.
+A later tradition said that she was [[Miryam-de-Migdal|Miřyām]] of [[Migdal|Migdāl]]. *Luke* does not say so.
 
 ## How we know this
 

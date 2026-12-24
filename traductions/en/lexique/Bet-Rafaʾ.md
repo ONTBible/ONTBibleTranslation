@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
-(*Béth Řāfāʾ* / בֵּית רָפָא). The name is made of two words: “house of Řāfāʾ”. *Béth*, the house, opens many village names, like Béth Lèḥèm.
+(*Béth Řāfāʾ* / בֵּית רָפָא). The name is made of two words: “house of Řāfāʾ”. *Béth*, the house, opens many village names, like [[Beit-Leḥem|Béth Lèḥèm]].
 
 ## A man or a village
 
-[[ʾEshton|ʾÈshtōn]] “*fathered Béth Řāfāʾ*”, with two other sons, [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ]] and Təḥinnāh (*1 Chronicles* 4:12). Taken literally, it is a son. But people hardly call a child “house of”. It is more likely a family or a village of Yəhūdāh born of ʾÈshtōn. We do not know who Řāfāʾ was.
+[[ʾEshton|ʾÈshtōn]] “*fathered Béth Řāfāʾ*”, with two other sons, [[Paseaḥ-fils-de-ʾEshton|Pāséaḥ]] and [[Teḥinnah|Təḥinnāh]] (*1 Chronicles* 4:12). Taken literally, it is a son. But people hardly call a child “house of”. It is more likely a family or a village of [[Yehudah|Yəhūdāh]] born of [[ʾEshton|ʾÈshtōn]]. We do not know who Řāfāʾ was.
 
 ## See also
 

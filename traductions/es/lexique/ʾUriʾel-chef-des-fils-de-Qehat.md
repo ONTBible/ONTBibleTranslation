@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾŪřīʾél* / אוּרִיאֵל) significa «llama de **ʾÉl**», o «mi luz es **ʾÉl**». **ʾÉl** es un nombre de Dios.
 
 ## Los que llevan al hombro
 
-[[Dawid|Dāwid]] ya ha intentado traer a Yəřūshālayim el arca de **YHWH**. La habían puesto en un carro, y un hombre murió por ello. Esta vez, los Ləwiyyim la llevarán al hombro, con varas. ʾŪřīʾél es el **sař**, el jefe, de los hijos de [[Qehat|Qəhāth]]: ciento veinte hombres (*1 Crónicas* 15:5). Es el primero nombrado. En el desierto, era ya la familia de Qəhāth la que tenía a su cargo el arca (*Números* 3:31).
+[[Dawid|Dāwid]] ya ha intentado traer a [[Yerushalayim|Yəřūshālayim]] el arca de **YHWH**. La habían puesto en un carro, y un hombre murió por ello. Esta vez, los [[Lewi|Ləwiyyim]] la llevarán al hombro, con varas. ʾŪřīʾél es el **sař**, el jefe, de los hijos de [[Qehat|Qəhāth]]: ciento veinte hombres (*1 Crónicas* 15:5). Es el primero nombrado. En el desierto, era ya la familia de [[Qehat|Qəhāth]] la que tenía a su cargo el arca (*Números* 3:31).
 
 ## El mismo nombre
 

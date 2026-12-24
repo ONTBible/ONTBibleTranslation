@@ -10,23 +10,23 @@
 - *vuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shéřévəyāh* / שֵׁרֵבְיָה). The name may mean “Yāh has sent the burning heat”. Yāh is a short form of **YHWH**.
 
 ## “A wise man”
 
-ʿÈzřāʾ is on his way to Yəřūshālayim, and he has no Ləwiyyim, the men of Léwī who serve in the sanctuary. He sends for some. The first they bring him is Shéřévəyāh, “*a wise man*” of the family of [[Maḥli-fils-de-Merari|Maḥlī]], with eighteen sons and brothers (*Ezra* 8:18).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is on his way to [[Yerushalayim|Yəřūshālayim]], and he has no [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]] who serve in the sanctuary. He sends for some. The first they bring him is Shéřévəyāh, “*a wise man*” of the family of [[Maḥli-fils-de-Merari|Maḥlī]], with eighteen sons and brothers (*Ezra* 8:18).
 
 ## The gold entrusted
 
-ʿÈzřāʾ at once gives him a heavy responsibility. With [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], ten others and leaders of the **kohănīm**, he must guard the silver, the gold and the objects meant for the house of God. ==Everything is weighed at the start, and will be weighed again on arrival== (*Ezra* 8:24-30).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] at once gives him a heavy responsibility. With [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]], ten others and leaders of the **kohănīm**, he must guard the silver, the gold and the objects meant for the house of God. ==Everything is weighed at the start, and will be weighed again on arrival== (*Ezra* 8:24-30).
 
 ## Standing on the steps
 
-In Yəřūshālayim, a Shéřévəyāh helps the people understand the *tōřāh*, the instructions of Moshèh, while ʿÈzřāʾ reads it (*Nehemiah* 8:7). A few weeks later, the people are fasting. Shéřévəyāh is on the platform of the Ləwiyyim. With them, he cries out to **YHWH**, then he calls to the crowd: “*Stand up, bless **YHWH** your **ʾĔlohīm**.*” (*Nehemiah* 9:5).
+In [[Yerushalayim|Yəřūshālayim]], a Shéřévəyāh helps the people understand the *tōřāh*, the instructions of [[Mosheh|Moshèh]], while [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads it (*Nehemiah* 8:7). A few weeks later, the people are fasting. Shéřévəyāh is on the platform of the [[Lewi|Ləwiyyim]]. With them, he cries out to **YHWH**, then he calls to the crowd: “*Stand up, bless **YHWH** your **ʾĔlohīm**.*” (*Nehemiah* 9:5).
 
-He is probably the man who came with ʿÈzřāʾ. A [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] also signs the pledge of the people; it may be him again.
+He is probably the man who came with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. A [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] also signs the pledge of the people; it may be him again.
 
 ## The same name
 

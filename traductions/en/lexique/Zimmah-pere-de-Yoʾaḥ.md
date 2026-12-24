@@ -7,13 +7,13 @@
 - *h*: at the end of the word, it is silent.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zimmāh* / זִמָּה). A similar Hebrew word means “plan”, often a bad plan. We do not know whether the name had this meaning.
 
 ## A name that comes back in the family
 
-Zimmāh is the father of [[Yoʾaḥ-fils-de-Zimmah|Yōʾāḥ]], a man of Léwī from the branch of Géřəshōn who helps to put the Temple back in order (*2 Chronicles* 29:12). In an old list of Géřəshōn, a [[Zimmah-fils-de-Shimʿi|Zimmāh]] already has a Yōʾāḥ right after him (*1 Chronicles* 6:5-6 (6:20-21)). So the two names are found together in periods far apart. But the old list could also be speaking of the same men.
+Zimmāh is the father of [[Yoʾaḥ-fils-de-Zimmah|Yōʾāḥ]], a man of [[Lewi|Léwī]] from the branch of [[Gereshon|Géřəshōn]] who helps to put the Temple back in order (*2 Chronicles* 29:12). In an old list of [[Gereshon|Géřəshōn]], a [[Zimmah-fils-de-Shimʿi|Zimmāh]] already has a [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]] right after him (*1 Chronicles* 6:5-6 (6:20-21)). So the two names are found together in periods far apart. But the old list could also be speaking of the same men.
 
 ## See also
 

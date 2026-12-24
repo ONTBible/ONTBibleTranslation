@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥosāh* / חֹסָה) significa «refugio», el lugar adonde se corre para ponerse a salvo.
 
 ## Portero ante una tienda
 
-El arca de **YHWH** está en Yəřūshālayim, pero su casa todavía no se ha construido. Está puesta bajo una tienda. [[Dawid|Dāwid]] deja allí cantores para el servicio de cada día, y porteros. Ḥosāh es portero, con [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y sus sesenta y ocho hermanos (*1 Crónicas* 16:38). Es de la familia de [[Merari|Məřāřī]], un hijo de Léwī.
+El arca de **YHWH** está en [[Yerushalayim|Yəřūshālayim]], pero su casa todavía no se ha construido. Está puesta bajo una tienda. [[Dawid|Dāwid]] deja allí cantores para el servicio de cada día, y porteros. Ḥosāh es portero, con [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y sus sesenta y ocho hermanos (*1 Crónicas* 16:38). Es de la familia de [[Merari|Məřāřī]], un hijo de [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## Un jefe que no es el primogénito
 
@@ -22,7 +22,7 @@ El arca de **YHWH** está en Yəřūshālayim, pero su casa todavía no se ha co
 
 ## La puerta de occidente
 
-Dāwid prepara el servicio de la futura casa de **YHWH**. Se echan a suertes las puertas, para los pequeños como para los grandes. Ḥosāh recibe el occidente, con la puerta Shallèkhèth, «*en el camino que sube*». Los guardias están allí unos frente a otros (*1 Crónicas* 26:16).
+[[Dawid|Dāwid]] prepara el servicio de la futura casa de **YHWH**. Se echan a suertes las puertas, para los pequeños como para los grandes. Ḥosāh recibe el occidente, con la puerta Shallèkhèth, «*en el camino que sube*». Los guardias están allí unos frente a otros (*1 Crónicas* 26:16).
 
 ## Ver también
 

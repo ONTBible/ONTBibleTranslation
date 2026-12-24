@@ -7,21 +7,21 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). The name comes from the verb *shāmaʿ*, to hear. The same word means a piece of news that is heard, a rumor that is going around.
 
 ## The last brother, the first followed
 
-Shèmaʿ is the fourth and last son of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chronicles* 2:43). Yet it is through him that the list goes on. He “*fathered [[Raḥam|Řaḥam]], father of Yořqŏʿām*” (*1 Chronicles* 2:44).
+Shèmaʿ is the fourth and last son of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Chronicles* 2:43). Yet it is through him that the list goes on. He “*fathered [[Raḥam|Řaḥam]], father of [[Yorqoʿam|Yořqŏʿām]]*” (*1 Chronicles* 2:44).
 
-A town in the south of Yəhūdāh is called Shəmaʿ, with the same letters (*Joshua* 15:26). The text does not say whether it has a link with him.
+A town in the south of [[Yehudah|Yəhūdāh]] is called [[Shemaʿ-ville-de-Yehudah|Shəmaʿ]], with the same letters (*Joshua* 15:26). The text does not say whether it has a link with him.
 
 ## See also
 
 House: [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], the father.
 
-Brothers: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]] and [[Reqem-fils-de-Ḥevron|Řèqèm]].
+Brothers: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]] and [[Reqem-fils-de-Ḥevron|Řèqèm]].
 
 Son: [[Raḥam|Řaḥam]].
 

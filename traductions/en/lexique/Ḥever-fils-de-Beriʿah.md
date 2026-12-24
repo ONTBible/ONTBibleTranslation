@@ -8,19 +8,19 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥèvèř* / חֶבֶר). The name may mean “company”. The same word refers to a group of men who act together (*Hosea* 6:9).
 
 ## A great-grandson on the journey
 
-When [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] leaves for Mitsřayim, he takes his sons and his grandsons with him. Ḥèvèř is one generation further on: he is the son of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], himself the son of ʾĀshéř. The list names only four people of this generation: him, his brother Malkīʾél and the two sons of Pèřèts (*Genesis* 46:12 and 46:17).
+When [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] leaves for [[Mitsrayim|Mitsřayim]], he takes his sons and his grandsons with him. Ḥèvèř is one generation further on: he is the son of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], himself the son of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The list names only four people of this generation: him, his brother [[Malkiʾel|Malkīʾél]] and the two sons of [[Perets-fils-de-Yehudah|Pèřèts]] (*Genesis* 46:12 and 46:17).
 
 ## His house
 
-Beside the Yařdén, his descendants form a clan of the tribe of ʾĀshéř, alongside that of his father (*Numbers* 26:45).
+Beside the [[Yarden|Yařdén]], his descendants form a clan of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], alongside that of his father (*Numbers* 26:45).
 
-*1 Chronicles* 7:32 names his children: [[Yaflet|Yaflét]], Shōméř and Ḥōthām, “*and Shūʿāʾ, their sister*”. A daughter is rarely mentioned in these lists. The rest of the chapter goes on with the sons of his sons. So almost all the known names of the tribe of ʾĀshéř come from Ḥèvèř.
+*1 Chronicles* 7:32 names his children: [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]] and [[Ḥotam-fils-de-Ḥever|Ḥōthām]], “*and [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]], their sister*”. A daughter is rarely mentioned in these lists. The rest of the chapter goes on with the sons of his sons. So almost all the known names of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] come from Ḥèvèř.
 
 ## See also
 

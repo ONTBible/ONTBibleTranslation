@@ -12,9 +12,9 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*ʿAshtəřoth Qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). The first word is the name of a goddess of the land, ʿAshtart, in the plural. The second is a dual, the form that Hebrew uses for what comes in twos: ==the two horns==.
+(*ʿAshtəřoth Qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). The first word is the name of a goddess of the land, [[ʿAshtoret|ʿAshtart]], in the plural. The second is a dual, the form that Hebrew uses for what comes in twos: ==the two horns==.
 
 A goddess with horns? A Phoenician author, Philo of Byblos, tells precisely that she put on her head ==a bull's head, as a sign of her kingship==. The image goes well with the name. The verse itself explains nothing.
 
@@ -22,11 +22,11 @@ The name can also be understood another way: ʿAshtəřoth *near* Qařnayim, two
 
 ## The first blow
 
-It is here that the war of the kings begins, east of the Sea of Galilee. The coalition strikes the **řəfāʾīm**, a people remembered as giants (*Genesis* 14:5).
+It is here that the war of the kings begins, east of the lake of the [[Galil|Gālīl]]. The coalition strikes the **řəfāʾīm**, a people remembered as giants (*Genesis* 14:5).
 
-The place will come back. In *Deuteronomy* 1:4, a city named ʿAshtāřōth is the one where ʿŌg, king of Bāshān, lives. And ʿŌg is, says *Deuteronomy* 3:11, “*the only one left of the rest of the **řəfāʾīm***”. ==The same people, and almost the same place name, from one book to the other.==
+The place will come back. In *Deuteronomy* 1:4, a city named [[ʿAshtarot|ʿAshtāřōth]] is the one where [[ʿOg|ʿŌg]], king of [[Bashan|Bāshān]], lives. And [[ʿOg|ʿŌg]] is, says *Deuteronomy* 3:11, “*the only one left of the rest of the **řəfāʾīm***”. ==The same people, and almost the same place name, from one book to the other.==
 
-Here, the text writes the name of the goddess without a word of reproach: it is an address, and the text gives it. Elsewhere, it speaks differently. “*Remove the ʿAshtāřōth from among you*”, says Shəmūʾél to the people (*1 Samuel* 7:3).
+Here, the text writes the name of the goddess without a word of reproach: it is an address, and the text gives it. Elsewhere, it speaks differently. “*Remove the [[ʿAshtarot|ʿAshtāřōth]] from among you*”, says [[Shemuʾel|Shəmūʾél]] to the people (*1 Samuel* 7:3).
 
 ## See also
 

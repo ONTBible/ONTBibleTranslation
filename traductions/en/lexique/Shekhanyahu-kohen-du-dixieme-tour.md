@@ -11,13 +11,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəkhanyāhū* / שְׁכַנְיָהוּ) means “**YHWH** has established his dwelling”. The name ends with Yāhū, a short form of **YHWH**.
 
 ## The tenth turn
 
-The twenty-four families of **kohănīm** are drawn by lot. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] has the ninth turn and Shəkhanyāhū the tenth (*1 Chronicles* 24:11). His name suits the moment. [[Dawid|Dāwid]] is preparing the house where **YHWH** will make his dwelling, and these families will serve there in turn. A Shəkhanyāh is mentioned later among the leaders of the **kohănīm** who came back from Bāvèl (*Nehemiah* 12:3). He may come from the same family.
+The twenty-four families of **kohănīm** are drawn by lot. [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]] has the ninth turn and Shəkhanyāhū the tenth (*1 Chronicles* 24:11). His name suits the moment. [[Dawid|Dāwid]] is preparing the house where **YHWH** will make his dwelling, and these families will serve there in turn. A Shəkhanyāh is mentioned later among the leaders of the **kohănīm** who came back from [[Bavel|Bāvèl]] (*Nehemiah* 12:3). He may come from the same family.
 
 ## The same name
 

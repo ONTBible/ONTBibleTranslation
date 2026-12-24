@@ -6,15 +6,15 @@
 
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Pīnon* / פִּינֹן). We do not know what this name means. It may be the same as Pūnon, a place in the desert.
+(*Pīnon* / פִּינֹן). We do not know what this name means. It may be the same as [[Punon|Pūnon]], a place in the desert.
 
 ## A stage on the road
 
-Pīnon is an *ʾallūf*, a clan chief in ʾĔdōm, the sixth in a list of eleven (*Genesis* 36:41; *1 Chronicles* 1:52).
+Pīnon is an *ʾallūf*, a clan chief in [[ʾEdom|ʾĔdōm]], the sixth in a list of eleven (*Genesis* 36:41; *1 Chronicles* 1:52).
 
-Long after, Yisřāʾél comes out of Mitsřayim and goes around the land of ʾĔdōm. One of its stages is called Pūnon (*Numbers* 33:42). In Hebrew, the two names differ by one letter. The clan of Pīnon may have left its name to this place, or received its own from it.
+Long after, [[Yisraʾel|Yisřāʾél]] comes out of [[Mitsrayim|Mitsřayim]] and goes around the land of [[ʾEdom|ʾĔdōm]]. One of its stages is called [[Punon|Pūnon]] (*Numbers* 33:42). In Hebrew, the two names differ by one letter. The clan of Pīnon may have left its name to this place, or received its own from it.
 
 ## How we know this
 

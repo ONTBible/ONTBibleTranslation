@@ -8,15 +8,15 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## A name that fits well in the list
 
-Mattanyāh is the grandfather of [[Ḥanan-fils-de-Zakkur|Ḥānān]], the man chosen to help divide the stores among the Ləwiyyim (*Nehemiah* 13:13). His name speaks of a gift, and his grandson spends his days giving things out.
+Mattanyāh is the grandfather of [[Ḥanan-fils-de-Zakkur|Ḥānān]], the man chosen to help divide the stores among the [[Lewi|Ləwiyyim]] (*Nehemiah* 13:13). His name speaks of a gift, and his grandson spends his days giving things out.
 
-One might think of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], who led the praise in the time of Nəḥèmyāh. But the text establishes no link between them. Of Ḥānān's father, [[Zakkur-fils-de-Mattanyah|Zakkūř]], it gives only the name.
+One might think of [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], who led the praise in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. But the text establishes no link between them. Of [[Ḥanan-fils-de-Zakkur|Ḥānān]]'s father, [[Zakkur-fils-de-Mattanyah|Zakkūř]], it gives only the name.
 
 ## See also
 

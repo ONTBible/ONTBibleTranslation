@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Matřéd* / מַטְרֵד). We do not know what this name means.
 
 ## The queen's mother
 
-The eighth king of ʾĔdōm has an **ʾishshāh** whose whole origin is given by the text: “*Məhétavʾél, daughter of Matřéd, daughter of Mé Zāhāv*” (*Genesis* 36:39; *1 Chronicles* 1:50).
+The eighth king of [[ʾEdom|ʾĔdōm]] has an **ʾishshāh** whose whole origin is given by the text: “[[Mehetavʾel-fille-de-Matred|Məhétavʾél]]*, daughter of Matřéd, daughter of [[Me-Zahav|Mé Zāhāv]]*” (*Genesis* 36:39; *1 Chronicles* 1:50).
 
 Usually, a person is named by their father. Here, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]] is introduced through Matřéd, her mother. Matřéd's husband is not named. This woman must have been well known, she or her family; the text does not explain why.
 

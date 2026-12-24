@@ -1,0 +1,42 @@
+# Mattithyāh、ʿÈzřāʾの右に立つ人
+
+## 発音
+
+*mat-tith-YA* — *YA*を強く発音します。
+
+- *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
+- *h*：語の終わりでは聞こえません。
+- *tt*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Mattithyāh* / מַתִּתְיָה)は「Yāhの贈り物」という意味です。Yāhは**YHWH**の短い形です。
+
+## 読む人の隣の、一番目
+
+読むためにわざわざ、木の壇が作られました。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]がそこに上ります。すると本文は、「*彼のそばに*」立つ人々の名を挙げます。その最初がMattithyāhです（*ネヘミヤ記* 8:4）。彼は右にいます。
+
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の時代に、別の[[Mattityah-de-la-famille-de-Nevo|Mattithyāh]]が、よその国の女性と結婚していました（*エズラ記* 10:43）。三人目の[[Mattityah-fils-de-Shallum|Léwīの者]]は、神殿のために鉄板で焼く菓子を受け持っています（*歴代誌上* 9:31）。そのうちの一人がこの人だと言える手がかりは、何もありません。
+
+## 同じ名の人
+
+ほかに5人がこの名を持っています。
+
+- [[Mattityah-de-la-famille-de-Nevo|Mattithyāh、Nəvōの一族の人]]
+- [[Mattityah-choisi-par-le-sort|Mattithyāh、くじで選ばれた人]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh、Shallūmの息子]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh、Shimʿīの息子]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh、ʿĀmōsの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מַתִּתְיָהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、4993番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · מַתִּתְיָה
+
+この名を持つ人は何人もいます。4993番は、その全員に共通の番号です。

@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉfèř* / עֵפֶר). No se sabe exactamente qué significa este nombre. Se parece a *ʿofèř*, la cría de la cierva.
 
 ## El tercero de los cuatro
 
-[[ʿEzrah|ʿÈzřāh]] tiene cuatro hijos: Yèthèř, Mèřèd, ʿÉfèř y Yālōn (*1 Crónicas* 4:17). El resto de la lista solo habla del segundo, [[Mered|Mèřèd]], de sus mujeres y de los pueblos nacidos de él. De ʿÉfèř no se conoce descendencia. La familia está colocada con la tribu de Yəhūdāh. Un nieto de ʾAvřāhām, mucho más antiguo, se llamaba también ʿÉfèř (*Génesis* 25:4).
+[[ʿEzrah|ʿÈzřāh]] tiene cuatro hijos: [[Yeter-fils-de-ʿEzrah|Yèthèř]], [[Mered|Mèřèd]], ʿÉfèř y [[Yalon|Yālōn]] (*1 Crónicas* 4:17). El resto de la lista solo habla del segundo, [[Mered|Mèřèd]], de sus mujeres y de los pueblos nacidos de él. De ʿÉfèř no se conoce descendencia. La familia está colocada con la tribu de [[Yehudah|Yəhūdāh]]. Un nieto de [[ʾAvraham|ʾAvřāhām]], mucho más antiguo, se llamaba también [[ʿEfer-fils-de-Midyan|ʿÉfèř]] (*Génesis* 25:4).
 
 ## Ver también
 

@@ -6,21 +6,21 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
-(*Bèlaʿ* / בֶּלַע). La misma palabra significa «lo que se traga». No se sabe si es el sentido del nombre. Una pequeña ciudad cerca del mar de la Sal se llamó también Bèlaʿ (*Génesis* 14:2).
+(*Bèlaʿ* / בֶּלַע). La misma palabra significa «lo que se traga». No se sabe si es el sentido del nombre. Una pequeña ciudad cerca del mar de la Sal se llamó también [[Belaʿ|Bèlaʿ]] (*Génesis* 14:2).
 
 ## El primer mèlèkh de ʾĔdōm
 
-*Génesis* 36 contiene una lista de ocho reyes. Empieza así: «*Estos son los reyes que reinaron en el país de ʾĔdōm, antes de que un **mèlèkh** reinara para los hijos de Yisřāʾél*» (*Génesis* 36:31).
+*Génesis* 36 contiene una lista de ocho reyes. Empieza así: «*Estos son los reyes que reinaron en el país de [[ʾEdom|ʾĔdōm]], antes de que un **mèlèkh** reinara para los hijos de [[Yisraʾel|Yisřāʾél]]*» (*Génesis* 36:31).
 
-==Bèlaʿ es el primero de todos.== Se conoce a su padre, [[Beʿor-pere-de-Belaʿ|Bəʿōř]], y su ciudad, Dinhāvāh (*Génesis* 36:32). La Biblia no habla en ningún otro lugar de esa ciudad, y no se sabe dónde estaba.
+==Bèlaʿ es el primero de todos.== Se conoce a su padre, [[Beʿor-pere-de-Belaʿ|Bəʿōř]], y su ciudad, [[Dinhavah|Dinhāvāh]] (*Génesis* 36:32). La Biblia no habla en ningún otro lugar de esa ciudad, y no se sabe dónde estaba.
 
-El pueblo de ʾĔdōm desciende de ʿÉsāw, y Yisřāʾél de su gemelo Yaʿăqov. Los primos tuvieron, pues, un rey mucho antes.
+El pueblo de [[ʾEdom|ʾĔdōm]] desciende de [[ʿEsaw|ʿÉsāw]], y [[Yisraʾel|Yisřāʾél]] de su gemelo [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Los primos tuvieron, pues, un rey mucho antes.
 
 ## Un trono sin heredero
 
-«*Bèlaʿ murió*», y [[Yovav-fils-de-Zeraḥ|Yōvāv]] reinó en su lugar (*Génesis* 36:33). Yōvāv tiene otro padre y viene de otra ciudad.
+«*Bèlaʿ murió*», y [[Yovav-fils-de-Zeraḥ|Yōvāv]] reinó en su lugar (*Génesis* 36:33). [[Yovav-fils-de-Zeraḥ|Yōvāv]] tiene otro padre y viene de otra ciudad.
 
 Será así hasta el final de la lista: nunca un hijo sucede en ella a su padre. El texto no dice cómo se elegía al nuevo rey. *1 Crónicas* 1:43-44 cuenta lo mismo con las mismas palabras.
 

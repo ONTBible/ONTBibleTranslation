@@ -8,13 +8,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן) significa «**ʾÉl** ha dado». **ʾÉl** es un nombre de Dios.
 
 ## Tres veces en el mismo versículo
 
-ʿÈzřāʾ envía a once hombres a buscar Ləwiyyim, los que ayudan a los **kohănīm** en el santuario. ==En la lista, el nombre de ʾÈlnāthān vuelve tres veces== (*Esdras* 8:16). Este es el primero, en el cuarto lugar, entre [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] y [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. Es un jefe.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envía a once hombres a buscar [[Lewi|Ləwiyyim]], los que ayudan a los **kohănīm** en el santuario. ==En la lista, el nombre de ʾÈlnāthān vuelve tres veces== (*Esdras* 8:16). Este es el primero, en el cuarto lugar, entre [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] y [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. Es un jefe.
 
 Tres hombres del mismo nombre en un grupo tan pequeño: es posible. También puede ser que un copista haya repetido el nombre. No se puede saber.
 

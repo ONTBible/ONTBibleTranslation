@@ -4,11 +4,11 @@
 
 *see-NAHY* — the stress is on *NAHY*.
 
-## The shém
+## The **Shém**
 
-(*Sīnay* / סִינַי) — the name of a mountain in the desert. ==We do not know what it meant==, nor do we know for certain which mountain it is. Tradition points to Jebel Musa, “the mountain of Moshèh”. Other scholars have looked for it elsewhere.
+(*Sīnay* / סִינַי) — the name of a mountain in the desert. ==We do not know what it meant==, nor do we know for certain which mountain it is. Tradition points to Jebel Musa, “the mountain of [[Mosheh|Moshèh]]”. Other scholars have looked for it elsewhere.
 
-The corpus also calls it *Ḥořév*.
+The corpus also calls it [[Ḥorev|Ḥořév]].
 
 ## A people that is called
 
@@ -36,7 +36,7 @@ The two scenes are written with the same words. At Sīnay, the **kāvōd** *dwel
 
 And much later, in the *Bəřīth Ḥădāshāh*, the assembly of the desert and that of the disciples will bear the same Greek word, *ekklēsia*. It is the one the Septuagint uses most often for **qāhāl**.
 
-A mountain, then a tent. As for the goal, it had been stated: “*I will dwell in the midst of the sons of Yisřāʾél*” (*Exodus* 29:45). ==The summit was not the end.==
+A mountain, then a tent. As for the goal, it had been stated: “*I will dwell in the midst of the sons of [[Yisraʾel|Yisřāʾél]]*” (*Exodus* 29:45). ==The summit was not the end.==
 
 ## See also
 

@@ -6,15 +6,15 @@
 
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
-(*Léwī* / לֵוִי | *Leui* / Λευΐ). The Greek transcribes this Hebrew name letter by letter. When Léʾāh gives it to her son, she is thinking of the verb “to attach oneself”: this time, she says, my husband will attach himself to me (*Genesis* 29:34).
+(*Léwī* / לֵוִי | *Leui* / Λευΐ). The Greek transcribes this Hebrew name letter by letter. When [[Leʾah|Léʾāh]] gives it to her son, she is thinking of the verb “to attach oneself”: this time, she says, my husband will attach himself to me (*Genesis* 29:34).
 
 ## A Léwī who is not from the tribe of Léwī
 
-Usually, this name brings to mind the tribe that serves at the Temple. But the list in *Luke* goes back to Dāwid, and Dāwid is from the tribe of Yəhūdāh. So this man bears the name of one tribe and belongs to another.
+Usually, this name brings to mind the tribe that serves at the Temple. But the list in *Luke* goes back to [[Dawid|Dāwid]], and [[Dawid|Dāwid]] is from the tribe of [[Yehudah|Yəhūdāh]]. So this man bears the name of one tribe and belongs to another.
 
-He is the great-grandfather of [[Yosef-epoux-de-Miryam|Yōséf]], the husband of Miřyām, through [[Mattat-pere-de-ʿEli|Mattāth]] and [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luke* 3:23-24).
+He is the great-grandfather of [[Yosef-epoux-de-Miryam|Yōséf]], the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], through [[Mattat-pere-de-ʿEli|Mattāth]] and [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luke* 3:23-24).
 
 ## See also
 

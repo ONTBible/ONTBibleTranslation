@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂtāřāh* / עֲטָרָה). El nombre significa «corona». Un proverbio emplea esta palabra para decir lo que una mujer de valía es para su marido (*Proverbios* 12:4).
 
 ## La otra mujer
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] tenía ya hijos cuando el texto añade: «*Tuvo otra **ʾishshāh**, de nombre ʿĂtāřāh; ella es la madre de ʾŌnām*» (*1 Crónicas* 2:26).
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] tenía ya hijos cuando el texto añade: «*Tuvo otra **ʾishshāh**, de nombre ʿĂtāřāh; ella es la madre de [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]*» (*1 Crónicas* 2:26).
 
 Solo se le nombra un hijo, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. Pero la lista sigue a la familia de ese hijo mucho más lejos que a la de los otros. Es por él por quien ha quedado el nombre de ʿĂtāřāh, mientras que a la primera mujer no se la nombra con claridad.
 

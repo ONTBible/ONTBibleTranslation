@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAttay* / עַתַּי). The name may mean “come at the right time”, from *ʿéth*, time.
 
 ## The long-awaited grandson
 
-His grandfather [[Sheshan|Shéshān]] had only daughters. His father [[Yarḥaʿ|Yařḥāʿ]] is a servant who came from Mitsřayim. His mother is the master's daughter (*1 Chronicles* 2:35).
+His grandfather [[Sheshan|Shéshān]] had only daughters. His father [[Yarḥaʿ|Yařḥāʿ]] is a servant who came from [[Mitsrayim|Mitsřayim]]. His mother is the master's daughter (*1 Chronicles* 2:35).
 
-With ʿAttay, the house of Shéshān has a boy again. If the name does mean “come at the right time”, it suits him very well. But the text does not explain it. ʿAttay has a son, [[Natan-fils-d-ʿAttay|Nāthān]], and the family sets off again (*1 Chronicles* 2:36).
+With ʿAttay, the house of [[Sheshan|Shéshān]] has a boy again. If the name does mean “come at the right time”, it suits him very well. But the text does not explain it. ʿAttay has a son, [[Natan-fils-d-ʿAttay|Nāthān]], and the family sets off again (*1 Chronicles* 2:36).
 
 ## See also
 

@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. Yāhū is a short form of **YHWH**.
 
 ## At the side of Ḥilqiyyāhū
 
-[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] is the **kohén** who has just found the book of the *tōřāh* in the Temple. Zəkhařyāhū leads the house with him and [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]. For the great feast of *pèsaḥ*, the three men give animals to the **kohănīm** (*2 Chronicles* 35:8). ==No *pèsaḥ* like it had been held since the time of Shəmūʾél==, says the book (*2 Chronicles* 35:18).
+[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] is the **kohén** who has just found the book of the *tōřāh* in the Temple. Zəkhařyāhū leads the house with him and [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]. For the great feast of *pèsaḥ*, the three men give animals to the **kohănīm** (*2 Chronicles* 35:8). ==No *pèsaḥ* like it had been held since the time of [[Shemuʾel|Shəmūʾél]]==, says the book (*2 Chronicles* 35:18).
 
 ## The same name
 

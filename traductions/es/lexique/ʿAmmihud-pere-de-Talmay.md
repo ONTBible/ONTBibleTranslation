@@ -10,13 +10,13 @@
 - *d*: se oye, incluso al final de la palabra.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). El nombre significa «mi pariente es majestad». El principio habla de la familia, el final de esplendor y de grandeza.
 
 ## El padre de un anfitrión
 
-[[ʾAvshalom|ʾAvshālōm]] ha hecho matar a su hermano ʾAmnōn. Huye «*a casa de Talmay, hijo de ʿAmmīhūd, **mèlèkh** de Gəshūř*» (*2 Samuel* 13:37). Se queda allí tres años. [[Talmay-roi-de-Geshur|Talmay]] es el padre de su madre (*2 Samuel* 3:3): ʿAmmīhūd sería, pues, uno de sus bisabuelos.
+[[ʾAvshalom|ʾAvshālōm]] ha hecho matar a su hermano [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]. Huye «*a casa de [[Talmay-roi-de-Geshur|Talmay]], hijo de ʿAmmīhūd, **mèlèkh** de [[Geshur|Gəshūř]]*» (*2 Samuel* 13:37). Se queda allí tres años. [[Talmay-roi-de-Geshur|Talmay]] es el padre de su madre (*2 Samuel* 3:3): ʿAmmīhūd sería, pues, uno de sus bisabuelos.
 
 Las letras del manuscrito dan un nombre un poco distinto, ʿAmmīḥūř. Fueron los lectores antiguos quienes anotaron, al margen, que se leyera ʿAmmīhūd. Los dos nombres se parecen mucho en hebreo.
 

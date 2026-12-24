@@ -9,15 +9,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥushām* / חֻשָׁם). No se sabe qué significa este nombre.
 
 ## Venido del mediodía
 
-Ḥushām es el tercer **mèlèkh**, el tercer rey de ʾĔdōm. Reina después de la muerte de [[Yovav-fils-de-Zeraḥ|Yōvāv]] (*Génesis* 36:34).
+Ḥushām es el tercer **mèlèkh**, el tercer rey de [[ʾEdom|ʾĔdōm]]. Reina después de la muerte de [[Yovav-fils-de-Zeraḥ|Yōvāv]] (*Génesis* 36:34).
 
-Para otros reyes, la lista da un padre o una ciudad. Para él, da un país: viene «*del país del Témānī*». Los Témānī son la gente de [[Teman|Témān]], nombre que significa «mediodía». Es también el de un nieto de ʿÉsāw, el primero que se nombra de los hijos de ʾĔlīfaz. Ḥushām salió, pues, de uno de los grandes clanes del pueblo.
+Para otros reyes, la lista da un padre o una ciudad. Para él, da un país: viene «*del país del [[Teman|Témānī]]*». Los [[Teman|Témānī]] son la gente de [[Teman|Témān]], nombre que significa «mediodía». Es también el de un nieto de [[ʿEsaw|ʿÉsāw]], el primero que se nombra de los hijos de [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]. Ḥushām salió, pues, de uno de los grandes clanes del pueblo.
 
 ## Un reinado sin relato
 

@@ -8,23 +8,23 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlītsāfān* / אֱלִיצָפָן). The name means “**ʾÉl** has protected”. It is also found in a shorter form, *ʾÈltsāfān*.
 
 ## Two dead men to carry
 
-Two sons of ʾAhăřon, Nādāv and ʾĂvīhūʾ, have just died. They had presented before **YHWH** a fire he had not asked for, and a fire burned them.
+Two sons of [[ʾAharon|ʾAhăřon]], [[Nadav|Nādāv]] and [[ʾAvihuʾ|ʾĂvīhūʾ]], have just died. They had presented before **YHWH** a fire he had not asked for, and a fire burned them.
 
-Moshèh calls two of their relatives, ʾĔlītsāfān and his brother [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]: “*Come near, carry your brothers away from in front of the sanctuary*” (*Leviticus* 10:4). They take them up in their tunics and carry them out of the camp. ʾAhăřon keeps silent.
+[[Mosheh|Moshèh]] calls two of their relatives, ʾĔlītsāfān and his brother [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]]: “*Come near, carry your brothers away from in front of the sanctuary*” (*Leviticus* 10:4). They take them up in their tunics and carry them out of the camp. [[ʾAharon|ʾAhăřon]] keeps silent.
 
 ## The most precious objects
 
-ʾĔlītsāfān becomes the leader of the families of [[Qehat|Qəhāth]] (*Numbers* 3:30). They camp to the south of the tent of **YHWH**. They watch over the ark, the table, the lampstand and the altars, and carry them on their shoulders during the march.
+ʾĔlītsāfān becomes the leader of the families of [[Qehat|Qəhāth]] (*Numbers* 3:30). They camp to the south of the tent of **YHWH**. They watch over the ark of **YHWH**, the table, the lampstand and the altars, and carry them on their shoulders during the march.
 
 ## His family, centuries later
 
-His descendants are still serving. When Dāwid brings the ark up to Yəřūshālayim, there are two hundred of them, led by [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Chronicles* 15:8). Later still, in the time of the **mèlèkh** Yəḥizqiyyāhū, two of them help to clean the Temple (*2 Chronicles* 29:13).
+His descendants are still serving. When [[Dawid|Dāwid]] brings the ark up to [[Yerushalayim|Yəřūshālayim]], there are two hundred of them, led by [[Shemaʿyah-chef-des-fils-d-ʾElitsafan|Shəmaʿyāh]] (*1 Chronicles* 15:8). Later still, in the time of the **mèlèkh** [[Ḥizqiyyahu|Yəḥizqiyyāhū]], two of them help to clean the Temple (*2 Chronicles* 29:13).
 
 ## See also
 

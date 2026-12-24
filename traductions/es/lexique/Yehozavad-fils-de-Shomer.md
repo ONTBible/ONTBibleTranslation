@@ -9,7 +9,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד). El nombre significa «**YHWH** ha dado».
 
@@ -17,9 +17,9 @@
 
 Yəhōzāvād es un servidor del **mèlèkh** [[Yoʾash|Yōʾāsh]]. Con [[Yozavad-fils-de-Shimʿat|Yōzāvād]], otro servidor, lo hiere de muerte (*2 Reyes* 12:22 (12:21)).
 
-*2 Crónicas* 24:25-26 da la razón. El **mèlèkh** había hecho matar al hijo del **kohén** Yəhōyādāʿ, el hombre que lo había salvado de niño. Herido en la guerra, está acostado. Sus dos servidores vengan esa sangre y lo matan en su cama.
+*2 Crónicas* 24:25-26 da la razón. El **mèlèkh** había hecho matar al hijo del **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], el hombre que lo había salvado de niño. Herido en la guerra, está acostado. Sus dos servidores vengan esa sangre y lo matan en su cama.
 
-El hijo del **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], espera a tener el poder bien firme en la mano. Luego da muerte a los asesinos, pero deja vivir a sus hijos (*2 Reyes* 14:5-6). *2 Crónicas* llama a Yəhōzāvād «*hijo de Shimřīth, la Mōʾāvīth*», una mujer de Mōʾāv.
+El hijo del **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], espera a tener el poder bien firme en la mano. Luego da muerte a los asesinos, pero deja vivir a sus hijos (*2 Reyes* 14:5-6). *2 Crónicas* llama a Yəhōzāvād «*hijo de [[Shimrit|Shimřīth]], la [[Moʾav|Mōʾāvīth]]*», una mujer de [[Moʾav|Mōʾāv]].
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yāqèh* / יָקֶה). No se sabe qué significa este nombre.
 
 ## El padre de un sabio desconocido
 
-Yāqèh es el padre de [[ʾAgur|ʾĀgūř]], cuyas palabras ocupan una página hacia el final de los *Proverbios* (*Proverbios* 30:1). El resto del libro está puesto sobre todo bajo el nombre de Shəlomoh.
+Yāqèh es el padre de [[ʾAgur|ʾĀgūř]], cuyas palabras ocupan una página hacia el final de los *Proverbios* (*Proverbios* 30:1). El resto del libro está puesto sobre todo bajo el nombre de [[Shelomoh|Shəlomoh]].
 
 La palabra que sigue a su nombre, *massāʾ*, tiene dos sentidos. Es una palabra que se lleva y se proclama. Es también el nombre de una tribu de Arabia. Yāqèh y su hijo venían quizá de allí. Ningún otro libro habla de ellos.
 

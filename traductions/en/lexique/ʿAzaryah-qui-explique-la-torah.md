@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה) means “**YHWH** has helped”. Yāh, at the end, is a short form of **YHWH**.
 

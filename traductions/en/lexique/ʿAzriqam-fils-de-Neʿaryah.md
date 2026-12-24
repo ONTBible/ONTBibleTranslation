@@ -9,13 +9,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʿAzřīqām* / עַזְרִיקָם). We recognize two words in it: *ʿézèř*, help, and *qūm*, to rise. The name may mean “my help has risen”.
 
 ## The last of three brothers
 
-[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], a descendant of Dāwid, has three sons. ʿAzřīqām comes third (*1 Chronicles* 3:23). Another [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]] had lived very close to the kings of Yəhūdāh: he directed the king's house, and he was killed in war (*2 Chronicles* 28:7). The one in this list lives much later, when there is no longer a king in Yəřūshālayim.
+[[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], a descendant of [[Dawid|Dāwid]], has three sons. ʿAzřīqām comes third (*1 Chronicles* 3:23). Another [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|ʿAzřīqām]] had lived very close to the kings of [[Yehudah|Yəhūdāh]]: he directed the king's house, and he was killed in war (*2 Chronicles* 28:7). The one in this list lives much later, when there is no longer a king in [[Yerushalayim|Yəřūshālayim]].
 
 ## See also
 

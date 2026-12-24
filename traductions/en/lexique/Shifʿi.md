@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shifʿī* / שִׁפְעִי). The name may come from *shèfaʿ*, a rare word that means “abundance”.
 
 ## The father of the last leader
 
-Thirteen leaders of Shimʿōn are named one after another. The last is [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], “*son of Shifʿī*” (*1 Chronicles* 4:37). Shifʿī himself is the son of [[ʾAllon|ʾAllōn]], “the oak”.
+Thirteen leaders of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] are named one after another. The last is [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], “*son of Shifʿī*” (*1 Chronicles* 4:37). Shifʿī himself is the son of [[ʾAllon|ʾAllōn]], “the oak”.
 
 No one else is called Shifʿī in the Bible. This is all we know of him: a father, a son, and a tribe that lives in the south with its flocks.
 

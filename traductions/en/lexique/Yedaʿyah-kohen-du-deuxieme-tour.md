@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה) means “Yāh has known”. Yāh is a short form of **YHWH**.
 
@@ -18,7 +18,7 @@
 
 ## Nine hundred and seventy-three
 
-Centuries pass. The house of **YHWH** is burned, and the people is taken away to Bāvèl. When a part of it comes back, the families are counted. The name of Yədaʿyāh is still there, at the head of the **kohănīm**: “*the sons of Yədaʿyāh, of the house of Yéshūaʿ: nine hundred and seventy-three*” (*Ezra* 2:36).
+Centuries pass. The house of **YHWH** is burned, and the people is taken away to [[Bavel|Bāvèl]]. When a part of it comes back, the families are counted. The name of Yədaʿyāh is still there, at the head of the **kohănīm**: “*the sons of Yədaʿyāh, of the house of Yéshūaʿ: nine hundred and seventy-three*” (*Ezra* 2:36).
 
 The same number is written in a second book (*Nehemiah* 7:39). Four families of **kohănīm** are counted that day. Yədaʿyāh's is the smallest of the four.
 

@@ -1,0 +1,40 @@
+# Nèfèg、Dāwidの息子
+
+## 発音
+
+*NE-feg* — *NE*を強く発音します。
+
+## **Shém**（名）
+
+(*Nèfèg* / נֶפֶג)。この名の意味は分かっていません。
+
+## 一覧から消える隣の名
+
+Nèfègは[[Dawid|Dāwid]]の息子で、[[Yerushalayim|Yəřūshālayim]]で生まれました。母の名は記されていません。*サムエル記下* 5:15では、[[ʾElishuaʿ|ʾĔlīshūaʿ]]のすぐ次に来ます。
+
+*歴代誌*の二つの一覧は、二人の間に、[[Nogah]]をはじめ、ほかの兄弟を入れています（*歴代誌上* 3:7、14:6）。最初の一覧には、[[Nogah]]はいません。Nèfègのほうは三つの一覧すべてにいて、いつも[[Yafiaʿ-fils-de-Dawid|Yāfīaʿ]]がその次に来ます。彼が登場する物語はありません。
+
+## あわせて読む
+
+家：父[[Dawid|Dāwid]]。
+
+兄弟姉妹：[[ʾAmnon-fils-de-Dawid|ʾAmnōn]]、[[Kilʾav|Kilʾāv]]、[[ʾAvshalom|ʾAvshālōm]]、[[ʾAdoniyyah|ʾĂdoniyyāhū]]、[[Shefatyah-fils-de-Dawid|Shəfatyāh]]、[[Yitreʿam|Yithřəʿām]]、[[Shammuaʿ-fils-de-Dawid|Shammūaʿ]]、[[Shovav-fils-de-Dawid|Shōvāv]]、[[Natan-fils-de-Dawid|Nāthān]]、[[Shelomoh|Shəlomoh]]、[[Yivḥar|Yivḥāř]]、[[ʾElishuaʿ|ʾĔlīshūaʿ]]、ほか。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Nefeg-fils-de-Yitshar|Nèfèg、Yitshāřの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は3回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נֶפֶגの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、5298番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · נֶפֶג
+
+この名を持つ人は何人もいます。5298番は、その全員に共通の番号です。

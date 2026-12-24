@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yishpān* / יִשְׁפָּן). No se sabe qué significa este nombre.
 
 ## El primero de once hermanos
 
-A Yishpān se lo nombra a la cabeza de los hijos de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:22). El texto no dice que sea el primogénito, pero en estas listas el primer nombrado lo es a menudo. Después de él vienen diez hermanos, hasta [[Penuʾel-fils-de-Shashaq|Pənūʾél]]. Toda la familia es de la tribu de Binyāmin. Se la cuenta entre las que se instalaron en Yəřūshālayim (*1 Crónicas* 8:28).
+A Yishpān se lo nombra a la cabeza de los hijos de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:22). El texto no dice que sea el primogénito, pero en estas listas el primer nombrado lo es a menudo. Después de él vienen diez hermanos, hasta [[Penuʾel-fils-de-Shashaq|Pənūʾél]]. Toda la familia es de la tribu de [[Binyamin|Binyāmin]]. Se la cuenta entre las que se instalaron en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 8:28).
 
 ## Ver también
 

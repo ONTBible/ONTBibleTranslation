@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Roufos* / Ῥοῦφος). It is a Latin name written in the Greek way. It means “the red-haired one”.
 
 ## His mother, “and mine”
 
-“*Greet Roufos, the one who is chosen in the Lord, and his mother, who is also mine*” (*Romans* 16:13). ==So a woman of Rōmē, whose name we do not know, was like a mother to Shāʾūl.== He tells neither where nor how.
+“*Greet Roufos, the one who is chosen in the Lord, and his mother, who is also mine*” (*Romans* 16:13). ==So a woman of [[Rome|Rōmē]], whose name we do not know, was like a mother to [[Shaʾul-de-Tarsos|Shāʾūl]].== He tells neither where nor how.
 
-*Mark* 15:21 names another [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]], son of Shimʿōn, the man who is forced to carry the cross of Yéshūaʿ. Is he the same? It is possible, but neither of the two texts says so, and the name was common.
+*Mark* 15:21 names another [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]], son of [[Shimʿon-de-Kurene|Shimʿōn]], the man who is forced to carry the cross of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Is he the same? It is possible, but neither of the two texts says so, and the name was common.
 
 ## The same name
 

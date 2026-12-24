@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Gèvèř* / גֶּבֶר). The name means “man”, a man in his strength.
 
 ## The last of the twelve
 
-Gèvèř, son of [[ʾUri-père-de-Gever|ʾUřī]], closes the list of the stewards. He has the land of Gilʿād, to the east of the Yařdén. It was once the land of two **məlākhīm** defeated in Moshèh's time: [[Siḥon|Sīḥōn]] and [[ʿOg|ʿŌg]] (*1 Kings* 4:19).
+Gèvèř, son of [[ʾUri-père-de-Gever|ʾUřī]], closes the list of the stewards. He has the land of [[Gilʿad|Gilʿād]], to the east of the [[Yarden|Yařdén]]. It was once the land of two **məlākhīm** defeated in [[Mosheh|Moshèh]]'s time: [[Siḥon|Sīḥōn]] and [[ʿOg|ʿŌg]] (*1 Kings* 4:19).
 
 The verse ends with “*and a single steward who was in the land*”. Is this still Gèvèř? Or one more man, who is not named? The sentence remains obscure.
 

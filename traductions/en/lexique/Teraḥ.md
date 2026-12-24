@@ -7,21 +7,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Tèřaḥ* / תֶּרַח) — the meaning is not certain, and scholars are divided between two leads.
 
 The first is ==the ibex==, the wild goat of the mountains: that is the meaning of the Akkadian *turāḫu*, which has almost the same sounds. The second is ==the moon==, *yāřéaḥ* (*yāřéaḥ* / יָרֵחַ), because his family goes from one city of the moon to another.
 
-Another fact is more solid. The Assyrians knew a town named *Til Turaḫi*, “the mound of Turaḫ”, ==near Ḥāřān==, the very place where he stops.
+Another fact is more solid. The Assyrians knew a town named *Til Turaḫi*, “the mound of Turaḫ”, ==near [[Ḥaran|Ḥāřān]]==, the very place where he stops.
 
 ## What the corpus does with it
 
-Ur, in the south of Mesopotamia, was ==the city of the moon god==, who was called Nanna or Sîn. Its stepped tower, built around 2100 BCE, can still be seen. And Ḥāřān, where the family stops, also had a great sanctuary of the moon.
+Ur, in the south of Mesopotamia, was ==the city of the moon god==, who was called Nanna or Sîn. Its stepped tower, built around 2100 BCE, can still be seen. And [[Ḥaran|Ḥāřān]], where the family stops, also had a great sanctuary of the moon.
 
-The corpus does not speak of the moon. Yet it says the essential thing, much later, through the mouth of Yəhōshuaʿ: “*your fathers lived beyond the River, Tèřaḥ, father of ʾAvřāhām and father of Nāḥōř, and they served other **ʾĕlohīm***” (*Joshua* 24:2). Which ones, he does not say. ==The one to whom **YHWH** will speak comes from a house that served others than him.==
+The corpus does not speak of the moon. Yet it says the essential thing, much later, through the mouth of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: “*your fathers lived beyond the River, Tèřaḥ, father of [[ʾAvraham|ʾAvřāhām]] and father of [[Naḥor-fils-de-Teraḥ|Nāḥōř]], and they served other **ʾĕlohīm***” (*Joshua* 24:2). Which ones, he does not say. ==The one to whom **YHWH** will speak comes from a house that served others than him.==
 
-His movement is unfinished. He takes [[ʾAvřāhām]], [[Sarai|Sāřay]] and [[Lōt]], he leaves Ur ==to go to the land of [[Kenaʿan|Kənaʿan]]== — the text says so explicitly — and he stops at Ḥāřān. He stays there, and he dies there (*Genesis* 11:31-32).
+His movement is unfinished. He takes [[ʾAvřāhām]], [[Sarai|Sāřay]] and [[Lōt]], he leaves Ur ==to go to the land of [[Kenaʿan|Kənaʿan]]== — the text says so explicitly — and he stops at [[Ḥaran|Ḥāřān]]. He stays there, and he dies there (*Genesis* 11:31-32).
 
 ==The father begins the journey that the son will complete.== So the *lèkh-ləkhā* that opens *Bə-řéʾshīth* 12 does not start a movement: ==it takes up again a movement that had stopped==.
 

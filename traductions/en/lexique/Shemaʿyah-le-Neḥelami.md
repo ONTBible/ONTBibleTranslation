@@ -9,19 +9,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. *Yāh* is a short form of **YHWH**. He is also called Nèḥĕlāmī, after his place or his family, which is not known.
+(*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. *Yāh* is a short form of **YHWH**. He is also called [[Neḥelami|Nèḥĕlāmī]], after his place or his family, which is not known.
 
 ## A complaint sent from Bāvèl
 
-[[Yirmeyahu|Yiřməyāhū]] wrote to the exiles: it will be long, build houses. In Bāvèl, Shəmaʿyāh is outraged by it. He writes to Yəřūshālayim, in his own name, to all the people and to the **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+[[Yirmeyahu|Yiřməyāhū]] wrote to the exiles: it will be long, build houses. In [[Bavel|Bāvèl]], Shəmaʿyāh is outraged by it. He writes to [[Yerushalayim|Yəřūshālayim]], in his own name, to all the people and to the **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
 
-He reminds him of his duty: to put in shackles and in the iron collar every madman who passes himself off as a **nāvīʾ**, the bearer of a word from **YHWH**. “*Why then have you not threatened Yiřməyāhū?*” (*Jeremiah* 29:27).
+He reminds him of his duty: to put in shackles and in the iron collar every madman who passes himself off as a **nāvīʾ**, the bearer of a word from **YHWH**. “*Why then have you not threatened [[Yirmeyahu|Yiřməyāhū]]?*” (*Jeremiah* 29:27).
 
 ## The letter turns against him
 
-Tsəfanyāh arrests no one. He reads the letter aloud in front of Yiřməyāhū. Then an answer goes back to all the exiles.
+[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] arrests no one. He reads the letter aloud in front of [[Yirmeyahu|Yiřməyāhū]]. Then an answer goes back to all the exiles.
 
 **YHWH** did not send Shəmaʿyāh, who has made them believe a lie. None of his descendants will remain in the midst of the people. He will not see the **tōv**, this good that **YHWH** is preparing for his own (*Jeremiah* 29:32).
 

@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿŪthay* / עוּתַי). We do not know for certain what this name means.
 
 ## Back in a city to be filled again
 
-People of Yəhūdāh were deported to Bāvèl. When they come back, Yəřūshālayim is large and almost empty. *1 Chronicles* 9 gives the list of those who settle there, and ʿŪthay is the first one named (*1 Chronicles* 9:4). He descends from [[Perets-fils-de-Yehudah|Pèřèts]], a son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
+People of [[Yehudah|Yəhūdāh]] were deported to [[Bavel|Bāvèl]]. When they come back, [[Yerushalayim|Yəřūshālayim]] is large and almost empty. *1 Chronicles* 9 gives the list of those who settle there, and ʿŪthay is the first one named (*1 Chronicles* 9:4). He descends from [[Perets-fils-de-Yehudah|Pèřèts]], a son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
-*Nehemiah* 11:4 has a very similar list. In the same place, we read another name there, ʿĂthāyāh, and other ancestors. It may be the same man, or a relative.
+*Nehemiah* 11:4 has a very similar list. In the same place, we read another name there, [[ʿAtayah|ʿĂthāyāh]], and other ancestors. It may be the same man, or a relative.
 
 ## See also
 

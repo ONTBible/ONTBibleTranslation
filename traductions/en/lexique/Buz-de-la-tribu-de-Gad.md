@@ -6,15 +6,15 @@
 
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Būz* / בּוּז). A Hebrew word written the same way means “contempt”. Nothing proves that the name comes from it.
 
 ## The oldest of the family
 
-The line of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] goes back from father to father and stops at Būz (*1 Chronicles* 5:14). So he lived seven generations before him. The text does not say how Būz descends from Gād, the ancestor of the tribe.
+The line of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] goes back from father to father and stops at Būz (*1 Chronicles* 5:14). So he lived seven generations before him. The text does not say how Būz descends from [[Gad-fils-de-Yaʿaqov|Gād]], the ancestor of the tribe.
 
-Another [[Buz-fils-de-Naḥor|Būz]], much older, is a nephew of ʾAvřāhām (*Genesis* 22:21). There is no known link between the two.
+Another [[Buz-fils-de-Naḥor|Būz]], much older, is a nephew of [[ʾAvraham|ʾAvřāhām]] (*Genesis* 22:21). There is no known link between the two.
 
 ## See also
 

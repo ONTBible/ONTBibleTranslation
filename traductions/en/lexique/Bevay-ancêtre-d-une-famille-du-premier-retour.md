@@ -6,13 +6,13 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Bévay* / בֵּבַי): we do not know what this name means. It does not look Hebrew.
 
 ## A family of six hundred men
 
-The sons of Bévay return from Bāvèl with Zəřubbāvèl. They are 623 according to *Ezra* 2:11, and 628 according to *Nehemiah* 7:16. Five men separate the two copies of the list. We do not know which is right.
+The sons of Bévay return from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]]. They are 623 according to *Ezra* 2:11, and 628 according to *Nehemiah* 7:16. Five men separate the two copies of the list. We do not know which is right.
 
 ## Twenty-eight men with ʿÈzřāʾ
 

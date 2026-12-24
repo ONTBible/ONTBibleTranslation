@@ -6,15 +6,15 @@
 
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Ioulia* / Ἰουλία). It is a Latin name, the feminine of Ioulios, the name of a great family of Rōmē. We do not know what it means.
+(*Ioulia* / Ἰουλία). It is a Latin name, the feminine of Ioulios, the name of a great family of [[Rome|Rōmē]]. We do not know what it means.
 
 ## Beside Filologos
 
-“*Greet Filologos and Ioulia*” (*Romans* 16:15). An “and” joins the two names. Ioulia was perhaps the **ʾishshāh** of [[Filologos]], or his sister. The text does not say.
+“*Greet [[Filologos]] and Ioulia*” (*Romans* 16:15). An “and” joins the two names. Ioulia was perhaps the **ʾishshāh** of [[Filologos]], or his sister. The text does not say.
 
-The sentence goes on with [[Nereus|Nēreus]] and his sister, then [[Olumpas]], and all those who are with them. This group is the last that Shāʾūl greets by name.
+The sentence goes on with [[Nereus|Nēreus]] and his sister, then [[Olumpas]], and all those who are with them. This group is the last that [[Shaʾul-de-Tarsos|Shāʾūl]] greets by name.
 
 ## How we know this
 

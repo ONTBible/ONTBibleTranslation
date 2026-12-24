@@ -7,27 +7,27 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-Con el hermano de [[ʾAshkenaz|ʾAshkənaz]] y de [[Rifat|Řīfath]] (*Togařmāh* / תֹּגַרְמָה), se sube hacia el norte, ==a las montañas de Anatolia==. No se sabe qué significa el nombre.
+Con el hermano de [[ʾAshkenaz|ʾAshkənaz]] y de [[Rifat|Řīfath]] (*Togařmāh* / תֹּגַרְמָה), se sube hacia el septentrión, ==a las montañas de Anatolia==. No se sabe qué significa el nombre.
 
 Se sabe mejor dónde buscarlo. Los reyes de Asiria conocían allá arriba una ciudad, *Til-garimmu*. Sargón persigue allí a un rey vencido; Senaquerib envía allí a sus arqueros y sus carros en 695 antes de nuestra era. ==Muchos reconocen en ella a Togařmāh==, sin que esté probado.
 
 ## Un mercado de caballos
 
-Yəḥèzqéʾl describe el puerto de Tsoř en los tiempos de su riqueza. Cada pueblo lleva allí lo mejor que tiene: plata, marfil, trigo. Y de pronto se oyen cascos: «*de la casa de Togařmāh, caballos, caballos de guerra y mulos*» (*Ezequiel* 27:14).
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] describe el puerto de [[Tsor|Tsoř]] en los tiempos de su riqueza. Cada pueblo lleva allí lo mejor que tiene: plata, marfil, trigo. Y de pronto se oyen cascos: «*de la casa de Togařmāh, caballos, caballos de guerra y mulos*» (*Ezequiel* 27:14).
 
-Más adelante, el mismo **nāvīʾ** vuelve a ver esa casa, y ya no vende nada. Baja «*del fondo del septentrión*» con todas sus tropas, en el ejército de Gōg (*Ezequiel* 38:6). ==Los caballos que se compraban en el puerto llegan ahora con sus jinetes.==
+Más adelante, el mismo **nāvīʾ** vuelve a ver esa casa, y ya no vende nada. Baja «*del fondo del septentrión*» con todas sus tropas, en el ejército de [[Gog-du-pays-de-Magog|Gōg]] (*Ezequiel* 38:6). ==Los caballos que se compraban en el puerto llegan ahora con sus jinetes.==
 
 ## Los que dicen venir de él
 
-Josefo, en el siglo I, dice que los griegos llamaban frigios a ese pueblo. Más tarde, los armenios lo tomaron por antepasado: su historiador Juan Catholicós, en el siglo X, lo llama «nuestro primer jefe Thorgoma». ==La Torá había dado un nombre; un pueblo vino a sentarse en él.==
+Josefo, en el siglo I, dice que los griegos llamaban frigios a ese pueblo. Más tarde, los armenios lo tomaron por antepasado: su historiador Juan Catholicós, en el siglo X, lo llama «nuestro primer jefe Thorgoma». ==La *Tōřāh* había dado un nombre; un pueblo vino a sentarse en él.==
 
 ## Ver también
 
 Su casa: [[Gomèř]], su padre; [[Yafet|Yèfèth]], su abuelo; sus hermanos [[ʾAshkenaz|ʾAshkənaz]] y [[Rifat|Řīfath]].
 
-Dónde lo retoma el corpus: *Yəḥèzqéʾl* 27 para el mercado, 38 para el ejército de Gōg — con [[Gomèř]] y [[Māgōg]].
+Dónde lo retoma el corpus: *Yəḥèzqéʾl* 27 para el mercado, 38 para el ejército de [[Gog-du-pays-de-Magog|Gōg]] — con [[Gomèř]] y [[Māgōg]].
 
 ## Cómo lo sabemos
 

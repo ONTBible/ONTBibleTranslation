@@ -6,13 +6,13 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל). It is usually understood like this: “**YHWH** is God”. *Yō* is a short form of **YHWH**, and **ʾÉl** means God.
 
 ## The man in charge of the people of Binyāmin
 
-The list counts 928 men of Binyāmin in Yəřūshālayim. It adds: “*And Yōʾél, son of Zikhřī, was in charge over them*” (*Nehemiah* 11:9). The Hebrew word, *pāqīd*, refers to someone who has been entrusted with a task. [[Yehudah-second-sur-la-ville|Yəhūdāh]], named with him, is second over the whole city. The text does not tell what they did from day to day.
+The list counts 928 men of [[Binyamin|Binyāmin]] in [[Yerushalayim|Yəřūshālayim]]. It adds: “*And Yōʾél, son of [[Zikhri-pere-de-Yoʾel|Zikhřī]], was in charge over them*” (*Nehemiah* 11:9). The Hebrew word, *pāqīd*, refers to someone who has been entrusted with a task. [[Yehudah-second-sur-la-ville|Yəhūdāh]], named with him, is second over the whole city. The text does not tell what they did from day to day.
 
 ## See also
 

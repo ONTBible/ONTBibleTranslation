@@ -10,9 +10,9 @@
 
 ## The word of large families
 
-“*Bear fruit and become many!*” (*Genesis* 1:22) It is the first word in the Bible addressed to living beings. It is addressed to the animals of the sea.
+“*Bear fruit and become many!*” (*Genesis* 1:22) These are the first words in the Bible spoken to living creatures. They are spoken to the animals of the sea.
 
-*Řāvāh* (רָבָה) means ==to become many, to become great==. Another form of the verb means ==to make many==. There is nothing hidden underneath: it is a matter of number.
+*Řāvāh* (רָבָה) means ==to become many, to become great==. Another form of the verb means ==to make many==. Nothing is hidden underneath. It is a matter of number.
 
 ## Before and after the waters
 
@@ -24,29 +24,29 @@ The formula *pəřū ū-řəvū*, “*bear fruit, become many*”, comes back fi
 - *Genesis* 9:1 — to [[Noaḥ]] and to his sons.
 - *Genesis* 9:7 — to them again.
 
-Twice at the beginning, three times after the **mabbūl**. ==The world begins again with the words of the first day when there were living beings.==
+Twice at the beginning, three times after the **mabbūl**. ==The world starts over with the words spoken on the first day there were living creatures.==
 
 ## When it is the waters that become many
 
-Between the two, there are the great waters. And the text writes: *wa-yiřbū ha-mayim*, “*the waters became many*”, twice in a row (*Genesis* 7:17-18).
+Between the two come the great waters. And the text writes *wa-yiřbū ha-mayim*, “*the waters became many*”, twice in a row (*Genesis* 7:17-18).
 
-It is the same verb. ==It is no longer life that fills the earth, it is water.== The text makes no remark, but follow the verb. Between the pain of [[Ḥawwah|Ḥawwāh]] (3:16) and the coming out of the ark (8:17), it serves only for the waters. Then it is given back to the animals, then to [[Noaḥ]]. ==The word that had peopled the world served to empty it, then to people it again.==
+It is the same verb. ==Life is no longer filling the earth; water is.== The text makes no remark about it, but follow the verb. From the pain of [[Ḥawwah|Ḥawwāh]] (3:16) until the ark is opened (8:17), only the waters have it. Then it is given back to the animals, and then to [[Noaḥ]]. ==The word that had peopled the world was used to empty it, and then to people it again.==
 
 ## “To multiply, I will multiply”
 
-Hebrew can double a verb to add force: *hařbāh ʾařbèh*, “to multiply, I will multiply”. This expression is found three times in *Genesis*, and each time it is a word that comes from above.
+Hebrew can double a verb to add force: *hařbāh ʾařbèh*, “to multiply, I will multiply”. The expression is found three times in *Genesis*, and each time the voice comes from above.
 
 - To [[Ḥawwah|Ḥawwāh]]: her pain and her pregnancies (3:16).
 - To [[Hagar|Hāgāř]], in the desert: “*I will multiply your descendants, they will be too many to count*” (16:10).
 - To [[ʾAvraham|ʾAvřāhām]], on the mountain: his descendants will be “*like the stars of the* **shāmayim**” (22:17).
 
-The first announces a pain, the other two a promise. ==The servant who was driven out receives the same words as the father of the people.==
+The first announces a pain, the other two a promise. ==The servant who ran away is given the same words as the father of the people.==
 
 ## A king is afraid
 
-At the beginning of *Exodus*, the formula is fulfilled: the sons of Yisřāʾél “*bore fruit, swarmed, became many*” (*Exodus* 1:7). [[Parʿoh|Pařʿoh]] looks at them and is worried: they must be stopped, “*for fear that they become many*” (1:10). He crushes them with work.
+When *Exodus* opens, the formula has come true: the sons of [[Yisraʾel|Yisřāʾél]] “*bore fruit, swarmed, became many*” (*Exodus* 1:7). [[Parʿoh|Pařʿoh]] looks at them and grows uneasy. They must be stopped, “*for fear that they become many*” (1:10). He crushes them with work.
 
-“*The more they were bent down, the more they became many*” (1:12). ==The king is fighting against a verb.==
+“*The more they were bent down, the more they became many*” (1:12). ==The king is fighting a verb.==
 
 ## See also
 

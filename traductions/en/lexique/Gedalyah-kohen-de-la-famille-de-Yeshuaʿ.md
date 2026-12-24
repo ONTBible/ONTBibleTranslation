@@ -8,15 +8,15 @@
 - *guh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Gədalyāh* / גְּדַלְיָה) means “Yāh is great”. Yāh is a short form of **YHWH**.
 
 ## The fourth of the house
 
-Gədalyāh is a **kohén** of the time of ʿÈzřāʾ, in the family of [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]]. He has married a foreign woman. The inquiry finds four men in this house, and he is named last, after [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Ezra* 10:18).
+Gədalyāh is a **kohén** of the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], in the family of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]. He has married a foreign woman. The inquiry finds four men in this house, and he is named last, after [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] (*Ezra* 10:18).
 
-They promise to send their wives away and give a ram from their flock. Another Gədalyāh, much better known, had governed the land just after the fall of Yəřūshālayim, and was assassinated (*2 Kings* 25:22-25).
+They promise to send their wives away and give a ram from their flock. Another [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāh]], much better known, had governed the land just after the fall of [[Yerushalayim|Yəřūshālayim]], and was assassinated (*2 Kings* 25:22-25).
 
 ## The same name
 

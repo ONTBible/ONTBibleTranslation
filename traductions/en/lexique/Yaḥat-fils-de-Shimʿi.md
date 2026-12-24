@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yaḥath* / יַחַת): we do not know what this name means.
 
 ## The first of the four
 
-[[Shimʿi-fils-de-Gereshon|Shimʿī]], grandson of Léwī, has four sons. Yaḥath is “*the leader*” (*1 Chronicles* 23:11). So he has his own house, counted separately when [[Dawid|Dāwid]] organizes the service of the Ləwiyyim. [[Zizah|Zīzāh]] comes second. The two youngest have to share a single place, for lack of descendants. The name Yaḥath comes back several times among the Ləwiyyim.
+[[Shimʿi-fils-de-Gereshon|Shimʿī]], grandson of [[Lewi-fils-de-Yaʿaqov|Léwī]], has four sons. Yaḥath is “*the leader*” (*1 Chronicles* 23:11). So he has his own house, counted separately when [[Dawid|Dāwid]] organizes the service of the [[Lewi|Ləwiyyim]]. [[Zizah|Zīzāh]] comes second. The two youngest have to share a single place, for lack of descendants. The name Yaḥath comes back several times among the [[Lewi|Ləwiyyim]].
 
 ## See also
 
@@ -23,8 +23,9 @@ Brothers: [[Zizah|Zīzāh]], [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] and [[Beriʿa
 
 ## The same name
 
-Three other people bear it.
+Four other people bear it.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancestor of ʾĀsāf]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, son of Shəlomīth]]
 - [[Yaḥat-fils-de-Reʾayah|Yaḥath, son of Řəʾāyāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, overseer of the work on the Temple]]

@@ -8,15 +8,15 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʿAlwān* / עַלְוָן). No se sabe qué significa este nombre.
 
 ## El primero de cinco hermanos
 
-[[Shoval-fils-de-Seʿir|Shōvāl]], jefe entre los Ḥořī, tiene cinco hijos. ʿAlwān es nombrado en cabeza (*Génesis* 36:23). Probablemente es el mayor, pero el versículo no dice «primogénito».
+[[Shoval-fils-de-Seʿir|Shōvāl]], jefe entre los [[Ḥorim|Ḥořī]], tiene cinco hijos. ʿAlwān es nombrado en cabeza (*Génesis* 36:23). Probablemente es el mayor, pero el versículo no dice «primogénito».
 
-En *1 Crónicas* 1:40 se llama ʿAlyān. Un jefe de ʾĔdōm lleva un nombre muy cercano, [[ʿAlwah|ʿAlwāh]] (*Génesis* 36:40). Ese figura en la lista de los jefes de ʿÉsāw, y no entre los antiguos habitantes del país.
+En *1 Crónicas* 1:40 se llama ʿAlyān. Un jefe de [[ʾEdom|ʾĔdōm]] lleva un nombre muy cercano, [[ʿAlwah|ʿAlwāh]] (*Génesis* 36:40). Ese figura en la lista de los jefes de [[ʿEsaw|ʿÉsāw]], y no entre los antiguos habitantes del país.
 
 ## Ver también
 

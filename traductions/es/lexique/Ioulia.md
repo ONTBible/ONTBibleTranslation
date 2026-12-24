@@ -6,15 +6,15 @@
 
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Ioulia* / Ἰουλία). Es un nombre latino, el femenino de Ioulios, nombre de una gran familia de Rōmē. No se sabe qué significa.
+(*Ioulia* / Ἰουλία). Es un nombre latino, el femenino de Ioulios, nombre de una gran familia de [[Rome|Rōmē]]. No se sabe qué significa.
 
 ## Al lado de Filologos
 
-«*Saluden a Filologos y a Ioulia*» (*Romanos* 16:15). Una «y» une los dos nombres. Ioulia era quizá la **ʾishshāh** de [[Filologos]], o su hermana. El texto no lo dice.
+«*Saluden a [[Filologos]] y a Ioulia*» (*Romanos* 16:15). Una «y» une los dos nombres. Ioulia era quizá la **ʾishshāh** de [[Filologos]], o su hermana. El texto no lo dice.
 
-La frase continúa con [[Nereus|Nēreus]] y su hermana, luego [[Olumpas]], y todos los que están con ellos. Este grupo es el último al que Shāʾūl saluda con nombres.
+La frase continúa con [[Nereus|Nēreus]] y su hermana, luego [[Olumpas]], y todos los que están con ellos. Este grupo es el último al que [[Shaʾul-de-Tarsos|Shāʾūl]] saluda con nombres.
 
 ## Cómo lo sabemos
 

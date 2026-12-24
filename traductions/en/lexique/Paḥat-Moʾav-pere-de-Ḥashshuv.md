@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). The two words read “pit of Mōʾāv”. Mōʾāv is a neighboring country, east of the Dead Sea. The text does not explain this name.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). The two words read “pit of [[Moʾav|Mōʾāv]]”. [[Moʾav|Mōʾāv]] is a neighboring country, east of the Dead Sea. The text does not explain this name.
 
 ## The name of a large family
 
-[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], who repairs the Tower of the Ovens, is called “*son of Paḥath Mōʾāv*” (*Nehemiah* 3:11). Now this is the name of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|a family]] with very many members. At the return from Bāvèl, it numbers two thousand eight hundred and twelve people (*Ezra* 2:6). So Paḥath Mōʾāv may be Ḥashshūv's ancestor, rather than his father. In this list, the word “son” allows both.
+[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], who repairs the Tower of the Ovens, is called “*son of Paḥath Mōʾāv*” (*Nehemiah* 3:11). Now this is the name of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|a family]] with very many members. At the return from [[Bavel|Bāvèl]], it numbers two thousand eight hundred and twelve people (*Ezra* 2:6). So Paḥath Mōʾāv may be [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]]'s ancestor, rather than his father. In this list, the word “son” allows both.
 
 ## See also
 

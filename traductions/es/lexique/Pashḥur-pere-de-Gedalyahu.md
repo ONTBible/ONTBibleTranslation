@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). No se sabe qué significa este nombre.
 
 ## Dos Pashḥūř en un solo versículo
 
-*Jeremías* 38:1 nombra a «*Gədalyāhū hijo de Pashḥūř*», y, un poco más adelante, a «*Pashḥūř hijo de Malkiyyāh*». El primero es el padre de [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]; el segundo forma parte del grupo que quiere la muerte de Yiřməyāhū.
+*Jeremías* 38:1 nombra a «[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] *hijo de Pashḥūř*», y, un poco más adelante, a «[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] *hijo de [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]*». El primero es el padre de [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]; el segundo forma parte del grupo que quiere la muerte de [[Yirmeyahu|Yiřməyāhū]].
 
-¿Es el padre de Gədalyāhū el Pashḥūř hijo de ʾImméř, el **kohén** que había puesto a Yiřməyāhū en el cepo? El hijo habría continuado entonces la querella del padre. Es posible, pero el texto no lo dice.
+¿Es el padre de [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] el [[Pashḥur-fils-d-ʾImmer|Pashḥūř]] hijo de [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]], el **kohén** que había puesto a [[Yirmeyahu|Yiřməyāhū]] en el cepo? El hijo habría continuado entonces la querella del padre. Es posible, pero el texto no lo dice.
 
 ## Ver también
 

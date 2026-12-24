@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Zèřaḥ* / זֶרַח). The name means “rising”, like the rising of the sun.
 
 ## A huge army
 
-Zèřaḥ is a Kūshī, a man from Kūsh, the country south of Mitsřayim. He attacks Yəhūdāh with “*a thousand thousands of men and three hundred chariots*”, and he gets as far as Māřéshāh (*2 Chronicles* 14:8 (14:9)). The **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] has far fewer soldiers. He calls to **YHWH** for help, and the Kūshīm flee (*2 Chronicles* 14:10-11 (14:11-12)). The text does not say what became of Zèřaḥ. Nor does it say that he was a king.
+Zèřaḥ is a Kūshī, a man from [[Koush|Kūsh]], the country south of [[Mitsrayim|Mitsřayim]]. He attacks [[Yehudah|Yəhūdāh]] with “*a thousand thousands of men and three hundred chariots*”, and he gets as far as [[Mareshah-ville-de-Yehudah|Māřéshāh]] (*2 Chronicles* 14:8 (14:9)). The **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] has far fewer soldiers. He calls to **YHWH** for help, and the [[Koush|Kūshīm]] flee (*2 Chronicles* 14:10-11 (14:11-12)). The text does not say what became of Zèřaḥ. Nor does it say that he was a king.
 
 ## The same name
 

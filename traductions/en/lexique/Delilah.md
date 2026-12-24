@@ -7,13 +7,13 @@
 - *duh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Dəlīlāh* / דְּלִילָה) — ==no one knows where this name comes from==. The story does not explain it, and three readings have been suggested:
 
 - *dālal* (*dālal* / דָּלַל), ==to be low, to dwindle, to weaken==. This is what the rabbis heard: she weakens his strength;
 - an Arabic verb with the same sound, which means ==to seduce==;
-- a shortened name from Bāvèl, *Dalīl-Ishtar*, “==praise of Ishtar==”, a goddess.
+- a shortened name from [[Bavel|Bāvèl]], *Dalīl-Ishtar*, “==praise of Ishtar==”, a goddess.
 
 Hebrew also has *dallāh* (*dallāh* / דַּלָּה), ==the hair that hangs down==: it is the word of *Song of Songs* 7:6 (7:5) for a woman's hair. In a story that turns on hair, the comparison is tempting. Nothing proves it.
 
@@ -21,7 +21,7 @@ And the Hebrew ear hears something else, which ==is not an etymology==: *lilah* 
 
 ## What the corpus does with it
 
-“*He loved an **ʾishshāh** in the valley of the stream of Sořéq, and her **shém** was Dəlīlāh*” (*Judges* 16:4). That is all we know of her before the affair. ==The text never says what people she is from==: she has been thought to belong to the [[Pelishtim|Pəlishtīm]] because their princes come to her house, but no verse says so.
+“*He loved an **ʾishshāh** in the valley of the stream of [[Soreq|Sořéq]], and her **shém** was Dəlīlāh*” (*Judges* 16:4). That is all we know of her before the affair. ==The text never says what people she is from==: she has been thought to belong to the [[Pelishtim|Pəlishtīm]] because their princes come to her house, but no verse says so.
 
 Each of these princes offers her eleven hundred pieces of silver to find out ==where his strength is==. She asks him directly, and he lies three times: seven fresh cords, new ropes, seven braids woven into the web of a loom. Each time she cries “*the* [[Pelishtim|Pəlishtīm]] *are upon you*”, and each time he gets up.
 

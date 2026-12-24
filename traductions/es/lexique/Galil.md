@@ -4,25 +4,25 @@
 
 *ga-LIL* — el acento va en *LIL*.
 
-## El shém
+## El **Shém**
 
 (*Gālīl* / גָּלִיל), que el español llama Galilea. De *gālal* (גָּלַל) — ==rodar, hacer girar==. Un *gālīl* es lo que gira o da la vuelta: un anillo, un cilindro, ==un círculo==, y luego un distrito. El texto hebreo dice cinco veces de seis ==*ha-Gālīl*, con el artículo== — no un nombre propio al principio, sino «el círculo», «el distrito». Y una vez, la sexta, dice de qué está hecho ese círculo: *gəlīl ha-gōyim* — ==el círculo de los **gōyim**== (*Isaías* 8:23 (9:1)).
 
 ## Lo que el texto hace con él
 
-Es ==el país alto del septentrión==. Se extiende entre el lago de *Kinnèřèth* al oriente y la costa al occidente, desde el pie del [[Levanon|Ləvānōn]] hasta la llanura de Yizřəʿèʾl al mediodía. Colinas, fuentes, y un lago rico en peces más abajo.
+Es ==el país alto del septentrión==. Se extiende entre el lago de [[Kinneret|Kinnèřèth]] al oriente y la costa al occidente, desde el pie del [[Levanon|Ləvānōn]] hasta la llanura de [[Yizreʿeʾl|Yizřəʿèʾl]] al mediodía. Colinas, fuentes, y un lago rico en peces más abajo.
 
 En la Biblia hebrea, es ==una marca==, una tierra de frontera que se da y que se pierde:
 
-- *Josué* 20:7 coloca allí una ciudad de refugio, Qèdèsh «en Gālīl, en la montaña de Naftālī»;
-- [[Shelomoh|Shəlomoh]] cede veinte de sus ciudades a Ḥīřām de [[Tsoř]], que viene a verlas y no le gustan (*1 Reyes* 9:11-13);
+- *Josué* 20:7 coloca allí una ciudad de refugio, [[Qedesh-de-Naftali|Qèdèsh]] «en Gālīl, en la montaña de [[Naftali|Naftālī]]»;
+- [[Shelomoh|Shəlomoh]] cede veinte de sus ciudades a [[Ḥiram-roi-de-Tsor|Ḥīřām]] de [[Tsoř]], que viene a verlas y no le gustan (*1 Reyes* 9:11-13);
 - el **mèlèkh** de [[ʾAssur|ʾAshshūř]] la toma entera y deporta a sus habitantes (*2 Reyes* 15:29).
 
 ### La luz sobre el círculo de los gōyim
 
-Un solo versículo hace de este distrito otra cosa que una frontera, y es de [[Yeshaʿyahu|Yəshaʿyāhū]]. Después de las deportaciones, dice de esa tierra humillada: ==«el pueblo que caminaba en las tinieblas ha visto una gran luz»== (*Isaías* 8:23 – 9:1 (9:1-2)). *Mateo* 4:13-16 cita ese versículo cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deja [[Natsrat|Nātsəřath]] para vivir en [[Kefar-Naḥum|Kəfař-Naḥūm]], ==a orillas del lago, en la tierra de Zəvūlun y de Naftālī==. El propio relato dice que se instala allí para que se cumpla ese versículo.
+Un solo versículo hace de este distrito otra cosa que una frontera, y es de [[Yeshaʿyahu|Yəshaʿyāhū]]. Después de las deportaciones, dice de esa tierra humillada: ==«el pueblo que caminaba en las tinieblas ha visto una gran luz»== (*Isaías* 8:23 – 9:1 (9:1-2)). *Mateo* 4:13-16 cita ese versículo cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deja [[Natsrat|Nātsəřath]] para vivir en [[Kefar-Naḥum|Kəfař-Naḥūm]], ==a orillas del lago, en la tierra de [[Zevulun|Zəvūlun]] y de [[Naftali|Naftālī]]==. El propio relato dice que se instala allí para que se cumpla ese versículo.
 
-El Gālīl se convierte entonces en ==el país de las Bəsōřōth==. Allí es donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crece, llama a unos pescadores en la orilla, y hace la mayor parte de lo que ellas cuentan. En [[Yerushalayim|Yəřūshālayim]] se sabe, y se dice sin benevolencia. Cuando [[Naqdīmōn]] pide que lo escuchen antes de juzgarlo, le responden: «examina, y ve: ==del Gālīl no se levanta ningún **nāvīʾ**==» (*Juan* 7:52).
+El Gālīl se convierte entonces en ==el país de las Bəsōřōth==. Allí es donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crece, llama a unos pescadores en la orilla, y hace la mayor parte de lo que ellas cuentan. En [[Yerushalayim|Yəřūshālayim]] se sabe, y se dice sin benevolencia. Cuando [[Naqdimon]] pide que lo escuchen antes de juzgarlo, le responden: «examina, y ve: ==del Gālīl no se levanta ningún **nāvīʾ**==» (*Juan* 7:52).
 
 ## Ver también
 

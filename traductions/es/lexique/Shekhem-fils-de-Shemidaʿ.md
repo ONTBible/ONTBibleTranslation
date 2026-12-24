@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Shèkhèm* / שֶׁכֶם). La misma palabra significa «hombro» en hebreo. Es también el nombre de una ciudad.
 
 ## ¿El sobrino, o el hermano?
 
-Shèkhèm es aquí el segundo hijo de [[Shemidaʿ|Shəmīdāʿ]] (*1 Crónicas* 7:19). En el libro de los *Números*, un [[Shekhem-fils-de-Gilʿad|Shèkhèm]] es, al contrario, el hermano de Shəmīdāʿ: los dos son hijos de Gilʿād (*Números* 26:31-32).
+Shèkhèm es aquí el segundo hijo de [[Shemidaʿ|Shəmīdāʿ]] (*1 Crónicas* 7:19). En el libro de los *Números*, un [[Shekhem-fils-de-Gilʿad|Shèkhèm]] es, al contrario, el hermano de [[Shemidaʿ|Shəmīdāʿ]]: los dos son hijos de [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Números* 26:31-32).
 
 ¿Se trata de dos hombres, un tío y su sobrino, o de una sola familia puesta en dos lugares? Las dos lecturas son posibles.
 

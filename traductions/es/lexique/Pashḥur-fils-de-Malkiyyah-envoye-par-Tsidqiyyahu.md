@@ -9,21 +9,21 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). No se sabe qué significa este nombre.
 
 ## Hace la pregunta
 
-El ejército de Bāvèl ataca Yəřūshālayim. El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envía a dos hombres a casa de [[Yirmeyahu|Yiřməyāhū]]: Pashḥūř, y el **kohén** Tsəfanyāh. Quizá **YHWH** haga un prodigio, como en otro tiempo, y el enemigo se vaya (*Jeremías* 21:2).
+El ejército de [[Bavel|Bāvèl]] ataca [[Yerushalayim|Yəřūshālayim]]. El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envía a dos hombres a casa de [[Yirmeyahu|Yiřməyāhū]]: Pashḥūř, y el **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]. Quizá **YHWH** haga un prodigio, como en otro tiempo, y el enemigo se vaya (*Jeremías* 21:2).
 
-La respuesta es dura: el propio **YHWH** combatirá contra la ciudad. Quien se quede en ella morirá. Quien salga y se rinda a los Kasdīm, la gente de Bāvèl, salvará la vida.
+La respuesta es dura: el propio **YHWH** combatirá contra la ciudad. Quien se quede en ella morirá. Quien salga y se rinda a los [[Kasdim|Kasdīm]], la gente de [[Bavel|Bāvèl]], salvará la vida.
 
 ## Pide la muerte
 
-Más tarde, Pashḥūř oye a Yiřməyāhū repetir lo mismo a todo el pueblo. Con otros tres, va a ver al **mèlèkh**: «*Que se dé muerte a este hombre*» (*Jeremías* 38:4). Según ellos, hace que se les caigan los brazos a los soldados que quedan.
+Más tarde, Pashḥūř oye a [[Yirmeyahu|Yiřməyāhū]] repetir lo mismo a todo el pueblo. Con otros tres, va a ver al **mèlèkh**: «*Que se dé muerte a este hombre*» (*Jeremías* 38:4). Según ellos, hace que se les caigan los brazos a los soldados que quedan.
 
-Tsidqiyyāhū cede. Bajan a Yiřməyāhū con cuerdas a una cisterna llena de barro. El que había venido a pedir una palabra de **YHWH** quiere ahora hacer callar al que la lleva.
+[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] cede. Bajan a [[Yirmeyahu|Yiřməyāhū]] con cuerdas a una cisterna llena de barro. El que había venido a pedir una palabra de **YHWH** quiere ahora hacer callar al que la lleva.
 
 ## Ver también
 

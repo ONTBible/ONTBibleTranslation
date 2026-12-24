@@ -10,21 +10,21 @@
 - *h*: a real breath, as in “house”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾŪřiyyāhū* / אוּרִיָּהוּ) means “my light is **YHWH**” or “flame of **YHWH**”.
 
 ## The same words as Yiřməyāhū
 
-ʾŪřiyyāhū comes from Qiřyath Yəʿāřīm. He speaks in the name of **YHWH** against the city and against the country, “*according to all the words of Yiřməyāhū*” (*Jeremiah* 26:20).
+ʾŪřiyyāhū comes from [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. He speaks in the name of **YHWH** against [[Yerushalayim|Yəřūshālayim]] and against the country, “*according to all the words of [[Yirmeyahu|Yiřməyāhū]]*” (*Jeremiah* 26:20).
 
-The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hears him, with his **gibbōřīm**, his warriors, and his **sāřīm**, his high officials. He seeks to kill him. ʾŪřiyyāhū learns of it, is afraid and flees to Mitsřayim.
+The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] hears him, with his **gibbōřīm**, his warriors, and his **sāřīm**, his high officials. He seeks to kill him. ʾŪřiyyāhū learns of it, is afraid and flees to [[Mitsrayim|Mitsřayim]].
 
 ## Brought back to die
 
-The border does not protect him. The **mèlèkh** sends men after him, led by [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. They take him out of Mitsřayim and bring him back. Yəhōyāqīm strikes him with the sword and has his body thrown into the graves of the common people (*Jeremiah* 26:23).
+The border does not protect him. The **mèlèkh** sends men after him, led by [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. They take him out of [[Mitsrayim|Mitsřayim]] and bring him back. [[Yehoyaqim|Yəhōyāqīm]] strikes him with the sword and has his body thrown into the graves of the common people (*Jeremiah* 26:23).
 
-The story is placed there to show what [[Yirmeyahu|Yiřməyāhū]] was risking. He was saying the same thing, to the same king. ==One died, the other lived, because a powerful man, ʾĂḥīqām, protected him.==
+The story is placed there to show what [[Yirmeyahu|Yiřməyāhū]] was risking. He was saying the same thing, to the same king. ==One died, the other lived, because a powerful man, [[ʾAḥiqam|ʾĂḥīqām]], protected him.==
 
 ## See also
 

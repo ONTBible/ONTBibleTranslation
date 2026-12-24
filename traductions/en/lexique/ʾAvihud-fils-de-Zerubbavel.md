@@ -10,15 +10,15 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīhūd* / אֲבִיהוּד | *Abioud* / Ἀβιούδ). The Greek text writes a Hebrew name here, with its own letters. It means “my father is majesty”.
 
 ## A son the other list does not know
 
-[[Zerubbavel|Zəřubbāvèl]] brought part of the people back from Bāvèl. *1 Chronicles* 3:19-20 gives the names of his children, and ʾĂvīhūd is not there.
+[[Zerubbavel|Zəřubbāvèl]] brought part of the people back from [[Bavel|Bāvèl]]. *1 Chronicles* 3:19-20 gives the names of his children, and ʾĂvīhūd is not there.
 
-Yet *Matthew* names him right after Zəřubbāvèl, in the list that goes from ʾAvřāhām to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*Zəřubbāvèl fathered ʾĂvīhūd*” (*Matthew* 1:13). Nothing explains the difference. In these lists, “fathered” can also skip one or several generations. From him on, as far as the father of Yōséf, all the names on the list are those of unknown men.
+Yet *Matthew* names him right after [[Zerubbavel|Zəřubbāvèl]], in the list that goes from [[ʾAvraham|ʾAvřāhām]] to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “[[Zerubbavel|Zəřubbāvèl]] *fathered ʾĂvīhūd*” (*Matthew* 1:13). Nothing explains the difference. In these lists, “fathered” can also skip one or several generations. From him on, as far as the father of [[Yosef-epoux-de-Miryam|Yōséf]], all the names on the list are those of unknown men.
 
 ## See also
 

@@ -10,13 +10,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Loʾ Řuḥāmāh* / לֹא רֻחָמָה). The name means “the one on whom no one takes pity”. *Loʾ* is the word “no”.
 
 ## The little girl with a name of refusal
 
-She is the second child of [[Gomer-fille-de-Divlayim|Gomèř]] and the only daughter. **YHWH** gives the reason for her name: “*I will no longer have pity on the house of Yisřāʾél*” (*Hosea* 1:6). What follows tells us that she was nursed until she was weaned, before the birth of her little brother (*Hosea* 1:8).
+She is the second child of [[Gomer-fille-de-Divlayim|Gomèř]] and the only daughter. **YHWH** gives the reason for her name: “*I will no longer have pity on the house of [[Yisraʾel|Yisřāʾél]]*” (*Hosea* 1:6). What follows tells us that she was nursed until she was weaned, before the birth of her little brother (*Hosea* 1:8).
 
 The name does not stay as it is. In the next chapter, the sisters are to be told: “*Řuḥāmāh*”, taken in pity (*Hosea* 2:3, or 2:1 in English Bibles). ==The “no” has fallen away.==
 

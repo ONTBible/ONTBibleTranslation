@@ -10,15 +10,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) significa «**YHWH** ha fijado su morada». Yāh, al final, es una forma corta de **YHWH**.
 
 ## El suegro de Tōviyyāh
 
-Circulan cartas entre los notables de Yəhūdāh y [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], que no quiere la muralla. ¿Por qué le escriben? Nəḥèmyāh lo explica: Tōviyyāh es «*el yerno de Shəkhanyāh, hijo de ʾĀřaḥ*» (*Nehemías* 6:18).
+Circulan cartas entre los notables de [[Yehudah|Yəhūdāh]] y [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], que no quiere la muralla. ¿Por qué le escriben? [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] lo explica: [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] es «*el yerno de Shəkhanyāh, hijo de [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]*» (*Nehemías* 6:18).
 
-Shəkhanyāh dio, pues, su hija a ese hombre. Muchos, en Yəhūdāh, están ligados a Tōviyyāh por juramento. Alaban sus cualidades ante Nəḥèmyāh, y luego le cuentan a él lo que Nəḥèmyāh ha respondido (*Nehemías* 6:19).
+Shəkhanyāh dio, pues, su hija a ese hombre. Muchos, en [[Yehudah|Yəhūdāh]], están ligados a [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] por juramento. Alaban sus cualidades ante [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], y luego le cuentan a [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] lo que [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] respondió (*Nehemías* 6:19).
 
 ## Ver también
 

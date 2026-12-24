@@ -9,21 +9,21 @@
 
 ## Two names
 
-The text gives her two, in the same verse: “*he was raising Hădassāh — that is ʾÈstéř*” (*Esther* 2:7). *Hădassāh* (הֲדַסָּה) is Hebrew: ==the myrtle==, the shrub whose leaves are always green. *ʾÈstéř* (*ʾÈstéř* / אֶסְתֵּר) probably is not. In it people hear the word for ==star== in the language of [[Pāřas]], or the name of Ishtar, the goddess of Bāvèl. ==Both readings can be defended==, and the text offers neither.
+The text gives her two, in the same verse: “*he was raising Hădassāh — that is ʾÈstéř*” (*Esther* 2:7). *Hădassāh* (הֲדַסָּה) is Hebrew: ==the myrtle==, the shrub whose leaves are always green. *ʾÈstéř* (*ʾÈstéř* / אֶסְתֵּר) probably is not. In it people hear the word for ==star== in the language of [[Pāřas]], or the name of Ishtar, the goddess of [[Bavel|Bāvèl]]. ==Both readings can be defended==, and the text offers neither.
 
 The masters of the Talmud were already discussing it. For one, the name comes from the evening star; for another, she is called this because she ==hid== who she was. And in *ʾÈstéř* they heard a word from *Deuteronomy* 31:18 — *ʾastīř*, “I will hide”. It is a play on sounds, not an etymology, but it touches something true about the book: ==it never names **YHWH**, nor **ʾĔlohīm**==.
 
 ## The one who keeps silent
 
-She is an orphan, raised by [[Mordekhai|Mořdŏkhay]], her uncle's son. She is taken with the other young women to the house of King ʾĂḥashwéřōsh. She asks for nothing, except what the man who guards the women advises; and she ==wins the favor — the *ḥén* — of all who see her== (*Esther* 2:15). The king places on her head the crown of the **malkhūth**.
+She is an orphan, raised by [[Mordekhai|Mořdŏkhay]], her uncle's son. She is taken with the other young women to the house of King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]]. She asks for nothing, except what the man who guards the women advises; and she ==wins the favor — the *ḥén* — of all who see her== (*Esther* 2:15). The king places on her head the crown of the **malkhūth**.
 
-And she does not say where she comes from. ==Mořdŏkhay has ordered her not to== (*Esther* 2:10).
+And she does not say where she comes from. ==[[Mordekhai|Mořdŏkhay]] has ordered her not to== (*Esther* 2:10).
 
 ## The one who goes in
 
-When [[Hāmān]] obtains the decree that is meant to wipe out her people, Mořdŏkhay asks her to go to the king. She answers with the law: anyone who enters the inner court without being called dies, unless the king holds out his golden scepter. ==And she has not been called for thirty days== (*Esther* 4:11).
+When [[Hāmān]] obtains the decree that is meant to wipe out her people, [[Mordekhai|Mořdŏkhay]] asks her to go to the king. She answers with the law: anyone who enters the inner court without being called dies, unless the king holds out his golden scepter. ==And she has not been called for thirty days== (*Esther* 4:11).
 
-Then she decides. “*Go, gather all the Yəhūdīm of Shūshan, and fast for me three days, night and day… and so I will go in to the king, which is not according to the law; and if I perish, I perish*” (*Esther* 4:16).
+Then she decides. “*Go, gather all the [[Yehudah|Yəhūdīm]] of [[Shushan|Shūshan]], and fast for me three days, night and day… and so I will go in to the king, which is not according to the law; and if I perish, I perish*” (*Esther* 4:16).
 
 On the third day, the text says: *wa-tilbash ʾÈstéř malkhūth* — “*ʾÈstéř put on the* **malkhūth**” (*Esther* 5:1). It does not say “robe”: ==she clothes herself in the office itself==, and goes in.
 

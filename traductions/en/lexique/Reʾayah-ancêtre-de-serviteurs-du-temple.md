@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řəʾāyāh* / רְאָיָה) means “Yāh has seen”. Yāh is a short form of **YHWH**.
 
 ## A name turned toward YHWH
 
-Among the servants of the temple who came home from Bāvèl, many families have strange names, which Hebrew does not explain. That of Řəʾāyāh is clear, and it carries the name of **YHWH**. His family is placed after that of [[Gaḥar|Gaḥař]] and before that of [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Ezra* 2:47-48; *Nehemiah* 7:50). Nothing of his life is told.
+Among the servants of the temple who came home from [[Bavel|Bāvèl]], many families have strange names, which Hebrew does not explain. That of Řəʾāyāh is clear, and it carries the name of **YHWH**. His family is placed after that of [[Gaḥar|Gaḥař]] and before that of [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Ezra* 2:47-48; *Nehemiah* 7:50). Nothing of his life is told.
 
 ## The same name
 

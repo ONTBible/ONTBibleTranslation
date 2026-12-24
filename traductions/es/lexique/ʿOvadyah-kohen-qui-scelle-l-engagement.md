@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) significa «servidor de Yāh». Yāh es una forma corta de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 ʿOvadyāh es el duodécimo de los veintiún **kohănīm** que ponen su sello en el compromiso del pueblo. Viene después de [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Nehemías* 10:6 (10:5)).
 
-Una de las promesas toca de cerca a los **kohănīm**. Hace falta leña, todo el año, para el fuego del altar. Se echa, pues, a suertes, entre los **kohănīm**, los Ləwiyyim y el pueblo, quién la traerá y cuándo (*Nehemías* 10:35 (10:34)). La Biblia no dice nada más sobre este ʿOvadyāh.
+Una de las promesas toca de cerca a los **kohănīm**. Hace falta leña, todo el año, para el fuego del altar. Se echa, pues, a suertes, entre los **kohănīm**, los [[Lewi|Ləwiyyim]] y el pueblo, quién la traerá y cuándo (*Nehemías* 10:35 (10:34)). La Biblia no dice nada más sobre este ʿOvadyāh.
 
 ## El mismo nombre
 

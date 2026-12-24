@@ -8,15 +8,15 @@
 - *quh*: a very short *uh*, almost swallowed.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Qəlītāʾ* / קְלִיטָא). We do not know exactly what this name means.
 
 ## A Léwī of the time of ʿÈzřāʾ
 
-Qəlītāʾ is the ninth of the thirteen men who make the people understand the *tōřāh* (*Nehemiah* 8:7). He then puts his seal on the written pledge of everyone, with the other Ləwiyyim, just after [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemiah* 10:11 (10:10)).
+Qəlītāʾ is the ninth of the thirteen men who make the people understand the *tōřāh* (*Nehemiah* 8:7). He then puts his seal on the written pledge of everyone, with the other [[Lewi|Ləwiyyim]], just after [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemiah* 10:11 (10:10)).
 
-The book of *Ezra* also speaks of a Léwī called Qélāyāh, “*that is Qəlītāʾ*”. He had married a foreign woman (*Ezra* 10:23). It may be the same man. In that case, he later promises, with the others, to make no more such marriages (*Nehemiah* 10:31 (10:30)).
+The book of *Ezra* also speaks of a [[Lewi|Léwī]] called [[Qelayah|Qélāyāh]], “*that is Qəlītāʾ*”. He had married a foreign woman (*Ezra* 10:23). It may be the same man. In that case, he later promises, with the others, to make no more such marriages (*Nehemiah* 10:31 (10:30)).
 
 ## How we know this
 

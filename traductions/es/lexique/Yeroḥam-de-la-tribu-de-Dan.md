@@ -9,13 +9,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yəřoḥām* / יְרֹחָם) es un deseo: «que tengan piedad de él», que encuentre ternura.
 
 ## Padre del jefe de Dān
 
-El hijo de Yəřoḥām, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], dirige la tribu de Dān en tiempos de Dāwid (*1 Crónicas* 27:22). Siete hombres de la Biblia se llaman Yəřoḥām. El más conocido es [[Yeroḥam-fils-d-ʾElihuʾ|el abuelo]] de Shəmūʾél, el que derramó el aceite sobre la cabeza de Dāwid (*1 Samuel* 1:1). Este vive una o dos generaciones más tarde, en otra tribu.
+El hijo de Yəřoḥām, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], dirige la tribu de [[Dan|Dān]] en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:22). Siete hombres de la Biblia se llaman Yəřoḥām. El más conocido es [[Yeroḥam-fils-d-ʾElihuʾ|el abuelo]] de [[Shemuʾel|Shəmūʾél]], el que derramó el aceite sobre la cabeza de [[Dawid|Dāwid]] (*1 Samuel* 1:1). Este vive una o dos generaciones más tarde, en otra tribu.
 
 ## Ver también
 

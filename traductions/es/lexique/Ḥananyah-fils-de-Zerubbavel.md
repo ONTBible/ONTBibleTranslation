@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה). El nombre significa «**YHWH** ha mostrado su favor».
 
 ## La rama que sigue la lista
 
-[[Zerubbavel|Zəřubbāvèl]], jefe de la vuelta de Bāvèl, tiene varios hijos. Ḥănanyāh es el segundo nombrado, después de [[Meshullam-fils-de-Zerubbavel|Məshullām]] (*1 Crónicas* 3:19). Sin embargo, es por él por donde continúa la lista. Tiene por hijos a Pəlatyāh y Yəshaʿyāh, y luego vienen otras cuatro casas (*1 Crónicas* 3:21).
+[[Zerubbavel|Zəřubbāvèl]], jefe de la vuelta de [[Bavel|Bāvèl]], tiene varios hijos. Ḥănanyāh es el segundo nombrado, después de [[Meshullam-fils-de-Zerubbavel|Məshullām]] (*1 Crónicas* 3:19). Sin embargo, es por él por donde continúa la lista. Tiene por hijos a [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] y [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]], y luego vienen otras cuatro casas (*1 Crónicas* 3:21).
 
 La última de esas casas es la de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]. Lleva, de padre a hijo, hasta el final del capítulo. De sus hermanos, solo tenemos los nombres.
 

@@ -7,13 +7,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yimnāh* / יִמְנָה). The name resembles the word *yāmīn*, the right hand. Its meaning is not certain.
 
 ## The father of a gatekeeper
 
-Yimnāh is a man of Léwī, a man attached to the service of the Temple. His son [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] guards the east gate and distributes the gifts made to **YHWH** (*2 Chronicles* 31:14). [[Yimnah-fils-d-ʾAsher|Another Yimnāh]] had lived long before him: he was a son of ʾĀshéř, one of the twelve sons of Yaʿăqov (*Genesis* 46:17). The father of Qōřéʾ is named only in this verse.
+Yimnāh is a man of [[Lewi|Léwī]], a man attached to the service of the Temple. His son [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] guards the east gate and distributes the gifts made to **YHWH** (*2 Chronicles* 31:14). [[Yimnah-fils-d-ʾAsher|Another Yimnāh]] had lived long before him: he was a son of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], one of the twelve sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genesis* 46:17). The father of [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] is named only in this verse.
 
 ## See also
 

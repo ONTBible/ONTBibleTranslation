@@ -7,31 +7,31 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *h*: at the end of the word, it is silent.
 
-## The count of a life
+## Counting a life
 
-[[Sarah|Sāřāh]] has just died. English writes: she lived a hundred and twenty-seven years. Hebrew lays out the pieces one by one:
+[[Sarah|Sāřāh]] has just died. In English you would write that she lived a hundred and twenty-seven years, and move on. Hebrew lays out the pieces one by one:
 
 > “*A hundred years, and twenty years, and seven years*” (Genesis 23:1)
 
-The word “year” comes back three times, and the total is not written anywhere. *Méʾāh* (מֵאָה) is ==a hundred==.
+The word “year” comes three times, and the total is not written anywhere. *Méʾāh* (מֵאָה) is ==a hundred==.
 
-## A word that does not agree
+## A number that does not change clothes
 
-In Hebrew, the small numbers change clothes depending on whether the noun being counted is masculine or feminine. Five and seven have two forms, and one has to choose. *Méʾāh* has only one. It goes with every noun.
+In English, five is five, for five sons or five daughters. In Hebrew, the small numbers have two forms, one for masculine nouns and one for feminine nouns, and you have to choose. *Méʾāh* has only one. It goes with every noun.
 
-On the other hand, it changes with the quantity:
+It does change with the quantity:
 
 - *méʾāh*, a hundred;
-- *māʾthayim*, two hundred, with the ending Hebrew reserves for pairs;
+- *māʾthayim*, two hundred, with the ending that Hebrew keeps for pairs;
 - *méʾōth*, hundreds.
 
-We meet the last one mostly in the list of the fathers from before the waters: “*eight hundred years*”, “*nine hundred years*” (Genesis 5:4-5).
+You meet the last one mostly in the list of the fathers from before the waters: “*eight hundred years*”, “*nine hundred years*” (Genesis 5:4-5).
 
-## A hundred, when it is not believed
+## A hundred, when nobody would believe it
 
-A number can also express astonishment. [[ʾAvraham|ʾAvřāhām]] laughs, and thinks: “*to a man a hundred years old, would a child be born?*” (Genesis 17:17). A hundred is here the figure of the impossible. Four chapters later, the child is born, and the text repeats the number: his father was indeed a hundred years old (Genesis 21:5).
+A number can also carry surprise. [[ʾAvraham|ʾAvřāhām]] laughs, and thinks: “*to a man a hundred years old, would a child be born?*” (Genesis 17:17). Here a hundred is the number of the impossible. Four chapters later the child is born, and the text says the number again: his father was indeed a hundred years old (Genesis 21:5).
 
-Lastly, it can express an unhoped-for harvest. [[Yitsḥaq|Yitsḥāq]] sows in a year of famine, and he finds “méʾāh shəʿāřīm”, a hundred measures for one (Genesis 26:12).
+And it can carry a harvest that nobody dared to hope for. [[Yitsḥaq|Yitsḥāq]] sows in a year of famine, and he finds “méʾāh shəʿāřīm”, a hundred measures for one (Genesis 26:12). English still has a word for that: a hundredfold.
 
 ## How we know this
 

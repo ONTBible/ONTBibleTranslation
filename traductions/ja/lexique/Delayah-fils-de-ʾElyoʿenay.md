@@ -1,0 +1,42 @@
+# Dəlāyāh、ʾÈlyōʿénayの息子
+
+## 発音
+
+*de-la-YA* — *YA*を強く発音します。
+
+- *de*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Dəlāyāh* / דְּלָיָה)。この名は「**YHWH**は汲み上げた」という意味です。井戸から桶を引き上げるときのようにです。ふつう、危険の中から人を引き出す姿と取られます。
+
+## 最後の王たちのもとで持たれていた名
+
+[[Yerushalayim|Yəřūshālayim]]が取られる前、[[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]という名の長が、[[Yirmeyahu|Yiřməyāhū]]の巻物を焼かないように王に願いました。王は聞き入れませんでした（*エレミヤ書* 36:25）。この項目のDəlāyāhは、同じ名を短くした名を持っています。生きたのはずっと後です。[[Yehudah|Yəhūdāh]]の王たちの子孫で、[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]の七人の息子の六番目です（*歴代誌上* 3:24）。
+
+## あわせて読む
+
+家：父[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]]。
+
+兄弟：[[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]]、[[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv]]、[[Pelayah-fils-de-ʾElyoʿenay|Pəlāyāh]]、[[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]]、[[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān]]、[[ʿAnani|ʿĂnānī]]。
+
+## 同じ名の人
+
+ほかに2人がこの名を持っています。
+
+- [[Delayah-ancêtre-d-une-famille-d-origine-incertaine|Dəlāyāh、出どころの確かでない一族の先祖]]
+- [[Delayah-pere-de-Shemaʿyah|Dəlāyāh、Shəmaʿyāhの父]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、דְּלָיָהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、1806番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · דְּלָיָה
+
+この名を持つ人は何人もいます。1806番は、その全員に共通の番号です。

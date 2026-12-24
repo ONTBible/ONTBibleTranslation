@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shāřāř* / שָׁרָר). No se sabe con certeza qué significa este nombre.
 
 ## Un padre, dos nombres
 
-A Shāřāř solo se lo conoce por su hijo [[ʾAḥiʾam|ʾĂḥīʾām]], uno de los Treinta, la tropa de élite de Dāwid (*2 Samuel* 23:33).
+A Shāřāř solo se lo conoce por su hijo [[ʾAḥiʾam|ʾĂḥīʾām]], uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:33).
 
-La otra lista de estos combatientes lo llama *Sākhāř* (*1 Crónicas* 11:35), una palabra que significa «salario». En hebreo, los dos nombres tienen tres letras, y solo una cambia. Es, pues, muy probablemente el mismo hombre. Las dos listas lo llaman Hăřāřī, de una familia que dio varios combatientes a Dāwid.
+La otra lista de estos combatientes lo llama *Sākhāř* (*1 Crónicas* 11:35), una palabra que significa «salario». En hebreo, los dos nombres tienen tres letras, y solo una cambia. Es, pues, muy probablemente el mismo hombre. Las dos listas lo llaman [[Harari|Hăřāřī]], de una familia que dio varios combatientes a [[Dawid|Dāwid]].
 
 ## Ver también
 

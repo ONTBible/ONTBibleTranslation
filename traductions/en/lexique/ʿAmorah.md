@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂmořāh* / עֲמֹרָה): in English it is known by its Greek form, Gomorrah. Why a *g*? Ancient Hebrew had two sounds for a single letter, ע. One of the two, more hoarse, sounded like a *g* to Greek ears. It is the same with [[ʿAzzah|ʿAzzāh]], which became Gaza.
 
@@ -20,9 +20,9 @@ The text names it nineteen times. ==Nineteen times, [[Sedom|Sədom]] is in the s
 
 ## A name for looking at yourself
 
-So it becomes a word, the word for complete disaster. *Isaiah* 13:19 uses it for [[Bavel|Bāvèl]], *Jeremiah* 49:18 for ʾĔdōm.
+So it becomes a word, the word for complete disaster. *Isaiah* 13:19 uses it for [[Bavel|Bāvèl]], *Jeremiah* 49:18 for [[ʾEdom|ʾĔdōm]].
 
-But the hardest thing is not said to foreigners. *Isaiah* speaks to Yəřūshālayim, and gives it these very names: “*hear the word of **YHWH**, chiefs of* [[Sedom|Sədom]]; *listen closely, people of ʿĂmořāh*” (1:10). *Jeremiah* 23:14 does the same.
+But the hardest thing is not said to foreigners. *Isaiah* speaks to [[Yerushalayim|Yəřūshālayim]], and gives it these very names: “*hear the word of **YHWH**, chiefs of* [[Sedom|Sədom]]; *listen closely, people of ʿĂmořāh*” (1:10). *Jeremiah* 23:14 does the same.
 
 Yet the verse before had left an opening. If **YHWH** had not kept a small remnant for us, “*we would have been like* [[Sedom|Sədom]]” (1:9). ==What separates the two cities is not that one is better. It is that a remnant was kept.==
 

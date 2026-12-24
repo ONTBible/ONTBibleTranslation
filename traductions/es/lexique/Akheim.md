@@ -6,7 +6,7 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Akheim* / Ἀχείμ). No se sabe qué significa este nombre. Es probablemente un nombre hebreo, pero no se sabe cuál.
 
@@ -14,7 +14,7 @@
 
 Nadie más se llama así en la Biblia. Akheim solo aparece en ella en un versículo, dos veces seguidas: como hijo de [[Tsadoq-fils-d-Azor|Tsādōq]], y luego como padre de [[ʾElihud|ʾĔlīhūd]] (*Mateo* 1:14).
 
-Toda la lista avanza de esta manera. El nombre que cierra una frase abre la siguiente, y así se desciende, de padre a hijo, hasta [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de Miřyām.
+Toda la lista avanza de esta manera. El nombre que cierra una frase abre la siguiente, y así se desciende, de padre a hijo, hasta [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
 
 ## Ver también
 

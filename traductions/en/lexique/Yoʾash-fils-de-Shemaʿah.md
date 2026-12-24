@@ -7,15 +7,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ) means “**YHWH** is strong”. *Yō* is a short form of **YHWH**.
 
 ## Leaving Shāʾūl's town
 
-Yōʾāsh is from Givʿāh. That is where Shāʾūl has his house (*1 Samuel* 10:26). So he knows the king, at least by sight. And the king is looking for Dāwid to kill him.
+Yōʾāsh is from [[Givʿah-de-Binyamin|Givʿāh]]. That is where [[Shaʾul-fils-de-Qish|Shāʾūl]] has his house (*1 Samuel* 10:26). So he knows the king, at least by sight. And the king is looking for [[Dawid|Dāwid]] to kill him.
 
-With his elder brother [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], Yōʾāsh leaves all the same for Tsīqəlag, where Dāwid is sheltering (*1 Chronicles* 12:3). The text calls them “*brothers of Shāʾūl*”, people of his tribe (*1 Chronicles* 12:2). It does not say what leaving cost them.
+With his elder brother [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], Yōʾāsh leaves all the same for [[Tsiqlag|Tsīqəlag]], where [[Dawid|Dāwid]] is sheltering (*1 Chronicles* 12:3). The text calls them “*brothers of [[Shaʾul-fils-de-Qish|Shāʾūl]]*”, people of his tribe (*1 Chronicles* 12:2). It does not say what leaving cost them.
 
 ## See also
 

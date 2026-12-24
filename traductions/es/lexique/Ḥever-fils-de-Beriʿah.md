@@ -8,19 +8,19 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥèvèř* / חֶבֶר). El nombre significa quizá «compañía». La misma palabra designa a un grupo de hombres que actúan juntos (*Oseas* 6:9).
 
 ## Un bisnieto del viaje
 
-Cuando [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] parte hacia Mitsřayim, se lleva a sus hijos y a sus nietos. Ḥèvèř es de una generación más todavía: es hijo de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], a su vez hijo de ʾĀshéř. La lista solo nombra a cuatro personas de esa generación: él, su hermano Malkīʾél y los dos hijos de Pèřèts (*Génesis* 46:12 y 46:17).
+Cuando [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] parte hacia [[Mitsrayim|Mitsřayim]], se lleva a sus hijos y a sus nietos. Ḥèvèř es de una generación más todavía: es hijo de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], a su vez hijo de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. La lista solo nombra a cuatro personas de esa generación: él, su hermano [[Malkiʾel|Malkīʾél]] y los dos hijos de [[Perets-fils-de-Yehudah|Pèřèts]] (*Génesis* 46:12 y 46:17).
 
 ## Su casa
 
-A orillas del Yařdén, sus descendientes forman un clan de la tribu de ʾĀshéř, al lado del de su padre (*Números* 26:45).
+A orillas del [[Yarden|Yařdén]], sus descendientes forman un clan de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], al lado del de su padre (*Números* 26:45).
 
-*1 Crónicas* 7:32 nombra a sus hijos: [[Yaflet|Yaflét]], Shōméř y Ḥōthām, «*y Shūʿāʾ, su hermana*». Rara vez se cita a una hija en estas listas. El resto del capítulo continúa con los hijos de sus hijos. Casi todos los nombres conocidos de la tribu de ʾĀshéř vienen así de Ḥèvèř.
+*1 Crónicas* 7:32 nombra a sus hijos: [[Yaflet|Yaflét]], [[Shomer-fils-de-Ḥever|Shōméř]] y [[Ḥotam-fils-de-Ḥever|Ḥōthām]], «*y [[Shuʿaʾ-fille-de-Ḥever|Shūʿāʾ]], su hermana*». Rara vez se cita a una hija en estas listas. El resto del capítulo continúa con los hijos de sus hijos. Casi todos los nombres conocidos de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] vienen así de Ḥèvèř.
 
 ## Ver también
 

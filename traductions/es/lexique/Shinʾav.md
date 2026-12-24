@@ -9,13 +9,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Shinʾāv* / שִׁנְאָב), rey de [[ʾAdmāh]]. No se sabe qué significa su nombre.
 
 Se ha intentado entenderlo en hebreo. El final se parece a *ʾāv*, el padre, y el principio al verbo *odiar*: Rashi, en el siglo XI, leía «*odia a su Padre que está en el cielo*». *Bereshit Rabbah* entendía en él a un hombre que saca plata. ==Son juegos de lectura, no pruebas.==
 
-Una pista viene de otra parte. Una inscripción de un rey asirio, Tiglat-Pileser, nombra a un rey de ʿAmmōn llamado *Sanibu*. El nombre es vecino, el país también, al otro lado del [[Yařdén]]. Pero es otro hombre, y vivió mucho más tarde.
+Una pista viene de otra parte. Una inscripción de un rey asirio, Tiglat-Pileser, nombra a un rey de [[ʿAmmon|ʿAmmōn]] llamado *Sanibu*. El nombre es vecino, el país también, al otro lado del [[Yařdén]]. Pero es otro hombre, y vivió mucho más tarde.
 
 ## Un nombre, una vez
 

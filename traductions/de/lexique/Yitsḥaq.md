@@ -8,7 +8,7 @@
 - *ḥ*: ein starkes, warmes *h*, tief aus der Kehle gehaucht, wie beim Anhauchen einer Fensterscheibe. Die Kehle wird ein wenig eng, aber nichts kratzt.
 - *q*: ein *k* ganz hinten im Mund, am Zäpfchen.
 
-## Der shém
+## Der **Shém**
 
 (*Yitsḥāq* / יִצְחָק), vom Verb *tsāḥaq* (צָחַק), ==lachen==. ==Er lacht.==
 
@@ -22,13 +22,13 @@ Sein Name wird vor seiner Geburt ausgesucht (*Genesis* 17:19), und auf jeder Sei
 
 Zweifel, Staunen, Freude: Der Text sortiert nicht. ==Er legt all dieses Lachen in einen einzigen Namen==, und jedes Mal, wenn man das Kind ruft, hört man es.
 
-Später spielt das Wort noch einmal. Ein König schaut aus dem Fenster und sieht [[Yitsḥāq]] *mətsaḥéq*, wie er mit Řivqāh lacht und spielt. Er versteht sofort, dass sie nicht seine Schwester ist (26:8).
+Später spielt das Wort noch einmal. Ein König schaut aus dem Fenster und sieht [[Yitsḥāq]] *mətsaḥéq*, wie er mit [[Rivqah|Řivqāh]] lacht und spielt. Er versteht sofort, dass sie nicht seine Schwester ist (26:8).
 
 ## Ein Mann der Brunnen
 
 Sein Leben ist ruhiger als das seines Vaters. Er verlässt das Land nicht. Er sät in [[Gerar|Gəřāř]] während einer Hungersnot und erntet das Hundertfache dessen, was er gesät hat (26:12). Er öffnet die Brunnen wieder, die sein Vater gegraben und die man zugeschüttet hatte (26:18). ==Er gibt dem wieder Wasser, was man ihm hinterlassen hat.==
 
-Und als [[ʾAvřāhām]] stirbt, begräbt er ihn in Makhpélāh, zusammen mit [[Yishmāʿéʾl]] (25:9). An diesem Tag sind die beiden Brüder beieinander.
+Und als [[ʾAvřāhām]] stirbt, begräbt er ihn in [[Makhpelah|Makhpélāh]], zusammen mit [[Yishmāʿéʾl]] (25:9). An diesem Tag sind die beiden Brüder beieinander.
 
 ## Siehe auch
 

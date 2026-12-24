@@ -7,15 +7,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yāqīm* / יָקִים). The name means “he raises”, he sets back on his feet.
 
 ## The first of nine brothers
 
-The list of Binyāmin comes to the sons of [[Shimʿi-pere-de-Yaqim|Shimʿī]]. There are nine of them, over three verses. Yāqīm is the first (*1 Chronicles* 8:19).
+The list of [[Binyamin|Binyāmin]] comes to the sons of [[Shimʿi-pere-de-Yaqim|Shimʿī]]. There are nine of them, over three verses. Yāqīm is the first (*1 Chronicles* 8:19).
 
-The only other Yāqīm in the Bible is [[Yaqim-kohen-du-douzieme-tour|a **kohén**]]. In the time of Dāwid, lots are drawn for the order in which the families of **kohănīm** will come to serve in the sanctuary. His falls in twelfth place (*1 Chronicles* 24:12).
+The only other [[Yaqim-kohen-du-douzieme-tour|Yāqīm]] in the Bible is [[Yaqim-kohen-du-douzieme-tour|a kohén]]. In the time of [[Dawid|Dāwid]], lots are drawn for the order in which the families of **kohănīm** will come to serve in the sanctuary. His falls in twelfth place (*1 Chronicles* 24:12).
 
 ## See also
 

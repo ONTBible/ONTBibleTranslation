@@ -6,13 +6,13 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʿAdlāy* / עַדְלָי): we do not know what this name means.
 
 ## Father of a keeper of cattle
 
-ʿAdlāy is known through his son [[Shafat-fils-de-ʿAdlay|Shāfāt]], who keeps part of the cattle of the **mèlèkh** Dāwid (*1 Chronicles* 27:29). His name is read only in this place in the Bible, and it does not resemble any known Hebrew word. The text does not give his tribe. The list mixes people of various origins: for the camels, for example, Dāwid chose a Yishməʿéʾlī.
+ʿAdlāy is known through his son [[Shafat-fils-de-ʿAdlay|Shāfāt]], who keeps part of the cattle of the **mèlèkh** [[Dawid|Dāwid]] (*1 Chronicles* 27:29). His name is read only in this place in the Bible, and it does not resemble any known Hebrew word. The text does not give his tribe. The list mixes people of various origins: for the camels, for example, [[Dawid|Dāwid]] chose a [[Yishmaʿeʾl|Yishməʿéʾlī]].
 
 ## See also
 

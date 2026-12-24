@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Pəlatyāhū* / פְּלַטְיָהוּ). El nombre viene de *pālat*, escapar. Significa «Yāh ha hecho escapar». *Yāhū* y *Yāh* son formas cortas de **YHWH**.
 
 ## Muere mientras se habla
 
-Pəlatyāhū es uno de los veinticinco hombres que Yəḥèzqéʾl ve en la puerta oriental del templo, con [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] (*Ezequiel* 11:1). Son jefes del pueblo, seguros de que la ciudad los protege. Yəḥèzqéʾl recibe la orden de hablar contra ellos.
+Pəlatyāhū es uno de los veinticinco hombres que [[Yeḥezqeʾl|Yəḥèzqéʾl]] ve en la puerta oriental del templo, con [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] (*Ezequiel* 11:1). Son jefes del pueblo, seguros de que la ciudad los protege. [[Yeḥezqeʾl|Yəḥèzqéʾl]] recibe la orden de hablar contra ellos.
 
-==Todavía está hablando cuando Pəlatyāhū muere.== Yəḥèzqéʾl cae con el rostro en tierra y grita muy fuerte: «*¡Ah! ʾĂdonāy YHWH, ¡estás acabando con el resto de Yisřāʾél!*» (*Ezequiel* 11:13). El hombre que acaba de morir llevaba un nombre de hombre salvado.
+==Todavía está hablando cuando Pəlatyāhū muere.== [[Yeḥezqeʾl|Yəḥèzqéʾl]] cae con el rostro en tierra y grita muy fuerte: «*¡Ah! ʾĂdonāy YHWH, ¡estás acabando con el resto de [[Yisraʾel|Yisřāʾél]]!*» (*Ezequiel* 11:13). El hombre que acaba de morir llevaba un nombre de hombre salvado.
 
 ## Ver también
 

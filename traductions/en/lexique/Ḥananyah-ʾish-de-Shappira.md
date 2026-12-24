@@ -8,15 +8,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==to lean toward==, the verb behind *ḥén*, and *Yāh*. ==**YHWH** has leaned toward someone.== It is ==the same **shém**== as that of the **nāvīʾ** from [[Givʿōn]] and of the companion of [[Dāniyyéʾl]]. The *Gəvūřōth ha-Nəvīʾīm* write it in Greek, and Greek kept the name: the SBLGNT edition writes it *Hananias* (Ἁνανίας), ==with a breath at the start==; the Byzantine edition writes *Ananias* (Ἀνανίας), without the breath.
 
-The text names him only together with his wife: *with Shappīřāʾ, his* **ʾishshāh** (*Acts of the Apostles* 5:1). And when it speaks of her afterward, it calls him ==her **ʾīsh**== (5:9-10). She has an Aramaic name: *shappīř* (שַׁפִּיר) means ==beautiful==, the adjective that *Daniel* 4:9 (4:12) gives to the leaves of the tree, and *Shappīřāʾ* (Σαπφίρη, *Sapfirē*) is its feminine.
+The text names him only together with his wife: *with [[Shappiraʾ|Shappīřāʾ]], his* **ʾishshāh** (*Acts of the Apostles* 5:1). And when it speaks of her afterward, it calls him ==her **ʾīsh**== (5:9-10). She has an Aramaic name: *shappīř* (שַׁפִּיר) means ==beautiful==, the adjective that *Daniel* 4:9 (4:12) gives to the leaves of the tree, and [[Shappiraʾ|Shappīřāʾ]] (Σαπφίρη, *Sapfirē*) is its feminine.
 
 ## The field that was sold
 
-The chapter before ends with a man who sells a field, brings the price of it and lays it at the feet of the **shəlīḥīm** (*Acts of the Apostles* 4:36-37). Ḥănanyāh, with Shappīřāʾ his **ʾishshāh**, ==among the first disciples in [[Yerushalayim|Yəřūshālayim]]==, also sells a property. He keeps back part of the price — ==she knows it== —, and brings the rest to the feet of the **shəlīḥīm** ==as if it were everything== (*Acts of the Apostles* 5:1-2).
+The chapter before ends with a man who sells a field, brings the price of it and lays it at the feet of the **shəlīḥīm** (*Acts of the Apostles* 4:36-37). Ḥănanyāh, with [[Shappiraʾ|Shappīřāʾ]] his **ʾishshāh**, ==among the first disciples in [[Yerushalayim|Yəřūshālayim]]==, also sells a property. He keeps back part of the price — ==she knows it== —, and brings the rest to the feet of the **shəlīḥīm** ==as if it were everything== (*Acts of the Apostles* 5:1-2).
 
 [[Kéfāʾ]] says to him: “*Ḥănanyāh, why has* **ha-sātān** *filled your* **lév**, *so that you lie to the* **Řūaḥ ha-Qodèsh**?” The field remained yours, and once it was sold, the price was in your power. ==You have not lied to men, but to **ʾĔlohīm**== (*Acts of the Apostles* 5:3-4).
 
@@ -28,11 +28,11 @@ Three hours later, his wife comes, not knowing what has happened, and tells the 
 
 ## What the text does not say
 
-Kéfāʾ passes no sentence on him: he asks him two questions, and Ḥănanyāh falls. ==The text does not say who struck him==, and it makes no comment on it.
+[[Kefaʾ|Kéfāʾ]] passes no sentence on him: he asks him two questions, and Ḥănanyāh falls. ==The text does not say who struck him==, and it makes no comment on it.
 
 ## See also
 
-The same **shém**, borne by others: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, son of ʿAzzūř]], the **nāvīʾ** from [[Givʿōn]] who breaks the yoke; [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, companion of Dāniyyéʾl]], renamed Shadřakh in [[Bāvèl]]. ==Greek kept the name: it is the same one.==
+The same **shém**, borne by others: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, son of ʿAzzūř]], the **nāvīʾ** from [[Givʿōn]] who breaks the yoke; [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, companion of Dāniyyéʾl]], renamed [[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]] in [[Bāvèl]]. ==Greek kept the name: it is the same one.==
 
 The one who confronts him: [[Kéfāʾ]]. His short name: [[Ḥănānī]].
 

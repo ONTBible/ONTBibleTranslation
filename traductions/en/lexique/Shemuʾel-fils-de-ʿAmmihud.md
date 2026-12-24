@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
-(*Shəmūʾél* / שְׁמוּאֵל). The name probably means “name of **ʾÉl**”, name of God. It is also the name of the **nāvīʾ** who will pour the oil on Dāwid, much later.
+(*Shəmūʾél* / שְׁמוּאֵל). The name probably means “name of **ʾÉl**”, name of God. It is also the name of the **nāvīʾ** who will pour the oil on [[Dawid|Dāwid]], much later.
 
 ## For the tribe of Shimʿōn
 
-Shəmūʾél is the second of the ten men given the task of dividing Kənaʿan, on behalf of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Numbers* 34:20). His tribe is then the smallest: twenty-two thousand two hundred men (*Numbers* 26:14).
+Shəmūʾél is the second of the ten men given the task of dividing [[Kenaʿan|Kənaʿan]], on behalf of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Numbers* 34:20). His tribe is then the smallest: twenty-two thousand two hundred men (*Numbers* 26:14).
 
-Its share will be unusual. Shimʿōn does not receive a separate territory, but towns taken from the middle of Yəhūdāh, which had too much land for itself alone (*Joshua* 19:9).
+Its share will be unusual. [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] does not receive a separate territory, but towns taken from the middle of [[Yehudah|Yəhūdāh]], which had too much land for itself alone (*Joshua* 19:9).
 
 ## See also
 

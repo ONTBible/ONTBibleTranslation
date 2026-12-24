@@ -8,15 +8,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) significa «**ʾÉl** ha oído».
 
 ## De la descendencia real
 
-Solo se lo nombra para presentar a su nieto, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], el hombre que mata al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] en Mitspāh. De ordinario, basta el nombre del padre. Aquí, el texto añade el de ʾĔlīshāmāʿ, y luego: «*de la descendencia real*» (*2 Reyes* 25:25).
+Solo se lo nombra para presentar a su nieto, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], el hombre que mata al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] en [[Mitspah|Mitspāh]]. De ordinario, basta el nombre del padre. Aquí, el texto añade el de ʾĔlīshāmāʿ, y luego: «*de la descendencia real*» (*2 Reyes* 25:25).
 
-El asesino era, pues, de la sangre de los reyes de Yəhūdāh. Un hijo de Dāwid se llamaba también ʾĔlīshāmāʿ, y un escriba del rey Yəhōyāqīm llevaba este nombre. El texto no une a este ni con uno ni con otro.
+El asesino era, pues, de la sangre de los reyes de [[Yehudah|Yəhūdāh]]. Un hijo de [[Dawid|Dāwid]] se llamaba también [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ]], y un escriba del rey [[Yehoyaqim|Yəhōyāqīm]] llevaba este nombre. El texto no une a este ni con uno ni con otro.
 
 ## Ver también
 

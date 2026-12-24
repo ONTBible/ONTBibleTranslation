@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Shimshōn* / שִׁמְשׁוֹן) — built on *shèmèsh* (*shèmèsh* / שֶׁמֶשׁ), ==the sun==, with an ending that can make a diminutive or an adjective: ==little sun==, or ==the one of the sun==. The land of his birth bears the same word. Tsořʿāh, his village, looks out over the valley of Sōřéq, and Béth-Shèmèsh — ==the house of the sun== — stands on the other side. The text does not explain the **shém**, and connects it to nothing. A similar name, *Shamshānu*, is read on tablets from Babylonia: so it was a name that people bore.
+(*Shimshōn* / שִׁמְשׁוֹן) — built on *shèmèsh* (*shèmèsh* / שֶׁמֶשׁ), ==the sun==, with an ending that can make a diminutive or an adjective: ==little sun==, or ==the one of the sun==. The land of his birth bears the same word. [[Tsorʿah|Tsořʿāh]], his village, looks out over the valley of [[Soreq|Sořéq]], and [[Bet-Shemesh|Béth-Shèmèsh]] — ==the house of the sun== — stands on the other side. The text does not explain the **shém**, and connects it to nothing. A similar name, *Shamshānu*, is read on tablets from Babylonia: so it was a name that people bore.
 
 ## What the text does with it
 
 He is announced before he is conceived. A **malʾākh** of **YHWH** comes to the **ʾishshāh** of [[Mānōaḥ]], who was bearing no children, and tells her that the child will be a *nāzīř* of **ʾĔlohīm** ==from the womb==: set apart, and no razor will come upon his head. Then a strange sentence: he ==will begin== to deliver [[Yisřāʾél]] from the hand of the [[Pelishtim|Pəlishtīm]]. Begin, not finish.
 
-The **řūaḥ** of **YHWH** begins to push him between Tsořʿāh and ʾÈshtāʾol. Later it ==rushes upon him== — the verb is *tsālaḥ*, what springs forward and passes, the one that *Amos* 5:6 uses for a fire —, and a lion is torn apart in his hands like a kid. The strength is never said to be his: ==it comes upon him==.
+The **řūaḥ** of **YHWH** begins to push him between [[Tsorʿah|Tsořʿāh]] and [[ʾEshtaʾol|ʾÈshtāʾol]]. Later it ==rushes upon him== — the verb is *tsālaḥ*, what springs forward and passes, the one that *Amos* 5:6 uses for a fire —, and a lion is torn apart in his hands like a kid. The strength is never said to be his: ==it comes upon him==.
 
 The rest is a series of deeds done alone. A riddle about honey found in a carcass, three hundred foxes let loose in the grain with torches, a donkey's jawbone, the gates of [[ʿAzzāh]] torn off and carried on his shoulders, to the top of the mountain that faces [[Ḥevron|Ḥèvřōn]] (*Judges* 16:3). He judges [[Yisřāʾél]] for twenty years, and he never leads anyone.
 
@@ -26,7 +26,7 @@ The rest is a series of deeds done alone. A riddle about honey found in a carcas
 
 They put out his eyes. The man who carries the sun in his **shém** turns the millstone, without eyes, in a prison in [[ʿAzzāh]]. The text does not make this connection itself.
 
-His hair grows back. In the house of Dagon, between two columns, he calls on **ʾĂdonāy YHWH**: *remember me*. And his last word carries **nèfèsh** — *tāmōth nafshī ʿim-Pəlishtīm* (*tāmōth nafshī ʿim-Pəlishtīm* / תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים), ==let my **nèfèsh** die with the [[Pelishtim|Pəlishtīm]]==. The text counts: he put to death more by his death than by his life (*Judges* 16:30).
+His hair grows back. In the house of [[Dagon]], between two columns, he calls on **ʾĂdonāy YHWH**: *remember me*. And his last word carries **nèfèsh** — *tāmōth nafshī ʿim-[[Pelishtim|Pəlishtīm]]* (*tāmōth nafshī ʿim-Pəlishtīm* / תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים), ==let my **nèfèsh** die with the [[Pelishtim|Pəlishtīm]]==. The text counts: he put to death more by his death than by his life (*Judges* 16:30).
 
 ## See also
 

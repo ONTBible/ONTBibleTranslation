@@ -7,13 +7,13 @@
 - *be*: una *e* brevísima, casi comida.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Bənīnū* / בְּנִינוּ) significa quizá «nuestro hijo». *Bén*, en hebreo, es «hijo».
 
 ## El último hombre de Léwī
 
-Diecisiete Ləwiyyim se comprometen por escrito con el pueblo de Yəřūshālayim. Bənīnū es el decimoséptimo (*Nehemías* 10:14 (10:13)). Justo después de él empieza la lista de los jefes del pueblo.
+Diecisiete [[Lewi|Ləwiyyim]] se comprometen por escrito con el pueblo de [[Yerushalayim|Yəřūshālayim]]. Bənīnū es el decimoséptimo (*Nehemías* 10:14 (10:13)). Justo después de él empieza la lista de los jefes del pueblo.
 
 En su versículo, los tres nombres son cortos y se siguen sin explicación: [[Hodiyyah-Lewi-nomme-avec-Beninu|Hōdiyyāh]], [[Bani-second-du-nom-sur-les-marches|Bānī]], Bənīnū. Nadie más lleva el suyo en la Biblia.
 

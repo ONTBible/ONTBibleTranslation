@@ -8,19 +8,19 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Hērōdēs* / Ἡρώδης). Es un nombre griego. Se oye en él *hērōs*, el héroe. Varios jefes de la misma familia lo llevan, entre ellos [[Herodes-melekh-quand-naît-Yeshuaʿ|el]] que reina cuando nace Yéshūaʿ.
+(*Hērōdēs* / Ἡρώδης). Es un nombre griego. Se oye en él *hērōs*, el héroe. Varios jefes de la misma familia lo llevan, entre ellos [[Herodes-melekh-quand-naît-Yeshuaʿ|el]] que reina cuando nace [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Una cárcel bien guardada
 
-Hērōdēs es **mèlèkh**, rey. La emprende contra el **qāhāl** de Yəřūshālayim, la asamblea de los discípulos. Hace matar a espada a Yaʿăqov, el hermano de Yōḥānān. Ve que eso gusta. Así que hace detener también a [[Kefaʾ|Kéfāʾ]], durante la fiesta de los panes sin levadura (*Hechos de los Apóstoles* 12:1-3).
+Hērōdēs es **mèlèkh**, rey. La emprende contra el **qāhāl** de [[Yerushalayim|Yəřūshālayim]], la asamblea de los discípulos. Hace matar a espada a [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], el hermano de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Ve que eso gusta. Así que hace detener también a [[Kefaʾ|Kéfāʾ]], durante la fiesta de los panes sin levadura (*Hechos de los Apóstoles* 12:1-3).
 
-Dieciséis soldados se relevan para vigilarlo. De noche, Kéfāʾ duerme entre dos de ellos, atado con dos cadenas. Un **malʾākh** del Señor, un enviado, lo despierta y lo hace salir. Por la mañana, Hērōdēs lo hace buscar por todas partes. Interroga a los guardias y ordena que se los lleven, probablemente a la muerte (*Hechos de los Apóstoles* 12:19).
+Dieciséis soldados se relevan para vigilarlo. De noche, [[Kefaʾ|Kéfāʾ]] duerme entre dos de ellos, atado con dos cadenas. Un **malʾākh** del Señor, un enviado, lo despierta y lo hace salir. Por la mañana, Hērōdēs lo hace buscar por todas partes. Interroga a los guardias y ordena que se los lleven, probablemente a la muerte (*Hechos de los Apóstoles* 12:19).
 
 ## «La voz de un dios»
 
-Baja después a Kaisareia. Está enojado con las ciudades de Tsoř y de Tsīdon. Ellas necesitan los alimentos que vienen de su país y acuden a pedir la paz.
+Baja después a [[Kaisareia-au-bord-de-la-mer|Kaisareia]]. Está enojado con las ciudades de [[Tsor|Tsoř]] y de [[Tsidon|Tsīdon]]. Ellas necesitan los alimentos que vienen de su país y acuden a pedir la paz.
 
 El día fijado, se pone su ropa de rey, se sienta y les habla. El pueblo grita: «*¡Es la voz de un dios, no de un hombre!*» (*Hechos de los Apóstoles* 12:22). ==No da la **kāvōd**, el honor, a **ʾĔlohīm**.== Al instante, el **malʾākh** del Señor lo golpea. Muere comido por los gusanos (*Hechos de los Apóstoles* 12:23).
 

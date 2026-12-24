@@ -8,7 +8,7 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de **YHWH**». Yāh, al final, es una forma corta de **YHWH**.
 
@@ -18,7 +18,7 @@ Maʿăséyāh es el trigésimo octavo de los jefes del pueblo, después de [[Ḥ
 
 Promete, como todos, llevar al templo lo mejor de su masa, frutos, vino nuevo y aceite (*Nehemías* 10:38 (10:37)). Se guardarán en unas salas reservadas para eso.
 
-Varios Maʿăséyāh viven entonces en Yəřūshālayim. [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Uno]] estaba a la derecha de ʿÈzřāʾ durante la lectura. Nada dice que sea este jefe.
+Varios Maʿăséyāh viven entonces en [[Yerushalayim|Yəřūshālayim]]. [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Uno]] estaba a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] durante la lectura. Nada dice que sea este jefe.
 
 ## El mismo nombre
 

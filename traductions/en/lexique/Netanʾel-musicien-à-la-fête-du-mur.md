@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”. **ʾÉl** is a name of God.
 
 ## A brother in name
 
-Nəthanʾél plays an instrument in the first procession of the celebration (*Nehemiah* 12:36). He is a “brother” of [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], the trumpet player, and this Zəkhařyāh is the son of [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]. Now Yōnāthān means “**YHWH** has given”. If Nəthanʾél is his son, father and child bear almost the same name, with the same verb, to give. One names **YHWH**, the other **ʾÉl**.
+Nəthanʾél plays an instrument in the first procession of the celebration (*Nehemiah* 12:36). He is a “brother” of [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], the trumpet player, and this [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]] is the son of [[Yonatan-fils-de-Shemaʿyah|Yōnāthān]]. Now Yōnāthān means “**YHWH** has given”. If Nəthanʾél is his son, father and child bear almost the same name, with the same verb, to give. One names **YHWH**, the other **ʾÉl**.
 
 ## See also
 

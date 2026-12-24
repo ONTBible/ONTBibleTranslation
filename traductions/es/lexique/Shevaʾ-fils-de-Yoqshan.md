@@ -9,7 +9,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəvāʾ* / שְׁבָא). No se sabe qué significa este nombre. Es también el de un pueblo de Arabia.
 
@@ -17,7 +17,7 @@
 
 Tres hombres se llaman Shəvāʾ en el *Génesis*. Este es el único que desciende de [[ʾAvraham|ʾAvřāhām]]: es el hijo de [[Yoqshan|Yoqshān]], y por tanto su nieto (*Génesis* 25:3).
 
-Tiene un hermano, [[Dedan-fils-de-Yoqshan|Dədān]]. La lista da hijos a Dədān, y ninguno a Shəvāʾ. *1 Crónicas* 1:32 repite sus dos nombres, y luego pasa a la familia de Midyān.
+Tiene un hermano, [[Dedan-fils-de-Yoqshan|Dədān]]. La lista da hijos a [[Dedan-fils-de-Yoqshan|Dədān]], y ninguno a Shəvāʾ. *1 Crónicas* 1:32 repite sus dos nombres, y luego pasa a la familia de [[Midyan|Midyān]].
 
 ## Ver también
 

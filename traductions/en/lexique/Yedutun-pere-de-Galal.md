@@ -9,15 +9,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *oo*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yədūthūn* / יְדוּתוּן). We do not know what this name means.
 
 ## A musician's name
 
-A line of Ləwiyyim in Yəřūshālayim goes back to him, through his son [[Galal-fils-de-Yedutun|Gālāl]] (*1 Chronicles* 9:16 and *Nehemiah* 11:17). There is nothing else about him in these two verses.
+A line of [[Lewi|Ləwiyyim]] in [[Yerushalayim|Yəřūshālayim]] goes back to him, through his son [[Galal-fils-de-Yedutun|Gālāl]] (*1 Chronicles* 9:16 and *Nehemiah* 11:17). There is nothing else about him in these two verses.
 
-In Dāwid's time, a [[Yedutun|Yədūthūn]] played and sang before **YHWH** (*1 Chronicles* 16:41). His name can also be read at the head of a few psalms. Gālāl's father is perhaps this musician, placed there as the ancestor of the family. He may also be a descendant with the same name.
+In [[Dawid|Dāwid]]'s time, a [[Yedutun|Yədūthūn]] played and sang before **YHWH** (*1 Chronicles* 16:41). His name can also be read at the head of a few psalms. [[Galal-fils-de-Yedutun|Gālāl]]'s father is perhaps this musician, placed there as the ancestor of the family. He may also be a descendant with the same name.
 
 ## See also
 

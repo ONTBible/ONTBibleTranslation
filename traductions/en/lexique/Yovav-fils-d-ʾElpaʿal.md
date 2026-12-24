@@ -6,13 +6,13 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yōvāv* / יוֹבָב). We do not know what this name means.
 
 ## The uncle's name
 
-[[ʾElpaʿal|ʾÈlpaʿal]] had a half brother called [[Yovav-fils-de-Shaḥarayim|Yōvāv]], born in the country of Mōʾāv (*1 Chronicles* 8:9). One of his own sons bears the same name. He is named last, just before the words “*sons of ʾÈlpaʿal*” (*1 Chronicles* 8:18). The text does not say whether the child was called this because of his uncle. Both are counted in the tribe of Binyāmin.
+[[ʾElpaʿal|ʾÈlpaʿal]] had a half brother called [[Yovav-fils-de-Shaḥarayim|Yōvāv]], born in the country of [[Moʾav|Mōʾāv]] (*1 Chronicles* 8:9). One of his own sons bears the same name. He is named last, just before the words “*sons of [[ʾElpaʿal|ʾÈlpaʿal]]*” (*1 Chronicles* 8:18). The text does not say whether the child was called this because of his uncle. Both are counted in the tribe of [[Binyamin|Binyāmin]].
 
 ## See also
 

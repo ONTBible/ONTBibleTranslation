@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Ḥénādād* / חֵנָדָד) means “favor of Hădad”. Hădad is the storm god among some neighboring peoples.
 
 ## A foreign name among the Ləwiyyim
 
-The son of Ḥénādād, [[Bawway]], repairs the wall with those the text calls “*their brothers*”, following the Ləwiyyim (*Nehemiah* 3:18). Now there is a [[Ḥenadad-dont-les-fils-dirigent-le-chantier|family of Ḥénādād]] among the Ləwiyyim. It was already overseeing the workers when the Temple was rebuilt (*Ezra* 3:9). So this Ḥénādād is perhaps the ancestor of the family, and his son one of his descendants.
+The son of Ḥénādād, [[Bawway]], repairs the wall with those the text calls “*their brothers*”, following the [[Lewi|Ləwiyyim]] (*Nehemiah* 3:18). Now there is a [[Ḥenadad-dont-les-fils-dirigent-le-chantier|family of Ḥénādād]] among the [[Lewi|Ləwiyyim]]. It was already overseeing the workers when the Temple was rebuilt (*Ezra* 3:9). So this Ḥénādād is perhaps the ancestor of the family, and his son one of his descendants.
 
 ## See also
 

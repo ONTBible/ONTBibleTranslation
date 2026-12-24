@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzazyāhū* / עֲזַזְיָהוּ) means “**YHWH** is strong”.
 
 ## From the tribe of ʾÈfřayim
 
-[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] is one of the great tribes of the land. Its leader, under Dāwid, is [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], “*son of ʿĂzazyāhū*” (*1 Chronicles* 27:20). The father appears only there. In the same period, another [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] plays the lyre before the sacred ark of **YHWH**, on the day when Dāwid brings it up to Yəřūshālayim (*1 Chronicles* 15:21).
+[[ʾEfrayim|ʾÈfřayim]] is one of the great tribes of the land. Its leader, under [[Dawid|Dāwid]], is [[Hosheaʿ-fils-de-ʿAzazyahu|Hōshéaʿ]], “*son of ʿĂzazyāhū*” (*1 Chronicles* 27:20). The father appears only there. In the same period, another [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] plays the lyre before the sacred ark of **YHWH**, on the day when [[Dawid|Dāwid]] brings it up to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:21).
 
 ## See also
 

@@ -9,21 +9,21 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). We do not know what this name means.
 
 ## He asks the question
 
-The army of Bāvèl is attacking Yəřūshālayim. The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends two men to [[Yirmeyahu|Yiřməyāhū]]: Pashḥūř, and the **kohén** Tsəfanyāh. Perhaps **YHWH** will work a wonder, as in the old days, and the enemy will leave (*Jeremiah* 21:2).
+The army of [[Bavel|Bāvèl]] is attacking [[Yerushalayim|Yəřūshālayim]]. The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends two men to [[Yirmeyahu|Yiřməyāhū]]: Pashḥūř, and the **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]. Perhaps **YHWH** will work a wonder, as in the old days, and the enemy will leave (*Jeremiah* 21:2).
 
-The answer is hard: **YHWH** himself will fight against the city. Whoever stays in it will die. Whoever goes out and surrenders to the Kasdīm, the people of Bāvèl, will have his life spared.
+The answer is hard: **YHWH** himself will fight against the city. Whoever stays in it will die. Whoever goes out and surrenders to the [[Kasdim|Kasdīm]], the people of [[Bavel|Bāvèl]], will have his life spared.
 
 ## He asks for death
 
-Later, Pashḥūř hears Yiřməyāhū say the same thing again to all the people. With three others, he goes to find the **mèlèkh**: “*Let this man be put to death*” (*Jeremiah* 38:4). According to them, he is making the soldiers who are left drop their arms in despair.
+Later, Pashḥūř hears [[Yirmeyahu|Yiřməyāhū]] say the same thing again to all the people. With three others, he goes to find the **mèlèkh**: “*Let this man be put to death*” (*Jeremiah* 38:4). According to them, he is making the soldiers who are left drop their arms in despair.
 
-Tsidqiyyāhū gives in. They lower Yiřməyāhū with ropes into a cistern full of mud. The one who had come to ask for a word from **YHWH** now wants to silence the one who carries it.
+[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] gives in. They lower [[Yirmeyahu|Yiřməyāhū]] with ropes into a cistern full of mud. The one who had come to ask for a word from **YHWH** now wants to silence the one who carries it.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה) significa «**YHWH** ha ayudado».
 
 ## Regalos y ciudades
 
-El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] tiene siete hijos. El primogénito, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], recibe el reino. Los otros seis reciben plata, oro, objetos preciosos y ciudades fortificadas en Yəhūdāh. ʿĂzařyāh es el primer nombrado de los seis (*2 Crónicas* 21:2-3).
+El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] tiene siete hijos. El primogénito, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], recibe el reino. Los otros seis reciben plata, oro, objetos preciosos y ciudades fortificadas en [[Yehudah|Yəhūdāh]]. ʿĂzařyāh es el primer nombrado de los seis (*2 Crónicas* 21:2-3).
 
-Su padre muere. ==En cuanto Yəhōřām está bien asentado, mata a todos sus hermanos a espada== (*2 Crónicas* 21:4). El texto no dice por qué. No se tiene ningún otro detalle sobre la muerte de ʿĂzařyāh.
+Su padre muere. ==En cuanto [[Yoram-fils-de-Yehoshafat|Yəhōřām]] está bien asentado, mata a todos sus hermanos a espada== (*2 Crónicas* 21:4). El texto no dice por qué. No se tiene ningún otro detalle sobre la muerte de ʿĂzařyāh.
 
 ## Ver también
 

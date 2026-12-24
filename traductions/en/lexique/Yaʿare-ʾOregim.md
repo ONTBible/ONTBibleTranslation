@@ -11,13 +11,13 @@
 - *g*: always hard, as in “garden”.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yaʿăřé ʾOřəgīm* / יַעֲרֵי אֹרְגִים). The second word, *ʾořəgīm*, means “weavers”. The meaning of the first is not certain.
 
 ## The father of a victor
 
-He is known through his son [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]], from Béth Lèḥèm, who struck down a giant from Gath (*2 Samuel* 21:19).
+He is known through his son [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]], from [[Beit-Leḥem|Béth Lèḥèm]], who struck down a giant from [[Gat|Gath]] (*2 Samuel* 21:19).
 
 The word “weavers” comes back at the end of the same verse: the shaft of the spear was “*like a weavers' roller*”. The other book that tells of this fight gives the father a shorter name, without this word (*1 Chronicles* 20:5). A copyist may have written it twice by mistake.
 

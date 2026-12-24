@@ -8,7 +8,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Maḥăzīʾōth* / מַחֲזִיאוֹת) means “visions”.
 

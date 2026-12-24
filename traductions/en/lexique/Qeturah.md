@@ -10,13 +10,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Qətūřāh* / קְטוּרָה). We do not know what this name means.
 
 ## Another wife for ʾAvřāhām
 
-Sāřāh has died, and [[Yitsḥaq|Yitsḥāq]] has married. The story then says: “*ʾAvřāhām took another **ʾishshāh**, and her **shém** was Qətūřāh*” (*Genesis* 25:1). We learn neither where she comes from nor who her father is.
+[[Sarah|Sāřāh]] has died, and [[Yitsḥaq|Yitsḥāq]] has married. The story then says: “[[ʾAvraham|ʾAvřāhām]] *took another **ʾishshāh**, and her **shém** was Qətūřāh*” (*Genesis* 25:1). We learn neither where she comes from nor who her father is.
 
 She gives six sons to [[ʾAvraham|ʾAvřāhām]]. One of them is [[Midyan|Midyān]], whose name will also be that of a people.
 
@@ -24,7 +24,7 @@ She gives six sons to [[ʾAvraham|ʾAvřāhām]]. One of them is [[Midyan|Midyā
 
 ## Gifts and a departure
 
-Before he dies, ʾAvřāhām gives all he has to Yitsḥāq. To the “*sons of the concubines*”, he gives presents. Then he sends them far away from Yitsḥāq, toward the land of the east (*Genesis* 25:6).
+Before he dies, [[ʾAvraham|ʾAvřāhām]] gives all he has to [[Yitsḥaq|Yitsḥāq]]. To the “*sons of the concubines*”, he gives presents. Then he sends them far away from [[Yitsḥaq|Yitsḥāq]], toward the land of the east (*Genesis* 25:6).
 
 The verse mentions no name. The sons of Qətūřāh are probably among them, since we have just read the list of them. The Bible does not say what became of their mother.
 

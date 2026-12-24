@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Méshāʾ* / מֵשָׁא). ==Es un lugar, y no se sabe dónde está.== El texto no explica su nombre, y solo lo menciona una vez.
 
@@ -22,7 +22,7 @@ La palabra para morada es *mōshāv* (מוֹשָׁב), ==el lugar donde uno se s
 El otro límite, [[Sefar|Səfāř]], es quizá Zafar, en el mediodía de Arabia. Méshāʾ estaría entonces más bien ==del lado del septentrión==. Se han propuesto dos soluciones:
 
 - *Mesene*, en la desembocadura del Éufrates y del Tigris;
-- *Massāʾ*, una tribu del desierto, salida de Yishmāʿéʾl (*Génesis* 25:14). Las consonantes son las mismas, solo se cambian las vocales.
+- [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]], una tribu del desierto, salida de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:14). Las consonantes son las mismas, solo se cambian las vocales.
 
 Ninguna está probada. ==Conocemos la frase, y hemos perdido los dos extremos de la línea.==
 

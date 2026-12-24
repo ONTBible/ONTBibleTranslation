@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Yəřīḥō* / יְרִיחוֹ) — ==no se sabe de dónde viene el nombre==. Dos pistas dividen a los estudiosos.
 
@@ -29,15 +29,15 @@ Donde hay una fuente, vienen hombres a vivir. En Tell es-Sultan, el montículo d
 
 El pueblo llega del oriente, y el [[Yařdén]] se cruza por unos vados. Enfrente está Yəřīḥō, con sus muros y su puerta, que se cierra por la noche.
 
-Yəhōshuaʿ envía allí a dos hombres en secreto (*Josué* 2:1). Después, durante siete días, no se combate: ==se dan vueltas alrededor de la ciudad==. Al sonido del cuerno, el pueblo grita, y la muralla cae (6:20).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] envía allí a dos hombres en secreto (*Josué* 2:1). Después, durante siete días, no se combate: ==se dan vueltas alrededor de la ciudad==. Al sonido del cuerno, el pueblo grita, y la muralla cae (6:20).
 
 Nadie debe quedarse con nada. La plata y el oro van al tesoro de **YHWH**, el resto se quema (6:24). Aun así, un hombre toma algo y lo esconde. ==Es ante la ciudad siguiente, [[ʿAi|ʿĀy]], donde todo el pueblo lo pagará== (7:1-5).
 
 ## Un agua que se cura
 
-Yəhōshuaʿ había maldecido a quien la reconstruyera. Siglos más tarde, un hombre la reconstruye, y eso le cuesta dos hijos (*Josué* 6:26; *1 Reyes* 16:34).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había maldecido a quien la reconstruyera. Siglos más tarde, un hombre la reconstruye, y eso le cuesta dos hijos (*Josué* 6:26; *1 Reyes* 16:34).
 
-Luego pasa por allí ʾĔlīshāʿ. El lugar es bueno, le dicen los habitantes, pero el agua es mala. Él echa sal en la fuente, y dice en nombre de **YHWH**: «*he curado estas aguas*» (*2 Reyes* 2:19-22).
+Luego pasa por allí [[ʾElishaʿ|ʾĔlīshāʿ]]. El lugar es bueno, le dicen los habitantes, pero el agua es mala. Él echa sal en la fuente, y dice en nombre de **YHWH**: «*he curado estas aguas*» (*2 Reyes* 2:19-22).
 
 ==La primera ciudad caída termina con una fuente curada.==
 

@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Shīzāʾ* / שִׁיזָא). We do not know what this name means.
 
 ## The father of the leader of the Řəʾūvénī
 
-Shīzāʾ belongs to the tribe of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], which lives east of the Yařdén. Řəʾūvén was the eldest son of Yaʿăqov.
+Shīzāʾ belongs to the tribe of [[Reʾuven|Řəʾūvén]], which lives east of the [[Yarden|Yařdén]]. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] was the eldest son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-We know Shīzāʾ through his son [[ʿAdinaʾ|ʿĂdīnāʾ]], who came to fight beside Dāwid with thirty men (*1 Chronicles* 11:42). The name is found nowhere else in the Bible, and no one has been able to explain it. It ends with the letter alef, like his son's.
+We know Shīzāʾ through his son [[ʿAdinaʾ|ʿĂdīnāʾ]], who came to fight beside [[Dawid|Dāwid]] with thirty men (*1 Chronicles* 11:42). The name is found nowhere else in the Bible, and no one has been able to explain it. It ends with the letter alef, like his son's.
 
 ## See also
 

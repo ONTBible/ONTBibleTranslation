@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## He stops his own soldiers
 
-ʿĂzařyāhū is a leader of the tribe of ʾÈfřayim. His side has just won the war against Yəhūdāh. The army wants to bring its prisoners into Shoməřōn to make slaves of them. The **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] has just said that this is a wrong. ʿĂzařyāhū is the first named of the four men who then stand up in front of the victors (*2 Chronicles* 28:12). They say: “*It is great, our wrong*” (*2 Chronicles* 28:13). The captives will be given back.
+ʿĂzařyāhū is a leader of the tribe of [[ʾEfrayim|ʾÈfřayim]]. His side has just won the war against [[Yehudah|Yəhūdāh]]. The army wants to bring its prisoners into [[Shomron|Shoməřōn]] to make slaves of them. The **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] has just said that this is a wrong. ʿĂzařyāhū is the first named of the four men who then stand up in front of the victors (*2 Chronicles* 28:12). They say: “*It is great, our wrong*” (*2 Chronicles* 28:13). The captives will be given back.
 
 ## See also
 

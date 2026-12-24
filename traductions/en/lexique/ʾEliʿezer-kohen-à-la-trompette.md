@@ -8,9 +8,9 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) means “God is help”. A son of Moshèh also bears this name, and his father explains it: “*the God of my father came to my help*” (*Exodus* 18:4).
+(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) means “God is help”. A son of [[Mosheh|Moshèh]] also bears this name, and his father explains it: “*the God of my father came to my help*” (*Exodus* 18:4).
 
 ## The last trumpet
 

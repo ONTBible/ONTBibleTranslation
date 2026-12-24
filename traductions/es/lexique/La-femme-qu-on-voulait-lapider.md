@@ -8,13 +8,13 @@ El hombre que estaba con ella no está allí. Nadie lo hace notar. Sin embargo, 
 
 ## Una trampa en la que ella es el cebo
 
-«*En la tōřāh, [[Mosheh|Moshèh]] nos ordenó lapidar a esas mujeres. Tú, ¿qué dices?*» (*Juan* 8:5). Lapidar es matar a pedradas. Buscan de qué acusar a Yéshūaʿ. Hablan de ella delante de ella, y no le preguntan nada.
+«*En la tōřāh, [[Mosheh|Moshèh]] nos ordenó lapidar a esas mujeres. Tú, ¿qué dices?*» (*Juan* 8:5). Lapidar es matar a pedradas. Buscan de qué acusar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Hablan de ella delante de ella, y no le preguntan nada.
 
-Yéshūaʿ se agacha y escribe en el suelo con el dedo. El texto no dice qué. Ellos insisten. Él se endereza: «*El que de ustedes nunca haya errado el blanco, que sea el primero en tirarle la piedra*» (*Juan* 8:7). Errar el blanco es obrar torcidamente. Luego se agacha de nuevo y sigue escribiendo.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se agacha y escribe en el suelo con el dedo. El texto no dice qué. Ellos insisten. Él se endereza: «*El que de ustedes nunca haya errado el blanco, que sea el primero en tirarle la piedra*» (*Juan* 8:7). Errar el blanco es obrar torcidamente. Luego se agacha de nuevo y sigue escribiendo.
 
 ## Se van uno por uno
 
-Salen uno tras otro, los más viejos primero. Solo quedan Yéshūaʿ, y la mujer, de pie donde la habían puesto.
+Salen uno tras otro, los más viejos primero. Solo quedan [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y la mujer, de pie donde la habían puesto.
 
 Él se endereza y le habla. Es la primera vez que alguien le dirige la palabra: «*¿Dónde están los que te acusaban? ¿Nadie te ha condenado?*» (*Juan* 8:10). Ella responde: «*Nadie, Señor*». ==En griego son dos palabras, las únicas que pronuncia.==
 

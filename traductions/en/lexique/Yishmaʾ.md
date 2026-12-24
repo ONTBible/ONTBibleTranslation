@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yishmāʾ* / יִשְׁמָא). We do not know exactly what this name means.
 
 ## Around ʿÉtām
 
-Yishmāʾ is named between his brothers [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] and [[Yidbash|Yidbāsh]], with their sister (*1 Chronicles* 4:3). All four are linked to ʿÉtām, a place in Yəhūdāh. It was in the cleft of a rock at ʿÉtām that Shimshōn, the man of immense strength, went to hide from the Pəlishtīm (*Judges* 15:8). It is perhaps the same place. Of Yishmāʾ, we have only the name.
+Yishmāʾ is named between his brothers [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] and [[Yidbash|Yidbāsh]], with their sister (*1 Chronicles* 4:3). All four are linked to [[ʿEtam|ʿÉtām]], a place in [[Yehudah|Yəhūdāh]]. It was in the cleft of a rock at [[ʿEtam|ʿÉtām]] that [[Shimshon|Shimshōn]], the man of immense strength, went to hide from the [[Pelishtim|Pəlishtīm]] (*Judges* 15:8). It is perhaps the same place. Of Yishmāʾ, we have only the name.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Hémām* / הֵימָם). No se sabe qué significa este nombre.
 
 ## Hémām u Hōmām
 
-Hémām es el segundo hijo de [[Lotan|Lōtān]], un jefe de los Ḥořī. A su tía [[Timnaʿ|Timnāʿ]] se la nombra en el mismo versículo que a él (*Génesis* 36:22). Ella entró en la casa de ʿÉsāw, como concubina de su hijo mayor.
+Hémām es el segundo hijo de [[Lotan|Lōtān]], un jefe de los [[Ḥorim|Ḥořī]]. A su tía [[Timnaʿ|Timnāʿ]] se la nombra en el mismo versículo que a él (*Génesis* 36:22). Ella entró en la casa de [[ʿEsaw|ʿÉsāw]], como concubina de su hijo mayor.
 
 *1 Crónicas* 1:39 copia este versículo y escribe Hōmām. Una sola letra ha cambiado, una *yōd* convertida en *wāw*. No se sabe cuál de las dos formas es la primera.
 

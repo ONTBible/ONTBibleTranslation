@@ -6,15 +6,15 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Kleopas* / Κλεόπας). It is probably a short form of a Greek name, *Kleopatros*. In it you hear *kleos*, renown, and *patēr*, father.
 
 ## On the road to Emmaous
 
-Two disciples leave Yəřūshālayim, three days after the death of Yéshūaʿ. They are walking to a village, Emmaous. A man joins them and asks them what they are talking about. They stop, looking gloomy.
+Two disciples leave [[Yerushalayim|Yəřūshālayim]], three days after the death of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. They are walking to a village, [[Emmaous]]. A man joins them and asks them what they are talking about. They stop, looking gloomy.
 
-Kleopas answers: “*Are you the only one staying in Yəřūshālayim who does not know what has happened there these last days?*” (*Luke* 24:18). ==He is speaking to Yéshūaʿ himself, and he does not recognize him.== His eyes open only in the evening, at table, when the stranger breaks the bread (*Luke* 24:30-31). *Luke* does not say who the other walker was.
+Kleopas answers: “*Are you the only one staying in [[Yerushalayim|Yəřūshālayim]] who does not know what has happened there these last days?*” (*Luke* 24:18). ==He is speaking to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] himself, and he does not recognize him.== His eyes open only in the evening, at table, when the stranger breaks the bread (*Luke* 24:30-31). *Luke* does not say who the other walker was.
 
 ## How we know this
 

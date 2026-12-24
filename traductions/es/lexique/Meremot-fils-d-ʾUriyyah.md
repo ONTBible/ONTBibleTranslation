@@ -8,23 +8,23 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Məřémōth* / מְרֵמוֹת): no se sabe qué significa este nombre.
 
 ## El oro en sus manos
 
-ʿÈzřāʾ llega de Bāvèl con una fortuna destinada a la casa de Dios. El cuarto día, la pesan. ==Es a Məřémōth, hijo del **kohén** [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], a quien se entregan la plata, el oro y los objetos== (*Esdras* 8:33). El peso se escribe enseguida.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llega de [[Bavel|Bāvèl]] con una fortuna destinada a la casa de Dios. El cuarto día, la pesan. ==Es a Məřémōth, hijo del **kohén** [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], a quien se entregan la plata, el oro y los objetos== (*Esdras* 8:33). El peso se escribe enseguida.
 
 ## Dos tramos de muralla
 
-Cuando Nəḥèmyāh hace levantar de nuevo los muros de Yəřūshālayim, Məřémōth repara un tramo cerca de la Puerta del Pescado (*Nehemías* 3:4). Luego se encarga de un segundo. Ese bordea la casa del **kohén** [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], desde la puerta hasta el final (*Nehemías* 3:21).
+Cuando [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] hace levantar de nuevo los muros de [[Yerushalayim|Yəřūshālayim]], Məřémōth repara un tramo cerca de la Puerta del Pescado (*Nehemías* 3:4). Luego se encarga de un segundo. Ese bordea la casa del **kohén** [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], desde la puerta hasta el final (*Nehemías* 3:21).
 
 Su abuelo o su antepasado se llama [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]]. Una familia de ese nombre había sido apartada del servicio en la primera vuelta, porque no encontraba la lista de sus antepasados (*Esdras* 2:61-62). ¿Es la misma? El texto no lo dice.
 
 ## En las listas de kohănīm
 
-Un Məřémōth pone su sello en el compromiso del pueblo, entre los **kohănīm** (*Nehemías* 10:6 (10:5)). Otro, o una familia de ese nombre, ya había vuelto con Zəřubbāvèl, mucho antes que ʿÈzřāʾ (*Nehemías* 12:3). Difícilmente puede ser el mismo hombre.
+Un Məřémōth pone su sello en el compromiso del pueblo, entre los **kohănīm** (*Nehemías* 10:6 (10:5)). Otro, o una familia de ese nombre, ya había vuelto con [[Zerubbavel|Zəřubbāvèl]], mucho antes que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemías* 12:3). Difícilmente puede ser el mismo hombre.
 
 ## Ver también
 

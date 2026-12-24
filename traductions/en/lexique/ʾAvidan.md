@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīdān* / אֲבִידָן). The name means “my father is judge”.
 
 ## At the head of Binyāmin
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the youngest son of Yisřāʾél. His tribe is one of the smallest in the camp: 35,400 men. ʾĂvīdān is its leader (*Numbers* 1:11).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the youngest son of [[Yisraʾel|Yisřāʾél]]. His tribe is one of the smallest in the camp: 35,400 men. ʾĂvīdān is its leader (*Numbers* 1:11).
 
-He settles it in the west, with ʾÈfřayim and Mənashshèh (*Numbers* 2:22). These three tribes are from the same branch: Binyāmin and Yōséf, the father of the other two, are the two sons of Řāḥél.
+He settles it in the west, with [[ʾEfrayim|ʾÈfřayim]] and [[Menashsheh|Mənashshèh]] (*Numbers* 2:22). These three tribes are from the same branch: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] and [[Yosef-fils-de-Yaʿaqov|Yōséf]], the father of the other two, are the two sons of [[Raḥel|Řāḥél]].
 
 ## A herd before the altar
 
@@ -24,7 +24,7 @@ On the ninth day, ʾĂvīdān brings his animals (*Numbers* 7:60). A young bull,
 
 That leaves two oxen, five rams, five goats and five lambs, for a shared meal (*Numbers* 7:65). All the leaders give the same number of animals, whether their tribe is large or small.
 
-At the departure from the Sīnay, ʾĂvīdān marches with the troop of the west (*Numbers* 10:24).
+At the departure from the [[Sinai|Sīnay]], ʾĂvīdān marches with the troop of the west (*Numbers* 10:24).
 
 ## See also
 

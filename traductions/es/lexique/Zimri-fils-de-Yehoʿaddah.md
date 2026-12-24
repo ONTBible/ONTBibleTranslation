@@ -7,15 +7,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zimřī* / זִמְרִי). El nombre parece venir de *zāmař*, tocar un instrumento, cantar.
 
 ## El tercer hermano
 
-[[Yehoʿaddah|Yəhōʿaddāh]] tiene tres hijos: [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]], [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] y Zimřī. Es por el último por quien la familia de Shāʾūl continúa en la lista, con su hijo [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] (*1 Crónicas* 8:36 y 9:42).
+[[Yehoʿaddah|Yəhōʿaddāh]] tiene tres hijos: [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]], [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] y Zimřī. Es por el último por quien la familia de [[Shaʾul-fils-de-Qish|Shāʾūl]] continúa en la lista, con su hijo [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] (*1 Crónicas* 8:36 y 9:42).
 
-Un Zimřī más célebre tomó el trono de Yisřāʾél por la fuerza. [[Zimri-melekh-pendant-sept-jours|Ese rey]] reinó solo siete días (*1 Reyes* 16:15). No es de esta familia.
+Un Zimřī más célebre tomó el trono de [[Yisraʾel|Yisřāʾél]] por la fuerza. [[Zimri-melekh-pendant-sept-jours|Ese rey]] reinó solo siete días (*1 Reyes* 16:15). No es de esta familia.
 
 ## Ver también
 

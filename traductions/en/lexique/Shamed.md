@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Shāmèd* / שָׁמֶד). We do not know what this name means.
 
 ## Two towns in the plain
 
-Shāmèd is a son of [[ʾElpaʿal|ʾÈlpaʿal]], of the tribe of Binyāmin. The list stops on him for the space of a sentence: “*it was he who built ʾŌnō, and Lod and its villages*” (*1 Chronicles* 8:12).
+Shāmèd is a son of [[ʾElpaʿal|ʾÈlpaʿal]], of the tribe of [[Binyamin|Binyāmin]]. The list stops on him for the space of a sentence: “*it was he who built [[ʾOno|ʾŌnō]], and [[Lod]] and its villages*” (*1 Chronicles* 8:12).
 
-==These two towns will last.== After the return from Bāvèl, the people of Lod, of Ḥādīd and of ʾŌnō are counted together: there are 721 of them (*Nehemiah* 7:37). It is also in the plain of ʾŌnō that the enemies of Nəḥèmyāh ask him to meet them, in order to do him harm (*Nehemiah* 6:2).
+==These two towns will last.== After the return from [[Bavel|Bāvèl]], the people of [[Lod]], of [[Ḥadid|Ḥādīd]] and of [[ʾOno|ʾŌnō]] are counted together: there are 721 of them (*Nehemiah* 7:37). It is also in the plain of [[ʾOno|ʾŌnō]] that the enemies of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] ask him to meet them, in order to do him harm (*Nehemiah* 6:2).
 
 ## See also
 

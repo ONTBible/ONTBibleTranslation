@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
 
 ## A family where music is made
 
-In this family, playing and singing pass from father to son. The ancestor is [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], whom Dāwid had chosen for the singing. [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], the grandson of Shəmaʿyāh, blows the trumpet on the wall of Yəřūshālayim (*Nehemiah* 12:35). In the same procession, [[Shemaʿyah-musicien-à-la-fête-du-mur|another Shəmaʿyāh]] plays an instrument. If he is the brother of Zəkhařyāh, he bears his grandfather's name (*Nehemiah* 12:36).
+In this family, playing and singing pass from father to son. The ancestor is [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], whom [[Dawid|Dāwid]] had chosen for the singing. [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], the grandson of Shəmaʿyāh, blows the trumpet on the wall of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 12:35). In the same procession, [[Shemaʿyah-musicien-à-la-fête-du-mur|another Shəmaʿyāh]] plays an instrument. If he is the brother of [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], he bears his grandfather's name (*Nehemiah* 12:36).
 
 ## See also
 

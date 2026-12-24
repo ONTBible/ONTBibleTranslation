@@ -6,15 +6,15 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yōvāv* / יוֹבָב). No se sabe qué significa este nombre.
 
 ## El primogénito de Ḥodèsh
 
-A Yōvāv se lo nombra el primero de los siete hijos de [[Ḥodesh|Ḥodèsh]], en los campos de Mōʾāv (*1 Crónicas* 8:9). Es el jefe de una de las familias de Binyāmin.
+A Yōvāv se lo nombra el primero de los siete hijos de [[Ḥodesh|Ḥodèsh]], en los campos de [[Moʾav|Mōʾāv]] (*1 Crónicas* 8:9). Es el jefe de una de las familias de [[Binyamin|Binyāmin]].
 
-Dos reyes llevaron este nombre antes que él: [[Yovav-fils-de-Zeraḥ|uno]] reinaba en ʾĔdōm, el país vecino de Mōʾāv (*Génesis* 36:33), [[Yovav-melekh-de-Madon|el otro]] en Mādōn (*Josué* 11:1). Nueve versículos más adelante, la misma lista nombra además a [[Yovav-fils-d-ʾElpaʿal|un Yōvāv]], hijo de ʾÈlpaʿal. Ese es el sobrino de nuestro hombre.
+Dos reyes llevaron este nombre antes que él: [[Yovav-fils-de-Zeraḥ|uno]] reinaba en [[ʾEdom|ʾĔdōm]], el país vecino de [[Moʾav|Mōʾāv]] (*Génesis* 36:33), [[Yovav-melekh-de-Madon|el otro]] en [[Madon|Mādōn]] (*Josué* 11:1). Nueve versículos más adelante, la misma lista nombra además a [[Yovav-fils-d-ʾElpaʿal|un Yōvāv]], hijo de [[ʾElpaʿal|ʾÈlpaʿal]]. Ese es el sobrino de nuestro hombre.
 
 ## Ver también
 

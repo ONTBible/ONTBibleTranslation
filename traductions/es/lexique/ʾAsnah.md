@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾAsnāh* / אַסְנָה) significa quizá «zarza». Ese sentido no es seguro.
 
 ## Una familia que falta en la copia
 
-Los hijos de ʾAsnāh son servidores del templo, vueltos de Bāvèl con la primera caravana. *Esdras* los nombra justo antes de los hijos de los Məʿūnīm (*Esdras* 2:50). *Nehemías* copia la lista y pasa directamente de Bésay a los Məʿūnīm (*Nehemías* 7:52). A la familia de ʾAsnāh se la conoce, pues, por un solo versículo.
+Los hijos de ʾAsnāh son servidores del templo, vueltos de [[Bavel|Bāvèl]] con la primera caravana. *Esdras* los nombra justo antes de los hijos de los [[Meʿunim|Məʿūnīm]] (*Esdras* 2:50). *Nehemías* copia la lista y pasa directamente de [[Besay|Bésay]] a los [[Meʿunim|Məʿūnīm]] (*Nehemías* 7:52). A la familia de ʾAsnāh se la conoce, pues, por un solo versículo.
 
 ## Cómo lo sabemos
 

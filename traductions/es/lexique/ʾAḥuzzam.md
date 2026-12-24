@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥuzzām* / אֲחֻזָּם). El nombre significa «el que posee», el que tiene una tierra suya.
 
 ## El primer hijo de Naʿăřāh
 
-[[ʾAshḥur|ʾAshḥūř]], el hombre de Təqōaʿ, tenía dos mujeres. ʾĂḥuzzām es el primero de los cuatro hijos que [[Naʿarah|Naʿăřāh]] le da (*1 Crónicas* 4:6). Viene de una familia instalada pronto en el país: su padre había nacido después de la muerte del viejo Ḥètsřōn, un nieto de Yəhūdāh (*1 Crónicas* 2:24). A ʾĂḥuzzām no se lo nombra en ninguna otra parte.
+[[ʾAshḥur|ʾAshḥūř]], el hombre de [[Teqoaʿ|Təqōaʿ]], tenía dos mujeres. ʾĂḥuzzām es el primero de los cuatro hijos que [[Naʿarah|Naʿăřāh]] le da (*1 Crónicas* 4:6). Viene de una familia instalada pronto en el país: su padre había nacido después de la muerte del viejo [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], un nieto de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] (*1 Crónicas* 2:24). A ʾĂḥuzzām no se lo nombra en ninguna otra parte.
 
 ## Ver también
 

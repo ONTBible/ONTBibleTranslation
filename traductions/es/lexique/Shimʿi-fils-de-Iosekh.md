@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי | *Semei* / Σεμεΐ). Bajo la forma griega se encuentra un nombre hebreo hecho con el verbo *shāmaʿ*, oír. El sentido exacto no es seguro.
 
 ## Un nombre que está en todas partes, salvo aquí
 
-Otros dieciséis hombres de la Biblia se llaman Shimʿī. Entre ellos hay hombres del santuario, un guardián de viñas, y el que tiraba piedras a Dāwid insultándolo (*2 Samuel* 16:5-6).
+Otros dieciséis hombres de la Biblia se llaman Shimʿī. Entre ellos hay hombres del santuario, un guardián de viñas, y el que tiraba piedras a [[Dawid|Dāwid]] insultándolo (*2 Samuel* 16:5-6).
 
-Este desciende de Dāwid, según *Lucas*. Su padre es [[Iosekh|Iōsēkh]] y su hijo [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Lucas* 3:26).
+Este desciende de [[Dawid|Dāwid]], según *Lucas*. Su padre es [[Iosekh|Iōsēkh]] y su hijo [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Lucas* 3:26).
 
 ## Ver también
 

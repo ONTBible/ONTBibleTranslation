@@ -9,11 +9,11 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ləhāvīm* / לְהָבִים) es muy probablemente ==un nombre de los libios==. El hebreo los llama de ordinario *Lūvīm*. Entre los dos solo cambia una letra en medio de la palabra: una *h* por un lado, una *w* por el otro. Uno de los dos es quizá una deformación del otro.
 
-Los libios vivían al occidente de Egipto. Es natural, pues, que la tabla los coloque entre los hijos de [[Mitsrayim|Mitsřayim]].
+Los libios vivían al occidente de [[Mitsrayim|Mitsřayim]]. Es natural, pues, que la tabla los coloque entre los hijos de [[Mitsrayim|Mitsřayim]].
 
 ## ¿Llamas?
 
@@ -23,7 +23,7 @@ Un lector hebreo podía, pues, ver el fuego en este nombre. Pero es una coincide
 
 ## Qué es de ellos
 
-Con el nombre de Ləhāvīm no se los vuelve a ver. Con el de *Lūvīm*, sí. *Nahúm* 3:9 los muestra con [[Put|Pūt]], venidos en socorro de Tebas, la gran ciudad de Egipto.
+Con el nombre de Ləhāvīm no se los vuelve a ver. Con el de *Lūvīm*, sí. *Nahúm* 3:9 los muestra con [[Put|Pūt]], venidos en socorro de Tebas, la gran ciudad de [[Mitsrayim|Mitsřayim]].
 
 ## Ver también
 

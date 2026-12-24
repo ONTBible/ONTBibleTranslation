@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yaḥath* / יַחַת). We do not know what this name means.
 
 ## An ancestor of the people of Tsořʿāh
 
-The first chapters of *1 Chronicles* arrange each tribe by families, and often each family by villages. Yaḥath is from the tribe of Yəhūdāh. His father [[ha-Roʾeh|Řəʾāyāh]] is the son of Shōvāl. He himself has two sons, [[ʾAḥumay|ʾĂḥūmay]] and [[Lahad|Lāhad]]. From them come “*the families of the Tsāřəʿāthī*”, the people of Tsořʿāh (*1 Chronicles* 4:2). The other Yaḥaths of the Bible are from the tribe of Léwī.
+The first chapters of *1 Chronicles* arrange each tribe by families, and often each family by villages. Yaḥath is from the tribe of [[Yehudah|Yəhūdāh]]. His father [[ha-Roʾeh|Řəʾāyāh]] is the son of [[Shoval-fils-de-Ḥur|Shōvāl]]. He himself has two sons, [[ʾAḥumay|ʾĂḥūmay]] and [[Lahad|Lāhad]]. From them come “*the families of the [[Tsorʿah|Tsāřəʿāthī]]*”, the people of [[Tsorʿah|Tsořʿāh]] (*1 Chronicles* 4:2). The other Yaḥaths of the Bible are from the tribe of [[Lewi|Léwī]].
 
 ## See also
 
@@ -23,8 +23,9 @@ Children: [[ʾAḥumay|ʾĂḥūmay]] and [[Lahad|Lāhad]].
 
 ## The same name
 
-Three other people bear it.
+Four other people bear it.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancestor of ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, son of Shimʿī]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, son of Shəlomīth]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, overseer of the work on the Temple]]

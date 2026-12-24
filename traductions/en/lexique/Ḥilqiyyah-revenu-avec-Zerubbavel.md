@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥilqiyyāh* / חִלְקִיָּה) means “my share is Yāh”. *Yāh* is a short form of **YHWH**. The share is what comes to someone when something is divided.
 
 ## A name that suits a kohén
 
-The **kohănīm** serve in the sanctuary. When the country had been divided among the tribes, they had not received any land: **YHWH** had told ʾAhăřon that he himself would be his share (*Numbers* 18:20).
+The **kohănīm** serve in the sanctuary. When the country had been divided among the tribes, they had not received any land: **YHWH** had told [[ʾAharon|ʾAhăřon]] that he himself would be his share (*Numbers* 18:20).
 
-Ḥilqiyyāh is one of their leaders at the return from Bāvèl (*Nehemiah* 12:7). In the generation that follows, his family is led by [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh]] (*Nehemiah* 12:21).
+Ḥilqiyyāh is one of their leaders at the return from [[Bavel|Bāvèl]] (*Nehemiah* 12:7). In the generation that follows, his family is led by [[Ḥashavyah-de-la-famille-de-Ḥilqiyyah|Ḥăshavyāh]] (*Nehemiah* 12:21).
 
 ## The same name
 

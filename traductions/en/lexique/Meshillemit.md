@@ -9,7 +9,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshillémīth* / מְשִׁלֵּמִית). We do not know exactly what this name means. It resembles the verb *shillém*, to give back what one owes.
 

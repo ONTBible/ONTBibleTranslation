@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈshtōn* / אֶשְׁתּוֹן). No se sabe qué significa este nombre.
 
@@ -16,7 +16,7 @@
 
 ʾÈshtōn es hijo de [[Meḥir|Məḥīř]] y nieto de [[Keluv-pere-de-Meḥir|Kəlūv]] (*1 Crónicas* 4:11). Tiene tres hijos. Sus nombres, dichos en español, serían «casa de Řāfāʾ», «el cojo» y «súplica».
 
-La lista termina así: «*estos son los hombres de Řékhāh*» (*1 Crónicas* 4:12). A Řékhāh no se le nombra en ningún otro lugar. Era probablemente una aldea de Yəhūdāh. Se sabe, pues, quiénes eran sus primeras familias, pero ya no dónde se encontraba.
+La lista termina así: «*estos son los hombres de [[Rekhah|Řékhāh]]*» (*1 Crónicas* 4:12). A [[Rekhah|Řékhāh]] no se le nombra en ningún otro lugar. Era probablemente una aldea de [[Yehudah|Yəhūdāh]]. Se sabe, pues, quiénes eran sus primeras familias, pero ya no dónde se encontraba.
 
 ## Ver también
 

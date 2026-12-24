@@ -7,9 +7,9 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*Nāḥōř* / נָחוֹר). ==El sentido del nombre es oscuro.== Se oye en él una raíz rara que dice ==el soplo ruidoso de los caballos==: *Jeremías* 8:16 habla del «*naḥřath* de sus caballos», su resoplido, que se oye desde Dān. El vínculo con este hombre no está establecido, y el texto no explica nada.
+(*Nāḥōř* / נָחוֹר). ==El sentido del nombre es oscuro.== Se oye en él una raíz rara que dice ==el soplo ruidoso de los caballos==: *Jeremías* 8:16 habla del «*naḥřath* de sus caballos», su resoplido, que se oye desde [[Dan|Dān]]. El vínculo con este hombre no está establecido, y el texto no explica nada.
 
 ## El abuelo
 

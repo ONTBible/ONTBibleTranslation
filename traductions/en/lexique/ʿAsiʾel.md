@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsīʾél* / עֲשִׂיאֵל). The name means “made by **ʾÉl**”, by God.
 
 ## Three generations before Yéhūʾ
 
-For [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], a leader of Shimʿōn, the list is not content with the father. It goes further back: “*son of [[Yoshivyah|Yōshivyāh]], son of [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], son of ʿĂsīʾél*” (*1 Chronicles* 4:35). ʿĂsīʾél is the great-grandfather, and it is with him that the list stops. This family probably cared about its ancestor. He lived several decades before the leaders set out for the pastures of Gədoř.
+For [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], a leader of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], the list is not content with the father. It goes further back: “*son of [[Yoshivyah|Yōshivyāh]], son of [[Serayah-fils-de-ʿAsiʾel|Səřāyāh]], son of ʿĂsīʾél*” (*1 Chronicles* 4:35). ʿĂsīʾél is the great-grandfather, and it is with him that the list stops. This family probably cared about its ancestor. He lived several decades before the leaders set out for the pastures of [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## See also
 

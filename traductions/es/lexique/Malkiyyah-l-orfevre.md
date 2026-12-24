@@ -7,13 +7,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». Yāh es una forma corta de **YHWH**.
 
 ## En el barrio de los comerciantes
 
-Malkiyyāh trabaja el oro y la plata. Repara la muralla hasta la casa de los siervos del Templo y de los comerciantes, frente a la puerta del Mifqād, y luego hasta la cámara alta de la esquina (*Nehemías* 3:31). Esta gente de oficio tenía sus casas o sus tiendas cerca del Templo, por donde pasaba la gente. El último tramo de la vuelta, entre esa esquina y la Puerta de las Ovejas, lo reparan otros orfebres y unos comerciantes (*Nehemías* 3:32).
+Malkiyyāh trabaja el oro y la plata. Repara la muralla hasta la casa de los siervos del Templo y de los comerciantes, frente a la puerta del [[Mifqad|Mifqād]], y luego hasta la cámara alta de la esquina (*Nehemías* 3:31). Esta gente de oficio tenía sus casas o sus tiendas cerca del Templo, por donde pasaba la gente. El último tramo de la vuelta, entre esa esquina y la Puerta de las Ovejas, lo reparan otros orfebres y unos comerciantes (*Nehemías* 3:32).
 
 ## El mismo nombre
 

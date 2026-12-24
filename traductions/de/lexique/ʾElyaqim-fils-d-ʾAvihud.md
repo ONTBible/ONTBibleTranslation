@@ -1,0 +1,45 @@
+# ʾÈlyāqīm, Sohn von ʾĂvīhūd
+
+## Aussprache
+
+*ʾäl-ja-QIM* — betont wird *QIM*.
+
+- *ʾ*: am Wortanfang hört man es kaum: Die Stimme setzt mit einem klaren Schlag ein.
+- *q*: ein *k* ganz hinten im Mund, am Zäpfchen.
+- *m*: deutlich zu hören, wie im Deutschen: erst *i*, dann *m*.
+
+## Der **Shém**
+
+(*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). Es ist ein hebräischer Name, griechisch geschrieben. Er bedeutet „**ʾÉl** wird aufrichten“: Gott wird wieder auf die Beine stellen.
+
+## Der Enkel von Zəřubbāvèl
+
+Ein einziger Vers trägt drei Generationen: [[Zerubbavel|Zəřubbāvèl]], dann [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], dann ʾÈlyāqīm, der seinerseits [[Azor|Azōr]] zeugt (*Matthäus* 1:13).
+
+Sein Großvater war Statthalter von [[Yehudah|Yəhūdāh]] unter den Königen von Persien. Von ihm selbst kennt man weder das Amt noch die Stadt noch die genaue Zeit. Ein viel bekannterer [[ʾElyaqim|ʾÈlyāqīm]] war zur Zeit des **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] für den Palast zuständig.
+
+## Siehe auch
+
+Das Haus: [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], der Vater.
+
+Der Sohn: [[Azor|Azōr]].
+
+## Derselbe Name
+
+Drei weitere Personen tragen ihn.
+
+- [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm, Sohn von Meleas]]
+- [[ʾElyaqim|ʾÈlyāqīm, Sohn von Ḥilqiyyāhū]]
+- [[ʾElyaqim-joueur-de-trompette-à-la-fête|ʾÈlyāqīm, Trompeter beim Fest]]
+
+## Woher wir das wissen
+
+- ==Der griechische Text== des Neuen Testaments, in [der Ausgabe der Society of Biblical Literature](https://www.sblgnt.com/).
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, griechisches Wörterbuch, Nummer 1662.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · אֶלְיָקִים
+
+Das Neue Testament ist auf Griechisch und schreibt diesen Namen nur so: Ἐλιακείμ. Das Hebräische, das hier steht, ist der Name, der dahintersteht.

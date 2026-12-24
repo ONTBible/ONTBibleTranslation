@@ -8,23 +8,23 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Mənaḥém* / מְנַחֵם) — el participio de **nāḥam**, en la forma intensiva, el *piel*: ==el que consuela==. El verbo tiene dos vertientes: quedar conmovido en lo más hondo de sí, y cambiar desde ahí. *Mənaḥém* es ==el que hace pasar a otro por ese camino==. Es el verbo que emplea el padre de [[Noaḥ]] al nombrar a su hijo: «*este nos consolará*» (*Génesis* 5:29). Y es el verbo de *Isaías* 40:1, *naḥămū, naḥămū ʿammī*.
 
 ## El rey de Shoməřōn
 
-Es rey de [[Yisřāʾél]], en el tiempo en que el reino del septentrión se deshace. Mənaḥém, hijo de Gādī, sube de Tiřtsāh, hiere en [[Shomron|Shoməřōn]] a Shallum, que solo ha reinado un mes, y toma su lugar (*2 Reyes* 15:14). Una ciudad, Tifsaḥ, no le abre sus puertas: la golpea, ==y abre el vientre de sus mujeres embarazadas== (15:16). Reina diez años, y hace el **řaʿ**; el texto dice que no se aparta de las faltas de [[Yarovʿam|Yāřovʿām]], ==todos sus días== (15:18).
+Es rey de [[Yisřāʾél]], en el tiempo en que el reino del septentrión se deshace. Mənaḥém, hijo de [[Gadi|Gādī]], sube de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], hiere en [[Shomron|Shoməřōn]] a [[Shallum-fils-de-Yavesh|Shallum]], que solo ha reinado un mes, y toma su lugar (*2 Reyes* 15:14). Una ciudad, [[Tifsaḥ]], no le abre sus puertas: la golpea, ==y abre el vientre de sus mujeres embarazadas== (15:16). Reina diez años, y hace el **řaʿ**; el texto dice que no se aparta de las faltas de [[Yarovʿam|Yāřovʿām]], ==todos sus días== (15:18).
 
-Pūl, rey de [[ʾAssur|ʾAshshūř]], entra en el país. Mənaḥém le da mil talentos de plata, ==para que su mano lo ayude a sostener la **mamlākhāh**==, y los cobra a los notables de Yisřāʾél, cincuenta siclos por cabeza (15:19-20). Pūl es el otro nombre de Tiglatpileser III, que reina de 745 a 727. Sus anales nombran también a ==*Menihimmu* de *Samerina*== entre los reyes que pagan tributo. No se sabe si se trata del mismo pago.
+[[Tiglat-Pilʾeser|Pūl]], rey de [[ʾAssur|ʾAshshūř]], entra en el país. Mənaḥém le da mil talentos de plata, ==para que su mano lo ayude a sostener la **mamlākhāh**==, y los cobra a los notables de [[Yisraʾel|Yisřāʾél]], cincuenta siclos por cabeza (15:19-20). [[Tiglat-Pilʾeser|Pūl]] es el otro nombre de Tiglatpileser III, que reina de 745 a 727. Sus anales nombran también a ==*Menihimmu* de *Samerina*== entre los reyes que pagan tributo. No se sabe si se trata del mismo pago.
 
 El nombre dice ==el que consuela==. El relato no dice nada que consuele, y no comenta el contraste.
 
 ## Ver también
 
-En Shoməřōn: [[Shomron|Shoməřōn]], y el imperio que lo hace pagar, [[ʾAssur|ʾAshshūř]]. La raíz de su nombre: **nāḥam**, y [[Noaḥ]].
+En [[Shomron|Shoməřōn]]: [[Shomron|Shoməřōn]], y el imperio que lo hace pagar, [[ʾAssur|ʾAshshūř]]. La raíz de su nombre: **nāḥam**, y [[Noaḥ]].
 
-El mismo **shém**, llevado por otro, ocho siglos más tarde: [[Menaḥem-nourri-avec-Hērōdēs]], del **qāhāl** de *Antiokheia*.
+El mismo **shém**, llevado por otro, ocho siglos más tarde: [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém, criado con Hērōdēs]], del **qāhāl** de [[Antiokheia-de-Syrie|Antiokheia]].
 
 ## El mismo nombre
 

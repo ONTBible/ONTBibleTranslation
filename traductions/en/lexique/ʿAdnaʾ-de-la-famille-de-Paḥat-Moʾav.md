@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*ʿAdnāʾ* / עַדְנָא) means “pleasure”.
 
 ## A family with the name of Mōʾāv
 
-ʿAdnāʾ is the first of the eight men of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] married to foreign women (*Ezra* 10:30). Mōʾāv is also the name of a neighboring people. It is among those from whom Yisřāʾél, the leaders tell ʿÈzřāʾ, has not separated itself (*Ezra* 9:1). Yet this family is indeed from Yisřāʾél, and it came back from Bāvèl with the others. The book does not explain where its name comes from. The other [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] of the Bible is a **kohén** (*Nehemiah* 12:15).
+ʿAdnāʾ is the first of the eight men of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] married to foreign women (*Ezra* 10:30). [[Moʾav|Mōʾāv]] is also the name of a neighboring people. It is among those from whom [[Yisraʾel|Yisřāʾél]], the leaders tell [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], has not separated itself (*Ezra* 9:1). Yet this family is indeed from [[Yisraʾel|Yisřāʾél]], and it came back from [[Bavel|Bāvèl]] with the others. The book does not explain where its name comes from. The other [[ʿAdnaʾ-de-la-famille-de-Ḥarim|ʿAdnāʾ]] of the Bible is a **kohén** (*Nehemiah* 12:15).
 
 ## The same name
 

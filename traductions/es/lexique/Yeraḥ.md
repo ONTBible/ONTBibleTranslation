@@ -7,11 +7,11 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Yèřaḥ* / יֶרַח). En hebreo, esta palabra significa ==el mes==. La luna se dice casi igual, *yāřéaḥ* (יָרֵחַ), con las mismas letras. Se entiende: ==un mes es el tiempo de una luna==.
 
-Así se cuenta el tiempo del niño escondido. En *Éxodo* 2:2, la madre de Moshèh lo guarda «*tres yəřāḥīm*», tres lunas, antes de confiarlo al río.
+Así se cuenta el tiempo del niño escondido. En *Éxodo* 2:2, la madre de [[Mosheh|Moshèh]] lo guarda «*tres yəřāḥīm*», tres lunas, antes de confiarlo al río.
 
 ¿Viene de ahí el nombre de este hombre? Muchos lo han pensado, pues se honraba a la luna en todo el mediodía de Arabia. ==El texto no lo explica.==
 

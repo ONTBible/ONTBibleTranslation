@@ -4,46 +4,48 @@
 
 *ga-ZAZ* — el acento va en *ZAZ*.
 
+- *z*: zumba, como en el inglés *zoo*.
+
 ## La escena
 
-El hombre toma una oveja, la tumba, la sujeta entre las rodillas. Las hojas pasan a ras de la piel, y la lana de un año se desprende. Luego suelta al animal. Se levanta, flaco y desnudo, y se reúne con los demás.
+El hombre agarra una oveja, la tumba, la sujeta entre las rodillas. Las hojas pasan a ras de la piel, y la lana de un año se desprende. Luego suelta al animal. Se levanta, flaco y desnudo, y se va con los demás.
 
-**Gāzaz** (גָּזַז) es ==esquilar==. El verbo aparece quince veces. La mayoría de las veces se trata de ovejas.
+**Gāzaz** (גָּזַז) es ==esquilar==. El verbo aparece quince veces, casi siempre con ovejas.
 
 ## El cabello, y los ejércitos
 
-También se rapa una cabeza, en señal de duelo. Cuando Job lo ha perdido todo, «*se levantó, rasgó su manto y* **gāzaz** *su cabeza*» (*wa-yāgoz ʾèth řoʾshō* / וַיָּגָז אֶת רֹאשׁוֹ), Job 1:20. Mīkhāh se lo pide a una ciudad cuyos hijos parten al exilio: «*Rápate,* **gāzaz**, *por los hijos que querías*» (Miqueas 1:16).
+También se rapa una cabeza, en señal de duelo. Cuando Job lo ha perdido todo, «*se levantó, rasgó su manto y* **gāzaz** *su cabeza*» (*wa-yāgoz ʾèth řoʾshō* / וַיָּגָז אֶת רֹאשׁוֹ), Job 1:20. [[Mikhah|Mīkhāh]] se lo pide a una ciudad a la que se le llevan los hijos al exilio: «*Rápate,* **gāzaz**, *por los hijos que querías*» (Miqueas 1:16).
 
-Y una vez, son unos enemigos numerosos los que serán «*esquilados*»: segados de un golpe, y desaparecidos (Nahúm 1:12).
+Y una vez son unos enemigos, muchos, los que serán «*esquilados*»: segados de un golpe, y desaparecidos (Nahúm 1:12).
 
 ## La esquila es una fiesta
 
-Los relatos hablan de la esquila como se hablaría de una siega. Se viene de lejos, se come, se bebe. Nāvāl tiene tres mil ovejas, y la noche de la esquila hay en su casa «*un banquete como el banquete del rey*» (1 Samuel 25:36). ʾAvshālōm aprovecha la suya para invitar a todos los hijos del rey (2 Samuel 13:23).
+Los relatos hablan de la esquila como se habla del final de una cosecha. La gente viene de lejos, se come, se bebe. [[Naval|Nāvāl]] tiene tres mil ovejas, y la noche de la esquila hay en su casa «*un banquete como el banquete del rey*» (1 Samuel 25:36). [[ʾAvshalom|ʾAvshālōm]] aprovecha la suya para invitar a todos los hijos del rey (2 Samuel 13:23).
 
-La Biblia hebrea cuenta cuatro esquilas, y cada vez alguien se aprovecha.
+La Biblia hebrea cuenta cuatro esquilas, y en las cuatro alguien aprovecha el día. Más de uno fue por lana y salió trasquilado.
 
-- Lāvān se ha ido a esquilar: Řāḥél roba los *təřāfīm* de su padre, y toda la familia huye (Génesis 31:19-20).
-- Yəhūdāh sube hacia sus esquiladores: Tāmāř lo espera al borde del camino (Génesis 38:12-14).
-- Nāvāl celebra su esquila y despide a los hombres de Dāwid con las manos vacías. Morirá por eso (1 Samuel 25).
-- ʾAvshālōm hace matar a su hermano ʾAmnōn en medio del banquete (2 Samuel 13:28).
+- [[Lavan|Lāvān]] se ha ido a esquilar: [[Raḥel|Řāḥél]] le roba los *təřāfīm* a su padre, y toda la familia huye (Génesis 31:19-20).
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] sube adonde sus esquiladores: [[Tamar-belle-fille-de-Yehudah|Tāmāř]] lo espera al borde del camino (Génesis 38:12-14).
+- [[Naval|Nāvāl]] celebra su esquila y despide a los hombres de [[Dawid|Dāwid]] con las manos vacías. Le costará la vida (1 Samuel 25).
+- [[ʾAvshalom|ʾAvshālōm]] hace matar a su hermano [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] en medio del banquete (2 Samuel 13:28).
 
-==El día en que todos están ocupados y corre el vino es también el día en que ya no se vigila nada.== Los relatos no lo dicen, pero vuelven a ello cuatro veces.
+==El día en que todos están ocupados y corre el vino es también el día en que nadie vigila.== Los relatos no lo dicen, pero vuelven a ello cuatro veces.
 
 ## El animal que no se esquila
 
-El primogénito macho del rebaño se pone aparte para **YHWH**. La regla es concreta: «*No harás trabajar al primogénito de tu buey, y tú no* **gāzaz** *al primogénito de tu ganado menor*» (*wə-loʾ thāgoz* / וְלֹא תָגֹז), Deuteronomio 15:19.
+El primogénito macho del rebaño se aparta para **YHWH**. La regla es concreta: «*No harás trabajar al primogénito de tu buey, y no* **gāzaz** *al primogénito de tu ganado menor*» (*wə-loʾ thāgoz* / וְלֹא תָגֹז), Deuteronomio 15:19.
 
-No se toma ni su fuerza ni su lana. ==Lo que es **qodèsh** ya no le sirve a quien lo poseía.==
+Ni su fuerza ni su lana. ==Lo que es **qodèsh** ya no le sirve a quien era su dueño.==
 
 ## Ante quienes la esquilan
 
 Isaías 53 describe a un hombre maltratado que no abre la boca. El versículo pone dos imágenes una al lado de la otra: «*como el cordero que llevan al matadero, y como una oveja muda ante quienes la esquilan*» (*ū-khə-řāḥél lifné gozəzèhā nèʾĕlāmāh* / וּכְרָחֵל לִפְנֵי גֹזְזֶיהָ נֶאֱלָמָה), Isaías 53:7.
 
-La esquila deja vivir, el matadero no. El versículo no elige entre las dos. Lo que tienen en común es el silencio.
+De la esquila se sale vivo; del matadero, no. El versículo no elige entre las dos. Lo que tienen en común es el silencio.
 
 ## La misma palabra entre los vecinos
 
-El acadio dice *gazāzu*, y el árabe *jazza*. Las tablillas de Babilonia muestran una verdadera temporada de trabajo: se compra aceite y hierro para la esquila, se cuentan las tijeras, y se parte «a la esquila de las ovejas del rey».
+El acadio dice *gazāzu*, y el árabe *jazza*. Las tablillas de Babilonia muestran una verdadera temporada de trabajo: se compra aceite y hierro para la esquila, se cuentan las tijeras, y la gente sale «a la esquila de las ovejas del rey».
 
 ## Cómo lo sabemos
 

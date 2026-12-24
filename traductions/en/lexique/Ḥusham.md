@@ -9,15 +9,15 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥushām* / חֻשָׁם). We do not know what this name means.
 
 ## Come from the south
 
-Ḥushām is the third **mèlèkh**, the third king of ʾĔdōm. He reigns after the death of [[Yovav-fils-de-Zeraḥ|Yōvāv]] (*Genesis* 36:34).
+Ḥushām is the third **mèlèkh**, the third king of [[ʾEdom|ʾĔdōm]]. He reigns after the death of [[Yovav-fils-de-Zeraḥ|Yōvāv]] (*Genesis* 36:34).
 
-For other kings, the list gives a father or a city. For him, it gives a land: he comes “*from the land of the Témānī*”. The Témānī are the people of [[Teman|Témān]], a name that means “south”. It is also that of a grandson of ʿÉsāw, the first named of the sons of ʾĔlīfaz. So Ḥushām came out of one of the great clans of the people.
+For other kings, the list gives a father or a city. For him, it gives a land: he comes “*from the land of the [[Teman|Témānī]]*”. The [[Teman|Témānī]] are the people of [[Teman|Témān]], a name that means “south”. It is also that of a grandson of [[ʿEsaw|ʿÉsāw]], the first named of the sons of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]]. So Ḥushām came out of one of the great clans of the people.
 
 ## A reign without a story
 

@@ -4,11 +4,11 @@
 
 Su padre, [[Yaʾir-chef-de-synagogue|Yāʾīř]], es uno de los jefes de la sinagoga. Cae a los pies de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y le suplica: «*Mi hijita está en las últimas. Ven a poner las manos sobre ella, para que sea salvada y viva*» (*Marcos* 5:23). Tiene doce años. *Lucas* 8:42 dice que es su única hija. El texto no da su nombre.
 
-Yéshūaʿ se va con él. La multitud los aprieta, se avanza mal. En el camino, se detiene por [[La-femme-qui-perdait-son-sang|una mujer]] que ha tocado su manto. El padre espera.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se va con él. La multitud los aprieta, se avanza mal. En el camino, se detiene por [[La-femme-qui-perdait-son-sang|una mujer]] que ha tocado su manto. El padre espera.
 
 ## Demasiado tarde
 
-Llega gente de la casa: «*Tu hija ha muerto. ¿Para qué cansar más al maestro?*» (*Marcos* 5:35). Yéshūaʿ lo ha oído. Le dice al padre: «*No tengas miedo, solamente apóyate*» (*Marcos* 5:36). Solo deja que lo acompañen Kéfāʾ, Yaʿăqov y Yōḥānān.
+Llega gente de la casa: «*Tu hija ha muerto. ¿Para qué cansar más al maestro?*» (*Marcos* 5:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo ha oído. Le dice al padre: «*No tengas miedo, solamente apóyate*» (*Marcos* 5:36). Solo deja que lo acompañen [[Kefaʾ|Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 
 Delante de la casa, lloran y gritan, como en un duelo. Él les dice: «*La niña no ha muerto, duerme*» (*Marcos* 5:39). Se burlan de él. Los hace salir a todos.
 
@@ -20,7 +20,7 @@ La niña se levanta y camina. Los que están allí no salen de su asombro.
 
 ## «Denle de comer»
 
-Yéshūaʿ pide dos cosas. La primera: que nadie lo sepa. La segunda: que den de comer a la niña (*Marcos* 5:43).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pide dos cosas. La primera: que nadie lo sepa. La segunda: que den de comer a la niña (*Marcos* 5:43).
 
 No se la oye hablar. No se sabe qué entendió de aquel día, ni qué vida tuvo después.
 

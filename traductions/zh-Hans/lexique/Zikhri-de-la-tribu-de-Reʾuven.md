@@ -1,0 +1,49 @@
+# Řəʾūvén 支派的 Zikhřī
+
+## 读音
+
+*zikh-ŘI*——重音在 *ŘI*。
+
+- *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+
+## **Shém**（名字）
+
+（*Zikhřī* / זִכְרִי）来自 *zākhař*，记起。
+
+## 名字常见，支派遥远
+
+圣经里有十二个人叫 Zikhřī。要知道这是哪一个，得看他的支派和他的儿子。他属于 [[Yarden|Yařdén]] 河东的 [[Reʾuven|Řəʾūvén]]，儿子 [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]] 在 [[Dawid|Dāwid]] 手下当这个支派的首领（*历代志上* 27:16）。文本告诉我们的就这么多。其他几个，有好些是 [[Binyamin|Binyāmin]] 或者 [[Lewi|Léwī]] 的人。
+
+## 另见
+
+儿子：[[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]]。
+
+## 同名的人
+
+另有十一个人也叫这个名字。
+
+- [[Zikhri-de-la-famille-d-ʾAviyyah|ʾĂviyyāh 家族的 Zikhřī]]
+- [[Zikhri-fils-d-ʾAsaf|Zikhřī，ʾĀsāf 的儿子]]
+- [[Zikhri-fils-de-Shimʿi|Zikhřī，Shimʿī 的儿子]]
+- [[Zikhri-fils-de-Shashaq|Zikhřī，Shāshāq 的儿子]]
+- [[Zikhri-fils-de-Yitshar|Zikhřī，Yitshāř 的儿子]]
+- [[Zikhri-fils-de-Yoram|Zikhřī，Yořām 的儿子]]
+- [[Zikhri-fils-de-Yeroḥam|Zikhřī，Yəřoḥām 的儿子]]
+- [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī，ʾÈfřayim 的 gibbōř]]
+- [[Zikhri-pere-d-ʾElishafat|Zikhřī，ʾĔlīshāfāt 的父亲]]
+- [[Zikhri-pere-de-Yoʾel|Zikhřī，Yōʾél 的父亲]]
+- [[Zikhri-pere-de-ʿAmasyah|Zikhřī，ʿĂmasyāh 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 זִכְרִי 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 2147。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · זִכְרִי
+
+叫这个名字的不止一个人；编号 2147 是他们共用的。

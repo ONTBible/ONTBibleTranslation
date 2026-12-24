@@ -4,15 +4,15 @@
 
 *ap-FI-a* — el acento va en *FI*.
 
-## El shém
+## El **Shém**
 
 (*Apfia* / Ἀπφία). Este nombre probablemente no viene del griego. No se sabe qué significa.
 
 ## «La hermana»
 
-La carta a Filēmōn no va dirigida solo a él. Shāʾūl saluda también a «*Apfia, la hermana, y Arkhippos, nuestro compañero de combate*» (*Filemón* 1:2). «Hermana» significa aquí que ella está unida a Yéshūaʿ, como ellos.
+La carta a [[Filemon|Filēmōn]] no va dirigida solo a él. [[Shaʾul-de-Tarsos|Shāʾūl]] saluda también a «*Apfia, la hermana, y [[Arkhippos]], nuestro compañero de combate*» (*Filemón* 1:2). «Hermana» significa aquí que ella está unida a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], como ellos.
 
-Su nombre viene justo después del de Filēmōn. Quizá era su **ʾishshāh**, y [[Arkhippos]] el hijo de ambos. El texto no lo dice. En todo caso, ella oyó lo que Shāʾūl pedía para Onēsimos, el esclavo de la casa.
+Su nombre viene justo después del de [[Filemon|Filēmōn]]. Quizá era su **ʾishshāh**, y [[Arkhippos]] el hijo de ambos. El texto no lo dice. En todo caso, ella oyó lo que [[Shaʾul-de-Tarsos|Shāʾūl]] pedía para [[Onesimos|Onēsimos]], el esclavo de la casa.
 
 ## Cómo lo sabemos
 

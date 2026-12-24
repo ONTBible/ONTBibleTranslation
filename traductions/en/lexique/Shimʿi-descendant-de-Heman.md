@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי) is related to *shāmaʿ*, to hear. The exact meaning is not certain.
 
 ## A musician's hands
 
-Hémān and his sons played cymbals and harp in the house of **YHWH** (*1 Chronicles* 25:6). Shimʿī is of this family. With [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]], he comes this time to carry and to clean (*2 Chronicles* 29:14). A [[Shimʿi-frere-de-Konanyahu|Shimʿī]] looks after the storerooms of the Temple a little later (*2 Chronicles* 31:12). The text does not say if he is the same man.
+[[Heman-le-chanteur|Hémān]] and his sons played cymbals and harp in the house of **YHWH** (*1 Chronicles* 25:6). Shimʿī is of this family. With [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]], he comes this time to carry and to clean (*2 Chronicles* 29:14). A [[Shimʿi-frere-de-Konanyahu|Shimʿī]] looks after the storerooms of the Temple a little later (*2 Chronicles* 31:12). The text does not say if he is the same man.
 
 ## See also
 

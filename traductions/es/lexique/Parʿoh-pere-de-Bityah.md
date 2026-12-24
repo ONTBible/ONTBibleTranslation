@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). La palabra viene de la lengua de Mitsřayim. Es un título, el de todos sus reyes.
+(*Pařʿoh* / פַּרְעֹה). La palabra viene de la lengua de [[Mitsrayim|Mitsřayim]]. Es un título, el de todos sus reyes.
 
 ## ¿Cuál de ellos?
 
 A este Pařʿoh solo se lo cita por su hija, [[Bityah|Bithyāh]], a quien [[Mered|Mèřèd]] tomó por **ʾishshāh** (*1 Crónicas* 4:18). No se da su nombre propio. Se ignora, pues, qué rey era, e incluso en qué siglo vivía.
 
-La Biblia habla de otra boda con una hija de Pařʿoh, la del rey Shəlomoh (*1 Reyes* 3:1). Pero Mèřèd no es un rey.
+La Biblia habla de otra boda con una hija de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]], la del rey [[Shelomoh|Shəlomoh]] (*1 Reyes* 3:1). Pero [[Mered|Mèřèd]] no es un rey.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Mānōaḥ* / מָנוֹחַ) — from *nūaḥ* (*nūaḥ* / נוּחַ), ==to settle, to rest==. The ordinary word *mānōaḥ* says ==the place where one settles==: it is what the dove does not find for the sole of her foot, when she comes back to the *tévāh* of [[Noaḥ]] — and these letters can be heard in the **shém** of [[Noaḥ]] himself. The word comes back for [[Rut|Řūth]]: “*my daughter, shall I not look for a* mānōaḥ *for you?*”, asks [[Naʿomi|Noʿŏmī]] (*Ruth* 3:1). A place to settle, after the road.
 
 ## What the corpus does with it
 
-An **ʾīsh** of Tsořʿāh, of the clan of the Dānī (*Judges* 13:2). His **ʾishshāh** bears no children, and the text ==does not give her a **shém**==. It is to her that the **malʾākh** of **YHWH** comes, and to her alone. She reports to her **ʾīsh**: an **ʾīsh** of **ʾĔlohīm** came, he looked like a **malʾākh**, terrible; “*I did not ask him where he was from, and his **shém**, he did not tell me*”.
+An **ʾīsh** of [[Tsorʿah|Tsořʿāh]], of the clan of the [[Dan|Dānī]] (*Judges* 13:2). His **ʾishshāh** bears no children, and the text ==does not give her a **shém**==. It is to her that the **malʾākh** of **YHWH** comes, and to her alone. She reports to her **ʾīsh**: an **ʾīsh** of **ʾĔlohīm** came, he looked like a **malʾākh**, terrible; “*I did not ask him where he was from, and his **shém**, he did not tell me*”.
 
 Mānōaḥ prays that he may come back and teach them what to do with the child. He comes back — ==again to her, in a field, when Mānōaḥ is not there==. She runs to get him.
 
@@ -31,7 +31,7 @@ Mānōaḥ puts the young goat and the *minḥāh* on the rock. When the flame g
 
 Then Mānōaḥ says: *mōth nāmūth* (מוֹת נָמוּת) — ==die, we will die==, for we have seen **ʾĔlohīm**. It is his **ʾishshāh** who answers, and she reasons: if **YHWH** wanted to make us die, he would not have received **ʿolāh** and *minḥāh* from our hands, and he would not have let us see all this. ==The text gives her the last word==, and does not comment on it.
 
-The child will be called [[Shimshōn]]. Years later, he will be buried ==in the tomb of Mānōaḥ his father==, between Tsořʿāh and ʾÈshtāʾol (*Judges* 16:31).
+The child will be called [[Shimshōn]]. Years later, he will be buried ==in the tomb of Mānōaḥ his father==, between [[Tsorʿah|Tsořʿāh]] and [[ʾEshtaʾol|ʾÈshtāʾol]] (*Judges* 16:31).
 
 ## See also
 

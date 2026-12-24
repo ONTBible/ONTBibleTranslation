@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es el nombre de Dios en singular.
 
 ## ¿El padre del que habló?
 
-Un hombre de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], Shəkhanyāh, toma la palabra ante ʿÈzřāʾ, que llora. Propone despedir a las mujeres extranjeras y a sus hijos (*Esdras* 10:2-3). Ahora bien, [[Yeḥiʾel-pere-de-Shekhanyah|el padre]] de Shəkhanyāh lleva el mismo nombre que el hombre de esta ficha, y es de la misma familia. Y aquí está ese nombre en la lista de los hombres casados con extranjeras (*Esdras* 10:26). ==Shəkhanyāh hablaba quizá de la casa de su padre.== El texto no dice si es el mismo hombre.
+Un hombre de la familia de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]], toma la palabra ante [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], que llora. Propone despedir a las mujeres extranjeras y a sus hijos (*Esdras* 10:2-3). Ahora bien, [[Yeḥiʾel-pere-de-Shekhanyah|el padre]] de [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] lleva el mismo nombre que el hombre de esta ficha, y es de la misma familia. Y aquí está ese nombre en la lista de los hombres casados con extranjeras (*Esdras* 10:26). ==[[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]] hablaba quizá de la casa de su padre.== El texto no dice si es el mismo hombre.
 
 ## El mismo nombre
 

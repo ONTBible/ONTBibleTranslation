@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kk*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zakkūř* / זַכּוּר). El nombre viene del verbo *zākhař*, acordarse.
 
 ## Un padre de la tribu de Řəʾūvén
 
-Zakkūř es el primer padre citado en la lista de los doce hombres que Moshèh envía a explorar Kənaʿan. Su hijo [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]] representa allí a [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Números* 13:4).
+Zakkūř es el primer padre citado en la lista de los doce hombres que [[Mosheh|Moshèh]] envía a explorar [[Kenaʿan|Kənaʿan]]. Su hijo [[Shammuaʿ-fils-de-Zakkur|Shammūaʿ]] representa allí a [[Reʾuven|Řəʾūvén]] (*Números* 13:4).
 
-No se sabe nada más de él. Su nombre sirvió mucho: otros siete hombres lo llevan en la Biblia, casi todos mucho más tarde, entre los que sirven en el Templo o los que vuelven de Bāvèl.
+No se sabe nada más de él. Su nombre sirvió mucho: otros siete hombres lo llevan en la Biblia, casi todos mucho más tarde, entre los que sirven en el Templo o los que vuelven de [[Bavel|Bāvèl]].
 
 ## Ver también
 

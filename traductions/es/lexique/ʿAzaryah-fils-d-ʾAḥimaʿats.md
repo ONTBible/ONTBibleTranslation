@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). El nombre significa «*Yāh* ha ayudado». *Yāh* es una forma corta de **YHWH**.
 
 ## El primero de la lista
 
-Shəlomoh es rey, y se hace la lista de sus **sāřīm**, los hombres que tienen un cargo junto a él. El primero es «*ʿĂzařyāhū, hijo de Tsādōq, el **kohén***» (*1 Reyes* 4:2).
+[[Shelomoh|Shəlomoh]] es rey, y se hace la lista de sus **sāřīm**, los hombres que tienen un cargo junto a él. El primero es «*ʿĂzařyāhū, hijo de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], el **kohén***» (*1 Reyes* 4:2).
 
-La genealogía de los **kohănīm** pone a una persona entre ellos. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] es el padre de [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], y ʾĂḥīmaʿats el de ʿĂzařyāh (*1 Crónicas* 5:35 (6:9)). En hebreo, «hijo» puede significar «nieto». Su padre era el corredor que llevaba los mensajes a Dāwid.
+La genealogía de los **kohănīm** pone a una persona entre ellos. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] es el padre de [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], y [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] el de ʿĂzařyāh (*1 Crónicas* 5:35 (6:9)). En hebreo, «hijo» puede significar «nieto». Su padre era el corredor que llevaba los mensajes a [[Dawid|Dāwid]].
 
 ## Ver también
 

@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAzzūř* / עַזּוּר) probably comes from *ʿāzař*, “to help”: the one who is helped, or the one who helps.
 
 ## A man of Givʿōn
 
-ʿAzzūř is the father of [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], from the town of Givʿōn (*Jeremiah* 28:1). This son announces, in the name of **YHWH**, that the yoke of Bāvèl is broken and that the exiles will come back in two years.
+ʿAzzūř is the father of [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], from the town of [[Givʿon|Givʿōn]] (*Jeremiah* 28:1). This son announces, in the name of **YHWH**, that the yoke of [[Bavel|Bāvèl]] is broken and that the exiles will come back in two years.
 
-[[Yirmeyahu|Yiřməyāhū]] was wearing a wooden yoke on his neck. Ḥănanyāh tears it off him and breaks it in front of everyone. Yiřməyāhū answers him that **YHWH** has not sent him, and Ḥănanyāh dies the same year. Of the father, we know only the name.
+[[Yirmeyahu|Yiřməyāhū]] was wearing a wooden yoke on his neck. [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] tears it off him and breaks it in front of everyone. [[Yirmeyahu|Yiřməyāhū]] answers him that **YHWH** has not sent him, and [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] dies the same year. Of the father, we know only the name.
 
 ## See also
 

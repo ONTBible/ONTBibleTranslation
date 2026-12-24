@@ -9,17 +9,17 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥāshum* / חָשֻׁם): we do not know what this name means.
 
 ## A family of the return
 
-The sons of Ḥāshum leave Bāvèl with the first convoy, that of Zəřubbāvèl. *Ezra* counts 223 men (*Ezra* 2:19), *Nehemiah* 328 (*Nehemiah* 7:22). The family is not named among those who go up later with ʿÈzřāʾ. Perhaps all of it had come back the first time.
+The sons of Ḥāshum leave [[Bavel|Bāvèl]] with the first convoy, that of [[Zerubbavel|Zəřubbāvèl]]. *Ezra* counts 223 men (*Ezra* 2:19), *Nehemiah* counts 328 (*Nehemiah* 7:22). The family is not named among those who go up later with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Perhaps all of it had come back the first time.
 
 ## Seven names on the list of marriages
 
-ʿÈzřāʾ learns that many men have married women from the neighboring peoples. An inquiry records their names. Seven are from the family of Ḥāshum (*Ezra* 10:33). The first is [[Mattenay-de-la-famille-de-Ḥashum|Mattənay]]. The second is called [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]], and the two names come from the same Hebrew word, “gift”. When ʿÈzřāʾ reads the law before the people, standing on a wooden platform, a [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] stands on his left (*Nehemiah* 8:4). He is perhaps from this family.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] learns that many men have married women from the neighboring peoples. An inquiry records their names. Seven are from the family of Ḥāshum (*Ezra* 10:33). The first is [[Mattenay-de-la-famille-de-Ḥashum|Mattənay]]. The second is called [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]], and the two names come from the same Hebrew word, “gift”. When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the law before the people, standing on a wooden platform, a [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] stands on his left (*Nehemiah* 8:4). He is perhaps from this family.
 
 ## The same name
 

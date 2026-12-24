@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) means “**ʾÉl** has helped”. **ʾÉl** is the name of God in the singular.
 
 ## The last tribe on the list
 
-ʿĂzařʾél, son of [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], is the leader of the tribe of Dān. With him, the list stops: “*these are the **sāřīm** of the tribes of Yisřāʾél*”, their leaders (*1 Chronicles* 27:22). Yet some are missing. We have read the leader of Řəʾūvén, that of Yəhūdāh, that of Binyāmin… but neither that of Gād nor that of ʾĀshéř. The text does not say why these two tribes are absent.
+ʿĂzařʾél, son of [[Yeroḥam-de-la-tribu-de-Dan|Yəřoḥām]], is the leader of the tribe of [[Dan|Dān]]. With him, the list stops: “*these are the **sāřīm** of the tribes of [[Yisraʾel|Yisřāʾél]]*”, their leaders (*1 Chronicles* 27:22). Yet some are missing. We have read the leader of [[Reʾuven|Řəʾūvén]], that of [[Yehudah|Yəhūdāh]], that of [[Binyamin|Binyāmin]]… but neither that of [[Gad-fils-de-Yaʿaqov|Gād]] nor that of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. The text does not say why these two tribes are absent.
 
 ## See also
 

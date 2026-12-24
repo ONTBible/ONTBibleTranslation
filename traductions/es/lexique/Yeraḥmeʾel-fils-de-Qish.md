@@ -9,13 +9,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəřaḥməʾél* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga ternura». **ʾÉl** es el nombre de Dios en singular.
 
 ## La casa de al lado solo tenía hijas
 
-Su padre [[Qish-fils-de-Maḥli|Qīsh]] tenía un hermano, ʾÈlʿāzāř. Este murió sin hijos varones, con solo hijas. Los hijos de Qīsh, sus primos, las tomaron por mujeres (*1 Crónicas* 23:22). Yəřaḥməʾél es el único hijo de Qīsh cuyo nombre se conoce. Se lo cita cuando Dāwid reparte a los hombres de Léwī por familias, y se echa a suertes su turno de servicio (*1 Crónicas* 24:29-31).
+Su padre [[Qish-fils-de-Maḥli|Qīsh]] tenía un hermano, [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]]. Este murió sin hijos varones, con solo hijas. Los hijos de [[Qish-fils-de-Maḥli|Qīsh]], sus primos, las tomaron por mujeres (*1 Crónicas* 23:22). Yəřaḥməʾél es el único hijo de [[Qish-fils-de-Maḥli|Qīsh]] cuyo nombre se conoce. Se lo cita cuando [[Dawid|Dāwid]] reparte a los hombres de [[Lewi|Léwī]] por familias, y se echa a suertes su turno de servicio (*1 Crónicas* 24:29-31).
 
 ## Ver también
 

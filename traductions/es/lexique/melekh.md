@@ -6,43 +6,43 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## Lo que hace la palabra
+## Olvida el palacio
 
-*Mèlèkh* (*mèlèkh* / מֶלֶךְ) nombra al que tiene un lugar en su mano: su decisión es ley allí, su protección lo abriga. Es una de las palabras más frecuentes de la Biblia hebrea, con más de dos mil quinientos usos.
+*Mèlèkh* (*mèlèkh* / מֶלֶךְ) nombra al que tiene un lugar en su mano: allí su decisión es ley, y allí su protección da abrigo. Es una de las palabras más frecuentes de la Biblia hebrea, con más de dos mil quinientos usos.
 
-Se la traduce «rey», y la palabra española llega cargada con mil años de Europa: una dinastía, una corona, una consagración, un gran territorio. ==Nada de todo eso le hace falta a la palabra hebrea.== Su primera escena lo muestra.
+Las Biblias en español dicen «rey», y no hay palabra mejor. Pero al decirla vemos una corona, un palacio, una dinastía, un país entero, a veces con un océano de por medio. ==Nada de eso le hace falta a la palabra hebrea.== Mira su primera escena.
 
 ## Nueve reyes en un valle
 
-Génesis 14. Cuatro reyes marchan contra cinco, y el texto los nombra a todos: el rey de ʿÉlām, el rey de [[Sedom|Sədom]], el rey de ʿĂmořāh, y los demás. Combaten en un valle lleno de pozos de betún, y los vencidos caen en ellos.
+Génesis 14. Cuatro reyes marchan contra cinco, y el texto los nombra a todos: el rey de [[ʿElam|ʿÉlām]], el rey de [[Sedom|Sədom]], el rey de [[ʿAmorah|ʿĂmořāh]], y los demás. Pelean en un valle lleno de pozos de betún, y los vencidos caen en ellos.
 
-Nueve reyes en un solo valle. ==Cuenta lo que eso supone.== Muchos solo tienen una ciudad y los campos que la rodean. El libro de Josué, más tarde, contará treinta y un *məlākhīm* vencidos solo en el país de [[Kenaʿan|Kənaʿan]] (Josué 12:24).
+Nueve reyes en un solo valle. ==Echa la cuenta.== Muchos no tienen más que una ciudad y los campos que la rodean. Más tarde, el libro de Josué contará treinta y un *məlākhīm* vencidos solo en el país de [[Kenaʿan|Kənaʿan]] (Josué 12:24).
 
-Los vencedores se llevan los bienes y la gente. [[ʾAvřām]] los persigue con ==trescientos dieciocho hombres de su casa== y algunos aliados, y lo recupera todo. Un *mèlèkh* de aquel tiempo puede perder una guerra contra un jefe de rebaños.
+Los vencedores se llevan los bienes y la gente. [[ʾAvřām]] sale tras ellos con ==trescientos dieciocho hombres de su casa== y algunos aliados, y lo recupera todo. En aquel tiempo, un *mèlèkh* puede perder una guerra contra el dueño de unos rebaños.
 
 ## Lo que se espera de él
 
-El *mèlèkh* no está ahí para sí mismo. Cuando el pueblo reclama uno, dice por qué: para juzgarnos, salir delante de nosotros y conducir nuestras guerras (1 Samuel 8:20). Y de Dāwid, el texto dice en una frase que reinaba y que hacía «**mishpāt** *y* **tsədāqāh** *para todo su pueblo*» (2 Samuel 8:15).
+El *mèlèkh* no está ahí para sí mismo. Cuando el pueblo pide uno, dice para qué: para que nos juzgue, salga delante de nosotros y pelee nuestras guerras (1 Samuel 8:20). Y de [[Dawid|Dāwid]] el texto dice, en una sola frase, que reinaba y que hacía «**mishpāt** *y* **tsədāqāh** *para todo su pueblo*» (2 Samuel 8:15).
 
-Los vecinos decían la misma espera. Un texto de Ciro cuenta que el dios de Babilonia buscó en todos los países «*un rey recto*». El acadio emplea ahí *malku*, la misma palabra.
+Los vecinos esperaban lo mismo. Un texto de Ciro cuenta que el dios de Babilonia buscó por todos los países «*un rey recto*». El acadio emplea ahí *malku*, la misma palabra.
 
-Un nombre lleva este cargo. El rey de [[Shālém]] se llama [[Malkī-Tsèdèq]]: «mi rey es **tsèdèq**». Es *mèlèkh* ==y== **kohén** en la misma persona. Más tarde, cuando el rey ʿUzziyyāhū entra en el Templo para quemar el incienso, los sacerdotes lo hacen salir: no es su oficio (2 Crónicas 26:18). Un salmo dirá, sin embargo, al rey: «*tú eres* **kohén**, *a la manera de* Malkī-Tsèdèq» (Salmos 110:4).
+Hay un nombre que lleva este cargo dentro. El rey de [[Shālém]] se llama [[Malkī-Tsèdèq]]: «mi rey es **tsèdèq**». Es *mèlèkh* ==y== **kohén**, las dos cosas en la misma persona. Más tarde, cuando el rey [[ʿUzziyyahu|ʿUzziyyāhū]] entra en el Templo a quemar el incienso, los **kohănīm** lo hacen salir: no le toca a él (2 Crónicas 26:18). Un salmo le dirá al rey, sin embargo: «*tú eres* **kohén**, *a la manera de* [[Malki-tsedeq|Malkī-Tsèdèq]]» (Salmos 110:4).
 
 ## Un reino se dice como una lista de ciudades
 
-El dominio del *mèlèkh* es su **mamlākhāh**. La primera de la Biblia es la de [[Nimřod]], y el texto la enuncia ==nombrando ciudades==: [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] (Génesis 10:10). Luego vienen [[Ninweh|Nīnəwéh]] y [[Kèlaḥ]]. El poder no es allí una idea: es ==una suma de muros y de puertas==.
+El dominio del *mèlèkh* es su **mamlākhāh**. La primera de la Biblia es la de [[Nimřod]], y el texto la presenta ==nombrando ciudades==: [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] (Génesis 10:10). Luego vienen [[Ninweh|Nīnəwéh]] y [[Kèlaḥ]]. Allí el poder no es una idea: es ==una suma de muros y de puertas==.
 
-## Lo que se promete a un hombre que no posee nada
+## Lo que se le promete a un hombre sin tierra
 
-**YHWH** dice a [[ʾAvřāhām]] que unos *məlākhīm* saldrán de él, y luego dice otra vez lo mismo de [[Sāřāh]] (Génesis 17:6 y 17:16). En el momento en que se pronuncia la frase, ese hombre ==no posee la tierra donde acampa==, y no tiene ningún hijo de ella.
+**YHWH** le dice a [[ʾAvřāhām]] que de él saldrán *məlākhīm*, y luego dice lo mismo de [[Sāřāh]] (Génesis 17:6 y 17:16). Cuando se pronuncia la frase, ese hombre ==no es dueño ni de la tierra donde acampa==, y no tiene ningún hijo de ella.
 
-La promesa no describe, pues, lo que es. ==Instituye lo que será.==
+La promesa no describe lo que hay. ==Instituye lo que habrá.==
 
 ## El día en que el pueblo quiere uno
 
-Los ancianos vienen a ver a Shəmūʾél: «*Establécenos un rey para juzgarnos, como todos los* **gōyim**» (1 Samuel 8:5). Él les advierte de lo que eso costará: sus hijos para sus carros, sus hijas para sus cocinas, el diezmo de sus granos.
+Los ancianos vienen a ver a [[Shemuʾel|Shəmūʾél]]: «*Establécenos un rey que nos juzgue, como todos los* **gōyim**» (1 Samuel 8:5). Él les avisa de lo que les va a costar: sus hijos para los carros de guerra, sus hijas para las cocinas, el diezmo de su grano.
 
-El Deuteronomio había puesto el límite de antemano. El *mèlèkh* será ==un hermano entre sus hermanos==, sin demasiados caballos, mujeres ni dinero, y leerá la *Tōřāh* todos los días de su vida (Deuteronomio 17:14-20).
+El Deuteronomio ya había puesto el límite. El *mèlèkh* será ==un hermano entre sus hermanos==, sin demasiados caballos, ni mujeres, ni dinero, y leerá la *Tōřāh* todos los días de su vida (Deuteronomio 17:14-20).
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) means “God has helped”.
 
 ## The name of a son of ʾAhăřon
 
-The first [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] of the Bible was the son of ʾAhăřon, and he became high **kohén** after him. The name remained well liked among the **kohănīm**. This one is there when the wall of Yəřūshālayim is celebrated. After seven trumpet players, the text mentions eight more men, and ʾÈlʿāzāř is the third (*Nehemiah* 12:42). The last is called [[ʿAzer|ʿĀzèř]], a name that comes from the same verb, to help.
+The first [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] of the Bible was the son of [[ʾAharon|ʾAhăřon]], and he became high **kohén** after him. The name remained well liked among the **kohănīm**. This one is there when the wall of [[Yerushalayim|Yəřūshālayim]] is celebrated. After seven trumpet players, the text mentions eight more men, and ʾÈlʿāzāř is the third (*Nehemiah* 12:42). The last is called [[ʿAzer|ʿĀzèř]], a name that comes from the same verb, to help.
 
 ## The same name
 

@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *kk*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zakkūř* / זַכּוּר). The name comes from the verb *zākhař*, to remember.
 
 ## Between Ḥammūʾél and Shimʿī
 
-Zakkūř belongs to the tribe of Shimʿōn, settled in the far south of the country. He is the son of [[Ḥammuʾel|Ḥammūʾél]] and the father of [[Shimʿi-fils-de-Zakkur|Shimʿī]], the man with sixteen sons and six daughters (*1 Chronicles* 4:26-27). The list names only one child of his. But it speaks of Shimʿī's “*brothers*”. If the word is taken in the strict sense, then Zakkūř had other sons.
+Zakkūř belongs to the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], settled in the far south of the country. He is the son of [[Ḥammuʾel|Ḥammūʾél]] and the father of [[Shimʿi-fils-de-Zakkur|Shimʿī]], the man with sixteen sons and six daughters (*1 Chronicles* 4:26-27). The list names only one child of his. But it speaks of [[Shimʿi-fils-de-Zakkur|Shimʿī]]'s “*brothers*”. If the word is taken in the strict sense, then Zakkūř had other sons.
 
 ## See also
 

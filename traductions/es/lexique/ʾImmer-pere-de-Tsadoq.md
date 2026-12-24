@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾImméř* / אִמֵּר). No se sabe qué significa este nombre.
 
 ## Una familia de kohănīm
 
-Por encima de la Puerta de los Caballos, unos **kohănīm** reparan la muralla, cada uno delante de su casa. Justo después de ellos viene [[Tsadoq-fils-de-ʾImmer|Tsādōq]], hijo de ʾImméř (*Nehemías* 3:28-29). Ahora bien, ʾImméř es el nombre de una gran familia de **kohănīm**, vuelta de Bāvèl con mil cincuenta y dos personas (*Esdras* 2:37). El primer [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] conocido vivía mucho antes. «Hijo de ʾImméř» significa, pues, quizá «de la familia de ʾImméř». El versículo no permite decidir.
+Por encima de la Puerta de los Caballos, unos **kohănīm** reparan la muralla, cada uno delante de su casa. Justo después de ellos viene [[Tsadoq-fils-de-ʾImmer|Tsādōq]], hijo de ʾImméř (*Nehemías* 3:28-29). Ahora bien, ʾImméř es el nombre de una gran familia de **kohănīm**, vuelta de [[Bavel|Bāvèl]] con mil cincuenta y dos personas (*Esdras* 2:37). El primer [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] conocido vivía mucho antes. «Hijo de ʾImméř» significa, pues, quizá «de la familia de ʾImméř». El versículo no permite decidir.
 
 ## Ver también
 

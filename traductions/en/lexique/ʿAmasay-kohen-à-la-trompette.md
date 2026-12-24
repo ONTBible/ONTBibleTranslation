@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*ʿĂmāsay* / עֲמָשַׂי): we do not know what this name means.
 
 ## Seven trumpets
 
-Seven **kohănīm** walk in front of the ark of **ʾĔlohīm** and blow the trumpet. ʿĂmāsay is in the middle, the fourth (*1 Chronicles* 15:24). This instrument is kept for the **kohănīm**, those who serve at the sanctuary. The Ləwiyyim have the harps, the lyres and the cymbals. The rule is old: “*The sons of ʾAhăřon, the **kohănīm**, will blow the trumpets*” (*Numbers* 10:8).
+Seven **kohănīm** walk in front of the ark of **ʾĔlohīm** and blow the trumpet. ʿĂmāsay is in the middle, the fourth (*1 Chronicles* 15:24). This instrument is kept for the **kohănīm**, those who serve at the sanctuary. The [[Lewi|Ləwiyyim]] have the harps, the lyres and the cymbals. The rule is old: “*The sons of [[ʾAharon|ʾAhăřon]], the **kohănīm**, will blow the trumpets*” (*Numbers* 10:8).
 
 ## The same name
 

@@ -6,7 +6,7 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Boʿaz* / בֹּעַז) — ==the etymology is not certain==. Some hear in it *ʿoz* (*ʿoz* / עֹז), ==strength==: *bō ʿoz*, “in him, strength”, or *bə-ʿoz*, “with strength”. Others think of a word that would speak of swiftness. The text does not explain it, and the ONT does not decide.
 
@@ -20,7 +20,7 @@ He sees a woman gleaning whom he does not know, and asks whose she is. He alread
 
 ### The night on the threshing floor
 
-At midnight he wakes with a start: ==an **ʾishshāh** is lying at his feet==. “Who are you?” — “I am Řūth your servant; spread your wing over your servant, for you are a *goʾél*.”
+At midnight he wakes with a start: ==an **ʾishshāh** is lying at his feet==. “Who are you?” — “I am [[Rut|Řūth]] your servant; spread your wing over your servant, for you are a *goʾél*.”
 
 He answers with a blessing, and with a scruple. There is a *goʾél* closer than he is. ==He will not go ahead of him.==
 

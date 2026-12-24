@@ -6,15 +6,15 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Apellēs* / Ἀπελλῆς). No se sabe qué significa este nombre.
 
 ## Un hombre puesto a prueba
 
-A Shāʾūl le bastan cuatro palabras griegas para presentarlo: «*Apellēs, el probado en el Ungido*» (*Romanos* 16:10). El Ungido es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+A [[Shaʾul-de-Tarsos|Shāʾūl]] le bastan cuatro palabras griegas para presentarlo: «*Apellēs, el probado en el Ungido*» (*Romanos* 16:10). El Ungido es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
-«Probado» se dice de lo que se ha puesto a prueba y ha resistido, como una moneda que se comprueba. Apellēs atravesó, pues, algo difícil. ¿Qué, y cuándo? La carta no lo dice. Los de Rōmē, que la recibían, quizá lo sabían.
+«Probado» se dice de lo que se ha puesto a prueba y ha resistido, como una moneda que se comprueba. Apellēs atravesó, pues, algo difícil. ¿Qué, y cuándo? La carta no lo dice. Los de [[Rome|Rōmē]], que la recibían, quizá lo sabían.
 
 ## Cómo lo sabemos
 

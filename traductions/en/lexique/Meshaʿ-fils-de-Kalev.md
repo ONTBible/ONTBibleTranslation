@@ -7,21 +7,21 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Méshāʿ* / מֵישָׁע). The name means “deliverance”.
 
 ## The father of Zīf
 
-Méshāʿ is the firstborn of [[Kalev-fils-de-Ḥetsron|Kālév]], in this part of the list. He is “*father of Zīf*” (*1 Chronicles* 2:42).
+Méshāʿ is the firstborn of [[Kalev-fils-de-Ḥetsron|Kālév]], in this part of the list. He is “*father of [[Zif|Zīf]]*” (*1 Chronicles* 2:42).
 
-Zīf is a village south of Ḥèvřōn. When Dāwid was fleeing from king Shāʾūl, he hid in the heights, close by. The people of Zīf went and informed on him (*1 Samuel* 23:19). So Méshāʿ is the ancestor, or the founder, of this village. [[Meshaʿ-roi-de-Moʾav|A king of Mōʾāv]] bears almost the same name.
+[[Zif|Zīf]] is a village south of [[Ḥevron|Ḥèvřōn]]. When [[Dawid|Dāwid]] was fleeing from king [[Shaʾul-fils-de-Qish|Shāʾūl]], he hid in the heights, close by. The people of [[Zif|Zīf]] went and informed on him (*1 Samuel* 23:19). So Méshāʿ is the ancestor, or the founder, of this village. [[Meshaʿ-roi-de-Moʾav|A king of Mōʾāv]] bears almost the same name.
 
 ## See also
 
 House: [[Kalev-fils-de-Ḥetsron|Kālév]], the father.
 
-Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] and [[Geshan|Géshān]], and others.
+His brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] and [[Tirḥanah|Tiřḥănāh]], and others.
 
 Son: [[Mareshah-pere-de-Ḥevron|Māřéshāh]].
 

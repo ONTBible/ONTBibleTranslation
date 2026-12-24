@@ -1,0 +1,45 @@
+# ʾĔlīshāmāʿ、Yəqamyāhの息子
+
+## 発音
+
+*ʾe-li-sha-MAʿ* — *MAʿ*を強く発音します。
+
+- *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
+- *sh*：「シャ」の最初の音です。
+- *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
+
+## **Shém**（名）
+
+(*ʾĔlīshāmāʿ* / אֱלִישָׁמָע)は「**ʾÉl**は聞いた」という意味です。**ʾÉl**は、単数の形の、神の名です。
+
+## 一覧の終わり
+
+しもべの[[Yarḥaʿ|Yařḥāʿ]]から始まった長い系図は、ここで止まります。[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]の息子ʾĔlīshāmāʿは、十三番目で最後の名です（*歴代誌上* 2:41）。
+
+一覧は、それが作られた時点で終わることがよくあります。ʾĔlīshāmāʿか、その子どもたちが、どこから来たのかを示す必要があったのかもしれません。[[Sheshan|Shéshān]]の娘を通して、[[Yehudah|Yəhūdāh]]から来たのだ、と。これは推測です。書はすぐに、[[Kalev-fils-de-Ḥetsron|Kālév]]の息子たちに移ります。
+
+## あわせて読む
+
+家：父[[Yeqamyah-fils-de-Shallum|Yəqamyāh]]。
+
+## 同じ名の人
+
+ほかに5人がこの名を持っています。
+
+- [[ʾElishamaʿ-fils-de-Dawid|ʾĔlīshāmāʿ、Dāwidの息子]]
+- [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ、ʿAmmīhūdの息子]]
+- [[ʾElishamaʿ-kohen-sous-Yehoshafat|ʾĔlīshāmāʿ、Yəhōshāfātの時代のkohén]]
+- [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ、Yəhōyāqīmの書記]]
+- [[ʾElishamaʿ-pere-de-Netanyah|ʾĔlīshāmāʿ、Nəthanyāhの父]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֱלִישָׁמָעの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · אֱלִישָׁמָע
+
+この名を持つ人は何人もいます。476番は、その全員に共通の番号です。

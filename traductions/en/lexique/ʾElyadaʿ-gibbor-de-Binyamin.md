@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyādāʿ* / אֶלְיָדָע) means “God knows”.
 
 ## Bows and shields
 
-Three of the five commanders of Yəhōshāfāt's army are of Yəhūdāh. The last two are of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the neighboring tribe, north of Yəřūshālayim. ʾÈlyādāʿ is the first of the two.
+Three of the five commanders of [[Yehoshafat|Yəhōshāfāt]]'s army are of [[Yehudah|Yəhūdāh]]. The last two are of [[Binyamin|Binyāmin]], the neighboring tribe, north of [[Yerushalayim|Yəřūshālayim]]. ʾÈlyādāʿ is the first of the two.
 
 He is called a “***gibbōř** of worth*”, a powerful fighter. His two hundred thousand men are “*armed with the bow and the shield*” (*2 Chronicles* 17:17). It is the only troop in the list whose weapons we know.
 

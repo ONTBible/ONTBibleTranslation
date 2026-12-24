@@ -6,7 +6,7 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Bévay* / בֵּבַי). We do not know what this name means. It may come from a language other than Hebrew.
 
@@ -14,7 +14,7 @@
 
 Bévay is the eighth of the leaders of the people on the written pledge, after [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] (*Nehemiah* 10:16 (10:15)).
 
-The family [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] had returned from Bāvèl with 623 men (*Ezra* 2:11). Long after, twenty-eight others make the journey with ʿÈzřāʾ (*Ezra* 8:11). The Bévay of the document may be their leader, or a man who signs for them all.
+The family [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] had returned from [[Bavel|Bāvèl]] with 623 men (*Ezra* 2:11). Long after, twenty-eight others make the journey with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:11). The Bévay of the document may be their leader, or a man who signs for them all.
 
 ## The same name
 

@@ -7,15 +7,15 @@
 - *be*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bənāyāh* / בְּנָיָה). El nombre significa «Yāh ha construido». *Yāh* es una forma corta de **YHWH**.
 
 ## El último de los siete
 
-Bənāyāh cierra una línea de siete nombres, todos jefes de la tribu de Shimʿōn (*1 Crónicas* 4:36). Es citado después de [[Yesimiʾel|Yəsīmiʾél]].
+Bənāyāh cierra una línea de siete nombres, todos jefes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:36). Es citado después de [[Yesimiʾel|Yəsīmiʾél]].
 
-El texto dice de estos hombres que «*vinieron por sus nombres*»: cada uno está inscrito, uno por uno, como jefe de su clan (*1 Crónicas* 4:38). Es todo lo que se sabe de Bənāyāh. El nombre era corriente. El más célebre que lo lleva es un combatiente de Dāwid, más de dos siglos antes que él.
+El texto dice de estos hombres que «*vinieron por sus nombres*»: cada uno está inscrito, uno por uno, como jefe de su clan (*1 Crónicas* 4:38). Es todo lo que se sabe de Bənāyāh. El nombre era corriente. El más célebre que lo lleva es un combatiente de [[Dawid|Dāwid]], más de dos siglos antes que él.
 
 ## El mismo nombre
 

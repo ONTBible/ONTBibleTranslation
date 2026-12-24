@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾAřmonī* / אַרְמֹנִי). El nombre significa «el del palacio», de *ʾařmōn*, el palacio fortificado.
 
 ## Entregado con otros seis
 
-El hambre dura desde hace tres años. **YHWH** da la razón: [[Shaʾul-fils-de-Qish|Shāʾūl]] hizo morir a gente de Givʿōn, a pesar de un juramento. Ellos reclaman siete hombres de su descendencia.
+El hambre dura desde hace tres años. **YHWH** da la razón: [[Shaʾul-fils-de-Qish|Shāʾūl]] hizo morir a gente de [[Givʿon|Givʿōn]], a pesar de un juramento. Ellos reclaman siete hombres de su descendencia.
 
-[[Dawid|Dāwid]] les entrega a ʾAřmonī, a su hermano [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]] y a cinco nietos de Shāʾūl (*2 Samuel* 21:8). Les dan muerte juntos, en la montaña, al principio de la siega de la cebada. ==Su madre, [[Ritspah|Řitspāh]], se queda junto a los cuerpos y ahuyenta a las aves y a las bestias hasta que vuelve la lluvia== (*2 Samuel* 21:10).
+[[Dawid|Dāwid]] les entrega a ʾAřmonī, a su hermano [[Mefivoshet-fils-de-Shaʾul|Məfivoshèth]] y a cinco nietos de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*2 Samuel* 21:8). Les dan muerte juntos, en la montaña, al principio de la siega de la cebada. ==Su madre, [[Ritspah|Řitspāh]], se queda junto a los cuerpos y ahuyenta a las aves y a las bestias hasta que vuelve la lluvia== (*2 Samuel* 21:10).
 
 ## Ver también
 

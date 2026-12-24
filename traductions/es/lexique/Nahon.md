@@ -17,9 +17,9 @@ Es todo lo que sabremos de él. Estaba de pie, el otro estaba en el suelo, y no 
 
 ## Otro dios por el suelo
 
-La Biblia cuenta una caída parecida. Los [[Pelishtim|Pəlishtīm]] han puesto el arca de **YHWH** al lado de Dāgōn, su dios. Por la mañana, «*he aquí que Dāgōn había caído sobre su rostro, en tierra*» (*1 Samuel* 5:3). Lo levantan. Al día siguiente ha vuelto a caer, y ==su cabeza está cortada== (5:4).
+La Biblia cuenta una caída parecida. Los [[Pelishtim|Pəlishtīm]] han puesto el arca de **YHWH** al lado de [[Dagon|Dāgōn]], su dios. Por la mañana, «*he aquí que [[Dagon|Dāgōn]] había caído sobre su rostro, en tierra*» (*1 Samuel* 5:3). Lo levantan. Al día siguiente ha vuelto a caer, y ==su cabeza está cortada== (5:4).
 
-También aquí el dios de piedra está en el suelo, lo levantan, y ==su cabeza se desprende==. El libro no cita ese viejo relato. Pero hay una diferencia: Dāgōn cayó ante **YHWH**. Merumath, en cambio, solo cayó ante ==un trozo de hierro==.
+También aquí el dios de piedra está en el suelo, lo levantan, y ==su cabeza se desprende==. El libro no cita ese viejo relato. Pero hay una diferencia: [[Dagon|Dāgōn]] cayó ante **YHWH**. [[Merumath]], en cambio, solo cayó ante ==un trozo de hierro==.
 
 ## Un nombre que cambia de copia en copia
 

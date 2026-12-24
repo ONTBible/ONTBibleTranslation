@@ -10,15 +10,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yəhōʿaddān* / יְהוֹעַדָּן). The beginning of the name, *Yəhō*, is a short form of **YHWH**. The meaning of the rest is not certain. It recalls a Hebrew word that means “pleasure”.
 
 ## The mother of a mèlèkh
 
-Yəhōʿaddān is from Yəřūshālayim. Her son [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] becomes **mèlèkh** of Yəhūdāh at twenty-five (*2 Chronicles* 25:1). The book names the mother beside the son, as it does for most of the **məlākhīm** of Yəhūdāh.
+Yəhōʿaddān is from [[Yerushalayim|Yəřūshālayim]]. Her son [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] becomes **mèlèkh** of [[Yehudah|Yəhūdāh]] at twenty-five (*2 Chronicles* 25:1). The book names the mother beside the son, as it does for most of the **məlākhīm** of [[Yehudah|Yəhūdāh]].
 
-The reign begins after a murder. The father, [[Yoʾash|Yōʾāsh]], was killed in his bed by his servants. ʾĂmatsyāhū puts the guilty men to death, but he lets their children live (*2 Chronicles* 25:3-4). *2 Kings* 14:2 also mentions Yəhōʿaddān, with a slightly different spelling.
+The reign begins after a murder. The father, [[Yoʾash|Yōʾāsh]], was killed in his bed by his servants. [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]] puts the guilty men to death, but he lets their children live (*2 Chronicles* 25:3-4). *2 Kings* 14:2 also mentions Yəhōʿaddān, with a slightly different spelling.
 
 ## See also
 

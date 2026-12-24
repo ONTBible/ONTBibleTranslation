@@ -9,27 +9,27 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Řəmalyāhū* / רְמַלְיָהוּ). El final del nombre, *Yāhū*, es una forma corta de **YHWH**. No se sabe qué significa el principio.
 
 ## El padre de Pèqaḥ
 
-Řəmalyāhū aparece trece veces en la Biblia, y nunca solo. Es siempre el padre de [[Peqaḥ|Pèqaḥ]], el oficial que mató a su **mèlèkh** para reinar en Shoməřōn (*2 Reyes* 15:25). No se le da ninguna ciudad, ningún oficio, ningún cargo. Antes de este hijo, nadie de la familia había sido **mèlèkh**.
+Řəmalyāhū aparece trece veces en la Biblia, y nunca solo. Es siempre el padre de [[Peqaḥ|Pèqaḥ]], el oficial que mató a su **mèlèkh** para reinar en [[Shomron|Shoməřōn]] (*2 Reyes* 15:25). No se le da ninguna ciudad, ningún oficio, ningún cargo. Antes de este hijo, nadie de la familia había sido **mèlèkh**.
 
-El libro de los *Reyes* emplea la fórmula completa, «Pèqaḥ, hijo de Řəmalyāhū». Se encuentra al principio del reinado y a su final. Sirve también para fechar el reinado de otro, [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], en Yəřūshālayim (*2 Reyes* 15:32).
+El libro de los *Reyes* emplea la fórmula completa, «[[Peqaḥ|Pèqaḥ]], hijo de Řəmalyāhū». Se encuentra al principio del reinado y a su final. Sirve también para fechar el reinado de otro, [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 15:32).
 
 ## «El hijo de Řəmalyāhū»
 
-En el libro de *Isaías* ocurre otra cosa. Pèqaḥ y [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de ʾĂřām, amenazan Yəřūshālayim. Yəshaʿyāhū, el **nāvīʾ**, viene a hablar con [[ʾAḥaz|ʾĀḥāz]], el **mèlèkh** que tiene miedo.
+En el libro de *Isaías* ocurre otra cosa. [[Peqaḥ|Pèqaḥ]] y [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]], amenazan [[Yerushalayim|Yəřūshālayim]]. [[Yeshaʿyahu|Yəshaʿyāhū]], el **nāvīʾ**, viene a hablar con [[ʾAḥaz|ʾĀḥāz]], el **mèlèkh** que tiene miedo.
 
-Nombra a Řətsīn por su nombre. Al otro lo llama solo «el hijo de Řəmalyāhū» (*Isaías* 7:4-5). ==El nombre del padre ocupa el lugar del nombre del **mèlèkh**.== Es quizá una señal de desprecio, porque Pèqaḥ no es hijo de **mèlèkh**.
+Nombra a [[Retsin-roi-d-ʾAram|Řətsīn]] por su nombre. Al otro lo llama solo «el hijo de Řəmalyāhū» (*Isaías* 7:4-5). ==El nombre del padre ocupa el lugar del nombre del **mèlèkh**.== Es quizá una señal de desprecio, porque [[Peqaḥ|Pèqaḥ]] no es hijo de **mèlèkh**.
 
-La frase más llamativa dice: «*La cabeza de ʾÈfřayim es Shoməřōn, y la cabeza de Shoməřōn es el hijo de Řəmalyāhū*» (*Isaías* 7:9). Un país, una ciudad, un hombre: el ataque no tiene nada más detrás, y fracasará.
+La frase más llamativa dice: «*La cabeza de [[ʾEfrayim|ʾÈfřayim]] es [[Shomron|Shoməřōn]], y la cabeza de [[Shomron|Shoməřōn]] es el hijo de Řəmalyāhū*» (*Isaías* 7:9). Un país, una ciudad, un hombre: el ataque no tiene nada más detrás, y fracasará.
 
 ## Las aguas mansas
 
-Más adelante, **YHWH** reprocha al pueblo haber rechazado las aguas de Shiloaḥ, que corren mansamente, y alegrarse de Řətsīn y del hijo de Řəmalyāhū (*Isaías* 8:6). Shiloaḥ es el agua que abastece a Yəřūshālayim. Después de eso, su nombre ya no aparece.
+Más adelante, **YHWH** reprocha al pueblo haber rechazado las aguas de [[Shiloaḥ]], que corren mansamente, y alegrarse de [[Retsin-roi-d-ʾAram|Řətsīn]] y del hijo de Řəmalyāhū (*Isaías* 8:6). [[Shiloaḥ]] es el agua que abastece a [[Yerushalayim|Yəřūshālayim]]. Después de eso, su nombre ya no aparece.
 
 ## Ver también
 

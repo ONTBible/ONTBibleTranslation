@@ -6,7 +6,7 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Shālèf* / שָׁלֶף). Se oye en él *shālaf* (שָׁלַף), ==sacar fuera==. Es casi siempre el gesto de la espada. En *Jueces* 8:20, un muchacho muy joven «*no sacó su espada, porque tenía miedo*».
 

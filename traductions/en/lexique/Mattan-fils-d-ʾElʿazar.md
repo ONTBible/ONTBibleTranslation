@@ -7,7 +7,7 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattān* / מַתָּן | *Matthan* / Ματθάν). The Greek text transcribes a Hebrew name, which means “gift”.
 
@@ -15,7 +15,7 @@
 
 Mattān is the son of [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] and the father of [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Matthew* 1:15). So he is the grandfather of [[Yosef-epoux-de-Miryam|Yōséf]].
 
-Luke's list gives Yōséf another grandfather, [[Mattat-pere-de-ʿEli|Matthat]] (*Luke* 3:24). The two names are alike, and people have wondered whether this was the same man. But their fathers are different: ʾÈlʿāzāř for one, Léwī for the other. The text does not allow us to decide.
+Luke's list gives [[Yosef-epoux-de-Miryam|Yōséf]] another grandfather, [[Mattat-pere-de-ʿEli|Matthat]] (*Luke* 3:24). The two names are alike, and people have wondered whether this was the same man. But their fathers are different: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] for one, [[Lewi-fils-de-Malki|Léwī]] for the other. The text does not allow us to decide.
 
 ## See also
 

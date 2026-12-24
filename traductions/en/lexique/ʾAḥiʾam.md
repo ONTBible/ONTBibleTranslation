@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīʾām* / אֲחִיאָם). The name may mean “brother of the mother”, that is, the uncle.
 
 ## A Hăřāřī
 
-ʾĂḥīʾām is one of the Thirty, Dāwid's elite troop. He is a Hăřāřī, a surname that may come from *hař*, the mountain. Two other men in the list also have it, among them [[Shammah-le-Harari|Shammāh]], named just before him (*2 Samuel* 23:33).
+ʾĂḥīʾām is one of the Thirty, [[Dawid|Dāwid]]'s elite troop. He is a [[Harari|Hăřāřī]], a byname that may come from *hař*, the mountain. Two other men in the list also have it, among them [[Shammah-le-Harari|Shammāh]], named just before him (*2 Samuel* 23:33).
 
 His father is called [[Sharar|Shāřāř]]. In the other list, he becomes *Sākhāř* (*1 Chronicles* 11:35). No story tells what ʾĂḥīʾām did.
 

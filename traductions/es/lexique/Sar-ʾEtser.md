@@ -8,15 +8,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
-(*Sař-ʾÈtsèř* / שַׂר־אֶצֶר). Es un nombre de ʾAshshūř o de Bāvèl. No se sabe qué significa. Un hijo del **mèlèkh** Sanḥéřīv lleva casi el mismo (*2 Reyes* 19:37).
+(*Sař-ʾÈtsèř* / שַׂר־אֶצֶר). Es un nombre de [[ʾAssur|ʾAshshūř]] o de [[Bavel|Bāvèl]]. No se sabe qué significa. Un hijo del **mèlèkh** [[Sanḥeriv|Sanḥéřīv]] lleva casi el mismo (*2 Reyes* 19:37).
 
 ## Un versículo, dos lecturas
 
-Sař-ʾÈtsèř tiene un nombre de allá y una pregunta de aquí. Con [[Regem-Melekh|Řègèm Mèlèkh]], viene a preguntar a Yəřūshālayim si hay que seguir ayunando (*Zacarías* 7:2-3).
+Sař-ʾÈtsèř tiene un nombre de allá y una pregunta de aquí. Con [[Regem-Melekh|Řègèm Mèlèkh]], viene a preguntar a [[Yerushalayim|Yəřūshālayim]] si hay que seguir ayunando (*Zacarías* 7:2-3).
 
-La frase hebrea empieza por «*Y envió Béth ʾÉl Sař-ʾÈtsèř*». Se puede entender que la ciudad de Béth ʾÉl envió a Sař-ʾÈtsèř. También se puede leer todo de un bloque: quien envía sería un hombre llamado Béth-ʾÉl-Sař-ʾÈtsèř. El texto permite las dos cosas.
+La frase hebrea empieza por «*Y envió Béth ʾÉl Sař-ʾÈtsèř*». Se puede entender que la ciudad de [[Bet-ʾEl|Béth ʾÉl]] envió a Sař-ʾÈtsèř. También se puede leer todo de un bloque: quien envía sería un hombre llamado Béth-ʾÉl-Sař-ʾÈtsèř. El texto permite las dos cosas.
 
 ## Cómo lo sabemos
 

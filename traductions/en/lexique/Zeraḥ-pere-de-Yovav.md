@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Zèřaḥ* / זֶרַח). The name means “rising”, like the rising of the sun.
 
 ## A man of Botsřāh
 
-Zèřaḥ is the father of [[Yovav-fils-de-Zeraḥ|Yōvāv]], the second **mèlèkh** of ʾĔdōm. The verse gives this family a town, Botsřāh (*Genesis* 36:33; *1 Chronicles* 1:44). It does not say whether Zèřaḥ held an office there.
+Zèřaḥ is the father of [[Yovav-fils-de-Zeraḥ|Yōvāv]], the second **mèlèkh** of [[ʾEdom|ʾĔdōm]]. The verse gives this family a town, [[Botsrah|Botsřāh]] (*Genesis* 36:33; *1 Chronicles* 1:44). It does not say whether Zèřaḥ held an office there.
 
-The grandson of ʿÉsāw who is also called [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] was a clan leader in the same country. He is perhaps the same man. Twenty verses separate the two mentions, and the text does not bring them together.
+The grandson of [[ʿEsaw|ʿÉsāw]] who is also called [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] was a clan leader in the same country. He is perhaps the same man. Twenty verses separate the two mentions, and the text does not bring them together.
 
 ## See also
 

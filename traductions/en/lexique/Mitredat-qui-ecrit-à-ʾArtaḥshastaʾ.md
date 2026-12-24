@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *řuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
-(*Mithřədāth* / מִתְרְדָת). It is a name from Pāřas, the great kingdom of the east. The Bible does not give its meaning.
+(*Mithřədāth* / מִתְרְדָת). It is a name from [[Paras|Pāřas]], the great kingdom of the east. The Bible does not give its meaning.
 
 ## The second signer
 
 Mithřədāth writes to the **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] with [[Bishlam|Bishlām]], [[Taveʾel|Tāvəʾél]] and other companions (*Ezra* 4:7). We know neither what office he held, nor where he lived.
 
-The same book speaks of another [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], an earlier one. That one was treasurer of the **mèlèkh** Kōřèsh. He counted the objects of the house of **YHWH** that were being sent back to Yəřūshālayim (*Ezra* 1:8).
+The same book speaks of another [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], an earlier one. That one was treasurer of the **mèlèkh** [[Koresh|Kōřèsh]]. He counted the objects of the house of **YHWH** that were being sent back to [[Yerushalayim|Yəřūshālayim]] (*Ezra* 1:8).
 
 ## The same name
 

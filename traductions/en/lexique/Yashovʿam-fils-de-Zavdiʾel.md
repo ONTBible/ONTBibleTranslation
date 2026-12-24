@@ -9,19 +9,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yāshovʿām* / יָשׇׁבְעָם) may mean “the people will return”. We recognize in it the word *ʿam*, “people”.
 
 ## One spear against three hundred
 
-Some men helped Dāwid to become **mèlèkh**, king. Their list begins with him. He swung his spear against three hundred men, and they fell “*in a single time*” (*1 Chronicles* 11:11). He is a **gibbōř**, a man whose strength carries weight.
+Some men helped [[Dawid|Dāwid]] to become **mèlèkh**, king. Their list begins with him. He swung his spear against three hundred men, and they fell “*in a single time*” (*1 Chronicles* 11:11). He is a **gibbōř**, a man whose strength carries weight.
 
 *2 Samuel* 23:8 tells almost the same thing, with differences. There the dead are eight hundred. And the name is not the same: we read Yoshév ba-Shèvèth. The two names begin with the same letters. A copyist may have misread.
 
 ## The first month
 
-Later, [[Dawid|Dāwid]] divides his army into twelve divisions. Each serves for one month. Yāshovʿām commands the first, in the first month of the year: 24,000 men (*1 Chronicles* 27:2). That is where we learn his father's name, [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]]. He descends from Pèrèts, like Dāwid (*1 Chronicles* 27:3).
+Later, [[Dawid|Dāwid]] divides his army into twelve divisions. Each serves for one month. Yāshovʿām commands the first, in the first month of the year: 24,000 men (*1 Chronicles* 27:2). That is where we learn his father's name, [[Zavdiʾel-pere-de-Yashovʿam|Zavdīʾél]]. He descends from Pèrèts, like [[Dawid|Dāwid]] (*1 Chronicles* 27:3).
 
 ## See also
 

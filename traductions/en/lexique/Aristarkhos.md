@@ -8,21 +8,21 @@
 - *s*: always as in “sun”, and it is heard at the end of the word.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Aristarkhos* / Ἀρίσταρχος) is a Greek name: *aristos*, the best, and *arkhō*, to rule. “The one who rules best.”
 
 ## Dragged to the theater
 
-Aristarkhos is from Thessalonikē, in Makedonia. He travels with [[Shaʾul-de-Tarsos|Shāʾūl]]. At Efesos, the goldsmiths stir up the city against their group. The crowd seizes Aristarkhos and [[Gaios-de-Makedonia|Gaios]], and drags them to the theater (*Acts of the Apostles* 19:29). The town clerk finally calms everyone and acknowledges that these men have neither robbed nor insulted the goddess (*Acts of the Apostles* 19:37).
+Aristarkhos is from [[Thessalonike|Thessalonikē]], in [[Makedonia]]. He travels with [[Shaʾul-de-Tarsos|Shāʾūl]]. At [[Efesos]], the goldsmiths stir up the city against their group. The crowd seizes Aristarkhos and [[Gaios-de-Makedonia|Gaios]], and drags them to the theater (*Acts of the Apostles* 19:29). The town clerk finally calms everyone and acknowledges that these men have neither robbed nor insulted the goddess (*Acts of the Apostles* 19:37).
 
 ## On the prisoner's ship
 
-He sets out again with Shāʾūl toward Yəřūshālayim, among seven companions (*Acts of the Apostles* 20:4). At least two years later, Shāʾūl, a prisoner, is put on board for Rōmē. ==Aristarkhos boards the same ship==: “*there was with us Aristarkhos, a Macedonian of Thessalonikē*” (*Acts of the Apostles* 27:2). The text does not say whether he is a prisoner too, or whether he goes all the way.
+He sets out again with [[Shaʾul-de-Tarsos|Shāʾūl]] toward [[Yerushalayim|Yəřūshālayim]], among seven companions (*Acts of the Apostles* 20:4). At least two years later, [[Shaʾul-de-Tarsos|Shāʾūl]], a prisoner, is put on board for [[Rome|Rōmē]]. ==Aristarkhos boards the same ship==: “*there was with us Aristarkhos, a Macedonian of [[Thessalonike|Thessalonikē]]*” (*Acts of the Apostles* 27:2). The text does not say whether he is a prisoner too, or whether he goes all the way.
 
 ## Named in two letters
 
-From his prison, Shāʾūl writes to the city of Kolossai. He passes on the greeting of Aristarkhos, “*my fellow prisoner*” (*Colossians* 4:10). Aristarkhos counts among the few men of the **mīlāh**, circumcision, who are then working with him and comforting him (*Colossians* 4:11). In the letter to Philemon, he sends his greeting again. Shāʾūl names him among his fellow workers, between [[Markos]] and [[Demas|Dēmas]] (*Philemon* 1:24).
+From his prison, [[Shaʾul-de-Tarsos|Shāʾūl]] writes to the city of [[Kolossai]]. He passes on the greeting of Aristarkhos, “*my fellow prisoner*” (*Colossians* 4:10). Aristarkhos counts among the few men of the **mīlāh**, circumcision, who are then working with him and comforting him (*Colossians* 4:11). In the letter to Philemon, he sends his greeting again. [[Shaʾul-de-Tarsos|Shāʾūl]] names him among his fellow workers, between [[Markos]] and [[Demas|Dēmas]] (*Philemon* 1:24).
 
 ## How we know this
 

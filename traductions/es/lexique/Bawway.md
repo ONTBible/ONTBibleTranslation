@@ -7,15 +7,15 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *ww*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Bawway* / בַּוַּי). No se sabe qué significa este nombre. Viene quizá de la lengua de Pāřas.
+(*Bawway* / בַּוַּי). No se sabe qué significa este nombre. Viene quizá de la lengua de [[Paras|Pāřas]].
 
 ## La otra mitad de Qəʿīlāh
 
-Bawway es el **sař**, el jefe, de una mitad del distrito de Qəʿīlāh. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] manda la otra. Las dos mitades reparan la muralla de Yəřūshālayim una al lado de la otra (*Nehemías* 3:17-18).
+Bawway es el **sař**, el jefe, de una mitad del distrito de [[Qeʿilah|Qəʿīlāh]]. [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]] manda la otra. Las dos mitades reparan la muralla de [[Yerushalayim|Yəřūshālayim]] una al lado de la otra (*Nehemías* 3:17-18).
 
-Seis versículos más adelante, [[Binnuy-fils-de-Ḥenadad|Binnūy]], hijo de Ḥénādād también él, repara «*un segundo tramo*» (*Nehemías* 3:24). En hebreo, los dos nombres se parecen. Quizá es el mismo hombre, cuyo nombre fue mal copiado, o bien dos hermanos.
+Seis versículos más adelante, [[Binnuy-fils-de-Ḥenadad|Binnūy]], hijo de [[Ḥenadad-pere-de-Binnuy|Ḥénādād]] también él, repara «*un segundo tramo*» (*Nehemías* 3:24). En hebreo, los dos nombres se parecen. Quizá es el mismo hombre, cuyo nombre fue mal copiado, o bien dos hermanos.
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 
-## El shém
+## El **Shém**
 
 (*Kəlūhū* / כְּלוּהוּ): no se sabe qué significa este nombre.
 

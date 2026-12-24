@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Roufos* / Ῥοῦφος). It is a Latin name, *Rufus*, written in Greek letters: “the red-haired one”.
 
 ## The Roufos of Rōmē?
 
-Roufos is named once, with his brother [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]. Their father is the man the soldiers forced to carry the cross of Yéshūaʿ (*Mark* 15:21).
+Roufos is named once, with his brother [[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]]. Their father is the man the soldiers forced to carry the cross of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mark* 15:21).
 
-A [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] also appears in the letter that Shāʾūl sends to Rōmē. He greets him, with “*his mother and mine*” (*Romans* 16:13). Is he the same man? Nothing proves it. The name was very widespread among people who spoke Latin.
+A [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] also appears in the letter that [[Shaʾul-de-Tarsos|Shāʾūl]] sends to [[Rome|Rōmē]]. He greets him, with “*his mother and mine*” (*Romans* 16:13). Is he the same man? Nothing proves it. The name was very widespread among people who spoke Latin.
 
 ## See also
 

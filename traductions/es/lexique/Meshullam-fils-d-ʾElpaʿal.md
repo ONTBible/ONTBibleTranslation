@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
 ## Tres veces en Binyāmin
 
-Məshullām es el segundo hijo de [[ʾElpaʿal|ʾÈlpaʿal]] en la segunda parte de la lista, después de [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]] (*1 Crónicas* 8:17). El nombre gustaba en su tribu. En el capítulo siguiente, entre la gente de Binyāmin que vive en Yəřūshālayim, se encuentra todavía [[Meshullam-fils-de-Hodawyah|un Məshullām]], y luego [[Meshullam-fils-de-Shefatyah|otro]] (*1 Crónicas* 9:7-8). No son hijos suyos: el texto da el nombre de sus padres.
+Məshullām es el segundo hijo de [[ʾElpaʿal|ʾÈlpaʿal]] en la segunda parte de la lista, después de [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]] (*1 Crónicas* 8:17). El nombre gustaba en su tribu. En el capítulo siguiente, entre la gente de [[Binyamin|Binyāmin]] que vive en [[Yerushalayim|Yəřūshālayim]], se encuentra todavía [[Meshullam-fils-de-Hodawyah|un Məshullām]], y luego [[Meshullam-fils-de-Shefatyah|otro]] (*1 Crónicas* 9:7-8). No son hijos suyos: el texto da el nombre de sus padres.
 
 ## Ver también
 

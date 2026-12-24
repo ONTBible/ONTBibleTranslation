@@ -8,15 +8,15 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zattūʾ* / זַתּוּא). No se sabe qué significa este nombre.
 
 ## Un juramento
 
-Zattūʾ es el cuarto de los jefes del pueblo en el compromiso escrito, entre [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām]] y [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī]] (*Nehemías* 10:15 (10:14)). Una familia [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] había vuelto de Bāvèl en el primer regreso. Quizá él sea su jefe.
+Zattūʾ es el cuarto de los jefes del pueblo en el compromiso escrito, entre [[ʿElam-chef-du-peuple-sous-Neḥemyah|ʿÉlām]] y [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī]] (*Nehemías* 10:15 (10:14)). Una familia [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] había vuelto de [[Bavel|Bāvèl]] en el primer regreso. Quizá él sea su jefe.
 
-Sellar no es un gesto ligero. Los que se comprometen aceptan un juramento, y una maldición si no cumplen su palabra. Juran caminar en la *tōřāh* dada por mano de Moshèh (*Nehemías* 10:30 (10:29)).
+Sellar no es un gesto ligero. Los que se comprometen aceptan un juramento, y una maldición si no cumplen su palabra. Juran caminar en la *tōřāh* dada por mano de [[Mosheh|Moshèh]] (*Nehemías* 10:30 (10:29)).
 
 ## El mismo nombre
 

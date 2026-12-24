@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Məʿōnothay* / מְעוֹנֹתַי). El nombre se parece a una palabra que significa «mis moradas». Ese sentido no es seguro.
 
 ## Un nombre sin padre
 
-El versículo 13 dice: «*los hijos de ʿOthnīʾél: Ḥăthath*». El versículo 14 prosigue: «*y Məʿōnothay engendró a ʿOfřāh*» (*1 Crónicas* 4:14). ¿De dónde sale Məʿōnothay? Quizá sea un segundo hijo de [[ʿOtniʾel|ʿOthnīʾél]], olvidado en el versículo anterior. El hebreo escribe, además, «los hijos», en plural, y solo nombra a uno. También puede ser hijo de [[Ḥatat|Ḥăthath]]. El texto no lo dice.
+El versículo 13 dice: «*los hijos de [[ʿOtniʾel|ʿOthnīʾél]]: [[Ḥatat|Ḥăthath]]*». El versículo 14 prosigue: «*y Məʿōnothay engendró a [[ʿOfrah|ʿOfřāh]]*» (*1 Crónicas* 4:14). ¿De dónde sale Məʿōnothay? Quizá sea un segundo hijo de [[ʿOtniʾel|ʿOthnīʾél]], olvidado en el versículo anterior. El hebreo escribe, además, «los hijos», en plural, y solo nombra a uno. También puede ser hijo de [[Ḥatat|Ḥăthath]]. El texto no lo dice.
 
 ## Ver también
 

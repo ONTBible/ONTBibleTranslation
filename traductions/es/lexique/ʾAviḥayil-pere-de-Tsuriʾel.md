@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל). El nombre significa «mi padre es fuerza».
 
 ## Un nombre de hombre y de mujer
 
-ʾĂvīḥayil es de la tribu de Léwī, en la rama de [[Merari|Məřāřī]]. Un solo versículo lo nombra, porque su hijo [[Tsuriʾel|Tsūřīʾél]] dirige toda esa rama en tiempos de Moshèh (*Números* 3:35).
+ʾĂvīḥayil es de la tribu de [[Lewi|Léwī]], en la rama de [[Merari|Məřāřī]]. Un solo versículo lo nombra, porque su hijo [[Tsuriʾel|Tsūřīʾél]] dirige toda esa rama en tiempos de [[Mosheh|Moshèh]] (*Números* 3:35).
 
-El nombre sirvió para hombres y para mujeres. Otras cuatro personas lo llevan en la Biblia. Entre ellas están el padre de ʾÈstéř (*Ester* 2:15) y una mujer de la casa de Dāwid, en el relato de los matrimonios del **mèlèkh** Řəḥavʿām (*2 Crónicas* 11:18).
+El nombre sirvió para hombres y para mujeres. Otras cuatro personas lo llevan en la Biblia. Entre ellas están el padre de [[ʾEster|ʾÈstéř]] (*Ester* 2:15) y una mujer de la casa de [[Dawid|Dāwid]], en el relato de los matrimonios del **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Crónicas* 11:18).
 
 ## Ver también
 

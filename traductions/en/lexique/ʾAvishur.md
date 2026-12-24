@@ -10,7 +10,7 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīshūř* / אֲבִישׁוּר). The name means “my father is a wall”. A wall protects those who are behind it.
 

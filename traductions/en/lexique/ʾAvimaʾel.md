@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīmāʾél* / אֲבִימָאֵל). It is a little sentence, and we can open it. *ʾĂvī*, the father. **ʾÉl**, at the very end. In the middle, a syllable, *mā*, like those found in names from the south of Arabia. ==“**ʾÉl** is a father.”==
 

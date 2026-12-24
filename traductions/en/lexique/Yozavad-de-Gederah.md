@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
 ## The Gədéřāthī
 
-The name was common. In the same chapter, two leaders of Mənashshèh are also called Yōzāvād, and they are named in a single sentence. Our man can be recognized by his town: he is “*the Gədéřāthī*”, the man of Gədéřāh (*1 Chronicles* 12:5 (12:4)).
+The name was common. In the same chapter, two leaders of [[Menashsheh|Mənashshèh]] are also called Yōzāvād, and they are named in a single sentence. Our man can be recognized by his town: he is “*the [[Gederah|Gədéřāthī]]*”, the man of [[Gederah|Gədéřāh]] (*1 Chronicles* 12:5 (12:4)).
 
-There is a Gədéřāh in the hills of Yəhūdāh (*Joshua* 15:36). But the troop he is counted in comes from Binyāmin. So perhaps there was another Gədéřāh, whose location is lost. [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]] is mentioned just before him.
+There is a [[Gederah|Gədéřāh]] in the hills of [[Yehudah|Yəhūdāh]] (*Joshua* 15:36). But the troop he is counted in comes from [[Binyamin|Binyāmin]]. So perhaps there was another [[Gederah|Gədéřāh]], whose location is lost. [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]] is mentioned just before him.
 
 ## The same name
 

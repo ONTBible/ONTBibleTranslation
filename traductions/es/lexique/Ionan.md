@@ -6,15 +6,15 @@
 
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Iōnan* / Ἰωνάν). No se sabe qué significa este nombre. Es quizá una forma corta de Yōḥānān, u otra manera de escribir Yōnāh. Se encuentra también la grafía *Iōnam*.
+(*Iōnan* / Ἰωνάν). No se sabe qué significa este nombre. Es quizá una forma corta de Yōḥānān, u otra manera de escribir [[Yonah|Yōnāh]]. Se encuentra también la grafía *Iōnam*.
 
 ## Seis generaciones después de Dāwid
 
-Según *Lucas*, Iōnan es el hijo de [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]] y el padre de [[Yosef-fils-de-Ionan|Yōséf]] (*Lucas* 3:30). La lista remonta después de hijo a padre hasta [[Natan-fils-de-Dawid|Nāthān]], hijo de Dāwid.
+Según *Lucas*, Iōnan es el hijo de [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]] y el padre de [[Yosef-fils-de-Ionan|Yōséf]] (*Lucas* 3:30). La lista remonta después de hijo a padre hasta [[Natan-fils-de-Dawid|Nāthān]], hijo de [[Dawid|Dāwid]].
 
-Los libros de los *Reyes* y de las *Crónicas* siguen otra rama, la de Shəlomoh. Así que a Iōnan no se lo nombra en ellos.
+Los libros de los *Reyes* y de las *Crónicas* siguen otra rama, la de [[Shelomoh|Shəlomoh]]. Así que a Iōnan no se lo nombra en ellos.
 
 ## Ver también
 

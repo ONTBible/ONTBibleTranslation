@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). The name is a wish: “may someone have pity on him”.
 
 ## Known through a son
 
-Yəřoḥām is the father of [[Yivneyah|Yivnəyāh]], one of the heads of families of Binyāmin who live at Yəřūshālayim after the return from Bāvèl (*1 Chronicles* 9:8). For the two men named next, the text goes further back in their ancestors. For Yivnəyāh, it stops at the father.
+Yəřoḥām is the father of [[Yivneyah|Yivnəyāh]], one of the heads of families of [[Binyamin|Binyāmin]] who live at [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*1 Chronicles* 9:8). For the two men named next, the text goes further back in their ancestors. For [[Yivneyah|Yivnəyāh]], it stops at the father.
 
-One chapter earlier, [[Yeroḥam-pere-de-Shamsheray|another Yəřoḥām]] of Binyāmin has six sons, in the same city. None of them is called Yivnəyāh.
+One chapter earlier, [[Yeroḥam-pere-de-Shamsheray|another Yəřoḥām]] of [[Binyamin|Binyāmin]] has six sons, in the same city. None of them is called [[Yivneyah|Yivnəyāh]].
 
 ## See also
 

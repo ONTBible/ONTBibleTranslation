@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Shaḥăřayim* / שַׁחֲרַיִם). The name probably comes from *shaḥař*, “the dawn”, with an ending that marks a pair: “two dawns”.
 
 ## Three wives and nine sons
 
-Shaḥăřayim is of the tribe of Binyāmin, but he has children “*in the countryside of Mōʾāv*”, a neighboring land, east of the Salt Sea. He first sent away two wives, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] and [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chronicles* 8:8). Then [[Ḥodesh|Ḥodèsh]], his **ʾishshāh**, gives him seven sons. All of them become leaders of families (*1 Chronicles* 8:9-10). Ḥūshīm had given him two.
+Shaḥăřayim is of the tribe of [[Binyamin|Binyāmin]], but he has children “*in the countryside of [[Moʾav|Mōʾāv]]*”, a neighboring land, east of the Salt Sea. He first sent away two wives, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] and [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chronicles* 8:8). Then [[Ḥodesh|Ḥodèsh]], his **ʾishshāh**, gives him seven sons. All of them become leaders of families (*1 Chronicles* 8:9-10). [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] had given him two.
 
-Nothing explains why he lives in Mōʾāv. Others went there because of hunger, like the family of Noʿŏmī (*Ruth* 1:1).
+Nothing explains why he lives in [[Moʾav|Mōʾāv]]. Others went there because of hunger, like the family of [[Naʿomi|Noʿŏmī]] (*Ruth* 1:1).
 
 ## See also
 

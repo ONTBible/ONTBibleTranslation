@@ -7,13 +7,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Zāham* / זָהַם): no se sabe qué significa este nombre.
 
 ## Tercer hijo de Maḥălath
 
-Zāham es nombrado después de [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]] y [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], sus dos hermanos de la misma madre (*2 Crónicas* 11:19). Su padre Řəḥavʿām es **mèlèkh** de Yəhūdāh. La familia es muy grande: dieciocho esposas, sesenta mujeres de segundo rango, veintiocho hijos y sesenta hijas (*2 Crónicas* 11:21). De todos esos hijos, el libro solo nombra a siete. Zāham es uno de ellos, y nadie más en la Biblia lleva su nombre.
+Zāham es nombrado después de [[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]] y [[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]], sus dos hermanos de la misma madre (*2 Crónicas* 11:19). Su padre [[Reḥavʿam|Řəḥavʿām]] es **mèlèkh** de [[Yehudah|Yəhūdāh]]. La familia es muy grande: dieciocho esposas, sesenta mujeres de segundo rango, veintiocho hijos y sesenta hijas (*2 Crónicas* 11:21). De todos esos hijos, el libro solo nombra a siete. Zāham es uno de ellos, y nadie más en la Biblia lleva su nombre.
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». *Yāh* es una forma corta de **YHWH**.
 
 ## Allí donde el linaje se detiene
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] es un **kohén** instalado en Yəřūshālayim después de la vuelta de Bāvèl. Dos listas dan sus antepasados, una corta, la otra larga. Las dos se detienen en Malkiyyāh, padre de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Crónicas* 9:12 y *Nehemías* 11:12).
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] es un **kohén** instalado en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]]. Dos listas dan sus antepasados, una corta, la otra larga. Las dos se detienen en Malkiyyāh, padre de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Crónicas* 9:12 y *Nehemías* 11:12).
 
-Antes del exilio, el libro de *Jeremías* conoce a un «*Pashḥūř, hijo de Malkiyyāh*», enviado por el **mèlèkh**, el rey, al **nāvīʾ** Yiřməyāhū (*Jeremías* 21:1). Son los mismos dos nombres, padre e hijo. La Biblia no dice si son los mismos dos hombres.
+Antes del exilio, el libro de *Jeremías* conoce a un «[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*, hijo de Malkiyyāh*», enviado por el **mèlèkh**, el rey, al **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 21:1). Son los mismos dos nombres, padre e hijo. La Biblia no dice si son los mismos dos hombres.
 
 ## Ver también
 

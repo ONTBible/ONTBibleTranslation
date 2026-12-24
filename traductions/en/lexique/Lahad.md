@@ -7,13 +7,13 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Lāhad* / לָהַד). We do not know what this name means.
 
 ## Two brothers for one village
 
-Lāhad is named once, after his brother [[ʾAḥumay|ʾĂḥūmay]]. Their father is [[Yaḥat-fils-de-Reʾayah|Yaḥath]], their great-grandfather [[Shoval-fils-de-Ḥur|Shōvāl]] (*1 Chronicles* 4:2). This Shōvāl is given as the father of a town, Qiřyath Yəʿāřīm (*1 Chronicles* 2:50). His descendants spread as far as Tsořʿāh, a village in the low hills. Lāhad is one of the two ancestors this village knows itself to have.
+Lāhad is named once, after his brother [[ʾAḥumay|ʾĂḥūmay]]. Their father is [[Yaḥat-fils-de-Reʾayah|Yaḥath]], their great-grandfather [[Shoval-fils-de-Ḥur|Shōvāl]] (*1 Chronicles* 4:2). This [[Shoval-fils-de-Ḥur|Shōvāl]] is given as the father of a town, [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chronicles* 2:50). His descendants spread as far as [[Tsorʿah|Tsořʿāh]], a village in the low hills. Lāhad is one of the two ancestors this village knows itself to have.
 
 ## See also
 

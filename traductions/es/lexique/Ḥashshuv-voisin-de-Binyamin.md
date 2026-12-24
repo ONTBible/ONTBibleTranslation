@@ -10,13 +10,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *shsh*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) significa «atento», el que piensa en los demás.
 
 ## Delante de su casa
 
-El barrio es el de los **kohănīm**, muy cerca de la casa del **kohén gādōl**, su jefe. Ḥashshūv vive allí con [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], y los dos levantan el muro justo delante de su casa (*Nehemías* 3:23). ¿Era él también un **kohén**? El versículo no dice nada de ello. Otro [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], hijo de Paḥath Mōʾāv, trabaja en la torre de los Hornos (*Nehemías* 3:11). Como a este no se le nombra padre, no se puede excluir que sea el mismo hombre.
+El barrio es el de los **kohănīm**, muy cerca de la casa del **kohén gādōl**, su jefe. Ḥashshūv vive allí con [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], y los dos levantan el muro justo delante de su casa (*Nehemías* 3:23). ¿Era él también un **kohén**? El versículo no dice nada de ello. Otro [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], hijo de [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], trabaja en la torre de los Hornos (*Nehemías* 3:11). Como a este no se le nombra padre, no se puede excluir que sea el mismo hombre.
 
 ## El mismo nombre
 

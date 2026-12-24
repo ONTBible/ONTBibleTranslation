@@ -9,7 +9,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavnāh* / חֲשַׁבְנָה) probably comes from *ḥāshav*, to think, to calculate. The exact meaning is not certain.
 

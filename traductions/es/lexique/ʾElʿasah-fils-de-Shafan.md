@@ -9,17 +9,17 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) significa «**ʾÉl** ha hecho».
 
 ## Una carta en el equipaje
 
-El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envía a ʾÈlʿāsāh a Bāvèl, ante Nəvūkhadnètstsař, con [[Gemaryah|Gəmařyāh]]. [[Yirmeyahu|Yiřməyāhū]] aprovecha el viaje. Les confía una carta para los de Yəhūdāh que ya han sido llevados allí (*Jeremías* 29:3).
+El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] envía a ʾÈlʿāsāh a [[Bavel|Bāvèl]], ante [[Nevukhadnettsar|Nəvūkhadnètstsař]], con [[Gemaryah|Gəmařyāh]]. [[Yirmeyahu|Yiřməyāhū]] aprovecha el viaje. Les confía una carta para los de [[Yehudah|Yəhūdāh]] que ya han sido llevados allí (*Jeremías* 29:3).
 
 La carta sorprende. Construyan casas, planten huertos, casen a sus hijos. Busquen el **shālōm** de la ciudad donde están, es decir, que nada le falte.
 
-El padre de ʾÈlʿāsāh, si se trata realmente del escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], tiene varios hijos en la corte, y otros dos salen también en defensa de Yiřməyāhū o de su libro.
+El padre de ʾÈlʿāsāh, si se trata realmente del escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], tiene varios hijos en la corte, y otros dos salen también en defensa de [[Yirmeyahu|Yiřməyāhū]] o de su libro.
 
 ## Ver también
 

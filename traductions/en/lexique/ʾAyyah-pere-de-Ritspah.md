@@ -8,17 +8,17 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾAyyāh* / אַיָּה). The name means “falcon”.
 
 ## A name attached to his daughter
 
-ʾAyyāh is known only through his daughter, [[Ritspah|Řitspāh]]. She lives with Shāʾūl, the first **mèlèkh** of Yisřāʾél, as his concubine: a companion of lower rank than a wife. The text introduces her like this: “*her name was Řitspāh, daughter of ʾAyyāh*” (*2 Samuel* 3:7).
+ʾAyyāh is known only through his daughter, [[Ritspah|Řitspāh]]. She lives with [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]], as his concubine: a companion of lower rank than a wife. The text introduces her like this: “*her name was [[Ritspah|Řitspāh]], daughter of ʾAyyāh*” (*2 Samuel* 3:7).
 
 ## Named even in mourning
 
-Many years later, the two sons of Řitspāh are put to death. She watches over their bodies for weeks. Each time the story speaks of her, it repeats her father's name. [[Dawid|Dāwid]] is told “*what Řitspāh, daughter of ʾAyyāh, had done*” (*2 Samuel* 21:11).
+Many years later, the two sons of [[Ritspah|Řitspāh]] are put to death. She watches over their bodies for weeks. Each time the story speaks of her, it repeats her father's name. [[Dawid|Dāwid]] is told “*what [[Ritspah|Řitspāh]], daughter of ʾAyyāh, had done*” (*2 Samuel* 21:11).
 
 What town was this man from? Was he still alive? No verse says.
 

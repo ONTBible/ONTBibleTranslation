@@ -7,15 +7,15 @@
 - *duh*: a very short *uh*, almost swallowed.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Dədān* / דְּדָן). We do not know what this name means.
 
 ## Caravans with his name
 
-Dədān is a grandson of [[ʾAvraham|ʾAvřāhām]] and [[Qeturah|Qətūřāh]]. His three sons bear names in the plural, like the names of peoples: ʾAshshūřim, Lətūshīm and Ləʾummīm (*Genesis* 25:3).
+Dədān is a grandson of [[ʾAvraham|ʾAvřāhām]] and [[Qeturah|Qətūřāh]]. His three sons bear names in the plural, like the names of peoples: [[ʾAshshurim|ʾAshshūřim]], [[Letushim|Lətūshīm]] and [[Leʾummim|Ləʾummīm]] (*Genesis* 25:3).
 
-Dədān is also a people of Arabia. Its caravans spend the night in the brush (*Isaiah* 21:13), and it sells saddle blankets to the city of Tsoř (*Ezekiel* 27:20). But another Dədān is a son of Řaʿmāh (*Genesis* 10:7). The text does not say which of the two this people comes from.
+Dədān is also a people of Arabia. Its caravans spend the night in the brush (*Isaiah* 21:13), and it sells saddle blankets to the city of [[Tsor|Tsoř]] (*Ezekiel* 27:20). But another [[Dedan|Dədān]] is a son of [[Raʿamah|Řaʿmāh]] (*Genesis* 10:7). The text does not say which of the two this people comes from.
 
 ## See also
 
@@ -23,7 +23,7 @@ House: [[Yoqshan|Yoqshān]], the father.
 
 Brother: [[Shevaʾ-fils-de-Yoqshan|Shəvāʾ]].
 
-His children: ʾAshshūřim, Lətūshīm and Ləʾummīm.
+His children: [[ʾAshshurim|ʾAshshūřim]], [[Letushim|Lətūshīm]] and [[Leʾummim|Ləʾummīm]].
 
 ## The same name
 

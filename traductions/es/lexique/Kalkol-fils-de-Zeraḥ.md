@@ -4,13 +4,13 @@
 
 *kal-KOL* — el acento va en *KOL*.
 
-## El shém
+## El **Shém**
 
 (*Kalkol* / כַּלְכֹּל). El nombre viene quizá del verbo *kilkél*, alimentar, mantener a alguien.
 
 ## El mismo nombre entre los sabios
 
-[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], hijo de Yəhūdāh, tiene cinco hijos. Kalkol es el cuarto (*1 Crónicas* 2:6).
+[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], tiene cinco hijos. Kalkol es el cuarto (*1 Crónicas* 2:6).
 
 Ahora bien, a un [[Kalkol-fils-de-Maḥol|Kalkol]] se lo cita en otra parte, con tres de los mismos nombres, o casi. Son hombres célebres por su sabiduría, y Shəlomoh los supera a todos. Pero a esos se los llama «*hijos de Māḥōl*» (*1 Reyes* 5:11 (4:31)). ¿Es el mismo hombre, ligado a un antepasado más lejano? ¿U otro? Los dos libros no lo dicen.
 

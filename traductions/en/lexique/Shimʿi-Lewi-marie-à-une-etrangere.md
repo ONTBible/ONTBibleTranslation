@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). The name is related to the verb *shāmaʿ*, to hear.
 
 ## An old name of Léwī
 
-In the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]], this name goes a long way back. A grandson of Léwī was already called [[Shimʿi-fils-de-Gereshon|Shimʿī]], and a whole family descended from him (*Numbers* 3:18).
+In the tribe of [[Lewi|Léwī]], this name goes a long way back. A grandson of [[Lewi-fils-de-Yaʿaqov|Léwī]] was already called [[Shimʿi-fils-de-Gereshon|Shimʿī]], and a whole family descended from him (*Numbers* 3:18).
 
-This one lives in the time of ʿÈzřāʾ. He has married a foreign woman. He is the second of the six Ləwiyyim on the list, after [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Ezra* 10:23). Two other men named Shimʿī appear on it further down, in families that are not of Léwī.
+This one lives in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. He has married a foreign woman. He is the second of the six [[Lewi|Ləwiyyim]] on the list, after [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] (*Ezra* 10:23). Two other men named Shimʿī appear on it further down, in families that are not of [[Lewi|Léwī]].
 
 ## The same name
 

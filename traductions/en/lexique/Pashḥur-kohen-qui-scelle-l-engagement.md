@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). We do not know what this name means.
 
@@ -17,7 +17,7 @@
 
 Pashḥūř is the fourth of the **kohănīm** who seal the pledge of the people (*Nehemiah* 10:4 (10:3)). A seal counts as a signature.
 
-At the first return from Bāvèl, four families of **kohănīm** had come home. One of them, “*the sons of Pashḥūř*”, numbered 1,247 men (*Nehemiah* 7:41). The man of the document probably represents it, whether he bears this name himself or signs for the family. Before the exile, another [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], also a **kohén**, had had Yiřməyāhū beaten and locked up (*Jeremiah* 20:2).
+At the first return from [[Bavel|Bāvèl]], four families of **kohănīm** had come home. One of them, “*the sons of Pashḥūř*”, numbered 1,247 men (*Nehemiah* 7:41). The man of the document probably represents it, whether he bears this name himself or signs for the family. Before the exile, another [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], also a **kohén**, had had [[Yirmeyahu|Yiřməyāhū]] beaten and locked up (*Jeremiah* 20:2).
 
 ## The same name
 

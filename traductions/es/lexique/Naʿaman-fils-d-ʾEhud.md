@@ -7,19 +7,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Naʿămān* / נַעֲמָן). El nombre viene de una palabra que significa «encanto», lo que es agradable.
 
 ## Un nombre de Binyāmin
 
-Este nombre es antiguo en la tribu de Binyāmin. Es ya el de [[Naʿaman-fils-de-Binyamin|un hijo]] del propio Binyāmin (*Génesis* 46:21). Tres versículos antes de nuestro hombre, la misma lista nombra a [[Naʿaman-fils-de-Belaʿ|otro Naʿămān]], entre los hijos de Bèlaʿ (*1 Crónicas* 8:4).
+Este nombre es antiguo en la tribu de [[Binyamin|Binyāmin]]. Es ya el de [[Naʿaman-fils-de-Binyamin|un hijo]] del propio [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*Génesis* 46:21). Tres versículos antes de nuestro hombre, la misma lista nombra a [[Naʿaman-fils-de-Belaʿ|otro Naʿămān]], entre los hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Crónicas* 8:4).
 
-Este encabeza a los tres hombres relacionados con la partida de Gèvaʿ hacia Mānāḥath (*1 Crónicas* 8:7). Fuera de Binyāmin, el nombre se conoce sobre todo por [[Naʿaman|un comandante del ejército de ʾĂřām]] (*2 Reyes* 5:1).
+Este encabeza a los tres hombres relacionados con la partida de [[Gevaʿ|Gèvaʿ]] hacia [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]] (*1 Crónicas* 8:7). Fuera de [[Binyamin|Binyāmin]], el nombre se conoce sobre todo por [[Naʿaman|un comandante del ejército de ʾĂřām]] (*2 Reyes* 5:1).
 
 ## Ver también
 
-Su casa: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], su padre.
+Su casa: [[ʾEḥud|ʾÉḥūd]], quizá su padre.
 
 Sus hermanos: [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y [[ʾAḥiḥud|ʾĂḥīḥud]].
 

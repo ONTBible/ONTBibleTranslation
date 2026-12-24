@@ -9,31 +9,31 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Hōshéaʿ* / הוֹשֵׁעַ) — from *yāshaʿ* (יָשַׁע), the root of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: ==to set free==. People have often read a concrete meaning in it, to give space: ==to make room for someone who had none left==. The origin is debated, but the psalms speak this way. In them, distress, *tsāřāh*, comes from the word for what is narrow, and it is from distress that one is set free (*Psalms* 34:7 (34:6)); and the man whom **YHWH** saves says: “*he brought me out into a wide place*” (*Psalms* 18:20 (18:19)). The name says ==the setting free==, or ==he has set free== — the Hebrew leaves both. One thing is missing from it: ==it does not say who sets free==. No **ʾÉl**, no *Yāh* in this name.
 
 ## The name that was completed
 
-It was first the name of the son of [[Nūn]] — *Hōshéaʿ bin Nūn*, of the tribe of [[ʾÈfřayim]] (*Numbers* 13:8). Then [[Moshèh]] calls him something else: *Yəhōshuaʿ* (*Numbers* 13:16). He does not change the root. ==He adds the subject==: *Yəhō-*, **YHWH**.
+It was first the name of the son of [[Nūn]] — *Hōshéaʿ bin [[Nun|Nūn]]*, of the tribe of [[ʾÈfřayim]] (*Numbers* 13:8). Then [[Moshèh]] calls him something else: *Yəhōshuaʿ* (*Numbers* 13:16). He does not change the root. ==He adds the subject==: *Yəhō-*, **YHWH**.
 
 The setting free is given an author. And the text, one more time, will call him by the old name (*Deuteronomy* 32:44).
 
 ## Those who bore it after him
 
-==The last king of [[Yisřāʾél]]== has this name: Hōshéaʿ son of ʾĔlāh, who takes the throne by a murder and under whom [[Shomron|Shoməřōn]] falls to [[ʾAssur|ʾAshshūř]] (*2 Kings* 15:30; 17:1-6). The kingdom of the north ends under a king named “setting free”. The text does not point it out.
+==The last king of [[Yisřāʾél]]== has this name: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] son of ʾĔlāh, who takes the throne by a murder and under whom [[Shomron|Shoməřōn]] falls to [[ʾAssur|ʾAshshūř]] (*2 Kings* 15:30; 17:1-6). The kingdom of the north ends under a king named “setting free”. The text does not point it out.
 
-And ==the **nāvīʾ**==, son of Bəʾéřī, who speaks to that same kingdom in its last decades, in the time of Yāřovʿām son of Yōʾāsh, king of [[Yisřāʾél]] (*Hosea* 1:1). He is the one we follow here.
+And ==the **nāvīʾ**==, son of [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], who speaks to that same kingdom in its last decades, in the time of [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] son of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], king of [[Yisřāʾél]] (*Hosea* 1:1). He is the one we follow here.
 
 Two other men bear this name without anything being told of them: a chief of [[ʾÈfřayim]] in the time of [[Dāwid]] (*1 Chronicles* 27:20), and a signer of the pledge in the time of Nehemiah (*Nehemiah* 10:24 (10:23)).
 
 ## A household that is an oracle
 
-The first word he receives does not ask him to speak. It asks him ==to take an **ʾishshāh**== — a woman of prostitutions, Gomèř daughter of Divlāyim (*Hosea* 1:2-3). This is not [[Gomèř]] son of [[Yafet|Yèfèth]]: another **shém**, another person.
+The first word he receives does not ask him to speak. It asks him ==to take an **ʾishshāh**== — a woman of prostitutions, [[Gomer-fille-de-Divlayim|Gomèř]] daughter of [[Divlayim]] (*Hosea* 1:2-3). This is not [[Gomèř]] son of [[Yafet|Yèfèth]]: another **shém**, another person.
 
-Three children are born, and **YHWH** names them. *Yizřəʿèʾl* — ==**ʾÉl** sows==, the name of a valley where blood was shed. *Loʾ-Řuḥāmāh* — ==she for whom no one is moved in their inmost parts==. *Loʾ-ʿAmmī* — ==not my people== (*Hosea* 1:4-9).
+Three children are born, and **YHWH** names them. [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] — ==**ʾÉl** sows==, the name of a valley where blood was shed. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==she for whom no one is moved in their inmost parts==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==not my people== (*Hosea* 1:4-9).
 
-Then the names turn around. “*I will say to Loʾ-ʿAmmī: you are my people. And he will say: my* **ʾĔlohīm**” (*Hosea* 2:25 (2:23)). The child does not change. ==It is the word about him that changes.==
+Then the names turn around. “*I will say to [[Loʾ-ʿAmmi|Loʾ ʿAmmī]]: you are my people. And he will say: my* **ʾĔlohīm**” (*Hosea* 2:25 (2:23)). The child does not change. ==What changes is the word spoken over him.==
 
 ## The words of the bəřīth
 

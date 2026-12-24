@@ -10,7 +10,7 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Kəfař-Naḥūm*), que el español llama Cafarnaún. *Kəfař* (כְּפַר) es ==la aldea==, el poblado sin muralla. La palabra es rara en la Biblia — *kāfāř* solo aparece dos veces (*1 Crónicas* 27:25; *Cantar de los Cantares* 7:12 (7:11)) —, y corriente en el hebreo más tardío. El nombre dice, pues: ==la aldea de Naḥūm==.
 
@@ -18,7 +18,7 @@
 
 ## Lo que el texto hace con él
 
-Una aldea de pescadores ==en la orilla septentrional del lago de *Kinnèřèth*==, un poco al occidente del lugar donde entra en él el [[Yařdén]]. Casas de basalto negro, barcas, un puesto de peaje (*Mateo* 9:9).
+Una aldea de pescadores ==en la orilla septentrional del lago de [[Kinneret|Kinnèřèth]]==, un poco al occidente del lugar donde entra en él el [[Yařdén]]. Casas de basalto negro, barcas, un puesto de peaje (*Mateo* 9:9).
 
 Es allí donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se establece al dejar [[Natsrat|Nātsəřath]] (*Mateo* 4:13). Las Bəsōřōth la llaman ==«su ciudad»== (*Mateo* 9:1), y cuando vuelve a ella, se dice que está ==«en casa»== (*Marcos* 2:1).
 
@@ -28,7 +28,7 @@ Luego la multitud es tanta que ya no se puede entrar: cuatro hombres abren el te
 
 ### ¿Elevada hasta los shāmayim?
 
-Y es a esta aldea, la más favorecida, a la que se dirige la palabra más dura: «y tú, Kəfař-Naḥūm, ¿serás elevada hasta los **shāmayim**? ==Descenderás hasta el *Hadēs*.==» Y el versículo continúa: si los actos de poder hechos en ella se hubieran hecho en [[Sedom|Sədom]], ==Sədom estaría todavía en pie== (*Mateo* 11:23).
+Y es a esta aldea, la más favorecida, a la que se dirige la palabra más dura: «y tú, Kəfař-Naḥūm, ¿serás elevada hasta los **shāmayim**? ==Descenderás hasta el *Hadēs*.==» Y el versículo continúa: si los actos de poder hechos en ella se hubieran hecho en [[Sedom|Sədom]], ==[[Sedom|Sədom]] estaría todavía en pie== (*Mateo* 11:23).
 
 La frase no es nueva. Es la que [[Yeshaʿyahu|Yəshaʿyāhū]] dirige al rey de [[Bāvèl]] que decía «subiré a los **shāmayim**»: «==es al **Shəʾōl** adonde desciendes==» (*Isaías* 14:13-15). El griego de las Bəsōřōth escribe *Hadēs*, la palabra con la que la Septuaginta traduce **Shəʾōl**. Las Bəsōřōth no nombran al rey: ==solo retoman su veredicto==.
 

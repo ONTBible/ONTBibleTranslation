@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means. About twenty men bear it in the Bible.
 
 ## The second Məshullām on the list
 
-In the time of the high **kohén** Yōyāqīm, Məshullām is chief of the family of [[Ginneton|Ginnəthōn]] (*Nehemiah* 12:16). This house of **kohănīm** was there at the first return (*Nehemiah* 12:4). The name of Ginnəthōn is found again under the pledge signed in the time of Nəḥèmyāh, and that of a [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] just after, only one name away (*Nehemiah* 10:7-8 (10:6-7)). These are families that remain, even when the men change.
+In the time of the high **kohén** [[Yoyaqim|Yōyāqīm]], Məshullām is chief of the family of [[Ginneton|Ginnəthōn]] (*Nehemiah* 12:16). This house of **kohănīm** was there at the first return (*Nehemiah* 12:4). The name of [[Ginneton|Ginnəthōn]] is found again under the pledge signed in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], and that of a [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] just after, only one name away (*Nehemiah* 10:7-8 (10:6-7)). These are families that remain, even when the men change.
 
 ## The same name
 

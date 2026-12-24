@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) means “**ʾÉl** is help”. **ʾÉl** is a name of God.
 
 ## The sixth man of Léwī
 
-After the **kohănīm**, the inquiry into marriages with foreign women moves on to the Ləwiyyim, the men of [[Lewi-fils-de-Yaʿaqov|Léwī]] who help them in the sanctuary. It finds six of them. ʾĔlīʿèzèř is the last, after [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Ezra* 10:23).
+After the **kohănīm**, the inquiry into marriages with foreign women moves on to the [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]] who help them in the sanctuary. It finds six of them. ʾĔlīʿèzèř is the last, after [[Yehudah-Lewi-marie-à-une-etrangere|Yəhūdāh]] (*Ezra* 10:23).
 
-Three men of this name are caught up in this affair: a [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|kohén]], this man of Léwī, and a [[ʾEliʿezer-de-la-famille-de-Ḥarim|man]] of the family of Ḥāřim.
+Three men of this name are caught up in this affair: a [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|kohén]], this man of [[Lewi|Léwī]], and a [[ʾEliʿezer-de-la-famille-de-Ḥarim|man]] of the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]].
 
 ## The same name
 

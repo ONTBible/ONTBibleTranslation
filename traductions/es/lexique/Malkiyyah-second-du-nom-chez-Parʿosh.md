@@ -7,13 +7,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». Yāh es una forma corta de **YHWH**.
 
 ## El sexto de siete
 
-La familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] es grande: 2 172 hombres en el primer regreso de Bāvèl (*Esdras* 2:3). Más tarde, a siete de sus hombres los anotan porque se casaron con extranjeras. Este Malkiyyāh es el sexto, entre [[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]] y [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh]] (*Esdras* 10:25). Otro [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh]] ya está citado tres nombres más arriba. [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Un tercero]] viene más adelante, en la familia de Ḥāřim (*Esdras* 10:31). El nombre era, pues, corriente en esa época.
+La familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] es grande: 2 172 hombres en el primer regreso de [[Bavel|Bāvèl]] (*Esdras* 2:3). Más tarde, a siete de sus hombres los anotan porque se casaron con extranjeras. Este Malkiyyāh es el sexto, entre [[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]] y [[Benayah-de-la-famille-de-Parʿosh|Bənāyāh]] (*Esdras* 10:25). Otro [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh]] ya está citado tres nombres más arriba. [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Un tercero]] viene más adelante, en la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:31). El nombre era, pues, corriente en esa época.
 
 ## El mismo nombre
 

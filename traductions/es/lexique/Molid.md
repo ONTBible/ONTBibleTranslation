@@ -6,7 +6,7 @@
 
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Mōlīd* / מוֹלִיד). El nombre significa «el que hace nacer», el padre de un niño.
 

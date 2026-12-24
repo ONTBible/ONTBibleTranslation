@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
 
 ## A son of the king
 
-The verse calls him “*the son of the **mèlèkh***”. The king at that time is [[ʾAḥaz|ʾĀḥāz]]. Soldiers from the northern kingdom have entered Yəhūdāh, and [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], one of their fighters, kills him (*2 Chronicles* 28:7). The text does not give his age and does not say whether he was to reign. It is another son, [[Ḥizqiyyahu|Ḥizqiyyāhū]], who will come to the throne after their father.
+The verse calls him “*the son of the **mèlèkh***”. The king at that time is [[ʾAḥaz|ʾĀḥāz]]. Soldiers from the northern kingdom have entered [[Yehudah|Yəhūdāh]], and [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], one of their fighters, kills him (*2 Chronicles* 28:7). The text does not give his age and does not say whether he was to reign. It is another son, [[Ḥizqiyyahu|Ḥizqiyyāhū]], who will come to the throne after their father.
 
 ## The same name
 

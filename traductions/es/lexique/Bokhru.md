@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Bokhřū* / בֹּכְרוּ). El nombre se parece a *bəkhōř*, «el primogénito».
 
@@ -16,7 +16,7 @@
 
 Bokhřū es el segundo hijo de [[ʾAtsel|ʾĀtsél]], después de [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]] (*1 Crónicas* 8:38 y 9:44). Es extraño, para un nombre que hace pensar en el mayor.
 
-Con otras vocales, se podría leer «ʿAzřīqām, su primogénito», sin un segundo nombre. Pero el texto anuncia seis hijos. Sin Bokhřū, solo quedarían cinco. Los escribas que anotaron las vocales entendieron un nombre de hombre, y la cuenta sale bien.
+Con otras vocales, se podría leer «[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], su primogénito», sin un segundo nombre. Pero el texto anuncia seis hijos. Sin Bokhřū, solo quedarían cinco. Los escribas que anotaron las vocales entendieron un nombre de hombre, y la cuenta sale bien.
 
 ## Ver también
 

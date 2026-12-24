@@ -10,21 +10,21 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾŪřiyyāhū* / אוּרִיָּהוּ) significa «mi luz es **YHWH**» o «llama de **YHWH**».
 
 ## Las mismas palabras que Yiřməyāhū
 
-ʾŪřiyyāhū viene de Qiřyath Yəʿāřīm. Habla en nombre de **YHWH** contra la ciudad y contra el país, «*según todas las palabras de Yiřməyāhū*» (*Jeremías* 26:20).
+ʾŪřiyyāhū viene de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]]. Habla en nombre de **YHWH** contra [[Yerushalayim|Yəřūshālayim]] y contra el país, «*según todas las palabras de [[Yirmeyahu|Yiřməyāhū]]*» (*Jeremías* 26:20).
 
-El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] lo oye, con sus **gibbōřīm**, sus guerreros, y sus **sāřīm**, sus altos responsables. Busca matarlo. ʾŪřiyyāhū se entera, tiene miedo y huye a Mitsřayim.
+El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] lo oye, con sus **gibbōřīm**, sus guerreros, y sus **sāřīm**, sus altos responsables. Busca matarlo. ʾŪřiyyāhū se entera, tiene miedo y huye a [[Mitsrayim|Mitsřayim]].
 
 ## Traído de vuelta para morir
 
-La frontera no lo protege. El **mèlèkh** envía hombres tras él, conducidos por [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. Lo sacan de Mitsřayim y lo traen de vuelta. Yəhōyāqīm lo hiere con la espada y manda arrojar su cuerpo en las tumbas de la gente del pueblo (*Jeremías* 26:23).
+La frontera no lo protege. El **mèlèkh** envía hombres tras él, conducidos por [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. Lo sacan de [[Mitsrayim|Mitsřayim]] y lo traen de vuelta. [[Yehoyaqim|Yəhōyāqīm]] lo hiere con la espada y manda arrojar su cuerpo en las tumbas de la gente del pueblo (*Jeremías* 26:23).
 
-El relato está puesto ahí para mostrar lo que arriesgaba [[Yirmeyahu|Yiřməyāhū]]. Decía lo mismo, al mismo rey. ==Uno murió, el otro vivió, porque un hombre poderoso, ʾĂḥīqām, lo protegió.==
+El relato está puesto ahí para mostrar lo que arriesgaba [[Yirmeyahu|Yiřməyāhū]]. Decía lo mismo, al mismo rey. ==Uno murió, el otro vivió, porque un hombre poderoso, [[ʾAḥiqam|ʾĂḥīqām]], lo protegió.==
 
 ## Ver también
 

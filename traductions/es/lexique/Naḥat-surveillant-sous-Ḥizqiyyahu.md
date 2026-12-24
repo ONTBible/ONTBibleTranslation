@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Naḥath* / נַחַת). La misma palabra existe en hebreo y significa «calma», «descanso».
 
 ## El tercer supervisor
 
-Naḥath está colocado entre [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] y [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] en la lista de los diez hombres que velan por los almacenes del Templo (*2 Crónicas* 31:13). El otro [[Naḥat-fils-de-Reʿuʾel|Naḥath]] de la Biblia no es de Yisřāʾél: es un nieto de ʿÉsāw (*Génesis* 36:13). Este sirve bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], en un Templo que acaba de reabrirse. No se conoce su familia.
+Naḥath está colocado entre [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] y [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] en la lista de los diez hombres que velan por los almacenes del Templo (*2 Crónicas* 31:13). Otro [[Naḥat-fils-de-Reʿuʾel|Naḥath]] de la Biblia no es de [[Yisraʾel|Yisřāʾél]]: es un nieto de [[ʿEsaw|ʿÉsāw]] (*Génesis* 36:13). Este sirve bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], en un Templo que acaba de reabrirse. No se conoce su familia.
 
 ## El mismo nombre
 

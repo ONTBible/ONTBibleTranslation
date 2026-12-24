@@ -6,15 +6,15 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Ḥănānī* / חֲנָנִי) comes from *ḥānan*, to bend toward someone with kindness.
 
 ## Going up the steps while playing
 
-Ḥănānī is the last of the eight musicians named in the first procession (*Nehemiah* 12:36). Their path is not flat. After the Fountain Gate, they go up the steps of the city of Dāwid, as far as the Water Gate, on the east side (*Nehemiah* 12:37).
+Ḥănānī is the last of the eight musicians named in the first procession (*Nehemiah* 12:36). Their path is not flat. After the Fountain Gate, they go up the steps of the city of [[Dawid|Dāwid]], as far as the Water Gate, on the east side (*Nehemiah* 12:37).
 
-Nəḥèmyāh has a [[Ḥanani-frere-de-Neḥemyah|brother named Ḥănānī]]. He is the one who had brought the news of the destroyed wall (*Nehemiah* 1:2-3). The musician is another man, judging by the family that the text gives him.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] has a [[Ḥanani-frere-de-Neḥemyah|brother named Ḥănānī]]. He is the one who had brought the news of the destroyed wall (*Nehemiah* 1:2-3). The musician is another man, judging by the family that the text gives him.
 
 ## See also
 

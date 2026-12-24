@@ -8,15 +8,15 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). El nombre significa «**ʾÉl** ha creado», o «**ʾÉl** ha adquirido». El verbo hebreo tiene los dos sentidos.
 
 ## Un nombre de familia, o casi
 
-Cuatro hombres se llaman ʾÈlqānāh en este linaje de la tribu de Léwī. El primero es un [[ʾElqanah-fils-de-Qoraḥ|hijo de Qořaḥ]]. El más conocido, el último, es el padre de Shəmūʾél. Este viene entre ellos.
+Cuatro hombres se llaman ʾÈlqānāh en este linaje de la tribu de [[Lewi|Léwī]]. El primero es un [[ʾElqanah-fils-de-Qoraḥ|hijo de Qořaḥ]]. El más conocido, el último, es el padre de [[Shemuʾel|Shəmūʾél]]. Este viene entre ellos.
 
-Tiene por hijo a [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]] (*1 Crónicas* 6:10 (6:25)). Su padre es Shāʾūl en una lista, Yōʾél en la otra (*1 Crónicas* 6:21 (6:36)). Es probablemente el mismo hombre con dos nombres, pero nada lo prueba.
+Tiene por hijo a [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay]] (*1 Crónicas* 6:10 (6:25)). Su padre es [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] en una lista, [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]] en la otra (*1 Crónicas* 6:21 (6:36)). Es probablemente el mismo hombre con dos nombres, pero nada lo prueba.
 
 ## Ver también
 

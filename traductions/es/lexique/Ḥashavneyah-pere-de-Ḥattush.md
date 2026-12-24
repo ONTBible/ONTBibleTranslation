@@ -10,13 +10,13 @@
 - *ne*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) reúne el verbo *ḥāshav*, pensar, contar, y Yāh, una forma corta de **YHWH**.
 
 ## Dos veces en Nehemías
 
-El nombre solo aparece en este libro, y designa en él a dos hombres. El primero es el padre de [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]], uno de los constructores de la muralla (*Nehemías* 3:10). [[Ḥashavneyah-Lewi-qui-appelle-à-benir|El segundo]] es un hombre de Léwī. Un día de ayuno, llama al pueblo a levantarse para alabar a **YHWH** (*Nehemías* 9:5). Nada indica que sea el mismo hombre.
+El nombre solo aparece en este libro, y designa en él a dos hombres. El primero es el padre de [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]], uno de los constructores de la muralla (*Nehemías* 3:10). [[Ḥashavneyah-Lewi-qui-appelle-à-benir|El segundo]] es un hombre de [[Lewi|Léwī]]. Un día de ayuno, llama al pueblo a levantarse para alabar a **YHWH** (*Nehemías* 9:5). Nada indica que sea el mismo hombre.
 
 ## Ver también
 

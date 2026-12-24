@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Nātsəřath*), que en español se llama Nazaret. El sentido del nombre está ==en discusión==, y la ONT no decide. Se proponen dos raíces, y las consonantes admiten las dos:
 
@@ -22,21 +22,21 @@
 
 Un ==pueblo sin pasado==. Ningún libro de la Biblia hebrea lo nombra. Josefo tampoco, él que tuvo el mando en [[Gālīl]] y cuenta allí doscientas cuarenta ciudades y pueblos.
 
-El pueblo ocupa una altura del bajo [[Gālīl]], por encima de la llanura de Yizřəʿèʾl, que se extiende a su mediodía.
+El pueblo ocupa una altura del bajo [[Gālīl]], por encima de la llanura de [[Yizreʿeʾl|Yizřəʿèʾl]], que se extiende a su mediodía.
 
-Allí es enviado [[Gavřīʾél]], «a una ciudad de [[Gālīl]] llamada Nātsəřath» (*Lucas* 1:26). De allí baja [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hacia el [[Yařdén]] (*Marcos* 1:9), y es el nombre del pueblo el que queda unido al suyo: *Yéshūaʿ de Nātsəřath*.
+Allí es enviado [[Gavřīʾél]], «a una ciudad de [[Gālīl]] llamada Nātsəřath» (*Lucas* 1:26). De allí baja [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hacia el [[Yařdén]] (*Marcos* 1:9), y es el nombre del pueblo el que queda unido al suyo: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de Nātsəřath*.
 
 ### El pueblo que lo conoce demasiado
 
 Un día de Shabbat, en la casa de reunión de su pueblo, le tienden el rollo de [[Yeshaʿyahu|Yəshaʿyāhū]], y lee *Isaías* 61. Luego dice que lo escrito se cumple ==hoy==, delante de ellos.
 
-La asamblea lo admira, y luego recuerda de dónde viene: ==«¿no es este el hijo de Yōséf?»== Él responde que ningún **nāvīʾ** es bien recibido en su patria. Entonces lo empujan fuera de la ciudad, ==hasta el borde de la altura donde está construida==, para arrojarlo abajo. Él pasa en medio de ellos y se va (*Lucas* 4:16-30).
+La asamblea lo admira, y luego recuerda de dónde viene: ==«¿no es este el hijo de [[Yosef-epoux-de-Miryam|Yōséf]]?»== Él responde que ningún **nāvīʾ** es bien recibido en su patria. Entonces lo empujan fuera de la ciudad, ==hasta el borde de la altura donde está construida==, para arrojarlo abajo. Él pasa en medio de ellos y se va (*Lucas* 4:16-30).
 
-El desprecio viene también de al lado. Nəthanʾél, de [[Qanah-de-Galil|Qānāh]], en la misma región (*Juan* 21:2): «¿de Nātsəřath puede salir algo bueno?» (*Juan* 1:46).
+El desprecio viene también de al lado. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]], de [[Qanah-de-Galil|Qānāh]], en la misma región (*Juan* 21:2): «¿de Nātsəřath puede salir algo bueno?» (*Juan* 1:46).
 
 ## Un nombre que se vuelve título
 
-El letrero puesto sobre la cruz lleva, en hebreo, en latín y en griego: ==«Yéshūaʿ el *Nazōraios*, el **mèlèkh** de los Yəhūdīm»== (*Juan* 19:19-20). Es la palabra de *Mateo* 2:23, que las Biblias traducen por lo común «de Nazaret» o «nazareno».
+El letrero puesto sobre la cruz lleva, en hebreo, en latín y en griego: ==«[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] el *Nazōraios*, el **mèlèkh** de los [[Yehudah|Yəhūdīm]]»== (*Juan* 19:19-20). Es la palabra de *Mateo* 2:23, que las Biblias traducen por lo común «de Nazaret» o «nazareno».
 
 Y los que lo siguen reciben el mismo nombre: «la secta de los *Nazōraioi*» (*Hechos de los Apóstoles* 24:5).
 

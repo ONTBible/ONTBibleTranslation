@@ -9,23 +9,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) means “**YHWH** is salvation”, **YHWH** saves. It is a short form of Yəhōshuaʿ.
 
 ## The ninth draw
 
-In the time of Dāwid, the **kohănīm**, those who serve at the sanctuary, are too numerous to serve all together. They are divided into twenty-four groups, and lots are drawn for their order. The ninth draw falls on Yéshūaʿ (*1 Chronicles* 24:11). His group will bear his name.
+In the time of [[Dawid|Dāwid]], the **kohănīm**, those who serve at the sanctuary, are too numerous to serve all together. They are divided into twenty-four groups, and lots are drawn for their order. The ninth draw falls on Yéshūaʿ (*1 Chronicles* 24:11). His group will bear his name.
 
 ## After Bāvèl
 
-At the return from Bāvèl, the first family of **kohănīm** counted is that of [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]], “*of the house of Yéshūaʿ*”: 973 men (*Ezra* 2:36; *Nehemiah* 7:39). This house is perhaps that of the ninth group. But it may also take its name from [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], the high **kohén** who leads the return with Zəřubbāvèl.
+At the return from [[Bavel|Bāvèl]], the first family of **kohănīm** counted is that of [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]], “*of the house of Yéshūaʿ*”: 973 men (*Ezra* 2:36; *Nehemiah* 7:39). This house is perhaps that of the ninth group. But it may also take its name from [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], the high **kohén** who leads the return with [[Zerubbavel|Zəřubbāvèl]].
 
 The same question comes up later. Four **kohănīm** have married foreign women, and the book says they are “*of the sons of Yéshūaʿ, son of [[Yehotsadaq|Yōtsādāq]]*” (*Ezra* 10:18). Now the high **kohén** of the return has a father of exactly this name (*Ezra* 3:8). So the text is probably thinking of him. The four men promise to send their wives away, and they give a ram for their fault (*Ezra* 10:19).
-
-## See also
-
-House: [[Yehotsadaq|Yōtsādāq]], the father.
 
 ## The same name
 

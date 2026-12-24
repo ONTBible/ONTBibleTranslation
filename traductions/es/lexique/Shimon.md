@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Shīmōn* / שִׁימוֹן). No se sabe qué significa este nombre. No hay que confundirlo con Shimʿōn, el hijo de Yaʿăqov: le falta una letra, la *ʿayin*.
+(*Shīmōn* / שִׁימוֹן). No se sabe qué significa este nombre. No hay que confundirlo con [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], el hijo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: le falta una letra, la *ʿayin*.
 
 ## Una familia sin dirección
 
-Shīmōn tiene tres o cuatro hijos, según la manera de leer la línea: [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]], Bèn-Ḥānān y [[Tilon|Tīlōn]] (*1 Crónicas* 4:20). A su alrededor, casi todos los hombres de la lista son «padres» de una ciudad. Él no. Se lo coloca con la tribu de Yəhūdāh por el lugar que ocupa el versículo. No se nombra a su propio padre.
+Shīmōn tiene tres o cuatro hijos, según la manera de leer la línea: [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], [[Rinnah|Řinnāh]], [[Ben-Ḥanan|Bèn-Ḥānān]] y [[Tilon|Tīlōn]] (*1 Crónicas* 4:20). A su alrededor, casi todos los hombres de la lista son «padres» de una ciudad. Él no. Se lo coloca con la tribu de [[Yehudah|Yəhūdāh]] por el lugar que ocupa el versículo. No se nombra a su propio padre.
 
 ## Ver también
 

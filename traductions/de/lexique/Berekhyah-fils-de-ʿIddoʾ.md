@@ -1,0 +1,45 @@
+# Bèřèkhyāh, Sohn von ʿIddōʾ
+
+## Aussprache
+
+*bä-řäch-JA* — betont wird *JA*.
+
+- *ř*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen. Nie das übliche deutsche *r*, das im Rachen entsteht.
+- *ch* (geschrieben *kh*): immer wie in „Bach“, auch nach *e* und *i*: Die Luft reibt hinten am Gaumen.
+- *h*: am Wortende hört man es nicht.
+
+## Der **Shém**
+
+(*Bèřèkhyāh* / בֶּרֶכְיָה). Der Name bedeutet „Yāh segnet“. *Yāh* ist eine Kurzform von **YHWH**.
+
+## Mal genannt, mal übersprungen
+
+Bèřèkhyāh ist der Vater von [[Zekharyah-le-naviʾ|Zəkhařyāh]]. Das Buch seines Sohnes nennt ihn zweimal, im zweiten Jahr der Herrschaft von [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], als die Verbannten aus [[Bavel|Bāvèl]] zurückgekehrt sind (*Sacharja* 1:1 und 1:7).
+
+*Esra* 5:1 stellt denselben [[Zekharyah-le-naviʾ|Zəkhařyāh]] anders vor: „*Sohn von [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]*“. Bèřèkhyāh kommt nicht vor. Auf Hebräisch kann „Sohn“ auch Enkel bedeuten, und [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] ist der Großvater. Der Text erklärt nicht, warum der Vater fehlt.
+
+## Siehe auch
+
+Das Haus: [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]], der Vater.
+
+Der Sohn: [[Zekharyah-le-naviʾ|Zəkhařyāh]].
+
+## Derselbe Name
+
+Drei weitere Personen tragen ihn.
+
+- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh, Sohn von ʾĀsāʾ]]
+- [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh, Sohn von Məshézavʾél]]
+- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh, Sohn von Zəřubbāvèl]]
+
+## Woher wir das wissen
+
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort zweimal.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort בֶּרֶכְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · בֶּרֶכְיָה
+
+Mehrere Personen tragen diesen Namen; die Nummer 1296 gehört ihnen allen.

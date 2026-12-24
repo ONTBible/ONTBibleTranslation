@@ -6,7 +6,7 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Milkāh* / מִלְכָּה). The name means “queen”. It is a form of the word **malkāh**.
 
@@ -14,7 +14,7 @@
 
 Milkāh is the fourth of the five daughters of [[Tselofḥad|Tsəlofḥād]]. Their father died in the desert, without leaving a son. They come to ask to receive land in his place.
 
-The case is new. Moshèh decides nothing: he brings their **mishpāt**, their case to be judged, before **YHWH** (*Numbers* 27:5).
+The case is new. [[Mosheh|Moshèh]] decides nothing: he brings their **mishpāt**, their case to be judged, before **YHWH** (*Numbers* 27:5).
 
 ## A rule for all other women
 

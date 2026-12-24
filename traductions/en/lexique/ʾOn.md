@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾŌn* / אוֹן). The name means “vigor”, the strength of a man.
 
 ## Named, then nothing more
 
-ʾŌn, son of [[Pelet-pere-de-ʾOn|Pèlèth]], is of the tribe of Řəʾūvén. At the beginning of the revolt against Moshèh, he is mentioned with Qořaḥ, Dāthān and ʾĂvīřām (*Numbers* 16:1).
+ʾŌn, son of [[Pelet-pere-de-ʾOn|Pèlèth]], is of the tribe of [[Reʾuven|Řəʾūvén]]. At the beginning of the revolt against [[Mosheh|Moshèh]], he is mentioned with [[Qoraḥ|Qořaḥ]], [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]] (*Numbers* 16:1).
 
-==After that, his name disappears.== Moshèh does not send for him. He is not among those whom the earth swallows, nor in the later passages that recall it. Did he withdraw in time? Did he perish with the others without being named? The text says nothing about it.
+==After that, his name disappears.== [[Mosheh|Moshèh]] does not send for him. He is not among those whom the earth swallows, nor in the later passages that recall it. Did he withdraw in time? Did he perish with the others without being named? The text says nothing about it.
 
 ## See also
 

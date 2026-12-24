@@ -6,19 +6,19 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Zavdī* / זַבְדִּי). El nombre viene de una palabra que significa «regalo».
 
 ## La casa señalada
 
-Después de la derrota de ʿAy, Yəhōshuaʿ se levanta temprano y hace avanzar a Yisřāʾél, tribu por tribu. Queda señalado Yəhūdāh. Luego, en Yəhūdāh, el clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Luego, en ese clan, la casa de Zavdī (*Josué* 7:17).
+Después de la derrota de [[ʿAi|ʿAy]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] se levanta temprano y hace avanzar a [[Yisraʾel|Yisřāʾél]], tribu por tribu. Queda señalado [[Yehudah|Yəhūdāh]]. Luego, en [[Yehudah|Yəhūdāh]], el clan de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. Luego, en ese clan, la casa de Zavdī (*Josué* 7:17).
 
-Falta hacer avanzar a los hombres de esa casa, uno por uno. La suerte cae sobre [[ʿAkhan|ʿĀkhān]], «*hijo de Kařmī, hijo de Zavdī, hijo de Zèřaḥ, de la tribu de Yəhūdāh*» (*Josué* 7:18). Es él quien robó lo que correspondía a **YHWH**. Zavdī es su abuelo; a él mismo no se lo acusa.
+Falta hacer avanzar a los hombres de esa casa, uno por uno. La suerte cae sobre [[ʿAkhan|ʿĀkhān]], «*hijo de [[Karmi-fils-de-Zavdi|Kařmī]], hijo de Zavdī, hijo de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], de la tribu de [[Yehudah|Yəhūdāh]]*» (*Josué* 7:18). Es él quien robó lo que correspondía a **YHWH**. Zavdī es su abuelo; a él mismo no se lo acusa.
 
 ## Zavdī o Zimřī
 
-*1 Crónicas* 2:6 cuenta cinco hijos de Zèřaḥ. El primero se llama allí Zimřī, y no se encuentra ningún Zavdī. En hebreo, los dos nombres se parecen, y a menudo se piensa que es el mismo hombre. Los otros cuatro llevan nombres de sabios conocidos, [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] y [[Heman-fils-de-Zeraḥ|Hémān]] por ejemplo. El texto no explica la diferencia.
+*1 Crónicas* 2:6 cuenta cinco hijos de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. El primero se llama allí Zimřī, y no se encuentra ningún Zavdī. En hebreo, los dos nombres se parecen, y a menudo se piensa que es el mismo hombre. Los otros cuatro llevan nombres de sabios conocidos, [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] y [[Heman-fils-de-Zeraḥ|Hémān]] por ejemplo. El texto no explica la diferencia.
 
 ## Ver también
 

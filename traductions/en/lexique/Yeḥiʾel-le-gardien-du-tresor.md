@@ -8,31 +8,29 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
 
 ## At the head of a house
 
-[[Dawid|Dāwid]] is old. He arranges the Ləwiyyim by families, for the service of the house of **YHWH** that his son will build. The first family is that of [[Gereshon|Géřəshōn]]. In it Yəḥīʾél is “*the chief*” of the sons of Laʿdān, ahead of Zéthām and Yōʾél (*1 Chronicles* 23:8).
+[[Dawid|Dāwid]] is old. He arranges the [[Lewi|Ləwiyyim]] by families, for the service of the house of **YHWH** that his son will build. The first family is that of [[Gereshon|Géřəshōn]]. In it Yəḥīʾél is “*the chief*” of the sons of [[Livni-fils-de-Gereshon|Laʿdān]], ahead of [[Zetam|Zéthām]] and [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]] (*1 Chronicles* 23:8).
 
-Further on, a name that is almost the same, Yəḥīʾélī, is that of a whole house. There Zéthām and Yōʾél are said to be his sons, and not his brothers (*1 Chronicles* 26:21-22). The text keeps both versions.
+Further on, a name that is almost the same, Yəḥīʾélī, is that of a whole house. There [[Zetam|Zéthām]] and [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]] are said to be his sons, and not his brothers (*1 Chronicles* 26:21-22). The text keeps both versions.
 
 ## Precious stones
 
-Dāwid asks the people to give for the house of **YHWH**. The leaders bring gold, silver, bronze and iron. “*Those with whom stones were found*” give them to the treasury, into the hands of Yəḥīʾél (*1 Chronicles* 29:8). He is the one who receives what is rarest. The people are joyful, and so is Dāwid (*1 Chronicles* 29:9).
+[[Dawid|Dāwid]] asks the people to give for the house of **YHWH**. The leaders bring gold, silver, bronze and iron. “*Those with whom stones were found*” give them to the treasury, into the hands of Yəḥīʾél (*1 Chronicles* 29:8). He is the one who receives what is rarest. The people are joyful, and so is [[Dawid|Dāwid]] (*1 Chronicles* 29:9).
 
 ## An ancestor in the same place
 
-Another list of the sons of Géřəshōn gives other names: [[Livni-fils-de-Gereshon|Livnī]], then Yaḥath (*1 Chronicles* 6:5 (6:20)). This Yaḥath holds the same place as Yəḥīʾél. It is perhaps the same man. But the names are different, and nothing confirms it.
+Another list of the sons of [[Gereshon|Géřəshōn]] gives other names: [[Livni-fils-de-Gereshon|Livnī]], then [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] (*1 Chronicles* 6:5 (6:20)). This [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]] holds the same place as Yəḥīʾél. It is perhaps the same man. But the names are different, and nothing confirms it.
 
 ## See also
 
-House: [[Livni-fils-de-Gereshon|Livnī]], the father.
+House: [[Livni-fils-de-Gereshon|Laʿdān]], the father. Laʿdān may be another name for [[Livni-fils-de-Gereshon|Livnī]].
 
 Brothers: [[Zetam|Zéthām]] and [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
-
-Son: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]].
 
 ## The same name
 
@@ -51,7 +49,7 @@ Ten other people bear it.
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it six times.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it four times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְחִיאֵל.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. This list separates the people who bear the same name.
 

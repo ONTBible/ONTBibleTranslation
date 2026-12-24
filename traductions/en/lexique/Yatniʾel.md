@@ -7,13 +7,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yathnīʾél* / יַתְנִיאֵל) means “**ʾÉl** takes into his service”, as you hire a worker. **ʾÉl** is the name of God in the singular.
 
 ## A family of gatekeepers
 
-The house of **YHWH** has gates, and men are needed to guard them. [[Meshelemyahu|Məshèlèmyāhū]] and his seven sons do this work. Yathnīʾél is the fourth, in the exact middle of the list (*1 Chronicles* 26:2). The lot gives his father the east gate (*1 Chronicles* 26:14). It is the only gate where six guards are posted. The others have four a day (*1 Chronicles* 26:17).
+The house of **YHWH** has gates, and men are needed to guard them. [[Meshelemyahu|Məshèlèmyāhū]] and his seven sons do this work. Yathnīʾél is the fourth, in the exact middle of the list (*1 Chronicles* 26:2). The lot gives his father the east gate (*1 Chronicles* 26:14). Six guards are posted there. On the north and on the south, there are four a day (*1 Chronicles* 26:17).
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**.
 
 ## El mismo verbo, sin Yāh
 
-Shəmaʿyāh es nombrado para presentar a su hijo [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], un hombre de Léwī de Yəřūshālayim tras el regreso de Bāvèl (*1 Crónicas* 9:16). *Nehemías* 11:17 lo llama Shammūaʿ. Los dos nombres vienen del verbo *shāmaʿ*, oír. Uno dice quién ha oído, el otro no.
+Shəmaʿyāh es nombrado para presentar a su hijo [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]], un hombre de [[Lewi|Léwī]] de [[Yerushalayim|Yəřūshālayim]] tras el regreso de [[Bavel|Bāvèl]] (*1 Crónicas* 9:16). *Nehemías* 11:17 lo llama Shammūaʿ. Los dos nombres vienen del verbo *shāmaʿ*, oír. Uno dice quién ha oído, el otro no.
 
-La misma diferencia se ve en su hijo: ʿOvadyāh en una lista, ʿAvdāʾ en la otra. El padre y el hijo tienen, pues, los dos un nombre largo y un nombre corto.
+La misma diferencia se ve en su hijo: [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] en una lista, [[ʿOvadyah-fils-de-Shemaʿyah|ʿAvdāʾ]] en la otra. El padre y el hijo tienen, pues, los dos un nombre largo y un nombre corto.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿĀnéř* / עָנֵר), one of the three allies of [[ʾAvřām]]. We do not know what his name means, and the ancient texts do not all write it the same way: a scroll from Qumran calls him *Arnem*.
 
 ## Allies in the land
 
-He is the brother of [[Mamřéʾ]] the [[ʾĔmořī]] and of [[ʾÈshkol]]. The text calls them *baʿălé vəřīth ʾAvřām*: ==those who are bound to [[ʾAvřām]] by a **bəřīth**== (*Genesis* 14:13).
+He is the brother of [[Mamřéʾ]] the [[ʾĔmořī]] and of [[ʾÈshkol]]. The text calls them *baʿălé vəřīth [[ʾAvram|ʾAvřām]]*: ==those who are bound to [[ʾAvřām]] by a **bəřīth**== (*Genesis* 14:13).
 
 Stop for a second over this. [[ʾAvřām]] has received the promise of a land, and this land is inhabited. Yet he does not live there as an enemy. He has neighbors, he has bound himself to them, and when he sets out at night to free [[Lōt]], ==these neighbors march with him==.
 

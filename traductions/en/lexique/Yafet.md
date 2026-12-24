@@ -6,7 +6,7 @@
 
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 [[Noaḥ]] plays on this name when he blesses his son:
 
@@ -14,7 +14,7 @@
 
 In Hebrew, you hear almost the same sound twice: *yaft ʾĔlohīm lə-Yèfèth* (*yaft ʾĔlohīm lə-Yèfèth* / יַפְתְּ אֱלֹהִים לְיֶפֶת). The verb, *pāthāh*, here means ==to widen, to give space==. It is the only place where Hebrew uses it in this way.
 
-This play on words is not necessarily the origin of the name. That remains unknown. Some have thought of *Iapetos*, a Titan of the Greek stories, or of the name the Egyptians gave to the Cretans.
+This play on words is not necessarily the origin of the name. That remains unknown. Some have thought of *Iapetos*, a Titan of the Greek stories, or of the name the [[Mitsrayim|Mitsřīm]] gave to the Cretans.
 
 ## Walking backward
 

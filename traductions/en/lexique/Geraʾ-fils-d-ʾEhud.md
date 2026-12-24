@@ -8,19 +8,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
-(*Géřāʾ* / גֵּרָא). We do not know what this name means. It comes back often in the tribe of Binyāmin: the father of the chief [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] bore it too (*Judges* 3:15).
+(*Géřāʾ* / גֵּרָא). We do not know what this name means. It comes back often in the tribe of [[Binyamin|Binyāmin]]: the father of the chief [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] bore it too (*Judges* 3:15).
 
 ## The one who leads his people away
 
-Some families of Binyāmin leave the town of Gèvaʿ for Mānāḥath. Three men are named, then the text adds, in the singular: “*he is the one who led them away*” (*1 Chronicles* 8:7). Géřāʾ is the last of the three, so it is probably he who is meant.
+Some families of [[Binyamin|Binyāmin]] leave the town of [[Gevaʿ|Gèvaʿ]] for [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]. Three men are named, then the text adds, in the singular: “*he is the one who led them away*” (*1 Chronicles* 8:7). Géřāʾ is the last of the three, so it is probably he who is meant.
 
-The sentence goes on: “*and he fathered ʿUzzāʾ and ʾĂḥīḥud*”. Here again, “he” can be Géřāʾ, or else ʾÉhūd. The text does not decide.
+The sentence goes on: “*and he fathered [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]]*”. Here again, “he” can be Géřāʾ, or else [[ʾEḥud|ʾÉḥūd]]. The text does not decide.
 
 ## See also
 
-House: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], the father.
+His house: [[ʾEḥud|ʾÉḥūd]], perhaps his father.
 
 Brothers: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
 

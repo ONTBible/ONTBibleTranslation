@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Sāřāh* / שָׂרָה), ==the princess, she who has the rank of a chief==. It is the feminine of **sař**.
 
 Before, she was called [[Sarai|Sāřay]]. **ʾĔlohīm** changes her name at the same time as that of her **ʾīsh**: “*you will no longer call her [[Sarai|Sāřay]], for Sāřāh is her name*” (*Genesis* 17:15).
 
-What does one letter change? People have often heard “*my* princess” in *Sāřay*, someone's princess; and in *Sāřāh* “*the* princess”, and nothing more. Others think that *-ay* is an old feminine ending, and that the two names said the same thing. The text does not explain it. It says what comes of it: “*she will become **gōyim**, kings of peoples will come from her*” (17:16).
+What does one letter change? People have often heard “*my* princess” in [[Sarai|Sāřay]], someone's princess; and in *Sāřāh* “*the* princess”, and nothing more. Others think that *-ay* is an old feminine ending, and that the two names said the same thing. The text does not explain it. It says what comes of it: “*she will become **gōyim**, kings of peoples will come from her*” (17:16).
 
 ## The one who laughs
 
@@ -29,7 +29,7 @@ When the child is born, he is called [[Yitsḥāq]], *he laughs*. And she laughs
 
 She dies at a hundred and twenty-seven, in [[Ḥèvřōn]] (*Genesis* 23:1-2). [[ʾAvřāhām]] weeps for her. Then he gets up, and he bargains.
 
-He is a stranger, he does not own a patch of ground. They offer him a cave for nothing. He refuses, he weighs out four hundred shekels of silver in front of everyone, and the field of Makhpélāh is his. ==The first piece of the promised land that he buys is to lay her in it.==
+He is a stranger, he does not own a patch of ground. They offer him a cave for nothing. He refuses, he weighs out four hundred shekels of silver in front of everyone, and the field of [[Makhpelah|Makhpélāh]] is his. ==The first piece of the promised land that he buys is to lay her in it.==
 
 Long after, a **nāvīʾ** will say to the discouraged: “*look to [[ʾAvřāhām]] your father, and to Sāřāh who gave birth to you*” (*Isaiah* 51:2).
 

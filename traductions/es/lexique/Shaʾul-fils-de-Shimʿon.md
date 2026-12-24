@@ -8,19 +8,19 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Shāʾūl* / שָׁאוּל). El nombre significa «pedido». Es también el nombre del primer **mèlèkh** de Yisřāʾél.
+(*Shāʾūl* / שָׁאוּל). El nombre significa «pedido». Es también el nombre del primer **mèlèkh** de [[Yisraʾel|Yisřāʾél]].
 
 ## El hijo de la mujer de Kənaʿan
 
-Shāʾūl es el último de los seis hijos de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Es el único de quien la lista señala a la madre: «*Shāʾūl, hijo de la [[ha-Kenaʿanit-mere-de-Shaʾul|Kənaʿănīth]]*» (*Génesis* 46:10). Ella era, pues, del país de Kənaʿan. ¿Tienen los otros otra madre? Así se suele entender, pero el texto no lo dice.
+Shāʾūl es el último de los seis hijos de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Es el único de quien la lista señala a la madre: «*Shāʾūl, hijo de la [[ha-Kenaʿanit-mere-de-Shaʾul|Kənaʿănīth]]*» (*Génesis* 46:10). Ella era, pues, del país de [[Kenaʿan|Kənaʿan]]. ¿Tienen los otros otra madre? Así se suele entender, pero el texto no lo dice.
 
 ## La rama cuyos nombres se siguen
 
-En el desierto, sus descendientes forman un clan, como los de sus hermanos (*Números* 26:13). *1 Crónicas* va más lejos. De todos los hijos de Shimʿōn, es de Shāʾūl de quien da la descendencia: [[Shallum-fils-de-Shaʾul|Shallum]], luego Mivsām, luego Mishmāʿ (*1 Crónicas* 4:25).
+En el desierto, sus descendientes forman un clan, como los de sus hermanos (*Números* 26:13). *1 Crónicas* va más lejos. De todos los hijos de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], es de Shāʾūl de quien da la descendencia: [[Shallum-fils-de-Shaʾul|Shallum]], luego [[Mivsam-fils-de-Shallum|Mivsām]], luego [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Crónicas* 4:25).
 
-Tres generaciones más abajo viene un tal Shimʿī, padre de dieciséis hijos y de seis hijas. Sus hermanos, en cambio, tienen pocos hijos. La tribu nunca llega a ser tan numerosa como la de Yəhūdāh (*1 Crónicas* 4:27).
+Tres generaciones más abajo viene un tal [[Shimʿi-fils-de-Zakkur|Shimʿī]], padre de dieciséis hijos y de seis hijas. Sus hermanos, en cambio, tienen pocos hijos. La tribu nunca llega a ser tan numerosa como la de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:27).
 
 ## Ver también
 

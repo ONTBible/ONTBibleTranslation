@@ -9,23 +9,23 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). El nombre significa «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El padre de un hombre que toma el trono
 
-ʾĂḥiyyāh es de la casa de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], una tribu del septentrión. La Biblia no cuenta nada de su vida. Lo nombra porque su hijo [[Baʿshaʾ|Baʿshāʾ]] mata al **mèlèkh** de Yisřāʾél y reina en su lugar (*1 Reyes* 15:27).
+ʾĂḥiyyāh es de la casa de [[Yissakhar|Yissākhāř]], una tribu del septentrión. La Biblia no cuenta nada de su vida. Lo nombra porque su hijo [[Baʿshaʾ|Baʿshāʾ]] mata al **mèlèkh** de [[Yisraʾel|Yisřāʾél]] y reina en su lugar (*1 Reyes* 15:27).
 
-Ningún título acompaña su nombre. Una palabra dicha a Baʿshāʾ hace pensar en una familia modesta: **YHWH** lo levantó «*del polvo*» (*1 Reyes* 16:2).
+Ningún título acompaña su nombre. Una palabra dicha a [[Baʿshaʾ|Baʿshāʾ]] hace pensar en una familia modesta: **YHWH** lo levantó «*del polvo*» (*1 Reyes* 16:2).
 
 ## Dos hombres del mismo nombre
 
-El azar pone a dos ʾĂḥiyyāh en la misma historia. El otro, [[ʾAḥiyyah|ʾĂḥiyyāh]] de Shiloh, es un **nāvīʾ**. Había anunciado que la casa de Yāřovʿām sería barrida. Es el hijo del primer ʾĂḥiyyāh quien lo hace, «*según la palabra de **YHWH***» dicha por el segundo (*1 Reyes* 15:29).
+El azar pone a dos ʾĂḥiyyāh en la misma historia. El otro, [[ʾAḥiyyah|ʾĂḥiyyāh]] de [[Shiloh]], es un **nāvīʾ**. Había anunciado que la casa de [[Yarovʿam|Yāřovʿām]] sería barrida. Es el hijo del primer ʾĂḥiyyāh quien lo hace, «*según la palabra de **YHWH***» dicha por el segundo (*1 Reyes* 15:29).
 
 ## Una casa citada como ejemplo
 
-La familia de Baʿshāʾ es destruida a su vez. Después se la usa para advertir a la de [[ʾAḥʾav|ʾAḥʾāv]]: acabará «*como la casa de Baʿshāʾ, hijo de ʾĂḥiyyāh*» (*1 Reyes* 21:22). *2 Reyes* 9:9 retoma la misma frase.
+La familia de [[Baʿshaʾ|Baʿshāʾ]] es destruida a su vez. Después se la usa para advertir a la de [[ʾAḥʾav|ʾAḥʾāv]]: acabará «*como la casa de [[Baʿshaʾ|Baʿshāʾ]], hijo de ʾĂḥiyyāh*» (*1 Reyes* 21:22). *2 Reyes* 9:9 retoma la misma frase.
 
 ## Ver también
 

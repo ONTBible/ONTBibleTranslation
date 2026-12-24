@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Pāséaḥ* / פָּסֵחַ). The name means “the lame one”.
 
 ## A name taken from the body
 
-Did he really limp? The text does not say. The name could also come from an ancestor. Pāséaḥ is the second of the three sons of [[ʾEshton|ʾÈshtōn]], in the tribe of Yəhūdāh (*1 Chronicles* 4:12).
+Did he really limp? The text does not say. The name could also come from an ancestor. Pāséaḥ is the second of the three sons of [[ʾEshton|ʾÈshtōn]], in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:12).
 
-The same name comes back centuries later. [[Paseaḥ-ancêtre-de-serviteurs-du-temple|A family]] that serves at the temple bears it at the return from Bāvèl (*Ezra* 2:49). The son of [[Paseaḥ-pere-de-Yoyadaʿ|another Pāséaḥ]] repairs a gate of Yəřūshālayim (*Nehemiah* 3:6).
+The same name comes back centuries later. [[Paseaḥ-ancêtre-de-serviteurs-du-temple|A family]] that serves at the temple bears it at the return from [[Bavel|Bāvèl]] (*Ezra* 2:49). The son of [[Paseaḥ-pere-de-Yoyadaʿ|another Pāséaḥ]] repairs a gate of [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:6).
 
 ## See also
 

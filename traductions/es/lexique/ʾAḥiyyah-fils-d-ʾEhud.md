@@ -9,19 +9,19 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). El nombre significa «hermano de *Yāh*». *Yāh* es una forma corta de **YHWH**.
 
 ## Una familia que cambia de ciudad
 
-*1 Crónicas* 8 hace la lista de las familias de la tribu de Binyāmin. La de [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] vive en Gèvaʿ. Luego tiene que irse: la llevan a Mānāḥath, sin que el texto diga quién la obliga (*1 Crónicas* 8:6).
+*1 Crónicas* 8 hace la lista de las familias de la tribu de [[Binyamin|Binyāmin]]. La de [[ʾEḥud|ʾÉḥūd]] vive en [[Gevaʿ|Gèvaʿ]]. Luego tiene que irse: la llevan a [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]], sin que el texto diga quién la obliga (*1 Crónicas* 8:6).
 
 ʾĂḥiyyāh es nombrado justo después, entre [[Naʿaman-fils-d-ʾEhud|Naʿămān]] y [[Geraʾ-fils-d-ʾEhud|Géřāʾ]] (*1 Crónicas* 8:7). El texto no dice nada más de él.
 
 ## Ver también
 
-Su casa: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], su padre.
+Su casa: [[ʾEḥud|ʾÉḥūd]], quizá su padre.
 
 Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y [[ʾAḥiḥud|ʾĂḥīḥud]].
 

@@ -6,7 +6,7 @@
 
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Shāshay* / שָׁשַׁי): we do not know what this name means.
 

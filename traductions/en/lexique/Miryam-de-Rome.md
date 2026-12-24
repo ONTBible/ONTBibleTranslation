@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Miřyām* / מִרְיָם | *Maria* / Μαρία). The Greek text writes this Hebrew name in the Greek way. We do not know what it means.
 
 ## “She has worked hard for you”
 
-Shāʾūl has never yet been to Rōmē, but he knows people there. He greets more than twenty of them, one by one. Miřyām is the fourth, with a sentence for her: “*she has worked hard for you*” (*Romans* 16:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] has never yet been to [[Rome|Rōmē]], but he knows people there. He greets more than twenty of them, one by one. Miřyām is the fourth, with a sentence for her: “*she has worked hard for you*” (*Romans* 16:6).
 
-The Greek word is the one for work that tires. Shāʾūl does not say what she did: the people in Rōmē probably knew. Several women bear this name around Yéshūaʿ, among them [[Miryam-mère-de-Yeshuaʿ|his mother]]. Nothing allows us to say that this one is one of them.
+The Greek word is the one for work that tires. [[Shaʾul-de-Tarsos|Shāʾūl]] does not say what she did: the people in [[Rome|Rōmē]] probably knew. Several women bear this name around [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], among them [[Miryam-mère-de-Yeshuaʿ|his mother]]. Nothing allows us to say that this one is one of them.
 
 ## The same name
 

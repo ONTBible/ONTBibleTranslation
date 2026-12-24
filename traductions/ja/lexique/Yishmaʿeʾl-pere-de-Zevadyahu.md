@@ -1,0 +1,45 @@
+# Yishmāʿéʾl、Zəvadyāhūの父
+
+## 発音
+
+*yish-ma-ʿEL* — *ʿEL*を強く発音します。
+
+- *sh*：「シャ」の最初の音です。
+- *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
+- *ʾ*：文字としては書きますが、ここでは聞こえません。
+
+## **Shém**（名）
+
+(*Yishmāʿéʾl* / יִשְׁמָעֵאל)は、「**ʾÉl**は聞く」という意味です。**ʾÉl**は、単数形で言う神の名です。
+
+## 高官の父
+
+彼の名は、息子の[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]を紹介するために使われています。**mèlèkh**の[[Yehoshafat|Yəhōshāfāt]]は、[[Yerushalayim|Yəřūshālayim]]に裁きの場を設けたところです。そして「*Yishmāʿéʾlの息子*」[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]に、**mèlèkh**に関わる件を任せます（*歴代誌下* 19:11）。
+
+ですからこの家は、[[Yehudah|Yəhūdāh]]で重んじられています。けれども、この父について、ほかには何も分かっていません。彼は、[[Hagar|Hāgāř]]の産んだ[[ʾAvraham|ʾAvřāhām]]の最初の息子と同じ名を持っています（*創世記* 16:15）。
+
+## あわせて読む
+
+息子：[[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]。
+
+## 同じ名の人
+
+ほかに5人がこの名を持っています。
+
+- [[Yishmaʿeʾl|Yishmāʿéʾl、ʾAvřāhāmの息子]]
+- [[Yishmaʿeʾl-fils-d-ʾAtsel|Yishmāʿéʾl、ʾĀtsélの息子]]
+- [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl、Nəthanyāhの息子]]
+- [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl、Yəhōḥānānの息子]]
+- [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl、Pashḥūřの一族のkohén]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יִשְׁמָעֵאלの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · יִשְׁמָעֵאל
+
+この名を持つ人は何人もいます。3458番は、その全員に共通の番号です。

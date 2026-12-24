@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʿŪthay* / עוּתַי). No se sabe qué significa este nombre.
 
 ## La última línea de la lista
 
-La lista de las familias que dejan Bāvèl con ʿÈzřāʾ termina con la de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]. ʿŪthay la conduce con [[Zakkur-de-la-famille-de-Bigway|Zakkūř]]. Tienen setenta hombres (*Esdras* 8:14).
+La lista de las familias que dejan [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] termina con la de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]]. ʿŪthay la conduce con [[Zakkur-de-la-famille-de-Bigway|Zakkūř]]. Tienen setenta hombres (*Esdras* 8:14).
 
-La familia ya había enviado 2 056 hombres en el primer regreso (*Esdras* 2:14). Otro [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], de la tribu de Yəhūdāh, vive en Yəřūshālayim después del exilio (*1 Crónicas* 9:4).
+La familia ya había enviado 2 056 hombres en el primer regreso (*Esdras* 2:14). Otro [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], de la tribu de [[Yehudah|Yəhūdāh]], vive en [[Yerushalayim|Yəřūshālayim]] después del exilio (*1 Crónicas* 9:4).
 
 ## El mismo nombre
 

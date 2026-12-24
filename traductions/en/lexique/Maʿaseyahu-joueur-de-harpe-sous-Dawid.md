@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
 
 ## For a single day?
 
-Maʿăséyāhū is a Léwī chosen for the music when [[Dawid|Dāwid]] has the ark of **YHWH** brought (*1 Chronicles* 15:18). He plays the harp with seven others, next to [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Chronicles* 15:20). Then the ark arrives, and Dāwid appoints those who will play before it from now on. The other harp players are almost all there. Maʿăséyāhū and [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] are not (*1 Chronicles* 16:5). The reason is not given.
+Maʿăséyāhū is a [[Lewi|Léwī]] chosen for the music when [[Dawid|Dāwid]] has the ark of **YHWH** brought (*1 Chronicles* 15:18). He plays the harp with seven others, next to [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Chronicles* 15:20). Then the ark arrives, and [[Dawid|Dāwid]] appoints those who will play before it from now on. The other harp players are almost all there. Maʿăséyāhū and [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] are not (*1 Chronicles* 16:5). The reason is not given.
 
 ## The same name
 

@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Zavdīʾél* / זַבְדִּיאֵל) means “my present is **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## At the head of a hundred and twenty-eight men
 
-Zavdīʾél is in charge of a group of **kohănīm**, those who serve in the sanctuary of Yəřūshālayim. There are 128 of them, and the text calls them “***gibbōřīm** of worth*” (*Nehemiah* 11:14). The word often refers to fighters. Here, it means solid men, capable of hard work: the book of *Chronicles* says it of **kohănīm** employed for “*the work of the service of the house of God*” (*1 Chronicles* 9:13).
+Zavdīʾél is in charge of a group of **kohănīm**, those who serve in the sanctuary of [[Yerushalayim|Yəřūshālayim]]. There are 128 of them, and the text calls them “***gibbōřīm** of worth*” (*Nehemiah* 11:14). The word often refers to fighters. Here, it means solid men, capable of hard work: the book of *Chronicles* says it of **kohănīm** employed for “*the work of the service of the house of God*” (*1 Chronicles* 9:13).
 
 ## See also
 

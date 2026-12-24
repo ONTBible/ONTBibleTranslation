@@ -8,35 +8,35 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
 
 ## Stones and dust
 
-[[Dawid|Dāwid]] is fleeing Yəřūshālayim, driven out by his own son. At Baḥūřīm, a man comes out of the village. It is Shimʿī, of the clan of [[Shaʾul-fils-de-Qish|Shāʾūl]], the king before him. He curses Dāwid and throws stones at him, although soldiers are walking on his right and on his left.
+[[Dawid|Dāwid]] is fleeing [[Yerushalayim|Yəřūshālayim]], driven out by his own son. At [[Baḥurim|Baḥūřīm]], a man comes out of the village. It is Shimʿī, of the clan of [[Shaʾul-fils-de-Qish|Shāʾūl]], the king before him. He curses [[Dawid|Dāwid]] and throws stones at him, although soldiers are walking on his right and on his left.
 
-“*Go away, go away, man of blood, scoundrel!*” (*2 Samuel* 16:7). As he sees it, **YHWH** is making Dāwid pay for the blood of the house of Shāʾūl.
+“*Go away, go away, man of blood, scoundrel!*” (*2 Samuel* 16:7). As he sees it, **YHWH** is making [[Dawid|Dāwid]] pay for the blood of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-[[ʾAvishay|ʾĂvīshay]] wants to cut off his head. Dāwid stops him. His own son is trying to kill him; so let this man curse, if **YHWH** told him to. And the troop moves on, with Shimʿī following it along the mountainside, throwing stones and earth (*2 Samuel* 16:13).
+[[ʾAvishay|ʾĂvīshay]] wants to cut off his head. [[Dawid|Dāwid]] stops him. His own son is trying to kill him; so let this man curse, if **YHWH** told him to. And the troop moves on, with Shimʿī following it along the mountainside, throwing stones and earth (*2 Samuel* 16:13).
 
 ## The first to come down
 
-Dāwid has won and is coming back. Shimʿī hurries to meet him at the Yařdén, with a thousand men of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. He falls down before him. He admits his fault: “*Your servant knows that I have missed the mark*” (*2 Samuel* 19:21 (19:20)). He points out that he has come first.
+[[Dawid|Dāwid]] has won and is coming back. Shimʿī hurries to meet him at the [[Yarden|Yařdén]], with a thousand men of [[Binyamin|Binyāmin]]. He falls down before him. He admits his fault: “*Your servant knows that I have missed the mark*” (*2 Samuel* 19:21 (19:20)). He points out that he has come first.
 
-ʾĂvīshay again asks for his death: he cursed the one whom **YHWH** had anointed. Dāwid does not want to kill anyone that day. “*You will not die*”, he says, and he swears it (*2 Samuel* 19:24 (19:23)).
+[[ʾAvishay|ʾĂvīshay]] again asks for his death: he cursed the one whom **YHWH** had anointed. [[Dawid|Dāwid]] does not want to kill anyone that day. “*You will not die*”, he says, and he swears it (*2 Samuel* 19:24 (19:23)).
 
 ## What Dāwid did not forget
 
-Before he dies, Dāwid speaks to his son [[Shelomoh|Shəlomoh]] about this curse. He himself swore not to kill Shimʿī. But he adds: “*Do not leave him unpunished*” (*1 Kings* 2:9).
+Before he dies, [[Dawid|Dāwid]] speaks to his son [[Shelomoh|Shəlomoh]] about this curse. He himself swore not to kill Shimʿī. But he adds: “*Do not leave him unpunished*” (*1 Kings* 2:9).
 
-Shəlomoh has Shimʿī build himself a house in Yəřūshālayim, and forbids him to leave the city. On the day he crosses the ravine of the Qidřōn, he will die. “*The thing is **tōv***”, it is good, answers Shimʿī (*1 Kings* 2:38). He lives there a long time.
+[[Shelomoh|Shəlomoh]] has Shimʿī build himself a house in [[Yerushalayim|Yəřūshālayim]], and forbids him to leave the city. On the day he crosses the ravine of the [[Qidron|Qidřōn]], he will die. “*The thing is **tōv***”, it is good, answers Shimʿī (*1 Kings* 2:38). He lives there a long time.
 
 ## Two runaway slaves
 
-After three years, two of his slaves run away to Gath, to [[ʾAkhish|ʾĀkhīsh]], the king of the city. He is told where they are. Shimʿī saddles his donkey, goes to get them and brings them back (*1 Kings* 2:40).
+After three years, two of his slaves run away to [[Gat|Gath]], to [[ʾAkhish|ʾĀkhīsh]], the king of the city. He is told where they are. Shimʿī saddles his donkey, goes to get them and brings them back (*1 Kings* 2:40).
 
-Shəlomoh learns of it. He sends for him and reminds him of the oath sworn by **YHWH**, then of all the **řaʿ**, the harm, that he did to his father. ==He gives the order, and Shimʿī is struck dead.== The story concludes that the kingship is then firm in Shəlomoh's hand (*1 Kings* 2:46).
+[[Shelomoh|Shəlomoh]] learns of it. He sends for him and reminds him of the oath sworn by **YHWH**, then of all the **řaʿ**, the harm, that he did to his father. ==He gives the order, and Shimʿī is struck dead.== The story concludes that the kingship is then firm in [[Shelomoh|Shəlomoh]]'s hand (*1 Kings* 2:46).
 
 ## See also
 

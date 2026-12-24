@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *ay*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Shālém* / שָׁלֵם). The letters are those of **shālōm**. The adjective *shālém* says ==what is whole, what lacks nothing==. So we hear in it the whole city, the city where nothing is missing. Whether the name really comes from there is another question, and we cannot be sure of it.
 
@@ -15,15 +15,15 @@
 
 It is the city of [[Malkī-Tsèdèq]], who comes with bread and wine to meet [[ʾAvřām]] (*Genesis* 14:18). The verse does not say where it is.
 
-Many readers answer: at Yəřūshālayim. They have a good reason, a verse from a psalm: “*his hut is in Shālém, and his dwelling in Tsiyyōn*” (*Psalms* 76:3 (76:2)). The two halves say the same thing, and Tsiyyōn is Yəřūshālayim. Josephus understood it this way, and a scroll from Qumrân writes it out in full.
+Many readers answer: at [[Yerushalayim|Yəřūshālayim]]. They have a good reason, a verse from a psalm: “*his hut is in Shālém, and his dwelling in [[Tsiyyon|Tsiyyōn]]*” (*Psalms* 76:3 (76:2)). The two halves say the same thing, and [[Tsiyyon|Tsiyyōn]] is [[Yerushalayim|Yəřūshālayim]]. Josephus understood it this way, and a scroll from Qumrân writes it out in full.
 
-Others have looked further north. In *Genesis* 33:18, Yaʿăqov arrives *shālém* at the city of [[Shekhem|Shəkhèm]]. This is generally translated “safe and sound”. The old Greek translation read the name of a place instead: “*to Salem, a city of Shechem*”.
+Others have looked further north. In *Genesis* 33:18, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] arrives *shālém* at the city of [[Shekhem|Shəkhèm]]. This is generally translated “safe and sound”. The old Greek translation read the name of a place instead: “*to Salem, a city of Shechem*”.
 
 ==The first answer is the one most followed. The story in *Genesis* does not write it, and the ONT leaves it in its silence.==
 
 ## If it is the one
 
-Then the scene takes on a particular color. Long before Dāwid, long before the Temple, there was a king there, and this king was a **kohén** of **ʾÉl ʿÈlyōn**. ==The city already had its service before the people existed.==
+Then the scene takes on a particular color. Long before [[Dawid|Dāwid]], long before the Temple, there was a king there, and this king was a **kohén** of **ʾÉl ʿÈlyōn**. ==The city already had its service before the people existed.==
 
 ## See also
 

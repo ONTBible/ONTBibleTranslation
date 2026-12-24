@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) une *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto se discute.
 
 ## Entre un abuelo y un guardia
 
-Shèlèmyāh es nombrado en la presentación de su hijo [[Yirʾiyyayh|Yiřʾiyyāyh]], el oficial de guardia en la puerta de Binyāmin (*Jeremías* 37:13). Es ese hijo quien toma a Yiřməyāhū por un traidor y lo detiene.
+Shèlèmyāh es nombrado en la presentación de su hijo [[Yirʾiyyayh|Yiřʾiyyāyh]], el oficial de guardia en la puerta de [[Binyamin|Binyāmin]] (*Jeremías* 37:13). Es ese hijo quien toma a [[Yirmeyahu|Yiřməyāhū]] por un traidor y lo detiene.
 
-En Yəřūshālayim había entonces varios hombres de este nombre. El texto añade, pues, al abuelo, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], para que se sepa de cuál habla.
+En [[Yerushalayim|Yəřūshālayim]] había entonces varios hombres de este nombre. El texto añade, pues, al abuelo, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], para que se sepa de cuál habla.
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 *Ḥiddèqèl* (*Ḥiddèqèl* / חִדֶּקֶל) es ==el Tigris==, uno de los dos grandes ríos de Mesopotamia. Recorre cerca de 1850 kilómetros.
 
@@ -18,13 +18,13 @@ Unos sabios judíos oyeron en el nombre dos palabras hebreas, *ḥad* y *qal*, �
 
 ## El tercer río
 
-> «*El nombre del tercer río es Ḥiddèqèl: es el que va al oriente de ʾAshshūř.*» (*Génesis* 2:14)
+> «*El nombre del tercer río es Ḥiddèqèl: es el que va al oriente de [[ʾAssur|ʾAshshūř]].*» (*Génesis* 2:14)
 
-Es aquí donde el relato toca una tierra que sus lectores conocían. El primer río rodea un país lejano; este bordea ʾAshshūř, Asiria. ==El jardín se cuenta con nombres del mundo real==. El hebreo también puede leerse «frente a ʾAshshūř», y la Septuaginta lo entendió así.
+Es aquí donde el relato toca una tierra que sus lectores conocían. El primer río rodea un país lejano; este bordea [[ʾAssur|ʾAshshūř]], Asiria. ==El jardín se cuenta con nombres del mundo real==. El hebreo también puede leerse «frente a [[ʾAssur|ʾAshshūř]]», y la Septuaginta lo entendió así.
 
 ## La visión a la orilla del agua
 
-El nombre solo vuelve ==una única vez==, mucho más tarde. Dāniyyéʾl está lejos de su país, en el imperio de los persas. Está de luto desde hace tres semanas, sin carne y sin vino.
+El nombre solo vuelve ==una única vez==, mucho más tarde. [[Daniyyeʾl|Dāniyyéʾl]] está lejos de su país, en el imperio de los persas. Está de luto desde hace tres semanas, sin carne y sin vino.
 
 > «*Yo estaba a la orilla del gran río, que es el Ḥiddèqèl. Levanté los ojos y vi: un **ʾīsh** vestido de lino.*» (*Daniel* 10:4-5)
 

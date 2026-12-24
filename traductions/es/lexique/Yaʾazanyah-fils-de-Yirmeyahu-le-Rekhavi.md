@@ -8,15 +8,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yaʾăzanyāh* / יַאֲזַנְיָה) significa «Yāh escucha». Se oye en él la palabra *ʾozèn*, «oreja». *Yāh* es una forma corta de **YHWH**.
 
 ## Copas llenas ante él
 
-Yaʾăzanyāh es uno de los Řékhāvīm, un clan que vive en tiendas y no bebe vino. El **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] lo lleva con sus hermanos y sus hijos a una sala de la casa de **YHWH**. Pone ante ellos jarras llenas y copas: «*Beban vino*» (*Jeremías* 35:5).
+Yaʾăzanyāh es uno de los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], un clan que vive en tiendas y no bebe vino. El **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] lo lleva con sus hermanos y sus hijos a una sala de la casa de **YHWH**. Pone ante ellos jarras llenas y copas: «*Beban vino*» (*Jeremías* 35:5).
 
-Ellos se niegan. Su antepasado Yōnādāv lo prohibió, y le obedecen desde hace generaciones. Yiřməyāhū los pone como ejemplo ante toda la ciudad. ==Ellos escuchan a un hombre muerto hace mucho tiempo, y Yəhūdāh no escucha a **YHWH**.==
+Ellos se niegan. Su antepasado [[Yehonadav|Yōnādāv]] lo prohibió, y le obedecen desde hace generaciones. [[Yirmeyahu|Yiřməyāhū]] los pone como ejemplo ante toda la ciudad. ==Ellos escuchan a un hombre muerto hace mucho tiempo, y [[Yehudah|Yəhūdāh]] no escucha a **YHWH**.==
 
 ## Ver también
 

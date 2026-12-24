@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ). The name means “Yāh has remembered”, from the verb *zākhař*, to remember. *Yāh* is a short form of **YHWH**.
 
 ## The second in the register
 
-The clans of Řəʾūvén were written in a register, family by family. [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]] is the leader in it. Zəkhařyāhū comes just after him (*1 Chronicles* 5:7).
+The clans of [[Reʾuven|Řəʾūvén]] were written in a register, family by family. [[Yeʿiʾel-chef-dans-la-tribu-de-Reʾuven|Yəʿīʾél]] is the leader in it. Zəkhařyāhū comes just after him (*1 Chronicles* 5:7).
 
 The verse gives neither his father nor his town. The next one describes the lands of a third man, [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]]. Of Zəkhařyāhū, we have only the name and the place in the list.
 

@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) significa «**YHWH** ha dado». El nombre viene del verbo *zāvad*, hacer un regalo.
 
 ## Dos Yōzāvād en la misma tropa
 
-[[Dawid|Dāwid]] vive entre los Pəlishtīm, lejos de Shāʾūl. Los jefes de estos no aceptan que combata con ellos y lo despiden. Así que retoma el camino de Tsīqəlag, la ciudad donde vive. En el camino, siete hombres de la tribu de Mənashshèh se pasan a su lado. Cada uno manda a mil hombres. Yōzāvād es el segundo nombrado, después de [[ʿAdnaḥ]]. Tres nombres más adelante, a [[Yozavad-second-du-nom-chez-Menashsheh|otro Yōzāvād]] se lo cita en la misma frase (*1 Crónicas* 12:21 (12:20)). Nada permite distinguirlos, salvo su lugar.
+[[Dawid|Dāwid]] vive entre los [[Pelishtim|Pəlishtīm]], lejos de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Los jefes de estos no aceptan que combata con ellos y lo despiden. Así que retoma el camino de [[Tsiqlag|Tsīqəlag]], la ciudad donde vive. En el camino, siete hombres de la tribu de [[Menashsheh|Mənashshèh]] se pasan a su lado. Cada uno manda a mil hombres. Yōzāvād es el segundo nombrado, después de [[ʿAdnaḥ]]. Tres nombres más adelante, a [[Yozavad-second-du-nom-chez-Menashsheh|otro Yōzāvād]] se lo cita en la misma frase (*1 Crónicas* 12:21 (12:20)). Nada permite distinguirlos, salvo su lugar.
 
 ## El mismo nombre
 

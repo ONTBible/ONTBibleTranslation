@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīqāʾ* / אֱלִיקָא). We do not know for certain what this name means.
 
 ## Two men from the same place
 
-ʾĔlīqāʾ is one of the Thirty, Dāwid's elite troop. He is “*the Ḥăřodī*”, like [[Shammah-le-Ḥarodi|Shammāh]], named just before him (*2 Samuel* 23:25). This name recalls the spring of Ḥăřod, where Gidʿōn had camped with his men (*Judges* 7:1).
+ʾĔlīqāʾ is one of the Thirty, [[Dawid|Dāwid]]'s elite troop. He is “*the [[Ḥarod|Ḥăřodī]]*”, like [[Shammah-le-Ḥarodi|Shammāh]], named just before him (*2 Samuel* 23:25). This name recalls the spring of [[Ḥarod|Ḥăřod]], where [[Gidʿon|Gidʿōn]] had camped with his men (*Judges* 7:1).
 
-The other list of these fighters, in the first book of *Chronicles*, names Shammāh, then moves on to the next man. ʾĔlīqāʾ is not in it. We do not know why.
+The other list of these fighters, in the first book of *Chronicles*, names [[Shammah-le-Ḥarodi|Shammāh]], then moves on to the next man. ʾĔlīqāʾ is not in it. We do not know why.
 
 ## How we know this
 

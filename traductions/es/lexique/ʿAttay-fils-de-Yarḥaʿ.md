@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAttay* / עַתַּי). El nombre significa quizá «llegado en buen momento», de *ʿéth*, el tiempo.
 
 ## El nieto tan esperado
 
-Su abuelo [[Sheshan|Shéshān]] solo tenía hijas. Su padre [[Yarḥaʿ|Yařḥāʿ]] es un servidor venido de Mitsřayim. Su madre es la hija del amo (*1 Crónicas* 2:35).
+Su abuelo [[Sheshan|Shéshān]] solo tenía hijas. Su padre [[Yarḥaʿ|Yařḥāʿ]] es un servidor venido de [[Mitsrayim|Mitsřayim]]. Su madre es la hija del amo (*1 Crónicas* 2:35).
 
-Con ʿAttay, la casa de Shéshān tiene de nuevo un varón. Si el nombre significa de verdad «llegado en buen momento», le va muy bien. Pero el texto no lo explica. ʿAttay tiene un hijo, [[Natan-fils-d-ʿAttay|Nāthān]], y la familia sigue adelante (*1 Crónicas* 2:36).
+Con ʿAttay, la casa de [[Sheshan|Shéshān]] tiene de nuevo un varón. Si el nombre significa de verdad «llegado en buen momento», le va muy bien. Pero el texto no lo explica. ʿAttay tiene un hijo, [[Natan-fils-d-ʿAttay|Nāthān]], y la familia sigue adelante (*1 Crónicas* 2:36).
 
 ## Ver también
 

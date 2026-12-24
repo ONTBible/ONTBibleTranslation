@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”. **ʾÉl** is the name of God in the singular.
 
 ## From town to town
 
-Nəthanʾél is one of the five **sāřīm**, the officials whom the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] chooses to teach the people (*2 Chronicles* 17:7). They do not make people come to the capital. It is they who travel: “*they went around all the towns of Yəhūdāh*” (*2 Chronicles* 17:9). Nəthanʾél is the fourth in the list. His family and his town are not given.
+Nəthanʾél is one of the five **sāřīm**, the officials whom the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] chooses to teach the people (*2 Chronicles* 17:7). They do not make people come to the capital. It is they who travel: “*they went around all the towns of [[Yehudah|Yəhūdāh]]*” (*2 Chronicles* 17:9). Nəthanʾél is the fourth in the list. His family and his town are not given.
 
 ## The same name
 

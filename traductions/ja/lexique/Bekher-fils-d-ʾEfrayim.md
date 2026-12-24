@@ -1,0 +1,42 @@
+# Bèkhèř、ʾÈfřayimの息子
+
+## 発音
+
+*BE-kheř* — *BE*を強く発音します。
+
+- *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+
+## **Shém**（名）
+
+(*Bèkhèř* / בֶּכֶר)。この名は「若いらくだ」という意味です。
+
+## 一つの一覧にはいて、もう一つにはいない
+
+Bèkhèřは、[[Kenaʿan|Kənaʿan]]に入る前、[[Yarden|Yařdén]]のほとりで数えられる、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]の三人の息子の二番目です。その一族はBakhřīと呼ばれます（*民数記* 26:35）。
+
+*歴代誌上* 7:20は、[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]の子孫について別の一覧を挙げています。Bèkhèřはそこにいません。[[Binyamin-fils-de-Yaʿaqov|Binyāmin]]の息子の一人、[[Bekher-fils-de-Binyamin|Bèkhèř]]が同じ名を持っています。こちらは反対に、*民数記*の数え上げのほうに出てきません。聖書は、どちらの抜けも説明していません。
+
+## あわせて読む
+
+家：父[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]。
+
+兄弟：[[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]]、[[Taḥan-fils-d-ʾEfrayim|Taḥan]]、[[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]]、[[ʾElʿad|ʾÈlʿād]]、[[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Bekher-fils-de-Binyamin|Bèkhèř、Binyāminの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֶּכֶרの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · בֶּכֶר
+
+この名を持つ人は何人もいます。1071番は、その全員に共通の番号です。

@@ -6,45 +6,45 @@
 
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## Una palabrita que no se traduce bien
+## Una palabrita difícil de traducir
 
-*Nāʾ* solo tiene dos letras, y vuelve cuatrocientas tres veces. Se pone siempre ==justo después== de otra palabra, casi siempre un verbo: *lèkh nāʾ*, ve, pues; *řəʾéh nāʾ*, mira, pues.
+*Nāʾ* solo tiene dos letras, y vuelve cuatrocientas tres veces. Se pone siempre ==justo después== de otra palabra, casi siempre un verbo: *lèkh nāʾ*, «ve, pues»; *řəʾéh nāʾ*, «mira, pues».
 
-Las traducciones dicen «te ruego», o nada en absoluto. «Te ruego» es a menudo acertado. [[ʾAvřām]] dice a [[Lōt]]: «*que no haya, te ruego, disputa entre yo y tú*» (*ʾal nāʾ thəhī məřīvāh* / אַל־נָא תְהִי מְרִיבָה, *Génesis* 13:8). Un maestro del Talmud lo dice incluso como regla: «*nāʾ no es más que una palabra de petición*». Pero en ciertos versículos no se está rogando.
+Las traducciones dicen «te ruego», o no dicen nada. «Te ruego» acierta muchas veces. [[ʾAvřām]] le dice a [[Lōt]]: «*que no haya, te ruego, pelea entre tú y yo*» (*ʾal nāʾ thəhī məřīvāh* / אַל־נָא תְהִי מְרִיבָה, *Génesis* 13:8). Un maestro del Talmud hace de ello una regla: «*nāʾ no es más que una palabra de petición*». Pero hay versículos en los que nadie está rogando.
 
-## Cuando no hay nadie a quien rogar
+## Cuando no hay a quién rogarle
 
-**YHWH** habla de [[Sedom|Sədom]], cuyo grito ha subido hasta él: «*que yo baje, pues, y que vea*» (*ʾéřədāh nāʾ wə-ʾèřʾèh* / אֵרֲדָה־נָּא וְאֶרְאֶה, *Génesis* 18:21). ==No le pide permiso a nadie.== Habla de lo que va a hacer él mismo.
+**YHWH** habla de [[Sedom|Sədom]], cuyo grito ha subido hasta él: «*que baje yo, pues, y que vea*» (*ʾéřədāh nāʾ wə-ʾèřʾèh* / אֵרֲדָה־נָּא וְאֶרְאֶה, *Génesis* 18:21). ==No le pide permiso a nadie.== Habla de lo que él mismo va a hacer.
 
-[[Mosheh|Moshèh]] está solo en el desierto, ante una zarza que arde sin consumirse. Se dice: «*que me desvíe, pues, y que vea esta gran visión*» (*ʾāsuřāh nāʾ wə-ʾèřʾèh* / אָסֻרָה־נָּא וְאֶרְאֶה, *Éxodo* 3:3). Es el mismo giro, casi las mismas palabras. ==Ni uno ni otro ruega a alguien==: cada uno se decide.
+[[Mosheh|Moshèh]] está solo en el desierto, ante una zarza que arde y no se consume. Se dice: «*que me desvíe, pues, y que vea esta gran visión*» (*ʾāsuřāh nāʾ wə-ʾèřʾèh* / אָסֻרָה־נָּא וְאֶרְאֶה, *Éxodo* 3:3). El mismo giro, casi las mismas palabras. ==Ni uno ni otro le ruega a alguien==: los dos se deciden.
 
 ## Lo que hace
 
-Las gramáticas dicen que *nāʾ* ==da peso== a lo que se acaba de decir: una petición, una advertencia, una súplica, una resolución. No cambia el contenido de la frase. Hace oír ==que al que habla le importa==, aquí y ahora.
+Las gramáticas dicen que *nāʾ* ==da peso== a lo que se acaba de decir: una petición, un aviso, una súplica, una decisión. El contenido de la frase no cambia. Lo que se oye es ==que al que habla le importa==, aquí y ahora.
 
-Por eso sigue casi siempre a una voluntad: una orden, un deseo, un «que yo haga». Para prohibir, el hebreo tiene dos negaciones. *Nāʾ* va con *ʾal*, «que eso no ocurra»; ==nunca sigue a *loʾ*==, que dice simplemente que eso no es. Se insiste en una petición; no se insiste en un hecho.
+Por eso sigue casi siempre a una voluntad: una orden, un deseo, un «voy a hacerlo». Para decir que no, el hebreo tiene dos negaciones. *Nāʾ* va con *ʾal*, «que eso no pase»; ==nunca sigue a *loʾ*==, que dice simplemente que eso no es así. Se puede insistir en una petición. Con un hecho no sirve de nada insistir.
 
 ## ʾAvřāhām ante YHWH
 
-Es ahí donde mejor se la oye. [[ʾAvřāhām]] aboga por la ciudad, y el número baja: cincuenta, cuarenta y cinco, cuarenta, treinta, veinte, diez. En los primeros peldaños habla con sencillez. ==Cuando el número se hace pequeño, llega la palabrita==, y él ya no la suelta:
+Aquí es donde mejor se oye. [[ʾAvřāhām]] habla en favor de la ciudad, y el número va bajando: cincuenta, cuarenta y cinco, cuarenta, treinta, veinte, diez. En los primeros peldaños habla con sencillez. ==Cuando el número se hace pequeño, llega la palabrita==, y ya no la suelta:
 
 - en treinta: «*que **ʾĂdonāy**, te ruego, no se encienda, y que yo hable*» (*ʾal nāʾ yiḥař* / אַל־נָא יִחַר, *Génesis* 18:30);
-- en veinte: «*mira, pues, me atreví a hablar a **ʾĂdonāy***» (*hinnéh nāʾ hōʾaltī* / הִנֵּה־נָא הוֹאַלְתִּי, 18:31);
+- en veinte: «*mira, pues, me atreví a hablarle a **ʾĂdonāy***» (*hinnéh nāʾ hōʾaltī* / הִנֵּה־נָא הוֹאַלְתִּי, 18:31);
 - en diez: «*que **ʾĂdonāy**, te ruego, no se encienda*», una vez más (18:32).
 
-Ya la había dicho una vez, en el momento de llamarse a sí mismo «*polvo y ceniza*» (18:27). Sin estos *nāʾ*, uno leería un regateo. Con ellos, se oye a ==un hombre que sabe a quién habla, y que continúa==.
+Ya la había dicho antes, al llamarse a sí mismo «*polvo y ceniza*» (18:27). Quita estos *nāʾ*, y parece que regatea en un mercado. Con ellos se oye a ==un hombre que sabe con quién habla, y que sigue hablando==.
 
 ## Dos compañeras
 
-==*Hinnéh nāʾ*==, «mira, pues»: se muestra algo, y se quiere que el otro siga. [[Sarai|Sāřay]] dice a [[ʾAvřām]]: «*mira, pues, **YHWH** me ha retenido de dar a luz; ve, pues, a mi **shifḥāh***» (*Génesis* 16:2). Dos *nāʾ* en un solo versículo: uno para mostrar, otro para pedir.
+==*Hinnéh nāʾ*==, «mira, pues»: se enseña algo, y se quiere que el otro responda. [[Sarai|Sāřay]] le dice a [[ʾAvřām]]: «*mira, pues, **YHWH** me ha impedido dar a luz; ve, pues, a mi **shifḥāh***» (*Génesis* 16:2). Dos *nāʾ* en un solo versículo: uno para mostrar, otro para pedir.
 
-==*ʾAl nāʾ*==, «que eso no ocurra, te ruego». [[Lōt]] se lo dice a la multitud que asedia su puerta (19:7). Y en el versículo siguiente, emplea dos veces la palabrita para ofrecer a sus propias hijas: «*miren, pues, tengo dos hijas… que las haga, pues, salir hacia ustedes*» (*ʾōtsīʾāh nāʾ ʾèthhèn ʾălékhèm* / אוֹצִיאָה־נָּא אֶתְהֶן אֲלֵיכֶם, 19:8). La cortesía de la palabra sigue ahí. ==No hace mejor la frase.==
+==*ʾAl nāʾ*==, «que eso no pase, te ruego». [[Lōt]] se lo dice a la multitud que le asedia la puerta (19:7). En el versículo siguiente usa dos veces la palabrita para ofrecer a sus propias hijas: «*miren, pues, tengo dos hijas… que las haga, pues, salir hacia ustedes*» (*ʾōtsīʾāh nāʾ ʾèthhèn ʾălékhèm* / אוֹצִיאָה־נָּא אֶתְהֶן אֲלֵיכֶם, 19:8). Lo pide con buenos modales. ==La frase no es mejor por eso.==
 
 ## El grito más corto
 
-La piel de Miřyām se ha vuelto blanca como la nieve. Su hermano grita a **YHWH**, solo cinco palabras, y dos son *nāʾ*: «==*ʾÉl nāʾ řəfāʾ nāʾ lāh*==» (אֵל נָא רְפָא נָא לָהּ, *Números* 12:13). «**ʾÉl**, *por piedad, cúrala, por piedad.*»
+A [[Miryam-sœur-de-Mosheh|Miřyām]] se le ha puesto la piel blanca como la nieve. Su hermano le grita a **YHWH**. Son solo cinco palabras, y dos son *nāʾ*: «==*ʾÉl nāʾ řəfāʾ nāʾ lāh*==» (אֵל נָא רְפָא נָא לָהּ, *Números* 12:13). «**ʾÉl**, *por favor, cúrala, por favor.*»
 
-## Un matiz de escritura
+## Un detalle de escritura
 
 Verás unas veces *nāʾ*, otras *nnāʾ*, con un punto en la nun: נָּא. La letra se duplica cuando la palabra de antes se presta a ello. ==El sentido no cambia.==
 

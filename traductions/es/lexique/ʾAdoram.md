@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂdořām* / אֲדֹרָם). El mismo hombre se llama también ʾĂdonīřām, y una vez Hădořām. No se sabe cuál de estas formas es la primera, ni por lo tanto qué significa el nombre.
 
@@ -16,13 +16,13 @@
 
 Bajo [[Dawid|Dāwid]], ʾĂdořām tiene un cargo temido: está «*sobre el trabajo forzado*» (*2 Samuel* 20:24). Manda a los hombres obligados a trabajar para el rey.
 
-Lo conserva bajo [[Shelomoh|Shəlomoh]], que construye mucho. Se reclutan treinta mil hombres en todo [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]. Parten en grupos de diez mil al Ləvānōn, donde se talan los árboles: un mes allí, dos meses en casa (*1 Reyes* 5:28 (5:14)).
+Lo conserva bajo [[Shelomoh|Shəlomoh]], que construye mucho. Se reclutan treinta mil hombres en todo [[Yisraʾel|Yisřāʾél]]. Parten en grupos de diez mil al [[Levanon|Ləvānōn]], donde se talan los árboles: un mes allí, dos meses en casa (*1 Reyes* 5:28 (5:14)).
 
 ## Las piedras
 
-Shəlomoh muere. Las tribus piden a su hijo [[Reḥavʿam|Řəḥavʿām]] que aligere su carga. Él responde que la hará más pesada. Se separan de él.
+[[Shelomoh|Shəlomoh]] muere. Las tribus piden a su hijo [[Reḥavʿam|Řəḥavʿām]] que aligere su carga. Él responde que la hará más pesada. Se separan de él.
 
-Řəḥavʿām les envía entonces a ʾĂdořām, el hombre mismo de los trabajos forzados. El texto no dice con qué fin. ==Todo Yisřāʾél le arroja piedras, y muere.== El rey sube a toda prisa a su carro y huye a Yəřūshālayim (*1 Reyes* 12:18).
+[[Reḥavʿam|Řəḥavʿām]] les envía entonces a ʾĂdořām, el hombre mismo de los trabajos forzados. El texto no dice con qué fin. ==Todo [[Yisraʾel|Yisřāʾél]] le arroja piedras, y muere.== El rey sube a toda prisa a su carro y huye a [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 12:18).
 
 ## Ver también
 

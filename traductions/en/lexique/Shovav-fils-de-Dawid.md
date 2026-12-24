@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Shōvāv* / שׁוֹבָב). The same word means “rebellious”, one who turns away. *Jeremiah* 3:14 uses it this way. We do not know why a child would have been given this name.
 
 ## Born in Yəřūshālayim
 
-The lists of the sons of [[Dawid|Dāwid]] born in Yəřūshālayim always put Shōvāv in second place, between Shammūaʿ and Nāthān (*2 Samuel* 5:14). According to *1 Chronicles* 3:5, his mother is [[Bat-Shevaʿ|Bath-Shèvaʿ]]. So he is a brother of Shəlomoh, by father and by mother.
+The lists of the sons of [[Dawid|Dāwid]] born in [[Yerushalayim|Yəřūshālayim]] always put Shōvāv in second place, between [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]] and [[Natan-fils-de-Dawid|Nāthān]] (*2 Samuel* 5:14). According to *1 Chronicles* 3:5, his mother is [[Bat-Shevaʿ|Bath-Shèvaʿ]]. So he is a brother of [[Shelomoh|Shəlomoh]], by father and by mother.
 
 The books have kept no memory of his life.
 

@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Səgūv* / שְׂגוּב). El nombre significa «elevado», puesto en alto, fuera de alcance.
 
 ## El día de las puertas
 
-Səgūv es el hijo menor de [[Ḥiʾel|Ḥīʾél]], el hombre que reconstruye Yəřīḥoh. Su hermano mayor murió cuando se pusieron los cimientos. Él muere al final, cuando el padre levanta las puertas de la ciudad (*1 Reyes* 16:34).
+Səgūv es el hijo menor de [[Ḥiʾel|Ḥīʾél]], el hombre que reconstruye [[Yeriḥo|Yəřīḥoh]]. Su hermano mayor murió cuando se pusieron los cimientos. Él muere al final, cuando el padre levanta las puertas de la ciudad (*1 Reyes* 16:34).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] lo había anunciado mucho tiempo antes (*Josué* 6:26). Entre las dos muertes, la obra continuó. El relato no da ninguna explicación.
 

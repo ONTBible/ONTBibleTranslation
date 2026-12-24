@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīmaʿats* / אֲחִימַעַץ). The name means “my brother is anger”.
 
 ## The father-in-law of the mèlèkh
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] has just become **mèlèkh**, and the story introduces those who surround him. His **ʾishshāh** is “*ʾĂḥīnoʿam, daughter of ʾĂḥīmaʿats*” (*1 Samuel* 14:50). This is all we know of this man: his daughter married the first **mèlèkh** of Yisřāʾél. His town and his tribe are not indicated.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] has just become **mèlèkh**, and the story introduces those who surround him. His **ʾishshāh** is “[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]*, daughter of ʾĂḥīmaʿats*” (*1 Samuel* 14:50). This is all we know of this man: his daughter married the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. His town and his tribe are not indicated.
 
-Another ʾĂḥīmaʿats is better known. He is the son of the **kohén** Tsādōq, a swift runner in the service of Dāwid.
+Another [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] is better known. He is the son of the **kohén** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], a swift runner in the service of [[Dawid|Dāwid]].
 
 ## See also
 

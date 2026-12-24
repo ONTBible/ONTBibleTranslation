@@ -6,7 +6,7 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Meleas* / Μελεᾶς). No se sabe qué significa este nombre, ni de qué lengua viene.
 
@@ -14,7 +14,7 @@
 
 Meleas y su padre [[Mainan]] se siguen al comienzo de *Lucas* 3:31. En griego se lee «*tou Melea tou Menna*»: los dos nombres suenan casi igual. Ninguno de los dos se lee en otra parte de la Biblia.
 
-Meleas es el padre de [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]]. Dāwid es su tatarabuelo, si la lista no se ha saltado a nadie.
+Meleas es el padre de [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]]. [[Dawid|Dāwid]] es su tatarabuelo, si la lista no se ha saltado a nadie.
 
 ## Ver también
 

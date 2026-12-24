@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
 
 ## At the head of the overseers
 
-Yəḥīʾél is the first named of the ten men who oversee the storerooms of the Temple (*2 Chronicles* 31:13). A [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]] descended from Hémān helped to purify the house, at the beginning of the same reign (*2 Chronicles* 29:14). It is perhaps him, but the name is common and the verse gives no father. He works under [[Konanyahu|Kōnanyāhū]], the head of the storerooms.
+Yəḥīʾél is the first named of the ten men who oversee the storerooms of the Temple (*2 Chronicles* 31:13). A [[Yeḥiʾel-descendant-de-Heman|Yəḥīʾél]] descended from [[Heman-le-chanteur|Hémān]] helped to purify the house, at the beginning of the same reign (*2 Chronicles* 29:14). It is perhaps him, but the name is common and the verse gives no father. He works under [[Konanyahu|Kōnanyāhū]], the head of the storerooms.
 
 ## The same name
 

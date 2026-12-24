@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*ʾUkhāl* / אֻכָל). No se sabe qué significa este nombre. Ni siquiera es seguro que sea un nombre.
 

@@ -9,15 +9,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řəʾāyāh* / רְאָיָה). El nombre significa «Yāh ha visto». *Yāh* es una forma corta de **YHWH**.
 
 ## El mismo verbo que Řəʾūvén
 
-Řəʾāyāh es de la tribu de Řəʾūvén (*1 Crónicas* 5:5). Su nombre empieza como el del antepasado, por el verbo *řāʾāh*, ver. Al nacer Řəʾūvén, su madre Léʾāh había dicho: «*Sí, **YHWH** ha visto mi pena*» (*Génesis* 29:32).
+Řəʾāyāh es de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Crónicas* 5:5). Su nombre empieza como el del antepasado, por el verbo *řāʾāh*, ver. Al nacer [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], su madre [[Leʾah|Léʾāh]] había dicho: «*Sí, **YHWH** ha visto mi pena*» (*Génesis* 29:32).
 
-Řəʾāyāh es el abuelo de [[Beʾerah|Bəʾéřāh]], el jefe al que el **mèlèkh** de ʾAshshūř se llevará lejos del país.
+Řəʾāyāh es el abuelo de [[Beʾerah|Bəʾéřāh]], el jefe al que el **mèlèkh** de [[ʾAssur|ʾAshshūř]] se llevará lejos del país.
 
 ## Ver también
 

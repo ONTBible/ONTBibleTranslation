@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Dəʿūʾél* / דְּעוּאֵל). El nombre reúne el verbo *yādaʿ*, conocer, y **ʾÉl**, Dios. Quizá significa «conocido por **ʾÉl**».
 
@@ -21,7 +21,7 @@ Toda la diferencia está en la primera letra. En hebreo, la *d* y la *r* se dibu
 
 ## El padre de ʾÈlyāsāf
 
-Dəʿūʾél es de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Su hijo [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] es el jefe de ella en tiempos de Moshèh. La Biblia solo cita al padre para presentar al hijo, y no cuenta nada de él.
+Dəʿūʾél es de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Su hijo [[ʾElyasaf-fils-de-Deʿuʾel|ʾÈlyāsāf]] es el jefe de ella en tiempos de [[Mosheh|Moshèh]]. La Biblia solo cita al padre para presentar al hijo, y no cuenta nada de él.
 
 ## Ver también
 

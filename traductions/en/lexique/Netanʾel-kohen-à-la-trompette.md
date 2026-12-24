@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”, from the verb *nāthan*, to give. **ʾÉl** is a name of God.
 
 ## The third trumpet
 
-The chest of **ʾĔlohīm** is approaching Yəřūshālayim. Seven **kohănīm** go before it sounding trumpets. Nəthanʾél is the third, between [[Yoshafat-kohen-à-la-trompette|Yōshāfāt]] and [[ʿAmasay-kohen-à-la-trompette|ʿĂmāsay]] (*1 Chronicles* 15:24). [[Dawid|Dāwid]] follows the procession and dances. He himself has a [[Netanʾel-fils-de-Yishay|brother]] named Nəthanʾél (*1 Chronicles* 2:14), but it is not this one. Dāwid's brother is of the tribe of Yəhūdāh, and the **kohănīm** descend from Léwī.
+The chest of **ʾĔlohīm** is approaching [[Yerushalayim|Yəřūshālayim]]. Seven **kohănīm** go before it sounding trumpets. Nəthanʾél is the third, between [[Yoshafat-kohen-à-la-trompette|Yōshāfāt]] and [[ʿAmasay-kohen-à-la-trompette|ʿĂmāsay]] (*1 Chronicles* 15:24). [[Dawid|Dāwid]] follows the procession and dances. He himself has a [[Netanʾel-fils-de-Yishay|brother]] named Nəthanʾél (*1 Chronicles* 2:14), but it is not this one. [[Dawid|Dāwid]]'s brother is of the tribe of [[Yehudah|Yəhūdāh]], and the **kohănīm** descend from [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 ## The same name
 

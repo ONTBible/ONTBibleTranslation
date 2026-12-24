@@ -10,13 +10,13 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾAshḥūř* / אַשְׁחוּר). No se está seguro del sentido. El nombre viene quizá de un verbo que significa «ser negro».
 
 ## El padre de Təqōaʿ
 
-ʾAshḥūř es el último hijo de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], nacido, según parece, después de la muerte de su padre (*1 Crónicas* 2:24). Se lo llama «*padre de Təqōaʿ*». Təqōaʿ es un pueblo del país de Yəhūdāh: ʾAshḥūř es su antepasado o su fundador. Mucho más tarde, ʿĀmōs, el ganadero convertido en portavoz de **YHWH**, vendrá de allí (*Amós* 1:1).
+ʾAshḥūř es el último hijo de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], nacido, según parece, después de la muerte de su padre (*1 Crónicas* 2:24). Se lo llama «*padre de [[Teqoaʿ|Təqōaʿ]]*». [[Teqoaʿ|Təqōaʿ]] es un pueblo del país de [[Yehudah|Yəhūdāh]]: ʾAshḥūř es su antepasado o su fundador. Mucho más tarde, [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], el ganadero convertido en portavoz de **YHWH**, vendrá de allí (*Amós* 1:1).
 
 Tiene dos mujeres, [[Ḥelʾah|Ḥèlʾāh]] y [[Naʿarah|Naʿăřāh]] (*1 Crónicas* 4:5). La lista coloca a sus hijos por separado, madre por madre.
 

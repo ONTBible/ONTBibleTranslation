@@ -4,15 +4,15 @@
 
 *gah-DEE* — the stress is on *DEE*.
 
-## The shém
+## The **Shém**
 
-(*Gādī* / גָּדִי). The name comes from *gad*, luck. It also resembles the name of the people of the tribe of Gād. The text does not say whether this man belonged to it.
+(*Gādī* / גָּדִי). The name comes from *gad*, luck. It also resembles the name of the people of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]]. The text does not say whether this man belonged to it.
 
 ## The father of a violent man
 
-Gādī is the father of [[Menaḥem-fils-de-Gadi|Mənaḥém]]. This son sets out from Tiřtsāh, enters Shoməřōn, kills the **mèlèkh** [[Shallum-fils-de-Yavesh|Shallūm]] and takes his place (*2 Kings* 15:14). He reigns ten years (*2 Kings* 15:17).
+Gādī is the father of [[Menaḥem-fils-de-Gadi|Mənaḥém]]. This son sets out from [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], enters [[Shomron|Shoməřōn]], kills the **mèlèkh** [[Shallum-fils-de-Yavesh|Shallūm]] and takes his place (*2 Kings* 15:14). He reigns ten years (*2 Kings* 15:17).
 
-The reign begins with a massacre, in a town that had refused to open its gates to him. Gādī himself is only named. We do not know whether he was still alive when his son took power. Tiřtsāh was perhaps the family's town.
+The reign begins with a massacre, in a town that had refused to open its gates to him. Gādī himself is only named. We do not know whether he was still alive when his son took power. [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] was perhaps the family's town.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). The Greek text transcribes a Hebrew name: “**ʾÉl** will raise up”, God will set back on his feet.
 
 ## A name that a king also bore
 
-ʾÈlyāqīm is the son of [[Meleas]] and the father of [[Ionan|Iōnan]] (*Luke* 3:30-31). He is five generations from Dāwid.
+ʾÈlyāqīm is the son of [[Meleas]] and the father of [[Ionan|Iōnan]] (*Luke* 3:30-31). He is five generations from [[Dawid|Dāwid]].
 
-Much later, a son of the **mèlèkh** Yoʾshiyyāhū bears the same name. When Pařʿoh Nəkhoh makes him **mèlèkh**, he changes it to Yəhōyāqīm (*2 Kings* 23:34). *Matthew* also has an [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]] in his list, but he is a man of the time of Persia.
+Much later, a son of the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] bears the same name. When Pařʿoh [[Nekho|Nəkhoh]] makes him **mèlèkh**, he changes it to [[Yehoyaqim|Yəhōyāqīm]] (*2 Kings* 23:34). *Matthew* also has an [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]] in his list, but he is a man of the time of Persia.
 
 ## See also
 

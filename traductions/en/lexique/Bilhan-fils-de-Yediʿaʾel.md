@@ -7,15 +7,15 @@
 - *h*: a real breath, as in “house”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Bilhān* / בִּלְהָן). We do not know what this name means.
 
 ## An only son, seven grandsons
 
-Bilhān is the only named son of [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], in the tribe of Binyāmin. He himself has seven (*1 Chronicles* 7:10). So the whole family comes through him: 17,200 men able to go out to war (*1 Chronicles* 7:11).
+Bilhān is the only named son of [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], in the tribe of [[Binyamin|Binyāmin]]. He himself has seven (*1 Chronicles* 7:10). So the whole family comes through him: 17,200 men able to go out to war (*1 Chronicles* 7:11).
 
-[[Bilhan-fils-de-ʾEtser|Another Bilhān]] is the son of ʾÉtsèř, in the mountains of Séʿīř (*Genesis* 36:27).
+[[Bilhan-fils-de-ʾEtser|Another Bilhān]] is the son of [[ʾEtser|ʾÉtsèř]], in the mountains of [[Seʿir|Séʿīř]] (*Genesis* 36:27).
 
 ## See also
 

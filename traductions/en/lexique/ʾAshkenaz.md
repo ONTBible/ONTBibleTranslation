@@ -8,7 +8,7 @@
 - *sh*: as in “ship”.
 - *kuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*ʾAshkənaz* / אַשְׁכְּנַז) is the first son of [[Gomèř]] (*Genesis* 10:3). The name is most often recognized as ==the *Ashkuza*== of the Assyrian texts. These people are settled north of Assyria, toward Lake Urmia, in today's Iran, and fight Assyria in the seventh century BCE. They are probably ==the Scythians== the Greeks speak of. The comparison is solid, but it is still a comparison: the *n* of the Hebrew name is hard to explain.
 
@@ -18,7 +18,7 @@ A word for those who read it today. In the Middle Ages, Jewish texts gave this *
 
 He comes back in the *Nəvīʾīm* with a precise function.
 
-“*Make the kingdoms of [[ʾĂřāřāt]], of Minnī and of ʾAshkənāz be heard against her […]; bring up the horse like the bristling locust*” (*Jeremiah* 51:27). She is [[Bāvèl]]. Three kingdoms of the north are called to go up against the empire, and the **nāvīʾ** names them as one names instruments. The Assyrian texts also know the people of Minnī, and say they were allies of the *Ashkuza*.
+“*Make the kingdoms of [[ʾĂřāřāt]], of [[Minni|Minnī]] and of ʾAshkənaz be heard against her […]; bring up the horse like the bristling locust*” (*Jeremiah* 51:27). She is [[Bāvèl]]. Three kingdoms of the north are called to go up against the empire, and the **nāvīʾ** names them as one names instruments. The Assyrian texts also know the people of [[Minni|Minnī]], and say they were allies of the *Ashkuza*.
 
 The next verse calls [[Madai|Māday]] in the same way: ==a line of [[Yafet|Yèfèth]] carries out a **mishpāt** pronounced in the line of [[Shem-fils-de-Noaḥ|Shém]]==. The peoples of the map become the hands of a judgment they did not pronounce.
 

@@ -5,30 +5,31 @@
 *GUEZ* — una sola sílaba.
 
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
+- *z*: zumba, como en el inglés *zoo*.
 
-## Lo que dice la palabra
+## Lo que queda en el suelo
 
-El esquilador ha soltado al animal, y se ha ido. Queda en el suelo un gran montón de lana.
+El esquilador ha soltado a la oveja, y la oveja se ha ido. En el suelo queda un buen montón de lana.
 
-Eso es **géz** (גֵּז). El acto de esquilar se dice **gāzaz**. ==El **géz** es lo que se ha cortado: la lana esquilada, o la hierba segada.== La palabra aparece cuatro veces, dos para la lana y dos para la hierba.
+Eso es **géz** (גֵּז). El acto de esquilar se dice **gāzaz**. ==El **géz** es lo cortado: la lana esquilada, o la hierba segada.== La palabra aparece cuatro veces, dos para la lana y dos para la hierba.
 
-## La lana: una parte y un manto
+## La lana: una parte y un abrigo
 
-La primera lana le corresponde al **kohén**, como el primer grano: «*las primicias de tu grano, de tu vino nuevo y de tu aceite, y las primicias del* **géz** *de tu ganado menor, se las darás*» (*wə-řéʾshīth géz tsoʾnəkhā* / וְרֵאשִׁית גֵּז צֹאנְךָ), Deuteronomio 18:4. El **kohén** no recibió tierra en herencia (Deuteronomio 18:1). Vive de lo que los demás han hecho crecer.
+La primera lana le toca al **kohén**, como el primer grano: «*las primicias de tu grano, de tu vino nuevo y de tu aceite, y las primicias del* **géz** *de tu ganado menor, se las darás*» (*wə-řéʾshīth géz tsoʾnəkhā* / וְרֵאשִׁית גֵּז צֹאנְךָ), Deuteronomio 18:4. El **kohén** no recibió tierra en herencia (Deuteronomio 18:1). Vive de lo que los demás han hecho crecer.
 
-La segunda lana es un recuerdo de Job. Se defiende: ¿ha dejado a un pobre sin ropa? No, dice, la cintura de ese hombre lo bendijo, «*calentado por el* **géz** *de mis corderos*» (*ū-mi-géz kəvāsay yithḥammām* / וּמִגֵּז כְּבָשַׂי יִתְחַמָּם), Job 31:20. ==El cuerpo del pobre da las gracias porque está caliente.==
+La segunda lana es un recuerdo de Job. Se está defendiendo: ¿dejó alguna vez a un pobre sin ropa? No, dice, el cuerpo de ese hombre lo bendijo, «*calentado por el* **géz** *de mis corderos*» (*ū-mi-géz kəvāsay yithḥammām* / וּמִגֵּז כְּבָשַׂי יִתְחַמָּם), Job 31:20. ==El que da las gracias es el cuerpo, porque ya no tiene frío.==
 
 ## La hierba: la lluvia y las langostas
 
-Un salmo desea al rey «*descender como la lluvia sobre el* **géz**» (*yéřéd kə-mātāř ʿal géz* / יֵרֵד כְּמָטָר עַל גֵּז), Salmos 72:6. Se entiende casi siempre el prado que se acaba de segar. La hierba está rasa, la tierra al desnudo, y la lluvia llega en el buen momento. Un buen rey sería eso para los pobres de los que habla todo el salmo.
+Un salmo le desea al rey «*descender como la lluvia sobre el* **géz**» (*yéřéd kə-mātāř ʿal géz* / יֵרֵד כְּמָטָר עַל גֵּז), Salmos 72:6. Suele entenderse el prado que acaban de segar. La hierba quedó al ras, la tierra está desnuda, y la lluvia llega cuando hace falta. Un buen rey sería eso para los pobres de los que habla todo el salmo.
 
-La palabra sigue discutida aquí. Algunos oyen en ella la esquila, como en los dos versículos sobre la lana.
+Aquí la palabra se sigue discutiendo. Algunos oyen en ella la esquila, como en los dos versículos sobre la lana.
 
-ʿĀmōs, por su parte, ve formarse unas langostas en el momento en que la hierba rebrota, «*después de las siegas del rey*» (*ʾaḥař gizzé ha-mèlèkh* / אַחַר גִּזֵּי הַמֶּלֶךְ), Amós 7:1. Parece que el rey se quedaba con el primer corte, quizá para alimentar a sus caballos. El pueblo esperaba el segundo. Si las langostas se lo comen, no le queda nada, y ʿĀmōs suplica: «*¡perdona, pues!*» (Amós 7:2).
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] ve formarse unas langostas justo cuando la hierba rebrota, «*después de las siegas del rey*» (*ʾaḥař gizzé ha-mèlèkh* / אַחַר גִּזֵּי הַמֶּלֶךְ), Amós 7:1. Parece que el rey se quedaba con el primer corte, quizá para sus caballos. El pueblo esperaba el segundo. Si se lo comen las langostas, no le queda nada, y [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] suplica: «*¡perdona, pues!*» (Amós 7:2).
 
 ## Una sola palabra para dos cosechas
 
-La lana y la hierba tienen esto en común: se cortan y vuelven a crecer. El hebreo las pone bajo la misma palabra. Una misma familia de palabras se encuentra en acadio, la lengua de Mesopotamia: *gizzu* es allí la esquila de las ovejas, y la lana que se saca de ella.
+En español una cosa se esquila y la otra se siega, y nadie las junta. El hebreo se fija en lo que comparten: se cortan, y vuelven a crecer. La misma familia de palabras existe en acadio, la lengua de Mesopotamia: *gizzu* es allí la esquila de las ovejas, y la lana que se saca de ella.
 
 ## Cómo lo sabemos
 

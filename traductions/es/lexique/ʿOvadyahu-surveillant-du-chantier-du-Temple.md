@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāhū* / עֹבַדְיָהוּ) significa «servidor de Yāhū». Yāhū es una forma corta de **YHWH**.
 
 ## Músicos en la obra
 
-ʿOvadyāhū es un hombre de Léwī, de la rama de [[Merari|Məřāřī]]. Supervisa a los obreros que reparan el Templo, con [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] y otros dos. El mismo versículo añade un detalle sorprendente: hay allí también Ləwiyyim «*hábiles con los instrumentos de música*» (*2 Crónicas* 34:12). Dirigen a los cargadores. Quizá su música daba el ritmo; el libro no lo precisa.
+ʿOvadyāhū es un hombre de [[Lewi|Léwī]], de la rama de [[Merari|Məřāřī]]. Supervisa a los obreros que reparan el Templo, con [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] y otros dos. El mismo versículo añade un detalle sorprendente: hay allí también [[Lewi|Ləwiyyim]] «*hábiles con los instrumentos de música*» (*2 Crónicas* 34:12). Dirigen a los cargadores. Quizá su música daba el ritmo; el libro no lo precisa.
 
 ## El mismo nombre
 

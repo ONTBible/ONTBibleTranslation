@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל) means “my strength is **ʾÉl**”. **ʾÉl** means God.
 
 ## The goldsmith
 
-ʿUzzīʾél melts and works precious metals. On the building site of the wall, he repairs a section between the men of Givʿōn and [[Ḥananyah-le-parfumeur|Ḥănanyāh]] the perfumer (*Nehemiah* 3:8). He is not the only one of his trade to come: other goldsmiths complete the circuit of the city, with the merchants, near the Sheep Gate (*Nehemiah* 3:32). The book says nothing else about him.
+ʿUzzīʾél melts and works precious metals. On the building site of the wall, he repairs a section between the men of [[Givʿon|Givʿōn]] and [[Ḥananyah-le-parfumeur|Ḥănanyāh]] the perfumer (*Nehemiah* 3:8). He is not the only one of his trade to come: other goldsmiths complete the circuit of the city, with the merchants, near the Sheep Gate (*Nehemiah* 3:32). The book says nothing else about him.
 
 ## See also
 

@@ -9,21 +9,21 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). The name means “*Yāh* is my father”. *Yāh* is a short form of **YHWH**.
 
 ## Judge in Bəʾéř Shèvaʿ
 
-[[Shemuʾel|Shəmūʾél]] has grown old. He appoints his two sons judges in Yisřāʾél. ʾĂviyyāh is the second, after [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. They sit in Bəʾéř Shèvaʿ, in the far south of the land (*1 Samuel* 8:2).
+[[Shemuʾel|Shəmūʾél]] has grown old. He appoints his two sons judges in [[Yisraʾel|Yisřāʾél]]. ʾĂviyyāh is the second, after [[Yoʾel-fils-de-Shemuʾel|Yōʾél]]. They sit in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], in the far south of the land (*1 Samuel* 8:2).
 
 They do not live as their father did. They run after gain, “*they took presents and twisted the **mishpāt***”, the right judgment (*1 Samuel* 8:3).
 
 ## The elders' request
 
-The elders of Yisřāʾél come to find Shəmūʾél. ==You are old, they say, and your sons do not follow your ways: give us a **mèlèkh**== (*1 Samuel* 8:5). This is how Yisřāʾél will have its first king, Shāʾūl.
+The elders of [[Yisraʾel|Yisřāʾél]] come to find [[Shemuʾel|Shəmūʾél]]. ==You are old, they say, and your sons do not follow your ways: give us a **mèlèkh**== (*1 Samuel* 8:5). This is how [[Yisraʾel|Yisřāʾél]] will have its first king, [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-ʾĂviyyāh appears again in the list of the sons of Shəmūʾél (*1 Chronicles* 6:13 (6:28)). Nothing is said there about this matter.
+ʾĂviyyāh appears again in the list of the sons of [[Shemuʾel|Shəmūʾél]] (*1 Chronicles* 6:13 (6:28)). Nothing is said there about this matter.
 
 ## See also
 

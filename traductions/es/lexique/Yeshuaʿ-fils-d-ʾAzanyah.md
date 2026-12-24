@@ -9,19 +9,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) significa «**YHWH** es salvación», **YHWH** salva. Es una forma corta de Yəhōshuaʿ.
 
 ## En la obra del templo
 
-Yéshūaʿ es un hombre de Léwī, de los que ayudan en el servicio del santuario. Su nombre es también el de su familia, vuelta de Bāvèl con la primera caravana (*Esdras* 2:40). El segundo año, se empieza a reconstruir la casa de Dios. Yéshūaʿ, sus hijos y sus hermanos están de pie con [[Qadmiʾel|Qadmīʾél]], «*como uno solo*», para dirigir a los obreros (*Esdras* 3:9).
+Yéshūaʿ es un hombre de [[Lewi|Léwī]], de los que ayudan en el servicio del santuario. Su nombre es también el de su familia, vuelta de [[Bavel|Bāvèl]] con la primera caravana (*Esdras* 2:40). El segundo año, se empieza a reconstruir la casa de Dios. Yéshūaʿ, sus hijos y sus hermanos están de pie con [[Qadmiʾel|Qadmīʾél]], «*como uno solo*», para dirigir a los obreros (*Esdras* 3:9).
 
 ## Explicar el libro
 
-Decenas de años más tarde, ʿÈzřāʾ abre el libro de la ley ante el pueblo, y todos se levantan. Trece hombres pasan entre ellos para hacer comprender lo que se lee. Yéshūaʿ es el primer nombrado (*Nehemías* 8:7). El mismo mes, el pueblo ayuna, con tierra sobre la cabeza. Yéshūaʿ sube con otros al estrado de los Ləwiyyim, y claman a **YHWH** «*con voz fuerte*» (*Nehemías* 9:4). Luego le dicen al pueblo que se levante.
+Decenas de años más tarde, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] abre el libro de la ley ante el pueblo, y todos se levantan. Trece hombres pasan entre ellos para hacer comprender lo que se lee. Yéshūaʿ es el primer nombrado (*Nehemías* 8:7). El mismo mes, el pueblo ayuna, con tierra sobre la cabeza. Yéshūaʿ sube con otros al estrado de los [[Lewi|Ləwiyyim]], y claman a **YHWH** «*con voz fuerte*» (*Nehemías* 9:4). Luego le dicen al pueblo que se levante.
 
-El pueblo firma por fin un compromiso. Entre los Ləwiyyim, el primer sello es el de Yéshūaʿ, hijo de ʾĂzanyāh (*Nehemías* 10:10 (10:9)).
+El pueblo firma por fin un compromiso. Entre los [[Lewi|Ləwiyyim]], el primer sello es el de Yéshūaʿ, hijo de [[ʾAzanyah|ʾĂzanyāh]] (*Nehemías* 10:10 (10:9)).
 
 ## ¿Un hombre o varios?
 

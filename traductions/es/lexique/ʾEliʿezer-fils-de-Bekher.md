@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) significa «Dios es auxilio».
 
 ## Un nieto de Binyāmin
 
-ʾĔlīʿèzèř es el tercer hijo de [[Bekher-fils-de-Binyamin|Bèkhèř]], y por tanto nieto de Binyāmin (*1 Crónicas* 7:8).
+ʾĔlīʿèzèř es el tercer hijo de [[Bekher-fils-de-Binyamin|Bèkhèř]], y por tanto nieto de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Crónicas* 7:8).
 
-Su nombre tiene una larga historia. Antes que él, ya lo llevaba el [[ʾEliʿezer|servidor de ʾAvřām]] (*Génesis* 15:2). Después de él, Moshèh se lo dará a uno de sus [[ʾEliʿezer-fils-de-Mosheh|hijos]] (*Éxodo* 18:4). De este, solo se sabe que está al frente de una casa en su tribu.
+Su nombre tiene una larga historia. Antes que él, ya lo llevaba el [[ʾEliʿezer|servidor de ʾAvřām]] (*Génesis* 15:2). Después de él, [[Mosheh|Moshèh]] se lo dará a uno de sus [[ʾEliʿezer-fils-de-Mosheh|hijos]] (*Éxodo* 18:4). De este, solo se sabe que está al frente de una casa en su tribu.
 
 ## Ver también
 

@@ -7,7 +7,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Bāřèd* / בָּרֶד). We do not know what the name means. Its three letters also make the word “hail”, *bāřād*, but with other vowels, and nothing says that the place comes from it.
 
@@ -19,7 +19,7 @@ So the reader had to know both. ==We still know the first, we have lost the seco
 
 In the fourth century, however, the well was shown to travelers. ==The landmark had faded, the water had stayed.==
 
-A man is called almost the same, *Bèřèd*, in a list of the tribe of ʾÈfřayim (*1 Chronicles* 7:20). Nothing connects him to the place.
+A man is called almost the same, [[Bered|Bèřèd]], in a list of the tribe of [[ʾEfrayim|ʾÈfřayim]] (*1 Chronicles* 7:20). Nothing connects him to the place.
 
 ## See also
 

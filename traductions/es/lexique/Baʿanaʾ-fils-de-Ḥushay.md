@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Baʿănāʾ* / בַּעֲנָא). El nombre significa «hijo de la angustia». Otro administrador de la misma lista se llama también [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]].
 
 ## Quizá el hijo de un amigo de Dāwid
 
-Baʿănāʾ es el noveno de los doce administradores. Se ocupa del país de ʾĀshéř y de Bəʿālōth (*1 Reyes* 4:16).
+Baʿănāʾ es el noveno de los doce administradores. Se ocupa del país de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] y de [[Beʿalot|Bəʿālōth]] (*1 Reyes* 4:16).
 
-Su padre se llama [[Ḥushay|Ḥūshay]]. Es el nombre de un amigo fiel de Dāwid, que volvió a la ciudad para servirlo en secreto durante la rebelión de ʾAvshālōm (*2 Samuel* 15:37). Muchos piensan que es el mismo hombre. El **mèlèkh** Shəlomoh habría dado entonces un cargo al hijo del que había ayudado a su padre. El versículo no lo precisa.
+Su padre se llama [[Ḥushay|Ḥūshay]]. Es el nombre de un amigo fiel de [[Dawid|Dāwid]], que volvió a la ciudad para servirlo en secreto durante la rebelión de [[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 15:37). Muchos piensan que es el mismo hombre. El **mèlèkh** [[Shelomoh|Shəlomoh]] habría dado entonces un cargo al hijo del que había ayudado a su padre. El versículo no lo precisa.
 
 ## Ver también
 

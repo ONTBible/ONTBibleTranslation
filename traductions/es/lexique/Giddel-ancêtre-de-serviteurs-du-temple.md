@@ -7,13 +7,13 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Giddél* / גִּדֵּל) significa «muy grande».
 
 ## Dos familias de Giddél en la misma lista
 
-Al regreso de Bāvèl, se cuenta a los *nəthīnīm*, los servidores «dados» al templo. Una de sus familias desciende de Giddél. En *Esdras*, abre una línea, antes de la de [[Gaḥar|Gaḥař]] (*Esdras* 2:47). En *Nehemías*, está en medio (*Nehemías* 7:49). Nueve versículos más adelante, *Esdras* nombra a una segunda familia de [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]]. Esa desciende de los servidores de Shəlomoh (*Esdras* 2:56).
+Al regreso de [[Bavel|Bāvèl]], se cuenta a los [[Netinim|nəthīnīm]], los servidores «dados» al templo. Una de sus familias desciende de Giddél. En *Esdras*, abre una línea, antes de la de [[Gaḥar|Gaḥař]] (*Esdras* 2:47). En *Nehemías*, está en medio (*Nehemías* 7:49). Nueve versículos más adelante, *Esdras* nombra a una segunda familia de [[Giddel-ancêtre-de-serviteurs-de-Shelomoh|Giddél]]. Esa desciende de los servidores de [[Shelomoh|Shəlomoh]] (*Esdras* 2:56).
 
 ## El mismo nombre
 

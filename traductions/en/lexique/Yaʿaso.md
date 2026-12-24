@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Yaʿăsō* / יַעֲשׂוֹ). We recognize in it the verb *ʿāsāh*, to make. The exact meaning of the name is not certain.
 

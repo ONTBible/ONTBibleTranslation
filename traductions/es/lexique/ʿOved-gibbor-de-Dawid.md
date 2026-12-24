@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿŌvéd* / עוֹבֵד) significa «el que sirve».
 
 ## El nombre del abuelo de Dāwid
 
-Cuando Řūth da a luz un hijo, en Béth Lèḥèm, las vecinas lo llaman [[ʿOved|ʿŌvéd]] (*Rut* 4:17). Ese niño será el abuelo de Dāwid.
+Cuando [[Rut|Řūth]] da a luz un hijo, en [[Beit-Leḥem|Béth Lèḥèm]], las vecinas lo llaman [[ʿOved|ʿŌvéd]] (*Rut* 4:17). Ese niño será el abuelo de [[Dawid|Dāwid]].
 
-Años más tarde, otro ʿŌvéd forma parte de los hombres fuertes del rey. Su nombre es el penúltimo de la lista (*1 Crónicas* 11:47). Nada dice que sea de la misma familia. Pero cada vez que lo llamaban, Dāwid oía el nombre de su abuelo.
+Años más tarde, otro ʿŌvéd forma parte de los hombres fuertes del rey. Su nombre es el penúltimo de la lista (*1 Crónicas* 11:47). Nada dice que sea de la misma familia. Pero cada vez que lo llamaban, [[Dawid|Dāwid]] oía el nombre de su abuelo.
 
 ## El mismo nombre
 

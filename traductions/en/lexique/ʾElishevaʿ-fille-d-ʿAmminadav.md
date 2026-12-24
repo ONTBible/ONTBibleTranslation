@@ -9,26 +9,26 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 Two parts: *ʾÉlī* (אֵלִי), ==my **ʾÉl**==, and *shèvaʿ* (שֶׁבַע). The second is read in two ways, and the ONT does not decide:
 
 - from *shāvaʿ* (שָׁבַע) — ==to swear==: “my **ʾÉl** is an oath”, the one who binds himself and holds to it;
 - *shèvaʿ* — ==seven==, the number of fullness: “my **ʾÉl** is fullness”.
 
-The two have often been brought together, as if to swear were ==to bind oneself by seven==. The text plays on this at least once: [[ʾAvřāhām]] gives seven ewe lambs as a pledge, and the well takes the name Bəʾéř-Shèvaʿ, ==the well of the oath, or of the seven== (*Genesis* 21:28-31). The link is a play in the text; whether it is an etymology is still debated.
+The two have often been brought together, as if to swear were ==to bind oneself by seven==. The text plays on this at least once: [[ʾAvřāhām]] gives seven ewe lambs as a pledge, and the well takes the name [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], ==the well of the oath, or of the seven== (*Genesis* 21:28-31). The link is a play in the text; whether it is an etymology is still debated.
 
 ## ʾAhăřon's wife
 
 She has ==only one verse== in the whole Hebrew text (*Exodus* 6:23). But this verse says a lot.
 
-[[ʾAhăřon]] takes her as **ʾishshāh**. She is a daughter of ʿAmmīnādāv and ==the sister of Naḥshōn==, the leader of the tribe of [[Yehudah|Yəhūdāh]] (*Numbers* 1:7). Through her, the house of the **kohănīm**, which is of [[Léwī]], is joined to the house that will give the kings. And she gives him four sons: [[Nādāv]], [[ʾĂvīhūʾ]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], ʾĪthāmāř. ==The whole line of the **kohănīm** comes from her.== The two eldest will die before **YHWH** (*Leviticus* 10:1-2); the text does not say whether she is still alive on that day.
+[[ʾAhăřon]] takes her as **ʾishshāh**. She is a daughter of [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]] and ==the sister of [[Naḥshon|Naḥshōn]]==, the leader of the tribe of [[Yehudah|Yəhūdāh]] (*Numbers* 1:7). Through her, the house of the **kohănīm**, which is of [[Léwī]], is joined to the house that will give the kings. And she gives him four sons: [[Nādāv]], [[ʾĂvīhūʾ]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], [[ʾItamar|ʾĪthāmāř]]. ==The whole line of the **kohănīm** comes from her.== The two eldest will die before **YHWH** (*Leviticus* 10:1-2); the text does not say whether she is still alive on that day.
 
 ## Another kohén's wife, and the same name
 
-The same **shém** appears again in the Bəsōřōth, and it appears again ==in one of her daughters==. *Luke* 1:5 presents the wife of Zəkhařyāh, a **kohén**, as being herself “*of the daughters of ʾAhăřon*” — and she is called ʾĔlīshèvaʿ: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==The first **kohén**'s wife and the mother of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] have the same name==, and the second descends from the first. In Greek too it is a single name: the Septuagint writes *Elisabeth* for the first, and Lūqās *Elisabet* for the second.
+The same **shém** appears again in the Bəsōřōth, and it appears again ==in one of her daughters==. *Luke* 1:5 presents the wife of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], a **kohén**, as being herself “*of the daughters of [[ʾAharon|ʾAhăřon]]*” — and she is called ʾĔlīshèvaʿ: [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. ==The first **kohén**'s wife and the mother of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] have the same name==, and the second descends from the first. In Greek too it is a single name: the Septuagint writes *Elisabeth* for the first, and [[Loukas|Lūqās]] *Elisabet* for the second.
 
-Between the two, *2 Kings* 11:2 names Yəhōshèvaʿ — ==**YHWH** is an oath== —, and *2 Chronicles* 22:11, which writes her name Yəhōshavʿath, says she is the wife of another **kohén**, Yəhōyādāʿ. It is she who hides the child Yōʾāsh when the royal descendants are being massacred. ==Again a **kohén**'s wife, and again a child she keeps safe.== The text does not connect these women; it gives them similar names.
+Between the two, *2 Kings* 11:2 names [[Yehoshevaʿ|Yəhōshèvaʿ]] — ==**YHWH** is an oath== —, and *2 Chronicles* 22:11, which writes her name [[Yehoshevaʿ|Yəhōshavʿath]], says she is the wife of another **kohén**, [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]. It is she who hides the child [[Yoʾash|Yōʾāsh]] when the royal descendants are being massacred. ==Again a **kohén**'s wife, and again a child she keeps safe.== The text does not connect these women; it gives them similar names.
 
 ## See also
 

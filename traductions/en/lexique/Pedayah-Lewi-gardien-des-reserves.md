@@ -7,15 +7,15 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pədāyāh* / פְּדָיָה) means “**YHWH** has redeemed”, as one pays to set someone free.
 
 ## A Léwī for the Ləwiyyim
 
-Nəḥèmyāh discovers that the Ləwiyyim have not received their share, and that they have gone off to live from their fields. “*Why has the house of God been abandoned?*” he asks those in charge (*Nehemiah* 13:11).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] discovers that the [[Lewi|Ləwiyyim]] have not received their share, and that they have gone off to live from their fields. “*Why has the house of God been abandoned?*” he asks those in charge (*Nehemiah* 13:11).
 
-So he entrusts the storerooms to three men. [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] is a **kohén**, [[Tsadoq-le-scribe|Tsādōq]] is a scribe, and Pədāyāh is a Léwī (*Nehemiah* 13:13). This time, those who had been forgotten have one of their own standing before the sacks of grain.
+So he entrusts the storerooms to three men. [[Shelemyah-le-kohen-gardien-des-reserves|Shèlèmyāh]] is a **kohén**, [[Tsadoq-le-scribe|Tsādōq]] is a scribe, and Pədāyāh is a [[Lewi|Léwī]] (*Nehemiah* 13:13). This time, those who had been forgotten have one of their own standing before the sacks of grain.
 
 ## The same name
 

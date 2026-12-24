@@ -4,15 +4,15 @@
 
 *NE-feg* — el acento va en *NE*.
 
-## El shém
+## El **Shém**
 
-(*Nèfèg* / נֶפֶג). No se sabe qué significa este nombre. Un hijo de Dāwid lo lleva también.
+(*Nèfèg* / נֶפֶג). No se sabe qué significa este nombre. Un hijo de [[Dawid|Dāwid]] lo lleva también.
 
 ## El hermano del rebelde
 
-A Nèfèg se lo nombra una sola vez, entre sus dos hermanos: «*Los hijos de Yitshāř: Qořaḥ, Nèfèg y Zikhřī*» (*Éxodo* 6:21).
+A Nèfèg se lo nombra una sola vez, entre sus dos hermanos: «*Los hijos de [[Yitshar|Yitshāř]]: [[Qoraḥ|Qořaḥ]], Nèfèg y [[Zikhri-fils-de-Yitshar|Zikhřī]]*» (*Éxodo* 6:21).
 
-El mayor, [[Qoraḥ|Qořaḥ]], se alzará contra Moshèh en el desierto. La lista continúa con los hijos de Qořaḥ, luego pasa a otros. No le da a Nèfèg ningún hijo, y el relato de la rebelión no lo cita. No se sabe, pues, qué partido tomó.
+El mayor, [[Qoraḥ|Qořaḥ]], se alzará contra [[Mosheh|Moshèh]] en el desierto. La lista continúa con los hijos de [[Qoraḥ|Qořaḥ]], luego pasa a otros. No le da a Nèfèg ningún hijo, y el relato de la rebelión no lo cita. No se sabe, pues, qué partido tomó.
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *h*: al final de la palabra, no se oye.
 - *pp*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥuppāh* / חֻפָּה) significa «dosel». Es la tienda o la habitación de donde sale la recién casada el día de la boda (*Joel* 2:16).
 
 ## El decimotercer turno
 
-Este hermoso nombre es el de un **kohén**, un hombre que sirve en el altar. La suerte abre con él la segunda mitad de los veinticuatro turnos: le toca el decimotercero (*1 Crónicas* 24:13). El escriba [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] lo inscribe, y luego pasa a [[Yeshevʾav|Yèshèvʾāv]]. Ningún otro hombre de la Biblia se llama Ḥuppāh. Su familia no se nombra entre las que vuelven de Bāvèl.
+Este hermoso nombre es el de un **kohén**, un hombre que sirve en el altar. La suerte abre con él la segunda mitad de los veinticuatro turnos: le toca el decimotercero (*1 Crónicas* 24:13). El escriba [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] lo inscribe, y luego pasa a [[Yeshevʾav|Yèshèvʾāv]]. Ningún otro hombre de la Biblia se llama Ḥuppāh. Su familia no se nombra entre las que vuelven de [[Bavel|Bāvèl]].
 
 ## Cómo lo sabemos
 

@@ -8,7 +8,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÉthān* / אֵיתָן). It is also a Hebrew word: what lasts, what does not run dry. It is said of a torrent that flows all year round.
 
@@ -16,11 +16,11 @@
 
 [[Dawid|Dāwid]] places three leaders to sing in the house of **YHWH**. [[Heman-le-chanteur|Hémān]] is in the middle. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] is on his right. ʾÉthān, of the family of [[Merari|Məřāřī]], is on the left (*1 Chronicles* 6:29 (6:44)).
 
-On the day when the ark goes up to Yəřūshālayim, all three are in front, with bronze cymbals (*1 Chronicles* 15:19). There, his father is called Qūshāyāhū instead of [[Qishi|Qīshī]]: it is the same name, longer.
+On the day when the ark goes up to [[Yerushalayim|Yəřūshālayim]], all three are in front, with bronze cymbals (*1 Chronicles* 15:19). There, his father is called [[Qishi|Qūshāyāhū]] instead of [[Qishi|Qīshī]]: it is the same name, longer.
 
 ## One name hiding another?
 
-After that, ʾÉthān is no longer named. The three leaders are then called ʾĀsāf, Hémān and [[Yedutun|Yədūthūn]] (*1 Chronicles* 25:1). Many think that ʾÉthān and Yədūthūn are the same man. The text does not say so.
+After that, ʾÉthān is no longer named. The three leaders are then called [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], [[Heman-le-chanteur|Hémān]] and [[Yedutun|Yədūthūn]] (*1 Chronicles* 25:1). Many think that ʾÉthān and [[Yedutun|Yədūthūn]] are the same man. The text does not say so.
 
 ## See also
 

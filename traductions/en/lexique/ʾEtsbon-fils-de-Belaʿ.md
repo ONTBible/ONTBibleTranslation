@@ -8,15 +8,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈtsbōn* / אֶצְבּוֹן). We do not know what this name means.
 
 ## Five names not found anywhere else
 
-ʾÈtsbōn is the first of the five sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the eldest son of Binyāmin (*1 Chronicles* 7:7). In the next chapter, the same book gives another list of the sons of Bèlaʿ (*1 Chronicles* 8:3-5). None of the first five is in it. The word “son” can also refer to a more distant descendant. These two lists perhaps come from two different periods.
+ʾÈtsbōn is the first of the five sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the eldest son of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Chronicles* 7:7). In the next chapter, the same book gives another list of the sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chronicles* 8:3-5). None of the first five is in it. The word “son” can also refer to a more distant descendant. These two lists perhaps come from two different periods.
 
-[[ʾEtsbon-fils-de-Gad|Another ʾÈtsbōn]] is a son of Gād (*Genesis* 46:16).
+[[ʾEtsbon-fils-de-Gad|Another ʾÈtsbōn]] is a son of [[Gad-fils-de-Yaʿaqov|Gād]] (*Genesis* 46:16).
 
 ## See also
 

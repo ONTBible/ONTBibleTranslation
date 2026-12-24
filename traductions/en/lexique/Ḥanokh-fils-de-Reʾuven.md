@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 
-## The shém
+## The **Shém**
 
 (*Ḥănōkh* / חֲנוֹךְ). The name brings to mind the verb *ḥānakh*, to inaugurate a house, to put it into use. Three other men bear it in *Genesis*, among them the one who walked with **ʾĔlohīm** (*Genesis* 5:24).
 
 ## The first son of the eldest
 
-[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] is the eldest son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and Ḥănōkh is the first of his four sons. He goes down to Mitsřayim with the whole family, at the time of the famine (*Genesis* 46:9).
+[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] is the eldest son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and Ḥănōkh is the first of his four sons. He goes down to [[Mitsrayim|Mitsřayim]] with the whole family, at the time of the famine (*Genesis* 46:9).
 
 The story says nothing about what he did. But his name remains: in the desert, when the people are counted, a whole family is called after him, that of the Ḥănokhī (*Numbers* 26:5).
 

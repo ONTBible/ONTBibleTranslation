@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shitřay* / שִׁטְרַי): it is not clear what this name means. It resembles *shotéř*, a man charged with having orders carried out.
 
 ## The man of the Shāřōn
 
-The Shāřōn is a long plain by the sea, with good pastures. Shitřay was born there, or lives there: he is called “*the Shāřōnī*” (*1 Chronicles* 27:29). Dāwid entrusts to him the oxen that graze there. So he knows the ground. The Hebrew text has two ways of writing his name, this one and *Shiřtay*. Two letters have changed places.
+The [[Sharon|Shāřōn]] is a long plain by the sea, with good pastures. Shitřay was born there, or lives there: he is called “*the [[Sharon|Shāřōnī]]*” (*1 Chronicles* 27:29). [[Dawid|Dāwid]] entrusts to him the oxen that graze there. So he knows the ground. The Hebrew text has two ways of writing his name, this one and *Shiřtay*. Two letters have changed places.
 
 ## How we know this
 

@@ -7,15 +7,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Bilhān* / בִּלְהָן). No se sabe qué significa este nombre.
 
 ## Un único hijo, siete nietos
 
-Bilhān es el único hijo nombrado de [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], en la tribu de Binyāmin. Él tiene siete (*1 Crónicas* 7:10). Por él pasa, pues, toda la familia: 17 200 hombres capaces de salir a la guerra (*1 Crónicas* 7:11).
+Bilhān es el único hijo nombrado de [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]], en la tribu de [[Binyamin|Binyāmin]]. Él tiene siete (*1 Crónicas* 7:10). Por él pasa, pues, toda la familia: 17 200 hombres capaces de salir a la guerra (*1 Crónicas* 7:11).
 
-Un [[Bilhan-fils-de-ʾEtser|segundo Bilhān]] es hijo de ʾÉtsèř, en las montañas de Séʿīř (*Génesis* 36:27).
+Un [[Bilhan-fils-de-ʾEtser|segundo Bilhān]] es hijo de [[ʾEtser|ʾÉtsèř]], en las montañas de [[Seʿir|Séʿīř]] (*Génesis* 36:27).
 
 ## Ver también
 

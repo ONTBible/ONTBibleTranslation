@@ -11,13 +11,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shəvanyāhū* / שְׁבַנְיָהוּ): no se sabe bien qué significa este nombre. El final, Yāhū, es una forma corta de **YHWH**.
 
 ## El primero de los siete
 
-Shəvanyāhū es **kohén**: sirve en el santuario. Cuando [[Dawid|Dāwid]] hace traer el arca de **ʾĔlohīm**, siete **kohănīm** tocan la trompeta delante de ella. Shəvanyāhū es nombrado el primero (*1 Crónicas* 15:24). La mayoría de los otros nombres de la jornada son los de Ləwiyyim: portadores, cantores, porteros. Este versículo da la parte de los **kohănīm**. Sus trompetas anuncian que llega el arca.
+Shəvanyāhū es **kohén**: sirve en el santuario. Cuando [[Dawid|Dāwid]] hace traer el arca de **ʾĔlohīm**, siete **kohănīm** tocan la trompeta delante de ella. Shəvanyāhū es nombrado el primero (*1 Crónicas* 15:24). La mayoría de los otros nombres de la jornada son los de [[Lewi|Ləwiyyim]]: portadores, cantores, porteros. Este versículo da la parte de los **kohănīm**. Sus trompetas anuncian que llega el arca.
 
 ## Cómo lo sabemos
 

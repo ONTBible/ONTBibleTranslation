@@ -6,15 +6,15 @@
 
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Salmāʾ* / שַׂלְמָא). No se sabe con certeza qué significa este nombre. Se parece a la palabra *salmāh*, el manto.
 
 ## Dos Salmāʾ en torno a una misma ciudad
 
-Este Salmāʾ es hijo de [[Ḥur-de-Yehudah|Ḥūř]]. Es «*padre de Béth Lèḥèm*», es decir, el antepasado o el fundador de la ciudad (*1 Crónicas* 2:51).
+Este Salmāʾ es hijo de [[Ḥur-de-Yehudah|Ḥūř]]. Es «*padre de [[Beit-Leḥem|Béth Lèḥèm]]*», es decir, el antepasado o el fundador de la ciudad (*1 Crónicas* 2:51).
 
-Pero otro [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]], en el mismo capítulo, es el padre de Boʿaz, un rico habitante de Béth Lèḥèm. No hay que confundirlos: el otro es hijo de Naḥshōn. Varias aldeas se dicen descendientes de este, entre ellas Nətofāh (*1 Crónicas* 2:54).
+Pero otro [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]], en el mismo capítulo, es el padre de [[Boʿaz]], un rico habitante de [[Beit-Leḥem|Béth Lèḥèm]]. No hay que confundirlos: el otro es hijo de [[Naḥshon|Naḥshōn]]. Varias aldeas se dicen descendientes de este, entre ellas [[Netofah|Nətofāh]] (*1 Crónicas* 2:54).
 
 ## Ver también
 

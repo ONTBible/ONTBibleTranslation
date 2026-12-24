@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Ḥătīfāʾ* / חֲטִיפָא) resembles the verb *ḥātaf*, to seize, to carry off (*Judges* 21:21). The name may mean “the one who was carried off”, but this is not certain.
 
 ## The last family of the “given ones”
 
-The *nəthīnīm*, the servants “given” to the Temple, are counted at the return from Bāvèl family by family. That of Ḥătīfāʾ is the very last, after that of [[Netsiaḥ|Nətsīaḥ]] (*Ezra* 2:54; *Nehemiah* 7:56). The list then moves on to another group, the descendants of the servants of King Shəlomoh.
+The [[Netinim|nəthīnīm]], the servants “given” to the Temple, are counted at the return from [[Bavel|Bāvèl]] family by family. That of Ḥătīfāʾ is the very last, after that of [[Netsiaḥ|Nətsīaḥ]] (*Ezra* 2:54; *Nehemiah* 7:56). The list then moves on to another group, the descendants of the servants of King [[Shelomoh|Shəlomoh]].
 
 ## How we know this
 

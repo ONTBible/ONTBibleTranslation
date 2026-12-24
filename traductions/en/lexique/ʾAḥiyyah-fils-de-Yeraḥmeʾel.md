@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). The name means “brother of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## A small word that is missing
 
-The verse lists the sons of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]: Řām, “*and Būnāh, and ʾOřèn, and ʾOtsèm, ʾĂḥiyyāh*” (*1 Chronicles* 2:25). Before the last name, there is no “and”.
+The verse lists the sons of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]: [[Ram-fils-de-Yeraḥmeʾel|Řām]], “*and [[Bunah|Būnāh]], and [[ʾOren|ʾOřèn]], and [[ʾOtsem-fils-de-Yeraḥmeʾel|ʾOtsèm]], ʾĂḥiyyāh*” (*1 Chronicles* 2:25). Before the last name, there is no “and”.
 
-In the next verse, we read that Yəřaḥməʾél had an “*other*” **ʾishshāh**, another wife. Other than which one? Some think that ʾĂḥiyyāh was the name of the first, the mother of the boys. Most often, people simply see the fifth son here. The Hebrew, as it is written, leaves the question open.
+In the next verse, we read that [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] had an “*other*” **ʾishshāh**, another wife. Other than which one? Some think that ʾĂḥiyyāh was the name of the first, the mother of the boys. Most often, people simply see the fifth son here. The Hebrew, as it is written, leaves the question open.
 
 ## See also
 

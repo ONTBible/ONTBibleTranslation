@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāhū* / עֹבַדְיָהוּ) means “servant of Yāhū”. *Yāhū* is a short form of **YHWH**.
 
 ## Father of a leader
 
-ʿOvadyāhū is from the tribe of [[Zevulun|Zəvūlun]]. His son [[Yishmaʿyahu|Yishmaʿyāhū]] leads it in the time of Dāwid (*1 Chronicles* 27:19). The father is named only to say whose son the leader is. Later, another [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] will look after the house of the **mèlèkh** ʾAḥʾāv, and will hide a hundred **nəvīʾīm** in caves to save their lives (*1 Kings* 18:4).
+ʿOvadyāhū is from the tribe of [[Zevulun|Zəvūlun]]. His son [[Yishmaʿyahu|Yishmaʿyāhū]] leads it in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:19). The father is named only to say whose son the leader is. Later, another [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]] will look after the house of the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]], and will hide a hundred **nəvīʾīm** in caves to save their lives (*1 Kings* 18:4).
 
 ## See also
 

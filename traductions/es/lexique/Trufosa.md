@@ -8,13 +8,13 @@
 - *ü*: los labios dicen *u* y la lengua dice *i*, como en el francés *lune*.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Trufōsa* / Τρυφῶσα). El nombre es griego: «la que vive en la dulzura».
 
 ## La segunda de las dos
 
-Cuando Shāʾūl saluda a los de Rōmē, nombra a menudo a la gente de dos en dos. Trufōsa va con [[Trufaina]]. Son «*las que se fatigan en el Señor*» (*Romanos* 16:12): trabajan duro, todavía en el momento en que él escribe, por los que se unen a Yéshūaʿ.
+Cuando [[Shaʾul-de-Tarsos|Shāʾūl]] saluda a los de [[Rome|Rōmē]], nombra a menudo a la gente de dos en dos. Trufōsa va con [[Trufaina]]. Son «*las que se fatigan en el Señor*» (*Romanos* 16:12): trabajan duro, todavía en el momento en que él escribe, por los que se unen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 La misma frase sigue con [[Persis]], una tercera mujer, saludada por la misma razón. No se sabe nada más de Trufōsa.
 

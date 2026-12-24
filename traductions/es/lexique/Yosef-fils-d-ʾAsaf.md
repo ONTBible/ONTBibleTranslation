@@ -6,7 +6,7 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Yōséf* / יוֹסֵף) significa «él añade».
 

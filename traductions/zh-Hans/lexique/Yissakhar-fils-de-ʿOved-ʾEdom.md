@@ -1,0 +1,42 @@
+# Yissākhāř，ʿOvéd ʾĔdōm 的儿子
+
+## 读音
+
+*yis-sa-KHAŘ*——重音在 *KHAŘ*。
+
+- *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+- *ss*：在这个字母上停留片刻。
+
+## **Shém**（名字）
+
+（[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] / יִשָּׂשכָר）。里面听得见 *sākhāř*，工钱。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] 的儿子、第一个 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] 出生时，他母亲 [[Leʾah|Léʾāh]] 就用这个词做了文字游戏：“*上帝给了我工钱*”（*创世记* 30:18）。
+
+## 一个支派的名字，叫在一个守门人身上
+
+第一个 Yissākhāř 把名字给了 [[Yisraʾel|Yisřāʾél]] 的一个支派。这一个却不属于那个支派。他算在 [[Lewi|Léwī]] 的人里，这些人在圣所供职。他是 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] 的第七个儿子，和父亲以及七个兄弟一起守门（*历代志上* 26:5）。
+
+## 另见
+
+家人：父亲 [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]。
+
+兄弟：[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]、[[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]]、[[Yoʾaḥ-fils-de-ʿOved-ʾEdom|Yōʾāḥ]]、[[Sakhar|Sākhāř]]、[[Netanʾel-fils-de-ʿOved-ʾEdom|Nəthanʾél]]、[[ʿAmmiʾel-fils-de-ʿOved-ʾEdom|ʿAmmīʾél]] 和 [[Peʿulletay|Pəʿulləthay]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř，Yaʿăqov 的儿子]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יִשָּׂשכָר 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 3485。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · יִשָּׂשכָר
+
+叫这个名字的不止一个人；编号 3485 是他们共用的。

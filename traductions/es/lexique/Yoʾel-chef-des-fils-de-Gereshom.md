@@ -6,13 +6,13 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yōʾél* / יוֹאֵל) significa «**YHWH** es Dios».
 
 ## «La primera vez, ustedes no estaban»
 
-Yōʾél es el **sař**, el jefe, de ciento treinta hombres de la familia de [[Gereshon|Géřəshōm]] (*1 Crónicas* 15:7). [[Dawid|Dāwid]] lo convoca con otros cinco jefes. Les explica el fracaso del primer viaje del arca: «*La primera vez, no fueron ustedes*» (*1 Crónicas* 15:13). Es a los Ləwiyyim a quienes les toca llevarla. [[Yoʾel-gardien-des-tresors-avec-Zetam|Otro Yōʾél]] de la misma familia guarda más tarde los tesoros de la casa de **YHWH** (*1 Crónicas* 26:22). Quizá sea el mismo hombre.
+Yōʾél es el **sař**, el jefe, de ciento treinta hombres de la familia de [[Gereshon|Géřəshōm]] (*1 Crónicas* 15:7). [[Dawid|Dāwid]] lo convoca con otros cinco jefes. Les explica el fracaso del primer viaje del arca: «*La primera vez, no fueron ustedes*» (*1 Crónicas* 15:13). Es a los [[Lewi|Ləwiyyim]] a quienes les toca llevarla. [[Yoʾel-gardien-des-tresors-avec-Zetam|Otro Yōʾél]] de la misma familia guarda más tarde los tesoros de la casa de **YHWH** (*1 Crónicas* 26:22). Quizá sea el mismo hombre.
 
 ## El mismo nombre
 

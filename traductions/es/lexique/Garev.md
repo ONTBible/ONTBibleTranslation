@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Gāřév* / גָּרֵב). El nombre se parece a una palabra hebrea que designa una enfermedad de la piel. El vínculo no es seguro.
 
 ## Dos hombres del mismo clan
 
-Gāřév es uno de los Treinta, lo más escogido de los combatientes de Dāwid. Es Yithřī, como [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], nombrado justo antes que él (*2 Samuel* 23:38). Los Yithřī son una de las familias de Qiřyath Yəʿāřīm (*1 Crónicas* 2:53). Es la ciudad donde el arca de **YHWH** había quedado antes de que Dāwid fuera a buscarla.
+Gāřév es uno de los Treinta, lo más escogido de los combatientes de [[Dawid|Dāwid]]. Es [[Qiryat-Yeʿarim|Yithřī]], como [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], nombrado justo antes que él (*2 Samuel* 23:38). Los [[Qiryat-Yeʿarim|Yithřī]] son una de las familias de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Crónicas* 2:53). Es la ciudad donde el arca de **YHWH** había quedado antes de que [[Dawid|Dāwid]] fuera a buscarla.
 
-Una colina cercana a Yəřūshālayim se llama también Gāřév (*Jeremías* 31:39). Ningún versículo la relaciona con este hombre.
+Una colina cercana a [[Yerushalayim|Yəřūshālayim]] se llama también Gāřév (*Jeremías* 31:39). Ningún versículo la relaciona con este hombre.
 
 ## Cómo lo sabemos
 

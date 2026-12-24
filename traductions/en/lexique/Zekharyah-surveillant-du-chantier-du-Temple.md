@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. Yāh is a short form of **YHWH**.
 
 ## The carpenters and the masons
 
-The timberwork has to be redone in the buildings that the kings of Yəhūdāh had let fall into ruin (*2 Chronicles* 34:11). Zəkhařyāh directs part of the work. He is of the branch of [[Qehat|Qəhāth]], like [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2 Chronicles* 34:12). In the same year, a [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]] is one of the leaders of the Temple (*2 Chronicles* 35:8). The name is almost the same, but he is probably another man.
+The timberwork has to be redone in the buildings that the kings of [[Yehudah|Yəhūdāh]] had let fall into ruin (*2 Chronicles* 34:11). Zəkhařyāh directs part of the work. He is of the branch of [[Qehat|Qəhāth]], like [[Meshullam-surveillant-du-chantier-du-Temple|Məshullām]] (*2 Chronicles* 34:12). In the same year, a [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]] is one of the leaders of the Temple (*2 Chronicles* 35:8). The name is almost the same, but he is probably another man.
 
 ## The same name
 

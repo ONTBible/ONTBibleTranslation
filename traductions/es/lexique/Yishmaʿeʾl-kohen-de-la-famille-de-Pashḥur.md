@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yishmāʿéʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es un nombre de Dios.
 
 ## El nombre del hijo de una extranjera
 
-El primer [[Yishmaʿeʾl|Yishmāʿéʾl]] era el hijo de ʾAvřāhām y de Hāgāř, una mujer de Mitsřayim. Un día, a su madre y a él los despidieron, con pan y un odre de agua (*Génesis* 21:14).
+El primer [[Yishmaʿeʾl|Yishmāʿéʾl]] era el hijo de [[ʾAvraham|ʾAvřāhām]] y de [[Hagar|Hāgāř]], una mujer de [[Mitsrayim|Mitsřayim]]. Un día, a su madre y a él los despidieron, con pan y un odre de agua (*Génesis* 21:14).
 
-En tiempos de ʿÈzřāʾ, un **kohén** de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] lleva este nombre. Se ha casado con una extranjera, y le piden que la despida. Es el tercero de su familia en la lista (*Esdras* 10:22). El libro no hace la comparación.
+En tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], un **kohén** de la familia de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] lleva este nombre. Se ha casado con una extranjera, y le piden que la despida. Es el tercero de su familia en la lista (*Esdras* 10:22). El libro no hace la comparación.
 
 ## El mismo nombre
 

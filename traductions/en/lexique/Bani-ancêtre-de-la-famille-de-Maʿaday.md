@@ -4,7 +4,7 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי) may come from the verb *bānāh*, to build.
 

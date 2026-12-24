@@ -8,15 +8,15 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Ourbanos* / Οὐρβανός). Es un nombre latino escrito a la griega. Significa «de la ciudad».
 
 ## El que trabaja con nosotros
 
-Shāʾūl termina su carta a los de Rōmē saludando una por una a las personas que conoce allí. Para Ourbanos, escribe: «*Saluden a Ourbanos, que trabaja con nosotros en el Ungido*» (*Romanos* 16:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] termina su carta a los de [[Rome|Rōmē]] saludando una por una a las personas que conoce allí. Para Ourbanos, escribe: «*Saluden a Ourbanos, que trabaja con nosotros en el Ungido*» (*Romanos* 16:9).
 
-El Ungido es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La palabra griega empleada aquí, *sunergos*, designa a un compañero de trabajo. Shāʾūl no dice de qué trabajo se trata, ni dónde lo hicieron juntos. A [[Stakhus]] se lo saluda en la misma frase.
+El Ungido es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La palabra griega empleada aquí, *sunergos*, designa a un compañero de trabajo. [[Shaʾul-de-Tarsos|Shāʾūl]] no dice de qué trabajo se trata, ni dónde lo hicieron juntos. A [[Stakhus]] se lo saluda en la misma frase.
 
 ## Cómo lo sabemos
 

@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾOsnappař* / אָסְנַפַּר). This name comes from a foreign language. The Bible does not give its meaning.
 
 ## The one who moved the peoples
 
-ʾOsnappař is a king of ʾAshshūř, a kingdom of the east. He appears only in a letter, written long after him. In it, inhabitants of Shoməřōn tell where they come from: “*the great and famous ʾOsnappař*” exiled their peoples, and settled them in this city and in the region (*Ezra* 4:10).
+ʾOsnappař is a king of [[ʾAssur|ʾAshshūř]], a kingdom of the east. He appears only in a letter, written long after him. In it, inhabitants of [[Shomron|Shoməřōn]] tell where they come from: “*the great and famous ʾOsnappař*” exiled their peoples, and settled them in this city and in the region (*Ezra* 4:10).
 
-They speak with respect of the king who tore them away from their country. They are writing to the king of Pāřas to have the rebuilding of Yəřūshālayim stopped.
+They speak with respect of the king who tore them away from their country. They are writing to the king of [[Paras|Pāřas]] to have the rebuilding of [[Yerushalayim|Yəřūshālayim]] stopped.
 
 ## How we know this
 

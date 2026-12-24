@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīmèlèkh* / אֲבִימֶלֶךְ) — a compound name: *ʾăvī*, ==my father==, and **mèlèkh**. What is heard first is ==my father is **mèlèkh**==. Others read in it the name of a god: ==Mèlèkh is my father==. The Hebrew leaves both readings, and the ONT does not decide. The text gives this name ==to several men==.
 
@@ -34,11 +34,11 @@ Then [[ʾAvřāhām]] prays, and **ʾĔlohīm** ==heals== ʾĂvīmèlèkh, his *
 
 ## What follows
 
-Later, ʾĂvīmèlèkh comes back with Pīkhol, the commander of his army, and concludes a **bəřīth** with [[ʾAvřāhām]] at the well of Bəʾéř-Shèvaʿ. An ʾĂvīmèlèkh of [[Gerar|Gəřāř]] will deal in the same way with [[Yitsḥāq]], over the same wells; ==the text does not say whether he is the same man==.
+Later, ʾĂvīmèlèkh comes back with [[Pikhol|Pīkhol]], the commander of his army, and concludes a **bəřīth** with [[ʾAvřāhām]] at the well of [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]]. An ʾĂvīmèlèkh of [[Gerar|Gəřāř]] will deal in the same way with [[Yitsḥāq]], over the same wells; ==the text does not say whether he is the same man==.
 
 ## The other ʾĂvīmèlèkh
 
-The **shém** comes back in the book of Judges, borne by ==a son of [[Gidʿōn]]==. His father, who had refused to reign over Yisřāʾél (Judges 8:23), nevertheless gave him this name: “my father is **mèlèkh**” (Judges 8:31). He kills his seventy brothers on a single stone and makes himself king in [[Shekhem|Shəkhèm]]. He dies after an **ʾishshāh** throws a millstone down on him from the top of a tower (Judges 9). He is not the same man.
+The **shém** comes back in the book of Judges, borne by ==a son of [[Gidʿōn]]==. His father, who had refused to reign over [[Yisraʾel|Yisřāʾél]] (Judges 8:23), nevertheless gave him this name: “my father is **mèlèkh**” (Judges 8:31). He kills his seventy brothers on a single stone and makes himself king in [[Shekhem|Shəkhèm]]. He dies after an **ʾishshāh** throws a millstone down on him from the top of a tower (Judges 9). He is not the same man.
 
 ## See also
 

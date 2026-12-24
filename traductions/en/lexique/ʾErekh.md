@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*ʾÈřèkh* / אֶרֶךְ) is ==Uruk==, a city in the south of the plain of [[Shinʿāř]]. Its ruins are called Warka today.
 
@@ -16,7 +16,7 @@ Archaeology knows it well. About 3200 BCE, it was the largest city in the region
 
 ## What its mention establishes
 
-Genesis names it only once, in the kingdom of [[Nimřod]]: “*The beginning of his* **mamlākhāh** *was Bāvèl, ʾÈřèkh, ʾAkkad and Khalnéh*” (10:10).
+Genesis names it only once, in the kingdom of [[Nimřod]]: “*The beginning of his* **mamlākhāh** *was [[Bavel|Bāvèl]], ʾÈřèkh, [[ʾAkkad]] and Khalnéh*” (10:10).
 
 The text does not say why it chooses these cities. But it gives the first kingdom it tells about ==a very ancient ground==. A tradition of the city, moreover, credited its wall to king [[Gilgamesh]].
 

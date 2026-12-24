@@ -8,17 +8,17 @@
 - *h*: al final de la palabra, no se oye.
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Ḥannāh* / חַנָּה) — de *ḥānan* (חָנַן), ==inclinarse hacia alguien para darle==: es la raíz de *ḥén*, el favor. El nombre dice que una iniciativa vino de otra parte. No dice nada de lo que la habría merecido. El griego de Lūqās escribe *Hanna* (Ἅννα), y ==es el mismo **shém**== que el de la madre de [[Shemuʾel|Shəmūʾél]], mil años antes: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]].
+(*Ḥannāh* / חַנָּה) — de *ḥānan* (חָנַן), ==inclinarse hacia alguien para darle==: es la raíz de *ḥén*, el favor. El nombre dice que una iniciativa vino de otra parte. No dice nada de lo que la habría merecido. El griego de [[Loukas|Lūqās]] escribe *Hanna* (Ἅννα), y ==es el mismo **shém**== que el de la madre de [[Shemuʾel|Shəmūʾél]], mil años antes: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]].
 
 ## En el Templo
 
-Aparece en la *bəsōřāh* de Lūqās. Hija de [[Penuʾel|Pənūʾél]], de la tribu de ʾĂshèř, vivió siete años con su marido, y luego quedó viuda. El texto dice que tiene ochenta y cuatro años — o que es viuda desde hace ochenta y cuatro años: ==el griego permite las dos cosas==, y la ONT no decide (*Lucas* 2:36-37). La dice ==avanzada en muchos días==, casi las palabras que *Lucas* 1:7 emplea para [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] y [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
+Aparece en la *bəsōřāh* de [[Loukas|Lūqās]]. Hija de [[Penuʾel|Pənūʾél]], de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], vivió siete años con su marido, y luego quedó viuda. El texto dice que tiene ochenta y cuatro años — o que es viuda desde hace ochenta y cuatro años: ==el griego permite las dos cosas==, y la ONT no decide (*Lucas* 2:36-37). La dice ==avanzada en muchos días==, casi las palabras que *Lucas* 1:7 emplea para [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] y [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]].
 
-Ya no deja la casa de **YHWH**, ayunando y rezando noche y día. Llega a la hora en que presentan allí a un niño de cuarenta días (*Lucas* 2:22; *Levítico* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ella alaba, y habla de él a todos los que esperan la liberación de [[Yerushalayim|Yəřūshālayim]] (*Lucas* 2:38). Lūqās le da el título (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — el femenino de **nāvīʾ**.
+Ya no deja la casa de **YHWH**, ayunando y rezando noche y día. Llega a la hora en que presentan allí a un niño de cuarenta días (*Lucas* 2:22; *Levítico* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ella alaba, y habla de él a todos los que esperan la liberación de [[Yerushalayim|Yəřūshālayim]] (*Lucas* 2:38). [[Loukas|Lūqās]] le da el título (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — el femenino de **nāvīʾ**.
 
-Los primeros capítulos de Lūqās están escritos en la lengua de *1 Samuel*: el canto de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Lucas* 1:46-55) retoma el de la primera Ḥannāh. Es en ese marco donde aparece la segunda. El texto no une a las dos mujeres; las sitúa en la misma casa.
+Los primeros capítulos de [[Loukas|Lūqās]] están escritos en la lengua de *1 Samuel*: el canto de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Lucas* 1:46-55) retoma el de la primera Ḥannāh. Es en ese marco donde aparece la segunda. El texto no une a las dos mujeres; las sitúa en la misma casa.
 
 ## Ver también
 

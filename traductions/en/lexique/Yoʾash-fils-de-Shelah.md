@@ -7,13 +7,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ). The name means “**YHWH** is strong”.
 
 ## On the side of Mōʾāv
 
-Yōʾāsh is of the house of [[Shelah|Shélāh]]. With [[Saraf-fils-de-Shelah|Sāřāf]], he had dealings with Mōʾāv, the country east of the Salt Sea. But the Hebrew verb has two meanings. The two men “ruled” Mōʾāv, or else they “took wives” there (*1 Chronicles* 4:22).
+Yōʾāsh is of the house of [[Shelah|Shélāh]]. With [[Saraf-fils-de-Shelah|Sāřāf]], he had dealings with [[Moʾav|Mōʾāv]], the country east of the Salt Sea. But the Hebrew verb has two meanings. The two men “ruled” [[Moʾav|Mōʾāv]], or else they “took wives” there (*1 Chronicles* 4:22).
 
 The author of the list adds an unusual note: “*and these things are ancient*”. He already knew that he was copying old memories.
 

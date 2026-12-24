@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Yaʾăzanyāh* / יַאֲזַנְיָה). The name means “YHWH hears”. *Yāh* is a short form of **YHWH**.
+(*Yaʾăzanyāh* / יַאֲזַנְיָה). The name means “Yāh hears”. *Yāh* is a short form of **YHWH**.
 
 ## The pot and the meat
 
-Yaʾăzanyāh is one of the **sāřīm** of the people, one of its leaders. In a vision, Yəḥèzqéʾl sees him at the east gate of the temple, among twenty-five men (*Ezekiel* 11:1).
+Yaʾăzanyāh is one of the **sāřīm** of the people, one of its leaders. In a vision, [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees him at the east gate of the temple, among twenty-five men (*Ezekiel* 11:1).
 
 They have an image of their own to speak of the danger: “*It is the pot, and we are the meat*” (*Ezekiel* 11:3). “It” is the city. They probably think that its walls protect them, as the pot keeps the meat from the fire. **YHWH** turns the image around: the meat is the dead with whom they have filled the streets, and they themselves will be dragged out (*Ezekiel* 11:7).
 

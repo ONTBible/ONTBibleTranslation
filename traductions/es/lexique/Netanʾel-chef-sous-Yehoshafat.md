@@ -9,13 +9,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) significa «**ʾÉl** ha dado». **ʾÉl** es el nombre de Dios en singular.
 
 ## De ciudad en ciudad
 
-Nəthanʾél es uno de los cinco **sāřīm**, los responsables que el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] elige para enseñar al pueblo (*2 Crónicas* 17:7). No hacen venir a la gente a la capital. Son ellos los que se desplazan: «*recorrieron todas las ciudades de Yəhūdāh*» (*2 Crónicas* 17:9). Nəthanʾél es el cuarto de la lista. No se indican ni su familia ni su ciudad.
+Nəthanʾél es uno de los cinco **sāřīm**, los responsables que el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] elige para enseñar al pueblo (*2 Crónicas* 17:7). No hacen venir a la gente a la capital. Son ellos los que se desplazan: «*recorrieron todas las ciudades de [[Yehudah|Yəhūdāh]]*» (*2 Crónicas* 17:9). Nəthanʾél es el cuarto de la lista. No se indican ni su familia ni su ciudad.
 
 ## El mismo nombre
 

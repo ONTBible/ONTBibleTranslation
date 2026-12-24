@@ -9,7 +9,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 El griego lo llama Σίμων, la forma que da a [[Kéfāʾ]] y a la mayoría de los Shimʿōn de la *Bəřīth Ḥădāshāh*. Es ==el mismo **shém**== que el del hijo de [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), de *shāmaʿ*, oír: ==**YHWH** ha oído==. La escena en que se da por primera vez es la de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]].
 
@@ -19,11 +19,11 @@ El texto lo distingue por lo que hace: es *mageuōn*, ==el que practica la magia
 
 ## El mago de Shoməřōn
 
-Antes de que *Filippos* (Felipe) venga a anunciar en la ciudad de [[Shomron|Shoməřōn]], un hombre practica allí la magia desde hace mucho, y tiene al pueblo en el estupor. Todos, del más pequeño al más grande, dicen de él: ==es el poder de **ʾĔlohīm**, el que llaman el Grande== (*Hechos de los Apóstoles* 8:9-11). Cuando la gente de la ciudad se hace sumergir, ==él también cree==, se hace sumergir, y ya no se separa de *Filippos*, estupefacto a su vez por las señales que ve (8:13).
+Antes de que [[Filippos-un-des-Sept|Filippos]] (Felipe) venga a anunciar en la ciudad de [[Shomron|Shoməřōn]], un hombre practica allí la magia desde hace mucho, y tiene al pueblo en el estupor. Todos, del más pequeño al más grande, dicen de él: ==es el poder de **ʾĔlohīm**, el que llaman el Grande== (*Hechos de los Apóstoles* 8:9-11). Cuando la gente de la ciudad se hace sumergir, ==él también cree==, se hace sumergir, y ya no se separa de [[Filippos-un-des-Sept|Filippos]], estupefacto a su vez por las señales que ve (8:13).
 
 Luego [[Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] bajan de [[Yerushalayim|Yəřūshālayim]]. Imponen las manos a los que han sido sumergidos, y se les da la **Řūaḥ ha-Qodèsh**. Él lo ve, y les ofrece dinero: «*denme también a mí ese poder*» (8:14-19).
 
-Kéfāʾ le responde: «*que tu dinero perezca contigo*» — porque ==el don de **ʾĔlohīm** no se adquiere con dinero== (8:20). Su **lév**, le dice, no es recto ante **ʾĔlohīm**, y lo llama a la **təshūvāh** (8:21-22).
+[[Kefaʾ|Kéfāʾ]] le responde: «*que tu dinero perezca contigo*» — porque ==el don de **ʾĔlohīm** no se adquiere con dinero== (8:20). Su **lév**, le dice, no es recto ante **ʾĔlohīm**, y lo llama a la **təshūvāh** (8:21-22).
 
 Él no se defiende. Solo pide: «*rueguen ustedes mismos por mí*», para que nada de lo que se acaba de decir le ocurra (8:24). ==Y el texto se detiene ahí.== No dice qué fue de él.
 
@@ -33,11 +33,11 @@ Un siglo más tarde, Justino, nacido también en la región de [[Shomron|Shomə�
 
 ## Ver también
 
-El mismo **shém**, llevado por otros: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]], el primero; [[Kéfāʾ]], que le responde; [[Shimʿon-appelé-Niger]]; [[Shimʿon-le-tsaddiq|Shimʿōn, el tsaddīq]].
+El mismo **shém**, llevado por otros: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, hijo de Yaʿăqov]], el primero; [[Kéfāʾ]], que le responde; [[Shimʿon-appelé-Niger|Shimʿōn, llamado Niger]]; [[Shimʿon-le-tsaddiq|Shimʿōn, el tsaddīq]].
 
-[[Shomron|Shoməřōn]], donde practica la magia. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], que baja con Kéfāʾ.
+[[Shomron|Shoməřōn]], donde practica la magia. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], que baja con [[Kefaʾ|Kéfāʾ]].
 
-**Řūaḥ ha-Qodèsh**, la que él quería comprar el poder de dar. **lév** y **təshūvāh**, por lo que Kéfāʾ le dice.
+**Řūaḥ ha-Qodèsh**, la que él quería comprar el poder de dar. **lév** y **təshūvāh**, por lo que [[Kefaʾ|Kéfāʾ]] le dice.
 
 ## El mismo nombre
 

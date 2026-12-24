@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*ʿŪts* / עוּץ). No se sabe qué significa este nombre. Es también el nombre de un país, hacia el oriente.
 
@@ -16,7 +16,7 @@
 
 [[Naḥor-fils-de-Teraḥ|Nāḥōř]] y [[Milkah|Milkāh]] tienen ocho hijos. ʿŪts es «*su primogénito*» (*Génesis* 22:21). Su tío [[ʾAvraham|ʾAvřāhām]] se entera de su nacimiento de lejos, con el de todos los demás.
 
-Su nombre es también el del país donde vive ʾIyyōv: «*Había un hombre en el país de ʿŪts*» (*Job* 1:1). Pero hay otros dos ʿŪts en la Biblia, y nada dice de cuál habría recibido su nombre ese país.
+Su nombre es también el del país donde vive [[ʾIyyov|ʾIyyōv]]: «*Había un hombre en el país de ʿŪts*» (*Job* 1:1). Pero hay otros dos ʿŪts en la Biblia, y nada dice de cuál habría recibido su nombre ese país.
 
 ## Ver también
 

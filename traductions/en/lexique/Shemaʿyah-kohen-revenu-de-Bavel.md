@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
 ## A house of kohănīm
 
-Shəmaʿyāh is a leader of **kohănīm**, those who serve at the sanctuary. He comes up from Bāvèl at the first return. His name is the sixteenth on the list, before [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemiah* 12:6). In the next generation, [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān]] leads his family (*Nehemiah* 12:18).
+Shəmaʿyāh is a leader of **kohănīm**, those who serve at the sanctuary. He comes up from [[Bavel|Bāvèl]] at the first return. His name is the sixteenth on the list, before [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemiah* 12:6). In the next generation, [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān]] leads his family (*Nehemiah* 12:18).
 
 ## The last seal of the kohănīm
 

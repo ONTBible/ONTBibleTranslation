@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Sīsəřāʾ* / סִיסְרָא): no se sabe qué significa este nombre. No parece hebreo.
 
 ## El nombre del jefe de los novecientos carros
 
-Otro [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] mandaba el ejército de un rey de Kənaʿan, con novecientos carros de hierro. Una mujer, Yāʿél, lo mató en su tienda (*Jueces* 4:2-3 y 4:21). Siglos más tarde, una familia de servidores del templo lleva este nombre. Vuelve de Bāvèl con el pueblo (*Esdras* 2:53; *Nehemías* 7:55). No se sabe si tenía algún lazo con la gente de Kənaʿan.
+Otro [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] mandaba el ejército de un rey de [[Kenaʿan|Kənaʿan]], con novecientos carros de hierro. Una mujer, [[Yaʿel|Yāʿél]], lo mató en su tienda (*Jueces* 4:2-3 y 4:21). Siglos más tarde, una familia de servidores del templo lleva este nombre. Vuelve de [[Bavel|Bāvèl]] con el pueblo (*Esdras* 2:53; *Nehemías* 7:55). No se sabe si tenía algún lazo con la gente de [[Kenaʿan|Kənaʿan]].
 
 ## El mismo nombre
 

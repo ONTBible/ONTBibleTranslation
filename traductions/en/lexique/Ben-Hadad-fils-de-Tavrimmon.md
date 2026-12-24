@@ -8,35 +8,35 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Bèn-Hădad* / בֶּן־הֲדַד). The name means “son of Hădad”. Hădad is a god worshiped in ʾĂřām. Several **məlākhīm** of Dammèsèq had this name.
+(*Bèn-Hădad* / בֶּן־הֲדַד). The name means “son of Hădad”. Hădad is a god worshiped in [[ʾAram|ʾĂřām]]. Several **məlākhīm** of [[Dammeseq|Dammèsèq]] had this name.
 
 ## An ally who is bought
 
-Bèn-Hădad reigns at Dammèsèq. He has an agreement with [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** of Yisřāʾél. But [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** of Yəhūdāh, is threatened by Baʿshāʾ. He sends him silver and gold with this message: “*Go, break your **bəřīth** with Baʿshāʾ*”, your commitment to him (*1 Kings* 15:19).
+Bèn-Hădad reigns at [[Dammeseq|Dammèsèq]]. He has an agreement with [[Baʿshaʾ|Baʿshāʾ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. But [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** of [[Yehudah|Yəhūdāh]], is threatened by [[Baʿshaʾ|Baʿshāʾ]]. He sends him silver and gold with this message: “*Go, break your **bəřīth** with [[Baʿshaʾ|Baʿshāʾ]]*”, your commitment to him (*1 Kings* 15:19).
 
-Bèn-Hădad accepts. He sends his troops against Dān and all the land of Naftālī (*1 Kings* 15:20).
+Bèn-Hădad accepts. He sends his troops against [[Dan|Dān]] and all the land of [[Naftali|Naftālī]] (*1 Kings* 15:20).
 
 ## The same one, or his son?
 
-In the time of [[ʾAḥʾav|ʾAḥʾāv]], a Bèn-Hădad attacks Yisřāʾél. Is he still the son of [[Tavrimmon|Tavřimmon]]? He says that his father took cities from the father of ʾAḥʾāv (*1 Kings* 20:34). Many therefore see him as another **mèlèkh** of the same name. The text does not decide.
+In the time of [[ʾAḥʾav|ʾAḥʾāv]], a Bèn-Hădad attacks [[Yisraʾel|Yisřāʾél]]. Is he still the son of [[Tavrimmon|Tavřimmon]]? He says that his father took cities from the father of [[ʾAḥʾav|ʾAḥʾāv]] (*1 Kings* 20:34). Many therefore see him as another **mèlèkh** of the same name. The text does not decide.
 
 ## Drunk at noon
 
-This Bèn-Hădad comes with thirty-two **məlākhīm** and surrounds Shoməřōn. He demands the silver, the gold, the wives and the children of ʾAḥʾāv, then the right to search the houses. ʾAḥʾāv refuses. Bèn-Hădad swears to reduce the city to dust. He is answered: “*Let not the one who puts on his belt boast like the one who takes it off*” (*1 Kings* 20:11).
+This Bèn-Hădad comes with thirty-two **məlākhīm** and surrounds [[Shomron|Shoməřōn]]. He demands the silver, the gold, the wives and the children of [[ʾAḥʾav|ʾAḥʾāv]], then the right to search the houses. [[ʾAḥʾav|ʾAḥʾāv]] refuses. Bèn-Hădad swears to reduce the city to dust. He is answered: “*Let not the one who puts on his belt boast like the one who takes it off*” (*1 Kings* 20:11).
 
 At noon, he is drinking with his allies in the tents. A small troop comes out of the city. Drunk, he orders these men to be taken alive, whether they come for peace or for war. They put his army to flight. He escapes on horseback.
 
 ## “He is my brother”
 
-His servants explain the defeat: the god of Yisřāʾél is a god of the mountains; on the plain, we will win. The next year, therefore, they fight on the plain, near ʾĂféq. They lose again, and Bèn-Hădad goes from room to room to hide (*1 Kings* 20:30).
+His servants explain the defeat: the god of [[Yisraʾel|Yisřāʾél]] is a god of the mountains; on the plain, we will win. The next year, therefore, they fight on the plain, near [[ʾAfeq-de-la-guerre-d-ʾAram|ʾĂféq]]. They lose again, and Bèn-Hădad goes from room to room to hide (*1 Kings* 20:30).
 
-His men go out with sackcloth around their waists and ropes on their heads. They ask for his life. “*Is he still alive? He is my brother*”, answers ʾAḥʾāv (*1 Kings* 20:32). ==He has him get up into his chariot, makes a **bəřīth** with him, and lets him go.== A **nāvīʾ** reproaches him for it at once.
+His men go out with sackcloth around their waists and ropes on their heads. They ask for his life. “*Is he still alive? He is my brother*”, answers [[ʾAḥʾav|ʾAḥʾāv]] (*1 Kings* 20:32). ==He has him get up into his chariot, makes a **bəřīth** with him, and lets him go.== A **nāvīʾ** reproaches him for it at once.
 
 ## A name for palaces
 
-Much later, *Jeremiah* 49:27 announces a fire that will burn “*the palaces of Bèn-Hădad*”, at Dammèsèq. The name then stands for the whole royal house.
+Much later, *Jeremiah* 49:27 announces a fire that will burn “*the palaces of Bèn-Hădad*”, at [[Dammeseq|Dammèsèq]]. The name then stands for the whole royal house.
 
 ## See also
 

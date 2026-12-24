@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Məhétavʾél* / מְהֵיטַבְאֵל) means “**ʾÉl** does good”. **ʾÉl** means God.
 
 ## The grandfather
 
-When Nəḥèmyāh speaks of [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], the man paid to frighten him, he gives his father, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], and his grandfather, Məhétavʾél (*Nehemiah* 6:10). He points him out precisely in this way, because many men are called Shəmaʿyāh at that time. The name Məhétavʾél, on the other hand, is very rare. The only other person who bears it is [[Mehetavʾel-fille-de-Matred|a woman]], the wife of a king of ʾĔdōm (*Genesis* 36:39).
+When [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] speaks of [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], the man paid to frighten him, he gives his father, [[Delayah-pere-de-Shemaʿyah|Dəlāyāh]], and his grandfather, Məhétavʾél (*Nehemiah* 6:10). He points him out precisely in this way, because many men are called Shəmaʿyāh at that time. The name Məhétavʾél, on the other hand, is very rare. The only other person who bears it is [[Mehetavʾel-fille-de-Matred|a woman]], the wife of a king of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:39).
 
 ## See also
 

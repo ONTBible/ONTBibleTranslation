@@ -8,11 +8,11 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿĀkhān* / עָכָן) — ==the etymology is not known==, and the ONT does not give it one.
 
-But the name has ==a second form==. *1 Chronicles* 2:7 does not call him ʿĀkhān, it calls him *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř Yisřāʾél*, ==the one who troubled [[Yisřāʾél]]==. From one form to the other, a single letter changes, and the **shém** says what the man did.
+But the name has ==a second form==. *1 Chronicles* 2:7 does not call him ʿĀkhān, it calls him *ʿĀkhāř* (*ʿĀkhāř* / עָכָר), *ʿokhéř [[Yisraʾel|Yisřāʾél]]*, ==the one who troubled [[Yisřāʾél]]==. From one form to the other, a single letter changes, and the **shém** says what the man did.
 
 Which of the two is the first? We do not know. The Greek of *Joshua* already calls him *Akhar*, where the Hebrew writes ʿĀkhān.
 
@@ -20,7 +20,7 @@ Which of the two is the first? We do not know. The Greek of *Joshua* already cal
 
 [[Yeriḥo|Yəřīḥō]] has just fallen. Everything it contained was *ḥéřèm* (*ḥéřèm* / חֵרֶם): ==withdrawn from all human use and handed over to **YHWH**==, the silver and the gold for the treasury, the rest for destruction. Nothing was to leave it and end up in a tent.
 
-The text does not begin with the man. It begins with ==the people==: “the sons of [[Yisřāʾél]] committed an unfaithful act in the *ḥéřèm*”. Then it names the one through whom it happened: ʿĀkhān, son of Kařmī, son of Zavdi, son of Zèřaḥ, of the tribe of Yəhūdāh — ==four generations==, so that no one may doubt who is meant.
+The text does not begin with the man. It begins with ==the people==: “the sons of [[Yisřāʾél]] committed an unfaithful act in the *ḥéřèm*”. Then it names the one through whom it happened: ʿĀkhān, son of [[Karmi-fils-de-Zavdi|Kařmī]], son of [[Zavdi-fils-de-Zeraḥ|Zavdī]], son of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], of the tribe of [[Yehudah|Yəhūdāh]] — ==four generations==, so that no one may doubt who is meant.
 
 The next assault, against [[ʿAi|ʿAy]], fails. Thirty-six men fall, and the **lév** of the people ==melts and becomes water==.
 
@@ -34,9 +34,9 @@ He also says: *ḥātāʾthī*, I missed my target — the verb **ḥātāʾ**. 
 
 ### The heap
 
-He is stoned in a valley, with what he took and all his house, and ==a great heap of stones== is raised over him. Since then the place has been called ==ʿÉmèq ʿĀkhōř, the valley of trouble==: *why have you troubled us? **YHWH** will trouble you today*.
+He is stoned in a valley, with what he took and all his house, and ==a great heap of stones== is raised over him. Since then the place has been called ==[[ʿEmeq-ʿAkhor|ʿÉmèq ʿĀkhōř]], the valley of trouble==: *why have you troubled us? **YHWH** will trouble you today*.
 
-Then the valley changes its meaning, centuries later. *Hosea* 2:17 (2:15) promises it as ==a door==: *the valley of ʿĀkhōř, for an opening of hope*.
+Then the valley changes its meaning, centuries later. *Hosea* 2:17 (2:15) promises it as ==a door==: *the valley of [[ʿEmeq-ʿAkhor|ʿĀkhōř]], for an opening of hope*.
 
 ## See also
 

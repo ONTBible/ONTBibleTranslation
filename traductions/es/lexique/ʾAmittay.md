@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmittay* / אֲמִתַּי). El nombre significa «verdadero». Viene de *ʾèmèth*, la verdad, lo que es seguro.
 
 ## El padre de Yōnāh
 
-A ʾĂmittay solo se lo conoce por su hijo, [[Yonah|Yōnāh]], aquel a quien se traga el gran pez. El libro de *Jonás* se abre así: «*El **dāvāř** de **YHWH** vino a Yōnāh, hijo de ʾĂmittay*» (*Jonás* 1:1). El **dāvāř** es la palabra.
+A ʾĂmittay solo se lo conoce por su hijo, [[Yonah|Yōnāh]], aquel a quien se traga el gran pez. El libro de *Jonás* se abre así: «*El **dāvāř** de **YHWH** vino a [[Yonah|Yōnāh]], hijo de ʾĂmittay*» (*Jonás* 1:1). El **dāvāř** es la palabra.
 
-*2 Reyes* 14:25 nombra también al padre y al hijo. Yōnāh anuncia allí que Yisřāʾél va a recuperar sus fronteras, y el versículo dice de dónde viene: Gath Ḥéfèř, un pueblo del septentrión. Es allí, pues, donde probablemente vivía la familia. El propio ʾĂmittay no aparece en ninguna escena.
+*2 Reyes* 14:25 nombra también al padre y al hijo. [[Yonah|Yōnāh]] anuncia allí que [[Yisraʾel|Yisřāʾél]] va a recuperar sus fronteras, y el versículo dice de dónde viene: [[Gat-ha-Ḥefer|Gath Ḥéfèř]], un pueblo del septentrión. Es allí, pues, donde probablemente vivía la familia. El propio ʾĂmittay no aparece en ninguna escena.
 
 ## Ver también
 

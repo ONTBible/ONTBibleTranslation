@@ -10,7 +10,7 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəvanyāh* / שְׁבַנְיָה). We do not know exactly what this name means. It ends with Yāh, a short form of **YHWH**.
 
@@ -18,11 +18,11 @@
 
 In Hebrew, two letters look very much alike: ב and כ. A little stroke at the bottom, slightly longer, makes the difference.
 
-On the list of the **kohănīm** who came up from Bāvèl at the first return, we read Shəkhanyāh, with a כ (*Nehemiah* 12:3). In the next generation, the same place on the list has Shəvanyāh, with a ב. The family is then led by [[Yosef-de-la-famille-de-Shevanyah|Yōséf]] (*Nehemiah* 12:14). It is probably a single name, which a copyist misread. We do not know which of the two forms came first.
+On the list of the **kohănīm** who came up from [[Bavel|Bāvèl]] at the first return, we read Shəkhanyāh, with a כ (*Nehemiah* 12:3). In the next generation, the same place on the list has Shəvanyāh, with a ב. The family is then led by [[Yosef-de-la-famille-de-Shevanyah|Yōséf]] (*Nehemiah* 12:14). It is probably a single name, which a copyist misread. We do not know which of the two forms came first.
 
 ## The kohén who seals
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], it is Shəvanyāh that we read on the written pledge of the people. He is the eighth of the **kohănīm**, between [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] and [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Nehemiah* 10:5 (10:4)). Is he the man who came back from Bāvèl, a descendant, or the whole family under a single name? The text leaves the question open. Two Ləwiyyim called Shəvanyāh also seal it, further down.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], it is Shəvanyāh that we read on the written pledge of the people. He is the eighth of the **kohănīm**, between [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] and [[Mallukh-kohen-chef-de-famille|Mallūkh]] (*Nehemiah* 10:5 (10:4)). Is he the man who came back from [[Bavel|Bāvèl]], a descendant, or the whole family under a single name? The text leaves the question open. Two [[Lewi|Ləwiyyim]] called Shəvanyāh also seal it, further down.
 
 ## The same name
 

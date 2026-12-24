@@ -9,25 +9,25 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה). The name means “Yāh has put in a safe place”, the way one hides a treasure. *Yāh* is a short form of **YHWH**.
+(*Tsəfanyāh* / צְפַנְיָה). The name means “Yāh has put in a safe place”, from *tsāfan*, to hide, to put in a safe place. *Yāh* is a short form of **YHWH**.
 
 ## The mèlèkh's messenger
 
-Tsəfanyāh is the second-ranking **kohén**, in the temple of Yəřūshālayim. Bāvèl is making war on the city. Twice, the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends him with another man to [[Yirmeyahu|Yiřməyāhū]].
+Tsəfanyāh is the second-ranking **kohén**, in the temple of [[Yerushalayim|Yəřūshālayim]]. [[Bavel|Bāvèl]] is making war on the city. Twice, the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends him with another man to [[Yirmeyahu|Yiřməyāhū]].
 
 The first time, he asks if **YHWH** will work a wonder (*Jeremiah* 21:1-2). The second time, he says: “*Please pray for us to **YHWH**, our **ʾĔlohīm***” (*Jeremiah* 37:3). The answers are bad: the city will be taken and burned.
 
 ## A letter that he reads aloud
 
-He is also in charge of order in the temple. From Bāvèl, a certain Shəmaʿyāhū writes to him: why have you not silenced Yiřməyāhū? He should have been put in irons (*Jeremiah* 29:26-27).
+He is also in charge of order in the temple. From [[Bavel|Bāvèl]], a certain [[Shemaʿyah-le-Neḥelami|Shəmaʿyāhū]] writes to him: why have you not silenced [[Yirmeyahu|Yiřməyāhū]]? He should have been put in irons (*Jeremiah* 29:26-27).
 
-Tsəfanyāh does not arrest him. He reads the letter in front of Yiřməyāhū himself (*Jeremiah* 29:29). The text does not say whether this was to warn him or to frighten him.
+Tsəfanyāh does not arrest him. He reads the letter in front of [[Yirmeyahu|Yiřməyāhū]] himself (*Jeremiah* 29:29). The text does not say whether this was to warn him or to frighten him.
 
 ## At Řivlāh
 
-The city falls. [[Nevuzarʾadan|Nəvūzařʾădān]] takes him along with [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], the chief **kohén**. They are put to death at Řivlāh, on the order of the **mèlèkh** of Bāvèl (*2 Kings* 25:18-21).
+The city falls. [[Nevuzarʾadan|Nəvūzařʾădān]] takes him along with [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], the chief **kohén**. They are put to death at [[Rivlah|Řivlāh]], on the order of the **mèlèkh** of [[Bavel|Bāvèl]] (*2 Kings* 25:18-21).
 
 ## See also
 

@@ -9,19 +9,19 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) significa «**YHWH** ha dado».
 
 ## El libro en el equipaje
 
-Yəhōnāthān es un hombre de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Parte con otros ocho de su tribu, por orden del **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Crónicas* 17:8). El versículo siguiente describe su trabajo: «*enseñaron en Yəhūdāh, y tenían con ellos el libro de la tōřāh de **YHWH***» (*2 Crónicas* 17:9). La *tōřāh* es la enseñanza dada por Dios. En esa época, un libro es un rollo escrito a mano. Poca gente posee uno.
+Yəhōnāthān es un hombre de [[Lewi|Léwī]]. Parte con otros ocho de su tribu, por orden del **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Crónicas* 17:8). El versículo siguiente describe su trabajo: «*enseñaron en [[Yehudah|Yəhūdāh]], y tenían con ellos el libro de la tōřāh de **YHWH***» (*2 Crónicas* 17:9). La *tōřāh* es la enseñanza dada por Dios. En esa época, un libro es un rollo escrito a mano. Poca gente posee uno.
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[Yonatan|Yōnāthān, hijo de ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, hijo de ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de Shəmaʿyāh]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, hijo de Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, hijo de Shāʾūl]]

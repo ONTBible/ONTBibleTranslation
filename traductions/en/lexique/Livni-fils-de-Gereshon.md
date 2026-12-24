@@ -6,7 +6,7 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Livnī* / לִבְנִי). The name is connected with the word *lāvān*, white.
 
@@ -18,7 +18,7 @@ In the desert, these two families together number 7,500 boys and men. They camp 
 
 ## Livnī or Laʿdān?
 
-In Dāwid's time, the work is shared out again. Where one expects “Livnī and Shimʿī”, the text writes “*Laʿdān and Shimʿī*” (*1 Chronicles* 23:7).
+In [[Dawid|Dāwid]]'s time, the work is shared out again. Where one expects “Livnī and [[Shimʿi-fils-de-Gereshon|Shimʿī]]”, the text writes “*Laʿdān and [[Shimʿi-fils-de-Gereshon|Shimʿī]]*” (*1 Chronicles* 23:7).
 
 Laʿdān is perhaps another name for Livnī, or else one of his descendants who became head of the family. The text does not explain it. The people of Laʿdān, in any case, guard the treasures of the house of **YHWH** (*1 Chronicles* 26:21-22).
 
@@ -28,7 +28,9 @@ House: [[Gereshon|Géřəshōn]], the father.
 
 Brother: [[Shimʿi-fils-de-Gereshon|Shimʿī]].
 
-Children: [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]], [[Zetam|Zéthām]] and [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
+Son: [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath]].
+
+And, if Laʿdān is indeed the same man: [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]], [[Zetam|Zéthām]] and [[Yoʾel-gardien-des-tresors-avec-Zetam|Yōʾél]].
 
 ## The same name
 

@@ -1,0 +1,43 @@
+# Bānī，Gādī
+
+## 读音
+
+*ba-NI*——重音在 *NI*。
+
+## **Shém**（名字）
+
+（*Bānī* / בָּנִי）。这个名字也许来自动词 *bānāh*，“建造”。
+
+## 在 Yařdén 的另一边
+
+Bānī 是“三十人”之一，那是 [[Dawid|Dāwid]] 的精锐队伍。人们叫他“[[Gad-fils-de-Yaʿaqov|Gādī]] *人*”：他属于 [[Gad-fils-de-Yaʿaqov|Gād]] 支派（*撒母耳记下* 23:36）。这个支派住在 [[Yarden|Yařdén]] 以东。
+
+很早的时候，[[Dawid|Dāwid]] 还躲在荒漠里，就有 [[Gad-fils-de-Yaʿaqov|Gād]] 的人来投奔他。书上说他们跑得快，“*像山上的羚羊*”（*历代志上* 12:9 (12:8)）。那份名单里没有 Bānī，也没有什么说明他是什么时候来的。
+
+## 同名的人
+
+另有十个人也叫这个名字。
+
+- [[Bani-de-la-seconde-famille-de-Bani|第二个 Bānī 家族的 Bānī]]
+- [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī，第一批回归者中一个家族的祖先]]
+- [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī，Maʿăday 家族的祖先]]
+- [[Bani-chef-du-peuple-sous-Neḥemyah|Bānī，Nəḥèmyāh 时期的百姓首领]]
+- [[Bani-fils-de-Shemer|Bānī，Shèmèř 的儿子]]
+- [[Bani-fils-de-Ḥashavyah|Bānī，Ḥăshavyāh 的儿子]]
+- [[Bani-pere-d-ʾImri|Bānī，ʾImřī 的父亲]]
+- [[Bani-pere-de-Reḥum|Bānī，Řəḥūm 的父亲]]
+- [[Bani-qui-explique-la-torah|Bānī，讲解 tōřāh 的人]]
+- [[Bani-second-du-nom-sur-les-marches|Bānī，台阶上第二个叫这个名字的人]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בָּנִי 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 1137。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · בָּנִי
+
+叫这个名字的不止一个人；编号 1137 是他们共用的。

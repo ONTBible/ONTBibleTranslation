@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Sōfèřèth* / סוֹפֶרֶת) is the feminine form of the word *soféř*, “scribe”, one whose trade is to write.
 
 ## A trade that became a name?
 
-Sōfèřèth is the ancestor of a family classed among “*the sons of the servants of Shəlomoh*” (*Nehemiah* 7:57). These people come back from Bāvèl at the first return, with those who work at the temple.
+Sōfèřèth is the ancestor of a family classed among “*the sons of the servants of [[Shelomoh|Shəlomoh]]*” (*Nehemiah* 7:57). These people come back from [[Bavel|Bāvèl]] at the first return, with those who work at the temple.
 
 In *Ezra* 2:55, the name has an article: *ha-Sofèřèth*, as we would say “the scribe”, of a woman. So it may have meant a trade before it was a family name. The text does not say so. On both lists, Sōfèřèth is found between [[Sotay]] and [[Perudaʾ|Pəřūdāʾ]].
 

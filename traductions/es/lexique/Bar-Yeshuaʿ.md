@@ -10,15 +10,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Bař-Yéshūaʿ* / בַּר־יֵשׁוּעַ | *Bariēsous* / Βαριησοῦς) significa «hijo de Yéshūaʿ», en arameo. Yéshūaʿ era un nombre corriente: se trata aquí de un hombre distinto del que anuncian los discípulos. El texto lo llama también *Elumas*, el mago.
 
 ## Ya no ve el sol
 
-Bař-Yéshūaʿ es un Yəhūdī que vive en Pafos, en la isla de Kupros. Practica la magia y se dice **nāvīʾ**, portador de la palabra de **ʾĔlohīm**. El texto lo llama falso (*Hechos de los Apóstoles* 13:6). Pertenece al entorno del gobernador romano.
+Bař-Yéshūaʿ es un Yəhūdī que vive en [[Pafos]], en la isla de [[Kupros]]. Practica la magia y se dice **nāvīʾ**, portador de la palabra de **ʾĔlohīm**. El texto lo llama falso (*Hechos de los Apóstoles* 13:6). Pertenece al entorno del gobernador romano.
 
-Cuando el gobernador quiere oír a Barnabas y a Shāʾūl, él hace todo lo posible por apartarlo de ello. Shāʾūl clava los ojos en él y le anuncia que estará ciego por un tiempo. ==La oscuridad cae sobre él, y busca una mano que lo guíe== (*Hechos de los Apóstoles* 13:11).
+Cuando el gobernador quiere oír a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾūl]], él hace todo lo posible por apartarlo de ello. [[Shaʾul-de-Tarsos|Shāʾūl]] clava los ojos en él y le anuncia que estará ciego por un tiempo. ==La oscuridad cae sobre él, y busca una mano que lo guíe== (*Hechos de los Apóstoles* 13:11).
 
 ## Cómo lo sabemos
 

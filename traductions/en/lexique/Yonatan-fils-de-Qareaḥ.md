@@ -7,15 +7,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
 ## A brother quickly forgotten
 
-Yōnāthān and his brother [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] come to Mitspāh with their men. They want to know what the new governor, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], expects of them. He asks them to stay and bring in the harvest (*Jeremiah* 40:8-10).
+Yōnāthān and his brother [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] come to [[Mitspah|Mitspāh]] with their men. They want to know what the new governor, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], expects of them. He asks them to stay and bring in the harvest (*Jeremiah* 40:8-10).
 
-After that, only Yōḥānān is spoken of. *2 Kings* 25:23, which gives the same list, does not know Yōnāthān. The two names look very much alike in Hebrew, and one may have been copied twice, or skipped once.
+After that, only [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] is spoken of. *2 Kings* 25:23, which gives the same list, does not know Yōnāthān. The two names look very much alike in Hebrew, and one may have been copied twice, or skipped once.
 
 ## See also
 

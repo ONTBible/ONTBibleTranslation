@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*ʾĂřammī* / אֲרַמִּי) means “of the people of ʾĂřām”. For a woman, the form is *ʾĂřammiyyāh*. The Bible does not give this woman's own name.
+(*ʾĂřammī* / אֲרַמִּי) means “of the people of [[ʾAram|ʾĂřām]]”. For a woman, the form is [[ʾAram|ʾĂřammiyyāh]]. The Bible does not give this woman's own name.
 
 ## A foreign woman at the origin of a tribe
 
-[[Menashsheh-fils-de-Yosef|Mənashshèh]] is the eldest son of Yōséf. He has a concubine, a wife of second rank. She comes from ʾĂřām, in the north.
+[[Menashsheh-fils-de-Yosef|Mənashshèh]] is the eldest son of [[Yosef-fils-de-Yaʿaqov|Yōséf]]. He has a concubine, a wife of second rank. She comes from [[ʾAram|ʾĂřām]], in the north.
 
-She gives birth to [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], then to “*Mākhīř, father of Gilʿād*” (*1 Chronicles* 7:14). ==So the people of Gilʿād descend from a foreign woman whose name is unknown.== It is to Mākhīř that Moshèh gives this region, on the other side of the Yařdén (*Numbers* 32:40).
+She gives birth to [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], then to “[[Makhir-fils-de-Menashsheh|Mākhīř]]*, father of [[Gilʿad-fils-de-Makhir|Gilʿād]]*” (*1 Chronicles* 7:14). ==So the people of [[Gilʿad|Gilʿād]] descend from a foreign woman whose name is unknown.== It is to [[Makhir-fils-de-Menashsheh|Mākhīř]] that [[Mosheh|Moshèh]] gives this region, on the other side of the [[Yarden|Yařdén]] (*Numbers* 32:40).
 
 ## See also
 

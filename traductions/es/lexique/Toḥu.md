@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Toḥū* / תֹּחוּ). No se sabe qué significa este nombre.
 
 ## En la familia de Shəmūʾél
 
-Toḥū es uno de los antepasados de Shəmūʾél. El relato presenta primero a esta familia, que vive en la montaña de ʾÈfřayim. Remonta de padre en hijo hasta Tsūf. Toḥū es hijo de [[Tsuf|Tsūf]] y padre de [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). Shəmūʾél nacerá cuatro generaciones después de él.
+Toḥū es uno de los antepasados de [[Shemuʾel|Shəmūʾél]]. El relato presenta primero a esta familia, que vive en la montaña de [[ʾEfrayim|ʾÈfřayim]]. Remonta de padre en hijo hasta [[Tsuf|Tsūf]]. Toḥū es hijo de [[Tsuf|Tsūf]] y padre de [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). [[Shemuʾel|Shəmūʾél]] nacerá cuatro generaciones después de él.
 
 ## Un nombre, tres escrituras
 

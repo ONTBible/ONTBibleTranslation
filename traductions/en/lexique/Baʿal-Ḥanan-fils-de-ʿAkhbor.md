@@ -8,21 +8,21 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Baʿal Ḥānān* / בַּעַל חָנָן). The name means “Baʿal is favorable”. Baʿal, “the master”, is the name of a god honored by the peoples around Yisřāʾél.
+(*Baʿal Ḥānān* / בַּעַל חָנָן). The name means “[[Baʿal]] is favorable”. [[Baʿal]], “the master”, is the name of a god honored by the peoples around [[Yisraʾel|Yisřāʾél]].
 
 ## The seventh mèlèkh
 
-Baʿal Ḥānān becomes a **mèlèkh**, king of ʾĔdōm, when [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] dies (*Genesis* 36:38). The list counts eight kings, and he is the second to last.
+Baʿal Ḥānān becomes a **mèlèkh**, king of [[ʾEdom|ʾĔdōm]], when [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] dies (*Genesis* 36:38). The list counts eight kings, and he is the second to last.
 
 We know the name of his father, [[ʿAkhbor-pere-de-Baʿal-Ḥanan|ʿAkhbōř]]. But one thing is missing that the list gives for all the others: where he came from, or what city he lived in. The omission is the same in *1 Chronicles* 1:49.
 
 ## The one who comes after
 
-At his death, the throne passes to Hădař (*Genesis* 36:39), whom *1 Chronicles* 1:50 calls [[Hadad-mari-de-Mehetavʾel|Hădad]]. This last king is not his son. No king of this list left the throne to a child.
+At his death, the throne passes to [[Hadad-mari-de-Mehetavʾel|Hădař]] (*Genesis* 36:39), whom *1 Chronicles* 1:50 calls [[Hadad-mari-de-Mehetavʾel|Hădad]]. This last king is not his son. No king of this list left the throne to a child.
 
-Another [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]] will serve Dāwid: he will take care of the olive trees and sycamores (*1 Chronicles* 27:28).
+Another [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]] will serve [[Dawid|Dāwid]]: he will take care of the olive trees and sycamores (*1 Chronicles* 27:28).
 
 ## See also
 

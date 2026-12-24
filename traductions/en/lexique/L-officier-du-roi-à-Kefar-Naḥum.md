@@ -2,21 +2,21 @@
 
 ## A father goes up to Kana
 
-He is in the service of the king, the Greek says. This king is probably [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], who governs the Gālīl. He lives in Kəfař-Naḥūm, on the shore of the lake, and his son is dying there. He learns that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is at Kana, in the hills. He leaves the child and goes to get him himself (*John* 4:47). His name is not given.
+He is in the service of the king, the Greek says. This king is probably [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], who governs the [[Galil|Gālīl]]. He lives in [[Kefar-Naḥum|Kəfař-Naḥūm]], on the shore of the lake, and his son is dying there. He learns that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is at Kana, in the hills. He leaves the child and goes to get him himself (*John* 4:47). His name is not given.
 
 ## He insists
 
-He asks Yéshūaʿ to come down with him. The answer is harsh: “*If you do not see signs and wonders, you will never lean on me*” (*John* 4:48).
+He asks [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to come down with him. The answer is harsh: “*If you do not see signs and wonders, you will never lean on me*” (*John* 4:48).
 
 He does not argue. He says again what is urgent: “*Lord, come down before my small child dies*” (*John* 4:49).
 
 ## Leaving with one sentence
 
-“*Go, your son lives*” (*John* 4:50). Yéshūaʿ does not come down. The man has seen nothing, and has nothing to bring back. He leans on these words and sets out.
+“*Go, your son lives*” (*John* 4:50). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] does not come down. The man has seen nothing, and has nothing to bring back. He leans on these words and sets out.
 
-On the way, his servants come to meet him: the child lives. He asks at what hour he got better. “*Yesterday, at the seventh hour, the fever left him*” (*John* 4:52). That is about one o'clock in the afternoon. ==It is the hour when Yéshūaʿ had spoken to him.==
+On the way, his servants come to meet him: the child lives. He asks at what hour he got better. “*Yesterday, at the seventh hour, the fever left him*” (*John* 4:52). That is about one o'clock in the afternoon. ==It is the hour when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] had spoken to him.==
 
-Then he leans on Yéshūaʿ, he and all his house (*John* 4:53). *John* counts this healing as the second sign done in Gālīl. The first had taken place at Kana too: the water changed into wine.
+Then he leans on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], he and all his house (*John* 4:53). *John* counts this healing as the second sign done in [[Galil|Gālīl]]. The first had taken place at Kana too: the water changed into wine.
 
 ## How we know this
 

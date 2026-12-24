@@ -8,15 +8,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of **YHWH**”. Yāh, at the end, is a short form of **YHWH**.
 
 ## Quieting the tears
 
-Maʿăséyāh is the eighth of those who explain the *tōřāh* (*Nehemiah* 8:7). But the people understand, and they weep. Then the Ləwiyyim go among them to calm them: “*Silence! for this day is set apart. Do not grieve*” (*Nehemiah* 8:11).
+Maʿăséyāh is the eighth of those who explain the *tōřāh* (*Nehemiah* 8:7). But the people understand, and they weep. Then the [[Lewi|Ləwiyyim]] go among them to calm them: “*Silence! for this day is set apart. Do not grieve*” (*Nehemiah* 8:11).
 
-Another [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] is standing at the same moment beside ʿÈzřāʾ, on his right (*Nehemiah* 8:4). As the two groups are distinct, they are probably two men.
+Another [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] is standing at the same moment beside [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], on his right (*Nehemiah* 8:4). As the two groups are distinct, they are probably two men.
 
 ## The same name
 

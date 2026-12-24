@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾŪřīʾél* / אוּרִיאֵל). The name means “my light is **ʾÉl**”, or “flame of **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## In the family of Qəhāth
 
-ʾŪřīʾél is of the tribe of Léwī, son of [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1 Chronicles* 6:9 (6:24)). His family, that of Qəhāth, carried the objects of the sanctuary on their shoulders during the march in the desert.
+ʾŪřīʾél is of the tribe of [[Lewi|Léwī]], son of [[Taḥat-fils-d-ʾAssir|Taḥath]] (*1 Chronicles* 6:9 (6:24)). His family, that of [[Qehat|Qəhāth]], carried the objects of the sanctuary on their shoulders during the march in the desert.
 
-In the time of Dāwid, the leader of this same family is also called [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél]]. He has the ark brought up to Yəřūshālayim (*1 Chronicles* 15:5). In the second list, the son of Taḥath is called Tsəfanyāh (*1 Chronicles* 6:21 (6:36)).
+In the time of [[Dawid|Dāwid]], the leader of this same family is also called [[ʾUriʾel-chef-des-fils-de-Qehat|ʾŪřīʾél]]. He has the ark of **YHWH** brought up to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:5). In the second list, the son of [[Taḥat-fils-d-ʾAssir|Taḥath]] is called [[Tsefanyah-fils-de-Taḥat|Tsəfanyāh]] (*1 Chronicles* 6:21 (6:36)).
 
 ## See also
 

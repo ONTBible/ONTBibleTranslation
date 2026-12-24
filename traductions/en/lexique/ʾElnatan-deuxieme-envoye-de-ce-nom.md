@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן) means “**ʾÉl** has given”. **ʾÉl** is a name of God.
 
 ## Two names built on the same verb
 
-This ʾÈlnāthān is the sixth of the eleven men whom ʿÈzřāʾ sends to ʾIddō (*Ezra* 8:16). [[ʾElnatan-premier-envoye-de-ce-nom|Another]] is already named two places earlier.
+This ʾÈlnāthān is the sixth of the eleven men whom [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends to [[ʾIddo|ʾIddō]] (*Ezra* 8:16). [[ʾElnatan-premier-envoye-de-ce-nom|Another]] is already named two places earlier.
 
-The next on the list is called [[Natan-envoye-vers-ʾIddo|Nāthān]], “he has given”. It is the same verb, without the name of God. Both are leaders. They are to bring back Ləwiyyim, the men of Léwī, for the service of the house of God.
+The next on the list is called [[Natan-envoye-vers-ʾIddo|Nāthān]], “he has given”. It is the same verb, without the name of God. Both are leaders. They are to bring back [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]], for the service of the house of God.
 
 ## The same name
 

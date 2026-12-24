@@ -7,37 +7,37 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Yōřām* / יוֹרָם) — la forma breve de *Yəhōřām* (יְהוֹרָם). Al principio, *Yəhō-*, la forma que toma **YHWH** al comienzo de los nombres; luego *řūm* (רוּם), ==ser elevado==: ==**YHWH** es elevado==. El texto hebreo lo nombra de las dos maneras, a veces a pocos versículos de distancia: trece veces *Yōřām*, trece veces *Yəhōřām*. ==Es un solo nombre==, y un solo hombre.
+(*Yōřām* / יוֹרָם) — la forma breve de [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). Al principio, *Yəhō-*, la forma que toma **YHWH** al comienzo de los nombres; luego *řūm* (רוּם), ==ser elevado==: ==**YHWH** es elevado==. El texto hebreo lo nombra de las dos maneras, a veces a pocos versículos de distancia: trece veces *Yōřām*, trece veces [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]. ==Es un solo nombre==, y un solo hombre.
 
 ## Dos reyes al mismo tiempo
 
-Es rey de [[Yisřāʾél]], en [[Shomron|Shoməřōn]]: hijo de [[ʾAḥʾāv]], hermano de [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], a quien sucede porque este no tiene hijos (*2 Reyes* 1:17). Reina doce años. Y ==durante ese tiempo, otro Yōřām reina en Yəřūshālayim==: [[Yoram-fils-de-Yehoshafat|Yōřām]], rey de [[Yehudah|Yəhūdāh]], casado con una hija de la casa de ʾAḥʾāv. El texto los nombra ==en el mismo versículo==: en el quinto año de Yōřām hijo de ʾAḥʾāv, rey de Yisřāʾél, Yəhōřām hijo de Yəhōshāfāt llega a ser rey de Yəhūdāh (*2 Reyes* 8:16). El lector solo tiene a los padres para distinguirlos.
+Es rey de [[Yisřāʾél]], en [[Shomron|Shoməřōn]]: hijo de [[ʾAḥʾāv]], hermano de [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], a quien sucede porque este no tiene hijos (*2 Reyes* 1:17). Reina doce años. Y ==durante ese tiempo, otro [[Yoram-fils-de-Yehoshafat|Yōřām]] reina en [[Yerushalayim|Yəřūshālayim]]==: [[Yoram-fils-de-Yehoshafat|Yōřām]], rey de [[Yehudah|Yəhūdāh]], casado con una hija de la casa de [[ʾAḥʾav|ʾAḥʾāv]]. El texto los nombra ==en el mismo versículo==: en el quinto año de Yōřām hijo de [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|Yisřāʾél]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] hijo de [[Yehoshafat|Yəhōshāfāt]] llega a ser rey de [[Yehudah|Yəhūdāh]] (*2 Reyes* 8:16). El lector solo tiene a los padres para distinguirlos.
 
 ## El rey de Shoməřōn
 
 Hace el **řaʿ**, «*pero no como su padre y su madre*»: quita la estela de [[Baʿal]] que su padre había levantado (*2 Reyes* 3:2). Y sin embargo sigue ==pegado a los yerros de [[Yarovʿam|Yāřovʿām]]==: la palabra es *ḥattoʾth*, de la familia de **ḥātāʾ**, y el verbo es **dāvaq** (3:3).
 
-Marcha con [[Yehoshafat|Yəhōshāfāt]] contra [[Mōʾāv]]. En el desierto falta el agua, y van a buscar a [[ʾĔlīshāʿ]]. El **nāvīʾ** le dice: «*¿qué hay entre tú y yo? ve a los **nəvīʾīm** de tu padre y a los de tu madre*» — y añade que, ==si no fuera por el rostro de Yəhōshāfāt==, ni siquiera lo miraría (*2 Reyes* 3:13-14).
+Marcha con [[Yehoshafat|Yəhōshāfāt]] contra [[Mōʾāv]]. En el desierto falta el agua, y van a buscar a [[ʾĔlīshāʿ]]. El **nāvīʾ** le dice: «*¿qué hay entre tú y yo? ve a los **nəvīʾīm** de tu padre y a los de tu madre*» — y añade que, ==si no fuera por el rostro de [[Yehoshafat|Yəhōshāfāt]]==, ni siquiera lo miraría (*2 Reyes* 3:13-14).
 
 ## ¿Es el shālōm?
 
-Herido por los arameos, vuelve a curarse a Yizřəʿèʾl, y su sobrino [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], rey de Yəhūdāh, baja a verlo. Es ahí donde llega [[Yéhūʾ]]. Él hace enganchar el carro, sale a su encuentro, y lo halla ==en el campo de [[Navot|Nāvōth]]==. Le hace la pregunta que se hace a quien vuelve: «*¿es el* **shālōm**, *Yéhūʾ?*» Y Yéhūʾ responde: «*¿qué* **shālōm**, *mientras duren las prostituciones de [[ʾĪzèvèl]] tu madre, y sus sortilegios sin número?*» (*2 Reyes* 9:22).
+Herido por los arameos, vuelve a curarse a [[Yizreʿeʾl|Yizřəʿèʾl]], y su sobrino [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]], rey de [[Yehudah|Yəhūdāh]], baja a verlo. Es ahí donde llega [[Yéhūʾ]]. Él hace enganchar el carro, sale a su encuentro, y lo halla ==en el campo de [[Navot|Nāvōth]]==. Le hace la pregunta que se hace a quien vuelve: «*¿es el* **shālōm**, [[Yehuʾ|Yéhūʾ]]*?*» Y [[Yehuʾ|Yéhūʾ]] responde: «*¿qué* **shālōm**, *mientras duren las prostituciones de [[ʾĪzèvèl]] tu madre, y sus sortilegios sin número?*» (*2 Reyes* 9:22).
 
-Da la vuelta gritándole a ʾĂḥazyāh: *¡traición!* La flecha de Yéhūʾ lo alcanza entre los brazos y sale ==por su **lév**== (9:24). Y Yéhūʾ hace echar su cuerpo en el campo de Nāvōth, ==según el **dāvāř** de **YHWH**==: la sangre de Nāvōth y de sus hijos se le devuelve en esa misma parcela (9:25-26). El verbo de ese «devolver» es *shillém*, ==de la raíz de **shālōm**==. Preguntaba si todo estaba entero; le saldan la cuenta de su casa.
+Da la vuelta gritándole a [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]]: *¡traición!* La flecha de [[Yehuʾ|Yéhūʾ]] lo alcanza entre los brazos y sale ==por su **lév**== (9:24). Y [[Yehuʾ|Yéhūʾ]] hace echar su cuerpo en el campo de [[Navot|Nāvōth]], ==según el **dāvāř** de **YHWH**==: la sangre de [[Navot|Nāvōth]] y de sus hijos se le devuelve en esa misma parcela (9:25-26). El verbo de ese «devolver» es *shillém*, ==de la raíz de **shālōm**==. Preguntaba si todo estaba entero; le saldan la cuenta de su casa.
 
 ## Una piedra que quizá lo nombra
 
-En Dān se encontraron en 1993 y 1994 los trozos de una estela en arameo. Un rey se jacta en ella de haber matado a un rey de Yisřāʾél, «*…řam, hijo de…*», y a un rey de la casa de [[Dāwid]]. El principio del primer nombre y el del padre se han perdido. Muchos completan: «*Yəhōřām, hijo de ʾAḥʾāv*». Si es así, la estela dice otra cosa que *2 Reyes*: en ella, la victoria es del rey de ʾĂřām; en el libro, es la mano de Yéhūʾ.
+En [[Dan|Dān]] se encontraron en 1993 y 1994 los trozos de una estela en arameo. Un rey se jacta en ella de haber matado a un rey de [[Yisraʾel|Yisřāʾél]], «*…řam, hijo de…*», y a un rey de la casa de [[Dāwid]]. El principio del primer nombre y el del padre se han perdido. Muchos completan: «[[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, hijo de [[ʾAḥʾav|ʾAḥʾāv]]*». Si es así, la estela dice otra cosa que *2 Reyes*: en la estela, quien lo mató es el rey de [[ʾAram|ʾĂřām]]; en *2 Reyes*, es [[Yehuʾ|Yéhūʾ]].
 
 ## Ver también
 
 Su casa: [[ʾAḥʾāv]], su padre; [[ʾĪzèvèl]], su madre; [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], su hermano. El que lo derriba: [[Yéhūʾ]]. El campo donde cae: [[Navot|Nāvōth]]. El **nāvīʾ** que no lo mira: [[ʾĔlīshāʿ]].
 
-El mismo **shém**, llevado por otro, y en los mismos años: [[Yoram-fils-de-Yehoshafat|Yōřām]], rey de Yəhūdāh.
+El mismo **shém**, llevado por otro, y en los mismos años: [[Yoram-fils-de-Yehoshafat|Yōřām]], rey de [[Yehudah|Yəhūdāh]].
 
-Lo llevan otros, a quienes el corpus nombra sin hacerlos aparecer: un hijo de Toʿī, rey de Ḥămāth (*2 Samuel* 8:10, a quien *1 Crónicas* 18:10 llama Hădōřām), un hombre de Léwī (*1 Crónicas* 26:25), un **kohén** (*2 Crónicas* 17:8).
+Lo llevan otros, a quienes el corpus nombra sin hacerlos aparecer: un hijo de [[Toʿi|Toʿī]], rey de [[Ḥamat|Ḥămāth]] (*2 Samuel* 8:10, a quien *1 Crónicas* 18:10 llama [[Yoram-fils-de-Toʿi|Hădōřām]]), un hombre de [[Lewi|Léwī]] (*1 Crónicas* 26:25), un **kohén** (*2 Crónicas* 17:8).
 
 ## El mismo nombre
 

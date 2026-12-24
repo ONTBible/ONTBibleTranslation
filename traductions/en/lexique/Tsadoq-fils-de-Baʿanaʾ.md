@@ -7,15 +7,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Tsādōq* / צָדוֹק) means “just”, one who is upright.
 
 ## The neighbor of the people of Təqōaʿ
 
-Tsādōq repairs a section of the wall, next after [[Meshullam-fils-de-Berekhyah|Məshullām]] (*Nehemiah* 3:4). On his other side are the people of Təqōaʿ, a small town. Their leaders refused to bend their necks and work (*Nehemiah* 3:5). Tsādōq did his part.
+Tsādōq repairs a section of the wall, next after [[Meshullam-fils-de-Berekhyah|Məshullām]] (*Nehemiah* 3:4). On his other side are the people of [[Teqoaʿ|Təqōaʿ]], a small town. Their leaders refused to bend their necks and work (*Nehemiah* 3:5). Tsādōq did his part.
 
-Later, a [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] signs the people's pledge, right after a Məshézavʾél (*Nehemiah* 10:22 (10:21)). That is also the name of Məshullām's grandfather. Is it the same family of neighbors? We cannot know.
+Later, a [[Tsadoq-chef-du-peuple-sous-Neḥemyah|Tsādōq]] signs the people's pledge, right after a [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] (*Nehemiah* 10:22 (10:21)). That is also the name of [[Meshullam-fils-de-Berekhyah|Məshullām]]'s grandfather. Is it the same family of neighbors? We cannot know.
 
 ## See also
 

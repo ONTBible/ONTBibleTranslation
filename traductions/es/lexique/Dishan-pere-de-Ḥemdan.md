@@ -7,21 +7,21 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Dīshān* / דִּישָׁן). Así lo escribe *Génesis* 36:26. En todos los demás lugares, su nombre es Dīshōn. Esa palabra designa también a un animal, una especie de antílope (*Deuteronomio* 14:5).
+(*Dīshān* / דִּישָׁן). Así lo escribe *Génesis* 36:26. En todos los demás lugares, su nombre es [[Dishon|Dīshōn]]. Esa palabra designa también a un animal, una especie de antílope (*Deuteronomio* 14:5).
 
 ## El quinto hijo de Séʿīř
 
-Es uno de los siete hijos de [[Seʿir|Séʿīř]] el Ḥořī, y *ʾallūf*, jefe de clan (*Génesis* 36:21 y 36:30). Los Ḥořī son los habitantes de la montaña de Séʿīř antes de ʿÉsāw.
+Es uno de los siete hijos de [[Seʿir|Séʿīř]] el [[Ḥorim|Ḥořī]], y *ʾallūf*, jefe de clan (*Génesis* 36:21 y 36:30). Los [[Ḥorim|Ḥořī]] son los habitantes de la montaña de [[Seʿir|Séʿīř]] antes de [[ʿEsaw|ʿÉsāw]].
 
 Su hermano menor se llama [[Dishan-pere-de-ʿUts|Dīshān]]. Los dos nombres se parecen tanto que las listas a veces los intercambian.
 
 ## ¿Cuál tuvo esos cuatro hijos?
 
-*Génesis* 36:26 le da cuatro hijos: [[Ḥemdan|Ḥèmdān]], ʾÈshbān, Yithřān y Kəřān.
+*Génesis* 36:26 le da cuatro hijos: [[Ḥemdan|Ḥèmdān]], [[ʾEshban|ʾÈshbān]], [[Yitran-fils-de-Dishan|Yithřān]] y [[Keran|Kəřān]].
 
-Pero hay todavía otro [[Dishon|Dīshōn]], su sobrino nieto, hijo de [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. El versículo justo anterior acaba de nombrarlo. En *1 Crónicas* 1:41, las dos frases van seguidas: «*Hijos de ʿĂnāh: Dīshōn. Hijos de Dīshōn: Ḥamřān…*». Se podría entender, pues, que esos cuatro muchachos son los hijos del sobrino nieto.
+Pero hay todavía otro [[Dishon|Dīshōn]], su sobrino nieto, hijo de [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]. El versículo justo anterior acaba de nombrarlo. En *1 Crónicas* 1:41, las dos frases van seguidas: «*Hijos de [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]: [[Dishon|Dīshōn]]. Hijos de [[Dishon|Dīshōn]]: [[Ḥemdan|Ḥamřān]]…*». Se podría entender, pues, que esos cuatro muchachos son los hijos del sobrino nieto.
 
 Como la lista sigue el orden de los siete hermanos, de ordinario se atribuyen al quinto. El texto no lo precisa.
 

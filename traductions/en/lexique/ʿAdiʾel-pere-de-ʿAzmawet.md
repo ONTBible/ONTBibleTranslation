@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdīʾél* / עֲדִיאֵל) means “**ʾÉl** is an ornament”, a beautiful jewel that one wears. **ʾÉl** is the name of God in the singular.
 
 ## The father of the treasurer
 
-His son [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] keeps the treasures of the **mèlèkh** Dāwid (*1 Chronicles* 27:25). ʿĂdīʾél is named only to say whose son this treasurer is. We do not know what tribe he was from. The list where he appears is that of the men who take care of the property of Dāwid: the gold, the fields, the vineyards, the olive trees, the animals.
+His son [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] keeps the treasures of the **mèlèkh** [[Dawid|Dāwid]] (*1 Chronicles* 27:25). ʿĂdīʾél is named only to say whose son this treasurer is. We do not know what tribe he was from. The list where he appears is that of the men who take care of the property of [[Dawid|Dāwid]]: the gold, the fields, the vineyards, the olive trees, the animals.
 
 ## See also
 

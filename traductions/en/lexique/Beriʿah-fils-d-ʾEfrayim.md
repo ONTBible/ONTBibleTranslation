@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bəřīʿāh* / בְּרִיעָה). The text explains the name by a play on sounds: *Bəřīʿāh* resembles *bəřāʿāh*, “in misfortune”.
 
 ## The child after the mourning
 
-[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] has just lost sons, killed by the men of Gath. He mourns them for a long time. His brothers come to comfort him.
+[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] has just lost sons, killed by the men of [[Gat|Gath]]. He mourns them for a long time. His brothers come to comfort him.
 
 Then he goes to his **ʾishshāh**. She conceives and gives birth to a son. His father calls him Bəřīʿāh, “*because misfortune was in his house*” (*1 Chronicles* 7:23). ==The child who is born carries his father's sorrow in his name.==
 

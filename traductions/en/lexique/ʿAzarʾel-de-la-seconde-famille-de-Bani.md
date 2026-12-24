@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) means “**ʾÉl** has helped”. **ʾÉl** means God.
 
 ## Three names that speak of God
 
-ʿĂzařʾél, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]], [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]: each of the three names in this verse contains the name of God, **ʾÉl** or **YHWH** (*Ezra* 10:41). ʿĂzařʾél is the twenty-second man of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] to have taken a foreign wife. A musician of the same [[ʿAzarʾel-musicien-à-la-fête-du-mur|name]] later walks behind ʿÈzřāʾ, on the day when the finished wall is celebrated (*Nehemiah* 12:36). Nothing connects them.
+ʿĂzařʾél, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]], [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]: each of the three names in this verse contains the name of God, **ʾÉl** or **YHWH** (*Ezra* 10:41). ʿĂzařʾél is the twenty-second man of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] to have taken a foreign wife. A musician of the same [[ʿAzarʾel-musicien-à-la-fête-du-mur|name]] later walks behind [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], on the day when the finished wall is celebrated (*Nehemiah* 12:36). Nothing connects them.
 
 ## The same name
 

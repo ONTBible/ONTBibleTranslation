@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾAsřīʾél* / אַשְׂרִיאֵל). No se sabe qué significa este nombre. Termina en **ʾÉl**, Dios.
 
@@ -15,7 +15,7 @@
 
 Aquí, ʾAsřīʾél es un hijo de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Su madre es una [[ha-ʾArammiyyah-mere-de-Makhir|mujer de ʾĂřām]], concubina de su padre (*1 Crónicas* 7:14).
 
-El libro de los *Números* coloca a un [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]] dos generaciones más abajo: es hijo de Gilʿād, hijo de Mākhīř, hijo de Mənashshèh (*Números* 26:29-31). Se trata quizá de la misma familia, que dos listas han colocado de modo distinto. Nada permite elegir.
+El libro de los *Números* coloca a un [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]] dos generaciones más abajo: es hijo de [[Gilʿad-fils-de-Makhir|Gilʿād]], hijo de [[Makhir-fils-de-Menashsheh|Mākhīř]], hijo de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Números* 26:29-31). Se trata quizá de la misma familia, que dos listas han colocado de modo distinto. Nada permite elegir.
 
 ## Ver también
 

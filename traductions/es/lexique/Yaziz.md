@@ -4,13 +4,13 @@
 
 *ya-ZIZ* — el acento va en *ZIZ*.
 
-## El shém
+## El **Shém**
 
 (*Yāzīz* / יָזִיז): no se sabe qué significa este nombre.
 
 ## El Hagřī y las ovejas
 
-Las ovejas y las cabras de Dāwid las guarda Yāzīz, un [[Hagri|Hagřī]] (*1 Crónicas* 27:31). Los Hagřīm son un pueblo de ganaderos, al oriente de Gilʿād. En tiempos de Shāʾūl, la tribu de Řəʾūvén les había hecho la guerra (*1 Crónicas* 5:10). Yāzīz trabaja, sin embargo, para el rey de Yisřāʾél, en un puesto de confianza. Es el último de la lista. El texto concluye: «*todos estos eran los **sāřīm** de los bienes del **mèlèkh** Dāwid*», sus encargados.
+Las ovejas y las cabras de [[Dawid|Dāwid]] las guarda Yāzīz, un [[Hagri|Hagřī]] (*1 Crónicas* 27:31). Los [[Hagri|Hagřīm]] son un pueblo de ganaderos, al oriente de [[Gilʿad|Gilʿād]]. En tiempos de [[Shaʾul-fils-de-Qish|Shāʾūl]], la tribu de [[Reʾuven|Řəʾūvén]] les había hecho la guerra (*1 Crónicas* 5:10). Yāzīz trabaja, sin embargo, para el rey de [[Yisraʾel|Yisřāʾél]], en un puesto de confianza. Es el último de la lista. El texto concluye: «*todos estos eran los **sāřīm** de los bienes del **mèlèkh** [[Dawid|Dāwid]]*», sus encargados.
 
 ## Cómo lo sabemos
 

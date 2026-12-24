@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʿAvdī* / עַבְדִּי) means “servant of Yāh”. Yāh is a short form of **YHWH**.
 
 ## A family of Məřāřī
 
-His son [[Qish-fils-de-ʿAvdi|Qīsh]] is a man of Léwī, a man attached to the service of the Temple, from the branch of Məřāřī. He helps to clean the house of **YHWH** (*2 Chronicles* 29:12). In an older list of the same branch, we already find an [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], whose son is called Qīshī (*1 Chronicles* 6:29 (6:44)). Perhaps the same names came back from generation to generation.
+His son [[Qish-fils-de-ʿAvdi|Qīsh]] is a man of [[Lewi|Léwī]], a man attached to the service of the Temple, from the branch of [[Merari|Məřāřī]]. He helps to clean the house of **YHWH** (*2 Chronicles* 29:12). In an older list of the same branch, we already find an [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], whose son is called [[Qishi|Qīshī]] (*1 Chronicles* 6:29 (6:44)). Perhaps the same names came back from generation to generation.
 
 ## See also
 

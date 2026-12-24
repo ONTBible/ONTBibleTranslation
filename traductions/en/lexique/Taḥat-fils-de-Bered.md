@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Taḥath* / תַּחַת). The same word means “under”, or “in the place of”. We do not know what it meant as a name.
 
 ## The first of the two
 
-Two men named Taḥath follow each other in the family of ʾÈfřayim, in the same verse (*1 Chronicles* 7:20). This one is the older, son of [[Bered|Bèřèd]]. The other is his [[Taḥat-fils-d-ʾElʿadah|grandson]].
+Two men named Taḥath follow each other in the family of [[ʾEfrayim|ʾÈfřayim]], in the same verse (*1 Chronicles* 7:20). This one is the older, son of [[Bered|Bèřèd]]. The other is his [[Taḥat-fils-d-ʾElʿadah|grandson]].
 
-After the coming out of Mitsřayim, the people camp in a place in the desert that is also called Taḥath (*Numbers* 33:26). Nothing connects it to this man.
+After the coming out of [[Mitsrayim|Mitsřayim]], the people camp in a place in the desert that is also called [[Taḥat-etape-du-desert|Taḥath]] (*Numbers* 33:26). Nothing connects it to this man.
 
 ## See also
 

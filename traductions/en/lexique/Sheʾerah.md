@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shèʾĕřāh* / שֶׁאֱרָה). The same word refers to a kinswoman, a woman of the same blood.
 
 ## A woman who builds towns
 
-The book has just spoken of Bəřīʿāh. It goes on: “*and his daughter, Shèʾĕřāh*” (*1 Chronicles* 7:24). She is the daughter of [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], or else of ʾÈfřayim; the sentence allows both.
+The book has just spoken of [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]. It goes on: “*and his daughter, Shèʾĕřāh*” (*1 Chronicles* 7:24). She is the daughter of [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], or else of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]; the sentence allows both.
 
-==She builds three towns==: lower Béth Ḥōřōn, upper Béth Ḥōřōn, and ʾUzzén Shèʾĕřāh, which bears her name. The two Béth Ḥōřōns hold a steep road, between the mountain and the plain. Armies will often pass there. Much later, Shəlomoh surrounds them with walls, with gates and bolts (*2 Chronicles* 8:5).
+==She builds three towns==: lower [[Bet-Ḥoron|Béth Ḥōřōn]], upper [[Bet-Ḥoron|Béth Ḥōřōn]], and [[ʾUzzen-Sheʾerah|ʾUzzén Shèʾĕřāh]], which bears her name. The two Béth Ḥōřōns hold a steep road, between the mountain and the plain. Armies will often pass there. Much later, [[Shelomoh|Shəlomoh]] surrounds them with walls, with gates and bolts (*2 Chronicles* 8:5).
 
 ## See also
 

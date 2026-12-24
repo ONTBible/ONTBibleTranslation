@@ -7,13 +7,13 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yimnāʿ* / יִמְנָע). El nombre significa «él retendrá»: impedirá, guardará atrás.
 
 ## Casi el nombre del hijo de ʾĀshéř
 
-Yimnāʿ es el segundo hijo de [[Ḥotam-fils-de-Ḥever|Ḥōthām]] (*1 Crónicas* 7:35). Su tribu es la de ʾĀshéř. Ahora bien, el primer hijo de ʾĀshéř se llamaba Yimnāh (*1 Crónicas* 7:30). Salvo por una letra, es el mismo nombre. La última letra cambia el sentido, y son en efecto dos hombres: los separan varias generaciones.
+Yimnāʿ es el segundo hijo de [[Ḥotam-fils-de-Ḥever|Ḥōthām]] (*1 Crónicas* 7:35). Su tribu es la de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Ahora bien, el primer hijo de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] se llamaba [[Yimnah-fils-d-ʾAsher|Yimnāh]] (*1 Crónicas* 7:30). Salvo por una letra, es el mismo nombre. La última letra cambia el sentido, y son en efecto dos hombres: los separan varias generaciones.
 
 ## Ver también
 

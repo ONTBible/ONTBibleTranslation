@@ -7,15 +7,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Balʾădān* / בַּלְאֲדָן). The name comes from the language of Bāvèl: “he has given a son”. The one who gives would be a god, whom the name does not say.
+(*Balʾădān* / בַּלְאֲדָן). The name comes from the language of [[Bavel|Bāvèl]]: “he has given a son”. The one who gives would be a god, whom the name does not say.
 
 ## The father of the man with the gifts
 
-Balʾădān is named only to introduce his son, [[Merodakh-Balʾadan|Məřodakh Balʾădān]], the **mèlèkh** of Bāvèl. The father's name is found whole in the son's.
+Balʾădān is named only to introduce his son, [[Merodakh-Balʾadan|Məřodakh Balʾădān]], the **mèlèkh** of [[Bavel|Bāvèl]]. The father's name is found whole in the son's.
 
-This son learns that [[Ḥizqiyyahu|Ḥizqiyyāhū]] has been ill. He sends him “*letters and a present*” (*2 Kings* 20:12). Ḥizqiyyāhū, pleased, shows all his treasures to the visitors. Was Balʾădān also a **mèlèkh**? The text does not say.
+This son learns that [[Ḥizqiyyahu|Ḥizqiyyāhū]] has been ill. He sends him “*letters and a present*” (*2 Kings* 20:12). [[Ḥizqiyyahu|Ḥizqiyyāhū]], pleased, shows all his treasures to the visitors. Was Balʾădān also a **mèlèkh**? The text does not say.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yōyāřīv* / יוֹיָרִיב) significa «**YHWH** pleitea»: toma la defensa de alguien, como en un proceso. *Yō* es una forma corta de **YHWH**.
 
 ## Dos Yōyāřīv, dos tribus
 
-Este Yōyāřīv es de la tribu de Yəhūdāh. Su descendiente [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] es uno de los jefes que viven en Yəřūshālayim (*Nehemías* 11:5). Cinco versículos más adelante, el mismo nombre vuelve entre los **kohănīm**, los que sirven en el santuario (*Nehemías* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Ese]] está al frente de una familia conocida. De este solo se sabe el nombre de su padre y el de su hijo.
+Este Yōyāřīv es de la tribu de [[Yehudah|Yəhūdāh]]. Su descendiente [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]] es uno de los jefes que viven en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 11:5). Cinco versículos más adelante, el mismo nombre vuelve entre los **kohănīm**, los que sirven en el santuario (*Nehemías* 11:10). [[Yoyariv-chef-de-famille-de-kohanim|Ese]] está al frente de una familia conocida. De este solo se sabe el nombre de su padre y el de su hijo.
 
 ## Ver también
 

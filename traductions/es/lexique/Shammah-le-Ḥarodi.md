@@ -8,17 +8,17 @@
 - *h*: al final de la palabra, no se oye.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammāh* / שַׁמָּה). No se sabe con certeza qué significa este nombre.
 
 ## Uno de los Treinta
 
-Shammāh sirve en la tropa de élite de Dāwid. Lo llaman «*el Ḥăřodī*», por su lugar de origen, igual que a [[ʾEliqaʾ|ʾĔlīqāʾ]], nombrado con él (*2 Samuel* 23:25).
+Shammāh sirve en la tropa de élite de [[Dawid|Dāwid]]. Lo llaman «*el [[Ḥarod|Ḥăřodī]]*», por su lugar de origen, igual que a [[ʾEliqaʾ|ʾĔlīqāʾ]], nombrado con él (*2 Samuel* 23:25).
 
-La otra lista escribe *Shammōth ha-Hăřōřī* (*1 Crónicas* 11:27). Los dos apodos se diferencian en una o dos letras. Es probablemente el mismo hombre.
+La otra lista escribe *Shammōth ha-[[Ḥarod|Hăřōřī]]* (*1 Crónicas* 11:27). Los dos apodos se diferencian en una o dos letras. Es probablemente el mismo hombre.
 
-Un tal Shamhūth manda la tropa del quinto mes (*1 Crónicas* 27:8). A veces se ha pensado también en él, pero su apodo es diferente.
+Un tal [[Shamhut|Shamhūth]] manda la tropa del quinto mes (*1 Crónicas* 27:8). A veces se ha pensado también en él, pero su apodo es diferente.
 
 ## El mismo nombre
 

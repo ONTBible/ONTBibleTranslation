@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shèvaʿ* / שֶׁבַע). In Hebrew, *shèvaʿ* means “seven”.
 
 ## One brother out of seven
 
-ʾĂvīḥayil, of the tribe of Gād, has seven sons. One of them is in fact called “Seven” (*1 Chronicles* 5:13). Yet he is not the seventh: in the list, he comes third, after [[Meshullam-fils-d-ʾAviḥayil|Məshullām]].
+[[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], has seven sons. One of them is in fact called “Seven” (*1 Chronicles* 5:13). Yet he is not the seventh: in the list, he comes third, after [[Meshullam-fils-d-ʾAviḥayil|Məshullām]].
 
-Another [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] is remembered in the stories. That one blows the horn and raises part of the people against Dāwid (*2 Samuel* 20:1). The one from Gād has left only his name.
+Another [[Shevaʿ-fils-de-Bikhri|Shèvaʿ]] is remembered in the stories. That one blows the horn and raises part of the people against [[Dawid|Dāwid]] (*2 Samuel* 20:1). The one from [[Gad-fils-de-Yaʿaqov|Gād]] has left only his name.
 
 ## See also
 

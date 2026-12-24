@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿAmřām* / עַמְרָם). No se sabe con certeza qué significa este nombre. Quizá se reconocen en él *ʿam*, el pueblo, y *řām*, elevado.
 
 ## Como el padre de Moshèh
 
-Solo otro hombre lleva este nombre en la Biblia: [[ʿAmram-fils-de-Qehat|ʿAmřām]], el padre de ʾAhăřon y de Moshèh (*Éxodo* 6:20). Los separan siglos. Este volvió de Bāvèl, o sus padres antes que él. Tomó mujer de otro pueblo, y se lo encuentra en el segundo lugar en la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:34).
+Solo otro hombre lleva este nombre en la Biblia: [[ʿAmram-fils-de-Qehat|ʿAmřām]], el padre de [[ʾAharon|ʾAhăřon]] y de [[Mosheh|Moshèh]] (*Éxodo* 6:20). Los separan siglos. Este volvió de [[Bavel|Bāvèl]], o sus padres antes que él. Tomó mujer de otro pueblo, y se lo encuentra en el segundo lugar en la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Esdras* 10:34).
 
 ## El mismo nombre
 

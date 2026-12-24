@@ -7,7 +7,7 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Nègèv* / נֶגֶב) — ==la tierra seca==. En arameo y en el hebreo más tardío, la misma raíz significa «secar», «enjugar».
 
@@ -17,7 +17,7 @@ Es primero el nombre de un país, la parte baja de la tierra de [[Kenaʿan|Kəna
 
 [[ʾAvřāhām]] llega por lo alto del país y baja, «*de campamento en campamento, hacia el Nègèv*» (*Génesis* 12:9). El hambre lo empuja más abajo todavía, hasta [[Mitsřayim]]. Luego vuelve a subir por el mismo camino: el Nègèv, y de allí [[Bet-ʾEl|Béth-ʾÉl]], donde su tienda estaba al comienzo (13:1-3).
 
-Pero vuelve allí, y se instala entre [[Qādésh]] y Shūř (20:1). Su hijo [[Yitsḥāq]] también habita allí, y es allí donde [[Yitsḥāq]] verá llegar a Rivqāh (24:62). ==La tierra seca no es una tierra vacía.==
+Pero vuelve allí, y se instala entre [[Qādésh]] y [[Shur|Shūř]] (20:1). Su hijo [[Yitsḥāq]] también habita allí, y es allí donde [[Yitsḥāq]] verá llegar a [[Rivqah|Řivqāh]] (24:62). ==La tierra seca no es una tierra vacía.==
 
 ## El agua en la tierra seca
 

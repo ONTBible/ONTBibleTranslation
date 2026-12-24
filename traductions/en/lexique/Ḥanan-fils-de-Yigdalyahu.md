@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
 
 ## The room of his sons
 
-The house of **YHWH** was surrounded by rooms. One of them was called “*the room of the sons of Ḥānān*” (*Jeremiah* 35:4). It is there that [[Yirmeyahu|Yiřməyāhū]] has the Řékhāvīm sit down and offers them wine, which they refuse.
+The house of **YHWH** was surrounded by rooms. One of them was called “*the room of the sons of Ḥānān*” (*Jeremiah* 35:4). It is there that [[Yirmeyahu|Yiřməyāhū]] has the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] sit down and offers them wine, which they refuse.
 
 “Sons” can refer to his children, or to students gathered around him. In any case, a man had to be respected to have a room in that place, right next to that of the **sāřīm**, the high officials of the kingdom.
 

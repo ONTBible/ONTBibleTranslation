@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Shovāy* / שֹׁבָי): no se sabe qué significa este nombre.
 
 ## El último de los porteros
 
-La familia de Shovāy cierra la corta lista de los porteros que volvieron de Bāvèl. Viene después de la de [[Ḥatitaʾ|Ḥătītāʾ]]. Justo después de su nombre, el libro da el total de las seis familias: 139 hombres (*Esdras* 2:42), o 138 (*Nehemías* 7:45). No se sabe, pues, cuántos eran en la de Shovāy. Una vez llegados, los porteros se instalan en sus ciudades, como los demás (*Esdras* 2:70).
+La familia de Shovāy cierra la corta lista de los porteros que volvieron de [[Bavel|Bāvèl]]. Viene después de la de [[Ḥatitaʾ|Ḥătītāʾ]]. Justo después de su nombre, el libro da el total de las seis familias: 139 hombres (*Esdras* 2:42), o 138 (*Nehemías* 7:45). No se sabe, pues, cuántos eran en la de Shovāy. Una vez llegados, los porteros se instalan en sus ciudades, como los demás (*Esdras* 2:70).
 
 ## Cómo lo sabemos
 

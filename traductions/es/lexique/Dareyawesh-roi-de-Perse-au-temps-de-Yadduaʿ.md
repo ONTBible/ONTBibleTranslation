@@ -9,13 +9,13 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Dāřəyāwèsh* / דָּרְיָוֶשׁ) es un nombre persa. El hebreo no da su sentido.
 
 ## Un rey para fechar registros
 
-Se escriben los nombres de los jefes de familia, entre los Ləwiyyim y entre los **kohănīm**. El libro dice hasta cuándo: los Ləwiyyim hasta el gran **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], los **kohănīm** hasta el «*reinado de Dāřəyāwèsh el Persa*» (*Nehemías* 12:22).
+Se escriben los nombres de los jefes de familia, entre los [[Lewi|Ləwiyyim]] y entre los **kohănīm**. El libro dice hasta cuándo: los [[Lewi|Ləwiyyim]] hasta el gran **kohén** [[Yadduaʿ-dernier-de-la-lignee-de-Yeshuaʿ|Yaddūaʿ]], los **kohănīm** hasta el «*reinado de Dāřəyāwèsh el Persa*» (*Nehemías* 12:22).
 
 ¿Cuál? Tres reyes de Persia llevaron este nombre. El [[Dareyawesh-melekh-de-Paras|primero]] reinaba cuando se reconstruyó la casa de Dios. Este es más reciente: es el segundo o el tercero. El texto no permite elegir.
 

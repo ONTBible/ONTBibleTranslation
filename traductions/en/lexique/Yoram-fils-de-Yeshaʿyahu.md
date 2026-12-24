@@ -7,17 +7,17 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yořām* / יֹרָם) means “**YHWH** is exalted”.
 
 ## A descendant of Moshèh
 
-Moshèh had two sons. From the second, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], comes a line of five names: Řəḥavyāhū, Yəshaʿyāhū, Yořām, Zikhřī, Shəlomōth (*1 Chronicles* 26:25). Yořām is in the middle. His father Yəshaʿyāhū is probably the man whom another chapter calls [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Chronicles* 24:21). The book goes up this line to introduce the last one, Shəlomōth, grandson of Yořām. It is he who keeps the treasures of **YHWH** in the time of Dāwid.
+[[Mosheh|Moshèh]] had two sons. From the second, [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]], comes a line of five names: [[Reḥavyah|Řəḥavyāhū]], Yəshaʿyāhū, Yořām, [[Zikhri-fils-de-Yoram|Zikhřī]], [[Shelomot-fils-de-Zikhri|Shəlomōth]] (*1 Chronicles* 26:25). Yořām is in the middle. His father Yəshaʿyāhū may be the man whom another chapter calls [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]] (*1 Chronicles* 24:21). The book goes up this line to introduce the last one, [[Shelomot-fils-de-Zikhri|Shəlomōth]], grandson of Yořām. It is he who keeps the treasures of **YHWH** in the time of [[Dawid|Dāwid]].
 
 ## See also
 
-House: [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]], the father.
+His house: [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh]], perhaps his father.
 
 Son: [[Zikhri-fils-de-Yoram|Zikhřī]].
 

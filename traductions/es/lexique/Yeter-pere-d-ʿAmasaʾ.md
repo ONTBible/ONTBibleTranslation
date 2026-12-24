@@ -7,19 +7,19 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yèthèř* / יֶתֶר). El nombre significa «abundancia». Una vez está escrito *Yithřāʾ*.
 
 ## Entrado en la familia de Dāwid
 
-Yèthèř tuvo un hijo de [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]], la hermana de [[Dawid|Dāwid]]: [[ʿAmasaʾ|ʿĂmāsāʾ]] (*1 Crónicas* 2:17). ¿De dónde venía? Un libro lo llama Yishməʿéʾlī, de la descendencia de [[Yishmaʿeʾl|Yishmāʿéʾl]]. El otro lo llama Yisřəʾélī, hombre de Yisřāʾél (*2 Samuel* 17:25). La primera respuesta parece más probable, porque no había razón para precisar la segunda.
+Yèthèř tuvo un hijo de [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]], la hermana de [[Dawid|Dāwid]]: [[ʿAmasaʾ|ʿĂmāsāʾ]] (*1 Crónicas* 2:17). ¿De dónde venía? Un libro lo llama [[Yishmaʿeʾl|Yishməʿéʾlī]], de la descendencia de [[Yishmaʿeʾl|Yishmāʿéʾl]]. El otro lo llama [[Yisraʾel|Yisřəʾélī]], hombre de [[Yisraʾel|Yisřāʾél]] (*2 Samuel* 17:25). La primera respuesta parece más probable, porque no había razón para precisar la segunda.
 
 ## El padre de un hombre asesinado
 
-Su hijo llegó a ser comandante del ejército de ʾAvshālōm sublevado, y luego del de Dāwid. [[Yoʾav|Yōʾāv]], su primo, lo mató por sorpresa.
+Su hijo llegó a ser comandante del ejército de [[ʾAvshalom|ʾAvshālōm]] sublevado, y luego del de [[Dawid|Dāwid]]. [[Yoʾav|Yōʾāv]], su primo, lo mató por sorpresa.
 
-Dāwid no lo olvidó. Al morir, recordó lo que Yōʾāv le había hecho «*a ʿĂmāsāʾ, hijo de Yèthèř*» (*1 Reyes* 2:5). Shəlomoh dijo a su vez que aquel hombre valía más que su asesino (*1 Reyes* 2:32).
+[[Dawid|Dāwid]] no lo olvidó. Al morir, recordó lo que [[Yoʾav|Yōʾāv]] le había hecho «*a [[ʿAmasaʾ|ʿĂmāsāʾ]], hijo de Yèthèř*» (*1 Reyes* 2:5). [[Shelomoh|Shəlomoh]] dijo a su vez que aquel hombre valía más que su asesino (*1 Reyes* 2:32).
 
 ## Ver también
 

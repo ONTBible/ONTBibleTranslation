@@ -6,19 +6,19 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yōnāh* / יוֹנָה) — ==the dove==. The same word as the bird that [[Noaḥ]] sends out of the **tévāh** to see whether the waters have gone down (*Genesis* 8:8).
 
-His father is called *ʾĂmittay* (אֲמִתַּי), from *ʾĕmèth* (אֱמֶת) — ==firmness, what holds==, the family of **ʾĕmūnāh**. ==The dove, son of what holds.== The book never plays on these two names.
+His father is called [[ʾAmittay|ʾĂmittay]] (אֲמִתַּי), from *ʾĕmèth* (אֱמֶת) — ==firmness, what holds==, the family of **ʾĕmūnāh**. ==The dove, son of what holds.== The book never plays on these two names.
 
 The rest of the Bible, for its part, makes the dove ==the bird that flees and moans==: “*who will give me wings like the dove? I would fly away*” (*Psalms* 55:7 (55:6)); [[ʾÈfřayim]] is “*like a naive dove, without* **lév**” (*Hosea* 7:11). The comparison belongs to the reader. ==The text does not make it.==
 
 ## One sentence in the annals
 
-He first appears ==in a single sentence==, in the annals of a king. Yāřovʿām, son of Yōʾāsh, king of [[Yisřāʾél]], restores the border of the kingdom “*according to the word of* **YHWH**… *by the hand of his servant Yōnāh son of ʾĂmittay, the* **nāvīʾ**, *from Gath-ha-Ḥéfèř*” (*2 Kings* 14:25).
+He first appears ==in a single sentence==, in the annals of a king. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], son of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], king of [[Yisřāʾél]], restores the border of the kingdom “*according to the word of* **YHWH**… *by the hand of his servant Yōnāh son of [[ʾAmittay|ʾĂmittay]], the* **nāvīʾ**, *from [[Gat-ha-Ḥefer|Gath ha-Ḥéfèř]]*” (*2 Kings* 14:25).
 
-A **nāvīʾ** of the north, from a small town of Zəvūlun, in [[Gālīl]], thought to be a few kilometers from [[Natsrat|Nātsəřath]] (*Joshua* 19:13). ==A **nāvīʾ** whose word came true==, and for the good of his land.
+A **nāvīʾ** of the north, from a small town of [[Zevulun|Zəvūlun]], in [[Gālīl]], thought to be a few kilometers from [[Natsrat|Nātsəřath]] (*Joshua* 19:13). ==A **nāvīʾ** whose word came true==, and for the good of his land.
 
 ### The flight
 
@@ -38,7 +38,7 @@ The book ends with a question from **YHWH**, about a plant that grew in one nigh
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] refuses a sign to those who ask for one, ==except the sign of Yōnāh==: three days and three nights in the belly of the fish, three days and three nights in the heart of the earth (*Matthew* 12:39-41). And the people of [[Ninweh|Nīnəwéh]] will rise at the judgment against this generation, because they did **təshūvāh**.
 
-Another bearer, perhaps: [[Kéfāʾ]] is called *Shimʿōn bař Yōnāh* (*Matthew* 16:17). But ==the Greek editions differ== about his father in *John* 1:42, where one writes *son of Yōḥānān*, the other *son of Yōnāh*. The ONT does not decide.
+Another bearer, perhaps: [[Kéfāʾ]] is called [[Kefaʾ|Shimʿōn]] *bař Yōnāh* (*Matthew* 16:17). But ==the Greek editions differ== about his father in *John* 1:42, where one writes *son of [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*, the other *son of Yōnāh*. The ONT does not decide.
 
 ## The book that bears this name
 

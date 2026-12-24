@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
 ## El padre de Sallūʾ
 
-El hijo de Məshullām, [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], es el primer habitante de Yəřūshālayim citado por la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*Nehemías* 11:7). El libro de las *Crónicas* conoce también a un Sallūʾ hijo de [[Meshullam-fils-de-Hodawyah|Məshullām]], en el mismo lugar de una lista parecida (*1 Crónicas* 9:7). Pero el padre de aquel Məshullām es Hōdawyāh, y el del nuestro es [[Yoʿed|Yōʿéd]]. No se puede decir, pues, si es un solo hombre.
+El hijo de [[Meshullam-fils-de-Hodawyah|Məshullām]], [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], es el primer habitante de [[Yerushalayim|Yəřūshālayim]] citado por la tribu de [[Binyamin|Binyāmin]] (*Nehemías* 11:7). El libro de las *Crónicas* conoce también a un [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]] hijo de [[Meshullam-fils-de-Hodawyah|Məshullām]], en el mismo lugar de una lista parecida (*1 Crónicas* 9:7). Pero el padre de aquel [[Meshullam-fils-de-Hodawyah|Məshullām]] es [[Hodawyah-pere-de-Meshullam|Hōdawyāh]], y el del nuestro es [[Yoʿed|Yōʿéd]]. No se puede decir, pues, si es un solo hombre.
 
 ## Ver también
 

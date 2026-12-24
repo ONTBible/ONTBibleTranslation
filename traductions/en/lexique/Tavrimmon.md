@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *oh*, then *n*.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Tavřimmon* / טַבְרִמֹּן). The name means “Řimmōn is good”, or “is wise”. Řimmōn is a god of ʾĂřām; he had a house where the **mèlèkh** of the country came to bow down (*2 Kings* 5:18).
+(*Tavřimmon* / טַבְרִמֹּן). The name means “[[Rimmon-dieu-d-ʾAram|Řimmōn]] is good”, or “is wise”. [[Rimmon-dieu-d-ʾAram|Řimmōn]] is a god of [[ʾAram|ʾĂřām]]; he had a house where the **mèlèkh** of the country came to bow down (*2 Kings* 5:18).
 
 ## An agreement between two fathers
 
-Tavřimmon is the father of [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], **mèlèkh** of ʾĂřām at Dammèsèq (*1 Kings* 15:18). He probably reigned before him. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** of Yəhūdāh, needs help. He sends word to the son: “*There is a **bəřīth** between me and you, between my father and your father*” (*1 Kings* 15:19). A **bəřīth** is a pledge that binds two parties. We know no more about that one.
+Tavřimmon is the father of [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], **mèlèkh** of [[ʾAram|ʾĂřām]] at [[Dammeseq|Dammèsèq]] (*1 Kings* 15:18). He probably reigned before him. [[ʾAsaʾ|ʾĀsāʾ]], **mèlèkh** of [[Yehudah|Yəhūdāh]], needs help. He sends word to the son: “*There is a **bəřīth** between me and you, between my father and your father*” (*1 Kings* 15:19). A **bəřīth** is a pledge that binds two parties. We know no more about that one.
 
 ## See also
 

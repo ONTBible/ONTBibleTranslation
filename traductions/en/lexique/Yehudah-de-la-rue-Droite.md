@@ -8,15 +8,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). It is the Hebrew name Yəhūdāh, written in Greek letters. In *Genesis*, Léʾāh connects this name with the verb to praise (*Genesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). It is the Hebrew name Yəhūdāh, written in Greek letters. In *Genesis*, [[Leʾah|Léʾāh]] connects this name with the verb to praise (*Genesis* 29:35).
 
 ## The house where Shāʾūl waits
 
-On the road to Dammèsèq, a light has made [[Shaʾul-de-Tarsos|Shāʾūl]] blind. He has been led by the hand into the city. For three days, he neither eats nor drinks.
+On the road to [[Dammeseq|Dammèsèq]], a light has made [[Shaʾul-de-Tarsos|Shāʾūl]] blind. He has been led by the hand into the city. For three days, he neither eats nor drinks.
 
-He is staying with Yəhūdāh. We learn this from the order that the Lord gives to a disciple: go “*into the street called Straight*”, and look for Shāʾūl “*in the house of Yəhūdāh*” (*Acts of the Apostles* 9:11). Was Yəhūdāh himself a disciple? The text says nothing about it.
+He is staying with Yəhūdāh. We learn this from the order that the Lord gives to a disciple: go “*into the street called Straight*”, and look for [[Shaʾul-de-Tarsos|Shāʾūl]] “*in the house of Yəhūdāh*” (*Acts of the Apostles* 9:11). Was Yəhūdāh himself a disciple? The text says nothing about it.
 
 ## The same name
 

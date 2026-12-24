@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) significa «Yāh ha hecho un regalo». Yāh es una forma corta de **YHWH**.
 
 ## Ochenta hombres en el camino
 
-Zəvadyāh, hijo de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], conduce a ochenta hombres de la familia de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], de Bāvèl a Yəřūshālayim (*Esdras* 8:8). La lista solo cuenta a los hombres. Pero también hacen el viaje niños, con todos los bienes de las familias (*Esdras* 8:21).
+Zəvadyāh, hijo de [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél]], conduce a ochenta hombres de la familia de [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]], de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:8). La lista solo cuenta a los hombres. Pero también hacen el viaje niños, con todos los bienes de las familias (*Esdras* 8:21).
 
 Antes de partir, acamparon tres días a orillas de un río. Luego ayunaron para pedir un camino seguro.
 

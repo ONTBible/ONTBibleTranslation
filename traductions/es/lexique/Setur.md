@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Səthūř* / סְתוּר). El nombre significa «escondido». Viene del verbo *sāthař*, esconder.
 
@@ -17,7 +17,7 @@
 
 El nombre le va bien a un hombre al que envían a mirar un país sin dejarse atrapar. Sin embargo, es una casualidad: lo llevaba antes de partir.
 
-Səthūř es el enviado de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Números* 13:13). Con los demás, muestra los frutos del país a Moshèh y a todo el pueblo. Luego añaden un «solo que»: los habitantes son fuertes, y las ciudades tienen muros muy altos (*Números* 13:26-28).
+Səthūř es el enviado de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Números* 13:13). Con los demás, muestra los frutos del país a [[Mosheh|Moshèh]] y a todo el pueblo. Luego añaden un «solo que»: los habitantes son fuertes, y las ciudades tienen muros muy altos (*Números* 13:26-28).
 
 ## Ver también
 

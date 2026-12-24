@@ -9,23 +9,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) significa «**YHWH** es salvación», **YHWH** salva. Es una forma corta de Yəhōshuaʿ.
 
 ## El noveno sorteo
 
-En tiempos de Dāwid, los **kohănīm**, los que sirven en el santuario, son demasiado numerosos para servir todos juntos. Los reparten en veinticuatro grupos, y echan a suertes su turno. El noveno sorteo le toca a Yéshūaʿ (*1 Crónicas* 24:11). Su grupo llevará su nombre.
+En tiempos de [[Dawid|Dāwid]], los **kohănīm**, los que sirven en el santuario, son demasiado numerosos para servir todos juntos. Los reparten en veinticuatro grupos, y echan a suertes su turno. El noveno sorteo le toca a Yéshūaʿ (*1 Crónicas* 24:11). Su grupo llevará su nombre.
 
 ## Después de Bāvèl
 
-A la vuelta de Bāvèl, la primera familia de **kohănīm** contada es la de [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]], «*de la casa de Yéshūaʿ*»: 973 hombres (*Esdras* 2:36; *Nehemías* 7:39). Esa casa es quizá la del noveno grupo. Pero también puede tener su nombre de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el gran **kohén** que conduce la vuelta con Zəřubbāvèl.
+A la vuelta de [[Bavel|Bāvèl]], la primera familia de **kohănīm** contada es la de [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]], «*de la casa de Yéshūaʿ*»: 973 hombres (*Esdras* 2:36; *Nehemías* 7:39). Esa casa es quizá la del noveno grupo. Pero también puede tener su nombre de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el gran **kohén** que conduce la vuelta con [[Zerubbavel|Zəřubbāvèl]].
 
 La misma pregunta se plantea más tarde. Cuatro **kohănīm** se casaron con extranjeras, y el libro los llama «*de los hijos de Yéshūaʿ, hijo de [[Yehotsadaq|Yōtsādāq]]*» (*Esdras* 10:18). Ahora bien, el gran **kohén** de la vuelta tiene justamente un padre de ese nombre (*Esdras* 3:8). Así que el texto piensa probablemente en él. Los cuatro hombres prometen despedir a sus mujeres, y dan un carnero por su falta (*Esdras* 10:19).
-
-## Ver también
-
-Su casa: [[Yehotsadaq|Yōtsādāq]], su padre.
 
 ## El mismo nombre
 

@@ -1,0 +1,45 @@
+# Bāřūkh、Kol-Ḥozèhの息子
+
+## 発音
+
+*ba-ŘUKH* — *ŘUKH*を強く発音します。
+
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+- *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
+- *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
+
+## **Shém**（名）
+
+(*Bāřūkh* / בָּרוּךְ)は「祝福された」という意味です。
+
+## 新しい住民の父
+
+村を離れて[[Yerushalayim|Yəřūshālayim]]に住む人々は、くじで決められます。長たちのほうは、自分から進んで住みつきます（*ネヘミヤ記* 11:1）。Bāřūkhの息子[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]は、その一人です（*ネヘミヤ記* 11:5）。
+
+Bāřūkhの父は、[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]というめずらしい名を持っています。泉の門を直した[[Shallun|Shallūn]]の父も、同じ名です（*ネヘミヤ記* 3:15）。同じ人なら、Bāřūkhと[[Shallun|Shallūn]]は兄弟です。本文は語っていません。
+
+## あわせて読む
+
+家：父[[Kol-Ḥozeh-fils-de-Ḥazayah|Kol-Ḥozèh]]。
+
+息子：[[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]]。
+
+## 同じ名の人
+
+ほかに3人がこの名を持っています。
+
+- [[Barukh|Bāřūkh、Néřiyyāhūの息子]]
+- [[Barukh-fils-de-Zabbay|Bāřūkh、Zabbayの息子]]
+- [[Barukh-kohen-qui-scelle-l-engagement|Bāřūkh、誓約に印を押したkohén]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בָּרוּךְの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · בָּרוּךְ
+
+この名を持つ人は何人もいます。1263番は、その全員に共通の番号です。

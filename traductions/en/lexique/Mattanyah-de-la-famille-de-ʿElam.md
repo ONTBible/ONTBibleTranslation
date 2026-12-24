@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## Four times on the same list
 
-Four men called Mattanyāh are listed for having married foreign women, in four different families (*Ezra* 10:26, 27, 30 and 37). This one is the first. He is of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], and he opens the line of his people. The others are in the families of [[Mattanyah-de-la-famille-de-Zattuʾ|Zattūʾ]], [[Mattanyah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv]] and [[Mattanyah-de-la-seconde-famille-de-Bani|Bānī]]. The list does not give the names of the fathers. Only the family lets us know which Mattanyāh is meant.
+Four men called Mattanyāh are listed for having married foreign women, in four different families (*Ezra* 10:26, 27, 30 and 37). This one is the first. He is of the family of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]], and he opens the line of his people. The others are in the families of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] and [[Mattanyah-de-la-seconde-famille-de-Bani|Bānī]]. The list does not give the names of the fathers. Only the family lets us know which Mattanyāh is meant.
 
 ## The same name
 

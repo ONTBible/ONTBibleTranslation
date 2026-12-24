@@ -10,29 +10,29 @@
 
 ## El vellón de Gidʿōn
 
-**Gizzāh** (גִּזָּה) es el vellón: la lana de un animal, sacada de una sola pieza. La palabra aparece siete veces en la Biblia hebrea, y ==las siete veces están en la misma historia==, en cuatro versículos: Jueces 6:37-40.
+**Gizzāh** (גִּזָּה) es el vellón: toda la lana de una oveja, sacada de una sola pieza. La palabra aparece siete veces en la Biblia hebrea, y ==las siete están en la misma historia==, la de [[Gidʿon|Gidʿōn]] (Gedeón), en cuatro versículos: Jueces 6:37-40.
 
 ## La escena
 
-Gidʿōn tiene miedo. Cuando lo encontramos, golpea su trigo escondido en un lagar, para que los saqueadores de Midyān no lo vean (Jueces 6:11). Y es a él a quien **YHWH** envía a liberar a Yisřāʾél. Pide una señal.
+[[Gidʿon|Gidʿōn]] tiene miedo. Cuando lo conocemos, está sacudiendo el trigo a escondidas, metido en un lagar, para que no lo vean los saqueadores de [[Midyan|Midyān]] (Jueces 6:11). Y es a él a quien **YHWH** manda a liberar a [[Yisraʾel|Yisřāʾél]]. Pide una señal.
 
-Esta vez, elige un lugar descubierto: la era, allí donde se golpea el grano al viento abierto. Pone en ella un vellón para la noche. «*Si hay rocío solo sobre la* **gizzāh**, *y toda la tierra queda seca, sabré*» (Jueces 6:37).
+Esta vez elige un lugar abierto: la era, donde se trilla el grano a pleno viento. Deja ahí un vellón toda la noche. «*Si hay rocío solo sobre la* **gizzāh**, *y toda la tierra queda seca, sabré*» (Jueces 6:37).
 
-Se levanta temprano. Exprime el vellón, y sale de él «*una copa llena de agua*» (*məloʾ ha-séfèl māyim* / מְלוֹא הַסֵּפֶל מָיִם), Jueces 6:38.
+Se levanta temprano. Exprime el vellón, y sale «*una copa llena de agua*» (*məloʾ ha-séfèl māyim* / מְלוֹא הַסֵּפֶל מָיִם), Jueces 6:38.
 
 ## Por qué pide otra vez
 
-Uno esperaría que partiera. Todavía duda: «*Que tu cólera no se encienda contra mí, que hable yo esta vez solamente*» (Jueces 6:39). Y pide lo inverso, el vellón seco y el rocío por todo alrededor.
+Uno pensaría que ahora sí se pone en marcha. Todavía duda: «*Que tu cólera no se encienda contra mí, que hable yo esta vez solamente*» (Jueces 6:39). Y pide lo contrario: el vellón seco, y rocío por todo alrededor.
 
-El texto no dice por qué. Se explica a menudo por la lana misma: toma la humedad, y la primera señal habría podido producirse sola. ==La segunda, no.== Un vellón seco en medio de una tierra empapada no se explica.
+El texto no dice por qué. A menudo se explica por la lana misma: agarra la humedad, y la primera señal podía haber ocurrido sola. ==La segunda, no.== Un vellón seco en medio de una tierra empapada no se explica.
 
 La respuesta llega esa misma noche: «*lo seco estuvo solo sobre la* **gizzāh**, *y sobre toda la tierra hubo rocío*» (Jueces 6:40). El relato no le reprocha haber pedido dos veces.
 
 ## Tres palabras de la esquila
 
 - **gāzaz** es el gesto de esquilar;
-- **géz** es lo que se ha cortado, lana o hierba;
-- **gizzāh** es el vellón, que se puede llevar y poner.
+- **géz** es lo cortado, lana o hierba;
+- **gizzāh** es el vellón, que se puede cargar y extender.
 
 El árabe tiene la misma palabra, *jizza*, para la misma cosa.
 

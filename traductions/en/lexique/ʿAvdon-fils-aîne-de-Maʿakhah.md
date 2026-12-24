@@ -8,19 +8,19 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). The name probably comes from the verb *ʿāvad*, “to serve”.
 
 ## The eldest of Givʿōn
 
-Givʿōn is a large town in the land of Binyāmin. ʿAvdōn is the eldest son of the man the text calls “the father of Givʿōn” and of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chronicles* 8:30 and 9:36).
+[[Givʿon|Givʿōn]] is a large town in the land of [[Binyamin|Binyāmin]]. ʿAvdōn is the eldest son of the man the text calls “the father of [[Givʿon|Givʿōn]]” and of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Chronicles* 8:30 and 9:36).
 
-The eldest usually received a double share, and the leadership of the family after his father. Yet the list does not follow his descendants. It leaves ʿAvdōn and goes toward those of Néř, from whom [[Shaʾul-fils-de-Qish|Shāʾūl]], the first king, will come (*1 Chronicles* 8:33).
+The eldest usually received a double share, and the leadership of the family after his father. Yet the list does not follow his descendants. It leaves ʿAvdōn and goes toward those of [[Ner-fils-de-ʾAviʾel|Néř]], from whom [[Shaʾul-fils-de-Qish|Shāʾūl]], the first king, will come (*1 Chronicles* 8:33).
 
 ## See also
 
-Parents: [[ʾAviʾel|ʾĂvīʾél]], the father, and [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], the mother.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

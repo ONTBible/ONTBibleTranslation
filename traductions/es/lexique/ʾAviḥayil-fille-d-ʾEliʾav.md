@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל) significa «mi padre es fuerza».
 
 ## ¿Madre o esposa?
 
-ʾĂvīḥayil es la hija de [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], el hermano mayor de Dāwid. El versículo dice que el **mèlèkh** Řəḥavʿām se casa con Maḥălath, «*hija de Yəřīmōth, hijo de Dāwid, ʾĂvīḥayil, hija de ʾĔlīʾāv*» (*2 Crónicas* 11:18). En hebreo, nada une a las dos mujeres. Se puede entender que Maḥălath es también la hija de ʾĂvīḥayil. El rey tendría entonces una sola esposa aquí. También se puede entender que toma dos. Lo que sigue habla de una sola mujer, «ella», lo que va más bien con la primera lectura.
+ʾĂvīḥayil es la hija de [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], el hermano mayor de [[Dawid|Dāwid]]. El versículo dice que el **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] se casa con [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], «*hija de [[Yerimot-fils-de-Dawid|Yəřīmōth]], hijo de [[Dawid|Dāwid]], ʾĂvīḥayil, hija de [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]*» (*2 Crónicas* 11:18). En hebreo, nada une a las dos mujeres. Se puede entender que [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] es también la hija de ʾĂvīḥayil. El rey tendría entonces una sola esposa aquí. También se puede entender que toma dos. Lo que sigue habla de una sola mujer, «ella», lo que va más bien con la primera lectura.
 
 ## Ver también
 

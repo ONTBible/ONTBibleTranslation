@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Zèřèsh* / זֶרֶשׁ). Es un nombre de Persia. No se sabe qué significa.
 
@@ -15,13 +15,13 @@
 
 [[Haman|Hāmān]] vuelve a su casa furioso. Tiene el dinero, los hijos, los honores. Pero [[Mordekhai|Mořdŏkhay]] no se ha levantado ante él. Hace venir a sus amigos y a Zèřèsh, su **ʾishshāh**, y les cuenta todo (*Ester* 5:10-13).
 
-A Zèřèsh se la nombra la primera en responder: que levanten un poste de cincuenta codos, más de veinte metros. Por la mañana, dile al rey que cuelguen en él a Mořdŏkhay, «*y luego ve alegre con el rey al banquete*» (*Ester* 5:14). La idea le gusta a Hāmān. El poste se hace.
+A Zèřèsh se la nombra la primera en responder: que levanten un poste de cincuenta codos, más de veinte metros. Por la mañana, dile al rey que cuelguen en él a [[Mordekhai|Mořdŏkhay]], «*y luego ve alegre con el rey al banquete*» (*Ester* 5:14). La idea le gusta a [[Haman|Hāmān]]. El poste se hace.
 
 ## «Caerás»
 
-Al día siguiente, todo se ha dado la vuelta. El rey ha obligado a Hāmān a conducir a Mořdŏkhay a caballo por la ciudad, gritando sus honores. Hāmān vuelve con la cabeza cubierta.
+Al día siguiente, todo se ha dado la vuelta. El rey ha obligado a [[Haman|Hāmān]] a conducir a [[Mordekhai|Mořdŏkhay]] a caballo por la ciudad, gritando sus honores. [[Haman|Hāmān]] vuelve con la cabeza cubierta.
 
-Zèřèsh y los consejeros cambian entonces de tono. Si Mořdŏkhay es de la descendencia de los Yəhūdīm, «*no podrás nada contra él, caerás ante él*» (*Ester* 6:13). Todavía están hablando cuando los servidores del rey vienen a buscar a Hāmān. Él termina en el poste que Zèřèsh había aconsejado. El libro no dice qué fue de ella.
+Zèřèsh y los consejeros cambian entonces de tono. Si [[Mordekhai|Mořdŏkhay]] es de la descendencia de los [[Yehudah|Yəhūdīm]], «*no podrás nada contra él, caerás ante él*» (*Ester* 6:13). Todavía están hablando cuando los servidores del rey vienen a buscar a [[Haman|Hāmān]]. Él termina en el poste que Zèřèsh había aconsejado. El libro no dice qué fue de ella.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) means “God restores”, he puts back in place what had fallen.
 
 ## The eleventh turn
 
-A **kohén** serves at the altar. But there are too many of them to be there all at once. So the lot fixes the order of twenty-four groups, and that of ʾÈlyāshīv is the eleventh (*1 Chronicles* 24:12). Another ʾÈlyāshīv is much better known. He is high **kohén** in the time of Nəḥèmyāh, and with his brothers he rebuilds the Sheep Gate, in Yəřūshālayim (*Nehemiah* 3:1). Centuries separate them, and nothing says that they are related.
+A **kohén** serves at the altar. But there are too many of them to be there all at once. So the lot fixes the order of twenty-four groups, and that of ʾÈlyāshīv is the eleventh (*1 Chronicles* 24:12). Another [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] is much better known. He is high **kohén** in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], and with his brothers he rebuilds the Sheep Gate, in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:1). Centuries separate them, and nothing says that they are related.
 
 ## The same name
 

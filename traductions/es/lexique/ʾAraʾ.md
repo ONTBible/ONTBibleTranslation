@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂřāʾ* / אֲרָא). El sentido no es seguro. El nombre se parece a *ʾăřī*, el león.
 
 ## El final de una rama
 
-ʾĂřāʾ es el tercer hijo de [[Yitran-fils-de-Tsofaḥ|Yithřān]], al que este versículo llama Yèthèř (*1 Crónicas* 7:38). Si es en efecto el mismo padre, se puede remontar toda la rama: Tsōfaḥ, Ḥōthām, Ḥèvèř, Bəřīʿāh, ʾĀshéř. Con ʾĂřāʾ, se detiene. Hay que distinguirlo de ʾĀřaḥ, nombrado en el versículo siguiente, cuya última letra es diferente.
+ʾĂřāʾ es el tercer hijo de [[Yitran-fils-de-Tsofaḥ|Yithřān]], al que este versículo llama Yèthèř (*1 Crónicas* 7:38). Si es en efecto el mismo padre, se puede remontar toda la rama: [[Tsofaḥ|Tsōfaḥ]], [[Ḥotam-fils-de-Ḥever|Ḥōthām]], [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. Con ʾĂřāʾ, se detiene. Hay que distinguirlo de [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]], nombrado en el versículo siguiente, cuya última letra es diferente.
 
 ## Ver también
 

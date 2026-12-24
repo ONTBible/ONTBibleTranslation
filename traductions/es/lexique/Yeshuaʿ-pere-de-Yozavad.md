@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) significa «**YHWH** es salvación», **YHWH** salva. Es una forma corta de Yəhōshuaʿ.
 
 ## Un hombre de Léwī
 
-Yéshūaʿ es de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Su hijo [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] es uno de los cuatro hombres presentes cuando se pesa el oro, a la vuelta de ʿÈzřāʾ (*Esdras* 8:33).
+Yéshūaʿ es de la tribu de [[Lewi|Léwī]]. Su hijo [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] es uno de los cuatro hombres presentes cuando se pesa el oro, a la vuelta de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 8:33).
 
-El nombre es muy corriente en esos años. Una [[Yeshuaʿ-fils-d-ʾAzanyah|familia]] de Léwī lo lleva desde la primera vuelta (*Esdras* 2:40). «Hijo de Yéshūaʿ» podría querer decir: de esa familia.
+El nombre es muy corriente en esos años. Una [[Yeshuaʿ-fils-d-ʾAzanyah|familia]] de [[Lewi|Léwī]] lo lleva desde la primera vuelta (*Esdras* 2:40). «Hijo de Yéshūaʿ» podría querer decir: de esa familia.
 
 ## Ver también
 

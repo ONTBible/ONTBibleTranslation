@@ -7,23 +7,23 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Hădad* / הֲדַד). Es el nombre de un dios de los pueblos vecinos. Varios hombres de ʾĔdōm lo llevaron.
+(*Hădad* / הֲדַד). Es el nombre de un dios de los pueblos vecinos. Varios hombres de [[ʾEdom|ʾĔdōm]] lo llevaron.
 
 ## El que venció a Midyān
 
-Ocho reyes se siguen en la lista de ʾĔdōm. Hădad es el cuarto. ==Es el único del que la lista cuenta una acción==: es él «*quien venció a Midyān en el campo de Mōʾāv*» (*Génesis* 36:35).
+Ocho reyes se siguen en la lista de [[ʾEdom|ʾĔdōm]]. Hădad es el cuarto. ==Es el único del que la lista cuenta una acción==: es él «*quien venció a [[Midyan|Midyān]] en el campo de [[Moʾav|Mōʾāv]]*» (*Génesis* 36:35).
 
-Midyān es un pueblo del desierto, salido de un hijo de ʾAvřāhām. Mōʾāv es el país vecino de ʾĔdōm, al septentrión. Hădad fue, pues, a luchar fuera de su tierra. El texto no dice por qué, ni si ayudaba a la gente de Mōʾāv o si pasaba por su país.
+[[Midyan|Midyān]] es un pueblo del desierto, salido de un hijo de [[ʾAvraham|ʾAvřāhām]]. [[Moʾav|Mōʾāv]] es el país vecino de [[ʾEdom|ʾĔdōm]], al septentrión. Hădad fue, pues, a luchar fuera de su tierra. El texto no dice por qué, ni si ayudaba a la gente de [[Moʾav|Mōʾāv]] o si pasaba por su país.
 
-Su ciudad se llamaba ʿĂwīth. No se sabe dónde estaba.
+Su ciudad se llamaba [[ʿAwit|ʿĂwīth]]. No se sabe dónde estaba.
 
 ## Un nombre que vuelve
 
 Hădad muere, y [[Samlah|Samlāh]] reina en su lugar (*Génesis* 36:36). *1 Crónicas* 1:46-47 repite todo eso.
 
-El último rey de la lista se llama también [[Hadad-mari-de-Mehetavʾel|Hădad]] en las *Crónicas*. Mucho más tarde, un [[Hadad-adversaire-de-Shelomoh|Hădad]] «*de la descendencia del **mèlèkh***» de ʾĔdōm se levantará contra Shəlomoh (*1 Reyes* 11:14).
+El último rey de la lista se llama también [[Hadad-mari-de-Mehetavʾel|Hădad]] en las *Crónicas*. Mucho más tarde, un [[Hadad-adversaire-de-Shelomoh|Hădad]] «*de la descendencia del **mèlèkh***» de [[ʾEdom|ʾĔdōm]] se levantará contra [[Shelomoh|Shəlomoh]] (*1 Reyes* 11:14).
 
 ## Ver también
 

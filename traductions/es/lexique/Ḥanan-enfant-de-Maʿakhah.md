@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן) viene del verbo *ḥānan*, inclinarse hacia alguien con bondad. El nombre significa «el que acoge bien».
 
 ## Un combatiente de nombre dulce
 
-Ḥānān forma parte de los hombres fuertes de Dāwid. Se lo cita en la parte de la lista que solo *1 Crónicas* ha conservado: «*Ḥānān, hijo de Maʿăkhāh*» (*1 Crónicas* 11:43).
+Ḥānān forma parte de los hombres fuertes de [[Dawid|Dāwid]]. Se lo cita en la parte de la lista que solo *1 Crónicas* ha conservado: «*Ḥānān, hijo de [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]]*» (*1 Crónicas* 11:43).
 
-[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]] es nombre de mujer tanto como nombre de hombre. Una esposa de Dāwid se llamaba así. Un pequeño reino también, al septentrión. No se sabe, pues, si a Ḥānān se lo presenta por su padre, por su madre o por su país.
+[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]] es nombre de mujer tanto como nombre de hombre. Una esposa de [[Dawid|Dāwid]] se llamaba así. Un pequeño reino también, al septentrión. No se sabe, pues, si a Ḥānān se lo presenta por su padre, por su madre o por su país.
 
 ## Ver también
 

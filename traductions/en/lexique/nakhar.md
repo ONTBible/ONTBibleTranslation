@@ -9,48 +9,49 @@
 
 ## The scene
 
-You hold out an object to someone and you say to him: ==*hakkèř*==, “recognize”. This command is read only ==three times==, and all three are in Genesis. Each time, something closes on someone.
+Someone holds out an object to you and says: ==*hakkèř*==, “recognize this”. You will read that command only ==three times==, and all three are in Genesis. Each time, something closes on someone.
 
-The first time, it is [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] who is speaking. Lāvān pursues him and demands his stolen gods. Yaʿăqov answers that the one with whom they are found shall not live, then he says: “*recognize what is yours with me, and take it*” (Genesis 31:32). He does not know that Řāḥél has taken them. She is sitting on them.
+The first time, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] says it. [[Lavan|Lāvān]] has chased him down and wants his stolen gods back. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] answers that whoever has them shall not live, and then he says: “*recognize what is yours with me, and take it*” (Genesis 31:32). He does not know that [[Raḥel|Řāḥél]] took them. She is sitting on them.
 
-The second time, he is the one it is said to. Yōséf's brothers have dipped the tunic in the blood of a goat. They have it carried to their father: “*recognize, then, whether it is your son's tunic or not*” (Genesis 37:32). ==He recognizes it==, and he tears his clothes.
+The second time, it is said to him. [[Yosef-fils-de-Yaʿaqov|Yōséf]]'s brothers have dipped the tunic in the blood of a goat, and they have it carried to their father: “*recognize, then, whether it is your son's tunic or not*” (Genesis 37:32). ==He recognizes it==, and he tears his clothes.
 
-The third time, it is Yəhūdāh, one of these brothers. He is told that his daughter-in-law is pregnant, and he orders that she be burned. She has a seal, a cord and a staff carried to him: “*recognize, then, whose they are*” (Genesis 38:25). They are his. ==He recognizes them==, and he says: “*she is more just than I*”.
+The third time, it is said to [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], one of those brothers. He is told that his daughter-in-law is pregnant, and he orders her to be burned. She sends him a seal, a cord and a staff: “*recognize, then, whose they are*” (Genesis 38:25). They are his. ==He recognizes them==, and he says: “*she is more just than I*”.
 
-## What the word really does
+## One word, two directions
 
-Yōséf, now powerful in [[Mitsřayim]], sees his brothers arrive. Read the verse: the word is there ==twice==, and in both directions (Genesis 42:7).
+[[Yosef-fils-de-Yaʿaqov|Yōséf]] is now a powerful man in [[Mitsřayim]], and he sees his brothers arrive. Look at the verse. The word is there ==twice==, and it goes both ways (Genesis 42:7).
 
 > וַיַּרְא יוֹסֵף אֶת אֶחָיו וַיַּכִּרֵם וַיִּתְנַכֵּר אֲלֵיהֶם
 
-*Wa-yakkiřém*: ==he recognized them==. *Wa-yithnakkéř*: ==he played the stranger with them==. The same three letters, נ־כ־ר, in two directions.
+*Wa-yakkiřém*: ==he recognized them==. *Wa-yithnakkéř*: ==he played the stranger with them==. The same three letters, נ־כ־ר, both times. In English, “recognize” and “stranger” have nothing in common to the ear, so the echo is lost. The King James Version caught the second half well: he “made himself strange unto them”.
 
-These letters also give the name of ==the stranger==. The Hebrew text writes *nokhřī* 45 times and *nékhāř* 36 times. Řūth uses it before Boʿaz: “*why* recognize *me, me, a* stranger*?*” (Ruth 2:10). In Hebrew, the two words answer each other: *lə-hakkīřénī*, *nokhřiyyāh*.
+These letters also give the word for ==the stranger==. The Hebrew text writes *nokhřī* 45 times and *nékhāř* 36 times. [[Rut|Řūth]] plays on it in front of [[Boʿaz]]: “*why* recognize *me, when I am a* stranger*?*” (Ruth 2:10). In Hebrew, the two words answer each other: *lə-hakkīřénī*, *nokhřiyyāh*.
 
-Is it a single verb, or two that resemble each other? The dictionaries readily separate them: on one side recognizing, on the other treating as a stranger. ==The story, for its part, puts them side by side== and plays on their resemblance.
+Is this one verb, or two that look alike? The dictionaries tend to separate them: recognizing on one side, treating as a stranger on the other. ==The story puts them side by side==, and plays on the likeness.
 
 ## Recognizing is not understanding
 
-“*Yōséf recognized his brothers, and they did not recognize him*” (Genesis 42:8). Yet they have before them a face, a voice, a man of their own blood. Nothing is hidden from them. They do not find in themselves what would answer to that face.
+“[[Yosef-fils-de-Yaʿaqov|Yōséf]] *recognized his brothers, and they did not recognize him*” (Genesis 42:8). They have a face in front of them, a voice, a man of their own blood. Nothing is hidden. But nothing in them answers to that face.
 
-This is where **nākhař** parts from **bīnāh**.
+This is where **nākhař** and **bīnāh** part.
 
-- Understanding: you distinguish one thing from another.
-- **nākhař**: you say “it is he, it is that”.
+- With **bīnāh**, you tell one thing from another.
+- With **nākhař**, you say “it is him”, “that is the one”.
 
-==We recognize only what we were already carrying.== Yaʿăqov knows the tunic, Yəhūdāh knows his seal. The object teaches no one anything; it obliges them to say what they knew.
+==You can only recognize what you were already carrying.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] knows the tunic. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] knows his seal. The object teaches them nothing new. It makes them say what they knew.
 
-The verb sometimes goes further than the eyes. With it, a firstborn son is acknowledged before everyone (Deuteronomy 21:17), and a judge must not “recognize faces”, that is, favor someone (Deuteronomy 1:17).
+The verb can also go further than the eyes, and here English follows it easily, since we too “recognize” a right or a claim. A father recognizes his firstborn son in front of everyone (Deuteronomy 21:17). And a judge must not “recognize faces”, which means that he must not play favorites (Deuteronomy 1:17).
 
 ## See also
 
-**bīnāh**, which maps from the outside and cannot do what this one does. **daʿath**, which is what one carries within and of which **nākhař** is the way out. Yōséf, Yəhūdāh and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the three men of these scenes.
+**bīnāh**, which tells things apart. **daʿath**, what you carry within; **nākhař** is the moment when it comes out. [[Yosef-fils-de-Yaʿaqov|Yōséf]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the three men of these scenes.
 
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 49 uses of the verb are counted there one by one, with the three *hakkèř* of Genesis.
 - ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under the two entries נָכַר. He places *hikkīř*, to recognize, on one side, and *hithnakkéř*, to show oneself a stranger, on the other.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נכר and נָכְרִי. They also separate two verbs.
+- [BibleHub, *Genesis* 42:7 in several English versions](https://biblehub.com/genesis/42-7.htm): the King James Version writes “made himself strange unto them”.
 
 ## Formes
 

@@ -8,7 +8,7 @@
 - *řuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řəfāyāh* / רְפָיָה). The name means “Yāh has healed”. *Yāh* is a short form of **YHWH**, and *řāfāʾ* means to heal.
 
@@ -16,7 +16,7 @@
 
 Řəfāyāh is the third of the four brothers who command five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:42).
 
-Theirs is not a simple raid. After defeating the people of ʿĂmāléq, they stay: “*they lived there to this day*” (*1 Chronicles* 4:43). “This day” is the day when these lines were written. So families of Shimʿōn were still living in the mountain of Séʿīř.
+Theirs is not a simple raid. After defeating the people of [[ʿAmaleq|ʿĂmāléq]], they stay: “*they lived there to this day*” (*1 Chronicles* 4:43). “This day” is the day when these lines were written. So families of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] were still living in the mountain of [[Seʿir|Séʿīř]].
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Nerōn* / Νέρων). It is a Latin name written the Greek way. We do not know what it means.
 
 ## The emperor who is not named
 
-Nerōn is emperor of Rōmē from the year 54 to the year 68. ==The Greek text never gives his name.== It says only “Kaisar”, the title of the emperors.
+Nerōn is emperor of [[Rome|Rōmē]] from the year 54 to the year 68. ==The Greek text never gives his name.== It says only “Kaisar”, the title of the emperors.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], on trial far from Rōmē, asks to appear before him: “*I appeal to Kaisar*” (*Acts of the Apostles* 25:11). This was probably Nerōn. When Shāʾūl writes to Filippoi, people attached to Yéshūaʿ are living even in the emperor's house: “*those of the house of Kaisar*” send their greeting (*Philippians* 4:22). They were probably servants or slaves. The name of Nerōn can be read in a note added later, in some copies, at the bottom of the second letter to [[Timoteos|Timotheos]].
+[[Shaʾul-de-Tarsos|Shāʾūl]], on trial far from [[Rome|Rōmē]], asks to appear before him: “*I appeal to Kaisar*” (*Acts of the Apostles* 25:11). This was probably Nerōn. When [[Shaʾul-de-Tarsos|Shāʾūl]] writes to [[Filippoi]], people attached to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] are living even in the emperor's house: “*those of the house of Kaisar*” send their greeting (*Philippians* 4:22). They were probably servants or slaves. The name of Nerōn can be read in a note added later, in some copies, at the bottom of the second letter to [[Timoteos|Timotheos]].
 
 ## How we know this
 

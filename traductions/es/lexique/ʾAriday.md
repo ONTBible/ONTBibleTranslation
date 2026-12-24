@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂřiday* / אֲרִדַי). Es un nombre de Persia. No se sabe qué significa.
 
 ## El penúltimo
 
-ʾĂřiday es el noveno de los diez hijos de [[Haman|Hāmān]] (*Ester* 9:9). Viene entre [[ʾArisay|ʾĂřīsay]], cuyo nombre solo difiere en una o dos letras, y Wayzāthāʾ.
+ʾĂřiday es el noveno de los diez hijos de [[Haman|Hāmān]] (*Ester* 9:9). Viene entre [[ʾArisay|ʾĂřīsay]], cuyo nombre solo difiere en una o dos letras, y [[Wayzataʾ|Wayzāthāʾ]].
 
-A todos los matan el mismo día en Shūshan. El libro no les da ni edad, ni cargo, ni palabra. Solo se sabe de quién eran hijos.
+A todos los matan el mismo día en [[Shushan|Shūshan]]. El libro no les da ni edad, ni cargo, ni palabra. Solo se sabe de quién eran hijos.
 
 ## Ver también
 

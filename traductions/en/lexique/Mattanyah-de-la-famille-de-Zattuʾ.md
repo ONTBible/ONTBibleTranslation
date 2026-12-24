@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The third of Zattūʾ
 
-One verse apart, two families each have a Mattanyāh. That of ʿÉlām names [[Mattanyah-de-la-famille-de-ʿElam|its own]] first. That of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] names this one third, after [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] and [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]] (*Ezra* 10:26-27). He too married a foreign woman. Heads of families, chosen by name, sit with ʿÈzřāʾ from the first day of the tenth month to examine these marriages (*Ezra* 10:16).
+One verse apart, two families each have a Mattanyāh. That of [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] names [[Mattanyah-de-la-famille-de-ʿElam|its own]] first. That of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] names this one third, after [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] and [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv]] (*Ezra* 10:26-27). He too married a foreign woman. Heads of families, chosen by name, sit with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] from the first day of the tenth month to examine these marriages (*Ezra* 10:16).
 
 ## The same name
 

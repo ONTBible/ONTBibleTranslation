@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂmořāh* / עֲמֹרָה), en español se la conoce por su forma griega: Gomorra. ¿Por qué una *g*? El hebreo antiguo tenía dos sonidos para una sola letra, ע. Uno de los dos, más ronco, sonaba a los oídos griegos como una *g*. Es lo mismo que pasa con [[ʿAzzah|ʿAzzāh]], convertida en Gaza.
 
@@ -20,9 +20,9 @@ El texto la nombra diecinueve veces. ==Las diecinueve veces, [[Sedom|Sədom]] es
 
 ## Un nombre para mirarse
 
-Entonces se vuelve una palabra, la de la catástrofe completa. *Isaías* 13:19 la emplea para [[Bavel|Bāvèl]], *Jeremías* 49:18 para ʾĔdōm.
+Entonces se vuelve una palabra, la de la catástrofe completa. *Isaías* 13:19 la emplea para [[Bavel|Bāvèl]], *Jeremías* 49:18 para [[ʾEdom|ʾĔdōm]].
 
-Pero lo más duro no se dice a los extranjeros. *Isaías* habla a Yəřūshālayim, y le da esos nombres: «*escuchen la palabra de **YHWH**, jefes de* [[Sedom|Sədom]]*; presten oído, pueblo de ʿĂmořāh*» (1:10). *Jeremías* 23:14 hace lo mismo.
+Pero lo más duro no se dice a los extranjeros. *Isaías* habla a [[Yerushalayim|Yəřūshālayim]], y le da esos nombres: «*escuchen la palabra de **YHWH**, jefes de* [[Sedom|Sədom]]*; presten oído, pueblo de ʿĂmořāh*» (1:10). *Jeremías* 23:14 hace lo mismo.
 
 El versículo anterior, sin embargo, había dejado una abertura. Si **YHWH** no nos hubiera guardado un pequeño resto, «*habríamos sido como* [[Sedom|Sədom]]» (1:9). ==Lo que separa a las dos ciudades no es que uno sea mejor. Es que se guardó un resto.==
 

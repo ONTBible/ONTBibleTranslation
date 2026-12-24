@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ʾAřtsāʾ* / אַרְצָא). The name seems to come from *ʾèřèts*, the earth.
 
 ## The house where they were drinking
 
-ʾAřtsāʾ is a steward: he is “*over the house*”, which means that he runs the palace of Tiřtsāh. The **mèlèkh** [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] has come to drink at his house and he is drunk. [[Zimri-melekh-pendant-sept-jours|Zimřī]], an officer of the chariots, chooses this moment to come in and kill him (*1 Kings* 16:9-10).
+ʾAřtsāʾ is a steward: he is “*over the house*”, which means that he runs the palace of [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. The **mèlèkh** [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] has come to drink at his house and he is drunk. [[Zimri-melekh-pendant-sept-jours|Zimřī]], an officer of the chariots, chooses this moment to come in and kill him (*1 Kings* 16:9-10).
 
 Was ʾAřtsāʾ part of the plot? The text does not say. Nor does it say what became of him afterward.
 

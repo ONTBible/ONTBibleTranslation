@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿām* / אֱלִיעָם). The name means “**ʾÉl** is a relative”. **ʾÉl** is a name of God.
 
 ## The counselor's son
 
-ʾĔlīʿām fights among the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:34). His father is [[ʾAḥitofel|ʾĂḥīthofèl]], the king's counselor. Later, this father will go over to the side of ʾAvshālōm in his revolt. The text does not say what the son did on that day.
+ʾĔlīʿām fights among the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:34). His father is [[ʾAḥitofel|ʾĂḥīthofèl]], the king's counselor. Later, this father will go over to the side of [[ʾAvshalom|ʾAvshālōm]] in his revolt. The text does not say what the son did on that day.
 
-[[Bat-Shevaʿ|Bath-Shèvaʿ]], whom Dāwid took from her husband, is the daughter of [[ʾEliʿam-pere-de-Bat-Shevaʿ|an ʾĔlīʿām]] (*2 Samuel* 11:3). If he is the same man, ʾĂḥīthofèl was this woman's grandfather, and that would shed light on his anger. But no verse states it.
+[[Bat-Shevaʿ|Bath-Shèvaʿ]], whom [[Dawid|Dāwid]] took from her husband, is the daughter of [[ʾEliʿam-pere-de-Bat-Shevaʿ|an ʾĔlīʿām]] (*2 Samuel* 11:3). If he is the same man, [[ʾAḥitofel|ʾĂḥīthofèl]] was this woman's grandfather, and that would shed light on his anger. But no verse states it.
 
 ## See also
 

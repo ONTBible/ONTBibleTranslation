@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Tiřhāqāh* / תִּרְהָקָה). No se sabe qué significa este nombre. No es hebreo.
 
 ## Una noticia que cambia el asedio
 
-Tiřhāqāh es **mèlèkh** de Kūsh, el país al mediodía de Mitsřayim. Solo aparece en un rumor. [[Sanḥeriv|Sanḥéřīv]] hace la guerra en Yəhūdāh cuando le dicen: «*Ha salido para combatirte*» (*2 Reyes* 19:9).
+Tiřhāqāh es **mèlèkh** de [[Koush|Kūsh]], el país al mediodía de [[Mitsrayim|Mitsřayim]]. Solo aparece en un rumor. [[Sanḥeriv|Sanḥéřīv]] hace la guerra en [[Yehudah|Yəhūdāh]] cuando le dicen: «*Ha salido para combatirte*» (*2 Reyes* 19:9).
 
-Enseguida, Sanḥéřīv vuelve a enviar mensajeros a [[Ḥizqiyyahu|Ḥizqiyyāhū]] para apremiarlo a rendirse. La Biblia no cuenta ninguna batalla entre Tiřhāqāh y ʾAshshūř. *Isaías* 37:9 recoge la misma noticia.
+Enseguida, [[Sanḥeriv|Sanḥéřīv]] vuelve a enviar mensajeros a [[Ḥizqiyyahu|Ḥizqiyyāhū]] para apremiarlo a rendirse. La Biblia no cuenta ninguna batalla entre Tiřhāqāh y [[ʾAssur|ʾAshshūř]]. *Isaías* 37:9 recoge la misma noticia.
 
 ## Cómo lo sabemos
 

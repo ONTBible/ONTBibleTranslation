@@ -9,7 +9,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). The name is a wish: “may someone have pity on him”, may he find tenderness.
 
@@ -17,7 +17,7 @@
 
 Six sons of Yəřoḥām are named, from [[Shamsheray|Shamshəřay]] to [[Zikhri-fils-de-Yeroḥam|Zikhřī]] (*1 Chronicles* 8:26-27). But the list does not say who his father is.
 
-One thing can be noticed. Further up, two brothers come one after the other: [[Shashaq|Shāshāq]] and [[Yeremot-fils-de-Beriʿah|Yəřémōth]] (*1 Chronicles* 8:14). Here, the sons of Yəřoḥām come right after those of Shāshāq. So Yəřoḥām is perhaps Yəřémōth, under another name. Nothing proves it.
+One thing can be noticed. Further up, two brothers come one after the other: [[Shashaq|Shāshāq]] and [[Yeremot-fils-de-Beriʿah|Yəřémōth]] (*1 Chronicles* 8:14). Here, the sons of Yəřoḥām come right after those of [[Shashaq|Shāshāq]]. So Yəřoḥām is perhaps [[Yeremot-fils-de-Beriʿah|Yəřémōth]], under another name. Nothing proves it.
 
 ## See also
 

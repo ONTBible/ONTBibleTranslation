@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥāshum* / חָשֻׁם). No se sabe qué significa este nombre.
 
@@ -17,7 +17,7 @@
 
 Ḥāshum es el decimosexto de los jefes del pueblo en el compromiso escrito (*Nehemías* 10:19 (10:18)).
 
-En la primera vuelta de Bāvèl, una familia [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] contaba 223 hombres según *Esdras* 2:19, y 328 según *Nehemías* 7:22. Unas semanas antes del compromiso, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] estaba a la izquierda de ʿÈzřāʾ durante la lectura de la *tōřāh* (*Nehemías* 8:4). Este jefe es quizá el mismo hombre, y de esa familia. El texto no hace la relación.
+En la primera vuelta de [[Bavel|Bāvèl]], una familia [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] contaba 223 hombres según *Esdras* 2:19, y 328 según *Nehemías* 7:22. Unas semanas antes del compromiso, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] estaba a la izquierda de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] durante la lectura de la *tōřāh* (*Nehemías* 8:4). Este jefe es quizá el mismo hombre, y de esa familia. El texto no hace la relación.
 
 ## El mismo nombre
 

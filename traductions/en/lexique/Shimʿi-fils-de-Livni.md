@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
 
 ## Carriers of planks
 
-Shimʿī is of the tribe of Léwī, in the family of [[Merari|Məřāřī]] (*1 Chronicles* 6:14 (6:29)). In the desert, this family had the heaviest work. It transported the planks of the sanctuary, its bars, its columns and their bases (*Numbers* 3:36).
+Shimʿī is of the tribe of [[Lewi|Léwī]], in the family of [[Merari|Məřāřī]] (*1 Chronicles* 6:14 (6:29)). In the desert, this family had the heaviest work. It transported the planks of the sanctuary, its bars, its columns and their bases (*Numbers* 3:36).
 
 We do not know at what period Shimʿī lived. The list gives only his father and his son, [[ʿUzzah|ʿUzzāh]].
 

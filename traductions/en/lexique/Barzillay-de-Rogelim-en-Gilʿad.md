@@ -7,23 +7,23 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Bařzillay* / בַּרְזִלַּי). The name means “man of iron”. Iron, in Hebrew, is *bařzèl*.
 
 ## Beds, bread, honey
 
-[[Dawid|Dāwid]] has fled before his son [[ʾAvshalom|ʾAvshālōm]] as far as Maḥănayim, on the other side of the Yařdén. His people are hungry and thirsty. Three men of the region arrive with beds, dishes, wheat, lentils, honey, cheese. Bařzillay is one of them (*2 Samuel* 17:27). He is a very important man, and he feeds the king during his whole stay.
+[[Dawid|Dāwid]] has fled before his son [[ʾAvshalom|ʾAvshālōm]] as far as [[Maḥanayim|Maḥănayim]], on the other side of the [[Yarden|Yařdén]]. His people are hungry and thirsty. Three men of the region arrive with beds, dishes, wheat, lentils, honey, cheese. Bařzillay is one of them (*2 Samuel* 17:27). He is a very important man, and he feeds the king during his whole stay.
 
 ## Too old for the court
 
-Dāwid has won and is going home. Bařzillay goes with him as far as the Yařdén. “*Cross over with me*,” the king says to him: at Yəřūshālayim, it is the king who will feed him (*2 Samuel* 19:34 (19:33)).
+[[Dawid|Dāwid]] has won and is going home. Bařzillay goes with him as far as the [[Yarden|Yařdén]]. “*Cross over with me*,” the king says to him: at [[Yerushalayim|Yəřūshālayim]], it is the king who will feed him (*2 Samuel* 19:34 (19:33)).
 
-Bařzillay is eighty years old. He no longer tastes what he eats and no longer hears the singers well. He wants to die in his town, near the tomb of his parents. He proposes a younger man in his place, [[Kimham|Kimhām]]. ==Dāwid kisses him and blesses him==, and Bařzillay goes home (*2 Samuel* 19:40 (19:39)).
+Bařzillay is eighty years old. He no longer tastes what he eats and no longer hears the singers well. He wants to die in his town, near the tomb of his parents. He proposes a younger man in his place, [[Kimham|Kimhām]]. ==[[Dawid|Dāwid]] kisses him and blesses him==, and Bařzillay goes home (*2 Samuel* 19:40 (19:39)).
 
 ## His name after him
 
-The dying Dāwid asks his son once more to act with **ḥèsèd**, with faithfulness, toward the sons of Bařzillay: let them eat at his table (*1 Kings* 2:7).
+The dying [[Dawid|Dāwid]] asks his son once more to act with **ḥèsèd**, with faithfulness, toward the sons of Bařzillay: let them eat at his table (*1 Kings* 2:7).
 
 Centuries later, a family of **kohănīm** bears his name. [[Barzillay-le-kohen|Their ancestor]] had married one of his daughters and taken the name of that house (*Ezra* 2:61).
 

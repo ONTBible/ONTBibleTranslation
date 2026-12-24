@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Shālém* / שָׁלֵם). Las letras son las de **shālōm**. El adjetivo *shālém* dice ==lo que está entero, aquello a lo que nada le falta==. Se oye, pues, en él la ciudad entera, la ciudad donde está todo. Saber si el nombre viene de verdad de ahí es otra cuestión, y no se puede asegurar.
 
@@ -15,15 +15,15 @@
 
 Es la ciudad de [[Malkī-Tsèdèq]], que viene con pan y vino al encuentro de [[ʾAvřām]] (*Génesis* 14:18). El versículo no dice dónde se encuentra.
 
-Muchos lectores responden: en Yəřūshālayim. Tienen una buena razón, un versículo de salmo: «*su cabaña está en Shālém, y su morada en Tsiyyōn*» (*Salmos* 76:3 (76:2)). Las dos mitades dicen lo mismo, y Tsiyyōn es Yəřūshālayim. Josefo lo entendía así, y un rollo de Qumrán lo escribe con todas las letras.
+Muchos lectores responden: en [[Yerushalayim|Yəřūshālayim]]. Tienen una buena razón, un versículo de salmo: «*su cabaña está en Shālém, y su morada en [[Tsiyyon|Tsiyyōn]]*» (*Salmos* 76:3 (76:2)). Las dos mitades dicen lo mismo, y [[Tsiyyon|Tsiyyōn]] es [[Yerushalayim|Yəřūshālayim]]. Josefo lo entendía así, y un rollo de Qumrán lo escribe con todas las letras.
 
-Otros han mirado más al septentrión. En *Génesis* 33:18, Yaʿăqov llega *shālém* a la ciudad de [[Shekhem|Shəkhèm]]. Se traduce en general «sano y salvo». La vieja traducción griega, en cambio, leyó un nombre de lugar: «*a Salem, ciudad de Siquem*».
+Otros han mirado más al septentrión. En *Génesis* 33:18, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] llega *shālém* a la ciudad de [[Shekhem|Shəkhèm]]. Se traduce en general «sano y salvo». La vieja traducción griega, en cambio, leyó un nombre de lugar: «*a Salem, ciudad de Siquem*».
 
 ==La primera respuesta es la más seguida. El relato del *Génesis* no la escribe, y la ONT lo deja en su silencio.==
 
 ## Si es ella
 
-Entonces la escena toma un color particular. Mucho antes de Dāwid, mucho antes del Templo, había allí un rey, y ese rey era **kohén** de **ʾÉl ʿÈlyōn**. ==La ciudad ya tenía su servicio antes de que el pueblo existiera.==
+Entonces la escena toma un color particular. Mucho antes de [[Dawid|Dāwid]], mucho antes del Templo, había allí un rey, y ese rey era **kohén** de **ʾÉl ʿÈlyōn**. ==La ciudad ya tenía su servicio antes de que el pueblo existiera.==
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Səvāʾ* / סְבָא) es el primer hijo de [[Koush|Kūsh]]. Es un pueblo del mediodía, probablemente en ==la orilla africana del mar Rojo==. El geógrafo griego Estrabón conoce allí un puerto llamado *Saba*. Flavio Josefo, en cambio, pensaba en Meroe, más arriba en el Nilo.
 
@@ -18,9 +18,9 @@ No lo confundas con [[Shevaʾ|Shəvāʾ]]. En hebreo, cambia la primera letra: �
 
 Ese versículo es *Salmos* 72:10. Habla de un rey justo, que salva al pobre: «*los reyes de* [[Shevaʾ|Shəvāʾ]] *y de Səvāʾ presentarán un don*». Vienen con las manos llenas.
 
-*Isaías* los nombra dos veces. En 43:3, **YHWH** dice a Yisřāʾél: «*he dado Mitsřayim por tu rescate, Kūsh y Səvāʾ en tu lugar*». En 45:14, por fin se los ve: «*los Səvāʾīm, hombres de alta estatura*».
+*Isaías* los nombra dos veces. En 43:3, **YHWH** dice a [[Yisraʾel|Yisřāʾél]]: «*he dado [[Mitsrayim|Mitsřayim]] por tu rescate, [[Koush|Kūsh]] y Səvāʾ en tu lugar*». En 45:14, por fin se los ve: «*los Səvāʾīm, hombres de alta estatura*».
 
-==En *Isaías*, las dos veces, Egipto y [[Koush|Kūsh]] son nombrados con él.== Es una buena razón para buscar a este pueblo en África.
+==En *Isaías*, las dos veces, [[Mitsrayim|Mitsřayim]] y [[Koush|Kūsh]] son nombrados con él.== Es una buena razón para buscar a este pueblo en África.
 
 ## Ver también
 

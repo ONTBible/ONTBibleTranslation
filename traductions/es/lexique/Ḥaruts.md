@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Ḥāřūts* / חָרוּץ). No se sabe qué significa este nombre.
 
 ## El abuelo de un mèlèkh
 
-Cuando un nuevo **mèlèkh** empieza a reinar sobre Yəhūdāh, el libro de los *Reyes* dice a menudo quién es su madre, y de qué padre nació. A Ḥāřūts se lo nombra por eso, una sola vez. Su hija [[Meshullemet|Məshullèmèth]] es la madre de [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*2 Reyes* 21:19).
+Cuando un nuevo **mèlèkh** empieza a reinar sobre [[Yehudah|Yəhūdāh]], el libro de los *Reyes* dice a menudo quién es su madre, y de qué padre nació. A Ḥāřūts se lo nombra por eso, una sola vez. Su hija [[Meshullemet|Məshullèmèth]] es la madre de [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*2 Reyes* 21:19).
 
-Es de Yotvāh. El texto no dice dónde está ese lugar, ni cómo entró su hija en la casa del **mèlèkh**.
+Es de [[Yotvah|Yotvāh]]. El texto no dice dónde está ese lugar, ni cómo entró su hija en la casa del **mèlèkh**.
 
 ## Ver también
 

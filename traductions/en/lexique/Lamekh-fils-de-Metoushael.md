@@ -6,7 +6,7 @@
 
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 The name is written (*Lèmèkh* / לֶמֶךְ), and its etymology slips away — that is already a fact. The roots proposed — something like *the vigorous one* — remain conjectures, the dictionaries say so, and the text does not explain it. In a chapter where almost all the **shém** open up — acquisition, mist, inauguration, adornment, shadow —, ==this one stays closed==. We do not know what it means. So we will read the man by his acts.
 
@@ -53,7 +53,7 @@ One other person bears it.
 
 - ==The Hebrew text== of the Leningrad codex, around the year 1008. The name appears in it eleven times, for the two men together.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under לֶמֶךְ. They say that the meaning of the name is only conjecture.
-- [*International Standard Bible Encyclopedia*, article “Lamech”](https://www.internationalstandardbible.com/L/lamech.html), 1915. It proposes “a strong young man”, with a question mark, and notes that he is the first man with two wives whose story we have.
+- [*International Standard Bible Encyclopedia*, article “Lamech”](https://www.internationalstandardbible.com/L/lamech.html), 1939. It proposes “a strong young man”, with a question mark, and notes that he is the first man with two wives whose story we have.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), the great collection of the ancient teachers on Genesis: Naʿămāh, wife of Noaḥ according to one, another Naʿămāh according to his colleagues.
 
 ## Source

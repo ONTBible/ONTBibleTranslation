@@ -9,13 +9,13 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Hermogenēs* / Ἑρμογένης). El nombre es griego y significa «nacido de Hermēs», un dios de los griegos.
 
 ## Los que se apartaron
 
-Shāʾūl está encadenado, en Rōmē. Escribe a Timotheos: «*Ya lo sabes: todos los de Asia se han apartado de mí*» (*2 Timoteo* 1:15). Asia es la región de Efesos, donde él había pasado más de dos años.
+[[Shaʾul-de-Tarsos|Shāʾūl]] está encadenado, en [[Rome|Rōmē]]. Escribe a [[Timoteos|Timotheos]]: «*Ya lo sabes: todos los de [[Asia]] se han apartado de mí*» (*2 Timoteo* 1:15). [[Asia]] es la región de [[Efesos]], donde él había pasado más de dos años.
 
 De toda esa gente, solo da dos nombres, [[Fugellos]] y Hermogenēs. ¿Por qué esos dos? Quizá esperaba más de ellos. El texto no lo explica, y tampoco dice si tenían miedo o si pensaban de otra manera que él.
 

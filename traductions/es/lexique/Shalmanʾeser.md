@@ -10,19 +10,19 @@
 - *s*: la de «sol», también entre dos vocales.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*Shalmanʾèsèř* / שַׁלְמַנְאֶסֶר). Es un nombre de ʾAshshūř. El hebreo no permite dar su sentido.
+(*Shalmanʾèsèř* / שַׁלְמַנְאֶסֶר). Es un nombre de [[ʾAssur|ʾAshshūř]]. El hebreo no permite dar su sentido.
 
 ## Un tributo que se detiene
 
-Shalmanʾèsèř es **mèlèkh** de ʾAshshūř. Marcha contra [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** de Yisřāʾél, que se convierte en su siervo y le lleva un tributo (*2 Reyes* 17:3). Un año, el tributo no llega. Se entera de que Hōshéaʿ ha pedido ayuda a Mitsřayim. Lo hace encerrar.
+Shalmanʾèsèř es **mèlèkh** de [[ʾAssur|ʾAshshūř]]. Marcha contra [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], que se convierte en su siervo y le lleva un tributo (*2 Reyes* 17:3). Un año, el tributo no llega. Se entera de que [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] ha pedido ayuda a [[Mitsrayim|Mitsřayim]]. Lo hace encerrar.
 
 ## Tres años ante Shoməřōn
 
-Después rodea Shoməřōn (*2 Reyes* 18:9). La ciudad cae al cabo de tres años, y sus habitantes son deportados. El versículo que cuenta la toma dice solo «el **mèlèkh** de ʾAshshūř», sin nombre (*2 Reyes* 17:6). No se sabe, pues, si Shalmanʾèsèř vio el fin del asedio, o si lo terminó otro.
+Después rodea [[Shomron|Shoməřōn]] (*2 Reyes* 18:9). La ciudad cae al cabo de tres años, y sus habitantes son deportados. El versículo que cuenta la toma dice solo «el **mèlèkh** de [[ʾAssur|ʾAshshūř]]», sin nombre (*2 Reyes* 17:6). No se sabe, pues, si Shalmanʾèsèř vio el fin del asedio, o si lo terminó otro.
 
-*Oseas* 10:14 habla de un Shalman que destruyó Béth ʾAřvéʾl un día de guerra. Quizá sea él, con el nombre acortado.
+*Oseas* 10:14 habla de un [[Shalman-qui-detruit-Bet-ʾArveʾl|Shalman]] que destruyó [[Bet-ʾArveʾl|Béth ʾAřvéʾl]] un día de guerra. Quizá sea él, con el nombre acortado.
 
 ## Cómo lo sabemos
 

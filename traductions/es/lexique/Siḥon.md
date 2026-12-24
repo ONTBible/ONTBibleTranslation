@@ -7,19 +7,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Sīḥōn* / סִיחוֹן). No se sabe qué significa este nombre.
 
 ## El mèlèkh de Ḥèshbōn
 
-Sīḥōn es un [[ʾEmori|ʾĔmořī]]. Es **mèlèkh**, es decir, reina, a oriente del Yařdén. Su ciudad se llama Ḥèshbōn.
+Sīḥōn es un [[ʾEmori|ʾĔmořī]]. Es **mèlèkh**, es decir, reina, a oriente del [[Yarden|Yařdén]]. Su ciudad se llama [[Ḥeshbon|Ḥèshbōn]].
 
-No la recibió de sus padres. Hizo la guerra a un **mèlèkh** de Mōʾāv y le tomó toda esa tierra, hasta el torrente del ʾAřnōn (*Números* 21:26). Los poetas hicieron con ello un canto, en el que un fuego sale de Ḥèshbōn y devora Mōʾāv (*Números* 21:28).
+No la recibió de sus padres. Hizo la guerra a un **mèlèkh** de [[Moʾav|Mōʾāv]] y le tomó toda esa tierra, hasta el torrente del [[ʾArnon|ʾAřnōn]] (*Números* 21:26). Los poetas hicieron con ello un canto, en el que un fuego sale de [[Ḥeshbon|Ḥèshbōn]] y devora [[Moʾav|Mōʾāv]] (*Números* 21:28).
 
 ## «Déjame pasar»
 
-Después de años en el desierto, [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] llega a su frontera. [[Mosheh|Moshèh]] le envía mensajeros con «*palabras de **shālōm***», palabras de paz (*Deuteronomio* 2:26).
+Después de años en el desierto, [[Yisraʾel|Yisřāʾél]] llega a su frontera. [[Mosheh|Moshèh]] le envía mensajeros con «*palabras de **shālōm***», palabras de paz (*Deuteronomio* 2:26).
 
 La petición es modesta. El pueblo se quedará en el camino principal. No entrará ni en los campos ni en las viñas. Pagará lo que coma, e incluso el agua que beba (*Deuteronomio* 2:27-28).
 
@@ -27,19 +27,19 @@ Sīḥōn se niega. El libro de los *Jueces* dice que no se fio (*Jueces* 11:20)
 
 ## La batalla de Yāhtsāh
 
-Reúne a todo su pueblo y sale al encuentro de ellos, hacia el desierto. Se combate en Yāhtsāh. Sīḥōn es vencido, y su tierra es tomada, del ʾAřnōn hasta el Yabboq (*Números* 21:23-24).
+Reúne a todo su pueblo y sale al encuentro de ellos, hacia el desierto. Se combate en [[Yahtsah|Yāhtsāh]]. Sīḥōn es vencido, y su tierra es tomada, del [[ʾArnon|ʾAřnōn]] hasta el [[Yabboq]] (*Números* 21:23-24).
 
-El *Deuteronomio* dice que no se dejó ningún sobreviviente en sus ciudades, ni siquiera los niños (*Deuteronomio* 2:34). ==El que había tomado Ḥèshbōn por la guerra la pierde por la guerra.==
+El *Deuteronomio* dice que no se dejó ningún sobreviviente en sus ciudades, ni siquiera los niños (*Deuteronomio* 2:34). ==El que había tomado [[Ḥeshbon|Ḥèshbōn]] por la guerra la pierde por la guerra.==
 
 ## A quién va su tierra
 
-Moshèh la reparte entre las tribus de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] y de [[Gad-fils-de-Yaʿaqov|Gād]], y la mitad de la de Mənashshèh (*Números* 32:33).
+[[Mosheh|Moshèh]] la reparte entre las tribus de [[Reʾuven|Řəʾūvén]] y de [[Gad-fils-de-Yaʿaqov|Gād]], y la mitad de la de [[Menashsheh|Mənashshèh]] (*Números* 32:33).
 
-Trescientos años más tarde, el **mèlèkh** de ʿAmmōn la reclama. [[Yiftaḥ|Yiftāḥ]] le responde: esa tierra no se le tomó a ʿAmmōn, sino a Sīḥōn, y porque Sīḥōn había atacado (*Jueces* 11:15-23).
+Trescientos años más tarde, el **mèlèkh** de [[ʿAmmon|ʿAmmōn]] la reclama. [[Yiftaḥ|Yiftāḥ]] le responde: esa tierra no se le tomó a [[ʿAmmon|ʿAmmōn]], sino a Sīḥōn, y porque Sīḥōn había atacado (*Jueces* 11:15-23).
 
 ## Un nombre que nadie olvida
 
-Se lo cita casi siempre con [[ʿOg|ʿŌg]], el **mèlèkh** del Bāshān, vencido justo después de él. La noticia de su derrota llega lejos. En Yəřīḥō, [[Raḥav|Řāḥāv]] habla de ella a los dos espías que esconde (*Josué* 2:10).
+Se lo cita casi siempre con [[ʿOg|ʿŌg]], el **mèlèkh** del [[Bashan|Bāshān]], vencido justo después de él. La noticia de su derrota llega lejos. En [[Yeriḥo|Yəřīḥō]], [[Raḥav|Řāḥāv]] habla de ella a los dos espías que esconde (*Josué* 2:10).
 
 Un salmo canta también esta victoria. Cada línea termina en él con el mismo estribillo: el **ḥèsèd** de **YHWH**, su fidelidad, dura siempre (*Salmos* 136:19).
 

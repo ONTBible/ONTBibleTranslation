@@ -4,15 +4,15 @@
 
 *pahl-TEE* — the stress is on *TEE*.
 
-## The shém
+## The **Shém**
 
 (*Paltī* / פַּלְטִי). The name comes from the verb *pālat*, to escape, to be put out of danger. *2 Samuel* 3:15 calls him Paltīʾél, a longer form: “deliverance of **ʾÉl**”.
 
 ## He follows her, weeping
 
-Dāwid is on the run. Shāʾūl takes back his daughter [[Mikhal|Mīkhal]], the **ʾishshāh** of Dāwid, and gives her to Paltī (*1 Samuel* 25:44). Years go by. Dāwid, now **mèlèkh**, king, at Ḥèvřōn, demands Mīkhal back. A son of Shāʾūl, ʾĪsh-Boshèth, sends for her to be taken from her husband's house.
+[[Dawid|Dāwid]] is on the run. [[Shaʾul-fils-de-Qish|Shāʾūl]] takes back his daughter [[Mikhal|Mīkhal]], the **ʾishshāh** of [[Dawid|Dāwid]], and gives her to Paltī (*1 Samuel* 25:44). Years go by. [[Dawid|Dāwid]], now **mèlèkh**, king, at [[Ḥevron|Ḥèvřōn]], demands [[Mikhal|Mīkhal]] back. A son of [[Shaʾul-fils-de-Qish|Shāʾūl]], [[ʾIsh-Boshet|ʾĪsh-Boshèth]], sends for her to be taken from her husband's house.
 
-==Paltī walks behind her and weeps all along the way==, as far as Baḥuřīm. There ʾAvnéř, the commander of the army, says to him: “*Go, turn back*” (*2 Samuel* 3:16). He turns back, and the text does not speak of him again.
+==Paltī walks behind her and weeps all along the way==, as far as [[Baḥurim|Baḥūřīm]]. There [[ʾAvner|ʾAvnéř]], the commander of the army, says to him: “*Go, turn back*” (*2 Samuel* 3:16). He turns back, and the text does not speak of him again.
 
 ## See also
 

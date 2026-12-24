@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yèshèvʾāv* / יֶשֶׁבְאָב): el sentido no es seguro. Al final, se reconoce *ʾāv*, el padre.
 
 ## El decimocuarto turno
 
-Los **kohănīm** descienden de los dos hijos de ʾAhăřon que tuvieron descendencia, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y [[ʾItamar|ʾĪthāmāř]]. El primero tiene dieciséis familias, el segundo ocho (*1 Crónicas* 24:4). La suerte lo mezcla todo. Yèshèvʾāv recibe el decimocuarto turno (*1 Crónicas* 24:13), y la lista no dice de qué lado viene. Nadie más lleva su nombre en la Biblia, y solo aparece en ella esta vez.
+Los **kohănīm** descienden de los dos hijos de [[ʾAharon|ʾAhăřon]] que tuvieron descendencia, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] y [[ʾItamar|ʾĪthāmāř]]. El primero tiene dieciséis familias, el segundo ocho (*1 Crónicas* 24:4). La suerte lo mezcla todo. Yèshèvʾāv recibe el decimocuarto turno (*1 Crónicas* 24:13), y la lista no dice de qué lado viene. Nadie más lleva su nombre en la Biblia, y solo aparece en ella esta vez.
 
 ## Cómo lo sabemos
 

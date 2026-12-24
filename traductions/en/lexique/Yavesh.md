@@ -7,17 +7,17 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yāvésh* / יָבֵשׁ). The name means “dry”, like land without water.
 
 ## A father, or a town?
 
-Yāvésh appears three times, always in the same wording: “[[Shallum-fils-de-Yavesh|Shallūm]], son of Yāvésh”. This Shallūm kills the **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] and takes his throne in Shoməřōn (*2 Kings* 15:10). He keeps it for a month. Then [[Menaḥem-fils-de-Gadi|Mənaḥém]] comes from Tiřtsāh and kills him in turn (*2 Kings* 15:13-14).
+Yāvésh appears three times, always in the same wording: “[[Shallum-fils-de-Yavesh|Shallūm]], son of Yāvésh”. This [[Shallum-fils-de-Yavesh|Shallūm]] kills the **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] and takes his throne in [[Shomron|Shoməřōn]] (*2 Kings* 15:10). He keeps it for a month. Then [[Menaḥem-fils-de-Gadi|Mənaḥém]] comes from [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] and kills him in turn (*2 Kings* 15:13-14).
 
 ## A city of the same name
 
-Yāvésh is also the name of a town, in the land of Gilʿād, east of the Yařdén. Its people had once taken in the body of the **mèlèkh** Shāʾūl (*1 Samuel* 31:11-13). “Son of Yāvésh” could therefore mean “man of Yāvésh”. The text does not say. It is usually read here as the name of a father.
+Yāvésh is also the name of a town, in the land of [[Gilʿad|Gilʿād]], east of the [[Yarden|Yařdén]]. Its people had once taken in the body of the **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 31:11-13). “Son of Yāvésh” could therefore mean “man of Yāvésh”. The text does not say. It is usually read here as the name of a father.
 
 ## See also
 

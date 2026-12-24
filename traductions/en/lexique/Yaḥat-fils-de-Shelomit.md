@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yaḥath* / יַחַת): we do not know what this name means.
 
 ## One line for two men
 
-The verse is very short. It names the family, that of [[Yitshar|Yitshāř]], then Shəlomōth, then Yaḥath (*1 Chronicles* 24:22). This Shəlomōth is called [[Shelomit-fils-de-Yitshar|Shəlomīth]] in the previous chapter. Yaḥath is his son, or one of his descendants. He represents his house when the Ləwiyyim draw lots for their service, “*like their brothers, the sons of ʾAhăřon*” (*1 Chronicles* 24:31). [[Yaḥat-fils-de-Shimʿi|Another Yaḥath]] is the head of a house among the descendants of Géřəshōn.
+The verse is very short. It names the family, that of [[Yitshar|Yitshāř]], then [[Shelomit-fils-de-Yitshar|Shəlomōth]], then Yaḥath (*1 Chronicles* 24:22). This [[Shelomit-fils-de-Yitshar|Shəlomōth]] is called [[Shelomit-fils-de-Yitshar|Shəlomīth]] in the previous chapter. Yaḥath is his son, or one of his descendants. He represents his house when the [[Lewi|Ləwiyyim]] draw lots for their service, “*like their brothers, the sons of [[ʾAharon|ʾAhăřon]]*” (*1 Chronicles* 24:31). [[Yaḥat-fils-de-Shimʿi|Another Yaḥath]] is the head of a house among the descendants of [[Gereshon|Géřəshōn]].
 
 ## See also
 
@@ -21,8 +21,9 @@ House: [[Shelomit-fils-de-Yitshar|Shəlomīth]], the father.
 
 ## The same name
 
-Three other people bear it.
+Four other people bear it.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, ancestor of ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, son of Shimʿī]]
 - [[Yaḥat-fils-de-Reʾayah|Yaḥath, son of Řəʾāyāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, overseer of the work on the Temple]]

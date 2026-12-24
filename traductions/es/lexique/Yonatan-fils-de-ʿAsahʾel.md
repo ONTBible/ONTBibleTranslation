@@ -7,13 +7,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) significa «**YHWH** ha dado». *Yō* es una forma corta de **YHWH**.
 
 ## Una sola frase sobre él
 
-Todos los hombres de Yəhūdāh y de Binyāmin están reunidos ante la casa de Dios. En voz alta, prometen separarse de sus mujeres extranjeras. El relato nombra entonces a Yōnāthān, hijo de [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]], y a [[Yaḥzeyah|Yaḥzəyāh]] (*Esdras* 10:15).
+Todos los hombres de [[Yehudah|Yəhūdāh]] y de [[Binyamin|Binyāmin]] están reunidos ante la casa de Dios. En voz alta, prometen separarse de sus mujeres extranjeras. El relato nombra entonces a Yōnāthān, hijo de [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]], y a [[Yaḥzeyah|Yaḥzəyāh]] (*Esdras* 10:15).
 
 ¿Se oponen a que se despida a las mujeres, o dirigen la investigación? Las palabras hebreas permiten las dos cosas. Si dijeron que no, son casi los únicos. Sus razones no se cuentan.
 

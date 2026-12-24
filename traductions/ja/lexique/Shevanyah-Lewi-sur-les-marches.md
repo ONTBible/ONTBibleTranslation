@@ -1,0 +1,47 @@
+# Shəvanyāh、階段の上のLéwī
+
+## 発音
+
+*she-van-YA* — *YA*を強く発音します。
+
+- *sh*：「シャ」の最初の音です。
+- *she*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
+- *n*：はっきり聞こえます。「ア」と言ってから、舌先を上の歯ぐきにつけて*n*で止めます。語の終わりの「ン」のように、舌を浮かせたままにはしません。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Shəvanyāh* / שְׁבַנְיָה)。この名の意味は、はっきりとは分かっていません。終わりのYāhは**YHWH**の短い形です。
+
+## 叫び、それからたたえる
+
+Shəvanyāhは、神殿で仕える部族、[[Lewi|Léwī]]の人です。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代に、[[Yerushalayim|Yəřūshālayim]]で暮らしています。第七の月の二十四日、民は粗布をまとって断食します。八人の[[Lewi|Ləwiyyim]]が段に上り、**YHWH**に向かって叫びます。Shəvanyāhは四番目です（*ネヘミヤ記* 9:4）。
+
+そのすぐ後に、八人の[[Lewi|Ləwiyyim]]が、立って**YHWH**をたたえるように人々に言います。みなが同じ顔ぶれではありません。Shəvanyāhはどちらの組にもいて、今度は終わりから二番目、[[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]]の前です（*ネヘミヤ記* 9:5）。
+
+## 書面にした約束
+
+祈りの終わりに、誓約が書かれます。長たち、[[Lewi|Ləwiyyim]]、**kohănīm**が、署名の代わりになる印を押します。Shəvanyāhの名は、初めの三人の[[Lewi|Ləwiyyim]]のすぐ後、[[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]]の前に来ます（*ネヘミヤ記* 10:11 (10:10)）。
+
+Shəvanyāhという名の三人が、この文書に印を押しています。彼と、[[Shevanyah-Lewi-nomme-apres-Shereveyah|もう一人のLéwīの人]]と、[[Shevanyah-kohen-chef-de-famille|kohén]]です。
+
+## 同じ名の人
+
+ほかに2人がこの名を持っています。
+
+- [[Shevanyah-Lewi-nomme-apres-Shereveyah|Shəvanyāh、Shéřévəyāhの次に挙げられるLéwī]]
+- [[Shevanyah-kohen-chef-de-famille|Shəvanyāh、一族の長であるkohén]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は3回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שְׁבַנְיָהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、7645番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · שְׁבַנְיָה
+
+この名を持つ人は何人もいます。7645番は、その全員に共通の番号です。

@@ -8,15 +8,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) significa «**ʾÉl** ha oído». **ʾÉl** es el nombre de Dios en singular.
 
 ## El final de la lista
 
-La larga descendencia comenzada con el servidor Yařḥāʿ se detiene aquí. ʾĔlīshāmāʿ, hijo de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], es el decimotercer y último nombre (*1 Crónicas* 2:41).
+La larga descendencia comenzada con el servidor [[Yarḥaʿ|Yařḥāʿ]] se detiene aquí. ʾĔlīshāmāʿ, hijo de [[Yeqamyah-fils-de-Shallum|Yəqamyāh]], es el decimotercer y último nombre (*1 Crónicas* 2:41).
 
-Una lista se detiene a menudo en el momento en que fue redactada. ʾĔlīshāmāʿ, o sus hijos, necesitaban quizá mostrar de dónde venían: de Yəhūdāh, por la hija de Shéshān. Es una suposición. El libro pasa enseguida a los hijos de Kālév.
+Una lista se detiene a menudo en el momento en que fue redactada. ʾĔlīshāmāʿ, o sus hijos, necesitaban quizá mostrar de dónde venían: de [[Yehudah|Yəhūdāh]], por la hija de [[Sheshan|Shéshān]]. Es una suposición. El libro pasa enseguida a los hijos de [[Kalev-fils-de-Ḥetsron|Kālév]].
 
 ## Ver también
 

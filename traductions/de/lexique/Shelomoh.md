@@ -8,9 +8,9 @@
 - *sche*: ein ganz kurzes *e*, fast verschluckt, wie das letzte *e* in „habe“.
 - *h*: am Wortende hört man es nicht.
 
-## Der shém
+## Der **Shém**
 
-(*Shəlomoh* / שְׁלֹמֹה) — gebaut auf der Wurzel ש־ל־ם, der von **shālōm**: was ganz ist, wem nichts fehlt. Das Korpus liest den Namen selbst so. Vor der Geburt sagt **YHWH** zu [[Dāwid]]: Sein Sohn wird ein **ʾīsh** der Ruhe sein, ==denn Shəlomoh wird sein Name sein, und ich werde Yisřāʾél in seinen Tagen **shālōm** und Stille geben== (*1. Chronik* 22:9).
+(*Shəlomoh* / שְׁלֹמֹה) — gebaut auf der Wurzel ש־ל־ם, der von **shālōm**: was ganz ist, wem nichts fehlt. Das Korpus liest den Namen selbst so. Vor der Geburt sagt **YHWH** zu [[Dāwid]]: Sein Sohn wird ein **ʾīsh** der Ruhe sein, ==denn Shəlomoh wird sein Name sein, und ich werde [[Yisraʾel|Yisřāʾél]] in seinen Tagen **shālōm** und Stille geben== (*1. Chronik* 22:9).
 
 Eine andere Lesart wurde vorgeschlagen, ausgehend vom Verb derselben Wurzel, *shillém* — ==zurückgeben, ersetzen==. Das Kind kommt nach dem Tod des ersten Sohnes von [[Bat-Shevaʿ|Bath-Shèvaʿ]] zur Welt, und sein Name würde sagen, ==was diesen Verlust ersetzt==. Die Erzählung von der Geburt sagt es nicht.
 
@@ -28,7 +28,7 @@ Er ist jung, und er ist König. In [[Givʿōn]] spricht **YHWH** nachts im Traum
 
 Zwei Frauen kommen zu ihm, mit einem lebenden und einem toten Kind. Jede sagt: Das lebende ist meins. Er verlangt ein Schwert und befiehlt, das Kind in zwei Teile zu schneiden. Die eine schreit auf, weil ==ihr Innerstes für ihren Sohn brennt==: Gebt es ihr, aber tötet es nicht (3:26).
 
-Ganz Yisřāʾél erfährt davon und sieht, ==dass die **ḥokhmāh** von **ʾĔlohīm** in ihm ist, um den **mishpāt** zu tun== (3:28). Die **ḥokhmāh** ist hier kein Wissen: Sie ist ==das, was ein Urteil ans Ziel bringt==.
+Ganz [[Yisraʾel|Yisřāʾél]] erfährt davon und sieht, ==dass die **ḥokhmāh** von **ʾĔlohīm** in ihm ist, um den **mishpāt** zu tun== (3:28). Die **ḥokhmāh** ist hier kein Wissen: Sie ist ==das, was ein Urteil ans Ziel bringt==.
 
 ## Das Haus, das er baut
 
@@ -46,7 +46,7 @@ Nach ihm zerreißt die **mamlākhāh**. [[ʾĂḥiyyāh]], der **nāvīʾ**, zer
 
 ## Was man ihm zuschreibt
 
-*Mishlé* beginnt mit ==den Sprüchen von Shəlomoh, Sohn von Dāwid== (*Sprichwörter* 1:1), und einen Teil davon haben die Leute von [[Ḥizqiyyāhū]] abgeschrieben (25:1). Das Hohelied heißt ==von Shəlomoh== (*Hoheslied* 1:1), und zwei Psalmen tragen seinen Namen (*Psalmen* 72 und 127). [[Qohelet|Qohèlèth]] nennt sich ==Sohn von Dāwid, König in Yəřūshālayim== (*Kohelet* 1:1). ==Er sagt seinen Namen nicht.== Die Überlieferung hat ihn als Shəlomoh gelesen; der Text nennt ihn nicht.
+*Mishlé* beginnt mit ==den Sprüchen von Shəlomoh, Sohn von [[Dawid|Dāwid]]== (*Sprichwörter* 1:1), und einen Teil davon haben die Leute von [[Ḥizqiyyāhū]] abgeschrieben (25:1). Das Hohelied heißt ==von Shəlomoh== (*Hoheslied* 1:1), und zwei Psalmen tragen seinen Namen (*Psalmen* 72 und 127). [[Qohelet|Qohèlèth]] nennt sich ==Sohn von [[Dawid|Dāwid]], König in [[Yerushalayim|Yəřūshālayim]]== (*Kohelet* 1:1). ==Er sagt seinen Namen nicht.== Die Überlieferung hat ihn als Shəlomoh gelesen; der Text nennt ihn nicht.
 
 ## In den Bəsōřōth
 

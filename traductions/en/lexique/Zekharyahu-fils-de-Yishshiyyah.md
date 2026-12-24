@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”. Yāhū is a short form of **YHWH**.
 
 ## Two cousins in a row
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] has two brothers among his descendants, Mīkhāh and [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]. Each has a house. The first is represented by [[Shamir|Shāmīř]], the second by Zəkhařyāhū (*1 Chronicles* 24:25). They draw lots with the other Ləwiyyim, in front of [[Dawid|Dāwid]]. Zəkhařyāhū is one of the most frequent names in the Bible. Several other Ləwiyyim bear it in the same period, among them a musician and a gatekeeper.
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] has two brothers among his descendants, [[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]] and [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]]. Each has a house. The first is represented by [[Shamir|Shāmīř]], the second by Zəkhařyāhū (*1 Chronicles* 24:25). They draw lots with the other [[Lewi|Ləwiyyim]], in front of [[Dawid|Dāwid]]. Zəkhařyāhū is one of the most frequent names in the Bible. Several other [[Lewi|Ləwiyyim]] bear it in the same period, among them a musician and a gatekeeper.
 
 ## See also
 

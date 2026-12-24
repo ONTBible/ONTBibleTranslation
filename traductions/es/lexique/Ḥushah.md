@@ -9,15 +9,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥūshāh* / חוּשָׁה). El nombre viene quizá del verbo *ḥūsh*, apresurarse.
 
 ## Un hijo, o un pueblo
 
-El versículo lo nombra como a un hijo: «*ʿÉzèř, padre de Ḥūshāh*» (*1 Crónicas* 4:4). Pero Ḥūshāh es también un lugar, en Yəhūdāh. En estas listas, un pueblo se escribe a menudo como el hijo de quien lo fundó, aquí [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+El versículo lo nombra como a un hijo: «[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]*, padre de Ḥūshāh*» (*1 Crónicas* 4:4). Pero Ḥūshāh es también un lugar, en [[Yehudah|Yəhūdāh]]. En estas listas, un pueblo se escribe a menudo como el hijo de quien lo fundó, aquí [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
-Un hombre de allí se hizo un nombre: Sibbəkhay el Ḥushāthī, un combatiente de Dāwid. Mató a Saf, un descendiente de gigantes, en una guerra contra los Pəlishtīm (*2 Samuel* 21:18).
+Un hombre de allí se hizo un nombre: [[Sibbekhay|Sibbəkhay]] el Ḥushāthī, un combatiente de [[Dawid|Dāwid]]. Mató a [[Saf]], un descendiente de gigantes, en una guerra contra los [[Pelishtim|Pəlishtīm]] (*2 Samuel* 21:18).
 
 ## Ver también
 

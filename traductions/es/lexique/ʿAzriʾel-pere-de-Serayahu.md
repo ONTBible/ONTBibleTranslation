@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*ʿAzřīʾél* / עַזְרִיאֵל) significa «mi ayuda es **ʾÉl**».
 
 ## Un nombre en una orden de arresto
 
-El hijo de ʿAzřīʾél, [[Serayahu|Səřāyāhū]], sirve al **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Con otros dos, debe apresar a Bāřūkh y a Yiřməyāhū después del asunto del rollo quemado (*Jeremías* 36:26). No los encontrarán.
+El hijo de ʿAzřīʾél, [[Serayahu|Səřāyāhū]], sirve al **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Con otros dos, debe apresar a [[Barukh|Bāřūkh]] y a [[Yirmeyahu|Yiřməyāhū]] después del asunto del rollo quemado (*Jeremías* 36:26). No los encontrarán.
 
 Del padre, el texto solo conserva el nombre.
 

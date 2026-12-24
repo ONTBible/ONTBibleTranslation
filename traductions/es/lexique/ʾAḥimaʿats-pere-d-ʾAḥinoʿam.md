@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīmaʿats* / אֲחִימַעַץ). El nombre significa «mi hermano es ira».
 
 ## El suegro del mèlèkh
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] acaba de llegar a ser **mèlèkh**, y el relato presenta a los que lo rodean. Su **ʾishshāh** es «*ʾĂḥīnoʿam, hija de ʾĂḥīmaʿats*» (*1 Samuel* 14:50). Es todo lo que se sabe de este hombre: su hija se casó con el primer **mèlèkh** de Yisřāʾél. No se indican su ciudad ni su tribu.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] acaba de llegar a ser **mèlèkh**, y el relato presenta a los que lo rodean. Su **ʾishshāh** es «[[ʾAḥinoʿam-fille-d-ʾAḥimaʿats|ʾĂḥīnoʿam]]*, hija de ʾĂḥīmaʿats*» (*1 Samuel* 14:50). Es todo lo que se sabe de este hombre: su hija se casó con el primer **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. No se indican su ciudad ni su tribu.
 
-Otro ʾĂḥīmaʿats es más conocido. Es el hijo del **kohén** Tsādōq, un corredor veloz al servicio de Dāwid.
+Otro [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] es más conocido. Es el hijo del **kohén** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], un corredor veloz al servicio de [[Dawid|Dāwid]].
 
 ## Ver también
 

@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) means “**YHWH** has shown his favor”.
 
 ## A well-placed marriage
 
-His father [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] is called “*the ʿAmmonī*”, from the people of ʿAmmōn (*Nehemiah* 2:10). He fights against the work on the wall. Yet his son bears a name that speaks of **YHWH**.
+His father [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] is called “*the [[ʿAmmon|ʿAmmonī]]*”, from the people of [[ʿAmmon|ʿAmmōn]] (*Nehemiah* 2:10). He fights against the work on the wall. Yet his son bears a name that speaks of **YHWH**.
 
-Yəhōḥānān married the daughter of [[Meshullam-fils-de-Berekhyah|Məshullām]], a man who repaired two sections of this same wall (*Nehemiah* 3:4 and 3:30). ==The enemy's family and a builder's family are now one.== Through marriages like this, many people of Yəhūdāh are bound to Tōviyyāh by oath (*Nehemiah* 6:18).
+Yəhōḥānān married the daughter of [[Meshullam-fils-de-Berekhyah|Məshullām]], a man who repaired two sections of this same wall (*Nehemiah* 3:4 and 3:30). ==The enemy's family and a builder's family are now one.== Through marriages like this, many people of [[Yehudah|Yəhūdāh]] are bound to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] by oath (*Nehemiah* 6:18).
 
 ## See also
 
@@ -25,11 +25,10 @@ House: [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], the father.
 
 ## The same name
 
-Nine other people bear it.
+Eight other people bear it.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer of Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]

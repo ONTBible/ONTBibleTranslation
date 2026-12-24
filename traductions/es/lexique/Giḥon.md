@@ -8,7 +8,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 *Gīḥōn* (*Gīḥōn* / גִּיחוֹן) viene del verbo *gīaḥ* (*gīaḥ* / גִּיחַ), ==brotar==. *Job* 38:8 lo emplea para el mar que sale de golpe, como un niño que nace: «*cuando brotaba del seno*». El nombre dice lo que hace el agua.
 
@@ -22,9 +22,9 @@ Esta lectura plantea un problema. El Nilo no sale del mismo lugar que el Tigris 
 
 ## La fuente de Yəřūshālayim
 
-Otro Gīḥōn, muy pequeño, cuenta mucho en la historia de Yisřāʾél. Es ==una fuente muy cerca de Yəřūshālayim==, en el valle.
+Otro Gīḥōn, muy pequeño, cuenta mucho en la historia de [[Yisraʾel|Yisřāʾél]]. Es ==una fuente muy cerca de [[Yerushalayim|Yəřūshālayim]]==, en el valle.
 
-El rey Dāwid es viejo. Hace montar a su hijo Shəlomoh en su propia mula y dice: «*háganlo bajar a Gīḥōn*» (*1 Reyes* 1:33). Es allí donde Tsādōq el **kohén** lo unge como rey, y donde el pueblo grita su alegría. Más tarde, el rey Yəḥizqiyyāhū tapa la salida de las aguas del Gīḥōn y las conduce hacia la ciudad (*2 Crónicas* 32:30).
+El rey [[Dawid|Dāwid]] es viejo. Hace montar a su hijo [[Shelomoh|Shəlomoh]] en su propia mula y dice: «*háganlo bajar a Gīḥōn*» (*1 Reyes* 1:33). Es allí donde [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] el **kohén** lo unge como rey, y donde el pueblo grita su alegría. Más tarde, el rey [[Ḥizqiyyahu|Yəḥizqiyyāhū]] tapa la salida de las aguas del Gīḥōn y las conduce hacia la ciudad (*2 Crónicas* 32:30).
 
 El río del jardín y la fuente de la ciudad llevan el mismo nombre. El texto no los relaciona. El verbo «brotar» basta para explicar los dos.
 

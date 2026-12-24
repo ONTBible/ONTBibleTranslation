@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Səřāyāh* / שְׂרָיָה) means “Yāh holds firm”. *Yāh* is a short form of **YHWH**.
 
 ## The leader of a troop at Mitspāh
 
-Yəřūshālayim has been taken, but armed men are still in the countryside. They learn that Bāvèl has appointed a governor, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Their commanders come to see him at Mitspāh, and Səřāyāh is one of them (*2 Kings* 25:23).
+[[Yerushalayim|Yəřūshālayim]] has been taken, but armed men are still in the countryside. They learn that [[Bavel|Bāvèl]] has appointed a governor, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Their commanders come to see him at [[Mitspah|Mitspāh]], and Səřāyāh is one of them (*2 Kings* 25:23).
 
-Gədalyāhū swears to them that they can live in peace in the land. He tells them to bring in the wine, the summer fruit and the oil (*Jeremiah* 40:10). The text does not say what becomes of Səřāyāh after the murder of the governor.
+[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] swears to them that they can live in peace in the land. He tells them to bring in the wine, the summer fruit and the oil (*Jeremiah* 40:10). The text does not say what becomes of Səřāyāh after the murder of the governor.
 
 ## See also
 

@@ -6,15 +6,15 @@
 
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 
-## The shém
+## The **Shém**
 
 (*Rodē* / Ῥόδη). It is a Greek name: “rose”, the flower.
 
 ## She forgets to open
 
-Rodē is a young servant girl, in Yəřūshālayim. The house is full of disciples who are praying for Kéfāʾ, in prison. Someone knocks at the door. She goes to listen for who is there (*Acts of the Apostles* 12:13).
+Rodē is a young servant girl, in [[Yerushalayim|Yəřūshālayim]]. The house is full of disciples who are praying for [[Kefaʾ|Kéfāʾ]], in prison. Someone knocks at the door. She goes to listen for who is there (*Acts of the Apostles* 12:13).
 
-She recognizes the voice of [[Kefaʾ|Kéfāʾ]]. ==In her joy, she does not open: she runs to announce that he is outside.== “*You are mad*”, they tell her. She insists. Then they think it is a **malʾākh**, one who is sent (*Acts of the Apostles* 12:15). Meanwhile, Kéfāʾ goes on knocking. At last they open: Rodē was right.
+She recognizes the voice of [[Kefaʾ|Kéfāʾ]]. ==In her joy, she does not open: she runs to announce that he is outside.== “*You are mad*”, they tell her. She insists. Then they think it is a **malʾākh**, one who is sent (*Acts of the Apostles* 12:15). Meanwhile, [[Kefaʾ|Kéfāʾ]] goes on knocking. At last they open: Rodē was right.
 
 ## How we know this
 

@@ -6,23 +6,23 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל). The name means “**YHWH** is **ʾÉl**”, **YHWH** is God. *Yō* is a short form of **YHWH**.
 
 ## The eldest son
 
-[[Shemuʾel|Shəmūʾél]] spent his life going from town to town to give judgment. When he is old, he hands this task over to his sons. Yōʾél is the eldest. With [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], he judges in Bəʾéř Shèvaʿ.
+[[Shemuʾel|Shəmūʾél]] spent his life going from town to town to give judgment. When he is old, he hands this task over to his sons. Yōʾél is the eldest. With [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]], he judges in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]].
 
 Both of them accept money to twist their decisions (*1 Samuel* 8:3). The elders complain about it to their father and demand a **mèlèkh**.
 
 ## The father of a singer
 
-*Chronicles* gives another picture of him. His son [[Heman-le-chanteur|Hémān]] is a singer whom Dāwid appoints for the service of the house of **YHWH**: “*Hémān the singer, son of Yōʾél, son of Shəmūʾél*” (*1 Chronicles* 6:18 (6:33)). The grandson of Shəmūʾél sings where the ark has found its place.
+*Chronicles* gives another picture of him. His son [[Heman-le-chanteur|Hémān]] is a singer whom [[Dawid|Dāwid]] appoints for the service of the house of **YHWH**: “[[Heman-le-chanteur|Hémān]] *the singer, son of Yōʾél, son of [[Shemuʾel|Shəmūʾél]]*” (*1 Chronicles* 6:18 (6:33)). The grandson of [[Shemuʾel|Shəmūʾél]] sings where the ark of **YHWH** has found its place.
 
 ## A name that fell out of the text
 
-One verse raises a difficulty. The list of the sons of Shəmūʾél says in Hebrew: “*the firstborn Washnī, and ʾĂviyyāh*” (*1 Chronicles* 6:13 (6:28)). Now *washnī* looks very much like the word that means “and the second”. The name of Yōʾél was probably lost in copying. The first reading was: the firstborn Yōʾél, and the second ʾĂviyyāh.
+One verse raises a difficulty. The list of the sons of [[Shemuʾel|Shəmūʾél]] says in Hebrew: “*the firstborn Washnī, and [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]]*” (*1 Chronicles* 6:13 (6:28)). Now *washnī* looks very much like the word that means “and the second”. The name of Yōʾél was probably lost in copying. The first reading was: the firstborn Yōʾél, and the second [[ʾAviyyah-fils-de-Shemuʾel|ʾĂviyyāh]].
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Hōdiyyāh* / הוֹדִיָּה). El nombre significa «Yāh es mi esplendor». *Yāh* es una forma corta de **YHWH**.
 
 ## Una frase que se lee de dos maneras
 
-El versículo dice: «*y los hijos de la **ʾishshāh** de Hōdiyyāh, hermana de Naḥam*» (*1 Crónicas* 4:19). Se puede entender que Hōdiyyāh es un hombre, y que su mujer, sin nombre, es la hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]. Se puede entender también que Hōdiyyāh es la mujer misma. En todas las demás partes, este nombre lo llevan hombres.
+El versículo dice: «*y los hijos de la **ʾishshāh** de Hōdiyyāh, hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]*» (*1 Crónicas* 4:19). Se puede entender que Hōdiyyāh es un hombre, y que su mujer, sin nombre, es la hermana de [[Naḥam-fils-de-Hodiyyah|Naḥam]]. Se puede entender también que Hōdiyyāh es la mujer misma. En todas las demás partes, este nombre lo llevan hombres.
 
-Dos ciudades de Yəhūdāh están ligadas a sus hijos: Qəʿīlāh y ʾÈshtəmoaʿ.
+Dos ciudades de [[Yehudah|Yəhūdāh]] están ligadas a sus hijos: [[Qeʿilah|Qəʿīlāh]] y [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]].
 
 ## Ver también
 
@@ -23,7 +23,7 @@ Su hermano: [[Naḥam-fils-de-Hodiyyah|Naḥam]].
 
 Su **ʾīsh**: [[Yishbaḥ]].
 
-Su hijo: Gařmī.
+Su hijo: [[Garmi|Gařmī]].
 
 ## El mismo nombre
 

@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yōʿāsh* / יוֹעָשׁ) significa «**YHWH** ha venido en ayuda».
 
 ## El aceite
 
-El aceite de oliva sirve para todo: comer, alumbrarse, cuidarse la piel. Yōʿāsh está a cargo de las reservas de aceite del **mèlèkh** Dāwid (*1 Crónicas* 27:28). El versículo nombra primero al que se ocupa de los árboles, [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]], y luego al que guarda el aceite. A Yōʿāsh se lo nombra solo, sin su padre ni su ciudad. En esta lista, todos los demás tienen lo uno o lo otro.
+El aceite de oliva sirve para todo: comer, alumbrarse, cuidarse la piel. Yōʿāsh está a cargo de las reservas de aceite del **mèlèkh** [[Dawid|Dāwid]] (*1 Crónicas* 27:28). El versículo nombra primero al que se ocupa de los árboles, [[Baʿal-Ḥanan-gardien-des-oliviers-de-Dawid|Baʿal Ḥānān]], y luego al que guarda el aceite. A Yōʿāsh se lo nombra solo, sin su padre ni su ciudad. En esta lista, todos los demás tienen lo uno o lo otro.
 
 ## El mismo nombre
 

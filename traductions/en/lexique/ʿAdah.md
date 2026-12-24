@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 *ʿĀdāh* (*ʿĀdāh* / עָדָה) lets us hear the verb “to adorn oneself”. It is that of the bride who “*adorns herself with her jewels*” (*Isaiah* 61:10). ==The ornament==: that is what we hear in Hebrew.
 
@@ -33,7 +33,7 @@ He sings to them that he has killed a man for a wound. The text does not say wha
 
 ## Another ʿĀdāh
 
-Long afterward, ʿÉsāw, the brother of Yaʿăqov, marries a woman of the same name, the daughter of a man of [[Ḥet|Ḥéth]] (*Genesis* 36:2). She is another person.
+Long afterward, [[ʿEsaw|ʿÉsāw]], the brother of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], marries a woman of the same name, the daughter of a man of [[Ḥet|Ḥéth]] (*Genesis* 36:2). She is another person.
 
 ## See also
 

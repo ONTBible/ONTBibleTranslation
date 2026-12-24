@@ -8,15 +8,15 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de **YHWH**».
 
 ## Habitante de Yəřūshālayim
 
-El libro de *Nehemías* da los nombres de los jefes que viven en la ciudad después de la reparación de los muros. Para la tribu de Yəhūdāh, cita a dos: [[ʿAtayah|ʿĂthāyāh]], luego Maʿăséyāh, con siete nombres de antepasados (*Nehemías* 11:5).
+El libro de *Nehemías* da los nombres de los jefes que viven en la ciudad después de la reparación de los muros. Para la tribu de [[Yehudah|Yəhūdāh]], cita a dos: [[ʿAtayah|ʿĂthāyāh]], luego Maʿăséyāh, con siete nombres de antepasados (*Nehemías* 11:5).
 
-Una lista del libro de las *Crónicas* se parece mucho a esta. En ese lugar, nombra a «*ʿĂsāyāh, el primogénito*», del grupo de los Shīlōnī (*1 Crónicas* 9:5). Los dos nombres son cercanos. Es quizá el mismo hombre.
+Una lista del libro de las *Crónicas* se parece mucho a esta. En ese lugar, nombra a «[[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh]]*, el primogénito*», del grupo de los [[Shiloh|Shīlōnī]] (*1 Crónicas* 9:5). Los dos nombres son cercanos. Es quizá el mismo hombre.
 
 ## Ver también
 

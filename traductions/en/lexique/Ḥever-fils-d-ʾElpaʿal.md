@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥèvèř* / חֶבֶר). It is also a word in Hebrew: *ḥèvèř*, a group of people bound together.
 
 ## Four names in one verse
 
-The verse holds four names: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] and Ḥèvèř (*1 Chronicles* 8:17). They are sons of [[ʾElpaʿal|ʾÈlpaʿal]], of the tribe of Binyāmin, a family settled in Yəřūshālayim (*1 Chronicles* 8:28).
+The verse holds four names: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] and Ḥèvèř (*1 Chronicles* 8:17). They are sons of [[ʾElpaʿal|ʾÈlpaʿal]], of the tribe of [[Binyamin|Binyāmin]], a family settled in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
 
-[[Ḥever-le-Qeni|Another Ḥèvèř]] is better known. It is in the tent of his **ʾishshāh**, Yāʿél, that the enemy commander Sīsəřāʾ came to hide (*Judges* 4:17).
+[[Ḥever-le-Qeni|Another Ḥèvèř]] is better known. It is in the tent of his **ʾishshāh**, [[Yaʿel|Yāʿél]], that the enemy commander [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] came to hide (*Judges* 4:17).
 
 ## See also
 

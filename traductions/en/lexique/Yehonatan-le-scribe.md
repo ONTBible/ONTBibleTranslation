@@ -9,7 +9,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) means “**YHWH** has given”.
 
@@ -21,7 +21,7 @@ He is put into a hole dug under the house, in vaulted cellars. He stays there a 
 
 ## Do not send me back there
 
-The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] has him brought in secret to question him. Yiřməyāhū takes the opportunity: “*Do not send me back to the house of Yəhōnāthān the scribe, so that I do not die there*” (*Jeremiah* 37:20). He succeeds in being kept in a courtyard, with one loaf of bread a day.
+The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] has him brought in secret to question him. [[Yirmeyahu|Yiřməyāhū]] takes the opportunity: “*Do not send me back to the house of Yəhōnāthān the scribe, so that I do not die there*” (*Jeremiah* 37:20). He succeeds in being kept in a courtyard, with one loaf of bread a day.
 
 Later, the **mèlèkh** speaks to him again in hiding. If anyone questions you, he tells him, answer that you were begging me not to send you back to Yəhōnāthān's (*Jeremiah* 38:26). Everyone believes him. What the scribe himself did, the text does not tell.
 
@@ -29,7 +29,7 @@ Later, the **mèlèkh** speaks to him again in hiding. If anyone questions you, 
 
 Six other people bear it.
 
-- [[Yonatan|Yōnāthān, son of ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, son of ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of Shəmaʿyāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, sent by Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, son of Géřəshom]]

@@ -7,15 +7,15 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Flegōn* / Φλέγων). El nombre es griego y significa «el que arde», como una llama.
 
 ## Entre dos nombres
 
-Flegōn viene en segundo lugar en un grupo de cinco, después de [[Asunkritos]] y antes de [[Hermes|Hermēs]] (*Romanos* 16:14). Viven en Rōmē, y otros hermanos están con ellos.
+Flegōn viene en segundo lugar en un grupo de cinco, después de [[Asunkritos]] y antes de [[Hermes|Hermēs]] (*Romanos* 16:14). Viven en [[Rome|Rōmē]], y otros hermanos están con ellos.
 
-Shāʾūl aún no ha ido nunca a esa ciudad cuando escribe: dice su deseo de venir por fin a ella (*Romanos* 15:23). ¿Conoció a Flegōn en otro lugar, o solo oyó su nombre? La carta no lo precisa.
+[[Shaʾul-de-Tarsos|Shāʾūl]] aún no ha ido nunca a esa ciudad cuando escribe: dice su deseo de venir por fin a ella (*Romanos* 15:23). ¿Conoció a Flegōn en otro lugar, o solo oyó su nombre? La carta no lo precisa.
 
 ## Cómo lo sabemos
 

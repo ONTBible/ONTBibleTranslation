@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי) viene de *zākhař*, acordarse.
 
 ## El padre del guardián
 
-Zikhřī desciende de Moshèh por ʾĔlīʿèzèř. Es hijo de [[Yoram-fils-de-Yeshaʿyahu|Yořām]] (*1 Crónicas* 26:25). La Biblia no cuenta nada de él, pero se conoce el trabajo de su hijo [[Shelomot-fils-de-Zikhri|Shəlomōth]]. Con sus hermanos, guarda todo lo que Dāwid y sus jefes ofrecieron a **YHWH** después de sus guerras (*1 Crónicas* 26:26). Esos hermanos son quizá otros hijos de Zikhřī. La palabra puede designar también a unos parientes.
+Zikhřī desciende de [[Mosheh|Moshèh]] por [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. Es hijo de [[Yoram-fils-de-Yeshaʿyahu|Yořām]] (*1 Crónicas* 26:25). La Biblia no cuenta nada de él, pero se conoce el trabajo de su hijo [[Shelomot-fils-de-Zikhri|Shəlomōth]]. Con sus hermanos, guarda todo lo que [[Dawid|Dāwid]] y sus jefes ofrecieron a **YHWH** después de sus guerras (*1 Crónicas* 26:26). Esos hermanos son quizá otros hijos de Zikhřī. La palabra puede designar también a unos parientes.
 
 ## Ver también
 

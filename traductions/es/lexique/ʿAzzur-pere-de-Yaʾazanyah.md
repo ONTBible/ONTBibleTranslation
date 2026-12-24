@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿAzzuř* / עַזֻּר). El nombre viene de *ʿāzař*, ayudar. Significa algo como «ayudado» o «el que ayuda».
 
 ## En la puerta del oriente
 
-A ʿAzzuř solo se lo conoce por su hijo. Yəḥèzqéʾl, llevado en visión a Yəřūshālayim, ve a veinticinco hombres reunidos en la puerta oriental del templo. Reconoce a dos y los nombra con su padre: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]], hijo de ʿAzzuř, y [[Pelatyahu|Pəlatyāhū]], hijo de Bənāyāhū (*Ezequiel* 11:1).
+A ʿAzzuř solo se lo conoce por su hijo. [[Yeḥezqeʾl|Yəḥèzqéʾl]], llevado en visión a [[Yerushalayim|Yəřūshālayim]], ve a veinticinco hombres reunidos en la puerta oriental del templo. Reconoce a dos y los nombra con su padre: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]], hijo de ʿAzzuř, y [[Pelatyahu|Pəlatyāhū]], hijo de [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] (*Ezequiel* 11:1).
 
 Esos hombres dirigen al pueblo, y lo aconsejan mal. El texto no dice qué hacía el propio ʿAzzuř.
 

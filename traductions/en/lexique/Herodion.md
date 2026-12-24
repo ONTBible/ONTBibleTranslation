@@ -8,15 +8,15 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Hērōdiōn* / Ἡρωδίων). The name is formed from that of Hērōdēs, borne by several kings of the land of Yəhūdāh. We do not know why he was given it.
+(*Hērōdiōn* / Ἡρωδίων). The name is formed from that of Hērōdēs, borne by several kings of the land of [[Yehudah|Yəhūdāh]]. We do not know why he was given it.
 
 ## “My kinsman”
 
-Shāʾūl writes: “*Greet Hērōdiōn, my kinsman*” (*Romans* 16:11). In the same list, he also gives this title to Andronikos and to Iounia (*Romans* 16:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*Greet Hērōdiōn, my kinsman*” (*Romans* 16:11). In the same list, he also gives this title to [[Andronikos]] and to [[Iounia]] (*Romans* 16:7).
 
-The Greek word can mean someone from the family. It can also mean someone from the same people: earlier in the letter, Shāʾūl calls all those of Yisřāʾél “*my kinsmen*” (*Romans* 9:3-4). So Hērōdiōn, in spite of his Greek name, was probably from Yisřāʾél.
+The Greek word can mean someone from the family. It can also mean someone from the same people: earlier in the letter, [[Shaʾul-de-Tarsos|Shāʾūl]] calls all those of [[Yisraʾel|Yisřāʾél]] “*my kinsmen*” (*Romans* 9:3-4). So Hērōdiōn, in spite of his Greek name, was probably from [[Yisraʾel|Yisřāʾél]].
 
 ## How we know this
 

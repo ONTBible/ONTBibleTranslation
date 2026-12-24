@@ -9,13 +9,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל). El nombre significa «mi fuerza es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
 
 ## El cuarto comandante
 
-ʿUzzīʾél es el último nombrado de los cuatro hijos de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. Están «*a la cabeza*» de quinientos hombres de Shimʿōn que parten a combatir a Séʿīř (*1 Crónicas* 4:42).
+ʿUzzīʾél es el último nombrado de los cuatro hijos de [[Yishʿi-de-la-tribu-de-Shimʿon|Yishʿī]]. Están «*a la cabeza*» de quinientos hombres de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] que parten a combatir a [[Seʿir|Séʿīř]] (*1 Crónicas* 4:42).
 
 El texto no dice cómo se repartían el mando los cuatro hermanos. Solo da el orden de sus nombres y el resultado: la tropa vence, y habita la montaña.
 

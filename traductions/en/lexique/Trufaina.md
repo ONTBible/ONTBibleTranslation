@@ -7,15 +7,15 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
 
-## The shém
+## The **Shém**
 
 (*Trufaina* / Τρύφαινα). The name is Greek. It comes from *trufē*, soft living, luxury.
 
 ## A name of softness, a life of work
 
-A woman whose name suggests an easy life is greeted for her labor: “*Greet Trufaina and Trufōsa, who toil in the Lord*” (*Romans* 16:12). The Greek verb speaks of work that tires you out.
+A woman whose name suggests an easy life is greeted for her labor: “*Greet Trufaina and [[Trufosa|Trufōsa]], who toil in the Lord*” (*Romans* 16:12). The Greek verb speaks of work that tires you out.
 
-She is named with [[Trufosa|Trufōsa]], whose name comes from the same word. Were they sisters? It has often been thought so, because of these two names so close to each other. Shāʾūl does not say.
+She is named with [[Trufosa|Trufōsa]], whose name comes from the same word. Were they sisters? It has often been thought so, because of these two names so close to each other. [[Shaʾul-de-Tarsos|Shāʾūl]] does not say.
 
 ## How we know this
 

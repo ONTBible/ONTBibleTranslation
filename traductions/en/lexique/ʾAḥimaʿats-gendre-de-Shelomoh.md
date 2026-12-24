@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīmaʿats* / אֲחִימַעַץ). The name means “my brother is anger”.
 
 ## The only one without a father's name
 
-ʾĂḥīmaʿats is steward in the land of Naftālī. “*He too*”, says the verse, took as **ʾishshāh** a daughter of the **mèlèkh**: [[Basemat|Bāsəmath]] (*1 Kings* 4:15). Before him, [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]] had married her sister.
+ʾĂḥīmaʿats is steward in the land of [[Naftali|Naftālī]]. “*He too*”, says the verse, took as **ʾishshāh** a daughter of the **mèlèkh**: [[Basemat|Bāsəmath]] (*1 Kings* 4:15). Before him, [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]] had married her sister.
 
-Of the twelve stewards, he is the only one whose father the list does not name. A man of the same name was known at Dāwid's court: [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], son of the **kohén** Tsādōq, who ran so fast (*2 Samuel* 18:23). Is it he, now a son-in-law of Shəlomoh? The text does not decide.
+Of the twelve stewards, he is the only one whose father the list does not name. A man of the same name was known at [[Dawid|Dāwid]]'s court: [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], son of the **kohén** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], who ran so fast (*2 Samuel* 18:23). Is it he, now a son-in-law of [[Shelomoh|Shəlomoh]]? The text does not decide.
 
 ## See also
 

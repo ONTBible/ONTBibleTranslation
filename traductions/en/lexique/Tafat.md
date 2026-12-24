@@ -6,7 +6,7 @@
 
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Tāfath* / טָפַת). We do not know what this name means.
 
@@ -14,7 +14,7 @@
 
 [[Shelomoh|Shəlomoh]] had many wives, but the Bible names only two of his daughters: Tāfath and [[Basemat|Bāsəmath]]. Both are found in the list of the stewards of the **mèlèkh**, beside the name of their husbands.
 
-Tāfath is the **ʾishshāh** of [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]], who administers the region of Doʾř (*1 Kings* 4:11). The verse does not say who her mother was.
+Tāfath is the **ʾishshāh** of [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]], who administers the region of [[Dor|Doʾř]] (*1 Kings* 4:11). The verse does not say who her mother was.
 
 ## See also
 

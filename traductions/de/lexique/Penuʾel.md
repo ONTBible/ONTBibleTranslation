@@ -1,0 +1,57 @@
+# Pənūʾél, Vater von Ḥannāh
+
+## Aussprache
+
+*pe-nu-ʾÉL* — betont wird *ʾÉL*.
+
+- *pe*: ein ganz kurzes *e*, fast verschluckt, wie das letzte *e* in „habe“.
+- *u*: wie in „gut“.
+- *ʾ*: ein kleiner Stopp der Stimme, wie zwischen *be* und *achten* in „beachten“.
+
+## Der **Shém**
+
+(*Pənūʾél* / פְּנוּאֵל) — *pəné*, ==das Gesicht von==, und **ʾÉl**: ==Gesicht von ʾÉl==.
+
+Es ist zuerst der Name eines Ortes: dort, wo [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] eine ganze Nacht gerungen hat und sagt, er habe **ʾĔlohīm** gesehen, Gesicht zu Gesicht. Der Text schreibt ihn [[Peniʾel|Pənīʾél]], als der Ort seinen Namen bekommt, dann *Pənūʾél* schon im nächsten Vers (siehe [[Peniʾel|Pənīʾél]]). Danach geht der Name auf Männer über: Die *Chronik* zählt zwei, einen aus [[Yehudah|Yəhūdāh]], den anderen aus [[Binyāmin]] (*1. Chronik* 4:4; 8:25, wo die Schreibung [[Peniʾel|Pənīʾél]] und die Lesung *Pənūʾél* lautet). Der bei *Lukas* kommt nur im Griechischen der *Bəsōřōth* vor, geschrieben Φανουήλ.
+
+## Was das Korpus daraus macht
+
+Er wird nur einmal genannt, und ==um zu sagen, wessen Tochter seine Tochter ist==.
+
+Die Szene spielt im Tempel von [[Yerushalayim|Yəřūshālayim]]. Ein Paar kommt, um seinen Erstgeborenen darzubringen, und ein alter Mann hat das Kind gerade in die Arme genommen. Da kommt eine sehr alte Frau: „*Es gab auch eine nəvīʾāh, [[Ḥannah-fille-de-Penuʾel|Ḥannāh]], Tochter von Pənūʾél, aus dem Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]]*“ (*Lukas* 2:36).
+
+[[Ḥannah-fille-de-Penuʾel|Ḥannāh]] ist eine *nəvīʾāh* — die weibliche Form von **nāvīʾ**, der Titel von [[Miryam-sœur-de-Mosheh|Miřyām]], von [[Devorah|Dəvōřāh]] und von [[Ḥuldāh]]. Sie verlässt den Tempel nicht; sie dient Tag und Nacht mit Fasten und Flehen. Sie tritt zu eben dieser Stunde hinzu, bringt Lob dar und ==spricht von dem Kind== zu allen, die auf die Befreiung von [[Yerushalayim|Yəřūshālayim]] warten (*Lukas* 2:37-38).
+
+## Was der Name trägt, und was der Text daraus macht
+
+==Nichts, jedenfalls nicht ausdrücklich.== *Lūqās* gibt den Namen des Vaters an, wie man eine Abstammung angibt, und geht weiter. Eines steht aber doch in diesem einzigen Vers: der Stamm.
+
+[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] ist ein Stamm des Nordens. Nach dem Fall von [[Shomron|Shoməřōn]] zeigt die *Chronik* noch einige Männer von [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], die „*sich beugten und kamen nach* [[Yerushalayim|Yəřūshālayim]]“ (*2. Chronik* 30:11). Jahrhunderte später weiß eine Familie aus diesem Haus noch immer, zu welchem Stamm sie gehört, und ihre Tochter ist in [[Yerushalayim|Yəřūshālayim]].
+
+## Siehe auch
+
+Die Tochter: [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
+
+Der Ort, dessen Namen er trägt: [[Peniʾel|Pənīʾél]], die Furt, an der [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] zu [[Yisřāʾél]] wird.
+
+Nicht zu verwechseln: In *1. Henoch* 40:9 ist derselbe Name — Fanuel geschrieben — der eines der vier, die an den vier Seiten dessen stehen, der thront. Das ist ein **shém** der Funktion, der ein Amt nennt und keine Person, und er ist es nicht.
+
+## Derselbe Name
+
+Zwei weitere Personen tragen ihn.
+
+- [[Penuʾel-fils-de-Shashaq|Pənūʾél, Sohn von Shāshāq]]
+- [[Penuʾel-pere-de-Gedor|Pənūʾél, Vater von Gədoř]]
+
+## Woher wir das wissen
+
+- ==Der griechische Text== der *Bəřīth Ḥădāshāh*, gelesen in [der Ausgabe der SBL](https://sblgnt.com/), 2010, und im byzantinischen Text von Robinson und Pierpont. *Fanouēl* steht dort nur einmal, in *Lukas* 2:36.
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name steht dort neunmal, für die Stadt und für die beiden Männer der *Chronik*.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort פְּנוּאֵל: „Gesicht Gottes“.
+- [R. H. Charles, *The Book of Enoch*](http://www.pseudepigrapha.com/pseudepigrapha/enoch.htm), 1917, Kapitel 40, für den anderen Träger des Namens.
+
+## Source
+
+— · פְּנוּאֵל
+
+Dieser Mann ist uns nur aus dem Griechischen von *Lukas* 2:36 bekannt, Φανουήλ. Der hebräische Name ist der des Ortes in *Genesis* 32, wo [[Peniʾel|Pənīʾél]] erklärt wird.

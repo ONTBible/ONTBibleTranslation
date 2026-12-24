@@ -6,13 +6,13 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). It is a Hebrew name that passed into Greek. It means “he adds”.
 
 ## Three Yōséf in the same list
 
-The list of *Luke* 3 contains three of them. The first is [[Yosef-epoux-de-Miryam|the husband of Miřyām]]. This one comes six names further up: so he is an ancestor of the first, and already bore his name (*Luke* 3:24). The [[Yosef-fils-de-Ionan|third]] is much further away, a few generations after Dāwid.
+The list of *Luke* 3 contains three of them. The first is [[Yosef-epoux-de-Miryam|the husband of Miřyām]]. This one comes six names further up: so he is an ancestor of the first, and already bore his name (*Luke* 3:24). The [[Yosef-fils-de-Ionan|third]] is much further away, a few generations after [[Dawid|Dāwid]].
 
 In families, people liked to take up the names of those who came before. This one is the son of [[Mattityah-fils-de-ʿAmos|Mattithyāh]] and the father of [[Ianna]]. We know nothing more about him.
 

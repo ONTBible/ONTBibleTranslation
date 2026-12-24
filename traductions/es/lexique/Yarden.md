@@ -7,13 +7,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yařdén* / יַרְדֵּן) — ==el Jordán==. El hebreo oye en él *yāřad*, «bajar»: ==el que baja==. Muchos estudiosos lo entienden así. Otros piensan que el nombre es más viejo que el hebreo.
 
 Casi siempre se dice *ha-Yařdén*, «el Yařdén», como se diría «el río».
 
-En todo caso, el nombre le va bien. Nace de unas fuentes al pie del Ḥeřmōn, y termina en el mar de la Sal, más de cuatrocientos metros por debajo de los demás mares. ==Es la orilla más baja del mundo.==
+En todo caso, el nombre le va bien. Nace de unas fuentes al pie del [[Ḥermon|Ḥèřmōn]], y termina en el mar de la Sal, más de cuatrocientos metros por debajo de los demás mares. ==Es la orilla más baja del mundo.==
 
 ## La llanura que uno elige
 
@@ -23,11 +23,11 @@ Pero el texto ha deslizado una pequeña frase: era ==«*antes de que **YHWH** de
 
 ## El agua que se cruza
 
-Para entrar en el país cuando se viene de oriente, hay que cruzarlo. Yəhōshuaʿ llega en tiempo de la cosecha, y es el peor momento: el río se desborda por todas sus orillas. Los **kohănīm** ponen en él los pies con el arca, ==el agua se detiene==, y el pueblo pasa en seco (*Josué* 3:15-17).
+Para entrar en el país cuando se viene de oriente, hay que cruzarlo. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] llega en tiempo de la cosecha, y es el peor momento: el río se desborda por todas sus orillas. Los **kohănīm** ponen en él los pies con el arca de la **bəřīth**, ==el agua se detiene==, y el pueblo pasa en seco (*Josué* 3:15-17).
 
-El propio texto dice a qué se parece eso: **YHWH** ha hecho aquí ==lo que había hecho en el mar de Sūf== (*Josué* 4:23).
+El propio texto dice a qué se parece eso: **YHWH** ha hecho aquí ==lo que había hecho en el mar de [[Suf|Sūf]]== (*Josué* 4:23).
 
-Otros lo cruzarán. [[ʾÉliyyāhū]] golpea el agua con su manto, y esta se abre (*2 Reyes* 2:8). Naʿămān, un comandante enfermo, baja a él siete veces, y su piel vuelve a ser ==la de un niño pequeño== (*2 Reyes* 5:14).
+Otros lo cruzarán. [[ʾÉliyyāhū]] golpea el agua con su manto, y esta se abre (*2 Reyes* 2:8). [[Naʿaman|Naʿămān]], un comandante enfermo, baja a él siete veces, y su piel vuelve a ser ==la de un niño pequeño== (*2 Reyes* 5:14).
 
 ## Ver también
 
@@ -39,7 +39,7 @@ La ciudad que se encuentra después de cruzarlo: [[Yeriḥo|Yəřīḥō]].
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para todos los versículos citados. El nombre aparece allí ciento ochenta y dos veces, y solo dos veces sin «el» cuando va solo (*Salmos* 42:7 (42:6) y *Job* 40:23).
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יַרְדֵּן, para «el que baja» y para la opinión contraria de Bernhard Stade.
-- [*International Standard Bible Encyclopedia*, artículo «Jordan»](https://www.internationalstandardbible.com/J/jordan.html), 1915, para las fuentes al pie del Ḥeřmōn y el curso del río.
+- [*International Standard Bible Encyclopedia*, artículo «Jordan»](https://www.internationalstandardbible.com/J/jordan.html), 1939, para las fuentes al pie del Ḥèřmōn y el curso del río.
 - [Geology.com, «Land Below Sea Level»](https://geology.com/below-sea-level/), para el mar de la Sal, la orilla más baja del mundo.
 
 ## Source

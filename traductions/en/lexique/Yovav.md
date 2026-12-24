@@ -6,27 +6,27 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*Yōvāv* / יוֹבָב). The text does not explain it. Some have heard in it a very rare verb, *yāvav*, ==to let out a shrill cry==. It comes only once, in *Judges* 5:28 — the mother of Sīsəřāʾ is looking out of the window, her son is not coming back from the war, and she cries out.
+(*Yōvāv* / יוֹבָב). The text does not explain it. Some have heard in it a very rare verb, *yāvav*, ==to let out a shrill cry==. It comes only once, in *Judges* 5:28 — the mother of [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] is looking out of the window, her son is not coming back from the war, and she cries out.
 
 The comparison is only a resemblance. Yōvāv has also been compared with a name from Arabia, read in an inscription from Saba.
 
 ## The last of the thirteen
 
-Yōvāv closes the list of the sons of [[Yoqtān]]: “*all these, sons of Yoqtān*” (*Genesis* 10:29). We do not know which people he stands for.
+Yōvāv closes the list of the sons of [[Yoqtān]]: “*all these, sons of [[Yoqtan|Yoqtān]]*” (*Genesis* 10:29). We do not know which people he stands for.
 
 Other men bear this name in the Hebrew text:
 
-- a king of ʾĔdōm, Yōvāv son of Zèřaḥ (*Genesis* 36:33);
-- a king of Mādōn, who fights against Yəhōshuaʿ (*Joshua* 11:1);
-- two men of Binyāmin (*1 Chronicles* 8:9 and 8:18).
+- a king of [[ʾEdom|ʾĔdōm]], [[Yovav-fils-de-Zeraḥ|Yōvāv]] son of [[Zeraḥ-pere-de-Yovav|Zèřaḥ]] (*Genesis* 36:33);
+- a king of [[Madon|Mādōn]], who fights against [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Joshua* 11:1);
+- two men of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:9 and 8:18).
 
 ## Yōvāv, or ʾIyyōv?
 
-The old Greek translation of *Job* ends with a note that the Hebrew does not have. It says that ʾIyyōv “*was formerly called Iōbab*”, and that he reigned over ʾĔdōm. ==So it speaks of the king of ʾĔdōm, not of the son of [[Yoqtān]].==
+The old Greek translation of *Job* ends with a note that the Hebrew does not have. It says that [[ʾIyyov|ʾIyyōv]] “*was formerly called Iōbab*”, and that he reigned over [[ʾEdom|ʾĔdōm]]. ==So it speaks of the king of [[ʾEdom|ʾĔdōm]], not of the son of [[Yoqtān]].==
 
-In Hebrew, the two names are not written alike: יוֹבָב and אִיּוֹב. It is in Greek that they look alike, *Iōbab* and *Iōb*. The ONT mentions this tradition, and does not follow it.
+In Hebrew, the two names are not written alike: יוֹבָב and אִיּוֹב. It is in Greek that they look alike, *Iōbab* and [[ʾIyyov|Iōb]]. The ONT mentions this tradition, and does not follow it.
 
 ## See also
 

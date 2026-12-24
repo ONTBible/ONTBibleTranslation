@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Bokhřū* / בֹּכְרוּ). The name is like *bəkhōř*, “the firstborn”.
 
@@ -16,7 +16,7 @@
 
 Bokhřū is the second son of [[ʾAtsel|ʾĀtsél]], after [[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]] (*1 Chronicles* 8:38 and 9:44). That is strange, for a name that makes one think of the eldest.
 
-With other vowels, one could read “ʿAzřīqām, his firstborn”, with no second name. But the text announces six sons. Without Bokhřū, there would be only five. The scribes who wrote down the vowels understood a man's name, and the count is right.
+With other vowels, one could read “[[ʿAzriqam-fils-d-ʾAtsel|ʿAzřīqām]], his firstborn”, with no second name. But the text announces six sons. Without Bokhřū, there would be only five. The scribes who wrote down the vowels understood a man's name, and the count is right.
 
 ## See also
 

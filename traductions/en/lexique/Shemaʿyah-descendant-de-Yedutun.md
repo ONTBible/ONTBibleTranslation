@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”, from *shāmaʿ*, to hear. Yāh is a short form of **YHWH**.
 
 ## The last family called
 
-[[Yedutun|Yədūthūn]] was one of Dāwid's three song leaders, with ʾĀsāf and Hémān. His descendants close the list of those who come to clean the Temple: Shəmaʿyāh, then [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]] (*2 Chronicles* 29:14). So the three families of singers are all present. At the end, the group goes to tell the **mèlèkh**: “*We have purified the whole house of **YHWH***” (*2 Chronicles* 29:18).
+[[Yedutun|Yədūthūn]] was one of [[Dawid|Dāwid]]'s three song leaders, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and [[Heman-le-chanteur|Hémān]]. His descendants close the list of those who come to clean the Temple: Shəmaʿyāh, then [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél]] (*2 Chronicles* 29:14). So the three families of singers are all present. At the end, the group goes to tell the **mèlèkh**: “*We have purified the whole house of **YHWH***” (*2 Chronicles* 29:18).
 
 ## See also
 

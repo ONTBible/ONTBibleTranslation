@@ -6,15 +6,15 @@
 
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Būz* / בּוּז). We do not know what this name means.
 
 ## The brother of the eldest
 
-Būz is the second son of [[Naḥor-fils-de-Teraḥ|Nāḥōř]] and [[Milkah|Milkāh]]. The verse introduces him through his older brother: “*ʿŪts, his firstborn, and Būz, his brother*” (*Genesis* 22:21).
+Būz is the second son of [[Naḥor-fils-de-Teraḥ|Nāḥōř]] and [[Milkah|Milkāh]]. The verse introduces him through his older brother: “[[ʿUts-fils-de-Naḥor|ʿŪts]]*, his firstborn, and Būz, his brother*” (*Genesis* 22:21).
 
-The name reappears in the book of *Job*. The young man who becomes angry with ʾIyyōv is called ʾĔlīhūʾ, son of Bařakhʾél, “*the Būzī*”, the man of Būz (*Job* 32:2). Does he descend from this Būz? The text does not say.
+The name reappears in the book of *Job*. The young man who becomes angry with [[ʾIyyov|ʾIyyōv]] is called [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], son of [[Barakhʾel|Bařakhʾél]], “*the Būzī*”, the man of Būz (*Job* 32:2). Does he descend from this Būz? The text does not say.
 
 ## See also
 

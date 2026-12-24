@@ -4,7 +4,7 @@
 
 *ba-NI* — el acento va en *NI*.
 
-## El shém
+## El **Shém**
 
 (*Bānī* / בָּנִי) viene quizá del verbo *bānāh*, construir.
 

@@ -8,19 +8,19 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) significa «siervo de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Un hombre, dos nombres
 
-ʿOvadyāh es un hombre de Léwī. Se instala en Yəřūshālayim después del regreso de Bāvèl. *1 Crónicas* 9:16 da su línea: hijo de [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], hijo de Gālāl, hijo de Yədūthūn.
+ʿOvadyāh es un hombre de [[Lewi|Léwī]]. Se instala en [[Yerushalayim|Yəřūshālayim]] después del regreso de [[Bavel|Bāvèl]]. *1 Crónicas* 9:16 da su línea: hijo de [[Shemaʿyah-fils-de-Galal|Shəmaʿyāh]], hijo de [[Galal-fils-de-Yedutun|Gālāl]], hijo de [[Yedutun-pere-de-Galal|Yədūthūn]].
 
-*Nehemías* 11:17 sigue la misma línea, pero llama al hombre ʿAvdāʾ, hijo de Shammūaʿ. ʿAvdāʾ viene de la misma palabra que ʿOvadyāh, «servidor». Es simplemente más corto: el nombre de Dios ya no está en él. Es muy probablemente la misma persona.
+*Nehemías* 11:17 sigue la misma línea, pero llama al hombre ʿAvdāʾ, hijo de [[Shemaʿyah-fils-de-Galal|Shammūaʿ]]. ʿAvdāʾ viene de la misma palabra que ʿOvadyāh, «servidor». Es simplemente más corto: el nombre de Dios ya no está en él. Es muy probablemente la misma persona.
 
 ## En las puertas
 
-Se cita a un ʿOvadyāh una tercera vez, con otros cinco. Montan guardia junto a las puertas, allí donde están los almacenes (*Nehemías* 12:25). Tres de esos vecinos están también en las listas de habitantes: [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], Talmōn y ʿAqqūv. Se piensa, pues, en el mismo ʿOvadyāh, sin poder estar seguros, porque el versículo no da ningún padre.
+Se cita a un ʿOvadyāh una tercera vez, con otros cinco. Montan guardia junto a las puertas, allí donde están los almacenes (*Nehemías* 12:25). Tres de esos vecinos están también en las listas de habitantes: [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], [[Talmon|Talmōn]] y [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]]. Se piensa, pues, en el mismo ʿOvadyāh, sin poder estar seguros, porque el versículo no da ningún padre.
 
 ## Ver también
 

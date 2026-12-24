@@ -6,15 +6,15 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל). The name means “**YHWH** is **ʾÉl**”, he is the one who is God.
 
 ## Named without his father
 
-Fourteen men in the Bible are called Yōʾél. The best known is [[Yoʾel|the son of Pəthūʾél]], a **nāvīʾ**, one who speaks in the name of **YHWH**. A book bears his name. The Yōʾél of this list is the head of a family of the tribe of Shimʿōn. He is mentioned just before [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], for whom three ancestors are given. For him, none (*1 Chronicles* 4:35).
+Fourteen men in the Bible are called Yōʾél. The best known is [[Yoʾel|the son of Pəthūʾél]], a **nāvīʾ**, one who speaks in the name of **YHWH**. A book bears his name. The Yōʾél of this list is the head of a family of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is mentioned just before [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]], for whom three ancestors are given. For him, none (*1 Chronicles* 4:35).
 
-He is one of those who led their flocks toward Gədoř and settled there (*1 Chronicles* 4:38-41).
+He is one of those who led their flocks toward [[Gedor-ville-de-Yehudah|Gədoř]] and settled there (*1 Chronicles* 4:38-41).
 
 ## The same name
 

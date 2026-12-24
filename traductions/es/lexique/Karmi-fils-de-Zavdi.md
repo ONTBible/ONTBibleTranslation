@@ -6,19 +6,19 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Kařmī* / כַּרְמִי). El nombre viene de *kèřèm*, la viña: «mi viña», o «viñador».
 
 ## Su hijo tomó lo que no debía
 
-La ciudad de Yəřīḥō acaba de caer. Todo lo que contiene está reservado a **YHWH**, y nadie debe tocarlo. [[ʿAkhan|ʿĀkhān]], el hijo de Kařmī, toma sin embargo un hermoso manto, plata y un lingote de oro (*Josué* 7:21). En el ataque siguiente mueren treinta y seis hombres.
+La ciudad de [[Yeriḥo|Yəřīḥō]] acaba de caer. Todo lo que contiene está reservado a **YHWH**, y nadie debe tocarlo. [[ʿAkhan|ʿĀkhān]], el hijo de Kařmī, toma sin embargo un hermoso manto, plata y un lingote de oro (*Josué* 7:21). En el ataque siguiente mueren treinta y seis hombres.
 
-Se busca al culpable por sorteo: la tribu, luego el clan, luego la casa. La casa señalada es la de [[Zavdi-fils-de-Zeraḥ|Zavdī]], el padre de Kařmī. Hacen avanzar entonces a sus hombres uno por uno, y cae ʿĀkhān (*Josué* 7:18). El texto no muestra a Kařmī en la escena.
+Se busca al culpable por sorteo: la tribu, luego el clan, luego la casa. La casa señalada es la de [[Zavdi-fils-de-Zeraḥ|Zavdī]], el padre de Kařmī. Hacen avanzar entonces a sus hombres uno por uno, y cae [[ʿAkhan|ʿĀkhān]] (*Josué* 7:18). El texto no muestra a Kařmī en la escena.
 
 ## Un nombre cambiado en una letra
 
-*1 Crónicas* 2:7 llama al hijo ʿĀkhāř, «*el que perturbó a Yisřāʾél*»: el nombre se parece al verbo *ʿākhař*, perturbar. El versículo nombra a Kařmī sin decir de quién nació.
+*1 Crónicas* 2:7 llama al hijo [[ʿAkhan|ʿĀkhāř]], «*el que perturbó a [[Yisraʾel|Yisřāʾél]]*»: el nombre se parece al verbo *ʿākhař*, perturbar. El versículo nombra a Kařmī sin decir de quién nació.
 
 ## Ver también
 

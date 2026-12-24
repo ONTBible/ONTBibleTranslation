@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). The name means “Yāh is my father”. Yāh is a short form of **YHWH**.
 
 ## The seventh out of nine
 
-[[Bekher-fils-de-Binyamin|Bèkhèř]], son of Binyāmin, has nine sons in this list. ʾĂviyyāh is the seventh (*1 Chronicles* 7:8). Among them all, they are the origin of 20,200 fighting men (*1 Chronicles* 7:9).
+[[Bekher-fils-de-Binyamin|Bèkhèř]], son of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], has nine sons in this list. ʾĂviyyāh is the seventh (*1 Chronicles* 7:8). Among them all, they are the origin of 20,200 fighting men (*1 Chronicles* 7:9).
 
 This name was given to very different people: a [[ʾAviyyah-fils-de-Reḥavʿam|mèlèkh of Yəhūdāh]], that is, a king, a [[ʾAviyyah-fils-de-Shemuʾel|son of Shəmūʾél]], and a [[ʾAviyyah-femme-de-Ḥetsron|woman]].
 

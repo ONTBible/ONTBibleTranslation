@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāhū* / שְׁפַטְיָהוּ) means “**YHWH** has judged”, in the sense that he gives someone justice.
 
 ## The leader of Shimʿōn
 
-Shəfatyāhū leads the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] in the time of Dāwid (*1 Chronicles* 27:16). He comes second on the list, right after ʾĔlīʿèzèř, the leader of Řəʾūvén. The order is that of the births: Řəʾūvén and Shimʿōn are the first two sons of Yaʿăqov. The list ends with these words: “*these are the **sāřīm** of the tribes of Yisřāʾél*”, that is, their leaders (*1 Chronicles* 27:22).
+Shəfatyāhū leads the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:16). He comes second on the list, right after [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]], the leader of [[Reʾuven|Řəʾūvén]]. The order is that of the births: [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] and [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] are the first two sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. The list ends with these words: “*these are the **sāřīm** of the tribes of [[Yisraʾel|Yisřāʾél]]*”, that is, their leaders (*1 Chronicles* 27:22).
 
 ## See also
 

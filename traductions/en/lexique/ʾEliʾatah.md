@@ -8,7 +8,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾāthāh* / אֱלִיאָתָה) means “God has come”.
 

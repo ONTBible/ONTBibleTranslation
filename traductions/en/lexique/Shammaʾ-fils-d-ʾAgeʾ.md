@@ -8,15 +8,15 @@
 - *ʾ*: written, but not heard here.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shammāʾ* / שַׁמָּא). We do not know for certain what this name means.
 
 ## A field of lentils
 
-Shammāʾ is the third of the three fighters placed above all the others. His father is [[ʾAgeʾ|ʾĀgéʾ]], a Hăřāřī.
+Shammāʾ is the third of the three fighters placed above all the others. His father is [[ʾAgeʾ|ʾĀgéʾ]], a [[Harari|Hăřāřī]].
 
-The Pəlishtīm are approaching. There is a piece of land there full of lentils, and the people run away. Shammāʾ “*stood in the middle of the ground and saved it*” (*2 Samuel* 23:12). ==He was defending food.== The story adds that **YHWH** gave a great victory that day.
+The [[Pelishtim|Pəlishtīm]] are approaching. There is a piece of land there full of lentils, and the people run away. Shammāʾ “*stood in the middle of the ground and saved it*” (*2 Samuel* 23:12). ==He was defending food.== The story adds that **YHWH** gave a great victory that day.
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīshāʾél* / מִישָׁאֵל) es una pregunta: «¿Quién es lo que Dios es?» **ʾÉl**, al final, es el nombre de Dios en singular.
 
@@ -15,7 +15,7 @@
 
 Mīshāʾél es el segundo de los siete hombres de pie a la izquierda de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemías* 8:4).
 
-Terminada la lectura, mandan al pueblo a su casa, y la consigna es alegre: «*coman platos sustanciosos, beban bebidas dulces*», y envíen a los que no tienen nada preparado (*Nehemías* 8:10). En Bāvèl, un compañero de Dāniyyéʾl llevaba el mismo nombre (*Daniel* 1:6).
+Terminada la lectura, mandan al pueblo a su casa, y la consigna es alegre: «*coman platos sustanciosos, beban bebidas dulces*», y envíen a los que no tienen nada preparado (*Nehemías* 8:10). En [[Bavel|Bāvèl]], un compañero de [[Daniyyeʾl|Dāniyyéʾl]] llevaba el mismo nombre (*Daniel* 1:6).
 
 ## El mismo nombre
 

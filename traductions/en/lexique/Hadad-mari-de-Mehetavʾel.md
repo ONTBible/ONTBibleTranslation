@@ -7,17 +7,17 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Hădad* / הֲדַד). We do not know what this name means. It is also the name of a god worshiped in ʾĂřām. *Genesis* 36:39 writes *Hădař*, with another letter at the end.
+(*Hădad* / הֲדַד). We do not know what this name means. It is also the name of a god worshiped in [[ʾAram|ʾĂřām]]. *Genesis* 36:39 writes *Hădař*, with another letter at the end.
 
 ## The last of eight kings
 
-*Genesis* 36 gives the list of the kings of ʾĔdōm, “*before a **mèlèkh** reigned over the sons of Yisřāʾél*” (*Genesis* 36:31). There are eight of them. None is the son of the one before. Hădad comes last, after [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
+*Genesis* 36 gives the list of the kings of [[ʾEdom|ʾĔdōm]], “*before a **mèlèkh** reigned over the sons of [[Yisraʾel|Yisřāʾél]]*” (*Genesis* 36:31). There are eight of them. None is the son of the one before. Hădad comes last, after [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]].
 
 ## A queen who has a name
 
-His town is called Pāʿū, or Pāʿī depending on the book. ==He is the only one of the eight whose **ʾishshāh** is named==: Məhétavʾél, daughter of [[Matred|Matřéd]] (*Genesis* 36:39). The text does not explain why.
+His town is called [[Paʿu|Pāʿū]], or [[Paʿu|Pāʿī]] depending on the book. ==He is the only one of the eight whose **ʾishshāh** is named==: [[Mehetavʾel-fille-de-Matred|Məhétavʾél]], daughter of [[Matred|Matřéd]] (*Genesis* 36:39). The text does not explain why.
 
 *Genesis* tells of the death of the seven others, and is silent about his. *1 Chronicles* 1:51 adds it: “*And Hădad died*”. After him, the list gives no more kings, only heads of families.
 

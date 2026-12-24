@@ -7,17 +7,17 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾ* / מִיכָא) es otra manera de escribir Mīkhāh: «¿quién es como **YHWH**?».
 
 ## Un diezmo del diezmo
 
-Mīkhāʾ es el noveno de los diecisiete Ləwiyyim que sellan el compromiso del pueblo. [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] lo sigue (*Nehemías* 10:12 (10:11)).
+Mīkhāʾ es el noveno de los diecisiete [[Lewi|Ləwiyyim]] que sellan el compromiso del pueblo. [[Reḥov-Lewi-qui-scelle-l-engagement|Řəḥōv]] lo sigue (*Nehemías* 10:12 (10:11)).
 
-Una de las promesas los afecta directamente. Cada uno dará a los Ləwiyyim la décima parte de lo que produce su tierra. Ellos, a su vez, llevarán un décimo de ese décimo a los almacenes del templo (*Nehemías* 10:38-39 (10:37-38)).
+Una de las promesas los afecta directamente. Cada uno dará a los [[Lewi|Ləwiyyim]] la décima parte de lo que produce su tierra. Ellos, a su vez, llevarán un décimo de ese décimo a los almacenes del templo (*Nehemías* 10:38-39 (10:37-38)).
 
-[[Mikhaʾ-fils-de-Zikhri|Otro Mīkhāʾ]], también hombre de Léwī, es el antepasado de un cantor (*Nehemías* 11:17).
+[[Mikhaʾ-fils-de-Zikhri|Otro Mīkhāʾ]], también hombre de [[Lewi|Léwī]], es el antepasado de un cantor (*Nehemías* 11:17).
 
 ## El mismo nombre
 

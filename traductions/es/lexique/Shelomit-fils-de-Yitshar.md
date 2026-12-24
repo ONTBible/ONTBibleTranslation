@@ -8,13 +8,13 @@
 - *she*: una *e* brevísima, casi comida.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית) se relaciona con **shālōm**, el estado de aquel a quien nada le falta. También lo llevan mujeres.
 
 ## Ausente de una lista, jefe en la otra
 
-[[Yitshar|Yitshāř]] es el tío de Moshèh. El libro del *Éxodo* le da tres hijos, y Shəlomīth no está entre ellos (*Éxodo* 6:21). En tiempos de [[Dawid|Dāwid]], es sin embargo él «*el jefe*» de los hijos de Yitshāř (*1 Crónicas* 23:18). «Hijo» probablemente quiere decir aquí «descendiente». En el capítulo siguiente, su nombre se escribe Shəlomōth, y [[Yaḥat-fils-de-Shelomit|Yaḥath]] es nombrado después de él (*1 Crónicas* 24:22).
+[[Yitshar|Yitshāř]] es el tío de [[Mosheh|Moshèh]]. El libro del *Éxodo* le da tres hijos, y Shəlomīth no está entre ellos (*Éxodo* 6:21). En tiempos de [[Dawid|Dāwid]], es sin embargo él «*el jefe*» de los hijos de [[Yitshar|Yitshāř]] (*1 Crónicas* 23:18). «Hijo» probablemente quiere decir aquí «descendiente». En el capítulo siguiente, su nombre se escribe Shəlomōth, y [[Yaḥat-fils-de-Shelomit|Yaḥath]] es nombrado después de él (*1 Crónicas* 24:22).
 
 ## Ver también
 

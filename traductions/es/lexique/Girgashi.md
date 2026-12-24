@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*ha-giřgāshī* / הַגִּרְגָּשִׁי) es ==un pueblo del país de [[Kenaʿan|Kənaʿan]]==, y no se sabe casi nada de él. Se ignora qué significa su nombre. El texto no dice dónde vivía.
 
@@ -16,21 +16,21 @@ Un nombre de hombre que se le parece, *grgš*, se lee en tablillas de Ugarit, un
 
 ## Siete veces en una lista
 
-Aparece siete veces en toda la Biblia hebrea, y siempre en una lista. Nunca una escena, nunca un rostro. En la tabla de las naciones, es el quinto nombre salido de Kənaʿan (*Génesis* 10:16). Luego se lo cuenta entre los pueblos cuyo país promete **YHWH** (*Génesis* 15:21, *Deuteronomio* 7:1, *Josué* 3:10).
+Aparece siete veces en toda la Biblia hebrea, y siempre en una lista. Nunca una escena, nunca un rostro. En la tabla de las naciones, es el quinto nombre salido de [[Kenaʿan|Kənaʿan]] (*Génesis* 10:16). Luego se lo cuenta entre los pueblos cuyo país promete **YHWH** (*Génesis* 15:21, *Deuteronomio* 7:1, *Josué* 3:10).
 
-*Josué* 24:11 es el único versículo que dice algo de él: luchó en Yəřīḥō, con los demás.
+*Josué* 24:11 es el único versículo que dice algo de él: luchó en [[Yeriḥo|Yəřīḥō]], con los demás.
 
 Otras listas del mismo tipo lo olvidan, como *Deuteronomio* 20:17. Lectores antiguos quisieron saber qué había sido de él. El Talmud de Jerusalén cuenta que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había dejado elegir a los pueblos del país: irse, hacer la paz, o luchar. ==El Giřgāshī se habría ido por su cuenta, a África.== Más tarde aún, el historiador Procopio pone a los «gergeseos» entre los que huyeron hasta Libia. Son relatos hechos después. Dicen sobre todo que un nombre sin historia acaba por recibir una.
 
 ## Por qué estos pueblos pierden su país
 
-Se podría creer que es a causa de la palabra dicha sobre Kənaʿan en *Génesis* 9:25. El texto da otra razón. **YHWH** anuncia a ʾAvřām que sus descendientes no volverán hasta la cuarta generación, «*porque el* ʿāwon *del ʾĔmořī no está todavía completo*» (*Génesis* 15:16).
+Se podría creer que es a causa de la palabra dicha sobre [[Kenaʿan|Kənaʿan]] en *Génesis* 9:25. El texto da otra razón. **YHWH** anuncia a [[ʾAvram|ʾAvřām]] que sus descendientes no volverán hasta la cuarta generación, «*porque el* ʿāwon *del [[ʾEmori|ʾĔmořī]] no está todavía completo*» (*Génesis* 15:16).
 
 El *ʿāwon* es la falta, y el peso que deja tras de sí. El versículo solo nombra al [[ʾĔmořī]]. Pero *Deuteronomio* 9:4 extiende la idea a todos: no entras porque seas **tsaddīq**, entras a causa de la *řishʿāh* de esos **gōyim**, de lo que hicieron torcido. ==Una medida se llena, y tarda siglos en llenarse.==
 
 ## Ver también
 
-Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥām]], su abuelo. Los otros nombres salidos de Kənaʿan: [[Tsidon|Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
+Su casa: [[Kenaʿan|Kənaʿan]], su padre; [[Ḥām]], su abuelo. Los otros nombres salidos de [[Kenaʿan|Kənaʿan]]: [[Tsidon|Tsīdon]], [[Ḥet|Ḥéth]], [[Yevousi|Yəvūsī]], [[ʾĔmořī]], [[Ḥiwwī]], [[ʿAřqī]], [[Sīnī]], [[ʾAřwādī]], [[Tsemari|Tsəmāřī]], [[Ḥamati|Ḥămāthī]].
 
 ## Cómo lo sabemos
 

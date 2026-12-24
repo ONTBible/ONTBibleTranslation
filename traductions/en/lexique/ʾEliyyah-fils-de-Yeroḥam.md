@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾÉliyyāh* / אֵלִיָּה) means “Yāh is God”. *Yāh* is a short form of **YHWH**.
 
 ## Not the man of Mount Kařmèl
 
-This name makes us think of [[ʾEliyyahu|ʾÉliyyāhū]], the **nāvīʾ** who spoke in the name of God and who built his altar up again on Mount Kařmèl (*1 Kings* 18:30). This is another man. He is of the tribe of Binyāmin, the fifth son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chronicles* 8:27). Two others also bear this name, after the return from Bāvèl; they had married foreign women (*Ezra* 10:21 and 10:26).
+This name makes us think of [[ʾEliyyahu|ʾÉliyyāhū]], the **nāvīʾ** who spoke in the name of God and who built the altar of **YHWH** up again on Mount [[Karmel|Kařmèl]] (*1 Kings* 18:30). This is another man. He is of the tribe of [[Binyamin|Binyāmin]], the fifth son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chronicles* 8:27). Two others also bear this name, after the return from [[Bavel|Bāvèl]]; they had married foreign women (*Ezra* 10:21 and 10:26).
 
 ## See also
 

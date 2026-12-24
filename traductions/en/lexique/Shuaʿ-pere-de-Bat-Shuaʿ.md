@@ -9,19 +9,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Shūaʿ* / שׁוּעַ). We do not know what this name means.
 
 ## A man of Kənaʿan
 
-Shūaʿ lives near ʿĂdullām, where [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] has settled, far from his brothers. Yəhūdāh sees his daughter and marries her (*Genesis* 38:2). Nothing is said of a request to the father, nor of a gift, nor of an agreement between the families.
+Shūaʿ lives near [[ʿAdullam|ʿĂdullām]], where [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] has settled, far from his brothers. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] sees his daughter and marries her (*Genesis* 38:2). Nothing is said of a request to the father, nor of a gift, nor of an agreement between the families.
 
-ʾAvřāhām had made his servant swear not to take a woman of Kənaʿan for his son (*Genesis* 24:3). Yəhūdāh, his great-grandson, does it, and the story does not reproach him for it.
+[[ʾAvraham|ʾAvřāhām]] had made his servant swear not to take a woman of [[Kenaʿan|Kənaʿan]] for his son (*Genesis* 24:3). [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], his great-grandson, does it, and the story does not reproach him for it.
 
 ## A name that serves twice
 
-The daughter has no name of her own in the text. When she dies, we read: “*the daughter of Shūaʿ, **ʾishshāh** of Yəhūdāh, died*” (*Genesis* 38:12). *1 Chronicles* 2:3 still calls her this. It is through her that her father's name has stayed in the lists of Yəhūdāh.
+The daughter has no name of her own in the text. When she dies, we read: “*the daughter of Shūaʿ, **ʾishshāh** of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], died*” (*Genesis* 38:12). *1 Chronicles* 2:3 still calls her this. It is through her that her father's name has stayed in the lists of [[Yehudah|Yəhūdāh]].
 
 Shūaʿ had three grandsons. Two died young. The third, [[Shelah|Shélāh]], left descendants.
 

@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). Se reconoce en él el verbo *shāmaʿ*, oír. El sentido exacto del nombre no es seguro.
 
 ## Portadores de tablones
 
-Shimʿī es de la tribu de Léwī, en la familia de [[Merari|Məřāřī]] (*1 Crónicas* 6:14 (6:29)). En el desierto, esta familia tenía el trabajo más pesado. Transportaba los tablones del santuario, sus barras, sus columnas y las bases de estas (*Números* 3:36).
+Shimʿī es de la tribu de [[Lewi|Léwī]], en la familia de [[Merari|Məřāřī]] (*1 Crónicas* 6:14 (6:29)). En el desierto, esta familia tenía el trabajo más pesado. Transportaba los tablones del santuario, sus barras, sus columnas y las bases de estas (*Números* 3:36).
 
 No se sabe en qué época vivió Shimʿī. La lista solo da a su padre y a su hijo, [[ʿUzzah|ʿUzzāh]].
 

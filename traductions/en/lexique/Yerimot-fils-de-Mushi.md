@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת): we do not know what this name means.
 
 ## Third of three
 
-[[Mushi|Mūshī]] is a grandson of Léwī. He has three sons, and the text takes care to count them: “*Maḥlī, ʿÉdèř and Yəřémōth, three*” (*1 Chronicles* 23:23). Yəřémōth is another way of writing the same name. Their descendants form families that serve at the sanctuary. When Dāwid grows old, he has them counted, one by one, from the age of twenty. The name of Yəřīmōth comes back in the next chapter, just before lots are drawn for the divisions of service (*1 Chronicles* 24:30).
+[[Mushi|Mūshī]] is a grandson of [[Lewi-fils-de-Yaʿaqov|Léwī]]. He has three sons, and the text takes care to count them: “[[Maḥli-fils-de-Mushi|Maḥlī]]*, [[ʿEder-fils-de-Mushi|ʿÉdèř]] and Yəřémōth, three*” (*1 Chronicles* 23:23). Yəřémōth is another way of writing the same name. Their descendants form families that serve at the sanctuary. When [[Dawid|Dāwid]] grows old, he has them counted, one by one, from the age of twenty. The name of Yəřīmōth comes back in the next chapter, just before lots are drawn for the divisions of service (*1 Chronicles* 24:30).
 
 ## See also
 

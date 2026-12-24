@@ -8,17 +8,17 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÉthān* / אֵיתָן). El nombre significa «duradero», lo que no se agota.
 
 ## El primero de los sabios citados
 
-Cuando el texto quiere medir la sabiduría de [[Shelomoh|Shəlomoh]], nombra a cuatro hombres a los que superó. «*ʾÉthān el ʾÈzřāḥī*» va a la cabeza (*1 Reyes* 5:11 (4:31)). Ese sobrenombre recuerda quizá a [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], uno de cuyos hijos se llama también [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Crónicas* 2:6).
+Cuando el texto quiere medir la sabiduría de [[Shelomoh|Shəlomoh]], nombra a cuatro hombres a los que superó. «*ʾÉthān el [[ʾEzraḥi|ʾÈzřāḥī]]*» va a la cabeza (*1 Reyes* 5:11 (4:31)). Ese sobrenombre recuerda quizá a [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], uno de cuyos hijos se llama también [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Crónicas* 2:6).
 
 ## El salmo 89
 
-Un salmo lleva su nombre: «*poema de ʾÉthān el ʾÈzřāḥī*» (*Salmos* 89:1). Empieza cantando el **ḥèsèd** de **YHWH**, su bondad fiel, y la promesa hecha a Dāwid. Luego todo se da la vuelta: «*Y tú, tú has rechazado*» (*Salmos* 89:39 (89:38)). La corona está por tierra, los muros están abiertos. El salmo pregunta adónde ha ido a parar la promesa.
+Un salmo lleva su nombre: «*poema de ʾÉthān el [[ʾEzraḥi|ʾÈzřāḥī]]*» (*Salmos* 89:1). Empieza cantando el **ḥèsèd** de **YHWH**, su bondad fiel, y la promesa hecha a [[Dawid|Dāwid]]. Luego todo se da la vuelta: «*Y tú, tú has rechazado*» (*Salmos* 89:39 (89:38)). La corona está por tierra, los muros están abiertos. El salmo pregunta adónde ha ido a parar la promesa.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *she*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה) significa «**YHWH** ha juzgado», en el sentido de hacer justicia a alguien.
 
 ## Una rama de Pèřèts
 
-Shəfatyāh es un antepasado de [[ʿAtayah|ʿĂthāyāh]], que se instala en Yəřūshālayim cuando se repuebla la ciudad (*Nehemías* 11:4). Los separan cuatro generaciones. La familia desciende de [[Perets-fils-de-Yehudah|Pèřèts]], como la de Dāwid. Por cierto, uno de los hijos de Dāwid se llamaba también [[Shefatyah-fils-de-Dawid|Shəfatyāh]] (*2 Samuel* 3:4), pero no es él: aquí, el padre es Mahălalʾél.
+Shəfatyāh es un antepasado de [[ʿAtayah|ʿĂthāyāh]], que se instala en [[Yerushalayim|Yəřūshālayim]] cuando se repuebla la ciudad (*Nehemías* 11:4). Los separan cuatro generaciones. La familia desciende de [[Perets-fils-de-Yehudah|Pèřèts]], como la de [[Dawid|Dāwid]]. Por cierto, uno de los hijos de [[Dawid|Dāwid]] se llamaba también [[Shefatyah-fils-de-Dawid|Shəfatyāh]] (*2 Samuel* 3:4), pero no es él: aquí, el padre es [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]].
 
 ## Ver también
 

@@ -6,15 +6,15 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Lōis* / Λωΐς). We do not know what this name means.
 
 ## The grandmother
 
-In the whole Bible, Lōis is the only woman whom the text calls “grandmother”. Shāʾūl writes to her grandson Timotheos, whose tears he remembers. He speaks to him of his **ʾĕmūnāh**, that firmness of someone who leans on what is more solid than himself.
+In the whole Bible, Lōis is the only woman whom the text calls “grandmother”. [[Shaʾul-de-Tarsos|Shāʾūl]] writes to her grandson [[Timoteos|Timotheos]], whose tears he remembers. He speaks to him of his **ʾĕmūnāh**, that firmness of someone who leans on what is more solid than himself.
 
-It “*lived first in your grandmother Lōis*”, then in his mother [[Eunike|Eunikē]] (*2 Timothy* 1:5). ==Lōis is the first of the three.== Shāʾūl does not say whether he knew her, or whether she is still alive.
+It “*lived first in your grandmother Lōis*”, then in his mother [[Eunike|Eunikē]] (*2 Timothy* 1:5). ==Lōis is the first of the three.== [[Shaʾul-de-Tarsos|Shāʾūl]] does not say whether he knew her, or whether she is still alive.
 
 ## See also
 

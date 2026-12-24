@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řāfāh* / רָפָה). We do not know for certain what this name means. The second list writes it longer, Řəfāyāh, with *Yāh*, the short form of **YHWH**, at the end.
 
 ## A short form, a long form
 
-Řāfāh is a son of [[Binʿaʾ|Binʿāʾ]], in the family of King Shāʾūl (*1 Chronicles* 8:37). In the next chapter, the same man is Řəfāyāh (*1 Chronicles* 9:43). The short form is probably the one used at home.
+Řāfāh is a son of [[Binʿaʾ|Binʿāʾ]], in the family of King [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:37). In the next chapter, the same man is Řəfāyāh (*1 Chronicles* 9:43). The short form is probably the one used at home.
 
-Elsewhere, the same word means someone very different: [[Rafah-l-ancêtre-des-guerriers-de-Gat|the ancestor of the giants]] whom Dāwid's men fought (*2 Samuel* 21:16).
+Elsewhere, the same word means someone very different: [[Rafah-l-ancêtre-des-guerriers-de-Gat|the ancestor of the giants]] whom [[Dawid|Dāwid]]'s men fought (*2 Samuel* 21:16).
 
 ## See also
 

@@ -11,13 +11,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shəkhanyāhū* / שְׁכַנְיָהוּ) significa «**YHWH** ha hecho su morada», de *shākhan*, habitar.
 
 ## El último de los seis
 
-Shəkhanyāhū termina la lista de los hombres enviados a las ciudades de los **kohănīm** (*2 Crónicas* 31:15). No dan al azar. Unos registros dicen quién tiene derecho a una parte: los **kohănīm** por familia, los Ləwiyyim a partir de los veinte años, y también sus mujeres, sus hijos y sus hijas (*2 Crónicas* 31:17-18). Incluso los que viven en los campos, alrededor de las ciudades, reciben la suya (*2 Crónicas* 31:19).
+Shəkhanyāhū termina la lista de los hombres enviados a las ciudades de los **kohănīm** (*2 Crónicas* 31:15). No dan al azar. Unos registros dicen quién tiene derecho a una parte: los **kohănīm** por familia, los [[Lewi|Ləwiyyim]] a partir de los veinte años, y también sus mujeres, sus hijos y sus hijas (*2 Crónicas* 31:17-18). Incluso los que viven en los campos, alrededor de las ciudades, reciben la suya (*2 Crónicas* 31:19).
 
 ## El mismo nombre
 

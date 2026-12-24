@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿAzřīʾél* / עַזְרִיאֵל) means “my help is **ʾÉl**”.
 
 ## A name in an arrest order
 
-The son of ʿAzřīʾél, [[Serayahu|Səřāyāhū]], serves the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. With two others, he has to seize Bāřūkh and Yiřməyāhū after the matter of the burned scroll (*Jeremiah* 36:26). They will not find them.
+The son of ʿAzřīʾél, [[Serayahu|Səřāyāhū]], serves the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. With two others, he has to seize [[Barukh|Bāřūkh]] and [[Yirmeyahu|Yiřməyāhū]] after the matter of the burned scroll (*Jeremiah* 36:26). They will not find them.
 
 Of the father, the text keeps only the name.
 

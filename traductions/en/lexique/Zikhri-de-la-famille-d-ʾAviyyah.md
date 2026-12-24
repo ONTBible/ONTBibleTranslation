@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי) is connected with the verb *zākhař*, to remember.
 
 ## A family that lasts
 
-Zikhřī is at the head of the family of [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], in the time of the high **kohén** Yōyāqīm (*Nehemiah* 12:17). A group of **kohănīm** had borne this name since Dāwid: it had received the eighth division (*1 Chronicles* 24:10).
+Zikhřī is at the head of the family of [[ʾAviyyah-kohen-revenu-de-Bavel|ʾĂviyyāh]], in the time of the high **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemiah* 12:17). A group of **kohănīm** had borne this name since [[Dawid|Dāwid]]: it had received the eighth division (*1 Chronicles* 24:10).
 
-The group of ʾĂviyyāh is still serving centuries later. The father of Yōḥānān, the one who will plunge people into the water of the Yařdén, belongs to it (*Luke* 1:5).
+The group of [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] is still serving centuries later. The father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who will plunge people into the water of the [[Yarden|Yařdén]], belongs to it (*Luke* 1:5).
 
 ## The same name
 

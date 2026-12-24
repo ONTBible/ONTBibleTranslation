@@ -11,33 +11,33 @@
 
 ## Crouching at the door
 
-[[Qayin|Qāyin]] is angry. His offering was not looked at, his brother's was. His face has fallen. **YHWH** speaks to him before he has done anything: “*If you do not act well, at the door the* **ḥattāʾth** *is crouching. Toward you its desire goes, and you, you will govern it*” (*la-pèthaḥ ḥattāʾth řovéts* / לַפֶּתַח חַטָּאת רֹבֵץ), Genesis 4:7.
+[[Qayin|Qāyin]] is angry. His brother's offering was looked at, and his was not. His face has fallen. **YHWH** speaks to him before he has done anything: “*If you do not act well, at the door the* **ḥattāʾth** *is crouching. Toward you its desire goes, and you, you will govern it*” (*la-pèthaḥ ḥattāʾth řovéts* / לַפֶּתַח חַטָּאת רֹבֵץ), Genesis 4:7.
 
-This is the first time the word appears. *Řāvats*, to be crouching, is said of an animal lying down. ==The **ḥattāʾth** is there like a beast at the entrance of a house. It has not yet sprung.==
+This is the first time the word appears. *Řāvats*, to crouch, is what an animal does when it lies down. Many English Bibles have kept the picture: “sin is crouching at the door”. ==The **ḥattāʾth** is there like a beast at the entrance of a house. It has not sprung yet.==
 
-The warning leaves a way out. The verb is *māshal*, to govern: what is lying in wait for [[Qayin|Qāyin]] can be held.
+And the warning leaves a way out. The verb is *māshal*, to govern: what is lying in wait for [[Qayin|Qāyin]] can be held.
 
-The verse is difficult, and people have been discussing it since ancient times. In Hebrew, **ḥattāʾth** is feminine and “crouching” is masculine. It is often explained in this way: the **ḥattāʾth** *is* a beast lying down.
+The verse is difficult, and people have been arguing about it since ancient times. In Hebrew, words have a gender and are supposed to match. Here **ḥattāʾth** is feminine, and “crouching” is masculine. One common explanation is that the **ḥattāʾth** *is* the beast lying there.
 
 ## To miss
 
-**Ḥattāʾth** (חַטָּאת) comes from the verb **ḥātāʾ**. In its most concrete sense, this verb means ==to miss, not to reach==.
+**Ḥattāʾth** (חַטָּאת) comes from the verb **ḥātāʾ**. At its most concrete, this verb means ==to miss, to fall short==.
 
-An army counted seven hundred elite left-handed men, who slung a stone “*at a hair, without* **ḥātāʾ**” (*ʾèl ha-saʿăřāh wə-loʾ yaḥătiʾ* / אֶל הַשַּׂעֲרָה וְלֹא יַחֲטִא), Judges 20:16. They did not miss their target. A proverb likewise says that the one who rushes **ḥātāʾ**: he misses the road (Proverbs 19:2).
+An army had seven hundred picked men, all left-handed, who could sling a stone “*at a hair, without* **ḥātāʾ**” (*ʾèl ha-saʿăřāh wə-loʾ yaḥătiʾ* / אֶל הַשַּׂעֲרָה וְלֹא יַחֲטִא), Judges 20:16. They hit what they aimed at. A proverb says in the same way that a man in too much of a hurry **ḥātāʾ**: he misses the road (Proverbs 19:2).
 
-The **ḥattāʾth** is this missing, become a thing that can be named, carried, acknowledged. One can fail **YHWH**, or a man. Yaʿăqov, pursued by his father-in-law, asks him: “*What is my* **ḥattāʾth**, *that you hunt me down?*” (Genesis 31:36).
+The **ḥattāʾth** is that falling short, once it has become a thing: you can name it, carry it, own up to it. And ==someone can be on the other side of it==. You can fail **YHWH**, and you can fail a man. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], hunted down by his father-in-law, asks him: “*What is my* **ḥattāʾth**, *that you hunt me down?*” (Genesis 31:36). He is asking: what have I done to you?
 
-It is usually translated as “sin”. The English word is loaded with centuries of sermons, and it makes us think first of a stain on the soul. The Hebrew makes us think of ==a movement that did not go where it should have==.
+English says “sin”, and centuries of sermons have settled on that word. For many it means a stain on the soul, or a rule of religion that was broken. The Hebrew makes you think of ==something that did not go where it should have gone==.
 
 ## The fault and what repairs it
 
-The same word also names an offering. When a **kohén** has committed a fault, he brings a bull “*for the* **ḥattāʾth** *that he has committed […], as a* **ḥattāʾth**” (*ʿal ḥattāʾthō… lə-ḥattāʾth* / עַל חַטָּאתוֹ… לְחַטָּאת), Leviticus 4:3. In the same sentence, the word says the fault, then the offering that takes charge of it.
+The same word also names an offering. When a **kohén** has done wrong, he brings a bull “*for the* **ḥattāʾth** *that he has committed […], as a* **ḥattāʾth**” (*ʿal ḥattāʾthō… lə-ḥattāʾth* / עַל חַטָּאתוֹ… לְחַטָּאת), Leviticus 4:3. In one sentence, the word names the wrong, and then the offering that deals with it. English Bibles have to separate them, “sin” and “sin offering”. ==In Hebrew you hear the same word twice.==
 
 ## A small variant
 
-Twice, the text writes the word with another ending: *ḥattāʾāh* (חַטָּאָה), in Exodus 34:7 and in Isaiah 5:18. The meaning is the same.
+Twice, the text gives the word another ending: *ḥattāʾāh* (חַטָּאָה), in Exodus 34:7 and in Isaiah 5:18. The meaning is the same.
 
-The fault of [[Sedom|Sədom]] and ʿĂmořāh, for its part, is indeed a **ḥattāʾth**: “*their* **ḥattāʾth** *is very heavy*” (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Genesis 18:20. Hebrew weighs it, as one weighs a burden.
+For [[Sedom|Sədom]] and [[ʿAmorah|ʿĂmořāh]], the word is the usual one: “*their* **ḥattāʾth** *is very heavy*” (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Genesis 18:20. Hebrew weighs it, the way you weigh a load.
 
 ## How we know this
 
@@ -45,6 +45,7 @@ The fault of [[Sedom|Sədom]] and ʿĂmořāh, for its part, is indeed a **ḥat
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the entries חָטָא (to miss a goal or a way, to commit a fault; the Arabic *khaṭiʾa* also means to miss the target) and חַטָּאת (the fault, then the offering; in Genesis 4:7, *řovéts* is the beast lying down).
 - [*The Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary) of the University of Chicago, volume Ḫ, 1956, pages 156 and 157, under *ḫaṭû*: to make a mistake, to miss (a hunter prays there not to “miss” his prey), then to commit a fault. It is the same verb, in Akkadian.
 - ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under חַטָּאת, on the difficulties of Genesis 4:7 and the ancient explanations.
+- For the English Bibles: [several versions of Genesis 4:7, side by side](https://biblehub.com/genesis/4-7.htm).
 
 ## Formes
 

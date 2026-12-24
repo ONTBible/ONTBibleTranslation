@@ -6,15 +6,15 @@
 
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
-(*Léwī* / לֵוִי | *Leui* / Λευΐ). A Hebrew name, transcribed in Greek. It brings to mind the verb “to attach oneself”. That is how Léʾāh explains it when she gives it to her son (*Genesis* 29:34).
+(*Léwī* / לֵוִי | *Leui* / Λευΐ). A Hebrew name, transcribed in Greek. It brings to mind the verb “to attach oneself”. That is how [[Leʾah|Léʾāh]] explains it when she gives it to her son (*Genesis* 29:34).
 
 ## Four brothers turned fathers and sons
 
-In *Genesis*, Shimʿōn, Léwī, Yəhūdāh and Yōséf are four sons of Yaʿăqov, so four brothers. Here, the same names follow each other, but from father to son: Yōséf, Yəhūdāh, [[Shimʿon-fils-de-Yehudah|Shimʿōn]], then Léwī (*Luke* 3:29-30).
+In *Genesis*, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], Léwī, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] and [[Yosef-fils-de-Yaʿaqov|Yōséf]] are four sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], so four brothers. Here, the same names follow each other, but from father to son: [[Yosef-fils-de-Ionan|Yōséf]], [[Yehudah-fils-de-Yosef|Yəhūdāh]], [[Shimʿon-fils-de-Yehudah|Shimʿōn]], then Léwī (*Luke* 3:29-30).
 
-So this branch of Dāwid's family was taking up again, one after another, the names of the ancestors of the tribes. Léwī, the last of the four, calls his son [[Mattat-pere-de-Ioreim|Mattāth]].
+So this branch of [[Dawid|Dāwid]]'s family was taking up again, one after another, the names of the ancestors of the tribes. Léwī, the last of the four, calls his son [[Mattat-pere-de-Ioreim|Mattāth]].
 
 ## See also
 

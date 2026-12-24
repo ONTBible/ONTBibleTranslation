@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdīʾél* / עֲדִיאֵל) means “**ʾÉl** is an ornament”, a jewel one wears. **ʾÉl** is the name of God in the singular.
 
 ## A name that changes from one list to the other
 
-His son [[Maʿsay]] is one of the **kohănīm** settled in Yəřūshālayim after the return from Bāvèl. It is to introduce this son that *1 Chronicles* 9:12 names ʿĂdīʾél.
+His son [[Maʿsay]] is one of the **kohănīm** settled in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. It is to introduce this son that *1 Chronicles* 9:12 names ʿĂdīʾél.
 
-The list in *Nehemiah* gives an almost identical line. It ends with the same ancestor, ʾImméř. But in the place of ʿĂdīʾél, it writes ʿĂzařʾél (*Nehemiah* 11:13). He may be the same man under two names. The text does not explain it.
+The list in *Nehemiah* gives an almost identical line. It ends with the same ancestor, [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. But in the place of ʿĂdīʾél, it writes ʿĂzařʾél (*Nehemiah* 11:13). He may be the same man under two names. The text does not explain it.
 
 ## See also
 

@@ -6,13 +6,13 @@
 
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*Léwī* / לֵוִי) — the story explains it by *lāwāh* (*lāwāh* / לָוָה), ==to attach oneself, to join oneself to someone== (*Genesis* 29:34). Whether the name really comes from this verb, the dictionaries still debate. It is first of all the name of the third son of [[Léʾāh]], born of the wish that an **ʾīsh** would at last attach himself to her: the scene is in his entry, [[Lewi-fils-de-Yaʿaqov|Léwī]]. This one follows what the name became: ==a tribe without a land, and the house of the **kohănīm**==.
 
 ## The scattering turned into an office
 
-Their father had said of Léwī and Shimʿōn: “*I will divide them up in Yaʿăqov, I will scatter them in Yisřāʾél*” (*Genesis* 49:7). The scattering does take place, but in another form.
+Their father had said of Léwī and [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: “*I will divide them up in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], I will scatter them in [[Yisraʾel|Yisřāʾél]]*” (*Genesis* 49:7). The scattering does take place, but in another form.
 
 At the foot of the mountain, after the golden calf, [[Moshèh]] stands at the gate of the camp and cries: “*whoever is for **YHWH**, to me!*” — and ==all the sons of Léwī== gather around him (*Exodus* 32:26).
 
@@ -36,7 +36,7 @@ The man whose name it bears: [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 Those who come from it: [[Moshèh]], [[ʾAhăřon]], and all the **kohănīm**.
 
-The other house of the sons of Léʾāh, that of the kings: [[Yehudah|Yəhūdāh]].
+The other house of the sons of [[Leʾah|Léʾāh]], that of the kings: [[Yehudah|Yəhūdāh]].
 
 ## How we know this
 

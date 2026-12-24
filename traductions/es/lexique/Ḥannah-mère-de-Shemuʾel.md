@@ -8,17 +8,17 @@
 - *h*: al final de la palabra, no se oye.
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥannāh* / חַנָּה) — Ana en nuestras Biblias. De *ḥānan* (חָנַן), ==inclinarse hacia alguien para darle==: es la raíz de *ḥén*, el favor. El nombre dice que una iniciativa ha venido de otra parte. No dice nada de lo que la habría merecido.
 
 ## En Shiloh
 
-Sube cada año a [[Shiloh]] con la casa de ʾÈlqānāh, su **ʾīsh**. No tiene hijos. La otra esposa, Pəninnāh, sí los tiene, y la provoca hasta que ella llora y deja de comer. El hebreo llama a esa mujer *tsāřāthāh* — su rival (*1 Samuel* 1:6).
+Sube cada año a [[Shiloh]] con la casa de [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], su **ʾīsh**. No tiene hijos. La otra esposa, [[Peninnah|Pəninnāh]], sí los tiene, y la provoca hasta que ella llora y deja de comer. El hebreo llama a esa mujer *tsāřāthāh* — su rival (*1 Samuel* 1:6).
 
 Ḥannāh sube a rezar, y hace un voto. Sus primeras palabras piden una mirada: «*si, ver, ves el* **ʿŏnī** *de tu sierva*» (*1 Samuel* 1:11). El verbo está duplicado — el infinitivo, luego la forma conjugada: ==el hebreo insiste==. Y el **ʿŏnī** es ==la curvatura bajo la cual uno se dobla==: la palabra misma que el **malʾākh** había dicho a [[Hāgāř]] en el desierto (*Génesis* 16:11).
 
-Reza ==sobre su **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ): solo se mueven sus labios, y su voz no se oye. El **kohén** ʿÉlī la mira y la cree borracha (*1 Samuel* 1:13).
+Reza ==sobre su **lév**== (*mədabbèřèth ʿal-libbāh* / מְדַבֶּרֶת עַל־לִבָּהּ): solo se mueven sus labios, y su voz no se oye. El **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]] la mira y la cree borracha (*1 Samuel* 1:13).
 
 ## El niño pedido
 

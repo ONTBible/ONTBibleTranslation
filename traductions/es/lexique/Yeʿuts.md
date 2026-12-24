@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Yəʿūts* / יְעוּץ). El nombre viene quizá de un verbo que significa «deliberar, tomar consejo».
 
 ## El quinto hijo
 
-[[Ḥodesh|Ḥodèsh]] tiene siete hijos. A cuatro se los nombra en un versículo, a tres en el siguiente. Yəʿūts abre la segunda línea (*1 Crónicas* 8:10). Esta termina con estas palabras: «*estos son sus hijos, jefes de familia*». Cada uno de los siete está, pues, a la cabeza de una casa, con sus hijos y su gente. Su padre, [[Shaḥarayim|Shaḥăřayim]], es de la tribu de Binyāmin y vive en el país de Mōʾāv.
+[[Ḥodesh|Ḥodèsh]] tiene siete hijos. A cuatro se los nombra en un versículo, a tres en el siguiente. Yəʿūts abre la segunda línea (*1 Crónicas* 8:10). Esta termina con estas palabras: «*estos son sus hijos, jefes de familia*». Cada uno de los siete está, pues, a la cabeza de una casa, con sus hijos y su gente. Su padre, [[Shaḥarayim|Shaḥăřayim]], es de la tribu de [[Binyamin|Binyāmin]] y vive en el país de [[Moʾav|Mōʾāv]].
 
 ## Ver también
 

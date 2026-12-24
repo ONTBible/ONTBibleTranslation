@@ -10,7 +10,7 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
@@ -18,7 +18,7 @@
 
 A la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], seis hombres. A la izquierda, siete. Məshullām es el séptimo, y su nombre cierra la lista (*Nehemías* 8:4).
 
-Hombres llamados Məshullām los hay por todas partes alrededor de ʿÈzřāʾ y de Nəḥèmyāh. [[Meshullam-envoye-vers-ʾIddo|Uno]] ayuda a encontrar Ləwiyyim para el viaje (*Esdras* 8:16). [[Meshullam-fils-de-Berekhyah|Otro]] repara la muralla (*Nehemías* 3:4). Este podría ser uno de ellos. El texto no da el nombre de su padre, y la pregunta queda abierta.
+Hombres llamados Məshullām los hay por todas partes alrededor de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. [[Meshullam-envoye-vers-ʾIddo|Uno]] ayuda a encontrar [[Lewi|Ləwiyyim]] para el viaje (*Esdras* 8:16). [[Meshullam-fils-de-Berekhyah|Otro]] repara la muralla (*Nehemías* 3:4). Este podría ser uno de ellos. El texto no da el nombre de su padre, y la pregunta queda abierta.
 
 ## El mismo nombre
 

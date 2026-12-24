@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāhū* / עֹבַדְיָהוּ) means “servant of Yāhū”. Yāhū is a short form of **YHWH**.
 
 ## Musicians on the building site
 
-ʿOvadyāhū is a man of Léwī from the branch of [[Merari|Məřāřī]]. He watches over the workers who are repairing the Temple, with [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] and two others. The same verse adds a surprising detail: there are also Ləwiyyim there “*skilled with musical instruments*” (*2 Chronicles* 34:12). They direct the carriers. Perhaps their music gave the rhythm; the book does not say.
+ʿOvadyāhū is a man of [[Lewi|Léwī]] from the branch of [[Merari|Məřāřī]]. He watches over the workers who are repairing the Temple, with [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath]] and two others. The same verse adds a surprising detail: there are also [[Lewi|Ləwiyyim]] there “*skilled with musical instruments*” (*2 Chronicles* 34:12). They direct the carriers. Perhaps their music gave the rhythm; the book does not say.
 
 ## The same name
 

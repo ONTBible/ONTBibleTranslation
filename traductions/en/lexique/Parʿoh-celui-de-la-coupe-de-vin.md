@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Pařʿoh* / פַּרְעֹה) is a title more than a name. In the language of Mitsřayim, it meant “the great house”, that is, the palace, then the king who lives in it.
+(*Pařʿoh* / פַּרְעֹה) is a title more than a name. In the language of [[Mitsrayim|Mitsřayim]], it meant “the great house”, that is, the palace, then the king who lives in it.
 
 ## The cup that is passed around
 
 **YHWH** holds out to [[Yirmeyahu|Yiřməyāhū]] a cup of wine: it is his anger. All the nations must drink from it. They will stagger, because of the sword that is coming (*Jeremiah* 25:15-16).
 
-Yəřūshālayim drinks first. Right after it comes “*Pařʿoh, **mèlèkh** of Mitsřayim, his servants, his **sāřīm** and all his people*” (*Jeremiah* 25:19). The **sāřīm** are his high officials. The text does not give the name of this king.
+[[Yerushalayim|Yəřūshālayim]] drinks first. Right after it comes “*Pařʿoh, **mèlèkh** of [[Mitsrayim|Mitsřayim]], his servants, his **sāřīm** and all his people*” (*Jeremiah* 25:19). The **sāřīm** are his high officials. The text does not give the name of this king.
 
 ## The same name
 

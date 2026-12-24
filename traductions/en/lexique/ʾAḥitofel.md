@@ -8,37 +8,37 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīthofèl* / אֲחִיתֹפֶל). The name may mean “my brother is folly”. The beginning, *ʾāḥī*, is indeed “my brother”. The rest is less certain.
 
 ## The best counselor
 
-ʾĂḥīthofèl comes from Giloh, a town of Yəhūdāh. He is the counselor of [[Dawid|Dāwid]] (*1 Chronicles* 27:33). His reputation is immense. To ask his advice, says the text, was like consulting “*the **dāvāř** of **ʾĔlohīm***”, his very word (*2 Samuel* 16:23).
+ʾĂḥīthofèl comes from [[Giloh]], a town of [[Yehudah|Yəhūdāh]]. He is the counselor of [[Dawid|Dāwid]] (*1 Chronicles* 27:33). His reputation is immense. To ask his advice, says the text, was like consulting “*the **dāvāř** of **ʾĔlohīm***”, his very word (*2 Samuel* 16:23).
 
-[[ʾAvshalom|ʾAvshālōm]], Dāwid's son, is secretly preparing a revolt. He sends for ʾĂḥīthofèl from his town, and ʾĂḥīthofèl goes over to his side (*2 Samuel* 15:12). The text does not say why he abandons Dāwid.
+[[ʾAvshalom|ʾAvshālōm]], [[Dawid|Dāwid]]'s son, is secretly preparing a revolt. He sends for ʾĂḥīthofèl from his town, and ʾĂḥīthofèl goes over to his side (*2 Samuel* 15:12). The text does not say why he abandons [[Dawid|Dāwid]].
 
 ## A prayer on the ascent
 
-Dāwid flees Yəřūshālayim, barefoot and in tears. He is told that his counselor has betrayed him. He prays in one sentence: “*Turn to madness, **YHWH**, the counsel of ʾĂḥīthofèl*” (*2 Samuel* 15:31).
+[[Dawid|Dāwid]] flees [[Yerushalayim|Yəřūshālayim]], barefoot and in tears. He is told that his counselor has betrayed him. He prays in one sentence: “*Turn to madness, **YHWH**, the counsel of ʾĂḥīthofèl*” (*2 Samuel* 15:31).
 
-At the summit, he meets his friend [[Ḥushay|Ḥūshay]]. He sends him back into the city. Ḥūshay will pretend to serve ʾAvshālōm and will fight the traitor's counsels.
+At the summit, he meets his friend [[Ḥushay|Ḥūshay]]. He sends him back into the city. [[Ḥushay|Ḥūshay]] will pretend to serve [[ʾAvshalom|ʾAvshālōm]] and will fight the traitor's counsels.
 
 ## Two counsels
 
-ʾAvshālōm enters the city and asks what to do. ʾĂḥīthofèl tells him to sleep with the women whom Dāwid left to look after the house. In this way the whole land will know that the break with his father is final. A tent is pitched on the roof, in the sight of all (*2 Samuel* 16:21-22).
+[[ʾAvshalom|ʾAvshālōm]] enters the city and asks what to do. ʾĂḥīthofèl tells him to sleep with the women whom [[Dawid|Dāwid]] left to look after the house. In this way the whole land will know that the break with his father is final. A tent is pitched on the roof, in the sight of all (*2 Samuel* 16:21-22).
 
-The second counsel is military. ʾĂḥīthofèl wants to leave that very night with twelve thousand men. Dāwid is exhausted; his people will flee. “*I will strike the **mèlèkh** alone*” (*2 Samuel* 17:2). All the others will come back safe and sound. ʾAvshālōm and the elders approve.
+The second counsel is military. ʾĂḥīthofèl wants to leave that very night with twelve thousand men. [[Dawid|Dāwid]] is exhausted; his people will flee. “*I will strike the **mèlèkh** alone*” (*2 Samuel* 17:2). All the others will come back safe and sound. [[ʾAvshalom|ʾAvshālōm]] and the elders approve.
 
-But ʾAvshālōm also wants to hear Ḥūshay. Ḥūshay proposes to wait and gather an enormous army. His idea is judged better. The story gives the reason for this: ==**YHWH** had decided to break the good counsel of ʾĂḥīthofèl== (*2 Samuel* 17:14). Dāwid has time to cross the Yařdén.
+But [[ʾAvshalom|ʾAvshālōm]] also wants to hear [[Ḥushay|Ḥūshay]]. [[Ḥushay|Ḥūshay]] proposes to wait and gather an enormous army. His idea is judged better. The story gives the reason for this: ==**YHWH** had decided to break the good counsel of ʾĂḥīthofèl== (*2 Samuel* 17:14). [[Dawid|Dāwid]] has time to cross the [[Yarden|Yařdén]].
 
 ## The return to Giloh
 
 ʾĂḥīthofèl sees that he has not been followed. He saddles his donkey and goes home, to his town. He puts the affairs of his house in order. Then he hangs himself. He is buried in his father's tomb (*2 Samuel* 17:23).
 
-The text does not explain his act. Perhaps he had understood that the revolt was lost and that Dāwid would come back. His son [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] is counted among Dāwid's elite fighters (*2 Samuel* 23:34).
+The text does not explain his act. Perhaps he had understood that the revolt was lost and that [[Dawid|Dāwid]] would come back. His son [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] is counted among [[Dawid|Dāwid]]'s elite fighters (*2 Samuel* 23:34).
 
-Beside the **mèlèkh**, others take the counselor's place: Yəhōyādāʿ, son of Bənāyāhū, and ʾÈvyāthāř (*1 Chronicles* 27:34).
+Beside the **mèlèkh**, others take the counselor's place: [[Yehoyadaʿ-conseiller-de-Dawid|Yəhōyādāʿ]], son of [[Benayahu-pere-du-conseiller-Yehoyadaʿ|Bənāyāhū]], and [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chronicles* 27:34).
 
 ## See also
 

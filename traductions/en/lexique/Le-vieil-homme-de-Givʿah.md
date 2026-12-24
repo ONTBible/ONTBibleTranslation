@@ -2,7 +2,7 @@
 
 ## In the evening, coming home from the field
 
-He is coming home from his work, in the evening. He comes from the mountain country of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] and lives in Givʿāh without being from the town, whose people are of the tribe of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. The text does not give his name.
+He is coming home from his work, in the evening. He comes from the mountain country of [[ʾEfrayim|ʾÈfřayim]] and lives in [[Givʿah-de-Binyamin|Givʿāh]] without being from the town, whose people are of the tribe of [[Binyamin|Binyāmin]]. The text does not give his name.
 
 He looks up and sees [[Le-Lewi-de-Givʿah|a traveler]] sitting in the square, with [[La-femme-du-Lewi|a woman]], a servant and two donkeys. No one has taken them in. He asks: “*Where are you going, and where do you come from?*” (*Judges* 19:17). The traveler comes, as it happens, from the same mountain country as he does.
 

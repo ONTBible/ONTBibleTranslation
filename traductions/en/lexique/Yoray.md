@@ -6,15 +6,15 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yōřay* / יוֹרַי). The name means “he whom Yāh instructs”. *Yāh* is a short form of **YHWH**.
 
 ## Entered in the register of Gād
 
-Yōřay is the fourth of the seven sons of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], in the tribe of Gād (*1 Chronicles* 5:13).
+Yōřay is the fourth of the seven sons of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], in the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chronicles* 5:13).
 
-His name comes from a register. “*All were entered*”, says the text, in the time of two kings: Yōthām, who reigns over Yəhūdāh, and Yāřovʿām, who reigns over Yisřāʾél (*1 Chronicles* 5:17). Gād then belongs to the kingdom of Yisřāʾél, the one in the north.
+His name comes from a register. “*All were entered*”, says the text, in the time of two kings: [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], who reigns over [[Yehudah|Yəhūdāh]], and [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], who reigns over [[Yisraʾel|Yisřāʾél]] (*1 Chronicles* 5:17). [[Gad-fils-de-Yaʿaqov|Gād]] then belongs to the kingdom of [[Yisraʾel|Yisřāʾél]], the one in the north.
 
 ## See also
 

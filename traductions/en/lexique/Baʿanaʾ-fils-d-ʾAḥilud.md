@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Baʿănāʾ* / בַּעֲנָא). The name means “son of distress”.
 
 ## The cities of the great valley
 
-Baʿănāʾ is the fifth of the twelve stewards of [[Shelomoh|Shəlomoh]]. His territory is described with care: Taʿnakh, Məgiddō, all of Béth Shəʾān below Yizřəʿèʾl, and on as far as ʾĀvél Məḥōlāh (*1 Kings* 4:12).
+Baʿănāʾ is the fifth of the twelve stewards of [[Shelomoh|Shəlomoh]]. His territory is described with care: [[Taʿnakh]], [[Megiddo|Məgiddō]], all of [[Bet-Sheʾan|Béth Shəʾān]] below [[Yizreʿeʾl|Yizřəʿèʾl]], and on as far as [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1 Kings* 4:12).
 
-His father is called [[ʾAḥilud|ʾĂḥīlūd]]. A few lines earlier, another son of ʾĂḥīlūd holds an office at court: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], the one who keeps the annals (*1 Kings* 4:3). The two men are therefore probably brothers.
+His father is called [[ʾAḥilud|ʾĂḥīlūd]]. A few lines earlier, another son of [[ʾAḥilud|ʾĂḥīlūd]] holds an office at court: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], the one who keeps the annals (*1 Kings* 4:3). The two men are therefore probably brothers.
 
 ## See also
 

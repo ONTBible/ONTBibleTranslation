@@ -7,7 +7,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Mivsām* / מִבְשָׂם). El nombre viene probablemente de *bosèm*, el perfume, el aroma.
 
@@ -15,7 +15,7 @@
 
 Mivsām es el cuarto hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:13). El quinto, en el versículo siguiente, es [[Mishmaʿ-fils-de-Yishmaʿeʾl|Mishmāʿ]].
 
-Mucho más tarde, en la tribu de Shimʿōn, un hombre se llama también [[Mivsam-fils-de-Shallum|Mivsām]], y su hijo se llama Mishmāʿ (*1 Crónicas* 4:25). Los dos mismos nombres, uno al lado del otro, en dos pueblos distintos. El texto no dice si hay un vínculo entre las dos familias.
+Mucho más tarde, en la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], un hombre se llama también [[Mivsam-fils-de-Shallum|Mivsām]], y su hijo se llama [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Crónicas* 4:25). Los dos mismos nombres, uno al lado del otro, en dos pueblos distintos. El texto no dice si hay un vínculo entre las dos familias.
 
 ## Ver también
 

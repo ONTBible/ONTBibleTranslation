@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yōʿāsh* / יוֹעָשׁ). The name means “**YHWH** has come to help”.
 
 ## One letter's difference
 
-Yōʿāsh is the second of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]], in the tribe of Binyāmin (*1 Chronicles* 7:8).
+Yōʿāsh is the second of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:8).
 
-His name resembles that of two kings, Yōʾāsh of Yəhūdāh and Yōʾāsh of Yisřāʾél. In Hebrew, one letter in the middle changes. With this spelling, only one other man bears the name: [[Yoʿash-gardien-de-l-huile-de-Dawid|a Yōʿāsh]] who guards Dāwid's stores of oil (*1 Chronicles* 27:28).
+His name resembles that of two kings, [[Yoʾash|Yōʾāsh]] of [[Yehudah|Yəhūdāh]] and [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] of [[Yisraʾel|Yisřāʾél]]. In Hebrew, one letter in the middle changes. With this spelling, only one other man bears the name: [[Yoʿash-gardien-de-l-huile-de-Dawid|a Yōʿāsh]] who guards [[Dawid|Dāwid]]'s stores of oil (*1 Chronicles* 27:28).
 
 ## See also
 

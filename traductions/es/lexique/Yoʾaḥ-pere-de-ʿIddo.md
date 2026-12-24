@@ -7,15 +7,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Yōʾāḥ* / יוֹאָח). El nombre significa «**YHWH** es un hermano». *Yō* es una forma corta de **YHWH**, y *ʾāḥ* significa hermano.
 
 ## Dos veces la misma familia
 
-Yōʾāḥ es de la tribu de Léwī, hijo de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Crónicas* 6:6 (6:21)). En la lista que remonta desde el cantor ʾĀsāf, el hijo de Zimmāh se llama ʾÉthān (*1 Crónicas* 6:27 (6:42)). No se sabe si es el mismo hombre.
+Yōʾāḥ es de la tribu de [[Lewi|Léwī]], hijo de [[Zimmah-fils-de-Shimʿi|Zimmāh]] (*1 Crónicas* 6:6 (6:21)). En la lista que remonta desde el cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el hijo de [[Zimmah-fils-de-Shimʿi|Zimmāh]] se llama [[ʾEtan-fils-de-Zimmah|ʾÉthān]] (*1 Crónicas* 6:27 (6:42)). No se sabe si es el mismo hombre.
 
-Mucho más tarde, bajo el **mèlèkh** Ḥizqiyyāhū, [[Yoʾaḥ-fils-de-Zimmah|otro Yōʾāḥ]] es también «*hijo de Zimmāh*». Ayuda a limpiar el templo (*2 Crónicas* 29:12). Los nombres volvían en la familia.
+Mucho más tarde, bajo el **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], [[Yoʾaḥ-fils-de-Zimmah|otro Yōʾāḥ]] es también «*hijo de [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]]*». Ayuda a limpiar el templo (*2 Crónicas* 29:12). Los nombres volvían en la familia.
 
 ## Ver también
 

@@ -6,7 +6,7 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Shélèsh* / שֵׁלֶשׁ). El nombre se relaciona con *shālosh*, el número tres.
 
@@ -14,7 +14,7 @@
 
 Shélèsh tiene un nombre que recuerda la cifra tres, y es el tercero de los cuatro hijos de [[Ḥotam-fils-de-Ḥever|Ḥōthām]] (*1 Crónicas* 7:35). Quizá sea una casualidad. El libro no hace ninguna observación al respecto.
 
-En la misma familia de ʾĀshéř, un hijo de su hermano [[Tsofaḥ|Tsōfaḥ]] se llama Shilshāh. Ese nombre viene de la misma palabra (*1 Crónicas* 7:37).
+En la misma familia de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], un hijo de su hermano [[Tsofaḥ|Tsōfaḥ]] se llama [[Shilshah|Shilshāh]]. Ese nombre viene de la misma palabra (*1 Crónicas* 7:37).
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řəʾāyāh* / רְאָיָה) significa «Yāh ha visto». Yāh es una forma corta de **YHWH**.
 
 ## Un nombre vuelto hacia YHWH
 
-Entre los servidores del templo vueltos de Bāvèl, muchas familias tienen nombres extraños, que el hebreo no explica. El de Řəʾāyāh es claro, y lleva el nombre de **YHWH**. Su familia está puesta después de la de [[Gaḥar|Gaḥař]] y antes de la de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:47-48; *Nehemías* 7:50). No se cuenta ningún hecho de su vida.
+Entre los servidores del templo vueltos de [[Bavel|Bāvèl]], muchas familias tienen nombres extraños, que el hebreo no explica. El de Řəʾāyāh es claro, y lleva el nombre de **YHWH**. Su familia está puesta después de la de [[Gaḥar|Gaḥař]] y antes de la de [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Esdras* 2:47-48; *Nehemías* 7:50). No se cuenta ningún hecho de su vida.
 
 ## El mismo nombre
 

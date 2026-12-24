@@ -7,25 +7,25 @@
 - *h*: a real breath, as in “house”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Hémān* / הֵימָן). The name means “faithful”. It is from the family of the word *ʾāmén*.
 
 ## The grandson of Shəmūʾél
 
-Hémān is from the tribe of Léwī. His father is called [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], and his grandfather is [[Shemuʾel|Shəmūʾél]], the **nāvīʾ** (*1 Chronicles* 6:18 (6:33)). Yōʾél had turned out badly: a judge in Bəʾéř Shèvaʿ, he took money to twist his judgments (*1 Samuel* 8:2-3).
+Hémān is from the tribe of [[Lewi|Léwī]]. His father is called [[Yoʾel-fils-de-Shemuʾel|Yōʾél]], and his grandfather is [[Shemuʾel|Shəmūʾél]], the **nāvīʾ** (*1 Chronicles* 6:18 (6:33)). [[Yoʾel-fils-de-Shemuʾel|Yōʾél]] had turned out badly: a judge in [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], he took money to twist his judgments (*1 Samuel* 8:2-3).
 
-A more distant ancestor is Qořaḥ, swallowed by the earth for having risen up against Moshèh. The book goes back in this way through more than twenty names, from Hémān to Yisřāʾél, the father of the twelve tribes.
+A more distant ancestor is [[Qoraḥ|Qořaḥ]], swallowed by the earth for having risen up against [[Mosheh|Moshèh]]. The book goes back in this way through more than twenty names, from Hémān to [[Yisraʾel|Yisřāʾél]], the father of the twelve tribes.
 
 ## Cymbals of bronze
 
-[[Dawid|Dāwid]] wants to have the ark brought to Yəřūshālayim with music and joy. The Ləwiyyim choose three men to lead the singers: Hémān, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and ʾÉthān. All three sound cymbals of bronze (*1 Chronicles* 15:17-19).
+[[Dawid|Dāwid]] wants to have the ark of **YHWH** brought to [[Yerushalayim|Yəřūshālayim]] with music and joy. The [[Lewi|Ləwiyyim]] choose three men to lead the singers: Hémān, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and [[ʾEtan-fils-de-Qishi|ʾÉthān]]. All three sound cymbals of bronze (*1 Chronicles* 15:17-19).
 
-Once the ark is in its place, each of them has his post. Hémān is named first. ʾĀsāf stands at his right, and ʾÉthān at his left (*1 Chronicles* 6:24 (6:39); *1 Chronicles* 6:29 (6:44)).
+Once the ark is in its place, each of them has his post. Hémān is named first. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] stands at his right, and [[ʾEtan-fils-de-Qishi|ʾÉthān]] at his left (*1 Chronicles* 6:24 (6:39); *1 Chronicles* 6:29 (6:44)).
 
 ## At Givʿōn
 
-The ark is in Yəřūshālayim, but the altar of the offerings has stayed at Givʿōn, on a height. Hémān serves there with [[Yedutun|Yədūthūn]]. There are trumpets, cymbals, instruments for the songs of **ʾĔlohīm**. Their work fits in one sentence: to praise **YHWH**, “*for his **ḥèsèd** is for **ʿōlām***” (*1 Chronicles* 16:41-42). His faithfulness has no end that anyone can see.
+The ark is in [[Yerushalayim|Yəřūshālayim]], but the altar of the offerings has stayed at [[Givʿon|Givʿōn]], on a height. Hémān serves there with [[Yedutun|Yədūthūn]]. There are trumpets, cymbals, instruments for the songs of **ʾĔlohīm**. Their work fits in one sentence: to praise **YHWH**, “*for his **ḥèsèd** is for **ʿōlām***” (*1 Chronicles* 16:41-42). His faithfulness has no end that anyone can see.
 
 ## Fourteen sons and three daughters
 
@@ -35,13 +35,13 @@ Hémān does more than sing. He is called *ḥozéh* of the **mèlèkh**: a seer
 
 ## The day of the cloud
 
-When Shəlomoh's temple is ready, the singers are there, Hémān with them, his sons and his relatives. They wear fine linen. They stand to the east of the altar. A hundred and twenty **kohănīm** blow trumpets. In the end they all make a single voice heard, and the house fills with a cloud (*2 Chronicles* 5:12-13).
+When [[Shelomoh|Shəlomoh]]'s temple is ready, the singers are there, Hémān with them, his sons and his relatives. They wear fine linen. They stand to the east of the altar. A hundred and twenty **kohănīm** blow trumpets. In the end they all make a single voice heard, and the house fills with a cloud (*2 Chronicles* 5:12-13).
 
-Nearly three centuries later, two of his descendants help to purify this temple, under the **mèlèkh** Ḥizqiyyāhū (*2 Chronicles* 29:14). Under Yoʾshiyyāhū still, the singers take their places as Hémān and the others had ordered (*2 Chronicles* 35:15).
+Nearly three centuries later, two of his descendants help to purify this temple, under the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Chronicles* 29:14). Under [[Yoʾshiyyahu|Yoʾshiyyāhū]] still, the singers take their places as Hémān and the others had ordered (*2 Chronicles* 35:15).
 
 ## And psalm 88?
 
-This psalm is attributed to “*Hémān the ʾÈzřāḥī*” (*Psalms* 88:1). Its title also speaks of the sons of Qořaḥ, the singer's family. But the word *ʾÈzřāḥī* points rather to [[Heman-fils-de-Maḥol|another Hémān]], a wise man with whom Shəlomoh is compared. We do not know which of the two is named there.
+This psalm is attributed to “*Hémān the [[ʾEzraḥi|ʾÈzřāḥī]]*” (*Psalms* 88:1). Its title also speaks of the sons of [[Qoraḥ|Qořaḥ]], the singer's family. But the word [[ʾEzraḥi|ʾÈzřāḥī]] points rather to [[Heman-fils-de-Maḥol|another Hémān]], a wise man with whom [[Shelomoh|Shəlomoh]] is compared. We do not know which of the two is named there.
 
 ## See also
 

@@ -10,15 +10,15 @@
 - *u*: como en «luna».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řəʾūmāh* / רְאוּמָה). No se sabe qué significa este nombre.
 
 ## La otra mujer de Nāḥōř
 
-[[Naḥor-fils-de-Teraḥ|Nāḥōř]] tiene una **ʾishshāh**, [[Milkah|Milkāh]], y una concubina, una mujer de rango inferior en la casa: es Řəʾūmāh. La noticia que le llevan a [[ʾAvraham|ʾAvřāhām]] hablaba de Milkāh y de sus ocho hijos. Řəʾūmāh viene después, en un solo versículo: «*ella también dio a luz*» (*Génesis* 22:24). Siguen cuatro nombres.
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]] tiene una **ʾishshāh**, [[Milkah|Milkāh]], y una concubina, una mujer de rango inferior en la casa: es Řəʾūmāh. La noticia que le llevan a [[ʾAvraham|ʾAvřāhām]] hablaba de [[Milkah|Milkāh]] y de sus ocho hijos. Řəʾūmāh viene después, en un solo versículo: «*ella también dio a luz*» (*Génesis* 22:24). Siguen cuatro nombres.
 
-Con ella, Nāḥōř tiene doce hijos en esta lista.
+Con los cuatro hijos de ella, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] tiene doce en esta lista.
 
 ## Ver también
 

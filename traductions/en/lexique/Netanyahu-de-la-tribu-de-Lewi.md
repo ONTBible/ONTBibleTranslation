@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanyāhū* / נְתַנְיָהוּ) means “**YHWH** has given”.
 
 ## Two names with one meaning
 
-Nəthanyāhū is the second of the nine men of [[Lewi-fils-de-Yaʿaqov|Léwī]] whom the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sends out to teach (*2 Chronicles* 17:8). One of his companions is called [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Their names mean the same thing. They are made of the same two pieces, the name of **YHWH** and the verb “to give”, but in reverse order. In Hebrew, both ways are common.
+Nəthanyāhū is the second of the nine men of [[Lewi|Léwī]] whom the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] sends out to teach (*2 Chronicles* 17:8). One of his companions is called [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Their names mean the same thing. They are made of the same two pieces, the name of **YHWH** and the verb “to give”, but in reverse order. In Hebrew, both ways are common.
 
 ## The same name
 

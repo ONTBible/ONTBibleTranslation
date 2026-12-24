@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾIyyōv* / אִיּוֹב) — ==the book does not explain it==, and two readings are offered.
 
@@ -34,11 +34,11 @@ Everything he has is taken from him: the herds, the servants, the sons, then his
 
 ## What the other books keep of him
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] names him with [[Noaḥ]] and *Danʾel* — three men who, in the midst of a condemned land, would save only themselves by their **tsədāqāh** (*Ezekiel* 14:14, 20). The second is written without a *yod* (דנאל): the text does not say if he is the [[Dāniyyéʾl]] of the exile.
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] names him with [[Noaḥ]] and [[Daniyyeʾl|Danʾel]] — three men who, in the midst of a condemned land, would save only themselves by their **tsədāqāh** (*Ezekiel* 14:14, 20). The second is written without a *yod* (דנאל): the text does not say if he is the [[Dāniyyéʾl]] of the exile.
 
 *James* 5:11 recalls ==the endurance of ʾIyyōv== — in Greek *hupomonē* (ὑπομονή), the fact of ==staying underneath==.
 
-The Septuagint adds a note at the end of the book. It says that he was first called *Iōbab*, that he was descended from [[ʿÉsāw]], and that he was king in [[ʾĔdōm]]. The Hebrew does not have it.
+The Septuagint adds a note at the end of the book. It says that he was first called [[Yovav|Iōbab]], that he was descended from [[ʿÉsāw]], and that he was king in [[ʾĔdōm]]. The Hebrew does not have it.
 
 ## See also
 

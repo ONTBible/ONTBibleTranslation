@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Pəřizzī* / פְּרִזִּי). You can hear in it *pəřāzī* (פְּרָזִי), ==the man of the open villages==. *Deuteronomy* 3:5 sets the towns “*fortified, with a high wall, gates and a bar*” against the towns of the *pəřāzī*, which have none of this.
 
@@ -16,11 +16,11 @@ The Pəřizzī would then be the man of the hamlets, the one who sleeps without 
 
 ## Those who were already there
 
-The shepherds of [[ʾAvřām]] and those of [[Lōt]] are quarreling over the pastures. And the sentence breaks off: “*the Kənaʿănī and the Pəřizzī were then living in the land*” (*Genesis* 13:7).
+The shepherds of [[ʾAvřām]] and those of [[Lōt]] are quarreling over the pastures. And the sentence breaks off: “*the [[Kenaʿani|Kənaʿănī]] and the Pəřizzī were then living in the land*” (*Genesis* 13:7).
 
 Why say it here? The text does not explain. It can be understood in two ways. ==The land is already occupied==, so there is not enough room. Or else: ==people are watching==, and the quarrel of two brothers is taking place in front of witnesses. [[ʾAvřām]] answers at once: “*let there be no quarrel between me and you, for we are brothers*” (*Genesis* 13:8).
 
-One generation after another, the eyes of the neighbors matter. When his sons have massacred the men of Shəkhèm, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] trembles before “*the Kənaʿănī and the Pəřizzī*”: we are few, they will gather against us (*Genesis* 34:30).
+One generation after another, the eyes of the neighbors matter. When his sons have massacred the men of [[Shekhem|Shəkhèm]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] trembles before “*the [[Kenaʿani|Kənaʿănī]] and the Pəřizzī*”: we are few, they will gather against us (*Genesis* 34:30).
 
 ## A name in the lists
 

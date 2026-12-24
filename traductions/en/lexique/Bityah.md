@@ -7,17 +7,17 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bithyāh* / בִּתְיָה). The name may mean “she who serves Yāh”. One can hear *bath* in it, the daughter. *Yāh* is a short form of **YHWH**.
 
 ## A king's daughter in Yəhūdāh
 
-“*These are the sons of Bithyāh, daughter of Pařʿoh, whom [[Mered|Mèřèd]] had taken*” (*1 Chronicles* 4:18). Pařʿoh is the title of the kings of Mitsřayim. Yet here their daughter bears a Hebrew name, and the name of **YHWH** is in it. Did she receive it when she entered the family of Mèřèd? The text does not explain it.
+“*These are the sons of Bithyāh, daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]], whom [[Mered|Mèřèd]] had taken*” (*1 Chronicles* 4:18). [[Parʿoh|Pařʿoh]] is the title of the kings of [[Mitsrayim|Mitsřayim]]. Yet here their daughter bears a Hebrew name, and the name of **YHWH** is in it. Did she receive it when she entered the family of [[Mered|Mèřèd]]? The text does not explain it.
 
-Her children are probably [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], Shammay and Yishbaḥ, mentioned just before.
+Her children are probably [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Shammay-fils-de-Mered|Shammay]] and [[Yishbaḥ]], mentioned just before.
 
-An ancient Jewish tradition recognizes in her the daughter of Pařʿoh who drew Moshèh out of the river (*Exodus* 2:5-10). The Bible does not make this link.
+An ancient Jewish tradition recognizes in her the daughter of [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] who drew [[Mosheh|Moshèh]] out of the river (*Exodus* 2:5-10). The Bible does not make this link.
 
 ## See also
 

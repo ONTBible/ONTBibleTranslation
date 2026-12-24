@@ -8,21 +8,21 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל). The name means “**ʾÉl** is my kinsman”: **ʾÉl** is a name of God, and the beginning speaks of the family, of those who are close.
 
-## A house at Loʾ Dəvāř
+## A house at Lō Dəvāř
 
-We know ʿAmmīʾél through his son, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Each time this son appears, he is introduced in the same way: “*Mākhīř, son of ʿAmmīʾél*”, from Loʾ Dəvāř (*2 Samuel* 9:4-5).
+We know ʿAmmīʾél through his son, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Each time this son appears, he is introduced in the same way: “[[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]*, son of ʿAmmīʾél*”, from [[Lo-Devar|Lō Dəvāř]] (*2 Samuel* 9:4-5).
 
-It is in this house that Shāʾūl's grandson, [[Mefivoshet|Məfīvoshèth]], lives in hiding, when [[Dawid|Dāwid]] has him looked for. The text does not say whether ʿAmmīʾél was still alive when his son opened his door to the young man.
+It is in this house that [[Shaʾul-fils-de-Qish|Shāʾūl]]'s grandson, [[Mefivoshet|Məfīvoshèth]], lives in hiding, when [[Dawid|Dāwid]] has him looked for. The text does not say whether ʿAmmīʾél was still alive when his son opened his door to the young man.
 
 ## A name others have
 
-His name comes back one last time when Dāwid, on the run, is given something to eat. Mākhīř is one of the three men who help him (*2 Samuel* 17:27).
+His name comes back one last time when [[Dawid|Dāwid]], on the run, is given something to eat. [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]] is one of the three men who help him (*2 Samuel* 17:27).
 
-Another verse speaks of an ʿAmmīʾél, father of Bath-Shūaʿ, an **ʾishshāh** of Dāwid (*1 Chronicles* 3:5). Nothing shows that he is the one from Loʾ Dəvāř. Besides, *2 Samuel* 11:3 calls this father ʾĔlīʿām.
+Another verse speaks of an ʿAmmīʾél, father of [[Bat-Shevaʿ|Bath-Shūaʿ]], an **ʾishshāh** of [[Dawid|Dāwid]] (*1 Chronicles* 3:5). Nothing shows that he is the one from [[Lo-Devar|Lō Dəvāř]]. Besides, *2 Samuel* 11:3 calls this father [[ʾEliʿam-pere-de-Bat-Shevaʿ|ʾĔlīʿām]].
 
 ## See also
 

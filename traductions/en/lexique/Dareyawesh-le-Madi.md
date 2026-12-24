@@ -8,11 +8,11 @@
 - *w*: as in “week”, with rounded lips.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Dāřəyāwèsh* / דָּרְיָוֶשׁ) — the Darius of the English translations. A name from the language of [[Pāřas]], *Dārayavauš* in the inscriptions in Old Persian, usually explained as ==“the one who holds firm the good”==. Hebrew writes it with its own letters, and keeps it as it is.
 
-The text names him ==by his people==: *Dāřəyāwèsh ha-Mādī* (*Dāřəyāwèsh ha-Mādī* / דָּרְיָוֶשׁ הַמָּדִי), the man of [[Madai|Māday]] (*Daniel* 11:1; in Aramaic, 6:1 (5:31)). And once by his father: son of ʾĂḥashwéřōsh, ==of the seed of Māday==, ==who was made king== over the kingdom of the [[Kasdīm]] (9:1). The verb is in the passive: someone put him there. He receives the kingship ==at sixty-two years old== (6:1 (5:31)).
+The text names him ==by his people==: *Dāřəyāwèsh ha-[[Madai|Mādī]]* (*Dāřəyāwèsh ha-Mādī* / דָּרְיָוֶשׁ הַמָּדִי), the man of [[Madai|Māday]] (*Daniel* 11:1; in Aramaic, 6:1 (5:31)). And once by his father: son of [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], ==of the seed of [[Madai|Māday]]==, ==who was made king== over the kingdom of the [[Kasdīm]] (9:1). The verb is in the passive: someone put him there. He receives the kingship ==at sixty-two years old== (6:1 (5:31)).
 
 ## The king caught in his own law
 
@@ -20,15 +20,15 @@ The scene of *Daniel* 6 rests entirely on one law.
 
 The king has set one hundred and twenty satraps over his kingdom, and above them three chiefs, one of whom is [[Dāniyyéʾl]]. He surpasses them all, ==because a superior **řūaḥ** is in him==, and the king is thinking of setting him over the whole kingdom (*Daniel* 6:2-4 (6:1-3)).
 
-The great men of the kingdom come together and have him sign a ban: for thirty days, whoever addresses a prayer to a god or to a man, except to you, O king, will be thrown into the lions' pit. ==A law of Māday and of Pāřas, one of those that are not changed== (6:7-10 (6:6-9)).
+The great men of the kingdom come together and have him sign a ban: for thirty days, whoever addresses a prayer to a god or to a man, except to you, O king, will be thrown into the lions' pit. ==A law of [[Madai|Māday]] and of [[Paras|Pāřas]], one of those that are not changed== (6:7-10 (6:6-9)).
 
 [[Dāniyyéʾl]] knows it. He goes home; in his upper room, the windows are open on the side of [[Yerushalayim|Yəřūshālayim]], and he kneels three times a day, ==as he did before== (6:11 (6:10)).
 
-The king, for his part, is caught. When he learns of it, he is deeply distressed; until sunset, he looks for a way to deliver him (6:15 (6:14)). He cannot: ==his own signature binds him==. He says to Dāniyyéʾl: “*Your ʾĔlāh, whom you serve without ceasing, it is he who will deliver you*” (6:17 (6:16)).
+The king, for his part, is caught. When he learns of it, he is deeply distressed; until sunset, he looks for a way to deliver him (6:15 (6:14)). He cannot: ==his own signature binds him==. He says to [[Daniyyeʾl|Dāniyyéʾl]]: “*Your ʾĔlāh, whom you serve without ceasing, it is he who will deliver you*” (6:17 (6:16)).
 
-He seals with his ring the stone laid over the pit, goes back to his palace, spends the night without eating, and sleep flees from him (6:18-19 (6:17-18)). At dawn, he runs to the pit and calls Dāniyyéʾl ==in a sad voice==: “*Dāniyyéʾl, servant of the living ʾĔlāh, was your ʾĔlāh able to deliver you from the lions?*” (6:20-21 (6:19-20)). “*My ʾĔlāh sent his* **malʾākh**, *and he shut the mouths of the lions*” (6:23 (6:22)).
+He seals with his ring the stone laid over the pit, goes back to his palace, spends the night without eating, and sleep flees from him (6:18-19 (6:17-18)). At dawn, he runs to the pit and calls [[Daniyyeʾl|Dāniyyéʾl]] ==in a sad voice==: “[[Daniyyeʾl|Dāniyyéʾl]]*, servant of the living ʾĔlāh, was your ʾĔlāh able to deliver you from the lions?*” (6:20-21 (6:19-20)). “*My ʾĔlāh sent his* **malʾākh**, *and he shut the mouths of the lions*” (6:23 (6:22)).
 
-Then the king writes to all peoples, all nations and all languages: ==may your **shālōm** grow== — and let people tremble before the ʾĔlāh of Dāniyyéʾl, ==the living one, who remains forever== (6:26-27 (6:25-26)).
+Then the king writes to all peoples, all nations and all languages: ==may your **shālōm** grow== — and let people tremble before the ʾĔlāh of [[Daniyyeʾl|Dāniyyéʾl]], ==the living one, who remains forever== (6:26-27 (6:25-26)).
 
 The book of [[ʾÈstéř]] knows the same law — ==what is written in the king's name and sealed with his ring does not come back== (*Esther* 8:8). Two books, two kings, one and the same trap.
 
@@ -36,13 +36,13 @@ The book of [[ʾÈstéř]] knows the same law — ==what is written in the king'
 
 It is in the first year of his reign that [[Dāniyyéʾl]] understands, in the books, the number of the seventy years announced by the **Dāvāř** of **YHWH** to [[Yirmeyahu|Yiřməyāhū]] (*Daniel* 9:1-2).
 
-And it is this same year that is given as a date by the **ʾīsh** dressed in linen who speaks to Dāniyyéʾl (*Daniel* 10:5): “*And I, in the first year of Dāřəyāwèsh the Mādī, stood there to make him firm and strong*” (11:1). *Lō*, “him”: the verse before has just named [[Mīkhāʾél]], the only one who holds firm with the man dressed in linen (10:21), and the verb is the same, *ḥāzaq*. So this “him” can be Mīkhāʾél, or the king: ==the text does not decide==.
+And it is this same year that is given as a date by the **ʾīsh** dressed in linen who speaks to [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 10:5): “*And I, in the first year of Dāřəyāwèsh the [[Madai|Mādī]], stood there to make him firm and strong*” (11:1). *Lō*, “him”: the verse before has just named [[Mīkhāʾél]], the only one who holds firm with the man dressed in linen (10:21), and the verb is the same, *ḥāzaq*. So this “him” can be [[Mikhaʾel|Mīkhāʾél]], or the king: ==the text does not decide==.
 
 ## What the text does not say
 
-Outside the book of *Daniel*, no king of this name is known between the last kings of [[Bāvèl]] and [[Kōřèsh]]. The cylinder of Kōřèsh tells of the capture of the city, and it names no other king than him. A governor has been suggested, a king of Māday known under another name, or Kōřèsh himself. The last verse of *Daniel* 6 can be read “*in the reign of Dāřəyāwèsh, that is, of Kōřèsh the Parsi*” as well as “*in the reign of Dāřəyāwèsh and in that of Kōřèsh the Parsi*” (6:29 (6:28)). The word *ū-*, “and”, allows both: ==the text does not decide==.
+Outside the book of *Daniel*, no king of this name is known between the last kings of [[Bāvèl]] and [[Kōřèsh]]. The cylinder of [[Koresh|Kōřèsh]] tells of the capture of the city, and it names no other king than him. A governor has been suggested, a king of [[Madai|Māday]] known under another name, or [[Koresh|Kōřèsh]] himself. The last verse of *Daniel* 6 can be read “*in the reign of Dāřəyāwèsh, that is, of [[Koresh|Kōřèsh]] the Parsi*” as well as “*in the reign of Dāřəyāwèsh and in that of [[Koresh|Kōřèsh]] the Parsi*” (6:29 (6:28)). The word *ū-*, “and”, allows both: ==the text does not decide==.
 
-Nor does it present him as the king of Pāřas under whom the house of **YHWH** is rebuilt: it keeps them apart.
+Nor does it present him as the king of [[Paras|Pāřas]] under whom the house of **YHWH** is rebuilt: it keeps them apart.
 
 ## See also
 

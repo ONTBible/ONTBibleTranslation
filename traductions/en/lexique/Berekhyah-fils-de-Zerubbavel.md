@@ -8,13 +8,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה). The name means “Yāh blesses”. *Yāh* is a short form of **YHWH**.
 
 ## In the middle of the five
 
-The children of [[Zerubbavel|Zəřubbāvèl]] are given in two groups. First there are two sons and their sister. Then come five other names, counted apart: “*five*”, says the end of the verse (*1 Chronicles* 3:20). Bèřèkhyāh is the third of these five. The text does not say why they are separated. They may have had another mother. In the same years there is another [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], the father of the **nāvīʾ** Zəkhařyāh (*Zechariah* 1:1).
+The children of [[Zerubbavel|Zəřubbāvèl]] are given in two groups. First there are two sons and their sister. Then come five other names, counted apart: “*five*”, says the end of the verse (*1 Chronicles* 3:20). Bèřèkhyāh is the third of these five. The text does not say why they are separated. They may have had another mother. In the same years there is another [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], the father of the **nāvīʾ** [[Zekharyah-le-naviʾ|Zəkhařyāh]] (*Zechariah* 1:1).
 
 ## See also
 

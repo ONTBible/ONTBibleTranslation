@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
 
 ## Hearing and being heard
 
-Shəmaʿyāh is the second of the eight men mentioned after the trumpet players (*Nehemiah* 12:42). His name contains the verb *shāmaʿ*, to hear. This verb comes back twice in the rest of the story: the singers “make themselves heard”, and the joy of Yəřūshālayim “is heard” from afar (*Nehemiah* 12:42-43). The author may not have intended this connection. Yet aloud, in Hebrew, one notices it.
+Shəmaʿyāh is the second of the eight men mentioned after the trumpet players (*Nehemiah* 12:42). His name contains the verb *shāmaʿ*, to hear. This verb comes back twice in the rest of the story: the singers “make themselves heard”, and the joy of [[Yerushalayim|Yəřūshālayim]] “is heard” from afar (*Nehemiah* 12:42-43). The author may not have intended this connection. Yet aloud, in Hebrew, one notices it.
 
 ## The same name
 

@@ -7,7 +7,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Malʾākhī* / מַלְאָכִי) — ==my **malʾākh**==, the one I send. The word for the one who is sent, with the possessive of the first person. Or else the short form of *Malʾākh-Yāh*, ==the one sent by *Yāh*==. Both can be defended, but no man in the Hebrew Bible bears the long form.
 
@@ -19,7 +19,7 @@ The book opens like this: “*burden of the word of* **YHWH** *to* [[Yisřāʾé
 
 So the title has been read in two ways. ==A man who had this name==. Or ==an anonymous book that took for its name the word from its third chapter==.
 
-The Septuagint chose the second: it does not read a name, it reads “*by the hand of his messenger*” (*en kheiri angelou autou*). The Aramaic Targum, later, gives him a face: ==he is ʿÈzřāʾ the scribe==. The Talmud reports the same opinion, and the opposite opinion: Malʾākhī really was his name. The Hebrew text, for its part, stops at the word.
+The Septuagint chose the second: it does not read a name, it reads “*by the hand of his messenger*” (*en kheiri angelou autou*). The Aramaic Targum, later, gives him a face: ==he is [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] the scribe==. The Talmud reports the same opinion, and the opposite opinion: Malʾākhī really was his name. The Hebrew text, for its part, stops at the word.
 
 ## What the book carries
 

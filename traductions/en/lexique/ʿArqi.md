@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*ha-ʿařqī* / הָעַרְקִי): ==the one from ʿArqa==. The word names the people of a city. It still exists: it is ʿArqa, in the north of Lebanon, not far from the sea.
 

@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tōviyyāhū* / טוֹבִיָּהוּ) means “Yāhū is my good”. Yāhū is a short form of **YHWH**. The beginning of the name comes from **tōv**, what is good.
 
 ## On the road with a book
 
-In the third year of his reign, Yəhōshāfāt wants his people to be taught. He sends out sixteen men. Tōviyyāhū is the next to last of the nine Ləwiyyim in the group (*2 Chronicles* 17:8).
+In the third year of his reign, [[Yehoshafat|Yəhōshāfāt]] wants his people to be taught. He sends out sixteen men. Tōviyyāhū is the next to last of the nine [[Lewi|Ləwiyyim]] in the group (*2 Chronicles* 17:8).
 
-These men do not stay in Yəřūshālayim. They go to the people, from one town to another, with the book of the *tōřāh*, the teaching of **YHWH**. The story then moves on to the neighboring kingdoms: they are afraid, and none of them makes war on Yəhōshāfāt (*2 Chronicles* 17:10).
+These men do not stay in [[Yerushalayim|Yəřūshālayim]]. They go to the people, from one town to another, with the book of the *tōřāh*, the teaching of **YHWH**. The story then moves on to the neighboring kingdoms: they are afraid, and none of them makes war on [[Yehoshafat|Yəhōshāfāt]] (*2 Chronicles* 17:10).
 
 ## How we know this
 

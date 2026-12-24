@@ -8,7 +8,7 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshāh* / אֱלִישָׁה) is probably ==the island of Cyprus==, or a part of the island. The neighboring kingdoms knew a land named *Alashiya*. It appears in letters found in Egypt and in the archives of the city of Ugarit. People bought copper there.
 
@@ -16,15 +16,15 @@ Not everyone agrees. Flavius Josephus thought of the Aeolians, who were Greeks. 
 
 ## The color of the ship
 
-*Yəḥèzqéʾl* sings of the city of Tsoř as a magnificent ship, just before he makes it sink. Each people has supplied a part. The sail is of linen from Egypt. And the cloth stretched above the deck? “*The violet and the purple of the islands of ʾĔlīshāh covered you*” (*Ezekiel* 27:7).
+*Yəḥèzqéʾl* sings of the city of [[Tsor|Tsoř]] as a magnificent ship, just before he makes it sink. Each people has supplied a part. The sail is of linen from [[Mitsrayim|Mitsřayim]]. And the cloth stretched above the deck? “*The violet and the purple of the islands of ʾĔlīshāh covered you*” (*Ezekiel* 27:7).
 
-The two words are *təkhélèth*, a violet blue, and *ʾařgāmān*, a purple red. ==Yisřāʾél uses the same two shades for the dwelling it builds in the desert== (*Exodus* 26:1). So they dressed a sanctuary, and here a merchants' ship.
+The two words are *təkhélèth*, a violet blue, and *ʾařgāmān*, a purple red. ==[[Yisraʾel|Yisřāʾél]] uses the same two shades for the dwelling it builds in the desert== (*Exodus* 26:1). So they dressed a sanctuary, and here a merchants' ship.
 
 ## See also
 
 House: [[Yawan|Yāwān]], the father; [[Yafet|Yèfèth]], the grandfather; the brothers [[Tarshish|Tařshīsh]], [[Kittim|Kittīm]] and [[Dodanim|Dodānīm]].
 
-In the same song about Tsoř: [[ʾArwadi|ʾAřwādī]] at the oars, [[Togarmah|Togařmāh]] with its horses.
+In the same song about [[Tsor|Tsoř]]: [[ʾArwadi|ʾAřwādī]] at the oars, [[Togarmah|Togařmāh]] with its horses.
 
 ## How we know this
 

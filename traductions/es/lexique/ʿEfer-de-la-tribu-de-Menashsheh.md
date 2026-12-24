@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉfèř* / עֵפֶר). No se sabe qué significa este nombre. Se lo ha relacionado con *ʿofèř*, el ciervo joven o la gacela joven, sin certeza.
 
 ## ¿Un nombre perdido antes del suyo?
 
-ʿÉfèř es el primero de los siete jefes de la media tribu de Mənashshèh, al oriente del Yařdén (*1 Crónicas* 5:24).
+ʿÉfèř es el primero de los siete jefes de la media tribu de [[Menashsheh|Mənashshèh]], al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24).
 
-En hebreo, la lista comienza de una manera extraña: «*Estos son los jefes de la casa de sus padres: y ʿÉfèř, y Yishʿī…*» Ese primer «y» no se espera. Quizá se cayó un nombre justo antes, cuando se copió el libro. Es solo una suposición.
+En hebreo, la lista comienza de una manera extraña: «*Estos son los jefes de la casa de sus padres: y ʿÉfèř, y [[Yishʿi-de-la-tribu-de-Menashsheh|Yishʿī]]…*» Ese primer «y» no se espera. Quizá se cayó un nombre justo antes, cuando se copió el libro. Es solo una suposición.
 
 ## El mismo nombre
 

@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Khouzas* / Χουζᾶς). We do not know what this name means, or what language it comes from.
 
 ## A man of the house of Hērōdēs
 
-Khouzas is the steward of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]]: he manages his property. It is a position of trust close to the prince who governs the Gālīl.
+Khouzas is the steward of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]]: he manages his property. It is a position of trust close to the prince who governs the [[Galil|Gālīl]].
 
-Now his **ʾishshāh**, [[Yoḥanah|Yōḥānāh]], follows Yéshūaʿ from village to village and helps him out of what she herself owns (*Luke* 8:3). Hērōdēs, for his part, had had the head cut off Yōḥānān, the one who immersed people (*Luke* 9:9). The text does not say what Khouzas thought of the choice of his **ʾishshāh**, or whether he was still alive.
+Now his **ʾishshāh**, [[Yoḥanah|Yōḥānāh]], follows [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] from village to village and helps him out of what she herself owns (*Luke* 8:3). [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], for his part, had had the head cut off [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immersed people (*Luke* 9:9). The text does not say what Khouzas thought of the choice of his **ʾishshāh**, or whether he was still alive.
 
 ## See also
 

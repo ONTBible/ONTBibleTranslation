@@ -6,15 +6,15 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Matřī* / מַטְרִי). No se sabe qué significa este nombre. Se parece a la palabra *mātāř*, la lluvia.
 
 ## El sorteo
 
-Yisřāʾél quiere un **mèlèkh**. Shəmūʾél reúne al pueblo en Mitspāh y echa suertes. Sale designada la tribu de Binyāmin. En esa tribu, es «*la familia del Matřī*». Luego, en esa familia, [[Shaʾul-fils-de-Qish|Shāʾūl]], hijo de Qīsh (*1 Samuel* 10:21). Lo buscan: se ha escondido entre los bagajes.
+[[Yisraʾel|Yisřāʾél]] quiere un **mèlèkh**. [[Shemuʾel|Shəmūʾél]] reúne al pueblo en [[Mitspah|Mitspāh]] y echa suertes. Sale designada la tribu de [[Binyamin|Binyāmin]]. En esa tribu, es «*la familia del Matřī*». Luego, en esa familia, [[Shaʾul-fils-de-Qish|Shāʾūl]], hijo de [[Qish|Qīsh]] (*1 Samuel* 10:21). Lo buscan: se ha escondido entre los bagajes.
 
-Matřī es, pues, el nombre de una familia, probablemente el de un antepasado. No aparece en ningún otro lugar, ni siquiera entre los antepasados de Shāʾūl que se dan un poco más arriba (*1 Samuel* 9:1).
+Matřī es, pues, el nombre de una familia, probablemente el de un antepasado. No aparece en ningún otro lugar, ni siquiera entre los antepasados de [[Shaʾul-fils-de-Qish|Shāʾūl]] que se dan un poco más arriba (*1 Samuel* 9:1).
 
 ## Cómo lo sabemos
 

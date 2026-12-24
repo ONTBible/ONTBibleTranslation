@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yōḥāʾ* / יוֹחָא). We do not know what this name means.
 
 ## The one who closes the list
 
-Yōḥāʾ is the last of the nine sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. After him, the text at last gives the father's name: “*sons of Bəřīʿāh*” (*1 Chronicles* 8:16). So you have to get as far as Yōḥāʾ to learn whose sons the first eight are.
+Yōḥāʾ is the last of the nine sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. After him, the text at last gives the father's name: “*sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]]*” (*1 Chronicles* 8:16). So you have to get as far as Yōḥāʾ to learn whose sons the first eight are.
 
-Only one other man bears this name. He is [[Yoḥaʾ-fils-de-Shimri|a fighter of Dāwid's]], named with his brother Yədīʿăʾél (*1 Chronicles* 11:45).
+Only one other man bears this name. He is [[Yoḥaʾ-fils-de-Shimri|a fighter of Dāwid's]], named with his brother [[Yediʿaʾel-fils-de-Shimri|Yədīʿăʾél]] (*1 Chronicles* 11:45).
 
 ## See also
 

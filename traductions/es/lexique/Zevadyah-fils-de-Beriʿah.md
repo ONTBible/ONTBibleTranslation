@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה). El nombre significa «Yāh ha hecho un regalo». *Yāh* es una forma corta de **YHWH**.
 
 ## ¿Dos primos o un tío?
 
-Zəvadyāh es el cuarto hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Crónicas* 8:15). Dos versículos más adelante se vuelve a leer el mismo nombre, entre los hijos de ʾÈlpaʿal (*1 Crónicas* 8:17). Los dos hombres son de la misma tribu, Binyāmin. Y si Bəřiʿāh es también hijo de ʾÈlpaʿal, como la lista deja pensar, [[Zevadyah-fils-d-ʾElpaʿal|el otro Zəvadyāh]] es el tío de este.
+Zəvadyāh es el cuarto hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] (*1 Crónicas* 8:15). Dos versículos más adelante se vuelve a leer el mismo nombre, entre los hijos de [[ʾElpaʿal|ʾÈlpaʿal]] (*1 Crónicas* 8:17). Los dos hombres son de la misma tribu, [[Binyamin|Binyāmin]]. Y si [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] es también hijo de [[ʾElpaʿal|ʾÈlpaʿal]], como la lista deja pensar, [[Zevadyah-fils-d-ʾElpaʿal|el otro Zəvadyāh]] es el tío de este.
 
 ## Ver también
 

@@ -10,9 +10,9 @@
 
 ## The oath on the mountain
 
-There are two hundred of them, and they have seen the daughters of men. Their leader hesitates: he is afraid of bearing the wrong alone. “*Let us all swear*”, they answer, and they bind themselves by an oath at the summit of Ḥeřmōn. This is how 1 Enoch opens the story of the **ʿīřīn** (6:1-6), and ==their leader is called Shemiḥazah==.
+There are two hundred of them, and they have seen the daughters of men. Their leader hesitates: he is afraid of bearing the wrong alone. “*Let us all swear*”, they answer, and they bind themselves by an oath at the summit of [[Ḥermon|Ḥèřmōn]]. This is how 1 Enoch opens the story of the **ʿīřīn** (6:1-6), and ==their leader is called Shemiḥazah==.
 
-## The shém
+## The **Shém**
 
 The name is Aramaic, and the fragments of Qumrân write it שמיחזה. We recognize in it *shəmī* (שְׁמִי), ==my **shém**==, and *ḥāzāh* (חָזָה), ==to see==. Józef Milik, who edited these fragments, translates it: ==“my **Shém** has seen”==.
 
@@ -24,7 +24,7 @@ He is ==the leader of the **ʿīřīn**== who left their watch. The list of the 
 
 His name lets us hear *ḥāzāh*, and this verb carries weight. It is that of the vision of the **nāvīʾ**, the *ḥāzōn*, and that of the **ḥozèh**.
 
-Now 1 Enoch sets two ways of seeing against each other. Ḥănōkh tells of a vision “*that the angels showed me*” (1:2). Those who came down, for their part, “*saw*” the daughters of men and desired them (6:2). Then Ḥănōkh must tell them: “*you were in heaven, but all the mysteries had not yet been revealed to you*”, and what they knew, they handed over to the women (16:3). ==One receives what he is shown, the others take.== The book does not connect this to the name of their leader; it is the verb hidden in that name that brings it to mind.
+Now 1 Enoch sets two ways of seeing against each other. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] tells of a vision “*that the angels showed me*” (1:2). Those who came down, for their part, “*saw*” the daughters of men and desired them (6:2). Then [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] must tell them: “*you were in heaven, but all the mysteries had not yet been revealed to you*”, and what they knew, they handed over to the women (16:3). ==One receives what he is shown, the others take.== The book does not connect this to the name of their leader; it is the verb hidden in that name that brings it to mind.
 
 In the book of the **gibbarayaʾ**, he is a father. His two sons, [[ʾOhyah]] and [[Hahyah]], have dreams that wake them up, and it is to him that they run to tell them.
 

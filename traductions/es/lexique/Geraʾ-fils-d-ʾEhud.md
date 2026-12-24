@@ -8,19 +8,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
-(*Géřāʾ* / גֵּרָא). No se sabe qué significa este nombre. Vuelve a menudo en la tribu de Binyāmin: el padre del jefe [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] también lo llevaba (*Jueces* 3:15).
+(*Géřāʾ* / גֵּרָא). No se sabe qué significa este nombre. Vuelve a menudo en la tribu de [[Binyamin|Binyāmin]]: el padre del jefe [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] también lo llevaba (*Jueces* 3:15).
 
 ## El que se lleva a los suyos
 
-Unas familias de Binyāmin dejan la ciudad de Gèvaʿ por Mānāḥath. Se nombra a tres hombres, y luego el texto precisa, en singular: «*fue él quien se los llevó*» (*1 Crónicas* 8:7). Géřāʾ es el último de los tres, así que probablemente se trata de él.
+Unas familias de [[Binyamin|Binyāmin]] dejan la ciudad de [[Gevaʿ|Gèvaʿ]] por [[Manaḥat-ville-ou-l-on-deporte|Mānāḥath]]. Se nombra a tres hombres, y luego el texto precisa, en singular: «*fue él quien se los llevó*» (*1 Crónicas* 8:7). Géřāʾ es el último de los tres, así que probablemente se trata de él.
 
-La frase continúa: «*y él engendró a ʿUzzāʾ y a ʾĂḥīḥud*». También aquí, «él» puede ser Géřāʾ, o bien ʾÉhūd. El texto no decide.
+La frase continúa: «*y él engendró a [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y a [[ʾAḥiḥud|ʾĂḥīḥud]]*». También aquí, «él» puede ser Géřāʾ, o bien [[ʾEḥud|ʾÉḥūd]]. El texto no decide.
 
 ## Ver también
 
-Su casa: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], su padre.
+Su casa: [[ʾEḥud|ʾÉḥūd]], quizá su padre.
 
 Sus hermanos: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] y [[ʾAḥiḥud|ʾĂḥīḥud]].
 

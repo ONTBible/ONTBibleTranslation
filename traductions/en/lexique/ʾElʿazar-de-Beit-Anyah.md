@@ -8,11 +8,11 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-==The same **shém**== as that of ʾAhăřon's son, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: **ʾÉl**, and *ʿāzař* (*ʿāzař* / עָזַר) — ==to help, to come to someone's aid==. ==**ʾÉl** has helped.==
+==The same **shém**== as that of [[ʾAharon|ʾAhăřon]]'s son, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: **ʾÉl**, and *ʿāzař* (*ʿāzař* / עָזַר) — ==to help, to come to someone's aid==. ==**ʾÉl** has helped.==
 
-Greek writes it Λάζαρος, *Lazaros*. It comes from a ==shortened form== of the name, *Laʿzāř*: the beginning, *ʾÈ-*, has fallen away. Josephus also knows a “*son of Lazarus*” in Yəřūshālayim, during the siege. English then separated “Eleazar” and “Lazarus”, as if there were two names. ==There is only one==: the man of Béth-ʿAnyāh bears the name of the **kohén** who succeeded ʾAhăřon.
+Greek writes it Λάζαρος, *Lazaros*. It comes from a ==shortened form== of the name, *Laʿzāř*: the beginning, *ʾÈ-*, has fallen away. Josephus also knows a “*son of Lazarus*” in [[Yerushalayim|Yəřūshālayim]], during the siege. English then separated “Eleazar” and “Lazarus”, as if there were two names. ==There is only one==: the man of [[Beit-Anyah|Béth-ʿAnyāh]] bears the name of the **kohén** who succeeded [[ʾAharon|ʾAhăřon]].
 
 ## The house at Béth-ʿAnyāh
 
@@ -22,7 +22,7 @@ Three people have a house there: Marta, her sister [[Miryam-de-Beit-Anyah|Miřy�
 
 ʾÈlʿāzāř falls ill, and his sisters send word to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: “*the one you love is ill*” (11:3). He stays two more days in the place where he is (11:6).
 
-When he arrives, ==the dead man has been in the tomb for four days== (11:17). Yéshūaʿ weeps (11:35). He has the stone taken away, and Marta warns: “*he already smells*” (11:39).
+When he arrives, ==the dead man has been in the tomb for four days== (11:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] weeps (11:35). He has the stone taken away, and Marta warns: “*he already smells*” (11:39).
 
 Then he cries out in a loud voice: “*ʾÈlʿāzāř, come out!*” (11:43). The dead man comes out, ==his feet and hands bound with strips of cloth==, his face wrapped in a cloth. “*Unbind him, and let him go*” (11:44).
 
@@ -30,15 +30,15 @@ The story does not point out what his name says.
 
 ## Afterward
 
-Six days before the Pèsaḥ, a meal is given at Béth-ʿAnyāh. Marta serves, and ʾÈlʿāzāř is ==among those who are at table== with Yéshūaʿ (12:1-2). A crowd comes, ==not for Yéshūaʿ only, but to see ʾÈlʿāzāř== (12:9). And the leaders of the **kohănīm** decide to put him to death too, because on account of him many were going away and placing their trust in Yéshūaʿ (12:10-11).
+Six days before the Pèsaḥ, a meal is given at [[Beit-Anyah|Béth-ʿAnyāh]]. Marta serves, and ʾÈlʿāzāř is ==among those who are at table== with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (12:1-2). A crowd comes, ==not for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] only, but to see ʾÈlʿāzāř== (12:9). And the leaders of the **kohănīm** decide to put him to death too, because on account of him many were going away and placing their trust in [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (12:10-11).
 
 The text does not say what became of him.
 
 ## See also
 
-The same **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, son of ʾAhăřon]], the **kohén** whose name he bears; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]], the character in a parable — a different man; [[ʾElʿazar-l-exorciste]].
+The same **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, son of ʾAhăřon]], the **kohén** whose name he bears; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, the poor man]], the character in a parable — a different man; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, the exorcist]].
 
-Those of Béth-ʿAnyāh: Marta, [[Miryam-de-Beit-Anyah|Miřyām]], and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The village: [[Beit-Anyah|Béth-ʿAnyāh]].
+Those of [[Beit-Anyah|Béth-ʿAnyāh]]: Marta, [[Miryam-de-Beit-Anyah|Miřyām]], and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The village: [[Beit-Anyah|Béth-ʿAnyāh]].
 
 ## The same name
 

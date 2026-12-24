@@ -7,15 +7,15 @@
 - *u*: como en «luna».
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Bunnī* / בֻּנִּי) viene quizá del verbo *bānāh*, construir.
 
 ## El primero que no se conoce
 
-Los cinco primeros jefes del pueblo llevan nombres de familias que volvieron de Bāvèl. Bunnī es el sexto (*Nehemías* 10:16 (10:15)). Ninguna familia con ese nombre se cuenta en la lista de la vuelta. Después de él, [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] y [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]] vuelven a estar en ella.
+Los cinco primeros jefes del pueblo llevan nombres de familias que volvieron de [[Bavel|Bāvèl]]. Bunnī es el sexto (*Nehemías* 10:16 (10:15)). Ninguna familia con ese nombre se cuenta en la lista de la vuelta. Después de él, [[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]] y [[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]] vuelven a estar en ella.
 
-Un hombre de Léwī llamado [[Bunni-Lewi-sur-les-marches|Bunnī]] vive en el mismo momento: clama a **YHWH** el día del ayuno (*Nehemías* 9:4). Pero este está colocado con el pueblo, no con los Ləwiyyim.
+Un hombre de [[Lewi|Léwī]] llamado [[Bunni-Lewi-sur-les-marches|Bunnī]] vive en el mismo momento: clama a **YHWH** el día del ayuno (*Nehemías* 9:4). Pero este está colocado con el pueblo, no con los [[Lewi|Ləwiyyim]].
 
 ## El mismo nombre
 

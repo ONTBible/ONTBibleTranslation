@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥammūʾél* / חַמּוּאֵל). The name ends with **ʾÉl**, God. We are not sure of the meaning of the beginning.
 
 ## In the middle of the list
 
-The tribe of Shimʿōn has only a short list. Ḥammūʾél is in the middle of it. He is the son of [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]], the father of [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] and the grandfather of Shimʿī (*1 Chronicles* 4:26). This grandson will have a very large house, with twenty-two children. Nothing is told of Ḥammūʾél himself, and his name comes back nowhere.
+The tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] has only a short list. Ḥammūʾél is in the middle of it. He is the son of [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]], the father of [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] and the grandfather of [[Shimʿi-fils-de-Zakkur|Shimʿī]] (*1 Chronicles* 4:26). This grandson will have a very large house, with twenty-two children. Nothing is told of Ḥammūʾél himself, and his name comes back nowhere.
 
 ## See also
 

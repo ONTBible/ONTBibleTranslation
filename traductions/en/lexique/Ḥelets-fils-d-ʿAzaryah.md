@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*Ḥèlèts* / חֶלֶץ). The name means “vigor”.
 
 ## Father and son in the same verse
 
-“*ʿĂzařyāh fathered Ḥèlèts, and Ḥèlèts fathered ʾÈlʿāsāh*” (*1 Chronicles* 2:39). It is the only verse where he appears. In it he is at once the son of [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] and the father of [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
+“[[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] *fathered Ḥèlèts, and Ḥèlèts fathered [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]]*” (*1 Chronicles* 2:39). It is the only verse where he appears. In it he is at once the son of [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]] and the father of [[ʾElʿasah-fils-de-Ḥelets|ʾÈlʿāsāh]].
 
-[[Ḥelets-le-Peloni|The other Ḥèlèts]] in the Bible is one of Dāwid's fighters. “Vigor” suited a soldier well. Of this one, we do not know the trade.
+[[Ḥelets-le-Peloni|The other Ḥèlèts]] in the Bible is one of [[Dawid|Dāwid]]'s fighters. “Vigor” suited a soldier well. Of this one, we do not know the trade.
 
 ## See also
 

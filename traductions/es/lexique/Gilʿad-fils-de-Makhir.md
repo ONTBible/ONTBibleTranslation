@@ -8,21 +8,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Gilʿād* / גִּלְעָד). No se sabe qué significa este nombre. Es ante todo el de un país de montañas, al oriente del Yařdén. El *Génesis* lo explica por un montón de piedras levantado entre Yaʿăqov y Lāvān: *galʿéd*, «el montón testigo» (*Génesis* 31:48).
+(*Gilʿād* / גִּלְעָד). No se sabe qué significa este nombre. Es ante todo el de un país de montañas, al oriente del [[Yarden|Yařdén]]. El *Génesis* lo explica por un montón de piedras levantado entre [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] y [[Lavan|Lāvān]]: *galʿéd*, «el montón testigo» (*Génesis* 31:48).
 
 ## ¿Un hombre o un país?
 
-«*Mākhīř engendró a Gilʿād*»: la frase es clara, habla de un hijo (*Números* 26:29). Es, pues, nieto de [[Menashsheh-fils-de-Yosef|Mənashshèh]], y [[Yosef-fils-de-Yaʿaqov|Yōséf]] es su bisabuelo.
+«[[Makhir-fils-de-Menashsheh|Mākhīř]] *engendró a Gilʿād*»: la frase es clara, habla de un hijo (*Números* 26:29). Es, pues, nieto de [[Menashsheh-fils-de-Yosef|Mənashshèh]], y [[Yosef-fils-de-Yaʿaqov|Yōséf]] es su bisabuelo.
 
-En otras partes, el mismo nombre designa la tierra. [[Makhir-fils-de-Menashsheh|Mākhīř]] es «*padre del Gilʿād*», y recibe el Gilʿād y el Bāshān «*porque era un hombre de guerra*» (*Josué* 17:1). La gente de Mākhīř tomó ese país por las armas (*Números* 32:39). La familia y la tierra llevan el mismo nombre, y el texto pasa de la una a la otra sin avisar.
+En otras partes, el mismo nombre designa la tierra. [[Makhir-fils-de-Menashsheh|Mākhīř]] es «*padre del Gilʿād*», y recibe el Gilʿād y el [[Bashan|Bāshān]] «*porque era un hombre de guerra*» (*Josué* 17:1). La gente de [[Makhir-fils-de-Menashsheh|Mākhīř]] tomó ese país por las armas (*Números* 32:39). La familia y la tierra llevan el mismo nombre, y el texto pasa de la una a la otra sin avisar.
 
 ## Seis familias
 
-En el recuento de las tribus, Gilʿād tiene seis hijos, y cada uno da su nombre a una familia (*Números* 26:30-32). ==Casi todo Mənashshèh desciende de él.== Cuando cinco hermanas vienen a reclamar la tierra de su padre [[Tselofḥad|Tsəlofḥād]], se remontan hasta él para decir quiénes son (*Números* 27:1).
+En el recuento de las tribus, Gilʿād tiene seis hijos, y cada uno da su nombre a una familia (*Números* 26:30-32). ==Casi todo [[Menashsheh|Mənashshèh]] desciende de él.== Cuando cinco hermanas vienen a reclamar la tierra de su padre [[Tselofḥad|Tsəlofḥād]], se remontan hasta él para decir quiénes son (*Números* 27:1).
 
-Se le suele dar por madre a [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]], la **ʾishshāh** de Mākhīř. Pero los versículos que hablan de ella no dicen que lo haya dado a luz.
+Se le suele dar por madre a [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]], la **ʾishshāh** de [[Makhir-fils-de-Menashsheh|Mākhīř]]. Pero los versículos que hablan de ella no dicen que lo haya dado a luz.
 
 ## Ver también
 

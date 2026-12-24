@@ -7,13 +7,13 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Giddél* / גִּדֵּל) significa «muy grande».
 
 ## El segundo Giddél de la lista
 
-La lista del regreso de Bāvèl nombra a dos familias de Giddél. [[Giddel-ancêtre-de-serviteurs-du-temple|La primera]] pertenece a los servidores del templo (*Esdras* 2:47). Esta pertenece a otro grupo, «*los hijos de los servidores de Shəlomoh*». En él sigue a la familia de [[Darqon|Dařqōn]] (*Esdras* 2:56; *Nehemías* 7:58). Los dos grupos se cuentan por separado, y luego se suman al final: 392 personas (*Esdras* 2:58).
+La lista del regreso de [[Bavel|Bāvèl]] nombra a dos familias de Giddél. [[Giddel-ancêtre-de-serviteurs-du-temple|La primera]] pertenece a los servidores del templo (*Esdras* 2:47). Esta pertenece a otro grupo, «*los hijos de los servidores de [[Shelomoh|Shəlomoh]]*». En él sigue a la familia de [[Darqon|Dařqōn]] (*Esdras* 2:56; *Nehemías* 7:58). Los dos grupos se cuentan por separado, y luego se suman al final: 392 personas (*Esdras* 2:58).
 
 ## El mismo nombre
 

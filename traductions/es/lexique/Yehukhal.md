@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Yəhūkhal* / יְהוּכַל) significa probablemente «**YHWH** puede». *Jeremías* 38:1 lo escribe más corto: Yūkhal.
 
 ## Ora por nosotros
 
-El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] no escucha a Yiřməyāhū, pero lo necesita. Le envía a Yəhūkhal y al **kohén** Tsəfanyāh con esta petición: «*Ora, pues, por nosotros a **YHWH** nuestro **ʾĔlohīm***» (*Jeremías* 37:3). El ejército de Mitsřayim se acerca, y el de Bāvèl acaba de levantar el asedio. Esperan que el peligro haya pasado.
+El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] no escucha a [[Yirmeyahu|Yiřməyāhū]], pero lo necesita. Le envía a Yəhūkhal y al **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] con esta petición: «*Ora, pues, por nosotros a **YHWH** nuestro **ʾĔlohīm***» (*Jeremías* 37:3). El ejército de [[Mitsrayim|Mitsřayim]] se acerca, y el de [[Bavel|Bāvèl]] acaba de levantar el asedio. Esperan que el peligro haya pasado.
 
-La respuesta decepciona: la gente de Bāvèl volverá y quemará la ciudad.
+La respuesta decepciona: la gente de [[Bavel|Bāvèl]] volverá y quemará la ciudad.
 
 ## Que muera
 

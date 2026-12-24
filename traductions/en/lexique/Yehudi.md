@@ -8,15 +8,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdī* / יְהוּדִי) means “man of Yəhūdāh”.
+(*Yəhūdī* / יְהוּדִי) means “man of [[Yehudah|Yəhūdāh]]”.
 
 ## Go and get the scroll
 
 At the palace, the high officials learn that [[Barukh|Bāřūkh]] has just read a scroll of [[Yirmeyahu|Yiřməyāhū]] to the people. They send Yəhūdī to tell him to come with the scroll (*Jeremiah* 36:14).
 
-Bāřūkh comes and reads. Then the officials speak to the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. He in turn sends Yəhūdī, this time to the room of the scribe ʾĔlīshāmāʿ, where the scroll has been left.
+[[Barukh|Bāřūkh]] comes and reads. Then the officials speak to the **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. He in turn sends Yəhūdī, this time to the room of the scribe [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ]], where the scroll has been left.
 
 ## The reading by the fire
 

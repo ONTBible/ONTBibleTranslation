@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
-(*Məshézavʾél* / מְשֵׁיזַבְאֵל) means “**ʾÉl** delivers”. **ʾÉl** means God. The first part of the name comes from a verb in Aramaic, the language spoken in Bāvèl.
+(*Məshézavʾél* / מְשֵׁיזַבְאֵל) means “**ʾÉl** delivers”. **ʾÉl** means God. The first part of the name comes from a verb in Aramaic, the language spoken in [[Bavel|Bāvèl]].
 
 ## Three generations on one line
 
-This is how the book introduces a man who repairs the wall: “*[[Meshullam-fils-de-Berekhyah|Məshullām]], son of [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], son of Məshézavʾél*” (*Nehemiah* 3:4). Məshézavʾél appears only here. He may have lived in Bāvèl, as his name suggests, but the text does not say so. A [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] later signs the people's pledge to follow the Tōřāh (*Nehemiah* 10:22 (10:21)).
+This is how the book introduces a man who repairs the wall: “[[Meshullam-fils-de-Berekhyah|Məshullām]]*, son of [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], son of Məshézavʾél*” (*Nehemiah* 3:4). Məshézavʾél appears only here. He may have lived in [[Bavel|Bāvèl]], as his name suggests, but the text does not say so. A [[Meshezavʾel-chef-du-peuple-sous-Neḥemyah|Məshézavʾél]] later signs the people's pledge to follow the Tōřāh (*Nehemiah* 10:22 (10:21)).
 
 ## See also
 

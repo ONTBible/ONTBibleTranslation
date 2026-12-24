@@ -8,7 +8,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yismakhyāhū* / יִסְמַכְיָהוּ) significa «**YHWH** sostiene». Se oye ahí *sāmakh*, apoyar la mano, sostener.
 

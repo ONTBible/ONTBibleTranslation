@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Al encuentro del rey
 
-El **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] acaba de vencer a un ejército inmenso. La **řūaḥ** de **ʾĔlohīm**, el soplo de Dios, viene sobre ʿĂzařyāhū (*2 Crónicas* 15:1). Él sale al encuentro del rey y le dice que **YHWH** está con ellos cuando ellos están con él. Añade: «*Si ustedes lo buscan, se dejará encontrar por ustedes*» (*2 Crónicas* 15:2). Termina con unas palabras de ánimo: que las manos de ustedes no flaqueen. ʾĀsāʾ lo escucha y hace quitar los ídolos del país.
+El **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] acaba de vencer a un ejército inmenso. La **řūaḥ** de **ʾĔlohīm**, el soplo de Dios, viene sobre ʿĂzařyāhū (*2 Crónicas* 15:1). Él sale al encuentro del rey y le dice que **YHWH** está con ellos cuando ellos están con él. Añade: «*Si ustedes lo buscan, se dejará encontrar por ustedes*» (*2 Crónicas* 15:2). Termina con unas palabras de ánimo: que las manos de ustedes no flaqueen. [[ʾAsaʾ|ʾĀsāʾ]] lo escucha y hace quitar los ídolos del país.
 
 ## Ver también
 

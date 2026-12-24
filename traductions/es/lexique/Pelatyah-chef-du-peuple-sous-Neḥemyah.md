@@ -7,7 +7,7 @@
 - *pe*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pəlatyāh* / פְּלַטְיָה) significa «Yāh ha hecho escapar», de *pālat*, escapar. Yāh es una forma corta de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 Pəlatyāh es el vigésimo séptimo de los jefes del pueblo que sellan el compromiso, delante de [[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]] (*Nehemías* 10:23 (10:22)).
 
-Otro [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] desciende de Dāwid: es un nieto de Zəřubbāvèl, el hombre de la primera vuelta (*1 Crónicas* 3:19-21). Nəḥèmyāh vive unas dos generaciones después de esa vuelta. La época puede, pues, encajar. Pero el documento no nombra al padre de este jefe, y nada confirma que sea él.
+Otro [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] desciende de [[Dawid|Dāwid]]: es un nieto de [[Zerubbavel|Zəřubbāvèl]], el hombre de la primera vuelta (*1 Crónicas* 3:19-21). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] vive unas dos generaciones después de esa vuelta. La época puede, pues, encajar. Pero el documento no nombra al padre de este jefe, y nada confirma que sea él.
 
 ## El mismo nombre
 

@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) means “God is help”.
 
 ## Three ʾĔlīʿèzèř, three groups
 
-The list of the men married to foreign women names three ʾĔlīʿèzèř. [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|The first]] is a **kohén**, who serves in the sanctuary (*Ezra* 10:18). [[ʾEliʿezer-Lewi-marie-à-une-etrangere|The second]] is a man of Léwī (*Ezra* 10:23). The third, this one, is from the rest of the people. He opens the line of the family of Ḥāřim, which has eight names over two verses (*Ezra* 10:31-32). The group is the only way to tell them apart.
+The list of the men married to foreign women names three ʾĔlīʿèzèř. [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|The first]] is a **kohén**, who serves in the sanctuary (*Ezra* 10:18). [[ʾEliʿezer-Lewi-marie-à-une-etrangere|The second]] is a man of [[Lewi|Léwī]] (*Ezra* 10:23). The third, this one, is from the rest of the people. He opens the line of the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], which has eight names over two verses (*Ezra* 10:31-32). The group is the only way to tell them apart.
 
 ## The same name
 

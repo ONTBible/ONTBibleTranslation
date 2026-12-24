@@ -1,0 +1,50 @@
+# Yədaʿyāh、Yōyāřīvの息子
+
+## 発音
+
+*ye-daʿ-YA* — *YA*を強く発音します。
+
+- *ye*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Yədaʿyāh* / יְדַעְיָה)。この名は、知るという意味の*yādaʿ*から来ています。「Yāhは知った」という意味です。*Yāh*は**YHWH**の短い形です。
+
+## Yəřūshālayimに住むkohén
+
+[[Bavel|Bāvèl]]から帰った後、町に住む人はわずかでした。そこに住みついた人々の名を、二つの一覧が残しています。そのどちらでも、Yədaʿyāhが、聖所で仕える人々、**kohănīm**の部分の初めにいます（*歴代誌上* 9:10と*ネヘミヤ記* 11:10）。
+
+二つの一覧は、まったく同じことを言っているわけではありません。*ネヘミヤ記*は彼を「[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*の息子Yədaʿyāh*」と呼びます。*歴代誌上*は「*Yədaʿyāhと[[Yoyariv-chef-de-famille-de-kohanim|Yəhōyāřīv]]*」と、二人の人を並べたように書きます。Yəhōyāřīvは[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]の長い形です。どちらの一覧が正しいのか、本文は語っていません。
+
+## 家の名になった名
+
+[[Zerubbavel|Zəřubbāvèl]]と[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]とともに[[Bavel|Bāvèl]]から上って来た**kohănīm**の一覧でも、この二つの名は続いて出てきます。「[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]*、Yədaʿyāh*」（*ネヘミヤ記* 12:6）。一世代あと、[[Yoyaqim|Yōyāqīm]]の時代には、Yədaʿyāhは一つの家の名になっています。その長は[[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]]といいます（*ネヘミヤ記* 12:19）。
+
+同じ一覧の一つ後の節に、もう一人の[[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh]]の名があります（*ネヘミヤ記* 12:7）。つまり、この名の家は二つあったのです。
+
+## あわせて読む
+
+家：父[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]]。
+
+## 同じ名の人
+
+ほかに3人がこの名を持っています。
+
+- [[Yedaʿyah-dernier-des-vingt-deux-chefs|Yədaʿyāh、二十二人の長の最後の人]]
+- [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh、第二の組のkohén]]
+- [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh、冠のために差し出す人]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は4回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְדַעְיָהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3048番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · יְדַעְיָה
+
+この名を持つ人は何人もいます。3048番は、その全員に共通の番号です。

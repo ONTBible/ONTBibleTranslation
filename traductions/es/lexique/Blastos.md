@@ -6,7 +6,7 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Blastos* / Βλάστος). Es un nombre griego. Viene quizá del verbo *blastanō*, brotar, echar yemas.
 
@@ -14,7 +14,7 @@
 
 Blastos está a cargo de la habitación del **mèlèkh** [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]]. Lo ve, pues, de cerca, todos los días.
 
-Hērōdēs está furioso con dos ciudades de la costa, Tsoř y Tsīdon. Pero ellas sacan su alimento del país de él. Sus enviados ganan primero a Blastos para su causa, y luego piden la paz al rey (*Hechos de los Apóstoles* 12:20). El texto no dice cómo lo convencieron, ni lo que Blastos dijo a su señor.
+[[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] está furioso con dos ciudades de la costa, [[Tsor|Tsoř]] y [[Tsidon|Tsīdon]]. Pero ellas sacan su alimento del país de él. Sus enviados ganan primero a Blastos para su causa, y luego piden la paz al rey (*Hechos de los Apóstoles* 12:20). El texto no dice cómo lo convencieron, ni lo que Blastos dijo a su señor.
 
 ## Cómo lo sabemos
 

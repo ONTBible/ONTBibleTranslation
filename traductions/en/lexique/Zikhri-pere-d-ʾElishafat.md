@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי) comes from *zākhař*, to remember.
 
 ## At the end of the verse
 
-The plot against ʿĂthalyāhū fits into one verse full of names: five officers and their five fathers. Zikhřī is the very last. His son is [[ʾElishafat|ʾĔlīshāfāt]], commander of a hundred soldiers, who takes the side of the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chronicles* 23:1).
+The plot against [[ʿAtalyah|ʿĂthalyāhū]] fits into one verse full of names: five officers and their five fathers. Zikhřī is the very last. His son is [[ʾElishafat|ʾĔlīshāfāt]], commander of a hundred soldiers, who takes the side of the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chronicles* 23:1).
 
-These names are not in the other account of the same day, in the book of *Kings*. There, we read only that Yəhōyādāʿ sends for “*the commanders of hundreds*” (*2 Kings* 11:4). Without *Chronicles*, we would not know of Zikhřī.
+These names are not in the other account of the same day, in the book of *Kings*. There, we read only that [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] sends for “*the commanders of hundreds*” (*2 Kings* 11:4). Without *Chronicles*, we would not know of Zikhřī.
 
 ## See also
 

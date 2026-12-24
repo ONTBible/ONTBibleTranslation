@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥuzzām* / אֲחֻזָּם). The name means “the one who possesses”, who holds land of his own.
 
 ## The first son of Naʿăřāh
 
-[[ʾAshḥur|ʾAshḥūř]], the man of Təqōaʿ, had two wives. ʾĂḥuzzām is the first of the four sons that [[Naʿarah|Naʿăřāh]] gives him (*1 Chronicles* 4:6). He comes from a family settled early in the land: his father was born after the death of old Ḥètsřōn, a grandson of Yəhūdāh (*1 Chronicles* 2:24). ʾĂḥuzzām is named nowhere else.
+[[ʾAshḥur|ʾAshḥūř]], the man of [[Teqoaʿ|Təqōaʿ]], had two wives. ʾĂḥuzzām is the first of the four sons that [[Naʿarah|Naʿăřāh]] gives him (*1 Chronicles* 4:6). He comes from a family settled early in the land: his father was born after the death of old [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], a grandson of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] (*1 Chronicles* 2:24). ʾĂḥuzzām is named nowhere else.
 
 ## See also
 

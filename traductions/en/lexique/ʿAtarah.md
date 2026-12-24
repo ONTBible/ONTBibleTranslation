@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂtāřāh* / עֲטָרָה). The name means “crown”. A proverb uses this word to say what a woman of worth is for her husband (*Proverbs* 12:4).
 
 ## The other wife
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] already had sons when the text adds: “*He had another **ʾishshāh**, by the name of ʿĂtāřāh; she is the mother of ʾŌnām*” (*1 Chronicles* 2:26).
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] already had sons when the text adds: “*He had another **ʾishshāh**, by the name of ʿĂtāřāh; she is the mother of [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]*” (*1 Chronicles* 2:26).
 
 She has only one son who is named, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]]. But the list follows this son's family much further than that of the others. It is through him that the name of ʿĂtāřāh has remained, while the first wife is not clearly named.
 

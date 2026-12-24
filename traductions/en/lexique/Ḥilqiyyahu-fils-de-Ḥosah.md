@@ -10,7 +10,7 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥilqiyyāhū* / חִלְקִיָּהוּ) means “my share is Yāhū”. *Yāhū* is a short form of **YHWH**.
 

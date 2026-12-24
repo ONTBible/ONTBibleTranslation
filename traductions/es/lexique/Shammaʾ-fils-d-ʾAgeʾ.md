@@ -8,15 +8,15 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammāʾ* / שַׁמָּא). No se sabe con certeza qué significa este nombre.
 
 ## Un campo de lentejas
 
-Shammāʾ es el tercero de los tres combatientes puestos por encima de todos los demás. Su padre es [[ʾAgeʾ|ʾĀgéʾ]], un Hăřāřī.
+Shammāʾ es el tercero de los tres combatientes puestos por encima de todos los demás. Su padre es [[ʾAgeʾ|ʾĀgéʾ]], un [[Harari|Hăřāřī]].
 
-Los Pəlishtīm se acercan. Hay allí una parcela llena de lentejas, y el pueblo huye. Shammāʾ «*se plantó en medio del terreno y lo salvó*» (*2 Samuel* 23:12). ==Defendía qué comer.== El relato añade que **YHWH** dio aquel día una gran victoria.
+Los [[Pelishtim|Pəlishtīm]] se acercan. Hay allí una parcela llena de lentejas, y el pueblo huye. Shammāʾ «*se plantó en medio del terreno y lo salvó*» (*2 Samuel* 23:12). ==Defendía qué comer.== El relato añade que **YHWH** dio aquel día una gran victoria.
 
 ## Ver también
 

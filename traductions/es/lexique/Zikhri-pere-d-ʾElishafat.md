@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי) viene de *zākhař*, acordarse.
 
 ## Al final del versículo
 
-El complot contra ʿĂthalyāhū cabe en un versículo lleno de nombres: cinco oficiales y sus cinco padres. Zikhřī es el último de todos. Su hijo es [[ʾElishafat|ʾĔlīshāfāt]], jefe de cien soldados, comprometido al lado del **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Crónicas* 23:1).
+El complot contra [[ʿAtalyah|ʿĂthalyāhū]] cabe en un versículo lleno de nombres: cinco oficiales y sus cinco padres. Zikhřī es el último de todos. Su hijo es [[ʾElishafat|ʾĔlīshāfāt]], jefe de cien soldados, comprometido al lado del **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Crónicas* 23:1).
 
-Estos nombres no están en el otro relato del mismo día, en el libro de los *Reyes*. Allí se lee solamente que Yəhōyādāʿ hace venir a «*los jefes de cien*» (*2 Reyes* 11:4). Sin las *Crónicas*, no conoceríamos a Zikhřī.
+Estos nombres no están en el otro relato del mismo día, en el libro de los *Reyes*. Allí se lee solamente que [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] hace venir a «*los jefes de cien*» (*2 Reyes* 11:4). Sin las *Crónicas*, no conoceríamos a Zikhřī.
 
 ## Ver también
 

@@ -9,21 +9,21 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 Two parts: *ʾÉlī* (אֵלִי), ==my **ʾÉl**==, and *shèvaʿ* (שֶׁבַע) — ==seven==, and it is also the root of ==to swear==. It is most often understood as “my **ʾÉl** is an oath”: the one people swear by. The text does not explain the name.
 
-Greek writes it *Elisabet* (Ἐλισάβετ), and ==it is the same **shém**== as that of the wife of [[ʾAhăřon]]: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. The Septuagint wrote the first one's name in almost the same way, *Elisabeth* (*Exodus* 6:23). *Luke* 1:5 presents Yōḥānān's mother with care: wife of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], a **kohén** of the division of ʾĂviyyāh, ==and herself “of the daughters of ʾAhăřon”==. So she bears the name of ʾAhăřon's wife, and she descends from him.
+Greek writes it *Elisabet* (Ἐλισάβετ), and ==it is the same **shém**== as that of the wife of [[ʾAhăřon]]: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. The Septuagint wrote the first one's name in almost the same way, *Elisabeth* (*Exodus* 6:23). *Luke* 1:5 presents [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]'s mother with care: wife of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], a **kohén** of the division of [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], ==and herself “of the daughters of [[ʾAharon|ʾAhăřon]]”==. So she bears the name of [[ʾAharon|ʾAhăřon]]'s wife, and she descends from him.
 
 ## Advanced in their days
 
-“*Both were* **tsaddīqīm** *before* **ʾĔlohīm**” (*Luke* 1:6). She is barren, and both are ==advanced in their days== (1:7) — the very words that *Genesis* 18:11 uses for [[Sāřāh]] and ʾAvřāhām.
+“*Both were* **tsaddīqīm** *before* **ʾĔlohīm**” (*Luke* 1:6). She is barren, and both are ==advanced in their days== (1:7) — the very words that *Genesis* 18:11 uses for [[Sāřāh]] and [[ʾAvraham|ʾAvřāhām]].
 
-She conceives, and she hides for five months (1:24). Then [[Miryam-mère-de-Yeshuaʿ|Miřyām]], her relative, comes to see her. At Miřyām's voice, the child leaps inside her, and she is filled with **Řūaḥ ha-Qodèsh** (1:41). It is she who answers the greeting, and what she cries out is ==an endowment==: “*endowed are you among women, and endowed the fruit of your womb*” (1:42).
+She conceives, and she hides for five months (1:24). Then [[Miryam-mère-de-Yeshuaʿ|Miřyām]], her relative, comes to see her. At [[Miryam-mère-de-Yeshuaʿ|Miřyām]]'s voice, the child leaps inside her, and she is filled with **Řūaḥ ha-Qodèsh** (1:41). It is she who answers the greeting, and what she cries out is ==an endowment==: “*endowed are you among women, and endowed the fruit of your womb*” (1:42).
 
 ## The child's name
 
-At the birth, on the eighth day, the relatives want to call the child after his father. ==She refuses==: “*no, he will be called* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (1:60). They object that no one among her relatives has this name. Zəkhařyāh, who is mute, writes it on a tablet, and his mouth opens (1:61-64).
+At the birth, on the eighth day, the relatives want to call the child after his father. ==She refuses==: “*no, he will be called* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]” (1:60). They object that no one among her relatives has this name. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], who is mute, writes it on a tablet, and his mouth opens (1:61-64).
 
 ## See also
 

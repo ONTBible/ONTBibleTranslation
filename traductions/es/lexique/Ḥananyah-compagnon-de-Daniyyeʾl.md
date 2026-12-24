@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) — *ḥānan* (חָנַן), ==inclinarse hacia==, el verbo del *ḥén*, y *Yāh*. ==**YHWH** se ha inclinado.==
 
 ==Se lo quitan.== El jefe de los eunucos de [[Nevukhadnettsar|Nəvūkhadnètstsař]] pone a los cuatro jóvenes de [[Yehudah|Yəhūdāh]] otros **shémōth** — el verbo es *sām*, poner en un puesto: a Ḥănanyāh, *Shadřakh* (*Shadřakh* / שַׁדְרַךְ) (*Daniel* 1:7). El nombre que le ponen ya no lleva *Yāh*. El texto no dice qué significa. Se ha propuesto el acadio *Shudur-Aku*, «orden de Aku»; nada es seguro.
 
-Desde entonces, el relato lo llama Shadřakh. El nombre de Ḥănanyāh solo aparece una vez más después del primer capítulo, ==en boca de Dāniyyéʾl, en su casa, entre compañeros== (*Daniel* 2:17).
+Desde entonces, el relato lo llama Shadřakh. El nombre de Ḥănanyāh solo aparece una vez más después del primer capítulo, ==en boca de [[Daniyyeʾl|Dāniyyéʾl]], en su casa, entre compañeros== (*Daniel* 2:17).
 
 ## Los cuatro de Yəhūdāh
 
@@ -22,11 +22,11 @@ Desde entonces, el relato lo llama Shadřakh. El nombre de Ḥănanyāh solo apa
 
 Quieren alimentarlos de la mesa del rey. [[Dāniyyéʾl]] pide, para ellos cuatro, diez días de legumbres y agua; al cabo de los diez días, su rostro está más hermoso, ==y su **bāsāř** más gordo== que el de los jóvenes que comen de la mesa del rey (1:11-15).
 
-Cumplido el plazo, el rey habla con ellos, ==y no se encuentra entre todos a nadie como Dāniyyéʾl, Ḥănanyāh, Mīshāʾél y ʿĂzařyāh== (1:19). En toda cuestión de **ḥokhmāh** y de **bīnāh**, los encuentra ==diez veces por encima== de los adivinos de todo su reino (1:20).
+Cumplido el plazo, el rey habla con ellos, ==y no se encuentra entre todos a nadie como [[Daniyyeʾl|Dāniyyéʾl]], Ḥănanyāh, [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] y [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]]== (1:19). En toda cuestión de **ḥokhmāh** y de **bīnāh**, los encuentra ==diez veces por encima== de los adivinos de todo su reino (1:20).
 
 ## Sus compañeros
 
-Cuando el rey ha soñado y quiere hacer morir a todos los sabios de [[Bāvèl]], Dāniyyéʾl vuelve a su casa ==y da a conocer el asunto a Ḥănanyāh, Mīshāʾél y ʿĂzařyāh, sus compañeros== — *ḥavřōhī*, dice el arameo (*Daniel* 2:17). Les pide que imploren la compasión del ʾĔlāh de los *shəmayyāʾ*, para que no perezcan con los demás sabios (2:18).
+Cuando el rey ha soñado y quiere hacer morir a todos los sabios de [[Bāvèl]], [[Daniyyeʾl|Dāniyyéʾl]] vuelve a su casa ==y da a conocer el asunto a Ḥănanyāh, [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] y [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]], sus compañeros== — *ḥavřōhī*, dice el arameo (*Daniel* 2:17). Les pide que imploren la compasión del ʾĔlāh de los *shəmayyāʾ*, para que no perezcan con los demás sabios (2:18).
 
 ## Y si no
 
@@ -46,9 +46,9 @@ Luego el texto calla sobre él. ==No se sabe qué fue de él.==
 
 El mismo **shém**, llevado por otros: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, hijo de ʿAzzūř]], el **nāvīʾ** de [[Givʿōn]] que rompe el yugo de [[Yirmeyahu|Yiřməyāhū]] en [[Yerushalayim|Yəřūshālayim]], siete años antes de la caída de la ciudad; [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh de Shappīřāʾ]], en las *Gəvūřōth ha-Nəvīʾīm*.
 
-Sus compañeros: [[Dāniyyéʾl]], Mīshāʾél y ʿĂzařyāh, a quienes cambiaron el nombre con él — Bélətshaʾttsař, Méshakh y ʿĀvèd Nəgō. El rey: [[Nevukhadnettsar|Nəvūkhadnètstsař]]. La ciudad: [[Bāvèl]].
+Sus compañeros: [[Dāniyyéʾl]], [[Mishaʾel-compagnon-de-Daniyyeʾl|Mīshāʾél]] y [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]], a quienes cambiaron el nombre con él — [[Daniyyeʾl|Bélətshaʾttsař]], Méshakh y [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĀvèd Nəgō]]. El rey: [[Nevukhadnettsar|Nəvūkhadnètstsař]]. La ciudad: [[Bāvèl]].
 
-Otro nombre puesto por Bāvèl: el de [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. A uno, Bāvèl le da un nombre que dice *Yāh*; al otro, le quita uno. El texto no relaciona los dos.
+Otro nombre puesto por [[Bavel|Bāvèl]]: el de [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. A uno, [[Bavel|Bāvèl]] le da un nombre que dice *Yāh*; al otro, le quita uno. El texto no relaciona los dos.
 
 Lo que se reconoce en los cuatro: **ḥokhmāh**, **bīnāh**, **daʿath**.
 

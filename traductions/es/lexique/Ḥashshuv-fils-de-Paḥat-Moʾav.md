@@ -10,7 +10,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *shsh*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) significa «atento», el que piensa en los demás.
 

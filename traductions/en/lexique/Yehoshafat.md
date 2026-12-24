@@ -9,27 +9,27 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yəhōshāfāt* / יְהוֹשָׁפָט) — *Yəhō-*, the form **YHWH** takes at the head of names, and *shāfat* (שָׁפַט), ==to judge, to give the decision that puts each thing back in its place==: ==**YHWH** has judged==. It is the root of **mishpāt** and of **shofét**. The name does not say that the king judges; it says ==who judges==.
 
-Several people bear the name: the *mazkīř* of [[Dāwid]] and of [[Shelomoh|Shəlomoh]], the one who keeps the memory of the reign (*2 Samuel* 8:16); a steward of Shəlomoh (*1 Kings* 4:17); the father of [[Yéhūʾ]] (*2 Kings* 9:2). The best known is ==the king of [[Yehudah|Yəhūdāh]]==, son of [[ʾĀsāʾ]], twenty-five years on the throne of [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 22:42).
+Several people bear the name: the *mazkīř* of [[Dāwid]] and of [[Shelomoh|Shəlomoh]], the one who keeps the memory of the reign (*2 Samuel* 8:16); a steward of [[Shelomoh|Shəlomoh]] (*1 Kings* 4:17); the father of [[Yéhūʾ]] (*2 Kings* 9:2). The best known is ==the king of [[Yehudah|Yəhūdāh]]==, son of [[ʾĀsāʾ]], twenty-five years on the throne of [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 22:42).
 
 ## What the text does with it
 
-He begins by ==having people taught==. He sends leaders, Levites and **kohănīm** into the towns of Yəhūdāh, with the book of the Torah of **YHWH**, and they go around the towns, and they teach the people (*2 Chronicles* 17:7-9).
+He begins by ==having people taught==. He sends leaders, [[Lewi|Ləwiyyim]] and **kohănīm** into the towns of [[Yehudah|Yəhūdāh]], with the book of the *tōřāh* of **YHWH**, and they go around the towns, and they teach the people (*2 Chronicles* 17:7-9).
 
-Then he does ==what his name says==. He travels through the country from Bəʾéř-Shèvaʿ to the mountain of [[ʾÈfřayim]], and he appoints **shofətīm** in each fortified town. He speaks to them: “*Look at what you are doing. It is not for* the **ʾādām** *that you judge, it is for* **YHWH**, *and he is with you when you give* **mishpāt**” (19:4-6).
+Then he does ==what his name says==. He travels through the country from [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] to the mountain of [[ʾÈfřayim]], and he appoints **shofətīm** in each fortified town. He speaks to them: “*Look at what you are doing. It is not for* the **ʾādām** *that you judge, it is for* **YHWH**, *and he is with you when you give* **mishpāt**” (19:4-6).
 
-He has ==riches and **kāvōd** in abundance== — and he allies himself by marriage with [[ʾAḥʾāv]] (18:1). His son [[Yoram-fils-de-Yehoshafat|Yōřām]] marries [[ʿAtalyah|ʿĂthalyāh]], of the house of ʾAḥʾāv (*2 Kings* 8:18, 26). It is through this marriage that the house of the north enters Yəřūshālayim: later, ʿĂthalyāh will reign there (*2 Kings* 11:3).
+He has ==riches and **kāvōd** in abundance== — and he allies himself by marriage with [[ʾAḥʾāv]] (18:1). His son [[Yoram-fils-de-Yehoshafat|Yōřām]] marries [[ʿAtalyah|ʿĂthalyāh]], of the house of [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 8:18, 26). It is through this marriage that the house of the north enters [[Yerushalayim|Yəřūshālayim]]: later, [[ʿAtalyah|ʿĂthalyāh]] will reign there (*2 Kings* 11:3).
 
-He marches to war with ʾAḥʾāv: “*I am like you, my people is like your people*” (*1 Kings* 22:4). But when it is time to leave, he asks: is there not here ==one more **nāvīʾ** of **YHWH**== (22:7)? And that is how [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] is called. In the battle, the commanders of the chariots take him for the king of [[Yisřāʾél]]; he cries out, and they turn away from him (22:32-33). On his return, the **ḥozèh** Yéhūʾ, son of Ḥănānī, comes out to meet him: should one help the **řāshāʿ** (*2 Chronicles* 19:2)?
+He marches to war with [[ʾAḥʾav|ʾAḥʾāv]]: “*I am like you, my people is like your people*” (*1 Kings* 22:4). But when it is time to leave, he asks: is there not here ==one more **nāvīʾ** of **YHWH**== (22:7)? And that is how [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] is called. In the battle, the commanders of the chariots take him for the king of [[Yisřāʾél]]; he cries out, and they turn away from him (22:32-33). On his return, the **ḥozèh** [[Yehuʾ-naviʾ-fils-de-Ḥanani|Yéhūʾ]], son of [[Ḥanani|Ḥănānī]], comes out to meet him: should one help the **řāshāʿ** (*2 Chronicles* 19:2)?
 
-One day, a coalition of [[Mōʾāv]], [[ʿAmmōn]] and the people of [[Séʿīř]] marches on Yəhūdāh. ==He is afraid== (20:3). He proclaims a fast, and he stands in the middle of the **qāhāl**, in the house of **YHWH**. His prayer ends with a question in which the verb of his name comes back: “*Our* **ʾĔlohīm**, *will you not judge them?*” (*hă-loʾ thishpot bām* / הֲלֹא תִשְׁפָּט בָּם), 20:12. ==The king whose name is “**YHWH** has judged” asks **YHWH** to judge.== And he adds: “*we do not know what we must do, but our eyes are on you*”.
+One day, a coalition of [[Mōʾāv]], [[ʿAmmōn]] and the people of [[Séʿīř]] marches on [[Yehudah|Yəhūdāh]]. ==He is afraid== (20:3). He proclaims a fast, and he stands in the middle of the **qāhāl**, in the house of **YHWH**. His prayer ends with a question in which the verb of his name comes back: “*Our* **ʾĔlohīm**, *will you not judge them?*” (*hă-loʾ thishpot bām* / הֲלֹא תִשְׁפָּט בָּם), 20:12. ==The king whose name is “**YHWH** has judged” asks **YHWH** to judge.== And he adds: “*we do not know what we must do, but our eyes are on you*”.
 
-The **řūaḥ** of **YHWH** comes on a Levite, [[Yaḥăzīʾél]] (20:14), and the king places singers in front of the army. They sing: “*celebrate* **YHWH**, *for his* **ḥèsèd** *is* **lə-ʿōlām**” (20:21). The enemy armies turn against one another. The place takes a name: ==the valley of *Bəřākhāh*==, from the verb *bāřakh* that they address to **YHWH** there (20:26).
+The **řūaḥ** of **YHWH** comes on a man of [[Lewi|Léwī]], [[Yaḥăzīʾél]] (20:14), and the king places singers in front of the army. They sing: “*celebrate* **YHWH**, *for his* **ḥèsèd** *is* **lə-ʿōlām**” (20:21). The enemy armies turn against one another. The place takes a name: ==the valley of [[ʿEmeq-Berakhah|Bəřākhāh]]==, from the verb *bāřakh* that they address to **YHWH** there (20:26).
 
-[[ʾĔlīshāʿ]] himself speaks to the king of Yisřāʾél ==only because of the face of Yəhōshāfāt== (*2 Kings* 3:14).
+[[ʾĔlīshāʿ]] himself speaks to the king of [[Yisraʾel|Yisřāʾél]] ==only because of the face of Yəhōshāfāt== (*2 Kings* 3:14).
 
 ## A valley with his name
 

@@ -7,7 +7,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 *Yèřèd* (*Yèřèd* / יֶרֶד) lets us hear a very common verb, *yāřad* (*yāřad* / יָרַד), ==to go down==. **YHWH** goes down to see the city and the tower (*Genesis* 11:5). [[ʾAvraham|ʾAvřām]] goes down to [[Mitsřayim]] when hunger is in the land (*Genesis* 12:10). The verb says nothing good or bad. It only gives the direction of the walk.
 
@@ -15,7 +15,7 @@ The text does not explain why this man has this name.
 
 ## Who was coming down in those days?
 
-Ancient books gave an answer. According to *Jubilees*, he was called Yèřèd because ==in his days, the envoys of **YHWH** came down to the earth==. The book of Enoch tells the same thing in a darker way: there were two hundred of them, and they came down “*in the days of Yèřèd*” on Mount Ḥeřmōn, to take wives among the daughters of men.
+Ancient books gave an answer. According to *Jubilees*, he was called Yèřèd because ==in his days, the envoys of **YHWH** came down to the earth==. The book of Enoch tells the same thing in a darker way: there were two hundred of them, and they came down “*in the days of Yèřèd*” on Mount [[Ḥermon|Ḥèřmōn]], to take wives among the daughters of men.
 
 These stories are a rereading of *Genesis* 6:1-4. *Genesis* itself does not place this story in the time of Yèřèd.
 

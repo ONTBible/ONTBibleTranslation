@@ -7,7 +7,7 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Bədān* / בְּדָן). We do not know what this name means.
 

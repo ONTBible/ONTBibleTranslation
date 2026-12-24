@@ -8,21 +8,21 @@ It is Shabbāth, the day when people stop working. A man is in the synagogue. On
 
 ## Standing in front of everyone
 
-Yéshūaʿ knows what they are thinking. He does not heal him out of sight. He says to him: “*Get up, come into the middle*” (*Mark* 3:3). The man gets up and remains standing, with every eye on him.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] knows what they are thinking. He does not heal him out of sight. He says to him: “*Get up, come into the middle*” (*Mark* 3:3). The man gets up and remains standing, with every eye on him.
 
-Then Yéshūaʿ puts his question to the others: “*Is it permitted, on a day of Shabbāth, to do good or to do harm, to save a life or to kill?*” (*Mark* 3:4). No one answers.
+Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] puts his question to the others: “*Is it permitted, on a day of Shabbāth, to do good or to do harm, to save a life or to kill?*” (*Mark* 3:4). No one answers.
 
 In *Matthew*, he adds an image. If one of them has only one sheep and it falls into a hole, will he not pull it out, even on that day? “*A man is worth so much more than a sheep!*” (*Matthew* 12:12).
 
 ## “Stretch out your hand”
 
-Yéshūaʿ looks at them all, angry, and saddened to see them so hard. Then he says to the man: “*Stretch out your hand*” (*Mark* 3:5). It is precisely what he cannot do. He stretches it out, and it becomes like the other one again.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] looks at them all, angry, and saddened to see them so hard. Then he says to the man: “*Stretch out your hand*” (*Mark* 3:5). It is precisely what he cannot do. He stretches it out, and it becomes like the other one again.
 
-==Yéshūaʿ did not touch him, and did no work==: he only spoke.
+==[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] did not touch him, and did no work==: he only spoke.
 
 ## What his healing sets off
 
-The *Farisaioi*, who are attached to keeping the *tōřāh* in all its details, go out at once. They plan with supporters of Hērōdēs, who governs the Gālīl, to have Yéshūaʿ put to death (*Mark* 3:6). The healed man is not mentioned again. We do not know whether he learned what had been decided that day.
+The *Farisaioi*, who are attached to keeping the *tōřāh* in all its details, go out at once. They plan with supporters of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], who governs the [[Galil|Gālīl]], to have [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] put to death (*Mark* 3:6). The healed man is not mentioned again. We do not know whether he learned what had been decided that day.
 
 ## How we know this
 

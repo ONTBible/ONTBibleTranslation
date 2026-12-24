@@ -6,7 +6,7 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tāmāř* / תָּמָר). Es la palabra hebrea para «palmera».
 
@@ -14,9 +14,9 @@
 
 [[ʾAvshalom|ʾAvshālōm]] tiene tres hijos y una hija. El texto no nombra a los hijos. Nombra a la hija, Tāmāř, y añade que era «*hermosa a la vista*» (*2 Samuel* 14:27).
 
-Es también el nombre de [[Tamar-fille-de-Dawid|Tāmāř]], la hermana de ʾAvshālōm, violada por el medio hermano de ambos, ʾAmnōn, y acogida en casa de él, ʾAvshālōm. El texto no dice si a la niña la llamaron así por ella.
+Es también el nombre de [[Tamar-fille-de-Dawid|Tāmāř]], la hermana de [[ʾAvshalom|ʾAvshālōm]], violada por el medio hermano de ambos, [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], y acogida en casa de él, [[ʾAvshalom|ʾAvshālōm]]. El texto no dice si a la niña la llamaron así por ella.
 
-A veces se ha pensado que era la madre de una reina, Maʿăkhāh, a la que también se llama hija de ʾAvshālōm (*1 Reyes* 15:2). Nada lo afirma.
+A veces se ha pensado que era la madre de una reina, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], a la que también se llama hija de [[ʾAvshalom|ʾAvshālōm]] (*1 Reyes* 15:2). Nada lo afirma.
 
 ## Ver también
 

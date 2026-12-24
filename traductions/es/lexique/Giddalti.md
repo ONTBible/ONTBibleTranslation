@@ -7,7 +7,7 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Giddaltī* / גִּדַּלְתִּי) significa «hice grande». Se entiende: dije la grandeza de Dios.
 

@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥattīl* / חַטִּיל): we do not know what this name means.
 
 ## Among the people of Shəlomoh
 
-Ten families are placed under the title “*the sons of the servants of Shəlomoh*”, at the return from Bāvèl. That of Ḥattīl is the eighth. It follows the family of [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh]], whose name is truly Hebrew and very common (*Ezra* 2:57; *Nehemiah* 7:59). The name Ḥattīl, on the other hand, is read only in these two verses.
+Ten families are placed under the title “*the sons of the servants of [[Shelomoh|Shəlomoh]]*”, at the return from [[Bavel|Bāvèl]]. That of Ḥattīl is the eighth. It follows the family of [[Shefatyah-ancêtre-de-serviteurs-de-Shelomoh|Shəfatyāh]], whose name is truly Hebrew and very common (*Ezra* 2:57; *Nehemiah* 7:59). The name Ḥattīl, on the other hand, is read only in these two verses.
 
 ## How we know this
 

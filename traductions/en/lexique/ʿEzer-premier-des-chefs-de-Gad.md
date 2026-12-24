@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉzèř* / עֵזֶר) means “aid”, “help”.
 
 ## “ʿÉzèř, the leader”
 
-Eleven men of Gād come to Dāwid in the desert. ʿÉzèř walks at their head: “*ʿÉzèř, the leader*” (*1 Chronicles* 12:10 (12:9)). The ten others are counted after him, from the second to the eleventh.
+Eleven men of [[Gad-fils-de-Yaʿaqov|Gād]] come to [[Dawid|Dāwid]] in the desert. ʿÉzèř walks at their head: “*ʿÉzèř, the leader*” (*1 Chronicles* 12:10 (12:9)). The ten others are counted after him, from the second to the eleventh.
 
-His name comes at the right time. Dāwid is being hunted, he needs help, and the first man to enter his refuge is called “Help”. With him come trained soldiers, who know how to handle the shield and the spear. His second is called [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh]].
+His name comes at the right time. [[Dawid|Dāwid]] is being hunted, he needs help, and the first man to enter his refuge is called “Help”. With him come trained soldiers, who know how to handle the shield and the spear. His second is called [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh]].
 
 ## The same name
 

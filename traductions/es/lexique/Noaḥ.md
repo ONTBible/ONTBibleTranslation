@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 *Noaḥ* (*Noaḥ* / נֹחַ) hace oír el verbo *nūaḥ* (*nūaḥ* / נוּחַ), ==posarse, encontrar el reposo==. Es lo que hace el pájaro que ya ha volado bastante, o el que llega por fin.
 
@@ -21,7 +21,7 @@ Guarda los dos. ==El reposo está en el nombre, el consuelo está en la boca del
 
 ## El que encontró favor
 
-La **ʾèřèts** se ha llenado de violencia. **YHWH** está **nāḥam** de haber hecho al **ʾādām**, «*y le dolió hasta en su* **lév**» (*Génesis* 6:6). Es el mismo verbo que había empleado su padre. Luego viene una frase muy corta:
+La **ʾèřèts** se ha llenado de violencia. **YHWH** siente **nāḥam** por haber hecho al **ʾādām**, «*y le dolió hasta en su* **lév**» (*Génesis* 6:6). Es el mismo verbo que había empleado el padre de Noaḥ. Luego viene una frase muy corta:
 
 > «*Pero Noaḥ encontró favor a los ojos de **YHWH**.*» (*Génesis* 6:8)
 

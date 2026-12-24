@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ). El nombre significa «*Yāhū* ha ayudado». *Yāhū* es una forma corta de **YHWH**.
 
 ## El jefe de los administradores
 
-Shəlomoh tiene doce administradores, uno por región. Cada uno alimenta la casa del rey durante un mes del año (*1 Reyes* 4:7). ʿĂzařyāhū está «*por encima de los administradores*» (*1 Reyes* 4:5). La mesa del rey depende, pues, de él.
+[[Shelomoh|Shəlomoh]] tiene doce administradores, uno por región. Cada uno alimenta la casa del rey durante un mes del año (*1 Reyes* 4:7). ʿĂzařyāhū está «*por encima de los administradores*» (*1 Reyes* 4:5). La mesa del rey depende, pues, de él.
 
-Su padre se llama Nāthān, como el de [[Zavud|Zāvūd]], nombrado con él. ¿Es [[Natan-le-naviʾ|Nāthān el **nāvīʾ**]], que hablaba a Dāwid en nombre de **YHWH** y que ayudó a Shəlomoh a llegar a ser rey? Muchos lo piensan. Pero un hijo de Dāwid se llamaba también Nāthān, y el versículo no lo precisa.
+Su padre se llama Nāthān, como el de [[Zavud|Zāvūd]], nombrado con él. ¿Es [[Natan-le-naviʾ|Nāthān el nāvīʾ]], que hablaba a [[Dawid|Dāwid]] en nombre de **YHWH** y que ayudó a [[Shelomoh|Shəlomoh]] a llegar a ser rey? Muchos lo piensan. Pero un hijo de [[Dawid|Dāwid]] se llamaba también [[Natan-fils-de-Dawid|Nāthān]], y el versículo no lo precisa.
 
 ## Ver también
 

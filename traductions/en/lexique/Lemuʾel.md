@@ -8,9 +8,9 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
-(*Ləmūʾél* / לְמוּאֵל). The name means “to ʾÉl”, the one who belongs to God.
+(*Ləmūʾél* / לְמוּאֵל). The name means “to **ʾÉl**”, the one who belongs to God.
 
 ## What his mother teaches him
 

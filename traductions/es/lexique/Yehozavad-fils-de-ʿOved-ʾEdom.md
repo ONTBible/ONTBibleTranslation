@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד) significa «**YHWH** ha hecho un don».
 
 ## El arca en la casa
 
-Un día, Dāwid tuvo miedo de guardar cerca de él el arca, el cofre sagrado de **YHWH**. La dejó tres meses en casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Durante esos tres meses, **YHWH** bendijo toda la casa (*2 Samuel* 6:11). Más tarde, se le cuentan ocho hijos a ʿOvéd ʾĔdōm, todos porteros. Yəhōzāvād es el segundo (*1 Crónicas* 26:4). El texto no dice si ya había nacido cuando el arca estaba allí.
+Un día, [[Dawid|Dāwid]] tuvo miedo de guardar cerca de él el arca, el cofre sagrado de **YHWH**. La dejó tres meses en casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Durante esos tres meses, **YHWH** bendijo toda la casa (*2 Samuel* 6:11). Más tarde, se le cuentan ocho hijos a [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], todos porteros. Yəhōzāvād es el segundo (*1 Crónicas* 26:4). El texto no dice si ya había nacido cuando el arca estaba allí.
 
 ## Ver también
 

@@ -9,19 +9,19 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה) means “Yāh is my father”. Yāh is a short form of **YHWH**.
 
 ## A family that lasts
 
-Under Dāwid, the **kohănīm** were divided into twenty-four groups to serve in turn. The eighth bore the name of an [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*1 Chronicles* 24:10).
+Under [[Dawid|Dāwid]], the **kohănīm** were divided into twenty-four groups to serve in turn. The eighth bore the name of an [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*1 Chronicles* 24:10).
 
-Centuries later, an ʾĂviyyāh is found among the leaders of the **kohănīm** who came up from Bāvèl at the first return. He is the twelfth (*Nehemiah* 12:4). The text does not say whether he descends from the other one. After him, [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] leads the family (*Nehemiah* 12:17).
+Centuries later, an ʾĂviyyāh is found among the leaders of the **kohănīm** who came up from [[Bavel|Bāvèl]] at the first return. He is the twelfth (*Nehemiah* 12:4). The text does not say whether he descends from the other one. After him, [[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]] leads the family (*Nehemiah* 12:17).
 
 ## On the people's pledge
 
-In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], an ʾĂviyyāh seals the document on which the people write their promises. He stands between [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] and [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] (*Nehemiah* 10:8 (10:7)). Miyyāmin already followed him on the list of the return. So the order of the families has not moved much, even if the men have probably changed.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], an ʾĂviyyāh seals the document on which the people write their promises. He stands between [[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]] and [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] (*Nehemiah* 10:8 (10:7)). [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] already followed him on the list of the return. So the order of the families has not moved much, even if the men have probably changed.
 
 ## The same name
 

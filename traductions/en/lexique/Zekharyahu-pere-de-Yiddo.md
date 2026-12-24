@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. *Yāhū* is a short form of **YHWH**.
 
 ## A man of Gilʿād
 
-This Zəkhařyāhū is from the tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]], in the half that lives in Gilʿād, east of the Yařdén. His son [[Yiddo-fils-de-Zekharyahu|Yiddō]] is its leader (*1 Chronicles* 27:21). Nearly thirty men bear this name in the Bible. Many are people of Léwī or **kohănīm**, who serve in the sanctuary. This one is neither.
+This Zəkhařyāhū is from the tribe of [[Menashsheh|Mənashshèh]], in the half that lives in [[Gilʿad|Gilʿād]], east of the [[Yarden|Yařdén]]. His son [[Yiddo-fils-de-Zekharyahu|Yiddō]] is its leader (*1 Chronicles* 27:21). Nearly thirty men bear this name in the Bible. Many are people of [[Lewi|Léwī]] or **kohănīm**, who serve in the sanctuary. This one is neither.
 
 ## See also
 

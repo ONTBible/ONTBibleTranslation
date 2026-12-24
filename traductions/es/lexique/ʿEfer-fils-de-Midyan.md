@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉfèř* / עֵפֶר). No se sabe qué significa este nombre. Se lo ha relacionado con *ʿofèř*, el ciervo joven o la gacela joven, sin certeza.
 
@@ -15,7 +15,7 @@
 
 ʿÉfèř es el segundo hijo de [[Midyan|Midyān]], justo después de [[ʿEfah-fils-de-Midyan|ʿÉfāh]] (*Génesis* 25:4). Los dos nombres empiezan por el mismo sonido.
 
-Vive del lado de Arabia, adonde su abuelo ʾAvřāhām envió a los hijos de [[Qeturah|Qətūřāh]]. Mucho más tarde, dos hombres de Yisřāʾél llevan el mismo nombre, uno en Yəhūdāh (*1 Crónicas* 4:17), el otro en Mənashshèh (*1 Crónicas* 5:24).
+Vive del lado de Arabia, adonde su abuelo [[ʾAvraham|ʾAvřāhām]] envió a los hijos de [[Qeturah|Qətūřāh]]. Mucho más tarde, dos hombres de [[Yisraʾel|Yisřāʾél]] llevan el mismo nombre, uno en [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:17), el otro en [[Menashsheh|Mənashshèh]] (*1 Crónicas* 5:24).
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) comes from the verb *ḥānan*, to bend toward someone with kindness. The name means “the one who gives a kind welcome”.
 
 ## A fighter with a gentle name
 
-Ḥānān is one of the strong men of Dāwid. He is cited in the part of the list that only *1 Chronicles* has kept: “*Ḥānān, son of Maʿăkhāh*” (*1 Chronicles* 11:43).
+Ḥānān is one of the strong men of [[Dawid|Dāwid]]. He is cited in the part of the list that only *1 Chronicles* has kept: “*Ḥānān, son of [[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]]*” (*1 Chronicles* 11:43).
 
-[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]] is a woman's name as well as a man's name. A wife of Dāwid was called that. So was a small kingdom, in the north. So we do not know whether Ḥānān is introduced by his father, by his mother or by his country.
+[[Maʿakhah-parent-de-Ḥanan|Maʿăkhāh]] is a woman's name as well as a man's name. A wife of [[Dawid|Dāwid]] was called that. So was a small kingdom, in the north. So we do not know whether Ḥānān is introduced by his father, by his mother or by his country.
 
 ## See also
 

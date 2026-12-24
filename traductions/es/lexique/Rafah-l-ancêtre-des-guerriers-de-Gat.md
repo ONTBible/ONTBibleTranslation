@@ -7,17 +7,17 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řāfāh* / רָפָה). No se sabe con certeza qué significa este nombre. El hebreo le pone siempre el artículo delante, *hā-řāfāh*, lo que es raro en un nombre de hombre.
 
 ## Combatientes fuera de lo común
 
-Řāfāh nunca actúa. Solo se habla de los que «*habían nacido de Řāfāh, en Gath*» (*2 Samuel* 21:22). Son guerreros de los Pəlishtīm, y [[Dawid|Dāwid]] los encuentra delante de él al final de sus guerras.
+Řāfāh nunca actúa. Solo se habla de los que «*habían nacido de Řāfāh, en [[Gat|Gath]]*» (*2 Samuel* 21:22). Son guerreros de los [[Pelishtim|Pəlishtīm]], y [[Dawid|Dāwid]] los encuentra delante de él al final de sus guerras.
 
-Uno lleva una lanza cuya punta pesa trescientas pesas de bronce. [[Saf|Otro]] cae bajo los golpes de [[Sibbekhay|Sibbəkhay]]. Un tercero, muy alto, tiene seis dedos en cada mano y en cada pie, «*veinticuatro en total*» (*2 Samuel* 21:20). Se burla de Yisřāʾél, y un sobrino de Dāwid lo mata.
+Uno lleva una lanza cuya punta pesa trescientas pesas de bronce. [[Saf|Otro]] cae bajo los golpes de [[Sibbekhay|Sibbəkhay]]. Un tercero, muy alto, tiene seis dedos en cada mano y en cada pie, «*veinticuatro en total*» (*2 Samuel* 21:20). Se burla de [[Yisraʾel|Yisřāʾél]], y un sobrino de [[Dawid|Dāwid]] lo mata.
 
-El relato hace la cuenta: cuatro hombres, todos caídos por la mano de Dāwid y de sus servidores.
+El relato hace la cuenta: cuatro hombres, todos caídos por la mano de [[Dawid|Dāwid]] y de sus servidores.
 
 ## ¿Un hombre o un pueblo?
 

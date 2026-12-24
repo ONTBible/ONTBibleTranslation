@@ -8,27 +8,27 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīnādāv* / עַמִּינָדָב). The name means “My kinsman is noble”.
 
 ## The man behind another name
 
-ʿAmmīnādāv is from the tribe of Yəhūdāh. The Bible tells of nothing that he did. It names him because of his children.
+ʿAmmīnādāv is from the tribe of [[Yehudah|Yəhūdāh]]. The Bible tells of nothing that he did. It names him because of his children.
 
-His son [[Naḥshon|Naḥshōn]] is the leader of the tribe in the desert. The book of *Numbers* introduces him five times, and five times in the same way: “*Naḥshōn, son of ʿAmmīnādāv*”. At the census, at the camp, on the day of the offerings, at the departure of the tribes, the father's name follows the son's (*Numbers* 1:7; 2:3; 7:12; 7:17; 10:14).
+His son [[Naḥshon|Naḥshōn]] is the leader of the tribe in the desert. The book of *Numbers* introduces him five times, and five times in the same way: “[[Naḥshon|Naḥshōn]]*, son of ʿAmmīnādāv*”. At the census, at the camp, on the day of the offerings, at the departure of the tribes, the father's name follows the son's (*Numbers* 1:7; 2:3; 7:12; 7:17; 10:14).
 
 ## ʾAhăřon's father-in-law
 
 His daughter is called [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. [[ʾAharon|ʾAhăřon]] takes her as his **ʾishshāh**, and she gives him four sons (*Exodus* 6:23).
 
-Through her, two tribes are joined. ʾAhăřon is from Léwī, and all the **kohănīm**, those who serve at the sanctuary, come from this marriage. ==So ʿAmmīnādāv, of Yəhūdāh, is their ancestor through their mother.==
+Through her, two tribes are joined. [[ʾAharon|ʾAhăřon]] is from [[Lewi|Léwī]], and all the **kohănīm**, those who serve at the sanctuary, come from this marriage. ==So ʿAmmīnādāv, of [[Yehudah|Yəhūdāh]], is their ancestor through their mother.==
 
 ## Six generations before Dāwid
 
-He is also the ancestor of a **mèlèkh**. The book of *Ruth* ends with a list of ten names, from father to son. [[Ram-fils-de-Ḥetsron|Řām]] fathers ʿAmmīnādāv, ʿAmmīnādāv fathers Naḥshōn, and we come to Dāwid, the last (*Ruth* 4:19-22).
+He is also the ancestor of a **mèlèkh**. The book of *Ruth* ends with a list of ten names, from father to son. [[Ram-fils-de-Ḥetsron|Řām]] fathers ʿAmmīnādāv, ʿAmmīnādāv fathers [[Naḥshon|Naḥshōn]], and we come to [[Dawid|Dāwid]], the last (*Ruth* 4:19-22).
 
-ʿAmmīnādāv holds fourth place out of ten. The same line comes back in *1 Chronicles* 2:10. It is taken up again much later in the two lists of the ancestors of Yéshūaʿ (*Matthew* 1:4, *Luke* 3:33).
+ʿAmmīnādāv holds fourth place out of ten. The same line comes back in *1 Chronicles* 2:10. It is taken up again much later in the two lists of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:4, *Luke* 3:33).
 
 ## See also
 

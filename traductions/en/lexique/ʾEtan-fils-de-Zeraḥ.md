@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÉthān* / אֵיתָן). The name means “lasting”, what does not run dry.
 
 ## Is he the wise man?
 
-ʾÉthān is Yəhūdāh's grandson. His father [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] is one of Tāmāř's two twins (*1 Chronicles* 2:4-6).
+ʾÉthān is [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]'s grandson. His father [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]] is one of [[Tamar-belle-fille-de-Yehudah|Tāmāř]]'s two twins (*1 Chronicles* 2:4-6).
 
-One [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] has remained famous for his wisdom. He is called hā-ʾÈzřāḥī (*1 Kings* 5:11 (4:31)). In Hebrew, the three letters of Zèřaḥ are found in this surname. This is what makes people think of the same man, or of a man of his family. The text does not make the connection itself. Of this one, it says only one more thing: he has a son, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Chronicles* 2:8).
+One [[ʾEtan-l-ʾEzraḥi|ʾÉthān]] has remained famous for his wisdom. He is called hā-[[ʾEzraḥi|ʾÈzřāḥī]] (*1 Kings* 5:11 (4:31)). In Hebrew, the three letters of Zèřaḥ are found in this byname. This is what makes people think of the same man, or of a man of his family. The text does not make the connection itself. Of this one, it says only one more thing: he has a son, [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh]] (*1 Chronicles* 2:8).
 
 ## See also
 

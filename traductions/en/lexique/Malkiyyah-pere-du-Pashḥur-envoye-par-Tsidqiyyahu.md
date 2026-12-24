@@ -7,19 +7,19 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. *Yāh* is a short form of **YHWH**.
 
 ## The father of Pashḥūř
 
-Malkiyyāh is named after his son [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], one of the trusted men of the **mèlèkh** Tsidqiyyāhū. This son goes to question the **nāvīʾ** Yiřməyāhū while Bāvèl is attacking the city (*Jeremiah* 21:1). Later, he is among those who ask for his death (*Jeremiah* 38:1).
+Malkiyyāh is named after his son [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], one of the trusted men of the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. This son goes to question the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] while [[Bavel|Bāvèl]] is attacking the city (*Jeremiah* 21:1). Later, he is among those who ask for his death (*Jeremiah* 38:1).
 
 ## The cistern of Malkiyyāhū
 
-Then Yiřməyāhū is thrown “*into the cistern of Malkiyyāhū, son of the **mèlèkh***” (*Jeremiah* 38:6). It is in the courtyard of the guard. There is no water left at the bottom, only mud, and Yiřməyāhū sinks into it.
+Then [[Yirmeyahu|Yiřməyāhū]] is thrown “*into the cistern of [[Malkiyyahu-fils-du-melekh|Malkiyyāhū]], son of the **mèlèkh***” (*Jeremiah* 38:6). It is in the courtyard of the guard. There is no water left at the bottom, only mud, and [[Yirmeyahu|Yiřməyāhū]] sinks into it.
 
-Is this Malkiyyāhū the father of Pashḥūř? The name is the same, apart from a small difference in spelling, and the two appear five verses apart. The text does not say that it is the same man. “Son of the **mèlèkh**” may mean that he was of the royal family, or that he served at the palace.
+Is this [[Malkiyyahu-fils-du-melekh|Malkiyyāhū]] the father of [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]? The name is the same, apart from a small difference in spelling, and the two appear five verses apart. The text does not say that it is the same man. “Son of the **mèlèkh**” may mean that he was of the royal family, or that he served at the palace.
 
 ## See also
 

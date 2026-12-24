@@ -6,17 +6,17 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yōyādāʿ* / יוֹיָדָע) significa «**YHWH** conoce». *Yō* es una forma corta de **YHWH**.
 
 ## Cuarto desde la vuelta
 
-Yéshūaʿ era gran **kohén** cuando los exiliados volvieron de Bāvèl. Dirigía a todos los que sirven en el santuario. Después de él vienen [[Yoyaqim|Yōyāqīm]], luego [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], luego Yōyādāʿ (*Nehemías* 12:10). A su propio hijo lo llaman Yōnāthān en un versículo (*Nehemías* 12:11). En otro, en el mismo lugar, se lee [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] (*Nehemías* 12:22).
+[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] era gran **kohén** cuando los exiliados volvieron de [[Bavel|Bāvèl]]. Dirigía a todos los que sirven en el santuario. Después de él vienen [[Yoyaqim|Yōyāqīm]], luego [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv]], luego Yōyādāʿ (*Nehemías* 12:10). A su propio hijo lo llaman [[Yoḥanan-fils-de-Yoyadaʿ|Yōnāthān]] en un versículo (*Nehemías* 12:11). En otro, en el mismo lugar, se lee [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] (*Nehemías* 12:22).
 
 ## El hijo expulsado
 
-Otro de sus hijos se casa en la familia de [[Sanvallat]] el Ḥořonī. Ese hombre lo había hecho todo para detener las obras del muro. Nəḥèmyāh, el gobernador, expulsa al recién casado (*Nehemías* 13:28).
+Otro de sus hijos se casa en la familia de [[Sanvallat]] el [[Ḥoroni|Ḥořonī]]. Ese hombre lo había hecho todo para detener las obras del muro. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el gobernador, expulsa al recién casado (*Nehemías* 13:28).
 
 Para él es grave, porque la familia del gran **kohén** no es una familia como las demás. La *tōřāh* le pide que elija una esposa en su pueblo (*Levítico* 21:14). El texto no conserva ninguna palabra de Yōyādāʿ.
 

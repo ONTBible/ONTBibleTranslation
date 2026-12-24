@@ -10,21 +10,21 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾAřpakhshad* / אַרְפַּכְשַׁד) — no se sabe qué significa este nombre, y el texto no propone ninguna explicación.
 
-Los estudiosos buscan en él más bien ==un país== que una palabra. Muchos han pensado en una región al nororiente de Nīnəwéh, la Arrapachitis de los griegos, pero la forma asiria del nombre concuerda mal. Otros oyen en el final del nombre, *-kshad*, el eco de [[Kasdim|Kasdīm]], la gente de Caldea. Josefo, en el siglo I, decía ya que los caldeos vienen de él.
+Los estudiosos buscan en él más bien ==un país== que una palabra. Muchos han pensado en una región al nororiente de [[Ninweh|Nīnəwéh]], la Arrapachitis de los griegos, pero la forma asiria del nombre concuerda mal. Otros oyen en el final del nombre, *-kshad*, el eco de [[Kasdim|Kasdīm]], la gente de Caldea. Josefo, en el siglo I, decía ya que los caldeos vienen de él.
 
 ## Lo que el corpus hace con él
 
 Lo que cuenta aquí no es el sentido del nombre, es ==la posición==.
 
-Es ==el antepasado directo del linaje que conduce a [[ʾAvřāhām]]==. De él viene [[Shèlaḥ]], luego [[ʿÉvèř]], luego [[Pèlèg]], y así hasta Tèřaḥ y su hijo (Génesis 11:10-26). Nace dos años después del **mabbūl** (11:10): la línea vuelve a empezar con él.
+Es ==el antepasado directo del linaje que conduce a [[ʾAvřāhām]]==. De él viene [[Shèlaḥ]], luego [[ʿÉvèř]], luego [[Pèlèg]], y así hasta [[Teraḥ|Tèřaḥ]] y su hijo (Génesis 11:10-26). Nace dos años después del **mabbūl** (11:10): la línea vuelve a empezar con él.
 
 La tabla de las naciones, en el capítulo 10, no lo subraya. Lo nombra como a los demás, entre [[ʾAssur|ʾAshshūř]] y [[Loud|Lūd]], en tercer lugar (10:22), sin una palabra para decir que ==todo lo que sigue pasa por él==. Solo después se sabe lo que cuenta. La tabla coloca ==a todos los pueblos con el mismo cuidado==, y es el capítulo siguiente el que elige una rama y la sigue.
 
-Lucas, que remonta la misma línea en griego, coloca un nombre más entre él y Shèlaḥ: ==Kaïnam== (Lucas 3:36). El texto hebreo del Génesis no lo conoce.
+Lucas, que remonta la misma línea en griego, coloca un nombre más entre él y [[Shelaḥ|Shèlaḥ]]: ==Kaïnam== (Lucas 3:36). El texto hebreo del Génesis no lo conoce.
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yaʿăqov* / יַעֲקֹב | *Iakōb* / Ἰακώβ). It is a Hebrew name written the Greek way. In *Genesis*, it is linked to the heel: the first Yaʿăqov is born holding his brother's heel (*Genesis* 25:26).
 
 ## Two fathers for Yōséf
 
-*Matthew* writes: “*Yaʿăqov fathered Yōséf, the husband of Miřyām*” (*Matthew* 1:16). Luke, for his part, calls [[Yosef-epoux-de-Miryam|Yōséf]] son of [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luke* 3:23). So the two lists give a different father to the same man, and neither explains the other.
+*Matthew* writes: “*Yaʿăqov fathered [[Yosef-epoux-de-Miryam|Yōséf]], the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]]*” (*Matthew* 1:16). Luke, for his part, calls [[Yosef-epoux-de-Miryam|Yōséf]] son of [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luke* 3:23). So the two lists give a different father to the same man, and neither explains the other.
 
-Together, Yaʿăqov and his son bear the names of a much older father and son: Yaʿăqov, who received the name of Yisřāʾél, and Yōséf, sold by his brothers into Mitsřayim. The text makes no remark about it.
+Together, Yaʿăqov and his son bear the names of a much older father and son: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], who received the name of [[Yisraʾel|Yisřāʾél]], and [[Yosef-fils-de-Yaʿaqov|Yōséf]], sold by his brothers into [[Mitsrayim|Mitsřayim]]. The text makes no remark about it.
 
 ## See also
 

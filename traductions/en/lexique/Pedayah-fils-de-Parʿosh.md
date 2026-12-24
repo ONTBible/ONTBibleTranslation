@@ -7,13 +7,13 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pədāyāh* / פְּדָיָה) means “Yāh has redeemed”, set free by paying the price. Yāh is a short form of **YHWH**.
 
 ## A sentence without a verb
 
-The text says only: “*after him, Pədāyāh, son of Pařʿosh*” (*Nehemiah* 3:25). It does not say which piece he repairs. The next verse speaks of the ʿOfèl, the slope where the Temple servants live, as far as the Water Gate. His part may have gone that far. He works after [[Palal-fils-de-ʾUzay|Pālāl]], near the old house of the king. On the day when ʿÈzřāʾ reads the Tōřāh, a [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]] stands to his left (*Nehemiah* 8:4). We do not know if it is him.
+The text says only: “*after him, Pədāyāh, son of [[Parʿosh-pere-de-Pedayah|Pařʿosh]]*” (*Nehemiah* 3:25). It does not say which piece he repairs. The next verse speaks of the [[ʿOfel|ʿOfèl]], the slope where the Temple servants live, as far as the Water Gate. His part may have gone that far. He works after [[Palal-fils-de-ʾUzay|Pālāl]], near the old house of the king. On the day when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the Tōřāh, a [[Pedayah-debout-à-gauche-de-ʿEzraʾ|Pədāyāh]] stands to his left (*Nehemiah* 8:4). We do not know if it is him.
 
 ## See also
 

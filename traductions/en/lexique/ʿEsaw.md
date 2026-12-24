@@ -8,7 +8,7 @@
 - *s*: as in “sun”, even between two vowels.
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*ʿÉsāw* / עֵשָׂו) — ==the text does not explain it==, although it lets us see, in the next verse, where his twin's name comes from.
 
@@ -28,7 +28,7 @@ One more detail: for him, the verb is in the plural — *wa-yiqřəʾū*, ==they
 
 Twenty years later, he comes to meet his brother with four hundred men, and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] trembles. The text writes: “*ʿÉsāw ran to meet him, embraced him, fell on his neck and kissed him; and they wept*” (*Genesis* 33:4).
 
-==In the Hebrew manuscripts, the verb “he kissed him” has a dot above each of its letters.== The scribes marked ten places in the Torah in this way, without saying why. The rabbis were already debating it: for one of them, ʿÉsāw kissed him ==with all his **lév**==; for another, he wanted ==to bite him==. The dots are in the manuscript; ==their meaning is not there==, and the ONT does not settle it.
+==In the Hebrew manuscripts, the verb “he kissed him” has a dot above each of its letters.== The scribes marked ten places in the *Tōřāh* in this way, without saying why. The rabbis were already debating it: for one of them, ʿÉsāw kissed him ==with all his **lév**==; for another, he wanted ==to bite him==. The dots are in the manuscript; ==their meaning is not there==, and the ONT does not settle it.
 
 At first ʿÉsāw refuses the gifts: “*I have plenty, my brother; let what is yours stay yours*” (33:9). And [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], who is coming out of the night of [[Peniʾel|Pənīʾél]], answers him: “*I have seen your face as one sees the face of **ʾĔlohīm**, and you have welcomed me*” (33:10).
 
@@ -49,7 +49,7 @@ What his portrait named: [[ʾĔdōm]], the red; [[Séʿīř]], the hairy.
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it ninety-seven times. The dots over the verb in *Genesis* 33:4 are written in it.
-- [Albert Baumgarten, “Why Is Esau's Kiss Dotted?”, *TheTorah.com*](https://www.thetorah.com/article/why-is-esaus-kiss-dotted), 2018: the ten dotted places in the Torah, and the debate reported by *Bereshit Rabbah*.
+- [Albert Baumgarten, “Why Is Esau's Kiss Dotted?”, *TheTorah.com*](https://www.thetorah.com/article/why-is-esaus-kiss-dotted), 2018: the ten dotted places in the *Tōřāh*, and the debate reported by *Bereshit Rabbah*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֵשָׂו: the man, his people and his mountain.
 - ==The Greek text== of the *Bəřīth Ḥădāshāh*, read in [the SBL edition](https://sblgnt.com/), 2010, and in the Byzantine text of Robinson and Pierpont. *Romans* 9:13 and *Hebrews* 12:16-17.
 

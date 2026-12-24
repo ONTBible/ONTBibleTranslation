@@ -7,9 +7,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-*Naʿămāh* (*Naʿămāh* / נַעֲמָה) significa ==la agradable, la dulce==. El verbo se dice de una tierra donde da gusto vivir (*Génesis* 49:15). Se dice de un amigo: Dāwid llora a Yəhōnāthān y le dice «*me eras tan dulce*» (*2 Samuel* 1:26).
+*Naʿămāh* (*Naʿămāh* / נַעֲמָה) significa ==la agradable, la dulce==. El verbo se dice de una tierra donde da gusto vivir (*Génesis* 49:15). Se dice de un amigo: [[Dawid|Dāwid]] llora a [[Yehonatan|Yəhōnāthān]] y le dice «*me eras tan dulce*» (*2 Samuel* 1:26).
 
 ## Una frase, y nada más
 
@@ -27,7 +27,7 @@ El texto bíblico no dice nada de eso. La ONT se detiene donde él se detiene. E
 
 ## Otras Naʿămāh
 
-Una mujer de ʿAmmōn lleva el mismo nombre: es la madre del rey Řəḥavʿām, el hijo de Shəlomoh (*1 Reyes* 14:21). Y una pequeña ciudad de Yəhūdāh se llama también Naʿămāh (*Josué* 15:41).
+Una mujer de [[ʿAmmon|ʿAmmōn]] lleva el mismo nombre: es la madre del rey [[Reḥavʿam|Řəḥavʿām]], el hijo de [[Shelomoh|Shəlomoh]] (*1 Reyes* 14:21). Y una pequeña ciudad de [[Yehudah|Yəhūdāh]] se llama también Naʿămāh (*Josué* 15:41).
 
 ## Ver también
 

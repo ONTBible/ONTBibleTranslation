@@ -10,7 +10,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 Tiene noventa y nueve años cuando le cambian el nombre. «*Ya no te llamarán [[ʾAvřām]]; tu **shém** será ʾAvřāhām, porque te hago padre de una multitud de* **gōyim**» (*Génesis* 17:5).
 

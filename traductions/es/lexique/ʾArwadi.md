@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*ʾAřwādī* / הָאַרְוָדִי) designa al hombre de ==ʾAřwad==, una ciudad construida sobre ==una isla==, frente a la costa de Siria. Es la actual Arwad.
 
@@ -18,7 +18,7 @@ El geógrafo griego Estrabón la describe hacia el comienzo de nuestra era. Una 
 
 Los reyes de Asiria la conocen bien. Uno escribe que subió a naves de ʾAřwad, otro que recibió el tributo de esa ciudad «*que está en medio del mar*».
 
-El Génesis hace de él un hijo de [[Kenaʿan|Kənaʿan]] (Génesis 10:18). Luego Ezequiel muestra la ciudad trabajando, en su canto sobre Tsoř, la gran ciudad mercante que compara con un barco. ==La gente de== [[Tsīdon]] ==y de ʾAřwad son sus remeros== (Ezequiel 27:8).
+El Génesis hace de él un hijo de [[Kenaʿan|Kənaʿan]] (Génesis 10:18). Luego Ezequiel muestra la ciudad trabajando, en su canto sobre [[Tsor|Tsoř]], la gran ciudad mercante que compara con un barco. ==La gente de== [[Tsīdon]] ==y de ʾAřwad son sus remeros== (Ezequiel 27:8).
 
 Tres versículos más adelante, los hijos de ʾAřwad están sobre sus murallas, todo alrededor. Allí están colgados sus escudos, y son ellos quienes ==completan su belleza== (Ezequiel 27:11). Una pequeña isla presta a su vecina sus brazos y su guardia.
 

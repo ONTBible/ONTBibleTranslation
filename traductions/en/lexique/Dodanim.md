@@ -6,7 +6,7 @@
 
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Dodānīm* / דֹּדָנִים), the fourth son of [[Yawan|Yāwān]], perhaps bears ==a name that was copied wrongly==.
 

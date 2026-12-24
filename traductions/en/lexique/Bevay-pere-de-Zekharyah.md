@@ -6,7 +6,7 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Bévay* / בֵּבַי): we do not know what this name means. It does not look Hebrew.
 

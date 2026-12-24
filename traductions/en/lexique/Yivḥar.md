@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yivḥāř* / יִבְחָר). The name means “he chooses”. The one who chooses is probably **ʾÉl**, or **YHWH**.
 
 ## After the sons of Bath-Shèvaʿ
 
-Once in Yəřūshālayim, [[Dawid|Dāwid]] takes more wives and concubines (*2 Samuel* 5:13). His new sons are set out in a list. The first four are those of [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Yivḥāř comes right after, in the three lists that we have.
+Once in [[Yerushalayim|Yəřūshālayim]], [[Dawid|Dāwid]] takes more wives and concubines (*2 Samuel* 5:13). His new sons are set out in a list. The first four are those of [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Yivḥāř comes right after, in the three lists that we have.
 
 His mother's name is not given. He himself appears nowhere else, and we do not know whether he had children.
 

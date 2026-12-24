@@ -8,7 +8,7 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “Yāh has shown his favor”. *Yāh* is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Ḥănanyāh is the seventh son of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:24). The name is one of the most widespread in the Bible.
 
-One of those who bear it is [[Ḥananyah-compagnon-de-Daniyyeʾl|a young man of Yəhūdāh]] taken to Bāvèl with Dāniyyéʾl (*Daniel* 1:6). Another, [[Ḥananyah-fils-de-ʿAzzur|son of ʿAzzūř]], comes from Givʿōn, a city of Binyāmin, the tribe of our man. He opposes Yiřməyāhū before all the people (*Jeremiah* 28:1).
+One of those who bear it is [[Ḥananyah-compagnon-de-Daniyyeʾl|a young man of Yəhūdāh]] taken to [[Bavel|Bāvèl]] with [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 1:6). Another, [[Ḥananyah-fils-de-ʿAzzur|son of ʿAzzūř]], comes from [[Givʿon|Givʿōn]], a city of [[Binyamin|Binyāmin]], the tribe of our man. He opposes [[Yirmeyahu|Yiřməyāhū]] before all the people (*Jeremiah* 28:1).
 
 ## See also
 

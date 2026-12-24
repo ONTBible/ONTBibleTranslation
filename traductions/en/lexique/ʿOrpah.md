@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*ʿOřpāh* / עׇרְפָּה). We do not know what this name means. It looks like the Hebrew word *ʿořèf*, the nape of the neck, but ʿOřpāh is from Mōʾāv.
+(*ʿOřpāh* / עׇרְפָּה). We do not know what this name means. It looks like the Hebrew word *ʿořèf*, the nape of the neck, but ʿOřpāh is from [[Moʾav|Mōʾāv]].
 
 ## A kiss, and the way back
 
-Her husband [[Kilyon|Kilyōn]] is dead. Noʿŏmī, her mother-in-law, sets out again for Béth Lèḥèm. ʿOřpāh and [[Rut|Řūth]] take the road with her, and both of them say: “*It is with you that we will return, to your people*” (*Ruth* 1:10).
+Her husband [[Kilyon|Kilyōn]] is dead. [[Naʿomi|Noʿŏmī]], her mother-in-law, sets out again for [[Beit-Leḥem|Béth Lèḥèm]]. ʿOřpāh and [[Rut|Řūth]] take the road with her, and both of them say: “*It is with you that we will return, to your people*” (*Ruth* 1:10).
 
-Noʿŏmī insists: she has no more sons to give them. They weep. ==ʿOřpāh kisses her mother-in-law; Řūth clings to her== (*Ruth* 1:14). ʿOřpāh goes home to her own people. The book does not blame her for it: Noʿŏmī herself had asked for it.
+[[Naʿomi|Noʿŏmī]] insists: she has no more sons to give them. They weep. ==ʿOřpāh kisses her mother-in-law; [[Rut|Řūth]] clings to her== (*Ruth* 1:14). ʿOřpāh goes home to her own people. The book does not blame her for it: [[Naʿomi|Noʿŏmī]] herself had asked for it.
 
 ## See also
 

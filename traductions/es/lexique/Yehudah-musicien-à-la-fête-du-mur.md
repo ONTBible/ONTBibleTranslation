@@ -8,9 +8,9 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yəhūdāh* / יְהוּדָה). Cuando Léʾāh da este nombre a su hijo, lo relaciona con el verbo alabar: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה). Cuando [[Leʾah|Léʾāh]] da este nombre a su hijo, lo relaciona con el verbo alabar: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35).
 
 ## Un nombre para cantar
 

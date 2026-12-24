@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Zōḥéth* / זוֹחֵת). We do not know what this name means.
 
 ## A name written twice
 
-Zōḥéth is the son of [[Yishʿi-pere-de-Zoḥet|Yishʿī]], in the lists of Yəhūdāh. His name appears twice in a row: “*Zōḥéth and [[Ben-Zoḥet|Bèn-Zōḥéth]]*” (*1 Chronicles* 4:20). Since *bèn* means “son”, the second time may be about his own child, whose name is missing. Nothing allows us to decide. Zōḥéth is not named in any other passage of the Bible.
+Zōḥéth is the son of [[Yishʿi-pere-de-Zoḥet|Yishʿī]], in the lists of [[Yehudah|Yəhūdāh]]. His name appears twice in a row: “*Zōḥéth and [[Ben-Zoḥet|Bèn-Zōḥéth]]*” (*1 Chronicles* 4:20). Since *bèn* means “son”, the second time may be about his own child, whose name is missing. Nothing allows us to decide. Zōḥéth is not named in any other passage of the Bible.
 
 ## See also
 

@@ -10,13 +10,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Géřəshom* / גֵּרְשֹׁם). Un hijo de Moshèh se llamaba [[Gereshom-fils-de-Mosheh|Géřəshom]]. En su caso, el texto relaciona el nombre con *géř*, el extranjero que vive en tierra de otros (*Éxodo* 2:22).
+(*Géřəshom* / גֵּרְשֹׁם). Un hijo de [[Mosheh|Moshèh]] se llamaba [[Gereshom-fils-de-Mosheh|Géřəshom]]. En su caso, el texto relaciona el nombre con *géř*, el extranjero que vive en tierra de otros (*Éxodo* 2:22).
 
 ## El primero de la lista
 
-Cuando ʿÈzřāʾ sube de Bāvèl, escribe los nombres de los jefes que lo acompañan. Géřəshom va el primero. Desciende de [[Pinḥas|Pīnəḥās]], el nieto de ʾAhăřon (*Esdras* 8:2). También ʿÈzřāʾ desciende de Pīnəḥās: son de la misma rama de **kohănīm**, los que sirven en el santuario.
+Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sube de [[Bavel|Bāvèl]], escribe los nombres de los jefes que lo acompañan. Géřəshom va el primero. Desciende de [[Pinḥas|Pīnəḥās]], el nieto de [[ʾAharon|ʾAhăřon]] (*Esdras* 8:2). También [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] desciende de [[Pinḥas|Pīnəḥās]]: son de la misma rama de **kohănīm**, los que sirven en el santuario.
 
 En las familias que siguen, la lista cuenta a los hombres. En la de Géřəshom, no da ningún número.
 

@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Zāvūd* / זָבוּד). El nombre significa «dado como regalo».
 
 ## El amigo del rey
 
-Zāvūd, hijo de Nāthān, tiene dos títulos en la lista de los hombres de Shəlomoh: es **kohén** y «*amigo del **mèlèkh***» (*1 Reyes* 4:5). Amigo del rey parece ser un verdadero cargo, el de un allegado a quien se escucha. [[Ḥushay|Ḥūshay]] lo había tenido junto a Dāwid.
+Zāvūd, hijo de Nāthān, tiene dos títulos en la lista de los hombres de [[Shelomoh|Shəlomoh]]: es **kohén** y «*amigo del **mèlèkh***» (*1 Reyes* 4:5). Amigo del rey parece ser un verdadero cargo, el de un allegado a quien se escucha. [[Ḥushay|Ḥūshay]] lo había tenido junto a [[Dawid|Dāwid]].
 
-[[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]], jefe de los administradores, tiene también un padre llamado Nāthān. Probablemente son hermanos. Su padre es quizá [[Natan-le-naviʾ|el **nāvīʾ**]] que había ayudado a Shəlomoh a llegar a rey. El texto no lo precisa.
+[[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]], jefe de los administradores, tiene también un padre llamado Nāthān. Probablemente son hermanos. Su padre es quizá [[Natan-le-naviʾ|el nāvīʾ]] que había ayudado a [[Shelomoh|Shəlomoh]] a llegar a rey. El texto no lo precisa.
 
 ## Ver también
 

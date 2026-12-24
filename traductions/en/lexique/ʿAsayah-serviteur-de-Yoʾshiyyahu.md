@@ -8,7 +8,7 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
 
@@ -20,7 +20,7 @@ He is the last of the five men whom [[Yoʾshiyyahu|Yoʾshiyyāhū]] sends after 
 
 ## In the second quarter
 
-The five go to find [[Ḥuldah|Ḥuldāh]] at her home, in the second quarter of Yəřūshālayim, and speak to her (*2 Kings* 22:14). She gives them the answer of **YHWH**, and they carry it to the **mèlèkh**.
+The five go to find [[Ḥuldah|Ḥuldāh]] at her home, in the second quarter of [[Yerushalayim|Yəřūshālayim]], and speak to her (*2 Kings* 22:14). She gives them the answer of **YHWH**, and they carry it to the **mèlèkh**.
 
 *2 Chronicles* 34:20 gives the same list, with ʿĂsāyāh in the same place. He is not named after that day.
 

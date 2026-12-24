@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shimřī* / שִׁמְרִי) is related to *shāmař*, to guard, to watch over.
 
 ## The seventh of the fourteen
 
-The Ləwiyyim who answer [[Ḥizqiyyahu|Ḥizqiyyāhū]] come two by two, family by family. Shimřī and [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] represent the sons of [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chronicles* 29:13). Shimřī is the seventh name on the list. With the others, he gathers his brothers, prepares himself, then goes in to purify the house of **YHWH** (*2 Chronicles* 29:15).
+The [[Lewi|Ləwiyyim]] who answer [[Ḥizqiyyahu|Ḥizqiyyāhū]] come two by two, family by family. Shimřī and [[Yeʿiʾel-descendant-d-ʾElitsafan|Yəʿīʾél]] represent the sons of [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*2 Chronicles* 29:13). Shimřī is the seventh name on the list. With the others, he gathers his brothers, prepares himself, then goes in to purify the house of **YHWH** (*2 Chronicles* 29:15).
 
 ## The same name
 

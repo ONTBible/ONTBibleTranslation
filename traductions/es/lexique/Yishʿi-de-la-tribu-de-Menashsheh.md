@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yishʿī* / יִשְׁעִי). El nombre significa «que salva»: que trae ayuda. Es de la familia del verbo hebreo que significa salvar.
 
 ## El segundo jefe
 
-Yishʿī manda una gran familia de la media tribu de Mənashshèh, por la parte del monte Ḥèřmōn. Se lo nombra después de [[ʿEfer-de-la-tribu-de-Menashsheh|ʿÉfèř]] (*1 Crónicas* 5:24).
+Yishʿī manda una gran familia de la media tribu de [[Menashsheh|Mənashshèh]], por la parte del monte [[Ḥermon|Ḥèřmōn]]. Se lo nombra después de [[ʿEfer-de-la-tribu-de-Menashsheh|ʿÉfèř]] (*1 Crónicas* 5:24).
 
-Con Řəʾūvén y Gād, esta media tribu puede poner en línea 44 760 hombres. Llevan escudo y espada, y tiran con arco (*1 Crónicas* 5:18). Se conocen otros tres Yishʿī, en las tribus de Yəhūdāh y de Shimʿōn.
+Con [[Reʾuven|Řəʾūvén]] y [[Gad-fils-de-Yaʿaqov|Gād]], esta media tribu puede poner en línea 44 760 hombres. Llevan escudo y espada, y tiran con arco (*1 Crónicas* 5:18). Se conocen otros tres Yishʿī, en las tribus de [[Yehudah|Yəhūdāh]] y de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]].
 
 ## El mismo nombre
 

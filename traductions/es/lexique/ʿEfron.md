@@ -8,31 +8,31 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*ʿÈfřōn* / עֶפְרוֹן). No se sabe qué significa este nombre. Una montaña lo lleva también, en la frontera de Yəhūdāh (*Josué* 15:9).
+(*ʿÈfřōn* / עֶפְרוֹן). No se sabe qué significa este nombre. Una montaña lo lleva también, en la frontera de [[Yehudah|Yəhūdāh]] (*Josué* 15:9).
 
 ## Sentado entre los suyos
 
-Sāřāh acaba de morir en Ḥèvřōn. [[ʾAvraham|ʾAvřāhām]], su marido, es un extranjero en el país: ni siquiera posee allí dónde enterrarla. Se levanta y habla a los hijos de Ḥéth, la gente de la ciudad. Querría una cueva, la Makhpélāh. Está al extremo del campo de un tal ʿÈfřōn, «*hijo de Tsoḥař*», y la pagará a su precio completo (*Génesis* 23:8-9).
+[[Sarah|Sāřāh]] acaba de morir en [[Ḥevron|Ḥèvřōn]]. [[ʾAvraham|ʾAvřāhām]], su marido, es un extranjero en el país: ni siquiera posee allí dónde enterrarla. Se levanta y habla a los hijos de [[Ḥet|Ḥéth]], la gente de la ciudad. Querría una cueva, la [[Makhpelah|Makhpélāh]]. Está al extremo del campo de un tal ʿÈfřōn, «*hijo de [[Tsoḥar|Tsoḥař]]*», y la pagará a su precio completo (*Génesis* 23:8-9).
 
-Ahora bien, ʿÈfřōn está allí, sentado en medio de los demás. Es un Ḥittī, un hombre de Ḥéth. Responde él mismo, delante de todos los que pasan por la puerta de la ciudad. Los acuerdos se hacen así, en público.
+Ahora bien, ʿÈfřōn está allí, sentado en medio de los demás. Es un [[Ḥitti|Ḥittī]], un hombre de [[Ḥet|Ḥéth]]. Responde él mismo, delante de todos los que pasan por la puerta de la ciudad. Los acuerdos se hacen así, en público.
 
 ## «Entre tú y yo, ¿qué es eso?»
 
-ʿÈfřōn empieza por ofrecer: «*El campo, te lo doy, y la cueva que está en él, te la doy*» (*Génesis* 23:11). ʾAvřāhām pedía la cueva; ahora se añade el campo. Se inclina, e insiste en pagar.
+ʿÈfřōn empieza por ofrecer: «*El campo, te lo doy, y la cueva que está en él, te la doy*» (*Génesis* 23:11). [[ʾAvraham|ʾAvřāhām]] pedía la cueva; ahora se añade el campo. Se inclina, e insiste en pagar.
 
-ʿÈfřōn suelta entonces una cifra, como de paso: «*Una tierra de cuatrocientos siclos de plata, entre tú y yo, ¿qué es eso? Entierra a tu muerto*» (*Génesis* 23:15). El siclo es un peso. ==ʾAvřāhām no discute: pesa los cuatrocientos siclos delante de todos.== El texto no dice si el precio era honrado.
+ʿÈfřōn suelta entonces una cifra, como de paso: «*Una tierra de cuatrocientos siclos de plata, entre tú y yo, ¿qué es eso? Entierra a tu muerto*» (*Génesis* 23:15). El siclo es un peso. ==[[ʾAvraham|ʾAvřāhām]] no discute: pesa los cuatrocientos siclos delante de todos.== El texto no dice si el precio era honrado.
 
 ## Un campo, una cueva, árboles
 
-El relato describe luego lo que cambia de manos, con la precisión de una escritura de venta: el campo, la cueva y todos los árboles dentro de sus límites (*Génesis* 23:17). El lugar está frente a Mamřéʾ. ʾAvřāhām entierra allí a Sāřāh. Es la primera tierra que posee en Kənaʿan.
+El relato describe luego lo que cambia de manos, con la precisión de una escritura de venta: el campo, la cueva y todos los árboles dentro de sus límites (*Génesis* 23:17). El lugar está frente a [[Mamreʾ|Mamřéʾ]]. [[ʾAvraham|ʾAvřāhām]] entierra allí a [[Sarah|Sāřāh]]. Es la primera tierra que posee en [[Kenaʿan|Kənaʿan]].
 
 ## Su nombre queda unido al campo
 
-ʿÈfřōn no vuelve a aparecer, pero se sigue diciendo «*el campo de ʿÈfřōn*». [[Yitsḥaq|Yitsḥāq]] y [[Yishmaʿeʾl|Yishmāʿéʾl]] entierran allí a su padre ʾAvřāhām (*Génesis* 25:9).
+ʿÈfřōn no vuelve a aparecer, pero se sigue diciendo «*el campo de ʿÈfřōn*». [[Yitsḥaq|Yitsḥāq]] y [[Yishmaʿeʾl|Yishmāʿéʾl]] entierran allí a su padre [[ʾAvraham|ʾAvřāhām]] (*Génesis* 25:9).
 
-Mucho más tarde, Yaʿăqov va a morir en Mitsřayim. Pide a sus hijos que lo lleven «*a la cueva que está en el campo de ʿÈfřōn el Ḥittī*» (*Génesis* 49:29). Enumera a los que descansan allí: ʾAvřāhām y Sāřāh, Yitsḥāq y Řivqāh, y Léʾāh. Sus hijos hacen el viaje y lo depositan allí a su vez (*Génesis* 50:13).
+Mucho más tarde, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] va a morir en [[Mitsrayim|Mitsřayim]]. Pide a sus hijos que lo lleven «*a la cueva que está en el campo de ʿÈfřōn el [[Ḥitti|Ḥittī]]*» (*Génesis* 49:29). Enumera a los que descansan allí: [[ʾAvraham|ʾAvřāhām]] y [[Sarah|Sāřāh]], [[Yitsḥaq|Yitsḥāq]] y [[Rivqah|Řivqāh]], y [[Leʾah|Léʾāh]]. Sus hijos hacen el viaje y lo depositan allí a su vez (*Génesis* 50:13).
 
 ## Ver también
 

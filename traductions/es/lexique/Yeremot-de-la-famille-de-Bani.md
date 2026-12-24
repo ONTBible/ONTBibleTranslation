@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת): no se sabe qué significa este nombre.
 
 ## Un nombre escrito, otro leído
 
-Es el último de los seis hombres de la familia de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] casados con extranjeras (*Esdras* 10:29). En el texto hebreo, las letras de su nombre son las de Yəřémōth. Pero los copistas añadieron una nota: hay que leer «y Řāmoth». Cambia una sola letra, la primera: ו en lugar de י, dos pequeños trazos que se parecen. ==Así que no se sabe con certeza cómo se llamaba este hombre.== A dos hombres que se llaman como él se los cita justo antes, en las familias de [[Yeremot-de-la-famille-de-ʿElam|ʿÉlām]] y de [[Yeremot-de-la-famille-de-Zattuʾ|Zattūʾ]].
+Es el último de los seis hombres de la familia de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] casados con extranjeras (*Esdras* 10:29). En el texto hebreo, las letras de su nombre son las de Yəřémōth. Pero los copistas añadieron una nota: hay que leer «y Řāmoth». Cambia una sola letra, la primera: ו en lugar de י, dos pequeños trazos que se parecen. ==Así que no se sabe con certeza cómo se llamaba este hombre.== A dos hombres que se llaman como él se los cita justo antes, en las familias de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] y de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]].
 
 ## El mismo nombre
 

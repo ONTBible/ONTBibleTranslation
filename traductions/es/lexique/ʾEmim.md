@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾÉmīm* / אֵימִים). Se oye en él *ʾémāh* (אֵימָה), el terror. ==Los terribles==, los que dan miedo. Este nombre les viene de los demás: *Deuteronomio* 2:11 dice que es la gente de [[Mōʾāv]] quien los llamaba así.
 
@@ -15,7 +15,7 @@
 
 En la guerra de los reyes, son el tercer pueblo golpeado, en [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]] (*Génesis* 14:5). Un nombre, un lugar, y el ejército sigue su camino.
 
-Hay que esperar a *Deuteronomio* 2:10-11 para saber quiénes eran. El pueblo marcha hacia el país, bordea [[Mōʾāv]], y el relato se detiene un instante para mirar el suelo: «*los ʾÉmīm habitaban allí antes, un pueblo grande, numeroso, y alto como los ʿĂnāqīm*». Se los contaba entre los **řəfāʾīm**.
+Hay que esperar a *Deuteronomio* 2:10-11 para saber quiénes eran. El pueblo marcha hacia el país, bordea [[Mōʾāv]], y el relato se detiene un instante para mirar el suelo: «*los ʾÉmīm habitaban allí antes, un pueblo grande, numeroso, y alto como los [[ʿAnaqim|ʿĂnāqīm]]*». Se los contaba entre los **řəfāʾīm**.
 
 Antes de [[Mōʾāv]], había, pues, alguien. ==El texto se toma el trabajo de decirlo, incluso de un pueblo desaparecido.==
 

@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shəmīřāmōth* / שְׁמִירָמוֹת): we do not know what this name means.
 
 ## A name written in two ways
 
-In this verse, the letters of the name are in a different order: the M comes after the R. The reading tradition corrects this, and it is said Shəmīřāmōth, as for [[Shemiramot-joueur-de-harpe-sous-Dawid|a musician]] of the time of Dāwid (*1 Chronicles* 15:18).
+In this verse, the letters of the name are in a different order: the Y (*yod*) comes after the R. The reading tradition corrects this, and it is said Shəmīřāmōth, as for [[Shemiramot-joueur-de-harpe-sous-Dawid|a musician]] of the time of [[Dawid|Dāwid]] (*1 Chronicles* 15:18).
 
-This one lives later, under the **mèlèkh** Yəhōshāfāt. He is one of the nine Ləwiyyim sent into the towns of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] to teach the people (*2 Chronicles* 17:8). He is found in the middle of the list, in fifth place.
+This one lives later, under the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. He is one of the nine [[Lewi|Ləwiyyim]] sent into the towns of [[Yehudah|Yəhūdāh]] to teach the people (*2 Chronicles* 17:8). He is found in the middle of the list, in fifth place.
 
 ## The same name
 

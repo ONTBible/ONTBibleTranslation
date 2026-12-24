@@ -10,7 +10,7 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
@@ -18,7 +18,7 @@
 
 Məshullām es el vigésimo segundo de los jefes del pueblo en el compromiso escrito (*Nehemías* 10:21 (10:20)). Más arriba, [[Meshullam-kohen-qui-scelle-l-engagement|un Məshullām]] ya ha sellado, entre los **kohănīm**.
 
-Dos hombres de este nombre trabajaron en la muralla: [[Meshullam-fils-de-Berekhyah|el hijo de Bèřèkhyāh]] y [[Meshullam-fils-de-Besodeyah|el hijo de Bəsōdəyāh]] (*Nehemías* 3:4 y 3:6). Otro estaba al lado de ʿÈzřāʾ para la gran lectura (*Nehemías* 8:4). El jefe puede ser uno de los tres, o un cuarto. El documento solo da su nombre.
+Dos hombres de este nombre trabajaron en la muralla: [[Meshullam-fils-de-Berekhyah|el hijo de Bèřèkhyāh]] y [[Meshullam-fils-de-Besodeyah|el hijo de Bəsōdəyāh]] (*Nehemías* 3:4 y 3:6). Otro estaba al lado de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] para la gran lectura (*Nehemías* 8:4). El jefe puede ser uno de los tres, o un cuarto. El documento solo da su nombre.
 
 ## El mismo nombre
 

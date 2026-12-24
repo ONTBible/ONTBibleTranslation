@@ -6,13 +6,13 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĀmī* / אָמִי) is probably a short form of another name, ʾĀmōn. That is how *Nehemiah* 7:59 writes it.
 
 ## The last one before the total
 
-The family of ʾĀmī descends from the servants of King Shəlomoh. It is the last of this group to be named at the return from Bāvèl, after that of [[Pokheret-ha-Tsevayim|Pokhèřèth ha-Tsəvāyim]] (*Ezra* 2:57). The next verse does the addition: servants of the temple and servants of Shəlomoh, 392 in all (*Ezra* 2:58). *Nehemiah* 7:60 finds the same number.
+The family of ʾĀmī descends from the servants of King [[Shelomoh|Shəlomoh]]. It is the last of this group to be named at the return from [[Bavel|Bāvèl]], after that of [[Pokheret-ha-Tsevayim|Pokhèřèth ha-Tsəvāyim]] (*Ezra* 2:57). The next verse does the addition: servants of the temple and servants of [[Shelomoh|Shəlomoh]], 392 in all (*Ezra* 2:58). *Nehemiah* 7:60 finds the same number.
 
 ## How we know this
 

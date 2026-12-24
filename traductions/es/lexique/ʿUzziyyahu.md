@@ -9,7 +9,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzziyyāhū* / עֻזִּיָּהוּ) — de *ʿoz* (*ʿoz* / עֹז), ==la fuerza==, y de *-yahu*, **YHWH**: ==mi fuerza es Yāh==.
 
@@ -17,7 +17,7 @@ Tiene ==un segundo nombre==. *2 Reyes* lo llama casi en todas partes *ʿĂzařy�
 
 ## El rey que fue ayudado
 
-Llega a ser rey a los dieciséis años, y reina cincuenta y dos años en [[Yerushalayim|Yəřūshālayim]] (*2 Crónicas* 26:3) — uno de los reinados más largos de Yəhūdāh. Busca a **ʾĔlohīm** mientras vive un tal Zəkhařyāhū, ==que comprendía las visiones de **ʾĔlohīm**== (26:5). Construye torres en el desierto, excava cisternas, tiene labradores en la llanura y viñadores en las montañas — ==porque amaba la **ʾădāmāh**== (26:10).
+Llega a ser rey a los dieciséis años, y reina cincuenta y dos años en [[Yerushalayim|Yəřūshālayim]] (*2 Crónicas* 26:3) — uno de los reinados más largos de [[Yehudah|Yəhūdāh]]. Busca a **ʾĔlohīm** mientras vive un tal [[Zekharyahu-au-temps-de-ʿUzziyyahu|Zəkhařyāhū]], ==que comprendía las visiones de **ʾĔlohīm**== (26:5). Construye torres en el desierto, excava cisternas, tiene labradores en la llanura y viñadores en las montañas — ==porque amaba la **ʾădāmāh**== (26:10).
 
 Su nombre llega lejos, ==porque fue maravillosamente ayudado hasta hacerse fuerte== (26:15). *Ayudado*: el verbo es *ʿāzař*, el de su otro nombre. *Fuerte* se dice aquí con otra palabra que *ʿoz*, pero el sentido responde al primero.
 
@@ -25,31 +25,31 @@ Su nombre llega lejos, ==porque fue maravillosamente ayudado hasta hacerse fuert
 
 ==Cuando fue fuerte, su **lév** se elevó== — el verbo es **gāvah** (26:16). Entra en el *hékhāl* de **YHWH** para quemar el incienso en el altar de los perfumes.
 
-Un **kohén** entra detrás de él, con ochenta **kohănīm**. Se llama *ʿĂzařyāhū* — ==el otro nombre del rey==. El texto no lo subraya.
+Un **kohén** entra detrás de él, con ochenta **kohănīm**. Se llama [[ʿAzaryahu-kohen-en-chef-sous-ʿUzziyyahu|ʿĂzařyāhū]] — ==el otro nombre del rey==. El texto no lo subraya.
 
 Se plantan delante de él: «*No te corresponde a ti, ʿUzziyyāhū, quemar el incienso — es a los **kohănīm**, los hijos de [[ʾAhăřon]], apartados para eso. Sal del lugar santo*»; eso no será para ti una **kāvōd** (26:18).
 
 Él se encoleriza, con el incensario en la mano. Y mientras se enfurece contra ellos, ==la *tsāřaʿath* brota en su frente== — lo que las Biblias en español llaman la lepra —, delante de los **kohănīm**, en la casa de **YHWH**, al lado del altar de los perfumes (26:19). Lo apremian a salir, y ==él mismo se apresura==, porque **YHWH** lo ha golpeado (26:20).
 
-Vive hasta su muerte en una casa aparte, ==excluido de la casa de **YHWH**==; su hijo Yōthām gobierna en su lugar (26:21). Lo entierran con sus padres, pero en el campo que pertenece a los reyes: ==es un leproso==, dicen (26:23).
+Vive hasta su muerte en una casa aparte, ==excluido de la casa de **YHWH**==; su hijo [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] gobierna en su lugar (26:21). Lo entierran con sus padres, pero en el campo que pertenece a los reyes: ==es un leproso==, dicen (26:23).
 
 ### El año de su muerte
 
 Los libros se sirven de él como de una fecha. [[Yeshaʿyahu|Yəshaʿyāhū]] comienza así: ==el año de la muerte del rey ʿUzziyyāhū, vi a **ʾĂdonāy** sentado en un trono alto y elevado, y los bordes de su vestidura llenaban el *hékhāl*== (*Isaías* 6:1). La visión tiene lugar en el *hékhāl* — el mismo lugar donde el rey había entrado con el incensario. El texto pone las dos cosas ante los ojos del lector, a libros de distancia, y ==no las une él mismo==.
 
-Los **nəvīʾīm** fechan por él. [[Hōshéaʿ]] habla ==en los días de ʿUzziyyāh== (*Oseas* 1:1). ʿĀmōs, el pastor de [[Teqoaʿ|Təqōaʿ]], habla ==dos años antes del terremoto== (*Amós* 1:1). Y mucho más tarde, el libro de [[Zekharyah-le-naviʾ|Zəkhařyāh]] se acuerda todavía: ==ustedes huirán como huyeron ante el terremoto en los días de ʿUzziyyāh== (*Zacarías* 14:5).
+Los **nəvīʾīm** fechan por él. [[Hōshéaʿ]] habla ==en los días de ʿUzziyyāh== (*Oseas* 1:1). [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], el pastor de [[Teqoaʿ|Təqōaʿ]], habla ==dos años antes del terremoto== (*Amós* 1:1). Y mucho más tarde, el libro de [[Zekharyah-le-naviʾ|Zəkhařyāh]] se acuerda todavía: ==ustedes huirán como huyeron ante el terremoto en los días de ʿUzziyyāh== (*Zacarías* 14:5).
 
-El suelo quizá guardó la huella. En Ḥātsōř, en Lākhīsh, en Gèzèř, geólogos y arqueólogos registraron muros inclinados o tumbados de una pieza, que fechan a mediados del siglo VIII antes de nuestra era.
+El suelo quizá guardó la huella. En [[Ḥatsor|Ḥātsōř]], en [[Lakhish|Lākhīsh]], en [[Gezer|Gèzèř]], geólogos y arqueólogos registraron muros inclinados o tumbados de una pieza, que fechan a mediados del siglo VIII antes de nuestra era.
 
 ### El mismo día, según Josefo
 
-La Biblia cuenta el incensario por un lado, el terremoto por otro. El historiador Flavio Josefo, en el siglo I, ==los reúne en una sola escena==: el rey amenaza a los sacerdotes, la tierra tiembla, el Templo se agrieta, y un rayo de sol cae sobre su rostro. Es su versión; ni los *Reyes* ni las *Crónicas* la dan.
+La Biblia cuenta el incensario por un lado, el terremoto por otro. El historiador Flavio Josefo, en el siglo I, ==los reúne en una sola escena==: el rey amenaza a los **kohănīm**, la tierra tiembla, el Templo se agrieta, y un rayo de sol cae sobre su rostro. Es su versión; ni los *Reyes* ni las *Crónicas* la dan.
 
 ## Huellas en la piedra
 
 Dos sellos antiguos llevan el nombre de un «*servidor de ʿUzziyyō*», es decir, de un ministro del rey. No se sabe dónde se encontraron.
 
-Una placa del siglo I, grabada en arameo, dice también: «*Aquí fueron traídos los huesos de ʿUzziyyāh, rey de Yəhūdāh. No abrir.*» ==Siete siglos después de su muerte, todavía se cuidaban sus huesos.==
+Una placa del siglo I, grabada en arameo, dice también: «*Aquí fueron traídos los huesos de ʿUzziyyāh, rey de [[Yehudah|Yəhūdāh]]. No abrir.*» ==Siete siglos después de su muerte, todavía se cuidaban sus huesos.==
 
 ## Ver también
 

@@ -6,15 +6,15 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĂgāg* / אֲגָג). The name may come from a word that means violent.
 
 ## In a poem
 
-From the top of a mountain, [[Bilʿam|Bilʿām]] looks at the tents of Yisřāʾél. He announces a great future to this people: “*Its **mèlèkh** will rise higher than ʾĂgāg*” (*Numbers* 24:7). So ʾĂgāg must have been a name that people feared.
+From the top of a mountain, [[Bilʿam|Bilʿām]] looks at the tents of [[Yisraʾel|Yisřāʾél]]. He announces a great future to this people: “*Its **mèlèkh** will rise higher than ʾĂgāg*” (*Numbers* 24:7). So ʾĂgāg must have been a name that people feared.
 
-Much later, Shāʾūl will take prisoner an [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], **mèlèkh** of ʿĂmāléq (*1 Samuel* 15:8). Is Bilʿām already speaking of him, or of another before him? The text does not say.
+Much later, [[Shaʾul-fils-de-Qish|Shāʾūl]] will take prisoner an [[ʾAgag-roi-au-temps-de-Shaʾul|ʾĂgāg]], **mèlèkh** of [[ʿAmaleq|ʿĂmāléq]] (*1 Samuel* 15:8). Is [[Bilʿam|Bilʿām]] already speaking of him, or of another before him? The text does not say.
 
 ## The same name
 

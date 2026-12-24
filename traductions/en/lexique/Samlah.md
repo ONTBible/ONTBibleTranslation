@@ -7,17 +7,17 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Samlāh* / שַׂמְלָה). We do not know what this name means.
 
 ## The fifth mèlèkh
 
-Samlāh becomes **mèlèkh**, king of ʾĔdōm, at the death of [[Hadad-fils-de-Bedad|Hădad]], the one who defeated Midyān (*Genesis* 36:36). He comes from Masřéqāh. That is all we know of his origins: no father, no clan. The town is named only in this list, here and in *1 Chronicles* 1:47.
+Samlāh becomes **mèlèkh**, king of [[ʾEdom|ʾĔdōm]], at the death of [[Hadad-fils-de-Bedad|Hădad]], the one who defeated [[Midyan|Midyān]] (*Genesis* 36:36). He comes from [[Masreqah|Masřéqāh]]. That is all we know of his origins: no father, no clan. The town is named only in this list, here and in *1 Chronicles* 1:47.
 
 ## Kings from everywhere
 
-The first king was at Dinhāvāh, the second from Botsřāh, the third from the land of Témān, the fourth at ʿĂwīth. With Samlāh, the throne changes town again. ʾĔdōm does not seem to have had, at that time, a capital where all the kings lived.
+The first king was at [[Dinhavah|Dinhāvāh]], the second from [[Botsrah|Botsřāh]], the third from the land of [[Teman|Témān]], the fourth at [[ʿAwit|ʿĂwīth]]. With Samlāh, the throne changes town again. [[ʾEdom|ʾĔdōm]] does not seem to have had, at that time, a capital where all the kings lived.
 
 At his death, it is [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] who reigns (*Genesis* 36:37; *1 Chronicles* 1:48).
 

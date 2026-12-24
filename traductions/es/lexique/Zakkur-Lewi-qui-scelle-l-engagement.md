@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kk*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zakkūř* / זַכּוּר) viene del verbo *zākhař*, acordarse.
 
@@ -16,7 +16,7 @@
 
 Zakkūř pone su sello en el compromiso del pueblo, delante de [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] (*Nehemías* 10:13 (10:12)).
 
-Otro [[Zakkur-fils-de-Mattanyah|Zakkūř]] es el padre de Ḥānān, un hombre de confianza a quien Nəḥèmyāh encarga repartir el grano, el vino y el aceite entre los Ləwiyyim (*Nehemías* 13:13). Los dos Zakkūř vivieron más o menos en la misma época. El texto no los relaciona, y el nombre era común: un tercero reconstruyó un trozo de la muralla (*Nehemías* 3:2).
+Otro [[Zakkur-fils-de-Mattanyah|Zakkūř]] es el padre de [[Ḥanan-fils-de-Zakkur|Ḥānān]], un hombre de confianza a quien [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] encarga repartir el grano, el vino y el aceite entre los [[Lewi|Ləwiyyim]] (*Nehemías* 13:13). Los dos Zakkūř vivieron más o menos en la misma época. El texto no los relaciona, y el nombre era común: un tercero reconstruyó un trozo de la muralla (*Nehemías* 3:2).
 
 ## El mismo nombre
 

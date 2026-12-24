@@ -9,15 +9,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzūvāh* / עֲזוּבָה). In Hebrew, this word means “abandonment”: it is said of a place that its inhabitants have left. The text does not explain this name.
 
 ## She dies, and the family goes on
 
-ʿĂzūvāh is the **ʾishshāh** of [[Kalev-fils-de-Ḥetsron|Kālév]], son of Ḥètsřōn. Three sons are named after her (*1 Chronicles* 2:18).
+ʿĂzūvāh is the **ʾishshāh** of [[Kalev-fils-de-Ḥetsron|Kālév]], son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Three sons are named after her (*1 Chronicles* 2:18).
 
-The lists of families rarely say when a woman dies. For her, it is written: “*ʿĂzūvāh died, and Kālév took ʾÈfřāth for himself*” (*1 Chronicles* 2:19). From this second union [[Ḥur-de-Yehudah|Ḥūř]] is born. It is his line that the text then follows, and not that of the sons of ʿĂzūvāh.
+The lists of families rarely say when a woman dies. For her, it is written: “*ʿĂzūvāh died, and [[Kalev-fils-de-Ḥetsron|Kālév]] took [[ʾEfratah|ʾÈfřāth]] for himself*” (*1 Chronicles* 2:19). From this second union [[Ḥur-de-Yehudah|Ḥūř]] is born. It is his line that the text then follows, and not that of the sons of ʿĂzūvāh.
 
 ## See also
 

@@ -11,7 +11,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Řəḥovoth ʿĪř* / רְחֹבֹת עִיר) means, word for word, ==“the squares of the city”==. A *řəḥōv* is a large open space, often near the gate. People gather there, they talk there, the children play there (*Zechariah* 8:5).
 
@@ -25,7 +25,7 @@ So some scholars think that *Genesis* 10:11 speaks of a district of [[Ninweh|Nī
 
 ## Other wide places
 
-The same word also names a well. The shepherds quarreled over every water hole, and [[Yitsḥaq|Yitsḥāq]] kept digging a new one further on. At the third, no more quarrel. He calls it *Řəḥovōth*: “*for now **YHWH** has given us wide room*” (*Genesis* 26:22).
+The same word also names a well. The shepherds quarreled over every water hole, and [[Yitsḥaq|Yitsḥāq]] kept digging a new one further on. At the third, no more quarrel. He calls it [[Reḥovot|Řəḥovōth]]: “*for now **YHWH** has given us wide room*” (*Genesis* 26:22).
 
 ## See also
 

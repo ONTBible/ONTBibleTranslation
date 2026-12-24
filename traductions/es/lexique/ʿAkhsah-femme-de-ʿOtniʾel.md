@@ -8,23 +8,23 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿAkhsāh* / עַכְסָה). El nombre significa «ajorca», el aro que las mujeres llevan en el tobillo.
 
 ## Prometida al que tome la ciudad
 
-[[Kalev|Kālév]] ha recibido Ḥèvřōn. Le queda por tomar Qiřyath Séfèř, una ciudad de las colinas. Hace una promesa: «*Al que ataque Qiřyath Séfèř y la tome, le daré por mujer a mi hija ʿAkhsāh*» (*Josué* 15:16).
+[[Kalev|Kālév]] ha recibido [[Ḥevron|Ḥèvřōn]]. Le queda por tomar [[Devir-ville-de-Yehudah|Qiřyath Séfèř]], una ciudad de las colinas. Hace una promesa: «*Al que ataque Qiřyath Séfèř y la tome, le daré por mujer a mi hija ʿAkhsāh*» (*Josué* 15:16).
 
 [[ʿOtniʾel|ʿOthnīʾél]] toma la ciudad. ʿAkhsāh pasa a ser su **ʾishshāh**, su mujer. Hasta ahí, ella no ha dicho nada.
 
 ## Ella baja del asno
 
-Al llegar, empuja a su marido a pedirle un campo a Kālév. Luego baja de su asno, y su padre le pregunta: «*¿Qué tienes?*»
+Al llegar, empuja a su marido a pedirle un campo a [[Kalev|Kālév]]. Luego baja de su asno, y su padre le pregunta: «*¿Qué tienes?*»
 
 Ella responde: «*Hazme un regalo. Ya que me has dado una tierra del nègèv, dame fuentes de agua*» (*Josué* 15:19). El nègèv es el país seco del mediodía. Sin agua, el campo no vale gran cosa.
 
-Kālév le da las fuentes de arriba y las fuentes de abajo. ==Pedía fuentes, y recibe dos grupos de ellas.== El libro de los *Jueces* cuenta la misma escena casi palabra por palabra (*Jueces* 1:12-15).
+[[Kalev|Kālév]] le da las fuentes de arriba y las fuentes de abajo. ==Pedía fuentes, y recibe dos grupos de ellas.== El libro de los *Jueces* cuenta la misma escena casi palabra por palabra (*Jueces* 1:12-15).
 
 ## Ver también
 

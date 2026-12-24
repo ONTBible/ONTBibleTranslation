@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřīʿōth* / יְרִיעוֹת). La palabra significa «lonas de tienda». Es la que emplea el *Éxodo* para las grandes lonas de la morada de **YHWH** (*Éxodo* 26:1).
 
 ## Una frase difícil
 
-Yəřīʿōth aparece en un solo versículo, y ese versículo es oscuro. Palabra por palabra, dice que [[Kalev-fils-de-Ḥetsron|Kālév]] «*hizo nacer a ʿĂzūvāh, **ʾishshāh**, y a Yəřīʿōth*» (*1 Crónicas* 2:18).
+Yəřīʿōth aparece en un solo versículo, y ese versículo es oscuro. Palabra por palabra, dice que [[Kalev-fils-de-Ḥetsron|Kālév]] «*hizo nacer a [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], **ʾishshāh**, y a Yəřīʿōth*» (*1 Crónicas* 2:18).
 
-De ordinario se entiende que Kālév tuvo hijos de dos mujeres, [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] y Yəřīʿōth. Otros han pensado en una hija de ʿĂzūvāh. El texto hebreo no permite decidir. Después, ya solo se habla de ʿĂzūvāh.
+De ordinario se entiende que [[Kalev-fils-de-Ḥetsron|Kālév]] tuvo hijos de dos mujeres, [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] y Yəřīʿōth. Otros han pensado en una hija de [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]. El texto hebreo no permite decidir. Después, ya solo se habla de [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]].
 
 ## Ver también
 

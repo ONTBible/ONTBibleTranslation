@@ -12,15 +12,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Qèřèn Happūkh* / קֶרֶן הַפּוּךְ). The name means “horn of eye paint”. *Pūkh* is the black powder women used to outline their eyes. It could be kept in a hollow horn.
 
 ## The third daughter
 
-Elsewhere in the Bible, it is Queen ʾĪzèvèl who puts *pūkh* on her eyes, just before she dies (*2 Kings* 9:30). Here, the word names a little girl. [[ʾIyyov|ʾIyyōv]] calls her this when life has come back to his house (*Job* 42:14).
+Elsewhere in the Bible, it is Queen [[ʾIzevel|ʾĪzèvèl]] who puts *pūkh* on her eyes, just before she dies (*2 Kings* 9:30). Here, the word names a little girl. [[ʾIyyov|ʾIyyōv]] calls her this when life has come back to his house (*Job* 42:14).
 
-“*No women were found as beautiful as the daughters of ʾIyyōv in the whole land*” (*Job* 42:15). The name of the youngest already speaks of beauty.
+“*No women were found as beautiful as the daughters of [[ʾIyyov|ʾIyyōv]] in the whole land*” (*Job* 42:15). The name of the youngest already speaks of beauty.
 
 ## See also
 

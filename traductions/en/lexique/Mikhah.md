@@ -7,9 +7,9 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Mīkhāh* / מִיכָה) — ==a question==. *Mi*, who? *kha*, like. And the divine name, which has fallen away: the full form is *Mīkhāyāh*, ==who is like *Yāh*?== The Hebrew text keeps it once for him. When the elders of [[Yehudah|Yəhūdāh]] recall his oracle, they call him *Mīkhāyāh ha-Mōřashtī* (*Jeremiah* 26:18) — the text writes מיכיה, the whole name.
+(*Mīkhāh* / מִיכָה) — ==a question==. *Mi*, who? *kha*, like. And the divine name, which has fallen away: the full form is *Mīkhāyāh*, ==who is like *Yāh*?== The Hebrew text keeps it once for him. When the elders of [[Yehudah|Yəhūdāh]] recall his oracle, they call him *Mīkhāyāh ha-[[Moreshet-Gat|Mōřashtī]]* (*Jeremiah* 26:18) — the text writes מיכיה, the whole name.
 
 It is the question that [[Mīkhāʾél]] also asks — *who is like* **ʾÉl**? A question that ==expects no answer==, because the answer is: no one.
 
@@ -17,25 +17,25 @@ And his book ==ends on his name==. The last lines ask: *mi-ʾÉl kāmōkhā* —
 
 ## What the corpus does with it
 
-He is ==from Mōřèshèth-Gath==, a small town of the Lowlands, southwest of [[Yerushalayim|Yəřūshālayim]], toward the plain of the [[Pelishtim|Pəlishtīm]] (*Micah* 1:1, 14). A man from the country, who speaks against the two capitals — [[Shomron|Shoməřōn]] and [[Yerushalayim|Yəřūshālayim]] —, in the time of Yōthām, of [[ʾĀḥāz]] and of [[Ḥizqiyyāhū]]. He lived at the same time as [[Yeshaʿyahu|Yəshaʿyāhū]]. He says what no one wanted to hear in the city of the house of **YHWH**: “[[Tsiyyōn]] *will be plowed like a field, Yəřūshālayim will become heaps of ruins, and the mountain of the house, wooded heights*” (*Micah* 3:12).
+He is ==from [[Moreshet-Gat|Mōřèshèth-Gath]]==, a small town of the Lowlands, southwest of [[Yerushalayim|Yəřūshālayim]], toward the plain of the [[Pelishtim|Pəlishtīm]] (*Micah* 1:1, 14). A man from the country, who speaks against the two capitals — [[Shomron|Shoməřōn]] and [[Yerushalayim|Yəřūshālayim]] —, in the time of [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], of [[ʾĀḥāz]] and of [[Ḥizqiyyāhū]]. He lived at the same time as [[Yeshaʿyahu|Yəshaʿyāhū]]. He says what no one wanted to hear in the city of the house of **YHWH**: “[[Tsiyyōn]] *will be plowed like a field, [[Yerushalayim|Yəřūshālayim]] will become heaps of ruins, and the mountain of the house, wooded heights*” (*Micah* 3:12).
 
 ### An oracle that saves another man
 
 A century later, [[Yirmeyahu|Yiřməyāhū]] says the same thing in the courtyard of the house of **YHWH**, and the **kohănīm** and the **nəvīʾīm** want his death. Then some elders stand up and recall Mīkhāh: ==he had said this under [[Ḥizqiyyāhū]], and the king had not killed him==: he had pleaded with the face of **YHWH** (*Jeremiah* 26:17-19).
 
-==Here a book of one **nāvīʾ** quotes another **nāvīʾ** by name, and almost letter for letter==: “ruins” is written *ʿiyyīn* in Mīkhāh, *ʿiyyīm* in Yiřməyāhū, and the rest is identical. And the quotation serves to keep a man alive.
+==Here a book of one **nāvīʾ** quotes another **nāvīʾ** by name, and almost letter for letter==: “ruins” is written *ʿiyyīn* in Mīkhāh, *ʿiyyīm* in [[Yirmeyahu|Yiřməyāhū]], and the rest is identical. And the quotation serves to keep a man alive.
 
 ### What has been kept of him
 
 The oracle of the swords turned into plowshares, which [[Yeshaʿyahu|Yəshaʿyāhū]] also has, almost word for word (*Micah* 4:1-3; *Isaiah* 2:2-4). ==The corpus does not say which of them received it first.==
 
-[[Beit-Leḥem|Béth Lèḥèm]] ʾÈfřāthāh, ==too small to count among the clans of [[Yehudah|Yəhūdāh]]==, from which the one who is to govern will come (*Micah* 5:1 (5:2)). The Bəsōřōth will quote him to say where [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is born (*Matthew* 2:6).
+[[Beit-Leḥem|Béth Lèḥèm]] [[ʾEfratah|ʾÈfřāthāh]], ==too small to count among the clans of [[Yehudah|Yəhūdāh]]==, from which the one who is to govern will come (*Micah* 5:1 (5:2)). The Bəsōřōth will quote him to say where [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is born (*Matthew* 2:6).
 
 And the answer to the one who asks what must be brought: ==**mishpāt** to do, **ḥèsèd** to love, and walking with restraint with one's **ʾĔlohīm**== — *hatsnéaʿ lèkhèth* (*Micah* 6:8).
 
 ## Others who bear it
 
-Many people bear the name. A man of [[ʾÈfřayim]] who has an idol made for himself, in the time of the judges, is first called *Mīkhāyhū* and then Mīkhāh (*Judges* 17-18). Some Levites, a descendant of king Shāʾūl. And [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] son of Yimlah, whom the Chronicler once writes *Mīkhāh* (*2 Chronicles* 18:14) — ==another man==.
+Many people have this name. A man of [[ʾÈfřayim]] who has an idol made for himself, in the time of the judges, is first called [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāyhū]], then Mīkhāh (*Judges* 17-18). Some [[Lewi|Ləwiyyim]], a descendant of King [[Shaʾul-fils-de-Qish|Shāʾūl]]. And [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] son of Yimlah, whom the Chronicler once writes *Mīkhāh* (*2 Chronicles* 18:14) — ==another man==.
 
 ## The book that bears this name
 

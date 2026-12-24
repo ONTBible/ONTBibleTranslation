@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
 
@@ -20,7 +20,7 @@ But he also has a lyre, with five other men (*1 Chronicles* 15:21). So the same 
 
 ## A faithful companion
 
-Where ʿOvéd ʾĔdōm is found, Yəʿīʾél is not far away. In the procession, two gatekeepers watch over the ark: ʿOvéd ʾĔdōm and a certain Yəḥiyyāh (*1 Chronicles* 15:24). It is perhaps the same man, with a slightly different name. The text does not say.
+Where [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] is found, Yəʿīʾél is not far away. In the procession, two gatekeepers watch over the ark: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] and a certain Yəḥiyyāh (*1 Chronicles* 15:24). It is perhaps the same man, with a slightly different name. The text does not say.
 
 When the ark is in its tent, the two names are again side by side, at the end of the list of musicians (*1 Chronicles* 16:5). Another Yəʿīʾél is mentioned at the beginning of the same verse. This is probably [[Yaʿaziʾel|Yaʿăzīʾél]], whose name would have been miscopied.
 

@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Tsèřèth* / צֶרֶת). We do not know what this name means.
 
 ## Ḥèlʾāh's eldest
 
-The list gives [[ʾAshḥur|ʾAshḥūř]] two wives and carefully separates their children. The four of [[Naʿarah|Naʿăřāh]] come first. Tsèřèth then opens the group of [[Ḥelʾah|Ḥèlʾāh]] (*1 Chronicles* 4:7). His family is that of Təqōaʿ, the small town where Yōʾāv will send for a wise woman to speak to king Dāwid (*2 Samuel* 14:2). He himself appears only in this verse.
+The list gives [[ʾAshḥur|ʾAshḥūř]] two wives and carefully separates their children. The four of [[Naʿarah|Naʿăřāh]] come first. Tsèřèth then opens the group of [[Ḥelʾah|Ḥèlʾāh]] (*1 Chronicles* 4:7). His family is that of [[Teqoaʿ|Təqōaʿ]], the small town where [[Yoʾav|Yōʾāv]] will send for a wise woman to speak to king [[Dawid|Dāwid]] (*2 Samuel* 14:2). He himself appears only in this verse.
 
 ## See also
 

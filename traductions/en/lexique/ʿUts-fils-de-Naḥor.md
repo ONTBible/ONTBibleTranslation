@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ʿŪts* / עוּץ). We do not know what this name means. It is also the name of a land, toward the east.
 
@@ -16,7 +16,7 @@
 
 [[Naḥor-fils-de-Teraḥ|Nāḥōř]] and [[Milkah|Milkāh]] have eight sons. ʿŪts is “*his firstborn*” (*Genesis* 22:21). His uncle [[ʾAvraham|ʾAvřāhām]] learns of his birth from far away, along with the births of all the others.
 
-His name is also that of the land where ʾIyyōv lives: “*There was a man in the land of ʿŪts*” (*Job* 1:1). But there are two other men called ʿŪts in the Bible, and nothing says from which one this land would have received its name.
+His name is also that of the land where [[ʾIyyov|ʾIyyōv]] lives: “*There was a man in the land of ʿŪts*” (*Job* 1:1). But there are two other men called ʿŪts in the Bible, and nothing says from which one this land would have received its name.
 
 ## See also
 

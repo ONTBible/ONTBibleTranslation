@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Nəʿařyāh* / נְעַרְיָה). The name means “boy of Yāh”, in the sense of a young servant: *naʿař* is the boy. *Yāh* is a short form of **YHWH**.
 
 ## The fourth son, and the rest of the line
 
-[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] has several sons, and Nəʿařyāh is only the fourth (*1 Chronicles* 3:22). Yet it is his branch that the list chooses to follow. It gives him three sons and counts them: “*three*” (*1 Chronicles* 3:23). Then the eldest of the three, [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], will have seven sons. We are then two generations from the end of the list, which began with Dāwid.
+[[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]] has several sons, and Nəʿařyāh is only the fourth (*1 Chronicles* 3:22). Yet it is his branch that the list chooses to follow. It gives him three sons and counts them: “*three*” (*1 Chronicles* 3:23). Then the eldest of the three, [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], will have seven sons. We are then two generations from the end of the list, which began with [[Dawid|Dāwid]].
 
 ## See also
 

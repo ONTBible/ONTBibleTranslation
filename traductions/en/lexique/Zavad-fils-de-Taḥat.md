@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Zāvād* / זָבָד) means “he has given”, or else “a gift”.
 
 ## The last but one of the line
 
-Zāvād is a descendant of ʾÈfřayim, son of Yōséf. His father is [[Taḥat-fils-d-ʾElʿadah|Taḥath]], the second of that name, and his son [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]] (*1 Chronicles* 7:20-21).
+Zāvād is a descendant of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], son of [[Yosef-fils-de-Yaʿaqov|Yōséf]]. His father is [[Taḥat-fils-d-ʾElʿadah|Taḥath]], the second of that name, and his son [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]] (*1 Chronicles* 7:20-21).
 
-Six men are called Zāvād. Three of them are known for having married a foreign woman, after the return from Bāvèl. This one belongs to a much older time.
+Six men are called Zāvād. Three of them are known for having married a foreign woman, after the return from [[Bavel|Bāvèl]]. This one belongs to a much older time.
 
 ## See also
 

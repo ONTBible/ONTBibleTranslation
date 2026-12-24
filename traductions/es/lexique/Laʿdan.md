@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Laʿdān* / לַעְדָּן). No se sabe qué significa este nombre.
 
 ## El abuelo de un jefe del desierto
 
-Laʿdān es el hijo de [[Taḥan-fils-de-Telaḥ|Taḥan]] y el padre de [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]], en la tribu de ʾÈfřayim (*1 Crónicas* 7:26).
+Laʿdān es el hijo de [[Taḥan-fils-de-Telaḥ|Taḥan]] y el padre de [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]], en la tribu de [[ʾEfrayim|ʾÈfřayim]] (*1 Crónicas* 7:26).
 
-A su nieto [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] se lo conoce por otro libro. Cuando Moshèh cuenta al pueblo en el desierto, un hombre por tribu está a su lado. Por ʾÈfřayim, es «*ʾĔlīshāmāʿ, hijo de ʿAmmīhūd*» (*Números* 1:10). El nieto de ese ʾĔlīshāmāʿ será Yəhōshuaʿ.
+A su nieto [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] se lo conoce por otro libro. Cuando [[Mosheh|Moshèh]] cuenta al pueblo en el desierto, un hombre por tribu está a su lado. Por [[ʾEfrayim|ʾÈfřayim]], es «[[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]*, hijo de [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]*» (*Números* 1:10). El nieto de ese [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]] será [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
 ## Ver también
 

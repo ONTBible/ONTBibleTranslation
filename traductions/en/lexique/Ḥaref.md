@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥāřéf* / חָרֵף). We do not know what this name means.
 
 ## Father of Béth Gādéř
 
-Three brothers, three towns. [[Shoval-fils-de-Ḥur|Shōvāl]] is the father of Qiřyath Yəʿāřīm, [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] is the father of Béth Lèḥèm, and Ḥāřéf is “*father of Béth Gādéř*” (*1 Chronicles* 2:51). The father of them all is [[Ḥur-de-Yehudah|Ḥūř]].
+Three brothers, three towns. [[Shoval-fils-de-Ḥur|Shōvāl]] is the father of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]] is the father of [[Beit-Leḥem|Béth Lèḥèm]], and Ḥāřéf is “*father of [[Bet-Gader|Béth Gādéř]]*” (*1 Chronicles* 2:51). The father of them all is [[Ḥur-de-Yehudah|Ḥūř]].
 
 The first two towns are famous. The third is named only here. Its name means “house of the fence”. The list then gives descendants to his two brothers, and nothing more to Ḥāřéf.
 

@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yithřān* / יִתְרָן). The name perhaps means “what is left over”, abundance. It resembles the verb *yāthař*, to remain as a surplus.
 
 ## Third among the sons of Dīshān
 
-The Ḥořī were a people of the mountains, divided into seven clans. [[Dishan-pere-de-Ḥemdan|Dīshān]] led one of them. Yithřān is the third of his four sons (*Genesis* 36:26; *1 Chronicles* 1:41).
+The [[Ḥorim|Ḥořī]] were a people of the mountains, divided into seven clans. [[Dishan-pere-de-Ḥemdan|Dīshān]] led one of them. Yithřān is the third of his four sons (*Genesis* 36:26; *1 Chronicles* 1:41).
 
-Another [[Yitran-fils-de-Tsofaḥ|Yithřān]] is found in Yisřāʾél, in the tribe of ʾĀshéř (*1 Chronicles* 7:37). The two men have only the name in common.
+Another [[Yitran-fils-de-Tsofaḥ|Yithřān]] is found in [[Yisraʾel|Yisřāʾél]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:37). The two men have only the name in common.
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Bəkhōřath* / בְּכוֹרַת). The name comes from the word for the firstborn, the eldest of the sons.
 
 ## An eldest in the smallest tribe
 
-Bəkhōřath is an ancestor of Shāʾūl. He is the son of [[ʾAfiaḥ|ʾĂfīaḥ]] and the father of [[Tseror|Tsəřōř]] (*1 Samuel* 9:1). Nothing else is written about him.
+Bəkhōřath is an ancestor of [[Shaʾul-fils-de-Qish|Shāʾūl]]. He is the son of [[ʾAfiaḥ|ʾĂfīaḥ]] and the father of [[Tseror|Tsəřōř]] (*1 Samuel* 9:1). Nothing else is written about him.
 
-His name speaks of being the eldest. Yet when a great future is announced to Shāʾūl, he is astonished: he is from Binyāmin, one of the smallest tribes of Yisřāʾél, and his family is the least of all (*1 Samuel* 9:21).
+His name speaks of being the eldest. Yet when a great future is announced to [[Shaʾul-fils-de-Qish|Shāʾūl]], he is astonished: he is from [[Binyamin|Binyāmin]], one of the smallest tribes of [[Yisraʾel|Yisřāʾél]], and his family is the least of all (*1 Samuel* 9:21).
 
 ## See also
 

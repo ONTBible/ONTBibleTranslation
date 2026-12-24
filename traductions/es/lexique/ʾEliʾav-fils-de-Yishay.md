@@ -7,25 +7,25 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾāv* / אֱלִיאָב). El nombre significa «**ʾÉl** es padre».
 
 ## Aquel a quien se habría elegido
 
-**YHWH** envía a [[Shemuʾel|Shəmūʾél]] a Béth Lèḥèm para derramar el aceite sobre un hijo de Yishay, el futuro **mèlèkh**. ʾĔlīʾāv, el mayor, entra primero. Es alto. Shəmūʾél piensa que es él.
+**YHWH** envía a [[Shemuʾel|Shəmūʾél]] a [[Beit-Leḥem|Béth Lèḥèm]] para derramar el aceite sobre un hijo de [[Yishai|Yishay]], el futuro **mèlèkh**. ʾĔlīʾāv, el mayor, entra primero. Es alto. [[Shemuʾel|Shəmūʾél]] piensa que es él.
 
 **YHWH** lo detiene: «*No mires su apariencia ni su gran estatura, porque lo he descartado*». El hombre ve lo que está ante sus ojos, y **YHWH** ve el **lév**, el interior (*1 Samuel* 16:7). La elección caerá sobre el más joven.
 
 ## La cólera del hermano mayor
 
-Algún tiempo después, ʾĔlīʾāv está en la guerra con Shāʾūl, frente al gigante de los Pəlishtīm. [[Dawid|Dāwid]] llega al campamento con víveres y hace preguntas a los soldados. ʾĔlīʾāv lo oye y se enfada: ¿a quién ha dejado sus pocas ovejas? «*Conozco tu arrogancia y el mal de tu **lév***», le lanza (*1 Samuel* 17:28).
+Algún tiempo después, ʾĔlīʾāv está en la guerra con [[Shaʾul-fils-de-Qish|Shāʾūl]], frente al gigante de los [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] llega al campamento con víveres y hace preguntas a los soldados. ʾĔlīʾāv lo oye y se enfada: ¿a quién ha dejado sus pocas ovejas? «*Conozco tu arrogancia y el mal de tu **lév***», le lanza (*1 Samuel* 17:28).
 
-«*¿Qué he hecho ahora?*», responde Dāwid. Luego se vuelve hacia otro.
+«*¿Qué he hecho ahora?*», responde [[Dawid|Dāwid]]. Luego se vuelve hacia otro.
 
 ## Su familia entre los reyes
 
-ʾĔlīʾāv no reinó, pero su hija [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]] es nombrada en la parentela de una esposa de Řəḥavʿām, el nieto de Dāwid (*2 Crónicas* 11:18).
+ʾĔlīʾāv no reinó, pero su hija [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]] es nombrada en la parentela de una esposa de [[Reḥavʿam|Řəḥavʿām]], el nieto de [[Dawid|Dāwid]] (*2 Crónicas* 11:18).
 
 ## Ver también
 

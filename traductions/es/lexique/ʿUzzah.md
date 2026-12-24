@@ -9,15 +9,15 @@
 - *h*: al final de la palabra, no se oye.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzāh* / עֻזָּה). El nombre viene de *ʿoz*, «la fuerza».
 
 ## En medio de la lista
 
-Siete hombres se siguen de padre a hijo, en la familia de Məřāřī, de la tribu de Léwī. ʿUzzāh es el cuarto: tres antes de él, tres después (*1 Crónicas* 6:14-15 (6:29-30)). Es hijo de [[Shimʿi-fils-de-Livni|Shimʿī]].
+Siete hombres se siguen de padre a hijo, en la familia de [[Merari|Məřāřī]], de la tribu de [[Lewi|Léwī]]. ʿUzzāh es el cuarto: tres antes de él, tres después (*1 Crónicas* 6:14-15 (6:29-30)). Es hijo de [[Shimʿi-fils-de-Livni|Shimʿī]].
 
-Su nombre se parece al de [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]], el hombre que tocó el arca para sujetarla y que murió por ello (*2 Samuel* 6:6-7). En hebreo, cambia la última letra. Son dos hombres diferentes.
+Su nombre se parece al de [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]], el hombre que tocó el arca de **YHWH** para sujetarla y que murió por ello (*2 Samuel* 6:6-7). En hebreo, cambia la última letra. Son dos hombres diferentes.
 
 ## Ver también
 

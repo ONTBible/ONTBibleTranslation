@@ -9,19 +9,19 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Yəhallèlʾél* / יְהַלֶּלְאֵל). El nombre significa «alabará a **ʾÉl**», cantará a Dios. El verbo es el de *halləlū Yāh*, «alaben a Yāh» (*Salmos* 113:1).
 
 ## Cuatro hijos, y ningún padre nombrado
 
-La línea empieza con él: «*y los hijos de Yəhallèlʾél: Zīf y Zīfāh, Tīřəyāʾ y ʾĂsařʾél*» (*1 Crónicas* 4:16). El versículo anterior habla de [[ʾElah-fils-de-Kalev|ʾÉlāh]], hijo de Kālév. Yəhallèlʾél es quizá de esa casa, pero el vínculo no está escrito. El otro [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]] de la Biblia es de la tribu de Léwī (*2 Crónicas* 29:12).
+La línea empieza con él: «*y los hijos de Yəhallèlʾél: [[Zif|Zīf]] y [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] y [[ʾAsarʾel|ʾĂsařʾél]]*» (*1 Crónicas* 4:16). El versículo anterior habla de [[ʾElah-fils-de-Kalev|ʾÉlāh]], hijo de [[Kalev|Kālév]]. Yəhallèlʾél es quizá de esa casa, pero el vínculo no está escrito. El otro [[Yehallelʾel-pere-de-ʿAzaryahu|Yəhallèlʾél]] de la Biblia es de la tribu de [[Lewi|Léwī]] (*2 Crónicas* 29:12).
 
 ## Ver también
 
-Su casa: [[ʾElah-fils-de-Kalev|ʾÉlāh]], su padre.
+Su casa: [[ʾElah-fils-de-Kalev|ʾÉlāh]], quizá su padre.
 
-Su hermano: [[Qenaz-fils-de-ʾElah|Qənaz]].
+Quizá su hermano: [[Qenaz-fils-de-ʾElah|Qənaz]].
 
 Sus hijos: [[Zif|Zīf]], [[Zifah|Zīfāh]], [[Tireyaʾ|Tīřəyāʾ]] y [[ʾAsarʾel|ʾĂsařʾél]].
 

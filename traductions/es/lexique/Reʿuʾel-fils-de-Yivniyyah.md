@@ -10,15 +10,15 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Řəʿūʾél* / רְעוּאֵל). «Amigo de **ʾÉl**». **ʾÉl** es un nombre de Dios.
 
 ## Un nombre conocido antes de él
 
-Řəʿūʾél es de la tribu de Binyāmin. Es el hijo de [[Yivniyyah|Yivniyyāh]] y el padre de [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]]. Su nieto vive en Yəřūshālayim (*1 Crónicas* 9:8).
+Řəʿūʾél es de la tribu de [[Binyamin|Binyāmin]]. Es el hijo de [[Yivniyyah|Yivniyyāh]] y el padre de [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]]. Su nieto vive en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 9:8).
 
-Otros pueblos empleaban este nombre. [[Reʿuʾel-fils-d-ʿEsaw|Un hijo de ʿÉsāw]] se llamaba así (*Génesis* 36:4). En el país de Midyān, es también el nombre del hombre que acogió a Moshèh, después de su huida de Mitsřayim (*Éxodo* 2:18).
+Otros pueblos empleaban este nombre. [[Reʿuʾel-fils-d-ʿEsaw|Un hijo de ʿÉsāw]] se llamaba así (*Génesis* 36:4). En el país de [[Midyan|Midyān]], es también el nombre del hombre que acogió a [[Mosheh|Moshèh]], después de su huida de [[Mitsrayim|Mitsřayim]] (*Éxodo* 2:18).
 
 ## Ver también
 

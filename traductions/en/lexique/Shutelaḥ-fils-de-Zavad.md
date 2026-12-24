@@ -9,15 +9,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Shūthèlaḥ* / שׁוּתֶלַח). We do not know what this name means.
 
 ## The last bears the name of the first
 
-The line begins with [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], son of ʾÈfřayim. It goes down from father to son, and the seventh name is again Shūthèlaḥ: it is this one, son of [[Zavad-fils-de-Taḥat|Zāvād]] (*1 Chronicles* 7:20-21).
+The line begins with [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], son of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. It goes down from father to son, and the seventh name is again Shūthèlaḥ: it is this one, son of [[Zavad-fils-de-Taḥat|Zāvād]] (*1 Chronicles* 7:20-21).
 
-Just after, the text tells that men of Gath “*killed them*”. It is probably speaking of the two names that follow, ʿÉzèř and ʾÈlʿād. But the sentence does not say so.
+Just after, the text tells that men of [[Gat|Gath]] “*killed them*”. It is probably speaking of the two names that follow, [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] and [[ʾElʿad|ʾÈlʿād]]. But the sentence does not say so.
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾAlmōdād* / אַלְמוֹדָד). ==The meaning is debated.== The name does not look Hebrew: it probably comes from Arabia, like his brothers.
 

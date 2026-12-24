@@ -6,13 +6,13 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
-(*Yōséf* / יוֹסֵף) means “he adds”. Řāḥél gives this name to her first son, asking **YHWH** to add another one for her (*Genesis* 30:24).
+(*Yōséf* / יוֹסֵף) means “he adds”. [[Raḥel|Řāḥél]] gives this name to her first son, asking **YHWH** to add another one for her (*Genesis* 30:24).
 
 ## The last of the twenty-seven
 
-With Yōséf the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] comes to an end (*Ezra* 10:42). Like the twenty-six others, he has a foreign wife. The [[Yosef-fils-de-Yaʿaqov|first Yōséf]], the son of Řāḥél, had also married a woman from another people: ʾĀsənath, of Mitsřayim (*Genesis* 41:45). At that time no one blames him for it. In the time of ʿÈzřāʾ, these marriages are counted as a fault.
+With Yōséf the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] comes to an end (*Ezra* 10:42). Like the twenty-six others, he has a foreign wife. The [[Yosef-fils-de-Yaʿaqov|first Yōséf]], the son of [[Raḥel|Řāḥél]], had also married a woman from another people: [[ʾAsenat|ʾĀsənath]], of [[Mitsrayim|Mitsřayim]] (*Genesis* 41:45). At that time no one blames him for it. In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], these marriages are counted as a fault.
 
 ## The same name
 

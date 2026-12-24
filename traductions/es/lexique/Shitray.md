@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shitřay* / שִׁטְרַי): no se sabe bien qué significa este nombre. Se parece a *shotéř*, un hombre encargado de hacer cumplir las órdenes.
 
 ## El hombre del Shāřōn
 
-El Shāřōn es una larga llanura a orillas del mar, con buenos pastos. Shitřay nació allí, o vive allí: lo llaman «*el Shāřōnī*» (*1 Crónicas* 27:29). Dāwid le confía los bueyes que pacen en ella. Él conoce, pues, el terreno. El texto hebreo lleva dos maneras de escribir su nombre, esta y *Shiřtay*. Dos letras cambiaron de lugar.
+El [[Sharon|Shāřōn]] es una larga llanura a orillas del mar, con buenos pastos. Shitřay nació allí, o vive allí: lo llaman «*el [[Sharon|Shāřōnī]]*» (*1 Crónicas* 27:29). [[Dawid|Dāwid]] le confía los bueyes que pacen en ella. Él conoce, pues, el terreno. El texto hebreo lleva dos maneras de escribir su nombre, esta y *Shiřtay*. Dos letras cambiaron de lugar.
 
 ## Cómo lo sabemos
 

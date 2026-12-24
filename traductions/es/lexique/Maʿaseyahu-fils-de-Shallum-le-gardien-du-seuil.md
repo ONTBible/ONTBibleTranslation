@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## Su sala está en la planta baja
 
-Para situar la sala adonde lleva a los Řékhāvīm, Yiřməyāhū da sus vecinas: al lado, la sala de los **sāřīm**, los altos responsables; debajo, la de Maʿăséyāhū, «*hijo de Shallum, guardián del umbral*» (*Jeremías* 35:4).
+Para situar la sala adonde lleva a los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], [[Yirmeyahu|Yiřməyāhū]] da sus vecinas: al lado, la sala de los **sāřīm**, los altos responsables; debajo, la de Maʿăséyāhū, «*hijo de [[Shallum-pere-de-Maʿaseyahu|Shallum]], guardián del umbral*» (*Jeremías* 35:4).
 
 Guardar el umbral era un cargo importante. Lo tenían tres hombres, y recibían el dinero que el pueblo llevaba a la casa de **YHWH** (*2 Reyes* 22:4; 25:18). La frase no dice claramente si el guardián es Maʿăséyāhū o su padre [[Shallum-pere-de-Maʿaseyahu|Shallum]].
 

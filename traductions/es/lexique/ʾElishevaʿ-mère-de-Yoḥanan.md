@@ -9,21 +9,21 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 Dos partes: *ʾÉlī* (אֵלִי), ==mi **ʾÉl**==, y *shèvaʿ* (שֶׁבַע) — ==siete==, y es también la raíz de ==jurar==. Lo más frecuente es entender «mi **ʾÉl** es un juramento»: aquel por quien se jura. El texto no explica el nombre.
 
-El griego lo escribe *Elisabet* (Ἐλισάβετ), y ==es el mismo **shém**== que el de la mujer de [[ʾAhăřon]]: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. La Septuaginta escribía casi igual el de la primera, *Elisabeth* (*Éxodo* 6:23). *Lucas* 1:5 presenta a la madre de Yōḥānān con cuidado: mujer de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén** de la clase de ʾĂviyyāh, ==y ella misma «de las hijas de ʾAhăřon»==. Lleva, pues, el nombre de la mujer de ʾAhăřon, y desciende de él.
+El griego lo escribe *Elisabet* (Ἐλισάβετ), y ==es el mismo **shém**== que el de la mujer de [[ʾAhăřon]]: [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]]. La Septuaginta escribía casi igual el de la primera, *Elisabeth* (*Éxodo* 6:23). *Lucas* 1:5 presenta a la madre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] con cuidado: mujer de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], un **kohén** de la clase de [[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]], ==y ella misma «de las hijas de [[ʾAharon|ʾAhăřon]]»==. Lleva, pues, el nombre de la mujer de [[ʾAharon|ʾAhăřon]], y desciende de él.
 
 ## Avanzados en sus días
 
-«*Los dos eran* **tsaddīqīm** *ante* **ʾĔlohīm**» (*Lucas* 1:6). Ella es estéril, y los dos están ==avanzados en sus días== (1:7) — las mismas palabras que *Génesis* 18:11 emplea para [[Sāřāh]] y ʾAvřāhām.
+«*Los dos eran* **tsaddīqīm** *ante* **ʾĔlohīm**» (*Lucas* 1:6). Ella es estéril, y los dos están ==avanzados en sus días== (1:7) — las mismas palabras que *Génesis* 18:11 emplea para [[Sāřāh]] y [[ʾAvraham|ʾAvřāhām]].
 
-Concibe, y se esconde cinco meses (1:24). Luego [[Miryam-mère-de-Yeshuaʿ|Miřyām]], su parienta, viene a verla. A la voz de Miřyām, el niño salta en ella, y ella se llena de **Řūaḥ ha-Qodèsh** (1:41). Es ella quien responde al saludo, y lo que grita es ==una dotación==: «*dotada eres entre las mujeres, y dotado el fruto de tu vientre*» (1:42).
+Concibe, y se esconde cinco meses (1:24). Luego [[Miryam-mère-de-Yeshuaʿ|Miřyām]], su parienta, viene a verla. A la voz de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], el niño salta en ella, y ella se llena de **Řūaḥ ha-Qodèsh** (1:41). Es ella quien responde al saludo, y lo que grita es ==una dotación==: «*dotada eres entre las mujeres, y dotado el fruto de tu vientre*» (1:42).
 
 ## El nombre del niño
 
-Tras el nacimiento, al octavo día, los allegados quieren llamar al niño como a su padre. ==Ella se niega==: «*no, se llamará* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]» (1:60). Le objetan que nadie en su parentela lleva ese nombre. Zəkhařyāh, mudo, lo escribe en una tablilla, y su boca se abre (1:61-64).
+Tras el nacimiento, al octavo día, los allegados quieren llamar al niño como a su padre. ==Ella se niega==: «*no, se llamará* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]» (1:60). Le objetan que nadie en su parentela lleva ese nombre. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], mudo, lo escribe en una tablilla, y su boca se abre (1:61-64).
 
 ## Ver también
 

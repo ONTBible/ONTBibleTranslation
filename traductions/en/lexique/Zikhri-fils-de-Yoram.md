@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי) comes from *zākhař*, to remember.
 
 ## The guardian's father
 
-Zikhřī descends from Moshèh through ʾĔlīʿèzèř. He is the son of [[Yoram-fils-de-Yeshaʿyahu|Yořām]] (*1 Chronicles* 26:25). The Bible tells nothing about him, but we know the work of his son [[Shelomot-fils-de-Zikhri|Shəlomōth]]. With his brothers, he guards everything that Dāwid and his commanders offered to **YHWH** after their wars (*1 Chronicles* 26:26). These brothers are perhaps other sons of Zikhřī. The word can also mean relatives.
+Zikhřī descends from [[Mosheh|Moshèh]] through [[ʾEliʿezer-fils-de-Mosheh|ʾĔlīʿèzèř]]. He is the son of [[Yoram-fils-de-Yeshaʿyahu|Yořām]] (*1 Chronicles* 26:25). The Bible tells nothing about him, but we know the work of his son [[Shelomot-fils-de-Zikhri|Shəlomōth]]. With his brothers, he guards everything that [[Dawid|Dāwid]] and his commanders offered to **YHWH** after their wars (*1 Chronicles* 26:26). These brothers are perhaps other sons of Zikhřī. The word can also mean relatives.
 
 ## See also
 

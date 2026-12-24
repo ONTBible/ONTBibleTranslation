@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾAddāř* / אַדָּר). The name may mean “noble”.
 
 ## ʾAddāř or ʾAřd?
 
-ʾAddāř is the first son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the eldest of Binyāmin (*1 Chronicles* 8:3). In the book of *Numbers*, the list of the sons of Bèlaʿ begins with [[ʾArd-fils-de-Belaʿ|ʾAřd]] (*Numbers* 26:40). In Hebrew, the two names have the same letters; the last two have changed places. It may be a single man.
+ʾAddāř is the first son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], the eldest of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Chronicles* 8:3). In the book of *Numbers*, the list of the sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] begins with [[ʾArd-fils-de-Belaʿ|ʾAřd]] (*Numbers* 26:40). In Hebrew, the two names have the same letters; the last two have changed places. It may be a single man.
 
-ʾAddāř is also the name of a place on the southern border, in Yəhūdāh (*Joshua* 15:3).
+ʾAddāř is also the name of a place on the southern border, in [[Yehudah|Yəhūdāh]] (*Joshua* 15:3).
 
 ## See also
 

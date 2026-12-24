@@ -6,13 +6,13 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Esli* / Ἐσλί). No se sabe qué significa este nombre. Es probablemente un nombre hebreo que el griego deformó.
 
 ## Una sola palabrita para decir «hijo de»
 
-En la lista de *Lucas*, la palabra «hijo» solo está escrita una vez, al comienzo del todo. Después, cada nombre va precedido solamente de una palabrita griega, *tou*, «de»: de Naḥūm, de Esli, de Nangai (*Lucas* 3:25).
+En la lista de *Lucas*, la palabra «hijo» solo está escrita una vez, al comienzo del todo. Después, cada nombre va precedido solamente de una palabrita griega, *tou*, «de»: de [[Naḥum-fils-d-Esli|Naḥūm]], de Esli, de [[Nangai]] (*Lucas* 3:25).
 
 Es todo lo que se tiene sobre Esli. Es el hijo de [[Nangai]] y el padre de [[Naḥum-fils-d-Esli|Naḥūm]]. Ningún otro hombre de la Biblia se llama así.
 

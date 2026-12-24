@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. Yāhū es una forma corta de **YHWH**.
 
 ## De la familia de los cantores
 
-Zəkhařyāhū desciende de ʾĀsāf, un gran cantor del tiempo de Dāwid. Con [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], viene a limpiar el Templo que habían dejado cerrado (*2 Crónicas* 29:13). Más de un siglo antes, otro [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] de la misma familia había tenido un hijo, Yaḥăzīʾél, que habló delante de todo el ejército de Yəhūdāh (*2 Crónicas* 20:14). El nombre se transmitía, pues, entre los hijos de ʾĀsāf.
+Zəkhařyāhū desciende de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], un gran cantor del tiempo de [[Dawid|Dāwid]]. Con [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], viene a limpiar el Templo que habían dejado cerrado (*2 Crónicas* 29:13). Más de un siglo antes, otro [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] de la misma familia había tenido un hijo, [[Yaḥaziʾel|Yaḥăzīʾél]], que habló delante de todo el ejército de [[Yehudah|Yəhūdāh]] (*2 Crónicas* 20:14). El nombre se transmitía, pues, entre los hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
 ## El mismo nombre
 

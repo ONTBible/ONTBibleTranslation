@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) means “Yāhū has taken into account”. *Yāhū* is a short form of **YHWH**.
 
 ## Six are announced, five are read
 
-The list of the sons of [[Yedutun|Yədūthūn]] ends with “*six*”. But the Hebrew gives only five names, and Ḥăshavyāhū is the fourth (*1 Chronicles* 25:3). Someone is missing. Further on, at the tenth turn, a certain Shimʿī appears whom the chapter had not yet named (*1 Chronicles* 25:17). Perhaps he is the sixth son. As for Ḥăshavyāhū, he receives the twelfth turn, exactly halfway through the twenty-four (*1 Chronicles* 25:19).
+The list of the sons of [[Yedutun|Yədūthūn]] ends with “*six*”. But the Hebrew gives only five names, and Ḥăshavyāhū is the fourth (*1 Chronicles* 25:3). Someone is missing. Further on, at the tenth turn, a certain [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] appears whom the chapter had not yet named (*1 Chronicles* 25:17). Perhaps he is the sixth son. As for Ḥăshavyāhū, he receives the twelfth turn, exactly halfway through the twenty-four (*1 Chronicles* 25:19).
 
 ## See also
 

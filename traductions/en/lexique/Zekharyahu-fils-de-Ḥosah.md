@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. *Yāhū* is a short form of **YHWH**.
 
 ## Two gatekeepers with the same name
 
-The same chapter names two Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|The first]] is the eldest son of Məshèlèmyāhū. The lot gives him the north gate (*1 Chronicles* 26:14). This one is the fourth and last son of [[Ḥosah|Ḥosāh]], whose house guards the west (*1 Chronicles* 26:11). So the two men served in the same period, each at his own gate. The father's name keeps us from confusing them.
+The same chapter names two Zəkhařyāhū. [[Zekharyahu-fils-de-Meshelemyahu|The first]] is the eldest son of [[Meshelemyahu|Məshèlèmyāhū]]. The lot gives him the north gate (*1 Chronicles* 26:14). This one is the fourth and last son of [[Ḥosah|Ḥosāh]], whose house guards the west (*1 Chronicles* 26:11). So the two men served in the same period, each at his own gate. The father's name keeps us from confusing them.
 
 ## See also
 

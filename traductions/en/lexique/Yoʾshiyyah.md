@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Yoʾshiyyāh* / יֹאשִׁיָּה). The name means “YHWH supports”. *Yāh* is a short form of **YHWH**.
+(*Yoʾshiyyāh* / יֹאשִׁיָּה). The name means “Yāh supports”. *Yāh* is a short form of **YHWH**.
 
 ## The house where people meet
 
-Exiles come home from Bāvèl with silver and gold. Zəkhařyāh is to go and find them, and the verse gives the exact address: “*the house of Yoʾshiyyāh, son of Tsəfanyāh*” (*Zechariah* 6:10). That is where everything happens.
+Exiles come home from [[Bavel|Bāvèl]] with silver and gold. [[Zekharyah-le-naviʾ|Zəkhařyāh]] is to go and find them, and the verse gives the exact address: “*the house of Yoʾshiyyāh, son of [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]*” (*Zechariah* 6:10). That is where everything happens.
 
 At the end, those whose memory the temple will keep are named. Yoʾshiyyāh is not among them. We find instead a “*Ḥén, son of [[Tsefanyah-pere-de-Yoʾshiyyah|Tsəfanyāh]]*” (*Zechariah* 6:14). *Ḥén* means favor. Is it a second name of Yoʾshiyyāh, a brother, or a way of speaking of his kind welcome? The text leaves the choice.
 

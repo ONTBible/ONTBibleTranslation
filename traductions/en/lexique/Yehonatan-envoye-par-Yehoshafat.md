@@ -9,19 +9,19 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) means “**YHWH** has given”.
 
 ## The book in the baggage
 
-Yəhōnāthān is a man of [[Lewi-fils-de-Yaʿaqov|Léwī]]. He sets out with eight others of his tribe, on the order of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chronicles* 17:8). The next verse describes their work: “*they taught in Yəhūdāh, and they had with them the book of the tōřāh of **YHWH***” (*2 Chronicles* 17:9). The *tōřāh* is the teaching given by God. At that time, a book is a scroll written by hand. Few people own one.
+Yəhōnāthān is a man of [[Lewi|Léwī]]. He sets out with eight others of his tribe, on the order of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Chronicles* 17:8). The next verse describes their work: “*they taught in [[Yehudah|Yəhūdāh]], and they had with them the book of the tōřāh of **YHWH***” (*2 Chronicles* 17:9). The *tōřāh* is the teaching given by God. At that time, a book is a scroll written by hand. Few people own one.
 
 ## The same name
 
 Six other people bear it.
 
-- [[Yonatan|Yōnāthān, son of ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, son of ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of Shəmaʿyāh]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, son of Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, son of Shāʾūl]]

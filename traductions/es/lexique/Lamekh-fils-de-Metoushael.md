@@ -6,7 +6,7 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 El nombre se escribe (*Lèmèkh* / לֶמֶךְ), y su etimología se escapa — eso ya es un hecho. Las raíces propuestas — algo así como *el vigoroso* — siguen siendo conjeturas, los diccionarios lo dicen, y el texto no lo explica. En un capítulo donde casi todos los **shém** se abren — la adquisición, el vaho, la inauguración, el adorno, la sombra —, ==ese queda cerrado==. No se sabe qué significa. Leeremos, pues, al hombre por sus actos.
 
@@ -53,7 +53,7 @@ Otra persona lo lleva.
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí once veces, para los dos hombres juntos.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada לֶמֶךְ. Dicen que el sentido del nombre es solo conjetura.
-- [*International Standard Bible Encyclopedia*, artículo «Lamech»](https://www.internationalstandardbible.com/L/lamech.html), 1915. Propone «un joven fuerte», con un signo de interrogación, y señala que es el primer hombre con dos mujeres del que se tiene relato.
+- [*International Standard Bible Encyclopedia*, artículo «Lamech»](https://www.internationalstandardbible.com/L/lamech.html), 1939. Propone «un joven fuerte», con un signo de interrogación, y señala que es el primer hombre con dos mujeres del que tenemos el relato.
 - [*Bereshit Rabbah*, 23, 3](https://www.sefaria.org/Bereshit_Rabbah.23.3), la gran recopilación de los antiguos maestros sobre el Génesis: Naʿămāh, mujer de Noaḥ según uno, otra Naʿămāh según sus colegas.
 
 ## Source

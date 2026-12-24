@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן) significa «benévolo». Viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## Dos Ḥānān entre los jefes del pueblo
 
-En tiempos de Nəḥèmyāh, el pueblo pone por escrito un compromiso firme: vivir según la *tōřāh* de Dios. Los responsables ponen en él su sello. Se nombra a cuarenta y cuatro jefes del pueblo, y Ḥānān es el cuadragésimo. Está entre [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]] y [[ʿAnan-chef-du-peuple|ʿĀnān]], cuyo nombre suena casi como el suyo (*Nehemías* 10:27 (10:26)). [[Ḥanan-chef-nomme-apres-Pelatyah|Otro Ḥānān]] ya ha firmado, doce nombres más arriba.
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el pueblo pone por escrito un compromiso firme: vivir según la *tōřāh* de Dios. Los responsables ponen en él su sello. Se nombra a cuarenta y cuatro jefes del pueblo, y Ḥānān es el cuadragésimo. Está entre [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]] y [[ʿAnan-chef-du-peuple|ʿĀnān]], cuyo nombre suena casi como el suyo (*Nehemías* 10:27 (10:26)). [[Ḥanan-chef-nomme-apres-Pelatyah|Otro Ḥānān]] ya ha firmado, doce nombres más arriba.
 
 ## El mismo nombre
 

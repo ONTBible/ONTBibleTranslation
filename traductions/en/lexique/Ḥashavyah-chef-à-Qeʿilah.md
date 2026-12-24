@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) means “Yāh has taken into account”, as one takes someone into account. Yāh is a short form of **YHWH**.
 
 ## In the name of his district
 
-Ḥăshavyāh is the **sař**, the leader, of half the district of Qəʿīlāh. He repairs the wall “*for his district*” (*Nehemiah* 3:17). Qəʿīlāh is not very near: it is a town in the low country of Yəhūdāh. Centuries earlier, Dāwid had delivered it from raiders who were stealing the grain on the threshing floors (*1 Samuel* 23:1-5). The other half of the district also has its leader on the work site, [[Bawway]]. He works right after him.
+Ḥăshavyāh is the **sař**, the leader, of half the district of [[Qeʿilah|Qəʿīlāh]]. He repairs the wall “*for his district*” (*Nehemiah* 3:17). [[Qeʿilah|Qəʿīlāh]] is not very near: it is a town in the low country of [[Yehudah|Yəhūdāh]]. Centuries earlier, [[Dawid|Dāwid]] had delivered it from raiders who were stealing the grain on the threshing floors (*1 Samuel* 23:1-5). The other half of the district also has its leader on the work site, [[Bawway]]. He works right after him.
 
 ## The same name
 

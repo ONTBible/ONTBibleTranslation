@@ -4,15 +4,15 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי) may come from the verb *bānāh*, to build.
 
 ## Twice Bānī
 
-The people fast and confess their faults. Eight Ləwiyyim go up on the steps and cry out to **YHWH**. Bānī is written there twice: [[Bani-qui-explique-la-torah|the first]] in second place, this one in seventh, before [[Kenani|Kənānī]] (*Nehemiah* 9:4).
+The people fast and confess their faults. Eight [[Lewi|Ləwiyyim]] go up on the steps and cry out to **YHWH**. Bānī is written there twice: [[Bani-qui-explique-la-torah|the first]] in second place, this one in seventh, before [[Kenani|Kənānī]] (*Nehemiah* 9:4).
 
-A Bānī also puts his seal on the people's pledge, at the end of the list of the Ləwiyyim, before [[Beninu|Bənīnū]] (*Nehemiah* 10:14 (10:13)). It may be this second Bānī. The text gives no father, so we cannot be sure.
+A Bānī also puts his seal on the people's pledge, at the end of the list of the [[Lewi|Ləwiyyim]], before [[Beninu|Bənīnū]] (*Nehemiah* 10:14 (10:13)). It may be this second Bānī. The text gives no father, so we cannot be sure.
 
 ## The same name
 

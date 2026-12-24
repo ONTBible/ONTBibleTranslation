@@ -4,7 +4,7 @@
 
 *PE-leg* — el acento va en *PE*.
 
-## El shém
+## El **Shém**
 
 (*Pèlèg* / פֶּלֶג). El texto explica este nombre al momento: «*porque en sus días la tierra fue repartida*» (*Génesis* 10:25). En hebreo se oye el juego: *Pèlèg*, y *nifləgāh*, «fue repartida».
 

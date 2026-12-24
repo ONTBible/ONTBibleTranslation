@@ -8,15 +8,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bəʾéřī* / בְּאֵרִי). The name means “my well”.
 
 ## Father-in-law of ʿÉsāw
 
-Bəʾéřī is a Ḥittī, a man of the people of [[Ḥitti|Ḥéth]], in Kənaʿan. His daughter [[Yehudit|Yəhūdīth]] marries [[ʾEdom|ʿÉsāw]], who is forty years old (*Genesis* 26:34).
+Bəʾéřī is a [[Ḥitti|Ḥittī]], a man of the people of [[Ḥitti|Ḥéth]], in [[Kenaʿan|Kənaʿan]]. His daughter [[Yehudit|Yəhūdīth]] marries [[ʿEsaw|ʿÉsāw]], who is forty years old (*Genesis* 26:34).
 
-A coincidence in the story: the verse just before tells of a well. The servants of Yitsḥāq have just found water, and since then the nearby town has been called Bəʾéř Shèvaʿ (*Genesis* 26:33). The father of the **nāvīʾ** Hōshéaʿ bears the same name as this Ḥittī (*Hosea* 1:1).
+A coincidence in the story: the verse just before tells of a well. The servants of [[Yitsḥaq|Yitsḥāq]] have just found water, and since then the nearby town has been called [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] (*Genesis* 26:33). The father of the **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]] bears the same name as this [[Ḥitti|Ḥittī]] (*Hosea* 1:1).
 
 ## See also
 

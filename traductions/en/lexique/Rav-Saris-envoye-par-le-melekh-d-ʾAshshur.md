@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Řav-Sāřīs* / רַב־סָרִיס). It is a title rather than a name. *Řav* means “chief”, and a *sāřīs* is a man in the service of the palace, often a eunuch.
 
 ## The second of the three
 
-[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** of ʾAshshūř, is besieging Lākhīsh. From there, he sends three men to Yəřūshālayim with a large army: Tařtān, Řav-Sāřīs and Řavshāqéh (*2 Kings* 18:17).
+[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** of [[ʾAssur|ʾAshshūř]], is besieging [[Lakhish|Lākhīsh]]. From there, he sends three men to [[Yerushalayim|Yəřūshālayim]] with a large army: [[Tartan|Tařtān]], Řav-Sāřīs and [[Ravshaqeh|Řavshāqéh]] (*2 Kings* 18:17).
 
-They stop near the channel of the upper pool, on the road to the field where cloth is trodden. Only [[Ravshaqeh|Řavshāqéh]] speaks. We do not hear Řav-Sāřīs. *Isaiah* 36:2, which tells of the same day, even mentions Řavshāqéh alone.
+They stop near the channel of the upper pool, on the road to the field where cloth is trodden. Only [[Ravshaqeh|Řavshāqéh]] speaks. We do not hear Řav-Sāřīs. *Isaiah* 36:2, which tells of the same day, even mentions [[Ravshaqeh|Řavshāqéh]] alone.
 
 ## How we know this
 

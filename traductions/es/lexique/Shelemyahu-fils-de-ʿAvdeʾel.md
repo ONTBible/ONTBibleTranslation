@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) reúne *Yāhū*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. Su sentido exacto sigue siendo incierto.
 
 ## El tercer hombre
 
-Tres hombres parten por orden del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: el hijo del **mèlèkh**, el hijo de ʿAzřīʾél, y Shèlèmyāhū, hijo de [[ʿAvdeʾel|ʿAvdəʾél]]. Deben traer al escriba Bāřūkh y al **nāvīʾ** Yiřməyāhū (*Jeremías* 36:26).
+Tres hombres parten por orden del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]: el hijo del **mèlèkh**, el hijo de [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]], y Shèlèmyāhū, hijo de [[ʿAvdeʾel|ʿAvdəʾél]]. Deben traer al escriba [[Barukh|Bāřūkh]] y al **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:26).
 
-Vuelven sin nadie. Escondido, Yiřməyāhū dicta de nuevo todo el rollo, y Bāřūkh lo escribe por segunda vez (*Jeremías* 36:32).
+Vuelven sin nadie. Escondido, [[Yirmeyahu|Yiřməyāhū]] dicta de nuevo todo el rollo, y [[Barukh|Bāřūkh]] lo escribe por segunda vez (*Jeremías* 36:32).
 
 ## Ver también
 

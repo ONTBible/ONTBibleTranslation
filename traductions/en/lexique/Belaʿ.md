@@ -6,11 +6,11 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Bèlaʿ* / בֶּלַע), and the text adds at once: “*that is [[Tsoʿař]]*”. It is the old name of the city.
 
-The same letters make the verb *bālaʿ*, ==to swallow, to engulf==. *Bereshit Rabbah* makes a story out of it: the city had this name because its inhabitants had been swallowed up. The text, for its part, tells nothing of the kind. Besides, men also bear this name, like a king of ʾĔdōm (*Genesis* 36:32).
+The same letters make the verb *bālaʿ*, ==to swallow, to engulf==. *Bereshit Rabbah* makes a story out of it: the city had this name because its inhabitants had been swallowed up. The text, for its part, tells nothing of the kind. Besides, men also bear this name, like a king of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:32).
 
 ## The city with no named king
 

@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) means “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**.
 
 ## A hundred and ten men of ʿAzgād
 
-Yōḥānān's father is called “[[Qatan|the small one]]”. He himself leads a hundred and ten men of the family of [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]] on the road from Bāvèl to Yəřūshālayim (*Ezra* 8:12).
+Yōḥānān's father is called “[[Qatan|the small one]]”. He himself leads a hundred and ten men of the family of [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]] on the road from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]] (*Ezra* 8:12).
 
-The journey lasts four months, without an escort, with silver and gold in the baggage. ʿÈzřāʾ, who leads them all, says that there were enemies and ambushes on the way (*Ezra* 8:31).
+The journey lasts four months, without an escort, with silver and gold in the baggage. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], who leads them all, says that there were enemies and ambushes on the way (*Ezra* 8:31).
 
 ## See also
 
@@ -23,13 +23,14 @@ House: [[Qatan|Qātān]], the father.
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlyōʿénay]]

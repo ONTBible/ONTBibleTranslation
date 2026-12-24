@@ -9,15 +9,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yəʾothřay* / יְאָתְרַי). We do not know what this name means. It appears only once in the Bible.
 
 ## The last name of a branch
 
-A list follows the family of Géřəshōn, son of Léwī, over eight generations. It stops at Yəʾothřay, son of [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Chronicles* 6:6 (6:21)).
+A list follows the family of [[Gereshon|Géřəshōn]], son of [[Lewi-fils-de-Yaʿaqov|Léwī]], over eight generations. It stops at Yəʾothřay, son of [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Chronicles* 6:6 (6:21)).
 
-The list of the ancestors of the singer ʾĀsāf goes through the same people. But at this place, the son of Zèřaḥ is called ʾÈthnī (*1 Chronicles* 6:26 (6:41)). In Hebrew, the two names have letters in common. It is often thought that this is one and the same man, though it cannot be proved.
+The list of the ancestors of the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] goes through the same people. But at this place, the son of [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] is called ʾÈthnī (*1 Chronicles* 6:26 (6:41)). In Hebrew, the two names have letters in common. It is often thought that this is one and the same man, though it cannot be proved.
 
 ## See also
 

@@ -9,33 +9,35 @@
 
 ## What the word says
 
-*Zākhāř* (זָכָר) is ==the male==. The word applies to animals as well as to people. It appears 82 times, and almost always where there is a need to be precise: at a birth, in a census, before the altar.
+A calf is born, and someone looks. A baby is born, and someone looks. The answer is one word: *zākhāř* (זָכָר), ==male==.
 
-- At the birth of a boy, seven days of impurity are counted for the mother (Leviticus 12:2).
+English has the same kind of word. “Male” is what the vet writes on the chart and what you read on a form. It goes for animals and for people, and it says one thing only. *Zākhāř* appears 82 times, and almost always where there is a need to be precise: at a birth, in a census, before the altar.
+
+- When a boy is born, the mother has seven days of impurity, which is a state and not a fault (Leviticus 12:2).
 - In the desert, they count “*every* zākhāř, *head by head*” (Numbers 1:2).
 - For an **ʿolāh** from the herd, there must be “*a* zākhāř *without defect*” (Leviticus 1:3).
 
-It is not the word for the husband or the companion. For that, Hebrew has **ʾīsh**.
+You would not call your husband “my male”. Hebrew does not either: for the husband, the companion, the man you know, it has **ʾīsh**.
 
 ## With the female
 
 *Zākhāř* often goes with *nəqévāh*, the female. This is how the animals go two by two into the *tévāh* (Genesis 7:9).
 
-And it is with these two words that the first account speaks of human beings: “**ʾĔlohīm** *created the **ʾādām** in his* tsèlèm; *in the* tsèlèm *of **ʾĔlohīm** he created him;* zākhāř *and* nəqévāh *he created them*” (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם), Genesis 1:27.
+And these are the two words that the first account uses for human beings: “**ʾĔlohīm** *created the **ʾādām** in his* tsèlèm; *in the* tsèlèm *of **ʾĔlohīm** he created him;* zākhāř *and* nəqévāh *he created them*” (*zākhāř ū-nəqévāh bāřāʾ ʾothām* / זָכָר וּנְקֵבָה בָּרָא אֹתָם), Genesis 1:27.
 
-The verse moves from “he created him” to “he created them”. ==The *tsèlèm* is given to the **ʾādām**, and the **ʾādām** is both.== Genesis 5:2 says it again, he created them *zākhāř* and *nəqévāh*, and he gave them a single name, **ʾādām**.
+You may have heard this verse quoted many times, so listen to the small words. It moves from “he created him” to “he created them”. ==The *tsèlèm* is given to the **ʾādām**, and the **ʾādām** is both.== Genesis 5:2 says it again: he created them *zākhāř* and *nəqévāh*, and he gave them a single name, **ʾādām**.
 
-Yet the border between the words is not watertight. In the story of the **mabbūl**, the text once says of animals “*an* **ʾīsh** *and his* **ʾishshāh**” (Genesis 7:2), and just after, of birds, *zākhāř* and *nəqévāh* (Genesis 7:3).
+Still, the border between the words is not watertight. In the story of the **mabbūl**, the text says twice of animals “*an* **ʾīsh** *and his* **ʾishshāh**” (Genesis 7:2), and just after, of birds, *zākhāř* and *nəqévāh* (Genesis 7:3).
 
 ## “Does a male give birth?”
 
-Yiřməyāhū makes an absurd question of it, to express the panic of a terrible day: “*Ask then, and see: does a* zākhāř *give birth?*” (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jeremiah 30:6. And yet he sees all the men with their hands on their hips, pale as at the moment of childbirth.
+[[Yirmeyahu|Yiřməyāhū]] wants to describe the panic of a terrible day. He asks an absurd question: “*Ask, then, and see: does a* zākhāř *give birth?*” (*ʾim yoléd zākhāř* / אִם יֹלֵד זָכָר), Jeremiah 30:6. No, of course not. And yet all the men he sees are holding their loins with both hands, pale as a woman in labor.
 
 ## A family likeness with memory
 
-“To remember” is *zākhař* (זָכַר), with the same letters. So people have imagined that the male was the one whose name is kept. ==No one knows whether this is true.==
+“To remember” is *zākhař* (זָכַר), with the same letters. So some have imagined that the male was the one whose name is remembered. ==No one knows whether this is true.==
 
-Other explanations exist: the word may come from a root that means “to be pointed”, and the Arabic *dhakar* in fact also names the male organ. What is certain is that the word is very old, for its neighbors all have it: *zikaru* in Akkadian, *dikhrā* in Aramaic, *dhakar* in Arabic.
+There are other explanations. The word may come from a root that means “to be pointed”, and the Arabic *dhakar* also names the male organ. One thing is certain: the word is very old, for its neighbors all have it. Akkadian says *zikaru*, Aramaic *dikhrā*, Arabic *dhakar*.
 
 ## How we know this
 

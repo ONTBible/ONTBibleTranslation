@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥūřī* / חוּרִי). We do not know what this name means. No one else bears it in the Bible.
 
 ## Grandfather of seven boys
 
-Ḥūřī is of the tribe of Gād. His son is [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], and he in turn has seven sons (*1 Chronicles* 5:13-14).
+Ḥūřī is of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]]. His son is [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], and he in turn has seven sons (*1 Chronicles* 5:13-14).
 
-The family lives in Gilʿād and in Bāshān, to the east of the Yařdén, in villages surrounded by pastures (*1 Chronicles* 5:16). The text does not say whether Ḥūřī knew his grandsons.
+The family lives in [[Gilʿad|Gilʿād]] and in [[Bashan|Bāshān]], to the east of the [[Yarden|Yařdén]], in villages surrounded by pastures (*1 Chronicles* 5:16). The text does not say whether Ḥūřī knew his grandsons.
 
 ## See also
 

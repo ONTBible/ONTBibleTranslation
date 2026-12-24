@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
 
 ## A name borne by sixteen men
 
-Men named Shimʿī are found in every period of the Bible. [[Shimʿi-fils-de-Geraʾ|One of them]] comes out to insult Dāwid when he is fleeing Yəřūshālayim (*2 Samuel* 16:5). The Shimʿī of this entry came long after, in the time of ʿÈzřāʾ. He is of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], fifteenth out of twenty-seven. He is listed because his wife was from another people (*Ezra* 10:38).
+Men named Shimʿī are found in every period of the Bible. [[Shimʿi-fils-de-Geraʾ|One of them]] comes out to insult [[Dawid|Dāwid]] when he is fleeing [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 16:5). The Shimʿī of this entry came long after, in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. He is of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], fifteenth out of twenty-seven. He is listed because his wife was from another people (*Ezra* 10:38).
 
 ## The same name
 

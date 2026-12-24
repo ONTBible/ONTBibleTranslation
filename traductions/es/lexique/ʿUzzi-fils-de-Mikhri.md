@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzī* / עֻזִּי). El nombre viene de *ʿoz*, «la fuerza».
 
 ## Entre un abuelo y un nieto
 
-A ʿUzzī se lo nombra en medio de tres hombres: [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], su hijo, viene antes, y [[Mikhri|Mikhřī]], su padre, viene después (*1 Crónicas* 9:8). Es el orden de esas listas, que parten del vivo y remontan. ʾÉlāh vive en Yəřūshālayim. A ʿUzzī, en cambio, no se lo cuenta entre los habitantes.
+A ʿUzzī se lo nombra en medio de tres hombres: [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], su hijo, viene antes, y [[Mikhri|Mikhřī]], su padre, viene después (*1 Crónicas* 9:8). Es el orden de esas listas, que parten del vivo y remontan. [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]] vive en [[Yerushalayim|Yəřūshālayim]]. A ʿUzzī, en cambio, no se lo cuenta entre los habitantes.
 
 En la misma tribu, mucho antes, [[ʿUzzi-fils-de-Belaʿ|un hijo de Bèlaʿ]] se llamaba ya ʿUzzī (*1 Crónicas* 7:7).
 

@@ -10,15 +10,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído». *Yāhū* es una forma corta de **YHWH**.
 
 ## El padre de un hombre asesinado
 
-Shəmaʿyāhū es el padre de [[ʾUriyyahu|ʾŪřiyyāhū]], que hablaba en nombre de **YHWH** contra Yəřūshālayim. El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] lo hizo morir por la espada.
+Shəmaʿyāhū es el padre de [[ʾUriyyahu|ʾŪřiyyāhū]], que hablaba en nombre de **YHWH** contra [[Yerushalayim|Yəřūshālayim]]. El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] lo hizo morir por la espada.
 
-La familia venía de Qiřyath Yəʿāřīm, «la ciudad de los bosques» (*Jeremías* 26:20). Es allí donde el arca de **YHWH** había permanecido mucho tiempo, antes de que Dāwid la hiciera subir a Yəřūshālayim. El texto no dice nada más sobre el padre.
+La familia venía de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]], «la ciudad de los bosques» (*Jeremías* 26:20). Es allí donde el arca de **YHWH** había permanecido mucho tiempo, antes de que [[Dawid|Dāwid]] la hiciera subir a [[Yerushalayim|Yəřūshālayim]]. El texto no dice nada más sobre el padre.
 
 ## Ver también
 

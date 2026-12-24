@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). We do not know what this name means.
 
 ## Mother of villages
 
-Maʿăkhāh is joined to [[Kalev-fils-de-Ḥetsron|Kālév]] with a lower rank than a wife. She gives him [[Shever|Shèvèř]] and [[Tirḥanah|Tiřḥănāh]]. Then the text adds: “*she also gave birth to [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], father of Madmannāh*”, and to [[Shewaʾ|Shəwāʾ]], father of two other places (*1 Chronicles* 2:48-49).
+Maʿăkhāh is joined to [[Kalev-fils-de-Ḥetsron|Kālév]] with a lower rank than a wife. She gives him [[Shever|Shèvèř]] and [[Tirḥanah|Tiřḥănāh]]. Then the text adds: “*she also gave birth to [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], father of [[Madmannah|Madmannāh]]*”, and to [[Shewaʾ|Shəwāʾ]], father of two other places (*1 Chronicles* 2:48-49).
 
-Madmannāh is a town in the south of Yəhūdāh. So several villages of this region said that they came from her sons. Other women bear this name, among them the mother of ʾAvshālōm.
+[[Madmannah|Madmannāh]] is a town in the south of [[Yehudah|Yəhūdāh]]. So several villages of this region said they came from the sons of Maʿăkhāh. Other women bear this name, among them the mother of [[ʾAvshalom|ʾAvshālōm]].
 
 ## See also
 

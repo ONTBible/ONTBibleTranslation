@@ -8,13 +8,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mallūkh* / מַלּוּךְ) comes from *mālakh*, the verb “to reign” in Hebrew.
 
 ## Next to Ḥāřim, twice
 
-Mallūkh is the seventh of the eight men of Ḥāřim married to foreign women, after [[Binyamin-de-la-famille-de-Ḥarim|Binyāmin]] (*Ezra* 10:32). Later, the people pledge in writing not to make such marriages anymore (*Nehemiah* 10:31 (10:30)). Among the leaders who sign, we read side by side [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] and Ḥāřim (*Nehemiah* 10:28 (10:27)). Is the first one the man of this entry? The text gives no way of knowing.
+Mallūkh is the seventh of the eight men of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] married to foreign women, after [[Binyamin-de-la-famille-de-Ḥarim|Binyāmin]] (*Ezra* 10:32). Later, the people pledge in writing not to make such marriages anymore (*Nehemiah* 10:31 (10:30)). Among the leaders who sign, we read side by side [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] and [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]] (*Nehemiah* 10:28 (10:27)). Is the first one the man of this entry? The text gives no way of knowing.
 
 ## The same name
 

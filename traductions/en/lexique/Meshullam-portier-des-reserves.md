@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means. About twenty men bear it in the Bible.
 
 ## Guarding what has been set aside
 
-Near the gates, there are rooms where supplies are stored. Someone is needed to watch over them. Məshullām is one of the six gatekeepers who stand guard “*over the storerooms of the gates*” (*Nehemiah* 12:25). He is named between [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] and [[Talmon|Talmōn]]. In another list of gatekeepers, with Talmōn and [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], we find a certain Shallūm (*1 Chronicles* 9:17). The two names are alike, and he may be the same man.
+Near the gates, there are rooms where supplies are stored. Someone is needed to watch over them. Məshullām is one of the six gatekeepers who stand guard “*over the storerooms of the gates*” (*Nehemiah* 12:25). He is named between [[ʿOvadyah-fils-de-Shemaʿyah|ʿOvadyāh]] and [[Talmon|Talmōn]]. In another list of gatekeepers, with [[Talmon|Talmōn]] and [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]], we find a certain [[Shallum-fils-de-Qoreʾ|Shallūm]] (*1 Chronicles* 9:17). The two names are alike, and he may be the same man.
 
 ## The same name
 

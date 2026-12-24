@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
 
-## El shém
+## El **Shém**
 
 (*Ḥănōkh* / חֲנוֹךְ). El nombre hace pensar en el verbo *ḥānakh*, inaugurar una casa, ponerla en servicio. Otros tres hombres lo llevan en el *Génesis*, entre ellos el que caminaba con **ʾĔlohīm** (*Génesis* 5:24).
 
 ## El primero del primogénito
 
-[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] es el hijo primogénito de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], y Ḥănōkh es el primero de sus cuatro hijos. Baja a Mitsřayim con toda la familia, en tiempos del hambre (*Génesis* 46:9).
+[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] es el hijo primogénito de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], y Ḥănōkh es el primero de sus cuatro hijos. Baja a [[Mitsrayim|Mitsřayim]] con toda la familia, en tiempos del hambre (*Génesis* 46:9).
 
 El relato no dice nada de lo que hizo. Pero su nombre se queda: en el desierto, cuando se cuenta al pueblo, una familia entera se llama por él, la de los Ḥănokhī (*Números* 26:5).
 

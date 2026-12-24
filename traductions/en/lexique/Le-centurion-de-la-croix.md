@@ -8,9 +8,9 @@ The Greek can mean “the son” or “a son”. In *Luke* 23:47, he says someth
 
 ## Pilatos questions him
 
-In the evening, [[Yosef-de-Harimataia|Yōséf]], a man from Harimathaia, comes to ask for the body. [[Pilatos]], the governor, is surprised that Yéshūaʿ is already dead. On a cross, a person could take days to die. So he has the centurion called and asks him whether it is true, and since when (*Mark* 15:44).
+In the evening, [[Yosef-de-Harimataia|Yōséf]], a man from [[Harimathaia]], comes to ask for the body. [[Pilatos]], the governor, is surprised that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is already dead. On a cross, a person could take days to die. So he has the centurion called and asks him whether it is true, and since when (*Mark* 15:44).
 
-The centurion confirms it. Only then does Pilatos give the body to Yōséf (*Mark* 15:45). ==The death of Yéshūaʿ was established by the officer who was standing guard.==
+The centurion confirms it. Only then does [[Pilatos]] give the body to [[Yosef-de-Harimataia|Yōséf]] (*Mark* 15:45). ==The death of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] was established by the officer who was standing guard.==
 
 ## How we know this
 

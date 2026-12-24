@@ -9,23 +9,23 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallūm* / שַׁלּוּם). The name may mean “repayment”, what is given back to someone for what he has done.
 
 ## The father of the man who finds the book
 
-Shallūm is of the family of the **kohănīm**, in the time of the last kings of Yəhūdāh. His father is [[Tsadoq-pere-de-Shallum|Tsādōq]], his son [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] (*1 Chronicles* 5:38-39 (6:12-13)).
+Shallūm is of the family of the **kohănīm**, in the time of the last kings of [[Yehudah|Yəhūdāh]]. His father is [[Tsadoq-pere-de-Shallum|Tsādōq]], his son [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] (*1 Chronicles* 5:38-39 (6:12-13)).
 
 ==This son is the high **kohén** who finds a forgotten book in the temple==: the *tōřāh* of **YHWH**, his teaching (*2 Chronicles* 34:14). Of Shallūm himself, the text reports no action.
 
 ## Shallūm or Məshullām?
 
-Two other lists name the father of Ḥilqiyyāhū. They call him Məshullām: “*Ḥilqiyyāh, son of Məshullām, son of Tsādōq*” (*1 Chronicles* 9:11; *Nehemiah* 11:11). In Hebrew, the two names have three letters in common, *sh-l-m*. It is probably the same man.
+Two other lists name the father of [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. They call him Məshullām: “[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*, son of Məshullām, son of [[Tsadoq-pere-de-Shallum|Tsādōq]]*” (*1 Chronicles* 9:11; *Nehemiah* 11:11). In Hebrew, the two names have three letters in common, *sh-l-m*. It is probably the same man.
 
 ## All the way to ʿÈzřāʾ
 
-The family lives through the exile. When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrives from Bāvèl, his ancestors are presented. Shallūm is the fourth, going back (*Ezra* 7:2).
+The family lives through the exile. When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] arrives from [[Bavel|Bāvèl]], his ancestors are presented. Shallūm is the fourth, going back (*Ezra* 7:2).
 
 ## See also
 

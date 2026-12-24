@@ -4,15 +4,15 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי) may come from the verb *bānāh*, to build.
 
 ## The fifth leader
 
-After the **kohănīm** and the Ləwiyyim, forty-four leaders of the people seal the pledge. Bānī is the fifth (*Nehemiah* 10:15 (10:14)).
+After the **kohănīm** and the [[Lewi|Ləwiyyim]], forty-four leaders of the people seal the pledge. Bānī is the fifth (*Nehemiah* 10:15 (10:14)).
 
-A [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] family had come back from Bāvèl at the first return: 642 men (*Ezra* 2:10). The four leaders named before him also bear names of families of the return. So it is possible that each one signs for his own. But the text says only “*the leaders of the people*”.
+A [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] family had come back from [[Bavel|Bāvèl]] at the first return: 642 men (*Ezra* 2:10). The four leaders named before him also bear names of families of the return. So it is possible that each one signs for his own. But the text says only “*the leaders of the people*”.
 
 ## The same name
 

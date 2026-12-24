@@ -7,19 +7,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿÉnān* / עֵינָן). The name comes from *ʿayin*, a word that means both “eye” and “spring”.
 
 ## A man's name and a place's name
 
-The same name is found on the map. When **YHWH** draws for Moshèh the borders of the land of Kənaʿan, the northern border stops at Ḥătsař ʿÉnān, “the enclosure of ʿÉnān” (*Numbers* 34:9). From there, the eastern border begins to go down.
+The same name is found on the map. When **YHWH** draws for [[Mosheh|Moshèh]] the borders of the land of [[Kenaʿan|Kənaʿan]], the northern border stops at [[Ḥatsar-ʿEnan|Ḥătsař ʿÉnān]], “the enclosure of ʿÉnān” (*Numbers* 34:9). From there, the eastern border begins to go down.
 
-Nothing links this place to the father of ʾĂḥīřaʿ. The man lives in the desert, and he never saw this border. But the name suits a place where water comes out of the ground.
+Nothing links this place to the father of [[ʾAḥiraʿ|ʾĂḥīřaʿ]]. The man lives in the desert, and he never saw this border. But the name suits a place where water comes out of the ground.
 
 ## The father of the twelfth leader
 
-ʿÉnān is from the tribe of [[Naftali|Naftālī]]. His son [[ʾAḥiraʿ|ʾĂḥīřaʿ]] leads it in the time of Moshèh. The five verses that contain the name of ʿÉnān all speak of this son. Of ʿÉnān himself, we know only his tribe.
+ʿÉnān is from the tribe of [[Naftali|Naftālī]]. His son [[ʾAḥiraʿ|ʾĂḥīřaʿ]] leads it in the time of [[Mosheh|Moshèh]]. The five verses that contain the name of ʿÉnān all speak of this son. Of ʿÉnān himself, we know only his tribe.
 
 ## See also
 

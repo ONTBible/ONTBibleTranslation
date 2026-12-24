@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Tsivyāʾ* / צִבְיָא). El nombre se parece a *tsəviyyāh*, «la gacela».
 
 ## Un nombre de gacela para un hombre
 
-Una mujer de Bəʾéř Shèvaʿ lleva casi el mismo nombre, Tsivyāh. Es la madre del rey Yəhōʾāsh (*2 Reyes* 12:2 (12:1)). Aquí es un hombre. Es el segundo hijo de [[Ḥodesh|Ḥodèsh]], después de [[Yovav-fils-de-Shaḥarayim|Yōvāv]], y nace en el campo de Mōʾāv (*1 Crónicas* 8:9). Con sus hermanos, se lo cuenta entre los jefes de familia de la tribu de Binyāmin. Es todo lo que se sabe de él.
+Una mujer de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] lleva casi el mismo nombre, [[Tsivyah|Tsivyāh]]. Es la madre del rey Yəhōʾāsh (*2 Reyes* 12:2 (12:1)). Aquí es un hombre. Es el segundo hijo de [[Ḥodesh|Ḥodèsh]], después de [[Yovav-fils-de-Shaḥarayim|Yōvāv]], y nace en el campo de [[Moʾav|Mōʾāv]] (*1 Crónicas* 8:9). Con sus hermanos, se lo cuenta entre los jefes de familia de la tribu de [[Binyamin|Binyāmin]]. Es todo lo que se sabe de él.
 
 ## Ver también
 

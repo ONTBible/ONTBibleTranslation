@@ -9,7 +9,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד). The name means “**YHWH** has given”.
 
@@ -17,9 +17,9 @@
 
 Yəhōzāvād is a servant of the **mèlèkh** [[Yoʾash|Yōʾāsh]]. With [[Yozavad-fils-de-Shimʿat|Yōzāvād]], another servant, he strikes him dead (*2 Kings* 12:22 (12:21)).
 
-*2 Chronicles* 24:25-26 gives the reason. The **mèlèkh** had had the son of the **kohén** Yəhōyādāʿ killed, the man who had saved him as a child. Wounded in war, he is lying down. His two servants avenge this blood and kill him on his bed.
+*2 Chronicles* 24:25-26 gives the reason. The **mèlèkh** had had the son of the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] killed, the man who had saved him as a child. Wounded in war, he is lying down. His two servants avenge this blood and kill him on his bed.
 
-The son of the **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], waits until he has power firmly in his hands. Then he puts the murderers to death, but he lets their children live (*2 Kings* 14:5-6). *2 Chronicles* calls Yəhōzāvād “*son of Shimřīth, the Mōʾāvīth*”, a woman from Mōʾāv.
+The son of the **mèlèkh**, [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], waits until he has power firmly in his hands. Then he puts the murderers to death, but he lets their children live (*2 Kings* 14:5-6). *2 Chronicles* calls Yəhōzāvād “*son of [[Shimrit|Shimřīth]], the [[Moʾav|Mōʾāvīth]]*”, a woman from [[Moʾav|Mōʾāv]].
 
 ## See also
 

@@ -9,31 +9,31 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Hōshéaʿ* / הוֹשֵׁעַ) — de *yāshaʿ* (יָשַׁע), la raíz de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: ==liberar==. Se ha leído a menudo en ella un sentido concreto, dar espacio: ==abrir sitio a quien ya no lo tenía==. El origen se discute, pero los salmos hablan así. La angustia, *tsāřāh*, viene allí de la palabra de lo estrecho, y es de ella de la que uno es liberado (*Salmos* 34:7 (34:6)); y aquel a quien **YHWH** salva dice: «*me hizo salir a lo ancho*» (*Salmos* 18:20 (18:19)). El nombre dice ==la apertura==, o ==él ha abierto espacio== — el hebreo deja las dos cosas. Le falta algo: ==no dice quién abre==. Ningún **ʾÉl**, ningún *Yāh* en este nombre.
 
 ## El nombre que se completó
 
-Era primero el nombre del hijo de [[Nūn]] — *Hōshéaʿ bin Nūn*, de la tribu de [[ʾÈfřayim]] (*Números* 13:8). Luego [[Moshèh]] lo llama de otra manera: *Yəhōshuaʿ* (*Números* 13:16). No cambia la raíz. ==Añade el sujeto==: *Yəhō-*, **YHWH**.
+Era primero el nombre del hijo de [[Nūn]] — *Hōshéaʿ bin [[Nun|Nūn]]*, de la tribu de [[ʾÈfřayim]] (*Números* 13:8). Luego [[Moshèh]] lo llama de otra manera: *Yəhōshuaʿ* (*Números* 13:16). No cambia la raíz. ==Añade el sujeto==: *Yəhō-*, **YHWH**.
 
 La apertura recibe un autor. Y el texto, una vez más, lo llamará por el nombre antiguo (*Deuteronomio* 32:44).
 
 ## Los que lo llevaron después de él
 
-==El último rey de [[Yisřāʾél]]== se llama así: Hōshéaʿ hijo de ʾĔlāh, que toma el trono con un asesinato y bajo quien [[Shomron|Shoməřōn]] cae ante [[ʾAssur|ʾAshshūř]] (*2 Reyes* 15:30; 17:1-6). El reino del septentrión termina bajo un rey llamado «apertura». El texto no lo señala.
+==El último rey de [[Yisřāʾél]]== se llama así: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] hijo de ʾĔlāh, que toma el trono con un asesinato y bajo quien [[Shomron|Shoməřōn]] cae ante [[ʾAssur|ʾAshshūř]] (*2 Reyes* 15:30; 17:1-6). El reino del septentrión termina bajo un rey llamado «apertura». El texto no lo señala.
 
-Y ==el **nāvīʾ**==, hijo de Bəʾéřī, que habla a ese mismo reino en sus últimas décadas, en tiempos de Yāřovʿām hijo de Yōʾāsh, rey de [[Yisřāʾél]] (*Oseas* 1:1). Es a él a quien seguimos aquí.
+Y ==el **nāvīʾ**==, hijo de [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], que habla a ese mismo reino en sus últimas décadas, en tiempos de [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], rey de [[Yisřāʾél]] (*Oseas* 1:1). Es a él a quien seguimos aquí.
 
 Otros dos hombres llevan este nombre sin que se cuente nada de ellos: un jefe de [[ʾÈfřayim]] en tiempos de [[Dāwid]] (*1 Crónicas* 27:20), y un firmante del compromiso en tiempos de Nehemías (*Nehemías* 10:24 (10:23)).
 
 ## Una casa que es un oráculo
 
-La primera palabra que recibe no le pide que hable. Le pide ==que tome una **ʾishshāh**== — una mujer de prostituciones, Gomèř hija de Divlāyim (*Oseas* 1:2-3). No es [[Gomèř]] hijo de [[Yafet|Yèfèth]]: otro **shém**, otra persona.
+La primera palabra que recibe no le pide que hable. Le pide ==que tome una **ʾishshāh**== — una mujer de prostituciones, [[Gomer-fille-de-Divlayim|Gomèř]] hija de [[Divlayim]] (*Oseas* 1:2-3). No es [[Gomèř]] hijo de [[Yafet|Yèfèth]]: otro **shém**, otra persona.
 
-Nacen tres hijos, y **YHWH** les pone nombre. *Yizřəʿèʾl* — ==**ʾÉl** siembra==, el nombre de un valle donde corrió la sangre. *Loʾ-Řuḥāmāh* — ==aquella que no conmueve las entrañas==. *Loʾ-ʿAmmī* — ==no mi pueblo== (*Oseas* 1:4-9).
+Nacen tres hijos, y **YHWH** les pone nombre. [[Yizreʿeʾl-fils-de-Hosheaʿ|Yizřəʿèʾl]] — ==**ʾÉl** siembra==, el nombre de un valle donde corrió la sangre. [[Loʾ-Ruḥamah|Loʾ Řuḥāmāh]] — ==aquella que no conmueve las entrañas==. [[Loʾ-ʿAmmi|Loʾ ʿAmmī]] — ==no mi pueblo== (*Oseas* 1:4-9).
 
-Luego los nombres se dan la vuelta. «*Diré a Loʾ-ʿAmmī: tú eres mi pueblo. Y él dirá: mi* **ʾĔlohīm**» (*Oseas* 2:25 (2:23)). El hijo no cambia. ==Es la palabra sobre él la que cambia.==
+Luego los nombres se dan la vuelta. «*Diré a [[Loʾ-ʿAmmi|Loʾ ʿAmmī]]: tú eres mi pueblo. Y él dirá: mi* **ʾĔlohīm**» (*Oseas* 2:25 (2:23)). El hijo no cambia. ==Es la palabra sobre él la que cambia.==
 
 ## Las palabras de la bəřīth
 

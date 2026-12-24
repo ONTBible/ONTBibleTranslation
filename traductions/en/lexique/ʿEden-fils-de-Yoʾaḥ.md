@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *eh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿÉdèn* / עֵדֶן). The same word means “pleasure” in Hebrew. It is also the name of the land where the Garden grows, at the beginning of the Bible (*Genesis* 2:8).
 
 ## The name of a land
 
-ʿÉdèn is a man of Léwī from the branch of Géřəshōn. His father is called [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. When [[Ḥizqiyyahu|Ḥizqiyyāhū]] asks for the Temple to be put back in order, ʿÉdèn is one of the fourteen who stand up (*2 Chronicles* 29:12). An [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] hands out food to the **kohănīm** a little later, under the same king (*2 Chronicles* 31:15). Perhaps it is the same man. The text does not say so.
+ʿÉdèn is a man of [[Lewi|Léwī]] from the branch of [[Gereshon|Géřəshōn]]. His father is called [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. When [[Ḥizqiyyahu|Ḥizqiyyāhū]] asks for the Temple to be put back in order, ʿÉdèn is one of the fourteen who stand up (*2 Chronicles* 29:12). An [[ʿEden-distributeur-dans-les-villes-des-kohanim|ʿÉdèn]] hands out food to the **kohănīm** a little later, under the same king (*2 Chronicles* 31:15). Perhaps it is the same man. The text does not say so.
 
 ## See also
 

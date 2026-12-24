@@ -6,15 +6,15 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
-(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). Here the Greek writes a Hebrew name. We do not know what it means. It resembles the verb *ʿālāh*, to go up. The [[ʿEli-kohen-à-Shiloh|kohén]] who raised little Shəmūʾél had the same name.
+(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). Here the Greek writes a Hebrew name. We do not know what it means. It resembles the verb *ʿālāh*, to go up. The [[ʿEli-kohen-à-Shiloh|kohén]] who raised little [[Shemuʾel|Shəmūʾél]] had the same name.
 
 ## The grandfather, according to Luke
 
-Yéshūaʿ is about thirty years old. He was, “*as people thought, son of [[Yosef-epoux-de-Miryam|Yōséf]], son of ʿÉlī*” (*Luke* 3:23). The list of the ancestors begins there, and ʿÉlī is the first name in it after Yōséf.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is about thirty years old. He was, “*as people thought, son of [[Yosef-epoux-de-Miryam|Yōséf]], son of ʿÉlī*” (*Luke* 3:23). The list of the ancestors begins there, and ʿÉlī is the first name in it after [[Yosef-epoux-de-Miryam|Yōséf]].
 
-*Matthew* gives Yōséf another father: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Matthew* 1:16). Many explanations have been proposed. Neither of the two books gives one.
+*Matthew* gives [[Yosef-epoux-de-Miryam|Yōséf]] another father: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Matthew* 1:16). Many explanations have been proposed. Neither of the two books gives one.
 
 ## See also
 

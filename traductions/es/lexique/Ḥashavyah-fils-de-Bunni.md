@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta», como se tiene en cuenta a alguien. *Yāh* es una forma corta de **YHWH**.
 
 ## ¿Y antes de él?
 
-Ḥăshavyāh es el bisabuelo de [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], un hombre de Léwī de Yəřūshālayim después de la vuelta de Bāvèl. Las dos listas que lo nombran se separan justo después de él. *Nehemías* 11:15 añade a su padre, [[Bunni-pere-de-Ḥashavyah|Būnnī]]. *1 Crónicas* 9:14 dice solamente «*de los hijos de Məřāřī*». Məřāřī es uno de los tres hijos de Léwī. Una da el padre, la otra da la rama de la tribu.
+Ḥăshavyāh es el bisabuelo de [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], un hombre de [[Lewi|Léwī]] de [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]]. Las dos listas que lo nombran se separan justo después de él. *Nehemías* 11:15 añade a su padre, [[Bunni-pere-de-Ḥashavyah|Būnnī]]. *1 Crónicas* 9:14 dice solamente «*de los hijos de [[Merari|Məřāřī]]*». [[Merari|Məřāřī]] es uno de los tres hijos de [[Lewi-fils-de-Yaʿaqov|Léwī]]. Una da el padre, la otra da la rama de la tribu.
 
 ## Ver también
 

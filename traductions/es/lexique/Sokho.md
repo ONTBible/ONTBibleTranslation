@@ -6,15 +6,15 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Sōkhō* / שׂוֹכוֹ). Es ante todo un nombre de ciudad. Se lo relaciona con un verbo que significa «rodear con un seto».
 
 ## Un hijo que es una ciudad
 
-«*[[Ḥever-pere-de-Sokho|Ḥèvèř]], padre de Sōkhō*», escribe la lista (*1 Crónicas* 4:18). En este pasaje, a cada «padre» le sigue un nombre de lugar. Sōkhō es, pues, probablemente una ciudad, y Ḥèvèř el que la fundó.
+«[[Ḥever-pere-de-Sokho|Ḥèvèř]]*, padre de Sōkhō*», escribe la lista (*1 Crónicas* 4:18). En este pasaje, a cada «padre» le sigue un nombre de lugar. Sōkhō es, pues, probablemente una ciudad, y [[Ḥever-pere-de-Sokho|Ḥèvèř]] el que la fundó.
 
-Yəhūdāh tenía dos con ese nombre (*Josué* 15:35 y 15:48). Cerca de una de ellas se reunieron los Pəlishtīm, con Golyāth, el gigante al que Dāwid iba a abatir (*1 Samuel* 17:1).
+[[Yehudah|Yəhūdāh]] tenía dos con ese nombre (*Josué* 15:35 y 15:48). Cerca de una de ellas se reunieron los [[Pelishtim|Pəlishtīm]], con [[Golyat|Golyāth]], el gigante al que [[Dawid|Dāwid]] iba a abatir (*1 Samuel* 17:1).
 
 ## Ver también
 

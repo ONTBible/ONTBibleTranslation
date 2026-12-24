@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”, from *nāthan*, to give. **ʾÉl** is a name of God.
 
 ## Three brothers
 
-Among the leaders of the Ləwiyyim, there are three brothers: [[Konanyahu|Kōnanyāhū]], [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū]] and Nəthanʾél. With three other leaders, they give thousands of animals for the feast of *pèsaḥ* (*2 Chronicles* 35:9). “Brothers” may mean here that they have the same father. Among the Ləwiyyim, the word is also used for men of the same group. The verse does not let us choose.
+Among the leaders of the [[Lewi|Ləwiyyim]], there are three brothers: [[Konanyahu|Kōnanyāhū]], [[Shemaʿyahu-frere-de-Konanyahu|Shəmaʿyāhū]] and Nəthanʾél. With three other leaders, they give thousands of animals for the feast of *pèsaḥ* (*2 Chronicles* 35:9). “Brothers” may mean here that they have the same father. Among the [[Lewi|Ləwiyyim]], the word is also used for men of the same group. The verse does not let us choose.
 
 ## The same name
 

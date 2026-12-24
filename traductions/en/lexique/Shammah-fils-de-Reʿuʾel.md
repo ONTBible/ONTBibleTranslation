@@ -8,19 +8,19 @@
 - *h*: at the end of the word, it is silent.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shammāh* / שַׁמָּה). In Hebrew, the same word means “ruin”, “devastated place”. We do not know why a child would have been given it, nor whether this is really the word to be heard in it.
 
 ## Grandson of ʿÉsāw and of Bāsəmath
 
-Shammāh is the third son of [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. His grandfather is [[ʾEdom|ʿÉsāw]]; his grandmother, Bāsəmath (*Genesis* 36:13). The list takes care to name the grandmother, because ʿÉsāw had three wives and his descendants are arranged according to them.
+Shammāh is the third son of [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. His grandfather is [[ʿEsaw|ʿÉsāw]]; his grandmother, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] (*Genesis* 36:13). The list takes care to name the grandmother, because [[ʿEsaw|ʿÉsāw]] had three wives and his descendants are arranged according to them.
 
 ## One chief among others
 
-He is an *ʾallūf*, a clan chief, in the land of ʾĔdōm (*Genesis* 36:17). *1 Chronicles* 1:37 recalls his name with those of his three brothers.
+He is an *ʾallūf*, a clan chief, in the land of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:17). *1 Chronicles* 1:37 recalls his name with those of his three brothers.
 
-In Yisřāʾél, this name will be borne in the time of Dāwid: by one of his brothers, and by men of his troop. The Shammāh of ʾĔdōm lived centuries before them.
+In [[Yisraʾel|Yisřāʾél]], this name will be borne in the time of [[Dawid|Dāwid]]: by one of his brothers, and by men of his troop. The Shammāh of [[ʾEdom|ʾĔdōm]] lived centuries before them.
 
 ## See also
 

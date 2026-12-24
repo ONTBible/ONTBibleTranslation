@@ -1,0 +1,36 @@
+# Léwī 支派的 ʾĂdoniyyāhū
+
+## 读音
+
+*ʾa-do-niy-YA-hu*——重音在 *YA*。
+
+- *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
+- *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+- *yy*：在这个字母上停留片刻。
+
+## **Shém**（名字）
+
+（*ʾĂdoniyyāhū* / אֲדֹנִיָּהוּ）的意思是“**YHWH** 是我的主人”。
+
+## 三个很像的名字
+
+[[Lewi|Léwī]] 族有九个人被派到 [[Yehudah|Yəhūdāh]] 各城去教导，ʾĂdoniyyāhū 是其中一个。紧跟着他的是 [[Toviyyahu|Tōviyyāhū]]，再后面是 [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]]（*历代志下* 17:8）。第三个名字好像是用前两个拼成的。所以有人猜想，它也许是抄写时弄错了。至于 ʾĂdoniyyāhū，他和 [[Dawid|Dāwid]] 的一个儿子同名，那个儿子曾想夺 [[Shelomoh|Shəlomoh]] 的位子（*列王纪上* 1:5）。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[ʾAdoniyyah|ʾĂdoniyyāh，Dāwid 的儿子]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֲדֹנִיָּהוּ 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · אֲדֹנִיָּהוּ
+
+叫这个名字的不止一个人；编号 138 是他们共用的。

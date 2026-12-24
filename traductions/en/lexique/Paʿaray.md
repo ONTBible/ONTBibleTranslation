@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Paʿăřay* / פַּעֲרַי). The name looks like a verb that means “to open the mouth wide”. The link is not certain.
 
 ## The ʾAřbī
 
-Paʿăřay is named among the Thirty, Dāwid's best men, after [[Ḥetsro|Ḥètsřō]] the Kařməlī. He is called “*the ʾAřbī*” (*2 Samuel* 23:35). He may have come from ʾĂřāv, a village in the mountains of Yəhūdāh (*Joshua* 15:52).
+Paʿăřay is named among the Thirty, [[Dawid|Dāwid]]'s best men, after [[Ḥetsro|Ḥètsřō]] the [[Karmel|Kařməlī]]. He is called “*the [[ʾArav|ʾAřbī]]*” (*2 Samuel* 23:35). He may have come from [[ʾArav|ʾĂřav]], a village in the mountains of [[Yehudah|Yəhūdāh]] (*Joshua* 15:52).
 
-The other list puts in this place “*Naʿăřay, son of ʾÈzbāy*” (*1 Chronicles* 11:37). In Hebrew, the two names differ only by the first letter. It may be one and the same man, whose name a copyist misread.
+The other list puts in this place “[[Naʿaray|Naʿăřay]]*, son of [[ʾEzbay|ʾÈzbāy]]*” (*1 Chronicles* 11:37). In Hebrew, the two names differ only by the first letter. It may be one and the same man, whose name a copyist misread.
 
 ## How we know this
 

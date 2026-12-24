@@ -9,7 +9,7 @@
 - *h*: at the end of the word, it is silent.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Təḥinnāh* / תְּחִנָּה). The name is the word for pleading, the request made to someone greater than oneself (*1 Kings* 8:28).
 

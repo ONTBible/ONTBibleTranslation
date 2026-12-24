@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥāřim* / חָרִם) means “consecrated”, set apart for God.
 
 ## A father, or an ancestor
 
-Near the Tower of the Ovens, one of the builders is [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], son of Ḥāřim (*Nehemiah* 3:11). Ḥāřim may be his father. But it is also the name of [[Ḥarim-ancêtre-de-320-hommes-revenus|a family]] that came back from Bāvèl, three hundred and twenty people strong (*Ezra* 2:32). “Son of Ḥāřim” would then mean “of the family of Ḥāřim”. Hebrew uses the same word in both cases, and the verse says no more about it.
+Near the Tower of the Ovens, one of the builders is [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], son of Ḥāřim (*Nehemiah* 3:11). Ḥāřim may be his father. But it is also the name of [[Ḥarim-ancêtre-de-320-hommes-revenus|a family]] that came back from [[Bavel|Bāvèl]], three hundred and twenty people strong (*Ezra* 2:32). “Son of Ḥāřim” would then mean “of the family of Ḥāřim”. Hebrew uses the same word in both cases, and the verse says no more about it.
 
 ## See also
 

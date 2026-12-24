@@ -9,27 +9,27 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈfřāthāh* / אֶפְרָתָה). The name is linked to the verb *pāřāh*, to bear fruit. It is also written in a shorter way: *ʾÈfřāth*.
 
 ## Kālév's second wife
 
-When [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] dies, [[Kalev-fils-de-Ḥetsron|Kālév]] marries ʾÈfřāth. She gives him [[Ḥur-de-Yehudah|Ḥūř]] (*1 Chronicles* 2:19). He is her firstborn, and the book recalls it twice: “*Ḥūř, firstborn of ʾÈfřāthāh*” (*1 Chronicles* 2:50; 4:4).
+When [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] dies, [[Kalev-fils-de-Ḥetsron|Kālév]] marries ʾÈfřāth. She gives him [[Ḥur-de-Yehudah|Ḥūř]] (*1 Chronicles* 2:19). He is her firstborn, and the book recalls it twice: “[[Ḥur-de-Yehudah|Ḥūř]]*, firstborn of ʾÈfřāthāh*” (*1 Chronicles* 2:50; 4:4).
 
-A strange verse also links her name to the death of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], Kālév's father: he dies “*at Kālév ʾÈfřāthāh*” (*1 Chronicles* 2:24). Is it a place that bears both names? Or has the sentence been damaged? We do not know.
+A strange verse also links her name to the death of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], [[Kalev-fils-de-Ḥetsron|Kālév]]'s father: he dies “*at Kālév ʾÈfřāthāh*” (*1 Chronicles* 2:24). Is it a place that bears both names? Or has the sentence been damaged? We do not know.
 
 ## A woman, a town
 
-ʾÈfřāth is also the other name of Béth Lèḥèm. It is on this road that Řāḥél, Yaʿăqov's wife, dies (*Genesis* 35:19).
+ʾÈfřāth is also the other name of [[Beit-Leḥem|Béth Lèḥèm]]. It is on this road that [[Raḥel|Řāḥél]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s wife, dies (*Genesis* 35:19).
 
-The two meet in the list: Ḥūř, the son of ʾÈfřāthāh, is called “*father of Béth Lèḥèm*” (*1 Chronicles* 4:4). The people of the town bore the name ʾÈfřāthī. ==So [[ʾElimelekh|ʾĔlīmèlèkh]], in the book of *Ruth*, and Yishay, Dāwid's father, are called ʾÈfřāthī== (*Ruth* 1:2; *1 Samuel* 17:12).
+The two meet in the list: [[Ḥur-de-Yehudah|Ḥūř]], the son of ʾÈfřāthāh, is called “*father of [[Beit-Leḥem|Béth Lèḥèm]]*” (*1 Chronicles* 4:4). The people of the town bore the name ʾÈfřāthī. ==So [[ʾElimelekh|ʾĔlīmèlèkh]], in the book of *Ruth*, and [[Yishai|Yishay]], [[Dawid|Dāwid]]'s father, are called ʾÈfřāthī== (*Ruth* 1:2; *1 Samuel* 17:12).
 
 Did the town receive the woman's name, or the woman the town's? The text does not tell how it came about.
 
 ## See also
 
-Husbands: [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] and [[Kalev-fils-de-Ḥetsron|Kālév]].
+**ʾīsh**: [[Kalev-fils-de-Ḥetsron|Kālév]].
 
 Son: [[Ḥur-de-Yehudah|Ḥūř]].
 

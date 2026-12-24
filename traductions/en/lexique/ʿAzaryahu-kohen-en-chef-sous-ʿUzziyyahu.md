@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## He stops a mèlèkh
 
-ʿUzziyyāhū has become powerful. One day, he enters the Temple to burn the incense on the altar. But only the **kohănīm**, the sons of ʾAhăřon, have this office.
+[[ʿUzziyyahu|ʿUzziyyāhū]] has become powerful. One day, he enters the Temple to burn the incense on the altar. But only the **kohănīm**, the sons of [[ʾAharon|ʾAhăřon]], have this office.
 
 ʿĂzařyāhū goes in behind him, with eighty brave **kohănīm** (*2 Chronicles* 26:17). They stand up to him: “*Go out of the sanctuary*” (*2 Chronicles* 26:18). The **mèlèkh** grows angry, the censer in his hand. ==At that instant, a skin disease appears on his forehead.== ʿĂzařyāhū and the others see it, and they quickly make him go out. He himself hurries to leave (*2 Chronicles* 26:20). He will remain ill until his death.
 

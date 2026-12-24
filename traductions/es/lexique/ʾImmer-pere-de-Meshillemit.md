@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾImméř* / אִמֵּר). No se sabe qué significa este nombre.
 
 ## El último nombre, y por lo tanto el más antiguo
 
-El linaje de Maʿsay, un **kohén** de Yəřūshālayim, se lee remontando el tiempo. ʾImméř está al final: es él el antepasado (*1 Crónicas* 9:12 y *Nehemías* 11:13).
+El linaje de [[Maʿsay]], un **kohén** de [[Yerushalayim|Yəřūshālayim]], se lee remontando el tiempo. ʾImméř está al final: es él el antepasado (*1 Crónicas* 9:12 y *Nehemías* 11:13).
 
-Su nombre es el de una gran familia. «*Los hijos de ʾImméř*» que vuelven de Bāvèl son 1 052 (*Esdras* 2:37). Mucho antes, en tiempos de Dāwid, un [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] está ya a la cabeza del decimosexto equipo de los **kohănīm** (*1 Crónicas* 24:14). Es quizá el mismo antepasado. El texto no lo precisa.
+Su nombre es el de una gran familia. «*Los hijos de ʾImméř*» que vuelven de [[Bavel|Bāvèl]] son 1 052 (*Esdras* 2:37). Mucho antes, en tiempos de [[Dawid|Dāwid]], un [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] está ya a la cabeza del decimosexto equipo de los **kohănīm** (*1 Crónicas* 24:14). Es quizá el mismo antepasado. El texto no lo precisa.
 
 ## Ver también
 

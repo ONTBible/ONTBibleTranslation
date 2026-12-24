@@ -6,15 +6,15 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yōvāv* / יוֹבָב). We do not know what this name means.
 
 ## The eldest son of Ḥodèsh
 
-Yōvāv is named first of the seven sons of [[Ḥodesh|Ḥodèsh]], in the countryside of Mōʾāv (*1 Chronicles* 8:9). He is the head of one of the families of Binyāmin.
+Yōvāv is named first of the seven sons of [[Ḥodesh|Ḥodèsh]], in the countryside of [[Moʾav|Mōʾāv]] (*1 Chronicles* 8:9). He is the head of one of the families of [[Binyamin|Binyāmin]].
 
-Two kings bore this name before him: [[Yovav-fils-de-Zeraḥ|one]] reigned in ʾĔdōm, the country next to Mōʾāv (*Genesis* 36:33), [[Yovav-melekh-de-Madon|the other]] in Mādōn (*Joshua* 11:1). Nine verses later, the same list names yet [[Yovav-fils-d-ʾElpaʿal|another Yōvāv]], son of ʾÈlpaʿal. That one is our man's nephew.
+Two kings bore this name before him: [[Yovav-fils-de-Zeraḥ|one]] reigned in [[ʾEdom|ʾĔdōm]], the country next to [[Moʾav|Mōʾāv]] (*Genesis* 36:33), [[Yovav-melekh-de-Madon|the other]] in [[Madon|Mādōn]] (*Joshua* 11:1). Nine verses later, the same list names yet [[Yovav-fils-d-ʾElpaʿal|another Yōvāv]], son of [[ʾElpaʿal|ʾÈlpaʿal]]. That one is our man's nephew.
 
 ## See also
 

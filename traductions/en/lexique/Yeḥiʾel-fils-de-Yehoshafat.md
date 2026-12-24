@@ -8,7 +8,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is the name of God in the singular.
 
@@ -16,7 +16,7 @@
 
 Yəḥīʾél is the second of the six sons whom [[Yehoshafat|Yəhōshāfāt]] had after the eldest (*2 Chronicles* 21:2). This eldest son, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], becomes **mèlèkh** and kills them all.
 
-Later, Yəhōřām receives a letter from ʾÉliyyāhū, the **nāvīʾ**, the man who carries the word of **YHWH**. It reminds him of what he has done: “*Your brothers, the house of your father, better than you, you have killed them*” (*2 Chronicles* 21:13). That is all we know of the character of Yəḥīʾél and the others.
+Later, [[Yoram-fils-de-Yehoshafat|Yəhōřām]] receives a letter from [[ʾEliyyahu|ʾÉliyyāhū]], the **nāvīʾ**, the man who carries the word of **YHWH**. It reminds him of what he has done: “*Your brothers, the house of your father, better than you, you have killed them*” (*2 Chronicles* 21:13). That is all we know of the character of Yəḥīʾél and the others.
 
 ## See also
 

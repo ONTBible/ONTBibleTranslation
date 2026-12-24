@@ -9,19 +9,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Təqōaʿ* / תְּקוֹעַ) — a village. Its root, *tāqaʿ* (תָּקַע), tells of ==a short, strong action==: driving in a peg (*Isaiah* 22:23), pitching a tent (*Genesis* 31:25), sounding the shōfāř. The name would then mean ==the place where the tent is pitched==, or ==the place where the horn is sounded==. But the link with this verb is not certain, and the lexicons give it as doubtful. The text itself plays on the second meaning: ==at Təqōaʿ, sound the shōfāř== — *ū-vī-Təqōaʿ tiqʿū shōfāř* (*Jeremiah* 6:1).
 
 ## Where it is
 
-In the mountains of Yəhūdāh, about eight kilometers south of [[Beit-Leḥem|Béth Lèḥèm]], at an altitude of 850 meters. The village is recognized in the ruins of Khirbet et-Tuqūʿ. To the east, the land drops suddenly toward the desert and the Salt Sea: this is ==the desert of Təqōaʿ== (*2 Chronicles* 20:20). It is a land of flocks more than of wheat. Řəḥavʿām fortifies it along with Béth Lèḥèm (*2 Chronicles* 11:6). On the return from exile, its people repair two sections of the wall of Yəřūshālayim, ==but their nobles do not put their necks to the work== (*Nehemiah* 3:5, 27).
+In the mountains of [[Yehudah|Yəhūdāh]], about eight kilometers south of [[Beit-Leḥem|Béth Lèḥèm]], at an altitude of 850 meters. The village is recognized in the ruins of Khirbet et-Tuqūʿ. To the east, the land drops suddenly toward the desert and the Salt Sea: this is ==the desert of Təqōaʿ== (*2 Chronicles* 20:20). It is a land of flocks more than of wheat. [[Reḥavʿam|Řəḥavʿām]] fortifies it along with [[Beit-Leḥem|Béth Lèḥèm]] (*2 Chronicles* 11:6). On the return from exile, its people repair two sections of the wall of [[Yerushalayim|Yəřūshālayim]], ==but their nobles do not put their necks to the work== (*Nehemiah* 3:5, 27).
 
 ## What the text does with it
 
-==It is the village of ʿĀmōs.== The book opens this way: *words of ʿĀmōs, who was among the noqədīm of Təqōaʿ* (*Amos* 1:1). The word *noqéd* appears only twice in the Hebrew Bible: here, and for Méshāʿ, king of [[Mōʾāv]], who paid the king of Yisřāʾél a hundred thousand lambs (*2 Kings* 3:4). It means the livestock breeder, perhaps the owner of flocks; the text does not say. Akkadian has the same word, *nāqidu*: the shepherd who looks after an owner's animals, and who is also found, at Ugarit, in a list of trades.
+==It is the village of [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== The book opens this way: *words of [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], who was among the noqədīm of Təqōaʿ* (*Amos* 1:1). The word *noqéd* appears only twice in the Hebrew Bible: here, and for [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], king of [[Mōʾāv]], who paid the king of [[Yisraʾel|Yisřāʾél]] a hundred thousand lambs (*2 Kings* 3:4). It means the livestock breeder, perhaps the owner of flocks; the text does not say. Akkadian has the same word, *nāqidu*: the shepherd who looks after an owner's animals, and who is also found, at Ugarit, in a list of trades.
 
-When ʿĀmōs is driven out of [[Bet-ʾEl|Béth-ʾÉl]], it is to this country that he is sent back, and it is from there that he says he was taken: ==**YHWH** took me from behind the flock== (*Amos* 7:15).
+When [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] is driven out of [[Bet-ʾEl|Béth-ʾÉl]], it is to this country that he is sent back, and it is from there that he says he was taken: ==**YHWH** took me from behind the flock== (*Amos* 7:15).
 
 ### The woman of Təqōaʿ
 
@@ -31,7 +31,7 @@ She comes in mourning, without having put on scented oil, and tells the king a s
 
 The king promises his protection. Then she turns the story around toward him: ==why does the king not bring back the one he has banished?== (14:13). And she says a sentence about death: ==die, we will die==; we are like water spilled on the ground, which no one gathers up again. But **ʾĔlohīm** does not take away a **nèfèsh**: ==he forms thoughts so that the banished one does not stay banished far from him== (14:14).
 
-Dāwid understands: ==is the hand of Yōʾāv with you in all this?== She admits it: it is Yōʾāv who put these words in her mouth (14:19).
+[[Dawid|Dāwid]] understands: ==is the hand of [[Yoʾav|Yōʾāv]] with you in all this?== She admits it: it is [[Yoʾav|Yōʾāv]] who put these words in her mouth (14:19).
 
 ### Leaning, in the desert
 
@@ -39,9 +39,9 @@ A coalition marches against [[Yehoshafat|Yəhōshāfāt]]. In the morning, the a
 
 ## See also
 
-Those who come from it: ʿĀmōs, and the woman of *2 Samuel* 14. Those who pass through it: [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
+Those who come from it: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], and the woman of *2 Samuel* 14. Those who pass through it: [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
 
-The places nearby: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]] from which ʿĀmōs is driven out by [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
+The places nearby: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]] from which [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] is driven out by [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
 
 The same action, *tāqaʿ*: the peg of [[ʾÈlyāqīm]].
 

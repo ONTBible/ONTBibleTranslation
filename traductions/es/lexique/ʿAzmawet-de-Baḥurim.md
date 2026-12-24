@@ -8,15 +8,15 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʿAzmāwèth* / עַזְמָוֶת). No se sabe con certeza qué significa este nombre. Se reconoce en él *māwèth*, «la muerte».
 
 ## El pueblo de los insultos
 
-ʿAzmāwèth combate entre los Treinta, la élite de Dāwid (*2 Samuel* 23:31). Las dos listas no escriben su sobrenombre de la misma manera, pero probablemente designa Baḥūřīm, un pueblo de Binyāmin al lado de Yəřūshālayim.
+ʿAzmāwèth combate entre los Treinta, la élite de [[Dawid|Dāwid]] (*2 Samuel* 23:31). Las dos listas no escriben su sobrenombre de la misma manera, pero probablemente designa [[Baḥurim|Baḥūřīm]], un pueblo de [[Binyamin|Binyāmin]] al lado de [[Yerushalayim|Yəřūshālayim]].
 
-De allí salió [[Shimʿi-fils-de-Geraʾ|Shimʿī]], el día en que tiró piedras a Dāwid en fuga (*2 Samuel* 16:5). Allí también una mujer escondió en un pozo a dos mensajeros del rey. Dāwid tenía, pues, en ese pueblo, enemigos y amigos.
+De allí salió [[Shimʿi-fils-de-Geraʾ|Shimʿī]], el día en que tiró piedras a [[Dawid|Dāwid]] en fuga (*2 Samuel* 16:5). Allí también una mujer escondió en un pozo a dos mensajeros del rey. [[Dawid|Dāwid]] tenía, pues, en ese pueblo, enemigos y amigos.
 
 ## El mismo nombre
 

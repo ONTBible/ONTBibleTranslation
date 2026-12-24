@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
 
 ## A man people trust
 
-The Ləwiyyim were no longer receiving their share. To eat, they had left the sanctuary and gone back to working in the fields (*Nehemiah* 13:10). Nəḥèmyāh brings them back, and the people again bring in the grain, the new wine and the oil.
+The [[Lewi|Ləwiyyim]] were no longer receiving their share. To eat, they had left the sanctuary and gone back to working in the fields (*Nehemiah* 13:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] brings them back, and the people again bring in the grain, the new wine and the oil.
 
-Then reliable men are needed to share it out. Nəḥèmyāh chooses three of them, a **kohén**, a scribe and a man of Léwī. He gives them Ḥānān to help them, “*for they were held to be reliable*” (*Nehemiah* 13:13).
+Then reliable men are needed to share it out. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] chooses three of them, a **kohén**, a scribe and a man of [[Lewi|Léwī]]. He gives them Ḥānān to help them, “*for they were held to be reliable*” (*Nehemiah* 13:13).
 
 ## See also
 

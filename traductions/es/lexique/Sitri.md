@@ -7,15 +7,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Sithřī* / סִתְרִי). El nombre se relaciona con la palabra *séthèř*, el abrigo, el lugar donde uno está a cubierto.
 
 ## El tercer hermano
 
-A Sithřī se lo nombra una sola vez, con sus hermanos: «*Los hijos de ʿUzzīʾél: Mīshāʾél, ʾÈltsāfān y Sithřī*» (*Éxodo* 6:22). Su padre es el tío de Moshèh.
+A Sithřī se lo nombra una sola vez, con sus hermanos: «*Los hijos de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] y Sithřī*» (*Éxodo* 6:22). Su padre es el tío de [[Mosheh|Moshèh]].
 
-Los dos mayores reaparecen en el desierto: se llevan los cuerpos de los hijos de ʾAhăřon. El relato no habla de Sithřī. Más tarde, cuando las *Crónicas* dan los hijos de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], citan otros dos nombres, y no el suyo (*1 Crónicas* 23:20).
+Los dos mayores reaparecen en el desierto: se llevan los cuerpos de los hijos de [[ʾAharon|ʾAhăřon]]. El relato no habla de Sithřī. Más tarde, cuando las *Crónicas* dan los hijos de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], citan otros dos nombres, y no el suyo (*1 Crónicas* 23:20).
 
 ## Ver también
 

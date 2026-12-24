@@ -10,7 +10,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 *Məthūshāʾél* (*Məthūshāʾél* / מְתוּשָׁאֵל) se divide en tres trozos: *məthū*, el hombre; *shā*, «de»; y **ʾÉl**. El conjunto daría ==«el hombre de **ʾÉl**»==.
 

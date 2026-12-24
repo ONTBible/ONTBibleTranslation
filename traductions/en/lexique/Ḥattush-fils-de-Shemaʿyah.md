@@ -9,15 +9,15 @@
 - *sh*: as in “ship”.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). We do not know what this name means.
 
 ## Did he leave with ʿÈzřāʾ?
 
-Ḥattūsh is the first of the sons of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], and the grandson of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chronicles* 3:22). His family descends from Dāwid.
+Ḥattūsh is the first of the sons of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], and the grandson of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chronicles* 3:22). His family descends from [[Dawid|Dāwid]].
 
-Under the Persian king ʾAřtaḥshastʾ, ʿÈzřāʾ leaves Bāvèl with some heads of families. One of them is recorded like this: “*of the sons of Dāwid: [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*”. The next words are: “*of the sons of Shəkhanyāh*” (*Ezra* 8:2-3). The name and the house are the same, and the ancestor too, if these last words are still speaking of him. Perhaps he is the same man.
+Under the king of Persia [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]] with heads of families. One of them is recorded like this: “*of the sons of [[Dawid|Dāwid]]: [[Ḥattush-qui-monte-avec-ʿEzraʾ|Ḥattūsh]]*”. The words that follow are: “*of the sons of [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]]*” (*Ezra* 8:2-3). The name and the house are the same, and the grandfather too, if these last words are still about him. It is perhaps the same man.
 
 ## See also
 

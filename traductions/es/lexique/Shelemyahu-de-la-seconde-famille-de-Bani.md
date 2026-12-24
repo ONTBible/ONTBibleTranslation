@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contiene Yāhū, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto no es seguro.
 
 ## La forma larga del nombre
 
-Dos versículos más arriba, un hombre de la misma familia se llama [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Esdras* 10:39). Es el mismo nombre, más corto. Este, con la forma larga, es el vigésimo tercero de los hombres de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que se casaron con extranjeras (*Esdras* 10:41). Se encuentra la misma forma larga antes del exilio, en tiempos de Yiřməyāhū (*Jeremías* 36:14 y 36:26).
+Dos versículos más arriba, un hombre de la misma familia se llama [[Shelemyah-de-la-seconde-famille-de-Bani|Shèlèmyāh]] (*Esdras* 10:39). Es el mismo nombre, más corto. Este, con la forma larga, es el vigésimo tercero de los hombres de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que se casaron con extranjeras (*Esdras* 10:41). Se encuentra la misma forma larga antes del exilio, en tiempos de [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:14 y 36:26).
 
 ## El mismo nombre
 

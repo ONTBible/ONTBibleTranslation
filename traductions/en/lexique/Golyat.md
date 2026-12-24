@@ -6,7 +6,7 @@
 
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Golyāth* / גָּלְיָת) — Goliath in our Bibles. The name ==has no clear Hebrew root==. People have looked in it for *gālāh*, to uncover or to exile; it has also been compared with names from Asia Minor, brought by the [[Pelishtim|Pəlishtīm]]. A potsherd found in the ruins of [[Gat|Gath]] bears two names that are not Semitic, *ʾlwt* and *wlt*, built a little like his: so such names were borne in his town. The man of the story is not named on it, and the ONT does not decide.
 
@@ -20,17 +20,17 @@ Forty days, morning and evening, he stands there and defies the ranks of [[Yisř
 
 The one who comes is not a soldier. He is the youngest son of [[Yishai|Yishay]], sent by his father to take bread to his brothers. He refuses the armor of [[Shaʾul-fils-de-Qish|Shāʾūl]], takes his staff, chooses five smooth stones from the stream bed and puts them in his shepherd's bag — his **kəlī** (*1 Samuel* 17:40).
 
-“*You come to me with the sword, the spear and the javelin. I come to you with the **shém** of **YHWH** of armies*” (*1 Samuel* 17:45). One stone; it sinks into his forehead, and he ==falls on his face, to the ground== (*1 Samuel* 17:49). [[Dāwid]] cuts off his head with the man's own sword. “*The Pəlishtīm saw that their **gibbōř** was dead, and they fled*” (*1 Samuel* 17:51).
+“*You come to me with the sword, the spear and the javelin. I come to you with the **shém** of **YHWH** of armies*” (*1 Samuel* 17:45). One stone; it sinks into his forehead, and he ==falls on his face, to the ground== (*1 Samuel* 17:49). [[Dāwid]] cuts off his head with the man's own sword. “*The [[Pelishtim|Pəlishtīm]] saw that their **gibbōř** was dead, and they fled*” (*1 Samuel* 17:51).
 
-The story has already said this of another. In [[ʾAshdōd]], Dāgōn, the god of the Pəlishtīm, is found “*fallen on his face, to the ground*”, before the ark, his head cut off (*1 Samuel* 5:4). Almost the same words for the god and for the champion. The text does not point out the echo.
+The story has already said this of another. In [[ʾAshdōd]], [[Dagon|Dāgōn]], the god of the [[Pelishtim|Pəlishtīm]], is found “*fallen on his face, to the ground*”, before the ark of **YHWH**, his head cut off (*1 Samuel* 5:4). Almost the same words for the god and for the champion. The text does not point out the echo.
 
-Golyāth's sword is kept in the sanctuary of Nov, wrapped in a cloak behind the *ʾéfōd*. When Dāwid flees from Shāʾūl, the **kohén** offers it to him, and Dāwid answers: “*There is none like it, give it to me*” (*1 Samuel* 21:10 (21:9)). And Dāwid, with this sword, goes off to the **mèlèkh** of Gath — ==Golyāth's own town==.
+Golyāth's sword is kept in the sanctuary of [[Nov]], wrapped in a cloak behind the *ʾéfōd*. When [[Dawid|Dāwid]] flees from [[Shaʾul-fils-de-Qish|Shāʾūl]], the **kohén** offers it to him, and [[Dawid|Dāwid]] answers: “*There is none like it, give it to me*” (*1 Samuel* 21:10 (21:9)). And [[Dawid|Dāwid]], with this sword, goes off to the **mèlèkh** of [[Gat|Gath]] — ==Golyāth's own town==.
 
-Two books do not agree about his death. *2 Samuel* 21:19 says that ʾÈlḥānān, of Béth Lèḥèm, “*killed Golyāth of Gath*”. *1 Chronicles* 20:5 says that ʾÈlḥānān “*killed Laḥmī, the brother of Golyāth*”. People have seen in this a copying mistake, another Golyāth, or another name of Dāwid. The ONT presents the difference and does not resolve it.
+Two books do not agree about his death. *2 Samuel* 21:19 says that [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]], of [[Beit-Leḥem|Béth Lèḥèm]], “*killed Golyāth of [[Gat|Gath]]*”. *1 Chronicles* 20:5 says that [[ʾElḥanan-fils-de-Yaʿare-ʾOregim|ʾÈlḥānān]] “*killed [[Laḥmi|Laḥmī]], the brother of Golyāth*”. People have seen in this a copying mistake, another Golyāth, or another name of [[Dawid|Dāwid]]. The ONT presents the difference and does not resolve it.
 
 ## See also
 
-His town: [[Gat|Gath]]. His people: [[Pelishtim|Pəlishtīm]]. The one who kills him: [[Dāwid]], son of [[Yishai|Yishay]]. The **mèlèkh** whose ranks he defies: [[Shaʾul-fils-de-Qish|Shāʾūl]]. The town where Dāgōn falls in the same way: [[ʾAshdōd]].
+His town: [[Gat|Gath]]. His people: [[Pelishtim|Pəlishtīm]]. The one who kills him: [[Dāwid]], son of [[Yishai|Yishay]]. The **mèlèkh** whose ranks he defies: [[Shaʾul-fils-de-Qish|Shāʾūl]]. The town where [[Dagon|Dāgōn]] falls in the same way: [[ʾAshdōd]].
 
 ## How we know this
 

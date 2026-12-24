@@ -8,17 +8,17 @@
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Řimmōn* / רִמּוֹן). El nombre significa «granada», la fruta. Lo llevan también algunas aldeas, y es además el nombre de un dios de ʾĂřām.
+(*Řimmōn* / רִמּוֹן). El nombre significa «granada», la fruta. Lo llevan también algunas aldeas, y es además el nombre de un dios de [[ʾAram|ʾĂřām]].
 
 ## Un hombre de Bəʾéřōth
 
-Řimmōn vive en Bəʾéřōth, o es originario de allí. La ciudad se cuenta en la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], pero sus primeros habitantes eran de otro pueblo: habían concluido un acuerdo con Yəhōshuaʿ, junto con los de Givʿōn (*Josué* 9:17). El relato precisa que huyeron a Gittāyim y que viven allí como extranjeros (*2 Samuel* 4:3).
+Řimmōn vive en [[Beʾerot|Bəʾéřōth]], o es originario de allí. La ciudad se cuenta en la tribu de [[Binyamin|Binyāmin]], pero sus primeros habitantes eran de otro pueblo: habían concluido un acuerdo con [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], junto con los de [[Givʿon|Givʿōn]] (*Josué* 9:17). El relato precisa que huyeron a [[Gittayim]] y que viven allí como extranjeros (*2 Samuel* 4:3).
 
 ## El padre de dos asesinos
 
-Sus hijos, [[Baʿanah-fils-de-Rimmon|Baʿănāh]] y [[Rekhav-fils-de-Rimmon|Řékhāv]], matan a ʾĪsh-Boshèth, el hijo de Shāʾūl, mientras duerme. Dāwid los manda ejecutar. Al hablarles, los llama «*hijos de Řimmōn, de Bəʾéřōth*» (*2 Samuel* 4:9). El nombre del padre queda así unido al crimen de ellos. No se sabe qué supo él mismo.
+Sus hijos, [[Baʿanah-fils-de-Rimmon|Baʿănāh]] y [[Rekhav-fils-de-Rimmon|Řékhāv]], matan a [[ʾIsh-Boshet|ʾĪsh-Boshèth]], el hijo de [[Shaʾul-fils-de-Qish|Shāʾūl]], mientras duerme. [[Dawid|Dāwid]] los manda ejecutar. Al hablarles, los llama «*hijos de Řimmōn, de [[Beʾerot|Bəʾéřōth]]*» (*2 Samuel* 4:9). El nombre del padre queda así unido al crimen de ellos. No se sabe qué supo él mismo.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yāřōaḥ* / יָרוֹחַ). No se sabe qué significa este nombre. Se lo ha relacionado con *yāřéaḥ*, la luna, sin certeza.
 
 ## Entre Gilʿād y Ḥūřī
 
-Yāřōaḥ es el abuelo de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], en la tribu de Gād (*1 Crónicas* 5:14). Su padre se llama [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], como la región donde viven.
+Yāřōaḥ es el abuelo de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], en la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 5:14). Su padre se llama [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], como la región donde viven.
 
 El versículo pone en fila a ocho hombres. Entre ellos, una sola palabra vuelve siete veces: *bèn*, «hijo de». Ningún oficio, ninguna ciudad, ningún hecho. Yāřōaḥ es el tercero.
 

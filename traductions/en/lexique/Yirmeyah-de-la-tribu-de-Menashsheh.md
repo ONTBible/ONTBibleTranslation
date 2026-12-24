@@ -8,15 +8,15 @@
 - *muh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yiřməyāh* / יִרְמְיָה). The name perhaps means “Yāh loosens”, as one opens what was knotted. *Yāh* is a short form of **YHWH**.
 
 ## The same name as the nāvīʾ
 
-This Yiřməyāh is not the one of the book of *Jeremiah*. The **nāvīʾ**, who carries the word of **YHWH**, is from ʿĂnāthōth, near Yəřūshālayim. This one lives far to the north, east of the Yařdén, and earlier.
+This Yiřməyāh is not the one of the book of *Jeremiah*. The **nāvīʾ**, who carries the word of **YHWH**, is from [[ʿAnatot|ʿĂnāthōth]], near Yəřūshālayim. This one lives far to the north, east of the Yařdén, and earlier.
 
-He is the fifth of the seven leaders of the half-tribe of Mənashshèh, between [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] and [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]] (*1 Chronicles* 5:24).
+He is the fifth of the seven leaders of the half-tribe of [[Menashsheh|Mənashshèh]], between [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] and [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]] (*1 Chronicles* 5:24).
 
 ## The same name
 

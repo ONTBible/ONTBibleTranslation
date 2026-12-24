@@ -8,19 +8,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĪřāʾ* / עִירָא). No se sabe con certeza qué significa este nombre.
 
 ## De Təqōaʿ
 
-ʿĪřāʾ, hijo de [[ʿIqqesh|ʿIqqésh]], es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:26). Viene de Təqōaʿ, al mediodía de Béth Lèḥèm. Dāwid había cuidado los rebaños de su padre en la misma región.
+ʿĪřāʾ, hijo de [[ʿIqqesh|ʿIqqésh]], es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:26). Viene de [[Teqoaʿ|Təqōaʿ]], al mediodía de [[Beit-Leḥem|Béth Lèḥèm]]. [[Dawid|Dāwid]] había cuidado los rebaños de su padre en la misma región.
 
-Otros dos hombres del entorno del rey se llaman también ʿĪřāʾ. Uno es [[ʿIraʾ-le-kohen-de-Dawid|su **kohén**]]. El otro, [[ʿIraʾ-le-Yitri|el Yithřī]], está en la misma tropa que él. De ahí la utilidad de decir cada vez el padre y la ciudad.
+Otros dos hombres del entorno del rey se llaman también ʿĪřāʾ. Uno es [[ʿIraʾ-le-kohen-de-Dawid|su kohén]]. El otro, [[ʿIraʾ-le-Yitri|el Yithřī]], está en la misma tropa que él. De ahí la utilidad de decir cada vez el padre y la ciudad.
 
 ## Un mes al año
 
-Dāwid reparte el ejército en doce tropas, una para cada mes. ʿĪřāʾ manda la del sexto mes. Cuenta veinticuatro mil hombres (*1 Crónicas* 27:9). El combatiente se ha convertido en comandante.
+[[Dawid|Dāwid]] reparte el ejército en doce tropas, una para cada mes. ʿĪřāʾ manda la del sexto mes. Cuenta veinticuatro mil hombres (*1 Crónicas* 27:9). El combatiente se ha convertido en comandante.
 
 ## Ver también
 

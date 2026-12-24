@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥézīř* / חֵזִיר): no se sabe qué significa este nombre. Tiene las mismas letras que *ḥăzīř*, el cerdo, pero otras vocales.
 
 ## El turno decimoséptimo
 
-El cerdo es un animal que Yisřāʾél no come (*Levítico* 11:7). Si el nombre de Ḥézīř viene de ahí, es sorprendente para un **kohén**, un hombre del altar. No se puede estar seguro. Lo que sí es seguro es su lugar: el decimoséptimo turno de veinticuatro (*1 Crónicas* 24:15). [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Otro Ḥézīř]] firma un compromiso en tiempos de Nəḥèmyāh, entre los jefes del pueblo (*Nehemías* 10:21 (10:20)).
+El cerdo es un animal que [[Yisraʾel|Yisřāʾél]] no come (*Levítico* 11:7). Si el nombre de Ḥézīř viene de ahí, es sorprendente para un **kohén**, un hombre del altar. No se puede estar seguro. Lo que sí es seguro es su lugar: el decimoséptimo turno de veinticuatro (*1 Crónicas* 24:15). [[Ḥezir-chef-du-peuple-sous-Neḥemyah|Otro Ḥézīř]] firma un compromiso en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], entre los jefes del pueblo (*Nehemías* 10:21 (10:20)).
 
 ## El mismo nombre
 

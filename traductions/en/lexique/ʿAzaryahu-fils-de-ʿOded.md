@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## Going to meet the king
 
-The **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] has just beaten a huge army. The **řūaḥ** of **ʾĔlohīm**, the breath of God, comes upon ʿĂzařyāhū (*2 Chronicles* 15:1). He goes out to meet the king and tells him that **YHWH** is with them when they are with him. He adds: “*If you seek him, he will let himself be found by you*” (*2 Chronicles* 15:2). He ends with an encouragement: let your hands not grow weak. ʾĀsāʾ listens to him and has the idols removed from the land.
+The **mèlèkh** [[ʾAsaʾ|ʾĀsāʾ]] has just beaten a huge army. The **řūaḥ** of **ʾĔlohīm**, the breath of God, comes upon ʿĂzařyāhū (*2 Chronicles* 15:1). He goes out to meet the king and tells him that **YHWH** is with them when they are with him. He adds: “*If you seek him, he will let himself be found by you*” (*2 Chronicles* 15:2). He ends with an encouragement: let your hands not grow weak. [[ʾAsaʾ|ʾĀsāʾ]] listens to him and has the idols removed from the land.
 
 ## See also
 

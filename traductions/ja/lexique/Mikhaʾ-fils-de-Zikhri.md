@@ -1,0 +1,44 @@
+# Mīkhāʾ、Zikhřīの息子
+
+## 発音
+
+*mi-KHA* — *KHA*を強く発音します。
+
+- *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
+- *ʾ*：文字としては書きますが、ここでは聞こえません。
+
+## **Shém**（名）
+
+(*Mīkhāʾ* / מִיכָא)は、おそらくMīkhāyāhの短い形で、「Yāhのような者は誰か」という意味です。*Yāh*は**YHWH**の短い形です。
+
+## 一つの名の、三つの書き方
+
+Mīkhāʾは[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]の父です。[[Bavel|Bāvèl]]から帰った後の[[Yerushalayim|Yəřūshālayim]]で、たたえる歌を歌い出す[[Lewi|Léwī]]の人です。*歴代誌上* 9:15はMīkhāʾと、*ネヘミヤ記* 11:17はMīkhāhと書いています。最後の字が違うのです。
+
+先のほうに、「[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*の子[[Zakkur-fils-d-ʾAsaf|Zakkūř]]の子[[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāyāh]]の子[[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]]*」を先祖に持つ、ラッパを吹く人が出てきます（*ネヘミヤ記* 12:35）。おそらく同じ家族で、名を全部書いたものでしょう。
+
+## あわせて読む
+
+家：父[[Zikhri-fils-d-ʾAsaf|Zikhřī]]。
+
+息子：[[Mattanyah-qui-entonne-la-louange|Mattanyāh]]。
+
+## 同じ名の人
+
+ほかに2人がこの名を持っています。
+
+- [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ、誓約に印を押したLéwī]]
+- [[Mikhaʾ-ancêtre-d-ʿUzzi|Mīkhāʾ、ʿUzzīの先祖]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מִיכָאの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、4316番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · מִיכָא
+
+この名を持つ人は何人もいます。4316番は、その全員に共通の番号です。

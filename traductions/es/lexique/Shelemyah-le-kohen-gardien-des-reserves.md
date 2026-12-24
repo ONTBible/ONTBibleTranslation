@@ -8,7 +8,7 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) une *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto se discute.
 
@@ -16,7 +16,7 @@
 
 El pueblo debía llevar una parte de su trigo, de su vino y de su aceite para los que sirven en la casa de Dios. Ya no se les daba nada. Se habían vuelto a trabajar sus campos (*Nehemías* 13:10).
 
-Nəḥèmyāh los hace volver, y los almacenes se llenan. Hace falta entonces gente de confianza para guardarlos. Shèlèmyāh, un **kohén**, es el primero nombrado. Con los demás, está encargado «*de repartir entre sus hermanos*» (*Nehemías* 13:13).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] los hace volver, y los almacenes se llenan. Hace falta entonces gente de confianza para guardarlos. Shèlèmyāh, un **kohén**, es el primero nombrado. Con los demás, está encargado «*de repartir entre sus hermanos*» (*Nehemías* 13:13).
 
 ## El mismo nombre
 

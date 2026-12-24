@@ -1,0 +1,48 @@
+# ʾÈlyāshīv、倉を受け持つkohén
+
+## 発音
+
+*ʾel-ya-SHIV* — *SHIV*を強く発音します。
+
+- *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
+- *sh*：「シャ」の最初の音です。
+- *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
+
+## **Shém**（名）
+
+(*ʾÈlyāshīv* / אֶלְיָשִׁיב)は「神は立て直す」、神はもとの所に戻す、という意味です。
+
+## Tōviyyāhに貸した部屋
+
+神の家には、穀物、新しいぶどう酒、油、香をしまっておく部屋があります。その責任者が**kohén**のʾÈlyāshīvです。ところが彼は、城壁の修復に逆らう[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]と親しい間柄です。彼は[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]のために、まさに倉のあった場所に、大きな部屋を一つ整えてやります（*ネヘミヤ記* 13:4-5）。
+
+## 家具は外へ
+
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]はそこにいませんでした。王のもとへ戻っていたのです。帰って来て、彼はʾÈlyāshīvのしたことを知ります（*ネヘミヤ記* 13:7）。「*わたしは[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]の家の道具をすべて、部屋の外へ投げ出した*」（*ネヘミヤ記* 13:8）。それから、そこに捧げ物と香を戻させます。
+
+この時代の[[ʾElyashiv-fils-de-Yoyaqim|大kohén]]も[[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]といいます。同じ人でしょうか。この書はここでは「*その**kohén**は*」と言うだけで、どちらとも決めていません。
+
+## 同じ名の人
+
+ほかに8人がこの名を持っています。
+
+- [[ʾElyashiv-de-la-famille-de-Zattuʾ|ʾÈlyāshīv、Zattūʾの一族の人]]
+- [[ʾElyashiv-de-la-seconde-famille-de-Bani|ʾÈlyāshīv、Bānīの第二の一族の人]]
+- [[ʾElyashiv-chanteur-marie-à-une-etrangere|ʾÈlyāshīv、よその国の女性をめとった歌い手]]
+- [[ʾElyashiv-fils-de-Yoyaqim|ʾÈlyāshīv、Yōyāqīmの息子]]
+- [[ʾElyashiv-fils-de-ʾElyoʿenay|ʾÈlyāshīv、ʾÈlyōʿénayの息子]]
+- [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv、第十一の組のkohén]]
+- [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv、Yəhōḥānānの父]]
+- [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv、羊の門を建てる人]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֶלְיָשִׁיבの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · אֶלְיָשִׁיב
+
+この名を持つ人は何人もいます。475番は、その全員に共通の番号です。

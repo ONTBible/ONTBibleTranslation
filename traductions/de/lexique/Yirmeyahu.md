@@ -9,7 +9,7 @@
 - *h*: ein richtiger Hauch, wie in „Haus“.
 - *u*: wie in „gut“.
 
-## Der shém
+## Der **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) — ein Verb und *Yāhū*. Aber ==welches Verb? Der Name sagt es nicht==, und die ONT legt sich nicht fest. Man liest darin *řūm* (רוּם) — ==**YHWH** erhöht==. Man liest darin auch *řāmāh* (רָמָה), das Verb für das, was man schleudert, für das Pferd und seinen Reiter, die ins Meer geworfen werden: ==**YHWH** schleudert== oder ==**YHWH** gründet==, wie man einen Eckstein setzt. Wieder andere verstehen ==**YHWH** löst==.
 
@@ -17,7 +17,7 @@ Alle Lesarten nennen eine Bewegung von **YHWH**, und ==keine spricht von dem, de
 
 ## Das Kind, das nicht reden kann
 
-Er ist Sohn von Ḥilqiyyāhū, ==aus einer Familie von **kohén**==, ansässig in [[ʿAnatot|ʿĂnāthōth]], im Land [[Binyāmīn]], etwa eine Stunde Fußweg nördlich von [[Yerushalayim|Yəřūshālayim]] (*Jeremia* 1:1). Das Wort kommt zu ihm im dreizehnten Jahr des Königs [[Yoʾshiyyāhū]].
+Er ist Sohn von [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]], ==aus einer Familie von **kohén**==, ansässig in [[ʿAnatot|ʿĂnāthōth]], im Land [[Binyāmin]], etwa eine Stunde Fußweg nördlich von [[Yerushalayim|Yəřūshālayim]] (*Jeremia* 1:1). Das Wort kommt zu ihm im dreizehnten Jahr des Königs [[Yoʾshiyyāhū]].
 
 Es beginnt vor ihm: „*Bevor ich dich im Mutterleib formte, habe ich dich gekannt*“ — *yātsař*, die Bewegung des Töpfers, und *yādaʿ*, das Kennen von innen. „*Ich habe dich eingesetzt als* **nāvīʾ** *für die* **gōyim**“ (*Jeremia* 1:5).
 
@@ -29,9 +29,9 @@ Dann eine Szene des Lernens. „*Was siehst du?*“ — einen Mandelzweig, *shā
 
 Sein Auftrag passt in sechs Verben, ==vier zum Auflösen und zwei zum Machen==: ausreißen, einreißen, vernichten, umstürzen — bauen, pflanzen (*Jeremia* 1:10). Fast sein ganzes Leben wird er in den ersten vier verbringen.
 
-Vierzig Jahre lang kündigt er den Fall der Stadt an, unter fünf Königen. Man schlägt ihn, man legt ihn in den Block, man lässt ihn an Seilen in eine Zisterne ohne Wasser hinab, wo ==er im Schlamm versinkt== (*Jeremia* 38:6). Ein Fremder, ʿÈvèd-Mèlèkh, der Kūshī, zieht ihn mit alten Lumpen heraus.
+Vierzig Jahre lang kündigt er den Fall der Stadt an, unter fünf Königen. Man schlägt ihn, man schließt ihn in den Block, man lässt ihn an Seilen in eine Zisterne ohne Wasser hinab, wo ==er im Schlamm versinkt== (*Jeremia* 38:6). Ein Fremder, [[ʿEved-Melekh|ʿÈvèd Mèlèkh]] der Kūshī, zieht ihn mit alten Lumpen wieder heraus.
 
-Eines Tages kündigt [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] vor dem ganzen Volk an, dass das Exil in zwei Jahren endet. Yiřməyāhū antwortet „*ʾāmén*“: So soll es sein, wenn es wahr ist (*Jeremia* 28:6). Da nimmt Ḥănanyāh ihm das hölzerne Joch ab, das er am Hals trug, und zerbricht es. ==Er antwortet nichts und geht== (28:10-11). Dann kommt das Wort zu ihm, und er geht zurück, um es zu sagen: anstelle des Holzes ==ein Joch aus Eisen== (28:13).
+Eines Tages kündigt [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] vor dem ganzen Volk an, dass das Exil in zwei Jahren endet. Yiřməyāhū antwortet „*ʾāmén*“: So soll es sein, wenn es wahr ist (*Jeremia* 28:6). Da nimmt [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] ihm das hölzerne Joch ab, das er am Hals trug, und zerbricht es. ==Er antwortet nichts und geht== (28:10-11). Dann kommt das Wort zu ihm, und er geht zurück, um es zu sagen: anstelle des Holzes ==ein Joch aus Eisen== (28:13).
 
 Und während der Belagerung ==kauft er ein Feld== in [[ʿAnatot|ʿĂnāthōth]], ==in einem Land, das schon verloren ist==. Er wiegt das Silber ab, schreibt den Vertrag, versiegelt ihn vor Zeugen und lässt ihn von [[Bāřūkh]] in ein **kəlī** aus Ton legen, ==damit er viele Tage hält==. Der Text sagt, warum: „*Man wird in diesem Land noch Häuser, Felder und Weinberge kaufen*“ (*Jeremia* 32:15).
 
@@ -55,7 +55,7 @@ Der für ihn schreibt: [[Bāřūkh]], Sohn von [[Néřiyyāhū]] (*Jeremia* 36:4
 
 Die ihm widersprechen: [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] und der König [[Yehoyaqim|Yəhōyāqīm]], der seine Schriftrolle verbrennt.
 
-Die Könige seiner Zeit: [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — und [[Nevukhadnettsar|Nəvūkhadnèʾttsař]], den **YHWH** durch seinen Mund *mein Knecht* nennt (*Jeremia* 27:6).
+Die Könige seiner Zeit: [[Yoʾshiyyāhū]], [[Yehoyaqim|Yəhōyāqīm]], [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] — und [[Nevukhadnettsar|Nəvūkhadnètstsař]], den **YHWH** durch seinen Mund *meinen Knecht* nennt (*Jeremia* 27:6).
 
 Der, dessen Andenken ihn schützt, an einem Tag, an dem man seinen Tod will: [[Mīkhāh]] (*Jeremia* 26:18).
 
@@ -65,7 +65,7 @@ Vier weitere Personen tragen ihn.
 
 - [[Yirmeyahu-de-Livnah|Yiřməyāhū von Livnāh]]
 - [[Yirmeyahu-archer-de-Binyamin|Yiřməyāhū, Bogenschütze aus Binyāmin]]
-- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, der zehnte der Anführer von Gād]]
+- [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū, das zehnte der Oberhäupter von Gād]]
 - [[Yirmeyahu-fils-de-Ḥavatstsinyah|Yiřməyāhū, Sohn von Ḥăvatstsinyāh]]
 
 ## Woher wir das wissen

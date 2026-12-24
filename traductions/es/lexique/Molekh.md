@@ -6,7 +6,7 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Molèkh* / מֹלֶךְ) — Moloc. ==Las consonantes de *mèlèkh*==, el rey, con otras vocales. El nombre aparece ocho veces con estas vocales, y siete veces con el artículo: *la-Molèkh*, ==al Molèkh==.
 
@@ -14,7 +14,7 @@ Lo que designa este nombre se ==discute==. Tres lecturas tienen cada una su apoy
 
 - ==un dios llamado «el Rey»==, al que los escribas que anotaron las vocales habrían dado las de *boshèth* (בֹּשֶׁת), la vergüenza. Abraham Geiger lo propuso en 1857. El apoyo: algunos nombres propios hechos con [[Baʿal]] se escriben en otros lugares con *boshèth*. Pero ningún texto describe ese cambio de vocales, y hay estudiosos que lo juzgan forzado;
 - ==un dios del mundo de abajo==. Las tablillas de Ugarit conocen un dios *Mlk*, y Mesopotamia un *Malik*, dos veces asimilado a Nergal, que reina sobre los muertos;
-- ==un sacrificio, no un dios==. En las inscripciones púnicas de África del Norte, *mlk* designa una clase de ofrenda, y *la-Molèkh* significaría «en ofrenda *mlk*». Otto Eissfeldt lo propuso en 1935. Una dificultad: *Levítico* 20:5 habla de correr «*tras el Molèkh*», y no se corre tras una ofrenda.
+- ==un sacrificio, no un dios==. En las inscripciones púnicas del septentrión de África, *mlk* designa una clase de ofrenda, y *la-Molèkh* significaría «en ofrenda *mlk*». Otto Eissfeldt lo propuso en 1935. Una dificultad: *Levítico* 20:5 habla de correr «*tras el Molèkh*», y no se corre tras una ofrenda.
 
 La Septuaginta lee ahí un título: en *Levítico* 18:21 traduce *arkhōn* (ἄρχων), ==el jefe==. En *2 Reyes* 23:10 conserva el nombre: *Molokh*.
 
@@ -24,7 +24,7 @@ Ningún versículo describe al Molèkh. No se le da ni relato, ni estatua, ni pa
 
 El gesto tiene un lugar: el [[Tofet|Tofèth]], en el valle de [[Hinnom|Bèn-Hinnom]], al pie de [[Yerushalayim|Yəřūshālayim]]. [[Yoʾshiyyāhū]] lo vuelve impuro ==para que nadie haga pasar allí a su hijo== (*2 Reyes* 23:10).
 
-La Torá lo prohíbe vinculándolo con el **Shém**: dar de la propia semilla para hacerla pasar al Molèkh es ==profanar el **Shém**== de su **ʾĔlohīm** (*Levítico* 18:21). Y [[Yirmeyahu|Yiřməyāhū]] hace decir a **YHWH** una frase muy dura: ese gesto, ==«no lo ordené, y no subió a mi **lév**»== (*Jeremías* 32:35).
+La *Tōřāh* lo prohíbe vinculándolo con el **Shém**: dar de la propia semilla para hacerla pasar al Molèkh es ==profanar el **Shém**== de su **ʾĔlohīm** (*Levítico* 18:21). Y [[Yirmeyahu|Yiřməyāhū]] hace decir a **YHWH** una frase muy dura: ese gesto, ==«no lo ordené, y no subió a mi **lév**»== (*Jeremías* 32:35).
 
 En *1 Reyes* 11:7, el Molèkh es ==el horror de los hijos de [[ʿAmmōn]]== — allí donde los versículos vecinos nombran a [[Milkom]]. Un dios con dos nombres, o dos dioses: el texto no lo dice.
 

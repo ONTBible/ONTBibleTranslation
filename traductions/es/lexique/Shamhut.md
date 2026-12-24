@@ -10,13 +10,13 @@
 - *u*: como en «luna».
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Shamhūth* / שַׁמְהוּת): no se sabe qué significa este nombre.
 
 ## El quinto mes
 
-Shamhūth es el **sař**, el jefe, de la tropa del quinto mes: 24 000 hombres (*1 Crónicas* 27:8). Se lo llama *Yizřāḥ*, probablemente de la familia de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], en la tribu de Yəhūdāh. Casi todos los jefes de los doce meses se encuentran entre los combatientes célebres de Dāwid. Su nombre exacto no está ahí. En cambio, se lee un Shammōth (*1 Crónicas* 11:27) y un Shammāh (*2 Samuel* 23:25). Quizá sea el mismo hombre.
+Shamhūth es el **sař**, el jefe, de la tropa del quinto mes: 24 000 hombres (*1 Crónicas* 27:8). Se lo llama [[Zeraḥ-fils-de-Yehudah|Yizřāḥ]], probablemente de la familia de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], en la tribu de [[Yehudah|Yəhūdāh]]. Casi todos los jefes de los doce meses se encuentran entre los combatientes célebres de [[Dawid|Dāwid]]. Su nombre exacto no está ahí. En cambio, se lee un [[Shammah-le-Ḥarodi|Shammōth]] (*1 Crónicas* 11:27) y un [[Shammah-le-Ḥarodi|Shammāh]] (*2 Samuel* 23:25). Quizá sea el mismo hombre.
 
 ## Cómo lo sabemos
 

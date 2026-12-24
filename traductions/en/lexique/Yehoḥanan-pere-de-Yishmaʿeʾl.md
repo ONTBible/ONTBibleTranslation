@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) means “**YHWH** has shown his favor”.
 
 ## A name in the list of officers
 
-Yəhōḥānān is the father of [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]], one of the five commanders of a hundred men who help the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] to give the kingdom back to the young Yōʾāsh (*2 Chronicles* 23:1).
+Yəhōḥānān is the father of [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]], one of the five commanders of a hundred men who help the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] to give the kingdom back to the young [[Yoʾash|Yōʾāsh]] (*2 Chronicles* 23:1).
 
-A [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]] already commanded a large troop under the **mèlèkh** Yəhōshāfāt, about one generation earlier (*2 Chronicles* 17:15). An officer's son who became an officer: that would be possible. The text does not say whether he is the same man.
+A [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān]] already commanded a large troop under the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], about one generation earlier (*2 Chronicles* 17:15). An officer's son who became an officer: that would be possible. The text does not say whether he is the same man.
 
 ## See also
 
@@ -25,11 +25,10 @@ Son: [[Yishmaʿeʾl-fils-de-Yehoḥanan|Yishmāʿéʾl]].
 
 ## The same name
 
-Nine other people bear it.
+Eight other people bear it.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer of Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]

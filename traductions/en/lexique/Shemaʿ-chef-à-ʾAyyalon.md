@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). It is a Hebrew word: what is heard, a piece of news, a rumor. It comes from *shāmaʿ*, to hear.
 
 ## The valley where the moon stopped
 
-ʾAyyālōn is a town above a valley. Yəhōshuaʿ had asked the moon to stay still there (*Joshua* 10:12). Shèmaʿ is one of its leaders, with [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Together, they drive out the people of Gath, a city of the Pəlishtīm (*1 Chronicles* 8:13).
+[[ʾAyyalon|ʾAyyālōn]] is a town above a valley. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had asked the moon to stay still there (*Joshua* 10:12). Shèmaʿ is one of its leaders, with [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Together, they drive out the people of [[Gat|Gath]], a city of the [[Pelishtim|Pəlishtīm]] (*1 Chronicles* 8:13).
 
-The sons of Bəřiʿāh are named right after. Those of Shèmaʿ are not. Yet further on, the list gives nine sons to a certain Shimʿī (*1 Chronicles* 8:19-21): the name is very close, and he may be the same man.
+The sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] are named right after. Those of Shèmaʿ are not. Yet further on, the list gives nine sons to a certain [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Chronicles* 8:19-21): the name is very close, and he may be the same man.
 
 ## See also
 

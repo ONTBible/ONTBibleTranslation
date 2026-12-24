@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
 (*Řohgāh* / רָהְגָּה). We do not know what this name means.
 
 ## A name that troubled the copyists
 
-Řohgāh is the second son of [[Shomer-fils-de-Ḥever|Shōméř]], in the tribe of ʾĀshéř (*1 Chronicles* 7:34). His name resembles no other. The written letters give one form, and the tradition has another one read, slightly different. The same thing happens to the name of his brother [[Ḥubbah|Ḥubbāh]], right after. This verse was hard to hand down.
+Řohgāh is the second son of [[Shomer-fils-de-Ḥever|Shōméř]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:34). His name resembles no other. The written letters give one form, and the tradition has another one read, slightly different. The same thing happens to the name of his brother [[Ḥubbah|Ḥubbāh]], right after. This verse was hard to hand down.
 
 ## See also
 

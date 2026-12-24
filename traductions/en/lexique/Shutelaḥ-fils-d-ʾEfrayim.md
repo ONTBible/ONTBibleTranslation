@@ -9,7 +9,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Shūthèlaḥ* / שׁוּתֶלַח). We do not know what this name means.
 
@@ -19,7 +19,7 @@ In the two lists that speak of him, Shūthèlaḥ comes first among the sons of 
 
 ## A name taken up again further on
 
-*1 Chronicles* 7:20 does not speak of ʿÉřān. The book follows another line: [[Bered|Bèřèd]], then several generations. At the end of this line, a descendant is again called [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]] (*1 Chronicles* 7:21).
+*1 Chronicles* 7:20 does not speak of [[ʿEran|ʿÉřān]]. The book follows another line: [[Bered|Bèřèd]], then several generations. At the end of this line, a descendant is again called [[Shutelaḥ-fils-de-Zavad|Shūthèlaḥ]] (*1 Chronicles* 7:21).
 
 The two lists do not necessarily contradict each other: each may have chosen a different son. The text does not say.
 

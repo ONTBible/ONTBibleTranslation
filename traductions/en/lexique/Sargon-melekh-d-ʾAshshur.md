@@ -7,21 +7,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Sařgōn* / סַרְגוֹן). In his own language, his name was said *Sharru-kin*. Hebrew writes it as it hears it.
 
 ## A single line
 
-He reigns over ʾAshshūř, the empire of the north. The book of *Isaiah* names him only once, to give a date: “*the year when the tařtān came to ʾAshdōd, when Sařgōn, **mèlèkh** of ʾAshshūř, sent him*” (*Isaiah* 20:1). The *tařtān* is the commander of his army. ʾAshdōd, a city by the sea, is attacked and taken.
+He reigns over [[ʾAssur|ʾAshshūř]], the empire of the north. The book of *Isaiah* names him only once, to give a date: “*the year when the tařtān came to [[ʾAshdod|ʾAshdōd]], when Sařgōn, **mèlèkh** of [[ʾAssur|ʾAshshūř]], sent him*” (*Isaiah* 20:1). The *tařtān* is the commander of his army. [[ʾAshdod|ʾAshdōd]], a city by the sea, is attacked and taken.
 
 It is then that [[Yeshaʿyahu|Yəshaʿyāhū]] walks naked and barefoot, for three years. In this way he shows how other peoples will be led away in their turn (*Isaiah* 20:2-4).
 
 ## What his own texts say
 
-His carved accounts have been found. He reigns from 722 to 705 BCE and boasts of having taken Shoməřōn and led away its inhabitants. [[Sanḥeriv|Sanḥéřīv]] is his son.
+His carved accounts have been found. He reigns from 722 to 705 BCE and boasts of having taken [[Shomron|Shoməřōn]] and led away its inhabitants. [[Sanḥeriv|Sanḥéřīv]] is his son.
 
-The book of *Kings* also tells of the end of Shoməřōn, but it says only “*the **mèlèkh** of ʾAshshūř*”, without giving a name (*2 Kings* 17:6).
+The book of *Kings* also tells of the end of [[Shomron|Shoməřōn]], but it says only “*the **mèlèkh** of [[ʾAssur|ʾAshshūř]]*”, without giving a name (*2 Kings* 17:6).
 
 ## How we know this
 

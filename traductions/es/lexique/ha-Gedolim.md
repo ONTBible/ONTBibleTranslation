@@ -9,13 +9,13 @@
 - *gue*: una *e* brevísima, casi comida.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ha-Gədōlīm* / הַגְּדוֹלִים) es una palabra corriente en hebreo: «los grandes». Es un nombre de hombre muy extraño, y quizá no lo sea.
 
 ## ¿Un hombre, o los grandes?
 
-[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] dirige a 128 **kohănīm** en Yəřūshālayim. El versículo lo llama «*hijo de ha-Gədōlīm*» (*Nehemías* 11:14). Se puede ver ahí el nombre de su padre. También se puede traducir «hijo de los grandes»: un hombre nacido en una familia importante. El hebreo se escribe de la misma manera en los dos casos, y el texto no da ningún otro detalle.
+[[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél]] dirige a 128 **kohănīm** en [[Yerushalayim|Yəřūshālayim]]. El versículo lo llama «*hijo de ha-Gədōlīm*» (*Nehemías* 11:14). Se puede ver ahí el nombre de su padre. También se puede traducir «hijo de los grandes»: un hombre nacido en una familia importante. El hebreo se escribe de la misma manera en los dos casos, y el texto no da ningún otro detalle.
 
 ## Ver también
 

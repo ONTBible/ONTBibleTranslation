@@ -10,7 +10,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shèmʾévèř* / שֶׁמְאֵבֶר), rey de [[Tsevoyim|Tsəvoyīm]]. No se sabe qué significa este nombre.
 

@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yāfīaʿ* / יָפִיעַ). The name looks like a verb that means “to shine, to appear in brightness”. It would mean “he shines”.
 
 ## A name for a son, a king and a village
 
-Yāfīaʿ is one of the sons of [[Dawid|Dāwid]] born in Yəřūshālayim. He always follows [[Nefeg-fils-de-Dawid|Nèfèg]] in the lists (*2 Samuel* 5:15; *1 Chronicles* 3:7). His mother is not named, and nothing is told about him.
+Yāfīaʿ is one of the sons of [[Dawid|Dāwid]] born in [[Yerushalayim|Yəřūshālayim]]. He always follows [[Nefeg-fils-de-Dawid|Nèfèg]] in the lists (*2 Samuel* 5:15; *1 Chronicles* 3:7). His mother is not named, and nothing is told about him.
 
-The name existed in the country long before him. A **mèlèkh** of Lākhīsh had it in the time of Yəhōshuaʿ (*Joshua* 10:3), and a village too.
+The name existed in the country long before him. A **mèlèkh** of [[Lakhish|Lākhīsh]] had it in the time of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Joshua* 10:3), and a village too.
 
 ## See also
 

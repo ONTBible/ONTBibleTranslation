@@ -9,7 +9,7 @@
 - *h*: at the end of the word, it is silent.
 - *gg*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥaggiyyāh* / חַגִּיָּה). The name means “feast of Yāh”. *Yāh* is a short form of **YHWH**.
 
@@ -17,7 +17,7 @@
 
 In Hebrew, *ḥag* refers to a great feast, one for which people go up to the sanctuary with their family. A child born in those days could receive a name like this one. The text does not say whether this was the case.
 
-Ḥaggiyyāh is of the tribe of Léwī, son of [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ]], in the family of Məřāřī (*1 Chronicles* 6:15 (6:30)). No one else bears this name in the Bible. That of the **nāvīʾ** Ḥaggay is very much like it.
+Ḥaggiyyāh is of the tribe of [[Lewi|Léwī]], son of [[Shimʿaʾ-fils-de-ʿUzzah|Shimʿāʾ]], in the family of [[Merari|Məřāřī]] (*1 Chronicles* 6:15 (6:30)). No one else bears this name in the Bible. That of the **nāvīʾ** [[Ḥaggai|Ḥaggay]] is very much like it.
 
 ## See also
 

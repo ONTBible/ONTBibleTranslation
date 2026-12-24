@@ -8,7 +8,7 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈshtōn* / אֶשְׁתּוֹן). We do not know what this name means.
 
@@ -16,7 +16,7 @@
 
 ʾÈshtōn is the son of [[Meḥir|Məḥīř]] and the grandson of [[Keluv-pere-de-Meḥir|Kəlūv]] (*1 Chronicles* 4:11). He has three sons. Their names, put into English, would be “house of Řāfāʾ”, “the lame man” and “supplication”.
 
-The list ends this way: “*these are the men of Řékhāh*” (*1 Chronicles* 4:12). Řékhāh is named nowhere else. It was probably a village of Yəhūdāh. So we know who its first families were, but no longer where it stood.
+The list ends this way: “*these are the men of [[Rekhah|Řékhāh]]*” (*1 Chronicles* 4:12). [[Rekhah|Řékhāh]] is named nowhere else. It was probably a village of [[Yehudah|Yəhūdāh]]. So we know who its first families were, but no longer where it stood.
 
 ## See also
 

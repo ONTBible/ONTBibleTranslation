@@ -7,15 +7,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bidqař* / בִּדְקַר). We do not know what this name means.
 
 ## A memory shared by two soldiers
 
-Bidqař is Yéhūʾ's officer. Yéhūʾ has just killed Yəhōřām, **mèlèkh** of Yisřāʾél, with an arrow, in his chariot. He asks Bidqař to take the body and throw it into the field of [[Navot|Nāvōth]], the man who had been killed so that his vineyard could be taken.
+Bidqař is [[Yehuʾ|Yéhūʾ]]'s officer. [[Yehuʾ|Yéhūʾ]] has just killed [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]], with an arrow, in his chariot. He asks Bidqař to take the body and throw it into the field of [[Navot|Nāvōth]], the man who had been killed so that his vineyard could be taken.
 
-Then he reminds him of their past: “*Remember: you and I were riding side by side behind [[ʾAḥʾav|ʾAḥʾāv]], his father*” (*2 Kings* 9:25). That day, **YHWH** had announced that the blood of Nāvōth would be paid for in this very field. The text reports no answer from Bidqař.
+Then he reminds him of their past: “*Remember: you and I were riding side by side behind [[ʾAḥʾav|ʾAḥʾāv]], his father*” (*2 Kings* 9:25). That day, **YHWH** had announced that the blood of [[Navot|Nāvōth]] would be paid for in this very field. The text reports no answer from Bidqař.
 
 ## How we know this
 

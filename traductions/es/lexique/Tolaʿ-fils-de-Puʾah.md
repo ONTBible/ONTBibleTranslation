@@ -6,15 +6,15 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Tōlāʿ* / תּוֹלָע). El nombre significa «gusano». Con la misma palabra se llamaba a un pequeño insecto del que se sacaba un tinte rojo.
 
 ## Veintitrés años en dos versículos
 
-Después del reinado sangriento de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ «*se levantó para salvar a Yisřāʾél*» (*Jueces* 10:1). El texto no dice de qué enemigo. Es de la tribu de Yissākhāř, pero vive en Shāmīř, en la montaña de ʾÈfřayim.
+Después del reinado sangriento de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ «*se levantó para salvar a [[Yisraʾel|Yisřāʾél]]*» (*Jueces* 10:1). El texto no dice de qué enemigo. Es de la tribu de [[Yissakhar|Yissākhāř]], pero vive en [[Shamir-ville-d-ʾEfrayim|Shāmīř]], en la montaña de [[ʾEfrayim|ʾÈfřayim]].
 
-==Juzga a Yisřāʾél veintitrés años==: decide los pleitos y conduce al pueblo. Muere y lo entierran en Shāmīř (*Jueces* 10:2). No se cuenta ninguna batalla ni ninguna palabra suya.
+==Juzga a [[Yisraʾel|Yisřāʾél]] veintitrés años==: decide los pleitos y conduce al pueblo. Muere y lo entierran en [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Jueces* 10:2). No se cuenta ninguna batalla ni ninguna palabra suya.
 
 ## Ver también
 

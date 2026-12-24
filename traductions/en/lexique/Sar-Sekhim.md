@@ -9,15 +9,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Sař-Səkhīm* / שַׂרְ־סְכִים) is a name from Bāvèl. We do not know what it means.
+(*Sař-Səkhīm* / שַׂרְ־סְכִים) is a name from [[Bavel|Bāvèl]]. We do not know what it means.
 
 ## Seated at the Middle Gate
 
-The wall of Yəřūshālayim has been opened. The leaders of the **mèlèkh** of Bāvèl come in and sit down at the Middle Gate (*Jeremiah* 39:3). To sit at the gate of a city is to command there.
+The wall of [[Yerushalayim|Yəřūshālayim]] has been opened. The leaders of the **mèlèkh** of [[Bavel|Bāvèl]] come in and sit down at the Middle Gate (*Jeremiah* 39:3). To sit at the gate of a city is to command there.
 
-Sař-Səkhīm is in the list, followed by the title *řav-sāřīs*, “chief of the men of the palace”. The foreign names follow one another without a clear break. Some attach to his name the word before it, *Nəvō*, a god of Bāvèl: he would then be called Nəvū-Sař-Səkhīm.
+Sař-Səkhīm is in the list, followed by the title *řav-sāřīs*, “chief of the men of the palace”. The foreign names follow one another without a clear break. Some attach to his name the word before it, [[Nevo-dieu-de-Bavel|Nəvō]], a god of [[Bavel|Bāvèl]]: he would then be called Nəvū-Sař-Səkhīm.
 
 ## How we know this
 

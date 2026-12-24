@@ -6,13 +6,13 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʿŌfay* / עוֹפַי) hace pensar en *ʿōf*, «ave». Los escribas anotaron que había que leerlo de otro modo: ʿÉfay.
 
 ## El padre de varios comandantes
 
-ʿŌfay viene de Nətofāh, una población cercana a Béth Lèḥèm. Sus hijos mandan a hombres armados que se quedaron en el campo después de la caída de Yəřūshālayim. Van a Mitspāh a ver al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jeremías* 40:8).
+ʿŌfay viene de [[Netofah|Nətofāh]], una población cercana a [[Beit-Leḥem|Béth Lèḥèm]]. Sus hijos mandan a hombres armados que se quedaron en el campo después de la caída de [[Yerushalayim|Yəřūshālayim]]. Van a [[Mitspah|Mitspāh]] a ver al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] (*Jeremías* 40:8).
 
 El texto no dice ni sus nombres, ni cuántos eran. *2 Reyes* 25:23 cuenta la misma visita sin hablar de ʿŌfay.
 

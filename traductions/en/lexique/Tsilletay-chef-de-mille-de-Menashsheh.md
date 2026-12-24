@@ -9,13 +9,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tsilləthay* / צִלְּתַי) is perhaps linked to *tsél*, shade, the kind where you take shelter from the sun.
 
 ## Changing sides
 
-Tsilləthay closes the list of the seven commanders of Mənashshèh who go over to [[Dawid|Dāwid]] (*1 Chronicles* 12:21 (12:20)). The moment matters. Shāʾūl is still **mèlèkh**, king, and he is about to do battle with the Pəlishtīm. Tsilləthay commands a thousand men, and he chooses the other side. The book says of these commanders that they were “*all valiant **gibbōřīm***”, powerful fighters (*1 Chronicles* 12:22 (12:21)). Others then arrive every day, until they form a great camp.
+Tsilləthay closes the list of the seven commanders of [[Menashsheh|Mənashshèh]] who go over to [[Dawid|Dāwid]] (*1 Chronicles* 12:21 (12:20)). The moment matters. [[Shaʾul-fils-de-Qish|Shāʾūl]] is still **mèlèkh**, king, and he is about to do battle with the [[Pelishtim|Pəlishtīm]]. Tsilləthay commands a thousand men, and he chooses the other side. The book says of these commanders that they were “*all valiant **gibbōřīm***”, powerful fighters (*1 Chronicles* 12:22 (12:21)). Others then arrive every day, until they form a great camp.
 
 ## The same name
 

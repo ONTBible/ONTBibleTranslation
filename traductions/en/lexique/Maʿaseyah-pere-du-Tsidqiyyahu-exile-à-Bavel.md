@@ -8,15 +8,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Named in a letter
 
-A letter leaves Yəřūshālayim for the exiles in Bāvèl. It is aimed at two men who speak falsely in the name of **YHWH**, and it identifies them by their fathers' names, so that no one will be mistaken. One of them is [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]], “*son of Maʿăséyāh*” (*Jeremiah* 29:21).
+A letter leaves [[Yerushalayim|Yəřūshālayim]] for the exiles in [[Bavel|Bāvèl]]. It is aimed at two men who speak falsely in the name of **YHWH**, and it identifies them by their fathers' names, so that no one will be mistaken. One of them is [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]], “*son of Maʿăséyāh*” (*Jeremiah* 29:21).
 
-It was necessary to be precise: the **mèlèkh** of Yəhūdāh was also called Tsidqiyyāhū. We know nothing else about Maʿăséyāh.
+It was necessary to be precise: the **mèlèkh** of [[Yehudah|Yəhūdāh]] was also called [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. We know nothing else about Maʿăséyāh.
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yəkholyāhū* / יְכָלְיָהוּ). The name means “Yāhū was able”, he was capable of it. *Yāhū* is a short form of **YHWH**.
 
 ## A woman of Yəřūshālayim
 
-Yəkholyāhū was born in Yəřūshālayim. She married the **mèlèkh** [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]. Their son, [[ʿUzziyyahu|ʿUzziyyāhū]], is also called ʿĂzařyāhū.
+Yəkholyāhū was born in [[Yerushalayim|Yəřūshālayim]]. She married the **mèlèkh** [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]. Their son, [[ʿUzziyyahu|ʿUzziyyāhū]], is also called [[ʿUzziyyahu|ʿĂzařyāhū]].
 
-Men of the city kill ʾĂmatsyāhū, and the people takes this son, sixteen years old, to make him **mèlèkh**. He reigns fifty-two years (*2 Kings* 15:2). It is at the beginning of this long reign that his mother is named, here and in *2 Chronicles* 26:3. The text tells nothing about her.
+Men of the city kill [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], and the people takes this son, sixteen years old, to make him **mèlèkh**. He reigns fifty-two years (*2 Kings* 15:2). It is at the beginning of this long reign that his mother is named, here and in *2 Chronicles* 26:3. The text tells nothing about her.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) significa «Dios es auxilio».
 
 ## Los barcos rotos
 
-Yəhōshāfāt, **mèlèkh** de Yəhūdāh, se asocia con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. Mandan construir barcos en el puerto de ʿÈtsyōn Gāvèř, para ir hasta Tařshīsh, muy lejos por el mar.
+[[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]], se asocia con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Mandan construir barcos en el puerto de [[ʿEtsyon-Gever|ʿÈtsyōn Gāvèř]], para ir hasta [[Tarshish|Tařshīsh]], muy lejos por el mar.
 
-ʾĔlīʿèzèř viene de la ciudad de Māřéshāh. Le lleva a Yəhōshāfāt una palabra de reproche: «*Porque te uniste con ʾĂḥazyāhū, **YHWH** ha roto lo que hiciste*» (*2 Crónicas* 20:37). ==Los barcos se rompen, y ninguno sale hacia Tařshīsh.== El libro no vuelve a hablar de ʾĔlīʿèzèř.
+ʾĔlīʿèzèř viene de la ciudad de [[Mareshah-ville-de-Yehudah|Māřéshāh]]. Le lleva a [[Yehoshafat|Yəhōshāfāt]] una palabra de reproche: «*Porque te uniste con ʾĂḥazyāhū, **YHWH** ha roto lo que hiciste*» (*2 Crónicas* 20:37). ==Los barcos se rompen, y ninguno sale hacia [[Tarshish|Tařshīsh]].== El libro no vuelve a hablar de ʾĔlīʿèzèř.
 
 ## Ver también
 

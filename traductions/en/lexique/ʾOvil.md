@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾŌvīl* / אוֹבִיל). The name may mean “camel driver”.
 
 ## A Yishməʿéʾlī and his camels
 
-For his camels, Dāwid chooses a man who knows them. ʾŌvīl is a Yishməʿéʾlī, a descendant of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*1 Chronicles* 27:30). This people of the desert has long traded with camels. It is one of their caravans that the brothers of Yōséf see, loaded with fragrant resins, on the road to Mitsřayim (*Genesis* 37:25). If his name does mean “camel driver”, it was perhaps also the name of his trade.
+For his camels, [[Dawid|Dāwid]] chooses a man who knows them. ʾŌvīl is a [[Yishmaʿeʾl|Yishməʿéʾlī]], a descendant of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*1 Chronicles* 27:30). This people of the desert has long traded with camels. It is one of their caravans that the brothers of [[Yosef-fils-de-Yaʿaqov|Yōséf]] see, loaded with fragrant resins, on the road to [[Mitsrayim|Mitsřayim]] (*Genesis* 37:25). If his name does mean “camel driver”, it was perhaps also the name of his trade.
 
 ## How we know this
 

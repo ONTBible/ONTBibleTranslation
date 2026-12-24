@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) is a question: “who is like God?”
 
 ## From the tribe of Yissākhāř
 
-Mīkhāʾél is the father of [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], chief of the tribe of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] in the time of Dāwid (*1 Chronicles* 27:18). His name is borne by eleven people in the Bible. The best known is not a man: in the book of *Daniel*, [[Mikhaʾel|Mīkhāʾél]] is a **sař**, a chief, who fights for the people of Dāniyyéʾl (*Daniel* 10:13). Another Mīkhāʾél is also from Yissākhāř (*1 Chronicles* 7:3). Nothing connects the two.
+Mīkhāʾél is the father of [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], chief of the tribe of [[Yissakhar|Yissākhāř]] in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:18). His name is borne by eleven people in the Bible. The best known is not a man: in the book of *Daniel*, [[Mikhaʾel|Mīkhāʾél]] is a **sař**, a chief, who fights for the people of [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 10:13). Another [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél]] is also from [[Yissakhar|Yissākhāř]] (*1 Chronicles* 7:3). Nothing connects the two.
 
 ## See also
 

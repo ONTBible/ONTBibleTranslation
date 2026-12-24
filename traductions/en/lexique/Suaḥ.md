@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Sūaḥ* / סוּחַ). It is not clear what this name means.
 
 ## At the head of the eleven
 
-When the book lists the sons of [[Tsofaḥ|Tsōfaḥ]], it begins with Sūaḥ (*1 Chronicles* 7:36). This is usually the place of the eldest, but the verse does not say so. The family belongs to the tribe of ʾĀshéř. After Sūaḥ come ten brothers, and none bears a name that resembles his.
+When the book lists the sons of [[Tsofaḥ|Tsōfaḥ]], it begins with Sūaḥ (*1 Chronicles* 7:36). This is usually the place of the eldest, but the verse does not say so. The family belongs to the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. After Sūaḥ come ten brothers, and none bears a name that resembles his.
 
 ## See also
 

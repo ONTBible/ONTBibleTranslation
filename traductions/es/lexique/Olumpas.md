@@ -7,15 +7,15 @@
 - *ü*: los labios dicen *u* y la lengua dice *i*, como en el francés *lune*.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Olumpas* / Ὀλυμπᾶς). Es probablemente la forma corta de un nombre griego formado sobre *Olumpos*, la montaña donde los griegos situaban a sus dioses.
 
 ## El último nombrado
 
-Shāʾūl saluda una por una a personas de Rōmē, a lo largo de trece versículos. ==Olumpas es la última persona a quien llama por su nombre== (*Romanos* 16:15). Después de él, solo quedan «*todos los que están con ellos*».
+[[Shaʾul-de-Tarsos|Shāʾūl]] saluda una por una a personas de [[Rome|Rōmē]], a lo largo de trece versículos. ==Olumpas es la última persona a quien llama por su nombre== (*Romanos* 16:15). Después de él, solo quedan «*todos los que están con ellos*».
 
-Luego Shāʾūl amplía: «*Salúdense unos a otros*» (*Romanos* 16:16). No se sabe qué hacía Olumpas, ni qué vínculo tenía con [[Nereus|Nēreus]], a quien se nombra justo antes que a él.
+Luego [[Shaʾul-de-Tarsos|Shāʾūl]] amplía: «*Salúdense unos a otros*» (*Romanos* 16:16). No se sabe qué hacía Olumpas, ni qué vínculo tenía con [[Nereus|Nēreus]], a quien se nombra justo antes que a él.
 
 ## Cómo lo sabemos
 

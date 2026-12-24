@@ -6,15 +6,15 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל). The name means “**YHWH** is God”. *Yō* is a short form of **YHWH**.
 
 ## A line that ends in exile
 
-The book of *Chronicles* has just named the four sons of Řəʾūvén. Then it moves on to Yōʾél, without saying which of the four he descends from.
+The book of *Chronicles* has just named the four sons of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Then it moves on to Yōʾél, without saying which of the four he descends from.
 
-Seven generations follow, from father to son (*1 Chronicles* 5:4-6). The last is that of [[Beʾerah|Bəʾéřāh]], the leader of the tribe. ==The **mèlèkh** of ʾAshshūř takes him away into exile.== It is probably in order to reach him that the list starts from Yōʾél.
+Seven generations follow, from father to son (*1 Chronicles* 5:4-6). The last is that of [[Beʾerah|Bəʾéřāh]], the leader of the tribe. ==The **mèlèkh** of [[ʾAssur|ʾAshshūř]] takes him away into exile.== It is probably in order to reach him that the list starts from Yōʾél.
 
 ## See also
 

@@ -8,11 +8,11 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-==El mismo **shém**== que el del hijo de ʾAhăřon, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: **ʾÉl**, y *ʿāzař* (*ʿāzař* / עָזַר) — ==socorrer, venir en ayuda==. ==**ʾÉl** ha socorrido.==
+==El mismo **shém**== que el del hijo de [[ʾAharon|ʾAhăřon]], [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: **ʾÉl**, y *ʿāzař* (*ʿāzař* / עָזַר) — ==socorrer, venir en ayuda==. ==**ʾÉl** ha socorrido.==
 
-El griego lo escribe Λάζαρος, *Lazaros*. Viene de una ==forma acortada== del nombre, *Laʿzāř*: el principio, *ʾÈ-*, ha caído. Josefo también conoce a un «*hijo de Lázaro*» en Yəřūshālayim, durante el asedio. El español separó después «Eleazar» y «Lázaro», como si hubiera dos nombres. ==Solo hay uno==: el hombre de Béth-ʿAnyāh lleva el nombre del **kohén** que sucedió a ʾAhăřon.
+El griego lo escribe Λάζαρος, *Lazaros*. Viene de una ==forma acortada== del nombre, *Laʿzāř*: el principio, *ʾÈ-*, ha caído. Josefo también conoce a un «*hijo de Lázaro*» en [[Yerushalayim|Yəřūshālayim]], durante el asedio. El español separó después «Eleazar» y «Lázaro», como si hubiera dos nombres. ==Solo hay uno==: el hombre de [[Beit-Anyah|Béth-ʿAnyāh]] lleva el nombre del **kohén** que sucedió a [[ʾAharon|ʾAhăřon]].
 
 ## La casa de Béth-ʿAnyāh
 
@@ -22,7 +22,7 @@ Tres personas tienen allí una casa: Marta, su hermana [[Miryam-de-Beit-Anyah|Mi
 
 ʾÈlʿāzāř cae enfermo, y sus hermanas mandan decir a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «*el que tú amas está enfermo*» (11:3). Él se queda todavía dos días donde está (11:6).
 
-Cuando llega, ==el muerto está en la tumba desde hace cuatro días== (11:17). Yéshūaʿ llora (11:35). Manda quitar la piedra, y Marta advierte: «*ya huele*» (11:39).
+Cuando llega, ==el muerto está en la tumba desde hace cuatro días== (11:17). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] llora (11:35). Manda quitar la piedra, y Marta advierte: «*ya huele*» (11:39).
 
 Luego grita con voz fuerte: «*¡ʾÈlʿāzāř, ven afuera!*» (11:43). El muerto sale, ==con los pies y las manos atados con vendas==, el rostro envuelto en un paño. «*Desátenlo, y déjenlo ir*» (11:44).
 
@@ -30,15 +30,15 @@ El relato no señala lo que dice su nombre.
 
 ## Después
 
-Seis días antes del Pèsaḥ, se da una comida en Béth-ʿAnyāh. Marta sirve, y ʾÈlʿāzāř está ==entre los que se sientan a la mesa== con Yéshūaʿ (12:1-2). Viene una multitud, ==no solo por Yéshūaʿ, sino para ver a ʾÈlʿāzāř== (12:9). Y los jefes de los **kohănīm** deciden darle muerte también a él, porque a causa de él muchos se iban y daban su confianza a Yéshūaʿ (12:10-11).
+Seis días antes del Pèsaḥ, se da una comida en [[Beit-Anyah|Béth-ʿAnyāh]]. Marta sirve, y ʾÈlʿāzāř está ==entre los que se sientan a la mesa== con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (12:1-2). Viene una multitud, ==no solo por [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], sino para ver a ʾÈlʿāzāř== (12:9). Y los jefes de los **kohănīm** deciden darle muerte también a él, porque a causa de él muchos se iban y daban su confianza a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (12:10-11).
 
 El texto no dice qué fue de él.
 
 ## Ver también
 
-El mismo **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, hijo de ʾAhăřon]], el **kohén** cuyo nombre lleva; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]], el personaje de una parábola — otro distinto de él; [[ʾElʿazar-l-exorciste]].
+El mismo **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, hijo de ʾAhăřon]], el **kohén** cuyo nombre lleva; [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř, el pobre]], el personaje de una parábola — otro distinto de él; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, el exorcista]].
 
-Los de Béth-ʿAnyāh: Marta, [[Miryam-de-Beit-Anyah|Miřyām]], y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La aldea: [[Beit-Anyah|Béth-ʿAnyāh]].
+Los de [[Beit-Anyah|Béth-ʿAnyāh]]: Marta, [[Miryam-de-Beit-Anyah|Miřyām]], y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La aldea: [[Beit-Anyah|Béth-ʿAnyāh]].
 
 ## El mismo nombre
 

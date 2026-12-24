@@ -6,23 +6,23 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yōvāv* / יוֹבָב). No se sabe qué significa este nombre.
 
 ## De Botsřāh
 
-Yōvāv es el segundo **mèlèkh**, el segundo rey de ʾĔdōm. Ocupa el lugar de [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], que acaba de morir (*Génesis* 36:33).
+Yōvāv es el segundo **mèlèkh**, el segundo rey de [[ʾEdom|ʾĔdōm]]. Ocupa el lugar de [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], que acaba de morir (*Génesis* 36:33).
 
-Es «*hijo de Zèřaḥ, de Botsřāh*». Esa ciudad seguirá siendo una de las grandes plazas del país. Cuando ʿĀmōs anuncia el fuego sobre ʾĔdōm, es a ella a la que nombra: el fuego devorará «*los palacios de Botsřāh*» (*Amós* 1:12).
+Es «*hijo de [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], de [[Botsrah|Botsřāh]]*». Esa ciudad seguirá siendo una de las grandes plazas del país. Cuando [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] anuncia el fuego sobre [[ʾEdom|ʾĔdōm]], es a ella a la que nombra: el fuego devorará «*los palacios de [[Botsrah|Botsřāh]]*» (*Amós* 1:12).
 
 ## ¿Un nieto de Řəʿūʾél?
 
-Un poco más arriba en el mismo capítulo, un [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] es hijo de Řəʿūʾél y nieto de ʿÉsāw. Es jefe de clan. Si es él el padre de Yōvāv, este rey es de la familia directa de ʿÉsāw. El texto no establece el vínculo, y el nombre es bastante corriente.
+Un poco más arriba en el mismo capítulo, un [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] es hijo de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] y nieto de [[ʿEsaw|ʿÉsāw]]. Es jefe de clan. Si es él el padre de Yōvāv, este rey es de la familia directa de [[ʿEsaw|ʿÉsāw]]. El texto no establece el vínculo, y el nombre es bastante corriente.
 
 ## Después de él
 
-Yōvāv muere a su vez. [[Ḥusham|Ḥushām]], venido del país de Témān, reina en su lugar (*Génesis* 36:34). El relato no conserva ninguna guerra, ninguna construcción de Yōvāv. *1 Crónicas* 1:44-45 no sabe nada más.
+Yōvāv muere a su vez. [[Ḥusham|Ḥushām]], venido del país de [[Teman|Témān]], reina en su lugar (*Génesis* 36:34). El relato no conserva ninguna guerra, ninguna construcción de Yōvāv. *1 Crónicas* 1:44-45 no sabe nada más.
 
 ## Ver también
 

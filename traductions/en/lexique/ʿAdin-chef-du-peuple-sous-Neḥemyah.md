@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿĀdīn* / עָדִין) is a Hebrew word: someone who loves pleasure, the soft life.
 
 ## His share of a shekel
 
-ʿĀdīn is the eleventh of the leaders of the people who seal the pledge, after [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] (*Nehemiah* 10:17 (10:16)). A family of [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] had followed the same Bigway in the list of the first return (*Ezra* 2:14-15).
+ʿĀdīn is the eleventh of the leaders of the people who seal the pledge, after [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] (*Nehemiah* 10:17 (10:16)). A family of [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] had followed the same [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]] in the list of the first return (*Ezra* 2:14-15).
 
 These leaders set a tax for the temple. Each person will give each year a third of a shekel, a small weight of silver (*Nehemiah* 10:33 (10:32)). With this, they will pay for the bread, the offerings and the upkeep of the house of God.
 

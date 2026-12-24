@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *oh*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿOmřī* / עׇמְרִי). We do not really know what this name means.
 
 ## Before the king of the same name
 
-ʿOmřī is the fifth of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]], a son of Binyāmin (*1 Chronicles* 7:8). He is the leader of a house of his tribe.
+ʿOmřī is the fifth of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]], a son of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Chronicles* 7:8). He is the leader of a house of his tribe.
 
-Much later, an army commander called [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] becomes **mèlèkh**, king, of Yisřāʾél. He is the one who builds the city of Shoməřōn (*1 Kings* 16:24). The Bible does not say which tribe he was from, and nothing links him to this one.
+Much later, an army commander called [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] becomes **mèlèkh**, king, of [[Yisraʾel|Yisřāʾél]]. He is the one who builds the city of [[Shomron|Shoməřōn]] (*1 Kings* 16:24). The Bible does not say which tribe he was from, and nothing links him to this one.
 
 ## See also
 

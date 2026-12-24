@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ay*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yāshén* / יָשֵׁן). In Hebrew, *yāshén* means “asleep”.
 
 ## Sons without a name
 
-In the list of the Thirty, Dāwid's best fighters, we suddenly read “*the sons of Yāshén*” (*2 Samuel* 23:32). The sentence does not say how many they are, nor what they are called. The next word is [[Yonatan-le-Harari|Yōnāthān]], who has another father.
+In the list of the Thirty, [[Dawid|Dāwid]]'s best fighters, we suddenly read “*the sons of Yāshén*” (*2 Samuel* 23:32). The sentence does not say how many they are, nor what they are called. The next word is [[Yonatan-le-Harari|Yōnāthān]], who has another father.
 
-The other list writes “*the sons of Hāshém the Gizōnī*” (*1 Chronicles* 11:34). Yāshén and Hāshém are probably the same man. The word “sons” may have been added by mistake: Yāshén would then be the fighter himself.
+The other list writes “*the sons of Hāshém the [[Gizoni|Gizōnī]]*” (*1 Chronicles* 11:34). Yāshén and Hāshém are probably the same man. The word “sons” may have been added by mistake: Yāshén would then be the fighter himself.
 
 ## How we know this
 

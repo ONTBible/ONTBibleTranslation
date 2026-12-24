@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Gaḥař* / גַּחַר): no se sabe qué significa este nombre.
 
 ## Entre Giddél y Řəʾāyāh
 
-Gaḥař es el antepasado de una familia de servidores del templo, vuelta de Bāvèl. Su nombre sigue al de [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] y precede al de [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Esdras* 2:47; *Nehemías* 7:49-50). Esas familias tendrán más tarde su barrio en Yəřūshālayim, en la colina del ʿOfèl, frente a la Puerta de las Aguas (*Nehemías* 3:26). De Gaḥař, nadie ha escrito nada más.
+Gaḥař es el antepasado de una familia de servidores del templo, vuelta de [[Bavel|Bāvèl]]. Su nombre sigue al de [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] y precede al de [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Esdras* 2:47; *Nehemías* 7:49-50). Esas familias tendrán más tarde su barrio en [[Yerushalayim|Yəřūshālayim]], en la colina del [[ʿOfel|ʿOfèl]], frente a la Puerta de las Aguas (*Nehemías* 3:26). De Gaḥař, nadie ha escrito nada más.
 
 ## Cómo lo sabemos
 

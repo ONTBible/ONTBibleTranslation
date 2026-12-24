@@ -6,15 +6,15 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yigʾāl* / יִגְאָל). The name means “he redeems”, as one buys back a relative who has fallen into slavery.
 
 ## From Tsovāh
 
-Yigʾāl, son of [[Natan-de-Tsovah|Nāthān]], is one of the Thirty of Dāwid. He comes “*from Tsovāh*” (*2 Samuel* 23:36). Tsovāh was a kingdom of the ʾĂřammīm, to the north, and Dāwid had made war on it (*2 Samuel* 8:3). So Yigʾāl perhaps came from a defeated land.
+Yigʾāl, son of [[Natan-de-Tsovah|Nāthān]], is one of the Thirty of [[Dawid|Dāwid]]. He comes “*from [[Tsovah|Tsovāh]]*” (*2 Samuel* 23:36). [[Tsovah|Tsovāh]] was a kingdom of the [[ʾAram|ʾĂřammīm]], to the north, and [[Dawid|Dāwid]] had made war on it (*2 Samuel* 8:3). So Yigʾāl perhaps came from a defeated land.
 
-In about the same place, the other list gives “*Yōʾél, brother of Nāthān*” (*1 Chronicles* 11:38). In Hebrew, Yigʾāl and Yōʾél are written almost the same way. We do not know which name is the right one.
+In about the same place, the other list gives “[[Yoʾel-frere-de-Natan|Yōʾél]]*, brother of [[Natan-de-Tsovah|Nāthān]]*” (*1 Chronicles* 11:38). In Hebrew, Yigʾāl and Yōʾél are written almost the same way. We do not know which name is the right one.
 
 ## See also
 

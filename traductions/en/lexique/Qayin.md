@@ -7,7 +7,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
 His mother has just given birth to him, and she says:
 
@@ -23,7 +23,7 @@ The end of the sentence is difficult. “With **YHWH**” is usually understood 
 
 The play on *qānīthī* is a play on sounds. The origin of the word is no doubt elsewhere. In Arabic and in Aramaic, a word of the same form means ==“smith”==. One of the descendants of Qayin is in fact called [[Tūval-Qayin]], and he works bronze and iron.
 
-In Hebrew, *qayin* is also a common noun, a single time: it is a warrior's spear (*2 Samuel* 21:16). And it is the name of a people of the desert, the [[Qeni|Kenites]]: in *Numbers* 24:21-22, Bilʿām speaks to them and calls them *Qāyin*.
+In Hebrew, *qayin* is also a common noun, a single time: it is a warrior's spear (*2 Samuel* 21:16). And it is the name of a people of the desert, the [[Qeni|Kenites]]: in *Numbers* 24:21-22, [[Bilʿam|Bilʿām]] speaks to them and calls them *Qāyin*.
 
 ## The two tributes
 

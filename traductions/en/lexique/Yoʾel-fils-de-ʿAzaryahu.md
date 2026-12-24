@@ -6,13 +6,13 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל) means “**YHWH** is God”. *Yō* is a short form of **YHWH**.
 
 ## Sixteen days of work
 
-Yōʾél is a man of Léwī from the branch of Qəhāth, the one that once carried the objects of the sanctuary in the desert. He is the second of the fourteen volunteers (*2 Chronicles* 29:12). The work begins on the first day of the first month. It takes eight days to reach the porch of the Temple, then eight more days for the house itself. ==On the sixteenth day, everything is finished== (*2 Chronicles* 29:17).
+Yōʾél is a man of [[Lewi|Léwī]] from the branch of [[Qehat|Qəhāth]], the one that once carried the objects of the sanctuary in the desert. He is the second of the fourteen volunteers (*2 Chronicles* 29:12). The work begins on the first day of the first month. It takes eight days to reach the porch of the Temple, then eight more days for the house itself. ==On the sixteenth day, everything is finished== (*2 Chronicles* 29:17).
 
 ## See also
 

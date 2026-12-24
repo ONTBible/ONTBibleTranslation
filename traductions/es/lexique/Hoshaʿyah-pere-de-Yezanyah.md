@@ -8,15 +8,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Hōshaʿyāh* / הוֹשַׁעְיָה) significa «Yāh ha salvado». *Yāh* es una forma corta de **YHWH**.
 
 ## ¿Un hijo, o dos?
 
-El gobernador de Yəhūdāh acaba de ser asesinado. Los jefes y el pueblo van a preguntar a [[Yirmeyahu|Yiřməyāhū]] si hay que irse. [[Yezanyah|Yəzanyāh]], «*hijo de Hōshaʿyāh*», es uno de los dos jefes a los que se nombra (*Jeremías* 42:1).
+El gobernador de [[Yehudah|Yəhūdāh]] acaba de ser asesinado. Los jefes y el pueblo van a preguntar a [[Yirmeyahu|Yiřməyāhū]] si hay que irse. [[Yezanyah|Yəzanyāh]], «*hijo de Hōshaʿyāh*», es uno de los dos jefes a los que se nombra (*Jeremías* 42:1).
 
-La respuesta no gusta. El que acusa entonces a Yiřməyāhū de mentir es «*ʿĂzařyāh hijo de Hōshaʿyāh*» (*Jeremías* 43:2). ¿Es el mismo hombre, con otro nombre, o un hermano? El texto no decide. No cuenta nada del propio Hōshaʿyāh.
+La respuesta no gusta. El que acusa entonces a [[Yirmeyahu|Yiřməyāhū]] de mentir es «[[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]] *hijo de Hōshaʿyāh*» (*Jeremías* 43:2). ¿Es el mismo hombre, con otro nombre, o un hermano? El texto no decide. No cuenta nada del propio Hōshaʿyāh.
 
 ## Ver también
 

@@ -7,31 +7,31 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Miřyām* / מִרְיָם | *Maria* / Μαρία). It is a Hebrew name written in the Greek way. We do not know what it means. The sister of Moshèh already bore it.
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). It is a Hebrew name written in the Greek way. We do not know what it means. The sister of [[Mosheh|Moshèh]] already bore it.
 
 ## “The other Miřyām”
 
-Several women named Miřyām follow Yéshūaʿ. This one is known by her sons: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] the small and [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] (*Mark* 15:40). *Matthew* also calls her “*the other Miřyām*”, beside [[Miryam-de-Migdal|the one from Magdala]].
+Several women named Miřyām follow [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. This one is recognized by her sons: Yaʿăqov the small and [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] (*Mark* 15:40). *Matthew* also calls her “*the other Miřyām*”, beside [[Miryam-de-Migdal|the one from Migdāl]].
 
-She was already following Yéshūaʿ in Gālīl, with other women, and helping him. When he dies on the cross, they watch from a distance. In the evening, the two women named Miřyām stay seated opposite the tomb (*Matthew* 27:61).
+She was already following [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Galil|Gālīl]], with other women, and helping him. When he dies on the cross, they watch from a distance. In the evening, the two women named Miřyām stay seated opposite the tomb (*Matthew* 27:61).
 
 ## The open tomb
 
-Once the sabbath is over, she buys spices with the one from Magdala and Salōmē, to put them on the body (*Mark* 16:1). On the way, they wonder who will roll away the stone for them. The stone is already rolled away.
+When the Sabbath is over, she buys spices with the one from [[Migdal|Migdāl]] and [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]], to put on the body (*Mark* 16:1). On the way, they wonder who will roll the stone away for them. The stone has already been rolled away.
 
 In *Matthew*, a **malʾākh** tells them: “*He is not here, he has risen*” (*Matthew* 28:6). They run to tell the disciples. In *Luke*, the disciples take their words for nonsense and do not believe them (*Luke* 24:10-11).
 
 ## The one of Klōpas?
 
-*John* names near the cross a “*Miřyām, the one of Klōpas*” (*John* 19:25). It is usually understood as the **ʾishshāh** of [[Klopas|Klōpas]]. She is perhaps the same woman. The text does not say.
+*John* names near the cross a “*Miřyām, the one of [[Klopas|Klōpas]]*” (*John* 19:25). It is usually understood as the **ʾishshāh** of [[Klopas|Klōpas]]. She is perhaps the same woman. The text does not say.
 
 ## See also
 
-**ʾīsh**: [[Ḥalfay]].
+Perhaps her **ʾīsh**: [[Ḥalfay]].
 
-Children: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] and [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]].
+Her children: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] the small, perhaps the son of [[Ḥalfay]], and [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]].
 
 ## The same name
 

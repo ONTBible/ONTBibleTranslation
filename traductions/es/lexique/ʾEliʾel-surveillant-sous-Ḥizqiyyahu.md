@@ -6,13 +6,13 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es **ʾÉl**».
 
 ## Lo que hay que vigilar
 
-Los dones se han puesto a resguardo en las salas del Templo. Deben alimentar a los **kohănīm** y a los Ləwiyyim, que no recibieron territorio como las otras tribus. Hacen falta, pues, hombres de confianza para guardarlos. ʾĔlīʾél es el séptimo de los diez elegidos (*2 Crónicas* 31:13). Su jefe directo es [[Konanyahu|Kōnanyāhū]]. No se conoce ni a su padre ni a su familia.
+Los dones se han puesto a resguardo en las salas del Templo. Deben alimentar a los **kohănīm** y a los [[Lewi|Ləwiyyim]], que no recibieron territorio como las otras tribus. Hacen falta, pues, hombres de confianza para guardarlos. ʾĔlīʾél es el séptimo de los diez elegidos (*2 Crónicas* 31:13). Su jefe directo es [[Konanyahu|Kōnanyāhū]]. No se conoce ni a su padre ni a su familia.
 
 ## El mismo nombre
 

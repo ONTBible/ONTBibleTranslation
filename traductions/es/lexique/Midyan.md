@@ -6,7 +6,7 @@
 
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Midyān* / מִדְיָן). No se sabe qué significa este nombre.
 
@@ -20,9 +20,9 @@ No se queda junto a [[Yitsḥaq|Yitsḥāq]], el heredero. Su padre hace regalos
 
 De él, la Biblia no cuenta ninguna historia. Su nombre, en cambio, vuelve muy a menudo: es el de un pueblo de Arabia y el del país donde vive.
 
-Unos mercaderes de Midyān pasan cuando Yōséf está en el fondo de la fosa (*Génesis* 37:28). Más tarde, Moshèh huye de Pařʿoh y se detiene «*en el país de Midyān*», cerca de un pozo (*Éxodo* 2:15). El **kohén** de ese país tiene siete hijas, y una de ellas se convierte en la **ʾishshāh** de Moshèh.
+Unos mercaderes de Midyān pasan cuando [[Yosef-fils-de-Yaʿaqov|Yōséf]] está en el fondo de la fosa (*Génesis* 37:28). Más tarde, [[Mosheh|Moshèh]] huye de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] y se detiene «*en el país de Midyān*», cerca de un pozo (*Éxodo* 2:15). El **kohén** de ese país tiene siete hijas, y una de ellas se convierte en la **ʾishshāh** de [[Mosheh|Moshèh]].
 
-En tiempos de Gidʿōn, ese mismo pueblo sube contra Yisřāʾél en cuanto los campos están sembrados (*Jueces* 6:3). ==Toda esa gente viene, según la lista, de un hijo de ʾAvřāhām.==
+En tiempos de [[Gidʿon|Gidʿōn]], ese mismo pueblo sube contra [[Yisraʾel|Yisřāʾél]] en cuanto los campos están sembrados (*Jueces* 6:3). ==Toda esa gente viene, según la lista, de un hijo de [[ʾAvraham|ʾAvřāhām]].==
 
 ## Ver también
 

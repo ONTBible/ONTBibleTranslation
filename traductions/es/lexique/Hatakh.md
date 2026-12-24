@@ -8,7 +8,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Hăthākh* / הֲתָךְ). Es probablemente un nombre extranjero. No se sabe qué significa.
 
@@ -20,11 +20,11 @@ Hăthākh es un servidor del palacio, a quien el rey ha puesto junto a [[ʾEster
 
 ## Lo que él lleva
 
-Mořdŏkhay le cuenta todo: la suma de dinero prometida por Hāmān, el pueblo que van a destruir. Le entrega una copia de la ley, para que se la muestre a la reina. Hăthākh vuelve y repite sus palabras (*Ester* 4:9).
+[[Mordekhai|Mořdŏkhay]] le cuenta todo: la suma de dinero prometida por [[Haman|Hāmān]], el pueblo que van a destruir. Le entrega una copia de la ley, para que se la muestre a la reina. Hăthākh vuelve y repite sus palabras (*Ester* 4:9).
 
-ʾÈstéř lo envía de vuelta con una respuesta: quien entra donde el rey sin ser llamado se arriesga a la muerte (*Ester* 4:10-11). ==Un secreto que podía costarle la vida a ella pasa por este hombre, y él no lo traiciona.==
+[[ʾEster|ʾÈstéř]] lo envía de vuelta con una respuesta: quien entra donde el rey sin ser llamado se arriesga a la muerte (*Ester* 4:10-11). ==Un secreto que podía costarle la vida a ella pasa por este hombre, y él no lo traiciona.==
 
-Después, el relato dice solamente que «*se transmitieron*» las palabras de ʾÈstéř (*Ester* 4:12). A Hăthākh ya no se lo nombra.
+Después, el relato dice solamente que «*se transmitieron*» las palabras de [[ʾEster|ʾÈstéř]] (*Ester* 4:12). A Hăthākh ya no se lo nombra.
 
 ## Cómo lo sabemos
 

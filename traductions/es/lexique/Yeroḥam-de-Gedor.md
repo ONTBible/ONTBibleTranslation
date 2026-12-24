@@ -9,15 +9,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). El nombre es un deseo: «que tengan piedad de él», que encuentre ternura.
 
 ## El que ve partir a sus hijos
 
-Yəřoḥām es de Gədōř. Tiene dos hijos, [[Yoʿeʾlah|Yōʿéʾlāh]] y [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], y los dos fueron a unirse a Dāwid en Tsīqəlag (*1 Crónicas* 12:8 (12:7)). Son los últimos nombres de la tropa.
+Yəřoḥām es de [[Gedor-ville-de-Yehudah|Gədōř]]. Tiene dos hijos, [[Yoʿeʾlah|Yōʿéʾlāh]] y [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]], y los dos fueron a unirse a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:8 (12:7)). Son los últimos nombres de la tropa.
 
-Una ciudad llamada Gədōř se encuentra en las montañas de Yəhūdāh (*Josué* 15:58). La tropa, en cambio, es de Binyāmin. Así que quizá sea otro lugar. Un padre del mismo nombre, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], es el abuelo de Shəmūʾél.
+Una ciudad llamada [[Gedor-ville-de-Yehudah|Gədōř]] se encuentra en las montañas de [[Yehudah|Yəhūdāh]] (*Josué* 15:58). La tropa, en cambio, es de [[Binyamin|Binyāmin]]. Así que quizá sea otro lugar. Un padre del mismo nombre, [[Yeroḥam-fils-d-ʾElihuʾ|Yəřoḥām]], es el abuelo de [[Shemuʾel|Shəmūʾél]].
 
 ## Ver también
 

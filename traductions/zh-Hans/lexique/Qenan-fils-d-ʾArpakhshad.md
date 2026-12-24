@@ -1,0 +1,42 @@
+# Qénān，ʾAřpakhshad 的儿子
+
+## 读音
+
+*qê-NAN*——重音在 *NAN*。
+
+- *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
+- *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
+
+## **Shém**（名字）
+
+（[[Qenan|Qénān]] / קֵינָן | *Kainan* / Καϊνάν）。希腊文照音写下一个希伯来文名字，它是什么意思，我们不知道。更早有一位祖先，[[ʾEnosh|ʾĔnōsh]] 的儿子 [[Qenan|Qénān]]，在 [[Noaḥ]] 时代的大水以前，就叫这个名字。
+
+## 希伯来文里没有的一个人
+
+在希伯来文里，*创世记*直接从父亲讲到儿子：[[ʾArpakhshad|ʾAřpakhshad]] 生了 [[Shelaḥ|Shèlaḥ]]（*创世记* 11:12）。*路加福音*在两人中间放了一个人，Qénān（*路加福音* 3:36）。
+
+==这个名字，可以在*创世记*古老的希腊文译本里读到==，那里在这个地方多算了一代。*路加福音*依据的大概就是它。这个名字是在希伯来文本里丢失了，还是在希腊文里加上的，我们不知道。
+
+## 另见
+
+家人：父亲 [[ʾArpakhshad|ʾAřpakhshad]]。
+
+儿子：[[Shelaḥ|Shèlaḥ]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Qenan|Qénān，ʾĔnōsh 的儿子]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 2536。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · קֵינָן
+
+新约是用希腊文写的，只这样写这个名字：Καϊνάν。这里给出的希伯来文，是它背后的那个名字。

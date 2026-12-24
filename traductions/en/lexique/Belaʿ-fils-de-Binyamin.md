@@ -6,19 +6,19 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
-(*Bèlaʿ* / בֶּלַע). The name may mean “what is swallowed”, from the verb *bālaʿ*, to swallow. A small town near the Salt Sea was also called Bèlaʿ (*Genesis* 14:2).
+(*Bèlaʿ* / בֶּלַע). The name may mean “what is swallowed”, from the verb *bālaʿ*, to swallow. A small town near the Salt Sea was also called [[Belaʿ|Bèlaʿ]] (*Genesis* 14:2).
 
 ## First everywhere
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the last son of Yaʿăqov, and Bèlaʿ is his eldest. He opens the list when the family leaves for Mitsřayim (*Genesis* 46:21).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the last son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and Bèlaʿ is his eldest. He opens the list when the family leaves for [[Mitsrayim|Mitsřayim]] (*Genesis* 46:21).
 
-The following lists change a great deal: names are added, others disappear. ==But they all begin with Bèlaʿ.== “*Binyāmin fathered Bèlaʿ, his firstborn*” (*1 Chronicles* 8:1).
+The following lists change a great deal: names are added, others disappear. ==But they all begin with Bèlaʿ.== “[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] *fathered Bèlaʿ, his firstborn*” (*1 Chronicles* 8:1).
 
 ## Sons who become clans
 
-At the edge of the Yařdén, his family forms a clan, and two of his sons each form one of their own: [[ʾArd-fils-de-Belaʿ|ʾAřd]] and [[Naʿaman-fils-de-Belaʿ|Naʿămān]] (*Numbers* 26:38-40). In *Genesis*, these two names were those of his brothers. The text does not explain this shift.
+At the edge of the [[Yarden|Yařdén]], his family forms a clan, and two of his sons each form one of their own: [[ʾArd-fils-de-Belaʿ|ʾAřd]] and [[Naʿaman-fils-de-Belaʿ|Naʿămān]] (*Numbers* 26:38-40). In *Genesis*, these two names were those of his brothers. The text does not explain this shift.
 
 *1 Chronicles* gives two more lists of his children, very different. One counts five sons, heads of houses, all **gibbōřīm**; twenty-two thousand and thirty-four men descend from them (*1 Chronicles* 7:7). The other names nine, two of whom are called Géřāʾ (*1 Chronicles* 8:3-5). These lists may come from different periods, when other families mattered.
 

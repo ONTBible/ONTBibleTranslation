@@ -6,15 +6,15 @@
 
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Tèlèm* / טֶלֶם). We do not know what this name means.
 
 ## A man, a town
 
-Tèlèm guards a gate of the sanctuary of Yəřūshālayim, in the time of ʿÈzřāʾ. He has married a foreign woman, and his name is noted between two other gatekeepers, [[Shallum-portier-marie-à-une-etrangere|Shallum]] and [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Ezra* 10:24).
+Tèlèm guards a gate of the sanctuary of [[Yerushalayim|Yəřūshālayim]], in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. He has married a foreign woman, and his name is noted between two other gatekeepers, [[Shallum-portier-marie-à-une-etrangere|Shallum]] and [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] (*Ezra* 10:24).
 
-No other man in the Bible is called this. But it is also the name of a town, in the south of the land of Yəhūdāh (*Joshua* 15:24). The text does not say whether there is a link.
+No other man in the Bible is called this. But it is also the name of a town, in the south of the land of [[Yehudah|Yəhūdāh]] (*Joshua* 15:24). The text does not say whether there is a link.
 
 ## How we know this
 

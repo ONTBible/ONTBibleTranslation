@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yizřaḥyāh* / יִזְרַחְיָה) means “Yāh will shine”. The verb *zāřaḥ* is used of the rising sun. *Yāh* is a short form of **YHWH**.
 
 ## The one who leads the voices
 
-The trumpets are in place. Then “*the singers made themselves heard, with Yizřaḥyāh, the one in charge*” (*Nehemiah* 12:42). These singers came from villages built around Yəřūshālayim (*Nehemiah* 12:29). Someone was needed to lead them, and it is he.
+The trumpets are in place. Then “*the singers made themselves heard, with Yizřaḥyāh, the one in charge*” (*Nehemiah* 12:42). These singers came from villages built around [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 12:29). Someone was needed to lead them, and it is he.
 
 What he leads is heard beyond the walls that have just been celebrated: the joy of the city carries very far (*Nehemiah* 12:43). Yizřaḥyāh is named only on that day.
 

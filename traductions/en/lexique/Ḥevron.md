@@ -9,11 +9,11 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥèvřōn* / חֶבְרוֹן). In it we hear *ḥāvéř* (חָבֵר), the companion, the one to whom one is bound. ==The place where people bind themselves together.==
 
-The old name was *Qiřyath ʾAřbaʿ*, and the text recalls it several times (*Genesis* 23:2). It can be heard as “the city of the four”. But *Joshua* 14:15 explains it by a man, ʾAřbaʿ, the greatest of the ʿĂnāqīm.
+The old name was *Qiřyath ʾAřbaʿ*, and the text recalls it several times (*Genesis* 23:2). It can be heard as “the city of the four”. But *Joshua* 14:15 explains it by a man, [[ʾArbaʿ|ʾAřbaʿ]], the greatest of the [[ʿAnaqim|ʿĂnāqīm]].
 
 ## The tent, then the tomb
 
@@ -21,13 +21,13 @@ The old name was *Qiřyath ʾAřbaʿ*, and the text recalls it several times (*G
 
 It is there that he binds himself to his neighbors, there that people come to tell him that [[Lōt]] is a prisoner. ==The name of the city goes well with what happens there==, even if the text does not make the connection.
 
-Much later, he buys a field and a cave there, at Makhpélāh, to bury [[Sāřāh]] (23:19). He will be laid there in his turn (25:9), then [[Yitsḥāq]], Řivqāh, Léʾāh and Yaʿăqov. ==The man to whom the whole land was promised owns first of all a tomb in it.==
+Much later, he buys a field and a cave there, at [[Makhpelah|Makhpélāh]], to bury [[Sāřāh]] (23:19). He will be laid there in his turn (25:9), then [[Yitsḥāq]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]] and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==The man to whom the whole land was promised owns first of all a tomb in it.==
 
 ## The city of Dāwid
 
-*Numbers* 13:22 says that it was built seven years before Tsoʿan, in [[Mitsřayim]]. It was a way of saying: it is very old. The excavations agree. On the hill of Tell er-Rumeida, a fortified city has been found from as early as the Bronze Age.
+*Numbers* 13:22 says that it was built seven years before [[Tsoʿan]], in [[Mitsřayim]]. It was a way of saying: it is very old. The excavations agree. On the hill of Tell er-Rumeida, a fortified city has been found from as early as the Bronze Age.
 
-It is in Ḥèvřōn that Dāwid reigns at first, for seven years and six months (*2 Samuel* 2:11). And it is there that all Yisřāʾél comes to him. “*King Dāwid cut a **bəřīth** for them in Ḥèvřōn*” (5:3). ==Once again, people bind themselves together there.==
+It is in Ḥèvřōn that [[Dawid|Dāwid]] reigns at first, for seven years and six months (*2 Samuel* 2:11). And it is there that all [[Yisraʾel|Yisřāʾél]] comes to him. “*King [[Dawid|Dāwid]] cut a **bəřīth** for them in Ḥèvřōn*” (5:3). ==Once again, people bind themselves together there.==
 
 ## See also
 

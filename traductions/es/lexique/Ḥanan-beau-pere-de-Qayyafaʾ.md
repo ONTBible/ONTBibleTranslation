@@ -7,21 +7,21 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן | *Annas* / Ἄννας). El griego transcribe un nombre hebreo. Significa «benévolo» y viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## Un título para dos hombres
 
-Solo hay un **kohén gādōl** a la vez, el primero de los que sirven en el Templo. Sin embargo, *Lucas* fecha su relato «*bajo el **kohén gādōl** Ḥānān y Qayyāfāʾ*» (*Lucas* 3:2). Nombra a dos hombres. *Hechos de los Apóstoles* 4:6 da el título solo a Ḥānān. Y *Juan* dice que [[Qayafa|Qayyāfāʾ]] tenía el cargo «*aquel año*» (*Juan* 18:13). Ḥānān lo había tenido antes que él, y todavía lo llamaban así.
+Solo hay un **kohén gādōl** a la vez, el primero de los que sirven en el Templo. Sin embargo, *Lucas* fecha su relato «*bajo el **kohén gādōl** Ḥānān y [[Qayafa|Qayyāfāʾ]]*» (*Lucas* 3:2). Nombra a dos hombres. *Hechos de los Apóstoles* 4:6 da el título solo a Ḥānān. Y *Juan* dice que [[Qayafa|Qayyāfāʾ]] tenía el cargo «*aquel año*» (*Juan* 18:13). Ḥānān lo había tenido antes que él, y todavía lo llamaban así.
 
 ## La primera casa, de noche
 
-Arrestan a Yéshūaʿ en un huerto. Lo atan y lo llevan «*primero a casa de Ḥānān, pues era el suegro de Qayyāfāʾ*» (*Juan* 18:13). El **kohén gādōl** lo interroga sobre sus discípulos y sobre lo que enseña. Según lo que sigue del relato, es probablemente Ḥānān. Luego lo envía, todavía atado, a Qayyāfāʾ (*Juan* 18:24).
+Arrestan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en un huerto. Lo atan y lo llevan «*primero a casa de Ḥānān, pues era el suegro de [[Qayafa|Qayyāfāʾ]]*» (*Juan* 18:13). El **kohén gādōl** lo interroga sobre sus discípulos y sobre lo que enseña. Según lo que sigue del relato, es probablemente Ḥānān. Luego lo envía, todavía atado, a [[Qayafa|Qayyāfāʾ]] (*Juan* 18:24).
 
 ## Frente a Kéfāʾ y a Yōḥānān
 
-Más tarde, dos discípulos de Yéshūaʿ son arrestados a su vez. Ḥānān preside, con su familia. Les preguntan en nombre de quién han curado a un hombre (*Hechos de los Apóstoles* 4:6-7).
+Más tarde, dos discípulos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] son arrestados a su vez. Ḥānān preside, con su familia. Les preguntan en nombre de quién han curado a un hombre (*Hechos de los Apóstoles* 4:6-7).
 
 ## El mismo nombre
 

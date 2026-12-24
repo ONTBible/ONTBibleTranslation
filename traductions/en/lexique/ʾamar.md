@@ -17,7 +17,11 @@
 
 A psalm sums it up: “*For he, he said, and it was; he ordered, and it stood*” (Psalm 33:9).
 
-That is why the ONT translates it as ==to formulate==. “To say” makes us think of an opinion, of a story. “To formulate” keeps the idea of a word that sets the thing in place. The Hebrew word itself is the everyday verb: the serpent says it too (3:1), and [[Qayin]] (4:9). It is the mouth that changes, and what happens next.
+You have done something a little like this. When you say “I promise”, you are not describing a promise. You have just made one. When you say “I resign”, your job is over. Philosophers have studied these sentences that do what they say. But they work only because something is already in place: to resign, you must first have a job. ==In *Genesis* 1, nothing is in place before the one who speaks.==
+
+That is why the ONT translates it as ==to formulate==. The word is a little stiff in English, and it is there to slow you down. “To say” makes us think of an opinion, of a story. “To formulate” keeps the idea of a word that sets the thing in place.
+
+The Hebrew word itself is the everyday verb. The serpent says it too (3:1), and so does [[Qayin]] (4:9). What changes is the mouth, and what happens next.
 
 ## Ten times in the first chapter
 
@@ -27,21 +31,24 @@ The first words are addressed to no one. In verse 22, **ʾĔlohīm** speaks to t
 
 ## And dibbèř?
 
-Hebrew has another verb for speech, *dibbèř*, of the same root as **dāvāř**. It is often used when someone speaks to another person. The ONT renders it as ==to speak==, so that you can see which verb the text chose.
+English has *say* and *speak*. You say something; you speak to someone. Hebrew has a pair that is not far from this. Its second verb is *dibbèř*, of the same root as **dāvāř**, and it is often used when one person speaks to another. The ONT renders it as ==to speak==, so that you can see which verb the text chose.
 
 The first time it appears in the Bible, the waters have just withdrawn: “*And* **ʾĔlohīm** *spoke to* [[Noaḥ]], *formulating*” (Genesis 8:15). The two verbs are there, side by side. So they should not be set against each other too strongly: in a story, the one often brings the other.
 
 ## What is said is not taken back
 
-[[Yitsḥāq]] has blessed the wrong son. He learns it, and he trembles. Yet he takes nothing back: “*I have blessed him; and blessed he will be*” (Genesis 27:33). ʿÉsāw cries out, begs, weeps. ==The word has gone out.==
+“I take it back”, we say, and most of the time that is enough.
 
-An oracle says the same thing about God: “*He,* ʾāmař, *and he would not do it?*” (Numbers 23:19).
+[[Yitsḥāq]] has blessed the wrong son. He learns it, and he trembles. Yet he takes nothing back: “*I have blessed him; and blessed he will be*” (Genesis 27:33). [[ʿEsaw|ʿÉsāw]] cries out, begs, weeps. ==The word has gone out.==
+
+An oracle says the same thing about God: “*He has said it, and he would not do it?*” (Numbers 23:19). The verb is *ʾāmař*.
 
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb appears in it 5,308 times, counted one by one. The next one, *hāyāh*, “to be”, has 3,560.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אָמַר: to say, to promise, to command, and “to say in one's heart”, that is, to think.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under אמר. The word exists in Moabite, in Phoenician and in Aramaic; in Arabic, *ʾamara* means “to command”.
+- [Mitchell Green, “Speech Acts”](https://plato.stanford.edu/entries/speech-acts/), *Stanford Encyclopedia of Philosophy*, 2020, for “I promise” and “I resign”, and for the conditions without which such words do nothing.
 
 ## Formes
 

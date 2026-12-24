@@ -6,15 +6,15 @@
 
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Mainan* / Μαϊνάν). We do not know what this name means. The Greek copies also hesitate over its spelling: one often reads *Menna*.
 
 ## In the time of Řəḥavʿām, perhaps
 
-Mainan is the son of [[Mattattah-fils-de-Natan|Mattattāh]], himself a grandson of [[Dawid|Dāwid]] (*Luke* 3:31). Counting in generations, he is the same age as Shəlomoh's grandsons.
+Mainan is the son of [[Mattattah-fils-de-Natan|Mattattāh]], himself a grandson of [[Dawid|Dāwid]] (*Luke* 3:31). Counting in generations, he is the same age as [[Shelomoh|Shəlomoh]]'s grandsons.
 
-So he would have seen the kingdom split in two, after Shəlomoh's death. This is an estimate: *Luke* gives no date, and his account adds nothing to the name.
+So he would have seen the kingdom split in two, after [[Shelomoh|Shəlomoh]]'s death. This is an estimate: *Luke* gives no date, and his account adds nothing to the name.
 
 ## See also
 

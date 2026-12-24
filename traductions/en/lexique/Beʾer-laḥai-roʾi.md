@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Bəʾéř Laḥay řoʾī* / בְּאֵר לַחַי רֹאִי). A name in three pieces: *bəʾéř*, ==the well==; *laḥay*, ==of the Living One==; *řoʾī*, ==who sees me==.
 
@@ -23,7 +23,7 @@ The place receives its name afterwards: “*that is why they called the well Bə
 
 So the well keeps ==the trace of a meeting== that no one saw. The story shows no *mizbéaḥ* there. Only the name remains.
 
-And the corpus comes back to it twice. [[Yitsḥāq]] is coming from there when he sees Řivqāh arriving (*Genesis* 24:62), and he settles there after his father's death (*Genesis* 25:11). ==The son of the promise lives where the runaway servant had been seen.==
+And the corpus comes back to it twice. [[Yitsḥāq]] is coming from there when he sees [[Rivqah|Řivqāh]] arriving (*Genesis* 24:62), and he settles there after his father's death (*Genesis* 25:11). ==The son of the promise lives where the runaway servant had been seen.==
 
 ## See also
 

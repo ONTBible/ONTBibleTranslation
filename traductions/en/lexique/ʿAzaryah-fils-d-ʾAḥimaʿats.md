@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). The name means “*Yāh* has helped”. *Yāh* is a short form of **YHWH**.
 
 ## The first on the list
 
-Shəlomoh is king, and the list is drawn up of his **sāřīm**, the men who hold an office under him. The first is “*ʿĂzařyāhū, son of Tsādōq, the **kohén***” (*1 Kings* 4:2).
+[[Shelomoh|Shəlomoh]] is king, and the list is drawn up of his **sāřīm**, the men who hold an office under him. The first is “*ʿĂzařyāhū, son of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], the **kohén***” (*1 Kings* 4:2).
 
-The genealogy of the **kohănīm** places one person between them. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] is the father of [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], and ʾĂḥīmaʿats the father of ʿĂzařyāh (*1 Chronicles* 5:35 (6:9)). In Hebrew, “son” can mean “grandson”. His father was the runner who carried messages to Dāwid.
+The genealogy of the **kohănīm** places one person between them. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] is the father of [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] the father of ʿĂzařyāh (*1 Chronicles* 5:35 (6:9)). In Hebrew, “son” can mean “grandson”. His father was the runner who carried messages to [[Dawid|Dāwid]].
 
 ## See also
 

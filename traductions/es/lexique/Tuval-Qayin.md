@@ -9,9 +9,9 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-El nombre tiene dos partes. La segunda es clara: *Qayin* (*Qayin* / קַיִן) es ==el nombre del antepasado==, el que mató a su hermano. Es también una palabra que, en árabe y en arameo, significa «herrero». Para el hombre que trabaja el metal, el nombre conviene dos veces.
+El nombre tiene dos partes. La segunda es clara: [[Qayin|Qayin]] (*Qayin* / קַיִן) es ==el nombre del antepasado==, el que mató a su hermano. Es también una palabra que, en árabe y en arameo, significa «herrero». Para el hombre que trabaja el metal, el nombre conviene dos veces.
 
 La primera parte, *Tūval*, es menos segura. Rima con los nombres de sus medio hermanos, [[Yāvāl]] y [[Youval|Yūvāl]]. Es también ==el nombre de un pueblo==, [[Tūval]], que vendía objetos de bronce (*Ezequiel* 27:13). Muchos han relacionado los dos. El vínculo no está probado.
 

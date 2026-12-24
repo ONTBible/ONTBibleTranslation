@@ -6,13 +6,13 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Bévay* / בֵּבַי): no se sabe qué significa este nombre. No parece hebreo.
 
 ## Una familia de seiscientos hombres
 
-Los hijos de Bévay vuelven de Bāvèl con Zəřubbāvèl. Son 623 según *Esdras* 2:11, y 628 según *Nehemías* 7:16. Cinco hombres separan las dos copias de la lista. No se sabe cuál tiene razón.
+Los hijos de Bévay vuelven de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]]. Son 623 según *Esdras* 2:11, y 628 según *Nehemías* 7:16. Cinco hombres separan las dos copias de la lista. No se sabe cuál tiene razón.
 
 ## Veintiocho hombres con ʿÈzřāʾ
 

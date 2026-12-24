@@ -8,15 +8,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Piřʾām* / פִּרְאָם). El nombre viene probablemente de *pèrèʾ*, el asno salvaje.
 
 ## El mèlèkh de Yařmūth
 
-Piřʾām es uno de los cinco reyes que suben contra Givʿōn (*Josué* 10:3). Su ciudad, Yařmūth, será dada más tarde a Yəhūdāh (*Josué* 15:35).
+Piřʾām es uno de los cinco reyes que suben contra [[Givʿon|Givʿōn]] (*Josué* 10:3). Su ciudad, [[Yarmut|Yařmūth]], será dada más tarde a [[Yehudah|Yəhūdāh]] (*Josué* 15:35).
 
-Después de la derrota, lo sacan de la cueva de Maqqédāh con los demás. Yəhōshuaʿ hace venir a sus oficiales: «*Pongan los pies sobre el cuello de estos reyes*» (*Josué* 10:24). A los cinco los matan, y luego los cuelgan de unos árboles hasta el anochecer.
+Después de la derrota, lo sacan de la cueva de [[Maqqedah|Maqqédāh]] con los demás. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] hace venir a sus oficiales: «*Pongan los pies sobre el cuello de estos reyes*» (*Josué* 10:24). A los cinco los matan, y luego los cuelgan de unos árboles hasta el anochecer.
 
 ## Cómo lo sabemos
 

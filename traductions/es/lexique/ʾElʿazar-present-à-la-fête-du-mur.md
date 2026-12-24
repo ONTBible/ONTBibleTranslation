@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) significa «Dios ha ayudado».
 
 ## El nombre de un hijo de ʾAhăřon
 
-El primer [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] de la Biblia era el hijo de ʾAhăřon, y llegó a ser gran **kohén** después de él. El nombre siguió gustando entre los **kohănīm**. Este está allí cuando se celebra la muralla de Yəřūshālayim. Después de siete trompetistas, el texto cita a ocho hombres más, y ʾÈlʿāzāř es el tercero (*Nehemías* 12:42). El último se llama [[ʿAzer|ʿĀzèř]], un nombre que viene del mismo verbo, ayudar.
+El primer [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] de la Biblia era el hijo de [[ʾAharon|ʾAhăřon]], y llegó a ser gran **kohén** después de él. El nombre siguió gustando entre los **kohănīm**. Este está allí cuando se celebra la muralla de [[Yerushalayim|Yəřūshālayim]]. Después de siete trompetistas, el texto cita a ocho hombres más, y ʾÈlʿāzāř es el tercero (*Nehemías* 12:42). El último se llama [[ʿAzer|ʿĀzèř]], un nombre que viene del mismo verbo, ayudar.
 
 ## El mismo nombre
 

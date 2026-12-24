@@ -7,17 +7,17 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʿÉlām* / עֵילָם): no se sabe con certeza qué significa este nombre. Es también el de un país al oriente de Bāvèl, con la ciudad de Shūshan (*Daniel* 8:2).
+(*ʿÉlām* / עֵילָם): no se sabe con certeza qué significa este nombre. Es también el de un país al oriente de [[Bavel|Bāvèl]], con la ciudad de [[Shushan|Shūshan]] (*Daniel* 8:2).
 
 ## Dos veces el mismo número
 
-La lista del regreso de Bāvèl cuenta 1 254 hombres entre los hijos de ʿÉlām (*Esdras* 2:7). Veinticuatro versículos más adelante, cuenta a «*los hijos de otro ʿÉlām*»: otra vez 1 254 hombres (*Esdras* 2:31). *Nehemías* 7:12 y 7:34 dan las mismas cifras. ¿Había dos familias del mismo tamaño, o la misma se escribió dos veces? El texto no permite saberlo.
+La lista del regreso de [[Bavel|Bāvèl]] cuenta 1 254 hombres entre los hijos de ʿÉlām (*Esdras* 2:7). Veinticuatro versículos más adelante, cuenta a «*los hijos de otro ʿÉlām*»: otra vez 1 254 hombres (*Esdras* 2:31). *Nehemías* 7:12 y 7:34 dan las mismas cifras. ¿Había dos familias del mismo tamaño, o la misma se escribió dos veces? El texto no permite saberlo.
 
 ## El que habla a ʿÈzřāʾ
 
-Otros setenta hombres de ʿÉlām llegan más tarde con ʿÈzřāʾ, conducidos por [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] (*Esdras* 8:7). Es un hombre de esta familia, [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]], quien rompe el silencio cuando ʿÈzřāʾ llora delante de la casa de Dios. Reconoce que el pueblo se ha casado con extranjeras, y añade: «*todavía hay una esperanza para Yisřāʾél*» (*Esdras* 10:2). Seis hombres de ʿÉlām se nombran luego entre los que habían hecho un matrimonio así (*Esdras* 10:26).
+Otros setenta hombres de ʿÉlām llegan más tarde con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], conducidos por [[Yeshaʿyah-fils-de-ʿAtalyah|Yəshaʿyāh]] (*Esdras* 8:7). Es un hombre de esta familia, [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]], quien rompe el silencio cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llora delante de la casa de Dios. Reconoce que el pueblo se ha casado con extranjeras, y añade: «*todavía hay una esperanza para [[Yisraʾel|Yisřāʾél]]*» (*Esdras* 10:2). Seis hombres de ʿÉlām se nombran luego entre los que habían hecho un matrimonio así (*Esdras* 10:26).
 
 ## El mismo nombre
 

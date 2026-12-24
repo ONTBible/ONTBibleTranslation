@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾÉfod* / אֵפֹד). It is the same word as the garment of linen and gold that the high **kohén** wears on his shoulders, the ephod (*Exodus* 28:6).
 
 ## Father of Ḥannīʾél
 
-ʾÉfod is of [[Menashsheh-fils-de-Yosef|Mənashshèh]], one of the two tribes that came from [[Yosef-fils-de-Yaʿaqov|Yōséf]]. His son [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]] is chosen to divide up Kənaʿan with nine other leaders (*Numbers* 34:23).
+ʾÉfod is of [[Menashsheh|Mənashshèh]], one of the two tribes that came from [[Yosef-fils-de-Yaʿaqov|Yōséf]]. His son [[Ḥanniʾel-fils-d-ʾEfod|Ḥannīʾél]] is chosen to divide up [[Kenaʿan|Kənaʿan]] with nine other leaders (*Numbers* 34:23).
 
 Nothing ties the man to the garment, apart from the word. The text does not tell why he was called this, and it does not name him anywhere else.
 

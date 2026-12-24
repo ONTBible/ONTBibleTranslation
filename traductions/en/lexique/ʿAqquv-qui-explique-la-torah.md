@@ -10,15 +10,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAqqūv* / עַקּוּב). We do not know exactly what this name means. It is written with the same letters as *ʿāqév*, the heel.
 
 ## Reading is not enough
 
-ʿÈzřāʾ reads the *tōřāh* from up on the platform. Thirteen men who are named, “*and the Ləwiyyim*”, make it understood by the people, who stay where they are. ʿAqqūv is the fifth (*Nehemiah* 8:7).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] reads the *tōřāh* from up on the platform. Thirteen men who are named, “*and the [[Lewi|Ləwiyyim]]*”, make it understood by the people, who stay where they are. ʿAqqūv is the fifth (*Nehemiah* 8:7).
 
-In the same period, [[ʿAqquv-chef-d-une-famille-de-portiers|another ʿAqqūv]] keeps the gates. He is from the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Nehemiah* 11:19). The gatekeeper and the man who explains are perhaps one and the same. The text does not say so.
+In the same period, [[ʿAqquv-chef-d-une-famille-de-portiers|another ʿAqqūv]] keeps the gates. He is from the tribe of [[Lewi|Léwī]] (*Nehemiah* 11:19). The gatekeeper and the man who explains are perhaps one and the same. The text does not say so.
 
 ## The same name
 

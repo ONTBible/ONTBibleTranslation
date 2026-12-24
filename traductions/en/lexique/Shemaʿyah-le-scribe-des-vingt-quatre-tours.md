@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
 ## The one who holds the pen
 
-The **kohănīm**, those who serve at the altar, have become too many to work all together. They are divided into twenty-four groups, and the lot decides their order. Shəmaʿyāh, son of [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], writes down the names as they come (*1 Chronicles* 24:6). He is a scribe, and a Léwī.
+The **kohănīm**, those who serve at the altar, have become too many to work all together. They are divided into twenty-four groups, and the lot decides their order. Shəmaʿyāh, son of [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], writes down the names as they come (*1 Chronicles* 24:6). He is a scribe, and a [[Lewi|Léwī]].
 
 He does not work alone in a corner. The **mèlèkh** (the king) [[Dawid|Dāwid]] is there, with the leaders, with [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]]. All of them see what he writes.
 

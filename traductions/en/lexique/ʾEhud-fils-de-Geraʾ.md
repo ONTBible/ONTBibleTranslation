@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾÉhūd* / אֵהוּד). We are not sure of the meaning of this name.
 
@@ -17,7 +17,7 @@
 
 [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] means “son of the right hand”. ʾÉhūd is of this tribe, and his right hand is bound, says the text: he uses the left (*Judges* 3:15).
 
-Yisřāʾél has been paying a tribute to [[ʿEglon|ʿÈglōn]], the king of Mōʾāv, for eighteen years. ʾÉhūd is the one given the task of bringing it. He makes himself a short sword, with two edges, and hides it under his garment, on the right thigh. A right-handed man wears his on the other side.
+[[Yisraʾel|Yisřāʾél]] has been paying a tribute to [[ʿEglon|ʿÈglōn]], the king of [[Moʾav|Mōʾāv]], for eighteen years. ʾÉhūd is the one given the task of bringing it. He makes himself a short sword, with two edges, and hides it under his garment, on the right thigh. A right-handed man wears his on the other side.
 
 ## “I have a secret word”
 
@@ -25,15 +25,15 @@ Once the tribute is delivered, he sends the bearers away, then turns back. Alone
 
 ## The fords of the Yařdén
 
-In the mountain of ʾÈfřayim, he blows the shofar. The men go down behind him and hold the crossings of the river. No one from Mōʾāv gets across. The land is quiet for eighty years (*Judges* 3:30).
+In the mountain of [[ʾEfrayim|ʾÈfřayim]], he blows the shofar. The men go down behind him and hold the crossings of the river. No one from [[Moʾav|Mōʾāv]] gets across. The land is quiet for eighty years (*Judges* 3:30).
 
-*1 Chronicles* 8:6 names a family leader of Binyāmin whose name is written almost the same way, ʾÉḥūd. It may be he, but nothing proves it.
+*1 Chronicles* 8:6 names a family leader of [[Binyamin|Binyāmin]] whose name is written almost the same way, [[ʾEḥud|ʾÉḥūd]]. It may be he, but nothing proves it.
 
 ## See also
 
-House: [[Geraʾ-fils-de-Binyamin|Géřāʾ]], the father.
+His house: [[Geraʾ-fils-de-Binyamin|Géřāʾ]], his father or his ancestor.
 
-Children: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
+Perhaps his children: [[Naʿaman-fils-d-ʾEhud|Naʿămān]], [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiyyāh]], [[Geraʾ-fils-d-ʾEhud|Géřāʾ]], [[ʿUzzaʾ-de-la-famille-d-ʾEhud|ʿUzzāʾ]] and [[ʾAḥiḥud|ʾĂḥīḥud]].
 
 ## The same name
 

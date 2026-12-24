@@ -6,19 +6,19 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Kařmī* / כַּרְמִי). The name comes from *kèřèm*, the vineyard: “my vineyard”, or “vinedresser”.
 
 ## His son took what he should not have
 
-The city of Yəřīḥō has just fallen. Everything in it is reserved for **YHWH**, and no one must touch it. Yet [[ʿAkhan|ʿĀkhān]], Kařmī's son, takes a beautiful cloak, some silver and a bar of gold (*Joshua* 7:21). At the next attack, thirty-six men die.
+The city of [[Yeriḥo|Yəřīḥō]] has just fallen. Everything in it is reserved for **YHWH**, and no one must touch it. Yet [[ʿAkhan|ʿĀkhān]], Kařmī's son, takes a beautiful cloak, some silver and a bar of gold (*Joshua* 7:21). At the next attack, thirty-six men die.
 
-The guilty man is sought by lot: the tribe, then the clan, then the house. The house picked out is that of [[Zavdi-fils-de-Zeraḥ|Zavdī]], Kařmī's father. His men are then brought forward one by one, and ʿĀkhān is taken (*Joshua* 7:18). The text does not show Kařmī in the scene.
+The guilty man is sought by lot: the tribe, then the clan, then the house. The house picked out is that of [[Zavdi-fils-de-Zeraḥ|Zavdī]], Kařmī's father. His men are then brought forward one by one, and [[ʿAkhan|ʿĀkhān]] is taken (*Joshua* 7:18). The text does not show Kařmī in the scene.
 
 ## A name changed by one letter
 
-*1 Chronicles* 2:7 calls the son ʿĀkhāř, “*the one who troubled Yisřāʾél*”: the name resembles the verb *ʿākhař*, to trouble. The verse names Kařmī without saying whose son he is.
+*1 Chronicles* 2:7 calls the son [[ʿAkhan|ʿĀkhāř]], “*the one who troubled [[Yisraʾel|Yisřāʾél]]*”: the name resembles the verb *ʿākhař*, to trouble. The verse names Kařmī without saying whose son he is.
 
 ## See also
 

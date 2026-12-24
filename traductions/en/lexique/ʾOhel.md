@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
 (*ʾOhèl* / אֹהֶל). The name is an everyday word: “tent”.
 
 ## A son called Tent
 
-The tent is the home of shepherds and travelers. It is also the word used for the cloth shelter in the desert, above the dwelling of **YHWH** (*Exodus* 26:7). ʾOhèl himself is a son of [[Zerubbavel|Zəřubbāvèl]], who made the long journey from Bāvèl to Yəřūshālayim. The list puts him second in a group of five brothers, after [[Ḥashuvah|Ḥăshuvāh]] (*1 Chronicles* 3:20). It does not explain his name.
+The tent is the home of shepherds and travelers. It is also the word used for the cloth shelter in the desert, above the dwelling of **YHWH** (*Exodus* 26:7). ʾOhèl himself is a son of [[Zerubbavel|Zəřubbāvèl]], who made the long journey from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]]. The list puts him second in a group of five brothers, after [[Ḥashuvah|Ḥăshuvāh]] (*1 Chronicles* 3:20). It does not explain his name.
 
 ## See also
 

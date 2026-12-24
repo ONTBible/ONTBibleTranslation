@@ -7,21 +7,21 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Nāḥāsh* / נָחָשׁ). It is the Hebrew word for “snake”.
 
 ## A gesture that is remembered
 
-Nāḥāsh is **mèlèkh** of the sons of ʿAmmōn, a people living east of the Yařdén. He has just died. [[Dawid|Dāwid]] then declares: “*I will act with **ḥèsèd** toward Ḥānūn, son of Nāḥāsh, as his father acted with **ḥèsèd** toward me*” (*2 Samuel* 10:2).
+Nāḥāsh is **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]], a people living east of the [[Yarden|Yařdén]]. He has just died. [[Dawid|Dāwid]] then declares: “*I will act with **ḥèsèd** toward [[Ḥanun-fils-de-Naḥash|Ḥānūn]], son of Nāḥāsh, as his father acted with **ḥèsèd** toward me*” (*2 Samuel* 10:2).
 
-**ḥèsèd** is a faithful kindness, one that holds over time. So what had Nāḥāsh done for Dāwid? The text does not tell it anywhere. [[Ḥanun-fils-de-Naḥash|Ḥānūn]] takes Dāwid's envoys for spies and humiliates them. The friendship between the two houses ends in war.
+**ḥèsèd** is a faithful kindness, one that holds over time. So what had Nāḥāsh done for [[Dawid|Dāwid]]? The text does not tell it anywhere. [[Ḥanun-fils-de-Naḥash|Ḥānūn]] takes [[Dawid|Dāwid]]'s envoys for spies and humiliates them. The friendship between the two houses ends in war.
 
 ## The same man as the enemy of Shāʾūl?
 
-In the time of Shāʾūl, a [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] of ʿAmmōn besieges the town of Yāvésh. He demands to put out the right eye of all its inhabitants (*1 Samuel* 11:1-2). He may be the same man, an enemy of Shāʾūl and then a friend of Dāwid. The text does not make the link.
+In the time of [[Shaʾul-fils-de-Qish|Shāʾūl]], a [[Naḥash-qui-assiege-Yavesh-Gilʿad|Nāḥāsh]] of [[ʿAmmon|ʿAmmōn]] besieges the town of [[Yavesh|Yāvésh]]. He demands to put out the right eye of all its inhabitants (*1 Samuel* 11:1-2). He may be the same man, an enemy of [[Shaʾul-fils-de-Qish|Shāʾūl]] and then a friend of [[Dawid|Dāwid]]. The text does not make the link.
 
-Later, a certain Shovī, “*son of Nāḥāsh, of Řabbāh*”, brings food to Dāwid in flight (*2 Samuel* 17:27). Řabbāh is the city of the kings of ʿAmmōn. Shovī would then be a brother of Ḥānūn, but that is not written either.
+Later, a certain [[Shovi|Shovī]], “*son of [[Naḥash-pere-de-Shovi|Nāḥāsh]], of [[Rabbah|Řabbāh]]*”, brings food to [[Dawid|Dāwid]] in flight (*2 Samuel* 17:27). [[Rabbah|Řabbāh]] is the city of the kings of [[ʿAmmon|ʿAmmōn]]. [[Shovi|Shovī]] would then be a brother of [[Ḥanun-fils-de-Naḥash|Ḥānūn]], but that is not written either.
 
 ## See also
 

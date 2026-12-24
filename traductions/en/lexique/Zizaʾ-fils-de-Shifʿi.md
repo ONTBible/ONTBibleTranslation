@@ -6,15 +6,15 @@
 
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
-(*Zīzāʾ* / זִיזָא). We do not know what this name means. A son of the **mèlèkh** Řəḥavʿām is also called [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] (*2 Chronicles* 11:20).
+(*Zīzāʾ* / זִיזָא). We do not know what this name means. A son of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] is also called [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] (*2 Chronicles* 11:20).
 
 ## The leader with five ancestors
 
-Zīzāʾ is the last of the thirteen leaders of Shimʿōn. He is also the one the text introduces with the most care: behind his name we read those of five ancestors (*1 Chronicles* 4:37).
+Zīzāʾ is the last of the thirteen leaders of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is also the one the text introduces with the most care: behind his name we read those of five ancestors (*1 Chronicles* 4:37).
 
-In the time of the **mèlèkh** Ḥizqiyyāhū, these thirteen men lead their clans toward the entrance of Gədoř. There they find rich grass, defeat the inhabitants and stay on the spot (*1 Chronicles* 4:39-41).
+In the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], these thirteen men lead their clans toward the entrance of [[Gedor-ville-de-Yehudah|Gədoř]]. There they find rich grass, defeat the inhabitants and stay on the spot (*1 Chronicles* 4:39-41).
 
 ## See also
 

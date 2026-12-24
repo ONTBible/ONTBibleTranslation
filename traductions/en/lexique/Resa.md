@@ -7,13 +7,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Rēsa* / Ῥησά). We do not know what this name means. It looks like an Aramaic word for “the head”, “the chief”, but this is only a likeness.
 
 ## Missing from the list in Chronicles
 
-*1 Chronicles* 3:19-20 lists the children of Zəřubbāvèl: seven sons and one daughter, Shəlomīth. None is called Rēsa.
+*1 Chronicles* 3:19-20 lists the children of [[Zerubbavel|Zəřubbāvèl]]: seven sons and one daughter, [[Shelomit-fille-de-Zerubbavel|Shəlomīth]]. None is called Rēsa.
 
 Yet *Luke* gives him as the son of [[Zerubbavel|Zəřubbāvèl]] and father of [[Yoḥanan-fils-de-Resa|Yōḥānān]] (*Luke* 3:27). *Matthew*, for its part, names another son, [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], who is also missing from *Chronicles*. We do not know where these two names come from.
 

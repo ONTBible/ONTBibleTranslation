@@ -8,23 +8,23 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**.
 
 ## The only one with a comment
 
-The list of the **kohănīm** lines up fathers and sons, almost without a word more. When it comes to ʿĂzařyāh, it stops: “*he is the one who was **kohén** in the house that Shəlomoh had built in Yəřūshālayim*” (*1 Chronicles* 5:36 (6:10)). ==That house is the first temple.==
+The list of the **kohănīm** lines up fathers and sons, almost without a word more. When it comes to ʿĂzařyāh, it stops: “*he is the one who was **kohén** in the house that [[Shelomoh|Shəlomoh]] had built in [[Yerushalayim|Yəřūshālayim]]*” (*1 Chronicles* 5:36 (6:10)). ==That house is the first temple.==
 
 ## Him, or his grandfather?
 
-One difficulty remains. In the time of [[Shelomoh|Shəlomoh]], the **kohén** is another ʿĂzařyāh, a descendant of Tsādōq (*1 Kings* 4:2). That one is [[ʿAzaryah-fils-d-ʾAḥimaʿats|the grandfather]] of this one (*1 Chronicles* 5:35-36 (6:9-10)).
+One difficulty remains. In the time of [[Shelomoh|Shəlomoh]], the **kohén** is another [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]], a descendant of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] (*1 Kings* 4:2). That one is [[ʿAzaryah-fils-d-ʾAḥimaʿats|the grandfather]] of this one (*1 Chronicles* 5:35-36 (6:9-10)).
 
-Perhaps the remark was about the grandfather, and it slipped by one line. It may also simply mean that the grandson served in this temple, once Shəlomoh was dead. The text does not decide.
+Perhaps the remark was about the grandfather, and it slipped by one line. It may also simply mean that the grandson served in this temple, once [[Shelomoh|Shəlomoh]] was dead. The text does not decide.
 
 ## In a shorter list
 
-The book of *Ezra* puts him among the ancestors of ʿÈzřāʾ. It calls him “*son of Məřāyōth*” (*Ezra* 7:3), although [[Merayot|Məřāyōth]] lived several generations earlier. “Son” probably means “descendant” here.
+The book of *Ezra* puts him among the ancestors of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. It calls him “*son of [[Merayot|Məřāyōth]]*” (*Ezra* 7:3), although [[Merayot|Məřāyōth]] lived several generations earlier. “Son” probably means “descendant” here.
 
 ## See also
 

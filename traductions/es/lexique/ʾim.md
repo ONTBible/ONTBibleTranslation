@@ -9,23 +9,25 @@
 
 ## Si
 
-*ʾIm* abre una condición. Lo que sigue no está decidido todavía, y el resto depende de ello.
+*ʾIm* abre una condición. Lo que sigue todavía no está decidido, y el resto depende de eso.
 
 ## Dos caminos ante Qayin
 
-El tributo de [[Qayin]] no fue mirado. Se le ha caído el rostro. **YHWH** le habla, y su frase se sostiene sobre dos *ʾim*: «*==Si== haces bien, ¿no levantarás la cabeza? Y ==si== no haces bien, a la puerta la* **ḥattāʾth** *está echada*» (Génesis 4:7).
+El tributo de [[Qayin]] no fue mirado. Tiene la cara abatida, mirando al suelo. **YHWH** le habla, y su frase se apoya en dos *ʾim*: «*==Si== haces bien, ¿no levantarás la cabeza? Y ==si== no haces bien, a la puerta la* **ḥattāʾth** *está echada*» (Génesis 4:7).
 
-Mira dónde se encuentra la **ḥattāʾth**. Está en la segunda frase, detrás del segundo «si». ==Espera a la puerta de un camino que él no ha tomado todavía.== En el momento en que **YHWH** habla, [[Qayin]] aún puede elegir el otro.
+Mira dónde está la **ḥattāʾth**. Está en la segunda frase, detrás del segundo «si». ==Espera a la puerta de un camino que él todavía no ha tomado.== Cuando **YHWH** habla, [[Qayin]] aún puede elegir el otro.
 
 ## El «si» que quiere decir no
 
-Este es un uso que sorprende. [[ʾAvřām]] alza la mano hacia **YHWH** y jura ante el rey de [[Sedom|Sədom]]: «*==Si== de un hilo a una correa de sandalia, ==si== tomo algo de lo que es tuyo…*» (Génesis 14:22-23).
+Hay otro uso que sorprende. [[ʾAvřām]] alza la mano hacia **YHWH** y jura ante el rey de [[Sedom|Sədom]]: «*==Si== de un hilo a una correa de sandalia, ==si== tomo algo de lo que es tuyo…*» (Génesis 14:22-23).
 
-La frase se detiene ahí. Sin embargo, todo el mundo entiende: ==«no tomaré nada»==. En un juramento, *ʾim* significa «desde luego que no».
+La frase se queda ahí. Y todo el mundo entiende: ==«no tomaré nada»==. En un juramento, *ʾim* significa «desde luego que no».
 
-¿Por qué? Se suele explicar así: lo que sigue se calla. *Si hago eso… que venga sobre mí la desgracia.* A veces se ve a medias. ʿÉlī le dice al joven Shəmūʾél: «*Que así te haga* **ʾĔlohīm**, *y más todavía, ==si== me escondes una palabra*» (1 Samuel 3:17). Los gramáticos advierten, con todo, que la explicación no es segura.
+¿Por qué? Piensa en el que jura en español: *que me parta un rayo si miento*. La desgracia va delante y el «si» detrás, y nadie duda: está diciendo que no miente. Quita ahora el rayo. Queda *si miento…*, y un silencio. Así se suele explicar el juramento hebreo: ==la desgracia se calla==.
 
-**YHWH** jura de la misma manera: «*==Si== entran en mi descanso…*» (Salmo 95:11). Dicho de otro modo: no entrarán en él.
+A veces se ve a medias. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] le dice al joven [[Shemuʾel|Shəmūʾél]]: «*Que así te haga* **ʾĔlohīm**, *y más todavía, ==si== me escondes una palabra*» (1 Samuel 3:17). Los gramáticos advierten, con todo, que la explicación no es segura.
+
+**YHWH** jura de la misma manera: «*==Si== entran en mi descanso…*» (Salmo 95:11). Es decir: no entrarán.
 
 ## Y el «si no» que quiere decir sí
 

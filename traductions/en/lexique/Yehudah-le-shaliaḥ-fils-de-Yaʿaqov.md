@@ -8,25 +8,25 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). The Greek writes in its own way a very common Hebrew name. Léʾāh had explained it when she gave it to her son: “*This time, I will praise **YHWH***” (*Genesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). The Greek writes in its own way a very common Hebrew name. [[Leʾah|Léʾāh]] had explained it when she gave it to her son: “*This time, I will praise **YHWH***” (*Genesis* 29:35).
 
 ## The other Yəhūdāh
 
-After a night spent praying on the mountain, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chooses twelve disciples. He calls them **shəlīḥīm**, those who are sent. *Luke* ends his list with two men of the same name: “*Yəhūdāh of Yaʿăqov*”, and [[Yehudah-ʾIsh-Qeriyyot|the one]] who will hand him over (*Luke* 6:16).
+After a night spent praying on the mountain, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] chooses twelve disciples. He calls them **shəlīḥīm**, those who are sent. *Luke* ends his list with two men of the same name: “*Yəhūdāh of [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]]*”, and [[Yehudah-ʾIsh-Qeriyyot|the one]] who will hand him over (*Luke* 6:16).
 
-They constantly had to be told apart. When *John* mentions him, he adds at once: “*not the Iskariōtēs*” (*John* 14:22).
+They constantly had to be told apart. When *John* mentions him, he adds at once: “*not the [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]*” (*John* 14:22).
 
 ## His question, at the last meal
 
-Yéshūaʿ has just said that he will show himself to those who love him. Yəhūdāh is surprised: “*Why is it to us that you are going to show yourself, and not to the world?*” (*John* 14:22). Yéshūaʿ answers that his Father and he will come to live with the one who keeps his word. It is the only time this disciple is heard speaking.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has just said that he will show himself to those who love him. Yəhūdāh is surprised: “*Why is it to us that you are going to show yourself, and not to the world?*” (*John* 14:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers that his Father and he will come to live with the one who keeps his word. It is the only time this disciple is heard speaking.
 
 ## A second name?
 
-*Matthew* 10:3 and *Mark* 3:18 also give the list of the Twelve. Yəhūdāh of Yaʿăqov is not in it. Instead of his name, we read *Thaddaios*. Perhaps it is the same man under another name. No text states it.
+*Matthew* 10:3 and *Mark* 3:18 also give the list of the Twelve. Yəhūdāh of [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]] is not in it. Instead of his name, we read *Thaddaios*. Perhaps it is the same man under another name. No text states it.
 
-After Yéshūaʿ's departure, he is with the others in the upper room, in Yəřūshālayim (*Acts of the Apostles* 1:13).
+After [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]'s departure, he is with the others in the upper room, in [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 1:13).
 
 ## See also
 

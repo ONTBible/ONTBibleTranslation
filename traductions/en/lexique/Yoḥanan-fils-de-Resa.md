@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). The Greek shortens a Hebrew name: “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**. It is also the name of the man who immersed people in the Yařdén.
+(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). The Greek shortens a Hebrew name: “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**. It is also the name of the man who immersed people in the [[Yarden|Yařdén]].
 
 ## The governor's grandson
 
-His grandfather [[Zerubbavel|Zəřubbāvèl]] had brought part of the people back from Bāvèl and rebuilt the Temple. Yōḥānān is the son of [[Resa|Rēsa]] (*Luke* 3:27).
+His grandfather [[Zerubbavel|Zəřubbāvèl]] had brought part of the people back from [[Bavel|Bāvèl]] and rebuilt the Temple. Yōḥānān is the son of [[Resa|Rēsa]] (*Luke* 3:27).
 
-*Chronicles* gives Zəřubbāvèl other descendants, and Yōḥānān is not one of them. From Rēsa down to [[ʿEli-fils-de-Mattat|ʿÉlī]], the father of Yōséf, *Luke* is the only one to give the names.
+*Chronicles* gives [[Zerubbavel|Zəřubbāvèl]] other descendants, and Yōḥānān is not one of them. From [[Resa|Rēsa]] down to [[ʿEli-fils-de-Mattat|ʿÉlī]], the father of [[Yosef-epoux-de-Miryam|Yōséf]], *Luke* is the only one to give the names.
 
 ## See also
 
@@ -25,12 +25,13 @@ Son: [[Ioda|Iōda]].
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]

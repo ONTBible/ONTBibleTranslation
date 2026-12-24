@@ -10,11 +10,11 @@ One passenger is missing. [[Yonah|Yōnāh]] has gone down to the very bottom, an
 
 The captain goes to find him. The text does not say his name, only his trade: *řav ha-ḥovél*, “the head of the crew”. He is astounded: “*What are you doing, sleeping? Get up, cry out to your **ʾĔlohīm**! Perhaps the **ʾĔlohīm** will think of us, and we will not perish*” (*Jonah* 1:6).
 
-“Get up”, “cry out”: **YHWH** had used the same two verbs to send Yōnāh to Nīnəwéh (*Jonah* 1:2). Yōnāh had fled. ==The captain repeats the order to him without knowing it.==
+“Get up”, “cry out”: **YHWH** had used the same two verbs to send [[Yonah|Yōnāh]] to [[Ninweh|Nīnəwéh]] (*Jonah* 1:2). [[Yonah|Yōnāh]] had fled. ==The captain repeats the order to him without knowing it.==
 
 ## Afterward
 
-The text reports no answer from Yōnāh. After that, the captain is no longer mentioned separately. He is no doubt among the men who row to save Yōnāh, then throw him into the sea at his request, and offer a sacrifice to **YHWH** when the water grows calm (*Jonah* 1:13-16).
+The text reports no answer from [[Yonah|Yōnāh]]. After that, the captain is no longer mentioned separately. He is no doubt among the men who row to save [[Yonah|Yōnāh]], then throw him into the sea at his request, and offer a sacrifice to **YHWH** when the water grows calm (*Jonah* 1:13-16).
 
 ## How we know this
 

@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 
-## El shém
+## El **Shém**
 
 (*ʾOhèl* / אֹהֶל). El nombre es una palabra de todos los días: «tienda».
 
 ## Un hijo llamado Tienda
 
-La tienda es la casa de los pastores y de los viajeros. Es también la palabra que se lee para el abrigo de tela del desierto, por encima de la morada de **YHWH** (*Éxodo* 26:7). ʾOhèl, por su parte, es un hijo de [[Zerubbavel|Zəřubbāvèl]], que hizo el largo camino de Bāvèl a Yəřūshālayim. La lista lo pone segundo en un grupo de cinco hermanos, después de [[Ḥashuvah|Ḥăshuvāh]] (*1 Crónicas* 3:20). No explica su nombre.
+La tienda es la casa de los pastores y de los viajeros. Es también la palabra que se lee para el abrigo de tela del desierto, por encima de la morada de **YHWH** (*Éxodo* 26:7). ʾOhèl, por su parte, es un hijo de [[Zerubbavel|Zəřubbāvèl]], que hizo el largo camino de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]]. La lista lo pone segundo en un grupo de cinco hermanos, después de [[Ḥashuvah|Ḥăshuvāh]] (*1 Crónicas* 3:20). No explica su nombre.
 
 ## Ver también
 

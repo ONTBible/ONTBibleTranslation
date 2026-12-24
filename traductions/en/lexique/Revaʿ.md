@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Řèvaʿ* / רֶבַע). It is the same word as “quarter”, the fourth part.
 
 ## A war over Pəʿōř
 
-Women of Midyān had drawn Yisřāʾél toward the Baʿal of Pəʿōř, and twenty-four thousand people had died (*Numbers* 25:9). **YHWH** asks [[Mosheh|Moshèh]] to answer with weapons.
+Women of [[Midyan|Midyān]] had drawn [[Yisraʾel|Yisřāʾél]] toward the [[Baʿal]] of [[Peʿor|Pəʿōř]], and twenty-four thousand people had died (*Numbers* 25:9). **YHWH** asks [[Mosheh|Moshèh]] to answer with weapons.
 
-Řèvaʿ is one of the five **məlākhīm** of Midyān, kings, killed in this war. He closes the list (*Numbers* 31:8). [[Bilʿam|Bilʿām]], the diviner who had advised Midyān, dies with them. *Joshua* 13:21 gives the five names again in the same order.
+Řèvaʿ is one of the five **məlākhīm** of [[Midyan|Midyān]], kings, killed in this war. He closes the list (*Numbers* 31:8). [[Bilʿam|Bilʿām]], the diviner who had advised [[Midyan|Midyān]], dies with them. *Joshua* 13:21 gives the five names again in the same order.
 
 ## How we know this
 

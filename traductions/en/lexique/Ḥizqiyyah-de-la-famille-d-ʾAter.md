@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה) means “**YHWH** has made strong”. Yāh, at the end, is a short form of **YHWH**.
 
 ## Ninety-eight men
 
-The list of the families who came back from Bāvèl counts the men by ancestor. One line says: “*Sons of ʾĀtéř, of Ḥizqiyyāh: ninety-eight*” (*Ezra* 2:16). It is one of the small groups on the list. *Nehemiah* 7:21 gives the same number.
+The list of the families who came back from [[Bavel|Bāvèl]] counts the men by ancestor. One line says: “*Sons of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], of Ḥizqiyyāh: ninety-eight*” (*Ezra* 2:16). It is one of the small groups on the list. *Nehemiah* 7:21 gives the same number.
 
-So Ḥizqiyyāh serves to say which branch of the family of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] is meant. A **mèlèkh** of Yəhūdāh had borne this name before him. Nothing says that this family comes from him.
+So Ḥizqiyyāh serves to say which branch of the family of [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]] is meant. A **mèlèkh** of [[Yehudah|Yəhūdāh]] had borne this name before him. Nothing says that this family comes from him.
 
 ## See also
 

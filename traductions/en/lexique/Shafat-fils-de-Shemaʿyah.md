@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Shāfāt* / שָׁפָט). The name means “he has judged”, he has given a decision.
 
 ## Five names for six
 
-Shāfāt closes the list of the sons of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], in the house of Dāwid. Right after him, the verse gives the count: “*six*” (*1 Chronicles* 3:22). But if you count again, you find five names: Ḥattūsh, Yigʾāl, Bāřīaḥ, Nəʿařyāh and Shāfāt. A name was perhaps lost in copying. Or else the number also counts their father, Shəmaʿyāh. The best known of the men named Shāfāt is [[Shafat-pere-d-ʾElishaʿ|the father]] of the **nāvīʾ** ʾĔlīshāʿ (*1 Kings* 19:16).
+Shāfāt closes the list of the sons of [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], in the house of [[Dawid|Dāwid]]. Right after him, the verse gives the count: “*six*” (*1 Chronicles* 3:22). But if you count again, you find five names: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] and Shāfāt. A name was perhaps lost in copying. Or else the number also counts their father, [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]. The best known of the men named Shāfāt is [[Shafat-pere-d-ʾElishaʿ|the father]] of the **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] (*1 Kings* 19:16).
 
 ## See also
 

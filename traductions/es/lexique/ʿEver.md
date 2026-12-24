@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉvèř* / עֵבֶר) es también una palabra de todos los días: ==el otro lado==. La otra orilla de un río, el otro borde de un barranco. Viene de *ʿāvař* (עָבַר), ==atravesar, pasar==.
 
@@ -16,7 +16,7 @@ Un hombre que se llama «el otro lado». El texto no dice por qué. Explica el n
 
 ## El hombre donde el camino se divide
 
-Es el bisnieto de [[Shem-fils-de-Noaḥ|Shém]], por [[ʾAřpakhshad]] y [[Shelaḥ|Shèlaḥ]]. Y la tabla hace por él una cosa rara: lo nombra por adelantado. Antes incluso de dar la lista de sus hijos, llama a Shém «*el padre de todos los hijos de ʿÉvèř*» (*Génesis* 10:21). ==Ya se sabe que es hacia él adonde vamos.==
+Es el bisnieto de [[Shem-fils-de-Noaḥ|Shém]], por [[ʾAřpakhshad]] y [[Shelaḥ|Shèlaḥ]]. Y la tabla hace por él una cosa rara: lo nombra por adelantado. Antes incluso de dar la lista de sus hijos, llama a [[Shem-fils-de-Noaḥ|Shém]] «*el padre de todos los hijos de ʿÉvèř*» (*Génesis* 10:21). ==Ya se sabe que es hacia él adonde vamos.==
 
 Tiene dos hijos, y el relato se separa ahí. Primero [[Peleg|Pèlèg]]: «*porque en sus días la tierra fue dividida*» (*Génesis* 10:25). Por él se llega a [[Teraḥ|Tèřaḥ]], y luego a [[ʾAvřāhām]] (*Génesis* 11:16-26). Después [[Yoqtān]], que tiene trece hijos. Uno de ellos, [[Ḥatsarmawet|Ḥătsařmāwèth]], lleva el nombre de un país del mediodía de Arabia, el Hadramaut de hoy.
 
@@ -24,11 +24,11 @@ La familia que llevará la **bəřīth** y unos pueblos de Arabia ==salen del mi
 
 ## ¿Y la palabra «hebreo»?
 
-*ʿIvřī* (עִבְרִי), el hebreo, se escribe con las mismas letras. [[ʾAvřāhām]] es el primero al que se llama así: «*ʾAvřām hā-ʿivřī*», *Génesis* 14:13. Desde hace mucho circulan dos explicaciones.
+*ʿIvřī* (עִבְרִי), el hebreo, se escribe con las mismas letras. [[ʾAvřāhām]] es el primero al que se llama así: «[[ʾAvram|ʾAvřām]] *hā-ʿivřī*», *Génesis* 14:13. Desde hace mucho circulan dos explicaciones.
 
 La primera parte de la familia: ==el hebreo es un descendiente de ʿÉvèř==. Es lo que dice Josefo, en el siglo I.
 
-La segunda parte de la palabra: ==el hebreo es el que viene del otro lado==. La Biblia griega traduce así, en ese versículo: *peratēs*, el hombre de más allá. Y *Josué* 24:2 recuerda que los padres vivían «*del otro lado del río*» (*bə-ʿévèř ha-nāhāř* / בְּעֵבֶר הַנָּהָר), con Tèřaḥ. El río es el Éufrates.
+La segunda parte de la palabra: ==el hebreo es el que viene del otro lado==. La Biblia griega traduce así, en ese versículo: *peratēs*, el hombre de más allá. Y *Josué* 24:2 recuerda que los padres vivían «*del otro lado del río*» (*bə-ʿévèř ha-nāhāř* / בְּעֵבֶר הַנָּהָר), con [[Teraḥ|Tèřaḥ]]. El río es el Éufrates.
 
 ==Ningún versículo elige==, y la ONT no elige en su lugar.
 

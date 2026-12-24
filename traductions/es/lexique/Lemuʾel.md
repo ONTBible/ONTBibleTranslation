@@ -8,9 +8,9 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
-(*Ləmūʾél* / לְמוּאֵל). El nombre significa «a ʾÉl», el que pertenece a Dios.
+(*Ləmūʾél* / לְמוּאֵל). El nombre significa «a **ʾÉl**», el que pertenece a Dios.
 
 ## Lo que su madre le enseña
 

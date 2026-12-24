@@ -10,15 +10,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥuzzath* / אֲחֻזַּת). El nombre significa «posesión», lo que se tiene, sobre todo una tierra.
 
 ## El amigo del mèlèkh
 
-Tres hombres llegan de Gəřāř a casa de [[Yitsḥaq|Yitsḥāq]]: [[ʾAvimelekh|ʾĂvīmèlèkh]], el **mèlèkh**, «*ʾĂḥuzzath, su compañero*», y [[Pikhol|Pīkhol]], el comandante del ejército (*Génesis* 26:26).
+Tres hombres llegan de [[Gerar|Gəřāř]] a casa de [[Yitsḥaq|Yitsḥāq]]: [[ʾAvimelekh|ʾĂvīmèlèkh]], el **mèlèkh**, «*ʾĂḥuzzath, su compañero*», y [[Pikhol|Pīkhol]], el comandante del ejército (*Génesis* 26:26).
 
-Yitsḥāq desconfía: esta gente lo expulsó. Sin embargo, vienen a pedir una **bəřīth**, un compromiso entre ellos y él. Todos comen y beben. Por la mañana, juran y se marchan en **shālōm** (*Génesis* 26:31). En la primera visita, en tiempos de ʾAvřāhām, no se nombraba a ʾĂḥuzzath (*Génesis* 21:22).
+[[Yitsḥaq|Yitsḥāq]] desconfía: esta gente lo expulsó. Sin embargo, vienen a pedir una **bəřīth**, un compromiso entre ellos y él. Todos comen y beben. Por la mañana, juran y se marchan en **shālōm** (*Génesis* 26:31). En la primera visita, en tiempos de [[ʾAvraham|ʾAvřāhām]], no se nombraba a ʾĂḥuzzath (*Génesis* 21:22).
 
 ## Cómo lo sabemos
 

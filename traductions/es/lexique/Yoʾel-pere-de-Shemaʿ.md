@@ -6,13 +6,13 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yōʾél* / יוֹאֵל). El nombre significa «**YHWH** es Dios». *Yō* es una forma corta de **YHWH**.
 
 ## ¿El mismo Yōʾél que más arriba?
 
-Este Yōʾél es el bisabuelo de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], un hombre de la tribu de Řəʾūvén que habita al oriente del mar de la Sal (*1 Crónicas* 5:8).
+Este Yōʾél es el bisabuelo de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], un hombre de la tribu de [[Reʾuven|Řəʾūvén]] que habita al oriente del mar de la Sal (*1 Crónicas* 5:8).
 
 Cuatro versículos más arriba, la misma tribu tiene ya un [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], a la cabeza de otro linaje (*1 Crónicas* 5:4). Quizá sea el mismo hombre, con dos ramas de descendientes. El texto no decide.
 

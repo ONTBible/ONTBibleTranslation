@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Shimʿāʾ* / שִׁמְעָא). We do not know what this name means.
 
 ## The grandfather of ʾĀsāf
 
-Shimʿāʾ is the father of [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] and the grandfather of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], one of the three great singers of Dāwid's time (*1 Chronicles* 6:24 (6:39)).
+Shimʿāʾ is the father of [[Berekhyahu-fils-de-Shimʿaʾ|Bèřèkhyāhū]] and the grandfather of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], one of the three great singers of [[Dawid|Dāwid]]'s time (*1 Chronicles* 6:24 (6:39)).
 
-When the book introduces ʾĀsāf, it writes his father and his grandfather in the same sentence as him. The other ancestors come in the following verses. Nothing else is told about Shimʿāʾ.
+When the book introduces [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], it writes his father and his grandfather in the same sentence as him. The other ancestors come in the following verses. Nothing else is told about Shimʿāʾ.
 
 ## See also
 

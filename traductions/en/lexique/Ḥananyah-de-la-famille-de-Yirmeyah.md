@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”.
 
 ## Two names that meet again
 
-In the time of the high **kohén** [[Yoyaqim|Yōyāqīm]], each family that serves in the sanctuary has its leader. For that of [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]], it is Ḥănanyāh (*Nehemiah* 12:12). The two names had already crossed paths, before the exile. [[Ḥananyah-fils-de-ʿAzzur|Another Ḥănanyāh]] had torn off and broken the wooden yoke that the **nāvīʾ** Yiřməyāhū was wearing on his neck (*Jeremiah* 28:10). They are not the same men. Here, one speaks in the name of the other.
+In the time of the high **kohén** [[Yoyaqim|Yōyāqīm]], each family that serves in the sanctuary has its leader. For that of [[Yirmeyah-kohen-chef-de-famille|Yiřməyāh]], it is Ḥănanyāh (*Nehemiah* 12:12). The two names had already crossed paths, before the exile. [[Ḥananyah-fils-de-ʿAzzur|Another Ḥănanyāh]] had torn off and broken the wooden yoke that the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] was wearing on his neck (*Jeremiah* 28:10). They are not the same men. Here, one speaks in the name of the other.
 
 ## The same name
 

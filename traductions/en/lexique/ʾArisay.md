@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*ʾĂřīsay* / אֲרִיסַי). It is a name from Persia. We do not know what it means.
 
@@ -16,7 +16,7 @@
 
 ʾĂřīsay is the eighth son of [[Haman|Hāmān]] to be named (*Esther* 9:9). He knew the house of a very rich man: his father could promise the king ten thousand talents of silver, an enormous sum (*Esther* 3:9).
 
-In less than a year, everything collapses. The father is hanged, the house passes to ʾÈstéř, and the ten sons die in Shūshan on the thirteenth of ʾĂdāř.
+In less than a year, everything collapses. The father is hanged, the house passes to [[ʾEster|ʾÈstéř]], and the ten sons die in [[Shushan|Shūshan]] on the thirteenth of ʾĂdāř.
 
 ## See also
 

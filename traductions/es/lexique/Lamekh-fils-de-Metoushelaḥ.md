@@ -6,11 +6,11 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 El nombre se escribe (*Lèmèkh* / לֶמֶךְ), y su etimología se escapa — las raíces propuestas siguen siendo conjeturas. Es el mismo **shém** que lleva [[Lamekh-fils-de-Metoushael|Lèmèkh]], en el otro linaje. El texto no comenta el encuentro.
 
-Pero no es el único. Las dos listas tienen también cada una un Ḥănōkh (*Génesis* 4:17 y 5:18). Y otros nombres se parecen en ellas: [[Qayin]] y Qénān, ʿĪřād y Yèřèd, Məthūshāʾél y [[Metoushelaḥ|Məthūshèlaḥ]]. ==El linaje de [[Shet|Shéth]] no tiene nombres aparte: varios suenan como los del otro.==
+Pero no es el único. Las dos listas tienen también cada una un Ḥănōkh (*Génesis* 4:17 y 5:18). Y otros nombres se parecen en ellas: [[Qayin]] y [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] y [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] y [[Metoushelaḥ|Məthūshèlaḥ]]. ==El linaje de [[Shet|Shéth]] no tiene nombres aparte: varios suenan como los del otro.==
 
 ## El que nombra el descanso
 

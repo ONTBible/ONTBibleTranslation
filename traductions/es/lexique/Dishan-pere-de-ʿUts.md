@@ -7,21 +7,21 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Dīshān* / דִּישָׁן). Es quizá otra forma de Dīshōn. Esa palabra designa también a un animal, una especie de antílope (*Deuteronomio* 14:5).
 
 ## El séptimo hijo
 
-[[Seʿir|Séʿīř]] el Ḥořī tiene siete hijos, y Dīshān es el último (*Génesis* 36:21). El quinto lleva casi el mismo nombre, [[Dishan-pere-de-Ḥemdan|Dīshōn]]. En hebreo, los separa una sola vocal.
+[[Seʿir|Séʿīř]] el [[Ḥorim|Ḥořī]] tiene siete hijos, y Dīshān es el último (*Génesis* 36:21). El quinto lleva casi el mismo nombre, [[Dishan-pere-de-Ḥemdan|Dīshōn]]. En hebreo, los separa una sola vocal.
 
-Cada uno es *ʾallūf*, jefe de clan. La lista de los jefes nombra a los dos, con un lugar de diferencia: «*el ʾallūf Dīshōn, el ʾallūf ʾÉtsèř, el ʾallūf Dīshān*» (*Génesis* 36:30).
+Cada uno es *ʾallūf*, jefe de clan. La lista de los jefes nombra a los dos, con un lugar de diferencia: «*el ʾallūf [[Dishan-pere-de-Ḥemdan|Dīshōn]], el ʾallūf [[ʾEtser|ʾÉtsèř]], el ʾallūf Dīshān*» (*Génesis* 36:30).
 
 ## Unos hermanos fáciles de confundir
 
 Dīshān tiene dos hijos, [[ʿUts-fils-de-Dishan|ʿŪts]] y [[ʾAran|ʾĂřān]] (*Génesis* 36:28). Cuando *1 Crónicas* 1:42 copia la lista, esos mismos dos hijos son los de «Dīshōn». El nombre se ha deslizado de un hermano al otro.
 
-Los hijos permiten orientarse: el padre de ʿŪts y de ʾĂřān es, en efecto, el séptimo hijo de Séʿīř.
+Los hijos permiten orientarse: el padre de [[ʿUts-fils-de-Dishan|ʿŪts]] y de [[ʾAran|ʾĂřān]] es, en efecto, el séptimo hijo de [[Seʿir|Séʿīř]].
 
 ## Ver también
 

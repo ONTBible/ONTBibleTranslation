@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ). The name means “*Yāhū* has helped”. *Yāhū* is a short form of **YHWH**.
 
 ## The head of the stewards
 
-Shəlomoh has twelve stewards, one for each region. Each one feeds the king's house for one month of the year (*1 Kings* 4:7). ʿĂzařyāhū is “*over the stewards*” (*1 Kings* 4:5). So the king's table depends on him.
+[[Shelomoh|Shəlomoh]] has twelve stewards, one for each region. Each one feeds the king's house for one month of the year (*1 Kings* 4:7). ʿĂzařyāhū is “*over the stewards*” (*1 Kings* 4:5). So the king's table depends on him.
 
-His father is called Nāthān, like the father of [[Zavud|Zāvūd]], who is named with him. Is it [[Natan-le-naviʾ|Nāthān the **nāvīʾ**]], who spoke to Dāwid in the name of **YHWH** and who helped Shəlomoh to become king? People often think so. But a son of Dāwid was also called Nāthān, and the verse does not say which.
+His father is called Nāthān, like the father of [[Zavud|Zāvūd]], who is named with him. Is it [[Natan-le-naviʾ|Nāthān the nāvīʾ]], who spoke to [[Dawid|Dāwid]] in the name of **YHWH** and who helped [[Shelomoh|Shəlomoh]] to become king? People often think so. But a son of [[Dawid|Dāwid]] was also called [[Natan-fils-de-Dawid|Nāthān]], and the verse does not say which.
 
 ## See also
 

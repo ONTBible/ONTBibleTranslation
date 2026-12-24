@@ -10,11 +10,11 @@
 
 ## A letter that is written and not spoken
 
-The Hebrew text writes this name יִשָּׂשכָר: ==two *sin* in a row==, and the second ==bears no point==. It is written, and the received reading does not pronounce it: one says *Yissākhāř*. It is there in each of the forty-three uses of the name.
+The Hebrew text writes this name יִשָּׂשכָר: ==two *sin* in a row==, and the second ==bears no point==. This second letter is written, and the received reading does not pronounce it: people say *Yissākhāř*. It is there in each of the forty-three uses of the name.
 
 The scribes themselves did not all read it the same way. In the 10th century, the school of Bèn ʾĀshéř said *Yissākhāř*, and that of Bèn Naftālī *Yishsākhāř*, giving a sound to each of the two letters.
 
-## The shém
+## The **Shém**
 
 (*Yissākhāř* / יִשָּׂשכָר) — from *sākhař* (*sākhāř* / שָׂכָר), ==wages==. The name has been read as *yésh sākhař*, ==there are wages==, or *ʾīsh sākhař*, ==the man of wages==; the text does not choose, and neither does the ONT.
 
@@ -22,13 +22,13 @@ It is first of all the name of a son of [[Léʾāh]], born of a bargain between 
 
 ## What the text does with it
 
-==Those who come.== In the song of [[Devorah|Dəvōřāh]], “*the leaders of Yissākhāř were with Dəvōřāh*” (*Judges* 5:15) — while [[Reʾuven|Řəʾūvén]], in the same verse, deliberates and stays between the pens.
+==Those who come.== In the song of [[Devorah|Dəvōřāh]], “*the leaders of Yissākhāř were with [[Devorah|Dəvōřāh]]*” (*Judges* 5:15) — while [[Reʾuven|Řəʾūvén]], in the same verse, deliberates and stays between the pens.
 
-==The names of the first sons.== After ʾĂvīmèlèkh, there rises to deliver [[Yisřāʾél]] Tōlāʿ son of Pūʿāh, ==a man of Yissākhāř==, who will be **shofét** for twenty-three years (*Judges* 10:1-2). Tōlāʿ and Puwwāh — written here Pūʿāh — are the names that *Genesis* 46:13 gives to the sons of Yissākhāř: centuries later, the tribe still names its children after its first fathers.
+==The names of the first sons.== After [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], there rises to deliver [[Yisřāʾél]] [[Tolaʿ-fils-de-Puʾah|Tōlāʿ]] son of [[Puʾah-fils-de-Dodo|Pūʾāh]], ==a man of Yissākhāř==, who will be **shofét** for twenty-three years (*Judges* 10:1-2). Tōlāʿ and [[Puwwah|Puwwāh]] — written here [[Puʾah-fils-de-Dodo|Pūʾāh]] — are the names that *Genesis* 46:13 gives to the sons of Yissākhāř: centuries later, the tribe still names its children after its first fathers.
 
 ==Those who know the times.== When the tribes come to make [[Dāwid]] king, *1 Chronicles* names “*the sons of Yissākhāř, who knew how to discern the times, to know what [[Yisřāʾél]] had to do*” (*yodəʿé vīnāh la-ʿittīm*, *1 Chronicles* 12:33 (12:32)). The word is **bīnāh**: ==to separate between==, here between the hours.
 
-And it gives a king to the north: Baʿshāʾ, ==of the house of Yissākhāř==, who conspires and takes the throne (*1 Kings* 15:27).
+And it gives a king to the north: [[Baʿshaʾ|Baʿshāʾ]], ==of the house of Yissākhāř==, who conspires and takes the throne (*1 Kings* 15:27).
 
 ## See also
 

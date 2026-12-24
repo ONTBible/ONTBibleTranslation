@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʿOdéd* / עֹדֵד) means “the one who restores”, who sets back on their feet.
 
 ## Alone before an army
 
-The army of the north is coming home to Shoməřōn, its capital. It is bringing back from Yəhūdāh two hundred thousand prisoners, women and children, and great plunder. ʿOdéd is a **nāvīʾ**: he carries the word of **YHWH**. He goes out to meet the soldiers. “*You have killed with a rage that has gone up to the sky*”, he says (*2 Chronicles* 28:9). ==He asks them to give back the captives, who are their brothers== (*2 Chronicles* 28:11). Four leaders of ʾÈfřayim support him, and the soldiers let go of everything. The captives are clothed, fed, then led back as far as Yəřīḥō (*2 Chronicles* 28:14-15).
+The army of the north is coming home to [[Shomron|Shoməřōn]], its capital. It is bringing back from [[Yehudah|Yəhūdāh]] two hundred thousand prisoners, women and children, and great plunder. ʿOdéd is a **nāvīʾ**: he carries the word of **YHWH**. He goes out to meet the soldiers. “*You have killed with a rage that has gone up to the sky*”, he says (*2 Chronicles* 28:9). ==He asks them to give back the captives, who are their brothers== (*2 Chronicles* 28:11). Four leaders of [[ʾEfrayim|ʾÈfřayim]] support him, and the soldiers let go of everything. The captives are clothed, fed, then led back as far as [[Yeriḥo|Yəřīḥō]] (*2 Chronicles* 28:14-15).
 
 ## The same name
 

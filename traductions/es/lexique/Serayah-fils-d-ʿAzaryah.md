@@ -8,23 +8,23 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). El nombre significa «Yāh se mantiene firme». *Yāh* es una forma corta de **YHWH**.
 
 ## El último antes del incendio
 
-Səřāyāh es «***kohén** de cabeza*»: el primero de los que sirven en el templo de Yəřūshālayim. Cuando Bāvèl toma la ciudad, el templo arde. [[Nevuzarʾadan|Nəvūzařʾădān]], el jefe de la guardia, detiene a Səřāyāh, al segundo **kohén** y a tres guardianes de la entrada (*2 Reyes* 25:18).
+Səřāyāh es «***kohén** de cabeza*»: el primero de los que sirven en el templo de [[Yerushalayim|Yəřūshālayim]]. Cuando [[Bavel|Bāvèl]] toma la ciudad, el templo arde. [[Nevuzarʾadan|Nəvūzařʾădān]], el jefe de la guardia, detiene a Səřāyāh, al segundo **kohén** y a tres guardianes de la entrada (*2 Reyes* 25:18).
 
-Los llevan a Řivlāh, ante el **mèlèkh** de Bāvèl. ==Él los hace ejecutar== (*2 Reyes* 25:21).
+Los llevan a [[Rivlah|Řivlāh]], ante el **mèlèkh** de [[Bavel|Bāvèl]]. ==Él los hace ejecutar== (*2 Reyes* 25:21).
 
 ## La familia continúa
 
-Su hijo [[Yehotsadaq|Yəhōtsādāq]] parte al exilio (*1 Crónicas* 5:40-41 (6:14-15)). Su nieto Yəhōshuaʿ será el gran **kohén** del regreso, cuando se reconstruya el templo (*Ageo* 1:1).
+Su hijo [[Yehotsadaq|Yəhōtsādāq]] parte al exilio (*1 Crónicas* 5:40-41 (6:14-15)). Su nieto [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] será el gran **kohén** del regreso, cuando se reconstruya el templo (*Ageo* 1:1).
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se presenta también como «*hijo de Səřāyāh*» (*Esdras* 7:1). Vive mucho más tarde: «hijo» quiere decir aquí probablemente «descendiente».
 
-Un Səřāyāh vive en Yəřūshālayim en una lista del regreso (*Nehemías* 11:11). Sus antepasados llevan casi los mismos nombres que los de este. El texto no precisa si es a él a quien se recuerda, o a otro de la familia.
+Un Səřāyāh vive en [[Yerushalayim|Yəřūshālayim]] en una lista del regreso (*Nehemías* 11:11). Sus antepasados llevan casi los mismos nombres que los de este. El texto no precisa si es a él a quien se recuerda, o a otro de la familia.
 
 ## Ver también
 

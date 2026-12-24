@@ -7,15 +7,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Nāthān* / נָתָן) significa «él ha dado».
 
 ## Ir a buscar a los que faltan
 
-A la orilla del río ʾAhăwāʾ, ʿÈzřāʾ se da cuenta de que ningún hombre de Léwī va en el viaje. Y hacen falta para servir en el santuario de Yəřūshālayim. Elige a once mensajeros. Nāthān es el séptimo, entre un [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] y [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Esdras* 8:16).
+A la orilla del río [[ʾAhawaʾ|ʾAhăwāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se da cuenta de que ningún hombre de [[Lewi|Léwī]] va en el viaje. Y hacen falta para servir en el santuario de [[Yerushalayim|Yəřūshālayim]]. Elige a once mensajeros. Nāthān es el séptimo, entre un [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] y [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Esdras* 8:16).
 
-El [[Natan-le-naviʾ|Nāthān]] más conocido de la Biblia vivió mucho antes que él: es el **nāvīʾ** que hablaba a Dāwid.
+El [[Natan-le-naviʾ|Nāthān]] más conocido de la Biblia vivió mucho antes que él: es el **nāvīʾ** que hablaba a [[Dawid|Dāwid]].
 
 ## El mismo nombre
 

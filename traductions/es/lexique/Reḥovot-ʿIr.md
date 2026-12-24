@@ -11,7 +11,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Řəḥovoth ʿĪř* / רְחֹבֹת עִיר) significa, palabra por palabra, ==«las plazas de la ciudad»==. Una *řəḥōv* es un gran espacio abierto, muchas veces cerca de la puerta. Allí se reúne la gente, se conversa, los niños juegan (*Zacarías* 8:5).
 
@@ -25,7 +25,7 @@ Algunos estudiosos piensan, pues, que *Génesis* 10:11 habla de un barrio de [[N
 
 ## Otras plazas
 
-La misma palabra da nombre también a un pozo. Los pastores se disputaban cada pozo de agua, y [[Yitsḥaq|Yitsḥāq]] cavaba uno nuevo más lejos. Al tercero, se acabó la disputa. Lo llama *Řəḥovōth*: «*porque ahora **YHWH** nos ha puesto a nuestras anchas*» (*Génesis* 26:22).
+La misma palabra da nombre también a un pozo. Los pastores se disputaban cada pozo de agua, y [[Yitsḥaq|Yitsḥāq]] cavaba uno nuevo más lejos. Al tercero, se acabó la disputa. Lo llama [[Reḥovot|Řəḥovōth]]: «*porque ahora **YHWH** nos ha puesto a nuestras anchas*» (*Génesis* 26:22).
 
 ## Ver también
 

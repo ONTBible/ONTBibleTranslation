@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) means “Yāh has promised”, literally “has said”, from *ʾāmař*, to say. Yāh is a short form of **YHWH**.
 
 ## Three lists, one name
 
-ʾĂmařyāh is a leader of **kohănīm**, those who serve at the sanctuary. He comes up from Bāvèl at the first return. His name is the fourth on the list, followed by [[Mallukh-kohen-chef-de-famille|Mallūkh]] and [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemiah* 12:2).
+ʾĂmařyāh is a leader of **kohănīm**, those who serve at the sanctuary. He comes up from [[Bavel|Bāvèl]] at the first return. His name is the fourth on the list, followed by [[Mallukh-kohen-chef-de-famille|Mallūkh]] and [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemiah* 12:2).
 
 In the next generation, the head of his family is [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]] (*Nehemiah* 12:13).
 

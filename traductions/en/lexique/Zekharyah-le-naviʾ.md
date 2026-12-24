@@ -9,17 +9,17 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==to remember==, and *Yāh*. ==**YHWH** has remembered.== To remember, in Hebrew, is not a picture that comes back: it is ==to act for the one who is remembered==. **ʾĔlohīm** remembers [[Noaḥ]], and the waters go down (*Genesis* 8:1).
 
 Not to be confused with *zākhāř* (זָכָר), the male, which is written with the same letters: dictionaries make two words of them.
 
-The Hebrew Bible gives this **shém** to ==many men==: gatekeepers, Levites, singers, heads of families, a king of [[Yisřāʾél]] who reigns for only six months (*2 Kings* 15:8). This one is introduced by his title, *ha-nāvīʾ* (*Zechariah* 1:1, 7), and *Ezra* 5:1 places him among the **nəvīʾīm**.
+The Hebrew Bible gives this **shém** to ==many men==: gatekeepers, [[Lewi|Ləwiyyim]], singers, heads of families, a king of [[Yisřāʾél]] who reigns for only six months (*2 Kings* 15:8). This one is introduced by his title, *ha-nāvīʾ* (*Zechariah* 1:1, 7), and *Ezra* 5:1 places him among the **nəvīʾīm**.
 
 ## The nāvīʾ of the return
 
-He speaks ==in the second year of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]==, in the eighth month, two months after [[Ḥaggai|Ḥaggay]], so that the house of **YHWH** may be rebuilt (*Zechariah* 1:1; *Ezra* 5:1). The two are named together, and the work moves forward ==by the word of Ḥaggay and Zəkhařyāh== (*Ezra* 6:14).
+He speaks ==in the second year of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]==, in the eighth month, two months after [[Ḥaggai|Ḥaggay]], so that the house of **YHWH** may be rebuilt (*Zechariah* 1:1; *Ezra* 5:1). The two are named together, and the work moves forward ==by the word of [[Ḥaggai|Ḥaggay]] and Zəkhařyāh== (*Ezra* 6:14).
 
 His first words call for a return: “*come back to me, and I will come back to you*” (*Zechariah* 1:3). Then come ==visions of the night==: “*I saw this night*” — a man on horseback among the myrtles, horns, blacksmiths, a man with a measuring line who wants to measure [[Yerushalayim|Yəřūshālayim]] (*Zechariah* 1-2). And each time someone explains them to him: ==the **malʾākh** who speaks in me== (*Zechariah* 1:9).
 
@@ -29,9 +29,9 @@ He announces a king who comes to [[Tsiyyōn]], **tsaddīq**, ==**ʿānī**, ridi
 
 ## Whose son?
 
-The book gives him two forefathers: “*Zəkhařyāh son of Bèřèkhyāh, son of ʿIddō, the* **nāvīʾ**” (*Zechariah* 1:1, 7). *Ezra* calls him ==son of ʿIddō==, without Bèřèkhyāh (*Ezra* 5:1; 6:14). And *Nehemiah* 12:16, in the list of the houses of **kohănīm** that came back from [[Bāvèl]], places a Zəkhařyāh under the house of ʿIddō. ==If he is the same man, he was of a family of **kohén**.==
+The book gives him two forefathers: “*Zəkhařyāh son of [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], son of [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddō]], the* **nāvīʾ**” (*Zechariah* 1:1, 7). *Ezra* calls him ==son of [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddō]]==, without [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]] (*Ezra* 5:1; 6:14). And *Nehemiah* 12:16, in the list of the houses of **kohănīm** that came back from [[Bāvèl]], places a Zəkhařyāh under the house of [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddō]]. ==If he is the same man, he was of a family of **kohén**.==
 
-Two readings hold. *Ezra* would be naming the grandfather rather than the father: “son of” is also said of a grandson, and [[Lāvān]] is called “son of Nāḥōř” although he is his grandson (*Genesis* 29:5). Or two men have been confused: another Zəkhařyāhū, son of Yəvèřèkhyāhū, is a witness in [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaiah* 8:2), and his father bears almost the same name. And *Matthew* 23:35 gives “son of Bèřèkhyāh” to yet another, the **kohén** killed in the courtyard — see [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]].
+Two readings hold. *Ezra* would be naming the grandfather rather than the father: “son of” is also said of a grandson, and [[Lāvān]] is called “son of [[Naḥor-fils-de-Teraḥ|Nāḥōř]]” although he is his grandson (*Genesis* 29:5). Or two men have been confused: another [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]], son of [[Yeverekhyahu|Yəvèřèkhyāhū]], is a witness in [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaiah* 8:2), and his father bears almost the same name. And *Matthew* 23:35 gives “son of Bèřèkhyāh” to yet another, the **kohén** killed in the courtyard — see [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]].
 
 ## The book that bears this name
 
@@ -39,7 +39,7 @@ The book of *Zəkhařyāh* is one of the twelve small books of the **Nəvīʾīm
 
 ## See also
 
-The same **shém**, borne by others: [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, son of Yəhōyādāʿ]], the **kohén** stoned in the courtyard; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, father of Yōḥānān]], the **kohén** of the *hékhāl*. The name is also that of a king of Yisřāʾél, of the grandfather of a king of [[Yehudah|Yəhūdāh]], of the man Yəshaʿyāhū takes as a witness, and of gatekeepers, Levites and singers.
+The same **shém**, borne by others: [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, son of Yəhōyādāʿ]], the **kohén** stoned in the courtyard; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, father of Yōḥānān]], the **kohén** of the *hékhāl*. The name is also that of a king of [[Yisraʾel|Yisřāʾél]], of the grandfather of a king of [[Yehudah|Yəhūdāh]], of the man [[Yeshaʿyahu|Yəshaʿyāhū]] takes as a witness, and of gatekeepers, [[Lewi|Ləwiyyim]] and singers.
 
 His companion of the return: [[Ḥaggai|Ḥaggay]]. Those to whom they speak: [[Zerubbavel|Zəřubbāvèl]] and the **kohén gādōl** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]. The king who dates his word: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 

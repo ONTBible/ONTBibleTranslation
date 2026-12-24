@@ -8,19 +8,19 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). We do not know what this name means. Men and women bear it in the Bible.
 
 ## A mother named at Givʿōn
 
-“*At Givʿōn lived the father of Givʿōn, and the name of his* **ʾishshāh** *was Maʿăkhāh*” (*1 Chronicles* 8:29). “Father” of a town here means the one who founded it, or who leads it. The first passage does not give his name. The second calls him Yəʿīʾél (*1 Chronicles* 9:35).
+“*At [[Givʿon|Givʿōn]] lived the father of [[Givʿon|Givʿōn]], and the name of his* **ʾishshāh** *was Maʿăkhāh*” (*1 Chronicles* 8:29). “Father” of a town here means the one who founded it, or who leads it. The first passage does not give his name. The second calls him [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] (*1 Chronicles* 9:35).
 
-Their eldest is [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Among the other sons, there is a Qīsh and a Néř: these are names from the family of King [[Shaʾul-fils-de-Qish|Shāʾūl]]. So Maʿăkhāh is perhaps one of his ancestors, but the text does not clearly connect the two families.
+Their eldest is [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]]. Among the other sons, there is a Qīsh and a [[Ner-fils-de-ʾAviʾel|Néř]]: these are names from the family of King [[Shaʾul-fils-de-Qish|Shāʾūl]]. So Maʿăkhāh is perhaps one of his ancestors, but the text does not clearly connect the two families.
 
 ## See also
 
-**ʾīsh**: [[ʾAviʾel|ʾĂvīʾél]].
+**ʾīsh**: [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]].
 
 Her children: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

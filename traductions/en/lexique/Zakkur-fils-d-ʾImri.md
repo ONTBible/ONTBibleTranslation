@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *kk*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zakkūř* / זַכּוּר) comes from the verb *zākhař*, to remember.
 
 ## Between Yəřīḥō and the Fish
 
-On the wall of Yəřūshālayim, each has his share. The **kohén gādōl** and his family do the Sheep Gate. Next to them work men who have come from Yəřīḥō, in the valley of the Yařdén. Next to them again, there is Zakkūř (*Nehemiah* 3:2). The following gate is the Fish Gate. Zakkūř is the second builder referred to by name, after [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. A man of Léwī named [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] later pledges to follow the Tōřāh (*Nehemiah* 10:13 (10:12)), but nothing says that it is he.
+On the wall of [[Yerushalayim|Yəřūshālayim]], each has his share. The **kohén gādōl** and his family do the Sheep Gate. Next to them work men who have come from [[Yeriḥo|Yəřīḥō]], in the valley of the [[Yarden|Yařdén]]. Next to them again, there is Zakkūř (*Nehemiah* 3:2). The following gate is the Fish Gate. Zakkūř is the second builder referred to by name, after [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. A man of [[Lewi|Léwī]] named [[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]] later pledges to follow the Tōřāh (*Nehemiah* 10:13 (10:12)), but nothing says that it is he.
 
 ## See also
 

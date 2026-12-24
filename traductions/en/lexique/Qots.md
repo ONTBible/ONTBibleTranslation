@@ -7,13 +7,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*Qōts* / קוֹץ). The name is a simple word: “thorn”.
 
 ## A man without a named father
 
-The verse begins with him, without introducing him: “*And Qōts fathered ʿĀnūv and the Tsovévāh*”, then come whole families (*1 Chronicles* 4:8). Just before, we were reading the sons of [[Ḥelʾah|Ḥèlʾāh]]. So Qōts may be one of them, whose name was skipped further up.
+The verse begins with him, without introducing him: “*And Qōts fathered [[ʿAnuv|ʿĀnūv]] and the [[Tsovevah|Tsovévāh]]*”, then come whole families (*1 Chronicles* 4:8). Just before, we were reading the sons of [[Ḥelʾah|Ḥèlʾāh]]. So Qōts may be one of them, whose name was skipped further up.
 
 Just after comes the story of [[Yaʿbets|Yaʿbéts]], “*more honored than his brothers*” (*1 Chronicles* 4:9). These brothers are not named. They may be the children of Qōts.
 

@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yōyāřīv* / יוֹיָרִיב) means “**YHWH** pleads”: he defends someone's cause. *Yō* is a short form of **YHWH**.
 
 ## The one who makes others understand
 
-Nine of ʿÈzřāʾ's eleven envoys are called leaders. Yōyāřīv, the tenth, receives another title, along with [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān]]: *mévīn*, one who understands and who makes others understand (*Ezra* 8:16).
+Nine of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s eleven envoys are called leaders. Yōyāřīv, the tenth, receives another title, along with [[ʾElnatan-envoye-pour-son-discernement|ʾÈlnāthān]]: *mévīn*, one who understands and who makes others understand (*Ezra* 8:16).
 
-The mission called for someone who knew how to speak. ʾIddō, the leader of a place named Kāsifyāʾ, had to be persuaded to let men leave to serve the house of God, months of walking away.
+The mission called for someone who knew how to speak. [[ʾIddo|ʾIddō]], the leader of a place named [[Kasifyaʾ|Kāsifyāʾ]], had to be persuaded to let men leave to serve the house of God, months of walking away.
 
 ## The same name
 

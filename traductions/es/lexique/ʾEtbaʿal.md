@@ -8,19 +8,19 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
-(*ʾÈthbaʿal* / אֶתְבַּעַל) — *ʾèth* (אֶת), ==con==, y el nombre de [[Baʿal]]: ==con Baʿal==, o, en la lengua de su país, ==Baʿal está con él==. Es un nombre fenicio. Los autores griegos lo escriben *Ithōbalos*, lo que deja suponer una pronunciación más cercana a *ʾIttobaʿal*; la vocal hebrea lo ha apretado. El nombre dice, pues, a qué dios se acoge esa casa.
+(*ʾÈthbaʿal* / אֶתְבַּעַל) — *ʾèth* (אֶת), ==con==, y el nombre de [[Baʿal]]: ==con [[Baʿal]]==, o, en la lengua de su país, ==[[Baʿal]] está con él==. Es un nombre fenicio. Los autores griegos lo escriben *Ithōbalos*, lo que deja suponer una pronunciación más cercana a *ʾIttobaʿal*; la vocal hebrea lo ha apretado. El nombre dice, pues, a qué dios se acoge esa casa.
 
 ## Lo que el texto hace con él
 
-Aparece ==una sola vez==, en un solo versículo. [[ʾAḥʾāv]] toma por mujer a [[ʾĪzèvèl]], ==hija de ʾÈthbaʿal, rey de la gente de [[Tsīdon]]== — y se pone a servir a Baʿal (*1 Reyes* 16:31). El texto no dice nada más de él. Pero las dos cosas se siguen en la misma frase: ==la hija de ʾÈthbaʿal, luego el servicio de Baʿal==.
+Aparece ==una sola vez==, en un solo versículo. [[ʾAḥʾāv]] toma por mujer a [[ʾĪzèvèl]], ==hija de ʾÈthbaʿal, rey de la gente de [[Tsīdon]]== — y se pone a servir a [[Baʿal]] (*1 Reyes* 16:31). El texto no dice nada más de él. Pero las dos cosas se siguen en la misma frase: ==la hija de ʾÈthbaʿal, luego el servicio de [[Baʿal]]==.
 
-Y el relato que sigue va a su país. Durante la sequía, **YHWH** envía a [[ʾÉliyyāhū]] a *Tsāřəfath*, ==que está en Tsīdon== (*1 Reyes* 17:9), a casa de una viuda a la que solo le queda un puñado de harina (17:12). El **nāvīʾ** de **YHWH** se esconde en el reino del padre de ʾĪzèvèl, y es una mujer de ese país quien lo alimenta. Las *Bəsōřōth* lo recuerdan: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo menciona en [[Natsrat|Nātsəřath]] (*Lucas* 4:25-26).
+Y el relato que sigue va a su país. Durante la sequía, **YHWH** envía a [[ʾÉliyyāhū]] a [[Tsarefat|Tsāřəfath]], ==que está en [[Tsidon|Tsīdon]]== (*1 Reyes* 17:9), a casa de una viuda a la que solo le queda un puñado de harina (17:12). El **nāvīʾ** de **YHWH** se esconde en el reino del padre de [[ʾIzevel|ʾĪzèvèl]], y es una mujer de ese país quien lo alimenta. Las *Bəsōřōth* lo recuerdan: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo menciona en [[Natsrat|Nātsəřath]] (*Lucas* 4:25-26).
 
 ## Lo que los vecinos dicen de él
 
-Josefo, en el siglo I, cita a un historiador de Tiro, Menandro de Éfeso, que nombra a *Ithōbalos*: ==sacerdote de ʿAshtořèth== antes de ser rey, toma el trono matando a su predecesor, y reina treinta y dos años. Menandro refiere también, bajo su reinado, ==un año entero sin lluvia==, que terminó cuando el rey hubo suplicado. Josefo ve en ello la sequía del tiempo de ʾÉliyyāhū, vista desde el otro lado de la frontera. El texto hebreo, por su parte, habla de varios años (*1 Reyes* 18:1), y no conoce ese relato.
+Josefo, en el siglo I, cita a un historiador de Tiro, Menandro de Éfeso, que nombra a *Ithōbalos*: ==sacerdote de [[ʿAshtoret|ʿAshtořèth]]== antes de ser rey, toma el trono matando a su predecesor, y reina treinta y dos años. Menandro refiere también, bajo su reinado, ==un año entero sin lluvia==, que terminó cuando el rey hubo suplicado. Josefo ve en ello la sequía del tiempo de [[ʾEliyyahu|ʾÉliyyāhū]], vista desde el otro lado de la frontera. El texto hebreo, por su parte, habla de varios años (*1 Reyes* 18:1), y no conoce ese relato.
 
 ## Ver también
 

@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Mishmāʿ* / מִשְׁמָע). La palabra significa «lo que se oye». Viene del verbo *shāmaʿ*, oír.
 
@@ -15,7 +15,7 @@
 
 Se oye *shāmaʿ* en el nombre del hijo, y también en el del padre: [[Yishmaʿeʾl|Yishmāʿéʾl]] significa «**ʾÉl** oye» (*Génesis* 16:11).
 
-Mishmāʿ es el quinto de los doce hermanos. Abre un versículo hecho de solo tres nombres: «*Mishmāʿ, Dūmāh, Massāʾ*» (*Génesis* 25:14). Otro [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] vive más tarde en la tribu de Shimʿōn (*1 Crónicas* 4:25).
+Mishmāʿ es el quinto de los doce hermanos. Abre un versículo hecho de solo tres nombres: «*Mishmāʿ, [[Dumah-fils-de-Yishmaʿeʾl|Dūmāh]], [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]*» (*Génesis* 25:14). Otro [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] vive más tarde en la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:25).
 
 ## Ver también
 

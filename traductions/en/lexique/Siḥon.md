@@ -7,19 +7,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Sīḥōn* / סִיחוֹן). We do not know what this name means.
 
 ## The mèlèkh of Ḥèshbōn
 
-Sīḥōn is an [[ʾEmori|ʾĔmořī]]. He is **mèlèkh**, that is, he reigns, east of the Yařdén. His city is called Ḥèshbōn.
+Sīḥōn is an [[ʾEmori|ʾĔmořī]]. He is **mèlèkh**, that is, he reigns, east of the [[Yarden|Yařdén]]. His city is called [[Ḥeshbon|Ḥèshbōn]].
 
-He did not receive it from his fathers. He made war on a **mèlèkh** of Mōʾāv and took all this land from him, as far as the torrent of the ʾAřnōn (*Numbers* 21:26). The poets made a song of it, in which a fire comes out of Ḥèshbōn and devours Mōʾāv (*Numbers* 21:28).
+He did not receive it from his fathers. He made war on a **mèlèkh** of [[Moʾav|Mōʾāv]] and took all this land from him, as far as the torrent of the [[ʾArnon|ʾAřnōn]] (*Numbers* 21:26). The poets made a song of it, in which a fire comes out of [[Ḥeshbon|Ḥèshbōn]] and devours [[Moʾav|Mōʾāv]] (*Numbers* 21:28).
 
 ## “Let me pass”
 
-After years in the desert, [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] arrives at his border. [[Mosheh|Moshèh]] sends him messengers with “*words of **shālōm***”, words of peace (*Deuteronomy* 2:26).
+After years in the desert, [[Yisraʾel|Yisřāʾél]] arrives at his border. [[Mosheh|Moshèh]] sends him messengers with “*words of **shālōm***”, words of peace (*Deuteronomy* 2:26).
 
 The request is modest. The people will stay on the main road. They will not go into the fields or into the vineyards. They will pay for what they eat, and even for the water they drink (*Deuteronomy* 2:27-28).
 
@@ -27,19 +27,19 @@ Sīḥōn refuses. The book of *Judges* says that he did not trust them (*Judges
 
 ## The battle of Yāhtsāh
 
-He gathers all his people and goes out to meet them, toward the desert. They fight at Yāhtsāh. Sīḥōn is beaten, and his land is taken, from the ʾAřnōn to the Yabboq (*Numbers* 21:23-24).
+He gathers all his people and goes out to meet them, toward the desert. They fight at [[Yahtsah|Yāhtsāh]]. Sīḥōn is beaten, and his land is taken, from the [[ʾArnon|ʾAřnōn]] to the [[Yabboq]] (*Numbers* 21:23-24).
 
-*Deuteronomy* says that no survivor was left in his cities, not even the children (*Deuteronomy* 2:34). ==The one who had taken Ḥèshbōn by war loses it by war.==
+*Deuteronomy* says that no survivor was left in his cities, not even the children (*Deuteronomy* 2:34). ==The one who had taken [[Ḥeshbon|Ḥèshbōn]] by war loses it by war.==
 
 ## Who receives his land
 
-Moshèh divides it among the tribes of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] and [[Gad-fils-de-Yaʿaqov|Gād]], and half of that of Mənashshèh (*Numbers* 32:33).
+[[Mosheh|Moshèh]] divides it among the tribes of [[Reʾuven|Řəʾūvén]] and [[Gad-fils-de-Yaʿaqov|Gād]], and half of that of [[Menashsheh|Mənashshèh]] (*Numbers* 32:33).
 
-Three hundred years later, the **mèlèkh** of ʿAmmōn claims it back. [[Yiftaḥ|Yiftāḥ]] answers him: this land was not taken from ʿAmmōn, but from Sīḥōn, and because Sīḥōn had attacked (*Judges* 11:15-23).
+Three hundred years later, the **mèlèkh** of [[ʿAmmon|ʿAmmōn]] claims it back. [[Yiftaḥ|Yiftāḥ]] answers him: this land was not taken from [[ʿAmmon|ʿAmmōn]], but from Sīḥōn, and because Sīḥōn had attacked (*Judges* 11:15-23).
 
 ## A name that is not forgotten
 
-He is almost always mentioned with [[ʿOg|ʿŌg]], the **mèlèkh** of the Bāshān, beaten just after him. The news of their defeat travels far. In Yəřīḥō, [[Raḥav|Řāḥāv]] speaks of it to the two spies she is hiding (*Joshua* 2:10).
+He is almost always mentioned with [[ʿOg|ʿŌg]], the **mèlèkh** of the [[Bashan|Bāshān]], beaten just after him. The news of their defeat travels far. In [[Yeriḥo|Yəřīḥō]], [[Raḥav|Řāḥāv]] speaks of it to the two spies she is hiding (*Joshua* 2:10).
 
 A psalm also sings of this victory. Every line in it ends with the same refrain: the **ḥèsèd** of **YHWH**, his faithfulness, lasts always (*Psalms* 136:19).
 

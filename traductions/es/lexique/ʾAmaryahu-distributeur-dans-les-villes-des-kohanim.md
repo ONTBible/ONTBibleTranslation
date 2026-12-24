@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾĂmařyāhū* / אֲמַרְיָהוּ) significa «Yāhū ha prometido», de *ʾāmař*, decir. Yāhū es una forma corta de **YHWH**.
 
 ## Cada uno recibe su parte
 
-No todos los **kohănīm** viven cerca del Templo. Muchos viven en sus propias ciudades. ʾĂmařyāhū y otros cinco hombres les llevan lo que les corresponde de los dones del pueblo (*2 Crónicas* 31:15). Es el quinto de los seis. Su jefe es [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]], el portero. Un [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]] más antiguo había sido **kohén** principal, bajo el **mèlèkh** Yəhōshāfāt (*2 Crónicas* 19:11).
+No todos los **kohănīm** viven cerca del Templo. Muchos viven en sus propias ciudades. ʾĂmařyāhū y otros cinco hombres les llevan lo que les corresponde de los dones del pueblo (*2 Crónicas* 31:15). Es el quinto de los seis. Su jefe es [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]], el portero. Un [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]] más antiguo había sido **kohén** principal, bajo el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] (*2 Crónicas* 19:11).
 
 ## El mismo nombre
 

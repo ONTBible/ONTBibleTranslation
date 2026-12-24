@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) significa «Yāh ha prometido», del verbo *ʾāmař*, decir. Yāh es una forma corta de **YHWH**.
 
 ## El penúltimo de Bānī
 
-La larga línea de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] termina con tres nombres: [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]], ʾĂmařyāh, [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]] (*Esdras* 10:42). ʾĂmařyāh es el vigésimo sexto. Varios **kohănīm** llevaron este nombre, y es también el de un antepasado del **nāvīʾ** Tsəfanyāh (*Sofonías* 1:1). Él es del resto del pueblo. Solo se conocen su familia y su matrimonio con una extranjera.
+La larga línea de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] termina con tres nombres: [[Shallum-de-la-seconde-famille-de-Bani|Shallūm]], ʾĂmařyāh, [[Yosef-de-la-seconde-famille-de-Bani|Yōséf]] (*Esdras* 10:42). ʾĂmařyāh es el vigésimo sexto. Varios **kohănīm** llevaron este nombre, y es también el de un antepasado del **nāvīʾ** [[Tsefanyah|Tsəfanyāh]] (*Sofonías* 1:1). Él es del resto del pueblo. Solo se conocen su familia y su matrimonio con una extranjera.
 
 ## El mismo nombre
 

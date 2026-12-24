@@ -9,21 +9,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Malkī-Shūaʿ* / מַלְכִּי־שׁוּעַ). The name means “my king is wealth”. The king it speaks of is **YHWH**.
 
 ## One of the sons of the first mèlèkh
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] is the first **mèlèkh** of Yisřāʾél. When the story introduces his house, it mentions three sons: Yōnāthān, Yishwī and Malkī-Shūaʿ (*1 Samuel* 14:49). The two daughters come next. The lists in *Chronicles*, for their part, place him just after the eldest (*1 Chronicles* 8:33).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] is the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]]. When the story introduces his house, it mentions three sons: [[Yehonatan|Yōnāthān]], [[Yishwi-fils-de-Shaʾul|Yishwī]] and Malkī-Shūaʿ (*1 Samuel* 14:49). The two daughters come next. The lists in *Chronicles*, for their part, place him just after the eldest (*1 Chronicles* 8:33).
 
 No word of his is reported, and no child is given to him.
 
 ## On the mountain of Gilboaʿ
 
-The Pəlishtīm attack. The men of Yisřāʾél flee and fall on the mountain of Gilboaʿ. The enemy presses hard on Shāʾūl and his sons. ==It kills three brothers on the same day==: [[Yehonatan|Yəhōnāthān]], ʾĂvīnādāv and Malkī-Shūaʿ (*1 Samuel* 31:2). Their father, wounded by the archers, dies in his turn.
+The [[Pelishtim|Pəlishtīm]] attack. The men of [[Yisraʾel|Yisřāʾél]] flee and fall on the mountain of [[Gilboaʿ]]. The enemy presses hard on [[Shaʾul-fils-de-Qish|Shāʾūl]] and his sons. ==It kills three brothers on the same day==: [[Yehonatan|Yəhōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] and Malkī-Shūaʿ (*1 Samuel* 31:2). Their father, wounded by the archers, dies in his turn.
 
-Men from Yāvésh Gilʿād walk all night to go and recover the bodies of Shāʾūl and his sons (*1 Samuel* 31:12).
+Men from [[Yavesh-Gilʿad|Yāvésh Gilʿād]] walk all night to go and recover the bodies of [[Shaʾul-fils-de-Qish|Shāʾūl]] and his sons (*1 Samuel* 31:12).
 
 ## See also
 

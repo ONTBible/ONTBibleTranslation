@@ -9,7 +9,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəřaḥməʾél* / יְרַחְמְאֵל) significa «que **ʾÉl** tenga compasión».
 
@@ -17,11 +17,7 @@
 
 El **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] ha quemado el rollo hasta el último trozo. Envía a Yəřaḥməʾél y a otros dos a apresar a [[Barukh|Bāřūkh]] el escriba y a [[Yirmeyahu|Yiřməyāhū]] el **nāvīʾ**. La búsqueda no da nada: «**YHWH** *los escondió*» (*Jeremías* 36:26).
 
-«Hijo del **mèlèkh**» no quiere decir por fuerza hijo de Yəhōyāqīm, que tenía entonces unos treinta años. Podía ser otro miembro de la familia real, o un título que se llevaba en el palacio.
-
-## Ver también
-
-Su casa: ha-Mèlèkh, su padre.
+«Hijo del **mèlèkh**» no quiere decir por fuerza hijo de [[Yehoyaqim|Yəhōyāqīm]], que tenía entonces unos treinta años. Podía ser otro miembro de la familia real, o un título que se llevaba en el palacio.
 
 ## El mismo nombre
 

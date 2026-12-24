@@ -6,15 +6,15 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yaḥdō* / יַחְדּוֹ). The name resembles the word *yaḥad*, “together”. Its exact meaning is not certain.
 
 ## At the end of the list
 
-In the line of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], a man of the tribe of Gād, Yaḥdō is the last name but one. After him, only his father remains, [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chronicles* 5:14).
+In the line of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], a man of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], Yaḥdō is the last name but one. After him, only his father remains, [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chronicles* 5:14).
 
-Six generations separate Yaḥdō from ʾĂvīḥayil. That makes more than a century. So a family of shepherds, east of the Yařdén, still knew the name of an ancestor who had died long before. We know nothing more about him.
+Six generations separate Yaḥdō from [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]]. That makes more than a century. So a family of shepherds, east of the [[Yarden|Yařdén]], still knew the name of an ancestor who had died long before. We know nothing more about him.
 
 ## See also
 

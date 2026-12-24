@@ -8,15 +8,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈtsbōn* / אֶצְבּוֹן). We do not know what this name means.
 
 ## Replaced by ʾOznī
 
-ʾÈtsbōn is the fourth of the seven sons of [[Gad-fils-de-Yaʿaqov|Gād]] who go down to Mitsřayim (*Genesis* 46:16).
+ʾÈtsbōn is the fourth of the seven sons of [[Gad-fils-de-Yaʿaqov|Gād]] who go down to [[Mitsrayim|Mitsřayim]] (*Genesis* 46:16).
 
-When the people are counted near the Yařdén, the fourth clan of Gād is called “*the clan of the ʾOznī*” (*Numbers* 26:16). ʾÈtsbōn is no longer there. Is ʾOznī another name of the same man? It is possible, since the six other brothers are still there, in the same order. The text does not say so. Another [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]] belongs to the tribe of Binyāmin (*1 Chronicles* 7:7).
+When the people are counted near the [[Yarden|Yařdén]], the fourth clan of [[Gad-fils-de-Yaʿaqov|Gād]] is called “*the clan of the ʾOznī*” (*Numbers* 26:16). ʾÈtsbōn is no longer there. Is ʾOznī another name of the same man? It is possible, since the six other brothers are still there, in the same order. The text does not say so. Another [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]] belongs to the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:7).
 
 ## See also
 

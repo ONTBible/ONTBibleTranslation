@@ -6,15 +6,15 @@
 
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yāmīn* / יָמִין) significa «la derecha», la mano derecha o el lado derecho.
 
 ## El primero después de los tres conocidos
 
-La lista de los que explican la *tōřāh* se abre con tres Ləwiyyim que vuelven a menudo en el libro: [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], [[Bani-qui-explique-la-torah|Bānī]] y [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]. Yāmīn viene en cuarto lugar (*Nehemías* 8:7). Él no vuelve a aparecer.
+La lista de los que explican la *tōřāh* se abre con tres [[Lewi|Ləwiyyim]] que vuelven a menudo en el libro: [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]], [[Bani-qui-explique-la-torah|Bānī]] y [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]]. Yāmīn viene en cuarto lugar (*Nehemías* 8:7). Él no vuelve a aparecer.
 
-Tres versículos más arriba, la misma palabra, *yāmīn*, decía de qué lado de ʿÈzřāʾ estaban seis hombres: a su derecha (*Nehemías* 8:4). Yāmīn, en cambio, está en el otro grupo, el que explica.
+Tres versículos más arriba, la misma palabra, *yāmīn*, decía de qué lado de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] estaban seis hombres: a su derecha (*Nehemías* 8:4). Yāmīn, en cambio, está en el otro grupo, el que explica.
 
 ## El mismo nombre
 

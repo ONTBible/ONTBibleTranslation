@@ -6,13 +6,13 @@
 
 - *bb*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zabbay* / זַבַּי): we do not know what this name means.
 
 ## The father of Bāřūkh?
 
-Zabbay is the third of the four men of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] who married foreign women (*Ezra* 10:28). Later, when the wall of Yəřūshālayim is being raised again, a certain Bāřūkh works on it with great zeal. The text calls him son of [[Zabbay-pere-de-Barukh|Zabbay]] (*Nehemiah* 3:20). But a copyists' note asks for another name to be read in this place, Zakkay. So we cannot say whether Bāřūkh was the son of this man.
+Zabbay is the third of the four men of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] who married foreign women (*Ezra* 10:28). Later, when the wall of [[Yerushalayim|Yəřūshālayim]] is being raised again, a certain [[Barukh-fils-de-Zabbay|Bāřūkh]] works on it with great zeal. The text calls him son of [[Zabbay-pere-de-Barukh|Zabbay]] (*Nehemiah* 3:20). But a copyists' note asks for another name to be read in this place, Zakkay. So we cannot say whether [[Barukh-fils-de-Zabbay|Bāřūkh]] was the son of this man.
 
 ## The same name
 

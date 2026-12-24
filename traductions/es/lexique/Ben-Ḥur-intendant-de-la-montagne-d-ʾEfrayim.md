@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Bèn-Ḥūř* / בֶּן־חוּר). El nombre significa «hijo de Ḥūř».
 
 ## El primero de los doce
 
-Shəlomoh divide el país en doce regiones. En cada una, un administrador debe alimentar al rey y a su casa durante un mes del año (*1 Reyes* 4:7).
+[[Shelomoh|Shəlomoh]] divide el país en doce regiones. En cada una, un administrador debe alimentar al rey y a su casa durante un mes del año (*1 Reyes* 4:7).
 
-Bèn-Ḥūř es el primero de la lista. Tiene la montaña de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], en el centro del país (*1 Reyes* 4:8). No se sabe si tenía también un nombre propio. A varios administradores de esta lista se los llama de la misma manera, solo por el nombre de su padre.
+Bèn-Ḥūř es el primero de la lista. Tiene la montaña de [[ʾEfrayim|ʾÈfřayim]], en el centro del país (*1 Reyes* 4:8). No se sabe si tenía también un nombre propio. A varios administradores de esta lista se los llama de la misma manera, solo por el nombre de su padre.
 
 ## Ver también
 

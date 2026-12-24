@@ -9,15 +9,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥařvōnāʾ* / חַרְבוֹנָא). Es un nombre de Persia. No se sabe qué significa.
 
 ## El que señala el poste
 
-Ḥařvōnāʾ es uno de los siete servidores enviados a buscar a la reina Washtī (*Ester* 1:10). De los siete, es el único al que volvemos a ver.
+Ḥařvōnāʾ es uno de los siete servidores enviados a buscar a la reina [[Washti|Washtī]] (*Ester* 1:10). De los siete, es el único al que volvemos a ver.
 
-Años más tarde, el rey descubre que [[Haman|Hāmān]], su ministro, ha querido la muerte del pueblo de ʾÈstéř. Ḥařvōnāʾ toma entonces la palabra: «*Ahí está justamente el poste que Hāmān hizo para [[Mordekhai|Mořdŏkhay]]*», levantado en su casa, de cincuenta codos de alto, más de veinte metros. Recuerda que Mořdŏkhay había hablado por el bien del rey. ==La respuesta cae: «*Cuélguenlo de él*» (*Ester* 7:9).==
+Años más tarde, el rey descubre que [[Haman|Hāmān]], su ministro, ha querido la muerte del pueblo de [[ʾEster|ʾÈstéř]]. Ḥařvōnāʾ toma entonces la palabra: «*Ahí está justamente el poste que [[Haman|Hāmān]] hizo para [[Mordekhai|Mořdŏkhay]]*», levantado en su casa, de cincuenta codos de alto, más de veinte metros. Recuerda que [[Mordekhai|Mořdŏkhay]] había hablado por el bien del rey. ==La respuesta cae: «*Cuélguenlo de él*» (*Ester* 7:9).==
 
 ## Cómo lo sabemos
 

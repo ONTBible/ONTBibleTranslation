@@ -8,15 +8,15 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Tiqwāh* / תִּקְוָה) significa «esperanza». En hebreo, la misma palabra designa también un cordón.
 
 ## La palabra del momento
 
-Unos versículos más arriba, un hombre dice a ʿÈzřāʾ que queda una esperanza para Yisřāʾél. Emplea una palabra muy cercana, *miqwèh*, sacada del mismo verbo: esperar (*Esdras* 10:2).
+Unos versículos más arriba, un hombre dice a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] que queda una esperanza para [[Yisraʾel|Yisřāʾél]]. Emplea una palabra muy cercana, *miqwèh*, sacada del mismo verbo: esperar (*Esdras* 10:2).
 
-Tiqwāh, en cambio, es un simple nombre de padre. Su hijo [[Yaḥzeyah|Yaḥzəyāh]] toma posición en el asunto de los matrimonios con extranjeras (*Esdras* 10:15). Antes del exilio, otro [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] era el suegro de Ḥuldāh, que hablaba en nombre de Dios en Yəřūshālayim.
+Tiqwāh, en cambio, es un simple nombre de padre. Su hijo [[Yaḥzeyah|Yaḥzəyāh]] toma posición en el asunto de los matrimonios con extranjeras (*Esdras* 10:15). Antes del exilio, otro [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]] era el suegro de [[Ḥuldah|Ḥuldāh]], que hablaba en nombre de Dios en [[Yerushalayim|Yəřūshālayim]].
 
 ## Ver también
 

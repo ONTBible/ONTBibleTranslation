@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʿÉlām* / עֵילָם) es ==Elam==, un país al oriente de [[Shinʿāř]]. Ocupaba la llanura de Susa y las alturas vecinas, en el mediodía-occidente del Irán de hoy.
 
@@ -25,9 +25,9 @@ Ya en *Génesis* 14:1, un rey de Elam, [[Kedorlaʿomer|Kədořlāʿomèř]], con
 
 Luego viene el oráculo de *Jeremías* 49:34-39. En él, **YHWH** rompe «*el arco de Elam, lo mejor de su **gəvūřāh***». Dispersa al pueblo a los cuatro vientos. Y el último versículo le da la vuelta a todo: «*en la continuación de los días, haré volver a los cautivos de Elam*».
 
-==La misma promesa se hace a [[Moʾav|Mōʾāv]] y a los hijos de ʿAmmōn== (*Jeremías* 48:47 y 49:6). Ser dispersado, y luego traído de vuelta: en este libro, eso no está reservado a Yisřāʾél.
+==La misma promesa se hace a [[Moʾav|Mōʾāv]] y a los hijos de [[ʿAmmon|ʿAmmōn]]== (*Jeremías* 48:47 y 49:6). Ser dispersado, y luego traído de vuelta: en este libro, eso no está reservado a [[Yisraʾel|Yisřāʾél]].
 
-La última imagen es tranquila. Dāniyyéʾl se ve en Shūshan, «*la ciudadela que está en el país de Elam*», al borde de un río (*Daniel* 8:2). Shūshan es Susa.
+La última imagen es tranquila. [[Daniyyeʾl|Dāniyyéʾl]] se ve en [[Shushan|Shūshan]], «*la ciudadela que está en el país de Elam*», al borde de un río (*Daniel* 8:2). [[Shushan|Shūshan]] es Susa.
 
 ## Ver también
 

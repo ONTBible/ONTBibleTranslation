@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת): no se sabe qué significa este nombre.
 
@@ -16,7 +16,7 @@
 
 Yəřémōth es el sexto de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Crónicas* 7:8). Sigue a [[ʿOmri-fils-de-Bekher|ʿOmřī]], cuyo nombre será más tarde el de un **mèlèkh**, un rey.
 
-En la tribu de Binyāmin, se cita a otro [[Yeremot-fils-de-Beriʿah|Yəřémōth]] un poco más adelante, entre los hijos de Bəřīʿāh (*1 Crónicas* 8:14). Los dos hombres tienen, pues, la misma tribu, pero no el mismo padre.
+En la tribu de [[Binyamin|Binyāmin]], se cita a otro [[Yeremot-fils-de-Beriʿah|Yəřémōth]] un poco más adelante, entre los hijos de [[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]] (*1 Crónicas* 8:14). Los dos hombres tienen, pues, la misma tribu, pero no el mismo padre.
 
 ## Ver también
 

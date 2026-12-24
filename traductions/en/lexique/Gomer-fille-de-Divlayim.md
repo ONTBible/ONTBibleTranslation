@@ -6,13 +6,13 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Gomèř* / גֹּמֶר). We do not know what this name means. The first son of Yèfèth bears it too (*Genesis* 10:2).
+(*Gomèř* / גֹּמֶר). We do not know what this name means. The first son of [[Yafet|Yèfèth]] bears it too (*Genesis* 10:2).
 
 ## Three births
 
-**YHWH** asks [[Hosheaʿ|Hōshéaʿ]] to marry an unfaithful woman, because the land is unfaithful to him (*Hosea* 1:2). Hōshéaʿ marries Gomèř, and she gives him a son (*Hosea* 1:3).
+**YHWH** asks [[Hosheaʿ|Hōshéaʿ]] to marry an unfaithful woman, because the land is unfaithful to him (*Hosea* 1:2). [[Hosheaʿ|Hōshéaʿ]] marries Gomèř, and she gives him a son (*Hosea* 1:3).
 
 A daughter is born next, then another boy. At each birth, it is **YHWH** who dictates the child's name, and this name is a message for the whole people. Gomèř carried these three children, gave birth to them and nursed them. The book does not report a single word of hers.
 

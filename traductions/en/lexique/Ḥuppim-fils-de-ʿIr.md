@@ -9,15 +9,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥuppim* / חֻפִּם). We do not know what this name means.
 
 ## Two names that go together
 
-After the families of Binyāmin comes an isolated line: “*Shuppim and Ḥuppim, sons of ʿĪř*” (*1 Chronicles* 7:12). *Genesis* already knows a [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], son of Binyāmin, mentioned with Muppīm (*Genesis* 46:21). Is he the same one, placed differently? The text does not decide.
+After the families of [[Binyamin|Binyāmin]] comes an isolated line: “[[Shuppim-fils-de-ʿIr|Shuppim]] *and Ḥuppim, sons of [[ʿIr-pere-de-Shuppim|ʿĪř]]*” (*1 Chronicles* 7:12). *Genesis* already knows a [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], son of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], mentioned with [[Muppim|Muppīm]] (*Genesis* 46:21). Is he the same one, placed differently? The text does not decide.
 
-The two names come back further on. [[Makhir-fils-de-Menashsheh|Mākhīř]] takes an **ʾishshāh**, a wife, “*for Ḥuppīm and for Shuppīm*” (*1 Chronicles* 7:15). The sentence is difficult. It can be understood that he takes her from their family.
+The two names come back further on. [[Makhir-fils-de-Menashsheh|Mākhīř]] takes an **ʾishshāh**, a wife, “*for [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]] and for [[Shuppim-fils-de-ʿIr|Shuppīm]]*” (*1 Chronicles* 7:15). The sentence is difficult. It can be understood that he takes her from their family.
 
 ## See also
 

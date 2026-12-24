@@ -8,13 +8,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה) means “God has created”, or “God has taken possession”. The Hebrew verb allows both.
 
 ## Guarding what must not be touched
 
-The ark of **YHWH** travels in the midst of the people. On the first journey, a man had reached out his hand to hold it back, and he had died (*1 Chronicles* 13:9-10). This time, gatekeepers are placed beside it. ʾÈlqānāh is one of them, with Bèřèkhyāh (*1 Chronicles* 15:23). The next verse adds two others: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] and Yəḥiyyāh. ʾÈlqānāh is a common name among the Ləwiyyim. For this one, neither father nor family is given.
+The ark of **YHWH** travels in the midst of the people. On the first journey, a man had reached out his hand to hold it back, and he had died (*1 Chronicles* 13:9-10). This time, gatekeepers are placed beside it. ʾÈlqānāh is one of them, with Bèřèkhyāh (*1 Chronicles* 15:23). The next verse adds two others: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] and [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]]. ʾÈlqānāh is a common name among the [[Lewi|Ləwiyyim]]. For this one, neither father nor family is given.
 
 ## The same name
 

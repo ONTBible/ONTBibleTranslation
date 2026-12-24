@@ -9,13 +9,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) means “**YHWH** has given”.
 
 ## The storerooms outside the capital
 
-The **mèlèkh** Dāwid has storerooms in many places. [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] guards the king's treasures. Yəhōnāthān, son of [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]], takes care of the others: those that are “*in the countryside, in the towns, in the villages and in the towers*” (*1 Chronicles* 27:25). Grain, wine and oil are probably kept there. The towers are used to watch over the fields and the flocks. To do this work well, one has to travel around the whole country.
+The **mèlèkh** [[Dawid|Dāwid]] has storerooms in many places. [[ʿAzmawet-fils-de-ʿAdiʾel|ʿAzmāwèth]] guards the king's treasures. Yəhōnāthān, son of [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]], takes care of the others: those that are “*in the countryside, in the towns, in the villages and in the towers*” (*1 Chronicles* 27:25). Grain, wine and oil are probably kept there. The towers are used to watch over the fields and the flocks. To do this work well, one has to travel around the whole country.
 
 ## See also
 
@@ -25,7 +25,7 @@ House: [[ʿUzziyyahu-pere-de-Yehonatan|ʿUzziyyāhū]], the father.
 
 Six other people bear it.
 
-- [[Yonatan|Yōnāthān, son of ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, son of ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān of the family of Shəmaʿyāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, sent by Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, son of Géřəshom]]

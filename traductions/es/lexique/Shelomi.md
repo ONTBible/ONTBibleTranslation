@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *she*: una *e* brevísima, casi comida.
 
-## El shém
+## El **Shém**
 
 (*Shəlomī* / שְׁלֹמִי). El nombre viene de **shālōm**, el estado de una cosa a la que nada le falta.
 
 ## En una lista de jefes
 
-Los diez hombres que repartirán Kənaʿan son nombrados cada uno con su padre. A [[ʾAḥihud|ʾĂḥīhūd]], por la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], se lo llama «*hijo de Shəlomī*» (*Números* 34:27).
+Los diez hombres que repartirán [[Kenaʿan|Kənaʿan]] son nombrados cada uno con su padre. A [[ʾAḥihud|ʾĂḥīhūd]], por la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], se lo llama «*hijo de Shəlomī*» (*Números* 34:27).
 
-El nombre es corto y se encuentran otros muy parecidos en la Biblia, como Shəlomoh, el hijo de Dāwid. Este solo aparece una vez. A Shəlomī se lo conoce, pues, por una sola cosa: su hijo fue elegido.
+El nombre es corto y se encuentran otros muy parecidos en la Biblia, como [[Shelomoh|Shəlomoh]], el hijo de [[Dawid|Dāwid]]. Este solo aparece una vez. A Shəlomī se lo conoce, pues, por una sola cosa: su hijo fue elegido.
 
 ## Ver también
 

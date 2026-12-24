@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥām* / חָם). ==No se sabe de dónde viene este nombre.==
 
@@ -35,7 +35,7 @@ Durante siglos se dijo que ==Ḥām== había sido maldecido y que sus hijos eran
 
 Tiene cuatro hijos: [[Koush|Kūsh]], [[Mitsrayim|Mitsřayim]], [[Put|Pūt]] y [[Kenaʿan|Kənaʿan]] (Génesis 10:6). Son países tanto como personas. El capítulo dibuja ==un mapa de los pueblos==, no los clasifica por su valor.
 
-En los cantos, su nombre acaba designando uno solo de esos países. Yaʿăqov «*residió en el país de Ḥām*»: es [[Mitsrayim|Mitsřayim]] (Salmos 105:23).
+En los cantos, su nombre acaba designando uno solo de esos países. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] «*residió en el país de Ḥām*»: es [[Mitsrayim|Mitsřayim]] (Salmos 105:23).
 
 ## Cómo lo sabemos
 

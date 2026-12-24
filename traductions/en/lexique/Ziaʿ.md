@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Zīaʿ* / זִיעַ). We do not know what this name means. No one else bears it in the Bible.
 
 ## The last brother but one
 
-Zīaʿ is the sixth of the seven sons of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:13). His tribe, Gād, lives in Gilʿād and in Bāshān, with its villages and its pastures.
+Zīaʿ is the sixth of the seven sons of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Chronicles* 5:13). His tribe, [[Gad-fils-de-Yaʿaqov|Gād]], lives in [[Gilʿad|Gilʿād]] and in [[Bashan|Bāshān]], with its villages and its pastures.
 
-Men of Gād, with those of Řəʾūvén and half of Mənashshèh, go to war one day against the Hagřiʾīm. They know how to carry a shield and shoot with a bow (*1 Chronicles* 5:18-19). The text does not say whether Zīaʿ was there.
+Men of [[Gad-fils-de-Yaʿaqov|Gād]], with those of [[Reʾuven|Řəʾūvén]] and half of [[Menashsheh|Mənashshèh]], go to war one day against the [[Hagri|Hagřiʾīm]]. They know how to carry a shield and shoot with a bow (*1 Chronicles* 5:18-19). The text does not say whether Zīaʿ was there.
 
 ## See also
 

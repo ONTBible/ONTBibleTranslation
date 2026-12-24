@@ -10,21 +10,21 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Řəḥūm* / רְחוּם). El nombre significa quizá «compasión». Otros Řəḥūm son hombres de Yisřāʾél. Este sirve al rey de Pāřas.
+(*Řəḥūm* / רְחוּם). El nombre significa quizá «compasión». Otros Řəḥūm son hombres de [[Yisraʾel|Yisřāʾél]]. Este sirve al rey de [[Paras|Pāřas]].
 
 ## El que da las órdenes
 
-Řəḥūm lleva un título arameo, *bəʿél təʿém*: el señor del decreto. Es él quien hace aplicar las órdenes del **mèlèkh** en Shoməřōn. A su alrededor vive gente venida de todas partes, de Bāvèl, de Shūshan, de ʿÉlām, a la que un rey instaló allí en otro tiempo.
+Řəḥūm lleva un título arameo, *bəʿél təʿém*: el señor del decreto. Es él quien hace aplicar las órdenes del **mèlèkh** en [[Shomron|Shoməřōn]]. A su alrededor vive gente venida de todas partes, de [[Bavel|Bāvèl]], de [[Shushan|Shūshan]], de [[ʿElam|ʿÉlām]], a la que un rey instaló allí en otro tiempo.
 
-Con [[Shimshay]], el escriba, envía una carta a [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. En ella llama a Yəřūshālayim «*la ciudad rebelde y mala*» (*Esdras* 4:12). Advierte: si se terminan sus murallas, el rey pronto no tendrá ya nada de este lado del río.
+Con [[Shimshay]], el escriba, envía una carta a [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. En ella llama a [[Yerushalayim|Yəřūshālayim]] «*la ciudad rebelde y mala*» (*Esdras* 4:12). Advierte: si se terminan sus murallas, el rey pronto no tendrá ya nada de este lado del río.
 
 ## Parten a toda prisa
 
 Llega la respuesta. Está dirigida a Řəḥūm el primero, y le da la razón: que esos hombres dejen de construir.
 
-La leen delante de él. ==Entonces él y sus compañeros van «*a toda prisa*» a Yəřūshālayim== y detienen las obras «*por la fuerza y el poder*» (*Esdras* 4:23). Después de eso, la Biblia no vuelve a hablar de él.
+La leen delante de él. ==Entonces él y sus compañeros van «*a toda prisa*» a [[Yerushalayim|Yəřūshālayim]]== y detienen las obras «*por la fuerza y el poder*» (*Esdras* 4:23). Después de eso, la Biblia no vuelve a hablar de él.
 
 ## El mismo nombre
 

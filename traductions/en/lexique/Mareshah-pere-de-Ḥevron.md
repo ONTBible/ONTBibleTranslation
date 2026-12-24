@@ -8,15 +8,15 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Māřéshāh* / מָרֵשָׁה). We do not know what this name means. It is also the name of a town of Yəhūdāh, in the low hills.
+(*Māřéshāh* / מָרֵשָׁה). We do not know what this name means. It is also the name of a town of [[Yehudah|Yəhūdāh]], in the low hills.
 
 ## A sentence that skips a step
 
-The verse names Méshāʿ, firstborn of [[Kalev-fils-de-Ḥetsron|Kālév]] and father of Zīf. Then it goes on: “*and the sons of Māřéshāh, father of Ḥèvřōn*” (*1 Chronicles* 2:42). It does not say whose son Māřéshāh is. He is usually connected with [[Meshaʿ-fils-de-Kalev|Méshāʿ]].
+The verse names [[Meshaʿ-fils-de-Kalev|Méshāʿ]], firstborn of [[Kalev-fils-de-Ḥetsron|Kālév]] and father of [[Zif|Zīf]]. Then it goes on: “*and the sons of Māřéshāh, father of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]*” (*1 Chronicles* 2:42). It does not say whose son Māřéshāh is. He is usually connected with [[Meshaʿ-fils-de-Kalev|Méshāʿ]].
 
-The town of the same name had walls, built by King Řəḥavʿām (*2 Chronicles* 11:8). Elsewhere the book names a different father for [[Mareshah-fils-de-Laʿdah|Māřéshāh]]: Laʿdāh (*1 Chronicles* 4:21).
+The town of the same name had walls, built by King [[Reḥavʿam|Řəḥavʿām]] (*2 Chronicles* 11:8). Elsewhere the book names a different father for [[Mareshah-fils-de-Laʿdah|Māřéshāh]]: [[Laʿdah|Laʿdāh]] (*1 Chronicles* 4:21).
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīʿèzèř* / אֲבִיעֶזֶר). The name means “my father is a help”.
 
 ## A man of Binyāmin
 
-ʾĂvīʿèzèř comes from ʿĂnāthōth, a village close to Yəřūshālayim, on the land of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Much later, the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], who spoke in the name of **YHWH**, will be born in the same place (*Jeremiah* 1:1).
+ʾĂvīʿèzèř comes from [[ʿAnatot|ʿĂnāthōth]], a village close to [[Yerushalayim|Yəřūshālayim]], on the land of [[Binyamin|Binyāmin]]. Much later, the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], who spoke in the name of **YHWH**, will be born in the same place (*Jeremiah* 1:1).
 
-He is one of the Thirty, the elite of the fighters of [[Dawid|Dāwid]] (*2 Samuel* 23:27). Yet Binyāmin is the tribe of Shāʾūl, the king whom Dāwid replaced. So some men from that side followed him.
+He is one of the Thirty, the elite of the fighters of [[Dawid|Dāwid]] (*2 Samuel* 23:27). Yet [[Binyamin|Binyāmin]] is the tribe of [[Shaʾul-fils-de-Qish|Shāʾūl]], the king whom [[Dawid|Dāwid]] replaced. So some men from that side followed him.
 
 ## The ninth month
 

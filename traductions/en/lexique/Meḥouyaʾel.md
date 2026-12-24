@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 The name ends with **ʾÉl**. He is ==the first in this line== to bear that word. The beginning is more difficult, and it is debated.
 

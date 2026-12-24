@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾIttay* / אִתַּי). No se sabe con certeza qué significa este nombre.
 
 ## De la ciudad de Shāʾūl
 
-ʾIttay, hijo de [[Rivay|Řīvay]], viene «*de Givʿāh de los hijos de Binyāmin*» (*2 Samuel* 23:29). Es la ciudad donde vivía Shāʾūl, el rey al que Dāwid sustituyó. Sin embargo, ʾIttay sirve entre los Treinta, la tropa de élite de Dāwid.
+ʾIttay, hijo de [[Rivay|Řīvay]], viene «*de [[Givʿah-de-Binyamin|Givʿāh]] de los hijos de [[Binyamin|Binyāmin]]*» (*2 Samuel* 23:29). Es la ciudad donde vivía [[Shaʾul-fils-de-Qish|Shāʾūl]], el rey al que [[Dawid|Dāwid]] sustituyó. Sin embargo, ʾIttay sirve entre los Treinta, la tropa de élite de [[Dawid|Dāwid]].
 
-La otra lista escribe su nombre *ʾĪthay* (*1 Crónicas* 11:31). No hay que confundirlo con [[ʾIttay-de-Gat|ʾIttay de Gath]], un extranjero que siguió a Dāwid cuando tuvo que huir.
+La otra lista escribe su nombre *ʾĪthay* (*1 Crónicas* 11:31). No hay que confundirlo con [[ʾIttay-de-Gat|ʾIttay de Gath]], un extranjero que siguió a [[Dawid|Dāwid]] cuando tuvo que huir.
 
 ## Ver también
 

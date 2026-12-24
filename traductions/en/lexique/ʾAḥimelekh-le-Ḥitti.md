@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīmèlèkh* / אֲחִימֶלֶךְ). The name means “brother of Mèlèkh”. Here, Mèlèkh would be the name of a god; in Hebrew, the same word means “king”.
 
 ## The one who did not go down
 
-From a distance Dāwid watches the camp of [[Shaʾul-fils-de-Qish|Shāʾūl]], who is looking for him to kill him. Two men are near him: ʾĂḥīmèlèkh, a Ḥittī, that is, a man of the people of Ḥéth, and [[ʾAvishay|ʾĂvīshay]]. Dāwid asks them who wants to go down with him into this camp (*1 Samuel* 26:6).
+From a distance [[Dawid|Dāwid]] watches the camp of [[Shaʾul-fils-de-Qish|Shāʾūl]], who is looking for him to kill him. Two men are near him: ʾĂḥīmèlèkh, a [[Ḥitti|Ḥittī]], that is, a man of the people of [[Ḥet|Ḥéth]], and [[ʾAvishay|ʾĂvīshay]]. [[Dawid|Dāwid]] asks them who wants to go down with him into this camp (*1 Samuel* 26:6).
 
-ʾĂvīshay accepts. From ʾĂḥīmèlèkh, the verse gives no answer. We learn only that a foreigner was among Dāwid's close companions.
+[[ʾAvishay|ʾĂvīshay]] accepts. From ʾĂḥīmèlèkh, the verse gives no answer. We learn only that a foreigner was among [[Dawid|Dāwid]]'s close companions.
 
 ## The same name
 

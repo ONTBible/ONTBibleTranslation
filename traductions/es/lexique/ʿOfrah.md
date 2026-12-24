@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOfřāh* / עׇפְרָה). El nombre viene probablemente de *ʿofèř*, el cervatillo, la cría de la cierva.
 
 ## Un hombre con nombre de pueblo
 
-ʿOfřāh es hijo de [[Meʿonotay|Məʿōnothay]], en la familia de Qənaz, en Yəhūdāh (*1 Crónicas* 4:14). El mismo nombre es más conocido como nombre de lugar. En ʿOfřāh, un **malʾākh** de **YHWH**, su enviado, se sienta bajo un gran árbol y habla a Gidʿōn (*Jueces* 6:11). Ese pueblo está en otra tribu. El ʿOfřāh de esta lista es quizá, también él, un pueblo nacido de una familia.
+ʿOfřāh es hijo de [[Meʿonotay|Məʿōnothay]], en la familia de [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], en [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:14). El mismo nombre es más conocido como nombre de lugar. En [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], un **malʾākh** de **YHWH**, su enviado, se sienta bajo un gran árbol y habla a [[Gidʿon|Gidʿōn]] (*Jueces* 6:11). Ese pueblo está en otra tribu. El ʿOfřāh de esta lista es quizá, también él, un pueblo nacido de una familia.
 
 ## Ver también
 

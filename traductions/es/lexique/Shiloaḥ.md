@@ -8,7 +8,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Shiloaḥ* / שִׁלֹחַ), que el español llama Siloé. De *shālaḥ* (שָׁלַח) — ==enviar==. Es la raíz del **shālīaḥ**, el enviado. El Shiloaḥ es ==el agua que se envía==: el agua que un canal lleva de un lugar a otro. *Juan* lo dice él mismo, al traducir el nombre para sus lectores: «Shiloaḥ — ==lo que significa: enviado==» (*Juan* 9:7).
 
@@ -16,7 +16,7 @@
 
 Un estanque ==al pie de la ciudad==, al final de la colina de [[Dāwid]] que baja hacia el mediodía, en el punto más bajo. No nace allí: ==su agua viene de otra parte==.
 
-Viene de la fuente *Gīḥōn*, la gran agua viva de la ciudad, que brota en el otro lado de la colina, en el barranco del Qidřōn, a oriente. [[Ḥizqiyyāhū]], cuando el **mèlèkh** de [[ʾAssur|ʾAshshūř]] avanza contra la ciudad, ==tapa la fuente y hace bajar sus aguas al occidente de la ciudad de [[Dāwid]]== (*2 Crónicas* 32:30). Ese túnel se conoce: más de quinientos metros, tallados en la roca a partir de los dos extremos.
+Viene de la fuente [[Giḥon|Gīḥōn]], la gran agua viva de la ciudad, que brota en el otro lado de la colina, en el barranco del [[Qidron|Qidřōn]], a oriente. [[Ḥizqiyyāhū]], cuando el **mèlèkh** de [[ʾAssur|ʾAshshūř]] avanza contra la ciudad, ==tapa la fuente y hace bajar sus aguas al occidente de la ciudad de [[Dāwid]]== (*2 Crónicas* 32:30). Ese túnel se conoce: más de quinientos metros, tallados en la roca a partir de los dos extremos.
 
 En 1880 se encontró allí, grabado en la pared, un relato en hebreo. Quedaban tres codos por perforar cuando se oyó ==la voz de un hombre que llamaba al otro== a través de la piedra. Luego los dos equipos se encontraron, pico contra pico, y las aguas corrieron de la fuente al estanque.
 

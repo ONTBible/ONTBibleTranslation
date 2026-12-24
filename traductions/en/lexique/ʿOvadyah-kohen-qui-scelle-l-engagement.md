@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) means “servant of Yāh”. Yāh is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 ʿOvadyāh is the twelfth of the twenty-one **kohănīm** who put their seal on the people's pledge. He comes after [[Meremot-fils-d-ʾUriyyah|Məřémōth]] (*Nehemiah* 10:6 (10:5)).
 
-One of the promises closely concerns the **kohănīm**. Wood is needed, all year long, for the fire of the altar. So lots are drawn, among the **kohănīm**, the Ləwiyyim and the people, to decide who will bring it and when (*Nehemiah* 10:35 (10:34)). The Bible says nothing else about this ʿOvadyāh.
+One of the promises closely concerns the **kohănīm**. Wood is needed, all year long, for the fire of the altar. So lots are drawn, among the **kohănīm**, the [[Lewi|Ləwiyyim]] and the people, to decide who will bring it and when (*Nehemiah* 10:35 (10:34)). The Bible says nothing else about this ʿOvadyāh.
 
 ## The same name
 

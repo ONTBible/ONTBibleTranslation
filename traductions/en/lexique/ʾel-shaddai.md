@@ -10,9 +10,9 @@
 
 ## What the word says
 
-A man of ninety-nine, with no child by his **ʾishshāh**, who was promised countless descendants twenty-four years earlier. It is at this precise moment — not before — that a new name is spoken: ==I am **ʾÉl Shadday**== (*Genesis* 17:1).
+A man of ninety-nine, with no child by his **ʾishshāh**. Twenty-four years ago, he was promised more descendants than anyone could count. At this precise moment, and not before, a new name is spoken: ==I am **ʾÉl Shadday**== (*Genesis* 17:1).
 
-Remember the moment rather than the etymology, because the moment is certain and the etymology is not. Scholars have long hesitated, and here are the paths most often followed.
+Most English Bibles write “God Almighty” here, and it sounds settled. It is not. Remember the moment rather than the etymology, because the moment is certain and the etymology is not. Scholars have long hesitated, and here are the paths most often followed.
 
 - *Shādad*, a verb that speaks of violence that lays waste. The **nəvīʾīm** play on this resemblance: the day of **YHWH** comes “*like a devastation from Shadday*”, *shod mi-Shadday* (*Joel* 1:15, and likewise *Isaiah* 13:6). But a play on sounds is not an origin.
 - The Akkadian *šadû*, the mountain, what towers above and does not move.
@@ -20,21 +20,29 @@ Remember the moment rather than the etymology, because the moment is certain and
 
 Still others have been proposed. None of them compels agreement, and the corpus does not decide.
 
-What is certain is ==where the name appears==. It goes with the moments when what is impossible for humans is accomplished: descendants given to bodies that can do no more, a promise set going again when every deadline has passed, a blessing handed on to a son who leaves with nothing (*Genesis* 28:3). Of the five times that *Genesis* says **ʾÉl Shadday**, four speak of descendants who multiply. The fifth is a father who lets his last son go, and who has only this name left to call upon (*Genesis* 43:14). Each time, the situation is blocked on the human side, and the name comes in.
+## Where the name appears
 
-And **YHWH** says it himself to Moshèh: it is under this name that he let himself be seen by ʾAvřāhām, by Yitsḥāq and by Yaʿăqov (*Exodus* 6:3). ==It is the name of the time of the fathers.== Elsewhere, we find mostly *Shadday* alone, and it is the book of *ʾIyyōv* that uses it most: thirty-one times out of forty-eight.
+This part is certain. The name goes with the moments when what is impossible for humans is accomplished: descendants given to bodies that can do no more, a promise set going again when every deadline has passed, a blessing handed on to a son who leaves with nothing (*Genesis* 28:3).
 
-This is what gives value to the reading of the rabbis, even if it is uncertain: ==the one who is enough==. Not the one who can do everything in the absolute — the one ==besides whom nothing else is needed== when nothing at hand is enough any more.
+*Genesis* says **ʾÉl Shadday** five times. Four of them speak of descendants who multiply. The fifth is a father who lets his last son go, and who has only this name left to call upon (*Genesis* 43:14). Each time, the situation is blocked on the human side, and the name comes in.
 
-The name works like the other compounds with *El*. **ʾÉl ʿÈlyōn**, the one who is above, when sovereignty is at stake. **ʾÉl Řŏʾī**, the one who sees me, when someone whom no one counts is seen. ==**ʾÉl Shadday**== (*ʾÉl Shadday* / אֵל שַׁדַּי), when the impossible gives way. These are not different gods, nor attributes piled up: they are ==the faces under which he is met==, and each one is named there where it is met.
+And **YHWH** says it himself to [[Mosheh|Moshèh]]: under this name he let himself be seen by [[ʾAvraham|ʾAvřāhām]], by [[Yitsḥaq|Yitsḥāq]] and by [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Exodus* 6:3). ==It is the name of the time of the fathers.== Elsewhere, we find mostly *Shadday* alone, and the book of *ʾIyyōv* uses it most: thirty-one times out of forty-eight.
+
+## Enough
+
+The reading of the rabbis is uncertain, but these moments give it value. English happens to have one word for both halves of it. “Enough!” stops a child who has gone too far, as the world was stopped from spreading. “It is enough” is what you say when your plate is full, and you need nothing more.
+
+“Almighty” makes us think of someone who can do anything at all. ==The one who is enough== is closer to home: when nothing at hand will do any more, he will.
+
+The name works like the other compounds with *El*. **ʾÉl ʿÈlyōn**, the one who is above, when the question is who rules. **ʾÉl Řŏʾī**, the one who sees me, when someone whom no one counts is seen. ==**ʾÉl Shadday**== (*ʾÉl Shadday* / אֵל שַׁדַּי), when the impossible gives way. These are not different gods, nor a list of qualities. They are ==the faces under which he is met==, and each one is named in the place where it is met.
 
 ## A name that others knew
 
-At Deir ʿAlla, to the east of the Yařdén, a text painted on plaster was found, from around 800 BCE. It tells the vision of Bilʿām, the seer of the book of *Numbers*. In it, “Shaddai gods” hold council and want to close the sky. Now it is also in the mouth of Bilʿām that the *Tōřāh* puts the name *Shadday* alone (*Numbers* 24:4 and 16). ==So the word also lived outside the corpus==, and in the plural. The corpus, for its part, gives it to only one.
+At Deir ʿAlla, to the east of the [[Yarden|Yařdén]], a text painted on plaster was found, from around 800 BCE. It tells the vision of [[Bilʿam|Bilʿām]], the seer of the book of *Numbers*. In it, “Shadday gods” hold council and want to close the sky. And in the *Tōřāh*, too, the name *Shadday* alone is put in the mouth of [[Bilʿam|Bilʿām]] (*Numbers* 24:4 and 16). ==So the word also lived outside the corpus==, and in the plural. The corpus gives it to only one.
 
 ## Why it stays in Hebrew
 
-“The Almighty” comes from the Greek *pantokratōr* and the Latin *omnipotens*. That is to choose one path and close the others. And the Septuagint itself does not translate it this way in *Genesis*: it simply says “your God” or “my God”. The ONT keeps the name as it was heard.
+“The Almighty” comes from the Greek *pantokratōr* and the Latin *omnipotens*. If you have prayed with that word, nobody asks you to give it back. But it chooses one path and closes the others. The Septuagint itself does not translate it this way in *Genesis*: it simply says “your God” or “my God”. The ONT keeps the name as it was heard.
 
 ## How we know this
 
@@ -43,6 +51,7 @@ At Deir ʿAlla, to the east of the Yařdén, a text painted on plaster was found
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume 17, Š, part 1, p. 49 and following, for *šadû*, “mountain”.
 - [Babylonian Talmud, *Ḥagigah* 12a](https://www.sefaria.org/Chagigah.12a). There Resh Laqish explains the name by “enough”.
 - [“Deir ʿAlla Inscription”, *Livius*](https://www.livius.org/sources/content/deir-alla-inscription/), with the English translation by Baruch A. Levine, 2003.
+- [English versions of *Genesis* 17:1, side by side](https://biblehub.com/genesis/17-1.htm), for “God Almighty”.
 
 ## Formes
 

@@ -4,15 +4,15 @@
 
 *ba-NI* — el acento va en *NI*.
 
-## El shém
+## El **Shém**
 
 (*Bānī* / בָּנִי) viene quizá del verbo *bānāh*, construir.
 
 ## El quinto jefe
 
-Después de los **kohănīm** y los Ləwiyyim, cuarenta y cuatro jefes del pueblo sellan el compromiso. Bānī es el quinto (*Nehemías* 10:15 (10:14)).
+Después de los **kohănīm** y los [[Lewi|Ləwiyyim]], cuarenta y cuatro jefes del pueblo sellan el compromiso. Bānī es el quinto (*Nehemías* 10:15 (10:14)).
 
-Una familia [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] había vuelto de Bāvèl en el primer regreso: 642 hombres (*Esdras* 2:10). Los cuatro jefes nombrados antes que él llevan también nombres de familias del regreso. Es posible, pues, que cada uno firme por la suya. Pero el texto solo dice «*los jefes del pueblo*».
+Una familia [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] había vuelto de [[Bavel|Bāvèl]] en el primer regreso: 642 hombres (*Esdras* 2:10). Los cuatro jefes nombrados antes que él llevan también nombres de familias del regreso. Es posible, pues, que cada uno firme por la suya. Pero el texto solo dice «*los jefes del pueblo*».
 
 ## El mismo nombre
 

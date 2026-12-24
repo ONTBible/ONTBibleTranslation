@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *kk*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Zakkūř* / זַכּוּר) comes from the verb *zākhař*, to remember.
 
@@ -16,7 +16,7 @@
 
 Zakkūř puts his seal on the people's pledge, before [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]] (*Nehemiah* 10:13 (10:12)).
 
-Another [[Zakkur-fils-de-Mattanyah|Zakkūř]] is the father of Ḥānān, a trusted man whom Nəḥèmyāh puts in charge of sharing out the grain, the wine and the oil among the Ləwiyyim (*Nehemiah* 13:13). The two Zakkūř lived in about the same period. The text does not connect them, and the name was widespread: a third one rebuilt a section of the wall (*Nehemiah* 3:2).
+Another [[Zakkur-fils-de-Mattanyah|Zakkūř]] is the father of [[Ḥanan-fils-de-Zakkur|Ḥānān]], a trusted man whom [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] puts in charge of sharing out the grain, the wine and the oil among the [[Lewi|Ləwiyyim]] (*Nehemiah* 13:13). The two Zakkūř lived in about the same period. The text does not connect them, and the name was widespread: a third one rebuilt a section of the wall (*Nehemiah* 3:2).
 
 ## The same name
 

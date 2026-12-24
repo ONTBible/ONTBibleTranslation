@@ -7,13 +7,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Řadday* / רַדַּי). No se sabe qué significa este nombre.
 
 ## El quinto hermano
 
-Cuando estalla la guerra contra los Pəlishtīm, los tres hijos mayores de [[Yishai|Yishay]] se van al ejército. El más joven, [[Dawid|Dāwid]], guarda las ovejas (*1 Samuel* 17:13-15). De los hermanos de en medio, el relato no habla.
+Cuando estalla la guerra contra los [[Pelishtim|Pəlishtīm]], los tres hijos mayores de [[Yishai|Yishay]] se van al ejército. El más joven, [[Dawid|Dāwid]], guarda las ovejas (*1 Samuel* 17:13-15). De los hermanos de en medio, el relato no habla.
 
 Řadday es uno de ellos. Se conoce su nombre por la lista de la familia, donde es «*el quinto*» (*1 Crónicas* 2:14). Ningún otro hombre se llama así en la Biblia.
 

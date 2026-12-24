@@ -6,7 +6,7 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Kōsam* / Κωσάμ). We do not know what this name means. It has been compared with a Hebrew word for divination, *qèsèm*, but this cannot be proven.
 

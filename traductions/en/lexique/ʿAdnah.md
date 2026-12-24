@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿAdnāh* / עַדְנָה) may come from a Hebrew word that means “pleasure”.
 
 ## At the head of the largest troop
 
-The **mèlèkh** Yəhōshāfāt has gathered men of war in Yəřūshālayim. The book gives the list of their five commanders: three from [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], two from Binyāmin.
+The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] has gathered men of war in [[Yerushalayim|Yəřūshālayim]]. The book gives the list of their five commanders: three from [[Yehudah|Yəhūdāh]], two from [[Binyamin|Binyāmin]].
 
 ʿAdnāh comes first. He is called “*the **sař***”, the commander, and he has with him three hundred thousand fighters (*2 Chronicles* 17:14). ==None of the other four has as many.== The book then adds up troops so numerous that the total goes beyond a million men. We do not know how these large numbers should be understood.
 

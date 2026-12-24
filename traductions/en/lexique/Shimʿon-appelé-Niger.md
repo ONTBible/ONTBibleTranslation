@@ -9,17 +9,17 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-The Greek writes it Συμεών, ==the form closest to the Hebrew== — the one the Septuagint gives to the son of [[Léʾāh]], and the one by which [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] calls [[Kéfāʾ]] in the assembly of [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 15:14). It is ==the same **shém**== (*Shimʿōn* / שִׁמְעוֹן), from *shāmaʿ*, ==to hear==. When Léʾāh gives it to her son, she explains it: “**YHWH** *has heard* that I was unloved” (*Genesis* 29:33). The name of **YHWH** is not in the word; it is in the mother's sentence. The scene is told under [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]].
+The Greek writes it Συμεών, ==the form closest to the Hebrew== — the one the Septuagint gives to the son of [[Léʾāh]], and the one by which [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] calls [[Kéfāʾ]] in the assembly of [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 15:14). It is ==the same **shém**== (*Shimʿōn* / שִׁמְעוֹן), from *shāmaʿ*, ==to hear==. When [[Leʾah|Léʾāh]] gives it to her son, she explains it: “**YHWH** *has heard* that I was unloved” (*Genesis* 29:33). The name of **YHWH** is not in the word; it is in the mother's sentence. The scene is told under [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]].
 
 Since the name is not enough to say who he is, the text adds a nickname: ==“who is called Niger”==, a Latin word that means “the black one”. It does not give the reason for it.
 
 ## In Antiokheia
 
-In the **qāhāl** of *Antiokheia* (Antioch), there are **nəvīʾīm** and teachers, and the *Gəvūřōth* give their names: Barnabas, ==Shimʿōn who is called Niger==, *Loukios* the *Kurēnaios* (Lucius of Cyrene), [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], raised with *Hērōdēs* (Herod) the tetrarch, and [[Shaʾul-de-Tarsos|Shāʾūl]] (*Acts of the Apostles* 13:1).
+In the **qāhāl** of [[Antiokheia-de-Syrie|Antiokheia]] (Antioch), there are **nəvīʾīm** and teachers, and the *Gəvūřōth* give their names: [[Barnabas]], ==Shimʿōn who is called Niger==, [[Loukios|Loukios]] the [[Kurene|Kurēnaios]] (Lucius of Cyrene), [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém]], raised with [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] (Herod) the tetrarch, and [[Shaʾul-de-Tarsos|Shāʾūl]] (*Acts of the Apostles* 13:1).
 
-While they are carrying out the service and fasting, the **Řūaḥ ha-Qodèsh** says: “*set apart for me Barnabas and Shāʾūl for the work to which I have called them*” (13:2). Then, after they have fasted and prayed, hands are laid on them, and they are let go (13:3). The text does not say who lays hands on them: those it has just named, or the whole **qāhāl**. This verse is the only one that names Shimʿōn Niger. But it is from his assembly that Barnabas and Shāʾūl set out on the roads.
+While they are carrying out the service and fasting, the **Řūaḥ ha-Qodèsh** says: “*set apart for me [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] for the work to which I have called them*” (13:2). Then, after they have fasted and prayed, hands are laid on them, and they are let go (13:3). The text does not say who lays hands on them: those it has just named, or the whole **qāhāl**. This verse is the only one that names Shimʿōn Niger. But it is from his assembly that [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] set out on the roads.
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Qātān* / קָטָן) means “small”.
 
@@ -15,7 +15,7 @@
 
 In the verse, the name is written with the article: *ha-Qātān*, “the small one” (*Ezra* 8:12). It was perhaps a nickname at first, for size or for age, that of the youngest. The text does not explain it.
 
-This man is of the family of [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]], exiled in Bāvèl. His son [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān]] brings a hundred and ten men of it back to Yəřūshālayim, with ʿÈzřāʾ.
+This man is of the family of [[ʿAzgad-ancêtre-d-une-famille-du-premier-retour|ʿAzgād]], exiled in [[Bavel|Bāvèl]]. His son [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān]] brings a hundred and ten men of it back to [[Yerushalayim|Yəřūshālayim]], with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]].
 
 ## See also
 

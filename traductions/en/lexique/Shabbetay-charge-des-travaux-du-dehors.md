@@ -9,15 +9,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *bb*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shabbəthay* / שַׁבְּתַי) comes from *shabbāth*, the day when work stops.
 
 ## The one who looks after the work
 
-The man who bears the name of the day of stopping is in charge of work: everything that is done on the outside, for the house of God (*Nehemiah* 11:16). He shares this charge with [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]. Both are leaders among the Ləwiyyim, the men of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]].
+The man who bears the name of the day of stopping is in charge of work: everything that is done on the outside, for the house of God (*Nehemiah* 11:16). He shares this charge with [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]. Both are leaders among the [[Lewi|Ləwiyyim]], the men of the tribe of [[Lewi|Léwī]].
 
-A [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], also a Léwī, had stepped in when ʿÈzřāʾ was inquiring into the marriages with foreign women (*Ezra* 10:15). He may be the same man.
+A [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], also a [[Lewi|Léwī]], had stepped in when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] was inquiring into the marriages with foreign women (*Ezra* 10:15). He may be the same man.
 
 ## The same name
 

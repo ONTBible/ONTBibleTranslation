@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Kədořlāʿomèř* / כְּדָרְלָעֹמֶר), king of [[ʿÉlām]]. It is not a Hebrew name: ==it is a name from his own country==. We recognize two pieces in it, each found in the texts of Elam: *kutir*, “servant”, and *Lagamar*, a deity. ==The servant of Lagamar.==
 

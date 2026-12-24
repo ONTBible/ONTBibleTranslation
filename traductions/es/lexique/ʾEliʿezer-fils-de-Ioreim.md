@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר | *Eliezer* / Ἐλιέζερ). El griego conserva casi intacto este nombre hebreo: «Dios es socorro».
 
@@ -16,7 +16,7 @@
 
 ʾĔlīʿèzèř, «Dios es socorro», llama a su hijo [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], «**YHWH** es salvación». El padre y el hijo llevan casi el mismo sentido en dos nombres distintos.
 
-Su propio padre es [[Ioreim|Iōreim]] (*Lucas* 3:29). El nombre de ʾĔlīʿèzèř es antiguo: ʾAvřāhām ya tenía en su casa a un [[ʾEliʿezer|ʾĔlīʿèzèř]], a quien pensaba tener por heredero (*Génesis* 15:2).
+Su propio padre es [[Ioreim|Iōreim]] (*Lucas* 3:29). El nombre de ʾĔlīʿèzèř es antiguo: [[ʾAvraham|ʾAvřāhām]] ya tenía en su casa a un [[ʾEliʿezer|ʾĔlīʿèzèř]], a quien pensaba tener por heredero (*Génesis* 15:2).
 
 ## Ver también
 

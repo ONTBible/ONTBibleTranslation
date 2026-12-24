@@ -8,7 +8,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Tiřḥănāh* / תִּרְחֲנָה). No se sabe qué significa este nombre.
 
@@ -22,7 +22,7 @@ A sus hermanos nacidos después se los llama padres de aldeas. Tiřḥănāh no 
 
 Sus padres: [[Kalev-fils-de-Ḥetsron|Kālév]], su padre, y [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], su madre.
 
-Sus hermanos y hermanas: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] y [[Geshan|Géshān]], y otros.
+Sus hermanos y hermanas: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]] y [[Shever|Shèvèř]], y otros.
 
 ## Cómo lo sabemos
 

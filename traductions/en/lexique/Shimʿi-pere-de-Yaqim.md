@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). The verb *shāmaʿ*, “to hear”, can be recognized in it. The exact meaning of the name is not certain.
 
 ## A father of nine sons
 
-The list of Binyāmin gives nine sons to Shimʿī, from [[Yaqim-fils-de-Shimʿi|Yāqīm]] to [[Shimrat|Shimřāth]] (*1 Chronicles* 8:19-21). It does not say whose son he is himself.
+The list of [[Binyamin|Binyāmin]] gives nine sons to Shimʿī, from [[Yaqim-fils-de-Shimʿi|Yāqīm]] to [[Shimrat|Shimřāth]] (*1 Chronicles* 8:19-21). It does not say whose son he is himself.
 
-A little higher up, it named [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], a leader of the town of ʾAyyālōn (*1 Chronicles* 8:13). The two names come from the same verb and look very much alike. It may be a single man, written in two ways. The text does not say.
+A little higher up, it named [[Shemaʿ-chef-à-ʾAyyalon|Shèmaʿ]], a leader of the town of [[ʾAyyalon|ʾAyyālōn]] (*1 Chronicles* 8:13). The two names come from the same verb and look very much alike. It may be a single man, written in two ways. The text does not say.
 
 ## See also
 

@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Səřūg* / שְׂרוּג). La raíz dice ==lo que se entrelaza==. Una palabra de la misma familia, *sāřīg*, es el sarmiento de la vid: en *Génesis* 40:10, el copero de [[Pařʿoh]] sueña con una cepa de «*tres sāřīgim*». En *Job* 40:17, los nervios del gran animal «*se entrelazan*».
 

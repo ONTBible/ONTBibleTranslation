@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĀtéř* / אָטֵר) significa quizá «el que ata».
 
 ## Dos nombres pegados
 
-En la primera vuelta de Bāvèl se contaban 98 «*hijos de ʾĀtéř, de Ḥizqiyyāh*» (*Nehemías* 7:21). ==En el compromiso del pueblo, los dos mismos nombres se siguen todavía: ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]]== (*Nehemías* 10:18 (10:17)).
+En la primera vuelta de [[Bavel|Bāvèl]] se contaban 98 «*hijos de [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*» (*Nehemías* 7:21). ==En el compromiso del pueblo, los dos mismos nombres se siguen todavía: ʾĀtéř, [[Ḥizqiyyah-chef-du-peuple-sous-Neḥemyah|Ḥizqiyyāh]]== (*Nehemías* 10:18 (10:17)).
 
 ¿Es una casualidad? Son quizá dos jefes de la misma familia. O bien un solo nombre doble, que se contó por dos al copiar la lista. El texto no permite elegir.
 

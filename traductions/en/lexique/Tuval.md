@@ -7,7 +7,7 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Tūvāl* / תּוּבָל) is a people of the mountains of Anatolia, in today's Turkey. The Assyrian kings call it *Tabal* and make war on it for centuries, in the heights of the Taurus. In 705 BCE, king Sargon II loses his life there.
 
@@ -17,7 +17,7 @@ Later, the Greek historian Herodotus knows of *Tibarenians*, who pay tax to the 
 
 Tūvāl and [[Meshekh|Mèshèkh]] almost always go in a pair: in the table of the peoples (*Genesis* 10:2), then in *Yəḥèzqéʾl*. And Herodotus, who was Greek, also names the Moschians and the Tibarenians side by side. ==The Hebrew text and the Greek historian saw the same neighbors.==
 
-*Ezekiel* 27:13 shows them at the market of Tsoř, with [[Yawan|Yāwān]]. There they trade objects of bronze, and human beings: the text says *nèfèsh ʾādām*, “a **nèfèsh** of **ʾādām**”. In 32:26, they are lying among the dead, they who made the living tremble. In 38:2, they march behind Gōg.
+*Ezekiel* 27:13 shows them at the market of [[Tsor|Tsoř]], with [[Yawan|Yāwān]]. There they trade objects of bronze, and human beings: the text says *nèfèsh ʾādām*, “a **nèfèsh** of **ʾādām**”. In 32:26, they are lying among the dead, they who made the living tremble. In 38:2, they march behind [[Gog-du-pays-de-Magog|Gōg]].
 
 Once, Tūvāl appears without its companion: *Isaiah* 66:19 names it with [[Yawan|Yāwān]], among the faraway peoples to whom the **kāvōd** of **YHWH** will be announced.
 

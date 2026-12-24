@@ -6,7 +6,7 @@
 
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Sèlèd* / סֶלֶד). No se sabe con certeza qué significa este nombre.
 
@@ -14,13 +14,13 @@
 
 Se saben dos cosas de Sèlèd. Es el hijo mayor de [[Nadav-fils-de-Shammay|Nādāv]]. Y «*Sèlèd murió sin hijos*» (*1 Crónicas* 2:30).
 
-En una lista de este tipo, un detalle así cuenta. Sin hijos, no hay nadie que reciba la tierra del padre y conserve su nombre. Se sigue, pues, con su hermano, ʾAppāyim. Dos versículos más adelante, un primo de su padre, Yèthèř, muere de la misma manera.
+En una lista de este tipo, un detalle así cuenta. Sin hijos, no hay nadie que reciba la tierra del padre y conserve su nombre. Se sigue, pues, con su hermano, [[ʾAppayim|ʾAppāyim]]. Dos versículos más adelante, un primo de su padre, [[Yeter-fils-de-Yadaʿ|Yèthèř]], muere de la misma manera.
 
 ## Ver también
 
 Su casa: [[Nadav-fils-de-Shammay|Nādāv]], su padre.
 
-Su hermano: ʾAppāyim.
+Su hermano: [[ʾAppayim|ʾAppāyim]].
 
 ## Cómo lo sabemos
 

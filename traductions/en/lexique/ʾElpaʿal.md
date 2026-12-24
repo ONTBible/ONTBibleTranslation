@@ -7,17 +7,17 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlpaʿal* / אֶלְפַּעַל). The name may mean “God has acted”. This meaning is not certain.
 
 ## The son of a wife who was sent away
 
-ʾÈlpaʿal's father, [[Shaḥarayim|Shaḥăřayim]], is of the tribe of Binyāmin. He sent away ʾÈlpaʿal's mother, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], then he had seven other sons with [[Ḥodesh|Ḥodèsh]], in the land of Mōʾāv. ʾÈlpaʿal has only one brother by the same mother, [[ʾAvituv|ʾĂvītūv]] (*1 Chronicles* 8:11).
+ʾÈlpaʿal's father, [[Shaḥarayim|Shaḥăřayim]], is of the tribe of [[Binyamin|Binyāmin]]. He sent away ʾÈlpaʿal's mother, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], then he had seven other sons with [[Ḥodesh|Ḥodèsh]], in the land of [[Moʾav|Mōʾāv]]. ʾÈlpaʿal has only one brother by the same mother, [[ʾAvituv|ʾĂvītūv]] (*1 Chronicles* 8:11).
 
 ## Builders
 
-Yet it is through him that the family counts most. One of his sons “*built ʾŌnō, and Lod and its villages*” (*1 Chronicles* 8:12). These two towns are in the plain, on the west side, far from Mōʾāv. They still exist after the return from Bāvèl (*Nehemiah* 11:35).
+Yet it is through him that the family counts most. One of his sons “*built [[ʾOno|ʾŌnō]], and [[Lod]] and its villages*” (*1 Chronicles* 8:12). These two towns are in the plain, on the west side, far from [[Moʾav|Mōʾāv]]. They still exist after the return from [[Bavel|Bāvèl]] (*Nehemiah* 11:35).
 
 The list then names other sons of ʾÈlpaʿal, seven in two verses (*1 Chronicles* 8:17-18). It is possible that these two groups do not have the same father: two men may have been called this. The text does not say.
 

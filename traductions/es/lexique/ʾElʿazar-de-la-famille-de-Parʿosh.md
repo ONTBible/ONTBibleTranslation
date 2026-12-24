@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) significa «**ʾÉl** ha socorrido». **ʾÉl** es un nombre de Dios.
 
@@ -16,7 +16,7 @@
 
 ʾÈlʿāzāř es un hombre del pueblo, de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. Se casó con una extranjera. En la lista, es el quinto de los siete hombres de su familia. Justo después de él viene un [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]], y dos puestos más arriba [[Malkiyyah-premier-du-nom-chez-Parʿosh|otro]] (*Esdras* 10:25).
 
-El primer [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] conocido era un hijo de ʾAhăřon, y un **kohén**. Este no lo es: su familia figura bajo «Yisřāʾél», el resto del pueblo.
+El primer [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] conocido era un hijo de [[ʾAharon|ʾAhăřon]], y un **kohén**. Este no lo es: su familia figura bajo «[[Yisraʾel|Yisřāʾél]]», el resto del pueblo.
 
 ## El mismo nombre
 

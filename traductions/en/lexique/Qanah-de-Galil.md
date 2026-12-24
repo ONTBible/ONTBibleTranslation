@@ -7,23 +7,23 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 English calls it Cana of Galilee. The village is known to us only through the Greek, *Kana*. If it bears the same name as two places in the book of *Joshua*, *Qānāh* (קָנָה), it comes from *qānèh* (קָנֶה), ==the reed==, the cane that grows at the water's edge. It is also the word for the measuring rod, and the one for the ==branches of the lampstand of the Mishkān== (*Exodus* 25:31-32).
 
 ==Do not confuse it with *qānāh*, the verb== — to found and to master. The consonants are the same, but the dictionaries make them ==two words==.
 
-*Of Gālīl* is not an ornament: it ==sets apart==. The book of *Joshua* already knows a Qānāh in the territory of ʾĂshèř, near [[Tsīdon]] (*Joshua* 19:28), and a stream of Qānāh between [[ʾÈfřayim]] and [[Menashsheh|Mənashshèh]] (*Joshua* 16:8 and 17:9). ==Neither of them is this one.==
+*Of [[Galil|Gālīl]]* is not an ornament: it ==sets apart==. The book of *Joshua* already knows a Qānāh in the territory of [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], near [[Tsīdon]] (*Joshua* 19:28), and a stream of Qānāh between [[ʾÈfřayim]] and [[Menashsheh|Mənashshèh]] (*Joshua* 16:8 and 17:9). ==Neither of them is this one.==
 
 ## The village
 
-A village in the hills of lower [[Gālīl]], north of [[Natsrat|Nātsəřath]]. ==Two places dispute its name==: Kafr Kanna, where the church of the wedding has been shown for centuries, and Khirbet Qana, a ruined hill further north, where a Jewish village from Roman times has been excavated. The ONT does not decide. It is the village of Nəthanʾél, the one who asked if anything good could come out of [[Natsrat|Nātsəřath]] (*John* 21:2).
+A village in the hills of lower [[Gālīl]], north of [[Natsrat|Nātsəřath]]. ==Two places compete for its name==: Kafr Kanna, where visitors have been shown the church of the wedding for centuries, and Khirbet Qana, a ruined hill farther north, where a Jewish village from Roman times has been excavated. The ONT does not decide. It is the village of [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*John* 21:2), the one who asked whether anything good could come out of [[Natsrat|Nātsəřath]] (*John* 1:46).
 
 ### The wedding
 
 A wedding is being celebrated there. The mother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is there, and so is he, with those close to him. ==The wine runs out== — an embarrassment for the house that is receiving the guests.
 
-There are six stone jars there, ==“for the purification of the Yəhūdīm”==. Stone, because stone ==does not take on impurity==, unlike clay: the water it holds can be used for purifying oneself. Excavations in the country have brought up many of these stone vessels, carved at the very time of the story. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “fill the jars with water”. They are filled to the brim. “Now draw some, and take it to the master of the meal.”
+There are six stone jars there, ==“for the purification of the [[Yehudah|Yəhūdīm]]”==. Stone, because stone ==does not take on impurity==, unlike clay: the water it holds can be used for purifying oneself. Excavations in the country have brought up many of these stone vessels, carved at the very time of the story. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “fill the jars with water”. They are filled to the brim. “Now draw some, and take it to the master of the meal.”
 
 This man tastes it, does not know where it comes from, and calls the bridegroom: ==“everyone serves the good wine first; you have kept the good one until now.”== *John* concludes: ==“this was the beginning of the signs”==, and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] showed his **kāvōd** there (*John* 2:1-11).
 

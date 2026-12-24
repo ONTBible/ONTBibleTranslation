@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Yaʾăzanyāh* / יַאֲזַנְיָה). El nombre significa «YHWH oye». *Yāh* es una forma corta de **YHWH**.
+(*Yaʾăzanyāh* / יַאֲזַנְיָה). El nombre significa «Yāh oye». *Yāh* es una forma corta de **YHWH**.
 
 ## La olla y la carne
 
-Yaʾăzanyāh es uno de los **sāřīm** del pueblo, uno de sus jefes. En visión, Yəḥèzqéʾl lo ve en la puerta oriental del templo, entre veinticinco hombres (*Ezequiel* 11:1).
+Yaʾăzanyāh es uno de los **sāřīm** del pueblo, uno de sus jefes. En visión, [[Yeḥezqeʾl|Yəḥèzqéʾl]] lo ve en la puerta oriental del templo, entre veinticinco hombres (*Ezequiel* 11:1).
 
 Tienen una imagen propia para hablar del peligro: «*Ella es la olla, y nosotros somos la carne*» (*Ezequiel* 11:3). «Ella» es la ciudad. Piensan probablemente que sus murallas los protegen, como la olla guarda la carne del fuego. **YHWH** da la vuelta a la imagen: la carne son los muertos con que han llenado las calles, y a ellos los sacarán fuera (*Ezequiel* 11:7).
 

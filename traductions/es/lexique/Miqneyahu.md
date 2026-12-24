@@ -8,7 +8,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Miqnéyāhū* / מִקְנֵיָהוּ) significa «posesión de Yāhū», lo que le pertenece. Yāhū es una forma corta de **YHWH**. Nadie más lleva este nombre en la Biblia.
 

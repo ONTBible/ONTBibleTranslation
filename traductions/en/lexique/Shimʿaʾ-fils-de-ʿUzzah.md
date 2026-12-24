@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Shimʿāʾ* / שִׁמְעָא). This name is compared with the verb *shāmaʿ*, to hear. Its exact meaning is not certain.
 
 ## A name from the tribe of Léwī
 
-Shimʿāʾ is the son of [[ʿUzzah|ʿUzzāh]], in the family of Məřāřī (*1 Chronicles* 6:15 (6:30)). His grandfather was called Shimʿī: almost the same name, taken from the same verb.
+Shimʿāʾ is the son of [[ʿUzzah|ʿUzzāh]], in the family of [[Merari|Məřāřī]] (*1 Chronicles* 6:15 (6:30)). His grandfather was called [[Shimʿi-fils-de-Livni|Shimʿī]]: almost the same name, taken from the same verb.
 
-Another [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] is of the same tribe. He is the grandfather of the singer ʾĀsāf (*1 Chronicles* 6:24 (6:39)). The two are in the same chapter, nine verses apart, but in two different families.
+Another [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] is of the same tribe. He is the grandfather of the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 6:24 (6:39)). The two are in the same chapter, nine verses apart, but in two different families.
 
 ## See also
 

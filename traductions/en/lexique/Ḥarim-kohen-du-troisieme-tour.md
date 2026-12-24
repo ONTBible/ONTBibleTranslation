@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥāřim* / חָרִם) means “consecrated”, set apart for a reserved use.
 
@@ -18,13 +18,13 @@
 
 ## One thousand and seventeen
 
-The family comes through the exile. At the return from Bāvèl, one thousand and seventeen “*sons of Ḥāřim*” are counted among the **kohănīm** (*Ezra* 2:39 and *Nehemiah* 7:42). “Sons” here means descendants: Ḥāřim has been dead for centuries.
+The family comes through the exile. At the return from [[Bavel|Bāvèl]], one thousand and seventeen “*sons of Ḥāřim*” are counted among the **kohănīm** (*Ezra* 2:39 and *Nehemiah* 7:42). “Sons” here means descendants: Ḥāřim has been dead for centuries.
 
 ## A list of married men
 
-Later, ʿÈzřāʾ has a list drawn up of the men who have married women from other peoples. Five of them are sons of Ḥāřim: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] and [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Ezra* 10:21).
+Later, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has a list drawn up of the men who have married women from other peoples. Five of them are sons of Ḥāřim: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] and [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Ezra* 10:21).
 
-Ten verses further on, the name of Ḥāřim comes back with other men (*Ezra* 10:31). But by then the list has reached the ordinary people of Yisřāʾél, and no longer the **kohănīm**. It is probably another family. The return from Bāvèl does know two of them that bear this name.
+Ten verses further on, the name of Ḥāřim comes back with other men (*Ezra* 10:31). But by then the list has reached the ordinary people of [[Yisraʾel|Yisřāʾél]], and no longer the **kohănīm**. It is probably another family. The return from [[Bavel|Bāvèl]] does know two of them that bear this name.
 
 ## The same name
 

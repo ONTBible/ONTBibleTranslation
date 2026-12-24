@@ -10,7 +10,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) means “thoughtful”, one who thinks of others.
 

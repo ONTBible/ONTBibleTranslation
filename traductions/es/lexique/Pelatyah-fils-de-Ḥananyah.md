@@ -7,13 +7,13 @@
 - *pe*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pəlatyāh* / פְּלַטְיָה). El nombre significa «Yāh ha hecho escapar», ha sacado del peligro. *Yāh* es una forma corta de **YHWH**.
 
 ## Un nombre de sobreviviente
 
-Su abuelo [[Zerubbavel|Zəřubbāvèl]] nació de una familia cautiva y volvió a Yəřūshālayim. Pəlatyāh, el primer hijo que se nombra de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], crece después de esa vuelta (*1 Crónicas* 3:21). Lleva un nombre que habla de escapar. Más tarde, entre los jefes que firman el compromiso en tiempos de Nəḥèmyāh, encontramos también a un [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]. Nada dice que sea él.
+Su abuelo [[Zerubbavel|Zəřubbāvèl]] nació de una familia cautiva y volvió a [[Yerushalayim|Yəřūshālayim]]. Pəlatyāh, el primer hijo que se nombra de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], crece después de esa vuelta (*1 Crónicas* 3:21). Lleva un nombre que habla de escapar. Más tarde, entre los jefes que firman el compromiso en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], encontramos también a un [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]. Nada dice que sea él.
 
 ## Ver también
 

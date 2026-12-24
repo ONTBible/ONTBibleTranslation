@@ -10,19 +10,19 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה) means “flame of Yāh”, or else “my light is Yāh”. Yāh is a short form of **YHWH**.
 
 ## The father of the one who receives the gold
 
-ʾŪřiyyāh is always named because of his son, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. The first time, ʿÈzřāʾ has just arrived from Bāvèl. The silver and the gold are weighed in the house of God, and they are handed over to “*Məřémōth, son of ʾŪřiyyāh*”, with the title of **kohén** (*Ezra* 8:33). This title may go with the father or with the son. In a family of **kohănīm**, it suits both.
+ʾŪřiyyāh is always named because of his son, [[Meremot-fils-d-ʾUriyyah|Məřémōth]]. The first time, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has just arrived from [[Bavel|Bāvèl]]. The silver and the gold are weighed in the house of God, and they are handed over to “[[Meremot-fils-d-ʾUriyyah|Məřémōth]]*, son of ʾŪřiyyāh*”, with the title of **kohén** (*Ezra* 8:33). This title may go with the father or with the son. In a family of **kohănīm**, it suits both.
 
 ## In the accounts of the building work
 
-We find his name again on the list of those who rebuild the wall of Yəřūshālayim. His son repairs one stretch of it, then a second (*Nehemiah* 3:4; 3:21). Both times, the list goes further back: Məřémōth, son of ʾŪřiyyāh, son of [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
+We find his name again on the list of those who rebuild the wall of [[Yerushalayim|Yəřūshālayim]]. His son repairs one stretch of it, then a second (*Nehemiah* 3:4; 3:21). Both times, the list goes further back: [[Meremot-fils-d-ʾUriyyah|Məřémōth]], son of ʾŪřiyyāh, son of [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]].
 
-This ha-Qōts is either the father of ʾŪřiyyāh, or the ancestor whose name the family bears. The text does not say if ʾŪřiyyāh was still alive during the work.
+This [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]] is either the father of ʾŪřiyyāh, or the ancestor whose name the family bears. The text does not say if ʾŪřiyyāh was still alive during the work.
 
 ## See also
 

@@ -9,7 +9,7 @@
 - *h*: at the end of the word, it is silent.
 - *bb*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥubbāh* / חֻבָּה). We do not really know what this name means.
 
@@ -17,7 +17,7 @@
 
 In the copied text, the name begins with a *y*: something like Yəḥubbāh. The tradition has it read as Ḥubbāh. The two letters that begin these forms, the *y* and the *w* of “and”, look very much alike in Hebrew. A copyist may have taken one for the other.
 
-The man is the third son of [[Shomer-fils-de-Ḥever|Shōméř]], in the tribe of ʾĀshéř (*1 Chronicles* 7:34).
+The man is the third son of [[Shomer-fils-de-Ḥever|Shōméř]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:34).
 
 ## See also
 

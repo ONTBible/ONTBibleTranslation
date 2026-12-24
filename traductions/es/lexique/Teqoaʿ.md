@@ -9,19 +9,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Təqōaʿ* / תְּקוֹעַ) — una aldea. Su raíz, *tāqaʿ* (תָּקַע), dice ==un gesto breve y fuerte==: hincar una estaca (*Isaías* 22:23), plantar una tienda (*Génesis* 31:25), tocar el shōfāř. El nombre diría entonces ==el lugar donde se planta la tienda==, o ==el lugar donde se toca==. Pero el lazo con este verbo no es seguro, y los léxicos lo dan por dudoso. El texto, en cambio, juega con el segundo sentido: ==en Təqōaʿ, toquen el shōfāř== — *ū-vī-Təqōaʿ tiqʿū shōfāř* (*Jeremías* 6:1).
 
 ## Dónde se encuentra
 
-En las montañas de Yəhūdāh, a unos ocho kilómetros al mediodía de [[Beit-Leḥem|Béth Lèḥèm]], a 850 metros de altitud. Se reconoce la aldea en las ruinas de Khirbet et-Tuqūʿ. A oriente, el país baja de golpe hacia el desierto y el mar de la Sal: es ==el desierto de Təqōaʿ== (*2 Crónicas* 20:20). Es un país de rebaños más que de trigo. Řəḥavʿām la fortifica junto con Béth Lèḥèm (*2 Crónicas* 11:6). A la vuelta del exilio, su gente repara dos tramos de la muralla de Yəřūshālayim, ==pero sus notables no ponen la nuca al trabajo== (*Nehemías* 3:5, 27).
+En las montañas de [[Yehudah|Yəhūdāh]], a unos ocho kilómetros al mediodía de [[Beit-Leḥem|Béth Lèḥèm]], a 850 metros de altitud. Se reconoce la aldea en las ruinas de Khirbet et-Tuqūʿ. A oriente, el país baja de golpe hacia el desierto y el mar de la Sal: es ==el desierto de Təqōaʿ== (*2 Crónicas* 20:20). Es un país de rebaños más que de trigo. [[Reḥavʿam|Řəḥavʿām]] la fortifica junto con [[Beit-Leḥem|Béth Lèḥèm]] (*2 Crónicas* 11:6). A la vuelta del exilio, su gente repara dos tramos de la muralla de [[Yerushalayim|Yəřūshālayim]], ==pero sus notables no ponen la nuca al trabajo== (*Nehemías* 3:5, 27).
 
 ## Lo que el texto hace con él
 
-==Es la aldea de ʿĀmōs.== El libro se abre así: *palabras de ʿĀmōs, que estaba entre los noqədīm de Təqōaʿ* (*Amós* 1:1). La palabra *noqéd* solo aparece dos veces en la Biblia hebrea: aquí, y para Méshāʿ, rey de [[Mōʾāv]], que pagaba al rey de Yisřāʾél cien mil corderos (*2 Reyes* 3:4). Dice el criador de ganado, quizá el dueño de rebaños; el texto no lo precisa. El acadio tiene la misma palabra, *nāqidu*: el pastor que guarda el ganado de un propietario, y que se encuentra también, en Ugarit, en una lista de oficios.
+==Es la aldea de [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]].== El libro se abre así: *palabras de [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], que estaba entre los noqədīm de Təqōaʿ* (*Amós* 1:1). La palabra *noqéd* solo aparece dos veces en la Biblia hebrea: aquí, y para [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], rey de [[Mōʾāv]], que pagaba al rey de [[Yisraʾel|Yisřāʾél]] cien mil corderos (*2 Reyes* 3:4). Dice el criador de ganado, quizá el dueño de rebaños; el texto no lo precisa. El acadio tiene la misma palabra, *nāqidu*: el pastor que guarda el ganado de un propietario, y que se encuentra también, en Ugarit, en una lista de oficios.
 
-Cuando expulsan a ʿĀmōs de [[Bet-ʾEl|Béth-ʾÉl]], es hacia ese país hacia donde lo mandan de vuelta, y es de allí de donde dice haber sido tomado: ==**YHWH** me tomó de detrás del rebaño== (*Amós* 7:15).
+Cuando expulsan a [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] de [[Bet-ʾEl|Béth-ʾÉl]], es hacia ese país hacia donde lo mandan de vuelta, y es de allí de donde dice haber sido tomado: ==**YHWH** me tomó de detrás del rebaño== (*Amós* 7:15).
 
 ### La mujer de Təqōaʿ
 
@@ -31,7 +31,7 @@ Ella viene de luto, sin haberse perfumado con aceite, y cuenta al rey una histor
 
 El rey promete su protección. Entonces ella vuelve la historia hacia él: ==¿por qué el rey no hace volver al que ha desterrado?== (14:13). Y dice una frase sobre la muerte: ==morir, moriremos==; somos como el agua derramada en el suelo, que ya no se recoge. Pero **ʾĔlohīm** no quita una **nèfèsh**: ==forma pensamientos para que el desterrado no quede desterrado lejos de él== (14:14).
 
-Dāwid comprende: ==¿está la mano de Yōʾāv contigo en todo esto?== Ella lo confiesa: es Yōʾāv quien puso esas palabras en su boca (14:19).
+[[Dawid|Dāwid]] comprende: ==¿está la mano de [[Yoʾav|Yōʾāv]] contigo en todo esto?== Ella lo confiesa: es [[Yoʾav|Yōʾāv]] quien puso esas palabras en su boca (14:19).
 
 ### El apoyo en el desierto
 
@@ -39,9 +39,9 @@ Una coalición sube contra [[Yehoshafat|Yəhōshāfāt]]. Por la mañana, el ej�
 
 ## Ver también
 
-Los que vienen de allí: ʿĀmōs, y la mujer de *2 Samuel* 14. Los que pasan por allí: [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
+Los que vienen de allí: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], y la mujer de *2 Samuel* 14. Los que pasan por allí: [[Yōʾāv]], [[Yehoshafat|Yəhōshāfāt]].
 
-Los lugares vecinos: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]], de donde a ʿĀmōs lo expulsa [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
+Los lugares vecinos: [[Beit-Leḥem|Béth Lèḥèm]], [[Bet-ʾEl|Béth-ʾÉl]], de donde a [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] lo expulsa [[ʾAmatsyah-kohen-de-Bet-ʾEl|ʾĂmatsyāh]].
 
 El mismo gesto, *tāqaʿ*: la estaca de [[ʾÈlyāqīm]].
 

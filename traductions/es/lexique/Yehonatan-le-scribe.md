@@ -9,7 +9,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) significa «**YHWH** ha dado».
 
@@ -21,7 +21,7 @@ Lo meten en un agujero cavado bajo la casa, en unos sótanos abovedados. Allí s
 
 ## No me devuelvas allí
 
-El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] lo hace venir en secreto para interrogarlo. Yiřməyāhū aprovecha: «*No me devuelvas a la casa de Yəhōnāthān el escriba, para que no muera allí*» (*Jeremías* 37:20). Consigue que lo guarden en un patio, con un pan al día.
+El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] lo hace venir en secreto para interrogarlo. [[Yirmeyahu|Yiřməyāhū]] aprovecha: «*No me devuelvas a la casa de Yəhōnāthān el escriba, para que no muera allí*» (*Jeremías* 37:20). Consigue que lo guarden en un patio, con un pan al día.
 
 Más tarde, el **mèlèkh** vuelve a hablarle a escondidas. Si te preguntan, le dice, responde que me suplicabas que no te devolviera a casa de Yəhōnāthān (*Jeremías* 38:26). Todo el mundo lo cree. Lo que hizo el escriba mismo, el texto no lo cuenta.
 
@@ -29,7 +29,7 @@ Más tarde, el **mèlèkh** vuelve a hablarle a escondidas. Si te preguntan, le 
 
 Otras seis personas lo llevan.
 
-- [[Yonatan|Yōnāthān, hijo de ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, hijo de ʾÈvyāthāř]]
 - [[Yehonatan-de-la-famille-de-Shemaʿyah|Yəhōnāthān de la familia de Shəmaʿyāh]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, enviado por Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, hijo de Géřəshom]]

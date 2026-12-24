@@ -8,13 +8,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Bətsalʾél* / בְּצַלְאֵל) significa «a la sombra de **ʾÉl**», es decir, bajo la protección de Dios.
 
 ## El nombre del artesano del desierto
 
-Solo otro hombre se llama así en la Biblia. Es [[Betsalʾel|el artesano]] que trabaja el oro, la plata, el bronce, la piedra y la madera para el santuario del desierto, en tiempos de Moshèh (*Éxodo* 31:2-5). El segundo Bətsalʾél vive después del regreso de Bāvèl. Es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Se conoce su nombre porque se casó con una extranjera (*Esdras* 10:30). No se sabe cuál era su oficio.
+Solo otro hombre se llama así en la Biblia. Es [[Betsalʾel|el artesano]] que trabaja el oro, la plata, el bronce, la piedra y la madera para el santuario del desierto, en tiempos de [[Mosheh|Moshèh]] (*Éxodo* 31:2-5). El segundo Bətsalʾél vive después del regreso de [[Bavel|Bāvèl]]. Es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Se conoce su nombre porque se casó con una extranjera (*Esdras* 10:30). No se sabe cuál era su oficio.
 
 ## El mismo nombre
 

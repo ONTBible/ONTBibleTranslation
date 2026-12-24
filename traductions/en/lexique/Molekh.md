@@ -6,7 +6,7 @@
 
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Molèkh* / מֹלֶךְ) — Moloch. ==The consonants of *mèlèkh*==, the king, with other vowels. The name appears eight times pointed this way, and seven times with the article: *la-Molèkh*, ==to the Molèkh==.
 
@@ -24,7 +24,7 @@ No verse describes the Molèkh. He is given no story, no statue, no word. The te
 
 The act has a place: the [[Tofet|Tofèth]], in the valley of [[Hinnom|Bèn-Hinnom]], at the foot of [[Yerushalayim|Yəřūshālayim]]. [[Yoʾshiyyāhū]] makes it impure ==so that no one may make his child pass through there again== (*2 Kings* 23:10).
 
-The Torah forbids it by linking it to the **Shém**: to give of one's offspring to make it pass to the Molèkh is ==to profane the **Shém**== of one's **ʾĔlohīm** (*Leviticus* 18:21). And [[Yirmeyahu|Yiřməyāhū]] has **YHWH** say a very harsh sentence: this act, ==“I did not command it, and it did not come up on my **lév**”== (*Jeremiah* 32:35).
+The *Tōřāh* forbids it by linking it to the **Shém**: to give of one's offspring to make it pass to the Molèkh is ==to profane the **Shém**== of one's **ʾĔlohīm** (*Leviticus* 18:21). And [[Yirmeyahu|Yiřməyāhū]] has **YHWH** say a very harsh sentence: this act, ==“I did not command it, and it did not come up on my **lév**”== (*Jeremiah* 32:35).
 
 In *1 Kings* 11:7, the Molèkh is ==the horror of the sons of [[ʿAmmōn]]== — where the neighboring verses name [[Milkom]]. One god under two names, or two gods: the text does not say.
 

@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) quizá significa «Yāhū desata». *Yāhū* es una forma corta de **YHWH**.
 
 ## El décimo
 
-«*Yiřməyāhū, el décimo; Makhbannay, el undécimo*» (*1 Crónicas* 12:14 (12:13)). La lista de los jefes de Gād termina con estos dos nombres.
+«*Yiřməyāhū, el décimo; [[Makhbannay]], el undécimo*» (*1 Crónicas* 12:14 (12:13)). La lista de los jefes de [[Gad-fils-de-Yaʿaqov|Gād]] termina con estos dos nombres.
 
 El quinto jefe ya se llamaba [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]]. El hebreo escribe el nombre corto para uno y el nombre largo para el otro. ¿Es una casualidad, o una manera de no confundirlos? El texto no lo dice. A los dos los llaman «*comandantes del ejército*» (*1 Crónicas* 12:15 (12:14)).
 

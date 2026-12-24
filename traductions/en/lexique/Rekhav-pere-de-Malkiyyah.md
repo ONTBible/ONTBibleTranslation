@@ -8,13 +8,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Řékhāv* / רֵכָב) may mean “troop of riders”. It comes from a verb that means “to ride”, on an animal or in a chariot.
 
 ## The people of the tents?
 
-[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], son of Řékhāv, rebuilds the Dung Gate (*Nehemiah* 3:14). An older [[Rekhav-pere-de-Yehonadav|Řékhāv]] gave his name to a well-known family. His descendants drank no wine, built no houses and lived in tents (*Jeremiah* 35:6-10). If Malkiyyāh is of this family, here he is a builder, and chief of a district named “house of the vineyard”. The text does not say if this is the case.
+[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], son of Řékhāv, rebuilds the Dung Gate (*Nehemiah* 3:14). An older [[Rekhav-pere-de-Yehonadav|Řékhāv]] gave his name to a well-known family. His descendants drank no wine, built no houses and lived in tents (*Jeremiah* 35:6-10). If [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]] is of this family, here he is a builder, and chief of a district named “house of the vineyard”. The text does not say if this is the case.
 
 ## See also
 

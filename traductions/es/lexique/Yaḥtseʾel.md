@@ -9,21 +9,21 @@
 - *tse*: una *e* brevísima, casi comida.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yaḥtsəʾél* / יַחְצְאֵל). El nombre significa «**ʾÉl** da una parte». El verbo se dice de quien reparte un bien entre varias personas.
 
 ## El primogénito de Naftālī
 
-A Yaḥtsəʾél se lo nombra el primero de los cuatro hijos de [[Naftali|Naftālī]]. Baja a Mitsřayim con su hermano [[Guni-fils-de-Naftali|Gūnī]] y los otros dos (*Génesis* 46:24).
+A Yaḥtsəʾél se lo nombra el primero de los cuatro hijos de [[Naftali|Naftālī]]. Baja a [[Mitsrayim|Mitsřayim]] con su hermano [[Guni-fils-de-Naftali|Gūnī]] y los otros dos (*Génesis* 46:24).
 
 *1 Crónicas* 7:13 lo escribe de un modo algo distinto, Yaḥătsīʾél. El hombre y el lugar son los mismos: sigue abriendo la lista.
 
 ## En el momento del reparto
 
-A la orilla del Yařdén, su familia se convierte en «*el clan del Yaḥtsəʾélī*» (*Números* 26:48). La tribu de Naftālī tiene cuarenta y cinco mil cuatrocientos hombres (*Números* 26:50).
+A la orilla del [[Yarden|Yařdén]], su familia se convierte en «*el clan del Yaḥtsəʾélī*» (*Números* 26:48). La tribu de [[Naftali|Naftālī]] tiene cuarenta y cinco mil cuatrocientos hombres (*Números* 26:50).
 
-Justo después de este recuento, **YHWH** explica a Moshèh cómo dividir la tierra: una parte grande para una tribu grande, una pequeña para una pequeña, y el sorteo para los lugares (*Números* 26:52-56). El nombre del antepasado ya hablaba de una parte dada. El texto no señala la relación.
+Justo después de este recuento, **YHWH** explica a [[Mosheh|Moshèh]] cómo dividir la tierra: una parte grande para una tribu grande, una pequeña para una pequeña, y el sorteo para los lugares (*Números* 26:52-56). El nombre del antepasado ya hablaba de una parte dada. El texto no señala la relación.
 
 ## Ver también
 

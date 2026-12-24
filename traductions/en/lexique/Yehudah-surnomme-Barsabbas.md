@@ -8,19 +8,19 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). It is the Hebrew name Yəhūdāh, written the Greek way. Léʾāh had given it to her son, saying: “*This time, I will praise **YHWH***” (*Genesis* 29:35). This man has the surname Barsabbas. *Bar* means “son” in Aramaic; the meaning of the rest is debated.
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). It is the Hebrew name Yəhūdāh, written the Greek way. [[Leʾah|Léʾāh]] had given it to her son, saying: “*This time, I will praise **YHWH***” (*Genesis* 29:35). This man has the byname Barsabbas. *Bar* means “son” in Aramaic; the meaning of the rest is debated.
 
 ## A letter to carry
 
-Must the disciples who come from the **gōyim**, the other peoples, receive the **mīlāh**, the sign cut into the flesh? In Yəřūshālayim, the answer is no, and it is put in writing. Reliable men are needed to carry the letter to Antiokheia. Yəhūdāh and [[Silas]] are chosen, “*men who lead the brothers*” (*Acts of the Apostles* 15:22). [[Barnabas]] and Shāʾūl make the journey with them.
+Must the disciples who come from the **gōyim**, the other peoples, receive the **mīlāh**, the sign cut into the flesh? In [[Yerushalayim|Yəřūshālayim]], the answer is no, and it is put in writing. Reliable men are needed to carry the letter to [[Antiokheia-de-Syrie|Antiokheia]]. Yəhūdāh and [[Silas]] are chosen, “*men who lead the brothers*” (*Acts of the Apostles* 15:22). [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] make the journey with them.
 
 ## More than messengers
 
 The letter says so: these two men will repeat aloud what is written (*Acts of the Apostles* 15:27). In this way, no one will be able to think it is a forgery.
 
-In Antiokheia, the letter is read and people rejoice. Yəhūdāh and Silas are also **nəvīʾīm**, bearers of the word of **ʾĔlohīm**. They speak to the brothers at length and strengthen them (*Acts of the Apostles* 15:32). They stay for some time, then they are allowed to leave in **shālōm**. After that, we hear no more of Yəhūdāh.
+In [[Antiokheia-de-Syrie|Antiokheia]], the letter is read and people rejoice. Yəhūdāh and [[Silas]] are also **nəvīʾīm**, bearers of the word of **ʾĔlohīm**. They speak to the brothers at length and strengthen them (*Acts of the Apostles* 15:32). They stay for some time, then they are allowed to leave in **shālōm**. After that, we hear no more of Yəhūdāh.
 
 ## The same name
 

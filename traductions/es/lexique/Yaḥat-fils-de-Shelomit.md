@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yaḥath* / יַחַת): no se sabe qué significa este nombre.
 
 ## Una línea para dos hombres
 
-El versículo es muy corto. Nombra a la familia, la de [[Yitshar|Yitshāř]], luego a Shəlomōth, luego a Yaḥath (*1 Crónicas* 24:22). A ese Shəlomōth se lo llama [[Shelomit-fils-de-Yitshar|Shəlomīth]] en el capítulo anterior. Yaḥath es su hijo, o uno de sus descendientes. Representa a su casa cuando los Ləwiyyim echan a suertes su servicio, «*como sus hermanos, los hijos de ʾAhăřon*» (*1 Crónicas* 24:31). También [[Yaḥat-fils-de-Shimʿi|otro Yaḥath]] es jefe de una casa entre los descendientes de Géřəshōn.
+El versículo es muy corto. Nombra a la familia, la de [[Yitshar|Yitshāř]], luego a [[Shelomit-fils-de-Yitshar|Shəlomōth]], luego a Yaḥath (*1 Crónicas* 24:22). A ese [[Shelomit-fils-de-Yitshar|Shəlomōth]] se lo llama [[Shelomit-fils-de-Yitshar|Shəlomīth]] en el capítulo anterior. Yaḥath es su hijo, o uno de sus descendientes. Representa a su casa cuando los [[Lewi|Ləwiyyim]] echan a suertes su servicio, «*como sus hermanos, los hijos de [[ʾAharon|ʾAhăřon]]*» (*1 Crónicas* 24:31). También [[Yaḥat-fils-de-Shimʿi|otro Yaḥath]] es jefe de una casa entre los descendientes de [[Gereshon|Géřəshōn]].
 
 ## Ver también
 
@@ -21,8 +21,9 @@ Su casa: [[Shelomit-fils-de-Yitshar|Shəlomīth]], su padre.
 
 ## El mismo nombre
 
-Otras tres personas lo llevan.
+Otras cuatro personas lo llevan.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, antepasado de ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, hijo de Shimʿī]]
 - [[Yaḥat-fils-de-Reʾayah|Yaḥath, hijo de Řəʾāyāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, supervisor de las obras del Templo]]

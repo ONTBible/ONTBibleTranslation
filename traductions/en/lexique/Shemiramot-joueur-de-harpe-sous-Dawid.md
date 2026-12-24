@@ -9,21 +9,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shəmīřāmōth* / שְׁמִירָמוֹת): we do not know what this name means.
 
 ## Third harp
 
-Shəmīřāmōth is one of the Ləwiyyim whom [[Dawid|Dāwid]] has chosen for the great day. The ark of **YHWH** is about to enter Yəřūshālayim. The three masters strike bronze cymbals. Behind them, Shəmīřāmōth plays the harp, the third of the eight (*1 Chronicles* 15:20).
+Shəmīřāmōth is one of the [[Lewi|Ləwiyyim]] whom [[Dawid|Dāwid]] has chosen for the great day. The ark of **YHWH** is about to enter [[Yerushalayim|Yəřūshālayim]]. The three masters strike bronze cymbals. Behind them, Shəmīřāmōth plays the harp, the third of the eight (*1 Chronicles* 15:20).
 
-Dāwid dances in front of everyone. At a window, his **ʾishshāh** Mīkhal watches him and despises him (*1 Chronicles* 15:29).
+[[Dawid|Dāwid]] dances in front of everyone. At a window, his **ʾishshāh** [[Mikhal|Mīkhal]] watches him and despises him (*1 Chronicles* 15:29).
 
 ## He stays
 
 After the celebration, not all the musicians are kept. Shəmīřāmōth is. From then on he plays in front of the tent of the ark, in the team of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 16:5). In all three lists, he is followed by the same man, [[Yeḥiʾel-joueur-de-harpe-sous-Dawid|Yəḥīʾél]].
 
-More than a century later, [[Shemiramot-Lewi-envoye-par-Yehoshafat|another Léwī]] of the same name travels through the towns of Yəhūdāh to teach the people (*2 Chronicles* 17:8).
+More than a century later, [[Shemiramot-Lewi-envoye-par-Yehoshafat|another Léwī]] of the same name travels through the towns of [[Yehudah|Yəhūdāh]] to teach the people (*2 Chronicles* 17:8).
 
 ## The same name
 

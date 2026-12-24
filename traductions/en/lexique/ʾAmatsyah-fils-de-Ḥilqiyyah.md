@@ -8,13 +8,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmatsyāh* / אֲמַצְיָה). The name means “Yāh has been mighty”. Yāh is a short form of **YHWH**.
 
 ## The same verb, twice in the family
 
-This ʾĂmatsyāh is an ancestor of the singer ʾÉthān, in the tribe of Léwī (*1 Chronicles* 6:30 (6:45)). His father is [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], and his grandfather is called ʾAmtsī (*1 Chronicles* 6:31 (6:46)).
+This ʾĂmatsyāh is an ancestor of the singer [[ʾEtan-fils-de-Qishi|ʾÉthān]], in the tribe of [[Lewi|Léwī]] (*1 Chronicles* 6:30 (6:45)). His father is [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], and his grandfather is called [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chronicles* 6:31 (6:46)).
 
 ʾAmtsī and ʾĂmatsyāh come from the same verb, *ʾāmats*, “to be strong”. So the grandson bears almost the name of his grandfather, with Yāh added.
 

@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Səřāyāh* / שְׂרָיָה) significa «Yāh se mantiene firme». *Yāh* es una forma corta de **YHWH**.
 
 ## Un jefe de tropa en Mitspāh
 
-Yəřūshālayim ha caído, pero todavía hay hombres armados en el campo. Se enteran de que Bāvèl ha nombrado a un gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Sus jefes vienen a verlo a Mitspāh, y Səřāyāh es uno de ellos (*2 Reyes* 25:23).
+[[Yerushalayim|Yəřūshālayim]] ha caído, pero todavía hay hombres armados en el campo. Se enteran de que [[Bavel|Bāvèl]] ha nombrado a un gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Sus jefes vienen a verlo a [[Mitspah|Mitspāh]], y Səřāyāh es uno de ellos (*2 Reyes* 25:23).
 
-Gədalyāhū les jura que pueden vivir en paz en el país. Les dice que recojan el vino, los frutos de verano y el aceite (*Jeremías* 40:10). El texto no dice qué es de Səřāyāh después del asesinato del gobernador.
+[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] les jura que pueden vivir en paz en el país. Les dice que recojan el vino, los frutos de verano y el aceite (*Jeremías* 40:10). El texto no dice qué es de Səřāyāh después del asesinato del gobernador.
 
 ## Ver también
 

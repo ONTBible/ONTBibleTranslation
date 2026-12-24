@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Kəřān* / כְּרָן). We do not know what this name means.
 
 ## The youngest, probably
 
-Kəřān comes fourth and last in the two lists that name him (*Genesis* 36:26 and *1 Chronicles* 1:41). His father [[Dishan-pere-de-Ḥemdan|Dīshān]] is a chief of the Ḥořī, the people who held the mountain of Séʿīř before ʿÉsāw.
+Kəřān comes fourth and last in the two lists that name him (*Genesis* 36:26 and *1 Chronicles* 1:41). His father [[Dishan-pere-de-Ḥemdan|Dīshān]] is a chief of the [[Ḥorim|Ḥořī]], the people who held the mountain of [[Seʿir|Séʿīř]] before [[ʿEsaw|ʿÉsāw]].
 
-The grandsons of Séʿīř are no longer called chiefs of clans. The chapter gives their names, then it comes back to the fathers. So Kəřān is known only as a son and as a brother.
+The grandsons of [[Seʿir|Séʿīř]] are no longer called chiefs of clans. The chapter gives their names, then it comes back to the fathers. So Kəřān is known only as a son and as a brother.
 
 ## See also
 

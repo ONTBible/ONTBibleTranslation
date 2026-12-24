@@ -6,7 +6,7 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʿŌg* / עוֹג) — ==the text does not explain it==, and the etymology is unknown. The rabbis had fun with it: they drew it from the *ʿugōth*, the flat cakes, the word in *Genesis* 18:6 for the ones that [[Sāřāh]] kneads. A 19th-century scholar, Robertson Smith, saw in it the name of a god. ==We do not know.==
 
@@ -14,29 +14,29 @@
 
 He is **mèlèkh** of [[Bāshān]], the high basalt plateau east of the [[Yařdén]]. He reigns from [[ʿAshtarot|ʿAshtāřōth]] and [[ʾÈdřèʿī]] (*Joshua* 12:4; 13:12). And the text introduces him with a sentence that it keeps for him alone:
 
-“*For only ʿŌg,* **mèlèkh** *of Bāshān, was left of the rest of the* **řəfāʾīm**” (*kī řaq ʿŌg mèlèkh ha-Bāshān nishʾař mi-yèthèř hā-řəfāʾīm* / כִּי רַק עוֹג מֶלֶךְ הַבָּשָׁן נִשְׁאַר מִיֶּתֶר הָרְפָאִים), *Deuteronomy* 3:11.
+“*For only ʿŌg,* **mèlèkh** *of [[Bashan|Bāshān]], was left of the rest of the* **řəfāʾīm**” (*kī řaq ʿŌg mèlèkh ha-Bāshān nishʾař mi-yèthèř hā-řəfāʾīm* / כִּי רַק עוֹג מֶלֶךְ הַבָּשָׁן נִשְׁאַר מִיֶּתֶר הָרְפָאִים), *Deuteronomy* 3:11.
 
 The **řəfāʾīm** are ==beings of fearsome stature==, and the same word also means ==the shades of the dead==. The first ones already lived in this land in the time of [[ʾAvřām]]: in *Genesis* 14:5, the coalition of kings from the east strikes the **řəfāʾīm** at [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]]. ʿŌg is ==what is left of them==.
 
 ## The iron bed
 
-The verse goes on, and this is the only object the text leaves him: “*look, his bed was a bed of iron; is it not at Řabbath of the sons of ʿAmmōn? Nine cubits long, four wide, by the cubit of a man.*” A cubit is between forty-four and fifty-three centimeters: that makes a bed of four meters, or a little more. The text does not say that he was tall; ==it shows his bed==, and it says where it can still be seen.
+The verse goes on, and this is the only object the text leaves him: “*look, his bed was a bed of iron; is it not at [[Rabbah|Řabbath]] of the sons of [[ʿAmmon|ʿAmmōn]]? Nine cubits long, four wide, by the cubit of a man.*” A cubit is between forty-four and fifty-three centimeters: that makes a bed of four meters, or a little more. The text does not say that he was tall; ==it shows his bed==, and it says where it can still be seen.
 
-The word *ʿèřès* is the couch one sleeps on. Some see in it ==a tomb==: the scholar Timo Veijola thinks of a dolmen, a grave made of large stones. Bāshān is covered with them, and one has been found near ʿAmmān, the ancient Řabbath, of about the measurements in the verse. Others keep the ordinary meaning, the one *ʿèřès* has in the *Psalms* and in *Amos*: a bed.
+The word *ʿèřès* is the couch one sleeps on. Some see in it ==a tomb==: the scholar Timo Veijola thinks of a dolmen, a grave made of large stones. [[Bashan|Bāshān]] is covered with them, and one has been found near ʿAmmān, the ancient [[Rabbah|Řabbath]], of about the measurements in the verse. Others keep the ordinary meaning, the one *ʿèřès* has in the *Psalms* and in *Amos*: a bed.
 
 ## The battle, and the memory
 
-ʿŌg goes out with all his people to meet Yisřāʾél, at [[ʾÈdřèʿī]]. And **YHWH** says to Moshèh: “*do not fear him, for I have given him over into your hand*” (*Numbers* 21:34). They strike him, him, his sons and all his people, ==without leaving him one survivor==. The sixty cities of his **mamlākhāh**, with their high ramparts, are taken (*Deuteronomy* 3:3-5).
+ʿŌg goes out with all his people to meet [[Yisraʾel|Yisřāʾél]], at [[ʾÈdřèʿī]]. And **YHWH** says to [[Mosheh|Moshèh]]: “*do not fear him, for I have given him over into your hand*” (*Numbers* 21:34). They strike him, him, his sons and all his people, ==without leaving him one survivor==. The sixty cities of his **mamlākhāh**, with their high ramparts, are taken (*Deuteronomy* 3:3-5).
 
-Then the name becomes ==a refrain==. Sīḥōn and ʿŌg, almost always together, are both counted among the [[ʾĔmořī]]: [[Řāḥāv]] cites them at Yəřīḥō to say what the land has heard (*Joshua* 2:10), the people of Givʿōn to explain their fear (*Joshua* 9:10). And praise keeps them: “*and ʿŌg,* **mèlèkh** *of Bāshān — for* **lə-ʿolām** *is his* **ḥèsèd**” (*Psalms* 136:20).
+Then the name becomes ==a refrain==. [[Siḥon|Sīḥōn]] and ʿŌg, almost always together, are both counted among the [[ʾĔmořī]]: [[Řāḥāv]] cites them at [[Yeriḥo|Yəřīḥō]] to say what the land has heard (*Joshua* 2:10), the people of [[Givʿon|Givʿōn]] to explain their fear (*Joshua* 9:10). And praise keeps them: “*and ʿŌg,* **mèlèkh** *of [[Bashan|Bāshān]] — for* **lə-ʿolām** *is his* **ḥèsèd**” (*Psalms* 136:20).
 
 ==The last of the řəfāʾīm ends up in a litany of **ḥèsèd**.==
 
 ## Outside the Bible
 
-A tablet from Ugarit, on the coast of Syria, in the 13th century BCE, sings of a god Rapiʾu, from the same root as **řəfāʾīm**. It calls him *king of eternity* and, according to the translation by Nicolas Wyatt, it has him sit at ʿAshtarat and reign at ʾEdreʿi. ==These would be the two cities of ʿŌg.== The connection is debated: it remains a hypothesis.
+A tablet from Ugarit, on the coast of Syria, in the 13th century BCE, sings of a god Rapiʾu, from the same root as **řəfāʾīm**. It calls him *king of eternity* and, according to the translation by Nicolas Wyatt, it has him sit at [[ʿAshtarot|ʿAshtarat]] and reign at [[ʾEdreʿi]]. ==These would be the two cities of ʿŌg.== The connection is debated: it remains a hypothesis.
 
-The Talmud, for its part, made ʿŌg a survivor of the **mabbūl**, grandson of a certain Shamḥazaï. The biblical text says nothing of this.
+The Talmud, for its part, made ʿŌg a survivor of the **mabbūl**, grandson of a certain [[Shemiḥazah|Shamḥazaï]]. The biblical text says nothing of this.
 
 ## See also
 

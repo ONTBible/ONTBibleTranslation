@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maḥlāh* / מַחְלָה). It is not clear what this name means. It resembles the verb *ḥālāh*, to be ill.
 
@@ -15,7 +15,7 @@
 
 Maḥlāh is the third child of [[ha-Molekhet|ha-Molèkhèth]] (*1 Chronicles* 7:18). The verse gives three names in a row, without saying “son” or “daughter”.
 
-People think of a daughter, because the other [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] in the Bible is one. She is of the same tribe, Mənashshèh. With her four sisters, she claims from Moshèh the share of land of their father, who had no son (*Numbers* 27:1-4).
+People think of a daughter, because the other [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] in the Bible is one. She is of the same tribe, [[Menashsheh|Mənashshèh]]. With her four sisters, she claims from [[Mosheh|Moshèh]] the share of land of their father, who had no son (*Numbers* 27:1-4).
 
 ## See also
 

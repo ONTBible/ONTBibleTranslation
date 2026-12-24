@@ -7,35 +7,35 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) significa «**YHWH** ha mostrado su favor». *Yō* es una forma corta de **YHWH**, y *ḥānan* significa inclinarse hacia alguien con bondad.
 
 ## El que había avisado
 
-Yəřūshālayim ha caído. Yōḥānān manda una tropa que resiste todavía en el campo. Viene a Mitspāh a presentarse a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], el gobernador nombrado por Bāvèl.
+[[Yerushalayim|Yəřūshālayim]] ha caído. Yōḥānān manda una tropa que resiste todavía en el campo. Viene a [[Mitspah|Mitspāh]] a presentarse a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], el gobernador nombrado por [[Bavel|Bāvèl]].
 
-Vuelve pronto con los otros jefes: uno de los suyos, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], ha sido enviado para matar al gobernador. Gədalyāhū no les cree.
+Vuelve pronto con los otros jefes: uno de los suyos, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], ha sido enviado para matar al gobernador. [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] no les cree.
 
-Yōḥānān le habla entonces a solas. Matará a Yishmāʿéʾl, y nadie lo sabrá. Si no, todo Yəhūdāh será dispersado, y lo que queda del pueblo perecerá (*Jeremías* 40:15). «*No hagas eso*», responde Gədalyāhū. Poco después, Yishmāʿéʾl lo asesina.
+Yōḥānān le habla entonces a solas. Matará a [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], y nadie lo sabrá. Si no, todo [[Yehudah|Yəhūdāh]] será dispersado, y lo que queda del pueblo perecerá (*Jeremías* 40:15). «*No hagas eso*», responde [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Poco después, [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] lo asesina.
 
 ## Trae de vuelta a los cautivos
 
-El asesino huye llevándose a toda la gente de Mitspāh. Yōḥānān y los jefes toman a sus hombres y lo alcanzan cerca de las grandes aguas de Givʿōn. Los cautivos los ven, se alegran y corren hacia Yōḥānān (*Jeremías* 41:13-14). Yishmāʿéʾl se le escapa con ocho hombres.
+El asesino huye llevándose a toda la gente de [[Mitspah|Mitspāh]]. Yōḥānān y los jefes toman a sus hombres y lo alcanzan cerca de las grandes aguas de [[Givʿon|Givʿōn]]. Los cautivos los ven, se alegran y corren hacia Yōḥānān (*Jeremías* 41:13-14). [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] se le escapa con ocho hombres.
 
-Hay allí soldados, mujeres y niños. Yōḥānān no los lleva de vuelta a Mitspāh. Se detiene cerca de Béth Lèḥèm, en el camino de Mitsřayim. Tiene miedo: el gobernador de Bāvèl ha muerto, y Bāvèl puede vengarse (*Jeremías* 41:17-18).
+Hay allí soldados, mujeres y niños. Yōḥānān no los lleva de vuelta a [[Mitspah|Mitspāh]]. Se detiene cerca de [[Beit-Leḥem|Béth Lèḥèm]], en el camino de [[Mitsrayim|Mitsřayim]]. Tiene miedo: el gobernador de [[Bavel|Bāvèl]] ha muerto, y [[Bavel|Bāvèl]] puede vengarse (*Jeremías* 41:17-18).
 
 ## La pregunta hecha a Yiřməyāhū
 
 Los jefes van a ver al **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], el que lleva la palabra de **YHWH**. Que pregunte a **YHWH** qué camino tomar. Prometen obedecer, les guste o no la respuesta (*Jeremías* 42:6).
 
-La respuesta llega al cabo de diez días. Yiřməyāhū llama a Yōḥānān, a los jefes y a todo el pueblo. Quédense en el país, y no tengan miedo del **mèlèkh** de Bāvèl. Si van a Mitsřayim, la espada que temen los alcanzará allí.
+La respuesta llega al cabo de diez días. [[Yirmeyahu|Yiřməyāhū]] llama a Yōḥānān, a los jefes y a todo el pueblo. Quédense en el país, y no tengan miedo del **mèlèkh** de [[Bavel|Bāvèl]]. Si van a [[Mitsrayim|Mitsřayim]], la espada que temen los alcanzará allí.
 
 ## El camino de Mitsřayim
 
-Yōḥānān y otros hombres responden: «*Es mentira lo que dices*» (*Jeremías* 43:2). Es casi la frase que Gədalyāhū le había dicho a él, cuando decía la verdad.
+Yōḥānān y otros hombres responden: «*Es mentira lo que dices*» (*Jeremías* 43:2). Es casi la frase que [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] le había dicho a él, cuando decía la verdad.
 
-==Toma a todo el mundo y parte hacia Mitsřayim.== Se lleva a los hombres, a las mujeres, a los niños, a las hijas del **mèlèkh**, e incluso a Yiřməyāhū y a [[Barukh|Bāřūkh]]. Llegan a Taḥpanḥés (*Jeremías* 43:5-7). Después de esto, el texto ya no nombra a Yōḥānān.
+==Toma a todo el mundo y parte hacia [[Mitsrayim|Mitsřayim]].== Se lleva a los hombres, a las mujeres, a los niños, a las hijas del **mèlèkh**, e incluso a [[Yirmeyahu|Yiřməyāhū]] y a [[Barukh|Bāřūkh]]. Llegan a [[Taḥpanḥes|Taḥpanḥés]] (*Jeremías* 43:5-7). Después de esto, el texto ya no nombra a Yōḥānān.
 
 ## Ver también
 
@@ -45,12 +45,13 @@ Su hermano: [[Yonatan-fils-de-Qareaḥ|Yōnāthān]].
 
 ## El mismo nombre
 
-Otras once personas lo llevan.
+Otras doce personas lo llevan.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, arquero de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la familia del kohén gādōl]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]

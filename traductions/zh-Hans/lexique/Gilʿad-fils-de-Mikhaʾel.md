@@ -1,0 +1,44 @@
+# Gilʿād，Mīkhāʾél 的儿子
+
+## 读音
+
+*gil-ʿAD*——重音在 *ʿAD*。
+
+- *g*：像英语 go 的 g，声带振动，比拼音的 g 更浊。
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+- *d*：要发出来，在词尾也一样。
+
+## **Shém**（名字）
+
+（*Gilʿād* / גִּלְעָד）。我们不知道这个名字是什么意思。它首先是一片山地的名字，在 [[Yarden|Yařdén]] 的东边。
+
+## 和家乡同名的人
+
+Gilʿād 的家族属于 [[Gad-fils-de-Yaʿaqov|Gād]] 支派，而这个支派正好住“*在 Gilʿād*”（*历代志上* 5:16）。人和地方叫同一个名字。
+
+他是 [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] 的祖先之一（*历代志上* 5:14）。[[Gilʿad-fils-de-Makhir|另一个 Gilʿād]] 更早，也更有名，属于 [[Menashsheh|Mənashshèh]] 支派（*民数记* 26:29）。
+
+## 另见
+
+家人：父亲 [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél]]。
+
+儿子：[[Yaroaḥ|Yāřōaḥ]]。
+
+## 同名的人
+
+另有两个人也叫这个名字。
+
+- [[Gilʿad-fils-de-Makhir|Gilʿād，Mākhīř 的儿子]]
+- [[Gilʿad-pere-de-Yiftaḥ|Gilʿād，Yiftāḥ 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 גִּלְעָד 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · גִּלְעָד
+
+叫这个名字的不止一个人；编号 1568 是他们共用的。

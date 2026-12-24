@@ -7,7 +7,7 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāh* / בְּנָיָה) means “Yāh has built”. Yāh is a short form of **YHWH**.
 
@@ -15,7 +15,7 @@
 
 The list of men married to foreign women counts four Bənāyāh, in four families. This one is the first. He is of the family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], one of the largest, and he comes seventh and last in it, after [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]] (*Ezra* 10:25).
 
-The [[Benayah-de-la-famille-de-Paḥat-Moʾav|next one]] is of the family of Paḥath Mōʾāv. Many people gave this name in those years of rebuilding. The text does not make the connection.
+The [[Benayah-de-la-famille-de-Paḥat-Moʾav|next one]] is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Many people gave this name in those years of rebuilding. The text does not make the connection.
 
 ## The same name
 

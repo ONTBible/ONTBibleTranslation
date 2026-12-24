@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”.
 
 ## Fourteen sons and three daughters
 
-“*And **ʾĔlohīm** gave Hémān fourteen sons and three daughters*” (*1 Chronicles* 25:5). Ḥănanyāh is the sixth of the sons. The daughters are not named. The next verse says that they all sing in the house of **YHWH**, directed by their father [[Heman-le-chanteur|Hémān]]. The text does not specify whether the daughters sing too. Ḥănanyāh receives the sixteenth turn by lot. His name is read there in its long form, Ḥănanyāhū (*1 Chronicles* 25:23).
+“*And **ʾĔlohīm** gave [[Heman-le-chanteur|Hémān]] fourteen sons and three daughters*” (*1 Chronicles* 25:5). Ḥănanyāh is the sixth of the sons. The daughters are not named. The next verse says that they all sing in the house of **YHWH**, directed by their father [[Heman-le-chanteur|Hémān]]. The text does not specify whether the daughters sing too. Ḥănanyāh receives the sixteenth turn by lot. His name is read there in its long form, Ḥănanyāhū (*1 Chronicles* 25:23).
 
 ## See also
 

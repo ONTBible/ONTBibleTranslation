@@ -9,7 +9,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) significa «**YHWH** ha mostrado su favor». *Yəhō* es una forma corta de **YHWH**.
 
@@ -25,11 +25,10 @@ Su casa: [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]], su padre.
 
 ## El mismo nombre
 
-Otras nueve personas lo llevan.
+Otras ocho personas lo llevan.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la familia de Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, arquero de Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, jefe del ejército de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]
 - [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de Tōviyyāh]]

@@ -1,0 +1,30 @@
+# Shōshannāh
+
+## 读音
+
+*sho-shan-NA*——重音在 *NA*。
+
+- *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
+- *h*：在词尾，不发音。
+- *nn*：在这个字母上停留片刻。
+
+## **Shém**（名字）
+
+（*Shōshannāh* / שׁוֹשַׁנָּה | *Sousanna* / Σουσάννα）。希腊文转写的是一个希伯来词，一种花的名字：百合。
+
+## 她拿出自己的财物
+
+有些女人和 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]、十二人一同走路。*路加福音* 写出三个名字，Shōshannāh 是第三个，排在 [[Yoḥanah|Yōḥānāh]] 后面（*路加福音* 8:3）。他说，还有“*许多别的人*”。
+
+她们都拿自己的财物来帮助这群人。*路加福音* 说，这些女人曾被恶灵或疾病所苦，后来得了医治。Shōshannāh 是从什么病里好起来的？他没有说。以后也没有再提到她。
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 4677。
+
+## Source
+
+— · שׁוֹשַׁנָּה
+
+新约是用希腊文写的，这个名字只写作 Σουσάννα。这里给出的希伯来文，是它背后的那个名字。

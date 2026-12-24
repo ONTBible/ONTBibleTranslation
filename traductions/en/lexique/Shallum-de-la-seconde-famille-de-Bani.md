@@ -9,13 +9,13 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallūm* / שַׁלּוּם) may mean “repayment”, what is given back to someone for what he has done.
 
 ## A gatekeeper and he
 
-Two men named Shallūm are recorded for having married foreign women. [[Shallum-portier-marie-à-une-etrangere|One]] guards the gates of the Temple (*Ezra* 10:24). The other is this one, twenty-fifth of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:42). The name is one of the most common in the Bible: thirteen men bear it, among them [[Shallum-fils-de-Yavesh|Shallūm]], a **mèlèkh** of Yisřāʾél, a king who reigned only one month (*2 Kings* 15:13).
+Two men named Shallūm are recorded for having married foreign women. [[Shallum-portier-marie-à-une-etrangere|One]] guards the gates of the Temple (*Ezra* 10:24). The other is this one, twenty-fifth of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:42). The name is one of the most common in the Bible: thirteen men bear it, among them [[Shallum-fils-de-Yavesh|Shallūm]], a **mèlèkh** of [[Yisraʾel|Yisřāʾél]], a king who reigned only one month (*2 Kings* 15:13).
 
 ## The same name
 

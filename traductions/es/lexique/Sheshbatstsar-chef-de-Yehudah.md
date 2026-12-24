@@ -9,17 +9,17 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Shéshbatstsař* / שֵׁשְׁבַּצַּר). Es un nombre de Bāvèl. Contiene probablemente el de un dios de allí, *Shamash*, el sol.
+(*Shéshbatstsař* / שֵׁשְׁבַּצַּר). Es un nombre de [[Bavel|Bāvèl]]. Contiene probablemente el de un dios de allí, *Shamash*, el sol.
 
 ## Aquel a quien se lo devuelven todo
 
-Unos cincuenta años antes, el ejército de Bāvèl vació la casa de **YHWH**. [[Koresh|Kōřèsh]], el nuevo señor, hace sacar los objetos. Su tesorero [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]] los cuenta uno por uno ante Shéshbatstsař, «*el jefe de Yəhūdāh*» (*Esdras* 1:8). Son cinco mil cuatrocientos, de oro y de plata. Los sube a Yəřūshālayim con los cautivos que vuelven (*Esdras* 1:11).
+Unos cincuenta años antes, el ejército de [[Bavel|Bāvèl]] vació la casa de **YHWH**. [[Koresh|Kōřèsh]], el nuevo señor, hace sacar los objetos. Su tesorero [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]] los cuenta uno por uno ante Shéshbatstsař, «*el jefe de [[Yehudah|Yəhūdāh]]*» (*Esdras* 1:8). Son cinco mil cuatrocientos, de oro y de plata. Los sube a [[Yerushalayim|Yəřūshālayim]] con los cautivos que vuelven (*Esdras* 1:11).
 
 ## Los cimientos
 
-Años después, se pregunta a los constructores quién les permitió construir. Ellos cuentan: Kōřèsh había nombrado gobernador a Shéshbatstsař, «*entonces vino ese Shéshbatstsař, puso los cimientos de la casa de Dios*» (*Esdras* 5:14-16).
+Años después, se pregunta a los constructores quién les permitió construir. Ellos cuentan: [[Koresh|Kōřèsh]] había nombrado gobernador a Shéshbatstsař, «*entonces vino ese Shéshbatstsař, puso los cimientos de la casa de Dios*» (*Esdras* 5:14-16).
 
 ## ¿Es Zəřubbāvèl?
 

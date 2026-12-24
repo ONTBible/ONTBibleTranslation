@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). The name means “YHWH hears”. *Yāhū* is a short form of **YHWH**.
+(*Yaʾăzanyāhū* / יַאֲזַנְיָהוּ). The name means “Yāhū hears”. *Yāhū* is a short form of **YHWH**.
 
 ## In the dark room
 
-Yəḥèzqéʾl is in Bāvèl, and he sees himself carried to the temple of Yəřūshālayim. He digs a hole in a wall, he finds a door, he goes in. All around, crawling creatures and idols are carved on the wall.
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] is in [[Bavel|Bāvèl]], and he sees himself carried to the temple of [[Yerushalayim|Yəřūshālayim]]. He digs a hole in a wall, he finds a door, he goes in. All around, crawling creatures and idols are carved on the wall.
 
-Seventy elders of [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] are standing before these images, each with his censer in his hand. Among them, only one is named: Yaʾăzanyāhū (*Ezekiel* 8:11). They say to one another: “*YHWH does not see us*” (*Ezekiel* 8:12). ==The man whose name says that YHWH hears is standing among them.==
+Seventy elders of [[Yisraʾel|Yisřāʾél]] are standing before these images, each with his censer in his hand. Among them, only one is named: Yaʾăzanyāhū (*Ezekiel* 8:11). They say to one another: “**YHWH** *does not see us*” (*Ezekiel* 8:12). ==The man whose name says that **YHWH** hears is standing among them.==
 
 ## See also
 

@@ -7,19 +7,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Naḥath* / נַחַת). La misma palabra existe en hebreo y significa «calma», «descanso». Se lee en *Eclesiastés* 4:6 — más vale un puñado de descanso que dos puñados de trabajo.
 
 ## A la cabeza de los hijos de Řəʿūʾél
 
-[[ʾEdom|ʿÉsāw]] tiene dos hijos que le dan muchos nietos, ʾĔlīfaz y [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath es el primero que se nombra entre los de Řəʿūʾél (*Génesis* 36:13). Su abuela es Bāsəmath, hija de Yishmāʿéʾl.
+[[ʿEsaw|ʿÉsāw]] tiene dos hijos que le dan muchos nietos, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] y [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]]. Naḥath es el primero que se nombra entre los de [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] (*Génesis* 36:13). Su abuela es [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], hija de [[Yishmaʿeʾl|Yishmāʿéʾl]].
 
 ## Un clan con su nombre
 
-*Génesis* 36:17 lo llama *ʾallūf*, es decir, jefe de clan. Sus tres hermanos también lo son, «*en el país de ʾĔdōm*». En esta familia, cada hijo formó su propio grupo.
+*Génesis* 36:17 lo llama *ʾallūf*, es decir, jefe de clan. Sus tres hermanos también lo son, «*en el país de [[ʾEdom|ʾĔdōm]]*». En esta familia, cada hijo formó su propio grupo.
 
-La lista de *1 Crónicas* 1:37 conserva el mismo orden y comienza también por él. Hombres de Léwī llevarán su nombre mucho más tarde, en Yisřāʾél. Son de otra familia.
+La lista de *1 Crónicas* 1:37 conserva el mismo orden y comienza también por él. Hombres de [[Lewi|Léwī]] llevarán su nombre mucho más tarde, en [[Yisraʾel|Yisřāʾél]]. Son de otra familia.
 
 ## Ver también
 

@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīʿèzèř* / אֲבִיעֶזֶר). The name means “my father is a help”.
 
 ## Introduced through his mother
 
-ʾĂvīʿèzèř is the second child of [[ha-Molekhet|ha-Molèkhèth]], the sister of Gilʿād (*1 Chronicles* 7:18). The verse does not name his father.
+ʾĂvīʿèzèř is the second child of [[ha-Molekhet|ha-Molèkhèth]], the sister of [[Gilʿad-fils-de-Makhir|Gilʿād]] (*1 Chronicles* 7:18). The verse does not name his father.
 
-In the same tribe, Mənashshèh, a large family is called ʾĂvīʿèzèř. The book of *Numbers* traces it to a [[ʾAviʿezer-fils-de-Gilʿad|son of Gilʿād]] (*Numbers* 26:30). Son or nephew, it is perhaps the same family told in two ways. Gidʿōn will come from it: when he blows the horn, it is the people of ʾĂvīʿèzèř who come first (*Judges* 6:34).
+In the same tribe, [[Menashsheh|Mənashshèh]], a large family is called ʾĂvīʿèzèř. The book of *Numbers* traces it to a [[ʾAviʿezer-fils-de-Gilʿad|son of Gilʿād]] (*Numbers* 26:30). Son or nephew, it is perhaps the same family told in two ways. [[Gidʿon|Gidʿōn]] will come from it: when he blows the horn, it is the people of ʾĂvīʿèzèř who come first (*Judges* 6:34).
 
 ## See also
 

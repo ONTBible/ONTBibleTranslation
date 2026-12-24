@@ -8,27 +8,25 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). El nombre significa «Yāh ha ayudado». *Yāh* es una forma corta de **YHWH**.
 
 ## Entre un hallazgo y un desastre
 
-Su padre es [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], el gran **kohén** que encuentra el libro olvidado en el templo (*2 Reyes* 22:8). Su hijo es [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], **kohén** en el momento en que los ejércitos de Bāvèl queman ese templo (*2 Reyes* 25:18). Él está entre los dos (*1 Crónicas* 5:39-40 (6:13-14)).
+Su padre es [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], el gran **kohén** que encuentra el libro olvidado en el templo (*2 Reyes* 22:8). Su hijo es [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], **kohén** en el momento en que los ejércitos de [[Bavel|Bāvèl]] queman ese templo (*2 Reyes* 25:18). Él está entre los dos (*1 Crónicas* 5:39-40 (6:13-14)).
 
 ==El texto cuenta al padre, cuenta al hijo, y de ʿĂzařyāh solo dice el nombre.== Una treintena de años, más o menos, separan los dos acontecimientos.
 
 ## Un nombre en lugar de otro
 
-Dos registros dan los **kohănīm** de Yəřūshālayim. Se parecen casi palabra por palabra. Uno empieza por «*ʿĂzařyāh, hijo de Ḥilqiyyāh*» (*1 Crónicas* 9:11). El otro escribe «*Səřāyāh, hijo de Ḥilqiyyāh*» (*Nehemías* 11:11). ¿Es el padre en uno y el hijo en el otro? ¿O un nombre mal copiado? No se sabe.
+Dos registros dan los **kohănīm** de [[Yerushalayim|Yəřūshālayim]]. Se parecen casi palabra por palabra. Uno empieza por «*ʿĂzařyāh, hijo de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*» (*1 Crónicas* 9:11). El otro escribe «*Səřāyāh, hijo de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*» (*Nehemías* 11:11). ¿Es el padre en uno y el hijo en el otro? ¿O un nombre mal copiado? No se sabe.
 
-Por último, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] desciende de esta familia: «*hijo de Səřāyāh, hijo de ʿĂzařyāh, hijo de Ḥilqiyyāh*» (*Esdras* 7:1).
+Por último, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] desciende de esta familia: «*hijo de [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], hijo de ʿĂzařyāh, hijo de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*» (*Esdras* 7:1).
 
 ## Ver también
 
 Su casa: [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], su padre.
-
-Su hermano: [[Gemaryah|Gəmařyāh]].
 
 Su hijo: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]].
 

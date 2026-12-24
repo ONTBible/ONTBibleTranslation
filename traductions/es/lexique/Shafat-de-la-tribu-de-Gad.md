@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Shāfāt* / שָׁפָט). El nombre significa «él ha juzgado».
 
 ## En el país de Bāshān
 
-Shāfāt es el último de los cuatro hombres puestos a la cabeza de Gād. A su nombre le siguen dos palabras: «*en Bāshān*» (*1 Crónicas* 5:12). Estas palabras dicen dónde vivía Shāfāt, o bien los cuatro jefes juntos. El hebreo permite las dos cosas.
+Shāfāt es el último de los cuatro hombres puestos a la cabeza de [[Gad-fils-de-Yaʿaqov|Gād]]. A su nombre le siguen dos palabras: «*en [[Bashan|Bāshān]]*» (*1 Crónicas* 5:12). Estas palabras dicen dónde vivía Shāfāt, o bien los cuatro jefes juntos. El hebreo permite las dos cosas.
 
-La tribu ocupaba ese país hasta Salkhāh, una ciudad al borde del desierto (*1 Crónicas* 5:11). Otro [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] es mucho más conocido: es el padre del **nāvīʾ** ʾĔlīshāʿ.
+La tribu ocupaba ese país hasta [[Salkhah|Salkhāh]], una ciudad al borde del desierto (*1 Crónicas* 5:11). Otro [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] es mucho más conocido: es el padre del **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]].
 
 ## El mismo nombre
 

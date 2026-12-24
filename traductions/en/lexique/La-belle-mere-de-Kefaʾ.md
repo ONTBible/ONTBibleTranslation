@@ -2,7 +2,7 @@
 
 ## In bed with a fever
 
-At Kəfař-Naḥūm, on the shore of the lake, [[Kefaʾ|Kéfāʾ]] and his brother [[Andreas]] have a house. Kéfāʾ's mother-in-law is lying in bed there. She has a fever, “*a great fever*”, says *Luke* 4:38. Her name is not given, nor is that of [[La-femme-de-Kefaʾ|her daughter]].
+At [[Kefar-Naḥum|Kəfař-Naḥūm]], on the shore of the lake, [[Kefaʾ|Kéfāʾ]] and his brother [[Andreas]] have a house. [[Kefaʾ|Kéfāʾ]]'s mother-in-law is lying in bed there. She has a fever, “*a great fever*”, says *Luke* 4:38. Her name is not given, nor is that of [[La-femme-de-Kefaʾ|her daughter]].
 
 It is a day of Shabbāth, the day when people stop working (*Mark* 1:21). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comes out of the synagogue and goes into the house. He is told at once about the sick woman (*Mark* 1:29-30).
 
@@ -12,7 +12,7 @@ The three stories do not show the same gesture. In *Matthew* 8:15, he touches he
 
 ## On her feet, she serves
 
-She does not stay in bed to get her strength back. “*As soon as she was up, she served them*” (*Luke* 4:39). There are many people to feed: the family, Yéshūaʿ, and two other disciples who came with him, Yaʿăqov and Yōḥānān (*Mark* 1:29).
+She does not stay in bed to get her strength back. “*As soon as she was up, she served them*” (*Luke* 4:39). There are many people to feed: the family, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and two other disciples who came with him, [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Mark* 1:29).
 
 No word of hers is reported. She does not come back in the stories.
 

@@ -7,21 +7,21 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Mōtsāʾ* / מוֹצָא). Es una palabra del hebreo: la salida, el lugar de donde se sale, o de donde brota el agua.
 
 ## Un descendiente del primer rey
 
-Mōtsāʾ pertenece a la familia de Shāʾūl, de la tribu de Binyāmin. Desde [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]], la lista da un padre y un hijo cada vez: ʾĀḥāz, [[Yehoʿaddah|Yəhōʿaddāh]], y luego [[Zimri-fils-de-Yehoʿaddah|Zimřī]], que «*engendró a Mōtsāʾ*» (*1 Crónicas* 8:36). Mōtsāʾ engendra a su vez a [[Binʿaʾ|Binʿāʾ]] (*1 Crónicas* 8:37).
+Mōtsāʾ pertenece a la familia de [[Shaʾul-fils-de-Qish|Shāʾūl]], de la tribu de [[Binyamin|Binyāmin]]. Desde [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]], la lista da un padre y un hijo cada vez: [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]], [[Yehoʿaddah|Yəhōʿaddāh]], y luego [[Zimri-fils-de-Yehoʿaddah|Zimřī]], que «*engendró a Mōtsāʾ*» (*1 Crónicas* 8:36). Mōtsāʾ engendra a su vez a [[Binʿaʾ|Binʿāʾ]] (*1 Crónicas* 8:37).
 
 Es todo lo que se sabe de su vida. La misma serie está escrita dos veces, con un capítulo de distancia (*1 Crónicas* 9:42-43).
 
 ## ¿Por qué conservar estos nombres?
 
-La realeza había pasado a Dāwid. Los descendientes de Shāʾūl ya no tenían trono, pero seguían teniendo una tierra y una tribu. Saber de quién se era hijo servía para decir dónde se tenía la propia parte.
+La realeza había pasado a [[Dawid|Dāwid]]. Los descendientes de [[Shaʾul-fils-de-Qish|Shāʾūl]] ya no tenían trono, pero seguían teniendo una tierra y una tribu. Saber de quién se era hijo servía para decir dónde se tenía la propia parte.
 
-Solo otro hombre se llama Mōtsāʾ. Es [[Motsaʾ-fils-de-Kalev|hijo de Kālév]], en la tribu de Yəhūdāh (*1 Crónicas* 2:46).
+Solo otro hombre se llama [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]]. Es [[Motsaʾ-fils-de-Kalev|hijo de Kālév]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:46).
 
 ## Ver también
 

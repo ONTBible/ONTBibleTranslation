@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. Yāhū es una forma corta de **YHWH**.
 
 ## Al lado de Ḥilqiyyāhū
 
-[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] es el **kohén** que acaba de encontrar el libro de la *tōřāh* en el Templo. Zəkhařyāhū dirige la casa con él y con [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]. Para la gran fiesta de *pèsaḥ*, los tres hombres ofrecen animales a los **kohănīm** (*2 Crónicas* 35:8). ==No se había hecho un *pèsaḥ* así desde el tiempo de Shəmūʾél==, dice el libro (*2 Crónicas* 35:18).
+[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] es el **kohén** que acaba de encontrar el libro de la *tōřāh* en el Templo. Zəkhařyāhū dirige la casa con él y con [[Yeḥiʾel-chef-du-Temple-sous-Yoʾshiyyahu|Yəḥīʾél]]. Para la gran fiesta de *pèsaḥ*, los tres hombres ofrecen animales a los **kohănīm** (*2 Crónicas* 35:8). ==No se había hecho un *pèsaḥ* así desde el tiempo de [[Shemuʾel|Shəmūʾél]]==, dice el libro (*2 Crónicas* 35:18).
 
 ## El mismo nombre
 

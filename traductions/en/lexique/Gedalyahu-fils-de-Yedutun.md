@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Gədalyāhū* / גְּדַלְיָהוּ) means “Yāhū is great”. *Yāhū* is a short form of **YHWH**.
 
 ## The second division
 
-His father [[Yedutun|Yədūthūn]] plays the lyre to thank and to praise **YHWH**. Six sons play under his direction, and Gədalyāhū is named first (*1 Chronicles* 25:3). When lots are drawn for the order of the singers, he comes out second, just after [[Yosef-fils-d-ʾAsaf|Yōséf]], of the family of ʾĀsāf. The text adds: “*he, his brothers and his sons, twelve*” (*1 Chronicles* 25:9). It is the first time that this number appears. It will be the same for all the groups that follow.
+His father [[Yedutun|Yədūthūn]] plays the lyre to thank and to praise **YHWH**. Six sons play under his direction, and Gədalyāhū is named first (*1 Chronicles* 25:3). When lots are drawn for the order of the singers, he comes out second, just after [[Yosef-fils-d-ʾAsaf|Yōséf]], of the family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. The text adds: “*he, his brothers and his sons, twelve*” (*1 Chronicles* 25:9). It is the first time that this number appears. It will be the same for all the groups that follow.
 
 ## See also
 

@@ -9,7 +9,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) quizá significa «Yāhū desata». *Yāhū* es una forma corta de **YHWH**.
 

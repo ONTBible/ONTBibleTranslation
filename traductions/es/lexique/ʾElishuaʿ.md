@@ -10,15 +10,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshūaʿ* / אֱלִישׁוּעַ). El nombre significa «**ʾÉl** es salvación», o «**ʾÉl** es riqueza».
 
 ## Tres listas, dos nombres
 
-ʾĔlīshūaʿ es un hijo de [[Dawid|Dāwid]], nacido en Yəřūshālayim. Dos listas lo colocan justo después de [[Yivḥar|Yivḥāř]] (*2 Samuel* 5:15 ; *1 Crónicas* 14:5).
+ʾĔlīshūaʿ es un hijo de [[Dawid|Dāwid]], nacido en [[Yerushalayim|Yəřūshālayim]]. Dos listas lo colocan justo después de [[Yivḥar|Yivḥāř]] (*2 Samuel* 5:15 ; *1 Crónicas* 14:5).
 
-La tercera, en el mismo lugar, escribe ʾĔlīshāmāʿ (*1 Crónicas* 3:6). Ahora bien, otro hijo de Dāwid se llama ya así, más adelante en la misma lista. Un copista quizá confundió los dos nombres, que empiezan igual. No se sabe nada más.
+La tercera, en el mismo lugar, escribe ʾĔlīshāmāʿ (*1 Crónicas* 3:6). Ahora bien, otro hijo de [[Dawid|Dāwid]] se llama ya así, más adelante en la misma lista. Un copista quizá confundió los dos nombres, que empiezan igual. No se sabe nada más.
 
 ## Ver también
 

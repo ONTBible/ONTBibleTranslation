@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāhū* / חֲנַנְיָהוּ) means “**YHWH** has shown his favor”.
 
 ## Above the scribe and the officer
 
-The army of [[ʿUzziyyahu|ʿUzziyyāhū]], **mèlèkh** of Yəhūdāh, is well organized. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél]] counts the men, [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] is their officer. Both work under the direction of Ḥănanyāhū, “*one of the **sāřīm** of the **mèlèkh***”, one of his high commanders (*2 Chronicles* 26:11).
+The army of [[ʿUzziyyahu|ʿUzziyyāhū]], **mèlèkh** of [[Yehudah|Yəhūdāh]], is well organized. [[Yeʿiʾel-scribe-de-ʿUzziyyahu|Yəʿīʾél]] counts the men, [[Maʿaseyahu-officier-de-ʿUzziyyahu|Maʿăséyāhū]] is their officer. Both work under the direction of Ḥănanyāhū, “*one of the **sāřīm** of the **mèlèkh***”, one of his high commanders (*2 Chronicles* 26:11).
 
 The army numbers 307,500 men. The **mèlèkh** supplies them with shields, spears, helmets, coats of armor, bows and stones for slings (*2 Chronicles* 26:13-14).
 

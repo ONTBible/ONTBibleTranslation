@@ -9,31 +9,31 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה) — *ʾāḥ* (אָח), ==el hermano==, y *Yāh*, la forma breve de **YHWH**: ==hermano de Yāh==, o ==mi hermano es Yāh==. Las dos lecturas se sostienen: el hebreo pone las dos palabras una junto a otra, sin decir cuál es el sujeto. El texto escribe también la forma larga, *ʾĂḥiyyāhū*.
 
-Varios hombres llevan este nombre. Un **kohén** de la casa de ʿÉlī, en [[Shiloh]], en tiempos del rey Shāʾūl (*1 Samuel* 14:3); un escriba de [[Shelomoh|Shəlomoh]] (*1 Reyes* 4:3); el padre del rey Baʿshāʾ (15:27). El más conocido es ==el **nāvīʾ** de Shiloh==, *ʾĂḥiyyāh ha-Shīlonī*.
+Varios hombres llevan este nombre. Un **kohén** de la casa de [[ʿEli-kohen-à-Shiloh|ʿÉlī]], en [[Shiloh]], en tiempos del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:3); un escriba de [[Shelomoh|Shəlomoh]] (*1 Reyes* 4:3); el padre del rey [[Baʿshaʾ|Baʿshāʾ]] (15:27). El más conocido es ==el **nāvīʾ** de [[Shiloh]]==, *ʾĂḥiyyāh ha-[[Shiloh|Shīlonī]]*.
 
 ## Lo que el texto hace con él
 
-Viene de Shiloh, ==la ciudad donde estaba el santuario== antes de [[Yerushalayim|Yəřūshālayim]], aquella donde el niño [[Shemuʾel|Shəmūʾél]] había oído su nombre en la noche (*1 Samuel* 3).
+Viene de [[Shiloh]], ==la ciudad donde estaba el santuario== antes de [[Yerushalayim|Yəřūshālayim]], aquella donde el niño [[Shemuʾel|Shəmūʾél]] había oído su nombre en la noche (*1 Samuel* 3).
 
 Espera a [[Yarovʿam|Yāřovʿām]] en un camino, fuera de la ciudad. Están ==solos en un campo== (*1 Reyes* 11:29). Hay un manto nuevo, y el versículo solo dice que «*él*» iba cubierto con él: ==el hebreo no dice cuál de los dos==. La Septuaginta eligió: el manto es el de ʾĂḥiyyāh. El **nāvīʾ** lo agarra y lo desgarra ==en doce pedazos==: «*toma diez*» (11:30-31).
 
-El gesto tiene un precedente. Cuando Shəmūʾél se apartaba del rey Shāʾūl, un borde de manto se había desgarrado entre ellos; Shəmūʾél había dicho: **YHWH** ==ha desgarrado la realeza de Yisřāʾél== de encima de ti (*1 Samuel* 15:27-28). Un manto que se desgarra, una realeza que se parte: ==los dos relatos emplean el mismo verbo==, *qāřaʿ*, y el segundo hace pensar en el primero.
+El gesto tiene un precedente. Cuando [[Shemuʾel|Shəmūʾél]] se apartaba del rey [[Shaʾul-fils-de-Qish|Shāʾūl]], un borde de manto se había desgarrado entre ellos; [[Shemuʾel|Shəmūʾél]] había dicho: **YHWH** ==ha desgarrado la realeza de [[Yisraʾel|Yisřāʾél]]== de encima de ti (*1 Samuel* 15:27-28). Un manto que se desgarra, una realeza que se parte: ==los dos relatos emplean el mismo verbo==, *qāřaʿ*, y el segundo hace pensar en el primero.
 
-La promesa es condicional. Si Yāřovʿām camina por las sendas de **YHWH** como [[Dāwid]], ==una casa segura== le será construida (*1 Reyes* 11:38). No caminará.
+La promesa es condicional. Si [[Yarovʿam|Yāřovʿām]] camina por las sendas de **YHWH** como [[Dāwid]], ==una casa segura== le será construida (*1 Reyes* 11:38). No caminará.
 
-Años más tarde, el hijo del rey cae enfermo. Yāřovʿām envía a su mujer a casa del hombre que lo hizo rey — ==disfrazada==, para que no la reconozcan. Pero ʾĂḥiyyāh ya no ve: sus ojos se han quedado fijos por la vejez (14:4). Sin embargo, **YHWH** le ha avisado (14:5).
+Años más tarde, el hijo del rey cae enfermo. [[Yarovʿam|Yāřovʿām]] envía a su mujer a casa del hombre que lo hizo rey — ==disfrazada==, para que no la reconozcan. Pero ʾĂḥiyyāh ya no ve: sus ojos se han quedado fijos por la vejez (14:4). Sin embargo, **YHWH** le ha avisado (14:5).
 
-Él oye sus pasos en el umbral, y habla primero: «*Entra, mujer de Yāřovʿām. ¿Por qué te haces la extraña?*» (14:6) El verbo es **nākhař**, en la forma que se vuelve sobre uno mismo: la que quería no ser reconocida ==se coloca ella misma afuera==. Y es un ciego quien la reconoce.
+Él oye sus pasos en el umbral, y habla primero: «*Entra, mujer de [[Yarovʿam|Yāřovʿām]]. ¿Por qué te haces la extraña?*» (14:6) El verbo es **nākhař**, en la forma que se vuelve sobre uno mismo: la que quería no ser reconocida ==se coloca ella misma afuera==. Y es un ciego quien la reconoce.
 
 La palabra es dura, y él lo dice: «*soy enviado a ti con una palabra dura*». Cuando los pies de ella entren en la ciudad, el niño morirá. ==Solo él será llorado== en esa casa, porque en él se ha encontrado ==un **dāvāř** **tōv**== hacia **YHWH** (14:12-13).
 
-La casa de Yāřovʿām es abatida por Baʿshāʾ, «*según la palabra que **YHWH** había dicho por su servidor ʾĂḥiyyāh de Shiloh*» (15:29). El texto señala, dos versículos antes, que Baʿshāʾ es ==hijo de un ʾĂḥiyyāh==; no comenta el encuentro de los nombres.
+La casa de [[Yarovʿam|Yāřovʿām]] es abatida por [[Baʿshaʾ|Baʿshāʾ]], «*según la palabra que **YHWH** había dicho por su servidor ʾĂḥiyyāh de [[Shiloh]]*» (15:29). El texto señala, dos versículos antes, que [[Baʿshaʾ|Baʿshāʾ]] es ==hijo de un ʾĂḥiyyāh==; no comenta el encuentro de los nombres.
 
-Por último, los *Divřé ha-Yāmīm* citan, entre los escritos donde se leen los actos de Shəlomoh, ==la palabra de ʾĂḥiyyāh de Shiloh== (*2 Crónicas* 9:29).
+Por último, los *Divřé ha-Yāmīm* citan, entre los escritos donde se leen los actos de [[Shelomoh|Shəlomoh]], ==la palabra de ʾĂḥiyyāh de [[Shiloh]]== (*2 Crónicas* 9:29).
 
 ## Ver también
 

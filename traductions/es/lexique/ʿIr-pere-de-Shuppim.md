@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿĪř* / עִיר). La misma palabra significa «ciudad».
 
 ## Un padre difícil de situar
 
-ʿĪř tiene dos hijos, [[Shuppim-fils-de-ʿIr|Shuppim]] y [[Ḥuppim-fils-de-ʿIr|Ḥuppim]] (*1 Crónicas* 7:12). La línea llega justo después de las familias de Binyāmin, sin decir cómo se une a ellas.
+ʿĪř tiene dos hijos, [[Shuppim-fils-de-ʿIr|Shuppim]] y [[Ḥuppim-fils-de-ʿIr|Ḥuppim]] (*1 Crónicas* 7:12). La línea llega justo después de las familias de [[Binyamin|Binyāmin]], sin decir cómo se une a ellas.
 
-Un poco más arriba, un hijo de Bèlaʿ se llama ʿĪřī (*1 Crónicas* 7:7). Quizá sea el mismo hombre, con un nombre acortado. Sería entonces un nieto de Binyāmin. El versículo es demasiado breve para afirmarlo.
+Un poco más arriba, un hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] se llama [[ʿIri|ʿĪřī]] (*1 Crónicas* 7:7). Quizá sea el mismo hombre, con un nombre acortado. Sería entonces un nieto de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. El versículo es demasiado breve para afirmarlo.
 
 ## Ver también
 

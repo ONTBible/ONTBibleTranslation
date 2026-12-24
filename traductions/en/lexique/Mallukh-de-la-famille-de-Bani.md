@@ -8,13 +8,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mallūkh* / מַלּוּךְ) comes from *mālakh*, the verb “to reign” in Hebrew.
 
 ## The second of Bānī
 
-Mallūkh comes after [[Meshullam-de-la-famille-de-Bani|Məshullām]] in the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Ezra* 10:29). Three verses later, another [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh]] is mentioned in the family of Ḥāřim (*Ezra* 10:32). Both of them had, says the Hebrew, “*made*” foreign women “*live*” in their homes. This is the verb the book uses for these marriages (*Ezra* 10:10). It lets us see the woman who comes into the house and stays there.
+Mallūkh comes after [[Meshullam-de-la-famille-de-Bani|Məshullām]] in the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Ezra* 10:29). Three verses later, another [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh]] is mentioned in the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Ezra* 10:32). Both of them had, says the Hebrew, “*made*” foreign women “*live*” in their homes. This is the verb the book uses for these marriages (*Ezra* 10:10). It lets us see the woman who comes into the house and stays there.
 
 ## The same name
 

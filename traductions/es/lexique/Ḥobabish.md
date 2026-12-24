@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Ḥobabish* / חובבש) — un nombre que no es hebreo. Para comprender de dónde viene, hay que ir muy lejos hacia el oriente.
 
 ## Un gigante venido de otra historia
 
-En la epopeya de [[Gilgamesh]], el gran relato de Mesopotamia, un ser terrible guarda el bosque de los Cedros. Se llama ==Humbaba==. Gilgamesh y su amigo parten a combatirlo, y lo matan.
+En la epopeya de [[Gilgamesh]], el gran relato de Mesopotamia, un ser terrible guarda el bosque de los Cedros. Se llama ==Humbaba==. [[Gilgamesh]] y su amigo parten a combatirlo, y lo matan.
 
-Siglos después, en Qumrán, cerca del mar de la Sal, se lee un libro arameo sobre los gigantes de antes de las aguas. Y en ese libro, al lado de Gilgamesh, hay un ==Ḥobabish==. Algunos estudiosos piensan que ==es el mismo==.
+Siglos después, en Qumrán, cerca del mar de la Sal, se lee un libro arameo sobre los gigantes de antes de las aguas. Y en ese libro, al lado de [[Gilgamesh]], hay un ==Ḥobabish==. Algunos estudiosos piensan que ==es el mismo==.
 
 El nombre se movió por el camino. Un fragmento lo escribe con una *sh* al final, otro con una *s*. Más tarde todavía, entre los discípulos de Mani, se convierte en *Hōbābīsh*.
 

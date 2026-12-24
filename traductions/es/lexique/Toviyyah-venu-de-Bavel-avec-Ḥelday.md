@@ -8,15 +8,15 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Tōviyyāh* / טוֹבִיָּה). El nombre significa «Yāh es mi bien». Se oye en él la palabra **tōv**, bueno. *Yāh* es una forma corta de **YHWH**.
 
 ## Oro para una corona
 
-Tōviyyāh es uno de los tres hombres de quienes Zəkhařyāh debe recibir plata y oro, en casa de [[Yoʾshiyyah|Yoʾshiyyāh]] (*Zacarías* 6:10). Llegan de Bāvèl. El templo está todavía en obras.
+Tōviyyāh es uno de los tres hombres de quienes [[Zekharyah-le-naviʾ|Zəkhařyāh]] debe recibir plata y oro, en casa de [[Yoʾshiyyah|Yoʾshiyyāh]] (*Zacarías* 6:10). Llegan de [[Bavel|Bāvèl]]. El templo está todavía en obras.
 
-Cuando se ponen las coronas sobre la cabeza de Yəhōshuaʿ, unas palabras las acompañan: un hombre llamado «Germen» va a construir el templo de **YHWH** (*Zacarías* 6:12). Las coronas se quedarán allí después, y Tōviyyāh es uno de aquellos cuyo nombre guardarán (*Zacarías* 6:14).
+Cuando se ponen las coronas sobre la cabeza de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], unas palabras las acompañan: un hombre llamado «Germen» va a construir el templo de **YHWH** (*Zacarías* 6:12). Las coronas se quedarán allí después, y Tōviyyāh es uno de aquellos cuyo nombre guardarán (*Zacarías* 6:14).
 
 ## El mismo nombre
 

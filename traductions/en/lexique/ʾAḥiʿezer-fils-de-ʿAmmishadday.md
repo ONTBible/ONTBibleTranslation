@@ -9,21 +9,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīʿèzèř* / אֲחִיעֶזֶר). The name means “my brother is help”.
 
 ## A large tribe in the north
 
-ʾĂḥīʿèzèř is the leader of the tribe of Dān (*Numbers* 1:12). It counts 62,700 men; only the tribe of Yəhūdāh has more. It plants its banner to the north of the tent of **YHWH**, with the tribes of ʾĀshéř and Naftālī (*Numbers* 2:25).
+ʾĂḥīʿèzèř is the leader of the tribe of [[Dan|Dān]] (*Numbers* 1:12). It counts 62,700 men; only the tribe of [[Yehudah|Yəhūdāh]] has more. It plants its banner to the north of the tent of **YHWH**, with the tribes of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] and [[Naftali|Naftālī]] (*Numbers* 2:25).
 
 On the tenth day of the offerings, he comes forward in his turn with his silver dishes and his animals (*Numbers* 7:66).
 
 ## The one who closes the march
 
-When the people leave the Sīnay, Dān sets out last. The Hebrew says that its banner “*gathers up all the camps*” (*Numbers* 10:25). ==The nine tribes that set out before them count more than four hundred thousand men.== No one comes after the three tribes of the north.
+When the people leave the [[Sinai|Sīnay]], [[Dan|Dān]] sets out last. The Hebrew says that its banner “*gathers up all the camps*” (*Numbers* 10:25). ==The nine tribes that set out before them count more than four hundred thousand men.== No one comes after the three tribes of the north.
 
-ʾĂḥīʿèzèř is at its head. It is the last time the Bible speaks of him. Another [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], an archer, will join Dāwid much later.
+ʾĂḥīʿèzèř is at its head. It is the last time the Bible speaks of him. Another [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], an archer, will join [[Dawid|Dāwid]] much later.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *yuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yədāyāh* / יְדָיָה). The name may mean “Yāh is praised”. Yāh is a short form of **YHWH**.
 
 ## The wall in front of his door
 
-Yədāyāh repairs the wall “*in front of his house*” (*Nehemiah* 3:10). He is the first on the work site of whom this is said. Others will do the same farther on, on the east side (*Nehemiah* 3:23 and 3:28-30). The man who builds in front of his own home protects his family first: if the enemy comes through there, he enters his house. Yədāyāh works between Řəfāyāh, a leader of the city, and [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
+Yədāyāh repairs the wall “*in front of his house*” (*Nehemiah* 3:10). He is the first on the work site of whom this is said. Others will do the same farther on, on the east side (*Nehemiah* 3:23 and 3:28-30). The man who builds in front of his own home protects his family first: if the enemy comes through there, he enters his house. Yədāyāh works between [[Refayah-fils-de-Ḥur|Řəfāyāh]], a leader of the city, and [[Ḥattush-fils-de-Ḥashavneyah|Ḥattūsh]].
 
 ## See also
 

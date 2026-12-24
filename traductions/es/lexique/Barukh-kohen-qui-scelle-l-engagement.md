@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Bāřūkh* / בָּרוּךְ) significa «bendito».
 
@@ -16,7 +16,7 @@
 
 Bāřūkh es el decimoquinto de los **kohănīm** que sellan el compromiso del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 10:7 (10:6)). Su vecino [[Ginneton|Ginnəthōn]] es conocido por otras listas de **kohănīm**. Él no lo es.
 
-Un [[Barukh-fils-de-Zabbay|Bāřūkh]], hijo de Zabbay, reparó la muralla con ardor, hasta la puerta de la casa del gran **kohén** (*Nehemías* 3:20). Podría ser él. Nada lo demuestra. El Bāřūkh que escribía al dictado de Yiřməyāhū, en cambio, vivía mucho antes.
+Un [[Barukh-fils-de-Zabbay|Bāřūkh]], hijo de [[Zabbay-pere-de-Barukh|Zabbay]], reparó la muralla con ardor, hasta la puerta de la casa del gran **kohén** (*Nehemías* 3:20). Podría ser él. Nada lo demuestra. El [[Barukh|Bāřūkh]] que escribía al dictado de [[Yirmeyahu|Yiřməyāhū]], en cambio, vivía mucho antes.
 
 ## El mismo nombre
 

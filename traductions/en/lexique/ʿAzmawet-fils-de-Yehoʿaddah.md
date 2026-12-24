@@ -8,15 +8,15 @@
 - *w*: as in “week”, with rounded lips.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿAzmāwèth* / עַזְמָוֶת). We do not know for certain what this name means. We recognize in it *māwèth*, “death”, and perhaps *ʿaz*, “strong”.
 
 ## A name from the region
 
-ʿAzmāwèth is the second of the three sons of [[Yehoʿaddah|Yəhōʿaddāh]], a descendant of king Shāʾūl (*1 Chronicles* 8:36 and 9:42).
+ʿAzmāwèth is the second of the three sons of [[Yehoʿaddah|Yəhōʿaddāh]], a descendant of king [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:36 and 9:42).
 
-A village near Yəřūshālayim has the same name as he does. After the return from Bāvèl, forty-two men come from it (*Ezra* 2:24), and singers of the sanctuary live there (*Nehemiah* 12:29). [[ʿAzmawet-de-Baḥurim|One of Dāwid's fighting men]] also had this name (*2 Samuel* 23:31).
+A village near [[Yerushalayim|Yəřūshālayim]] has the same name as he does. After the return from [[Bavel|Bāvèl]], forty-two men come from it (*Ezra* 2:24), and singers of the sanctuary live there (*Nehemiah* 12:29). [[ʿAzmawet-de-Baḥurim|One of Dāwid's fighting men]] also had this name (*2 Samuel* 23:31).
 
 ## See also
 

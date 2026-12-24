@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmařyāh* / שְׁמַרְיָה) means “**YHWH** has kept”, he has protected.
 
 ## Twice in the inquiry
 
-The name appears a first time at the end of the line of Ḥāřim; it is [[Shemaryah-de-la-famille-de-Ḥarim|another Shəmařyāh]] (*Ezra* 10:32). This one is of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], the one most affected by the inquiry. He is twenty-fourth in it, and only three names are left after him (*Ezra* 10:41). His wife was from another people. The Bible says nothing more about him.
+The name appears a first time at the end of the line of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]; it is [[Shemaryah-de-la-famille-de-Ḥarim|another Shəmařyāh]] (*Ezra* 10:32). This one is of the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], the one most affected by the inquiry. He is twenty-fourth in it, and only three names are left after him (*Ezra* 10:41). His wife was from another people. The Bible says nothing more about him.
 
 ## The same name
 

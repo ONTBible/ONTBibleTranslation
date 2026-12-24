@@ -8,15 +8,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). The name means “Yāh has made”. *Yāh* is a short form of **YHWH**.
 
 ## A wide open land
 
-ʿĂsāyāh is the leader of a family in the tribe of Shimʿōn (*1 Chronicles* 4:36). With twelve others, he leads his people out of their lands, which have become too narrow.
+ʿĂsāyāh is the leader of a family in the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Chronicles* 4:36). With twelve others, he leads his people out of their lands, which have become too narrow.
 
-They find “*a rich and **tōv** pasture*”, grass that is thick and good. The land is wide, calm, quiet (*1 Chronicles* 4:40). But people already live there. In the time of the **mèlèkh** Ḥizqiyyāhū, the men of Shimʿōn tear down their tents and take their place (*1 Chronicles* 4:41).
+They find “*a rich and **tōv** pasture*”, grass that is thick and good. The land is wide, calm, quiet (*1 Chronicles* 4:40). But people already live there. In the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], the men of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] tear down their tents and take their place (*1 Chronicles* 4:41).
 
 ## The same name
 

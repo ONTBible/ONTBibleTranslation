@@ -9,13 +9,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yəřoḥām* / יְרֹחָם) means “may someone have pity on him”. It is a wish for the child who has just been born.
 
 ## The first father on the list
 
-Five officers join with the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] against ʿĂthalyāhū, who is reigning at Yəřūshālayim. Each one is named with his father. The list opens with “*ʿĂzařyāhū son of Yəřoḥām*” (*2 Chronicles* 23:1).
+Five officers join with the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] against [[ʿAtalyah|ʿĂthalyāhū]], who is reigning at [[Yerushalayim|Yəřūshālayim]]. Each one is named with his father. The list opens with “[[ʿAzaryahu-fils-de-Yeroḥam|ʿĂzařyāhū]] *son of Yəřoḥām*” (*2 Chronicles* 23:1).
 
 This father is useful to the story: a [[ʿAzaryahu-fils-de-ʿOved|second ʿĂzařyāhū]] is among the five. Without the name of Yəřoḥām, we would not know which one is meant.
 

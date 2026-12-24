@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Kənaʿănāh* / כְּנַעֲנָה). It is the feminine form of Kənaʿan, the name of the land. Here, a man bears it. We do not know why.
+(*Kənaʿănāh* / כְּנַעֲנָה). It is the feminine form of [[Kenaʿan|Kənaʿan]], the name of the land. Here, a man bears it. We do not know why.
 
 ## A name borne by two men
 
-Kənaʿănāh is the fourth of the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], in the tribe of Binyāmin (*1 Chronicles* 7:10).
+Kənaʿănāh is the fourth of the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:10).
 
-The [[Kenaʿanah-pere-de-Tsidqiyyahu|other Kənaʿănāh]] is known only through his son, Tsidqiyyāh. One day this son makes himself horns of iron, to announce to the **mèlèkh** of Yisřāʾél, the king, that he is going to win the war (*1 Kings* 22:11).
+The [[Kenaʿanah-pere-de-Tsidqiyyahu|other Kənaʿănāh]] is known only through his son, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]. One day this son makes himself horns of iron, to announce to the **mèlèkh** of [[Yisraʾel|Yisřāʾél]], the king, that he is going to win the war (*1 Kings* 22:11).
 
 ## See also
 

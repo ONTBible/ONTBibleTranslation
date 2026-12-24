@@ -6,7 +6,7 @@
 
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Nāfīsh* / נָפִישׁ). We do not know what this name means. It has the same consonants as **nèfèsh**, the breath of life of a being.
 
@@ -16,7 +16,7 @@ Nāfīsh is the next to last of the twelve sons of [[Yishmaʿeʾl|Yishmāʿéʾl
 
 ## When the tribes pray in battle
 
-The people of Nāfīsh live in tents, east of the Gilʿād, with camels and sheep by the thousands. Tribes of Yisřāʾél make war on them and on their allies (*1 Chronicles* 5:19).
+The people of Nāfīsh live in tents, east of the [[Gilʿad|Gilʿād]], with camels and sheep by the thousands. Tribes of [[Yisraʾel|Yisřāʾél]] make war on them and on their allies (*1 Chronicles* 5:19).
 
 In the middle of the battle, the attackers cry out to **ʾĔlohīm**, and he listens to them (*1 Chronicles* 5:20). Nāfīsh loses its animals and its land. The victors live there “*until the exile*” (*1 Chronicles* 5:22).
 

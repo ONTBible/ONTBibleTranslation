@@ -12,15 +12,17 @@
 
 A king is listening to a story. A rich man has taken a poor man's only ewe. The king flares up: that man deserves death!
 
-Nāthān answers: *ʾattāh hā-ʾīsh*.
+[[Natan-le-naviʾ|Nāthān]] answers: *ʾattāh hā-ʾīsh*.
 
 > “*You, you are that man.*”
 
-This is *2 Samuel* 12:7. In Hebrew, two words are enough. The first is *ʾattāh* (*ʾattāh* / אַתָּה), ==“you”, when one is speaking to a man==. And everything turns over.
+This is *2 Samuel* 12:7. In Hebrew, two words are enough. The first is *ʾattāh* (*ʾattāh* / אַתָּה), ==“you”, when you are speaking to a man==. And everything turns over.
 
-## A small word one could do without
+## A small word that could be left out
 
-In Hebrew, the verb already says who is being spoken to. *Tishmoř* means “you will keep”: the *t* at the beginning is “you”. Spanish does the same, with *hablas*, “you speak”.
+“Sit down.” Now say, “*You* sit down.” The order is the same. But the second time, someone in the room knows that he is being looked at.
+
+English can do this with orders, and with little else. Everywhere else, it needs its “you”, and to press on it, you raise your voice. Hebrew can leave the word out almost anywhere, because the verb already says who is being spoken to. *Tishmoř* means “you will keep”: the *t* at the beginning is “you”.
 
 So when *ʾattāh* is added to a verb, ==it is not for the grammar. It is to look at someone.==
 
@@ -28,7 +30,7 @@ So when *ʾattāh* is added to a verb, ==it is not for the grammar. It is to loo
 
 ## Opening a list
 
-Sometimes, the word is there for a simpler reason. Someone is to be told to go in with his family. The verb says only “you”, for one person. So “you” has to be said again, to hang the others on it.
+Sometimes the word is there for a simpler reason. Someone is told to go in with his family. The verb says only “you”, for one person. So “you” has to be said again, to hang the others on it.
 
 > “*You shall enter the ark, you, and your sons, and your **ʾishshāh**, and the **nəshé** of your sons with you.*”
 
@@ -39,17 +41,17 @@ This is *Genesis* 6:18. It is the same at the call (7:1) and at the going out (8
 Hebrew does not need the verb “to be” in the present. It sets two words side by side, and the sentence is made.
 
 - *ʿāfāř ʾattāh*, “you are dust”, to the **ʾādām** (*Genesis* 3:19).
-- *ʾāřūř ʾattāh*, “you are struck”, to the *nāḥāsh* (3:14); then to [[Qayin]] (4:11).
+- *ʾāřūř ʾattāh*, “you are cursed”, to the *nāḥāsh* (3:14); then to [[Qayin]] (4:11).
 - *bənī ʾattāh*, “you are my son” (*Psalms* 2:7).
 - *lī ʾāttāh*, “you are mine” (*Isaiah* 43:1).
 
 ==The hardest words and the gentlest fit in the same mold.==
 
-## What a servant said
+## What a slave woman said
 
 [[Hāgāř]] has run away. She is pregnant, alone, near a spring, on the desert road. Someone has found her and called her by her name.
 
-Then she gives a name, to him.
+Then she gives him a name.
 
 > “*ʾattāh **ʾÉl Řŏʾī***”: “*you are the **ʾÉl** who sees me*”.
 
@@ -57,17 +59,17 @@ This is *Genesis* 16:13. She does not speak *about* him. ==She says “you” to
 
 ## When “he” becomes “you”
 
-Listen to a psalm that many know by heart. At the beginning, the shepherd is far away, he is spoken about: *he* makes me lie down in the grass, *he* leads me near the waters, *he* brings back my **nèfèsh**. Then the path goes down into the dark valley.
+You may know the psalm of the shepherd by heart, or have heard it at a funeral. Listen to it once more for this one small word. At the beginning, the shepherd is spoken about: *he* makes me lie down in the grass, *he* leads me near the waters, *he* brings back my **nèfèsh**. Then the path goes down into the dark valley.
 
 > “*I fear no **řaʿ**, for you, you are with me.*”
 
-This is *Psalms* 23:4, *kī ʾattāh ʿimmādī*. ==In the dark, one no longer says “he”.==
+This is *Psalms* 23:4, *kī ʾattāh ʿimmādī*. ==In the dark, nobody says “he” any more.==
 
 ## To a woman, to several people
 
-To a woman, one says *ʾatt* (אַתְּ). So [[ʾAvřām]] to [[Sarai|Sāřay]]: “*you are an **ʾishshāh** beautiful to see*” (*Genesis* 12:11). To several people, one says *ʾattèm* (אַתֶּם). English says “you” to everyone; Hebrew makes the difference.
+English says “you” to everyone. Hebrew makes the difference. To a woman, it says *ʾatt* (אַתְּ). So [[ʾAvřām]] says to [[Sarai|Sāřay]]: “*you are an **ʾishshāh** beautiful to see*” (*Genesis* 12:11). To several people, it says *ʾattèm* (אַתֶּם). When you read “you” in an English Bible, you cannot tell which one it was.
 
-We also meet *ʾāttāh*, with a long *a*. It is the same word, when the voice pauses on it.
+You will also meet *ʾāttāh*, with a long *a*. It is the same word, when the voice pauses on it.
 
 ## See also
 

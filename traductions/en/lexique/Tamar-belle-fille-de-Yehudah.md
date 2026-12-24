@@ -6,33 +6,33 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tāmāř* / תָּמָר). The name means “palm tree”, the tree that bears dates.
 
 ## Twice a widow
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] gives Tāmāř to his eldest son, [[ʿEr-fils-de-Yehudah|ʿÉř]]. He dies. The second, ʾŌnān, must give her a child in his brother's name. He arranges not to do it, and dies too.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] gives Tāmāř to his eldest son, [[ʿEr-fils-de-Yehudah|ʿÉř]]. He dies. The second, [[ʾOnan|ʾŌnān]], must give her a child in his brother's name. He arranges not to do it, and dies too.
 
-Yəhūdāh sends her back to her father's house. Let her wait until the third, [[Shelah|Shélāh]], is grown (*Genesis* 38:11). Tāmāř waits. Shélāh grows up, and no one comes to get her.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] sends her back to her father's house. Let her wait until the third, [[Shelah|Shélāh]], is grown (*Genesis* 38:11). Tāmāř waits. [[Shelah|Shélāh]] grows up, and no one comes to get her.
 
 ## The veil, the seal and the staff
 
-One day, she is told that her father-in-law is going up to Timnāh for the shearing. She takes off her widow's clothes, covers herself with a veil and sits down by the side of the road. Yəhūdāh does not recognize her. He takes her for a prostitute and promises her a young goat. As a guarantee, she asks for his seal, his cord and his staff (*Genesis* 38:18).
+One day, she is told that her father-in-law is going up to [[Timnah|Timnāh]] for the shearing. She takes off her widow's clothes, covers herself with a veil and sits down by the side of the road. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] does not recognize her. He takes her for a prostitute and promises her a young goat. As a guarantee, she asks for his seal, his cord and his staff (*Genesis* 38:18).
 
 Then she goes home and puts her widow's clothes back on. She is pregnant.
 
 ## “Whose are they?”
 
-Three months later, Yəhūdāh is told. He gives the order: “*Bring her out, and let her be burned!*” (*Genesis* 38:24).
+Three months later, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] is told. He gives the order: “*Bring her out, and let her be burned!*” (*Genesis* 38:24).
 
-She is led away. She does not accuse him in front of the others. She has the three objects brought to him: “*Recognize, then: whose are this seal, these cords and this staff?*” (*Genesis* 38:25). ==Yəhūdāh recognizes them and says: “*She is in the right more than I am*”== (*Genesis* 38:26).
+She is led away. She does not accuse him in front of the others. She has the three objects brought to him: “*Recognize, then: whose are this seal, these cords and this staff?*” (*Genesis* 38:25). ==[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] recognizes them and says: “*She is in the right more than I am*”== (*Genesis* 38:26).
 
-She gives birth to twins, [[Perets-fils-de-Yehudah|Pèřèts]] and Zèřaḥ.
+She gives birth to twins, [[Perets-fils-de-Yehudah|Pèřèts]] and [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 ## A name given as a wish
 
-Generations later, at Béth Lèḥèm, the marriage of Boʿaz is blessed by naming “*the house of Pèřèts, whom Tāmāř bore to Yəhūdāh*” (*Ruth* 4:12). The **mèlèkh** Dāwid descends from her. *Matthew* 1:3 names her among the ancestors of Yéshūaʿ.
+Generations later, at [[Beit-Leḥem|Béth Lèḥèm]], the marriage of [[Boʿaz]] is blessed by naming “*the house of [[Perets-fils-de-Yehudah|Pèřèts]], whom Tāmāř bore to [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]*” (*Ruth* 4:12). The **mèlèkh** [[Dawid|Dāwid]] descends from her. *Matthew* 1:3 names her among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## See also
 

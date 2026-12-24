@@ -10,7 +10,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. *Yāhū* es una forma corta de **YHWH**.
 
@@ -18,7 +18,7 @@
 
 [[Yeshaʿyahu|Yəshaʿyāhū]] escribe en un gran tablero cuatro palabras que anuncian un saqueo. No dice todavía de quién se trata. Zəkhařyāhū está allí, con el **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiyyāh]]. Son, dice el texto, «*testigos seguros*» (*Isaías* 8:2).
 
-Su papel es sencillo: poder decir más tarde que esas palabras fueron escritas antes de los acontecimientos, y no después. Otro Zəkhařyāh, mucho más conocido, dejó un libro; vivió mucho tiempo después que este.
+Su papel es sencillo: poder decir más tarde que esas palabras fueron escritas antes de los acontecimientos, y no después. Otro [[Zekharyah-le-naviʾ|Zəkhařyāh]], mucho más conocido, dejó un libro; vivió mucho tiempo después que este.
 
 ## Ver también
 

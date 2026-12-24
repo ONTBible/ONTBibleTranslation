@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. Yāhū is a short form of **YHWH**.
 
 ## The third of the six brothers
 
-Zəkhařyāhū is a son of [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of Yəhūdāh. He is the third in the list of those who will not reign (*2 Chronicles* 21:2). His father gives him, like the others, presents and walled towns.
+Zəkhařyāhū is a son of [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. He is the third in the list of those who will not reign (*2 Chronicles* 21:2). His father gives him, like the others, presents and walled towns.
 
 [[Yoram-fils-de-Yehoshafat|Yəhōřām]], the eldest, already has the kingdom. Yet he has Zəkhařyāhū and all his brothers killed (*2 Chronicles* 21:4). Was he afraid of these brothers who held fortified towns? The text gives no reason.
 

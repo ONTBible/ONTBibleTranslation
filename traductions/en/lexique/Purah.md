@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Puřāh* / פֻּרָה). We do not know what this name means.
 
 ## Two men in the night
 
-Puřāh is Gidʿōn's young servant. The camp of Midyān fills the valley. Gidʿōn has only three hundred men, and he must attack.
+Puřāh is [[Gidʿon|Gidʿōn]]'s young servant. The camp of [[Midyan|Midyān]] fills the valley. [[Gidʿon|Gidʿōn]] has only three hundred men, and he must attack.
 
-**YHWH** says to him: “*If you are afraid to go down, go down with Puřāh, your servant*” (*Judges* 7:10). So the two men go to the edge of the enemy camp. There, they hear a soldier telling another a dream that announces the defeat of Midyān. Gidʿōn goes back up reassured. Of Puřāh, the story does not report a single word.
+**YHWH** says to him: “*If you are afraid to go down, go down with Puřāh, your servant*” (*Judges* 7:10). So the two men go to the edge of the enemy camp. There, they hear a soldier telling another a dream that announces the defeat of [[Midyan|Midyān]]. [[Gidʿon|Gidʿōn]] goes back up reassured. Of Puřāh, the story does not report a single word.
 
 ## How we know this
 

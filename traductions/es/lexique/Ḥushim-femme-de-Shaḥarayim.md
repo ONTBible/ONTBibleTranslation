@@ -9,15 +9,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥūshīm* / חוּשִׁים). No se sabe qué significa este nombre. En otros lugares son hombres los que lo llevan: [[Ḥushim-fils-de-Dan|el hijo de Dān]] se llama así (*Génesis* 46:23).
 
 ## Despedida, luego nombrada como madre
 
-[[Shaḥarayim|Shaḥăřayim]], un hombre de Binyāmin, despide a dos de sus mujeres: Ḥūshīm y [[Baʿaraʾ|Baʿăřāʾ]] (*1 Crónicas* 8:8).
+[[Shaḥarayim|Shaḥăřayim]], un hombre de [[Binyamin|Binyāmin]], despide a dos de sus mujeres: Ḥūshīm y [[Baʿaraʾ|Baʿăřāʾ]] (*1 Crónicas* 8:8).
 
-Tres versículos más adelante, la lista vuelve a ella: «*y de Ḥushīm, él engendró a ʾĂvītūv y a ʾÈlpaʿal*» (*1 Crónicas* 8:11). El nombre de la madre sirve para ordenar a los hijos. ==Es del hijo de la mujer despedida, [[ʾElpaʿal|ʾÈlpaʿal]], de quien descienden los hombres que construyeron las ciudades de ʾŌnō y de Lod== (*1 Crónicas* 8:12).
+Tres versículos más adelante, la lista vuelve a ella: «*y de [[Ḥushim-fils-de-Dan|Ḥushīm]], él engendró a [[ʾAvituv|ʾĂvītūv]] y a [[ʾElpaʿal|ʾÈlpaʿal]]*» (*1 Crónicas* 8:11). El nombre de la madre sirve para ordenar a los hijos. ==Es del hijo de la mujer despedida, [[ʾElpaʿal|ʾÈlpaʿal]], de quien descienden los hombres que construyeron las ciudades de [[ʾOno|ʾŌnō]] y de [[Lod]]== (*1 Crónicas* 8:12).
 
 ## Ver también
 

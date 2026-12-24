@@ -7,21 +7,21 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
-(*Yōyāřīv* / יוֹיָרִיב) significa «**YHWH** pleitea»: toma la defensa de alguien, como en un proceso. El nombre se escribe también más largo, *Yəhōyāřīv*.
+(*Yōyāřīv* / יוֹיָרִיב) significa «**YHWH** pleitea»: toma la defensa de alguien, como en un proceso. El nombre se escribe también más largo, [[Yehoyariv|Yəhōyāřīv]].
 
 ## Vuelto con Zəřubbāvèl
 
-Cuando los primeros exiliados regresan de Bāvèl, unos **kohănīm** hacen el camino con ellos. Son los hombres que sirven en el santuario. El libro nombra a sus jefes, y Yōyāřīv es uno de ellos (*Nehemías* 12:6). Está entre [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] y [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]].
+Cuando los primeros exiliados regresan de [[Bavel|Bāvèl]], unos **kohănīm** hacen el camino con ellos. Son los hombres que sirven en el santuario. El libro nombra a sus jefes, y Yōyāřīv es uno de ellos (*Nehemías* 12:6). Está entre [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]] y [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]].
 
-Pasa una generación. Cada familia tiene un nuevo jefe, y entonces se dice: «*por Yōyāřīv, Mattənay*» (*Nehemías* 12:19). ==El nombre del hombre ha llegado a ser el de su familia.==
+Pasa una generación. Cada familia tiene un nuevo jefe, y entonces se dice: «*por Yōyāřīv, [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]]*» (*Nehemías* 12:19). ==El nombre del hombre ha llegado a ser el de su familia.==
 
 ## ¿Padre o vecino de Yədaʿyāh?
 
-Dos listas dan los **kohănīm** instalados en Yəřūshālayim. En la primera se lee «*Yədaʿyāh, hijo de Yōyāřīv, Yākhīn*» (*Nehemías* 11:10). En la segunda son tres nombres uno al lado del otro: «*Yədaʿyāh, y Yəhōyāřīv, y Yākhīn*» (*1 Crónicas* 9:10). ¿Es Yōyāřīv el padre de Yədaʿyāh, o el jefe de otra familia? Los dos textos no concuerdan.
+Dos listas dan los **kohănīm** instalados en [[Yerushalayim|Yəřūshālayim]]. En la primera se lee «[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]*, hijo de Yōyāřīv, [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*» (*Nehemías* 11:10). En la segunda son tres nombres uno al lado del otro: «[[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]]*, y [[Yehoyariv|Yəhōyāřīv]], y [[Yakhin-kohen-apres-le-retour-de-Bavel|Yākhīn]]*» (*1 Crónicas* 9:10). ¿Es Yōyāřīv el padre de [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], o el jefe de otra familia? Los dos textos no concuerdan.
 
-Estos nombres ya iban juntos en tiempos de Dāwid. Se había echado a suertes el orden de servicio de veinticuatro familias: [[Yehoyariv|Yəhōyāřīv]] había salido el primero, Yədaʿyāh el segundo (*1 Crónicas* 24:7).
+Estos nombres ya iban juntos en tiempos de [[Dawid|Dāwid]]. Se había echado a suertes el orden de servicio de veinticuatro familias: [[Yehoyariv|Yəhōyāřīv]] había salido el primero, [[Yedaʿyah-kohen-du-deuxieme-tour|Yədaʿyāh]] el segundo (*1 Crónicas* 24:7).
 
 ## Ver también
 

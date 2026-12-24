@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Lāshaʿ* / לָשַׁע). ==No se sabe dónde estaba.== El nombre viene una sola vez en el texto hebreo, en *Génesis* 10:19, y nada lo explica.
 
@@ -20,7 +20,7 @@ Es la última palabra de la descripción. Quien la escribía sabía adónde se l
 ## Los lugares que se han propuesto
 
 - ==Unas fuentes calientes== al oriente del mar Muerto, *Kallirrhoé*. Jerónimo, hacia el año 400, lo entendía así. Pero están demasiado arriba, hacia el septentrión, para cerrar esta línea.
-- ==Layish==, la ciudad que la tribu de Dān tomará en el extremo septentrión del país. Hay que cambiar entonces una letra de la palabra: leer *Lèshèm*, su otro nombre en *Josué* 19:47.
+- [[Dan|Layish]], la ciudad que la tribu de [[Dan|Dān]] tomará en el extremo septentrión del país. Hay que cambiar entonces una letra de la palabra: leer *Lèshèm*, su otro nombre en *Josué* 19:47.
 
 Ninguna de las dos se impone. La ONT conserva, pues, el nombre, y deja el lugar vacío en el mapa.
 

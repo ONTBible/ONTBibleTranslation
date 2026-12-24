@@ -1,0 +1,47 @@
+# Bèřèkhyāh、Məshézavʾélの息子
+
+## 発音
+
+*be-řekh-YA* — *YA*を強く発音します。
+
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+- *kh*：ドイツ語の*Bach*の*ch*。息が上あごの奥にこすれる音です。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Bèřèkhyāh* / בֶּרֶכְיָה)は「Yāhは祝福する」という意味です。Yāhは**YHWH**の短い形です。
+
+## 三度挙げられ、いつも息子のために
+
+Bèřèkhyāhの名は、息子[[Meshullam-fils-de-Berekhyah|Məshullām]]の名のそばにしか読まれません。[[Meshullam-fils-de-Berekhyah|Məshullām]]が魚の門の近くで[[Yerushalayim|Yəřūshālayim]]の城壁を直すとき、彼は「[[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]*の子Bèřèkhyāhの子*」です（*ネヘミヤ記* 3:4）。自分の部屋の前で、別の部分を直すときも、やはり「*Bèřèkhyāhの子*」です（*ネヘミヤ記* 3:30）。
+
+## 敵の家に嫁いだ孫娘
+
+三度目は、結婚の話です。[[Meshullam-fils-de-Berekhyah|Məshullām]]の娘は、[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]の息子[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]と結婚しました（*ネヘミヤ記* 6:18）。ところが[[Toviyyah-l-ʿAmmoni|Tōviyyāh]]は、工事をやめさせようとしている人です。つまりBèřèkhyāhの孫娘は、自分の父が城壁の上で敵に回している男の家族の中で暮らしているのです。そのときBèřèkhyāhがまだ生きていたのかどうか、書は語っていません。
+
+## あわせて読む
+
+家：父[[Meshezavʾel-grand-pere-de-Meshullam|Məshézavʾél]]。
+
+息子：[[Meshullam-fils-de-Berekhyah|Məshullām]]。
+
+## 同じ名の人
+
+ほかに3人がこの名を持っています。
+
+- [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh、ʾĀsāʾの息子]]
+- [[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh、Zəřubbāvèlの息子]]
+- [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh、ʿIddōʾの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は3回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֶּרֶכְיָהの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · בֶּרֶכְיָה
+
+この名を持つ人は何人もいます。1296番は、その全員に共通の番号です。

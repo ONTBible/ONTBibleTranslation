@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
-(*ʿĂmāsay* / עֲמָשַׂי) is linked to *ʿāmas*, to carry a load. The exact meaning is not certain.
+(*ʿĂmāsay* / עֲמָשַׂי) is often compared with *ʿāmas*, to carry a load. But that verb is written with a different letter. The meaning is not certain.
 
 ## The first father on the list
 
-Fourteen Ləwiyyim stand up to clean the Temple at the beginning of the reign of [[Ḥizqiyyahu|Ḥizqiyyāhū]]. The first is [[Maḥat-fils-de-ʿAmasay|Maḥath]], “*son of ʿĂmāsay*” (*2 Chronicles* 29:12). The genealogy of Hémān, the singer of Dāwid's time, already contains a Maḥath son of an ʿĂmāsay (*1 Chronicles* 6:20 (6:35)). These are much older ancestors, from the same branch of Qəhāth. So the names of earlier times were used again there.
+Fourteen [[Lewi|Ləwiyyim]] stand up to clean the Temple at the beginning of the reign of [[Ḥizqiyyahu|Ḥizqiyyāhū]]. The first is [[Maḥat-fils-de-ʿAmasay|Maḥath]], “*son of ʿĂmāsay*” (*2 Chronicles* 29:12). The genealogy of [[Heman-le-chanteur|Hémān]], the singer of [[Dawid|Dāwid]]'s time, already contains a Maḥath son of an ʿĂmāsay (*1 Chronicles* 6:20 (6:35)). These are much older ancestors, from the same branch of [[Qehat|Qəhāth]]. So the names of earlier times were used again there.
 
 ## See also
 

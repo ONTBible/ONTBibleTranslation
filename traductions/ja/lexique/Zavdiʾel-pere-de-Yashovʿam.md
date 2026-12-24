@@ -1,0 +1,38 @@
+# Zavdīʾél、Yāshovʿāmの父
+
+## 発音
+
+*zav-di-ʾEL* — *ʾEL*を強く発音します。
+
+- *v*：上の歯を下唇に軽く当てて出す「ヴ」。「ブ」のように唇を閉じません。ヘブライ語では*b*と同じ文字בで、中の点がないものです。
+- *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
+
+## **Shém**（名）
+
+(*Zavdīʾél* / זַבְדִּיאֵל)は「わたしの贈り物は**ʾÉl**」という意味です。**ʾÉl**は、単数形の神の名です。
+
+## 第一の月の父
+
+[[Dawid|Dāwid]]の軍は、十二の部隊に分かれています。それぞれが一か月勤め、それから家へ帰ります。第一の部隊、つまり第一の月の部隊の長は、[[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]]、「*Zavdīʾélの息子*」です（*歴代誌上* 27:2）。この部隊は24000人です。Zavdīʾélは、この息子を通してしか知られていません。次の節は、この家族が[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]の息子[[Perets-fils-de-Yehudah|Pèřèts]]の子孫だと言い添えます。[[Dawid|Dāwid]]も[[Perets-fils-de-Yehudah|Pèřèts]]の子孫です。
+
+## あわせて読む
+
+息子：[[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Zavdiʾel-fils-de-ha-Gedolim|Zavdīʾél、ha-Gədōlīmの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、זַבְדִּיאֵלの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · זַבְדִּיאֵל
+
+この名を持つ人は何人もいます。2068番は、その全員に共通の番号です。

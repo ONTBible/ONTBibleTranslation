@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Shəmūʾél* / שְׁמוּאֵל). The name probably means “name of **ʾÉl**”, name of God.
 
 ## The same name as the nāvīʾ
 
-This Shəmūʾél is the last named of the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], in the tribe of Yissākhāř (*1 Chronicles* 7:2). He is at the head of a house of fighting men.
+This Shəmūʾél is the last named of the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], in the tribe of [[Yissakhar|Yissākhāř]] (*1 Chronicles* 7:2). He is at the head of a house of fighting men.
 
-Do not take him for the great [[Shemuʾel|Shəmūʾél]], the **nāvīʾ**, the one who carries the word of **YHWH** and who pours the oil on Dāwid's head. That one is the son of ʾÈlqānāh.
+Do not take him for the great [[Shemuʾel|Shəmūʾél]], the **nāvīʾ**, the one who carries the word of **YHWH** and who pours the oil on Dāwid's head. That one is the son of [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]].
 
 ## See also
 

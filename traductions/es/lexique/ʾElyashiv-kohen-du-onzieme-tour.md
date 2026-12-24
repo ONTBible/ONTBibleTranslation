@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «Dios restablece», vuelve a poner en su sitio lo que había caído.
 
 ## El undécimo turno
 
-Un **kohén** sirve en el altar. Pero son demasiados para estar allí todos a la vez. La suerte fija, pues, el orden de veinticuatro grupos, y el de ʾÈlyāshīv es el undécimo (*1 Crónicas* 24:12). Otro ʾÈlyāshīv es mucho más conocido. Es gran **kohén** en tiempos de Nəḥèmyāh, y reconstruye con sus hermanos la Puerta de las Ovejas, en Yəřūshālayim (*Nehemías* 3:1). Los separan siglos, y nada dice que sean parientes.
+Un **kohén** sirve en el altar. Pero son demasiados para estar allí todos a la vez. La suerte fija, pues, el orden de veinticuatro grupos, y el de ʾÈlyāshīv es el undécimo (*1 Crónicas* 24:12). Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es mucho más conocido. Es gran **kohén** en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], y reconstruye con sus hermanos la Puerta de las Ovejas, en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:1). Los separan siglos, y nada dice que sean parientes.
 
 ## El mismo nombre
 

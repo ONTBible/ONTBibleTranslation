@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 *ʾĂřāřāt* (*ʾĂřāřāt* / אֲרָרָט) no es una palabra hebrea. Es el nombre de ==un reino real==, que los asirios llamaban *Urartu*. Estaba en altas montañas, alrededor del lago Van, al oriente de la Turquía de hoy. Fue durante mucho tiempo el gran rival de Asiria.
 
@@ -28,7 +28,7 @@ Imagina el silencio que sigue. Cinco meses sobre el agua, y luego un golpe sordo
 
 ## El país, más tarde
 
-El nombre vuelve tres veces. Los hijos del rey de Asiria Sanḥéřīv matan a su padre, y luego «*huyeron al país de ʾĂřāřāt*» (*2 Reyes* 19:37; *Isaías* 37:38). Refugiarse en casa del viejo rival era una buena elección. Y *Jeremías* 51:27 llama a ese reino, con otros, a marchar contra [[Bāvèl]].
+El nombre vuelve tres veces. Los hijos del rey de Asiria [[Sanḥeriv|Sanḥéřīv]] matan a su padre, y luego «*huyeron al país de ʾĂřāřāt*» (*2 Reyes* 19:37; *Isaías* 37:38). Refugiarse en casa del viejo rival era una buena elección. Y *Jeremías* 51:27 llama a ese reino, con otros, a marchar contra [[Bāvèl]].
 
 ## Ver también
 

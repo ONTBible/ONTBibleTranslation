@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Shāshāq* / שָׁשָׁק). We do not know what this name means. No one else bears it in the Bible.
 
 ## Eleven sons
 
-Shāshāq is the second son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], a leader at ʾAyyālōn (*1 Chronicles* 8:14). His own children come a little further on: [[Yishpan|Yishpān]] first, [[Penuʾel-fils-de-Shashaq|Pənūʾél]] last (*1 Chronicles* 8:22-25). That makes eleven sons, more than all the other fathers in this part of the list.
+Shāshāq is the second son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], a leader at [[ʾAyyalon|ʾAyyālōn]] (*1 Chronicles* 8:14). His own children come a little further on: [[Yishpan|Yishpān]] first, [[Penuʾel-fils-de-Shashaq|Pənūʾél]] last (*1 Chronicles* 8:22-25). That makes eleven sons, more than all the other fathers in this part of the list.
 
-The family did not stay at ʾAyyālōn. The text ends in this way: “*these lived in Yəřūshālayim*” (*1 Chronicles* 8:28).
+The family did not stay at [[ʾAyyalon|ʾAyyālōn]]. The text ends in this way: “*these lived in [[Yerushalayim|Yəřūshālayim]]*” (*1 Chronicles* 8:28).
 
 ## See also
 

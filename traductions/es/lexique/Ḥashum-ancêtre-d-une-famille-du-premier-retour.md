@@ -9,17 +9,17 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥāshum* / חָשֻׁם): no se sabe qué significa este nombre.
 
 ## Una familia de la vuelta
 
-Los hijos de Ḥāshum dejan Bāvèl con la primera caravana, la de Zəřubbāvèl. *Esdras* cuenta 223 hombres (*Esdras* 2:19), *Nehemías* 328 (*Nehemías* 7:22). A la familia no se la nombra entre las que suben más tarde con ʿÈzřāʾ. Quizá había vuelto toda entera la primera vez.
+Los hijos de Ḥāshum dejan [[Bavel|Bāvèl]] con la primera caravana, la de [[Zerubbavel|Zəřubbāvèl]]. *Esdras* cuenta 223 hombres (*Esdras* 2:19), *Nehemías* cuenta 328 (*Nehemías* 7:22). A la familia no se la nombra entre las que suben más tarde con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Quizá había vuelto toda entera la primera vez.
 
 ## Siete nombres en la lista de los matrimonios
 
-ʿÈzřāʾ se entera de que muchos hombres se han casado con mujeres de los pueblos vecinos. Una investigación recoge sus nombres. Siete son de la familia de Ḥāshum (*Esdras* 10:33). El primero es [[Mattenay-de-la-famille-de-Ḥashum|Mattənay]]. El segundo se llama [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]], y los dos nombres vienen de la misma palabra hebrea, «don». Cuando ʿÈzřāʾ lee la ley ante el pueblo, de pie sobre una tarima de madera, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] está a su izquierda (*Nehemías* 8:4). Quizá es de esta familia.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] se entera de que muchos hombres se han casado con mujeres de los pueblos vecinos. Una investigación recoge sus nombres. Siete son de la familia de Ḥāshum (*Esdras* 10:33). El primero es [[Mattenay-de-la-famille-de-Ḥashum|Mattənay]]. El segundo se llama [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]], y los dos nombres vienen de la misma palabra hebrea, «don». Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lee la ley ante el pueblo, de pie sobre una tarima de madera, un [[Ḥashum-debout-à-gauche-de-ʿEzraʾ|Ḥāshum]] está a su izquierda (*Nehemías* 8:4). Quizá es de esta familia.
 
 ## El mismo nombre
 

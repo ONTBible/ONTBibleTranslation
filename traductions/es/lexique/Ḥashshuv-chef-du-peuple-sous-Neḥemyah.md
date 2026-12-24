@@ -10,7 +10,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *shsh*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) significa «atento, considerado». Viene de *ḥāshav*, pensar.
 
@@ -18,7 +18,7 @@
 
 Ḥashshūv es el trigésimo segundo de los jefes del pueblo, al lado de [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemías* 10:24 (10:23)).
 
-Dos Ḥashshūv trabajaron en la muralla. [[Ḥashshuv-fils-de-Paḥat-Moʾav|Uno]], de la familia de Paḥath Mōʾāv, reparó también la torre de los Hornos (*Nehemías* 3:11). [[Ḥashshuv-voisin-de-Binyamin|El otro]], con Binyāmin, reparó el muro delante de su casa (*Nehemías* 3:23). El jefe del documento es quizá uno de los dos. El texto no da un padre para comprobarlo.
+Dos Ḥashshūv trabajaron en la muralla. [[Ḥashshuv-fils-de-Paḥat-Moʾav|Uno]], de la familia de [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], reparó también la torre de los Hornos (*Nehemías* 3:11). [[Ḥashshuv-voisin-de-Binyamin|El otro]], con [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], reparó el muro delante de su casa (*Nehemías* 3:23). El jefe del documento es quizá uno de los dos. El texto no da un padre para comprobarlo.
 
 ## El mismo nombre
 

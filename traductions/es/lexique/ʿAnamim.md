@@ -7,9 +7,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʿĂnāmīm* / עֲנָמִים) es un pueblo que la tabla pone entre los hijos de [[Mitsrayim|Mitsřayim]]. Vivía, pues, en Egipto, o muy cerca. ==Es todo lo que se sabe.==
+(*ʿĂnāmīm* / עֲנָמִים) es un pueblo que la tabla pone entre los hijos de [[Mitsrayim|Mitsřayim]]. Vivía, pues, en [[Mitsrayim|Mitsřayim]], o muy cerca. ==Es todo lo que se sabe.==
 
 Se ha propuesto un gran oasis del desierto, o la costa de Libia. Ninguna prueba apoya ni lo uno ni lo otro. Incluso la forma del nombre es incierta.
 

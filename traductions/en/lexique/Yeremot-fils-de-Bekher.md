@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת): we do not know what this name means.
 
@@ -16,7 +16,7 @@
 
 Yəřémōth is the sixth of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chronicles* 7:8). He follows [[ʿOmri-fils-de-Bekher|ʿOmřī]], whose name will later be that of a **mèlèkh**, a king.
 
-In the tribe of Binyāmin, another [[Yeremot-fils-de-Beriʿah|Yəřémōth]] is mentioned a little further on, among the sons of Bəřīʿāh (*1 Chronicles* 8:14). So the two men have the same tribe, but not the same father.
+In the tribe of [[Binyamin|Binyāmin]], another [[Yeremot-fils-de-Beriʿah|Yəřémōth]] is mentioned a little further on, among the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřīʿāh]] (*1 Chronicles* 8:14). So the two men have the same tribe, but not the same father.
 
 ## See also
 

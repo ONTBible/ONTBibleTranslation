@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). The name means “*Yāh* has helped”. *Yāh* is a short form of **YHWH**.
 
 ## In the middle of the line
 
-Starting from ʿAttay, the grandson of Shéshān, the list counts thirteen names. ʿĂzařyāh is the seventh: right in the middle. His father is [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]], his son [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] (*1 Chronicles* 2:38-39).
+Starting from [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], the grandson of [[Sheshan|Shéshān]], the list counts thirteen names. ʿĂzařyāh is the seventh: right in the middle. His father is [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]], his son [[Ḥelets-fils-d-ʿAzaryah|Ḥèlèts]] (*1 Chronicles* 2:38-39).
 
-The name was much loved. A king of Yəhūdāh, several **kohănīm** and a companion of Dāniyyéʾl had it. The same chapter already mentions [[ʿAzaryah-fils-d-ʾEtan|another]], son of ʾÉthān (*1 Chronicles* 2:8).
+The name was much loved. A king of [[Yehudah|Yəhūdāh]], several **kohănīm** and a companion of [[Daniyyeʾl|Dāniyyéʾl]] had it. The same chapter already mentions [[ʿAzaryah-fils-d-ʾEtan|another]], son of [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] (*1 Chronicles* 2:8).
 
 ## See also
 

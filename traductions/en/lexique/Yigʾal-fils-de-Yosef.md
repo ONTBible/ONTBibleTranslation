@@ -6,15 +6,15 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yigʾāl* / יִגְאָל). The name means “he redeems”: he takes back what was lost, as a close relative buys back his family's land.
 
 ## Forty days of walking
 
-Yigʾāl is the man from the tribe of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] among the twelve who go to see Kənaʿan (*Numbers* 13:7).
+Yigʾāl is the man from the tribe of [[Yissakhar|Yissākhāř]] among the twelve who go to see [[Kenaʿan|Kənaʿan]] (*Numbers* 13:7).
 
-They set out from the south, go up through the desert of Tsin and travel as far as Řəḥov, in the far north (*Numbers* 13:21). The journey lasts forty days. It will cost a great deal: for each day spent exploring the land, the people will have to stay a year in the desert, because they refused to enter it (*Numbers* 14:34).
+They set out from the south, go up through the desert of [[Tsin]] and travel as far as [[Reḥov-ville-d-ʾAsher|Řəḥov]], in the far north (*Numbers* 13:21). The journey lasts forty days. It will cost a great deal: for each day spent exploring the land, the people will have to stay a year in the desert, because they refused to enter it (*Numbers* 14:34).
 
 ## See also
 

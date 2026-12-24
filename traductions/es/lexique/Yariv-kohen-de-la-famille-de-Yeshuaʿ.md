@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yāřīv* / יָרִיב) significa «él pleitea»: toma la defensa de alguien.
 
 ## En la casa del gran kohén
 
-Yāřīv desciende de la familia de [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]], el que había reconstruido el altar a la vuelta de Bāvèl. Muchos años después, cuatro hombres de esa familia se casaron con extranjeras. Yāřīv es el tercero, entre [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]] y [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh]] (*Esdras* 10:18).
+Yāřīv desciende de la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el que había reconstruido el altar a la vuelta de [[Bavel|Bāvèl]]. Muchos años después, cuatro hombres de esa familia se casaron con extranjeras. Yāřīv es el tercero, entre [[ʾEliʿezer-kohen-de-la-famille-de-Yeshuaʿ|ʾĔlīʿèzèř]] y [[Gedalyah-kohen-de-la-famille-de-Yeshuaʿ|Gədalyāh]] (*Esdras* 10:18).
 
-Antes de la llegada a Yəřūshālayim, ʿÈzřāʾ había enviado en misión a un jefe llamado [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. No se sabe si es el mismo.
+Antes de la llegada a [[Yerushalayim|Yəřūshālayim]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] había enviado en misión a un jefe llamado [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. No se sabe si es el mismo.
 
 ## El mismo nombre
 

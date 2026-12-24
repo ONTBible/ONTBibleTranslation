@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Řīvay* / רִיבַי). El nombre se parece al verbo *řīv*, «disputar, defender una causa». Su sentido exacto no es seguro.
 
 ## Padre de uno de los Treinta
 
-Řīvay vive en Givʿāh, en la tierra de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Su hijo [[ʾIttay-fils-de-Rivay|ʾIttay]] entra en la tropa de élite de Dāwid (*2 Samuel* 23:29; *1 Crónicas* 11:31).
+Řīvay vive en [[Givʿah-de-Binyamin|Givʿāh]], en la tierra de [[Binyamin|Binyāmin]]. Su hijo [[ʾIttay-fils-de-Rivay|ʾIttay]] entra en la tropa de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:29; *1 Crónicas* 11:31).
 
-Givʿāh era la ciudad del rey Shāʾūl. Řīvay pudo, pues, conocerlo, y ver después a su propio hijo servir a quien ocupó su lugar. El texto no dice nada de ello: da solamente el nombre y la ciudad.
+[[Givʿah-de-Binyamin|Givʿāh]] era la ciudad del rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. Řīvay pudo, pues, conocerlo, y ver después a su propio hijo servir a quien ocupó su lugar. El texto no dice nada de ello: da solamente el nombre y la ciudad.
 
 ## Ver también
 

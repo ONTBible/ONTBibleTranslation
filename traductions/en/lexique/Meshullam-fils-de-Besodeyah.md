@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means.
 
 ## Two men named Məshullām on the same wall
 
-A [[Meshullam-fils-de-Berekhyah|Məshullām]], son of Bèřèkhyāh, works near the Fish Gate (*Nehemiah* 3:4). Two verses later, here is another, at the gate of the Yəshānāh. The father's name keeps them from being confused. This one teams up with [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. Between the two of them, they rebuild the whole gate, from the beams to the bars that close it (*Nehemiah* 3:6).
+A [[Meshullam-fils-de-Berekhyah|Məshullām]], son of [[Berekhyah-fils-de-Meshezavʾel|Bèřèkhyāh]], works near the Fish Gate (*Nehemiah* 3:4). Two verses later, here is another, at the gate of the Yəshānāh. The father's name keeps them from being confused. This one teams up with [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]. Between the two of them, they rebuild the whole gate, from the beams to the bars that close it (*Nehemiah* 3:6).
 
 ## See also
 

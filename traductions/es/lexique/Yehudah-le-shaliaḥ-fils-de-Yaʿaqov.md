@@ -8,25 +8,25 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). El griego escribe a su manera un nombre hebreo muy corriente. Léʾāh lo había explicado al dárselo a su hijo: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). El griego escribe a su manera un nombre hebreo muy corriente. [[Leʾah|Léʾāh]] lo había explicado al dárselo a su hijo: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35).
 
 ## El otro Yəhūdāh
 
-Después de una noche pasada orando en la montaña, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] elige a doce discípulos. Los llama **shəlīḥīm**, enviados. *Lucas* termina su lista con dos hombres del mismo nombre: «*Yəhūdāh de Yaʿăqov*», y [[Yehudah-ʾIsh-Qeriyyot|el]] que lo entregará (*Lucas* 6:16).
+Después de una noche pasada orando en la montaña, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] elige a doce discípulos. Los llama **shəlīḥīm**, enviados. *Lucas* termina su lista con dos hombres del mismo nombre: «*Yəhūdāh de [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]]*», y [[Yehudah-ʾIsh-Qeriyyot|el]] que lo entregará (*Lucas* 6:16).
 
-Había que distinguirlos sin cesar. Cuando *Juan* lo cita, añade enseguida: «*no el Iskariōtēs*» (*Juan* 14:22).
+Había que distinguirlos sin cesar. Cuando *Juan* lo cita, añade enseguida: «*no el [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]*» (*Juan* 14:22).
 
 ## Su pregunta, en la última cena
 
-Yéshūaʿ acaba de decir que se mostrará a los que lo aman. Yəhūdāh se extraña: «*¿Por qué te vas a mostrar a nosotros, y no al mundo?*» (*Juan* 14:22). Yéshūaʿ responde que su Padre y él vendrán a habitar en casa de quien guarda su palabra. Es la única vez que se oye hablar a este discípulo.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] acaba de decir que se mostrará a los que lo aman. Yəhūdāh se extraña: «*¿Por qué te vas a mostrar a nosotros, y no al mundo?*» (*Juan* 14:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde que su Padre y él vendrán a habitar en casa de quien guarda su palabra. Es la única vez que se oye hablar a este discípulo.
 
 ## ¿Un segundo nombre?
 
-*Mateo* 10:3 y *Marcos* 3:18 dan también la lista de los Doce. Yəhūdāh de Yaʿăqov no está en ella. En lugar de su nombre, se lee *Thaddaios*. Quizá sea el mismo hombre con otro nombre. Ningún texto lo afirma.
+*Mateo* 10:3 y *Marcos* 3:18 dan también la lista de los Doce. Yəhūdāh de [[Yaʿaqov-pere-du-shaliaḥ-Yehudah|Yaʿăqov]] no está en ella. En lugar de su nombre, se lee *Thaddaios*. Quizá sea el mismo hombre con otro nombre. Ningún texto lo afirma.
 
-Después de la partida de Yéshūaʿ, está con los demás en la habitación alta, en Yəřūshālayim (*Hechos de los Apóstoles* 1:13).
+Después de la partida de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], está con los demás en la habitación alta, en [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 1:13).
 
 ## Ver también
 

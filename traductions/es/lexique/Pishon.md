@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 *Pīshōn* (*Pīshōn* / פִּישׁוֹן) es ==el primero de los cuatro ríos== que salen de [[ʿÉdèn]]. Se suele unir su nombre al verbo *pūsh* (*pūsh* / פּוּשׁ), pero sin certeza.
 
@@ -19,7 +19,7 @@ Este verbo es raro, y no hay acuerdo sobre su sentido. Unos leen «crecer, tomar
 
 Es el río mejor descrito de los cuatro, y es el que no sabemos localizar. El texto se detiene en lo que se encuentra en la orilla: oro, una resina perfumada, una piedra preciosa.
 
-Estas materias vuelven más adelante. La piedra de shoham va engastada sobre los hombros del gran **kohén** (*Éxodo* 28:9). Dāwid la prepara también, con el oro, para la Casa de **ʾĔlohīm** (*1 Crónicas* 29:2). Y el bedelio solo vuelve una vez, para decir el aspecto del maná (*Números* 11:7).
+Estas materias vuelven más adelante. La piedra de shoham va engastada sobre los hombros del gran **kohén** (*Éxodo* 28:9). [[Dawid|Dāwid]] la prepara también, con el oro, para la Casa de **ʾĔlohīm** (*1 Crónicas* 29:2). Y el bedelio solo vuelve una vez, para decir el aspecto del maná (*Números* 11:7).
 
 El texto no establece él mismo el vínculo. Un sabio del siglo III, Résh Lāqīsh, sí lo hacía: ¿por qué fue creado el oro? Para la Casa del santuario, responde, y cita nuestro versículo. ==Lo que adornará el santuario ya está nombrado junto al jardín.==
 
@@ -27,7 +27,7 @@ El texto no establece él mismo el vínculo. Un sabio del siglo III, Résh Lāq�
 
 Nadie lo sabe. Al Pīshōn se lo nombra ==una sola vez== en la Biblia hebrea, aquí. En el siglo I, Josefo pensaba en el Ganges, el gran río de la India. Era una suposición, y se han hecho otras desde entonces. Ninguna se ha podido probar.
 
-Un sabio de Yəřūshālayim conservó su imagen. Para decir la abundancia, escribe que la **ḥokhmāh** desborda «*como el Pīshōn*» (*Eclesiástico* 24:25).
+Un sabio de [[Yerushalayim|Yəřūshālayim]] conservó su imagen. Para decir la abundancia, escribe que la **ḥokhmāh** desborda «*como el Pīshōn*» (*Eclesiástico* 24:25).
 
 ## Ver también
 

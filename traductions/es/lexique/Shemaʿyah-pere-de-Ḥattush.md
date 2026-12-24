@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה). El nombre significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**.
 
 ## Uno de los nombres más llevados
 
-Más de veinte hombres se llaman Shəmaʿyāh. Para reconocer a este, hace falta su familia: es hijo de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]], en la casa de Dāwid (*1 Crónicas* 3:22).
+Más de veinte hombres se llaman Shəmaʿyāh. Para reconocer a este, hace falta su familia: es hijo de [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]], en la casa de [[Dawid|Dāwid]] (*1 Crónicas* 3:22).
 
-Cuando Nəḥèmyāh vuelve a levantar la muralla de Yəřūshālayim, un [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh hijo de Shəkhanyāh]] trabaja también en ella. Guarda la Puerta del Oriente (*Nehemías* 3:29). Mismo nombre, mismo nombre de padre. El texto no dice si es un solo hombre.
+Cuando [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] vuelve a levantar la muralla de [[Yerushalayim|Yəřūshālayim]], un [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh hijo de Shəkhanyāh]] trabaja también en ella. Guarda la Puerta del Oriente (*Nehemías* 3:29). Mismo nombre, mismo nombre de padre. El texto no dice si es un solo hombre.
 
 ## Ver también
 

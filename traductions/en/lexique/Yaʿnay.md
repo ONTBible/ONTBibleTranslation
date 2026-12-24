@@ -6,15 +6,15 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yaʿnay* / יַעְנַי). We do not know what this name means. No one else bears it in the Bible.
 
 ## The third of the leaders of Gād
 
-The tribe of Gād lives opposite that of Řəʾūvén, in the land of Bāshān, east of the Yařdén. Four men are at its head. The first is “*the leader*”, the second “*the second*” (*1 Chronicles* 5:12).
+The tribe of [[Gad-fils-de-Yaʿaqov|Gād]] lives opposite that of [[Reʾuven|Řəʾūvén]], in the land of [[Bashan|Bāshān]], east of the [[Yarden|Yařdén]]. Four men are at its head. The first is “*the leader*”, the second “*the second*” (*1 Chronicles* 5:12).
 
-Yaʿnay comes next, with no title at all, beside [[Shafat-de-la-tribu-de-Gad|Shāfāt]]. We do not know his family. Bāshān is a highland known for its pastures and its bulls.
+Yaʿnay comes next, with no title at all, beside [[Shafat-de-la-tribu-de-Gad|Shāfāt]]. We do not know his family. [[Bashan|Bāshān]] is a highland known for its pastures and its bulls.
 
 ## How we know this
 

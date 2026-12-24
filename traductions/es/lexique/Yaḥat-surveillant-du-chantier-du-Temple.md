@@ -7,18 +7,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yaḥath* / יַחַת): no se sabe qué significa este nombre.
 
 ## Una obra bien llevada
 
-Bajo Yoʾshiyyāhū, el Templo está en mal estado y unos obreros lo reparan. «*Estos hombres hacían el trabajo con fidelidad*», dice el libro. Cuatro Ləwiyyim los dirigen. Yaḥath es el primero. Es de la rama de [[Merari|Məřāřī]], como [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū]] (*2 Crónicas* 34:12). En los tiempos del desierto, los hijos de Məřāřī llevaban las tablas y las columnas del santuario (*Números* 3:36). Aquí también se ocupan del edificio.
+Bajo [[Yoʾshiyyahu|Yoʾshiyyāhū]], el Templo está en mal estado y unos obreros lo reparan. «*Estos hombres hacían el trabajo con fidelidad*», dice el libro. Cuatro [[Lewi|Ləwiyyim]] los dirigen. Yaḥath es el primero. Es de la rama de [[Merari|Məřāřī]], como [[ʿOvadyahu-surveillant-du-chantier-du-Temple|ʿOvadyāhū]] (*2 Crónicas* 34:12). En los tiempos del desierto, los hijos de [[Merari|Məřāřī]] llevaban las tablas y las columnas del santuario (*Números* 3:36). Aquí también se ocupan del edificio.
 
 ## El mismo nombre
 
-Otras tres personas lo llevan.
+Otras cuatro personas lo llevan.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, antepasado de ʾĀsāf]]
 - [[Yaḥat-fils-de-Shimʿi|Yaḥath, hijo de Shimʿī]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, hijo de Shəlomīth]]
 - [[Yaḥat-fils-de-Reʾayah|Yaḥath, hijo de Řəʾāyāh]]

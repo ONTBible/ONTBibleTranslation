@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) means “**YHWH** is salvation”, **YHWH** saves. It is a short form of Yəhōshuaʿ.
 
 ## A branch in a large family
 
-The sons of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] are so numerous that the list of the return specifies their branches: they are “*the sons of Yéshūaʿ, Yōʾāv*”, 2,812 men (*Ezra* 2:6). Between the two names, *Ezra* does not write “and”. *Nehemiah* adds it, and counts 2,818 men (*Nehemiah* 7:11). So Yéshūaʿ is probably the ancestor of one of the two branches. He must not be confused with [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] the **kohén**, who leads the return with Zəřubbāvèl (*Ezra* 2:2).
+The sons of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] are so numerous that the list of the return specifies their branches: they are “*the sons of Yéshūaʿ, [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]*”, 2,812 men (*Ezra* 2:6). Between the two names, *Ezra* does not write “and”. *Nehemiah* adds it, and counts 2,818 men (*Nehemiah* 7:11). So Yéshūaʿ is probably the ancestor of one of the two branches. He must not be confused with [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] the **kohén**, who leads the return with [[Zerubbavel|Zəřubbāvèl]] (*Ezra* 2:2).
 
 ## See also
 

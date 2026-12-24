@@ -1,0 +1,45 @@
+# Yōsé，小 Yaʿăqov 的兄弟
+
+## 读音
+
+*yo-SÊ*——重音在 *SÊ*。
+
+- *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς）。希腊文写的是一个希伯来名字的音，大概是 *Yōséf* 的简短形式，意思是“他添加”。而且，*马可福音* 写 Iōsēs 的地方，*马太福音* 27:56 写的是 [[Iosekh|Iōsēf]]。
+
+## 因母亲才为人所知
+
+从 [[Galil|Gālīl]] 起，就有很多女人跟着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]，其中好几个都叫 Miřyām。总要把她们分开。有一个是“*小 [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] 和 Yōsé 的母亲*”（*马可福音* 15:40）。
+
+Yōsé 的用处只有这个：说明讲的是[[Miryam-mere-de-Yaʿaqov-et-de-Yose|哪一个 Miřyām]]。过了几节，他的名字就够用了：“*Yōsé 的母亲 [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]*”看着身体放在哪里（*马可福音* 15:47）。他自己始终没有露面。那天他在不在 [[Yerushalayim|Yəřūshālayim]]，文本没有说。
+
+## 另一个 Yōsé
+
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 也有一个兄弟叫 [[Yose-frere-de-Yeshuaʿ|Yōsé]]，还有一个叫 [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]]（*马可福音* 6:3）。他们的母亲同样叫 [[Miryam-mère-de-Yeshuaʿ|Miřyām]]。这三个名字都很常见。文本没有一处说他们是同一家人。
+
+## 另见
+
+家人：母亲 [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]。
+
+兄弟：小 [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]]，也许是 [[Ḥalfay]] 的儿子。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Yose-frere-de-Yeshuaʿ|Yōsé，Yéshūaʿ 的兄弟]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 2500。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · יוֹסֵי
+
+新约是希腊文的，只这样写这个名字：Ἰωσῆς。这里给出的希伯来文，是站在它背后的那个名字。

@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yədīʿăʾél* / יְדִיעֲאֵל) joins the verb *yādaʿ*, to know, and **ʾÉl**, God. It can be understood as “the one who knows God” or “the one whom God knows”.
 
 ## The counselor's brother
 
-Yədīʿăʾél is the second son of [[Meshelemyahu|Məshèlèmyāhū]], a gatekeeper of the family of Qořaḥ (*1 Chronicles* 26:2). The eldest, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], is known for his good advice, and he receives a gate of his own, on the north (*1 Chronicles* 26:14). Of the second, only his rank is told. He is counted among the eighteen sons and brothers of this house, “*men of worth*” (*1 Chronicles* 26:9).
+Yədīʿăʾél is the second son of [[Meshelemyahu|Məshèlèmyāhū]], a gatekeeper of the family of [[Qoraḥ|Qořaḥ]] (*1 Chronicles* 26:2). The eldest, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], is known for his good advice, and he receives a gate of his own, on the north (*1 Chronicles* 26:14). Of the second, only his rank is told. He is counted among the eighteen sons and brothers of this house, “*men of worth*” (*1 Chronicles* 26:9).
 
 ## See also
 

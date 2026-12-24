@@ -8,17 +8,17 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). Se reconoce en él el verbo *shāmaʿ*, «oír». El sentido exacto del nombre no es seguro.
 
 ## Del lado bueno
 
-Cuando [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclama rey antes de la muerte de Dāwid, un Shimʿī está entre los que no lo siguen (*1 Reyes* 1:8).
+Cuando [[ʾAdoniyyah|ʾĂdoniyyāhū]] se proclama rey antes de la muerte de [[Dawid|Dāwid]], un Shimʿī está entre los que no lo siguen (*1 Reyes* 1:8).
 
-Bajo Shəlomoh, doce administradores alimentan la casa del rey, cada uno un mes al año. El de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] es «*Shimʿī, hijo de ʾÉlāʾ*» (*1 Reyes* 4:18). Es quizá el mismo hombre, recompensado por su fidelidad. El primer versículo no da el nombre de su padre.
+Bajo [[Shelomoh|Shəlomoh]], doce administradores alimentan la casa del rey, cada uno un mes al año. El de [[Binyamin|Binyāmin]] es «*Shimʿī, hijo de [[ʾElaʾ|ʾÉlāʾ]]*» (*1 Reyes* 4:18). Es quizá el mismo hombre, recompensado por su fidelidad. El primer versículo no da el nombre de su padre.
 
-No hay que confundirlo con [[Shimʿi-fils-de-Geraʾ|el otro Shimʿī]], que había maldecido a Dāwid.
+No hay que confundirlo con [[Shimʿi-fils-de-Geraʾ|el otro Shimʿī]], que había maldecido a [[Dawid|Dāwid]].
 
 ## Ver también
 

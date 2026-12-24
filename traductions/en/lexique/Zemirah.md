@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəmīřāh* / זְמִירָה). The name is connected with a word that means “song”.
 
 ## At the head of the list
 
-Zəmīřāh is the first named of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chronicles* 7:8). All are from the tribe of Binyāmin. They were registered with their descendants, fighters: 20,200 men in all (*1 Chronicles* 7:9).
+Zəmīřāh is the first named of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Chronicles* 7:8). All are from the tribe of [[Binyamin|Binyāmin]]. They were registered with their descendants, fighters: 20,200 men in all (*1 Chronicles* 7:9).
 
 No one else is called Zəmīřāh in the Bible. In spite of his name, we are not told that he sang.
 

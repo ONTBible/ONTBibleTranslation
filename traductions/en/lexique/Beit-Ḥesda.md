@@ -8,11 +8,11 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Béth-Ḥèsdāʾ*), which English calls Bethesda. *John* 5:2 says that the place is called so ==“in Hebrew”==, without saying what the name means. It is most often read as *béth ḥèsdāʾ*, in Aramaic — ==the house of **ḥèsèd**==, the faithfulness you owe to those you are bound to.
 
-But ==the name itself is not certain==, and the ONT does not decide. The Greek manuscripts of this verse do not all write it alike. The editions divide: some print *Bēthesda*, others *Bēthzatha*, and some manuscripts even have *Bēthsaida*. A copper scroll found at Qumrân, a list of treasure hiding places, also names a place that most scholars recognize as this one.
+But ==the name itself is not certain==, and the ONT does not decide. The Greek manuscripts of this verse do not all write it alike. The editions divide: some print *Bēthesda*, others *Bēthzatha*, and some manuscripts even have [[Beit-Tsaida|Bēthsaida]]. A copper scroll found at Qumrân, a list of treasure hiding places, also names a place that most scholars recognize as this one.
 
 ## What the text does with it
 
@@ -24,7 +24,7 @@ Under the porticoes, ==a crowd lying down==: the blind, the lame, the paralyzed,
 
 There is a man there who has been ill for thirty-eight years. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sees him lying there, and asks him: ==“do you want to become well?”== The man does not answer yes. He answers that ==he has no one==: “I have no man to throw me into the pool when the water is stirred; by the time I get there, another goes down before me.”
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to him: “get up, take your mat, and walk.” And the man gets up, takes his mat, and walks. ==It was a Shabbat==, and that is what they at once hold against him: carrying his mat (*John* 5:1-16).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to him: “get up, take your mat, and walk.” And the man gets up, takes his mat, and walks. ==It was a Sabbath==, and that is what they at once hold against him: carrying his mat (*John* 5:1-16).
 
 If the name is indeed *Béth-Ḥèsdāʾ*, the story sets side by side ==a house that has **ḥèsèd** in its name, and a man who says he has no one==. *John* does not comment on it.
 

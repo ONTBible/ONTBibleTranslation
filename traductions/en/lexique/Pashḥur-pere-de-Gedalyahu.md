@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). We do not know what this name means.
 
 ## Two Pashḥūřs in a single verse
 
-*Jeremiah* 38:1 names “*Gədalyāhū son of Pashḥūř*”, and, a little further on, “*Pashḥūř son of Malkiyyāh*”. The first is the father of [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]; the second belongs to the group that wants Yiřməyāhū dead.
+*Jeremiah* 38:1 names “[[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]] *son of Pashḥūř*”, and, a little further on, “[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]] *son of [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh]]*”. The first is the father of [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]; the second belongs to the group that wants [[Yirmeyahu|Yiřməyāhū]] dead.
 
-Is Gədalyāhū's father Pashḥūř son of ʾImméř, the **kohén** who had put Yiřməyāhū in the stocks? The son would then have carried on his father's quarrel. It is possible, but the text does not say so.
+Is [[Gedalyahu-fils-de-Pashḥur|Gədalyāhū]]'s father [[Pashḥur-fils-d-ʾImmer|Pashḥūř]] son of [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]], the **kohén** who had put [[Yirmeyahu|Yiřməyāhū]] in the stocks? The son would then have carried on his father's quarrel. It is possible, but the text does not say so.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ss*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Yissākhāř* / יִשָּׂשכָר). We hear in it *sākhāř*, wages. At the birth of the first [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], son of Yaʿăqov, his mother Léʾāh plays on this word: “*God has given me my wages*” (*Genesis* 30:18).
+(*Yissākhāř* / יִשָּׂשכָר). We hear in it *sākhāř*, wages. At the birth of the first [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], his mother [[Leʾah|Léʾāh]] plays on this word: “*God has given me my wages*” (*Genesis* 30:18).
 
 ## The name of a tribe, borne by a gatekeeper
 
-The first Yissākhāř gave his name to one of the tribes of Yisřāʾél. This one is not from that tribe. He is counted with the people of Léwī, who serve at the sanctuary. The seventh son of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], he guards the gates with his father and his seven brothers (*1 Chronicles* 26:5).
+The first Yissākhāř gave his name to one of the tribes of [[Yisraʾel|Yisřāʾél]]. This one is not from that tribe. He is counted with the people of [[Lewi|Léwī]], who serve at the sanctuary. The seventh son of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], he guards the gates with his father and his seven brothers (*1 Chronicles* 26:5).
 
 ## See also
 

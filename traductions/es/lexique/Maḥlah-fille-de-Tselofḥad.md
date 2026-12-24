@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maḥlāh* / מַחְלָה). No se sabe bien qué significa este nombre. Se parece al verbo *ḥālāh*, estar enfermo.
 
@@ -19,13 +19,13 @@ Su padre murió en el desierto, sin hijos varones. El país se va a repartir ent
 
 ## «¿Por qué desaparecería su shém?»
 
-Las cinco hermanas están de pie ante Moshèh, ante el **kohén** ʾÈlʿāzāř, ante los jefes y toda la asamblea. Dicen juntas: «*¿Por qué el **shém** de nuestro padre sería cortado de en medio de su familia, porque no tiene hijo?*» (*Números* 27:4). Quieren una tierra.
+Las cinco hermanas están de pie ante [[Mosheh|Moshèh]], ante el **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], ante los jefes y toda la asamblea. Dicen juntas: «*¿Por qué el **shém** de nuestro padre sería cortado de en medio de su familia, porque no tiene hijo?*» (*Números* 27:4). Quieren una tierra.
 
-Moshèh no responde él mismo. Lleva la causa de ellas ante **YHWH**, que responde: «*Las hijas de Tsəlofḥād hablan con razón*» (*Números* 27:7).
+[[Mosheh|Moshèh]] no responde él mismo. Lleva la causa de ellas ante **YHWH**, que responde: «*Las hijas de [[Tselofḥad|Tsəlofḥād]] hablan con razón*» (*Números* 27:7).
 
 ## Casada dentro de la familia
 
-Más tarde les piden que se casen dentro de su tribu, para que la tierra no salga de ella. Maḥlāh y sus hermanas se casan con hijos de sus tíos (*Números* 36:11). En Kənaʿan, reciben su parte (*Josué* 17:4).
+Más tarde les piden que se casen dentro de su tribu, para que la tierra no salga de ella. Maḥlāh y sus hermanas se casan con hijos de sus tíos (*Números* 36:11). En [[Kenaʿan|Kənaʿan]], reciben su parte (*Josué* 17:4).
 
 ## Ver también
 

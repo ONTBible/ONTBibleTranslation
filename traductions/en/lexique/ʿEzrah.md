@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿÈzřāh* / עֶזְרָה). The name means “help”.
 
@@ -16,7 +16,7 @@
 
 The line begins without a link to what comes before: “*and the son of ʿÈzřāh*”, then come four names (*1 Chronicles* 4:17). The Hebrew does write “*son*” in the singular.
 
-We know neither from whom ʿÈzřāh descends, nor where he lived. One of his sons, [[Mered|Mèřèd]], married the daughter of a Pařʿoh. The name is pronounced like that of the scribe ʿÈzřāʾ, who came back from Bāvèl. Only the last letter changes.
+We know neither from whom ʿÈzřāh descends, nor where he lived. One of his sons, [[Mered|Mèřèd]], married the daughter of a [[Parʿoh-pere-de-Bityah|Pařʿoh]]. The name is pronounced like that of the scribe [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], who came back from [[Bavel|Bāvèl]]. Only the last letter changes.
 
 ## See also
 

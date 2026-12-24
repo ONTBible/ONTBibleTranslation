@@ -6,7 +6,7 @@ No story shows her. We know that [[Kefaʾ|Kéfāʾ]] is married because [[Yeshua
 
 ## On the roads
 
-She reappears years later, in a letter from Shāʾūl to the people of Korinthos. In it he defends the rights of those who travel to carry the news. He asks: “*Do we not have the right to take with us a sister, a wife, like the other **shəlīḥīm**, the brothers of the Lord and Kéfāʾ?*” (*1 Corinthians* 9:5). The **shəlīḥīm** are those who are sent. “Sister” means that she too leans on Yéshūaʿ. So she went with her husband on his travels. Shāʾūl does not say where they went, or what she did there.
+She reappears years later, in a letter from [[Shaʾul-de-Tarsos|Shāʾūl]] to the people of [[Korinthos]]. In it he defends the rights of those who travel to carry the news. He asks: “*Do we not have the right to take with us a sister, a wife, like the other **shəlīḥīm**, the brothers of the Lord and [[Kefaʾ|Kéfāʾ]]?*” (*1 Corinthians* 9:5). The **shəlīḥīm** are those who are sent. “Sister” means that she too leans on [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. So she went with her husband on his travels. [[Shaʾul-de-Tarsos|Shāʾūl]] does not say where they went, or what she did there.
 
 ## How we know this
 

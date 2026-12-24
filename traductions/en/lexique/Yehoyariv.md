@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yəhōyāřīv* / יְהוֹיָרִיב) means “**YHWH** defends the cause”, as someone is defended in a trial.
 
 ## The first name drawn
 
-Twenty-four families of **kohănīm** are waiting. They will all serve in the house of **YHWH**, but an order is needed. So that no one is favored, lots are drawn. “*The first lot came out for Yəhōyāřīv*” (*1 Chronicles* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] writes it at the top of his list. After the return from Bāvèl, the same name, a little shortened to Yōyāřīv, is still borne by a family of **kohănīm** (*Nehemiah* 12:19).
+Twenty-four families of **kohănīm** are waiting. They will all serve in the house of **YHWH**, but an order is needed. So that no one is favored, lots are drawn. “*The first lot came out for Yəhōyāřīv*” (*1 Chronicles* 24:7). [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]] writes it at the top of his list. After the return from [[Bavel|Bāvèl]], the same name, a little shortened to [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]], is still borne by a family of **kohănīm** (*Nehemiah* 12:19).
 
 ## How we know this
 

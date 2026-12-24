@@ -8,11 +8,11 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Pāʾřān* / פָּארָן), a desert south of [[Kenaʿan|Kənaʿan]], in the direction of [[Sinai|Sīnay]]. We do not know what the name means.
 
-Where does it begin, where does it end? The text does not draw its edges. It names it near [[Qādésh]] (*Numbers* 13:26), on the road to [[Mitsřayim]] (*1 Kings* 11:18), and as far as the side of Yəhūdāh. ==It is a wide name, like the desert itself.==
+Where does it begin, where does it end? The text does not draw its edges. It names it near [[Qādésh]] (*Numbers* 13:26), on the road to [[Mitsřayim]] (*1 Kings* 11:18), and as far as the side of [[Yehudah|Yəhūdāh]]. ==It is a wide name, like the desert itself.==
 
 ## The desert of those who no longer have a place
 
@@ -23,11 +23,11 @@ It first appears in a place name, [[ʾÉl Pāʾřān]], where the army of the ki
 Others pass through after him:
 
 - the people who came out of [[Mitsřayim]] camp there, and it is from there that the scouts set out (*Numbers* 12:16 and 13:3);
-- Dāwid goes down there, when Shəmūʾél dies (*1 Samuel* 25:1).
+- [[Dawid|Dāwid]] goes down there, when [[Shemuʾel|Shəmūʾél]] dies (*1 Samuel* 25:1).
 
 And two poems see **YHWH** coming from this side. “*He shone out from Mount Pāʾřān*” (*Deuteronomy* 33:2); *Habakkuk* 3:3 says almost the same thing. ==The desert of the wanderers is also the one the light comes from.==
 
-The verses do not make this connection themselves. The ancient teachers did. The *Sifré* tells that before giving the *Tōřāh* to Yisřāʾél, God went to offer it to the other peoples, and among them to the sons of [[Yishmāʿéʾl]]. Rashi recognizes this visit in the verse: at Mount Pāʾřān, “*he went there, and he opened to the sons of Yishmāʿéʾl, so that they might receive it*”. They refused, he says. But the door had been opened to them, in their own home.
+The verses do not make this connection themselves. The ancient teachers did. The *Sifré* tells that before giving the *Tōřāh* to [[Yisraʾel|Yisřāʾél]], God went to offer it to the other peoples, and among them to the sons of [[Yishmāʿéʾl]]. Rashi recognizes this visit in the verse: at Mount Pāʾřān, “*he went there, and he opened to the sons of [[Yishmaʿeʾl|Yishmāʿéʾl]], so that they might receive it*”. They refused, he says. But the door had been opened to them, in their own home.
 
 ## See also
 

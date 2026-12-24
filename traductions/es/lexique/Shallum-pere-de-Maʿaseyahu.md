@@ -9,15 +9,15 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallum* / שַׁלֻּם) se relaciona con una palabra que significa «lo que se devuelve a alguien». El sentido no es seguro.
 
 ## A la entrada de la casa
 
-Su hijo [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]] tiene una sala en la casa de **YHWH**, justo debajo de aquella donde se ofrece vino a los Řékhāvīm. Las palabras «*guardián del umbral*» siguen al nombre de Shallum (*Jeremías* 35:4). Pueden hablar de él, o de su hijo.
+Su hijo [[Maʿaseyahu-fils-de-Shallum-le-gardien-du-seuil|Maʿăséyāhū]] tiene una sala en la casa de **YHWH**, justo debajo de aquella donde se ofrece vino a los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. Las palabras «*guardián del umbral*» siguen al nombre de Shallum (*Jeremías* 35:4). Pueden hablar de él, o de su hijo.
 
-Una familia de guardianes de la entrada llevaba justamente este nombre: *1 Crónicas* 9:19 cita a un Shallum que guarda los umbrales de la tienda. El texto no relaciona a los dos hombres.
+Una familia de guardianes de la entrada llevaba justamente este nombre: *1 Crónicas* 9:19 cita a un [[Shallum-fils-de-Qoreʾ|Shallum]] que guarda los umbrales de la tienda. El texto no relaciona a los dos hombres.
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 *ʾĂřāřāt* (*ʾĂřāřāt* / אֲרָרָט) is not a Hebrew word. It is the name of ==a real kingdom==, which the Assyrians called *Urartu*. It lay in high mountains, around Lake Van, in the east of today's Turkey. For a long time it was the great rival of Assyria.
 
@@ -28,7 +28,7 @@ Imagine the silence that follows. Five months on the water, then a dull thud und
 
 ## The land, later
 
-The name comes back three times. The sons of the king of Assyria Sanḥéřīv kill their father, then “*they fled to the land of ʾĂřāřāt*” (*2 Kings* 19:37; *Isaiah* 37:38). Taking refuge with the old rival was a good choice. And *Jeremiah* 51:27 calls this kingdom, with others, to march against [[Bāvèl]].
+The name comes back three times. The sons of the king of Assyria [[Sanḥeriv|Sanḥéřīv]] kill their father, then “*they fled to the land of ʾĂřāřāt*” (*2 Kings* 19:37; *Isaiah* 37:38). Taking refuge with the old rival was a good choice. And *Jeremiah* 51:27 calls this kingdom, with others, to march against [[Bāvèl]].
 
 ## See also
 

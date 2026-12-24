@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*ʿAdřīʾél* / עַדְרִיאֵל). El final del nombre es **ʾÉl**. El principio se parece a la palabra *ʿédèř*, «rebaño»: el nombre querría decir «rebaño de **ʾÉl**». No es seguro.
 
 ## El marido de la hija prometida
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]] había prometido su hija mayor, [[Merav|Méřav]], a Dāwid. En el momento de dársela, se la da a ʿAdřīʾél (*1 Samuel* 18:19). El texto no explica este cambio. Solo dice que el hombre es de Məḥolāh.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] había prometido su hija mayor, [[Merav|Méřav]], a [[Dawid|Dāwid]]. En el momento de dársela, se la da a ʿAdřīʾél (*1 Samuel* 18:19). El texto no explica este cambio. Solo dice que el hombre es de [[ʾAvel-Meḥolah|Məḥolāh]].
 
-Mucho más tarde, ʿAdřīʾél pierde a sus cinco hijos el mismo día. Dāwid los entrega a la gente de Givʿōn, que reclamaba justicia contra la casa de Shāʾūl (*2 Samuel* 21:8). No se sabe si él vivía todavía.
+Mucho más tarde, ʿAdřīʾél pierde a sus cinco hijos el mismo día. [[Dawid|Dāwid]] los entrega a la gente de [[Givʿon|Givʿōn]], que reclamaba justicia contra la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*2 Samuel* 21:8). No se sabe si él vivía todavía.
 
 ## Ver también
 

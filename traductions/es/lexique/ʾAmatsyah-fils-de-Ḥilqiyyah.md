@@ -8,13 +8,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmatsyāh* / אֲמַצְיָה). El nombre significa «Yāh ha sido poderoso». Yāh es una forma corta de **YHWH**.
 
 ## El mismo verbo, dos veces en la familia
 
-Este ʾĂmatsyāh es un antepasado del cantor ʾÉthān, en la tribu de Léwī (*1 Crónicas* 6:30 (6:45)). Su padre es [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], y su abuelo se llama ʾAmtsī (*1 Crónicas* 6:31 (6:46)).
+Este ʾĂmatsyāh es un antepasado del cantor [[ʾEtan-fils-de-Qishi|ʾÉthān]], en la tribu de [[Lewi|Léwī]] (*1 Crónicas* 6:30 (6:45)). Su padre es [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]], y su abuelo se llama [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Crónicas* 6:31 (6:46)).
 
 ʾAmtsī y ʾĂmatsyāh vienen del mismo verbo, *ʾāmats*, «ser fuerte». El nieto lleva, pues, casi el nombre de su abuelo, con Yāh de más.
 

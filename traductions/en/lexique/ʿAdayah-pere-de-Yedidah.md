@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה). The name means “Yāh has adorned himself”, as one puts on a jewel. *Yāh* is a short form of **YHWH**.
 
 ## The man of Botsqath
 
-ʿĂdāyāh lives in Botsqath. It is a town of Yəhūdāh, mentioned elsewhere between Lākhīsh and ʿÈglōn (*Joshua* 15:39). His daughter [[Yedidah|Yədīdāh]] married the **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
+ʿĂdāyāh lives in [[Botsqat|Botsqath]]. It is a town of [[Yehudah|Yəhūdāh]], mentioned elsewhere between [[Lakhish|Lākhīsh]] and [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Joshua* 15:39). His daughter [[Yedidah|Yədīdāh]] married the **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 
 Their son [[Yoʾshiyyahu|Yoʾshiyyāhū]] becomes **mèlèkh** at eight years old. So ʿĂdāyāh is the grandfather of a child king. We know him only through this sentence (*2 Kings* 22:1).
 

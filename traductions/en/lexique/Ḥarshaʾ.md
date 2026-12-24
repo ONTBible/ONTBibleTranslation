@@ -9,13 +9,13 @@
 - *sh*: as in “ship”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Ḥařshāʾ* / חַרְשָׁא): we do not know what this name means.
 
 ## A family and a place
 
-The sons of Ḥařshāʾ are Temple servants. They return from Bāvèl after the sons of [[Meḥidaʾ|Məḥīdāʾ]] (*Ezra* 2:52; *Nehemiah* 7:54). A few lines further on, the same book names a place in the land of Bāvèl from which other travelers set out: Tél Ḥařshāʾ, “the mound of Ḥařshāʾ” (*Ezra* 2:59). The name is the same. The text does not say whether the family came from there.
+The sons of Ḥařshāʾ are Temple servants. They return from [[Bavel|Bāvèl]] after the sons of [[Meḥidaʾ|Məḥīdāʾ]] (*Ezra* 2:52; *Nehemiah* 7:54). A few lines further on, the same book names a place in the land of [[Bavel|Bāvèl]] from which other travelers set out: [[Tel-Ḥarshaʾ|Tél Ḥařshāʾ]], “the mound of Ḥařshāʾ” (*Ezra* 2:59). The name is the same. The text does not say whether the family came from there.
 
 ## How we know this
 

@@ -8,17 +8,17 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). No se sabe qué significa este nombre. Hombres y mujeres lo llevan en la Biblia.
 
 ## Una hija de mèlèkh
 
-Entre las mujeres con las que Dāwid se casó antes de reinar en Yəřūshālayim, Maʿăkhāh es la única cuyo padre es **mèlèkh**. [[Talmay-roi-de-Geshur|Talmay]] reina en Gəshūř, un pequeño reino del país de ʾĂřām (*2 Samuel* 3:3).
+Entre las mujeres con las que [[Dawid|Dāwid]] se casó antes de reinar en [[Yerushalayim|Yəřūshālayim]], Maʿăkhāh es la única cuyo padre es **mèlèkh**. [[Talmay-roi-de-Geshur|Talmay]] reina en [[Geshur|Gəshūř]], un pequeño reino del país de [[ʾAram|ʾĂřām]] (*2 Samuel* 3:3).
 
-Le da a Dāwid su tercer hijo, [[ʾAvshalom|ʾAvshālōm]]. A la bella Tāmāř la llaman hermana de ʾAvshālōm. De ahí se concluye que es también hija de Maʿăkhāh.
+Le da a [[Dawid|Dāwid]] su tercer hijo, [[ʾAvshalom|ʾAvshālōm]]. A la bella [[Tamar-fille-de-Dawid|Tāmāř]] la llaman hermana de [[ʾAvshalom|ʾAvshālōm]]. De ahí se concluye que es también hija de Maʿăkhāh.
 
-Cuando ʾAvshālōm tenga que huir de su padre, irá a Gəshūř, a la familia de su madre.
+Cuando [[ʾAvshalom|ʾAvshālōm]] tenga que huir de su padre, irá a [[Geshur|Gəshūř]], a la familia de su madre.
 
 ## Ver también
 

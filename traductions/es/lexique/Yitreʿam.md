@@ -10,15 +10,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yithřəʿām* / יִתְרְעָם). Se reconoce ahí *yèthèř*, «lo que sobrepasa, lo que hay de más», y *ʿam*, «pueblo». El nombre quizá significa «abundancia del pueblo».
 
 ## El último nacido en Ḥèvřōn
 
-[[Dawid|Dāwid]] reina primero siete años y seis meses en Ḥèvřōn. Allí nacen seis hijos. Yithřəʿām es el sexto (*2 Samuel* 3:5), y su madre es [[ʿEglah|ʿÈglāh]].
+[[Dawid|Dāwid]] reina primero siete años y seis meses en [[Ḥevron|Ḥèvřōn]]. Allí nacen seis hijos. Yithřəʿām es el sexto (*2 Samuel* 3:5), y su madre es [[ʿEglah|ʿÈglāh]].
 
-Después de él, la familia cambia de ciudad. Los hijos siguientes de Dāwid nacen en Yəřūshālayim, y empieza otra lista. A Yithřəʿām no se lo vuelve a nombrar nunca, salvo en el recordatorio de *1 Crónicas* 3:3.
+Después de él, la familia cambia de ciudad. Los hijos siguientes de [[Dawid|Dāwid]] nacen en [[Yerushalayim|Yəřūshālayim]], y empieza otra lista. A Yithřəʿām no se lo vuelve a nombrar nunca, salvo en el recordatorio de *1 Crónicas* 3:3.
 
 ## Ver también
 

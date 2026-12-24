@@ -7,15 +7,15 @@
 - *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Lusanias* / Λυσανίας). It is a Greek name, made from *lusis*, the act of untying, and *ania*, sorrow: “the one who puts an end to sorrow”.
 
-## The last of the four rulers
+## The last of the three tetrarchs
 
-*Luke* wants to say in what year [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] began to speak in the desert. He names the emperor, the governor [[Pilatos]], then three tetrarchs, that is, minor princes placed under the authority of Rōmē.
+*Luke* wants to say in what year [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] began to speak in the desert. He names the emperor, the governor [[Pilatos]], then three tetrarchs, that is, minor princes placed under the authority of [[Rome|Rōmē]].
 
-Lusanias is the third. He holds Abilēnē (*Luke* 3:1), a mountain region in the north of the country, toward Dammèsèq. No other verse speaks of him, or of his region.
+Lusanias is the third. He holds [[Abilene|Abilēnē]] (*Luke* 3:1), a mountain region in the north of the country, toward [[Dammeseq|Dammèsèq]]. No other verse speaks of him, or of his region.
 
 ## How we know this
 

@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shīzāʾ* / שִׁיזָא). No se sabe qué significa este nombre.
 
 ## El padre del jefe de los Řəʾūvénī
 
-Shīzāʾ pertenece a la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], que vive a oriente del Yařdén. Řəʾūvén era el hijo mayor de Yaʿăqov.
+Shīzāʾ pertenece a la tribu de [[Reʾuven|Řəʾūvén]], que vive a oriente del [[Yarden|Yařdén]]. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] era el hijo mayor de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-A Shīzāʾ se lo conoce por su hijo [[ʿAdinaʾ|ʿĂdīnāʾ]], que vino a luchar al lado de Dāwid con treinta hombres (*1 Crónicas* 11:42). El nombre no se encuentra en ningún otro lugar de la Biblia, y nadie ha podido explicarlo. Termina en la letra alef, como el de su hijo.
+A Shīzāʾ se lo conoce por su hijo [[ʿAdinaʾ|ʿĂdīnāʾ]], que vino a luchar al lado de [[Dawid|Dāwid]] con treinta hombres (*1 Crónicas* 11:42). El nombre no se encuentra en ningún otro lugar de la Biblia, y nadie ha podido explicarlo. Termina en la letra alef, como el de su hijo.
 
 ## Ver también
 

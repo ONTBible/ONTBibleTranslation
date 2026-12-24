@@ -4,11 +4,11 @@
 
 *si-NAI* — el acento va en *NAI*.
 
-## El shém
+## El **Shém**
 
-(*Sīnay* / סִינַי) — el nombre de una montaña en el desierto. ==No se sabe qué quería decir==, y tampoco se sabe con certeza cuál es. La tradición señala el Yebel Musa, «la montaña de Moshèh». Otros estudiosos la han buscado en otra parte.
+(*Sīnay* / סִינַי) — el nombre de una montaña en el desierto. ==No se sabe qué quería decir==, y tampoco se sabe con certeza cuál es. La tradición señala el Yebel Musa, «la montaña de [[Mosheh|Moshèh]]». Otros estudiosos la han buscado en otra parte.
 
-El corpus la llama también *Ḥořév*.
+El corpus la llama también [[Ḥorev|Ḥořév]].
 
 ## Un pueblo al que se llama
 
@@ -36,7 +36,7 @@ Las dos escenas están escritas con las mismas palabras. En el Sīnay, la **kāv
 
 Y mucho más tarde, en la *Bəřīth Ḥădāshāh*, la asamblea del desierto y la de los discípulos llevarán la misma palabra griega, *ekklēsia*. Es la que la Septuaginta emplea más a menudo para **qāhāl**.
 
-Una montaña, luego una tienda. El fin, en cambio, ya se había dicho: «*moraré en medio de los hijos de Yisřāʾél*» (*Éxodo* 29:45). ==La cima no era la meta.==
+Una montaña, luego una tienda. El fin, en cambio, ya se había dicho: «*moraré en medio de los hijos de [[Yisraʾel|Yisřāʾél]]*» (*Éxodo* 29:45). ==La cima no era la meta.==
 
 ## Ver también
 

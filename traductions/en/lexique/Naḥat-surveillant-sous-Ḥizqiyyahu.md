@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Naḥath* / נַחַת). The same word exists in Hebrew and means “calm”, “rest”.
 
 ## The third overseer
 
-Naḥath is placed between [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] and [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] in the list of the ten men who watch over the storerooms of the Temple (*2 Chronicles* 31:13). The other [[Naḥat-fils-de-Reʿuʾel|Naḥath]] in the Bible is not of Yisřāʾél: he is a grandson of ʿÉsāw (*Genesis* 36:13). This one serves under [[Ḥizqiyyahu|Ḥizqiyyāhū]], in a Temple that has just reopened. His family is not known.
+Naḥath is placed between [[ʿAzazyahu-surveillant-sous-Ḥizqiyyahu|ʿĂzazyāhū]] and [[ʿAsahʾel-surveillant-sous-Ḥizqiyyahu|ʿĂsāhʾél]] in the list of the ten men who watch over the storerooms of the Temple (*2 Chronicles* 31:13). Another [[Naḥat-fils-de-Reʿuʾel|Naḥath]] in the Bible is not of [[Yisraʾel|Yisřāʾél]]: he is a grandson of [[ʿEsaw|ʿÉsāw]] (*Genesis* 36:13). This one serves under [[Ḥizqiyyahu|Ḥizqiyyāhū]], in a Temple that has just reopened. His family is not known.
 
 ## The same name
 

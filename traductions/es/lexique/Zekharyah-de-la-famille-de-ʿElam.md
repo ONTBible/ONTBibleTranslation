@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. Yāh es una forma corta de **YHWH**.
 
 ## Tres Zəkhařyāh alrededor de ʿÈzřāʾ
 
-Cuando ʿÈzřāʾ sube de Bāvèl a Yəřūshālayim, dos Zəkhařyāh hacen el camino con él. [[Zekharyah-de-la-famille-de-Parʿosh|Uno]] trae a 150 hombres de la familia de Pařʿosh, [[Zekharyah-fils-de-Bevay|el otro]] a 28 hombres de la de Bévay (*Esdras* 8:3 y 8:11). El Zəkhařyāh de esta ficha es de una tercera familia, la de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]. Aparece una sola vez, segundo de los seis hombres de ʿÉlām casados con extranjeras (*Esdras* 10:26).
+Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sube de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]], dos Zəkhařyāh hacen el camino con él. [[Zekharyah-de-la-famille-de-Parʿosh|Uno]] trae a 150 hombres de la familia de [[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]], [[Zekharyah-fils-de-Bevay|el otro]] a 28 hombres de la de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]] (*Esdras* 8:3 y 8:11). El Zəkhařyāh de esta ficha es de una tercera familia, la de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]. Aparece una sola vez, segundo de los seis hombres de [[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]] casados con extranjeras (*Esdras* 10:26).
 
 ## El mismo nombre
 

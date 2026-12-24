@@ -9,7 +9,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) — a verb, and *Yāhū*. But ==which verb? The name does not say==, and the ONT does not decide. Some read in it *řūm* (רוּם) — ==**YHWH** raises up==. Some also read *řāmāh* (רָמָה), the verb for what is thrown, the one for the horse and its rider thrown into the sea: ==**YHWH** throws==, or ==**YHWH** founds==, as a cornerstone is set down. Still others understand ==**YHWH** unties==.
 
@@ -17,7 +17,7 @@ All the readings tell of something **YHWH** does, and ==none speaks of the one w
 
 ## The child who does not know how to speak
 
-He is the son of Ḥilqiyyāhū, ==from a family of **kohén**== settled at [[ʿAnatot|ʿĂnāthōth]], in the land of [[Binyāmīn]], about an hour's walk north of [[Yerushalayim|Yəřūshālayim]] (*Jeremiah* 1:1). The word comes to him in the thirteenth year of King [[Yoʾshiyyāhū]].
+He is the son of [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]], ==from a family of **kohén**== settled at [[ʿAnatot|ʿĂnāthōth]], in the land of [[Binyāmin]], about an hour's walk north of [[Yerushalayim|Yəřūshālayim]] (*Jeremiah* 1:1). The word comes to him in the thirteenth year of King [[Yoʾshiyyāhū]].
 
 It begins before him: “*before I shaped you in the womb, I knew you*” — *yātsař*, what the potter does, and *yādaʿ*, to know from the inside. “*I have set you as* **nāvīʾ** *for the* **gōyim**” (*Jeremiah* 1:5).
 
@@ -29,9 +29,9 @@ Then a lesson. “*What do you see?*” — a branch of an almond tree, *shāqé
 
 His task fits into six verbs, ==four to undo and two to make==: tear out, pull down, destroy, overturn — build, plant (*Jeremiah* 1:10). He will spend almost his whole life in the first four.
 
-He announces the fall of the city for forty years, under five kings. He is beaten, put in the stocks, lowered with ropes into a cistern without water where ==he sinks into the mud== (*Jeremiah* 38:6). A foreigner, ʿÈvèd-Mèlèkh the Kūshī, pulls him out of it with old rags.
+He announces the fall of the city for forty years, under five kings. He is beaten, put in the stocks, lowered with ropes into a cistern without water where ==he sinks into the mud== (*Jeremiah* 38:6). A foreigner, [[ʿEved-Melekh|ʿÈvèd Mèlèkh]] the Kūshī, pulls him out of it with old rags.
 
-One day, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] announces before all the people that the exile will end in two years. Yiřməyāhū answers “*ʾāmén*”: let it be so, if it is true (*Jeremiah* 28:6). Then Ḥănanyāh takes from him the wooden yoke he was wearing on his neck, and breaks it. ==He answers nothing, and goes away== (28:10-11). Then the word comes to him, and he goes back to say it: in place of the wood, ==a yoke of iron== (28:13).
+One day, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] announces before all the people that the exile will end in two years. Yiřməyāhū answers “*ʾāmén*”: let it be so, if it is true (*Jeremiah* 28:6). Then [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] takes from him the wooden yoke he was wearing on his neck, and breaks it. ==He answers nothing, and goes away== (28:10-11). Then the word comes to him, and he goes back to say it: in place of the wood, ==a yoke of iron== (28:13).
 
 And during the siege, ==he buys a field== at [[ʿAnatot|ʿĂnāthōth]], ==in a land already lost==. He weighs out the silver, writes the deed, seals it before witnesses, and has [[Bāřūkh]] put it in a clay **kəlī**, ==so that it will last many days==. The text says why: “*houses, fields and vineyards will be bought again in this land*” (*Jeremiah* 32:15).
 

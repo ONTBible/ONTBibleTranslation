@@ -4,13 +4,13 @@
 
 *ee-oh-DAH* — the stress is on *DAH*.
 
-## The shém
+## The **Shém**
 
 (*Iōda* / Ἰωδά). We do not know what this name means. The beginning may be *Yō*, a short form of **YHWH**; the rest remains obscure.
 
 ## The great-grandson of Zəřubbāvèl
 
-With Iōda, the list comes very close to the return from Bāvèl. His father is [[Yoḥanan-fils-de-Resa|Yōḥānān]], his grandfather [[Resa|Rēsa]], and Rēsa's father is [[Zerubbavel|Zəřubbāvèl]] (*Luke* 3:26-27).
+With Iōda, the list comes very close to the return from [[Bavel|Bāvèl]]. His father is [[Yoḥanan-fils-de-Resa|Yōḥānān]], his grandfather [[Resa|Rēsa]], and [[Resa|Rēsa]]'s father is [[Zerubbavel|Zəřubbāvèl]] (*Luke* 3:26-27).
 
 So he would have lived under the kings of Persia. *Luke* gives only his name.
 

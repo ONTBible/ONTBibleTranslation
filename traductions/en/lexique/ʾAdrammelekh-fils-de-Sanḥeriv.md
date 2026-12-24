@@ -9,15 +9,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). The name may mean “Adar is prince”, Adar being a god. A god of the people of Səfařwayim is also called ʾAdřammèlèkh: they burned their children for him (*2 Kings* 17:31).
+(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). The name may mean “Adar is prince”, Adar being a god. A god of the people of [[Sefarwayim|Səfařwayim]] is also called [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]: they burned their children for him (*2 Kings* 17:31).
 
 ## He kills his father
 
-[[Sanḥeriv|Sanḥéřīv]] has come back to Nīnəwéh after failing before Yəřūshālayim. He is bowed down in the house of Nisřokh, his god. ʾAdřammèlèkh and his brother [[Sarʾetser|Sařʾètsèř]] “*struck him with the sword*” (*2 Kings* 19:37).
+[[Sanḥeriv|Sanḥéřīv]] has come back to [[Ninweh|Nīnəwéh]] after failing before [[Yerushalayim|Yəřūshālayim]]. He is bowed down in the house of [[Nisrokh|Nisřokh]], his god. ʾAdřammèlèkh and his brother [[Sarʾetser|Sařʾètsèř]] “*struck him with the sword*” (*2 Kings* 19:37).
 
-Yəshaʿyāhū had announced it: this man would fall by the sword in his own land (*2 Kings* 19:7). The two sons escape to the land of ʾĂřāřāt. ʾAdřammèlèkh does not become **mèlèkh**: it is another brother who reigns.
+[[Yeshaʿyahu|Yəshaʿyāhū]] had announced it: this man would fall by the sword in his own land (*2 Kings* 19:7). The two sons escape to the land of [[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh does not become **mèlèkh**: it is another brother who reigns.
 
 ## See also
 

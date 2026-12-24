@@ -6,15 +6,15 @@
 
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Bétsāy* / בֵּצָי). No se sabe qué significa este nombre.
 
 ## Nada el día de descanso
 
-Bétsāy es el decimoséptimo de los jefes del pueblo, después de [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemías* 10:19 (10:18)). Una familia [[Betsay-ancêtre-d-une-famille-du-premier-retour|Bétsāy]], de 323 hombres, había vuelto de Bāvèl en el primer regreso (*Esdras* 2:17). Quizá él es su jefe.
+Bétsāy es el decimoséptimo de los jefes del pueblo, después de [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] (*Nehemías* 10:19 (10:18)). Una familia [[Betsay-ancêtre-d-une-famille-du-premier-retour|Bétsāy]], de 323 hombres, había vuelto de [[Bavel|Bāvèl]] en el primer regreso (*Esdras* 2:17). Quizá él es su jefe.
 
-Promete con los demás no comprar nada el día del *shabbāth*, aunque mercaderes de otros pueblos vengan a vender grano (*Nehemías* 10:32 (10:31)). Más tarde, sin embargo, Nəḥèmyāh encontrará vendedores de pescado en la ciudad, en ese día (*Nehemías* 13:16).
+Promete con los demás no comprar nada el día del *shabbāth*, aunque mercaderes de otros pueblos vengan a vender grano (*Nehemías* 10:32 (10:31)). Más tarde, sin embargo, [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] encontrará vendedores de pescado en la ciudad, en ese día (*Nehemías* 13:16).
 
 ## El mismo nombre
 

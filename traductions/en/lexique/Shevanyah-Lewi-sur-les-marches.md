@@ -10,21 +10,21 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəvanyāh* / שְׁבַנְיָה). We do not know exactly what this name means. It ends with Yāh, a short form of **YHWH**.
 
 ## Crying out, then blessing
 
-Shəvanyāh is a Léwī, of the tribe that serves in the temple. He lives in Yəřūshālayim in the time of Nəḥèmyāh. On the twenty-fourth day of the seventh month, the people fast, in sackcloth. Eight Ləwiyyim go up on the steps and cry out to **YHWH**. Shəvanyāh is the fourth (*Nehemiah* 9:4).
+Shəvanyāh is a [[Lewi|Léwī]], of the tribe that serves in the temple. He lives in [[Yerushalayim|Yəřūshālayim]] in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. On the twenty-fourth day of the seventh month, the people fast, in sackcloth. Eight [[Lewi|Ləwiyyim]] go up on the steps and cry out to **YHWH**. Shəvanyāh is the fourth (*Nehemiah* 9:4).
 
-Right after that, eight Ləwiyyim tell the crowd to stand up to bless **YHWH**. They are not all the same men. But Shəvanyāh is in both groups, next to last this time, before [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Nehemiah* 9:5).
+Right after that, eight [[Lewi|Ləwiyyim]] tell the crowd to stand up to bless **YHWH**. They are not all the same men. But Shəvanyāh is in both groups, next to last this time, before [[Petaḥyah-Lewi-qui-appelle-à-benir|Pəthaḥyāh]] (*Nehemiah* 9:5).
 
 ## A promise in writing
 
-At the end of the prayer, a pledge is written. Leaders, Ləwiyyim and **kohănīm** put their seal on it, which counts as a signature. The name of Shəvanyāh comes just after the first three Ləwiyyim, before [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemiah* 10:11 (10:10)).
+At the end of the prayer, a pledge is written. Leaders, [[Lewi|Ləwiyyim]] and **kohănīm** put their seal on it, which counts as a signature. The name of Shəvanyāh comes just after the first three [[Lewi|Ləwiyyim]], before [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemiah* 10:11 (10:10)).
 
-Three men called Shəvanyāh seal this document: this one, [[Shevanyah-Lewi-nomme-apres-Shereveyah|another Léwī]] and [[Shevanyah-kohen-chef-de-famille|a **kohén**]].
+Three men called Shəvanyāh seal this document: this one, [[Shevanyah-Lewi-nomme-apres-Shereveyah|another Léwī]] and [[Shevanyah-kohen-chef-de-famille|a kohén]].
 
 ## The same name
 

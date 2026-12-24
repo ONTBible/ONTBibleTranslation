@@ -7,13 +7,13 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Filologos* / Φιλόλογος). El nombre es griego: *filos*, el que ama, y *logos*, la palabra. Significa «el que ama las palabras», y se decía de un hombre instruido.
 
 ## El primero de su grupo
 
-Filologos es nombrado a la cabeza de un grupo de Rōmē, con [[Ioulia]] (*Romanos* 16:15). ¿Eran marido y mujer? Muchos lo han pensado. Shāʾūl los saluda juntos, sin explicar su vínculo.
+Filologos es nombrado a la cabeza de un grupo de [[Rome|Rōmē]], con [[Ioulia]] (*Romanos* 16:15). ¿Eran marido y mujer? Muchos lo han pensado. [[Shaʾul-de-Tarsos|Shāʾūl]] los saluda juntos, sin explicar su vínculo.
 
 Otras personas están con ellos. El versículo no dice si se reunían en su casa. Tampoco se da su oficio: solo el nombre hace pensar en los libros.
 

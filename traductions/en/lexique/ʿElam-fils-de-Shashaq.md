@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*ʿÉlām* / עֵילָם). We do not know for certain what this name means. It is also the name of a distant land, east of Bāvèl.
+(*ʿÉlām* / עֵילָם). We do not know for certain what this name means. It is also the name of a distant land, east of [[Bavel|Bāvèl]].
 
 ## A land, an ancestor, a son
 
-The first ʿÉlām is [[ʿElam|a son of Shém]], himself the son of Noaḥ (*Genesis* 10:22). The land took his name. Dāniyyéʾl will later see himself, in a vision, in its great city, Shūshan (*Daniel* 8:2).
+The first ʿÉlām is [[ʿElam|a son of Shém]], himself the son of [[Noaḥ]] (*Genesis* 10:22). The land took his name. [[Daniyyeʾl|Dāniyyéʾl]] will later see himself, in a vision, in its great city, [[Shushan|Shūshan]] (*Daniel* 8:2).
 
-The man on this list has no known link with that land. He is the eighth son of [[Shashaq|Shāshāq]], of the tribe of Binyāmin (*1 Chronicles* 8:24).
+The man on this list has no known link with that land. He is the eighth son of [[Shashaq|Shāshāq]], of the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:24).
 
 ## See also
 

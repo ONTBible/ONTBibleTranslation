@@ -8,19 +8,19 @@ He asked the disciples for help. They could do nothing. Some scribes are there, 
 
 ## “Since childhood”
 
-The child is brought to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He falls at once and rolls on the ground. Yéshūaʿ asks the father how long this has been going on. “*Since childhood*, he answers. *Often it has thrown him into the fire and into the water to make him die*” (*Mark* 9:21-22). The fire of the house, the water at the edge of a lake: everything is a danger for him.
+The child is brought to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He falls at once and rolls on the ground. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks the father how long this has been going on. “*Since childhood*, he answers. *Often it has thrown him into the fire and into the water to make him die*” (*Mark* 9:21-22). The fire of the house, the water at the edge of a lake: everything is a danger for him.
 
 Then he adds: “*But if you can do anything, come to our help, take pity on us*” (*Mark* 9:22). He says “us”: he needs it too.
 
 ## “Come to the help of my lack”
 
-Yéshūaʿ takes up his words: “*If you can!… Everything is possible for the one who leans*” (*Mark* 9:23). To lean, to hold firm on someone, is **ʾĕmūnāh**.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes up his words: “*If you can!… Everything is possible for the one who leans*” (*Mark* 9:23). To lean, to hold firm on someone, is **ʾĕmūnāh**.
 
 ==The father cries out at once: “*I am leaning! Come to the help of my lack of **ʾĕmūnāh**!*”== (*Mark* 9:24). He says both in the same breath. He is leaning, and he knows that it does not hold well. He asks for help with that too.
 
 ## The hand
 
-Yéshūaʿ orders the breath to come out and never to come back. The child is shaken, then stops moving. Many say: “*He is dead*” (*Mark* 9:26). Yéshūaʿ takes his hand and stands him on his feet.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] orders the breath to come out and never to come back. The child is shaken, then stops moving. Many say: “*He is dead*” (*Mark* 9:26). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes his hand and stands him on his feet.
 
 *Luke* 9:42 ends the story with a gesture toward the father: he gives him back his child.
 

@@ -17,11 +17,11 @@ Son dos gestos distintos, y el hebreo nombra el segundo.
 
 **Mōřèh** (מוֹרֶה) viene de *yāřāh* (*yāřāh* / יָרָה) — y el primer sentido de ese verbo no es enseñar. Es ==arrojar, lanzar, disparar==. El canto del mar lo emplea para lo que se hace con un ejército: *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — lo ==arrojó== al mar (*Éxodo* 15:4). Nada de un profesor.
 
-Y la propia palabra **mōřèh**, exactamente bajo esta forma, designa ==al arquero mientras dispara==. Yəhōnāthān envía a su muchacho a buscar las flechas *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — las que disparo —, y el final del versículo repite el verbo desnudo: disparó la flecha (*1 Samuel* 20:36). El participio y el verbo se responden en el mismo aliento, y solo hablan de trayectoria.
+Y la propia palabra **mōřèh**, exactamente bajo esta forma, designa ==al arquero mientras dispara==. [[Yehonatan|Yəhōnāthān]] envía a su muchacho a buscar las flechas *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — las que disparo —, y el final del versículo repite el verbo desnudo: disparó la flecha (*1 Samuel* 20:36). El participio y el verbo se responden en el mismo aliento, y solo hablan de trayectoria.
 
 La misma forma sirve en otro lugar para un hombre despreciable que ==hace señas con los dedos==: *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), en el libro de los *Proverbios* (6:13). ==Señala==, y eso basta para designar.
 
-Y he aquí el gesto del comienzo, el del camino. Yaʿăqov baja hacia su hijo Yōséf, y envía a Yəhūdāh delante de él *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==para mostrar la ruta== hasta Goshèn (*Génesis* 46:28). Es el mismo verbo. No se trata de una lección: se trata de llegar.
+Y he aquí el gesto del comienzo, el del camino. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] baja hacia su hijo [[Yosef-fils-de-Yaʿaqov|Yōséf]], y envía a [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] delante de él *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==para mostrar la ruta== hasta Goshèn (*Génesis* 46:28). Es el mismo verbo. No se trata de una lección: se trata de llegar.
 
 Esa es la palabra entera. Una mano que lanza, una mano que muestra: ==un solo gesto, y siempre parte de aquí hacia allá==. Enseñar, en esta lengua, es ==dirigir la atención de alguien hacia un lugar preciso==. No es llenar — es apuntar.
 
@@ -73,7 +73,7 @@ El pasaje más hermoso está en *Yəshaʿyāhū*. «*Tus ojos verán a tu **mō�
 
 La palabra española dice alguien que ==posee un saber== y lo transmite. Se mide su competencia por lo que sabe, y se puede saber mucho sin haber vivido nada.
 
-El hebreo pone al **mōřèh** al lado de la **daʿath**. «*¿A quién enseñará* (yōřèh) *la* déʿāh*?*», pregunta *Yəshaʿyāhū* (*Isaías* 28:9), con una palabra de la misma familia. Y los labios del **kohén** «*guardan la **daʿath***» cuando se busca la *tōřāh* en su boca (*Malaquías* 2:7). Ahora bien, ese conocer se dice también del **ʾādām** y de Ḥawwāh, su **ʾishshāh** (*Génesis* 4:1). Es conocer ==por haberse acercado==, no por haber leído.
+El hebreo pone al **mōřèh** al lado de la **daʿath**. «*¿A quién enseñará* (yōřèh) *la* déʿāh*?*», pregunta *Yəshaʿyāhū* (*Isaías* 28:9), con una palabra de la misma familia. Y los labios del **kohén** «*guardan la **daʿath***» cuando se busca la *tōřāh* en su boca (*Malaquías* 2:7). Ahora bien, ese conocer se dice también del **ʾādām** y de [[Ḥawwah|Ḥawwāh]], su **ʾishshāh** (*Génesis* 4:1). Es conocer ==por haberse acercado==, no por haber leído.
 
 Dicho de otro modo:
 
@@ -88,11 +88,11 @@ La misma palabra nombra ==un lugar==, y el lector que toca uno llega, pues, aqu�
 
 Imagina la llegada. Un hombre ha dejado su casa, su parentela, la ciudad de su padre. Avanza por un país que nunca ha visto y donde no posee ==nada== — ni un campo, ni un pozo, ni una tumba. No tiene ningún derecho sobre ese suelo. El corpus se toma la molestia de precisarlo en la misma frase: ==el [[Kenaʿani|Kənaʿănī]] estaba entonces en el país==.
 
-Atraviesa hasta el ==lugar== de [[Shekhem|Shəkhèm]] — y el versículo dice literalmente *məqōm Shəkhèm* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), el **māqōm**, lo que mantiene en pie lo que se encuentra en él. Luego se detiene bajo un árbol: *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
+Atraviesa hasta el ==lugar== de [[Shekhem|Shəkhèm]] — y el versículo dice literalmente *məqōm [[Shekhem|Shəkhèm]]* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), el **māqōm**, lo que mantiene en pie lo que se encuentra en él. Luego se detiene bajo un árbol: *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
 
 No se sabe con exactitud qué árbol era. La traducción griega dice «la gran encina», y muchos estudiosos se inclinan por un terebinto.
 
-Un gran árbol aislado, en ese mundo, no es un decorado. Es ==lo que se ve de lejos== cuando todo lo demás es llano y seco, el único lugar de sombra a horas de camino, la señal que se le da a quien tiene que encontrarte. Uno se sienta allí porque es allí donde uno se sienta. ==Lo que sigue es una lectura, no el versículo==: se ha visto en *ʾélōn Mōřèh* un árbol al que se venía a buscar una dirección. El nombre se presta a ello, y el corpus conoce otros árboles adonde se viene a buscar una palabra: la palmera a la que se sube hacia Dəvōřāh para el **mishpāt** (*Jueces* 4:5), y, justamente cerca de Shəkhèm, el *ʾélōn məʿōnənīm*, «el árbol de los adivinos» (*Jueces* 9:37). ==El versículo, en cambio, solo nombra el lugar y el árbol.==
+Un gran árbol aislado, en ese mundo, no es un decorado. Es ==lo que se ve de lejos== cuando todo lo demás es llano y seco, el único lugar de sombra a horas de camino, la señal que se le da a quien tiene que encontrarte. Uno se sienta allí porque es allí donde uno se sienta. ==Lo que sigue es una lectura, no el versículo==: se ha visto en *ʾélōn Mōřèh* un árbol al que se venía a buscar una dirección. El nombre se presta a ello, y el corpus conoce otros árboles adonde se viene a buscar una palabra: la palmera a la que se sube hacia [[Devorah|Dəvōřāh]] para el **mishpāt** (*Jueces* 4:5), y, justamente cerca de [[Shekhem|Shəkhèm]], el *ʾélōn məʿōnənīm*, «el árbol de los adivinos» (*Jueces* 9:37). ==El versículo, en cambio, solo nombra el lugar y el árbol.==
 
 Así que [[ʾAvřām]] no está en un desierto. Está ==en el punto más visible del país de otro==, sin nada que lo sostenga allí.
 
@@ -110,13 +110,13 @@ El corpus plantea el hecho y no dice de él ni una palabra más.
 
 El nombre vuelve dos veces, y nunca como un simple punto en un mapa.
 
-*Dəvāřīm* lo recuerda ==en plural== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), los árboles de Mořèh — para situar dos montañas, Gəřizīm y ʿÉvāl, frente a Gilgal (*Deuteronomio* 11:29-30).
+*Dəvāřīm* lo recuerda ==en plural== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), los árboles de Mořèh — para situar dos montañas, [[Gerizim|Gəřizīm]] y [[ʿEval-la-montagne|ʿÉvāl]], frente a [[Gilgal|Gilgāl]] (*Deuteronomio* 11:29-30).
 
-*Shofətīm* nombra una ==colina== (*Jueces* 7:1): *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). Gidʿōn acampa enfrente, en el manantial de Ḥăřod; el campamento de Midyān se extiende al septentrión, en el valle, ==desde esa colina==. El lugar que muestra la dirección está esta vez del lado de lo que hay que afrontar.
+*Shofətīm* nombra una ==colina== (*Jueces* 7:1): *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). [[Gidʿon|Gidʿōn]] acampa enfrente, en el manantial de [[Ḥarod|Ḥăřod]]; el campamento de [[Midyan|Midyān]] se extiende al septentrión, en el valle, ==desde esa colina==. El lugar que muestra la dirección está esta vez del lado de lo que hay que afrontar.
 
 ## Su lugar entre las cinco
 
-Shəmūʾél, en el momento de ceder la conducción del pueblo a un rey, le promete todavía una cosa: «*les enseñaré el camino que es **tōv** y recto*» (*1 Samuel* 12:23). Es el verbo del **mōřèh**, en boca de un **nāvīʾ**.
+[[Shemuʾel|Shəmūʾél]], en el momento de ceder la conducción del pueblo a un rey, le promete todavía una cosa: «*les enseñaré el camino que es **tōv** y recto*» (*1 Samuel* 12:23). Es el verbo del **mōřèh**, en boca de un **nāvīʾ**.
 
 La ONT coloca, pues, la enseñanza entre las cinco tareas que cuenta para el **nāvīʾ**, y esta es ==la que queda después de él==. El **məvasséř** lleva hacia afuera, el **ḥozèh** penetra lo que está velado, el **řoʿèh** conduce. El **mōřèh** ==construye lo que durará==: gente capaz de recibir, y por tanto de transmitir a su vez.
 

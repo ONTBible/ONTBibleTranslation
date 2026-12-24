@@ -8,15 +8,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). The name means “**ʾÉl** has created”, or “**ʾÉl** has acquired”. The Hebrew verb has both meanings.
 
 ## A difficult verse
 
-Here is the sentence where he appears, word for word: “*ʾÈlqānāh, son of ʾÈlqānāh, Tsōfay his son*” (*1 Chronicles* 6:11 (6:26)). The reading is still debated. The name is written twice in a row, and it is not easy to see who is whose father.
+Here is the sentence where he appears, word for word: “*ʾÈlqānāh, son of ʾÈlqānāh, [[Tsuf|Tsōfay]] his son*” (*1 Chronicles* 6:11 (6:26)). The reading is still debated. The name is written twice in a row, and it is not easy to see who is whose father.
 
-The other list is clearer. This ʾÈlqānāh is there the son of Maḥath, perhaps the same as [[ʾAḥimot|ʾĂḥīmōth]], and the father of [[Tsuf|Tsūf]] (*1 Chronicles* 6:20 (6:35)). Tsūf is an ancestor of Shəmūʾél.
+The other list is clearer. This ʾÈlqānāh is there the son of Maḥath, perhaps the same as [[ʾAḥimot|ʾĂḥīmōth]], and the father of [[Tsuf|Tsūf]] (*1 Chronicles* 6:20 (6:35)). [[Tsuf|Tsūf]] is an ancestor of [[Shemuʾel|Shəmūʾél]].
 
 ## See also
 

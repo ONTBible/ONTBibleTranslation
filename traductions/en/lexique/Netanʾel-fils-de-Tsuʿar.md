@@ -9,21 +9,21 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל). The name means “**ʾÉl** has given”. It comes from the verb *nāthan*, to give.
 
 ## The second day
 
-Moshèh has poured the oil on the altar. For twelve days, one leader a day comes to bring an offering to it. Naḥshōn, of the tribe of Yəhūdāh, opens the series. Nəthanʾél comes the next day, on behalf of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] (*Numbers* 7:18).
+[[Mosheh|Moshèh]] has poured the oil on the altar. For twelve days, one leader a day comes to bring an offering to it. [[Naḥshon|Naḥshōn]], of the tribe of [[Yehudah|Yəhūdāh]], opens the series. Nəthanʾél comes the next day, on behalf of [[Yissakhar|Yissākhāř]] (*Numbers* 7:18).
 
 He brings a silver dish and a silver cup, full of fine flour mixed with oil, and a small gold cup filled with incense. He also brings animals. The eleven others bring exactly the same thing, and the text copies the list out again each time.
 
 ## Among the first to leave
 
-Nəthanʾél first helped Moshèh count the men of his tribe: there are 54,400 of them (*Numbers* 1:29). In the camp, they pitch their tents on the east, beside Yəhūdāh (*Numbers* 2:5).
+Nəthanʾél first helped [[Mosheh|Moshèh]] count the men of his tribe: there are 54,400 of them (*Numbers* 1:29). In the camp, they pitch their tents on the east, beside [[Yehudah|Yəhūdāh]] (*Numbers* 2:5).
 
-That side always leaves first. So when the cloud rises and the people leave the desert of Sīnay, Nəthanʾél marches at the front, just behind the people of Yəhūdāh (*Numbers* 10:15).
+That side always leaves first. So when the cloud rises and the people leave the desert of [[Sinai|Sīnay]], Nəthanʾél marches at the front, just behind the people of [[Yehudah|Yəhūdāh]] (*Numbers* 10:15).
 
 ## See also
 

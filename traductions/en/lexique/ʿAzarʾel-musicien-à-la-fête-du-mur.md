@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) means “**ʾÉl** has helped”. **ʾÉl** is a name of God.
 
 ## The instruments of Dāwid
 
-ʿĂzařʾél is one of the eight musicians of the first procession, on the day when the wall of Yəřūshālayim is celebrated. They play “*with the instruments of song of Dāwid*” (*Nehemiah* 12:36). Dāwid has been dead for more than five hundred years. This probably means instruments like his: cymbals, harps and lyres are named at the beginning of the celebration (*Nehemiah* 12:27).
+ʿĂzařʾél is one of the eight musicians of the first procession, on the day when the wall of [[Yerushalayim|Yəřūshālayim]] is celebrated. They play “*with the instruments of song of [[Dawid|Dāwid]]*” (*Nehemiah* 12:36). [[Dawid|Dāwid]] has been dead for more than five hundred years. This probably means instruments like his: cymbals, harps and lyres are named at the beginning of the celebration (*Nehemiah* 12:27).
 
 ## See also
 

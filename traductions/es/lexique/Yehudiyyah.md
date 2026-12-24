@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
-(*Yəhudiyyāh* / יְהֻדִיָּה). La palabra significa «la mujer de Yəhūdāh», la que es de esa tribu o de ese país.
+(*Yəhudiyyāh* / יְהֻדִיָּה). La palabra significa «la mujer de [[Yehudah|Yəhūdāh]]», la que es de esa tribu o de ese país.
 
 ## ¿Un nombre, o una manera de designarla?
 
-[[Mered|Mèřèd]] tenía dos mujeres. Una venía de Mitsřayim, y la otra era del país. Para no confundirlas, el texto escribe «*su **ʾishshāh**, la Yəhudiyyāh*» (*1 Crónicas* 4:18). El artículo «la» muestra que probablemente no es su verdadero nombre. Ese no se ha conservado.
+[[Mered|Mèřèd]] tenía dos mujeres. Una venía de [[Mitsrayim|Mitsřayim]], y la otra era del país. Para no confundirlas, el texto escribe «*su **ʾishshāh**, la Yəhudiyyāh*» (*1 Crónicas* 4:18). El artículo «la» muestra que probablemente no es su verdadero nombre. Ese no se ha conservado.
 
 Tiene tres hijos, [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] y [[Yequtiʾel|Yəqūthīʾél]]. De cada uno se dice que es padre de una ciudad.
 

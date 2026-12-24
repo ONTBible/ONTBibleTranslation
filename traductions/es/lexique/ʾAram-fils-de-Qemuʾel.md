@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʾĂřām* / אֲרָם). No se sabe qué significa este nombre. Es también el de un pueblo y de sus países, al septentrión de Kənaʿan.
+(*ʾĂřām* / אֲרָם). No se sabe qué significa este nombre. Es también el de un pueblo y de sus países, al septentrión de [[Kenaʿan|Kənaʿan]].
 
 ## Nombrado para presentar a su padre
 
-Un día le traen a [[ʾAvraham|ʾAvřāhām]] noticias de su hermano [[Naḥor-fils-de-Teraḥ|Nāḥōř]]: tiene hijos. Uno de ellos es «*Qəmūʾél, padre de ʾĂřām*» (*Génesis* 22:21). ʾĂřām es, pues, un nieto de Nāḥōř.
+Un día le traen a [[ʾAvraham|ʾAvřāhām]] noticias de su hermano [[Naḥor-fils-de-Teraḥ|Nāḥōř]]: tiene hijos. Uno de ellos es «[[Qemuʾel-fils-de-Naḥor|Qəmūʾél]]*, padre de ʾĂřām*» (*Génesis* 22:21). ʾĂřām es, pues, un nieto de [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
-Otro ʾĂřām es hijo de Shém, el hijo de Noaḥ (*Génesis* 10:22). El texto no relaciona a los dos. En la familia de Nāḥōř, [[Betuʾel|Bəthūʾél]], tío de este, es llamado «*el ʾĂřammī*», el hombre de ʾĂřām (*Génesis* 25:20).
+Otro [[ʾAram|ʾĂřām]] es hijo de [[Shem-fils-de-Noaḥ|Shém]], el hijo de [[Noaḥ]] (*Génesis* 10:22). El texto no relaciona a los dos. En la familia de [[Naḥor-fils-de-Teraḥ|Nāḥōř]], [[Betuʾel|Bəthūʾél]], tío de este, es llamado «*el [[ʾAram|ʾĂřammī]]*», el hombre de ʾĂřām (*Génesis* 25:20).
 
 ## Ver también
 

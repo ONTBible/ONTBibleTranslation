@@ -6,7 +6,7 @@
 
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Salmāʾ* / שַׂלְמָא). No se sabe con certeza qué significa este nombre. Se parece a la palabra *salmāh*, el manto.
 
@@ -14,13 +14,13 @@
 
 *1 Crónicas* 2:11 lo llama Salmāʾ. El libro de *Rut* escribe Salmāh en un versículo, y Salmōn en el siguiente (*Rut* 4:20-21). Es el mismo hombre: cada vez es el hijo de [[Naḥshon|Naḥshōn]] y el padre de [[Boʿaz]].
 
-Estos versículos forman la lista que lleva a Dāwid. Cierra el libro de *Rut*. Boʿaz se casó con Řūth, una extranjera, y su hijo [[ʿOved|ʿŌvéd]] será el abuelo del rey. Salmāʾ es, pues, el padre de Boʿaz, y el tatarabuelo de Dāwid.
+Estos versículos forman la lista que lleva a [[Dawid|Dāwid]]. Cierra el libro de *Rut*. [[Boʿaz]] se casó con [[Rut|Řūth]], una extranjera, y su hijo [[ʿOved|ʿŌvéd]] será el abuelo del rey. Salmāʾ es, pues, el padre de [[Boʿaz]], y el tatarabuelo de [[Dawid|Dāwid]].
 
 ## Una mujer nombrada mucho más tarde
 
 Las listas en hebreo no dicen con quién tuvo Salmāʾ a este hijo. Un texto escrito en griego, siglos después, da un nombre: [[Raḥav|Řāḥāv]] (*Mateo* 1:5).
 
-Uno piensa enseguida en la mujer de Yəřīḥō que escondió a los dos hombres enviados por Yəhōshuaʿ. *Mateo* no da ninguna precisión. ==Si es ella, Boʿaz habría tenido una madre extranjera antes de casarse con una extranjera.==
+Uno piensa enseguida en la mujer de [[Yeriḥo|Yəřīḥō]] que escondió a los dos hombres enviados por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. *Mateo* no da ninguna precisión. ==Si es ella, [[Boʿaz]] habría tenido una madre extranjera antes de casarse con una extranjera.==
 
 ## Ver también
 

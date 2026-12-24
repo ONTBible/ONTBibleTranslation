@@ -2,7 +2,7 @@
 
 ## Grita contra un altar
 
-Viene de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. El relato lo llama «el hombre de **ʾĔlohīm**» y no da su nombre. En Béth-ʾÉl, el rey [[Yarovʿam|Yāřovʿām]] está de pie cerca del altar que ha mandado construir.
+Viene de [[Yehudah|Yəhūdāh]]. El relato lo llama «el hombre de **ʾĔlohīm**» y no da su nombre. En [[Bet-ʾEl|Béth-ʾÉl]], el rey [[Yarovʿam|Yāřovʿām]] está de pie cerca del altar que ha mandado construir.
 
 El hombre no le habla al rey. Le habla a la piedra: «*¡Altar, altar!*» (*1 Reyes* 13:2). Un día nacerá un hijo en la casa de [[Dawid|Dāwid]], y sobre ti se quemarán huesos humanos. Dice incluso su nombre: [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
@@ -12,7 +12,7 @@ El rey extiende la mano para hacerlo detener. Su mano se seca, y ya no puede rec
 
 El rey lo invita a comer. Él se niega: «*Aunque me dieras la mitad de tu casa, no iría contigo*» (*1 Reyes* 13:8). **YHWH** le ha dado tres órdenes: no comer pan, no beber agua, no volver por el mismo camino. Se marcha, pues, por otra ruta.
 
-[[Le-vieux-naviʾ-de-Bet-ʾEl|Un viejo **nāvīʾ**]] de la ciudad lo alcanza, sentado bajo un gran árbol, y lo invita a su vez. Él responde lo mismo. Pero el anciano le dice que un **malʾākh**, un enviado, le ha hablado de parte de **YHWH** y ha dicho lo contrario. El narrador avisa al lector: «*Le mentía*» (*1 Reyes* 13:18). Al hombre, en cambio, nadie lo avisa. Da media vuelta, come y bebe.
+[[Le-vieux-naviʾ-de-Bet-ʾEl|Un viejo nāvīʾ]] de la ciudad lo alcanza, sentado bajo un gran árbol, y lo invita a su vez. Él responde lo mismo. Pero el anciano le dice que un **malʾākh**, un enviado, le ha hablado de parte de **YHWH** y ha dicho lo contrario. El narrador avisa al lector: «*Le mentía*» (*1 Reyes* 13:18). Al hombre, en cambio, nadie lo avisa. Da media vuelta, come y bebe.
 
 ## El león y el asno
 
@@ -24,7 +24,7 @@ El anciano viene a buscarlo, lo llora y lo pone en su propia tumba: «*¡Ay, her
 
 ## Muchos reinados después
 
-El rey Yoʾshiyyāhū nace, como él había dicho. Destruye el altar de Béth-ʾÉl y quema en él los huesos de las tumbas vecinas. Luego ve un monumento y pregunta qué es. Es la tumba del hombre venido de Yəhūdāh, responde la gente, el que había anunciado todo eso. «*Déjenlo, que nadie mueva sus huesos*» (*2 Reyes* 23:18).
+El rey [[Yoʾshiyyahu|Yoʾshiyyāhū]] nace, como él había dicho. Destruye el altar de [[Bet-ʾEl|Béth-ʾÉl]] y quema en él los huesos de las tumbas vecinas. Luego ve un monumento y pregunta qué es. Es la tumba del hombre venido de [[Yehudah|Yəhūdāh]], responde la gente, el que había anunciado todo eso. «*Déjenlo, que nadie mueva sus huesos*» (*2 Reyes* 23:18).
 
 ## Cómo lo sabemos
 

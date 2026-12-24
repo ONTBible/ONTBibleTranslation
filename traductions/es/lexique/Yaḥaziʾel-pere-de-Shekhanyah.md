@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) significa «**ʾÉl** ve». **ʾÉl** es un nombre de Dios.
 
 ## El padre de un jefe, pero ¿de cuál?
 
-Trescientos hombres dejan Bāvèl con ʿÈzřāʾ, «*de los hijos de Shəkhanyāh, el hijo de Yaḥăzīʾél*» (*Esdras* 8:5). La frase se entiende de dos maneras.
+Trescientos hombres dejan [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], «*de los hijos de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], el hijo de Yaḥăzīʾél*» (*Esdras* 8:5). La frase se entiende de dos maneras.
 
 Yaḥăzīʾél puede ser el padre de [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], que dio su nombre a la familia. También puede ser el padre del jefe de este grupo, cuyo nombre faltaría. En todos los demás casos, o casi, la lista da primero la familia, luego el jefe, luego su padre.
 

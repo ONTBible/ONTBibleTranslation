@@ -7,7 +7,7 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Malʾākhī* / מַלְאָכִי) — ==mi **malʾākh**==, mi enviado. La palabra del enviado, con el posesivo de la primera persona. O bien la forma breve de *Malʾākh-Yāh*, ==el enviado de *Yāh*==. Las dos se defienden, pero ningún hombre de la Biblia hebrea lleva la forma larga.
 
@@ -19,7 +19,7 @@ El libro se abre así: «*carga de la palabra de* **YHWH** *a* [[Yisřāʾél]],
 
 Entonces se ha leído el título de dos maneras. ==Un hombre que se llamaba así==. O ==un libro anónimo que tomó por nombre la palabra de su tercer capítulo==.
 
-La Septuaginta eligió la segunda: no lee un nombre, lee «*por mano de su enviado*» (*en kheiri angelou autou*). El Targum arameo, más tarde, le da un rostro: ==es ʿÈzřāʾ el escriba==. El Talmud recoge la misma opinión, y la opinión contraria: Malʾākhī era en verdad su nombre. El texto hebreo, por su parte, se detiene en la palabra.
+La Septuaginta eligió la segunda: no lee un nombre, lee «*por mano de su enviado*» (*en kheiri angelou autou*). El Targum arameo, más tarde, le da un rostro: ==es [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el escriba==. El Talmud recoge la misma opinión, y la opinión contraria: Malʾākhī era en verdad su nombre. El texto hebreo, por su parte, se detiene en la palabra.
 
 ## Lo que el libro lleva
 

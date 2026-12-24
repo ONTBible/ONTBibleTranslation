@@ -9,7 +9,7 @@
 - *h*: al final de la palabra, no se oye.
 - *ww*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 *Ḥawwāh* (*Ḥawwāh* / חַוָּה) es el nombre que el **ʾĀdām** da a su **ʾishshāh**. El propio texto lo explica:
 

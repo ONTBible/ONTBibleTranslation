@@ -6,13 +6,13 @@
 
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Timōn* / Τίμων). Es un nombre griego. Viene de *timē*, el honor, el valor que se da a alguien.
 
 ## Siete nombres griegos
 
-Timōn es el quinto de los siete hombres encargados de alimentar a las viudas de Yəřūshālayim, antes de [[Parmenas]] (*Hechos de los Apóstoles* 6:5).
+Timōn es el quinto de los siete hombres encargados de alimentar a las viudas de [[Yerushalayim|Yəřūshālayim]], antes de [[Parmenas]] (*Hechos de los Apóstoles* 6:5).
 
 ==Los siete llevan un nombre griego.== Ahora bien, la queja venía de los discípulos que hablaban griego: eran sus viudas las olvidadas. Quizá se eligió a hombres de su grupo para remediarlo. Pero gente nacida en el país llevaba también nombres griegos, y el texto no dice nada de la familia de Timōn.
 

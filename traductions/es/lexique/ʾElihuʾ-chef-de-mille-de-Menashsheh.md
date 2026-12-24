@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא) significa «él es mi Dios».
 
 ## Contra la banda
 
-ʾĔlīhūʾ es el sexto de los siete jefes de [[Menashsheh-fils-de-Yosef|Mənashshèh]] que se unen a Dāwid en el camino de Tsīqəlag (*1 Crónicas* 12:21 (12:20)). El texto dice para qué sirvieron: «*ayudaron a Dāwid contra la banda*» (*1 Crónicas* 12:22 (12:21)). Se trata probablemente de los saqueadores que acababan de quemar la ciudad.
+ʾĔlīhūʾ es el sexto de los siete jefes de [[Menashsheh|Mənashshèh]] que se unen a [[Dawid|Dāwid]] en el camino de [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:21 (12:20)). El texto dice para qué sirvieron: «*ayudaron a [[Dawid|Dāwid]] contra la banda*» (*1 Crónicas* 12:22 (12:21)). Se trata probablemente de los saqueadores que acababan de quemar la ciudad.
 
 Después, estos hombres llegan a ser **sāřīm** en el ejército: se les confía un cargo y soldados. El más conocido de los ʾĔlīhūʾ es otro, [[ʾElihuʾ-fils-de-Barakhʾel|el joven encolerizado]] del libro de *Job*.
 

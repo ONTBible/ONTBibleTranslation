@@ -9,23 +9,23 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥitūv* / אֲחִטוּב). The name means “my brother is goodness”. *Tūv*, goodness, is from the family of **tōv**.
 
 ## The brother of ʾĪ-Khāvōd
 
-ʾĂḥitūv is the grandson of [[ʿEli-kohen-à-Shiloh|ʿÉlī]], the old **kohén** of Shiloh. His father [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] died on the day the Pəlishtīm took the ark, the chest of **YHWH**. His mother died giving birth to his brother [[ʾI-Khavod|ʾĪ-Khāvōd]], if indeed they have the same mother.
+ʾĂḥitūv is the grandson of [[ʿEli-kohen-à-Shiloh|ʿÉlī]], the old **kohén** of [[Shiloh]]. His father [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] died on the day the [[Pelishtim|Pəlishtīm]] took the ark of **YHWH**. His mother died giving birth to his brother [[ʾI-Khavod|ʾĪ-Khāvōd]], if indeed they have the same mother.
 
 ## Sons who are kohănīm
 
-In the time of Shāʾūl, a son of ʾĂḥitūv, ʾĂḥiyyāh, wears the *ʾéfōd*, the garment of the **kohén**, in the camp (*1 Samuel* 14:3). Another passage names [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], “*son of ʾĂḥitūv*”, **kohén** in Nov (*1 Samuel* 22:9). Is this the same man under two names, or two brothers? The text does not decide.
+In the time of [[Shaʾul-fils-de-Qish|Shāʾūl]], a son of ʾĂḥitūv, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]], wears the *ʾéfōd*, the garment of the **kohén**, in the camp (*1 Samuel* 14:3). Another passage names [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], “*son of ʾĂḥitūv*”, **kohén** in [[Nov]] (*1 Samuel* 22:9). Is this the same man under two names, or two brothers? The text does not decide.
 
 ## The house of ʾĂḥitūv struck
 
-ʾĂḥīmèlèkh gave bread and a sword to Dāwid, who was fleeing. [[Doʾeg|Doʾég]] denounces him. Shāʾūl sends for the **kohén** and does not even call him by his name: “*Listen, then, son of ʾĂḥitūv*” (*1 Samuel* 22:12).
+[[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] gave bread and a sword to [[Dawid|Dāwid]], who was fleeing. [[Doʾeg|Doʾég]] denounces him. [[Shaʾul-fils-de-Qish|Shāʾūl]] sends for the **kohén** and does not even call him by his name: “*Listen, then, son of ʾĂḥitūv*” (*1 Samuel* 22:12).
 
-==Eighty-five **kohănīm** are killed that day== (*1 Samuel* 22:18). Only one grandson of ʾĂḥitūv escapes, [[ʾEvyatar|ʾÈvyāthāř]], and he joins Dāwid.
+==Eighty-five **kohănīm** are killed that day== (*1 Samuel* 22:18). Only one grandson of ʾĂḥitūv escapes, [[ʾEvyatar|ʾÈvyāthāř]], and he joins [[Dawid|Dāwid]].
 
 ## See also
 

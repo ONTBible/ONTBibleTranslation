@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ) means “Yāhū has built”. Yāhū is a short form of **YHWH**.
 
 ## The last of the ten
 
-Bənāyāhū closes the list of the Temple overseers. Right after his name, the verse explains their office: they are placed under the authority of [[Konanyahu|Kōnanyāhū]] and of [[Shimʿi-frere-de-Konanyahu|Shimʿī]], by order of the **mèlèkh** (*2 Chronicles* 31:13). The best-known [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] commanded the guard of Dāwid. This one looks after provisions.
+Bənāyāhū closes the list of the Temple overseers. Right after his name, the verse explains their office: they are placed under the authority of [[Konanyahu|Kōnanyāhū]] and of [[Shimʿi-frere-de-Konanyahu|Shimʿī]], by order of the **mèlèkh** (*2 Chronicles* 31:13). The best-known [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] commanded the guard of [[Dawid|Dāwid]]. This one looks after provisions.
 
 ## The same name
 

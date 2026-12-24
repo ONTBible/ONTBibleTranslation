@@ -9,7 +9,7 @@
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Yaddūaʿ* / יַדּוּעַ) viene del verbo *yādaʿ*, conocer.
 

@@ -4,58 +4,60 @@
 
 *řo-ʾE* — el acento va en *ʾE*.
 
-- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *ř*: la *rr* de «perro», también al empezar la palabra. Ya la tienes.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
-- *h*: al final de la palabra, no se oye.
+- *h*: al final de la palabra calla, como la *h* española.
 
-No confundir con **řoʿèh**, el pastor: aquí la voz se detiene un instante, allí pasa por la garganta apretada.
+No lo confundas con **řoʿèh**, el pastor: aquí la voz se detiene un instante, allí pasa por la garganta apretada.
 
 ## Lo que dice la palabra
 
-Un joven, Shāʾūl, busca desde hace tres días las asnas de su padre, y no las encuentra. Quiere volver a casa. Su servidor lo retiene: hay en esta ciudad un **ʾīsh** de **ʾĔlohīm**, y lo que él dice sucede. ==Vamos a ver al **řoʾèh**.==
+Un joven, [[Shaʾul-fils-de-Qish|Shāʾūl]], lleva tres días buscando las asnas de su padre, y no aparecen. Quiere volver a casa. Su criado lo detiene: en esta ciudad hay un **ʾīsh** de **ʾĔlohīm**, y lo que él dice sucede. ==Vamos a ver al **řoʾèh**.==
 
-Al subir hacia la ciudad, se cruzan con unas muchachas que salen a sacar agua, y les preguntan: «*¿está aquí el **řoʾèh**?*» Luego, en medio de la puerta, el joven se acerca a un desconocido: «*dime dónde está la casa del **řoʾèh***». El desconocido responde: «*==soy yo, el **řoʾèh**==*» (*ʾānokhī hā-řoʾèh* / אָנֹכִי הָרֹאֶה), *1 Samuel* 9:19.
+Subiendo hacia la ciudad se cruzan con unas muchachas que salen por agua, y les preguntan: «*¿está aquí el **řoʾèh**?*» Luego, en medio de la puerta de la ciudad, el joven se acerca a un desconocido: «*dime dónde está la casa del **řoʾèh***». El desconocido responde: «*==soy yo, el **řoʾèh**==*» (*ʾānokhī hā-řoʾèh* / אָנֹכִי הָרֹאֶה), *1 Samuel* 9:19.
 
-## Un título al que se va a ver a su casa
+## Lo van a buscar a su casa
 
-El **řoʾèh** tiene una casa. Se sabe en qué ciudad vive, las muchachas del pozo lo conocen, y se va a verlo como se va a ver a un juez. ==Es un cargo, no un don que se tendría por casualidad== — y lo lleva bajo su título: *hā-řoʾèh*, con el artículo, aquel a quien se conoce como tal.
+El **řoʾèh** tiene una casa. Se sabe en qué ciudad vive, las muchachas del pozo lo conocen, y la gente va a verlo como se va a ver a un juez. ==Es un cargo, no un don que a uno le toca por casualidad.== Y lo lleva con su título: *hā-řoʾèh*, con el artículo, el que todos conocen como tal.
 
-Y lo que ve no es adivinación. La víspera, **YHWH** le dijo al oído que vendría un hombre (*1 Samuel* 9:15-16). El **řoʾèh** no adivina: ==ve lo que le muestran==.
+Las Biblias en español traducen «el vidente», y la palabra es exacta. Solo que hoy un *vidente* es sobre todo alguien que dice leer el futuro. Aquí pasa otra cosa. La víspera, **YHWH** le había dicho al oído que vendría un hombre (*1 Samuel* 9:15-16). El **řoʾèh** no adivina: ==ve lo que le muestran==.
 
 ## La palabra que el narrador tuvo que explicar
 
 En medio de la escena, el narrador se interrumpe:
 
-> «*Antiguamente en Yisřāʾél, cuando se iba a consultar a **ʾĔlohīm**, se decía: vamos a ver al **řoʾèh**. Pues al que hoy llaman **nāvīʾ**, antiguamente lo llamaban **řoʾèh**.*» (*1 Samuel* 9:9)
+> «*Antiguamente en [[Yisraʾel|Yisřāʾél]], cuando se iba a consultar a **ʾĔlohīm**, se decía: vamos a ver al **řoʾèh**. Pues al que hoy llaman **nāvīʾ**, antiguamente lo llamaban **řoʾèh**.*» (*1 Samuel* 9:9)
 
-Escribe para lectores a quienes la palabra ya no les dice gran cosa. ==El título ha caído en desuso==, y el **nāvīʾ** ha tomado su lugar. Eso no es decir que los dos sean uno: es decir que ==el uso ha cambiado==. El **nāvīʾ** nombra a aquel sobre quien se posó la mano; el **řoʾèh** nombraba lo que hace — ve.
+Escribe para lectores a quienes la palabra ya no les dice gran cosa. ==El título cayó en desuso==, y el **nāvīʾ** ocupó su lugar. Eso no quiere decir que los dos sean uno. Quiere decir que ==cambió el uso==. **Nāvīʾ** nombra a aquel sobre quien se posó la mano; **řoʾèh** nombraba lo que hace: ve.
 
-## Un participio, no un nombre
+## Un verbo que se vuelve título
 
-Un participio es un verbo que se está haciendo: «vidente», de ver. El hebreo no forjó un nombre para este cargo. Dice ==«el que ve»==, con el artículo delante: *hā-řoʾèh*. ==El gesto se convirtió en el título.==
+*Oyente* es el que oye. *Creyente*, el que cree. *Vidente*, el que ve; por eso a un ciego se le llama también *invidente*. El español toma el verbo en plena acción y hace con él un nombre.
+
+El hebreo hace algo parecido. No inventó una palabra aparte para este cargo. Dice ==«el que ve»==, con el artículo delante: *hā-řoʾèh*. ==El gesto se convirtió en el título.==
 
 ## El vecino de dentro: el ḥozèh
 
-Un versículo pone en fila a tres hombres y tres títulos: «*Shəmūʾél el **řoʾèh**, Nāthān el **nāvīʾ**, Gād el **ḥozèh***» (*1 Crónicas* 29:29). La lengua mantenía, pues, las tres palabras aparte.
+Un versículo pone en fila a tres hombres y tres títulos: «[[Shemuʾel|Shəmūʾél]] *el **řoʾèh**, [[Natan-le-naviʾ|Nāthān]] el **nāvīʾ**, [[Gad-le-naviʾ|Gād]] el **ḥozèh***» (*1 Crónicas* 29:29). La lengua, pues, no mezclaba las tres palabras.
 
-No dice en ninguna parte qué las separa, y un verso las pone frente a frente: dicen «*a los* řoʾīm*: ¡no vean! y a los* ḥozīm*: ¡no contemplen!*» (*Isaías* 30:10).
+En ninguna parte dice qué las separa, y un verso pone dos de ellas frente a frente: dicen «*a los* řoʾīm*: ¡no vean! y a los* ḥozīm*: ¡no contemplen!*» (*Isaías* 30:10).
 
-Así que se discute. Para muchos, los dos títulos equivalen. Malbim, un comentarista del siglo XIX, los separa por sus verbos. *Řāʾāh* es la palabra corriente para ver: el **řoʾèh** mira los asuntos de la gente, y Shəmūʾél, que era su juez, llevaba ese título. *Ḥāzāh* se dice de lo que se ve por dentro: el **ḥozèh** ==contempla lo que viene de **YHWH**==.
+Así que se discute. Para muchos, los dos títulos valen lo mismo. Malbim, un comentarista del siglo XIX, los separa por sus verbos. *Řāʾāh* es la palabra corriente para ver: el **řoʾèh** mira los asuntos de la gente, y [[Shemuʾel|Shəmūʾél]], que era su juez, llevaba ese título. *Ḥāzāh* se dice de lo que se ve por dentro: el **ḥozèh** ==contempla lo que viene de **YHWH**==.
 
 ## El vecino de fuera: el řoʿèh
 
-El pastor, **řoʿèh** (רֹעֶה), se parece al oído al vidente. ==Es solo un parecido==:
+El pastor, **řoʿèh** (רֹעֶה), suena casi igual que el vidente. ==Es solo un parecido==:
 
 - רֹאֶה, con una *ʾālèf*: **řoʾèh**, el que ve, de *řāʾāh*, ver.
 - רֹעֶה, con una *ʿayin*: **řoʿèh**, el que conduce, de *řāʿāh*, apacentar.
 
-Dos letras, dos raíces. Sucede, sin embargo, que los textos acercan las dos tareas. *Yəshaʿyāhū* se queja de los centinelas del pueblo, «*todos ciegos*», y en el versículo siguiente los llama pastores, **řoʿīm**, «*que no saben comprender*» (*Isaías* 56:10-11). ==El que conduce debería ver.== Pero es *Yəshaʿyāhū* quien lo dice, no la lengua.
+Dos letras, dos raíces. Sin embargo, a veces los textos acercan las dos tareas. *Yəshaʿyāhū* se queja de los centinelas del pueblo, «*todos ciegos*», y en el versículo siguiente los llama pastores, **řoʿīm**, «*que no saben comprender*» (*Isaías* 56:10-11). ==El que conduce debería ver.== Pero eso lo dice *Yəshaʿyāhū*, no la lengua.
 
-## Lo que el griego hizo con él
+## Lo que hizo con él el griego
 
-Cuando la Septuaginta traduce *1 Samuel* 9, no escribe *profētēs*: escribe ==*blepōn*, «el que ve»==. Conservó la mirada.
+Cuando la Septuaginta traduce *1 Samuel* 9, no escribe *profētēs*. Escribe ==*blepōn*, «el que ve»==. Conservó la mirada.
 
-En las *Crónicas*, duda. Shəmūʾél sigue siendo *blepōn* en 29:29 del primer libro; pero Ḥănānī, a quien el hebreo llama **řoʾèh**, se convierte allí en *profētēs* (*2 Crónicas* 16:7). La fusión de los títulos había empezado.
+En las *Crónicas* duda. [[Shemuʾel|Shəmūʾél]] sigue siendo *blepōn* en 29:29 del primer libro; pero [[Ḥanani|Ḥănānī]], a quien el hebreo llama **řoʾèh**, se vuelve allí *profētēs* (*2 Crónicas* 16:7). Los títulos ya empezaban a fundirse.
 
 ## Cómo lo sabemos
 
@@ -65,6 +67,7 @@ En las *Crónicas*, duda. Shəmūʾél sigue siendo *blepōn* en 29:29 del prime
 - [T. Jonathan Stökl, «רֹאֶה»](https://sahd-online.com/words/ro2eh/), *Semantics of Ancient Hebrew Database*, 2010, revisado en 2024. No ve diferencia de sentido entre los dos títulos. Propone otra: el **ḥozèh** serviría a la corte del rey, el **řoʾèh** respondería a todo el mundo.
 - [La Septuaginta, texto griego de la edición Brenton](https://ebible.org/grcbrent/1SA09.htm), leída en *1 Samuel* 9:9, 9:11, 9:18, *1 Crónicas* 29:29 y *2 Crónicas* 16:7.
 - [Malbim, *Béʾūř ha-Millōth* sobre *Isaías* 30:10](https://www.sefaria.org/Malbim_Beur_Hamilot_on_Isaiah.30.10), para la diferencia entre *řāʾāh* y *ḥāzāh*. Cita *1 Samuel* 9.
+- [Cuatro Biblias en español](https://www.biblegateway.com/passage/?search=1+Samuel+9%3A9&version=RVR1960;NVI;DHH;BLPH), leídas en *1 Samuel* 9:9. Las cuatro escriben «vidente».
 
 ## Formes
 

@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Ḥīʾél* / חִיאֵל). The name means “**ʾÉl** lives”. **ʾÉl** is a name of God.
 
 ## The man who rebuilds Yəřīḥoh
 
-Ḥīʾél is from Béth ʾÉl. In the time of [[ʾAḥʾav|ʾAḥʾāv]], he rebuilds Yəřīḥoh. Centuries earlier, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had taken and burned this city. He had then warned the one who would rebuild it: “*At the price of his firstborn he will lay its foundations, at the price of his youngest he will set up its gates*” (*Joshua* 6:26).
+Ḥīʾél is from [[Bet-ʾEl|Béth ʾÉl]]. In the time of [[ʾAḥʾav|ʾAḥʾāv]], he rebuilds [[Yeriḥo|Yəřīḥoh]]. Centuries earlier, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had taken and burned this city. He had then warned the one who would rebuild it: “*At the price of his firstborn he will lay its foundations, at the price of his youngest he will set up its gates*” (*Joshua* 6:26).
 
-That is what happens. Ḥīʾél loses [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] at the beginning of the works, and [[Seguv-fils-de-Ḥiʾel|Səgūv]] at the end (*1 Kings* 16:34). The text does not say whether he knew what Yəhōshuaʿ had said.
+That is what happens. Ḥīʾél loses [[ʾAviram-fils-de-Ḥiʾel|ʾĂvīřām]] at the beginning of the works, and [[Seguv-fils-de-Ḥiʾel|Səgūv]] at the end (*1 Kings* 16:34). The text does not say whether he knew what [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had said.
 
 ## See also
 

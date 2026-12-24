@@ -8,7 +8,7 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Wanyāh* / וַנְיָה): no se sabe qué significa este nombre.
 

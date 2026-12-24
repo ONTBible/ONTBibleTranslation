@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). The name means “Yāh holds firm”. *Yāh* is a short form of **YHWH**.
 
 ## The grandfather of Yéhūʾ
 
-This Səřāyāh is of the tribe of Shimʿōn. His name serves to introduce his grandson: “*Yéhūʾ, son of Yōshivyāh, son of Səřāyāh, son of ʿĂsīʾél*” (*1 Chronicles* 4:35). [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] is one of the leaders of the tribe in the time of the **mèlèkh** Ḥizqiyyāhū.
+This Səřāyāh is of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. His name serves to introduce his grandson: “[[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]]*, son of [[Yoshivyah|Yōshivyāh]], son of Səřāyāh, son of [[ʿAsiʾel|ʿĂsīʾél]]*” (*1 Chronicles* 4:35). [[Yehuʾ-fils-de-Yoshivyah|Yéhūʾ]] is one of the leaders of the tribe in the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
-So Səřāyāh lived two generations earlier, in the south of the country, where the towns of Shimʿōn are. The text does not say which one he lived in.
+So Səřāyāh lived two generations earlier, in the south of the country, where the towns of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] are. The text does not say which one he lived in.
 
 ## See also
 

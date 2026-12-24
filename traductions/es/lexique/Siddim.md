@@ -7,7 +7,7 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ha-Siddīm* / הַשִּׂדִּים) — el nombre de un valle. ==No se sabe qué quería decir.== El texto explica más bien dónde está: «*el valle de los Siddīm, que es el mar de la Sal*» (*Génesis* 14:3).
 

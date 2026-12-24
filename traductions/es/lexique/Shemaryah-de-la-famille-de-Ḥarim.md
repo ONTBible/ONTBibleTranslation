@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmařyāh* / שְׁמַרְיָה) significa «**YHWH** ha guardado», ha protegido.
 
 ## El octavo y último
 
-Con Shəmařyāh termina la familia de Ḥāřim, ocho hombres en total, que tomaron mujeres de otros pueblos (*Esdras* 10:31-32). Otro [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] está en el mismo caso, nueve versículos más adelante (*Esdras* 10:41). Siglos antes, [[Shemaryah-fils-de-Reḥavʿam|un hijo]] del **mèlèkh** Řəḥavʿām, rey de Yəhūdāh, llevaba también este nombre (*2 Crónicas* 11:19). De este, solo se conocen la familia y el matrimonio.
+Con Shəmařyāh termina la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], ocho hombres en total, que tomaron mujeres de otros pueblos (*Esdras* 10:31-32). Otro [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] está en el mismo caso, nueve versículos más adelante (*Esdras* 10:41). Siglos antes, [[Shemaryah-fils-de-Reḥavʿam|un hijo]] del **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], rey de [[Yehudah|Yəhūdāh]], llevaba también este nombre (*2 Crónicas* 11:19). De este, solo se conocen la familia y el matrimonio.
 
 ## El mismo nombre
 

@@ -4,36 +4,40 @@
 
 *QO-desh* — el acento va en *QO*.
 
-- *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
+- *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla. No es la de «queso», que se hace más adelante.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
 ## El pan que no se come
 
-Dāwid huye de Shāʾūl. Tiene hambre, y entra en un santuario: «Dame cinco panes.» El **kohén** está en un apuro. «*No tengo pan* ḥol *a mano, solo hay pan **qodèsh***» (*1 Samuel* 21:5 (21:4)).
+[[Dawid|Dāwid]] huye de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Tiene hambre, y entra en un santuario: «Dame cinco panes.» El **kohén** no sabe qué hacer. «*No tengo pan* ḥol *a mano, solo hay pan **qodèsh***» (*1 Samuel* 21:5 (21:4)).
 
-Dos clases de pan. El primero es *ḥol*, ordinario: se come. El segundo fue puesto ante **YHWH**, y se retira el día en que se pone pan caliente en su lugar (21:7 (21:6)). Es pan, como el otro. ==Pero ya no es de todo el mundo.==
+Dos clases de pan. El primero es *ḥol*, corriente: se come. El segundo estuvo puesto ante **YHWH**, y se retira el día en que se pone pan caliente en su lugar (21:7 (21:6)). Es pan, como el otro. ==Pero ya no es para cualquiera.==
 
-**Qodèsh** (קֹדֶשׁ) quiere decir eso: ==lo que está reservado a Dios, y el estado de lo que está reservado==. Y ese día, el **kohén** dio el pan al hombre que tenía hambre.
+**Qodèsh** (קֹדֶשׁ) quiere decir eso: ==lo que está reservado a Dios, y el estado de lo que está reservado==. Y ese día, el **kohén** le dio el pan al hombre que tenía hambre.
 
-## Separar los dos
+## «Apártemelo»
 
-Aprender a distinguir los dos es un oficio. Es el de los hijos de ʾAhăřon: «*separar entre el **qodèsh** y el* ḥol, *entre lo impuro y lo* **tāhōř**» (*Levítico* 10:10).
+En el mercado, alguien señala un melón: «*Apártemelo, luego vengo por él.*» Es igual que el de al lado. Pero ya no está en venta: es de alguien.
 
-Nuestra palabra «santidad» hace pensar en una gran cualidad moral. En la Biblia, el **qodèsh** puede ser un terreno, un aceite, una vestidura, una porción de carne. ==No se pregunta si la cosa es buena. Se pregunta de quién es.==
+Un melón apartado, con todo, vuelve pronto a la vida corriente: se corta y se come. ==El **qodèsh** no vuelve solo.== Y no lo aparta un cliente.
+
+Distinguir una cosa de la otra es un oficio. Es el de los hijos de [[ʾAharon|ʾAhăřon]]: «*separar entre el **qodèsh** y el* ḥol, *entre lo impuro y lo* **tāhōř**» (*Levítico* 10:10).
+
+Cuando oímos «santidad», pensamos en la vida de una persona muy buena. En la Biblia, el **qodèsh** puede ser un terreno, un aceite, una prenda, una porción de carne. ==No se pregunta si la cosa es buena. Se pregunta de quién es.==
 
 ## «Quítate las sandalias»
 
-La primera vez que aparece esta palabra, un pastor camina detrás de sus ovejas. Una zarza arde. Una voz lo detiene: «*Quítate las sandalias de los pies, porque el **māqōm** donde estás de pie es una **ʾădāmāh** de* **qodèsh**» (*Éxodo* 3:5).
+La primera vez que aparece esta palabra, un pastor va detrás de sus ovejas. Una zarza arde. Una voz lo detiene: «*Quítate las sandalias de los pies, porque el **māqōm** donde estás de pie es una **ʾădāmāh** de* **qodèsh**» (*Éxodo* 3:5).
 
-Es tierra del desierto, como la de al lado. Nadie la ha consagrado. ==Alguien está ahí, y el suelo ya no es el mismo.==
+Es tierra del desierto, como la de al lado. Nadie la ha consagrado. ==Hay alguien ahí, y el suelo ya no es el mismo.==
 
-El *Génesis*, por su parte, nunca emplea este nombre. Solo tiene el verbo, una vez, para el séptimo día (*Génesis* 2:3).
+El *Génesis*, en cambio, nunca emplea este nombre. Solo tiene el verbo, una vez, para el séptimo día (*Génesis* 2:3).
 
 ## Lo que no vuelve atrás
 
-El **qodèsh** no es una etiqueta que se pega y se despega. «*Todo lo que toca el altar se vuelve* **qodèsh**» (*Éxodo* 29:37): ==pasa por el contacto==.
+El **qodèsh** no es una etiqueta de quita y pon. «*Todo lo que toca el altar se vuelve* **qodèsh**» (*Éxodo* 29:37): ==se transmite por contacto==.
 
-Un día, doscientos cincuenta hombres presentan incienso sin tener derecho a hacerlo, y mueren. Sus incensarios quedan. ¿Qué hacer con esos objetos? Ya no se pueden usar, no se pueden tirar, «*porque los presentaron ante **YHWH**, y se han vuelto* **qodèsh**». Los baten a martillo en láminas, y con ellas cubren el altar (*Números* 17:2-4 (16:37-39)).
+Un día, doscientos cincuenta hombres presentan incienso sin tener derecho, y mueren. Quedan sus incensarios. ¿Qué se hace con ellos? Ya no se pueden usar, y tampoco tirar, «*porque los presentaron ante **YHWH**, y se han vuelto* **qodèsh**». Los baten a martillo hasta hacerlos láminas, y con ellas cubren el altar (*Números* 17:2-4 (16:37-39)).
 
 ## Ver también
 

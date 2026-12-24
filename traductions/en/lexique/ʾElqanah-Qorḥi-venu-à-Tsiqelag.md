@@ -8,13 +8,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). The name means “**ʾÉl** has created”, or “**ʾÉl** has acquired”: the same verb says both.
 
 ## An old family name
 
-One of the sons of [[Qoraḥ|Qořaḥ]] was already called [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh]] (*Exodus* 6:24). Centuries later, a man of the same name arrives at Tsīqəlag, to join Dāwid. And the verse calls him Qořḥī, like his four companions (*1 Chronicles* 12:7 (12:6)).
+One of the sons of [[Qoraḥ|Qořaḥ]] was already called [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh]] (*Exodus* 6:24). Centuries later, a man of the same name arrives at [[Tsiqlag|Tsīqəlag]], to join [[Dawid|Dāwid]]. And the verse calls him [[Qoraḥ|Qořḥī]], like his four companions (*1 Chronicles* 12:7 (12:6)).
 
 So the name may have passed from father to son. If that is the case, this man with weapons descends from singers and gatekeepers.
 

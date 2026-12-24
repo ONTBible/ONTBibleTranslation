@@ -9,7 +9,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāhū* / חֲנַנְיָהוּ) significa «**YHWH** ha mostrado su favor».
 
@@ -17,7 +17,7 @@
 
 En la sala del escriba, en el palacio, se sientan los **sāřīm**, los altos responsables del reino. El último al que se nombra es [[Tsidqiyyahu-fils-de-Ḥananyahu|Tsidqiyyāhū]], «*hijo de Ḥănanyāhū*» (*Jeremías* 36:12).
 
-Van a oír el rollo de Yiřməyāhū y a temblar. Del propio Ḥănanyāhū, no se cuenta nada. Un hombre de nombre casi igual, Ḥănanyāh de Givʿōn, se opuso a Yiřməyāhū unos años más tarde; el texto no lo relaciona con esta familia.
+Van a oír el rollo de [[Yirmeyahu|Yiřməyāhū]] y a temblar. Del propio Ḥănanyāhū, no se cuenta nada. Un hombre de nombre casi igual, [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] de [[Givʿon|Givʿōn]], se opuso a [[Yirmeyahu|Yiřməyāhū]] unos años más tarde; el texto no lo relaciona con esta familia.
 
 ## Ver también
 

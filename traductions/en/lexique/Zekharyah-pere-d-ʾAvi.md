@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה). The name means “Yāh has remembered”. *Yāh* is a short form of **YHWH**.
 
 ## The grandfather of a king
 
-Many men bear this name in the Bible. This one has a daughter, [[ʾAvi|ʾĂvī]], whom [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** of Yəhūdāh, married. His grandson is the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
+Many men bear this name in the Bible. This one has a daughter, [[ʾAvi|ʾĂvī]], whom [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** of [[Yehudah|Yəhūdāh]], married. His grandson is the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
-We know him through a single sentence, the one that introduces the new reign: the age of the **mèlèkh**, how long he reigned, then “*his mother's name was ʾĂvī, daughter of Zəkhařyāh*” (*2 Kings* 18:2). *2 Chronicles* 29:1 says the same thing. No one tells us whether he lived in Yəřūshālayim, or what his work was.
+We know him through a single sentence, the one that introduces the new reign: the age of the **mèlèkh**, how long he reigned, then “*his mother's name was [[ʾAvi|ʾĂvī]], daughter of Zəkhařyāh*” (*2 Kings* 18:2). *2 Chronicles* 29:1 says the same thing. No one tells us whether he lived in [[Yerushalayim|Yəřūshālayim]], or what his work was.
 
 ## See also
 

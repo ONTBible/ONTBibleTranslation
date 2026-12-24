@@ -6,7 +6,7 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Nōvāy* / נוֹבָי). No se sabe con exactitud qué significa este nombre.
 
@@ -14,7 +14,7 @@
 
 En el texto hebreo, las consonantes dicen Nōvāy. La tradición de lectura, en cambio, pide cambiar la primera vocal. Se conservaron, pues, las dos formas. El hombre es el vigésimo de los jefes del pueblo en el compromiso escrito (*Nehemías* 10:20 (10:19)).
 
-Su vecino se llama [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], como una ciudad. Muy cerca de ella había una ciudad llamada Nov: «*ʿĂnāthōth, Nov, ʿĂnānəyāh*» (*Nehemías* 11:32). El nombre de Nōvāy viene quizá de ahí.
+Su vecino se llama [[ʿAnatot-chef-du-peuple-sous-Neḥemyah|ʿĂnāthōth]], como una ciudad. Muy cerca de ella había una ciudad llamada [[Nov]]: «[[ʿAnatot|ʿĂnāthōth]], [[Nov]], [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]]» (*Nehemías* 11:32). El nombre de Nōvāy viene quizá de ahí.
 
 ## Cómo lo sabemos
 

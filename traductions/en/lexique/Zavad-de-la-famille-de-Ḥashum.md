@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Zāvād* / זָבָד) means “he has given”, or else “a gift”.
 
 ## Three families, three Zāvād
 
-In the list of men married to foreign women, the name comes back three times: in [[Zavad-de-la-famille-de-Zattuʾ|Zattūʾ]], in Ḥāshum, then in [[Zavad-de-la-famille-de-Nevo|Nəvō]] (*Ezra* 10:27, 33 and 43). This one is the third of the seven men of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], between Mattattāh and ʾĔlīfèlèt. The list gives neither his father, nor his town, nor his wife's people.
+In the list of men married to foreign women, the name comes back three times: in [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], in [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], then in [[Nevo|Nəvō]] (*Ezra* 10:27, 33 and 43). This one is the third of the seven men of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], between [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]] and [[ʾElifelet-de-la-famille-de-Ḥashum|ʾĔlīfèlèt]]. The list gives neither his father, nor his town, nor his wife's people.
 
 ## The same name
 

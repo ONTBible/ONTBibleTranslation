@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) means “Yāh has promised”. *Yāh* is a short form of **YHWH**.
 
 ## In the middle of the line of ʿĂthāyāh
 
-The walls of Yəřūshālayim have been raised again, but the city is almost empty. Lots are cast to bring one inhabitant out of ten to live there. The book then names the leaders settled in the city, going back from father to father. For [[ʿAtayah|ʿĂthāyāh]], of the tribe of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], the list counts five ancestors. ʾĂmařyāh is the one in the middle, the great-grandfather (*Nehemiah* 11:4). Nothing else is written about him.
+The walls of [[Yerushalayim|Yəřūshālayim]] have been raised again, but the city is almost empty. Lots are cast to bring one inhabitant out of ten to live there. The book then names the leaders settled in the city, going back from father to father. For [[ʿAtayah|ʿĂthāyāh]], of the tribe of [[Yehudah|Yəhūdāh]], the list counts five ancestors. ʾĂmařyāh is the one in the middle, the great-grandfather (*Nehemiah* 11:4). Nothing else is written about him.
 
 ## See also
 

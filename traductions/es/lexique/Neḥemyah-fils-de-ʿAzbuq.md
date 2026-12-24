@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Nəḥèmyāh* / נְחֶמְיָה) significa «Yāh consuela». Yāh es una forma corta de **YHWH**.
 
 ## Cerca de las tumbas
 
-Este Nəḥèmyāh no es [[Neḥemyah-fils-de-Ḥakhalyah|el que dirige la obra]]. Es el **sař**, el jefe, de la mitad del distrito de Béth Tsūř, una ciudad de las montañas de Yəhūdāh. Su parte de muralla pasa por un barrio antiguo. Va hasta enfrente de las tumbas de la familia de [[Dawid|Dāwid]], luego hasta el «*estanque que se hizo*», y hasta la «*casa de los **gibbōřīm***», los guerreros (*Nehemías* 3:16). El libro no explica qué era esa casa.
+Este Nəḥèmyāh no es [[Neḥemyah-fils-de-Ḥakhalyah|el que dirige la obra]]. Es el **sař**, el jefe, de la mitad del distrito de [[Bet-Tsur|Béth Tsūř]], una ciudad de las montañas de [[Yehudah|Yəhūdāh]]. Su parte de muralla pasa por un barrio antiguo. Va hasta enfrente de las tumbas de la familia de [[Dawid|Dāwid]], luego hasta el «*estanque que se hizo*», y hasta la «*casa de los **gibbōřīm***», los guerreros (*Nehemías* 3:16). El libro no explica qué era esa casa.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Shilḥī* / שִׁלְחִי). We do not know what this name means.
 
 ## The grandfather of Yəhōshāfāt
 
-Shilḥī has a daughter, [[ʿAzuvah-fille-de-Shilḥi|ʿĂzūvāh]]. She gives birth to [[Yehoshafat|Yəhōshāfāt]], who becomes **mèlèkh** in Yəřūshālayim. When the reign begins, the book introduces the new **mèlèkh** with his mother, and his mother with her own father (*1 Kings* 22:42).
+Shilḥī has a daughter, [[ʿAzuvah-fille-de-Shilḥi|ʿĂzūvāh]]. She gives birth to [[Yehoshafat|Yəhōshāfāt]], who becomes **mèlèkh** in [[Yerushalayim|Yəřūshālayim]]. When the reign begins, the book introduces the new **mèlèkh** with his mother, and his mother with her own father (*1 Kings* 22:42).
 
 So Shilḥī enters the Bible through his daughter. *2 Chronicles* 20:31 names him in the same way. Neither of the two verses says where he came from.
 

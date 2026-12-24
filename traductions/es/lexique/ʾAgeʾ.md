@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 
-## El shém
+## El **Shém**
 
 (*ʾĀgéʾ* / אָגֵא). El nombre significa quizá «fugitivo».
 
 ## Su hijo, en cambio, no huyó
 
-ʾĀgéʾ es nombrado una vez, como padre de [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], uno de los tres primeros combatientes de Dāwid (*2 Samuel* 23:11). Es Hăřāřī: ese nombre viene quizá de la palabra *hař*, la montaña.
+ʾĀgéʾ es nombrado una vez, como padre de [[Shammaʾ-fils-d-ʾAgeʾ|Shammāʾ]], uno de los tres primeros combatientes de [[Dawid|Dāwid]] (*2 Samuel* 23:11). Es [[Harari|Hăřāřī]]: ese nombre viene quizá de la palabra *hař*, la montaña.
 
-Los Pəlishtīm se habían reunido cerca de un campo de lentejas, y todo el mundo huía ante ellos. Su hijo se quedó solo en medio del campo y lo defendió. Del propio ʾĀgéʾ no se cuenta nada.
+Los [[Pelishtim|Pəlishtīm]] se habían reunido cerca de un campo de lentejas, y todo el mundo huía ante ellos. Su hijo se quedó solo en medio del campo y lo defendió. Del propio ʾĀgéʾ no se cuenta nada.
 
 ## Ver también
 

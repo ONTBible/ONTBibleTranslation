@@ -7,7 +7,7 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Mōʾāv* / מוֹאָב). El oído oye en él *mé-ʾāv*, ==que viene del padre==. El hebreo deja que el lector lo oiga por sí solo. La traducción griega, en cambio, lo escribe: «*ella lo llamó Moab, diciendo: de mi padre*» (*Génesis* 19:37). Es la explicación del relato. ==El verdadero origen del nombre no se conoce.==
 
@@ -19,15 +19,15 @@ El narrador no condena, no excusa. ==Cuenta, y da los nombres.== El que elige la
 
 ## El vecino de enfrente
 
-El niño se convierte en un pueblo, instalado al oriente del mar de la Sal. Con Yisřāʾél, la historia está entremezclada:
+El niño se convierte en un pueblo, instalado al oriente del mar de la Sal. Con [[Yisraʾel|Yisřāʾél]], la historia está entremezclada:
 
 - **YHWH** prohíbe atacarlo, porque ha dado ese país «*a los hijos de [[Lōt]]*» (*Deuteronomio* 2:9);
-- un rey de Mōʾāv domina a Yisřāʾél dieciocho años (*Jueces* 3:14);
-- Dāwid, cuando huye, confía a su padre y a su madre al rey de Mōʾāv (*1 Samuel* 22:3).
+- un rey de Mōʾāv domina a [[Yisraʾel|Yisřāʾél]] dieciocho años (*Jueces* 3:14);
+- [[Dawid|Dāwid]], cuando huye, confía a su padre y a su madre al rey de Mōʾāv (*1 Samuel* 22:3).
 
-Mōʾāv también habló, con su propia voz. ==Una gran piedra grabada por su rey Méshaʿ== cuenta cómo le recuperó sus ciudades a Yisřāʾél, en el siglo IX antes de nuestra era. Está en el Louvre. Su lengua es pariente cercana del hebreo.
+Mōʾāv también habló, con su propia voz. ==Una gran piedra grabada por su rey [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== cuenta cómo le recuperó sus ciudades a [[Yisraʾel|Yisřāʾél]], en el siglo IX antes de nuestra era. Está en el Louvre. Su lengua es pariente cercana del hebreo.
 
-Y además está Řūth. Es de Mōʾāv, sigue a su suegra hasta Béth Lèḥèm, y su hijo será ==el abuelo de Dāwid== (*Rut* 4:17).
+Y además está [[Rut|Řūth]]. Es de Mōʾāv, sigue a su suegra hasta [[Beit-Leḥem|Béth Lèḥèm]], y su hijo será ==el abuelo de [[Dawid|Dāwid]]== (*Rut* 4:17).
 
 ## Ver también
 

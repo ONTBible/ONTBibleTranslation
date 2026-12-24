@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Novaḥ* / נֹבַח). El nombre se parece al verbo *nāvaḥ*, ladrar. No es seguro que venga de él.
 
 ## Una ciudad con otro nombre
 
-Al oriente del Yařdén, la gente de Mənashshèh toma sus tierras por las armas. Novaḥ se apodera de Qənāth y de las aldeas de alrededor. «*La llamó, con su propio **shém**, Novaḥ*» (*Números* 32:42).
+Al oriente del [[Yarden|Yařdén]], la gente de [[Menashsheh|Mənashshèh]] toma sus tierras por las armas. Novaḥ se apodera de [[Qenat|Qənāth]] y de las aldeas de alrededor. «*La llamó, con su propio **shém**, Novaḥ*» (*Números* 32:42).
 
-El versículo justo anterior cuenta el mismo gesto de [[Yaʾir-fils-de-Seguv|Yāʾīř]]. Generaciones más tarde, Gidʿōn persigue a sus enemigos por un camino que pasa cerca de un lugar llamado Novaḥ (*Jueces* 8:11). Es quizá esa ciudad.
+El versículo justo anterior cuenta el mismo gesto de [[Yaʾir-fils-de-Seguv|Yāʾīř]]. Generaciones más tarde, [[Gidʿon|Gidʿōn]] persigue a sus enemigos por un camino que pasa cerca de un lugar llamado Novaḥ (*Jueces* 8:11). Es quizá esa ciudad.
 
 ## Cómo lo sabemos
 

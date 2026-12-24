@@ -10,15 +10,15 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīhūd* / אֲחִיהוּד). El nombre significa «hermano de majestad».
 
 ## El jefe de ʾĀshéř
 
-ʾĂḥīhūd es el penúltimo de los diez jefes nombrados para el reparto de Kənaʿan. Representa a [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Números* 34:27).
+ʾĂḥīhūd es el penúltimo de los diez jefes nombrados para el reparto de [[Kenaʿan|Kənaʿan]]. Representa a [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Números* 34:27).
 
-La parte de su tribu baja hasta el mar, al occidente, y toca la tierra de Tsīdon (*Josué* 19:28). Sin embargo, una parte de las ciudades quedará en manos de la gente del país: ʾĀshéř se instala en medio de ellos, sin expulsarlos (*Jueces* 1:31-32).
+La parte de su tribu baja hasta el mar, al occidente, y toca la tierra de [[Tsidon|Tsīdon]] (*Josué* 19:28). Sin embargo, una parte de las ciudades quedará en manos de la gente del país: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] se instala en medio de ellos, sin expulsarlos (*Jueces* 1:31-32).
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Tsifyōn* / צִפְיוֹן). El nombre significa quizá «mirada», la del vigía que observa a lo lejos.
 
 ## El primogénito de Gād
 
-A Tsifyōn se lo nombra el primero de los siete hijos de [[Gad-fils-de-Yaʿaqov|Gād]], en la lista de la familia que baja a Mitsřayim (*Génesis* 46:16).
+A Tsifyōn se lo nombra el primero de los siete hijos de [[Gad-fils-de-Yaʿaqov|Gād]], en la lista de la familia que baja a [[Mitsrayim|Mitsřayim]] (*Génesis* 46:16).
 
-A orillas del Yařdén, el primer clan de Gād se llama «*el clan del Tsəfōnī*», y su antepasado, Tsəfōn (*Números* 26:15). Probablemente es el mismo hombre. En hebreo, una sola letra pequeña separa Tsifyōn de Tsəfōn.
+A orillas del [[Yarden|Yařdén]], el primer clan de [[Gad-fils-de-Yaʿaqov|Gād]] se llama «*el clan del Tsəfōnī*», y su antepasado, Tsəfōn (*Números* 26:15). Probablemente es el mismo hombre. En hebreo, una sola letra pequeña separa Tsifyōn de Tsəfōn.
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattanyāhū* / מַתַּנְיָהוּ) significa «don de Yāhū». *Yāhū* es una forma corta de **YHWH**.
 
 ## Segundo hijo, noveno turno
 
-[[Heman-le-chanteur|Hémān]] tiene catorce hijos, y el texto dice que es Dios quien se los ha dado (*1 Crónicas* 25:5). Uno de ellos se llama justamente «don». Es el segundo, Mattanyāhū. Su grupo de doce cantores tiene el noveno turno (*1 Crónicas* 25:16). Mucho más tarde, otro [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], de la familia de ʾĀsāf, ayuda a poner de nuevo en condiciones la casa de **YHWH** (*2 Crónicas* 29:13).
+[[Heman-le-chanteur|Hémān]] tiene catorce hijos, y el texto dice que es Dios quien se los ha dado (*1 Crónicas* 25:5). Uno de ellos se llama justamente «don». Es el segundo, Mattanyāhū. Su grupo de doce cantores tiene el noveno turno (*1 Crónicas* 25:16). Mucho más tarde, otro [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], de la familia de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], ayuda a poner de nuevo en condiciones la casa de **YHWH** (*2 Crónicas* 29:13).
 
 ## Ver también
 

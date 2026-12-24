@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 
-## The shém
+## The **Shém**
 
 (*Ḥănokh* / חֲנֹךְ). We do not know what this name means. The one who walks with **ʾĔlohīm**, before the great waters, bears it too (*Genesis* 5:22).
 
 ## In the middle of the five
 
-Ḥănokh is the third of the five sons of [[Midyan|Midyān]] (*Genesis* 25:4). So he is a grandson of ʾAvřāhām.
+Ḥănokh is the third of the five sons of [[Midyan|Midyān]] (*Genesis* 25:4). So he is a grandson of [[ʾAvraham|ʾAvřāhām]].
 
-Four men have this name in the Bible. The first two live at the very beginning of the world. This one is the third. The fourth, [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh]], is the eldest son of Řəʾūvén, and he is a grandson of Yaʿăqov. Of the son of Midyān, we have only the name, copied again in *1 Chronicles* 1:33.
+Four men have this name in the Bible. The first two live at the very beginning of the world. This one is the third. The fourth, [[Ḥanokh-fils-de-Reʾuven|Ḥănōkh]], is the eldest son of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], and he is a grandson of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Of the son of [[Midyan|Midyān]], we have only the name, copied again in *1 Chronicles* 1:33.
 
 ## See also
 

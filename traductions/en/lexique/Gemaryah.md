@@ -9,21 +9,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Gəmařyāh* / גְּמַרְיָה) means “Yāh has brought to completion”. *Yāh* is a short form of **YHWH**.
 
 ## Two envoys to Bāvèl
 
-Gəmařyāh travels with [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Their **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], sends them to Nəvūkhadnètstsař. At the same time they carry a letter from [[Yirmeyahu|Yiřməyāhū]] to the exiles (*Jeremiah* 29:3). It says that the exile will last seventy years, and that they must settle down.
+Gəmařyāh travels with [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Their **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], sends them to [[Nevukhadnettsar|Nəvūkhadnètstsař]]. At the same time they carry a letter from [[Yirmeyahu|Yiřməyāhū]] to the exiles (*Jeremiah* 29:3). It says that the exile will last seventy years, and that they must settle down.
 
-His father is called Ḥilqiyyāh. That was the name of the **kohén gādōl**, the first of the **kohănīm**, who had found the book in the house of **YHWH** some thirty years earlier. It is also the name of Yiřməyāhū's father. The text does not say which Ḥilqiyyāh this is.
+His father is called [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]. That was the name of the **kohén gādōl**, the first of the **kohănīm**, who had found the book in the house of **YHWH** some thirty years earlier. It is also the name of [[Yirmeyahu|Yiřməyāhū]]'s father. The text does not say which Ḥilqiyyāh this is.
 
 ## See also
 
-House: [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], the father.
-
-Brother: [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]].
+House: [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]], the father.
 
 ## How we know this
 

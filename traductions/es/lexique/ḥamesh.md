@@ -4,39 +4,43 @@
 
 *ḥa-MESH* — el acento va en *MESH*.
 
-- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es la *j* de «jamón».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
 ## Cinco tiene dos formas
 
-En español, «cinco» no cambia nunca. En hebreo tiene un masculino y un femenino:
+En español, «cinco» no cambia nunca. «Quinientos» sí: quinientos hombres, quinientas mujeres. Lo dices sin pensarlo, y cada forma va con los suyos.
 
-- *ḥāmésh* (חָמֵשׁ), la forma desnuda;
+En hebreo, ya el cinco tiene un masculino y un femenino:
+
+- *ḥāmésh* (חָמֵשׁ), la forma corta;
 - *ḥămishshāh* (חֲמִשָּׁה), la forma que termina en *-āh*.
 
-En hebreo, el final *-āh* es la marca ordinaria del femenino. Se espera, pues, *ḥămishshāh* ante un nombre femenino. ==Es al revés.==
+Ese final *-āh* es la marca corriente del femenino, un poco como nuestra *-a*. Uno espera, entonces, *ḥămishshāh* delante de un nombre femenino. ==Es al revés.==
 
-- *ḥāmésh shānīm*, «cinco años» (Génesis 5:6). *Shānāh*, el año, es un nombre ==femenino== en hebreo, y el número está desnudo.
+- *ḥāmésh shānīm*, «cinco años» (Génesis 5:6). En hebreo, *shānāh*, el año, es ==femenino==, y lleva la forma corta.
 - *ḥămishshāh ʾănāshīm*, «cinco hombres» (Génesis 47:2). El nombre es ==masculino==, y el número lleva el *-āh*.
 
-## Hasta dónde llega este cruce
+Es como si dijéramos «quinientas hombres» y «quinientos mujeres», y eso fuera lo correcto.
 
-Vale ==de tres a diez==. Uno y dos concuerdan como cabe esperar: *ʾèḥād* en masculino, *ʾaḥath* en femenino.
+## Hasta dónde llega el cruce
 
-La regla es sólida. En el texto hebreo, «cinco» va seguido 144 veces de una cosa contada cuyo género es claro. ==Las 144 la siguen==, la mitad de un lado, la mitad del otro. Cuando veas un número en *-āh* ante un nombre masculino, no es, pues, un error del escriba: es la lengua.
+Vale ==de tres a diez==. Uno y dos se portan como uno espera: *ʾèḥād* en masculino, *ʾaḥath* en femenino.
+
+Y la regla aguanta. En el texto hebreo, «cinco» va seguido 144 veces de una cosa contada cuyo género está claro. ==Las 144 la cumplen==, la mitad de un lado y la mitad del otro. Si ves un número en *-āh* delante de un nombre masculino, el escriba no se equivocó: el hebreo es así.
 
 ## ¿Por qué?
 
-No se sabe con certeza. Las otras lenguas semíticas hacen lo mismo, lo que quiere decir que la costumbre es muy antigua. Los gramáticos han propuesto dos caminos.
+No se sabe con certeza. Las otras lenguas semíticas hacen lo mismo, así que la costumbre es muy antigua. Los gramáticos han propuesto dos caminos.
 
-- ==El primero.== El número era al principio un nombre femenino, «una partida de cinco hombres», como nosotros decimos «una decena». La forma corta habría venido más tarde, para los nombres femeninos.
-- ==El segundo.== La forma corta sería la primera, y servía para todo. La forma larga se habría añadido después ante los nombres masculinos.
+- ==El primero.== Al principio, el número era un nombre femenino, como cuando decimos «una decena de hombres». La forma corta habría llegado después, para los nombres femeninos.
+- ==El segundo.== La forma corta sería la primera, y servía para todo. La larga se habría añadido después, delante de los nombres masculinos.
 
 Ninguno de los dos está probado.
 
 ## «Cinco de»
 
-Cuando el número se engancha a lo que cuenta, *ḥămishshāh* se convierte en *ḥăméshèth*, «cinco de». Es ==el estado constructo==, la forma que toma un nombre hebreo cuando se apoya en el siguiente.
+Cuando el número se engancha a lo que cuenta, *ḥămishshāh* se vuelve *ḥăméshèth*, «cinco de». Es ==el estado constructo==, la forma que toma un nombre hebreo cuando se apoya en el siguiente.
 
 ## Cómo lo sabemos
 

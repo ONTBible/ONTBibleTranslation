@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīhū* / אֱלִיהוּ) means “he is my God”.
 
 ## Brother or son?
 
-The verse first gives four sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]. It adds: “*his brothers, men of worth, ʾĔlīhū and Səmakhyāhū*” (*1 Chronicles* 26:7). The sentence is tightly packed, and it can be understood in two ways. ʾĔlīhū may be another son of Shəmaʿyāh, a brother of the first four. He may also be a more distant relative. In both cases, he is of the house of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], and he guards the gates of the sanctuary.
+The verse first gives four sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]]. It adds: “*his brothers, men of worth, ʾĔlīhū and [[Semakhyahu|Səmakhyāhū]]*” (*1 Chronicles* 26:7). The sentence is tightly packed, and it can be understood in two ways. ʾĔlīhū may be another son of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], a brother of the first four. He may also be a more distant relative. In both cases, he is of the house of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], and he guards the gates of the sanctuary.
 
 ## See also
 

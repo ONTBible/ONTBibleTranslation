@@ -7,7 +7,7 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattān* / מַתָּן | *Matthan* / Ματθάν). El texto griego transcribe un nombre hebreo, que significa «regalo».
 
@@ -15,7 +15,7 @@
 
 Mattān es el hijo de [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] y el padre de [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Mateo* 1:15). Es así el abuelo de [[Yosef-epoux-de-Miryam|Yōséf]].
 
-La lista de Lucas da a Yōséf otro abuelo, [[Mattat-pere-de-ʿEli|Matthat]] (*Lucas* 3:24). Los dos nombres se parecen, y algunos se han preguntado si era el mismo hombre. Pero sus padres son diferentes: ʾÈlʿāzāř para uno, Léwī para el otro. El texto no permite decidir.
+La lista de Lucas da a [[Yosef-epoux-de-Miryam|Yōséf]] otro abuelo, [[Mattat-pere-de-ʿEli|Matthat]] (*Lucas* 3:24). Los dos nombres se parecen, y algunos se han preguntado si era el mismo hombre. Pero sus padres son diferentes: [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]] para uno, [[Lewi-fils-de-Malki|Léwī]] para el otro. El texto no permite decidir.
 
 ## Ver también
 

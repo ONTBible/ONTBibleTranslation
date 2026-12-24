@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *shuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Shəlomī* / שְׁלֹמִי). The name comes from **shālōm**, the state of a thing that lacks nothing.
 
 ## In a list of leaders
 
-The ten men who will divide up Kənaʿan are each named with their father. [[ʾAḥihud|ʾĂḥīhūd]], for the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], is called “*son of Shəlomī*” (*Numbers* 34:27).
+The ten men who will divide up [[Kenaʿan|Kənaʿan]] are each named with their father. [[ʾAḥihud|ʾĂḥīhūd]], for the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], is called “*son of Shəlomī*” (*Numbers* 34:27).
 
-The name is short, and others very close to it are found in the Bible, such as Shəlomoh, the son of Dāwid. This one appears only once. So Shəlomī is known for one thing only: his son was chosen.
+The name is short, and others very close to it are found in the Bible, such as [[Shelomoh|Shəlomoh]], the son of [[Dawid|Dāwid]]. This one appears only once. So Shəlomī is known for one thing only: his son was chosen.
 
 ## See also
 

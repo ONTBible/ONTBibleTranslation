@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥèvřōn* / חֶבְרוֹן). El nombre significa «asociación», «liga»: gente unida entre sí.
 
 ## ¿Un hombre o una ciudad?
 
-Ḥèvřōn es una gran ciudad del país de Yəhūdāh. Sāřāh muere en ella, y ʾAvřāhām viene allí a llorarla (*Génesis* 23:2). Más tarde, la gente de Yəhūdāh hace allí de Dāwid su **mèlèkh**, su rey (*2 Samuel* 2:4).
+Ḥèvřōn es una gran ciudad del país de [[Yehudah|Yəhūdāh]]. [[Sarah|Sāřāh]] muere en ella, y [[ʾAvraham|ʾAvřāhām]] viene allí a llorarla (*Génesis* 23:2). Más tarde, la gente de [[Yehudah|Yəhūdāh]] hace allí de [[Dawid|Dāwid]] su **mèlèkh**, su rey (*2 Samuel* 2:4).
 
 La lista de la familia de [[Kalev-fils-de-Ḥetsron|Kālév]] dice que [[Mareshah-pere-de-Ḥevron|Māřéshāh]] es «*padre de Ḥèvřōn*» (*1 Crónicas* 2:42). Luego da cuatro hijos a Ḥèvřōn. ¿Se trata de un hombre del mismo nombre, o de las familias que habitaban la ciudad? El texto habla como si fuera un hombre. Pero varios nombres vecinos son también los de aldeas.
 
@@ -23,7 +23,7 @@ La lista de la familia de [[Kalev-fils-de-Ḥetsron|Kālév]] dice que [[Maresha
 
 Su casa: [[Mareshah-pere-de-Ḥevron|Māřéshāh]], su padre.
 
-Sus hijos: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] y [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Sus hijos: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] y [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 ## El mismo nombre
 

@@ -10,19 +10,19 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *bb*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Zəřubbāvèl* / זְרֻבָּבֶל) — a name ==that came from the language of [[Bāvèl]]==. In Akkadian, *zēr Bābili* means ==seed of Bāvèl==. His name says where his family was when he was born. A Hebrew ear hears in it at once *zèřaʿ*, seed, and Bāvèl: the line of [[Dāwid]] goes on, ==but it was there that it sprouted==.
+(*Zəřubbāvèl* / זְרֻבָּבֶל) — a name ==that came from the language of [[Bāvèl]]==. In Akkadian, *zēr Bābili* means ==seed of [[Bavel|Bāvèl]]==. His name says where his family was when he was born. A Hebrew ear hears in it at once *zèřaʿ*, seed, and [[Bavel|Bāvèl]]: the line of [[Dāwid]] goes on, ==but it was there that it sprouted==.
 
 ## Where he comes from
 
-He is of the house of [[Dāwid]]: grandson of Yəkhonyāh, the king taken into exile (*1 Chronicles* 3:17-19). Two genealogies do not say quite the same thing. *Ezra* and *Haggai* call him ==son of Shəʾaltīʾél== (*Ezra* 3:2; *Haggai* 1:1); *1 Chronicles* 3:19 calls him ==son of Pədāyāh==, Shəʾaltīʾél's brother. The text keeps both, and does not make them agree.
+He is of the house of [[Dāwid]]: grandson of [[Yehoyakhin|Yəkhonyāh]], the king taken into exile (*1 Chronicles* 3:17-19). Two genealogies do not say quite the same thing. *Ezra* and *Haggai* call him ==son of [[Sheʾaltiʾel|Shəʾaltīʾél]]== (*Ezra* 3:2; *Haggai* 1:1); *1 Chronicles* 3:19 calls him ==son of [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]==, [[Sheʾaltiʾel|Shəʾaltīʾél]]'s brother. The text keeps both, and does not make them agree.
 
-*Haggai* gives him a title: ==*paḥath Yəhūdāh*, governor of Yəhūdāh== (1:1). The word *pèḥāh* comes from Akkadian; the books of the Persian period use it for the king's governors.
+*Haggai* gives him a title: ==*paḥath [[Yehudah|Yəhūdāh]]*, governor of [[Yehudah|Yəhūdāh]]== (1:1). The word *pèḥāh* comes from Akkadian; the books of the Persian period use it for the king's governors.
 
 ## The return
 
-He comes home with the first ones, after the decree of [[Kōřèsh]] (*Ezra* 1:1; 2:2). Before the walls, before the house, he rebuilds ==the altar==, with Yéshūaʿ the **kohén**, to offer the **ʿoloth** on it (3:2).
+He comes home with the first ones, after the decree of [[Kōřèsh]] (*Ezra* 1:1; 2:2). Before the walls, before the house, he rebuilds ==the altar==, with [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] the **kohén**, to offer the **ʿoloth** on it (3:2).
 
 Then the foundations are laid. Many shout for joy. The old, ==those who had seen the first house==, weep with a loud voice. ==And the people could not tell the shout of joy from the sound of the weeping==, and the noise was heard from far away (*Ezra* 3:12-13).
 
@@ -40,7 +40,7 @@ Then a question: ==who then has despised the day of small things?== People will 
 
 [[Ḥaggai|Ḥaggay]] ends with him: “*on that day, I will take you, Zəřubbāvèl… my servant, and I will make you like a seal, for I have chosen you*” (*Haggai* 2:23). *I will take you*: the verb is **lāqaḥ**.
 
-The word *seal* has a history in his family. To his grandfather Konyāhū, **YHWH** had said: “*even if you were the seal of my right hand, I would tear you from it*” (*Jeremiah* 22:24). The seal taken from the grandfather is placed on the grandson. *Haggai* does not quote *Jeremiah*; it is the same word.
+The word *seal* has a history in his family. To his grandfather [[Yehoyakhin|Konyāhū]], **YHWH** had said: “*even if you were the seal of my right hand, I would tear you from it*” (*Jeremiah* 22:24). The seal taken from the grandfather is placed on the grandson. *Haggai* does not quote *Jeremiah*; it is the same word.
 
 And then the text falls silent. When the house is finished, in the sixth year of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] (*Ezra* 6:15), ==his name is no longer there==. The story named him for the last time in *Ezra* 5:2. We do not know what becomes of him.
 

@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) means “**ʾÉl** has helped”. **ʾÉl** is a name of God.
 
 ## Family names, the other way around
 
-In the time of Moshèh, the **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son of ʾAhăřon, had a son named Pīnəḥās. Here, it is [[Pineḥas-pere-d-ʾElʿazar|Pīnəḥās]] who has a son named ʾÈlʿāzāř.
+In the time of [[Mosheh|Moshèh]], the **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son of [[ʾAharon|ʾAhăřon]], had a son named [[Pinḥas|Pīnəḥās]]. Here, it is [[Pineḥas-pere-d-ʾElʿazar|Pīnəḥās]] who has a son named ʾÈlʿāzāř.
 
-This ʾÈlʿāzāř stands beside the **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] when the silver and gold brought from Bāvèl with ʿÈzřāʾ are weighed in the house of God (*Ezra* 8:33). Everything is counted, and the weight is put in writing.
+This ʾÈlʿāzāř stands beside the **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] when the silver and gold brought from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] are weighed in the house of God (*Ezra* 8:33). Everything is counted, and the weight is put in writing.
 
 ## See also
 

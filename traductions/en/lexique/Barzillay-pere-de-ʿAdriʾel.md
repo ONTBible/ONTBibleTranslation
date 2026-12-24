@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Bařzillay* / בַּרְזִלַּי). The name means “man of iron”. Iron, in Hebrew, is *bařzèl*.
 
 ## The grandfather of five condemned men
 
-Five of the seven men whom [[Dawid|Dāwid]] hands over to the people of Givʿōn are the sons of [[ʿAdriʾel|ʿAdřīʾél]], “*son of Bařzillay the Məḥolāthī*”, the man of Məḥōlāh (*2 Samuel* 21:8). Bařzillay is their grandfather on the father's side. Their other grandfather is [[Shaʾul-fils-de-Qish|Shāʾūl]].
+Five of the seven men whom [[Dawid|Dāwid]] hands over to the people of [[Givʿon|Givʿōn]] are the sons of [[ʿAdriʾel|ʿAdřīʾél]], “*son of Bařzillay the [[ʾAvel-Meḥolah|Məḥolāthī]]*”, the man of [[ʾAvel-Meḥolah|Məḥōlāh]] (*2 Samuel* 21:8). Bařzillay is their grandfather on the father's side. Their other grandfather is [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-The verse gives Mīkhal as their mother. Yet the story said earlier that ʿAdřīʾél had married her sister [[Merav|Méřav]] (*1 Samuel* 18:19). Of Bařzillay himself, we learn nothing else.
+The verse gives [[Mikhal|Mīkhal]] as their mother. Yet the story said earlier that [[ʿAdriʾel|ʿAdřīʾél]] had married her sister [[Merav|Méřav]] (*1 Samuel* 18:19). Of Bařzillay himself, we learn nothing else.
 
 ## See also
 

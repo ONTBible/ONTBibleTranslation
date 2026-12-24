@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥèvřōn* / חֶבְרוֹן). The name means “association”, “league”: people bound together.
 
 ## A man or a town?
 
-Ḥèvřōn is a great city in the land of Yəhūdāh. Sāřāh dies there, and ʾAvřāhām comes there to weep for her (*Genesis* 23:2). Later, the people of Yəhūdāh make Dāwid their **mèlèkh** there, their king (*2 Samuel* 2:4).
+Ḥèvřōn is a great city in the land of [[Yehudah|Yəhūdāh]]. [[Sarah|Sāřāh]] dies there, and [[ʾAvraham|ʾAvřāhām]] comes there to weep for her (*Genesis* 23:2). Later, the people of [[Yehudah|Yəhūdāh]] make [[Dawid|Dāwid]] their **mèlèkh** there, their king (*2 Samuel* 2:4).
 
 The list of the family of [[Kalev-fils-de-Ḥetsron|Kālév]] says that [[Mareshah-pere-de-Ḥevron|Māřéshāh]] is “*father of Ḥèvřōn*” (*1 Chronicles* 2:42). Then it gives four sons to Ḥèvřōn. Is this a man with the same name, or the families who lived in the city? The text speaks as if it were a man. But several of the neighboring names are also those of villages.
 
@@ -23,7 +23,7 @@ The list of the family of [[Kalev-fils-de-Ḥetsron|Kālév]] says that [[Maresh
 
 House: [[Mareshah-pere-de-Ḥevron|Māřéshāh]], the father.
 
-Children: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] and [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Children: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] and [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 ## The same name
 

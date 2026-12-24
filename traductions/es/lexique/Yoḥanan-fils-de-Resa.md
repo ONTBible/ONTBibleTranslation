@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). El griego abrevia un nombre hebreo: «**YHWH** ha mostrado su favor». *Yō* es una forma corta de **YHWH**. Es también el nombre del que sumergía a la gente en el Yařdén.
+(*Yōḥānān* / יוֹחָנָן | *Iōannas* / Ἰωαννᾶς). El griego abrevia un nombre hebreo: «**YHWH** ha mostrado su favor». *Yō* es una forma corta de **YHWH**. Es también el nombre del que sumergía a la gente en el [[Yarden|Yařdén]].
 
 ## El nieto del gobernador
 
-Su abuelo [[Zerubbavel|Zəřubbāvèl]] había traído de vuelta a una parte del pueblo desde Bāvèl y reconstruido el Templo. Yōḥānān es el hijo de [[Resa|Rēsa]] (*Lucas* 3:27).
+Su abuelo [[Zerubbavel|Zəřubbāvèl]] había traído de vuelta a una parte del pueblo desde [[Bavel|Bāvèl]] y reconstruido el Templo. Yōḥānān es el hijo de [[Resa|Rēsa]] (*Lucas* 3:27).
 
-Las *Crónicas* dan otros descendientes a Zəřubbāvèl, y Yōḥānān no está entre ellos. De Rēsa hasta [[ʿEli-fils-de-Mattat|ʿÉlī]], el padre de Yōséf, *Lucas* es el único que da los nombres.
+Las *Crónicas* dan otros descendientes a [[Zerubbavel|Zəřubbāvèl]], y Yōḥānān no está entre ellos. De [[Resa|Rēsa]] hasta [[ʿEli-fils-de-Mattat|ʿÉlī]], el padre de [[Yosef-epoux-de-Miryam|Yōséf]], *Lucas* es el único que da los nombres.
 
 ## Ver también
 
@@ -25,12 +25,13 @@ Su hijo: [[Ioda|Iōda]].
 
 ## El mismo nombre
 
-Otras once personas lo llevan.
+Otras doce personas lo llevan.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, arquero de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la familia del kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, hijo de Qāřéaḥ]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]

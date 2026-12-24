@@ -7,13 +7,13 @@
 - *de*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Dəlāyāh* / דְּלָיָה). El nombre significa «**YHWH** ha sacado agua», como se saca un cubo del pozo. Se ve en él de costumbre la imagen de alguien a quien se saca del peligro.
 
 ## Un nombre llevado en tiempos de los últimos reyes
 
-Antes de la toma de Yəřūshālayim, un jefe llamado Dəlāyāhū había suplicado al rey que no quemara el rollo de Yiřməyāhū. El rey no lo escuchó (*Jeremías* 36:25). El Dəlāyāh de esta ficha lleva el mismo nombre, más corto. Vive mucho después. Desciende de los reyes de Yəhūdāh, y es el sexto de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Crónicas* 3:24).
+Antes de la toma de [[Yerushalayim|Yəřūshālayim]], un jefe llamado [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]] había suplicado al rey que no quemara el rollo de [[Yirmeyahu|Yiřməyāhū]]. El rey no lo escuchó (*Jeremías* 36:25). El Dəlāyāh de esta ficha lleva el mismo nombre, más corto. Vive mucho después. Desciende de los reyes de [[Yehudah|Yəhūdāh]], y es el sexto de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Crónicas* 3:24).
 
 ## Ver también
 

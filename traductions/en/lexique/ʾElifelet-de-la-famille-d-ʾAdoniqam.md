@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīfèlèt* / אֱלִיפֶלֶט) means “**ʾÉl** is deliverance”. **ʾÉl** is a name of God.
 
 ## The last of their family
 
-For the family of [[ʾAdoniqam|ʾĂdonīqām]], the list adds a word: these are “*the last*” (*Ezra* 8:13). The others, 666 men, had left Bāvèl at the first return. This group remained.
+For the family of [[ʾAdoniqam|ʾĂdonīqām]], the list adds a word: these are “*the last*” (*Ezra* 8:13). The others, 666 men, had left [[Bavel|Bāvèl]] at the first return. This group remained.
 
 ʾĔlīfèlèt is the first of its three leaders. He leads sixty men with [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] and [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
 

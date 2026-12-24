@@ -9,21 +9,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). This is a Hebrew name written the Greek way. It comes from *shāmaʿ*, to hear. In *Genesis*, Léʾāh names her son this because **YHWH** has heard her (*Genesis* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). This is a Hebrew name written the Greek way. It comes from *shāmaʿ*, to hear. In *Genesis*, [[Leʾah|Léʾāh]] names her son this because **YHWH** has heard her (*Genesis* 29:33).
 
 ## Two nicknames for a single word
 
-Two of the Twelve are called Shimʿōn. One receives from Yéshūaʿ the name [[Kefaʾ|Kéfāʾ]]. The other is known by a nickname.
+Two of the Twelve are called Shimʿōn. One receives from [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] the name [[Kefaʾ|Kéfāʾ]]. The other is known by a nickname.
 
-*Matthew* and *Mark* call him *Kananaios*. This word does not speak of the land of Kənaʿan. It comes from Aramaic and means “the zealous one”. *Luke* translates it into Greek: “*the one who was called the Zealous*”, *zēlōtēs* (*Luke* 6:15).
+*Matthew* and *Mark* call him *Kananaios*. This word does not speak of the land of [[Kenaʿan|Kənaʿan]]. It comes from Aramaic and means “the zealous one”. *Luke* translates it into Greek: “*the one who was called the Zealous*”, *zēlōtēs* (*Luke* 6:15).
 
 ## Zealous for what?
 
-Later, men who fought against the power of Rōmē were called “zealots”. Was Shimʿōn close to people like them? Or was he simply eager in keeping the law of Moshèh? The text does not explain it.
+Later, men who fought against the power of [[Rome|Rōmē]] were called “zealots”. Was Shimʿōn close to people like them? Or was he simply eager in keeping the law of [[Mosheh|Moshèh]]? The text does not explain it.
 
-He is named toward the end of the lists. In *Matthew*, he comes just before [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], the one who will hand over Yéshūaʿ (*Matthew* 10:4). In the upper room in Yəřūshālayim, he is still there, among the eleven who remain (*Acts of the Apostles* 1:13).
+He is named toward the end of the lists. In *Matthew*, he comes just before [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], the one who will hand over [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 10:4). In the upper room in [[Yerushalayim|Yəřūshālayim]], he is still there, among the eleven who remain (*Acts of the Apostles* 1:13).
 
 ## The same name
 

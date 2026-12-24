@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammay* / שַׁמַּי). No se sabe qué significa este nombre.
 
 ## El mayor de dos hermanos
 
-Shammay y [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] son los dos hijos de [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]] (*1 Crónicas* 2:28). El libro cuenta primero la familia de Shammay, y luego vuelve atrás para hablar del otro, a quien llama «*Yādāʿ, hermano de Shammay*» (*1 Crónicas* 2:32). Es, pues, Shammay quien sirve de referencia.
+Shammay y [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] son los dos hijos de [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]] (*1 Crónicas* 2:28). El libro cuenta primero la familia de Shammay, y luego vuelve atrás para hablar del otro, a quien llama «[[Yadaʿ-fils-de-ʾOnam|Yādāʿ]]*, hermano de Shammay*» (*1 Crónicas* 2:32). Es, pues, Shammay quien sirve de referencia.
 
-Otro [[Shammay-fils-de-Reqem|Shammay]] aparece unos versículos más adelante, entre los descendientes de Kālév. Su padre se llama Řèqèm.
+Otro [[Shammay-fils-de-Reqem|Shammay]] aparece unos versículos más adelante, entre los descendientes de [[Kalev-fils-de-Ḥetsron|Kālév]]. Su padre se llama [[Reqem-fils-de-Ḥevron|Řèqèm]].
 
 ## Ver también
 

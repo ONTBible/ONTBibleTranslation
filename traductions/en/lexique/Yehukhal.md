@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Yəhūkhal* / יְהוּכַל) probably means “**YHWH** is able”. *Jeremiah* 38:1 writes it shorter: Yūkhal.
 
 ## Pray for us
 
-The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] does not listen to Yiřməyāhū, but he needs him. He sends him Yəhūkhal and the **kohén** Tsəfanyāh with this request: “*Pray then for us to **YHWH** our **ʾĔlohīm***” (*Jeremiah* 37:3). The army of Mitsřayim is approaching, and that of Bāvèl has just lifted the siege. People hope that the danger is over.
+The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] does not listen to [[Yirmeyahu|Yiřməyāhū]], but he needs him. He sends him Yəhūkhal and the **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] with this request: “*Pray then for us to **YHWH** our **ʾĔlohīm***” (*Jeremiah* 37:3). The army of [[Mitsrayim|Mitsřayim]] is approaching, and that of [[Bavel|Bāvèl]] has just lifted the siege. People hope that the danger is over.
 
-The answer is a disappointment: the people of Bāvèl will come back and burn the city.
+The answer is a disappointment: the people of [[Bavel|Bāvèl]] will come back and burn the city.
 
 ## Let him die
 

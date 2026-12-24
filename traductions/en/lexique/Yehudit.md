@@ -9,21 +9,21 @@
 - *oo*: as in “moon”.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdīth* / יְהוּדִית). Later, this word will mean “of Yəhūdāh”, in the feminine. But Yəhūdāh has not yet been born, and this woman is not of his family. We do not know what her name means here.
+(*Yəhūdīth* / יְהוּדִית). Later, this word will mean “of [[Yehudah|Yəhūdāh]]”, in the feminine. But [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] has not yet been born, and this woman is not of his family. We do not know what her name means here.
 
 ## A sorrow for Yitsḥāq and Řivqāh
 
-Yəhūdīth is the daughter of [[Beʾeri-le-Ḥitti|Bəʾéřī]], a Ḥittī of Kənaʿan. [[ʾEdom|ʿÉsāw]] takes her as his **ʾishshāh** at the age of forty, at the same time as another daughter of the country (*Genesis* 26:34).
+Yəhūdīth is the daughter of [[Beʾeri-le-Ḥitti|Bəʾéřī]], a [[Ḥitti|Ḥittī]] of [[Kenaʿan|Kənaʿan]]. [[ʿEsaw|ʿÉsāw]] takes her as his **ʾishshāh** at the age of forty, at the same time as another daughter of the country (*Genesis* 26:34).
 
-The next verse tells the effect on ʿÉsāw's parents: they were “*a bitterness of **řūaḥ** for Yitsḥāq and for Řivqāh*” (*Genesis* 26:35). When the list of ʿÉsāw's wives comes back further on, Yəhūdīth is no longer in it (*Genesis* 36:2-3).
+The next verse tells the effect on [[ʿEsaw|ʿÉsāw]]'s parents: they were “*a bitterness of **řūaḥ** for [[Yitsḥaq|Yitsḥāq]] and for [[Rivqah|Řivqāh]]*” (*Genesis* 26:35). When the list of [[ʿEsaw|ʿÉsāw]]'s wives comes back further on, Yəhūdīth is no longer in it (*Genesis* 36:2-3).
 
 ## See also
 
 House: [[Beʾeri-le-Ḥitti|Bəʾéřī]], the father.
 
-**ʾīsh**: [[ʾEdom|ʿÉsāw]].
+**ʾīsh**: [[ʿEsaw|ʿÉsāw]].
 
 ## How we know this
 

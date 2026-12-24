@@ -7,15 +7,15 @@
 - *h*: a real breath, as in “house”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Bohan* / בֹּהַן). It is the same word as “thumb”. We are not sure that the name comes from it.
 
 ## A stone on the border
 
-“*The stone of Bohan, son of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]*”: that is all we know of him. It marks the boundary between Yəhūdāh and Binyāmin, near the ascent of ʾĂdummīm. One description goes up to it (*Joshua* 15:6), the other goes down to it (*Joshua* 18:17).
+“*The stone of Bohan, son of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]*”: that is all we know of him. It marks the boundary between [[Yehudah|Yəhūdāh]] and [[Binyamin|Binyāmin]], near the ascent of [[ʾAdummim|ʾĂdummīm]]. One description goes up to it (*Joshua* 15:6), the other goes down to it (*Joshua* 18:17).
 
-Yet the land of Řəʾūvén is on the other side of the Yařdén. How did a man of that tribe give his name to a stone here? The text does not tell it.
+Yet the land of [[Reʾuven|Řəʾūvén]] is on the other side of the [[Yarden|Yařdén]]. How did a man of that tribe give his name to a stone here? The text does not tell it.
 
 ## How we know this
 

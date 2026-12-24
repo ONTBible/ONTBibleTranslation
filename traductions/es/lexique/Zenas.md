@@ -6,15 +6,15 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Zēnas* / Ζηνᾶς). Es probablemente la forma corta de un nombre griego, *Zēnodōros*: «don de Zeus», el mayor dios de los griegos.
 
 ## Un hombre de leyes de viaje
 
-Zēnas y [[Apollos|Apollōs]] pasan por la isla de Krētē. Quizá sean ellos quienes llevan a Titos la carta de Shāʾūl. Esta pide que se prepare con cuidado el resto de su camino, «*para que no les falte nada*» (*Tito* 3:13): algo de comer, dinero, un barco.
+Zēnas y [[Apollos|Apollōs]] pasan por la isla de [[Krete|Krētē]]. Quizá sean ellos quienes llevan a [[Titos]] la carta de [[Shaʾul-de-Tarsos|Shāʾūl]]. Esta pide que se prepare con cuidado el resto de su camino, «*para que no les falte nada*» (*Tito* 3:13): algo de comer, dinero, un barco.
 
-A Zēnas lo llaman «*el hombre de leyes*». ¿Conocía la ley de Moshèh, o la de Rōmē? La palabra griega se dice de las dos, y el texto no lo precisa.
+A Zēnas lo llaman «*el hombre de leyes*». ¿Conocía la ley de [[Mosheh|Moshèh]], o la de [[Rome|Rōmē]]? La palabra griega se dice de las dos, y el texto no lo precisa.
 
 ## Cómo lo sabemos
 

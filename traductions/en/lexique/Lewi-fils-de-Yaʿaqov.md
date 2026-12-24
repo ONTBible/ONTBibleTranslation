@@ -6,19 +6,19 @@
 
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*Léwī* / לֵוִי) — from *lāwāh* (*lāwāh* / לָוָה): ==to attach oneself, to join oneself to someone==, to the point of being one body with them. It is [[Léʾāh]] who gives the reason, at the birth of her third son: “*this time, my **ʾīsh** will attach himself to me, for I have borne him three sons*” (*ʿattāh ha-paʿam yillāwèh ʾīshī ʾélay* / עַתָּה הַפַּעַם יִלָּוֶה אִישִׁי אֵלַי), *Genesis* 29:34.
 
-Then a detail that translation erases. For [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], for Shimʿōn, for [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], the text writes ==*she* called==. For Léwī alone, the verb is masculine: *qāřāʾ shəmō Léwī* — ==*they* called him, or *he* called him==. The text does not say who named this son, and the ONT does not say it in its place.
+Then a detail that translation erases. For [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], for [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], for [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], the text writes ==*she* called==. For Léwī alone, the verb is masculine: *qāřāʾ shəmō Léwī* — ==*they* called him, or *he* called him==. The text does not say who named this son, and the ONT does not say it in its place.
 
 ## What the corpus does with it
 
-The corpus first shows him ==in violence==. Their sister Dīnāh has been taken by the son of the prince of [[Shekhem|Shəkhèm]]. The sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demand that all the men of the city receive the **mīlāh**; on the third day, when they are in pain, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] and Léwī go in sword in hand and kill all the males (*Genesis* 34:25). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tells them that they have made him hateful to the inhabitants of the land (*Genesis* 34:30). They answer with a single question: “*was our sister to be treated like a prostitute?*” (34:31).
+The corpus first shows him ==in violence==. Their sister [[Dinah|Dīnāh]] has been taken by the son of the prince of [[Shekhem|Shəkhèm]]. The sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] demand that all the men of the city receive the **mīlāh**; on the third day, when they are in pain, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] and Léwī go in sword in hand and kill all the males (*Genesis* 34:25). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] tells them that they have made him hateful to the inhabitants of the land (*Genesis* 34:30). They answer with a single question: “*was our sister to be treated like a prostitute?*” (34:31).
 
-On his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has not forgotten it: “*Shimʿōn and Léwī are brothers; their weapons are instruments of violence*” (*kəlé ḥāmās*). And he declares: “*I will divide them up in Yaʿăqov, I will scatter them in Yisřāʾél*” (*Genesis* 49:5-7). This scattering will become an office: that of the tribe, [[Léwī]].
+On his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has not forgotten it: “[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *and Léwī are brothers; their weapons are instruments of violence*” (*kəlé ḥāmās*). And he declares: “*I will divide them up in [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], I will scatter them in [[Yisraʾel|Yisřāʾél]]*” (*Genesis* 49:5-7). This scattering will become an office: that of the tribe, [[Léwī]].
 
-The text counts his years, which it does not do for all his brothers: ==a hundred and thirty-seven years== (*Exodus* 6:16). And it names a daughter, Yōkhèvèd, ==born to Léwī in [[Mitsřayim]]==, who will be the mother of [[ʾAhăřon]], of [[Moshèh]] and of [[Miryam-sœur-de-Mosheh|Miřyām]] (*Numbers* 26:59).
+The text counts his years, which it does not do for all his brothers: ==a hundred and thirty-seven years== (*Exodus* 6:16). And it names a daughter, [[Yokheved|Yōkhèvèd]], ==born to Léwī in [[Mitsřayim]]==, who will be the mother of [[ʾAhăřon]], of [[Moshèh]] and of [[Miryam-sœur-de-Mosheh|Miřyām]] (*Numbers* 26:59).
 
 ## What the Second Temple kept of him
 
@@ -30,7 +30,7 @@ His house: [[Léʾāh]] his mother, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] his
 
 What his name will become: [[Léwī]], the tribe, and all the **kohănīm**.
 
-The same **shém**, borne by another: Léwī son of Ḥalfai, the tax collector whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls (*Mark* 2:14) — the Greek writes Λευί, and it is the same **shém**.
+The same **shém**, borne by another: Léwī son of [[Ḥalfay|Ḥalfai]], the tax collector whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls (*Mark* 2:14) — the Greek writes Λευί, and it is the same **shém**.
 
 ## The same name
 

@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Drousilla* / Δρούσιλλα) es un nombre romano, el diminutivo femenino de Drusus. No se sabe qué significa.
 
 ## Sentada al lado del gobernador
 
-Drousilla es la **ʾishshāh** del gobernador [[Felix|Fēlix]]. Él es romano. Ella es Yəhūdīth, del pueblo de Yisřāʾél, y de la familia de los Hērōdēs. Viene con él a escuchar a [[Shaʾul-de-Tarsos|Shāʾūl]], el prisionero, hablar de la **ʾĕmūnāh** en el Ungido, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: cómo uno se apoya en él (*Hechos de los Apóstoles* 24:24).
+Drousilla es la **ʾishshāh** del gobernador [[Felix|Fēlix]]. Él es romano. Ella es Yəhūdīth, del pueblo de [[Yisraʾel|Yisřāʾél]], y de la familia de los Hērōdēs. Viene con él a escuchar a [[Shaʾul-de-Tarsos|Shāʾūl]], el prisionero, hablar de la **ʾĕmūnāh** en el Ungido, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: cómo uno se apoya en él (*Hechos de los Apóstoles* 24:24).
 
-Fēlix se asusta y corta en seco. De Drousilla, el texto no dice nada: ni una palabra, ni un gesto. Solo la nombra aquí.
+[[Felix|Fēlix]] se asusta y corta en seco. De Drousilla, el texto no dice nada: ni una palabra, ni un gesto. Solo la nombra aquí.
 
 ## Ver también
 

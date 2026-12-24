@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Shimʿōn* / שִׁמְעוֹן) comes from the verb *shāmaʿ*, to hear. The mother of the [[Shimʿon-fils-de-Yaʿaqov|first Shimʿōn]] gives him this name, saying that **YHWH** has heard her (*Genesis* 29:33).
 
 ## An ancestor's name
 
-The first Shimʿōn is the second son of Yaʿăqov, and a tribe of Yisřāʾél bears his name. This one lives much later, in the family of Ḥāřim. He married a foreign woman after the return from Bāvèl. He comes after [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]], fifth of the eight men of his family (*Ezra* 10:31). In the Hebrew books of the Bible, only he and the ancestor are called this.
+The first Shimʿōn is the second son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and a tribe of [[Yisraʾel|Yisřāʾél]] bears his name. This one lives much later, in the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]. He married a foreign woman after the return from [[Bavel|Bāvèl]]. He comes after [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]], fifth of the eight men of his family (*Ezra* 10:31). In the Hebrew books of the Bible, only he and the ancestor are called this.
 
 ## The same name
 

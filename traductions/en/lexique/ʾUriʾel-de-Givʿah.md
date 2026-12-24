@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾŪřīʾél* / אוּרִיאֵל) means “flame of **ʾÉl**”, or else “my light is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## Grandfather of a king
 
-The mother of the **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] is called here “*Mīkhāyāhū, daughter of ʾŪřīʾél, of Givʿāh*” (*2 Chronicles* 13:2). Elsewhere, she is called [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], daughter of ʾAvshālōm (*2 Chronicles* 11:20). The difference is often explained in this way: ʾŪřīʾél married a daughter of ʾAvshālōm, and the king's mother would be the granddaughter of ʾAvshālōm. In Hebrew, “daughter” can have this meaning. But no verse says so.
+The mother of the **mèlèkh** [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] is called here “[[Maʿakhah-mere-d-ʾAviyyah|Mīkhāyāhū]]*, daughter of ʾŪřīʾél, of [[Givʿah-de-Binyamin|Givʿāh]]*” (*2 Chronicles* 13:2). Elsewhere, she is called [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], daughter of [[ʾAvshalom|ʾAvshālōm]] (*2 Chronicles* 11:20). The difference is often explained in this way: ʾŪřīʾél married a daughter of [[ʾAvshalom|ʾAvshālōm]], and the king's mother would be the granddaughter of [[ʾAvshalom|ʾAvshālōm]]. In Hebrew, “daughter” can have this meaning. But no verse says so.
 
 ## See also
 

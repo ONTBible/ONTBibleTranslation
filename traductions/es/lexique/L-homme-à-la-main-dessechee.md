@@ -8,21 +8,21 @@ Es Shabbāth, el día en que se deja el trabajo. Un hombre está en la sinagoga.
 
 ## De pie delante de todos
 
-Yéshūaʿ sabe lo que piensan. No lo cura aparte. Le dice: «*Levántate, ven al medio*» (*Marcos* 3:3). El hombre se levanta y se queda de pie, bajo todas las miradas.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sabe lo que piensan. No lo cura aparte. Le dice: «*Levántate, ven al medio*» (*Marcos* 3:3). El hombre se levanta y se queda de pie, bajo todas las miradas.
 
-Yéshūaʿ hace entonces su pregunta a los otros: «*¿Está permitido, un día de Shabbāth, hacer el bien o hacer el mal, salvar una vida o matar?*» (*Marcos* 3:4). Nadie responde.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hace entonces su pregunta a los otros: «*¿Está permitido, un día de Shabbāth, hacer el bien o hacer el mal, salvar una vida o matar?*» (*Marcos* 3:4). Nadie responde.
 
 En *Mateo*, añade una imagen. Si uno de ellos no tiene más que una oveja y esta cae en un hoyo, ¿no va a sacarla de allí, incluso ese día? «*¡Un hombre vale mucho más que una oveja!*» (*Mateo* 12:12).
 
 ## «Extiende la mano»
 
-Yéshūaʿ los mira a todos, enojado y entristecido al verlos tan duros. Luego le dice al hombre: «*Extiende la mano*» (*Marcos* 3:5). Es justamente lo que no puede hacer. La extiende, y vuelve a ser como la otra.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] los mira a todos, enojado y entristecido al verlos tan duros. Luego le dice al hombre: «*Extiende la mano*» (*Marcos* 3:5). Es justamente lo que no puede hacer. La extiende, y vuelve a ser como la otra.
 
-==Yéshūaʿ no lo ha tocado, y no ha hecho ningún trabajo==: solo ha hablado.
+==[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] no lo ha tocado, y no ha hecho ningún trabajo==: solo ha hablado.
 
 ## Lo que su curación desencadena
 
-Los *Farisaioi*, empeñados en guardar la *tōřāh* en todos sus detalles, salen enseguida. Se ponen de acuerdo con partidarios de Hērōdēs, que gobierna el Gālīl, para dar muerte a Yéshūaʿ (*Marcos* 3:6). El hombre curado ya no se menciona. No se sabe si se enteró de lo que se había decidido ese día.
+Los *Farisaioi*, empeñados en guardar la *tōřāh* en todos sus detalles, salen enseguida. Se ponen de acuerdo con partidarios de [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], que gobierna el [[Galil|Gālīl]], para dar muerte a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marcos* 3:6). El hombre curado ya no se menciona. No se sabe si se enteró de lo que se había decidido ese día.
 
 ## Cómo lo sabemos
 

@@ -9,7 +9,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Məmūkhān* / מְמוּכָן). Es un nombre de Persia. No se sabe qué significa.
 
@@ -19,13 +19,13 @@ El rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] tiene siete consejeros, que se si
 
 ## Una disputa convertida en ley
 
-Él agranda el asunto. Washtī, dice, no ha ofendido «*solo al rey*», sino a todos los jefes y a todos los pueblos (*Ester* 1:16). Cuando las mujeres se enteren, despreciarán a sus maridos. Desde hoy mismo, las de los **sāřīm** responderán como ella.
+Él agranda el asunto. [[Washti|Washtī]], dice, no ha ofendido «*solo al rey*», sino a todos los jefes y a todos los pueblos (*Ester* 1:16). Cuando las mujeres se enteren, despreciarán a sus maridos. Desde hoy mismo, las de los **sāřīm** responderán como ella.
 
-Propone escribir una ley que ya no se podrá cambiar. Washtī pierde su lugar, y otra lo recibe (*Ester* 1:19). Entonces, asegura, todas las mujeres respetarán a sus maridos.
+Propone escribir una ley que ya no se podrá cambiar. [[Washti|Washtī]] pierde su lugar, y otra lo recibe (*Ester* 1:19). Entonces, asegura, todas las mujeres respetarán a sus maridos.
 
 ## Cartas en todas las lenguas
 
-El consejo le gusta al rey, que actúa «*según la palabra de Məmūkhān*» (*Ester* 1:21). Salen cartas hacia las ciento veintisiete provincias: que cada hombre mande en su casa (*Ester* 1:22). Sin saberlo, Məmūkhān acaba de dejar libre el lugar donde se va a sentar ʾÈstéř.
+El consejo le gusta al rey, que actúa «*según la palabra de Məmūkhān*» (*Ester* 1:21). Salen cartas hacia las ciento veintisiete provincias: que cada hombre mande en su casa (*Ester* 1:22). Sin saberlo, Məmūkhān acaba de dejar libre el lugar donde se va a sentar [[ʾEster|ʾÈstéř]].
 
 ## Cómo lo sabemos
 

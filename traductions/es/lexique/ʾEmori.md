@@ -7,17 +7,17 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔmořī* / הָאֱמֹרִי) es ==un nombre venido de oriente==. En Babilonia, *Amurru* quería decir «el occidente», el país donde se pone el sol. Así llamaban a los pueblos de Siria. La palabra existía ya más de dos mil años antes de nuestra era.
 
-En el texto hebreo ha cambiado de empleo. «El ʾĔmořī» designa allí unas veces a un pueblo entre los de [[Kenaʿan|Kənaʿan]], otras veces a todos los habitantes del país a la vez. Se los encuentra en las montañas, y también al otro lado del Yařdén, donde reinan Sīḥon y ʿŌg.
+En el texto hebreo ha cambiado de empleo. «El ʾĔmořī» designa allí unas veces a un pueblo entre los de [[Kenaʿan|Kənaʿan]], otras veces a todos los habitantes del país a la vez. Se los encuentra en las montañas, y también al otro lado del [[Yarden|Yařdén]], donde reinan [[Siḥon|Sīḥōn]] y [[ʿOg|ʿŌg]].
 
 *Amós* 2:9 los recuerda como gigantes: altos como cedros, fuertes como robles.
 
 ## Primero, amigos
 
-[[ʾAvraham|ʾAvřāhām]] vive bajo los robles de [[Mamreʾ|Mamřéʾ]], un ʾĔmořī. Este y sus dos hermanos son «*dueños de una **bəřīth** con ʾAvřām*» (*Génesis* 14:13). Cuando capturan a [[Lot|Lōt]], salen con él. A la vuelta, él se ocupa de que tengan su parte (14:24).
+[[ʾAvraham|ʾAvřāhām]] vive bajo los robles de [[Mamreʾ|Mamřéʾ]], un ʾĔmořī. Este y sus dos hermanos son «*dueños de una **bəřīth** con [[ʾAvram|ʾAvřām]]*» (*Génesis* 14:13). Cuando capturan a [[Lot|Lōt]], salen con él. A la vuelta, él se ocupa de que tengan su parte (14:24).
 
 ==Los primeros ʾĔmořī que encontramos son, pues, aliados.==
 

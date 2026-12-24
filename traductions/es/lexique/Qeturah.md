@@ -10,13 +10,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Qətūřāh* / קְטוּרָה). No se sabe qué significa este nombre.
 
 ## Otra mujer para ʾAvřāhām
 
-Sāřāh ha muerto, y [[Yitsḥaq|Yitsḥāq]] se ha casado. El relato dice entonces: «*ʾAvřāhām tomó otra **ʾishshāh**, y su **shém** era Qətūřāh*» (*Génesis* 25:1). No se nos dice ni de dónde viene ni quién es su padre.
+[[Sarah|Sāřāh]] ha muerto, y [[Yitsḥaq|Yitsḥāq]] se ha casado. El relato dice entonces: «[[ʾAvraham|ʾAvřāhām]] *tomó otra **ʾishshāh**, y su **shém** era Qətūřāh*» (*Génesis* 25:1). No se nos dice ni de dónde viene ni quién es su padre.
 
 Ella da seis hijos a [[ʾAvraham|ʾAvřāhām]]. Uno de ellos es [[Midyan|Midyān]], cuyo nombre será también el de un pueblo.
 
@@ -24,7 +24,7 @@ Ella da seis hijos a [[ʾAvraham|ʾAvřāhām]]. Uno de ellos es [[Midyan|Midyā
 
 ## Regalos y una partida
 
-Antes de morir, ʾAvřāhām da todo lo que tiene a Yitsḥāq. A los «*hijos de las concubinas*» les hace regalos. Luego los envía lejos de Yitsḥāq, hacia el país del oriente (*Génesis* 25:6).
+Antes de morir, [[ʾAvraham|ʾAvřāhām]] da todo lo que tiene a [[Yitsḥaq|Yitsḥāq]]. A los «*hijos de las concubinas*» les hace regalos. Luego los envía lejos de [[Yitsḥaq|Yitsḥāq]], hacia el país del oriente (*Génesis* 25:6).
 
 El versículo no cita ningún nombre. Los hijos de Qətūřāh están probablemente entre ellos, puesto que acabamos de leer su lista. La Biblia no dice qué fue de su madre.
 

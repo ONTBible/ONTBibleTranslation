@@ -7,7 +7,7 @@
 - *de*: una *e* brevísima, casi comida.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Dədān* / דְּדָן) es ==un oasis de Arabia==. Está cerca de al-ʿUla, al nordoccidente de la Arabia Saudí de hoy. Allí se ha encontrado la ciudad antigua, con sus inscripciones y sus tumbas talladas en la roca.
 
@@ -17,17 +17,17 @@ La ruta del incienso pasaba por allí. Las caravanas subían del país de [[Shev
 
 El texto da al nombre dos familias. Es hijo de [[Raʿamah|Řaʿmāh]] (*Génesis* 10:7), y también nieto de [[ʾAvraham|ʾAvřāhām]] (25:3). Las dos veces, su hermano es [[Shevaʾ|Shəvāʾ]]. ==El país del incienso y su gran parada son nombrados, pues, juntos, cada vez.==
 
-*Ezequiel* 27:20 lo muestra en Tsoř, donde vende telas de silla para montar a caballo. En el versículo 15 se lee también que los hijos de Dədān traen marfil y ébano. Pero la traducción griega leyó allí otro nombre, el de la gente de Rodas.
+*Ezequiel* 27:20 lo muestra en [[Tsor|Tsoř]], donde vende telas de silla para montar a caballo. En el versículo 15 se lee también que los hijos de Dədān traen marfil y ébano. Pero la traducción griega leyó allí otro nombre, el de la gente de Rodas.
 
 ## Los fugitivos
 
 Luego llega la guerra. *Isaías* 21:13 ve a las caravanas de Dədān pasar la noche entre los matorrales, lejos del camino. En el versículo siguiente, les llevan agua y pan.
 
-*Jeremías* 49:8 les grita que se vayan: «*huyan, den la espalda, bajen a lo profundo para habitar, gente de Dədān*». La desgracia es para ʾĔdōm, su vecino. ==Quien vive del camino sabe también cuándo hay que dejarlo.==
+*Jeremías* 49:8 les grita que se vayan: «*huyan, den la espalda, bajen a lo profundo para habitar, gente de Dədān*». La desgracia es para [[ʾEdom|ʾĔdōm]], su vecino. ==Quien vive del camino sabe también cuándo hay que dejarlo.==
 
 ## Ver también
 
-Su casa: [[Raʿamah|Řaʿmāh]], su padre, [[Koush|Kūsh]], su abuelo; su hermano, [[Shevaʾ|Shəvāʾ]].
+En *Génesis* 10:7, [[Raʿamah|Řaʿmāh]], su padre; [[Koush|Kūsh]], su abuelo; [[Shevaʾ|Shəvāʾ]], su hermano.
 
 Un nombre que se confunde con el suyo: [[Dodanim|Dodānīm]].
 

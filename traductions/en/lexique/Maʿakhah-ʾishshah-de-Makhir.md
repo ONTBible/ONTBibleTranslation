@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). We do not know what this name means. Men and women bear it in the Bible.
 
 ## Whose sister?
 
-[[Makhir-fils-de-Menashsheh|Mākhīř]] takes an **ʾishshāh**, a wife, connected with Ḥuppīm and Shuppīm. “*The **shém** of his sister was Maʿăkhāh*”, says the text (*1 Chronicles* 7:15). Whose sister? Mākhīř's, or that of the two others? The sentence does not let us know.
+[[Makhir-fils-de-Menashsheh|Mākhīř]] takes an **ʾishshāh**, a wife, connected with [[Ḥuppim-fils-de-ʿIr|Ḥuppīm]] and [[Shuppim-fils-de-ʿIr|Shuppīm]]. “*The **shém** of his sister was Maʿăkhāh*”, says the text (*1 Chronicles* 7:15). Whose sister? [[Makhir-fils-de-Menashsheh|Mākhīř]]'s, or that of the two others? The sentence does not let us know.
 
-The next verse is clearer: Maʿăkhāh is “*the **ʾishshāh** of Mākhīř*”. She gives birth to a son, and it is she who chooses his name: [[Peresh|Pèřèsh]] (*1 Chronicles* 7:16).
+The next verse is clearer: Maʿăkhāh is “*the **ʾishshāh** of [[Makhir-fils-de-Menashsheh|Mākhīř]]*”. She gives birth to a son, and it is she who chooses his name: [[Peresh|Pèřèsh]] (*1 Chronicles* 7:16).
 
 ## See also
 

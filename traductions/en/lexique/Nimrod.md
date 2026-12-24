@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 Where this **shém** comes from, ==no one knows==. The Hebrew ear hears in it *māřad* (*māřad* / מָרַד), ==to rebel==, and the Talmud explains it this way: he made the whole world rebel. Scholars look rather for a name from Babylonia, that of a god or a king. No proposal has won general agreement.
 
@@ -30,9 +30,9 @@ Between the two, the text quotes a saying: “*like* Nimřod, **gibbōř** *of t
 
 ## The cities
 
-He reigns first in [[Shinʿāř]], over [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] and [[Kalneh|Kalnéh]]. After that, the sentence has two readings. “*From that land went out* ʾAshshūř”: is it ʾAshshūř who goes out from it, or is it Nimřod who goes out to ʾAshshūř? Most readers understand the second. It is then he who builds [[Ninweh|Nīnəwéh]] and [[Kelaḥ|Kèlaḥ]].
+He reigns first in [[Shinʿāř]], over [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] and [[Kalneh|Kalnéh]]. After that, the sentence has two readings. “*From that land went out* [[ʾAssur|ʾAshshūř]]”: is it [[ʾAssur|ʾAshshūř]] who goes out from it, or is it Nimřod who goes out to [[ʾAssur|ʾAshshūř]]? Most readers understand the second. It is then he who builds [[Ninweh|Nīnəwéh]] and [[Kelaḥ|Kèlaḥ]].
 
-==Bāvèl and ʾAshshūř are the two powers that will one day break Yisřāʾél and Yəhūdāh.== The table of peoples names them here, at their founding, without a word against them. A **nāvīʾ** will remember it: *Mīkhāh* calls ʾAshshūř “*the land of* Nimřod” (Micah 5:5 (5:6)).
+==[[Bavel|Bāvèl]] and [[ʾAssur|ʾAshshūř]] are the two powers that will one day break [[Yisraʾel|Yisřāʾél]] and [[Yehudah|Yəhūdāh]].== The table of peoples names them here, at their founding, without a word against them. A **nāvīʾ** will remember it: *Mīkhāh* calls [[ʾAssur|ʾAshshūř]] “*the land of* Nimřod” (Micah 5:5 (5:6)).
 
 ## See also
 
@@ -44,7 +44,7 @@ What his **shém** touches: the **gibbořīm** and the **nəfīlīm** from befor
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it four times: Genesis 10:8 and 10:9, 1 Chronicles 1:10, Micah 5:5 (5:6). *Mamlākhāh* was counted in it in the same way.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it four times: Genesis 10:8 and 10:9, 1 Chronicles 1:10, Micah 5:5 (5:6). *Mamlākhāh* is counted in the same codex.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נִמְרֹד: etymology “entirely unknown”, with the list of Babylonian comparisons.
 - [W. H. Bennett, *Nimrod*, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod), 1911, volume 19, page 703. For the readings of “before **YHWH**” and of “ʾAshshūř went out”. He notes that the name has not been found in any ancient writing outside the Bible.
 - [Babylonian Talmud, *Eruvin* 53a](https://www.sefaria.org/Eruvin.53a), for the explanation by rebellion.

@@ -9,7 +9,7 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה). El nombre significa «Yāh es mi hermano». Yāh es una forma corta de **YHWH**.
 
@@ -17,15 +17,15 @@
 
 La guerra está ahí, y [[Shaʾul-fils-de-Qish|Shāʾūl]] espera bajo un árbol con seiscientos hombres. ʾĂḥiyyāh está cerca de él. Lleva el *ʾéfōd*, la prenda con la que se consulta a **YHWH** (*1 Samuel* 14:3).
 
-Viene de una familia herida. Su bisabuelo es [[ʿEli-kohen-à-Shiloh|ʿÉlī]], el viejo **kohén** de Shiloh. Su abuelo [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] murió el día en que se perdió el arca de **YHWH**.
+Viene de una familia herida. Su bisabuelo es [[ʿEli-kohen-à-Shiloh|ʿÉlī]], el viejo **kohén** de [[Shiloh]]. Su abuelo [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] murió el día en que se perdió el arca de **YHWH**.
 
 ## Una pregunta interrumpida
 
-Un gran ruido sube del campamento enemigo. Shāʾūl quiere saber qué hacer y llama: «*Acerca el arca de Dios*» (*1 Samuel* 14:18). Pero el ruido crece. Shāʾūl no espera la respuesta: «*Retira tu mano*» (*1 Samuel* 14:19), y corre a combatir.
+Un gran ruido sube del campamento enemigo. [[Shaʾul-fils-de-Qish|Shāʾūl]] quiere saber qué hacer y llama: «*Acerca el arca de Dios*» (*1 Samuel* 14:18). Pero el ruido crece. [[Shaʾul-fils-de-Qish|Shāʾūl]] no espera la respuesta: «*Retira tu mano*» (*1 Samuel* 14:19), y corre a combatir.
 
 ## ¿Y ʾĂḥīmèlèkh?
 
-Más adelante, el **kohén** se llama [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], y también es hijo de ʾĂḥitūv (*1 Samuel* 22:9). ¿Es el mismo hombre, o su hermano? El texto no lo dice.
+Más adelante, el **kohén** se llama [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], y también es hijo de [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥitūv]] (*1 Samuel* 22:9). ¿Es el mismo hombre, o su hermano? El texto no lo dice.
 
 ## Ver también
 

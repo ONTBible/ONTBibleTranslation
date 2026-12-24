@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾĂmařyāhū* / אֲמַרְיָהוּ) significa «Yāhū ha prometido», de *ʾāmař*, decir. Yāhū es una forma corta de **YHWH**.
 
 ## Para los asuntos de YHWH
 
-Yəhōshāfāt organiza la justicia. Pone jueces en cada ciudad fortificada, y luego un tribunal en Yəřūshālayim, para los casos difíciles: un homicidio, un desacuerdo sobre una regla.
+[[Yehoshafat|Yəhōshāfāt]] organiza la justicia. Pone jueces en cada ciudad fortificada, y luego un tribunal en [[Yerushalayim|Yəřūshālayim]], para los casos difíciles: un homicidio, un desacuerdo sobre una regla.
 
-Hay dos responsables a su cabeza. ʾĂmařyāhū, el **kohén** principal, se ocupa de «*todo **dāvāř** de **YHWH***», todo asunto que le concierne. [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]] se ocupa de los del **mèlèkh** (*2 Crónicas* 19:11). Yəhōshāfāt termina con unas palabras de ánimo: «*Sean fuertes y actúen.*»
+Hay dos responsables a su cabeza. ʾĂmařyāhū, el **kohén** principal, se ocupa de «*todo **dāvāř** de **YHWH***», todo asunto que le concierne. [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]] se ocupa de los del **mèlèkh** (*2 Crónicas* 19:11). [[Yehoshafat|Yəhōshāfāt]] termina con unas palabras de ánimo: «*Sean fuertes y actúen.*»
 
 ## El mismo nombre
 

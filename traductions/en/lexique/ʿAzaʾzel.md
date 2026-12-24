@@ -7,9 +7,9 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
-Once a year, two goats are brought before **YHWH**. Lots are cast: one lot for **YHWH**, “*one lot for ʿĂzāʾzél*” (Leviticus 16:8). The first is offered. The second stays alive. ʾAhăřon lays his hands on its head, says over it everything that weighs on the people, and a man leads it away into the desert. “*The goat will carry on itself all their twistings, to a land cut off*” (Leviticus 16:22).
+Once a year, two goats are brought before **YHWH**. Lots are cast: one lot for **YHWH**, “*one lot for ʿĂzāʾzél*” (Leviticus 16:8). The first is offered. The second stays alive. [[ʾAharon|ʾAhăřon]] lays his hands on its head, says over it everything that weighs on the people, and a man leads it away into the desert. “*The goat will carry on itself all their twistings, to a land cut off*” (Leviticus 16:22).
 
 Who is ʿĂzāʾzél? ==The text does not say.== The word is nowhere else in the Hebrew Bible, and it is read in three ways:
 

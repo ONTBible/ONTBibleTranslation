@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAttay* / עַתַּי): no se sabe qué significa este nombre.
 
 ## Hermano del próximo rey
 
-ʿAttay tiene la misma madre que [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], el futuro **mèlèkh** de Yəhūdāh. Es [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], la esposa a la que Řəḥavʿām ama más. Tiene cuatro hijos: ʾĂviyyāh, ʿAttay, Zīzāʾ y Shəlomīth (*2 Crónicas* 11:20). El rey elige al primero para reinar. A ʿAttay, el segundo, no se lo vuelve a nombrar. Un combatiente de la tribu de Gād, que vino a unirse a Dāwid, había llevado este nombre antes que él (*1 Crónicas* 12:12 (12:11)).
+ʿAttay tiene la misma madre que [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], el futuro **mèlèkh** de [[Yehudah|Yəhūdāh]]. Es [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], la esposa a la que [[Reḥavʿam|Řəḥavʿām]] ama más. Tiene cuatro hijos: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] y [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2 Crónicas* 11:20). El rey elige al primero para reinar. A ʿAttay, el segundo, no se lo vuelve a nombrar. Un combatiente de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], que vino a unirse a [[Dawid|Dāwid]], había llevado este nombre antes que él (*1 Crónicas* 12:12 (12:11)).
 
 ## Ver también
 

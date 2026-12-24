@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 
-## The shém
+## The **Shém**
 
 (*Ḥakhmōnī* / חַכְמוֹנִי) comes from the word “wise”.
 
 ## A man, or a family?
 
-[[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]], who lives with the sons of Dāwid, is called “*son of Ḥakhmōnī*” (*1 Chronicles* 27:32). A famous fighter, Yāshovʿām, is called the same way (*1 Chronicles* 11:11). So they perhaps have the same father. But this name can also be that of a family. “Son of Ḥakhmōnī” would then mean: a man of this family. The text leaves both possible.
+[[Yeḥiʾel-fils-de-Ḥakhmoni|Yəḥīʾél]], who lives with the sons of [[Dawid|Dāwid]], is called “*son of Ḥakhmōnī*” (*1 Chronicles* 27:32). A famous fighter, [[Yashovʿam-fils-de-Zavdiʾel|Yāshovʿām]], is called the same way (*1 Chronicles* 11:11). So they perhaps have the same father. But this name can also be that of a family. “Son of Ḥakhmōnī” would then mean: a man of this family. The text leaves both possible.
 
 ## See also
 

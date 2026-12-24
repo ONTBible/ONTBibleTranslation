@@ -8,15 +8,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). The name means “**ʾÉl** has created”, or “**ʾÉl** has acquired”: the same verb says both.
 
 ## In the villages of Nətofāh
 
-The list of the Ləwiyyim ends with him: “*Bèřèkhyāh, son of ʾĀsāʾ, son of ʾÈlqānāh, who lives in the villages of Nətofāthī*” (*1 Chronicles* 9:16). Who lives there? ʾÈlqānāh, named just before, or his grandson [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], whom the verse is about? The sentence allows both.
+The list of the [[Lewi|Ləwiyyim]] ends with him: “[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]*, son of [[ʾAsaʾ-fils-d-ʾElqanah|ʾĀsāʾ]], son of ʾÈlqānāh, who lives in the villages of [[Netofah|Nətofāthī]]*” (*1 Chronicles* 9:16). Who lives there? ʾÈlqānāh, named just before, or his grandson [[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]], whom the verse is about? The sentence allows both.
 
-Nətofāh is mentioned with Béth Lèḥèm in the count of the families that came back from Bāvèl (*Nehemiah* 7:26). Many Ləwiyyim were called ʾÈlqānāh. The best known is [[ʾElqanah-fils-de-Yeroḥam|the father of Shəmūʾél]].
+[[Netofah|Nətofāh]] is mentioned with [[Beit-Leḥem|Béth Lèḥèm]] in the count of the families that came back from [[Bavel|Bāvèl]] (*Nehemiah* 7:26). Many [[Lewi|Ləwiyyim]] were called ʾÈlqānāh. The best known is [[ʾElqanah-fils-de-Yeroḥam|the father of Shəmūʾél]].
 
 ## See also
 

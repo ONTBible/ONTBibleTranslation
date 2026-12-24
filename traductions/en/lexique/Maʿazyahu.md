@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Maʿazyāhū* / מַעַזְיָהוּ): we do not really know what this name means. The ending, Yāhū, is a short form of **YHWH**.
 
 ## The last lot
 
-Someone had to be the twenty-fourth. It is Maʿazyāhū (*1 Chronicles* 24:18). The drawing stops with him, and the list of the **kohănīm** is complete. After his group, it starts again with the first, that of [[Yehoyariv|Yəhōyāřīv]]. In the time of Nəḥèmyāh, some **kohănīm** put their seal on a written pledge. One of them is called [[Maʿazyah|Maʿazyāh]] (*Nehemiah* 10:9 (10:8)). He is perhaps of this family.
+Someone had to be the twenty-fourth. It is Maʿazyāhū (*1 Chronicles* 24:18). The drawing stops with him, and the list of the **kohănīm** is complete. After his group, it starts again with the first, that of [[Yehoyariv|Yəhōyāřīv]]. In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], some **kohănīm** put their seal on a written pledge. One of them is called [[Maʿazyah|Maʿazyāh]] (*Nehemiah* 10:9 (10:8)). He is perhaps of this family.
 
 ## How we know this
 

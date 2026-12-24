@@ -6,15 +6,15 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
-(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). El griego escribe aquí un nombre hebreo. No se sabe qué significa. Se parece al verbo *ʿālāh*, subir. El [[ʿEli-kohen-à-Shiloh|kohén]] que crio al pequeño Shəmūʾél se llamaba igual.
+(*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί). El griego escribe aquí un nombre hebreo. No se sabe qué significa. Se parece al verbo *ʿālāh*, subir. El [[ʿEli-kohen-à-Shiloh|kohén]] que crio al pequeño [[Shemuʾel|Shəmūʾél]] se llamaba igual.
 
 ## El abuelo, según Lucas
 
-Yéshūaʿ tiene unos treinta años. Era, «*según se pensaba, hijo de [[Yosef-epoux-de-Miryam|Yōséf]], hijo de ʿÉlī*» (*Lucas* 3:23). La lista de los antepasados comienza ahí, y ʿÉlī es el primer nombre después de Yōséf.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tiene unos treinta años. Era, «*según se pensaba, hijo de [[Yosef-epoux-de-Miryam|Yōséf]], hijo de ʿÉlī*» (*Lucas* 3:23). La lista de los antepasados comienza ahí, y ʿÉlī es el primer nombre después de [[Yosef-epoux-de-Miryam|Yōséf]].
 
-*Mateo* da otro padre a Yōséf: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Mateo* 1:16). Se han propuesto muchas explicaciones. Ninguno de los dos libros da una.
+*Mateo* da otro padre a [[Yosef-epoux-de-Miryam|Yōséf]]: [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]] (*Mateo* 1:16). Se han propuesto muchas explicaciones. Ninguno de los dos libros da una.
 
 ## Ver también
 

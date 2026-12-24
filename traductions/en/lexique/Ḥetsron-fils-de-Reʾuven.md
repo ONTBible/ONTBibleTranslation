@@ -9,21 +9,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Ḥètsřōn* / חֶצְרוֹן). The name comes from *ḥātséř*, a courtyard closed in by a fence. Two places in the land of Yəhūdāh, in the south, bear it too.
+(*Ḥètsřōn* / חֶצְרוֹן). The name comes from *ḥātséř*, a courtyard closed in by a fence. Two places in the land of [[Yehudah|Yəhūdāh]], in the south, bear it too.
 
 ## Two Ḥètsřōn on the same journey
 
-The family of Yaʿăqov goes down to Mitsřayim, and *Genesis* gives the list of the travelers. In it, Ḥètsřōn is the third son of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Genesis* 46:9).
+The family of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] goes down to [[Mitsrayim|Mitsřayim]], and *Genesis* gives the list of the travelers. In it, Ḥètsřōn is the third son of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Genesis* 46:9).
 
-Three verses further on, the list names a second [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], grandson of Yəhūdāh. Řəʾūvén and Yəhūdāh are brothers: so the two boys are relatives.
+Three verses further on, the list names a second [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], grandson of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] and [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] are brothers: so the two boys are relatives.
 
 ## Two clans with the same name
 
-When the people are counted beside the Yařdén, each of the two has given rise to a clan, and the two clans bear the same name (*Numbers* 26:6 and 26:21). Only the tribe lets us know which one is meant.
+When the people are counted beside the [[Yarden|Yařdén]], each of the two has given rise to a clan, and the two clans bear the same name (*Numbers* 26:6 and 26:21). Only the tribe lets us know which one is meant.
 
-From the other Ḥètsřōn descends the **mèlèkh** Dāwid. Of this one, the Bible names no child. *1 Chronicles* 5:3 only repeats his place among the four sons of the eldest.
+From the other [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] descends the **mèlèkh** [[Dawid|Dāwid]]. Of this one, the Bible names no child. *1 Chronicles* 5:3 only repeats his place among the four sons of the eldest.
 
 ## See also
 

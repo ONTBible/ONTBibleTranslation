@@ -9,7 +9,7 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shamshəřay* / שַׁמְשְׁרַי). We do not really know what this name means. It begins like *shèmèsh*, “the sun”.
 

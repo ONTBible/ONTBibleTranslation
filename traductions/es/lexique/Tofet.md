@@ -6,7 +6,7 @@
 
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Tofèth* / תֹּפֶת), que el español escribe Tófet. El sentido es ==discutido==, y la ONT no decide. Lo más frecuente es relacionarlo con una palabra aramea que dice ==el hogar==, el sitio donde se mantiene un fuego.
 

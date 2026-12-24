@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾŌnān* / אוֹנָן). The name means “vigorous”. It comes to him from his mother (*Genesis* 38:4).
 
@@ -19,13 +19,13 @@ It was a duty between brothers. The first child born of this union counted as th
 
 ## What he does
 
-ʾŌnān understands one thing: “*the descendants would not be his*” (*Genesis* 38:9). The story reports no refusal in front of his father. He goes to Tāmāř, but each time he lets the seed be lost on the ground.
+ʾŌnān understands one thing: “*the descendants would not be his*” (*Genesis* 38:9). The story reports no refusal in front of his father. He goes to [[Tamar-belle-fille-de-Yehudah|Tāmāř]], but each time he lets the seed be lost on the ground.
 
 ==He takes his brother's wife and deprives his brother of a child.== What he does is **řaʿ** in the eyes of **YHWH**, who makes him die too (*Genesis* 38:10).
 
 ## The second name
 
-He is recalled right after ʿÉř in the lists of the tribe. One of them pauses on their death: both died in Kənaʿan (*Numbers* 26:19). No clan of Yəhūdāh descends from them.
+He is recalled right after [[ʿEr-fils-de-Yehudah|ʿÉř]] in the lists of the tribe. One of them pauses on their death: both died in [[Kenaʿan|Kənaʿan]] (*Numbers* 26:19). No clan of [[Yehudah|Yəhūdāh]] descends from them.
 
 ## See also
 

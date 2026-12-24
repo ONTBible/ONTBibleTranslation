@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Loʾ ʿAmmī* / לֹא עַמִּי). The name means “not my people”.
 
 ## Two words that break the bond
 
-The third child of [[Hosheaʿ|Hōshéaʿ]] is born when his sister is weaned. **YHWH** has him given this name: “*For you are not my people, and I will not be yours*” (*Hosea* 1:9). He is no longer speaking of the baby: he says “you” to all Yisřāʾél.
+The third child of [[Hosheaʿ|Hōshéaʿ]] is born when his sister is weaned. **YHWH** has him given this name: “*For you are not my people, and I will not be yours*” (*Hosea* 1:9). He is no longer speaking of the baby: he says “you” to all [[Yisraʾel|Yisřāʾél]].
 
 The page turns at once. Where they were told “not my people”, they will be called “*sons of the living **ʾÉl***” (*Hosea* 2:1, or 1:10 in English Bibles). And **YHWH** will say to Loʾ ʿAmmī: “*You are my people*” (*Hosea* 2:25, or 2:23).
 

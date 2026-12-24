@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *puh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
-(*Taḥpənés* / תַּחְפְּנֵיס). This is a name from Mitsřayim. We do not know what it means.
+(*Taḥpənés* / תַּחְפְּנֵיס). This is a name from [[Mitsrayim|Mitsřayim]]. We do not know what it means.
 
 ## A nephew raised in the palace
 
-Taḥpənés is the **ʾishshāh** of [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]. The text calls her *ha-gəvīřāh*, the great lady. Her husband gives her sister in marriage to [[Hadad-adversaire-de-Shelomoh|Hădad]], a young refugee from ʾĔdōm (*1 Kings* 11:19).
+Taḥpənés is the **ʾishshāh** of [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]. The text calls her *ha-gəvīřāh*, the great lady. Her husband gives Taḥpənés's sister in marriage to [[Hadad-adversaire-de-Shelomoh|Hădad]], a young refugee from [[ʾEdom|ʾĔdōm]] (*1 Kings* 11:19).
 
-This sister has a son, [[Genuvat|Gənuvath]]. It is Taḥpənés who weans him, “*in the midst of the house of Pařʿoh*” (*1 Kings* 11:20). The child grows up there, with the sons of the **mèlèkh**. The story does not say why the aunt takes this on.
+This sister has a son, [[Genuvat|Gənuvath]]. It is Taḥpənés who weans him, “*in the midst of the house of [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]*” (*1 Kings* 11:20). The child grows up there, with the sons of the **mèlèkh**. The story does not say why the aunt takes this on.
 
 ## See also
 

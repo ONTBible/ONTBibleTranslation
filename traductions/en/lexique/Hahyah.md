@@ -6,9 +6,9 @@
 
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
-Four Aramaic letters can be read on pieces of leather: ההיה. They have no vowels. ==Hahyah or Ahyah, no one can decide==, and the ONT keeps both.
+Four Aramaic letters can be read on pieces of leather: ההיה. They have no vowels. ==Hahyah or [[Ahyah]], no one can decide==, and the ONT keeps both.
 
 What the name means is not certain either. Józef Milik, who published these fragments, heard in it the verb *to be*, as in the name of his brother [[ʾOhyah]]. George Nickelsburg saw in it a play on the name of **YHWH**. Loren Stuckenbruck thinks rather that the ending, *-yah*, is a short form of this Name, just as so many other names end with **ʾÉl**. He adds that the question remains open.
 
@@ -16,7 +16,7 @@ What the name means is not certain either. Józef Milik, who published these fra
 
 Hahyah is one of the **gibbarayaʾ**, those outsized beings born of the **ʿīřīn** and the daughters of men. He is said to be a son of [[Shemiḥazah]]. In the fragments, he is never far from his brother: they speak together of the punishment that is coming, and they both dream.
 
-==The dream of the garden is his.== The piece of leather has lost the name of the dreamer, but the one who speaks after him is “*his brother ʾOhyah*”. Plants, water, then tongues of fire. He wakes up, out of breath. The two brothers go to tell their dreams to the assembly.
+==The dream of the garden is his.== The piece of leather has lost the name of the dreamer, but the one who speaks after him is “*his brother [[ʾOhyah]]*”. Plants, water, then tongues of fire. He wakes up, out of breath. The two brothers go to tell their dreams to the assembly.
 
 And there, nothing. The **gibbarayaʾ** are the strongest on earth, and ==not one of them knows how to read a dream==. So they send [[Mahaway]] to [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], the scribe.
 

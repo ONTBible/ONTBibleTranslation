@@ -8,21 +8,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Géřāʾ* / גֵּרָא). We do not know what this name means.
 
 ## Behind his son's name
 
-Géřāʾ never appears himself. We know him through [[Shimʿi-fils-de-Geraʾ|Shimʿī]], the man who throws stones at [[Dawid|Dāwid]] as he flees. Four times, the story calls him “*Shimʿī, son of Géřāʾ*”: when he curses the king, when he comes back to ask his forgiveness, and again when Dāwid, very old, speaks of him to Shəlomoh (*1 Kings* 2:8).
+Géřāʾ never appears himself. We know him through [[Shimʿi-fils-de-Geraʾ|Shimʿī]], the man who throws stones at [[Dawid|Dāwid]] as he flees. Four times, the story calls him “[[Shimʿi-fils-de-Geraʾ|Shimʿī]]*, son of Géřāʾ*”: when he curses the king, when he comes back to ask his forgiveness, and again when [[Dawid|Dāwid]], very old, speaks of him to [[Shelomoh|Shəlomoh]] (*1 Kings* 2:8).
 
-The family is from Baḥūřīm, near Yəřūshālayim. It belongs to the clan of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first king (*2 Samuel* 16:5). That explains the son's anger: the kingship has passed from this house to Dāwid's.
+The family is from [[Baḥurim|Baḥūřīm]], near [[Yerushalayim|Yəřūshālayim]]. It belongs to the clan of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first king (*2 Samuel* 16:5). That explains the son's anger: the kingship has passed from this house to [[Dawid|Dāwid]]'s.
 
 ## A family name?
 
-Géřāʾ is a common name in the tribe of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. The ancestor of the tribe already has [[Geraʾ-fils-de-Binyamin|a son with this name]] (*Genesis* 46:21). Long before Dāwid, ʾÉhūd, who freed Yisřāʾél from Mōʾāv, is also “*son of Géřāʾ*” (*Judges* 3:15).
+Géřāʾ is a common name in the tribe of [[Binyamin|Binyāmin]]. The ancestor of the tribe already has [[Geraʾ-fils-de-Binyamin|a son with this name]] (*Genesis* 46:21). Long before [[Dawid|Dāwid]], [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], who freed [[Yisraʾel|Yisřāʾél]] from [[Moʾav|Mōʾāv]], is also “*son of Géřāʾ*” (*Judges* 3:15).
 
-In Hebrew, “son of” can mean “descendant of”. So Géřāʾ is perhaps Shimʿī's father, perhaps only the ancestor of his clan. The text does not say.
+In Hebrew, “son of” can mean “descendant of”. So Géřāʾ is perhaps [[Shimʿi-fils-de-Geraʾ|Shimʿī]]'s father, perhaps only the ancestor of his clan. The text does not say.
 
 ## See also
 

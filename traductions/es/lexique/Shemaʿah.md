@@ -9,7 +9,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmāʿāh* / שְׁמָעָה) se parece al verbo *shāmaʿ*, «oír». No se sabe exactamente qué significa el nombre.
 
@@ -17,7 +17,7 @@
 
 El hebreo escribe algo raro: «*los hijos de ha-Shəmāʿāh*», con el artículo, como si se dijera «el Shəmāʿāh» (*1 Crónicas* 12:3). En hebreo, un nombre de persona casi nunca lleva artículo. Quizá era un apodo.
 
-El hombre es de Givʿāh, la ciudad de Shāʾūl. Sus dos hijos se pasaron al lado de Dāwid. [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] manda a los arqueros de Binyāmin, y [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] está a su lado.
+El hombre es de [[Givʿah-de-Binyamin|Givʿāh]], la ciudad de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Sus dos hijos se pasaron al lado de [[Dawid|Dāwid]]. [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]] manda a los arqueros de [[Binyamin|Binyāmin]], y [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] está a su lado.
 
 ## Ver también
 

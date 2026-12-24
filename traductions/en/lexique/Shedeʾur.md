@@ -10,15 +10,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shədéʾūř* / שְׁדֵיאוּר). We do not know for certain what this name means. The ending resembles the word *ʾūř*, the flame.
 
 ## Five times behind his son
 
-Shədéʾūř is of the tribe of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. His son [[ʾElitsur|ʾĔlītsūř]] is its leader in the desert.
+Shədéʾūř is of the tribe of [[Reʾuven|Řəʾūvén]]. His son [[ʾElitsur|ʾĔlītsūř]] is its leader in the desert.
 
-At the census, **YHWH** dictates to Moshèh the names of those who will help him. He gives them with that of their father: “*For Řəʾūvén, ʾĔlītsūř, son of Shədéʾūř*” (*Numbers* 1:5). The wording comes back when the tents are set in place, on the day when ʾĔlītsūř brings his gifts, and again at the moment of departure (*Numbers* 2:10; 7:30; 7:35; 10:18).
+At the census, **YHWH** dictates to [[Mosheh|Moshèh]] the names of those who will help him. He gives them with that of their father: “*For [[Reʾuven|Řəʾūvén]], [[ʾElitsur|ʾĔlītsūř]], son of Shədéʾūř*” (*Numbers* 1:5). The wording comes back when the tents are set in place, on the day when [[ʾElitsur|ʾĔlītsūř]] brings his gifts, and again at the moment of departure (*Numbers* 2:10; 7:30; 7:35; 10:18).
 
 We know nothing more about Shədéʾūř. The text does not say whether he was still alive at that time.
 

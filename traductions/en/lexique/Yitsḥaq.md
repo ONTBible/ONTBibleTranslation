@@ -8,7 +8,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Yitsḥāq* / יִצְחָק), from the verb *tsāḥaq* (צָחַק), ==to laugh==. ==He laughs.==
 
@@ -22,13 +22,13 @@ His name is chosen before his birth (*Genesis* 17:19), and people laugh around h
 
 Doubt, amazement, joy: the text does not sort them. ==It puts all these laughs into a single name==, and every time the child is called, you hear them.
 
-Later, the word plays again. A king looks out of the window and sees [[Yitsḥāq]] *mətsaḥéq*, laughing and playing with Řivqāh. He understands at once that she is not his sister (26:8).
+Later, the word plays again. A king looks out of the window and sees [[Yitsḥāq]] *mətsaḥéq*, laughing and playing with [[Rivqah|Řivqāh]]. He understands at once that she is not his sister (26:8).
 
 ## A man of wells
 
 His life is quieter than his father's. He does not leave the country. He sows in [[Gerar|Gəřāř]] during a famine, and harvests a hundred times what he sowed (26:12). He reopens the wells his father had dug, which had been stopped up (26:18). ==He gives water back to what was left to him.==
 
-And when [[ʾAvřāhām]] dies, he buries him at Makhpélāh, with [[Yishmāʿéʾl]] (25:9). That day, the two brothers are together.
+And when [[ʾAvřāhām]] dies, he buries him at [[Makhpelah|Makhpélāh]], with [[Yishmāʿéʾl]] (25:9). That day, the two brothers are together.
 
 ## See also
 

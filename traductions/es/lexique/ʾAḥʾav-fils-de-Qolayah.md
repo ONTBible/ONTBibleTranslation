@@ -8,21 +8,21 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾAḥʾāv* / אַחְאָב) significa «hermano del padre».
 
 ## Un portador de palabras falsas
 
-ʾAḥʾāv vive en Bāvèl, entre la gente de Yəhūdāh llevada al exilio. Les habla en nombre de **YHWH**, con otro hombre, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
+ʾAḥʾāv vive en [[Bavel|Bāvèl]], entre la gente de [[Yehudah|Yəhūdāh]] llevada al exilio. Les habla en nombre de **YHWH**, con otro hombre, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
 
-Desde Yəřūshālayim, [[Yirmeyahu|Yiřməyāhū]] escribe que esas palabras son falsas, y que **YHWH** no las ha enviado. Añade que los dos hombres se han acostado con las mujeres de sus vecinos (*Jeremías* 29:23).
+Desde [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] escribe que esas palabras son falsas, y que **YHWH** no las ha enviado. Añade que los dos hombres se han acostado con las mujeres de sus vecinos (*Jeremías* 29:23).
 
 ## Una maldición con su nombre
 
-**YHWH** los entregará al **mèlèkh** de Bāvèl, que los hará morir ante los ojos de los exiliados. Su nombre servirá después para maldecir a alguien: «*Que **YHWH** te trate como a Tsidqiyyāhū y como a ʾAḥʾāv, a quienes el **mèlèkh** de Bāvèl asó al fuego*» (*Jeremías* 29:22).
+**YHWH** los entregará al **mèlèkh** de [[Bavel|Bāvèl]], que los hará morir ante los ojos de los exiliados. Su nombre servirá después para maldecir a alguien: «*Que **YHWH** te trate como a [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]] y como a ʾAḥʾāv, a quienes el **mèlèkh** de [[Bavel|Bāvèl]] asó al fuego*» (*Jeremías* 29:22).
 
-El hebreo juega con los sonidos: *Qōlāyāh*, el padre, *qəlālāh*, «maldición», y *qālām*, «los asó». Un **mèlèkh** de Yisřāʾél, mucho más antiguo, se llamaba también ʾAḥʾāv.
+El hebreo juega con los sonidos: [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], el padre, *qəlālāh*, «maldición», y *qālām*, «los asó». Un **mèlèkh** de [[Yisraʾel|Yisřāʾél]], mucho más antiguo, se llamaba también [[ʾAḥʾav|ʾAḥʾāv]].
 
 ## Ver también
 

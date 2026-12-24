@@ -7,15 +7,15 @@
 - *ʾ*: written, but not heard here.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Dāniyyéʾl* / דָּנִיֵּאל) means “**ʾÉl** is my judge”. **ʾÉl** is a name of God. The [[Daniyyeʾl|Dāniyyéʾl]] of the lions' pit bears the same name.
 
 ## A kohén on the road home
 
-ʿÈzřāʾ leaves Bāvèl for Yəřūshālayim and writes down the heads of families who are leaving with him. Dāniyyéʾl is the second. He descends from [[ʾItamar|ʾĪthāmāř]], a son of ʾAhăřon: so it is a family of **kohănīm**, those who serve at the sanctuary (*Ezra* 8:2).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]] for [[Yerushalayim|Yəřūshālayim]] and writes down the heads of families who are leaving with him. Dāniyyéʾl is the second. He descends from [[ʾItamar|ʾĪthāmāř]], a son of [[ʾAharon|ʾAhăřon]]: so it is a family of **kohănīm**, those who serve at the sanctuary (*Ezra* 8:2).
 
-Later, the people pledge in writing to follow the *tōřāh*, the instructions of Moshèh. A Dāniyyéʾl sets his seal on it among the **kohănīm** (*Nehemiah* 10:7 (10:6)). He is perhaps the same man. The text does not say.
+Later, the people pledge in writing to follow the *tōřāh*, the instructions of [[Mosheh|Moshèh]]. A Dāniyyéʾl sets his seal on it among the **kohănīm** (*Nehemiah* 10:7 (10:6)). He is perhaps the same man. The text does not say.
 
 ## The same name
 

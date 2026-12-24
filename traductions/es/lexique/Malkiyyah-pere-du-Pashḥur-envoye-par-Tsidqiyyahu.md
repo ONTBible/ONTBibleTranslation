@@ -7,19 +7,19 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». *Yāh* es una forma corta de **YHWH**.
 
 ## El padre de Pashḥūř
 
-A Malkiyyāh se lo nombra detrás de su hijo [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], uno de los hombres de confianza del **mèlèkh** Tsidqiyyāhū. Este hijo va a consultar al **nāvīʾ** Yiřməyāhū mientras Bāvèl ataca la ciudad (*Jeremías* 21:1). Más tarde, forma parte de los que piden su muerte (*Jeremías* 38:1).
+A Malkiyyāh se lo nombra detrás de su hijo [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]], uno de los hombres de confianza del **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. Este hijo va a consultar al **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] mientras [[Bavel|Bāvèl]] ataca la ciudad (*Jeremías* 21:1). Más tarde, forma parte de los que piden su muerte (*Jeremías* 38:1).
 
 ## La cisterna de Malkiyyāhū
 
-Echan entonces a Yiřməyāhū «*en la cisterna de Malkiyyāhū, hijo del **mèlèkh***» (*Jeremías* 38:6). Se encuentra en el patio de la guardia. Ya no hay agua en el fondo, solo barro, y Yiřməyāhū se hunde en él.
+Echan entonces a [[Yirmeyahu|Yiřməyāhū]] «*en la cisterna de [[Malkiyyahu-fils-du-melekh|Malkiyyāhū]], hijo del **mèlèkh***» (*Jeremías* 38:6). Se encuentra en el patio de la guardia. Ya no hay agua en el fondo, solo barro, y [[Yirmeyahu|Yiřməyāhū]] se hunde en él.
 
-¿Es este Malkiyyāhū el padre de Pashḥūř? El nombre es el mismo, salvo una pequeña diferencia de escritura, y los dos aparecen a cinco versículos de distancia. El texto no dice que sea el mismo hombre. «Hijo del **mèlèkh**» puede significar que era de la familia real, o que servía en el palacio.
+¿Es este [[Malkiyyahu-fils-du-melekh|Malkiyyāhū]] el padre de [[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]? El nombre es el mismo, salvo una pequeña diferencia de escritura, y los dos aparecen a cinco versículos de distancia. El texto no dice que sea el mismo hombre. «Hijo del **mèlèkh**» puede significar que era de la familia real, o que servía en el palacio.
 
 ## Ver también
 

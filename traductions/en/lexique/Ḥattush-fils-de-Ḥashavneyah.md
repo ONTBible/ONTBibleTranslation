@@ -9,13 +9,13 @@
 - *sh*: as in “ship”.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). We do not know what this name means.
 
 ## A section without an address
 
-The book of Nehemiah follows the wall of Yəřūshālayim section by section, and says who repairs each one. His neighbor [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] works opposite his own house. For Ḥattūsh, the verse gives only the name of his father, [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] (*Nehemiah* 3:10). So we do not know where he lived. A [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] is found later among the **kohănīm** who sign a pledge (*Nehemiah* 10:5 (10:4)). Nothing says that it is he.
+The book of Nehemiah follows the wall of [[Yerushalayim|Yəřūshālayim]] section by section, and says who repairs each one. His neighbor [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]] works opposite his own house. For Ḥattūsh, the verse gives only the name of his father, [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] (*Nehemiah* 3:10). So we do not know where he lived. A [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] is found later among the **kohănīm** who sign a pledge (*Nehemiah* 10:5 (10:4)). Nothing says that it is he.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉzèř* / עֵזֶר). El nombre es una palabra corriente: «ayuda».
 
 ## El fundador de un pueblo
 
-«*Y ʿÉzèř, padre de Ḥūshāh*»: el versículo no dice más (*1 Crónicas* 4:4). [[Ḥushah|Ḥūshāh]] es un lugar de Yəhūdāh. «Padre» quiere decir aquí, pues, probablemente, el que fundó el pueblo, o el antepasado de los que viven en él.
+«*Y ʿÉzèř, padre de [[Ḥushah|Ḥūshāh]]*»: el versículo no dice más (*1 Crónicas* 4:4). [[Ḥushah|Ḥūshāh]] es un lugar de [[Yehudah|Yəhūdāh]]. «Padre» quiere decir aquí, pues, probablemente, el que fundó el pueblo, o el antepasado de los que viven en él.
 
-ʿÉzèř está colocado entre los hijos de [[Ḥur-de-Yehudah|Ḥūř]], que se relacionan todos con la región de Béth Lèḥèm. Su hermano [[Penuʾel-pere-de-Gedor|Pənūʾél]] se presenta de la misma manera, como padre de Gədoř.
+ʿÉzèř está colocado entre los hijos de [[Ḥur-de-Yehudah|Ḥūř]], que se relacionan todos con la región de [[Beit-Leḥem|Béth Lèḥèm]]. Su hermano [[Penuʾel-pere-de-Gedor|Pənūʾél]] se presenta de la misma manera, como padre de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## Ver también
 

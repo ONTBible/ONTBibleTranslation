@@ -6,7 +6,7 @@
 
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Kéfāʾ* / כֵּיפָא) is an Aramaic word, from the language people spoke in [[Gālīl]]: ==the rock, the stone==. Greek received it in two ways. It transcribed it — Κηφᾶς, *Kēfas* —, and it translated it — Πέτρος, *Petros*, the stone. *John* 1:42 does both at once: “*you will be called Kéfāʾ — which is translated* Petros”. English kept the Greek translation, “Peter”, and lost the name.
 
@@ -16,11 +16,11 @@ Hebrew has a related word, *kéf* (כֵּף), which appears only in the plural, 
 
 ## A shém given to a man who already had one
 
-His name was Shimʿōn. The texts give him a father, and do not agree on his name: “*son of Yōḥānān*” in *John* (*John* 1:42; 21:15), *Bař-Yōnāh*, “son of Yōnāh”, in *Matthew* (*Matthew* 16:17). One of the Greek editions has *Yōnāh* in *John* too. The ONT does not decide.
+His name was Shimʿōn. The texts give him a father, and do not agree on his name: “*son of [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*” in *John* (*John* 1:42; 21:15), *Bař-Yōnāh*, “son of [[Yonah|Yōnāh]]”, in *Matthew* (*Matthew* 16:17). One of the Greek editions has *Yōnāh* in *John* too. The ONT does not decide.
 
-Three *Bəsōřōth* tell of the new name, and do not place it at the same moment. In *John*, it is given ==at the first meeting==: his brother Andreas brings him, Yéshūaʿ looks at him, and speaks (*John* 1:42). In *Mark*, when the Twelve are appointed (*Mark* 3:16). In *Matthew*, later, in the region of *Kaisareia* of *Filippos*, with the play on the stone (*Matthew* 16:18).
+Three *Bəsōřōth* tell of the new name, and do not place it at the same moment. In *John*, it is given ==at the first meeting==: his brother [[Andreas]] brings him, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] looks at him, and speaks (*John* 1:42). In *Mark*, when the Twelve are appointed (*Mark* 3:16). In *Matthew*, later, in the region of [[Kaisareia-de-Filippos|Kaisareia]] of [[Filippos-tetrarque-de-l-Itouraia|Filippos]], with the play on the stone (*Matthew* 16:18).
 
-The corpus knows **shémōth** that change: [[ʾAvřām]] becomes [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] becomes [[Yisřāʾél]]. Here, nothing is erased. In the last chapter of *John*, at the edge of the lake, Yéshūaʿ still calls him three times “*Shimʿōn, son of Yōḥānān*” (*John* 21:15-17). ==The new name is added to the old one, it does not replace it.==
+The corpus knows **shémōth** that change: [[ʾAvřām]] becomes [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] becomes [[Yisřāʾél]]. Here, nothing is erased. In the last chapter of *John*, at the edge of the lake, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] still calls him three times “*Shimʿōn, son of [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*” (*John* 21:15-17). ==The new name is added to the old one, it does not replace it.==
 
 ## The fisherman
 
@@ -28,15 +28,15 @@ We meet him in the water. He and his brother are casting the net in the sea of [
 
 On the night of the arrest, he goes into the courtyard of the **kohén gādōl** and warms himself at the fire with the servants. A servant woman recognizes him. He denies it, three times. A rooster crows, and he weeps (*Mark* 14:66-72).
 
-*John* gives him the scene back as in a mirror. At the edge of the lake, after a meal of fish, Yéshūaʿ asks him the same question three times, and three times entrusts the flock to him: “*graze my lambs*”, “*be the shepherd of my sheep*” (*John* 21:15-17). ==The fisherman becomes a **řoʿèh**== — the Hebrew word for one who grazes a flock.
+*John* gives him the scene back as in a mirror. At the edge of the lake, after a meal of fish, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks him the same question three times, and three times entrusts the flock to him: “*graze my lambs*”, “*be the shepherd of my sheep*” (*John* 21:15-17). ==The fisherman becomes a **řoʿèh**== — the Hebrew word for one who grazes a flock.
 
 ## The one people go to see
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] almost always calls him by his Aramaic name, even when he writes in Greek to the people of *Korinthos* or *Galatia*: *Kēfas* eight times, *Petros* twice. Three years after Dammèsèq, he goes up to [[Yerushalayim|Yəřūshālayim]] to get to know him, and stays with him for fifteen days (*Galatians* 1:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] almost always calls him by his Aramaic name, even when he writes in Greek to the people of [[Korinthos|Korinthos]] or [[Galatia|Galatia]]: *Kēfas* eight times, *Petros* twice. Three years after [[Dammeseq|Dammèsèq]], he goes up to [[Yerushalayim|Yəřūshālayim]] to get to know him, and stays with him for fifteen days (*Galatians* 1:18).
 
-He counts him among the three who are held to be ==pillars==, with [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galatians* 2:9). And he tells, without softening it, of the day he opposed him to his face, at *Antiokheia*: Kéfāʾ was eating with the **gōyim**, and withdrew from their table when some people came from Yaʿăqov (*Galatians* 2:11-12). ==The corpus tells of his retreats too.==
+He counts him among the three who are held to be ==pillars==, with [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Galatians* 2:9). And he tells, without softening it, of the day he opposed him to his face, at [[Antiokheia-de-Syrie|Antiokheia]]: Kéfāʾ was eating with the **gōyim**, and withdrew from their table when some people came from [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Galatians* 2:11-12). ==The corpus tells of his retreats too.==
 
-In the assembly at [[Yerushalayim|Yəřūshālayim]], Yaʿăqov calls him Συμεών (*Acts of the Apostles* 15:14) — the form closest to Hebrew, the one the Septuagint gives to the son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and not Σίμων, the Greek name he is usually given. At [[Yāfō]], on a roof, he sees a cloth coming down, and it is from there that he is sent to the house of a Roman officer (*Acts of the Apostles* 10).
+In the assembly at [[Yerushalayim|Yəřūshālayim]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] calls him Συμεών (*Acts of the Apostles* 15:14) — the form closest to Hebrew, the one the Septuagint gives to the son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and not Σίμων, the Greek name he is usually given. At [[Yāfō]], on a roof, he sees a cloth coming down, and it is from there that he is sent to the house of a Roman officer (*Acts of the Apostles* 10).
 
 Two *ʾIggəřōth* bear his name. The ONT places the first before the destruction of the Temple, and the second after it. His name would then mark in it ==where the teaching comes from==, rather than the hand that wrote it. The second opens with Συμεὼν Πέτρος (*2 Peter* 1:1; one of the Greek editions reads Σίμων): the two names, side by side.
 

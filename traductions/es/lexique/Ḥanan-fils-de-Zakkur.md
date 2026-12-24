@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן) significa «benévolo». Viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## Un hombre del que uno se fía
 
-Los Ləwiyyim ya no recibían su parte. Para comer, habían dejado el santuario y vuelto al trabajo de los campos (*Nehemías* 13:10). Nəḥèmyāh los hace volver, y el pueblo trae de nuevo el grano, el vino nuevo y el aceite.
+Los [[Lewi|Ləwiyyim]] ya no recibían su parte. Para comer, habían dejado el santuario y vuelto al trabajo de los campos (*Nehemías* 13:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] los hace volver, y el pueblo trae de nuevo el grano, el vino nuevo y el aceite.
 
-Hacen falta entonces hombres seguros para repartir. Nəḥèmyāh elige a tres, un **kohén**, un escriba y un hombre de Léwī. Les da a Ḥānān para ayudarlos, «*pues eran tenidos por seguros*» (*Nehemías* 13:13).
+Hacen falta entonces hombres seguros para repartir. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] elige a tres, un **kohén**, un escriba y un hombre de [[Lewi|Léwī]]. Les da a Ḥānān para ayudarlos, «*pues eran tenidos por seguros*» (*Nehemías* 13:13).
 
 ## Ver también
 

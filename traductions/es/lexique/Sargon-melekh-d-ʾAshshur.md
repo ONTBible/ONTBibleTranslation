@@ -7,21 +7,21 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Sařgōn* / סַרְגוֹן). En su propia lengua, su nombre se decía *Sharru-kin*. El hebreo lo escribe tal como lo oye.
 
 ## Una sola línea
 
-Reina sobre ʾAshshūř, el imperio del norte. El libro de *Isaías* lo nombra una sola vez, para dar una fecha: «*el año en que el tařtān vino a ʾAshdōd, cuando Sařgōn, **mèlèkh** de ʾAshshūř, lo envió*» (*Isaías* 20:1). El *tařtān* es el comandante de su ejército. ʾAshdōd, una ciudad a orillas del mar, es atacada y tomada.
+Reina sobre [[ʾAssur|ʾAshshūř]], el imperio del septentrión. El libro de *Isaías* lo nombra una sola vez, para dar una fecha: «*el año en que el tařtān vino a [[ʾAshdod|ʾAshdōd]], cuando Sařgōn, **mèlèkh** de [[ʾAssur|ʾAshshūř]], lo envió*» (*Isaías* 20:1). El *tařtān* es el comandante de su ejército. [[ʾAshdod|ʾAshdōd]], una ciudad a orillas del mar, es atacada y tomada.
 
 Es entonces cuando [[Yeshaʿyahu|Yəshaʿyāhū]] camina desnudo y descalzo, durante tres años. Muestra así cómo otros pueblos serán llevados a su vez (*Isaías* 20:2-4).
 
 ## Lo que dicen sus propios textos
 
-Se han encontrado sus relatos grabados. Reina de 722 a 705 antes de nuestra era y se jacta de haber tomado Shoməřōn y haberse llevado a sus habitantes. [[Sanḥeriv|Sanḥéřīv]] es su hijo.
+Se han encontrado sus relatos grabados. Reina de 722 a 705 antes de nuestra era y se jacta de haber tomado [[Shomron|Shoməřōn]] y haberse llevado a sus habitantes. [[Sanḥeriv|Sanḥéřīv]] es su hijo.
 
-El libro de los *Reyes* también cuenta el fin de Shoməřōn, pero dice solo «*el **mèlèkh** de ʾAshshūř*», sin dar ningún nombre (*2 Reyes* 17:6).
+El libro de los *Reyes* también cuenta el fin de [[Shomron|Shoməřōn]], pero dice solo «*el **mèlèkh** de [[ʾAssur|ʾAshshūř]]*», sin dar ningún nombre (*2 Reyes* 17:6).
 
 ## Cómo lo sabemos
 

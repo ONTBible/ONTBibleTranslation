@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי) comes from *zākhař*, to remember.
 
 ## The only father named
 
-The book of *Chronicles* lists the five commanders of the army of Yəhōshāfāt, **mèlèkh** of Yəhūdāh. For four of them, it does not say whose sons they are. The third is the exception: he is [[ʿAmasyah|ʿĂmasyāh]], “*son of Zikhřī*” (*2 Chronicles* 17:16).
+The book of *Chronicles* lists the five commanders of the army of [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. For four of them, it does not say whose sons they are. The third is the exception: he is [[ʿAmasyah|ʿĂmasyāh]], “*son of Zikhřī*” (*2 Chronicles* 17:16).
 
 Zikhřī is known only from this line. About a generation later, another commander of troops also has a father called [[Zikhri-pere-d-ʾElishafat|Zikhřī]] (*2 Chronicles* 23:1). The text makes no link between the two.
 

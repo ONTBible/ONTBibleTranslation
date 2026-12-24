@@ -7,17 +7,17 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
-(*ʿĂmāsay* / עֲמָשַׂי). El sentido no es seguro. Quizá se reconoce en él el verbo *ʿāmas*, «llevar una carga».
+(*ʿĂmāsay* / עֲמָשַׂי). El sentido no es seguro. Se reconoce quizá en él el verbo *ʿāmas*, «llevar una carga», pero este se escribe con otra letra.
 
 ## La respuesta a la puerta del refugio
 
-Unos hombres de Binyāmin y de Yəhūdāh se acercan al refugio de Dāwid. Él sale a su encuentro. Ya lo han traicionado, y pregunta: «*¿Vienen a mí en **shālōm**?*» (*1 Crónicas* 12:18 (12:17)). El **shālōm** es cuando no falta nada entre dos personas.
+Unos hombres de [[Binyamin|Binyāmin]] y de [[Yehudah|Yəhūdāh]] se acercan al refugio de [[Dawid|Dāwid]]. Él sale a su encuentro. Ya lo han traicionado, y pregunta: «*¿Vienen a mí en **shālōm**?*» (*1 Crónicas* 12:18 (12:17)). El **shālōm** es cuando no falta nada entre dos personas.
 
-Entonces una **řūaḥ**, un soplo, «*revistió a ʿĂmāsay*», como quien se pone una prenda. Y él dice: «*¡Para ti, [[Dawid|Dāwid]]! Y contigo, hijo de Yishay: **shālōm**, **shālōm** a ti, y **shālōm** a quien te ayuda, porque tu Dios te ayuda*» (*1 Crónicas* 12:19 (12:18)). ==Dāwid los recibe, y hace de ellos jefes de su tropa.==
+Entonces una **řūaḥ**, un soplo, «*revistió a ʿĂmāsay*», como quien se pone una prenda. Y él dice: «*¡Para ti, [[Dawid|Dāwid]]! Y contigo, hijo de [[Yishai|Yishay]]: **shālōm**, **shālōm** a ti, y **shālōm** a quien te ayuda, porque tu Dios te ayuda*» (*1 Crónicas* 12:19 (12:18)). ==[[Dawid|Dāwid]] los recibe, y hace de ellos jefes de su tropa.==
 
-A ʿĂmāsay lo llaman «*jefe de los Treinta*», la tropa escogida de Dāwid. Algunos piensan que es [[ʿAmasaʾ|ʿĂmāsāʾ]], un pariente de Dāwid. El texto no lo dice.
+A ʿĂmāsay lo llaman «*jefe de los Treinta*», la tropa escogida de [[Dawid|Dāwid]]. Algunos piensan que es [[ʿAmasaʾ|ʿĂmāsāʾ]], un pariente de [[Dawid|Dāwid]]. El texto no lo dice.
 
 ## El mismo nombre
 

@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvī* / אֲבִי). The name means “my father”. *2 Chronicles* 29:1 gives it in full: *ʾĂviyyāh*, “Yāh is my father”. *Yāh* is a short form of **YHWH**.
 
 ## The mother of Ḥizqiyyāhū
 
-ʾĂvī is the daughter of [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]]. She marries [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** of Yəhūdāh. The book tells that he made one of his sons pass through the fire (*2 Kings* 16:3).
+ʾĂvī is the daughter of [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]]. She marries [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. The book tells that he made one of his sons pass through the fire (*2 Kings* 16:3).
 
 Another son, the one of ʾĂvī, becomes **mèlèkh** at twenty-five. He is [[Ḥizqiyyahu|Ḥizqiyyāhū]], who does away with the high places where sacrifices were offered, and reigns twenty-nine years (*2 Kings* 18:2-4). His mother is named only at the beginning of his reign.
 

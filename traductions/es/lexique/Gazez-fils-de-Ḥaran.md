@@ -4,19 +4,19 @@
 
 *ga-ZEZ* — el acento va en *ZEZ*.
 
-## El shém
+## El **Shém**
 
 (*Gāzéz* / גָּזֵז). El nombre viene del verbo *gāzaz*, esquilar la lana.
 
 ## El sobrino
 
-«*Y Ḥāřān engendró a Gāzéz*» (*1 Crónicas* 2:46). La frase viene justo después de la lista de los tres hijos de ʿÉfāh, donde figura ya un [[Gazez-fils-de-Kalev|Gāzéz]].
+«*Y [[Ḥaran-fils-de-Kalev|Ḥāřān]] engendró a Gāzéz*» (*1 Crónicas* 2:46). La frase viene justo después de la lista de los tres hijos de [[ʿEfah-concubine-de-Kalev|ʿÉfāh]], donde figura ya un [[Gazez-fils-de-Kalev|Gāzéz]].
 
-Por eso algunos lectores han pensado en una repetición: un solo Gāzéz, dado una vez como hermano de [[Ḥaran|Ḥāřān]] y otra vez como su hijo. Tal como está escrito, el versículo habla de dos hombres. Dar a un niño el nombre de un pariente no tenía nada de extraño.
+Por eso algunos lectores han pensado en una repetición: un solo Gāzéz, dado una vez como hermano de [[Ḥaran-fils-de-Kalev|Ḥāřān]] y otra vez como su hijo. Tal como está escrito, el versículo habla de dos hombres. Dar a un niño el nombre de un pariente no tenía nada de extraño.
 
 ## Ver también
 
-Su casa: [[Ḥaran|Ḥāřān]], su padre.
+Su casa: [[Ḥaran-fils-de-Kalev|Ḥāřān]], su padre.
 
 ## El mismo nombre
 

@@ -8,13 +8,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥammath* / חַמַּת). The name is that of the hot springs.
 
 ## A person or a city?
 
-Families of scribes live in a small city of Yəhūdāh. The text says of them: “*these are the Qīnīm who came from Ḥammath, father of the house of Řékhāv*” (*1 Chronicles* 2:55).
+Families of scribes live in a small city of [[Yehudah|Yəhūdāh]]. The text says of them: “*these are the [[Qeni|Qīnīm]] who came from Ḥammath, father of the house of [[Rekhav-pere-de-Yehonadav|Řékhāv]]*” (*1 Chronicles* 2:55).
 
 “Who came from” suggests a place. A city in the north is in fact called Ḥammath (*Joshua* 19:35). “Father of” suggests a man.
 

@@ -10,13 +10,13 @@
 - *ne*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavnəyāh* / חֲשַׁבְנְיָה) significa quizá «pensamiento de Yāh», de *ḥāshav*, pensar, contar. Yāh es una forma corta de **YHWH**.
 
 ## Una larga oración
 
-Ḥăshavnəyāh es el cuarto de los ocho Ləwiyyim que dicen al pueblo: «*Levántense, bendigan a **YHWH** su Dios*» (*Nehemías* 9:5). La oración que sigue llena todo el resto del capítulo. Parte del cielo y de la tierra, pasa por ʾAvřāhām y la salida de Mitsřayim, y termina en el presente: «*aquí estamos hoy, servidores*» (*Nehemías* 9:36).
+Ḥăshavnəyāh es el cuarto de los ocho [[Lewi|Ləwiyyim]] que dicen al pueblo: «*Levántense, bendigan a **YHWH** su Dios*» (*Nehemías* 9:5). La oración que sigue llena todo el resto del capítulo. Parte del cielo y de la tierra, pasa por [[ʾAvraham|ʾAvřāhām]] y la salida de [[Mitsrayim|Mitsřayim]], y termina en el presente: «*aquí estamos hoy, servidores*» (*Nehemías* 9:36).
 
 No se sabe cuál de los ocho la pronuncia, ni si la dicen juntos. El otro [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]] es el padre de un hombre que reparó la muralla.
 

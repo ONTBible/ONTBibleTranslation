@@ -7,13 +7,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Dēmētrios* / Δημήτριος) is a Greek name: “the one of Dēmētēr”, the Greek goddess of wheat.
 
 ## A riot over small silver temples
 
-Dēmētrios works in silver. He makes small temples of Artemis, the goddess of Efesos, and gives many craftsmen their living. Now, Shāʾūl keeps saying that “*they are not **ʾĕlohīm**, those that are made by human hands*” (*Acts of the Apostles* 19:26).
+Dēmētrios works in silver. He makes small temples of Artemis, the goddess of [[Efesos]], and gives many craftsmen their living. Now, [[Shaʾul-de-Tarsos|Shāʾūl]] keeps saying that “*they are not **ʾĕlohīm**, those that are made by human hands*” (*Acts of the Apostles* 19:26).
 
 Dēmētrios gathers the people of the trade. He speaks first of their livelihood, then of the honor of the goddess. The crowd runs to the theater and shouts for two hours. The city clerk sends them home: if Dēmētrios has a complaint, there are courts (*Acts of the Apostles* 19:38).
 

@@ -7,11 +7,11 @@
 - *kuh*: a very short *uh*, almost swallowed.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Kənaʿănī* / הַכְּנַעֲנִי) is ==the inhabitant of [[Kenaʿan|Kənaʿan]]==. As for the other peoples, Hebrew says “the Kənaʿănī”, in the singular, to name them all.
 
-Sometimes, it is everyone in the land. Sometimes, it is only those by the sea and along the Yařdén, while others live in the mountains (*Numbers* 13:29).
+Sometimes, it is everyone in the land. Sometimes, it is only those by the sea and along the [[Yarden|Yařdén]], while others live in the mountains (*Numbers* 13:29).
 
 ## They scatter
 

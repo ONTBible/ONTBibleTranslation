@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) means “**ʾÉl** restores”. **ʾÉl** is a name of God.
 
 ## The only singer
 
-In the sanctuary, singers praise God during the service. A hundred and twenty-eight had come back from Bāvèl with the first group (*Ezra* 2:41). When ʿÈzřāʾ has the marriages with foreign women examined, ==only one singer is named: ʾÈlyāshīv== (*Ezra* 10:24).
+In the sanctuary, singers praise God during the service. A hundred and twenty-eight had come back from [[Bavel|Bāvèl]] with the first group (*Ezra* 2:41). When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has the marriages with foreign women examined, ==only one singer is named: ʾÈlyāshīv== (*Ezra* 10:24).
 
 Right after him come three gatekeepers, [[Shallum-portier-marie-à-une-etrangere|Shallum]] at their head. In this way the list places each man according to his work.
 

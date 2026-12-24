@@ -9,31 +9,31 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Sīsəřāʾ* / סִיסְרָא). No se sabe qué significa este nombre. No parece hebreo.
 
 ## Novecientos carros
 
-Sīsəřāʾ es el **sař**, el jefe, del ejército de [[Yavin-maître-de-Siseraʾ|Yāvīn]], que reina en Ḥātsōř. Vive en Ḥăřoshèth ha-Gōyim. Manda novecientos carros de hierro, y Yisřāʾél no tiene nada semejante. La opresión dura desde hace veinte años (*Jueces* 4:3).
+Sīsəřāʾ es el **sař**, el jefe, del ejército de [[Yavin-maître-de-Siseraʾ|Yāvīn]], que reina en [[Ḥatsor|Ḥātsōř]]. Vive en [[Ḥaroshet-ha-Goyim|Ḥăřoshèth ha-Gōyim]]. Manda novecientos carros de hierro, y [[Yisraʾel|Yisřāʾél]] no tiene nada semejante. La opresión dura desde hace veinte años (*Jueces* 4:3).
 
-Una mujer, [[Devorah|Dəvōřāh]], imparte justicia bajo una palmera. Hace venir a [[Baraq|Bāřāq]] y le dice que reúna a diez mil hombres en el monte Tāvōř. Él no quiere ir sin ella. Ella irá, responde, pero el honor no será para él: «*Es por mano de una mujer como **YHWH** entregará a Sīsəřāʾ*» (*Jueces* 4:9).
+Una mujer, [[Devorah|Dəvōřāh]], imparte justicia bajo una palmera. Hace venir a [[Baraq|Bāřāq]] y le dice que reúna a diez mil hombres en el monte [[Tavor|Tāvōř]]. Él no quiere ir sin ella. Ella irá, responde, pero el honor no será para él: «*Es por mano de una mujer como **YHWH** entregará a Sīsəřāʾ*» (*Jueces* 4:9).
 
 ## El torrente de Qīshōn
 
-Cuando Sīsəřāʾ se entera de que Bāřāq está en la montaña, hace avanzar todos sus carros hacia el torrente de Qīshōn. En la llanura, debería ganar.
+Cuando Sīsəřāʾ se entera de que [[Baraq|Bāřāq]] está en la montaña, hace avanzar todos sus carros hacia el torrente de [[Qishon|Qīshōn]]. En la llanura, debería ganar.
 
-Bāřāq baja con sus hombres, y **YHWH** lanza el pánico en el ejército enemigo. El canto de Dəvōřāh habla de estrellas que combaten desde el cielo y de un torrente que se lo lleva todo (*Jueces* 5:20-21). Uno imagina las ruedas atrapadas en el barro, pero el relato no lo dice.
+[[Baraq|Bāřāq]] baja con sus hombres, y **YHWH** lanza el pánico en el ejército enemigo. El canto de [[Devorah|Dəvōřāh]] habla de estrellas que combaten desde el cielo y de un torrente que se lo lleva todo (*Jueces* 5:20-21). Uno imagina las ruedas atrapadas en el barro, pero el relato no lo dice.
 
 El jefe de los novecientos carros salta del suyo. ==Huye a pie== (*Jueces* 4:15). Detrás de él no queda ni un solo hombre.
 
 ## La tienda de Yāʿél
 
-Llega a la tienda de [[Yaʿel|Yāʿél]], la mujer de [[Ḥever-le-Qeni|Ḥèvèř]] el Qénī. Allí se cree seguro: esa familia está en **shālōm**, en paz, con su rey. Ella sale a su encuentro: «*Entra, mi señor, entra en mi casa, no tengas miedo*» (*Jueces* 4:18).
+Llega a la tienda de [[Yaʿel|Yāʿél]], la mujer de [[Ḥever-le-Qeni|Ḥèvèř]] el [[Qeni|Qénī]]. Allí se cree seguro: esa familia está en **shālōm**, en paz, con su rey. Ella sale a su encuentro: «*Entra, mi señor, entra en mi casa, no tengas miedo*» (*Jueces* 4:18).
 
 Ella lo cubre. Él pide un poco de agua, ella le da leche. Él le dice que se quede a la entrada, y que responda que no hay nadie. Luego se duerme, agotado.
 
-Yāʿél toma una estaca de la tienda y un martillo. Se acerca sin ruido y le clava la estaca en la sien (*Jueces* 4:21). Cuando Bāřāq llega, ella le muestra al hombre que busca.
+[[Yaʿel|Yāʿél]] toma una estaca de la tienda y un martillo. Se acerca sin ruido y le clava la estaca en la sien (*Jueces* 4:21). Cuando [[Baraq|Bāřāq]] llega, ella le muestra al hombre que busca.
 
 ## Una madre en la ventana
 

@@ -7,21 +7,21 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Mānaḥath* / מָנַחַת). The name may mean “place where one rests”. It resembles the verb *nūaḥ*, to settle.
 
 ## Among the Ḥořī
 
-Mānaḥath is the second son of [[Shoval-fils-de-Seʿir|Shōvāl]], a chief of the Ḥořī. This people lives in the mountain country of Séʿīř before ʿÉsāw settles there. *Genesis* names Mānaḥath only once (*Genesis* 36:23), and *1 Chronicles* 1:40 copies the list.
+Mānaḥath is the second son of [[Shoval-fils-de-Seʿir|Shōvāl]], a chief of the [[Ḥorim|Ḥořī]]. This people lives in the mountain country of [[Seʿir|Séʿīř]] before [[ʿEsaw|ʿÉsāw]] settles there. *Genesis* names Mānaḥath only once (*Genesis* 36:23), and *1 Chronicles* 1:40 copies the list.
 
 His father is a clan chief. Of him, we read nothing of the kind: he is only one son among five.
 
 ## People of the same name in Yəhūdāh
 
-Much further on, *1 Chronicles* lists the families of Yəhūdāh. Among the descendants of [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], next to Béth Lèḥèm, we find “*half of the Mānaḥtī*”, half of the people of Mānaḥath (*1 Chronicles* 2:54).
+Much further on, *1 Chronicles* lists the families of [[Yehudah|Yəhūdāh]]. Among the descendants of [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ]], next to [[Beit-Leḥem|Béth Lèḥèm]], we find “*half of the [[Menuḥot|Mānaḥtī]]*”, half of the people of Mānaḥath (*1 Chronicles* 2:54).
 
-Mānaḥath is also the name of a place. Families from Gèvaʿ are taken there by force (*1 Chronicles* 8:6). These people may take their name from that spot. Nothing says that they descend from the son of Shōvāl.
+Mānaḥath is also the name of a place. Families from [[Gevaʿ|Gèvaʿ]] are taken there by force (*1 Chronicles* 8:6). These people may take their name from that spot. Nothing says that they descend from the son of [[Shoval-fils-de-Seʿir|Shōvāl]].
 
 ## See also
 

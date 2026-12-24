@@ -8,15 +8,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Hōshaʿyāh* / הוֹשַׁעְיָה) means “Yāh has saved”. *Yāh* is a short form of **YHWH**.
 
 ## One son, or two?
 
-The governor of Yəhūdāh has just been murdered. The chiefs and the people go to ask [[Yirmeyahu|Yiřməyāhū]] whether they must leave. [[Yezanyah|Yəzanyāh]], “*son of Hōshaʿyāh*”, is one of the two chiefs who are named (*Jeremiah* 42:1).
+The governor of [[Yehudah|Yəhūdāh]] has just been murdered. The chiefs and the people go to ask [[Yirmeyahu|Yiřməyāhū]] whether they must leave. [[Yezanyah|Yəzanyāh]], “*son of Hōshaʿyāh*”, is one of the two chiefs who are named (*Jeremiah* 42:1).
 
-The answer does not please them. The one who then accuses Yiřməyāhū of lying is “*ʿĂzařyāh son of Hōshaʿyāh*” (*Jeremiah* 43:2). Is it the same man, with another name, or a brother? The text does not decide. It tells nothing about Hōshaʿyāh himself.
+The answer does not please them. The one who then accuses [[Yirmeyahu|Yiřməyāhū]] of lying is “[[ʿAzaryah-fils-de-Hoshaʿyah|ʿĂzařyāh]] *son of Hōshaʿyāh*” (*Jeremiah* 43:2). Is it the same man, with another name, or a brother? The text does not decide. It tells nothing about Hōshaʿyāh himself.
 
 ## See also
 

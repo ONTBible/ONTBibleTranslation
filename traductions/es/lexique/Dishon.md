@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Dīshōn* / דִּישׁוֹן). La misma palabra designa a un animal, una especie de antílope (*Deuteronomio* 14:5).
 
 ## El hermano de ʾOhŏlīvāmāh
 
-[[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]], que cuidaba los burros en el desierto, tiene un hijo y una hija. El hijo es Dīshōn. La hija, [[ʾOholivamah|ʾOhŏlīvāmāh]], llega a ser una de las mujeres de ʿÉsāw (*Génesis* 36:25). Dīshōn tiene, pues, a ʿÉsāw por cuñado.
+[[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]], que cuidaba los asnos en el desierto, tiene un hijo y una hija (*Génesis* 36:25). El hijo es Dīshōn. La hija, [[ʾOholivamah|ʾOhŏlīvāmāh]], llega a ser una de las mujeres de [[ʿEsaw|ʿÉsāw]] (*Génesis* 36:2). Dīshōn tiene, pues, a [[ʿEsaw|ʿÉsāw]] por cuñado.
 
-Su nombre es también el de un hermano de su abuelo. *1 Crónicas* 1:41 escribe: «*Hijos de ʿĂnāh: Dīshōn. Hijos de Dīshōn: Ḥamřān…*». No se sabe bien si los cuatro muchachos que siguen son los suyos, o los del otro [[Dishan-pere-de-Ḥemdan|Dīshōn]].
+Su nombre es también el de un hermano de su abuelo. *1 Crónicas* 1:41 escribe: «*Hijos de [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]]: Dīshōn. Hijos de Dīshōn: [[Ḥemdan|Ḥamřān]]…*». No se sabe bien si los cuatro muchachos que siguen son los suyos, o los del otro [[Dishan-pere-de-Ḥemdan|Dīshōn]].
 
 ## Ver también
 

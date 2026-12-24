@@ -9,23 +9,22 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) significa «**YHWH** ha mostrado su favor».
 
 ## Al lado del primero
 
-Cuando el libro presenta el ejército del **mèlèkh** Yəhōshāfāt, empieza por ʿAdnāh, y luego pasa a Yəhōḥānān, puesto «*a su lado*» (*2 Crónicas* 17:15). Es el segundo jefe para los hombres de Yəhūdāh.
+Cuando el libro presenta el ejército del **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], empieza por [[ʿAdnah|ʿAdnāh]], y luego pasa a Yəhōḥānān, puesto «*a su lado*» (*2 Crónicas* 17:15). Es el segundo jefe para los hombres de [[Yehudah|Yəhūdāh]].
 
 A él también lo llaman «*el **sař***», el jefe. De los cinco comandantes de la lista, el texto solo añade esta palabra a los nombres de ellos dos. Yəhōḥānān conduce a doscientos ochenta mil hombres. No se nombra ni a su padre ni a su ciudad.
 
 ## El mismo nombre
 
-Otras nueve personas lo llevan.
+Otras ocho personas lo llevan.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la familia de Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, arquero de Binyāmin]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, hijo de ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]
 - [[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān, hijo de Tōviyyāh]]

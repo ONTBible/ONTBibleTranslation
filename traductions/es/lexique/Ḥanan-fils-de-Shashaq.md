@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן) significa «benévolo». Viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## Dos nombres que se siguen
 
-Ḥānān es el sexto de los once hijos de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:23). El nombre siguiente es el de su hermano [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]. Es casi el mismo: solo se ha añadido *Yāh*, la forma corta de **YHWH**. El segundo dice quién se inclina; el primero lo deja adivinar. El capítulo termina con [[Ḥanan-fils-d-ʾAtsel|otro Ḥānān]], descendiente del rey Shāʾūl (*1 Crónicas* 8:38).
+Ḥānān es el sexto de los once hijos de [[Shashaq|Shāshāq]] (*1 Crónicas* 8:23). El nombre siguiente es el de su hermano [[Ḥananyah-fils-de-Shashaq|Ḥănanyāh]]. Es casi el mismo: solo se ha añadido *Yāh*, la forma corta de **YHWH**. El segundo dice quién se inclina; el primero lo deja adivinar. El capítulo termina con [[Ḥanan-fils-d-ʾAtsel|otro Ḥānān]], descendiente del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 8:38).
 
 ## Ver también
 

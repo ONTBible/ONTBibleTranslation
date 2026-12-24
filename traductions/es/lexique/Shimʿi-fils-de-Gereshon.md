@@ -8,7 +8,7 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). El nombre se relaciona con el verbo *shāmaʿ*, oír. Dieciséis hombres lo llevan en la Biblia; este es el más antiguo.
 
@@ -18,11 +18,11 @@
 
 ## Dos hermanos contados como uno
 
-Cuando Dāwid organiza el servicio, se inscriben cuatro hijos de Shimʿī. Los dos últimos, [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] y Bəřīʿāh, tuvieron pocos hijos. Por eso se los reúne en una sola casa, con un solo turno de servicio (*1 Crónicas* 23:11).
+Cuando [[Dawid|Dāwid]] organiza el servicio, se inscriben cuatro hijos de Shimʿī. Los dos últimos, [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] y [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]], tuvieron pocos hijos. Por eso se los reúne en una sola casa, con un solo turno de servicio (*1 Crónicas* 23:11).
 
 ## El día del llanto
 
-El libro de *Zacarías* anuncia un día en que todo el país llorará, cada familia por su lado, y las mujeres aparte. Nombra cuatro: las de Dāwid, de Nāthān, de Léwī, y luego «*la familia del Shimʿī*» (*Zacarías* 12:13). Como viene justo después de Léwī, se trata probablemente de los descendientes de este Shimʿī.
+El libro de *Zacarías* anuncia un día en que todo el país llorará, cada familia por su lado, y las mujeres aparte. Nombra cuatro: las de [[Dawid|Dāwid]], de [[Natan-fils-de-Dawid|Nāthān]], de [[Lewi|Léwī]], y luego «*la familia del Shimʿī*» (*Zacarías* 12:13). Como viene justo después de [[Lewi|Léwī]], se trata probablemente de los descendientes de este Shimʿī.
 
 ## Ver también
 

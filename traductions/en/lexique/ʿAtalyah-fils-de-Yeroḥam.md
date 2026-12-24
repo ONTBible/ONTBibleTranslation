@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂthalyāh* / עֲתַלְיָה). The name may mean “Yāh is raised high”. *Yāh* is a short form of **YHWH**.
 
 ## A man with a queen's name
 
-ʿĂthalyāh is a man of the tribe of Binyāmin, the third son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chronicles* 8:26).
+ʿĂthalyāh is a man of the tribe of [[Binyamin|Binyāmin]], the third son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] (*1 Chronicles* 8:26).
 
-The name is also used for women. [[ʿAtalyah|The best known]] reigned over Yəhūdāh, after having the children of the king's family killed (*2 Kings* 11:1). The son of Yəřoḥām has nothing to do with her.
+The name is also used for women. [[ʿAtalyah|The best known]] reigned over [[Yehudah|Yəhūdāh]], after having the children of the king's family killed (*2 Kings* 11:1). The son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]] has nothing to do with her.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Tsovévāh* / צֹבֵבָה). We do not know what this name means.
 
 ## “*The Tsovévāh*”
 
-[[Qots|Qōts]], from the tribe of Yəhūdāh, has two children: “*ʿĀnūv and the Tsovévāh*” (*1 Chronicles* 4:8). The second name has an article, and it ends like a feminine name. Is this a daughter, a man, or the name of a family? The verse does not decide. The name beside it, [[ʿAnuv|ʿĀnūv]], has no article, as is usual for the names of men.
+[[Qots|Qōts]], from the tribe of [[Yehudah|Yəhūdāh]], has two children: “[[ʿAnuv|ʿĀnūv]] *and the Tsovévāh*” (*1 Chronicles* 4:8). The second name has an article, and it ends like a feminine name. Is this a daughter, a man, or the name of a family? The verse does not decide. The name beside it, [[ʿAnuv|ʿĀnūv]], has no article, as is usual for the names of men.
 
 ## See also
 

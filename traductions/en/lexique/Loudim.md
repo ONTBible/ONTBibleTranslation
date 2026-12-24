@@ -7,17 +7,17 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Lūdīm* / לוּדִים) is the first son of [[Mitsrayim|Mitsřayim]]. Like his brothers, he bears a name in the plural: ==this is not a man, it is a people==. It lived in Africa, near Egypt. We do not know exactly where.
+(*Lūdīm* / לוּדִים) is the first son of [[Mitsrayim|Mitsřayim]]. Like his brothers, he bears a name in the plural: ==this is not a man, it is a people==. It lived in Africa, near [[Mitsrayim|Mitsřayim]]. We do not know exactly where.
 
 The table of peoples also knows [[Loud|Lūd]], in the singular, a son of [[Shem-fils-de-Noaḥ|Shém]]. That one brings to mind the Lydians of Anatolia. The text places the two in two families, and does not connect them.
 
 ## Those who bend the bow
 
-We see them again once, and they are armed. *Jeremiah* 46:9 describes the army of Egypt setting out. Here are [[Koush|Kūsh]] and [[Put|Pūt]], “*who hold the shield*”. And here are “*the Lūdīm, who handle and bend the bow*”.
+We see them again once, and they are armed. *Jeremiah* 46:9 describes the army of [[Mitsrayim|Mitsřayim]] setting out. Here are [[Koush|Kūsh]] and [[Put|Pūt]], “*who hold the shield*”. And here are “*the Lūdīm, who handle and bend the bow*”.
 
-Each has its own weapon. ==The **nāvīʾ** watched them pass as one watches a parade.== But the battle is already lost: Egypt will be beaten near the Euphrates.
+Each has its own weapon. ==The **nāvīʾ** watched them pass as one watches a parade.== But the battle is already lost: [[Mitsrayim|Mitsřayim]] will be beaten near the Euphrates.
 
 ## See also
 

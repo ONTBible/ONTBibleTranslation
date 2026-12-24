@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yəhūdī* / יְהוּדִי) significa «hombre de Yəhūdāh».
+(*Yəhūdī* / יְהוּדִי) significa «hombre de [[Yehudah|Yəhūdāh]]».
 
 ## Ve a buscar el rollo
 
 En el palacio, los altos responsables se enteran de que [[Barukh|Bāřūkh]] acaba de leer al pueblo un rollo de [[Yirmeyahu|Yiřməyāhū]]. Envían a Yəhūdī a decirle que venga con el rollo (*Jeremías* 36:14).
 
-Bāřūkh viene y lee. Luego los responsables hablan con el **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Este envía a su vez a Yəhūdī, esta vez a la sala del escriba ʾĔlīshāmāʿ, donde han dejado el rollo.
+[[Barukh|Bāřūkh]] viene y lee. Luego los responsables hablan con el **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Este envía a su vez a Yəhūdī, esta vez a la sala del escriba [[ʾElishamaʿ-le-scribe-de-Yehoyaqim|ʾĔlīshāmāʿ]], donde han dejado el rollo.
 
 ## La lectura junto al fuego
 

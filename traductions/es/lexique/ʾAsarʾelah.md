@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה): no se sabe qué significa este nombre.
 
 ## Un nombre que cambia por el camino
 
-Es el último de los cuatro hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], uno de los tres jefes de canto de Dāwid (*1 Crónicas* 25:2). Doce versículos más adelante se echa a suertes el orden de los cantores. El séptimo turno cae sobre Yəsařʾélāh (*1 Crónicas* 25:14). La primera letra ya no es la misma. Y sin embargo es él: los otros tres hijos de ʾĀsāf ya han recibido el primer turno, el tercero y el quinto. Sirve con sus hijos y sus hermanos. Son doce.
+Es el último de los cuatro hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], uno de los tres jefes de canto de [[Dawid|Dāwid]] (*1 Crónicas* 25:2). Doce versículos más adelante se echa a suertes el orden de los cantores. El séptimo turno cae sobre Yəsařʾélāh (*1 Crónicas* 25:14). La primera letra ya no es la misma. Y sin embargo es él: los otros tres hijos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] ya han recibido el primer turno, el tercero y el quinto. Sirve con sus hijos y sus hermanos. Son doce.
 
 ## Ver también
 

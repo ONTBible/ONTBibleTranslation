@@ -7,15 +7,15 @@
 - *g*: always hard, as in “garden”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Galliōn* / Γαλλίων). It is a Latin name, *Gallio*, written the Greek way. We do not know what it means.
 
 ## A trial that does not take place
 
-Galliōn governs Akhaia, the south of Greece, in the name of Rōmē. In Korinthos, some Yəhūdīm bring [[Shaʾul-de-Tarsos|Shāʾūl]] before his court. They say that he urges people to serve **ʾĔlohīm** in a way contrary to the *tōřāh* (*Acts of the Apostles* 18:12-13).
+Galliōn governs [[Akhaia]], the south of Greece, in the name of [[Rome|Rōmē]]. In [[Korinthos]], some [[Yehudah|Yəhūdīm]] bring [[Shaʾul-de-Tarsos|Shāʾūl]] before his court. They say that he urges people to serve **ʾĔlohīm** in a way contrary to the *tōřāh* (*Acts of the Apostles* 18:12-13).
 
-Shāʾūl is about to open his mouth, but Galliōn speaks before him. If it were a matter of a crime, he would listen. But these are quarrels about words, about names, and about your *tōřāh*: “*I myself do not want to be a judge of that*” (*Acts of the Apostles* 18:15). And he drives them out.
+[[Shaʾul-de-Tarsos|Shāʾūl]] is about to open his mouth, but Galliōn speaks before him. If it were a matter of a crime, he would listen. But these are quarrels about words, about names, and about your *tōřāh*: “*I myself do not want to be a judge of that*” (*Acts of the Apostles* 18:15). And he drives them out.
 
 ## Blows before the court
 

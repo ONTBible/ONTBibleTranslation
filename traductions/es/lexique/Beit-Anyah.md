@@ -9,13 +9,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 La aldea solo nos es nombrada en griego, *Bēthania* (Βηθανία), que el español llama Betania. *Béth* (בֵּית) es ==la casa de== — la forma que toma *bayith* delante de otra palabra. El resto es ==incierto==. Hay tres lecturas posibles:
 
 - *ʿanyah* — ==la casa del doblegado==, de la familia de **ʿānī**, aquel a quien la vida ha hecho ceder;
 - *Ḥănanyāh* — ==la casa de Ḥănanyāh==, un nombre de persona;
-- o un eco de ʿĂnānəyāh, un pueblo de [[Binyāmīn]] que *Nehemías* 11:32 nombra por esos parajes.
+- o un eco de [[ʿAnanyah-ville-de-Binyamin|ʿĂnānəyāh]], un pueblo de [[Binyāmin]] que *Nehemías* 11:32 nombra por esos parajes.
 
 El griego no puede decidir: ==no escribe ni la ʿayin ni la alef, y a menudo tampoco la ḥéth== — Ḥănanyāh se convierte allí en *Ananias*. Las tres lecturas darían la misma palabra. La ONT escribe *ʿAnyāh*, según la primera; es una elección, no una letra que un texto hebreo hubiera conservado.
 
@@ -29,7 +29,7 @@ Es ==la casa a la que se vuelve por la noche==. Durante los últimos días, [[Ye
 
 [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] cae enfermo, y sus hermanas mandan decir a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: «aquel a quien amas está enfermo». Él espera dos días. Cuando llega, ==el muerto lleva cuatro días en la tumba==, y Marta advierte que ya huele.
 
-Hacen rodar la piedra. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] grita con voz fuerte: ==«¡ʾÈlʿāzāř, sal fuera!»== Y el muerto sale, con las manos y los pies atados con vendas, el rostro envuelto en un paño (*Juan* 11:1-44). Es ==a causa de lo que ocurrió allí== que se decide hacerlo morir (*Juan* 11:53).
+Hacen rodar la piedra. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] grita con voz fuerte: ==«¡[[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]], sal fuera!»== Y el muerto sale, con las manos y los pies atados con vendas, el rostro envuelto en un paño (*Juan* 11:1-44). Es ==a causa de lo que ocurrió allí== que se decide hacerlo morir (*Juan* 11:53).
 
 ### El perfume
 
@@ -39,7 +39,7 @@ Y *Lucas* hace terminar allí su *bəsōřāh* (*Lucas* 24:50): [[Yeshuaʿ-de-Na
 
 ## No confundir
 
-*Juan* 1:28 nombra otra Béth-ʿAnyāh, ==«más allá del [[Yařdén]]»==, donde [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sumergía. No es esta aldea. Eusebio, en el siglo IV, leía en ese lugar otro nombre, *Bēthabara*.
+*Juan* 1:28 nombra otra Béth-ʿAnyāh, ==«más allá del [[Yařdén]]»==, donde [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sumergía. No es esta aldea. Eusebio, en el siglo IV, leía en ese lugar otro nombre, [[Bethabara|Bēthabara]].
 
 ## Ver también
 

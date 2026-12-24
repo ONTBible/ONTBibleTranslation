@@ -7,9 +7,9 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*ʿĂnāmīm* / עֲנָמִים) is a people that the table places among the sons of [[Mitsrayim|Mitsřayim]]. So it lived in Egypt, or very near. ==That is all we know.==
+(*ʿĂnāmīm* / עֲנָמִים) is a people that the table places among the sons of [[Mitsrayim|Mitsřayim]]. So it lived in [[Mitsrayim|Mitsřayim]], or very near. ==That is all we know.==
 
 A large oasis in the desert has been suggested, or the coast of Libya. No evidence supports either one. Even the form of the name is uncertain.
 

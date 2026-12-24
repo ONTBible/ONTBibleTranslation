@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzī* / עֻזִּי) se relaciona con *ʿoz*, la fuerza.
 
 ## En la casa de Dios
 
-Antes de la fiesta, los **kohănīm** y los Ləwiyyim se prepararon. Hicieron puros, en el sentido de listos para acercarse a Dios, al pueblo, las puertas y el muro (*Nehemías* 12:30). Luego todos marcharon. A la llegada, ʿUzzī es uno de los ocho hombres nombrados después de las trompetas (*Nehemías* 12:42). [[ʿUzzi-fils-de-Bani|Otro ʿUzzī]] dirigía entonces a los Ləwiyyim de la ciudad (*Nehemías* 11:22). Podría tratarse de él.
+Antes de la fiesta, los **kohănīm** y los [[Lewi|Ləwiyyim]] se prepararon. Hicieron puros, en el sentido de listos para acercarse a Dios, al pueblo, las puertas y el muro (*Nehemías* 12:30). Luego todos marcharon. A la llegada, ʿUzzī es uno de los ocho hombres nombrados después de las trompetas (*Nehemías* 12:42). [[ʿUzzi-fils-de-Bani|Otro ʿUzzī]] dirigía entonces a los [[Lewi|Ləwiyyim]] de la ciudad (*Nehemías* 11:22). Podría tratarse de él.
 
 ## El mismo nombre
 

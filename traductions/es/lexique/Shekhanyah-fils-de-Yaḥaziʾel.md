@@ -10,13 +10,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) significa «Yāh ha establecido su morada». Yāh es una forma corta de **YHWH**.
 
 ## El grupo más numeroso
 
-ʿÈzřāʾ cuenta los hombres de cada familia que vuelve con él de Bāvèl. ==La familia de Shəkhanyāh da trescientos: ninguna otra tiene tantos== (*Esdras* 8:5).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] cuenta los hombres de cada familia que vuelve con él de [[Bavel|Bāvèl]]. ==La familia de Shəkhanyāh da trescientos: ninguna otra tiene tantos== (*Esdras* 8:5).
 
 El versículo lo llama hijo de [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]. Pero puede que Shəkhanyāh sea solo el nombre de la familia, y que el del jefe haya desaparecido de la frase. Dos versículos más arriba, otro [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] es citado, también sin nombre de jefe.
 

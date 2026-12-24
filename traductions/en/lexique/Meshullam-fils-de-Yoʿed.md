@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means. About twenty men bear it in the Bible.
 
 ## The father of Sallūʾ
 
-The son of Məshullām, [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], is the first inhabitant of Yəřūshālayim listed for the tribe of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*Nehemiah* 11:7). The book of *Chronicles* also knows a Sallūʾ son of [[Meshullam-fils-de-Hodawyah|Məshullām]], in the same place in a similar list (*1 Chronicles* 9:7). But the father of that Məshullām is Hōdawyāh, and the father of ours is [[Yoʿed|Yōʿéd]]. So we cannot say whether they are one man.
+The son of [[Meshullam-fils-de-Hodawyah|Məshullām]], [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], is the first inhabitant of [[Yerushalayim|Yəřūshālayim]] listed for the tribe of [[Binyamin|Binyāmin]] (*Nehemiah* 11:7). The book of *Chronicles* also knows a [[Salluʾ-petit-fils-de-Hodawyah|Sallūʾ]] son of [[Meshullam-fils-de-Hodawyah|Məshullām]], in the same place in a similar list (*1 Chronicles* 9:7). But the father of that [[Meshullam-fils-de-Hodawyah|Məshullām]] is [[Hodawyah-pere-de-Meshullam|Hōdawyāh]], and the father of ours is [[Yoʿed|Yōʿéd]]. So we cannot say whether they are one man.
 
 ## See also
 

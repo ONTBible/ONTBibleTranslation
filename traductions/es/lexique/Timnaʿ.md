@@ -7,19 +7,19 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Timnāʿ* / תִּמְנָע). No se sabe qué significa este nombre.
 
 ## La concubina de ʾĔlīfaz
 
-Timnāʿ vive en el país de Séʿīř, allí donde [[ʾEdom|ʿÉsāw]] vino a instalarse. El hijo mayor de ʿÉsāw, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], la toma por concubina: una mujer de rango inferior en la casa.
+Timnāʿ vive en el país de [[Seʿir|Séʿīř]], allí donde [[ʿEsaw|ʿÉsāw]] vino a instalarse. El hijo mayor de [[ʿEsaw|ʿÉsāw]], [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], la toma por concubina: una mujer de rango inferior en la casa.
 
-Ella le da un hijo, [[ʿAmaleq|ʿĂmāléq]] (*Génesis* 36:12). La lista se detiene expresamente para decirlo, cuando no habla de la madre de los otros hijos. Un pueblo llevará el nombre de ese niño, y ese pueblo hará la guerra a Yisřāʾél desde la salida de Mitsřayim (*Éxodo* 17:8).
+Ella le da un hijo, [[ʿAmaleq|ʿĂmāléq]] (*Génesis* 36:12). La lista se detiene expresamente para decirlo, cuando no habla de la madre de los otros hijos. Un pueblo llevará el nombre de ese niño, y ese pueblo hará la guerra a [[Yisraʾel|Yisřāʾél]] desde la salida de [[Mitsrayim|Mitsřayim]] (*Éxodo* 17:8).
 
 ## La hermana de Lōtān
 
-Diez versículos más adelante, se sabe de dónde viene: «*la hermana de Lōtān era Timnāʿ*» (*Génesis* 36:22). [[Lotan|Lōtān]] es el primero de los hijos de Séʿīř, los Ḥořī, que habitaban el país antes que ʿÉsāw.
+Diez versículos más adelante, se sabe de dónde viene: «*la hermana de [[Lotan|Lōtān]] era Timnāʿ*» (*Génesis* 36:22). [[Lotan|Lōtān]] es el primero de los hijos de [[Seʿir|Séʿīř]], los [[Ḥorim|Ḥořī]], que habitaban el país antes que [[ʿEsaw|ʿÉsāw]].
 
 Timnāʿ es, pues, una hija de los antiguos habitantes, que entró en la familia de los recién llegados.
 

@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾÉhūd* / אֵהוּד). No se está seguro del sentido de este nombre.
 
@@ -17,7 +17,7 @@
 
 ʾÉhūd es el tercero de los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Crónicas* 7:10).
 
-En la misma tribu, [[ʾEhud-fils-de-Geraʾ|otro ʾÉhūd]] siguió siendo célebre. Hijo de Géřāʾ, no se servía de su mano derecha. Escondió una espada bajo la ropa, contra el muslo derecho, y liberó a su pueblo del **mèlèkh** de Mōʾāv (*Jueces* 3:15-16). De este no se cuenta nada parecido.
+En la misma tribu, [[ʾEhud-fils-de-Geraʾ|otro ʾÉhūd]] siguió siendo célebre. Hijo de [[Geraʾ-fils-de-Binyamin|Géřāʾ]], no se servía de su mano derecha. Escondió una espada bajo la ropa, contra el muslo derecho, y liberó a su pueblo del **mèlèkh** de [[Moʾav|Mōʾāv]] (*Jueces* 3:15-16). De este no se cuenta nada parecido.
 
 ## Ver también
 

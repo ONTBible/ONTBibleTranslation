@@ -1,0 +1,51 @@
+# Malkiyyāh、ʿĂdāyāhの先祖
+
+## 発音
+
+*mal-kiy-YA* — *YA*を強く発音します。
+
+- *h*：語の終わりでは聞こえません。
+- *yy*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Malkiyyāh* / מַלְכִּיָּה)は「Yāhはわたしの王」という意味です。*Yāh*は**YHWH**の短い形です。
+
+## 血筋の止まるところ
+
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]]は、[[Bavel|Bāvèl]]からの帰還の後、[[Yerushalayim|Yəřūshālayim]]に住みついた**kohén**です。二つの一覧が彼の祖先を挙げています。一つは短く、一つは長いものです。どちらも、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]の父Malkiyyāhで終わります（*歴代誌上* 9:12と*ネヘミヤ記* 11:12）。
+
+捕囚の前、*エレミヤ書*には「*Malkiyyāhの息子[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*」が出てきます。**mèlèkh**、つまり王によって、**nāvīʾ**である[[Yirmeyahu|Yiřməyāhū]]のもとへ遣わされた人です（*エレミヤ書* 21:1）。父と子の、同じ二つの名です。同じ二人なのかどうか、聖書は語っていません。
+
+## あわせて読む
+
+息子：[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]。
+
+## 同じ名の人
+
+ほかに12人がこの名を持っています。
+
+- [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh、ʾĀsāfの先祖]]
+- [[Malkiyyah-debout-à-gauche-de-ʿEzraʾ|Malkiyyāh、ʿÈzřāʾの左に立つ人]]
+- [[Malkiyyah-fils-de-Rekhav|Malkiyyāh、Řékhāvの息子]]
+- [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh、Ḥāřimの息子]]
+- [[Malkiyyah-kohen-du-cinquieme-tour|Malkiyyāh、第五の組のkohén]]
+- [[Malkiyyah-kohen-qui-scelle-l-engagement|Malkiyyāh、誓約に印を押したkohén]]
+- [[Malkiyyah-l-orfevre|Malkiyyāh、金細工師]]
+- [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh、Ḥāřimの一族で、よその国の女性をめとった人]]
+- [[Malkiyyah-premier-du-nom-chez-Parʿosh|Malkiyyāh、Pařʿoshの一族でこの名の一人目]]
+- [[Malkiyyah-present-à-la-fête-du-mur|Malkiyyāh、城壁の祝いにいた人]]
+- [[Malkiyyah-pere-du-Pashḥur-envoye-par-Tsidqiyyahu|Malkiyyāh、Tsidqiyyāhūに遣わされたPashḥūřの父]]
+- [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh、Pařʿoshの一族でこの名の二人目]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מַלְכִּיָּהの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · מַלְכִּיָּה
+
+この名を持つ人は何人もいます。4441番は、その全員に共通の番号です。

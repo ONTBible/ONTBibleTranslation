@@ -6,31 +6,31 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīfaz* / אֱלִיפַז) — *ʾélī*, ==mi **ʾÉl**==, y una segunda palabra que el texto no explica. La lectura más extendida ve en ella *pāz* (פָּז), ==el oro fino==, el que los salmos ponen en balanza con las palabras de **YHWH**: *mi **ʾÉl** es oro fino*. Se han propuesto otras relaciones. Ninguna es segura, y la ONT no decide.
 
-El texto lo nombra por su padre, y por su rango: *ʾĔlīfaz bén ʿÉsāw* (*Génesis* 36:12), *bəkhōř ʿÉsāw*, ==el primogénito de ʿÉsāw== (36:15).
+El texto lo nombra por su padre, y por su rango: *ʾĔlīfaz bén [[ʿEsaw|ʿÉsāw]]* (*Génesis* 36:12), *bəkhōř [[ʿEsaw|ʿÉsāw]]*, ==el primogénito de [[ʿEsaw|ʿÉsāw]]== (36:15).
 
 ## El hijo primogénito
 
-Nace de ʿĀdāh, hija de ʾÉlōn el Ḥittī, una de las **nāshīm** que [[ʿÉsāw]] tomó entre las hijas de Kənaʿan (*Génesis* 36:2, 4). Su hermano Řəʿūʾél nace de Basmat, la hija de [[Yishmāʿéʾl]] (36:3-4). Sus hijos se llaman Témān, ʾOmař, Tsəfō, Gaʿtām y Qənaz (36:11). Y de Timnāʿ, una concubina — una *pīlègèsh* —, nace [[ʿĂmāléq]] (36:12).
+Nace de [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], hija de [[ʾElon-le-Ḥitti|ʾÉlōn]] el [[Ḥitti|Ḥittī]], una de las **nāshīm** que [[ʿÉsāw]] tomó entre las hijas de [[Kenaʿan|Kənaʿan]] (*Génesis* 36:2, 4). Su hermano [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] nace de Basmat, la hija de [[Yishmāʿéʾl]] (36:3-4). Sus hijos se llaman [[Teman|Témān]], [[ʾOmar|ʾŌmāř]], [[Tsefo|Tsəfō]], [[Gaʿtam|Gaʿtām]] y [[Qenaz-fils-d-ʾElifaz|Qənaz]] (36:11). Y de [[Timnaʿ|Timnāʿ]], una concubina — una *pīlègèsh* —, nace [[ʿĂmāléq]] (36:12).
 
 ==Es todo lo que el texto dice de él==: un nombre, una madre, unos hijos. No se le presta ninguna palabra, ningún acto, ningún fin.
 
 ## Hijos que se convierten en clanes
 
-Unos versículos más adelante, la misma lista vuelve bajo otro título. Ya no son hijos, son *ʾallufīm*, ==jefes de clan==: *ʾallūf Témān, ʾallūf ʾOmař, ʾallūf Tsəfō, ʾallūf Qənaz* — luego Qořaḥ, Gaʿtām y ʿĂmāléq. «*Estos son los jefes de ʾĔlīfaz en la **ʾèřèts** de [[ʾĔdōm]]*» (36:15-16).
+Unos versículos más adelante, la misma lista vuelve bajo otro título. Ya no son hijos, son *ʾallufīm*, ==jefes de clan==: *ʾallūf [[Teman|Témān]], ʾallūf [[ʾOmar|ʾŌmāř]], ʾallūf [[Tsefo|Tsəfō]], ʾallūf [[Qenaz-fils-d-ʾElifaz|Qənaz]]* — luego [[Qoraḥ-fils-d-ʾElifaz|Qořaḥ]], [[Gaʿtam|Gaʿtām]] y [[ʿAmaleq|ʿĂmāléq]]. «*Estos son los jefes de ʾĔlīfaz en la **ʾèřèts** de [[ʾĔdōm]]*» (36:15-16).
 
-==El nombre de un hijo se ha convertido en el nombre de una casa.== Y la lista de los jefes cuenta un nombre que la de los hijos no tenía, Qořaḥ. El mismo nombre es en otra parte el de un hijo de ʿÉsāw y de ʾOhŏlīvāmāh (36:5, 14, 18); el texto no lo explica. Las *Crónicas* retoman la genealogía, escriben Tsəfī por Tsəfō, y ponen a la propia Timnāʿ entre los hijos (*1 Crónicas* 1:36).
+==El nombre de un hijo se ha convertido en el nombre de una casa.== Y la lista de los jefes cuenta un nombre que la de los hijos no tenía, [[Qoraḥ-fils-d-ʾElifaz|Qořaḥ]]. El mismo nombre es en otra parte el de un hijo de [[ʿEsaw|ʿÉsāw]] y de [[ʾOholivamah|ʾOhŏlīvāmāh]] (36:5, 14, 18); el texto no lo explica. Las *Crónicas* retoman la genealogía, escriben [[Tsefo|Tsəfī]] por [[Tsefo|Tsəfō]], y ponen a la propia [[Timnaʿ|Timnāʿ]] entre los hijos (*1 Crónicas* 1:36).
 
-Témān, el mayor, da también su nombre a una comarca de ʾĔdōm. [[Yirmeyahu|Yiřməyāhū]] la nombra por su reputación: «*¿Ya no hay **ḥokhmāh** en Témān?*» (*Jeremías* 49:7).
+[[Teman|Témān]], el mayor, da también su nombre a una comarca de [[ʾEdom|ʾĔdōm]]. [[Yirmeyahu|Yiřməyāhū]] la nombra por su reputación: «*¿Ya no hay **ḥokhmāh** en [[Teman|Témān]]?*» (*Jeremías* 49:7).
 
 ## Ver también
 
-El mismo **shém**, llevado por otro: [[ʾElifaz-le-Temani|ʾĔlīfaz]] — el amigo de [[ʾIyyōv]], el primero que habla. Lo llaman *ha-Témānī*, el hombre de Témān — ==el nombre del hijo mayor de este==. El nombre vincula a los dos al mismo país, ==sin decir que sean el mismo==.
+El mismo **shém**, llevado por otro: [[ʾElifaz-le-Temani|ʾĔlīfaz]] — el amigo de [[ʾIyyōv]], el primero que habla. Lo llaman *ha-[[Teman|Témānī]]*, el hombre de [[Teman|Témān]] — ==el nombre del hijo mayor de este==. El nombre vincula a los dos al mismo país, ==sin decir que sean el mismo==.
 
-Su casa: [[ʿÉsāw]], su padre; [[ʿĂmāléq]], su hijo; [[ʾĔdōm]], donde sus hijos son jefes; [[Séʿīř]], la montaña de ʿÉsāw (36:9).
+Su casa: [[ʿÉsāw]], su padre; [[ʿĂmāléq]], su hijo; [[ʾĔdōm]], donde sus hijos son jefes; [[Séʿīř]], la montaña de [[ʿEsaw|ʿÉsāw]] (36:9).
 
 Lo que su país tiene fama de llevar: la **ḥokhmāh**.
 

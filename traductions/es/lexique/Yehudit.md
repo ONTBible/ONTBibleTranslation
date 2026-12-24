@@ -9,21 +9,21 @@
 - *u*: como en «luna».
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
-(*Yəhūdīth* / יְהוּדִית). Más tarde, esta palabra significará «de Yəhūdāh», en femenino. Pero Yəhūdāh todavía no ha nacido, y esta mujer no es de su familia. No se sabe qué significa aquí su nombre.
+(*Yəhūdīth* / יְהוּדִית). Más tarde, esta palabra significará «de [[Yehudah|Yəhūdāh]]», en femenino. Pero [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] todavía no ha nacido, y esta mujer no es de su familia. No se sabe qué significa aquí su nombre.
 
 ## Una pena para Yitsḥāq y Řivqāh
 
-Yəhūdīth es la hija de [[Beʾeri-le-Ḥitti|Bəʾéřī]], un Ḥittī de Kənaʿan. [[ʾEdom|ʿÉsāw]] la toma por **ʾishshāh** a los cuarenta años, al mismo tiempo que a otra hija del país (*Génesis* 26:34).
+Yəhūdīth es la hija de [[Beʾeri-le-Ḥitti|Bəʾéřī]], un [[Ḥitti|Ḥittī]] de [[Kenaʿan|Kənaʿan]]. [[ʿEsaw|ʿÉsāw]] la toma por **ʾishshāh** a los cuarenta años, al mismo tiempo que a otra hija del país (*Génesis* 26:34).
 
-El versículo siguiente dice el efecto en los padres de ʿÉsāw: ellas fueron «*una amargura de **řūaḥ** para Yitsḥāq y para Řivqāh*» (*Génesis* 26:35). Cuando la lista de las mujeres de ʿÉsāw vuelve más adelante, Yəhūdīth ya no está en ella (*Génesis* 36:2-3).
+El versículo siguiente dice el efecto en los padres de [[ʿEsaw|ʿÉsāw]]: ellas fueron «*una amargura de **řūaḥ** para [[Yitsḥaq|Yitsḥāq]] y para [[Rivqah|Řivqāh]]*» (*Génesis* 26:35). Cuando la lista de las mujeres de [[ʿEsaw|ʿÉsāw]] vuelve más adelante, Yəhūdīth ya no está en ella (*Génesis* 36:2-3).
 
 ## Ver también
 
 Su casa: [[Beʾeri-le-Ḥitti|Bəʾéřī]], su padre.
 
-Su **ʾīsh**: [[ʾEdom|ʿÉsāw]].
+Su **ʾīsh**: [[ʿEsaw|ʿÉsāw]].
 
 ## Cómo lo sabemos
 

@@ -7,25 +7,25 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Hădad* / הֲדַד). We do not know what this name means. It is also the name of a god worshiped in ʾĂřām, and of two ancient **məlākhīm** of ʾĔdōm.
+(*Hădad* / הֲדַד). We do not know what this name means. It is also the name of a god worshiped in [[ʾAram|ʾĂřām]], and of two ancient **məlākhīm** of [[ʾEdom|ʾĔdōm]].
 
 ## The child who escapes
 
-Hădad is from the royal family of ʾĔdōm. He is still a little boy when [[Dawid|Dāwid]]'s army invades his country. [[Yoʾav|Yōʾāv]], the head of the army, stays there six months and has the men killed (*1 Kings* 11:16).
+Hădad is from the royal family of [[ʾEdom|ʾĔdōm]]. He is still a little boy when [[Dawid|Dāwid]]'s army invades his country. [[Yoʾav|Yōʾāv]], the head of the army, stays there six months and has the men killed (*1 Kings* 11:16).
 
-Some of his father's servants take him away. They pass through Midyān, then through Pāʾřān, and arrive in Mitsřayim. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] gives the child a house, bread and a piece of land.
+Some of his father's servants take him away. They pass through [[Midyan|Midyān]], then through [[Paʾran|Pāʾřān]], and arrive in [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] gives the child a house, bread and a piece of land.
 
 ## “Let me go”
 
-Hădad grows up there. Pařʿoh likes him very much and gives him as **ʾishshāh** the sister of his own wife, [[Taḥpenes|Taḥpənés]] (*1 Kings* 11:19).
+Hădad grows up there. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] likes him very much and gives him as **ʾishshāh** the sister of his own wife, [[Taḥpenes|Taḥpənés]] (*1 Kings* 11:19).
 
-One day, he learns that Dāwid is dead, and Yōʾāv too. He asks to go home. Pařʿoh is surprised: “*What do you lack with me?*” “*Nothing, but let me go*” (*1 Kings* 11:22).
+One day, he learns that [[Dawid|Dāwid]] is dead, and [[Yoʾav|Yōʾāv]] too. He asks to go home. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] is surprised: “*What do you lack with me?*” “*Nothing, but let me go*” (*1 Kings* 11:22).
 
 ## Against Shəlomoh
 
-It is **YHWH** who “*raised up an adversary*” against [[Shelomoh|Shəlomoh]], says the story: Hădad the ʾĂdomī (*1 Kings* 11:14). In Hebrew, the word for adversary is *sātān*. The text speaks of the harm he did, without giving details (*1 Kings* 11:25).
+It is **YHWH** who “*raised up an adversary*” against [[Shelomoh|Shəlomoh]], says the story: Hădad the [[ʾEdom|ʾĂdomī]] (*1 Kings* 11:14). In Hebrew, the word for adversary is *sātān*. The text speaks of the harm he did, without giving details (*1 Kings* 11:25).
 
 ## See also
 

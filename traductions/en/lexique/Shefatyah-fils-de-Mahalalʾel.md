@@ -8,13 +8,13 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה) means “**YHWH** has judged”, in the sense of giving someone justice.
 
 ## A branch of Pèřèts
 
-Shəfatyāh is an ancestor of [[ʿAtayah|ʿĂthāyāh]], who settles in Yəřūshālayim when the city is repopulated (*Nehemiah* 11:4). Four generations separate them. The family descends from [[Perets-fils-de-Yehudah|Pèřèts]], like that of Dāwid. One of Dāwid's sons was in fact called [[Shefatyah-fils-de-Dawid|Shəfatyāh]] too (*2 Samuel* 3:4), but this is not he: here, the father is Mahălalʾél.
+Shəfatyāh is an ancestor of [[ʿAtayah|ʿĂthāyāh]], who settles in [[Yerushalayim|Yəřūshālayim]] when the city is repopulated (*Nehemiah* 11:4). Four generations separate them. The family descends from [[Perets-fils-de-Yehudah|Pèřèts]], like that of [[Dawid|Dāwid]]. One of [[Dawid|Dāwid]]'s sons was in fact called [[Shefatyah-fils-de-Dawid|Shəfatyāh]] too (*2 Samuel* 3:4), but this is not he: here, the father is [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]].
 
 ## See also
 

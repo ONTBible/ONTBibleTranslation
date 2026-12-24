@@ -6,13 +6,13 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾÈflāl* / אֶפְלָל). El nombre quizá viene de un verbo hebreo que significa «juzgar», «intervenir en favor de alguien».
 
 ## Un solo versículo, dos veces su nombre
 
-Las listas de este tipo repiten cada nombre: una vez como hijo, una vez como padre. «*Zāvād engendró a ʾÈflāl, y ʾÈflāl engendró a ʿŌvéd*» (*1 Crónicas* 2:37).
+Las listas de este tipo repiten cada nombre: una vez como hijo, una vez como padre. «[[Zavad-fils-de-Natan|Zāvād]] *engendró a ʾÈflāl, y ʾÈflāl engendró a [[ʿOved-fils-d-ʾEflal|ʿŌvéd]]*» (*1 Crónicas* 2:37).
 
 ʾÈflāl queda así entre [[Zavad-fils-de-Natan|Zāvād]] y [[ʿOved-fils-d-ʾEflal|ʿŌvéd]]. Su padre y su hijo tienen nombres extendidos. El suyo es único: nadie más se llama así en la Biblia.
 

@@ -2,9 +2,9 @@
 
 ## Un papel que representar
 
-[[Yoʾav|Yōʾāv]], el comandante del ejército, ve que el rey Dāwid piensa en su hijo [[ʾAvshalom|ʾAvshālōm]]. Ese hijo mandó matar a su medio hermano, y huyó. Yōʾāv quiere hacerlo volver. Manda buscar en Təqōaʿ a «*una mujer sabia*» (*2 Samuel* 14:2). El texto no da su nombre.
+[[Yoʾav|Yōʾāv]], el comandante del ejército, ve que el rey [[Dawid|Dāwid]] piensa en su hijo [[ʾAvshalom|ʾAvshālōm]]. Ese hijo mandó matar a su medio hermano, y huyó. [[Yoʾav|Yōʾāv]] quiere hacerlo volver. Manda buscar en [[Teqoaʿ|Təqōaʿ]] a «*una mujer sabia*» (*2 Samuel* 14:2). El texto no da su nombre.
 
-«Sabia» quiere decir aquí hábil, capaz de lograr lo que emprende. Él le dice que se haga pasar por una mujer de duelo desde hace mucho tiempo: ropa de luto, nada de aceite en la piel. Y «*Yōʾāv puso las palabras en su boca*» (*2 Samuel* 14:3).
+«Sabia» quiere decir aquí hábil, capaz de lograr lo que emprende. Él le dice que se haga pasar por una mujer de duelo desde hace mucho tiempo: ropa de luto, nada de aceite en la piel. Y «[[Yoʾav|Yōʾāv]] *puso las palabras en su boca*» (*2 Samuel* 14:3).
 
 ## La última brasa
 
@@ -16,15 +16,15 @@ El rey quiere despedirla con una promesa vaga. Ella no se va. Habla otra vez, y 
 
 ## Y ahora, tú
 
-Ya tiene su juramento. Entonces pregunta: ¿puedo decir una palabra más? «*Al decir esa palabra, el rey es como culpable, puesto que no hace volver al que ha desterrado*» (*2 Samuel* 14:13). La historia de los dos hermanos era la del rey.
+Ahora tiene el juramento del rey. Entonces pide: ¿puedo decir una palabra más? «*Al decir esta palabra, el rey queda como culpable, pues no hace volver al que desterró*» (*2 Samuel* 14:13). La historia de los dos hermanos era la del rey.
 
 Continúa con una imagen: «*Morir, moriremos. Somos como el agua derramada en tierra, que no se puede recoger*» (*2 Samuel* 14:14). Pero **ʾĔlohīm**, dice ella, busca cómo no dejar lejos al que está desterrado.
 
 ## ¿Es la mano de Yōʾāv?
 
-El rey ha comprendido. «*¿Está la mano de Yōʾāv contigo en todo esto?*» Ella no lo niega: «*Es tu servidor Yōʾāv quien me dio la orden*» (*2 Samuel* 14:19). Añade que el rey es sabio como un **malʾākh** de **ʾĔlohīm**, un enviado.
+El rey ha comprendido. «*¿Está la mano de [[Yoʾav|Yōʾāv]] contigo en todo esto?*» Ella no lo niega: «*Es tu servidor [[Yoʾav|Yōʾāv]] quien me dio la orden*» (*2 Samuel* 14:19). Añade que el rey es sabio como un **malʾākh** de **ʾĔlohīm**, un enviado.
 
-El texto no dice qué venía de Yōʾāv y qué encontró ella en el momento, frente al rey. Pero obtuvo lo que él quería. Yōʾāv va a buscar a ʾAvshālōm y lo trae de vuelta a Yəřūshālayim. Sin embargo, el rey se niega a ver a su hijo (*2 Samuel* 14:24). De ella no se sabe nada más.
+El texto no dice qué venía de [[Yoʾav|Yōʾāv]] y qué encontró ella en el momento, frente al rey. Pero obtuvo lo que él quería. [[Yoʾav|Yōʾāv]] va a buscar a [[ʾAvshalom|ʾAvshālōm]] y lo trae de vuelta a [[Yerushalayim|Yəřūshālayim]]. Sin embargo, el rey se niega a ver a su hijo (*2 Samuel* 14:24). De ella no se sabe nada más.
 
 ## Cómo lo sabemos
 

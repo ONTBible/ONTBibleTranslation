@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Bilʿām* / בִּלְעָם) — ==the text does not explain this name==. Many recognize in it the verb *bālaʿ* (בָּלַע), ==to swallow, to engulf==, whose three letters are its first three. With *ʿam* (עַם), ==the people==, the name would say *the one who swallows a people*. That is exactly what he is going to be asked to do.
 
@@ -17,7 +17,7 @@ The verb *bālaʿ* is the one used when ==the earth opens its mouth== and swallo
 
 ## The one who is sent for from far away
 
-[[Yisřāʾél]] is camping in the plains of [[Mōʾāv]]. [[Bālāq]], **mèlèkh** of Mōʾāv, has seen what happened to the [[ʾĔmořī]]. He sends messengers — **malʾākhīm**, the same word as for the envoys of **YHWH** — to fetch Bilʿām, son of Bəʿōř, in Pəthōř, ==on the river==, in the land of [[ʾĂřām]] (*Numbers* 22:5; *Deuteronomy* 23:5 (23:4)).
+[[Yisřāʾél]] is camping in the plains of [[Mōʾāv]]. [[Bālāq]], **mèlèkh** of [[Moʾav|Mōʾāv]], has seen what happened to the [[ʾĔmořī]]. He sends messengers — **malʾākhīm**, the same word as for the envoys of **YHWH** — to fetch Bilʿām, son of [[Beʿor-pere-de-Bilʿam|Bəʿōř]], in [[Petor|Pəthōř]], ==on the river==, in the land of [[ʾĂřām]] (*Numbers* 22:5; *Deuteronomy* 23:5 (23:4)).
 
 He expects one precise thing from him: “*I know that the one you endow is endowed, and that the one you strike is struck*” (*Numbers* 22:6). They have in their hands ==the wages of divination== (22:7). At night, **ʾĔlohīm** comes to Bilʿām: “*you will not go with them; you will not strike this people, for it is endowed*” (22:12).
 
@@ -31,9 +31,9 @@ Then **YHWH** ==uncovers the eyes of Bilʿām==, and he sees (22:31). ==The man 
 
 ## What he cannot say
 
-Three times, on three heights, Bālāq builds seven altars. Three times, Bilʿām opens his mouth to strike and ==endows==.
+Three times, on three heights, [[Balaq|Bālāq]] builds seven altars. Three times, Bilʿām opens his mouth to strike and ==endows==.
 
-“*How would I doom to misfortune the one whom **ʾÉl** has not doomed to it?*” (*Numbers* 23:8). “*Here is a people that dwells apart, and does not count itself among the* **gōyim**” (23:9). “*How* **tōv** *they are, your tents, Yaʿăqov, your dwellings, Yisřāʾél*” (24:5). And the last one: “*I see him, but not now; I look at him, but not from near: a star is on its way out of Yaʿăqov, a scepter rises out of Yisřāʾél*” (24:17).
+“*How would I doom to misfortune the one whom **ʾÉl** has not doomed to it?*” (*Numbers* 23:8). “*Here is a people that dwells apart, and does not count itself among the* **gōyim**” (23:9). “*How* **tōv** *they are, your tents, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], your dwellings, [[Yisraʾel|Yisřāʾél]]*” (24:5). And the last one: “*I see him, but not now; I look at him, but not from near: a star is on its way out of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], a scepter rises out of [[Yisraʾel|Yisřāʾél]]*” (24:17).
 
 He introduces himself this way: “*word of the man with the eye* shəthum; *word of the one who hears the words of **ʾÉl**, who sees the vision of Shadday*” (24:3-4). *Shəthum* appears only in these two poems, and the ancient translators contradict one another. The Septuagint understands ==“the one who truly sees”==, and Rashi an eye that is ==pierced, open==. The Vulgate understands the opposite: an eye that is ==stopped up==. The man who sees the vision did not see the sword in the middle of his road: the story carries both. And the verb for the vision is *ḥāzāh* — that of the **ḥozèh**.
 
@@ -41,21 +41,21 @@ He introduces himself this way: “*word of the man with the eye* shəthum; *wor
 
 The Hebrew text ==never calls him a **nāvīʾ**==. *Joshua* 13:22 calls him ==*ha-qōsém*, the diviner==: the one who reads signs for pay. He carries the **dāvāř** that is put in his mouth, without this being his function. The Greek of the Bəřīth Ḥădāshāh, however, uses for him the word *profētēs* (προφήτης) (*2 Peter* 2:16): Greek has only one word where Hebrew kept two.
 
-And what he could not do by his word, he obtains in another way. *Numbers* 31:16 says that the women of Midyān made Yisřāʾél fall at Pəʿōř “*on the* **dāvāř** *of Bilʿām*”. He dies by the sword with the **məlākhīm** of Midyān, among them [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Numbers* 31:8).
+And what he could not do by his word, he obtains in another way. *Numbers* 31:16 says that the women of [[Midyan|Midyān]] made [[Yisraʾel|Yisřāʾél]] fall at [[Peʿor|Pəʿōř]] “*on the* **dāvāř** *of Bilʿām*”. He dies by the sword with the **məlākhīm** of [[Midyan|Midyān]], among them [[Ḥur-melekh-de-Midyan|Ḥūř]] (*Numbers* 31:8).
 
 He is remembered for a long time: “**YHWH** *your* **ʾĔlohīm** *changed for you the* qəlālāh *into an endowment, because* **YHWH** *your* **ʾĔlohīm** *loves you*” (*Deuteronomy* 23:6 (23:5)). *Qəlālāh* comes from *qālal*, to be light: it is the word that ==makes light==, that takes away some of a person's **kāvōd**. Then *Micah* 6:5; *Nehemiah* 13:2; and, in the Bəřīth Ḥădāshāh, *2 Peter* 2:15-16 and *Jude* 11, which make him ==the man who loved the wages==.
 
 ## Outside the Bible
 
-In 1967, at Deir ʿAlla, east of the [[Yařdén]], excavations brought to light the pieces of a plaster coating covered with writing. The text dates from about 800 BCE, in a language close to Hebrew and Aramaic. It opens with “*the book of Bilʿām, son of Bəʿōř*”, and calls him ==a seer of the gods==: the word is from the same root as **ḥozèh**.
+In 1967, at Deir ʿAlla, east of the [[Yařdén]], excavations brought to light the pieces of a plaster coating covered with writing. The text dates from about 800 BCE, in a language close to Hebrew and Aramaic. It opens with “*the book of Bilʿām, son of [[Beʿor-pere-de-Bilʿam|Bəʿōř]]*”, and calls him ==a seer of the gods==: the word is from the same root as **ḥozèh**.
 
-The story is not the one in *Numbers*. Gods come to Bilʿām at night, he gets up, he fasts and he weeps, then he tells what they are preparing. ==So people told stories about Bilʿām, son of Bəʿōř, outside [[Yisřāʾél]]==, and already as a man who sees at night.
+The story is not the one in *Numbers*. Gods come to Bilʿām at night, he gets up, he fasts and he weeps, then he tells what they are preparing. ==So people told stories about Bilʿām, son of [[Beʿor-pere-de-Bilʿam|Bəʿōř]], outside [[Yisřāʾél]]==, and already as a man who sees at night.
 
 ## See also
 
 The one who pays him: [[Bālāq]]. Those he cannot undo: [[Yisřāʾél]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-Those he dies with: the kings of Midyān, among them [[Ḥur-melekh-de-Midyan|Ḥūř]]. The one whom the earth swallows with the same verb: [[Qořaḥ]].
+Those he dies with: the kings of [[Midyan|Midyān]], among them [[Ḥur-melekh-de-Midyan|Ḥūř]]. The one whom the earth swallows with the same verb: [[Qořaḥ]].
 
 **malʾākh**, **ha-sātān**, **ḥozèh**, **nāvīʾ**.
 

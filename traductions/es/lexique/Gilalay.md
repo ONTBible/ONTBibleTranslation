@@ -6,13 +6,13 @@
 
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 
-## El shém
+## El **Shém**
 
 (*Gilălay* / גִּלֲלַי). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
 
 ## Un nombre para repetir en voz alta
 
-[[Milalay|Milălay]], Gilălay, [[Maʿay|Māʿay]]: estos tres nombres se siguen en la lista de los músicos, y todos terminan con el mismo sonido (*Nehemías* 12:36). En voz alta, casi parece un estribillo. Los tres hombres tocan sobre la muralla de Yəřūshālayim, el día de la fiesta. Delante de ellos camina ʿÈzřāʾ, el escriba que leyó la *tōřāh* al pueblo. A Gilălay solo se lo cita ahí.
+[[Milalay|Milălay]], Gilălay, [[Maʿay|Māʿay]]: estos tres nombres se siguen en la lista de los músicos, y todos terminan con el mismo sonido (*Nehemías* 12:36). En voz alta, casi parece un estribillo. Los tres hombres tocan sobre la muralla de [[Yerushalayim|Yəřūshālayim]], el día de la fiesta. Delante de ellos camina [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el escriba que leyó la *tōřāh* al pueblo. A Gilălay solo se lo cita ahí.
 
 ## Ver también
 

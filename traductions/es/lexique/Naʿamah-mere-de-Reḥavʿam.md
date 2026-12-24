@@ -7,21 +7,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Naʿămāh* / נַעֲמָה). El nombre viene de una palabra que significa «agradable», «placentero».
 
 ## Una ʿAmmōnīth en Yəřūshālayim
 
-Naʿămāh viene de ʿAmmōn, un país vecino, al oriente del Yařdén. Es una de las muchas mujeres extranjeras de [[Shelomoh|Shəlomoh]]. El libro de los *Reyes* cita a mujeres de ʿAmmōn entre las que él amó (*1 Reyes* 11:1).
+Naʿămāh viene de [[ʿAmmon|ʿAmmōn]], un país vecino, al oriente del [[Yarden|Yařdén]]. Es una de las muchas mujeres extranjeras de [[Shelomoh|Shəlomoh]]. El libro de los *Reyes* cita a mujeres de [[ʿAmmon|ʿAmmōn]] entre las que él amó (*1 Reyes* 11:1).
 
-Su hijo [[Reḥavʿam|Řəḥavʿām]] tiene cuarenta y un años cuando llega a ser **mèlèkh** (*1 Reyes* 14:21). Y Shəlomoh reinó cuarenta años. El niño había nacido, pues, antes de que su padre subiera al trono, en tiempos de [[Dawid|Dāwid]].
+Su hijo [[Reḥavʿam|Řəḥavʿām]] tiene cuarenta y un años cuando llega a ser **mèlèkh** (*1 Reyes* 14:21). Y [[Shelomoh|Shəlomoh]] reinó cuarenta años. El niño había nacido, pues, antes de que su padre subiera al trono, en tiempos de [[Dawid|Dāwid]].
 
 ## Nombrada dos veces
 
-De cada **mèlèkh** de Yəhūdāh, o casi, el relato da el nombre de la madre. Con Naʿămāh lo hace dos veces: al comienzo del reinado de su hijo, y luego cuando lo entierran. «*Y el **shém** de su madre era Naʿămāh, la ʿAmmōnīth*» (*1 Reyes* 14:31). *2 Crónicas* 12:13 lo repite una vez más.
+De cada **mèlèkh** de [[Yehudah|Yəhūdāh]], o casi, el relato da el nombre de la madre. Con Naʿămāh lo hace dos veces: al comienzo del reinado de su hijo, y luego cuando lo entierran. «*Y el **shém** de su madre era Naʿămāh, la [[ʿAmmon|ʿAmmōnīth]]*» (*1 Reyes* 14:31). *2 Crónicas* 12:13 lo repite una vez más.
 
-El texto no hace ningún comentario. Sin embargo, ha contado que Shəlomoh había construido un lugar de culto para el dios de ʿAmmōn, en la montaña frente a Yəřūshālayim (*1 Reyes* 11:7). No dice si era para ella.
+El texto no hace ningún comentario. Sin embargo, ha contado que [[Shelomoh|Shəlomoh]] había construido un lugar de culto para el dios de [[ʿAmmon|ʿAmmōn]], en la montaña frente a [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 11:7). No dice si era para ella.
 
 ## Ver también
 

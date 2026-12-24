@@ -9,31 +9,31 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīqām* / אֲחִיקָם). El nombre significa «mi hermano se ha levantado».
 
 ## Una visita que da miedo
 
-Se ha encontrado un libro en el templo. [[Yoʾshiyyahu|Yoʾshiyyāhū]], el **mèlèkh**, comprende que la cólera de **YHWH** es grande contra Yəhūdāh. Ordena a cinco hombres: «*Vayan, consulten a **YHWH** por mí*» (*2 Reyes* 22:13). ʾĂḥīqām es nombrado justo después del **kohén**.
+Se ha encontrado un libro en el templo. [[Yoʾshiyyahu|Yoʾshiyyāhū]], el **mèlèkh**, comprende que la cólera de **YHWH** es grande contra [[Yehudah|Yəhūdāh]]. Ordena a cinco hombres: «*Vayan, consulten a **YHWH** por mí*» (*2 Reyes* 22:13). ʾĂḥīqām es nombrado justo después del **kohén**.
 
-Van a casa de [[Ḥuldah|Ḥuldāh]] y vuelven con su respuesta. La desgracia vendrá sobre Yəřūshālayim, pero no en vida de este **mèlèkh**.
+Van a casa de [[Ḥuldah|Ḥuldāh]] y vuelven con su respuesta. La desgracia vendrá sobre [[Yerushalayim|Yəřūshālayim]], pero no en vida de este **mèlèkh**.
 
-En la misma lista están «*ʾĂḥīqām, hijo de Shāfān*» y «*Shāfān, el escriba*» (*2 Reyes* 22:12). ¿Van juntos el padre y el hijo, o es otro Shāfān? El texto no lo precisa.
+En la misma lista están «*ʾĂḥīqām, hijo de [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*» y «[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, el escriba*» (*2 Reyes* 22:12). ¿Van juntos el padre y el hijo, o es otro Shāfān? El texto no lo precisa.
 
 ## Su mano protege a un hombre
 
-Pasan los años. [[Yirmeyahu|Yiřməyāhū]] anuncia, en el patio del templo, que esta casa será destruida. Lo agarran: «*Morirás*» (*Jeremías* 26:8). El peligro es real. Otro **nāvīʾ**, ʾŪřiyyāhū, dijo las mismas cosas, y el **mèlèkh** lo hizo matar.
+Pasan los años. [[Yirmeyahu|Yiřməyāhū]] anuncia, en el patio del templo, que esta casa será destruida. Lo agarran: «*Morirás*» (*Jeremías* 26:8). El peligro es real. Otro **nāvīʾ**, [[ʾUriyyahu|ʾŪřiyyāhū]], dijo las mismas cosas, y el **mèlèkh** lo hizo matar.
 
-==«*La mano de ʾĂḥīqām, hijo de Shāfān, estuvo con Yiřməyāhū*»==, para que no lo entregaran al pueblo (*Jeremías* 26:24). El versículo no explica cómo lo consigue. Se adivina a un hombre cuya palabra cuenta en Yəřūshālayim.
+==«*La mano de ʾĂḥīqām, hijo de [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], estuvo con [[Yirmeyahu|Yiřməyāhū]]*»==, para que no lo entregaran al pueblo (*Jeremías* 26:24). El versículo no explica cómo lo consigue. Se adivina a un hombre cuya palabra cuenta en [[Yerushalayim|Yəřūshālayim]].
 
 ## El padre de Gədalyāhū
 
-Después de eso, ʾĂḥīqām ya no actúa. Pero su nombre vuelve dieciséis veces, siempre detrás del de su hijo: «*Gədalyāhū, hijo de ʾĂḥīqām*».
+Después de eso, ʾĂḥīqām ya no actúa. Pero su nombre vuelve dieciséis veces, siempre detrás del de su hijo: «[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]*, hijo de ʾĂḥīqām*».
 
-Yəřūshālayim ha caído. [[Nevukhadnettsar|Nəvūkhadnètstsař]] confía a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] la gente que queda en el país (*2 Reyes* 25:22). Yiřməyāhū, por fin libre, va a vivir junto a él en Mitspāh (*Jeremías* 40:6). El padre había salvado al **nāvīʾ**; el hijo lo acoge.
+[[Yerushalayim|Yəřūshālayim]] ha caído. [[Nevukhadnettsar|Nəvūkhadnètstsař]] confía a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] la gente que queda en el país (*2 Reyes* 25:22). [[Yirmeyahu|Yiřməyāhū]], por fin libre, va a vivir junto a él en [[Mitspah|Mitspāh]] (*Jeremías* 40:6). El padre había salvado al **nāvīʾ**; el hijo lo acoge.
 
-Dura poco. [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], un hombre de la familia real, viene a comer a casa de Gədalyāhū, y luego lo mata a espada (*Jeremías* 41:1-2). El texto no dice si ʾĂḥīqām seguía con vida.
+Dura poco. [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], un hombre de la familia real, viene a comer a casa de [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], y luego lo mata a espada (*Jeremías* 41:1-2). El texto no dice si ʾĂḥīqām seguía con vida.
 
 ## Ver también
 

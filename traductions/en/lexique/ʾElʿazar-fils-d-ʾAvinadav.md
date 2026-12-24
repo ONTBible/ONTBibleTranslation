@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר). The name means “**ʾÉl** has helped”: God has come to someone's aid.
 
 ## The guardian of the ark
 
-The men of Qiřyath Yəʿāřīm set the ark, the ark of **YHWH**, in the house of his father, [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]. Then they set ʾÈlʿāzāř apart, “*to guard the ark of **YHWH***” (*1 Samuel* 7:1).
+The men of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] set the ark of **YHWH**, in the house of his father, [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]. Then they set ʾÈlʿāzāř apart, “*to guard the ark of **YHWH***” (*1 Samuel* 7:1).
 
-We are not told how he carried out this task. The ark stays there at least twenty years. When Dāwid comes to fetch it, two other sons of ʾĂvīnādāv drive the wagon. ʾÈlʿāzāř is not named.
+We are not told how he carried out this task. The ark stays there at least twenty years. When [[Dawid|Dāwid]] comes to fetch it, two other sons of [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]] drive the wagon. ʾÈlʿāzāř is not named.
 
 ## See also
 

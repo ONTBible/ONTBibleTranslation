@@ -9,7 +9,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of **YHWH**”.
 

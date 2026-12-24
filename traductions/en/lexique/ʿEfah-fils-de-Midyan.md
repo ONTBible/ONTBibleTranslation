@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿÉfāh* / עֵיפָה). The same word means “darkness”.
 
@@ -15,7 +15,7 @@
 
 ʿÉfāh is the eldest of the five sons of [[Midyan|Midyān]] (*Genesis* 25:4). He is the only one of the five whose name comes back later, in the mouth of a **nāvīʾ**.
 
-Yəshaʿyāhū speaks to Yəřūshālayim, which is going to rise again. He sees a crowd of camels arriving there, “*the young camels of Midyān and ʿÉfāh*”. Others come from Shəvāʾ, with gold and incense (*Isaiah* 60:6). ʿÉfāh is then the name of a tribe of Arabia, beside that of his father.
+[[Yeshaʿyahu|Yəshaʿyāhū]] speaks to [[Yerushalayim|Yəřūshālayim]], which is going to rise again. He sees a crowd of camels arriving there, “*the young camels of [[Midyan|Midyān]] and ʿÉfāh*”. Others come from [[Shevaʾ|Shəvāʾ]], with gold and incense (*Isaiah* 60:6). ʿÉfāh is then the name of a tribe of Arabia, beside that of his father.
 
 ## See also
 

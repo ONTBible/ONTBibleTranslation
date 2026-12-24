@@ -7,19 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Řām* / רָם). The name means “high”, “lifted up”.
 
 ## The name of a clan
 
-Řām appears only when [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], son of Bařakhʾél, is introduced: he is “*of the family of Řām*” (*Job* 32:2). So he is the ancestor whose name the clan bears. He must have lived long before ʾĔlīhūʾ.
+Řām appears only when [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], son of [[Barakhʾel|Bařakhʾél]], is introduced: he is “*of the family of Řām*” (*Job* 32:2). So he is the ancestor whose name the clan bears. He must have lived long before [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
 
-Another [[Ram-fils-de-Ḥetsron|Řām]] is an ancestor of Dāwid, in the tribe of Yəhūdāh. Nothing links the two. The book of *Job* takes place in the land of ʿŪts, far from that tribe, and it does not explain who its Řām was.
-
-## See also
-
-His son: Būzī.
+Another [[Ram-fils-de-Ḥetsron|Řām]] is an ancestor of [[Dawid|Dāwid]], in the tribe of [[Yehudah|Yəhūdāh]]. Nothing links the two. The book of *Job* takes place in the land of [[ʿOuts|ʿŪts]], far from that tribe, and it does not explain who its Řām was.
 
 ## The same name
 

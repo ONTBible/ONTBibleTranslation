@@ -6,15 +6,15 @@
 
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Pèlèt* / פֶּלֶט) comes from a verb that means “to escape”, “to be safe”.
 
 ## A name for Tsīqəlag
 
-At Tsīqəlag, Dāwid is himself a man who has escaped. Shāʾūl has hunted him from hiding place to hiding place. It is in this town that Pèlèt comes to find him, with his brother [[Yeziʾel|Yəzīʾél]] (*1 Chronicles* 12:3).
+At [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] is himself a man who has escaped. [[Shaʾul-fils-de-Qish|Shāʾūl]] has hunted him from hiding place to hiding place. It is in this town that Pèlèt comes to find him, with his brother [[Yeziʾel|Yəzīʾél]] (*1 Chronicles* 12:3).
 
-They are archers, of the tribe of Binyāmin. The name of [[ʿAzmawet-pere-de-Yeziʾel|their father]] contains the word “death”. The son's speaks of coming out of it alive.
+They are archers, of the tribe of [[Binyamin|Binyāmin]]. The name of [[ʿAzmawet-pere-de-Yeziʾel|their father]] contains the word “death”. The son's speaks of coming out of it alive.
 
 ## See also
 

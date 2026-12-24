@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Tōviyyāh* / טוֹבִיָּה) significa «Yāh es mi bien». Se oye en él la palabra **tōv**, bueno. Yāh es una forma corta de **YHWH**.
 
 ## Un nombre de Yisřāʾél, un origen sin prueba
 
-El nombre de Tōviyyāh habla de **YHWH**. Sin embargo, sus descendientes, que han vuelto de Bāvèl, no pueden mostrar que su familia es de Yisřāʾél (*Esdras* 2:59-60; *Nehemías* 7:62). Otro [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], ligado al pueblo de ʿAmmōn, se opondrá más tarde a Nəḥèmyāh (*Nehemías* 2:10). Hay quien se ha preguntado si venía de esta familia. El texto no lo dice.
+El nombre de Tōviyyāh habla de **YHWH**. Sin embargo, sus descendientes, que han vuelto de [[Bavel|Bāvèl]], no pueden mostrar que su familia es de [[Yisraʾel|Yisřāʾél]] (*Esdras* 2:59-60; *Nehemías* 7:62). Otro [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], ligado al pueblo de [[ʿAmmon|ʿAmmōn]], se opondrá más tarde a [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 2:10). Hay quien se ha preguntado si venía de esta familia. El texto no lo dice.
 
 ## El mismo nombre
 

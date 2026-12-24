@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) is a question: “Who is like **ʾÉl**?”, that is, like God.
 
 ## The first of the four brothers
 
-In the tribe of Yissākhāř, [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] has four sons, and Mīkhāʾél is named at the head (*1 Chronicles* 7:3). He was perhaps the eldest; the text does not say.
+In the tribe of [[Yissakhar|Yissākhāř]], [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] has four sons, and Mīkhāʾél is named at the head (*1 Chronicles* 7:3). He was perhaps the eldest; the text does not say.
 
-In the time of Dāwid, a certain ʿOmřī, “*son of Mīkhāʾél*”, commands the tribe of Yissākhāř (*1 Chronicles* 27:18). This [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] comes from the same tribe. Nothing says whether it is he.
+In the time of [[Dawid|Dāwid]], a certain [[ʿOmri-fils-de-Mikhaʾel|ʿOmřī]], “*son of Mīkhāʾél*”, commands the tribe of [[Yissakhar|Yissākhāř]] (*1 Chronicles* 27:18). This [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] comes from the same tribe. Nothing says whether it is he.
 
 ## See also
 

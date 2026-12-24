@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĂřōd* / אֲרוֹד). We do not know what this name means.
 
 ## The sixth of the seven
 
-[[Gad-fils-de-Yaʿaqov|Gād]] has seven sons when the family leaves for Mitsřayim. The sixth is written ʾĂřōdī (*Genesis* 46:16). That is the form that usually refers to the whole family: “those of ʾĂřōd”.
+[[Gad-fils-de-Yaʿaqov|Gād]] has seven sons when the family leaves for [[Mitsrayim|Mitsřayim]]. The sixth is written ʾĂřōdī (*Genesis* 46:16). That is the form that usually refers to the whole family: “those of ʾĂřōd”.
 
-The man himself is named only once as ʾĂřōd. It is in the count of the tribes, on the banks of the Yařdén: “*for ʾĂřōd, the family of the ʾĂřōdī*” (*Numbers* 26:17). With those of his brothers, it forms a tribe of forty thousand five hundred men.
+The man himself is named only once as ʾĂřōd. It is in the count of the tribes, on the banks of the [[Yarden|Yařdén]]: “*for ʾĂřōd, the family of the ʾĂřōdī*” (*Numbers* 26:17). With those of his brothers, it forms a tribe of forty thousand five hundred men.
 
 ## See also
 

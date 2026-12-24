@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ) significa «Yāhū ha construido». Yāhū es una forma corta de **YHWH**.
 
 ## El último de los diez
 
-Bənāyāhū cierra la lista de los supervisores del Templo. Justo después de su nombre, el versículo explica su cargo: están bajo la autoridad de [[Konanyahu|Kōnanyāhū]] y de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], por orden del **mèlèkh** (*2 Crónicas* 31:13). El [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] más conocido mandaba la guardia de Dāwid. Este guarda provisiones.
+Bənāyāhū cierra la lista de los supervisores del Templo. Justo después de su nombre, el versículo explica su cargo: están bajo la autoridad de [[Konanyahu|Kōnanyāhū]] y de [[Shimʿi-frere-de-Konanyahu|Shimʿī]], por orden del **mèlèkh** (*2 Crónicas* 31:13). El [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] más conocido mandaba la guardia de [[Dawid|Dāwid]]. Este guarda provisiones.
 
 ## El mismo nombre
 

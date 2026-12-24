@@ -8,9 +8,9 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-==The same **shém**== as that of ʾAhăřon's son, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: ==**ʾÉl** has helped==.
+==The same **shém**== as that of [[ʾAharon|ʾAhăřon]]'s son, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: ==**ʾÉl** has helped==.
 
 ## Outside the corpus
 
@@ -20,13 +20,13 @@ This man ==is in no book of the corpus==. We know him only through a Jewish hist
 
 It takes place in front of *Vespasianus* (Vespasian), his sons, his officers and the crowd of his soldiers. He commanded the army of Rome in the war against the Jews, and he became emperor. ʾÈlʿāzāř frees men whom the *daimonia* have seized.
 
-The gesture is precise. He brings to the nostrils of the possessed man ==a ring that holds a root under its setting== — one of those that [[Shelomoh|Shəlomoh]] had pointed out, says the historian —, and he draws the thing out through the nostrils. The man falls. ʾÈlʿāzāř makes the thing swear never to come back into him, making mention of Shəlomoh and saying the incantations that Shəlomoh, according to the historian, had composed.
+The gesture is precise. He brings to the nostrils of the possessed man ==a ring that holds a root under its setting== — one of those that [[Shelomoh|Shəlomoh]] had pointed out, says the historian —, and he draws the thing out through the nostrils. The man falls. ʾÈlʿāzāř makes the thing swear never to come back into him, making mention of [[Shelomoh|Shəlomoh]] and saying the incantations that [[Shelomoh|Shəlomoh]], according to the historian, had composed.
 
 Then he wants the witnesses to see. He sets down not far away ==a cup or a basin full of water==, and commands the thing, as it comes out, to knock it over. *Yōséf bén Mattithyāhū* writes that this took place.
 
 ## What the historian wants to show
 
-He tells the scene for one reason only: to show ==the intelligence and the *sofia* of Shəlomoh==, these are his words, and to say that this knowledge was still at work in his own time. ==This is his thesis, not that of the corpus.== The Hebrew text gives [[Shelomoh|Shəlomoh]] an immense **ḥokhmāh** — three thousand proverbs, a thousand and five songs, words about the trees, the animals, the birds and the fish (*1 Kings* 5:9-14 (4:29-34)). It credits him with no art against spirits.
+He tells the scene for one reason only: to show ==the intelligence and the *sofia* of [[Shelomoh|Shəlomoh]]==, these are his words, and to say that this knowledge was still at work in his own time. ==This is his thesis, not that of the corpus.== The Hebrew text gives [[Shelomoh|Shəlomoh]] an immense **ḥokhmāh** — three thousand proverbs, a thousand and five songs, words about the trees, the animals, the birds and the fish (*1 Kings* 5:9-14 (4:29-34)). It credits him with no art against spirits.
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾŌnām* / אוֹנָם). The name means “vigorous”.
 
@@ -15,7 +15,7 @@
 
 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] has six sons. For four of them, we read only the name. ʾŌnām, the son of the second wife, is given almost all the rest.
 
-He has two sons, [[Shammay-fils-d-ʾOnam|Shammay]] and [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] (*1 Chronicles* 2:28). The line of Shammay continues for generations, to the very end of the list (*1 Chronicles* 2:41). That of Yādāʿ closes earlier.
+He has two sons, [[Shammay-fils-d-ʾOnam|Shammay]] and [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] (*1 Chronicles* 2:28). The line of [[Shammay-fils-d-ʾOnam|Shammay]] continues for generations, to the very end of the list (*1 Chronicles* 2:41). That of [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] closes earlier.
 
 ## See also
 

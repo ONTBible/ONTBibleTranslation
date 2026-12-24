@@ -7,15 +7,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāv* / יוֹאָב). The name means “**YHWH** is father”.
 
 ## The valley of the Craftsmen
 
-This Yōʾāv is not Dāwid's [[Yoʾav|army commander]]. He is older. His father is [[Serayah-fils-de-Qenaz|Səřāyāh]], of the family of Qənaz.
+This Yōʾāv is not [[Dawid|Dāwid]]'s [[Yoʾav|army commander]]. He is older. His father is [[Serayah-fils-de-Qenaz|Səřāyāh]], of the family of [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
-He is called “*father of Gé Ḥăřāshīm*”, the valley of the Craftsmen, and the text explains this name at once: “*for they were craftsmen*” (*1 Chronicles* 4:14). The word refers to those who work wood, stone or metal. A valley with the same name is mentioned again after the return from Bāvèl, near Lod and ʾŌnō (*Nehemiah* 11:35).
+He is called “*father of [[Ge-Ḥarashim|Gé Ḥăřāshīm]]*”, the valley of the Craftsmen, and the text explains this name at once: “*for they were craftsmen*” (*1 Chronicles* 4:14). The word refers to those who work wood, stone or metal. A valley with the same name is mentioned again after the return from [[Bavel|Bāvèl]], near [[Lod]] and [[ʾOno|ʾŌnō]] (*Nehemiah* 11:35).
 
 ## See also
 

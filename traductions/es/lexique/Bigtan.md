@@ -7,15 +7,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Bigthān* / בִּגְתָן). Es un nombre de Persia. Quizá significa «don de Dios». Se escribe también *Bigthānāʾ* (*Ester* 6:2).
 
 ## El guardián que quiere matar
 
-Bigthān guarda el umbral del palacio, con [[Teresh|Tèřèsh]]. Los dos se enojan con el rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], el texto no dice por qué, y buscan matarlo. Mořdŏkhay, sentado a la puerta, se entera y avisa a ʾÈstéř. Se investiga, es verdad, y los dos hombres son colgados (*Ester* 2:21-23).
+Bigthān guarda el umbral del palacio, con [[Teresh|Tèřèsh]]. Los dos se enojan con el rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], el texto no dice por qué, y buscan matarlo. [[Mordekhai|Mořdŏkhay]], sentado a la puerta, se entera y avisa a [[ʾEster|ʾÈstéř]]. Se investiga, es verdad, y los dos hombres son colgados (*Ester* 2:21-23).
 
-El asunto queda escrito en el libro del reino, y luego se olvida. Una noche en que el rey no duerme, le leen esa página. Se da cuenta de que Mořdŏkhay nunca ha sido recompensado (*Ester* 6:1-3).
+El asunto queda escrito en el libro del reino, y luego se olvida. Una noche en que el rey no duerme, le leen esa página. Se da cuenta de que [[Mordekhai|Mořdŏkhay]] nunca ha sido recompensado (*Ester* 6:1-3).
 
 ## Cómo lo sabemos
 

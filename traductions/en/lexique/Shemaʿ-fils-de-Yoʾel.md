@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). The name comes from the verb *shāmaʿ*, to hear. In Hebrew, *shémaʿ* is the sound that is heard, the news that goes around.
 
 ## A family of herders
 
-Shèmaʿ is the grandfather of [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], of the tribe of Řəʾūvén (*1 Chronicles* 5:8). His descendants have so many animals that their lands stretch to the edge of the desert (*1 Chronicles* 5:9).
+Shèmaʿ is the grandfather of [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], of the tribe of [[Reʾuven|Řəʾūvén]] (*1 Chronicles* 5:8). His descendants have so many animals that their lands stretch to the edge of the desert (*1 Chronicles* 5:9).
 
-In the time of the **mèlèkh** Shāʾūl, this tribe makes war on the Hagřiʾīm, a people of the desert. It wins and settles in their tents (*1 Chronicles* 5:10). The text does not say whether Shèmaʿ lived before or after this war.
+In the time of the **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]], this tribe makes war on the [[Hagri|Hagřiʾīm]], a people of the desert. It wins and settles in their tents (*1 Chronicles* 5:10). The text does not say whether Shèmaʿ lived before or after this war.
 
 ## See also
 

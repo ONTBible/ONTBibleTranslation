@@ -1,0 +1,42 @@
+# Pəlatyāh、Ḥănanyāhの息子
+
+## 発音
+
+*pe-lat-YA* — *YA*を強く発音します。
+
+- *pe*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Pəlatyāh* / פְּלַטְיָה)。この名は「Yāhは逃れさせた」、危険から引き出した、という意味です。*Yāh*は**YHWH**の短い形です。
+
+## 生きのびた者の名
+
+祖父の[[Zerubbavel|Zəřubbāvèl]]は、捕らわれの家族に生まれ、[[Yerushalayim|Yəřūshālayim]]に帰って来ました。Pəlatyāhは、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]の息子の中で最初に名が挙がる人で、その帰還のあとに育ちます（*歴代誌上* 3:21）。彼は、逃れることを語る名を持っています。のちに、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代の誓約に署名する長たちの中にも、[[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh]]という人がいます。それが彼だと言えるものは何もありません。
+
+## あわせて読む
+
+家：父[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]。
+
+兄弟：[[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]、[[Refayah-descendant-de-Zerubbavel|Řəfāyāh]]、[[ʾArnan|ʾAřnān]]、[[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]]、[[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]。
+
+## 同じ名の人
+
+ほかに2人がこの名を持っています。
+
+- [[Pelatyah-chef-du-peuple-sous-Neḥemyah|Pəlatyāh、Nəḥèmyāhの時代の民の長]]
+- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh、Yishʿīの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פְּלַטְיָהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6410番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · פְּלַטְיָה
+
+この名を持つ人は何人もいます。6410番は、その全員に共通の番号です。

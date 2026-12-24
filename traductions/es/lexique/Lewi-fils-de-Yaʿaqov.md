@@ -6,19 +6,19 @@
 
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Léwī* / לֵוִי) — de *lāwāh* (*lāwāh* / לָוָה): ==unirse, juntarse a alguien==, hasta formar un solo cuerpo con él. Es [[Léʾāh]] quien da la razón, al nacer su tercer hijo: «*esta vez, mi **ʾīsh** se unirá a mí, porque le he dado a luz tres hijos*» (*ʿattāh ha-paʿam yillāwèh ʾīshī ʾélay* / עַתָּה הַפַּעַם יִלָּוֶה אִישִׁי אֵלַי), *Génesis* 29:34.
 
-Luego, un detalle que la traducción borra. Para [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], para Shimʿōn, para [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], el texto escribe ==*ella* llamó==. Solo para Léwī el verbo está en masculino: *qāřāʾ shəmō Léwī* — ==lo *llamaron*, o *él* lo llamó==. El texto no dice quién nombró a ese hijo, y la ONT no lo dice en su lugar.
+Luego, un detalle que la traducción borra. Para [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], para [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], para [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], el texto escribe ==*ella* llamó==. Solo para Léwī el verbo está en masculino: *qāřāʾ shəmō Léwī* — ==lo *llamaron*, o *él* lo llamó==. El texto no dice quién nombró a ese hijo, y la ONT no lo dice en su lugar.
 
 ## Lo que el corpus hace con él
 
-El corpus lo muestra primero ==en la violencia==. A su hermana Dīnāh la ha tomado el hijo del príncipe de [[Shekhem|Shəkhèm]]. Los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] exigen que todos los hombres de la ciudad reciban la **mīlāh**; al tercer día, cuando están con dolores, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] y Léwī entran espada en mano y matan a todos los varones (*Génesis* 34:25). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] les dice que lo han hecho odioso para los habitantes del país (*Génesis* 34:30). Ellos responden con una sola pregunta: «*¿había que tratar a nuestra hermana como a una prostituta?*» (34:31).
+El corpus lo muestra primero ==en la violencia==. A su hermana [[Dinah|Dīnāh]] la ha tomado el hijo del príncipe de [[Shekhem|Shəkhèm]]. Los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] exigen que todos los hombres de la ciudad reciban la **mīlāh**; al tercer día, cuando están con dolores, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] y Léwī entran espada en mano y matan a todos los varones (*Génesis* 34:25). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] les dice que lo han hecho odioso para los habitantes del país (*Génesis* 34:30). Ellos responden con una sola pregunta: «*¿había que tratar a nuestra hermana como a una prostituta?*» (34:31).
 
-En su lecho de muerte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] no lo ha olvidado: «*Shimʿōn y Léwī son hermanos; sus armas son instrumentos de violencia*» (*kəlé ḥāmās*). Y pronuncia: «*los repartiré en Yaʿăqov, los dispersaré en Yisřāʾél*» (*Génesis* 49:5-7). Esa dispersión se convertirá en un encargo: el de la tribu, [[Léwī]].
+En su lecho de muerte, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] no lo ha olvidado: «[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] *y Léwī son hermanos; sus armas son instrumentos de violencia*» (*kəlé ḥāmās*). Y pronuncia: «*los repartiré en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], los dispersaré en [[Yisraʾel|Yisřāʾél]]*» (*Génesis* 49:5-7). Esa dispersión se convertirá en un encargo: el de la tribu, [[Léwī]].
 
-El texto cuenta sus años, cosa que no hace con todos sus hermanos: ==ciento treinta y siete años== (*Éxodo* 6:16). Y nombra a una hija, Yōkhèvèd, ==nacida a Léwī en [[Mitsřayim]]==, que será la madre de [[ʾAhăřon]], de [[Moshèh]] y de [[Miryam-sœur-de-Mosheh|Miřyām]] (*Números* 26:59).
+El texto cuenta sus años, cosa que no hace con todos sus hermanos: ==ciento treinta y siete años== (*Éxodo* 6:16). Y nombra a una hija, [[Yokheved|Yōkhèvèd]], ==nacida a Léwī en [[Mitsřayim]]==, que será la madre de [[ʾAhăřon]], de [[Moshèh]] y de [[Miryam-sœur-de-Mosheh|Miřyām]] (*Números* 26:59).
 
 ## Lo que el Segundo Templo conservó de él
 
@@ -30,7 +30,7 @@ Su casa: [[Léʾāh]], su madre; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su pa
 
 En qué se convertirá su nombre: [[Léwī]], la tribu, y todos los **kohănīm**.
 
-El mismo **shém**, llevado por otro: Léwī, hijo de Ḥalfai, el recaudador de impuestos a quien llama [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marcos* 2:14) — el griego escribe Λευί, y es el mismo **shém**.
+El mismo **shém**, llevado por otro: Léwī, hijo de [[Ḥalfay|Ḥalfai]], el recaudador de impuestos a quien llama [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marcos* 2:14) — el griego escribe Λευί, y es el mismo **shém**.
 
 ## El mismo nombre
 
@@ -43,7 +43,7 @@ Otras dos personas lo llevan.
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí 64 veces, y la tribu ocupa en él más lugar que el hombre. En Génesis 29:32-35, tres verbos «ella llamó» están en femenino; el de Léwī está en masculino.
 - [*Libro de los Jubileos*, traducción de R. H. Charles](https://www.pseudepigrapha.com/jubilees/30.htm), capítulo 30; lo mismo los capítulos [32](https://www.pseudepigrapha.com/jubilees/32.htm) y [45](https://www.pseudepigrapha.com/jubilees/45.htm). Allí se leen la elección de su descendencia, su sueño en [[Bet-ʾEl|Béth-ʾÉl]] y la entrega de los libros.
-- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada לֵוִי. Para ellos, la raíz y el sentido del nombre siguen siendo dudosos: el vínculo con «unirse» es el que da el versículo. Otros relacionan el nombre con el de Léʾāh, o con una palabra de Arabia del Sur para un sacerdote.
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada לֵוִי. Para ellos, la raíz y el sentido del nombre siguen siendo dudosos: el vínculo con «unirse» es el que da el versículo. Otros relacionan el nombre con el de Léʾāh, o con una palabra de Arabia meridional para un sacerdote.
 
 ## Source
 

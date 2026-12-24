@@ -6,7 +6,7 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Magdīʾél* / מַגְדִּיאֵל). The name may mean “precious thing of **ʾÉl**”.
 
@@ -14,7 +14,7 @@
 
 Magdīʾél is an *ʾallūf*, a clan chief. He comes tenth in the list that closes *Genesis* 36, just before [[ʿIram|ʿĪřām]] (*Genesis* 36:43). *1 Chronicles* 1:54 names him in the same place.
 
-Among the eleven chiefs in this list, he is the only one whose name contains **ʾÉl**. In the family of [[ʾEdom|ʿÉsāw]], one of the sons, Řəʿūʾél, also has a name that ends this way. The Bible does not say from which son of ʿÉsāw Magdīʾél was descended.
+Among the eleven chiefs in this list, he is the only one whose name contains **ʾÉl**. In the family of [[ʿEsaw|ʿÉsāw]], one of the sons, [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], also has a name that ends this way. The Bible does not say from which son of [[ʿEsaw|ʿÉsāw]] Magdīʾél was descended.
 
 ## How we know this
 

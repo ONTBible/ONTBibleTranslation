@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾAřyéh* / אַרְיֵה). El nombre significa «león».
 
 ## Un león en la frase
 
-El oficial [[Peqaḥ|Pèqaḥ]] ataca al **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] en su palacio de Shoməřōn y lo mata. El versículo nombra entonces a [[ʾArgov|ʾAřgov]] y a «el León», con el artículo (*2 Reyes* 15:25). Es quizá un sobrenombre.
+El oficial [[Peqaḥ|Pèqaḥ]] ataca al **mèlèkh** [[Peqaḥyah|Pəqaḥyāh]] en su palacio de [[Shomron|Shoməřōn]] y lo mata. El versículo nombra entonces a [[ʾArgov|ʾAřgov]] y a «el León», con el artículo (*2 Reyes* 15:25). Es quizá un sobrenombre.
 
-No se sabe de qué lado estaba. Pudo morir defendiendo al **mèlèkh**, o bien ayudar a Pèqaḥ, con los cincuenta hombres de Gilʿād. El hebreo deja abiertas las dos lecturas. El nombre no vuelve en ningún otro relato.
+No se sabe de qué lado estaba. Pudo morir defendiendo al **mèlèkh**, o bien ayudar a [[Peqaḥ|Pèqaḥ]], con los cincuenta hombres de [[Gilʿad|Gilʿād]]. El hebreo deja abiertas las dos lecturas. El nombre no vuelve en ningún otro relato.
 
 ## Cómo lo sabemos
 

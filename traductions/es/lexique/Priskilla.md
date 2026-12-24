@@ -7,25 +7,25 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Priskilla* / Πρίσκιλλα). Es un nombre latino, el diminutivo de *Priska*, «la antigua». Los *Hechos* dicen Priskilla. Shāʾūl, en sus cartas, dice Priska.
+(*Priskilla* / Πρίσκιλλα). Es un nombre latino, el diminutivo de *Priska*, «la antigua». Los *Hechos* dicen Priskilla. [[Shaʾul-de-Tarsos|Shāʾūl]], en sus cartas, dice Priska.
 
 ## Ella viene de Rōmē
 
-Priskilla es la **ʾishshāh** de [[Akulas]]. Una orden del emperador ha echado de Rōmē a todos los Yəhūdīm, y la pareja se ha instalado en Korinthos. Shāʾūl se aloja y trabaja con ellos: hacen tiendas (*Hechos de los Apóstoles* 18:2-3). Luego se marchan todos juntos. La pareja se detiene en Efesos.
+Priskilla es la **ʾishshāh** de [[Akulas]]. Una orden del emperador ha echado de [[Rome|Rōmē]] a todos los [[Yehudah|Yəhūdīm]], y la pareja se ha instalado en [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] se aloja y trabaja con ellos: hacen tiendas (*Hechos de los Apóstoles* 18:2-3). Luego se marchan todos juntos. La pareja se detiene en [[Efesos]].
 
 ## Enseña a un hombre sabio
 
-Un hombre de Alexandreia, en Mitsřayim, Apollōs, llega a Efesos. Habla bien y conoce a fondo los textos de Yisřāʾél. Enseña lo que concierne a Yéshūaʿ, pero solo conoce la inmersión de Yōḥānān.
+Un hombre de [[Alexandreia]], en [[Mitsrayim|Mitsřayim]], [[Apollos|Apollōs]], llega a [[Efesos]]. Habla bien y conoce a fondo los textos de [[Yisraʾel|Yisřāʾél]]. Enseña lo que concierne a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], pero solo conoce la inmersión de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
-Priskilla y Akulas lo escuchan en la sinagoga. ==Lo toman consigo y le explican con más exactitud el camino de **ʾĔlohīm**== (*Hechos de los Apóstoles* 18:26). Apollōs parte después hacia Grecia, donde ayuda mucho a los discípulos.
+Priskilla y [[Akulas]] lo escuchan en la sinagoga. ==Lo toman consigo y le explican con más exactitud el camino de **ʾĔlohīm**== (*Hechos de los Apóstoles* 18:26). [[Apollos|Apollōs]] parte después hacia Grecia, donde ayuda mucho a los discípulos.
 
 ## Su nombre viene muchas veces primero
 
-A la pareja se la nombra seis veces, siempre juntos. Cuatro de las seis veces, Priskilla pasa delante de su marido, lo que no era la costumbre. Así ocurre cuando se trata de instruir a Apollōs. El texto no dice por qué.
+A la pareja se la nombra seis veces, siempre juntos. Cuatro de las seis veces, Priskilla pasa delante de su marido, lo que no era la costumbre. Así ocurre cuando se trata de instruir a [[Apollos|Apollōs]]. El texto no dice por qué.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] saluda a «*Priska y Akulas*», que trabajan con él y arriesgaron su vida por él (*Romanos* 16:3-4).
+[[Shaʾul-de-Tarsos|Shāʾūl]] saluda a «*Priska y [[Akulas]]*», que trabajan con él y arriesgaron su vida por él (*Romanos* 16:3-4).
 
 ## Ver también
 

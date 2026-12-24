@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Shaḥăřayim* / שַׁחֲרַיִם). El nombre viene probablemente de *shaḥař*, «la aurora», con una terminación que marca un par: «dos auroras».
 
 ## Tres mujeres y nueve hijos
 
-Shaḥăřayim es de la tribu de Binyāmin, pero tiene hijos «*en los campos de Mōʾāv*», un país vecino, al oriente del mar de la Sal. Primero despidió a dos mujeres, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] y [[Baʿaraʾ|Baʿăřāʾ]] (*1 Crónicas* 8:8). Luego [[Ḥodesh|Ḥodèsh]], su **ʾishshāh**, le da siete hijos. Todos llegan a ser jefes de familia (*1 Crónicas* 8:9-10). Ḥūshīm le había dado dos.
+Shaḥăřayim es de la tribu de [[Binyamin|Binyāmin]], pero tiene hijos «*en los campos de [[Moʾav|Mōʾāv]]*», un país vecino, al oriente del mar de la Sal. Primero despidió a dos mujeres, [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] y [[Baʿaraʾ|Baʿăřāʾ]] (*1 Crónicas* 8:8). Luego [[Ḥodesh|Ḥodèsh]], su **ʾishshāh**, le da siete hijos. Todos llegan a ser jefes de familia (*1 Crónicas* 8:9-10). [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]] le había dado dos.
 
-Nada explica por qué vive en Mōʾāv. Otros fueron allí a causa del hambre, como la familia de Noʿŏmī (*Rut* 1:1).
+Nada explica por qué vive en [[Moʾav|Mōʾāv]]. Otros fueron allí a causa del hambre, como la familia de [[Naʿomi|Noʿŏmī]] (*Rut* 1:1).
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mallūkh* / מַלּוּךְ) viene de *mālakh*, el verbo «reinar» en hebreo.
 
 ## El último nombre del versículo
 
-Mallūkh cierra la frase que presenta al cantor [[Yedutun|ʾÉthān]]: «*hijo de Qīshī, hijo de ʿAvdī, hijo de Mallūkh*» (*1 Crónicas* 6:29 (6:44)). Es, pues, su bisabuelo.
+Mallūkh cierra la frase que presenta al cantor [[Yedutun|ʾÉthān]]: «*hijo de [[Qishi|Qīshī]], hijo de [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], hijo de Mallūkh*» (*1 Crónicas* 6:29 (6:44)). Es, pues, su bisabuelo.
 
-Los otros cuatro Mallūkh de la Biblia viven todos después de la vuelta de Bāvèl, siglos más tarde. Este es el único de antes.
+Los otros cuatro Mallūkh de la Biblia viven todos después de la vuelta de [[Bavel|Bāvèl]], siglos más tarde. Este es el único de antes.
 
 ## Ver también
 

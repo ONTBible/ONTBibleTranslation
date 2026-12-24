@@ -7,13 +7,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*Tsofař* / צֹפַר). No se sabe qué significa este nombre. Es Naʿămāthī, de un lugar llamado Naʿămāh que no se sabe situar.
+(*Tsofař* / צֹפַר). No se sabe qué significa este nombre. Es [[Naʿamati|Naʿămāthī]], de un lugar llamado Naʿămāh que no se sabe situar.
 
 ## El más duro de los tres
 
-Tsofař es el último nombrado de los tres amigos que vienen a llorar con [[ʾIyyov|ʾIyyōv]] (*Job* 2:11). También habla el último, y sin suavidad. ¿ʾIyyōv se dice inocente? Tsofař lo trata de charlatán. Desea que Dios le responda en persona. Y añade: has de saber que Dios «*olvida una parte de tu falta*» (*Job* 11:6). Dicho de otro modo, deberías sufrir más.
+Tsofař es el último nombrado de los tres amigos que vienen a llorar con [[ʾIyyov|ʾIyyōv]] (*Job* 2:11). También habla el último, y sin suavidad. ¿[[ʾIyyov|ʾIyyōv]] se dice inocente? Tsofař lo trata de charlatán. Desea que Dios le responda en persona. Y añade: has de saber que Dios «*olvida una parte de tu falta*» (*Job* 11:6). Dicho de otro modo, deberías sufrir más.
 
 ## Un discurso que falta
 

@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
 (*Kəlūhū* / כְּלוּהוּ): we do not know what this name means.
 

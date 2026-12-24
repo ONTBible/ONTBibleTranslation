@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל) termina en **ʾÉl**, Dios. No se sabe qué significa el principio.
 
 ## Los hombres de Nəvō
 
-Nəvō es probablemente una ciudad. La lista de la primera vuelta de Bāvèl la cita justo después de Béth-ʾÉl y ʿAy, otras dos ciudades, y solo le da 52 hombres (*Esdras* 2:28-29). Siete de sus hombres se casaron después con extranjeras. Yəʿīʾél es el primero de los siete, delante de [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] (*Esdras* 10:43). Un [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|hombre]] del mismo nombre volvió con ʿÈzřāʾ, pero en otra familia (*Esdras* 8:13).
+[[Nevo|Nəvō]] es probablemente una ciudad. La lista de la primera vuelta de [[Bavel|Bāvèl]] la cita justo después de [[Bet-ʾEl|Béth-ʾÉl]] y [[ʿAi|ʿAy]], otras dos ciudades, y solo le da 52 hombres (*Esdras* 2:28-29). Siete de sus hombres se casaron después con extranjeras. Yəʿīʾél es el primero de los siete, delante de [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] (*Esdras* 10:43). Un [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|hombre]] del mismo nombre volvió con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], pero en otra familia (*Esdras* 8:13).
 
 ## El mismo nombre
 

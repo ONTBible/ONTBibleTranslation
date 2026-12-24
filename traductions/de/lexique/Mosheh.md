@@ -25,7 +25,7 @@ Beides kann zusammen bestehen: ein Name von dort, ==den das Hebräische auf sein
 
 Vor dem brennenden Strauch ruft ihn **YHWH**, und er sucht nach Ausreden. Ich bin kein Mann der Worte, sagt er, „*mein Mund ist schwer, und meine Zunge ist schwer*“ (*Exodus* 4:10). Und zum Schluss: Schick, wen du willst (4:13).
 
-==Er ist achtzig Jahre alt, als er mit Pařʿoh spricht== (7:7).
+==Er ist achtzig Jahre alt, als er mit [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] spricht== (7:7).
 
 Das Buch *Numeri* wird sagen, dass er **ʿānāw** war wie kein anderer, der am tiefsten Gebeugte aller Menschen (12:3). Und er hat teuer bezahlt. Eines Tages in der Wüste sagt **YHWH** ihm, er soll zum Felsen ==sprechen==, damit er Wasser gibt. Er ==schlägt== ihn, zweimal. Das Wasser kommt, aber er wird das Land nicht betreten (*Numeri* 20:8-12).
 
@@ -41,7 +41,7 @@ Und doch sagt dasselbe Buch, dass **YHWH** mit ihm „*von Angesicht zu Angesich
 
 Er stirbt im Land [[Mōʾāv]], mit hundertzwanzig Jahren, das Auge noch klar. Er hat das Land von weitem gesehen. Er ist in einem Tal begraben, und „*niemand hat sein Grab gekannt bis auf diesen Tag*“ (*Deuteronomium* 34:6-7).
 
-„*In Yisřāʾél ist kein **nāvīʾ** mehr aufgestanden wie Moshèh, den **YHWH** von Angesicht zu Angesicht gekannt hat*“ (34:10).
+„*In [[Yisraʾel|Yisřāʾél]] ist kein **nāvīʾ** mehr aufgestanden wie Moshèh, den **YHWH** von Angesicht zu Angesicht gekannt hat*“ (34:10).
 
 ## Siehe auch
 

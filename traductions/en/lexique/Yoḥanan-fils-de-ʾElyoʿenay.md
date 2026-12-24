@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן). The name means “**YHWH** has shown his favor”.
 
 ## A name already read higher up
 
-The list of Dāwid's descendants contains two Yōḥānān. One is the firstborn of king Yoʾshiyyāhū, and we never see him reign (*1 Chronicles* 3:15). The other, this one, comes nine verses later, several generations after the captivity in Bāvèl. He is the fifth of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], between ʿAqqūv and [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] (*1 Chronicles* 3:24).
+The list of [[Dawid|Dāwid]]'s descendants contains two Yōḥānān. One is the firstborn of king [[Yoʾshiyyahu|Yoʾshiyyāhū]], and we never see him reign (*1 Chronicles* 3:15). The other, this one, comes nine verses later, several generations after the captivity in [[Bavel|Bāvèl]]. He is the fifth of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], between [[ʿAqquv-fils-de-ʾElyoʿenay|ʿAqqūv]] and [[Delayah-fils-de-ʾElyoʿenay|Dəlāyāh]] (*1 Chronicles* 3:24).
 
 ## See also
 
@@ -23,13 +23,14 @@ Brothers: [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]], [[ʾElyashiv-fils-de-ʾE
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]

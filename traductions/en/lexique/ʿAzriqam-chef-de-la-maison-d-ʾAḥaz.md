@@ -9,13 +9,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʿAzřīqām* / עַזְרִיקָם). We hear *ʿézèř*, “help”, at the beginning of the name. The meaning of the whole is not certain.
 
 ## Killed in war
 
-In the time of the **mèlèkh** [[ʾAḥaz|ʾĀḥāz]], the armies of the northern kingdom invade Yəhūdāh. ʿAzřīqām is “*the head of the house*”: he directs everything to do with the palace. [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], a fighting man of ʾÈfřayim, kills him. The same man also kills a son of the **mèlèkh** and the second man of the kingdom (*2 Chronicles* 28:7). The court thus loses three of the men closest to the throne.
+In the time of the **mèlèkh** [[ʾAḥaz|ʾĀḥāz]], the armies of the northern kingdom invade [[Yehudah|Yəhūdāh]]. ʿAzřīqām is “*the head of the house*”: he directs everything to do with the palace. [[Zikhri-gibbor-d-ʾEfrayim|Zikhřī]], a fighting man of [[ʾEfrayim|ʾÈfřayim]], kills him. The same man also kills a son of the **mèlèkh** and the second man of the kingdom (*2 Chronicles* 28:7). The court thus loses three of the men closest to the throne.
 
 ## The same name
 

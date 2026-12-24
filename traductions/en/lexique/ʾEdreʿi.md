@@ -8,11 +8,11 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈdřèʿī* / אֶדְרֶעִי) — ==the etymology is not known==, and the ONT does not lend it one. The name has come down through the centuries: the town of Derʿa, in the south of Syria, still bears it, and it is the one identified with ʾÈdřèʿī.
 
-Another town has the same name, among the sons of Naftālī (*Joshua* 19:37). It is not this one.
+Another town has the same name, among the sons of [[Naftali|Naftālī]] (*Joshua* 19:37). It is not this one.
 
 ## The place
 
@@ -22,11 +22,11 @@ A town of the [[Bāshān]], the high basalt plateau ==east of the [[Yařdén]]==
 
 When [[Yisřāʾél]] goes up by the road of the [[Bāshān]], [[ʿŌg]] comes out to meet it, he and all his people, ==for the battle at ʾÈdřèʿī== (*Numbers* 21:33). And **YHWH** says to [[Moshèh]]: “*do not fear him, for I have given him into your hands, him, all his people and his land*” (21:34). [[ʿŌg]] is beaten there, and sixty fortified towns are taken (*Deuteronomy* 3:4-5).
 
-The text says why this king carried weight: “*only* [[ʿŌg]]*, king of the* [[Bāshān]]*, was left of the rest of the* **řəfāʾīm**”. People were still shown his iron bed at Řabbāh, among the sons of [[ʿAmmōn]]: nine cubits long (*Deuteronomy* 3:11). ==ʾÈdřèʿī is the place where the last king descended from the **řəfāʾīm** falls.==
+The text says why this king carried weight: “*only* [[ʿŌg]]*, king of the* [[Bāshān]]*, was left of the rest of the* **řəfāʾīm**”. People were still shown his iron bed at [[Rabbah|Řabbāh]], among the sons of [[ʿAmmōn]]: nine cubits long (*Deuteronomy* 3:11). ==ʾÈdřèʿī is the place where the last king descended from the **řəfāʾīm** falls.==
 
 ## A tablet from Ugarit
 
-At Ugarit, on the coast, to the north of the land, a tablet names a god, Rapiʾu, whose name comes from the same root as the **řəfāʾīm**. It links him to two names, *ʿṯtrt* and *hdrʿy*. Many read ʿAshtāřōth and ʾÈdřèʿī here; others doubt it. If the reading holds, the neighbors already tied these two towns to the **řəfāʾīm**, as the Torah ties [[ʿŌg]] to them. The ONT points it out, and draws nothing more from it.
+At Ugarit, on the coast, to the north of the land, a tablet names a god, Rapiʾu, whose name comes from the same root as the **řəfāʾīm**. It links him to two names, *ʿṯtrt* and *hdrʿy*. Many read [[ʿAshtarot|ʿAshtāřōth]] and ʾÈdřèʿī here; others doubt it. If the reading holds, the neighbors already tied these two towns to the **řəfāʾīm**, as the *Tōřāh* ties [[ʿŌg]] to them. The ONT points it out, and draws nothing more from it.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīnādāv* / אֲחִינָדָב). El nombre significa «mi hermano es noble».
 
-## En Maḥănāyim
+## En Maḥănayim
 
-ʾĂḥīnādāv, hijo de [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ]], es el séptimo de los doce administradores de [[Shelomoh|Shəlomoh]]. En hebreo bastan cuatro palabras para él: su nombre, el de su padre y su ciudad, Maḥănāyim (*1 Reyes* 4:14).
+ʾĂḥīnādāv, hijo de [[ʿIddoʾ-pere-d-ʾAḥinadav|ʿIddoʾ]], es el séptimo de los doce administradores de [[Shelomoh|Shəlomoh]]. En hebreo bastan cuatro palabras para él: su nombre, el de su padre y su ciudad, [[Maḥanayim|Maḥănayim]] (*1 Reyes* 4:14).
 
-La ciudad tiene una historia. Es allí donde se había refugiado Dāwid cuando su hijo ʾAvshālōm tomó las armas contra él (*2 Samuel* 17:24). Una generación más tarde, envía su parte de comida a la mesa de Shəlomoh.
+La ciudad tiene una historia. Es allí donde se había refugiado [[Dawid|Dāwid]] cuando su hijo [[ʾAvshalom|ʾAvshālōm]] tomó las armas contra él (*2 Samuel* 17:24). Una generación más tarde, envía su parte de comida a la mesa de [[Shelomoh|Shəlomoh]].
 
 ## Ver también
 

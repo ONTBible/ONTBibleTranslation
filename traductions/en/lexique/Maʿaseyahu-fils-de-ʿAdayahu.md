@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of **YHWH**”.
 
 ## The day of the crown
 
-Maʿăséyāhū, son of [[ʿAdayahu|ʿĂdāyāhū]], commands a hundred soldiers. With four other officers, he binds himself to the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chronicles* 23:1). They want to make Yōʾāsh reign, a seven-year-old boy hidden in the Temple.
+Maʿăséyāhū, son of [[ʿAdayahu|ʿĂdāyāhū]], commands a hundred soldiers. With four other officers, he binds himself to the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] (*2 Chronicles* 23:1). They want to make [[Yoʾash|Yōʾāsh]] reign, a seven-year-old boy hidden in the Temple.
 
 The child is brought out. The crown is put on him, oil is poured over him, and all cry: “*Long live the **mèlèkh**!*” (*2 Chronicles* 23:11). At the end, the commanders of a hundred go down with him from the Temple and seat him on the throne (*2 Chronicles* 23:20).
 

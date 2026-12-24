@@ -7,21 +7,21 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) — de *ḥānan* (חָנַן), inclinarse hacia alguien: ==**YHWH** se ha inclinado==. ==Es el mismo **shém**== que el de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, el que sumerge]], el de [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]], y el de los Yōḥānān del texto hebreo.
 
 ## Un nombre, y nada más
 
-Él mismo no aparece nunca. Solo se lo conoce por su hijo, y únicamente en genitivo: ==«de Yōḥānān»==, el nombre de un padre. El día en que Shimʿōn es llevado ante [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], este lo mira y le dice: «*tú eres Shimʿōn, el hijo de Yōḥānān; serás llamado Kéfāʾ*» (*Juan* 1:42). El nombre nuevo se da en el momento en que el antiguo se dice entero, con el padre.
+Él mismo no aparece nunca. Solo se lo conoce por su hijo, y únicamente en genitivo: ==«de Yōḥānān»==, el nombre de un padre. El día en que [[Kefaʾ|Shimʿōn]] es llevado ante [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], este lo mira y le dice: «*tú eres [[Kefaʾ|Shimʿōn]], el hijo de Yōḥānān; serás llamado [[Kefaʾ|Kéfāʾ]]*» (*Juan* 1:42). El nombre nuevo se da en el momento en que el antiguo se dice entero, con el padre.
 
-Al final de la misma *bəsōřāh*, a orillas del lago, Yéshūaʿ vuelve a aquel nombre. Tres veces pregunta: «*Shimʿōn, hijo de Yōḥānān, ¿me amas?*» (*Juan* 21:15-17) — no Kéfāʾ, sino el nombre de nacimiento, con el padre. El texto no dice por qué tres veces; ha contado, tres capítulos antes, tres negaciones en el patio (*Juan* 18:17, 25, 27).
+Al final de la misma *bəsōřāh*, a orillas del lago, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vuelve a aquel nombre. Tres veces pregunta: «[[Kefaʾ|Shimʿōn]]*, hijo de Yōḥānān, ¿me amas?*» (*Juan* 21:15-17) — no [[Kefaʾ|Kéfāʾ]], sino el nombre de nacimiento, con el padre. El texto no dice por qué tres veces; ha contado, tres capítulos antes, tres negaciones en el patio (*Juan* 18:17, 25, 27).
 
 ## Yōḥānān, o Yōnāh
 
-Los textos no concuerdan sobre este nombre. *Mateo* llama a Shimʿōn *Bař-Yōnāh*, «hijo de Yōnāh», en arameo (*Mateo* 16:17). Y el texto griego llamado bizantino, el del mayor número de manuscritos, lleva *Yōnāh* también en *Juan*, en los cuatro lugares (*Juan* 1:42; 21:15, 16, 17). Las ediciones basadas en los manuscritos más antiguos escriben allí Ἰωάννου, «de Yōḥānān».
+Los textos no concuerdan sobre este nombre. *Mateo* llama a [[Kefaʾ|Shimʿōn]] [[Kefaʾ|Bař-Yōnāh]], «hijo de [[Yonah|Yōnāh]]», en arameo (*Mateo* 16:17). Y el texto griego llamado bizantino, el del mayor número de manuscritos, lleva *Yōnāh* también en *Juan*, en los cuatro lugares (*Juan* 1:42; 21:15, 16, 17). Las ediciones basadas en los manuscritos más antiguos escriben allí Ἰωάννου, «de Yōḥānān».
 
-Dos lecturas: dos nombres para un mismo hombre, o *Yōnāh* entendido como una forma breve de *Yōḥānān*. Los dos nombres se mezclaban, en efecto, en griego: una parte de los manuscritos de la Septuaginta escribe *Iōnas* por un Yəhōḥānān, en *1 Crónicas* 26:3. ==La ONT no decide.== *Yōnāh*, la paloma, es el nombre del **nāvīʾ** al que el mar devuelve.
+Dos lecturas: dos nombres para un mismo hombre, o *Yōnāh* entendido como una forma breve de *Yōḥānān*. Los dos nombres se mezclaban, en efecto, en griego: una parte de los manuscritos de la Septuaginta escribe *Iōnas* por un [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]], en *1 Crónicas* 26:3. ==La ONT no decide.== *Yōnāh*, la paloma, es el nombre del **nāvīʾ** al que el mar devuelve.
 
 ## Ver también
 
@@ -33,13 +33,14 @@ El **nāvīʾ** cuyo nombre le da *Mateo*: [[Yōnāh]].
 
 ## El mismo nombre
 
-Otras once personas lo llevan.
+Otras doce personas lo llevan.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, arquero de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la familia del kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, hijo de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, hijo de Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]

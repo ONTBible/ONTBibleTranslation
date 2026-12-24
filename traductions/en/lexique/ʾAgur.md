@@ -8,23 +8,23 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*ʾĀgūř* / אָגוּר) — a name that has only one bearer, and that only one verse gives: “*words of ʾĀgūř, son of Yāqèh*” (*Proverbs* 30:1).
+(*ʾĀgūř* / אָגוּר) — a name that has only one bearer, and that only one verse gives: “*words of ʾĀgūř, son of [[Yaqeh|Yāqèh]]*” (*Proverbs* 30:1).
 
 It has the form of a passive participle of *ʾāgař*, ==to gather== — the verb of the ant that gathers its food at harvest time (*Proverbs* 6:8). ʾĀgūř would be “the one who is gathered”, or “taken in”. Others think of an Arabic and Aramaic word that means ==the hired man==. The text does not explain it.
 
-The rabbinic commentators, later, will see in it another name of [[Shelomoh|Shəlomoh]], the one who gathered the Torah, then rejected it. The chapter itself does not name Shəlomoh.
+The rabbinic commentators, later, will see in it another name of [[Shelomoh|Shəlomoh]], the one who gathered the *tōřāh*, then rejected it. The chapter itself does not name [[Shelomoh|Shəlomoh]].
 
 ## A verse that can be read in two ways
 
 The first verse is one of the most debated of the book, and we need to see why.
 
-After the name comes *ha-massāʾ*. It is ==“the oracle”== — literally, the burden that one carries — or it is ==“the Massaʾite”==: Massāʾ is a son of [[Yishmāʿéʾl]] (*Genesis* 25:14). ʾĀgūř would then be a sage who is not from [[Yisřāʾél]]. The next chapter raises the same question: it opens on the words of Ləmūʾél, *mèlèkh massāʾ*, “king, an oracle” or “king of Massāʾ” (*Proverbs* 31:1). Both readings are possible, and the text does not decide.
+After the name comes *ha-massāʾ*. It is ==“the oracle”== — literally, the burden that one carries — or it is ==“the [[Massaʾ-fils-de-Yishmaʿeʾl|Massaʾite]]”==: [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]] is a son of [[Yishmāʿéʾl]] (*Genesis* 25:14). ʾĀgūř would then be a sage who is not from [[Yisřāʾél]]. The next chapter raises the same question: it opens on the words of [[Lemuʾel|Ləmūʾél]], *mèlèkh massāʾ*, “king, an oracle” or “king of [[Massaʾ-fils-de-Yishmaʿeʾl|Massāʾ]]” (*Proverbs* 31:1). Both readings are possible, and the text does not decide.
 
 Then: *nəʾum ha-gèvèř* — “word of the man”. It is the formula that opens the oracles of [[Bilʿām]] (*Numbers* 24:3) and the last words of [[Dāwid]] (*2 Samuel* 23:1). The text gives ʾĀgūř the same opening as theirs, and the same word: **gèvèř**.
 
-Finally: *lə-ʾĪthīʾél, lə-ʾĪthīʾél wə-ʾUkhāl*. These are two names, those to whom he speaks — or, dividing the same letters in another way, “*I have worn myself out, O* **ʾÉl**, *I have worn myself out, and I am at an end*”. ==The letters carry both.==
+Finally: *lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]], lə-[[ʾItiʾel-à-qui-parle-ʾAgur|ʾĪthīʾél]] wə-[[ʾUkhal|ʾUkhāl]]*. These are two names, those to whom he speaks — or, dividing the same letters in another way, “*I have worn myself out, O* **ʾÉl**, *I have worn myself out, and I am at an end*”. ==The letters carry both.==
 
 ## The man who does not know
 
@@ -48,7 +48,7 @@ What he admits he does not have: **ḥokhmāh**. The one whom tradition recogniz
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it only once, in *Proverbs* 30:1.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אָגוּר. “*Perhaps the hired man*”; others: “*the one who gathers*”.
-- [*Shəmōth Rabbāh* 6:1](https://www.sefaria.org/Shemot_Rabbah.6.1) and [Rashi on *Proverbs* 30:1](https://www.sefaria.org/Rashi_on_Proverbs.30.1): ʾĀgūř is Shəlomoh, who gathered the words of the Torah and rejected them. Both texts are much later than the book.
+- [*Shəmōth Rabbāh* 6:1](https://www.sefaria.org/Shemot_Rabbah.6.1) and [Rashi on *Proverbs* 30:1](https://www.sefaria.org/Rashi_on_Proverbs.30.1): ʾĀgūř is Shəlomoh, who gathered the words of the *tōřāh* and rejected them. Both texts are much later than the book.
 
 ## Source
 

@@ -6,13 +6,13 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*Sāřāf* / שָׂרָף). El nombre significa «ardiente». La misma palabra designa la serpiente que Moshèh modela en el desierto (*Números* 21:8), y los seres de seis alas que ve Yəshaʿyāhū (*Isaías* 6:2).
+(*Sāřāf* / שָׂרָף). El nombre significa «ardiente». La misma palabra designa la serpiente que [[Mosheh|Moshèh]] modela en el desierto (*Números* 21:8), y los seres de seis alas que ve [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 6:2).
 
 ## Con Yōʾāsh, en Mōʾāv
 
-Sāřāf desciende de [[Shelah|Shélāh]], el hijo de Yəhūdāh. Una línea lo une a [[Yoʾash-fils-de-Shelah|Yōʾāsh]] y al país de Mōʾāv. Los dos fueron allí los amos, o bien encontraron allí a sus mujeres: el hebreo permite las dos lecturas (*1 Crónicas* 4:22). El resto de la historia se ha perdido.
+Sāřāf desciende de [[Shelah|Shélāh]], el hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Una línea lo une a [[Yoʾash-fils-de-Shelah|Yōʾāsh]] y al país de [[Moʾav|Mōʾāv]]. Los dos fueron allí los amos, o bien encontraron allí a sus mujeres: el hebreo permite las dos lecturas (*1 Crónicas* 4:22). El resto de la historia se ha perdido.
 
 ## Ver también
 

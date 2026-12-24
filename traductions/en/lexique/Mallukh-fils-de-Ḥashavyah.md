@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mallūkh* / מַלּוּךְ) comes from *mālakh*, the verb “to reign” in Hebrew.
 
 ## The last name in the verse
 
-Mallūkh closes the sentence that introduces the singer [[Yedutun|ʾÉthān]]: “*son of Qīshī, son of ʿAvdī, son of Mallūkh*” (*1 Chronicles* 6:29 (6:44)). So he is his great-grandfather.
+Mallūkh closes the sentence that introduces the singer [[Yedutun|ʾÉthān]]: “*son of [[Qishi|Qīshī]], son of [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], son of Mallūkh*” (*1 Chronicles* 6:29 (6:44)). So he is his great-grandfather.
 
-The four other men named Mallūkh in the Bible all live after the return from Bāvèl, centuries later. This one is the only one from before.
+The four other men named Mallūkh in the Bible all live after the return from [[Bavel|Bāvèl]], centuries later. This one is the only one from before.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
-(*Mīshāʾél* / מִישָׁאֵל). El nombre es una pregunta: «¿Quién es lo que Dios es?» No se espera respuesta, porque nadie es como él. En Bāvèl lo llamarán Méshakh.
+(*Mīshāʾél* / מִישָׁאֵל). El nombre es una pregunta: «¿Quién es lo que Dios es?» No se espera respuesta, porque nadie es como él. En [[Bavel|Bāvèl]] lo llamarán Méshakh.
 
 ## Diez días de legumbres
 
-Mīshāʾél es uno de los cuatro muchachos de Yəhūdāh elegidos para el palacio de Bāvèl (*Daniel* 1:6). Los alimentan bien: la carne y el vino vienen de la mesa del rey. [[Daniyyeʾl|Dāniyyéʾl]] no quiere mancharse con eso, y sus amigos lo siguen.
+Mīshāʾél es uno de los cuatro muchachos de [[Yehudah|Yəhūdāh]] elegidos para el palacio de [[Bavel|Bāvèl]] (*Daniel* 1:6). Los alimentan bien: la carne y el vino vienen de la mesa del rey. [[Daniyyeʾl|Dāniyyéʾl]] no quiere mancharse con eso, y sus amigos lo siguen.
 
 Proponen una prueba: diez días de legumbres y agua, y luego se comparará (*Daniel* 1:12-13). Al cabo de los diez días, tienen mejor aspecto que todos los demás. Los dejan comer como quieren.
 
@@ -25,7 +25,7 @@ Mīshāʾél entra, pues, al servicio del rey. Más tarde comparte con sus compa
 
 ## La pregunta del rey
 
-Convertido en responsable en la provincia, Méshakh se niega a inclinarse ante la estatua de oro que el rey acaba de levantar. [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]] y ʿĂzařyāh se niegan también. El rey los hace venir, furioso. Los amenaza con el horno y les pregunta: «*¿Qué dios los librará de mi mano?*» (*Daniel* 3:15).
+Convertido en responsable en la provincia, Méshakh se niega a inclinarse ante la estatua de oro que el rey acaba de levantar. [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]] y [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]] se niegan también. El rey los hace venir, furioso. Los amenaza con el horno y les pregunta: «*¿Qué dios los librará de mi mano?*» (*Daniel* 3:15).
 
 El nombre de Mīshāʾél ya hacía una pregunta sobre Dios. Los tres hombres responden a una sola voz: «*No necesitamos responderte sobre eso*» (*Daniel* 3:16).
 

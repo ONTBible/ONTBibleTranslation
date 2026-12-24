@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 This is not a name. It is a building.
 
@@ -26,11 +26,11 @@ Look at who receives a name in these chapters, and the silence becomes audible.
 
 [[Malkī-Tsèdèq]] is named, and his **shém** can be read: **mèlèkh** and **tsèdèq**. [[Kedorlaʿomer|Kədořlāʿomèř]] is named, and [[ʾAmřāfèl]], and [[ʾAřyōkh]], and [[Tidʿāl]] — four kings from the east whose names the story had no need to keep, and who bear them. [[Bèřaʿ]] and [[Biřshaʿ]] are named, and in their *shémōth* people have heard **řaʿ** and **řāshāʿ**, without the text saying so.
 
-The king of [[Mitsřayim]] is not. In *Genesis* and in *Exodus*, ==no Pařʿoh bears a name==. Neither the one who takes [[Sarai|Sāřay]], nor the one who raises Yōséf up, nor the “*new king*” of *Exodus* 1:8, nor the one to whom [[Moshèh]] speaks.
+The king of [[Mitsřayim]] is not. In *Genesis* and in *Exodus*, ==no Pařʿoh bears a name==. Neither the one who takes [[Sarai|Sāřay]], nor the one who raises [[Yosef-fils-de-Yaʿaqov|Yōséf]] up, nor the “*new king*” of *Exodus* 1:8, nor the one to whom [[Moshèh]] speaks.
 
-Later, two will have one: Pařʿoh Nəkhoh, who goes up toward the Euphrates (*2 Kings* 23:29), and Pařʿoh Ḥofřaʿ (*Jeremiah* 44:30).
+Later, two will have one: [[Nekho|Pařʿoh]] [[Nekho|Nəkhoh]], who goes up toward the Euphrates (*2 Kings* 23:29), and Pařʿoh [[Parʿoh-Ḥofraʿ-au-temps-de-Tsidqiyyahu|Ḥofřaʿ]] (*Jeremiah* 44:30).
 
-The silence of the first books may be nothing more than ==Egyptian usage==. In Egypt too, people long said simply “Pharaoh”: the personal name is added to the title only from about the tenth century on. The two kings who are named come after that. The text does not say why it is silent.
+The silence of the first books may be nothing more than ==Egyptian usage==. In [[Mitsrayim|Mitsřayim]] too, people long said simply “Pharaoh”: the personal name is added to the title only from about the tenth century on. The two kings who are named come after that. The text does not say why it is silent.
 
 But this silence has an effect, and it can be read. The one who asks “*who is **YHWH**, that I should listen to his voice?*” (*Exodus* 5:2) has no name himself. He is ==his house==. And the name he says he does not know is written.
 
@@ -42,7 +42,7 @@ It is brief and it sets the tone.
 
 The echo is in the consonants, and it survives no translation. שָׂרֵי, “the **sāřīm** of”, and שָׂרַי, the **shém** of [[Sarai|Sāřay]], are written ==with the same three letters==. The link of her **shém** with *sař* is the most common explanation, not a certainty. The echo is there on the page.
 
-Then the house is struck: “**YHWH** *struck Pařʿoh with great* nəgāʿīm*, and his house*” (*Genesis* 12:17). The word (*nègaʿ* / נֶגַע) will come back in the singular for ==the last blow== struck against this same country, generations later: “*one more* nègaʿ*, I will bring it on Pařʿoh and on [[Mitsřayim]]*” (*Exodus* 11:1). ==The first Pařʿoh of the corpus already undergoes, on a small scale, what the last will undergo on a large one.==
+Then the house is struck: “**YHWH** *struck [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] with great* nəgāʿīm*, and his house*” (*Genesis* 12:17). The word (*nègaʿ* / נֶגַע) will come back in the singular for ==the last blow== struck against this same country, generations later: “*one more* nègaʿ*, I will bring it on [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] and on [[Mitsřayim]]*” (*Exodus* 11:1). ==The first [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] of the corpus already undergoes, on a small scale, what the last will undergo on a large one.==
 
 ## See also
 

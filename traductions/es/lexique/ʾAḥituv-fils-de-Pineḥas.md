@@ -9,23 +9,23 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥitūv* / אֲחִטוּב). El nombre significa «mi hermano es bondad». *Tūv*, la bondad, es de la familia de **tōv**.
 
 ## El hermano de ʾĪ-Khāvōd
 
-ʾĂḥitūv es el nieto de [[ʿEli-kohen-à-Shiloh|ʿÉlī]], el viejo **kohén** de Shiloh. Su padre [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] murió el día en que los Pəlishtīm tomaron el arca, el cofre de **YHWH**. Su madre murió al dar a luz a su hermano [[ʾI-Khavod|ʾĪ-Khāvōd]], si es que tienen la misma madre.
+ʾĂḥitūv es el nieto de [[ʿEli-kohen-à-Shiloh|ʿÉlī]], el viejo **kohén** de [[Shiloh]]. Su padre [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] murió el día en que los [[Pelishtim|Pəlishtīm]] tomaron el arca, el cofre de **YHWH**. Su madre murió al dar a luz a su hermano [[ʾI-Khavod|ʾĪ-Khāvōd]], si es que tienen la misma madre.
 
 ## Hijos kohănīm
 
-En tiempos de Shāʾūl, un hijo de ʾĂḥitūv, ʾĂḥiyyāh, lleva el *ʾéfōd*, la prenda del **kohén**, en el campamento (*1 Samuel* 14:3). Otro pasaje nombra a [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], «*hijo de ʾĂḥitūv*», **kohén** en Nov (*1 Samuel* 22:9). ¿Es el mismo hombre con dos nombres, o dos hermanos? El texto no decide.
+En tiempos de [[Shaʾul-fils-de-Qish|Shāʾūl]], un hijo de ʾĂḥitūv, [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiyyāh]], lleva el *ʾéfōd*, la prenda del **kohén**, en el campamento (*1 Samuel* 14:3). Otro pasaje nombra a [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]], «*hijo de ʾĂḥitūv*», **kohén** en [[Nov]] (*1 Samuel* 22:9). ¿Es el mismo hombre con dos nombres, o dos hermanos? El texto no decide.
 
 ## La casa de ʾĂḥitūv golpeada
 
-ʾĂḥīmèlèkh dio pan y una espada a Dāwid, que huía. [[Doʾeg|Doʾég]] lo denuncia. Shāʾūl hace venir al **kohén** y ni siquiera lo llama por su nombre: «*Escucha, pues, hijo de ʾĂḥitūv*» (*1 Samuel* 22:12).
+[[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] dio pan y una espada a [[Dawid|Dāwid]], que huía. [[Doʾeg|Doʾég]] lo denuncia. [[Shaʾul-fils-de-Qish|Shāʾūl]] hace venir al **kohén** y ni siquiera lo llama por su nombre: «*Escucha, pues, hijo de ʾĂḥitūv*» (*1 Samuel* 22:12).
 
-==Ochenta y cinco **kohănīm** son matados ese día== (*1 Samuel* 22:18). Un solo nieto de ʾĂḥitūv escapa, [[ʾEvyatar|ʾÈvyāthāř]], y se reúne con Dāwid.
+==Ochenta y cinco **kohănīm** son matados ese día== (*1 Samuel* 22:18). Un solo nieto de ʾĂḥitūv escapa, [[ʾEvyatar|ʾÈvyāthāř]], y se reúne con [[Dawid|Dāwid]].
 
 ## Ver también
 

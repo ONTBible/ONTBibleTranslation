@@ -7,7 +7,7 @@
 - *h*: a real breath, as in “house”.
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*Mahaway* / מהוי) — the etymology is not certain in the Aramaic fragments. He is the son of [[Bařaqel]]. The **gibbarayaʾ** call him and send him to carry their question: that is why the ONT names him ==their **malʾākh**==, the one they send.
 
@@ -15,7 +15,7 @@
 
 And this title touches ==the heart of the matter==. A **malʾākh** is defined by the sending, not by his nature. The one from **YHWH** comes down with an act to accomplish. Here, ==the sending starts from below==, without any mandate, and it goes up.
 
-Here is what the Aramaic fragments from Qumran let us read. The **gibbarayaʾ** have had dreams that frighten them. They call Mahaway, they beg him, and they send him ==to [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]==, the scribe, so that he may say what the dreams mean. He rises into the air like the strong winds. He flies, ==with his hands, like the eagles==. He leaves the inhabited lands behind him and crosses the great desert. Ḥănōkh sees him, and calls him. It is the second time he has come.
+Here is what the Aramaic fragments from Qumran let us read. The **gibbarayaʾ** have had dreams that frighten them. They call Mahaway, they beg him, and they send him ==to [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]==, the scribe, so that he may say what the dreams mean. He rises into the air like the strong winds. He flies, ==with his hands, like the eagles==. He leaves the inhabited lands behind him and crosses the great desert. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] sees him, and calls him. It is the second time he has come.
 
 The rest is lost, and the ONT has restored it: the places where the path is lost, the dwelling ==far from the assembly of the violent==, and the way Mahaway speaks to the scribe, ==not as one calls on a diviner of the nations==.
 
@@ -25,7 +25,7 @@ So those who broke the domains send one of their own ==to ask for a verdict==. I
 
 ## See also
 
-His father: [[Bařaqel]], one of the **ʿīřīn**. A fragment has him say: “*Bařaqel, my father, was with me*”.
+His father: [[Bařaqel]], one of the **ʿīřīn**. A fragment has him say: “[[Baraqel|Bařaqel]]*, my father, was with me*”.
 
 Those who send him: the **gibbarayaʾ**, among them [[ʾOhyah]] and [[Hahyah]].
 

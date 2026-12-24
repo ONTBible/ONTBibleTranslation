@@ -2,19 +2,19 @@
 
 ## Una disputa en el campamento
 
-Se conoce el nombre de su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], hija de [[Divri|Divřī]], de la tribu de Dān. Se sabe que su padre es un hombre de Mitsřayim. De él, el texto no da el nombre.
+Se conoce el nombre de su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], hija de [[Divri|Divřī]], de la tribu de [[Dan|Dān]]. Se sabe que su padre es un hombre de [[Mitsrayim|Mitsřayim]]. De él, el texto no da el nombre.
 
-El pueblo está en el desierto. Él sale en medio de los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] y se pelea en el campamento con un hombre de Yisřāʾél (*Levítico* 24:10). No se sabe sobre qué es la disputa.
+El pueblo está en el desierto. Él sale en medio de los hijos de [[Yisraʾel|Yisřāʾél]] y se pelea en el campamento con un hombre de [[Yisraʾel|Yisřāʾél]] (*Levítico* 24:10). No se sabe sobre qué es la disputa.
 
 ## El **Shém**
 
-En plena pelea, «*el hijo de la mujer de Yisřāʾél pronunció el **Shém** y lo maldijo*» (*Levítico* 24:11). El **Shém** es el nombre de **YHWH**. El versículo no repite sus palabras.
+En plena pelea, «*el hijo de la mujer de [[Yisraʾel|Yisřāʾél]] pronunció el **Shém** y lo maldijo*» (*Levítico* 24:11). El **Shém** es el nombre de **YHWH**. El versículo no repite sus palabras.
 
 Lo llevan ante [[Mosheh|Moshèh]] y lo encierran. Nadie sabe qué hacer con él: se espera a que **YHWH** lo diga.
 
 ## Fuera del campamento
 
-La respuesta llega. Todos los que lo oyeron pondrán las manos sobre su cabeza, luego toda la asamblea le arrojará piedras (*Levítico* 24:14). La regla valdrá para todos, «*el extranjero igual que el nacido en el país*» (*Levítico* 24:16). Él, cuyo padre era de Mitsřayim, está en el límite entre los dos.
+La respuesta llega. Todos los que lo oyeron pondrán las manos sobre su cabeza, luego toda la asamblea le arrojará piedras (*Levítico* 24:14). La regla valdrá para todos, «*el extranjero igual que el nacido en el país*» (*Levítico* 24:16). Él, cuyo padre era de [[Mitsrayim|Mitsřayim]], está en el límite entre los dos.
 
 Lo sacan del campamento, y lo matan a pedradas (*Levítico* 24:23).
 

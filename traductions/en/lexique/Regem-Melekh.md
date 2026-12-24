@@ -9,13 +9,13 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Řègèm Mèlèkh* / רֶגֶם מֶלֶךְ). The second word is **mèlèkh**, king. We do not know what the first one means. The whole may be a title rather than a name.
 
 ## Must we still weep?
 
-In the fourth year of Dāřəyāwèsh, a delegation comes to the temple of Yəřūshālayim, which is being rebuilt. Řègèm Mèlèkh is part of it, “*with his men*” (*Zechariah* 7:2).
+In the fourth year of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], a delegation comes to the temple of [[Yerushalayim|Yəřūshālayim]], which is being rebuilt. Řègèm Mèlèkh is part of it, “*with his men*” (*Zechariah* 7:2).
 
 The question is simple. The first temple burned in the fifth month (*2 Kings* 25:8-9). Since then, people have fasted in that month: “*Must I weep in the fifth month, as I have done for so many years?*” (*Zechariah* 7:3). **YHWH** answers with another question: when you fasted, was it for me that you fasted? (*Zechariah* 7:5).
 

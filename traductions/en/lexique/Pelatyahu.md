@@ -8,15 +8,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Pəlatyāhū* / פְּלַטְיָהוּ). The name comes from *pālat*, to escape. It means “Yāh has let escape”. *Yāhū* and *Yāh* are short forms of **YHWH**.
 
 ## He dies while someone is speaking
 
-Pəlatyāhū is one of the twenty-five men whom Yəḥèzqéʾl sees at the east gate of the temple, with [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] (*Ezekiel* 11:1). They are leaders of the people, sure that the city protects them. Yəḥèzqéʾl receives the order to speak against them.
+Pəlatyāhū is one of the twenty-five men whom [[Yeḥezqeʾl|Yəḥèzqéʾl]] sees at the east gate of the temple, with [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] (*Ezekiel* 11:1). They are leaders of the people, sure that the city protects them. [[Yeḥezqeʾl|Yəḥèzqéʾl]] receives the order to speak against them.
 
-==He is still speaking when Pəlatyāhū dies.== Yəḥèzqéʾl falls with his face to the ground and cries out very loudly: “*Ah! ʾĂdonāy YHWH, you are finishing off the rest of Yisřāʾél!*” (*Ezekiel* 11:13). The man who has just died bore the name of a man saved.
+==He is still speaking when Pəlatyāhū dies.== [[Yeḥezqeʾl|Yəḥèzqéʾl]] falls with his face to the ground and cries out very loudly: “*Ah! ʾĂdonāy YHWH, you are finishing off the rest of [[Yisraʾel|Yisřāʾél]]!*” (*Ezekiel* 11:13). The man who has just died bore the name of a man saved.
 
 ## See also
 

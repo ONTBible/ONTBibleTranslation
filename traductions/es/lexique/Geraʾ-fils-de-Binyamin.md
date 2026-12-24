@@ -8,21 +8,21 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Géřāʾ* / גֵּרָא). No se sabe qué significa este nombre.
 
 ## Un nombre muy usado en la tribu
 
-Géřāʾ es el cuarto de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] en la lista de la partida hacia Mitsřayim (*Génesis* 46:21). No tiene clan a orillas del Yařdén (*Números* 26:38-41).
+Géřāʾ es el cuarto de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] en la lista de la partida hacia [[Mitsrayim|Mitsřayim]] (*Génesis* 46:21). No tiene clan a orillas del [[Yarden|Yařdén]] (*Números* 26:38-41).
 
 *1 Crónicas* 8:3-5 pone a dos Géřāʾ entre los hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. Es difícil decir si uno de ellos es el nuestro.
 
 ## «Hijo de Géřāʾ»
 
-En tiempos de los **shofətīm**, Yisřāʾél paga un tributo a ʿÈglōn, **mèlèkh** de Mōʾāv. El que lo lleva es «*[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], hijo de Géřāʾ*», un zurdo de la tribu de Binyāmin. Esconde una espada bajo la ropa y mata al rey (*Jueces* 3:15-21).
+En tiempos de los **shofətīm**, [[Yisraʾel|Yisřāʾél]] paga un tributo a [[ʿEglon|ʿÈglōn]], **mèlèkh** de [[Moʾav|Mōʾāv]]. El que lo lleva es «[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]*, hijo de Géřāʾ*», un zurdo de la tribu de [[Binyamin|Binyāmin]]. Esconde una espada bajo la ropa y mata al rey (*Jueces* 3:15-21).
 
-Siglos separan a los dos hombres. «Hijo de Géřāʾ» quizá significa aquí «de la familia de Géřāʾ», a menos que el padre de ʾÉhūd llevara el mismo nombre que el antepasado. En tiempos de Dāwid, hay todavía un Géřāʾ en la tribu: su hijo Shimʿī insulta al **mèlèkh** que huye (*2 Samuel* 16:5).
+Siglos separan a los dos hombres. «Hijo de Géřāʾ» quizá significa aquí «de la familia de Géřāʾ», a menos que el padre de [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] llevara el mismo nombre que el antepasado. En tiempos de [[Dawid|Dāwid]], hay todavía un Géřāʾ en la tribu: su hijo [[Shimʿi-fils-de-Geraʾ|Shimʿī]] insulta al **mèlèkh** que huye (*2 Samuel* 16:5).
 
 ## Ver también
 
@@ -30,7 +30,7 @@ Su casa: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], su padre.
 
 Sus hermanos: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] y [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
 
-Su hijo: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
+Quizá su descendiente: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
 
 ## El mismo nombre
 

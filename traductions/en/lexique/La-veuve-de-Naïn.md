@@ -8,13 +8,13 @@ The story gives neither her name nor her son's.
 
 ## “Do not weep”
 
-She asks for nothing. It is Yéshūaʿ who sees her first. “*He was seized in his insides for her*”, says the Greek, and he tells her: “*Do not weep*” (*Luke* 7:13). Then he touches the stretcher. The bearers stop. He speaks to the dead man: “*Young man, I tell you, wake up*” (*Luke* 7:14).
+She asks for nothing. It is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] who sees her first. “*He was seized in his insides for her*”, says the Greek, and he tells her: “*Do not weep*” (*Luke* 7:13). Then he touches the stretcher. The bearers stop. He speaks to the dead man: “*Young man, I tell you, wake up*” (*Luke* 7:14).
 
 The dead man sits up and begins to speak. We do not know what he says.
 
 ## Given back to his mother
 
-“*And he gave him to his mother*” (*Luke* 7:15). Centuries earlier, the **nāvīʾ** ʾÉliyyāhū had brought a widow's son back to life, at Tsāřəfath. The book of Kings then says the same thing: “*he gave him to his mother*” (*1 Kings* 17:23).
+“*And he gave him to his mother*” (*Luke* 7:15). Centuries earlier, the **nāvīʾ** [[ʾEliyyahu|ʾÉliyyāhū]] had brought a widow's son back to life, at [[Tsarefat|Tsāřəfath]]. The book of Kings then says the same thing: “*he gave him to his mother*” (*1 Kings* 17:23).
 
 The people are afraid. They say that a great **nāvīʾ**, a man who carries the word of **YHWH**, has risen among them (*Luke* 7:16). The mother herself says nothing in this story. We do not know what became of her and her son.
 

@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de Yāh», lo que Yāh ha hecho. Yāh es una forma corta de **YHWH**.
 
 ## Entre un padre y un hijo
 
-A Maʿăséyāh se lo nombra una vez, en medio de su familia: «*ʿĂzařyāh, hijo de Maʿăséyāh, hijo de ʿĂnanyāh*» (*Nehemías* 3:23). Es el hijo, [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]], quien repara la muralla cerca de su casa. El nombre es muy corriente en esa época. Un [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] está a la derecha de ʿÈzřāʾ el día en que lee la Tōřāh al pueblo (*Nehemías* 8:4). Nadie puede decir si es él.
+A Maʿăséyāh se lo nombra una vez, en medio de su familia: «[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]]*, hijo de Maʿăséyāh, hijo de [[ʿAnanyah|ʿĂnanyāh]]*» (*Nehemías* 3:23). Es el hijo, [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]], quien repara la muralla cerca de su casa. El nombre es muy corriente en esa época. Un [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] está a la derecha de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el día en que lee la Tōřāh al pueblo (*Nehemías* 8:4). Nadie puede decir si es él.
 
 ## Ver también
 

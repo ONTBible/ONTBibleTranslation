@@ -8,17 +8,17 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Béth lèḥèm* / בֵּית לֶחֶם), which English calls Bethlehem. *Béth*, ==the house of==; *lèḥèm* (לֶחֶם), ==bread==, and more broadly food. ==The house of bread.== That is how Hebrew hears it.
 
 Some have proposed that, further back in time, it held the name of a deity, *Laḫmu*. It is ==a hypothesis==, little followed, and the ONT does not decide. The Hebrew text, for its part, lets bread be heard. Today's Arabic, *Bayt Laḥm*, means ==the house of meat==: the same word, which each language has kept for what people eat.
 
-Another name goes with it: ==ʾÈfřāthāh==, or ʾÈfřāth. *Genesis* 35:19 says both in one breath: “*the road to ʾÈfřāthāh — that is Béth Lèḥèm*”.
+Another name goes with it: [[ʾEfratah|ʾÈfřāthāh]], or [[ʾEfratah|ʾÈfřāth]]. *Genesis* 35:19 says both in one breath: “*the road to [[ʾEfratah|ʾÈfřāthāh]] — that is Béth Lèḥèm*”.
 
 ## What the corpus does with it
 
-A town in the hills of [[Yehudah|Yəhūdāh]], ==south of [[Yerushalayim|Yəřūshālayim]]==, two hours' walk away, on the road to [[Ḥèvřōn]]. Barley is harvested there, then wheat (*Ruth* 2:23), and there is a well near the gate. There is another Béth Lèḥèm, in Zəvūlun (*Joshua* 19:15). The text often says ==Béth Lèḥèm of [[Yehudah|Yəhūdāh]]==, and the detail matters: there are two houses of bread.
+A town in the hills of [[Yehudah|Yəhūdāh]], ==south of [[Yerushalayim|Yəřūshālayim]]==, two hours' walk away, on the road to [[Ḥèvřōn]]. Barley is harvested there, then wheat (*Ruth* 2:23), and there is a well near the gate. There is another Béth Lèḥèm, in [[Zevulun|Zəvūlun]] (*Joshua* 19:15). The text often says ==Béth Lèḥèm of [[Yehudah|Yəhūdāh]]==, and the detail matters: there are two houses of bread.
 
 The story comes here for deaths and for births:
 
@@ -32,7 +32,7 @@ Years later, [[Dāwid]] is hiding in a cave, and a garrison of the [[Pelishtim|P
 
 ### The small one among the thousands
 
-*Micah* 5:1 (5:2) addresses her: “*and you, Béth Lèḥèm ʾÈfřāthāh, too small to be counted among the thousands of* [[Yehudah|Yəhūdāh]], *from you will come out for me the one who will govern* [[Yisřāʾél]] *— and his origins are from of old, from the days of* **ʿōlām**.” *Matthew* 2 cites this verse for the birth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Luke* 2:4 calls Béth Lèḥèm “*the city of* [[Dāwid]]”. And when the king has the children of the town killed, *Matthew* 2:18 goes back to *Jeremiah* 31:15, where ==[[Řāḥél]] weeps for her children== — she who is buried on this road.
+*Micah* 5:1 (5:2) addresses her: “*and you, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], too small to be counted among the thousands of* [[Yehudah|Yəhūdāh]], *from you will come out for me the one who will govern* [[Yisřāʾél]] *— and his origins are from of old, from the days of* **ʿōlām**.” *Matthew* 2 cites this verse for the birth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]; *Luke* 2:4 calls Béth Lèḥèm “*the city of* [[Dāwid]]”. And when the king has the children of the town killed, *Matthew* 2:18 goes back to *Jeremiah* 31:15, where ==[[Řāḥél]] weeps for her children== — she who is buried on this road.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא). The name means “he is my God”.
 
 ## The one who was waiting his turn
 
-[[ʾIyyov|ʾIyyōv]] and his three friends have been arguing for chapters. A fourth man was listening, and no one had mentioned him. ʾĔlīhūʾ kept silent because the others were older than he was. When the friends fall silent, he explodes. He is angry with ʾIyyōv, who thinks he is more just than God. He is angry with the friends, who condemned him without finding an answer (*Job* 32:2-3).
+[[ʾIyyov|ʾIyyōv]] and his three friends have been arguing for chapters. A fourth man was listening, and no one had mentioned him. ʾĔlīhūʾ kept silent because the others were older than he was. When the friends fall silent, he explodes. He is angry with [[ʾIyyov|ʾIyyōv]], who thinks he is more just than God. He is angry with the friends, who condemned him without finding an answer (*Job* 32:2-3).
 
 ## A wineskin ready to burst
 
@@ -24,7 +24,7 @@ He speaks for six chapters, stopping several times to catch his breath (*Job* 34
 
 ## No one answers him
 
-ʾIyyōv does not reply. **YHWH** speaks next, from the midst of the storm, and it is ʾIyyōv he addresses. At the end, he blames the three friends. ʾĔlīhūʾ is neither blamed nor approved: the book does not name him again.
+[[ʾIyyov|ʾIyyōv]] does not reply. **YHWH** speaks next, from the midst of the storm, and it is [[ʾIyyov|ʾIyyōv]] he addresses. At the end, he blames the three friends. ʾĔlīhūʾ is neither blamed nor approved: the book does not name him again.
 
 ## See also
 

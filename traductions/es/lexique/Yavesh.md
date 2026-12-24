@@ -7,17 +7,17 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yāvésh* / יָבֵשׁ). El nombre significa «seco», como una tierra sin agua.
 
 ## ¿Padre, o ciudad?
 
-Yāvésh aparece tres veces, siempre en la misma fórmula: «[[Shallum-fils-de-Yavesh|Shallūm]], hijo de Yāvésh». Ese Shallūm mata al **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] y toma su trono en Shoməřōn (*2 Reyes* 15:10). Lo conserva un mes. Luego [[Menaḥem-fils-de-Gadi|Mənaḥém]] viene de Tiřtsāh y lo mata a su vez (*2 Reyes* 15:13-14).
+Yāvésh aparece tres veces, siempre en la misma fórmula: «[[Shallum-fils-de-Yavesh|Shallūm]], hijo de Yāvésh». Ese [[Shallum-fils-de-Yavesh|Shallūm]] mata al **mèlèkh** [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] y toma su trono en [[Shomron|Shoməřōn]] (*2 Reyes* 15:10). Lo conserva un mes. Luego [[Menaḥem-fils-de-Gadi|Mənaḥém]] viene de [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]] y lo mata a su vez (*2 Reyes* 15:13-14).
 
 ## Una ciudad del mismo nombre
 
-Yāvésh es también el nombre de una ciudad, en el país de Gilʿād, al oriente del Yařdén. Sus habitantes habían recogido un día el cuerpo del **mèlèkh** Shāʾūl (*1 Samuel* 31:11-13). «Hijo de Yāvésh» podría, pues, querer decir «hombre de Yāvésh». El texto no lo precisa. De ordinario se lee aquí el nombre de un padre.
+Yāvésh es también el nombre de una ciudad, en el país de [[Gilʿad|Gilʿād]], al oriente del [[Yarden|Yařdén]]. Sus habitantes habían recogido un día el cuerpo del **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 31:11-13). «Hijo de Yāvésh» podría, pues, querer decir «hombre de Yāvésh». El texto no lo precisa. De ordinario se lee aquí el nombre de un padre.
 
 ## Ver también
 

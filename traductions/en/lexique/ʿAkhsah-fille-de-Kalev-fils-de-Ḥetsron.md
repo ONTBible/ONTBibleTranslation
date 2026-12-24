@@ -8,21 +8,21 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿAkhsāh* / עַכְסָה). The name comes from the word for a ring worn on the ankle. These rings jingled when you walked.
 
 ## “The daughter of Kālév”
 
-The list of the children of [[Kalev-fils-de-Ḥetsron|Kālév]], son of Ḥètsřōn, closes with these words: “*The daughter of Kālév is ʿAkhsāh*” (*1 Chronicles* 2:49).
+The list of the children of [[Kalev-fils-de-Ḥetsron|Kālév]], son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], closes with these words: “*The daughter of [[Kalev-fils-de-Ḥetsron|Kālév]] is ʿAkhsāh*” (*1 Chronicles* 2:49).
 
-Now the book of *Joshua* tells the story of an [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], daughter of Kālév the scout. She gets down from her donkey and asks her father for springs of water (*Joshua* 15:18-19). Same name, same father's name, same region. Is it the same woman? The two Kālévs do not have the same father, and the text does not bring them together.
+Now the book of *Joshua* tells the story of an [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], daughter of [[Kalev|Kālév]] the scout. She gets down from her donkey and asks her father for springs of water (*Joshua* 15:18-19). Same name, same father's name, same region. Is it the same woman? The two Kālévs do not have the same father, and the text does not bring them together.
 
 ## See also
 
 House: [[Kalev-fils-de-Ḥetsron|Kālév]], the father.
 
-Brothers: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]] and [[Yotam-fils-de-Yohday|Yōthām]], and others.
+Her brothers: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] and [[Tirḥanah|Tiřḥănāh]], and others.
 
 ## The same name
 

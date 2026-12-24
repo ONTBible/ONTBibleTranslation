@@ -8,13 +8,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
-(*Nəqōdāʾ* / נְקוֹדָא) resembles the word *nāqod*, “spotted”. It is the word for the animals that Yaʿăqov asks Lāvān for as wages (*Genesis* 30:32). This meaning is not certain.
+(*Nəqōdāʾ* / נְקוֹדָא) resembles the word *nāqod*, “spotted”. It is the word for the animals that [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] asks [[Lavan|Lāvān]] for as wages (*Genesis* 30:32). This meaning is not certain.
 
 ## Two families not to be confused
 
-A family of Nəqōdāʾ is among the temple servants who came back from Bāvèl. It comes after that of [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Ezra* 2:48; *Nehemiah* 7:50). Another family of [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] appears twelve verses later. That one is not able to prove that it is of Yisřāʾél (*Ezra* 2:59-60). The book does not say whether the two were related.
+A family of Nəqōdāʾ is among the temple servants who came back from [[Bavel|Bāvèl]]. It comes after that of [[Retsin-ancêtre-de-serviteurs-du-temple|Řətsīn]] (*Ezra* 2:48; *Nehemiah* 7:50). Another family of [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]] appears twelve verses later. That one is not able to prove that it is of [[Yisraʾel|Yisřāʾél]] (*Ezra* 2:59-60). The book does not say whether the two were related.
 
 ## The same name
 

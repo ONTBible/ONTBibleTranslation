@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīʿèzèř* / אֲבִיעֶזֶר). El nombre significa «mi padre es una ayuda».
 
 ## Presentado por su madre
 
-ʾĂvīʿèzèř es el segundo hijo de [[ha-Molekhet|ha-Molèkhèth]], la hermana de Gilʿād (*1 Crónicas* 7:18). El versículo no nombra a su padre.
+ʾĂvīʿèzèř es el segundo hijo de [[ha-Molekhet|ha-Molèkhèth]], la hermana de [[Gilʿad-fils-de-Makhir|Gilʿād]] (*1 Crónicas* 7:18). El versículo no nombra a su padre.
 
-En la misma tribu, Mənashshèh, una gran familia se llama ʾĂvīʿèzèř. El libro de los *Números* la hace venir de un [[ʾAviʿezer-fils-de-Gilʿad|hijo de Gilʿād]] (*Números* 26:30). Hijo o sobrino, quizá sea la misma familia contada de dos maneras. Gidʿōn saldrá de ella: cuando toca el cuerno, la gente de ʾĂvīʿèzèř es la primera en venir (*Jueces* 6:34).
+En la misma tribu, [[Menashsheh|Mənashshèh]], una gran familia se llama ʾĂvīʿèzèř. El libro de los *Números* la hace venir de un [[ʾAviʿezer-fils-de-Gilʿad|hijo de Gilʿād]] (*Números* 26:30). Hijo o sobrino, quizá sea la misma familia contada de dos maneras. [[Gidʿon|Gidʿōn]] saldrá de ella: cuando toca el cuerno, la gente de ʾĂvīʿèzèř es la primera en venir (*Jueces* 6:34).
 
 ## Ver también
 

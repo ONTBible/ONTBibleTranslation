@@ -7,15 +7,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Nāthān* / נָתָן). El nombre significa «él ha dado».
 
 ## Padre o hermano
 
-Nāthān no está él mismo en la tropa de élite de Dāwid. Se lo nombra allí a causa de un pariente. Una lista cita a «*[[Yigʾal-fils-de-Natan|Yigʾāl]], hijo de Nāthān, de Tsovāh*» (*2 Samuel* 23:36). La otra cita a «*[[Yoʾel-frere-de-Natan|Yōʾél]], hermano de Nāthān*» (*1 Crónicas* 11:38).
+Nāthān no está él mismo en la tropa de élite de [[Dawid|Dāwid]]. Se lo nombra allí a causa de un pariente. Una lista cita a «[[Yigʾal-fils-de-Natan|Yigʾāl]]*, hijo de Nāthān, de [[Tsovah|Tsovāh]]*» (*2 Samuel* 23:36). La otra cita a «[[Yoʾel-frere-de-Natan|Yōʾél]]*, hermano de Nāthān*» (*1 Crónicas* 11:38).
 
-Se trata o bien de dos parientes del mismo Nāthān, o bien de un solo combatiente cuyo nombre se copió de dos maneras. Nada permite tampoco confundirlo con [[Natan-le-naviʾ|Nāthān el **nāvīʾ**]], que hablaba a Dāwid en nombre de **YHWH**.
+Se trata o bien de dos parientes del mismo Nāthān, o bien de un solo combatiente cuyo nombre se copió de dos maneras. Nada permite tampoco confundirlo con [[Natan-le-naviʾ|Nāthān el nāvīʾ]], que hablaba a [[Dawid|Dāwid]] en nombre de **YHWH**.
 
 ## Ver también
 

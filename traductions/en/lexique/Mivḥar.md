@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Mivḥāř* / מִבְחָר) means “the choice”, the best of what one has.
 
 ## What is chosen first
 
-When ʾAvřāhām is looking for a tomb for Sāřāh, his neighbors offer him “*the best of our tombs*” (*Genesis* 23:6). The Hebrew word is *mivḥař*. A father gave this word to his son as a name.
+When [[ʾAvraham|ʾAvřāhām]] is looking for a tomb for [[Sarah|Sāřāh]], his neighbors offer him “*the best of our tombs*” (*Genesis* 23:6). The Hebrew word is *mivḥař*. A father gave this word to his son as a name.
 
-Mivḥāř is one of the strong men of Dāwid. He is “*son of [[Hagri|Hagřī]]*” (*1 Chronicles* 11:38), a name also borne by a people of the east. *2 Samuel* 23:36 does not have this name. In its place, we read “*Bānī the Gādī*”.
+Mivḥāř is one of the strong men of [[Dawid|Dāwid]]. He is “*son of [[Hagri|Hagřī]]*” (*1 Chronicles* 11:38), a name also borne by a people of the east. *2 Samuel* 23:36 does not have this name. In its place, we read “[[Bani-le-Gadi|Bānī]] *the [[Gad-fils-de-Yaʿaqov|Gādī]]*”.
 
 ## See also
 

@@ -1,0 +1,38 @@
+# Bunnī、Nəḥèmyāhの時代の民の長
+
+## 発音
+
+*bun-NI* — *NI*を強く発音します。
+
+- *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
+- *nn*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Bunnī* / בֻּנִּי)は、建てるという意味の動詞*bānāh*から来ているのかもしれません。
+
+## 初めて出てくる、知らない名
+
+民の長たちのうち最初の五人は、[[Bavel|Bāvèl]]から帰った一族の名を持っています。Bunnīは六人目です（*ネヘミヤ記* 10:16 (10:15)）。帰還の一覧に、この名の一族は一つも数えられていません。彼の後の[[ʿAzgad-chef-du-peuple-sous-Neḥemyah|ʿAzgād]]と[[Bevay-chef-du-peuple-sous-Neḥemyah|Bévay]]は、また一覧にある名です。
+
+同じ時期に、[[Bunni-Lewi-sur-les-marches|Bunnī]]という名の[[Lewi|Léwī]]の人が生きています。断食の日に**YHWH**に向かって叫ぶ人です（*ネヘミヤ記* 9:4）。けれども、こちらの[[Bunni-Lewi-sur-les-marches|Bunnī]]は[[Lewi|Ləwiyyim]]ではなく、民のほうに並べられています。
+
+## 同じ名の人
+
+ほかに2人がこの名を持っています。
+
+- [[Bunni-Lewi-sur-les-marches|Bunnī、階段の上のLéwī]]
+- [[Bunni-pere-de-Ḥashavyah|Būnnī、Ḥăshavyāhの父]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֻּנִּיの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、1138番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · בֻּנִּי
+
+この名を持つ人は何人もいます。1138番は、その全員に共通の番号です。

@@ -9,13 +9,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) means “**YHWH** has shown his favor”.
 
 ## A father in ʾÈfřayim
 
-His son [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] is one of the leaders of the tribe of ʾÈfřayim. This son dares to say no to a victorious army that is coming home with its prisoners (*2 Chronicles* 28:12). Yəhōḥānān is there only to say whose son ʿĂzařyāhū is. The kingdom of the north broke with Yəřūshālayim long ago, and people there still give their children a name in which that of **YHWH** can be heard.
+His son [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] is one of the leaders of the tribe of [[ʾEfrayim|ʾÈfřayim]]. This son dares to say no to a victorious army that is coming home with its prisoners (*2 Chronicles* 28:12). Yəhōḥānān is there only to say whose son [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]] is. The kingdom of the north broke with [[Yerushalayim|Yəřūshālayim]] long ago, and people there still give their children a name in which that of **YHWH** can be heard.
 
 ## See also
 
@@ -23,11 +23,10 @@ Son: [[ʿAzaryahu-fils-de-Yehoḥanan|ʿĂzařyāhū]].
 
 ## The same name
 
-Nine other people bear it.
+Eight other people bear it.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān of the family of Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer of Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]

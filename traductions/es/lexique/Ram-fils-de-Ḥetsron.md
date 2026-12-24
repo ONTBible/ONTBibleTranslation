@@ -7,23 +7,23 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řām* / רָם). El nombre significa «elevado», «alto».
 
 ## El tercero de una lista de diez
 
-El libro de *Rut* se cierra con una lista de padres e hijos. Parte de Pèřèts, hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], y llega a Dāwid en diez nombres. Řām es el tercero: «*Ḥètsřōn engendró a Řām, y Řām engendró a ʿAmmīnādāv*» (*Rut* 4:19).
+El libro de *Rut* se cierra con una lista de padres e hijos. Parte de [[Perets-fils-de-Yehudah|Pèřèts]], hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], y llega a [[Dawid|Dāwid]] en diez nombres. Řām es el tercero: «[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] *engendró a Řām, y Řām engendró a [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]*» (*Rut* 4:19).
 
-No tiene historia propia, pero sus descendientes sí la tienen. Su nieto [[Naḥshon|Naḥshōn]] es el jefe de los hijos de Yəhūdāh (*1 Crónicas* 2:10). Más abajo en la misma lista viene Boʿaz, el marido de Řūth.
+No tiene historia propia, pero sus descendientes sí la tienen. Su nieto [[Naḥshon|Naḥshōn]] es el jefe de los hijos de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:10). Más abajo en la misma lista viene [[Boʿaz]], el marido de [[Rut|Řūth]].
 
 ## Entre dos hermanos
 
-*1 Crónicas* 2:9 da a [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] tres hijos: Yəřaḥməʾél, Řām y Kəlūvāy. Řām no es, pues, el primogénito. Sin embargo, es por él por quien pasa la familia de Dāwid, y el libro comienza por sus descendientes. El primogénito, Yəřaḥməʾél, tiene también un hijo al que llama Řām (*1 Crónicas* 2:25). El tío y el sobrino llevan el mismo nombre.
+*1 Crónicas* 2:9 da a [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] tres hijos: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], Řām y [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Řām no es, pues, el primogénito. Sin embargo, es por él por quien pasa la familia de [[Dawid|Dāwid]], y el libro comienza por sus descendientes. El primogénito, [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], tiene también un hijo al que llama [[Ram-fils-de-Yeraḥmeʾel|Řām]] (*1 Crónicas* 2:25). El tío y el sobrino llevan el mismo nombre.
 
 ## Hasta Yéshūaʿ
 
-*Mateo* 1:3-4 retoma esta lista para presentar a la familia de Yéshūaʿ. *Lucas* 3:33 hace lo mismo remontando de hijo a padre. En griego, el nombre pasa a ser Aram en *Mateo*. En *Lucas*, no todas las ediciones del texto griego lo escriben igual.
+*Mateo* 1:3-4 retoma esta lista para presentar a la familia de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. *Lucas* 3:33 hace lo mismo remontando de hijo a padre. En griego, el nombre pasa a ser Aram en *Mateo*. En *Lucas*, no todas las ediciones del texto griego lo escriben igual.
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řaḥam* / רַחַם). No hay seguridad sobre el sentido. El nombre podría significar «muchacha». Tiene también las mismas letras que la palabra «compasión».
 
 ## Nieto de Ḥèvřōn
 
-Řaḥam es el hijo de [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], y el nieto de Ḥèvřōn. Es «*padre de [[Yorqoʿam|Yořqŏʿām]]*» (*1 Crónicas* 2:44).
+Řaḥam es el hijo de [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], y el nieto de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]. Es «*padre de [[Yorqoʿam|Yořqŏʿām]]*» (*1 Crónicas* 2:44).
 
-Su nombre contiene las letras que se encuentran en medio de Yəřaḥməʾél, «que **ʾÉl** tenga compasión». Yəřaḥməʾél es justamente el hermano de su antepasado Kālév. Quizá no es más que una coincidencia. El texto no señala nada.
+Su nombre contiene las letras que se encuentran en medio de Yəřaḥməʾél, «que **ʾÉl** tenga compasión». [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] es justamente el hermano de su antepasado [[Kalev-fils-de-Ḥetsron|Kālév]]. Quizá no es más que una coincidencia. El texto no señala nada.
 
 ## Ver también
 

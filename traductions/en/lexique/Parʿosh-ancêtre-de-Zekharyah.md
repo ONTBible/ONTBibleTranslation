@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Pařʿosh* / פַּרְעֹשׁ). It is the Hebrew word for the flea, the small insect that jumps.
 
 ## A family that comes back in two stages
 
-A group of one hundred and fifty men leaves Bāvèl with ʿÈzřāʾ. Their leader is [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], “*of the sons of Pařʿosh*” (*Ezra* 8:3). So Pařʿosh is the ancestor whose name the family keeps.
+A group of one hundred and fifty men leaves [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Their leader is [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], “*of the sons of Pařʿosh*” (*Ezra* 8:3). So Pařʿosh is the ancestor whose name the family keeps.
 
-A family [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] had already come back the first time, with Zəřubbāvèl: 2,172 men, at the head of the list of the people (*Ezra* 2:3). It is very probably the same one. One part had left, another had stayed in Bāvèl.
+A family [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] had already come back the first time, with [[Zerubbavel|Zəřubbāvèl]]: 2,172 men, at the head of the list of the people (*Ezra* 2:3). It is very probably the same one. One part had left, another had stayed in [[Bavel|Bāvèl]].
 
 ## The same name
 

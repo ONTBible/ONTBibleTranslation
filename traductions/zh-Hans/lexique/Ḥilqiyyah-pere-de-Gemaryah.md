@@ -1,0 +1,45 @@
+# Ḥilqiyyāh，Gəmařyāh 的父亲
+
+## 读音
+
+*ḥil-qiy-YA*——重音在 *YA*。
+
+- *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
+- *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
+- *h*：在词尾，不发音。
+- *yy*：在这个字母上停留片刻。
+
+## **Shém**（名字）
+
+（*Ḥilqiyyāh* / חִלְקִיָּה）的意思是“我的那一份，就是 Yāh”。*Yāh* 是 **YHWH** 的简短形式。
+
+## 一个传话人的父亲
+
+[[Yirmeyahu|Yiřməyāhū]] 写了一封信，给已经被带到 [[Bavel|Bāvèl]] 的人。送信的是 **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] 派出的两个人。一个是 [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]，另一个是 [[Gemaryah|Gəmařyāh]]，“*Ḥilqiyyāh 的儿子*”（*耶利米书* 29:3）。
+
+关于这个 Ḥilqiyyāh，别的我们什么也不知道。同一时代有两个人叫这个名字。一个是[[Ḥilqiyyahu-fils-de-Shallum|那位 kohén gādōl]]，他在 **YHWH** 的家里找到了 *tōřāh* 的书（*列王纪下* 22:8）。另一个是 [[Ḥilqiyyahu-pere-de-Yirmeyahu|Yiřməyāhū 的父亲]]（*耶利米书* 1:1）。如果是第一位，那么带信上路的，就是一个很有名的人的儿子。但是文本没有说明。
+
+## 另见
+
+儿子：[[Gemaryah|Gəmařyāh]]。
+
+## 同名的人
+
+另有三个人也叫这个名字。
+
+- [[Ḥilqiyyah-debout-à-droite-de-ʿEzraʾ|Ḥilqiyyāh，站在 ʿÈzřāʾ 右边的人]]
+- [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh，ʾAmtsī 的儿子]]
+- [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh，和 Zəřubbāvèl 一起回来的人]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 חִלְקִיָּה 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 2518。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把这个 Ḥilqiyyāh 和那位 **kohén gādōl** 当作同一个人。
+
+## Source
+
+— · חִלְקִיָּה
+
+叫这个名字的不止一个人；编号 2518 是他们共用的。

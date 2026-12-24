@@ -9,7 +9,7 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה) significa «**YHWH** ha hecho fuerte». Yāh, al final, es una forma corta de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Ḥizqiyyāh es el decimotercero de los jefes del pueblo que sellan el compromiso. Va después de [[ʾAter-chef-du-peuple-sous-Neḥemyah|ʾĀtéř]] (*Nehemías* 10:18 (10:17)).
 
-En la lista de la primera vuelta, una familia se llama precisamente «*hijos de ʾĀtéř, de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*» (*Esdras* 2:16). El jefe que firma aquí es quizá, pues, un descendiente que lleva el nombre del antepasado. Un **mèlèkh** de Yəhūdāh se llamaba también Ḥizqiyyāhū, mucho antes.
+En la lista de la primera vuelta, una familia se llama precisamente «*hijos de [[ʾAter-ancêtre-de-98-hommes-revenus|ʾĀtéř]], de [[Ḥizqiyyah-de-la-famille-d-ʾAter|Ḥizqiyyāh]]*» (*Esdras* 2:16). El jefe que firma aquí es quizá, pues, un descendiente que lleva el nombre del antepasado. Un **mèlèkh** de [[Yehudah|Yəhūdāh]] se llamaba también [[Ḥizqiyyahu|Ḥizqiyyāhū]], mucho antes.
 
 ## El mismo nombre
 

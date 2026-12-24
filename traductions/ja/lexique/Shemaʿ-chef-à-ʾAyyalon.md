@@ -1,0 +1,45 @@
+# Shèmaʿ、ʾAyyālōnの長
+
+## 発音
+
+*SHE-maʿ* — *SHE*を強く発音します。
+
+- *sh*：「シャ」の最初の音です。
+- *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
+
+## **Shém**（名）
+
+(*Shèmaʿ* / שֶׁמַע)。ヘブライ語の一つの語で、耳に聞こえてくること、知らせ、うわさを言います。聞く、という*shāmaʿ*から来ています。
+
+## 月が止まった谷
+
+[[ʾAyyalon|ʾAyyālōn]]は、谷を見下ろす町です。[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]はそこで、月に、動かずにいるよう求めました（*ヨシュア記* 10:12）。Shèmaʿは、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]とともに、この町の長の一人です。二人は一緒に、[[Pelishtim|Pəlishtīm]]の町[[Gat|Gath]]の人々を追い払います（*歴代誌上* 8:13）。
+
+[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]の息子たちの名は、すぐ後に挙がります。Shèmaʿの息子たちの名は、挙がりません。けれども先のほうで、一覧は[[Shimʿi-pere-de-Yaqim|Shimʿī]]という人に九人の息子を挙げています（*歴代誌上* 8:19-21）。名がとても近いので、同じ人かもしれません。
+
+## あわせて読む
+
+家：父[[ʾElpaʿal|ʾÈlpaʿal]]。
+
+兄弟：[[ʿEver-fils-d-ʾElpaʿal|ʿÉvèř]]、[[Mishʿam|Mishʿām]]、[[Shamed|Shāmèd]]、[[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]、[[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]]、[[Meshullam-fils-d-ʾElpaʿal|Məshullām]]、[[Ḥizqi|Ḥizqī]]、[[Ḥever-fils-d-ʾElpaʿal|Ḥèvèř]]、[[Yishmeray|Yishməřay]]、[[Yizliʾah|Yizlīʾāh]]、[[Yovav-fils-d-ʾElpaʿal|Yōvāv]]。
+
+## 同じ名の人
+
+ほかに3人がこの名を持っています。
+
+- [[Shemaʿ-debout-à-droite-de-ʿEzraʾ|Shèmaʿ、ʿÈzřāʾの右に立つ人]]
+- [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ、Yōʾélの息子]]
+- [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ、Ḥèvřōnの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שֶׁמַעの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、8087番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · שֶׁמַע
+
+この名を持つ人は何人もいます。8087番は、その全員に共通の番号です。

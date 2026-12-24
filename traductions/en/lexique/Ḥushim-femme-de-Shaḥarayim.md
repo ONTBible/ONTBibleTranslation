@@ -9,15 +9,15 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥūshīm* / חוּשִׁים). We do not know what this name means. Elsewhere, it is men who bear it: [[Ḥushim-fils-de-Dan|the son of Dān]] is called this (*Genesis* 46:23).
 
 ## Sent away, then named as a mother
 
-[[Shaḥarayim|Shaḥăřayim]], a man of Binyāmin, sends away two of his wives: Ḥūshīm and [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chronicles* 8:8).
+[[Shaḥarayim|Shaḥăřayim]], a man of [[Binyamin|Binyāmin]], sends away two of his wives: Ḥūshīm and [[Baʿaraʾ|Baʿăřāʾ]] (*1 Chronicles* 8:8).
 
-Three verses further on, the list comes back to her: “*and by Ḥushīm, he fathered ʾĂvītūv and ʾÈlpaʿal*” (*1 Chronicles* 8:11). The mother's name serves to group the sons. ==It is from the son of the wife who was sent away, [[ʾElpaʿal|ʾÈlpaʿal]], that the men who built the towns of ʾŌnō and Lod descend== (*1 Chronicles* 8:12).
+Three verses further on, the list comes back to her: “*and by [[Ḥushim-fils-de-Dan|Ḥushīm]], he fathered [[ʾAvituv|ʾĂvītūv]] and [[ʾElpaʿal|ʾÈlpaʿal]]*” (*1 Chronicles* 8:11). The mother's name serves to group the sons. ==It is from the son of the wife who was sent away, [[ʾElpaʿal|ʾÈlpaʿal]], that the men who built the towns of [[ʾOno|ʾŌnō]] and [[Lod]] descend== (*1 Chronicles* 8:12).
 
 ## See also
 

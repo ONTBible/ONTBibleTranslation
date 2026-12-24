@@ -8,27 +8,27 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Qořaḥ* / קֹרַח) — from the root *qāřaḥ* (קָרַח), ==to shave, to make bald==: *qéřéaḥ*, the bald one, *qořḥāh*, the shaved patch people make on their heads as a sign of mourning. *Qořaḥ*: ==the shaven one, the bald one==. The same root also gives, with other vowels, *qèřaḥ* (קֶרַח) — ==ice, frost== (*Genesis* 31:40; *Job* 37:10). The ONT does not decide between the two readings of the name.
 
 ## Several men bear this name
 
-A son of [[ʿÉsāw]] and a chief in [[ʾĔdōm]] (*Genesis* 36:5, 14, 18), and a chief of the same name in the house of ʾĔlīfaz (36:16); a descendant of Kālév in a genealogy of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:43). The story of the desert keeps the memory of a fourth.
+A son of [[ʿÉsāw]] and a chief in [[ʾĔdōm]] (*Genesis* 36:5, 14, 18), and a chief of the same name in the house of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (36:16); a descendant of [[Kalev-fils-de-Ḥetsron|Kālév]] in a genealogy of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:43). The story of the desert keeps the memory of a fourth.
 
 ## The son of Yitshāř, of the tribe of Léwī
 
-He is the son of Yitshāř, son of Qəhāth, son of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Numbers* 16:1) — ==the first cousin of Moshèh and ʾAhăřon==. He is of the tribe that serves the *Mishkān*. He is not of the house that goes into it.
+He is the son of [[Yitshar|Yitshāř]], son of [[Qehat|Qəhāth]], son of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Numbers* 16:1) — ==the first cousin of [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]]==. He is of the tribe that serves the *Mishkān*. He is not of the house that goes into it.
 
-He rises up with Dāthān and ʾĂvīřām, of the tribe of [[Reʾuven|Řəʾūvén]], and two hundred and fifty leaders of the ʿédāh — *ʾanshé shém*, ==men of the **shém**==, which is, but for one article, the expression that *Genesis* 6:4 uses for the **gibbořīm**, *ʾanshé ha-shém*. They gather against Moshèh and ʾAhăřon, and what they say is ==an argument, not an insult==:
+He rises up with [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], of the tribe of [[Reʾuven|Řəʾūvén]], and two hundred and fifty leaders of the ʿédāh — *ʾanshé shém*, ==men of the **shém**==, which is, but for one article, the expression that *Genesis* 6:4 uses for the **gibbořīm**, *ʾanshé ha-shém*. They gather against [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]], and what they say is ==an argument, not an insult==:
 
 *řav lākhèm kī khol hā-ʿédāh kullām qədoshīm ū-vəthōkhām YHWH* / רַב לָכֶם כִּי כָל הָעֵדָה כֻּלָּם קְדֹשִׁים וּבְתוֹכָם יְהוָה
 
-“*Enough! For the whole ʿédāh, all of them are consecrated, and* **YHWH** *is in the midst of them. Why do you raise yourselves above the* **qāhāl** *of* **YHWH***?*” (*Numbers* 16:3). What he claims is not false in itself: the whole people is set apart (*Exodus* 19:6). But Moshèh hears what he is asking for behind it: **YHWH** has already brought the men of Léwī near to serve the *Mishkān*, “*and you are seeking the* kəhunnāh *as well*”, the charge of the **kohén** (16:9-10). What Qořaḥ refuses is ==that within a people set apart, there should still be places==.
+“*Enough! For the whole ʿédāh, all of them are consecrated, and* **YHWH** *is in the midst of them. Why do you raise yourselves above the* **qāhāl** *of* **YHWH***?*” (*Numbers* 16:3). What he claims is not false in itself: the whole people is set apart (*Exodus* 19:6). But [[Mosheh|Moshèh]] hears what he is asking for behind it: **YHWH** has already brought the men of Léwī near to serve the *Mishkān*, “*and you are seeking the* kəhunnāh *as well*”, the charge of the **kohén** (16:9-10). What Qořaḥ refuses is ==that within a people set apart, there should still be places==.
 
 ## The answer
 
-Moshèh falls on his face. Then he turns their words back against them, word for word: “*enough, sons of Léwī!*” (*řav lākhèm*, 16:7). And he puts the decision off until morning: “*in the morning,* **YHWH** *will make known who is his, and who is consecrated*” (16:5).
+[[Mosheh|Moshèh]] falls on his face. Then he turns their words back against them, word for word: “*enough, sons of [[Lewi|Léwī]]!*” (*řav lākhèm*, 16:7). And he puts the decision off until morning: “*in the morning,* **YHWH** *will make known who is his, and who is consecrated*” (16:5).
 
 Each one takes his censer. And the earth ==opens its mouth== and swallows them, them, their houses and all that belonged to Qořaḥ: “*they went down alive to* **Shəʾōl**, *and the earth covered them*” (16:32-33). Further on, the book names Qořaḥ himself among those it swallows (26:10). A fire comes out from before **YHWH** and devours the two hundred and fifty who were offering the incense (16:35).
 
@@ -38,7 +38,7 @@ The next day, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] picks up their bron
 
 ## What remains of him
 
-One verse says it separately, and it changes everything: “*and the sons of Qořaḥ did not die*” (*Numbers* 26:11). Their descendants become a family of gatekeepers and ==of singers== of the sanctuary (*1 Chronicles* 9:19; *2 Chronicles* 20:19). Eleven psalms have at their head “*of the sons of Qořaḥ*” (*Psalms* 42, 44-49, 84-85, 87-88). And *Chronicles* has the singer Hémān and [[Shemuʾel|Shəmūʾél]] descend from him (*1 Chronicles* 6:18-23 (6:33-38)).
+One verse says it separately, and it changes everything: “*and the sons of Qořaḥ did not die*” (*Numbers* 26:11). Their descendants become a family of gatekeepers and ==of singers== of the sanctuary (*1 Chronicles* 9:19; *2 Chronicles* 20:19). Eleven psalms have at their head “*of the sons of Qořaḥ*” (*Psalms* 42, 44-49, 84-85, 87-88). And *Chronicles* has the singer [[Heman-le-chanteur|Hémān]] and [[Shemuʾel|Shəmūʾél]] descend from him (*1 Chronicles* 6:18-23 (6:33-38)).
 
 ==The one the earth swallowed leaves sons who sing.== The text does not comment.
 

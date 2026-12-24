@@ -4,7 +4,7 @@
 
 Two criminals are led away at the same time as [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to be put to death. They are put on crosses on either side of him, one on his right, the other on his left (*Luke* 23:33). The text does not give their names, and does not say on which side this one is. Nor does *Luke* say what they did.
 
-In *Mark* 15:32 and *Matthew* 27:44, the two men insult Yéshūaʿ. *Luke* tells something else.
+In *Mark* 15:32 and *Matthew* 27:44, the two men insult [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. *Luke* tells something else.
 
 ## He silences the other
 
@@ -12,9 +12,9 @@ One of the two mocks: “*Are you not the Anointed One? Save yourself, and us to
 
 ## “Remember me”
 
-Then he turns to his neighbor and calls him by his name: “*Yéshūaʿ, remember me when you come into your reign*” (*Luke* 23:42). He speaks of a reign to a man who is dying beside him. He does not ask to come down from the cross.
+Then he turns to his neighbor and calls him by his name: “[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*, remember me when you come into your reign*” (*Luke* 23:42). He speaks of a reign to a man who is dying beside him. He does not ask to come down from the cross.
 
-The answer goes beyond his request: “*Yes, I tell you: today, you will be with me in the garden*” (*Luke* 23:43). The Greek word, *paradeisos*, is the one that the Bible in Greek uses for the garden of ʿÉdèn.
+The answer goes beyond his request: “*Yes, I tell you: today, you will be with me in the garden*” (*Luke* 23:43). The Greek word, *paradeisos*, is the one that the Bible in Greek uses for the garden of [[ʿEden|ʿÉdèn]].
 
 ## How we know this
 

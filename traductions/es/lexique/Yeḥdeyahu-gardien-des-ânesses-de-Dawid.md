@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yèḥdəyāhū* / יֶחְדְּיָהוּ) es probablemente un deseo: «¡que **YHWH** dé la alegría!»
 
 ## Las burras del rey
 
-El burro lleva las cargas, y la gente monta en él. La burra vale mucho, porque da crías. Yèḥdəyāhū guarda las de Dāwid (*1 Crónicas* 27:30). Lo llaman el *Méřonothī*. Mucho más tarde, otro hombre del mismo lugar ayudará a levantar de nuevo la muralla de Yəřūshālayim, junto a la gente de Givʿōn (*Nehemías* 3:7). Su aldea debía de encontrarse, pues, cerca de esa ciudad.
+El burro lleva las cargas, y la gente monta en él. La burra vale mucho, porque da crías. Yèḥdəyāhū guarda las de [[Dawid|Dāwid]] (*1 Crónicas* 27:30). Lo llaman el [[Meronot|Méřonothī]]. Mucho más tarde, otro hombre del mismo lugar ayudará a levantar de nuevo la muralla de [[Yerushalayim|Yəřūshālayim]], junto a la gente de [[Givʿon|Givʿōn]] (*Nehemías* 3:7). Su aldea debía de encontrarse, pues, cerca de esa ciudad.
 
 ## El mismo nombre
 

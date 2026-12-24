@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿAzzān* / עַזָּן). El nombre viene de una palabra que significa «fuerte».
 
 ## Padre del jefe de Yissākhāř
 
-ʿAzzān pertenece a la tribu de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. Cuando se designa a los hombres que repartirán Kənaʿan, su hijo [[Paltiʾel|Paltīʾél]] es uno de ellos (*Números* 34:26).
+ʿAzzān pertenece a la tribu de [[Yissakhar|Yissākhāř]]. Cuando se designa a los hombres que repartirán [[Kenaʿan|Kənaʿan]], su hijo [[Paltiʾel|Paltīʾél]] es uno de ellos (*Números* 34:26).
 
 La tribu es una de las más grandes: sesenta y cuatro mil trescientos hombres en el último recuento (*Números* 26:25). El jefe que la representa debe de venir, pues, de una familia destacada. Sobre el propio ʿAzzān, el texto no dice nada.
 

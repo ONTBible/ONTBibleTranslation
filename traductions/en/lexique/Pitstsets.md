@@ -7,9 +7,9 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Pitstséts* / פִּצֵּץ): we do not know what this name means. The verse writes it with the article: ha-Pitstséts, “the Pitstséts”. Only ha-Qōts, in the same list, is in the same case.
+(*Pitstséts* / פִּצֵּץ): we do not know what this name means. The verse writes it with the article: ha-Pitstséts, “the Pitstséts”. Only [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]], in the same list, is in the same case.
 
 ## The eighteenth turn
 

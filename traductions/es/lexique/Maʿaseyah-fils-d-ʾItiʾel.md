@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de **YHWH**».
 
 ## Dos Maʿăséyāh a dos versículos de distancia
 
-En la lista de los habitantes de Yəřūshālayim, un [[Maʿaseyah-fils-de-Barukh|primer Maʿăséyāh]] representa a la tribu de Yəhūdāh (*Nehemías* 11:5). Está vivo, y vive en la ciudad. El segundo es de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Es un antepasado de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], cinco generaciones más arriba (*Nehemías* 11:7). Muchos hombres llevan este nombre después de la vuelta de Bāvèl. Este es más antiguo.
+En la lista de los habitantes de [[Yerushalayim|Yəřūshālayim]], un [[Maʿaseyah-fils-de-Barukh|primer Maʿăséyāh]] representa a la tribu de [[Yehudah|Yəhūdāh]] (*Nehemías* 11:5). Está vivo, y vive en la ciudad. El segundo es de la tribu de [[Binyamin|Binyāmin]]. Es un antepasado de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], cinco generaciones más arriba (*Nehemías* 11:7). Muchos hombres llevan este nombre después de la vuelta de [[Bavel|Bāvèl]]. Este es más antiguo.
 
 ## Ver también
 

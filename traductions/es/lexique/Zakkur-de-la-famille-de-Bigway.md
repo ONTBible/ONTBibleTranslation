@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kk*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zakkūř* / זַכּוּר). El nombre viene del verbo *zākhař*, acordarse.
 
@@ -16,7 +16,7 @@
 
 En el texto hebreo, este nombre está escrito זבוד, con una ב. Los escribas anotaron que había que leerlo con una כ: Zakkūř. Las dos letras se parecen mucho, y una mano pudo confundirlas. Por eso algunas Biblias conservan el otro nombre, Zabud.
 
-El hombre es uno de los dos jefes de la familia de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]], con [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]]. Vuelven de Bāvèl a la cabeza de setenta hombres (*Esdras* 8:14).
+El hombre es uno de los dos jefes de la familia de [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]], con [[ʿUtay-de-la-famille-de-Bigway|ʿŪthay]]. Vuelven de [[Bavel|Bāvèl]] a la cabeza de setenta hombres (*Esdras* 8:14).
 
 ## El mismo nombre
 

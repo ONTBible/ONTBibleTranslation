@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉzèř* / עֵזֶר). El nombre significa «ayuda», «socorro».
 
 ## Dos hermanos muertos juntos
 
-ʿÉzèř y [[ʾElʿad|ʾÈlʿād]] mueren juntos, por un asunto de rebaños. Los mataron unos hombres de Gath, una ciudad de los Pəlishtīm (*1 Crónicas* 7:21).
+ʿÉzèř y [[ʾElʿad|ʾÈlʿād]] mueren juntos, por un asunto de rebaños. Los mataron unos hombres de [[Gat|Gath]], una ciudad de los [[Pelishtim|Pəlishtīm]] (*1 Crónicas* 7:21).
 
-Su padre es [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. ¿Es el propio hijo de Yōséf, que vivió en Mitsřayim, o un descendiente que llevaba su nombre? El texto no lo explica. Muestra a un padre de luto «*largos días*», y luego un nuevo niño que nace en esa casa (*1 Crónicas* 7:22-23).
+Su padre es [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. ¿Es el propio hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]], que vivió en [[Mitsrayim|Mitsřayim]], o un descendiente que llevaba su nombre? El texto no lo explica. Muestra a un padre de luto «*largos días*», y luego un nuevo niño que nace en esa casa (*1 Crónicas* 7:22-23).
 
 ## Ver también
 

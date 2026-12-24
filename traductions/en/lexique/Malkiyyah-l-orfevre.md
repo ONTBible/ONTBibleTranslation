@@ -7,13 +7,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. Yāh is a short form of **YHWH**.
 
 ## In the merchants' quarter
 
-Malkiyyāh works gold and silver. He repairs the wall as far as the house of the Temple servants and of the merchants, facing the Mifqād Gate, then as far as the upper room at the corner (*Nehemiah* 3:31). These tradesmen had their houses or their shops near the Temple, where people passed by. The last section of the circuit, between this corner and the Sheep Gate, is repaired by other goldsmiths and by merchants (*Nehemiah* 3:32).
+Malkiyyāh works gold and silver. He repairs the wall as far as the house of the Temple servants and of the merchants, facing the [[Mifqad|Mifqād]] Gate, then as far as the upper room at the corner (*Nehemiah* 3:31). These tradesmen had their houses or their shops near the Temple, where people passed by. The last section of the circuit, between this corner and the Sheep Gate, is repaired by other goldsmiths and by merchants (*Nehemiah* 3:32).
 
 ## The same name
 

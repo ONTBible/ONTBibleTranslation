@@ -1,0 +1,43 @@
+# Mōtsāʾ、Kālévの息子
+
+## 発音
+
+*mo-TSA* — *TSA*を強く発音します。
+
+- *ts*：「ツ」の最初の音。一息で出します。
+- *ʾ*：文字としては書きますが、ここでは聞こえません。
+
+## **Shém**（名）
+
+(*Mōtsāʾ* / מוֹצָא)。この語は「出ること」という意味です。水が地から出てくるところ、泉のことも言います。
+
+## まん中の子
+
+[[Kalev-fils-de-Ḥetsron|Kālév]]には、側女の[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]から三人の息子がいます。Mōtsāʾは二番目です（*歴代誌上* 2:46）。二人の兄弟のうち、一人には名の挙がる子がいます。彼にはいません。
+
+聖書のもう一人の[[Motsaʾ-fils-de-Zimri|Mōtsāʾ]]は、[[Binyamin|Binyāmin]]の部族の、王[[Shaʾul-fils-de-Qish|Shāʾūl]]の子孫です。その家族は何世代にもわたって追われています。ここにいる人について残っているのは、親の名だけです。
+
+## あわせて読む
+
+両親：父[[Kalev-fils-de-Ḥetsron|Kālév]]、母[[ʿEfah-concubine-de-Kalev|ʿÉfāh]]。
+
+兄弟姉妹：[[Ḥur-de-Yehudah|Ḥūř]]、[[Yesher|Yéshèř]]、[[Shovav-fils-de-Kalev|Shōvāv]]、[[ʾArdon|ʾAřdōn]]、[[Meshaʿ-fils-de-Kalev|Méshāʿ]]、[[Ḥaran-fils-de-Kalev|Ḥāřān]]、[[Gazez-fils-de-Kalev|Gāzéz]]、[[Shever|Shèvèř]]、[[Tirḥanah|Tiřḥănāh]]、ほか。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Motsaʾ-fils-de-Zimri|Mōtsāʾ、Zimřīの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מוֹצָאの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、4162番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · מוֹצָא
+
+この名を持つ人は何人もいます。4162番は、その全員に共通の番号です。

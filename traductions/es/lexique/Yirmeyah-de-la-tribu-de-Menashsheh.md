@@ -8,15 +8,15 @@
 - *me*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yiřməyāh* / יִרְמְיָה). El nombre quizá significa «Yāh afloja», como se abre lo que estaba anudado. *Yāh* es una forma corta de **YHWH**.
 
 ## El mismo nombre que el nāvīʾ
 
-Este Yiřməyāh no es el del libro de *Jeremías*. El **nāvīʾ**, que lleva la palabra de **YHWH**, es de ʿĂnāthōth, cerca de Yəřūshālayim. Este vive lejos, al septentrión, al oriente del Yařdén, y antes.
+Este Yiřməyāh no es el del libro de *Jeremías*. El **nāvīʾ**, que lleva la palabra de **YHWH**, es de [[ʿAnatot|ʿĂnāthōth]], cerca de Yəřūshālayim. Este vive lejos, al septentrión, al oriente del Yařdén, y antes.
 
-Es el quinto de los siete jefes de la media tribu de Mənashshèh, entre [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] y [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]] (*1 Crónicas* 5:24).
+Es el quinto de los siete jefes de la media tribu de [[Menashsheh|Mənashshèh]], entre [[ʿAzriʾel-de-la-tribu-de-Menashsheh|ʿAzřīʾél]] y [[Hodawyah-de-la-tribu-de-Menashsheh|Hōdawyāh]] (*1 Crónicas* 5:24).
 
 ## El mismo nombre
 

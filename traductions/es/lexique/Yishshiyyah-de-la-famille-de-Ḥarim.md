@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *shsh*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Yishshiyyāh* / יִשִּׁיָּה) significa «Yāh prestará». Yāh es una forma corta de **YHWH**.
 
 ## El segundo de Ḥāřim
 
-Yishshiyyāh sigue a [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] en la familia de Ḥāřim (*Esdras* 10:31). Esta familia era pequeña en la primera vuelta de Bāvèl: 320 hombres (*Esdras* 2:32). Y sin embargo ocho de los suyos se casaron con extranjeras, tantos como en la gran familia de Paḥath Mōʾāv. Mucho antes que él, un hombre del mismo nombre se había unido a Dāwid en Tsīqəlag, cuando Dāwid huía de Shāʾūl (*1 Crónicas* 12:1-7).
+Yishshiyyāh sigue a [[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]] en la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:31). Esta familia era pequeña en la primera vuelta de [[Bavel|Bāvèl]]: 320 hombres (*Esdras* 2:32). Y sin embargo ocho de los suyos se casaron con extranjeras, tantos como en la gran familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]. Mucho antes que él, un hombre del mismo nombre se había unido a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], cuando [[Dawid|Dāwid]] huía de [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 12:1-7).
 
 ## El mismo nombre
 

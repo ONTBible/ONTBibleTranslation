@@ -10,11 +10,11 @@
 - *sh*: as in “ship”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
-The name is written (*Məthūshèlaḥ* / מְתוּשֶׁלַח), and its etymology is debated. The most widespread explanation hears in it ==the man with the dart==. *Méthū* would be an old word for “man”, of which the Bible keeps the plural, *məthīm*. *Shèlaḥ* is the weapon that is thrown or held: those who rebuild the wall of Yəřūshālayim work with one hand, and with the other hold the *shèlaḥ* (*Nehemiah* 4:11 (4:17)).
+The name is written (*Məthūshèlaḥ* / מְתוּשֶׁלַח), and its etymology is debated. The most widespread explanation hears in it ==the man with the dart==. *Méthū* would be an old word for “man”, of which the Bible keeps the plural, *məthīm*. *Shèlaḥ* is the weapon that is thrown or held: those who rebuild the wall of [[Yerushalayim|Yəřūshālayim]] work with one hand, and with the other hold the *shèlaḥ* (*Nehemiah* 4:11 (4:17)).
 
-Others think that *Shèlaḥ* is here a divine name, or that the whole name comes from Babylon. None of this is established.
+Others think that [[Shelaḥ|Shèlaḥ]] is here a divine name, or that the whole name comes from Babylon. None of this is established.
 
 Another proposal: ==when he dies, it will come==, hearing in it *mūth*, to die, and *shālaḥ*, to send. The dictionaries and the commentary cited below do not give this reading. It rests above all on what the numbers say, and they need to be looked at.
 
@@ -22,7 +22,7 @@ Another proposal: ==when he dies, it will come==, hearing in it *mūth*, to die,
 
 Nine hundred and sixty-nine years (*Genesis* 5:27). None of the ages the Hebrew Bible gives is greater.
 
-And this length of life is not a curiosity: it is ==a place in a count==. He is born of [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], of whom the text does not say “*and he died*”: “*he was no more, for **ʾĔlohīm** had taken him*” (*Genesis* 5:24). Only ʾÉliyyāhū, much later, will leave as he did, carried off alive (*2 Kings* 2:11). The father is taken without dying; the son is the one who lives the longest before dying.
+And this length of life is not a curiosity: it is ==a place in a count==. He is born of [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], of whom the text does not say “*and he died*”: “*he was no more, for **ʾĔlohīm** had taken him*” (*Genesis* 5:24). Only [[ʾEliyyahu|ʾÉliyyāhū]], much later, will leave as he did, carried off alive (*2 Kings* 2:11). The father is taken without dying; the son is the one who lives the longest before dying.
 
 He fathers [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], who fathers [[Noaḥ]]. Count the years: 187 years until [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], 182 more until [[Noaḥ]], 600 more until the waters (*Genesis* 5:25, 5:28 and 7:6). That makes 969. He dies ==in the very year of the **mabbūl**==. The text does not point it out; it gives the numbers and lets you count.
 

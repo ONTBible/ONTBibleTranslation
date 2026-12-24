@@ -9,7 +9,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Shəmaʿyāh is a **kohén**, the third of the five men of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] married to foreign women (*Ezra* 10:21).
 
-Ten verses further on, the same list names another family of Ḥāřim, which is not one of **kohănīm**. In it there is again a [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]] (*Ezra* 10:31). Same name, same family name, same matter: yet they are two men, if we follow the order of the list.
+Ten verses further on, the same list names another family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], which is not one of **kohănīm**. In it there is again a [[Shemaʿyah-de-la-seconde-famille-de-Ḥarim|Shəmaʿyāh]] (*Ezra* 10:31). Same name, same family name, same matter: yet they are two men, if we follow the order of the list.
 
 ## The same name
 

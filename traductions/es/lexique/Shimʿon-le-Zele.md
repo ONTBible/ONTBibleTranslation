@@ -9,21 +9,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Es un nombre hebreo escrito a la griega. Viene de *shāmaʿ*, oír. En el *Génesis*, Léʾāh llama así a su hijo porque **YHWH** la ha oído (*Génesis* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Es un nombre hebreo escrito a la griega. Viene de *shāmaʿ*, oír. En el *Génesis*, [[Leʾah|Léʾāh]] llama así a su hijo porque **YHWH** la ha oído (*Génesis* 29:33).
 
 ## Dos apodos para una sola palabra
 
-Dos de los Doce se llaman Shimʿōn. Uno recibe de Yéshūaʿ el nombre de [[Kefaʾ|Kéfāʾ]]. Al otro se lo designa con un apodo.
+Dos de los Doce se llaman Shimʿōn. Uno recibe de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] el nombre de [[Kefaʾ|Kéfāʾ]]. Al otro se lo designa con un apodo.
 
-*Mateo* y *Marcos* lo llaman *Kananaios*. Esta palabra no habla del país de Kənaʿan. Viene del arameo y significa «el celoso», el lleno de celo. *Lucas* la traduce al griego: «*al que llamaban el Celoso*», *zēlōtēs* (*Lucas* 6:15).
+*Mateo* y *Marcos* lo llaman *Kananaios*. Esta palabra no habla del país de [[Kenaʿan|Kənaʿan]]. Viene del arameo y significa «el celoso», el lleno de celo. *Lucas* la traduce al griego: «*al que llamaban el Celoso*», *zēlōtēs* (*Lucas* 6:15).
 
 ## ¿Celo por qué?
 
-Más tarde se llamó «zelotes» a unos hombres que combatían el poder de Rōmē. ¿Estuvo Shimʿōn cerca de gente como ellos? ¿O era simplemente ardiente en guardar la ley de Moshèh? El texto no lo explica.
+Más tarde se llamó «zelotes» a unos hombres que combatían el poder de [[Rome|Rōmē]]. ¿Estuvo Shimʿōn cerca de gente como ellos? ¿O era simplemente ardiente en guardar la ley de [[Mosheh|Moshèh]]? El texto no lo explica.
 
-Se lo nombra hacia el final de las listas. En *Mateo*, viene justo antes de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], el que entregará a Yéshūaʿ (*Mateo* 10:4). En la habitación alta de Yəřūshālayim, sigue ahí, entre los once que quedan (*Hechos de los Apóstoles* 1:13).
+Se lo nombra hacia el final de las listas. En *Mateo*, viene justo antes de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], el que entregará a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 10:4). En la habitación alta de [[Yerushalayim|Yəřūshālayim]], sigue ahí, entre los once que quedan (*Hechos de los Apóstoles* 1:13).
 
 ## El mismo nombre
 

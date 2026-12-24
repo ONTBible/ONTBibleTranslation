@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzziyyāh* / עֻזִּיָּה). The name means “my strength is Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Two names, like the mèlèkh
 
-ʿUzziyyāh is from the tribe of Léwī, son of [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] and father of [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chronicles* 6:9 (6:24)). In the list that goes back from Hémān, the man placed there is called ʿĂzařyāh (*1 Chronicles* 6:21 (6:36)).
+ʿUzziyyāh is from the tribe of [[Lewi|Léwī]], son of [[ʾUriʾel-fils-de-Taḥat|ʾŪřīʾél]] and father of [[Shaʾul-fils-de-ʿUzziyyah|Shāʾūl]] (*1 Chronicles* 6:9 (6:24)). In the list that goes back from [[Heman-le-chanteur|Hémān]], the man placed there is called ʿĂzařyāh (*1 Chronicles* 6:21 (6:36)).
 
-There is a similar case, and that one is certain. A **mèlèkh** of Yəhūdāh is named sometimes [[ʿUzziyyahu|ʿUzziyyāh]], sometimes ʿĂzařyāh. The two names look alike and may have been used for one person.
+There is a similar case, and that one is certain. A **mèlèkh** of [[Yehudah|Yəhūdāh]] is named sometimes [[ʿUzziyyahu|ʿUzziyyāh]], sometimes [[ʿUzziyyahu|ʿĂzařyāh]]. The two names look alike and may have been used for one person.
 
 ## See also
 

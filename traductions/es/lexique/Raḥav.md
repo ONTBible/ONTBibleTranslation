@@ -8,9 +8,9 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
-(*Řāḥāv* / רָחָב) — de *řāḥav* (*řāḥav* / רָחַב), ==ser ancho, hacer sitio==. Es la raíz de *řəḥōv*, la plaza abierta de una ciudad — la de [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] —, y la del pozo que [[Yitsḥāq]] llama Řəḥovōth: *ahora **YHWH** nos ha hecho sitio*.
+(*Řāḥāv* / רָחָב) — de *řāḥav* (*řāḥav* / רָחַב), ==ser ancho, hacer sitio==. Es la raíz de *řəḥōv*, la plaza abierta de una ciudad — la de [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]] —, y la del pozo que [[Yitsḥāq]] llama [[Reḥovot|Řəḥovōth]]: *ahora **YHWH** nos ha hecho sitio*.
 
 ==No hay que confundirla con *řahav*== (*řahav* / רַהַב), el monstruo de las aguas que **YHWH** golpea (*Salmos* 89:11, *Isaías* 51:9), y del que un salmo y un **nāvīʾ** hacen un nombre de [[Mitsřayim]] (*Salmos* 87:4, *Isaías* 30:7). ==Una he allí donde ella lleva una het==: dos palabras que el hebreo nunca ha confundido, y que el español «Rahab» escribe igual.
 
@@ -24,7 +24,7 @@ Su casa está ==en la muralla misma== de [[Yeriḥo|Yəřīḥō]]: vive en el r
 
 Luego sube a la azotea y habla.
 
-*Sé que **YHWH** les ha dado el país.* Ha oído lo que pasó en el mar de los Juncos, y lo que les ocurrió a los dos reyes del [[ʾĔmořī]], Sīḥōn y [[ʿŌg]]. *Nuestro **lév** se ha derretido*, dice. Y concluye: «porque **YHWH**, el **ʾĔlohīm** de ustedes, él es **ʾĔlohīm** en los **shāmayim** arriba y sobre la **ʾèřèts** abajo». ==Es la fórmula misma que *Deuteronomio* 4:39 pone en boca de [[Moshèh]]==, pronunciada aquí por una mujer del país que vienen a tomar.
+*Sé que **YHWH** les ha dado el país.* Ha oído lo que pasó en el mar de los Juncos, y lo que les ocurrió a los dos reyes del [[ʾĔmořī]], [[Siḥon|Sīḥōn]] y [[ʿŌg]]. *Nuestro **lév** se ha derretido*, dice. Y concluye: «porque **YHWH**, el **ʾĔlohīm** de ustedes, él es **ʾĔlohīm** en los **shāmayim** arriba y sobre la **ʾèřèts** abajo». ==Es la fórmula misma que *Deuteronomio* 4:39 pone en boca de [[Moshèh]]==, pronunciada aquí por una mujer del país que vienen a tomar.
 
 Y pide ==lo que ella ha dado==: *he actuado con ustedes con **ḥèsèd**; actúen, también ustedes, con **ḥèsèd** con la casa de mi padre*. Una *zōnāh* de [[Kenaʿan|Kənaʿan]] habla a los enviados de [[Yisřāʾél]] ==en la lengua de la **bəřīth**==.
 
@@ -32,7 +32,7 @@ Y pide ==lo que ella ha dado==: *he actuado con ustedes con **ḥèsèd**; actú
 
 Los hace bajar por la ventana, con una cuerda, a lo largo de la muralla. Ellos le dejan una señal: *tiqwath ḥūt ha-shānī* (*tiqwath ḥūt ha-shānī* / תִּקְוַת חוּט הַשָּׁנִי), ==este cordón de hilo escarlata==, que debe atar a la ventana. La palabra del cordón, *tiqwāh*, es en otros lugares la de ==la espera que se tiende hacia lo que viene==.
 
-Cuando la ciudad cae, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la hace salir con toda la casa de su padre. «Ella vive en medio de [[Yisřāʾél]] hasta este día», dice el texto, porque escondió ==a los **malʾākhīm**== — la palabra designa aquí a unos enviados humanos, los que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había mandado.
+Cuando la ciudad cae, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la hace salir con toda la casa de su padre. «Ella vive en medio de [[Yisřāʾél]] hasta el día de hoy», dice el texto, porque escondió ==a los **malʾākhīm**== — la palabra designa aquí a unos enviados humanos, los que [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había mandado.
 
 ## Lo que las Bəsōřōth y las ʾIggəřōth hacen de ella
 

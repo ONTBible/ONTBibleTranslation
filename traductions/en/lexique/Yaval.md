@@ -6,7 +6,7 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 *Yāvāl* (*Yāvāl* / יָבָל) brings to the ear a verb that means ==to lead, to bring==. A psalm asks: “*who will lead me to the strong city?*” (*Psalms* 60:11 (60:9)). A shepherd leads his animals, and the name suits the trade.
 
@@ -26,7 +26,7 @@ Imagine the evening of an arrival. The pegs are driven in, the cloth is stretche
 
 His ancestor [[Qayin]] had built a city. He founds the opposite: a house without walls. The same chapter tells of both.
 
-Later, [[ʾAvraham|ʾAvřāhām]] will live in this way. He pitches his tent near Béth-ʾÉl (*Genesis* 12:8), and he is sitting at the entrance of his tent when **YHWH** lets himself be seen by him (*Genesis* 18:1). ==What begins in the house of [[Qayin]], the house of the promise will live too.==
+Later, [[ʾAvraham|ʾAvřāhām]] will live in this way. He pitches his tent near [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 12:8), and he is sitting at the entrance of his tent when **YHWH** lets himself be seen by him (*Genesis* 18:1). ==What begins in the house of [[Qayin]], the house of the promise will live too.==
 
 ## See also
 

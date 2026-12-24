@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAttay* / עַתַּי): we do not know what this name means.
 
 ## Brother of the next king
 
-ʿAttay has the same mother as [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], the future **mèlèkh** of Yəhūdāh. She is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], the wife Řəḥavʿām loves most. She has four children: ʾĂviyyāh, ʿAttay, Zīzāʾ and Shəlomīth (*2 Chronicles* 11:20). The king chooses the first to reign. ʿAttay, the second, is never named again. A fighting man of the tribe of Gād, who came to join Dāwid, had had this name before him (*1 Chronicles* 12:12 (12:11)).
+ʿAttay has the same mother as [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], the future **mèlèkh** of [[Yehudah|Yəhūdāh]]. She is [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], the wife [[Reḥavʿam|Řəḥavʿām]] loves most. She has four children: [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]], ʿAttay, [[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] and [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]] (*2 Chronicles* 11:20). The king chooses the first to reign. ʿAttay, the second, is never named again. A fighting man of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], who came to join [[Dawid|Dāwid]], had had this name before him (*1 Chronicles* 12:12 (12:11)).
 
 ## See also
 

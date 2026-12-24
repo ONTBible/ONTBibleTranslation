@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Mèřèd* / מֶרֶד). The same word means “revolt”.
 
 ## Pařʿoh's son-in-law
 
-Mèřèd is the son of [[ʿEzrah|ʿÈzřāh]]. He has two wives. One is called “*the Yəhudiyyāh*”, the woman of Yəhūdāh. The other is [[Bityah|Bithyāh]], “*daughter of Pařʿoh, whom Mèřèd had taken*” (*1 Chronicles* 4:18). Pařʿoh is the title of the king of Mitsřayim. How did a man of Yəhūdāh come to marry his daughter? No story tells it.
+Mèřèd is the son of [[ʿEzrah|ʿÈzřāh]]. He has two wives. One is called “*the [[Yehudiyyah|Yəhudiyyāh]]*”, the woman of [[Yehudah|Yəhūdāh]]. The other is [[Bityah|Bithyāh]], “*daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]], whom Mèřèd had taken*” (*1 Chronicles* 4:18). [[Parʿoh|Pařʿoh]] is the title of the king of [[Mitsrayim|Mitsřayim]]. How did a man of [[Yehudah|Yəhūdāh]] come to marry his daughter? No story tells it.
 
-Several cities come from this house: ʾÈshtəmoaʿ, Gədōř, Sōkhō, Zānōaḥ. The sons are called their “fathers”.
+Several cities come from this house: [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], [[Gedor-ville-de-Yehudah|Gədōř]], [[Sokho|Sōkhō]], [[Zanoaḥ|Zānōaḥ]]. The sons are called their “fathers”.
 
 The two verses seem to be out of order. It is not always clear which mother had which children.
 

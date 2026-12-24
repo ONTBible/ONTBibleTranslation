@@ -7,15 +7,15 @@
 - *g*: always hard, as in “garden”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Agabos* / Ἄγαβος). We do not know what this name means.
 
 ## The belt
 
-Agabos is a **nāvīʾ**, a man who carries the word received from **ʾĔlohīm**. He comes from Yəřūshālayim. At Antiokheia, he announces a great famine over the whole inhabited earth. It comes under the emperor [[Klaudios]], and the disciples send help to Yəhūdāh (*Acts of the Apostles* 11:28-29).
+Agabos is a **nāvīʾ**, a man who carries the word received from **ʾĔlohīm**. He comes from [[Yerushalayim|Yəřūshālayim]]. At [[Antiokheia-de-Syrie|Antiokheia]], he announces a great famine over the whole inhabited earth. It comes under the emperor [[Klaudios]], and the disciples send help to [[Yehudah|Yəhūdāh]] (*Acts of the Apostles* 11:28-29).
 
-Years later, at Kaisareia, he takes Shāʾūl's belt. ==He ties his own feet and hands with it.== The man to whom it belongs, he says, will be bound like this in Yəřūshālayim (*Acts of the Apostles* 21:11). Everyone begs Shāʾūl not to go up there. He goes anyway, and he is arrested.
+Years later, at [[Kaisareia-au-bord-de-la-mer|Kaisareia]], he takes [[Shaʾul-de-Tarsos|Shāʾūl]]'s belt. ==He ties his own feet and hands with it.== The man to whom it belongs, he says, will be bound like this in [[Yerushalayim|Yəřūshālayim]] (*Acts of the Apostles* 21:11). Everyone begs [[Shaʾul-de-Tarsos|Shāʾūl]] not to go up there. He goes anyway, and he is arrested.
 
 ## How we know this
 

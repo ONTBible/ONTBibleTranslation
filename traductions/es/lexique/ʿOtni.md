@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʿOthnī* / עׇתְנִי): no se sabe qué significa este nombre.
 
 ## El primero de los nietos
 
-[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] es el primogénito de ʿOvéd ʾĔdōm, un portero de la casa de **YHWH**. Él mismo tiene hijos, y a ʿOthnī se lo nombra a la cabeza (*1 Crónicas* 26:7). La frase que los presenta dice dos cosas. Dirigen la casa de su padre, y son **gibbōřīm** de valor, hombres fuertes (*1 Crónicas* 26:6). Guardar una puerta pide, pues, tanta fuerza como confianza. El nombre de ʿOthnī no se lee en ningún otro lugar.
+[[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] es el primogénito de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], un portero de la casa de **YHWH**. Él mismo tiene hijos, y a ʿOthnī se lo nombra a la cabeza (*1 Crónicas* 26:7). La frase que los presenta dice dos cosas. Dirigen la casa de su padre, y son **gibbōřīm** de valor, hombres fuertes (*1 Crónicas* 26:6). Guardar una puerta pide, pues, tanta fuerza como confianza. El nombre de ʿOthnī no se lee en ningún otro lugar.
 
 ## Ver también
 

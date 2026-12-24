@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) means “**ʾÉl** sees”. **ʾÉl** is a name of God.
 
 ## The ark no longer travels
 
-Yaḥăzīʾél is the third of the four sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chronicles* 23:19 and 24:23). His family belongs to the group of Qəhāth, which used to carry the objects of the sanctuary on the shoulder. But Dāwid announces a change: the Ləwiyyim will no longer have to carry the dwelling of **YHWH** (*1 Chronicles* 23:26). It will stay in Yəřūshālayim. They will take care of the courtyards, the rooms, the loaves, and the singing in the morning and the evening.
+Yaḥăzīʾél is the third of the four sons of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Chronicles* 23:19 and 24:23). His family belongs to the group of [[Qehat|Qəhāth]], which used to carry the objects of the sanctuary on the shoulder. But [[Dawid|Dāwid]] announces a change: the [[Lewi|Ləwiyyim]] will no longer have to carry the dwelling of **YHWH** (*1 Chronicles* 23:26). It will stay in [[Yerushalayim|Yəřūshālayim]]. They will take care of the courtyards, the rooms, the loaves, and the singing in the morning and the evening.
 
 ## See also
 

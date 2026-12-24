@@ -7,13 +7,13 @@
 - *h*: al final de la palabra, no se oye.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zimmāh* / זִמָּה). Una palabra hebrea semejante significa «proyecto», a menudo un mal proyecto. No se sabe si el nombre tenía este sentido.
 
 ## Un nombre que vuelve en la familia
 
-Zimmāh es el padre de [[Yoʾaḥ-fils-de-Zimmah|Yōʾāḥ]], un hombre de Léwī de la rama de Géřəshōn que ayuda a poner otra vez en condiciones el Templo (*2 Crónicas* 29:12). En una vieja lista de Géřəshōn, un [[Zimmah-fils-de-Shimʿi|Zimmāh]] tiene ya a un Yōʾāḥ justo después de él (*1 Crónicas* 6:5-6 (6:20-21)). Los dos nombres se encuentran, pues, juntos en épocas alejadas. Pero la vieja lista podría hablar también de los mismos hombres.
+Zimmāh es el padre de [[Yoʾaḥ-fils-de-Zimmah|Yōʾāḥ]], un hombre de [[Lewi|Léwī]] de la rama de [[Gereshon|Géřəshōn]] que ayuda a poner otra vez en condiciones el Templo (*2 Crónicas* 29:12). En una vieja lista de [[Gereshon|Géřəshōn]], un [[Zimmah-fils-de-Shimʿi|Zimmāh]] tiene ya a un [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]] justo después de él (*1 Crónicas* 6:5-6 (6:20-21)). Los dos nombres se encuentran, pues, juntos en épocas alejadas. Pero la vieja lista podría hablar también de los mismos hombres.
 
 ## Ver también
 

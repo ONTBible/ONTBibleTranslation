@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Səřāyāh* / שְׂרָיָה). El nombre significa «**YHWH** persiste», «**YHWH** se mantiene firme». Termina en *Yāh*, una forma corta de **YHWH**.
 
 ## El que escribe
 
-[[Dawid|Dāwid]] reina sobre todo Yisřāʾél. El texto enumera a sus hombres: un comandante del ejército, un hombre encargado de recordar los asuntos, dos **kohănīm**, y «*Səřāyāh, secretario*» (*2 Samuel* 8:17).
+[[Dawid|Dāwid]] reina sobre todo [[Yisraʾel|Yisřāʾél]]. El texto enumera a sus hombres: un comandante del ejército, un hombre encargado de recordar los asuntos, dos **kohănīm**, y «*Səřāyāh, secretario*» (*2 Samuel* 8:17).
 
 La palabra hebrea, *sōféř*, designa al que escribe y al que cuenta. En la corte, las cartas y las listas pasan por sus manos. La Biblia, sin embargo, no transmite ningún texto escrito por él.
 
@@ -22,7 +22,7 @@ La palabra hebrea, *sōféř*, designa al que escribe y al que cuenta. En la cor
 
 Las otras listas ponen en el mismo puesto un nombre cada vez diferente. *1 Crónicas* 18:16 escribe Shawshāʾ. *2 Samuel* 20:25 da una tercera forma, que los propios copistas corrigieron. Se trata probablemente del mismo hombre, quizá un extranjero cuyo nombre era difícil de escribir en hebreo.
 
-Bajo Shəlomoh, dos hermanos son secretarios a su vez: [[ʾEliḥoref|ʾĔlīḥořèf]] y [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]], «*hijos de Shīshāʾ*» (*1 Reyes* 4:3). Si Shīshāʾ es también una forma de este nombre, ==los hijos siguieron el oficio de su padre==.
+Bajo [[Shelomoh|Shəlomoh]], dos hermanos son secretarios a su vez: [[ʾEliḥoref|ʾĔlīḥořèf]] y [[ʾAḥiyyah-scribe-de-Shelomoh|ʾĂḥiyyāh]], «*hijos de Shīshāʾ*» (*1 Reyes* 4:3). Si Shīshāʾ es también una forma de este nombre, ==los hijos siguieron el oficio de su padre==.
 
 ## Ver también
 

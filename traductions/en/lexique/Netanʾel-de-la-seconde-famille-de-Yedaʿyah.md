@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”. **ʾÉl** is a name of God.
 
 ## The last name
 
-Nəthanʾél closes the list of the leaders of the **kohănīm** in the time of Yōyāqīm (*Nehemiah* 12:21). His family is that of the [[Yedaʿyah-dernier-des-vingt-deux-chefs|second Yədaʿyāh]], who was already the last in the list of the return (*Nehemiah* 12:7). So in one generation, the order has hardly changed. [[Netanʾel-musicien-à-la-fête-du-mur|Another Nəthanʾél]] plays music on the day the wall is celebrated (*Nehemiah* 12:36). Nothing suggests that it is him.
+Nəthanʾél closes the list of the leaders of the **kohănīm** in the time of [[Yoyaqim|Yōyāqīm]] (*Nehemiah* 12:21). His family is that of the [[Yedaʿyah-dernier-des-vingt-deux-chefs|second Yədaʿyāh]], who was already the last in the list of the return (*Nehemiah* 12:7). So in one generation, the order has hardly changed. [[Netanʾel-musicien-à-la-fête-du-mur|Another Nəthanʾél]] plays music on the day the wall is celebrated (*Nehemiah* 12:36). Nothing suggests that it is him.
 
 ## The same name
 

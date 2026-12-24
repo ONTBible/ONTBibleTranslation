@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāyāh* / מִיכָיָה). The name is a question: “Who is like Yāh?” *Yāh* is a short form of **YHWH**.
 
 ## One name, two spellings
 
-Mīkhāyāh appears behind his son [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], one of the five men sent to Ḥuldāh by [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Kings* 22:12).
+Mīkhāyāh appears behind his son [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], one of the five men sent to [[Ḥuldah|Ḥuldāh]] by [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Kings* 22:12).
 
-The book of *Chronicles* shortens his name to Mīkhāh, and it calls his son ʿAvdōn (*2 Chronicles* 34:20). Mīkhāh is the same question, without the name of **YHWH** written at the end. Of the father, we know nothing more: neither his city nor his trade.
+The book of *Chronicles* shortens his name to Mīkhāh, and it calls his son [[ʿAkhbor-fils-de-Mikhayah|ʿAvdōn]] (*2 Chronicles* 34:20). Mīkhāh is the same question, without the name of **YHWH** written at the end. Of the father, we know nothing more: neither his city nor his trade.
 
 ## See also
 

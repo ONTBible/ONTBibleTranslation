@@ -7,21 +7,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*ʿĂmāsay* / עֲמָשַׂי). We do not know what this name means. It has been compared with a verb that means “to load a burden”, without certainty.
 
 ## An ancestor of Shəmūʾél
 
-ʿĂmāsay is from the tribe of Léwī, a son of [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Chronicles* 6:10 (6:25)). The rest of his family leads to [[Shemuʾel|Shəmūʾél]], the **nāvīʾ**, then to that man's grandson, Hémān the singer (*1 Chronicles* 6:18-20 (6:33-35)).
+ʿĂmāsay is from the tribe of [[Lewi|Léwī]], a son of [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]] (*1 Chronicles* 6:10 (6:25)). The rest of his family leads to [[Shemuʾel|Shəmūʾél]], the **nāvīʾ**, then to that man's grandson, [[Heman-le-chanteur|Hémān]] the singer (*1 Chronicles* 6:18-20 (6:33-35)).
 
-The name comes back under the **mèlèkh** Ḥizqiyyāhū, in the same family. A certain Maḥath, “*son of ʿĂmāsay*”, then helps to purify the temple (*2 Chronicles* 29:12).
+The name comes back under the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], in the same family. A certain [[Maḥat-fils-de-ʿAmasay|Maḥath]], “*son of ʿĂmāsay*”, then helps to purify the temple (*2 Chronicles* 29:12).
 
 ## See also
 
 House: [[ʾElqanah-fils-de-Shaʾul|ʾÈlqānāh]], the father.
 
-Son: [[ʾAḥimot|ʾĂḥīmōth]].
+His brother, or his son: [[ʾAḥimot|ʾĂḥīmōth]].
 
 ## The same name
 

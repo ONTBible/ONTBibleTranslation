@@ -11,25 +11,27 @@
 
 The first verse of the Bible has seven words in Hebrew. Two of them do not come through in any translation: “*bə-řéʾshīth bāřāʾ ʾĔlohīm ==ʾèth== ha-shāmayim wə-==ʾèth== hā-ʾāřèts*” (Genesis 1:1).
 
-*ʾÈth* means nothing in English. ==It is a signpost.== It announces: what comes now is what the verb reaches. **ʾĔlohīm** orchestrated… what? *ʾèth*: the **shāmayim**. *ʾèth*: the **ʾèřèts**.
+*ʾÈth* has no meaning that English could give back. ==It is a signpost.== It announces: what comes now is what the verb reaches. **ʾĔlohīm** orchestrated… what? *ʾèth*: the **shāmayim**. *ʾèth*: the **ʾèřèts**.
 
 ## What it is for
 
-In English, it is the position that speaks: “the dog bites the man” is not “the man bites the dog”. In Hebrew, words move around more, and nothing in the form of the noun says whether it acts or is acted upon.
+In English, the order of the words does the work. “The dog bites the man” is not “the man bites the dog”. In Hebrew, words move around more, and nothing in the form of the noun says whether it acts or is acted upon.
 
-*ʾÈth* helps the reader. Look at this verse, where what is reached comes first: “==ʾèth== *your voice I heard in the Garden*” (Genesis 3:10). Without the signpost, we would hesitate for a moment.
+English keeps one small trace of another way. Take “him”. Wherever you put it, you know that he is not the one who acts: something reaches him. “Him I saw.” English changes the word itself, and only for a few: *he* and *him*, *she* and *her*, *they* and *them*. Hebrew leaves the noun alone and sets *ʾèth* in front of it.
 
-It is not required for all that. The old poems do very well without it. The song of the sea (Exodus 15:2-18) and that of Dəvōřāh (Judges 5) do not have a single one.
+Look at this verse, where what is reached comes first: “==ʾèth== *your voice I heard in the Garden*” (Genesis 3:10). Without the signpost, we would hesitate for a moment.
+
+Even so, it is not required. The old poems do very well without it. The song of the sea (Exodus 15:2-18) and that of [[Devorah|Dəvōřāh]] (Judges 5) do not have a single one.
 
 ## Only in front of what is known
 
 The signpost is not put in front of just any word. Ninety-seven times out of a hundred, what follows is ==something specific==: *the* sky, *my* brother, a proper name. For “a son” or “some bread”, Hebrew usually does without it.
 
-It is a fine distinction that English expresses in another way, with its articles: *a* tree, *the* tree.
+You make this distinction all day long without thinking of it. “I bought *a* tree” and “I bought *the* tree” are not the same news.
 
 ## When it becomes a whole word
 
-It can carry a person at its end. Then it is translated:
+It can carry a person at its end. Then it is translated, and here is our “him” again:
 
 - *ʾothī*, me;
 - *ʾothō*, him, and *ʾothāh*, her;

@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת). We do not know what this name means.
 
 ## A name the tribe liked
 
-Yəřīmōth is the fourth of the five sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chronicles* 7:7). They are heads of families in the tribe of Binyāmin.
+Yəřīmōth is the fourth of the five sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chronicles* 7:7). They are heads of families in the tribe of [[Binyamin|Binyāmin]].
 
-In the next verse, a son of Bèkhèř, Bèlaʿ's brother, is called Yəřémōth: it is the same name, with a different vowel (*1 Chronicles* 7:8). And among the men of Binyāmin who join Dāwid at Tsīqəlag, we find yet another [[Yerimot-archer-de-Binyamin|Yəřīmōth]] (*1 Chronicles* 12:6 (12:5)).
+In the next verse, a son of [[Bekher-fils-de-Binyamin|Bèkhèř]], [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]'s brother, is called [[Yeremot-fils-de-Bekher|Yəřémōth]]: it is the same name, with a different vowel (*1 Chronicles* 7:8). And among the men of [[Binyamin|Binyāmin]] who join [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]], we find yet another [[Yerimot-archer-de-Binyamin|Yəřīmōth]] (*1 Chronicles* 12:6 (12:5)).
 
 ## See also
 

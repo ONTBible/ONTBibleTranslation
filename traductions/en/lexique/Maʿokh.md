@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Māʿōkh* / מָעוֹךְ). We do not know what this name means.
 
 ## The father of the mèlèkh of Gath
 
-Dāwid cannot go on fleeing from Shāʾūl. With six hundred men, he goes over to the enemy and takes shelter in Gath, a city of the Pəlishtīm. Its **mèlèkh** is “*ʾĀkhīsh, son of Māʿōkh*” (*1 Samuel* 27:2).
+[[Dawid|Dāwid]] cannot go on fleeing from [[Shaʾul-fils-de-Qish|Shāʾūl]]. With six hundred men, he goes over to the enemy and takes shelter in [[Gat|Gath]], a city of the [[Pelishtim|Pəlishtīm]]. Its **mèlèkh** is “[[ʾAkhish|ʾĀkhīsh]]*, son of Māʿōkh*” (*1 Samuel* 27:2).
 
-Years later, two slaves of Shimʿī also run away to Gath. The text then speaks of [[ʾAkhish|ʾĀkhīsh]], “*son of Maʿăkhāh*” (*1 Kings* 2:39). The two names are alike. It is probably the same father, written differently, but nothing confirms it.
+Years later, two slaves of [[Shimʿi-fils-de-Geraʾ|Shimʿī]] also run away to [[Gat|Gath]]. The text then speaks of [[ʾAkhish|ʾĀkhīsh]], “*son of Maʿăkhāh*” (*1 Kings* 2:39). The two names are alike. It is probably the same father, written differently, but nothing confirms it.
 
 ## See also
 

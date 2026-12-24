@@ -8,15 +8,15 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Kouartos* / Κούαρτος). Es un nombre latino escrito a la griega. Significa «el cuarto».
 
 ## «El hermano»
 
-Alrededor de Shāʾūl, en el momento en que termina su carta a los de Rōmē, varias personas quieren añadir su saludo. [[Gaios-hôte-de-Shaʾul|Gaios]] es quien lo aloja. [[Erastos]] es el administrador de la ciudad. El último es solamente «*Kouartos, el hermano*» (*Romanos* 16:23).
+Alrededor de [[Shaʾul-de-Tarsos|Shāʾūl]], en el momento en que termina su carta a los de [[Rome|Rōmē]], varias personas quieren añadir su saludo. [[Gaios-hôte-de-Shaʾul|Gaios]] es quien lo aloja. [[Erastos]] es el administrador de la ciudad. El último es solamente «*Kouartos, el hermano*» (*Romanos* 16:23).
 
-¿Hermano de quién? Entre ellos, los que se unían a Yéshūaʿ se llamaban «hermanos». Es probablemente lo que la palabra quiere decir aquí. No se sabe nada más de él.
+¿Hermano de quién? Entre ellos, los que se unían a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se llamaban «hermanos». Es probablemente lo que la palabra quiere decir aquí. No se sabe nada más de él.
 
 ## Cómo lo sabemos
 

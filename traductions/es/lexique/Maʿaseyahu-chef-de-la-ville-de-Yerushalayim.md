@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
 
 ## Enviado con el dinero
 
-Maʿăséyāhū es «*el **sař** de la ciudad*», el jefe de Yəřūshālayim. En el año dieciocho de su reinado, Yoʾshiyyāhū quiere reparar el Templo. Envía a tres hombres de confianza: el escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], el jefe de la ciudad, y [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], el hombre de los archivos (*2 Crónicas* 34:8). Van a ver al **kohén** Ḥilqiyyāhū. El dinero dado por el pueblo pasa entonces a los obreros, que compran piedras talladas y madera (*2 Crónicas* 34:9-11).
+Maʿăséyāhū es «*el **sař** de la ciudad*», el jefe de [[Yerushalayim|Yəřūshālayim]]. En el año dieciocho de su reinado, [[Yoʾshiyyahu|Yoʾshiyyāhū]] quiere reparar el Templo. Envía a tres hombres de confianza: el escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], el jefe de la ciudad, y [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], el hombre de los archivos (*2 Crónicas* 34:8). Van a ver al **kohén** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. El dinero dado por el pueblo pasa entonces a los obreros, que compran piedras talladas y madera (*2 Crónicas* 34:9-11).
 
 ## El mismo nombre
 

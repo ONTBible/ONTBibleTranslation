@@ -8,21 +8,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Géřāʾ* / גֵּרָא). We do not know what this name means.
 
 ## A very common name in the tribe
 
-Géřāʾ is the fourth of the ten sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] in the list of those who left for Mitsřayim (*Genesis* 46:21). He has no clan on the banks of the Yařdén (*Numbers* 26:38-41).
+Géřāʾ is the fourth of the ten sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] in the list of those who left for [[Mitsrayim|Mitsřayim]] (*Genesis* 46:21). He has no clan on the banks of the [[Yarden|Yařdén]] (*Numbers* 26:38-41).
 
 *1 Chronicles* 8:3-5 places two Géřāʾs among the sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]]. It is hard to say whether one of them is ours.
 
 ## “Son of Géřāʾ”
 
-In the time of the **shofətīm**, Yisřāʾél pays tribute to ʿÈglōn, **mèlèkh** of Mōʾāv. The man who carries it is “*[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], son of Géřāʾ*”, a left-handed man of the tribe of Binyāmin. He hides a sword under his clothes and kills the king (*Judges* 3:15-21).
+In the time of the **shofətīm**, [[Yisraʾel|Yisřāʾél]] pays tribute to [[ʿEglon|ʿÈglōn]], **mèlèkh** of [[Moʾav|Mōʾāv]]. The man who carries it is “[[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]*, son of Géřāʾ*”, a left-handed man of the tribe of [[Binyamin|Binyāmin]]. He hides a sword under his clothes and kills the king (*Judges* 3:15-21).
 
-Centuries separate the two men. “Son of Géřāʾ” may mean here “from the family of Géřāʾ”, unless ʾÉhūd's father bore the same name as the ancestor. In Dāwid's time, there is still a Géřāʾ in the tribe: his son Shimʿī insults the **mèlèkh** as he flees (*2 Samuel* 16:5).
+Centuries separate the two men. “Son of Géřāʾ” may mean here “from the family of Géřāʾ”, unless [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]]'s father bore the same name as the ancestor. In [[Dawid|Dāwid]]'s time, there is still a Géřāʾ in the tribe: his son [[Shimʿi-fils-de-Geraʾ|Shimʿī]] insults the **mèlèkh** as he flees (*2 Samuel* 16:5).
 
 ## See also
 
@@ -30,7 +30,7 @@ House: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], the father.
 
 Brothers: [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], [[Bekher-fils-de-Binyamin|Bèkhèř]], [[ʾAshbel|ʾAshbél]], [[Naʿaman-fils-de-Binyamin|Naʿămān]], [[Roʾsh-fils-de-Binyamin|Řoʾsh]], [[Muppim|Muppīm]], [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], [[ʾArd-fils-de-Binyamin|ʾAřd]], [[ʾAḥiram|ʾĂḥīřām]] and [[Yediʿaʾel-fils-de-Binyamin|Yədīʿăʾél]].
 
-Son: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
+Perhaps his descendant: [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]].
 
 ## The same name
 

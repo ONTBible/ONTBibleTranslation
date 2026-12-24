@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Néřiyyāhū* / נֵרִיָּהוּ) — *néř* (נֵר), ==the lamp==, and *Yāhū*. ==My lamp is **YHWH**==, or ==lamp of **YHWH**==.
 
@@ -19,11 +19,11 @@ And the song of [[Dāwid]] says almost the name, in so many words: *kī ʾattāh
 
 ## What the corpus does with it
 
-We know of him ==only his sons and his father==. He is the son of Maḥséyāh — ==**YHWH** is a refuge== (*Jeremiah* 32:12). And he is the father of two men who carried the writings of [[Yirmeyahu|Yiřməyāhū]].
+We know of him ==only his sons and his father==. He is the son of [[Maḥseyah|Maḥséyāh]] — ==**YHWH** is a refuge== (*Jeremiah* 32:12). And he is the father of two men who carried the writings of [[Yirmeyahu|Yiřməyāhū]].
 
 [[Bāřūkh]], the scribe, writes the scroll from dictation, reads it aloud before the people, writes it again when the king has burned it (*Jeremiah* 36).
 
-Səřāyāh leaves for [[Bāvèl]] with King [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. [[Yirmeyahu|Yiřməyāhū]] entrusts him with a book in which are written the disasters that will come upon [[Bāvèl]]. ==When you have read it, tie a stone to it and throw it into the middle of the [[Prat|Pəřāth]]==: this is how [[Bāvèl]] will sink (*Jeremiah* 51:59-64). An ancient seal is known with the name ==Səřāyāhū, son of Néřiyyāhū==. It may be his.
+[[Serayah-fils-de-Neriyyah|Səřāyāh]] leaves for [[Bāvèl]] with King [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. [[Yirmeyahu|Yiřməyāhū]] entrusts him with a book in which are written the disasters that will come upon [[Bāvèl]]. ==When you have read it, tie a stone to it and throw it into the middle of the [[Prat|Pəřāth]]==: this is how [[Bāvèl]] will sink (*Jeremiah* 51:59-64). An ancient seal is known with the name ==[[Serayah-fils-de-Neriyyah|Səřāyāhū]], son of Néřiyyāhū==. It may be his.
 
 The text does not say in so many words that the two are brothers. It gives them ==the same father and the same grandfather==.
 
@@ -35,7 +35,7 @@ The corpus says nothing else about Néřiyyāhū. He stands ==behind his sons==,
 
 ## See also
 
-His sons: [[Bāřūkh]], and Səřāyāh.
+His sons: [[Bāřūkh]], and [[Serayah-fils-de-Neriyyah|Səřāyāh]].
 
 The one they serve: [[Yirmeyahu|Yiřməyāhū]].
 
@@ -45,7 +45,7 @@ Where the book sinks: the [[Prat|Pəřāth]], in [[Bāvèl]].
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it ten times, all of them in *Jeremiah*: seven times *Néřiyyāh*, three times *Néřiyyāhū*.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נֵרִיָּהוּ: the father of Bāřūkh and Səřāyāh.
-- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/), for the seal of Səřāyāhū, published by Nahman Avigad in 1978. Two seal impressions with the name “*Bèrèkhyāhū son of Néřiyyāhū, the scribe*” are also known. Their authenticity has been [disputed since 2014](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf), and we do not rely on them.
+- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/), for the seal of Səřāyāhū, published by Nahman Avigad in 1978. Two seal impressions with the name “*Bèřèkhyāhū son of Néřiyyāhū, the scribe*” are also known. Their authenticity has been [disputed since 2014](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf), and we do not rely on them.
 
 ## Formes
 

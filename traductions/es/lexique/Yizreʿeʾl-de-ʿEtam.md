@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yizřəʿèʾl* / יִזְרְעֶאל). El nombre significa «**ʾÉl** siembra». **ʾÉl** es el nombre de Dios en singular.
 
 ## El nombre de una ciudad y de dos hombres
 
-Dos ciudades se llaman también Yizřəʿèʾl. Una está al septentrión. La otra está en las montañas de Yəhūdāh (*Josué* 15:56), la tribu de este hombre.
+Dos ciudades se llaman también [[Yizreʿeʾl|Yizřəʿèʾl]]. Una está al septentrión. La otra está en las montañas de [[Yehudah|Yəhūdāh]] (*Josué* 15:56), la tribu de este hombre.
 
-Es el primero de los tres hermanos ligados a la ciudad de ʿÉtām (*1 Crónicas* 4:3). El otro hombre de este nombre es [[Yizreʿeʾl-fils-de-Hosheaʿ|un hijo]] del **nāvīʾ** Hōshéaʿ. **YHWH** mismo elige ese nombre para el niño (*Oseas* 1:4). Aquí, nadie explica la elección.
+Es el primero de los tres hermanos ligados a la ciudad de [[ʿEtam|ʿÉtām]] (*1 Crónicas* 4:3). El otro hombre de este nombre es [[Yizreʿeʾl-fils-de-Hosheaʿ|un hijo]] del **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]]. **YHWH** mismo elige ese nombre para el niño (*Oseas* 1:4). Aquí, nadie explica la elección.
 
 ## Ver también
 

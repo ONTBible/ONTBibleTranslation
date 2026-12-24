@@ -6,7 +6,7 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Kařkas* / כַּרְכַּס). Es un nombre de Persia. No se sabe qué significa.
 
@@ -14,7 +14,7 @@
 
 Kařkas cierra la lista de los servidores que el rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] envía a la reina (*Ester* 1:10). Siete días de banquete, siete servidores, y un poco más adelante siete consejeros: este comienzo del libro de *Ester* cuenta por siete.
 
-A Kařkas solo se lo nombra aquí. Con los otros seis, debe traer a Washtī ante los invitados. No lo consigue, y el libro no dice si el rey se lo reprochó.
+A Kařkas solo se lo nombra aquí. Con los otros seis, debe traer a [[Washti|Washtī]] ante los invitados. No lo consigue, y el libro no dice si el rey se lo reprochó.
 
 ## Cómo lo sabemos
 

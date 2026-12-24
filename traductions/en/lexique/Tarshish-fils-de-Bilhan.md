@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Tařshīsh* / תַּרְשִׁישׁ). We do not know what this name means. The same word names a precious stone, and a very distant port.
 
 ## A child with the name of a port
 
-Tařshīsh is the sixth of the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chronicles* 7:10). His tribe, Binyāmin, lives in the hills, far from the great voyages.
+Tařshīsh is the sixth of the seven sons of [[Bilhan-fils-de-Yediʿaʾel|Bilhān]] (*1 Chronicles* 7:10). His tribe, [[Binyamin|Binyāmin]], lives in the hills, far from the great voyages.
 
-The port of Tařshīsh is at the end of the sea. We no longer know exactly where. It is there that Yōnāh wants to flee when he boards a ship (*Jonah* 1:3). The text does not explain why a child of Binyāmin was given this name.
+The port of Tařshīsh is at the end of the sea. We no longer know exactly where. It is there that [[Yonah|Yōnāh]] wants to flee when he boards a ship (*Jonah* 1:3). The text does not explain why a child of [[Binyamin|Binyāmin]] was given this name.
 
 ## See also
 

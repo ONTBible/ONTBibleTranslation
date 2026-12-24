@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Zāvūd* / זָבוּד). The name means “given as a present”.
 
 ## The king's friend
 
-Zāvūd, son of Nāthān, has two titles in the list of Shəlomoh's men: he is **kohén** and “*friend of the **mèlèkh***” (*1 Kings* 4:5). Friend of the king seems to be a real office, that of someone close whose advice is heard. [[Ḥushay|Ḥūshay]] had held it with Dāwid.
+Zāvūd, son of Nāthān, has two titles in the list of [[Shelomoh|Shəlomoh]]'s men: he is **kohén** and “*friend of the **mèlèkh***” (*1 Kings* 4:5). Friend of the king seems to be a real office, that of someone close whose advice is heard. [[Ḥushay|Ḥūshay]] had held it with [[Dawid|Dāwid]].
 
-[[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]], head of the stewards, also has a father named Nāthān. They are probably brothers. Their father is perhaps [[Natan-le-naviʾ|the **nāvīʾ**]] who had helped Shəlomoh to become king. The text does not say.
+[[ʿAzaryahu-fils-de-Natan|ʿĂzařyāhū]], head of the stewards, also has a father named Nāthān. They are probably brothers. Their father is perhaps [[Natan-le-naviʾ|the nāvīʾ]] who had helped [[Shelomoh|Shəlomoh]] to become king. The text does not say.
 
 ## See also
 

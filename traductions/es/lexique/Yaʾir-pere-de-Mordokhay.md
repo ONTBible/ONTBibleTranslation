@@ -7,15 +7,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yāʾīř* / יָאִיר). El nombre significa «él alumbra».
 
 ## Un padre en el exilio
 
-Yāʾīř es el padre de [[Mordekhai|Mořdŏkhay]], el hombre que criará a ʾÈstéř. Su nombre llega en el momento en que se presenta a su hijo: «*Mořdŏkhay, hijo de Yāʾīř, hijo de [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], hijo de Qīsh, un hombre de Binyāmin*» (*Ester* 2:5).
+Yāʾīř es el padre de [[Mordekhai|Mořdŏkhay]], el hombre que criará a [[ʾEster|ʾÈstéř]]. Su nombre llega en el momento en que se presenta a su hijo: «[[Mordekhai|Mořdŏkhay]]*, hijo de Yāʾīř, hijo de [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], hijo de [[Qish-ancêtre-de-Mordokhay|Qīsh]], un hombre de [[Binyamin|Binyāmin]]*» (*Ester* 2:5).
 
-La familia vive en Shūshan, en Persia, muy lejos de su país. Está allí desde que el **mèlèkh** de Bāvèl se llevó a la gente de Yəřūshālayim. El libro no dice si Yāʾīř conoció Yəřūshālayim, ni si vive todavía.
+La familia vive en [[Shushan|Shūshan]], en Persia, muy lejos de su país. Está allí desde que el **mèlèkh** de [[Bavel|Bāvèl]] se llevó a la gente de [[Yerushalayim|Yəřūshālayim]]. El libro no dice si Yāʾīř conoció [[Yerushalayim|Yəřūshālayim]], ni si vive todavía.
 
 ## Ver también
 

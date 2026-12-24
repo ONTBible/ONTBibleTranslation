@@ -10,7 +10,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yəshaʿyāhū* / יְשַׁעְיָהוּ) — *yèshaʿ* y *Yāhū*. *Yèshaʿ* es ==la liberación==: un hombre está acorralado, apretado por todos lados, y alguien lo saca de ahí. El nombre dice, pues: ==la liberación es de **YHWH**==.
 
@@ -20,7 +20,7 @@ Es la raíz de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], de [[Hōshéaʿ]] y de [
 
 ## El nāvīʾ de cuatro reyes
 
-Es ==un **nāvīʾ** de [[Yerushalayim|Yəřūshālayim]]==, en tiempos de cuatro reyes de [[Yehudah|Yəhūdāh]]: [[ʿUzziyyāhū]], Yōthām, [[ʾĀḥāz]] y [[Ḥizqiyyāhū]] (*Isaías* 1:1). Es el siglo VIII antes de nuestra era, la hora en que [[ʾAssur|ʾAshshūř]] se traga los pequeños reinos uno a uno.
+Es ==un **nāvīʾ** de [[Yerushalayim|Yəřūshālayim]]==, en tiempos de cuatro reyes de [[Yehudah|Yəhūdāh]]: [[ʿUzziyyāhū]], [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], [[ʾĀḥāz]] y [[Ḥizqiyyāhū]] (*Isaías* 1:1). Es el siglo VIII antes de nuestra era, la hora en que [[ʾAssur|ʾAshshūř]] se traga los pequeños reinos uno a uno.
 
 ### El año en que muere el rey
 
@@ -36,13 +36,13 @@ No solo habla él: ==su casa habla==. A su mujer la llaman *ha-nəvīʾāh*, la 
 
 Él mismo lo dice: «*yo y los hijos que* **YHWH** *me ha dado, somos signos*» (*Isaías* 8:18). Y durante tres años anda desnudo y descalzo, ==signo vivo== contra [[Mitsřayim]] y [[Koush|Kūsh]] (*Isaías* 20:3).
 
-Cuando el ejército de [[ʾAssur|ʾAshshūř]] rodea la ciudad, el rey [[Ḥizqiyyāhū]] se rasga la ropa y manda buscar a Yəshaʿyāhū (*2 Reyes* 19:2). La respuesta llega: la ciudad no será tomada. No lo es.
+Cuando el ejército de [[ʾAssur|ʾAshshūř]] rodea la ciudad, el rey [[Ḥizqiyyāhū]] se rasga la ropa y envía hombres a Yəshaʿyāhū (*2 Reyes* 19:2). La respuesta llega: la ciudad no será tomada. Y no la toman.
 
 ## El libro que lleva su nombre
 
 *Yəshaʿyāhū*, que la ONT coloca en los **Nəvīʾīm** — después de [[Yirmeyahu|Yiřməyāhū]] y [[Yeḥezqeʾl|Yəḥèzqéʾl]], para terminar con la consolación. Es ahí donde se leen las seis capacidades de la **řūaḥ** de **YHWH**, que reposan sobre el rey prometido: **ḥokhmāh** y **bīnāh**, **ʿétsāh** y **gəvūřāh**, **daʿath** y **yiřʾāh** (*Isaías* 11:2-3).
 
-Y es su rollo el que tienden a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en la asamblea de [[Natsrat|Nātsəřath]]. Él lo desenrolla y lee: *la* **řūaḥ** *está sobre mí… para anunciar* (*lə-vasséř* / לְבַשֵּׂר) *a los* **ʿănāwīm** — el verbo del **məvasséř** (*Lucas* 4:17-21; *Isaías* 61:1). ==Un hombre cuyo nombre dice la liberación lee el rollo de un hombre cuyo nombre dice la liberación.== Lūqās no lo hace notar.
+Y es su rollo el que tienden a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en la asamblea de [[Natsrat|Nātsəřath]]. Él lo desenrolla y lee: *la* **řūaḥ** *está sobre mí… para anunciar* (*lə-vasséř* / לְבַשֵּׂר) *a los* **ʿănāwīm** — el verbo del **məvasséř** (*Lucas* 4:17-21; *Isaías* 61:1). ==Un hombre cuyo nombre dice la liberación lee el rollo de un hombre cuyo nombre dice la liberación.== [[Loukas|Lūqās]] no lo hace notar.
 
 Este libro lo tenemos en una copia más antigua que nuestra era. El gran rollo encontrado en 1947 en una cueva de Qumrán se copió hacia el año 125 antes de nuestra era: cincuenta y cuatro columnas, los sesenta y seis capítulos, casi sin lagunas.
 
@@ -50,7 +50,7 @@ Este libro lo tenemos en una copia más antigua que nuestra era. El gran rollo e
 
 Ben Sira, que escribe en hebreo en el siglo II antes de nuestra era, dice que ==vio el fin== y consoló a los que lloraban en [[Tsiyyōn]] (*Eclesiástico* 48:24).
 
-Una tradición antigua quiere que muriera aserrado, bajo el rey Mənashshèh. La *ʾIggèřèth hā-ʿIvřīm* cuenta entre los fieles a hombres «*aserrados*», sin nombrarlos (*Hebreos* 11:37). ==La Biblia hebrea no cuenta su muerte.==
+Una tradición antigua quiere que muriera aserrado, bajo el rey [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]]. La *ʾIggèřèth hā-ʿIvřīm* cuenta entre los fieles a hombres «*aserrados*», sin nombrarlos (*Hebreos* 11:37). ==La Biblia hebrea no cuenta su muerte.==
 
 ## Ver también
 

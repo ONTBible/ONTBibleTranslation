@@ -8,19 +8,19 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Bèn-Hădad* / בֶּן־הֲדַד). El nombre significa «hijo de Hădad». Hădad es un dios. Antes que él, otros reyes de ʾĂřām llevaron este nombre, y su padre tomó el lugar de uno de ellos.
+(*Bèn-Hădad* / בֶּן־הֲדַד). El nombre significa «hijo de Hădad». Hădad es un dios. Antes que él, otros reyes de [[ʾAram|ʾĂřām]] llevaron este nombre, y su padre tomó el lugar de uno de ellos.
 
 ## Tres derrotas
 
-Durante años, [[Ḥazaʾel|Ḥăzāʾél]] y luego su hijo Bèn-Hădad tienen a Yisřāʾél bajo su mano (*2 Reyes* 13:3). Algunas ciudades cambian de dueño, y el ejército de Yisřāʾél ya no es casi nada.
+Durante años, [[Ḥazaʾel|Ḥăzāʾél]] y luego su hijo Bèn-Hădad tienen a [[Yisraʾel|Yisřāʾél]] bajo su mano (*2 Reyes* 13:3). Algunas ciudades cambian de dueño, y el ejército de [[Yisraʾel|Yisřāʾél]] ya no es casi nada.
 
-A la muerte de su padre, Bèn-Hădad se convierte en **mèlèkh** en Dammèsèq. El viento cambia. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de Yisřāʾél, lo derrota tres veces y recupera las ciudades que Ḥăzāʾél había quitado al padre de Yōʾāsh (*2 Reyes* 13:24-25).
+A la muerte de su padre, Bèn-Hădad pasa a ser **mèlèkh** en [[Dammeseq|Dammèsèq]]. Cambia la suerte. [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]], lo derrota tres veces y recupera las ciudades que [[Ḥazaʾel|Ḥăzāʾél]] le había quitado al padre de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] (*2 Reyes* 13:24-25).
 
 ## Palacios en llamas
 
-El **nāvīʾ** ʿĀmōs anuncia un fuego contra Dammèsèq. **YHWH** dice allí: «*Enviaré un fuego a la casa de Ḥăzāʾél, y devorará los palacios de Bèn-Hădad*» (*Amós* 1:4). Le reprocha haber aplastado el país de Gilʿād con rastras de hierro. El versículo puede apuntar a este **mèlèkh**. Puede también hablar de todos los que llevaron este nombre.
+El **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] anuncia un fuego contra [[Dammeseq|Dammèsèq]]. **YHWH** dice allí: «*Enviaré un fuego a la casa de [[Ḥazaʾel|Ḥăzāʾél]], y devorará los palacios de Bèn-Hădad*» (*Amós* 1:4). Le reprocha haber aplastado el país de [[Gilʿad|Gilʿād]] con rastras de hierro. El versículo puede apuntar a este **mèlèkh**. Puede también hablar de todos los que llevaron este nombre.
 
 ## Ver también
 

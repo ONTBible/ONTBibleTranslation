@@ -8,15 +8,15 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de **YHWH**». Yāh, al final, es una forma corta de **YHWH**.
 
 ## Hacer callar los llantos
 
-Maʿăséyāh es el octavo de los que explican la *tōřāh* (*Nehemías* 8:7). Pero la gente comprende, y llora. Los Ləwiyyim pasan entonces entre ellos para calmarlos: «*¡Silencio!, porque este día está apartado. No se aflijan*» (*Nehemías* 8:11).
+Maʿăséyāh es el octavo de los que explican la *tōřāh* (*Nehemías* 8:7). Pero la gente comprende, y llora. Los [[Lewi|Ləwiyyim]] pasan entonces entre ellos para calmarlos: «*¡Silencio!, porque este día está apartado. No se aflijan*» (*Nehemías* 8:11).
 
-Otro [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] está en ese mismo momento al lado de ʿÈzřāʾ, a su derecha (*Nehemías* 8:4). Como los dos grupos son distintos, son probablemente dos hombres.
+Otro [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|Maʿăséyāh]] está en ese mismo momento al lado de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], a su derecha (*Nehemías* 8:4). Como los dos grupos son distintos, son probablemente dos hombres.
 
 ## El mismo nombre
 

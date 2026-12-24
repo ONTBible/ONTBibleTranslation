@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. *Yāh* is a short form of **YHWH**.
 
 ## The same name, one verse later
 
-Zəkhařyāh is the grandfather of [[ʿAtayah|ʿĂthāyāh]], a man of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] who comes to live in Yəřūshālayim (*Nehemiah* 11:4). The next verse introduces another inhabitant of the same tribe, Maʿăséyāh, and among his ancestors there is again a [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]]. So as not to confuse them, you have to look at the father. This one is the son of ʾĂmařyāh. The other is “*son of the Shilonī*” (*Nehemiah* 11:5).
+Zəkhařyāh is the grandfather of [[ʿAtayah|ʿĂthāyāh]], a man of [[Yehudah|Yəhūdāh]] who comes to live in Yəřūshālayim (*Nehemiah* 11:4). The next verse introduces another inhabitant of the same tribe, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], and among his ancestors there is again a [[Zekharyah-fils-du-Shiloni|Zəkhařyāh]]. So as not to confuse them, you have to look at the father. This one is the son of ʾĂmařyāh. The other is “*son of the Shilonī*” (*Nehemiah* 11:5).
 
 ## See also
 

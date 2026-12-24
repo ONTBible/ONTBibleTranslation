@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yəřīvay* / יְרִיבַי) viene del verbo *řīv*, disputar, defender su causa.
 
@@ -16,7 +16,7 @@
 
 El padre de Yəřīvay se llama [[ʾElnaʿam|ʾÈlnāʿam]], «Dios es dulzura». El hijo lleva un nombre de disputa. El versículo los pone uno al lado del otro sin una palabra de explicación (*1 Crónicas* 11:46).
 
-Yəřīvay y su hermano [[Yoshawyah|Yōshawyāh]] combaten por Dāwid. Forman parte de los dieciséis hombres fuertes que solo *1 Crónicas* ha conservado, al final de la lista. No se cuenta ninguno de sus combates.
+Yəřīvay y su hermano [[Yoshawyah|Yōshawyāh]] combaten por [[Dawid|Dāwid]]. Forman parte de los dieciséis hombres fuertes que solo *1 Crónicas* ha conservado, al final de la lista. No se cuenta ninguno de sus combates.
 
 ## Ver también
 

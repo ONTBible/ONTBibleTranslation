@@ -7,15 +7,15 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Artemas* / Ἀρτεμάς). Es la forma corta de un nombre griego más largo, probablemente *Artemidōros*: «don de Artemis», una diosa de los griegos.
+(*Artemas* / Ἀρτεμάς). Es la forma corta de un nombre griego más largo, probablemente *Artemidōros*: «don de [[Artemis]]», una diosa de los griegos.
 
 ## El que tomará el relevo
 
-Titos está en la isla de Krētē, donde tiene mucho que hacer. Shāʾūl quiere verlo, pero no deja el puesto vacío: «*Cuando te envíe a Artemas, o a Tukhikos, date prisa en reunirte conmigo en Nikopolis*» (*Tito* 3:12).
+[[Titos]] está en la isla de [[Krete|Krētē]], donde tiene mucho que hacer. [[Shaʾul-de-Tarsos|Shāʾūl]] quiere verlo, pero no deja el puesto vacío: «*Cuando te envíe a Artemas, o a [[Tukhikos]], date prisa en reunirte conmigo en Nikopolis*» (*Tito* 3:12).
 
-Duda, pues, entre dos hombres, Artemas y [[Tukhikos]]. Confiaba lo bastante en Artemas como para darle el cargo de Titos. ¿Cuál de los dos partió? La carta todavía no podía decirlo.
+Duda, pues, entre dos hombres, Artemas y [[Tukhikos]]. Confiaba lo bastante en Artemas como para darle el cargo de [[Titos]]. ¿Cuál de los dos partió? La carta todavía no podía decirlo.
 
 ## Cómo lo sabemos
 

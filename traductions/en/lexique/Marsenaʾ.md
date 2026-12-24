@@ -8,13 +8,13 @@
 - *suh*: a very short *uh*, almost swallowed.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Mařsənāʾ* / מַרְסְנָא). It is a foreign name, probably Persian. We do not know what it means. It begins like the name of his neighbor, [[Meres|Mèřès]].
 
 ## A council of seven
 
-Mařsənāʾ is the sixth of the seven nobles of Pāřas and Māday (*Esther* 1:14). He is one of those the king consults when Queen Washtī refuses to appear.
+Mařsənāʾ is the sixth of the seven nobles of [[Paras|Pāřas]] and [[Madai|Māday]] (*Esther* 1:14). He is one of those the king consults when Queen [[Washti|Washtī]] refuses to appear.
 
 *Ezra* 7:14 also speaks of a king of Persia and of “*his seven counselors*”. So this group of seven did exist at the court. Mařsənāʾ belongs to it, and the book of *Esther* says nothing else about him.
 

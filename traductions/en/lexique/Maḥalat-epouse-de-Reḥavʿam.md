@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Maḥălath* / מַחֲלַת): we do not know what this name means.
 
 ## A granddaughter of Dāwid
 
-Maḥălath is the daughter of Yəřīmōth, a son of Dāwid. She becomes the **ʾishshāh**, the wife, of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], a grandchild of Dāwid like her (*2 Chronicles* 11:18). She gives him three sons. But the king then takes another wife, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], and he loves her more than all the others (*2 Chronicles* 11:21). It is a son of Maʿăkhāh who will reign after him, and not a son of Maḥălath.
+Maḥălath is the daughter of [[Yerimot-fils-de-Dawid|Yəřīmōth]], a son of [[Dawid|Dāwid]]. She becomes the **ʾishshāh**, the wife, of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], a grandchild of [[Dawid|Dāwid]] like her (*2 Chronicles* 11:18). She gives him three sons. But the king then takes another wife, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], and he loves her more than all the others (*2 Chronicles* 11:21). It is a son of [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] who will reign after him, and not a son of Maḥălath.
 
 ## See also
 

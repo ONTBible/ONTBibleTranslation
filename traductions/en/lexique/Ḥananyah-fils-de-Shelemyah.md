@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”.
 
 ## Toward the end of the circuit
 
-The list of the builders has gone almost all the way around Yəřūshālayim. Only a few sections remain before the Sheep Gate, from which it had started. Ḥănanyāh repairs one of them with [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] (*Nehemiah* 3:30). Their neighbor is [[Meshullam-fils-de-Berekhyah|Məshullām]], who works in front of his room. The text says “*a second section*”. So Ḥănanyāh had perhaps already worked elsewhere. A [[Ḥananyah-le-parfumeur|Ḥănanyāh]] appears much higher up in the list, but he is presented as a perfumer, with no father's name.
+The list of the builders has gone almost all the way around [[Yerushalayim|Yəřūshālayim]]. Only a few sections remain before the Sheep Gate, from which it had started. Ḥănanyāh repairs one of them with [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] (*Nehemiah* 3:30). Their neighbor is [[Meshullam-fils-de-Berekhyah|Məshullām]], who works in front of his room. The text says “*a second section*”. So Ḥănanyāh had perhaps already worked elsewhere. A [[Ḥananyah-le-parfumeur|Ḥănanyāh]] appears much higher up in the list, but he is presented as a perfumer, with no father's name.
 
 ## See also
 

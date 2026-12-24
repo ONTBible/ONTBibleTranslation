@@ -8,15 +8,15 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Nombrado en una carta
 
-Una carta sale de Yəřūshālayim para los exiliados de Bāvèl. Apunta a dos hombres que hablan falsamente en nombre de **YHWH**, y los designa por el nombre de su padre, para que nadie se equivoque. Uno de ellos es [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]], «*hijo de Maʿăséyāh*» (*Jeremías* 29:21).
+Una carta sale de [[Yerushalayim|Yəřūshālayim]] para los exiliados de [[Bavel|Bāvèl]]. Apunta a dos hombres que hablan falsamente en nombre de **YHWH**, y los designa por el nombre de su padre, para que nadie se equivoque. Uno de ellos es [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]], «*hijo de Maʿăséyāh*» (*Jeremías* 29:21).
 
-Había que ser preciso: el **mèlèkh** de Yəhūdāh se llamaba también Tsidqiyyāhū. No se sabe nada más de Maʿăséyāh.
+Había que ser preciso: el **mèlèkh** de [[Yehudah|Yəhūdāh]] se llamaba también [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]. No se sabe nada más de Maʿăséyāh.
 
 ## Ver también
 

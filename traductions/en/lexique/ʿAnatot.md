@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿĂnāthōth* / עֲנָתוֹת) — ==a plural form==. It is compared with ʿĂnāth, the warrior goddess known from the texts of Ugarit: the name would keep the memory of a place that was devoted to her. The text does not say so.
 
@@ -15,19 +15,19 @@ What the corpus does with the place goes the other way: ==it does not say one wo
 
 ## Where it is
 
-In the territory of [[Binyāmīn]], three Roman miles, a little more than four kilometers, northeast of [[Yerushalayim|Yəřūshālayim]], at the edge of the desert. It is one of the four towns of Binyāmin given to the **kohănīm** with their pastures (*Joshua* 21:18).
+In the territory of [[Binyāmīn]], three Roman miles, a little more than four kilometers, northeast of [[Yerushalayim|Yəřūshālayim]], at the edge of the desert. It is one of the four towns of [[Binyamin|Binyāmin]] given to the **kohănīm** with their pastures (*Joshua* 21:18).
 
 ## What the corpus does with it
 
 ==It is the village to which a **kohén** is sent back when he is pushed aside, and from which comes a **nāvīʾ** no one wants to hear.==
 
-When [[Shelomoh|Shəlomoh]] comes to the throne, he pushes aside the **kohén** ʾÈvyāthāř, who had supported [[ʾĂdoniyyāh]]: ==go to ʿĂnāthōth, to your fields==. You would deserve death, but I will not kill you today, ==because you carried the ark of **ʾĂdonāy YHWH** before [[Dāwid]] my father, and because you suffered in all that he suffered== (*1 Kings* 2:26).
+When [[Shelomoh|Shəlomoh]] comes to the throne, he pushes aside the **kohén** [[ʾEvyatar|ʾÈvyāthāř]], who had supported [[ʾĂdoniyyāh]]: ==go to ʿĂnāthōth, to your fields==. You would deserve death, but I will not kill you today, ==because you carried the ark of **ʾĂdonāy YHWH** before [[Dāwid]] my father, and because you suffered in all that he suffered== (*1 Kings* 2:26).
 
-Three centuries later, the son of a **kohén** of this village stands up: ==words of [[Yirmeyahu|Yiřməyāhū]], son of Ḥilqiyyāhū, of the **kohănīm** who were at ʿĂnāthōth, in the land of Binyāmin== (*Jeremiah* 1:1). The text does not say whether he descends from ʾÈvyāthāř. It says that he is from the same town. And it is his own people who want to silence him: the men of ʿĂnāthōth seek his **nèfèsh**, and they say: ==do not prophesy in the name of **YHWH**, and you will not die by our hand== (*Jeremiah* 11:21).
+Three centuries later, the son of a **kohén** of this village stands up: ==words of [[Yirmeyahu|Yiřməyāhū]], son of [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]], of the **kohănīm** who were at ʿĂnāthōth, in the land of [[Binyamin|Binyāmin]]== (*Jeremiah* 1:1). The text does not say whether he descends from [[ʾEvyatar|ʾÈvyāthāř]]. It says that he is from the same town. And it is his own people who want to silence him: the men of ʿĂnāthōth seek his **nèfèsh**, and they say: ==do not prophesy in the name of **YHWH**, and you will not die by our hand== (*Jeremiah* 11:21).
 
 ### The field
 
-[[Yerushalayim|Yəřūshālayim]] is besieged by the army of [[Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] is shut up in the courtyard of the guard (*Jeremiah* 32:2). The **dāvāř** announces a visit to him: his cousin Ḥănamʾél is going to come and say to him ==buy my field that is at ʿĂnāthōth, for you have the right to buy it back== (32:7). The cousin comes, and says the sentence. Only then: ==and I knew that it was the **dāvāř** of **YHWH**== (32:8).
+[[Yerushalayim|Yəřūshālayim]] is besieged by the army of [[Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] is shut up in the courtyard of the guard (*Jeremiah* 32:2). The **dāvāř** announces a visit to him: his cousin [[Ḥanamʾel|Ḥănamʾél]] is going to come and say to him ==buy my field that is at ʿĂnāthōth, for you have the right to buy it back== (32:7). The cousin comes, and says the sentence. Only then: ==and I knew that it was the **dāvāř** of **YHWH**== (32:8).
 
 He buys a field in a land that the enemy already occupies. He weighs seventeen shekels of silver on the scales, writes the deed, seals it, calls witnesses (32:9-10). He has the two deeds, the sealed one and the open one, put ==in a **kəlī** of baked clay, so that they may last for long days== (32:14).
 

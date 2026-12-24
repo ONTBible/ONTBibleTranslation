@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*Yaʿbéts* / יַעְבֵּץ). It is his mother who chooses this name: “*for I gave birth in pain*” (*1 Chronicles* 4:9). Pain is called *ʿotsèv*. The letters are the same, in another order.
 
@@ -17,7 +17,7 @@ In the middle of a long list of names, the text stops at one single man. Yaʿbé
 
 He calls on the **ʾĔlohīm** of [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]: bless me, enlarge my territory, may your hand be with me, keep me from harm, “*so that I may have no pain*”. It is the word of his birth that comes back. ==“*And **ʾĔlohīm** brought about what he had asked*”== (*1 Chronicles* 4:10).
 
-A town of scribes, in Yəhūdāh, is also called Yaʿbéts (*1 Chronicles* 2:55).
+A town of scribes, in [[Yehudah|Yəhūdāh]], is also called [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]] (*1 Chronicles* 2:55).
 
 ## See also
 

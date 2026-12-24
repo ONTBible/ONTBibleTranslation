@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Miřyām* / מִרְיָם). No se sabe qué significa este nombre.
 
 ## ¿Una hija, o un hijo?
 
-[[Miryam-sœur-de-Mosheh|La hermana]] de Moshèh se llama también Miřyām. Es ella quien toma un pandero y hace danzar a las mujeres después del paso del mar (*Éxodo* 15:20).
+[[Miryam-sœur-de-Mosheh|La hermana]] de [[Mosheh|Moshèh]] se llama también [[Miryam-sœur-de-Mosheh|Miřyām]]. Es ella quien toma un pandero y hace danzar a las mujeres después del paso del mar (*Éxodo* 15:20).
 
-La otra Miřyām cabe en unas pocas palabras: «*y ella concibió a Miřyām, Shammay y Yishbaḥ*» (*1 Crónicas* 4:17). La madre es probablemente [[Bityah|Bithyāh]], y el padre [[Mered|Mèřèd]]. El nombre hace pensar en una hija. Pero la lista no lo precisa, y algunos ven ahí a un varón.
+La otra Miřyām cabe en unas pocas palabras: «*y ella concibió a Miřyām, [[Shammay-fils-de-Mered|Shammay]] y [[Yishbaḥ]]*» (*1 Crónicas* 4:17). La madre es probablemente [[Bityah|Bithyāh]], y el padre [[Mered|Mèřèd]]. El nombre hace pensar en una hija. Pero la lista no lo precisa, y algunos ven ahí a un varón.
 
 ## Ver también
 

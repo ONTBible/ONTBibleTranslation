@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Gaḥař* / גַּחַר): we do not know what this name means.
 
 ## Between Giddél and Řəʾāyāh
 
-Gaḥař is the ancestor of a family of servants of the temple that came back from Bāvèl. His name follows that of [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] and precedes that of [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Ezra* 2:47; *Nehemiah* 7:49-50). These families will later have their quarter in Yəřūshālayim, on the hill of the ʿOfèl, opposite the Water Gate (*Nehemiah* 3:26). Of Gaḥař, no one has written anything else.
+Gaḥař is the ancestor of a family of servants of the temple that came back from [[Bavel|Bāvèl]]. His name follows that of [[Giddel-ancêtre-de-serviteurs-du-temple|Giddél]] and precedes that of [[Reʾayah-ancêtre-de-serviteurs-du-temple|Řəʾāyāh]] (*Ezra* 2:47; *Nehemiah* 7:49-50). These families will later have their quarter in [[Yerushalayim|Yəřūshālayim]], on the hill of the [[ʿOfel|ʿOfèl]], opposite the Water Gate (*Nehemiah* 3:26). Of Gaḥař, no one has written anything else.
 
 ## How we know this
 

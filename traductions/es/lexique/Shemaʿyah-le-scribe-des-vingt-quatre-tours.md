@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
 
 ## El que sostiene la pluma
 
-Los **kohănīm**, los que sirven en el altar, han llegado a ser demasiado numerosos para trabajar todos juntos. Se los reparte en veinticuatro grupos, y la suerte decide su orden. Shəmaʿyāh, hijo de [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], va escribiendo los nombres (*1 Crónicas* 24:6). Es escriba, y hombre de Léwī.
+Los **kohănīm**, los que sirven en el altar, han llegado a ser demasiado numerosos para trabajar todos juntos. Se los reparte en veinticuatro grupos, y la suerte decide su orden. Shəmaʿyāh, hijo de [[Netanʾel-pere-du-scribe-Shemaʿyah|Nəthanʾél]], va escribiendo los nombres (*1 Crónicas* 24:6). Es escriba, y hombre de [[Lewi|Léwī]].
 
 No trabaja solo en un rincón. El **mèlèkh** (el rey) [[Dawid|Dāwid]] está allí, con los jefes, con [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]]. Todos ven lo que escribe.
 

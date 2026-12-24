@@ -8,7 +8,7 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית). The name is linked to **shālōm**, the state of one who lacks nothing.
 

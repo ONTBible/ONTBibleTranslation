@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿĪř* / עִיר). The same word means “city”.
 
 ## A father who is hard to place
 
-ʿĪř has two sons, [[Shuppim-fils-de-ʿIr|Shuppim]] and [[Ḥuppim-fils-de-ʿIr|Ḥuppim]] (*1 Chronicles* 7:12). The line comes right after the families of Binyāmin, without saying how it is connected to them.
+ʿĪř has two sons, [[Shuppim-fils-de-ʿIr|Shuppim]] and [[Ḥuppim-fils-de-ʿIr|Ḥuppim]] (*1 Chronicles* 7:12). The line comes right after the families of [[Binyamin|Binyāmin]], without saying how it is connected to them.
 
-A little earlier, a son of Bèlaʿ is called ʿĪřī (*1 Chronicles* 7:7). It may be the same man, with a shortened name. He would then be a grandson of Binyāmin. The verse is too brief to say so for certain.
+A little earlier, a son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] is called [[ʿIri|ʿĪřī]] (*1 Chronicles* 7:7). It may be the same man, with a shortened name. He would then be a grandson of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. The verse is too brief to say so for certain.
 
 ## See also
 

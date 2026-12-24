@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means. About twenty men bear it in the Bible.
 
 ## The only one from Gād
 
-Most of the men called Məshullām live much later, after the return from Bāvèl: they repair the walls, sign pledges, serve in the temple. This one is older. He is from the tribe of Gād, east of the Yařdén.
+Most of the men called Məshullām live much later, after the return from [[Bavel|Bāvèl]]: they repair the walls, sign pledges, serve in the temple. This one is older. He is from the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], east of the [[Yarden|Yařdén]].
 
 He is the second of the seven sons of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], after [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél]] (*1 Chronicles* 5:13). The text says nothing more about him.
 

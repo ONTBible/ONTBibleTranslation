@@ -7,13 +7,13 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
-(*Washtī* / וַשְׁתִּי). Es un nombre de Pāřas, Persia. No se sabe qué significa.
+(*Washtī* / וַשְׁתִּי). Es un nombre de [[Paras|Pāřas]], Persia. No se sabe qué significa.
 
 ## La fiesta de las mujeres
 
-[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] reina sobre ciento veintisiete provincias, desde la India hasta el país de Kūsh. En el tercer año invita a sus **sāřīm** y les muestra sus riquezas durante ciento ochenta días. Luego abre su jardín a toda la ciudad de Shūshan por siete días más. Se bebe en copas de oro.
+[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] reina sobre ciento veintisiete provincias, desde la India hasta el país de [[Koush|Kūsh]]. En el tercer año invita a sus **sāřīm** y les muestra sus riquezas durante ciento ochenta días. Luego abre su jardín a toda la ciudad de [[Shushan|Shūshan]] por siete días más. Se bebe en copas de oro.
 
 Washtī es la **malkāh**, la reina. Mientras tanto, ella da un banquete a las mujeres, en la casa real (*Ester* 1:9). Es lo primero que se cuenta de ella.
 
@@ -27,7 +27,7 @@ El séptimo día, el rey ha bebido. Envía a siete servidores del palacio a busc
 
 El rey consulta a los que conocen la ley. [[Memukhan|Məmūkhān]], uno de los siete grandes del reino, ve lejos. Washtī no ha ofendido solo al rey, dice. Todas las mujeres van a enterarse y a despreciar a sus maridos (*Ester* 1:16-17).
 
-Propone una ley que no se podrá retirar: Washtī no volverá a presentarse ante ʾĂḥashwéřōsh, y su lugar será para otra, «*mejor que ella*» (*Ester* 1:19). Ella se había negado a venir una vez. Le prohíben venir para siempre. Salen cartas hacia todas las provincias, cada una en su escritura.
+Propone una ley que no se podrá retirar: Washtī no volverá a presentarse ante [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], y su lugar será para otra, «*mejor que ella*» (*Ester* 1:19). Ella se había negado a venir una vez. Le prohíben venir para siempre. Salen cartas hacia todas las provincias, cada una en su escritura.
 
 ## El lugar vacío
 

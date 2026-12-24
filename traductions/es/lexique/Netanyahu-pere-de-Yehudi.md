@@ -10,15 +10,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Nəthanyāhū* / נְתַנְיָהוּ) significa «Yāhū ha dado». *Yāhū* es una forma corta de **YHWH**.
 
 ## El padre del lector
 
-Nəthanyāhū es el padre de [[Yehudi|Yəhūdī]], el hombre a quien envían a buscar el rollo de Yiřməyāhū, y que lo leerá ante el **mèlèkh** mientras lo queman.
+Nəthanyāhū es el padre de [[Yehudi|Yəhūdī]], el hombre a quien envían a buscar el rollo de [[Yirmeyahu|Yiřməyāhū]], y que lo leerá ante el **mèlèkh** mientras lo queman.
 
-El texto da también el nombre de su propio padre, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], y el de su abuelo, Kūshī (*Jeremías* 36:14). La familia debía de ser conocida en el palacio. No se sabe nada más.
+El texto da también el nombre de su propio padre, [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]], y el de su abuelo, [[Kushi-ancêtre-de-Yehudi|Kūshī]] (*Jeremías* 36:14). La familia debía de ser conocida en el palacio. No se sabe nada más.
 
 ## Ver también
 

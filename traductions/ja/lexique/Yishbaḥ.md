@@ -1,0 +1,38 @@
+# Yishbaḥ
+
+## 発音
+
+*yish-BAḤ* — *BAḤ*を強く発音します。
+
+- *sh*：「シャ」の最初の音です。
+- *ḥ*：喉の奥から吐く、強く温かい*h*。窓ガラスを息で曇らせるときのようにします。喉は少し狭まりますが、ガリガリとこする音は立てません。
+
+## **Shém**（名）
+
+(*Yishbaḥ* / יִשְׁבַּח)。「彼はほめたたえるだろう」、声に出してよいことを言う、という意味の名です。
+
+## ʾÈshtəmoaʿの父
+
+Yishbaḥは「[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*の父*」です（*歴代誌上* 4:17）。[[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]は、[[Yehudah|Yəhūdāh]]の山地の町です。ですから彼は、この町を開いた人か、町の人々の先祖です。町は後に、祭壇に仕える**kohănīm**に与えられました（*ヨシュア記* 21:14）。[[Dawid|Dāwid]]は、戦利品の一部をそこへ送りました（*サムエル記上* 30:28）。
+
+節は「*彼女は身ごもった*」と言いますが、母の名を挙げていません。おそらく、次の節が名を挙げる[[Parʿoh-pere-de-Bityah|Pařʿoh]]の娘、[[Bityah|Bithyāh]]でしょう。
+
+## あわせて読む
+
+両親：父[[Mered|Mèřèd]]、母[[Bityah|Bithyāh]]。
+
+兄弟姉妹：[[Miryam-enfant-de-la-famille-de-Mered|Miřyām]]、[[Shammay-fils-de-Mered|Shammay]]、[[Yered-pere-de-Gedor|Yèřèd]]、[[Ḥever-pere-de-Sokho|Ḥèvèř]]、[[Yequtiʾel|Yəqūthīʾél]]。
+
+この人の**ʾishshāh**：[[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]]。
+
+息子：[[Garmi|Gařmī]]。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יִשְׁבַּחの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3431番。
+
+## Source
+
+3431 · יִשְׁבַּח

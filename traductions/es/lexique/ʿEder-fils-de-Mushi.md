@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*ʿÉdèř* / עֵדֶר) significa «rebaño». Es la palabra que se emplea para las ovejas que cuida Dāwid cuando es joven (*1 Samuel* 17:34).
+(*ʿÉdèř* / עֵדֶר) significa «rebaño». Es la palabra que se emplea para las ovejas que cuida [[Dawid|Dāwid]] cuando es joven (*1 Samuel* 17:34).
 
 ## El segundo de tres
 
-ʿÉdèř es un hombre de Léwī de la familia de Məřāřī. Su padre, [[Mushi|Mūshī]], tiene tres hijos, y ʿÉdèř está en medio, entre [[Maḥli-fils-de-Mushi|Maḥlī]] y [[Yerimot-fils-de-Mushi|Yəřīmōth]] (*1 Crónicas* 23:23). En tiempos del desierto, los hijos de Məřāřī llevaban las tablas y las columnas de la tienda de **YHWH** (*Números* 4:31). Bajo [[Dawid|Dāwid]], ese trabajo ha terminado. Se echa a suertes su lugar en el nuevo servicio, y ʿÉdèř sigue inscrito (*1 Crónicas* 24:30).
+ʿÉdèř es un hombre de [[Lewi|Léwī]] de la familia de [[Merari|Məřāřī]]. Su padre, [[Mushi|Mūshī]], tiene tres hijos, y ʿÉdèř está en medio, entre [[Maḥli-fils-de-Mushi|Maḥlī]] y [[Yerimot-fils-de-Mushi|Yəřīmōth]] (*1 Crónicas* 23:23). En tiempos del desierto, los hijos de [[Merari|Məřāřī]] llevaban las tablas y las columnas de la tienda de **YHWH** (*Números* 4:31). Bajo [[Dawid|Dāwid]], ese trabajo ha terminado. Se echa a suertes su lugar en el nuevo servicio, y ʿÉdèř sigue inscrito (*1 Crónicas* 24:30).
 
 ## Ver también
 

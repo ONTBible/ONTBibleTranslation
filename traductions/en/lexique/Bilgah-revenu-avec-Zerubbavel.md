@@ -6,21 +6,21 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bilgāh* / בִּלְגָּה) probably means “cheerfulness”.
 
 ## One leader among twenty-two
 
-The first exiles leave Bāvèl and go home. With them travel **kohănīm**, those who serve at the sanctuary. Bilgāh is one of their twenty-two leaders (*Nehemiah* 12:5). He is named with [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] and [[Maʿazyah|Maʿazyāh]]. Under the next leader, [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]], the family keeps the name of Bilgāh (*Nehemiah* 12:18).
+The first exiles leave [[Bavel|Bāvèl]] and go home. With them travel **kohănīm**, those who serve at the sanctuary. Bilgāh is one of their twenty-two leaders (*Nehemiah* 12:5). He is named with [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] and [[Maʿazyah|Maʿazyāh]]. Under the next leader, [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]], the family keeps the name of Bilgāh (*Nehemiah* 12:18).
 
 ## A seal on the pledge
 
-In the time of Nəḥèmyāh, the people promise in writing to follow the *tōřāh* of God. Among the **kohănīm** who set their seal on it, we read the name *Bilgay* (*Nehemiah* 10:9 (10:8)). It is almost the same name, and his neighbors are again Miyyāmin and Maʿazyāh. But nearly a century separates the two lists. The man of the return was probably no longer alive: someone may have signed in the name of his family.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the people promise in writing to follow the *tōřāh* of God. Among the **kohănīm** who set their seal on it, we read the name *Bilgay* (*Nehemiah* 10:9 (10:8)). It is almost the same name, and his neighbors are again [[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]] and [[Maʿazyah|Maʿazyāh]]. But nearly a century separates the two lists. The man of the return was probably no longer alive: someone may have signed in the name of his family.
 
 ## An older name
 
-In the time of Dāwid, a [[Bilgah-kohen-du-quinzieme-tour|Bilgāh]] was already at the head of a group of **kohănīm**. The lot had given him the fifteenth turn of service (*1 Chronicles* 24:14).
+In the time of [[Dawid|Dāwid]], a [[Bilgah-kohen-du-quinzieme-tour|Bilgāh]] was already at the head of a group of **kohănīm**. The lot had given him the fifteenth turn of service (*1 Chronicles* 24:14).
 
 ## The same name
 

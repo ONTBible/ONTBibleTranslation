@@ -7,9 +7,9 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Pitstséts* / פִּצֵּץ): no se sabe qué significa este nombre. El versículo lo escribe con el artículo: ha-Pitstséts, «el Pitstséts». Solo ha-Qōts, en la misma lista, está en ese caso.
+(*Pitstséts* / פִּצֵּץ): no se sabe qué significa este nombre. El versículo lo escribe con el artículo: ha-Pitstséts, «el Pitstséts». Solo [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]], en la misma lista, está en ese caso.
 
 ## El decimoctavo turno
 

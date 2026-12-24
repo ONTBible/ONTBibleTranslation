@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. *Yāh* es una forma corta de **YHWH**.
 
 ## Un tercer Zəkhařyāh en la misma lista
 
-La lista de los habitantes de Yəřūshālayim da a cada uno sus antepasados. [[Zekharyah-fils-d-ʾAmaryah|Un primer]] Zəkhařyāh aparece en el versículo 4, [[Zekharyah-fils-du-Shiloni|un segundo]] en el versículo 5, los dos de la tribu de Yəhūdāh. Este es de una familia de **kohănīm**, los hombres que sirven en el santuario. Es el antepasado de [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], cuatro generaciones más arriba (*Nehemías* 11:12).
+La lista de los habitantes de [[Yerushalayim|Yəřūshālayim]] da a cada uno sus antepasados. [[Zekharyah-fils-d-ʾAmaryah|Un primer]] Zəkhařyāh aparece en el versículo 4, [[Zekharyah-fils-du-Shiloni|un segundo]] en el versículo 5, los dos de la tribu de [[Yehudah|Yəhūdāh]]. Este es de una familia de **kohănīm**, los hombres que sirven en el santuario. Es el antepasado de [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], cuatro generaciones más arriba (*Nehemías* 11:12).
 
 ## Ver también
 

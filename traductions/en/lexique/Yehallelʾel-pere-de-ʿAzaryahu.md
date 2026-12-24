@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yəhallèlʾél* / יְהַלֶּלְאֵל) means “he will praise God”. We hear in it *hallél*, to praise, the verb of *haləlū-Yāh*.
 
 ## A name that sings
 
-Yəhallèlʾél is of the branch of Məřāřī. His son [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] helps to purify the house of **YHWH** (*2 Chronicles* 29:12). When the work is finished, the king asks the Ləwiyyim to “*praise **YHWH***” with the words of Dāwid. The text then uses the verb *hallél* twice (*2 Chronicles* 29:30). We do not know whether Yəhallèlʾél was still alive to hear it.
+Yəhallèlʾél is of the branch of [[Merari|Məřāřī]]. His son [[ʿAzaryahu-fils-de-Yehallelʾel|ʿĂzařyāhū]] helps to purify the house of **YHWH** (*2 Chronicles* 29:12). When the work is finished, the king asks the [[Lewi|Ləwiyyim]] to “*praise **YHWH***” with the words of [[Dawid|Dāwid]]. The text then uses the verb *hallél* twice (*2 Chronicles* 29:30). We do not know whether Yəhallèlʾél was still alive to hear it.
 
 ## See also
 

@@ -8,19 +8,19 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Muppīm* / מֻפִּים). We do not know what this name means.
 
 ## A name read only once
 
-Muppīm is the eighth of the ten sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] who go down to Mitsřayim (*Genesis* 46:21). In this form, his name appears nowhere else.
+Muppīm is the eighth of the ten sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] who go down to [[Mitsrayim|Mitsřayim]] (*Genesis* 46:21). In this form, his name appears nowhere else.
 
 ## Shəfūfām, Shuppim, Shəfūfān
 
-In the other lists of the tribe, a similar name stands beside [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]] or his equivalent. It is Shəfūfām on the bank of the Yařdén, with a clan of his own (*Numbers* 26:39). It is Shuppim in *1 Chronicles* 7:12, and Shəfūfān in *1 Chronicles* 8:5.
+In the other lists of the tribe, a similar name stands beside [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]] or his equivalent. It is Shəfūfām on the bank of the [[Yarden|Yařdén]], with a clan of his own (*Numbers* 26:39). It is [[Shuppim-fils-de-ʿIr|Shuppim]] in *1 Chronicles* 7:12, and Shəfūfān in *1 Chronicles* 8:5.
 
-People often think that these four names refer to the same man, or the same family. In Hebrew, Muppīm and Shuppim differ only in the first letter. But the Bible says so nowhere. Nor does it tell anything about his life: he is on the journey with his father and brothers, and we know no more than that.
+People often think that these four names refer to the same man, or the same family. In Hebrew, Muppīm and [[Shuppim-fils-de-ʿIr|Shuppim]] differ only in the first letter. But the Bible says so nowhere. Nor does it tell anything about his life: he is on the journey with his father and brothers, and we know no more than that.
 
 ## See also
 

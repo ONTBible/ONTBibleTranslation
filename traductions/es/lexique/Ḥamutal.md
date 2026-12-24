@@ -7,19 +7,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Ḥămūtal* / חֲמוּטַל). No se sabe exactamente qué significa este nombre. Quizá se reconoce en él *tal*, el rocío. A veces se escribe Ḥămītal.
 
 ## Madre de dos reyes
 
-Ḥămūtal viene de Livnāh. Es la **ʾishshāh** de [[Yoʾshiyyahu|Yoʾshiyyāhū]], y dos de sus hijos llegan a ser **mèlèkh**. El primero, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], reina tres meses (*2 Reyes* 23:31). El rey de Mitsřayim se lo lleva, y muere allí.
+Ḥămūtal viene de [[Livnah|Livnāh]]. Es la **ʾishshāh** de [[Yoʾshiyyahu|Yoʾshiyyāhū]], y dos de sus hijos llegan a ser **mèlèkh**. El primero, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], reina tres meses (*2 Reyes* 23:31). El rey de [[Mitsrayim|Mitsřayim]] se lo lleva, y muere allí.
 
-El segundo, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], reina once años (*2 Reyes* 24:18). Es el último **mèlèkh** de Yəhūdāh.
+El segundo, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], reina once años (*2 Reyes* 24:18). Es el último **mèlèkh** de [[Yehudah|Yəhūdāh]].
 
 ## El final de Tsidqiyyāhū
 
-Se rebela contra Bāvèl y es capturado. Matan a sus hijos delante de él, luego le arrancan los ojos y lo encadenan (*2 Reyes* 25:7). El texto no dice si Ḥămūtal vivió hasta entonces.
+Se rebela contra [[Bavel|Bāvèl]] y es capturado. Matan a sus hijos delante de él, luego le arrancan los ojos y lo encadenan (*2 Reyes* 25:7). El texto no dice si Ḥămūtal vivió hasta entonces.
 
 *Jeremías* 52:1 repite su nombre, el de su padre y el de su ciudad.
 

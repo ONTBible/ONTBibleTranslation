@@ -8,19 +8,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīmèlèkh* / אֲחִימֶלֶךְ). The name means “brother of Mèlèkh”. Mèlèkh would be the name of a god; the same word means “king” in Hebrew.
 
 ## Two kohănīm for Dāwid
 
-[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and ʾĂḥīmèlèkh are the **kohănīm** of [[Dawid|Dāwid]], those who serve at the sanctuary (*2 Samuel* 8:17). Both descend from ʾAhăřon, but through two different sons: Tsādōq through ʾÈlʿāzāř, ʾĂḥīmèlèkh through ʾĪthāmāř (*1 Chronicles* 24:3).
+[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and ʾĂḥīmèlèkh are the **kohănīm** of [[Dawid|Dāwid]], those who serve at the sanctuary (*2 Samuel* 8:17). Both descend from [[ʾAharon|ʾAhăřon]], but through two different sons: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] through [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], ʾĂḥīmèlèkh through [[ʾItamar|ʾĪthāmāř]] (*1 Chronicles* 24:3).
 
-Together, they help Dāwid to divide the service among the families. The lot decides, for the ones as for the others. A secretary, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]], writes the names in front of them (*1 Chronicles* 24:6).
+Together, they help [[Dawid|Dāwid]] to divide the service among the families. The lot decides, for the ones as for the others. A secretary, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]], writes the names in front of them (*1 Chronicles* 24:6).
 
 ## Father and son
 
-This verse raises a question. In it, ʾĂḥīmèlèkh is “*son of ʾÈvyāthāř*”. Yet the story of Dāwid's flight says the opposite: there [[ʾEvyatar|ʾÈvyāthāř]] is the son of an ʾĂḥīmèlèkh, and he is the one who joins Dāwid (*1 Samuel* 22:20).
+This verse raises a question. In it, ʾĂḥīmèlèkh is “*son of [[ʾEvyatar|ʾÈvyāthāř]]*”. Yet the story of [[Dawid|Dāwid]]'s flight says the opposite: there [[ʾEvyatar|ʾÈvyāthāř]] is the son of an ʾĂḥīmèlèkh, and he is the one who joins [[Dawid|Dāwid]] (*1 Samuel* 22:20).
 
 Perhaps the grandson bore his grandfather's name. Perhaps the two names were switched in the list. The text does not allow us to choose. *1 Chronicles* 18:16 even writes ʾĂvīmèlèkh instead of ʾĂḥīmèlèkh.
 
@@ -28,7 +28,7 @@ Perhaps the grandson bore his grandfather's name. Perhaps the two names were swi
 
 House: [[ʾEvyatar|ʾÈvyāthāř]], the father.
 
-Brother: [[Yonatan|Yəhōnāthān]].
+Brother: [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]].
 
 ## The same name
 

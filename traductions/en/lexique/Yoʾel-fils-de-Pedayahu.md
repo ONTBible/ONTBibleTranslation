@@ -6,13 +6,13 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל) means “**YHWH** is God”.
 
 ## Half of a tribe
 
-The tribe of [[Menashsheh-fils-de-Yosef|Mənashshèh]] is cut in two by the river Yařdén. So each half has its own leader. Yōʾél, son of [[Pedayahu|Pədāyāhū]], leads the first (*1 Chronicles* 27:20). The next verse gives the leader of the other, which lives in Gilʿād, to the east. So Yōʾél is west of the river, next to the tribe of ʾÈfřayim, which is named just before his own.
+The tribe of [[Menashsheh|Mənashshèh]] is cut in two by the river [[Yarden|Yařdén]]. So each half has its own leader. Yōʾél, son of [[Pedayahu|Pədāyāhū]], leads the first (*1 Chronicles* 27:20). The next verse gives the leader of the other, which lives in [[Gilʿad|Gilʿād]], to the east. So Yōʾél is west of the river, next to the tribe of [[ʾEfrayim|ʾÈfřayim]], which is named just before his own.
 
 ## See also
 

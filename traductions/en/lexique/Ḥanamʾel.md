@@ -8,19 +8,19 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Ḥănamʾél* / חֲנַמְאֵל). We do not know what this name means. All that can be recognized in it, at the end, is the word **ʾÉl**.
 
 ## A field for sale in the middle of a war
 
-The army of Bāvèl surrounds Yəřūshālayim. [[Yirmeyahu|Yiřməyāhū]] is shut up in the court of the guard. **YHWH** warns him: your cousin is going to come and offer you his field.
+The army of [[Bavel|Bāvèl]] surrounds [[Yerushalayim|Yəřūshālayim]]. [[Yirmeyahu|Yiřməyāhū]] is shut up in the court of the guard. **YHWH** warns him: your cousin is going to come and offer you his field.
 
-Ḥănamʾél does indeed arrive. He has a piece of land at ʿĂnāthōth, the family's village, in the land of Binyāmin. When a man has to sell, his closest relative has the right to buy, so that the land stays in the family. “*Buy my field, I beg you*” (*Jeremiah* 32:8).
+Ḥănamʾél does indeed arrive. He has a piece of land at [[ʿAnatot|ʿĂnāthōth]], the family's village, in the land of [[Binyamin|Binyāmin]]. When a man has to sell, his closest relative has the right to buy, so that the land stays in the family. “*Buy my field, I beg you*” (*Jeremiah* 32:8).
 
 ## Seventeen pieces of silver
 
-Yiřməyāhū weighs the silver, seventeen shekels. He writes the deed, seals it and calls witnesses. Ḥănamʾél is there when he hands the deed to [[Barukh|Bāřūkh]], who must keep it in a clay jar.
+[[Yirmeyahu|Yiřməyāhū]] weighs the silver, seventeen shekels. He writes the deed, seals it and calls witnesses. Ḥănamʾél is there when he hands the deed to [[Barukh|Bāřūkh]], who must keep it in a clay jar.
 
 The purchase seems absurd: the enemy is going to take everything. That is where its meaning lies. “*Houses, fields and vineyards will again be bought in this land*” (*Jeremiah* 32:15).
 

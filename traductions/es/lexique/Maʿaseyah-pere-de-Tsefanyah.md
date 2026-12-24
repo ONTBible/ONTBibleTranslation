@@ -8,19 +8,19 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El padre de un mensajero
 
-Solo se conoce a Maʿăséyāh por su hijo [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], un **kohén**. El hijo vive en Yəřūshālayim en los últimos años de la ciudad. Es el enlace entre el palacio y el **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]].
+Solo se conoce a Maʿăséyāh por su hijo [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], un **kohén**. El hijo vive en [[Yerushalayim|Yəřūshālayim]] en los últimos años de la ciudad. Es el enlace entre el palacio y el **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]].
 
-Dos veces, el **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] lo envía con otro hombre. La primera vez, hay que preguntar si **YHWH** hará marcharse al ejército de Bāvèl (*Jeremías* 21:1-2). La segunda, hay que pedirle que ore por la ciudad (*Jeremías* 37:3).
+Dos veces, el **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] lo envía con otro hombre. La primera vez, hay que preguntar si **YHWH** hará marcharse al ejército de [[Bavel|Bāvèl]] (*Jeremías* 21:1-2). La segunda, hay que pedirle que ore por la ciudad (*Jeremías* 37:3).
 
 ## Una carta venida de Bāvèl
 
-Entre las dos, una carta llega de Bāvèl a nombre del «*hijo de Maʿăséyāh, el **kohén***» (*Jeremías* 29:25). Le reprochan que deje hablar a Yiřməyāhū. Tsəfanyāh no castiga al **nāvīʾ**: le lee la carta.
+Entre las dos, una carta llega de [[Bavel|Bāvèl]]. Está dirigida a «[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]*, hijo de Maʿăséyāh, el **kohén***» (*Jeremías* 29:25). Le reprochan que deje hablar a [[Yirmeyahu|Yiřməyāhū]]. [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] no castiga al **nāvīʾ**: le lee la carta.
 
 ¿Era el padre también **kohén**? Su hijo lo era, y ese cargo pasa de padre a hijo. Pero ningún versículo habla de Maʿăséyāh por sí mismo.
 

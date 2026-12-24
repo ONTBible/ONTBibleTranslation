@@ -2,29 +2,29 @@
 
 ## Pronunciación
 
-*ḤUR* — una sola sílaba.
+*ḤUŘ* — una sola sílaba.
 
 La *ḥ* es una ==het==: aprieta el fondo de la garganta como para soplar sobre un vidrio, y sopla. ==Nunca la «j» de «jamón»==, y nunca la *h* muda del español.
 
 La *ū* se dice ==«u»==, como en «luna»: *ḥūř*.
 
-## El shém
+## El **Shém**
 
-(*Ḥūř* / חוּר) — ==el texto no lo explica==, y su origen sigue siendo incierto. Las relaciones propuestas se dan en [[Ḥur-de-Yehudah|Ḥūř de Yəhūdāh]], que lleva el mismo nombre. Este es un jefe de Midyān, y no sabemos nada de la lengua que se hablaba en su casa.
+(*Ḥūř* / חוּר) — ==el texto no lo explica==, y su origen sigue siendo incierto. Las relaciones propuestas se dan en [[Ḥur-de-Yehudah|Ḥūř de Yəhūdāh]], que lleva el mismo nombre. Este es un jefe de [[Midyan|Midyān]], y no sabemos nada de la lengua que se hablaba en su casa.
 
 ## Después de Pəʿōř
 
-El relato empieza en otra parte. En Pəʿōř, unos hijos de Yisřāʾél se unieron al Baʿal del lugar, con las mujeres de Mōʾāv y de Midyān (*Números* 25). Lo que eso cuesta viene en *Números* 31. **YHWH** le dice a [[Moshèh]] que ejecute ==la venganza de los hijos de Yisřāʾél sobre los Midyānīm==, y será su último acto: «*después serás recogido con tu pueblo*» (31:2).
+El relato empieza en otra parte. En [[Peʿor|Pəʿōř]], unos hijos de [[Yisraʾel|Yisřāʾél]] se unieron al [[Baʿal]] del lugar, con las mujeres de [[Moʾav|Mōʾāv]] y de [[Midyan|Midyān]] (*Números* 25). Lo que eso cuesta viene en *Números* 31. **YHWH** le dice a [[Moshèh]] que ejecute ==la venganza de los hijos de [[Yisraʾel|Yisřāʾél]] sobre los [[Midyan|Midyānīm]]==, y será su último acto: «*después serás recogido con tu pueblo*» (31:2).
 
 Parten mil hombres por tribu, y con ellos [[Pinḥas|Pīnəḥās]], hijo de [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] el **kohén**, ==con los utensilios del **qodèsh** y las trompetas en la mano== (31:6). Matan a todo varón.
 
-==Y a los **məlākhīm** de Midyān los matan además de sus muertos== — *ʿal-ḥaləléhèm*: ʾĔwī, Řèqèm, Tsūř, Ḥūř y Řèvaʿ, ==cinco **məlākhīm** de Midyān==. Y a [[Bilʿām]], hijo de Bəʿōř, lo matan a espada (31:8).
+==Y a los **məlākhīm** de [[Midyan|Midyān]] los matan además de sus muertos== — *ʿal-ḥaləléhèm*: [[ʾEwi|ʾĔwī]], [[Reqem-melekh-de-Midyan|Řèqèm]], [[Tsur-melekh-de-Midyan|Tsūř]], Ḥūř y [[Revaʿ|Řèvaʿ]], ==cinco **məlākhīm** de [[Midyan|Midyān]]==. Y a [[Bilʿām]], hijo de [[Beʿor-pere-de-Bilʿam|Bəʿōř]], lo matan a espada (31:8).
 
 Es todo lo que el relato dice de él: un nombre, el cuarto de cinco.
 
 ## Un mèlèkh, o un príncipe vasallo
 
-*Josué* 13:21 retoma los mismos cinco nombres, en el mismo orden, y les da otros títulos: ==*nəsīʾé Midyān*==, los príncipes de Midyān, y ==*nəsīkhé Sīḥōn*==, los príncipes de Sīḥōn, **mèlèkh** de los [[ʾĔmořī]] — los que habitaban el país bajo su mando. Moshèh los golpea junto con él.
+*Josué* 13:21 retoma los mismos cinco nombres, en el mismo orden, y les da otros títulos: ==*nəsīʾé [[Midyan|Midyān]]*==, los príncipes de [[Midyan|Midyān]], y ==*nəsīkhé [[Siḥon|Sīḥōn]]*==, los príncipes de [[Siḥon|Sīḥōn]], **mèlèkh** de los [[ʾĔmořī]] — los que habitaban el país bajo su mando. [[Mosheh|Moshèh]] los golpea junto con él.
 
 ==El mismo hombre es, pues, **mèlèkh** en un libro, y príncipe bajo otro rey en el otro.== La palabra **mèlèkh** no dice aquí el soberano de un imperio: dice el que manda a los suyos.
 
@@ -32,7 +32,7 @@ Josefo retoma la lista de los cinco reyes muertos, y no dice nada más de Ḥū�
 
 ## Ver también
 
-El mismo **shém**: [[Ḥur-de-Yehudah|Ḥūř]], el que sostiene las manos de Moshèh.
+El mismo **shém**: [[Ḥur-de-Yehudah|Ḥūř]], el que sostiene las manos de [[Mosheh|Moshèh]].
 
 Aquel con quien muere: [[Bilʿām]]. El que parte con el ejército: [[Pinḥas|Pīnəḥās]].
 

@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Shōvāv* / שׁוֹבָב). The same word means “rebellious”, one who turns away. We do not know why a child would have been given this name.
 
@@ -15,13 +15,13 @@
 
 In the list of the children of [[Kalev-fils-de-Ḥetsron|Kālév]], Shōvāv comes between [[Yesher|Yéshèř]] and [[ʾArdon|ʾAřdōn]] (*1 Chronicles* 2:18). This is the only time he is spoken of.
 
-The name did not disappear from the family of Yəhūdāh. Generations later, Dāwid gives it to one of the sons born to him in Yəřūshālayim: a [[Shovav-fils-de-Dawid|Shōvāv]], brother of Shəlomoh (*2 Samuel* 5:14).
+The name did not disappear from the family of [[Yehudah|Yəhūdāh]]. Generations later, [[Dawid|Dāwid]] gives it to one of the sons born to him in [[Yerushalayim|Yəřūshālayim]]: a [[Shovav-fils-de-Dawid|Shōvāv]], brother of [[Shelomoh|Shəlomoh]] (*2 Samuel* 5:14).
 
 ## See also
 
 Parents: [[Kalev-fils-de-Ḥetsron|Kālév]], the father, and [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], the mother.
 
-Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] and [[Geshan|Géshān]], and others.
+His brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] and [[Tirḥanah|Tiřḥănāh]], and others.
 
 ## The same name
 

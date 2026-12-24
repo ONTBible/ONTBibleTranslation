@@ -10,17 +10,17 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Məshèlèmyāhū* / מְשֶׁלֶמְיָהוּ). You can recognize in it *Yāhū*, a short form of **YHWH**, and a verb that means “to give back”, “to make complete”. The exact meaning is not certain. The name is also written Məshèlèmyāh.
 
 ## Eighteen men for one gate
 
-In the time of Dāwid, the gatekeepers of the sanctuary are organized. Məshèlèmyāhū opens the list. He is the son of [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]], from the family of Qořaḥ (*1 Chronicles* 26:1). He has seven sons. With his brothers, that makes eighteen men “*of strength*” (*1 Chronicles* 26:9). It takes strength to hold a gate and stop a crowd.
+In the time of [[Dawid|Dāwid]], the gatekeepers of the sanctuary are organized. Məshèlèmyāhū opens the list. He is the son of [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]], from the family of [[Qoraḥ|Qořaḥ]] (*1 Chronicles* 26:1). He has seven sons. With his brothers, that makes eighteen men “*of strength*” (*1 Chronicles* 26:9). It takes strength to hold a gate and stop a crowd.
 
 ## The casting of lots
 
-The posts are not chosen, they are drawn by lot. “*The lot fell to the east for Shèlèmyāhū*” (*1 Chronicles* 26:14). It is still he, with a shortened name. The east is the side of the rising sun. Six Ləwiyyim stand guard there, against four a day on the north and on the south (*1 Chronicles* 26:17).
+The posts are not chosen, they are drawn by lot. “*The lot fell to the east for Shèlèmyāhū*” (*1 Chronicles* 26:14). It is still he, with a shortened name. The east is the side of the rising sun. Six [[Lewi|Ləwiyyim]] stand guard there, against four a day on the north and on the south (*1 Chronicles* 26:17).
 
 His eldest son, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], already guards the entrance of the tent (*1 Chronicles* 9:21). He receives the north gate.
 

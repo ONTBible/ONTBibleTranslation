@@ -7,7 +7,7 @@
 - *u*: como en «luna».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Dūmāh* / דּוּמָה). La misma palabra significa «silencio».
 
@@ -15,7 +15,7 @@
 
 Dūmāh es el sexto hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:14). Es el jefe de un pueblo de Arabia, del que no se cuenta nada.
 
-El nombre vuelve en Yəshaʿyāhū, a la cabeza de una palabra breve y oscura. Alguien llama desde Séʿīř: «*Centinela, ¿qué hay de la noche?*» (*Isaías* 21:11). Séʿīř es el país de ʾĔdōm. ¿Es la tierra de este hijo de Yishmāʿéʾl, u otro nombre dado a ʾĔdōm, «Silencio»? El texto no decide.
+El nombre vuelve en [[Yeshaʿyahu|Yəshaʿyāhū]], a la cabeza de una palabra breve y oscura. Alguien llama desde [[Seʿir|Séʿīř]]: «*Centinela, ¿qué hay de la noche?*» (*Isaías* 21:11). [[Seʿir|Séʿīř]] es el país de [[ʾEdom|ʾĔdōm]]. ¿Es la tierra de este hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]], u otro nombre dado a [[ʾEdom|ʾĔdōm]], «Silencio»? El texto no decide.
 
 ## Ver también
 

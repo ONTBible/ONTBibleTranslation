@@ -10,15 +10,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
-(*Bath* / בַּת). This word means “daughter”. The Bible has not kept the name of this woman: it calls her only “*the daughter of Shūaʿ*” (*Genesis* 38:12).
+(*Bath* / בַּת). This word means “daughter”. The Bible has not kept the name of this woman: it calls her only “*the daughter of [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]]*” (*Genesis* 38:12).
 
 ## Yəhūdāh's ʾishshāh
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] has moved away from his brothers. He sees the daughter of a man of Kənaʿan, [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]], and takes her as his **ʾishshāh** (*Genesis* 38:2).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] has moved away from his brothers. He sees the daughter of a man of [[Kenaʿan|Kənaʿan]], [[Shuaʿ-pere-de-Bat-Shuaʿ|Shūaʿ]], and takes her as his **ʾishshāh** (*Genesis* 38:2).
 
-She gives him three sons. The father names the eldest; it is she who gives their names to the next two (*Genesis* 38:4-5). She sees her first two boys die, and dies herself many days later. Yəhūdāh goes through his mourning, then goes up to the shearing of his sheep (*Genesis* 38:12). *1 Chronicles* 2:3 recalls that she was of Kənaʿan.
+She gives him three sons. The father names the eldest; it is she who gives their names to the next two (*Genesis* 38:4-5). She sees her first two boys die, and dies herself many days later. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] goes through his mourning, then goes up to the shearing of his sheep (*Genesis* 38:12). *1 Chronicles* 2:3 recalls that she was of [[Kenaʿan|Kənaʿan]].
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Makhbénāh* / מַכְבֵּנָה). No se sabe qué significa este nombre.
 
 ## Hija o aldea
 
-Makhbénāh y [[Givʿaʾ|Givʿāʾ]] tienen el mismo «padre», [[Shewaʾ|Shəwāʾ]], un hijo de Kālév (*1 Crónicas* 2:49). Si se trata de personas, son quizá sus hijas. Si se trata de lugares, él es su fundador.
+Makhbénāh y [[Givʿaʾ|Givʿāʾ]] tienen el mismo «padre», [[Shewaʾ|Shəwāʾ]], un hijo de [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Crónicas* 2:49). Si se trata de personas, son quizá sus hijas. Si se trata de lugares, él es su fundador.
 
-La segunda lectura es la más probable, porque Givʿāʾ se parece al nombre de una ciudad conocida. Makhbénāh, en cambio, no está en ninguna lista de ciudades. Si era una aldea, ya no se sabe dónde se encontraba.
+La segunda lectura es la más probable, porque [[Givʿaʾ|Givʿāʾ]] se parece al nombre de una ciudad conocida. Makhbénāh, en cambio, no está en ninguna lista de ciudades. Si era una aldea, ya no se sabe dónde se encontraba.
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shimřāth* / שִׁמְרָת). The name comes from the verb *shāmař*, “to guard”.
 
 ## The last son
 
-Shimřāth ends the list of the nine sons of [[Shimʿi-pere-de-Yaqim|Shimʿī]]. The father's name is written just after his (*1 Chronicles* 8:21). Three verses earlier, a son of ʾÈlpaʿal, [[Yishmeray|Yishməřay]], had his name from the same verb. The two families are of the tribe of Binyāmin and live in Yəřūshālayim. No act of Shimřāth's is known.
+Shimřāth ends the list of the nine sons of [[Shimʿi-pere-de-Yaqim|Shimʿī]]. The father's name is written just after his (*1 Chronicles* 8:21). Three verses earlier, a son of [[ʾElpaʿal|ʾÈlpaʿal]], [[Yishmeray|Yishməřay]], had his name from the same verb. The two families are of the tribe of [[Binyamin|Binyāmin]] and live in [[Yerushalayim|Yəřūshālayim]]. No act of Shimřāth's is known.
 
 ## See also
 

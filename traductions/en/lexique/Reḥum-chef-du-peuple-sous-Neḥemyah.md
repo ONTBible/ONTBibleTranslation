@@ -10,7 +10,7 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Řəḥūm* / רְחוּם) may mean “compassion”, or “gentleness”.
 
@@ -18,7 +18,7 @@
 
 Řəḥūm is the thirty-sixth of the leaders of the people, before [[Ḥashavnah|Ḥăshavnāh]] (*Nehemiah* 10:26 (10:25)).
 
-The other three are from the same long period, that of the kings of Persia. [[Reḥum-revenu-avec-Zerubbavel|One]] comes back from Bāvèl with Zəřubbāvèl (*Ezra* 2:2). [[Reḥum-fils-de-Bani|Another]], a Léwī, repairs the wall (*Nehemiah* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|The last one]] is an officer of the **mèlèkh**: he writes a letter against Yəřūshālayim (*Ezra* 4:8). The leader who signed the pledge is not connected to any of them.
+The other three are from the same long period, that of the kings of Persia. [[Reḥum-revenu-avec-Zerubbavel|One]] comes back from [[Bavel|Bāvèl]] with [[Zerubbavel|Zəřubbāvèl]] (*Ezra* 2:2). [[Reḥum-fils-de-Bani|Another]], a [[Lewi|Léwī]], repairs the wall (*Nehemiah* 3:17). [[Reḥum-qui-ecrit-contre-Yerushalayim|The last one]] is an officer of the **mèlèkh**: he writes a letter against [[Yerushalayim|Yəřūshālayim]] (*Ezra* 4:8). The leader who signed the pledge is not connected to any of them.
 
 ## The same name
 

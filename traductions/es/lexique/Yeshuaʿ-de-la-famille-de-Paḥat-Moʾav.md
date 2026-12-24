@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) significa «**YHWH** es salvación», **YHWH** salva. Es una forma corta de Yəhōshuaʿ.
 
 ## Una rama en una gran familia
 
-Los hijos de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] son tan numerosos que la lista de la vuelta precisa sus ramas: son «*los hijos de Yéshūaʿ, Yōʾāv*», 2 812 hombres (*Esdras* 2:6). Entre los dos nombres, *Esdras* no escribe «y». *Nehemías* lo añade, y cuenta 2 818 hombres (*Nehemías* 7:11). Yéshūaʿ es, pues, probablemente el antepasado de una de las dos ramas. No hay que confundirlo con [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] el **kohén**, que conduce la vuelta con Zəřubbāvèl (*Esdras* 2:2).
+Los hijos de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] son tan numerosos que la lista de la vuelta precisa sus ramas: son «*los hijos de Yéshūaʿ, [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]*», 2 812 hombres (*Esdras* 2:6). Entre los dos nombres, *Esdras* no escribe «y». *Nehemías* lo añade, y cuenta 2 818 hombres (*Nehemías* 7:11). Yéshūaʿ es, pues, probablemente el antepasado de una de las dos ramas. No hay que confundirlo con [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] el **kohén**, que conduce la vuelta con [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2).
 
 ## Ver también
 

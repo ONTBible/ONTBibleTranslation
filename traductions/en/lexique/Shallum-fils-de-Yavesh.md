@@ -9,19 +9,19 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallūm* / שַׁלּוּם). The name may mean “repayment”, what is given back to someone for what he has done.
 
 ## A murder in front of everyone
 
-In Shoməřōn, [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] has been reigning for six months, the last heir of a family in power for four generations. Shallūm plots against him. He does not kill him in secret: he strikes him in front of the people, then he reigns in his place (*2 Kings* 15:10). The book does not explain what he wanted.
+In [[Shomron|Shoməřōn]], [[Zekharyah-fils-de-Yarovʿam|Zəkhařyāh]] has been reigning for six months, the last heir of a family in power for four generations. Shallūm plots against him. He does not kill him in secret: he strikes him in front of the people, then he reigns in his place (*2 Kings* 15:10). The book does not explain what he wanted.
 
 ## A reign of one month
 
-==He lasts one month.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], son of [[Gadi|Gādī]], comes up from Tiřtsāh, the former capital. He enters Shoməřōn, kills Shallūm and becomes **mèlèkh** (*2 Kings* 15:13-14).
+==He lasts one month.== [[Menaḥem-fils-de-Gadi|Mənaḥém]], son of [[Gadi|Gādī]], comes up from [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], the former capital. He enters [[Shomron|Shoməřōn]], kills Shallūm and becomes **mèlèkh** (*2 Kings* 15:13-14).
 
-The book of *Kings* judges each **mèlèkh** of Yisřāʾél, almost always as bad. On Shallūm, it gives no opinion. It only refers to another book, now lost, for “*the plot he formed*” (*2 Kings* 15:15).
+The book of *Kings* judges each **mèlèkh** of [[Yisraʾel|Yisřāʾél]], almost always as bad. On Shallūm, it gives no opinion. It only refers to another book, now lost, for “*the plot he formed*” (*2 Kings* 15:15).
 
 ## See also
 

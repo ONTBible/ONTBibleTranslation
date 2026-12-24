@@ -8,7 +8,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shāʾūl* / שָׁאוּל). The name means “asked for”. We imagine parents who asked for a child.
 
@@ -20,7 +20,7 @@ The one of ʾĔdōm is the sixth on the list. He succeeds [[Samlah|Samlāh]] (*G
 
 ## “The open places of the river”
 
-He comes from *Řəḥovōth ha-Nāhāř*, a name that means “the open places of the river”, wide spots at the water's edge. Which river is it? Often, in the Bible, “the river” on its own is the Euphrates, very far to the north. It may also be a stream in ʾĔdōm. The text does not decide.
+He comes from [[Reḥovot-ha-Nahar|Řəḥovōth ha-Nāhāř]], a name that means “the open places of the river”, wide spots at the water's edge. Which river is it? Often, in the Bible, “the river” on its own is the Euphrates, very far to the north. It may also be a stream in [[ʾEdom|ʾĔdōm]]. The text does not decide.
 
 At his death, [[Baʿal-Ḥanan-fils-de-ʿAkhbor|Baʿal Ḥānān]] reigns in his place (*Genesis* 36:38). *1 Chronicles* 1:48-49 gives the same facts.
 

@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīḥayil* / אֲבִיחַיִל). The name means “my father is strength”. Both men and women bore it.
 
 ## Seven sons and seven ancestors
 
-ʾĂvīḥayil is the leader of a family of the tribe of Gād, east of the Yařdén. One verse names his seven sons (*1 Chronicles* 5:13). The next goes back in the other direction and names his seven ancestors, from his father [[Ḥuri|Ḥūřī]] to [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chronicles* 5:14).
+ʾĂvīḥayil is the leader of a family of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]], east of the [[Yarden|Yařdén]]. One verse names his seven sons (*1 Chronicles* 5:13). The next goes back in the other direction and names his seven ancestors, from his father [[Ḥuri|Ḥūřī]] to [[Buz-de-la-tribu-de-Gad|Būz]] (*1 Chronicles* 5:14).
 
-==With his own, that makes fifteen names.== Few families of Gād are so well known. These names must have been kept in a register, in the time of the kings Yōthām and Yāřovʿām (*1 Chronicles* 5:17).
+==With his own, that makes fifteen names.== Few families of [[Gad-fils-de-Yaʿaqov|Gād]] are so well known. These names must have been kept in a register, in the time of the kings [[Yotam-fils-de-ʿUzziyyahu|Yōthām]] and [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] (*1 Chronicles* 5:17).
 
 ## See also
 

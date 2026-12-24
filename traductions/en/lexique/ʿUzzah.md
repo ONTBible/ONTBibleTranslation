@@ -9,15 +9,15 @@
 - *h*: at the end of the word, it is silent.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzāh* / עֻזָּה). The name comes from *ʿoz*, “strength”.
 
 ## In the middle of the list
 
-Seven men follow one another from father to son, in the family of Məřāřī, of the tribe of Léwī. ʿUzzāh is the fourth: three before him, three after (*1 Chronicles* 6:14-15 (6:29-30)). He is the son of [[Shimʿi-fils-de-Livni|Shimʿī]].
+Seven men follow one another from father to son, in the family of [[Merari|Məřāřī]], of the tribe of [[Lewi|Léwī]]. ʿUzzāh is the fourth: three before him, three after (*1 Chronicles* 6:14-15 (6:29-30)). He is the son of [[Shimʿi-fils-de-Livni|Shimʿī]].
 
-His name looks like that of [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]], the man who touched the ark to steady it and died of it (*2 Samuel* 6:6-7). In Hebrew, the last letter changes. They are two different men.
+His name looks like that of [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]], the man who touched the ark of **YHWH** to steady it and died of it (*2 Samuel* 6:6-7). In Hebrew, the last letter changes. They are two different men.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdīʾél* / עֲדִיאֵל). The name means “**ʾÉl** is an ornament”, like a jewel one wears. **ʾÉl** is the name of God in the singular.
 
 ## Fifth in a verse of seven names
 
-One verse of *Chronicles* contains nothing but names: seven leaders of the tribe of Shimʿōn, one behind the other (*1 Chronicles* 4:36). ʿĂdīʾél is the fifth, after [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh]].
+One verse of *Chronicles* contains nothing but names: seven leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], one behind the other (*1 Chronicles* 4:36). ʿĂdīʾél is the fifth, after [[ʿAsayah-de-la-tribu-de-Shimʿon|ʿĂsāyāh]].
 
-What follows shows them all together. Their families have grown greatly. The animals are short of grass. So they set out toward the entrance of Gədoř, to the east of the valley, “*to seek pasture for their flocks*” (*1 Chronicles* 4:39).
+What follows shows them all together. Their families have grown greatly. The animals are short of grass. So they set out toward the entrance of [[Gedor-ville-de-Yehudah|Gədoř]], to the east of the valley, “*to seek pasture for their flocks*” (*1 Chronicles* 4:39).
 
 ## The same name
 

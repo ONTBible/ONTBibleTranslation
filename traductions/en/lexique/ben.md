@@ -2,23 +2,23 @@
 
 ## Pronunciation
 
-*BAYN* — a single syllable.
+*BAYN* — a single syllable. It does not rhyme with “ten”.
 
 - *n*: clearly sounded: say *ay*, then *n*.
 
-## A jar, and those who eat from it
+## A tent, and the people who eat there
 
-You go into a tent. There is an old man there, two women, children, a steward who keeps the accounts, shepherds coming home with the animals, servants who were born here and have never left. Ask one of them who he is. He will not answer you with a trade or an age.
+You go into a tent. There is an old man, two women, some children. A steward keeps the accounts. Shepherds are coming home with the animals. There are people who were born here as slaves and have never left. Ask one of them who he is. He will not tell you his job or his age.
 
 He will tell you ==which house he is from==, and ==whose he is==.
 
-*Bén* (*bén* / בֵּן) is the word for that answer. It names the son, yes — but what it names first, and everywhere, is ==belonging to a whole that holds you and that you answer for==.
+*Bén* (*bén* / בֵּן) is the word for that answer. English Bibles say “son”, and a son is indeed the most common case. But what the word names first, and everywhere, is ==belonging to a whole that holds you and that you answer for==.
 
-## The word does not require that someone fathered you
+## No one has to have fathered you
 
-The corpus shows this without ever explaining it, and the uses have to be lined up for you to see it.
+The Bible never explains this. You have to line up the uses, and then you see it.
 
-- *bèn-bayith*, “son of the house”: a servant born there.
+- *bèn-bayith*, “son of the house”: someone born there as a slave.
 - *bèn-nékhāř*, “son of the foreigner”: a foreigner.
 - *bèn-bāqāř*, “son of the cattle”: a calf.
 - *bèn-méʾāh shānāh*, “son of a hundred years”: a man a hundred years old.
@@ -26,39 +26,39 @@ The corpus shows this without ever explaining it, and the uses have to be lined 
 - *bəné hā-ʾĕlohīm*, “sons of ʾĔlohīm”: the beings of the Divine Council.
 - *bin-laylāh*, “son of a night”: a plant that grew in one night.
 
-Look at what each word refers to. ==A calf is not the son of a herd.== A man a hundred years old is not the son of his years. The plant that gives shade to Yōnāh has no father: “*son of a night it was, son of a night it perished*” (*Jonah* 4:10).
+==A herd does not father a calf.== A hundred years do not father an old man. And the plant that gives shade to [[Yonah|Yōnāh]] has no father at all: “*son of a night it was, son of a night it perished*” (*Jonah* 4:10).
 
-The construction says the same thing each time: ==this one belongs to that whole==. *Bén* states a belonging, and the context says which one — a house, a species, an age group, a heavenly order. Being someone's child is ==the most frequent case==, not the meaning of the word.
+Each time, the phrase does the same thing: ==this one belongs to that whole==. The context tells you which whole it is: a house, a species, an age, an order of heavenly beings. So when you meet “sons of” in an English Bible, wait a moment before you picture a father.
 
-## The scene that proves it, and it is a lament
+## A man with no son says “son”
 
-[[ʾAvřām]] has no child. He says so to **YHWH** in the barest way there is — “*I am going away without a child*” — and he names the one who will inherit in his place: *bèn-mèshèq béthī* (*Genesis* 15:2), who is [[ʾĔlīʿèzèř]]. The word *mèshèq* appears only here, and its meaning is guessed: it is understood as “the heir of my house”.
+[[ʾAvřām]] has no child. He tells **YHWH** so, in the barest words there are: “*I am going away without a child*”. And he names the one who will inherit in his place: *bèn-mèshèq béthī* (*Genesis* 15:2), who is [[ʾĔlīʿèzèř]]. The word *mèshèq* appears only here, and its meaning is a guess: people understand “the heir of my house”.
 
-The next verse says it again without a riddle: “*and look, a son of my house is inheriting from me*” (*vèn béthī yōřésh ʾothī* / בֶּן בֵּיתִי יוֹרֵשׁ אֹתִי). The word he uses for this non-son is *bén*. He says ==son of my house== to speak of the man who will inherit ==for lack of a son==.
+The next verse says it again, without the riddle: “*and look, a son of my house is inheriting from me*” (*vèn béthī yōřésh ʾothī* / בֶּן בֵּיתִי יוֹרֵשׁ אֹתִי). The word he uses for this man who is not his son is *bén*. He says ==son of my house== about the one who will inherit ==because there is no son==.
 
-Here we touch the thing itself. [[ʾAvřām]] is not making an unfortunate play on words: he is using ==the exact word==. [[ʾĔlīʿèzèř]] really is a *bén* — he belongs to this house, he answers for it, it will come to him. What he lacks is not belonging, ==it is blood==. And [[ʾAvřām]]'s lament rests entirely in this gap that the word does not mark.
+He has not picked the wrong word. He is using ==the exact word==. [[ʾĔlīʿèzèř]] really is a *bén*: he belongs to this house, he answers for it, and it will come to him. He has everything that belonging can give. ==He is not of his blood.== The word does not mark that difference, and [[ʾAvřām]]'s whole lament is there.
 
-English has to choose between “son” and “servant”, and by choosing it ==removes the lament==.
+An English translator has to choose between “son” and “servant”. Whichever one wins, ==the lament is lost==.
 
 ## What the lists count
 
-Open a genealogy. It does not count children, it counts ==the bəné==. That is something else.
+Open one of the long genealogies. What it counts is ==the bəné==, and that is not quite the same as counting children.
 
-Entering a line of descent is not a fact of birth — it is ==being called the *bén* of someone==. You are written into it, and the writing is an act. That is why the corpus can call *bəné* of one ancestor whole peoples who descend from no one in particular: the table of nations is a political map written with that word.
+To enter a family line, it is not enough to be born. You must be ==called someone's *bén*==. Someone writes you in, and the writing is an act. That is how whole peoples can be called the *bəné* of one ancestor when they descend from no one in particular. The table of nations is a political map drawn with this word.
 
-And that is also why the formula works in the other direction. When two daughters of [[Lōt]] give birth, one of the newborns is given the name [[Bèn-ʿAmmī]] — ==son of my kinsman== —, and the text adds that he is the ancestor of the *bəné ʿAmmōn*. ==A whole people fits into the word that was used to name a newborn child.==
+It works in the other direction too. Two daughters of [[Lōt]] give birth, and one of the newborns is named [[Bèn-ʿAmmī]], ==son of my kinsman==. The text adds that he is the ancestor of the *bəné [[ʿAmmon|ʿAmmōn]]*. ==A whole people fits into the word that named one baby.==
 
-## He is not the one who was born
+## Hebrew has another word for the one who was born
 
-Hebrew has another word for that, and the corpus tells them apart within a few verses: *yèlèd*, the one who was born, which says that you came into the world and nothing more. Its entry is close by, and it shows the scene where the two take turns.
+That word is *yèlèd*. It says that you came into the world, and nothing more. The Bible can use both within a few verses, and the entry for *yèlèd* shows the scene where they take turns.
 
-Hold the two together: *yèlèd* looks ==backward==, toward the fact of having been born. *Bén* looks ==upward and around==, toward what you belong to.
+Hold the two together. *Yèlèd* looks ==backward==, to the day you were born. *Bén* looks ==upward and around==, to what you belong to.
 
 ## One of the oldest words in the house
 
 Almost all the neighboring languages have it: *bn* in Phoenician and at Ugarit, *binu* in Akkadian, *ibn* in Arabic. Aramaic says *bař*, with a *ř* that no one fully explains.
 
-It has been compared with the verb *bānāh*, to build: the son would be what builds the house. The idea is beautiful, and the language does not prove it. The two words may have been born each on its own.
+People have compared it with the verb *bānāh*, to build: the son would be the one who builds the house. It is a beautiful idea, and the language does not prove it. The two words may each have been born on its own.
 
 ## See also
 
@@ -66,7 +66,7 @@ It has been compared with the verb *bānāh*, to build: the son would be what bu
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it nearly 5,000 times. For the uses in the table: *Ecclesiastes* 2:7 and *Genesis* 15:3, 17:12, 18:7, 17:17, 11:5, 6:2, then *Jonah* 4:10.
+- ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it nearly 5,000 times. For the uses in the list: *Ecclesiastes* 2:7 and *Genesis* 15:3, 17:12, 18:7, 17:17, 11:5, 6:2, then *Jonah* 4:10.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בֵּן. They list there being someone's child, then the member of a people, a group, a species, then age. The link with “to build” is said there to be possible, without any trace in Hebrew. Under מֶשֶׁק, they say that the meaning is a conjecture.
 - Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, under בֵּן, for the neighboring languages. He considers the link with “to build” probable, and the Aramaic *ř* hard to explain.
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume B, page 242, under *binu*, “son”. It is found there mostly in word lists, poems and names; the common word is *māru* (volume M/1).

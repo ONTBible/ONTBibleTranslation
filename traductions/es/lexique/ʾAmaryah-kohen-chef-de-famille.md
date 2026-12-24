@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) significa «Yāh ha prometido», palabra por palabra «ha dicho», de *ʾāmař*, decir. Yāh es una forma corta de **YHWH**.
 
 ## Tres listas, un nombre
 
-ʾĂmařyāh es un jefe de **kohănīm**, los que sirven en el santuario. Sube de Bāvèl en la primera vuelta. Su nombre es el cuarto de la lista, seguido de [[Mallukh-kohen-chef-de-famille|Mallūkh]] y de [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemías* 12:2).
+ʾĂmařyāh es un jefe de **kohănīm**, los que sirven en el santuario. Sube de [[Bavel|Bāvèl]] en la primera vuelta. Su nombre es el cuarto de la lista, seguido de [[Mallukh-kohen-chef-de-famille|Mallūkh]] y de [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]] (*Nehemías* 12:2).
 
 En la generación siguiente, su familia tiene por jefe a [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]] (*Nehemías* 12:13).
 

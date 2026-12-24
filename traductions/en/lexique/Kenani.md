@@ -6,15 +6,15 @@
 
 - *kuh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Kənānī* / כְּנָנִי). We do not know exactly what this name means. No one else bears it in the Bible.
 
 ## The eighth voice
 
-Kənānī is named only once. He is the last of the eight Ləwiyyim standing on the steps, on the day when the people fast (*Nehemiah* 9:4). With [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] at their head, they cry out “*in a loud voice to **YHWH** their God*”.
+Kənānī is named only once. He is the last of the eight [[Lewi|Ləwiyyim]] standing on the steps, on the day when the people fast (*Nehemiah* 9:4). With [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] at their head, they cry out “*in a loud voice to **YHWH** their God*”.
 
-In the next verse, eight Ləwiyyim call on the crowd to stand up. Five names are the same, three are new. Kənānī's is no longer there (*Nehemiah* 9:5).
+In the next verse, eight [[Lewi|Ləwiyyim]] call on the crowd to stand up. Five names are the same, three are new. Kənānī's is no longer there (*Nehemiah* 9:5).
 
 ## How we know this
 

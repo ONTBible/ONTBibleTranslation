@@ -8,25 +8,25 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥořīm* / חֹרִים). ¿De dónde viene este nombre? Se proponen dos respuestas, y ninguna es segura.
 
 La más antigua parte del hebreo. *Ḥoř* (חֹר) es ==un agujero, un hueco en la roca==. Los Ḥořīm serían la gente de las cuevas.
 
-La otra parte de la historia. Los egipcios llamaban *Haru* a una región del sur de [[Kenaʿan|Kənaʿan]], y el nombre se parece también al de los hurritas, un pueblo conocido por las tablillas cuneiformes. Pero los Ḥořīm de la montaña de [[Séʿīř]] llevan nombres que no son hurritas. ==Un mismo nombre puede esconder dos pueblos.==
+La otra parte de la historia. Los [[Mitsrayim|Mitsřīm]] llamaban *Haru* a una región del mediodía de [[Kenaʿan|Kənaʿan]], y el nombre se parece también al de los hurritas, un pueblo conocido por las tablillas cuneiformes. Pero los Ḥořīm de la montaña de [[Séʿīř]] llevan nombres que no son hurritas. ==Un mismo nombre puede esconder dos pueblos.==
 
 ## En su montaña
 
 Son el cuarto pueblo golpeado por los reyes de oriente: «*los Ḥořīm, en su montaña de [[Séʿīř]], hasta [[ʾÉl Pāʾřān]]*» (*Génesis* 14:6).
 
-Más adelante, el *Génesis* se detiene en ellos. El capítulo 36 les da un antepasado, *Séʿīř el Ḥořī*, siete hijos que son jefes de clan, unos nietos con sus nombres. Y los llama «*los que habitan el país*» (36:20). ==No son sombras al borde del camino, son familias.==
+Más adelante, el *Génesis* se detiene en ellos. El capítulo 36 les da un antepasado, [[Seʿir|Séʿīř]] *el Ḥořī*, siete hijos que son jefes de clan, unos nietos con sus nombres. Y los llama «*los que habitan el país*» (36:20). ==No son sombras al borde del camino, son familias.==
 
 ## Los que estaban allí antes
 
-Luego son reemplazados. *Deuteronomio* 2:12 lo dice sin rodeos: los hijos de ʿÉsāw «*los desposeyeron, los hicieron desaparecer ante ellos y habitaron en su lugar*». Y añade: «*como hizo Yisřāʾél con el país de su posesión*».
+Luego son reemplazados. *Deuteronomio* 2:12 lo dice sin rodeos: los hijos de [[ʿEsaw|ʿÉsāw]] «*los desposeyeron, los hicieron desaparecer ante ellos y habitaron en su lugar*». Y añade: «*como hizo [[Yisraʾel|Yisřāʾél]] con el país de su posesión*».
 
-La comparación está en el versículo. ==Yisřāʾél cuenta su propia instalación con las palabras que emplea para sus vecinos==, y no olvida que antes había alguien.
+La comparación está en el versículo. ==[[Yisraʾel|Yisřāʾél]] cuenta su propia instalación con las palabras que emplea para sus vecinos==, y no olvida que antes había alguien.
 
 ## Ver también
 

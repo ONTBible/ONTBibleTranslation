@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ke*: una *e* brevísima, casi comida.
 
-## El shém
+## El **Shém**
 
 (*ʾAshkənaz* / אַשְׁכְּנַז) es el primer hijo de [[Gomèř]] (*Génesis* 10:3). Se reconoce en él las más de las veces ==a los *Ashkuza*== de los textos asirios. Esa gente está instalada al septentrión de Asiria, hacia el lago Urmía, en el Irán de hoy, y combate a Asiria en el siglo VII antes de nuestra era. Son probablemente ==los escitas== de los que hablan los griegos. La identificación es sólida, pero no pasa de ser una identificación propuesta: la *n* del nombre hebreo se explica mal.
 
@@ -18,7 +18,7 @@ Una palabra para quien lo lee hoy. En la Edad Media, los textos judíos dieron e
 
 Vuelve en los *Nəvīʾīm* con una función precisa.
 
-«*Hagan oír contra ella los reinos de [[ʾĂřāřāt]], de Minnī y de ʾAshkənāz […]; hagan subir el caballo como la langosta erizada*» (*Jeremías* 51:27). Ella es [[Bāvèl]]. Tres reinos del septentrión son llamados a subir contra el imperio, y el **nāvīʾ** los nombra como se nombran instrumentos. Los textos asirios conocen también a la gente de Minnī, y la dicen aliada de los *Ashkuza*.
+«*Hagan oír contra ella los reinos de [[ʾĂřāřāt]], de [[Minni|Minnī]] y de ʾAshkənaz […]; hagan subir el caballo como la langosta erizada*» (*Jeremías* 51:27). Ella es [[Bāvèl]]. Tres reinos del septentrión son llamados a subir contra el imperio, y el **nāvīʾ** los nombra como se nombran instrumentos. Los textos asirios conocen también a la gente de [[Minni|Minnī]], y la dicen aliada de los *Ashkuza*.
 
 El versículo siguiente llama a [[Madai|Māday]] de la misma manera: ==un linaje de [[Yafet|Yèfèth]] ejecuta un **mishpāt** pronunciado en el linaje de [[Shem-fils-de-Noaḥ|Shém]]==. Los pueblos del mapa se vuelven las manos de un juicio que no han pronunciado.
 

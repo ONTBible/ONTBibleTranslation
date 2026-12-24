@@ -7,15 +7,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Sithřī* / סִתְרִי). The name is related to the word *séthèř*, the shelter, the place where one is under cover.
 
 ## The third brother
 
-Sithřī is named only once, with his brothers: “*The sons of ʿUzzīʾél: Mīshāʾél, ʾÈltsāfān and Sithřī*” (*Exodus* 6:22). His father is the uncle of Moshèh.
+Sithřī is named only once, with his brothers: “*The sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] and Sithřī*” (*Exodus* 6:22). His father is the uncle of [[Mosheh|Moshèh]].
 
-The two eldest appear again in the desert: they carry away the bodies of the sons of ʾAhăřon. The story does not speak of Sithřī. Later, when *Chronicles* gives the sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], it mentions two other names, and not his (*1 Chronicles* 23:20).
+The two eldest appear again in the desert: they carry away the bodies of the sons of [[ʾAharon|ʾAhăřon]]. The story does not speak of Sithřī. Later, when *Chronicles* gives the sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], it mentions two other names, and not his (*1 Chronicles* 23:20).
 
 ## See also
 

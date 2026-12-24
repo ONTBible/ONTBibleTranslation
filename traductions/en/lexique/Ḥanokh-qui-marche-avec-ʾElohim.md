@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 
-## The shém
+## The **Shém**
 
 A house is finished. The walls stand, the roof is on, and yet no one lives in it. What is missing is the day when people move in. That day is called *ḥānakh* (*ḥānakh* / חָנַךְ).
 
@@ -75,4 +75,4 @@ Three other people bear it.
 
 — · חֲנוֹךְ
 
-The dictionaries give this name a single number, 2585, and two men bear it in *Genesis*. Neither of the two pages has the number, because it refers to one as much as to the other.
+The dictionaries give a single number to this name, 2585, and four men bear this name in *Genesis*. The number belongs to all of them.

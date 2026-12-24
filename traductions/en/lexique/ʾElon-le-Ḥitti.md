@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÉlon* / אֵילֹן). The name refers to a large tree, perhaps an oak.
 
 ## The father of which daughter?
 
-ʾÉlon is a Ḥittī, a man of Kənaʿan. One of his daughters marries [[ʾEdom|ʿÉsāw]]. But the Bible gives her two names.
+ʾÉlon is a [[Ḥitti|Ḥittī]], a man of [[Kenaʿan|Kənaʿan]]. One of his daughters marries [[ʿEsaw|ʿÉsāw]]. But the Bible gives her two names.
 
-First, it is Bāsəmath, “*daughter of ʾÉlon the Ḥittī*” (*Genesis* 26:34). Ten chapters later, ʾÉlon's daughter is called [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], and Bāsəmath is a daughter of Yishmāʿéʾl (*Genesis* 36:2-3). Is it one woman with two names, or two sisters? The text does not explain it.
+First, it is [[Basemat-fille-d-ʾElon|Bāsəmath]], “*daughter of ʾÉlon the [[Ḥitti|Ḥittī]]*” (*Genesis* 26:34). Ten chapters later, ʾÉlon's daughter is called [[ʿAdah-fille-d-ʾElon|ʿĀdāh]], and [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] is a daughter of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 36:2-3). Is it one woman with two names, or two sisters? The text does not explain it.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת): we do not know what this name means.
 
 ## A son missing from the lists
 
-The same book gives the names of the sons of [[Dawid|Dāwid]], and Yəřīmōth is not among them. But the list warns that it is made “*without counting the sons of the wives of second rank*” (*1 Chronicles* 3:9). He was perhaps one of them. We know him only through his daughter [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], who marries Řəḥavʿām, son of Shəlomoh (*2 Chronicles* 11:18). So husband and wife have the same grandfather.
+The same book gives the names of the sons of [[Dawid|Dāwid]], and Yəřīmōth is not among them. But the list warns that it is made “*without counting the sons of the wives of second rank*” (*1 Chronicles* 3:9). He was perhaps one of them. We know him only through his daughter [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], who marries [[Reḥavʿam|Řəḥavʿām]], son of [[Shelomoh|Shəlomoh]] (*2 Chronicles* 11:18). So husband and wife have the same grandfather.
 
 ## See also
 

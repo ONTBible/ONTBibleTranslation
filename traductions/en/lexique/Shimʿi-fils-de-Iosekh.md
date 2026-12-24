@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי | *Semei* / Σεμεΐ). Behind the Greek form, we find a Hebrew name made with the verb *shāmaʿ*, to hear. The exact meaning is not certain.
 
 ## A name borne everywhere, except here
 
-Sixteen other men in the Bible are called Shimʿī. Among them are men of the sanctuary, a keeper of vineyards, and the one who threw stones at Dāwid while insulting him (*2 Samuel* 16:5-6).
+Sixteen other men in the Bible are called Shimʿī. Among them are men of the sanctuary, a keeper of vineyards, and the one who threw stones at [[Dawid|Dāwid]] while insulting him (*2 Samuel* 16:5-6).
 
-This one descends from Dāwid, according to *Luke*. His father is [[Iosekh|Iōsēkh]] and his son [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Luke* 3:26).
+This one descends from [[Dawid|Dāwid]], according to *Luke*. His father is [[Iosekh|Iōsēkh]] and his son [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Luke* 3:26).
 
 ## See also
 

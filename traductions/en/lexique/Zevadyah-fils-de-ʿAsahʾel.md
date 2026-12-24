@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) means “Yāh has made a gift”. *Yāh* is a short form of **YHWH**.
 
 ## In his father's place
 
-His father [[ʿAsahʾel|ʿĂsāhʾél]] ran fast, “*like a gazelle in the fields*” (*2 Samuel* 2:18). He died young. He was chasing ʾAvnéř, the enemy general, who struck him with a spear (*2 Samuel* 2:23). Yet ʿĂsāhʾél's name stays on the list of army commanders, for the fourth month. The text adds: “*and Zəvadyāh, his son, after him*” (*1 Chronicles* 27:7). So it is the son who commands the 24,000 men.
+His father [[ʿAsahʾel|ʿĂsāhʾél]] ran fast, “*like a gazelle in the fields*” (*2 Samuel* 2:18). He died young. He was chasing [[ʾAvner|ʾAvnéř]], the enemy general, who struck him with a spear (*2 Samuel* 2:23). Yet [[ʿAsahʾel|ʿĂsāhʾél]]'s name stays on the list of army commanders, for the fourth month. The text adds: “*and Zəvadyāh, his son, after him*” (*1 Chronicles* 27:7). So it is the son who commands the 24,000 men.
 
 ## See also
 

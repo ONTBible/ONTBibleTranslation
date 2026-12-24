@@ -9,7 +9,7 @@
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yaddūaʿ* / יַדּוּעַ) comes from the verb *yādaʿ*, to know.
 

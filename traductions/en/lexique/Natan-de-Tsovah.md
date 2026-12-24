@@ -7,15 +7,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Nāthān* / נָתָן). The name means “he has given”.
 
 ## Father or brother
 
-Nāthān himself is not in Dāwid's elite troop. He is named there because of a relative. One list has “*[[Yigʾal-fils-de-Natan|Yigʾāl]], son of Nāthān, of Tsovāh*” (*2 Samuel* 23:36). The other has “*[[Yoʾel-frere-de-Natan|Yōʾél]], brother of Nāthān*” (*1 Chronicles* 11:38).
+Nāthān himself is not in [[Dawid|Dāwid]]'s elite troop. He is named there because of a relative. One list has “[[Yigʾal-fils-de-Natan|Yigʾāl]]*, son of Nāthān, of [[Tsovah|Tsovāh]]*” (*2 Samuel* 23:36). The other has “[[Yoʾel-frere-de-Natan|Yōʾél]]*, brother of Nāthān*” (*1 Chronicles* 11:38).
 
-Either these are two relatives of the same Nāthān, or a single fighter whose name was copied in two ways. Nor does anything allow us to confuse him with [[Natan-le-naviʾ|Nāthān the **nāvīʾ**]], who spoke to Dāwid in the name of **YHWH**.
+Either these are two relatives of the same Nāthān, or a single fighter whose name was copied in two ways. Nor does anything allow us to confuse him with [[Natan-le-naviʾ|Nāthān the nāvīʾ]], who spoke to [[Dawid|Dāwid]] in the name of **YHWH**.
 
 ## See also
 

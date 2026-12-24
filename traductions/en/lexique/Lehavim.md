@@ -9,11 +9,11 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ləhāvīm* / לְהָבִים) is very probably ==a name for the Libyans==. Hebrew usually calls them *Lūvīm*. Between the two, only one letter changes in the middle of the word: an *h* on one side, a *w* on the other. One of the two may be a distortion of the other.
 
-The Libyans lived west of Egypt. So it is natural that the table places them among the sons of [[Mitsrayim|Mitsřayim]].
+The Libyans lived west of [[Mitsrayim|Mitsřayim]]. So it is natural that the table places them among the sons of [[Mitsrayim|Mitsřayim]].
 
 ## Flames?
 
@@ -23,7 +23,7 @@ So a Hebrew reader could see fire in this name. But it is a chance meeting of le
 
 ## What becomes of them
 
-Under the name Ləhāvīm, we do not see them again. Under the name *Lūvīm*, we do. *Nahum* 3:9 shows them with [[Put|Pūt]], come to the aid of Thebes, the great city of Egypt.
+Under the name Ləhāvīm, we do not see them again. Under the name *Lūvīm*, we do. *Nahum* 3:9 shows them with [[Put|Pūt]], come to the aid of Thebes, the great city of [[Mitsrayim|Mitsřayim]].
 
 ## See also
 

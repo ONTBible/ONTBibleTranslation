@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shimʿāʾ* / שִׁמְעָא). Este nombre se relaciona con el verbo *shāmaʿ*, oír. Su sentido exacto no es seguro.
 
 ## Un nombre de la tribu de Léwī
 
-Shimʿāʾ es hijo de [[ʿUzzah|ʿUzzāh]], en la familia de Məřāřī (*1 Crónicas* 6:15 (6:30)). Su abuelo se llamaba Shimʿī: casi el mismo nombre, sacado del mismo verbo.
+Shimʿāʾ es hijo de [[ʿUzzah|ʿUzzāh]], en la familia de [[Merari|Məřāřī]] (*1 Crónicas* 6:15 (6:30)). Su abuelo se llamaba [[Shimʿi-fils-de-Livni|Shimʿī]]: casi el mismo nombre, sacado del mismo verbo.
 
-Otro [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] es de la misma tribu. Es el abuelo del cantor ʾĀsāf (*1 Crónicas* 6:24 (6:39)). Los dos están en el mismo capítulo, a nueve versículos el uno del otro, pero en dos familias distintas.
+Otro [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] es de la misma tribu. Es el abuelo del cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 6:24 (6:39)). Los dos están en el mismo capítulo, a nueve versículos el uno del otro, pero en dos familias distintas.
 
 ## Ver también
 

@@ -9,19 +9,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Shimřōn* / שִׁמְרוֹן). We do not know what this name means. A city of Kənaʿan also bears it. Its **mèlèkh** fought against Yəhōshuaʿ (*Joshua* 11:1).
+(*Shimřōn* / שִׁמְרוֹן). We do not know what this name means. A city of [[Kenaʿan|Kənaʿan]] also bears it. Its **mèlèkh** fought against [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Joshua* 11:1).
 
 ## The fourth son
 
-[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] has four sons, and Shimřōn always comes last (*Genesis* 46:13; *1 Chronicles* 7:1). The Bible reports neither a word nor an action of his. He is one of those who leave Kənaʿan for Mitsřayim with their grandfather Yaʿăqov.
+[[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] has four sons, and Shimřōn always comes last (*Genesis* 46:13; *1 Chronicles* 7:1). The Bible reports neither a word nor an action of his. He is one of those who leave [[Kenaʿan|Kənaʿan]] for [[Mitsrayim|Mitsřayim]] with their grandfather [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## His clan, on the bank of the Yařdén
 
-His descendants form “*the clan of the Shimřonī*” (*Numbers* 26:24). They are counted for two reasons: to know who can fight, and soon to divide the land according to the size of the families. The tribe of Yissākhāř has sixty-four thousand three hundred men (*Numbers* 26:25).
+His descendants form “*the clan of the Shimřonī*” (*Numbers* 26:24). They are counted for two reasons: to know who can fight, and soon to divide the land according to the size of the families. The tribe of [[Yissakhar|Yissākhāř]] has sixty-four thousand three hundred men (*Numbers* 26:25).
 
-The city of Shimřōn goes to the neighboring tribe, Zəvūlun (*Joshua* 19:15). Nothing shows that it has its name from this man.
+The city of Shimřōn goes to the neighboring tribe, [[Zevulun|Zəvūlun]] (*Joshua* 19:15). Nothing shows that it has its name from this man.
 
 ## See also
 

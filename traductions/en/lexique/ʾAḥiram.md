@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīřām* / אֲחִירָם). The name joins “brother” and “exalted”: “the brother is exalted”, or “brother of the one who is exalted”.
 
@@ -21,7 +21,7 @@ It is usually thought that the three names refer to the same man. The text does 
 
 ## His family on the banks of the Yařdén
 
-Moshèh has the men of twenty and over counted before dividing the land. The people of ʾĂḥīřām form one of the families of Binyāmin, the ʾĂḥīřāmī. With the others, the tribe reaches forty-five thousand six hundred men (*Numbers* 26:41).
+[[Mosheh|Moshèh]] has the men of twenty and over counted before dividing the land. The people of ʾĂḥīřām form one of the families of [[Binyamin|Binyāmin]], the ʾĂḥīřāmī. With the others, the tribe reaches forty-five thousand six hundred men (*Numbers* 26:41).
 
 ## See also
 

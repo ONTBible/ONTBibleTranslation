@@ -7,19 +7,19 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāh* / בְּנָיָה). The name means “*Yāh* has built”. *Yāh* is a short form of **YHWH**.
 
 ## A city of ʾÈfřayim
 
-Bənāyāh is one of the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:30). He comes from Piřʿāthōn, a city of the tribe of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. A leader of long ago, [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], was buried there (*Judges* 12:15).
+Bənāyāh is one of the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:30). He comes from [[Pirʿaton|Piřʿāthōn]], a city of the tribe of [[ʾEfrayim|ʾÈfřayim]]. A leader of long ago, [[ʿAvdon-fils-de-Hillel|ʿAvdōn]], was buried there (*Judges* 12:15).
 
-Another Bənāyāh, far more famous, lives at the same time: [[Benayahu-fils-de-Yehoyadaʿ|the son of Yəhōyādāʿ]], commander of the king's guard. The city keeps us from confusing them.
+Another [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāh]], far more famous, lives at the same time: [[Benayahu-fils-de-Yehoyadaʿ|the son of Yəhōyādāʿ]], commander of the king's guard. The city keeps us from confusing them.
 
 ## The eleventh month
 
-The army of Dāwid is divided into twelve troops of twenty-four thousand men. Each takes its turn of service one month a year. Bənāyāh of Piřʿāthōn commands the one for the eleventh month. The list repeats that he is “*of the sons of ʾÈfřayim*” (*1 Chronicles* 27:14).
+The army of [[Dawid|Dāwid]] is divided into twelve troops of twenty-four thousand men. Each takes its turn of service one month a year. Bənāyāh of [[Pirʿaton|Piřʿāthōn]] commands the one for the eleventh month. The list repeats that he is “*of the sons of [[ʾEfrayim|ʾÈfřayim]]*” (*1 Chronicles* 27:14).
 
 ## The same name
 

@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) significa «**ʾÉl** ha ayudado». **ʾÉl** quiere decir Dios.
 
 ## Tres nombres que hablan de Dios
 
-ʿĂzařʾél, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]], [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]: cada uno de los tres nombres de este versículo contiene el nombre de Dios, **ʾÉl** o **YHWH** (*Esdras* 10:41). ʿĂzařʾél es el vigésimo segundo hombre de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que había tomado una mujer extranjera. Un músico del mismo [[ʿAzarʾel-musicien-à-la-fête-du-mur|nombre]] marcha más tarde detrás de ʿÈzřāʾ, el día en que se festeja la muralla terminada (*Nehemías* 12:36). Nada los une.
+ʿĂzařʾél, [[Shelemyahu-de-la-seconde-famille-de-Bani|Shèlèmyāhū]], [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]]: cada uno de los tres nombres de este versículo contiene el nombre de Dios, **ʾÉl** o **YHWH** (*Esdras* 10:41). ʿĂzařʾél es el vigésimo segundo hombre de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] que había tomado una mujer extranjera. Un músico del mismo [[ʿAzarʾel-musicien-à-la-fête-du-mur|nombre]] marcha más tarde detrás de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el día en que se festeja la muralla terminada (*Nehemías* 12:36). Nada los une.
 
 ## El mismo nombre
 

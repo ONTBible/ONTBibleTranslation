@@ -8,13 +8,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥammath* / חַמַּת). El nombre es el de las fuentes calientes.
 
 ## ¿Una persona o una ciudad?
 
-Unas familias de escribas viven en una pequeña ciudad de Yəhūdāh. El texto dice de ellas: «*son los Qīnīm venidos de Ḥammath, padre de la casa de Řékhāv*» (*1 Crónicas* 2:55).
+Unas familias de escribas viven en una pequeña ciudad de [[Yehudah|Yəhūdāh]]. El texto dice de ellas: «*son los [[Qeni|Qīnīm]] venidos de Ḥammath, padre de la casa de [[Rekhav-pere-de-Yehonadav|Řékhāv]]*» (*1 Crónicas* 2:55).
 
 «Venidos de» hace pensar en un lugar. Una ciudad del septentrión se llama, por cierto, Ḥammath (*Josué* 19:35). «Padre de» hace pensar en un hombre.
 

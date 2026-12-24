@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”.
 
 ## A very common name
 
-There are many Ḥănanyāhs in the Bible. [[Ḥananyah-fils-de-ʿAzzur|One]] breaks the wooden yoke that Yiřməyāhū was wearing on his neck (*Jeremiah* 28:10). [[Ḥananyah-sar-de-la-forteresse|Another]] commands the fortress of Yəřūshālayim after the return from Bāvèl (*Nehemiah* 7:2). This one has left only his name. He is of the family of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], the second of four men, after [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]], and he took a wife from another people (*Ezra* 10:28).
+There are many Ḥănanyāhs in the Bible. [[Ḥananyah-fils-de-ʿAzzur|One]] breaks the wooden yoke that [[Yirmeyahu|Yiřməyāhū]] was wearing on his neck (*Jeremiah* 28:10). [[Ḥananyah-sar-de-la-forteresse|Another]] commands the fortress of [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*Nehemiah* 7:2). This one has left only his name. He is of the family of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], the second of four men, after [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]], and he took a wife from another people (*Ezra* 10:28).
 
 ## The same name
 

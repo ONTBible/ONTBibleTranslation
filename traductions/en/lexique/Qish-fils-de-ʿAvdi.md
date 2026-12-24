@@ -7,13 +7,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-(*Qīsh* / קִישׁ): we do not know what this name means. The father of Shāʾūl, the first king, bore it too.
+(*Qīsh* / קִישׁ): we do not know what this name means. The father of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first king, bore it too.
 
 ## As far as the stream of the Qidřōn
 
-Qīsh is the first named of the two Ləwiyyim of Məřāřī who come to clean the Temple (*2 Chronicles* 29:12). The work is done in two stages. The **kohănīm** go into the innermost part of the house and bring out into the courtyard everything that defiles it. The Ləwiyyim then take over: they carry these things outside, as far as the stream of the Qidřōn, at the foot of the city (*2 Chronicles* 29:16).
+Qīsh is the first named of the two [[Lewi|Ləwiyyim]] of [[Merari|Məřāřī]] who come to clean the Temple (*2 Chronicles* 29:12). The work is done in two stages. The **kohănīm** go into the innermost part of the house and bring out into the courtyard everything that defiles it. The [[Lewi|Ləwiyyim]] then take over: they carry these things outside, as far as the stream of the [[Qidron|Qidřōn]], at the foot of the city (*2 Chronicles* 29:16).
 
 ## See also
 

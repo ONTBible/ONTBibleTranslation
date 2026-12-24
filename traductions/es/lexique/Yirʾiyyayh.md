@@ -9,17 +9,17 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Yiřʾiyyāyh* / יִרְאִיָּיה) significa «Yāh ve». *Yāh* es una forma corta de **YHWH**.
 
 ## Detenido en la puerta
 
-El ejército de Bāvèl se ha alejado por un tiempo. [[Yirmeyahu|Yiřməyāhū]] lo aprovecha para salir de Yəřūshālayim: quiere ir al país de Binyāmin, para tomar allí su parte de una propiedad.
+El ejército de [[Bavel|Bāvèl]] se ha alejado por un tiempo. [[Yirmeyahu|Yiřməyāhū]] lo aprovecha para salir de [[Yerushalayim|Yəřūshālayim]]: quiere ir al país de [[Binyamin|Binyāmin]], para tomar allí su parte de una propiedad.
 
-En la puerta de Binyāmin, Yiřʾiyyāyh manda la guardia. Lo agarra: «*¡Te pasas a los Kasdīm!*» Los Kasdīm son la gente de Bāvèl. Yiřməyāhū protesta: «*Es falso, no me paso a los Kasdīm*» (*Jeremías* 37:13-14).
+En la puerta de [[Binyamin|Binyāmin]], Yiřʾiyyāyh manda la guardia. Lo agarra: «*¡Te pasas a los [[Kasdim|Kasdīm]]!*» Los [[Kasdim|Kasdīm]] son la gente de [[Bavel|Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] protesta: «*Es falso, no me paso a los [[Kasdim|Kasdīm]]*» (*Jeremías* 37:13-14).
 
-El oficial no lo escucha. La acusación no era absurda: el propio Yiřməyāhū aconsejaba al pueblo rendirse. Lo lleva ante los **sāřīm**, los altos responsables, que lo hacen golpear y encerrar.
+El oficial no lo escucha. La acusación no era absurda: el propio [[Yirmeyahu|Yiřməyāhū]] aconsejaba al pueblo rendirse. Lo lleva ante los **sāřīm**, los altos responsables, que lo hacen golpear y encerrar.
 
 ## Ver también
 

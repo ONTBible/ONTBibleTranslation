@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallūm* / שַׁלּוּם) quizá significa «retribución», lo que se devuelve a alguien.
 
 ## «Él y sus hijas»
 
-Shallūm es el **sař**, el jefe, de la mitad del distrito de Yəřūshālayim. Repara su parte de muralla, y el versículo añade: «*él y sus hijas*» (*Nehemías* 3:12). ==En toda la lista de los constructores, son las únicas mujeres de las que se habla.== Sus nombres no se dan. El jefe de la otra mitad del distrito, [[Refayah-fils-de-Ḥur|Řəfāyāh]], trabaja un poco más arriba. En otros lugares, «hijas» designa a veces las aldeas que rodean una ciudad, y algunos lo entienden así. Pero aquí la palabra sigue al nombre de un hombre.
+Shallūm es el **sař**, el jefe, de la mitad del distrito de [[Yerushalayim|Yəřūshālayim]]. Repara su parte de muralla, y el versículo añade: «*él y sus hijas*» (*Nehemías* 3:12). ==En toda la lista de los constructores, son las únicas mujeres de las que se habla.== Sus nombres no se dan. El jefe de la otra mitad del distrito, [[Refayah-fils-de-Ḥur|Řəfāyāh]], trabaja un poco más arriba. En otros lugares, «hijas» designa a veces las aldeas que rodean una ciudad, y algunos lo entienden así. Pero aquí la palabra sigue al nombre de un hombre.
 
 ## Ver también
 

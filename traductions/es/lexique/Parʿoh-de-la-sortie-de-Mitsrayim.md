@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). Es el título de los reyes de Mitsřayim. El libro del *Éxodo* habla de este durante más de diez capítulos sin dar nunca su nombre.
+(*Pařʿoh* / פַּרְעֹה). Es el título de los reyes de [[Mitsrayim|Mitsřayim]]. El libro del *Éxodo* habla de este durante más de diez capítulos sin dar nunca su nombre.
 
 ## «¿Quién es YHWH?»
 
-El **mèlèkh** que quería matar a [[Mosheh|Moshèh]] ha muerto. Moshèh vuelve del desierto con su hermano [[ʾAharon|ʾAhăřon]]. Piden a Pařʿoh que deje partir al pueblo para una fiesta en el desierto, en nombre de **YHWH**.
+El **mèlèkh** que quería matar a [[Mosheh|Moshèh]] ha muerto. [[Mosheh|Moshèh]] vuelve del desierto con su hermano [[ʾAharon|ʾAhăřon]]. Piden a Pařʿoh que deje partir al pueblo para una fiesta en el desierto, en nombre de **YHWH**.
 
 «*¿Quién es **YHWH**, para que yo escuche su voz?*», responde Pařʿoh. «*No conozco a **YHWH***» (*Éxodo* 5:2).
 
@@ -22,29 +22,29 @@ Ese mismo día, hace más pesado el trabajo. Los esclavos hacen ladrillos con ar
 
 ## Un corazón pesado
 
-Diez golpes caen sobre Mitsřayim. El agua del río se vuelve sangre, las ranas entran en las casas, el ganado muere, el granizo aplasta los campos, las langostas se comen el resto.
+Diez golpes caen sobre [[Mitsrayim|Mitsřayim]]. El agua del río se vuelve sangre, las ranas entran en las casas, el ganado muere, el granizo aplasta los campos, las langostas se comen el resto.
 
-Casi cada vez, vuelve la misma escena. Pařʿoh llama a Moshèh, suplica, promete. El golpe cesa. Ve que puede respirar, y «*hace pesado su **lév***» (*Éxodo* 8:11 (8:15)). El **lév** es el corazón, el lugar donde se decide. El suyo ya no puede cambiar de parecer.
+Casi cada vez, vuelve la misma escena. Pařʿoh llama a [[Mosheh|Moshèh]], suplica, promete. El golpe cesa. Ve que puede respirar, y «*hace pesado su **lév***» (*Éxodo* 8:11 (8:15)). El **lév** es el corazón, el lugar donde se decide. El suyo ya no puede cambiar de parecer.
 
-¿Quién lo endureció? El texto dice las dos cosas. Unas veces Pařʿoh lo hace él mismo, otras es **YHWH** quien vuelve duro su **lév** (*Éxodo* 9:12). **YHWH** se lo había anunciado a Moshèh antes incluso de que partiera (*Éxodo* 4:21).
+¿Quién lo endureció? El texto dice las dos cosas. Unas veces Pařʿoh lo hace él mismo, otras es **YHWH** quien vuelve duro su **lév** (*Éxodo* 9:12). **YHWH** se lo había anunciado a [[Mosheh|Moshèh]] antes incluso de que partiera (*Éxodo* 4:21).
 
 ## El regateo
 
 Pařʿoh cede poco a poco. Ofrezcan animales a su **ʾĔlohīm**, pero aquí, en el país (*Éxodo* 8:21 (8:25)). Partan, pero no demasiado lejos. Partan, pero solo los hombres (*Éxodo* 10:11). Partan con los niños, pero dejen sus animales (*Éxodo* 10:24).
 
-Moshèh se niega cada vez. Hasta los servidores del **mèlèkh** ya no pueden más: «*¿No sabes todavía que Mitsřayim está perdido?*» (*Éxodo* 10:7). Después de tres días de tinieblas, Pařʿoh echa a Moshèh: si vuelve, morirá.
+[[Mosheh|Moshèh]] se niega cada vez. Hasta los servidores del **mèlèkh** ya no pueden más: «*¿No sabes todavía que [[Mitsrayim|Mitsřayim]] está perdido?*» (*Éxodo* 10:7). Después de tres días de tinieblas, Pařʿoh echa a [[Mosheh|Moshèh]]: si vuelve, morirá.
 
 ## La noche de los primogénitos
 
-En medio de la noche, todos los primogénitos de Mitsřayim mueren, «*desde el primogénito de Pařʿoh, sentado en su trono, hasta el primogénito del cautivo*» (*Éxodo* 12:29). No hay casa donde no haya un muerto.
+En medio de la noche, todos los primogénitos de [[Mitsrayim|Mitsřayim]] mueren, «*desde el primogénito de Pařʿoh, sentado en su trono, hasta el primogénito del cautivo*» (*Éxodo* 12:29). No hay casa donde no haya un muerto.
 
-Pařʿoh se levanta y manda llamar a Moshèh y a ʾAhăřon en la oscuridad. Váyanse, todos, con los animales. ==Y el hombre que no conocía a **YHWH** añade: «*Bendíganme, a mí también*»== (*Éxodo* 12:32).
+Pařʿoh se levanta y manda llamar a [[Mosheh|Moshèh]] y a [[ʾAharon|ʾAhăřon]] en la oscuridad. Váyanse, todos, con los animales. ==Y el hombre que no conocía a **YHWH** añade: «*Bendíganme, a mí también*»== (*Éxodo* 12:32).
 
 ## Los carros en el mar
 
 El pueblo está en camino, y Pařʿoh se arrepiente: «*¿Qué hemos hecho?*» (*Éxodo* 14:5). Sus esclavos se han ido. Engancha su carro, reúne seiscientos carros escogidos, y alcanza al pueblo acampado a la orilla del mar.
 
-El mar se abre, [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] pasa a pie seco. Los carros entran detrás de él. Por la mañana, el agua vuelve. Del ejército de Pařʿoh, «*no quedó ni uno solo*» (*Éxodo* 14:28).
+El mar se abre, [[Yisraʾel|Yisřāʾél]] pasa a pie seco. Los carros entran detrás de él. Por la mañana, el agua vuelve. Del ejército de Pařʿoh, «*no quedó ni uno solo*» (*Éxodo* 14:28).
 
 ¿Y él? El relato habla de sus caballos, de sus carros, de sus jinetes. No dice claramente que el **mèlèkh** muriera con ellos. Un salmo canta que **YHWH** «*sacudió a Pařʿoh y a su ejército en el mar*» (*Salmos* 136:15).
 

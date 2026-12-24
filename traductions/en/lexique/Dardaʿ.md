@@ -7,7 +7,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Dařdaʿ* / דַּרְדַּע). We do not know what this name means.
 
@@ -15,7 +15,7 @@
 
 Dařdaʿ is the last of the four wise men whom [[Shelomoh|Shəlomoh]] surpassed. With [[Kalkol-fils-de-Maḥol|Kalkol]], he is said to be a son of [[Maḥol|Māḥōl]] (*1 Kings* 5:11 (4:31)).
 
-*1 Chronicles* 2:6 gives an almost identical list: ʾÉthān, Hémān, Kalkol and Dāřaʿ. But there, they are sons of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], and the last name is one letter shorter. It is probably the same man under two forms of his name. As for the father, the two books do not agree.
+*1 Chronicles* 2:6 gives an almost identical list: [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]], [[Heman-fils-de-Zeraḥ|Hémān]], [[Kalkol-fils-de-Zeraḥ|Kalkol]] and [[Daraʿ|Dāřaʿ]]. But there, they are sons of [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], and the last name is one letter shorter. It is probably the same man under two forms of his name. As for the father, the two books do not agree.
 
 ## See also
 

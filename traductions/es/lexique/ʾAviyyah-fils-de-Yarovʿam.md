@@ -9,15 +9,15 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה). El nombre significa «Yāh es mi padre». *Yāh* es una forma corta de **YHWH**.
 
 ## El niño enfermo
 
-ʾĂviyyāh, todavía joven, cae enfermo (*1 Reyes* 14:1). Su padre [[Yarovʿam|Yāřovʿām]] envía a su madre, disfrazada, a consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] en Shiloh. El anciano está ciego, pero la reconoce por el ruido de sus pasos.
+ʾĂviyyāh, todavía joven, cae enfermo (*1 Reyes* 14:1). Su padre [[Yarovʿam|Yāřovʿām]] envía a su madre, disfrazada, a consultar al **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] en [[Shiloh]]. El anciano está ciego, pero la reconoce por el ruido de sus pasos.
 
-El niño morirá en el momento en que ella vuelva a entrar en la ciudad. Será el único de la familia en recibir una tumba, porque «*se ha encontrado en él algo de **tōv** hacia **YHWH***» (*1 Reyes* 14:13). Ella cruza el umbral de la casa, y el muchacho muere. Todo Yisřāʾél lo llora.
+El niño morirá en el momento en que ella vuelva a entrar en la ciudad. Será el único de la familia en recibir una tumba, porque «*se ha encontrado en él algo de **tōv** hacia **YHWH***» (*1 Reyes* 14:13). Ella cruza el umbral de la casa, y el muchacho muere. Todo [[Yisraʾel|Yisřāʾél]] lo llora.
 
 ## Ver también
 

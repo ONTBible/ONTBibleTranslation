@@ -6,13 +6,13 @@
 
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Tsālāf* / צָלָף). En el hebreo hablado después de la Biblia, esta palabra designa el alcaparro, un arbusto espinoso que crece entre las piedras. El nombre quizá venga de ahí.
 
 ## Un padre de seis hijos
 
-Su hijo [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] repara la muralla de Yəřūshālayim. El versículo precisa que Ḥānūn es «*el sexto*» (*Nehemías* 3:30). Así que Tsālāf tuvo al menos seis varones. Solo se nombra a este. No se sabe dónde vivía la familia. El nombre de Tsālāf no vuelve en ningún otro libro de la Biblia.
+Su hijo [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] repara la muralla de [[Yerushalayim|Yəřūshālayim]]. El versículo precisa que [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] es «*el sexto*» (*Nehemías* 3:30). Así que Tsālāf tuvo al menos seis varones. Solo se nombra a este. No se sabe dónde vivía la familia. El nombre de Tsālāf no vuelve en ningún otro libro de la Biblia.
 
 ## Ver también
 

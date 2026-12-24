@@ -8,15 +8,15 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉqèř* / עֵקֶר). La misma palabra se lee una vez en la ley. Designa allí a un miembro de una familia extranjera instalada en el país (*Levítico* 25:47).
 
 ## El tercer hijo de Řām
 
-A ʿÉqèř se lo cita una sola vez, después de sus hermanos Maʿats y Yāmīn. Su padre [[Ram-fils-de-Yeraḥmeʾel|Řām]] es el primogénito de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Crónicas* 2:27).
+A ʿÉqèř se lo cita una sola vez, después de sus hermanos [[Maʿats]] y [[Yamin-fils-de-Ram|Yāmīn]]. Su padre [[Ram-fils-de-Yeraḥmeʾel|Řām]] es el primogénito de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Crónicas* 2:27).
 
-Con esos tres nombres, la rama de Řām ya ha terminado. El versículo siguiente pasa a otra familia. ¿Quiere decir el nombre de ʿÉqèř que habían entrado extranjeros en la familia? Podemos preguntárnoslo. El texto no dice nada de ello.
+Con esos tres nombres, la rama de [[Ram-fils-de-Yeraḥmeʾel|Řām]] ya ha terminado. El versículo siguiente pasa a otra familia. ¿Quiere decir el nombre de ʿÉqèř que habían entrado extranjeros en la familia? Podemos preguntárnoslo. El texto no dice nada de ello.
 
 ## Ver también
 

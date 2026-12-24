@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה). The name means “Yāh has given a present”. *Yāh* is a short form of **YHWH**.
 
 ## At the head of seven brothers
 
-After the sons of Bəřiʿāh, the list goes on to those of [[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh is named first, and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] last (*1 Chronicles* 8:17-18). Two verses earlier, [[Zevadyah-fils-de-Beriʿah|a son of Bəřiʿāh]] already had this name (*1 Chronicles* 8:15).
+After the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], the list goes on to those of [[ʾElpaʿal|ʾÈlpaʿal]]. Zəvadyāh is named first, and [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] last (*1 Chronicles* 8:17-18). Two verses earlier, [[Zevadyah-fils-de-Beriʿah|a son of Bəřiʿāh]] already had this name (*1 Chronicles* 8:15).
 
-A third man with this name joins Dāwid at Tsīqəlag, when Dāwid is fleeing from king Shāʾūl. He is [[Zevadyah-fils-de-Yeroḥam|the son of Yəřoḥām]] (*1 Chronicles* 12:8 (12:7)).
+A third man with this name joins [[Dawid|Dāwid]] at [[Tsiqlag|Tsīqəlag]], when [[Dawid|Dāwid]] is fleeing from king [[Shaʾul-fils-de-Qish|Shāʾūl]]. He is [[Zevadyah-fils-de-Yeroḥam|the son of Yəřoḥām]] (*1 Chronicles* 12:8 (12:7)).
 
 ## See also
 

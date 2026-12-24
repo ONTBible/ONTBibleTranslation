@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřīʿōth* / יְרִיעוֹת). The word means “tent cloths”. It is the one *Exodus* uses for the great cloths of the dwelling of **YHWH** (*Exodus* 26:1).
 
 ## A difficult sentence
 
-Yəřīʿōth appears in only one verse, and that verse is obscure. Word for word, it says that [[Kalev-fils-de-Ḥetsron|Kālév]] “*fathered ʿĂzūvāh, **ʾishshāh**, and Yəřīʿōth*” (*1 Chronicles* 2:18).
+Yəřīʿōth appears in only one verse, and that verse is obscure. Word for word, it says that [[Kalev-fils-de-Ḥetsron|Kālév]] “*fathered [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], **ʾishshāh**, and Yəřīʿōth*” (*1 Chronicles* 2:18).
 
-It is usually understood that Kālév had children by two women, [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] and Yəřīʿōth. Others have thought of a daughter of ʿĂzūvāh. The Hebrew text does not allow us to decide. After that, only ʿĂzūvāh is spoken of.
+It is usually understood that [[Kalev-fils-de-Ḥetsron|Kālév]] had children by two women, [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] and Yəřīʿōth. Others have thought of a daughter of [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]]. The Hebrew text does not allow us to decide. After that, only [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] is spoken of.
 
 ## See also
 

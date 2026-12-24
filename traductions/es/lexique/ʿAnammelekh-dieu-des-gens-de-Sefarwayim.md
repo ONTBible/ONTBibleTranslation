@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿĂnammèlèkh* / עֲנַמֶּלֶךְ). Este nombre viene de las lenguas del oriente. En él se reconoce probablemente a Anu, un gran dios de esos países, seguido de una palabra cercana a *mèlèkh*, el que reina.
 
 ## Niños en el fuego
 
-ʿĂnammèlèkh es un dios, honrado al lado de [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. Sus fieles vienen de Səfařwayim. ʾAshshūř los trasladó a la fuerza a las ciudades de alrededor de Shoməřōn, cuyos habitantes habían sido llevados lejos.
+ʿĂnammèlèkh es un dios, honrado al lado de [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. Sus fieles vienen de [[Sefarwayim|Səfařwayim]]. [[ʾAssur|ʾAshshūř]] los trasladó a la fuerza a las ciudades de alrededor de [[Shomron|Shoməřōn]], cuyos habitantes habían sido llevados lejos.
 
 Aprenden a temer a **YHWH**, el dios del país, pero siguen sirviendo a los suyos (*2 Reyes* 17:33). Para esos dos dioses, queman a sus hijos (*2 Reyes* 17:31). Ese versículo es el único que nombra a ʿĂnammèlèkh.
 

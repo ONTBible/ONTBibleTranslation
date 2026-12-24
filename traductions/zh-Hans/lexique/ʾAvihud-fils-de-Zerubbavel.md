@@ -1,0 +1,47 @@
+# ʾĂvīhūd，Zəřubbāvèl 的儿子
+
+## 读音
+
+*ʾa-vi-HUD*——重音在 *HUD*。
+
+- *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
+- *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
+- *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+- *d*：要发出来，在词尾也一样。
+
+## **Shém**（名字）
+
+（*ʾĂvīhūd* / אֲבִיהוּד | *Abioud* / Ἀβιούδ）。希腊文本在这里用自己的字母，写了一个希伯来名字。它的意思是“我的父亲是威严”。
+
+## 另一份名单里没有的儿子
+
+[[Zerubbavel|Zəřubbāvèl]] 从 [[Bavel|Bāvèl]] 带回了一部分百姓。*历代志上* 3:19-20 写了他孩子们的名字，里面没有 ʾĂvīhūd。
+
+*马太福音*有一份从 [[ʾAvraham|ʾAvřāhām]] 到 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的名单，却紧跟在他后面写了这个名字：“[[Zerubbavel|Zəřubbāvèl]] *生了 ʾĂvīhūd*”（*马太福音* 1:13）。为什么不同，没有什么能解释。在这类名单里，“生了”也可能跳过一代或好几代。从他开始，直到 [[Yosef-epoux-de-Miryam|Yōséf]] 的父亲，名单上的人我们一个也不认识。
+
+## 另见
+
+家人：父亲 [[Zerubbavel|Zəřubbāvèl]]。
+
+兄弟姐妹：[[Meshullam-fils-de-Zerubbavel|Məshullām]]、[[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]、[[Shelomit-fille-de-Zerubbavel|Shəlomīth]]、[[Ḥashuvah|Ḥăshuvāh]]、[[ʾOhel|ʾOhèl]]、[[Berekhyah-fils-de-Zerubbavel|Bèřèkhyāh]]、[[Ḥasadyah|Ḥăsadyāh]] 和 [[Yushav-Ḥesed|Yūshav Ḥèsèd]]。
+
+儿子：[[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd，Bèlaʿ 的儿子]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 10。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · אֲבִיהוּד
+
+新约是用希腊文写的，这个名字只有这一种写法：Ἀβιούδ。这里给出的希伯来文，是它背后的那个名字。

@@ -8,13 +8,13 @@
 - *ře*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řəfāyāh* / רְפָיָה) significa «Yāh ha curado», del verbo *řāfāʾ*, curar. Yāh es una forma corta de **YHWH**.
 
 ## Un sař en la obra
 
-Řəfāyāh es el **sař**, el jefe, de la mitad del distrito de Yəřūshālayim (*Nehemías* 3:9). La otra mitad tiene por jefe a [[Shallum-fils-de-Halloḥesh|Shallūm]], hijo de Hallōḥésh. Los dos están en la muralla, a tres versículos el uno del otro, y los dos reparan su parte (*Nehemías* 3:12). Řəfāyāh viene después del orfebre y del perfumista. Su nombre ya no vuelve después en el libro.
+Řəfāyāh es el **sař**, el jefe, de la mitad del distrito de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:9). La otra mitad tiene por jefe a [[Shallum-fils-de-Halloḥesh|Shallūm]], hijo de [[Halloḥesh|Hallōḥésh]]. Los dos están en la muralla, a tres versículos el uno del otro, y los dos reparan su parte (*Nehemías* 3:12). Řəfāyāh viene después del orfebre y del perfumista. Su nombre ya no vuelve después en el libro.
 
 ## Ver también
 

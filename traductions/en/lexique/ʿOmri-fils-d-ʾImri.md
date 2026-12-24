@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *oh*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿOmřī* / עׇמְרִי). We do not really know what this name means.
 
 ## The same name as a king
 
-ʿOmřī is the grandfather of [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]. His family is from the tribe of Yəhūdāh, through [[Perets-fils-de-Yehudah|Pèřèts]] (*1 Chronicles* 9:4).
+ʿOmřī is the grandfather of [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]. His family is from the tribe of [[Yehudah|Yəhūdāh]], through [[Perets-fils-de-Yehudah|Pèřèts]] (*1 Chronicles* 9:4).
 
 He must not be confused with [[ʿOmri-melekh-d-Yisraʾel|King ʿOmřī]]. That one was commanding the army of Yisřāʾél when his soldiers made him king. He bought a hill and built a capital on it, Shoməřōn (*1 Kings* 16:16 and 16:24). The grandfather of ʿŪthay is known only from this verse.
 

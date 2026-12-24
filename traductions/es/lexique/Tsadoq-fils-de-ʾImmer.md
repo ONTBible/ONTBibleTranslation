@@ -7,13 +7,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Tsādōq* / צָדוֹק) significa «justo», el que es recto.
 
 ## A lo largo de las casas
 
-Por el lado de oriente, cerca de la Puerta de los Caballos, las casas están próximas a la muralla. Cada uno levanta lo que ve desde su casa. Tsādōq repara «*frente a su casa*» (*Nehemías* 3:29). Viene después de los **kohănīm** y antes de [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], el guardián de una puerta. Así que probablemente él mismo es **kohén**. Otro [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], hijo de Baʿănāʾ, construye cerca de la Puerta del Pescado (*Nehemías* 3:4).
+Por el lado de oriente, cerca de la Puerta de los Caballos, las casas están próximas a la muralla. Cada uno levanta lo que ve desde su casa. Tsādōq repara «*frente a su casa*» (*Nehemías* 3:29). Viene después de los **kohănīm** y antes de [[Shemaʿyah-gardien-de-la-porte-de-l-Orient|Shəmaʿyāh]], el guardián de una puerta. Así que probablemente él mismo es **kohén**. Otro [[Tsadoq-fils-de-Baʿanaʾ|Tsādōq]], hijo de [[Baʿanaʾ-pere-de-Tsadoq|Baʿănāʾ]], construye cerca de la Puerta del Pescado (*Nehemías* 3:4).
 
 ## Ver también
 

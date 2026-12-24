@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*ʿĪřāʾ* / עִירָא). We do not know for certain what this name means.
 
 ## The last on the list
 
-The chapter ends with the people in office around [[Dawid|Dāwid]]: the army, the forced labor, the writings. Tsādōq and ʾÈvyāthāř are **kohănīm**. Then comes one last line: “*And also ʿĪřāʾ the Yāʾiřī was a **kohén** for Dāwid*” (*2 Samuel* 20:26).
+The chapter ends with the people in office around [[Dawid|Dāwid]]: the army, the forced labor, the writings. [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and [[ʾEvyatar|ʾÈvyāthāř]] are **kohănīm**. Then comes one last line: “*And also ʿĪřāʾ the [[Yaʾir-fils-de-Seguv|Yāʾiřī]] was a **kohén** for [[Dawid|Dāwid]]*” (*2 Samuel* 20:26).
 
-So he is attached to the person of the king. Yāʾiřī seems to mean “of the clan of [[Yaʾir-fils-de-Seguv|Yāʾīř]]”, whose villages are in Gilʿād (*Numbers* 32:41). The text does not explain how a man from there came to serve as a **kohén**.
+So he is attached to the person of the king. [[Yaʾir-fils-de-Seguv|Yāʾiřī]] seems to mean “of the clan of [[Yaʾir-fils-de-Seguv|Yāʾīř]]”, whose villages are in [[Gilʿad|Gilʿād]] (*Numbers* 32:41). The text does not explain how a man from there came to serve as a **kohén**.
 
 ## The same name
 

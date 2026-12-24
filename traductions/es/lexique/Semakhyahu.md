@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Səmakhyāhū* / סְמַכְיָהוּ) significa «**YHWH** ha sostenido», como se sostiene a alguien para que no caiga.
 
 ## El último del versículo
 
-Səmakhyāhū es nombrado con [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], al final del versículo. El texto los llama «*hombres de valor*» (*1 Crónicas* 26:7). Se lo cuenta entre los hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], pero el hebreo dice «sus hermanos». La palabra puede designar a hermanos o a parientes más lejanos. Vive en tiempos de Dāwid y guarda las puertas con el resto de la casa de ʿOvéd ʾĔdōm. Es el único que lleva este nombre.
+Səmakhyāhū es nombrado con [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], al final del versículo. El texto los llama «*hombres de valor*» (*1 Crónicas* 26:7). Se lo cuenta entre los hijos de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], pero el hebreo dice «sus hermanos». La palabra puede designar a hermanos o a parientes más lejanos. Vive en tiempos de [[Dawid|Dāwid]] y guarda las puertas con el resto de la casa de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. Es el único que lleva este nombre.
 
 ## Ver también
 

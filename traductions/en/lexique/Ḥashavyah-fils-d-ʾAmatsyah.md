@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה). The name means “Yāh has taken into account”. Yāh is a short form of **YHWH**.
 
 ## Three names with Yāh
 
-One verse in the list of the singers contains only three names: Ḥăshavyāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] his father, [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]] his grandfather (*1 Chronicles* 6:30 (6:45)). All three end with Yāh. So for three generations, this family of Léwī put the name of **YHWH** into the name of one of its sons.
+One verse in the list of the singers contains only three names: Ḥăshavyāh, [[ʾAmatsyah-fils-de-Ḥilqiyyah|ʾĂmatsyāh]] his father, [[Ḥilqiyyah-fils-d-ʾAmtsi|Ḥilqiyyāh]] his grandfather (*1 Chronicles* 6:30 (6:45)). All three end with Yāh. So for three generations, this family of [[Lewi|Léwī]] put the name of **YHWH** into the name of one of its sons.
 
 ## See also
 

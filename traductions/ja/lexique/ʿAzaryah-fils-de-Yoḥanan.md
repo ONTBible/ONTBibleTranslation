@@ -1,0 +1,60 @@
+# ʿĂzařyāh、Yōḥānānの息子
+
+## 発音
+
+*ʿa-zař-YA* — *YA*を強く発音します。
+
+- *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*ʿĂzařyāh* / עֲזַרְיָה)。この名は「Yāhは助けた」という意味です。*Yāh*は**YHWH**の短い形です。
+
+## ただ一人、説明のついた人
+
+**kohănīm**の一覧は、父と息子を、ほとんど一言も加えずに並べていきます。ʿĂzařyāhまで来ると、立ち止まります。「[[Shelomoh|Shəlomoh]]*が築いた[[Yerushalayim|Yəřūshālayim]]の家で、**kohén**を務めたのはこの人である*」（*歴代誌上* 5:36 (6:10)）。==この家とは、最初の神殿のことです。==
+
+## 彼か、その祖父か
+
+難しい点が一つ残ります。[[Shelomoh|Shəlomoh]]の時代の**kohén**は、[[Tsadoq-le-kohen-de-Dawid|Tsādōq]]の子孫の、別の[[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh]]なのです（*列王記上* 4:2）。その人は、この人の[[ʿAzaryah-fils-d-ʾAḥimaʿats|祖父]]です（*歴代誌上* 5:35-36 (6:9-10)）。
+
+この説明はもともと祖父のことで、一行ずれてしまったのかもしれません。それとも、[[Shelomoh|Shəlomoh]]が死んだ後、孫がその神殿で務めた、と言いたいだけなのかもしれません。本文は決めていません。
+
+## もっと短い一覧の中で
+
+*エズラ記*は、彼を[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]の先祖の中に入れています。そして「[[Merayot|Məřāyōth]]*の子*」と呼びます（*エズラ記* 7:3）。ところが[[Merayot|Məřāyōth]]は、何世代も前の人です。ここでの「子」は、おそらく「子孫」という意味でしょう。
+
+## あわせて読む
+
+家：父[[Yoḥanan-fils-de-ʿAzaryah|Yōḥānān]]。
+
+息子：[[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]]。
+
+## 同じ名の人
+
+ほかに10人がこの名を持っています。
+
+- [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh、Dāniyyéʾlの仲間]]
+- [[ʿAzaryah-fils-d-ʾEtan|ʿĂzařyāh、ʾÉthānの息子]]
+- [[ʿAzaryah-fils-d-ʾAḥimaʿats|ʿĂzařyāh、ʾĂḥīmaʿatsの息子]]
+- [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh、Yéhūʾの息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-premier|ʿĂzařyāh、最初に挙げられる、Yəhōshāfātの息子]]
+- [[ʿAzaryah-fils-de-Yehoshafat-cite-en-quatrieme|ʿĂzařyāh、四番目に挙げられる、Yəhōshāfātの息子]]
+- [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh、Ḥilqiyyāhūの息子]]
+- [[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh、自分の家のそばを建て直す人]]
+- [[ʿAzaryah-qui-explique-la-torah|ʿĂzařyāh、tōřāhを説き明かす人]]
+- [[ʿAzaryah-qui-revient-avec-Zerubbavel|ʿĂzařyāh、Zəřubbāvèlとともに帰る人]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は3回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עֲזַרְיָהの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · עֲזַרְיָה
+
+この名を持つ人は何人もいます。5838番は、その全員に共通の番号です。

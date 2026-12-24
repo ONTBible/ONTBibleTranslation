@@ -8,19 +8,19 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾŪlām* / אוּלָם). No se sabe qué significa este nombre. Se escribe como la palabra que designa el pórtico, a la entrada de la casa de **YHWH** (*1 Reyes* 6:3).
 
 ## Ciento cincuenta arqueros
 
-ʾŪlām es el hijo primogénito de ʿÉshèq, el hermano de [[ʾAtsel|ʾĀtsél]] (*1 Crónicas* 8:39). Sus hijos son «*hombres valientes en la guerra, tiradores de arco*». Con sus propios hijos, son ciento cincuenta (*1 Crónicas* 8:40).
+ʾŪlām es el hijo primogénito de [[ʿEsheq|ʿÉshèq]], el hermano de [[ʾAtsel|ʾĀtsél]] (*1 Crónicas* 8:39). Sus hijos son «*hombres valientes en la guerra, tiradores de arco*». Con sus propios hijos, son ciento cincuenta (*1 Crónicas* 8:40).
 
-La tribu de Binyāmin era conocida por sus arqueros. Varios sabían tirar con la mano derecha y con la mano izquierda (*1 Crónicas* 12:2). El largo capítulo sobre esta tribu termina con la familia de ʾŪlām.
+La tribu de [[Binyamin|Binyāmin]] era conocida por sus arqueros. Varios sabían tirar con la mano derecha y con la mano izquierda (*1 Crónicas* 12:2). El largo capítulo sobre esta tribu termina con la familia de ʾŪlām.
 
 ## Ver también
 
-Su casa: [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], su padre.
+Su casa: [[ʿEsheq|ʿÉshèq]], su padre.
 
 Sus hermanos: [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] y [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]].
 

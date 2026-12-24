@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Naḥam* / נַחַם). El nombre significa «consuelo».
 
 ## Un hermano conocido por todos
 
-Para situar a una mujer, el texto dice de ella que es «*hermana de Naḥam*» (*1 Crónicas* 4:19). Naḥam tenía que ser, pues, un hombre conocido en Yəhūdāh. Las palabras que siguen, «*padre de Qəʿīlāh*», pueden referirse a él o a uno de los hijos de su hermana.
+Para situar a una mujer, el texto dice de ella que es «*hermana de Naḥam*» (*1 Crónicas* 4:19). Naḥam tenía que ser, pues, un hombre conocido en [[Yehudah|Yəhūdāh]]. Las palabras que siguen, «*padre de [[Qeʿilah|Qəʿīlāh]]*», pueden referirse a él o a uno de los hijos de su hermana.
 
-Qəʿīlāh es una ciudad de Yəhūdāh. Dāwid, con su pequeña tropa, la salvó de los Pəlishtīm que saqueaban sus eras de trilla (*1 Samuel* 23:1-5).
+[[Qeʿilah|Qəʿīlāh]] es una ciudad de [[Yehudah|Yəhūdāh]]. [[Dawid|Dāwid]], con su pequeña tropa, la salvó de los [[Pelishtim|Pəlishtīm]] que saqueaban sus eras de trilla (*1 Samuel* 23:1-5).
 
 ## Ver también
 

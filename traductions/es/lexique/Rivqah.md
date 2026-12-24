@@ -9,7 +9,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řivqāh* / רִבְקָה) — ==el texto no lo explica==. Se lo relaciona con *mařbéq* (מַרְבֵּק), ==el establo donde se tiene atado al ternero== (*1 Samuel* 28:24): el nombre diría entonces *el lazo*, *lo que ata*. Es una propuesta, y nada la confirma.
 
@@ -29,11 +29,11 @@ La respuesta es una palabra sobre dos **gōyim**, que termina con tres palabras:
 
 ### La que ama
 
-El texto pone a los dos padres uno al lado del otro, y la gramática los separa: «[[Yitsḥāq]] *amó a ʿÉsāw, porque la caza estaba en su boca; y Řivqāh ama a Yaʿăqov*» (25:28). Él ==en pasado, y con una razón==; ella ==en participio, y sin razón==.
+El texto pone a los dos padres uno al lado del otro, y la gramática los separa: «[[Yitsḥāq]] *amó a [[ʿEsaw|ʿÉsāw]], porque la caza estaba en su boca; y Řivqāh ama a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*» (25:28). Él ==en pasado, y con una razón==; ella ==en participio, y sin razón==.
 
 Cuando llega la hora de la dotación, es ella quien oye, quien prepara el plato, quien viste a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] con la ropa de su hermano. Él tiene miedo de que lo descubran; ella responde: «*sobre mí lo que te quitaría tu peso, hijo mío*» — *ʿālay qiləlāthəkhā bənī* (*Génesis* 27:13). Es la *qəlālāh*, lo inverso de la dotación. Luego lo envía a casa de su hermano [[Lāvān]]: «*¿por qué sería yo privada de ustedes dos en un solo día?*» (27:45).
 
-==Después de esa partida, desaparece del relato.== Su muerte no se cuenta. El texto dice solamente la muerte de su nodriza, Dəvōřāh, bajo una encina cerca de [[Bet-ʾEl|Béth-ʾÉl]] (*Génesis* 35:8), y, por la boca de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] moribundo, que ella descansa en Makhpélāh con [[Yitsḥāq]] (49:31).
+==Después de esa partida, desaparece del relato.== Su muerte no se cuenta. El texto dice solamente la muerte de su nodriza, [[Devorah-nourrice-de-Rivqah|Dəvōřāh]], bajo una encina cerca de [[Bet-ʾEl|Béth-ʾÉl]] (*Génesis* 35:8), y, por la boca de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] moribundo, que ella descansa en [[Makhpelah|Makhpélāh]] con [[Yitsḥāq]] (49:31).
 
 ## Ver también
 

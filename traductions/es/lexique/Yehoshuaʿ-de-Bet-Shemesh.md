@@ -11,13 +11,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yəhōshuaʿ* / יְהוֹשֻׁעַ). El nombre significa «**YHWH** salva». *Yəhō* es una forma corta de **YHWH**.
 
 ## Una carreta en su campo
 
-Es la cosecha del trigo, en el valle de Béth Shèmèsh. La gente levanta los ojos y ve venir una carreta tirada por dos vacas, sin conductor. Lleva el arca de **YHWH**, el cofre que marca su presencia. Los Pəlishtīm, el pueblo de la costa, la habían tomado en combate, y la devuelven.
+Es la cosecha del trigo, en el valle de [[Bet-Shemesh|Béth Shèmèsh]]. La gente levanta los ojos y ve venir una carreta tirada por dos vacas, sin conductor. Lleva el arca de **YHWH**, el cofre que marca su presencia. Los [[Pelishtim|Pəlishtīm]], el pueblo de la costa, la habían tomado en combate, y la devuelven.
 
 ==La carreta entra en el campo de Yəhōshuaʿ y se detiene, cerca de una gran piedra.== Se parte la madera de la carreta y se ofrecen las vacas en **ʿolāh**, quemadas por entero para **YHWH** (*1 Samuel* 6:14). La piedra se quedó en ese campo, dice el relato, «*hasta el día de hoy*» (*1 Samuel* 6:18). De Yəhōshuaʿ mismo, no se sabe nada más.
 

@@ -8,23 +8,23 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן) significa «**ʾÉl** ha dado».
 
 ## El hombre al que envían a Mitsřayim
 
-ʾÈlnāthān es uno de los **sāřīm**, los altos responsables del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Su padre [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] ya servía en la corte en tiempos de Yoʾshiyyāhū.
+ʾÈlnāthān es uno de los **sāřīm**, los altos responsables del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]]. Su padre [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]] ya servía en la corte en tiempos de [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
-[[ʾUriyyahu|ʾŪřiyyāhū]] ha hablado contra la ciudad y luego ha huido. ʾÈlnāthān va con unos hombres a buscarlo a Mitsřayim. Lo trae de vuelta, y el **mèlèkh** lo mata (*Jeremías* 26:22-23).
+[[ʾUriyyahu|ʾŪřiyyāhū]] ha hablado contra [[Yerushalayim|Yəřūshālayim]] y luego ha huido. ʾÈlnāthān va con unos hombres a buscarlo a [[Mitsrayim|Mitsřayim]]. Lo trae de vuelta, y el **mèlèkh** lo mata (*Jeremías* 26:22-23).
 
 ## Ante el fuego
 
 Lo encontramos de nuevo en el palacio, en invierno, con los otros responsables. Hay allí un rollo: las palabras de [[Yirmeyahu|Yiřməyāhū]]. El **mèlèkh** manda cortar sus columnas y las arroja a un brasero.
 
-ʾÈlnāthān y otros dos le suplican que no queme el rollo. «*No los escuchó*» (*Jeremías* 36:25). El hombre que había traído a ʾŪřiyyāhū a la muerte intenta, esta vez, salvar un libro. El texto no explica por qué.
+ʾÈlnāthān y otros dos le suplican que no queme el rollo. «*No los escuchó*» (*Jeremías* 36:25). El hombre que había traído a [[ʾUriyyahu|ʾŪřiyyāhū]] a la muerte intenta, esta vez, salvar un libro. El texto no explica por qué.
 
-Un ʾÈlnāthān de Yəřūshālayim es también el abuelo del **mèlèkh** Yəhōyākhīn (*2 Reyes* 24:8). Quizá sea él.
+Un [[ʾElnatan-pere-de-Neḥushtaʾ|ʾÈlnāthān]] de [[Yerushalayim|Yəřūshālayim]] es también el abuelo del **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]] (*2 Reyes* 24:8). Quizá sea él.
 
 ## Ver también
 

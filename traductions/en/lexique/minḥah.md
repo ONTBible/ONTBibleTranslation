@@ -4,31 +4,36 @@
 
 *meen-ḤAH* — the stress is on *ḤAH*.
 
-- *n*: clearly sounded: say *ee*, then *n*.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## What the word says
+## Not with empty hands
 
-Yisřāʾél is subject to the king of [[Moʾav|Mōʾāv]]. Men arrive before him, loaded, with ʾÉhūd at their head. They set down what they are carrying, then they are sent away (Judges 3:15-18). The word for what they are carrying is ==minḥāh== (*minḥāh* / מִנְחָה).
+[[Yisraʾel|Yisřāʾél]] is under the king of [[Moʾav|Mōʾāv]]. Men come before him, loaded, with [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] at their head. They set down what they are carrying, and they are sent away (Judges 3:15-18). What they are carrying is called ==minḥāh== (*minḥāh* / מִנְחָה).
 
-==A minḥāh is what the lesser brings to the greater.== It says: I acknowledge your rank. Yaʿăqov sends one to his brother, whom he has deceived and whom he fears (Genesis 32:14 (32:13)). Defeated people carry one to Dāwid (2 Samuel 8:2).
+==A minḥāh is what the lesser brings to the greater.== It says: I acknowledge your rank. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sends one to his brother, whom he has cheated and is afraid of (Genesis 32:14 (32:13)). Defeated people carry one to [[Dawid|Dāwid]] (2 Samuel 8:2).
 
-Not bringing it speaks too. Some men despise Shāʾūl, the new king: “*they brought him no* minḥāh” (1 Samuel 10:27). *Hōshéaʿ*, king in Shomřōn, stops sending his to the king of ʾAshshūř. The other understands at once, and throws him in prison (2 Kings 17:4).
+Not bringing it says something too. Some men despise [[Shaʾul-fils-de-Qish|Shāʾūl]], the new king: “*they brought him no* minḥāh” (1 Samuel 10:27). *Hōshéaʿ*, king in [[Shomron|Shomřōn]], stops sending his to the king of [[ʾAssur|ʾAshshūř]]. The other man understands at once, and throws him in prison (2 Kings 17:4).
+
+## Gift, tribute, offering
+
+English has three words here, and each holds one piece. A “gift” can pass between equals, and this one goes up. “Tribute” is what a defeated king pays, though today you are more likely to hear of a tribute to a singer who has died. An “offering” is for God, or for the plate that goes around on Sunday.
+
+==In Hebrew it is one gesture==, whether the one in front of you is an angry brother, a king, or **YHWH**.
 
 ## The first time
 
-The word first appears in a field. There is as yet no sanctuary, no **kohén**, no prescription. Two brothers each bring a *minḥāh* to **YHWH**: [[Qayin]], fruits of the ground; [[Hevel|Hèvèl]], firstborn of his flock (Genesis 4:3-4).
+The word first appears in a field. There is no sanctuary yet, no **kohén**, no rule. Two brothers each bring a *minḥāh* to **YHWH**: [[Qayin]], fruits of the ground; [[Hevel|Hèvèl]], firstborn of his flock (Genesis 4:3-4). One brings plants and the other brings animals, and the word is the same for both.
 
-“*And* **YHWH** *turned his gaze toward* [[Hevel|Hèvèl]] *and toward his* minḥāh; *and toward* [[Qayin]] *and toward his* minḥāh, *he did not turn his gaze*” (Genesis 4:4-5). The verb is *shāʿāh*, ==to look with attention==. Each time, the man is named first, and what he brings afterward.
+“*And* **YHWH** *turned his gaze toward* [[Hevel|Hèvèl]] *and toward his* minḥāh; *and toward* [[Qayin]] *and toward his* minḥāh, *he did not turn his gaze*” (Genesis 4:4-5). The verb is *shāʿāh*, ==to look with attention==. Each time, the man is named first, and then what he brings.
 
-Why that gaze? ==The text does not say.== People have looked for the reason in the gifts, since Hèvèl gives firstborn and their fat. They have looked for it in the men. The story leaves the question open and moves on to what follows: what Qayin will do with his anger.
+Why did he look at one and not the other? ==The text does not say.== People have searched for the reason in the gifts, since [[Hevel|Hèvèl]] gives firstborn animals and their fat. They have searched for it in the men. The story leaves the question open and moves on to the next one: what [[Qayin]] will do with his anger.
 
 ## Later, flour and oil
 
-In the Mishkān, the word takes on a precise meaning. The minḥāh becomes ==the plant offering==: fine flour, oil, incense (Leviticus 2:1). It is in *Leviticus* and *Numbers* that we read it most.
+In the Mishkān, the Dwelling in the desert, the word takes on a precise meaning. The minḥāh becomes ==the plant offering==: fine flour, oil, incense (Leviticus 2:1). *Leviticus* and *Numbers* are where you read it most.
 
-The old gesture is not far away. One comes before someone greater than oneself, and one does not come with empty hands.
+The old gesture is not far away. You come before someone greater than you, and you do not come with empty hands.
 
 ## How we know this
 
@@ -36,6 +41,7 @@ The old gesture is not far away. One comes before someone greater than oneself, 
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מִנְחָה and שָׁעָה. For the three uses: the gift, the tribute, the offering.
 - ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under מִנְחָה: a gift that a servant brings to his master, or a lesser person to someone greater.
 - ==Klein==, etymological dictionary of Hebrew, under the same entry. He compares the word with the Arabic *manaḥa*, “to make a gift”.
+- *The American Heritage Dictionary*, fifth edition, under [*tribute*](https://www.ahdictionary.com/word/search.html?q=tribute), first a sign of respect or admiration, then a payment from one ruler to another; and under [*offering*](https://www.ahdictionary.com/word/search.html?q=offering), a presentation to a deity, and a gift made at a religious service.
 
 ## Source
 

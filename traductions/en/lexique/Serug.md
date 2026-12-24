@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Səřūg* / שְׂרוּג). The root says ==what intertwines==. A word of the same family, *sāřīg*, is the shoot of the vine: in *Genesis* 40:10, the cupbearer of [[Pařʿoh]] dreams of a vine with “*three sāřīgim*”. In *Job* 40:17, the sinews of the great animal “*intertwine*”.
 

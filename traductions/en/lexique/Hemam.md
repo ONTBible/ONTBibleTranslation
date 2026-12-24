@@ -7,13 +7,13 @@
 - *h*: a real breath, as in “house”.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Hémām* / הֵימָם). We do not know what this name means.
 
 ## Hémām or Hōmām
 
-Hémām is the second son of [[Lotan|Lōtān]], a chief of the Ḥořī. His aunt [[Timnaʿ|Timnāʿ]] is named in the same verse as he is (*Genesis* 36:22). She entered the house of ʿÉsāw, as concubine of his eldest son.
+Hémām is the second son of [[Lotan|Lōtān]], a chief of the [[Ḥorim|Ḥořī]]. His aunt [[Timnaʿ|Timnāʿ]] is named in the same verse as he is (*Genesis* 36:22). She entered the house of [[ʿEsaw|ʿÉsāw]], as concubine of his eldest son.
 
 *1 Chronicles* 1:39 copies this verse and writes Hōmām. A single letter has changed, a *yōd* that became a *wāw*. We do not know which of the two forms came first.
 

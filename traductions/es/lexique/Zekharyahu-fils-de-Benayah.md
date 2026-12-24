@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. Yāhū es una forma corta de **YHWH**.
 
 ## El padre de Yaḥăzīʾél
 
-Mōʾāv y ʿAmmōn atacan Yəhūdāh. El **mèlèkh** Yəhōshāfāt ora delante de todo el pueblo y termina así: «*No sabemos qué hacer*» (*2 Crónicas* 20:12).
+[[Moʾav|Mōʾāv]] y [[ʿAmmon|ʿAmmōn]] atacan [[Yehudah|Yəhūdāh]]. El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] ora delante de todo el pueblo y termina así: «*No sabemos qué hacer*» (*2 Crónicas* 20:12).
 
 Entonces el hijo de Zəkhařyāhū, [[Yaḥaziʾel|Yaḥăzīʾél]], se pone a hablar en medio del **qāhāl**, la asamblea reunida (*2 Crónicas* 20:14). Les dice que no tengan miedo: «*Este combate no es de ustedes, es de **ʾĔlohīm***» (*2 Crónicas* 20:15). De Zəkhařyāhū, el texto solo da el nombre y la familia.
 

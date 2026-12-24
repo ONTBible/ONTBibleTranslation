@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəvadyāhū* / זְבַדְיָהוּ) means “Yāhū has made a gift”. *Yāhū* is a short form of **YHWH**.
 
 ## Guarding a gate
 
-A gatekeeper of the sanctuary sleeps close by, at night. He has the key. He opens every morning (*1 Chronicles* 9:27). This is the work of the family of Qořaḥ, into which Zəvadyāhū was born. He is the third of the seven sons of [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chronicles* 26:2). His house guards the east side, where the sun rises.
+A gatekeeper of the sanctuary sleeps close by, at night. He has the key. He opens every morning (*1 Chronicles* 9:27). This is the work of the family of [[Qoraḥ|Qořaḥ]], into which Zəvadyāhū was born. He is the third of the seven sons of [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chronicles* 26:2). His house guards the east side, where the sun rises.
 
 ## See also
 

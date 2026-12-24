@@ -9,15 +9,15 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yəhōshāfāt* / יְהוֹשָׁפָט). The name means “**YHWH** has judged”. *Yəhō* is a short form of **YHWH**.
 
 ## The month of Yissākhāř
 
-Yəhōshāfāt, son of [[Paruaḥ|Pāřūaḥ]], is a steward in the tribe of Yissākhāř (*1 Kings* 4:17). He comes tenth in the list.
+Yəhōshāfāt, son of [[Paruaḥ|Pāřūaḥ]], is a steward in the tribe of [[Yissakhar|Yissākhāř]] (*1 Kings* 4:17). He comes tenth in the list.
 
-Like the others, he has his month. The text says of these men that “*they let nothing be lacking*” at the table of [[Shelomoh|Shəlomoh]] (*1 Kings* 5:7 (4:27)). At the same court, another [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], son of ʾĂḥīlūd, keeps the annals.
+Like the others, he has his month. The text says of these men that “*they let nothing be lacking*” at the table of [[Shelomoh|Shəlomoh]] (*1 Kings* 5:7 (4:27)). At the same court, another [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], son of [[ʾAḥilud|ʾĂḥīlūd]], keeps the annals.
 
 ## See also
 

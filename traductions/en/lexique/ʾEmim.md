@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾÉmīm* / אֵימִים). In it we hear *ʾémāh* (אֵימָה), terror. ==The terrible ones==, those who frighten. This name comes to them from others: *Deuteronomy* 2:11 says that it was the people of [[Mōʾāv]] who called them this.
 
@@ -15,7 +15,7 @@
 
 In the war of the kings, they are the third people struck, at [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]] (*Genesis* 14:5). A name, a place, and the army goes on its way.
 
-We have to wait for *Deuteronomy* 2:10-11 to know who they were. The people are marching toward the land, they pass along [[Mōʾāv]], and the story stops for a moment to look at the ground: “*the ʾÉmīm lived there before, a people great, numerous, and tall like the ʿĂnāqīm*”. They were counted among the **řəfāʾīm**.
+We have to wait for *Deuteronomy* 2:10-11 to know who they were. The people are marching toward the land, they pass along [[Mōʾāv]], and the story stops for a moment to look at the ground: “*the ʾÉmīm lived there before, a people great, numerous, and tall like the [[ʿAnaqim|ʿĂnāqīm]]*”. They were counted among the **řəfāʾīm**.
 
 So before [[Mōʾāv]], there was someone. ==The text takes the trouble to say so, even of a people that has disappeared.==
 

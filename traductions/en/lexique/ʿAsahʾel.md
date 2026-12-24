@@ -9,31 +9,31 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
-(*ʿĂsāhʾél* / עֲשָׂהאֵל) — Asahel in our Bibles. *ʿĀsāh* (עָשָׂה), to make, to accomplish, and **ʾÉl**: ==**ʾÉl** has made==. The text sometimes writes it as two words, *ʿāsāh ʾèl*.
+(*ʿĂsāhʾél* / עֲשָׂהאֵל) — Asahel in our Bibles. *ʿĀsāh* (עָשָׂה), to make, to accomplish, and **ʾÉl**: ==**ʾÉl** has made==. The text sometimes writes it as two words, *ʿăsāh ʾél*.
 
 ## What the corpus does with it
 
-Four men have this name in the Hebrew Bible: a *léwī* sent by the **mèlèkh** Yəhōshāfāt to teach the Torah in the towns of [[Yehudah|Yəhūdāh]] (*2 Chronicles* 17:8), a steward of the offerings in the time of [[Ḥizqiyyāhū]] (*2 Chronicles* 31:13), the father of a Yōnāthān in the time of ʿÈzřāʾ (*Ezra* 10:15) — and the best known, the nephew of [[Dāwid]].
+Four men have this name in the Hebrew Bible: a *léwī* sent by the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] to teach the *tōřāh* in the towns of [[Yehudah|Yəhūdāh]] (*2 Chronicles* 17:8), a steward of the offerings in the time of [[Ḥizqiyyāhū]] (*2 Chronicles* 31:13), the father of a [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]] in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 10:15) — and the best known, the nephew of [[Dāwid]].
 
-He is the last named of the three sons of Tsəřūyāh, with [[Yōʾāv]] and ʾĂvīshay. Tsəřūyāh is their mother, and the sister of Dāwid (*1 Chronicles* 2:16). The text introduces him with a single stroke: “*light on his feet like one of the gazelles that are in the fields*” (*2 Samuel* 2:18).
+He is the last named of the three sons of [[Tseruyah|Tsəřūyāh]], with [[Yōʾāv]] and [[ʾAvishay|ʾĂvīshay]]. [[Tseruyah|Tsəřūyāh]] is their mother, and the sister of [[Dawid|Dāwid]] (*1 Chronicles* 2:16). The text introduces him with a single stroke: “*light on his feet like one of the gazelles that are in the fields*” (*2 Samuel* 2:18).
 
-Near the pool of [[Givʿōn]], the battle turns against ʾAvnéř, the commander of the army of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʿĂsāhʾél pursues him, ==without turning aside to the right or to the left== (*2 Samuel* 2:19).
+Near the pool of [[Givʿōn]], the battle turns against [[ʾAvner|ʾAvnéř]], the commander of the army of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʿĂsāhʾél pursues him, ==without turning aside to the right or to the left== (*2 Samuel* 2:19).
 
-ʾAvnéř turns around. “*Is it you, ʿĂsāhʾél?* — *It is I.*” Then he speaks to him twice. “*Turn aside. Take one of the young men, and what he has on him.*” Then: “*Why should I strike you to the ground? How could I lift up my face before Yōʾāv your brother?*” (*2 Samuel* 2:21-22). He does not want to kill him. ʿĂsāhʾél refuses to turn aside.
+[[ʾAvner|ʾAvnéř]] turns around. “*Is it you, ʿĂsāhʾél?* — *It is I.*” Then he speaks to him twice. “*Turn aside. Take one of the young men, and what he has on him.*” Then: “*Why should I strike you to the ground? How could I lift up my face before [[Yoʾav|Yōʾāv]] your brother?*” (*2 Samuel* 2:21-22). He does not want to kill him. ʿĂsāhʾél refuses to turn aside.
 
-ʾAvnéř strikes him with the back end of his spear, in the belly, and the spear comes out through his back. He falls there, and dies on the spot. “*And all who came to the place where ʿĂsāhʾél had fallen and died would stop*” (*2 Samuel* 2:23). The story ==makes everyone stop at this place==, and the reader with them.
+[[ʾAvner|ʾAvnéř]] strikes him with the back end of his spear, in the belly, and the spear comes out through his back. He falls there, and dies on the spot. “*And all who came to the place where ʿĂsāhʾél had fallen and died would stop*” (*2 Samuel* 2:23). The story ==makes everyone stop at this place==, and the reader with them.
 
-He is carried to his father's tomb, in [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). His death sets the course for what follows: Yōʾāv will kill ʾAvnéř “*for the blood of ʿĂsāhʾél his brother*” (*2 Samuel* 3:27), and the **mèlèkh** will have to bear it.
+He is carried to his father's tomb, in [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). His death sets the course for what follows: [[Yoʾav|Yōʾāv]] will kill [[ʾAvner|ʾAvnéř]] “*for the blood of ʿĂsāhʾél his brother*” (*2 Samuel* 3:27), and the **mèlèkh** will have to bear it.
 
-The lists keep him after his death. He is named at the head of the Thirty, the heroes of Dāwid (*2 Samuel* 23:24). And *1 Chronicles* 27:7 entrusts him with the army of the fourth month, “*and Zəvadyāh his son after him*”. Yet he had died at the very beginning of the reign: it has been thought that the list keeps his name to honor him.
+The lists keep him after his death. He is named at the head of the Thirty, the heroes of [[Dawid|Dāwid]] (*2 Samuel* 23:24). And *1 Chronicles* 27:7 entrusts him with the army of the fourth month, “*and [[Zevadyah-fils-de-ʿAsahʾel|Zəvadyāh]] his son after him*”. Yet he had died at the very beginning of the reign: it has been thought that the list keeps his name to honor him.
 
 ## See also
 
-His brothers: [[Yōʾāv]], and ʾĂvīshay. The place of his death: [[Givʿōn]]. The place of his tomb: [[Beit-Leḥem|Béth Lèḥèm]]. His uncle: [[Dāwid]].
+His brothers: [[Yōʾāv]], and [[ʾAvishay|ʾĂvīshay]]. The place of his death: [[Givʿōn]]. The place of his tomb: [[Beit-Leḥem|Béth Lèḥèm]]. His uncle: [[Dāwid]].
 
-Not to be confused with him: ʿAsaʾel, one of the **ʿīřīn** of *1 Ḥănōkh*, whose name, written without the *hè*, comes from the same root. Same name, another bearer.
+Not to be confused with him: ʿAsaʾel, one of the **ʿīřīn** of *1 [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]*, whose name, written without the *hè*, comes from the same root. Same name, another bearer.
 
 ## The same name
 

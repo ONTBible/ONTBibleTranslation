@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəvadyāhū* / זְבַדְיָהוּ) significa «**YHWH** ha dado».
 
 ## El tercero de los nueve
 
-Zəvadyāhū es un hombre de Léwī, de la tribu que sirve en el santuario. El **mèlèkh** Yəhōshāfāt lo envía con otros quince a enseñar al pueblo en las ciudades de Yəhūdāh. Se lo nombra en tercer lugar entre los Ləwiyyim, después de [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]] y [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]] (*2 Crónicas* 17:8).
+Zəvadyāhū es un hombre de [[Lewi|Léwī]], de la tribu que sirve en el santuario. El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] lo envía con otros quince a enseñar al pueblo en las ciudades de [[Yehudah|Yəhūdāh]]. Se lo nombra en tercer lugar entre los [[Lewi|Ləwiyyim]], después de [[Shemaʿyahu-Lewi-envoye-par-Yehoshafat|Shəmaʿyāhū]] y [[Netanyahu-de-la-tribu-de-Lewi|Nəthanyāhū]] (*2 Crónicas* 17:8).
 
-El mismo **mèlèkh** tiene también un alto responsable llamado [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], hijo de Yishmāʿéʾl, encargado de los asuntos del reino (*2 Crónicas* 19:11). Nada indica que se trate del mismo hombre.
+El mismo **mèlèkh** tiene también un alto responsable llamado [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], hijo de [[Yishmaʿeʾl-pere-de-Zevadyahu|Yishmāʿéʾl]], encargado de los asuntos del reino (*2 Crónicas* 19:11). Nada indica que se trate del mismo hombre.
 
 ## El mismo nombre
 

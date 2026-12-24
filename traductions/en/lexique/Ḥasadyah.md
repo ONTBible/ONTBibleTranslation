@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăsadyāh* / חֲסַדְיָה). The name means “Yāh is good and faithful”. In it we hear the word **ḥèsèd**, the kindness that keeps its word. *Yāh* is a short form of **YHWH**.
 
 ## Two brothers, the same word
 
-Ḥăsadyāh is a son of [[Zerubbavel|Zəřubbāvèl]], the leader who brought captives back from Bāvèl. He is the fourth of the five sons named together (*1 Chronicles* 3:20). The fifth, right after him, is called [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. So the father put the word **ḥèsèd** into the names of two boys. No one else in the Bible is called Ḥăsadyāh.
+Ḥăsadyāh is a son of [[Zerubbavel|Zəřubbāvèl]], the leader who brought captives back from [[Bavel|Bāvèl]]. He is the fourth of the five sons named together (*1 Chronicles* 3:20). The fifth, right after him, is called [[Yushav-Ḥesed|Yūshav Ḥèsèd]]. So the father put the word **ḥèsèd** into the names of two boys. No one else in the Bible is called Ḥăsadyāh.
 
 ## See also
 

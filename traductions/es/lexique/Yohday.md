@@ -6,7 +6,7 @@
 
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 
-## El shém
+## El **Shém**
 
 (*Yohday* / יָהְדָּי). No se sabe qué significa este nombre.
 
@@ -14,11 +14,11 @@
 
 El libro enumera los hijos que [[Kalev-fils-de-Ḥetsron|Kālév]] tuvo de sus concubinas. En medio surge una frase sin conexión: «*Y los hijos de Yohday*», seguidos de seis nombres (*1 Crónicas* 2:47).
 
-¿Quién es Yohday? Quizá otra mujer de Kālév, ya que el versículo de antes y el de después nombran cada uno a una. Quizá un hombre de la familia, cuyo vínculo se perdió al copiar la lista. ==El hebreo no indica ni lo uno ni lo otro.==
+¿Quién es Yohday? Quizá otra mujer de [[Kalev-fils-de-Ḥetsron|Kālév]], ya que el versículo de antes y el de después nombran cada uno a una. Quizá un hombre de la familia, cuyo vínculo se perdió al copiar la lista. ==El hebreo no indica ni lo uno ni lo otro.==
 
 ## Ver también
 
-Su **ʾīsh**: [[Kalev-fils-de-Ḥetsron|Kālév]].
+Quizá su **ʾīsh**: [[Kalev-fils-de-Ḥetsron|Kālév]].
 
 Sus hijos: [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]], [[Geshan|Géshān]], [[Pelet-fils-de-Yohday|Pèlèt]], [[ʿEfah-fils-de-Yohday|ʿÉfāh]] y [[Shaʿaf-fils-de-Yohday|Shaʿaf]].
 

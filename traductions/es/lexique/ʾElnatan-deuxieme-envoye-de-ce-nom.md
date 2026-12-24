@@ -8,15 +8,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן) significa «**ʾÉl** ha dado». **ʾÉl** es un nombre de Dios.
 
 ## Dos nombres hechos con el mismo verbo
 
-Este ʾÈlnāthān es el sexto de los once hombres que ʿÈzřāʾ envía a ʾIddō (*Esdras* 8:16). A [[ʾElnatan-premier-envoye-de-ce-nom|otro]] ya se le nombra dos puestos antes.
+Este ʾÈlnāthān es el sexto de los once hombres que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envía a [[ʾIddo|ʾIddō]] (*Esdras* 8:16). A [[ʾElnatan-premier-envoye-de-ce-nom|otro]] ya se le nombra dos puestos antes.
 
-El siguiente de la lista se llama [[Natan-envoye-vers-ʾIddo|Nāthān]], «él ha dado». Es el mismo verbo, sin el nombre de Dios. Los dos son jefes. Deben traer Ləwiyyim, los hombres de Léwī, para el servicio de la casa de Dios.
+El siguiente de la lista se llama [[Natan-envoye-vers-ʾIddo|Nāthān]], «él ha dado». Es el mismo verbo, sin el nombre de Dios. Los dos son jefes. Deben traer [[Lewi|Ləwiyyim]], los hombres de [[Lewi|Léwī]], para el servicio de la casa de Dios.
 
 ## El mismo nombre
 

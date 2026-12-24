@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Hāřūm* / הָרוּם). No se sabe con exactitud qué significa este nombre.
 
 ## Conocido por su hijo
 
-A Hāřūm solo se lo cita para decir quién es otro: «*ʾĂḥařḥél, hijo de Hāřūm*» (*1 Crónicas* 4:8). Las familias de ese hijo, [[ʾAḥarḥel|ʾĂḥařḥél]], están unidas a [[Qots|Qōts]], de la tribu de Yəhūdāh. Así que Hāřūm es quizá un hijo de Qōts. El versículo no lo escribe claramente. Pasa enseguida a un hombre cuya historia se cuenta, Yaʿbéts.
+A Hāřūm solo se lo cita para decir quién es otro: «[[ʾAḥarḥel|ʾĂḥařḥél]]*, hijo de Hāřūm*» (*1 Crónicas* 4:8). Las familias de ese hijo, [[ʾAḥarḥel|ʾĂḥařḥél]], están unidas a [[Qots|Qōts]], de la tribu de [[Yehudah|Yəhūdāh]]. Así que Hāřūm es quizá un hijo de [[Qots|Qōts]]. El versículo no lo escribe claramente. Pasa enseguida a un hombre cuya historia se cuenta, [[Yaʿbets|Yaʿbéts]].
 
 ## Ver también
 

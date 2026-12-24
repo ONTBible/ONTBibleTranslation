@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
-(*Mīshāʾél* / מִישָׁאֵל). The name is a question: “Who is what God is?” No answer is expected, for no one is like him. In Bāvèl, he will be called Méshakh.
+(*Mīshāʾél* / מִישָׁאֵל). The name is a question: “Who is what God is?” No answer is expected, for no one is like him. In [[Bavel|Bāvèl]], he will be called Méshakh.
 
 ## Ten days of vegetables
 
-Mīshāʾél is one of the four boys of Yəhūdāh chosen for the palace of Bāvèl (*Daniel* 1:6). They are well fed: the meat and the wine come from the king's table. [[Daniyyeʾl|Dāniyyéʾl]] does not want to defile himself with this, and his friends follow him.
+Mīshāʾél is one of the four boys of [[Yehudah|Yəhūdāh]] chosen for the palace of [[Bavel|Bāvèl]] (*Daniel* 1:6). They are well fed: the meat and the wine come from the king's table. [[Daniyyeʾl|Dāniyyéʾl]] does not want to defile himself with this, and his friends follow him.
 
 They propose a test: ten days of vegetables and water, and then a comparison (*Daniel* 1:12-13). At the end of the ten days, they look healthier than all the others. They are allowed to eat as they wish.
 
@@ -25,7 +25,7 @@ So Mīshāʾél enters the king's service. Later, he shares a night of prayer wi
 
 ## The king's question
 
-Now an official in the province, Méshakh refuses to bow before the golden statue that the king has just set up. [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]] and ʿĂzařyāh refuse too. The king has them brought in, furious. He threatens them with the furnace and asks them: “*What god is there who will deliver you from my hand?*” (*Daniel* 3:15).
+Now an official in the province, Méshakh refuses to bow before the golden statue that the king has just set up. [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh]] and [[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařyāh]] refuse too. The king has them brought in, furious. He threatens them with the furnace and asks them: “*What god is there who will deliver you from my hand?*” (*Daniel* 3:15).
 
 The name of Mīshāʾél was already asking a question about God. The three men answer with one voice: “*We have no need to answer you about this*” (*Daniel* 3:16).
 

@@ -7,9 +7,9 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*ʿÉlām* / עֵילָם): we do not know for certain what this name means. It is also the name of a land, east of Bāvèl.
+(*ʿÉlām* / עֵילָם): we do not know for certain what this name means. It is also the name of a land, east of [[Bavel|Bāvèl]].
 
 ## “We will not give our daughters”
 

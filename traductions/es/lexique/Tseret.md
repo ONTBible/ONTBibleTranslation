@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Tsèřèth* / צֶרֶת). No se sabe qué significa este nombre.
 
 ## El mayor de los hijos de Ḥèlʾāh
 
-La lista da a [[ʾAshḥur|ʾAshḥūř]] dos mujeres y separa a sus hijos con cuidado. Los cuatro de [[Naʿarah|Naʿăřāh]] vienen primero. Tsèřèth abre después el grupo de [[Ḥelʾah|Ḥèlʾāh]] (*1 Crónicas* 4:7). Su familia es la de Təqōaʿ, el pueblo adonde Yōʾāv mandará buscar a una mujer sabia para que hable al rey Dāwid (*2 Samuel* 14:2). Él mismo solo aparece en este versículo.
+La lista da a [[ʾAshḥur|ʾAshḥūř]] dos mujeres y separa a sus hijos con cuidado. Los cuatro de [[Naʿarah|Naʿăřāh]] vienen primero. Tsèřèth abre después el grupo de [[Ḥelʾah|Ḥèlʾāh]] (*1 Crónicas* 4:7). Su familia es la de [[Teqoaʿ|Təqōaʿ]], el pueblo adonde [[Yoʾav|Yōʾāv]] mandará buscar a una mujer sabia para que hable al rey [[Dawid|Dāwid]] (*2 Samuel* 14:2). Él mismo solo aparece en este versículo.
 
 ## Ver también
 

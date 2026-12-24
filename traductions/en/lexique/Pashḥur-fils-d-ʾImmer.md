@@ -9,7 +9,7 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). We do not know what this name means. Another name is about to be given to him, and that one is very clear.
 
@@ -17,15 +17,15 @@
 
 Pashḥūř is a **kohén**. He has an important charge: he is the chief overseer in the house of **YHWH**. There he hears [[Yirmeyahu|Yiřməyāhū]] announce the ruin of the city.
 
-He strikes the **nāvīʾ**. Then he puts him in the stocks, at the upper gate of Binyāmin, in the very house of **YHWH** (*Jeremiah* 20:2). These stocks were pieces of wood that held the body locked in place. Yiřməyāhū stays there until the next day.
+He strikes the **nāvīʾ**. Then he puts him in the stocks, at the upper gate of [[Binyamin|Binyāmin]], in the very house of **YHWH** (*Jeremiah* 20:2). These stocks were pieces of wood that held the body locked in place. [[Yirmeyahu|Yiřməyāhū]] stays there until the next day.
 
 ## Terror on every side
 
-In the morning, Pashḥūř releases him. Yiřməyāhū says to him: “*It is not Pashḥūř that **YHWH** has called you, but Māgōř mi-Sāvīv*” (*Jeremiah* 20:3). These words mean “terror on every side”.
+In the morning, Pashḥūř releases him. [[Yirmeyahu|Yiřməyāhū]] says to him: “*It is not Pashḥūř that **YHWH** has called you, but Māgōř mi-Sāvīv*” (*Jeremiah* 20:3). These words mean “terror on every side”.
 
-He explains this name. Pashḥūř will become a terror to himself and to his friends. He will see them fall by the sword. All Yəhūdāh will be handed over to the **mèlèkh** of Bāvèl.
+He explains this name. Pashḥūř will become a terror to himself and to his friends. He will see them fall by the sword. All [[Yehudah|Yəhūdāh]] will be handed over to the **mèlèkh** of [[Bavel|Bāvèl]].
 
-==Pashḥūř will go into captivity in Bāvèl with his whole house. He will die there and be buried there.== So will his friends, “*to whom you have announced lies*” (*Jeremiah* 20:6). So Pashḥūř, too, claimed to be a man who speaks in the name of **YHWH**. The text does not report his answer.
+==Pashḥūř will go into captivity in [[Bavel|Bāvèl]] with his whole house. He will die there and be buried there.== So will his friends, “*to whom you have announced lies*” (*Jeremiah* 20:6). So Pashḥūř, too, claimed to be a man who speaks in the name of **YHWH**. The text does not report his answer.
 
 ## The same name
 

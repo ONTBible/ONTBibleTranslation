@@ -10,31 +10,33 @@
 
 ## The young tree
 
-You plant a fig tree. The first year it gives little, the second a little more. And you do not touch it. The law is given even before the entry into the land: “*three years, its fruits will be for you **ʿăřélīm**; they shall not be eaten*” (*Leviticus* 19:23). The fourth year, the whole harvest is set apart for **YHWH**. The fifth, at last, you eat.
+You plant a fig tree. The first year it gives a little, the second a little more. And you do not touch the fruit. The law was given before the people had even entered the land: “*three years, its fruits will be for you **ʿăřélīm**; they shall not be eaten*” (*Leviticus* 19:23). In the fourth year, the whole harvest is set apart for **YHWH**. In the fifth, at last, you eat.
 
-The fruit of these three years is called its ==**ʿořlāh**== (*ʿořlāh* / עָרְלָה). It is not spoiled. ==Its hour has not come.==
+The fruit of those three years is called the tree's ==**ʿořlāh**== (*ʿořlāh* / עָרְלָה). Nothing is wrong with it. ==Its time has not come.==
 
 ## First the flesh
 
-In its proper sense, the word refers to the foreskin. That is where the sign of the **Bəřīth** is inscribed: “*you shall be circumcised in the flesh of your ==**ʿořlāh**==, and it will be a sign of the **Bəřīth** between me and you*” (*Genesis* 17:11). The pledge given to [[ʾAvřāhām]] is not put away on a shelf. ==It is marked at the place from which the children will come.==
+Taken literally, the word means the foreskin. That is where the sign of the **Bəřīth** is written: “*you shall be circumcised in the flesh of your ==**ʿořlāh**==, and it will be a sign of the **Bəřīth** between me and you*” (*Genesis* 17:11). What was promised to [[ʾAvraham|ʾAvřāhām]] is not put away in a drawer. ==It is marked at the place his children will come from.==
 
-The one who has not received the sign is called **ʿāřél**.
+A man who has not received the sign is called **ʿāřél**.
 
 ## Then the heart, the lips, the ear
 
 The word does not stay in the flesh, and that is why the ONT keeps it in Hebrew.
 
-- [[Moshèh]] refuses to go and speak to Pařʿoh: “*I am **ʿāřél** of lips*” (*Exodus* 6:12). His words do not come out.
-- “*Their ear is **ʿāřél**, they cannot listen*” (*Jeremiah* 6:10). They are spoken to, and nothing goes in.
+- [[Mosheh|Moshèh]] does not want to go and speak to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]: “*I am **ʿāřél** of lips*” (*Exodus* 6:12). His words will not come out.
+- “*Their ear is **ʿāřél**, they cannot listen*” (*Jeremiah* 6:10). People speak to them, and nothing goes in.
 - “*Circumcise the ==**ʿořlāh**== of your **lév**, and stiffen your neck no more*” (*Deuteronomy* 10:16).
 
-A mouth, an ear, a **lév**: each time, ==something is there, whole, and does not yet do what it is for==. Rashi, in the eleventh century, gathers verses like these and says that the word means everywhere ==“stopped up”==: the ear cannot hear, the heart cannot understand. The verses bear him out; the root of the word does not prove this meaning.
+You may have stumbled over that first line. The King James Version has [[Mosheh|Moshèh]] say that he is “of uncircumcised lips”, and the picture is so strange that many modern Bibles drop it: he has “faltering lips”, or he is “a clumsy speaker”. The sentence is easier to follow. But the reader no longer knows that it holds the same word as the fruit and the flesh.
+
+A mouth, an ear, a **lév**: each time, ==something is there, whole, and it is not yet doing what it is for==. Rashi, in the eleventh century, gathers verses like these and says that everywhere the word means ==“stopped up”==: the ear cannot hear, the heart cannot understand. The verses agree with him. The root of the word, by itself, does not prove it.
 
 ## A shame, and a reversal
 
-The word can wound. The sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] say that to give their sister to a man who has his ==**ʿořlāh**== would be “*a shame*” for them (*Genesis* 34:14). And when Dāwid speaks of Golyāth, he says: “*this Pəlishtī, this* **ʿāřél**” (*1 Samuel* 17:26). ==It is indeed a border between peoples.==
+The word can wound. The sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] say that giving their sister to a man who has his ==**ʿořlāh**== would be “*a shame*” for them (*Genesis* 34:14). And when [[Dawid|Dāwid]] speaks of [[Golyat|Golyāth]], he says: “*this [[Pelishtim|Pəlishtī]], this* **ʿāřél**” (*1 Samuel* 17:26). ==The word does draw a border between peoples.==
 
-But Yiřməyāhū turns the insult against his own. He names [[Mitsřayim]], Yəhūdāh, ʾĔdōm, ʿAmmōn and Mōʾāv, all in the same sentence, and concludes: “*all the house of Yisřāʾél is **ʿāřél** of* **lév**” (*Jeremiah* 9:25 (9:26)). To bear the sign on the flesh is not enough. ==The mark is awaited further in, at the place where one decides.==
+But [[Yirmeyahu|Yiřməyāhū]] turns the insult back on his own people. He names [[Mitsrayim|Mitsřayim]], [[Yehudah|Yəhūdāh]], [[ʾEdom|ʾĔdōm]], [[ʿAmmon|ʿAmmōn]] and [[Moʾav|Mōʾāv]], all in one breath, and he ends: “*all the house of [[Yisraʾel|Yisřāʾél]] is **ʿāřél** of* **lév**” (*Jeremiah* 9:25 (9:26)). To carry the sign in the flesh is not enough. ==The sign is still awaited deeper down, where a person decides.==
 
 ## How we know this
 
@@ -42,6 +44,7 @@ But Yiřməyāhū turns the insult against his own. He names [[Mitsřayim]], Yə
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under the root ערל. The first meaning is “foreskin”; the fruit and the heart are images. The meaning of the root is said there to be doubtful.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under עָרְלָה: the related Arabic word, *ghurla*, means “foreskin”, and not “covered”.
 - [Rashi, *Commentary on Exodus*, 6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12), eleventh century, for the meaning “stopped up”, from the lips to the fruit.
+- For the English Bibles: [several versions of *Exodus* 6:12, side by side](https://biblehub.com/exodus/6-12.htm).
 
 ## Source
 

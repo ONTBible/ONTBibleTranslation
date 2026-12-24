@@ -7,13 +7,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Alexandros* / Ἀλέξανδρος) is a Greek name: “the one who defends men”. A great conqueror had made it famous.
 
 ## He raises his hand, and no one listens
 
-The theater of Efesos is full of people angry at Shāʾūl. The Yəhūdīm of the city, those of the people of Yisřāʾél, push Alexandros forward. He motions with his hand: he wants to present a defense before the people (*Acts of the Apostles* 19:33).
+The theater of [[Efesos]] is full of people angry at [[Shaʾul-de-Tarsos|Shāʾūl]]. The [[Yehudah|Yəhūdīm]] of the city, those of the people of [[Yisraʾel|Yisřāʾél]], push Alexandros forward. He motions with his hand: he wants to present a defense before the people (*Acts of the Apostles* 19:33).
 
 The crowd then recognizes that he is a Yəhūdī. A single voice rises, for nearly two hours: “*Great is the Artemis of the Ephesians!*” (*Acts of the Apostles* 19:34). Alexandros was not able to say anything. We do not know what he wanted to explain.
 

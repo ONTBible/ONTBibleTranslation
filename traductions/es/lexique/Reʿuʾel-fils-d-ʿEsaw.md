@@ -10,25 +10,25 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Řəʿūʾél* / רְעוּאֵל). «Amigo de **ʾÉl**». **ʾÉl** es un nombre de Dios.
 
 ## Nieto de dos hermanos
 
-Řəʿūʾél es el hijo de [[ʾEdom|ʿÉsāw]] y de la hija de Yishmāʿéʾl. El libro llama a esta mujer [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] en un pasaje, Bāsəmath en otro (*Génesis* 28:9; 36:4).
+Řəʿūʾél es el hijo de [[ʿEsaw|ʿÉsāw]] y de la hija de [[Yishmaʿeʾl|Yishmāʿéʾl]]. El libro llama a esta mujer [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]] en un pasaje, [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]] en otro (*Génesis* 28:9; 36:4).
 
-Sus dos abuelos son, pues, Yitsḥāq y Yishmāʿéʾl, los hijos de ʾAvřāhām. De niños, los habían separado. Sus familias se reencuentran en él.
+Sus dos abuelos son, pues, [[Yitsḥaq|Yitsḥāq]] y [[Yishmaʿeʾl|Yishmāʿéʾl]], los hijos de [[ʾAvraham|ʾAvřāhām]]. De niños, los habían separado. Sus familias se reencuentran en él.
 
 ## Cuatro hijos, cuatro jefes
 
-Tiene cuatro hijos varones: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] y [[Mizzah|Mizzāh]] (*Génesis* 36:13). Ninguno se queda sin rango: los cuatro son jefes en el país de ʾĔdōm (*Génesis* 36:17). De él mismo, el texto no cuenta nada.
+Tiene cuatro hijos varones: [[Naḥat-fils-de-Reʿuʾel|Naḥath]], [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]], [[Shammah-fils-de-Reʿuʾel|Shammāh]] y [[Mizzah|Mizzāh]] (*Génesis* 36:13). Ninguno se queda sin rango: los cuatro son jefes en el país de [[ʾEdom|ʾĔdōm]] (*Génesis* 36:17). De él mismo, el texto no cuenta nada.
 
-Su nombre reaparece en tiempos de Moshèh. En Midyān, el padre de las siete hijas a las que Moshèh ayuda junto al pozo se llama también Řəʿūʾél (*Éxodo* 2:18). Es otro hombre.
+Su nombre reaparece en tiempos de [[Mosheh|Moshèh]]. En [[Midyan|Midyān]], el padre de las siete hijas a las que [[Mosheh|Moshèh]] ayuda junto al pozo se llama también [[Yitro|Řəʿūʾél]] (*Éxodo* 2:18). Es otro hombre.
 
 ## Ver también
 
-Sus padres: [[ʾEdom|ʿÉsāw]], su padre, y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], su madre.
+Sus padres: [[ʿEsaw|ʿÉsāw]], su padre, y [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], su madre.
 
 Sus hermanos: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]], [[Yaʿlam|Yaʿlām]] y [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 

@@ -9,19 +9,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīnoʿam* / אֲבִינֹעַם). El nombre significa «mi padre es delicia».
 
 ## Siempre detrás de Bāřāq
 
-ʾĂvīnoʿam es nombrado cuatro veces, y cada vez del mismo modo: «*[[Baraq|Bāřāq]], hijo de ʾĂvīnoʿam*». Así se sabe que la familia es de Qèdèsh, en la tribu de [[Naftali|Naftālī]] (*Jueces* 4:6).
+ʾĂvīnoʿam es nombrado cuatro veces, y cada vez del mismo modo: «[[Baraq|Bāřāq]]*, hijo de ʾĂvīnoʿam*». Así se sabe que la familia es de [[Qedesh-de-Naftali|Qèdèsh]], en la tribu de [[Naftali|Naftālī]] (*Jueces* 4:6).
 
-El nombre pasa por todas las bocas. [[Devorah|Dəvōřāh]] hace llamar al hijo de ʾĂvīnoʿam. Unas personas informan a [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] de que el hijo de ʾĂvīnoʿam ha subido al monte Tāvōř (*Jueces* 4:12).
+El nombre pasa por todas las bocas. [[Devorah|Dəvōřāh]] hace llamar al hijo de ʾĂvīnoʿam. Unas personas informan a [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] de que el hijo de ʾĂvīnoʿam ha subido al monte [[Tavor|Tāvōř]] (*Jueces* 4:12).
 
 ## En el canto
 
-Después de la victoria, Dəvōřāh y Bāřāq cantan. En medio del canto, un grito despierta primero a la cantora, luego al guerrero: «*¡Levántate, Bāřāq, llévate a tus cautivos, hijo de ʾĂvīnoʿam!*» (*Jueces* 5:12).
+Después de la victoria, [[Devorah|Dəvōřāh]] y [[Baraq|Bāřāq]] cantan. En medio del canto, un grito despierta primero a la cantora, luego al guerrero: «*¡Levántate, [[Baraq|Bāřāq]], llévate a tus cautivos, hijo de ʾĂvīnoʿam!*» (*Jueces* 5:12).
 
 El relato nunca muestra al padre. ¿Vivía todavía ese día? El texto no dice nada. Su nombre sirve para señalar a un hombre y a su familia, como se hacía de costumbre.
 

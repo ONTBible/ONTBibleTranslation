@@ -1,0 +1,38 @@
+# Pəlatyāh、Nəḥèmyāhの時代の民の長
+
+## 発音
+
+*pe-lat-YA* — *YA*を強く発音します。
+
+- *pe*：この「エ」はごく短く、ほとんど飲み込むように言います。
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Pəlatyāh* / פְּלַטְיָה)は「Yāhは逃れさせた」という意味です。*pālat*、逃れる、から来ています。Yāhは**YHWH**の短い形です。
+
+## Dāwidの家の人かもしれない
+
+Pəlatyāhは、誓約に印を押す民の長たちの27番目です。[[Ḥanan-chef-nomme-apres-Pelatyah|Ḥānān]]の前にいます（*ネヘミヤ記* 10:23 (10:22)）。
+
+別の[[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]]は、[[Dawid|Dāwid]]の子孫です。最初の帰還を率いた[[Zerubbavel|Zəřubbāvèl]]の孫にあたります（*歴代誌上* 3:19-21）。[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]が生きたのは、その帰還からおよそ二世代あとです。ですから、時代は合うかもしれません。けれども、文書はこの長の父の名を挙げておらず、同じ人だと裏づけるものは何もありません。
+
+## 同じ名の人
+
+ほかに2人がこの名を持っています。
+
+- [[Pelatyah-fils-de-Yishʿi|Pəlatyāh、Yishʿīの息子]]
+- [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh、Ḥănanyāhの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פְּלַטְיָהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6410番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · פְּלַטְיָה
+
+この名を持つ人は何人もいます。6410番は、その全員に共通の番号です。

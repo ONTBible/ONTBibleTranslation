@@ -9,13 +9,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ha-Qōts* / הַקּוֹץ) means “the thorn”. The beginning, *ha-*, is the article: “the”.
 
 ## A family looking for its papers
 
-The lot gives ha-Qōts the seventh turn of service among the **kohănīm** (*1 Chronicles* 24:10). On the return from Bāvèl, some people present themselves as “*the sons of ha-Qōts*”. They too want to serve at the altar. But you have to prove whom you descend from. “*They searched for their record*”, the list of their ancestors, but they were not found in it (*Ezra* 2:61-62). So they are excluded from the service, for the time being. They are probably the descendants of the **kohén** of the seventh turn.
+The lot gives ha-Qōts the seventh turn of service among the **kohănīm** (*1 Chronicles* 24:10). On the return from [[Bavel|Bāvèl]], some people present themselves as “*the sons of ha-Qōts*”. They too want to serve at the altar. But you have to prove whom you descend from. “*They searched for their record*”, the list of their ancestors, but they were not found in it (*Ezra* 2:61-62). So they are excluded from the service, for the time being. They are probably the descendants of the **kohén** of the seventh turn.
 
 ## The same name
 

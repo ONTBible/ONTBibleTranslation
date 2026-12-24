@@ -7,7 +7,7 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 *Mahălalʾél* (*Mahălalʾél* / מַהֲלַלְאֵל) joins two words: *mahălāl*, praise, and **ʾÉl**. ==“The praise of **ʾÉl**”==. One can also understand, with the Septuagint: “the one who praises **ʾÉl**”.
 
@@ -25,7 +25,7 @@ The other line also knows names with **ʾÉl**: [[Meḥouyaʾel|Məḥūyāʾél
 
 He fathers [[Yèřèd]] at sixty-five, and dies at eight hundred and ninety-five (*Genesis* 5:15-17). The text adds nothing.
 
-His name went on living. Much later, in the time of Nəḥèmyāh, a man of Yəhūdāh has an ancestor who is also called Mahălalʾél (*Nehemiah* 11:4).
+His name went on living. Much later, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], a man of [[Yehudah|Yəhūdāh]] has an ancestor who is also called [[Mahalalʾel-pere-de-Shefatyah|Mahălalʾél]] (*Nehemiah* 11:4).
 
 ## See also
 

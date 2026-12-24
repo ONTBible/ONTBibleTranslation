@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Məshōvāv* / מְשׁוֹבָב). The name comes from the verb *shūv*, to come back. It means “brought back”.
 
 ## The first on the list of chiefs
 
-Thirteen chiefs of Shimʿōn are named one after another, and Məshōvāv comes at the head, before [[Yamlekh|Yamlékh]] (*1 Chronicles* 4:34). Their houses had “*overflowed in great number*” (*1 Chronicles* 4:38). There was not enough room around their cities in the south. So they left with their flocks toward Gədoř, east of the valley. Məshōvāv is part of that journey. Neither his father nor his village is given.
+Thirteen chiefs of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] are named one after another, and Məshōvāv comes at the head, before [[Yamlekh|Yamlékh]] (*1 Chronicles* 4:34). Their houses had “*overflowed in great number*” (*1 Chronicles* 4:38). There was not enough room around their cities in the south. So they left with their flocks toward [[Gedor-ville-de-Yehudah|Gədoř]], east of the valley. Məshōvāv is part of that journey. Neither his father nor his village is given.
 
 ## How we know this
 

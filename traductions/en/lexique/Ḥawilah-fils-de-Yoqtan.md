@@ -8,21 +8,21 @@
 - *w*: as in “week”, with rounded lips.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăwīlāh* / חֲוִילָה). We do not know what this name means. A land bears it too.
 
-## Beside ʾŌfiř
+## Beside ʾŌfīř
 
-In the list of the sons of [[Yoqtan|Yoqtān]], Ḥăwīlāh is the last but one. He follows [[ʾOfir|ʾŌfiř]] (*Genesis* 10:29).
+In the list of the sons of [[Yoqtan|Yoqtān]], Ḥăwīlāh is the last but one. He follows [[ʾOfir|ʾŌfīř]] (*Genesis* 10:29).
 
-These two neighboring names are also those of two lands of gold. The gold is in the land of Ḥăwīlāh (*Genesis* 2:11), and the ships of Shəlomoh go to fetch some from ʾŌfiř (*1 Kings* 9:28). The text does not say whether these lands have their names from the two brothers. It only places the family: it lives from Méshāʾ as far as toward Səfāř, “*the mountain of the east*” (*Genesis* 10:30).
+These two neighboring names are also those of two lands of gold. The gold is in the land of Ḥăwīlāh (*Genesis* 2:11), and the ships of [[Shelomoh|Shəlomoh]] go to fetch some from [[ʾOfir|ʾŌfīř]] (*1 Kings* 9:28). The text does not say whether these lands have their names from the two brothers. It only places the family: it lives from [[Meshaʾ|Méshāʾ]] as far as toward [[Sefar|Səfāř]], “*the mountain of the east*” (*Genesis* 10:30).
 
 ## See also
 
 House: [[Yoqtan|Yoqtān]], the father.
 
-Brothers: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfiř]] and [[Yovav|Yōvāv]].
+Brothers: [[ʾAlmodad|ʾAlmōdād]], [[Shelef|Shèlèf]], [[Ḥatsarmawet|Ḥătsařmāwèth]], [[Yeraḥ|Yèřaḥ]], [[Hadoram|Hădōřām]], [[ʾOuzal|ʾŪzāl]], [[Diqlah|Diqlāh]], [[ʿOval|ʿŌvāl]], [[ʾAvimaʾel|ʾĂvīmāʾél]], [[Shevaʾ-fils-de-Yoqtan|Shəvāʾ]], [[ʾOfir|ʾŌfīř]] and [[Yovav|Yōvāv]].
 
 ## The same name
 

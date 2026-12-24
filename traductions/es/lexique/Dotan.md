@@ -7,7 +7,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Dothān* / דֹּתָן) — ==el texto no lo explica==. El mismo versículo lo escribe una segunda vez de otra manera: *Dothāynāh* (דֹּתָיְנָה), ==hacia Dothāyin== — con la he que indica la dirección. Durante mucho tiempo se tomó ese final en *-ayin* por un dual, la forma que dice «dos». Otros nombres de ciudades tienen la misma doble forma, *-ān* y *-ayin*: es probablemente ==una vieja terminación de nombres de lugares==. La Septuaginta escribe *Dōthaeim*.
 
@@ -19,7 +19,7 @@ Una ciudad del septentrión, a una veintena de kilómetros más allá de [[Shekh
 
 ## Lo que el texto hace con él
 
-==El hermano al que ven venir.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] envía a Yōséf desde [[Ḥèvřōn]] a ver el **shālōm** de sus hermanos y del rebaño. No los encuentra en [[Shekhem|Shəkhèm]]. Un hombre lo encuentra errando por los campos: «*se han ido de aquí; les oí decir: vamos a Dothān*» (*Génesis* 37:17).
+==El hermano al que ven venir.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] envía a [[Yosef-fils-de-Yaʿaqov|Yōséf]] desde [[Ḥèvřōn]] a ver el **shālōm** de sus hermanos y del rebaño. No los encuentra en [[Shekhem|Shəkhèm]]. Un hombre lo encuentra errando por los campos: «*se han ido de aquí; les oí decir: vamos a Dothān*» (*Génesis* 37:17).
 
 Lo ven de lejos y, antes de que llegue, traman matarlo. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] consigue que solo lo arrojen a una cisterna, vacía, sin agua. Luego se sientan a comer el pan. Alzan los ojos, y ven ==una caravana que viene del [[Gilʿād]]==, con camellos cargados de resina y de aromas, que baja hacia [[Mitsřayim]]. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] propone venderlo. Veinte piezas de plata (*Génesis* 37:18-28).
 

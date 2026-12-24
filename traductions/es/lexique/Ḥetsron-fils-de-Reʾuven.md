@@ -9,21 +9,21 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Ḥètsřōn* / חֶצְרוֹן). El nombre viene de *ḥātséř*, un patio cerrado por una cerca. Dos lugares del país de Yəhūdāh, al mediodía, lo llevan también.
+(*Ḥètsřōn* / חֶצְרוֹן). El nombre viene de *ḥātséř*, un patio cerrado por una cerca. Dos lugares del país de [[Yehudah|Yəhūdāh]], al mediodía, lo llevan también.
 
 ## Dos Ḥètsřōn en el mismo viaje
 
-La familia de Yaʿăqov baja a Mitsřayim, y el *Génesis* da la lista de los viajeros. Ḥètsřōn es en ella el tercer hijo de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Génesis* 46:9).
+La familia de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] baja a [[Mitsrayim|Mitsřayim]], y el *Génesis* da la lista de los viajeros. Ḥètsřōn es en ella el tercer hijo de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Génesis* 46:9).
 
-Tres versículos más adelante, la lista nombra a un segundo [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], nieto de Yəhūdāh. Řəʾūvén y Yəhūdāh son hermanos: los dos muchachos son, pues, de la misma parentela.
+Tres versículos más adelante, la lista nombra a un segundo [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], nieto de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] y [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] son hermanos: los dos muchachos son, pues, de la misma parentela.
 
 ## Dos clanes del mismo nombre
 
-Cuando se cuenta al pueblo a orillas del Yařdén, de cada uno de los dos ha nacido un clan, y los dos clanes llevan el mismo nombre (*Números* 26:6 y 26:21). Solo la tribu permite saber de cuál se habla.
+Cuando se cuenta al pueblo a orillas del [[Yarden|Yařdén]], de cada uno de los dos ha nacido un clan, y los dos clanes llevan el mismo nombre (*Números* 26:6 y 26:21). Solo la tribu permite saber de cuál se habla.
 
-Del otro Ḥètsřōn desciende el **mèlèkh** Dāwid. De este, la Biblia no nombra ningún hijo. *1 Crónicas* 5:3 solo repite su lugar entre los cuatro hijos del primogénito.
+Del otro [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] desciende el **mèlèkh** [[Dawid|Dāwid]]. De este, la Biblia no nombra ningún hijo. *1 Crónicas* 5:3 solo repite su lugar entre los cuatro hijos del primogénito.
 
 ## Ver también
 

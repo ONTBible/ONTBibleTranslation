@@ -8,9 +8,9 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Yəhūdāh* / יְהוּדָה). When Léʾāh gives her son this name, she links it to the verb “to praise”: “*This time, I will praise **YHWH***” (*Genesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה). When [[Leʾah|Léʾāh]] gives her son this name, she links it to the verb “to praise”: “*This time, I will praise **YHWH***” (*Genesis* 29:35).
 
 ## A name for singing
 

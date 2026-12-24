@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*ʿAvdāʾ* / עַבְדָּא). The name means “servant of *Yāh*”. *Yāh* is a short form of **YHWH**.
 
 ## The father of the man over forced labor
 
-ʿAvdāʾ is known through his son ʾĂdonīřām, elsewhere called [[ʾAdoram|ʾĂdořām]]. The list of Shəlomoh's men says that this son is “*over the forced labor*” (*1 Kings* 4:6). He commands those who have to work for the king without having chosen it.
+ʿAvdāʾ is known through his son [[ʾAdoram|ʾĂdonīřām]], elsewhere called [[ʾAdoram|ʾĂdořām]]. The list of [[Shelomoh|Shəlomoh]]'s men says that this son is “*over the forced labor*” (*1 Kings* 4:6). He commands those who have to work for the king without having chosen it.
 
 The father has a servant's name, and the son is in charge of men forced to serve. The text does not make the connection itself. Later, the angry people stoned this son to death (*1 Kings* 12:18).
 

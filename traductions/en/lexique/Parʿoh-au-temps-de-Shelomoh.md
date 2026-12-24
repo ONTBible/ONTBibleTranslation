@@ -8,31 +8,31 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). It is not a birth name. It is the title that the kings of Mitsřayim bear, as people might say “the king”. The text does not give this one's own name.
+(*Pařʿoh* / פַּרְעֹה). It is not a birth name. It is the title that the kings of [[Mitsrayim|Mitsřayim]] bear, as people might say “the king”. The text does not give this one's own name.
 
 ## A daughter married in Yəřūshālayim
 
 [[Shelomoh|Shəlomoh]] has just taken power. He becomes the son-in-law of Pařʿoh and brings his daughter into the city of [[Dawid|Dāwid]] (*1 Kings* 3:1). He has not yet finished his own house, nor that of **YHWH**, nor the wall of the city.
 
-Later, he builds her a separate house (*1 Kings* 7:8). The book of *Chronicles* gives a reason for it. The ark of **YHWH** had entered the house of Dāwid, and Shəlomoh did not want his **ʾishshāh**, his wife, to live there (*2 Chronicles* 8:11).
+Later, he builds her a separate house (*1 Kings* 7:8). The book of *Chronicles* gives a reason for it. The ark of **YHWH** had entered the house of [[Dawid|Dāwid]], and [[Shelomoh|Shəlomoh]] did not want his **ʾishshāh**, his wife, to live there (*2 Chronicles* 8:11).
 
 ## A city as a gift
 
-Pařʿoh goes up with his army against Gèzèř, a city that Yisřāʾél had never emptied of its former inhabitants. ==He takes it, burns it, kills those who live there, then gives it to his daughter for her wedding== (*1 Kings* 9:16). Shəlomoh will only have to rebuild it.
+Pařʿoh goes up with his army against [[Gezer|Gèzèř]], a city that [[Yisraʾel|Yisřāʾél]] had never emptied of its former inhabitants. ==He takes it, burns it, kills those who live there, then gives it to his daughter for her wedding== (*1 Kings* 9:16). [[Shelomoh|Shəlomoh]] will only have to rebuild it.
 
 ## The refugee child
 
-The same book tells another story, which began in the time of Dāwid. The army of Yisřāʾél has killed the men of ʾĔdōm. A little boy of the royal family, [[Hadad-adversaire-de-Shelomoh|Hădad]], escapes with servants of his father and arrives in Mitsřayim.
+The same book tells another story, which began in the time of [[Dawid|Dāwid]]. The army of [[Yisraʾel|Yisřāʾél]] has killed the men of [[ʾEdom|ʾĔdōm]]. A little boy of the royal family, [[Hadad-adversaire-de-Shelomoh|Hădad]], escapes with servants of his father and arrives in [[Mitsrayim|Mitsřayim]].
 
 Pařʿoh gives him a house, bread and land (*1 Kings* 11:18). He grows fond of him and has him marry the sister of [[Taḥpenes|Taḥpənés]], his queen. The child who is born, [[Genuvat|Gənuvath]], grows up in the palace with the sons of Pařʿoh.
 
-One day, Hădad learns that Dāwid is dead, and [[Yoʾav|Yōʾāv]] too. He asks to leave. Pařʿoh is surprised: “*What do you lack here with me?*” Nothing, Hădad answers, “*but let me go*” (*1 Kings* 11:22). He will become an enemy of Shəlomoh.
+One day, [[Hadad-adversaire-de-Shelomoh|Hădad]] learns that [[Dawid|Dāwid]] is dead, and [[Yoʾav|Yōʾāv]] too. He asks to leave. Pařʿoh is surprised: “*What do you lack here with me?*” Nothing, [[Hadad-adversaire-de-Shelomoh|Hădad]] answers, “*but let me go*” (*1 Kings* 11:22). He will become an enemy of [[Shelomoh|Shəlomoh]].
 
 ## One king or several?
 
-The same title is used each time, and the text does not say whether it is always the same man. Many years separate the refugee child and the marriage of Shəlomoh. Two kings may have followed one another.
+The same title is used each time, and the text does not say whether it is always the same man. Many years separate the refugee child and the marriage of [[Shelomoh|Shəlomoh]]. Two kings may have followed one another.
 
 The *Song of Songs* also speaks of the chariots of Pařʿoh. A man compares the woman he loves to a mare that pulls them (*Song of Songs* 1:9). That is an image of beauty, and not a particular king.
 

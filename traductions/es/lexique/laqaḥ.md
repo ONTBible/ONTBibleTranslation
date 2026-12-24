@@ -5,45 +5,45 @@
 *la-QAḤ* — el acento va en *QAḤ*.
 
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
-- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
+- *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. No es la jota de «jamón»: no raspa.
 
-## Detrás del rebaño
+## De detrás del rebaño
 
-ʿĀmōs habla demasiado fuerte, y el **kohén** de [[Bet-ʾEl|Béth-ʾÉl]] le ordena volver a su casa. Él responde:
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] habla demasiado fuerte, y el **kohén** de [[Bet-ʾEl|Béth-ʾÉl]] le ordena que se vuelva a su tierra. Él responde:
 
-> «*No soy* **nāvīʾ**, *no soy hijo de* **nāvīʾ**. *Soy boyero y cuido sicómoros. Y* **YHWH** *me* **lāqaḥ** *de detrás del rebaño, y* **YHWH** *me dijo: ve, habla como* **nāvīʾ** *a mi pueblo Yisřāʾél.*» (Amós 7:14-15)
+> «*No soy* **nāvīʾ**, *no soy hijo de* **nāvīʾ**. *Soy vaquero y cuido sicómoros. Y* **YHWH** *me* **lāqaḥ** *de detrás del rebaño, y* **YHWH** *me dijo: ve, habla como* **nāvīʾ** *a mi pueblo [[Yisraʾel|Yisřāʾél]].*» (Amós 7:14-15)
 
-**Lāqaḥ** (לָקַח) es ==tomar==. Tender la mano, agarrar, llevarse.
+**Lāqaḥ** (לָקַח) es ==tomar==. Alargar la mano, agarrar, llevarse.
 
 ## Un verbo de todos los días
 
-La palabra no tiene nada de solemne. Se **lāqaḥ** agua, leña, una ciudad. Un hombre **lāqaḥ** a una **ʾishshāh**: se casa. El hebreo lo emplea cerca de mil veces.
+La palabra no tiene nada de solemne. Se **lāqaḥ** agua, y no es beberla: es ir por ella y traerla. Se **lāqaḥ** leña, o una ciudad. Un hombre **lāqaḥ** a una **ʾishshāh**: se casa con ella. Muchas Biblias en español todavía dicen *tomar por mujer*. El hebreo usa este verbo cerca de mil veces.
 
-Y es ese verbo, sin nada de exaltado, el que sirve cuando **YHWH** pone la mano sobre alguien.
+Y ese mismo verbo, sin adorno, es el que aparece cuando **YHWH** toma a alguien para sí.
 
 - El **ʾādām**, tomado y puesto en el jardín (Génesis 2:15).
 - [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]]: «*y ya no estuvo, porque* **ʾĔlohīm** *lo* **lāqaḥ**» (Génesis 5:24).
-- Dāwid, «*tomado del pastizal, de detrás del rebaño*», casi las palabras de ʿĀmōs (2 Samuel 7:8).
-- Los hijos de Léwī, tomados de en medio de sus hermanos para el servicio de la tienda (Números 18:6).
+- [[Dawid|Dāwid]], «*tomado del pastizal, de detrás del rebaño*», casi las palabras de [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] (2 Samuel 7:8).
+- Los hijos de [[Lewi|Léwī]], tomados de entre sus hermanos para el servicio de la tienda (Números 18:6).
 - Todo un pueblo: «*los* **lāqaḥ** *para mí como pueblo*» (Éxodo 6:7).
 
 ## Llamado, elegido, tomado
 
-El hebreo tiene también una palabra para llamar, *qāřāʾ*, y una palabra para elegir, *bāḥař*. Las emplea, y a veces al lado de la nuestra: «*eligió a Dāwid su siervo, y lo* **lāqaḥ** *de los corrales del rebaño*» (Salmo 78:70).
+De alguien así, en español diríamos que tuvo una vocación, que sintió una llamada. El hebreo también tiene un verbo para llamar, *qāřāʾ*, y otro para elegir, *bāḥař*. Los usa, a veces al lado del nuestro: «*eligió a [[Dawid|Dāwid]] su siervo, y lo* **lāqaḥ** *de los corrales del rebaño*» (Salmo 78:70).
 
-Las tres no dicen lo mismo. Se responde a una llamada. Se elige entre varios. **Lāqaḥ** muestra el gesto: una mano, y alguien que ya no está donde estaba.
+Los tres no dicen lo mismo. A una llamada se contesta. Se elige entre varios. **Lāqaḥ** muestra el gesto: una mano, y alguien que ya no está donde estaba.
 
 ## ¿Y si uno no quiere?
 
-Ser tomado no impide hablar. [[Mosheh|Moshèh]] discute largo rato, hasta decir: «*envía, pues, a quien quieras*» (Éxodo 4:13). Yiřməyāhū protesta que es demasiado joven (Jeremías 1:6). Yəshaʿyāhū, al contrario, levanta la mano: «*heme aquí, envíame*» (Isaías 6:8). Yōnāh toma un barco en el otro sentido (Jonás 1:3).
+Que te tomen no te quita la palabra. [[Mosheh|Moshèh]] discute largo rato, hasta decir: «*manda a quien quieras*» (Éxodo 4:13). [[Yirmeyahu|Yiřməyāhū]] protesta que es demasiado joven (Jeremías 1:6). [[Yeshaʿyahu|Yəshaʿyāhū]], en cambio, levanta la mano: «*aquí estoy, envíame*» (Isaías 6:8). [[Yonah|Yōnāh]] toma un barco para el otro lado (Jonás 1:3).
 
-Pero ninguno se nombró a sí mismo. En cada una de esas escenas, ==el **nāvīʾ** es agarrado antes de hacer nada==. Lo que es no viene ni de una escuela ni de una familia; ʿĀmōs lo dice de sí mismo con todas las letras.
+Pero ninguno se nombró a sí mismo. En cada una de esas escenas, ==al **nāvīʾ** lo agarran antes de que haga nada==. Lo que es no le viene de una escuela ni de una familia; [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] lo dice de sí mismo con todas las letras.
 
-Su palabra, en cambio, puede equivocarse. Una tarde, Nāthān anima a Dāwid a construir una casa para **YHWH**; esa misma noche es corregido, y tiene que volver a decir lo contrario (2 Samuel 7:3-5). Sigue siendo **nāvīʾ**.
+Hablar por su cuenta, y equivocarse, eso sí puede. Una tarde, [[Natan-le-naviʾ|Nāthān]] anima a [[Dawid|Dāwid]] a construir una casa para **YHWH**. Esa misma noche es corregido, y tiene que volver a decir lo contrario (2 Samuel 7:3-5). Sigue siendo **nāvīʾ**.
 
 ## Ver también
 
-**nāvīʾ**, el que es tomado para llevar una palabra. **shālīaḥ**, el enviado. *qāřāʾ*, llamar y nombrar. *nāthan*, dar, el gesto inverso.
+**nāvīʾ**, el que es tomado para llevar una palabra. **shālīaḥ**, el enviado. *qāřāʾ*, llamar y nombrar. *nāthan*, dar, el gesto contrario.
 
 ## Cómo lo sabemos
 

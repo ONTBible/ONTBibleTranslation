@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾŪzāl* / אוּזָל). El texto no explica este nombre. La tradición árabe, por su parte, dice que la ciudad de ==Saná==, en Yemen, se llamaba antiguamente *Azāl*. Se ha reconocido, pues, la una en la otra.
 
@@ -19,7 +19,7 @@ No todo el mundo está de acuerdo. El estudioso Eduard Glaser situaba ʾŪzāl m
 
 ## El hierro y los perfumes
 
-Quizá se encuentra de nuevo ʾŪzāl en el mercado de Tsoř. *Ezequiel* 27:19 hace la lista de las mercancías: hierro trabajado, casia y caña aromática. La palabra que dice de dónde vienen, *mə-ʾŪzzāl*, puede leerse «==de ʾŪzāl==».
+Quizá se encuentra de nuevo ʾŪzāl en el mercado de [[Tsor|Tsoř]]. *Ezequiel* 27:19 hace la lista de las mercancías: hierro trabajado, casia y caña aromática. La palabra que dice de dónde vienen, *mə-ʾŪzzāl*, puede leerse «==de ʾŪzāl==».
 
 El versículo es difícil. Algunos ven en él otro país, *Izalla*, cerca del alto Tigris, conocido por su vino.
 

@@ -7,21 +7,21 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *quh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Qənaz* / קְנַז). We do not know what this name means.
 
 ## The fifth son
 
-Qənaz is a grandson of [[ʾEdom|ʿÉsāw]]. He closes the list of the five sons of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genesis* 36:11). He becomes one of the chiefs of the land of ʾĔdōm, with his brothers [[Teman|Témān]], ʾŌmāř and Tsəfō (*Genesis* 36:15).
+Qənaz is a grandson of [[ʿEsaw|ʿÉsāw]]. He closes the list of the five sons of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]] (*Genesis* 36:11). He becomes one of the chiefs of the land of [[ʾEdom|ʾĔdōm]], with his brothers [[Teman|Témān]], [[ʾOmar|ʾŌmāř]] and [[Tsefo|Tsəfō]] (*Genesis* 36:15).
 
 ## Two lists of chiefs
 
-At the end of the chapter, there is a second list of chiefs, arranged “*according to their families, according to their places*” (*Genesis* 36:40). The name of Qənaz is there again, just before that of Témān (*Genesis* 36:42). *1 Chronicles* 1:53 copies it.
+At the end of the chapter, there is a second list of chiefs, arranged “*according to their families, according to their places*” (*Genesis* 36:40). The name of Qənaz is there again, just before that of [[Teman|Témān]] (*Genesis* 36:42). *1 Chronicles* 1:53 copies it.
 
 Is it the same man? Or people and a place that bore his name, long after him? The list does not say.
 
-The name also traveled outside ʾĔdōm. In the tribe of Yəhūdāh, ʿOthnīʾél, who will deliver Yisřāʾél, is called “*son of Qənaz*” (*Judges* 1:13). That is another Qənaz.
+The name also traveled outside [[ʾEdom|ʾĔdōm]]. In the tribe of [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], who will deliver [[Yisraʾel|Yisřāʾél]], is called “*son of Qənaz*” (*Judges* 1:13). That is another [[Qenaz-pere-de-ʿOtniʾel|Qənaz]].
 
 ## See also
 

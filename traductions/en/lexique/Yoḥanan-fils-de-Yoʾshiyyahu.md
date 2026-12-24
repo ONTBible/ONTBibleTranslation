@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן). The name means “**YHWH** has shown his favor”, he has leaned toward us.
 
 ## The eldest son who did not reign
 
-He is the first son of [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** of Yəhūdāh. The list says so clearly: “*the eldest, Yōḥānān*” (*1 Chronicles* 3:15).
+He is the first son of [[Yoʾshiyyahu|Yoʾshiyyāhū]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. The list says so clearly: “*the eldest, Yōḥānān*” (*1 Chronicles* 3:15).
 
 When the father dies in war, it is usually the eldest who takes his place. Yet another son is made **mèlèkh**, [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] (*2 Kings* 23:30). Then two more of his brothers will reign. Of Yōḥānān, not another word.
 
@@ -25,8 +25,9 @@ House: [[Yoʾshiyyahu|Yoʾshiyyāhū]], the father.
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]

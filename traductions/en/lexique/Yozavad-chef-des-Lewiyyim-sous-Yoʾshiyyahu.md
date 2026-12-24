@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
 ## The sixth giver
 
-Yōzāvād closes the list of the leaders who give animals to the Ləwiyyim for *pèsaḥ*, in the eighteenth year of Yoʾshiyyāhū (*2 Chronicles* 35:9). A [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] and a [[Konanyahu|Kōnanyāhū]] were already found together in a list of the Temple, about a hundred years earlier (*2 Chronicles* 31:13). So these are other men. The same names were being used again among the Ləwiyyim.
+Yōzāvād closes the list of the leaders who give animals to the [[Lewi|Ləwiyyim]] for *pèsaḥ*, in the eighteenth year of [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Chronicles* 35:9). A [[Yozavad-surveillant-sous-Ḥizqiyyahu|Yōzāvād]] and a [[Konanyahu|Kōnanyāhū]] were already found together in a list of the Temple, about a hundred years earlier (*2 Chronicles* 31:13). So these are other men. The same names were being used again among the [[Lewi|Ləwiyyim]].
 
 ## The same name
 

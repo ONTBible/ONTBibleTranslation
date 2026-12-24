@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
 
 ## Animals for the feast
 
-Yoʾshiyyāhū is preparing *pèsaḥ*, the feast that recalls the departure from Mitsřayim. Each family eats a lamb or a kid. The king gives thirty thousand of them (*2 Chronicles* 35:7). Yəḥīʾél is one of the three “*leaders of the house of **ʾĔlohīm***”, with [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] and [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]]. Together, they give the **kohănīm** two thousand six hundred lambs and kids and three hundred cattle (*2 Chronicles* 35:8).
+[[Yoʾshiyyahu|Yoʾshiyyāhū]] is preparing *pèsaḥ*, the feast that recalls the departure from [[Mitsrayim|Mitsřayim]]. Each family eats a lamb or a kid. The king gives thirty thousand of them (*2 Chronicles* 35:7). Yəḥīʾél is one of the three “*leaders of the house of **ʾĔlohīm***”, with [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] and [[Zekharyahu-chef-du-Temple-sous-Yoʾshiyyahu|Zəkhařyāhū]]. Together, they give the **kohănīm** two thousand six hundred lambs and kids and three hundred cattle (*2 Chronicles* 35:8).
 
 ## The same name
 

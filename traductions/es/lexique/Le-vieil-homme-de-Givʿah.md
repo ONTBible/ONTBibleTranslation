@@ -2,7 +2,7 @@
 
 ## Al atardecer, volviendo del campo
 
-Vuelve de su trabajo, al atardecer. Viene de la montaña de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] y vive en Givʿāh sin ser de la ciudad, cuya gente es de la tribu de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. El texto no da su nombre.
+Vuelve de su trabajo, al atardecer. Viene de la montaña de [[ʾEfrayim|ʾÈfřayim]] y vive en [[Givʿah-de-Binyamin|Givʿāh]] sin ser de la ciudad, cuya gente es de la tribu de [[Binyamin|Binyāmin]]. El texto no da su nombre.
 
 Alza los ojos y ve a [[Le-Lewi-de-Givʿah|un viajero]] sentado en la plaza, con [[La-femme-du-Lewi|una mujer]], un siervo y dos asnos. Nadie los ha hecho entrar. Pregunta: «*¿Adónde vas, y de dónde vienes?*» (*Jueces* 19:17). El viajero viene justamente de la misma montaña que él.
 

@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## El cuarto en levantarse
 
-El **mèlèkh** ʾĀḥāz había cerrado las puertas del Templo. Su hijo [[Ḥizqiyyahu|Ḥizqiyyāhū]] las vuelve a abrir desde el primer mes de su reinado. Reúne a los **kohănīm** y a los Ləwiyyim en la plaza de oriente y les dice: «*Hijos míos, no sean más negligentes*» (*2 Crónicas* 29:11). ʿĂzařyāhū es de la rama de Məřāřī. Es el cuarto de los catorce Ləwiyyim que se ponen de pie para responder (*2 Crónicas* 29:12).
+El **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] había cerrado las puertas del Templo. Su hijo [[Ḥizqiyyahu|Ḥizqiyyāhū]] las vuelve a abrir desde el primer mes de su reinado. Reúne a los **kohănīm** y a los [[Lewi|Ləwiyyim]] en la plaza de oriente y les dice: «*Hijos míos, no sean más negligentes*» (*2 Crónicas* 29:11). ʿĂzařyāhū es de la rama de [[Merari|Məřāřī]]. Es el cuarto de los catorce [[Lewi|Ləwiyyim]] que se ponen de pie para responder (*2 Crónicas* 29:12).
 
 ## Ver también
 

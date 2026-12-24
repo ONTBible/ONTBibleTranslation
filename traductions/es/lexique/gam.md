@@ -6,29 +6,29 @@
 
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## Una palabrita que ensancha
+## Una palabrita que suma
 
-*Gam* significa «también», «incluso». Aparece 769 veces, y se coloca justo delante de lo que añade. ==Es la que dice: a este también le toca.==
+*Gam* es «también», y a veces «hasta», «incluso». Aparece 769 veces, y se pone justo delante de lo que añade. ==Es la que dice: a este también le toca.==
 
 ## En el Jardín
 
-La **ʾishshāh** toma del fruto y come de él. Luego el texto continúa: «*dio también a su* **ʾīsh** *con ella, y él comió*» (*wa-tittén gam lə-ʾīshāh ʿimmāh wa-yoʾkhal* / וַתִּתֵּן גַּם לְאִישָׁהּ עִמָּהּ וַיֹּאכַל), Génesis 3:6.
+La **ʾishshāh** toma del fruto y come. El texto sigue: «*dio también a su* **ʾīsh** *con ella, y él comió*» (*wa-tittén gam lə-ʾīshāh ʿimmāh wa-yoʾkhal* / וַתִּתֵּן גַּם לְאִישָׁהּ עִמָּהּ וַיֹּאכַל), Génesis 3:6.
 
-*Gam* está puesto delante de «su **ʾīsh**». Sin él, se leería la continuación de una historia: ella come, luego da. Con él, el **ʾīsh** entra en lo que acaba de ocurrir. Y la palabra siguiente, *ʿimmāh*, «con ella», lo coloca a su lado.
+*Gam* está delante de «su **ʾīsh**». Sin esa palabra, la historia avanza un paso: ella come, luego da. Con ella, el **ʾīsh** queda metido en lo que acaba de pasar. Y la siguiente, *ʿimmāh*, «con ella», lo pone a su lado.
 
-## Hermanos
+## Entre hermanos
 
-Esta palabra vuelve a menudo entre hermanos, y entre ellos pesa mucho.
+*Gam* vuelve a menudo entre hermanos, y ahí pesa mucho.
 
-Hèvèl trae su ofrenda después de [[Qayin|Qāyin]]: «*Hèvèl trajo, él también*» (*hévīʾ gam hūʾ* / הֵבִיא גַם הוּא), Génesis 4:4.
+[[Hevel|Hèvèl]] trae lo suyo después de [[Qayin|Qāyin]]: «[[Hevel|Hèvèl]] *trajo, él también*» (*hévīʾ gam hūʾ* / הֵבִיא גַם הוּא), Génesis 4:4.
 
-ʿÉsāw vuelve de cazar y descubre que su hermano ha recibido la palabra que le estaba destinada a él. Lanza un gran grito: «*¡Dótame, a mí también, padre mío!*» (*bāřăkhénī gam ʾānī ʾāvī* / בָּרֲכֵנִי גַם אָנִי אָבִי), Génesis 27:34. ==Toda su angustia cabe en ese «a mí también».==
+[[ʿEsaw|ʿÉsāw]] vuelve de cazar y se entera de que su hermano ha recibido la palabra que era para él. Da un grito enorme: «*¡Dótame, a mí también, padre mío!*» (*bāřăkhénī gam ʾānī ʾāvī* / בָּרֲכֵנִי גַם אָנִי אָבִי), Génesis 27:34. Un hijo mayor, ya hombre, le pide a su padre la bendición como la pediría un niño. ==Toda su angustia cabe en ese «a mí también».==
 
 ## Cuando se repite
 
-Dos *gam* seguidos hacen «y… y…». Un sirviente cansado pregunta si hay sitio para pasar la noche, y Řivqāh ofrece más de lo que él ha pedido: «*y paja, y forraje en abundancia en nuestra casa, y sitio para la noche*» (*gam tèvèn gam mispōʾ… gam māqōm* / גַּם תֶּבֶן גַּם מִסְפּוֹא… גַּם מָקוֹם), Génesis 24:25.
+Dos *gam* seguidos hacen lo que hace en español «y… y…», cuando uno va contando con los dedos. Un sirviente cansado pregunta si hay sitio para pasar la noche, y [[Rivqah|Řivqāh]] le ofrece más de lo que pidió: «*y paja, y forraje en abundancia en nuestra casa, y sitio para la noche*» (*gam tèvèn gam mispōʾ… gam māqōm* / גַּם תֶּבֶן גַּם מִסְפּוֹא… גַּם מָקוֹם), Génesis 24:25.
 
-Casi siempre, *gam* ilumina la palabra que lo sigue. A veces recae sobre toda la frase, y es el contexto el que lo dice.
+Casi siempre *gam* alumbra la palabra que va detrás. A veces vale para toda la frase, y eso solo lo dice el contexto.
 
 ## Cómo lo sabemos
 

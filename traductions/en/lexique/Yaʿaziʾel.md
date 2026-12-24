@@ -7,19 +7,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yaʿăzīʾél* / יַעֲזִיאֵל): we do not know what this name means. It ends with **ʾÉl**, a name of God.
 
 ## Three verses, three spellings
 
-This Léwī is one of [[Dawid|Dāwid]]'s musicians. We can follow him from verse to verse thanks to his neighbors, for his name changes each time.
+This [[Lewi|Léwī]] is one of [[Dawid|Dāwid]]'s musicians. We can follow him from verse to verse thanks to his neighbors, for his name changes each time.
 
-When the musicians are chosen, he is called Yaʿăzīʾél (*1 Chronicles* 15:18). Two verses later, he is ʿĂzīʾél, between the same two men, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] and [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chronicles* 15:20). In the next chapter, we read Yəʿīʾél in this place (*1 Chronicles* 16:5). A copyist may have made a mistake. The real name was perhaps ʿUzzīʾél, which is common among the Ləwiyyim.
+When the musicians are chosen, he is called Yaʿăzīʾél (*1 Chronicles* 15:18). Two verses later, he is ʿĂzīʾél, between the same two men, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] and [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chronicles* 15:20). In the next chapter, we read Yəʿīʾél in this place (*1 Chronicles* 16:5). A copyist may have made a mistake. The real name was perhaps ʿUzzīʾél, which is common among the [[Lewi|Ləwiyyim]].
 
 ## His work
 
-He plays the harp while the ark of **YHWH** goes up to Yəřūshālayim. Afterward, Dāwid keeps him among the musicians who serve before the ark, in its tent. If he is indeed the Yəʿīʾél of verse 5, he holds the third place there, after [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and Zəkhařyāhū.
+He plays the harp while the ark of **YHWH** goes up to [[Yerushalayim|Yəřūshālayim]]. Afterward, [[Dawid|Dāwid]] keeps him among the musicians who serve before the ark, in its tent. If he is indeed the Yəʿīʾél of verse 5, he holds the third place there, after [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] and [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]].
 
 ## How we know this
 

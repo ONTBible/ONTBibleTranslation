@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Nəthanyāhū* / נְתַנְיָהוּ) significa «**YHWH** ha dado».
 
 ## Dos nombres para un mismo sentido
 
-Nəthanyāhū es el segundo de los nueve hombres de [[Lewi-fils-de-Yaʿaqov|Léwī]] a quienes el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] envía a enseñar (*2 Crónicas* 17:8). Uno de sus compañeros se llama [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Sus nombres significan lo mismo. Están hechos de los dos mismos trozos, el nombre de **YHWH** y el verbo «dar», pero en orden inverso. En hebreo, las dos formas de hacerlo son corrientes.
+Nəthanyāhū es el segundo de los nueve hombres de [[Lewi|Léwī]] a quienes el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] envía a enseñar (*2 Crónicas* 17:8). Uno de sus compañeros se llama [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]. Sus nombres significan lo mismo. Están hechos de los dos mismos trozos, el nombre de **YHWH** y el verbo «dar», pero en orden inverso. En hebreo, las dos formas de hacerlo son corrientes.
 
 ## El mismo nombre
 

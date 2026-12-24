@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Yəhōʿaddāh* / יְהוֹעַדָּה). El nombre empieza por *Yəhō*, una forma corta de **YHWH**. No se está seguro del sentido del final; quizá «**YHWH** ha adornado».
 
 ## Dos nombres para un solo hombre
 
-Yəhōʿaddāh es el hijo de [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]], en la familia del rey Shāʾūl (*1 Crónicas* 8:36). Cuando la lista se escribe por segunda vez, se llama Yaʿřāh (*1 Crónicas* 9:42).
+Yəhōʿaddāh es el hijo de [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]], en la familia del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 8:36). Cuando la lista se escribe por segunda vez, se llama Yaʿřāh (*1 Crónicas* 9:42).
 
 En hebreo, la *d* y la *ř* se escriben casi igual. Un copista pudo confundirlas, y perder también el comienzo del nombre. Sin embargo, se reconoce al mismo hombre: tiene el mismo padre y los mismos tres hijos.
 

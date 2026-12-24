@@ -9,21 +9,20 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) significa «**YHWH** ha mostrado su favor». *Yəhō* es una forma corta de **YHWH**.
 
 ## Uno entre los ocho
 
-Se cita a ocho hombres después de los que tocan la trompeta, en la casa de Dios. Yəhōḥānān es el quinto (*Nehemías* 12:42). El texto no dice qué hacen. Como siguen a siete **kohănīm**, quizá lo sean también. Un [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]] dirigía una familia de **kohănīm** en tiempos del gran **kohén** Yōyāqīm (*Nehemías* 12:13). Puede que sea él, con más años.
+Se cita a ocho hombres después de los que tocan la trompeta, en la casa de Dios. Yəhōḥānān es el quinto (*Nehemías* 12:42). El texto no dice qué hacen. Como siguen a siete **kohănīm**, quizá lo sean también. Un [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān]] dirigía una familia de **kohănīm** en tiempos del gran **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemías* 12:13). Puede que sea él, con más años.
 
 ## El mismo nombre
 
-Otras nueve personas lo llevan.
+Otras ocho personas lo llevan.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān de la familia de ʾĂmařyāh]]
 - [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān de la familia de Bévay]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, arquero de Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, jefe del ejército de Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, hijo de ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, hijo de Məshèlèmyāhū]]

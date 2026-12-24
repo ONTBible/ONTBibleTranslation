@@ -7,17 +7,17 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Samlāh* / שַׂמְלָה). No se sabe qué significa este nombre.
 
 ## El quinto mèlèkh
 
-Samlāh llega a ser **mèlèkh**, rey de ʾĔdōm, a la muerte de [[Hadad-fils-de-Bedad|Hădad]], el vencedor de Midyān (*Génesis* 36:36). Viene de Masřéqāh. Es todo lo que se sabe de su origen: ni padre, ni clan. La ciudad solo es nombrada en esta lista, aquí y en *1 Crónicas* 1:47.
+Samlāh llega a ser **mèlèkh**, rey de [[ʾEdom|ʾĔdōm]], a la muerte de [[Hadad-fils-de-Bedad|Hădad]], el vencedor de [[Midyan|Midyān]] (*Génesis* 36:36). Viene de [[Masreqah|Masřéqāh]]. Es todo lo que se sabe de su origen: ni padre, ni clan. La ciudad solo es nombrada en esta lista, aquí y en *1 Crónicas* 1:47.
 
 ## Reyes venidos de todas partes
 
-El primer rey estaba en Dinhāvāh, el segundo era de Botsřāh, el tercero del país de Témān, el cuarto estaba en ʿĂwīth. Con Samlāh, el trono vuelve a cambiar de ciudad. ʾĔdōm no parece haber tenido, en aquel tiempo, una capital donde vivieran todos los reyes.
+El primer rey estaba en [[Dinhavah|Dinhāvāh]], el segundo era de [[Botsrah|Botsřāh]], el tercero del país de [[Teman|Témān]], el cuarto estaba en [[ʿAwit|ʿĂwīth]]. Con Samlāh, el trono vuelve a cambiar de ciudad. [[ʾEdom|ʾĔdōm]] no parece haber tenido, en aquel tiempo, una capital donde vivieran todos los reyes.
 
 A su muerte, es [[Shaʾul-melekh-d-ʾEdom|Shāʾūl]] quien reina (*Génesis* 36:37; *1 Crónicas* 1:48).
 

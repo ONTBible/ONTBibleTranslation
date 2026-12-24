@@ -7,15 +7,15 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». Yāh es una forma corta de **YHWH**.
 
 ## ¿Un padre con dos nombres?
 
-Malkiyyāh es el quinto nombre cuando se sube por la familia del cantor ʾĀsāf: es el padre de [[Baʿaseyah|Baʿăséyāh]] (*1 Crónicas* 6:25 (6:40)).
+Malkiyyāh es el quinto nombre cuando se sube por la familia del cantor [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]: es el padre de [[Baʿaseyah|Baʿăséyāh]] (*1 Crónicas* 6:25 (6:40)).
 
-Su propio padre se llama ʾÈthnī en el versículo siguiente (*1 Crónicas* 6:26 (6:41)). Otra lista de la misma familia, un poco más arriba, da en ese lugar un nombre cercano, [[Yeʾotray|Yəʾothřay]] (*1 Crónicas* 6:6 (6:21)). Quizá es un solo hombre, cuyo nombre se escribió de dos maneras.
+Su propio padre se llama [[Yeʾotray|ʾÈthnī]] en el versículo siguiente (*1 Crónicas* 6:26 (6:41)). Otra lista de la misma familia, un poco más arriba, da en ese lugar un nombre cercano, [[Yeʾotray|Yəʾothřay]] (*1 Crónicas* 6:6 (6:21)). Quizá es un solo hombre, cuyo nombre se escribió de dos maneras.
 
 ## Ver también
 

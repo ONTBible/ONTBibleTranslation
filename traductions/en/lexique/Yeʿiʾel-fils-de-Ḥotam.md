@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל). We do not know what this name means. At the end, we recognize **ʾÉl**, “God”.
 
@@ -16,7 +16,7 @@
 
 Here the Hebrew manuscript keeps a small trace of work. In the line, the copyist wrote Yəʿūʾél, as he had received it. But the tradition asks us to read Yəʿīʾél (*1 Chronicles* 11:44). One letter separates them, a ו or a י.
 
-Yəʿīʾél came to Dāwid with his brother [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]]. Their father is from ʿĂřoʿéř. They are both in the list of the strong men.
+Yəʿīʾél came to [[Dawid|Dāwid]] with his brother [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]]. Their father is from [[ʿAroʿer|ʿĂřoʿéř]]. They are both in the list of the strong men.
 
 ## See also
 

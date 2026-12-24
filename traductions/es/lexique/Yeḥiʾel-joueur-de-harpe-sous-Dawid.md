@@ -8,19 +8,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) significa «que **ʾÉl** viva». **ʾÉl** es un nombre de Dios.
 
 ## Elegido para la alegría
 
-[[Dawid|Dāwid]] da una orden a los jefes de los Ləwiyyim: colocar músicos, «*para hacer subir la voz, con alegría*» (*1 Crónicas* 15:16). Primero se nombra a tres maestros. Yəḥīʾél viene después, entre sus hermanos del segundo rango (*1 Crónicas* 15:18).
+[[Dawid|Dāwid]] da una orden a los jefes de los [[Lewi|Ləwiyyim]]: colocar músicos, «*para hacer subir la voz, con alegría*» (*1 Crónicas* 15:16). Primero se nombra a tres maestros. Yəḥīʾél viene después, entre sus hermanos del segundo rango (*1 Crónicas* 15:18).
 
-Recibe un arpa (*1 Crónicas* 15:20). Llegado el día, se oyen gritos, el cuerno, las trompetas, los címbalos, las arpas y las liras. Todo Yisřāʾél hace subir el arca de **YHWH**.
+Recibe un arpa (*1 Crónicas* 15:20). Llegado el día, se oyen gritos, el cuerno, las trompetas, los címbalos, las arpas y las liras. Todo [[Yisraʾel|Yisřāʾél]] hace subir el arca de **YHWH**.
 
 ## Delante de la tienda
 
-Terminada la fiesta, la música tiene que continuar. Dāwid designa a unos diez hombres, con [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] a la cabeza. Yəḥīʾél es uno de ellos, justo después de [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Crónicas* 16:5). Aquel día, por primera vez, Dāwid les confía la tarea de dar gracias a **YHWH** (*1 Crónicas* 16:7).
+Terminada la fiesta, la música tiene que continuar. [[Dawid|Dāwid]] designa a unos diez hombres, con [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] a la cabeza. Yəḥīʾél es uno de ellos, justo después de [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Crónicas* 16:5). Aquel día, por primera vez, [[Dawid|Dāwid]] les confía la tarea de dar gracias a **YHWH** (*1 Crónicas* 16:7).
 
 ## El mismo nombre
 

@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bèn-Ḥūř* / בֶּן־חוּר). The name means “son of Ḥūř”. So it refers first of all to the son. The father himself was called Ḥūř. The meaning of this shorter name is not known.
 
 ## Known through a son
 
-[[Shelomoh|Shəlomoh]] divides Yisřāʾél among twelve stewards. Each one has to feed the house of the **mèlèkh** for one month of the year (*1 Kings* 4:7).
+[[Shelomoh|Shəlomoh]] divides [[Yisraʾel|Yisřāʾél]] among twelve stewards. Each one has to feed the house of the **mèlèkh** for one month of the year (*1 Kings* 4:7).
 
-The first on the list is in charge of the hill country of ʾÈfřayim. The verse calls him only [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], “*son of Ḥūř*”, without giving any other name (*1 Kings* 4:8). This is how the father's name was kept. We know nothing more about this man.
+The first on the list is in charge of the hill country of [[ʾEfrayim|ʾÈfřayim]]. The verse calls him only [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], “*son of Ḥūř*”, without giving any other name (*1 Kings* 4:8). This is how the father's name was kept. We know nothing more about this man.
 
 ## See also
 

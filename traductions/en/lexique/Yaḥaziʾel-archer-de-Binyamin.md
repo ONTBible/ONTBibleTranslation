@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) means “**ʾÉl** sees”.
 
 ## A shooter with both hands
 
-Yaḥăzīʾél is part of the troop from Binyāmin that arrived at Tsīqəlag (*1 Chronicles* 12:5 (12:4)). These men have the bow, the sling and arrows. They use “*the right hand and the left*” (*1 Chronicles* 12:2).
+Yaḥăzīʾél is part of the troop from [[Binyamin|Binyāmin]] that arrived at [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:5 (12:4)). These men have the bow, the sling and arrows. They use “*the right hand and the left*” (*1 Chronicles* 12:2).
 
-It is a specialty of their tribe. In the past, seven hundred men of Binyāmin could sling a stone at a hair without missing it (*Judges* 20:16). His name is listed between that of [[Yirmeyahu-archer-de-Binyamin|Yiřməyāh]] and that of [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
+It is a specialty of their tribe. In the past, seven hundred men of [[Binyamin|Binyāmin]] could sling a stone at a hair without missing it (*Judges* 20:16). His name is listed between that of [[Yirmeyahu-archer-de-Binyamin|Yiřməyāh]] and that of [[Yehoḥanan-archer-de-Binyamin|Yōḥānān]].
 
 ## The same name
 

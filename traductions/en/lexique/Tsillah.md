@@ -8,7 +8,7 @@
 - *h*: at the end of the word, it is silent.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 *Tsillāh* (*Tsillāh* / צִלָּה) lets you hear *tsél* (*tsél* / צֵל), ==shade==.
 

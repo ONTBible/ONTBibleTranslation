@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvagthāʾ* / אֲבַגְתָא). Es un nombre de Persia, y no se sabe qué significa. Se parece mucho al que lo precede en la lista, [[Bigtaʾ|Bigthāʾ]].
 
 ## El quinto de los siete
 
-En el séptimo día del banquete de Shūshan, el rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] está alegre por el vino. Da una orden a siete hombres que sirven ante él. ʾĂvagthāʾ es el quinto (*Ester* 1:10).
+En el séptimo día del banquete de [[Shushan|Shūshan]], el rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] está alegre por el vino. Da una orden a siete hombres que sirven ante él. ʾĂvagthāʾ es el quinto (*Ester* 1:10).
 
 La palabra hebrea para esos hombres es *sāřīsīm*: servidores del palacio, a menudo eunucos, que pueden entrar donde viven las mujeres del rey. Por eso los envían a buscar a la reina. Volverán sin ella.
 

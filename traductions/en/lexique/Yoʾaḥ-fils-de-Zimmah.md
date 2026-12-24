@@ -7,13 +7,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāḥ* / יוֹאָח) means “**YHWH** is brother”.
 
 ## The branch of Géřəshōn
 
-The Ləwiyyim are divided into three great branches: Qəhāth, Məřāřī and Géřəshōn. Each sends two men to clean the Temple. For Géřəshōn, the first is Yōʾāḥ, son of [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]] (*2 Chronicles* 29:12). The other is [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]], whose father is also called [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. Is ʿÉdèn the son of this one, or of a man with the same name? The verse leaves both possible.
+The [[Lewi|Ləwiyyim]] are divided into three great branches: [[Qehat|Qəhāth]], [[Merari|Məřāřī]] and [[Gereshon|Géřəshōn]]. Each sends two men to clean the Temple. For [[Gereshon|Géřəshōn]], the first is Yōʾāḥ, son of [[Zimmah-pere-de-Yoʾaḥ|Zimmāh]] (*2 Chronicles* 29:12). The other is [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]], whose father is also called [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]]. Is [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]] the son of this one, or of a man with the same name? The verse leaves both possible.
 
 ## See also
 

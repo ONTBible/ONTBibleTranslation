@@ -9,21 +9,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*ʾĂḥīnoʿam* / אֲחִינֹעַם) This name means “my brother is delight”. The wife of Shāʾūl also bore it.
+(*ʾĂḥīnoʿam* / אֲחִינֹעַם) This name means “my brother is delight”. The wife of [[Shaʾul-fils-de-Qish|Shāʾūl]] also bore it.
 
 ## A woman from Yizřəʿèʾl
 
-[[Dawid|Dāwid]] marries her when he is still living in the desert, pursued by Shāʾūl. A single verse tells of it, just after his marriage to ʾĂvīgayil (*1 Samuel* 25:43). We know neither her father nor her family, only her town. Several places are called Yizřəʿèʾl. One of them is in the mountains of Yəhūdāh, in the same list as Kařmèl, the town of ʾĂvīgayil (*Joshua* 15:55-56). It may be hers.
+[[Dawid|Dāwid]] marries her when he is still living in the desert, pursued by [[Shaʾul-fils-de-Qish|Shāʾūl]]. A single verse tells of it, just after his marriage to [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*1 Samuel* 25:43). We know neither her father nor her family, only her town. Several places are called Yizřəʿèʾl. One of them is in the mountains of [[Yehudah|Yəhūdāh]], in the same list as [[Karmel|Kařmèl]], the town of [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] (*Joshua* 15:55-56). It may be hers.
 
 ## Carried off, then taken back
 
-She follows Dāwid to Gath, among the Pəlishtīm, then to Tsīqəlag. One day, the men are away. Raiders from ʿĂmāléq burn the town and carry off all the women, ʾĂḥīnoʿam with them. Dāwid and his men weep until they have no strength left. Then they pursue the raiders. Dāwid rescues his two wives (*1 Samuel* 30:18).
+She follows [[Dawid|Dāwid]] to [[Gat|Gath]], among the [[Pelishtim|Pəlishtīm]], then to [[Tsiqlag|Tsīqəlag]]. One day, the men are away. Raiders from [[ʿAmaleq|ʿĂmāléq]] burn the town and carry off all the women, ʾĂḥīnoʿam with them. [[Dawid|Dāwid]] and his men weep until they have no strength left. Then they pursue the raiders. [[Dawid|Dāwid]] rescues his two wives (*1 Samuel* 30:18).
 
 ## The mother of the first son
 
-She then goes up to Ḥèvřōn, where Dāwid becomes **mèlèkh**, king, over Yəhūdāh. ==She is the one who gives him his firstborn==, [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] (*2 Samuel* 3:2). The Bible reports no word of hers.
+She then goes up to [[Ḥevron|Ḥèvřōn]], where [[Dawid|Dāwid]] becomes **mèlèkh**, king, over [[Yehudah|Yəhūdāh]]. ==She is the one who gives him his firstborn==, [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] (*2 Samuel* 3:2). The Bible reports no word of hers.
 
 ## See also
 

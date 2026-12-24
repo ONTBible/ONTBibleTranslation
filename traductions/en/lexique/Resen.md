@@ -8,7 +8,7 @@
 - *s*: as in “sun”, even between two vowels.
 - *n*: clearly sounded: say *eh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Řèsèn* / רֶסֶן) is a city of [[ʾAssur|ʾAshshūř]], “*between* [[Ninweh|Nīnəwéh]] *and* [[Kelaḥ|Kèlaḥ]]” (*Genesis* 10:12). The text says exactly where it is. ==And yet, it has not been found.==
 
@@ -22,7 +22,7 @@ The verse ends on these words: *hīʾ hā-ʿīř ha-gədolāh*, “*that is the 
 - [[Kelaḥ|Kèlaḥ]], the last name before these words, which was for a long time more important than [[Ninweh|Nīnəwéh]];
 - all four together, as a single immense city.
 
-==The ONT leaves all three open.== In the book of Yōnāh, the expression “the great city” will come back, and this time without hesitation: it is [[Ninweh|Nīnəwéh]] (*Jonah* 1:2).
+==The ONT leaves all three open.== In the book of [[Yonah|Yōnāh]], the expression “the great city” will come back, and this time without hesitation: it is [[Ninweh|Nīnəwéh]] (*Jonah* 1:2).
 
 ## See also
 

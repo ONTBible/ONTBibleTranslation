@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlzāvād* / אֶלְזָבָד) means “God has given”, God has given a present.
 
@@ -16,7 +16,7 @@
 
 With [[Yoḥanan-huitieme-des-chefs-de-Gad|Yōḥānān]], the eighth, ʾÈlzāvād takes up a verse of two names and two numbers (*1 Chronicles* 12:13 (12:12)). This is how the text presents the whole troop: it sounds like an officer calling the roll. A name, a number, next.
 
-He is of Gād. Yaʿăqov had said of this tribe: “*Gād, a band attacks him, and he attacks it at the heel*” (*Genesis* 49:19). Its men are used to fighting.
+He is of [[Gad-fils-de-Yaʿaqov|Gād]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had said of this tribe: “[[Gad-fils-de-Yaʿaqov|Gād]]*, a band attacks him, and he attacks it at the heel*” (*Genesis* 49:19). Its men are used to fighting.
 
 ## The same name
 

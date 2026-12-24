@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Baʿăséyāh* / בַּעֲשֵׂיָה). The name ends with Yāh, a short form of **YHWH**. The beginning may come from the verb *ʿāsāh*, “to make”. The meaning remains uncertain.
 
 ## A name written only once
 
-No other man in the Bible is called Baʿăséyāh. We find him in the family of the singer ʾĀsāf, between [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]], his father, and [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]], his son (*1 Chronicles* 6:25 (6:40)). ʾĀsāf comes four generations after him. The book does not say what trade Baʿăséyāh practiced, or where he lived.
+No other man in the Bible is called Baʿăséyāh. We find him in the family of the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], between [[Malkiyyah-ancêtre-d-ʾAsaf|Malkiyyāh]], his father, and [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél]], his son (*1 Chronicles* 6:25 (6:40)). [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] comes four generations after him. The book does not say what trade Baʿăséyāh practiced, or where he lived.
 
 ## See also
 

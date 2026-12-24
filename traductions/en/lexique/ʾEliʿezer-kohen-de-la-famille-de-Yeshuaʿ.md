@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) means “**ʾÉl** is help”. **ʾÉl** is a name of God.
 
 ## A hand given
 
-After three months of inquiry, the list of the men married to foreign women is ready. The **kohănīm** come at the head. ʾĔlīʿèzèř is the second, after [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh]] (*Ezra* 10:18). He is of the family of [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]], the high **kohén** of the first return.
+After three months of inquiry, the list of the men married to foreign women is ready. The **kohănīm** come at the head. ʾĔlīʿèzèř is the second, after [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh]] (*Ezra* 10:18). He is of the family of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], the high **kohén** of the first return.
 
 He and his people “*gave their hand*”: they pledge to send their wives away. They offer a ram for their fault (*Ezra* 10:19). What became of these women, the book does not tell.
 

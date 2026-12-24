@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of **YHWH**”.
 
 ## Without a trumpet
 
-In the house of God, seven **kohănīm** have a trumpet. Eight other men are named next, and Maʿăséyāh is the first (*Nehemiah* 12:42). The text puts nothing in their hands. Were they **kohănīm**, singers, Ləwiyyim? We do not really know. There is [[Maʿaseyah-joueur-de-trompette-à-la-fête|another Maʿăséyāh]] among the seven, in the verse before (*Nehemiah* 12:41). The name was very widespread in these families.
+In the house of God, seven **kohănīm** have a trumpet. Eight other men are named next, and Maʿăséyāh is the first (*Nehemiah* 12:42). The text puts nothing in their hands. Were they **kohănīm**, singers, [[Lewi|Ləwiyyim]]? We do not really know. There is [[Maʿaseyah-joueur-de-trompette-à-la-fête|another Maʿăséyāh]] among the seven, in the verse before (*Nehemiah* 12:41). The name was very widespread in these families.
 
 ## The same name
 

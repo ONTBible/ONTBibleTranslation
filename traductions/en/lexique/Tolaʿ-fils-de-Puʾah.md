@@ -6,15 +6,15 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Tōlāʿ* / תּוֹלָע). The name means “worm”. The same word was used for a small insect from which a red dye was made.
 
 ## Twenty-three years in two verses
 
-After the bloody reign of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ “*rose up to save Yisřāʾél*” (*Judges* 10:1). The text does not say from which enemy. He is from the tribe of Yissākhāř, but he lives in Shāmīř, in the hill country of ʾÈfřayim.
+After the bloody reign of [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], Tōlāʿ “*rose up to save [[Yisraʾel|Yisřāʾél]]*” (*Judges* 10:1). The text does not say from which enemy. He is from the tribe of [[Yissakhar|Yissākhāř]], but he lives in [[Shamir-ville-d-ʾEfrayim|Shāmīř]], in the hill country of [[ʾEfrayim|ʾÈfřayim]].
 
-==He judges Yisřāʾél for twenty-three years==: he settles disputes and leads the people. He dies and is buried at Shāmīř (*Judges* 10:2). No battle and no words of his are told.
+==He judges [[Yisraʾel|Yisřāʾél]] for twenty-three years==: he settles disputes and leads the people. He dies and is buried at [[Shamir-ville-d-ʾEfrayim|Shāmīř]] (*Judges* 10:2). No battle and no words of his are told.
 
 ## See also
 

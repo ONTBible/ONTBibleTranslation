@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bəřīʿāh* / בְּרִיעָה). El texto explica el nombre con un juego de sonidos: *Bəřīʿāh* se parece a *bəřāʿāh*, «en la desgracia».
 
 ## El hijo de después del duelo
 
-[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] acaba de perder a unos hijos, matados por los hombres de Gath. Los llora mucho tiempo. Sus hermanos vienen a consolarlo.
+[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] acaba de perder a unos hijos, matados por los hombres de [[Gat|Gath]]. Los llora mucho tiempo. Sus hermanos vienen a consolarlo.
 
 Luego va hacia su **ʾishshāh**. Ella espera un hijo y da a luz un varón. Su padre lo llama Bəřīʿāh, «*porque la desgracia estaba en su casa*» (*1 Crónicas* 7:23). ==El niño que nace lleva en su nombre la pena de su padre.==
 

@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Yishbaḥ* / יִשְׁבַּח). El nombre significa «él alabará», dirá cosas buenas en voz alta.
 
 ## El padre de ʾÈshtəmoaʿ
 
-Yishbaḥ es «*padre de ʾÈshtəmoaʿ*» (*1 Crónicas* 4:17). ʾÈshtəmoaʿ es una ciudad de las montañas de Yəhūdāh. Él es, pues, su fundador, o el antepasado de su gente. Más tarde fue dada a los **kohănīm**, los que sirven en el altar (*Josué* 21:14). Dāwid le envió una parte de su botín (*1 Samuel* 30:28).
+Yishbaḥ es «*padre de [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]]*» (*1 Crónicas* 4:17). [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]] es una ciudad de las montañas de [[Yehudah|Yəhūdāh]]. Él es, pues, su fundador, o el antepasado de su gente. Más tarde fue dada a los **kohănīm**, los que sirven en el altar (*Josué* 21:14). [[Dawid|Dāwid]] le envió una parte de su botín (*1 Samuel* 30:28).
 
-El versículo dice «*ella concibió*» sin nombrar a la madre. Es probablemente [[Bityah|Bithyāh]], la hija de Pařʿoh, a la que cita el versículo siguiente.
+El versículo dice «*ella concibió*» sin nombrar a la madre. Es probablemente [[Bityah|Bithyāh]], la hija de [[Parʿoh-pere-de-Bityah|Pařʿoh]], a la que cita el versículo siguiente.
 
 ## Ver también
 
@@ -25,7 +25,7 @@ Sus hermanos y hermanas: [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]], [[Sh
 
 Su **ʾishshāh**: [[Hodiyyah-sœur-de-Naḥam|Hōdiyyāh]].
 
-Su hijo: Gařmī.
+Su hijo: [[Garmi|Gařmī]].
 
 ## Cómo lo sabemos
 

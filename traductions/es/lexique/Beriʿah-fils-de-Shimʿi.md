@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Bəřīʿāh* / בְּרִיעָה): no se sabe qué significa este nombre. Otro Bəřīʿāh recibe el suyo porque la desgracia, *řāʿāh*, entró en la casa de su padre (*1 Crónicas* 7:23).
+(*Bəřīʿāh* / בְּרִיעָה): no se sabe qué significa este nombre. Otro [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] recibe el suyo porque la desgracia, *řāʿāh*, entró en la casa de su padre (*1 Crónicas* 7:23).
 
 ## Demasiado pocos hijos
 
-Bəřīʿāh es el cuarto y último hijo de [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*1 Crónicas* 23:10). Entre los Ləwiyyim, cada familia forma una casa y toma su parte del servicio. Pero Bəřīʿāh y su hermano [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] «*no tuvieron muchos hijos*». Los cuentan, pues, juntos, como una sola casa (*1 Crónicas* 23:11). Sus dos hermanos mayores no tienen ese problema.
+Bəřīʿāh es el cuarto y último hijo de [[Shimʿi-fils-de-Gereshon|Shimʿī]] (*1 Crónicas* 23:10). Entre los [[Lewi|Ləwiyyim]], cada familia forma una casa y toma su parte del servicio. Pero Bəřīʿāh y su hermano [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] «*no tuvieron muchos hijos*». Los cuentan, pues, juntos, como una sola casa (*1 Crónicas* 23:11). Sus dos hermanos mayores no tienen ese problema.
 
 ## Ver también
 

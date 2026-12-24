@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yishmāʿéʾl* / יִשְׁמָעֵאל) means “**ʾÉl** hears”. **ʾÉl** is a name of God.
 
 ## The name of ʾAvřāhām's first son
 
-A pregnant servant, Hāgāř, had fled into the desert. It was there that this name was given to [[Yishmaʿeʾl|her child]], because **YHWH** had heard her pain (*Genesis* 16:11).
+A pregnant servant, [[Hagar|Hāgāř]], had fled into the desert. It was there that this name was given to [[Yishmaʿeʾl|her child]], because **YHWH** had heard her pain (*Genesis* 16:11).
 
-Much later, a family of Binyāmin takes it up. This Yishmāʿéʾl is the third son of [[ʾAtsel|ʾĀtsél]], a descendant of King Shāʾūl (*1 Chronicles* 8:38 and 9:44).
+Much later, a family of [[Binyamin|Binyāmin]] takes it up. This Yishmāʿéʾl is the third son of [[ʾAtsel|ʾĀtsél]], a descendant of King [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:38 and 9:44).
 
 ## See also
 

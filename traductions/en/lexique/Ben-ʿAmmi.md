@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Bèn-ʿAmmī* / בֶּן־עַמִּי) — *bèn*, “son”; *ʿammī*, “my *ʿam*”. And this little word has two meanings.
 
@@ -22,13 +22,13 @@ The elder calls hers [[Mōʾāv]]. You can hear in it *mé-ʾāv*, ==“from the
 
 The younger says *Bèn-ʿAmmī*, “son of my relative”. It is the same thing, ==said from further off==: the word “father” is no longer in it.
 
-Rashi, in the eleventh century, already noted this difference. The elder speaks without modesty, he writes; the younger speaks “*in proper language*”. He sees a trace of it much later. For Mōʾāv, the order is: do not provoke them “*to war*” (*Deuteronomy* 2:9). For ʿAmmōn, it is wider: do not provoke them, with nothing added (2:19). The story itself gives the two names and moves on.
+Rashi, in the eleventh century, already noted this difference. The elder speaks without modesty, he writes; the younger speaks “*in proper language*”. He sees a trace of it much later. For [[Moʾav|Mōʾāv]], the order is: do not provoke them “*to war*” (*Deuteronomy* 2:9). For [[ʿAmmon|ʿAmmōn]], it is wider: do not provoke them, with nothing added (2:19). The story itself gives the two names and moves on.
 
 ## A people, and a land
 
-“*He is the father of the sons of ʿAmmōn, to this day*” (*Genesis* 19:38). The name of the child becomes that of a people, who will live on the other side of the [[Yařdén]]. They will be a neighbor, and often an enemy.
+“*He is the father of the sons of [[ʿAmmon|ʿAmmōn]], to this day*” (*Genesis* 19:38). The name of the child becomes that of a people, who will live on the other side of the [[Yařdén]]. They will be a neighbor, and often an enemy.
 
-Yet when Yisřāʾél passes near them, **YHWH** stops them. Do not attack them, he says, I will give you nothing of their land: “*it is to the sons of* [[Lōt]] *that I have given it in possession*” (*Deuteronomy* 2:19).
+Yet when [[Yisraʾel|Yisřāʾél]] passes near them, **YHWH** stops them. Do not attack them, he says, I will give you nothing of their land: “*it is to the sons of* [[Lōt]] *that I have given it in possession*” (*Deuteronomy* 2:19).
 
 ==What began in a cave has received a land, and no one has the right to take it from them.==
 

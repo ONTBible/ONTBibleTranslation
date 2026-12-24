@@ -9,7 +9,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řivqāh* / רִבְקָה) — ==the text does not explain it==. It is compared with *mařbéq* (מַרְבֵּק), ==the stall where the calf is kept tied== (*1 Samuel* 28:24): the name would then say *the bond*, *what ties*. This is a proposal, and nothing confirms it.
 
@@ -29,11 +29,11 @@ The answer is a word about two **gōyim**, which ends with three words: *wə-řa
 
 ### The one who loves
 
-The text sets the two parents side by side, and the grammar separates them: “[[Yitsḥāq]] *loved ʿÉsāw, for the game was in his mouth; and Řivqāh loves Yaʿăqov*” (25:28). He, ==in the past, and with a reason==; she, ==in the participle, and without a reason==.
+The text sets the two parents side by side, and the grammar separates them: “[[Yitsḥāq]] *loved [[ʿEsaw|ʿÉsāw]], for the game was in his mouth; and Řivqāh loves [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*” (25:28). He, ==in the past, and with a reason==; she, ==in the participle, and without a reason==.
 
 When the hour of the endowment comes, she is the one who hears, who prepares the dish, who puts his brother's clothes on [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. He is afraid of being found out; she answers: “*upon me what would take away your weight, my son*” — *ʿālay qiləlāthəkhā bənī* (*Genesis* 27:13). This is the *qəlālāh*, the reverse of the endowment. Then she sends him to her brother [[Lāvān]]: “*why should I be deprived of you both in a single day?*” (27:45).
 
-==After this departure, she disappears from the story.== Her death is not told. The text tells only of the death of her nurse, Dəvōřāh, under an oak near [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 35:8), and, through the mouth of the dying [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], that she rests at Makhpélāh with [[Yitsḥāq]] (49:31).
+==After this departure, she disappears from the story.== Her death is not told. The text tells only of the death of her nurse, [[Devorah-nourrice-de-Rivqah|Dəvōřāh]], under an oak near [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 35:8), and, through the mouth of the dying [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], that she rests at [[Makhpelah|Makhpélāh]] with [[Yitsḥāq]] (49:31).
 
 ## See also
 

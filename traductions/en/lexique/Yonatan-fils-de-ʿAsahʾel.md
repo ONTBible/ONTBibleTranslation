@@ -7,13 +7,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
 ## A single sentence about him
 
-All the men of Yəhūdāh and Binyāmin are gathered in front of the house of God. In a loud voice, they promise to separate from their foreign wives. The story then names Yōnāthān, son of [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]], and [[Yaḥzeyah|Yaḥzəyāh]] (*Ezra* 10:15).
+All the men of [[Yehudah|Yəhūdāh]] and [[Binyamin|Binyāmin]] are gathered in front of the house of God. In a loud voice, they promise to separate from their foreign wives. The story then names Yōnāthān, son of [[ʿAsahʾel-pere-de-Yonatan|ʿĂsāhʾél]], and [[Yaḥzeyah|Yaḥzəyāh]] (*Ezra* 10:15).
 
 Do they oppose the sending away of the women, or do they lead the inquiry? The Hebrew words allow both. If they said no, they are almost the only ones. Their reasons are not reported.
 

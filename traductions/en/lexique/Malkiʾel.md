@@ -6,19 +6,19 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Malkīʾél* / מַלְכִּיאֵל). The name means “My **mèlèkh** is **ʾÉl**”: my king is God.
 
 ## Among the youngest on the journey
 
-Malkīʾél is the second son of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], and the grandson of ʾĀshéř. Yaʿăqov, who leads the whole family to Mitsřayim, is his great-grandfather (*Genesis* 46:17).
+Malkīʾél is the second son of [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], and the grandson of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], who leads the whole family to [[Mitsrayim|Mitsřayim]], is his great-grandfather (*Genesis* 46:17).
 
-No one is **mèlèkh** in Yisřāʾél yet at this time. Still, the child bears this word in his name, and applies it to God.
+No one is **mèlèkh** in [[Yisraʾel|Yisřāʾél]] yet at this time. Still, the child bears this word in his name, and applies it to God.
 
 ## Father of Biřzāyith
 
-On the bank of the Yařdén, his family is a clan of the tribe of ʾĀshéř, beside that of his brother [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] (*Numbers* 26:45).
+On the bank of the [[Yarden|Yařdén]], his family is a clan of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], beside that of his brother [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] (*Numbers* 26:45).
 
 *1 Chronicles* 7:31 adds that he is “*the father of [[Birzayit|Biřzāyith]]*”. Is this a son, or a village founded by his descendants? The lists use the word “father” in both cases. *Zayith* means “olive tree”, and the name would suit a place well. The text does not decide.
 

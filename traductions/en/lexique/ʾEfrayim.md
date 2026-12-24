@@ -8,11 +8,11 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈfřayim* / אֶפְרַיִם) — from *pāřāh* (*pāřāh* / פָּרָה), ==to bear fruit==. People often read the ending *-ayim* as a dual, *double fruitfulness*. But it is also an ending of place names, where it does not say “two”. The text, for its part, speaks only of the fruit.
 
-It is first the name of Yōséf's second son, born in [[Mitsřayim]] and named from the fruit that came ==in the land of the bending==; that scene, and the scene of the crossed hands, are read under the name of the man, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Here, we follow what the name became: ==a tribe, a mountain, then the name of the whole north==.
+It is first the name of [[Yosef-fils-de-Yaʿaqov|Yōséf]]'s second son, born in [[Mitsřayim]] and named from the fruit that came ==in the land of the bending==; that scene, and the scene of the crossed hands, are read under the name of the man, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Here, we follow what the name became: ==a tribe, a mountain, then the name of the whole north==.
 
 ## The tribe in the heart of the hills
 
@@ -30,7 +30,7 @@ Then [[Yarovʿam|Yāřovʿām]], a man of ʾÈfřayim (*1 Kings* 11:26), cuts th
 
 The **nəvīʾīm** speak of ʾÈfřayim as of a child.
 
-[[Hōshéaʿ]] hears **YHWH** say: “*how could I hand you over, ʾÈfřayim? ... my **lév** turns over within me*” (*Hosea* 11:8). And the rest of the verse says that his *niḥūmīm* (נִחוּמִים), from the root of **nāḥam**, ==have grown warm together== — *nikhməřū* (נִכְמְרוּ), the very verb used for Yōséf's insides before his brother (*Genesis* 43:30).
+[[Hōshéaʿ]] hears **YHWH** say: “*how could I hand you over, ʾÈfřayim? ... my **lév** turns over within me*” (*Hosea* 11:8). And the rest of the verse says that his *niḥūmīm* (נִחוּמִים), from the root of **nāḥam**, ==have grown warm together== — *nikhməřū* (נִכְמְרוּ), the very verb used for [[Yosef-fils-de-Yaʿaqov|Yōséf]]'s insides before his brother (*Genesis* 43:30).
 
 And [[Yirmeyahu|Yiřməyāhū]]: “*Is ʾÈfřayim a precious son to me, a child of delight? Each time I speak against him, I remember him still; that is why my insides tremble for him*” (*Jeremiah* 31:20). A few verses earlier, the younger has received the rank he was not given at birth: “*ʾÈfřayim is my firstborn*” (*Jeremiah* 31:9).
 
@@ -38,7 +38,7 @@ And [[Yirmeyahu|Yiřməyāhū]]: “*Is ʾÈfřayim a precious son to me, a chil
 
 The man whose name it bears: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
-Its sister tribe: [[Menashsheh|Mənashshèh]]. Its neighbor to the south: [[Binyāmīn]]. The kingdom it stands against: [[Yehudah|Yəhūdāh]].
+Its sister tribe: [[Menashsheh|Mənashshèh]]. Its neighbor to the south: [[Binyāmin]]. The kingdom it stands against: [[Yehudah|Yəhūdāh]].
 
 Those who speak of it as of a son: [[Hōshéaʿ]], [[Yirmeyahu|Yiřməyāhū]].
 

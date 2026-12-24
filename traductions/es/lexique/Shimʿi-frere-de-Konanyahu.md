@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי) se relaciona con *shāmaʿ*, oír. El sentido exacto no es seguro.
 
 ## El segundo de su hermano
 
-Dos hermanos están a cargo de los almacenes del Templo. [[Konanyahu|Kōnanyāhū]] manda. Shimʿī es «*segundo*» (*2 Crónicas* 31:12). Se les confía lo que el pueblo ha traído: los dones, la décima parte de las cosechas, las cosas puestas aparte para **YHWH**. Diez supervisores están «*bajo la mano de Kōnanyāhū y de Shimʿī, su hermano*» (*2 Crónicas* 31:13). El versículo nombra, pues, siempre a los dos juntos.
+Dos hermanos están a cargo de los almacenes del Templo. [[Konanyahu|Kōnanyāhū]] manda. Shimʿī es «*segundo*» (*2 Crónicas* 31:12). Se les confía lo que el pueblo ha traído: los dones, la décima parte de las cosechas, las cosas puestas aparte para **YHWH**. Diez supervisores están «*bajo la mano de [[Konanyahu|Kōnanyāhū]] y de Shimʿī, su hermano*» (*2 Crónicas* 31:13). El versículo nombra, pues, siempre a los dos juntos.
 
 ## Ver también
 

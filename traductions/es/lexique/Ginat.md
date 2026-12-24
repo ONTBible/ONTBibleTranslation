@@ -7,13 +7,13 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Gīnath* / גִּינַת). No se sabe qué significa este nombre.
 
 ## El padre de un rival
 
-A Gīnath solo se lo conoce por su hijo, [[Tivni|Tivnī]]. El país acaba de perder dos **məlākhīm** en una semana. La mitad del pueblo sigue entonces a «*Tivnī, hijo de Gīnath*», y la otra mitad sigue al general [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] (*1 Reyes* 16:21).
+A Gīnath solo se lo conoce por su hijo, [[Tivni|Tivnī]]. El país acaba de perder dos **məlākhīm** en una semana. La mitad del pueblo sigue entonces a «[[Tivni|Tivnī]]*, hijo de Gīnath*», y la otra mitad sigue al general [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] (*1 Reyes* 16:21).
 
 El texto repite el nombre del padre en el versículo siguiente, cuando el partido de su hijo es vencido (*1 Reyes* 16:22). No dice ni su ciudad ni su tribu.
 

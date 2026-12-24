@@ -9,15 +9,15 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallum* / שַׁלֻּם) resembles a Hebrew word that means “what is given back to someone, what is owed to him”. We are not certain of it.
 
 ## The family from ʿĂnāthōth
 
-“*Look, Ḥănamʾél, son of Shallum your uncle, is coming to you*” (*Jeremiah* 32:7). This is how **YHWH** announces a visit to [[Yirmeyahu|Yiřməyāhū]]. So Shallum is the brother of his father Ḥilqiyyāhū.
+“*Look, [[Ḥanamʾel|Ḥănamʾél]], son of Shallum your uncle, is coming to you*” (*Jeremiah* 32:7). This is how **YHWH** announces a visit to [[Yirmeyahu|Yiřməyāhū]]. So Shallum is the brother of his father [[Ḥilqiyyahu-pere-de-Yirmeyahu|Ḥilqiyyāhū]].
 
-His son [[Ḥanamʾel|Ḥănamʾél]] comes to sell a field at ʿĂnāthōth. Nothing is said of a division with Shallum. Perhaps he was already dead.
+His son [[Ḥanamʾel|Ḥănamʾél]] comes to sell a field at [[ʿAnatot|ʿĂnāthōth]]. Nothing is said of a division with Shallum. Perhaps he was already dead.
 
 ## See also
 

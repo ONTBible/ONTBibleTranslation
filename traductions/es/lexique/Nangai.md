@@ -6,15 +6,15 @@
 
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 
-## El shém
+## El **Shém**
 
-(*Nangai* / Ναγγαί). No se sabe qué significa este nombre. Algunos lo relacionan con *Nogah*, «la claridad». Un hijo de Dāwid se llamaba así (*1 Crónicas* 3:7). Pero no está probado.
+(*Nangai* / Ναγγαί). No se sabe qué significa este nombre. Algunos lo relacionan con [[Nogah|Nogah]], «la claridad». Un hijo de [[Dawid|Dāwid]] se llamaba así (*1 Crónicas* 3:7). Pero no está probado.
 
 ## Al final del versículo
 
 El texto coloca a Nangai en último lugar en *Lucas* 3:25, después de [[Esli]], su hijo. Su padre [[Maat|Maath]] abre el versículo siguiente.
 
-La división en versículos es reciente: data del siglo XVI. En el texto de *Lucas*, los nombres se siguen sin ningún corte, y de Nangai se pasa directamente a Maath.
+La división en versículos es reciente: data del siglo XVI. En el texto de *Lucas*, los nombres se siguen sin ningún corte, y de Nangai se pasa directamente a [[Maat|Maath]].
 
 ## Ver también
 

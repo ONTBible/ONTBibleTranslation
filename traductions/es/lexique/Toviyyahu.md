@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Tōviyyāhū* / טוֹבִיָּהוּ) significa «Yāhū es mi bien». Yāhū es una forma corta de **YHWH**. El comienzo del nombre viene de **tōv**, lo que es bueno.
 
 ## Con un libro por el camino
 
-En el tercer año de su reinado, Yəhōshāfāt quiere que su pueblo sea instruido. Hace partir a dieciséis hombres. Tōviyyāhū es el penúltimo de los nueve Ləwiyyim del grupo (*2 Crónicas* 17:8).
+En el tercer año de su reinado, [[Yehoshafat|Yəhōshāfāt]] quiere que su pueblo sea instruido. Hace partir a dieciséis hombres. Tōviyyāhū es el penúltimo de los nueve [[Lewi|Ləwiyyim]] del grupo (*2 Crónicas* 17:8).
 
-Esos hombres no se quedan en Yəřūshālayim. Van adonde vive la gente, de una ciudad a otra, con el libro de la *tōřāh*, la enseñanza de **YHWH**. El relato pasa luego a los reinos vecinos: tienen miedo, y ninguno hace la guerra a Yəhōshāfāt (*2 Crónicas* 17:10).
+Esos hombres no se quedan en [[Yerushalayim|Yəřūshālayim]]. Van adonde vive la gente, de una ciudad a otra, con el libro de la *tōřāh*, la enseñanza de **YHWH**. El relato pasa luego a los reinos vecinos: tienen miedo, y ninguno hace la guerra a [[Yehoshafat|Yəhōshāfāt]] (*2 Crónicas* 17:10).
 
 ## Cómo lo sabemos
 

@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvī-ʿAlvōn* / אֲבִי־עַלְבוֹן). The name begins with *ʾăvī*, “my father”. We do not know what the rest means.
 
 ## The ʿAřvāthī
 
-ʾĂvī-ʿAlvōn is one of the Thirty, Dāwid's elite troop. He is called “*the ʿAřvāthī*” (*2 Samuel* 23:31). This surname may come from a place named after the *ʿăřāvāh*, the dry plain of the lower Yařdén.
+ʾĂvī-ʿAlvōn is one of the Thirty, [[Dawid|Dāwid]]'s elite troop. He is called “*the [[Bet-ha-ʿAravah|ʿAřvāthī]]*” (*2 Samuel* 23:31). This byname may come from a place named after the *ʿăřāvāh*, the dry plain of the lower [[Yarden|Yařdén]].
 
-The other list gives, in the same place, “*ʾĂvīʾél the ʿAřvāthī*” (*1 Chronicles* 11:32). He is probably the same man. We do not know which of the two forms came first.
+The other list gives, in the same place, “*ʾĂvīʾél the [[Bet-ha-ʿAravah|ʿAřvāthī]]*” (*1 Chronicles* 11:32). He is probably the same man. We do not know which of the two forms came first.
 
 ## How we know this
 

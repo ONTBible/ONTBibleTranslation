@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾIyyōv* / אִיּוֹב) — ==el libro no lo explica==, y se proponen dos lecturas.
 
@@ -34,11 +34,11 @@ Todo lo que tiene le es quitado: los rebaños, los servidores, los hijos, y lueg
 
 ## Lo que los otros libros guardan de él
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] lo nombra con [[Noaḥ]] y *Danʾel* — tres hombres que, en medio de un país condenado, solo se salvarían a sí mismos por su **tsədāqāh** (*Ezequiel* 14:14, 20). El segundo está escrito sin *yod* (דנאל): el texto no dice si es el [[Dāniyyéʾl]] del exilio.
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] lo nombra con [[Noaḥ]] y [[Daniyyeʾl|Danʾel]] — tres hombres que, en medio de un país condenado, solo se salvarían a sí mismos por su **tsədāqāh** (*Ezequiel* 14:14, 20). El segundo está escrito sin *yod* (דנאל): el texto no dice si es el [[Dāniyyéʾl]] del exilio.
 
 *Santiago* 5:11 recuerda ==la resistencia de ʾIyyōv== — en griego *hupomonē* (ὑπομονή), el hecho de ==permanecer debajo==.
 
-La Septuaginta añade al final del libro una nota. Dice que primero se llamaba *Iōbab*, que descendía de [[ʿÉsāw]], y que fue rey en [[ʾĔdōm]]. El hebreo no la lleva.
+La Septuaginta añade al final del libro una nota. Dice que primero se llamaba [[Yovav|Iōbab]], que descendía de [[ʿÉsāw]], y que fue rey en [[ʾĔdōm]]. El hebreo no la lleva.
 
 ## Ver también
 

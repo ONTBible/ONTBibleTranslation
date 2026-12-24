@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Pařʿosh* / פַּרְעֹשׁ) significa «pulga», el pequeño insecto que salta.
 
 ## Un animal pequeño, una familia grande
 
-[[Pedayah-fils-de-Parʿosh|Pədāyāh]], uno de los constructores de la muralla, es «*hijo de Pařʿosh*» (*Nehemías* 3:25). Es quizá su padre. Es quizá también el antepasado de su familia: [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|los hijos de Pařʿosh]] son los primeros en la lista de la gente vuelta de Bāvèl, y son dos mil ciento setenta y dos (*Esdras* 2:3). El nombre del más pequeño de los insectos lo llevaba, pues, una de las familias más grandes.
+[[Pedayah-fils-de-Parʿosh|Pədāyāh]], uno de los constructores de la muralla, es «*hijo de Pařʿosh*» (*Nehemías* 3:25). Es quizá su padre. Es quizá también el antepasado de su familia: [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|los hijos de Pařʿosh]] son los primeros en la lista de la gente vuelta de [[Bavel|Bāvèl]], y son dos mil ciento setenta y dos (*Esdras* 2:3). El nombre del más pequeño de los insectos lo llevaba, pues, una de las familias más grandes.
 
 ## Ver también
 

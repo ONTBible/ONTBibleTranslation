@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yəshōḥāyāh* / יְשׁוֹחָיָה). We do not know what this name means. No one else bears it in the Bible.
 
 ## One leader among thirteen
 
-Yəshōḥāyāh is the third in a line of seven names (*1 Chronicles* 4:36). With the neighboring verses, this makes thirteen leaders of the tribe of Shimʿōn.
+Yəshōḥāyāh is the third in a line of seven names (*1 Chronicles* 4:36). With the neighboring verses, this makes thirteen leaders of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]].
 
-Their territory is in the south, around Bəʾéř Shèvaʿ, at the edge of the desert. Grass is scarce there. When their clans grow too numerous, they go looking for some elsewhere and reach a valley where it is plentiful (*1 Chronicles* 4:39-40).
+Their territory is in the south, around [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], at the edge of the desert. Grass is scarce there. When their clans grow too numerous, they go looking for some elsewhere and reach a valley where it is plentiful (*1 Chronicles* 4:39-40).
 
 ## How we know this
 

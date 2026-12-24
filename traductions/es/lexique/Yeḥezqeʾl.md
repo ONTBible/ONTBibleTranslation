@@ -9,7 +9,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yəḥèzqéʾl* / יְחֶזְקֵאל) — un verbo en inacabado, y **ʾÉl**. El verbo es *ḥāzaq* (חָזַק): ==ser firme, resistir, endurecerse==. El nombre dice, pues, ==**ʾÉl** afirma, da firmeza==, o ==que **ʾÉl** dé firmeza== — el hebreo deja las dos lecturas.
 
@@ -19,13 +19,13 @@ El texto no une él mismo esa palabra con el nombre del hombre. Emplea la misma 
 
 ## A la orilla del canal
 
-Es ==**kohén**==, hijo de Būzī, deportado a [[Kasdīm]] con el rey Yəhōyākhīn. ==Un **kohén** sin casa de **YHWH**==, muy lejos del altar donde habría debido servir. Vive a la orilla del [[Kevar|Kəvāř]], un canal que se sitúa cerca de Nippur.
+Es ==**kohén**==, hijo de [[Buzi-pere-de-Yeḥezqeʾl|Būzī]], deportado a [[Kasdīm]] con el rey [[Yehoyakhin|Yəhōyākhīn]]. ==Un **kohén** sin casa de **YHWH**==, muy lejos del altar donde habría debido servir. Vive a la orilla del [[Kevar|Kəvāř]], un canal que se sitúa cerca de Nippur.
 
-«*El año treinta*»: quizá el suyo — la edad en que los Ləwiyyim entraban en servicio (*Números* 4:3). El texto no lo precisa. Aquel día, ==los **shāmayim** se abren== (*Ezequiel* 1:1).
+«*El año treinta*»: quizá el suyo — la edad en que los [[Lewi|Ləwiyyim]] entraban en servicio (*Números* 4:3). El texto no lo precisa. Aquel día, ==los **shāmayim** se abren== (*Ezequiel* 1:1).
 
 Lo que ve, nunca lo nombra de frente. Todo es *como*, *la apariencia de*, *la semejanza de*. Y cuando llega a la cumbre, la frase se amontona: «*era la apariencia de la semejanza de la* **kāvōd** *de* **YHWH**» (*Ezequiel* 1:28). ==Tres pantallas antes de la cosa.== Luego cae rostro en tierra.
 
-## Un hombre se vuelve señal
+## Un hombre se convierte en señal
 
 Casi siempre lo llaman de la misma manera: *bèn-ʾādām* (בֶּן־אָדָם), ==hijo de **ʾĀdām**== — noventa y tres veces en su libro. No es un título de gloria. Es el recordatorio de lo que él es, sacado de la **ʾădāmāh**, ante lo que acaba de ver.
 
@@ -51,7 +51,7 @@ Una cosa que conviene saber: ==el libro no emplea nunca la palabra **mèřkāvā
 
 El texto hebreo lleva este nombre tres veces. La tercera es ==otro hombre==: el jefe de la vigésima de las clases de **kohén**, en tiempos de [[Dāwid]] (*1 Crónicas* 24:16).
 
-El libro habla también de un *Danʾel* justo y sabio, con [[Noaḥ]] y [[ʾIyyōv]] (*Ezequiel* 14:14; 28:3). ¿Es [[Dāniyyéʾl]], o un sabio más antiguo? ==La ONT no decide.==
+El libro habla también de un [[Daniyyeʾl|Danʾel]] justo y sabio, con [[Noaḥ]] y [[ʾIyyōv]] (*Ezequiel* 14:14; 28:3). ¿Es [[Dāniyyéʾl]], o un sabio más antiguo? ==La ONT no decide.==
 
 ## Ver también
 

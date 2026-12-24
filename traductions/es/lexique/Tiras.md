@@ -6,11 +6,11 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tīřās* / תִּירָס) es el séptimo y último hijo de [[Yafet|Yèfèth]]. ==No se sabe qué pueblo designa.==
 
-En el siglo I, Flavio Josefo respondía: los tracios, al septentrión de Grecia. El nombre griego se parece un poco, pero solo un poco. Otros piensan en los *Turusha*. Una inscripción egipcia del siglo XIII antes de nuestra era los nombra entre los pueblos venidos del mar a atacar Egipto. Otros más piensan en los etruscos de Italia.
+En el siglo I, Flavio Josefo respondía: los tracios, al septentrión de Grecia. El nombre griego se parece un poco, pero solo un poco. Otros piensan en los *Turusha*. Una inscripción egipcia del siglo XIII antes de nuestra era los nombra entre los pueblos venidos del mar a atacar [[Mitsrayim|Mitsřayim]]. Otros más piensan en los etruscos de Italia.
 
 ## Lo que el texto le da
 

@@ -7,9 +7,9 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
-(*Pənīʾél* / פְּנִיאֵל) — *pəné*, ==the face of==, and **ʾÉl**. ==Face of ʾÉl.== It is [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] who gives this name, and the text says why: “*for I have seen **ʾĔlohīm** face to face, and my **nèfèsh** has been delivered*” (*kī-řāʾīthī ʾĔlohīm pānīm ʾèl-pānīm wa-tinnātsél nafshī* / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי), *Genesis* 32:31 (32:30).
+(*Pənīʾél* / פְּנִיאֵל) — *pəné*, ==the face of==, and **ʾÉl**. ==Face of **ʾÉl**.== It is [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] who gives this name, and the text says why: “*for I have seen **ʾĔlohīm** face to face, and my **nèfèsh** has been delivered*” (*kī-řāʾīthī ʾĔlohīm pānīm ʾèl-pānīm wa-tinnātsél nafshī* / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי), *Genesis* 32:31 (32:30).
 
 ==The text writes the name in two ways, one verse apart.== When [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] gives it: *Pənīʾél*, with an *i*. In the next verse, when he leaves the place: *Pənūʾél* (פְּנוּאֵל), with a *ū* — and it is this second form that all the other books keep. It is the same place.
 
@@ -17,9 +17,9 @@
 
 ## The ford, the night, the morning
 
-==The ford.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is coming back from [[Lāvān]]'s house, and his brother [[ʿÉsāw]] is coming to meet him with four hundred men. At night, he sends across the ford of the Yabboq his two **nāshīm**, his two **shəfāḥōth**, his eleven children, all that he has. “*And [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] was left alone*”, *Genesis* 32:25 (32:24).
+==The ford.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is coming back from [[Lāvān]]'s house, and his brother [[ʿÉsāw]] is coming to meet him with four hundred men. At night, he sends across the ford of the [[Yabboq]] his two **nāshīm**, his two **shəfāḥōth**, his eleven children, all that he has. “*And [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] was left alone*”, *Genesis* 32:25 (32:24).
 
-==The struggle.== “*An **ʾīsh** struggled with him until the coming up of the dawn.*” The verb, *wa-yéʾāvéq*, sounds like the name of the stream, *Yabboq*, and like the man's, *Yaʿăqov* — the text lets them be heard together.
+==The struggle.== “*An **ʾīsh** struggled with him until the coming up of the dawn.*” The verb, *wa-yéʾāvéq*, sounds like the name of the stream, [[Yabboq|Yabboq]], and like the man's, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — the text lets them be heard together.
 
 The **ʾīsh** does not win; he touches the hip of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and it goes out of joint. He asks to leave, for the dawn is coming up. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] answers: “*I will not let you go unless you have endowed me*”. He receives another **shém**, [[Yisřāʾél]]. He asks the **ʾīsh** for his own, but the other refuses: “*why do you ask for my **shém**?*” — and endows him there.
 
@@ -31,7 +31,7 @@ The **ʾīsh** does not win; he touches the hip of [[Yaʿaqov-fils-de-Yitsḥaq|
 
 ## The town that keeps the name
 
-The place becomes a town east of the [[Yařdén]], with a tower. Its men refuse bread to the exhausted soldiers of [[Gidʿōn]]; he comes back, pulls down the tower and kills the men of the town (*Judges* 8:8-9, 17). Later, [[Yarovʿam|Yāřovʿām]] rebuilds it (*1 Kings* 12:25). In these books, it is always called *Pənūʾél*. ==We do not know for certain where it was==: the text puts it beside the Yabboq, and scholars have proposed several hills.
+The place becomes a town east of the [[Yařdén]], with a tower. Its men refuse bread to the exhausted soldiers of [[Gidʿōn]]; he comes back, pulls down the tower and kills the men of the town (*Judges* 8:8-9, 17). Later, [[Yarovʿam|Yāřovʿām]] rebuilds it (*1 Kings* 12:25). In these books, it is always called *Pənūʾél*. ==We do not know for certain where it was==: the text puts it beside the [[Yabboq]], and scholars have proposed several hills.
 
 ## See also
 

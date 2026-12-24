@@ -7,15 +7,15 @@
 - *u*: como en «luna».
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Sūsī* / סוּסִי). El nombre viene de *sūs*, el caballo.
 
 ## Un caballo en el desierto
 
-En la historia de la salida de Mitsřayim, los caballos son los de Pařʿoh. Tiran de los carros que persiguen al pueblo hasta el mar (*Éxodo* 14:9). Nada dice por qué un hombre del pueblo llevaba este nombre.
+En la historia de la salida de [[Mitsrayim|Mitsřayim]], los caballos son los de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]]. Tiran de los carros que persiguen al pueblo hasta el mar (*Éxodo* 14:9). Nada dice por qué un hombre del pueblo llevaba este nombre.
 
-Sūsī es de la tribu de [[Menashsheh-fils-de-Yosef|Mənashshèh]]. Su hijo [[Gaddi|Gaddī]] es elegido para ir a ver Kənaʿan con otros once (*Números* 13:11). Es todo lo que se sabe de él.
+Sūsī es de la tribu de [[Menashsheh|Mənashshèh]]. Su hijo [[Gaddi|Gaddī]] es elegido para ir a ver [[Kenaʿan|Kənaʿan]] con otros once (*Números* 13:11). Es todo lo que se sabe de él.
 
 ## Ver también
 

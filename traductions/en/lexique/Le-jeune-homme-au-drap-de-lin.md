@@ -6,7 +6,7 @@ It is the night when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is arrested. All the dis
 
 ## The sheet stays behind
 
-“*But he, leaving the sheet, fled naked*” (*Mark* 14:52). That is all. *Mark* is the only one to tell this scene, and it does not explain it. It does not say who this young man is, where he has come from at that hour, or why he is wearing so little. Some readers have thought that it was Markos himself, the author of the story. Nothing in the text allows us to know.
+“*But he, leaving the sheet, fled naked*” (*Mark* 14:52). That is all. *Mark* is the only one to tell this scene, and it does not explain it. It does not say who this young man is, where he has come from at that hour, or why he is wearing so little. Some readers have thought that it was [[Markos]] himself, the author of the story. Nothing in the text allows us to know.
 
 ## How we know this
 

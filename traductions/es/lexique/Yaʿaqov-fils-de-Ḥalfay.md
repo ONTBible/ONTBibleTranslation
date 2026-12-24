@@ -8,27 +8,27 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yaʿăqov* / יַעֲקֹב | *Iakōbos* / Ἰάκωβος). Es un nombre hebreo, con una terminación griega. En el *Génesis* se lo relaciona con el talón: el primer Yaʿăqov nace agarrando el talón de su hermano (*Génesis* 25:26).
 
 ## El segundo Yaʿăqov de los Doce
 
-Dos de los Doce se llaman Yaʿăqov. [[Yaʿaqov-fils-de-Zavdai|El primero]] es hijo de Zavday, y se lo ve a menudo cerca de Yéshūaʿ. El segundo es «*Yaʿăqov, el de [[Ḥalfay]]*» (*Mateo* 10:3).
+Dos de los Doce se llaman Yaʿăqov. [[Yaʿaqov-fils-de-Zavdai|El primero]] es hijo de [[Zavday]], y se lo ve a menudo cerca de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. El segundo es «*Yaʿăqov, el de [[Ḥalfay]]*» (*Mateo* 10:3).
 
-Las listas de *Mateo*, de *Marcos*, de *Lucas* y de los *Hechos* lo nombran todas. Pero ninguna cuenta lo que hizo o dijo. Después de la partida de Yéshūaʿ, está en Yəřūshālayim con los demás, en la habitación de arriba (*Hechos de los Apóstoles* 1:13).
+Las listas de *Mateo*, de *Marcos*, de *Lucas* y de los *Hechos* lo nombran todas. Pero ninguna cuenta lo que hizo o dijo. Después de la partida de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], está en [[Yerushalayim|Yəřūshālayim]] con los demás, en la habitación de arriba (*Hechos de los Apóstoles* 1:13).
 
 ## ¿Es «Yaʿăqov el pequeño»?
 
-Cuando Yéshūaʿ muere, unas mujeres miran de lejos. Una de ellas es [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], «*madre de Yaʿăqov el pequeño y de Yōsé*» (*Marcos* 15:40). «El pequeño» puede hablar de su estatura o de su edad. La misma mujer irá al sepulcro con aromas (*Marcos* 16:1).
+Cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] muere, unas mujeres miran de lejos. Una de ellas es [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], «*madre de Yaʿăqov el pequeño y de [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]]*» (*Marcos* 15:40). «El pequeño» puede hablar de su estatura o de su edad. La misma mujer irá al sepulcro con aromas (*Marcos* 16:1).
 
-A menudo se piensa que este Yaʿăqov el pequeño es el hijo de Ḥalfay. El texto no lo dice en ninguna parte. Yaʿăqov era un nombre muy corriente, y puede tratarse de otro hombre.
+A menudo se piensa que este Yaʿăqov el pequeño es el hijo de [[Ḥalfay]]. El texto no lo dice en ninguna parte. Yaʿăqov era un nombre muy corriente, y puede tratarse de otro hombre.
 
 ## Ver también
 
-Sus padres: [[Ḥalfay]], su padre, y [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], su madre.
+Su casa: [[Ḥalfay]], su padre; [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], quizá su madre.
 
-Sus hermanos: [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] y [[Mattityahu|Mattithyāhū]].
+Quizá sus hermanos: [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] y [[Mattityahu|Mattithyāhū]].
 
 ## El mismo nombre
 

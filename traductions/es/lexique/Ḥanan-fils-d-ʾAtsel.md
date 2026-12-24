@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן) significa «benévolo». Viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## El último nombre de la familia
 
-Ḥānān es el sexto hijo de [[ʾAtsel|ʾĀtsél]] (*1 Crónicas* 8:38). La lista de los descendientes de Shāʾūl, que empezó con los antepasados del rey, termina con él. En el capítulo 9 acaba en el mismo sitio (*1 Crónicas* 9:44).
+Ḥānān es el sexto hijo de [[ʾAtsel|ʾĀtsél]] (*1 Crónicas* 8:38). La lista de los descendientes de [[Shaʾul-fils-de-Qish|Shāʾūl]], que empezó con los antepasados del rey, termina con él. En el capítulo 9 acaba en el mismo sitio (*1 Crónicas* 9:44).
 
-Debió de nacer mucho después de la muerte del rey, diez o doce generaciones más tarde. [[Ḥanan-fils-de-Shashaq|Un hijo de Shāshāq]], en la misma tribu, se llama también Ḥānān (*1 Crónicas* 8:23).
+Debió de nacer mucho después de la muerte del rey, diez o doce generaciones más tarde. [[Ḥanan-fils-de-Shashaq|Un hijo de Shāshāq]], en la misma tribu, se llama también [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Crónicas* 8:23).
 
 ## Ver también
 

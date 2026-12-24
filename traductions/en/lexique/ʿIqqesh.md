@@ -9,15 +9,15 @@
 - *sh*: as in “ship”.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿIqqésh* / עִקֵּשׁ). In Hebrew, *ʿiqqésh* means “twisted”. It is a surprising name for a child. The text does not explain it.
 
 ## A man of Təqōaʿ
 
-ʿIqqésh is known through his son [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]], one of the elite fighters of [[Dawid|Dāwid]]. Two lists name him this way: “*ʿĪřāʾ, son of ʿIqqésh, the Təqōʿī*” (*2 Samuel* 23:26; *1 Chronicles* 11:28).
+ʿIqqésh is known through his son [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]], one of the elite fighters of [[Dawid|Dāwid]]. Two lists name him this way: “[[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]]*, son of ʿIqqésh, the [[Teqoaʿ|Təqōʿī]]*” (*2 Samuel* 23:26; *1 Chronicles* 11:28).
 
-Təqōʿī means “from Təqōaʿ”, a small town of Yəhūdāh, south of Béth Lèḥèm. That is where Yōʾāv sent for a wise woman to speak to Dāwid (*2 Samuel* 14:2). It is also the home of the **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], who later spoke in the name of **YHWH** (*Amos* 1:1).
+[[Teqoaʿ|Təqōʿī]] means “from [[Teqoaʿ|Təqōaʿ]]”, a small town of [[Yehudah|Yəhūdāh]], south of [[Beit-Leḥem|Béth Lèḥèm]]. That is where [[Yoʾav|Yōʾāv]] sent for a wise woman to speak to [[Dawid|Dāwid]] (*2 Samuel* 14:2). It is also the home of the **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], who later spoke in the name of **YHWH** (*Amos* 1:1).
 
 ## The sixth month
 

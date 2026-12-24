@@ -6,13 +6,13 @@
 
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 
-## The shém
+## The **Shém**
 
 (*Nikanōr* / Νικάνωρ). It is a Greek name. In it you can recognize *nikaō*, to conquer: “the conqueror”.
 
 ## To serve at tables
 
-In Yəřūshālayim, the disciples share food every day with those who have nothing. The group grows, and the distribution goes badly. The Twelve do not want to neglect the word in order to take charge of it. They ask that seven men be chosen, “*full of **řūaḥ** and of wisdom*” (*Acts of the Apostles* 6:3).
+In [[Yerushalayim|Yəřūshālayim]], the disciples share food every day with those who have nothing. The group grows, and the distribution goes badly. The Twelve do not want to neglect the word in order to take charge of it. They ask that seven men be chosen, “*full of **řūaḥ** and of wisdom*” (*Acts of the Apostles* 6:3).
 
 Nikanōr is the fourth, between [[Prokhoros]] and [[Timon|Timōn]] (*Acts of the Apostles* 6:5). The Bible does not speak of him again after this choice.
 

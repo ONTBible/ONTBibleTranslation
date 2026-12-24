@@ -10,13 +10,13 @@
 - *d*: heard, even at the end of the word.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). The name means “my kinsman is majesty”. The beginning speaks of family, the end of splendor and greatness.
 
 ## The father of a host
 
-[[ʾAvshalom|ʾAvshālōm]] has had his brother ʾAmnōn killed. He runs away “*to Talmay, son of ʿAmmīhūd, **mèlèkh** of Gəshūř*” (*2 Samuel* 13:37). He stays there three years. [[Talmay-roi-de-Geshur|Talmay]] is his mother's father (*2 Samuel* 3:3): ʿAmmīhūd would then be one of his great-grandfathers.
+[[ʾAvshalom|ʾAvshālōm]] has had his brother [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] killed. He runs away “*to [[Talmay-roi-de-Geshur|Talmay]], son of ʿAmmīhūd, **mèlèkh** of [[Geshur|Gəshūř]]*” (*2 Samuel* 13:37). He stays there three years. [[Talmay-roi-de-Geshur|Talmay]] is his mother's father (*2 Samuel* 3:3): ʿAmmīhūd would then be one of his great-grandfathers.
 
 The letters of the manuscript give a slightly different name, ʿAmmīḥūř. It was the ancient readers who noted, in the margin, to read ʿAmmīhūd. The two names look very much alike in Hebrew.
 

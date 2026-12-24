@@ -10,7 +10,7 @@
 - *h*: a real breath, as in “house”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĪshəhōd* / אִישְׁהוֹד). The name means “man of splendor”. *Hōd* is brilliance, the majesty of a king for example.
 
@@ -18,7 +18,7 @@
 
 ʾĪshəhōd is the first child of [[ha-Molekhet|ha-Molèkhèth]], whose name means “she who reigns” (*1 Chronicles* 7:18). Mother and son both bear a name of greatness.
 
-He is a nephew of Gilʿād, in the tribe of Mənashshèh. We know neither his father nor his children, and the name does not come back anywhere else.
+He is a nephew of [[Gilʿad-fils-de-Makhir|Gilʿād]], in the tribe of [[Menashsheh|Mənashshèh]]. We know neither his father nor his children, and the name does not come back anywhere else.
 
 ## See also
 

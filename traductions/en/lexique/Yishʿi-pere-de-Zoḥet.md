@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yishʿī* / יִשְׁעִי). The name comes from a root that speaks of help, of what saves.
 
 ## In the line of Shīmōn
 
-A single verse brings two fathers together: [[Shimon|Shīmōn]], with his sons, then Yishʿī, with [[Zoḥet|Zōḥéth]] and Bèn-Zōḥéth (*1 Chronicles* 4:20). The text does not say whether the two men were related. They are placed just before the sons of Shélāh, a son of Yəhūdāh.
+A single verse brings two fathers together: [[Shimon|Shīmōn]], with his sons, then Yishʿī, with [[Zoḥet|Zōḥéth]] and [[Ben-Zoḥet|Bèn-Zōḥéth]] (*1 Chronicles* 4:20). The text does not say whether the two men were related. They are placed just before the sons of [[Shelah|Shélāh]], a son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
-The name comes back further on in the chapter, among the people of Shimʿōn: [[Yishʿi-de-la-tribu-de-Shimʿon|another Yishʿī]] has four sons who lead five hundred men on an expedition (*1 Chronicles* 4:42).
+The name comes back further on in the chapter, among the people of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: [[Yishʿi-de-la-tribu-de-Shimʿon|another Yishʿī]] has four sons who lead five hundred men on an expedition (*1 Chronicles* 4:42).
 
 ## See also
 

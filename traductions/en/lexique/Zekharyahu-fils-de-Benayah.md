@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. Yāhū is a short form of **YHWH**.
 
 ## The father of Yaḥăzīʾél
 
-Mōʾāv and ʿAmmōn attack Yəhūdāh. The **mèlèkh** Yəhōshāfāt prays before all the people and ends like this: “*We do not know what to do*” (*2 Chronicles* 20:12).
+[[Moʾav|Mōʾāv]] and [[ʿAmmon|ʿAmmōn]] attack [[Yehudah|Yəhūdāh]]. The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] prays before all the people and ends like this: “*We do not know what to do*” (*2 Chronicles* 20:12).
 
 Then the son of Zəkhařyāhū, [[Yaḥaziʾel|Yaḥăzīʾél]], begins to speak in the middle of the **qāhāl**, the gathered assembly (*2 Chronicles* 20:14). He tells them not to be afraid: “*This battle is not yours, it belongs to **ʾĔlohīm***” (*2 Chronicles* 20:15). Of Zəkhařyāhū, the text gives only the name and the family.
 

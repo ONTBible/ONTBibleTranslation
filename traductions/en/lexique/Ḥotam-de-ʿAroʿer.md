@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥōthām* / חוֹתָם) means “seal”, the small engraved stone that is pressed into clay to sign.
 
 ## At the edge of the ravine
 
-Ḥōthām is the man from ʿĂřoʿéř. A city of this name stands right at the edge of the ravine of the ʾAřnōn, to the east of the Dead Sea (*Deuteronomy* 2:36). There are others with the same name, and the verse does not say which.
+Ḥōthām is the man from [[ʿAroʿer|ʿĂřoʿéř]]. A city of this name stands right at the edge of the ravine of the [[ʾArnon|ʾAřnōn]], to the east of the Dead Sea (*Deuteronomy* 2:36). There are others with the same name, and the verse does not say which.
 
-Two of his sons, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] and [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], fight at Dāwid's side (*1 Chronicles* 11:44). The father is named only for their sake, like a seal at the bottom of their name.
+Two of his sons, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] and [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], fight at [[Dawid|Dāwid]]'s side (*1 Chronicles* 11:44). The father is named only for their sake, like a seal at the bottom of their name.
 
 ## See also
 

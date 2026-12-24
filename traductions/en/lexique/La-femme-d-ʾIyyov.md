@@ -10,13 +10,13 @@ She says to him: “*Are you still holding firm to your integrity? Bless **ʾĔl
 
 The Hebrew does write “bless”. Most readers understand “curse”, because people avoided writing that word next to the name of **ʾĔlohīm**. Is it anger, contempt, or the wish to see him stop suffering? The text does not decide.
 
-ʾIyyōv rebukes her harshly: “*You speak as a foolish woman would speak. We receive the **tōv** from **ʾĔlohīm**, and the **řaʿ**, would we not receive it?*” (*Job* 2:10). The **tōv** and the **řaʿ** are what goes well and what does damage. He says “we”.
+[[ʾIyyov|ʾIyyōv]] rebukes her harshly: “*You speak as a foolish woman would speak. We receive the **tōv** from **ʾĔlohīm**, and the **řaʿ**, would we not receive it?*” (*Job* 2:10). The **tōv** and the **řaʿ** are what goes well and what does damage. He says “we”.
 
 ## What he says of her afterward
 
 She does not speak again. He mentions her once more: “*My breath has become foreign to my wife*” (*Job* 19:17). She can no longer bear to come near him.
 
-At the end, ʾIyyōv again has seven sons and three daughters (*Job* 42:13). The book does not say whether she is their mother.
+At the end, [[ʾIyyov|ʾIyyōv]] again has seven sons and three daughters (*Job* 42:13). The book does not say whether she is their mother.
 
 ## How we know this
 

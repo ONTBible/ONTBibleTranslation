@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Kōřèsh* / כּוֹרֶשׁ) — el Ciro de las traducciones al español. No es un nombre hebreo: es el nombre del rey en la lengua de [[Pāřas]], *Kuruš* en las inscripciones en persa antiguo, puesto en letras hebreas. Lo que *Kuruš* quería decir no se sabe con seguridad.
 
@@ -19,17 +19,17 @@ Luego, en el versículo siguiente, una palabra que el texto hebreo no da a ==nin
 
 ## La misma mano, reclamada dos veces
 
-Lo que sigue no viene del texto: es ==lo que se sabe del mundo de aquel tiempo==. Un cilindro de arcilla, escrito en [[Bāvèl]] para el rey, cuenta una escena parecida con otro dios: Marduk buscó un rey justo, ==tomó su mano y lo llamó por su nombre, Kuruš==.
+Lo que sigue no viene del texto: es ==lo que se sabe del mundo de aquel tiempo==. Un cilindro de arcilla, escrito en [[Bāvèl]] para el rey, cuenta una escena parecida con otro dios: [[Merodakh|Marduk]] buscó un rey justo, ==tomó su mano y lo llamó por su nombre, Kuruš==.
 
 Los dos gestos son los mismos, y en los dos textos: ==la mano tomada, el nombre llamado==. ¿Era una manera habitual de hablar de un rey elegido, o uno de los textos responde al otro? No se sabe. Pero *Isaías* atribuye el gesto a **YHWH**, y dice dos veces que Kōřèsh, por su parte, no lo conocía (45:4-5).
 
 ## El decreto
 
-«**YHWH** *despertó la* **řūaḥ** *de Kōřèsh, rey de* [[Pāřas]]» — y el rey manda pregonar en todo su reino: «*todos los reinos de* la **ʾèřèts**, **YHWH** *me los ha dado, y me ha encargado edificarle una casa en Yəřūshālayim*» (*Esdras* 1:1-2).
+«**YHWH** *despertó la* **řūaḥ** *de Kōřèsh, rey de* [[Pāřas]]» — y el rey manda pregonar en todo su reino: «*todos los reinos de* la **ʾèřèts**, **YHWH** *me los ha dado, y me ha encargado edificarle una casa en [[Yerushalayim|Yəřūshālayim]]*» (*Esdras* 1:1-2).
 
-Luego devuelve lo que [[Nevukhadnettsar|Nəvūkhadnètstsař]] había tomado. *Esdras* 1:7 emplea ==el mismo verbo para los dos reyes==: Kōřèsh *hace salir* los **kélīm** de la casa de **YHWH**, que Nəvūkhadnètstsař había *hecho salir* de Yəřūshālayim. Cinco mil cuatrocientos objetos de oro y de plata suben con los exiliados. *Isaías* 45:13 lo había dicho de antemano: él dejará volver a los exiliados «*ni por un precio, ni por un regalo*».
+Luego devuelve lo que [[Nevukhadnettsar|Nəvūkhadnètstsař]] había tomado. *Esdras* 1:7 emplea ==el mismo verbo para los dos reyes==: Kōřèsh *hace salir* los **kélīm** de la casa de **YHWH**, que [[Nevukhadnettsar|Nəvūkhadnètstsař]] había *hecho salir* de [[Yerushalayim|Yəřūshālayim]]. Cinco mil cuatrocientos objetos de oro y de plata suben con los exiliados. *Isaías* 45:13 lo había dicho de antemano: él dejará volver a los exiliados «*ni por un precio, ni por un regalo*».
 
-El decreto termina con una sola palabra: *wə-yāʿal* — «*y que suba*» (*2 Crónicas* 36:23). En el orden de los libros que da el Talmud de Bāvèl, y que siguen las Biblias hebreas impresas, es la última palabra de toda la Biblia hebrea.
+El decreto termina con una sola palabra: *wə-yāʿal* — «*y que suba*» (*2 Crónicas* 36:23). En el orden de los libros que da el Talmud de [[Bavel|Bāvèl]], y que siguen las Biblias hebreas impresas, es la última palabra de toda la Biblia hebrea.
 
 ## Ver también
 

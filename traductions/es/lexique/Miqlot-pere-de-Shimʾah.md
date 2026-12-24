@@ -7,25 +7,25 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Miqlōth* / מִקְלוֹת). En hebreo, esta palabra se parece al plural de «bastón». No se sabe si ese es realmente el sentido del nombre.
 
 ## Un nombre que quedó sin explicación
 
-La lista de Binyāmin nombra a los hijos del fundador de Givʿōn, y luego continúa: «*y Miqlōth engendró a Shimʾāh*» (*1 Crónicas* 8:32). No se sabe de dónde sale este Miqlōth, porque no ha sido presentado.
+La lista de [[Binyamin|Binyāmin]] nombra a los hijos del fundador de [[Givʿon|Givʿōn]], y luego continúa: «*y Miqlōth engendró a [[Shimʾah-fils-de-Miqlot|Shimʾāh]]*» (*1 Crónicas* 8:32). No se sabe de dónde sale este Miqlōth, porque no ha sido presentado.
 
-El capítulo siguiente retoma la misma lista. Allí su nombre sí está en su lugar, al final de los hijos de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], después de Zəkhařyāh (*1 Crónicas* 9:37). Probablemente un copista se lo saltó en el primer pasaje.
+El capítulo siguiente retoma la misma lista. Allí su nombre sí está en su lugar, al final de los hijos de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], después de [[Zekher|Zəkhařyāh]] (*1 Crónicas* 9:37). Probablemente un copista se lo saltó en el primer pasaje.
 
 ## Entre Givʿōn y Yəřūshālayim
 
-Su familia viene de Givʿōn, pero una parte no se quedó allí. Vive en Yəřūshālayim, con otra gente de la tribu, «*enfrente de sus hermanos*» (*1 Crónicas* 8:32 y 9:38). Las dos ciudades están cerca: se va de una a otra en unas horas de camino.
+Su familia viene de [[Givʿon|Givʿōn]], pero una parte no se quedó allí. Vive en [[Yerushalayim|Yəřūshālayim]], con otra gente de la tribu, «*enfrente de sus hermanos*» (*1 Crónicas* 8:32 y 9:38). Las dos ciudades están cerca: se va de una a otra en unas horas de camino.
 
-De Miqlōth se conoce un solo hijo, [[Shimʾah-fils-de-Miqlot|Shimʾāh]]. [[Miqlot-chef-dans-l-armee-de-Dawid|Otro Miqlōth]] sirve en el ejército de Dāwid (*1 Crónicas* 27:4).
+De Miqlōth se conoce un solo hijo, [[Shimʾah-fils-de-Miqlot|Shimʾāh]]. [[Miqlot-chef-dans-l-armee-de-Dawid|Otro Miqlōth]] sirve en el ejército de [[Dawid|Dāwid]] (*1 Crónicas* 27:4).
 
 ## Ver también
 
-Sus padres: [[ʾAviʾel|ʾĂvīʾél]], su padre, y [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre.
+Su casa: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], su padre.
 
 Sus hermanos: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]] y [[Zekher|Zèkhèř]].
 

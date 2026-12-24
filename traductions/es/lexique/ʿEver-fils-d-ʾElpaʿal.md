@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉvèř* / עֵבֶר). Es una palabra del hebreo: el otro lado, la orilla de enfrente.
 
 ## El primero de tres hermanos
 
-La lista de las familias de Binyāmin da tres hijos a [[ʾElpaʿal|ʾÈlpaʿal]] en un mismo versículo: ʿÉvèř, [[Mishʿam|Mishʿām]] y [[Shamed|Shāmèd]] (*1 Crónicas* 8:12). El tercero construye ciudades. Del primero solo se lee el nombre.
+La lista de las familias de [[Binyamin|Binyāmin]] da tres hijos a [[ʾElpaʿal|ʾÈlpaʿal]] en un mismo versículo: ʿÉvèř, [[Mishʿam|Mishʿām]] y [[Shamed|Shāmèd]] (*1 Crónicas* 8:12). El tercero construye ciudades. Del primero solo se lee el nombre.
 
-Este nombre lo llevaba un hombre mucho más antiguo: [[ʿEver|ʿÉvèř]], un descendiente de Shém, hijo de Noaḥ (*Génesis* 10:21). Diez versículos más abajo, aparece [[ʿEver-fils-de-Shashaq|otro más]] entre los hijos de Shāshāq.
+Este nombre lo llevaba un hombre mucho más antiguo: [[ʿEver|ʿÉvèř]], un descendiente de [[Shem-fils-de-Noaḥ|Shém]], hijo de [[Noaḥ]] (*Génesis* 10:21). Diez versículos más abajo, aparece [[ʿEver-fils-de-Shashaq|otro más]] entre los hijos de [[Shashaq|Shāshāq]].
 
 ## Ver también
 

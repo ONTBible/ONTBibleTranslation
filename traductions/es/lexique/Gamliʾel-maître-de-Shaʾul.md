@@ -7,19 +7,19 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Gamlīʾél* / גַּמְלִיאֵל | *Gamaliēl* / Γαμαλιήλ). El texto griego escribe este nombre hebreo a la griega. Significa «recompensa de **ʾÉl**». [[Gamliʾel-fils-de-Pedah-Tsur|Otro Gamlīʾél]] vive en tiempos del desierto.
 
 ## «Déjenlos»
 
-Los enviados de Yéshūaʿ comparecen ante el gran consejo de Yəřūshālayim. Los jueces están furiosos y quieren matarlos. Gamlīʾél se levanta. Es un fariseo, un maestro de la *tōřāh*, respetado por todo el pueblo. Hace salir a los acusados un momento (*Hechos de los Apóstoles* 5:34).
+Los enviados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comparecen ante el gran consejo de [[Yerushalayim|Yəřūshālayim]]. Los jueces están furiosos y quieren matarlos. Gamlīʾél se levanta. Es un fariseo, un maestro de la *tōřāh*, respetado por todo el pueblo. Hace salir a los acusados un momento (*Hechos de los Apóstoles* 5:34).
 
 Recuerda a dos hombres que habían arrastrado multitudes, y que luego murieron, y su gente se dispersó. Si este asunto viene de los hombres, dice, caerá por sí solo. «*Si viene de **ʾĔlohīm**, ustedes no podrán derribarlos*» (*Hechos de los Apóstoles* 5:39). El consejo lo escucha: los hace golpear, y luego los suelta.
 
 ## A sus pies
 
-Más tarde, Shāʾūl dice que fue criado en Yəřūshālayim e instruido «*a los pies de Gamlīʾél*» (*Hechos de los Apóstoles* 22:3). El alumno estaba sentado en el suelo, delante del maestro.
+Más tarde, [[Shaʾul-de-Tarsos|Shāʾūl]] dice que fue criado en [[Yerushalayim|Yəřūshālayim]] e instruido «*a los pies de Gamlīʾél*» (*Hechos de los Apóstoles* 22:3). El alumno estaba sentado en el suelo, delante del maestro.
 
 ## El mismo nombre
 

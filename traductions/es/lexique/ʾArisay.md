@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*ʾĂřīsay* / אֲרִיסַי). Es un nombre de Persia. No se sabe qué significa.
 
@@ -16,7 +16,7 @@
 
 ʾĂřīsay es el octavo hijo nombrado de [[Haman|Hāmān]] (*Ester* 9:9). Conoció la casa de un hombre muy rico: su padre podía prometer al rey diez mil talentos de plata, una suma enorme (*Ester* 3:9).
 
-En menos de un año todo se derrumba. El padre es colgado, la casa pasa a ʾÈstéř, y los diez hijos mueren en Shūshan el trece de ʾĂdāř.
+En menos de un año todo se derrumba. El padre es colgado, la casa pasa a [[ʾEster|ʾÈstéř]], y los diez hijos mueren en [[Shushan|Shūshan]] el trece de ʾĂdāř.
 
 ## Ver también
 

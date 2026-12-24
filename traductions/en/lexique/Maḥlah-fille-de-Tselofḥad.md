@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maḥlāh* / מַחְלָה). It is not clear what this name means. It resembles the verb *ḥālāh*, to be ill.
 
@@ -19,13 +19,13 @@ Their father died in the desert, without a son. The land is going to be divided 
 
 ## “Why should his shém disappear?”
 
-The five sisters stand before Moshèh, before the **kohén** ʾÈlʿāzāř, before the chiefs and the whole assembly. They say together: “*Why should the **shém** of our father be cut off from the midst of his family, because he has no son?*” (*Numbers* 27:4). They want land.
+The five sisters stand before [[Mosheh|Moshèh]], before the **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], before the chiefs and the whole assembly. They say together: “*Why should the **shém** of our father be cut off from the midst of his family, because he has no son?*” (*Numbers* 27:4). They want land.
 
-Moshèh does not answer by himself. He brings their case before **YHWH**, who answers: “*The daughters of Tsəlofḥād speak rightly*” (*Numbers* 27:7).
+[[Mosheh|Moshèh]] does not answer by himself. He brings their case before **YHWH**, who answers: “*The daughters of [[Tselofḥad|Tsəlofḥād]] speak rightly*” (*Numbers* 27:7).
 
 ## Married within the family
 
-Later, they are asked to marry within their tribe, so that the land does not leave it. Maḥlāh and her sisters marry sons of their uncles (*Numbers* 36:11). In Kənaʿan, they receive their share (*Joshua* 17:4).
+Later, they are asked to marry within their tribe, so that the land does not leave it. Maḥlāh and her sisters marry sons of their uncles (*Numbers* 36:11). In [[Kenaʿan|Kənaʿan]], they receive their share (*Joshua* 17:4).
 
 ## See also
 

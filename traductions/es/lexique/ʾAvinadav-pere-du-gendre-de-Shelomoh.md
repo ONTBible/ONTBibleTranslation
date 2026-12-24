@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīnādāv* / אֲבִינָדָב). El nombre significa «mi padre es noble».
 
 ## Su hijo se casa con una hija de mèlèkh
 
-La lista de los doce administradores de [[Shelomoh|Shəlomoh]] nombra en cuarto lugar a [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]], «*hijo de ʾĂvīnādāv*». Ese hijo tiene por **ʾishshāh** a Tāfath, una hija del **mèlèkh** (*1 Reyes* 4:11).
+La lista de los doce administradores de [[Shelomoh|Shəlomoh]] nombra en cuarto lugar a [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]], «*hijo de ʾĂvīnādāv*». Ese hijo tiene por **ʾishshāh** a [[Tafat|Tāfath]], una hija del **mèlèkh** (*1 Reyes* 4:11).
 
-Un hermano de Dāwid se llamaba también [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]] (*1 Samuel* 16:8). Si fuera el mismo hombre, su hijo se habría casado con una pariente. Pero varios otros llevan este nombre, y el texto no dice de quién se trata aquí.
+Un hermano de [[Dawid|Dāwid]] se llamaba también [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]] (*1 Samuel* 16:8). Si fuera el mismo hombre, su hijo se habría casado con una pariente. Pero varios otros llevan este nombre, y el texto no dice de quién se trata aquí.
 
 ## Ver también
 

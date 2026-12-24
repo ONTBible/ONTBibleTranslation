@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tsūř* / צוּר). El nombre significa «roca».
 
 ## El tercero de los cinco
 
-Tsūř es uno de los cinco **məlākhīm** de Midyān, reyes, muertos por el ejército de [[Mosheh|Moshèh]] (*Números* 31:8; *Josué* 13:21).
+Tsūř es uno de los cinco **məlākhīm** de [[Midyan|Midyān]], reyes, muertos por el ejército de [[Mosheh|Moshèh]] (*Números* 31:8; *Josué* 13:21).
 
-Poco antes, un jefe de Midyān del mismo nombre, [[Tsur-pere-de-Kozbi|Tsūř]], había perdido a su hija Kozbī, atravesada por Pīnəḥās (*Números* 25:15). La guerra viene justamente de ese asunto. Quizá se trate del mismo hombre: el nombre, el pueblo y el rango concuerdan. El texto, en cambio, no establece el vínculo.
+Poco antes, un jefe de [[Midyan|Midyān]] del mismo nombre, [[Tsur-pere-de-Kozbi|Tsūř]], había perdido a su hija [[Kozbi|Kozbī]], atravesada por [[Pinḥas|Pīnəḥās]] (*Números* 25:15). La guerra viene justamente de ese asunto. Quizá se trate del mismo hombre: el nombre, el pueblo y el rango concuerdan. El texto, en cambio, no establece el vínculo.
 
 ## El mismo nombre
 

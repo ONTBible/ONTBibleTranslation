@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Zəvīnāʾ* / זְבִינָא) means “bought”.
 
 ## A name without an explanation
 
-Why call a child “bought”? The Bible does not say, and it mentions this man only once. Zəvīnāʾ comes from Nəvō. He is in the exact middle of his line, fourth out of seven, between [[Zavad-de-la-famille-de-Nevo|Zāvād]] and [[Yiddo-de-la-famille-de-Nevo|Yiddō]] (*Ezra* 10:43). Like the other men in the list, he had married a foreign woman. No other man bears this name.
+Why call a child “bought”? The Bible does not say, and it mentions this man only once. Zəvīnāʾ comes from [[Nevo|Nəvō]]. He is in the exact middle of his line, fourth out of seven, between [[Zavad-de-la-famille-de-Nevo|Zāvād]] and [[Yiddo-de-la-famille-de-Nevo|Yiddō]] (*Ezra* 10:43). Like the other men in the list, he had married a foreign woman. No other man bears this name.
 
 ## How we know this
 

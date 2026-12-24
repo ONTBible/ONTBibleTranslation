@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyəhōʿénay* / אֶלְיְהוֹעֵינַי) means “toward **YHWH** are my eyes”.
 
 ## The last of the seven
 
-Seven sons surround [[Meshelemyahu|Məshèlèmyāhū]], and ʾÈlyəhōʿénay is the youngest (*1 Chronicles* 26:3). His name speaks of eyes. His work requires him to keep them open: the family watches over the gates of the house of **YHWH**. Another [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] lives centuries later. He brings two hundred men back from Bāvèl with ʿÈzřāʾ (*Ezra* 8:4).
+Seven sons surround [[Meshelemyahu|Məshèlèmyāhū]], and ʾÈlyəhōʿénay is the youngest (*1 Chronicles* 26:3). His name speaks of eyes. His work requires him to keep them open: the family watches over the gates of the house of **YHWH**. Another [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] lives centuries later. He brings two hundred men back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:4).
 
 ## See also
 

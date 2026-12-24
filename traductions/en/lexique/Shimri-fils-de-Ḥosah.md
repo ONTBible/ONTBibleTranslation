@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shimřī* / שִׁמְרִי) comes from *shāmař*, to guard, to watch over something.
 
 ## Put first by his father
 
-[[Ḥosah|Ḥosāh]] is a gatekeeper of the family of Məřāřī. He has four sons. Usually, the firstborn comes first. Not here: “*he was not the firstborn, and his father put him at the head*” (*1 Chronicles* 26:10). ==Shimřī becomes leader by his father's choice, and not by his birth.== The text does not say why Ḥosāh preferred him. Nor does it say who the eldest was, or what had become of him.
+[[Ḥosah|Ḥosāh]] is a gatekeeper of the family of [[Merari|Məřāřī]]. He has four sons. Usually, the firstborn comes first. Not here: “*he was not the firstborn, and his father put him at the head*” (*1 Chronicles* 26:10). ==Shimřī becomes leader by his father's choice, and not by his birth.== The text does not say why [[Ḥosah|Ḥosāh]] preferred him. Nor does it say who the eldest was, or what had become of him.
 
 ## See also
 

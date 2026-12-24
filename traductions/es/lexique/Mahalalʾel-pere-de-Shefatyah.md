@@ -7,13 +7,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mahălalʾél* / מַהֲלַלְאֵל) significa «alabanza de Dios». Termina en **ʾÉl**, Dios.
 
 ## El más antiguo de la lista
 
-Cuando se repuebla Yəřūshālayim, [[ʿAtayah|ʿĂthāyāh]] es presentado con sus antepasados, del más cercano al más lejano. Mahălalʾél es el último que se nombra. Más allá, el texto salta directamente a [[Perets-fils-de-Yehudah|Pèřèts]], el hijo de Yəhūdāh, que vivió muchos siglos antes (*Nehemías* 11:4). Su nombre es muy antiguo: el [[Mahalalʾel|otro Mahălalʾél]] de la Biblia vivía antes de las aguas del tiempo de Noaḥ (*Génesis* 5:12).
+Cuando se repuebla [[Yerushalayim|Yəřūshālayim]], [[ʿAtayah|ʿĂthāyāh]] es presentado con sus antepasados, del más cercano al más lejano. Mahălalʾél es el último que se nombra. Más allá, el texto salta directamente a [[Perets-fils-de-Yehudah|Pèřèts]], el hijo de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], que vivió muchos siglos antes (*Nehemías* 11:4). Su nombre es muy antiguo: el [[Mahalalʾel|otro Mahălalʾél]] de la Biblia vivía antes de las aguas del tiempo de [[Noaḥ]] (*Génesis* 5:12).
 
 ## Ver también
 

@@ -9,21 +9,21 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥītūv* / אֲחִיטוּב). The name means “my brother is goodness”. It joins *ʾāḥ*, “brother”, and *tūv*, what is good, from the same family as **tōv**.
 
 ## The father of Tsādōq
 
-ʾĂḥītūv has a famous son, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], **kohén** in the time of Dāwid. It is to introduce this son that his name appears in the list of the men of the court (*2 Samuel* 8:17).
+ʾĂḥītūv has a famous son, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], **kohén** in the time of [[Dawid|Dāwid]]. It is to introduce this son that his name appears in the list of the men of the court (*2 Samuel* 8:17).
 
-Of the man himself, we know only his place in the family. It goes back to ʾÈlʿāzāř, son of ʾAhăřon, the first **kohén**. ʾĂḥītūv is the son of [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] and the grandson of [[Merayot|Məřāyōth]] (*1 Chronicles* 5:33 (6:7)). A second list gives the same names in the same order (*1 Chronicles* 6:37 (6:52)).
+Of the man himself, we know only his place in the family. It goes back to [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], son of [[ʾAharon|ʾAhăřon]], the first **kohén**. ʾĂḥītūv is the son of [[ʾAmaryah-fils-de-Merayot|ʾĂmařyāh]] and the grandson of [[Merayot|Məřāyōth]] (*1 Chronicles* 5:33 (6:7)). A second list gives the same names in the same order (*1 Chronicles* 6:37 (6:52)).
 
 ## Names that repeat themselves
 
-He must not be confused with another [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥītūv]], grandson of ʿÉlī, who belongs to the family of the **kohănīm** of Shiloh (*1 Samuel* 14:3).
+He must not be confused with another [[ʾAḥituv-fils-de-Pineḥas|ʾĂḥītūv]], grandson of [[ʿEli-kohen-à-Shiloh|ʿÉlī]], who belongs to the family of the **kohănīm** of [[Shiloh]] (*1 Samuel* 14:3).
 
-Further on in the list of *1 Chronicles*, the same series comes back: an [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], son of an ʾĂmařyāh, is the father of a Tsādōq (*1 Chronicles* 5:37-38 (6:11-12)). In this family, a child was often given the name of an ancestor.
+Further on in the list of *1 Chronicles*, the same series comes back: an [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], son of an [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], is the father of a [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Chronicles* 5:37-38 (6:11-12)). In this family, a child was often given the name of an ancestor.
 
 ## See also
 

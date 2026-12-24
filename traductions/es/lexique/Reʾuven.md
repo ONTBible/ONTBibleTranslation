@@ -11,21 +11,21 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Řəʾūvén* / רְאוּבֵן) — *řəʾū bén*: ==¡vean, un hijo!== Es primero el nombre del primogénito de [[Léʾāh]], la que decía que **YHWH** había visto su doblegamiento (*Génesis* 29:32). Luego el nombre pasa del hombre, [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], a sus descendientes: ==una tribu, establecida al oriente del [[Yařdén]]==.
 
 ## El país de los rebaños
 
-Al final del desierto, los hijos de Řəʾūvén y los hijos de Gad tienen ==mucho ganado, muchísimo==. Miran el país de Yaʿzéř y el país de [[Gilʿād]], «*y he aquí: el lugar era un lugar de rebaños*» (*Números* 32:1). Piden quedarse allí, de este lado del río. [[Moshèh]] ve en ello primero una deserción, y ellos prometen pasar armados delante de sus hermanos hasta que el país sea tomado. Cumplirán su palabra, y volverán.
+Al final del desierto, los hijos de Řəʾūvén y los hijos de Gad tienen ==mucho ganado, muchísimo==. Miran el país de [[Yaʿzer|Yaʿzéř]] y el país de [[Gilʿād]], «*y he aquí: el lugar era un lugar de rebaños*» (*Números* 32:1). Piden quedarse allí, de este lado del río. [[Moshèh]] ve en ello primero una deserción, y ellos prometen pasar armados delante de sus hermanos hasta que el país sea tomado. Cumplirán su palabra, y volverán.
 
-*Números* 32:37-38 da la lista de las ciudades que reconstruyen. Un rey de [[Mōʾāv]], Mesha, nombra dos de ellas en una piedra grabada en el siglo IX antes de nuestra era: Baʿal-Məʿōn y Qiřyāthayim. Dice haberlas construido él. Habla de la gente de Gad, instalada en el país desde hace mucho tiempo; ==no nombra a Řəʾūvén==.
+*Números* 32:37-38 da la lista de las ciudades que reconstruyen. Un rey de [[Mōʾāv]], Mesha, nombra dos de ellas en una piedra grabada en el siglo IX antes de nuestra era: [[Baʿal-Meʿon|Baʿal-Məʿōn]] y [[Qiryatayim|Qiřyāthayim]]. Dice haberlas construido él. Habla de la gente de Gad, instalada en el país desde hace mucho tiempo; ==no nombra a Řəʾūvén==.
 
-Dāthān y ʾĂvīřām, que se levantan con [[Qořaḥ]] contra Moshèh, son de esta tribu (*Números* 16:1).
+[[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], que se levantan con [[Qořaḥ]] contra [[Mosheh|Moshèh]], son de esta tribu (*Números* 16:1).
 
 ## Un altar al borde del río
 
-Al volver, con Gad y la media tribu de [[Menashsheh|Mənashshèh]], construyen cerca del [[Yařdén]] ==un gran altar, hecho para ser visto== (*Josué* 22:10). Las otras tribus creen que es una rebelión y se reúnen para la guerra. Envían a Pīnəḥās el **kohén** a pedir cuentas.
+Al volver, con Gad y la media tribu de [[Menashsheh|Mənashshèh]], construyen cerca del [[Yařdén]] ==un gran altar, hecho para ser visto== (*Josué* 22:10). Las otras tribus creen que es una rebelión y se reúnen para la guerra. Envían a [[Pinḥas|Pīnəḥās]] el **kohén** a pedir cuentas.
 
 La respuesta es un temor: que más tarde los hijos de la otra orilla digan a los suyos «*ustedes no tienen parte en **YHWH***», porque un río los separa. El altar no es para sacrificar; está ahí ==para dar testimonio==. Y lo nombran así: «*porque es testigo entre nosotros de que **YHWH** es el **ʾĔlohīm***» (*kī ʿéd hūʾ bénothénū kī YHWH hā-ʾĔlohīm* / כִּי עֵד הוּא בֵּינֹתֵינוּ כִּי יְהוָה הָאֱלֹהִים), *Josué* 22:34.
 
@@ -35,7 +35,7 @@ El canto de [[Devorah|Dəvōřāh]] le reprocha haber deliberado sin venir: «*e
 
 Luego el canto repite el reproche, ==cambiando una sola letra==: los *ḥiqəqé lév*, las ==resoluciones== del **lév**, pasan a ser *ḥiqřé lév*, unas ==deliberaciones== del **lév**. Lo que estaba decidido ya solo se discute.
 
-«Entre los cercados» traduce *bén ha-mishpəthayim*. La palabra es rara, y su sentido no es seguro. *Génesis* 49:14 la emplea para Yissākhāř acostado.
+«Entre los cercados» traduce *bén ha-mishpəthayim*. La palabra es rara, y su sentido no es seguro. *Génesis* 49:14 la emplea para [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] acostado.
 
 Y *Deuteronomio* 33:6 le dice solamente: «*que Řəʾūvén viva, y que no muera*».
 

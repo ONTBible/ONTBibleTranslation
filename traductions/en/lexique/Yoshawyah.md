@@ -8,13 +8,13 @@
 - *w*: as in “week”, with rounded lips.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yōshawyāh* / יוֹשַׁוְיָה). We do not know what this name means. It ends with *Yāh*, a short form of **YHWH**.
 
 ## The second son of ʾÈlnāʿam
 
-Yōshawyāh came to fight for Dāwid with his brother [[Yerivay|Yəřīvay]]. Their father is called [[ʾElnaʿam|ʾÈlnāʿam]]. The list of the strong men places them between an ʾĔlīʾél with a strange surname and a man of Mōʾāv (*1 Chronicles* 11:46).
+Yōshawyāh came to fight for [[Dawid|Dāwid]] with his brother [[Yerivay|Yəřīvay]]. Their father is called [[ʾElnaʿam|ʾÈlnāʿam]]. The list of the strong men places them between an [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] with a strange byname and a man of [[Moʾav|Mōʾāv]] (*1 Chronicles* 11:46).
 
 The name Yōshawyāh exists nowhere else. Its meaning has been lost. So has his village: for the two brothers, the verse gives only the father.
 

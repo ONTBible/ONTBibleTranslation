@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿAzzūř* / עַזּוּר) viene probablemente de *ʿāzař*, «ayudar»: el que es ayudado, o el que ayuda.
 
 ## Un hombre de Givʿōn
 
-ʿAzzūř es el padre de [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], de la ciudad de Givʿōn (*Jeremías* 28:1). Ese hijo anuncia, en nombre de **YHWH**, que el yugo de Bāvèl está roto y que los exiliados volverán dentro de dos años.
+ʿAzzūř es el padre de [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]], de la ciudad de [[Givʿon|Givʿōn]] (*Jeremías* 28:1). Ese hijo anuncia, en nombre de **YHWH**, que el yugo de [[Bavel|Bāvèl]] está roto y que los exiliados volverán dentro de dos años.
 
-[[Yirmeyahu|Yiřməyāhū]] llevaba un yugo de madera sobre el cuello. Ḥănanyāh se lo arranca y lo rompe delante de todos. Yiřməyāhū le responde que **YHWH** no lo ha enviado, y Ḥănanyāh muere ese mismo año. Del padre solo se sabe el nombre.
+[[Yirmeyahu|Yiřməyāhū]] llevaba un yugo de madera sobre el cuello. [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] se lo arranca y lo rompe delante de todos. [[Yirmeyahu|Yiřməyāhū]] le responde que **YHWH** no lo ha enviado, y [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] muere ese mismo año. Del padre solo se sabe el nombre.
 
 ## Ver también
 

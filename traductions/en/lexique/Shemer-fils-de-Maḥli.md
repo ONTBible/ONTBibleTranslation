@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shèmèř* / שֶׁמֶר). The name is close to the verb *shāmař*, to keep.
 
 ## Near the source of the family
 
-Shèmèř is almost at the top of the list. Above him, there are only four names left: [[Maḥli-fils-de-Mushi|Maḥlī]], Mūshī, Məřāřī and Léwī (*1 Chronicles* 6:31-32 (6:46-47)). Below come [[Bani-fils-de-Shemer|Bānī]], his son, and all the rest down to the singer ʾÉthān.
+Shèmèř is almost at the top of the list. Above him, there are only four names left: [[Maḥli-fils-de-Mushi|Maḥlī]], [[Mushi|Mūshī]], [[Merari|Məřāřī]] and [[Lewi-fils-de-Yaʿaqov|Léwī]] (*1 Chronicles* 6:31-32 (6:46-47)). Below come [[Bani-fils-de-Shemer|Bānī]], his son, and all the rest down to the singer [[ʾEtan-fils-de-Qishi|ʾÉthān]].
 
-Another [[Shemer-proprietaire-de-la-montagne|Shèmèř]] is better known: he sold the mountain where the city of Shoməřōn was built (*1 Kings* 16:24).
+Another [[Shemer-proprietaire-de-la-montagne|Shèmèř]] is better known: he sold the mountain where the city of [[Shomron|Shoməřōn]] was built (*1 Kings* 16:24).
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsūř* / צוּר). The name means “rock”.
 
 ## A leader of Midyān
 
-Tsūř is at the head of several clans of Midyān. His daughter [[Kozbi|Kozbī]] is killed in the camp of Yisřāʾél, at the same time as Zimřī (*Numbers* 25:15).
+Tsūř is at the head of several clans of [[Midyan|Midyān]]. His daughter [[Kozbi|Kozbī]] is killed in the camp of [[Yisraʾel|Yisřāʾél]], at the same time as [[Zimri-fils-de-Saluʾ|Zimřī]] (*Numbers* 25:15).
 
-Shortly after, war breaks out. Five **məlākhīm** of Midyān, men who reign there, die in battle, and one of them is called [[Tsur-melekh-de-Midyan|Tsūř]] (*Numbers* 31:8). Is he Kozbī's father? It is quite possible, for the country, the name and the moment are the same. But the text does not make the connection.
+Shortly after, war breaks out. Five **məlākhīm** of [[Midyan|Midyān]], men who reign there, die in battle, and one of them is called [[Tsur-melekh-de-Midyan|Tsūř]] (*Numbers* 31:8). Is he [[Kozbi|Kozbī]]'s father? It is quite possible, for the country, the name and the moment are the same. But the text does not make the connection.
 
 ## See also
 

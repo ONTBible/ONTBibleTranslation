@@ -6,15 +6,15 @@
 
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Pèlèth* / פֶּלֶת). We do not know what this name means.
 
 ## A father in a list of rebels
 
-The story of Qořaḥ's revolt opens with the names of four men, and each is followed by the name of his father. For [[ʾOn|ʾŌn]], this father is Pèlèth, of the tribe of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Numbers* 16:1).
+The story of [[Qoraḥ|Qořaḥ]]'s revolt opens with the names of four men, and each is followed by the name of his father. For [[ʾOn|ʾŌn]], this father is Pèlèth, of the tribe of [[Reʾuven|Řəʾūvén]] (*Numbers* 16:1).
 
-His son leaves the story at once, and Pèlèth with him. We know neither his age nor what he thought of the revolt. Another [[Pelet-fils-de-Yonatan|Pèlèth]], of the tribe of Yəhūdāh, is named in *1 Chronicles* 2:33.
+His son leaves the story at once, and Pèlèth with him. We know neither his age nor what he thought of the revolt. Another [[Pelet-fils-de-Yonatan|Pèlèth]], of the tribe of [[Yehudah|Yəhūdāh]], is named in *1 Chronicles* 2:33.
 
 ## See also
 

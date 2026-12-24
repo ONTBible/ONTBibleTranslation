@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) significa «don de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Su vecino se llama casi como él
 
-«*Mattanyāh, Mattənay*»: en el versículo hebreo, los dos nombres se siguen (*Esdras* 10:37). [[Mattenay-de-la-seconde-famille-de-Bani|El segundo]] es una forma corta del primero. Los dos son de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]. ¿Eran parientes cercanos? El libro no dice nada de ello.
+«*Mattanyāh, [[Mattenay-de-la-seconde-famille-de-Bani|Mattənay]]*»: en el versículo hebreo, los dos nombres se siguen (*Esdras* 10:37). [[Mattenay-de-la-seconde-famille-de-Bani|El segundo]] es una forma corta del primero. Los dos son de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]]. ¿Eran parientes cercanos? El libro no dice nada de ello.
 
 Mattanyāh es el décimo de esta familia. Es también el cuarto de ese nombre en la lista de los hombres casados con extranjeras.
 

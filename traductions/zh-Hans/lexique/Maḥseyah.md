@@ -1,0 +1,31 @@
+# Maḥséyāh
+
+## 读音
+
+*maḥ-sê-YA*——重音在 *YA*。
+
+- *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
+- *h*：在词尾，不发音。
+
+## **Shém**（名字）
+
+（*Maḥséyāh* / מַחְסֵיָה）的意思是“Yāh 是避难处”。*Yāh* 是 **YHWH** 的简短形式。*maḥsèh* 就是暴雨来的时候，人跑去躲避的地方。
+
+## 两兄弟的祖父
+
+Maḥséyāh 是 [[Neriyyahu|Néřiyyāh]] 的父亲。他有两个孙子和 [[Yirmeyahu|Yiřməyāhū]] 亲近，说到其中一个，又说到另一个的时候，都提到了他。
+
+[[Barukh|Bāřūkh]] 接过 [[ʿAnatot|ʿĂnāthōth]] 那块田的买契。当着见证人，他的名字写得完整，一直写到祖父（*耶利米书* 32:12）。[[Serayah-fils-de-Neriyyah|Səřāyāh]] 则陪同 **mèlèkh** 去 [[Bavel|Bāvèl]]。他带着一卷书，要在那里诵读，然后绑上石头扔进 [[Prat|Pəřāth]]（*耶利米书* 51:59-63）。
+
+## 另见
+
+儿子：[[Neriyyahu|Néřiyyāh]]。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现两次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מַחְסֵיָה 条。
+
+## Source
+
+4271 · מַחְסֵיָה

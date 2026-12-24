@@ -4,37 +4,42 @@
 
 *ha-YA* — el acento va en *YA*.
 
-- *h*: un soplo de verdad, como en el inglés *house*. No es muda.
+- *h*: en español calla; aquí sopla, como en el inglés *house*. No es la *j* de «jamón»: no raspa.
+- *y*: suave, como la *i* de «bien».
 
 ## Lo que dice la palabra
 
-**ʾĔlohīm** toma polvo del suelo, modela con él al **ʾādām**, y sopla en su nariz. «*Y el **ʾādām** llegó a ser una* **nèfèsh** *viva*» (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה), Génesis 2:7.
+**ʾĔlohīm** toma polvo del suelo, modela con él al **ʾādām** y le sopla en la nariz. «*Y el **ʾādām** se volvió una* **nèfèsh** *viva*» (*wa-yəhī hā-ʾādām lə-nèfèsh ḥayyāh* / וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה), Génesis 2:7.
 
-El verbo es *hāyāh* (הָיָה). Se traduce a menudo por «ser». ==Dice primero suceder, advenir, llegar a ser.== Es uno de los verbos más frecuentes de la Biblia hebrea: 3560 usos. Solo «decir» vuelve más a menudo.
+El verbo es *hāyāh* (הָיָה). Se traduce a menudo por «ser». ==Pero lo primero que dice es suceder, llegar, volverse.== Es uno de los verbos más frecuentes de la Biblia hebrea: 3560 usos. Solo «decir» vuelve más a menudo.
 
-## Por qué «ser» no basta
+En español decimos *se hizo de noche*. Nadie la hizo. Antes no estaba, y ya está. *Hāyāh* se parece a eso.
 
-El hebreo no necesita un verbo para decir «es». Pone las palabras una al lado de la otra: *ʿāfāř ʾattāh* (עָפָר אַתָּה), «polvo, tú» (Génesis 3:19).
+## ¿Es o está? El hebreo calla
 
-Cuando *hāyāh* aparece, trae, pues, otra cosa. A menudo es ==un cambio==. Seguido de la pequeña preposición *lə-*, significa «llegar a ser». En el Jardín, el **ʾīsh** y la **ʾishshāh** «*llegan a ser un* **bāsār** **ʾèḥād**» (*wə-hāyū lə-vāsāř ʾèḥād* / וְהָיוּ לְבָשָׂר אֶחָד), Génesis 2:24.
+El español tiene dos verbos, *ser* y *estar*, y obliga a elegir. El hebreo, para decir «es» o «está», no necesita ninguno. Pone las palabras una al lado de la otra: *ʿāfāř ʾattāh* (עָפָר אַתָּה), «polvo, tú» (Génesis 3:19).
 
-A veces es solamente ==un momento del pasado==. «*La **ʾèřèts** estaba* thohū wā-vohū» (*hāyəthāh* / הָיְתָה), Génesis 1:2 — el verbo dice solamente cómo estaban las cosas. Lo mismo para la serpiente, que «*era*» más astuta que los demás animales (Génesis 3:1). Aquí, «ser» o «estar» es una buena traducción.
+Por eso, cuando *hāyāh* aparece, trae otra cosa. A menudo es ==un cambio==. Con la pequeña preposición *lə-* detrás, significa «volverse, llegar a ser». En el Jardín, el **ʾīsh** y la **ʾishshāh** «*llegan a ser un* **bāsār** **ʾèḥād**» (*wə-hāyū lə-vāsāř ʾèḥād* / וְהָיוּ לְבָשָׂר אֶחָד), Génesis 2:24.
 
-## «Y advino»
+Otras veces es solamente ==un momento del pasado==. «*La **ʾèřèts** estaba* thohū wā-vohū» (*hāyəthāh* / הָיְתָה), Génesis 1:2 — el verbo dice cómo estaban las cosas, y nada más. Lo mismo con la serpiente, que «*era*» más astuta que los demás animales (Génesis 3:1). Ahí sí bastan «estaba» y «era». Quien escoge entre los dos es el traductor.
 
-Una forma de este verbo vuelve 782 veces: *wa-yəhī* (וַיְהִי), «y advino». Un narrador la emplea para abrir una escena o hacer avanzar el tiempo. «Y advino, después de estas cosas…» Se pasa la página.
+## «Y sucedió»
 
-El primer relato de la Biblia hebrea avanza a su ritmo.
+Una forma de este verbo vuelve 782 veces: *wa-yəhī* (וַיְהִי), «y sucedió». El que cuenta la emplea para abrir una escena o hacer correr el tiempo. «Y sucedió, después de estas cosas…» Se pasa la página.
 
-- «*¡Que la luz advenga!*» (*yəhī ʾōř* / יְהִי אוֹר), y la luz advino (Génesis 1:3).
+El primer relato de la Biblia hebrea avanza a ese ritmo.
+
+- «*¡Que se haga luz!*» (*yəhī ʾōř* / יְהִי אוֹר), y se hizo luz (Génesis 1:3).
 - «*Y así fue*» (*wa-yəhī khén* / וַיְהִי כֵן), Génesis 1:7.
-- «*Hubo una tarde, hubo una mañana*» (*wa-yəhī ʿèřèv wa-yəhī voqèř* / וַיְהִי עֶרֶב וַיְהִי בֹקֶר), Génesis 1:5.
+- «*Anocheció, amaneció*» (*wa-yəhī ʿèřèv wa-yəhī voqèř* / וַיְהִי עֶרֶב וַיְהִי בֹקֶר), Génesis 1:5. Palabra por palabra: hubo anochecer, hubo mañana.
 
-Cada vez, algo no estaba ahí, y helo aquí.
+Cada vez, algo no estaba, y ahora está.
 
 ## En la zarza
 
-Moshèh pregunta qué nombre dar al que lo envía. La respuesta está hecha de este verbo, en primera persona: «*ʾÈhyèh ʾăshèř ʾèhyèh*» (אֶהְיֶה אֲשֶׁר אֶהְיֶה), Éxodo 3:14. Se puede traducir «soy quien soy», o «seré quien seré». El hebreo permite los dos.
+[[Mosheh|Moshèh]] pregunta qué nombre dar al que lo envía. La respuesta está hecha con este verbo, en primera persona: «*ʾÈhyèh ʾăshèř ʾèhyèh*» (אֶהְיֶה אֲשֶׁר אֶהְיֶה), Éxodo 3:14.
+
+Mucha gente lo ha oído así: «Yo soy el que soy». Pero en la Biblia de Ferrara, que unos judíos salidos de España tradujeron palabra por palabra e imprimieron en 1553, se lee: «Seré el que seré». ==El hebreo permite los dos.==
 
 En el versículo siguiente viene el Nombre, **YHWH**, cuyo sonido recuerda el verbo. ==El texto mismo acerca los dos.== Sobre el origen del Nombre, los estudiosos discuten todavía.
 
@@ -43,6 +48,7 @@ En el versículo siguiente viene el Nombre, **YHWH**, cuyo sonido recuerda el ve
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 3560 usos y los 782 *wa-yəhī* están contados allí uno por uno.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada הָיָה: suceder, producirse, llegar a ser, ser.
 - [*Gesenius' Hebrew Grammar*](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/141), editada por Kautzsch y traducida por Cowley, párrafo 141, letras *g* e *i*: *hāyāh* conserva a menudo toda su fuerza, llegar a ser, advenir, pero en Génesis 1:2 y 3:1 no hace más que situar un estado en el pasado, y a veces se acerca al simple «ser».
+- [Biblia de Ferrara](https://archive.org/details/biblia-de-ferrara_202206), Éxodo 3:14, leída en una reimpresión digitalizada, con la ortografía modernizada.
 
 ## Formes
 

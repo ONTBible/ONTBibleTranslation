@@ -9,15 +9,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, se oye: un soplo ligero.
 
-## El shém
+## El **Shém**
 
 (*Ḥèftsī-Vāh* / חֶפְצִי־בָהּ). El nombre significa «mi placer está en ella».
 
 ## Un nombre dado también a una ciudad
 
-Ḥèftsī-Vāh es la **ʾishshāh** de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Su hijo [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] llega a ser **mèlèkh** a los doce años y reina cincuenta y cinco años en Yəřūshālayim. En esa ocasión el texto da el nombre de la madre (*2 Reyes* 21:1). No dice nada más de ella.
+Ḥèftsī-Vāh es la **ʾishshāh** de [[Ḥizqiyyahu|Ḥizqiyyāhū]]. Su hijo [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] llega a ser **mèlèkh** a los doce años y reina cincuenta y cinco años en [[Yerushalayim|Yəřūshālayim]]. En esa ocasión el texto da el nombre de la madre (*2 Reyes* 21:1). No dice nada más de ella.
 
-El libro de *Isaías* retoma estas palabras para Yəřūshālayim. Ya no la llamarán «Abandonada». «*Te llamarán Ḥèftsī-Vāh*», porque **YHWH** encuentra placer en ti (*Isaías* 62:4).
+El libro de *Isaías* retoma estas palabras para [[Yerushalayim|Yəřūshālayim]]. Ya no la llamarán «Abandonada». «*Te llamarán Ḥèftsī-Vāh*», porque **YHWH** encuentra placer en ti (*Isaías* 62:4).
 
 ## Ver también
 

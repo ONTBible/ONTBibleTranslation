@@ -8,7 +8,7 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾOtsèm* / אֹצֶם). No se sabe qué significa este nombre.
 
@@ -16,7 +16,7 @@
 
 Solo dos hombres se llaman así en la Biblia, y están en el mismo capítulo. El primero es [[ʾOtsem-fils-de-Yishay|un hermano de Dāwid]] (*1 Crónicas* 2:15). El segundo es este, cuarto hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Crónicas* 2:25).
 
-En la lista, el hermano de Dāwid viene primero. Pero este vivió mucho antes: es el nieto de Ḥètsřōn, un antepasado lejano de Dāwid.
+En la lista, el hermano de [[Dawid|Dāwid]] viene primero. Pero este vivió mucho antes: es el nieto de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], un antepasado lejano de [[Dawid|Dāwid]].
 
 ## Ver también
 

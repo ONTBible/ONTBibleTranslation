@@ -9,13 +9,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yoshbəqāshāh* / יׇשְׁבְּקָשָׁה): we do not know what this name means. No one else bears it.
 
 ## The seventeenth turn
 
-Yoshbəqāshāh is the eleventh of the fourteen sons of [[Heman-le-chanteur|Hémān]], a leader of song in Dāwid's time (*1 Chronicles* 25:4). Like his brothers, he is trained to sing to **YHWH**. In all, 288 men know this craft (*1 Chronicles* 25:7). They are divided into twenty-four groups of twelve. His comes seventeenth (*1 Chronicles* 25:24).
+Yoshbəqāshāh is the eleventh of the fourteen sons of [[Heman-le-chanteur|Hémān]], a leader of song in [[Dawid|Dāwid]]'s time (*1 Chronicles* 25:4). Like his brothers, he is trained to sing to **YHWH**. In all, 288 men know this craft (*1 Chronicles* 25:7). They are divided into twenty-four groups of twelve. His comes seventeenth (*1 Chronicles* 25:24).
 
 ## See also
 

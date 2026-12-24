@@ -10,9 +10,9 @@
 
 ## El juramento en la montaña
 
-Son doscientos, y han visto a las hijas de los hombres. Su jefe duda: teme cargar solo con la falta. «*Juremos todos*», responden, y se ligan por un juramento en la cumbre del Ḥeřmōn. Así abre 1 Henoc la historia de los **ʿīřīn** (6:1-6), y ==su jefe se llama Shemiḥazah==.
+Son doscientos, y han visto a las hijas de los hombres. Su jefe duda: teme cargar solo con la falta. «*Juremos todos*», responden, y se ligan por un juramento en la cumbre del [[Ḥermon|Ḥèřmōn]]. Así abre 1 Henoc la historia de los **ʿīřīn** (6:1-6), y ==su jefe se llama Shemiḥazah==.
 
-## El shém
+## El **Shém**
 
 El nombre es arameo, y los fragmentos de Qumrán lo escriben שמיחזה. Se reconocen en él *shəmī* (שְׁמִי), ==mi **shém**==, y *ḥāzāh* (חָזָה), ==ver==. Józef Milik, que editó esos fragmentos, lo traduce: ==«mi **Shém** ha visto»==.
 
@@ -24,7 +24,7 @@ Es ==el jefe de los **ʿīřīn**== que dejaron su guardia. La lista de los jefe
 
 Su nombre deja oír *ḥāzāh*, y ese verbo tiene peso. Es el de la visión del **nāvīʾ**, el *ḥāzōn*, y el del **ḥozèh**.
 
-Y 1 Henoc opone dos maneras de ver. Ḥănōkh cuenta una visión «*que los ángeles me mostraron*» (1:2). Los descendidos, en cambio, «*vieron*» a las hijas de los hombres y las desearon (6:2). Luego Ḥănōkh debe decirles: «*estaban en el cielo, pero todavía no se les habían revelado todos los misterios*», y lo que sabían, lo entregaron a las mujeres (16:3). ==Uno recibe lo que se le muestra, los otros toman.== El libro no lo relaciona con el nombre de su jefe; es el verbo escondido en ese nombre el que hace pensar en ello.
+Y 1 Henoc opone dos maneras de ver. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] cuenta una visión «*que los ángeles me mostraron*» (1:2). Los descendidos, en cambio, «*vieron*» a las hijas de los hombres y las desearon (6:2). Luego [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] debe decirles: «*estaban en el cielo, pero todavía no se les habían revelado todos los misterios*», y lo que sabían, lo entregaron a las mujeres (16:3). ==Uno recibe lo que se le muestra, los otros toman.== El libro no lo relaciona con el nombre de su jefe; es el verbo escondido en ese nombre el que hace pensar en ello.
 
 En el libro de los **gibbarayaʾ**, es padre. Sus dos hijos, [[ʾOhyah]] y [[Hahyah]], tienen sueños que los despiertan, y es a él a quien corren a contárselos.
 

@@ -7,14 +7,14 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Malkī-Tsèdèq* / מַלְכִּי־צֶדֶק). Dos palabras: *mèlèkh*, el rey, y **tsèdèq**, el orden justo. ¿Cómo unirlas? Hay dos maneras.
 
 - ==Mi rey es **tsèdèq**.== Así se construyen muchos nombres antiguos, y *Tsèdèq* podría incluso ser aquí un nombre divino de la ciudad.
 - ==Rey de **tsèdèq**.== Josefo lo entendía así en el siglo I: «*el rey justo*».
 
-Otro rey lleva un nombre construido igual: *ʾĂdonī-Tsèdèq*, rey de Yəřūshālayim (*Josué* 10:1).
+Otro rey lleva un nombre construido igual: [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]], rey de [[Yerushalayim|Yəřūshālayim]] (*Josué* 10:1).
 
 ## Pan y vino
 

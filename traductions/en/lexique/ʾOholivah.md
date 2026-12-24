@@ -8,21 +8,21 @@
 - *h*: a real breath, as in “house”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*ʾOhŏlīvāh* / אׇהֳלִיבָה). The name means “my tent is in her”. The tent calls to mind that of **YHWH**. ʾOhŏlīvāh is the image of Yəřūshālayim, the city where his temple stands.
+(*ʾOhŏlīvāh* / אׇהֳלִיבָה). The name means “my tent is in her”. The tent calls to mind that of **YHWH**. ʾOhŏlīvāh is the image of [[Yerushalayim|Yəřūshālayim]], the city where his temple stands.
 
 ## The sister who saw everything
 
-In the story that **YHWH** tells Yəḥèzqéʾl, ʾOhŏlīvāh is the younger of two sisters. The elder, [[ʾOholah|ʾOhŏlāh]], represents Shoməřōn. She ran after the men of ʾAshshūř, and they killed her.
+In the story that **YHWH** tells [[Yeḥezqeʾl|Yəḥèzqéʾl]], ʾOhŏlīvāh is the younger of two sisters. The elder, [[ʾOholah|ʾOhŏlāh]], represents [[Shomron|Shoməřōn]]. She ran after the men of [[ʾAssur|ʾAshshūř]], and they killed her.
 
 ʾOhŏlīvāh saw everything. She does worse (*Ezekiel* 23:11).
 
 ## Portraits on a wall
 
-One day, she sees men drawn on a wall: Kasdīm, the people of Bāvèl, painted in red, with a belt around their waists and a wide turban on their heads. ==She falls in love with the portraits.== She sends **malʾākhīm**, messengers, all the way to their country (*Ezekiel* 23:14-16).
+One day, she sees men drawn on a wall: [[Kasdim|Kasdīm]], the people of [[Bavel|Bāvèl]], painted in red, with a belt around their waists and a wide turban on their heads. ==She falls in love with the portraits.== She sends **malʾākhīm**, messengers, all the way to their country (*Ezekiel* 23:14-16).
 
-They come, and soon she is disgusted with them. **YHWH** announces to her what comes next: “*I am rousing your lovers against you*”, and they will arrive from every side (*Ezekiel* 23:22). In plain words, the city that sought the friendship of Bāvèl will be taken by Bāvèl.
+They come, and soon she is disgusted with them. **YHWH** announces to her what comes next: “*I am rousing your lovers against you*”, and they will arrive from every side (*Ezekiel* 23:22). In plain words, the city that sought the friendship of [[Bavel|Bāvèl]] will be taken by [[Bavel|Bāvèl]].
 
 ## See also
 

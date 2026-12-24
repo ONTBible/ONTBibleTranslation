@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) significa «**ʾÉl** ha ayudado». **ʾÉl** es un nombre de Dios.
 
 ## Los instrumentos de Dāwid
 
-ʿĂzařʾél es uno de los ocho músicos del primer cortejo, el día en que se festeja el muro de Yəřūshālayim. Tocan «*con los instrumentos de canto de Dāwid*» (*Nehemías* 12:36). Dāwid murió hace más de quinientos años. Probablemente se trata de instrumentos como los suyos: al comienzo de la fiesta se nombran címbalos, arpas y liras (*Nehemías* 12:27).
+ʿĂzařʾél es uno de los ocho músicos del primer cortejo, el día en que se festeja el muro de [[Yerushalayim|Yəřūshālayim]]. Tocan «*con los instrumentos de canto de [[Dawid|Dāwid]]*» (*Nehemías* 12:36). [[Dawid|Dāwid]] murió hace más de quinientos años. Probablemente se trata de instrumentos como los suyos: al comienzo de la fiesta se nombran címbalos, arpas y liras (*Nehemías* 12:27).
 
 ## Ver también
 

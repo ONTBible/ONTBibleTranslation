@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Naʿămān* / נַעֲמָן). El nombre significa «agradable». Un general de ʾĂřām, curado de su enfermedad de la piel en el Yařdén, lo lleva también (*2 Reyes* 5:1-14).
+(*Naʿămān* / נַעֲמָן). El nombre significa «agradable». Un general de [[ʾAram|ʾĂřām]], curado de su enfermedad de la piel en el [[Yarden|Yařdén]], lo lleva también (*2 Reyes* 5:1-14).
 
 ## ¿Hijo o nieto?
 
-Naʿămān es el quinto de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] en la lista de la partida hacia Mitsřayim (*Génesis* 46:21).
+Naʿămān es el quinto de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] en la lista de la partida hacia [[Mitsrayim|Mitsřayim]] (*Génesis* 46:21).
 
-En otro lugar, un [[Naʿaman-fils-de-Belaʿ|Naʿămān]] es hijo de Bèlaʿ, y por tanto nieto de Binyāmin, y tiene su clan (*Números* 26:40). ¿Es el mismo? En *1 Crónicas* 8:2, ninguno de los cinco hijos de Binyāmin se llama Naʿămān. Se ha propuesto reconocerlo en el cuarto, Nōḥāh, pero los dos nombres se parecen poco.
+En otro lugar, un [[Naʿaman-fils-de-Belaʿ|Naʿămān]] es hijo de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], y por tanto nieto de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], y tiene su clan (*Números* 26:40). ¿Es el mismo? En *1 Crónicas* 8:2, ninguno de los cinco hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] se llama Naʿămān. Se ha propuesto reconocerlo en el cuarto, [[Noḥah-fils-de-Binyamin|Nōḥāh]], pero los dos nombres se parecen poco.
 
 ## Ver también
 

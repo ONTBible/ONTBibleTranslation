@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Givʿāʾ* / גִּבְעָא). El nombre significa «colina».
 
 ## Probablemente una aldea
 
-De [[Shewaʾ|Shəwāʾ]] se dice que es «*padre de Makhbénāh y padre de Givʿāʾ*» (*1 Crónicas* 2:49). Se podría leer ahí el nombre de una hija. Pero en este capítulo, «padre de» introduce muy a menudo un lugar.
+De [[Shewaʾ|Shəwāʾ]] se dice que es «*padre de [[Makhbenah|Makhbénāh]] y padre de Givʿāʾ*» (*1 Crónicas* 2:49). Se podría leer ahí el nombre de una hija. Pero en este capítulo, «padre de» introduce muy a menudo un lugar.
 
-Una ciudad de Yəhūdāh se llama Givʿāh, «la colina», en el mismo grupo que Māʿōn y Zīf (*Josué* 15:55-57). Los nombres vecinos de la lista vienen de ese rincón del país. Givʿāʾ es, pues, probablemente esa aldea, que Shəwāʾ habría fundado.
+Una ciudad de [[Yehudah|Yəhūdāh]] se llama [[Givʿah-ville-de-Yehudah|Givʿāh]], «la colina», en el mismo grupo que [[Maʿon-fils-de-Shammay|Māʿōn]] y [[Zif|Zīf]] (*Josué* 15:55-57). Los nombres vecinos de la lista vienen de ese rincón del país. Givʿāʾ es, pues, probablemente esa aldea, que [[Shewaʾ|Shəwāʾ]] habría fundado.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה) means “**YHWH** has adorned himself”, as one puts on jewels.
 
 ## The eighteenth
 
-ʿĂdāyāh comes after [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:39). Seventeen men of this family are named before him, nine after him. All of them have married women from other peoples. Another [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh]] has already been noted for the same reason, he too among sons of Bānī (*Ezra* 10:29). The book counts them separately.
+ʿĂdāyāh comes after [[Natan-de-la-seconde-famille-de-Bani|Nāthān]], in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:39). Seventeen men of this family are named before him, nine after him. All of them have married women from other peoples. Another [[ʿAdayah-de-la-premiere-famille-de-Bani|ʿĂdāyāh]] has already been noted for the same reason, he too among sons of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Ezra* 10:29). The book counts them separately.
 
 ## The same name
 

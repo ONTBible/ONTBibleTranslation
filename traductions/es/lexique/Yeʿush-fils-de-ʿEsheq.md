@@ -9,19 +9,19 @@
 - *u*: como en «luna».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). El nombre significa probablemente «él viene en auxilio».
 
 ## El segundo hijo
 
-Yəʿūsh tiene por padre a ʿÉshèq, el hermano de [[ʾAtsel|ʾĀtsél]]. Se lo nombra entre [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], el primogénito, y [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]] (*1 Crónicas* 8:39). La familia es de Binyāmin.
+Yəʿūsh tiene por padre a [[ʿEsheq|ʿÉshèq]], el hermano de [[ʾAtsel|ʾĀtsél]]. Se lo nombra entre [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], el primogénito, y [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]] (*1 Crónicas* 8:39). La familia es de [[Binyamin|Binyāmin]].
 
-El nombre es antiguo. [[Yeʿush-fils-de-ʿEsaw|Un hijo de ʿÉsāw]] lo llevaba, en tiempos de Yaʿăqov (*Génesis* 36:5). [[Yeʿush-fils-de-Bilhan|Otro hombre de Binyāmin]] se llama igual, un capítulo antes (*1 Crónicas* 7:10).
+El nombre es antiguo. [[Yeʿush-fils-de-ʿEsaw|Un hijo de ʿÉsāw]] lo llevaba, en tiempos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Génesis* 36:5). [[Yeʿush-fils-de-Bilhan|Otro hombre de Binyāmin]] se llama igual, un capítulo antes (*1 Crónicas* 7:10).
 
 ## Ver también
 
-Su casa: [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], su padre.
+Su casa: [[ʿEsheq|ʿÉshèq]], su padre.
 
 Sus hermanos: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] y [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]].
 

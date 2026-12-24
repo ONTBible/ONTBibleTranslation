@@ -6,7 +6,7 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Kālév* / כָּלֵב) — la palabra es casi la del ==perro==, *kèlèv* (כֶּלֶב). Los diccionarios hacen de ellas dos palabras, pero el oído las acerca. Dos lecturas se sostienen, y la ONT no decide:
 
@@ -15,13 +15,13 @@
 
 ## El hombre que vio Ḥèvřōn
 
-Es hijo de Yəfunnèh, de la tribu de [[Yehudah|Yəhūdāh]] (*Números* 13:6). Moshèh lo envía con otros once a explorar el país. Suben por el [[Nègèv]] hasta [[Ḥèvřōn]]. Allí viven ʾĂḥīman, Shéshay y Talmay, ==los hijos de [[ʿĂnāq]]== (*Números* 13:22). Vuelven después de cuarenta días con un racimo tan pesado que hacen falta dos hombres y una vara para llevarlo.
+Es hijo de [[Yefunneh-pere-de-Kalev|Yəfunnèh]], de la tribu de [[Yehudah|Yəhūdāh]] (*Números* 13:6). [[Mosheh|Moshèh]] lo envía con otros once a explorar el país. Suben por el [[Nègèv]] hasta [[Ḥèvřōn]]. Allí viven [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]], [[Sheshay|Shéshay]] y [[Talmay-fils-de-ʿAnaq|Talmay]], ==los hijos de [[ʿĂnāq]]== (*Números* 13:22). Vuelven después de cuarenta días con un racimo tan pesado que hacen falta dos hombres y una vara para llevarlo.
 
-Luego hablan. El país «*devora a los que lo habitan*»; «*vimos allí a los* **nəfīlīm**, *los hijos de ʿĂnāq; y éramos a nuestros ojos como saltamontes, y así éramos a los ojos de ellos*» (13:32-33).
+Luego hablan. El país «*devora a los que lo habitan*»; «*vimos allí a los* **nəfīlīm**, *los hijos de [[ʿAnaq|ʿĂnāq]]; y éramos a nuestros ojos como saltamontes, y así éramos a los ojos de ellos*» (13:32-33).
 
 ## Subir, subiremos
 
-Kālév hace callar al pueblo ante Moshèh:
+Kālév hace callar al pueblo ante [[Mosheh|Moshèh]]:
 
 עָלֹה נַעֲלֶה וְיָרַשְׁנוּ אֹתָהּ כִּי יָכוֹל נוּכַל לָהּ
 
@@ -41,21 +41,21 @@ Y *ʿéqèv*, «porque», es de la raíz del talón, la de [[Yaʿaqov-fils-de-Yi
 
 ## Cuarenta y cinco años después
 
-Yisřāʾél ha entrado en el país. Kālév viene a ver a Yəhōshuaʿ: «*tengo hoy ochenta y cinco años; mi fuerza es hoy la que era el día en que Moshèh me envió*» (*Josué* 14:10-11). Y pide ==la montaña misma== que había dado miedo: «*dame esta montaña; los ʿĂnāqīm están allí, y ciudades grandes y fortificadas; quizá* **YHWH** *estará conmigo*» (14:12).
+[[Yisraʾel|Yisřāʾél]] ha entrado en el país. Kālév viene a ver a [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: «*tengo hoy ochenta y cinco años; mi fuerza es hoy la que era el día en que [[Mosheh|Moshèh]] me envió*» (*Josué* 14:10-11). Y pide ==la montaña misma== que había dado miedo: «*dame esta montaña; los [[ʿAnaqim|ʿĂnāqīm]] están allí, y ciudades grandes y fortificadas; quizá* **YHWH** *estará conmigo*» (14:12).
 
-Recibe Ḥèvřōn. Y expulsa de allí ==los mismos tres nombres==: Shéshay, ʾĂḥīman y Talmay, los hijos de ʿĂnāq (*Josué* 15:14). Los nombres que los exploradores habían traído de Ḥèvřōn, cuarenta y cinco años antes, son los que él expulsa de allí.
+Recibe [[Ḥevron|Ḥèvřōn]]. Y expulsa de allí ==los mismos tres nombres==: [[Sheshay|Shéshay]], [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] y [[Talmay-fils-de-ʿAnaq|Talmay]], los hijos de [[ʿAnaq|ʿĂnāq]] (*Josué* 15:14). Los nombres que los exploradores habían traído de [[Ḥevron|Ḥèvřōn]], cuarenta y cinco años antes, son los que él expulsa de allí.
 
 ## Un hombre venido de un pueblo del país
 
-El texto lo llama también «*el Qənizzī*» (*Números* 32:12; *Josué* 14:6, 14). Pues bien, los *Qənizzī* figuran en la lista de los pueblos cuyo país se promete a [[ʾAvřām]], en *Génesis* 15:19. El hombre que se mantiene más firme en la entrada lleva, pues, el nombre de un clan ==que se contaba entre los pueblos que había que desposeer==, y es de Yəhūdāh. El texto pone los dos hechos y no los une.
+El texto lo llama también «*el Qənizzī*» (*Números* 32:12; *Josué* 14:6, 14). Pues bien, los *Qənizzī* figuran en la lista de los pueblos cuyo país se promete a [[ʾAvřām]], en *Génesis* 15:19. El hombre que se mantiene más firme en la entrada lleva, pues, el nombre de un clan ==que se contaba entre los pueblos que había que desposeer==, y es de [[Yehudah|Yəhūdāh]]. El texto pone los dos hechos y no los une.
 
-Las *Crónicas* nombran también a un Kālév hijo de Ḥètsřōn, en la genealogía de Yəhūdāh (*1 Crónicas* 2:18-19), y lo dan por padre de [[Ḥur-de-Yehudah|Ḥūř]]. ¿Es el mismo hombre, contado de otra manera? ==El texto no lo dice.==
+Las *Crónicas* nombran también a un [[Kalev-fils-de-Ḥetsron|Kālév]] hijo de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], en la genealogía de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:18-19), y lo dan por padre de [[Ḥur-de-Yehudah|Ḥūř]]. ¿Es el mismo hombre, contado de otra manera? ==El texto no lo dice.==
 
 ## Ver también
 
 El que vio con él: [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nūn]]. Lo que vieron: [[Ḥèvřōn]], los [[ʿĂnāqīm]] y [[ʿĂnāq]], los **nəfīlīm**.
 
-Su tribu: [[Yehudah|Yəhūdāh]]. El *Ḥūř* de las Crónicas: [[Ḥur-de-Yehudah|Ḥūř]].
+Su tribu: [[Yehudah|Yəhūdāh]]. El [[Ḥur-de-Yehudah|Ḥūř]] de las Crónicas: [[Ḥur-de-Yehudah|Ḥūř]].
 
 **řūaḥ**, por la «otra» que estaba con él.
 
@@ -77,4 +77,4 @@ Otra persona lo lleva.
 
 Varias personas llevan este nombre; el número 3612 es el de todas ellas.
 
-El texto hebreo cuenta aparte *kèlèv*, el perro (3611), y el lugar llamado Kalev-ʾEfratah en *1 Crónicas* 2:24 (3613).
+El texto hebreo cuenta aparte *kèlèv*, el perro (número 3611), y el lugar llamado Kālév ʾÈfřāthāh en *1 Crónicas* 2:24 (número 3613).

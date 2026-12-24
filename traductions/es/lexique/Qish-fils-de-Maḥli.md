@@ -7,19 +7,19 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
-(*Qīsh* / קִישׁ): no se sabe qué significa este nombre. El padre de Shāʾūl, el primer **mèlèkh** (rey) de Yisřāʾél, se llama también [[Qish|Qīsh]].
+(*Qīsh* / קִישׁ): no se sabe qué significa este nombre. El padre de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh** (rey) de [[Yisraʾel|Yisřāʾél]], se llama también [[Qish|Qīsh]].
 
 ## Dos hermanos, una sola descendencia
 
-Qīsh es un hombre de Léwī, de la familia de Məřāřī. Su padre es [[Maḥli-fils-de-Merari|Maḥlī]], su hermano es [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] (*1 Crónicas* 23:21).
+Qīsh es un hombre de [[Lewi|Léwī]], de la familia de [[Merari|Məřāřī]]. Su padre es [[Maḥli-fils-de-Merari|Maḥlī]], su hermano es [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] (*1 Crónicas* 23:21).
 
 El hermano muere sin hijos varones. Deja hijas, y ellas se casan con sus primos: «*los hijos de Qīsh, sus hermanos, las tomaron*» (*1 Crónicas* 23:22). «Hermanos» quiere decir aquí de la misma parentela. Las dos casas ya no son más que una, y es la de Qīsh.
 
 ## Un nombre para el sorteo
 
-[[Dawid|Dāwid]] manda sortear el orden del servicio entre las familias de Ləwiyyim. La lista pasa primero por ʾÈlʿāzāř y anota que no tenía hijos varones. Luego viene Qīsh, con [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Crónicas* 24:29). El versículo anuncia «*los hijos de Qīsh*», en plural, pero solo nombra a uno.
+[[Dawid|Dāwid]] manda sortear el orden del servicio entre las familias de [[Lewi|Ləwiyyim]]. La lista pasa primero por [[ʾElʿazar-fils-de-Maḥli|ʾÈlʿāzāř]] y anota que no tenía hijos varones. Luego viene Qīsh, con [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Crónicas* 24:29). El versículo anuncia «*los hijos de Qīsh*», en plural, pero solo nombra a uno.
 
 ## Ver también
 

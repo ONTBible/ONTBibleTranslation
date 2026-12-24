@@ -8,7 +8,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yismakhyāhū* / יִסְמַכְיָהוּ) means “**YHWH** supports”. We hear in it *sāmakh*, to lean one's hand on, to support.
 

@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) significa «Yāh ha hecho un regalo». Yāh es una forma corta de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Entre los **kohănīm**, la lista de los hombres casados con extranjeras va familia por familia. La de [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] cabe en una línea. Solo lleva dos nombres, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] y Zəvadyāh (*Esdras* 10:20).
 
-Zəvadyāh no es el [[Zevadyah-fils-de-Mikhaʾel|jefe]] del mismo nombre que volvió de Bāvèl con ʿÈzřāʾ. Aquel pertenece a otra familia, que no es una familia de **kohănīm**.
+Zəvadyāh no es el [[Zevadyah-fils-de-Mikhaʾel|jefe]] del mismo nombre que volvió de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Aquel pertenece a otra familia, que no es una familia de **kohănīm**.
 
 ## El mismo nombre
 

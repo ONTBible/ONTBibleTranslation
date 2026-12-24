@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿĪřād* / עִירָד). ==No se sabe qué significa este nombre.== Los diccionarios no dan ninguna etimología para él.
 
@@ -22,7 +22,7 @@ Es ==un eslabón==. El linaje pasa por él para llegar a [[Lamekh-fils-de-Metous
 
 ## Un nombre que se ha movido
 
-Los traductores griegos escriben *Gaïdad*. La *g* del comienzo traduce la *ʿayin*, como en «Gaza», que el hebreo escribe *ʿAzzāh*. El medio, *-dad* en lugar de *-řād*, viene probablemente de una ř leída como una d: en hebreo, ר y ד se parecen mucho.
+Los traductores griegos escriben *Gaidad*. La *g* del principio representa la *ʿayin*, como en «Gaza», que el hebreo escribe [[ʿAzzah|ʿAzzāh]]. El final, *-dad* en lugar de *-řād*, viene probablemente de una ř leída como una d: en hebreo, ר y ד se parecen mucho.
 
 ## Ver también
 

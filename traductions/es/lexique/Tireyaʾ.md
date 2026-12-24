@@ -8,13 +8,13 @@
 - *ře*: una *e* brevísima, casi comida.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Tīřəyāʾ* / תִּירְיָא). No se sabe qué significa este nombre.
 
 ## Entre Zīfāh y ʾĂsařʾél
 
-Tīřəyāʾ es el tercero de los cuatro hijos de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], en la tribu de Yəhūdāh (*1 Crónicas* 4:16). En ese rincón de la lista, la escritura es muy apretada: un padre, cuatro nombres, y se pasa a otra familia. No se encuentra ni edad, ni ciudad, ni oficio. Tīřəyāʾ no tiene ningún hijo nombrado, y nadie más en la Biblia se llama así.
+Tīřəyāʾ es el tercero de los cuatro hijos de [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 4:16). En ese rincón de la lista, la escritura es muy apretada: un padre, cuatro nombres, y se pasa a otra familia. No se encuentra ni edad, ni ciudad, ni oficio. Tīřəyāʾ no tiene ningún hijo nombrado, y nadie más en la Biblia se llama así.
 
 ## Ver también
 

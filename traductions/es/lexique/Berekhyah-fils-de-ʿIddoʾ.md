@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה). El nombre significa «Yāh bendice». *Yāh* es una forma corta de **YHWH**.
 
 ## Unas veces nombrado, otras omitido
 
-Bèřèkhyāh es el padre de [[Zekharyah-le-naviʾ|Zəkhařyāh]]. El libro de su hijo lo nombra dos veces, el segundo año del reinado de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], cuando los exiliados han vuelto de Bāvèl (*Zacarías* 1:1 y 1:7).
+Bèřèkhyāh es el padre de [[Zekharyah-le-naviʾ|Zəkhařyāh]]. El libro de su hijo lo nombra dos veces, el segundo año del reinado de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], cuando los exiliados han vuelto de [[Bavel|Bāvèl]] (*Zacarías* 1:1 y 1:7).
 
-*Esdras* 5:1 presenta al mismo Zəkhařyāh de otra manera: «*hijo de ʿIddōʾ*». Bèřèkhyāh no está ahí. En hebreo, «hijo» puede significar nieto, e ʿIddōʾ es el abuelo. El texto no explica por qué falta el padre.
+*Esdras* 5:1 presenta al mismo [[Zekharyah-le-naviʾ|Zəkhařyāh]] de otra manera: «*hijo de [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]*». Bèřèkhyāh no está ahí. En hebreo, «hijo» puede significar nieto, e [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] es el abuelo. El texto no explica por qué falta el padre.
 
 ## Ver también
 

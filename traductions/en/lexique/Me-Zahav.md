@@ -7,15 +7,15 @@
 - *h*: a real breath, as in “house”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Mé Zāhāv* / מֵי זָהָב). The name means “waters of gold”.
 
 ## At the end of a family
 
-The list of the kings of ʾĔdōm ends with a woman, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. She is the daughter of [[Matred|Matřéd]], and Matřéd is “*daughter of Mé Zāhāv*” (*Genesis* 36:39; *1 Chronicles* 1:50).
+The list of the kings of [[ʾEdom|ʾĔdōm]] ends with a woman, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. She is the daughter of [[Matred|Matřéd]], and [[Matred|Matřéd]] is “*daughter of Mé Zāhāv*” (*Genesis* 36:39; *1 Chronicles* 1:50).
 
-People usually understand that Mé Zāhāv is the father of Matřéd. But “waters of gold” also looks like a place name, and in Hebrew one can be the “daughter” of a city. The text gives nothing to decide it.
+People usually understand that Mé Zāhāv is the father of [[Matred|Matřéd]]. But “waters of gold” also looks like a place name, and in Hebrew one can be the “daughter” of a city. The text gives nothing to decide it.
 
 ## See also
 

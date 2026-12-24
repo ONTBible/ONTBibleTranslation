@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
-(*ʿĂmāsāʾ* / עֲמָשָׂא) se relaciona con *ʿāmas*, llevar una carga. Significa quizá «fardo».
+(*ʿĂmāsāʾ* / עֲמָשָׂא) se relaciona a menudo con *ʿāmas*, llevar una carga. Significaría «fardo». Pero ese verbo se escribe con otra letra. El sentido no es seguro.
 
 ## El cuarto en levantarse
 
-Unos soldados llegan a Shoməřōn con una multitud de prisioneros tomados en Yəhūdāh. Cuatro jefes de ʾÈfřayim se ponen de pie para cerrarles el paso. A ʿĂmāsāʾ se lo nombra el último (*2 Crónicas* 28:12). Su orden es clara: «*No harán entrar aquí a los cautivos*» (*2 Crónicas* 28:13). Los soldados obedecen. [[ʿAmasaʾ|Otro ʿĂmāsāʾ]], mucho antes, mandó el ejército sublevado contra Dāwid (*2 Samuel* 17:25).
+Unos soldados llegan a [[Shomron|Shoməřōn]] con una multitud de prisioneros tomados en [[Yehudah|Yəhūdāh]]. Cuatro jefes de [[ʾEfrayim|ʾÈfřayim]] se ponen de pie para cerrarles el paso. A ʿĂmāsāʾ se lo nombra el último (*2 Crónicas* 28:12). Su orden es clara: «*No harán entrar aquí a los cautivos*» (*2 Crónicas* 28:13). Los soldados obedecen. [[ʿAmasaʾ|Otro ʿĂmāsāʾ]], mucho antes, mandó el ejército sublevado contra [[Dawid|Dāwid]] (*2 Samuel* 17:25).
 
 ## Ver también
 

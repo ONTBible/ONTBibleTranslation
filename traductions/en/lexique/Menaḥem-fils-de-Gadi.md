@@ -8,23 +8,23 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ay*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Mənaḥém* / מְנַחֵם) — the participle of **nāḥam**, in the intensive form, the *piel*: ==the one who consoles==. The verb has two sides: to be seized deep inside, and to change from there. *Mənaḥém* is ==the one who takes someone else along that road==. It is the verb the father of [[Noaḥ]] uses when he names his son: “*this one will console us*” (*Genesis* 5:29). And it is the verb of *Isaiah* 40:1, *naḥămū, naḥămū ʿammī*.
 
 ## The king of Shoməřōn
 
-He is king of [[Yisřāʾél]], at the time when the northern kingdom is coming apart. Mənaḥém son of Gādī comes up from Tiřtsāh, strikes down in [[Shomron|Shoməřōn]] Shallum, who has reigned only a month, and takes his place (*2 Kings* 15:14). A city, Tifsaḥ, does not open its gates to him: he strikes it, ==and rips open the bellies of its pregnant women== (15:16). He reigns ten years, and does the **řaʿ**; the text says that he does not turn away from the failings of [[Yarovʿam|Yāřovʿām]], ==all his days== (15:18).
+He is king of [[Yisřāʾél]], at the time when the northern kingdom is coming apart. Mənaḥém son of [[Gadi|Gādī]] comes up from [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], strikes down in [[Shomron|Shoməřōn]] [[Shallum-fils-de-Yavesh|Shallum]], who has reigned only a month, and takes his place (*2 Kings* 15:14). A city, [[Tifsaḥ]], does not open its gates to him: he strikes it, ==and rips open the bellies of its pregnant women== (15:16). He reigns ten years, and does the **řaʿ**; the text says that he does not turn away from the failings of [[Yarovʿam|Yāřovʿām]], ==all his days== (15:18).
 
-Pūl, king of [[ʾAssur|ʾAshshūř]], enters the land. Mənaḥém gives him a thousand talents of silver, ==so that his hand will help him hold the **mamlākhāh**==, and he raises them from the leading men of Yisřāʾél, fifty shekels a head (15:19-20). Pūl is the other name of Tiglath-Pileser III, who reigns from 745 to 727. His annals also name ==*Menihimmu* of *Samerina*== among the kings who pay tribute. We do not know if it is the same payment.
+[[Tiglat-Pilʾeser|Pūl]], king of [[ʾAssur|ʾAshshūř]], enters the land. Mənaḥém gives him a thousand talents of silver, ==so that his hand will help him hold the **mamlākhāh**==, and he raises them from the leading men of [[Yisraʾel|Yisřāʾél]], fifty shekels a head (15:19-20). [[Tiglat-Pilʾeser|Pūl]] is the other name of Tiglath-Pileser III, who reigns from 745 to 727. His annals also name ==*Menihimmu* of *Samerina*== among the kings who pay tribute. We do not know if it is the same payment.
 
 The name says ==the one who consoles==. The story tells nothing that consoles, and does not comment on the gap.
 
 ## See also
 
-In Shoməřōn: [[Shomron|Shoməřōn]], and the empire that makes him pay, [[ʾAssur|ʾAshshūř]]. The root of his name: **nāḥam**, and [[Noaḥ]].
+In [[Shomron|Shoməřōn]]: [[Shomron|Shoməřōn]], and the empire that makes him pay, [[ʾAssur|ʾAshshūř]]. The root of his name: **nāḥam**, and [[Noaḥ]].
 
-The same **shém**, borne by another man, eight centuries later: [[Menaḥem-nourri-avec-Hērōdēs]], of the **qāhāl** of *Antiokheia*.
+The same **shém**, borne by another man, eight centuries later: [[Menaḥem-nourri-avec-Hērōdēs|Mənaḥém, brought up with Hērōdēs]], of the **qāhāl** of [[Antiokheia-de-Syrie|Antiokheia]].
 
 ## The same name
 

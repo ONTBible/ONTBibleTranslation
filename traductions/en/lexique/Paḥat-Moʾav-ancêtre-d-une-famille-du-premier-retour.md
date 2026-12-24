@@ -9,17 +9,17 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). The two words read “pit of Mōʾāv”. Mōʾāv is a country next to Yisřāʾél, on the other side of the Dead Sea. The text does not explain this strange name.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). The two words read “pit of [[Moʾav|Mōʾāv]]”. [[Moʾav|Mōʾāv]] is a country next to [[Yisraʾel|Yisřāʾél]], on the other side of the Dead Sea. The text does not explain this strange name.
 
 ## One of the largest families
 
-The list of the return from Bāvèl counts 2,812 men among the sons of Paḥath Mōʾāv (*Ezra* 2:6). *Nehemiah* counts six more, 2,818 (*Nehemiah* 7:11). The family has two branches, that of [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] and that of [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Later, [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] brings back two hundred more of its men, with ʿÈzřāʾ (*Ezra* 8:4).
+The list of the return from [[Bavel|Bāvèl]] counts 2,812 men among the sons of Paḥath Mōʾāv (*Ezra* 2:6). *Nehemiah* counts six more, 2,818 (*Nehemiah* 7:11). The family has two branches, that of [[Yeshuaʿ-de-la-famille-de-Paḥat-Moʾav|Yéshūaʿ]] and that of [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Yōʾāv]]. Later, [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] brings back two hundred more of its men, with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:4).
 
 ## Eight marriages
 
-Before ʿÈzřāʾ, the leaders complain: the people are taking wives from among the neighbors, and they name the people of Mōʾāv among these peoples (*Ezra* 9:1-2). On the list of the men concerned, the family of Paḥath Mōʾāv has eight names, from [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] to Mənashshèh (*Ezra* 10:30). The book does not say which people their wives came from.
+Before [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], the leaders complain: the people are taking wives from among the neighbors, and they name the people of [[Moʾav|Mōʾāv]] among these peoples (*Ezra* 9:1-2). On the list of the men concerned, the family of Paḥath Mōʾāv has eight names, from [[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]] to [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] (*Ezra* 10:30). The book does not say which people their wives came from.
 
 ## See also
 

@@ -2,42 +2,33 @@
 
 ## Pronunciation
 
-*MEEN* — a single syllable.
+*MEEN* — a single syllable. The vowel is that of “seen”, a little shorter.
 
-- *n*: clearly sounded: say *ee*, then *n*.
+## Where are you from?
 
-## Not to be confused with the other min
+People ask it when they meet: where are you from? You name a town, a country, a house. You are no longer there, and the small word *from* still points back to it.
 
-Two different Hebrew words are written `min` in Latin letters.
-
-- מִן — *mem, noun*: the preposition, the one we are speaking of here. ==The point one starts from.==
-- מִין — *mem, yod, noun*: the kind, that of *lə-mīnō*, “according to its kind”. It has its own entry.
-
-Hebrew does not confuse them: one has a *yod*, the other does not. ==It is our alphabet that brings them together.== Besides, the word for “kind” is never said alone in the Bible: it comes with *lə-* in front and its possessor behind.
-
-## What the word says
-
-Only one thing, and all the rest follows from it: ==the starting point==. Out of, starting from, away from. A thing was there, it is there no longer, and *min* names the *there*.
+*Min* does that work in Hebrew. It says one thing, and all the rest follows: ==the starting point==. Out of, starting from, away from. A thing was there, it is there no longer, and *min* names the *there*.
 
 ## The verse that carries everything
 
-It is Genesis 2:7.
+It is Genesis 2:7. The first **ʾĀdām** is from somewhere too.
 
 > “***YHWH** **ʾĔlohīm** shaped the **ʾĀdām**, dust* min *the **ʾădāmāh** — ==out of the ground==.*”
 
-Hebrew makes *ʾādām*, the human being, and *ʾădāmāh*, the ground, ring together. Between the two, there is *min*. The verse does not speak only of a material, as in “made of earth”. It speaks of ==a place from which one has been drawn==.
+Hebrew lets you hear *ʾādām*, the human being, and *ʾădāmāh*, the ground, side by side. Between the two stands *min*. The verse does more than name a material, as in “made of earth”. It names ==a place he was taken from==.
 
-And the loop closes with the same word, when the sentence of Genesis 3:19 falls:
+And the circle closes with the same word, in the sentence spoken in Genesis 3:19:
 
 > “*Until you return to the **ʾădāmāh**, for* mimmènnāh *— ==out of her== — you were taken.*”
 
-==What came out goes back in==, and it is the preposition of departure that recalls it.
+==What came out goes back in==, and the word for leaving is the one that says so.
 
 ## It hides in the next word
 
-Alone on the line, מִן appears more than six hundred times in the Hebrew Bible. It also joins onto a little word: *mimmènnū*, “from him”; *mimməkhā*, “from you”.
+On its own, מִן appears more than six hundred times in the Hebrew Bible. It also joins onto a small word: *mimmènnū*, “from him”; *mimməkhā*, “from you”.
 
-But most often ==it melts into the word that follows==, more than six thousand times. The *noun* disappears, and the next consonant is doubled to keep its place.
+But most often ==it melts into the word that follows==, more than six thousand times. English does something like it when *do not* becomes one word and a letter drops out. In Hebrew the *nun*, the letter *n*, disappears, and the next consonant is doubled to keep its place.
 
 - *min* and *kol* give *mi-kol*: out of all.
 - *min* and *mé* give *mi-mé*: out of the waters of.
@@ -45,7 +36,7 @@ But most often ==it melts into the word that follows==, more than six thousand t
 
 So if you look for מן on the line, you will not always find it. It is ==inside the next word==, reduced to an `m` and a dot.
 
-## Two uses that surprise
+## One use you know, and one you may not
 
 ### To keep from
 
@@ -53,21 +44,21 @@ So if you look for מן on the line, you will not always find it. It is ==inside
 
 > “*hinnéh nāʾ ʿătsāřanī **YHWH** mi-lèdèth*”
 
-“*Behold, **YHWH** has kept me ==from giving birth==*”. Word for word: ==held back away from giving birth==. One is held at a distance from what is refused to one.
+“*Look, **YHWH** has kept me ==from giving birth==*”. English does the same thing with the same word: the rain kept us from going out. You are held ==at a distance== from what you cannot have.
 
 ### To compare
 
-Hebrew has no word for “more than”. To say that Shāʾūl is taller than all the people, it says: *tall, ==out from== all the people* (1 Samuel 9:2). ==A comparison is a gap==, and a gap is measured from a point.
+Hebrew has no word for “more than”. To say that [[Shaʾul-fils-de-Qish|Shāʾūl]] is taller than all the people, it says: *tall, ==from== all the people* (1 Samuel 9:2). That sounds strange, until you remember that in English one thing is “different *from*” another. ==A comparison is a gap==, and you measure a gap from a point.
 
-From there also comes “too much”. It is the word that [[Qayin]] uses in Genesis 4:13 when he says:
+“Too much” comes from there as well. [[Qayin]] says it in Genesis 4:13, when he answers:
 
 > “*gādōl ʿăwonī mi-nəsoʾ*”
 
-The ONT translates “*my iniquity is too great to bear*”. Word for word: ==great, my iniquity, out of bearing==. It has gone past what can be lifted.
+The ONT translates “*my iniquity is too great to bear*”. Word for word: ==great, my iniquity, away from bearing==. It has gone past what anyone can lift.
 
 ## When it leaves several readings
 
-The same preposition separates, chooses within a group and compares. It sometimes leaves ==three readings open==. This is the case of the sentence in Genesis 3:14 on the *nāḥāsh*, the serpent:
+The same preposition separates, picks out of a group and compares. Sometimes ==three readings stay open==. That happens in Genesis 3:14, in the sentence on the *nāḥāsh*, the serpent:
 
 > “*ʾāřūř ʾattāh mi-kol ha-bəhémāh*”
 
@@ -75,7 +66,16 @@ The same preposition separates, chooses within a group and compares. It sometime
 - To choose: struck, ==among== all the animals.
 - To compare: struck, ==more than== all the animals.
 
-The ONT translates it “among”, and ==it is a choice==. Gesenius's grammar places this verse on the same side: taken from among the others. And the story says nowhere that the other animals are struck too; yet “more than” suggests it. Rashi, however, reads “more than”, and draws a whole argument from it. The preposition itself does not decide.
+The ONT translates it “among”, and ==that is a choice==. Gesenius's grammar puts this verse on the same side: taken from among the others. And the story says nowhere that the other animals are struck too, while “more than” suggests that they are. Rashi, however, reads “more than”, and builds a whole argument on it. The preposition itself does not decide.
+
+## Not to be confused with the other min
+
+Two different Hebrew words are written `min` in our letters.
+
+- מִן — *mem, nun*: the preposition, the one this entry is about.
+- מִין — *mem, yod, nun*: the kind, the word in *lə-mīnō*, “according to its kind”. It has its own entry.
+
+Hebrew does not mix them up: one has a *yod*, the other does not. ==It is our alphabet that makes them look alike.== And the word for “kind” is never alone in the Bible: it comes with *lə-* in front and its owner behind.
 
 ## See also
 

@@ -8,17 +8,17 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shamgař* / שַׁמְגַּר). We do not know what this name means. It does not look Hebrew.
 
 ## An ox driver's stick
 
-His whole story fits in one verse. Shamgař strikes down six hundred Pəlishtīm with an ox goad, the long pointed stick used to drive the animals. “*He too saved Yisřāʾél*” (*Judges* 3:31).
+His whole story fits in one verse. Shamgař strikes down six hundred [[Pelishtim|Pəlishtīm]] with an ox goad, the long pointed stick used to drive the animals. “*He too saved [[Yisraʾel|Yisřāʾél]]*” (*Judges* 3:31).
 
 ## Empty roads
 
-The song of Dəvōřāh remembers his time: “*In the days of Shamgař, son of [[ʿAnat|ʿĂnāth]], in the days of [[Yaʿel|Yāʿél]], the roads were deserted*” (*Judges* 5:6). Travelers took roundabout paths. People avoided the main roads.
+The song of [[Devorah|Dəvōřāh]] remembers his time: “*In the days of Shamgař, son of [[ʿAnat|ʿĂnāth]], in the days of [[Yaʿel|Yāʿél]], the roads were deserted*” (*Judges* 5:6). Travelers took roundabout paths. People avoided the main roads.
 
 ## See also
 

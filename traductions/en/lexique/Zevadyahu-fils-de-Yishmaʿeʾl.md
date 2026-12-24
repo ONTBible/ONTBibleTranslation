@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəvadyāhū* / זְבַדְיָהוּ) means “**YHWH** has given”.
 
 ## For the affairs of the mèlèkh
 
-Zəvadyāhū is the leader of the house of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. When Yəhōshāfāt opens a court of law in Yəřūshālayim, he divides the work between two men. What concerns **YHWH** goes to [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]], the chief **kohén**. To Zəvadyāhū goes “*every **dāvāř** of the **mèlèkh***” (*2 Chronicles* 19:11), that is, the affairs of the kingdom.
+Zəvadyāhū is the leader of the house of [[Yehudah|Yəhūdāh]]. When [[Yehoshafat|Yəhōshāfāt]] opens a court of law in [[Yerushalayim|Yəřūshālayim]], he divides the work between two men. What concerns **YHWH** goes to [[ʾAmaryahu-kohen-en-chef-sous-Yehoshafat|ʾĂmařyāhū]], the chief **kohén**. To Zəvadyāhū goes “*every **dāvāř** of the **mèlèkh***” (*2 Chronicles* 19:11), that is, the affairs of the kingdom.
 
-Ləwiyyim help them as officers. The **mèlèkh** has warned all his judges: **YHWH** accepts neither injustice, nor favoritism, nor a present to buy a decision (*2 Chronicles* 19:7).
+[[Lewi|Ləwiyyim]] help them as officers. The **mèlèkh** has warned all his judges: **YHWH** accepts neither injustice, nor favoritism, nor a present to buy a decision (*2 Chronicles* 19:7).
 
 ## See also
 

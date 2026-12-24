@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). We do not know exactly what this name means. About twenty men bear it in the Bible.
 
 ## The first name of a family of scribes
 
-Məshullām is mentioned only once, at the end of the introduction of his grandson: “*Shāfān, son of ʾĂtsalyāhū, son of Məshullām, the scribe*” (*2 Kings* 22:3). It is [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] who is the scribe, the man who writes and reads for the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Məshullām is mentioned only once, at the end of the introduction of his grandson: “[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, son of [[ʾAtsalyahu|ʾĂtsalyāhū]], son of Məshullām, the scribe*” (*2 Kings* 22:3). It is [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] who is the scribe, the man who writes and reads for the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
 To name the father and the grandfather is to show where a man comes from. The text does not say whether Məshullām was already a scribe.
 

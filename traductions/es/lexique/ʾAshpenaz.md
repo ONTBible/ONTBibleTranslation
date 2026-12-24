@@ -8,15 +8,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *pe*: una *e* brevísima, casi comida.
 
-## El shém
+## El **Shém**
 
 (*ʾAshpənaz* / אַשְׁפְּנַז). Es un nombre extranjero. No se sabe qué significa.
 
 ## Elige a los muchachos
 
-ʾAshpənaz dirige a los servidores del palacio de Bāvèl. El rey Nəvūkhadnètstsař le manda escoger, entre los cautivos de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]], a muchachos de familias nobles (*Daniel* 1:3). Los quiere hermosos, sin defecto, dotados para aprender. Se les enseñará durante tres años la escritura y la lengua de los Kasdīm.
+ʾAshpənaz dirige a los servidores del palacio de [[Bavel|Bāvèl]]. El rey [[Nevukhadnettsar|Nəvūkhadnètstsař]] le manda escoger, entre los cautivos de [[Yisraʾel|Yisřāʾél]], a muchachos de familias nobles (*Daniel* 1:3). Los quiere hermosos, sin defecto, dotados para aprender. Se les enseñará durante tres años la escritura y la lengua de los [[Kasdim|Kasdīm]].
 
-El jefe de los servidores les da también nuevos nombres (*Daniel* 1:7). Dāniyyéʾl le pide otra comida. Él lo aprecia, pero tiene miedo: si adelgazan, dice, el rey me cortará la cabeza (*Daniel* 1:10).
+El jefe de los servidores les da también nuevos nombres (*Daniel* 1:7). [[Daniyyeʾl|Dāniyyéʾl]] le pide otra comida. Él lo aprecia, pero tiene miedo: si adelgazan, dice, el rey me cortará la cabeza (*Daniel* 1:10).
 
 ## Cómo lo sabemos
 

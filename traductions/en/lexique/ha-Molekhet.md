@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ha-Molèkhèth* / הַמֹּלֶכֶת). The name means “she who reigns”. It keeps the article *ha-*, “the”, which is rare for a person's name.
 
 ## The sister of Gilʿād
 
-She is “*his sister*”, the sister of [[Gilʿad-fils-de-Makhir|Gilʿād]], who has just been mentioned (*1 Chronicles* 7:18). She gives birth to three children: [[ʾIshehod|ʾĪshəhōd]], ʾĂvīʿèzèř and Maḥlāh.
+She is “*his sister*”, the sister of [[Gilʿad-fils-de-Makhir|Gilʿād]], who has just been mentioned (*1 Chronicles* 7:18). She gives birth to three children: [[ʾIshehod|ʾĪshəhōd]], [[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]] and [[Maḥlah-enfant-de-ha-Molekhet|Maḥlāh]].
 
-Their father is not named. So it is through her that these children enter the tribe of Mənashshèh. Did she really reign somewhere, or is it only her name? The text says no more about it.
+Their father is not named. So it is through her that these children enter the tribe of [[Menashsheh|Mənashshèh]]. Did she really reign somewhere, or is it only her name? The text says no more about it.
 
 ## See also
 

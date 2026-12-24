@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿÈvèd* / עֶבֶד). El nombre significa «servidor»: probablemente, servidor de Dios.
 
 ## Un grupo pequeño
 
-ʿÈvèd, hijo de [[Yonatan-pere-de-ʿEved|Yōnāthān]], sale de Bāvèl con ʿÈzřāʾ. Conduce a cincuenta hombres de la familia de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] (*Esdras* 8:6). Es uno de los grupos más pequeños del viaje. Una sola familia tiene menos.
+ʿÈvèd, hijo de [[Yonatan-pere-de-ʿEved|Yōnāthān]], sale de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Conduce a cincuenta hombres de la familia de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] (*Esdras* 8:6). Es uno de los grupos más pequeños del viaje. Una sola familia tiene menos.
 
-En el primer regreso ya habían vuelto 454 hombres de ʿĀdīn (*Esdras* 2:15). ʿÈvèd se reúne, pues, con parientes instalados en el país antes que él.
+En el primer regreso ya habían vuelto 454 hombres de [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] (*Esdras* 2:15). ʿÈvèd se reúne, pues, con parientes instalados en el país antes que él.
 
 ## Ver también
 

@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Lāshaʿ* / לָשַׁע). ==We do not know where it was.== The name comes only once in the Hebrew text, in *Genesis* 10:19, and nothing explains it.
 
@@ -20,7 +20,7 @@ It is the last word of the description. The one who wrote it knew where you ende
 ## The places that have been proposed
 
 - ==Hot springs== east of the Dead Sea, *Kallirrhoé*. Jerome, around the year 400, understood it this way. But they are too far north to close off this line.
-- ==Layish==, the town that the tribe of Dān will take in the far north of the country. For this, one letter of the word has to be changed: reading *Lèshèm*, its other name in *Joshua* 19:47.
+- [[Dan|Layish]], the town that the tribe of [[Dan|Dān]] will take in the far north of the country. For this, one letter of the word has to be changed: reading *Lèshèm*, its other name in *Joshua* 19:47.
 
 Neither of the two is compelling. So the ONT keeps the name, and leaves the place empty on the map.
 

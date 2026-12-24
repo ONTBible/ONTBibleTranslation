@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿOmřī* / עׇמְרִי). No se sabe bien qué significa este nombre.
 
 ## El mismo nombre que un rey
 
-ʿOmřī es el abuelo de [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]. Su familia es de la tribu de Yəhūdāh, por [[Perets-fils-de-Yehudah|Pèřèts]] (*1 Crónicas* 9:4).
+ʿOmřī es el abuelo de [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]]. Su familia es de la tribu de [[Yehudah|Yəhūdāh]], por [[Perets-fils-de-Yehudah|Pèřèts]] (*1 Crónicas* 9:4).
 
 No hay que confundirlo con [[ʿOmri-melekh-d-Yisraʾel|el rey ʿOmřī]]. Aquel mandaba el ejército de Yisřāʾél cuando sus soldados lo hicieron rey. Compró una colina y construyó en ella una capital, Shoməřōn (*1 Reyes* 16:16 y 16:24). Al abuelo de ʿŪthay solo se lo conoce por este versículo.
 

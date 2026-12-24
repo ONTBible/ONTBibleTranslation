@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿĀlèmèth* / עָלֶמֶת). We do not know for certain what this name means. It is also the name of a town.
 
 ## Three brothers, three names from the region
 
-ʿĀlèmèth is the first son of [[Yehoʿaddah|Yəhōʿaddāh]], a descendant of king Shāʾūl (*1 Chronicles* 8:36 and 9:42). In the land of Binyāmin, a town has the same name as he does. It was given to the **kohănīm**, those who serve at the sanctuary (*1 Chronicles* 6:45 (6:60)).
+ʿĀlèmèth is the first son of [[Yehoʿaddah|Yəhōʿaddāh]], a descendant of king [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Chronicles* 8:36 and 9:42). In the land of [[Binyamin|Binyāmin]], a town has the same name as he does. It was given to the **kohănīm**, those who serve at the sanctuary (*1 Chronicles* 6:45 (6:60)).
 
-His brother [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] also has the name of a village near Yəřūshālayim. Perhaps the family lived in these places. The list itself goes on through the third brother, [[Zimri-fils-de-Yehoʿaddah|Zimřī]].
+His brother [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] also has the name of a village near [[Yerushalayim|Yəřūshālayim]]. Perhaps the family lived in these places. The list itself goes on through the third brother, [[Zimri-fils-de-Yehoʿaddah|Zimřī]].
 
 ## See also
 

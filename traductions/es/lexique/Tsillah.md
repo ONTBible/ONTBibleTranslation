@@ -8,7 +8,7 @@
 - *h*: al final de la palabra, no se oye.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 *Tsillāh* (*Tsillāh* / צִלָּה) hace oír *tsél* (*tsél* / צֵל), ==la sombra==.
 

@@ -9,23 +9,23 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂvīřām* / אֲבִירָם). The name means “my father is exalted”.
 
 ## Two brothers against Moshèh
 
-ʾĂvīřām and [[Datan|Dāthān]] are from the tribe of Řəʾūvén. With [[Qoraḥ|Qořaḥ]], from the tribe of Léwī, and two hundred and fifty leaders, they rise up against [[Mosheh|Moshèh]] and ʾAhăřon (*Numbers* 16:1-3).
+ʾĂvīřām and [[Datan|Dāthān]] are from the tribe of [[Reʾuven|Řəʾūvén]]. With [[Qoraḥ|Qořaḥ]], from the tribe of [[Lewi|Léwī]], and two hundred and fifty leaders, they rise up against [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]] (*Numbers* 16:1-3).
 
-Moshèh sends for the two brothers. Their answer is short: “*We will not go up*” (*Numbers* 16:12).
+[[Mosheh|Moshèh]] sends for the two brothers. Their answer is short: “*We will not go up*” (*Numbers* 16:12).
 
 ## A land left behind
 
-They have a reproach to make. Moshèh had promised a land flowing with milk and honey. They turn the phrase against him: that land, they say, was Mitsřayim, and you brought us out of it to kill us in the desert (*Numbers* 16:13). They have received neither field nor vineyard.
+They have a reproach to make. [[Mosheh|Moshèh]] had promised a land flowing with milk and honey. They turn the phrase against him: that land, they say, was [[Mitsrayim|Mitsřayim]], and you brought us out of it to kill us in the desert (*Numbers* 16:13). They have received neither field nor vineyard.
 
 ## The ground opens
 
-Moshèh goes to their tents and asks everyone to move away from them. ʾĂvīřām and his brother come out. They remain standing at the entrance, with their whole family, down to the little children (*Numbers* 16:27).
+[[Mosheh|Moshèh]] goes to their tents and asks everyone to move away from them. ʾĂvīřām and his brother come out. They remain standing at the entrance, with their whole family, down to the little children (*Numbers* 16:27).
 
 ==The earth splits and swallows them alive, with everything they have.== All around, people flee when they hear their cries (*Numbers* 16:31-34). A psalm still remembers it: the earth “*covered over the band of ʾĂvīřām*” (*Psalms* 106:17).
 

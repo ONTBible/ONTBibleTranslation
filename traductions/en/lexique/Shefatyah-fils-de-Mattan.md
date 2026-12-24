@@ -8,7 +8,7 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה) means “**YHWH** has judged”.
 

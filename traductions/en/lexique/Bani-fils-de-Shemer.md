@@ -4,15 +4,15 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי). The name may come from the verb *bānāh*, “to build”.
 
 ## Everybody's name
 
-Eleven men are called Bānī in the Bible. Many live after the return from Bāvèl. This one is much older: he is of the tribe of Léwī, several generations before Dāwid.
+Eleven men are called Bānī in the Bible. Many live after the return from [[Bavel|Bāvèl]]. This one is much older: he is of the tribe of [[Lewi|Léwī]], several generations before [[Dawid|Dāwid]].
 
-He is the son of [[Shemer-fils-de-Maḥli|Shèmèř]] and the father of [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chronicles* 6:31 (6:46)). From this family will come ʾÉthān, one of the three singers whom Dāwid puts at the head.
+He is the son of [[Shemer-fils-de-Maḥli|Shèmèř]] and the father of [[ʾAmtsi-fils-de-Bani|ʾAmtsī]] (*1 Chronicles* 6:31 (6:46)). From this family will come [[ʾEtan-fils-de-Qishi|ʾÉthān]], one of the three singers whom [[Dawid|Dāwid]] puts at the head.
 
 ## See also
 

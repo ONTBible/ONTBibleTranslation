@@ -9,15 +9,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəřaḥyāh* / זְרַחְיָה) means “Yāh has risen”, as the sun rises. Yāh is a short form of **YHWH**.
 
 ## Known through a son
 
-Zəřaḥyāh is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exiled in Bāvèl. His son [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] brings two hundred of its men back to Yəřūshālayim (*Ezra* 8:4). As for himself, we do not know whether he made the journey.
+Zəřaḥyāh is of the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exiled in [[Bavel|Bāvèl]]. His son [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] brings two hundred of its men back to [[Yerushalayim|Yəřūshālayim]] (*Ezra* 8:4). As for himself, we do not know whether he made the journey.
 
-An older [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] is an ancestor of ʿÈzřāʾ, the **kohén** who leads this return (*Ezra* 7:4).
+An older [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] is an ancestor of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], the **kohén** who leads this return (*Ezra* 7:4).
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Dothān* / דֹּתָן) — ==the text does not explain it==. The same verse writes it a second time in another way: *Dothāynāh* (דֹּתָיְנָה), ==toward Dothāyin== — with the *hé* that shows direction. This ending in *-ayin* was long taken for a dual, the form that says “two”. Other names of towns have the same double form, *-ān* and *-ayin*: it is probably ==an old ending for place names==. The Septuagint writes *Dōthaeim*.
 
@@ -19,7 +19,7 @@ A town in the north, some twenty kilometers beyond [[Shekhem|Shəkhèm]], near o
 
 ## What the text does with it
 
-==The brother who is seen coming.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sends Yōséf from [[Ḥèvřōn]] to see the **shālōm** of his brothers and of the flock. He does not find them at [[Shekhem|Shəkhèm]]. A man finds him wandering in the fields: “*they have left here; I heard them say: let us go to Dothān*” (*Genesis* 37:17).
+==The brother who is seen coming.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sends [[Yosef-fils-de-Yaʿaqov|Yōséf]] from [[Ḥèvřōn]] to see the **shālōm** of his brothers and of the flock. He does not find them at [[Shekhem|Shəkhèm]]. A man finds him wandering in the fields: “*they have left here; I heard them say: let us go to Dothān*” (*Genesis* 37:17).
 
 They see him from a distance, and before he arrives, they plot to kill him. [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] persuades them only to throw him into a cistern, empty, without water. Then they sit down to eat bread. They look up, and see ==a caravan coming from the [[Gilʿād]]==, camels loaded with resin and spices, going down to [[Mitsřayim]]. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] suggests selling him. Twenty pieces of silver (*Genesis* 37:18-28).
 

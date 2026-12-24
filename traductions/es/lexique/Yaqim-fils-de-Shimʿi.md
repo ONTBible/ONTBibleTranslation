@@ -7,15 +7,15 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yāqīm* / יָקִים). El nombre significa «él levanta», él vuelve a poner de pie.
 
 ## El primero de nueve hermanos
 
-La lista de Binyāmin llega a los hijos de [[Shimʿi-pere-de-Yaqim|Shimʿī]]. Son nueve, en tres versículos. Yāqīm es el primero (*1 Crónicas* 8:19).
+La lista de [[Binyamin|Binyāmin]] llega a los hijos de [[Shimʿi-pere-de-Yaqim|Shimʿī]]. Son nueve, en tres versículos. Yāqīm es el primero (*1 Crónicas* 8:19).
 
-El único otro Yāqīm de la Biblia es [[Yaqim-kohen-du-douzieme-tour|un **kohén**]]. En tiempos de Dāwid se echa a suertes el orden en que las familias de **kohănīm** vendrán a servir al santuario. La suya cae en el duodécimo lugar (*1 Crónicas* 24:12).
+El único otro [[Yaqim-kohen-du-douzieme-tour|Yāqīm]] de la Biblia es [[Yaqim-kohen-du-douzieme-tour|un kohén]]. En tiempos de [[Dawid|Dāwid]] se echa a suertes el orden en que las familias de **kohănīm** vendrán a servir al santuario. La suya cae en el duodécimo lugar (*1 Crónicas* 24:12).
 
 ## Ver también
 

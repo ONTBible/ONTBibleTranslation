@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like God?”
 
 ## The name of a chief of heaven
 
-Mīkhāʾél is the seventh son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], in the tribe of Binyāmin (*1 Chronicles* 8:16). Ten others bear this name in the Bible.
+Mīkhāʾél is the seventh son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:16). Ten others bear this name in the Bible.
 
-[[Mikhaʾel|The best known]] is not a man. In the book of Dāniyyéʾl, he is a **sař**, a chief among those who stand before God, and he comes to the help of the one who is speaking to Dāniyyéʾl (*Daniel* 10:13). Our Mīkhāʾél, on the other hand, is a family man. We know only his father and his brothers.
+[[Mikhaʾel|The best known]] is not a man. In the book of [[Daniyyeʾl|Dāniyyéʾl]], he is a **sař**, a chief among those who stand before God, and he comes to the help of the one who is speaking to [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 10:13). Our Mīkhāʾél, on the other hand, is a family man. We know only his father and his brothers.
 
 ## See also
 

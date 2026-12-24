@@ -7,13 +7,13 @@
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Miyyāmin* / מִיָּמִן): no se sabe bien qué significa este nombre. Se oye en él *yāmīn*, la mano derecha.
 
 ## El sexto turno
 
-Veinticuatro grupos de **kohănīm** se reparten el servicio del altar. La suerte coloca a Miyyāmin en sexto lugar (*1 Crónicas* 24:9). Ya está escrita entonces una cuarta parte de la lista. Su nombre no se pierde. Entre los jefes de los **kohănīm** que vuelven de Bāvèl se encuentra un Miyyāmin (*Nehemías* 12:5). No es el mismo hombre, porque los separan siglos. Pero una familia puede conservar el nombre de su antepasado, y quizá sea el caso.
+Veinticuatro grupos de **kohănīm** se reparten el servicio del altar. La suerte coloca a Miyyāmin en sexto lugar (*1 Crónicas* 24:9). Ya está escrita entonces una cuarta parte de la lista. Su nombre no se pierde. Entre los jefes de los **kohănīm** que vuelven de [[Bavel|Bāvèl]] se encuentra un Miyyāmin (*Nehemías* 12:5). No es el mismo hombre, porque los separan siglos. Pero una familia puede conservar el nombre de su antepasado, y quizá sea el caso.
 
 ## El mismo nombre
 

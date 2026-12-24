@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥāřim* / חָרִם) significa «consagrado», puesto aparte para Dios.
 
 ## En medio de las ciudades
 
-La lista de la vuelta de Bāvèl ordena a la gente primero por familia, luego por ciudad: los de Béth Lèḥèm, los de Bèthʾél. Los hijos de Ḥāřim llegan tarde, en medio de los nombres de ciudades: 320 hombres (*Esdras* 2:32; *Nehemías* 7:35). Unas líneas más adelante, la lista cuenta otros hijos de Ḥāřim, 1 017 hombres. Esos son **kohănīm**, que sirven en el santuario (*Esdras* 2:39). No hay que confundir a las dos familias.
+La lista de la vuelta de [[Bavel|Bāvèl]] ordena a la gente primero por familia, y luego por ciudad: los de [[Beit-Leḥem|Béth Lèḥèm]], los de [[Bet-ʾEl|Béth-ʾÉl]]. Los hijos de Ḥāřim llegan tarde, en medio de los nombres de ciudades: 320 hombres (*Esdras* 2:32; *Nehemías* 7:35). Unas líneas más adelante, la lista cuenta a otros hijos de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], 1017 hombres. Esos son **kohănīm**, que sirven en el santuario (*Esdras* 2:39). No hay que confundir a las dos familias.
 
 ## El mismo nombre
 

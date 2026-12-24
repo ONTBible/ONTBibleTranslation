@@ -7,9 +7,9 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-The name is written like a verb, *ḥūl* (*ḥūl* / חוּל) — ==to whirl, to writhe==. It is the verb of the daughters of Shīlō who come out to dance (*Judges* 21:21), and that of the woman giving birth (*Isaiah* 13:8): ==a movement that takes the whole body==.
+The name is written like a verb, *ḥūl* (*ḥūl* / חוּל) — ==to whirl, to writhe==. It is the verb of the daughters of [[Shiloh|Shīlō]] who come out to dance (*Judges* 21:21), and that of the woman giving birth (*Isaiah* 13:8): ==a movement that takes the whole body==.
 
 Is that where the name comes from? ==We do not know.== The text does not make the link, and neither do the dictionaries.
 
@@ -29,7 +29,7 @@ House: [[ʾĂřām]], the father; [[Shem-fils-de-Noaḥ|Shém]], the grandfather
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it twice.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חוּל. They say only “a son of Aram”, and list the verb separately.
-- [*International Standard Bible Encyclopedia*, article “Hul”](https://www.internationalstandardbible.com/H/hul.html), 1915: a people whose identity and place are uncertain.
+- [*International Standard Bible Encyclopedia*, article “Hul”](https://www.internationalstandardbible.com/H/hul.html), 1939: a people whose identity and place are uncertain.
 - [Flavius Josephus, *Jewish Antiquities*, I, 6, 4](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_I), in Whiston's English translation: “Ul founded Armenia”.
 
 ## Formes

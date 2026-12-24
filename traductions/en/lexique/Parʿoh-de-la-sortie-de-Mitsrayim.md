@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Pařʿoh* / פַּרְעֹה). It is the title of the kings of Mitsřayim. The book of *Exodus* speaks of this one for more than ten chapters without ever giving his name.
+(*Pařʿoh* / פַּרְעֹה). It is the title of the kings of [[Mitsrayim|Mitsřayim]]. The book of *Exodus* speaks of this one for more than ten chapters without ever giving his name.
 
 ## “Who is YHWH?”
 
-The **mèlèkh** who wanted to kill [[Mosheh|Moshèh]] is dead. Moshèh comes back from the desert with his brother [[ʾAharon|ʾAhăřon]]. They ask Pařʿoh to let the people go for a feast in the desert, in the name of **YHWH**.
+The **mèlèkh** who wanted to kill [[Mosheh|Moshèh]] is dead. [[Mosheh|Moshèh]] comes back from the desert with his brother [[ʾAharon|ʾAhăřon]]. They ask Pařʿoh to let the people go for a feast in the desert, in the name of **YHWH**.
 
 “*Who is **YHWH**, that I should listen to his voice?*” Pařʿoh answers. “*I do not know **YHWH***” (*Exodus* 5:2).
 
@@ -22,29 +22,29 @@ That same day, he makes the work heavier. The slaves make bricks with clay and s
 
 ## A heavy heart
 
-Ten blows fall on Mitsřayim. The water of the river becomes blood, the frogs come into the houses, the livestock dies, the hail crushes the fields, the locusts eat the rest.
+Ten blows fall on [[Mitsrayim|Mitsřayim]]. The water of the river becomes blood, the frogs come into the houses, the livestock dies, the hail crushes the fields, the locusts eat the rest.
 
-Almost every time, the same scene comes back. Pařʿoh calls Moshèh, begs, promises. The blow stops. He sees that he can breathe, and “*he makes his **lév** heavy*” (*Exodus* 8:11 (8:15)). The **lév** is the heart, the place where a person decides. His can no longer change its mind.
+Almost every time, the same scene comes back. Pařʿoh calls [[Mosheh|Moshèh]], begs, promises. The blow stops. He sees that he can breathe, and “*he makes his **lév** heavy*” (*Exodus* 8:11 (8:15)). The **lév** is the heart, the place where a person decides. His can no longer change its mind.
 
-Who hardened it? The text says both things. Sometimes Pařʿoh does it himself, sometimes it is **YHWH** who makes his **lév** hard (*Exodus* 9:12). **YHWH** had announced it to Moshèh even before he set out (*Exodus* 4:21).
+Who hardened it? The text says both things. Sometimes Pařʿoh does it himself, sometimes it is **YHWH** who makes his **lév** hard (*Exodus* 9:12). **YHWH** had announced it to [[Mosheh|Moshèh]] even before he set out (*Exodus* 4:21).
 
 ## The bargaining
 
 Pařʿoh gives way bit by bit. Offer animals to your **ʾĔlohīm**, but here, in the country (*Exodus* 8:21 (8:25)). Go, but not too far. Go, but only the men (*Exodus* 10:11). Go with the children, but leave your animals (*Exodus* 10:24).
 
-Moshèh refuses every time. Even the servants of the **mèlèkh** cannot take any more: “*Do you not know yet that Mitsřayim is lost?*” (*Exodus* 10:7). After three days of darkness, Pařʿoh drives Moshèh out: if he comes back, he will die.
+[[Mosheh|Moshèh]] refuses every time. Even the servants of the **mèlèkh** cannot take any more: “*Do you not know yet that [[Mitsrayim|Mitsřayim]] is lost?*” (*Exodus* 10:7). After three days of darkness, Pařʿoh drives [[Mosheh|Moshèh]] out: if he comes back, he will die.
 
 ## The night of the firstborn
 
-In the middle of the night, all the firstborn of Mitsřayim die, “*from the firstborn of Pařʿoh, seated on his throne, to the firstborn of the captive*” (*Exodus* 12:29). There is not a house without someone dead.
+In the middle of the night, all the firstborn of [[Mitsrayim|Mitsřayim]] die, “*from the firstborn of Pařʿoh, seated on his throne, to the firstborn of the captive*” (*Exodus* 12:29). There is not a house without someone dead.
 
-Pařʿoh gets up and sends for Moshèh and ʾAhăřon in the dark. Go away, all of you, with the animals. ==And the man who did not know **YHWH** adds: “*Bless me, me too*”== (*Exodus* 12:32).
+Pařʿoh gets up and sends for [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]] in the dark. Go away, all of you, with the animals. ==And the man who did not know **YHWH** adds: “*Bless me, me too*”== (*Exodus* 12:32).
 
 ## The chariots in the sea
 
 The people are on their way, and Pařʿoh regrets it: “*What have we done?*” (*Exodus* 14:5). His slaves are gone. He harnesses his chariot, gathers six hundred of the best chariots, and catches up with the people camped beside the sea.
 
-The sea opens, [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] crosses on dry ground. The chariots go in after him. In the morning, the water comes back. Of the army of Pařʿoh, “*not a single one was left*” (*Exodus* 14:28).
+The sea opens, [[Yisraʾel|Yisřāʾél]] crosses on dry ground. The chariots go in after him. In the morning, the water comes back. Of the army of Pařʿoh, “*not a single one was left*” (*Exodus* 14:28).
 
 And Pařʿoh himself? The story speaks of his horses, his chariots, his horsemen. It does not say clearly that the **mèlèkh** died with them. A psalm sings that **YHWH** “*shook off Pařʿoh and his army into the sea*” (*Psalms* 136:15).
 

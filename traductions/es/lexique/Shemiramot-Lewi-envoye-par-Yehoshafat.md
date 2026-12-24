@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Shəmīřāmōth* / שְׁמִירָמוֹת): no se sabe qué significa este nombre.
 
 ## Un nombre escrito de dos maneras
 
-En este versículo, las letras del nombre están en otro orden: la M viene después de la R. La tradición de lectura corrige, y se dice Shəmīřāmōth, como para [[Shemiramot-joueur-de-harpe-sous-Dawid|un músico]] del tiempo de Dāwid (*1 Crónicas* 15:18).
+En este versículo, las letras del nombre están en otro orden: la Y (*yod*) viene después de la R. La tradición de lectura corrige, y se dice Shəmīřāmōth, como para [[Shemiramot-joueur-de-harpe-sous-Dawid|un músico]] del tiempo de [[Dawid|Dāwid]] (*1 Crónicas* 15:18).
 
-Este vive más tarde, bajo el **mèlèkh** Yəhōshāfāt. Es uno de los nueve Ləwiyyim enviados a las ciudades de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] para enseñar al pueblo (*2 Crónicas* 17:8). Se lo encuentra en medio de la lista, en quinto lugar.
+Este vive más tarde, bajo el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. Es uno de los nueve [[Lewi|Ləwiyyim]] enviados a las ciudades de [[Yehudah|Yəhūdāh]] para enseñar al pueblo (*2 Crónicas* 17:8). Se lo encuentra en medio de la lista, en quinto lugar.
 
 ## El mismo nombre
 

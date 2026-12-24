@@ -6,15 +6,15 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Tèlaḥ* / תֶּלַח). We do not know what this name means.
 
 ## A list that goes down toward Yəhōshuaʿ
 
-Tèlaḥ belongs to the tribe of ʾÈfřayim. His name comes just after that of [[Reshef|Řèshèf]], and the text adds “*his son*” (*1 Chronicles* 7:25). So the father is Řèshèf, or else [[Refaḥ|Řèfaḥ]], named before him.
+Tèlaḥ belongs to the tribe of [[ʾEfrayim|ʾÈfřayim]]. His name comes just after that of [[Reshef|Řèshèf]], and the text adds “*his son*” (*1 Chronicles* 7:25). So the father is [[Reshef|Řèshèf]], or else [[Refaḥ|Řèfaḥ]], named before him.
 
-His own son is called [[Taḥan-fils-de-Telaḥ|Taḥan]]. Five more generations, and we come to Yəhōshuaʿ, son of Nūn (*1 Chronicles* 7:27).
+His own son is called [[Taḥan-fils-de-Telaḥ|Taḥan]]. Five more generations, and we come to [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nun|Nūn]] (*1 Chronicles* 7:27).
 
 ## See also
 

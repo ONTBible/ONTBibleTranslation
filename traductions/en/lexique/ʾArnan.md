@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾAřnān* / אַרְנָן). We do not know what this name means.
 
 ## A verse that is hard to read
 
-*1 Chronicles* 3:21 begins simply: the son of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] is Pəlatyāh, and Yəshaʿyāh. Then the sentence changes: “*the sons of Řəfāyāh, the sons of ʾAřnān, the sons of ʿOvadyāh, the sons of Shəkhanyāh*”. We can understand that these are four other houses that came from Ḥănanyāh. We can also see in them families of the house of Dāwid, with no exact link. So ʾAřnān is a descendant of Dāwid, the leader of a family of which no member is named.
+*1 Chronicles* 3:21 begins simply: the son of [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] is [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]], and [[Yeshaʿyah-fils-de-Ḥananyah|Yəshaʿyāh]]. Then the sentence changes: “*the sons of [[Refayah-descendant-de-Zerubbavel|Řəfāyāh]], the sons of ʾAřnān, the sons of [[ʿOvadyah-descendant-de-Zerubbavel|ʿOvadyāh]], the sons of [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]]*”. We can understand that these are four other houses that came from [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]]. We can also see in them families of the house of [[Dawid|Dāwid]], with no exact link. So ʾAřnān is a descendant of [[Dawid|Dāwid]], the leader of a family of which no member is named.
 
 ## See also
 

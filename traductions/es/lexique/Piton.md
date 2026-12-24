@@ -7,13 +7,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Pīthōn* / פִּיתוֹן). No se sabe qué significa este nombre.
 
 ## Un descendiente del primer rey
 
-Pīthōn es el primero que se nombra de los cuatro hijos de [[Mikhah-fils-de-Mefivoshet|Mīkhāh]] (*1 Crónicas* 8:35 y 9:41). Remontando, encontramos a su abuelo Məfīvoshèth, el lisiado al que Dāwid hacía comer a su mesa, luego a Yəhōnāthān, luego al rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. La familia conservó la lista de sus nombres, incluso sin el poder. La línea sigue por otro hijo, [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]]. De los hijos de Pīthōn no se lee nada.
+Pīthōn es el primero que se nombra de los cuatro hijos de [[Mikhah-fils-de-Mefivoshet|Mīkhāh]] (*1 Crónicas* 8:35 y 9:41). Remontando, encontramos a su abuelo [[Mefivoshet|Məfīvoshèth]], el lisiado al que [[Dawid|Dāwid]] hacía comer a su mesa, luego a [[Yehonatan|Yəhōnāthān]], luego al rey [[Shaʾul-fils-de-Qish|Shāʾūl]]. La familia conservó la lista de sus nombres, incluso sin el poder. La línea sigue por otro hijo, [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]]. De los hijos de Pīthōn no se lee nada.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
-(*Bèn-Zōḥéth* / בֶּן־זוֹחֵת). El nombre significa «hijo de Zōḥéth». No se sabe qué significa Zōḥéth.
+(*Bèn-Zōḥéth* / בֶּן־זוֹחֵת). El nombre significa «hijo de [[Zoḥet|Zōḥéth]]». No se sabe qué significa [[Zoḥet|Zōḥéth]].
 
 ## El versículo se detiene demasiado pronto
 
-«*Y los hijos de [[Yishʿi-pere-de-Zoḥet|Yishʿī]]: Zōḥéth y Bèn-Zōḥéth*» (*1 Crónicas* 4:20). Un hermano de [[Zoḥet|Zōḥéth]] que se llama «hijo de Zōḥéth» es extraño. Quizá el texto decía: «y el hijo de Zōḥéth», seguido de un nombre que se perdió. La lista pasa, en efecto, enseguida a otra familia. Bèn-Zōḥéth sería entonces un nieto de Yishʿī, cuyo nombre ya no tenemos.
+«*Y los hijos de [[Yishʿi-pere-de-Zoḥet|Yishʿī]]: [[Zoḥet|Zōḥéth]] y Bèn-Zōḥéth*» (*1 Crónicas* 4:20). Un hermano de [[Zoḥet|Zōḥéth]] que se llama «hijo de [[Zoḥet|Zōḥéth]]» es extraño. Quizá el texto decía: «y el hijo de [[Zoḥet|Zōḥéth]]», seguido de un nombre que se perdió. La lista pasa, en efecto, enseguida a otra familia. Bèn-Zōḥéth sería entonces un nieto de [[Yishʿi-pere-de-Zoḥet|Yishʿī]], cuyo nombre ya no tenemos.
 
 ## Ver también
 

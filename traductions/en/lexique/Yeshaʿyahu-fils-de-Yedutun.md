@@ -10,7 +10,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Yəshaʿyāhū* / יְשַׁעְיָהוּ) means “deliverance of Yāhū”. *Yāhū* is a short form of **YHWH**.
 

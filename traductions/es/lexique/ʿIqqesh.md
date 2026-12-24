@@ -9,15 +9,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿIqqésh* / עִקֵּשׁ). En hebreo, *ʿiqqésh* significa «torcido». Es un nombre sorprendente para un niño. El texto no lo explica.
 
 ## Un hombre de Təqōaʿ
 
-A ʿIqqésh se lo conoce por su hijo [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]], uno de los combatientes de élite de [[Dawid|Dāwid]]. Dos listas lo nombran así: «*ʿĪřāʾ, hijo de ʿIqqésh, el Təqōʿī*» (*2 Samuel* 23:26; *1 Crónicas* 11:28).
+A ʿIqqésh se lo conoce por su hijo [[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]], uno de los combatientes de élite de [[Dawid|Dāwid]]. Dos listas lo nombran así: «[[ʿIraʾ-fils-d-ʿIqqesh|ʿĪřāʾ]]*, hijo de ʿIqqésh, el [[Teqoaʿ|Təqōʿī]]*» (*2 Samuel* 23:26; *1 Crónicas* 11:28).
 
-Təqōʿī significa «de Təqōaʿ», una ciudad pequeña de Yəhūdāh, al mediodía de Béth Lèḥèm. De allí hizo venir Yōʾāv a una mujer sabia para hablar a Dāwid (*2 Samuel* 14:2). Es también la tierra del **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], que habló más tarde en nombre de **YHWH** (*Amós* 1:1).
+[[Teqoaʿ|Təqōʿī]] significa «de [[Teqoaʿ|Təqōaʿ]]», una ciudad pequeña de [[Yehudah|Yəhūdāh]], al mediodía de [[Beit-Leḥem|Béth Lèḥèm]]. De allí hizo venir [[Yoʾav|Yōʾāv]] a una mujer sabia para hablar a [[Dawid|Dāwid]] (*2 Samuel* 14:2). Es también la tierra del **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], que habló más tarde en nombre de **YHWH** (*Amós* 1:1).
 
 ## El sexto mes
 

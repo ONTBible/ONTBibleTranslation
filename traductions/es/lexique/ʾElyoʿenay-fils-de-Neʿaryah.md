@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). El nombre significa «hacia **YHWH** están mis ojos».
 
@@ -15,7 +15,7 @@
 
 Un canto dice lo mismo que este nombre: los servidores miran la mano de su señor, «*así nuestros ojos hacia **YHWH***» (*Salmos* 123:2).
 
-ʾÈlyōʿénay es el mayor, o al menos el primero nombrado, de los tres hijos de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] (*1 Crónicas* 3:23). Él mismo tiene siete hijos, desde [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]] hasta [[ʿAnani|ʿĂnānī]] (*1 Crónicas* 3:24). ==Con ellos termina la lista de los descendientes de Dāwid.== Son los últimos que el autor de las *Crónicas* conoce, o quiere nombrar.
+ʾÈlyōʿénay es el mayor, o al menos el primero nombrado, de los tres hijos de [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] (*1 Crónicas* 3:23). Él mismo tiene siete hijos, desde [[Hodawyah-fils-de-ʾElyoʿenay|Hōdawyāh]] hasta [[ʿAnani|ʿĂnānī]] (*1 Crónicas* 3:24). ==Con ellos termina la lista de los descendientes de [[Dawid|Dāwid]].== Son los últimos que el autor de las *Crónicas* conoce, o quiere nombrar.
 
 ## Ver también
 

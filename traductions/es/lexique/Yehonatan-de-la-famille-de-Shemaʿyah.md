@@ -9,19 +9,19 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yəhōnāthān* / יְהוֹנָתָן) significa «**YHWH** ha dado». *Yəhō* es una forma corta de **YHWH**.
 
 ## El nombre largo y el nombre corto
 
-Cuatro versículos más arriba, la misma lista cita a un [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Nehemías* 12:14). Es el mismo nombre, un poco acortado. La forma larga permite ver que se trata de otro hombre. Yəhōnāthān es jefe de la familia de [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], que sirve en el santuario desde la vuelta de Bāvèl (*Nehemías* 12:18). Se lo nombra entre [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] y Mattənay.
+Cuatro versículos más arriba, la misma lista cita a un [[Yonatan-de-la-famille-de-Mallukh|Yōnāthān]] (*Nehemías* 12:14). Es el mismo nombre, un poco acortado. La forma larga permite ver que se trata de otro hombre. Yəhōnāthān es jefe de la familia de [[Shemaʿyah-kohen-revenu-de-Bavel|Shəmaʿyāh]], que sirve en el santuario desde la vuelta de [[Bavel|Bāvèl]] (*Nehemías* 12:18). Se lo nombra entre [[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]] y [[Mattenay-de-la-famille-de-Yoyariv|Mattənay]].
 
 ## El mismo nombre
 
 Otras seis personas lo llevan.
 
-- [[Yonatan|Yōnāthān, hijo de ʾÈvyāthāř]]
+- [[Yonatan-fils-de-ʾEvyatar|Yōnāthān, hijo de ʾÈvyāthāř]]
 - [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān, enviado por Yəhōshāfāt]]
 - [[Yehonatan-fils-de-Gereshom|Yəhōnāthān, hijo de Géřəshom]]
 - [[Yehonatan|Yəhōnāthān, hijo de Shāʾūl]]

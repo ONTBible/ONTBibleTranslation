@@ -7,13 +7,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yathnīʾél* / יַתְנִיאֵל) significa «**ʾÉl** toma a su servicio», como se contrata a un obrero. **ʾÉl** es el nombre de Dios en singular.
 
 ## Una familia de porteros
 
-La casa de **YHWH** tiene puertas, y hacen falta hombres para guardarlas. [[Meshelemyahu|Məshèlèmyāhū]] y sus siete hijos hacen ese trabajo. Yathnīʾél es el cuarto, en el centro exacto de la lista (*1 Crónicas* 26:2). La suerte confía a su padre la puerta de oriente (*1 Crónicas* 26:14). Es la única puerta donde se ponen seis guardianes. Las demás tienen cuatro por día (*1 Crónicas* 26:17).
+La casa de **YHWH** tiene puertas, y hacen falta hombres para guardarlas. [[Meshelemyahu|Məshèlèmyāhū]] y sus siete hijos hacen ese trabajo. Yathnīʾél es el cuarto, en el centro exacto de la lista (*1 Crónicas* 26:2). La suerte confía a su padre la puerta de oriente (*1 Crónicas* 26:14). Allí se ponen seis guardianes. En el septentrión y en el mediodía hay cuatro por día (*1 Crónicas* 26:17).
 
 ## Ver también
 

@@ -6,7 +6,7 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Lāʾél* / לָאֵל). El nombre significa «para **ʾÉl**», es decir, «que pertenece a **ʾÉl**».
 
@@ -14,7 +14,7 @@
 
 Bastan dos palabritas para hacerlo: *lā*, «para», y **ʾÉl**, Dios.
 
-Lāʾél es de la familia de [[Gereshon|Géřəshōn]], en la tribu de Léwī. Se lo conoce por un solo versículo, donde es el padre de [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]] (*Números* 3:24). Su hijo dirige a los que pliegan y transportan las telas de la tienda de **YHWH** en el desierto.
+Lāʾél es de la familia de [[Gereshon|Géřəshōn]], en la tribu de [[Lewi|Léwī]]. Se lo conoce por un solo versículo, donde es el padre de [[ʾElyasaf-fils-de-Laʾel|ʾÈlyāsāf]] (*Números* 3:24). Su hijo dirige a los que pliegan y transportan las telas de la tienda de **YHWH** en el desierto.
 
 ## Ver también
 

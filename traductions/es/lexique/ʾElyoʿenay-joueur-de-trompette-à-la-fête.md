@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) significa «hacia **YHWH** están mis ojos». Es una frase entera en un solo nombre.
 
 ## Soplar en la casa de Dios
 
-Las trompetas son cosa de los **kohănīm**: es a ellos a quienes la *tōřāh* las confía (*Números* 10:8). El día de la fiesta de la muralla, son siete los que las tocan, y ʾÈlyōʿénay es el quinto, entre [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh]] y [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh]] (*Nehemías* 12:41). Un [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|kohén del mismo nombre]] se había casado con una extranjera en tiempos de ʿÈzřāʾ (*Esdras* 10:22). No se sabe si es él.
+Las trompetas son cosa de los **kohănīm**: es a ellos a quienes la *tōřāh* las confía (*Números* 10:8). El día de la fiesta de la muralla, son siete los que las tocan, y ʾÈlyōʿénay es el quinto, entre [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh]] y [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh]] (*Nehemías* 12:41). Un [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|kohén del mismo nombre]] se había casado con una extranjera en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Esdras* 10:22). No se sabe si es él.
 
 ## El mismo nombre
 

@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) means “**ʾÉl** has helped”. **ʾÉl** is a name of God.
 
@@ -16,7 +16,7 @@
 
 ʾÈlʿāzāř is a man of the people, of the family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]. He married a foreign woman. On the list, he is the fifth of the seven men of his family. Just after him comes a [[Malkiyyah-second-du-nom-chez-Parʿosh|Malkiyyāh]], and two places earlier [[Malkiyyah-premier-du-nom-chez-Parʿosh|another]] (*Ezra* 10:25).
 
-The first [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] we know of was a son of ʾAhăřon, and a **kohén**. This one is not: his family is placed under “Yisřāʾél”, the rest of the people.
+The first [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] we know of was a son of [[ʾAharon|ʾAhăřon]], and a **kohén**. This one is not: his family is placed under “[[Yisraʾel|Yisřāʾél]]”, the rest of the people.
 
 ## The same name
 

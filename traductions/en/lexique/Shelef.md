@@ -6,7 +6,7 @@
 
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Shālèf* / שָׁלֶף). We hear in it *shālaf* (שָׁלַף), ==to draw out==. It is most often the gesture of the sword. In *Judges* 8:20, a very young man “*did not draw his sword, for he was afraid*”.
 

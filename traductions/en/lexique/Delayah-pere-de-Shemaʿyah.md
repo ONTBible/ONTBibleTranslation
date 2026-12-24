@@ -7,13 +7,13 @@
 - *duh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Dəlāyāh* / דְּלָיָה) means “Yāh has drawn”, as one pulls a bucket up from the well. Yāh is a short form of **YHWH**.
 
 ## The father of the man who was paid
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] tells how one day he went into the house of [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], son of Dəlāyāh. Shəmaʿyāh advises him to hide in the Temple, because people were going to come and kill him at night (*Nehemiah* 6:10). Nəḥèmyāh understands that his enemies have paid him to speak this way (*Nehemiah* 6:12). Dəlāyāh is named only to say whose son Shəmaʿyāh is. Nothing shows that he knew of the matter.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] tells how one day he went into the house of [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], son of Dəlāyāh. [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] advises him to hide in the Temple, because people were going to come and kill him at night (*Nehemiah* 6:10). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] understands that his enemies have paid him to speak this way (*Nehemiah* 6:12). Dəlāyāh is named only to say whose son [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]] is. Nothing shows that he knew of the matter.
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yəshōḥāyāh* / יְשׁוֹחָיָה). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
 
 ## Un jefe entre trece
 
-Yəshōḥāyāh es el tercero de una fila de siete nombres (*1 Crónicas* 4:36). Con los versículos vecinos, eso hace trece jefes de la tribu de Shimʿōn.
+Yəshōḥāyāh es el tercero de una fila de siete nombres (*1 Crónicas* 4:36). Con los versículos vecinos, eso hace trece jefes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]].
 
-Su territorio está en el mediodía, alrededor de Bəʾéř Shèvaʿ, al borde del desierto. La hierba es escasa allí. Cuando sus clanes se hacen demasiado numerosos, van a buscarla a otra parte y llegan a un valle donde abunda (*1 Crónicas* 4:39-40).
+Su territorio está en el mediodía, alrededor de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], al borde del desierto. La hierba es escasa allí. Cuando sus clanes se hacen demasiado numerosos, van a buscarla a otra parte y llegan a un valle donde abunda (*1 Crónicas* 4:39-40).
 
 ## Cómo lo sabemos
 

@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע). The name means “**ʾÉl** has heard”. In it we recognize **ʾÉl**, a name of God, and the verb *shāmaʿ*, to hear, to listen.
 
 ## A son born in the new city
 
-[[Dawid|Dāwid]] has just taken Yəřūshālayim and made it his city. Sons and daughters are born to him there. ʾĔlīshāmāʿ opens the last group in the list, with [[ʾElyadaʿ-fils-de-Dawid|ʾÈlyādāʿ]] and [[ʾElifalet|ʾĔlīfālèt]] (*2 Samuel* 5:16). The names of these three brothers all begin with *ʾÉl* in this list.
+[[Dawid|Dāwid]] has just taken [[Yerushalayim|Yəřūshālayim]] and made it his city. Sons and daughters are born to him there. ʾĔlīshāmāʿ opens the last group in the list, with [[ʾElyadaʿ-fils-de-Dawid|ʾÈlyādāʿ]] and [[ʾElifalet|ʾĔlīfālèt]] (*2 Samuel* 5:16). The names of these three brothers all begin with *ʾÉl* in this list.
 
 The Bible tells nothing about him. We do not know his mother's name, or whether he had children.
 

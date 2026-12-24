@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*Ḥāgāv* / חָגָב) means “locust”. The men sent by Moshèh to see the land of Kənaʿan use this word: next to its inhabitants, they say, “*we were in our own eyes like locusts*” (*Numbers* 13:33).
+(*Ḥāgāv* / חָגָב) means “locust”. The men sent by [[Mosheh|Moshèh]] to see the land of [[Kenaʿan|Kənaʿan]] use this word: next to its inhabitants, they say, “*we were in our own eyes like locusts*” (*Numbers* 13:33).
 
 ## A single verse
 
-The sons of Ḥāgāv are temple servants who came back from Bāvèl. Their name opens a line of three families, with those of [[Shalmay]] and [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān]] (*Ezra* 2:46). The copy in *Nehemiah* does not have them. So without *Ezra*, we would not know of this family.
+The sons of Ḥāgāv are temple servants who came back from [[Bavel|Bāvèl]]. Their name opens a line of three families, with those of [[Shalmay]] and [[Ḥanan-ancêtre-de-serviteurs-du-temple|Ḥānān]] (*Ezra* 2:46). The copy in *Nehemiah* does not have them. So without *Ezra*, we would not know of this family.
 
 ## How we know this
 

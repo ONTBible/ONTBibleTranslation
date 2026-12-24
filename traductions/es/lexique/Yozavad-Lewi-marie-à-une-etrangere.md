@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) significa «**YHWH** ha dado». El nombre viene del verbo *zāvad*, hacer un regalo.
 
 ## Al frente de los Ləwiyyim
 
-Yōzāvād es el primero de los seis hombres de [[Lewi-fils-de-Yaʿaqov|Léwī]] que la investigación de ʿÈzřāʾ encuentra casados con extranjeras (*Esdras* 10:23).
+Yōzāvād es el primero de los seis hombres de [[Lewi|Léwī]] que la investigación de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] encuentra casados con extranjeras (*Esdras* 10:23).
 
-Unos meses antes, un [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] de Léwī vigilaba el pesaje del oro traído de Bāvèl (*Esdras* 8:33). Y un [[Yozavad-qui-explique-la-torah|Yōzāvād]] explica más tarde al pueblo las instrucciones de Moshèh (*Nehemías* 8:7). Si es cada vez el mismo hombre, conservó su puesto después de la investigación. Pero el nombre es corriente.
+Unos meses antes, un [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] de [[Lewi|Léwī]] vigilaba el pesaje del oro traído de [[Bavel|Bāvèl]] (*Esdras* 8:33). Y un [[Yozavad-qui-explique-la-torah|Yōzāvād]] explica más tarde al pueblo las instrucciones de [[Mosheh|Moshèh]] (*Nehemías* 8:7). Si es cada vez el mismo hombre, conservó su puesto después de la investigación. Pero el nombre es corriente.
 
 ## El mismo nombre
 

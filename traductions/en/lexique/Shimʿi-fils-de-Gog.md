@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
 
 ## In the middle of a line of leaders
 
-Shimʿī is of the tribe of Řəʾūvén. His great-grandfather [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] opens a list of eight men, each the son of the one before. He is the fourth in it (*1 Chronicles* 5:4).
+Shimʿī is of the tribe of [[Reʾuven|Řəʾūvén]]. His great-grandfather [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]] opens a list of eight men, each the son of the one before. He is the fourth in it (*1 Chronicles* 5:4).
 
-His grandfather was called Shəmaʿyāh, “Yāh has heard”. So the same verb is found in the two names, two generations apart. About fifteen other men named Shimʿī appear in the Bible.
+His grandfather was called [[Shemaʿyah-fils-de-Yoʾel|Shəmaʿyāh]], “Yāh has heard”. So the same verb is found in the two names, two generations apart. About fifteen other men named Shimʿī appear in the Bible.
 
 ## See also
 

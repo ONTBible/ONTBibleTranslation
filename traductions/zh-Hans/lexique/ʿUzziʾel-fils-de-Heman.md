@@ -1,0 +1,46 @@
+# ʿUzzīʾél，Hémān 的儿子
+
+## 读音
+
+*ʿuz-zi-ʾÊL*——重音在 *ʾÊL*。
+
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+- *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
+- *zz*：在这个字母上停留片刻；z 是浊音，像英语 zoo 的 z。
+
+## **Shém**（名字）
+
+（*ʿUzzīʾél* / עֻזִּיאֵל）的意思是“我的力量是 **ʾÉl**”。**ʾÉl** 是上帝的名字，用的是单数。
+
+## ʿUzzīʾél 还是 ʿĂzařʾél？
+
+ʿUzzīʾél 是 [[Heman-le-chanteur|Hémān]] 的第三个儿子（*历代志上* 25:4）。可是抽签的时候，没有抽到他的名字。第十一班抽到的是一个从没提过的 ʿĂzařʾél（*历代志上* 25:18）。[[Heman-le-chanteur|Hémān]] 其他的儿子全都在。所以人们认为是同一个人。两个名字很像，一个说“我的力量”，一个说“帮助了”。为什么不一样，文本没有解释。
+
+## 另见
+
+家人：父亲 [[Heman-le-chanteur|Hémān]]。
+
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、[[Hotir|Hōthīř]]，还有其他人。
+
+## 同名的人
+
+另有五个人也叫这个名字。
+
+- [[ʿUzziʾel-descendant-de-Yedutun|ʿUzzīʾél，Yədūthūn 的后代]]
+- [[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél，Bèlaʿ 的儿子]]
+- [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél，Qəhāth 的儿子]]
+- [[ʿUzziʾel-fils-de-Yishʿi|ʿUzzīʾél，Yishʿī 的儿子]]
+- [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél，Ḥařhăyāh 的儿子]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现两次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עֻזִּיאֵל 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · עֻזִּיאֵל
+
+叫这个名字的不止一个人；编号 5816 是他们共用的。

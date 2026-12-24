@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yèḥdəyāhū* / יֶחְדְּיָהוּ) significa «que **YHWH** dé alegría». Termina en Yāhū, una forma corta de **YHWH**.
 
 ## Entre los descendientes de Moshèh
 
-Los **kohănīm** han recibido sus turnos. Se pasa al «*resto de los hijos de Léwī*». Yèḥdəyāhū es el primer nombre nuevo. Es de la familia de [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]], que desciende de [[Mosheh|Moshèh]] (*1 Crónicas* 24:20). «Hijo» puede significar aquí descendiente. [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Otro Yèḥdəyāhū]] vive en la misma época. Se ocupa de las burras de [[Dawid|Dāwid]] (*1 Crónicas* 27:30).
+Los **kohănīm** han recibido sus turnos. Se pasa al «*resto de los hijos de [[Lewi|Léwī]]*». Yèḥdəyāhū es el primer nombre nuevo. Es de la familia de [[Shevuʾel-fils-de-Gereshom|Shūvāʾél]], que desciende de [[Mosheh|Moshèh]] (*1 Crónicas* 24:20). «Hijo» puede significar aquí descendiente. [[Yeḥdeyahu-gardien-des-ânesses-de-Dawid|Otro Yèḥdəyāhū]] vive en la misma época. Se ocupa de las burras de [[Dawid|Dāwid]] (*1 Crónicas* 27:30).
 
 ## Ver también
 

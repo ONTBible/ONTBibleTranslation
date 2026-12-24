@@ -13,13 +13,13 @@
 
 (*ʾÉliyyāhū* / אֵלִיָּהוּ) — **ʾÉl**, then *ī*, “my”, then *Yāhū*, the short form of **YHWH**. ==My **ʾÉl** is **YHWH**.==
 
-He lives in a kingdom where the king serves the Baʿal. ==He only has to say his name to say which side he is on.==
+He lives in a kingdom where the king serves the [[Baʿal]]. ==He only has to say his name to say which side he is on.==
 
 ## “How long will you limp?”
 
-He appears all at once, and we are not told whose son he is. He is standing before King ʾAḥʾāv, and he announces: there will be neither dew nor rain, except at my word (*1 Kings* 17:1).
+He appears all at once, and we are not told whose son he is. He is standing before King [[ʾAḥʾav|ʾAḥʾāv]], and he announces: there will be neither dew nor rain, except at my word (*1 Kings* 17:1).
 
-In the third year, the whole people is on Mount Kařmèl. He steps forward and asks his question: “*How long will you limp on both sides? If **YHWH** is the **ʾĔlohīm**, follow him; if it is the Baʿal, follow him.*” (*1 Kings* 18:21). ==And the people do not answer a word.==
+In the third year, the whole people is on Mount [[Karmel|Kařmèl]]. He steps forward and asks his question: “*How long will you limp on both sides? If **YHWH** is the **ʾĔlohīm**, follow him; if it is the [[Baʿal]], follow him.*” (*1 Kings* 18:21). ==And the people do not answer a word.==
 
 Then fire falls from the sky, and they all shout: “***YHWH**, he is the **ʾĔlohīm**!*” (18:39). Listen well: it is ==almost his name== that they have just shouted.
 
@@ -27,17 +27,17 @@ Then fire falls from the sky, and they all shout: “***YHWH**, he is the **ʾĔ
 
 Then the queen swears to kill him. He flees into the desert, he sits down under a bush, and he asks to die (19:4).
 
-He walks as far as the mountain of Ḥořév. A great wind tears the rocks: **YHWH** is not in the wind. The earth shakes, and he is not in the shaking. A fire passes, and he is not in the fire.
+He walks as far as the mountain of [[Ḥorev|Ḥořév]]. A great wind tears the rocks: **YHWH** is not in the wind. The earth shakes, and he is not in the shaking. A fire passes, and he is not in the fire.
 
 After the fire, there is *qōl dəmāmāh daqqāh*, ==“a voice of silence, thin”== (19:12). ʾÉliyyāhū covers his face with his cloak.
 
 ## His řūaḥ passes to another
 
-On the day he is to be taken away, he crosses the [[Yařdén]] with ʾĔlīshāʿ, who serves him. What do you want me to do for you? “*Let there be on me a double share of your **řūaḥ***” (*2 Kings* 2:9).
+On the day he is to be taken away, he crosses the [[Yařdén]] with [[ʾElishaʿ|ʾĔlīshāʿ]], who serves him. What do you want me to do for you? “*Let there be on me a double share of your **řūaḥ***” (*2 Kings* 2:9).
 
-The double share is what the law gives to the ==eldest son== (*Deuteronomy* 21:17). ʾĔlīshāʿ is asking to be the heir.
+The double share is what the law gives to the ==eldest son== (*Deuteronomy* 21:17). [[ʾElishaʿ|ʾĔlīshāʿ]] is asking to be the heir.
 
-A chariot of fire and horses of fire separate them, and ʾÉliyyāhū goes up in the storm. The cloak is left on the ground. When ʾĔlīshāʿ comes back, the others say on seeing him: “*the **řūaḥ** of ʾÉliyyāhū has settled on ʾĔlīshāʿ*” (2:15).
+A chariot of fire and horses of fire separate them, and ʾÉliyyāhū goes up in the storm. The cloak is left on the ground. When [[ʾElishaʿ|ʾĔlīshāʿ]] comes back, the others say on seeing him: “*the **řūaḥ** of ʾÉliyyāhū has settled on [[ʾElishaʿ|ʾĔlīshāʿ]]*” (2:15).
 
 Here we learn something about the **řūaḥ**. ==It is someone's, it comes from him, and yet it can settle on another.==
 
@@ -47,7 +47,7 @@ He did not die, he was seen going up. So people wait for him. The last words of 
 
 ## See also
 
-**řūaḥ**, what passes from him to ʾĔlīshāʿ. **ʾÉl** and **YHWH**, which are in his name. **nāvīʾ**, what he is. The [[Yařdén]], which he opens with his cloak. [[Yeriḥo|Yəřīḥō]], from where they watch him leave.
+**řūaḥ**, what passes from him to [[ʾElishaʿ|ʾĔlīshāʿ]]. **ʾÉl** and **YHWH**, which are in his name. **nāvīʾ**, what he is. The [[Yařdén]], which he opens with his cloak. [[Yeriḥo|Yəřīḥō]], from where they watch him leave.
 
 ## How we know this
 

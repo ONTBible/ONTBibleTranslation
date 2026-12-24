@@ -9,7 +9,7 @@
 - *q*: ein *k* ganz hinten im Mund, am Zäpfchen.
 - *h*: am Wortende hört man es nicht.
 
-## Der shém
+## Der **Shém**
 
 (*Řivqāh* / רִבְקָה) — ==der Text erklärt den Namen nicht==. Man bringt ihn mit *mařbéq* (מַרְבֵּק) zusammen, ==dem Stall, in dem man das Kalb angebunden hält== (*1. Samuel* 28:24): Der Name würde dann *das Band* bedeuten, *das, was festbindet*. Das ist ein Vorschlag, und nichts bestätigt ihn.
 
@@ -29,11 +29,11 @@ Die Antwort ist ein Wort über zwei **gōyim**, das mit drei Wörtern endet: *w�
 
 ### Die, die liebt
 
-Der Text stellt die beiden Eltern nebeneinander, und die Grammatik trennt sie: „[[Yitsḥāq]] *liebte ʿÉsāw, denn das Wild war in seinem Mund; und Řivqāh liebt Yaʿăqov*“ (25:28). Er ==in der Vergangenheit und mit einem Grund==; sie ==im Partizip und ohne Grund==.
+Der Text stellt die beiden Eltern nebeneinander, und die Grammatik trennt sie: „[[Yitsḥāq]] *liebte [[ʿEsaw|ʿÉsāw]], denn das Wild war in seinem Mund; und Řivqāh liebt [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*“ (25:28). Er ==in der Vergangenheit und mit einem Grund==; sie ==im Partizip und ohne Grund==.
 
 Als die Stunde der Ausstattung kommt, ist sie es, die zuhört, die das Essen zubereitet, die [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] die Kleider seines Bruders anzieht. Er hat Angst, entdeckt zu werden; sie antwortet: „*Auf mich komme, was dir dein Gewicht nehmen würde, mein Sohn*“ — *ʿālay qiləlāthəkhā bənī* (*Genesis* 27:13). Das ist die *qəlālāh*, das Gegenteil der Ausstattung. Dann schickt sie ihn zu ihrem Bruder [[Lāvān]]: „*Warum sollte ich euch beide an einem einzigen Tag verlieren?*“ (27:45).
 
-==Nach diesem Aufbruch verschwindet sie aus der Erzählung.== Ihr Tod wird nicht erzählt. Der Text nennt nur den Tod ihrer Amme, Dəvōřāh, unter einer Eiche bei [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 35:8), und durch den Mund von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der im Sterben liegt, dass sie in Makhpélāh ruht, mit [[Yitsḥāq]] (49:31).
+==Nach diesem Aufbruch verschwindet sie aus der Erzählung.== Ihr Tod wird nicht erzählt. Der Text nennt nur den Tod ihrer Amme, [[Devorah-nourrice-de-Rivqah|Dəvōřāh]], unter einer Eiche bei [[Bet-ʾEl|Béth-ʾÉl]] (*Genesis* 35:8), und durch den Mund von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der im Sterben liegt, dass sie in [[Makhpelah|Makhpélāh]] ruht, mit [[Yitsḥāq]] (49:31).
 
 ## Siehe auch
 

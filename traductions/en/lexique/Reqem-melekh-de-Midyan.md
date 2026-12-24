@@ -8,15 +8,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Řèqèm* / רֶקֶם). The name probably comes from a verb that means “to embroider”, to mix colored threads.
 
 ## Killed with four others
 
-Řèqèm is named second of the five **məlākhīm**, the kings, whom Yisřāʾél kills in Midyān (*Numbers* 31:8). The army had not set out alone. Pīnəḥās, the son of the **kohén**, marched with it and carried the trumpets (*Numbers* 31:6).
+Řèqèm is named second of the five **məlākhīm**, the kings, whom [[Yisraʾel|Yisřāʾél]] kills in [[Midyan|Midyān]] (*Numbers* 31:8). The army had not set out alone. [[Pinḥas|Pīnəḥās]], the son of the **kohén**, marched with it and carried the trumpets (*Numbers* 31:6).
 
-After their death, their towns and their camps are burned. The land where these chiefs lived passes to the tribe of Řəʾūvén (*Joshua* 13:21).
+After their death, their towns and their camps are burned. The land where these chiefs lived passes to the tribe of [[Reʾuven|Řəʾūvén]] (*Joshua* 13:21).
 
 ## The same name
 

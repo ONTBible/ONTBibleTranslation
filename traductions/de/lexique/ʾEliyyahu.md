@@ -13,13 +13,13 @@
 
 (*ʾÉliyyāhū* / אֵלִיָּהוּ) — **ʾÉl**, dann *ī*, „mein“, dann *Yāhū*, die Kurzform von **YHWH**. ==Mein **ʾÉl** ist **YHWH**.==
 
-Er lebt in einem Reich, in dem der König dem Baʿal dient. ==Er braucht nur seinen Namen zu sagen, und man weiß, auf welcher Seite er steht.==
+Er lebt in einem Reich, in dem der König dem [[Baʿal]] dient. ==Er braucht nur seinen Namen zu sagen, und man weiß, auf welcher Seite er steht.==
 
 ## „Wie lange wollt ihr noch hinken?“
 
-Er taucht plötzlich auf, ohne dass gesagt wird, wessen Sohn er ist. Er steht vor dem König ʾAḥʾāv und kündigt an: Es wird weder Tau noch Regen geben, außer auf mein Wort hin (*1. Könige* 17:1).
+Er taucht plötzlich auf, ohne dass gesagt wird, wessen Sohn er ist. Er steht vor dem König [[ʾAḥʾav|ʾAḥʾāv]] und kündigt an: Es wird weder Tau noch Regen geben, außer auf mein Wort hin (*1. Könige* 17:1).
 
-Im dritten Jahr ist das ganze Volk auf dem Berg Kařmèl. Er tritt vor und stellt seine Frage: „*Wie lange wollt ihr noch nach beiden Seiten hinken? Wenn **YHWH** der **ʾĔlohīm** ist, folgt ihm; wenn es der Baʿal ist, folgt ihm.*“ (*1. Könige* 18:21). ==Und das Volk antwortet kein einziges Wort.==
+Im dritten Jahr ist das ganze Volk auf dem Berg [[Karmel|Kařmèl]]. Er tritt vor und stellt seine Frage: „*Wie lange wollt ihr noch nach beiden Seiten hinken? Wenn **YHWH** der **ʾĔlohīm** ist, folgt ihm; wenn es der [[Baʿal]] ist, folgt ihm.*“ (*1. Könige* 18:21). ==Und das Volk antwortet kein einziges Wort.==
 
 Da fällt das Feuer vom Himmel, und alle rufen: „***YHWH**, er ist der **ʾĔlohīm**!*“ (18:39). Hör genau hin: Was sie da gerufen haben, ist ==fast sein Name==.
 
@@ -27,17 +27,17 @@ Da fällt das Feuer vom Himmel, und alle rufen: „***YHWH**, er ist der **ʾĔl
 
 Da schwört die Königin, ihn zu töten. Er flieht in die Wüste, setzt sich unter einen Strauch und bittet darum, zu sterben (19:4).
 
-Er geht bis zum Berg Ḥořév. Ein großer Wind zerreißt die Felsen: **YHWH** ist nicht im Wind. Die Erde bebt, und er ist nicht im Beben. Ein Feuer zieht vorbei, und er ist nicht im Feuer.
+Er geht bis zum Berg [[Ḥorev|Ḥořév]]. Ein großer Wind zerreißt die Felsen: **YHWH** ist nicht im Wind. Die Erde bebt, und er ist nicht im Beben. Ein Feuer zieht vorbei, und er ist nicht im Feuer.
 
 Nach dem Feuer kommt *qōl dəmāmāh daqqāh*, ==„eine Stimme aus Stille, ganz fein“== (19:12). ʾÉliyyāhū bedeckt sein Gesicht mit seinem Mantel.
 
 ## Seine řūaḥ geht auf einen anderen über
 
-An dem Tag, an dem er weggenommen werden soll, durchquert er den [[Yařdén]] mit ʾĔlīshāʿ, der ihm dient. Was soll ich für dich tun? „*Dass ein doppelter Anteil deiner **řūaḥ** auf mir sei*“ (*2. Könige* 2:9).
+An dem Tag, an dem er weggenommen werden soll, durchquert er den [[Yařdén]] mit [[ʾElishaʿ|ʾĔlīshāʿ]], der ihm dient. Was soll ich für dich tun? „*Dass ein doppelter Anteil deiner **řūaḥ** auf mir sei*“ (*2. Könige* 2:9).
 
-Der doppelte Anteil ist das, was das Gesetz dem ==ältesten Sohn== gibt (*Deuteronomium* 21:17). ʾĔlīshāʿ bittet darum, der Erbe zu sein.
+Der doppelte Anteil ist das, was das Gesetz dem ==ältesten Sohn== gibt (*Deuteronomium* 21:17). [[ʾElishaʿ|ʾĔlīshāʿ]] bittet darum, der Erbe zu sein.
 
-Ein Wagen aus Feuer und Pferde aus Feuer trennen die beiden, und ʾÉliyyāhū steigt im Sturm auf. Der Mantel ist auf der Erde liegen geblieben. Als ʾĔlīshāʿ zurückkommt, sagen die anderen, als sie ihn sehen: „*Die **řūaḥ** von ʾÉliyyāhū hat sich auf ʾĔlīshāʿ niedergelassen*“ (2:15).
+Ein Wagen aus Feuer und Pferde aus Feuer trennen die beiden, und ʾÉliyyāhū steigt im Sturm auf. Der Mantel ist auf der Erde liegen geblieben. Als [[ʾElishaʿ|ʾĔlīshāʿ]] zurückkommt, sagen die anderen, als sie ihn sehen: „*Die **řūaḥ** von ʾÉliyyāhū hat sich auf [[ʾElishaʿ|ʾĔlīshāʿ]] niedergelassen*“ (2:15).
 
 Man lernt hier etwas über die **řūaḥ**. ==Sie gehört jemandem, sie kommt von ihm, und doch kann sie sich auf einen anderen niederlassen.==
 
@@ -47,7 +47,7 @@ Er ist nicht gestorben, man hat ihn aufsteigen sehen. Also wartet man auf ihn. D
 
 ## Siehe auch
 
-**řūaḥ**, was von ihm auf ʾĔlīshāʿ übergeht. **ʾÉl** und **YHWH**, die in seinem Namen stehen. **nāvīʾ**, was er ist. Der [[Yařdén]], den er mit seinem Mantel öffnet. [[Yeriḥo|Yəřīḥō]], von wo aus man ihn fortgehen sieht.
+**řūaḥ**, was von ihm auf [[ʾElishaʿ|ʾĔlīshāʿ]] übergeht. **ʾÉl** und **YHWH**, die in seinem Namen stehen. **nāvīʾ**, was er ist. Der [[Yařdén]], den er mit seinem Mantel öffnet. [[Yeriḥo|Yəřīḥō]], von wo aus man ihn fortgehen sieht.
 
 ## Woher wir das wissen
 

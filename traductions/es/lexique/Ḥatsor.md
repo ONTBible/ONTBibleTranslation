@@ -8,11 +8,11 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥātsōř* / חָצוֹר) — de *ḥātséř* (*ḥātséř* / חָצֵר), ==el cercado==, el espacio rodeado por una cerca: el patio de una casa, el atrio de la tienda, o la aldea que no tiene muralla. *Ḥātsōř*: ==el lugar cercado==.
 
-El nombre es común, y el texto se lo da a ==varios lugares==: aldeas de [[Yehudah|Yəhūdāh]] y de [[Binyāmīn]], y, en [[Yirmeyahu|Yiřməyāhū]], unos «reinos de Ḥātsōř» en el fondo del desierto, entre los hijos de Qédāř. La más conocida es ==la gran ciudad del septentrión==, y es la que seguimos aquí.
+El nombre es común, y el texto se lo da a ==varios lugares==: aldeas de [[Yehudah|Yəhūdāh]] y de [[Binyāmin]], y, en [[Yirmeyahu|Yiřməyāhū]], unos «reinos de Ḥātsōř» en el fondo del desierto, entre los hijos de [[Qedar|Qédāř]]. La más conocida es ==la gran ciudad del septentrión==, y es la que seguimos aquí.
 
 ## El lugar
 
@@ -20,11 +20,11 @@ Una ciudad inmensa para su tiempo, al septentrión del país, por encima del val
 
 ## Lo que el corpus hace con él
 
-Su **mèlèkh**, Yāvīn, reúne contra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a todos los reyes del septentrión. Son derrotados. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] vuelve, toma la ciudad, hiere a su rey a espada — y ==la quema==. El texto insiste en ese detalle, y es único: todas las demás ciudades que se alzaban sobre sus montículos, [[Yisřāʾél]] no las quemó — ==solo Ḥātsōř, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la quemó== (11:13).
+Su **mèlèkh**, [[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], reúne contra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] a todos los reyes del septentrión. Son derrotados. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] vuelve, toma la ciudad, hiere a su rey a espada — y ==la quema==. El texto insiste en ese detalle, y es único: todas las demás ciudades que se alzaban sobre sus montículos, [[Yisřāʾél]] no las quemó — ==solo Ḥātsōř, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la quemó== (11:13).
 
 ### El segundo Yāvīn
 
-Luego, más tarde, el libro de los *Shofətīm* hace reaparecer ==a un Yāvīn, rey de [[Kenaʿan|Kənaʿan]], que reina en Ḥātsōř==. El comandante de su ejército se llama Sīsəřāʾ; sus novecientos carros de hierro oprimen a [[Yisřāʾél]] veinte años. Es contra él contra quien se levanta [[Devorah|Dəvōřāh]]. El mismo **shém** de rey, la misma ciudad, después de haber sido quemada. ==El texto no lo explica==: un nombre de dinastía, una ciudad reedificada, dos relatos de un mismo recuerdo — las lecturas existen, y la ONT no decide.
+Luego, más tarde, el libro de los *Shofətīm* hace reaparecer ==a un [[Yavin-maître-de-Siseraʾ|Yāvīn]], rey de [[Kenaʿan|Kənaʿan]], que reina en Ḥātsōř==. El comandante de su ejército se llama [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]]; sus novecientos carros de hierro oprimen a [[Yisřāʾél]] veinte años. Es contra él contra quien se levanta [[Devorah|Dəvōřāh]]. El mismo **shém** de rey, la misma ciudad, después de haber sido quemada. ==El texto no lo explica==: un nombre de dinastía, una ciudad reedificada, dos relatos de un mismo recuerdo — las lecturas existen, y la ONT no decide.
 
 ### Lo que sigue
 
@@ -32,9 +32,9 @@ Luego, más tarde, el libro de los *Shofətīm* hace reaparecer ==a un Yāvīn, 
 
 ### Lo que la tierra ha guardado
 
-Los ==archivos de Mari, a orillas del [[Prat|Pəřāth]]==, ya la nombran, siglos antes de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Más tarde, su rey escribe al faraón para asegurarle su fidelidad, y se han encontrado cartas de esa correspondencia en Mitsřayim, en Amarna.
+Los ==archivos de Mari, a orillas del [[Prat|Pəřāth]]==, ya la nombran, siglos antes de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Más tarde, su rey escribe al faraón para asegurarle su fidelidad, y se han encontrado cartas de esa correspondencia en [[Mitsrayim|Mitsřayim]], en Amarna.
 
-El montículo se llama hoy Tell al-Qidāḥ. Con su ciudad baja, cubre más de ochenta hectáreas: en el siglo XIV antes de nuestra era, era la ciudad más grande del país de Kənaʿan. Su última ciudad de Kənaʿan es destruida ==antes del final del siglo XIII==. Quién la destruyó, la tierra no lo dice.
+El montículo se llama hoy Tell al-Qidāḥ. Con su ciudad baja, cubre más de ochenta hectáreas: en el siglo XIV antes de nuestra era, era la ciudad más grande del país de [[Kenaʿan|Kənaʿan]]. Su última ciudad de [[Kenaʿan|Kənaʿan]] es destruida ==antes del final del siglo XIII==. Quién la destruyó, la tierra no lo dice.
 
 ## Ver también
 

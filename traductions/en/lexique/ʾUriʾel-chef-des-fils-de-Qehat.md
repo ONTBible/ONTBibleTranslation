@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾŪřīʾél* / אוּרִיאֵל) means “flame of **ʾÉl**”, or “my light is **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## Those who carry on the shoulder
 
-[[Dawid|Dāwid]] has already tried to bring the ark of **YHWH** to Yəřūshālayim. It had been put on a cart, and a man died of it. This time, the Ləwiyyim will carry it on their shoulders, with poles. ʾŪřīʾél is the **sař**, the leader, of the sons of [[Qehat|Qəhāth]]: one hundred and twenty men (*1 Chronicles* 15:5). He is named first. In the desert, it was already the family of Qəhāth that had the care of the ark (*Numbers* 3:31).
+[[Dawid|Dāwid]] has already tried to bring the ark of **YHWH** to [[Yerushalayim|Yəřūshālayim]]. It had been put on a cart, and a man died of it. This time, the [[Lewi|Ləwiyyim]] will carry it on their shoulders, with poles. ʾŪřīʾél is the **sař**, the leader, of the sons of [[Qehat|Qəhāth]]: one hundred and twenty men (*1 Chronicles* 15:5). He is named first. In the desert, it was already the family of [[Qehat|Qəhāth]] that had the care of the ark (*Numbers* 3:31).
 
 ## The same name
 

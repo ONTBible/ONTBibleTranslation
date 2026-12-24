@@ -4,13 +4,13 @@
 
 *i-o-DA* — el acento va en *DA*.
 
-## El shém
+## El **Shém**
 
 (*Iōda* / Ἰωδά). No se sabe qué significa este nombre. El principio puede ser *Yō*, una forma corta de **YHWH**; el resto sigue siendo oscuro.
 
 ## El bisnieto de Zəřubbāvèl
 
-Con Iōda, la lista llega muy cerca del regreso de Bāvèl. Su padre es [[Yoḥanan-fils-de-Resa|Yōḥānān]], su abuelo [[Resa|Rēsa]], y el padre de Rēsa es [[Zerubbavel|Zəřubbāvèl]] (*Lucas* 3:26-27).
+Con Iōda, la lista llega muy cerca del regreso de [[Bavel|Bāvèl]]. Su padre es [[Yoḥanan-fils-de-Resa|Yōḥānān]], su abuelo [[Resa|Rēsa]], y el padre de [[Resa|Rēsa]] es [[Zerubbavel|Zəřubbāvèl]] (*Lucas* 3:26-27).
 
 Habría vivido, pues, bajo los reyes de Persia. *Lucas* solo da su nombre.
 

@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥézīř* / חֵזִיר) se parece mucho a *ḥăzīř*, el cerdo. No es seguro que ese sea el sentido del nombre.
 
@@ -15,7 +15,7 @@
 
 Ḥézīř es el vigésimo tercero de los jefes del pueblo, después de [[Meshullam-chef-du-peuple-sous-Neḥemyah|Məshullām]] (*Nehemías* 10:21 (10:20)). Con los demás, promete llevar cada año al templo los primeros productos de su tierra y los primeros frutos de cada árbol (*Nehemías* 10:36 (10:35)).
 
-El otro [[Ḥezir-kohen-du-dix-septieme-tour|Ḥézīř]] de la Biblia es un **kohén** del tiempo de Dāwid, jefe del decimoséptimo grupo (*1 Crónicas* 24:15).
+El otro [[Ḥezir-kohen-du-dix-septieme-tour|Ḥézīř]] de la Biblia es un **kohén** del tiempo de [[Dawid|Dāwid]], jefe del decimoséptimo grupo (*1 Crónicas* 24:15).
 
 ## El mismo nombre
 

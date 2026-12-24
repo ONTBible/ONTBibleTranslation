@@ -8,15 +8,15 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית). The name is linked to **shālōm**, the state of one who lacks nothing.
 
 ## “*Their sister*”
 
-Chapter 3 of *1 Chronicles* lines up dozens of men of the house of Dāwid. Daughters are very rare in it. At the beginning, after the sons of Dāwid, we read: “*and Tāmāř, their sister*” (*1 Chronicles* 3:9). Ten verses further on, the same wording comes back for Shəlomīth, “*their sister*”, after [[Meshullam-fils-de-Zerubbavel|Məshullām]] and [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] (*1 Chronicles* 3:19).
+Chapter 3 of *1 Chronicles* lines up dozens of men of the house of [[Dawid|Dāwid]]. Daughters are very rare in it. At the beginning, after the sons of [[Dawid|Dāwid]], we read: “*and [[Tamar-fille-de-Dawid|Tāmāř]], their sister*” (*1 Chronicles* 3:9). Ten verses further on, the same wording comes back for Shəlomīth, “*their sister*”, after [[Meshullam-fils-de-Zerubbavel|Məshullām]] and [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]] (*1 Chronicles* 3:19).
 
-She is the only daughter named of [[Zerubbavel|Zəřubbāvèl]], who led the return from Bāvèl. The text does not say why her name was kept.
+She is the only daughter named of [[Zerubbavel|Zəřubbāvèl]], who led the return from [[Bavel|Bāvèl]]. The text does not say why her name was kept.
 
 ## See also
 

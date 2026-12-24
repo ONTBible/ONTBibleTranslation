@@ -9,7 +9,7 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzīʾél* / עֻזִּיאֵל). El nombre significa «Mi fuerza es **ʾÉl**», mi fuerza es Dios.
 

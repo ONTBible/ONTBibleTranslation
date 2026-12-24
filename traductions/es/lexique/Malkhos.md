@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Malkhos* / Μάλχος). Es un nombre semítico con una terminación griega. En él se reconoce **mèlèkh**, el rey.
 
 ## La oreja derecha
 
-De noche, en un huerto, una tropa viene a detener a Yéshūaʿ. [[Kefaʾ|Kéfāʾ]] tiene una espada. La saca y golpea al siervo del **kohén gādōl**: le corta la oreja derecha. «*El nombre del siervo era Malkhos*» (*Juan* 18:10).
+De noche, en un huerto, una tropa viene a detener a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Kefaʾ|Kéfāʾ]] tiene una espada. La saca y golpea al siervo del **kohén gādōl**: le corta la oreja derecha. «*El nombre del siervo era Malkhos*» (*Juan* 18:10).
 
-Cuatro libros cuentan este golpe de espada, y solo *Juan* da los dos nombres. *Lucas* añade que Yéshūaʿ toca la oreja y cura al hombre (*Lucas* 22:51). Un poco más tarde, en el patio, un pariente de Malkhos reconoce a Kéfāʾ: «*¿No te vi en el huerto con él?*» (*Juan* 18:26).
+Cuatro libros cuentan este golpe de espada, y solo *Juan* da los dos nombres. *Lucas* añade que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toca la oreja y cura al hombre (*Lucas* 22:51). Un poco más tarde, en el patio, un pariente de Malkhos reconoce a [[Kefaʾ|Kéfāʾ]]: «*¿No te vi en el huerto con él?*» (*Juan* 18:26).
 
 ## Cómo lo sabemos
 

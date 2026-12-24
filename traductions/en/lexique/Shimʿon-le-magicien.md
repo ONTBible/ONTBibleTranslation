@@ -9,7 +9,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 The Greek calls him Σίμων, the form it gives to [[Kéfāʾ]] and to most of the men named Shimʿōn in the *Bəřīth Ḥădāshāh*. It is ==the same **shém**== as that of the son of [[Léʾāh]] (*Shimʿōn* / שִׁמְעוֹן), from *shāmaʿ*, to hear: ==**YHWH** has heard==. The scene where it is given for the first time is that of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn son of Yaʿăqov]].
 
@@ -19,11 +19,11 @@ The text sets him apart by what he does: he is *mageuōn*, ==one who practices m
 
 ## The magician of Shoməřōn
 
-Before *Filippos* (Philip) comes to announce in the city of [[Shomron|Shoməřōn]], a man has been practicing magic there for a long time, and keeps the people in amazement. All of them, from the least to the greatest, say of him: ==this is the power of **ʾĔlohīm**, the one that is called the Great== (*Acts of the Apostles* 8:9-11). When the people of the city have themselves immersed, ==he believes too==, has himself immersed, and does not leave *Filippos* any more, amazed in his turn by the signs he sees (8:13).
+Before [[Filippos-un-des-Sept|Filippos]] (Philip) comes to announce in the city of [[Shomron|Shoməřōn]], a man has been practicing magic there for a long time, and keeps the people in amazement. All of them, from the least to the greatest, say of him: ==this is the power of **ʾĔlohīm**, the one that is called the Great== (*Acts of the Apostles* 8:9-11). When the people of the city have themselves immersed, ==he believes too==, has himself immersed, and does not leave [[Filippos-un-des-Sept|Filippos]] any more, amazed in his turn by the signs he sees (8:13).
 
 Then [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] come down from [[Yerushalayim|Yəřūshālayim]]. They lay hands on those who have been immersed, and the **Řūaḥ ha-Qodèsh** is given to them. He sees it, and he offers them money: “*give me this power too*” (8:14-19).
 
-Kéfāʾ answers him: “*may your money perish with you*” — for ==the gift of **ʾĔlohīm** is not acquired with money== (8:20). His **lév**, he tells him, is not straight before **ʾĔlohīm**, and he calls him to **təshūvāh** (8:21-22).
+[[Kefaʾ|Kéfāʾ]] answers him: “*may your money perish with you*” — for ==the gift of **ʾĔlohīm** is not acquired with money== (8:20). His **lév**, he tells him, is not straight before **ʾĔlohīm**, and he calls him to **təshūvāh** (8:21-22).
 
 He does not defend himself. He only asks: “*pray for me yourselves*”, so that nothing of what has just been said may happen to him (8:24). ==And the text stops there.== It does not say what becomes of him.
 
@@ -33,11 +33,11 @@ A century later, Justin, born in the region of [[Shomron|Shoməřōn]] too, writ
 
 ## See also
 
-The same **shém**, borne by others: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]], the first; [[Kéfāʾ]], who answers him; [[Shimʿon-appelé-Niger]]; [[Shimʿon-le-tsaddiq|Shimʿōn, the tsaddīq]].
+The same **shém**, borne by others: [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn, son of Yaʿăqov]], the first; [[Kéfāʾ]], who answers him; [[Shimʿon-appelé-Niger|Shimʿōn, called Niger]]; [[Shimʿon-le-tsaddiq|Shimʿōn, the tsaddīq]].
 
-[[Shomron|Shoməřōn]], where he practices magic. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], who comes down with Kéfāʾ.
+[[Shomron|Shoməřōn]], where he practices magic. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], who comes down with [[Kefaʾ|Kéfāʾ]].
 
-**Řūaḥ ha-Qodèsh**, which he wanted to buy the power to give. **lév** and **təshūvāh**, for what Kéfāʾ says to him.
+**Řūaḥ ha-Qodèsh**, which he wanted to buy the power to give. **lév** and **təshūvāh**, for what [[Kefaʾ|Kéfāʾ]] says to him.
 
 ## The same name
 

@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Māʿōn* / מָעוֹן). The name means “dwelling”, the place where one lives.
 
 ## A name on the map
 
-Māʿōn is the son of [[Shammay-fils-de-Reqem|Shammay]]. He is “*father of Béth Tsūř*” (*1 Chronicles* 2:45). Béth Tsūř is a town north of Ḥèvřōn. Father here means founder, or ancestor of the inhabitants.
+Māʿōn is the son of [[Shammay-fils-de-Reqem|Shammay]]. He is “*father of [[Bet-Tsur|Béth Tsūř]]*” (*1 Chronicles* 2:45). [[Bet-Tsur|Béth Tsūř]] is a town north of [[Ḥevron|Ḥèvřōn]]. Father here means founder, or ancestor of the inhabitants.
 
-Māʿōn is also the name of a town, south of Ḥèvřōn. Dāwid hid in the desert nearby when King Shāʾūl was pursuing him (*1 Samuel* 23:24-25). That is where the rich Nāvāl lived, who refused him bread (*1 Samuel* 25:2).
+Māʿōn is also the name of a town, south of [[Ḥevron|Ḥèvřōn]]. [[Dawid|Dāwid]] hid in the desert nearby when King [[Shaʾul-fils-de-Qish|Shāʾūl]] was pursuing him (*1 Samuel* 23:24-25). That is where the rich [[Naval|Nāvāl]] lived, who refused him bread (*1 Samuel* 25:2).
 
 ## See also
 

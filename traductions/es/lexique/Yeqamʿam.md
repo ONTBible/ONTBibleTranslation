@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yəqamʿām* / יְקַמְעָם): el sentido no es seguro. Se reconoce en él *qūm*, levantarse, y *ʿam*, el pueblo: quizá «el pueblo se levantará».
 
 ## Cuarto de cuatro
 
-Yəqamʿām cierra dos veces la misma lista, la de los hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Crónicas* 23:19 y 24:23). [[Yeriyyahu|Yəřiyyāhū]] la abre. Son Ləwiyyim que [[Dawid|Dāwid]] inscribe, al final de su vida, para el servicio de la casa de **YHWH**. Ser el cuarto cuenta poco: en el sorteo, «*el jefe está en igualdad con su hermano más joven*» (*1 Crónicas* 24:31). Nadie más lleva su nombre en la Biblia.
+Yəqamʿām cierra dos veces la misma lista, la de los hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Crónicas* 23:19 y 24:23). [[Yeriyyahu|Yəřiyyāhū]] la abre. Son [[Lewi|Ləwiyyim]] que [[Dawid|Dāwid]] inscribe, al final de su vida, para el servicio de la casa de **YHWH**. Ser el cuarto cuenta poco: en el sorteo, «*el jefe está en igualdad con su hermano más joven*» (*1 Crónicas* 24:31). Nadie más lleva su nombre en la Biblia.
 
 ## Ver también
 

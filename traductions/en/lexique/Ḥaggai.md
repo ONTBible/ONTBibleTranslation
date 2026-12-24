@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *gg*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥaggay* / חַגַּי) — from *ḥag* (חַג), ==the pilgrimage feast==, the one for which people go up to the holy place. The name says ==the one of the feast==, perhaps ==born on a feast day==. That is the explanation of the dictionaries; the text itself gives none.
 
@@ -15,7 +15,7 @@ One thing can be observed, without drawing more from it: two of his words fall =
 
 ## What the corpus does with it
 
-We know neither his father nor his city. ==He appears all at once, with a date==: the second year of the king [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], the sixth month. The return from [[Bāvèl]] took place almost twenty years ago, the foundations of the house of **YHWH** have been laid, and the building site is asleep. He speaks to two men: [[Zerubbavel|Zəřubbāvèl]], governor of [[Yehudah|Yəhūdāh]], and Yəhōshuaʿ son of Yəhōtsādāq, the **kohén gādōl** (Haggai 1:1).
+We know neither his father nor his city. ==He appears all at once, with a date==: the second year of the king [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], the sixth month. The return from [[Bāvèl]] took place almost twenty years ago, the foundations of the house of **YHWH** have been laid, and the building site is asleep. He speaks to two men: [[Zerubbavel|Zəřubbāvèl]], governor of [[Yehudah|Yəhūdāh]], and [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] son of [[Yehotsadaq|Yəhōtsādāq]], the **kohén gādōl** (Haggai 1:1).
 
 ### The paneled houses
 
@@ -33,11 +33,11 @@ The word allows it, because it speaks first of ==a mission==. But the ONT makes 
 
 Those who saw the first house see nothing in the second (Haggai 2:3). He answers them: “*great will be the* **kāvōd** *of this house, the last one, more than that of the first… and in this* **māqōm** *I will give* **shālōm**” (Haggai 2:9).
 
-And he says to [[Zerubbavel|Zəřubbāvèl]], grandson of the deported king: “*I will take you, and I will set you like a seal*” (Haggai 2:23). The seal is the image by which [[Yirmeyahu|Yiřməyāhū]] had rejected the grandfather, the king Konyāhū: “*even if he were a seal on my right hand, I would tear him off*” (Jeremiah 22:24). The text does not quote the oracle of [[Yirmeyahu|Yiřməyāhū]]. ==The word is the same.==
+And he says to [[Zerubbavel|Zəřubbāvèl]], grandson of the deported king: “*I will take you, and I will set you like a seal*” (Haggai 2:23). The seal is the image by which [[Yirmeyahu|Yiřməyāhū]] had rejected the grandfather, the king [[Yehoyakhin|Konyāhū]]: “*even if he were a seal on my right hand, I would tear him off*” (Jeremiah 22:24). The text does not quote the oracle of [[Yirmeyahu|Yiřməyāhū]]. ==The word is the same.==
 
 ## The book that bears this name
 
-*Ḥaggay*, which the ONT places in the **Nəvīʾīm**, among the Twelve, ==before [[Zekharyah-le-naviʾ|Zəkhařyāh]]==, who speaks in the same year. The two are named together when the work succeeds: ==the elders were building and prospering through the word of Ḥaggay and of Zəkhařyāh== (Ezra 6:14).
+*Ḥaggay*, which the ONT places in the **Nəvīʾīm**, among the Twelve, ==before [[Zekharyah-le-naviʾ|Zəkhařyāh]]==, who speaks in the same year. The two are named together when the work succeeds: ==the elders were building and prospering through the word of Ḥaggay and of [[Zekharyah-le-naviʾ|Zəkhařyāh]]== (Ezra 6:14).
 
 The *ʾIggèřèth hā-ʿIvřīm* takes up his “*once more, I will shake the* **shāmayim** *and* the **ʾèřèts**” (Hebrews 12:26; Haggai 2:6).
 

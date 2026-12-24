@@ -7,13 +7,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Epafroditos* / Ἐπαφρόδιτος). The name is Greek. It means “devoted to Afroditē”, a goddess of the Greeks.
 
 ## The envoy from Filippoi
 
-Shāʾūl is in prison. The people of Filippoi want to help him. They send him one of their own, Epafroditos, with gifts (*Philippians* 4:18). Shāʾūl calls him their **shālīaḥ**, the one who is sent in someone's place. He also calls him “*my brother, my companion in work and in battle*” (*Philippians* 2:25).
+[[Shaʾul-de-Tarsos|Shāʾūl]] is in prison. The people of [[Filippoi]] want to help him. They send him one of their own, Epafroditos, with gifts (*Philippians* 4:18). [[Shaʾul-de-Tarsos|Shāʾūl]] calls him their **shālīaḥ**, the one who is sent in someone's place. He also calls him “*my brother, my companion in work and in battle*” (*Philippians* 2:25).
 
 When he receives these gifts, he thinks of the offerings of the Temple: it is, he says, “*a sweet-smelling fragrance*” that pleases **ʾĔlohīm**.
 
@@ -21,11 +21,11 @@ When he receives these gifts, he thinks of the offerings of the Temple: it is, h
 
 Far from home, Epafroditos falls ill. “*He was very close to death*” (*Philippians* 2:27). He risked his life to finish what had been entrusted to him.
 
-The news reaches Filippoi. ==Then he is the one who worries, because his people have heard that he was ill== (*Philippians* 2:26).
+The news reaches [[Filippoi]]. ==Then he is the one who worries, because his people have heard that he was ill== (*Philippians* 2:26).
 
 ## The return
 
-He recovers. Shāʾūl sends him home sooner than planned, so that his friends may rejoice at seeing him again. He asks them: “*Welcome him with complete joy*” (*Philippians* 2:29). It is perhaps Epafroditos who carried this letter to them. The text does not say.
+He recovers. [[Shaʾul-de-Tarsos|Shāʾūl]] sends him home sooner than planned, so that his friends may rejoice at seeing him again. He asks them: “*Welcome him with complete joy*” (*Philippians* 2:29). It is perhaps Epafroditos who carried this letter to them. The text does not say.
 
 ## How we know this
 

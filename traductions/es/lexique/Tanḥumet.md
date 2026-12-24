@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Tanḥumèth* / תַּנְחֻמֶת) se parece a una palabra hebrea corriente que significa «consuelo».
 
 ## De Nətofāh, o quizá no
 
-Tanḥumèth es el padre o la madre de [[Serayah-fils-de-Tanḥumet|Səřāyāh]], uno de los jefes que se presentan en Mitspāh ante el gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]].
+Tanḥumèth es el padre o la madre de [[Serayah-fils-de-Tanḥumet|Səřāyāh]], uno de los jefes que se presentan en [[Mitspah|Mitspāh]] ante el gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]].
 
-Dos libros dan la lista de esos jefes, y no dicen exactamente lo mismo. En *2 Reyes* 25:23 se lee «*Səřāyāh hijo de Tanḥumèth, el Nətofāthī*»: el hombre de la ciudad de Nətofāh. En *Jeremías* 40:8, otras palabras se deslizan entre los dos, «*y los hijos de [[ʿOfay|ʿŌfay]]*». Entonces es ʿŌfay quien viene de Nətofāh. No se sabe, pues, de dónde venía la familia de Tanḥumèth.
+Dos libros dan la lista de esos jefes, y no dicen exactamente lo mismo. En *2 Reyes* 25:23 se lee «[[Serayah-fils-de-Tanḥumet|Səřāyāh]] *hijo de Tanḥumèth, el [[Netofah|Nətofāthī]]*»: el hombre de la ciudad de [[Netofah|Nətofāh]]. En *Jeremías* 40:8, otras palabras se deslizan entre los dos, «*y los hijos de [[ʿOfay|ʿŌfay]]*». Entonces es [[ʿOfay|ʿŌfay]] quien viene de [[Netofah|Nətofāh]]. No se sabe, pues, de dónde venía la familia de Tanḥumèth.
 
 ## Ver también
 

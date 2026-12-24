@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmařyāh* / שְׁמַרְיָה) means “**YHWH** has kept”, he has protected.
 
 ## The eighth and last
 
-With Shəmařyāh ends the family of Ḥāřim, eight men in all, who took wives from other peoples (*Ezra* 10:31-32). Another [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] is in the same situation, nine verses further on (*Ezra* 10:41). Centuries earlier, [[Shemaryah-fils-de-Reḥavʿam|a son]] of the **mèlèkh** Řəḥavʿām, king of Yəhūdāh, also bore this name (*2 Chronicles* 11:19). Of this one, only the family and the marriage are known.
+With Shəmařyāh ends the family of [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]], eight men in all, who took wives from other peoples (*Ezra* 10:31-32). Another [[Shemaryah-de-la-seconde-famille-de-Bani|Shəmařyāh]] is in the same situation, nine verses further on (*Ezra* 10:41). Centuries earlier, [[Shemaryah-fils-de-Reḥavʿam|a son]] of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]], king of [[Yehudah|Yəhūdāh]], also bore this name (*2 Chronicles* 11:19). Of this one, only the family and the marriage are known.
 
 ## The same name
 

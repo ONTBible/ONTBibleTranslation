@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) means “God is help”.
 
 ## A grandson of Binyāmin
 
-ʾĔlīʿèzèř is the third son of [[Bekher-fils-de-Binyamin|Bèkhèř]], and so a grandson of Binyāmin (*1 Chronicles* 7:8).
+ʾĔlīʿèzèř is the third son of [[Bekher-fils-de-Binyamin|Bèkhèř]], and so a grandson of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Chronicles* 7:8).
 
-His name has a long history. Before him, the [[ʾEliʿezer|servant of ʾAvřām]] already bore it (*Genesis* 15:2). After him, Moshèh will give it to one of his [[ʾEliʿezer-fils-de-Mosheh|sons]] (*Exodus* 18:4). Of this one, we know only that he is at the head of a house in his tribe.
+His name has a long history. Before him, the [[ʾEliʿezer|servant of ʾAvřām]] already bore it (*Genesis* 15:2). After him, [[Mosheh|Moshèh]] will give it to one of his [[ʾEliʿezer-fils-de-Mosheh|sons]] (*Exodus* 18:4). Of this one, we know only that he is at the head of a house in his tribe.
 
 ## See also
 

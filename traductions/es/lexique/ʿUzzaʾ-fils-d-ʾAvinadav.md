@@ -9,9 +9,9 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
-(*ʿUzzāʾ* / עֻזָּא). El nombre viene de *ʿoz*, «la fuerza». El texto lo escribe también ʿUzzāh, con otra letra al final.
+(*ʿUzzāʾ* / עֻזָּא). El nombre viene de *ʿoz*, «la fuerza». El texto lo escribe también [[ʿUzzah|ʿUzzāh]], con otra letra al final.
 
 ## La mano tendida
 
@@ -23,11 +23,11 @@ Cerca de la era de [[Nakhon|Nākhōn]], un suelo llano donde se trilla el trigo,
 
 *2 Samuel* 6:7 da la razón con una palabra cuyo sentido no es seguro. *1 Crónicas* es más claro: es «*porque había extendido su mano sobre el arca*» (*1 Crónicas* 13:10). La regla decía, en efecto, que ni siquiera sus portadores debían tocar los objetos del santuario, bajo pena de muerte (*Números* 4:15).
 
-Más tarde, Dāwid reconoce un error desde la partida. El arca debía ser llevada sobre los hombros de los hijos de Léwī, con varas. No se había hecho «*según el **mishpāt***», según la regla (*1 Crónicas* 15:13).
+Más tarde, [[Dawid|Dāwid]] reconoce un error desde la partida. El arca debía ser llevada sobre los hombros de los hijos de [[Lewi|Léwī]], con varas. No se había hecho «*según el **mishpāt***», según la regla (*1 Crónicas* 15:13).
 
 ## El nombre de un lugar
 
-En el momento, Dāwid se enoja, y luego tiene miedo. El arca no irá más lejos ese día. El lugar recibe un nombre, Pèřèts ʿUzzāh, «la brecha de ʿUzzāh», porque **YHWH** abrió allí una brecha (*2 Samuel* 6:8).
+En el momento, [[Dawid|Dāwid]] se enoja, y luego tiene miedo. El arca no irá más lejos ese día. El lugar recibe un nombre, Pèřèts [[ʿUzzah|ʿUzzāh]], «la brecha de [[ʿUzzah|ʿUzzāh]]», porque **YHWH** abrió allí una brecha (*2 Samuel* 6:8).
 
 ## Ver también
 

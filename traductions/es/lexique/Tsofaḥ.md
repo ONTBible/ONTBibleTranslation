@@ -7,13 +7,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Tsōfaḥ* / צוֹפַח). No se sabe bien qué significa este nombre.
 
 ## Once hijos
 
-Tsōfaḥ es el primer hijo de [[Ḥotam-fils-de-Ḥever|Ḥōthām]], a quien el versículo llama aquí Hélèm (*1 Crónicas* 7:35). Es de la tribu de ʾĀshéř.
+Tsōfaḥ es el primer hijo de [[Ḥotam-fils-de-Ḥever|Ḥōthām]], a quien el versículo llama aquí Hélèm (*1 Crónicas* 7:35). Es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ==Tiene once hijos, más que todos los demás padres de esta lista.== Hacen falta dos versículos para escribirlos (*1 Crónicas* 7:36-37). Gracias a dos de ellos, [[Shuʿal|Shūʿāl]] y [[Yitran-fils-de-Tsofaḥ|Yithřān]], la familia parece continuar una generación más.
 

@@ -7,7 +7,7 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ha-Siddīm* / הַשִּׂדִּים) — the name of a valley. ==We do not know what it meant.== The text explains instead where it is: “*the valley of the Siddīm, that is the Salt Sea*” (*Genesis* 14:3).
 

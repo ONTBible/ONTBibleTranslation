@@ -10,15 +10,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Gənuvath* / גְּנֻבַת). El sentido no es seguro. El nombre se parece al verbo *gānav*, robar, hurtar.
 
 ## Un niño en casa de Pařʿoh
 
-Su padre, [[Hadad-adversaire-de-Shelomoh|Hădad]], huyó de ʾĔdōm cuando era pequeño. Su madre es la hermana de [[Taḥpenes|Taḥpənés]], la gran señora de Mitsřayim. Gənuvath nace, pues, lejos del país de su padre, en un palacio.
+Su padre, [[Hadad-adversaire-de-Shelomoh|Hădad]], huyó de [[ʾEdom|ʾĔdōm]] cuando era pequeño. Su madre es la hermana de [[Taḥpenes|Taḥpənés]], la gran señora de [[Mitsrayim|Mitsřayim]]. Gənuvath nace, pues, lejos del país de su padre, en un palacio.
 
-Su tía lo desteta. Después vive «*en medio de los hijos de Pařʿoh*» (*1 Reyes* 11:20). Cuando Hădad pide volver a su tierra, el relato no dice si el niño va en el viaje.
+Su tía lo desteta. Después vive «*en medio de los hijos de [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]*» (*1 Reyes* 11:20). Cuando [[Hadad-adversaire-de-Shelomoh|Hădad]] pide volver a su tierra, el relato no dice si el niño va en el viaje.
 
 ## Ver también
 

@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Buqqiyyāhū* / בֻּקִּיָּהוּ) significa «probado por Yāhū», puesto a prueba por él. *Yāhū* es una forma corta de **YHWH**.
 
 ## El mayor de la familia más grande
 
-Tres familias cantan para Dāwid. ʾĀsāf trae cuatro hijos, Yədūthūn seis, y [[Heman-le-chanteur|Hémān]] catorce. Buqqiyyāhū abre la lista de los catorce (*1 Crónicas* 25:4). En el sorteo, los cinco primeros turnos van a las otras dos familias. La de Hémān espera. Su primer turno es el sexto, y le toca a Buqqiyyāhū (*1 Crónicas* 25:13). Ningún otro hombre de la Biblia lleva este nombre.
+Tres familias cantan para [[Dawid|Dāwid]]. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] trae cuatro hijos, [[Yedutun|Yədūthūn]] seis, y [[Heman-le-chanteur|Hémān]] catorce. Buqqiyyāhū abre la lista de los catorce (*1 Crónicas* 25:4). En el sorteo, los cinco primeros turnos van a las otras dos familias. La de [[Heman-le-chanteur|Hémān]] espera. Su primer turno es el sexto, y le toca a Buqqiyyāhū (*1 Crónicas* 25:13). Ningún otro hombre de la Biblia lleva este nombre.
 
 ## Ver también
 

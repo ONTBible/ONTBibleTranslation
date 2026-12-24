@@ -6,13 +6,13 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל). El nombre significa «mi Dios es **ʾÉl**». **ʾÉl** es un nombre de Dios.
 
 ## El mismo nombre, dos versículos después
 
-Se acaba de enumerar a los hijos de Shimʿī, y [[ʾEliʾel-fils-de-Shimʿi|uno de ellos]] se llamaba ʾĔlīʾél (*1 Crónicas* 8:20). La lista pasa a la familia de [[Shashaq|Shāshāq]]. Su tercer hijo lleva otra vez ese nombre (*1 Crónicas* 8:22). Los dos hombres son de Binyāmin, y sus familias viven en la misma ciudad, Yəřūshālayim. Solo el nombre de su padre los distingue.
+Se acaba de enumerar a los hijos de [[Shimʿi-pere-de-Yaqim|Shimʿī]], y [[ʾEliʾel-fils-de-Shimʿi|uno de ellos]] se llamaba ʾĔlīʾél (*1 Crónicas* 8:20). La lista pasa a la familia de [[Shashaq|Shāshāq]]. Su tercer hijo lleva otra vez ese nombre (*1 Crónicas* 8:22). Los dos hombres son de [[Binyamin|Binyāmin]], y sus familias viven en la misma ciudad, Yəřūshālayim. Solo el nombre de su padre los distingue.
 
 ## Ver también
 

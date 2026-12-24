@@ -9,13 +9,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīshāř* / אֲחִישָׁר). El nombre significa «mi hermano ha cantado».
 
 ## Al frente de la casa
 
-Shəlomoh confía a ʾĂḥīshāř el cargo de su casa: está «*sobre la casa*» (*1 Reyes* 4:6). Dirige, pues, el palacio, sus servidores y sus bienes. Siglos más tarde, quien tiene ese cargo lleva la llave al hombro: lo que él abre, nadie lo cierra (*Isaías* 22:22).
+[[Shelomoh|Shəlomoh]] confía a ʾĂḥīshāř el cargo de su casa: está «*sobre la casa*» (*1 Reyes* 4:6). Dirige, pues, el palacio, sus servidores y sus bienes. Siglos más tarde, quien tiene ese cargo lleva la llave al hombro: lo que él abre, nadie lo cierra (*Isaías* 22:22).
 
 En la lista, casi todos los hombres llevan el nombre de su padre. ʾĂḥīshāř no lo tiene. No se sabe, pues, de qué familia venía.
 

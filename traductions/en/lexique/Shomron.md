@@ -9,33 +9,33 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Shoməřōn* / שֹׁמְרוֹן) — the text itself gives its origin. ʿOmřī, king of [[Yisřāʾél]], buys a hill from a man named *Shèmèř*, for two talents of silver; he builds a city there, ==and calls it by the name of Shèmèř, the owner of the hill== (*1 Kings* 16:24).
+(*Shoməřōn* / שֹׁמְרוֹן) — the text itself gives its origin. [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], king of [[Yisřāʾél]], buys a hill from a man named [[Shemer-proprietaire-de-la-montagne|Shèmèř]], for two talents of silver; he builds a city there, ==and calls it by the name of [[Shemer-proprietaire-de-la-montagne|Shèmèř]], the owner of the hill== (*1 Kings* 16:24).
 
 Beneath the man's name, there is a root: *shāmař* (שָׁמַר), ==to guard, to watch==. *Shoməřōn* is also ==the place of guard, the lookout post==. The two do not exclude each other — a man who was called *guard* sold the hill that guards.
 
 ## A city, then a country
 
-The name first means ==a city==, the capital of the northern kingdom from ʿOmřī until its fall. Then, by extension, ==the country around it==: the book of Kings speaks of the “cities of Shoməřōn” (*1 Kings* 13:32), and in the *Bəsōřōth*, Shoməřōn is ==the region== you cross between [[Gālīl]] and [[Yehudah|Yəhūdāh]].
+The name first means ==a city==, the capital of the northern kingdom from [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] until its fall. Then, by extension, ==the country around it==: the book of Kings speaks of the “cities of Shoməřōn” (*1 Kings* 13:32), and in the *Bəsōřōth*, Shoməřōn is ==the region== you cross between the [[Gālīl]] and [[Yehudah|Yəhūdāh]].
 
 ## What the corpus does with it
 
-A hill of rock, high and good to defend. [[ʾAḥʾāv]] builds there ==a house for [[Baʿal]]==, and another ==all of ivory== (*1 Kings* 22:39). Amos will say it: ==the houses of ivory will perish== (*Amos* 3:15). The excavations found near the palace ==thousands of pieces of carved ivory==, mostly decorations for furniture.
+A hill of rock, high and good to defend. [[ʾAḥʾāv]] builds there ==a house for [[Baʿal]]==, and another ==all of ivory== (*1 Kings* 22:39). [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] will say it: ==the houses of ivory will perish== (*Amos* 3:15). The excavations found near the palace ==thousands of pieces of carved ivory==, mostly decorations for furniture.
 
 The **nəvīʾīm** see in it the confidence of a people that fears nothing. ==The cows of the [[Bāshān]] on the mountain of Shoməřōn==, who crush the poor (*Amos* 4:1); ==those who think they are safe on the mountain of Shoməřōn== (*Amos* 6:1). [[Hōshéaʿ]] speaks to it face to face: ==your calf, Shoməřōn, is rejected== (*Hosea* 8:5).
 
 A siege starves it in the time of [[ʾĔlīshāʿ]]. A donkey's head sells there for eighty pieces of silver. The **nāvīʾ** announces that tomorrow, ==at the gate of Shoməřōn==, fine flour will sell for one shekel the measure; and it is four men with *tsāřaʿath*, sitting outside in front of the gate, who discover the Aramean camp empty.
 
-Then the king of [[ʾAssur|ʾAshshūř]] comes up, besieges the city for three years and takes it. Yisřāʾél is carried into exile: king Sargon boasts, in his inscriptions, of having deported 27,290 of its inhabitants. In their place people are brought from [[Bāvèl]], from Kūthāh, from Ḥămāth and elsewhere, and they are settled ==in the cities of Shoməřōn==. The text describes them in one sentence: they feared **YHWH** — the verb of **yiřʾāh** — ==and served their own **ʾĕlohīm**==. It is there, and only once in the whole Hebrew Bible, that the word *ha-Shoməřonīm* appears, ==the people of Shoməřōn== (*2 Kings* 17:29).
+Then the king of [[ʾAssur|ʾAshshūř]] comes up, besieges the city for three years and takes it. [[Yisraʾel|Yisřāʾél]] is carried into exile: king Sargon boasts, in his inscriptions, of having deported 27,290 of its inhabitants. In their place people are brought from [[Bāvèl]], from [[Kutah|Kūthāh]], from [[Ḥamat|Ḥămāth]] and elsewhere, and they are settled ==in the cities of Shoməřōn==. The text describes them in one sentence: they feared **YHWH** — the verb of **yiřʾāh** — ==and served their own **ʾĕlohīm**==. It is there, and only once in the whole Hebrew Bible, that the word *ha-Shoməřonīm* appears, ==the people of Shoməřōn== (*2 Kings* 17:29).
 
 ## What the Bəsōřōth do with it
 
-The word has moved: it names the region, and a people whom those of Yəhūdāh do not go near. “How is it that you, ==who are from Yəhūdāh==, ask me for a drink, me, ==a woman of Shoməřōn==?” asks a woman at the well of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*John* 4:9). And she points to the mountain nearby: ==our fathers worshiped on this mountain==.
+The word has moved: it names the region, and a people whom those of [[Yehudah|Yəhūdāh]] do not go near. “How is it that you, ==who are from [[Yehudah|Yəhūdāh]]==, ask me for a drink, me, ==a woman of Shoməřōn==?” asks a woman at the well of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*John* 4:9). And she points to the mountain nearby: ==our fathers worshiped on this mountain==.
 
 The *Bəsōřōth* make this nearby stranger the one who acts. The man of Shoməřōn stops beside the wounded man whom others have walked around (*Luke* 10:33). Of ten men made **tāhōř**, only one comes back to fall at the feet of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — ==and he was from Shoməřōn== (*Luke* 17:16).
 
-Then the *Gəvūřōth* put it on the road: in [[Yerushalayim|Yəřūshālayim]], in all Yəhūdāh ==and in Shoməřōn==, to the end of the earth (*Acts of the Apostles* 1:8). The word is received there, and [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] go down to it (*Acts of the Apostles* 8:14).
+Then the *Gəvūřōth* put it on the road: in [[Yerushalayim|Yəřūshālayim]], in all [[Yehudah|Yəhūdāh]] ==and in Shoməřōn==, to the end of the earth (*Acts of the Apostles* 1:8). The word is received there, and [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] go down to it (*Acts of the Apostles* 8:14).
 
 ## See also
 

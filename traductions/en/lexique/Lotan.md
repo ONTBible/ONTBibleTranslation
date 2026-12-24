@@ -6,23 +6,23 @@
 
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Lōtān* / לוֹטָן). We do not know what this name means.
 
 ## Those who were there before
 
-When ʿÉsāw arrives in the mountain country of Séʿīř, it is already inhabited. *Genesis* 36:20 stops to introduce these people: “*the sons of Séʿīř the Ḥořī, the inhabitants of the land*”. Lōtān is the first one named.
+When [[ʿEsaw|ʿÉsāw]] arrives in the mountain country of [[Seʿir|Séʿīř]], it is already inhabited. *Genesis* 36:20 stops to introduce these people: “*the sons of [[Seʿir|Séʿīř]] the [[Ḥorim|Ḥořī]], the inhabitants of the land*”. Lōtān is the first one named.
 
-He is an *ʾallūf*, a clan chief (*Genesis* 36:29). So are his brothers. *Deuteronomy* tells what became of their people: the sons of ʿÉsāw took their land and settled there in their place (*Deuteronomy* 2:12).
+He is an *ʾallūf*, a clan chief (*Genesis* 36:29). So are his brothers. *Deuteronomy* tells what became of their people: the sons of [[ʿEsaw|ʿÉsāw]] took their land and settled there in their place (*Deuteronomy* 2:12).
 
 ## A sister in ʿÉsāw's family
 
 Lōtān has two sons, [[Ḥorim|Ḥořī]], who bears the very name of his people, and [[Hemam|Hémām]] (*Genesis* 36:22).
 
-The verse adds something it does not say of any other brother: “*Lōtān's sister was Timnāʿ*”. We have already met [[Timnaʿ|Timnāʿ]] ten verses earlier. She is the concubine of ʾĔlīfaz, the eldest son of ʿÉsāw, and the mother of ʿĂmāléq.
+The verse adds something it does not say of any other brother: “*Lōtān's sister was [[Timnaʿ|Timnāʿ]]*”. We have already met [[Timnaʿ|Timnāʿ]] ten verses earlier. She is the concubine of [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], the eldest son of [[ʿEsaw|ʿÉsāw]], and the mother of [[ʿAmaleq|ʿĂmāléq]].
 
-So Lōtān's family and ʿÉsāw's became mixed. *1 Chronicles* 1:38-39 repeats the same names.
+So Lōtān's family and [[ʿEsaw|ʿÉsāw]]'s became mixed. *1 Chronicles* 1:38-39 repeats the same names.
 
 ## See also
 

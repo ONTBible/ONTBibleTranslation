@@ -9,7 +9,7 @@
 - *h*: at the end of the word, it is silent.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥashbaddānāh* / חַשְׁבַּדָּנָה). We do not know what this name means. No one else bears it in the Bible.
 

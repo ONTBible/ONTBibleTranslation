@@ -10,13 +10,13 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾAshḥūř* / אַשְׁחוּר). We are not sure of the meaning. The name may come from a verb that means “to be black”.
 
 ## The father of Təqōaʿ
 
-ʾAshḥūř is the last son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], born, it seems, after his father's death (*1 Chronicles* 2:24). He is called “*father of Təqōaʿ*”. Təqōaʿ is a village in the land of Yəhūdāh: ʾAshḥūř is its ancestor or its founder. Much later, ʿĀmōs, the herdsman who became a spokesman for **YHWH**, will come from there (*Amos* 1:1).
+ʾAshḥūř is the last son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], born, it seems, after his father's death (*1 Chronicles* 2:24). He is called “*father of [[Teqoaʿ|Təqōaʿ]]*”. [[Teqoaʿ|Təqōaʿ]] is a village in the land of [[Yehudah|Yəhūdāh]]: ʾAshḥūř is its ancestor or its founder. Much later, [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], the herdsman who became a spokesman for **YHWH**, will come from there (*Amos* 1:1).
 
 He has two wives, [[Ḥelʾah|Ḥèlʾāh]] and [[Naʿarah|Naʿăřāh]] (*1 Chronicles* 4:5). The list sets out their sons separately, mother by mother.
 

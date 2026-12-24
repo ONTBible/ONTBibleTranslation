@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Nəmūʾél* / נְמוּאֵל). No se sabe qué significa este nombre.
 
 ## El hermano a quien no se ve
 
-[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de Řəʾūvén, tiene tres hijos. Dos de ellos, [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], son célebres: se rebelaron contra Moshèh, y la tierra se los tragó.
+[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], de la tribu de [[Reʾuven|Řəʾūvén]], tiene tres hijos. Dos de ellos, [[Datan|Dāthān]] y [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], son célebres: se rebelaron contra [[Mosheh|Moshèh]], y la tierra se los tragó.
 
-El relato de la rebelión no habla nunca del tercero. A Nəmūʾél se lo descubre más tarde, cuando se cuenta al pueblo en las llanuras de Mōʾāv. Incluso se lo nombra antes que a sus hermanos (*Números* 26:9). Nada dice que haya tomado parte en su rebelión.
+El relato de la rebelión no habla nunca del tercero. A Nəmūʾél se lo descubre más tarde, cuando se cuenta al pueblo en las llanuras de [[Moʾav|Mōʾāv]]. Incluso se lo nombra antes que a sus hermanos (*Números* 26:9). Nada dice que haya tomado parte en su rebelión.
 
 ## Ver también
 

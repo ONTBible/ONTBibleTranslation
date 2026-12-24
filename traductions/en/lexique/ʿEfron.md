@@ -8,31 +8,31 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*ʿÈfřōn* / עֶפְרוֹן). We do not know what this name means. A mountain also has it, on the border of Yəhūdāh (*Joshua* 15:9).
+(*ʿÈfřōn* / עֶפְרוֹן). We do not know what this name means. A mountain also has it, on the border of [[Yehudah|Yəhūdāh]] (*Joshua* 15:9).
 
 ## Sitting among his own people
 
-Sāřāh has just died in Ḥèvřōn. [[ʾAvraham|ʾAvřāhām]], her husband, is a foreigner in the land: he does not even own a place there to bury her. He gets up and speaks to the sons of Ḥéth, the people of the town. He would like a cave, the Makhpélāh. It is at the end of the field of a certain ʿÈfřōn, “*son of Tsoḥař*”, and he will pay the full price for it (*Genesis* 23:8-9).
+[[Sarah|Sāřāh]] has just died in [[Ḥevron|Ḥèvřōn]]. [[ʾAvraham|ʾAvřāhām]], her husband, is a foreigner in the land: he does not even own a place there to bury her. He gets up and speaks to the sons of [[Ḥet|Ḥéth]], the people of the town. He would like a cave, the [[Makhpelah|Makhpélāh]]. It is at the end of the field of a certain ʿÈfřōn, “*son of [[Tsoḥar|Tsoḥař]]*”, and he will pay the full price for it (*Genesis* 23:8-9).
 
-Now ʿÈfřōn is there, sitting among the others. He is a Ḥittī, a man of Ḥéth. He answers for himself, in front of all those who pass through the gate of the town. Agreements are made this way, in public.
+Now ʿÈfřōn is there, sitting among the others. He is a [[Ḥitti|Ḥittī]], a man of [[Ḥet|Ḥéth]]. He answers for himself, in front of all those who pass through the gate of the town. Agreements are made this way, in public.
 
 ## “Between you and me, what is that?”
 
-ʿÈfřōn begins by offering: “*The field, I give it to you, and the cave that is in it, I give it to you*” (*Genesis* 23:11). ʾAvřāhām was asking for the cave; now the field is added. He bows, and he insists on paying.
+ʿÈfřōn begins by offering: “*The field, I give it to you, and the cave that is in it, I give it to you*” (*Genesis* 23:11). [[ʾAvraham|ʾAvřāhām]] was asking for the cave; now the field is added. He bows, and he insists on paying.
 
-Then ʿÈfřōn lets a figure drop, as if in passing: “*A piece of land worth four hundred shekels of silver, between you and me, what is that? Bury your dead*” (*Genesis* 23:15). The shekel is a weight. ==ʾAvřāhām does not argue: he weighs out the four hundred shekels in front of everyone.== The text does not say whether the price was fair.
+Then ʿÈfřōn lets a figure drop, as if in passing: “*A piece of land worth four hundred shekels of silver, between you and me, what is that? Bury your dead*” (*Genesis* 23:15). The shekel is a weight. ==[[ʾAvraham|ʾAvřāhām]] does not argue: he weighs out the four hundred shekels in front of everyone.== The text does not say whether the price was fair.
 
 ## A field, a cave, trees
 
-The story then describes what changes hands, with the precision of a deed of sale: the field, the cave, and all the trees within its borders (*Genesis* 23:17). The place faces Mamřéʾ. ʾAvřāhām buries Sāřāh there. It is the first land he owns in Kənaʿan.
+The story then describes what changes hands, with the precision of a deed of sale: the field, the cave, and all the trees within its borders (*Genesis* 23:17). The place faces [[Mamreʾ|Mamřéʾ]]. [[ʾAvraham|ʾAvřāhām]] buries [[Sarah|Sāřāh]] there. It is the first land he owns in [[Kenaʿan|Kənaʿan]].
 
 ## His name stays attached to the field
 
-ʿÈfřōn does not appear again, but people go on saying “*the field of ʿÈfřōn*”. [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|Yishmāʿéʾl]] bury their father ʾAvřāhām there (*Genesis* 25:9).
+ʿÈfřōn does not appear again, but people go on saying “*the field of ʿÈfřōn*”. [[Yitsḥaq|Yitsḥāq]] and [[Yishmaʿeʾl|Yishmāʿéʾl]] bury their father [[ʾAvraham|ʾAvřāhām]] there (*Genesis* 25:9).
 
-Much later, Yaʿăqov is about to die in Mitsřayim. He asks his sons to carry him “*into the cave that is in the field of ʿÈfřōn the Ḥittī*” (*Genesis* 49:29). He lists those who rest there: ʾAvřāhām and Sāřāh, Yitsḥāq and Řivqāh, and Léʾāh. His sons make the journey and lay him there in his turn (*Genesis* 50:13).
+Much later, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is about to die in [[Mitsrayim|Mitsřayim]]. He asks his sons to carry him “*into the cave that is in the field of ʿÈfřōn the [[Ḥitti|Ḥittī]]*” (*Genesis* 49:29). He lists those who rest there: [[ʾAvraham|ʾAvřāhām]] and [[Sarah|Sāřāh]], [[Yitsḥaq|Yitsḥāq]] and [[Rivqah|Řivqāh]], and [[Leʾah|Léʾāh]]. His sons make the journey and lay him there in his turn (*Genesis* 50:13).
 
 ## See also
 

@@ -11,7 +11,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 Un hombre está acorralado. Una tropa delante, una muralla detrás, y el espacio entre las dos se cierra. El hebreo llama a eso *tsāřāh* (צָרָה), la angustia, una palabra de la misma familia que *tsař* (צַר), ==lo estrecho==. Uno está apretado.
 
@@ -25,7 +25,7 @@ Mira quién es el sujeto de la frase. No es el que lleva el nombre. Un hombre se
 
 ## Un nombre que le cambiaron
 
-No nació con él. Se llamaba *Hōshéaʿ* (הוֹשֵׁעַ), «ha liberado» o «libera», sin decir quién. En el momento de enviar a doce hombres a ver la tierra, [[Moshèh]] añade el comienzo del Nombre: «[[Moshèh]] *llamó a Hōshéaʿ, hijo de Nūn, Yəhōshuaʿ*», *Números* 13:16. ==El verbo recibe su sujeto.==
+No nació con él. Se llamaba *Hōshéaʿ* (הוֹשֵׁעַ), «ha liberado» o «libera», sin decir quién. En el momento de enviar a doce hombres a ver la tierra, [[Moshèh]] añade el comienzo del Nombre: «[[Moshèh]] *llamó a Hōshéaʿ, hijo de [[Nun|Nūn]], Yəhōshuaʿ*», *Números* 13:16. ==El verbo recibe su sujeto.==
 
 En hebreo, todo cabe en una sola letra pequeña, una *yōd*, puesta al comienzo del nombre. Los antiguos maestros contaron de dónde venía: es la letra que se le quitó a [[Sarai|Sāřay]] cuando pasó a ser [[Sarah|Sāřāh]]. Se quejaba ante **ʾĔlohīm** de haber sido quitada de un nombre tan grande, y él le encontró un lugar en este. Es un relato, mucho más tardío que el texto. Dice hasta qué punto leían de cerca estos nombres.
 
@@ -35,7 +35,7 @@ En hebreo, todo cabe en una sola letra pequeña, una *yōd*, puesta al comienzo 
 
 Yəhōshuaʿ es la otra mitad del gesto. Lo encontramos primero en el combate, contra [[ʿAmaleqim|ʿĂmāléq]], *Éxodo* 17:9. Es después el hombre joven que no se aparta de la tienda donde **YHWH** habla con [[Moshèh]], *Éxodo* 33:11. Luego viene el cargo, y su razón: es «*un **ʾīsh** en quien hay una **řūaḥ***», *Números* 27:18. Y su tarea cabe en una frase: «*es él quien pasará delante de este pueblo, y es él quien le hará heredar la **ʾèřèts** que verás*», *Deuteronomio* 3:28.
 
-El texto nunca lo llama **nāvīʾ**. Sin embargo, lleva el **dāvāř**. Le habla al pueblo con la fórmula de los **nəvīʾīm**, «*así ha formulado **YHWH***», *Josué* 24:2. Y siglos más tarde, cuando un hombre reconstruye [[Yeriḥo|Yəřīḥō]] y pierde en ello a sus hijos, el libro de los Reyes dice que eso ocurrió «*según el **dāvāř** de **YHWH**, que él había dicho por mano de Yəhōshuaʿ, hijo de Nūn*», *1 Reyes* 16:34.
+El texto nunca lo llama **nāvīʾ**. Sin embargo, lleva el **dāvāř**. Le habla al pueblo con la fórmula de los **nəvīʾīm**, «*así ha formulado **YHWH***», *Josué* 24:2. Y siglos más tarde, cuando un hombre reconstruye [[Yeriḥo|Yəřīḥō]] y pierde en ello a sus hijos, el libro de los Reyes dice que eso ocurrió «*según el **dāvāř** de **YHWH**, que él había dicho por mano de Yəhōshuaʿ, hijo de [[Nun|Nūn]]*», *1 Reyes* 16:34.
 
 ## El agua, la ciudad, la astucia
 

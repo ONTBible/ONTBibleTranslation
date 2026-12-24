@@ -6,15 +6,15 @@
 
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
-(*Léwī* / לֵוִי | *Leui* / Λευΐ). Nombre hebreo, transcrito en griego. Hace pensar en el verbo «unirse». Así lo explica Léʾāh al dárselo a su hijo (*Génesis* 29:34).
+(*Léwī* / לֵוִי | *Leui* / Λευΐ). Nombre hebreo, transcrito en griego. Hace pensar en el verbo «unirse». Así lo explica [[Leʾah|Léʾāh]] al dárselo a su hijo (*Génesis* 29:34).
 
 ## Cuatro hermanos convertidos en padre e hijo
 
-En el *Génesis*, Shimʿōn, Léwī, Yəhūdāh y Yōséf son cuatro hijos de Yaʿăqov, es decir, cuatro hermanos. Aquí los mismos nombres se siguen, pero de padre a hijo: Yōséf, Yəhūdāh, [[Shimʿon-fils-de-Yehudah|Shimʿōn]], luego Léwī (*Lucas* 3:29-30).
+En el *Génesis*, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], Léwī, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] y [[Yosef-fils-de-Yaʿaqov|Yōséf]] son cuatro hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], es decir, cuatro hermanos. Aquí los mismos nombres se siguen, pero de padre a hijo: [[Yosef-fils-de-Ionan|Yōséf]], [[Yehudah-fils-de-Yosef|Yəhūdāh]], [[Shimʿon-fils-de-Yehudah|Shimʿōn]], luego Léwī (*Lucas* 3:29-30).
 
-Esta rama de la familia de Dāwid retomaba, pues, uno tras otro, los nombres de los antepasados de las tribus. Léwī, el último de los cuatro, llama a su hijo [[Mattat-pere-de-Ioreim|Mattāth]].
+Esta rama de la familia de [[Dawid|Dāwid]] retomaba, pues, uno tras otro, los nombres de los antepasados de las tribus. Léwī, el último de los cuatro, llama a su hijo [[Mattat-pere-de-Ioreim|Mattāth]].
 
 ## Ver también
 

@@ -10,13 +10,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *shsh*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) significa «atento», el que piensa en los demás.
 
 ## El verbo del bisabuelo
 
-En esta familia de Ləwiyyim se lee Ḥashshūv, hijo de [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], hijo de [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] (*1 Crónicas* 9:14 y *Nehemías* 11:15). Ḥashshūv y su abuelo tienen nombres sacados del mismo verbo, *ḥāshav*: pensar, contar. Quizá el nieto recibió un nombre que recuerda el del abuelo. Su propio hijo, Shəmaʿyāh, es el primer hombre de Léwī nombrado entre los habitantes de Yəřūshālayim, después de la vuelta de Bāvèl.
+En esta familia de [[Lewi|Ləwiyyim]] se lee Ḥashshūv, hijo de [[ʿAzriqam-fils-de-Ḥashavyah|ʿAzřīqām]], hijo de [[Ḥashavyah-fils-de-Bunni|Ḥăshavyāh]] (*1 Crónicas* 9:14 y *Nehemías* 11:15). Ḥashshūv y su abuelo tienen nombres sacados del mismo verbo, *ḥāshav*: pensar, contar. Quizá el nieto recibió un nombre que recuerda el del abuelo. Su propio hijo, [[Shemaʿyah-fils-de-Ḥashshuv|Shəmaʿyāh]], es el primer hombre de [[Lewi|Léwī]] nombrado entre los habitantes de [[Yerushalayim|Yəřūshālayim]], después de la vuelta de [[Bavel|Bāvèl]].
 
 ## Ver también
 

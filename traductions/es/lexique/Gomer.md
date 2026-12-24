@@ -6,7 +6,7 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 La palabra tiene las letras de *gāmař* (*gāmař* / גָּמַר), un verbo raro: solo se lee cinco veces, siempre en los *Salmos*. Dice ==el fin==, y por los dos lados. Es el fin que detiene: «*que termine el mal de los* **řəshāʿīm**» (Salmos 7:10 (7:9)). Es también el cumplimiento: «**YHWH** *lo acabará por mí*» (Salmos 138:8).
 
@@ -16,9 +16,9 @@ Heródoto cuenta que los escitas los expulsaron de su país, al septentrión del
 
 ## Lo que el corpus hace con él
 
-Es el primer hijo de [[Yafet|Yèfèth]] (Génesis 10:2). Mucho más tarde, *Yəḥèzqéʾl* lo coloca en el ejército de Gōg: «*Gomèř y todas sus tropas, la casa de* [[Togařmāh]], *en el fondo del septentrión*» (Ezequiel 38:6). Unas líneas más adelante, los muestra a todos «*montados en caballos*» (Ezequiel 38:15). El pueblo de la tabla se ha convertido en una amenaza que baja del septentrión.
+Es el primer hijo de [[Yafet|Yèfèth]] (Génesis 10:2). Mucho más tarde, *Yəḥèzqéʾl* lo coloca en el ejército de [[Gog-du-pays-de-Magog|Gōg]]: «*Gomèř y todas sus tropas, la casa de* [[Togařmāh]], *en el fondo del septentrión*» (Ezequiel 38:6). Unas líneas más adelante, los muestra a todos «*montados en caballos*» (Ezequiel 38:15). El pueblo de la tabla se ha convertido en una amenaza que baja del septentrión.
 
-El mismo **shém** es también el de una **ʾishshāh**: Gomèř, hija de Divlāyim, a la que toma *Hōshéaʿ* (Oseas 1:3). Nada la relaciona con el hijo de [[Yafet|Yèfèth]].
+El mismo **shém** es también el de una **ʾishshāh**: [[Gomer-fille-de-Divlayim|Gomèř]], hija de [[Divlayim]], a la que toma *Hōshéaʿ* (Oseas 1:3). Nada la relaciona con el hijo de [[Yafet|Yèfèth]].
 
 ## Ver también
 
@@ -26,7 +26,7 @@ Su casa: [[Yafet|Yèfèth]], su padre; [[Noaḥ]], su abuelo; sus hermanos [[Mā
 
 Sus hijos: [[ʾAshkenaz|ʾAshkənaz]], [[Rifat|Řīfath]], [[Togařmāh]].
 
-Dónde lo retoma el corpus: la reunión de Gōg en *Yəḥèzqéʾl* 38.
+Dónde lo retoma el corpus: la reunión de [[Gog-du-pays-de-Magog|Gōg]] en *Yəḥèzqéʾl* 38.
 
 ## El mismo nombre
 

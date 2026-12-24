@@ -6,15 +6,15 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Salōmē* / Σαλώμη). Se relaciona a menudo este nombre con **shālōm**, pero su sentido exacto no es seguro. Los relatos de *Mateo* y de *Marcos* dicen solo «la hija de Hērōdias». Su nombre viene de Josefo, un historiador del siglo I.
+(*Salōmē* / Σαλώμη). Se relaciona a menudo este nombre con **shālōm**, pero su sentido exacto no es seguro. Los relatos de *Mateo* y de *Marcos* dicen solo «la hija de [[Herodias|Hērōdias]]». Su nombre viene de Josefo, un historiador del siglo I.
 
 ## Una danza y un juramento
 
 [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] celebra su cumpleaños. Ella baila en medio de los invitados y le gusta (*Mateo* 14:6). Él jura darle lo que ella quiera.
 
-Ella no elige por sí misma: va a preguntar a [[Herodias|Hērōdias]], su madre. Luego vuelve a reclamar la cabeza de Yōḥānān, el que sumerge. *Marcos* la llama «*korasion*», una palabra que designa a una muchacha. Le entregan la cabeza en un plato, y ella se la lleva a su madre (*Marcos* 6:28).
+Ella no elige por sí misma: va a preguntar a [[Herodias|Hērōdias]], su madre. Luego vuelve a reclamar la cabeza de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumerge. *Marcos* la llama «*korasion*», una palabra que designa a una muchacha. Le entregan la cabeza en un plato, y ella se la lleva a su madre (*Marcos* 6:28).
 
 ## Ver también
 

@@ -4,15 +4,15 @@
 
 *ba-NI* — el acento va en *NI*.
 
-## El shém
+## El **Shém**
 
 (*Bānī* / בָּנִי). El nombre viene quizá del verbo *bānāh*, «construir».
 
 ## Un nombre escondido en otro
 
-En este versículo, las letras copiadas se leen primero «Binyāmin». Los escribas anotaron al lado que hay que cortarlas en dos: *Bānī*, luego *min*, «de entre». Se lee entonces: «*hijo de Vānī, de entre los hijos de Pèřèts*» (*1 Crónicas* 9:4). Es más lógico, porque la familia no es de Binyāmin, sino de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
+En este versículo, las letras copiadas se leen primero «Binyāmin». Los escribas anotaron al lado que hay que cortarlas en dos: *Bānī*, luego *min*, «de entre». Se lee entonces: «*hijo de Vānī, de entre los hijos de [[Perets-fils-de-Yehudah|Pèřèts]]*» (*1 Crónicas* 9:4). Es más lógico, porque la familia no es de [[Binyamin|Binyāmin]], sino de [[Yehudah|Yəhūdāh]].
 
-Bānī es así el más antiguo que se nombra de los antepasados directos de [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], un habitante de Yəřūshālayim.
+Bānī es así el más antiguo que se nombra de los antepasados directos de [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], un habitante de [[Yerushalayim|Yəřūshālayim]].
 
 ## Ver también
 

@@ -2,7 +2,7 @@
 
 ## Five loaves and two fish
 
-A crowd has followed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to the other side of the lake of Gālīl. There are about five thousand men. [[Filippos-l-un-des-Douze|Filippos]] does the sum: two hundred denarii of bread would not be enough. A denarius is a day's work.
+A crowd has followed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] to the other side of the lake of [[Galil|Gālīl]]. There are about five thousand men. [[Filippos-l-un-des-Douze|Filippos]] does the sum: two hundred denarii of bread would not be enough. A denarius is a day's work.
 
 [[Andreas]] has noticed someone: “*There is a boy here who has five barley loaves and two small fish. But what is that for so many people?*” (*John* 6:9). Barley makes a cheaper bread than wheat. It is the meal of simple people.
 
@@ -12,9 +12,9 @@ The other stories say only that they have five loaves and two fish (*Matthew* 14
 
 ## What was left
 
-Yéshūaʿ takes the loaves, thanks **ʾĔlohīm** and hands them out, then the fish, “*as much as they wanted*” (*John* 6:11). Then the pieces are gathered so that nothing is lost. ==There are twelve baskets of them, “*from the five barley loaves*”== (*John* 6:13). The boy is somewhere in the crowd. No one speaks of him again.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] takes the loaves, thanks **ʾĔlohīm** and hands them out, then the fish, “*as much as they wanted*” (*John* 6:11). Then the pieces are gathered so that nothing is lost. ==There are twelve baskets of them, “*from the five barley loaves*”== (*John* 6:13). The boy is somewhere in the crowd. No one speaks of him again.
 
-Long before, a man had brought twenty barley loaves to the **nāvīʾ** ʾĔlīshāʿ. A hundred people had eaten of them, and there had been some left (*2 Kings* 4:42-44).
+Long before, a man had brought twenty barley loaves to the **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]]. A hundred people had eaten of them, and there had been some left (*2 Kings* 4:42-44).
 
 ## How we know this
 

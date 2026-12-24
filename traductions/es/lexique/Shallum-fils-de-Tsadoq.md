@@ -9,23 +9,23 @@
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shallūm* / שַׁלּוּם). El nombre significa quizá «retribución», lo que se le devuelve a alguien por lo que hizo.
 
 ## El padre del que encuentra el libro
 
-Shallūm es de la familia de los **kohănīm**, en tiempos de los últimos reyes de Yəhūdāh. Su padre es [[Tsadoq-pere-de-Shallum|Tsādōq]], su hijo [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] (*1 Crónicas* 5:38-39 (6:12-13)).
+Shallūm es de la familia de los **kohănīm**, en tiempos de los últimos reyes de [[Yehudah|Yəhūdāh]]. Su padre es [[Tsadoq-pere-de-Shallum|Tsādōq]], su hijo [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] (*1 Crónicas* 5:38-39 (6:12-13)).
 
 ==Ese hijo es el gran **kohén** que encuentra un libro olvidado en el templo==: la *tōřāh* de **YHWH**, su enseñanza (*2 Crónicas* 34:14). Del propio Shallūm, el texto no cuenta ningún gesto.
 
 ## ¿Shallūm o Məshullām?
 
-Otras dos listas nombran al padre de Ḥilqiyyāhū. Lo llaman Məshullām: «*Ḥilqiyyāh, hijo de Məshullām, hijo de Tsādōq*» (*1 Crónicas* 9:11; *Nehemías* 11:11). En hebreo, los dos nombres tienen tres letras en común, *sh-l-m*. Se trata probablemente del mismo hombre.
+Otras dos listas nombran al padre de [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. Lo llaman Məshullām: «[[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*, hijo de Məshullām, hijo de [[Tsadoq-pere-de-Shallum|Tsādōq]]*» (*1 Crónicas* 9:11; *Nehemías* 11:11). En hebreo, los dos nombres tienen tres letras en común, *sh-l-m*. Se trata probablemente del mismo hombre.
 
 ## Hasta ʿÈzřāʾ
 
-La familia atraviesa el exilio. Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llega de Bāvèl, se presentan sus antepasados. Shallūm es el cuarto, remontando (*Esdras* 7:2).
+La familia atraviesa el exilio. Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] llega de [[Bavel|Bāvèl]], se presentan sus antepasados. Shallūm es el cuarto, remontando (*Esdras* 7:2).
 
 ## Ver también
 

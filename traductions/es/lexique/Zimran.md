@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Zimřān* / זִמְרָן). No se sabe qué significa este nombre. Se parece al verbo *zāmař*, tocar un instrumento, pero el vínculo no es seguro.
 

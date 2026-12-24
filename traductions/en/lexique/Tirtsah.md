@@ -8,19 +8,19 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Tiřtsāh* / תִּרְצָה). The name means “pleasure”, or “beauty”. A city of Kənaʿan also bears it. A love song mentions it: “*You are beautiful, my friend, like Tiřtsāh*” (*Song of Songs* 6:4).
+(*Tiřtsāh* / תִּרְצָה). The name means “pleasure”, or “beauty”. A city of [[Kenaʿan|Kənaʿan]] also bears it. A love song mentions it: “*You are beautiful, my friend, like [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]*” (*Song of Songs* 6:4).
 
 ## The fifth, then the second
 
-Tiřtsāh closes the list of the daughters of [[Tselofḥad|Tsəlofḥād]]. It is so at the count of the tribes, before Moshèh, then at the dividing of the land. Only once does the order change: at the time of the marriages, she comes right after [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] (*Numbers* 36:11). The text does not say why.
+Tiřtsāh closes the list of the daughters of [[Tselofḥad|Tsəlofḥād]]. It is so at the count of the tribes, before [[Mosheh|Moshèh]], then at the dividing of the land. Only once does the order change: at the time of the marriages, she comes right after [[Maḥlah-fille-de-Tselofḥad|Maḥlāh]] (*Numbers* 36:11). The text does not say why.
 
 They all marry sons of their uncles. In this way the land they were given stays in the tribe.
 
 ## It still has to be claimed
 
-Moshèh had promised them a share, but he died before the entry into Kənaʿan. So when the lots are drawn, the five sisters come forward once again, before the **kohén** ʾÈlʿāzāř and Yəhōshuaʿ. **YHWH**, they say, “*ordered Moshèh to give us land among our brothers*” (*Joshua* 17:4). It is given to them.
+[[Mosheh|Moshèh]] had promised them a share, but he died before the entry into [[Kenaʿan|Kənaʿan]]. So when the lots are drawn, the five sisters come forward once again, before the **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. **YHWH**, they say, “*ordered [[Mosheh|Moshèh]] to give us land among our brothers*” (*Joshua* 17:4). It is given to them.
 
 ## See also
 

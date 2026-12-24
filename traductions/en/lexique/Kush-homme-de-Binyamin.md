@@ -7,15 +7,15 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-(*Kūsh* / כּוּשׁ). We do not know what this name means. It is also the name of a son of Ḥām and of his country, south of Mitsřayim.
+(*Kūsh* / כּוּשׁ). We do not know what this name means. It is also the name of a son of [[Ḥam|Ḥām]] and of his country, south of [[Mitsrayim|Mitsřayim]].
 
 ## Words that wounded Dāwid
 
-The seventh psalm opens with a line that says why it was sung. [[Dawid|Dāwid]] sings it to **YHWH** “*about the words of Kūsh, a man of Binyāmin*” (*Psalms* 7:1).
+The seventh psalm opens with a line that says why it was sung. [[Dawid|Dāwid]] sings it to **YHWH** “*about the words of Kūsh, a man of [[Binyamin|Binyāmin]]*” (*Psalms* 7:1).
 
-We do not know what Kūsh had said. The psalm lets us guess at an accusation. Dāwid asks to be saved from those who are pursuing him, then he defends himself: if he has repaid with harm someone who lived at peace with him, let the enemy trample his life to the ground (*Psalms* 7:5-6). No story in the Bible tells of this affair.
+We do not know what Kūsh had said. The psalm lets us guess at an accusation. [[Dawid|Dāwid]] asks to be saved from those who are pursuing him, then he defends himself: if he has repaid with harm someone who lived at peace with him, let the enemy trample his life to the ground (*Psalms* 7:5-6). No story in the Bible tells of this affair.
 
 ## The same name
 

@@ -7,23 +7,23 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÉlāh* / אֵלָה). Es el nombre de un árbol, el terebinto, un gran árbol de los países secos.
 
 ## Dos años en Tiřtsāh
 
-[[Baʿshaʾ|Baʿshāʾ]] muere, y lo entierran en Tiřtsāh, la ciudad desde donde gobernaba. Su hijo ʾÉlāh llega a ser **mèlèkh** de Yisřāʾél (*1 Reyes* 16:6). Reina dos años, y el relato solo guarda uno de sus días: el último.
+[[Baʿshaʾ|Baʿshāʾ]] muere, y lo entierran en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]], la ciudad desde donde gobernaba. Su hijo ʾÉlāh llega a ser **mèlèkh** de [[Yisraʾel|Yisřāʾél]] (*1 Reyes* 16:6). Reina dos años, y el relato solo guarda uno de sus días: el último.
 
 ## Ebrio en casa del administrador
 
-El ejército está lejos: asedia Gibbəthōn, una ciudad de los Pəlishtīm. ʾÉlāh, en cambio, se ha quedado en Tiřtsāh. Bebe y se embriaga en la casa de [[ʾArtsaʾ|ʾAřtsāʾ]], el administrador del palacio.
+El ejército está lejos: asedia [[Gibbeton|Gibbəthōn]], una ciudad de los [[Pelishtim|Pəlishtīm]]. ʾÉlāh, en cambio, se ha quedado en [[Tirtsah-ville-de-Kenaʿan|Tiřtsāh]]. Bebe y se embriaga en la casa de [[ʾArtsaʾ|ʾAřtsāʾ]], el administrador del palacio.
 
-[[Zimri-melekh-pendant-sept-jours|Zimřī]], que manda la mitad de sus carros, entra, lo golpea y lo mata (*1 Reyes* 16:9-10). Luego mata a toda su familia, e incluso a sus amigos. Un **nāvīʾ** se lo había anunciado a Baʿshāʾ.
+[[Zimri-melekh-pendant-sept-jours|Zimřī]], que manda la mitad de sus carros, entra, lo golpea y lo mata (*1 Reyes* 16:9-10). Luego mata a toda su familia, e incluso a sus amigos. Un **nāvīʾ** se lo había anunciado a [[Baʿshaʾ|Baʿshāʾ]].
 
 ## La misma historia
 
-Veinticuatro años antes, su padre había hecho lo mismo. Había matado a su **mèlèkh**, al cabo de dos años de reinado, durante un asedio a la misma ciudad. El relato, por cierto, pone al padre y al hijo en la misma frase: los dos hicieron desviarse a Yisřāʾél (*1 Reyes* 16:13).
+Veinticuatro años antes, su padre había hecho lo mismo. Había matado a su **mèlèkh**, al cabo de dos años de reinado, durante un asedio a la misma ciudad. El relato, por cierto, pone al padre y al hijo en la misma frase: los dos hicieron desviarse a [[Yisraʾel|Yisřāʾél]] (*1 Reyes* 16:13).
 
 ## Ver también
 

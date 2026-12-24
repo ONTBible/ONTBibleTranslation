@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן). The name means “**ʾÉl** has given”. **ʾÉl** is a name of God.
 
 ## A man of the city
 
-His daughter [[Neḥushtaʾ|Nəḥushtāʾ]] is the mother of the **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]]. Other mothers of kings come from small towns. This one is “*daughter of ʾÈlnāthān, of Yəřūshālayim*” (*2 Kings* 24:8).
+His daughter [[Neḥushtaʾ|Nəḥushtāʾ]] is the mother of the **mèlèkh** [[Yehoyakhin|Yəhōyākhīn]]. Other mothers of kings come from small towns. This one is “*daughter of ʾÈlnāthān, of [[Yerushalayim|Yəřūshālayim]]*” (*2 Kings* 24:8).
 
-At the same period, another passage names ʾÈlnāthān, son of ʿAkhbōř, one of the **sāřīm** of the palace, the men in charge (*Jeremiah* 36:12). Is he the same man? It is possible. The text does not make the connection.
+At the same period, another passage names [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]], son of [[ʿAkhbor-fils-de-Mikhayah|ʿAkhbōř]], one of the **sāřīm** of the palace, the men in charge (*Jeremiah* 36:12). Is he the same man? It is possible. The text does not make the connection.
 
 ## See also
 

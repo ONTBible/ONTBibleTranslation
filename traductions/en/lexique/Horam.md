@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Hořām* / הֹרָם). We are not sure of the meaning of this name.
 
 ## Come to the help of Lākhīsh
 
-Hořām is the **mèlèkh**, the king, of Gèzèř. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is besieging Lākhīsh, whose king is already dead. Hořām goes up to help the city. He is defeated with all his people, “*until not one survivor was left to him*” (*Joshua* 10:33).
+Hořām is the **mèlèkh**, the king, of [[Gezer|Gèzèř]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is besieging [[Lakhish|Lākhīsh]], whose king is already dead. Hořām goes up to help the city. He is defeated with all his people, “*until not one survivor was left to him*” (*Joshua* 10:33).
 
-The text does not say that Gèzèř itself was taken that day. People of Kənaʿan still live there later, in the midst of ʾÈfřayim (*Joshua* 16:10).
+The text does not say that [[Gezer|Gèzèř]] itself was taken that day. People of [[Kenaʿan|Kənaʿan]] still live there later, in the midst of [[ʾEfrayim|ʾÈfřayim]] (*Joshua* 16:10).
 
 ## How we know this
 

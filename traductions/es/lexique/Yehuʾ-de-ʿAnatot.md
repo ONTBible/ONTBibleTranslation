@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yéhūʾ* / יֵהוּא) significa probablemente «**YHWH**, es él».
 
 ## Un hombre de ʿĂnāthōth
 
-Yéhūʾ deja su ciudad, en la tierra de Binyāmin, para unirse a Dāwid en Tsīqəlag (*1 Crónicas* 12:3). ʿĂnāthōth está muy cerca de Yəřūshālayim. Allí habitan unos **kohănīm**, los que sirven en el santuario (*Josué* 21:18). El **nāvīʾ** Yiřməyāhū, que llevará la palabra de **YHWH**, nacerá allí siglos más tarde (*Jeremías* 1:1).
+Yéhūʾ deja su ciudad, en la tierra de [[Binyamin|Binyāmin]], para unirse a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:3). [[ʿAnatot|ʿĂnāthōth]] está muy cerca de [[Yerushalayim|Yəřūshālayim]]. Allí habitan unos **kohănīm**, los que sirven en el santuario (*Josué* 21:18). El **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], que llevará la palabra de **YHWH**, nacerá allí siglos más tarde (*Jeremías* 1:1).
 
 Un [[Yehuʾ|Yéhūʾ]] mucho más conocido derribará a una familia de reyes. Este es un simple arquero.
 

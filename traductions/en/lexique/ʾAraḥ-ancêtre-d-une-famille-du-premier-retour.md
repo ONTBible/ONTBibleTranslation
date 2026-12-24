@@ -8,19 +8,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾĀřaḥ* / אָרַח) may mean “traveler”, from a verb that means to be on the road.
 
 ## Two numbers for one family
 
-The family of ʾĀřaḥ is the third on the list of the return from Bāvèl. *Ezra* counts 775 men (*Ezra* 2:5). *Nehemiah* copies the same list and finds only 652 (*Nehemiah* 7:10). There are 123 men missing, and neither of the two books explains why. Later, a daughter of Shəkhanyāh, son of [[ʾAraḥ-pere-de-Shekhanyah|an ʾĀřaḥ]], is married to Tōviyyāh, the opponent of Nəḥèmyāh (*Nehemiah* 6:18). Perhaps she was from this family.
+The family of ʾĀřaḥ is the third on the list of the return from [[Bavel|Bāvèl]]. *Ezra* counts 775 men (*Ezra* 2:5). *Nehemiah* copies the same list and finds only 652 (*Nehemiah* 7:10). There are 123 men missing, and neither of the two books explains why. Later, a daughter of [[Shekhanyah-fils-d-ʾAraḥ|Shəkhanyāh]], son of [[ʾAraḥ-pere-de-Shekhanyah|an ʾĀřaḥ]], is married to [[Toviyyah-l-ʿAmmoni|Tōviyyāh]], the opponent of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 6:18). Perhaps she was from this family.
 
 ## The same name
 
 Two other people bear it.
 
-- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, son of Shūʿāl]]
+- [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ, son of ʿUllāʾ]]
 - [[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ, father of Shəkhanyāh]]
 
 ## How we know this

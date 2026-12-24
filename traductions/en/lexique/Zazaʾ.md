@@ -6,13 +6,13 @@
 
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Zāzāʾ* / זָזָא). We do not know what this name means.
 
 ## The last before the conclusion
 
-Zāzāʾ is the second son of [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]. Right after his name comes the sentence that closes the family: “*These were the sons of Yəřaḥməʾél*” (*1 Chronicles* 2:33).
+Zāzāʾ is the second son of [[Yonatan-fils-de-Yadaʿ|Yōnāthān]]. Right after his name comes the sentence that closes the family: “*These were the sons of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]*” (*1 Chronicles* 2:33).
 
 So he is the last named in this first list, and he belongs to the fourth generation after [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. His name comes back nowhere in the Bible.
 

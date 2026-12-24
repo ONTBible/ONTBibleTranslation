@@ -10,13 +10,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəkhanyāh* / שְׁכַנְיָה) means “Yāh has made his dwelling”. Yāh is a short form of **YHWH**.
 
 ## The largest group
 
-ʿÈzřāʾ counts the men of each family that comes home with him from Bāvèl. ==The family of Shəkhanyāh gives three hundred of them: no other has as many== (*Ezra* 8:5).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] counts the men of each family that comes home with him from [[Bavel|Bāvèl]]. ==The family of Shəkhanyāh gives three hundred of them: no other has as many== (*Ezra* 8:5).
 
 The verse calls him son of [[Yaḥaziʾel-pere-de-Shekhanyah|Yaḥăzīʾél]]. But it may be that Shəkhanyāh is only the name of the family, and that the leader's name has disappeared from the sentence. Two verses earlier, another [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] is mentioned, he too without a leader's name.
 

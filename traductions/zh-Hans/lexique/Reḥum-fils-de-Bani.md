@@ -1,0 +1,43 @@
+# Řəḥūm，Bānī 的儿子
+
+## 读音
+
+*ře-ḤUM*——重音在 *ḤUM*。
+
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+- *ře*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
+- *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+- *m*：要发出来：先发 *u*，再合上嘴唇发 *m*。
+
+## **Shém**（名字）
+
+（*Řəḥūm* / רְחוּם）的意思也许是“怜悯”，或者“温柔”。
+
+## 城墙上的一个 Léwī 族的人
+
+Řəḥūm 属于 [[Lewi|Léwī]] 支派。他和他的弟兄平常在圣殿里供职。在这里，他们修一段城墙，就在沿着 [[Dawid|Dāwid]] 坟地的那一段后面（*尼希米记* 3:17）。他们旁边是 [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]]，从 [[Qeʿilah|Qəʿīlāh]] 来的一位长官。后来有一个 [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] 签了遵行 Tōřāh 的誓约，但他列在百姓的首领里，不在 [[Lewi|Ləwiyyim]] 里（*尼希米记* 10:26 (10:25)）。所以大概是另一个人。
+
+## 另见
+
+家人：父亲 [[Bani-pere-de-Reḥum|Bānī]]。
+
+## 同名的人
+
+另有三个人也叫这个名字。
+
+- [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm，Nəḥèmyāh 时期的百姓首领]]
+- [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm，写信控告 Yəřūshālayim 的人]]
+- [[Reḥum-revenu-avec-Zerubbavel|Řəḥūm，和 Zəřubbāvèl 一起回来的人]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 רְחוּם 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · רְחוּם
+
+叫这个名字的不止一个人；编号 7348 是他们共用的。

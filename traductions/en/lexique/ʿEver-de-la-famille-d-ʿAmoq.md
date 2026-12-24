@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉvèř* / עֵבֶר) is a common word in Hebrew: “the other side”, the opposite bank.
 
 ## A very old name
 
-The first [[ʿEver|ʿÉvèř]] in the Bible is an ancestor of ʾAvřāhām (*Genesis* 11:16). This one lives much later, after the return from Bāvèl. He is the leader of the family of [[ʿAmoq|ʿĀmōq]], one of those that serve at the sanctuary (*Nehemiah* 12:20). His name means “the other bank”, and that of the family “deep”. Put together, they make us think of a river. It is a coincidence: we do not know why he was called this.
+The first [[ʿEver|ʿÉvèř]] in the Bible is an ancestor of [[ʾAvraham|ʾAvřāhām]] (*Genesis* 11:16). This one lives much later, after the return from [[Bavel|Bāvèl]]. He is the leader of the family of [[ʿAmoq|ʿĀmōq]], one of those that serve at the sanctuary (*Nehemiah* 12:20). His name means “the other bank”, and that of the family “deep”. Put together, they make us think of a river. It is a coincidence: we do not know why he was called this.
 
 ## The same name
 

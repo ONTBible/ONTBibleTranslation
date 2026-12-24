@@ -9,13 +9,13 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzzāʾ* / עֻזָּא) viene de *ʿoz*, «la fuerza».
 
 ## El mismo nombre que el hombre del arca
 
-En tiempos de Dāwid, un [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduce la carreta que lleva el arca, el cofre sagrado. La sujeta con la mano y muere (*2 Samuel* 6:6-7). El ʿUzzāʾ de esta ficha es el antepasado de una familia de servidores del templo. Ella vuelve de Bāvèl entre las de [[Gazzam|Gazzām]] y de [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:48-49; *Nehemías* 7:51). Solo el nombre acerca a los dos hombres.
+En tiempos de Dāwid, un [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] conduce la carreta que lleva el arca, el cofre sagrado de **YHWH**. La sujeta con la mano y muere (*2 Samuel* 6:6-7). El ʿUzzāʾ de esta ficha es el antepasado de una familia de servidores del templo. Ella vuelve de Bāvèl entre las de [[Gazzam|Gazzām]] y de [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:48-49; *Nehemías* 7:51). Solo el nombre acerca a los dos hombres.
 
 ## El mismo nombre
 

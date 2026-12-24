@@ -9,13 +9,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Tsilləthay* / צִלְּתַי) se vincula quizá con *tsél*, la sombra, aquella donde uno se resguarda del sol.
 
 ## Cambiar de bando
 
-Tsilləthay cierra la lista de los siete jefes de Mənashshèh que se pasan a [[Dawid|Dāwid]] (*1 Crónicas* 12:21 (12:20)). El momento cuenta. Shāʾūl es todavía **mèlèkh**, rey, y va a dar batalla a los Pəlishtīm. Tsilləthay manda a mil hombres, y elige el otro bando. El libro dice de estos jefes que eran «*todos **gibbōřīm** valientes*», combatientes poderosos (*1 Crónicas* 12:22 (12:21)). Después llegan otros cada día, hasta formar un gran campamento.
+Tsilləthay cierra la lista de los siete jefes de [[Menashsheh|Mənashshèh]] que se pasan a [[Dawid|Dāwid]] (*1 Crónicas* 12:21 (12:20)). El momento cuenta. [[Shaʾul-fils-de-Qish|Shāʾūl]] es todavía **mèlèkh**, rey, y va a dar batalla a los [[Pelishtim|Pəlishtīm]]. Tsilləthay manda a mil hombres, y elige el otro bando. El libro dice de estos jefes que eran «*todos **gibbōřīm** valientes*», combatientes poderosos (*1 Crónicas* 12:22 (12:21)). Después llegan otros cada día, hasta formar un gran campamento.
 
 ## El mismo nombre
 

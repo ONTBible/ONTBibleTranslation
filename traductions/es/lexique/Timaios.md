@@ -6,13 +6,13 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Timaios* / Τιμαῖος). No se sabe qué significa este nombre. En griego, se parece a *timē*, el honor. Pero puede venir también del arameo, la lengua que se hablaba entonces en el país.
 
 ## El padre de un mendigo
 
-A Timaios solo se lo conoce por su hijo. Este es ciego. Mendiga al borde del camino, a la salida de Yəřīḥō, cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa con una multitud (*Marcos* 10:46).
+A Timaios solo se lo conoce por su hijo. Este es ciego. Mendiga al borde del camino, a la salida de [[Yeriḥo|Yəřīḥō]], cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa con una multitud (*Marcos* 10:46).
 
 *Marcos* lo llama «*el hijo de Timaios, Bartimaios*». Dice así dos veces lo mismo, porque *bar* significa «hijo» en arameo. [[Bar-Timai|El mendigo]] lleva, pues, por todo nombre, el de su padre. Del propio Timaios, el texto no cuenta nada: ni su oficio, ni si vivía todavía.
 

@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי). El nombre se relaciona con el verbo *zākhař*, acordarse.
 
 ## Zikhřī, Zavdī o Zakkūř
 
-Zikhřī es el abuelo de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], el hombre de Léwī que entona la alabanza después de la vuelta de Bāvèl. *1 Crónicas* 9:15 lo llama «*Zikhřī, hijo de ʾĀsāf*». En el mismo lugar, *Nehemías* 11:17 escribe Zavdī. En hebreo, los dos nombres se parecen mucho: זכרי y זבדי. Un copista pudo confundirlos.
+Zikhřī es el abuelo de [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], el hombre de [[Lewi|Léwī]] que entona la alabanza después de la vuelta de [[Bavel|Bāvèl]]. *1 Crónicas* 9:15 lo llama «*Zikhřī, hijo de [[ʾAsaf-ancêtre-de-Mattanyah|ʾĀsāf]]*». En el mismo lugar, *Nehemías* 11:17 escribe Zavdī. En hebreo, los dos nombres se parecen mucho: זכרי y זבדי. Un copista pudo confundirlos.
 
-Un linaje muy cercano, en *Nehemías* 12:35, lleva Zakkūř. Ese nombre viene también del verbo «acordarse».
+Un linaje muy cercano, en *Nehemías* 12:35, lleva [[Zakkur-fils-d-ʾAsaf|Zakkūř]]. Ese nombre viene también del verbo «acordarse».
 
 ## Ver también
 

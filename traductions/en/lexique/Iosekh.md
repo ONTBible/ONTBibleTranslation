@@ -7,7 +7,7 @@
 - *s*: always as in “sun”, and it is heard at the end of the word.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Iōsēkh* / Ἰωσήχ). We do not know what this name means. No known Hebrew name really matches it.
 

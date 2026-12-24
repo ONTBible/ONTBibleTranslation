@@ -1,0 +1,28 @@
+# Linos
+
+## 発音
+
+*LI-nos* — *LI*を強く発音します。
+
+- *s*：いつも「サ」の最初の音です。語の終わりでも聞こえますが、後ろに「ウ」はつけません。
+
+## **Shém**（名）
+
+(*Linos* / Λίνος)。この名は、亜麻を言うギリシア語*linon*に似ています。それがこの名の意味なのかは分かっていません。
+
+## あいさつ、それだけ
+
+Linosは、[[Shaʾul-de-Tarsos|Shāʾūl]]の手紙の終わりで[[Timoteos|Timotheos]]にあいさつを送る四人の友の三番目です。[[Poudes|Poudēs]]の後、[[Klaudia]]の前にいます（*第二テモテ書* 4:21）。[[Shaʾul-de-Tarsos|Shāʾūl]]はそのとき、[[Rome|Rōmē]]で囚人になっています。Linosもおそらくそこに住んでいるのでしょう。
+
+聖書が彼について伝えるのは、このあいさつだけです。仕事も、兄弟たちの中での立場も、その後どうなったのかも語っていません。
+
+## どうして分かるのか
+
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、3044番。
+
+## Source
+
+— · *(ヘブライ語本文には出てきません)*
+
+この名は、新約聖書のギリシア語からしか伝わっていません：Λίνος。

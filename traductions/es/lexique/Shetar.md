@@ -8,15 +8,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shéthāř* / שֵׁתָר). Es un nombre extranjero, probablemente persa. No se sabe qué significa.
 
 ## Al lado del rey
 
-En la lista de los siete grandes de Pāřas y de Māday, Shéthāř sigue a [[Karshenaʾ|Kařshənāʾ]] (*Ester* 1:14). Pāřas y Māday son dos pueblos vecinos, los persas y los medos, unidos bajo un solo rey. El versículo no precisa de cuál de los dos viene Shéthāř.
+En la lista de los siete grandes de [[Paras|Pāřas]] y de [[Madai|Māday]], Shéthāř sigue a [[Karshenaʾ|Kařshənāʾ]] (*Ester* 1:14). [[Paras|Pāřas]] y [[Madai|Māday]] son dos pueblos vecinos, los persas y los medos, unidos bajo un solo rey. El versículo no precisa de cuál de los dos viene Shéthāř.
 
-Asiste al consejo donde se decide que Washtī ya no será reina. Una ley de los dos pueblos, se dice allí, no se retira (*Ester* 1:19). Shéthāř es de los que lo aprueban.
+Asiste al consejo donde se decide que [[Washti|Washtī]] ya no será reina. Una ley de los dos pueblos, se dice allí, no se retira (*Ester* 1:19). Shéthāř es de los que lo aprueban.
 
 ## Cómo lo sabemos
 

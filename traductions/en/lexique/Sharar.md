@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shāřāř* / שָׁרָר). We do not know for certain what this name means.
 
 ## One father, two names
 
-We know Shāřāř only through his son [[ʾAḥiʾam|ʾĂḥīʾām]], one of the Thirty, Dāwid's elite troop (*2 Samuel* 23:33).
+We know Shāřāř only through his son [[ʾAḥiʾam|ʾĂḥīʾām]], one of the Thirty, [[Dawid|Dāwid]]'s elite troop (*2 Samuel* 23:33).
 
-The other list of these fighters calls him *Sākhāř* (*1 Chronicles* 11:35), a word that means “wages”. In Hebrew, the two names have three letters, and only one changes. So it is very probably the same man. Both lists call him Hăřāřī, from a family that gave Dāwid several fighters.
+The other list of these fighters calls him *Sākhāř* (*1 Chronicles* 11:35), a word that means “wages”. In Hebrew, the two names have three letters, and only one changes. So it is very probably the same man. Both lists call him [[Harari|Hăřāřī]], from a family that gave [[Dawid|Dāwid]] several fighters.
 
 ## See also
 

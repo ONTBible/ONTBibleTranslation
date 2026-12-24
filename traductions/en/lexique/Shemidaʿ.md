@@ -8,19 +8,19 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shəmīdāʿ* / שְׁמִידָע). The name may mean “the **shém** knows”, the name knows.
 
 ## A family of Mənashshèh
 
-[[Gilʿad-fils-de-Makhir|Gilʿād]] has six sons. At the count of the tribes, on the bank of the Yařdén, Shəmīdāʿ is next to last (*Numbers* 26:32). At the division of the land, he comes last, after [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]] (*Joshua* 17:2). The two brothers have switched places, and nothing explains it.
+[[Gilʿad-fils-de-Makhir|Gilʿād]] has six sons. At the count of the tribes, on the bank of the [[Yarden|Yařdén]], Shəmīdāʿ is next to last (*Numbers* 26:32). At the division of the land, he comes last, after [[Ḥefer-fils-de-Gilʿad|Ḥéfèř]] (*Joshua* 17:2). The two brothers have switched places, and nothing explains it.
 
 ## Four sons
 
 *1 Chronicles* 7:19 adds what the other books do not say: the names of his sons. There are four of them, and one, [[Shekhem-fils-de-Shemidaʿ|Shèkhèm]], bears his uncle's name.
 
-This verse comes alone, after the family of a sister of Gilʿād. It does not say whose son Shəmīdāʿ is. It is the book of *Numbers* that allows us to know it. The four sons do not appear again anywhere.
+This verse comes alone, after the family of a sister of [[Gilʿad-fils-de-Makhir|Gilʿād]]. It does not say whose son Shəmīdāʿ is. It is the book of *Numbers* that allows us to know it. The four sons do not appear again anywhere.
 
 ## See also
 

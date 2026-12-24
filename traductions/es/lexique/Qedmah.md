@@ -7,19 +7,19 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Qédmāh* / קֵדְמָה). El nombre se escribe como la palabra «hacia el oriente», empleada nueve versículos más arriba (*Génesis* 25:6).
 
 ## El más joven de los doce
 
-Qédmāh cierra la lista de los hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:15). Después de él, el texto hace la cuenta: «*doce jefes, según sus pueblos*» (*Génesis* 25:16). La promesa hecha a ʾAvřāhām se ha cumplido (*Génesis* 17:20).
+Qédmāh cierra la lista de los hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:15). Después de él, el texto hace la cuenta: «*doce jefes, según sus pueblos*» (*Génesis* 25:16). La promesa hecha a [[ʾAvraham|ʾAvřāhām]] se ha cumplido (*Génesis* 17:20).
 
-*1 Crónicas* 1:31 lo nombra también en último lugar, antes de concluir: «*Estos son los hijos de Yishmāʿéʾl*».
+*1 Crónicas* 1:31 lo nombra también en último lugar, antes de concluir: «*Estos son los hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]]*».
 
 ## Ausente de la guerra
 
-Tres hermanos van seguidos al final de la lista: [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], y luego Qédmāh. Los dos primeros vuelven en una guerra contra las tribus del otro lado del Yařdén. En el lugar donde se esperaría a Qédmāh, se lee otro nombre, Nōdāv (*1 Crónicas* 5:19).
+Tres hermanos van seguidos al final de la lista: [[Yetur|Yətūř]], [[Nafish|Nāfīsh]], y luego Qédmāh. Los dos primeros vuelven en una guerra contra las tribus del otro lado del [[Yarden|Yařdén]]. En el lugar donde se esperaría a Qédmāh, se lee otro nombre, [[Nodav|Nōdāv]] (*1 Crónicas* 5:19).
 
 ¿Es el mismo pueblo con otro nombre, o un pueblo distinto? El texto no da ninguna explicación.
 

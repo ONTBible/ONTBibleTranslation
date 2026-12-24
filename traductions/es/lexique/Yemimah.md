@@ -7,7 +7,7 @@
 - *ye*: una *e* brevísima, casi comida. La *y*, suave, como la *i* de «bien».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yəmīmāh* / יְמִימָה). El nombre significa «paloma».
 

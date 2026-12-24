@@ -8,15 +8,15 @@
 - *se*: una *e* brevísima, casi comida.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
-(*Bāsəmath* / בָּשְׂמַת). El nombre viene quizá del perfume, de las plantas aromáticas. Una **ʾishshāh** de ʿÉsāw ya lo llevaba (*Génesis* 36:3).
+(*Bāsəmath* / בָּשְׂמַת). El nombre viene quizá del perfume, de las plantas aromáticas. Una **ʾishshāh** de [[ʿEsaw|ʿÉsāw]] ya lo llevaba (*Génesis* 36:3).
 
 ## Casada en Naftālī
 
 Bāsəmath es una de las dos hijas de [[Shelomoh|Shəlomoh]] cuyo nombre se conoce. La otra es [[Tafat|Tāfath]]. Su padre las casó con dos de sus administradores.
 
-El marido de Bāsəmath, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], tiene a su cargo el país de Naftālī, al septentrión, lejos de Yəřūshālayim (*1 Reyes* 4:15). Ni la madre ni los hijos de ella son nombrados.
+El marido de Bāsəmath, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], tiene a su cargo el país de [[Naftali|Naftālī]], al septentrión, lejos de [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 4:15). Ni la madre ni los hijos de ella son nombrados.
 
 ## Ver también
 

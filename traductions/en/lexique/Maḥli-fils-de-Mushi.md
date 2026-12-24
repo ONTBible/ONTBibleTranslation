@@ -6,25 +6,25 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Maḥlī* / מַחְלִי). We do not know what this name means.
 
 ## He bears his uncle's name
 
-[[Merari|Məřāřī]], son of Léwī, has two sons: Maḥlī and [[Mushi|Mūshī]] (*Exodus* 6:19). Mūshī has three sons in turn, and the first one named is called Maḥlī, like [[Maḥli-fils-de-Merari|his father's brother]] (*1 Chronicles* 23:23). He is the one this entry is about.
+[[Merari|Məřāřī]], son of [[Lewi-fils-de-Yaʿaqov|Léwī]], has two sons: [[Maḥli-fils-de-Merari|Maḥlī]] and [[Mushi|Mūshī]] (*Exodus* 6:19). [[Mushi|Mūshī]] has three sons in turn, and the first one named is called Maḥlī, like [[Maḥli-fils-de-Merari|his father's brother]] (*1 Chronicles* 23:23). He is the one this entry is about.
 
-So you have to look at who the father is: son of Məřāřī, it is the uncle; son of Mūshī, it is the nephew.
+So you have to look at who the father is: son of [[Merari|Məřāřī]], it is the uncle; son of [[Mushi|Mūshī]], it is the nephew.
 
 ## The casting of lots
 
-Centuries later, Dāwid organizes the work of the Ləwiyyim, the men of Léwī, for the house of **YHWH**. The families are counted. That of Maḥlī son of Mūshī is there, with those of his two brothers (*1 Chronicles* 24:30).
+Centuries later, [[Dawid|Dāwid]] organizes the work of the [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]], for the house of **YHWH**. The families are counted. That of Maḥlī son of [[Mushi|Mūshī]] is there, with those of his two brothers (*1 Chronicles* 24:30).
 
-Then lots are drawn, before Dāwid, before Tsādōq and ʾĂḥīmèlèkh. The house of the first in the family goes through the draw just like that of the smallest of his brothers (*1 Chronicles* 24:31).
+Then lots are drawn, before [[Dawid|Dāwid]], before [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]]. The house of the first in the family goes through the draw just like that of the smallest of his brothers (*1 Chronicles* 24:31).
 
 ## A singer's ancestor
 
-From this Maḥlī also descends ʾÉthān, who sings before the ark in the time of Dāwid. When you go back up his family from him to Léwī, Maḥlī is the tenth name (*1 Chronicles* 6:32 (6:47)).
+From this Maḥlī also descends [[ʾEtan-fils-de-Qishi|ʾÉthān]], who sings before the ark of **YHWH** in the time of [[Dawid|Dāwid]]. When you go back up his family from him to [[Lewi-fils-de-Yaʿaqov|Léwī]], Maḥlī is the tenth name (*1 Chronicles* 6:32 (6:47)).
 
 ## See also
 

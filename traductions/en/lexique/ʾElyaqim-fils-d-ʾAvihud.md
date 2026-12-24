@@ -8,7 +8,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāqīm* / אֶלְיָקִים | *Eliakeim* / Ἐλιακείμ). It is a Hebrew name, written the Greek way. It means “**ʾÉl** will raise up”: God will set back on his feet.
 
@@ -16,7 +16,7 @@
 
 A single verse carries three generations: [[Zerubbavel|Zəřubbāvèl]], then [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]], then ʾÈlyāqīm, who in turn fathers [[Azor|Azōr]] (*Matthew* 1:13).
 
-His grandfather was governor of Yəhūdāh under the kings of Persia. Of him, we know neither the office, nor the city, nor the exact period. A much better-known [[ʾElyaqim|ʾÈlyāqīm]] was in charge of the palace in the time of the **mèlèkh** Ḥizqiyyāhū.
+His grandfather was governor of [[Yehudah|Yəhūdāh]] under the kings of Persia. Of him, we know neither the office, nor the city, nor the exact period. A much better-known [[ʾElyaqim|ʾÈlyāqīm]] was in charge of the palace in the time of the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 ## See also
 

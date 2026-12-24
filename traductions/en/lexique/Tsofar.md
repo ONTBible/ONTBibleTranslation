@@ -7,13 +7,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Tsofař* / צֹפַר). We do not know what this name means. He is Naʿămāthī, from a place called Naʿămāh that no one can locate.
+(*Tsofař* / צֹפַר). We do not know what this name means. He is [[Naʿamati|Naʿămāthī]], from a place called Naʿămāh that no one can locate.
 
 ## The harshest of the three
 
-Tsofař is the last named of the three friends who come to weep with [[ʾIyyov|ʾIyyōv]] (*Job* 2:11). He also speaks last, and without gentleness. ʾIyyōv says he is innocent? Tsofař calls him a chatterer. He wishes that God would answer him in person. And he adds: know that God “*forgets a part of your fault*” (*Job* 11:6). In other words, you should be suffering more.
+Tsofař is the last named of the three friends who come to weep with [[ʾIyyov|ʾIyyōv]] (*Job* 2:11). He also speaks last, and without gentleness. [[ʾIyyov|ʾIyyōv]] says he is innocent? Tsofař calls him a chatterer. He wishes that God would answer him in person. And he adds: know that God “*forgets a part of your fault*” (*Job* 11:6). In other words, you should be suffering more.
 
 ## A speech that is missing
 

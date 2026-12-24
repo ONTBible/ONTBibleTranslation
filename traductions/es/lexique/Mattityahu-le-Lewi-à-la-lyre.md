@@ -9,19 +9,19 @@
 - *u*: como en «luna».
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattithyāhū* / מַתִּתְיָהוּ) significa «don de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## A la cabeza de las liras
 
-Cuando [[Dawid|Dāwid]] hace subir el arca de **YHWH** a Yəřūshālayim, seis Ləwiyyim tocan la lira para conducir el canto. A Mattithyāhū se lo nombra el primero (*1 Crónicas* 15:21). Una vez el arca en su tienda, se queda entre los músicos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 16:5).
+Cuando [[Dawid|Dāwid]] hace subir el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]], seis [[Lewi|Ləwiyyim]] tocan la lira para conducir el canto. A Mattithyāhū se lo nombra el primero (*1 Crónicas* 15:21). Una vez el arca en su tienda, se queda entre los músicos de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Crónicas* 16:5).
 
 ## Un padre que toca el mismo instrumento
 
-Dāwid organiza después el canto para la futura casa de **YHWH**. A un Mattithyāhū se lo cuenta entonces entre los hijos de [[Yedutun|Yədūthūn]] (*1 Crónicas* 25:3). Se trata probablemente del mismo hombre. El padre dirige a sus hijos con una lira, y lleva la palabra de Dios mientras toca, «*para dar gracias y alabar*» a **YHWH**.
+[[Dawid|Dāwid]] organiza después el canto para la futura casa de **YHWH**. A un Mattithyāhū se lo cuenta entonces entre los hijos de [[Yedutun|Yədūthūn]] (*1 Crónicas* 25:3). Se trata probablemente del mismo hombre. El padre dirige a sus hijos con una lira, y lleva la palabra de Dios mientras toca, «*para dar gracias y alabar*» a **YHWH**.
 
-El versículo anuncia seis hijos, pero solo nombra a cinco. El sexto aparece más adelante: es Shimʿī (*1 Crónicas* 25:17).
+El versículo anuncia seis hijos, pero solo nombra a cinco. El sexto aparece más adelante: es [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] (*1 Crónicas* 25:17).
 
 ## El decimocuarto turno
 

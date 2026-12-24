@@ -7,9 +7,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
-Una vez al año se llevan dos machos cabríos ante **YHWH**. Se echan suertes: una suerte para **YHWH**, «*una suerte para ʿĂzāʾzél*» (Levítico 16:8). El primero es ofrecido. El segundo queda vivo. ʾAhăřon pone las manos sobre su cabeza, dice sobre él todo lo que pesa sobre el pueblo, y un hombre se lo lleva al desierto. «*El macho cabrío llevará sobre sí todas sus torsiones, hacia una tierra cortada*» (Levítico 16:22).
+Una vez al año se llevan dos machos cabríos ante **YHWH**. Se echan suertes: una suerte para **YHWH**, «*una suerte para ʿĂzāʾzél*» (Levítico 16:8). El primero es ofrecido. El segundo queda vivo. [[ʾAharon|ʾAhăřon]] pone las manos sobre su cabeza, dice sobre él todo lo que pesa sobre el pueblo, y un hombre se lo lleva al desierto. «*El macho cabrío llevará sobre sí todas sus torsiones, hacia una tierra cortada*» (Levítico 16:22).
 
 ¿Quién es ʿĂzāʾzél? ==El texto no lo dice.== La palabra no está en ningún otro lugar de la Biblia hebrea, y se lee de tres maneras:
 

@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Maḥath* / מַחַת): we do not know what this name means.
 
 ## Perhaps already seen
 
-At the beginning of the reign, a [[Maḥat-fils-de-ʿAmasay|Maḥath]], son of ʿĂmāsay, was the first to stand up to clean the Temple (*2 Chronicles* 29:12). When the gifts arrive, a Maḥath is named among the ten overseers of the storerooms. He is the next to last (*2 Chronicles* 31:13). The king and the place are the same, the name is rare: it may be the same man. But this second verse does not give his father.
+At the beginning of the reign, a [[Maḥat-fils-de-ʿAmasay|Maḥath]], son of [[ʿAmasay-pere-de-Maḥat|ʿĂmāsay]], was the first to stand up to clean the Temple (*2 Chronicles* 29:12). When the gifts arrive, a Maḥath is named among the ten overseers of the storerooms. He is the next to last (*2 Chronicles* 31:13). The king and the place are the same, the name is rare: it may be the same man. But this second verse does not give his father.
 
 ## The same name
 

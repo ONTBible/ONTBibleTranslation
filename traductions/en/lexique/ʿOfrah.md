@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿOfřāh* / עׇפְרָה). The name probably comes from *ʿofèř*, the fawn, the young of the deer.
 
 ## A man with the name of a village
 
-ʿOfřāh is the child of [[Meʿonotay|Məʿōnothay]], in the family of Qənaz, in Yəhūdāh (*1 Chronicles* 4:14). The same name is better known as the name of a place. At ʿOfřāh, a **malʾākh** of **YHWH**, the one he sends, sits down under a large tree and speaks to Gidʿōn (*Judges* 6:11). That village is in another tribe. The ʿOfřāh in this list may also be a village born of a family.
+ʿOfřāh is the child of [[Meʿonotay|Məʿōnothay]], in the family of [[Qenaz-pere-de-ʿOtniʾel|Qənaz]], in [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:14). The same name is better known as the name of a place. At [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], a **malʾākh** of **YHWH**, the one he sends, sits down under a large tree and speaks to [[Gidʿon|Gidʿōn]] (*Judges* 6:11). That village is in another tribe. The ʿOfřāh in this list may also be a village born of a family.
 
 ## See also
 

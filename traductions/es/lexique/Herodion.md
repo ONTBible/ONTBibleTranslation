@@ -8,15 +8,15 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Hērōdiōn* / Ἡρωδίων). El nombre está formado sobre el de Hērōdēs, que llevaron varios reyes del país de Yəhūdāh. No se sabe por qué lo recibió él.
+(*Hērōdiōn* / Ἡρωδίων). El nombre está formado sobre el de Hērōdēs, que llevaron varios reyes del país de [[Yehudah|Yəhūdāh]]. No se sabe por qué lo recibió él.
 
 ## «Mi pariente»
 
-Shāʾūl escribe: «*Saluden a Hērōdiōn, mi pariente*» (*Romanos* 16:11). En la misma lista, da también ese título a Andronikos y a Iounia (*Romanos* 16:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*Saluden a Hērōdiōn, mi pariente*» (*Romanos* 16:11). En la misma lista, da también ese título a [[Andronikos]] y a [[Iounia]] (*Romanos* 16:7).
 
-La palabra griega puede designar a alguien de la familia. Puede designar también a alguien del mismo pueblo: más arriba en la carta, Shāʾūl llama «*mis parientes*» a todos los de Yisřāʾél (*Romanos* 9:3-4). Hērōdiōn, a pesar de su nombre griego, era pues probablemente de Yisřāʾél.
+La palabra griega puede designar a alguien de la familia. Puede designar también a alguien del mismo pueblo: más arriba en la carta, [[Shaʾul-de-Tarsos|Shāʾūl]] llama «*mis parientes*» a todos los de [[Yisraʾel|Yisřāʾél]] (*Romanos* 9:3-4). Hērōdiōn, a pesar de su nombre griego, era pues probablemente de [[Yisraʾel|Yisřāʾél]].
 
 ## Cómo lo sabemos
 

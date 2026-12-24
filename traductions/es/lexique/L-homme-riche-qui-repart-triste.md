@@ -8,21 +8,21 @@ No se sabe su nombre. *Mateo* 19:20 dice que es un joven. *Lucas* 18:18 dice que
 
 ## «Todo eso lo he guardado»
 
-Yéshūaʿ le recuerda las palabras dadas a Moshèh: no matar, no tomar la mujer de otro, no robar, no mentir contra alguien, honrar a su padre y a su madre. El hombre responde: «*Maestro, todo eso lo he guardado desde mi juventud*» (*Marcos* 10:20).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le recuerda las palabras dadas a [[Mosheh|Moshèh]]: no matar, no tomar la mujer de otro, no robar, no mentir contra alguien, honrar a su padre y a su madre. El hombre responde: «*Maestro, todo eso lo he guardado desde mi juventud*» (*Marcos* 10:20).
 
-Yéshūaʿ no lo contradice. En *Mateo* 19:20, el propio hombre hace la pregunta siguiente: «*¿Qué me falta todavía?*»
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] no lo contradice. En *Mateo* 19:20, el propio hombre hace la pregunta siguiente: «*¿Qué me falta todavía?*»
 
 ## Una sola cosa
 
-«*Yéshūaʿ lo miró y lo amó*» (*Marcos* 10:21). Es después de esa mirada cuando le responde: «*Una sola cosa te falta. Ve, vende todo lo que tienes, dáselo a los pobres, y tendrás un tesoro en los cielos. Luego ven, sígueme*» (*Marcos* 10:21).
+«[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *lo miró y lo amó*» (*Marcos* 10:21). Es después de esa mirada cuando le responde: «*Una sola cosa te falta. Ve, vende todo lo que tienes, dáselo a los pobres, y tendrás un tesoro en los cielos. Luego ven, sígueme*» (*Marcos* 10:21).
 
-La invitación es la misma que para los discípulos. Kéfāʾ recuerda un poco más adelante que ellos lo dejaron todo para seguirlo (*Marcos* 10:28).
+La invitación es la misma que para los discípulos. [[Kefaʾ|Kéfāʾ]] recuerda un poco más adelante que ellos lo dejaron todo para seguirlo (*Marcos* 10:28).
 
 ## Se marcha
 
 Su rostro se ensombrece. «*Se fue muy triste, porque tenía grandes bienes*» (*Marcos* 10:22). No ha respondido nada. Había venido corriendo, y nadie lo retiene.
 
-Yéshūaʿ mira entonces a sus discípulos y dice qué difícil es, cuando se tienen riquezas, entrar en el reinado de **ʾĔlohīm** (*Marcos* 10:23). Los discípulos preguntan quién puede entonces salvarse. Él responde: «*Para los hombres es imposible, pero no para **ʾĔlohīm***» (*Marcos* 10:27).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mira entonces a sus discípulos y dice qué difícil es, cuando se tienen riquezas, entrar en el reinado de **ʾĔlohīm** (*Marcos* 10:23). Los discípulos preguntan quién puede entonces salvarse. Él responde: «*Para los hombres es imposible, pero no para **ʾĔlohīm***» (*Marcos* 10:27).
 
 El texto no dice si el hombre volvió, ni qué hizo con sus bienes.
 

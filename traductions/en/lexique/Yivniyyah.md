@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yivniyyāh* / יִבְנִיָּה). The name means “Yāh builds”. *Yāh* is a short form of **YHWH**.
 
 ## The end of the chain
 
-An inhabitant of Yəřūshālayim, [[Meshullam-fils-de-Shefatyah|Məshullām]], is introduced with three ancestors: his father [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], his grandfather [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], and Yivniyyāh, his great-grandfather (*1 Chronicles* 9:8). This last man probably lived before the return, perhaps in Bāvèl. The text does not say. It names him to show that the family is indeed from Binyāmin.
+An inhabitant of [[Yerushalayim|Yəřūshālayim]], [[Meshullam-fils-de-Shefatyah|Məshullām]], is introduced with three ancestors: his father [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]], his grandfather [[Reʿuʾel-fils-de-Yivniyyah|Řəʿūʾél]], and Yivniyyāh, his great-grandfather (*1 Chronicles* 9:8). This last man probably lived before the return, perhaps in [[Bavel|Bāvèl]]. The text does not say. It names him to show that the family is indeed from [[Binyamin|Binyāmin]].
 
 ## See also
 

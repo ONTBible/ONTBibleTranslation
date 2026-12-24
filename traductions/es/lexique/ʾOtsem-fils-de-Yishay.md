@@ -8,15 +8,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾOtsèm* / אֹצֶם). No se sabe qué significa este nombre.
 
 ## Justo antes de Dāwid
 
-«*ʾOtsèm, el sexto; Dāwid, el séptimo*» (*1 Crónicas* 2:15). ʾOtsèm es el hermano que precede a [[Dawid|Dāwid]] en la lista.
+«*ʾOtsèm, el sexto; [[Dawid|Dāwid]], el séptimo*» (*1 Crónicas* 2:15). ʾOtsèm es el hermano que precede a [[Dawid|Dāwid]] en la lista.
 
-Otro libro cuenta de otra manera. [[Yishai|Yishay]] tiene allí ocho hijos, y Dāwid es el último (*1 Samuel* 17:12-14). Habría habido, pues, un hermano más entre ʾOtsèm y él, o en otro lugar de la lista. Los dos libros no se explican sobre este punto.
+Otro libro cuenta de otra manera. [[Yishai|Yishay]] tiene allí ocho hijos, y [[Dawid|Dāwid]] es el último (*1 Samuel* 17:12-14). Habría habido, pues, un hermano más entre ʾOtsèm y él, o en otro lugar de la lista. Los dos libros no se explican sobre este punto.
 
 ## Ver también
 

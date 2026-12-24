@@ -6,35 +6,35 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Filippos* / Φίλιππος). It is a Greek name: *filos*, friend, and *hippos*, horse. It means “who loves horses”.
 
 ## “Come and see”
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wants to leave for the Gālīl. He finds Filippos and says only this to him: “*Follow me*” (*John* 1:43). Filippos is from Bēthsaida, the town of [[Andreas]] and Kéfāʾ.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] wants to leave for the [[Galil|Gālīl]]. He finds Filippos and says only this to him: “*Follow me*” (*John* 1:43). Filippos is from [[Beit-Tsaida|Bēthsaida]], the town of [[Andreas]] and [[Kefaʾ|Kéfāʾ]].
 
-He goes at once to find [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: the one of whom Moshèh and the **nəvīʾīm** wrote, he says, we have found him, it is Yéshūaʿ, the son of Yōséf, from Nātsəřath. Nəthanʾél asks whether anything good can come from Nātsəřath. Filippos does not argue: “*Come and see*” (*John* 1:46).
+He goes at once to find [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]]: the one of whom [[Mosheh|Moshèh]] and the **nəvīʾīm** wrote, he says, we have found him, it is [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], the son of [[Yosef-epoux-de-Miryam|Yōséf]], from [[Natsrat|Nātsəřath]]. [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] asks whether anything good can come from [[Natsrat|Nātsəřath]]. Filippos does not argue: “*Come and see*” (*John* 1:46).
 
 ## The price of bread
 
-A great crowd arrives. Yéshūaʿ asks Filippos: “*Where shall we buy bread so that these people may eat?*” He already knows what he is going to do. He wants to put Filippos to the test (*John* 6:5-6).
+A great crowd arrives. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] asks Filippos: “*Where shall we buy bread so that these people may eat?*” He already knows what he is going to do. He wants to put Filippos to the test (*John* 6:5-6).
 
-Filippos works out the sum. “*Two hundred denarii of bread would not be enough for each of them to receive a little*” (*John* 6:7). A denarius was about the pay for one day's work. Yet Yéshūaʿ feeds everyone with five loaves and two fish.
+Filippos works out the sum. “*Two hundred denarii of bread would not be enough for each of them to receive a little*” (*John* 6:7). A denarius was about the pay for one day's work. Yet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] feeds everyone with five loaves and two fish.
 
 ## The Greeks who want to see
 
-In Yəřūshālayim, during the feast, some Greeks come to find Filippos: “*Lord, we want to see Yéshūaʿ*” (*John* 12:21). At this point the text recalls that he is from Bēthsaida. He also has a Greek name, which may have encouraged them. Filippos speaks of it to Andreas, and they go together to tell Yéshūaʿ.
+In [[Yerushalayim|Yəřūshālayim]], during the feast, some Greeks come to find Filippos: “*Lord, we want to see [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*” (*John* 12:21). At this point the text recalls that he is from [[Beit-Tsaida|Bēthsaida]]. He also has a Greek name, which may have encouraged them. Filippos speaks of it to [[Andreas]], and they go together to tell [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## “Show us the Father”
 
-At the last meal, Yéshūaʿ speaks of his Father. Filippos asks: “*Show us the Father, and that is enough for us*” (*John* 14:8).
+At the last meal, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks of his Father. Filippos asks: “*Show us the Father, and that is enough for us*” (*John* 14:8).
 
 The answer contains a reproach: “*I have been with you for so long, and you do not know me, Filippos?*” Then comes this word: ==“*The one who has seen me has seen the Father*” (*John* 14:9).==
 
 ## In the upper room
 
-Filippos is named in the four lists of the Twelve, always in fifth place. The last one is that of the disciples gathered in Yəřūshālayim after the departure of Yéshūaʿ (*Acts of the Apostles* 1:13).
+Filippos is named in the four lists of the Twelve, always in fifth place. The last one is that of the disciples gathered in [[Yerushalayim|Yəřūshālayim]] after the departure of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Acts of the Apostles* 1:13).
 
 Another [[Filippos-un-des-Sept|Filippos]] appears later in *Acts*. That one is one of the seven men chosen to serve at tables. The two are easy to confuse.
 

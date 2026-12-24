@@ -7,7 +7,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 In this name, we hear two words. *Bāřāq* (*bāřāq* / בָּרָק) is ==lightning==; Arabic and Akkadian say it almost the same. And *ʾèl* is **ʾÉl**. ==Lightning of **ʾÉl**.==
 
@@ -17,7 +17,7 @@ At Qumrân, near the Salt Sea, pieces of an Aramaic book about the giants who li
 
 So Bařaqel is one of the **ʿīřīn**, the awakened ones, those who came down and had children with women. ==His son is half of heaven, half of earth.==
 
-Centuries later, the disciples of Mani were still telling this story in the Persian language. They gave the father of Mahaway a name from their own language, *Wirōgdād*.
+Centuries later, the disciples of Mani were still telling this story in the Persian language. They gave the father of [[Mahaway]] a name from their own language, *Wirōgdād*.
 
 ## What he taught
 
@@ -27,7 +27,7 @@ The book of *Ḥănōkh* lists the leaders who came down with [[Shemiḥazah]], 
 
 Read again the list of those who came down: almost all their names end in **ʾÉl**. They left their place, and ==their name still speaks of the one they left==.
 
-*Genesis* gives another example, without comment. In the house of [[Qayin]], two men are called [[Meḥouyaʾel|Məḥūyāʾél]] and [[Metoushaʾel|Məthūshāʾél]] (*Genesis* 4:18). Their line ends with a song of vengeance (4:23-24). An ancient master, Rabbi Yehoshua ben Levi, heard in *Məḥūyāʾél* the verb *māḥāh*, to wipe out, and it is God who speaks: “*I wipe them out of the world*”. It is a play on words, not an etymology. But it says what the two stories show: ==carrying **ʾÉl** in one's name protected no one==.
+*Genesis* gives another example, without comment. In the house of [[Qayin]], two men are called [[Meḥouyaʾel|Məḥūyāʾél]] and [[Metoushaʾel|Məthūshāʾél]] (*Genesis* 4:18). Their line ends with a song of vengeance (4:23-24). An ancient master, Rabbi Yehoshua ben Levi, heard in [[Meḥouyaʾel|Məḥūyāʾél]] the verb *māḥāh*, to wipe out, and it is God who speaks: “*I wipe them out of the world*”. It is a play on words, not an etymology. But it says what the two stories show: ==carrying **ʾÉl** in one's name protected no one==.
 
 ## See also
 

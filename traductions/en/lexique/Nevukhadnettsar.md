@@ -13,11 +13,11 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Nəvūkhadnèʾtstsař* / נְבוּכַדְנֶאצַּר) — a name from [[Bāvèl]], not a Hebrew name. The Akkadian says *Nabû-kudurri-uṣur*: “Nabû, protect…”. The word in the middle is disputed — *kudurru* is ==the heir== for some, ==the boundary stone== that marks a domain for others. The same cuneiform sign served to write both words. The name, in any case, is ==a prayer addressed to a god==.
+(*Nəvūkhadnèʾtstsař* / נְבוּכַדְנֶאצַּר) — a name from [[Bāvèl]], not a Hebrew name. The Akkadian says *Nabû-kudurri-uṣur*: “[[Nevo-dieu-de-Bavel|Nabû]], protect…”. The word in the middle is disputed — *kudurru* is ==the heir== for some, ==the boundary stone== that marks a domain for others. The same cuneiform sign served to write both words. The name, in any case, is ==a prayer addressed to a god==.
 
-Nabû is the god of writing, and Hebrew knows him under the name of *Nəvō*. Isaiah 46:1 shows him bowed down, carried on the backs of tired animals: ==the god the name calls to for help has become a burden==.
+[[Nevo-dieu-de-Bavel|Nabû]] is the god of writing, and Hebrew knows him under the name of [[Nevo-dieu-de-Bavel|Nəvō]]. Isaiah 46:1 shows him bowed down, carried on the backs of tired animals: ==the god the name calls to for help has become a burden==.
 
 Hebrew writes the name in two ways. Ezekiel always puts an *ř* in place of the second *n*: *Nəvūkhadřèʾttsař*, closer to the Akkadian. Jeremiah does so twenty-nine times out of thirty-seven, and changes to *n* in a few chapters, from 27 to 29. The other books always say *n*.
 
@@ -35,7 +35,7 @@ The corpus even keeps his accounts for him. His army wears itself out against [[
 
 The first chapters of Daniel follow him. He carries off the **kélīm** of the house to the house of his god (Daniel 1:2). He dreams of a statue, then sets one up in gold, and throws into the furnace those who do not bow down.
 
-Then the book does a strange thing: it ==lets him speak==. Chapter 4 opens and closes in his own voice — a letter from the king “*to all the peoples*”. He is walking on the roof of his palace, looks at the city and says: “*is this not Bāvèl the great, which I have built?*” The words are still in his mouth when he is driven away from among men, and he eats grass like the oxen, for seven times.
+Then the book does a strange thing: it ==lets him speak==. Chapter 4 opens and closes in his own voice — a letter from the king “*to all the peoples*”. He is walking on the roof of his palace, looks at the city and says: “*is this not [[Bavel|Bāvèl]] the great, which I have built?*” The words are still in his mouth when he is driven away from among men, and he eats grass like the oxen, for seven times.
 
 In the end, ==he lifts his eyes toward the **shāmayim**, and his understanding comes back to him==. He is the one who tells it (Daniel 4).
 

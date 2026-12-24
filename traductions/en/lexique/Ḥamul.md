@@ -7,19 +7,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Ḥāmūl* / חָמוּל). The name means “spared”.
 
 ## After two deaths
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] has lost two sons, [[ʿEr-fils-de-Yehudah|ʿÉř]] and [[ʾOnan|ʾŌnān]], “*who died in the land of Kənaʿan*”. The same sentence gives two grandsons right away: “*The sons of Pèřèts were Ḥètsřōn and Ḥāmūl*” (*Genesis* 46:12). The family is on its way to Mitsřayim.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] has lost two sons, [[ʿEr-fils-de-Yehudah|ʿÉř]] and [[ʾOnan|ʾŌnān]], “*who died in the land of [[Kenaʿan|Kənaʿan]]*”. The same sentence gives two grandsons right away: “*The sons of [[Perets-fils-de-Yehudah|Pèřèts]] were [[Ḥetsron-fils-de-Perets|Ḥètsřōn]] and Ḥāmūl*” (*Genesis* 46:12). The family is on its way to [[Mitsrayim|Mitsřayim]].
 
 The text does not explain why this child is called “spared”, and does not make the link with these deaths.
 
 ## The brother of the better known one
 
-[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] is the ancestor of the **mèlèkh** Dāwid, and the lists follow his children at length. For Ḥāmūl, they give no son. Yet we know that he had descendants: at the edge of the Yařdén, “*the clan of the Ḥāmūlī*” is counted with the other clans of Yəhūdāh (*Numbers* 26:21). *1 Chronicles* 2:5 repeats his name and moves on.
+[[Ḥetsron-fils-de-Perets|Ḥètsřōn]] is the ancestor of the **mèlèkh** [[Dawid|Dāwid]], and the lists follow his children at length. For Ḥāmūl, they give no son. Yet we know that he had descendants: at the edge of the [[Yarden|Yařdén]], “*the clan of the Ḥāmūlī*” is counted with the other clans of [[Yehudah|Yəhūdāh]] (*Numbers* 26:21). *1 Chronicles* 2:5 repeats his name and moves on.
 
 ## See also
 

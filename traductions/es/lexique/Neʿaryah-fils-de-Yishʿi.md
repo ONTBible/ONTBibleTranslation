@@ -9,15 +9,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Nəʿařyāh* / נְעַרְיָה). El nombre significa «servidor de Yāh». Reúne *naʿař*, joven o servidor, y *Yāh*, una forma corta de **YHWH**.
 
 ## Hacia la montaña de Séʿīř
 
-Nəʿařyāh y sus tres hermanos conducen a quinientos hombres de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Marchan sobre Séʿīř, un macizo montañoso al oriente de su desierto, en el país de ʾĔdōm (*1 Crónicas* 4:42).
+Nəʿařyāh y sus tres hermanos conducen a quinientos hombres de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Marchan sobre [[Seʿir|Séʿīř]], un macizo montañoso al oriente de su desierto, en el país de [[ʾEdom|ʾĔdōm]] (*1 Crónicas* 4:42).
 
-Allí vive gente de ʿĂmāléq, que había escapado de guerras más antiguas. ʿĂmāléq era un viejo enemigo: había atacado a Yisřāʾél a la salida de Mitsřayim (*Éxodo* 17:8). La tropa de Nəʿařyāh los golpea y ocupa su lugar.
+Allí vive gente de [[ʿAmaleq|ʿĂmāléq]], que había escapado de guerras más antiguas. [[ʿAmaleq|ʿĂmāléq]] era un viejo enemigo: había atacado a [[Yisraʾel|Yisřāʾél]] a la salida de [[Mitsrayim|Mitsřayim]] (*Éxodo* 17:8). La tropa de Nəʿařyāh los golpea y ocupa su lugar.
 
 ## Ver también
 

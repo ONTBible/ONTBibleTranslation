@@ -8,7 +8,7 @@
 - *sch* (geschrieben *sh*): wie in „Schule“.
 - *ʿ*: Die Kehle wird an derselben Stelle eng wie beim Anhauchen einer Fensterscheibe, und die Stimme klingt trotzdem durch. Der Laut ist voll, ein wenig gepresst.
 
-## Der shém
+## Der **Shém**
 
 (*ʾĔlīshāʿ* / אֱלִישָׁע) — der Name, den die deutschen Bibeln Elisa oder Elischa schreiben. Man liest darin **ʾÉl** und die Wurzel *yāshaʿ* (יָשַׁע), ==befreien, jemanden herausholen, wo er festsitzt==: ==**ʾÉl** hat befreit==. Über diese Wurzel sind sich die Wörterbücher einig: „Gott ist Befreiung“. Die Erzählung legt ihm diese Wurzel in den Mund. Den König, der gekommen ist, um über ihm zu weinen, lässt er einen Pfeil durch das Fenster schießen, und er sagt: „*Pfeil der Befreiung für* **YHWH**“ (*ḥéts təshūʿāh* / חֵץ תְּשׁוּעָה), *2. Könige* 13:17.
 
@@ -20,15 +20,15 @@ Der Befehl vom [[Ḥořév]] lautete, ihn zu salben, „**nāvīʾ** *an deiner 
 
 Am Tag des Abschieds sagt ihm sein Meister dreimal, er solle bleiben, und dreimal weigert er sich. Am Ufer des [[Yařdén]] bittet er um *pī shənayim* (פִּי שְׁנַיִם) in seiner **řūaḥ** — ==den doppelten Anteil== (*2. Könige* 2:9). Es ist die Formel aus *Deuteronomium* 21:17 — ==der Anteil, den das Gesetz dem ältesten Sohn gibt==. Er bittet nicht darum, größer zu sein als sein Meister; er bittet darum, ==sein Erbe== zu sein.
 
-Die Bedingung ist, zu sehen. Ein Wagen aus Feuer trennt die beiden Männer, und ʾĔlīshāʿ schreit: „*ʾāvī, ʾāvī, řèkhèv Yisřāʾél ū-fāřāshāw*“ — ==mein Vater, mein Vater, Wagen von [[Yisřāʾél]] und seine Reiter== (2:12). Er hebt den gefallenen Mantel auf, schlägt auf das Wasser und fragt: „*Wo ist **YHWH**, der **ʾĔlohīm** von ʾÉliyyāhū?*“ Das Wasser öffnet sich (2:14).
+Die Bedingung ist, zu sehen. Ein Wagen aus Feuer trennt die beiden Männer, und ʾĔlīshāʿ schreit: „*ʾāvī, ʾāvī, řèkhèv [[Yisraʾel|Yisřāʾél]] ū-fāřāshāw*“ — ==mein Vater, mein Vater, Wagen von [[Yisřāʾél]] und seine Reiter== (2:12). Er hebt den gefallenen Mantel auf, schlägt auf das Wasser und fragt: „*Wo ist **YHWH**, der **ʾĔlohīm** von [[ʾEliyyahu|ʾÉliyyāhū]]?*“ Das Wasser öffnet sich (2:14).
 
-Dann reiht das Korpus seine Taten auf, eine nach der anderen: das Öl der Witwe, der Sohn der Shūnammīth, der Topf, in dem der Tod war (Kapitel 4), das siebenmalige Untertauchen von [[Naʿămān]] im [[Yařdén]] (5:14), das Eisen der Axt, das wieder auftaucht (6:6). In [[Dotan|Dothān]] umzingelt am Morgen ein Heer die Stadt; sein Diener bekommt Angst. ʾĔlīshāʿ bittet nur darum, dass ihm die Augen geöffnet werden — ==und der Berg ist voll von Pferden und Wagen aus Feuer==, wie die, die er an dem Tag gesehen hatte, als sein Meister weggenommen wurde (6:17).
+Dann reiht das Korpus seine Taten auf, eine nach der anderen: das Öl der Witwe, der Sohn der [[Shunem|Shūnammīth]], der Topf, in dem der Tod war (Kapitel 4), das siebenmalige Untertauchen von [[Naʿămān]] im [[Yařdén]] (5:14), das Eisen der Axt, das wieder auftaucht (6:6). In [[Dotan|Dothān]] umzingelt am Morgen ein Heer die Stadt; sein Diener bekommt Angst. ʾĔlīshāʿ bittet nur darum, dass ihm die Augen geöffnet werden — ==und der Berg ist voll von Pferden und Wagen aus Feuer==, wie die, die er an dem Tag gesehen hatte, als sein Meister weggenommen wurde (6:17).
 
-Er selbst wird nicht entrückt: Er wird krank, ==an der Krankheit, an der er sterben wird==. König Yōʾāsh von Yisřāʾél kommt herab, um über seinem Gesicht zu weinen, und er ruft ==genau die Worte==, die ʾĔlīshāʿ beim Weggang von ʾÉliyyāhū gerufen hatte: *mein Vater, mein Vater, Wagen von Yisřāʾél und seine Reiter*. Der Schüler empfängt bei seinem Tod das Wort, das er selbst gegeben hatte (13:14).
+Er selbst wird nicht entrückt: Er wird krank, ==an der Krankheit, an der er sterben wird==. König [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] von [[Yisraʾel|Yisřāʾél]] kommt herab, um über seinem Gesicht zu weinen, und er ruft ==genau die Worte==, die ʾĔlīshāʿ beim Weggang von [[ʾEliyyahu|ʾÉliyyāhū]] gerufen hatte: *mein Vater, mein Vater, Wagen von [[Yisraʾel|Yisřāʾél]] und seine Reiter*. Der Schüler empfängt bei seinem Tod das Wort, das er selbst gegeben hatte (13:14).
 
 Und die Erzählung fügt noch etwas hinzu, ohne es zu kommentieren: Ein Toter, in Eile in sein Grab geworfen, berührt seine Knochen ==und stellt sich auf seine Füße== (13:21).
 
-In den *Bəsōřōth* führt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn in [[Natsrat|Nātsəřath]] an: Es gab in Yisřāʾél viele Männer mit *tsāřaʿath* zur Zeit des **nāvīʾ** ʾĔlīshāʿ, ==und keiner wurde **tāhōř** gemacht außer Naʿămān, dem Aramäer== (*Lukas* 4:27).
+In den *Bəsōřōth* führt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn in [[Natsrat|Nātsəřath]] an: Es gab in [[Yisraʾel|Yisřāʾél]] viele Männer mit *tsāřaʿath* zur Zeit des **nāvīʾ** ʾĔlīshāʿ, ==und keiner wurde **tāhōř** gemacht außer [[Naʿaman|Naʿămān]], dem Aramäer== (*Lukas* 4:27).
 
 ## Siehe auch
 

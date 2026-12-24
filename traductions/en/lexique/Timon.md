@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Timōn* / Τίμων). It is a Greek name. It comes from *timē*, honor, the worth given to someone.
 
 ## Seven Greek names
 
-Timōn is the fifth of the seven men put in charge of feeding the widows of Yəřūshālayim, before [[Parmenas]] (*Acts of the Apostles* 6:5).
+Timōn is the fifth of the seven men put in charge of feeding the widows of [[Yerushalayim|Yəřūshālayim]], before [[Parmenas]] (*Acts of the Apostles* 6:5).
 
 ==All seven bear a Greek name.== Now the complaint came from the disciples who spoke Greek: it was their widows who were being forgotten. Perhaps men from their group were chosen to put this right. But people born in the country also bore Greek names, and the text says nothing about Timōn's family.
 

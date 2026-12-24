@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾAvřām* / אַבְרָם). Two pieces: *ʾāv* (אָב), the father, and *řām* (רָם), ==high==.
 
@@ -45,15 +45,15 @@ In *Genesis* 17:5, he receives another **shém**: [[ʾAvřāhām]], “*for fath
 
 The name comes back twice, much later, among those who remember. *1 Chronicles* 1:27, “*ʾAvřām, that is [[ʾAvřāhām]]*”. And *Nehemiah* 9:7, in a prayer, “*you chose ʾAvřām, you brought him out of [[ʾŪř Kasdīm]], and you made his **shém** [[ʾAvřāhām]]*”.
 
-## A name carved in Egypt
+## A name carved in Mitsřayim
 
-At Karnak, the pharaoh Sheshonq had the list of the places of his campaign carved. This was in the time of King Řəḥavʿām, the son of Shəlomoh. One of them, in the south of the land, may read ==“the field of Abram”==. We do not know whether it refers to him. But the name was known in the region.
+At Karnak, the pharaoh Sheshonq had the list of the places of his campaign carved. This was in the time of King [[Reḥavʿam|Řəḥavʿām]], the son of [[Shelomoh|Shəlomoh]]. One of them, in the south of the land, may read ==“the field of Abram”==. We do not know whether it refers to him. But the name was known in the region.
 
 ## See also
 
 What he becomes: [[ʾAvřāhām]].
 
-His house: [[Tèřaḥ]] his father, [[Sarai|Sāřay]] his **ʾishshāh**, [[Lōt]] his nephew, [[Hāgāř]] the Mitsřīth.
+His house: [[Tèřaḥ]] his father, [[Sarai|Sāřay]] his **ʾishshāh**, [[Lōt]] his nephew, [[Hāgāř]] the [[Mitsrayim|Mitsřīth]].
 
 What his story touches: the **bəřīth**, **ʾĕmūnāh**, **tsədāqāh**, the **tařdémāh**, and the **kohén** [[Malkī-Tsèdèq]].
 

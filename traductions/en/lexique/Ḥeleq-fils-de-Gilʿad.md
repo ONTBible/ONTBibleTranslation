@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Ḥélèq* / חֵלֶק). The name means “share”, like the share one receives when something is divided.
 
 ## His share of land
 
-Ḥélèq is the second of the six sons of [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Numbers* 26:30). His family is counted beside the Yařdén, just before the entry into Kənaʿan.
+Ḥélèq is the second of the six sons of [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Numbers* 26:30). His family is counted beside the [[Yarden|Yařdén]], just before the entry into [[Kenaʿan|Kənaʿan]].
 
-The count serves to divide up the country: “*the land will be shared out*” among these people (*Numbers* 26:53). In Hebrew, the verb is of the same family as his name. When the time comes, the land of [[Menashsheh-fils-de-Yosef|Mənashshèh]] is divided by lot, and the sons of Ḥélèq receive theirs (*Joshua* 17:2).
+The count serves to divide up the country: “*the land will be shared out*” among these people (*Numbers* 26:53). In Hebrew, the verb is of the same family as his name. When the time comes, the land of [[Menashsheh|Mənashshèh]] is divided by lot, and the sons of Ḥélèq receive theirs (*Joshua* 17:2).
 
 ## See also
 

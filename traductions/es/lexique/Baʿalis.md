@@ -6,15 +6,15 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Baʿălīs* / בַּעֲלִיס). No se sabe qué significa este nombre.
 
 ## Un rey vecino detrás de un asesinato
 
-Baʿălīs es **mèlèkh** de los hijos de ʿAmmōn, al oriente del Yařdén. Unos comandantes de tropas vienen a advertir al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]: «*¿Sabes bien que Baʿălīs ha enviado a [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] para matarte?*» (*Jeremías* 40:14).
+Baʿălīs es **mèlèkh** de los hijos de [[ʿAmmon|ʿAmmōn]], al oriente del [[Yarden|Yařdén]]. Unos comandantes de tropas vienen a advertir al gobernador [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]: «*¿Sabes bien que Baʿălīs ha enviado a [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]] para matarte?*» (*Jeremías* 40:14).
 
-Gədalyāhū no les cree, y es asesinado. El asesino se refugia después entre los hijos de ʿAmmōn, lo que apoya la acusación. El texto no dice qué esperaba ganar Baʿălīs con ello.
+[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] no les cree, y es asesinado. El asesino se refugia después entre los hijos de [[ʿAmmon|ʿAmmōn]], lo que apoya la acusación. El texto no dice qué esperaba ganar Baʿălīs con ello.
 
 ## Cómo lo sabemos
 

@@ -10,15 +10,15 @@
 - *oo*: as in “moon”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řəʾūmāh* / רְאוּמָה). We do not know what this name means.
 
 ## Nāḥōř's other wife
 
-[[Naḥor-fils-de-Teraḥ|Nāḥōř]] has an **ʾishshāh**, [[Milkah|Milkāh]], and a concubine, a woman of lower rank in the house: this is Řəʾūmāh. The news brought to [[ʾAvraham|ʾAvřāhām]] spoke of Milkāh and her eight sons. Řəʾūmāh comes next, in a single verse: “*she too gave birth*” (*Genesis* 22:24). Four names follow.
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]] has an **ʾishshāh**, [[Milkah|Milkāh]], and a concubine, a woman of lower rank in the house: this is Řəʾūmāh. The news brought to [[ʾAvraham|ʾAvřāhām]] spoke of [[Milkah|Milkāh]] and her eight sons. Řəʾūmāh comes next, in a single verse: “*she too gave birth*” (*Genesis* 22:24). Four names follow.
 
-With her, Nāḥōř has twelve children in this list.
+With her four children, [[Naḥor-fils-de-Teraḥ|Nāḥōř]] has twelve in this list.
 
 ## See also
 

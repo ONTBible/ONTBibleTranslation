@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shillém* / שִׁלֵּם). En hebreo, la misma palabra significa «lo que se le devuelve a alguien», el pago de lo que se le debe.
 
 ## El último de los cuatro
 
-Shillém cierra la lista de los hijos de [[Naftali|Naftālī]] (*Génesis* 46:24). Esta lista nombra a la familia que desciende a Mitsřayim con Yaʿăqov. Los hijos de Naftālī están puestos allí con su primo, el hijo de Dān, bajo el nombre de su abuela [[Bilhah|Bilhāh]]: siete personas en total.
+Shillém cierra la lista de los hijos de [[Naftali|Naftālī]] (*Génesis* 46:24). Esta lista nombra a la familia que desciende a [[Mitsrayim|Mitsřayim]] con [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Los hijos de [[Naftali|Naftālī]] están puestos allí con su primo, el hijo de [[Dan-fils-de-Yaʿaqov|Dān]], bajo el nombre de su abuela [[Bilhah|Bilhāh]]: siete personas en total.
 
 ## Dos maneras de escribir su nombre
 

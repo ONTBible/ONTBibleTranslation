@@ -8,7 +8,7 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 A wooden platform has been built especially for the reading. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] goes up on it. The text then names those who are standing “*beside him*”, and Mattithyāh is the first (*Nehemiah* 8:4). He is on the right.
 
-In the time of ʿÈzřāʾ, another [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] had married a foreign woman (*Ezra* 10:43). A third, [[Mattityah-fils-de-Shallum|a Léwī]], takes care of the cakes baked on the griddle for the temple (*1 Chronicles* 9:31). Nothing allows us to say that one of them is this one.
+In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], another [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] had married a foreign woman (*Ezra* 10:43). A third, [[Mattityah-fils-de-Shallum|a Léwī]], takes care of the cakes baked on the griddle for the temple (*1 Chronicles* 9:31). Nothing allows us to say that one of them is this one.
 
 ## The same name
 

@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Ḥénādād* / חֵנָדָד) significa «favor de Hădad». Hădad es un dios de la tormenta, al que servían pueblos vecinos.
 
 ## ¿Un hombre o dos?
 
-[[Binnuy-fils-de-Ḥenadad|Binnūy]], hijo de Ḥénādād, repara la muralla hasta una esquina de la ciudad (*Nehemías* 3:24). Un poco más arriba en la lista, [[Bawway]] es también hijo de Ḥénādād (*Nehemías* 3:18). Puede tratarse de un solo padre con dos hijos. Puede tratarse también de una familia entera, pues unos Ləwiyyim llevaban este nombre desde la vuelta de Bāvèl (*Esdras* 3:9). El libro deja la pregunta abierta.
+[[Binnuy-fils-de-Ḥenadad|Binnūy]], hijo de Ḥénādād, repara la muralla hasta una esquina de la ciudad (*Nehemías* 3:24). Un poco más arriba en la lista, [[Bawway]] es también hijo de Ḥénādād (*Nehemías* 3:18). Puede tratarse de un solo padre con dos hijos. Puede tratarse también de una familia entera, pues unos [[Lewi|Ləwiyyim]] llevaban este nombre desde la vuelta de [[Bavel|Bāvèl]] (*Esdras* 3:9). El libro deja la pregunta abierta.
 
 ## Ver también
 

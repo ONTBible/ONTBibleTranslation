@@ -8,7 +8,7 @@
 - *tsuh*: a very short *uh*, almost swallowed.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsəmāřī* / צְמָרִי) names ==the people of a city==. It is thought to be the one the Assyrians call *Ṣimirra* and the older Amarna tablets call *Ṣumura*: a city on the coast, north of Lebanon. It is located at Tell Kazel, in Syria.
 

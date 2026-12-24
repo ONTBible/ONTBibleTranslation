@@ -8,15 +8,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bəʾéřī* / בְּאֵרִי). The name means “my well”.
 
 ## One name before four kings
 
-Bəʾéřī is the father of [[Hosheaʿ|Hōshéaʿ]]. We meet him only in the first line of his son's book: “*Word of YHWH that came to Hōshéaʿ, son of Bəʾéřī*” (*Hosea* 1:1).
+Bəʾéřī is the father of [[Hosheaʿ|Hōshéaʿ]]. We meet him only in the first line of his son's book: “*Word of YHWH that came to [[Hosheaʿ|Hōshéaʿ]], son of Bəʾéřī*” (*Hosea* 1:1).
 
-The verse then gives the period. Four **məlākhīm**, four kings, follow one another in Yəhūdāh, and [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] son of Yōʾāsh reigns in Yisřāʾél. The text gives neither Bəʾéřī's town nor his trade.
+The verse then gives the period. Four **məlākhīm**, four kings, follow one another in [[Yehudah|Yəhūdāh]], and [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]] son of [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] reigns in [[Yisraʾel|Yisřāʾél]]. The text gives neither Bəʾéřī's town nor his trade.
 
 ## See also
 

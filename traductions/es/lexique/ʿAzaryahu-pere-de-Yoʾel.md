@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Dos ʿĂzařyāhū a pocas palabras uno del otro
 
-Este es el padre de [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], un hombre de Léwī de la rama de Qəhāth. [[ʿAzaryahu-fils-de-Yehallelʾel|El otro]] es de la rama de Məřāřī, y participa él mismo en el trabajo (*2 Crónicas* 29:12). Del primero, el versículo dice solamente que es el padre. Su hijo, en cambio, entra en el Templo con otros trece hombres para sacar de allí todo lo que no debe estar.
+Este es el padre de [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], un hombre de [[Lewi|Léwī]] de la rama de [[Qehat|Qəhāth]]. [[ʿAzaryahu-fils-de-Yehallelʾel|El otro]] es de la rama de [[Merari|Məřāřī]], y participa él mismo en el trabajo (*2 Crónicas* 29:12). Del primero, el versículo dice solamente que es el padre. Su hijo, en cambio, entra en el Templo con otros trece hombres para sacar de allí todo lo que no debe estar.
 
 ## Ver también
 

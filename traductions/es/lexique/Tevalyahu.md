@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Təvalyāhū* / טְבַלְיָהוּ) significa «**YHWH** ha sumergido en el agua», es decir, lavado, purificado.
 
 ## Tercer hijo de Ḥosāh
 
-Este nombre solo se lee una vez en la Biblia. Está en medio de una lista corta: los hijos de [[Ḥosah|Ḥosāh]], porteros de la familia de Məřāřī. Təvalyāhū es el tercero (*1 Crónicas* 26:11). La suerte dio a esta casa la puerta de occidente, cerca del camino que sube (*1 Crónicas* 26:16). Cuatro guardias están en esa ruta, y dos en un sitio llamado Pařbāř, que ya no se sabe situar (*1 Crónicas* 26:18).
+Este nombre solo se lee una vez en la Biblia. Está en medio de una lista corta: los hijos de [[Ḥosah|Ḥosāh]], porteros de la familia de [[Merari|Məřāřī]]. Təvalyāhū es el tercero (*1 Crónicas* 26:11). La suerte dio a esta casa la puerta de occidente, cerca del camino que sube (*1 Crónicas* 26:16). Cuatro guardias están en esa ruta, y dos en un sitio llamado [[Parbar|Pařbāř]], que ya no se sabe situar (*1 Crónicas* 26:18).
 
 ## Ver también
 

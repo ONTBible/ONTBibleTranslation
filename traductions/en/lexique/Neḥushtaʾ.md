@@ -10,7 +10,7 @@
 - *sh*: as in “ship”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Nəḥushtāʾ* / נְחֻשְׁתָּא). The name resembles *nəḥoshèth*, copper. It would come from there.
 
@@ -18,7 +18,7 @@
 
 Nəḥushtāʾ is the **ʾishshāh** of [[Yehoyaqim|Yəhōyāqīm]]. Her son [[Yehoyakhin|Yəhōyākhīn]] becomes **mèlèkh** at eighteen, and she is named on that occasion (*2 Kings* 24:8).
 
-Three months later, the army of Bāvèl is there. The young king comes out to surrender, “*he and his mother*” (*2 Kings* 24:12). She leaves with him for Bāvèl. Yiřməyāhū had announced it to the son: you and “*your mother who brought you into the world*”, you will die over there (*Jeremiah* 22:26).
+Three months later, the army of [[Bavel|Bāvèl]] is there. The young king comes out to surrender, “*he and his mother*” (*2 Kings* 24:12). She leaves with him for [[Bavel|Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] had announced it to the son: you and “*your mother who brought you into the world*”, you will die over there (*Jeremiah* 22:26).
 
 ## See also
 

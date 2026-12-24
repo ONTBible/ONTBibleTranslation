@@ -7,15 +7,15 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Aretas* / Ἀρέτας). Es un nombre de los pueblos de Arabia, escrito a la griega. No se sabe qué significa.
 
 ## La cesta y la muralla
 
-Aretas es **mèlèkh**: reina sobre los nabateos, un pueblo de Arabia. En Dammèsèq, su gobernador hace vigilar la ciudad para prender a Shāʾūl (*2 Corintios* 11:32).
+Aretas es **mèlèkh**: reina sobre los nabateos, un pueblo de Arabia. En [[Dammeseq|Dammèsèq]], su gobernador hace vigilar la ciudad para prender a [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corintios* 11:32).
 
-Shāʾūl escapa de una manera curiosa: «*Por una ventana, en una cesta, me bajaron a lo largo de la muralla*» (*2 Corintios* 11:33). Cuenta esto para mostrar su debilidad, no su valor. *Hechos de los Apóstoles* 9:23-25 cuenta la misma huida, sin nombrar a Aretas.
+[[Shaʾul-de-Tarsos|Shāʾūl]] escapa de una manera curiosa: «*Por una ventana, en una cesta, me bajaron a lo largo de la muralla*» (*2 Corintios* 11:33). Cuenta esto para mostrar su debilidad, no su valor. *Hechos de los Apóstoles* 9:23-25 cuenta la misma huida, sin nombrar a Aretas.
 
 ## Cómo lo sabemos
 

@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה). El nombre significa «servidor de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Una casa, no un relato
 
-Al menos nueve hombres se llaman así en la Biblia. Uno de ellos es un **nāvīʾ**, y un libro pequeño lleva su nombre, *Abdías*. Este pertenece a la casa de Dāwid, después del regreso de Bāvèl. El versículo ni siquiera habla directamente de él: dice «*los hijos de ʿOvadyāh*», sin nombrarlos (*1 Crónicas* 3:21). Se sitúa en la rama de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], como hijo suyo o como un pariente más lejano.
+Una docena de hombres se llaman así en la Biblia. Uno de ellos es un **nāvīʾ**, y un libro pequeño lleva su nombre, *Abdías*. Este pertenece a la casa de [[Dawid|Dāwid]], después del regreso de [[Bavel|Bāvèl]]. El versículo ni siquiera habla directamente de él: dice «*los hijos de ʿOvadyāh*», sin nombrarlos (*1 Crónicas* 3:21). Se sitúa en la rama de [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], como hijo suyo o como un pariente más lejano.
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Alexandros* / Ἀλέξανδρος). The name is Greek: *alexein*, to defend, and *anēr*, man. It means “the one who defends men”.
 
 ## The one to beware of
 
-“*Alexandros, the smith, did me much harm*,” writes Shāʾūl to Timotheos. He does not say how. He only warns: “*Beware of him yourself*,” because he opposed their words (*2 Timothy* 4:14-15). The Greek word means a man who works copper and bronze.
+“*Alexandros, the smith, did me much harm*,” writes [[Shaʾul-de-Tarsos|Shāʾūl]] to [[Timoteos|Timotheos]]. He does not say how. He only warns: “*Beware of him yourself*,” because he opposed their words (*2 Timothy* 4:14-15). The Greek word means a man who works copper and bronze.
 
-In another letter to the same Timotheos, an Alexandros is put out with [[Humenaios]], because he blasphemed (*1 Timothy* 1:20). Is he the smith? It is likely, but the name was very common. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Another one]] is pushed forward before the crowd at Efesos.
+In another letter to the same [[Timoteos|Timotheos]], an Alexandros is put out with [[Humenaios]], because he blasphemed (*1 Timothy* 1:20). Is he the smith? It is likely, but the name was very common. [[Alexandros-que-la-foule-d-Efesos-fait-taire|Another one]] is pushed forward before the crowd at [[Efesos]].
 
 ## The same name
 

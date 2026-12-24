@@ -7,15 +7,15 @@
 - *pe*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pədāyāh* / פְּדָיָה). El nombre significa «Yāh ha rescatado», como se paga para dejar libre a alguien. *Yāh* es una forma corta de **YHWH**.
 
 ## De Řūmāh
 
-Pədāyāh es de Řūmāh, un lugar que la Biblia solo nombra aquí. Su hija [[Zevudah|Zəvūdāh]] entró en la casa del **mèlèkh** Yoʾshiyyāhū.
+Pədāyāh es de [[Rumah|Řūmāh]], un lugar que la Biblia solo nombra aquí. Su hija [[Zevudah|Zəvūdāh]] entró en la casa del **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
-El hijo de ellos, [[Yehoyaqim|Yəhōyāqīm]], reina once años en Yəřūshālayim. Es al presentar a este rey cuando el texto nombra a su madre, y luego al padre de su madre (*2 Reyes* 23:36). No se sabe nada más de Pədāyāh.
+El hijo de ellos, [[Yehoyaqim|Yəhōyāqīm]], reina once años en [[Yerushalayim|Yəřūshālayim]]. Es al presentar a este rey cuando el texto nombra a su madre, y luego al padre de su madre (*2 Reyes* 23:36). No se sabe nada más de Pədāyāh.
 
 ## Ver también
 

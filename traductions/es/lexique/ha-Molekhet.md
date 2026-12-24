@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ha-Molèkhèth* / הַמֹּלֶכֶת). El nombre significa «la que reina». Conserva el artículo *ha-*, «la», lo que es raro en un nombre de persona.
 
 ## La hermana de Gilʿād
 
-Es «*su hermana*», la hermana de [[Gilʿad-fils-de-Makhir|Gilʿād]], de quien se acaba de hablar (*1 Crónicas* 7:18). Trae al mundo tres hijos: [[ʾIshehod|ʾĪshəhōd]], ʾĂvīʿèzèř y Maḥlāh.
+Es «*su hermana*», la hermana de [[Gilʿad-fils-de-Makhir|Gilʿād]], de quien se acaba de hablar (*1 Crónicas* 7:18). Trae al mundo tres hijos: [[ʾIshehod|ʾĪshəhōd]], [[ʾAviʿezer-fils-de-ha-Molekhet|ʾĂvīʿèzèř]] y [[Maḥlah-enfant-de-ha-Molekhet|Maḥlāh]].
 
-Su padre no es nombrado. Es, pues, por ella por quien estos hijos entran en la tribu de Mənashshèh. ¿Reinó de verdad en alguna parte, o es solamente su nombre? El texto no dice más.
+Su padre no es nombrado. Es, pues, por ella por quien estos hijos entran en la tribu de [[Menashsheh|Mənashshèh]]. ¿Reinó de verdad en alguna parte, o es solamente su nombre? El texto no dice más.
 
 ## Ver también
 

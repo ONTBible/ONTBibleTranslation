@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾAḥlāy* / אַחְלָי). No se está seguro del sentido. El nombre se parece a una palabrita hebrea que expresa un deseo: «¡ojalá!»
 
 ## ¿Hijo o hija?
 
-El versículo dice: «*Y los hijos de Shéshān: ʾAḥlāy*» (*1 Crónicas* 2:31). Se espera un varón. Pero tres versículos más adelante se sabe que [[Sheshan|Shéshān]] solo tuvo hijas. ʾAḥlāy sería, pues, una de ellas.
+El versículo dice: «*Y los hijos de [[Sheshan|Shéshān]]: ʾAḥlāy*» (*1 Crónicas* 2:31). Se espera un varón. Pero tres versículos más adelante se sabe que [[Sheshan|Shéshān]] solo tuvo hijas. ʾAḥlāy sería, pues, una de ellas.
 
 Su padre da una de sus hijas a su servidor [[Yarḥaʿ|Yařḥāʿ]]. ¿Es ʾAḥlāy? Se piensa a menudo, porque es la única nombrada. El texto no lo precisa.
 

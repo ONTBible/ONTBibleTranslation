@@ -9,19 +9,19 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsūʿāř* / צוּעָר). The name means “small”.
 
 ## Small like a city
 
-There is in *Genesis* a city whose name is written with the same letters: Tsoʿař. Lōt takes refuge there when Sədom is about to be destroyed. He asks for this city to be spared because it is very small, and that is where it gets its name (*Genesis* 19:20-22).
+There is in *Genesis* a city whose name is written with the same letters: [[Tsoʿar|Tsoʿař]]. [[Lot|Lōt]] takes refuge there when [[Sedom|Sədom]] is about to be destroyed. He asks for this city to be spared because it is very small, and that is where it gets its name (*Genesis* 19:20-22).
 
 For Tsūʿāř, the Bible gives no explanation.
 
 ## Named with his son
 
-He is from the tribe of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. His name comes back five times in *Numbers*, and each time behind that of [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]], his son: when the men are counted, when the camp is arranged, twice on the day of the offering, then at the departure from the Sīnay.
+He is from the tribe of [[Yissakhar|Yissākhāř]]. His name comes back five times in *Numbers*, and each time behind that of [[Netanʾel-fils-de-Tsuʿar|Nəthanʾél]], his son: when the men are counted, when the camp is arranged, twice on the day of the offering, then at the departure from the [[Sinai|Sīnay]].
 
 About ten men in the Bible are called Nəthanʾél. “*Son of Tsūʿāř*” is enough to say which one is meant.
 

@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «**ʾÉl** restablece». **ʾÉl** es un nombre de Dios.
 
@@ -16,7 +16,7 @@
 
 [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] deja la plaza que está delante de la casa de Dios y se retira a una sala. Es la de [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān]], hijo de ʾÈlyāshīv (*Esdras* 10:6). No se sabe nada más de ese padre.
 
-El gran **kohén** de tiempos de Nəḥèmyāh también se llama [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], y tiene un Yōḥānān entre sus descendientes. Muchos piensan que es la misma familia. Sin embargo, el nombre es corriente, y el versículo no da ningún título.
+El gran **kohén** de tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] también se llama [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]], y tiene un [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān]] entre sus descendientes. Muchos piensan que es la misma familia. Sin embargo, el nombre es corriente, y el versículo no da ningún título.
 
 ## Ver también
 

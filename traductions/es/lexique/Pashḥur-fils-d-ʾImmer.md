@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Pashḥūř* / פַּשְׁחוּר). No se sabe qué significa este nombre. Se le va a dar otro nombre, y ese es muy claro.
 
@@ -17,15 +17,15 @@
 
 Pashḥūř es **kohén**. Tiene un cargo importante: es el primer supervisor en la casa de **YHWH**. Allí oye a [[Yirmeyahu|Yiřməyāhū]] anunciar la desgracia de la ciudad.
 
-Golpea al **nāvīʾ**. Luego lo pone en el cepo, en la puerta alta de Binyāmin, en la casa misma de **YHWH** (*Jeremías* 20:2). Ese cepo eran unos maderos que mantenían el cuerpo bloqueado. Yiřməyāhū se queda allí hasta el día siguiente.
+Golpea al **nāvīʾ**. Luego lo pone en el cepo, en la puerta alta de [[Binyamin|Binyāmin]], en la casa misma de **YHWH** (*Jeremías* 20:2). Ese cepo eran unos maderos que mantenían el cuerpo bloqueado. [[Yirmeyahu|Yiřməyāhū]] se queda allí hasta el día siguiente.
 
 ## Terror por todas partes
 
-Por la mañana, Pashḥūř lo suelta. Yiřməyāhū le dice: «*No es Pashḥūř como **YHWH** te ha llamado, sino Māgōř mi-Sāvīv*» (*Jeremías* 20:3). Estas palabras significan «terror por todas partes».
+Por la mañana, Pashḥūř lo suelta. [[Yirmeyahu|Yiřməyāhū]] le dice: «*No es Pashḥūř como **YHWH** te ha llamado, sino Māgōř mi-Sāvīv*» (*Jeremías* 20:3). Estas palabras significan «terror por todas partes».
 
-Explica ese nombre. Pashḥūř se volverá un terror para sí mismo y para sus amigos. Los verá caer por la espada. Todo Yəhūdāh será entregado al **mèlèkh** de Bāvèl.
+Explica ese nombre. Pashḥūř se volverá un terror para sí mismo y para sus amigos. Los verá caer por la espada. Todo [[Yehudah|Yəhūdāh]] será entregado al **mèlèkh** de [[Bavel|Bāvèl]].
 
-==Pashḥūř irá en cautiverio a Bāvèl con toda su casa. Allí morirá y allí será enterrado.== Sus amigos también, «*a quienes has anunciado mentiras*» (*Jeremías* 20:6). Pashḥūř se presentaba, pues, también él, como un hombre que habla en nombre de **YHWH**. El texto no refiere su respuesta.
+==Pashḥūř irá en cautiverio a [[Bavel|Bāvèl]] con toda su casa. Allí morirá y allí será enterrado.== Sus amigos también, «*a quienes has anunciado mentiras*» (*Jeremías* 20:6). Pashḥūř se presentaba, pues, también él, como un hombre que habla en nombre de **YHWH**. El texto no refiere su respuesta.
 
 ## El mismo nombre
 

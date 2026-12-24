@@ -7,7 +7,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zèkhèř* / זֶכֶר). It is a Hebrew word: “the memory”.
 
@@ -15,11 +15,11 @@
 
 The same man is named twice, in two ways. In chapter 8, he is Zèkhèř, “memory” (*1 Chronicles* 8:31). In chapter 9, he is Zəkhařyāh, “Yāh has remembered” (*1 Chronicles* 9:37). *Yāh* is a short form of **YHWH**. The short name is probably an abbreviation, as people make in every family.
 
-He is one of the sons of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], in Givʿōn.
+He is one of the sons of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], in [[Givʿon|Givʿōn]].
 
 ## See also
 
-Parents: [[ʾAviʾel|ʾĂvīʾél]], the father, and [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], the mother.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

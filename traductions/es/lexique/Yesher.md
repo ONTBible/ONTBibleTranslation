@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yéshèř* / יֵשֶׁר). El nombre significa «rectitud». Viene del verbo *yāshař*, ser recto.
 
@@ -19,7 +19,7 @@ A Yéshèř se lo nombra el primero de los tres hijos de [[Kalev-fils-de-Ḥetsr
 
 Sus padres: [[Kalev-fils-de-Ḥetsron|Kālév]], su padre, y [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], su madre.
 
-Sus hermanos y hermanas: [[Ḥur-de-Yehudah|Ḥūř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] y [[Geshan|Géshān]], y otros.
+Sus hermanos y hermanas: [[Ḥur-de-Yehudah|Ḥūř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] y [[Tirḥanah|Tiřḥănāh]], y otros.
 
 ## Cómo lo sabemos
 

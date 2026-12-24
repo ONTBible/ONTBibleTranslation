@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĂtsalyāhū* / אֲצַלְיָהוּ). The name means “Yāh has set aside, has reserved”. *Yāhū*, at the end, is a form of **YHWH**.
 
 ## Between a father and a son
 
-In the eighteenth year of his reign, [[Yoʾshiyyahu|Yoʾshiyyāhū]] sends his scribe to the temple. The text introduces this scribe with two generations: “*Shāfān, son of ʾĂtsalyāhū, son of Məshullām*” (*2 Kings* 22:3).
+In the eighteenth year of his reign, [[Yoʾshiyyahu|Yoʾshiyyāhū]] sends his scribe to the temple. The text introduces this scribe with two generations: “[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, son of ʾĂtsalyāhū, son of [[Meshullam-grand-pere-de-Shafan|Məshullām]]*” (*2 Kings* 22:3).
 
 ʾĂtsalyāhū is the man in the middle. *2 Chronicles* 34:8 names him too, but leaves out the grandfather. It is through [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] that the family is known: that day, he comes back with a book that has been found again. Of ʾĂtsalyāhū himself, nothing is told.
 

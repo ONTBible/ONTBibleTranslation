@@ -9,17 +9,17 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) means “**ʾÉl** has made”.
 
 ## A letter in the baggage
 
-The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends ʾÈlʿāsāh to Bāvèl, to Nəvūkhadnètstsař, with [[Gemaryah|Gəmařyāh]]. [[Yirmeyahu|Yiřməyāhū]] makes use of the journey. He entrusts them with a letter for those of Yəhūdāh who have already been taken there (*Jeremiah* 29:3).
+The **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends ʾÈlʿāsāh to [[Bavel|Bāvèl]], to [[Nevukhadnettsar|Nəvūkhadnètstsař]], with [[Gemaryah|Gəmařyāh]]. [[Yirmeyahu|Yiřməyāhū]] makes use of the journey. He entrusts them with a letter for those of [[Yehudah|Yəhūdāh]] who have already been taken there (*Jeremiah* 29:3).
 
 The letter is surprising. Build houses, plant gardens, marry your children. Seek the **shālōm** of the city where you are, that is, that it may lack nothing.
 
-ʾÈlʿāsāh's father, if he is indeed the scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], has several sons at the court, and two others also come to the defense of Yiřməyāhū or of his book.
+ʾÈlʿāsāh's father, if he is indeed the scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], has several sons at the court, and two others also come to the defense of [[Yirmeyahu|Yiřməyāhū]] or of his book.
 
 ## See also
 

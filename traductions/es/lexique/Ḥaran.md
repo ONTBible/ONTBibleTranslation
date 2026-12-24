@@ -8,11 +8,11 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥāřān* / חָרָן) es ==una ciudad==, en lo alto de Mesopotamia, cerca de la frontera entre la Turquía y la Siria de hoy.
 
-Su nombre dice lo que es. En acadio, *ḫarrānu* significa ==el camino==, y también la caravana que va por él. Mira un mapa: aquí, el camino de Damasco se une a la gran ruta que va de Nínive a Karkemish. La ciudad está puesta sobre el cruce.
+Su nombre dice lo que ella es. En acadio, *ḫarrānu* significa ==el camino==, y también la caravana que va por él. Mira un mapa: aquí, el camino de [[Dammeseq|Dammèsèq]] se une a la gran ruta que va de Nínive a Karkemish. La ciudad está puesta en el cruce.
 
 ==Cuidado con el hermano.== [[Hāřān]], el hermano de [[ʾAvřām]], empieza por una *hé* (ה), y la ciudad por una *ḥét* (ח). Son dos nombres.
 
@@ -32,11 +32,11 @@ Luego viene la palabra, y el camino se reanuda. [[ʾAvřām]] tiene setenta y ci
 
 ## Dos generaciones más tarde
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ha robado la bendición de su hermano, y tiene que huir. Su madre le dice: ve «*a casa de Lāvān mi hermano, a Ḥāřān*» (*Génesis* 27:43). Rehace al revés el camino de su abuelo.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ha robado la bendición de su hermano, y tiene que huir. Su madre le dice: ve «*a casa de [[Lavan|Lāvān]] mi hermano, a Ḥāřān*» (*Génesis* 27:43). Rehace al revés el camino de su abuelo.
 
-Cerca de un pozo, pregunta a unos pastores de dónde son. «*De Ḥāřān, nosotros*» (*Génesis* 29:4). Y Řāḥél llega con el rebaño.
+Cerca de un pozo, pregunta a unos pastores de dónde son. «*De Ḥāřān, nosotros*» (*Génesis* 29:4). Y [[Raḥel|Řāḥél]] llega con el rebaño.
 
-La ciudad reaparece después en los profetas y en los *Reyes*. Un rey de [[ʾAssur|ʾAshshūř]] presume de que sus padres la destruyeron (*2 Reyes* 19:12). Y sus mercaderes venden en Tsoř (*Ezequiel* 27:23): el cruce sigue trabajando.
+La ciudad reaparece después en los **nəvīʾīm** y en los *Reyes*. Un rey de [[ʾAssur|ʾAshshūř]] presume de que sus padres la destruyeron (*2 Reyes* 19:12). Y sus mercaderes venden en [[Tsor|Tsoř]] (*Ezequiel* 27:23): el cruce sigue trabajando.
 
 ## Ver también
 

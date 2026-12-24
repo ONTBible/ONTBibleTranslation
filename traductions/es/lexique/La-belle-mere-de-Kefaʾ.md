@@ -2,7 +2,7 @@
 
 ## Acostada con fiebre
 
-En Kəfař-Naḥūm, a orillas del lago, [[Kefaʾ|Kéfāʾ]] y su hermano [[Andreas]] tienen una casa. Allí está acostada la suegra de Kéfāʾ. Tiene fiebre, «*una gran fiebre*», dice *Lucas* 4:38. Su nombre no se da, ni el de [[La-femme-de-Kefaʾ|su hija]].
+En [[Kefar-Naḥum|Kəfař-Naḥūm]], a orillas del lago, [[Kefaʾ|Kéfāʾ]] y su hermano [[Andreas]] tienen una casa. Allí está acostada la suegra de [[Kefaʾ|Kéfāʾ]]. Tiene fiebre, «*una gran fiebre*», dice *Lucas* 4:38. Su nombre no se da, ni el de [[La-femme-de-Kefaʾ|su hija]].
 
 Es día de Shabbāth, el día en que se deja el trabajo (*Marcos* 1:21). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sale de la sinagoga y entra en la casa. Enseguida le hablan de la enferma (*Marcos* 1:29-30).
 
@@ -12,7 +12,7 @@ Los tres relatos no muestran el mismo gesto. En *Mateo* 8:15, él le toca la man
 
 ## De pie, sirve
 
-No se queda acostada para recobrar fuerzas. «*En cuanto se levantó, les servía*» (*Lucas* 4:39). Hay gente a la que alimentar: la familia, Yéshūaʿ, y otros dos discípulos que vinieron con él, Yaʿăqov y Yōḥānān (*Marcos* 1:29).
+No se queda acostada para recobrar fuerzas. «*En cuanto se levantó, les servía*» (*Lucas* 4:39). Hay gente a la que alimentar: la familia, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y otros dos discípulos que vinieron con él, [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Marcos* 1:29).
 
 No se recoge ninguna palabra suya. No vuelve a aparecer en los relatos.
 

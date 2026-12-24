@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת). We do not know what this name means.
 
 ## Come to Tsīqəlag
 
-Tsīqəlag is far from Binyāmin, in the south, over by the Pəlishtīm. To get there, you have to cross the land of Yəhūdāh with your bow on your back, while Shāʾūl is still reigning. Yəřīmōth made this journey (*1 Chronicles* 12:6 (12:5)).
+[[Tsiqlag|Tsīqəlag]] is far from [[Binyamin|Binyāmin]], in the south, over by the [[Pelishtim|Pəlishtīm]]. To get there, you have to cross the land of [[Yehudah|Yəhūdāh]] with your bow on your back, while [[Shaʾul-fils-de-Qish|Shāʾūl]] is still reigning. Yəřīmōth made this journey (*1 Chronicles* 12:6 (12:5)).
 
-He is the second of the five men in the verse, after [[ʾElʿuzay|ʾÈlʿūzay]]. The Bible knows other men called Yəřīmōth, including a son of Dāwid (*2 Chronicles* 11:18). The archer has left only this line.
+He is the second of the five men in the verse, after [[ʾElʿuzay|ʾÈlʿūzay]]. The Bible knows other men called Yəřīmōth, including a son of [[Dawid|Dāwid]] (*2 Chronicles* 11:18). The archer has left only this line.
 
 ## The same name
 

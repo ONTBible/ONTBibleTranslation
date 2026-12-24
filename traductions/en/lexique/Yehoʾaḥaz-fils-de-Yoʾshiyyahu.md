@@ -9,25 +9,25 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yəhōʾāḥāz* / יְהוֹאָחָז). The name means “**YHWH** has taken hold, has taken by the hand”. *Yəhō*, at the beginning, is a form of **YHWH**.
 
 ## Chosen by the people
 
-[[Yoʾshiyyahu|Yoʾshiyyāhū]] has just been killed at Məgiddō by the king of Mitsřayim, [[Nekho|Nəkhō]]. His body is brought back to Yəřūshālayim. The people of the land then takes Yəhōʾāḥāz, pours the oil on him and makes him **mèlèkh** (*2 Kings* 23:30).
+[[Yoʾshiyyahu|Yoʾshiyyāhū]] has just been killed at [[Megiddo|Məgiddō]] by the king of [[Mitsrayim|Mitsřayim]], [[Nekho|Nəkhō]]. His body is brought back to [[Yerushalayim|Yəřūshālayim]]. The people of the land then takes Yəhōʾāḥāz, pours the oil on him and makes him **mèlèkh** (*2 Kings* 23:30).
 
 He is twenty-three years old. His brother [[Yehoyaqim|Yəhōyāqīm]] is two years older, but he is not the one who was chosen.
 
 ## Three months
 
-Nəkhō does not let this happen. He puts Yəhōʾāḥāz in chains at Řivlāh, imposes a heavy tribute on the country and sets Yəhōyāqīm in his place. ==Yəhōʾāḥāz is taken away to Mitsřayim, and he dies there== (*2 Kings* 23:33-34).
+[[Nekho|Nəkhō]] does not let this happen. He puts Yəhōʾāḥāz in chains at [[Rivlah|Řivlāh]], imposes a heavy tribute on the country and sets [[Yehoyaqim|Yəhōyāqīm]] in his place. ==Yəhōʾāḥāz is taken away to [[Mitsrayim|Mitsřayim]], and he dies there== (*2 Kings* 23:33-34).
 
 ## The one to weep for
 
-The book of *Jeremiah* speaks of a son of Yoʾshiyyāhū, Shallum, who reigned after his father and who was taken far away. It is probably he, under another name. “*Weep for the one who goes away, for he will not come back*” (*Jeremiah* 22:10-11).
+The book of *Jeremiah* speaks of a son of [[Yoʾshiyyahu|Yoʾshiyyāhū]], [[Shallum-fils-de-Yoʾshiyyahu|Shallum]], who reigned after his father and who was taken far away. It is probably he, under another name. “*Weep for the one who goes away, for he will not come back*” (*Jeremiah* 22:10-11).
 
-A list of the royal family also mentions a Shallūm, the fourth of the brothers (*1 Chronicles* 3:15).
+A list of the royal family also mentions a [[Shallum-fils-de-Yoʾshiyyahu|Shallūm]], the fourth of the brothers (*1 Chronicles* 3:15).
 
 ## See also
 

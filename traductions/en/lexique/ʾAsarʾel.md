@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂsařʾél* / אֲשַׂרְאֵל). The name ends in **ʾÉl**, God. The meaning of the beginning is not certain.
 
 ## The last of four brothers
 
-ʾĂsařʾél is a son of [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], and he closes the line after Zīf, Zīfāh and [[Tireyaʾ|Tīřəyāʾ]] (*1 Chronicles* 4:16). The first of these brothers has the name of a town in Yəhūdāh, near Ḥèvřōn. So the family probably lived in that area. The father and this son both have the word **ʾÉl** in their names. The other three do not.
+ʾĂsařʾél is a son of [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], and he closes the line after [[Zif|Zīf]], [[Zifah|Zīfāh]] and [[Tireyaʾ|Tīřəyāʾ]] (*1 Chronicles* 4:16). The first of these brothers has the name of a town in [[Yehudah|Yəhūdāh]], near [[Ḥevron|Ḥèvřōn]]. So the family probably lived in that area. The father and this son both have the word **ʾÉl** in their names. The other three do not.
 
 ## See also
 

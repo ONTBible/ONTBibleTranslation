@@ -7,21 +7,21 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Trofimos* / Τρόφιμος) es un nombre griego. Viene de *trofē*, el alimento.
 
 ## Visto en la ciudad con Shāʾūl
 
-Trofimos es de Efesos, en la provincia de Asia. No es del pueblo de Yisřāʾél. Con otros seis, acompaña a [[Shaʾul-de-Tarsos|Shāʾūl]] hasta Yəřūshālayim (*Hechos de los Apóstoles* 20:4).
+Trofimos es de [[Efesos]], en la provincia de [[Asia]]. No es del pueblo de [[Yisraʾel|Yisřāʾél]]. Con otros seis, acompaña a [[Shaʾul-de-Tarsos|Shāʾūl]] hasta [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 20:4).
 
-Allí, unas personas venidas de Asia lo ven en la ciudad, al lado de Shāʾūl. Unos días después, ven a Shāʾūl en el Templo. Gritan que ha hecho entrar en él a griegos, lo cual está prohibido. El texto explica su error: habían visto a Trofimos «*en la ciudad*», y «*pensaban que Shāʾūl lo había hecho entrar en el santuario*» (*Hechos de los Apóstoles* 21:29).
+Allí, unas personas venidas de [[Asia]] lo ven en la ciudad, al lado de [[Shaʾul-de-Tarsos|Shāʾūl]]. Unos días después, ven a [[Shaʾul-de-Tarsos|Shāʾūl]] en el Templo. Gritan que ha hecho entrar en él a griegos, lo cual está prohibido. El texto explica su error: habían visto a Trofimos «*en la ciudad*», y «*pensaban que [[Shaʾul-de-Tarsos|Shāʾūl]] lo había hecho entrar en el santuario*» (*Hechos de los Apóstoles* 21:29).
 
-==Toda la ciudad se agita por algo que nadie ha visto.== Arrastran a Shāʾūl afuera, cierran las puertas, tratan de matarlo. Unos soldados lo detienen. Seguirá preso durante años. El libro no dice qué fue de Trofimos aquel día.
+==Toda la ciudad se agita por algo que nadie ha visto.== Arrastran a [[Shaʾul-de-Tarsos|Shāʾūl]] afuera, cierran las puertas, tratan de matarlo. Unos soldados lo detienen. Seguirá preso durante años. El libro no dice qué fue de Trofimos aquel día.
 
 ## Dejado enfermo en Milētos
 
-Lo volvemos a encontrar en una carta. Shāʾūl da noticias de sus compañeros, dispersos por muchos sitios: «*A Trofimos lo dejé enfermo en Milētos*» (*2 Timoteo* 4:20). Es un puerto, al mediodía de Efesos. Trofimos estaba, pues, casi en su tierra. La carta no dice si se curó.
+Lo volvemos a encontrar en una carta. [[Shaʾul-de-Tarsos|Shāʾūl]] da noticias de sus compañeros, dispersos por muchos sitios: «*A Trofimos lo dejé enfermo en [[Miletos|Milētos]]*» (*2 Timoteo* 4:20). Es un puerto, al mediodía de [[Efesos]]. Trofimos estaba, pues, casi en su tierra. La carta no dice si se curó.
 
 ## Cómo lo sabemos
 

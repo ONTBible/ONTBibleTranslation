@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʿÉlām* / עֵילָם): we do not know for certain what this name means.
 
 ## The name of a distant land
 
-ʿÉlām is also a land, east of Bāvèl. Its city, Shūshan, is the one where Nəḥèmyāh served the king before coming to repair the wall (*Nehemiah* 1:1). A man with this name now stands in the house of God, in Yəřūshālayim, on the day of the celebration. He is the seventh on a list of eight, which follows the list of the trumpet players (*Nehemiah* 12:42). Nothing says that his family came from there.
+ʿÉlām is also a land, east of [[Bavel|Bāvèl]]. Its city, [[Shushan|Shūshan]], is the one where [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] served the king before coming to repair the wall (*Nehemiah* 1:1). A man with this name now stands in the house of God, in [[Yerushalayim|Yəřūshālayim]], on the day of the celebration. He is the seventh on a list of eight, which follows the list of the trumpet players (*Nehemiah* 12:42). Nothing says that his family came from there.
 
 ## The same name
 

@@ -7,13 +7,13 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Alexandros* / Ἀλέξανδρος). Nombre griego: «el que defiende a los hombres». Incluso muy cerca del **kohén gādōl**, el primero de los que sirven en el Templo, se llevaban, pues, nombres griegos.
 
 ## Del lado de los jueces
 
-Kéfāʾ y Yōḥānān han curado a un hombre que no caminaba. Los han retenido una noche. Al día siguiente, los jefes se reúnen en Yəřūshālayim: [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]], [[Qayafa|Qayyāfāʾ]], un Yōḥānān, Alexandros, y toda la familia del **kohén gādōl** (*Hechos de los Apóstoles* 4:6).
+[[Kefaʾ|Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] han curado a un hombre que no caminaba. Los han retenido una noche. Al día siguiente, los jefes se reúnen en [[Yerushalayim|Yəřūshālayim]]: [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]], [[Qayafa|Qayyāfāʾ]], un [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān]], Alexandros, y toda la familia del **kohén gādōl** (*Hechos de los Apóstoles* 4:6).
 
 Ponen a los dos discípulos en medio: «*¿Con qué fuerza, o con qué nombre, han hecho esto?*» (*Hechos de los Apóstoles* 4:7). El texto cita a Alexandros como si se lo conociera. No dice ni su cargo, ni si habló.
 

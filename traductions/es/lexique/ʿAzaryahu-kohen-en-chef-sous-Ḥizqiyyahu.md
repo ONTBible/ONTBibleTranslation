@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Montones y montones
 
-El pueblo lleva al Templo trigo, vino, aceite, miel, animales. Con ello se hacen montones, del tercer mes al séptimo. [[Ḥizqiyyahu|Ḥizqiyyāhū]] pide explicaciones. ʿĂzařyāhū responde: es el **kohén** principal, de la casa de Tsādōq. ==«*Se comió, se quedó saciado, y sobró mucho*»== (*2 Crónicas* 31:10). El rey hace entonces preparar salas para guardar lo que queda. ʿĂzařyāhū nombra con él a los supervisores. Allí lleva otro título: «*jefe de la casa de **ʾĔlohīm***», el Templo (*2 Crónicas* 31:13).
+El pueblo lleva al Templo trigo, vino, aceite, miel, animales. Con ello se hacen montones, del tercer mes al séptimo. [[Ḥizqiyyahu|Ḥizqiyyāhū]] pide explicaciones. ʿĂzařyāhū responde: es el **kohén** principal, de la casa de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==«*Se comió, se quedó saciado, y sobró mucho*»== (*2 Crónicas* 31:10). El rey hace entonces preparar salas para guardar lo que queda. ʿĂzařyāhū nombra con él a los supervisores. Allí lleva otro título: «*jefe de la casa de **ʾĔlohīm***», el Templo (*2 Crónicas* 31:13).
 
 ## El mismo nombre
 

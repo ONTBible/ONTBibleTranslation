@@ -8,15 +8,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor».
 
 ## El abuelo de un guardia
 
-En la Puerta de Binyāmin, un oficial de la guardia arresta a Yiřməyāhū. Es [[Yirʾiyyayh|Yiřʾiyyāyh]], «*hijo de Shèlèmyāh, hijo de Ḥănanyāh*» (*Jeremías* 37:13).
+En la Puerta de [[Binyamin|Binyāmin]], un oficial de la guardia arresta a [[Yirmeyahu|Yiřməyāhū]]. Es [[Yirʾiyyayh|Yiřʾiyyāyh]], «*hijo de [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]], hijo de Ḥănanyāh*» (*Jeremías* 37:13).
 
-Unos años antes, un Ḥănanyāh de Givʿōn se había alzado contra Yiřməyāhū y había muerto por ello. Algunos lectores se preguntan si el guardia no sería su nieto. El texto no dice nada de ello, y el nombre era muy corriente.
+Unos años antes, un [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] de [[Givʿon|Givʿōn]] se había alzado contra [[Yirmeyahu|Yiřməyāhū]] y había muerto por ello. Algunos lectores se preguntan si el guardia no sería su nieto. El texto no dice nada de ello, y el nombre era muy corriente.
 
 ## Ver también
 

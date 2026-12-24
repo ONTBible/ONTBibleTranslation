@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Bənāyāhū* / בְּנָיָהוּ). El nombre significa «Yāh ha construido». *Yāhū* y *Yāh* son formas cortas de **YHWH**.
 
 ## Nombrado dos veces con su hijo
 
-Bənāyāhū es el padre de [[Pelatyahu|Pəlatyāhū]], uno de los jefes del pueblo en Yəřūshālayim. Su nombre abre y cierra la misma escena. La primera vez, su hijo está de pie a la puerta del templo, con otros veinticuatro hombres (*Ezequiel* 11:1). La segunda vez, su hijo cae muerto (*Ezequiel* 11:13).
+Bənāyāhū es el padre de [[Pelatyahu|Pəlatyāhū]], uno de los jefes del pueblo en [[Yerushalayim|Yəřūshālayim]]. Su nombre abre y cierra la misma escena. La primera vez, su hijo está de pie a la puerta del templo, con otros veinticuatro hombres (*Ezequiel* 11:1). La segunda vez, su hijo cae muerto (*Ezequiel* 11:13).
 
 En este segundo versículo, el nombre está escrito más corto: *Bənāyāh*. Del propio Bənāyāhū no se cuenta nada.
 

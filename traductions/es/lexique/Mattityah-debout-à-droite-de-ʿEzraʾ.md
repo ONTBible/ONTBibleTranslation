@@ -8,7 +8,7 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה) significa «don de Yāh». Yāh es una forma corta de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Construyeron un estrado de madera expresamente para la lectura. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sube a él. El texto nombra entonces a los que están de pie «*a su lado*», y Mattithyāh es el primero (*Nehemías* 8:4). Está a la derecha.
 
-En tiempos de ʿÈzřāʾ, otro [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] se había casado con una extranjera (*Esdras* 10:43). Un tercero, [[Mattityah-fils-de-Shallum|un hombre de Léwī]], se ocupa de las tortas cocidas en la plancha para el templo (*1 Crónicas* 9:31). Nada permite decir que uno de ellos sea este.
+En tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], otro [[Mattityah-de-la-famille-de-Nevo|Mattithyāh]] se había casado con una extranjera (*Esdras* 10:43). Un tercero, [[Mattityah-fils-de-Shallum|un hombre de Léwī]], se ocupa de las tortas cocidas en la plancha para el templo (*1 Crónicas* 9:31). Nada permite decir que uno de ellos sea este.
 
 ## El mismo nombre
 

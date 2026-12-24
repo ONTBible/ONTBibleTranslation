@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥéfèř* / חֵפֶר). No se sabe qué significa este nombre. Una ciudad del país lo lleva también.
 
 ## Venido de un lugar desconocido
 
-El sobrenombre de Ḥéfèř, «*el Məkhéřāthī*», debía decir enseguida de dónde venía (*1 Crónicas* 11:36). Hoy ya no nos dice nada: no se conoce ningún lugar de ese nombre.
+El sobrenombre de Ḥéfèř, «*el [[Mekherati|Məkhéřāthī]]*», debía decir enseguida de dónde venía (*1 Crónicas* 11:36). Hoy ya no nos dice nada: no se conoce ningún lugar de ese nombre.
 
-Queda esto: ese hombre puso su fuerza al servicio de Dāwid. En la lista de los combatientes está colocado justo antes de [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]]. La lista semejante de *2 Samuel* 23 no tiene su nombre.
+Queda esto: ese hombre puso su fuerza al servicio de [[Dawid|Dāwid]]. En la lista de los combatientes está colocado justo antes de [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]]. La lista semejante de *2 Samuel* 23 no tiene su nombre.
 
 ## El mismo nombre
 

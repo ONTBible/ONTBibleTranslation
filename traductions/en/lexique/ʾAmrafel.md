@@ -8,7 +8,7 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 He opens the story of the war of the kings: “*in the days of ʾAmřāfèl, king of [[Shinʿāř]]…*” (*Genesis* 14:1). Then come [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] and [[Tidʿal|Tidʿāl]].
 

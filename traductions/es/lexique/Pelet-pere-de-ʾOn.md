@@ -6,15 +6,15 @@
 
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Pèlèth* / פֶּלֶת). No se sabe qué significa este nombre.
 
 ## Un padre en una lista de rebeldes
 
-El relato de la revuelta de Qořaḥ se abre con cuatro nombres de hombres, y a cada uno le sigue el nombre de su padre. Para [[ʾOn|ʾŌn]], ese padre es Pèlèth, de la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Números* 16:1).
+El relato de la revuelta de [[Qoraḥ|Qořaḥ]] se abre con cuatro nombres de hombres, y a cada uno le sigue el nombre de su padre. Para [[ʾOn|ʾŌn]], ese padre es Pèlèth, de la tribu de [[Reʾuven|Řəʾūvén]] (*Números* 16:1).
 
-Su hijo sale enseguida de la historia, y Pèlèth con él. No se conoce ni su edad, ni lo que pensó de la revuelta. A otro [[Pelet-fils-de-Yonatan|Pèlèth]], de la tribu de Yəhūdāh, se lo nombra en *1 Crónicas* 2:33.
+Su hijo sale enseguida de la historia, y Pèlèth con él. No se conoce ni su edad, ni lo que pensó de la revuelta. A otro [[Pelet-fils-de-Yonatan|Pèlèth]], de la tribu de [[Yehudah|Yəhūdāh]], se lo nombra en *1 Crónicas* 2:33.
 
 ## Ver también
 

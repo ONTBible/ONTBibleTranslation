@@ -7,15 +7,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yèthèř* / יֶתֶר). El nombre significa «abundancia», lo que hay de más.
 
 ## La espada se queda en la vaina
 
-Yèthèř es el hijo mayor de [[Gidʿon|Gidʿōn]]. Dos **məlākhīm** de Midyān están prisioneros ante su padre. Han matado a sus tíos.
+Yèthèř es el hijo mayor de [[Gidʿon|Gidʿōn]]. Dos **məlākhīm** de [[Midyan|Midyān]] están prisioneros ante su padre. Han matado a sus tíos.
 
-Gidʿōn le dice: «*¡Levántate, mátalos!*» ==Yèthèř no saca su espada, «*porque tenía miedo, porque era todavía un muchacho*»== (*Jueces* 8:20). Los prisioneros le piden entonces a Gidʿōn que golpee él mismo. A Yèthèř no se lo vuelve a nombrar después de eso.
+[[Gidʿon|Gidʿōn]] le dice: «*¡Levántate, mátalos!*» ==Yèthèř no saca su espada, «*porque tenía miedo, porque era todavía un muchacho*»== (*Jueces* 8:20). Los prisioneros le piden entonces a [[Gidʿon|Gidʿōn]] que golpee él mismo. A Yèthèř no se lo vuelve a nombrar después de eso.
 
 ## Ver también
 

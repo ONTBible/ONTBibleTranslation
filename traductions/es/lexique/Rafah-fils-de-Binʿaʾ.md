@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Řāfāh* / רָפָה). No se sabe con certeza qué significa este nombre. La segunda lista lo escribe más largo, Řəfāyāh, con *Yāh*, la forma corta de **YHWH**, al final.
 
 ## Una forma corta, una forma larga
 
-Řāfāh es un hijo de [[Binʿaʾ|Binʿāʾ]], en la familia del rey Shāʾūl (*1 Crónicas* 8:37). En el capítulo siguiente, el mismo hombre es Řəfāyāh (*1 Crónicas* 9:43). La forma corta es probablemente la que se empleaba en casa.
+Řāfāh es un hijo de [[Binʿaʾ|Binʿāʾ]], en la familia del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 8:37). En el capítulo siguiente, el mismo hombre es Řəfāyāh (*1 Crónicas* 9:43). La forma corta es probablemente la que se empleaba en casa.
 
-La misma palabra designa en otro lugar a alguien muy distinto: [[Rafah-l-ancêtre-des-guerriers-de-Gat|el antepasado de los gigantes]] contra los que combatieron los hombres de Dāwid (*2 Samuel* 21:16).
+La misma palabra designa en otro lugar a alguien muy distinto: [[Rafah-l-ancêtre-des-guerriers-de-Gat|el antepasado de los gigantes]] contra los que combatieron los hombres de [[Dawid|Dāwid]] (*2 Samuel* 21:16).
 
 ## Ver también
 

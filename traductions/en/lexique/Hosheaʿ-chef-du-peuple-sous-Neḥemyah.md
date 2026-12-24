@@ -9,7 +9,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Hōshéaʿ* / הוֹשֵׁעַ) means “deliverance”, help.
 
@@ -17,7 +17,7 @@
 
 Hōshéaʿ is the thirtieth of the chiefs of the people who seal the pledge, before [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemiah* 10:24 (10:23)). Of him, we know only that.
 
-His name has a history. Yəhōshuaʿ, son of Nūn, was first called Hōshéaʿ (*Numbers* 13:16). [[Hosheaʿ|A **nāvīʾ**]] bore it, the one of the book of *Hosea*. And so did [[Hosheaʿ-fils-d-ʾElah|the last **mèlèkh**]] of Yisřāʾél, in Shoməřōn (*2 Kings* 17:1).
+His name has a history. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nun|Nūn]], was first called Hōshéaʿ (*Numbers* 13:16). [[Hosheaʿ|A nāvīʾ]] bore it, the one of the book of *Hosea*. And so did [[Hosheaʿ-fils-d-ʾElah|the last mèlèkh]] of [[Yisraʾel|Yisřāʾél]], in [[Shomron|Shoməřōn]] (*2 Kings* 17:1).
 
 ## The same name
 

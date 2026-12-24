@@ -8,7 +8,7 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). El nombre significa «Yāh ha hecho». *Yāh* es una forma corta de **YHWH**.
 
@@ -20,7 +20,7 @@ Es el último de los cinco hombres que [[Yoʾshiyyahu|Yoʾshiyyāhū]] envía de
 
 ## En el segundo barrio
 
-Los cinco van a ver a [[Ḥuldah|Ḥuldāh]] a su casa, en el segundo barrio de Yəřūshālayim, y le hablan (*2 Reyes* 22:14). Ella les da la respuesta de **YHWH**, y ellos se la llevan al **mèlèkh**.
+Los cinco van a ver a [[Ḥuldah|Ḥuldāh]] a su casa, en el segundo barrio de [[Yerushalayim|Yəřūshālayim]], y le hablan (*2 Reyes* 22:14). Ella les da la respuesta de **YHWH**, y ellos se la llevan al **mèlèkh**.
 
 *2 Crónicas* 34:20 da la misma lista, con ʿĂsāyāh en el mismo lugar. No se lo nombra después de ese día.
 

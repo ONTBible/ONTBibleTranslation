@@ -7,7 +7,7 @@
 - *muh*: a very short *uh*, almost swallowed.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Mədān* / מְדָן). We do not know what this name means.
 
@@ -15,7 +15,7 @@
 
 Mədān is the third son that [[Qeturah|Qətūřāh]] gives to [[ʾAvraham|ʾAvřāhām]]. The fourth is called [[Midyan|Midyān]] (*Genesis* 25:2). In Hebrew, a single small letter separates the two names.
 
-The story of Yōséf brings them closer still. Those who pass near the pit are Midyānīm, people of Midyān (*Genesis* 37:28). Eight verses later, those who sell him in Mitsřayim are called Mədānīm (*Genesis* 37:36). The text does not explain this change.
+The story of [[Yosef-fils-de-Yaʿaqov|Yōséf]] brings them closer still. Those who pass near the pit are [[Midyan|Midyānīm]], people of [[Midyan|Midyān]] (*Genesis* 37:28). Eight verses later, those who sell him in [[Mitsrayim|Mitsřayim]] are called Mədānīm (*Genesis* 37:36). The text does not explain this change.
 
 ## See also
 

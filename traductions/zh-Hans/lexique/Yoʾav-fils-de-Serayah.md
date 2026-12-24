@@ -1,0 +1,42 @@
+# Yōʾāv，Səřāyāh 的儿子
+
+## 读音
+
+*yo-ʾAV*——重音在 *ʾAV*。
+
+- *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
+- *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
+
+## **Shém**（名字）
+
+（*Yōʾāv* / יוֹאָב）。这个名字的意思是“**YHWH** 是父亲”。
+
+## 匠人谷
+
+这个 Yōʾāv 不是 [[Dawid|Dāwid]] 的[[Yoʾav|军队统领]]。他更早。他的父亲是 [[Serayah-fils-de-Qenaz|Səřāyāh]]，[[Qenaz-pere-de-ʿOtniʾel|Qənaz]] 家的人。
+
+他被称为“[[Ge-Ḥarashim|Gé Ḥăřāshīm]] *的父亲*”，就是匠人谷，文本马上解释了这个名字：“*因为他们是匠人*”（*历代志上* 4:14）。这个词指做木工、石工或金工的人。从 [[Bavel|Bāvèl]] 归来以后，还提到一个同名的山谷，在 [[Lod]] 和 [[ʾOno|ʾŌnō]] 附近（*尼希米记* 11:35）。
+
+## 另见
+
+家人：父亲 [[Serayah-fils-de-Qenaz|Səřāyāh]]。
+
+## 同名的人
+
+另有三个人也叫这个名字。
+
+- [[Yoʾav-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv 家族的 Yōʾāv]]
+- [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv，ʿOvadyāh 的祖先]]
+- [[Yoʾav|Yōʾāv，Tsəřūyāh 的儿子]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יוֹאָב 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · יוֹאָב
+
+叫这个名字的不止一个人；编号 3097 是他们共用的。

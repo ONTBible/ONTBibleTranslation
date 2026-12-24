@@ -1,4 +1,4 @@
-# ʾĀřaḥ, hijo de Shūʿāl
+# ʾĀřaḥ, hijo de ʿUllāʾ
 
 ## Pronunciación
 
@@ -8,19 +8,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĀřaḥ* / אָרַח). El nombre significa quizá «viajero». *ʾOřaḥ* es el camino.
 
 ## Hijo de ʿUllāʾ
 
-El versículo dice «*los hijos de ʿUllāʾ*», y ʾĀřaḥ es el primero (*1 Crónicas* 7:39). Este ʿUllāʾ no ha sido presentado antes. Se piensa que es quizá [[Shuʿal|Shūʿāl]], un hijo de Tsōfaḥ, en la tribu de ʾĀshéř.
+El versículo dice «*los hijos de [[ʿUllaʾ|ʿUllāʾ]]*», y ʾĀřaḥ es el primero (*1 Crónicas* 7:39). Este [[ʿUllaʾ|ʿUllāʾ]] no ha sido presentado antes. Se piensa que es quizá [[Shuʿal|Shūʿāl]], un hijo de [[Tsofaḥ|Tsōfaḥ]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
-Una gran familia lleva también este nombre, la de [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|otro ʾĀřaḥ]]. Vuelve de Bāvèl siglos más tarde, con 775 personas (*Esdras* 2:5).
+Una gran familia lleva también este nombre, la de [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|otro ʾĀřaḥ]]. Vuelve de [[Bavel|Bāvèl]] siglos más tarde, con 775 personas (*Esdras* 2:5).
 
 ## Ver también
 
-Su casa: [[Shuʿal|Shūʿāl]], su padre.
+Su casa: [[ʿUllaʾ|ʿUllāʾ]], su padre, quizá [[Shuʿal|Shūʿāl]].
 
 Sus hermanos: [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] y [[Ritsyaʾ|Řitsyāʾ]].
 

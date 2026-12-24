@@ -10,7 +10,7 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Kəfař-Naḥūm*), which English calls Capernaum. *Kəfař* (כְּפַר) is ==the village==, the hamlet without walls. The word is rare in the Bible — *kāfāř* appears in it only twice (*1 Chronicles* 27:25; *Song of Songs* 7:12 (7:11)) —, and common in later Hebrew. So the name says: ==the village of Naḥūm==.
 
@@ -18,17 +18,17 @@
 
 ## What the text does with it
 
-A village of fishermen ==on the northern shore of the lake of *Kinnèřèth*==, a little to the west of the place where the [[Yařdén]] enters it. Houses of black basalt, boats, a toll booth (*Matthew* 9:9).
+A village of fishermen ==on the northern shore of the lake of [[Kinneret|Kinnèřèth]]==, a little to the west of the place where the [[Yařdén]] enters it. Houses of black basalt, boats, a toll booth (*Matthew* 9:9).
 
 It is there that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] settles when he leaves [[Natsrat|Nātsəřath]] (*Matthew* 4:13). The Bəsōřōth call it ==“his city”== (*Matthew* 9:1), and when he comes back to it, people say that he is ==“at home”== (*Mark* 2:1).
 
-Everything begins there. One Shabbat, in the house of assembly, a man seized by an impure spirit starts to shout; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells him to be silent, and the spirit comes out (*Mark* 1:21-28). On leaving, he goes into the house of [[Kéfāʾ]], whose mother-in-law is lying down with a fever; he takes her by the hand and raises her up (*Mark* 1:29-31). In the evening, ==the whole city is gathered at the door==.
+Everything begins there. One Sabbath, in the house of assembly, a man seized by an impure spirit starts to shout; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells him to be silent, and the spirit comes out (*Mark* 1:21-28). On leaving, he goes into the house of [[Kéfāʾ]], whose mother-in-law is lying down with a fever; he takes her by the hand and raises her up (*Mark* 1:29-31). In the evening, ==the whole city is gathered at the door==.
 
 Then the crowd is so great that no one can get in any more: four men open up the roof and lower a paralyzed man on his mat (*Mark* 2:1-12). A centurion, who built the village's house of assembly (*Luke* 7:5), asks only for ==a word==, from a distance (*Luke* 7:1-10).
 
 ### Raised up to the shāmayim?
 
-And it is to this village, the most favored one, that the hardest word is spoken: “and you, Kəfař-Naḥūm, will you be raised up to the **shāmayim**? ==You will go down to *Hadēs*.==” And the verse goes on: if the acts of power done in it had been done in [[Sedom|Sədom]], ==Sədom would still be standing== (*Matthew* 11:23).
+And it is to this village, the most favored one, that the hardest word is spoken: “and you, Kəfař-Naḥūm, will you be raised up to the **shāmayim**? ==You will go down to *Hadēs*.==” And the verse goes on: if the acts of power done in it had been done in [[Sedom|Sədom]], ==[[Sedom|Sədom]] would still be standing== (*Matthew* 11:23).
 
 The sentence is not new. It is the one that [[Yeshaʿyahu|Yəshaʿyāhū]] addresses to the king of [[Bāvèl]], who was saying “I will go up to the **shāmayim**”: “==it is to **Shəʾōl** that you go down==” (*Isaiah* 14:13-15). The Greek of the Bəsōřōth writes *Hadēs*, the word by which the Septuagint translates **Shəʾōl**. The Bəsōřōth do not name the king: ==they only take up the verdict on him==.
 

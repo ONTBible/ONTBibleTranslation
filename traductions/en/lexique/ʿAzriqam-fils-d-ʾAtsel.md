@@ -9,15 +9,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʿAzřīqām* / עַזְרִיקָם). The beginning comes from *ʿézèř*, “help”. The end makes us think of *qūm*, “to rise”. The name would mean “my help has risen”.
 
 ## The eldest of the last generation
 
-ʿAzřīqām is the first named of the six sons of [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:38 and 9:44). With them, the list of the descendants of king Shāʾūl stops.
+ʿAzřīqām is the first named of the six sons of [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:38 and 9:44). With them, the list of the descendants of king [[Shaʾul-fils-de-Qish|Shāʾūl]] stops.
 
-Another man with this name, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|head of the king's house]], is killed during a war between Yisřāʾél and Yəhūdāh (*2 Chronicles* 28:7). No link is known between the two.
+Another man with this name, [[ʿAzriqam-chef-de-la-maison-d-ʾAḥaz|head of the king's house]], is killed during a war between [[Yisraʾel|Yisřāʾél]] and [[Yehudah|Yəhūdāh]] (*2 Chronicles* 28:7). No link is known between the two.
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה). The name means “Yāh has heard”. *Yāh* is a short form of **YHWH**.
 
 ## Two names that sound alike
 
-Shəmaʿyāh is the son of [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], in the tribe of Řəʾūvén, east of the Yařdén (*1 Chronicles* 5:4). From him descends a family of leaders.
+Shəmaʿyāh is the son of [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], in the tribe of [[Reʾuven|Řəʾūvén]], east of the [[Yarden|Yařdén]] (*1 Chronicles* 5:4). From him descends a family of leaders.
 
-Four verses further on, a [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]] is also “*son of Yōʾél*”, in the same tribe (*1 Chronicles* 5:8). The two names come from the verb to hear. Is this a single man, whose name is written in two ways? The text does not allow us to say.
+Four verses further on, a [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]] is also “*son of [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]*”, in the same tribe (*1 Chronicles* 5:8). The two names come from the verb to hear. Is this a single man, whose name is written in two ways? The text does not allow us to say.
 
 ## See also
 

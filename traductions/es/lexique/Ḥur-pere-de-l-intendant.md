@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Bèn-Ḥūř* / בֶּן־חוּר). El nombre significa «hijo de Ḥūř». Designa, pues, primero al hijo. El padre, por su parte, se llamaba Ḥūř. El sentido de este nombre más corto no se conoce.
 
 ## Conocido por su hijo
 
-[[Shelomoh|Shəlomoh]] reparte Yisřāʾél entre doce administradores. Cada uno debe alimentar la casa del **mèlèkh** durante un mes del año (*1 Reyes* 4:7).
+[[Shelomoh|Shəlomoh]] reparte [[Yisraʾel|Yisřāʾél]] entre doce administradores. Cada uno debe alimentar la casa del **mèlèkh** durante un mes del año (*1 Reyes* 4:7).
 
-El primero de la lista se ocupa de la montaña de ʾÈfřayim. El versículo lo llama solamente [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], «*hijo de Ḥūř*», sin dar otro nombre (*1 Reyes* 4:8). Así es como se conservó el nombre del padre. No se sabe nada más de este hombre.
+El primero de la lista se ocupa de la montaña de [[ʾEfrayim|ʾÈfřayim]]. El versículo lo llama solamente [[Ben-Ḥur-intendant-de-la-montagne-d-ʾEfrayim|Bèn-Ḥūř]], «*hijo de Ḥūř*», sin dar otro nombre (*1 Reyes* 4:8). Así es como se conservó el nombre del padre. No se sabe nada más de este hombre.
 
 ## Ver también
 

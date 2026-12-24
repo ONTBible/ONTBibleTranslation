@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Yishbāq* / יִשְׁבָּק). We do not know what this name means.
 

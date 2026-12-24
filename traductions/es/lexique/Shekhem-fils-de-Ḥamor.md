@@ -9,7 +9,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Shəkhèm* / שְׁכֶם). Es el nombre de su ciudad, y la palabra que significa «el hombro». Su padre, [[Ḥamor|Ḥămōř]], manda en el país de alrededor.
 
@@ -23,13 +23,13 @@ Después se apega a ella. La ama, habla a su **lév**, y pide a su padre que se 
 
 Él mismo va a hablar con el padre y los hermanos: «*Pídanme mucho, una dote y regalos, daré lo que me digan*» (*Génesis* 34:12). Habla de precio. No dice nada de lo que ha hecho.
 
-Los hermanos tienen lista su respuesta, y es una trampa: que todos los hombres de la ciudad lleven primero la señal de la **mīlāh** en su carne. Shəkhèm no espera. Era, dice el relato, «*el más honrado de toda la casa de su padre*» (*Génesis* 34:19). Convence a la ciudad junto con Ḥămōř.
+Los hermanos tienen lista su respuesta, y es una trampa: que todos los hombres de la ciudad lleven primero la señal de la **mīlāh** en su carne. Shəkhèm no espera. Era, dice el relato, «*el más honrado de toda la casa de su padre*» (*Génesis* 34:19). Convence a la ciudad junto con [[Ḥamor|Ḥămōř]].
 
 ## El tercer día
 
-Cuando los hombres todavía tienen dolor, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] y [[Lewi-fils-de-Yaʿaqov|Léwī]] entran en la ciudad con sus espadas y matan a todos los hombres. Shəkhèm y su padre mueren también. Dīnāh estaba en su casa: sus hermanos la sacan de allí (*Génesis* 34:25-26).
+Cuando los hombres todavía tienen dolor, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] y [[Lewi-fils-de-Yaʿaqov|Léwī]] entran en la ciudad con sus espadas y matan a todos los hombres. Shəkhèm y su padre mueren también. [[Dinah|Dīnāh]] estaba en su casa: sus hermanos la sacan de allí (*Génesis* 34:25-26).
 
-Yaʿăqov se lo reprocha. Ellos responden con una pregunta, y el relato se detiene en ella: «*¿Se tratará a nuestra hermana como a una prostituta?*» (*Génesis* 34:31).
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se lo reprocha. Ellos responden con una pregunta, y el relato se detiene en ella: «*¿Se tratará a nuestra hermana como a una prostituta?*» (*Génesis* 34:31).
 
 ## Ver también
 

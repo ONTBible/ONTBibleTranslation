@@ -9,15 +9,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥushim* / חֻשִׁם). No se sabe qué significa este nombre.
 
 ## Un plural para un solo nombre
 
-El libro escribe: «*Ḥushim, los hijos de ʾAḥéř*» (*1 Crónicas* 7:12). «Los hijos», y un solo nombre: a [[ʾAḥer|ʾAḥéř]] no se le conoce otro hijo. El *Génesis* hace lo mismo con el [[Ḥushim-fils-de-Dan|Ḥushīm]] de Dān: «*Los hijos de Dān: Ḥushīm*» (*Génesis* 46:23).
+El libro escribe: «*Ḥushim, los hijos de [[ʾAḥer|ʾAḥéř]]*» (*1 Crónicas* 7:12). «Los hijos», y un solo nombre: a [[ʾAḥer|ʾAḥéř]] no se le conoce otro hijo. El *Génesis* hace lo mismo con el [[Ḥushim-fils-de-Dan|Ḥushīm]] de [[Dan-fils-de-Yaʿaqov|Dān]]: «*Los hijos de [[Dan-fils-de-Yaʿaqov|Dān]]: [[Ḥushim-fils-de-Dan|Ḥushīm]]*» (*Génesis* 46:23).
 
-Podría tratarse, pues, del mismo hombre, o de la misma familia. Una [[Ḥushim-femme-de-Shaḥarayim|mujer]] se llama también Ḥushīm, en el capítulo siguiente (*1 Crónicas* 8:8).
+Podría tratarse, pues, del mismo hombre, o de la misma familia. Una [[Ḥushim-femme-de-Shaḥarayim|mujer]] se llama también [[Ḥushim-fils-de-Dan|Ḥushīm]], en el capítulo siguiente (*1 Crónicas* 8:8).
 
 ## Ver también
 

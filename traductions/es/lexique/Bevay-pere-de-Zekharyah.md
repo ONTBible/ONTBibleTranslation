@@ -6,7 +6,7 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Bévay* / בֵּבַי): no se sabe qué significa este nombre. No parece hebreo.
 

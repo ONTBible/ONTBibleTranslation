@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) means “**YHWH** has given”. *Yō* is a short form of **YHWH**.
 
 ## Guardian of the gifts
 
-Yōzāvād's name speaks of a gift, and it is gifts that he watches over: the grain, the wine and the oil that the people have brought to the Temple. He is the sixth of the ten men chosen for this under [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Chronicles* 31:13). He answers to [[Konanyahu|Kōnanyāhū]], the head of the storerooms. About a hundred years later, another [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] will be a leader of the Ləwiyyim (*2 Chronicles* 35:9).
+Yōzāvād's name speaks of a gift, and it is gifts that he watches over: the grain, the wine and the oil that the people have brought to the Temple. He is the sixth of the ten men chosen for this under [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Chronicles* 31:13). He answers to [[Konanyahu|Kōnanyāhū]], the head of the storerooms. About a hundred years later, another [[Yozavad-chef-des-Lewiyyim-sous-Yoʾshiyyahu|Yōzāvād]] will be a leader of the [[Lewi|Ləwiyyim]] (*2 Chronicles* 35:9).
 
 ## The same name
 

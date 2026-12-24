@@ -6,7 +6,7 @@
 
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Kalnéh* / כַּלְנֵה) is the fourth city of the kingdom of [[Nimřod]], after [[Bāvèl]], [[ʾÈřèkh]] and [[ʾAkkad]], “*in the land of* [[Shinʿāř]]” (Genesis 10:10). We do not know what its name means.
 
@@ -14,13 +14,13 @@
 
 The three other cities are known from the tablets. ==This one is not.== No text from Babylonia gives a city of this name in that place. The Talmud saw Nippur in it, and scholars have proposed other places. Nothing is certain.
 
-Some even wonder whether it is a city. With the same consonants and other vowels, one would read *kullānāh*, ==“all of them”==. The verse would then say: [[Bāvèl]], [[ʾÈřèkh]] and [[ʾAkkad]], ==all of them in the land of Shinʿāř==. The text as the scribes handed it down does have the name of a city. The other reading is a proposal.
+Some even wonder whether it is a city. With the same consonants and other vowels, one would read *kullānāh*, ==“all of them”==. The verse would then say: [[Bāvèl]], [[ʾÈřèkh]] and [[ʾAkkad]], ==all of them in the land of [[Shinʿar|Shinʿāř]]==. The text as the scribes handed it down does have the name of a city. The other reading is a proposal.
 
 ## The other Kalnéh
 
-Amos also names a Kalnéh. He calls out to the people of Yisřāʾél who live at ease: “*Pass over to* Kalnéh *and see*” (Amos 6:2). ==It is probably not the same city.== He lines it up with Ḥămāth, far to the north, in Syria.
+[[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] also names a Kalnéh. He calls out to the people of [[Yisraʾel|Yisřāʾél]] who live at ease: “*Pass over to* Kalnéh *and see*” (Amos 6:2). ==It is probably not the same city.== He lines it up with [[Ḥamat|Ḥămāth]], far to the north, in Syria.
 
-Isaiah calls it *Kalnō*, beside ʾAřpad and Ḥămāth (Isaiah 10:9). The Assyrian texts know a *Kullani* there, taken by King Tiglath-Pileser III in 738 BCE. ==A powerful city, fallen at one blow==: Amos has only to point his finger at it.
+Isaiah calls it *Kalnō*, beside [[ʾArpad|ʾAřpad]] and [[Ḥamat|Ḥămāth]] (Isaiah 10:9). The Assyrian texts know a *Kullani* there, taken by King Tiglath-Pileser III in 738 BCE. ==A powerful city, fallen at one blow==: [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] has only to point his finger at it.
 
 ## See also
 

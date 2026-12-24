@@ -7,13 +7,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Biřzāyith* / בִּרְזָיִת). No se sabe qué significa este nombre. Se oye en él *zayith*, el olivo.
 
 ## ¿Un hombre, una mujer o un pueblo?
 
-Una frase breve, y nada más: [[Malkiʾel|Malkīʾél]], de la tribu de ʾĀshéř, es «*el padre de Biřzāyith*» (*1 Crónicas* 7:31).
+Una frase breve, y nada más: [[Malkiʾel|Malkīʾél]], de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], es «*el padre de Biřzāyith*» (*1 Crónicas* 7:31).
 
 En estas listas, «padre» puede significar también fundador: se dice de alguien que es el padre de una ciudad. Biřzāyith es, pues, quizá un lugar. Los copistas, además, dudaron. Las letras escritas dan otra palabra, Biřzōth o casi, y la tradición pide leer Biřzāyith.
 

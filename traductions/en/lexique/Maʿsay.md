@@ -6,15 +6,15 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Maʿsay* / מַעְשַׂי) comes from a Hebrew word that means “work”, “thing made”. It is perhaps the short form of a longer name: “work of **YHWH**”.
 
 ## Five ancestors behind him
 
-Maʿsay is a **kohén** of Yəřūshālayim, after the return from Bāvèl. His line goes back five steps, from [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] to ʾImméř (*1 Chronicles* 9:12).
+Maʿsay is a **kohén** of [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]]. His line goes back five steps, from [[ʿAdiʾel-fils-de-Yaḥzerah|ʿĂdīʾél]] to [[ʾImmer-pere-de-Meshillemit|ʾImméř]] (*1 Chronicles* 9:12).
 
-In the same place in the list, *Nehemiah* 11:13 names a man with a similar name, ʿĂmashsay, whose line also ends with ʾImméř. It is probably him. His brothers number 128, **gibbōřīm**, men of strength (*Nehemiah* 11:14). They are needed: the service of the house of God calls for strong arms.
+In the same place in the list, *Nehemiah* 11:13 names a man with a similar name, ʿĂmashsay, whose line also ends with [[ʾImmer-pere-de-Meshillemit|ʾImméř]]. It is probably him. His brothers number 128, **gibbōřīm**, men of strength (*Nehemiah* 11:14). They are needed: the service of the house of God calls for strong arms.
 
 ## See also
 

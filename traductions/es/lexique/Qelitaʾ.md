@@ -8,15 +8,15 @@
 - *qe*: una *e* brevísima, casi comida.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Qəlītāʾ* / קְלִיטָא). No se sabe exactamente qué significa este nombre.
 
 ## Un hombre de Léwī en tiempos de ʿÈzřāʾ
 
-Qəlītāʾ es el noveno de los trece hombres que hacen comprender la *tōřāh* al pueblo (*Nehemías* 8:7). Pone después su sello en el compromiso escrito de todos, con los demás Ləwiyyim, justo después de [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemías* 10:11 (10:10)).
+Qəlītāʾ es el noveno de los trece hombres que hacen comprender la *tōřāh* al pueblo (*Nehemías* 8:7). Pone después su sello en el compromiso escrito de todos, con los demás [[Lewi|Ləwiyyim]], justo después de [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]] (*Nehemías* 10:11 (10:10)).
 
-El libro de *Esdras* habla también de un hombre de Léwī llamado Qélāyāh, «*es decir, Qəlītāʾ*». Se había casado con una extranjera (*Esdras* 10:23). Quizá es el mismo hombre. En ese caso, promete más tarde, con los demás, no volver a hacer tales matrimonios (*Nehemías* 10:31 (10:30)).
+El libro de *Esdras* habla también de un hombre de [[Lewi|Léwī]] llamado [[Qelayah|Qélāyāh]], «*es decir, Qəlītāʾ*». Se había casado con una extranjera (*Esdras* 10:23). Quizá es el mismo hombre. En ese caso, promete más tarde, con los demás, no volver a hacer tales matrimonios (*Nehemías* 10:31 (10:30)).
 
 ## Cómo lo sabemos
 

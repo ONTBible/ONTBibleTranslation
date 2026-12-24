@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥŏvayyāh* / חֳבַיָּה) means “Yāh has hidden”, Yāh has put in shelter. Yāh is a short form of **YHWH**.
 
 ## Kohănīm without a register
 
-Three families who came back from Bāvèl say that they are families of **kohănīm**, those who serve in the sanctuary. That of Ḥŏvayyāh is the first, before that of [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts]] (*Ezra* 2:61; *Nehemiah* 7:63). They look for their names in the registers and do not find them. The governor forbids them to eat the share set aside for the **kohănīm**. They will have to wait until a **kohén** can consult God (*Ezra* 2:62-63).
+Three families who came back from [[Bavel|Bāvèl]] say that they are families of **kohănīm**, those who serve in the sanctuary. That of Ḥŏvayyāh is the first, before that of [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts]] (*Ezra* 2:61; *Nehemiah* 7:63). They look for their names in the registers and do not find them. The governor forbids them to eat the share set aside for the **kohănīm**. They will have to wait until a **kohén** can consult God (*Ezra* 2:62-63).
 
 ## How we know this
 

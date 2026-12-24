@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Arkhippos* / Ἄρχιππος). El nombre es griego: *arkhē*, el mando, y *hippos*, el caballo. Significa «señor de los caballos».
 
 ## Un mensaje delante de todos
 
-La carta a los de Kolossai termina casi con una orden, que la asamblea debe transmitirle: «*Digan a Arkhippos: Mira el servicio que has recibido en el Señor, para cumplirlo*» (*Colosenses* 4:17). ¿Qué servicio? Ellos lo sabían. Nosotros, no.
+La carta a los de [[Kolossai]] termina casi con una orden, que la asamblea debe transmitirle: «*Digan a Arkhippos: Mira el servicio que has recibido en el Señor, para cumplirlo*» (*Colosenses* 4:17). ¿Qué servicio? Ellos lo sabían. Nosotros, no.
 
-Shāʾūl lo llama en otro lugar «*nuestro compañero de combate*». Es nombrado con Filēmōn y [[Apfia]] (*Filemón* 1:2). Quizá era de su familia, pero no está escrito.
+[[Shaʾul-de-Tarsos|Shāʾūl]] lo llama en otro lugar «*nuestro compañero de combate*». Es nombrado con [[Filemon|Filēmōn]] y [[Apfia]] (*Filemón* 1:2). Quizá era de su familia, pero no está escrito.
 
 ## Cómo lo sabemos
 

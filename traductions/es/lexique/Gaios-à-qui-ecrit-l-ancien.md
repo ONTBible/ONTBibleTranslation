@@ -7,7 +7,7 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Gaios* / Γάϊος). Es un nombre latino muy corriente, escrito a la griega. No se sabe qué significa.
 

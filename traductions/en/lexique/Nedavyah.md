@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Nədavyāh* / נְדַבְיָה). The name means “the one whom Yāh moves to act”. *Yāh* is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 The verb hidden in this name, *nādav*, tells of the impulse of someone who gives without being forced. In the desert, it is used for the people whose **řūaḥ** moved them to bring what was needed to make the tent of **YHWH** (*Exodus* 35:21).
 
-Nədavyāh is the last of the six names given after [[Sheʾaltiʾel|Shəʾaltīʾél]], in the house of Dāwid, in the time of Bāvèl (*1 Chronicles* 3:18). The list gives him no child, and the Bible does not name him again.
+Nədavyāh is the last of the six names given after [[Sheʾaltiʾel|Shəʾaltīʾél]], in the house of [[Dawid|Dāwid]], in the time of [[Bavel|Bāvèl]] (*1 Chronicles* 3:18). The list gives him no child, and the Bible does not name him again.
 
 ## See also
 

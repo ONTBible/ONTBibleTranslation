@@ -7,17 +7,17 @@
 - *oo*: as in “moon”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Loukios* / Λούκιος). It is a Roman first name. It may come from the Latin word *lux*, light.
 
 ## A man from Africa in Antiokheia
 
-Loukios is from Kurēnē, a Greek city on the coast of Africa. We find him in Antiokheia, in Syria, where people from Kurēnē had come to bring the announcement (*Acts of the Apostles* 11:20).
+Loukios is from [[Kurene|Kurēnē]], a Greek city on the coast of Africa. We find him in [[Antiokheia-de-Syrie|Antiokheia]], in Syria, where people from [[Kurene|Kurēnē]] had come to bring the announcement (*Acts of the Apostles* 11:20).
 
-The **qāhāl** there, the assembly of the disciples, has **nəvīʾīm**, who carry the word of **ʾĔlohīm**, and men who teach. Loukios is the third of the five names, with [[Barnabas]] and Shāʾūl (*Acts of the Apostles* 13:1).
+The **qāhāl** there, the assembly of the disciples, has **nəvīʾīm**, who carry the word of **ʾĔlohīm**, and men who teach. Loukios is the third of the five names, with [[Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] (*Acts of the Apostles* 13:1).
 
-In a letter, Shāʾūl passes on the greeting of a Loukios, one of his relatives (*Romans* 16:21). The name is very common. Nothing proves that it is the same man.
+In a letter, [[Shaʾul-de-Tarsos|Shāʾūl]] passes on the greeting of a Loukios, one of his relatives (*Romans* 16:21). The name is very common. Nothing proves that it is the same man.
 
 ## How we know this
 

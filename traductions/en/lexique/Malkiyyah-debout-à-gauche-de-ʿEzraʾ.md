@@ -7,7 +7,7 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “my king is Yāh”. Yāh is a short form of **YHWH**.
 

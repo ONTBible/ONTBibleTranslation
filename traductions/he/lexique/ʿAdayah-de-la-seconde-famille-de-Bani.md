@@ -1,0 +1,38 @@
+# עדיה, ממשפחת בני השנייה
+
+## הגייה
+
+הוגים *ʿa-da-YA*, וההטעמה על *YA*.
+
+- האות ע (*ʿ*): היום רבים הוגים אותה כמו א. כאן הגרון מתכווץ באותו מקום שבו מנשפים על זכוכית כדי להעלות אדים, והקול עובר בכל זאת. הצליל מלא, קצת חנוק.
+- האות ה (*h*): בסוף המילה היא לא נשמעת.
+
+## **Shém** — השם
+
+השם (*ʿĂdāyāh* / עֲדָיָה) פירושו "**YHWH** התקשט", כמו מי שעונד עדי.
+
+## השמונה־עשר
+
+עדיה בא אחרי [[Natan-de-la-seconde-famille-de-Bani|נתן]], במשפחת [[Bani-ancêtre-de-la-famille-de-Maʿaday|בני]] (*עזרא* 10:39). שבעה־עשר גברים מן המשפחה הזאת נזכרים לפניו, תשעה אחריו. כולם נישאו לנשים מעמים אחרים. [[ʿAdayah-de-la-premiere-famille-de-Bani|עדיה]] אחר כבר נרשם מאותה סיבה, וגם הוא מבני [[Bani-ancêtre-d-une-famille-du-premier-retour|בני]] (*עזרא* 10:29). הספר מונה אותם בנפרד.
+
+## אותו השם
+
+עוד חמישה אנשים נושאים אותו.
+
+- [[ʿAdayah-de-la-premiere-famille-de-Bani|עדיה, ממשפחת בני הראשונה]]
+- [[ʿAdayah-fils-de-Shimʿi|עדיה בן שמעי]]
+- [[ʿAdayah-fils-de-Yoyariv|עדיה בן יויריב]]
+- [[ʿAdayah-fils-de-Yeroḥam|עדיה בן ירוחם]]
+- [[ʿAdayah-pere-de-Yedidah|עדיה, אבי ידידה]]
+
+## מניין אנחנו יודעים
+
+- ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
+- [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך עֲדָיָה.
+- [אתר STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), בית טינדייל, קיימברידג'. הרשימה הזאת מפרידה בין אנשים שנושאים אותו שם.
+
+## Source
+
+— · עֲדָיָה
+
+כמה אנשים נושאים את השם הזה; המספר 5718 משותף לכולם.

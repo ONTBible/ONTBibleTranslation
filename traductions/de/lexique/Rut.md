@@ -8,29 +8,29 @@
 - *u*: wie in „gut“.
 - *th*: das *th* im englischen *think*: Die Zungenspitze berührt die Zähne, und die Luft strömt durch.
 
-## Der shém
+## Der **Shém**
 
 (*Řūth* / רוּת) — ==die Herkunft des Namens ist umstritten==, und die ONT legt sich nicht fest.
 
 - Man liest darin oft *řəʿūth* (*řəʿūth* / רְעוּת), ==die Freundschaft, die Gefährtin==. So schreibt das Syrische den Namen. Dann muss im Hebräischen das Ajin weggefallen sein.
-- Man liest darin auch eine Wurzel *řāwāh* (*řāwāh* / רָוָה), ==getränkt, gesättigt sein==. Das ist die Lesart eines Meisters des Talmud, Rabbi Yōḥānān: Aus Řūth ist Dāwid hervorgegangen, der Gott mit seinen Liedern getränkt hat.
+- Man liest darin auch eine Wurzel *řāwāh* (*řāwāh* / רָוָה), ==getränkt, gesättigt sein==. Das ist die Lesart eines Meisters des Talmud, Rabbi Yōḥānān: Aus Řūth ist [[Dawid|Dāwid]] hervorgegangen, der Gott mit seinen Liedern getränkt hat.
 
 Beide passen zur Erzählung. ==Gerade deshalb lässt sich keine durch sie beweisen.==
 
 ## Was das Korpus daraus macht
 
-Eine **ʾishshāh** aus [[Mōʾāv]], Witwe eines Sohnes von [[ʾĔlīmèlèkh]]. Ihre Schwiegermutter [[Naʿomi|Noʿŏmī]] kehrt nach [[Beit-Leḥem|Béth Lèḥèm]] zurück, ohne **ʾīsh** und ohne Söhne, und schickt ihre beiden Schwiegertöchter zu ihren Müttern zurück. ʿOřpāh küsst sie und geht.
+Eine **ʾishshāh** aus [[Mōʾāv]], Witwe eines Sohnes von [[ʾĔlīmèlèkh]]. Ihre Schwiegermutter [[Naʿomi|Noʿŏmī]] kehrt nach [[Beit-Leḥem|Béth Lèḥèm]] zurück, ohne **ʾīsh** und ohne Söhne, und schickt ihre beiden Schwiegertöchter zu ihren Müttern zurück. [[ʿOrpah|ʿOřpāh]] küsst sie und geht.
 
 ==Und Řūth **dāvaq** an ihr== — *wə-Řūth dāvəqāh bāh* (*dāvəqāh* / דָּבְקָה), *Rut* 1:14. Es ist das Verb des **ʾīsh**, der an seiner **ʾishshāh** **dāvaq**, und von [[Yisřāʾél]], das an **YHWH** **dāvaq**: das Anhaften, das man nicht löst, ohne dass etwas reißt.
 
-Dann sagt sie es, und es ist ein Schwur: „*Wohin du gehst, gehe ich; wo du die Nacht verbringst, verbringe ich sie; dein Volk wird mein Volk sein und dein **ʾĔlohīm** mein **ʾĔlohīm**; wo du stirbst, sterbe ich*“ (1:16-17). Sie wechselt das Haus, das Volk und den **ʾĔlohīm** ==in einer einzigen Bewegung==, und der Text nennt sie weiter ==die Mōʾăviyyāh==.
+Dann sagt sie es, und es ist ein Schwur: „*Wohin du gehst, gehe ich; wo du die Nacht verbringst, verbringe ich sie; dein Volk wird mein Volk sein und dein **ʾĔlohīm** mein **ʾĔlohīm**; wo du stirbst, sterbe ich*“ (1:16-17). Sie wechselt das Haus, das Volk und den **ʾĔlohīm** ==in einer einzigen Bewegung==, und der Text nennt sie weiter ==die [[Moʾav|Mōʾăviyyāh]]==.
 
 ### Der Ort des ḥèsèd
 
 Warum wurde dieses Buch geschrieben? Ein alter Meister, Rabbi Zeʿeira, stellte sich diese Frage: Man findet darin kein Gesetz, weder über das Reine noch über das Erlaubte. Seine Antwort: um zu lehren, was die empfangen, die den **ḥèsèd** tun — die verlässliche Treue zu dem, mit dem man verbunden ist, durchgehalten auf Dauer. Das Buch gibt ihm recht: Das Wort steht darin dreimal, und jedes Mal ==geht es von einer Hand in die andere==:
 
 - [[Naʿomi|Noʿŏmī]] wünscht ihn ihren Schwiegertöchtern: „***YHWH** tue euch **ḥèsèd**, so wie ihr ihn den Toten und mir getan habt*“ (1:8);
-- sie erkennt ihn, als Řūth vom Feld von [[Boʿaz]] zurückkommt: „*Ausgestattet sei er von **YHWH**, der seinen **ḥèsèd** gegenüber den Lebenden und den Toten nicht aufgegeben hat*“ (2:20). ==Wer hat ihn nicht aufgegeben?== **YHWH** oder [[Boʿaz]]. Der Knecht von [[ʾAvřāhām]] sagt dieselben Worte über **YHWH** (*Genesis* 24:27). Aber [[Dāwid]] segnet die Männer von Yāvésh mit derselben Wendung, und dort sind sie es, die den **ḥèsèd** getan haben (*2. Samuel* 2:5). Die ONT legt sich nicht fest;
+- sie erkennt ihn, als Řūth vom Feld von [[Boʿaz]] zurückkommt: „*Ausgestattet sei er von **YHWH**, der seinen **ḥèsèd** gegenüber den Lebenden und den Toten nicht aufgegeben hat*“ (2:20). ==Wer hat ihn nicht aufgegeben?== **YHWH** oder [[Boʿaz]]. Der Knecht von [[ʾAvřāhām]] sagt dieselben Worte über **YHWH** (*Genesis* 24:27). Aber [[Dāwid]] segnet die Männer von [[Yavesh|Yāvésh]] mit derselben Wendung, und dort sind sie es, die den **ḥèsèd** getan haben (*2. Samuel* 2:5). Die ONT legt sich nicht fest;
 - [[Boʿaz]] erkennt ihn bei Řūth, nachts auf der Tenne: „*Dein letzter **ḥèsèd** ist mehr **tōv** als der erste*“ (3:10).
 
 Eine Fremde aus [[Mōʾāv]] tut für ein Haus, dem sie nichts mehr schuldet, ==was die **bəřīth** von denen verlangt, die in ihr stehen==.
@@ -41,9 +41,9 @@ Sie sammelt Ähren auf einem Feld, und ==ihr Zufall fiel== — der Text betont e
 
 ### Was daraus hervorgeht
 
-[[Boʿaz]] nimmt sie am Stadttor zur **ʾishshāh**, ==um den **shém** des Toten auf seinem Erbe wieder aufzurichten== (4:10). Sie bringt [[ʿŌvéd]] zur Welt, den Vater von [[Yishai|Yishay]], dem Vater von [[Dāwid]]. Und der Text löst nicht auf, was er gerade getan hat: *Deuteronomium* 23:4 (23:3) verschließt dem Mōʾāvī den Eintritt in den **qāhāl** von **YHWH**. Das Buch ==führt die Regel nicht an und entschuldigt sich nicht dafür==. Es nennt die Mōʾăviyyāh in der Linie des Königs.
+[[Boʿaz]] nimmt sie am Stadttor zur **ʾishshāh**, ==um den **shém** des Toten auf seinem Erbe wieder aufzurichten== (4:10). Sie bringt [[ʿŌvéd]] zur Welt, den Vater von [[Yishai|Yishay]], dem Vater von [[Dāwid]]. Und der Text löst nicht auf, was er gerade getan hat: *Deuteronomium* 23:4 (23:3) verschließt dem [[Moʾav|Mōʾāvī]] den Eintritt in den **qāhāl** von **YHWH**. Das Buch ==führt die Regel nicht an und entschuldigt sich nicht dafür==. Es nennt die [[Moʾav|Mōʾăviyyāh]] in der Linie des Königs.
 
-*Matthäus* 1:5 behält sie in der Linie von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Boʿaz zeugte ʿŌvéd, von Řūth*“.
+*Matthäus* 1:5 behält sie in der Linie von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „[[Boʿaz]] *zeugte [[ʿOved|ʿŌvéd]], von Řūth*“.
 
 ## Siehe auch
 

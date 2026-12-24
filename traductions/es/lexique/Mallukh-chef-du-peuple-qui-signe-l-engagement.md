@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mallūkh* / מַלּוּךְ) viene de *mālakh*, el verbo «reinar» en hebreo.
 
 ## El mismo par, dos veces
 
-Un [[Mallukh-kohen-chef-de-famille|primer Mallūkh]] firma el compromiso entre los **kohănīm**, los que sirven en el santuario. El nombre que sigue al suyo es Ḥāřim (*Nehemías* 10:5-6 (10:4-5)). Más abajo, en el grupo de los jefes del pueblo, los dos nombres vuelven uno al lado del otro: Mallūkh, luego [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]] (*Nehemías* 10:28 (10:27)). Son sin embargo otros hombres, puesto que firman en otro grupo. Del segundo Mallūkh no se conoce ni el padre ni la ciudad.
+Un [[Mallukh-kohen-chef-de-famille|primer Mallūkh]] firma el compromiso entre los **kohănīm**, los que sirven en el santuario. El nombre que sigue al suyo es [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*Nehemías* 10:5-6 (10:4-5)). Más abajo, en el grupo de los jefes del pueblo, los dos nombres vuelven uno al lado del otro: Mallūkh, luego [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]] (*Nehemías* 10:28 (10:27)). Son sin embargo otros hombres, puesto que firman en otro grupo. Del segundo Mallūkh no se conoce ni el padre ni la ciudad.
 
 ## El mismo nombre
 

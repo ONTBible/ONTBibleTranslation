@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Tsīḥāʾ* / צִיחָא): no se sabe qué significa este nombre.
 
 ## A la cabeza de los servidores del templo
 
-Los *nəthīnīm*, los «dados», están ligados al templo para ayudar a los Ləwiyyim. Cuando se cuenta a los que vuelven de Bāvèl, la familia de Tsīḥāʾ es la primera que se nombra (*Esdras* 2:43; *Nehemías* 7:46). Más tarde, en Yəřūshālayim, esos servidores viven en la colina del ʿOfèl. Dos hombres están a su cabeza, y uno se llama también [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] (*Nehemías* 11:21). Quizá sea de la misma familia, o solo lleve su nombre.
+Los [[Netinim|nəthīnīm]], los «dados», están ligados al templo para ayudar a los [[Lewi|Ləwiyyim]]. Cuando se cuenta a los que vuelven de [[Bavel|Bāvèl]], la familia de Tsīḥāʾ es la primera que se nombra (*Esdras* 2:43; *Nehemías* 7:46). Más tarde, en [[Yerushalayim|Yəřūshālayim]], esos servidores viven en la colina del [[ʿOfel|ʿOfèl]]. Dos hombres están a su cabeza, y uno se llama también [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] (*Nehemías* 11:21). Quizá sea de la misma familia, o solo lleve su nombre.
 
 ## El mismo nombre
 

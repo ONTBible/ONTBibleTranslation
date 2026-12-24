@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʾĂřām* / אֲרָם). Es el nombre de un pueblo y de un país, al septentrión de Yisřāʾél. No se está seguro de lo que significa.
+(*ʾĂřām* / אֲרָם). Es el nombre de un pueblo y de un país, al septentrión de [[Yisraʾel|Yisřāʾél]]. No se está seguro de lo que significa.
 
 ## Un nombre de país para un niño de ʾĀshéř
 
-ʾĂřām es el último de los cuatro hijos de [[Shomer-fils-de-Ḥever|Shōméř]] (*1 Crónicas* 7:34). Su nombre es el de los vecinos del septentrión, la gente de Dammèsèq. Ellos descienden de [[ʾAram|otro ʾĂřām]], hijo de Shém (*Génesis* 10:22).
+ʾĂřām es el último de los cuatro hijos de [[Shomer-fils-de-Ḥever|Shōméř]] (*1 Crónicas* 7:34). Su nombre es el de los vecinos del septentrión, la gente de [[Dammeseq|Dammèsèq]]. Ellos descienden de [[ʾAram|otro ʾĂřām]], hijo de [[Shem-fils-de-Noaḥ|Shém]] (*Génesis* 10:22).
 
-La tribu de ʾĀshéř vivía por ese lado del país. ¿Viene de ahí el nombre? Es posible, pero el libro no lo dice.
+La tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] vivía por ese lado del país. ¿Viene de ahí el nombre? Es posible, pero el libro no lo dice.
 
 ## Ver también
 

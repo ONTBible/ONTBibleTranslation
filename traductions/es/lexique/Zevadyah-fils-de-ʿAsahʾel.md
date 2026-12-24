@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) significa «Yāh ha hecho un don». *Yāh* es una forma corta de **YHWH**.
 
 ## En el lugar de su padre
 
-Su padre [[ʿAsahʾel|ʿĂsāhʾél]] corría rápido «*como una gacela en los campos*» (*2 Samuel* 2:18). Murió joven. Perseguía a ʾAvnéř, el general enemigo, que lo golpeó con la lanza (*2 Samuel* 2:23). El nombre de ʿĂsāhʾél sigue sin embargo en la lista de los comandantes del ejército, para el cuarto mes. El texto añade: «*y Zəvadyāh, su hijo, después de él*» (*1 Crónicas* 27:7). Es, pues, el hijo quien manda a los 24 000 hombres.
+Su padre [[ʿAsahʾel|ʿĂsāhʾél]] corría rápido «*como una gacela en los campos*» (*2 Samuel* 2:18). Murió joven. Perseguía a [[ʾAvner|ʾAvnéř]], el general enemigo, que lo golpeó con la lanza (*2 Samuel* 2:23). El nombre de [[ʿAsahʾel|ʿĂsāhʾél]] sigue sin embargo en la lista de los comandantes del ejército, para el cuarto mes. El texto añade: «*y Zəvadyāh, su hijo, después de él*» (*1 Crónicas* 27:7). Es, pues, el hijo quien manda a los 24 000 hombres.
 
 ## Ver también
 

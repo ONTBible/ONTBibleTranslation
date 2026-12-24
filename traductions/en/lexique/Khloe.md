@@ -6,15 +6,15 @@
 
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Khloē* / Χλόη). The name is Greek. It speaks of tender green, the green of a young shoot.
 
 ## Through her, the news arrives
 
-At Korinthos, people are quarreling. One says: “*I belong to Shāʾūl*”, another: “*I, to Kéfāʾ*” (*1 Corinthians* 1:12). Shāʾūl is far away. Yet he has heard about it, and he says how: “*through the people of Khloē's house*” (*1 Corinthians* 1:11).
+At [[Korinthos]], people are quarreling. One says: “*I belong to [[Shaʾul-de-Tarsos|Shāʾūl]]*”, another: “*I, to [[Kefaʾ|Kéfāʾ]]*” (*1 Corinthians* 1:12). [[Shaʾul-de-Tarsos|Shāʾūl]] is far away. Yet he has heard about it, and he says how: “*through the people of Khloē's house*” (*1 Corinthians* 1:11).
 
-These people are perhaps her servants, or her family. Khloē was known well enough for her name to be sufficient. We do not know whether she lived in Korinthos, or whether she herself was attached to Yéshūaʿ.
+These people are perhaps her servants, or her family. Khloē was known well enough for her name to be sufficient. We do not know whether she lived in [[Korinthos]], or whether she herself was attached to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## How we know this
 

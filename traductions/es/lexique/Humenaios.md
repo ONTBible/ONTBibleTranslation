@@ -8,13 +8,13 @@
 - *ü*: los labios dicen *u* y la lengua dice *i*, como en el francés *lune*.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Humenaios* / Ὑμεναῖος). El nombre viene del de un dios griego de las bodas.
 
 ## Un naufragio
 
-Algunos naufragaron en su **ʾĕmūnāh**: ya no se aferran a lo que los sostenía. Shāʾūl nombra a Humenaios y a [[Alexandros-le-forgeron|Alexandros]]. Los ha «*entregado a ha-sātān*», el acusador, para que aprendan a no blasfemar más, a no hablar más contra **ʾĔlohīm** (*1 Timoteo* 1:20). Eso significa probablemente que fueron puestos fuera de la asamblea.
+Algunos naufragaron en su **ʾĕmūnāh**: ya no se aferran a lo que los sostenía. [[Shaʾul-de-Tarsos|Shāʾūl]] nombra a Humenaios y a [[Alexandros-le-forgeron|Alexandros]]. Los ha «*entregado a ha-sātān*», el acusador, para que aprendan a no blasfemar más, a no hablar más contra **ʾĔlohīm** (*1 Timoteo* 1:20). Eso significa probablemente que fueron puestos fuera de la asamblea.
 
 El nombre vuelve en una segunda carta, con [[Filetos|Filētos]]. Los dos dicen que el levantamiento de los muertos ya ha tenido lugar. Su palabra roe «*como la gangrena*» (*2 Timoteo* 2:17-18).
 

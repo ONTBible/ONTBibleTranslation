@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Baqbaqqař* / בַּקְבַּקַּר). We do not know what this name means. Its form is strange, even in Hebrew.
 
 ## A name without a father
 
-Baqbaqqař is a man of Léwī who lives in Yəřūshālayim after the return from Bāvèl. The verse first lines up three names without adding anything: “*Baqbaqqař, Ḥèřèsh and Gālāl*” (*1 Chronicles* 9:15). Then comes [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], with his father, his grandfather and his ancestor.
+Baqbaqqař is a man of [[Lewi|Léwī]] who lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. The verse first lines up three names without adding anything: “*Baqbaqqař, [[Ḥeresh|Ḥèřèsh]] and [[Galal-nomme-avec-Ḥeresh|Gālāl]]*” (*1 Chronicles* 9:15). Then comes [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], with his father, his grandfather and his ancestor.
 
-The similar list in *Nehemiah* 11 does not have Baqbaqqař. Beside Mattanyāh, it names [[Baqbuqyah|Baqbuqyāh]]. The two names begin the same way. Is it the same man? We cannot say.
+The similar list in *Nehemiah* 11 does not have Baqbaqqař. Beside [[Mattanyah-qui-entonne-la-louange|Mattanyāh]], it names [[Baqbuqyah|Baqbuqyāh]]. The two names begin the same way. Is it the same man? We cannot say.
 
 ## How we know this
 

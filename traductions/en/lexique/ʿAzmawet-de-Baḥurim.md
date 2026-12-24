@@ -8,15 +8,15 @@
 - *w*: as in “week”, with rounded lips.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿAzmāwèth* / עַזְמָוֶת). We do not know for certain what this name means. You can recognize *māwèth*, “death”, in it.
 
 ## The village of insults
 
-ʿAzmāwèth fights among the Thirty, Dāwid's elite (*2 Samuel* 23:31). The two lists do not write his surname in the same way, but it probably points to Baḥūřīm, a village of Binyāmin beside Yəřūshālayim.
+ʿAzmāwèth fights among the Thirty, [[Dawid|Dāwid]]'s elite (*2 Samuel* 23:31). The two lists do not write his byname in the same way, but it probably points to [[Baḥurim|Baḥūřīm]], a village of [[Binyamin|Binyāmin]] beside [[Yerushalayim|Yəřūshālayim]].
 
-It was from there that [[Shimʿi-fils-de-Geraʾ|Shimʿī]] came out, on the day he threw stones at Dāwid as he fled (*2 Samuel* 16:5). It was there too that a woman hid two of the king's messengers in a well. So Dāwid had, in this village, both enemies and friends.
+It was from there that [[Shimʿi-fils-de-Geraʾ|Shimʿī]] came out, on the day he threw stones at [[Dawid|Dāwid]] as he fled (*2 Samuel* 16:5). It was there too that a woman hid two of the king's messengers in a well. So [[Dawid|Dāwid]] had, in this village, both enemies and friends.
 
 ## The same name
 

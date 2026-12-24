@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Zāvād* / זָבָד) significa «él ha dado», o bien «un don».
 
 ## Tres familias, tres Zāvād
 
-En la lista de los hombres casados con extranjeras, el nombre vuelve tres veces: entre los de [[Zavad-de-la-famille-de-Zattuʾ|Zattūʾ]], entre los de Ḥāshum, y luego entre los de [[Zavad-de-la-famille-de-Nevo|Nəvō]] (*Esdras* 10:27, 33 y 43). Este es el tercero de los siete hombres de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], entre Mattattāh y ʾĔlīfèlèt. La lista no da ni su padre, ni su ciudad, ni el pueblo de su mujer.
+En la lista de los hombres casados con extranjeras, el nombre vuelve tres veces: entre los de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], entre los de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], y luego entre los de [[Nevo|Nəvō]] (*Esdras* 10:27, 33 y 43). Este es el tercero de los siete hombres de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], entre [[Mattattah-de-la-famille-de-Ḥashum|Mattattāh]] y [[ʾElifelet-de-la-famille-de-Ḥashum|ʾĔlīfèlèt]]. La lista no da ni su padre, ni su ciudad, ni el pueblo de su mujer.
 
 ## El mismo nombre
 

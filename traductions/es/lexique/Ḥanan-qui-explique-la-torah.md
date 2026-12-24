@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן) significa «benévolo». Viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## Explicar, y luego comprometerse
 
-Ḥānān es el penúltimo de los trece hombres que hacen comprender la *tōřāh* al pueblo, en la plaza de Yəřūshālayim (*Nehemías* 8:7).
+Ḥānān es el penúltimo de los trece hombres que hacen comprender la *tōřāh* al pueblo, en la plaza de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 8:7).
 
-El mismo mes, el pueblo pone por escrito un compromiso. Promete seguir esa *tōřāh*. Un Ḥānān está entre los Ləwiyyim que ponen en él su sello (*Nehemías* 10:11 (10:10)). Es probablemente él: tres de sus vecinos, [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]], [[Qelitaʾ|Qəlītāʾ]] y [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], se encuentran también en las dos listas.
+El mismo mes, el pueblo pone por escrito un compromiso. Promete seguir esa *tōřāh*. Un Ḥānān está entre los [[Lewi|Ləwiyyim]] que ponen en él su sello (*Nehemías* 10:11 (10:10)). Es probablemente él: tres de sus vecinos, [[Hodiyyah-qui-explique-la-torah|Hōdiyyāh]], [[Qelitaʾ|Qəlītāʾ]] y [[Pelaʾyah-qui-explique-la-torah|Pəlāʾyāh]], se encuentran también en las dos listas.
 
 ## El mismo nombre
 

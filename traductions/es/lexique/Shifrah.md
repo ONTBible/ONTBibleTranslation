@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shifřāh* / שִׁפְרָה). El nombre significa quizá «claridad», «belleza». La palabra se encuentra en *Job* 26:13, a propósito del cielo.
 
 ## La que no obedece
 
-Shifřāh es partera, como [[Puʿah-l-accoucheuse|Pūʿāh]]. Un día, el **mèlèkh** de Mitsřayim les habla a las dos. Cuando una mujer de los ʿIvřīm dé a luz, que miren al niño: «*Si es un hijo, lo harán morir*» (*Éxodo* 1:16). Una hija podrá vivir.
+Shifřāh es partera, como [[Puʿah-l-accoucheuse|Pūʿāh]]. Un día, el **mèlèkh** de [[Mitsrayim|Mitsřayim]] les habla a las dos. Cuando una mujer de los ʿIvřīm dé a luz, que miren al niño: «*Si es un hijo, lo harán morir*» (*Éxodo* 1:16). Una hija podrá vivir.
 
 Las dos mujeres temen a **ʾĔlohīm** más que a él. Dejan vivir a los niños varones.
 

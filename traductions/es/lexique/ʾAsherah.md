@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂshéřāh* / אֲשֵׁרָה) — Aserá. La palabra designa ==dos cosas==, y el corpus emplea las dos:
 
@@ -20,17 +20,17 @@ El sentido del nombre ==se discute==. Se lo relaciona a menudo con una raíz *ʾ
 
 ## Lo que el corpus hace con él
 
-==El corpus hace de ella sobre todo madera.== La Torá lo dice en una frase: «*No plantarás para ti* ʾăshéřāh, *ningún árbol, al lado del altar de* **YHWH**» (Deuteronomio 16:21). El objeto sagrado del vecino es llamado allí ==un árbol==, entre otros.
+==El corpus hace de ella sobre todo madera.== La *Tōřāh* lo dice en una frase: «*No plantarás para ti* ʾăshéřāh, *ningún árbol, al lado del altar de* **YHWH**» (Deuteronomio 16:21). El objeto sagrado del vecino es llamado allí ==un árbol==, entre otros.
 
-La escena que mejor lo muestra es de noche. **YHWH** dice a [[Gidʿōn]]: derriba el altar del Baʿal que es de tu padre, ==corta la ʾăshéřāh que está encima==, construye un altar a **YHWH**, y ofrece el toro en **ʿolāh** ==con la madera de la ʾăshéřāh que habrás cortado== (Jueces 6:25-26). El objeto al que se servía acaba como leña bajo la ofrenda. Por la mañana, la ciudad quiere matar a [[Gidʿōn]], y su padre responde: si es un **ʾĕlohīm**, que pleitee por sí mismo (6:31).
+La escena que mejor lo muestra es de noche. **YHWH** dice a [[Gidʿōn]]: derriba el altar del [[Baʿal]] que es de tu padre, ==corta la ʾăshéřāh que está encima==, construye un altar a **YHWH**, y ofrece el toro en **ʿolāh** ==con la madera de la ʾăshéřāh que habrás cortado== (Jueces 6:25-26). El objeto al que se servía acaba como leña bajo la ofrenda. Por la mañana, la ciudad quiere matar a [[Gidʿōn]], y su padre responde: si es un **ʾĕlohīm**, que pleitee por sí mismo (6:31).
 
-==Pero la diosa también está ahí.== Cuatrocientos **nəvīʾīm** de *hā-ʾĂshéřāh* comen a la mesa de [[ʾĪzèvèl]] (1 Reyes 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] coloca la imagen de *hā-ʾĂshéřāh* en la casa de **YHWH** (2 Reyes 21:7). Y [[Yoʾshiyyāhū]] la saca del Templo, la quema en el torrente del Qidřōn, ==la muele hasta hacerla polvo==, y derriba las casas donde unas mujeres tejían para ella (2 Reyes 23:6-7).
+==Pero la diosa también está ahí.== Cuatrocientos **nəvīʾīm** de *hā-ʾĂshéřāh* comen a la mesa de [[ʾĪzèvèl]] (1 Reyes 18:19). [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] coloca la imagen de *hā-ʾĂshéřāh* en la casa de **YHWH** (2 Reyes 21:7). Y [[Yoʾshiyyāhū]] la saca del Templo, la quema en el torrente del [[Qidron|Qidřōn]], ==la muele hasta hacerla polvo==, y derriba las casas donde unas mujeres tejían para ella (2 Reyes 23:6-7).
 
 El objeto había entrado en la casa misma de **YHWH**. El texto no lo oculta.
 
 ## Lo que dicen las inscripciones
 
-Hacia el año 800 antes de nuestra era, en Kuntillet ʿAjrud, en el desierto al septentrión del Sīnay, se escribió en una gran tinaja una fórmula de saludo: «*los he dotado por* **YHWH** *de* [[Shomron|Shoməřōn]] ==*y por su* ʾăshéřāh==». El verbo es *bāřakh*, que la ONT traduce por «dotar». En el siglo VIII, una tumba de [[Yehudah|Yəhūdāh]], en Khirbet el-Qom, une también a **YHWH** y «*su* ʾăshéřāh».
+Hacia el año 800 antes de nuestra era, en Kuntillet ʿAjrud, en el desierto al septentrión del [[Sinai|Sīnay]], se escribió en una gran tinaja una fórmula de saludo: «*los he dotado por* **YHWH** *de* [[Shomron|Shoməřōn]] ==*y por su* ʾăshéřāh==». El verbo es *bāřakh*, que la ONT traduce por «dotar». En el siglo VIII, una tumba de [[Yehudah|Yəhūdāh]], en Khirbet el-Qom, une también a **YHWH** y «*su* ʾăshéřāh».
 
 ¿Una diosa a la que habrían asociado a **YHWH**, o el objeto de madera de su santuario? ==Se discute.== El hebreo bíblico no pone posesivo a un nombre propio: es una regla de su gramática, y haría inclinarse hacia el objeto. Otros leen la diosa, su compañera. La ONT no decide.
 

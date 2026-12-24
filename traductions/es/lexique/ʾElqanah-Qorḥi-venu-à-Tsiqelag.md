@@ -8,13 +8,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). El nombre significa «**ʾÉl** ha creado», o «**ʾÉl** ha adquirido»: el mismo verbo dice las dos cosas.
 
 ## Un viejo nombre de familia
 
-Uno de los hijos de [[Qoraḥ|Qořaḥ]] ya se llamaba [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh]] (*Éxodo* 6:24). Siglos más tarde, un hombre del mismo nombre llega a Tsīqəlag, junto a Dāwid. Y el versículo lo llama Qořḥī, como a sus cuatro compañeros (*1 Crónicas* 12:7 (12:6)).
+Uno de los hijos de [[Qoraḥ|Qořaḥ]] ya se llamaba [[ʾElqanah-fils-de-Qoraḥ|ʾÈlqānāh]] (*Éxodo* 6:24). Siglos más tarde, un hombre del mismo nombre llega a [[Tsiqlag|Tsīqəlag]], junto a [[Dawid|Dāwid]]. Y el versículo lo llama [[Qoraḥ|Qořḥī]], como a sus cuatro compañeros (*1 Crónicas* 12:7 (12:6)).
 
 Así que el nombre quizá había pasado de padre a hijo. Si es así, este hombre en armas desciende de cantores y porteros.
 

@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlḥānān* / אֶלְחָנָן). The name means “**ʾÉl** has shown his favor”. **ʾÉl** is a name of God.
 
 ## Among the Thirty
 
-The Thirty are Dāwid's elite troop. In the list, ʾÈlḥānān comes just after [[ʿAsahʾel|ʿĂsāhʾél]], the brother of [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). His father is [[Dodo-pere-d-ʾElḥanan|Dodō]], and he is from Béth Lèḥèm, like Dāwid.
+The Thirty are [[Dawid|Dāwid]]'s elite troop. In the list, ʾÈlḥānān comes just after [[ʿAsahʾel|ʿĂsāhʾél]], the brother of [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). His father is [[Dodo-pere-d-ʾElḥanan|Dodō]], and he is from [[Beit-Leḥem|Béth Lèḥèm]], like [[Dawid|Dāwid]].
 
-[[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Another ʾÈlḥānān]] of Béth Lèḥèm defeated a giant from Gath. His father has a different name. So they are counted as two men, though we cannot state it.
+[[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Another ʾÈlḥānān]] of [[Beit-Leḥem|Béth Lèḥèm]] defeated a giant from [[Gat|Gath]]. His father has a different name. So they are counted as two men, though we cannot state it.
 
 ## See also
 

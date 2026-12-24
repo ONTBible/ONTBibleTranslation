@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
 
 ## Dos familias de Ḥāřim
 
-Dos familias que volvieron de Bāvèl se llaman Ḥāřim. [[Ḥarim-kohen-du-troisieme-tour|Una]] está hecha de **kohănīm**, los que sirven en el santuario. La otra es del resto del pueblo (*Esdras* 2:32 y 2:39). Cada una tiene un Shəmaʿyāh casado con una extranjera. [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|El]] de los **kohănīm** es citado primero (*Esdras* 10:21). Este viene diez versículos más adelante. Es el cuarto de la segunda familia, entre [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] y [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]] (*Esdras* 10:31).
+Dos familias que volvieron de [[Bavel|Bāvèl]] se llaman Ḥāřim. [[Ḥarim-kohen-du-troisieme-tour|Una]] está hecha de **kohănīm**, los que sirven en el santuario (*Esdras* 2:39). La otra es del resto del pueblo (*Esdras* 2:32). Cada una tiene un Shəmaʿyāh casado con una extranjera. [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|El]] de los **kohănīm** es citado primero (*Esdras* 10:21). Este viene diez versículos más adelante. Es el cuarto de la segunda familia, entre [[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|Malkiyyāh]] y [[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]] (*Esdras* 10:31).
 
 ## El mismo nombre
 

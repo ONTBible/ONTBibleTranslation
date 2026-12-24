@@ -7,19 +7,19 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yishʿī* / יִשְׁעִי). The name speaks of help: it comes from the verb *yāshaʿ*, to save, to pull someone out of danger.
 
 ## One son each time
 
-The verse moves fast: “*The sons of ʾAppāyim: Yishʿī. The sons of Yishʿī: Shéshān*” (*1 Chronicles* 2:31). The text writes “the sons”, but it names only one.
+The verse moves fast: “*The sons of [[ʾAppayim|ʾAppāyim]]: Yishʿī. The sons of Yishʿī: [[Sheshan|Shéshān]]*” (*1 Chronicles* 2:31). The text writes “the sons”, but it names only one.
 
-Yishʿī is the son of ʾAppāyim and the father of [[Sheshan|Shéshān]]. Three other men bear this name in *1 Chronicles*, two in Yəhūdāh and Shimʿōn, one in Mənashshèh. None is known by a story of his own.
+Yishʿī is the son of [[ʾAppayim|ʾAppāyim]] and the father of [[Sheshan|Shéshān]]. Three other men bear this name in *1 Chronicles*, two in [[Yehudah|Yəhūdāh]] and [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], one in [[Menashsheh|Mənashshèh]]. None is known by a story of his own.
 
 ## See also
 
-His house: ʾAppāyim his father.
+His house: [[ʾAppayim|ʾAppāyim]] his father.
 
 Son: [[Sheshan|Shéshān]].
 

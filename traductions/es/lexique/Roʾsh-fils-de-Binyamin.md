@@ -8,15 +8,15 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Řoʾsh* / רֹאשׁ). El nombre significa «cabeza». La misma palabra designa también a un jefe.
 
 ## En la lista de la partida
 
-Řoʾsh es el séptimo de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] que bajan a Mitsřayim (*Génesis* 46:21). Después, ya no se encuentra este nombre en la tribu. Ningún clan lo lleva a orillas del Yařdén (*Números* 26:38-41).
+Řoʾsh es el séptimo de los diez hijos de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] que bajan a [[Mitsrayim|Mitsřayim]] (*Génesis* 46:21). Después, ya no se encuentra este nombre en la tribu. Ningún clan lo lleva a orillas del [[Yarden|Yařdén]] (*Números* 26:38-41).
 
-*1 Crónicas* 8:2 da a Binyāmin un quinto hijo llamado Řāfāʾ. Algunos ven en él a Řoʾsh con otro nombre. Los dos empiezan por la misma letra, y nada más permite afirmarlo.
+*1 Crónicas* 8:2 da a [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] un quinto hijo llamado [[Rafaʾ-fils-de-Binyamin|Řāfāʾ]]. Algunos ven en él a Řoʾsh con otro nombre. Los dos empiezan por la misma letra, y nada más permite afirmarlo.
 
 ## Ver también
 

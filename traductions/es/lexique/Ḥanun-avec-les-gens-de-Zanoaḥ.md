@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *n*: se oye: se dice *u* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānūn* / חָנוּן) significa «aquel a quien se muestra favor».
 
 ## Una puerta y mil codos
 
-Ḥānūn llega con los habitantes de Zānōaḥ, una pequeña ciudad de Yəhūdāh. Construyen la Puerta del Valle. Levantan sus hojas, sus cerrojos y sus barras. Luego continúan la muralla a lo largo de mil codos, hasta la Puerta de la Basura (*Nehemías* 3:13). Son cerca de quinientos metros. Es la parte más larga cuya medida da el libro. Por esa Puerta del Valle había salido [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], una noche, para ver las ruinas (*Nehemías* 2:13).
+Ḥānūn llega con los habitantes de [[Zanoaḥ|Zānōaḥ]], una pequeña ciudad de [[Yehudah|Yəhūdāh]]. Construyen la Puerta del Valle. Levantan sus hojas, sus cerrojos y sus barras. Luego continúan la muralla a lo largo de mil codos, hasta la Puerta de la Basura (*Nehemías* 3:13). Son cerca de quinientos metros. Es la parte más larga cuya medida da el libro. Por esa Puerta del Valle había salido [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], una noche, para ver las ruinas (*Nehemías* 2:13).
 
 ## El mismo nombre
 

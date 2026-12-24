@@ -10,15 +10,15 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīhūd* / אֲבִיהוּד). El nombre significa «mi padre es majestad».
 
 ## Un nieto de Binyāmin
 
-[[Belaʿ-fils-de-Binyamin|Bèlaʿ]] es el primer hijo de Binyāmin. ʾĂvīhūd es el tercero de los hijos de Bèlaʿ en la lista (*1 Crónicas* 8:3).
+[[Belaʿ-fils-de-Binyamin|Bèlaʿ]] es el primer hijo de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. ʾĂvīhūd es el tercero de los hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] en la lista (*1 Crónicas* 8:3).
 
-Su nombre reúne dos palabras: *ʾāv*, el padre, y *hōd*, la majestad. Uno de los hijos de ʾAhăřon lleva casi el mismo, ʾĂvīhūʾ (*Éxodo* 6:23). De oído, se los confundiría. En hebreo, la última letra los separa.
+Su nombre reúne dos palabras: *ʾāv*, el padre, y *hōd*, la majestad. Uno de los hijos de [[ʾAharon|ʾAhăřon]] lleva casi el mismo, [[ʾAvihuʾ|ʾĂvīhūʾ]] (*Éxodo* 6:23). De oído, se los confundiría. En hebreo, la última letra los separa.
 
 ## Ver también
 

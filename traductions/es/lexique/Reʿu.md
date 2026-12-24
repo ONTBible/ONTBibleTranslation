@@ -9,11 +9,11 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Řəʿū* / רְעוּ). Se oye en él *řéaʿ* (רֵעַ), ==el compañero==, el que camina al lado. Sería quizá la mitad de un nombre más largo, Řəʿūʾél, «compañero de **ʾÉl**».
 
-No es más que una posibilidad. Otros han pensado en un nombre de dios, o en un pueblo arameo, los *Ruʾua*, instalados a lo largo del Éufrates y del Tigris. ==El texto no lo explica.==
+No es más que una posibilidad. Otros han pensado en un nombre de dios, o en un pueblo arameo, los [[Ruʾua|Ruʾua]], instalados a lo largo del Éufrates y del Tigris. ==El texto no lo explica.==
 
 ## Lo que el texto hace con él
 

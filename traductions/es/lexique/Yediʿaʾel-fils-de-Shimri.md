@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yədīʿăʾél* / יְדִיעֲאֵל). Se reconoce en él el verbo *yādaʿ*, «conocer», y **ʾÉl**, «Dios». El nombre significa probablemente «conocido por Dios».
 
 ## Dos hermanos, un solo apodo
 
-«*Yədīʿăʾél, hijo de Shimřī, y Yoḥāʾ, su hermano, el Tītsī*» (*1 Crónicas* 11:45). Aquí tienes a dos hombres fuertes de Dāwid. El apodo viene al final, después de [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. ¿Vale para los dos hermanos o solo para el segundo? La frase no permite elegir.
+«*Yədīʿăʾél, hijo de [[Shimri-pere-de-Yediʿaʾel|Shimřī]], y [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]], su hermano, el Tītsī*» (*1 Crónicas* 11:45). Aquí tienes a dos hombres fuertes de [[Dawid|Dāwid]]. El apodo viene al final, después de [[Yoḥaʾ-fils-de-Shimri|Yoḥāʾ]]. ¿Vale para los dos hermanos o solo para el segundo? La frase no permite elegir.
 
-Un [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] de la tribu de Mənashshèh se une también a Dāwid, en Tsīqəlag (*1 Crónicas* 12:21 (12:20)). Nada dice que sea él.
+Un [[Yediʿaʾel-chef-de-mille-de-Menashsheh|Yədīʿăʾél]] de la tribu de [[Menashsheh|Mənashshèh]] se une también a [[Dawid|Dāwid]], en [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:21 (12:20)). Nada dice que sea él.
 
 ## Ver también
 

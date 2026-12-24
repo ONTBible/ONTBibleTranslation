@@ -7,23 +7,23 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yaʿlām* / יַעְלָם). No se sabe qué significa este nombre. Se parece a un verbo que significa esconder, pero el vínculo no es seguro.
 
 ## El hijo de en medio
 
-[[ʾOholivamah|ʾOhŏlīvāmāh]] da tres hijos a [[ʾEdom|ʿÉsāw]]. Yaʿlām es el segundo (*Génesis* 36:5). Nace en la tierra de Kənaʿan, donde todavía vive su tío Yaʿăqov.
+[[ʾOholivamah|ʾOhŏlīvāmāh]] da tres hijos a [[ʿEsaw|ʿÉsāw]]. Yaʿlām es el segundo (*Génesis* 36:5). Nace en la tierra de [[Kenaʿan|Kənaʿan]], donde todavía vive su tío [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
-Los dos hermanos tienen entonces demasiados animales. La tierra «*no podía sostenerlos, a causa de sus rebaños*» (*Génesis* 36:7). ʿÉsāw se va, pues, con toda su casa. Yaʿlām deja el lugar donde nació y crece, probablemente, en la montaña de Séʿīř.
+Los dos hermanos tienen entonces demasiados animales. La tierra «*no podía sostenerlos, a causa de sus rebaños*» (*Génesis* 36:7). [[ʿEsaw|ʿÉsāw]] se va, pues, con toda su casa. Yaʿlām deja el lugar donde nació y crece, probablemente, en la montaña de [[Seʿir|Séʿīř]].
 
 ## Jefe a su vez
 
-Allí llega a ser uno de los jefes de ʾĔdōm, como [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] y [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] (*Génesis* 36:18). *1 Crónicas* 1:35 repite su nombre. No se le conoce ni hijo ni aventura.
+Allí llega a ser uno de los jefes de [[ʾEdom|ʾĔdōm]], como [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] y [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]] (*Génesis* 36:18). *1 Crónicas* 1:35 repite su nombre. No se le conoce ni hijo ni aventura.
 
 ## Ver también
 
-Sus padres: [[ʾEdom|ʿÉsāw]], su padre, y [[ʾOholivamah|ʾOhŏlīvāmāh]], su madre.
+Sus padres: [[ʿEsaw|ʿÉsāw]], su padre, y [[ʾOholivamah|ʾOhŏlīvāmāh]], su madre.
 
 Sus hermanos: [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]], [[Yeʿush-fils-de-ʿEsaw|Yəʿūsh]] y [[Qoraḥ-fils-d-ʿEsaw|Qořaḥ]].
 

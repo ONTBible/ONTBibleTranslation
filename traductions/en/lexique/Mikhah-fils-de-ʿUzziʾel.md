@@ -7,21 +7,21 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāh* / מִיכָה) is a short form of Mīkhāyāh: “Who is like Yāh?” Yāh is a short form of **YHWH**.
 
 ## Sons that Exodus does not know
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] is a son of Qəhāth and a grandson of Léwī. *Exodus* gives him three sons: Mīshāʾél, ʾÈltsāfān and Sithřī (*Exodus* 6:22). Mīkhāh is not among them.
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] is a son of [[Qehat|Qəhāth]] and a grandson of [[Lewi-fils-de-Yaʿaqov|Léwī]]. *Exodus* gives him three sons: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] and [[Sitri|Sithřī]] (*Exodus* 6:22). Mīkhāh is not among them.
 
-He appears in the time of [[Dawid|Dāwid]], when the Ləwiyyim are counted. He is then “*the chief*” of the sons of ʿUzzīʾél, and [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] is the second (*1 Chronicles* 23:20). Centuries have passed since ʿUzzīʾél. So Mīkhāh is probably a distant descendant, at the head of the family.
+He appears in the time of [[Dawid|Dāwid]], when the [[Lewi|Ləwiyyim]] are counted. He is then “*the chief*” of the sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], and [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] is the second (*1 Chronicles* 23:20). Centuries have passed since [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]. So Mīkhāh is probably a distant descendant, at the head of the family.
 
 ## Drawn by lot
 
-In the next chapter, the order of service is drawn by lot. Each house is represented by one name. For that of Mīkhāh, it is [[Shamir|Shāmīř]] (*1 Chronicles* 24:24). For that of his brother, it is Zəkhařyāhū (*1 Chronicles* 24:25).
+In the next chapter, the order of service is drawn by lot. Each house is represented by one name. For that of Mīkhāh, it is [[Shamir|Shāmīř]] (*1 Chronicles* 24:24). For that of his brother, it is [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]] (*1 Chronicles* 24:25).
 
-The draw takes place before Dāwid, before Tsādōq and before the family chiefs of the **kohănīm** and the Ləwiyyim (*1 Chronicles* 24:31).
+The draw takes place before [[Dawid|Dāwid]], before [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and before the family chiefs of the **kohănīm** and the [[Lewi|Ləwiyyim]] (*1 Chronicles* 24:31).
 
 ## See also
 

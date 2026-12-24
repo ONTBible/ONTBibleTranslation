@@ -9,11 +9,11 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Řəʿū* / רְעוּ). We hear in it *řéaʿ* (רֵעַ), ==the companion==, the one who walks beside you. It may be half of a longer name, Řəʿūʾél, “companion of **ʾÉl**”.
 
-This is only a possibility. Others have thought of the name of a god, or of an Aramean people, the *Ruʾua*, settled along the Euphrates and the Tigris. ==The text does not explain it.==
+This is only a possibility. Others have thought of the name of a god, or of an Aramean people, the [[Ruʾua|Ruʾua]], settled along the Euphrates and the Tigris. ==The text does not explain it.==
 
 ## What the text does with it
 

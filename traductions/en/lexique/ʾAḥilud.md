@@ -9,17 +9,17 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīlūd* / אֲחִילוּד). The name may mean “brother of a child”. The first word, *ʾāḥ*, is indeed “brother”. The rest is less certain.
 
 ## The father of a trusted man
 
-We know ʾĂḥīlūd only through his sons. [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] holds an important office beside [[Dawid|Dāwid]]: he is the one who reminds the **mèlèkh** of current affairs. Each list of the men of the court names him with his father, “*son of ʾĂḥīlūd*” (*2 Samuel* 8:16; *2 Samuel* 20:24). He keeps his place in the next reign, that of Shəlomoh (*1 Kings* 4:3).
+We know ʾĂḥīlūd only through his sons. [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] holds an important office beside [[Dawid|Dāwid]]: he is the one who reminds the **mèlèkh** of current affairs. Each list of the men of the court names him with his father, “*son of ʾĂḥīlūd*” (*2 Samuel* 8:16; *2 Samuel* 20:24). He keeps his place in the next reign, that of [[Shelomoh|Shəlomoh]] (*1 Kings* 4:3).
 
 ## A second son?
 
-Shəlomoh divides the land among twelve officials. Each must feed the house of the **mèlèkh** one month a year. One of them is [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], also “*son of ʾĂḥīlūd*”. He is in charge of Taʿnakh, Məgiddō and the whole region of Béth Shəʾān (*1 Kings* 4:12).
+[[Shelomoh|Shəlomoh]] divides the land among twelve officials. Each must feed the house of the **mèlèkh** one month a year. One of them is [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]], also “*son of ʾĂḥīlūd*”. He is in charge of [[Taʿnakh]], [[Megiddo|Məgiddō]] and the whole region of [[Bet-Sheʾan|Béth Shəʾān]] (*1 Kings* 4:12).
 
 Is it the same father? It is likely, since the two names are read a few lines from each other. Yet the text does not say so.
 

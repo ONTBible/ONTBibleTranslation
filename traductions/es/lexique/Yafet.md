@@ -6,7 +6,7 @@
 
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 [[Noaḥ]] juega con este nombre cuando bendice a su hijo:
 
@@ -14,7 +14,7 @@
 
 En hebreo se oye dos veces casi el mismo sonido: *yaft ʾĔlohīm lə-Yèfèth* (*yaft ʾĔlohīm lə-Yèfèth* / יַפְתְּ אֱלֹהִים לְיֶפֶת). El verbo, *pāthāh*, significa aquí ==ensanchar, dar espacio==. Es el único lugar donde el hebreo lo emplea de esta manera.
 
-Este juego de palabras no es necesariamente el origen del nombre. Ese origen sigue siendo desconocido. Se ha pensado en *Iapetos*, un Titán de los relatos griegos, o en el nombre que los egipcios daban a los cretenses.
+Este juego de palabras no es necesariamente el origen del nombre. Ese origen sigue siendo desconocido. Se ha pensado en *Iapetos*, un Titán de los relatos griegos, o en el nombre que los [[Mitsrayim|Mitsřīm]] daban a los cretenses.
 
 ## Caminar hacia atrás
 

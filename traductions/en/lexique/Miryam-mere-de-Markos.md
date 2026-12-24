@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Miřyām* / מִרְיָם | *Maria* / Μαρία). It is the Hebrew name of the sister of Moshèh, written in the Greek way. We do not know what it means.
+(*Miřyām* / מִרְיָם | *Maria* / Μαρία). It is the Hebrew name of the sister of [[Mosheh|Moshèh]], written in the Greek way. We do not know what it means.
 
 ## A house where people pray at night
 
-Miřyām lives in Yəřūshālayim. Her house is large enough to receive many people. It has a door on the street, and a servant, [[Rode|Rodē]], to open it.
+Miřyām lives in [[Yerushalayim|Yəřūshālayim]]. Her house is large enough to receive many people. It has a door on the street, and a servant, [[Rode|Rodē]], to open it.
 
-That night, Kéfāʾ is in prison. The **mèlèkh** wants to bring him before the people the next day. Many disciples are praying at her house. Kéfāʾ, freed by a **malʾākh**, one sent by the Lord, finds himself alone in the street. ==It is toward this house that he goes== (*Acts of the Apostles* 12:12). The text introduces Miřyām by her son [[Markos]]. It reports no word of hers.
+That night, [[Kefaʾ|Kéfāʾ]] is in prison. The **mèlèkh** wants to bring him before the people the next day. Many disciples are praying at her house. [[Kefaʾ|Kéfāʾ]], freed by a **malʾākh**, one sent by the Lord, finds himself alone in the street. ==It is toward this house that he goes== (*Acts of the Apostles* 12:12). The text introduces Miřyām by her son [[Markos]]. It reports no word of hers.
 
 ## See also
 

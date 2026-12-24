@@ -8,9 +8,9 @@
 
 ## Lo que dice la palabra
 
-Un hombre prueba una hoja en una rama. Corta limpiamente. Asiente con la cabeza. Si hablara hebreo, podría decir: ==tōv== (*tōv* / טוֹב). ==Es como debe ser.==
+Un hombre afila un cuchillo y lo prueba en una rama. Corta limpio, a la primera. Asiente con la cabeza: *quedó bien*. Si hablara hebreo, podría decir: ==tōv== (*tōv* / טוֹב). ==Está como tiene que estar.==
 
-Es una palabra de todos los días, una de las más corrientes de la Biblia. Dice que una cosa conviene, que da gusto o que hace bien. Según lo que se mire, el español la traduce de diez maneras:
+Es una palabra de todos los días, una de las más corrientes de la Biblia. Dice que una cosa conviene, que da gusto o que hace bien. Según lo que se mire, el español tiene que ir cambiando de palabra:
 
 - ==el oro== de un país es **tōv**: es de buena calidad (Génesis 2:12);
 - ==un árbol== es **tōv** para comer: alimenta (Génesis 2:9);
@@ -19,19 +19,19 @@ Es una palabra de todos los días, una de las más corrientes de la Biblia. Dice
 
 ## La primera página
 
-**ʾĔlohīm** hace la *ʾōř*, y luego ==mira==: «*y **ʾĔlohīm** examinó la* ʾōř *— y constató que era tōv*» (Génesis 1:4). La fórmula vuelve a lo largo del capítulo, siete veces en total.
+**ʾĔlohīm** hace la *ʾōř*, la luz, y luego ==mira==: «*y **ʾĔlohīm** examinó la* ʾōř *— y constató que era tōv*» (Génesis 1:4). La fórmula vuelve a lo largo del capítulo, siete veces en total.
 
-Es la mirada del que comprueba su obra. El Éxodo lo muestra con las mismas palabras, cuando la Morada está terminada: Moshèh «*vio toda la obra, y he aquí que la habían hecho como* **YHWH** *lo había ordenado*» (Éxodo 39:43; compara Génesis 1:31). Aquí, la tierra da plantas, las luminarias alumbran, los animales pueblan su dominio: ==cada cosa está ajustada a aquello para lo que es==. No es un elogio, es una constatación.
+Es la mirada de quien revisa su trabajo. El Éxodo la muestra con las mismas palabras, cuando la Morada está terminada: [[Mosheh|Moshèh]] «*vio toda la obra, y sí: la habían hecho como* **YHWH** *lo había ordenado*» (Éxodo 39:43; compara Génesis 1:31). Aquí, la tierra da plantas, las luminarias alumbran, los animales pueblan su dominio: ==cada cosa está ajustada a aquello para lo que es==. No es un elogio. Es lo que se comprueba al mirar.
 
-Luego viene la primera nota discordante: «*no es tōv que el **ʾĀdām** esté solo*» (Génesis 2:18). Nadie ha cometido una falta. Falta alguien. ==El primer «no tōv» de la Biblia es una soledad.==
+Luego viene la primera nota discordante: «*no es tōv que el **ʾĀdām** esté solo*» (Génesis 2:18). Nadie ha hecho nada malo. Falta alguien. ==El primer «no tōv» de la Biblia es una soledad.==
 
 ## ¿Y la moral?
 
-En español, «el bien» hace pensar enseguida en la moral. En hebreo, la palabra parte de más abajo: el gusto, la calidad, la salud, el uso. Pero sube hasta allí. ʿĀmōs grita: «*busquen el tōv y no el **řaʿ**, para que vivan*» (Amós 5:14), y habla de jueces y de pobres.
+En español, *es bueno* se dice de una persona, y ya estamos en la moral. *Está bueno* se dice de un plato, y solo hablamos del sabor. El hebreo no reparte así. **Tōv** empieza abajo, en el gusto, la calidad, la salud, el uso, y desde ahí sube. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] grita: «*busquen el tōv y no el **řaʿ**, para que vivan*» (Amós 5:14), y habla de jueces y de pobres.
 
 ==La misma palabra va, pues, del fruto maduro a la conducta recta.== Un acto puede ser tōv como un fruto es tōv: es lo que debe ser, y hace vivir.
 
-Su contrario es **řaʿ**, que sigue el mismo camino: desde el higo incomible hasta el crimen.
+Su contrario es **řaʿ**, que sigue el mismo camino: desde el higo que no se puede comer hasta el crimen.
 
 ## Cómo lo sabemos
 

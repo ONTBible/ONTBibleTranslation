@@ -7,7 +7,7 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Diotrefēs* / Διοτρεφής). El nombre es griego y significa «criado por Zeus», el mayor dios de los griegos.
 

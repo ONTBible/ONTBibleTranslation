@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת): we do not know what this name means.
 
 ## A long line of brothers
 
-Yəřīmōth is the fifth son of [[Heman-le-chanteur|Hémān]] (*1 Chronicles* 25:4). He receives the fifteenth turn of singing, and there his name is written Yəřémōth (*1 Chronicles* 25:22). From him on, all the turns go to his family. The other two families have already had all their names drawn. So from the fifteenth to the twenty-fourth turn, we read only sons of Hémān, ten in a row.
+Yəřīmōth is the fifth son of [[Heman-le-chanteur|Hémān]] (*1 Chronicles* 25:4). He receives the fifteenth turn of singing, and there his name is written Yəřémōth (*1 Chronicles* 25:22). From him on, all the turns go to his family. The other two families have already had all their names drawn. So from the fifteenth to the twenty-fourth turn, we read only sons of [[Heman-le-chanteur|Hémān]], ten in a row.
 
 ## See also
 

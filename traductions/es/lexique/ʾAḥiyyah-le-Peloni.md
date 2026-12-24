@@ -9,13 +9,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥiyyāh* / אֲחִיָּה) significa «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## El Pəlonī
 
-ʾĂḥiyyāh combate por Dāwid. Figura en la lista de los hombres fuertes que lo ayudaron a llegar a ser rey. Una sola palabra lo acompaña: «*el Pəlonī*» (*1 Crónicas* 11:36). Es el nombre de un lugar o de una familia, y ya no se sabe cuál.
+ʾĂḥiyyāh combate por [[Dawid|Dāwid]]. Figura en la lista de los hombres fuertes que lo ayudaron a llegar a ser rey. Una sola palabra lo acompaña: «*el Pəlonī*» (*1 Crónicas* 11:36). Es el nombre de un lugar o de una familia, y ya no se sabe cuál.
 
 Otro hombre de la lista, [[Ḥelets-le-Peloni|Ḥèlèts]], lleva el mismo sobrenombre (*1 Crónicas* 11:27). Quizá los dos venían del mismo lugar. En hebreo, una palabra muy cercana significa «fulano», aquel cuyo nombre no se dice.
 

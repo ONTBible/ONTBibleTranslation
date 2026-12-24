@@ -6,21 +6,21 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Nādāv* / נָדָב). The name means “generous”, “noble”.
 
 ## Two years of reign
 
-[[Yarovʿam|Yāřovʿām]] dies after twenty-two years on the throne. Nādāv, his son, becomes **mèlèkh** of Yisřāʾél (*1 Kings* 14:20). He reigns two years and carries on like his father: the golden calves stay in place.
+[[Yarovʿam|Yāřovʿām]] dies after twenty-two years on the throne. Nādāv, his son, becomes **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*1 Kings* 14:20). He reigns two years and carries on like his father: the golden calves stay in place.
 
 ## Killed by one of his own
 
-Nādāv goes to war. With his whole army, he surrounds Gibbəthōn, a town held by the Pəlishtīm. It is there, during the siege, that [[Baʿshaʾ|Baʿshāʾ]], a man of the tribe of Yissākhāř, plots against him and strikes him dead (*1 Kings* 15:27).
+Nādāv goes to war. With his whole army, he surrounds [[Gibbeton|Gibbəthōn]], a town held by the [[Pelishtim|Pəlishtīm]]. There, during the siege, [[Baʿshaʾ|Baʿshāʾ]], a man of the tribe of [[Yissakhar|Yissākhāř]], plots against him and strikes him dead (*1 Kings* 15:27).
 
-Baʿshāʾ takes his place. At once, he has the whole family of Yāřovʿām killed: “*he left no one who breathes*” (*1 Kings* 15:29). The **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] had announced it to Yāřovʿām's wife, the day she had come about her sick child.
+[[Baʿshaʾ|Baʿshāʾ]] takes his place. At once, he has the whole family of [[Yarovʿam|Yāřovʿām]] killed: “*he left no one who breathes*” (*1 Kings* 15:29). The **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiyyāh]] had announced it to [[Yarovʿam|Yāřovʿām]]'s wife, the day she had come about her sick child.
 
-So the line of Yāřovʿām stops with his son. As for Gibbəthōn, another army of Yisřāʾél will camp before its walls many years later (*1 Kings* 16:15).
+So the line of [[Yarovʿam|Yāřovʿām]] stops with his son. As for [[Gibbeton|Gibbəthōn]], another army of [[Yisraʾel|Yisřāʾél]] will camp before its walls many years later (*1 Kings* 16:15).
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shūʿāʾ* / שׁוּעָא). No hay seguridad sobre el sentido de este nombre.
 
 ## Su hermana
 
-La lista de ʾĀshéř alinea decenas de hombres. En medio aparece una mujer: [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] tiene tres hijos, «*y Shūʿāʾ, su hermana*» (*1 Crónicas* 7:32).
+La lista de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] alinea decenas de hombres. En medio aparece una mujer: [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] tiene tres hijos, «*y Shūʿāʾ, su hermana*» (*1 Crónicas* 7:32).
 
-A otra mujer se la nombra en la misma lista, dos versículos más arriba: Sèřaḥ, la hija de ʾĀshéř (*1 Crónicas* 7:30). El libro no dice por qué quiso escribir precisamente esos dos nombres. No nombra ni marido ni hijos para Shūʿāʾ.
+A otra mujer se la nombra en la misma lista, dos versículos más arriba: [[Seraḥ|Sèřaḥ]], la hija de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Crónicas* 7:30). El libro no dice por qué quiso escribir precisamente esos dos nombres. No nombra ni marido ni hijos para Shūʿāʾ.
 
 ## Ver también
 

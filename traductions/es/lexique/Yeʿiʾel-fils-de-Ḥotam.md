@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל). No se sabe qué significa este nombre. Al final se reconoce **ʾÉl**, «Dios».
 
@@ -16,7 +16,7 @@
 
 El manuscrito hebreo guarda aquí una pequeña huella de trabajo. En la línea, el copista escribió Yəʿūʾél, tal como lo recibió. Pero la tradición pide leer Yəʿīʾél (*1 Crónicas* 11:44). Los separa una letra, una ו o una י.
 
-Yəʿīʾél vino a Dāwid con su hermano [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]]. Su padre es de ʿĂřoʿéř. Los dos están en la lista de los hombres fuertes.
+Yəʿīʾél vino a [[Dawid|Dāwid]] con su hermano [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]]. Su padre es de [[ʿAroʿer|ʿĂřoʿéř]]. Los dos están en la lista de los hombres fuertes.
 
 ## Ver también
 

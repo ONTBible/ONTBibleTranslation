@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Taḥath* / תַּחַת). En hebreo, la misma palabra significa «debajo», o «en lugar de». No se sabe si es el sentido del nombre.
 
@@ -15,7 +15,7 @@
 
 Unos padres pudieron dar este nombre a un hijo nacido después de la muerte de uno anterior. Es solo una suposición, y el texto no explica nada.
 
-Taḥath es de la tribu de Léwī. Desciende de Qořaḥ por su padre [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]] (*1 Crónicas* 6:9 (6:24)). Su nombre está en las dos listas de la familia, la que baja y la que sube desde Hémān, el cantor (*1 Crónicas* 6:22 (6:37)).
+Taḥath es de la tribu de [[Lewi|Léwī]]. Desciende de [[Qoraḥ|Qořaḥ]] por su padre [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]] (*1 Crónicas* 6:9 (6:24)). Su nombre está en las dos listas de la familia, la que baja y la que sube desde [[Heman-le-chanteur|Hémān]], el cantor (*1 Crónicas* 6:22 (6:37)).
 
 ## Ver también
 

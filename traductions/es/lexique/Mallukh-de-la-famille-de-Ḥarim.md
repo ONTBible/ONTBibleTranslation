@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mallūkh* / מַלּוּךְ) viene de *mālakh*, el verbo «reinar» en hebreo.
 
 ## Al lado de Ḥāřim, dos veces
 
-Mallūkh es el séptimo de los ocho hombres de Ḥāřim casados con extranjeras, después de [[Binyamin-de-la-famille-de-Ḥarim|Binyāmin]] (*Esdras* 10:32). Más tarde, el pueblo se compromete por escrito a no hacer más tales matrimonios (*Nehemías* 10:31 (10:30)). Entre los jefes que firman, se lee uno al lado del otro a [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] y Ḥāřim (*Nehemías* 10:28 (10:27)). ¿Es el primero el hombre de esta ficha? El texto no da ningún medio de saberlo.
+Mallūkh es el séptimo de los ocho hombres de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] casados con extranjeras, después de [[Binyamin-de-la-famille-de-Ḥarim|Binyāmin]] (*Esdras* 10:32). Más tarde, el pueblo se compromete por escrito a no hacer más tales matrimonios (*Nehemías* 10:31 (10:30)). Entre los jefes que firman, se lee uno al lado del otro a [[Mallukh-chef-du-peuple-qui-signe-l-engagement|Mallūkh]] y [[Ḥarim-chef-du-peuple-qui-signe-l-engagement|Ḥāřim]] (*Nehemías* 10:28 (10:27)). ¿Es el primero el hombre de esta ficha? El texto no da ningún medio de saberlo.
 
 ## El mismo nombre
 

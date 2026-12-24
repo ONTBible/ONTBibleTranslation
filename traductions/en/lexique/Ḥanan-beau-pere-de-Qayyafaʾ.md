@@ -7,21 +7,21 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן | *Annas* / Ἄννας). The Greek transcribes a Hebrew name. It means “kindly” and comes from *ḥānan*, to bend toward someone with kindness.
 
 ## One title for two men
 
-There is only one **kohén gādōl** at a time, the first of those who serve in the Temple. Yet *Luke* dates his story “*under the **kohén gādōl** Ḥānān and Qayyāfāʾ*” (*Luke* 3:2). He names two men. *Acts of the Apostles* 4:6 gives the title to Ḥānān alone. And *John* says that [[Qayafa|Qayyāfāʾ]] held the office “*that year*” (*John* 18:13). Ḥānān had held it before him, and he was still called by that title.
+There is only one **kohén gādōl** at a time, the first of those who serve in the Temple. Yet *Luke* dates his story “*under the **kohén gādōl** Ḥānān and [[Qayafa|Qayyāfāʾ]]*” (*Luke* 3:2). He names two men. *Acts of the Apostles* 4:6 gives the title to Ḥānān alone. And *John* says that [[Qayafa|Qayyāfāʾ]] held the office “*that year*” (*John* 18:13). Ḥānān had held it before him, and he was still called by that title.
 
 ## The first house, at night
 
-Yéshūaʿ is arrested in a garden. He is bound and led “*first to Ḥānān, for he was the father-in-law of Qayyāfāʾ*” (*John* 18:13). The **kohén gādōl** questions him about his disciples and about what he teaches. Judging by the rest of the story, this is probably Ḥānān. He then sends him, still bound, to Qayyāfāʾ (*John* 18:24).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is arrested in a garden. He is bound and led “*first to Ḥānān, for he was the father-in-law of [[Qayafa|Qayyāfāʾ]]*” (*John* 18:13). The **kohén gādōl** questions him about his disciples and about what he teaches. Judging by the rest of the story, this is probably Ḥānān. He then sends him, still bound, to [[Qayafa|Qayyāfāʾ]] (*John* 18:24).
 
 ## Facing Kéfāʾ and Yōḥānān
 
-Later, two disciples of Yéshūaʿ are arrested in their turn. Ḥānān presides, with his family. They are asked in whose name they healed a man (*Acts of the Apostles* 4:6-7).
+Later, two disciples of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] are arrested in their turn. Ḥānān presides, with his family. They are asked in whose name they healed a man (*Acts of the Apostles* 4:6-7).
 
 ## The same name
 

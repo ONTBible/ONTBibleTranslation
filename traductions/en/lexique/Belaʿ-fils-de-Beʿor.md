@@ -6,21 +6,21 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
-(*Bèlaʿ* / בֶּלַע). The same word means “what is swallowed”. We do not know whether that is the meaning of the name. A small town near the Salt Sea was also called Bèlaʿ (*Genesis* 14:2).
+(*Bèlaʿ* / בֶּלַע). The same word means “what is swallowed”. We do not know whether that is the meaning of the name. A small town near the Salt Sea was also called [[Belaʿ|Bèlaʿ]] (*Genesis* 14:2).
 
 ## The first mèlèkh of ʾĔdōm
 
-*Genesis* 36 contains a list of eight kings. It begins like this: “*These are the kings who reigned in the land of ʾĔdōm, before a **mèlèkh** reigned over the sons of Yisřāʾél*” (*Genesis* 36:31).
+*Genesis* 36 contains a list of eight kings. It begins like this: “*These are the kings who reigned in the land of [[ʾEdom|ʾĔdōm]], before a **mèlèkh** reigned over the sons of [[Yisraʾel|Yisřāʾél]]*” (*Genesis* 36:31).
 
-==Bèlaʿ is the first of all.== We know his father, [[Beʿor-pere-de-Belaʿ|Bəʿōř]], and his city, Dinhāvāh (*Genesis* 36:32). The Bible nowhere else speaks of this city, and we do not know where it was.
+==Bèlaʿ is the first of all.== We know his father, [[Beʿor-pere-de-Belaʿ|Bəʿōř]], and his city, [[Dinhavah|Dinhāvāh]] (*Genesis* 36:32). The Bible nowhere else speaks of this city, and we do not know where it was.
 
-The people of ʾĔdōm descend from ʿÉsāw, and Yisřāʾél from his twin Yaʿăqov. The cousins therefore had a king long before.
+The people of [[ʾEdom|ʾĔdōm]] descend from [[ʿEsaw|ʿÉsāw]], and [[Yisraʾel|Yisřāʾél]] from his twin [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. The cousins therefore had a king long before.
 
 ## A throne without an heir
 
-“*Bèlaʿ died*”, and [[Yovav-fils-de-Zeraḥ|Yōvāv]] reigned in his place (*Genesis* 36:33). Yōvāv has another father and comes from another city.
+“*Bèlaʿ died*”, and [[Yovav-fils-de-Zeraḥ|Yōvāv]] reigned in his place (*Genesis* 36:33). [[Yovav-fils-de-Zeraḥ|Yōvāv]] has another father and comes from another city.
 
 It goes on like this to the end of the list: no son in it ever succeeds his father. The text does not say how the new king was chosen. *1 Chronicles* 1:43-44 tells the same thing in the same words.
 

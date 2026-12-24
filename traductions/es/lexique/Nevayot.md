@@ -8,23 +8,23 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Nəvāyōth* / נְבָיוֹת). No se sabe qué significa este nombre.
 
 ## El primogénito
 
-Nəvāyōth es el «*primogénito de Yishmāʿéʾl*» (*Génesis* 25:13). Su padre, [[Yishmaʿeʾl|Yishmāʿéʾl]], es él mismo el primer hijo de [[ʾAvraham|ʾAvřāhām]]. Once hermanos siguen en la lista. Cada uno es el jefe de un pueblo.
+Nəvāyōth es el «*primogénito de [[Yishmaʿeʾl|Yishmāʿéʾl]]*» (*Génesis* 25:13). Su padre, [[Yishmaʿeʾl|Yishmāʿéʾl]], es él mismo el primer hijo de [[ʾAvraham|ʾAvřāhām]]. Once hermanos siguen en la lista. Cada uno es el jefe de un pueblo.
 
 ## El hermano de la novia
 
-[[ʾEdom|ʿÉsāw]] ha comprendido que sus mujeres de Kənaʿan desagradan a su padre Yitsḥāq. Va, pues, a casa de su tío Yishmāʿéʾl y toma por **ʾishshāh** a una hija de la familia: Maḥălath, «*la hermana de Nəvāyōth*» (*Génesis* 28:9).
+[[ʿEsaw|ʿÉsāw]] ha comprendido que sus mujeres de [[Kenaʿan|Kənaʿan]] desagradan a su padre [[Yitsḥaq|Yitsḥāq]]. Va, pues, a casa de su tío [[Yishmaʿeʾl|Yishmāʿéʾl]] y toma por **ʾishshāh** a una hija de la familia: [[Maḥalat-fille-de-Yishmaʿeʾl|Maḥălath]], «*la hermana de Nəvāyōth*» (*Génesis* 28:9).
 
-Más adelante, esa hija de Yishmāʿéʾl se llama Bāsəmath, pero sigue siendo «*la hermana de Nəvāyōth*» (*Génesis* 36:3). Es por su hermano mayor como se la sitúa, junto al nombre de su padre.
+Más adelante, esa hija de [[Yishmaʿeʾl|Yishmāʿéʾl]] se llama [[Maḥalat-fille-de-Yishmaʿeʾl|Bāsəmath]], pero sigue siendo «*la hermana de Nəvāyōth*» (*Génesis* 36:3). Es por su hermano mayor como se la sitúa, junto al nombre de su padre.
 
 ## Carneros para el altar
 
-Nəvāyōth se convierte en el nombre de una tribu de criadores de ganado. Cuando Yəshaʿyāhū habla de cómo se levantará de nuevo Yəřūshālayim, hace venir allí los rebaños de [[Qedar|Qédāř]], y luego «*los carneros de Nəvāyōth*» (*Isaías* 60:7). Suben al altar de **YHWH**, y son aceptados. A los dos primeros hijos de Yishmāʿéʾl se los nombra juntos una vez más.
+Nəvāyōth se convierte en el nombre de una tribu de criadores de ganado. Cuando [[Yeshaʿyahu|Yəshaʿyāhū]] habla de cómo se levantará de nuevo [[Yerushalayim|Yəřūshālayim]], hace venir allí los rebaños de [[Qedar|Qédāř]], y luego «*los carneros de Nəvāyōth*» (*Isaías* 60:7). Suben al altar de **YHWH**, y son aceptados. A los dos primeros hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]] se los nombra juntos una vez más.
 
 ## Ver también
 

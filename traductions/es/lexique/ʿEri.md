@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉřī* / עֵרִי). No se sabe qué significa este nombre. Se parece al verbo *ʿūř*, despertarse.
 
 ## En medio de los nombres que cambian
 
-Entre la lista de la partida hacia Mitsřayim y la del regreso, varios hijos de [[Gad-fils-de-Yaʿaqov|Gād]] cambiaron de nombre. El primero, Tsifyōn, pasa a ser Tsəfōn. El cuarto, ʾÈtsbōn, deja su lugar a ʾOznī.
+Entre la lista de la partida hacia [[Mitsrayim|Mitsřayim]] y la del regreso, varios hijos de [[Gad-fils-de-Yaʿaqov|Gād]] cambiaron de nombre. El primero, [[Tsifyon|Tsifyōn]], pasa a ser [[Tsifyon|Tsəfōn]]. El cuarto, [[ʾEtsbon-fils-de-Gad|ʾÈtsbōn]], deja su lugar a [[ʾEtsbon-fils-de-Gad|ʾOznī]].
 
-ʿÉřī, en cambio, conserva el mismo nombre y el mismo rango, el quinto (*Génesis* 46:16; *Números* 26:16). Sus descendientes forman un clan, contado con los demás a orillas del Yařdén. Ningún versículo cuenta su vida.
+ʿÉřī, en cambio, conserva el mismo nombre y el mismo rango, el quinto (*Génesis* 46:16; *Números* 26:16). Sus descendientes forman un clan, contado con los demás a orillas del [[Yarden|Yařdén]]. Ningún versículo cuenta su vida.
 
 ## Ver también
 

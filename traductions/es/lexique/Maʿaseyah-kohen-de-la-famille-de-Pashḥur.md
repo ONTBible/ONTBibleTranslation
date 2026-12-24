@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Una familia numerosa
 
-Los hijos de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] que volvieron de Bāvèl con el primer grupo eran 1 247: la mayor familia de **kohănīm** (*Esdras* 2:38). En tiempos de ʿÈzřāʾ, seis de ellos tienen una mujer extranjera. Maʿăséyāh es el segundo, entre [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] y [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]] (*Esdras* 10:22).
+Los hijos de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] que volvieron de [[Bavel|Bāvèl]] con el primer grupo eran 1 247: la mayor familia de **kohănīm** (*Esdras* 2:38). En tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], seis de ellos tienen una mujer extranjera. Maʿăséyāh es el segundo, entre [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay]] y [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]] (*Esdras* 10:22).
 
 Seis entre más de mil: la lista solo toca a una pequeña parte de las familias.
 

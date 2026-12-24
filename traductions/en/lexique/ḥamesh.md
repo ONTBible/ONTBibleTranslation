@@ -9,34 +9,36 @@
 
 ## Five has two forms
 
-In English, “five” never changes. In Hebrew, it has a masculine and a feminine:
+Five years, five men: in English, “five” never changes. In Hebrew it does, because every Hebrew noun is either masculine or feminine, and the number has to take that into account. This is grammar, and it applies to things as well as people. A year, for instance, is feminine.
+
+So “five” has two forms:
 
 - *ḥāmésh* (חָמֵשׁ), the bare form;
 - *ḥămishshāh* (חֲמִשָּׁה), the form that ends in *-āh*.
 
-In Hebrew, the ending *-āh* is the ordinary mark of the feminine. So we expect *ḥămishshāh* before a feminine noun. ==It is the opposite.==
+In Hebrew, *-āh* is the usual mark of the feminine. You would expect *ḥămishshāh* in front of a feminine noun. ==It is the other way around.==
 
-- *ḥāmésh shānīm*, “five years” (Genesis 5:6). *Shānāh*, the year, is a ==feminine== noun, and the number is bare.
+- *ḥāmésh shānīm*, “five years” (Genesis 5:6). *Shānāh*, the year, is ==feminine==, and the number is bare.
 - *ḥămishshāh ʾănāshīm*, “five men” (Genesis 47:2). The noun is ==masculine==, and the number carries the *-āh*.
 
-## How far this crossing goes
+## How far this swap goes
 
-It holds ==from three to ten==. One and two agree as we would expect: *ʾèḥād* in the masculine, *ʾaḥath* in the feminine.
+It holds ==from three to ten==. One and two behave as you would expect: *ʾèḥād* in the masculine, *ʾaḥath* in the feminine.
 
-The rule is solid. In the Hebrew text, “five” is followed 144 times by a counted thing whose gender is clear. ==All 144 follow it==, half on one side, half on the other. So when you see a number in *-āh* before a masculine noun, it is not a mistake of the scribe: it is the language.
+The rule is solid. In the Hebrew text, “five” is followed 144 times by something counted whose gender is clear. ==All 144 follow the rule==, half on one side and half on the other. So when you see a number in *-āh* in front of a masculine noun, the scribe has not made a mistake. That is how the language works.
 
 ## Why?
 
-We do not know for certain. The other Semitic languages do the same thing, which means that the habit is very old. The grammarians have proposed two paths.
+We do not know for certain. The other Semitic languages do the same thing, so the habit must be very old. The grammarians have suggested two ways it could have begun.
 
-- ==The first.== The number was at the start a feminine noun, “a fivesome of men”, as we say “a dozen”. The short form would have come later, for the feminine nouns.
-- ==The second.== The short form would be the first, and it was used for everything. The long form would then have been added before the masculine nouns.
+- ==The first.== The number started out as a feminine noun, “a fivesome of men”, a little like our “dozen”. The short form would have come later, for the feminine nouns.
+- ==The second.== The short form came first, and it was used for everything. The long form would then have been added in front of the masculine nouns.
 
-Neither of the two is proven.
+Neither has been proven.
 
 ## “Five of”
 
-When the number attaches itself to what it counts, *ḥămishshāh* becomes *ḥăméshèth*, “five of”. This is ==the construct state==, the form that a Hebrew noun takes when it leans on the next one.
+When the number leans directly on what it counts, *ḥămishshāh* becomes *ḥăméshèth*, “five of”. This is called ==the construct state==: the form a Hebrew noun takes when it is tied to the one that follows. English needs the little word “of”. Hebrew changes the first noun instead.
 
 ## How we know this
 

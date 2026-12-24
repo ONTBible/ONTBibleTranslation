@@ -6,13 +6,13 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yōʾél* / יוֹאֵל) significa «**YHWH** es Dios». *Yō* es una forma corta de **YHWH**.
 
 ## Dieciséis días de trabajo
 
-Yōʾél es un hombre de Léwī de la rama de Qəhāth, la que llevaba en otro tiempo los objetos del santuario en el desierto. Es el segundo de los catorce voluntarios (*2 Crónicas* 29:12). El trabajo empieza el primer día del primer mes. Hacen falta ocho días para llegar al pórtico del Templo, y luego otros ocho para la casa misma. ==El día dieciséis, todo está terminado== (*2 Crónicas* 29:17).
+Yōʾél es un hombre de [[Lewi|Léwī]] de la rama de [[Qehat|Qəhāth]], la que llevaba en otro tiempo los objetos del santuario en el desierto. Es el segundo de los catorce voluntarios (*2 Crónicas* 29:12). El trabajo empieza el primer día del primer mes. Hacen falta ocho días para llegar al pórtico del Templo, y luego otros ocho para la casa misma. ==El día dieciséis, todo está terminado== (*2 Crónicas* 29:17).
 
 ## Ver también
 

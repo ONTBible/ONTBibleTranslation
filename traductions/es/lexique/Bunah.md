@@ -7,13 +7,13 @@
 - *u*: como en «luna».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Būnāh* / בּוּנָה). El nombre significa «inteligencia». Viene del verbo *bīn*, saber distinguir una cosa de otra.
 
 ## El segundo hijo
 
-[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] es el hijo mayor de Ḥètsřōn. En su casa, Būnāh viene justo después de [[Ram-fils-de-Yeraḥmeʾel|Řām]], el primogénito (*1 Crónicas* 2:25). Los hijos de Řām son nombrados dos versículos más adelante. Con Būnāh, la lista se detiene en él, sin decir si tuvo hijos. Su nombre solo se lee en este lugar de la Biblia.
+[[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] es el hijo mayor de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. En su casa, Būnāh viene justo después de [[Ram-fils-de-Yeraḥmeʾel|Řām]], el primogénito (*1 Crónicas* 2:25). Los hijos de [[Ram-fils-de-Yeraḥmeʾel|Řām]] son nombrados dos versículos más adelante. Con Būnāh, la lista se detiene en él, sin decir si tuvo hijos. Su nombre solo se lee en este lugar de la Biblia.
 
 ## Ver también
 

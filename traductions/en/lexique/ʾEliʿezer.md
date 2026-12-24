@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר), from **ʾÉl** and from *ʿézèř* (עֵזֶר), help. ==My **ʾÉl** is my help.== The Bible itself explains this name, about another man, a son of [[Mosheh|Moshèh]]: “*for the **ʾĔlohīm** of my father came to my help*” (*Exodus* 18:4).
 
@@ -24,9 +24,9 @@ The answer comes in the next verse: “*that one will not inherit from you*”. 
 
 ## A damaged sentence
 
-Between the two, there are a few words that no one really knows how to read: *bèn mèshèq béthī hūʾ Dammèsèq ʾĔlīʿèzèř*. Roughly: “*the son of… of my house, it is [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř*”. The word *mèshèq* is found nowhere else.
+Between the two, there are a few words that no one really knows how to read: *bèn mèshèq béthī hūʾ [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř*. Roughly: “*the son of… of my house, it is [[Dammeseq|Dammèsèq]] ʾĔlīʿèzèř*”. The word *mèshèq* is found nowhere else.
 
-He has been made into a steward, come from Damascus. ==It is a good guess, not what is written.== He is also often recognized in the old servant who goes off to look for an **ʾishshāh** for [[Yitsḥāq]], in chapter 24. But there, the story only calls him “*the servant*”, and never gives his name.
+He has been made into a steward, come from [[Dammeseq|Dammèsèq]]. ==It is a good guess, not what is written.== He is also often recognized in the old servant who goes off to look for an **ʾishshāh** for [[Yitsḥāq]], in chapter 24. But there, the story only calls him “*the servant*”, and never gives his name.
 
 ## See also
 

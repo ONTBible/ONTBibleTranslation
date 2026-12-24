@@ -9,7 +9,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāhū* / שְׁפַטְיָהוּ) means “**YHWH** has judged”, in the sense that he gives someone justice.
 
@@ -17,7 +17,7 @@
 
 Shəfatyāhū ends the list of the six brothers of [[Yoram-fils-de-Yehoshafat|Yəhōřām]] (*2 Chronicles* 21:2). Their father, [[Yehoshafat|Yəhōshāfāt]], had planned a share for each: the kingdom for the eldest, riches and fortified cities for the younger ones.
 
-This division does not protect them. Yəhōřām has them all killed, once his power is secure (*2 Chronicles* 21:4). He reigns only eight years, and he dies of a disease of the bowels (*2 Chronicles* 21:18-20).
+This division does not protect them. [[Yoram-fils-de-Yehoshafat|Yəhōřām]] has them all killed, once his power is secure (*2 Chronicles* 21:4). He reigns only eight years, and he dies of a disease of the bowels (*2 Chronicles* 21:18-20).
 
 ## See also
 

@@ -4,15 +4,15 @@
 
 *mahl-KEE* — the stress is on *KEE*.
 
-## The shém
+## The **Shém**
 
 (*Malkī* / מַלְכִּי | *Melkhi* / Μελχί). This Hebrew name, written here in the Greek way, means “my king”. In it you can recognize **mèlèkh**, the king.
 
 ## “My king”, in a family without a throne
 
-Malkī is the son of [[Ianna]] and the father of [[Lewi-fils-de-Malki|Léwī]] (*Luke* 3:24). The list places him among the descendants of Dāwid.
+Malkī is the son of [[Ianna]] and the father of [[Lewi-fils-de-Malki|Léwī]] (*Luke* 3:24). The list places him among the descendants of [[Dawid|Dāwid]].
 
-In his time, no one from this family reigns anymore. The last **mèlèkh** of the house of Dāwid fell centuries earlier, when Bāvèl took Yəřūshālayim. The text does not say which king those who chose this name were thinking of. [[Malki-fils-d-Addi|Another Malkī]] appears higher up in the same list.
+In his time, no one from this family reigns anymore. The last **mèlèkh** of the house of [[Dawid|Dāwid]] fell centuries earlier, when [[Bavel|Bāvèl]] took [[Yerushalayim|Yəřūshālayim]]. The text does not say which king those who chose this name were thinking of. [[Malki-fils-d-Addi|Another Malkī]] appears higher up in the same list.
 
 ## See also
 

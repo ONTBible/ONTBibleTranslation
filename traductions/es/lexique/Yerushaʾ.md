@@ -10,7 +10,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yəřūshāʾ* / יְרוּשָׁא). El nombre significa «tomada en posesión», y quizá «casada». *2 Crónicas* 27:1 lo escribe con una *hé* al final.
 

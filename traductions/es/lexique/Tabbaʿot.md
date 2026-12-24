@@ -8,13 +8,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *bb*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Tabbāʿōth* / טַבָּעוֹת) significa «anillos». Es la palabra empleada para los cuatro anillos de oro del arca sagrada, en el desierto (*Éxodo* 25:12).
 
 ## Una familia al servicio del templo
 
-Los hijos de Tabbāʿōth son *nəthīnīm*, «dados»: familias unidas al templo para ayudar a los Ləwiyyim. Vuelven de Bāvèl con la primera caravana. La de Tabbāʿōth es la tercera, justo detrás de la de [[Ḥasufaʾ|Ḥăsūfāʾ]] (*Esdras* 2:43; *Nehemías* 7:46). Más tarde, una orden del rey de Pāřas dispensa a estos servidores de todo impuesto, como a los **kohănīm** (*Esdras* 7:24).
+Los hijos de Tabbāʿōth son [[Netinim|nəthīnīm]], «dados»: familias unidas al templo para ayudar a los [[Lewi|Ləwiyyim]]. Vuelven de [[Bavel|Bāvèl]] con la primera caravana. La de Tabbāʿōth es la tercera, justo detrás de la de [[Ḥasufaʾ|Ḥăsūfāʾ]] (*Esdras* 2:43; *Nehemías* 7:46). Más tarde, una orden del rey de [[Paras|Pāřas]] dispensa a estos servidores de todo impuesto, como a los **kohănīm** (*Esdras* 7:24).
 
 ## Cómo lo sabemos
 

@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor».
 
 ## Hacia el final de la vuelta
 
-La lista de los constructores ha dado casi toda la vuelta a Yəřūshālayim. Solo quedan algunos tramos antes de la Puerta de las Ovejas, de donde había salido. Ḥănanyāh repara uno con [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] (*Nehemías* 3:30). Su vecino es [[Meshullam-fils-de-Berekhyah|Məshullām]], que trabaja delante de su sala. El texto dice «*un segundo tramo*». Así que quizá Ḥănanyāh ya había trabajado en otro lugar. Un [[Ḥananyah-le-parfumeur|Ḥănanyāh]] figura mucho más arriba en la lista, pero se lo presenta como perfumista, sin nombre de padre.
+La lista de los constructores ha dado casi toda la vuelta a [[Yerushalayim|Yəřūshālayim]]. Solo quedan algunos tramos antes de la Puerta de las Ovejas, de donde había salido. Ḥănanyāh repara uno con [[Ḥanun-sixieme-fils-de-Tsalaf|Ḥānūn]] (*Nehemías* 3:30). Su vecino es [[Meshullam-fils-de-Berekhyah|Məshullām]], que trabaja delante de su sala. El texto dice «*un segundo tramo*». Así que quizá Ḥănanyāh ya había trabajado en otro lugar. Un [[Ḥananyah-le-parfumeur|Ḥănanyāh]] figura mucho más arriba en la lista, pero se lo presenta como perfumista, sin nombre de padre.
 
 ## Ver también
 

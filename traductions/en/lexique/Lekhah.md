@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Lékhāh* / לֵכָה). We do not know where this name comes from. In Hebrew, the same word can mean “go!”.
 
 ## A village that cannot be found
 
-“*[[ʿEr-fils-de-Shelah|ʿÉř]], father of Lékhāh*”: next to him, a brother is “*father of [[Mareshah-fils-de-Laʿdah|Māřéshāh]]*”, and Māřéshāh is a well-known town (*1 Chronicles* 4:21). So Lékhāh is very probably a place too, founded by the family of [[Shelah|Shélāh]]. But no other text in the Bible names it. We cannot place it on a map.
+“[[ʿEr-fils-de-Shelah|ʿÉř]]*, father of Lékhāh*”: next to him, a brother is “*father of [[Mareshah-fils-de-Laʿdah|Māřéshāh]]*”, and [[Mareshah-ville-de-Yehudah|Māřéshāh]] is a well-known town (*1 Chronicles* 4:21). So Lékhāh is very probably a place too, founded by the family of [[Shelah|Shélāh]]. But no other text in the Bible names it. We cannot place it on a map.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂnīʿām* / אֲנִיעָם). El nombre significa «queja del pueblo»: el grito de gente que sufre.
 
 ## Un nombre sombrío, sin historia
 
-ʾĂnīʿām es el último de los cuatro hijos de [[Shemidaʿ|Shəmīdāʿ]], en la tribu de Mənashshèh (*1 Crónicas* 7:19). Un nombre así hace pensar en una desgracia en el momento de su nacimiento. Pero el libro no habla de ello. Escribe los cuatro nombres en una sola línea y pasa a la tribu de ʾÈfřayim.
+ʾĂnīʿām es el último de los cuatro hijos de [[Shemidaʿ|Shəmīdāʿ]], en la tribu de [[Menashsheh|Mənashshèh]] (*1 Crónicas* 7:19). Un nombre así hace pensar en una desgracia en el momento de su nacimiento. Pero el libro no habla de ello. Escribe los cuatro nombres en una sola línea y pasa a la tribu de [[ʾEfrayim|ʾÈfřayim]].
 
 ## Ver también
 

@@ -10,13 +10,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*ʿAqqūv* / עַקּוּב) may come from *ʿāqav*, to grab by the heel, the verb that is also heard in the name of Yaʿăqov.
+(*ʿAqqūv* / עַקּוּב) may come from *ʿāqav*, to grab by the heel, the verb that is also heard in the name of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Present here, missing there
 
-The sons of ʿAqqūv are servants of the temple, counted at the return from Bāvèl after those of [[Levanah|Ləvānāh]] and [[Ḥagavah|Ḥăgāvāh]] (*Ezra* 2:45). When *Nehemiah* copies the list, they are no longer there (*Nehemiah* 7:48). The copyist's eye may have skipped a line. Three verses earlier, some gatekeepers descend from another [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] (*Ezra* 2:42). The book counts them separately.
+The sons of ʿAqqūv are servants of the temple, counted at the return from [[Bavel|Bāvèl]] after those of [[Levanah|Ləvānāh]] and [[Ḥagavah|Ḥăgāvāh]] (*Ezra* 2:45). When *Nehemiah* copies the list, they are no longer there (*Nehemiah* 7:48). The copyist's eye may have skipped a line. Three verses earlier, some gatekeepers descend from another [[ʿAqquv-chef-d-une-famille-de-portiers|ʿAqqūv]] (*Ezra* 2:42). The book counts them separately.
 
 ## The same name
 

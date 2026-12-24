@@ -7,17 +7,17 @@
 - *h*: a real breath, as in “house”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Hémān* / הֵימָן). The name means “faithful”.
 
 ## A wise man known to all
 
-Hémān is the second of the four wise men with whom [[Shelomoh|Shəlomoh]] is compared (*1 Kings* 5:11 (4:31)). His neighbor in the list is [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. A [[Heman-le-chanteur|Hémān]] is also a singer in Dāwid's time, but his father is called Yōʾél.
+Hémān is the second of the four wise men with whom [[Shelomoh|Shəlomoh]] is compared (*1 Kings* 5:11 (4:31)). His neighbor in the list is [[ʾEtan-l-ʾEzraḥi|ʾÉthān]]. A [[Heman-le-chanteur|Hémān]] is also a singer in [[Dawid|Dāwid]]'s time, but his father is called [[Yoʾel-fils-de-Shemuʾel|Yōʾél]].
 
 ## The psalm of the night
 
-Psalm 88 is given to “*Hémān the ʾÈzřāḥī*” (*Psalms* 88:1). It is one of the darkest in the Bible. Someone cries out day and night to **YHWH**: “*my **nèfèsh** has had its fill of misfortunes*” (*Psalms* 88:4 (88:3)). His friends have gone far from him. ==The last word of the psalm is “darkness”.==
+Psalm 88 is given to “*Hémān the [[ʾEzraḥi|ʾÈzřāḥī]]*” (*Psalms* 88:1). It is one of the darkest in the Bible. Someone cries out day and night to **YHWH**: “*my **nèfèsh** has had its fill of misfortunes*” (*Psalms* 88:4 (88:3)). His friends have gone far from him. ==The last word of the psalm is “darkness”.==
 
 ## See also
 

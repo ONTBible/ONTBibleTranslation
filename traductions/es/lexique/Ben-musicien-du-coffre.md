@@ -6,13 +6,13 @@
 
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Bén* / בֵּן) significa «hijo». Es una de las palabras más corrientes del hebreo.
 
 ## ¿Un hombre, o una palabra de más?
 
-Para acompañar el arca de **YHWH**, los Ləwiyyim eligen músicos. Bén es nombrado justo después de [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] (*1 Crónicas* 15:18). Pero «hijo» pide de ordinario el nombre de un padre, y aquí no sigue nada. Dos versículos más adelante, los mismos músicos vuelven con sus instrumentos, y Bén ya no está (*1 Crónicas* 15:20-21). ==El texto quizá perdió un nombre: Zəkhařyāhū, hijo de alguien.== Bén no sería entonces una persona.
+Para acompañar el arca de **YHWH**, los [[Lewi|Ləwiyyim]] eligen músicos. Bén es nombrado justo después de [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] (*1 Crónicas* 15:18). Pero «hijo» pide de ordinario el nombre de un padre, y aquí no sigue nada. Dos versículos más adelante, los mismos músicos vuelven con sus instrumentos, y Bén ya no está (*1 Crónicas* 15:20-21). ==El texto quizá perdió un nombre: [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], hijo de alguien.== Bén no sería entonces una persona.
 
 ## Cómo lo sabemos
 

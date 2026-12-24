@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor». Yāh, al final, es una forma corta de **YHWH**.
 
 ## Las llaves de la ciudad
 
-La muralla de Yəřūshālayim está en pie y las puertas están puestas. Ahora hace falta alguien para guardar la ciudad. Nəḥèmyāh elige a dos hombres: su hermano [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], y Ḥănanyāh, **sař** de la fortaleza, el que la manda.
+La muralla de [[Yerushalayim|Yəřūshālayim]] está en pie y las puertas están puestas. Ahora hace falta alguien para guardar la ciudad. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] elige a dos hombres: su hermano [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], y Ḥănanyāh, **sař** de la fortaleza, el que la manda.
 
 Da sus razones: es un hombre de verdad, que teme a **ʾĔlohīm** «*más que muchos*» (*Nehemías* 7:2). La consigna es precisa. No se abren las puertas antes de que caliente el sol, y los habitantes montan guardia, cada uno delante de su casa (*Nehemías* 7:3).
 

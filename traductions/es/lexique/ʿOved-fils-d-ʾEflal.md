@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿŌvéd* / עוֹבֵד). El nombre significa «el que sirve», en el sentido de servir a Dios.
 
 ## El mismo nombre que el abuelo del rey
 
-[[ʿOved|Otro ʿŌvéd]], el hijo de Řūth y de Boʿaz, es el abuelo de Dāwid. También él es de la tribu de Yəhūdāh, y se lo nombra en el mismo capítulo (*1 Crónicas* 2:12).
+[[ʿOved|Otro ʿŌvéd]], el hijo de Řūth y de Boʿaz, es el abuelo de Dāwid. También él es de la tribu de [[Yehudah|Yəhūdāh]], y se lo nombra en el mismo capítulo (*1 Crónicas* 2:12).
 
-Este pertenece a otra rama, la de Yəřaḥməʾél. Desciende de Yařḥāʿ, un hombre que estaba al servicio en casa de su suegro. La palabra «servir» es la misma en hebreo. Su padre es [[ʾEflal|ʾÈflāl]], su hijo [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Crónicas* 2:37-38).
+Este pertenece a otra rama, la de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]. Desciende de Yařḥāʿ, un hombre que estaba al servicio en casa de su suegro. La palabra «servir» es la misma en hebreo. Su padre es [[ʾEflal|ʾÈflāl]], su hijo [[Yehuʾ-fils-d-ʿOved|Yéhūʾ]] (*1 Crónicas* 2:37-38).
 
 ## Ver también
 

@@ -8,11 +8,11 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Dammèsèq* / דַּמֶּשֶׂק), ==Damasco==. Cuando la palabra cae en una pausa de la frase, su vocal se alarga y se dice *Dammèsèq*. ¿De dónde viene el nombre? Se ignora: es más viejo que los textos que lo llevan.
+(*Dammèsèq* / דַּמֶּשֶׂק), ==Damasco==. Cuando la palabra cae en una pausa de la frase, su vocal se alarga y se dice *Dammāsèq*. ¿De dónde viene el nombre? Se ignora: es más viejo que los textos que lo llevan.
 
-La ciudad está construida en un oasis, al borde del desierto. Dos ríos la hacen vivir, y un general arameo está tan orgulloso de ellos que los prefiere a todas las aguas de Yisřāʾél (*2 Reyes* 5:12). Un rey de Egipto, Tutmosis III, la nombra ya en el siglo XV antes de nuestra era.
+La ciudad está construida en un oasis, al borde del desierto. Dos ríos la hacen vivir, y un general arameo está tan orgulloso de ellos que los prefiere a todas las aguas de [[Yisraʾel|Yisřāʾél]] (*2 Reyes* 5:12). Un rey de [[Mitsrayim|Mitsřayim]], Tutmosis III, la nombra ya en el siglo XV antes de nuestra era.
 
 ## Dos veces en el Génesis
 
@@ -20,7 +20,7 @@ Solo aparece dos veces en este libro, y siempre de lejos.
 
 La primera es una distancia: [[ʾAvřām]] persigue a los reyes hasta [[Ḥōvāh]], al septentrión de Dammèsèq (*Génesis* 14:15). La segunda es un nombre en una queja: el que podría heredar de él es «*Dammèsèq [[ʾĔlīʿèzèř]]*» (15:2).
 
-Más tarde, se convierte en la cabeza de un reino. «*La cabeza de [[ʾĂřām]] es Dammèsèq*» (*Isaías* 7:8). Sus reyes hacen la guerra a Yisřāʾél, luego tratados con él, y se llega a ver un mercado de Yisřāʾél en sus calles (*1 Reyes* 20:34).
+Más tarde, se convierte en la cabeza de un reino. «*La cabeza de [[ʾĂřām]] es Dammèsèq*» (*Isaías* 7:8). Sus reyes hacen la guerra a [[Yisraʾel|Yisřāʾél]], luego tratados con él, y se llega a ver un mercado de [[Yisraʾel|Yisřāʾél]] en sus calles (*1 Reyes* 20:34).
 
 ## Ver también
 

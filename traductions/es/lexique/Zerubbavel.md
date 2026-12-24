@@ -10,19 +10,19 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *bb*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Zəřubbāvèl* / זְרֻבָּבֶל) — un nombre ==venido de la lengua de [[Bāvèl]]==. En acadio, *zēr Bābili* significa ==semilla de Bāvèl==. Su nombre dice dónde se encontraba su familia cuando nació. Un oído hebreo oye en él enseguida *zèřaʿ*, la semilla, y Bāvèl: el linaje de [[Dāwid]] continúa, ==pero es allí donde germinó==.
+(*Zəřubbāvèl* / זְרֻבָּבֶל) — un nombre ==venido de la lengua de [[Bāvèl]]==. En acadio, *zēr Bābili* significa ==semilla de [[Bavel|Bāvèl]]==. Su nombre dice dónde se encontraba su familia cuando nació. Un oído hebreo oye en él enseguida *zèřaʿ*, la semilla, y [[Bavel|Bāvèl]]: el linaje de [[Dāwid]] continúa, ==pero es allí donde germinó==.
 
 ## De dónde viene
 
-Es de la casa de [[Dāwid]]: nieto de Yəkhonyāh, el rey llevado al exilio (*1 Crónicas* 3:17-19). Dos genealogías no dicen exactamente lo mismo. *Esdras* y *Hageo* lo llaman ==hijo de Shəʾaltīʾél== (*Esdras* 3:2; *Ageo* 1:1); *1 Crónicas* 3:19 lo llama ==hijo de Pədāyāh==, hermano de Shəʾaltīʾél. El texto conserva las dos, y no las concilia.
+Es de la casa de [[Dāwid]]: nieto de [[Yehoyakhin|Yəkhonyāh]], el rey llevado al exilio (*1 Crónicas* 3:17-19). Dos genealogías no dicen exactamente lo mismo. *Esdras* y *Hageo* lo llaman ==hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]]== (*Esdras* 3:2; *Ageo* 1:1); *1 Crónicas* 3:19 lo llama ==hijo de [[Pedayah-pere-de-Zerubbavel|Pədāyāh]]==, hermano de [[Sheʾaltiʾel|Shəʾaltīʾél]]. El texto conserva las dos, y no las concilia.
 
-*Hageo* le da un título: ==*paḥath Yəhūdāh*, gobernador de Yəhūdāh== (1:1). La palabra *pèḥāh* viene del acadio; los libros de la época persa la emplean para los gobernadores del rey.
+*Hageo* le da un título: ==*paḥath [[Yehudah|Yəhūdāh]]*, gobernador de [[Yehudah|Yəhūdāh]]== (1:1). La palabra *pèḥāh* viene del acadio; los libros de la época persa la emplean para los gobernadores del rey.
 
 ## El regreso
 
-Vuelve con los primeros, después del decreto de [[Kōřèsh]] (*Esdras* 1:1; 2:2). Antes que los muros, antes que la casa, reconstruye ==el altar==, con Yéshūaʿ el **kohén**, para ofrecer en él las **ʿoloth** (3:2).
+Vuelve con los primeros, después del decreto de [[Kōřèsh]] (*Esdras* 1:1; 2:2). Antes que los muros, antes que la casa, reconstruye ==el altar==, con [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]] el **kohén**, para ofrecer en él las **ʿoloth** (3:2).
 
 Luego se ponen los cimientos. Muchos gritan de alegría. Los viejos, ==los que habían visto la primera casa==, lloran a grandes voces. ==Y el pueblo no podía distinguir el grito de alegría del ruido del llanto==, y el sonido se oía de lejos (*Esdras* 3:12-13).
 
@@ -40,7 +40,7 @@ Luego una pregunta: ==¿quién ha despreciado, pues, el día de las cosas peque�
 
 [[Ḥaggai|Ḥaggay]] termina hablando de él: «*en aquel día te tomaré, Zəřubbāvèl… mi servidor, y haré de ti como un sello, porque te he elegido*» (*Ageo* 2:23). *Te tomaré*: el verbo es **lāqaḥ**.
 
-La palabra *sello* tiene una historia en su familia. A su abuelo Konyāhū, **YHWH** le había dicho: «*aunque fueras el sello de mi mano derecha, te arrancaría de ella*» (*Jeremías* 22:24). El sello quitado al abuelo se pone sobre el nieto. *Hageo* no cita a *Jeremías*; es la misma palabra.
+La palabra *sello* tiene una historia en su familia. A su abuelo [[Yehoyakhin|Konyāhū]], **YHWH** le había dicho: «*aunque fueras el sello de mi mano derecha, te arrancaría de ella*» (*Jeremías* 22:24). El sello quitado al abuelo se pone sobre el nieto. *Hageo* no cita a *Jeremías*; es la misma palabra.
 
 Y luego el texto calla. Cuando la casa queda acabada, el sexto año de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] (*Esdras* 6:15), ==su nombre ya no está==. El relato lo nombró por última vez en *Esdras* 5:2. No se sabe qué fue de él.
 

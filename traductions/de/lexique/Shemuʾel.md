@@ -9,7 +9,7 @@
 - *u*: wie in „gut“.
 - *ʾ*: ein kleiner Stopp der Stimme, wie zwischen *be* und *achten* in „beachten“.
 
-## Der shém
+## Der **Shém**
 
 (*Shəmūʾél* / שְׁמוּאֵל) — Samuel in unseren Bibeln. Der Name endet auf **ʾÉl**. Der Anfang lässt sich auf mehrere Arten lesen, und die ONT legt sich nicht fest:
 
@@ -17,26 +17,26 @@
 - *shāmaʿ* und **ʾÉl**: ==**ʾÉl** hat gehört==, wie im Namen von [[Yishmaʿeʾl|Yishmāʿéʾl]], von dem dieser hier eine verkürzte Form wäre;
 - die Erklärung, die seine Mutter gibt: „*denn von **YHWH** habe ich ihn erbeten*“ — *shəʾiltīw*, vom Verb *shāʾal* (שָׁאַל), bitten (*1. Samuel* 1:20).
 
-Die dritte Lesart ist die des Textes, und sie überrascht: *shāʾal* klingt weniger nach *Shəmūʾél* als nach ==[[Shaʾul-fils-de-Qish|Shāʾūl]]==, *der, der erbeten wurde*. Und als seine Mutter ihn in Shiloh lässt, spricht sie den Namen selbst aus: Das Kind ist *shāʾūl* für **YHWH** (*1. Samuel* 1:28). Es ist genau das Wort des **mèlèkh**, den das Kind eines Tages salben wird. Die Erzählung sagt nichts dazu.
+Die dritte Lesart ist die des Textes, und sie überrascht: *shāʾal* klingt weniger nach *Shəmūʾél* als nach ==[[Shaʾul-fils-de-Qish|Shāʾūl]]==, *der, der erbeten wurde*. Und als seine Mutter ihn in [[Shiloh]] lässt, spricht sie den Namen selbst aus: Das Kind ist *shāʾūl* für **YHWH** (*1. Samuel* 1:28). Es ist genau das Wort des **mèlèkh**, den das Kind eines Tages salben wird. Die Erzählung sagt nichts dazu.
 
 ## Was der Text daraus macht
 
-Ein Kind wird in [[Shiloh]] gelassen, im Haus von **YHWH**, bei dem **kohén** ʿÉlī. Seine Mutter hat es dort ==ausgeliehen==: „*Er ist* shāʾūl *für **YHWH***“ (*1. Samuel* 1:28). Jedes Jahr, wenn sie hinaufgeht, bringt sie ihm einen kleinen Mantel, den sie mit ihren eigenen Händen gemacht hat — einen *məʿīl* (*1. Samuel* 2:19). Dieser Mantel begleitet ihn sein ganzes Leben, und die Erzählung verliert ihn nicht aus den Augen.
+Ein Kind wird in [[Shiloh]] gelassen, im Haus von **YHWH**, bei dem **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]]. Seine Mutter hat es dort ==ausgeliehen==: „*Er ist* shāʾūl *für **YHWH***“ (*1. Samuel* 1:28). Jedes Jahr, wenn sie hinaufgeht, bringt sie ihm einen kleinen Mantel, den sie mit ihren eigenen Händen gemacht hat — einen *məʿīl* (*1. Samuel* 2:19). Dieser Mantel begleitet ihn sein ganzes Leben, und die Erzählung verliert ihn nicht aus den Augen.
 
 - [[Shaʾul-fils-de-Qish|Shāʾūl]] ist gerade verworfen worden. Shəmūʾél wendet sich zum Gehen; der **mèlèkh** greift nach dem Zipfel seines *məʿīl*, und der reißt ab. Shəmūʾél macht daraus ein Wort: **YHWH** hat das Königtum von dir heruntergerissen (*1. Samuel* 15:27-28).
-- Nach seinem Tod lässt in ʿEn-Dor eine Frau jemanden aus der Erde heraufsteigen. [[Shaʾul-fils-de-Qish|Shāʾūl]] fragt, wie er aussieht. „*Ein alter Mann steigt herauf, eingehüllt in einen* məʿīl“ — und Shāʾūl weiß, dass er es ist (*1. Samuel* 28:14).
+- Nach seinem Tod lässt in [[ʿEn-Dor|ʿÉn-Dōř]] eine Frau jemanden aus der Erde heraufsteigen. [[Shaʾul-fils-de-Qish|Shāʾūl]] fragt, wie er aussieht. „*Ein alter Mann steigt herauf, eingehüllt in einen* məʿīl“ — und [[Shaʾul-fils-de-Qish|Shāʾūl]] weiß, dass er es ist (*1. Samuel* 28:14).
 
 Das Kindergewand, das seine Mutter nähte, ist zu dem geworden, ==woran man ihn erkennt==.
 
-Seine erste Vision lässt ihn allein mit dem, was er gehört hat. In der Nacht gerufen, ist er zu ʿÉlī gelaufen; am Morgen öffnet er die Türen des Hauses von **YHWH**, und ==er hat Angst zu sagen==, was man ihm gezeigt hat — ein Urteil über das Haus dessen, der ihn aufzieht (*1. Samuel* 3:15).
+Seine erste Vision lässt ihn allein mit dem, was er gehört hat. In der Nacht gerufen, ist er zu [[ʿEli-kohen-à-Shiloh|ʿÉlī]] gelaufen; am Morgen öffnet er die Türen des Hauses von **YHWH**, und ==er hat Angst zu sagen==, was man ihm gezeigt hat — ein Urteil über das Haus dessen, der ihn aufzieht (*1. Samuel* 3:15).
 
-Danach steht er auf allen Plätzen zugleich. Er richtet [[Yisřāʾél]] und zieht dafür jedes Jahr im Kreis durch [[Bet-ʾEl|Béth-ʾÉl]], Gilgal und Mitspāh (*1. Samuel* 7:16). Er bringt Gaben dar, er tritt für andere ein. Der Text erkennt ihn als **nāvīʾ** (*1. Samuel* 3:20) und merkt an, dass man früher **řoʾèh** sagte (*1. Samuel* 9:9).
+Danach steht er auf allen Plätzen zugleich. Er richtet [[Yisřāʾél]] und zieht dafür jedes Jahr im Kreis durch [[Bet-ʾEl|Béth-ʾÉl]], [[Gilgal|Gilgāl]] und [[Mitspah|Mitspāh]] (*1. Samuel* 7:16). Er bringt Gaben dar, er tritt für andere ein. Der Text erkennt ihn als **nāvīʾ** (*1. Samuel* 3:20) und merkt an, dass man früher **řoʾèh** sagte (*1. Samuel* 9:9).
 
 Zu ihm kommt das Volk, um einen **mèlèkh** zu verlangen, „*wie alle **gōyim***“ (*1. Samuel* 8:5). Er salbt die ersten beiden: [[Shaʾul-fils-de-Qish|Shāʾūl]], dann [[Dāwid]], den jüngsten Sohn von [[Yishai|Yishay]]. ==Er macht die **məlākhīm**, und er ist selbst keiner.==
 
-Man erinnert sich an ihn neben [[Moshèh]]. **YHWH** sagt zu [[Yirmeyahu|Yiřməyāhū]]: „*Selbst wenn Moshèh und Shəmūʾél vor mir stünden*…“ (*Jeremia* 15:1). Und ein Psalm zählt ihn zu denen, die den **shém** von **YHWH** anrufen und denen er antwortet (*Psalmen* 99:6).
+Man erinnert sich an ihn neben [[Moshèh]]. **YHWH** sagt zu [[Yirmeyahu|Yiřməyāhū]]: „*Selbst wenn [[Mosheh|Moshèh]] und Shəmūʾél vor mir stünden*…“ (*Jeremia* 15:1). Und ein Psalm zählt ihn zu denen, die den **shém** von **YHWH** anrufen und denen er antwortet (*Psalmen* 99:6).
 
-Er stirbt, bevor [[Dāwid]] König ist. Ganz Yisřāʾél versammelt sich, um ihn zu beweinen, und man begräbt ihn in seinem Haus in Řāmāh (*1. Samuel* 25:1).
+Er stirbt, bevor [[Dāwid]] König ist. Ganz [[Yisraʾel|Yisřāʾél]] versammelt sich, um ihn zu beweinen, und man begräbt ihn in seinem Haus in [[Ramah|Řāmāh]] (*1. Samuel* 25:1).
 
 ## Siehe auch
 

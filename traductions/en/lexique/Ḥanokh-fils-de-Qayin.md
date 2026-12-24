@@ -7,11 +7,11 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 
-## The shém
+## The **Shém**
 
 A house is finished. The walls stand, the roof is on, but no one lives in it yet. Then comes the day when people move in. For that day, Hebrew has a verb: *ḥānakh* (*ḥānakh* / חָנַךְ), ==to begin to use it==.
 
-The verb is rare, five uses in all. A man who has built a house and has not yet *ḥānakh* it must go home before the battle, for fear that another man might do it in his place (*Deuteronomy* 20:5). Shəlomoh *ḥānakh* the *Bayith* (*1 Kings* 8:63). And a proverb uses it for ==a child==: set him going on his way, and even when he is old, he will not turn aside from it (*Proverbs* 22:6).
+The verb is rare, five uses in all. A man who has built a house and has not yet *ḥānakh* it must go home before the battle, for fear that another man might do it in his place (*Deuteronomy* 20:5). [[Shelomoh|Shəlomoh]] *ḥānakh* the *Bayith* (*1 Kings* 8:63). And a proverb uses it for ==a child==: set him going on his way, and even when he is old, he will not turn aside from it (*Proverbs* 22:6).
 
 The name *Ḥănōkh* (חֲנוֹךְ) has the same letters. ==In it we hear a beginning.==
 
@@ -57,4 +57,4 @@ Three other people bear it.
 
 — · חֲנוֹךְ
 
-The dictionaries give this name a single number, 2585, and two men bear it in *Genesis*. Neither of the two pages has the number, because it refers to one as much as to the other.
+The dictionaries give a single number to this name, 2585, and four men bear this name in *Genesis*. The number belongs to all of them.

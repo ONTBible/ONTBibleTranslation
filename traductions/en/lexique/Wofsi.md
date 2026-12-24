@@ -6,7 +6,7 @@
 
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*Wofsī* / וׇפְסִי). We do not know what this name means.
 
@@ -14,7 +14,7 @@
 
 In Hebrew, very few names begin with the letter ו, the *w*. It is mostly used to write the little word “and”. Wofsī is one of these rare names, and that does not help to explain it.
 
-The man is from the tribe of [[Naftali|Naftālī]]. A single verse mentions him, to say that he is the father of [[Naḥbi|Naḥbī]], one of the twelve whom Moshèh sends to see the land of Kənaʿan (*Numbers* 13:14).
+The man is from the tribe of [[Naftali|Naftālī]]. A single verse mentions him, to say that he is the father of [[Naḥbi|Naḥbī]], one of the twelve whom [[Mosheh|Moshèh]] sends to see the land of [[Kenaʿan|Kənaʿan]] (*Numbers* 13:14).
 
 ## See also
 

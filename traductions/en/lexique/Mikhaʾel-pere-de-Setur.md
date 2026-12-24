@@ -7,7 +7,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like **ʾÉl**?” No one, of course.
 
@@ -15,7 +15,7 @@
 
 About ten men in the Bible are called Mīkhāʾél. In the book of *Daniel*, it is also the name of a **sař** of heaven, a chief who watches over the people (*Daniel* 12:1).
 
-This one is the first you meet when you read the Bible from the beginning. He is from the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], and his son [[Setur|Səthūř]] sets out to explore Kənaʿan (*Numbers* 13:13). Nothing else is said of him.
+This one is the first you meet when you read the Bible from the beginning. He is from the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], and his son [[Setur|Səthūř]] sets out to explore [[Kenaʿan|Kənaʿan]] (*Numbers* 13:13). Nothing else is said of him.
 
 ## See also
 

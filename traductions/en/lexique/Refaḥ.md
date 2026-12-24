@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Řèfaḥ* / רֶפַח). We do not know what this name means.
 
 ## Toward Yəhōshuaʿ
 
-After speaking of Shèʾĕřāh, the woman who builds towns, the list of ʾÈfřayim goes on: “*and Řèfaḥ his son*” (*1 Chronicles* 7:25). His father is probably [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]].
+After speaking of [[Sheʾerah|Shèʾĕřāh]], the woman who builds towns, the list of [[ʾEfrayim|ʾÈfřayim]] goes on: “*and Řèfaḥ his son*” (*1 Chronicles* 7:25). His father is probably [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]].
 
-This series of names leads somewhere. It ends two verses further on with Yəhōshuaʿ, son of Nūn, the one who will bring the people into the land (*1 Chronicles* 7:27).
+This series of names leads somewhere. It ends two verses further on with [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nun|Nūn]], the one who will bring the people into the land (*1 Chronicles* 7:27).
 
 ## See also
 

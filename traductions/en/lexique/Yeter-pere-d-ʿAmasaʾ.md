@@ -7,19 +7,19 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yèthèř* / יֶתֶר). The name means “abundance”. Once, it is written *Yithřāʾ*.
 
 ## Brought into the family of Dāwid
 
-Yèthèř had a son by [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]], the sister of [[Dawid|Dāwid]]: [[ʿAmasaʾ|ʿĂmāsāʾ]] (*1 Chronicles* 2:17). Where did he come from? One book calls him Yishməʿéʾlī, a descendant of [[Yishmaʿeʾl|Yishmāʿéʾl]]. The other calls him Yisřəʾélī, a man of Yisřāʾél (*2 Samuel* 17:25). The first answer seems more likely, because there was no reason to specify the second.
+Yèthèř had a son by [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]], the sister of [[Dawid|Dāwid]]: [[ʿAmasaʾ|ʿĂmāsāʾ]] (*1 Chronicles* 2:17). Where did he come from? One book calls him [[Yishmaʿeʾl|Yishməʿéʾlī]], a descendant of [[Yishmaʿeʾl|Yishmāʿéʾl]]. The other calls him [[Yisraʾel|Yisřəʾélī]], a man of [[Yisraʾel|Yisřāʾél]] (*2 Samuel* 17:25). The first answer seems more likely, because there was no reason to specify the second.
 
 ## The father of a murdered man
 
-His son became commander of the army of ʾAvshālōm in revolt, then of Dāwid's. [[Yoʾav|Yōʾāv]], his cousin, killed him by surprise.
+His son became commander of the army of [[ʾAvshalom|ʾAvshālōm]] in revolt, then of [[Dawid|Dāwid]]'s. [[Yoʾav|Yōʾāv]], his cousin, killed him by surprise.
 
-Dāwid did not forget him. As he was dying, he recalled what Yōʾāv had done “*to ʿĂmāsāʾ, son of Yèthèř*” (*1 Kings* 2:5). Shəlomoh said in turn that this man was better than his murderer (*1 Kings* 2:32).
+[[Dawid|Dāwid]] did not forget him. As he was dying, he recalled what [[Yoʾav|Yōʾāv]] had done “*to [[ʿAmasaʾ|ʿĂmāsāʾ]], son of Yèthèř*” (*1 Kings* 2:5). [[Shelomoh|Shəlomoh]] said in turn that this man was better than his murderer (*1 Kings* 2:32).
 
 ## See also
 

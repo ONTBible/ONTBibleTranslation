@@ -8,15 +8,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
-(*Sařʾètsèř* / שַׂרְאֶצֶר). No se sabe qué significa este nombre. Viene de la lengua de ʾAshshūř.
+(*Sařʾètsèř* / שַׂרְאֶצֶר). No se sabe qué significa este nombre. Viene de la lengua de [[ʾAssur|ʾAshshūř]].
 
 ## El otro asesino
 
 Sařʾètsèř es nombrado en segundo lugar, después de su hermano [[ʾAdrammelekh-fils-de-Sanḥeriv|ʾAdřammèlèkh]]. Juntos matan a su padre [[Sanḥeriv|Sanḥéřīv]] mientras está postrado ante su dios (*2 Reyes* 19:37).
 
-Luego escapan al país de ʾĂřāřāt, al septentrión. *2 Reyes* da solo sus dos nombres. *Isaías* 37:38 precisa lo que son para él: «*sus hijos*». El texto no dice ni la razón del asesinato, ni qué fue de ellos.
+Luego escapan al país de [[ʾArarat|ʾĂřāřāt]], al septentrión. *2 Reyes* da solo sus dos nombres. *Isaías* 37:38 precisa lo que son para él: «*sus hijos*». El texto no dice ni la razón del asesinato, ni qué fue de ellos.
 
 ## Ver también
 

@@ -10,7 +10,7 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Ḥătsařmāwèth* / חֲצַרְמָוֶת) es ==Hadramaut==, en la costa del mediodía de Arabia, en el Yemen de hoy. El país nunca ha cambiado de nombre. En las inscripciones de la Arabia antigua se lee *ḥḍrmwt*; en árabe, *Ḥaḍramawt*.
 

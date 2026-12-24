@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yithřān* / יִתְרָן). El nombre significa quizá «lo que hay de más», la abundancia. Se parece al verbo *yāthař*, quedar de sobra.
 
 ## Tercero entre los hijos de Dīshān
 
-Los Ḥořī eran un pueblo de la montaña, repartido en siete clanes. [[Dishan-pere-de-Ḥemdan|Dīshān]] dirigía uno de ellos. Yithřān es el tercero de sus cuatro hijos (*Génesis* 36:26; *1 Crónicas* 1:41).
+Los [[Ḥorim|Ḥořī]] eran un pueblo de la montaña, repartido en siete clanes. [[Dishan-pere-de-Ḥemdan|Dīshān]] dirigía uno de ellos. Yithřān es el tercero de sus cuatro hijos (*Génesis* 36:26; *1 Crónicas* 1:41).
 
-Otro [[Yitran-fils-de-Tsofaḥ|Yithřān]] se encuentra en Yisřāʾél, en la tribu de ʾĀshéř (*1 Crónicas* 7:37). Los dos hombres solo tienen en común el nombre.
+Otro [[Yitran-fils-de-Tsofaḥ|Yithřān]] se encuentra en [[Yisraʾel|Yisřāʾél]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Crónicas* 7:37). Los dos hombres solo tienen en común el nombre.
 
 ## Ver también
 

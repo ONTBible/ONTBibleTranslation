@@ -7,15 +7,15 @@
 - *h*: at the end of the word, it is silent.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Madmannāh* / מַדְמַנָּה). We are not sure of the meaning of this name.
 
 ## A town in the south
 
-[[Shaʿaf-pere-de-Madmannah|Shaʿaf]], a son of Kālév, is called “*father of Madmannāh*” (*1 Chronicles* 2:49). The name is found again in the list of the towns given to the tribe of Yəhūdāh. There it follows Tsīqəlag, in the far south of the country (*Joshua* 15:31).
+[[Shaʿaf-pere-de-Madmannah|Shaʿaf]], a son of [[Kalev-fils-de-Ḥetsron|Kālév]], is called “*father of Madmannāh*” (*1 Chronicles* 2:49). The name is found again in the list of the towns given to the tribe of [[Yehudah|Yəhūdāh]]. There it follows [[Tsiqlag|Tsīqəlag]], in the far south of the country (*Joshua* 15:31).
 
-Tsīqəlag is the town where Dāwid lived when he was staying among the Pəlishtīm. So Madmannāh was at the edge of the farmland, toward the desert. The man in the list and the town are probably one and the same: saying “father” was a way of telling who had settled it.
+[[Tsiqlag|Tsīqəlag]] is the town where [[Dawid|Dāwid]] lived when he was staying among the [[Pelishtim|Pəlishtīm]]. So Madmannāh was at the edge of the farmland, toward the desert. The man in the list and the town are probably one and the same: saying “father” was a way of telling who had settled it.
 
 ## See also
 

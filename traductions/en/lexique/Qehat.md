@@ -9,37 +9,37 @@
 - *h*: a real breath, as in “house”.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Qəhāth* / קְהָת). We do not know what this name means.
 
 ## Moshèh's grandfather
 
-Qəhāth is the second son of [[Lewi-fils-de-Yaʿaqov|Léwī]]. He is one of those who go down to Mitsřayim with Yaʿăqov (*Genesis* 46:11). He lives a hundred and thirty-three years and has four sons (*Exodus* 6:18).
+Qəhāth is the second son of [[Lewi-fils-de-Yaʿaqov|Léwī]]. He is one of those who go down to [[Mitsrayim|Mitsřayim]] with [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genesis* 46:11). He lives a hundred and thirty-three years and has four sons (*Exodus* 6:18).
 
-The eldest, [[ʿAmram-fils-de-Qehat|ʿAmřām]], is the father of [[ʾAharon|ʾAhăřon]] and of Moshèh (*Exodus* 6:20). ==So the whole family of the **kohănīm**, those who serve at the altar, descends from Qəhāth.==
+The eldest, [[ʿAmram-fils-de-Qehat|ʿAmřām]], is the father of [[ʾAharon|ʾAhăřon]] and of [[Mosheh|Moshèh]] (*Exodus* 6:20). ==So the whole family of the **kohănīm**, those who serve at the altar, descends from Qəhāth.==
 
 ## Carrying without touching
 
-In the desert, the tribe of Léwī takes down and transports the dwelling of **YHWH**. The sons of Qəhāth have charge of the most precious objects: the ark, the table, the lampstand, the altars (*Numbers* 3:31). They camp south of the tent (*Numbers* 3:29).
+In the desert, the tribe of [[Lewi|Léwī]] takes down and transports the dwelling of **YHWH**. The sons of Qəhāth have charge of the most precious objects: the ark, the table, the lampstand, the altars (*Numbers* 3:31). They camp south of the tent (*Numbers* 3:29).
 
-Before each departure, ʾAhăřon and his sons go in first. They cover each object with a cloth and a skin, and put the poles in place. Only then do the sons of Qəhāth come near to lift the load. If they touch, they die (*Numbers* 4:15). If they go in to look, even for a moment, they die too (*Numbers* 4:20).
+Before each departure, [[ʾAharon|ʾAhăřon]] and his sons go in first. They cover each object with a cloth and a skin, and put the poles in place. Only then do the sons of Qəhāth come near to lift the load. If they touch, they die (*Numbers* 4:15). If they go in to look, even for a moment, they die too (*Numbers* 4:20).
 
 The two other branches of the tribe receive carts and oxen. Qəhāth has nothing: “*it is on the shoulder that they carry*” (*Numbers* 7:9). Two thousand seven hundred and fifty men, from thirty to fifty years old, share this work (*Numbers* 4:36).
 
 ## A grandson who wants more
 
-[[Qoraḥ|Qořaḥ]] is the son of Yitshāř, son of Qəhāth. He rises up against Moshèh and ʾAhăřon with two hundred and fifty men (*Numbers* 16:1-2).
+[[Qoraḥ|Qořaḥ]] is the son of [[Yitshar|Yitshāř]], son of Qəhāth. He rises up against [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]] with two hundred and fifty men (*Numbers* 16:1-2).
 
-Moshèh answers him that his service at the dwelling is already a great honor. Why claim the charge of the **kohănīm** as well (*Numbers* 16:9-10)? The affair ends badly: the ground opens under the rebels, and fire devours the two hundred and fifty men. But “*the sons of Qořaḥ did not die*” (*Numbers* 26:11).
+[[Mosheh|Moshèh]] answers him that his service at the dwelling is already a great honor. Why claim the charge of the **kohănīm** as well (*Numbers* 16:9-10)? The affair ends badly: the ground opens under the rebels, and fire devours the two hundred and fifty men. But “*the sons of [[Qoraḥ|Qořaḥ]] did not die*” (*Numbers* 26:11).
 
 ## Cities and songs
 
-In the land of Kənaʿan, the first drawing of lots is for this family. The sons of ʾAhăřon receive thirteen cities, including Ḥèvřōn. The other descendants of Qəhāth receive ten (*Joshua* 21:4-5).
+In the land of [[Kenaʿan|Kənaʿan]], the first drawing of lots is for this family. The sons of [[ʾAharon|ʾAhăřon]] receive thirteen cities, including [[Ḥevron|Ḥèvřōn]]. The other descendants of Qəhāth receive ten (*Joshua* 21:4-5).
 
-In the time of Dāwid, a man of this family, Hémān, is the first named of the singers of **YHWH** (*1 Chronicles* 6:18 (6:33)). Others prepare, every shabbāth, the loaves that are set before **YHWH** (*1 Chronicles* 9:32).
+In the time of [[Dawid|Dāwid]], a man of this family, [[Heman-le-chanteur|Hémān]], is the first named of the singers of **YHWH** (*1 Chronicles* 6:18 (6:33)). Others prepare, every shabbāth, the loaves that are set before **YHWH** (*1 Chronicles* 9:32).
 
-Later, an army threatens the **mèlèkh** Yəhōshāfāt. Even before the battle, men of Qəhāth stand up and sing to **YHWH** “*with a strong voice, very high*” (*2 Chronicles* 20:19).
+Later, an army threatens the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. Even before the battle, men of Qəhāth stand up and sing to **YHWH** “*with a strong voice, very high*” (*2 Chronicles* 20:19).
 
 ## See also
 

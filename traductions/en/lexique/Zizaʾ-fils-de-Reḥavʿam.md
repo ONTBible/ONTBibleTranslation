@@ -6,13 +6,13 @@
 
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Zīzāʾ* / זִיזָא): we do not know what this name means.
 
 ## Great-grandson of Dāwid
 
-Zīzāʾ is the third child of [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (*2 Chronicles* 11:20). His father [[Reḥavʿam|Řəḥavʿām]] is the son of Shəlomoh, and Shəlomoh is the son of Dāwid. When Zīzāʾ is growing up, the kingdom has already been cut in two. His father now reigns only over Yəhūdāh and Binyāmin. Once they are grown, the king's sons each receive enough to live on in a fortified city (*2 Chronicles* 11:23).
+Zīzāʾ is the third child of [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] (*2 Chronicles* 11:20). His father [[Reḥavʿam|Řəḥavʿām]] is the son of [[Shelomoh|Shəlomoh]], and [[Shelomoh|Shəlomoh]] is the son of [[Dawid|Dāwid]]. When Zīzāʾ is growing up, the kingdom has already been cut in two. His father now reigns only over [[Yehudah|Yəhūdāh]] and [[Binyamin|Binyāmin]]. Once they are grown, the king's sons each receive enough to live on in a fortified city (*2 Chronicles* 11:23).
 
 ## See also
 

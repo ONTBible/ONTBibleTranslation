@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) means “God is a help”.
 
 ## At the head of the tribes
 
-After the commanders of the army, the book gives one leader for each tribe of Yisřāʾél. The list begins with Řəʾūvén, Yaʿăqov's eldest son. Its leader is ʾĔlīʿèzèř, son of [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Chronicles* 27:16). This tribe lives east of the Yařdén. The list is placed near a count of the people that Yōʾāv began and never finished (*1 Chronicles* 27:24).
+After the commanders of the army, the book gives one leader for each tribe of [[Yisraʾel|Yisřāʾél]]. The list begins with [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]'s eldest son. Its leader is ʾĔlīʿèzèř, son of [[Zikhri-de-la-tribu-de-Reʾuven|Zikhřī]] (*1 Chronicles* 27:16). This tribe lives east of the [[Yarden|Yařdén]]. The list is placed near a count of the people that [[Yoʾav|Yōʾāv]] began and never finished (*1 Chronicles* 27:24).
 
 ## See also
 

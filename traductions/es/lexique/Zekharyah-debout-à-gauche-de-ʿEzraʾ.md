@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) significa «Yāh se ha acordado», de *zākhař*, acordarse. Yāh es una forma corta de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Zəkhařyāh es el penúltimo de los siete hombres a la izquierda de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemías* 8:4).
 
-Al día siguiente de esta lectura, los jefes de familia vuelven a estudiar el libro. Encuentran en él que hay que habitar bajo cabañas de ramas, ese mes. Todo el mundo sale a cortar olivo, mirto y palma (*Nehemías* 8:15). No se había vuelto a hacer así desde el tiempo de Yéshūaʿ, hijo de Nūn, dice el texto (*Nehemías* 8:17).
+Al día siguiente de esta lectura, los jefes de familia vuelven a estudiar el libro. Encuentran en él que hay que habitar bajo cabañas de ramas, ese mes. Todo el mundo sale a cortar olivo, mirto y palma (*Nehemías* 8:15). No se había vuelto a hacer así desde el tiempo de [[Yehoshuaʿ-fils-de-Nun|Yéshūaʿ]], hijo de [[Nun|Nūn]], dice el texto (*Nehemías* 8:17).
 
 ## El mismo nombre
 

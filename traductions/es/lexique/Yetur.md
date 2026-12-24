@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yətūř* / יְטוּר). No se sabe qué significa este nombre.
 
@@ -16,7 +16,7 @@
 
 Yətūř es el décimo hijo de [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Génesis* 25:15). Su nombre pasa a ser el de un pueblo.
 
-Ese pueblo pierde una guerra. Las tribus de Yisřāʾél instaladas al oriente del Yařdén, Řəʾūvén, Gād y la mitad de Mənashshèh, atacan a los Hagřīʾīm, a Yətūř, a [[Nafish|Nāfīsh]] y a Nōdāv (*1 Crónicas* 5:19). Se llevan cincuenta mil camellos y muchos prisioneros, y luego se establecen en las tierras de los vencidos.
+Ese pueblo pierde una guerra. Las tribus de [[Yisraʾel|Yisřāʾél]] instaladas al oriente del [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] y la mitad de [[Menashsheh|Mənashshèh]], atacan a los [[Hagri|Hagřīʾīm]], a Yətūř, a [[Nafish|Nāfīsh]] y a [[Nodav|Nōdāv]] (*1 Crónicas* 5:19). Se llevan cincuenta mil camellos y muchos prisioneros, y luego se establecen en las tierras de los vencidos.
 
 ## Ver también
 

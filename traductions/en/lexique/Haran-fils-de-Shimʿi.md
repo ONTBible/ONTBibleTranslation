@@ -8,19 +8,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Hāřān* / הָרָן) may mean “mountain man”, from *hař*, the mountain.
 
 ## The same name as a brother of ʾAvřām
 
-The best-known [[Haran|Hāřān]] is ʾAvřām's brother, who died in the land of his birth before their father (*Genesis* 11:28). This one is a Léwī. He is the last of the three sons of [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], after [[Shelomot-fils-de-Shimʿi|Shəlomōth]] and [[Ḥaziʾel|Ḥăzīʾél]]. The three brothers are heads of families in the house of Laʿdān (*1 Chronicles* 23:9). [[Dawid|Dāwid]] has them registered for the service of the house of **YHWH**. We know of no child of Hāřān.
+The best-known [[Haran|Hāřān]] is ʾAvřām's brother, who died in the land of his birth before their father (*Genesis* 11:28). This one is a [[Lewi|Léwī]]. He is the last of the three sons of [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], after [[Shelomot-fils-de-Shimʿi|Shəlomōth]] and [[Ḥaziʾel|Ḥăzīʾél]]. The three brothers are heads of families in the house of Laʿdān (*1 Chronicles* 23:9). [[Dawid|Dāwid]] has them registered for the service of the house of **YHWH**. We know of no child of Hāřān.
 
 ## See also
 
-House: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]], the father.
+His house: [[Shimʿi-ancêtre-d-ʾAsaf|Shimʿī]] his father, perhaps the ancestor of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
-Brothers: [[Zimmah-fils-de-Shimʿi|Zimmāh]], [[Shelomot-fils-de-Shimʿi|Shəlomōth]] and [[Ḥaziʾel|Ḥăzīʾél]].
+Brothers: [[Shelomot-fils-de-Shimʿi|Shəlomōth]] and [[Ḥaziʾel|Ḥăzīʾél]].
 
 ## The same name
 

@@ -8,9 +8,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) significa «Dios es socorro». Un hijo de Moshèh también lleva este nombre, y su padre lo explica: «*el Dios de mi padre vino en mi socorro*» (*Éxodo* 18:4).
+(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) significa «Dios es socorro». Un hijo de [[Mosheh|Moshèh]] también lleva este nombre, y su padre lo explica: «*el Dios de mi padre vino en mi socorro*» (*Éxodo* 18:4).
 
 ## La última trompeta
 

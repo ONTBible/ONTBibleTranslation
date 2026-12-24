@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) means “toward **YHWH** are my eyes”. It is a whole sentence in a single name.
 
 ## Blowing in the house of God
 
-The trumpets are the business of the **kohănīm**: it is to them that the *tōřāh* entrusts them (*Numbers* 10:8). On the day of the feast of the wall, there are seven of them blowing, and ʾÈlyōʿénay is the fifth, between [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh]] and [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh]] (*Nehemiah* 12:41). A [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|kohén of the same name]] had married a foreign woman in the time of ʿÈzřāʾ (*Ezra* 10:22). We do not know whether it is he.
+The trumpets are the business of the **kohănīm**: it is to them that the *tōřāh* entrusts them (*Numbers* 10:8). On the day of the feast of the wall, there are seven of them blowing, and ʾÈlyōʿénay is the fifth, between [[Mikhayah-joueur-de-trompette-à-la-fête|Mīkhāyāh]] and [[Zekharyah-joueur-de-trompette-à-la-fête|Zəkhařyāh]] (*Nehemiah* 12:41). A [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|kohén of the same name]] had married a foreign woman in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 10:22). We do not know whether it is he.
 
 ## The same name
 

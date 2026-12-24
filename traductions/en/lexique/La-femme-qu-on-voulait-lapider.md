@@ -8,13 +8,13 @@ The man who was with her is not there. No one points it out. Yet the *tōřāh* 
 
 ## A trap with her as the bait
 
-“*In the tōřāh, [[Mosheh|Moshèh]] ordered us to stone such women. You, what do you say?*” (*John* 8:5). To stone is to kill by throwing stones. They are looking for something to accuse Yéshūaʿ of. They talk about her in front of her, and they ask her nothing.
+“*In the tōřāh, [[Mosheh|Moshèh]] ordered us to stone such women. You, what do you say?*” (*John* 8:5). To stone is to kill by throwing stones. They are looking for something to accuse [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] of. They talk about her in front of her, and they ask her nothing.
 
-Yéshūaʿ bends down and writes on the ground with his finger. The text does not say what. They insist. He straightens up: “*Let the one among you who has never missed the mark be the first to throw the stone at her*” (*John* 8:7). To miss the mark is to act wrongly. Then he bends down again and goes on writing.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] bends down and writes on the ground with his finger. The text does not say what. They insist. He straightens up: “*Let the one among you who has never missed the mark be the first to throw the stone at her*” (*John* 8:7). To miss the mark is to act wrongly. Then he bends down again and goes on writing.
 
 ## They leave one by one
 
-They go out one after another, the oldest first. Only Yéshūaʿ remains, and the woman standing where they had put her.
+They go out one after another, the oldest first. Only [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] remains, and the woman standing where they had put her.
 
 He straightens up and speaks to her. It is the first time anyone speaks to her: “*Where are they, those who were accusing you? Has no one condemned you?*” (*John* 8:10). She answers: “*No one, Lord*”. ==In Greek, these are two words, the only ones she says.==
 

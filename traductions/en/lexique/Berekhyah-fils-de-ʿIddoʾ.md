@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bèřèkhyāh* / בֶּרֶכְיָה). The name means “Yāh blesses”. *Yāh* is a short form of **YHWH**.
 
 ## Sometimes named, sometimes skipped
 
-Bèřèkhyāh is the father of [[Zekharyah-le-naviʾ|Zəkhařyāh]]. The book of his son names him twice, in the second year of the reign of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], when the exiles had come back from Bāvèl (*Zechariah* 1:1 and 1:7).
+Bèřèkhyāh is the father of [[Zekharyah-le-naviʾ|Zəkhařyāh]]. The book of his son names him twice, in the second year of the reign of [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], when the exiles had come back from [[Bavel|Bāvèl]] (*Zechariah* 1:1 and 1:7).
 
-*Ezra* 5:1 presents the same Zəkhařyāh differently: “*son of ʿIddōʾ*”. Bèřèkhyāh is not there. In Hebrew, “son” can mean grandson, and ʿIddōʾ is the grandfather. The text does not explain why the father is missing.
+*Ezra* 5:1 presents the same [[Zekharyah-le-naviʾ|Zəkhařyāh]] differently: “*son of [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]]*”. Bèřèkhyāh is not there. In Hebrew, “son” can mean grandson, and [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] is the grandfather. The text does not explain why the father is missing.
 
 ## See also
 

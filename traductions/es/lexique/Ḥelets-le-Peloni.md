@@ -7,19 +7,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Ḥèlèts* / חֶלֶץ). El nombre significa «vigor».
 
 ## Paltī o Pəlōnī
 
-Ḥèlèts es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]]. Una lista lo llama «*el Paltī*» (*2 Samuel* 23:26). La otra escribe «*el Pəlōnī*» (*1 Crónicas* 11:27). Esos sobrenombres dicen de ordinario el lugar o la familia de un hombre. No se sabe cuál de los dos es el bueno.
+Ḥèlèts es uno de los Treinta, la tropa de élite de [[Dawid|Dāwid]]. Una lista lo llama «*el Paltī*» (*2 Samuel* 23:26). La otra escribe «*el [[Peloni|Pəlōnī]]*» (*1 Crónicas* 11:27). Esos sobrenombres dicen de ordinario el lugar o la familia de un hombre. No se sabe cuál de los dos es el bueno.
 
 ## El séptimo mes
 
-Dāwid organiza su ejército en doce tropas de veinticuatro mil hombres. Cada una está de servicio un mes al año, y luego vuelve a su casa. Ḥèlèts manda la del séptimo mes.
+[[Dawid|Dāwid]] organiza su ejército en doce tropas de veinticuatro mil hombres. Cada una está de servicio un mes al año, y luego vuelve a su casa. Ḥèlèts manda la del séptimo mes.
 
-La lista precisa que es «*de los hijos de ʾÈfřayim*» (*1 Crónicas* 27:10). [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] es una gran tribu del centro del país. Dāwid, que es de Yəhūdāh, confía, pues, tropas a hombres de tribus distintas de la suya.
+La lista precisa que es «*de los hijos de [[ʾEfrayim|ʾÈfřayim]]*» (*1 Crónicas* 27:10). [[ʾEfrayim|ʾÈfřayim]] es una gran tribu del centro del país. [[Dawid|Dāwid]], que es de [[Yehudah|Yəhūdāh]], confía, pues, tropas a hombres de tribus distintas de la suya.
 
 ## El mismo nombre
 

@@ -4,54 +4,54 @@
 
 *ʿIŘ* — una sola sílaba.
 
-- *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
-- *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
+- *ʿ*: la garganta se aprieta en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
+- *ř*: la *rr* de «perro», también al final de la palabra. No es la *r* suave de «flor».
+
+## Lo que se ve al acercarse
+
+Llevas días caminando. Lo primero que asoma no son los tejados. Es ==un muro==. A partir de aquí, lo de dentro ya no es lo de fuera.
+
+Después, ==una puerta==, y hombres sentados. En muchos pueblos hay todavía un sitio así, un banco, una plaza, la sombra de un árbol, donde la gente se sienta y se entera de todo. Aquí es la puerta, y no se sientan solo a mirar. ==Ahí se decide.== Ahí se les lleva un asunto a los ancianos, *Deuteronomio* 21:19. Ahí arregla [[Boʿaz]] el rescate de un campo, ante diez ancianos, *Rut* 4:1-2. Y ahí está sentado [[Lōt]], en [[Sedom|Sədom]], cuando llegan los **malʾākhīm**, *Génesis* 19:1.
+
+Se han encontrado puertas de esas. En [[Lakhish|Lākhīsh]], en el país de [[Yehudah|Yəhūdāh]], la del siglo VIII antes de nuestra era tiene seis salas, tres a cada lado de la calle. En una de ellas todavía están ==los bancos==.
 
 ## Lo que dice la palabra
 
-*ʿĪř* (עִיר) nombra la ciudad. ¿De dónde viene la palabra? No se sabe. Se la relaciona con una palabra del mediodía de Arabia que dice una altura fortificada, y con una palabra de Ugarit, un puerto de la antigua Siria. Algunos piensan en el sumerio *uru*, «ciudad». Ninguna de estas pistas es segura.
+*ʿĪř* (עִיר) es la ciudad. ¿De dónde viene la palabra? No se sabe. Se la relaciona con una del mediodía de Arabia que nombra una altura fortificada, y con otra de Ugarit, un puerto de la antigua Siria. Algunos piensan en el sumerio *uru*, «ciudad». Ninguna de esas pistas es segura.
 
-En cambio, el texto muestra ==lo que una ciudad tiene==, y es ahí donde hay que mirar.
-
-## La escena: lo que se ve al acercarse
-
-Llevas días caminando. Lo que aparece primero no es una masa de tejados, es ==un muro==. Aquí, lo que está dentro ya no es lo que está fuera.
-
-Luego ==una puerta==, y hombres sentados. No están ahí por casualidad. La puerta es ==el lugar donde se decide==. Es ahí donde se lleva un asunto a los ancianos, *Deuteronomio* 21:19, ahí donde Boʿaz arregla el rescate de un campo ante diez testigos, *Rut* 4:1-2. Y es ahí donde [[Lōt]] está sentado, en [[Sedom|Sədom]], cuando llegan los **malʾākhīm**, *Génesis* 19:1.
-
-Se han encontrado puertas así. En Lākhīsh, en el país de Yəhūdāh, la del siglo VIII antes de nuestra era tiene seis salas, tres a cada lado de la calle. En una de ellas todavía hay ==bancos==.
+En cambio, el texto muestra ==lo que una ciudad tiene==, y ahí es donde hay que mirar.
 
 ## El muro, el tamaño
 
-Una *ʿīř* no es forzosamente grande. Muchas apenas eran más que una aldea grande.
+Cuando lees «ciudad», no pienses en calles y calles. Muchas eran apenas un pueblo grande.
 
 El muro cuenta, y la ley lo tiene en cuenta: una casa vendida en «*una* ʿīř *de muralla*» solo se puede rescatar durante un año, *Levítico* 25:29. La de una aldea «*sin muralla alrededor*» sigue la suerte del campo, *Levítico* 25:31.
 
-Pero el muro no es obligatorio. *Deuteronomio* 3:5 habla de ciudades «*fortificadas, con muralla alta, puertas y barra*», y de otras al lado, ciudades abiertas, sin muro. ==La palabra lo abarca todo==, desde la plaza fuerte hasta el pueblo sin defensa.
+Pero el muro no es obligatorio. *Deuteronomio* 3:5 habla de ciudades «*fortificadas, con muralla alta, puertas y barra*», y a su lado de otras, abiertas, sin muro. ==La palabra lo abarca todo==, desde la plaza fuerte hasta el pueblo sin defensa.
 
 ## Quién edifica la primera
 
-[[Qayin]] acaba de salir de delante de la cara de **YHWH**. De él se ha dicho que será ==errante==. Y es en ese momento cuando el texto muestra la primera *ʿīř*. Él la edifica, y la llama con el **shém** de su hijo [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], *Génesis* 4:17.
+[[Qayin]] acaba de alejarse del rostro de **YHWH**. Le han dicho que andará ==errante==. Y justo entonces el texto muestra la primera *ʿīř*. Él la edifica, y le pone el **shém** de su hijo [[Ḥanokh-fils-de-Qayin|Ḥănōkh]], *Génesis* 4:17.
 
-El verbo es *bānāh*, edificar, el mismo que sirvió para la **ʾishshāh**, *Génesis* 2:22. Y la frase no dice un acto acabado de golpe: *wa-yəhī bonèh ʿīř* (וַיְהִי בֹּנֶה עִיר), ==«y estuvo edificando una ciudad»==. Está en plena obra.
+El verbo es *bānāh*, edificar, el mismo que sirvió para la **ʾishshāh**, *Génesis* 2:22. Y la frase no habla de algo hecho de una vez: *wa-yəhī bonèh ʿīř* (וַיְהִי בֹּנֶה עִיר), ==«y estuvo edificando una ciudad»==. Lo vemos en plena obra.
 
 Quédate con la escena tal como es, sin juzgarla. ==El que ya no puede asentarse se fabrica un adentro.== El texto no dice por qué. Pone las dos cosas una al lado de la otra.
 
-## Lo que los hombres ponen en ella
+## Lo que los hombres hacen con ella
 
-El texto nunca dice que la ciudad sea mala en sí misma. ==Dice quién edificó cuál, y lo que se hizo en ella.==
+El texto nunca dice que la ciudad sea mala en sí misma. ==Dice quién edificó cada una, y qué pasó en ella.==
 
-- [[Nimřod]] tiene un reino, y ese reino se dice ==como una lista de ciudades==: «*el comienzo de su **mamlākhāh** fue [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] y Kalnéh*», *Génesis* 10:10. Luego viene [[Ninweh|Nīnəwéh]], con otras.
-- En [[Bāvèl]], el proyecto se enuncia con todas las letras: «*edifiquémonos una ciudad y una torre, con la cabeza en los **shāmayim**, y hagámonos un **shém***», *Génesis* 11:4. La ciudad es un medio. Lo que se quiere obtener es un nombre.
-- En [[Sedom|Sədom]], es ==juzgada de una sola pieza==. [[ʾAvřāhām]] pregunta cuántos **tsaddīqīm** harían falta en ella para que «*todo el lugar*» fuera perdonado, *Génesis* 18:26. Unos pocos podrían responder por todos.
+- [[Nimřod]] tiene un reino, y ese reino se cuenta ==como una lista de ciudades==: «*el comienzo de su **mamlākhāh** fue [[Bāvèl]], [[ʾÈřèkh]], [[ʾAkkad]] y [[Kalneh|Kalnéh]]*», *Génesis* 10:10. Luego viene [[Ninweh|Nīnəwéh]], con otras.
+- En [[Bāvèl]], el proyecto se dice con todas las letras: «*edifiquémonos una ciudad y una torre, con la cabeza en los **shāmayim**, y hagámonos un **shém***», *Génesis* 11:4. La ciudad es un medio. Lo que quieren es hacerse un nombre.
+- A [[Sedom|Sədom]] ==se la juzga entera==. [[ʾAvřāhām]] pregunta cuántos **tsaddīqīm** harían falta para que se perdonara a «*todo el lugar*», *Génesis* 18:26. Unos pocos podrían responder por todos.
 
-## La otra manera de habitar
+## La otra manera de vivir
 
 Frente a la ciudad está ==la tienda==.
 
-[[ʾAvřām]] atraviesa todo el país de [[Kenaʿan|Kənaʿan]], y el texto no le hace edificar ninguna ciudad. Planta tiendas y construye altares. [[Lōt]], en cambio, planta sus tiendas ==hasta== [[Sedom|Sədom]], *Génesis* 13:12. Un poco más adelante, vive allí, *Génesis* 14:12. Luego lo encontramos sentado a la puerta. ==El texto no cuenta ese desplazamiento, marca sus etapas.==
+[[ʾAvřām]] atraviesa todo el país de [[Kenaʿan|Kənaʿan]], y el texto no cuenta que edifique ninguna ciudad. Planta tiendas y construye altares. [[Lōt]], en cambio, va plantando las suyas ==hasta== [[Sedom|Sədom]], *Génesis* 13:12. Un poco más adelante ya vive allí, *Génesis* 14:12. Luego lo encontramos sentado a la puerta. ==El texto no cuenta ese traslado: solo marca las etapas.==
 
-Dos maneras de estar en un sitio. Una se pliega; la otra se queda.
+Dos maneras de estar en un sitio. Una se recoge y sigue; la otra se queda.
 
 ## Cómo lo sabemos
 

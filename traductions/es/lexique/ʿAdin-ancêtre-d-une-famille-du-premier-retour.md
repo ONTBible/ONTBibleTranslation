@@ -7,9 +7,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*ʿĀdīn* / עָדִין) se parece a una palabra hebrea que significa «delicado, que ama la comodidad». Yəshaʿyāhū la emplea, en femenino, para la ciudad de Bāvèl (*Isaías* 47:8).
+(*ʿĀdīn* / עָדִין) se parece a una palabra hebrea que significa «delicado, que ama la comodidad». [[Yeshaʿyahu|Yəshaʿyāhū]] la emplea, en femenino, para la ciudad de [[Bavel|Bāvèl]] (*Isaías* 47:8).
 
 ## Doscientos hombres de diferencia
 
@@ -17,7 +17,7 @@
 
 ## El grupo de ʿÈvèd
 
-No todos habían partido la primera vez. Cuando ʿÈzřāʾ deja a su vez Bāvèl, cincuenta hombres de la familia de ʿĀdīn lo acompañan. Su jefe es [[ʿEved-fils-de-Yonatan|ʿÈvèd]], hijo de Yōnāthān (*Esdras* 8:6). Más tarde, un [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] pone su sello en el compromiso escrito del pueblo, en tiempos de Nəḥèmyāh (*Nehemías* 10:17 (10:16)). Quizá sea el jefe de la misma familia, que firma con el nombre del antepasado.
+No todos habían partido la primera vez. Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] deja a su vez [[Bavel|Bāvèl]], cincuenta hombres de la familia de ʿĀdīn lo acompañan. Su jefe es [[ʿEved-fils-de-Yonatan|ʿÈvèd]], hijo de [[Yonatan-pere-de-ʿEved|Yōnāthān]] (*Esdras* 8:6). Más tarde, un [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] pone su sello en el compromiso escrito del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 10:17 (10:16)). Quizá sea el jefe de la misma familia, que firma con el nombre del antepasado.
 
 ## El mismo nombre
 

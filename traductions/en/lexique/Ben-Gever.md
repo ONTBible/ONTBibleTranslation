@@ -9,15 +9,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Bèn-Gèvèř* / בֶּן־גֶּבֶר). The name means “son of Gèvèř”. *Gèvèř* is also a common word: a man, in his strength.
+(*Bèn-Gèvèř* / בֶּן־גֶּבֶר). The name means “son of [[Gever-fils-de-ʾUri|Gèvèř]]”. *Gèvèř* is also a common word: a man, in his strength.
 
 ## Sixty fortified cities
 
-Bèn-Gèvèř is the sixth steward of [[Shelomoh|Shəlomoh]]. He is stationed at Řāmoth Gilʿād, on the other side of the Yařdén. He has the villages of [[Yaʾir-fils-de-Seguv|Yāʾīř]] and the region of ʾAřgov, in the land of Bāshān: “*sixty great cities, with wall and bronze bar*” (*1 Kings* 4:13).
+Bèn-Gèvèř is the sixth steward of [[Shelomoh|Shəlomoh]]. He is stationed at [[Ramot-Gilʿad|Řāmoth Gilʿād]], on the other side of the [[Yarden|Yařdén]]. He has the villages of [[Yaʾir-fils-de-Seguv|Yāʾīř]] and the region of [[ʾArgov|ʾAřgov]], in the land of [[Bashan|Bāshān]]: “*sixty great cities, with wall and bronze bar*” (*1 Kings* 4:13).
 
-At the end of the list, a certain [[Gever-fils-de-ʾUri|Gèvèř]] also has an office in the land of Gilʿād. Is he his father? The text does not say.
+At the end of the list, a certain [[Gever-fils-de-ʾUri|Gèvèř]] also has an office in the land of [[Gilʿad|Gilʿād]]. Is he his father? The text does not say.
 
 ## How we know this
 

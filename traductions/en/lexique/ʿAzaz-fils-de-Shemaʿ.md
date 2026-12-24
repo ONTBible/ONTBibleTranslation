@@ -6,15 +6,15 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʿĀzāz* / עָזָז). The name comes from a Hebrew verb that means “to be strong”.
 
 ## The father of a man well settled
 
-ʿĀzāz is from the tribe of Řəʾūvén. His son [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] lives in a large territory, east of the Salt Sea, “*at ʿĂřoʿéř, and as far as Nəvō and Baʿal Məʿōn*” (*1 Chronicles* 5:8).
+ʿĀzāz is from the tribe of [[Reʾuven|Řəʾūvén]]. His son [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]] lives in a large territory, east of the Salt Sea, “*at [[ʿAroʿer|ʿĂřoʿéř]], and as far as [[Nevo|Nəvō]] and [[Baʿal-Meʿon|Baʿal-Məʿōn]]*” (*1 Chronicles* 5:8).
 
-Did ʿĀzāz already have these lands? The text speaks only of his son. It then goes back two generations: ʿĀzāz is the son of Shèmaʿ, son of [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]. He is the only one in the Bible with this name.
+Did ʿĀzāz already have these lands? The text speaks only of his son. It then goes back two generations: ʿĀzāz is the son of [[Shemaʿ-fils-de-Yoʾel|Shèmaʿ]], son of [[Yoʾel-pere-de-Shemaʿ|Yōʾél]]. He is the only one in the Bible with this name.
 
 ## See also
 

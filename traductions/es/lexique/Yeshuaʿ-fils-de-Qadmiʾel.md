@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) significa «**YHWH** es salvación», **YHWH** salva. Es una forma corta de Yəhōshuaʿ.
 
 ## Grupo frente a grupo, para cantar
 
-Yéshūaʿ es uno de los jefes de los Ləwiyyim, con [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] y [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Sus hermanos están frente a ellos, «*guardia frente a guardia*», para alabar y dar gracias a Dios (*Nehemías* 12:24). Fue [[Dawid|Dāwid]] quien lo había ordenado así, siglos antes.
+Yéshūaʿ es uno de los jefes de los [[Lewi|Ləwiyyim]], con [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] y [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Sus hermanos están frente a ellos, «*guardia frente a guardia*», para alabar y dar gracias a Dios (*Nehemías* 12:24). Fue [[Dawid|Dāwid]] quien lo había ordenado así, siglos antes.
 
 En otras listas, un [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] y un [[Qadmiʾel|Qadmīʾél]] están uno al lado del otro, sin ser padre e hijo (*Esdras* 2:40). La palabra «hijo» viene quizá de un error de copia.
 

@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾAsřīʾél* / אַשְׂרִיאֵל). We do not know what this name means. It ends in **ʾÉl**, God.
 
@@ -15,7 +15,7 @@
 
 Here, ʾAsřīʾél is a son of [[Menashsheh-fils-de-Yosef|Mənashshèh]]. His mother is a [[ha-ʾArammiyyah-mere-de-Makhir|woman of ʾĂřām]], his father's concubine (*1 Chronicles* 7:14).
 
-The book of *Numbers* places an [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]] two generations lower: he is the son of Gilʿād, son of Mākhīř, son of Mənashshèh (*Numbers* 26:29-31). It may be the same family, which two lists have arranged differently. Nothing allows us to choose.
+The book of *Numbers* places an [[ʾAsriʾel-fils-de-Gilʿad|ʾAsřīʾél]] two generations lower: he is the son of [[Gilʿad-fils-de-Makhir|Gilʿād]], son of [[Makhir-fils-de-Menashsheh|Mākhīř]], son of [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Numbers* 26:29-31). It may be the same family, which two lists have arranged differently. Nothing allows us to choose.
 
 ## See also
 

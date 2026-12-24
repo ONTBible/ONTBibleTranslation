@@ -8,15 +8,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥōthām* / חוֹתָם) significa «sello», la pequeña piedra grabada que se aprieta contra la arcilla para firmar.
 
 ## Al borde del barranco
 
-Ḥōthām es el hombre de ʿĂřoʿéř. Una ciudad de ese nombre está justo al borde del barranco del ʾAřnōn, al oriente del mar Muerto (*Deuteronomio* 2:36). Hay otras del mismo nombre, y el versículo no precisa cuál.
+Ḥōthām es el hombre de [[ʿAroʿer|ʿĂřoʿéř]]. Una ciudad de ese nombre está justo al borde del barranco del [[ʾArnon|ʾAřnōn]], al oriente del mar Muerto (*Deuteronomio* 2:36). Hay otras del mismo nombre, y el versículo no precisa cuál.
 
-Dos de sus hijos, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] y [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], combaten al lado de Dāwid (*1 Crónicas* 11:44). Al padre solo se lo nombra por ellos, como un sello al pie de su nombre.
+Dos de sus hijos, [[Shamaʿ-fils-de-Ḥotam|Shāmāʿ]] y [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]], combaten al lado de [[Dawid|Dāwid]] (*1 Crónicas* 11:44). Al padre solo se lo nombra por ellos, como un sello al pie de su nombre.
 
 ## Ver también
 

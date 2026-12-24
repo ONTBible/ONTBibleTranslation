@@ -7,13 +7,13 @@
 - *de*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Dəlāyāh* / דְּלָיָה) significa «Yāh ha sacado agua», como se saca de un pozo. Yāh es una forma corta de **YHWH**.
 
 ## Venidos del montículo de la sal
 
-Unos viajeros llegan de cinco lugares del país de Bāvèl, como Tél Mèlaḥ, «el montículo de la sal». Les preguntan de qué familia vienen. No pueden decir «*si son de Yisřāʾél*» (*Esdras* 2:59). Los hijos de Dəlāyāh son los primeros nombrados, antes de los de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] y de Nəqōdāʾ. Las tres familias suman 652 personas (*Esdras* 2:60), o 642 (*Nehemías* 7:62). Vuelven de todos modos con los demás.
+Unos viajeros llegan de cinco lugares del país de [[Bavel|Bāvèl]], como [[Tel-Melaḥ|Tél Mèlaḥ]], «el montículo de la sal». Les preguntan de qué familia vienen. No pueden decir «*si son de [[Yisraʾel|Yisřāʾél]]*» (*Esdras* 2:59). Los hijos de Dəlāyāh son los primeros nombrados, antes de los de [[Toviyyah-ancêtre-d-une-famille-d-origine-incertaine|Tōviyyāh]] y de [[Neqodaʾ-ancêtre-d-une-famille-d-origine-incertaine|Nəqōdāʾ]]. Las tres familias suman 652 personas (*Esdras* 2:60), o 642 (*Nehemías* 7:62). Vuelven de todos modos con los demás.
 
 ## El mismo nombre
 

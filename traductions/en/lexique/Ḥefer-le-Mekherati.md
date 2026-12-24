@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥéfèř* / חֵפֶר). We do not know what this name means. A town of the country bears it too.
 
 ## From an unknown place
 
-The surname of Ḥéfèř, “*the Məkhéřāthī*”, must have told people at once where he came from (*1 Chronicles* 11:36). Today, it no longer tells us anything: no place of this name is known.
+The byname of Ḥéfèř, “*the [[Mekherati|Məkhéřāthī]]*”, must have told people at once where he came from (*1 Chronicles* 11:36). Today, it no longer tells us anything: no place of this name is known.
 
-This much remains: this man put his strength at the service of Dāwid. In the list of the fighters, he is placed right before [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]]. The similar list in *2 Samuel* 23 does not have his name.
+This much remains: this man put his strength at the service of [[Dawid|Dāwid]]. In the list of the fighters, he is placed right before [[ʾAḥiyyah-le-Peloni|ʾĂḥiyyāh]]. The similar list in *2 Samuel* 23 does not have his name.
 
 ## The same name
 

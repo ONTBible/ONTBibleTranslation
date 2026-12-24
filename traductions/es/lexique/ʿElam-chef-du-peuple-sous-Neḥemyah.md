@@ -7,9 +7,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʿÉlām* / עֵילָם): no se sabe con certeza qué significa este nombre. Es también el de un país, al oriente de Bāvèl.
+(*ʿÉlām* / עֵילָם): no se sabe con certeza qué significa este nombre. Es también el de un país, al oriente de [[Bavel|Bāvèl]].
 
 ## «No daremos nuestras hijas»
 

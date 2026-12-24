@@ -8,19 +8,19 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yəmūʾél* / יְמוּאֵל). No se sabe qué significa este nombre. Solo se reconoce en él el final, **ʾÉl**, «Dios».
 
 ## Un hombre, dos nombres
 
-Yəmūʾél es el primer hijo de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Se llama así en la lista de los que descienden a Mitsřayim (*Génesis* 46:10), y luego en la lista de las familias (*Éxodo* 6:15).
+Yəmūʾél es el primer hijo de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Se llama así en la lista de los que descienden a [[Mitsrayim|Mitsřayim]] (*Génesis* 46:10), y luego en la lista de las familias (*Éxodo* 6:15).
 
-En las otras dos listas, el primer hijo de Shimʿōn se llama Nəmūʾél (*Números* 26:12; *1 Crónicas* 4:24). Cambia una sola letra, al principio. Todo indica que se trata del mismo hombre, pero el texto no dice qué forma es la primera.
+En las otras dos listas, el primer hijo de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] se llama Nəmūʾél (*Números* 26:12; *1 Crónicas* 4:24). Cambia una sola letra, al principio. Todo indica que se trata del mismo hombre, pero el texto no dice qué forma es la primera.
 
 ## El clan del primogénito
 
-Cuando se cuenta a los hombres a orillas del Yařdén, su familia lleva la segunda forma: «*de Nəmūʾél, el clan del Nəmūʾélī*» (*Números* 26:12). Un hombre de la tribu de Řəʾūvén se llama también Nəmūʾél (*Números* 26:9). Es el hermano de Dāthān y de ʾĂvīřām, los rebeldes a los que se tragó la tierra.
+Cuando se cuenta a los hombres a orillas del [[Yarden|Yařdén]], su familia lleva la segunda forma: «*de Nəmūʾél, el clan del Nəmūʾélī*» (*Números* 26:12). Un hombre de la tribu de [[Reʾuven|Řəʾūvén]] se llama también [[Nemuʾel|Nəmūʾél]] (*Números* 26:9). Es el hermano de [[Datan|Dāthān]] y de [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], los rebeldes a los que se tragó la tierra.
 
 ## Ver también
 

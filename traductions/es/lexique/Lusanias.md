@@ -7,15 +7,15 @@
 - *ü*: los labios dicen *u* y la lengua dice *i*, como en el francés *lune*.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Lusanias* / Λυσανίας). Es un nombre griego, hecho de *lusis*, el hecho de desatar, y de *ania*, la pena: «el que pone fin a la pena».
 
-## El último de los cuatro jefes
+## El último de los tres tetrarcas
 
-*Lucas* quiere decir en qué año se puso [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] a hablar en el desierto. Nombra al emperador, al gobernador [[Pilatos]], y luego a tres tetrarcas, es decir, pequeños príncipes puestos bajo la autoridad de Rōmē.
+*Lucas* quiere decir en qué año se puso [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] a hablar en el desierto. Nombra al emperador, al gobernador [[Pilatos]], y luego a tres tetrarcas, es decir, pequeños príncipes puestos bajo la autoridad de [[Rome|Rōmē]].
 
-Lusanias es el tercero. Tiene la Abilēnē (*Lucas* 3:1), una región de montaña al septentrión del país, del lado de Dammèsèq. Ningún otro versículo habla de él, ni de su región.
+Lusanias es el tercero. Tiene la [[Abilene|Abilēnē]] (*Lucas* 3:1), una región de montaña al septentrión del país, del lado de [[Dammeseq|Dammèsèq]]. Ningún otro versículo habla de él, ni de su región.
 
 ## Cómo lo sabemos
 

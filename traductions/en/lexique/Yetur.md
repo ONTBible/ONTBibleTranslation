@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Yətūř* / יְטוּר). We do not know what this name means.
 
@@ -16,7 +16,7 @@
 
 Yətūř is the tenth son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:15). His name becomes that of a people.
 
-This people loses a war. The tribes of Yisřāʾél settled east of the Yařdén, Řəʾūvén, Gād and half of Mənashshèh, attack the Hagřīʾīm, Yətūř, [[Nafish|Nāfīsh]] and Nōdāv (*1 Chronicles* 5:19). They take away fifty thousand camels and many prisoners, then settle on the lands of the defeated.
+This people loses a war. The tribes of [[Yisraʾel|Yisřāʾél]] settled east of the [[Yarden|Yařdén]], [[Reʾuven|Řəʾūvén]], [[Gad-fils-de-Yaʿaqov|Gād]] and half of [[Menashsheh|Mənashshèh]], attack the [[Hagri|Hagřīʾīm]], Yətūř, [[Nafish|Nāfīsh]] and [[Nodav|Nōdāv]] (*1 Chronicles* 5:19). They take away fifty thousand camels and many prisoners, then settle on the lands of the defeated.
 
 ## See also
 

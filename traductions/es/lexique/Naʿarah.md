@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Naʿăřāh* / נַעֲרָה). El nombre es una palabra de todos los días: «muchacha».
 
@@ -16,7 +16,7 @@
 
 Naʿăřāh es la segunda **ʾishshāh** de [[ʾAshḥur|ʾAshḥūř]]. El versículo dice: «*Naʿăřāh le dio a luz*» cuatro hijos, y luego concluye: «*estos son los hijos de Naʿăřāh*» (*1 Crónicas* 4:6). Su nombre abre y cierra la lista.
 
-A ʾAshḥūř se lo llama «*padre de Təqōaʿ*». Es un pueblo de pastores, al mediodía de Béth Lèḥèm. Siglos después, el **nāvīʾ** ʿĀmōs vendrá de allí (*Amós* 1:1). Una ciudad del país lleva también el nombre de Naʿăřāh (*Josué* 16:7).
+A [[ʾAshḥur|ʾAshḥūř]] se lo llama «*padre de [[Teqoaʿ|Təqōaʿ]]*». Es un pueblo de pastores, al mediodía de [[Beit-Leḥem|Béth Lèḥèm]]. Siglos después, el **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] vendrá de allí (*Amós* 1:1). Una ciudad del país lleva también el nombre de Naʿăřāh (*Josué* 16:7).
 
 ## Ver también
 

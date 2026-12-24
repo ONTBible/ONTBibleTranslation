@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*ʿĂnāq* / עֲנָק) — the ordinary word *ʿănāq* means ==the necklace==, what you wear around your neck. The meaning of the name is not certain. A great dictionary hears in it ==the long neck==, and so the man of great height. The Talmud plays on the necklace: these men were so tall that they seemed to wear the sun around their necks. The ONT does not decide.
 
@@ -15,9 +15,9 @@ The text most often writes it ==with the article==, seven times out of nine — 
 
 ## What the corpus does with it
 
-Some men sent to scout the land go up through the [[Nègèv]] as far as [[Ḥèvřōn]]. Three men live there, ʾĂḥīman, Shéshay and Talmay — ==the children of the ʿĂnāq== (*Numbers* 13:22). The text adds, as if to say how old the place is, that [[Ḥèvřōn]] was built seven years before Tsoʿan of [[Mitsřayim]].
+Some men sent to scout the land go up through the [[Nègèv]] as far as [[Ḥèvřōn]]. Three men live there, [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]], [[Sheshay|Shéshay]] and [[Talmay-fils-de-ʿAnaq|Talmay]] — ==the children of the ʿĂnāq== (*Numbers* 13:22). The text adds, as if to say how old the place is, that [[Ḥèvřōn]] was built seven years before [[Tsoʿan]] of [[Mitsřayim]].
 
-The ʿĂnāq himself has a father. [[Ḥèvřōn]] used to be called Qiřyath-ʾAřbaʿ, ==the city of ʾAřbaʿ==, and ʾAřbaʿ is ==the father of the ʿĂnāq== — the greatest **ʾĀdām** among the [[ʿĂnāqīm]], says the text (*Joshua* 14:15; 15:13).
+The ʿĂnāq himself has a father. [[Ḥèvřōn]] used to be called [[Ḥevron|Qiřyath-ʾAřbaʿ]], ==the city of [[ʾArbaʿ|ʾAřbaʿ]]==, and [[ʾArbaʿ|ʾAřbaʿ]] is ==the father of the ʿĂnāq== — the greatest **ʾĀdām** among the [[ʿĂnāqīm]], says the text (*Joshua* 14:15; 15:13).
 
 ### What the men who were sent say about him
 
@@ -29,7 +29,7 @@ Later, a sentence is quoted that everyone knows: “*who will stand up before th
 
 ### What is left of him
 
-[[Kālév]] is one of the two men sent who did not give in to fear, with [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Numbers* 14:6-9). He receives [[Ḥèvřōn]] as his share, and ==drives out of it the three sons of the ʿĂnāq== (*Joshua* 15:14; *Judges* 1:20). *Judges* 1:10 also says that the tribe of Yəhūdāh struck them. The city of the ʿĂnāq's father becomes the city of [[Kālév]].
+[[Kālév]] is one of the two men sent who did not give in to fear, with [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Numbers* 14:6-9). He receives [[Ḥèvřōn]] as his share, and ==drives out of it the three sons of the ʿĂnāq== (*Joshua* 15:14; *Judges* 1:20). *Judges* 1:10 also says that the tribe of [[Yehudah|Yəhūdāh]] struck them. The city of the ʿĂnāq's father becomes the city of [[Kālév]].
 
 ## See also
 

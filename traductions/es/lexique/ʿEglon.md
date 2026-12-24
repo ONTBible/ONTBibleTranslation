@@ -7,21 +7,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*ʿÈglōn* / עֶגְלוֹן). El nombre viene de *ʿégèl*, el ternero. Una ciudad de las colinas de Yəhūdāh se llama igual.
+(*ʿÈglōn* / עֶגְלוֹן). El nombre viene de *ʿégèl*, el ternero. Una ciudad de las colinas de [[Yehudah|Yəhūdāh]] se llama igual.
 
 ## Dieciocho años de tributo
 
-ʿÈglōn es **mèlèkh**, rey, de Mōʾāv, al oriente del mar de la Sal. Yisřāʾél vuelve a hacer lo que es **řaʿ**, malo, a los ojos de **YHWH**, y **YHWH** hace a este rey más fuerte que él. ʿÈglōn se alía con ʿAmmōn y con ʿĂmāléq. Toma «*la ciudad de las palmeras*», cerca del Yařdén (*Jueces* 3:13).
+ʿÈglōn es **mèlèkh**, rey, de [[Moʾav|Mōʾāv]], al oriente del mar de la Sal. [[Yisraʾel|Yisřāʾél]] vuelve a hacer lo que es **řaʿ**, malo, a los ojos de **YHWH**, y **YHWH** hace a este rey más fuerte que él. ʿÈglōn se alía con [[ʿAmmon|ʿAmmōn]] y con [[ʿAmaleq|ʿĂmāléq]]. Toma «*la ciudad de las palmeras*», cerca del [[Yarden|Yařdén]] (*Jueces* 3:13).
 
-Durante dieciocho años, Yisřāʾél le lleva un tributo. El texto anota de paso que ʿÈglōn era un hombre muy gordo (*Jueces* 3:17).
+Durante dieciocho años, [[Yisraʾel|Yisřāʾél]] le lleva un tributo. El texto anota de paso que ʿÈglōn era un hombre muy gordo (*Jueces* 3:17).
 
 ## La habitación fresca
 
 [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]], que conduce a los portadores del tributo, vuelve solo. Dice que tiene una palabra secreta. «*¡Silencio!*», dice el rey, y toda su gente sale.
 
-ʿÈglōn está sentado en la habitación de arriba, la que es fresca. ʾÉhūd se acerca: «*Tengo una palabra de **ʾĔlohīm** para ti*» (*Jueces* 3:20). El rey se levanta de su asiento. El otro lo golpea en el vientre, y la grasa se cierra sobre la hoja.
+ʿÈglōn está sentado en la habitación de arriba, la que es fresca. [[ʾEhud-fils-de-Geraʾ|ʾÉhūd]] se acerca: «*Tengo una palabra de **ʾĔlohīm** para ti*» (*Jueces* 3:20). El rey se levanta de su asiento. El otro lo golpea en el vientre, y la grasa se cierra sobre la hoja.
 
 Los sirvientes encuentran las puertas cerradas. Creen que su señor está en el retrete, y esperan mucho tiempo antes de ir a buscar la llave.
 

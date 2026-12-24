@@ -1,0 +1,39 @@
+# ʿÉlī，Mattāth 的儿子
+
+## 读音
+
+*ʿê-LI*——重音在 *LI*。
+
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+
+## **Shém**（名字）
+
+（*ʿÉlī* / עֵלִי | *Hēli* / Ἡλί）。希腊文在这里写的是一个希伯来名字。我们不知道它是什么意思。它和动词 *ʿālāh*，上去，很像。把小 [[Shemuʾel|Shəmūʾél]] 养大的那位 [[ʿEli-kohen-à-Shiloh|kohén]] 也叫这个名字。
+
+## 路加说的祖父
+
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 大约三十岁。“*照人们的想法，他是 [[Yosef-epoux-de-Miryam|Yōséf]] 的儿子，[[Yosef-epoux-de-Miryam|Yōséf]] 是 ʿÉlī 的儿子*”（*路加福音* 3:23）。祖先的名单从这里开始，[[Yosef-epoux-de-Miryam|Yōséf]] 之后，第一个名字就是 ʿÉlī。
+
+*马太福音* 给 [[Yosef-epoux-de-Miryam|Yōséf]] 写的是另一位父亲：[[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]（*马太福音* 1:16）。人们提出过许多解释。两卷书自己都没有解释。
+
+## 另见
+
+家人：父亲 [[Mattat-pere-de-ʿEli|Mattāth]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[ʿEli-kohen-à-Shiloh|ʿÉlī，在 Shiloh 的 kohén]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 2242。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · עֵלִי
+
+新约是希腊文写的，这个名字只有一种写法：Ἡλί。这里给出的希伯来文，是它背后的那个名字。

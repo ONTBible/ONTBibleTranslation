@@ -6,13 +6,13 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל). The name means “my God is **ʾÉl**”. **ʾÉl** is the name of God in the singular.
 
 ## At the foot of the Ḥèřmōn
 
-The tribe of Mənashshèh is cut in two by the Yařdén. ʾĔlīʾél is a leader of the half that lives on the east. It stretches from the land of Bāshān to Mount Ḥèřmōn, the high mountain of the north (*1 Chronicles* 5:23).
+The tribe of [[Menashsheh|Mənashshèh]] is cut in two by the [[Yarden|Yařdén]]. ʾĔlīʾél is a leader of the half that lives on the east. It stretches from the land of [[Bashan|Bāshān]] to Mount [[Ḥermon|Ḥèřmōn]], the high mountain of the north (*1 Chronicles* 5:23).
 
 He is the third of the seven leaders. The text says of them that they are “*men of renown*” (*1 Chronicles* 5:24). Yet it tells none of their feats.
 

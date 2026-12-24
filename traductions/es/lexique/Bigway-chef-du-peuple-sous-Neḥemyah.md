@@ -6,7 +6,7 @@
 
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Bigway* / בִּגְוַי) quizá significa «feliz». El nombre viene probablemente de una lengua distinta del hebreo.
 
@@ -14,7 +14,7 @@
 
 Bigway pone su sello en el compromiso del pueblo, entre [[ʾAdoniyyah-chef-du-peuple-sous-Neḥemyah|ʾĂdoniyyāh]] y [[ʿAdin-chef-du-peuple-sous-Neḥemyah|ʿĀdīn]] (*Nehemías* 10:17 (10:16)).
 
-El nombre está ya dos veces en la lista de la primera vuelta. [[Bigway-revenu-avec-Zerubbavel|Un Bigway]] es allí uno de los hombres que conducen al pueblo con Zəřubbāvèl (*Esdras* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|Una familia Bigway]] cuenta 2 056 hombres (*Esdras* 2:14). El jefe de tiempos de Nəḥèmyāh viene quizá de ella.
+El nombre está ya dos veces en la lista de la primera vuelta. [[Bigway-revenu-avec-Zerubbavel|Un Bigway]] es allí uno de los hombres que conducen al pueblo con [[Zerubbavel|Zəřubbāvèl]] (*Esdras* 2:2). [[Bigway-ancêtre-d-une-famille-du-premier-retour|Una familia Bigway]] cuenta 2 056 hombres (*Esdras* 2:14). El jefe de tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] viene quizá de ella.
 
 ## El mismo nombre
 

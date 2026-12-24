@@ -7,15 +7,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Qīsh* / קִישׁ). We do not know what this name means.
 
 ## Who was taken away?
 
-Qīsh is the oldest of the three fathers named for [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5). The next verse adds: “*who was exiled from Yəřūshālayim*”, in the time of the **mèlèkh** Yəkhonyāh (*Esther* 2:6). The sentence may be speaking of Qīsh. It may also be speaking of Mořdŏkhay, who would then be very old.
+Qīsh is the oldest of the three fathers named for [[Mordekhai|Mořdŏkhay]] (*Esther* 2:5). The next verse adds: “*who was exiled from [[Yerushalayim|Yəřūshālayim]]*”, in the time of the **mèlèkh** [[Yehoyakhin|Yəkhonyāh]] (*Esther* 2:6). The sentence may be speaking of Qīsh. It may also be speaking of [[Mordekhai|Mořdŏkhay]], who would then be very old.
 
-The first **mèlèkh** of Yisřāʾél, Shāʾūl, was also from Binyāmin, and his father was called [[Qish|Qīsh]]. Our Qīsh may be that man, mentioned as a distant ancestor. The text does not say so.
+The first **mèlèkh** of [[Yisraʾel|Yisřāʾél]], [[Shaʾul-fils-de-Qish|Shāʾūl]], was also from [[Binyamin|Binyāmin]], and his father was called [[Qish|Qīsh]]. Our Qīsh may be that man, mentioned as a distant ancestor. The text does not say so.
 
 ## See also
 

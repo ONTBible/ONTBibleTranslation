@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shèvèř* / שֶׁבֶר). The same word has two meanings in Hebrew: “breaking”, and “grain” bought for food. We do not know which one is in the name.
 
@@ -16,13 +16,13 @@
 
 Shèvèř is the first son that [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]] gives to [[Kalev-fils-de-Ḥetsron|Kālév]] (*1 Chronicles* 2:48).
 
-The word is found in the story of Yōséf. Famine strikes, and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] learns “*that there is shèvèř in Mitsřayim*” (*Genesis* 42:1), that is, grain for sale. He sends his sons there. As a man's name, Shèvèř appears only once.
+The word is found in the story of [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Famine strikes, and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] learns “*that there is shèvèř in [[Mitsrayim|Mitsřayim]]*” (*Genesis* 42:1), that is, grain for sale. He sends his sons there. As a man's name, Shèvèř appears only once.
 
 ## See also
 
 Parents: [[Kalev-fils-de-Ḥetsron|Kālév]], the father, and [[Maʿakhah-concubine-de-Kalev|Maʿăkhāh]], the mother.
 
-Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] and [[Geshan|Géshān]], and others.
+His brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[ʾArdon|ʾAřdōn]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]] and [[Tirḥanah|Tiřḥănāh]], and others.
 
 ## How we know this
 

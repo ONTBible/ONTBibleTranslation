@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Nāʿam* / נָעַם). The name comes from a verb that means “to be sweet”, “to be pleasant”.
 
 ## The third son of Kālév
 
-This sweetness is found again in a better-known name, that of Noʿŏmī, the mother-in-law of Řūth. In misfortune, she will no longer want to be called that (*Ruth* 1:20).
+This sweetness is found again in a better-known name, that of [[Naʿomi|Noʿŏmī]], the mother-in-law of [[Rut|Řūth]]. In misfortune, she will no longer want to be called that (*Ruth* 1:20).
 
-Nāʿam is the last of the three sons of [[Kalev|Kālév]] in this list, after [[ʿIru|ʿĪřū]] and [[ʾElah-fils-de-Kalev|ʾÉlāh]] (*1 Chronicles* 4:15). The verse gives a next generation to ʾÉlāh, and none to Nāʿam.
+Nāʿam is the last of the three sons of [[Kalev|Kālév]] in this list, after [[ʿIru|ʿĪřū]] and [[ʾElah-fils-de-Kalev|ʾÉlāh]] (*1 Chronicles* 4:15). The verse gives a next generation to [[ʾElah-fils-de-Kalev|ʾÉlāh]], and none to Nāʿam.
 
 ## See also
 

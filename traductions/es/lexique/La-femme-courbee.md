@@ -8,13 +8,13 @@ El texto no da su nombre. No dice que viniera para que la curaran. Ella no pide 
 
 ## Derecha
 
-Yéshūaʿ la ve y la llama: «*Mujer, quedas desatada de tu debilidad*» (*Lucas* 13:12). Pone las manos sobre ella. Al instante se endereza, y da **kāvōd** a **ʾĔlohīm**: dice en voz alta su grandeza.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la ve y la llama: «*Mujer, quedas desatada de tu debilidad*» (*Lucas* 13:12). Pone las manos sobre ella. Al instante se endereza, y da **kāvōd** a **ʾĔlohīm**: dice en voz alta su grandeza.
 
 ## Discuten por causa de ella
 
-El jefe de la sinagoga está enfadado. El Shabbāth es el día en que se deja el trabajo. No la toma ni con ella, ni con Yéshūaʿ: habla a la multitud. Hay seis días para trabajar, dice, vengan a que los curen en esos días.
+El jefe de la sinagoga está enfadado. El Shabbāth es el día en que se deja el trabajo. No la toma ni con ella, ni con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: habla a la multitud. Hay seis días para trabajar, dice, vengan a que los curen en esos días.
 
-Yéshūaʿ responde que cada uno desata su buey o su asno, también ese día, para llevarlo a beber. Y a ella, «*una hija de ʾAvřāhām, a quien el acusador había atado hace dieciocho años*», ¿no había que desatarla? (*Lucas* 13:16). Los adversarios se avergüenzan, la multitud se alegra. A la mujer, de pie, ya no se la menciona.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde que cada uno desata su buey o su asno, también ese día, para llevarlo a beber. Y a ella, «*una hija de [[ʾAvraham|ʾAvřāhām]], a quien el acusador había atado hace dieciocho años*», ¿no había que desatarla? (*Lucas* 13:16). Los adversarios se avergüenzan, la multitud se alegra. A la mujer, de pie, ya no se la menciona.
 
 ## Cómo lo sabemos
 

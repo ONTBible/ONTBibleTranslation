@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Nākhōn* / נָכוֹן). Es una palabra corriente del hebreo. Significa «firme», «bien establecido», «listo».
 
 ## Una era junto al camino
 
-Una era es un suelo duro y llano donde se trilla el trigo. El cortejo que lleva el arca hacia Yəřūshālayim llega a «*la era de Nākhōn*» (*2 Samuel* 6:6). Allí tropiezan los bueyes y allí muere [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] por haber tocado el arca.
+Una era es un suelo duro y llano donde se trilla el trigo. El cortejo que lleva el arca de **YHWH** hacia [[Yerushalayim|Yəřūshālayim]] llega a «*la era de Nākhōn*» (*2 Samuel* 6:6). Allí tropiezan los bueyes y allí muere [[ʿUzzaʾ-fils-d-ʾAvinadav|ʿUzzāʾ]] por haber tocado el arca.
 
 Nākhōn es quizá el dueño de esa era. También puede ser el nombre del lugar: el texto no lo precisa. *1 Crónicas* cuenta la misma escena y la llama «*la era de Kīdon*» (*1 Crónicas* 13:9).
 

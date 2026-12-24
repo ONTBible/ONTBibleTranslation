@@ -1,0 +1,42 @@
+# Mattāth、ʿÉlīの父
+
+## 発音
+
+*mat-TATH* — *TATH*を強く発音します。
+
+- *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
+- *tt*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Mattāth* / מַתָּת | *Matthat* / Ματθάτ)。ギリシア語の後ろには、よくあるヘブライ語の語があります。*mattāth*、「贈り物」、人に差し出すものです。
+
+## Léwīの子Mattāthが、二度
+
+この人は[[ʿEli-fils-de-Mattat|ʿÉlī]]の父です。ですから、*ルカ福音書*の一覧に従えば、[[Yosef-epoux-de-Miryam|Yōséf]]の祖父です（*ルカ福音書* 3:24）。
+
+五節先に、まったく同じ二つの名が並んでいます。[[Lewi-fils-de-Shimʿon|Léwī]]という人の息子[[Mattat-pere-de-Ioreim|Mattāth]]です（*ルカ福音書* 3:29）。二人のあいだには二十八世代あります。確かに別の二人ですが、二組の名は、読んでいて取り違えるほどよく似ています。
+
+## あわせて読む
+
+家：父[[Lewi-fils-de-Malki|Léwī]]。
+
+息子：[[ʿEli-fils-de-Mattat|ʿÉlī]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Mattat-pere-de-Ioreim|Mattāth、Iōreimの父]]
+
+## どうして分かるのか
+
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、3158番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · מַתָּת
+
+新約聖書はギリシア語で書かれていて、この名をこの形でしか書いていません：Ματθάτ。ここに示したヘブライ語は、その後ろにある名です。

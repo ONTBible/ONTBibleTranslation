@@ -12,9 +12,9 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Shāwéh Qiřyāthayim* / שָׁוֵה קִרְיָתַיִם). It is often translated ==the plain of Qiřyāthayim==. The first word comes from a root that speaks of what is even, at the same level: hence, flat ground. It is a good guess, not a certainty.
+(*Shāwéh Qiřyāthayim* / שָׁוֵה קִרְיָתַיִם). It is often translated ==the plain of [[Qiryatayim|Qiřyāthayim]]==. The first word comes from a root that speaks of what is even, at the same level: hence, flat ground. It is a good guess, not a certainty.
 
 *Qiřyāthayim* is a dual, the form for what goes in twos: perhaps ==the double city==. This form is found again in [[Mitsřayim]].
 
@@ -22,7 +22,7 @@
 
 The army of the kings strikes the [[ʾÉmīm]] there (*Genesis* 14:5). The verse says no more about it, but the city is known from elsewhere.
 
-It is on the plateau, east of the Salt Sea. The sons of Řəʾūvén rebuild it (*Numbers* 32:37). Later it belongs to [[Mōʾāv]], and *Jeremiah* 48:1 weeps over its fall: “*it is ashamed, it is taken, Qiřyāthayim*”. *Ezekiel* 25:9 counts it among the cities that are ==the ornament of the land==.
+It is on the plateau, east of the Salt Sea. The sons of [[Reʾuven|Řəʾūvén]] rebuild it (*Numbers* 32:37). Later it belongs to [[Mōʾāv]], and *Jeremiah* 48:1 weeps over its fall: “*it is ashamed, it is taken, [[Qiryatayim|Qiřyāthayim]]*”. *Ezekiel* 25:9 counts it among the cities that are ==the ornament of the land==.
 
 *Deuteronomy* 2:10 tells the same thing from the other end: the [[ʾÉmīm]] lived there before [[Mōʾāv]]. ==The two texts meet on the map.==
 

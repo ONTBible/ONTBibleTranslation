@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥī* / אֲחִי). El nombre viene de *ʾāḥ*, «hermano». Quizá sea una forma corta de ʾĂḥiyyāh, «hermano de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Jefe de familia
 
-El registro de la tribu de Gād acaba de dar dos largas listas de nombres: siete hermanos, luego siete antepasados. ʾĂḥī llega después. Él sí recibe un título: «*jefe de la casa de sus padres*» (*1 Crónicas* 5:15).
+El registro de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] acaba de dar dos largas listas de nombres: siete hermanos, luego siete antepasados. ʾĂḥī llega después. Él sí recibe un título: «*jefe de la casa de sus padres*» (*1 Crónicas* 5:15).
 
 Conduce, pues, una gran familia. No se sabe si es la de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], de quien habla el versículo anterior, u otra.
 

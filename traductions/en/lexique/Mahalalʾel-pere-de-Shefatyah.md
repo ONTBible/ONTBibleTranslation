@@ -7,13 +7,13 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mahălalʾél* / מַהֲלַלְאֵל) means “praise of God”. It ends with **ʾÉl**, God.
 
 ## The oldest on the list
 
-When Yəřūshālayim is repopulated, [[ʿAtayah|ʿĂthāyāh]] is introduced with his ancestors, from the nearest to the most distant. Mahălalʾél is the last one named. Beyond him, the text jumps directly to [[Perets-fils-de-Yehudah|Pèřèts]], the son of Yəhūdāh, who lived many centuries before (*Nehemiah* 11:4). His name is very old: the [[Mahalalʾel|other Mahălalʾél]] of the Bible lived before the waters of Noaḥ's time (*Genesis* 5:12).
+When [[Yerushalayim|Yəřūshālayim]] is repopulated, [[ʿAtayah|ʿĂthāyāh]] is introduced with his ancestors, from the nearest to the most distant. Mahălalʾél is the last one named. Beyond him, the text jumps directly to [[Perets-fils-de-Yehudah|Pèřèts]], the son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], who lived many centuries before (*Nehemiah* 11:4). His name is very old: the [[Mahalalʾel|other Mahălalʾél]] of the Bible lived before the waters of [[Noaḥ]]'s time (*Genesis* 5:12).
 
 ## See also
 

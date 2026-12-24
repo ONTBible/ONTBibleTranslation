@@ -8,15 +8,15 @@
 - *h*: al final de la palabra, no se oye.
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mishmannāh* / מִשְׁמַנָּה) se relaciona quizá con una palabra que significa «graso», como se dice de una tierra rica. No es seguro.
 
 ## El cuarto
 
-De Mishmannāh se conocen la tribu y el rango: es «*el cuarto*» de los jefes de Gād que vinieron a Dāwid (*1 Crónicas* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] es el tercero, [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] el quinto.
+De Mishmannāh se conocen la tribu y el rango: es «*el cuarto*» de los jefes de [[Gad-fils-de-Yaʿaqov|Gād]] que vinieron a [[Dawid|Dāwid]] (*1 Crónicas* 12:11 (12:10)). [[ʾEliʾav-troisieme-des-chefs-de-Gad|ʾĔlīʾāv]] es el tercero, [[Yirmeyah-cinquieme-des-chefs-de-Gad|Yiřməyāh]] el quinto.
 
-La tribu de Gād tiene buenos pastos, al oriente del Yařdén, y mucho ganado (*Números* 32:1). Estos hombres dejaron sus animales por el desierto, allí donde se esconde Dāwid.
+La tribu de [[Gad-fils-de-Yaʿaqov|Gād]] tiene buenos pastos, al oriente del [[Yarden|Yařdén]], y mucho ganado (*Números* 32:1). Estos hombres dejaron sus animales por el desierto, allí donde se esconde [[Dawid|Dāwid]].
 
 ## Cómo lo sabemos
 

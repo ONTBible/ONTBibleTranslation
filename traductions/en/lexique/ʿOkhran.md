@@ -9,19 +9,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿOkhřān* / עׇכְרָן). The name probably comes from *ʿākhař*, to trouble, as one troubles water by stirring it. It would mean “the one who troubles”.
 
 ## A hard name to bear
 
-The same verb comes back in a story in the book of *Joshua*. A man, ʿĀkhān, has hidden plunder under his tent. Yəhōshuaʿ blames him for having troubled all Yisřāʾél, and the place where he dies is called the valley of ʿĀkhōř, “the trouble” (*Joshua* 7:25-26).
+The same verb comes back in a story in the book of *Joshua*. A man, [[ʿAkhan|ʿĀkhān]], has hidden plunder under his tent. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] blames him for having troubled all [[Yisraʾel|Yisřāʾél]], and the place where he dies is called the valley of [[ʿEmeq-ʿAkhor|ʿĀkhōř]], “the trouble” (*Joshua* 7:25-26).
 
 Nothing explains why ʿOkhřān had been given this name. His parents may have been thinking of a misfortune at the time, or of something else altogether.
 
 ## Father of the leader of ʾĀshéř
 
-He is from the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. His son [[Pagʿiʾel|Pagʿīʾél]] represents it before Moshèh (*Numbers* 1:13). It is always with him that ʿOkhřān is mentioned, five times in all, and never for himself.
+He is from the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]]. His son [[Pagʿiʾel|Pagʿīʾél]] represents it before [[Mosheh|Moshèh]] (*Numbers* 1:13). It is always with him that ʿOkhřān is mentioned, five times in all, and never for himself.
 
 ## See also
 

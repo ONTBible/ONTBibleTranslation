@@ -10,15 +10,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Řəʿūʾél* / רְעוּאֵל). “Friend of **ʾÉl**”. **ʾÉl** is a name of God.
 
 ## A name known before him
 
-Řəʿūʾél is of the tribe of Binyāmin. He is the son of [[Yivniyyah|Yivniyyāh]] and the father of [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]]. His grandson lives in Yəřūshālayim (*1 Chronicles* 9:8).
+Řəʿūʾél is of the tribe of [[Binyamin|Binyāmin]]. He is the son of [[Yivniyyah|Yivniyyāh]] and the father of [[Shefatyah-fils-de-Reʿuʾel|Shəfatyāh]]. His grandson lives in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 9:8).
 
-Other peoples used this name. [[Reʿuʾel-fils-d-ʿEsaw|A son of ʿÉsāw]] was called this (*Genesis* 36:4). In the land of Midyān, it is also the name of the man who took Moshèh in, after his flight from Mitsřayim (*Exodus* 2:18).
+Other peoples used this name. [[Reʿuʾel-fils-d-ʿEsaw|A son of ʿÉsāw]] was called this (*Genesis* 36:4). In the land of [[Midyan|Midyān]], it is also the name of the man who took [[Mosheh|Moshèh]] in, after his flight from [[Mitsrayim|Mitsřayim]] (*Exodus* 2:18).
 
 ## See also
 

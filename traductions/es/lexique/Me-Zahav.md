@@ -7,15 +7,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Mé Zāhāv* / מֵי זָהָב). El nombre significa «aguas de oro».
 
 ## Al final de una familia
 
-La lista de los reyes de ʾĔdōm termina con una mujer, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. Es hija de [[Matred|Matřéd]], y Matřéd es «*hija de Mé Zāhāv*» (*Génesis* 36:39; *1 Crónicas* 1:50).
+La lista de los reyes de [[ʾEdom|ʾĔdōm]] termina con una mujer, [[Mehetavʾel-fille-de-Matred|Məhétavʾél]]. Es hija de [[Matred|Matřéd]], y [[Matred|Matřéd]] es «*hija de Mé Zāhāv*» (*Génesis* 36:39; *1 Crónicas* 1:50).
 
-De costumbre se entiende que Mé Zāhāv es el padre de Matřéd. Pero «aguas de oro» se parece también a un nombre de lugar, y en hebreo se puede ser «hija» de una ciudad. El texto no da nada para decidir.
+De costumbre se entiende que Mé Zāhāv es el padre de [[Matred|Matřéd]]. Pero «aguas de oro» se parece también a un nombre de lugar, y en hebreo se puede ser «hija» de una ciudad. El texto no da nada para decidir.
 
 ## Ver también
 

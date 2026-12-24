@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה). The name means “servant of Yāh”. Yāh is a short form of **YHWH**.
 
 ## One generation, four names turned toward God
 
-ʿOvadyāh is the second son of [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], in the tribe of Yissākhāř (*1 Chronicles* 7:3). He and his three brothers all have a name in which **YHWH** or **ʾÉl**, God, can be heard. So does their father.
+ʿOvadyāh is the second son of [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], in the tribe of [[Yissakhar|Yissākhāř]] (*1 Chronicles* 7:3). He and his three brothers all have a name in which **YHWH** or **ʾÉl**, God, can be heard. So does their father.
 
 These brothers are leaders. Their whole tribe counts 87,000 fighters on its lists (*1 Chronicles* 7:5).
 

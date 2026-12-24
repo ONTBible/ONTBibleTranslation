@@ -10,15 +10,15 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם): we do not know exactly what this name means. About twenty men bear it in the Bible.
 
 ## The last of the chiefs
 
-Məshullām closes the list of the nine chiefs whom ʿÈzřāʾ sends to look for Ləwiyyim, the men of Léwī (*Ezra* 8:16). He comes after [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
+Məshullām closes the list of the nine chiefs whom [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends to look for [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]] (*Ezra* 8:16). He comes after [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
 
-A few months later, in Yəřūshālayim, a [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] steps into the matter of the marriages with foreign women (*Ezra* 10:15). Is he the same man? The time and the city fit, but the name is too common to be sure of it.
+A few months later, in [[Yerushalayim|Yəřūshālayim]], a [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] steps into the matter of the marriages with foreign women (*Ezra* 10:15). Is he the same man? The time and the city fit, but the name is too common to be sure of it.
 
 ## The same name
 

@@ -10,15 +10,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Nəvūshazbān* / נְבוּשַׁזְבָּן) es un nombre de Bāvèl. Significa «Nəvō me libera». Nəvō era el dios de los escribas.
+(*Nəvūshazbān* / נְבוּשַׁזְבָּן) es un nombre de [[Bavel|Bāvèl]]. Significa «[[Nevo-dieu-de-Bavel|Nəvō]] me libera». [[Nevo-dieu-de-Bavel|Nəvō]] era el dios de los escribas.
 
 ## Libera a un prisionero
 
-Nəvūshazbān es *řav-sāřīs*, jefe de los hombres de confianza del palacio. Yəřūshālayim arde, y se clasifica a los cautivos. Con [[Nevuzarʾadan|Nəvūzařʾădān]] y otros jefes, envía a buscar a [[Yirmeyahu|Yiřməyāhū]] al patio de la guardia (*Jeremías* 39:13-14).
+Nəvūshazbān es *řav-sāřīs*, jefe de los hombres de confianza del palacio. [[Yerushalayim|Yəřūshālayim]] arde, y se clasifica a los cautivos. Con [[Nevuzarʾadan|Nəvūzařʾădān]] y otros jefes, envía a buscar a [[Yirmeyahu|Yiřməyāhū]] al patio de la guardia (*Jeremías* 39:13-14).
 
-Lo confían a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], para que vuelva a su casa. Yiřməyāhū, a quien los suyos habían encerrado, es liberado por los vencedores.
+Lo confían a [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], para que vuelva a su casa. [[Yirmeyahu|Yiřməyāhū]], a quien los suyos habían encerrado, es liberado por los vencedores.
 
 ## Cómo lo sabemos
 

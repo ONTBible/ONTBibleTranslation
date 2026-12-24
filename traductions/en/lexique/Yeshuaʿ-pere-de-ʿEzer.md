@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) means “**YHWH** is salvation”, **YHWH** saves. It is a short form of Yəhōshuaʿ.
 
 ## The father of the ruler of Mitspāh
 
-The son of Yéshūaʿ, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]], rules the town of Mitspāh and repairs a corner of the wall (*Nehemiah* 3:19). After the fall of Yəřūshālayim, nearly a century and a half earlier, it was at Mitspāh that those who were left in the land had gathered (*Jeremiah* 40:6). We do not know whether the family of Yéshūaʿ was already living there. Many men bear this name after the return from Bāvèl, and this one appears only here.
+The son of Yéshūaʿ, [[ʿEzer-fils-de-Yeshuaʿ|ʿÉzèř]], rules the town of [[Mitspah|Mitspāh]] and repairs a corner of the wall (*Nehemiah* 3:19). After the fall of [[Yerushalayim|Yəřūshālayim]], nearly a century and a half earlier, it was at [[Mitspah|Mitspāh]] that those who were left in the land had gathered (*Jeremiah* 40:6). We do not know whether the family of Yéshūaʿ was already living there. Many men bear this name after the return from [[Bavel|Bāvèl]], and this one appears only here.
 
 ## See also
 

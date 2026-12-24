@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## A la cabeza de cinco nombres
 
-La familia de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] es una de las cuatro grandes familias de **kohănīm** que volvieron de Bāvèl. Contaba entonces 1 017 hombres (*Esdras* 2:39). En tiempos de ʿÈzřāʾ, cinco de ellos están casados con extranjeras. A Maʿăséyāh se lo nombra el primero, delante de [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] (*Esdras* 10:21).
+La familia de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] es una de las cuatro grandes familias de **kohănīm** que volvieron de [[Bavel|Bāvèl]]. Contaba entonces 1 017 hombres (*Esdras* 2:39). En tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], cinco de ellos están casados con extranjeras. A Maʿăséyāh se lo nombra el primero, delante de [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] (*Esdras* 10:21).
 
 El texto solo habla de los hombres. No da ni el nombre de las mujeres, ni su país.
 

@@ -1,0 +1,38 @@
+# Léwī 支派的 Nəthanyāhū
+
+## 读音
+
+*ne-than-YA-hu*——重音在 *YA*。
+
+- *ne*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
+- *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
+- *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
+- *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+
+## **Shém**（名字）
+
+（*Nəthanyāhū* / נְתַנְיָהוּ）的意思是“**YHWH** 给了”。
+
+## 两个名字，一个意思
+
+**mèlèkh** [[Yehoshafat|Yəhōshāfāt]] 派九个 [[Lewi|Léwī]] 族的人去教导百姓，Nəthanyāhū 是第二个（*历代志下* 17:8）。他有一个同伴叫 [[Yehonatan-envoye-par-Yehoshafat|Yəhōnāthān]]。他们的名字意思一样。两个名字都由同样的两部分组成，**YHWH** 的名字和动词“给”，只是次序相反。在希伯来文里，这两种构成法都很常见。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Netanyahu-pere-de-Yehudi|Nəthanyāhū，Yəhūdī 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 נְתַנְיָהוּ 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 5418。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · נְתַנְיָהוּ
+
+叫这个名字的不止一个人；编号 5418 是他们共用的。

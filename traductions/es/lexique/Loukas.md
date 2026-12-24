@@ -7,21 +7,21 @@
 - *u*: como en «luna».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Loukas* / Λουκᾶς). Es probablemente la forma corta de un nombre latino, Lucanus. No se sabe qué significa.
 
 ## El médico
 
-«*Los saluda Loukas, el médico, el amado*» (*Colosenses* 4:14). Es el único versículo que da su oficio. Un médico al lado de un hombre en la cárcel, eso cuenta. El texto no dice, sin embargo, que cuidara de Shāʾūl.
+«*Los saluda Loukas, el médico, el amado*» (*Colosenses* 4:14). Es el único versículo que da su oficio. Un médico al lado de un hombre en la cárcel, eso cuenta. El texto no dice, sin embargo, que cuidara de [[Shaʾul-de-Tarsos|Shāʾūl]].
 
-Shāʾūl acaba de nombrar a sus únicos compañeros salidos de Yisřāʾél, y Loukas no es uno de ellos. Por eso se piensa a menudo que venía de otro pueblo.
+[[Shaʾul-de-Tarsos|Shāʾūl]] acaba de nombrar a sus únicos compañeros salidos de [[Yisraʾel|Yisřāʾél]], y Loukas no es uno de ellos. Por eso se piensa a menudo que venía de otro pueblo.
 
 ## El último que queda
 
-En la carta a Filēmōn, Loukas es un compañero de trabajo entre otros, con [[Markos]], [[Aristarkhos]] y [[Demas|Dēmas]] (*Filemón* 1:24).
+En la carta a [[Filemon|Filēmōn]], Loukas es un compañero de trabajo entre otros, con [[Markos]], [[Aristarkhos]] y [[Demas|Dēmas]] (*Filemón* 1:24).
 
-Más tarde, según parece, Shāʾūl está preso de nuevo y cree cercano su fin. Dēmas lo ha dejado, los demás están lejos. Escribe cinco palabras en griego: ==«*Solo Loukas está conmigo*»== (*2 Timoteo* 4:11).
+Más tarde, según parece, [[Shaʾul-de-Tarsos|Shāʾūl]] está preso de nuevo y cree cercano su fin. [[Demas|Dēmas]] lo ha dejado, los demás están lejos. Escribe cinco palabras en griego: ==«*Solo Loukas está conmigo*»== (*2 Timoteo* 4:11).
 
 ## Dos libros sin nombre de autor
 

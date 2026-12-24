@@ -9,17 +9,17 @@
 
 ## La cuenta de una vida
 
-[[Sarah|Sāřāh]] acaba de morir. El español escribe: vivió ciento veintisiete años. El hebreo, en cambio, despliega las piezas una por una:
+[[Sarah|Sāřāh]] acaba de morir. En español diríamos: vivió ciento veintisiete años. El hebreo pone las monedas sobre la mesa, una por una:
 
 > «*Cien años, y veinte años, y siete años*» (Génesis 23:1)
 
-La palabra «años» vuelve tres veces, y el total no está escrito en ninguna parte. *Méʾāh* (מֵאָה) es ==cien==.
+La palabra «años» suena tres veces, y el total no está escrito en ninguna parte. *Méʾāh* (מֵאָה) es ==cien==.
 
 ## Una palabra que no concuerda
 
-En hebreo, los números pequeños cambian de traje según que el nombre contado sea masculino o femenino. Cinco y siete tienen dos formas, y hay que elegir. *Méʾāh* solo tiene una. Va con todos los nombres.
+En español, el cinco y el siete valen para todo, y son los cientos los que concuerdan: doscientos días, doscientas noches. En hebreo es al revés. Cinco y siete tienen dos formas, una para los nombres masculinos y otra para los femeninos, y hay que elegir. *Méʾāh* va con todos.
 
-En cambio, varía según la cantidad:
+Lo que la hace cambiar es la cantidad:
 
 - *méʾāh*, cien;
 - *māʾthayim*, doscientos, con la terminación que el hebreo reserva a los pares;
@@ -27,17 +27,18 @@ En cambio, varía según la cantidad:
 
 La última se encuentra sobre todo en la lista de los padres de antes de las aguas: «*ochocientos años*», «*novecientos años*» (Génesis 5:4-5).
 
-## Cien, cuando nadie lo cree
+## Cien, cuando nadie se lo cree
 
-Un número puede decir también el asombro. [[ʾAvraham|ʾAvřāhām]] ríe, y piensa: «*¿a un hombre de cien años le nacería un hijo?*» (Génesis 17:17). Cien es aquí la cifra de lo imposible. Cuatro capítulos más adelante, el niño ha nacido, y el texto repite el número: su padre tenía en efecto cien años (Génesis 21:5).
+Un número también puede decir el asombro. [[ʾAvraham|ʾAvřāhām]] se ríe, y piensa: «*¿a un hombre de cien años le va a nacer un hijo?*» (Génesis 17:17). Aquí, cien es la cifra de lo imposible. Cuatro capítulos más adelante el niño ya nació, y el texto repite el número: su padre tenía, efectivamente, cien años (Génesis 21:5).
 
-Puede decir, por último, la cosecha inesperada. [[Yitsḥaq|Yitsḥāq]] siembra en un año de hambre, y encuentra «méʾāh shəʿāřīm», cien medidas por una (Génesis 26:12).
+Y puede decir la cosecha que nadie esperaba. [[Yitsḥaq|Yitsḥāq]] siembra en un año de hambre, y saca «méʾāh shəʿāřīm», cien medidas por una (Génesis 26:12). Las Biblias en español lo dicen a veces en tres palabras que han quedado en la lengua: «*ciento por uno*».
 
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El número aparece allí 578 veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada מֵאָה: un nombre femenino, empleado con la misma forma ante los nombres de los dos géneros; el dual y el plural; la palabra se lee ya en la estela de Mesa, rey de [[Moʾav|Mōʾāv]], y en la inscripción del túnel de Siloé, en Yəřūshālayim.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada מֵאָה: el mismo número en fenicio, en ugarítico, en árabe y en acadio.
+- [Biblia *Reina-Valera*, revisión de 1960](https://www.biblegateway.com/versions/Reina-Valera-1960-RVR1960-Biblia/), para «ciento por uno», en Génesis 26:12.
 
 ## Formes
 

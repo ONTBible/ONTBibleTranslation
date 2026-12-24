@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Tsīḥāʾ* / צִיחָא): we do not know what this name means.
 
 ## At the head of the servants of the temple
 
-The *nəthīnīm*, the “given ones”, are attached to the temple to help the Ləwiyyim. When those who come back from Bāvèl are counted, the family of Tsīḥāʾ is the first one named (*Ezra* 2:43; *Nehemiah* 7:46). Later, in Yəřūshālayim, these servants live on the hill of the ʿOfèl. Two men are at their head, and one is also called [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] (*Nehemiah* 11:21). He is perhaps from the same family, or he only bears its name.
+The [[Netinim|nəthīnīm]], the “given ones”, are attached to the temple to help the [[Lewi|Ləwiyyim]]. When those who come back from [[Bavel|Bāvèl]] are counted, the family of Tsīḥāʾ is the first one named (*Ezra* 2:43; *Nehemiah* 7:46). Later, in [[Yerushalayim|Yəřūshālayim]], these servants live on the hill of the [[ʿOfel|ʿOfèl]]. Two men are at their head, and one is also called [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] (*Nehemiah* 11:21). He is perhaps from the same family, or he only bears its name.
 
 ## The same name
 

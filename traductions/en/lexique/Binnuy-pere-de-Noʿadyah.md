@@ -7,15 +7,15 @@
 - *oo*: as in “moon”.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Binnūy* / בִּנּוּי) means “built”, from the verb *bānāh*, to build.
 
 ## The father of a witness
 
-ʿÈzřāʾ and his people have been in Yəřūshālayim for three days. On the fourth, the silver and gold brought back from Bāvèl are weighed, in the house of God. Four men watch over the weighing. One of them is [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]], son of Binnūy, a man of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Ezra* 8:33).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] and his people have been in [[Yerushalayim|Yəřūshālayim]] for three days. On the fourth, the silver and gold brought back from [[Bavel|Bāvèl]] are weighed, in the house of God. Four men watch over the weighing. One of them is [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]], son of Binnūy, a man of the tribe of [[Lewi|Léwī]] (*Ezra* 8:33).
 
-Several men of Léwī are called Binnūy at this time. The text does not say whether this one is among them.
+Several men of [[Lewi|Léwī]] are called Binnūy at this time. The text does not say whether this one is among them.
 
 ## See also
 

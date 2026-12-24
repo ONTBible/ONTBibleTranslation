@@ -7,13 +7,13 @@
 - *w*: as in “week”, with rounded lips.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-(*Washtī* / וַשְׁתִּי). It is a name from Pāřas, Persia. We do not know what it means.
+(*Washtī* / וַשְׁתִּי). It is a name from [[Paras|Pāřas]], Persia. We do not know what it means.
 
 ## The women's feast
 
-[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] reigns over a hundred and twenty-seven provinces, from India to the land of Kūsh. In the third year, he invites his **sāřīm** and shows them his riches for a hundred and eighty days. Then he opens his garden to the whole city of Shūshan for seven more days. They drink from golden cups.
+[[ʾAḥashwerosh|ʾĂḥashwéřōsh]] reigns over a hundred and twenty-seven provinces, from India to the land of [[Koush|Kūsh]]. In the third year, he invites his **sāřīm** and shows them his riches for a hundred and eighty days. Then he opens his garden to the whole city of [[Shushan|Shūshan]] for seven more days. They drink from golden cups.
 
 Washtī is the **malkāh**, the queen. During this time, she gives a banquet for the women, in the royal house (*Esther* 1:9). It is the first thing we learn about her.
 
@@ -27,7 +27,7 @@ On the seventh day, the king has been drinking. He sends seven servants of the p
 
 The king consults those who know the law. [[Memukhan|Məmūkhān]], one of the seven great men of the kingdom, looks far ahead. Washtī has not only offended the king, he says. All the women will hear of it and despise their husbands (*Esther* 1:16-17).
 
-He proposes a law that cannot be taken back: Washtī will no longer come before ʾĂḥashwéřōsh, and her place will go to another, “*better than she*” (*Esther* 1:19). She had refused to come once. She is forbidden to come forever. Letters go out to all the provinces, each in its own writing.
+He proposes a law that cannot be taken back: Washtī will no longer come before [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], and her place will go to another, “*better than she*” (*Esther* 1:19). She had refused to come once. She is forbidden to come forever. Letters go out to all the provinces, each in its own writing.
 
 ## The empty place
 

@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Shoham* / שֹׁהַם) es el nombre de una piedra preciosa. Ya no se sabe cuál, quizá el ónice.
 
 ## Un hombre de Léwī con nombre de piedra
 
-Dos piedras de *shoham* estaban fijadas en los hombros del gran **kohén**. En ellas se habían grabado los nombres de los doce hijos de Yisřāʾél (*Éxodo* 28:9-12). Que un hombre de Léwī se llame Shoham no es, pues, un nombre cualquiera: la piedra pertenece al mundo del santuario. Él es de la familia de Məřāřī, en la casa de [[Yaʿaziyyahu|Yaʿăziyyāhū]] (*1 Crónicas* 24:27). Está inscrito para el sorteo del servicio. La Biblia no dice más.
+Dos piedras de *shoham* estaban fijadas en los hombros del gran **kohén**. En ellas se habían grabado los nombres de los doce hijos de [[Yisraʾel|Yisřāʾél]] (*Éxodo* 28:9-12). Que un hombre de [[Lewi|Léwī]] se llame Shoham no es, pues, un nombre cualquiera: la piedra pertenece al mundo del santuario. Él es de la familia de [[Merari|Məřāřī]], en la casa de [[Yaʿaziyyahu|Yaʿăziyyāhū]] (*1 Crónicas* 24:27). Está inscrito para el sorteo del servicio. La Biblia no dice más.
 
 ## Ver también
 

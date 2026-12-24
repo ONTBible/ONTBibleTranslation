@@ -8,29 +8,29 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Řékhāv* / רֵכָב). El nombre significa quizá «tropa de jinetes». Se escribe con las mismas letras que *řèkhèv*, el carro. El texto mismo no hace esta relación.
 
 ## El hombre detrás de un nombre de familia
 
-Řékhāv no hace nada ni dice nada en la Biblia. Se lo conoce por [[Yehonadav|Yəhōnādāv]], presentado siempre como «hijo de Řékhāv». Este Yəhōnādāv sube al carro de [[Yehuʾ|Yéhūʾ]] y lo acompaña a la casa del Baʿal (*2 Reyes* 10:15 y 10:23).
+Řékhāv no hace nada ni dice nada en la Biblia. Se lo conoce por [[Yehonadav|Yəhōnādāv]], presentado siempre como «hijo de Řékhāv». Este [[Yehonadav|Yəhōnādāv]] sube al carro de [[Yehuʾ|Yéhūʾ]] y lo acompaña a la casa del [[Baʿal]] (*2 Reyes* 10:15 y 10:23).
 
 Sus descendientes, en cambio, llevan el nombre del antepasado. Los llaman «la casa de los Řékhāvīm» (*Jeremías* 35:2).
 
 ## Gente venida de Ḥammath
 
-Una lista de *1 Crónicas* se remonta más arriba. Nombra a unas familias de escribas que viven en Yaʿbéts. Son, dice, «*los Qīnīm venidos de Ḥammath, padre de la casa de Řékhāv*» (*1 Crónicas* 2:55).
+Una lista de *1 Crónicas* se remonta más arriba. Nombra a unas familias de escribas que viven en [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]]. Son, dice, «*los [[Qeni|Qīnīm]] venidos de [[Ḥammat|Ḥammath]], padre de la casa de Řékhāv*» (*1 Crónicas* 2:55).
 
-Ḥammath puede ser un antepasado o un lugar: el versículo se lee de las dos maneras. Los Qīnīm son un pueblo aparte, que vive entre las tribus. El suegro de Moshèh era de ellos (*Jueces* 1:16).
+[[Ḥammat|Ḥammath]] puede ser un antepasado o un lugar: el versículo se lee de las dos maneras. Los [[Qeni|Qīnīm]] son un pueblo aparte, que vive entre las tribus. El suegro de [[Mosheh|Moshèh]] era de ellos (*Jueces* 1:16).
 
 ## Copas llenas sobre la mesa
 
-Bajo Yəhōyāqīm, **mèlèkh** de Yəhūdāh, el ejército de Bāvèl entra en el país. Los Řékhāvīm dejan sus tiendas y se refugian en Yəřūshālayim.
+Bajo [[Yehoyaqim|Yəhōyāqīm]], **mèlèkh** de [[Yehudah|Yəhūdāh]], el ejército de [[Bavel|Bāvèl]] entra en el país. Los Řékhāvīm dejan sus tiendas y se refugian en [[Yerushalayim|Yəřūshālayim]].
 
 [[Yirmeyahu|Yiřməyāhū]] los hace entrar en una sala de la casa de **YHWH**. [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] está allí con sus hermanos, sus hijos y toda la familia. Ponen delante de ellos jarras llenas de vino y copas. «*¡Beban vino!*» (*Jeremías* 35:5).
 
-==Se niegan.== Su antepasado Yōnādāv, hijo de Řékhāv, les prohibió el vino, las casas y los campos. Le han obedecido, hombres, mujeres y niños. **YHWH** pone entonces su fidelidad como ejemplo delante de Yəhūdāh: ellos escuchan a un hombre muerto desde hace mucho tiempo, y el pueblo no escucha a **YHWH**, que le habla todavía (*Jeremías* 35:14-16).
+==Se niegan.== Su antepasado [[Yehonadav|Yōnādāv]], hijo de Řékhāv, les prohibió el vino, las casas y los campos. Le han obedecido, hombres, mujeres y niños. **YHWH** pone entonces su fidelidad como ejemplo delante de [[Yehudah|Yəhūdāh]]: ellos escuchan a un hombre muerto desde hace mucho tiempo, y el pueblo no escucha a **YHWH**, que le habla todavía (*Jeremías* 35:14-16).
 
 ## Ver también
 

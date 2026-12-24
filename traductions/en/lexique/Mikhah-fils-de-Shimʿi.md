@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāh* / מִיכָה). It is a short form of Mīkhāyāh, which is a question: “who is like Yāh?” *Yāh* is a short form of **YHWH**.
 
 ## On the other side of the Yařdén
 
-Mīkhāh belongs to the tribe of Řəʾūvén (*1 Chronicles* 5:5). It lives east of the river Yařdén, in a land of flocks. He is the fifth in a list of eight men who follow one another from father to son.
+Mīkhāh belongs to the tribe of [[Reʾuven|Řəʾūvén]] (*1 Chronicles* 5:5). It lives east of the river [[Yarden|Yařdén]], in a land of flocks. He is the fifth in a list of eight men who follow one another from father to son.
 
 His grandson bears the name [[Baʿal-fils-de-Reʾayah|Baʿal]], that of a god of the land. In the same family, one name asks “who is like Yāh?”, and another says “Baʿal”.
 

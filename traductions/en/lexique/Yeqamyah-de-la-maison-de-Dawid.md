@@ -9,13 +9,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yəqamyāh* / יְקַמְיָה). The name means “Yāh will rise”. It comes from *qūm*, to rise, to stand upright. *Yāh* is a short form of **YHWH**.
 
 ## Son or grandson of the captive king
 
-Yəqamyāh is listed between [[Shenʾatstsar|Shènʾatstsař]] and [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Chronicles* 3:18). The list does not write “son of” before him. So he can be read as a son of Yəkhonyāh, the last young king taken away to Bāvèl, or as a son of [[Sheʾaltiʾel|Shəʾaltīʾél]]. Another [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] appears in the previous chapter, in another branch of Yəhūdāh (*1 Chronicles* 2:41).
+Yəqamyāh is listed between [[Shenʾatstsar|Shènʾatstsař]] and [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Chronicles* 3:18). The list does not write “son of” before him. So he can be read as a son of [[Yehoyakhin|Yəkhonyāh]], the last young king taken away to [[Bavel|Bāvèl]], or as a son of [[Sheʾaltiʾel|Shəʾaltīʾél]]. Another [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] appears in the previous chapter, in another branch of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:41).
 
 ## See also
 

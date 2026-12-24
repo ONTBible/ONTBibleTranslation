@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) significa «Yāhū ha tenido en cuenta». *Yāhū* es una forma corta de **YHWH**.
 
 ## Mil setecientos hombres
 
-No toda la gente de Léwī trabaja en el santuario. Ḥăshavyāhū, de la familia de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], está al frente de 1 700 hombres de valor. Con ellos vigila el país de Yisřāʾél al occidente del río Yařdén. Allí se ocupan de dos cosas a la vez: «*todo el trabajo de **YHWH** y el servicio del **mèlèkh***» (*1 Crónicas* 26:30). Al otro lado del río, la misma tarea le toca a [[Yeriyyah|Yəřiyyāh]].
+No toda la gente de [[Lewi|Léwī]] trabaja en el santuario. Ḥăshavyāhū, de la familia de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], está al frente de 1 700 hombres de valor. Con ellos vigila el país de [[Yisraʾel|Yisřāʾél]] al occidente del río [[Yarden|Yařdén]]. Allí se ocupan de dos cosas a la vez: «*todo el trabajo de **YHWH** y el servicio del **mèlèkh***» (*1 Crónicas* 26:30). Al otro lado del río, la misma tarea le toca a [[Yeriyyah|Yəřiyyāh]].
 
 ## El mismo nombre
 

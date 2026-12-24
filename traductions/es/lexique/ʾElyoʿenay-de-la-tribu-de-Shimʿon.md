@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי). El nombre es una pequeña frase: «hacia **YHWH** están mis ojos». *Yō*, en medio, es una forma corta de **YHWH**.
 
 ## Pastores faltos de espacio
 
-ʾÈlyōʿénay abre una línea de siete nombres, en la lista de los jefes de la tribu de Shimʿōn (*1 Crónicas* 4:36). Estos hombres viven de sus rebaños, en el mediodía del país.
+ʾÈlyōʿénay abre una línea de siete nombres, en la lista de los jefes de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:36). Estos hombres viven de sus rebaños, en el mediodía del país.
 
-Sus familias «*se extendieron en gran número*» (*1 Crónicas* 4:38). Hay que alimentar a más animales. ʾÈlyōʿénay y los otros jefes salen, pues, a buscar tierras nuevas, en tiempos del **mèlèkh** Ḥizqiyyāhū.
+Sus familias «*se extendieron en gran número*» (*1 Crónicas* 4:38). Hay que alimentar a más animales. ʾÈlyōʿénay y los otros jefes salen, pues, a buscar tierras nuevas, en tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 ## El mismo nombre
 

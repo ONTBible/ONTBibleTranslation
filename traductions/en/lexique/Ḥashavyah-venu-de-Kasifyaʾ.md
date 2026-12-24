@@ -9,21 +9,21 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) means “Yāh has taken into account”. Yāh is a short form of **YHWH**.
 
 ## Help on the road
 
-ʿÈzřāʾ is camping with his people beside a river, on the way to Yəřūshālayim. He has no men of Léwī for the service of the sanctuary. His envoys find some at Kāsifyāʾ. Ḥăshavyāh arrives with [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] and twenty men of their kin, from the family of [[Merari|Məřāřī]] (*Ezra* 8:19).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] is camping with his people beside a river, on the way to [[Yerushalayim|Yəřūshālayim]]. He has no men of [[Lewi|Léwī]] for the service of the sanctuary. His envoys find some at [[Kasifyaʾ|Kāsifyāʾ]]. Ḥăshavyāh arrives with [[Yeshaʿyah-de-la-famille-de-Merari|Yəshaʿyāh]] and twenty men of their kin, from the family of [[Merari|Məřāřī]] (*Ezra* 8:19).
 
 With [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], he is given charge of the silver, the gold and the objects offered for the house of God, until the end of the journey (*Ezra* 8:24).
 
 ## Singing in turn
 
-Later, a Ḥăshavyāh puts his seal on the written pledge of the people, among the Ləwiyyim (*Nehemiah* 10:12 (10:11)).
+Later, a Ḥăshavyāh puts his seal on the written pledge of the people, among the [[Lewi|Ləwiyyim]] (*Nehemiah* 10:12 (10:11)).
 
-We also find him at the head of the leaders of the Ləwiyyim. Two groups stand face to face to praise and thank God, as [[Dawid|Dāwid]] had asked, “*watch after watch*” (*Nehemiah* 12:24). It is probably the same man, but these lists do not give his father.
+We also find him at the head of the leaders of the [[Lewi|Ləwiyyim]]. Two groups stand face to face to praise and thank God, as [[Dawid|Dāwid]] had asked, “*watch after watch*” (*Nehemiah* 12:24). It is probably the same man, but these lists do not give his father.
 
 ## The same name
 

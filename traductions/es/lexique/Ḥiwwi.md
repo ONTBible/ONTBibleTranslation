@@ -8,25 +8,25 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *ww*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥiwwī* / הַחִוִּי) es uno de los pueblos de [[Kenaʿan|Kənaʿan]]. ==Solo se lo conoce por la Biblia.== Ningún otro texto antiguo lo nombra.
 
 ¿De dónde viene este nombre? Se ha pensado en «aldeanos», en gente que vive en campamentos, en un clan de la serpiente. Nada es seguro. En *Génesis* 34:2, la traducción griega lee incluso otro pueblo, los horitas. Algunos estudiosos han concluido que los dos eran uno solo.
 
-El texto los sitúa en [[Shekhem|Shəkhèm]], en Givʿōn, y más arriba, al pie del Ḥèřmōn (*Josué* 11:3).
+El texto los sitúa en [[Shekhem|Shəkhèm]], en [[Givʿon|Givʿōn]], y más arriba, al pie del [[Ḥermon|Ḥèřmōn]] (*Josué* 11:3).
 
 ## El pan seco
 
-Givʿōn tiene miedo. Sus vecinos han caído uno tras otro. Entonces sus habitantes toman odres reventados, sandalias remendadas, pan seco que se desmiga, y van a ver a Yəhōshuaʿ. Dicen que vienen de muy lejos.
+[[Givʿon|Givʿōn]] tiene miedo. Sus vecinos han caído uno tras otro. Entonces sus habitantes toman odres reventados, sandalias remendadas, pan seco que se desmiga, y van a ver a [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Dicen que vienen de muy lejos.
 
-Yəhōshuaʿ hace la paz con ellos y les da una **bəřīth** (*Josué* 9:15). Tres días más tarde se descubre que viven al lado.
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] hace la paz con ellos y les da una **bəřīth** (*Josué* 9:15). Tres días más tarde se descubre que viven al lado.
 
-¿Y ahora? Mintieron. Pero se les juró por **YHWH**, y ==la palabra se mantiene==. Vivirán, como cortadores de leña y aguadores para el altar (9:27). *Josué* 11:19 lo recuerda: ninguna otra ciudad hizo la paz con Yisřāʾél.
+¿Y ahora? Mintieron. Pero se les juró por **YHWH**, y ==la palabra se mantiene==. Vivirán, como cortadores de leña y aguadores para el altar (9:27). *Josué* 11:19 lo recuerda: ninguna otra ciudad hizo la paz con [[Yisraʾel|Yisřāʾél]].
 
 ## La otra astucia
 
-En [[Shekhem|Shəkhèm]] es al revés. El hijo de Ḥămōř el Ḥiwwī toma por la fuerza a Dīnāh, la hija de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Sus hermanos responden «*con astucia*» (*Génesis* 34:13). Prometen formar un solo pueblo. Luego dos de ellos matan a todos los hombres de la ciudad.
+En [[Shekhem|Shəkhèm]] es al revés. El hijo de [[Ḥamor|Ḥămōř]] el Ḥiwwī toma por la fuerza a [[Dinah|Dīnāh]], la hija de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Sus hermanos responden «*con astucia*» (*Génesis* 34:13). Prometen formar un solo pueblo. Luego dos de ellos matan a todos los hombres de la ciudad.
 
 Pon los dos relatos uno al lado del otro. ==En uno, los Ḥiwwī engañan y se les cumple la palabra. En el otro, se los engaña y no se les cumple.==
 

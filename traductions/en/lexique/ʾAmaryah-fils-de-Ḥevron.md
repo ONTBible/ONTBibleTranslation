@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) means “Yāh has promised”. The verb is *ʾāmař*, to say. Yāh is a short form of **YHWH**.
 
 ## The second of his house
 
-ʾĂmařyāh is a man of Léwī, of the family of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. He is the second of four, behind [[Yeriyyahu|Yəřiyyāhū]] (*1 Chronicles* 23:19). The list comes back in the next chapter, and he keeps his place (*1 Chronicles* 24:23). This time, the order of service is drawn by lot. This takes place before [[Dawid|Dāwid]] and the heads of families. The greatest and the smallest are treated in the same way (*1 Chronicles* 24:31).
+ʾĂmařyāh is a man of [[Lewi|Léwī]], of the family of [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. He is the second of four, behind [[Yeriyyahu|Yəřiyyāhū]] (*1 Chronicles* 23:19). The list comes back in the next chapter, and he keeps his place (*1 Chronicles* 24:23). This time, the order of service is drawn by lot. This takes place before [[Dawid|Dāwid]] and the heads of families. The greatest and the smallest are treated in the same way (*1 Chronicles* 24:31).
 
 ## See also
 

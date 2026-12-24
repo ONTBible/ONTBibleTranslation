@@ -6,25 +6,25 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
-(*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). The Greek transcribes a Hebrew name, probably a short form of *Yōséf*, “he adds”. Indeed, where *Mark* writes Iōsēs, *Matthew* 27:56 writes Iōsēf.
+(*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). The Greek transcribes a Hebrew name, probably a short form of *Yōséf*, “he adds”. Indeed, where *Mark* writes Iōsēs, *Matthew* 27:56 writes [[Iosekh|Iōsēf]].
 
 ## Known through his mother
 
-Many women had been following Yéshūaʿ since Gālīl, and several of them were called Miřyām. They had to be told apart. One of them is “*the mother of Yaʿăqov the small and of Yōsé*” (*Mark* 15:40).
+Many women had been following [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] since [[Galil|Gālīl]], and several of them were called Miřyām. They had to be told apart. One of them is “*the mother of [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] the small and of Yōsé*” (*Mark* 15:40).
 
-Yōsé serves only for this: to say [[Miryam-mere-de-Yaʿaqov-et-de-Yose|which Miřyām]] is meant. A few verses further on, his name is enough: “*Miřyām, that of Yōsé*”, watches where the body is laid (*Mark* 15:47). He himself is never shown. The text does not say whether he was in Yəřūshālayim that day.
+Yōsé serves only for this: to say [[Miryam-mere-de-Yaʿaqov-et-de-Yose|which Miřyām]] is meant. A few verses further on, his name is enough: “[[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]*, that of Yōsé*”, watches where the body is laid (*Mark* 15:47). He himself is never shown. The text does not say whether he was in [[Yerushalayim|Yəřūshālayim]] that day.
 
 ## Another Yōsé
 
-Yéshūaʿ too had a brother named [[Yose-frere-de-Yeshuaʿ|Yōsé]], and another named Yaʿăqov (*Mark* 6:3). Their mother was also called Miřyām. These three names were very common. The text says nowhere that this would be the same family.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] too had a brother named [[Yose-frere-de-Yeshuaʿ|Yōsé]], and another named [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] (*Mark* 6:3). Their mother was also called [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. These three names were very common. The text says nowhere that this would be the same family.
 
 ## See also
 
 House: [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], the mother.
 
-Brother: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]].
+His brother: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] the small, perhaps the son of [[Ḥalfay]].
 
 ## The same name
 

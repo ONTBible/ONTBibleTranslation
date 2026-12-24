@@ -10,13 +10,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshullām* / מְשֻׁלָּם): we do not know what this name means.
 
 ## The one who stepped in?
 
-When the people agree to send the foreign women away, two men stand up against the decision, or else take charge of it: the Hebrew allows both. A [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] supports them, with a man of Léwī named Shabbəthay (*Ezra* 10:15). Further on, a Məshullām from the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] is on the list of the men married to a foreign woman (*Ezra* 10:29). Is he the same one? The text does not say, and the name was very common.
+When the people agree to send the foreign women away, two men stand up against the decision, or else take charge of it: the Hebrew allows both. A [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] supports them, with a man of [[Lewi|Léwī]] named [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]] (*Ezra* 10:15). Further on, a Məshullām from the family of [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] is on the list of the men married to a foreign woman (*Ezra* 10:29). Is he the same one? The text does not say, and the name was very common.
 
 ## The same name
 

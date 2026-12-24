@@ -6,19 +6,19 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
-(*Bèlaʿ* / בֶּלַע). El nombre significa quizá «lo que se traga», del verbo *bālaʿ*, tragar. Una pequeña ciudad cerca del mar de la Sal se llamaba también Bèlaʿ (*Génesis* 14:2).
+(*Bèlaʿ* / בֶּלַע). El nombre significa quizá «lo que se traga», del verbo *bālaʿ*, tragar. Una pequeña ciudad cerca del mar de la Sal se llamaba también [[Belaʿ|Bèlaʿ]] (*Génesis* 14:2).
 
 ## Primero en todas partes
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] es el último hijo de Yaʿăqov, y Bèlaʿ es su primogénito. Abre la lista en la partida hacia Mitsřayim (*Génesis* 46:21).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] es el último hijo de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], y Bèlaʿ es su primogénito. Abre la lista en la partida hacia [[Mitsrayim|Mitsřayim]] (*Génesis* 46:21).
 
-Las listas siguientes cambian mucho: se añaden nombres, otros desaparecen. ==Pero todas empiezan por Bèlaʿ.== «*Binyāmin engendró a Bèlaʿ, su primogénito*» (*1 Crónicas* 8:1).
+Las listas siguientes cambian mucho: se añaden nombres, otros desaparecen. ==Pero todas empiezan por Bèlaʿ.== «[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] *engendró a Bèlaʿ, su primogénito*» (*1 Crónicas* 8:1).
 
 ## Hijos que se convierten en clanes
 
-A orillas del Yařdén, su familia forma un clan, y dos de sus hijos forman cada uno otro: [[ʾArd-fils-de-Belaʿ|ʾAřd]] y [[Naʿaman-fils-de-Belaʿ|Naʿămān]] (*Números* 26:38-40). En el *Génesis*, esos dos nombres eran los de sus hermanos. El texto no explica este desplazamiento.
+A orillas del [[Yarden|Yařdén]], su familia forma un clan, y dos de sus hijos forman cada uno otro: [[ʾArd-fils-de-Belaʿ|ʾAřd]] y [[Naʿaman-fils-de-Belaʿ|Naʿămān]] (*Números* 26:38-40). En el *Génesis*, esos dos nombres eran los de sus hermanos. El texto no explica este desplazamiento.
 
 *Crónicas* da todavía dos listas de sus hijos, muy diferentes. Una cuenta cinco hijos, jefes de casa, todos **gibbōřīm**; veintidós mil treinta y cuatro hombres descienden de ellos (*1 Crónicas* 7:7). La otra nombra a nueve, dos de los cuales se llaman Géřāʾ (*1 Crónicas* 8:3-5). Estas listas vienen quizá de épocas diversas, en las que contaban otras familias.
 

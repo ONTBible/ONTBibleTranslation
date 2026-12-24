@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Tařshīsh* / תַּרְשִׁישׁ) es ==un puerto muy lejano==, al final del mar. No se sabe dónde.
 
@@ -23,11 +23,11 @@ Lo más frecuente es elegir España. Al estudiar la plata encontrada en tesoros 
 
 A Tařshīsh se la conoce sobre todo por sus cargamentos. *Jeremías* 10:9 habla de la plata en láminas «*que traen de Tařshīsh*». *Ezequiel* 27:12 añade el hierro, el estaño y el plomo.
 
-«Nave de Tařshīsh» llegó incluso a ser el nombre de una clase de barco, la gran nave del viaje largo. Las de Shəlomoh vuelven una vez cada tres años, cargadas de oro, de plata, de marfil y de monos (*1 Reyes* 10:22).
+«Nave de Tařshīsh» llegó incluso a ser el nombre de una clase de barco, la gran nave del viaje largo. Las de [[Shelomoh|Shəlomoh]] vuelven una vez cada tres años, cargadas de oro, de plata, de marfil y de monos (*1 Reyes* 10:22).
 
 ## El hombre que parte hacia el lado opuesto
 
-Yōnāh recibe una orden: ve a [[Ninweh|Nīnəwéh]]. Está a oriente, por tierra. Él baja al puerto y toma un barco para Tařshīsh, a occidente, por mar.
+[[Yonah|Yōnāh]] recibe una orden: ve a [[Ninweh|Nīnəwéh]]. Está a oriente, por tierra. Él baja al puerto y toma un barco para Tařshīsh, a occidente, por mar.
 
 El versículo repite el nombre tres veces, y dice dos veces la verdadera razón: «*lejos de delante de* **YHWH**» (*Jonás* 1:3). ==No va a alguna parte. Se va.==
 
@@ -37,7 +37,7 @@ Más tarde confiesa por qué. Sabía que **YHWH** está lleno de **ḥèsèd**, 
 
 Su casa: [[Yawan|Yāwān]], su padre; [[Yafet|Yèfèth]], su abuelo; sus hermanos [[ʾElishah|ʾĔlīshāh]], [[Kittim|Kittīm]] y [[Dodanim|Dodānīm]].
 
-La ciudad de la que Yōnāh huía: [[Ninweh|Nīnəwéh]].
+La ciudad de la que [[Yonah|Yōnāh]] huía: [[Ninweh|Nīnəwéh]].
 
 ## El mismo nombre
 

@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bəʿōř* / בְּעוֹר). The name means “fire that burns”.
 
 ## Two fathers with the same name
 
-Bəʿōř is named to say whose son [[Belaʿ-fils-de-Beʿor|Bèlaʿ]] is, the first **mèlèkh** of ʾĔdōm (*Genesis* 36:32; *1 Chronicles* 1:43). He is not a king himself.
+Bəʿōř is named to say whose son [[Belaʿ-fils-de-Beʿor|Bèlaʿ]] is, the first **mèlèkh** of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:32; *1 Chronicles* 1:43). He is not a king himself.
 
-Another [[Beʿor-pere-de-Bilʿam|Bəʿōř]] has a son Bilʿām, the man whom the **mèlèkh** of Mōʾāv sends for to curse Yisřāʾél (*Numbers* 22:5). Bèlaʿ son of Bəʿōř, Bilʿām son of Bəʿōř: the names are very much alike. But one reigns in Dinhāvāh, the other lives in Pəthōř, near the river. The text does not make them one family.
+Another [[Beʿor-pere-de-Bilʿam|Bəʿōř]] has a son [[Bilʿam|Bilʿām]], the man whom the **mèlèkh** of [[Moʾav|Mōʾāv]] sends for to curse [[Yisraʾel|Yisřāʾél]] (*Numbers* 22:5). [[Belaʿ-fils-de-Beʿor|Bèlaʿ]] son of Bəʿōř, [[Bilʿam|Bilʿām]] son of Bəʿōř: the names are very much alike. But one reigns in [[Dinhavah|Dinhāvāh]], the other lives in [[Petor|Pəthōř]], near the river. The text does not make them one family.
 
 ## See also
 

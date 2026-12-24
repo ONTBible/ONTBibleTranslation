@@ -9,15 +9,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *bb*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shabbəthay* / שַׁבְּתַי) viene de *shabbāth*, el día en que se deja de trabajar.
 
 ## El que se ocupa de los trabajos
 
-El hombre que lleva el nombre del día de descanso tiene a su cargo un trabajo: todo lo que se hace en el exterior, para la casa de Dios (*Nehemías* 11:16). Lo comparte con [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]. Los dos son jefes entre los Ləwiyyim, los hombres de la tribu de [[Lewi-fils-de-Yaʿaqov|Léwī]].
+El hombre que lleva el nombre del día de descanso tiene a su cargo un trabajo: todo lo que se hace en el exterior, para la casa de Dios (*Nehemías* 11:16). Lo comparte con [[Yozavad-charge-des-travaux-du-dehors|Yōzāvād]]. Los dos son jefes entre los [[Lewi|Ləwiyyim]], los hombres de la tribu de [[Lewi|Léwī]].
 
-Un [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], hombre de Léwī también, había intervenido cuando ʿÈzřāʾ investigaba los matrimonios con extranjeras (*Esdras* 10:15). Quizá sea el mismo hombre.
+Un [[Shabbetay-mêle-à-l-affaire-des-mariages|Shabbəthay]], hombre de [[Lewi|Léwī]] también, había intervenido cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] investigaba los matrimonios con extranjeras (*Esdras* 10:15). Quizá sea el mismo hombre.
 
 ## El mismo nombre
 

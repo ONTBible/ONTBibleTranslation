@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי) viene de *zākhař*, acordarse.
 
 ## Un nombre corriente, una tribu lejana
 
-Doce hombres se llaman Zikhřī en la Biblia. Para saber cuál es este, hay que mirar su tribu y su hijo. Es de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], al oriente del Yařdén, y su hijo [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]] es el jefe de ella en tiempos de Dāwid (*1 Crónicas* 27:16). Es todo lo que el texto nos dice de él. Varios de los otros son de Binyāmin o de Léwī.
+Doce hombres se llaman Zikhřī en la Biblia. Para saber cuál es este, hay que mirar su tribu y su hijo. Es de [[Reʾuven|Řəʾūvén]], al oriente del [[Yarden|Yařdén]], y su hijo [[ʾEliʿezer-chef-de-la-tribu-de-Reʾuven|ʾĔlīʿèzèř]] es el jefe de ella en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:16). Es todo lo que el texto nos dice de él. Varios de los otros son de [[Binyamin|Binyāmin]] o de [[Lewi|Léwī]].
 
 ## Ver también
 

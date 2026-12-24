@@ -12,47 +12,51 @@
 
 ## Leaving your father's house
 
-A man leaves his father's home. In that world, this is not just moving to another place.
+A man walks out of his father's house. In that world, he is doing much more than changing his address.
 
-The house bears its name: he is “son of so-and-so”. The land he works comes from his fathers, and it is not given up. “*May **YHWH** keep me from giving you the inheritance of my fathers*”, Nāvōth answers a king who wants to buy his vineyard (*1 Kings* 21:3). If he is killed, it is for a close relative to pursue the murderer (*Numbers* 35:19).
+He carries the name of that house: he is “son of so-and-so”. The land he works comes from his fathers, and nobody lets such land go. “*May **YHWH** keep me from giving you the inheritance of my fathers*”, [[Navot|Nāvōth]] answers a king who wants to buy his vineyard (*1 Kings* 21:3). If the man is killed, a close relative must go after the murderer (*Numbers* 35:19).
 
-And here is what the text says in *Genesis* 2:24 —
+Now listen to *Genesis* 2:24 —
 
-> “*That is why an **ʾīsh** leaves his father and his mother, he **dāvaq** to his **ʾishshāh**, and they become one **bāsāř ʾèḥād**.*”
+> “*That is why an **ʾīsh** leaves his father and his mother, he **dāvaq** to his **ʾishshāh**, and they become a **bāsāř ʾèḥād**.*”
 
-The first verb is strong: *ʿāzav*, to leave, to abandon. ==He really goes away.== It is also the word Boʿaz uses in front of Rūth, the foreigner: “*you left your father and your mother and the land where you were born*” (*Ruth* 2:11).
+The first verb is strong: *ʿāzav*, to leave, to abandon. ==He really goes.== [[Boʿaz]] uses the same word when he speaks to [[Rut|Řūth]], the foreigner: “*you left your father and your mother and the land where you were born*” (*Ruth* 2:11).
 
-## “You are my bone and my bāsāř”
+## My own flesh and blood
 
-To understand the end of the verse, listen to how people speak elsewhere.
+Many people hear only the wedding night in this verse. But English has an old phrase that opens it wider.
 
-- Lāvān welcomes his sister's son, who arrives on foot, with nothing: “*yes, you are my bone and my **bāsāř***” (*Genesis* 29:14).
-- Yəhūdāh holds his brothers back at the edge of the cistern: let us not kill him, “*he is our brother, our **bāsāř***” (37:27).
-- The tribes come to [[Ḥevron|Ḥèvřōn]] to fetch Dāwid and make him their king: “*we are your bone and your **bāsāř***” (*2 Samuel* 5:1).
+“How could you say that to your own flesh and blood?” Nobody who says this is thinking of skin or muscle. They mean: *we are family*. Hebrew speaks in the same way, with bone where English puts blood.
 
-No one here is describing a body. Each one is saying: ==we are from the same family. You can count on me.==
+- [[Lavan|Lāvān]] welcomes his sister's son, who arrives on foot, with nothing: “*yes, you are my bone and my **bāsāř***” (*Genesis* 29:14).
+- [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] holds his brothers back at the edge of the cistern. Let us not kill him, “*he is our brother, our **bāsāř***” (37:27).
+- The tribes come to [[Ḥevron|Ḥèvřōn]] to fetch [[Dawid|Dāwid]] and make him their king: “*we are your bone and your **bāsāř***” (*2 Samuel* 5:1).
 
-The law speaks this way too. To say “a close relative”, it says *shəʾéř bəsāřō*, the flesh of his **bāsāř** (*Leviticus* 18:6). He is the one who can buy back a member of his family who has sold himself out of poverty (25:49).
+Each of them is saying: ==we are from the same family. You can count on me.==
 
-## The sentence in the Garden
+The law talks like this too. Its phrase for “a close relative” is *shəʾéř bəsāřō*, the flesh of his **bāsāř** (*Leviticus* 18:6). When someone is so poor that he has sold himself, this is the person who can buy him back (25:49).
 
-Now go back to the **ʾādām**. He has slept. He opens his eyes, and there she is.
+## The first words
+
+Now go back to the Garden. The **ʾādām** has been asleep. He opens his eyes, and there she is.
 
 > “*This time, this one is bone of my bones and **bāsāř** of my **bāsāř**!*”
 
-This is *Genesis* 2:23, and ==these are the first words of a human being that the Bible reports==. They are the words of family. He had no one. He recognizes someone.
+This is *Genesis* 2:23, and ==these are the first words of a human being that the Bible reports==. They are family words. He had no one, and he recognizes someone.
 
-The next verse draws the consequence, “that is why”. One house is left, and another is founded. Two people who were nothing to each other become ==as close as people of the same blood==. Ramban, in the thirteenth century, reads it this way, with this same verse from *Leviticus*: the man sees his wife as closer to him than his relatives. Rashi, before him, was thinking of the child: ==it is in the child that their two fleshes become one==.
+The next verse goes on from there: “that is why”. One house is left, and another is founded.
 
-That does not mean the body is absent. The next verse says that they were naked and were not ashamed (2:25). Many have heard in it the union of bodies, and the text does not forbid it.
+This is where the Hebrew goes further than the English phrase. Your flesh and blood are the people you were born to. You did not choose them. Here, two people who were nothing to each other ==become== as close as people of the same blood.
 
-## “One flesh”?
+Ramban, in the thirteenth century, reads it this way, and he points to that same verse of *Leviticus*: the man sees his wife as closer to him than his relatives. Rashi, before him, was thinking of the child: ==it is in the child that their two fleshes become one==.
 
-That is the usual translation. It is right word for word. But in English, “flesh” on its own no longer makes us think of family, and we hear only half of it.
+And the body? It is there. The next verse says that they were naked and were not ashamed (2:25). Many have heard the union of bodies in “one flesh”, and the text does not forbid it. It is simply not the whole of it.
 
-**ʾèḥād** is the number one, quite simply. It is also said of several things that have been joined: fifty hangings fastened together, and “*the Dwelling will be **ʾèḥād***” (*Exodus* 26:6). None of them has melted into the others.
+## One, and still two
 
-Look at the verse: the verb is plural, “*they become*” (*wə-hāyū*), and the next line still says “*both of them*” (*shənéhèm*, 2:25). ==They are one, and they are still two.== In fact, from the very next page, each one answers for himself or herself.
+**ʾèḥād** is the plain number one. Hebrew also uses it for several things that have been joined. Hangings are joined by fifty clasps, and “*the Dwelling will be **ʾèḥād***” (*Exodus* 26:6). None of them has melted into the others.
+
+The verse about the couple is built the same way. Its verb is plural, “*they become*” (*wə-hāyū*), and the next line still says “*both of them*” (*shənéhèm*, 2:25). ==They are one, and they are still two.== On the very next page, each of them will answer alone.
 
 ## See also
 
@@ -64,6 +68,7 @@ Look at the verse: the verb is plural, “*they become*” (*wə-hāyū*), and t
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under בָּשָׂר: kinship is one of its meanings, with the bone or without it; and under שְׁאֵר, the blood relative, *Leviticus* 18:6 and 25:49.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under בָּשָׂר: the related word in Akkadian, *bishru*, means a blood relative.
 - [Ramban, *Commentary on Genesis*, 2:24](https://www.sefaria.org/Ramban_on_Genesis.2.24), thirteenth century: kinship. [Rashi, on the same verse](https://www.sefaria.org/Rashi_on_Genesis.2.24), eleventh century: the child.
+- For the English phrase: [Wiktionary, *flesh and blood*](https://en.wiktionary.org/wiki/flesh_and_blood), “one's family, or member of one's family”.
 
 ## Formes
 

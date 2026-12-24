@@ -9,17 +9,17 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) — *zākhař* (זָכַר), ==acordarse==, y *Yāh*. ==**YHWH** se ha acordado.== Acordarse, en hebreo, no es una imagen que vuelve: es ==actuar por aquel de quien uno se acuerda==. **ʾĔlohīm** se acuerda de [[Noaḥ]], y las aguas bajan (*Génesis* 8:1).
 
 No hay que confundirlo con *zākhāř* (זָכָר), el macho, que se escribe con las mismas letras: los diccionarios hacen de ellos dos palabras.
 
-La Biblia hebrea da este **shém** a ==muchos hombres==: porteros, hombres de Léwī, cantores, jefes de familia, un rey de [[Yisřāʾél]] que solo reina seis meses (*2 Reyes* 15:8). A este se lo presenta por su título, *ha-nāvīʾ* (*Zacarías* 1:1, 7), y *Esdras* 5:1 lo coloca entre los **nəvīʾīm**.
+La Biblia hebrea da este **shém** a ==muchos hombres==: porteros, [[Lewi|Ləwiyyim]], cantores, jefes de familia, un rey de [[Yisřāʾél]] que solo reina seis meses (*2 Reyes* 15:8). A este se lo presenta por su título, *ha-nāvīʾ* (*Zacarías* 1:1, 7), y *Esdras* 5:1 lo coloca entre los **nəvīʾīm**.
 
 ## El nāvīʾ de la vuelta
 
-Habla ==el segundo año de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]==, en el octavo mes, dos meses después de [[Ḥaggai|Ḥaggay]], para que la casa de **YHWH** sea reconstruida (*Zacarías* 1:1; *Esdras* 5:1). A los dos se los nombra juntos, y la obra avanza ==por la palabra de Ḥaggay y de Zəkhařyāh== (*Esdras* 6:14).
+Habla ==el segundo año de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]]==, en el octavo mes, dos meses después de [[Ḥaggai|Ḥaggay]], para que la casa de **YHWH** sea reconstruida (*Zacarías* 1:1; *Esdras* 5:1). A los dos se los nombra juntos, y la obra avanza ==por la palabra de [[Ḥaggai|Ḥaggay]] y de Zəkhařyāh== (*Esdras* 6:14).
 
 Sus primeras palabras llaman a volver: «*vuelvan a mí, y yo volveré a ustedes*» (*Zacarías* 1:3). Luego vienen ==visiones de noche==: «*he visto esta noche*» — un hombre a caballo entre los mirtos, unos cuernos, unos herreros, un hombre con el cordel que quiere medir [[Yerushalayim|Yəřūshālayim]] (*Zacarías* 1-2). Y cada vez alguien se las explica: ==el **malʾākh** que habla en mí== (*Zacarías* 1:9).
 
@@ -29,9 +29,9 @@ Anuncia a un rey que viene a [[Tsiyyōn]], **tsaddīq**, ==**ʿānī**, montado 
 
 ## ¿Hijo de quién?
 
-El libro le da dos ascendientes: «*Zəkhařyāh hijo de Bèřèkhyāh, hijo de ʿIddō, el* **nāvīʾ**» (*Zacarías* 1:1, 7). *Esdras*, en cambio, lo llama ==hijo de ʿIddō==, sin Bèřèkhyāh (*Esdras* 5:1; 6:14). Y *Nehemías* 12:16, en la lista de las casas de **kohănīm** que volvieron de [[Bāvèl]], coloca a un Zəkhařyāh en la casa de ʿIddō. ==Si es el mismo hombre, era de una familia de **kohén**.==
+El libro le da dos ascendientes: «*Zəkhařyāh hijo de [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]], hijo de [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddō]], el* **nāvīʾ**» (*Zacarías* 1:1, 7). *Esdras*, en cambio, lo llama ==hijo de [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddō]]==, sin [[Berekhyah-fils-de-ʿIddoʾ|Bèřèkhyāh]] (*Esdras* 5:1; 6:14). Y *Nehemías* 12:16, en la lista de las casas de **kohănīm** que volvieron de [[Bāvèl]], coloca a un Zəkhařyāh en la casa de [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddō]]. ==Si es el mismo hombre, era de una familia de **kohén**.==
 
-Dos lecturas se sostienen. *Esdras* nombraría al abuelo más bien que al padre: «hijo de» se dice también de un nieto, y a [[Lāvān]] se lo llama «hijo de Nāḥōř» aunque es su nieto (*Génesis* 29:5). O bien se habrían confundido dos hombres: otro Zəkhařyāhū, hijo de Yəvèřèkhyāhū, es testigo en el libro de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 8:2), y su padre lleva casi el mismo nombre. Y *Mateo* 23:35 da «hijo de Bèřèkhyāh» a otro más, el **kohén** muerto en el patio: ver [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]].
+Dos lecturas se sostienen. *Esdras* nombraría al abuelo más bien que al padre: «hijo de» se dice también de un nieto, y a [[Lāvān]] se lo llama «hijo de [[Naḥor-fils-de-Teraḥ|Nāḥōř]]» aunque es su nieto (*Génesis* 29:5). O bien se habrían confundido dos hombres: otro [[Zekharyahu-fils-de-Yeverekhyahu|Zəkhařyāhū]], hijo de [[Yeverekhyahu|Yəvèřèkhyāhū]], es testigo en el libro de [[Yeshaʿyahu|Yəshaʿyāhū]] (*Isaías* 8:2), y su padre lleva casi el mismo nombre. Y *Mateo* 23:35 da «hijo de Bèřèkhyāh» a otro más, el **kohén** muerto en el patio: ver [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh]].
 
 ## El libro que lleva su nombre
 
@@ -39,7 +39,7 @@ El libro de *Zəkhařyāh* es uno de los doce libros pequeños de los **Nəvīʾ
 
 ## Ver también
 
-El mismo **shém**, llevado por otros: [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, hijo de Yəhōyādāʿ]], el **kohén** lapidado en el patio; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, padre de Yōḥānān]], el **kohén** del *hékhāl*. El nombre es también el de un rey de Yisřāʾél, el del abuelo de un rey de [[Yehudah|Yəhūdāh]], el del hombre a quien Yəshaʿyāhū toma por testigo, y el de porteros, hombres de Léwī y cantores.
+El mismo **shém**, llevado por otros: [[Zekharyah-fils-de-Yehoyadaʿ|Zəkhařyāh, hijo de Yəhōyādāʿ]], el **kohén** lapidado en el patio; [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh, padre de Yōḥānān]], el **kohén** del *hékhāl*. El nombre es también el de un rey de [[Yisraʾel|Yisřāʾél]], el del abuelo de un rey de [[Yehudah|Yəhūdāh]], el del hombre a quien [[Yeshaʿyahu|Yəshaʿyāhū]] toma por testigo, y el de porteros, [[Lewi|Ləwiyyim]] y cantores.
 
 Su compañero de la vuelta: [[Ḥaggai|Ḥaggay]]. Aquellos a quienes hablan: [[Zerubbavel|Zəřubbāvèl]] y el **kohén gādōl** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]]. El rey que da fecha a su palabra: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]].
 

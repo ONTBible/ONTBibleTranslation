@@ -8,7 +8,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Pədahʾél* / פְּדַהְאֵל). El nombre significa «**ʾÉl** ha rescatado»: Dios ha pagado para liberar.
 
@@ -16,7 +16,7 @@
 
 Pədahʾél, hijo de [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], es el último de los diez jefes designados. Representa a [[Naftali|Naftālī]] (*Números* 34:28).
 
-El versículo siguiente resume su tarea: «*Estos son aquellos a quienes **YHWH** ordenó repartir la herencia a los hijos de Yisřāʾél, en la tierra de Kənaʿan*» (*Números* 34:29). En el sorteo, el lote de Naftālī saldrá también hacia el final, el penúltimo (*Josué* 19:32).
+El versículo siguiente resume su tarea: «*Estos son aquellos a quienes **YHWH** ordenó repartir la herencia a los hijos de [[Yisraʾel|Yisřāʾél]], en la tierra de [[Kenaʿan|Kənaʿan]]*» (*Números* 34:29). En el sorteo, el lote de [[Naftali|Naftālī]] saldrá también hacia el final, el penúltimo (*Josué* 19:32).
 
 ## Ver también
 

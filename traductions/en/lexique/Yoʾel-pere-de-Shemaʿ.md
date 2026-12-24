@@ -6,13 +6,13 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל). The name means “**YHWH** is God”. *Yō* is a short form of **YHWH**.
 
 ## The same Yōʾél as above?
 
-This Yōʾél is the great-grandfather of [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], a man of the tribe of Řəʾūvén who lives east of the Salt Sea (*1 Chronicles* 5:8).
+This Yōʾél is the great-grandfather of [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], a man of the tribe of [[Reʾuven|Řəʾūvén]] who lives east of the Salt Sea (*1 Chronicles* 5:8).
 
 Four verses higher, the same tribe already has a [[Yoʾel-pere-de-Shemaʿyah|Yōʾél]], at the head of another line (*1 Chronicles* 5:4). He is perhaps the same man, with two branches of descendants. The text does not decide.
 

@@ -6,19 +6,19 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Nādāv* / נָדָב). The name means “generous”, “noble”.
 
 ## A son of Givʿōn
 
-Nādāv grows up in Givʿōn, in the house of the founder of the town and of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]. The list of Binyāmin names him twice. The first time, he follows his brother [[Baʿal-fils-de-Maʿakhah|Baʿal]] (*1 Chronicles* 8:30). The second time, one more name slips in between them: Néř (*1 Chronicles* 9:36).
+Nādāv grows up in [[Givʿon|Givʿōn]], in the house of the founder of the town and of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]. The list of [[Binyamin|Binyāmin]] names him twice. The first time, he follows his brother [[Baʿal-fils-de-Maʿakhah|Baʿal]] (*1 Chronicles* 8:30). The second time, one more name slips in between them: [[Ner-fils-de-ʾAviʾel|Néř]] (*1 Chronicles* 9:36).
 
-[[Nadav-fils-de-Yarovʿam|A king of Yisřāʾél]] is also called Nādāv. He reigns only two years (*1 Kings* 15:25).
+[[Nadav-fils-de-Yarovʿam|A king of Yisřāʾél]] is also called [[Nadav-fils-de-Yarovʿam|Nādāv]]. He reigns only two years (*1 Kings* 15:25).
 
 ## See also
 
-Parents: [[ʾAviʾel|ʾĂvīʾél]], the father, and [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], the mother.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*ʿĂsāhʾél* / עֲשָׂהאֵל) significa «Dios ha hecho».
 
 ## Después del corredor
 
-El [[ʿAsahʾel|primer ʿĂsāhʾél]] de la Biblia corría «*como una gacela*» y murió en la guerra, en tiempos de Dāwid (*2 Samuel* 2:18). Este tiene una tarea más tranquila. Vigila los almacenes del Templo: el grano, el aceite y el vino dados por el pueblo. Es el cuarto de los diez hombres puestos bajo [[Konanyahu|Kōnanyāhū]] (*2 Crónicas* 31:13).
+El [[ʿAsahʾel|primer ʿĂsāhʾél]] de la Biblia corría «*como una gacela*» y murió en la guerra, en tiempos de [[Dawid|Dāwid]] (*2 Samuel* 2:18). Este tiene una tarea más tranquila. Vigila los almacenes del Templo: el grano, el aceite y el vino dados por el pueblo. Es el cuarto de los diez hombres puestos bajo [[Konanyahu|Kōnanyāhū]] (*2 Crónicas* 31:13).
 
 ## El mismo nombre
 

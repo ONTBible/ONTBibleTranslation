@@ -9,31 +9,31 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīqām* / אֲחִיקָם). The name means “my brother has risen”.
 
 ## A visit that brings fear
 
-A book has been found in the temple. [[Yoʾshiyyahu|Yoʾshiyyāhū]], the **mèlèkh**, understands that the anger of **YHWH** is great against Yəhūdāh. He orders five men: “*Go, consult **YHWH** for me*” (*2 Kings* 22:13). ʾĂḥīqām is named just after the **kohén**.
+A book has been found in the temple. [[Yoʾshiyyahu|Yoʾshiyyāhū]], the **mèlèkh**, understands that the anger of **YHWH** is great against [[Yehudah|Yəhūdāh]]. He orders five men: “*Go, consult **YHWH** for me*” (*2 Kings* 22:13). ʾĂḥīqām is named just after the **kohén**.
 
-They go to [[Ḥuldah|Ḥuldāh]] and come back with her answer. Disaster will come upon Yəřūshālayim, but not in the lifetime of this **mèlèkh**.
+They go to [[Ḥuldah|Ḥuldāh]] and come back with her answer. Disaster will come upon [[Yerushalayim|Yəřūshālayim]], but not in the lifetime of this **mèlèkh**.
 
-In the same list, there are “*ʾĂḥīqām, son of Shāfān*” and “*Shāfān, the scribe*” (*2 Kings* 22:12). Do father and son go there together, or is this another Shāfān? The text does not say.
+In the same list, there are “*ʾĂḥīqām, son of [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*” and “[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, the scribe*” (*2 Kings* 22:12). Do father and son go there together, or is this another Shāfān? The text does not say.
 
 ## His hand protects a man
 
-Years pass. In the temple courtyard, [[Yirmeyahu|Yiřməyāhū]] announces that this house will be destroyed. He is seized: “*You will die*” (*Jeremiah* 26:8). The danger is real. Another **nāvīʾ**, ʾŪřiyyāhū, said the same things, and the **mèlèkh** had him killed.
+Years pass. In the temple courtyard, [[Yirmeyahu|Yiřməyāhū]] announces that this house will be destroyed. He is seized: “*You will die*” (*Jeremiah* 26:8). The danger is real. Another **nāvīʾ**, [[ʾUriyyahu|ʾŪřiyyāhū]], said the same things, and the **mèlèkh** had him killed.
 
-==“*The hand of ʾĂḥīqām, son of Shāfān, was with Yiřməyāhū*”==, so that he would not be handed over to the people (*Jeremiah* 26:24). The verse does not explain how he goes about it. We glimpse a man whose word counts in Yəřūshālayim.
+==“*The hand of ʾĂḥīqām, son of [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], was with [[Yirmeyahu|Yiřməyāhū]]*”==, so that he would not be handed over to the people (*Jeremiah* 26:24). The verse does not explain how he goes about it. We glimpse a man whose word counts in [[Yerushalayim|Yəřūshālayim]].
 
 ## The father of Gədalyāhū
 
-After that, ʾĂḥīqām no longer acts. But his name comes back sixteen times, always behind that of his son: “*Gədalyāhū, son of ʾĂḥīqām*”.
+After that, ʾĂḥīqām no longer acts. But his name comes back sixteen times, always behind that of his son: “[[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]*, son of ʾĂḥīqām*”.
 
-Yəřūshālayim has fallen. [[Nevukhadnettsar|Nəvūkhadnètstsař]] entrusts to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] the people who remain in the land (*2 Kings* 25:22). Yiřməyāhū, free at last, goes to live near him in Mitspāh (*Jeremiah* 40:6). The father had saved the **nāvīʾ**; the son welcomes him.
+[[Yerushalayim|Yəřūshālayim]] has fallen. [[Nevukhadnettsar|Nəvūkhadnètstsař]] entrusts to [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]] the people who remain in the land (*2 Kings* 25:22). [[Yirmeyahu|Yiřməyāhū]], free at last, goes to live near him in [[Mitspah|Mitspāh]] (*Jeremiah* 40:6). The father had saved the **nāvīʾ**; the son welcomes him.
 
-This does not last long. [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], a man of the royal family, comes to eat at the house of Gədalyāhū, then kills him with the sword (*Jeremiah* 41:1-2). The text does not say whether ʾĂḥīqām was still alive.
+This does not last long. [[Yishmaʿeʾl-fils-de-Netanyah|Yishmāʿéʾl]], a man of the royal family, comes to eat at the house of [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]], then kills him with the sword (*Jeremiah* 41:1-2). The text does not say whether ʾĂḥīqām was still alive.
 
 ## See also
 

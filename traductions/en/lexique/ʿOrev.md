@@ -8,21 +8,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*ʿOřév* / עֹרֵב). The name means “raven”. The man captured with him is called Zəʾév, “wolf”.
+(*ʿOřév* / עֹרֵב). The name means “raven”. The man captured with him is called [[Zeʾev|Zəʾév]], “wolf”.
 
 ## The rock that bears his name
 
-ʿOřév is one of the two **sāřīm** of Midyān, its war leaders. [[Gidʿon|Gidʿōn]] has surprised their camp in the middle of the night, and the army is fleeing toward the river Yařdén. The men of ʾÈfřayim cut off its path.
+ʿOřév is one of the two **sāřīm** of [[Midyan|Midyān]], its war leaders. [[Gidʿon|Gidʿōn]] has surprised their camp in the middle of the night, and the army is fleeing toward the river [[Yarden|Yařdén]]. The men of [[ʾEfrayim|ʾÈfřayim]] cut off its path.
 
-They capture ʿOřév and [[Zeʾev|Zəʾév]]. ==They kill ʿOřév “*at the rock of ʿOřév*”== and carry the two heads to Gidʿōn, on the other side of the river (*Judges* 7:25). The place keeps the man's name.
+They capture ʿOřév and [[Zeʾev|Zəʾév]]. ==They kill ʿOřév “*at the rock of ʿOřév*”== and carry the two heads to [[Gidʿon|Gidʿōn]], on the other side of the river (*Judges* 7:25). The place keeps the man's name.
 
 ## What people make of his death
 
-The men of ʾÈfřayim were furious: Gidʿōn had not called them to the fight. He calms them by reminding them of this capture. **ʾĔlohīm** has given ʿOřév and Zəʾév over into your hands, he tells them; what have I done, compared with you? Their anger drops (*Judges* 8:3).
+The men of [[ʾEfrayim|ʾÈfřayim]] were furious: [[Gidʿon|Gidʿōn]] had not called them to the fight. He calms them by reminding them of this capture. **ʾĔlohīm** has given ʿOřév and [[Zeʾev|Zəʾév]] over into your hands, he tells them; what have I done, compared with you? Their anger drops (*Judges* 8:3).
 
-The rock comes back in *Isaiah*. **YHWH** will strike ʾAshshūř as he struck “*Midyān at the rock of ʿOřév*” (*Isaiah* 10:26). And a psalm asks that the enemies of today end up like ʿOřév and like Zəʾév (*Psalms* 83:12 (83:11)).
+The rock comes back in *Isaiah*. **YHWH** will strike [[ʾAssur|ʾAshshūř]] as he struck “[[Midyan|Midyān]] *at the rock of ʿOřév*” (*Isaiah* 10:26). And a psalm asks that the enemies of today end up like ʿOřév and like [[Zeʾev|Zəʾév]] (*Psalms* 83:12 (83:11)).
 
 ## How we know this
 

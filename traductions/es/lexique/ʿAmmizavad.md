@@ -9,13 +9,13 @@
 - *d*: se oye, incluso al final de la palabra.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīzāvād* / עַמִּיזָבָד) significa «mi pariente ha hecho un don». Ese pariente es probablemente Dios.
 
 ## El hijo del matador del león
 
-Su padre [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] es un combatiente famoso. Un día de nieve bajó a una fosa y mató allí a un león (*2 Samuel* 23:20). Dāwid le confía la tropa del tercer mes, 24 000 hombres. Pero Bənāyāhū tiene otros cargos, y el versículo añade: «*y en su tropa, ʿAmmīzāvād, su hijo*» (*1 Crónicas* 27:6). Probablemente la dirige con él, o en su lugar.
+Su padre [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] es un combatiente famoso. Un día de nieve bajó a una fosa y mató allí a un león (*2 Samuel* 23:20). [[Dawid|Dāwid]] le confía la tropa del tercer mes, 24 000 hombres. Pero [[Benayahu-fils-de-Yehoyadaʿ|Bənāyāhū]] tiene otros cargos, y el versículo añade: «*y en su tropa, ʿAmmīzāvād, su hijo*» (*1 Crónicas* 27:6). Probablemente la dirige con él, o en su lugar.
 
 ## Ver también
 

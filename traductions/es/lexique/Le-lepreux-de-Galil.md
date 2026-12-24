@@ -8,23 +8,23 @@ Tiene lepra. En la Biblia, esta palabra abarca varias enfermedades de la piel. L
 
 ## «Si quieres»
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recorre el Gālīl. El hombre llega hasta él y cae de rodillas. No hace ninguna pregunta: «*Si quieres, puedes hacerme **tāhōř***» (*Marcos* 1:40). No duda de que Yéshūaʿ sea capaz de ello. No sabe si tendrá ganas de hacerlo.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] recorre el [[Galil|Gālīl]]. El hombre llega hasta él y cae de rodillas. No hace ninguna pregunta: «*Si quieres, puedes hacerme **tāhōř***» (*Marcos* 1:40). No duda de que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sea capaz de ello. No sabe si tendrá ganas de hacerlo.
 
 ## Tocado
 
-Yéshūaʿ extiende la mano y lo toca. ==Tocar a un hombre así era dejar uno mismo de ser **tāhōř**.== Luego responde con las palabras del hombre: «*Quiero. Sé **tāhōř***» (*Marcos* 1:41). La lepra lo deja enseguida.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] extiende la mano y lo toca. ==Tocar a un hombre así era dejar uno mismo de ser **tāhōř**.== Luego responde con las palabras del hombre: «*Quiero. Sé **tāhōř***» (*Marcos* 1:41). La lepra lo deja enseguida.
 
-Las copias de *Marcos* no concuerdan en una palabra. La mayoría dicen que a Yéshūaʿ se le conmovieron las entrañas, que se compadeció de él. Una lectura antigua dice que se enfureció. No precisa contra qué.
+Las copias de *Marcos* no concuerdan en una palabra. La mayoría dicen que a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se le conmovieron las entrañas, que se compadeció de él. Una lectura antigua dice que se enfureció. No precisa contra qué.
 
 ## Despedido con una instrucción
 
-Yéshūaʿ le habla con dureza y lo hace marcharse enseguida: «*Guárdate de decir nada a nadie. Pero ve, muéstrate al **kohén***» (*Marcos* 1:44). Es al **kohén** a quien corresponde comprobar la curación. El hombre debe llevar las ofrendas fijadas por [[Mosheh|Moshèh]]. Después de eso, podrá volver a su casa y vivir con los demás.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le habla con dureza y lo hace marcharse enseguida: «*Guárdate de decir nada a nadie. Pero ve, muéstrate al **kohén***» (*Marcos* 1:44). Es al **kohén** a quien corresponde comprobar la curación. El hombre debe llevar las ofrendas fijadas por [[Mosheh|Moshèh]]. Después de eso, podrá volver a su casa y vivir con los demás.
 
 ## Habla
 
 En *Marcos*, hace lo contrario de lo que le han pedido. Apenas sale, cuenta el asunto por todas partes. ¿Fue a ver al **kohén**? Ningún relato lo dice.
 
-Eso tiene una consecuencia. Yéshūaʿ ya no puede entrar en una ciudad sin que se le eche encima la gente. «*Se quedaba fuera, en lugares desiertos*» (*Marcos* 1:45). Al principio, era el leproso quien debía vivir fuera.
+Eso tiene una consecuencia. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ya no puede entrar en una ciudad sin que se le eche encima la gente. «*Se quedaba fuera, en lugares desiertos*» (*Marcos* 1:45). Al principio, era el leproso quien debía vivir fuera.
 
 ## Cómo lo sabemos
 

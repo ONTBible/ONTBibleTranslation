@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Ḥèvèř* / חֶבֶר). Es también una palabra del hebreo: *ḥèvèř*, un grupo de personas unidas entre sí.
 
 ## Cuatro nombres en un versículo
 
-El versículo cabe en cuatro nombres: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] y Ḥèvèř (*1 Crónicas* 8:17). Son hijos de [[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de Binyāmin, una familia instalada en Yəřūshālayim (*1 Crónicas* 8:28).
+El versículo cabe en cuatro nombres: [[Zevadyah-fils-d-ʾElpaʿal|Zəvadyāh]], [[Meshullam-fils-d-ʾElpaʿal|Məshullām]], [[Ḥizqi|Ḥizqī]] y Ḥèvèř (*1 Crónicas* 8:17). Son hijos de [[ʾElpaʿal|ʾÈlpaʿal]], de la tribu de [[Binyamin|Binyāmin]], una familia instalada en [[Yerushalayim|Yəřūshālayim]] (*1 Crónicas* 8:28).
 
-Más conocido es [[Ḥever-le-Qeni|otro Ḥèvèř]]. Fue en la tienda de su **ʾishshāh**, Yāʿél, donde vino a esconderse el comandante enemigo Sīsəřāʾ (*Jueces* 4:17).
+Más conocido es [[Ḥever-le-Qeni|otro Ḥèvèř]]. Fue en la tienda de su **ʾishshāh**, [[Yaʿel|Yāʿél]], donde vino a esconderse el comandante enemigo [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] (*Jueces* 4:17).
 
 ## Ver también
 

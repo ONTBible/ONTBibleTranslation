@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Řékhāv* / רֵכָב) significa quizá «tropa de jinetes». Viene de un verbo que significa «montar», en un animal o en un carro.
 
 ## ¿La gente de las tiendas?
 
-[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], hijo de Řékhāv, reconstruye la Puerta de la Basura (*Nehemías* 3:14). Un [[Rekhav-pere-de-Yehonadav|Řékhāv]] más antiguo dio su nombre a una familia conocida. Sus descendientes no bebían vino, no construían casas y vivían en tiendas (*Jeremías* 35:6-10). Si Malkiyyāh es de esa familia, aquí lo tenemos de constructor, y jefe de un distrito llamado «casa de la viña». El texto no dice si es así.
+[[Malkiyyah-fils-de-Rekhav|Malkiyyāh]], hijo de Řékhāv, reconstruye la Puerta de la Basura (*Nehemías* 3:14). Un [[Rekhav-pere-de-Yehonadav|Řékhāv]] más antiguo dio su nombre a una familia conocida. Sus descendientes no bebían vino, no construían casas y vivían en tiendas (*Jeremías* 35:6-10). Si [[Malkiyyah-fils-de-Rekhav|Malkiyyāh]] es de esa familia, aquí lo tenemos de constructor, y jefe de un distrito llamado «casa de la viña». El texto no dice si es así.
 
 ## Ver también
 

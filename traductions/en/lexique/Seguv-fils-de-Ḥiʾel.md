@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Səgūv* / שְׂגוּב). The name means “raised up”, set high, out of reach.
 
 ## The day of the gates
 
-Səgūv is the youngest son of [[Ḥiʾel|Ḥīʾél]], the man who rebuilds Yəřīḥoh. His elder brother died when the foundations were laid. He himself dies at the end, when his father sets up the gates of the city (*1 Kings* 16:34).
+Səgūv is the youngest son of [[Ḥiʾel|Ḥīʾél]], the man who rebuilds [[Yeriḥo|Yəřīḥoh]]. His elder brother died when the foundations were laid. He himself dies at the end, when his father sets up the gates of the city (*1 Kings* 16:34).
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had announced it long before (*Joshua* 6:26). Between the two deaths, the building went on. The story gives no explanation.
 

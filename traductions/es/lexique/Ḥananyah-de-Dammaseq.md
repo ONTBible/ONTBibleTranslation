@@ -8,21 +8,21 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). El texto griego escribe este nombre hebreo a la griega. Significa «**YHWH** ha mostrado su favor».
 
 ## «He oído hablar de ese hombre»
 
-Ḥănanyāh es un discípulo de Dammèsèq. El Señor lo llama en una visión: que se levante, vaya a la calle llamada Recta y pregunte por Shāʾūl, un hombre de Tarsos.
+Ḥănanyāh es un discípulo de [[Dammeseq|Dammèsèq]]. El Señor lo llama en una visión: que se levante, vaya a la calle llamada Recta y pregunte por [[Shaʾul-de-Tarsos|Shāʾūl]], un hombre de [[Tarsos]].
 
-Ḥănanyāh tiene miedo. ==Shāʾūl ha venido con poder para arrestar a los discípulos de la ciudad.== Ḥănanyāh responde que le han contado todo el mal que ese hombre hizo en Yəřūshālayim (*Hechos de los Apóstoles* 9:13). El Señor insiste: ha elegido a Shāʾūl para llevar su **shém** ante los **gōyim**, los otros pueblos, y ante reyes.
+Ḥănanyāh tiene miedo. ==[[Shaʾul-de-Tarsos|Shāʾūl]] ha venido con poder para arrestar a los discípulos de la ciudad.== Ḥănanyāh responde que le han contado todo el mal que ese hombre hizo en [[Yerushalayim|Yəřūshālayim]] (*Hechos de los Apóstoles* 9:13). El Señor insiste: ha elegido a [[Shaʾul-de-Tarsos|Shāʾūl]] para llevar su **shém** ante los **gōyim**, los otros pueblos, y ante reyes.
 
 ## «Shāʾūl, hermano mío»
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] está ciego desde hace tres días. Ḥănanyāh entra en la casa, pone las manos sobre él y lo llama «*Shāʾūl, hermano*» (*Hechos de los Apóstoles* 9:17). Algo como escamas cae de los ojos de Shāʾūl. Ve, se levanta y recibe la **təvīlāh**, la inmersión.
+[[Shaʾul-de-Tarsos|Shāʾūl]] está ciego desde hace tres días. Ḥănanyāh entra en la casa, pone las manos sobre él y lo llama «[[Shaʾul-de-Tarsos|Shāʾūl]]*, hermano*» (*Hechos de los Apóstoles* 9:17). Algo como escamas cae de los ojos de [[Shaʾul-de-Tarsos|Shāʾūl]]. Ve, se levanta y recibe la **təvīlāh**, la inmersión.
 
-Shāʾūl contará más tarde esa visita ante la multitud de Yəřūshālayim. Presenta a Ḥănanyāh como un hombre fiel a la *tōřāh*, de quien todos los Yəhūdīm de Dammèsèq hablaban bien (*Hechos de los Apóstoles* 22:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] contará más tarde esa visita ante la multitud de [[Yerushalayim|Yəřūshālayim]]. Presenta a Ḥănanyāh como un hombre fiel a la *tōřāh*, de quien todos los [[Yehudah|Yəhūdīm]] de [[Dammeseq|Dammèsèq]] hablaban bien (*Hechos de los Apóstoles* 22:12).
 
 ## El mismo nombre
 

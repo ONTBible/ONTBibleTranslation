@@ -1,0 +1,28 @@
+# Epainetos
+
+## 读音
+
+*ê-PAI-nê-tos*——重音在 *PAI*。
+
+- *s*：总是像“三”(sān)的 s，在词尾也要发出来。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Epainetos* / Ἐπαίνετος）是一个希腊名字：“被人称赞的人”，来自 *epaineō*，称赞。
+
+## Asia 的第一个果子
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] 先向 [[Priskilla]] 和 [[Akulas]] 问安，门徒们在他们家里聚会；紧接着就向 Epainetos 问安。他称他为“*我亲爱的*”，又说出他为什么这样重要：他是“[[Asia]] *献给受膏者的初熟果子*”（*罗马书* 16:5）。
+
+初熟果子，就是一季收成里最先成熟的果子。[[Asia]] 是 [[Efesos]] 所在的省。所以在那里，Epainetos 是第一个跟从 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的人。他现在住在 [[Rome|Rōmē]]。有些希腊文本的版本，这里写的不是 [[Asia]]，而是 [[Akhaia]]，就是 [[Korinthos]] 所在的省。
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 1866。
+
+## Source
+
+— · *（没有希伯来古本为证）*
+
+这个名字只在新约的希腊文里传给我们：Ἐπαίνετος。

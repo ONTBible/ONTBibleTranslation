@@ -10,15 +10,15 @@
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shammūaʿ* / שַׁמּוּעַ). We recognize in it the letters of the verb *shāmaʿ*, to hear. The exact meaning of the name is not certain.
 
 ## The first on the list
 
-**YHWH** tells Moshèh to send men to see the land of Kənaʿan before the people enter it. There must be one from each tribe, and each must be a leader.
+**YHWH** tells [[Mosheh|Moshèh]] to send men to see the land of [[Kenaʿan|Kənaʿan]] before the people enter it. There must be one from each tribe, and each must be a leader.
 
-The list begins with the tribe of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], the eldest of the sons of Yisřāʾél. It chose Shammūaʿ (*Numbers* 13:4). He leaves from the desert of Pāʾřān with eleven companions and walks for forty days. On his return, he is one of those who advise against entering the land: only Kālév and Yəhōshuaʿ say the opposite.
+The list begins with the tribe of [[Reʾuven|Řəʾūvén]], the eldest of the sons of [[Yisraʾel|Yisřāʾél]]. It chose Shammūaʿ (*Numbers* 13:4). He leaves from the desert of [[Paʾran|Pāʾřān]] with eleven companions and walks for forty days. On his return, he is one of those who advise against entering the land: only [[Kalev|Kālév]] and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] say the opposite.
 
 ## See also
 

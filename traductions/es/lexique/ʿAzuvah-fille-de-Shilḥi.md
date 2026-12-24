@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzūvāh* / עֲזוּבָה). En hebreo, esta palabra significa «abandono»: se dice de un lugar que sus habitantes han dejado. El texto no explica por qué una hija recibió este nombre.
 
 ## La madre de un rey de treinta y cinco años
 
-Cuando un **mèlèkh** de Yəhūdāh comienza a reinar, el libro de los *Reyes* da a menudo su edad, la duración de su reinado y el nombre de su madre. Así conocemos a ʿĂzūvāh. Su hijo, [[Yehoshafat|Yəhōshāfāt]], tiene treinta y cinco años cuando sube al trono, y reina veinticinco años en Yəřūshālayim (*1 Reyes* 22:42).
+Cuando un **mèlèkh** de [[Yehudah|Yəhūdāh]] comienza a reinar, el libro de los *Reyes* da a menudo su edad, la duración de su reinado y el nombre de su madre. Así conocemos a ʿĂzūvāh. Su hijo, [[Yehoshafat|Yəhōshāfāt]], tiene treinta y cinco años cuando sube al trono, y reina veinticinco años en [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 22:42).
 
 El padre de ella, [[Shilḥi|Shilḥī]], se nombra en el mismo versículo. *2 Crónicas* 20:31 repite la noticia casi palabra por palabra. Nada se cuenta de su vida.
 

@@ -1,0 +1,40 @@
+# Kūshī，Yəhūdī 的祖先
+
+## 读音
+
+*ku-SHI*——重音在 *SHI*。
+
+- *u*：像“乌”(wū)的 u，嘴唇收圆。在 y 和 q 后面也这样读，不读 ü。
+- *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Kūshī* / כּוּשִׁי）的意思是“[[Koush|Kūsh]] 人”，[[Koush|Kūsh]] 是 [[Mitsrayim|Mitsřayim]] 南边的那片地方。
+
+## 一句话里的三代人
+
+**mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] 的高官们派一个人去找 [[Barukh|Bāřūkh]]。这个人是 [[Yehudi|Yəhūdī]]，“[[Netanyahu-pere-de-Yehudi|Nəthanyāhū]] *的儿子，[[Netanyahu-pere-de-Yehudi|Nəthanyāhū]] 是 [[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]] 的儿子，[[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]] 是 Kūshī 的儿子*”（*耶利米书* 36:14）。为一个普通的传信人追溯到这么远，很少见。
+
+Kūshī 是真的来自 [[Koush|Kūsh]]，还是只不过叫这个名字？我们无从知道。**nāvīʾ** [[Tsefanyah|Tsəfanyāh]] 的父亲也叫 Kūshī，没有什么能把这两个人连在一起。
+
+## 另见
+
+儿子：[[Shelemyahu-fils-de-Kushi|Shèlèmyāhū]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Kushi-fils-de-Gedalyah|Kūshī，Gədalyāh 的儿子]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כּוּשִׁי 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 3570。
+
+## Source
+
+— · כּוּשִׁי
+
+编号 3570 也用于同一个词的其他用法，比如一座城或一个民族：它不只属于这个人。

@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařʾél* / עֲזַרְאֵל) means “**ʾÉl** has come to help”.
 
 ## Five Qořḥīm
 
-ʿĂzařʾél is in the middle of a group of five men, all called “*the Qořḥīm*” (*1 Chronicles* 12:7 (12:6)). The word usually names the descendants of [[Qoraḥ|Qořaḥ]], who sing and keep the gates at the sanctuary. What would they be doing at war, in a band of archers?
+ʿĂzařʾél is in the middle of a group of five men, all called “*the [[Qoraḥ|Qořḥīm]]*” (*1 Chronicles* 12:7 (12:6)). The word usually names the descendants of [[Qoraḥ|Qořaḥ]], who sing and keep the gates at the sanctuary. What would they be doing at war, in a band of archers?
 
-So some think of another Qořaḥ, or of a place. The text does not explain it. It says that they came to help Dāwid.
+So some think of another Qořaḥ, or of a place. The text does not explain it. It says that they came to help [[Dawid|Dāwid]].
 
 ## The same name
 

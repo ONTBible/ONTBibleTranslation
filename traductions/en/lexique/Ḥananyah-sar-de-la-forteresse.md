@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”. Yāh, at the end, is a short form of **YHWH**.
 
 ## The keys of the city
 
-The wall of Yəřūshālayim is standing and the gates are in place. Now someone is needed to guard the city. Nəḥèmyāh chooses two men: his brother [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], and Ḥănanyāh, **sař** of the fortress, the one who commands it.
+The wall of [[Yerushalayim|Yəřūshālayim]] is standing and the gates are in place. Now someone is needed to guard the city. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] chooses two men: his brother [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], and Ḥănanyāh, **sař** of the fortress, the one who commands it.
 
 He gives his reasons: this is a man of truth, who fears **ʾĔlohīm** “*more than many*” (*Nehemiah* 7:2). The orders are precise. The gates are not to be opened before the sun is hot, and the inhabitants stand guard, each in front of his own house (*Nehemiah* 7:3).
 

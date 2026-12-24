@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdāyāhū* / עֲדָיָהוּ) means “**YHWH** has adorned himself”, as one puts on a jewel or a beautiful garment.
 
 ## The father of one of the five commanders
 
-ʿĂthalyāhū has taken power in Yəřūshālayim and had the royal family killed. A little boy, Yōʾāsh, was saved and hidden in the Temple for six years. In the seventh year, the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] decides to show him to the people.
+[[ʿAtalyah|ʿĂthalyāhū]] has taken power in [[Yerushalayim|Yəřūshālayim]] and had the royal family killed. A little boy, [[Yoʾash|Yōʾāsh]], was saved and hidden in the Temple for six years. In the seventh year, the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] decides to show him to the people.
 
 First he comes to an agreement with five commanders of a hundred soldiers. One of them is [[Maʿaseyahu-fils-de-ʿAdayahu|Maʿăséyāhū]], the son of ʿĂdāyāhū (*2 Chronicles* 23:1). The book names the five men with their fathers. ʿĂdāyāhū himself does not appear in the action.
 

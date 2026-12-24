@@ -8,33 +8,33 @@
 
 ## Two lamps at work
 
-On the fourth day, **ʾĔlohīm** installs the lights, and the text says why: “*to govern the day and the night, and to separate the light and the darkness*” (*li-mshol ba-yōm ū-va-laylāh* / לִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה, *Genesis* 1:18). ==*Māshal* is to govern==: to have a domain in hand.
+On the fourth day, **ʾĔlohīm** installs the lights of the sky, and the text says why: “*to govern the day and the night, and to separate the light and the darkness*” (*li-mshol ba-yōm ū-va-laylāh* / לִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה, *Genesis* 1:18). ==*Māshal* is to govern==: to be in charge of something.
 
-Weigh what this sentence does, in the world where it is written. The neighboring peoples bow down before the sun and the moon, and the Torah warns against it (*Deuteronomy* 4:19). Here, the text does not even name them. It says *the great light* and *the small light*, as you would say the big lamp and the small one.
+Think of what this sentence does in the world where it is written. The neighboring peoples bow down before the sun and the moon, and the *Tōřāh* warns against it (*Deuteronomy* 4:19). Here, the text does not even name them. It says *the great light* and *the small light*, as you would say the big lamp and the small one.
 
-And it gives them a job: to give light, to separate, to mark the *mōʿădīm*, the fixed times. ==They govern, but over a domain that has been handed to them.== Humankind receives its own too, with another verb, *řādāh* (*Genesis* 1:28).
+And it gives them a job: to give light, to separate, to mark the *mōʿădīm*, the fixed times. When a nurse is in charge of a ward for the night, everyone there depends on her, and she knows that someone put her in charge. ==The lights govern in that way, over a domain that was handed to them.== Humankind receives its own too, with another verb, *řādāh* (*Genesis* 1:28).
 
 ## The servant, the viceroy
 
-The verb is then used of human beings. The old servant of [[ʾAvřāhām]] is “*the one who governs over all that is his*” (*Genesis* 24:2). He owns nothing, and everything passes through him. Yōséf tells his brothers that **ʾĔlohīm** has made him “*governor of all the land of [[Mitsřayim]]*” (45:8), while Pařʿoh is still on his throne.
+The verb is then used of people. The old servant of [[ʾAvřāhām]] is “*the one who governs over all that is his*” (*Genesis* 24:2). He owns nothing, and everything passes through his hands. [[Yosef-fils-de-Yaʿaqov|Yōséf]] tells his brothers that **ʾĔlohīm** has made him “*governor of all the land of [[Mitsřayim]]*” (45:8), while [[Parʿoh-au-temps-de-Yosef|Pařʿoh]] is still on his throne.
 
-When Gidʿōn is offered the founding of a dynasty, he refuses with this verb, three times in a single sentence: “*I will not govern over you, and my son will not govern over you: **YHWH** will govern over you*” (*Judges* 8:23).
+When [[Gidʿon|Gidʿōn]] is asked to found a dynasty, he refuses with this verb, three times in a single sentence: “*I will not govern over you, and my son will not govern over you: **YHWH** will govern over you*” (*Judges* 8:23).
 
 ## What is lying at the door
 
-The same verb enters into two dark sentences. **YHWH** tells [[Qayin]] that the **ḥattāʾth** is lying at the entrance, like an animal, and that it desires him: “*and you, you shall govern over it*” (*wə-ʾattāh timshol bō* / וְאַתָּה תִּמְשָׁל־בּוֹ, *Genesis* 4:7). Not ignore it, nor flee from it: ==have it in hand==.
+The same verb enters into two dark sentences. **YHWH** tells [[Qayin]] that the **ḥattāʾth** is lying at the entrance, like an animal, and that it desires him: “*and you, you shall govern over it*” (*wə-ʾattāh timshol bō* / וְאַתָּה תִּמְשָׁל־בּוֹ, *Genesis* 4:7). He is not told to ignore it, or to run from it. He is told ==to get the upper hand==.
 
-One chapter earlier, **YHWH** **ʾĔlohīm** says to the **ʾishshāh**: “*toward your **ʾīsh** your desire will go, and he will govern over you*” (3:16). The two sentences are built with the same words, desire and then governing. This verse comes after the fracture. Before it, the **ʾishshāh** was *kə-nègdō*, face to face with him; ==now one is above the other==.
+One chapter earlier, **YHWH** **ʾĔlohīm** says to the **ʾishshāh**: “*toward your **ʾīsh** your desire will go, and he will govern over you*” (3:16). The two sentences are built with the same words, desire and then governing. Look at where this one stands: after the break, when the fruit has been eaten. Before that, the **ʾishshāh** was *kə-nègdō*, face to face with him; ==now one is above the other==.
 
 ## Governing one's breath
 
 A master of wisdom turns the verb inward: “*better the one who is slow to anger than a **gibbōř**, and the one who governs his **řūaḥ** than the one who takes a city*” (*Proverbs* 16:32).
 
-==To take a city requires an army.== To hold one's own breath when anger rises requires something else, and the proverb sets it higher.
+When anger rises, people tell you to count to ten. It sounds like advice for children. The proverb sets it above a victory. ==To take a city, you need an army.== To govern your own breath, you have only yourself.
 
 ## A twin: the proverb
 
-*Māshāl* also means “proverb”, and the verb “to utter a proverb” is written like this one. One would like to unite them: the proverb would be the word that governs. The dictionaries do not allow it. The proverb comes from another root, “==to be like==”, which Arabic keeps in *mathal*: a proverb is a comparison. They are two words that look alike.
+*Māshāl* also means “proverb”, and the verb “to utter a proverb” is written like this one. It would be pleasant to join them: the proverb would be the word that governs. The dictionaries do not allow it. The proverb comes from another root, “==to be like==”, which Arabic keeps in *mathal*: a proverb is a comparison. These are two words that look alike.
 
 ## See also
 

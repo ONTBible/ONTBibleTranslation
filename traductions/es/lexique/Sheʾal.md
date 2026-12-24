@@ -8,7 +8,7 @@
 - *she*: una *e* brevísima, casi comida.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Shəʾāl* / שְׁאָל) significa «petición», del verbo *shāʾal*, pedir.
 

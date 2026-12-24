@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʿĀnūv* / עָנוּב). El nombre hace pensar en *ʿénāv*, la uva. No se sabe si viene de ahí.
 
@@ -16,7 +16,7 @@
 
 Su padre se llama [[Qots|Qōts]], «espina». Él, su hijo, tiene un nombre cercano al de la uva (*1 Crónicas* 4:8). El texto no se detiene en ese contraste. Quizá se deba al azar.
 
-ʿĀnūv es el primer hijo nombrado, antes de [[Tsovevah|Tsovévāh]]. Son de la tribu de Yəhūdāh. Una ciudad de las montañas de esa tribu, ʿĂnāv, lleva casi el mismo nombre (*Josué* 15:50).
+ʿĀnūv es el primer hijo nombrado, antes de [[Tsovevah|Tsovévāh]]. Son de la tribu de [[Yehudah|Yəhūdāh]]. Una ciudad de las montañas de esa tribu, [[ʿAnav|ʿĂnāv]], lleva casi el mismo nombre (*Josué* 15:50).
 
 ## Ver también
 

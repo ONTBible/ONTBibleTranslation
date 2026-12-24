@@ -4,31 +4,31 @@
 
 *GAHM* — a single syllable.
 
-- *m*: clearly sounded: say *ah*, then *m*.
+- *ah*: as in “father”, not as in “gamble”.
 
-## A small word that widens
+## A small word that lets someone in
 
-*Gam* means “also”, “even”. It appears 769 times, and it stands right before what it adds. ==It is the word that says: this one is included too.==
+*Gam* means “also”, “even”. It appears 769 times, and it stands right in front of whatever it adds. ==This is the word that says: this one is part of it too.==
 
 ## In the Garden
 
 The **ʾishshāh** takes some fruit and eats it. Then the text goes on: “*she gave some also to her* **ʾīsh** *with her, and he ate*” (*wa-tittén gam lə-ʾīshāh ʿimmāh wa-yoʾkhal* / וַתִּתֵּן גַּם לְאִישָׁהּ עִמָּהּ וַיֹּאכַל), Genesis 3:6.
 
-*Gam* is placed before “her **ʾīsh**”. Without it, we would read the next step of a story: she eats, then she gives. With it, the **ʾīsh** enters into what has just happened. And the next word, *ʿimmāh*, “with her”, places him at her side.
+*Gam* stands in front of “her **ʾīsh**”. Take it away, and you are only reading the next step: she eats, then she gives. Put it back, and the **ʾīsh** is drawn into what has just happened. The next word, *ʿimmāh*, “with her”, places him right beside her.
 
 ## Brothers
 
-This word often comes back between brothers, and there it carries a great deal.
+This word keeps turning up between brothers, and there it carries a lot.
 
-Hèvèl brings his offering after [[Qayin|Qāyin]]: “*Hèvèl brought, he too*” (*hévīʾ gam hūʾ* / הֵבִיא גַם הוּא), Genesis 4:4.
+[[Hevel|Hèvèl]] brings his offering after [[Qayin|Qāyin]]: “[[Hevel|Hèvèl]] *brought, he too*” (*hévīʾ gam hūʾ* / הֵבִיא גַם הוּא), Genesis 4:4.
 
-ʿÉsāw comes home from hunting and discovers that his brother has received the words that were meant for him. He gives a great cry: “*Endow me, me too, my father!*” (*bāřăkhénī gam ʾānī ʾāvī* / בָּרֲכֵנִי גַם אָנִי אָבִי), Genesis 27:34. ==All his distress is in that “me too”.==
+[[ʿEsaw|ʿÉsāw]] comes home from hunting and learns that his brother has received the words that were meant for him. He gives a great cry: “*Endow me, me also, my father!*” (*bāřăkhénī gam ʾānī ʾāvī* / בָּרֲכֵנִי גַם אָנִי אָבִי), Genesis 27:34. ==All his grief is in that one small “also”.==
 
-## When it is repeated
+## When it is said twice
 
-Two *gam* in a row make “both… and…”. A tired servant asks whether there is room for the night, and Řivqāh offers more than he asked for: “*both straw, and plenty of fodder with us, and room for the night*” (*gam tèvèn gam mispōʾ… gam māqōm* / גַּם תֶּבֶן גַּם מִסְפּוֹא… גַּם מָקוֹם), Genesis 24:25.
+Two *gam* in a row make “both… and…”. A tired servant asks whether there is room for the night, and [[Rivqah|Řivqāh]] offers more than he asked for: “*both straw, and plenty of fodder with us, and room for the night*” (*gam tèvèn gam mispōʾ… gam māqōm* / גַּם תֶּבֶן גַּם מִסְפּוֹא… גַּם מָקוֹם), Genesis 24:25.
 
-Most often, *gam* sheds light on the word that follows it. Sometimes it bears on the whole sentence, and it is the context that says so.
+Most often, *gam* leans on the word that comes next. Sometimes it covers the whole sentence, and only the context can tell you.
 
 ## How we know this
 

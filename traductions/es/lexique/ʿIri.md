@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿĪřī* / עִירִי). El nombre se parece a la palabra *ʿīř*, la ciudad. No es seguro que venga de ella.
 
 ## El quinto jefe
 
-El libro da cinco hijos a [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], y ʿĪřī cierra la marcha (*1 Crónicas* 7:7). Dirigen las familias de Bèlaʿ, en la tribu de Binyāmin.
+El libro da cinco hijos a [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], y ʿĪřī cierra la marcha (*1 Crónicas* 7:7). Dirigen las familias de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], en la tribu de [[Binyamin|Binyāmin]].
 
-Cinco versículos más adelante se lee el nombre de un tal ʿĪř, padre de dos hijos (*1 Crónicas* 7:12). Es casi el mismo nombre, con una letra de diferencia. ¿Se trata de ʿĪřī? Se puede pensar, pero el texto no da con qué estar seguro.
+Cinco versículos más adelante se lee el nombre de un tal [[ʿIr-pere-de-Shuppim|ʿĪř]], padre de dos hijos (*1 Crónicas* 7:12). Es casi el mismo nombre, con una letra de diferencia. ¿Se trata de ʿĪřī? Se puede pensar, pero el texto no da con qué estar seguro.
 
 ## Ver también
 

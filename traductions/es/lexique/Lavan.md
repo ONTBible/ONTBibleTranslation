@@ -7,7 +7,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Lāvān* / לָבָן) — ==blanco==. Es el adjetivo de todos los días: el color de la leche (*Génesis* 49:12), del maná (*Éxodo* 16:31), de la ropa de fiesta (*Eclesiastés* 9:8). A la luna se la llama a veces *ləvānāh*, la blanca (*Cantar de los Cantares* 6:10). El texto no comenta este nombre. Pero una vez parece jugar con él, y es contra quien lo lleva.
 
@@ -25,19 +25,19 @@ No hay que confundirlo con otro *Lāvān*, que es un lugar del desierto, nombrad
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] obtiene como salario los animales rayados y manchados. Toma varas de *livnèh* — un árbol de corteza clara —, pela en ellas franjas blancas (*pətsālōth ləvānoth*), y deja al descubierto ==lo blanco== de la madera (*maḥsof ha-lāvān*), *Génesis* 30:37. Tres veces la raíz de *lāvān* en un solo versículo. ==Con lo blanco derrota [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a Lāvān.== El texto no lo dice; lo escribe.
 
-### La persecución, y las únicas palabras en arameo de la Torá
+### La persecución, y las únicas palabras en arameo de la *Tōřāh*
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] huye con las hijas de Lāvān y con sus propios rebaños. Lāvān lo persigue siete días. De noche, **ʾĔlohīm** viene a Lāvān, «*el ʾĂřammī*», en sueños: «*guárdate de hablar con [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*» — *mi-tōv ʿad-řaʿ*, de **tōv** hasta **řaʿ** (*Génesis* 31:24). Los dos extremos para decir ==nada en absoluto==.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] huye con las hijas de Lāvān y con sus propios rebaños. Lāvān lo persigue siete días. De noche, **ʾĔlohīm** viene a Lāvān, «*el [[ʾAram|ʾĂřammī]]*», en sueños: «*guárdate de hablar con [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]*» — *mi-tōv ʿad-řaʿ*, de **tōv** hasta **řaʿ** (*Génesis* 31:24). Los dos extremos para decir ==nada en absoluto==.
 
-Acaba con la pregunta que le quema: «*¿por qué robaste mis **ʾĕlohīm**?*» (31:30). Registra la tienda de [[Řāḥél]], que está sentada encima de ellos.
+Termina con la pregunta que le quema: «*¿por qué robaste mis **ʾĕlohīm**?*» (*Génesis* 31:30). Registra la tienda de [[Řāḥél]], que está sentada encima de ellos.
 
-Levantan por fin un montón de piedras como testigo entre los dos. Lāvān lo nombra en su lengua, *Yəgař Sāhădūthāʾ*; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] en la suya, *Galʿéd* — ==el mismo sentido, el montón del testigo, en dos lenguas== (*Génesis* 31:47). Esas dos palabras son ==el único arameo de toda la *Tōřāh*==, y están en boca de Lāvān. El nombre hebreo es cercano al del país de [[Gilʿād]].
+Levantan por fin un montón de piedras como testigo entre los dos. Lāvān lo nombra en su lengua, [[Gilʿad|Yəgař Sāhădūthāʾ]]; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] en la suya, [[Gilʿad|Galʿéd]] — ==el mismo sentido, el montón del testigo, en dos lenguas== (*Génesis* 31:47). Esas dos palabras son ==el único arameo de toda la *Tōřāh*==, y están en boca de Lāvān. El nombre hebreo es cercano al del país de [[Gilʿād]].
 
 ## Ver también
 
 Su casa: [[Řivqāh]], su hermana; [[Léʾāh]] y [[Řāḥél]], sus hijas; [[Naḥor-fils-de-Teraḥ|Nāḥōř]] y [[Milkāh]], sus abuelos; [[Ḥāřān]], donde vive.
 
-Su pueblo: [[ʾĂřām]], del que se lo llama *hā-ʾĂřammī*.
+Su pueblo: [[ʾĂřām]], del que se lo llama *hā-[[ʾAram|ʾĂřammī]]*.
 
 Aquel a quien acoge y que lo deja: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 

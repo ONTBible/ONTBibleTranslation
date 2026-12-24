@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of **YHWH**”.
 
 ## The second of the seven
 
-Maʿăséyāh sounds the trumpet in the house of God, when the two processions of the wall meet there (*Nehemiah* 12:41). He is a **kohén**. The next verse begins with the same name, that of [[Maʿaseyah-present-à-la-fête-du-mur|another Maʿăséyāh]] (*Nehemiah* 12:42). So there were at least two of them in the same courtyard, on the same day. A few years earlier, three **kohănīm** of this name had been listed in the time of ʿÈzřāʾ, in three different families (*Ezra* 10:18, 21 and 22).
+Maʿăséyāh sounds the trumpet in the house of God, when the two processions of the wall meet there (*Nehemiah* 12:41). He is a **kohén**. The next verse begins with the same name, that of [[Maʿaseyah-present-à-la-fête-du-mur|another Maʿăséyāh]] (*Nehemiah* 12:42). So there were at least two of them in the same courtyard, on the same day. A few years earlier, three **kohănīm** of this name had been listed in the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], in three different families (*Ezra* 10:18, 21 and 22).
 
 ## The same name
 

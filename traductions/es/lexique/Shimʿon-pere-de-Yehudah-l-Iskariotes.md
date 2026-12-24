@@ -9,21 +9,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Bajo la forma griega hay un nombre hebreo hecho con *shāmaʿ*, oír. Léʾāh se lo da a su segundo hijo porque **YHWH** la ha oído (*Génesis* 29:33).
+(*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). Bajo la forma griega hay un nombre hebreo hecho con *shāmaʿ*, oír. [[Leʾah|Léʾāh]] se lo da a su segundo hijo porque **YHWH** la ha oído (*Génesis* 29:33).
 
 ## El padre del que entregó a Yéshūaʿ
 
-Shimʿōn no aparece nunca él mismo. *Juan* lo cita para decir de qué Yəhūdāh habla: «*Yəhūdāh, hijo de Shimʿōn Iskariōtēs*» (*Juan* 6:71). Es el discípulo que va a entregar a Yéshūaʿ, y *Juan* lo anuncia desde ese versículo.
+Shimʿōn no aparece nunca él mismo. *Juan* lo cita para decir de qué [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] habla: «[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]*, hijo de Shimʿōn [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]*» (*Juan* 6:71). Es el discípulo que va a entregar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y *Juan* lo anuncia desde ese versículo.
 
-Su nombre vuelve en la última cena. Yéshūaʿ moja un trozo de pan y se lo tiende a «*Yəhūdāh, hijo de Shimʿōn Iskariōtēs*» (*Juan* 13:26). Yəhūdāh lo toma y sale a la noche. Los otros libros no nombran a este padre.
+Su nombre vuelve en la última cena. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] moja un trozo de pan y se lo tiende a «[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]*, hijo de Shimʿōn [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]*» (*Juan* 13:26). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] lo toma y sale a la noche. Los otros libros no nombran a este padre.
 
 ## ¿De quién es el apodo?
 
-Se suele llamar al hijo «el Iskariōtēs», y *Juan* también lo hace (*Juan* 12:4). Pero en griego, en *Juan* 6:71 y 13:26, el apodo se refiere al padre. Era, pues, de toda la familia.
+Se suele llamar al hijo «el [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]», y *Juan* también lo hace (*Juan* 12:4). Pero en griego, en *Juan* 6:71 y 13:26, el apodo se refiere al padre. Era, pues, de toda la familia.
 
-A menudo se ve en él el hebreo *ʾīsh Qəřiyyōth*, «hombre de Qəřiyyōth», una ciudad del mediodía de Yəhūdāh. El padre y el hijo vendrían de allí. Este sentido se discute, y el texto no lo explica.
+A menudo se ve en él el hebreo *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, «hombre de [[Qeriyyot|Qəřiyyōth]]», una ciudad del mediodía de [[Yehudah|Yəhūdāh]]. El padre y el hijo vendrían de allí. Este sentido se discute, y el texto no lo explica.
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʾAspāthāʾ* / אַסְפָּתָא). It is a name from Persia. We do not know what it means.
 
 ## The day that turned around
 
-[[Haman|Hāmān]] had had a day drawn by lot for killing all the Yəhūdīm of the empire: the thirteenth of the month of ʾĂdāř. When that day comes, Hāmān is dead, and a second law allows the Yəhūdīm to defend themselves.
+[[Haman|Hāmān]] had had a day drawn by lot for killing all the [[Yehudah|Yəhūdīm]] of the empire: the thirteenth of the month of ʾĂdāř. When that day comes, [[Haman|Hāmān]] is dead, and a second law allows the [[Yehudah|Yəhūdīm]] to defend themselves.
 
-In Shūshan, five hundred men are killed, and ten sons of Hāmān with them. ʾAspāthāʾ is the third to be named (*Esther* 9:7).
+In [[Shushan|Shūshan]], five hundred men are killed, and ten sons of [[Haman|Hāmān]] with them. ʾAspāthāʾ is the third to be named (*Esther* 9:7).
 
 ## See also
 

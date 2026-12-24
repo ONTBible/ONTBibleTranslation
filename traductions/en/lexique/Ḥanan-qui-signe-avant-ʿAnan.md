@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
 
 ## Two Ḥānāns among the leaders of the people
 
-In the time of Nəḥèmyāh, the people put a firm pledge in writing: to live according to the *tōřāh* of God. The men in charge set their seal on it. Forty-four leaders of the people are named, and Ḥānān is the fortieth. He is between [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]] and [[ʿAnan-chef-du-peuple|ʿĀnān]], whose name sounds almost like his own (*Nehemiah* 10:27 (10:26)). [[Ḥanan-chef-nomme-apres-Pelatyah|Another Ḥānān]] has already signed, twelve names higher up.
+In the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the people put a firm pledge in writing: to live according to the *tōřāh* of God. The men in charge set their seal on it. Forty-four leaders of the people are named, and Ḥānān is the fortieth. He is between [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiyyāh]] and [[ʿAnan-chef-du-peuple|ʿĀnān]], whose name sounds almost like his own (*Nehemiah* 10:27 (10:26)). [[Ḥanan-chef-nomme-apres-Pelatyah|Another Ḥānān]] has already signed, twelve names higher up.
 
 ## The same name
 

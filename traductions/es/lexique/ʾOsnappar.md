@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *pp*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾOsnappař* / אָסְנַפַּר). Este nombre viene de una lengua extranjera. La Biblia no da su sentido.
 
 ## El que desplazó a los pueblos
 
-ʾOsnappař es un rey de ʾAshshūř, un reino de oriente. Solo aparece en una carta, escrita mucho después de él. Unos habitantes de Shoməřōn cuentan en ella de dónde vienen: «*el grande e ilustre ʾOsnappař*» exilió a sus pueblos, y los instaló en esa ciudad y en la región (*Esdras* 4:10).
+ʾOsnappař es un rey de [[ʾAssur|ʾAshshūř]], un reino de oriente. Solo aparece en una carta, escrita mucho después de él. Unos habitantes de [[Shomron|Shoməřōn]] cuentan en ella de dónde vienen: «*el grande e ilustre ʾOsnappař*» exilió a sus pueblos, y los instaló en esa ciudad y en la región (*Esdras* 4:10).
 
-Hablan con respeto del rey que los arrancó de su país. Escriben al rey de Pāřas para que mande detener la reconstrucción de Yəřūshālayim.
+Hablan con respeto del rey que los arrancó de su país. Escriben al rey de [[Paras|Pāřas]] para que mande detener la reconstrucción de [[Yerushalayim|Yəřūshālayim]].
 
 ## Cómo lo sabemos
 

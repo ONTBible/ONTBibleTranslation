@@ -8,23 +8,23 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר) means “God has helped”.
 
 ## Only daughters
 
-ʾÈlʿāzāř is a man of Léwī, of the family of Məřāřī. [[Maḥli-fils-de-Merari|Maḥlī]], his father, has two sons: him and [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chronicles* 23:21). “*ʾÈlʿāzāř died, and he had no sons, but daughters*” (*1 Chronicles* 23:22).
+ʾÈlʿāzāř is a man of [[Lewi|Léwī]], of the family of [[Merari|Məřāřī]]. [[Maḥli-fils-de-Merari|Maḥlī]], his father, has two sons: him and [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chronicles* 23:21). “*ʾÈlʿāzāř died, and he had no sons, but daughters*” (*1 Chronicles* 23:22).
 
-In Yisřāʾél, a man's name and share pass through his sons. Without them, his house may die out.
+In [[Yisraʾel|Yisřāʾél]], a man's name and share pass through his sons. Without them, his house may die out.
 
 ## The cousins
 
-ʾÈlʿāzāř's daughters marry their cousins, the sons of Qīsh (*1 Chronicles* 23:22). The book says neither how many they are nor what they are called. An old rule goes in this direction: a daughter who inherits from her father marries within her own tribe, so that his property does not leave it (*Numbers* 36:8).
+ʾÈlʿāzāř's daughters marry their cousins, the sons of [[Qish-fils-de-Maḥli|Qīsh]] (*1 Chronicles* 23:22). The book says neither how many they are nor what they are called. An old rule goes in this direction: a daughter who inherits from her father marries within her own tribe, so that his property does not leave it (*Numbers* 36:8).
 
 ## A house without a leader
 
-When the service is divided among the Ləwiyyim, ʾÈlʿāzāř's branch has no one to present. The list notes it in a few words: “*He had no sons*” (*1 Chronicles* 24:28). It then moves on to Qīsh, whose son is called [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Chronicles* 24:29).
+When the service is divided among the [[Lewi|Ləwiyyim]], ʾÈlʿāzāř's branch has no one to present. The list notes it in a few words: “*He had no sons*” (*1 Chronicles* 24:28). It then moves on to [[Qish-fils-de-Maḥli|Qīsh]], whose son is called [[Yeraḥmeʾel-fils-de-Qish|Yəřaḥməʾél]] (*1 Chronicles* 24:29).
 
 ## See also
 

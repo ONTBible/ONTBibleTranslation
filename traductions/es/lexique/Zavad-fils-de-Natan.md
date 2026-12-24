@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Zāvād* / זָבָד) significa «él ha dado», o bien «un don».
 
 ## ¿Un combatiente de Dāwid?
 
-Zāvād es el bisnieto de Yařḥāʿ, el servidor venido de Mitsřayim. Tiene por padre a [[Natan-fils-d-ʿAttay|Nāthān]] y por hijo a [[ʾEflal|ʾÈflāl]] (*1 Crónicas* 2:36-37).
+Zāvād es el bisnieto de [[Yarḥaʿ|Yařḥāʿ]], el servidor venido de [[Mitsrayim|Mitsřayim]]. Tiene por padre a [[Natan-fils-d-ʿAttay|Nāthān]] y por hijo a [[ʾEflal|ʾÈflāl]] (*1 Crónicas* 2:36-37).
 
-Entre los combatientes de Dāwid se encuentra «*[[Zavad-fils-d-ʾAḥlay|Zāvād]], hijo de ʾAḥlāy*» (*1 Crónicas* 11:41). Ahora bien, ʾAḥlāy es el nombre de la hija de Shéshān, el antepasado de este. Por eso se ha preguntado si era el mismo hombre, llamado por el nombre de su abuela lejana. Los textos no lo dicen.
+Entre los combatientes de [[Dawid|Dāwid]] se encuentra «[[Zavad-fils-d-ʾAḥlay|Zāvād]]*, hijo de [[ʾAḥlay-parent-de-Zavad|ʾAḥlāy]]*» (*1 Crónicas* 11:41). Ahora bien, [[ʾAḥlay-fille-de-Sheshan|ʾAḥlāy]] es el nombre de la hija de [[Sheshan|Shéshān]], el antepasado de este. Por eso se ha preguntado si era el mismo hombre, llamado por el nombre de su abuela lejana. Los textos no lo dicen.
 
 ## Ver también
 

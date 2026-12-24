@@ -1,0 +1,47 @@
+# ʿOthnīʾél
+
+## 発音
+
+*ʿoth-ni-ʾEL* — *ʾEL*を強く発音します。
+
+- *ʿ*：窓ガラスに息を吐いて曇らせるときと同じ場所で喉が狭まり、それでも声はそのまま通ります。太く、少し締めつけられたような音です。
+- *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
+- *ʾ*：声を一瞬止めます。「あっ、あっ」と言うときの、二つの「あ」の間の切れ目です。
+
+## **Shém**（名）
+
+(*ʿOthnīʾél* / עׇתְנִיאֵל)。この名の意味は、確かではありません。終わりは**ʾÉl**、神です。
+
+## 町を取れば、妻に
+
+[[Kalev|Kālév]]は、[[Devir-ville-de-Yehudah|Qiřyath Séfèř]]を取った者に、娘の[[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]を与えると約束します。[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]の息子ʿOthnīʾélが、それを取ります（*ヨシュア記* 15:17）。妻とともに、彼は乾いた土地を受けます。それから、妻が願い出たので、泉も受けます。
+
+## 最初のさばき手
+
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]が死んだあと、[[Yisraʾel|Yisřāʾél]]はほかの神々のほうを向きます。遠くから来た王、[[Kushan-Rishʿatayim|Kūshan Řishʿāthayim]]が、八年の間[[Yisraʾel|Yisřāʾél]]をおさえつけます。民が叫び、**YHWH**はʿOthnīʾélを立ち上がらせます（*士師記* 3:9）。
+
+「***YHWH**の**řūaḥ**が彼の上にあった*」。神の息、神の力です。彼は[[Yisraʾel|Yisřāʾél]]をさばき、戦いに出て、勝ちます。話は三つの節に収まっています。戦いのようすも、武器も描きません。それから国は四十年の間、ʿOthnīʾélが死ぬまで静かです（*士師記* 3:11）。
+
+## ずっと後にも残る名
+
+[[Dawid|Dāwid]]の時代、十二の月の部隊の長[[Ḥelev|Ḥèlday]]は、「*ʿOthnīʾélの者*」です（*歴代誌上* 27:15）。つまり、この一族はまだ続いていたのです。
+
+## あわせて読む
+
+家：父[[Qenaz-pere-de-ʿOtniʾel|Qənaz]]。
+
+兄弟：[[Serayah-fils-de-Qenaz|Səřāyāh]]。
+
+この人の**ʾishshāh**：[[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]]。
+
+子ども：[[Ḥatat|Ḥăthath]]、[[Meʿonotay|Məʿōnothay]]。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は7回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עׇתְנִיאֵלの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6274番。
+
+## Source
+
+6274 · עׇתְנִיאֵל

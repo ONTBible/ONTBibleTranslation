@@ -7,19 +7,19 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīfèlèt* / אֱלִיפֶלֶט) means “God is deliverance”.
 
 ## The youngest of three brothers
 
-ʿÉshèq is the brother of [[ʾAtsel|ʾĀtsél]], a descendant of king Shāʾūl. The text counts his sons: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] is the eldest, [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] the second, “*and ʾĔlīfèlèt the third*” (*1 Chronicles* 8:39).
+[[ʿEsheq|ʿÉshèq]] is the brother of [[ʾAtsel|ʾĀtsél]], a descendant of king [[Shaʾul-fils-de-Qish|Shāʾūl]]. The text counts his sons: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] is the eldest, [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] the second, “*and ʾĔlīfèlèt the third*” (*1 Chronicles* 8:39).
 
 The eldest will have sons known as archers. Of the youngest, we learn nothing more. [[ʾElifelet-fils-d-ʾAḥasbay|One of Dāwid's fighters]] had already borne this name (*2 Samuel* 23:34).
 
 ## See also
 
-House: [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], the father.
+House: [[ʿEsheq|ʿÉshèq]], the father.
 
 Brothers: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] and [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]].
 

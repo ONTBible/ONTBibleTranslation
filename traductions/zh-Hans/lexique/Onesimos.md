@@ -1,0 +1,38 @@
+# Onēsimos
+
+## 读音
+
+*o-NÊ-si-mos*——重音在 *NÊ*。
+
+- *s*：总是像“三”(sān)的 s，在词尾也要发出来。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Onēsimos* / Ὀνήσιμος）。这是希腊名字，意思是“有用的”。人们常给奴隶起这个名字。
+
+## 远离主人的奴隶
+
+Onēsimos 是 [[Filemon|Filēmōn]] 的奴隶。他来到了 [[Shaʾul-de-Tarsos|Shāʾūl]] 身边，[[Shaʾul-de-Tarsos|Shāʾūl]] 正在坐牢。他是逃出来的吗？他偷了东西吗？信里的口气让人觉得，他也许使人受了损失，但没有说是什么。
+
+就是在那里，他开始跟随 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]。[[Shaʾul-de-Tarsos|Shāʾūl]] 叫他“*我的孩子，我在锁链中生的*”（*腓利门书* 1:10）。
+
+## 拿他的名字开个玩笑
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] 打发他回到主人那里去，带着一封信。他拿这个人的名字打趣：“*从前他对你没有用，如今他对我们很有用，对你、对我都是*”（*腓利门书* 1:11）。
+
+然后他请 [[Filemon|Filēmōn]] 重新接纳他，“*不再当作奴隶，而是好得多：当作亲爱的兄弟*”（*腓利门书* 1:16）。他要是欠了什么，[[Shaʾul-de-Tarsos|Shāʾūl]] 来还。==这句话是他亲手写的。==
+
+## 回到 Kolossai
+
+在给 [[Kolossai]] 人的信里，Onēsimos 和 [[Tukhikos]] 同行。他们带来 [[Shaʾul-de-Tarsos|Shāʾūl]] 的消息。[[Shaʾul-de-Tarsos|Shāʾūl]] 这样介绍 Onēsimos：“*忠诚的、亲爱的兄弟，他是你们那里的人*”（*歌罗西书* 4:9）。信里没有用“奴隶”这个词。[[Filemon|Filēmōn]] 是怎么决定的，我们不知道。
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 3682。
+
+## Source
+
+— · *（没有希伯来古本为证）*
+
+这个名字只经由新约的希腊文传到我们手里：Ὀνήσιμος。

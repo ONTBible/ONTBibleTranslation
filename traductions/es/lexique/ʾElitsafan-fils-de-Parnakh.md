@@ -8,17 +8,17 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾĔlītsāfān* / אֱלִיצָפָן). El nombre significa «**ʾÉl** ha protegido», o «ha escondido»: Dios ha puesto a resguardo.
 
 ## El jefe de Zəvūlun
 
-Diez hombres deben repartir Kənaʿan. ʾĔlītsāfān es el de [[Zevulun|Zəvūlun]] (*Números* 34:25).
+Diez hombres deben repartir [[Kenaʿan|Kənaʿan]]. ʾĔlītsāfān es el de [[Zevulun|Zəvūlun]] (*Números* 34:25).
 
 Su tribu recibirá el tercer lote, cuando se eche a suertes para las siete últimas. El libro de *Josué* sigue su frontera, colina tras colina, y cuenta doce ciudades con sus pueblos (*Josué* 19:10-16).
 
-Otro [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], un Léwī, es jefe de familia en la misma época.
+Otro [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], un [[Lewi|Léwī]], es jefe de familia en la misma época.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *duh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yifdəyāh* / יִפְדְּיָה). The name means “Yāh sets free”. *Yāh* is a short form of **YHWH**.
 
 ## Paying to set someone free
 
-The verb in this name, *pādāh*, is often used when someone pays for a living being to go free. The Bible also uses it for the departure from Mitsřayim, where Yisřāʾél was a slave (*Deuteronomy* 7:8).
+The verb in this name, *pādāh*, is often used when someone pays for a living being to go free. The Bible also uses it for the departure from [[Mitsrayim|Mitsřayim]], where [[Yisraʾel|Yisřāʾél]] was a slave (*Deuteronomy* 7:8).
 
 Yifdəyāh is the next to last of the eleven sons of [[Shashaq|Shāshāq]], just before [[Penuʾel-fils-de-Shashaq|Pənūʾél]] (*1 Chronicles* 8:25). No one else has this name in the Bible.
 

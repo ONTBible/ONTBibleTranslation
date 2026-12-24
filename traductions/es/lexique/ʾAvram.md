@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾAvřām* / אַבְרָם). Dos partes: *ʾāv* (אָב), el padre, y *řām* (רָם), ==elevado==.
 
@@ -45,15 +45,15 @@ En *Génesis* 17:5 recibe otro **shém**, [[ʾAvřāhām]], «*porque padre de u
 
 El nombre vuelve dos veces, mucho más tarde, entre los que recuerdan. *1 Crónicas* 1:27 — «*ʾAvřām, es [[ʾAvřāhām]]*». Y *Nehemías* 9:7, en una oración: «*tú elegiste a ʾAvřām, lo hiciste salir de [[ʾŪř Kasdīm]], y le pusiste por **shém** [[ʾAvřāhām]]*».
 
-## Un nombre grabado en Egipto
+## Un nombre grabado en Mitsřayim
 
-En Karnak, el faraón Sheshonq hizo grabar la lista de los lugares de su campaña. Era en tiempos del rey Řəḥavʿām, el hijo de Shəlomoh. Uno de ellos, al mediodía del país, se lee quizá ==«el campo de Abram»==. No se sabe si se trata de él. Pero el nombre era conocido en la región.
+En Karnak, el faraón Sheshonq hizo grabar la lista de los lugares de su campaña. Era en tiempos del rey [[Reḥavʿam|Řəḥavʿām]], el hijo de [[Shelomoh|Shəlomoh]]. Uno de ellos, al mediodía del país, se lee quizá ==«el campo de Abram»==. No se sabe si se trata de él. Pero el nombre era conocido en la región.
 
 ## Ver también
 
 Lo que llega a ser: [[ʾAvřāhām]].
 
-Su casa: [[Tèřaḥ]], su padre; [[Sarai|Sāřay]], su **ʾishshāh**; [[Lōt]], su sobrino; [[Hāgāř]], la Mitsřīth.
+Su casa: [[Tèřaḥ]], su padre; [[Sarai|Sāřay]], su **ʾishshāh**; [[Lōt]], su sobrino; [[Hāgāř]], la [[Mitsrayim|Mitsřīth]].
 
 Lo que toca su historia: la **bəřīth**, la **ʾĕmūnāh**, la **tsədāqāh**, la **tařdémāh**, y el **kohén** [[Malkī-Tsèdèq]].
 

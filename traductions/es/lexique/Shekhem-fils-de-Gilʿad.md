@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Shèkhèm* / שֶׁכֶם). La misma palabra significa «hombro» en hebreo. Es también el nombre de una ciudad.
 
 ## Entre las seis familias
 
-Shèkhèm es el cuarto de los seis hijos de [[Gilʿad-fils-de-Makhir|Gilʿād]]. Moshèh cuenta su familia antes de la entrada en Kənaʿan, y se los llama los Shikhmī (*Números* 26:31). Más tarde, ella recibe una tierra con el resto de [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Josué* 17:2).
+Shèkhèm es el cuarto de los seis hijos de [[Gilʿad-fils-de-Makhir|Gilʿād]]. [[Mosheh|Moshèh]] cuenta su familia antes de la entrada en [[Kenaʿan|Kənaʿan]], y se los llama los Shikhmī (*Números* 26:31). Más tarde, ella recibe una tierra con el resto de [[Menashsheh|Mənashshèh]] (*Josué* 17:2).
 
-La frontera de esta tribu pasa justamente cerca de la ciudad de Shəkhèm (*Josué* 17:7). El texto no dice si el hombre y la ciudad tienen relación. La ciudad, en todo caso, existía ya en tiempos de Yaʿăqov.
+La frontera de esta tribu pasa justamente cerca de la ciudad de [[Shekhem|Shəkhèm]] (*Josué* 17:7). El texto no dice si el hombre y la ciudad tienen relación. La ciudad, en todo caso, existía ya en tiempos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## Ver también
 

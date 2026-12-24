@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה). El nombre significa «servidor de *Yāh*». *Yāh* es una forma corta de **YHWH**.
 
 ## El quinto hijo
 
-A ʿOvadyāh se lo nombra entre [[Sheʿaryah|Shəʿařyāh]] y [[Ḥanan-fils-d-ʾAtsel|Ḥānān]], entre los seis hijos de [[ʾAtsel|ʾĀtsél]] (*1 Crónicas* 8:38 y 9:44). Es de la familia del rey Shāʾūl.
+A ʿOvadyāh se lo nombra entre [[Sheʿaryah|Shəʿařyāh]] y [[Ḥanan-fils-d-ʾAtsel|Ḥānān]], entre los seis hijos de [[ʾAtsel|ʾĀtsél]] (*1 Crónicas* 8:38 y 9:44). Es de la familia del rey [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-Muchos hombres tienen este nombre. Un libro corto de la Biblia, el [[ʿOvadyah|del **nāvīʾ** ʿOvadyāh]], un hombre que transmite una palabra de Dios, lo lleva también (*Abdías* 1:1). No es el mismo hombre.
+Muchos hombres tienen este nombre. Un libro corto de la Biblia, el [[ʿOvadyah|del nāvīʾ ʿOvadyāh]], un hombre que transmite una palabra de Dios, lo lleva también (*Abdías* 1:1). No es el mismo hombre.
 
 ## Ver también
 

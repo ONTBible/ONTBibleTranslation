@@ -6,7 +6,7 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tāmāř* / תָּמָר). This is the Hebrew word for “palm tree”.
 
@@ -14,9 +14,9 @@
 
 [[ʾAvshalom|ʾAvshālōm]] has three sons and a daughter. The text does not name the sons. It names the daughter, Tāmāř, and adds that she was “*beautiful to see*” (*2 Samuel* 14:27).
 
-It is also the name of [[Tamar-fille-de-Dawid|Tāmāř]], the sister of ʾAvshālōm, raped by their half brother ʾAmnōn and taken in at his home. The text does not say whether the child was called this because of her.
+It is also the name of [[Tamar-fille-de-Dawid|Tāmāř]], the sister of [[ʾAvshalom|ʾAvshālōm]], raped by their half brother [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] and taken in at his home. The text does not say whether the child was called this because of her.
 
-Some have thought that she was the mother of a queen, Maʿăkhāh, who is herself called daughter of ʾAvshālōm (*1 Kings* 15:2). Nothing states it.
+Some have thought that she was the mother of a queen, [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]], who is herself called daughter of [[ʾAvshalom|ʾAvshālōm]] (*1 Kings* 15:2). Nothing states it.
 
 ## See also
 

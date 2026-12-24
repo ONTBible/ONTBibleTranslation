@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Sīsəřāʾ* / סִיסְרָא): we do not know what this name means. It does not look Hebrew.
 
 ## The name of the commander with nine hundred chariots
 
-Another [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] commanded the army of a king of Kənaʿan, with nine hundred iron chariots. A woman, Yāʿél, killed him in her tent (*Judges* 4:2-3 and 4:21). Centuries later, a family of servants of the temple bears this name. It comes back from Bāvèl with the people (*Ezra* 2:53; *Nehemiah* 7:55). We do not know whether it had a link with the people of Kənaʿan.
+Another [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] commanded the army of a king of [[Kenaʿan|Kənaʿan]], with nine hundred iron chariots. A woman, [[Yaʿel|Yāʿél]], killed him in her tent (*Judges* 4:2-3 and 4:21). Centuries later, a family of servants of the temple bears this name. It comes back from [[Bavel|Bāvèl]] with the people (*Ezra* 2:53; *Nehemiah* 7:55). We do not know whether it had a link with the people of [[Kenaʿan|Kənaʿan]].
 
 ## The same name
 

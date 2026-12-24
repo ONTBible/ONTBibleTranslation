@@ -9,7 +9,7 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*Bizzəthāʾ* / בִּזְּתָא). Es un nombre de Persia. No se sabe qué significa.
 
@@ -17,7 +17,7 @@
 
 Bizzəthāʾ viene justo después de [[Mehuman|Məhūmān]] en la lista de los siete hombres «*que sirven ante el rey*» (*Ester* 1:10). Su trabajo es estar allí, al alcance de la voz.
 
-El rey ʾĂḥashwéřōsh les manda ir a buscar a la reina Washtī. Habría podido enviar a un solo mensajero. Envía a siete, todos nombrados, por una mujer que está en el mismo palacio. Ella no los sigue.
+El rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] les manda ir a buscar a la reina [[Washti|Washtī]]. Habría podido enviar a un solo mensajero. Envía a siete, todos nombrados, por una mujer que está en el mismo palacio. Ella no los sigue.
 
 ## Cómo lo sabemos
 

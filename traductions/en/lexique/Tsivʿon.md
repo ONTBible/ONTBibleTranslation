@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Tsivʿōn* / צִבְעוֹן). “Hyena”.
 
 ## The grandfather of a wife
 
-Tsivʿōn is named because his granddaughter [[ʾOholivamah|ʾOhŏlīvāmāh]] marries [[ʾEdom|ʿÉsāw]] (*Genesis* 36:2). He has donkeys, which his son [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] takes to graze in the desert (*Genesis* 36:24).
+Tsivʿōn is named because his granddaughter [[ʾOholivamah|ʾOhŏlīvāmāh]] marries [[ʿEsaw|ʿÉsāw]] (*Genesis* 36:2). He has donkeys, which his son [[ʿAnah-fils-de-Tsivʿon|ʿĂnāh]] takes to graze in the desert (*Genesis* 36:24).
 
-Which people is he from? One verse calls him [[Ḥiwwi|Ḥiwwī]] (*Genesis* 36:2). A little further on, Tsivʿōn is a son of [[Seʿir|Séʿīř]], a Ḥořī, and one of the leaders of the mountain (*Genesis* 36:20; 36:29). The two words look very much alike in Hebrew. The text keeps both.
+Which people is he from? One verse calls him [[Ḥiwwi|Ḥiwwī]] (*Genesis* 36:2). A little further on, Tsivʿōn is a son of [[Seʿir|Séʿīř]], a [[Ḥorim|Ḥořī]], and one of the leaders of the mountain (*Genesis* 36:20; 36:29). The two words look very much alike in Hebrew. The text keeps both.
 
 ## See also
 

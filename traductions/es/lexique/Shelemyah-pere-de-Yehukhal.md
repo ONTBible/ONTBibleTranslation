@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) asocia *Yāh*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. No se está seguro del sentido exacto.
 
 ## Su hijo ante Yiřməyāhū
 
-Shèlèmyāh tiene un hijo al servicio del **mèlèkh** Tsidqiyyāhū: [[Yehukhal|Yəhūkhal]]. Primero envían a ese hijo a pedirle a [[Yirmeyahu|Yiřməyāhū]] que ore por la ciudad (*Jeremías* 37:3). Reaparece después entre los que quieren hacerlo morir (*Jeremías* 38:1).
+Shèlèmyāh tiene un hijo al servicio del **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]]: [[Yehukhal|Yəhūkhal]]. Primero envían a ese hijo a pedirle a [[Yirmeyahu|Yiřməyāhū]] que ore por la ciudad (*Jeremías* 37:3). Reaparece después entre los que quieren hacerlo morir (*Jeremías* 38:1).
 
-En el mismo capítulo, el oficial que detiene a Yiřməyāhū es también hijo de un Shèlèmyāh. Ese otro Shèlèmyāh es presentado como hijo de Ḥănanyāh, y el texto no dice que sea el mismo hombre.
+En el capítulo 37, el oficial que detiene a [[Yirmeyahu|Yiřməyāhū]] es también hijo de un [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]]. Ese otro [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]] es presentado como hijo de [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], y el texto no dice que sea el mismo hombre.
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *h*: al final de la palabra, no se oye.
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Madmannāh* / מַדְמַנָּה). No se está seguro del sentido de este nombre.
 
 ## Una ciudad del mediodía
 
-A [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], un hijo de Kālév, se lo llama «*padre de Madmannāh*» (*1 Crónicas* 2:49). El nombre vuelve en la lista de las ciudades dadas a la tribu de Yəhūdāh. Allí sigue a Tsīqəlag, en el extremo mediodía del país (*Josué* 15:31).
+A [[Shaʿaf-pere-de-Madmannah|Shaʿaf]], un hijo de [[Kalev-fils-de-Ḥetsron|Kālév]], se lo llama «*padre de Madmannāh*» (*1 Crónicas* 2:49). El nombre vuelve en la lista de las ciudades dadas a la tribu de [[Yehudah|Yəhūdāh]]. Allí sigue a [[Tsiqlag|Tsīqəlag]], en el extremo mediodía del país (*Josué* 15:31).
 
-Tsīqəlag es la ciudad donde vivió Dāwid cuando estaba entre los Pəlishtīm. Madmannāh estaba, pues, en el límite de las tierras cultivadas, hacia el desierto. El hombre de la lista y la ciudad son probablemente una sola cosa: decir «padre» era una manera de contar quién la había poblado.
+[[Tsiqlag|Tsīqəlag]] es la ciudad donde vivió [[Dawid|Dāwid]] cuando estaba entre los [[Pelishtim|Pəlishtīm]]. Madmannāh estaba, pues, en el límite de las tierras cultivadas, hacia el desierto. El hombre de la lista y la ciudad son probablemente una sola cosa: decir «padre» era una manera de contar quién la había poblado.
 
 ## Ver también
 

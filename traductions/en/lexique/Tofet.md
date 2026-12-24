@@ -6,7 +6,7 @@
 
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Tofèth* / תֹּפֶת), which English writes Topheth. The meaning is ==debated==, and the ONT does not decide. It is most often compared with an Aramaic word that means ==the hearth==, the place where a fire is kept going.
 

@@ -8,7 +8,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Shiloaḥ* / שִׁלֹחַ), which English calls Siloam. From *shālaḥ* (שָׁלַח) — ==to send==. It is the root of the **shālīaḥ**, the one who is sent. The Shiloaḥ is ==the water that is sent==: the water that a channel leads from one place to another. *John* says so himself, translating the name for his readers: “Shiloaḥ — ==which means: sent==” (*John* 9:7).
 
@@ -16,7 +16,7 @@
 
 A pool ==at the foot of the city==, at the end of the hill of [[Dāwid]] that slopes down toward the south, at the lowest point. It does not begin there: ==its water comes from elsewhere==.
 
-It comes from the spring *Gīḥōn*, the city's great source of living water, which gushes out on the other side of the hill, in the Qidřōn ravine, to the east. [[Ḥizqiyyāhū]], when the **mèlèkh** of [[ʾAssur|ʾAshshūř]] advances against the city, ==stops up the spring and brings its waters down to the west of the city of [[Dāwid]]== (*2 Chronicles* 32:30). This tunnel is known: more than five hundred meters, cut into the rock from both ends.
+It comes from the spring [[Giḥon|Gīḥōn]], the city's great source of living water, which gushes out on the other side of the hill, in the [[Qidron|Qidřōn]] ravine, to the east. [[Ḥizqiyyāhū]], when the **mèlèkh** of [[ʾAssur|ʾAshshūř]] advances against the city, ==stops up the spring and brings its waters down to the west of the city of [[Dāwid]]== (*2 Chronicles* 32:30). This tunnel is known: more than five hundred meters, cut into the rock from both ends.
 
 In 1880, an account in Hebrew was found there, carved in the wall. There were three cubits left to cut through when ==the voice of a man calling to the other== was heard through the stone. Then the two teams met, pick against pick, and the waters flowed from the spring to the pool.
 

@@ -7,7 +7,7 @@
 - *pe*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pədāyāh* / פְּדָיָה) significa «**YHWH** ha rescatado», como se paga para dejar libre a alguien. Yāh, al final, es una forma corta de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 Pədāyāh abre la fila de los siete hombres colocados a la izquierda de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], para la gran lectura de la *tōřāh* (*Nehemías* 8:4).
 
-Otros dos Pədāyāh viven en ese momento. [[Pedayah-fils-de-Parʿosh|Uno]], hijo de Pařʿosh, reparó un trozo de la muralla (*Nehemías* 3:25). [[Pedayah-Lewi-gardien-des-reserves|El otro]], un hombre de Léwī, será encargado de los almacenes del templo con un **kohén** y un escriba (*Nehemías* 13:13). El del estrado es quizá uno de los dos.
+Otros dos Pədāyāh viven en ese momento. [[Pedayah-fils-de-Parʿosh|Uno]], hijo de [[Parʿosh-pere-de-Pedayah|Pařʿosh]], reparó un trozo de la muralla (*Nehemías* 3:25). [[Pedayah-Lewi-gardien-des-reserves|El otro]], un hombre de [[Lewi|Léwī]], será encargado de los almacenes del templo con un **kohén** y un escriba (*Nehemías* 13:13). El del estrado es quizá uno de los dos.
 
 ## El mismo nombre
 

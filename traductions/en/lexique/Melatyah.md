@@ -7,13 +7,13 @@
 - *muh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Məlatyāh* / מְלַטְיָה) means “**YHWH** has delivered”.
 
 ## A man of Givʿōn
 
-Məlatyāh is “*the Givʿōnī*”, the man of Givʿōn. In the time of Yəhōshuaʿ, the people of that city were foreigners. They had saved their lives by a trick, with dry bread and worn-out clothes (*Joshua* 9:3-15). Many centuries later, a Givʿōnī comes to help rebuild the wall of Yəřūshālayim. He works beside [[Yadon|Yādōn]], with men from his city and from Mitspāh (*Nehemiah* 3:7).
+Məlatyāh is “*the [[Givʿon|Givʿōnī]]*”, the man of [[Givʿon|Givʿōn]]. In the time of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], the people of that city were foreigners. They had saved their lives by a trick, with dry bread and worn-out clothes (*Joshua* 9:3-15). Many centuries later, a [[Givʿon|Givʿōnī]] comes to help rebuild the wall of [[Yerushalayim|Yəřūshālayim]]. He works beside [[Yadon|Yādōn]], with men from his city and from [[Mitspah|Mitspāh]] (*Nehemiah* 3:7).
 
 ## How we know this
 

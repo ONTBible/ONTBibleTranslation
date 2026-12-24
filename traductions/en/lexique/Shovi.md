@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Shovī* / שֹׁבִי). We do not know for certain what this name means.
 
 ## Help from ʿAmmōn
 
-[[Dawid|Dāwid]], driven out by his son, arrives at Maḥănayim with exhausted people. Shovī, son of [[Naḥash-pere-de-Shovi|Nāḥāsh]], is the first named of those who come to help him. With [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]] and [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]], he brings beds, dishes and food (*2 Samuel* 17:27).
+[[Dawid|Dāwid]], driven out by his son, arrives at [[Maḥanayim|Maḥănayim]] with exhausted people. Shovī, son of [[Naḥash-pere-de-Shovi|Nāḥāsh]], is the first named of those who come to help him. With [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]] and [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]], he brings beds, dishes and food (*2 Samuel* 17:27).
 
-The gesture is surprising, for it comes from Řabbāh, the capital of ʿAmmōn. A king of this city, [[Ḥanun-fils-de-Naḥash|Ḥānūn]], had humiliated Dāwid's envoys, and war had followed. This Ḥānūn too was “*son of Nāḥāsh*” (*2 Samuel* 10:2). Shovī is perhaps his brother. The text does not say so.
+The gesture is surprising, for it comes from [[Rabbah|Řabbāh]], the capital of [[ʿAmmon|ʿAmmōn]]. A king of this city, [[Ḥanun-fils-de-Naḥash|Ḥānūn]], had humiliated [[Dawid|Dāwid]]'s envoys, and war had followed. This [[Ḥanun-fils-de-Naḥash|Ḥānūn]] too was “*son of [[Naḥash-pere-de-Ḥanun|Nāḥāsh]]*” (*2 Samuel* 10:2). Shovī is perhaps his brother. The text does not say so.
 
 ## See also
 

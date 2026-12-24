@@ -6,7 +6,7 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Boʿaz* / בֹּעַז) — ==la etimología no es segura==. Unos oyen en él *ʿoz* (*ʿoz* / עֹז), ==la fuerza==: *bō ʿoz*, «en él, la fuerza», o *bə-ʿoz*, «con fuerza». Otros piensan en una palabra que diría la rapidez. El texto no lo explica, y la ONT no decide.
 
@@ -20,7 +20,7 @@ Ve a una espigadora que no conoce y pregunta de quién es. Ya sabe todo lo que e
 
 ### La noche en la era
 
-A medianoche se despierta sobresaltado: ==una **ʾishshāh** está acostada a sus pies==. «¿Quién eres?» — «Soy Řūth, tu sirvienta; extiende tu ala sobre tu sirvienta, porque eres *goʾél*.»
+A medianoche se despierta sobresaltado: ==una **ʾishshāh** está acostada a sus pies==. «¿Quién eres?» — «Soy [[Rut|Řūth]], tu sirvienta; extiende tu ala sobre tu sirvienta, porque eres *goʾél*.»
 
 Él responde con una bendición, y con un escrúpulo. Hay un *goʾél* más cercano que él. ==No pasará por delante de él.==
 

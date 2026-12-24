@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Toḥū* / תֹּחוּ). We do not know what this name means.
 
 ## In the family of Shəmūʾél
 
-Toḥū is one of the ancestors of Shəmūʾél. The story first introduces this family, which lives in the hill country of ʾÈfřayim. It goes back from son to father as far as Tsūf. Toḥū is the son of [[Tsuf|Tsūf]] and the father of [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). Shəmūʾél will be born four generations after him.
+Toḥū is one of the ancestors of [[Shemuʾel|Shəmūʾél]]. The story first introduces this family, which lives in the hill country of [[ʾEfrayim|ʾÈfřayim]]. It goes back from son to father as far as [[Tsuf|Tsūf]]. Toḥū is the son of [[Tsuf|Tsūf]] and the father of [[ʾElihuʾ-fils-de-Toḥu|ʾĔlīhūʾ]] (*1 Samuel* 1:1). [[Shemuʾel|Shəmūʾél]] will be born four generations after him.
 
 ## One name, three spellings
 

@@ -6,7 +6,7 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 *Sāřay* (שָׂרַי) viene de *sař* (שַׂר), ==el que tiene un cargo, el jefe==. Es un nombre de rango. Pero ¿qué dice su final, *-ay*? Hay dos respuestas, y el texto no da ninguna.
 
@@ -26,7 +26,7 @@ No es solo una pena privada. Sin hijo, dice el propio [[ʾAvřām]], será otro 
 
 Da su **shifḥāh** [[Hāgāř]] a su **ʾīsh**, y dice por qué: «*quizá seré edificada a partir de ella*» (*ʾūlay ʾibbānèh mimmènnāh* / אוּלַי אִבָּנֶה מִמֶּנָּה), *Génesis* 16:2. El verbo es *bānāh*, edificar, aquel con que la **ʾishshāh** es formada en *Génesis* 2:22. El oído percibe también *bén*, «hijo».
 
-==El gesto nos sorprende. En su mundo era conocido.== En Nuzi, en el norte de Mesopotamia, un contrato de matrimonio prevé que la esposa sin hijos procurará ella misma otra mujer a su marido. Y las leyes de [[Bāvèl]], en tiempos de Hammurabi, hablan de una esposa que ha dado su sirvienta a su marido.
+==El gesto nos sorprende. En su mundo era conocido.== En Nuzi, en el septentrión de Mesopotamia, un contrato de matrimonio prevé que la esposa sin hijos procurará ella misma otra mujer a su marido. Y las leyes de [[Bāvèl]], en tiempos de Hammurabi, hablan de una esposa que ha dado su sirvienta a su marido.
 
 Esas leyes prevén incluso lo que sigue: la sirvienta que ha dado a luz, y que se pone al nivel de su señora. Es lo que ocurre. [[Hāgāř]] concibe, y su señora «*se volvió ligera a sus ojos*», *Génesis* 16:4.
 

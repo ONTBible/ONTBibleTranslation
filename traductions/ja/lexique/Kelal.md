@@ -1,0 +1,25 @@
+# Kəlāl
+
+## 発音
+
+*ke-LAL* — *LAL*を強く発音します。
+
+- *ke*：この「エ」はごく短く、ほとんど飲み込むように言います。
+
+## **Shém**（名）
+
+(*Kəlāl* / כְּלָל)は「完全な」という意味です。
+
+## ここにしかない名
+
+Kəlālは、[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]の家族の二番目で、[[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]]のすぐあとに来ます（*エズラ記* 10:30）。[[Bavel|Bāvèl]]からの帰還のあと、ほかの民の女性と結婚していました。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]と家族の長たちは、冬の間、第十の月から第一の月にかけて、彼のことを調べました（*エズラ記* 10:16-17）。聖書でKəlālという名の人は、ほかにいません。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、כְּלָלの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3636番。
+
+## Source
+
+3636 · כְּלָל

@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה): no se sabe qué significa este nombre. Lo llevan hombres y mujeres.
 
 ## ¿Un padre, o una madre?
 
-El jefe de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] se llama [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]], «*hijo de Maʿăkhāh*» (*1 Crónicas* 27:16). En esta lista, a cada jefe se lo nombra con su padre. Se piensa, pues, que Maʿăkhāh es un hombre. Pero varias mujeres se llaman así, entre ellas una esposa de Dāwid, madre de ʾAvshālōm (*2 Samuel* 3:3). El versículo no da ningún otro detalle.
+El jefe de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] se llama [[Shefatyahu-fils-de-Maʿakhah|Shəfatyāhū]], «*hijo de Maʿăkhāh*» (*1 Crónicas* 27:16). En esta lista, a cada jefe se lo nombra con su padre. Se piensa, pues, que Maʿăkhāh es un hombre. Pero varias mujeres se llaman así, entre ellas una esposa de [[Dawid|Dāwid]], madre de [[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 3:3). El versículo no da ningún otro detalle.
 
 ## Ver también
 

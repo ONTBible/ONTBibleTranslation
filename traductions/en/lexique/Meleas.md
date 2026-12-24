@@ -6,7 +6,7 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Meleas* / Μελεᾶς). We do not know what this name means, or what language it comes from.
 
@@ -14,7 +14,7 @@
 
 Meleas and his father [[Mainan]] follow each other at the start of *Luke* 3:31. In Greek, it reads “*tou Melea tou Menna*”: the two names sound almost the same. Neither of them is found anywhere else in the Bible.
 
-Meleas is the father of [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]]. Dāwid is his great-great-grandfather, if the list has not skipped anyone.
+Meleas is the father of [[ʾElyaqim-fils-de-Meleas|ʾÈlyāqīm]]. [[Dawid|Dāwid]] is his great-great-grandfather, if the list has not skipped anyone.
 
 ## See also
 

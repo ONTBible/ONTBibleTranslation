@@ -8,13 +8,13 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית) is linked to **shālōm**, the state of one who lacks nothing. Women bear it too.
 
 ## Missing from one list, leader in the other
 
-[[Yitshar|Yitshāř]] is the uncle of Moshèh. The book of *Exodus* gives him three sons, and Shəlomīth is not among them (*Exodus* 6:21). Yet in the time of [[Dawid|Dāwid]], he is “*the leader*” of the sons of Yitshāř (*1 Chronicles* 23:18). “Son” probably means “descendant” here. In the next chapter, his name is written Shəlomōth, and [[Yaḥat-fils-de-Shelomit|Yaḥath]] is named after him (*1 Chronicles* 24:22).
+[[Yitshar|Yitshāř]] is the uncle of [[Mosheh|Moshèh]]. The book of *Exodus* gives him three sons, and Shəlomīth is not among them (*Exodus* 6:21). Yet in the time of [[Dawid|Dāwid]], he is “*the leader*” of the sons of [[Yitshar|Yitshāř]] (*1 Chronicles* 23:18). “Son” probably means “descendant” here. In the next chapter, his name is written Shəlomōth, and [[Yaḥat-fils-de-Shelomit|Yaḥath]] is named after him (*1 Chronicles* 24:22).
 
 ## See also
 

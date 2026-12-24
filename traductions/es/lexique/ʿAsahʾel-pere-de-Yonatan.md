@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*ʿĂsāhʾél* / עֲשָׂהאֵל) significa «**ʾÉl** ha hecho». **ʾÉl** es un nombre de Dios.
 
 ## El nombre de un corredor
 
-En tiempos de Dāwid, un guerrero llamado [[ʿAsahʾel|ʿĂsāhʾél]] corría tan rápido como una gacela (*2 Samuel* 2:18). Quinientos años más tarde, su nombre sirve todavía en Yəřūshālayim.
+En tiempos de [[Dawid|Dāwid]], un guerrero llamado [[ʿAsahʾel|ʿĂsāhʾél]] corría tan rápido como una gacela (*2 Samuel* 2:18). Quinientos años más tarde, su nombre sirve todavía en [[Yerushalayim|Yəřūshālayim]].
 
 A este solo se lo conoce por su hijo, [[Yonatan-fils-de-ʿAsahʾel|Yōnāthān]]. Cuando la multitud decide investigar los matrimonios con extranjeras, ese hijo forma parte de los cuatro hombres que el relato nombra aparte (*Esdras* 10:15).
 

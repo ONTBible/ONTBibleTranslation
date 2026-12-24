@@ -7,13 +7,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yōʾāv* / יוֹאָב) significa «**YHWH** es padre».
 
 ## El nombre del comandante del ejército de Dāwid
 
-Yōʾāv es el antepasado de una de las dos ramas de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], vuelta de Bāvèl (*Esdras* 2:6; *Nehemías* 7:11). Lleva el nombre de [[Yoʾav|aquel]] que mandaba el ejército de Dāwid, pero no se dice ningún vínculo entre ellos. En la vuelta siguiente, con ʿÈzřāʾ, unos «*hijos de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]*» forman un grupo aparte de los de Paḥath Mōʾāv: 218 hombres (*Esdras* 8:9). Es quizá la misma rama, bastante grande para viajar con su propio nombre.
+Yōʾāv es el antepasado de una de las dos ramas de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], vuelta de [[Bavel|Bāvèl]] (*Esdras* 2:6; *Nehemías* 7:11). Lleva el nombre de [[Yoʾav|aquel]] que mandaba el ejército de [[Dawid|Dāwid]], pero no se dice ningún vínculo entre ellos. En la vuelta siguiente, con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], unos «*hijos de [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]*» forman un grupo aparte de los de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]: 218 hombres (*Esdras* 8:9). Es quizá la misma rama, bastante grande para viajar con su propio nombre.
 
 ## Ver también
 

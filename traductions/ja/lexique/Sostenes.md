@@ -1,0 +1,29 @@
+# Sōsthenēs
+
+## 発音
+
+*so-STHE-nes* — *STHE*を強く発音します。
+
+- *s*：いつも「サ」の最初の音です。語の終わりでも聞こえますが、後ろに「ウ」はつけません。
+- *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
+
+## **Shém**（名）
+
+(*Sōsthenēs* / Σωσθένης)はギリシア人の名です。無事である、ということと、*sthenos*、力、とを合わせています。「確かな力を持つ」という意味です。
+
+## 裁きの場の前で打たれる
+
+[[Korinthos]]で、[[Yehudah|Yəhūdīm]]、[[Yisraʾel|Yisřāʾél]]の民の人々が、[[Shaʾul-de-Tarsos|Shāʾūl]]を総督[[Gallion|Galliōn]]の前へ引きずって行きます。総督は裁くことを断り、彼らを追い出します。すると「*みな*」が会堂の長Sōsthenēsをつかまえ、その場で打ちます（*使徒言行録* 18:17）。この「みな」が誰なのか、なぜ彼を打つのか、本文は語っていません。[[Gallion|Galliōn]]はそのままにさせておきます。
+
+のちに[[Shaʾul-de-Tarsos|Shāʾūl]]は、「*兄弟Sōsthenēs*」とともに[[Korinthos]]へ手紙を書きます（*第一コリント書* 1:1）。[[Shaʾul-de-Tarsos|Shāʾūl]]の側に移った、同じ人かもしれません。証拠は何もありません。
+
+## どうして分かるのか
+
+- 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、4988番。
+
+## Source
+
+— · *(ヘブライ語本文には出てきません)*
+
+この名は、新約聖書のギリシア語からしか伝わっていません：Σωσθένης。

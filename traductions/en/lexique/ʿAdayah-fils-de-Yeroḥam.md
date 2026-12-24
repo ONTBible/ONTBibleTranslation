@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה) means “Yāh has adorned himself”, as one puts on a jewel. *Yāh* is a short form of **YHWH**.
 
 ## A short line and a long line
 
-ʿĂdāyāh is a **kohén**. He settles in Yəřūshālayim after the return from Bāvèl. Two lists give his ancestors. The first names three of them: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], Pashḥūř and Malkiyyāh (*1 Chronicles* 9:12). The second slips three more names between Yəřoḥām and Pashḥūř (*Nehemiah* 11:12). In Hebrew, “son of” can also mean “descendant of”. ʿĂdāyāh did not come alone: his brothers, heads of families, are 242 (*Nehemiah* 11:13).
+ʿĂdāyāh is a **kohén**. He settles in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. Two lists give his ancestors. The first names three of them: [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]], [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] and [[Malkiyyah-ancêtre-de-ʿAdayah|Malkiyyāh]] (*1 Chronicles* 9:12). The second slips three more names between [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] and [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*Nehemiah* 11:12). In Hebrew, “son of” can also mean “descendant of”. ʿĂdāyāh did not come alone: his brothers, heads of families, are 242 (*Nehemiah* 11:13).
 
 ## See also
 

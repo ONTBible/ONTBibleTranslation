@@ -4,15 +4,15 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי). The name may come from the verb *bānāh*, “to build”.
 
 ## A name hidden in another
 
-In this verse, the copied letters first read “Binyāmin”. The scribes noted beside it that they must be cut in two: *Bānī*, then *min*, “from among”. Then we read: “*son of Vānī, from among the sons of Pèřèts*” (*1 Chronicles* 9:4). This makes more sense, because the family is not of Binyāmin, but of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
+In this verse, the copied letters first read “Binyāmin”. The scribes noted beside it that they must be cut in two: *Bānī*, then *min*, “from among”. Then we read: “*son of Vānī, from among the sons of [[Perets-fils-de-Yehudah|Pèřèts]]*” (*1 Chronicles* 9:4). This makes more sense, because the family is not of [[Binyamin|Binyāmin]], but of [[Yehudah|Yəhūdāh]].
 
-So Bānī is the earliest one named among the direct ancestors of [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], an inhabitant of Yəřūshālayim.
+So Bānī is the earliest one named among the direct ancestors of [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], an inhabitant of [[Yerushalayim|Yəřūshālayim]].
 
 ## See also
 

@@ -1,0 +1,41 @@
+# ʿĂmāsay，Maḥath 的父亲
+
+## 读音
+
+*ʿa-ma-SAI*——重音在 *SAI*。
+
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+- *s*：像“三”(sān)的 s，夹在两个元音之间也一样。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*ʿĂmāsay* / עֲמָשַׂי）常被人和 *ʿāmas*（背负重担）联系起来。但那个动词写的是另一个字母。意思不能肯定。
+
+## 名单上的第一位父亲
+
+[[Ḥizqiyyahu|Ḥizqiyyāhū]] 刚作王的时候，十四个 [[Lewi|Ləwiyyim]] 起来清理圣殿。第一个是 [[Maḥat-fils-de-ʿAmasay|Maḥath]]，“*ʿĂmāsay 的儿子*”（*历代志下* 29:12）。[[Dawid|Dāwid]] 时代的歌手 [[Heman-le-chanteur|Hémān]]，家谱里已经有一个 Maḥath，也是一个 ʿĂmāsay 的儿子（*历代志上* 6:20 (6:35)）。那是古老得多的祖先，同属 [[Qehat|Qəhāth]] 这一支。可见这个家族喜欢重新用从前的名字。
+
+## 另见
+
+儿子：[[Maḥat-fils-de-ʿAmasay|Maḥath]]。
+
+## 同名的人
+
+另有三个人也叫这个名字。
+
+- [[ʿAmasay-chef-des-Trente|ʿĂmāsay，三十人的首领]]
+- [[ʿAmasay-fils-d-ʾElqanah|ʿĂmāsay，ʾÈlqānāh 的儿子]]
+- [[ʿAmasay-kohen-à-la-trompette|ʿĂmāsay，吹号的 kohén]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עֲמָשַׂי 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6022。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · עֲמָשַׂי
+
+叫这个名字的不止一个人；编号 6022 是他们共用的。

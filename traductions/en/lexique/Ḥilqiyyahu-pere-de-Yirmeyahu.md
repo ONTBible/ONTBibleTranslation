@@ -10,15 +10,15 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥilqiyyāhū* / חִלְקִיָּהוּ) means “my share is **YHWH**”. A share is the lot of land or goods that comes to each person.
 
 ## A village of kohănīm
 
-The book of *Jeremiah* opens with his name: “*Words of Yiřməyāhū son of Ḥilqiyyāhū, of the **kohănīm** who were at ʿĂnāthōth*” (*Jeremiah* 1:1). The **kohănīm** serve in the sanctuary. Their village is in the land of Binyāmin.
+The book of *Jeremiah* opens with his name: “*Words of [[Yirmeyahu|Yiřməyāhū]] son of Ḥilqiyyāhū, of the **kohănīm** who were at [[ʿAnatot|ʿĂnāthōth]]*” (*Jeremiah* 1:1). The **kohănīm** serve in the sanctuary. Their village is in the land of [[Binyamin|Binyāmin]].
 
-In the same period, another Ḥilqiyyāhū is **kohén gādōl**, the first of the **kohănīm**, in Yəřūshālayim. He bears the same name, but nothing says that he is the same man. The father of [[Yirmeyahu|Yiřməyāhū]] is presented as a man of ʿĂnāthōth, with no other title.
+In the same period, another [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] is **kohén gādōl**, the first of the **kohănīm**, in [[Yerushalayim|Yəřūshālayim]]. He bears the same name, but nothing says that he is the same man. The father of [[Yirmeyahu|Yiřməyāhū]] is presented as a man of [[ʿAnatot|ʿĂnāthōth]], with no other title.
 
 ## See also
 

@@ -12,9 +12,9 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʿAshtəřoth Qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). La primera palabra es el nombre de una diosa del país, ʿAshtart, en plural. La segunda es un dual, la forma que el hebreo emplea para lo que va de dos en dos: ==los dos cuernos==.
+(*ʿAshtəřoth Qařnayim* / עַשְׁתְּרֹת קַרְנַיִם). La primera palabra es el nombre de una diosa del país, [[ʿAshtoret|ʿAshtart]], en plural. La segunda es un dual, la forma que el hebreo emplea para lo que va de dos en dos: ==los dos cuernos==.
 
 ¿Una diosa con cuernos? Un autor fenicio, Filón de Biblos, cuenta justamente que ella se puso en la cabeza ==una cabeza de toro, como signo de su realeza==. La imagen va bien con el nombre. El versículo, en cambio, no explica nada.
 
@@ -22,11 +22,11 @@ También se puede entender el nombre de otro modo: ʿAshtəřoth *cerca de* Qař
 
 ## El primer golpe
 
-Aquí es donde empieza la guerra de los reyes, al oriente del lago de Galilea. La coalición golpea a los **řəfāʾīm**, un pueblo al que se recordaba como gigantes (*Génesis* 14:5).
+Es aquí donde empieza la guerra de los reyes, al oriente del lago del [[Galil|Gālīl]]. La coalición golpea a los **řəfāʾīm**, un pueblo al que se recordaba como gigantes (*Génesis* 14:5).
 
-El lugar volverá. En *Deuteronomio* 1:4, una ciudad llamada ʿAshtāřōth es aquella donde habita ʿŌg, rey del Bāshān. Y ʿŌg es, dice *Deuteronomio* 3:11, «*el único que quedaba del resto de los **řəfāʾīm***». ==El mismo pueblo, y casi el mismo nombre de lugar, de un libro a otro.==
+El lugar volverá. En *Deuteronomio* 1:4, una ciudad llamada [[ʿAshtarot|ʿAshtāřōth]] es aquella donde habita [[ʿOg|ʿŌg]], rey del [[Bashan|Bāshān]]. Y [[ʿOg|ʿŌg]] es, dice *Deuteronomio* 3:11, «*el único que quedaba del resto de los **řəfāʾīm***». ==El mismo pueblo, y casi el mismo nombre de lugar, de un libro a otro.==
 
-Aquí el texto escribe el nombre de la diosa sin una palabra de reproche: es una dirección, y la da. En otros lugares habla de otra manera. «*Quiten las ʿAshtāřōth de en medio de ustedes*», dice Shəmūʾél al pueblo (*1 Samuel* 7:3).
+Aquí el texto escribe el nombre de la diosa sin una palabra de reproche: es una dirección, y la da. En otros lugares habla de otra manera. «*Quiten las [[ʿAshtarot|ʿAshtāřōth]] de en medio de ustedes*», dice [[Shemuʾel|Shəmūʾél]] al pueblo (*1 Samuel* 7:3).
 
 ## Ver también
 

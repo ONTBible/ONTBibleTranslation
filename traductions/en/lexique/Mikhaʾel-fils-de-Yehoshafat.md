@@ -7,7 +7,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) is a question: “Who is like **ʾÉl**?” **ʾÉl** is the name of God in the singular.
 
@@ -15,7 +15,7 @@
 
 Mīkhāʾél is a son of [[Yehoshafat|Yəhōshāfāt]], the second to last on the list (*2 Chronicles* 21:2). When their father dies, the eldest, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], takes the kingdom. He puts his six brothers to death, and with them some **sāřīm**, chiefs of the land.
 
-What follows in the story strikes the family of Yəhōřām in its turn. Enemies enter his house and carry off his wives and his sons. He has only the youngest left (*2 Chronicles* 21:17).
+What follows in the story strikes the family of [[Yoram-fils-de-Yehoshafat|Yəhōřām]] in its turn. Enemies enter his house and carry off his wives and his sons. He has only the youngest left (*2 Chronicles* 21:17).
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿād* / אֶלְעָד). The name means “God has testified”.
 
 ## Killed over livestock
 
-Gath is a city of the Pəlishtīm. Men from there, “*those who were born in the land*”, kill ʾÈlʿād and [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] (*1 Chronicles* 7:21).
+[[Gat|Gath]] is a city of the [[Pelishtim|Pəlishtīm]]. Men from there, “*those who were born in the land*”, kill ʾÈlʿād and [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] (*1 Chronicles* 7:21).
 
-“*For they had come down to take their livestock*”, says the text. Were the two men coming to steal the cattle of Gath? Or were the people of Gath coming to steal theirs? The sentence allows both. Their father [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] mourns them for a long time, and his brothers come to console him (*1 Chronicles* 7:22).
+“*For they had come down to take their livestock*”, says the text. Were the two men coming to steal the cattle of [[Gat|Gath]]? Or were the people of [[Gat|Gath]] coming to steal theirs? The sentence allows both. Their father [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] mourns them for a long time, and his brothers come to console him (*1 Chronicles* 7:22).
 
 ## See also
 

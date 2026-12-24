@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Méshāʾ* / מֵישָׁא). No se sabe qué significa este nombre.
 
 ## Casi el nombre de un rey de Mōʾāv
 
-Méshāʾ es el tercero de los siete hijos que [[Shaḥarayim|Shaḥăřayim]] tiene de [[Ḥodesh|Ḥodèsh]], en el campo de Mōʾāv (*1 Crónicas* 8:9).
+Méshāʾ es el tercero de los siete hijos que [[Shaḥarayim|Shaḥăřayim]] tiene de [[Ḥodesh|Ḥodèsh]], en el campo de [[Moʾav|Mōʾāv]] (*1 Crónicas* 8:9).
 
-Ese país tuvo un **mèlèkh**, un rey, llamado Méshaʿ. Criaba ovejas y debía entregar cien mil al rey de Yisřāʾél (*2 Reyes* 3:4). Los dos nombres se parecen al oído, pero no terminan con la misma letra. La Biblia no establece ningún vínculo entre los dos hombres.
+Ese país tuvo un **mèlèkh**, un rey, llamado [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]. Criaba ovejas y debía entregar cien mil al rey de [[Yisraʾel|Yisřāʾél]] (*2 Reyes* 3:4). Los dos nombres se parecen al oído, pero no terminan con la misma letra. La Biblia no establece ningún vínculo entre los dos hombres.
 
 ## Ver también
 

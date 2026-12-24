@@ -6,7 +6,7 @@
 
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Tāfath* / טָפַת). No se sabe qué significa este nombre.
 
@@ -14,7 +14,7 @@
 
 [[Shelomoh|Shəlomoh]] tuvo muchas mujeres, pero la Biblia solo nombra a dos de sus hijas: Tāfath y [[Basemat|Bāsəmath]]. A las dos se las encuentra en la lista de los administradores del **mèlèkh**, junto al nombre de su marido.
 
-Tāfath es la **ʾishshāh** de [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]], que administra la región de Doʾř (*1 Reyes* 4:11). El versículo no dice quién era su madre.
+Tāfath es la **ʾishshāh** de [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]], que administra la región de [[Dor|Doʾř]] (*1 Reyes* 4:11). El versículo no dice quién era su madre.
 
 ## Ver también
 

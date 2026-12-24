@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Səʿořīm* / שְׂעֹרִים) means “barley”, in the plural. Barley is the first grain to be harvested in spring.
 
 ## The fourth turn
 
-Səʿořīm is at the head of a family of **kohănīm**, those who serve at the altar. When lots are drawn for the order of the twenty-four groups, his comes out fourth, just after that of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*1 Chronicles* 24:8). His name never comes back. In the lists of the return from Bāvèl, several of the twenty-four families are still named. His is not. We do not know what became of it.
+Səʿořīm is at the head of a family of **kohănīm**, those who serve at the altar. When lots are drawn for the order of the twenty-four groups, his comes out fourth, just after that of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*1 Chronicles* 24:8). His name never comes back. In the lists of the return from [[Bavel|Bāvèl]], several of the twenty-four families are still named. His is not. We do not know what became of it.
 
 ## How we know this
 

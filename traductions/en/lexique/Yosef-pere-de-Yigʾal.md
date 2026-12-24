@@ -6,15 +6,15 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Yōséf* / יוֹסֵף). The name means “he adds”.
 
 ## Two Yōséf one line apart
 
-This Yōséf is from the tribe of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. He bears the name of the most famous of the sons of Yaʿăqov, the one who governed Mitsřayim.
+This Yōséf is from the tribe of [[Yissakhar|Yissākhāř]]. He bears the name of the most famous of the sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], the one who governed [[Mitsrayim|Mitsřayim]].
 
-His son [[Yigʾal-fils-de-Yosef|Yigʾāl]] is sent to explore Kənaʿan (*Numbers* 13:7). In the next verse comes the man of ʾÈfřayim, a tribe born from the other [[Yosef-fils-de-Yaʿaqov|Yōséf]]. They must not be confused: several centuries separate them. Of Yigʾāl's father, the Bible gives only the name.
+His son [[Yigʾal-fils-de-Yosef|Yigʾāl]] is sent to explore [[Kenaʿan|Kənaʿan]] (*Numbers* 13:7). In the next verse comes the man of [[ʾEfrayim|ʾÈfřayim]], a tribe born from the other [[Yosef-fils-de-Yaʿaqov|Yōséf]]. They must not be confused: several centuries separate them. Of [[Yigʾal-fils-de-Yosef|Yigʾāl]]'s father, the Bible gives only the name.
 
 ## See also
 

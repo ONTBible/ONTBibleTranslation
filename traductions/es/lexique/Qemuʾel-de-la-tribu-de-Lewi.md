@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Qəmūʾél* / קְמוּאֵל). No se sabe qué significa este nombre. Solo se reconoce en él **ʾÉl**, Dios.
 
 ## Tres Qəmūʾél
 
-El primero es un sobrino de ʾAvřāhām (*Génesis* 22:21). [[Qemuʾel-fils-de-Shiftan|El segundo]] es elegido, en tiempos de Moshèh, para ayudar a repartir el país (*Números* 34:24). El tercero es este. Es de la tribu de Léwī, que no recibió parte en ese reparto. Su hijo [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]] es el jefe de ella bajo Dāwid (*1 Crónicas* 27:17).
+El primero es un sobrino de [[ʾAvraham|ʾAvřāhām]] (*Génesis* 22:21). [[Qemuʾel-fils-de-Shiftan|El segundo]] es elegido, en tiempos de [[Mosheh|Moshèh]], para ayudar a repartir el país (*Números* 34:24). El tercero es este. Es de la tribu de [[Lewi|Léwī]], que no recibió parte en ese reparto. Su hijo [[Ḥashavyah-fils-de-Qemuʾel|Ḥăshavyāh]] es el jefe de ella bajo [[Dawid|Dāwid]] (*1 Crónicas* 27:17).
 
 ## Ver también
 

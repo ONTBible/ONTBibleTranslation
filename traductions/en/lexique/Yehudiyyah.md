@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Yəhudiyyāh* / יְהֻדִיָּה). The word means “the woman of Yəhūdāh”, one who is from this tribe or this country.
+(*Yəhudiyyāh* / יְהֻדִיָּה). The word means “the woman of [[Yehudah|Yəhūdāh]]”, one who is from this tribe or this country.
 
 ## A name, or a way of pointing her out?
 
-[[Mered|Mèřèd]] had two wives. One came from Mitsřayim, and the other was from the country. So as not to confuse them, the text writes “*his **ʾishshāh**, the Yəhudiyyāh*” (*1 Chronicles* 4:18). The article “the” shows that this is probably not her real name. That one was not kept.
+[[Mered|Mèřèd]] had two wives. One came from [[Mitsrayim|Mitsřayim]], and the other was from the country. So as not to confuse them, the text writes “*his **ʾishshāh**, the Yəhudiyyāh*” (*1 Chronicles* 4:18). The article “the” shows that this is probably not her real name. That one was not kept.
 
 She has three sons, [[Yered-pere-de-Gedor|Yèřèd]], [[Ḥever-pere-de-Sokho|Ḥèvèř]] and [[Yequtiʾel|Yəqūthīʾél]]. Each is called the father of a town.
 

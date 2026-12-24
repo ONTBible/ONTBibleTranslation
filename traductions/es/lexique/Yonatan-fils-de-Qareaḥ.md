@@ -7,15 +7,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) significa «**YHWH** ha dado». *Yō* es una forma corta de **YHWH**.
 
 ## Un hermano pronto olvidado
 
-Yōnāthān y su hermano [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] vienen a Mitspāh con sus hombres. Quieren saber qué espera de ellos el nuevo gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Él les pide que se queden y que hagan la cosecha (*Jeremías* 40:8-10).
+Yōnāthān y su hermano [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] vienen a [[Mitspah|Mitspāh]] con sus hombres. Quieren saber qué espera de ellos el nuevo gobernador, [[Gedalyahu-fils-d-ʾAḥiqam|Gədalyāhū]]. Él les pide que se queden y que hagan la cosecha (*Jeremías* 40:8-10).
 
-Después solo se habla de Yōḥānān. *2 Reyes* 25:23, que da la misma lista, no conoce a Yōnāthān. Los dos nombres se parecen mucho en hebreo, y uno pudo copiarse dos veces, o saltarse una vez.
+Después solo se habla de [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]]. *2 Reyes* 25:23, que da la misma lista, no conoce a Yōnāthān. Los dos nombres se parecen mucho en hebreo, y uno pudo copiarse dos veces, o saltarse una vez.
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzazyāhū* / עֲזַזְיָהוּ) means “**YHWH** is strong”. It ends with Yāhū, a short form of **YHWH**.
 

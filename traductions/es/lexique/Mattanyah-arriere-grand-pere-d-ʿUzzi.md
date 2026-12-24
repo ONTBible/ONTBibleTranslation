@@ -8,15 +8,15 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) significa «don de Yāh». *Yāh* es una forma corta de **YHWH**.
 
 ## Dos ramas de músicos
 
-Mattanyāh es un descendiente de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el cantor. Se lo encuentra en el origen de dos ramas. Por un lado está [[ʿUzzi-fils-de-Bani|ʿUzzī]], que dirige a los Ləwiyyim de Yəřūshālayim (*Nehemías* 11:22). Por el otro, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], que toca una trompeta el día en que se celebra el muro reparado (*Nehemías* 12:35).
+Mattanyāh es un descendiente de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el cantor. Se lo encuentra en el origen de dos ramas. Por un lado está [[ʿUzzi-fils-de-Bani|ʿUzzī]], que dirige a los [[Lewi|Ləwiyyim]] de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 11:22). Por el otro, [[Zekharyah-fils-de-Yonatan|Zəkhařyāh]], que toca una trompeta el día en que se celebra el muro reparado (*Nehemías* 12:35).
 
-Un [[Mattanyah-qui-entonne-la-louange|Mattanyāh hijo de Mīkhāʾ]] entona la alabanza en tiempos de Nəḥèmyāh (*Nehemías* 11:17). El padre tiene el mismo nombre, y el antepasado también. ¿Un solo hombre, o dos? Nada permite afirmarlo.
+Un [[Mattanyah-qui-entonne-la-louange|Mattanyāh hijo de Mīkhāʾ]] entona la alabanza en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 11:17). El padre tiene el mismo nombre, y el antepasado también. ¿Un solo hombre, o dos? Nada permite afirmarlo.
 
 ## Ver también
 

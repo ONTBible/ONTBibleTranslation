@@ -7,15 +7,15 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pədāyāh* / פְּדָיָה). The name means “Yāh has redeemed”, as one pays to set someone free. *Yāh* is a short form of **YHWH**.
 
 ## From Řūmāh
 
-Pədāyāh is from Řūmāh, a place the Bible names only here. His daughter [[Zevudah|Zəvūdāh]] entered the house of the **mèlèkh** Yoʾshiyyāhū.
+Pədāyāh is from [[Rumah|Řūmāh]], a place the Bible names only here. His daughter [[Zevudah|Zəvūdāh]] entered the house of the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
-Their son [[Yehoyaqim|Yəhōyāqīm]] reigns eleven years in Yəřūshālayim. It is when presenting this king that the text names his mother, then his mother's father (*2 Kings* 23:36). We learn nothing else about Pədāyāh.
+Their son [[Yehoyaqim|Yəhōyāqīm]] reigns eleven years in [[Yerushalayim|Yəřūshālayim]]. It is when presenting this king that the text names his mother, then his mother's father (*2 Kings* 23:36). We learn nothing else about Pədāyāh.
 
 ## See also
 

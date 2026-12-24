@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta», como se tiene en cuenta a alguien. Yāh es una forma corta de **YHWH**.
 
 ## En nombre de su distrito
 
-Ḥăshavyāh es el **sař**, el jefe, de la mitad del distrito de Qəʿīlāh. Repara la muralla «*por su distrito*» (*Nehemías* 3:17). Qəʿīlāh no está muy cerca: es una ciudad de las tierras bajas de Yəhūdāh. Siglos antes, Dāwid la había librado de unos saqueadores que robaban el grano en las eras (*1 Samuel* 23:1-5). La otra mitad del distrito tiene también a su jefe en la obra, [[Bawway]]. Trabaja justo después.
+Ḥăshavyāh es el **sař**, el jefe, de la mitad del distrito de [[Qeʿilah|Qəʿīlāh]]. Repara la muralla «*por su distrito*» (*Nehemías* 3:17). [[Qeʿilah|Qəʿīlāh]] no está muy cerca: es una ciudad de las tierras bajas de [[Yehudah|Yəhūdāh]]. Siglos antes, [[Dawid|Dāwid]] la había librado de unos saqueadores que robaban el grano en las eras (*1 Samuel* 23:1-5). La otra mitad del distrito tiene también a su jefe en la obra, [[Bawway]]. Trabaja justo después.
 
 ## El mismo nombre
 

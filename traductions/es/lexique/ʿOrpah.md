@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*ʿOřpāh* / עׇרְפָּה). No se sabe qué significa este nombre. Se parece a la palabra hebrea *ʿořèf*, la nuca, pero ʿOřpāh es de Mōʾāv.
+(*ʿOřpāh* / עׇרְפָּה). No se sabe qué significa este nombre. Se parece a la palabra hebrea *ʿořèf*, la nuca, pero ʿOřpāh es de [[Moʾav|Mōʾāv]].
 
 ## Un beso, y el regreso
 
-Su marido [[Kilyon|Kilyōn]] ha muerto. Noʿŏmī, su suegra, vuelve a Béth Lèḥèm. ʿOřpāh y [[Rut|Řūth]] se ponen en camino con ella, y las dos dicen: «*Contigo volveremos, a tu pueblo*» (*Rut* 1:10).
+Su marido [[Kilyon|Kilyōn]] ha muerto. [[Naʿomi|Noʿŏmī]], su suegra, vuelve a [[Beit-Leḥem|Béth Lèḥèm]]. ʿOřpāh y [[Rut|Řūth]] se ponen en camino con ella, y las dos dicen: «*Contigo volveremos, a tu pueblo*» (*Rut* 1:10).
 
-Noʿŏmī insiste: ya no tiene hijos que darles. Ellas lloran. ==ʿOřpāh besa a su suegra; Řūth se aferra a ella== (*Rut* 1:14). ʿOřpāh vuelve con los suyos. El libro no se lo reprocha: la propia Noʿŏmī se lo había pedido.
+[[Naʿomi|Noʿŏmī]] insiste: ya no tiene hijos que darles. Ellas lloran. ==ʿOřpāh besa a su suegra; [[Rut|Řūth]] se aferra a ella== (*Rut* 1:14). ʿOřpāh vuelve con los suyos. El libro no se lo reprocha: la propia [[Naʿomi|Noʿŏmī]] se lo había pedido.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yōřām* / יוֹרָם). El nombre significa «**YHWH** es elevado». *Yō* es una forma corta de **YHWH**.
 
 ## De visita en casa del vencedor
 
-Yōřām es el hijo de [[Toʿi|Toʿī]], **mèlèkh** de Ḥămāth. Su padre lo envía a felicitar a [[Dawid|Dāwid]], que acaba de derrotar a su enemigo común, [[Hadadʿezer|Hădadʿèzèř]]. Llega con las manos llenas de objetos de plata, de oro y de bronce (*2 Samuel* 8:10).
+Yōřām es el hijo de [[Toʿi|Toʿī]], **mèlèkh** de [[Ḥamat|Ḥămāth]]. Su padre lo envía a felicitar a [[Dawid|Dāwid]], que acaba de derrotar a su enemigo común, [[Hadadʿezer|Hădadʿèzèř]]. Llega con las manos llenas de objetos de plata, de oro y de bronce (*2 Samuel* 8:10).
 
 *1 Crónicas* cuenta la misma visita, pero llama a este hijo Hădōřām (*1 Crónicas* 18:10). El texto no explica ni esa diferencia, ni por qué un extranjero lleva aquí un nombre que contiene el de **YHWH**.
 

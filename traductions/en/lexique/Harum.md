@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Hāřūm* / הָרוּם). We do not know exactly what this name means.
 
 ## Known through a son
 
-Hāřūm is mentioned only to say who someone else is: “*ʾĂḥařḥél, son of Hāřūm*” (*1 Chronicles* 4:8). The families of this son, [[ʾAḥarḥel|ʾĂḥařḥél]], are attached to [[Qots|Qōts]], of the tribe of Yəhūdāh. So Hāřūm is perhaps a son of Qōts. The verse does not write it clearly. It passes at once to a man whose story is told, Yaʿbéts.
+Hāřūm is mentioned only to say who someone else is: “[[ʾAḥarḥel|ʾĂḥařḥél]]*, son of Hāřūm*” (*1 Chronicles* 4:8). The families of this son, [[ʾAḥarḥel|ʾĂḥařḥél]], are attached to [[Qots|Qōts]], of the tribe of [[Yehudah|Yəhūdāh]]. So Hāřūm is perhaps a son of [[Qots|Qōts]]. The verse does not write it clearly. It passes at once to a man whose story is told, [[Yaʿbets|Yaʿbéts]].
 
 ## See also
 

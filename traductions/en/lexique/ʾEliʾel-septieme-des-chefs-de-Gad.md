@@ -6,15 +6,15 @@
 
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) means “**ʾÉl** is God”, or “my God is God”. The same word is in it twice.
 
 ## The seventh
 
-Dāwid's refuge is “*in the desert*” (*1 Chronicles* 12:9 (12:8)). He lives there in hiding, with those who have followed him. ʾĔlīʾél arrives there with ten other leaders of Gād. He is “*the seventh*”, after [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] (*1 Chronicles* 12:12 (12:11)).
+[[Dawid|Dāwid]]'s refuge is “*in the desert*” (*1 Chronicles* 12:9 (12:8)). He lives there in hiding, with those who have followed him. ʾĔlīʾél arrives there with ten other leaders of [[Gad-fils-de-Yaʿaqov|Gād]]. He is “*the seventh*”, after [[ʿAttay-sixieme-des-chefs-de-Gad|ʿAttay]] (*1 Chronicles* 12:12 (12:11)).
 
-Two of Dāwid's strong men are also called ʾĔlīʾél, in the list of the chapter before (*1 Chronicles* 11:46-47). One of them may be this leader of Gād. Nothing allows us to state it.
+Two of [[Dawid|Dāwid]]'s strong men are also called ʾĔlīʾél, in the list of the chapter before (*1 Chronicles* 11:46-47). One of them may be this leader of [[Gad-fils-de-Yaʿaqov|Gād]]. Nothing allows us to state it.
 
 ## The same name
 

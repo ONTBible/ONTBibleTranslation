@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīhūʾ* / אֱלִיהוּא) means “he is my God”.
 
 ## Against the band
 
-ʾĔlīhūʾ is the sixth of the seven leaders of [[Menashsheh-fils-de-Yosef|Mənashshèh]] who join Dāwid on the road to Tsīqəlag (*1 Chronicles* 12:21 (12:20)). The text says what use they were: “*they helped Dāwid against the band*” (*1 Chronicles* 12:22 (12:21)). These are probably the raiders who had just burned the town.
+ʾĔlīhūʾ is the sixth of the seven leaders of [[Menashsheh|Mənashshèh]] who join [[Dawid|Dāwid]] on the road to [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:21 (12:20)). The text says what use they were: “*they helped [[Dawid|Dāwid]] against the band*” (*1 Chronicles* 12:22 (12:21)). These are probably the raiders who had just burned the town.
 
 After that, these men become **sāřīm** in the army: they are entrusted with an office and with soldiers. The best-known ʾĔlīhūʾ is another man, [[ʾElihuʾ-fils-de-Barakhʾel|the angry young man]] of the book of *Job*.
 

@@ -7,13 +7,13 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Patrobas* / Πατροβᾶς). It may be the short form of a longer Greek name, made of *patēr*, father, and *bios*, life. This is not certain.
 
 ## A shortened name
 
-Patrobas is the fourth of five men whom Shāʾūl greets together in Rōmē (*Romans* 16:14). His neighbor [[Hermas]] also has a name ending in “-as”. In Greek, this is often how a name was shortened, as we say “Alex” for Alexander.
+Patrobas is the fourth of five men whom [[Shaʾul-de-Tarsos|Shāʾūl]] greets together in [[Rome|Rōmē]] (*Romans* 16:14). His neighbor [[Hermas]] also has a name ending in “-as”. In Greek, this is often how a name was shortened, as we say “Alex” for Alexander.
 
 They were with other brothers, whom the letter greets without naming them. We know nothing else about Patrobas.
 

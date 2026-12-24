@@ -6,27 +6,35 @@
 
 - *h*: al final de la palabra, no se oye.
 
-## Lo que dice la palabra
+## Una señal en el cuerpo
 
-Un hombre de noventa y nueve años (*Génesis* 17). Una promesa que no se ha cumplido en los veinticuatro años que hace que fue hecha. Y una señal que se le pide — no un juramento, no un altar, no un monumento: una incisión, en su propia carne, en el lugar por donde pasa la descendencia. Eso es la ==mīlāh== (*mīlāh* / מִילָה). El verbo *mūl* significa «circuncidar», y la palabra designa ==el acto== — el gesto de incisión por el que la señal de la **Bəřīth** entra en el cuerpo.
+Un hombre de noventa y nueve años (*Génesis* 17). Una promesa que oyó hace veinticuatro y que todavía no se ha cumplido. Y una señal que se le pide. No un juramento, no un altar, no un monumento: un corte en su propia carne, en el lugar por donde pasa la descendencia.
 
-La elección del lugar no es un pudor del texto: es todo el sentido. Lo que se promete a ==ʾAvřāhām== es una descendencia. La señal se pone entonces ==allí por donde pasa la descendencia== — en el órgano de la transmisión, y no en la frente, la mano o la oreja. La alianza no se guarda en un cofre; se marca en lo que va a llevarla más lejos que aquel que la recibe.
+Eso es la ==mīlāh== (*mīlāh* / מִילָה). El verbo *mūl* significa «circuncidar», y la palabra nombra ==el acto==: el gesto por el que la señal de la **Bəřīth** entra en el cuerpo.
 
-Por eso «circuncisión» no basta. La palabra latina describe una operación — *circum-cidere*, cortar alrededor — y un lector de español oye en ella una práctica, quizá médica, quizá étnica. Toda la dimensión de alianza desaparece. Queda un gesto sobre un cuerpo, sin lo que lo hace necesario.
+El texto no dice por qué ese lugar. Pero mira lo que se le promete a [[ʾAvraham|ʾAvřāhām]]: una descendencia. Y la señal se pone ==allí por donde pasa la descendencia==, no en la frente, ni en la mano, ni en la oreja. Esta **bəřīth** no se guarda en un cofre. Queda marcada en lo que va a llevarla más lejos que el hombre que la recibe.
 
-El corpus, en cambio, no se detiene en la carne. Lo que se quita se llama la **ʿořlāh**, lo que todavía está cubierto — y la palabra vale igual para un corazón, unos labios o un fruto. Una oreja *ʿăřélāh*, dice Yiřməyāhū, no puede escuchar (*Jeremías* 6:10). Rashi, en el siglo XI, saca de ahí el sentido de la palabra en todas partes: ==lo que está tapado==. La ==mīlāh== es, pues, una abertura tanto como un corte.
+## Más que una operación
 
-El texto mismo lleva a ello. Moshèh pide al pueblo que circuncide la **ʿořlāh** de su **lév** (*Deuteronomio* 10:16). Siglos más tarde, *Yiřməyāhū* se lo pide todavía a los hombres de Yəhūdāh, que sin embargo ya llevan la señal en su carne (*Jeremías* 4:4). Luego la *Tōřāh* dice que **YHWH** lo hará con su propia mano (*Deuteronomio* 30:6).
+Las Biblias en español dicen «circuncisión». La palabra es exacta, y se queda corta. Viene del latín *circum-cidere*, cortar alrededor: cuenta lo que hace la mano. Al oírla se piensa en un médico, o en la costumbre de un pueblo, y a algunos les da apuro. Queda un gesto sobre un cuerpo, y se ha perdido el porqué.
+
+Hay quien lleva en la piel un nombre o una fecha, para no olvidar a alguien. Se parece en eso: el cuerpo guarda memoria. Pero esas marcas las elige cada uno. Esta la pide **YHWH**, y la recibe un niño que aún no habla.
+
+## Un oído tapado, un corazón cerrado
+
+La Biblia hebrea no se detiene en la carne. Lo que se quita se llama la **ʿořlāh**, lo que todavía está cubierto, y la palabra vale también para un corazón, unos labios o un fruto. Un oído *ʿăřélāh*, dice [[Yirmeyahu|Yiřməyāhū]], no puede escuchar (*Jeremías* 6:10). Nosotros decimos *hacer oídos sordos*, o *tener el corazón cerrado*. Rashi, en el siglo XI, saca de ahí el sentido de la palabra en todas partes: ==lo que está tapado==. La ==mīlāh== abre tanto como corta.
+
+El texto mismo lleva a ello. [[Mosheh|Moshèh]] le pide al pueblo que circuncide la **ʿořlāh** de su **lév** (*Deuteronomio* 10:16). Siglos más tarde, *Yiřməyāhū* se lo pide otra vez a los hombres de [[Yehudah|Yəhūdāh]], que ya llevan la señal en la carne (*Jeremías* 4:4). Y la *Tōřāh* dice que **YHWH** lo hará con su propia mano (*Deuteronomio* 30:6).
 
 ## Yisřāʾél no era el único
 
-El gesto existía entre los vecinos. *Yiřməyāhū* da la lista: Mitsřayim, ʾĔdōm, los hijos de ʿAmmōn, Mōʾāv, y los del desierto (*Jeremías* 9:24-25 (9:25-26)). El griego Heródoto lo dice también de los egipcios, en el siglo V antes de nuestra era, y añade que los fenicios y los sirios de Palestina reconocen haberlo aprendido de ellos.
+El gesto existía entre los vecinos. *Yiřməyāhū* da la lista: [[Mitsrayim|Mitsřayim]], [[ʾEdom|ʾĔdōm]], los hijos de [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]], y los del desierto (*Jeremías* 9:24-25 (9:25-26)). El griego Heródoto lo cuenta también de los [[Mitsrayim|Mitsřīm]], en el siglo V antes de nuestra era, y añade que los fenicios y los sirios de Palestina reconocen haberlo aprendido de ellos.
 
-==Lo nuevo en *Génesis* 17 no es, pues, el gesto. Es lo que significa==: «*será la señal de la **bəřīth** entre yo y ustedes*» (17:11). Y la edad también sorprende: ocho días (17:12). El niño recibe la señal antes de haber podido prometer nada.
+==Lo nuevo en *Génesis* 17 no es el gesto. Es lo que significa==: «*será la señal de la **bəřīth** entre ustedes y yo*» (17:11). Y la edad también sorprende: ocho días (17:12). El niño recibe la señal antes de haber podido prometer nada.
 
-Se hacía con una hoja de piedra. Tsippořāh toma un pedernal para su hijo (*Éxodo* 4:25), y Yəhōshuaʿ recibe la orden de tallar cuchillos de pedernal (*Josué* 5:2).
+Se hacía con una hoja de piedra. [[Tsipporah|Tsippořāh]] toma un pedernal para su hijo (*Éxodo* 4:25), y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] recibe la orden de tallar cuchillos de pedernal (*Josué* 5:2).
 
-Un detalle que ya no se nota: ==ʾAvřāhām== lo cumple en sí mismo, en ==Yishmāʿéʾl== y en todos los hombres de su casa el mismo día (*Génesis* 17:23). No hay ni **kohén**, ni santuario, ni ley dada. La **Bəřīth** precede a la institución que la encuadrará.
+Queda un detalle que casi nadie nota. [[ʾAvraham|ʾAvřāhām]] lo hace en sí mismo, en [[Yishmaʿeʾl|Yishmāʿéʾl]] y en todos los hombres de su casa ese mismo día (*Génesis* 17:23). No hay **kohén**, ni santuario, ni ley dada. La **Bəřīth** llega antes que la institución que se ocupará de ella.
 
 ## Cómo lo sabemos
 

@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bəsōdəyāh* / בְּסוֹדְיָה) significa quizá «en el secreto de Yāh», en el pequeño círculo de aquellos en quienes él confía. Yāh es una forma corta de **YHWH**.
 
 ## Su hijo en la puerta vieja
 
-Una puerta de Yəřūshālayim se llamaba la puerta de la Yəshānāh, «la vieja». Dos hombres la reparan juntos: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] y [[Meshullam-fils-de-Besodeyah|Məshullām]], hijo de Bəsōdəyāh (*Nehemías* 3:6). El nombre de Bəsōdəyāh solo está escrito en este versículo. Nadie más lo lleva en la Biblia.
+Una puerta de [[Yerushalayim|Yəřūshālayim]] se llamaba la puerta de la Yəshānāh, «la vieja». Dos hombres la reparan juntos: [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]] y [[Meshullam-fils-de-Besodeyah|Məshullām]], hijo de Bəsōdəyāh (*Nehemías* 3:6). El nombre de Bəsōdəyāh solo está escrito en este versículo. Nadie más lo lleva en la Biblia.
 
 ## Ver también
 

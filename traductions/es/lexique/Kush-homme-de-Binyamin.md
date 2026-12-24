@@ -7,15 +7,15 @@
 - *u*: como en «luna».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
-(*Kūsh* / כּוּשׁ). No se sabe qué significa este nombre. Es también el de un hijo de Ḥām y de su país, al mediodía de Mitsřayim.
+(*Kūsh* / כּוּשׁ). No se sabe qué significa este nombre. Es también el de un hijo de [[Ḥam|Ḥām]] y de su país, al mediodía de [[Mitsrayim|Mitsřayim]].
 
 ## Palabras que hirieron a Dāwid
 
-El séptimo salmo se abre con una línea que dice por qué se cantó. [[Dawid|Dāwid]] lo canta a **YHWH** «*acerca de las palabras de Kūsh, un hombre de Binyāmin*» (*Salmos* 7:1).
+El séptimo salmo se abre con una línea que dice por qué se cantó. [[Dawid|Dāwid]] lo canta a **YHWH** «*acerca de las palabras de Kūsh, un hombre de [[Binyamin|Binyāmin]]*» (*Salmos* 7:1).
 
-No se sabe qué había dicho Kūsh. El salmo deja adivinar una acusación. Dāwid pide ser salvado de los que lo persiguen, y luego se defiende: si ha devuelto mal a quien vivía en paz con él, que el enemigo pisotee su vida por tierra (*Salmos* 7:5-6). Ningún relato de la Biblia cuenta este asunto.
+No se sabe qué había dicho Kūsh. El salmo deja adivinar una acusación. [[Dawid|Dāwid]] pide ser salvado de los que lo persiguen, y luego se defiende: si ha devuelto mal a quien vivía en paz con él, que el enemigo pisotee su vida por tierra (*Salmos* 7:5-6). Ningún relato de la Biblia cuenta este asunto.
 
 ## El mismo nombre
 

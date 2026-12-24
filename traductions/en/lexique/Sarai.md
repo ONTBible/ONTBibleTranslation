@@ -6,7 +6,7 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 *Sāřay* (שָׂרַי) comes from *sař* (שַׂר), ==the one who holds an office, the leader==. It is a name of rank. But what does its ending, *-ay*, say? There are two answers, and the text gives neither.
 

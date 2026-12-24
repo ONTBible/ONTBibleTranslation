@@ -9,7 +9,7 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה) significa «Yāh es mi padre». Yāh es una forma corta de **YHWH**.
 
@@ -17,7 +17,7 @@
 
 En tiempos de [[Dawid|Dāwid]], la suerte da a ʾĂviyyāh el octavo turno de servicio de los **kohănīm** (*1 Crónicas* 24:10). Parece solo un nombre entre veinticuatro.
 
-Unos mil años después, en tiempos de Herodes, los turnos siguen existiendo. *Lucas* 1:5 presenta así a un **kohén** llamado Zəkhařyāh: es «*del turno de ʾĂviyyāh*». Será el padre de Yōḥānān, el que sumerge a la gente en el Yařdén. Es durante el servicio de su grupo cuando entra en la casa de **YHWH** para quemar el incienso (*Lucas* 1:8-9).
+Unos mil años después, en tiempos de Herodes, los turnos siguen existiendo. *Lucas* 1:5 presenta así a un **kohén** llamado [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]: es «*del turno de ʾĂviyyāh*». Será el padre de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumerge a la gente en el [[Yarden|Yařdén]]. Es durante el servicio de su grupo cuando entra en la casa de **YHWH** para quemar el incienso (*Lucas* 1:8-9).
 
 ## El mismo nombre
 

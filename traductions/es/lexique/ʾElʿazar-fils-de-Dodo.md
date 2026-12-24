@@ -8,17 +8,17 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר). El nombre significa «**ʾÉl** ha ayudado». **ʾÉl** es un nombre de Dios.
 
 ## La mano pegada a la espada
 
-ʾÈlʿāzāř, hijo de [[Dodo-pere-d-ʾElʿazar|Dōdō]], es uno de los tres mayores combatientes de [[Dawid|Dāwid]]. Un día, frente a los Pəlishtīm, los hombres de Yisřāʾél retroceden. Él se queda. Golpea «*hasta que su mano se cansó, y su mano quedó pegada a la espada*» (*2 Samuel* 23:10).
+ʾÈlʿāzāř, hijo de [[Dodo-pere-d-ʾElʿazar|Dōdō]], es uno de los tres mayores combatientes de [[Dawid|Dāwid]]. Un día, frente a los [[Pelishtim|Pəlishtīm]], los hombres de [[Yisraʾel|Yisřāʾél]] retroceden. Él se queda. Golpea «*hasta que su mano se cansó, y su mano quedó pegada a la espada*» (*2 Samuel* 23:10).
 
 **YHWH** dio aquel día una gran victoria, dice el relato. La tropa volvió detrás de él, solo para recoger el botín.
 
-El libro de las *Crónicas* lo sitúa también en Pas Dammīm, con Dāwid, cerca de un campo de cebada que el pueblo había abandonado (*1 Crónicas* 11:13).
+El libro de las *Crónicas* lo sitúa también en [[Pas-Dammim|Pas Dammīm]], con [[Dawid|Dāwid]], cerca de un campo de cebada que el pueblo había abandonado (*1 Crónicas* 11:13).
 
 ## Ver también
 

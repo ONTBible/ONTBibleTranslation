@@ -6,7 +6,7 @@
 
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Milkāh* / מִלְכָּה). Se oye en él *malkāh* (מַלְכָּה), ==la reina==. La familia parece ponerse nombres de corte: su cuñada se llama [[Sarai|Sāřay]], y en ese nombre se oye *sāřāh*, la princesa.
 
@@ -18,13 +18,13 @@ Su padre [[Hāřān]] murió. Su tío [[Naḥor-fils-de-Teraḥ|Nāḥōř]] la 
 
 Pasan los años. Un día le traen una noticia a [[ʾAvřāhām]]: «*mira, Milkāh ha dado a luz, también ella, hijos a [[Naḥor-fils-de-Teraḥ|Nāḥōř]], tu hermano*» (*Génesis* 22:20). ==«También ella».== [[ʾAvřāhām]] acaba de volver de la montaña, donde estuvo a punto de perder al suyo.
 
-Son ocho. El último, Bəthūʾél, es el padre de Řivqāh (*Génesis* 22:23). Cuando la muchacha salga con su cántaro al hombro, el texto la presentará así: hija de Bəthūʾél, «*hijo de Milkāh*» (*Génesis* 24:15). ==Se nombra a la abuela antes que al abuelo.==
+Son ocho. El último, [[Betuʾel|Bəthūʾél]], es el padre de [[Rivqah|Řivqāh]] (*Génesis* 22:23). Cuando la muchacha salga con su cántaro al hombro, el texto la presentará así: hija de [[Betuʾel|Bəthūʾél]], «*hijo de Milkāh*» (*Génesis* 24:15). ==Se nombra a la abuela antes que al abuelo.==
 
-Milkāh no dice una palabra en todo el libro. Pero Řivqāh, Yitsḥāq y todo lo que sigue pasan por ella.
+Milkāh no dice una palabra en todo el libro. Pero [[Rivqah|Řivqāh]], [[Yitsḥaq|Yitsḥāq]] y todo lo que sigue pasan por ella.
 
 ## Otra Milkāh
 
-Mucho más tarde, cinco hermanas sin hermano varón reclaman la herencia de su padre, y la obtienen. Una de ellas se llama Milkāh, hija de Tsəlofḥād (*Números* 27:1-7).
+Mucho más tarde, cinco hermanas sin hermano varón reclaman la herencia de su padre, y la obtienen. Una de ellas se llama [[Milkah-fille-de-Tselofḥad|Milkāh]], hija de [[Tselofḥad|Tsəlofḥād]] (*Números* 27:1-7).
 
 ## Ver también
 

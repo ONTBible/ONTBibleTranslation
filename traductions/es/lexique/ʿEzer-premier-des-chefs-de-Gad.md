@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉzèř* / עֵזֶר) significa «socorro», «ayuda».
 
 ## «ʿÉzèř, el jefe»
 
-Once hombres de Gād van a buscar a Dāwid al desierto. ʿÉzèř marcha a la cabeza: «*ʿÉzèř, el jefe*» (*1 Crónicas* 12:10 (12:9)). Los otros diez se cuentan después de él, del segundo al undécimo.
+Once hombres de [[Gad-fils-de-Yaʿaqov|Gād]] van a buscar a [[Dawid|Dāwid]] al desierto. ʿÉzèř marcha a la cabeza: «*ʿÉzèř, el jefe*» (*1 Crónicas* 12:10 (12:9)). Los otros diez se cuentan después de él, del segundo al undécimo.
 
-Su nombre viene al caso. A Dāwid lo persiguen, necesita ayuda, y el primero que entra en su refugio se llama «Ayuda». Con él vienen soldados entrenados, que saben manejar el escudo y la lanza. Su segundo se llama [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh]].
+Su nombre viene al caso. A [[Dawid|Dāwid]] lo persiguen, necesita ayuda, y el primero que entra en su refugio se llama «Ayuda». Con él vienen soldados entrenados, que saben manejar el escudo y la lanza. Su segundo se llama [[ʿOvadyah-deuxieme-des-chefs-de-Gad|ʿOvadyāh]].
 
 ## El mismo nombre
 

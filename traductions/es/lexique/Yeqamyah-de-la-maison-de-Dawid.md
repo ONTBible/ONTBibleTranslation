@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yəqamyāh* / יְקַמְיָה). El nombre significa «Yāh se levantará». Viene de *qūm*, levantarse, mantenerse en pie. *Yāh* es una forma corta de **YHWH**.
 
 ## Hijo o nieto del rey cautivo
 
-Se cita a Yəqamyāh entre [[Shenʾatstsar|Shènʾatstsař]] y [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Crónicas* 3:18). La lista no escribe «hijo de» delante de él. Se lo puede leer, pues, como hijo de Yəkhonyāh, el último rey joven llevado a Bāvèl, o como hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Otro [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] aparece en el capítulo anterior, en otra rama de Yəhūdāh (*1 Crónicas* 2:41).
+Se cita a Yəqamyāh entre [[Shenʾatstsar|Shènʾatstsař]] y [[Yehoshamaʿ|Yəhōshāmāʿ]] (*1 Crónicas* 3:18). La lista no escribe «hijo de» delante de él. Se lo puede leer, pues, como hijo de [[Yehoyakhin|Yəkhonyāh]], el último rey joven llevado a [[Bavel|Bāvèl]], o como hijo de [[Sheʾaltiʾel|Shəʾaltīʾél]]. Otro [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] aparece en el capítulo anterior, en otra rama de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:41).
 
 ## Ver también
 

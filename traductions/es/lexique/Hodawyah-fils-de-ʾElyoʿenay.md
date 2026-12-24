@@ -7,13 +7,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Hōdawyāh* / הוֹדַוְיָה). El nombre significa quizá «esplendor de Yāh», de *hōd*, el brillo de un rey. *Yāh* es una forma corta de **YHWH**.
 
 ## Letras en desorden
 
-Hōdawyāh es el primero de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], al final de la lista de la casa de Dāwid (*1 Crónicas* 3:24). En ese versículo, las letras de su nombre no están en el orden esperado: se lee הדיוהו. La tradición de lectura vuelve a poner las letras en su lugar y dice *Hōdawyāhū*. El copista conservó lo que veía. Del hombre mismo solo tenemos el nombre y el lugar de hijo mayor, o de primero nombrado.
+Hōdawyāh es el primero de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], al final de la lista de la casa de [[Dawid|Dāwid]] (*1 Crónicas* 3:24). En ese versículo, las letras de su nombre no están en el orden esperado: se lee הדיוהו. La tradición de lectura vuelve a poner las letras en su lugar y dice *Hōdawyāhū*. El copista conservó lo que veía. Del hombre mismo solo tenemos el nombre y el lugar de hijo mayor, o de primero nombrado.
 
 ## Ver también
 

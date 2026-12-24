@@ -6,13 +6,13 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Yōséf* / יוֹסֵף) significa «él añade».
 
 ## Un Yōséf entre los kohănīm
 
-El más conocido de los Yōséf es el [[Yosef-fils-de-Yaʿaqov|hijo de Yaʿăqov]], vendido por sus hermanos y convertido en un hombre poderoso en Mitsřayim. Este vive más de mil años después. Sirve en el santuario de Yəřūshālayim, y es el jefe de su familia, la de [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] (*Nehemías* 12:14). La lista de los jefes que volvieron de Bāvèl escribe más bien Shəkhanyāh en ese lugar (*Nehemías* 12:3). En hebreo solo cambia una letra, y las dos se parecen mucho.
+El más conocido de los Yōséf es el [[Yosef-fils-de-Yaʿaqov|hijo de Yaʿăqov]], vendido por sus hermanos y convertido en un hombre poderoso en [[Mitsrayim|Mitsřayim]]. Este vive más de mil años después. Sirve en el santuario de [[Yerushalayim|Yəřūshālayim]], y es el jefe de su familia, la de [[Shevanyah-kohen-chef-de-famille|Shəvanyāh]] (*Nehemías* 12:14). La lista de los jefes que volvieron de [[Bavel|Bāvèl]] escribe más bien Shəkhanyāh en ese lugar (*Nehemías* 12:3). En hebreo solo cambia una letra, y las dos se parecen mucho.
 
 ## El mismo nombre
 

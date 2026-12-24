@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəřémōth* / יְרֵמוֹת): we do not know what this name means.
 
 ## A rule already known
 
-His name is the fourth of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], on the list of men married to foreign women (*Ezra* 10:27). The rule was known: “*your daughters, do not give them to their sons, and their daughters, do not take them for your sons*” (*Ezra* 9:12). ʿÈzřāʾ repeats it as he prays, on his knees, his garment torn. It is after this prayer that the inquiry begins. Of this man, we know nothing more.
+His name is the fourth of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]], on the list of men married to foreign women (*Ezra* 10:27). The rule was known: “*your daughters, do not give them to their sons, and their daughters, do not take them for your sons*” (*Ezra* 9:12). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] repeats it as he prays, on his knees, his garment torn. It is after this prayer that the inquiry begins. Of this man, we know nothing more.
 
 ## The same name
 

@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Maḥath* / מַחַת): we do not know what this name means.
 
 ## The first to stand
 
-[[Ḥizqiyyahu|Ḥizqiyyāhū]] has just spoken. He has recalled the closed doors, the lamps that have gone out, the incense that is no longer burned (*2 Chronicles* 29:7). “*And the Ləwiyyim stood up*”: Maḥath is the first of the fourteen names that follow (*2 Chronicles* 29:12). A few months later, a [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] oversees the storerooms of this same Temple (*2 Chronicles* 31:13). It may be him.
+[[Ḥizqiyyahu|Ḥizqiyyāhū]] has just spoken. He has recalled the closed doors, the lamps that have gone out, the incense that is no longer burned (*2 Chronicles* 29:7). “*And the [[Lewi|Ləwiyyim]] stood up*”: Maḥath is the first of the fourteen names that follow (*2 Chronicles* 29:12). A few months later, a [[Maḥat-surveillant-sous-Ḥizqiyyahu|Maḥath]] oversees the storerooms of this same Temple (*2 Chronicles* 31:13). It may be him.
 
 ## See also
 

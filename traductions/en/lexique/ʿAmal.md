@@ -6,7 +6,7 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʿĀmāl* / עָמָל). The same word means “toil”, the work that wears you out.
 
@@ -14,7 +14,7 @@
 
 A strange name for a child. We find it as an ordinary word in *Ecclesiastes*: “*What profit is there for man in all his toil?*” (*Ecclesiastes* 1:3). There, it is *ʿāmāl*.
 
-The man is the last of the four sons of [[Ḥotam-fils-de-Ḥever|Ḥōthām]], in the tribe of ʾĀshéř (*1 Chronicles* 7:35). In that verse, his father is called Hélèm. No one explains why the child was named this way.
+The man is the last of the four sons of [[Ḥotam-fils-de-Ḥever|Ḥōthām]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:35). In that verse, his father is called Hélèm. No one explains why the child was named this way.
 
 ## See also
 

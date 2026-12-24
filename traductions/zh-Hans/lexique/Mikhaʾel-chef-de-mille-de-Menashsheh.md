@@ -1,0 +1,43 @@
+# Mīkhāʾél，Mənashshèh 的千夫长
+
+## 读音
+
+*mi-kha-ʾÊL*——重音在 *ʾÊL*。
+
+- *kh*：像拼音的 *h*（“喝”），再用力一点：气流擦过上颚的后部。
+- *ʾ*：声音稍稍一停，就像连说“啊！啊！”时，两个“啊”中间的那一下。
+
+## **Shém**（名字）
+
+（*Mīkhāʾél* / מִיכָאֵל）是一个问句：“谁像 **ʾÉl**？”**ʾÉl** 是上帝的一个名称。
+
+## 对付那帮人
+
+Mīkhāʾél 统领 [[Menashsheh|Mənashshèh]] 支派的一千人。[[Dawid|Dāwid]] 正要回 [[Tsiqlag|Tsīqəlag]]，他来投奔（*历代志上* 12:21 (12:20)）。他来得正是时候。他和六个同伴帮助 [[Dawid|Dāwid]]“*对付那帮人*”（*历代志上* 12:22 (12:21)）。这大概是指 [[ʿAmaleq|ʿĂmāléqī]] 的强盗。他们刚刚烧了 [[Tsiqlag|Tsīqəlag]]，掳走了妇女和孩子（*撒母耳记上* 30:1-2）。从那以后，这七个首领就在 [[Dawid|Dāwid]] 的军队里当了 **sāřīm**，也就是统领。
+
+## 同名的人
+
+另有十个人也叫这个名字。
+
+- [[Mikhaʾel-fils-d-ʾAviḥayil|Mīkhāʾél，ʾĂvīḥayil 的儿子]]
+- [[Mikhaʾel-fils-de-Baʿaseyah|Mīkhāʾél，Baʿăséyāh 的儿子]]
+- [[Mikhaʾel-fils-de-Beriʿah|Mīkhāʾél，Bəřiʿāh 的儿子]]
+- [[Mikhaʾel-fils-de-Yizraḥyah|Mīkhāʾél，Yizřaḥyāh 的儿子]]
+- [[Mikhaʾel-fils-de-Yehoshafat|Mīkhāʾél，Yəhōshāfāt 的儿子]]
+- [[Mikhaʾel-fils-de-Yeshishay|Mīkhāʾél，Yəshīshay 的儿子]]
+- [[Mikhaʾel|Mīkhāʾél，malʾākh]]
+- [[Mikhaʾel-pere-de-Setur|Mīkhāʾél，Səthūř 的父亲]]
+- [[Mikhaʾel-pere-de-Zevadyah|Mīkhāʾél，Zəvadyāh 的父亲]]
+- [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél，ʿOmřī 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מִיכָאֵל 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · מִיכָאֵל
+
+叫这个名字的不止一个人；编号 4317 是他们共用的。

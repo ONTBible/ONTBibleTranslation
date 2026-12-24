@@ -9,7 +9,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿÉn Mishpāt* / עֵין מִשְׁפָּט). *ʿAyin* es ==la fuente==, y es también el ojo: el agua que brilla a ras del suelo, como un ojo abierto. *Mishpāt* es ==el juicio que se dicta==. ==La fuente del **mishpāt**.== Y el texto añade: «*es [[Qādésh]]*» (*Génesis* 14:7).
 
@@ -23,7 +23,7 @@ Se ha propuesto algo más preciso. *Números* 5:17 describe una prueba en la que
 
 En *Génesis* 14, nada de eso: llega un ejército, y golpea «*todo el campo del [[ʿAmaleqim|ʿĂmāléqī]]*».
 
-El nombre cobrará su peso más tarde. En [[Qādésh]], el pueblo le busca pleito a **YHWH** por el agua, y [[Mosheh|Moshèh]] y ʾAhăřon se enteran allí de que no entrarán en el país (*Números* 20:12-13). ==Una fuente, una disputa, una sentencia==: el viejo nombre venía bien. Somos nosotros quienes acercamos las dos escenas, el texto no lo hace.
+El nombre cobrará su peso más tarde. En [[Qādésh]], el pueblo le busca pleito a **YHWH** por el agua, y [[Mosheh|Moshèh]] y [[ʾAharon|ʾAhăřon]] se enteran allí de que no entrarán en el país (*Números* 20:12-13). ==Una fuente, una disputa, una sentencia==: el viejo nombre venía bien. Somos nosotros quienes acercamos las dos escenas, el texto no lo hace.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה) significa «Yāh ha hecho». Yāh es una forma corta de **YHWH**.
 
 ## La tropa más numerosa
 
-Seis jefes de Ləwiyyim vienen con sus hombres para llevar el arca de **YHWH** a Yəřūshālayim. ʿĂsāyāh trae a doscientos veinte hombres, más que todos los demás (*1 Crónicas* 15:6). Son los hijos de [[Merari|Məřāřī]]. Sus antepasados tenían en el desierto la carga más pesada: los tablones, las columnas y las basas de la tienda de **YHWH** (*Números* 4:31-32). [[Dawid|Dāwid]] llama a ʿĂsāyāh por su nombre, con los otros cinco jefes (*1 Crónicas* 15:11).
+Seis jefes de [[Lewi|Ləwiyyim]] vienen con sus hombres para llevar el arca de **YHWH** a [[Yerushalayim|Yəřūshālayim]]. ʿĂsāyāh trae a doscientos veinte hombres, más que todos los demás (*1 Crónicas* 15:6). Son los hijos de [[Merari|Məřāřī]]. Sus antepasados tenían en el desierto la carga más pesada: los tablones, las columnas y las basas de la tienda de **YHWH** (*Números* 4:31-32). [[Dawid|Dāwid]] llama a ʿĂsāyāh por su nombre, con los otros cinco jefes (*1 Crónicas* 15:11).
 
 ## El mismo nombre
 

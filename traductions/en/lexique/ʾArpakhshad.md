@@ -10,21 +10,21 @@
 - *sh*: as in “ship”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾAřpakhshad* / אַרְפַּכְשַׁד) — we do not know what this name means, and the text offers no explanation of it.
 
-Scholars look for ==a country== in it rather than a word. Many have thought of a region northeast of Nīnəwéh, the Arrapachitis of the Greeks, but the Assyrian form of the name does not fit well. Others hear in the end of the name, *-kshad*, the echo of [[Kasdim|Kasdīm]], the people of Chaldea. Josephus, in the first century, already said that the Chaldeans come from him.
+Scholars look for ==a country== in it rather than a word. Many have thought of a region northeast of [[Ninweh|Nīnəwéh]], the Arrapachitis of the Greeks, but the Assyrian form of the name does not fit well. Others hear in the end of the name, *-kshad*, the echo of [[Kasdim|Kasdīm]], the people of Chaldea. Josephus, in the first century, already said that the Chaldeans come from him.
 
 ## What the corpus does with it
 
 What matters here is not the meaning of the name, it is ==the position==.
 
-He is ==the direct ancestor of the line that leads to [[ʾAvřāhām]]==. From him comes [[Shèlaḥ]], then [[ʿÉvèř]], then [[Pèlèg]], and so on down to Tèřaḥ and his son (Genesis 11:10-26). He is born two years after the **mabbūl** (11:10): the line starts again with him.
+He is ==the direct ancestor of the line that leads to [[ʾAvřāhām]]==. From him comes [[Shèlaḥ]], then [[ʿÉvèř]], then [[Pèlèg]], and so on down to [[Teraḥ|Tèřaḥ]] and his son (Genesis 11:10-26). He is born two years after the **mabbūl** (11:10): the line starts again with him.
 
 The table of nations, in chapter 10, does not underline this. It names him like the others, between [[ʾAssur|ʾAshshūř]] and [[Loud|Lūd]], in third place (10:22), without a word to say that ==everything that follows passes through him==. We know what matters only afterward. The table sets out ==all the peoples with the same care==, and it is the next chapter that chooses one branch and follows it.
 
-Luke, who goes back up the same line in Greek, places one more name between him and Shèlaḥ: ==Kainam== (Luke 3:36). The Hebrew text of Genesis does not know it.
+Luke, who goes back up the same line in Greek, places one more name between him and [[Shelaḥ|Shèlaḥ]]: ==Kainam== (Luke 3:36). The Hebrew text of Genesis does not know it.
 
 ## See also
 

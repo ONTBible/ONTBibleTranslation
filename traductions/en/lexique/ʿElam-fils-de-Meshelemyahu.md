@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*ʿÉlām* / עֵילָם): we do not know what this name means. It is also the name of a people and a land, east of Bāvèl.
+(*ʿÉlām* / עֵילָם): we do not know what this name means. It is also the name of a people and a land, east of [[Bavel|Bāvèl]].
 
 ## A gatekeeper, not a foreigner
 
-In spite of his name, this man is not from the land of ʿÉlām. He is from Léwī, in the family of Qořaḥ, which guards the gates of the sanctuary. His father [[Meshelemyahu|Məshèlèmyāhū]] has seven sons, and he is the fifth (*1 Chronicles* 26:3). The text gives the rank of each one, the way men are lined up before they are given a post. It does not say why he was given the name of a distant land.
+In spite of his name, this man is not from the land of ʿÉlām. He is from [[Lewi|Léwī]], in the family of [[Qoraḥ|Qořaḥ]], which guards the gates of the sanctuary. His father [[Meshelemyahu|Məshèlèmyāhū]] has seven sons, and he is the fifth (*1 Chronicles* 26:3). The text gives the rank of each one, the way men are lined up before they are given a post. It does not say why he was given the name of a distant land.
 
 ## See also
 

@@ -8,21 +8,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Pařʿoh* / פַּרְעֹה) es el título de los reyes de Mitsřayim. Quería decir «la gran casa», el palacio. Este se llamaba Ḥofřaʿ: su nombre solo está escrito una vez, en *Jeremías* 44:30.
+(*Pařʿoh* / פַּרְעֹה) es el título de los reyes de [[Mitsrayim|Mitsřayim]]. Quería decir «la gran casa», el palacio. Este se llamaba Ḥofřaʿ: su nombre solo está escrito una vez, en *Jeremías* 44:30.
 
 ## El ejército que hace levantar el asedio
 
-Bāvèl rodea Yəřūshālayim. El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] había jurado obedecerle, y luego mandó pedir a Mitsřayim caballos y soldados (*Ezequiel* 17:15).
+[[Bavel|Bāvèl]] rodea [[Yerushalayim|Yəřūshālayim]]. El **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] había jurado obedecerle, y luego mandó pedir a [[Mitsrayim|Mitsřayim]] caballos y soldados (*Ezequiel* 17:15).
 
-El ejército de Pařʿoh sale por fin. Ante esa noticia, la gente de Bāvèl deja la ciudad (*Jeremías* 37:5). Se respira. Pero Yiřməyāhū advierte: ese ejército va a volver a su tierra, y los otros regresarán a quemar Yəřūshālayim. Es lo que sucede.
+El ejército de Pařʿoh sale por fin. Ante esa noticia, la gente de [[Bavel|Bāvèl]] deja la ciudad (*Jeremías* 37:5). Se respira. Pero [[Yirmeyahu|Yiřməyāhū]] advierte: ese ejército va a volver a su tierra, y los otros regresarán a quemar [[Yerushalayim|Yəřūshālayim]]. Es lo que sucede.
 
 ## El gran dragón del río
 
-Lejos de allí, en Bāvèl, [[Yeḥezqeʾl|Yəḥèzqéʾl]] habla también contra Pařʿoh. Lo ve como un gran *tannīn*, un dragón de las aguas, echado en medio de sus canales. La bestia dice: «*Mi río es mío, soy yo quien me hice*» (*Ezequiel* 29:3).
+Lejos de allí, en [[Bavel|Bāvèl]], [[Yeḥezqeʾl|Yəḥèzqéʾl]] habla también contra Pařʿoh. Lo ve como un gran *tannīn*, un dragón de las aguas, echado en medio de sus canales. La bestia dice: «*Mi río es mío, soy yo quien me hice*» (*Ezequiel* 29:3).
 
-**YHWH** le pondrá garfios en las mandíbulas y la arrojará al desierto, con todos los peces pegados a sus escamas. Para Yisřāʾél, Mitsřayim no ha sido más que un bastón de caña: uno se apoya en él, se rompe y desgarra el hombro (*Ezequiel* 29:6-7).
+**YHWH** le pondrá garfios en las mandíbulas y la arrojará al desierto, con todos los peces pegados a sus escamas. Para [[Yisraʾel|Yisřāʾél]], [[Mitsrayim|Mitsřayim]] no ha sido más que un bastón de caña: uno se apoya en él, se rompe y desgarra el hombro (*Ezequiel* 29:6-7).
 
 ## El brazo roto, el árbol derribado
 
@@ -30,11 +30,11 @@ Siguen otras imágenes. **YHWH** le ha roto un brazo a Pařʿoh, y nadie se lo h
 
 ## Unas piedras delante de su casa
 
-Después de la caída de Yəřūshālayim, unos supervivientes huyen a Mitsřayim y se llevan a [[Yirmeyahu|Yiřməyāhū]]. En Taḥpanḥés, él entierra unas grandes piedras a la entrada de la casa de Pařʿoh. El **mèlèkh** de Bāvèl pondrá su trono encima (*Jeremías* 43:9-10).
+Después de la caída de [[Yerushalayim|Yəřūshālayim]], unos supervivientes huyen a [[Mitsrayim|Mitsřayim]] y se llevan a [[Yirmeyahu|Yiřməyāhū]]. En [[Taḥpanḥes|Taḥpanḥés]], él entierra unas grandes piedras a la entrada de la casa de Pařʿoh. El **mèlèkh** de [[Bavel|Bāvèl]] pondrá su trono encima (*Jeremías* 43:9-10).
 
-Da por último una señal: Pařʿoh Ḥofřaʿ será entregado a sus enemigos, como lo fue Tsidqiyyāhū (*Jeremías* 44:30).
+Da por último una señal: Pařʿoh Ḥofřaʿ será entregado a sus enemigos, como lo fue [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] (*Jeremías* 44:30).
 
-La mayoría de estos pasajes dicen solo «Pařʿoh». Sus fechas convienen a Ḥofřaʿ. Para la toma de ʿAzzāh, en *Jeremías* 47:1, se duda entre él y un rey más antiguo, Nəkhoh.
+La mayoría de estos pasajes dicen solo «Pařʿoh». Sus fechas convienen a Ḥofřaʿ. Para la toma de [[ʿAzzah|ʿAzzāh]], en *Jeremías* 47:1, se duda entre él y un rey más antiguo, [[Nekho|Nəkhoh]].
 
 ## El mismo nombre
 

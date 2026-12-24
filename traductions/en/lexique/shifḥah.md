@@ -10,40 +10,46 @@
 
 ## What the word says
 
-A household of tents, somewhere between [[Kenaʿan|Kənaʿan]] and the desert. There is the mistress, there is her **ʾīsh**, there are the animals, and there is a woman, and everyone knows whom she belongs to. That woman is a **shifḥāh** (*shifḥāh* / שִׁפְחָה).
+A household of tents, somewhere between [[Kenaʿan|Kənaʿan]] and the desert. There is the mistress, there is her **ʾīsh**, there are the animals. And there is one more woman, and everyone knows whose she is. She is a **shifḥāh** (*shifḥāh* / שִׁפְחָה).
 
-She has not taken a job. No one asks her what she wants to do, or whether she wants to stay. ==She is counted among what belongs to the house.== When Pařʿoh showers [[ʾAvřām]] with goods, the list says: sheep and cattle, donkeys, servants, **shəfāḥōth**, female donkeys and camels, *Genesis* 12:16.
+She did not take a job. No one asks her what she wants to do, or whether she wants to stay. ==She is counted among what belongs to the house.== When [[Parʿoh-au-temps-d-ʾAvram|Pařʿoh]] showers [[ʾAvram|ʾAvřām]] with goods, the list says: sheep and cattle, donkeys, male slaves, **shəfāḥōth**, female donkeys and camels, *Genesis* 12:16.
 
-“Servant” is the closest English word. It lets you believe that she can give notice.
+English Bibles have never agreed on what to call her. The King James Version says “handmaid”. Others say “servant”, or “slave”. “Servant” sounds like a job, one she could quit. She could not. ==She is a slave.==
+
+That word is heavy in English, and it should be. Many families carry it in their own history. The laws of this household are not the laws of an American plantation, and the centuries between them are long. But nothing in the story asks you to find her life gentle.
 
 ### The other word, *ʾāmāh*
 
-Hebrew has a second word for the same woman: *ʾāmāh* (אָמָה). People have looked for what separates them, and ==the text moves from one to the other without warning==. Řāḥél says to [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: “*here is my* ʾāmāh, *Bilhāh*”. In the next verse, she gives him “*Bilhāh, her **shifḥāh***”, *Genesis* 30:3-4. [[Hāgāř]] herself is **shifḥāh** in chapter 16, and *ʾāmāh* in chapter 21.
+Hebrew has a second word for the same woman: *ʾāmāh* (אָמָה). People have looked for what separates the two, and ==the text moves from one to the other without warning==. [[Raḥel|Řāḥél]] says to [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: “*here is my* ʾāmāh, [[Bilhah|Bilhāh]]”. In the next verse, she gives him “[[Bilhah|Bilhāh]]*, her **shifḥāh***”, *Genesis* 30:3-4. [[Hagar|Hāgāř]] herself is **shifḥāh** in chapter 16, and *ʾāmāh* in chapter 21.
 
-One verse does let a shade of difference be felt. ʾĂvīgayil throws herself to the ground before Dāwid's men: “*here is your* ʾāmāh *as a **shifḥāh**, to wash the feet of my lord's servants*”, *1 Samuel* 25:41. There, **shifḥāh** seems ==lower==. And often, but not always, the **shifḥāh** is the one who belongs to a woman of the house.
+One verse does let you feel a difference. [[ʾAvigayil-de-Karmel|ʾĂvīgayil]] throws herself to the ground before [[Dawid|Dāwid]]'s men: “*here is your* ʾāmāh *as a **shifḥāh**, to wash the feet of my lord's servants*”, *1 Samuel* 25:41. There, **shifḥāh** seems ==lower==. And often, but not always, the **shifḥāh** belongs to a woman of the house.
 
-### The one who can be given
+### A woman who can be given
 
-Because she belongs, she can be ==given==. Lāvān gives his own to his daughter on the day he marries her off, *Genesis* 29:24. And a mistress without children can give hers to her **ʾīsh**, to have a child through her.
+Because she belongs to someone, she can be ==given==. [[Lavan|Lāvān]] gives one of his to his daughter on the day he marries her off, *Genesis* 29:24. And a mistress without children can give hers to her **ʾīsh**, to have a child through her.
 
-This is what [[Sarai|Sāřay]] does: she gives [[Hāgāř]] to [[ʾAvřām]] “*as an **ʾishshāh***”, *Genesis* 16:3. Řāḥél and Léʾāh will do the same. These women did not invent the gesture. A tablet from Nuzi, in the north of Mesopotamia, puts it in a marriage contract. The laws of Hammurabi, in [[Bāvèl]], speak of it as an ordinary thing.
+This is what [[Sarai|Sāřay]] does: she gives [[Hagar|Hāgāř]] to [[ʾAvram|ʾAvřām]] “*as an **ʾishshāh***”, *Genesis* 16:3. [[Raḥel|Řāḥél]] and [[Leʾah|Léʾāh]] will do the same. They did not invent it. A tablet from Nuzi, in the north of Mesopotamia, writes it into a marriage contract. The laws of Hammurabi, in [[Bavel|Bāvèl]], speak of it as an ordinary thing.
 
-These laws also tell the other side. If the servant has borne a child and puts herself on the same rank as her mistress, she can no longer be sold, but she can be put back among the servants.
+The same laws also show the other side. If the slave has borne a child and puts herself on the same level as her mistress, she can no longer be sold, but she can be put back among the slaves.
 
 ### Hāgāř
 
-This is the very story of *Genesis* 16. [[Hāgāř]] conceives, and her mistress “*became light in her eyes*” (*wa-téqal gəviřtāh bə-ʿénèhā* / וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ). Light, in Hebrew, is the opposite of what has **kāvōd**, weight. ==The womb of the **shifḥāh** has just turned the order of the house upside down.== She is made to pay for it, and she runs away to the desert.
+*Genesis* 16 tells exactly this story. [[Hagar|Hāgāř]] conceives, and her mistress “*became light in her eyes*” (*wa-téqal gəviřtāh bə-ʿénèhā* / וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ). Light, as a feather is light. In Hebrew it is the opposite of **kāvōd**, which is weight. ==What the **shifḥāh** carries in her womb has just turned the order of the house upside down.== She is made to pay for it, and she runs away to the desert.
 
-There, a **malʾākh** of **YHWH** finds her, and calls her by her **shém**, then by her rank: “[[Hāgāř]], **shifḥāh** *of [[Sarai|Sāřay]], where do you come from, and where are you going?*”, *Genesis* 16:8. In the whole chapter, neither [[Sarai|Sāřay]] nor [[ʾAvřām]] had named her: they said “my **shifḥāh**”, “your **shifḥāh**”.
+There, a **malʾākh** of **YHWH** finds her. He calls her by her **shém**, then by her rank: “[[Hagar|Hāgāř]], **shifḥāh** *of [[Sarai|Sāřay]], where do you come from, and where are you going?*”, *Genesis* 16:8. In the whole chapter, neither [[Sarai|Sāřay]] nor [[ʾAvram|ʾAvřām]] had said her name. They said “my **shifḥāh**”, “your **shifḥāh**”.
 
-He sends her back to her mistress. But he also makes her a promise, and ==she, the runaway **shifḥāh**, is the one who gives a **shém** to the one who speaks to her==: “*you are **ʾÉl Řŏʾī***”, *Genesis* 16:13.
+He sends her back to her mistress, and the text does not soften it. But he also makes her a promise. And then ==she, the runaway **shifḥāh**, gives a **shém** to the one who speaks to her==: “*you are **ʾÉl Řŏʾī***”, *Genesis* 16:13.
+
+Black American women who are theologians, Delores Williams among them, have read this chapter closely. They saw in [[Hagar|Hāgāř]] an enslaved woman, handed over to her master, who survives in the desert.
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. **shifḥāh** appears in it 63 times, *ʾāmāh* 56 times. The two words refer to the same woman in *Genesis* 30:3-4, and to [[Hāgāř]] in *Genesis* 16 and 21:10.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. **shifḥāh** appears in it 63 times, *ʾāmāh* 56 times. The two words refer to the same woman in *Genesis* 30:3-4, and to [[Hagar|Hāgāř]] in *Genesis* 16 and 21:10.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under שִׁפְחָה. It sees in it a synonym of *ʾāmāh*, notes that she often belongs to a mistress, and that she is sometimes at the lowest rank.
 - [*Lexham Bible Dictionary*, “Adoption”](https://biblia.com/books/lbd/offset/450431), 2016, which quotes the Nuzi tablet in Speiser's translation: if the wife has no children, she will take another woman for her husband. The page warns that the tablet is damaged and its reading partly uncertain.
 - [*The Code of Hammurabi*, translated by Robert Francis Harper](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, laws 144 to 147.
+- [BibleHub, *Genesis* 16:1](https://biblehub.com/genesis/16-1.htm), for “handmaid”, “servant” and “slave” in English Bibles.
+- Wikipedia, [“Hagar”](https://en.wikipedia.org/wiki/Hagar) and [“Delores S. Williams”](https://en.wikipedia.org/wiki/Delores_S._Williams), for the readings of Black American theologians.
 
 ## Formes
 

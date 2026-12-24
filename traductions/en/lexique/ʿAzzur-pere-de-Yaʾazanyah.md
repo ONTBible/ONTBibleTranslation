@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAzzuř* / עַזֻּר). The name comes from *ʿāzař*, to help. It means something like “helped” or “the one who helps”.
 
 ## At the east gate
 
-We know ʿAzzuř only through his son. Yəḥèzqéʾl, carried in a vision to Yəřūshālayim, sees twenty-five men gathered at the east gate of the temple. He recognizes two of them and names them with their fathers: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] son of ʿAzzuř, and [[Pelatyahu|Pəlatyāhū]] son of Bənāyāhū (*Ezekiel* 11:1).
+We know ʿAzzuř only through his son. [[Yeḥezqeʾl|Yəḥèzqéʾl]], carried in a vision to [[Yerushalayim|Yəřūshālayim]], sees twenty-five men gathered at the east gate of the temple. He recognizes two of them and names them with their fathers: [[Yaʾazanyah-fils-de-ʿAzzur|Yaʾăzanyāh]] son of ʿAzzuř, and [[Pelatyahu|Pəlatyāhū]] son of [[Benayahu-pere-de-Pelatyahu|Bənāyāhū]] (*Ezekiel* 11:1).
 
 These men lead the people, and they counsel it badly. The text does not say what ʿAzzuř himself did.
 

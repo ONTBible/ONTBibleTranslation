@@ -7,15 +7,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Kilʾāv* / כִּלְאָב). No se sabe qué significa este nombre.
 
 ## Un hijo, dos nombres
 
-Kilʾāv es el segundo hijo de [[Dawid|Dāwid]], nacido en Ḥèvřōn. Su madre es [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. El versículo recuerda que antes había sido la **ʾishshāh** de Nāvāl, un rico ganadero que murió antes de que ella se casara con Dāwid (*2 Samuel* 3:3).
+Kilʾāv es el segundo hijo de [[Dawid|Dāwid]], nacido en [[Ḥevron|Ḥèvřōn]]. Su madre es [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]. El versículo recuerda que antes había sido la **ʾishshāh** de [[Naval|Nāvāl]], un rico ganadero que murió antes de que ella se casara con [[Dawid|Dāwid]] (*2 Samuel* 3:3).
 
-La otra lista de los hijos de Dāwid da en ese lugar otro nombre: «*el segundo, Dāniyyéʾl, de ʾĂvīgayil*» (*1 Crónicas* 3:1). El mismo puesto, la misma madre: es probablemente el mismo hijo.
+La otra lista de los hijos de [[Dawid|Dāwid]] da en ese lugar otro nombre: «*el segundo, Dāniyyéʾl, de [[ʾAvigayil-de-Karmel|ʾĂvīgayil]]*» (*1 Crónicas* 3:1). El mismo puesto, la misma madre: es probablemente el mismo hijo.
 
 No se lo nombra en ningún relato, ni siquiera cuando sus hermanos se disputan el trono.
 

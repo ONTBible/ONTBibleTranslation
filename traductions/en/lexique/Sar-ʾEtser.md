@@ -8,15 +8,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
-(*Sař-ʾÈtsèř* / שַׂר־אֶצֶר). It is a name from ʾAshshūř or Bāvèl. We do not know what it means. A son of the **mèlèkh** Sanḥéřīv has almost the same one (*2 Kings* 19:37).
+(*Sař-ʾÈtsèř* / שַׂר־אֶצֶר). It is a name from [[ʾAssur|ʾAshshūř]] or [[Bavel|Bāvèl]]. We do not know what it means. A son of the **mèlèkh** [[Sanḥeriv|Sanḥéřīv]] has almost the same one (*2 Kings* 19:37).
 
 ## One verse, two readings
 
-Sař-ʾÈtsèř has a name from over there and a question from here. With [[Regem-Melekh|Řègèm Mèlèkh]], he comes to ask in Yəřūshālayim whether they must go on fasting (*Zechariah* 7:2-3).
+Sař-ʾÈtsèř has a name from over there and a question from here. With [[Regem-Melekh|Řègèm Mèlèkh]], he comes to ask in [[Yerushalayim|Yəřūshālayim]] whether they must go on fasting (*Zechariah* 7:2-3).
 
-The Hebrew sentence begins with “*And sent Béth ʾÉl Sař-ʾÈtsèř*”. It can be understood to say that the town of Béth ʾÉl sent Sař-ʾÈtsèř. It can also be read all in one block: the sender would be a man called Béth-ʾÉl-Sař-ʾÈtsèř. The text allows both.
+The Hebrew sentence begins with “*And sent Béth ʾÉl Sař-ʾÈtsèř*”. It can be understood to say that the town of [[Bet-ʾEl|Béth ʾÉl]] sent Sař-ʾÈtsèř. It can also be read all in one block: the sender would be a man called Béth-ʾÉl-Sař-ʾÈtsèř. The text allows both.
 
 ## How we know this
 

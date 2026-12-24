@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzī* / עֻזִּי). The name is connected with the word *ʿoz*, strength.
 
 ## A family of 36,000 men
 
-ʿUzzī is the first one named of the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], in the tribe of Yissākhāř (*1 Chronicles* 7:2). He is the only one for whom the list says what follows: his son [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], then four grandsons (*1 Chronicles* 7:3).
+ʿUzzī is the first one named of the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], in the tribe of [[Yissakhar|Yissākhāř]] (*1 Chronicles* 7:2). He is the only one for whom the list says what follows: his son [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], then four grandsons (*1 Chronicles* 7:3).
 
 ==Their war troops count 36,000 men.== The book gives the reason: “*they had many wives and sons*” (*1 Chronicles* 7:4).
 

@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ss*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾAssīř* / אַסִּיר). En hebreo, la misma palabra significa «prisionero».
 
 ## El segundo de ese nombre
 
-Este ʾAssīř es de la tribu de Léwī, en la familia de [[Qoraḥ|Qořaḥ]]. Su padre es [[ʾEvyasaf|ʾÈvyāsāf]] (*1 Crónicas* 6:8 (6:23)). Un [[ʾAssir-fils-de-Qoraḥ|primer ʾAssīř]], hijo de Qořaḥ, es nombrado un versículo más arriba.
+Este ʾAssīř es de la tribu de [[Lewi|Léwī]], en la familia de [[Qoraḥ|Qořaḥ]]. Su padre es [[ʾEvyasaf|ʾÈvyāsāf]] (*1 Crónicas* 6:8 (6:23)). Un [[ʾAssir-fils-de-Qoraḥ|primer ʾAssīř]], hijo de [[Qoraḥ|Qořaḥ]], es nombrado un versículo más arriba.
 
-Los antepasados del cantor Hémān pasan por él: «*hijo de Taḥath, hijo de ʾAssīř, hijo de ʾÈvyāsāf, hijo de Qořaḥ*» (*1 Crónicas* 6:22 (6:37)). ¿Por qué llamar «prisionero» a un niño? El texto no dice nada de ello.
+Los antepasados del cantor [[Heman-le-chanteur|Hémān]] pasan por él: «*hijo de [[Taḥat-fils-d-ʾAssir|Taḥath]], hijo de ʾAssīř, hijo de [[ʾEvyasaf|ʾÈvyāsāf]], hijo de [[Qoraḥ|Qořaḥ]]*» (*1 Crónicas* 6:22 (6:37)). ¿Por qué llamar «prisionero» a un niño? El texto no dice nada de ello.
 
 ## Ver también
 

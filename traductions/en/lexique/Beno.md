@@ -6,13 +6,13 @@
 
 - *buh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
 (*Bənō* / בְּנוֹ) means “his son”. It is a very common word.
 
 ## One name or two words?
 
-The family of [[Merari|Məřāřī]] has a little-known branch, that of [[Yaʿaziyyahu|Yaʿăziyyāhū]]. The text writes: “*the sons of Yaʿăziyyāhū: Bənō*” (*1 Chronicles* 24:26). We can read Bənō as a man's name. We can also translate “Yaʿăziyyāhū, his son”, that is, the son of Məřāřī. The next verse takes up the same word, followed by three names (*1 Chronicles* 24:27). ==Bənō may not be a person.== The text does not allow us to decide.
+The family of [[Merari|Məřāřī]] has a little-known branch, that of [[Yaʿaziyyahu|Yaʿăziyyāhū]]. The text writes: “*the sons of [[Yaʿaziyyahu|Yaʿăziyyāhū]]: Bənō*” (*1 Chronicles* 24:26). We can read Bənō as a man's name. We can also translate “[[Yaʿaziyyahu|Yaʿăziyyāhū]], his son”, that is, the son of [[Merari|Məřāřī]]. The next verse takes up the same word, followed by three names (*1 Chronicles* 24:27). ==Bənō may not be a person.== The text does not allow us to decide.
 
 ## See also
 

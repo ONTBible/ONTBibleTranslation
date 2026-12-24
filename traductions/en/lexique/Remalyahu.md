@@ -9,27 +9,27 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Řəmalyāhū* / רְמַלְיָהוּ). The end of the name, *Yāhū*, is a short form of **YHWH**. We do not know what the beginning means.
 
 ## The father of Pèqaḥ
 
-Řəmalyāhū appears thirteen times in the Bible, and never alone. He is always the father of [[Peqaḥ|Pèqaḥ]], the officer who killed his **mèlèkh** to reign in Shoməřōn (*2 Kings* 15:25). No town, no trade, no office is given to him. Before this son, no one in the family had been **mèlèkh**.
+Řəmalyāhū appears thirteen times in the Bible, and never alone. He is always the father of [[Peqaḥ|Pèqaḥ]], the officer who killed his **mèlèkh** to reign in [[Shomron|Shoməřōn]] (*2 Kings* 15:25). No town, no trade, no office is given to him. Before this son, no one in the family had been **mèlèkh**.
 
-The book of *Kings* uses the full formula, “Pèqaḥ, son of Řəmalyāhū”. We find it at the beginning of the reign and at its end. It also serves to date the reign of another, [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], in Yəřūshālayim (*2 Kings* 15:32).
+The book of *Kings* uses the full formula, “[[Peqaḥ|Pèqaḥ]], son of Řəmalyāhū”. We find it at the beginning of the reign and at its end. It also serves to date the reign of another, [[Yotam-fils-de-ʿUzziyyahu|Yōthām]], in [[Yerushalayim|Yəřūshālayim]] (*2 Kings* 15:32).
 
 ## “The son of Řəmalyāhū”
 
-In the book of *Isaiah*, something else happens. Pèqaḥ and [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of ʾĂřām, threaten Yəřūshālayim. Yəshaʿyāhū, the **nāvīʾ**, comes to speak to [[ʾAḥaz|ʾĀḥāz]], the **mèlèkh** who is afraid.
+In the book of *Isaiah*, something else happens. [[Peqaḥ|Pèqaḥ]] and [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]], threaten [[Yerushalayim|Yəřūshālayim]]. [[Yeshaʿyahu|Yəshaʿyāhū]], the **nāvīʾ**, comes to speak to [[ʾAḥaz|ʾĀḥāz]], the **mèlèkh** who is afraid.
 
-He names Řətsīn by his name. The other he calls only “the son of Řəmalyāhū” (*Isaiah* 7:4-5). ==The father's name takes the place of that of the **mèlèkh**.== This may be a mark of contempt, since Pèqaḥ is not the son of a **mèlèkh**.
+He names [[Retsin-roi-d-ʾAram|Řətsīn]] by his name. The other he calls only “the son of Řəmalyāhū” (*Isaiah* 7:4-5). ==The father's name takes the place of that of the **mèlèkh**.== This may be a mark of contempt, since [[Peqaḥ|Pèqaḥ]] is not the son of a **mèlèkh**.
 
-The most striking sentence says: “*The head of ʾÈfřayim is Shoməřōn, and the head of Shoməřōn is the son of Řəmalyāhū*” (*Isaiah* 7:9). A land, a city, a man: the attack has nothing more behind it, and it will fail.
+The most striking sentence says: “*The head of [[ʾEfrayim|ʾÈfřayim]] is [[Shomron|Shoməřōn]], and the head of [[Shomron|Shoməřōn]] is the son of Řəmalyāhū*” (*Isaiah* 7:9). A land, a city, a man: the attack has nothing more behind it, and it will fail.
 
 ## The gentle waters
 
-Further on, **YHWH** reproaches the people for having rejected the waters of Shiloaḥ, which flow gently, and for rejoicing in Řətsīn and in the son of Řəmalyāhū (*Isaiah* 8:6). Shiloaḥ is the water that supplies Yəřūshālayim. After that, his name does not appear again.
+Further on, **YHWH** reproaches the people for having rejected the waters of [[Shiloaḥ]], which flow gently, and for rejoicing in [[Retsin-roi-d-ʾAram|Řətsīn]] and in the son of Řəmalyāhū (*Isaiah* 8:6). [[Shiloaḥ]] is the water that supplies [[Yerushalayim|Yəřūshālayim]]. After that, his name does not appear again.
 
 ## See also
 

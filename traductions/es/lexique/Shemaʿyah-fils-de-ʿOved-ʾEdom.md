@@ -9,17 +9,17 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído», de *shāmaʿ*, oír. *Yāh* es una forma corta de **YHWH**.
 
 ## El primogénito
 
-Shəmaʿyāh es el primogénito de los ocho hijos de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Crónicas* 26:4). La familia está encargada de guardar las puertas y los almacenes de la casa de **YHWH**. En la época en que Dāwid organiza este servicio, es con mucho la más numerosa de las familias de porteros: sesenta y dos hombres, frente a dieciocho y trece de las otras dos.
+Shəmaʿyāh es el primogénito de los ocho hijos de [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Crónicas* 26:4). La familia está encargada de guardar las puertas y los almacenes de la casa de **YHWH**. En la época en que [[Dawid|Dāwid]] organiza este servicio, es con mucho la más numerosa de las familias de porteros: sesenta y dos hombres, frente a dieciocho y trece de las otras dos.
 
 ## Hijos que mandan
 
-De sus hermanos, solo se sabe el nombre y el rango. De él, se sabe algo más. Tiene hijos, y ellos dirigen la casa de su padre, «*porque son **gibbōřīm** de valor*», hombres fuertes y capaces (*1 Crónicas* 26:6). El versículo siguiente da sus nombres: ʿOthnī, Řəfāʾél, ʿŌvéd y ʾÈlzāvād, luego ʾĔlīhū y Səmakhyāhū (*1 Crónicas* 26:7). ==Tres generaciones de la misma familia son, pues, contadas juntas en las puertas.== El abuelo, ʿOvéd ʾĔdōm, recibió el lado del mediodía. Sus hijos tienen los almacenes (*1 Crónicas* 26:15).
+De sus hermanos, solo se sabe el nombre y el rango. De él, se sabe algo más. Tiene hijos, y ellos dirigen la casa de su padre, «*porque son **gibbōřīm** de valor*», hombres fuertes y capaces (*1 Crónicas* 26:6). El versículo siguiente da sus nombres: [[ʿOtni|ʿOthnī]], [[Refaʾel|Řəfāʾél]], [[ʿOved-fils-de-Shemaʿyah|ʿŌvéd]] y [[ʾElzavad-fils-de-Shemaʿyah|ʾÈlzāvād]], luego [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]] y [[Semakhyahu|Səmakhyāhū]] (*1 Crónicas* 26:7). ==Tres generaciones de la misma familia son, pues, contadas juntas en las puertas.== El abuelo, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]], recibió el lado del mediodía. Sus hijos tienen los almacenes (*1 Crónicas* 26:15).
 
 ## Ver también
 

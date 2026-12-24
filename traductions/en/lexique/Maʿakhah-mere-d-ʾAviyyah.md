@@ -8,9 +8,9 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Maʿăkhāh* / מַעֲכָה). We do not know what this name means. The mother of ʾAvshālōm, a princess of Gəshūř, already bore it.
+(*Maʿăkhāh* / מַעֲכָה). We do not know what this name means. The mother of [[ʾAvshalom|ʾAvshālōm]], a princess of [[Geshur|Gəshūř]], already bore it.
 
 ## The favorite
 
@@ -18,13 +18,13 @@
 
 ## Whose daughter is she?
 
-The text says she is the daughter of [[ʾAvshalom|ʾAvshālōm]]. But ʾAvshālōm had only one daughter, Tāmāř (*2 Samuel* 14:27). And *2 Chronicles* 13:2 calls the mother of ʾĂviyyāh Mīkhāyāhū, daughter of [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. It is often thought that Maʿăkhāh was the daughter of Tāmāř and ʾŪřīʾél. She would then be the granddaughter of ʾAvshālōm: in Hebrew, “daughter” can say that too.
+The text says she is the daughter of [[ʾAvshalom|ʾAvshālōm]]. But [[ʾAvshalom|ʾAvshālōm]] had only one daughter, [[Tamar-fille-d-ʾAvshalom|Tāmāř]] (*2 Samuel* 14:27). And *2 Chronicles* 13:2 calls the mother of [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] Mīkhāyāhū, daughter of [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. It is often thought that Maʿăkhāh was the daughter of [[Tamar-fille-d-ʾAvshalom|Tāmāř]] and [[ʾUriʾel-de-Givʿah|ʾŪřīʾél]]. She would then be the granddaughter of [[ʾAvshalom|ʾAvshālōm]]: in Hebrew, “daughter” can say that too.
 
 ## The object burned at the Qidřōn
 
-For a long time Maʿăkhāh keeps the title of *gəvīřāh*, the great lady, the mother of the **mèlèkh**. She still bears it under [[ʾAsaʾ|ʾĀsāʾ]], whose mother she is called. She was more likely his grandmother, if ʾĀsāʾ is indeed the son of ʾĂviyyāh.
+For a long time Maʿăkhāh keeps the title of *gəvīřāh*, the great lady, the mother of the **mèlèkh**. She still bears it under [[ʾAsaʾ|ʾĀsāʾ]], whose mother she is called. She was more likely his grandmother, if [[ʾAsaʾ|ʾĀsāʾ]] is indeed the son of [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]].
 
-She had a horrible object made for ʾĂshéřāh, a goddess. ʾĀsāʾ takes her rank away from her. He cuts the object down and burns it in the valley of the Qidřōn (*1 Kings* 15:13).
+She had a horrible object made for [[ʾAsherah|ʾĂshéřāh]], a goddess. [[ʾAsaʾ|ʾĀsāʾ]] takes her rank away from her. He cuts the object down and burns it in the valley of the [[Qidron|Qidřōn]] (*1 Kings* 15:13).
 
 ## See also
 

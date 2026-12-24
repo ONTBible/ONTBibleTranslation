@@ -6,7 +6,7 @@
 
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Qadmonī* / קַדְמֹנִי), from *qèdèm* (קֶדֶם). To understand this word, stand up and turn toward the rising sun. We look for the north to find our way. ==Hebrew faces the sunrise.==
 
@@ -15,7 +15,7 @@
 - ==the east==, the side you have before you;
 - ==the past==, what came before us.
 
-The same word *qadmonī* serves for both. *Ezekiel* 47:18 uses it for the sea of the east. And Dāwid quotes “*the saying of the ancient one*”, *ha-qadmonī* (*1 Samuel* 24:14 (24:13)).
+The same word *qadmonī* serves for both. *Ezekiel* 47:18 uses it for the sea of the east. And [[Dawid|Dāwid]] quotes “*the saying of the ancient one*”, *ha-qadmonī* (*1 Samuel* 24:14 (24:13)).
 
 A beautiful idea is drawn from this: the past would be in front of us, since we see it, and the future behind, since we do not know it. The word allows us to think so. No verse explains it this way.
 
@@ -23,7 +23,7 @@ A beautiful idea is drawn from this: the past would be in front of us, since we 
 
 The Qadmonī are the third of the ten peoples named to [[ʾAvřām]] (*Genesis* 15:19). ==We do not see them again anywhere.== No town, no king, no battle.
 
-Who were they? The name says only “*those of the east*”. One thinks of the *bəné qèdèm*, the sons of the east, those people of the desert with whom Yaʿăqov will go to seek refuge (*Genesis* 29:1). It is also toward the land of *qèdèm* that [[ʾAvřāhām]] will send the sons of his concubines (25:6). ==This is likely, and nothing allows us to go further.==
+Who were they? The name says only “*those of the east*”. One thinks of the *bəné qèdèm*, the sons of the east, those people of the desert with whom [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] will go to seek refuge (*Genesis* 29:1). It is also toward the land of *qèdèm* that [[ʾAvřāhām]] will send the sons of his concubines (25:6). ==This is likely, and nothing allows us to go further.==
 
 ## See also
 

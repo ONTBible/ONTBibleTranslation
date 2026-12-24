@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yāřōaḥ* / יָרוֹחַ). We do not know what this name means. It has been compared with *yāřéaḥ*, the moon, without certainty.
 
 ## Between Gilʿād and Ḥūřī
 
-Yāřōaḥ is the grandfather of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], in the tribe of Gād (*1 Chronicles* 5:14). His father is called [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], like the region where they live.
+Yāřōaḥ is the grandfather of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], in the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chronicles* 5:14). His father is called [[Gilʿad-fils-de-Mikhaʾel|Gilʿād]], like the region where they live.
 
 The verse lines up eight men. Between them, a single word comes back seven times: *bèn*, “son of”. No trade, no town, no deed. Yāřōaḥ is the third.
 

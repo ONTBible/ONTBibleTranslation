@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥāshum* / חָשֻׁם). We do not know what this name means.
 
 ## When the book is opened
 
-Ḥāshum is the fourth of the seven men standing on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4). ʿÈzřāʾ opens the book, higher up than the crowd, “*and when he opened it, all the people stood up*” (*Nehemiah* 8:5).
+Ḥāshum is the fourth of the seven men standing on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4). [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] opens the book, higher up than the crowd, “*and when he opened it, all the people stood up*” (*Nehemiah* 8:5).
 
-A family called [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] had come back from Bāvèl at the first return, and a leader named [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] seals the people's pledge. The text does not say whether they are related.
+A family called [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] had come back from [[Bavel|Bāvèl]] at the first return, and a leader named [[Ḥashum-chef-du-peuple-sous-Neḥemyah|Ḥāshum]] seals the people's pledge. The text does not say whether they are related.
 
 ## The same name
 

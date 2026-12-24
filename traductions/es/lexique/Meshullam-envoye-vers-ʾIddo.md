@@ -10,15 +10,15 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם): no se sabe con exactitud qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
 ## El último de los jefes
 
-Məshullām cierra la lista de los nueve jefes que ʿÈzřāʾ envía a buscar Ləwiyyim, los hombres de Léwī (*Esdras* 8:16). Viene después de [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
+Məshullām cierra la lista de los nueve jefes que [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envía a buscar [[Lewi|Ləwiyyim]], los hombres de [[Lewi|Léwī]] (*Esdras* 8:16). Viene después de [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]].
 
-Unos meses más tarde, en Yəřūshālayim, un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] interviene en el asunto de los matrimonios con extranjeras (*Esdras* 10:15). ¿Es el mismo hombre? La época y la ciudad encajan, pero el nombre es demasiado común para estar seguros.
+Unos meses más tarde, en [[Yerushalayim|Yəřūshālayim]], un [[Meshullam-mêle-à-l-affaire-des-mariages|Məshullām]] interviene en el asunto de los matrimonios con extranjeras (*Esdras* 10:15). ¿Es el mismo hombre? La época y la ciudad encajan, pero el nombre es demasiado común para estar seguros.
 
 ## El mismo nombre
 

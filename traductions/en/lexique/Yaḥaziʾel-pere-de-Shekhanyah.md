@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) means “**ʾÉl** sees”. **ʾÉl** is a name of God.
 
 ## A leader's father, but which leader?
 
-Three hundred men leave Bāvèl with ʿÈzřāʾ, “*of the sons of Shəkhanyāh, the son of Yaḥăzīʾél*” (*Ezra* 8:5). The sentence can be understood in two ways.
+Three hundred men leave [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], “*of the sons of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], the son of Yaḥăzīʾél*” (*Ezra* 8:5). The sentence can be understood in two ways.
 
 Yaḥăzīʾél may be the father of [[Shekhanyah-fils-de-Yaḥaziʾel|Shəkhanyāh]], who gave his name to the family. He may also be the father of the leader of this group, whose name would then be missing. Everywhere else, or nearly, the list gives first the family, then the leader, then his father.
 

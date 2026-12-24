@@ -7,13 +7,13 @@
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Miyyāmin* / מִיָּמִן): no se sabe con exactitud qué significa este nombre.
 
 ## Tres maneras de escribirlo
 
-Miyyāmin es un jefe de **kohănīm**, los que sirven en el santuario. Sube de Bāvèl en la primera vuelta, el decimotercero de la lista. Allí, su nombre se escribe Miyyāmīn (*Nehemías* 12:5). En la generación siguiente se lee Minyāmīn (*Nehemías* 12:17). En el compromiso del pueblo es Miyyāmin (*Nehemías* 10:8 (10:7)). Es el mismo nombre bajo tres formas.
+Miyyāmin es un jefe de **kohănīm**, los que sirven en el santuario. Sube de [[Bavel|Bāvèl]] en la primera vuelta, el decimotercero de la lista. Allí, su nombre se escribe Miyyāmīn (*Nehemías* 12:5). En la generación siguiente se lee Minyāmīn (*Nehemías* 12:17). En el compromiso del pueblo es Miyyāmin (*Nehemías* 10:8 (10:7)). Es el mismo nombre bajo tres formas.
 
 ## El jefe que falta
 

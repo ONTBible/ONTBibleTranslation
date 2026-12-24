@@ -8,15 +8,15 @@
 - *suh*: a very short *uh*, almost swallowed.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
-(*Bāsəmath* / בָּשְׂמַת). The name may come from perfume, from aromatic spices. An **ʾishshāh** of ʿÉsāw already bore it (*Genesis* 36:3).
+(*Bāsəmath* / בָּשְׂמַת). The name may come from perfume, from aromatic spices. An **ʾishshāh** of [[ʿEsaw|ʿÉsāw]] already bore it (*Genesis* 36:3).
 
 ## Married in Naftālī
 
 Bāsəmath is one of the two daughters of [[Shelomoh|Shəlomoh]] whose name we know. The other is [[Tafat|Tāfath]]. Their father married them to two of his stewards.
 
-Bāsəmath's husband, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], is in charge of the land of Naftālī, in the north, far from Yəřūshālayim (*1 Kings* 4:15). Neither her mother nor her children are named.
+Bāsəmath's husband, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], is in charge of the land of [[Naftali|Naftālī]], in the north, far from [[Yerushalayim|Yəřūshālayim]] (*1 Kings* 4:15). Neither her mother nor her children are named.
 
 ## See also
 

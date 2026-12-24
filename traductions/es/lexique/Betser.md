@@ -7,15 +7,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Bètsèř* / בֶּצֶר) significa «fortaleza», un lugar donde no se puede entrar.
 
 ## El hombre y la ciudad del desierto
 
-Bètsèř es el sexto hijo de [[Tsofaḥ|Tsōfaḥ]], en la tribu de ʾĀshéř (*1 Crónicas* 7:37).
+Bètsèř es el sexto hijo de [[Tsofaḥ|Tsōfaḥ]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Crónicas* 7:37).
 
-Una ciudad lleva el mismo nombre, muy lejos de allí, al otro lado del Yařdén, en la meseta de Řəʾūvén. Es una de las ciudades de refugio: el que ha matado a alguien sin querer puede correr allí y seguir con vida (*Josué* 20:8-9). Nada indica un vínculo entre la ciudad y este hombre.
+Una ciudad lleva el mismo nombre, muy lejos de allí, al otro lado del [[Yarden|Yařdén]], en la meseta de [[Reʾuven|Řəʾūvén]]. Es una de las ciudades de refugio: el que ha matado a alguien sin querer puede correr allí y seguir con vida (*Josué* 20:8-9). Nada indica un vínculo entre la ciudad y este hombre.
 
 ## Ver también
 

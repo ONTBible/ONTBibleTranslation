@@ -6,21 +6,21 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Yōsé* / יוֹסֵי | *Iōsēs* / Ἰωσῆς). It is a short form of Yōséf, “he adds”.
 
 ## One name, two forms
 
-When [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks in the synagogue of his town, the inhabitants list his brothers. *Mark* writes Yōsé, in second place: “*brother of Yaʿăqov, of Yōsé, of Yəhūdāh and of Shimʿōn*” (*Mark* 6:3). *Matthew* gives the same brother the full form, Yōséf (*Matthew* 13:55). It was also the name of the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], their mother.
+When [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] speaks in the synagogue of his town, the inhabitants list his brothers. *Mark* writes Yōsé, in second place: “*brother of [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], of Yōsé, of [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] and of [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]]*” (*Mark* 6:3). *Matthew* gives the same brother the full form, Yōséf (*Matthew* 13:55). It was also the name of the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]], their mother.
 
-Another [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] is mentioned near the cross, as the son of another Miřyām. People have wondered whether he was the same man. The text does not say.
+Another [[Yose-frere-de-Yaʿaqov-le-petit|Yōsé]] is mentioned near the cross, as the son of another [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]]. People have wondered whether he was the same man. The text does not say.
 
 ## See also
 
 House: [[Miryam-mère-de-Yeshuaʿ|Miřyām]], the mother.
 
-Brothers: [[Yeshuaʿ-de-Natsrat|ʿImmānūʾél]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]] and [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
+Brothers: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Shimʿon-frere-de-Yeshuaʿ|Shimʿōn]] and [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
 
 ## The same name
 

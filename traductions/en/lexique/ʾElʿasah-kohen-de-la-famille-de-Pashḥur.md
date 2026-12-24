@@ -9,15 +9,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) means “**ʾÉl** has made”. **ʾÉl** is a name of God.
 
 ## The last of the kohănīm
 
-The list of the men married to foreign women names seventeen **kohănīm**. ʾÈlʿāsāh is the seventeenth. He belongs to the family of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], and he comes after [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Ezra* 10:22). After him, the text moves on to the Ləwiyyim.
+The list of the men married to foreign women names seventeen **kohănīm**. ʾÈlʿāsāh is the seventeenth. He belongs to the family of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]], and he comes after [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Ezra* 10:22). After him, the text moves on to the [[Lewi|Ləwiyyim]].
 
-In the time of Yiřməyāhū, another [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] had carried a letter from Yəřūshālayim to the exiles in Bāvèl (*Jeremiah* 29:3).
+In the time of [[Yirmeyahu|Yiřməyāhū]], another [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]] had carried a letter from [[Yerushalayim|Yəřūshālayim]] to the exiles in [[Bavel|Bāvèl]] (*Jeremiah* 29:3).
 
 ## The same name
 

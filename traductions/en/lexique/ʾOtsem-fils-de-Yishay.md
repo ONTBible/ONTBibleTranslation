@@ -8,15 +8,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾOtsèm* / אֹצֶם). We do not know what this name means.
 
 ## Just before Dāwid
 
-“*ʾOtsèm, the sixth; Dāwid, the seventh*” (*1 Chronicles* 2:15). ʾOtsèm is the brother who comes before [[Dawid|Dāwid]] in the list.
+“*ʾOtsèm, the sixth; [[Dawid|Dāwid]], the seventh*” (*1 Chronicles* 2:15). ʾOtsèm is the brother who comes before [[Dawid|Dāwid]] in the list.
 
-Another book counts differently. There [[Yishai|Yishay]] has eight sons, and Dāwid is the last (*1 Samuel* 17:12-14). So there would have been one more brother between ʾOtsèm and him, or elsewhere in the list. The two books do not explain themselves on this point.
+Another book counts differently. There [[Yishai|Yishay]] has eight sons, and [[Dawid|Dāwid]] is the last (*1 Samuel* 17:12-14). So there would have been one more brother between ʾOtsèm and him, or elsewhere in the list. The two books do not explain themselves on this point.
 
 ## See also
 

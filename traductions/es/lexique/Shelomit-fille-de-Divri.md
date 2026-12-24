@@ -8,13 +8,13 @@
 - *she*: una *e* brevísima, casi comida.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית). El nombre se relaciona con **shālōm**, el estado de aquel a quien nada le falta. También lo llevan hombres.
 
 ## La única mujer nombrada del libro
 
-Shəlomīth es de la tribu de Dān. Tuvo un hijo con un hombre de Mitsřayim. Un día, en el campamento, ese hijo se pelea con un hombre de Yisřāʾél. Pronuncia el **shém** de **YHWH** y maldice (*Levítico* 24:11).
+Shəlomīth es de la tribu de [[Dan|Dān]]. Tuvo un hijo con un hombre de [[Mitsrayim|Mitsřayim]]. Un día, en el campamento, ese hijo se pelea con un hombre de [[Yisraʾel|Yisřāʾél]]. Pronuncia el **shém** de **YHWH** y maldice (*Levítico* 24:11).
 
 Lo tienen encerrado hasta saber qué decide **YHWH**. Luego lo llevan fuera del campamento, y el pueblo lo mata a pedradas (*Levítico* 24:23). El relato calla el nombre del hijo y da el de la madre. No dice qué es de ella.
 

@@ -8,23 +8,23 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Tsippōř* / צִפּוֹר). The name means “bird”, perhaps “sparrow”. It is the same word as in the name of Tsippořāh, the **ʾishshāh** of Moshèh.
+(*Tsippōř* / צִפּוֹר). The name means “bird”, perhaps “sparrow”. It is the same word as in the name of [[Tsipporah|Tsippořāh]], the **ʾishshāh** of [[Mosheh|Moshèh]].
 
 ## The father of a man who is afraid
 
-His son [[Balaq|Bālāq]] is **mèlèkh** of Mōʾāv: he reigns over that country. He sees the people of Yisřāʾél camping close to his land, and he is afraid. This crowd, they say in Mōʾāv, is going to graze everything around us bare, “*as the ox grazes the grass of the fields*” (*Numbers* 22:4).
+His son [[Balaq|Bālāq]] is **mèlèkh** of [[Moʾav|Mōʾāv]]: he reigns over that country. He sees the people of [[Yisraʾel|Yisřāʾél]] camping close to his land, and he is afraid. This crowd, they say in [[Moʾav|Mōʾāv]], is going to graze everything around us bare, “*as the ox grazes the grass of the fields*” (*Numbers* 22:4).
 
-Bālāq then sends far away for [[Bilʿam|Bilʿām]], to curse this people. His messengers speak in the name of “*Bālāq, son of Tsippōř*” (*Numbers* 22:16).
+[[Balaq|Bālāq]] then sends far away for [[Bilʿam|Bilʿām]], to curse this people. His messengers speak in the name of “[[Balaq|Bālāq]]*, son of Tsippōř*” (*Numbers* 22:16).
 
 Of Tsippōř himself, we know nothing. The text does not say whether he had reigned before his son.
 
 ## A name for addressing the son
 
-Bilʿām comes, but he can only bless. He begins one of his poems this way: “*Get up, Bālāq, and listen; lend me your ear, son of Tsippōř*” (*Numbers* 23:18).
+[[Bilʿam|Bilʿām]] comes, but he can only bless. He begins one of his poems this way: “*Get up, [[Balaq|Bālāq]], and listen; lend me your ear, son of Tsippōř*” (*Numbers* 23:18).
 
-The name comes back twice more, long afterward. Yəhōshuaʿ reminds the people of what Bālāq wanted to do to them (*Joshua* 24:9). Yiftāḥ asks an enemy **mèlèkh** if he is better than Bālāq, son of Tsippōř (*Judges* 11:25).
+The name comes back twice more, long afterward. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] reminds the people of what [[Balaq|Bālāq]] wanted to do to them (*Joshua* 24:9). [[Yiftaḥ|Yiftāḥ]] asks an enemy **mèlèkh** if he is better than [[Balaq|Bālāq]], son of Tsippōř (*Judges* 11:25).
 
 ## See also
 

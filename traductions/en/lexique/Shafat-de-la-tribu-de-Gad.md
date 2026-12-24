@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Shāfāt* / שָׁפָט). The name means “he has judged”.
 
 ## In the land of Bāshān
 
-Shāfāt is the last of the four men placed at the head of Gād. His name is followed by two words: “*in Bāshān*” (*1 Chronicles* 5:12). These words say where Shāfāt lived, or else where all four leaders lived. The Hebrew allows both.
+Shāfāt is the last of the four men placed at the head of [[Gad-fils-de-Yaʿaqov|Gād]]. His name is followed by two words: “*in [[Bashan|Bāshān]]*” (*1 Chronicles* 5:12). These words say where Shāfāt lived, or else where all four leaders lived. The Hebrew allows both.
 
-The tribe occupied this land as far as Salkhāh, a town at the edge of the desert (*1 Chronicles* 5:11). Another [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] is much better known: he is the father of the **nāvīʾ** ʾĔlīshāʿ.
+The tribe occupied this land as far as [[Salkhah|Salkhāh]], a town at the edge of the desert (*1 Chronicles* 5:11). Another [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] is much better known: he is the father of the **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]].
 
 ## The same name
 

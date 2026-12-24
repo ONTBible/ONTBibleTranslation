@@ -1,0 +1,43 @@
+# Priskilla
+
+## 读音
+
+*PRI-skil-la*——重音在 *PRI*。
+
+- *r*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。
+- *s*：总是像“三”(sān)的 s，在词尾也要发出来。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Priskilla* / Πρίσκιλλα）。这是一个拉丁名字，是 *Priska*，“古老的”，的昵称。*使徒行传*叫她 Priskilla。[[Shaʾul-de-Tarsos|Shāʾūl]] 在他的信里叫她 Priska。
+
+## 她从 Rōmē 来
+
+Priskilla 是 [[Akulas]] 的 **ʾishshāh**。皇帝下令把所有的 [[Yehudah|Yəhūdīm]] 赶出 [[Rome|Rōmē]]，这对夫妇就在 [[Korinthos]] 安了家。[[Shaʾul-de-Tarsos|Shāʾūl]] 住在他们家，和他们一起干活：他们是做帐篷的（*使徒行传* 18:2-3）。后来他们一同动身。这对夫妇在 [[Efesos]] 停了下来。
+
+## 她教导一个有学问的人
+
+有一个从 [[Mitsrayim|Mitsřayim]] 的 [[Alexandreia]] 来的人，名叫 [[Apollos|Apollōs]]，到了 [[Efesos]]。他口才好，又熟读 [[Yisraʾel|Yisřāʾél]] 的经文。他讲论 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 的事，但只知道 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] 的浸水。
+
+Priskilla 和 [[Akulas]] 在会堂里听他讲。==他们把他接过来，更准确地给他讲解 **ʾĔlohīm** 的道路==（*使徒行传* 18:26）。后来 [[Apollos|Apollōs]] 动身去希腊，在那里大大帮助了门徒们。
+
+## 她的名字常常在前
+
+这对夫妇被提到六次，每次都在一起。六次里有四次，Priskilla 排在丈夫前面，这不合当时的习惯。教导 [[Apollos|Apollōs]] 的那一次就是这样。文本没有说为什么。
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] 问候“*Priska 和 [[Akulas]]*”，他们和他一同工作，也为他冒过生命危险（*罗马书* 16:3-4）。
+
+## 另见
+
+**ʾīsh**：[[Akulas]]。
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 4252。
+
+## Source
+
+— · *（没有希伯来古本为证）*
+
+这个名字只经由新约的希腊文传到我们手里：Πρίσκιλλα。

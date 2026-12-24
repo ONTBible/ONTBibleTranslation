@@ -6,11 +6,11 @@
 
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 The name is written (*Lèmèkh* / לֶמֶךְ), and its etymology slips away — the roots proposed remain conjectures. It is the same **shém** that [[Lamekh-fils-de-Metoushael|Lèmèkh]] bears, in the other line. The text does not comment on the meeting.
 
-But it is not the only one. The two lists also have a Ḥănōkh each (*Genesis* 4:17 and 5:18). And other names in them resemble each other: [[Qayin]] and Qénān, ʿĪřād and Yèřèd, Məthūshāʾél and [[Metoushelaḥ|Məthūshèlaḥ]]. ==The line of [[Shet|Shéth]] does not have names of its own kind: several sound like those of the other.==
+But it is not the only one. The two lists also have a Ḥănōkh each (*Genesis* 4:17 and 5:18). And other names in them resemble each other: [[Qayin]] and [[Qenan|Qénān]], [[ʿIrad|ʿĪřād]] and [[Yered|Yèřèd]], [[Metoushaʾel|Məthūshāʾél]] and [[Metoushelaḥ|Məthūshèlaḥ]]. ==The line of [[Shet|Shéth]] does not have names of its own kind: several sound like those of the other.==
 
 ## The one who names rest
 

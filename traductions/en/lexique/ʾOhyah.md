@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
 We read ʾOhyah (*ʾOhyah* / אוהיה) on pieces of leather in Aramaic, without vowels. ==How it was pronounced, no one knows.==
 
@@ -29,7 +29,7 @@ In *Daniel*, someone comes to explain the vision to the one who received it. Her
 
 ## See also
 
-His brother: [[Hahyah]] — or [[Ahyah]], depending on the vowels chosen.
+His brother: [[Hahyah]], whose name can also be read [[Ahyah]].
 
 Those from whom they come: the **ʿīřīn**, among them [[Shemiḥazah]].
 

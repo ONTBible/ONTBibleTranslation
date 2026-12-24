@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Bāřūkh* / בָּרוּךְ) — el participio pasivo de *bāřakh* (בָּרַךְ), que la ONT traduce por ==dotar==: transmitir una capacidad, y no pronunciar un deseo. *Bāřūkh* es ==el que ha sido dotado==. La misma palabra abre muchas frases — *bāřūkh* **YHWH** —, donde es a **YHWH** a quien se declara tal. Aquí, es un hombre quien la lleva.
 
 ## Lo que el corpus hace con él
 
-Es ==el escriba de [[Yirmeyahu|Yiřməyāhū]]==, *ha-soféř*, hijo de [[Néřiyyāhū]], hijo de Maḥséyāh (Jeremías 32:12; 36:32). Un hombre de lo escrito, en una ciudad que va a caer.
+Es ==el escriba de [[Yirmeyahu|Yiřməyāhū]]==, *ha-soféř*, hijo de [[Néřiyyāhū]], hijo de [[Maḥseyah|Maḥséyāh]] (Jeremías 32:12; 36:32). Un hombre de lo escrito, en una ciudad que va a caer.
 
-Un Səřāyāh, hijo de Néřiyyāh hijo de Maḥséyāh — la misma ascendencia, probablemente su hermano —, acompaña al rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] a [[Bāvèl]], y lleva también él ==un escrito de [[Yirmeyahu|Yiřməyāhū]]== (Jeremías 51:59-64).
+Un [[Serayah-fils-de-Neriyyah|Səřāyāh]], hijo de [[Neriyyahu|Néřiyyāh]] hijo de [[Maḥseyah|Maḥséyāh]] — la misma ascendencia, probablemente su hermano —, acompaña al rey [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] a [[Bāvèl]], y lleva también él ==un escrito de [[Yirmeyahu|Yiřməyāhū]]== (Jeremías 51:59-64).
 
 ### La escritura en la vasija
 
@@ -46,13 +46,13 @@ Después de la caída, lo acusan de haber puesto a [[Yirmeyahu|Yiřməyāhū]] c
 
 ## Lo que lleva su nombre
 
-El *Ḥăzōn Bāřūkh*, que la ONT coloca entre los **Nistāřōth**. Este libro pone bajo su nombre la lamentación después de la caída de la ciudad. Fue escrito mucho más tarde, en el siglo I de nuestra era o poco después, cuando Yəřūshālayim acababa de caer por segunda vez. Nos llega en siríaco.
+El *Ḥăzōn Bāřūkh*, que la ONT coloca entre los **Nistāřōth**. Este libro pone bajo su nombre la lamentación después de la caída de la ciudad. Fue escrito mucho más tarde, en el siglo I de nuestra era o poco después, cuando [[Yerushalayim|Yəřūshālayim]] acababa de caer por segunda vez. Nos llega en siríaco.
 
-Se conocen también dos bulas, esas bolitas de arcilla que sellaban un documento. El mismo sello imprimió en ellas ==«a Bèřèkhyāhū hijo de Néřiyyāhū, el escriba»==. Nadie sabe de dónde salen. En 2014, dos investigadores las juzgaron modernas; otros les respondieron, sin pretender demostrar que son auténticas. La ONT no se apoya en ellas.
+Se conocen también dos bulas, esas bolitas de arcilla que sellaban un documento. El mismo sello imprimió en ellas ==«a Bèřèkhyāhū hijo de [[Neriyyahu|Néřiyyāhū]], el escriba»==. Nadie sabe de dónde salen. En 2014, dos investigadores las juzgaron modernas; otros les respondieron, sin pretender demostrar que son auténticas. La ONT no se apoya en ellas.
 
 ## Otros que lo llevan
 
-El nombre vuelve después del exilio, en Nehemías: un Bāřūkh repara un tramo de muralla (Nehemías 3:20), un Bāřūkh sella el compromiso (Nehemías 10:7 (10:6)), y otro es el padre de un jefe de Yəřūshālayim (Nehemías 11:5).
+El nombre vuelve después del exilio, en Nehemías: un Bāřūkh repara un tramo de muralla (Nehemías 3:20), un Bāřūkh sella el compromiso (Nehemías 10:7 (10:6)), y otro es el padre de un jefe de [[Yerushalayim|Yəřūshālayim]] (Nehemías 11:5).
 
 ## Ver también
 
@@ -60,7 +60,7 @@ Aquel a quien sirve: [[Yirmeyahu|Yiřməyāhū]]. Su padre: [[Néřiyyāhū]].
 
 El rey que quema: [[Yehoyaqim|Yəhōyāqīm]].
 
-El que oye su lectura y la cuenta: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] hijo de Gəmařyāhū — ==otro distinto del **nāvīʾ** de ese nombre==, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū hijo de Yimlah]].
+El que oye su lectura y la cuenta: [[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]] hijo de [[Gemaryahu|Gəmařyāhū]] — ==otro distinto del **nāvīʾ** de ese nombre==, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū hijo de Yimlah]].
 
 ## El mismo nombre
 

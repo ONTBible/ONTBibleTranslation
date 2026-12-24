@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor».
 
 ## Un nombre que muchos llevan
 
-Hay muchos Ḥănanyāh en la Biblia. [[Ḥananyah-fils-de-ʿAzzur|Uno]] rompe el yugo de madera que Yiřməyāh llevaba al cuello (*Jeremías* 28:10). [[Ḥananyah-sar-de-la-forteresse|Otro]] manda la fortaleza de Yəřūshālayim después de la vuelta de Bāvèl (*Nehemías* 7:2). Este solo ha dejado su nombre. Es de la familia de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], segundo de cuatro hombres, después de [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]], y tomó mujer en otro pueblo (*Esdras* 10:28).
+Hay muchos Ḥănanyāh en la Biblia. [[Ḥananyah-fils-de-ʿAzzur|Uno]] rompe el yugo de madera que [[Yirmeyahu|Yiřməyāh]] llevaba al cuello (*Jeremías* 28:10). [[Ḥananyah-sar-de-la-forteresse|Otro]] manda la fortaleza de [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]] (*Nehemías* 7:2). Este solo ha dejado su nombre. Es de la familia de [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], segundo de cuatro hombres, después de [[Yehoḥanan-de-la-famille-de-Bevay|Yəhōḥānān]], y tomó mujer en otro pueblo (*Esdras* 10:28).
 
 ## El mismo nombre
 

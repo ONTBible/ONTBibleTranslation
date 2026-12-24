@@ -6,13 +6,13 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yaḥmay* / יַחְמַי). We do not know what this name means.
 
 ## A leader of whom only the name is left
 
-The lists of *1 Chronicles* go through the tribes and often give the number of men able to fight. For Yissākhāř, they begin with the sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay is the fourth, between [[Yeriʾel|Yəřīʾél]] and Yivsām (*1 Chronicles* 7:2). He is at the head of a house in this family. No one else has this name in the Bible.
+The lists of *1 Chronicles* go through the tribes and often give the number of men able to fight. For [[Yissakhar|Yissākhāř]], they begin with the sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]]. Yaḥmay is the fourth, between [[Yeriʾel|Yəřīʾél]] and [[Yivsam|Yivsām]] (*1 Chronicles* 7:2). He is at the head of a house in this family. No one else has this name in the Bible.
 
 ## See also
 

@@ -7,23 +7,23 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 En español se llama Caná de Galilea. El pueblo solo nos es conocido por el griego, *Kana*. Si lleva el mismo nombre que dos lugares del libro de *Josué*, *Qānāh* (קָנָה), viene de *qānèh* (קָנֶה), ==la caña==, la que crece al borde del agua. Es también la palabra de la caña de medir, y la de los ==brazos del candelabro del Mishkān== (*Éxodo* 25:31-32).
 
 ==No hay que confundirlo con *qānāh*, el verbo== — fundar y dominar. Las consonantes son las mismas, pero los diccionarios hacen de ellos ==dos palabras==.
 
-*De Gālīl* no es un adorno: ==distingue==. El libro de *Josué* conoce ya una Qānāh en el territorio de ʾĂshèř, cerca de [[Tsīdon]] (*Josué* 19:28), y un torrente de Qānāh entre [[ʾÈfřayim]] y [[Menashsheh|Mənashshèh]] (*Josué* 16:8 y 17:9). ==Ninguna es esta.==
+*De [[Galil|Gālīl]]* no es un adorno: ==distingue==. El libro de *Josué* conoce ya una Qānāh en el territorio de [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], cerca de [[Tsīdon]] (*Josué* 19:28), y un torrente de Qānāh entre [[ʾÈfřayim]] y [[Menashsheh|Mənashshèh]] (*Josué* 16:8 y 17:9). ==Ninguna es esta.==
 
 ## El pueblo
 
-Un pueblo de las colinas del bajo [[Gālīl]], al septentrión de [[Natsrat|Nātsəřath]]. ==Dos lugares se disputan su nombre==: Kafr Kanna, donde se muestra desde hace siglos la iglesia de las bodas, y Khirbet Qana, una colina en ruinas más lejos hacia el septentrión, donde se ha excavado un pueblo judío del tiempo de los romanos. La ONT no decide. Es el pueblo de Nəthanʾél, el que preguntaba si de [[Natsrat|Nātsəřath]] podía salir algo bueno (*Juan* 21:2).
+Una aldea de las colinas del bajo [[Gālīl]], al septentrión de [[Natsrat|Nātsəřath]]. ==Dos lugares se disputan su nombre==: Kafr Kanna, donde se muestra desde hace siglos la iglesia de las bodas, y Khirbet Qana, una colina en ruinas más lejos hacia el septentrión, donde se ha excavado una aldea judía del tiempo de los romanos. La ONT no decide. Es la aldea de [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] (*Juan* 21:2), el que preguntaba si de [[Natsrat|Nātsəřath]] podía salir algo bueno (*Juan* 1:46).
 
 ### Las bodas
 
 Se celebran allí unas bodas. La madre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está allí, y él también, con los suyos. ==El vino llega a faltar== — un apuro para la casa que recibe.
 
-Hay allí seis tinajas de piedra, ==«para la purificación de los Yəhūdīm»==. De piedra, porque la piedra ==no recibe la impureza==, a diferencia de la arcilla: el agua que guarda puede servir para purificarse. Las excavaciones del país han devuelto muchas de esas vasijas de piedra, talladas en el tiempo mismo del relato. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice: «llenen de agua las tinajas». Las llenan hasta el borde. «Saquen ahora, y llévenle al encargado del banquete.»
+Hay allí seis tinajas de piedra, ==«para la purificación de los [[Yehudah|Yəhūdīm]]»==. De piedra, porque la piedra ==no recibe la impureza==, a diferencia de la arcilla: el agua que guarda puede servir para purificarse. Las excavaciones del país han devuelto muchas de esas vasijas de piedra, talladas en el tiempo mismo del relato. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice: «llenen de agua las tinajas». Las llenan hasta el borde. «Saquen ahora, y llévenle al encargado del banquete.»
 
 Este prueba, ignora de dónde viene aquello, y llama al esposo: ==«todo el mundo sirve primero el vino bueno; tú has guardado el bueno hasta ahora.»== *Juan* concluye: ==«este fue el comienzo de las señales»==, y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] manifestó allí su **kāvōd** (*Juan* 2:1-11).
 

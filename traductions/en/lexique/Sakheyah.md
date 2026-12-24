@@ -8,13 +8,13 @@
 - *khuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Sākhəyāh* / שָׂכְיָה). We do not know what this name means. It is written only once in the Bible.
 
 ## Between two brothers
 
-Sākhəyāh is named between [[Yeʿuts|Yəʿūts]] and [[Mirmah|Miřmāh]] (*1 Chronicles* 8:10). Their father, of the tribe of Binyāmin, has settled in the countryside of Mōʾāv. That is where his sons grow up, far from the towns of their tribe. Yet the list counts them with Binyāmin: the family follows the father, wherever he lives.
+Sākhəyāh is named between [[Yeʿuts|Yəʿūts]] and [[Mirmah|Miřmāh]] (*1 Chronicles* 8:10). Their father, of the tribe of [[Binyamin|Binyāmin]], has settled in the countryside of [[Moʾav|Mōʾāv]]. That is where his sons grow up, far from the towns of their tribe. Yet the list counts them with [[Binyamin|Binyāmin]]: the family follows the father, wherever he lives.
 
 ## See also
 

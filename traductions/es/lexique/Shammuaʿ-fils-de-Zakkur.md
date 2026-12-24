@@ -10,15 +10,15 @@
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shammūaʿ* / שַׁמּוּעַ). Se reconocen en él las letras del verbo *shāmaʿ*, oír. El sentido exacto del nombre no es seguro.
 
 ## El primero de la lista
 
-**YHWH** dice a Moshèh que envíe hombres a ver el país de Kənaʿan antes de que el pueblo entre en él. Hace falta uno por tribu, y cada uno debe ser un jefe.
+**YHWH** dice a [[Mosheh|Moshèh]] que envíe hombres a ver el país de [[Kenaʿan|Kənaʿan]] antes de que el pueblo entre en él. Hace falta uno por tribu, y cada uno debe ser un jefe.
 
-La lista empieza por la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]], el primogénito de los hijos de Yisřāʾél. Ella ha elegido a Shammūaʿ (*Números* 13:4). Parte del desierto de Pāʾřān con once compañeros y camina cuarenta días. A su vuelta, es de los que desaconsejan entrar en el país: solo Kālév y Yəhōshuaʿ dicen lo contrario.
+La lista empieza por la tribu de [[Reʾuven|Řəʾūvén]], el primogénito de los hijos de [[Yisraʾel|Yisřāʾél]]. Ella ha elegido a Shammūaʿ (*Números* 13:4). Parte del desierto de [[Paʾran|Pāʾřān]] con once compañeros y camina cuarenta días. A su vuelta, es de los que desaconsejan entrar en el país: solo [[Kalev|Kālév]] y [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dicen lo contrario.
 
 ## Ver también
 

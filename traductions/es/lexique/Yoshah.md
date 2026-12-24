@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yōshāh* / יוֹשָׁה). No se sabe con exactitud qué significa este nombre.
 
@@ -15,7 +15,7 @@
 
 Yōshāh, hijo de [[ʾAmatsyah-pere-de-Yoshah|ʾĂmatsyāh]], es de aquellos a quienes el texto llama «*los que vinieron por sus nombres, jefes en sus familias*» (*1 Crónicas* 4:34 y 4:38). Había, pues, un registro, y Yōshāh estaba escrito en él.
 
-Estos jefes de Shimʿōn buscaban hierba para sus rebaños. Tomaron por la fuerza un valle cerca de Gədoř y se instalaron allí, «*porque había allí pasto para su rebaño*» (*1 Crónicas* 4:41).
+Estos jefes de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] buscaban hierba para sus rebaños. Tomaron por la fuerza un valle cerca de [[Gedor-ville-de-Yehudah|Gədoř]] y se instalaron allí, «*porque había allí pasto para su rebaño*» (*1 Crónicas* 4:41).
 
 ## Ver también
 

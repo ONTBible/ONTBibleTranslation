@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīnoʿam* / אֲחִינֹעַם). The name means “my brother is sweetness”, in the sense of what is pleasant.
 
 ## The first wife of a mèlèkh
 
-ʾĂḥīnoʿam is the **ʾishshāh** of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of Yisřāʾél (*1 Samuel* 14:50). The verse before mentions three sons and two daughters of Shāʾūl. She is named right after them. So she is taken to be their mother, even if the text does not write it in so many words.
+ʾĂḥīnoʿam is the **ʾishshāh** of [[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*1 Samuel* 14:50). The verse before mentions three sons and two daughters of [[Shaʾul-fils-de-Qish|Shāʾūl]]. She is named right after them. So she is taken to be their mother, even if the text does not write it in so many words.
 
-We never see her act. Another ʾĂḥīnoʿam, who came from Yizřəʿèʾl, will be the **ʾishshāh** of Dāwid.
+We never see her act. Another [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], who came from Yizřəʿèʾl, will be the **ʾishshāh** of [[Dawid|Dāwid]].
 
 ## See also
 

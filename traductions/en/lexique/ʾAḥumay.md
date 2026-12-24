@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥūmay* / אֲחוּמַי). We do not know what this name means. It is read only once in the Bible.
 
 ## A family of Tsořʿāh
 
-ʾĂḥūmay and his brother [[Lahad|Lāhad]] are sons of [[Yaḥat-fils-de-Reʾayah|Yaḥath]], in the tribe of Yəhūdāh. The verse concludes: “*these are the families of the Tsāřəʿāthī*”, that is, of the people of Tsořʿāh (*1 Chronicles* 4:2).
+ʾĂḥūmay and his brother [[Lahad|Lāhad]] are sons of [[Yaḥat-fils-de-Reʾayah|Yaḥath]], in the tribe of [[Yehudah|Yəhūdāh]]. The verse concludes: “*these are the families of the [[Tsorʿah|Tsāřəʿāthī]]*”, that is, of the people of [[Tsorʿah|Tsořʿāh]] (*1 Chronicles* 4:2).
 
-Tsořʿāh is a village in the low hills, in the west. It is where Mānōaḥ came from, the father of Shimshōn, the man of immense strength (*Judges* 13:2). So the list ties a village to a family.
+[[Tsorʿah|Tsořʿāh]] is a village in the low hills, in the west. It is where [[Manoaḥ|Mānōaḥ]] came from, the father of [[Shimshon|Shimshōn]], the man of immense strength (*Judges* 13:2). So the list ties a village to a family.
 
 ## See also
 

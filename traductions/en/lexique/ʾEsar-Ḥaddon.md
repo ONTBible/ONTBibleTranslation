@@ -11,19 +11,19 @@
 - *n*: clearly sounded: say *oh*, then *n*.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*ʾÉsař-Ḥaddōn* / אֵסַר־חַדּוֹן). We do not know what this name means. It comes from the language of ʾAshshūř.
+(*ʾÉsař-Ḥaddōn* / אֵסַר־חַדּוֹן). We do not know what this name means. It comes from the language of [[ʾAssur|ʾAshshūř]].
 
 ## Mèlèkh after a murder
 
-[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** of ʾAshshūř, is killed by two of his sons in the temple of his god. The murderers flee. Then “*ʾÉsař-Ḥaddōn, his son, reigned in his place*” (*2 Kings* 19:37). The text does not say whether he had a part in the affair. *Isaiah* 37:38 repeats the sentence.
+[[Sanḥeriv|Sanḥéřīv]], **mèlèkh** of [[ʾAssur|ʾAshshūř]], is killed by two of his sons in the temple of his god. The murderers flee. Then “*ʾÉsař-Ḥaddōn, his son, reigned in his place*” (*2 Kings* 19:37). The text does not say whether he had a part in the affair. *Isaiah* 37:38 repeats the sentence.
 
 ## People still speak of him much later
 
-Years have passed. The people of Yəhūdāh have come back from Bāvèl and are rebuilding the temple. Some neighbors come to [[Zerubbavel|Zəřubbāvèl]] and offer their help.
+Years have passed. The people of [[Yehudah|Yəhūdāh]] have come back from [[Bavel|Bāvèl]] and are rebuilding the temple. Some neighbors come to [[Zerubbavel|Zəřubbāvèl]] and offer their help.
 
-They say that they seek the same **ʾĔlohīm** and have offered him sacrifices “*since the days of ʾÉsař-Ḥaddōn, **mèlèkh** of ʾAshshūř, who brought us up here*” (*Ezra* 4:2). In this way we learn something that the book of *Kings* did not say: ==ʾÉsař-Ḥaddōn moved people from one country to another and settled them there.==
+They say that they seek the same **ʾĔlohīm** and have offered him sacrifices “*since the days of ʾÉsař-Ḥaddōn, **mèlèkh** of [[ʾAssur|ʾAshshūř]], who brought us up here*” (*Ezra* 4:2). In this way we learn something that the book of *Kings* did not say: ==ʾÉsař-Ḥaddōn moved people from one country to another and settled them there.==
 
 Their offer is refused (*Ezra* 4:3).
 

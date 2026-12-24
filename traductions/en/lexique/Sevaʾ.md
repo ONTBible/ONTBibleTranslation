@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Səvāʾ* / סְבָא) is the first son of [[Koush|Kūsh]]. It is a people of the south, probably on ==the African shore of the Red Sea==. The Greek geographer Strabo knows of a port there called *Saba*. Flavius Josephus, for his part, was thinking of Meroe, further up the Nile.
 
@@ -18,9 +18,9 @@ Do not confuse it with [[Shevaʾ|Shəvāʾ]]. In Hebrew, the first letter change
 
 This verse is *Psalms* 72:10. It speaks of a just king, who saves the poor: “*the kings of* [[Shevaʾ|Shəvāʾ]] *and of Səvāʾ will present a gift*”. They come with their hands full.
 
-*Isaiah* names them twice. In 43:3, **YHWH** says to Yisřāʾél: “*I gave Mitsřayim for your ransom, Kūsh and Səvāʾ in your place*”. In 45:14, we see them at last: “*the Səvāʾīm, men of tall stature*”.
+*Isaiah* names them twice. In 43:3, **YHWH** says to [[Yisraʾel|Yisřāʾél]]: “*I gave [[Mitsrayim|Mitsřayim]] for your ransom, [[Koush|Kūsh]] and Səvāʾ in your place*”. In 45:14, we see them at last: “*the Səvāʾīm, men of tall stature*”.
 
-==In *Isaiah*, both times, Egypt and [[Koush|Kūsh]] are named with it.== That is a good reason to look for this people in Africa.
+==In *Isaiah*, both times, [[Mitsrayim|Mitsřayim]] and [[Koush|Kūsh]] are named with it.== That is a good reason to look for this people in Africa.
 
 ## See also
 

@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
-(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) is a name from Bāvèl. It begins with that of Néřgal, the god of war and death. The rest probably asks this god to protect the king.
+(*Néřgal Shařʾètsèř* / נֵרְגַּל שַׁרְאֶצֶר) is a name from [[Bavel|Bāvèl]]. It begins with that of [[Nergal|Néřgal]], the god of war and death. The rest probably asks this god to protect the king.
 
 ## The first on the list
 
-When Yəřūshālayim falls, the leaders of Bāvèl take their places at the Middle Gate. Néřgal Shařʾètsèř is named first (*Jeremiah* 39:3).
+When [[Yerushalayim|Yəřūshālayim]] falls, the leaders of [[Bavel|Bāvèl]] take their places at the Middle Gate. Néřgal Shařʾètsèř is named first (*Jeremiah* 39:3).
 
 The same name comes back at the end of the list, with a title: řav-māg. Were there two men of the same name, or only one, written twice? The verse can be read both ways.
 

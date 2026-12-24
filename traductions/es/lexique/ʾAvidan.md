@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīdān* / אֲבִידָן). El nombre significa «mi padre es juez».
 
 ## A la cabeza de Binyāmin
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] es el hijo más joven de Yisřāʾél. Su tribu es una de las menos numerosas del campamento: 35 400 hombres. ʾĂvīdān es su jefe (*Números* 1:11).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] es el hijo más joven de [[Yisraʾel|Yisřāʾél]]. Su tribu es una de las menos numerosas del campamento: 35 400 hombres. ʾĂvīdān es su jefe (*Números* 1:11).
 
-La instala al occidente, con ʾÈfřayim y Mənashshèh (*Números* 2:22). Estas tres tribus son de la misma rama: Binyāmin y Yōséf, el padre de los otros dos, son los dos hijos de Řāḥél.
+La instala al occidente, con [[ʾEfrayim|ʾÈfřayim]] y [[Menashsheh|Mənashshèh]] (*Números* 2:22). Estas tres tribus son de la misma rama: [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] y [[Yosef-fils-de-Yaʿaqov|Yōséf]], el padre de los otros dos, son los dos hijos de [[Raḥel|Řāḥél]].
 
 ## Un rebaño ante el altar
 
@@ -24,7 +24,7 @@ El noveno día, ʾĂvīdān trae sus animales (*Números* 7:60). Un novillo, un 
 
 Quedan dos bueyes, cinco carneros, cinco machos cabríos y cinco corderos, para una comida compartida (*Números* 7:65). Todos los jefes dan el mismo número de animales, sea grande o pequeña su tribu.
 
-En la partida del Sīnay, ʾĂvīdān marcha con la tropa del occidente (*Números* 10:24).
+En la partida del [[Sinai|Sīnay]], ʾĂvīdān marcha con la tropa del occidente (*Números* 10:24).
 
 ## Ver también
 

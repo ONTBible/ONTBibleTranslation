@@ -8,15 +8,15 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāqīm* / אֶלְיָקִים) significa «Dios pone en pie».
 
 ## Las siete trompetas
 
-Los dos cortejos han dado la vuelta a Yəřūshālayim por lo alto de la muralla, cada uno por su lado. Se reúnen en la casa de Dios. Allí hay siete **kohănīm** con trompetas, y ʾÈlyāqīm es el primero nombrado (*Nehemías* 12:41).
+Los dos cortejos han dado la vuelta a [[Yerushalayim|Yəřūshālayim]] por lo alto de la muralla, cada uno por su lado. Se reúnen en la casa de Dios. Allí hay siete **kohănīm** con trompetas, y ʾÈlyāqīm es el primero nombrado (*Nehemías* 12:41).
 
-Su nombre le va bien a ese día: se celebra una muralla que estaba por tierra y que se ha vuelto a poner en pie. [[ʾElyaqim|Otro ʾÈlyāqīm]] era el encargado del palacio en tiempos del rey Ḥizqiyyāhū (*2 Reyes* 18:18).
+Su nombre le va bien a ese día: se celebra una muralla que estaba por tierra y que se ha vuelto a poner en pie. [[ʾElyaqim|Otro ʾÈlyāqīm]] era el encargado del palacio en tiempos del rey [[Ḥizqiyyahu|Ḥizqiyyāhū]] (*2 Reyes* 18:18).
 
 ## El mismo nombre
 

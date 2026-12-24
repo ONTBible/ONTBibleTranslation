@@ -9,15 +9,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzūvāh* / עֲזוּבָה). En hebreo, esta palabra significa «abandono»: se dice de un lugar que sus habitantes han dejado. El texto no explica este nombre.
 
 ## Ella muere, y la familia continúa
 
-ʿĂzūvāh es la **ʾishshāh** de [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de Ḥètsřōn. Tres hijos se nombran después de ella (*1 Crónicas* 2:18).
+ʿĂzūvāh es la **ʾishshāh** de [[Kalev-fils-de-Ḥetsron|Kālév]], hijo de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]]. Tres hijos se nombran después de ella (*1 Crónicas* 2:18).
 
-Las listas de familias rara vez dicen cuándo muere una mujer. De ella, está escrito: «*ʿĂzūvāh murió, y Kālév tomó para sí a ʾÈfřāth*» (*1 Crónicas* 2:19). De esa segunda unión nace [[Ḥur-de-Yehudah|Ḥūř]]. Es su linaje el que el texto sigue después, y no el de los hijos de ʿĂzūvāh.
+Las listas de familias rara vez dicen cuándo muere una mujer. De ella, está escrito: «*ʿĂzūvāh murió, y [[Kalev-fils-de-Ḥetsron|Kālév]] tomó para sí a [[ʾEfratah|ʾÈfřāth]]*» (*1 Crónicas* 2:19). De esa segunda unión nace [[Ḥur-de-Yehudah|Ḥūř]]. Es su linaje el que el texto sigue después, y no el de los hijos de ʿĂzūvāh.
 
 ## Ver también
 

@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Gishpāʾ* / גִּשְׁפָּא). We do not know what this name means. No one else bears it in the Bible.
 
 ## On the hill of ʿOfèl
 
-In the sanctuary there are servants called the *nəthīnīm*, “the given ones”: Dāwid and his **sāřīm**, his high officials, had given them to the Ləwiyyim to help them (*Ezra* 8:20). In Nəḥèmyāh's time, they live on ʿOfèl, a quarter of Yəřūshālayim. Two men are at their head, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] and Gishpāʾ (*Nehemiah* 11:21).
+In the sanctuary there are servants called the [[Netinim|nəthīnīm]], “the given ones”: [[Dawid|Dāwid]] and his **sāřīm**, his high officials, had given them to the [[Lewi|Ləwiyyim]] to help them (*Ezra* 8:20). In [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]'s time, they live on [[ʿOfel|ʿOfèl]], a quarter of [[Yerushalayim|Yəřūshālayim]]. Two men are at their head, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] and Gishpāʾ (*Nehemiah* 11:21).
 
 ## How we know this
 

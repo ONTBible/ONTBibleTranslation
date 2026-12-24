@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾŪzay* / אוּזַי): no se sabe qué significa este nombre.
 

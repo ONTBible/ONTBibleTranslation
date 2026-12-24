@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). El nombre significa «*Yāh* ha ayudado». *Yāh* es una forma corta de **YHWH**.
 
 ## Un versículo de tres palabras
 
-En hebreo, su versículo cabe en tres palabras: «*Y los hijos de ʾÉthān: ʿĂzařyāh*» (*1 Crónicas* 2:8). El texto escribe «los hijos», en plural, y solo da uno.
+En hebreo, su versículo cabe en tres palabras: «*Y los hijos de [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]]: ʿĂzařyāh*» (*1 Crónicas* 2:8). El texto escribe «los hijos», en plural, y solo da uno.
 
-Es un bisnieto de Yəhūdāh, por [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] y Zèřaḥ. El versículo anterior habla de un pariente mucho más conocido, ʿĀkhāř, que tomó para sí bienes prohibidos. De ʿĂzařyāh, ninguna historia. La lista pasa enseguida a los hijos de Ḥètsřōn, la rama de donde vendrá Dāwid.
+Es un bisnieto de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], por [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]] y [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]. El versículo anterior habla de un pariente mucho más conocido, [[ʿAkhan|ʿĀkhāř]], que tomó para sí bienes prohibidos. De ʿĂzařyāh, ninguna historia. La lista pasa enseguida a los hijos de [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], la rama de donde vendrá [[Dawid|Dāwid]].
 
 ## Ver también
 

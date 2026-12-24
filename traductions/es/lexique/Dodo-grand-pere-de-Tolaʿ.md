@@ -4,15 +4,15 @@
 
 *do-DO* — el acento va en *DO*.
 
-## El shém
+## El **Shém**
 
 (*Dōdō* / דּוֹדוֹ). El nombre significa «su amado».
 
 ## Dos generaciones más arriba
 
-Un hombre se levanta para salvar a Yisřāʾél después de la muerte de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]. El libro de los *Jueces* lo presenta con su padre y su abuelo: «*Tōlāʿ, hijo de Pūʾāh, hijo de Dōdō*» (*Jueces* 10:1).
+Un hombre se levanta para salvar a [[Yisraʾel|Yisřāʾél]] después de la muerte de [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]]. El libro de los *Jueces* lo presenta con su padre y su abuelo: «[[Tolaʿ-fils-de-Puʾah|Tōlāʿ]]*, hijo de [[Puʾah-fils-de-Dodo|Pūʾāh]], hijo de Dōdō*» (*Jueces* 10:1).
 
-Dōdō es ese abuelo. Es de la tribu de Yissākhāř. El versículo no dice nada más de él, y su nombre solo está escrito allí. Dos combatientes de tiempos de Dāwid tienen un padre que se llama también Dōdō.
+Dōdō es ese abuelo. Es de la tribu de [[Yissakhar|Yissākhāř]]. El versículo no dice nada más de él, y su nombre solo está escrito allí. Dos combatientes de tiempos de [[Dawid|Dāwid]] tienen un padre que se llama también Dōdō.
 
 ## Ver también
 

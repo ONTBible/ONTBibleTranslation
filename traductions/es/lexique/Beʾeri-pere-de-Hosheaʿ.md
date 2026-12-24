@@ -8,15 +8,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Bəʾéřī* / בְּאֵרִי). El nombre significa «mi pozo».
 
 ## Un nombre antes de cuatro reyes
 
-Bəʾéřī es el padre de [[Hosheaʿ|Hōshéaʿ]]. Solo se lo encuentra en la primera línea del libro de su hijo: «*Palabra de YHWH que fue a Hōshéaʿ, hijo de Bəʾéřī*» (*Oseas* 1:1).
+Bəʾéřī es el padre de [[Hosheaʿ|Hōshéaʿ]]. Solo se lo encuentra en la primera línea del libro de su hijo: «*Palabra de YHWH que fue a [[Hosheaʿ|Hōshéaʿ]], hijo de Bəʾéřī*» (*Oseas* 1:1).
 
-El versículo da luego la época. Cuatro **məlākhīm**, cuatro reyes, se suceden en Yəhūdāh, y [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], hijo de Yōʾāsh, reina en Yisřāʾél. El texto no dice ni la ciudad de Bəʾéřī ni su oficio.
+El versículo da luego la época. Cuatro **məlākhīm**, cuatro reyes, se suceden en [[Yehudah|Yəhūdāh]], y [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], reina en [[Yisraʾel|Yisřāʾél]]. El texto no dice ni la ciudad de Bəʾéřī ni su oficio.
 
 ## Ver también
 

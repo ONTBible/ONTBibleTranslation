@@ -8,13 +8,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yaʿăsīʾél* / יַעֲשִׂיאֵל) reúne el verbo *ʿāsāh*, hacer, y **ʾÉl**, Dios: «Dios hace».
 
 ## ¿El hijo del antiguo enemigo?
 
-Yaʿăsīʾél, «*hijo de ʾAvnéř*», es el jefe de la tribu de Binyāmin (*1 Crónicas* 27:21). Enseguida se piensa en el gran [[ʾAvner|ʾAvnéř]]. Era de esa tribu, y mandaba el ejército de Shāʾūl contra Dāwid. Acabó haciendo la paz con él, y luego Yōʾāv lo mató. Si de verdad es su padre, Dāwid dio un cargo al hijo de su antiguo adversario. El versículo no lo precisa.
+Yaʿăsīʾél, «*hijo de [[ʾAvner|ʾAvnéř]]*», es el jefe de la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 27:21). Enseguida se piensa en el gran [[ʾAvner|ʾAvnéř]]. Era de esa tribu, y mandaba el ejército de [[Shaʾul-fils-de-Qish|Shāʾūl]] contra [[Dawid|Dāwid]]. Acabó haciendo la paz con él, y luego [[Yoʾav|Yōʾāv]] lo mató. Si de verdad es su padre, [[Dawid|Dāwid]] dio un cargo al hijo de su antiguo adversario. El versículo no lo precisa.
 
 ## Ver también
 

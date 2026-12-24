@@ -8,13 +8,13 @@
 - *nuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yivnəyāh* / יִבְנְיָה). The name means “Yāh builds”. *Yāh* is a short form of **YHWH**.
 
 ## A name that suits the moment
 
-Yivnəyāh lives in Yəřūshālayim after the return from Bāvèl. It is the time when the walls and the houses are being raised again. By chance, his name speaks of building. He is the head of a family in the tribe of Binyāmin, and his father is [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1 Chronicles* 9:8).
+Yivnəyāh lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]]. It is the time when the walls and the houses are being raised again. By chance, his name speaks of building. He is the head of a family in the tribe of [[Binyamin|Binyāmin]], and his father is [[Yeroḥam-pere-de-Yivneyah|Yəřoḥām]] (*1 Chronicles* 9:8).
 
 At the end of the same verse, an almost identical name, [[Yivniyyah|Yivniyyāh]], is that of an ancestor of another family.
 

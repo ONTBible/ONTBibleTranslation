@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿĀnéř* / עָנֵר), uno de los tres aliados de [[ʾAvřām]]. No se sabe qué significa su nombre, y los textos antiguos no lo escriben todos igual: un rollo de Qumrán lo llama *Arnem*.
 
 ## Aliados en el país
 
-Es hermano de [[Mamřéʾ]] el [[ʾĔmořī]] y de [[ʾÈshkol]]. El texto los llama *baʿălé vəřīth ʾAvřām*: ==los que están ligados a [[ʾAvřām]] por una **bəřīth**== (*Génesis* 14:13).
+Es hermano de [[Mamřéʾ]] el [[ʾĔmořī]] y de [[ʾÈshkol]]. El texto los llama *baʿălé vəřīth [[ʾAvram|ʾAvřām]]*: ==los que están ligados a [[ʾAvřām]] por una **bəřīth**== (*Génesis* 14:13).
 
 Detente un segundo en esto. [[ʾAvřām]] ha recibido la promesa de un país, y ese país está habitado. Sin embargo, no vive en él como enemigo. Tiene vecinos, se ha comprometido con ellos, y cuando parte de noche a liberar a [[Lōt]], ==esos vecinos marchan con él==.
 

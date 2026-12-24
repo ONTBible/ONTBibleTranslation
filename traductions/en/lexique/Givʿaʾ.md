@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Givʿāʾ* / גִּבְעָא). The name means “hill”.
 
 ## Probably a village
 
-[[Shewaʾ|Shəwāʾ]] is called “*father of Makhbénāh and father of Givʿāʾ*” (*1 Chronicles* 2:49). We could read it as the name of a daughter. But in this chapter, “father of” very often introduces a place.
+[[Shewaʾ|Shəwāʾ]] is called “*father of [[Makhbenah|Makhbénāh]] and father of Givʿāʾ*” (*1 Chronicles* 2:49). We could read it as the name of a daughter. But in this chapter, “father of” very often introduces a place.
 
-A town of Yəhūdāh is called Givʿāh, “the hill”, in the same group as Māʿōn and Zīf (*Joshua* 15:55-57). The neighboring names in the list come from this part of the country. So Givʿāʾ is likely this village, which Shəwāʾ is thought to have founded.
+A town of [[Yehudah|Yəhūdāh]] is called [[Givʿah-ville-de-Yehudah|Givʿāh]], “the hill”, in the same group as [[Maʿon-fils-de-Shammay|Māʿōn]] and [[Zif|Zīf]] (*Joshua* 15:55-57). The neighboring names in the list come from this part of the country. So Givʿāʾ is likely this village, which [[Shewaʾ|Shəwāʾ]] is thought to have founded.
 
 ## See also
 

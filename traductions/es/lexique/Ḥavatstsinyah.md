@@ -11,15 +11,15 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥăvatstsinyāh* / חֲבַצִּנְיָה). No se sabe qué significa este nombre.
 
 ## Una familia que vive en tiendas
 
-Ḥăvatstsinyāh pertenece al clan de los Řékhāvīm. Descienden de [[Rekhav-pere-de-Yehonadav|Řékhāv]], y su antepasado Yōnādāv les dejó una regla: nada de vino, nada de casas, nada de campos ni de viñas. Viven en tiendas.
+Ḥăvatstsinyāh pertenece al clan de los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]]. Descienden de [[Rekhav-pere-de-Yehonadav|Řékhāv]], y su antepasado [[Yehonadav|Yōnādāv]] les dejó una regla: nada de vino, nada de casas, nada de campos ni de viñas. Viven en tiendas.
 
-El ejército de Bāvèl los empujó a refugiarse en Yəřūshālayim. Su nieto [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] es entonces el hombre a quien Yiřməyāhū va a buscar, con toda la familia (*Jeremías* 35:3).
+El ejército de [[Bavel|Bāvèl]] los empujó a refugiarse en [[Yerushalayim|Yəřūshālayim]]. Su nieto [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|Yaʾăzanyāh]] es entonces el hombre a quien [[Yirmeyahu|Yiřməyāhū]] va a buscar, con toda la familia (*Jeremías* 35:3).
 
 ## Ver también
 

@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Pilḥāʾ* / פִּלְחָא) looks like *pèlaḥ*, a piece, a slice. It is the word used for a piece of fig cake (*1 Samuel* 30:12).
 

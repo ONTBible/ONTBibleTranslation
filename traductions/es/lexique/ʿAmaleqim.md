@@ -8,7 +8,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 No se sabe qué significa (*ʿĂmāléq* / עֲמָלֵק). La palabra no tiene una raíz hebrea segura, y la Biblia no explica este nombre.
 
@@ -16,23 +16,23 @@ Filón de Alejandría, en el siglo I, lo entendía como «el pueblo que lame». 
 
 ## El pueblo de lo seco
 
-Lo que se sabe tiene que ver con el país. Los exploradores enviados por [[Mosheh]] lo dicen en Números 13:29, «*ʿĂmāléq habita en el país del mediodía*». Es ==el Néguev y el desierto que lo sigue==, entre [[Kenaʿan|Kənaʿan]] y [[Mitsřayim]].
+Lo que se sabe tiene que ver con el país. Los exploradores enviados por [[Mosheh|Moshèh]] lo dicen en Números 13:29, «[[ʿAmaleq|ʿĂmāléq]] *habita en el país del mediodía*». Es ==el Néguev y el desierto que lo sigue==, entre [[Kenaʿan|Kənaʿan]] y [[Mitsřayim]].
 
-Son sobre todo gente de rebaños y de golpes de mano. Suben con sus camellos y sus tiendas cuando las cosechas de Yisřāʾél están maduras, y no dejan nada tras de sí (Jueces 6:3-5). Pero tienen también una ciudad, que el rey Shāʾūl viene a atacar (1 Samuel 15:5).
+Son sobre todo gente de rebaños y de golpes de mano. Suben con sus camellos y sus tiendas cuando las cosechas de [[Yisraʾel|Yisřāʾél]] están maduras, y no dejan nada tras de sí (Jueces 6:3-5). Pero tienen también una ciudad, que el rey [[Shaʾul-fils-de-Qish|Shāʾūl]] viene a atacar (1 Samuel 15:5).
 
 ## Un nombre que llega demasiado pronto
 
 En Génesis 14:7, [[Kedorlaʿomer|Kədořlāʿomèř]] golpea «*todo el campo de los ʿĂmāléqīm*». Ahora bien, ==a la hora del relato, este pueblo no existe todavía==.
 
-ʿĂmāléq es nieto de ʿÉsāw (Génesis 36:12), que es a su vez nieto de [[ʾAvřām]]. Y ese día, [[ʾAvřām]] no tiene hijos.
+[[ʿAmaleq|ʿĂmāléq]] es nieto de [[ʿEsaw|ʿÉsāw]] (Génesis 36:12), que es a su vez nieto de [[ʾAvřām]]. Y ese día, [[ʾAvřām]] no tiene hijos.
 
-Los antiguos lectores lo habían visto. Rashi, en el siglo XI, lo escribe en una línea: ʿĂmāléq no había nacido todavía, ==se lo nombra por lo que vendrá==. El narrador habla a sus lectores con los nombres que conocen, como se diría de un viajero romano que «cruzó Andalucía».
+Los antiguos lectores lo habían visto. Rashi, en el siglo XI, lo escribe en una línea: [[ʿAmaleq|ʿĂmāléq]] no había nacido todavía, ==se lo nombra por lo que vendrá==. El narrador habla a sus lectores con los nombres que conocen, como se diría de un viajero romano que «cruzó Andalucía».
 
 ## En qué se convertirán
 
-En el Génesis son solo una etapa. Pero viven ==en el camino por donde se saldrá de Mitsřayim==.
+En el Génesis son solo una etapa. Pero viven ==en el camino por donde se saldrá de [[Mitsrayim|Mitsřayim]]==.
 
-Cuando Yisřāʾél acaba de cruzar el mar, son los primeros en atacarlo, en Řəfīdīm (Éxodo 17:8). El Deuteronomio dice cómo: cortaron ==la cola de la columna==, a los rezagados, «*cuando estabas agotado y sin fuerzas*» (Deuteronomio 25:18). El verbo está sacado de la palabra «cola».
+Cuando [[Yisraʾel|Yisřāʾél]] acaba de cruzar el mar, son los primeros en atacarlo, en [[Refidim|Řəfīdīm]] (Éxodo 17:8). El Deuteronomio dice cómo: cortaron ==la cola de la columna==, a los rezagados, «*cuando estabas agotado y sin fuerzas*» (Deuteronomio 25:18). El verbo está sacado de la palabra «cola».
 
 ## Ver también
 

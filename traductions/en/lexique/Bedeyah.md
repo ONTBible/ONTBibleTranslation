@@ -7,13 +7,13 @@
 - *duh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bédəyāh* / בֵּדְיָה) ends with Yāh, a short form of **YHWH**. We do not know what the beginning means.
 
 ## Between two names
 
-A verse of three words, and they are three names: [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]], Bédəyāh, [[Keluhu|Kəlūhū]] (*Ezra* 10:35). Bédəyāh is the fifth of the twenty-seven men of Bānī who married foreign women. No one else bears this name in the Bible. It looks very much like the name of his neighbor Bənāyāh: in Hebrew, a single letter separates them.
+A verse of three words, and they are three names: [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]], Bédəyāh, [[Keluhu|Kəlūhū]] (*Ezra* 10:35). Bédəyāh is the fifth of the twenty-seven men of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] who married foreign women. No one else bears this name in the Bible. It looks very much like the name of his neighbor [[Benayah-de-la-seconde-famille-de-Bani|Bənāyāh]]: in Hebrew, a single letter separates them.
 
 ## How we know this
 

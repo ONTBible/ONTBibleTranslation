@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾAřd* / אַרְדְּ). We do not know what this name means.
 
 ## The last of the ten
 
-[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the youngest son of Yaʿăqov. Yet *Genesis* gives him ten sons at the departure for Mitsřayim, more than any of his brothers. ʾAřd closes the list (*Genesis* 46:21).
+[[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is the youngest son of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. Yet *Genesis* gives him ten sons at the departure for [[Mitsrayim|Mitsřayim]], more than any of his brothers. ʾAřd closes the list (*Genesis* 46:21).
 
-On the banks of the Yařdén, an [[ʾArd-fils-de-Belaʿ|ʾAřd]] is counted among the sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*Numbers* 26:40). He would then be a grandson of Binyāmin. Is he the same man, listed differently, or a nephew who bears his uncle's name? The text does not say.
+On the banks of the [[Yarden|Yařdén]], an [[ʾArd-fils-de-Belaʿ|ʾAřd]] is counted among the sons of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*Numbers* 26:40). He would then be a grandson of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]. Is he the same man, listed differently, or a nephew who bears his uncle's name? The text does not say.
 
 ## See also
 

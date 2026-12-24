@@ -7,15 +7,15 @@
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Sōsthenēs* / Σωσθένης) es un nombre griego. Reúne la idea de estar a salvo y *sthenos*, la fuerza: «de fuerza segura».
 
 ## Golpeado ante el tribunal
 
-En Korinthos, unos Yəhūdīm, hombres del pueblo de Yisřāʾél, arrastran a [[Shaʾul-de-Tarsos|Shāʾūl]] ante el gobernador, [[Gallion|Galliōn]]. Este se niega a juzgar y los echa. Entonces «*todos*» agarran a Sōsthenēs, el jefe de la sinagoga, y lo golpean allí mismo (*Hechos de los Apóstoles* 18:17). El texto no dice quiénes son esos «todos», ni por qué lo golpean. Galliōn deja hacer.
+En [[Korinthos]], unos [[Yehudah|Yəhūdīm]], hombres del pueblo de [[Yisraʾel|Yisřāʾél]], arrastran a [[Shaʾul-de-Tarsos|Shāʾūl]] ante el gobernador, [[Gallion|Galliōn]]. Este se niega a juzgar y los echa. Entonces «*todos*» agarran a Sōsthenēs, el jefe de la sinagoga, y lo golpean allí mismo (*Hechos de los Apóstoles* 18:17). El texto no dice quiénes son esos «todos», ni por qué lo golpean. [[Gallion|Galliōn]] deja hacer.
 
-Más tarde, Shāʾūl escribe a Korinthos con un «*Sōsthenēs, el hermano*» (*1 Corintios* 1:1). Es quizá el mismo hombre, pasado al lado de Shāʾūl. Nada lo prueba.
+Más tarde, [[Shaʾul-de-Tarsos|Shāʾūl]] escribe a [[Korinthos]] con un «*Sōsthenēs, el hermano*» (*1 Corintios* 1:1). Es quizá el mismo hombre, pasado al lado de [[Shaʾul-de-Tarsos|Shāʾūl]]. Nada lo prueba.
 
 ## Cómo lo sabemos
 

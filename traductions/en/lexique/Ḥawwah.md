@@ -9,7 +9,7 @@
 - *h*: at the end of the word, it is silent.
 - *ww*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 *Ḥawwāh* (*Ḥawwāh* / חַוָּה) is the name that the **ʾĀdām** gives to his **ʾishshāh**. The text explains it itself:
 

@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʿÉlām* / עֵילָם) is ==Elam==, a land east of [[Shinʿāř]]. It took up the plain of Susa and the neighboring heights, in the southwest of today's Iran.
 
@@ -25,9 +25,9 @@ As early as *Genesis* 14:1, a king of Elam, [[Kedorlaʿomer|Kədořlāʿomèř]]
 
 Then comes the oracle of *Jeremiah* 49:34-39. In it **YHWH** breaks “*the bow of Elam, the best of their **gəvūřāh***”. He scatters the people to the four winds. And the last verse turns everything around: “*in the days that follow, I will bring back the captives of Elam*”.
 
-==The same promise is made to [[Moʾav|Mōʾāv]] and to the sons of ʿAmmōn== (*Jeremiah* 48:47 and 49:6). To be scattered, then brought back: in this book, that is not reserved for Yisřāʾél.
+==The same promise is made to [[Moʾav|Mōʾāv]] and to the sons of [[ʿAmmon|ʿAmmōn]]== (*Jeremiah* 48:47 and 49:6). To be scattered, then brought back: in this book, that is not reserved for [[Yisraʾel|Yisřāʾél]].
 
-The last picture is calm. Dāniyyéʾl sees himself in Shūshan, “*the citadel that is in the land of Elam*”, on the bank of a river (*Daniel* 8:2). Shūshan is Susa.
+The last picture is calm. [[Daniyyeʾl|Dāniyyéʾl]] sees himself in [[Shushan|Shūshan]], “*the citadel that is in the land of Elam*”, on the bank of a river (*Daniel* 8:2). [[Shushan|Shūshan]] is Susa.
 
 ## See also
 

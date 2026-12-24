@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Nāḥāsh* / נָחָשׁ). It is the Hebrew word for “snake”.
 
 ## From Řabbāh, among the sons of ʿAmmōn
 
-Nāḥāsh is named once, as the father of [[Shovi|Shovī]], a man “*from Řabbāh of the sons of ʿAmmōn*” (*2 Samuel* 17:27). Řabbāh is the capital of this people, east of the Yařdén.
+Nāḥāsh is named once, as the father of [[Shovi|Shovī]], a man “*from [[Rabbah|Řabbāh]] of the sons of [[ʿAmmon|ʿAmmōn]]*” (*2 Samuel* 17:27). [[Rabbah|Řabbāh]] is the capital of this people, east of the [[Yarden|Yařdén]].
 
-As it happens, a king of ʿAmmōn was called Nāḥāsh. [[Dawid|Dāwid]] said of him that he had acted toward him with **ḥèsèd**, with faithfulness (*2 Samuel* 10:2). Is he the father of Shovī? It is possible: the city is the same, and so is the friendship for Dāwid. But the verse does not give him the title of **mèlèkh**.
+As it happens, a king of [[ʿAmmon|ʿAmmōn]] was called Nāḥāsh. [[Dawid|Dāwid]] said of him that he had acted toward him with **ḥèsèd**, with faithfulness (*2 Samuel* 10:2). Is he the father of [[Shovi|Shovī]]? It is possible: the city is the same, and so is the friendship for [[Dawid|Dāwid]]. But the verse does not give him the title of **mèlèkh**.
 
 ## See also
 

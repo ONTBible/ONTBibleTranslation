@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʾĪthīʾél* / אִיתִיאֵל). No se está seguro de lo que significa este nombre. Termina en **ʾÉl**, Dios.
 
 ## Llamado dos veces
 
-[[ʾAgur|ʾĀgūř]] toma la palabra en los *Proverbios*. Se dirige «*a ʾĪthīʾél, a ʾĪthīʾél y ʾUkhāl*» (*Proverbios* 30:1). El primer nombre se dice dos veces. Se piensa en un hijo o en un discípulo.
+[[ʾAgur|ʾĀgūř]] toma la palabra en los *Proverbios*. Se dirige «*a ʾĪthīʾél, a ʾĪthīʾél y [[ʾUkhal|ʾUkhāl]]*» (*Proverbios* 30:1). El primer nombre se dice dos veces. Se piensa en un hijo o en un discípulo.
 
 Lo que oye es sorprendente en un maestro: «*Soy demasiado torpe para ser un hombre*», y no he aprendido la sabiduría (*Proverbios* 30:2-3). Pero algunos cortan las letras de otra manera y ya no leen un nombre. Sería una queja, «estoy cansado, oh Dios». El versículo es oscuro.
 

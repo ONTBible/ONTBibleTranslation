@@ -9,13 +9,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yəřoḥām* / יְרֹחָם) is a wish: “may someone have pity on him”, may he find tenderness.
 
 ## Father of the leader of Dān
 
-Yəřoḥām's son, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], leads the tribe of Dān in the time of Dāwid (*1 Chronicles* 27:22). Seven men in the Bible are called Yəřoḥām. The best known is [[Yeroḥam-fils-d-ʾElihuʾ|the grandfather]] of Shəmūʾél, the one who poured the oil on Dāwid's head (*1 Samuel* 1:1). This one lives one or two generations later, in another tribe.
+Yəřoḥām's son, [[ʿAzarʾel-fils-de-Yeroḥam|ʿĂzařʾél]], leads the tribe of [[Dan|Dān]] in the time of [[Dawid|Dāwid]] (*1 Chronicles* 27:22). Seven men in the Bible are called Yəřoḥām. The best known is [[Yeroḥam-fils-d-ʾElihuʾ|the grandfather]] of [[Shemuʾel|Shəmūʾél]], the one who poured the oil on [[Dawid|Dāwid]]'s head (*1 Samuel* 1:1). This one lives one or two generations later, in another tribe.
 
 ## See also
 

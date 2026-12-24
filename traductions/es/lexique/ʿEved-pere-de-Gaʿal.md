@@ -8,19 +8,19 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʿÈvèd* / עֶבֶד). El nombre significa «servidor»: probablemente, servidor de Dios.
 
 ## Un nombre siempre pegado al del hijo
 
-ʿÈvèd no hace nada en el relato. Se lo conoce por su hijo [[Gaʿal]], un hombre que llega a Shəkhèm con sus hermanos y empuja a la ciudad a la revuelta. El texto no dice ni de dónde viene esa familia, ni si ʿÈvèd vive todavía.
+ʿÈvèd no hace nada en el relato. Se lo conoce por su hijo [[Gaʿal]], un hombre que llega a [[Shekhem|Shəkhèm]] con sus hermanos y empuja a la ciudad a la revuelta. El texto no dice ni de dónde viene esa familia, ni si ʿÈvèd vive todavía.
 
-Cinco veces se llama a ese hombre «*Gaʿal, hijo de ʿÈvèd*». Incluso Zəvul, el gobernador de la ciudad, lo designa así cuando avisa a su señor (*Jueces* 9:31).
+Cinco veces se llama a ese hombre «[[Gaʿal]]*, hijo de ʿÈvèd*». Incluso [[Zevul|Zəvul]], el gobernador de la ciudad, lo designa así cuando avisa a su señor (*Jueces* 9:31).
 
 ## El hijo del servidor no quiere servir
 
-En boca de Gaʿal vuelve un verbo: servir, *ʿāvad*. Es la raíz misma del nombre de su padre. «*¿Quién es ʾĂvīmèlèkh, y quién es Shəkhèm, para que lo sirvamos?*», pregunta. Y luego otra vez: «*¿Por qué habríamos de servirlo nosotros?*» (*Jueces* 9:28).
+En boca de [[Gaʿal]] vuelve un verbo: servir, *ʿāvad*. Es la raíz misma del nombre de su padre. «*¿Quién es [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], y quién es Shəkhèm, para que lo sirvamos?*», pregunta. Y luego otra vez: «*¿Por qué habríamos de servirlo nosotros?*» (*Jueces* 9:28).
 
 ==El que se niega a servir se llama, pues, «hijo de Servidor».== El texto no subraya el encuentro de las dos palabras, pero se oye en hebreo.
 

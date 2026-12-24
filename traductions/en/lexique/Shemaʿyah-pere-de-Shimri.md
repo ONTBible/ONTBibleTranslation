@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה). The name means “Yāh has heard”. *Yāh* is a short form of **YHWH**, and *shāmaʿ* means to hear.
 
 ## The oldest of the line
 
-The ancestors of the leader [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] are given one after another: Shifʿī, ʾAllōn, Yədāyāh, Shimřī, and finally Shəmaʿyāh (*1 Chronicles* 4:37). The text stops at him. It does not say who his father was, nor how he is linked to Shimʿōn, the ancestor of the tribe.
+The ancestors of the leader [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] are given one after another: [[Shifʿi|Shifʿī]], [[ʾAllon|ʾAllōn]], [[Yedayah-fils-de-Shimri|Yədāyāh]], [[Shimri-fils-de-Shemaʿyah|Shimřī]], and finally Shəmaʿyāh (*1 Chronicles* 4:37). The text stops at him. It does not say who his father was, nor how he is linked to [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], the ancestor of the tribe.
 
 More than twenty men are called Shəmaʿyāh in the Bible. This one is known only through this verse.
 

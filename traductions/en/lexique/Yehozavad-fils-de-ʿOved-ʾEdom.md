@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד) means “**YHWH** has made a gift”.
 
 ## The ark in the house
 
-One day, Dāwid was afraid to keep the ark near him, the sacred ark of **YHWH**. He left it for three months with [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. During those three months, **YHWH** blessed the whole house (*2 Samuel* 6:11). Later, ʿOvéd ʾĔdōm is counted as having eight sons, all gatekeepers. Yəhōzāvād is the second (*1 Chronicles* 26:4). The text does not say whether he was already born when the ark was there.
+One day, [[Dawid|Dāwid]] was afraid to keep near him the sacred ark of **YHWH**. He left it for three months with [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. During those three months, **YHWH** blessed the whole house (*2 Samuel* 6:11). Later, [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] is counted as having eight sons, all gatekeepers. Yəhōzāvād is the second (*1 Chronicles* 26:4). The text does not say whether he was already born when the ark was there.
 
 ## See also
 

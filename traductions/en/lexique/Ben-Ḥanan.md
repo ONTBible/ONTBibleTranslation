@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Bèn-Ḥānān* / בֶּן־חָנָן). The name means “son of Ḥānān”. *Ḥānān* comes from a verb that means “to bend down kindly toward someone”.
 
 ## One man or two?
 
-Four sons of [[Shimon|Shīmōn]] are usually counted, and Bèn-Ḥānān would be the third (*1 Chronicles* 4:20). But the Hebrew does not put “and” before his name, although it does before the others. So we can also read: “*and Řinnāh, son of Ḥānān*”. In that case, Bèn-Ḥānān is not one more person. These words say whose son [[Rinnah|Řinnāh]] is.
+Four sons of [[Shimon|Shīmōn]] are usually counted, and Bèn-Ḥānān would be the third (*1 Chronicles* 4:20). But the Hebrew does not put “and” before his name, although it does before the others. So we can also read: “*and [[Rinnah|Řinnāh]], son of Ḥānān*”. In that case, Bèn-Ḥānān is not one more person. These words say whose son [[Rinnah|Řinnāh]] is.
 
 ## See also
 

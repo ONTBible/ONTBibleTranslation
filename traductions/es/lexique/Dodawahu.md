@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Dodāwāhū* / דֹּדָוָהוּ) quizá significa «amor de Yāhū», de una palabra hebrea que significa «amado». Yāhū es una forma corta de **YHWH**.
 
 ## Un hombre de Māřéshāh
 
-Su hijo es [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un hombre que reprocha al **mèlèkh** Yəhōshāfāt que se haya aliado con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de Yisřāʾél. El texto presenta a ese hijo por su padre y por su ciudad: «*hijo de Dodāwāhū, de Māřéshāh*» (*2 Crónicas* 20:37).
+Su hijo es [[ʾEliʿezer-fils-de-Dodawahu|ʾĔlīʿèzèř]], un hombre que reprocha al **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] que se haya aliado con [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. El texto presenta a ese hijo por su padre y por su ciudad: «*hijo de Dodāwāhū, de [[Mareshah-ville-de-Yehudah|Māřéshāh]]*» (*2 Crónicas* 20:37).
 
-Māřéshāh es una ciudad de Yəhūdāh. Dodāwāhū quizá vivía allí también. Ningún otro hombre de la Biblia lleva este nombre.
+[[Mareshah-ville-de-Yehudah|Māřéshāh]] es una ciudad de [[Yehudah|Yəhūdāh]]. Dodāwāhū quizá vivía allí también. Ningún otro hombre de la Biblia lleva este nombre.
 
 ## Ver también
 

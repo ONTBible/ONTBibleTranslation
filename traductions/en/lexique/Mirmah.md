@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Miřmāh* / מִרְמָה). The name is written like an ordinary word, *miřmāh*, which means “deceit”. The text does not explain why a child would have received it.
 
 ## A word known from elsewhere
 
-Old Yitsḥāq uses this word when he learns that Yaʿăqov passed himself off as his brother: “*your brother came with deceit*” (*Genesis* 27:35).
+Old [[Yitsḥaq|Yitsḥāq]] uses this word when he learns that [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] passed himself off as his brother: “*your brother came with deceit*” (*Genesis* 27:35).
 
-Here, it is a man's name. Miřmāh is the last of the seven sons of [[Shaḥarayim|Shaḥăřayim]] and [[Ḥodesh|Ḥodèsh]], born in the land of Mōʾāv (*1 Chronicles* 8:10). He is a family chief, like his brothers.
+Here, it is a man's name. Miřmāh is the last of the seven sons of [[Shaḥarayim|Shaḥăřayim]] and [[Ḥodesh|Ḥodèsh]], born in the land of [[Moʾav|Mōʾāv]] (*1 Chronicles* 8:10). He is a family chief, like his brothers.
 
 ## See also
 

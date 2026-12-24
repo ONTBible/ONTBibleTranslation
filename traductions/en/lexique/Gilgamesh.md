@@ -7,9 +7,9 @@
 - *g*: always hard, as in “garden”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-(*Gilgamesh* / גלגמיש) — the name of a king of whom all Mesopotamia sang. He reigns in [[ʾErekh|ʾÈřèkh]], the city that *Genesis* names together with Bāvèl (Genesis 10:10).
+(*Gilgamesh* / גלגמיש) — the name of a king of whom all Mesopotamia sang. He reigns in [[ʾErekh|ʾÈřèkh]], the city that *Genesis* names together with [[Bavel|Bāvèl]] (Genesis 10:10).
 
 This is what his epic tells. He has the great wall built, and the city groans under the burden. He sets out with his friend to kill *Khumbaba*, the guardian of the cedar forest. Then the friend dies. So he runs to the end of the world to ask how to escape death. He is told of a plant that gives back youth. ==He finds it, and it is snatched from him at once.==
 

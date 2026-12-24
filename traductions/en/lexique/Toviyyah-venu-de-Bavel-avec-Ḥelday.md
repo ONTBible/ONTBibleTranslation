@@ -8,15 +8,15 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tōviyyāh* / טוֹבִיָּה). The name means “Yāh is my good”. You can hear in it the word **tōv**, good. *Yāh* is a short form of **YHWH**.
 
 ## Gold for a crown
 
-Tōviyyāh is one of the three men from whom Zəkhařyāh is to receive silver and gold, at the house of [[Yoʾshiyyah|Yoʾshiyyāh]] (*Zechariah* 6:10). They have come from Bāvèl. The temple is still being built.
+Tōviyyāh is one of the three men from whom [[Zekharyah-le-naviʾ|Zəkhařyāh]] is to receive silver and gold, at the house of [[Yoʾshiyyah|Yoʾshiyyāh]] (*Zechariah* 6:10). They have come from [[Bavel|Bāvèl]]. The temple is still being built.
 
-When the crowns are placed on the head of Yəhōshuaʿ, a word goes with them: a man called “Sprout” is going to build the temple of **YHWH** (*Zechariah* 6:12). The crowns will then stay there, and Tōviyyāh is one of those whose name they will keep (*Zechariah* 6:14).
+When the crowns are placed on the head of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], a word goes with them: a man called “Sprout” is going to build the temple of **YHWH** (*Zechariah* 6:12). The crowns will then stay there, and Tōviyyāh is one of those whose name they will keep (*Zechariah* 6:14).
 
 ## The same name
 

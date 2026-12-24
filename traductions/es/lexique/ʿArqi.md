@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*ha-ʿařqī* / הָעַרְקִי): ==el de ʿArqa==. La palabra designa a la gente de una ciudad. Todavía existe: es ʿArqa, en el septentrión del Líbano, no lejos del mar.
 

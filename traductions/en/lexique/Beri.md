@@ -6,13 +6,13 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Béřī* / בֵּרִי). We are not sure of the meaning of this name.
 
 ## The fourth of a large family
 
-Béřī has ten brothers. Their father is [[Tsofaḥ|Tsōfaḥ]], of the tribe of ʾĀshéř (*1 Chronicles* 7:36). His name is short and is found only here. It resembles Bəʾéřī, the name of the father of the **nāvīʾ** Hōshéaʿ, a man who carries the word of **YHWH** (*Hosea* 1:1). They are two different persons, with no known link.
+Béřī has ten brothers. Their father is [[Tsofaḥ|Tsōfaḥ]], of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:36). His name is short and is found only here. It resembles [[Beʾeri-pere-de-Hosheaʿ|Bəʾéřī]], the name of the father of the **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]], a man who carries the word of **YHWH** (*Hosea* 1:1). They are two different persons, with no known link.
 
 ## See also
 

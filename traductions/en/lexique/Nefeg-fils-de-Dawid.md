@@ -4,15 +4,15 @@
 
 *NEH-fehg* — the stress is on *NEH*.
 
-## The shém
+## The **Shém**
 
 (*Nèfèg* / נֶפֶג). We do not know what this name means.
 
 ## A neighbor in the list who disappears
 
-Nèfèg is a son of [[Dawid|Dāwid]], born in Yəřūshālayim to a woman whose name is not given. In *2 Samuel* 5:15, he comes just after ʾĔlīshūaʿ.
+Nèfèg is a son of [[Dawid|Dāwid]], born in [[Yerushalayim|Yəřūshālayim]] to a woman whose name is not given. In *2 Samuel* 5:15, he comes just after [[ʾElishuaʿ|ʾĔlīshūaʿ]].
 
-The two lists in *Chronicles* insert other brothers between them, among them [[Nogah]] (*1 Chronicles* 3:7; 14:6). Nogah is absent from the first list. Nèfèg is in all three, always followed by Yāfīaʿ. No story shows him.
+The two lists in *Chronicles* insert other brothers between them, among them [[Nogah]] (*1 Chronicles* 3:7; 14:6). [[Nogah]] is absent from the first list. Nèfèg is in all three, always followed by [[Yafiaʿ-fils-de-Dawid|Yāfīaʿ]]. No story shows him.
 
 ## See also
 

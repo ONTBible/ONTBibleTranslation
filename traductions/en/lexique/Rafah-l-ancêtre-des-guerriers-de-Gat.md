@@ -7,17 +7,17 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řāfāh* / רָפָה). We do not know for certain what this name means. Hebrew always puts the article in front, *hā-řāfāh*, which is rare for a man's name.
 
 ## Fighters out of the ordinary
 
-Řāfāh never acts. The text speaks only of those who “*were born to Řāfāh, at Gath*” (*2 Samuel* 21:22). They are warriors of the Pəlishtīm, and [[Dawid|Dāwid]] finds them in front of him at the end of his wars.
+Řāfāh never acts. The text speaks only of those who “*were born to Řāfāh, at [[Gat|Gath]]*” (*2 Samuel* 21:22). They are warriors of the [[Pelishtim|Pəlishtīm]], and [[Dawid|Dāwid]] finds them in front of him at the end of his wars.
 
-One carries a spear whose point weighs three hundred weights of bronze. [[Saf|Another]] falls under the blows of [[Sibbekhay|Sibbəkhay]]. A third, very tall, has six fingers on each hand and six toes on each foot, “*twenty-four in all*” (*2 Samuel* 21:20). He mocks Yisřāʾél, and a nephew of Dāwid kills him.
+One carries a spear whose point weighs three hundred weights of bronze. [[Saf|Another]] falls under the blows of [[Sibbekhay|Sibbəkhay]]. A third, very tall, has six fingers on each hand and six toes on each foot, “*twenty-four in all*” (*2 Samuel* 21:20). He mocks [[Yisraʾel|Yisřāʾél]], and a nephew of [[Dawid|Dāwid]] kills him.
 
-The story counts them up: four men, all fallen by the hand of Dāwid and his servants.
+The story counts them up: four men, all fallen by the hand of [[Dawid|Dāwid]] and his servants.
 
 ## A man or a people?
 

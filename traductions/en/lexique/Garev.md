@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Gāřév* / גָּרֵב). The name resembles a Hebrew word for a disease of the skin. The link is not certain.
 
 ## Two men of the same clan
 
-Gāřév is one of the Thirty, the elite of Dāwid's fighters. He is a Yithřī, like [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], named just before him (*2 Samuel* 23:38). The Yithřī are one of the families of Qiřyath Yəʿāřīm (*1 Chronicles* 2:53). That is the town where the ark of **YHWH** had stayed before Dāwid went to fetch it.
+Gāřév is one of the Thirty, the elite of [[Dawid|Dāwid]]'s fighters. He is a [[Qiryat-Yeʿarim|Yithřī]], like [[ʿIraʾ-le-Yitri|ʿĪřāʾ]], named just before him (*2 Samuel* 23:38). The [[Qiryat-Yeʿarim|Yithřī]] are one of the families of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Chronicles* 2:53). That is the town where the ark of **YHWH** had stayed before [[Dawid|Dāwid]] went to fetch it.
 
-A hill near Yəřūshālayim is also called Gāřév (*Jeremiah* 31:39). No verse links it to this man.
+A hill near [[Yerushalayim|Yəřūshālayim]] is also called Gāřév (*Jeremiah* 31:39). No verse links it to this man.
 
 ## How we know this
 

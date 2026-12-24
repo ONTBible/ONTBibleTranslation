@@ -10,7 +10,7 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīshūř* / אֲבִישׁוּר). El nombre significa «mi padre es un muro». Un muro protege a los que están detrás de él.
 

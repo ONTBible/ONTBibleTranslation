@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה | *Matthias* / Ματθίας). El griego acorta un nombre hebreo, «don de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## El duodécimo
 
-Yéshūaʿ había elegido a doce **shəlīḥīm**, doce enviados. Yəhūdāh lo entregó, y luego murió. En Yəřūshālayim están reunidos unos ciento veinte discípulos. Kéfāʾ se levanta: alguien debe ocupar el lugar vacío. Hace falta un hombre que haya estado allí desde el principio, y que pueda decir con ellos que Yéshūaʿ se ha levantado.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] había elegido a doce **shəlīḥīm**, doce enviados. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] lo entregó, y luego murió. En [[Yerushalayim|Yəřūshālayim]] están reunidos unos ciento veinte discípulos. [[Kefaʾ|Kéfāʾ]] se levanta: alguien debe ocupar el lugar vacío. Hace falta un hombre que haya estado allí desde el principio, y que pueda decir con ellos que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se ha levantado.
 
 Presentan a dos, [[Yosef-appele-Barsabbas|Yōséf]] y Mattithyāh. No votan. Oran: «*Tú, Señor, que conoces los corazones de todos, muestra a cuál de estos dos has elegido*» (*Hechos de los Apóstoles* 1:24).
 

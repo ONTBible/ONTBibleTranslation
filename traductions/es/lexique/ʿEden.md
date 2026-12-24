@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 *ʿÉdèn* (*ʿÉdèn* / עֵדֶן) es el nombre de la región donde **YHWH** **ʾĔlohīm** planta su jardín. El oído hebreo percibe en él ==la delicia==. Una palabra muy cercana, *ʿădānīm*, sirve para decir a **YHWH**: «*les das de beber del torrente de tus delicias*» (*Salmos* 36:9 (36:8)).
 
@@ -31,11 +31,11 @@ Fíjate en la palabra: ==el camino está guardado==. El jardín no es destruido,
 
 ## El nombre que se guarda en la memoria
 
-Después de esos capítulos, ʿÉdèn se convierte en ==una imagen==: la de una tierra llena de vida. Los profetas la usan para hablar de un país en ruinas que revivirá.
+Después de esos capítulos, ʿÉdèn se convierte en ==una imagen==: la de una tierra llena de vida. Los **nəvīʾīm** la usan para hablar de un país en ruinas que revivirá.
 
 > «*Esta tierra que estaba devastada se ha vuelto como el jardín de ʿÉdèn.*» (*Ezequiel* 36:35)
 
-*Isaías* 51:3 lo dice de Tsiyyōn: **YHWH** vuelve su desierto «*como ʿÉdèn*», y su estepa «*como el jardín de* **YHWH**». *Joel* 2:3 da la vuelta a la imagen. Delante del ejército que avanza, la tierra es como el jardín de ʿÉdèn; detrás de él, es un desierto.
+*Isaías* 51:3 lo dice de [[Tsiyyon|Tsiyyōn]]: **YHWH** vuelve su desierto «*como ʿÉdèn*», y su estepa «*como el jardín de* **YHWH**». *Joel* 2:3 da la vuelta a la imagen. Delante del ejército que avanza, la tierra es como el jardín de ʿÉdèn; detrás de él, es un desierto.
 
 ## Ver también
 

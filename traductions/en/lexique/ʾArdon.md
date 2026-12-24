@@ -8,21 +8,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾAřdōn* / אַרְדּוֹן). We do not know what this name means.
 
 ## “Her sons”
 
-The verse names [[Kalev-fils-de-Ḥetsron|Kālév]], son of Ḥètsřōn, then two women: [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] and [[Yeriʿot|Yəřīʿōth]]. It continues: “*And these are her sons: Yéshèř, Shōvāv and ʾAřdōn*” (*1 Chronicles* 2:18).
+The verse names [[Kalev-fils-de-Ḥetsron|Kālév]], son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], then two women: [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]] and [[Yeriʿot|Yəřīʿōth]]. It continues: “*And these are her sons: [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]] and ʾAřdōn*” (*1 Chronicles* 2:18).
 
-In Hebrew, as in English, “her” points to a woman: they are the sons of one of the two. Which one? Most often people think of ʿĂzūvāh, because the next verse speaks of her death. ʾAřdōn is the last of the three boys. The list gives him no children.
+In Hebrew, as in English, “her” points to a woman: they are the sons of one of the two. Which one? Most often people think of [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], because the next verse speaks of her death. ʾAřdōn is the last of the three boys. The list gives him no children.
 
 ## See also
 
 Parents: [[Kalev-fils-de-Ḥetsron|Kālév]], the father, and [[ʿAzuvah-femme-de-Kalev|ʿĂzūvāh]], the mother.
 
-Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]], [[Tirḥanah|Tiřḥănāh]], [[Regem|Řègèm]], [[Yotam-fils-de-Yohday|Yōthām]] and [[Geshan|Géshān]], and others.
+Brothers and sisters: [[Ḥur-de-Yehudah|Ḥūř]], [[Yesher|Yéshèř]], [[Shovav-fils-de-Kalev|Shōvāv]], [[Meshaʿ-fils-de-Kalev|Méshāʿ]], [[Ḥaran-fils-de-Kalev|Ḥāřān]], [[Motsaʾ-fils-de-Kalev|Mōtsāʾ]], [[Gazez-fils-de-Kalev|Gāzéz]], [[Shever|Shèvèř]] and [[Tirḥanah|Tiřḥănāh]], and others.
 
 ## How we know this
 

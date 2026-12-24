@@ -8,7 +8,7 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of **YHWH**”. Yāh, at the end, is a short form of **YHWH**.
 
@@ -18,7 +18,7 @@ Maʿăséyāh is the thirty-eighth of the leaders of the people, after [[Ḥasha
 
 He promises, like all of them, to bring to the temple the best of his dough, fruit, new wine and oil (*Nehemiah* 10:38 (10:37)). They will be kept in rooms set aside for this.
 
-Several men named Maʿăséyāh live in Yəřūshālayim at that time. [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|One]] was on the right of ʿÈzřāʾ during the reading. Nothing says that he is this leader.
+Several men named Maʿăséyāh live in [[Yerushalayim|Yəřūshālayim]] at that time. [[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|One]] was on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] during the reading. Nothing says that he is this leader.
 
 ## The same name
 

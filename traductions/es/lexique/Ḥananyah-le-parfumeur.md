@@ -8,13 +8,13 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor».
 
 ## Un perfumista en medio de las piedras
 
-El libro lo llama «*hijo de los perfumistas*»: en hebreo, es una manera de decir que es del oficio (*Nehemías* 3:8). Los perfumistas mezclaban aromas y aceite. Ḥănanyāh deja ese trabajo para reparar la muralla, al lado de [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], que es orfebre. Su parte llega hasta «*la muralla ancha*». La misma obra cuenta con otro [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], hijo de Shèlèmyāh (*Nehemías* 3:30).
+El libro lo llama «*hijo de los perfumistas*»: en hebreo, es una manera de decir que es del oficio (*Nehemías* 3:8). Los perfumistas mezclaban aromas y aceite. Ḥănanyāh deja ese trabajo para reparar la muralla, al lado de [[ʿUzziʾel-fils-de-Ḥarhayah|ʿUzzīʾél]], que es orfebre. Su parte llega hasta «*la muralla ancha*». La misma obra cuenta con otro [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh]], hijo de [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]] (*Nehemías* 3:30).
 
 ## El mismo nombre
 

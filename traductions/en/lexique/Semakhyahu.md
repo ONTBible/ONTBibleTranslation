@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Səmakhyāhū* / סְמַכְיָהוּ) means “**YHWH** has supported”, as one supports someone so that he does not fall.
 
 ## The last of the verse
 
-Səmakhyāhū is named with [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], at the end of the verse. The text calls them “*men of worth*” (*1 Chronicles* 26:7). He is counted among the sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], but the Hebrew says “his brothers”. The word can mean brothers or more distant relatives. He lives in the time of Dāwid and guards the gates with the rest of the house of ʿOvéd ʾĔdōm. He is the only one to bear this name.
+Səmakhyāhū is named with [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū]], at the end of the verse. The text calls them “*men of worth*” (*1 Chronicles* 26:7). He is counted among the sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]], but the Hebrew says “his brothers”. The word can mean brothers or more distant relatives. He lives in the time of [[Dawid|Dāwid]] and guards the gates with the rest of the house of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. He is the only one to bear this name.
 
 ## See also
 

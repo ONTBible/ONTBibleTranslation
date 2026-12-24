@@ -8,15 +8,15 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). El texto griego escribe este nombre hebreo a la griega. Significa «Yāh ha mostrado su favor». *Yāh* es una forma corta de **YHWH**.
 
 ## «Golpéenlo en la boca»
 
-Ḥănanyāh es **kohén gādōl**, el primero de los que sirven en el Templo. [[Shaʾul-de-Tarsos|Shāʾūl]] empieza a hablar ante el consejo. Ḥănanyāh ordena golpearlo en la boca. Shāʾūl responde que **ʾĔlohīm** lo golpeará a él a su vez, y lo llama «*muro blanqueado*» (*Hechos de los Apóstoles* 23:3). Le reprochan que insulte al **kohén gādōl**. Él dice que no sabía que era él.
+Ḥănanyāh es **kohén gādōl**, el primero de los que sirven en el Templo. [[Shaʾul-de-Tarsos|Shāʾūl]] empieza a hablar ante el consejo. Ḥănanyāh ordena golpearlo en la boca. [[Shaʾul-de-Tarsos|Shāʾūl]] responde que **ʾĔlohīm** lo golpeará a él a su vez, y lo llama «*muro blanqueado*» (*Hechos de los Apóstoles* 23:3). Le reprochan que insulte al **kohén gādōl**. Él dice que no sabía que era él.
 
-Cinco días más tarde, Ḥănanyāh baja a Kaisareia con unos ancianos y un abogado, [[Tertullos]]. Viene a acusar a Shāʾūl ante el gobernador (*Hechos de los Apóstoles* 24:1).
+Cinco días más tarde, Ḥănanyāh baja a [[Kaisareia-au-bord-de-la-mer|Kaisareia]] con unos ancianos y un abogado, [[Tertullos]]. Viene a acusar a [[Shaʾul-de-Tarsos|Shāʾūl]] ante el gobernador (*Hechos de los Apóstoles* 24:1).
 
 ## El mismo nombre
 

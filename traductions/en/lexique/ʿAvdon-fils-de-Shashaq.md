@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). The name probably comes from the verb *ʿāvad*, “to serve”.
 
 ## Two ʿAvdōns in one chapter
 
-ʿAvdōn is the fourth son of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:23). Seven verses further on, [[ʿAvdon-fils-aîne-de-Maʿakhah|another ʿAvdōn]] is the eldest of a family of Givʿōn, also from the tribe of Binyāmin (*1 Chronicles* 8:30).
+ʿAvdōn is the fourth son of [[Shashaq|Shāshāq]] (*1 Chronicles* 8:23). Seven verses further on, [[ʿAvdon-fils-aîne-de-Maʿakhah|another ʿAvdōn]] is the eldest of a family of [[Givʿon|Givʿōn]], also from the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:30).
 
-[[ʿAvdon-fils-de-Hillel|The best known]] led Yisřāʾél for eight years. It was told of him that his forty sons and his thirty grandsons rode on seventy donkeys (*Judges* 12:14).
+[[ʿAvdon-fils-de-Hillel|The best known]] led [[Yisraʾel|Yisřāʾél]] for eight years. It was told of him that his forty sons and his thirty grandsons rode on seventy donkeys (*Judges* 12:14).
 
 ## See also
 

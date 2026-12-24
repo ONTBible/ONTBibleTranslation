@@ -8,15 +8,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈtsbōn* / אֶצְבּוֹן). No se sabe qué significa este nombre.
 
 ## Cinco nombres que no se encuentran en otro lugar
 
-ʾÈtsbōn es el primero de los cinco hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], el primogénito de Binyāmin (*1 Crónicas* 7:7). En el capítulo siguiente, el mismo libro da otra lista de los hijos de Bèlaʿ (*1 Crónicas* 8:3-5). Ninguno de los cinco primeros está en ella. La palabra «hijo» puede designar también a un descendiente más lejano. Estas dos listas vienen quizá de dos épocas.
+ʾÈtsbōn es el primero de los cinco hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], el primogénito de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Crónicas* 7:7). En el capítulo siguiente, el mismo libro da otra lista de los hijos de [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Crónicas* 8:3-5). Ninguno de los cinco primeros está en ella. La palabra «hijo» puede designar también a un descendiente más lejano. Estas dos listas vienen quizá de dos épocas.
 
-[[ʾEtsbon-fils-de-Gad|Otro ʾÈtsbōn]] es hijo de Gād (*Génesis* 46:16).
+[[ʾEtsbon-fils-de-Gad|Otro ʾÈtsbōn]] es hijo de [[Gad-fils-de-Yaʿaqov|Gād]] (*Génesis* 46:16).
 
 ## Ver también
 

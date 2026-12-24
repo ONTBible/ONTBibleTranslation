@@ -7,15 +7,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zimřī* / זִמְרִי). The name seems to come from *zāmař*, to play an instrument, to sing.
 
 ## The third brother
 
-[[Yehoʿaddah|Yəhōʿaddāh]] has three sons: [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]], [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] and Zimřī. It is through the last one that the family of Shāʾūl continues in the list, with his son [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] (*1 Chronicles* 8:36 and 9:42).
+[[Yehoʿaddah|Yəhōʿaddāh]] has three sons: [[ʿAlemet-fils-de-Yehoʿaddah|ʿĀlèmèth]], [[ʿAzmawet-fils-de-Yehoʿaddah|ʿAzmāwèth]] and Zimřī. It is through the last one that the family of [[Shaʾul-fils-de-Qish|Shāʾūl]] continues in the list, with his son [[Motsaʾ-fils-de-Zimri|Mōtsāʾ]] (*1 Chronicles* 8:36 and 9:42).
 
-A more famous Zimřī took the throne of Yisřāʾél by force. [[Zimri-melekh-pendant-sept-jours|That king]] reigned only seven days (*1 Kings* 16:15). He is not from this family.
+A more famous Zimřī took the throne of [[Yisraʾel|Yisřāʾél]] by force. [[Zimri-melekh-pendant-sept-jours|That king]] reigned only seven days (*1 Kings* 16:15). He is not from this family.
 
 ## See also
 

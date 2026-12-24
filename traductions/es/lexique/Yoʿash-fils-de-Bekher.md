@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yōʿāsh* / יוֹעָשׁ). El nombre significa «**YHWH** ha venido en ayuda».
 
 ## Una letra de diferencia
 
-Yōʿāsh es el segundo de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]], en la tribu de Binyāmin (*1 Crónicas* 7:8).
+Yōʿāsh es el segundo de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 7:8).
 
-Su nombre se parece al de dos reyes, Yōʾāsh de Yəhūdāh y Yōʾāsh de Yisřāʾél. En hebreo cambia una letra del medio. Con esta ortografía, solo otro hombre lleva el nombre: [[Yoʿash-gardien-de-l-huile-de-Dawid|un Yōʿāsh]] que guarda las reservas de aceite de Dāwid (*1 Crónicas* 27:28).
+Su nombre se parece al de dos reyes, [[Yoʾash|Yōʾāsh]] de [[Yehudah|Yəhūdāh]] y [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] de [[Yisraʾel|Yisřāʾél]]. En hebreo cambia una letra del medio. Con esta ortografía, solo otro hombre lleva el nombre: [[Yoʿash-gardien-de-l-huile-de-Dawid|un Yōʿāsh]] que guarda las reservas de aceite de [[Dawid|Dāwid]] (*1 Crónicas* 27:28).
 
 ## Ver también
 

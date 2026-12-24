@@ -6,15 +6,15 @@
 
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Gūnī* / גּוּנִי). No se sabe qué significa este nombre.
 
 ## El abuelo del jefe
 
-Gūnī es de la tribu de Gād. Su nieto [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]] está a la cabeza de una gran familia (*1 Crónicas* 5:15). Es para presentarlo a él que el texto se remonta hasta Gūnī.
+Gūnī es de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]]. Su nieto [[ʾAḥi-fils-de-ʿAvdiʾel|ʾĂḥī]] está a la cabeza de una gran familia (*1 Crónicas* 5:15). Es para presentarlo a él que el texto se remonta hasta Gūnī.
 
-El otro [[Guni-fils-de-Naftali|Gūnī]] de la Biblia es un hijo de Naftālī. Está entre los que bajan a Mitsřayim con Yaʿăqov (*Génesis* 46:24).
+El otro [[Guni-fils-de-Naftali|Gūnī]] de la Biblia es un hijo de [[Naftali|Naftālī]]. Está entre los que bajan a [[Mitsrayim|Mitsřayim]] con [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Génesis* 46:24).
 
 ## Ver también
 

@@ -8,7 +8,7 @@
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) significa «**YHWH** ha mostrado su favor». Yāh, al final, es una forma corta de **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Ḥănanyāh es el trigésimo primero de los jefes del pueblo, después de [[Hosheaʿ-chef-du-peuple-sous-Neḥemyah|Hōshéaʿ]] (*Nehemías* 10:24 (10:23)). El documento solo da su nombre, y ese nombre es corriente.
 
-Se conoce a [[Ḥananyah-sar-de-la-forteresse|un Ḥănanyāh]] que manda la fortaleza de Yəřūshālayim (*Nehemías* 7:2). Un [[Ḥananyah-le-parfumeur|segundo]], del oficio de los perfumistas, y un [[Ḥananyah-fils-de-Shelemyah|tercero]], hijo de Shèlèmyāh, repararon la muralla (*Nehemías* 3:8 y 3:30). El jefe que sella puede ser uno de ellos.
+Se conoce a [[Ḥananyah-sar-de-la-forteresse|un Ḥănanyāh]] que manda la fortaleza de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 7:2). Un [[Ḥananyah-le-parfumeur|segundo]], del oficio de los perfumistas, y un [[Ḥananyah-fils-de-Shelemyah|tercero]], hijo de [[Shelemyah-pere-de-Ḥananyah|Shèlèmyāh]], repararon la muralla (*Nehemías* 3:8 y 3:30). El jefe que sella puede ser uno de ellos.
 
 ## El mismo nombre
 

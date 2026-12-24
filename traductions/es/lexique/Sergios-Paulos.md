@@ -8,17 +8,17 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 
-## El shém
+## El **Shém**
 
 (*Sergios Paulos* / Σέργιος Παῦλος). Son dos nombres romanos. *Sergius* es un nombre de familia, cuyo sentido no se conoce. *Paulus* significa «pequeño», en latín.
 
 ## El gobernador de Kupros
 
-Sergios Paulos gobierna la isla de Kupros en nombre de Rōmē. Es «*un hombre inteligente*» (*Hechos de los Apóstoles* 13:7). Hace venir a [[Barnabas]] y a Shāʾūl, porque quiere oír la palabra de **ʾĔlohīm**.
+Sergios Paulos gobierna la isla de [[Kupros]] en nombre de [[Rome|Rōmē]]. Es «*un hombre inteligente*» (*Hechos de los Apóstoles* 13:7). Hace venir a [[Barnabas]] y a [[Shaʾul-de-Tarsos|Shāʾūl]], porque quiere oír la palabra de **ʾĔlohīm**.
 
-Un mago de su entorno intenta impedírselo. Shāʾūl le responde, y el hombre se queda ciego. El gobernador ve la escena y da su confianza al Señor, muy impresionado por esta enseñanza (*Hechos de los Apóstoles* 13:12).
+Un mago de su entorno intenta impedírselo. [[Shaʾul-de-Tarsos|Shāʾūl]] le responde, y el hombre se queda ciego. El gobernador ve la escena y da su confianza al Señor, muy impresionado por esta enseñanza (*Hechos de los Apóstoles* 13:12).
 
-Es en este momento del relato cuando a Shāʾūl se lo llama por primera vez Paulos, el mismo nombre que el gobernador (*Hechos de los Apóstoles* 13:9). El texto no dice si hay un vínculo.
+Es en este momento del relato cuando a [[Shaʾul-de-Tarsos|Shāʾūl]] se lo llama por primera vez Paulos, el mismo nombre que el gobernador (*Hechos de los Apóstoles* 13:9). El texto no dice si hay un vínculo.
 
 ## Cómo lo sabemos
 

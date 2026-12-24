@@ -8,19 +8,19 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar. Se hace mucho más adelante que la *ḥ*.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīmèlèkh* / אֲחִימֶלֶךְ). El nombre significa «hermano de Mèlèkh». Mèlèkh sería el nombre de un dios; la misma palabra significa «rey» en hebreo.
 
 ## Dos kohănīm para Dāwid
 
-[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y ʾĂḥīmèlèkh son los **kohănīm** de [[Dawid|Dāwid]], los que sirven en el santuario (*2 Samuel* 8:17). Ambos descienden de ʾAhăřon, pero por dos hijos distintos: Tsādōq por ʾÈlʿāzāř, ʾĂḥīmèlèkh por ʾĪthāmāř (*1 Crónicas* 24:3).
+[[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y ʾĂḥīmèlèkh son los **kohănīm** de [[Dawid|Dāwid]], los que sirven en el santuario (*2 Samuel* 8:17). Ambos descienden de [[ʾAharon|ʾAhăřon]], pero por dos hijos distintos: [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] por [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]], ʾĂḥīmèlèkh por [[ʾItamar|ʾĪthāmāř]] (*1 Crónicas* 24:3).
 
-Juntos ayudan a Dāwid a repartir el servicio entre las familias. Decide la suerte, para unos y para otros. Un secretario, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]], escribe los nombres delante de ellos (*1 Crónicas* 24:6).
+Juntos ayudan a [[Dawid|Dāwid]] a repartir el servicio entre las familias. Decide la suerte, para unos y para otros. Un secretario, [[Shemaʿyah-le-scribe-des-vingt-quatre-tours|Shəmaʿyāh]], escribe los nombres delante de ellos (*1 Crónicas* 24:6).
 
 ## El padre y el hijo
 
-Este versículo plantea una pregunta. ʾĂḥīmèlèkh es en él «*hijo de ʾÈvyāthāř*». Pero el relato de la huida de Dāwid dice lo contrario: [[ʾEvyatar|ʾÈvyāthāř]] es allí el hijo de un ʾĂḥīmèlèkh, y es él quien se reúne con Dāwid (*1 Samuel* 22:20).
+Este versículo plantea una pregunta. ʾĂḥīmèlèkh es en él «*hijo de [[ʾEvyatar|ʾÈvyāthāř]]*». Pero el relato de la huida de [[Dawid|Dāwid]] dice lo contrario: [[ʾEvyatar|ʾÈvyāthāř]] es allí el hijo de un ʾĂḥīmèlèkh, y es él quien se reúne con [[Dawid|Dāwid]] (*1 Samuel* 22:20).
 
 Quizá el nieto llevaba el nombre de su abuelo. Quizá los dos nombres se intercambiaron en la lista. El texto no permite elegir. *1 Crónicas* 18:16 escribe incluso ʾĂvīmèlèkh en lugar de ʾĂḥīmèlèkh.
 
@@ -28,7 +28,7 @@ Quizá el nieto llevaba el nombre de su abuelo. Quizá los dos nombres se interc
 
 Su casa: [[ʾEvyatar|ʾÈvyāthāř]], su padre.
 
-Su hermano: [[Yonatan|Yəhōnāthān]].
+Su hermano: [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]].
 
 ## El mismo nombre
 

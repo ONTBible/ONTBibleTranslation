@@ -9,7 +9,7 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallūm* / שַׁלּוּם). The name may mean “repayment”, what is given back to someone.
 
@@ -17,9 +17,9 @@
 
 King [[Yoʾshiyyahu|Yoʾshiyyāhū]] has four sons. Shallūm is the last on the list (*1 Chronicles* 3:15).
 
-Yiřməyāhū speaks of him: Shallūm reigned after his father, then he was taken far from the country. “*Weep for the one who goes away, for he will not come back again*” (*Jeremiah* 22:10).
+[[Yirmeyahu|Yiřməyāhū]] speaks of him: Shallūm reigned after his father, then he was taken far from the country. “*Weep for the one who goes away, for he will not come back again*” (*Jeremiah* 22:10).
 
-The book of *Kings* tells the same thing about a son called [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]. He reigns three months, the king of Mitsřayim takes him away, and he dies there (*2 Kings* 23:31-34). It is probably the same man, under two names. No text says so in so many words.
+The book of *Kings* tells the same thing about a son called [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]. He reigns three months, the king of [[Mitsrayim|Mitsřayim]] takes him away, and he dies there (*2 Kings* 23:31-34). It is probably the same man, under two names. No text says so in so many words.
 
 ## See also
 

@@ -7,13 +7,13 @@
 - *u*: como en «luna».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Ioustos* / Ἰοῦστος). Es un nombre latino, *Justus*, «el justo», escrito a la griega. El nombre completo del hombre es Titios Ioustos.
 
 ## El vecino de la sinagoga
 
-En Korinthos, Shāʾūl habla en la sinagoga cada shabbath. Dice allí que Yéshūaʿ es el Ungido. Se le oponen y lo insultan. Él se sacude la ropa y se va: en adelante irá a los **gōyim**, los otros pueblos (*Hechos de los Apóstoles* 18:6).
+En [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] habla en la sinagoga cada shabbath. Dice allí que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es el Ungido. Se le oponen y lo insultan. Él se sacude la ropa y se va: en adelante irá a los **gōyim**, los otros pueblos (*Hechos de los Apóstoles* 18:6).
 
 No va lejos. Entra en casa de Ioustos, «*un hombre que honra a **ʾĔlohīm***». El libro habla así de gente de los otros pueblos que viene a escuchar a la sinagoga. ==Su casa toca la sinagoga== (*Hechos de los Apóstoles* 18:7).
 

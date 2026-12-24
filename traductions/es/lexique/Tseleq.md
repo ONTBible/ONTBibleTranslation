@@ -7,15 +7,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Tsèlèq* / צֶלֶק). No se sabe con certeza qué significa este nombre.
 
 ## Un extranjero en la tropa
 
-Tsèlèq es uno de los Treinta, la tropa escogida de Dāwid, y es «*el ʿAmmōnī*» (*2 Samuel* 23:37; *1 Crónicas* 11:39). ʿAmmōn es el pueblo vecino, al oriente del Yařdén. Dāwid le hizo una guerra larga y tomó su capital.
+Tsèlèq es uno de los Treinta, la tropa escogida de [[Dawid|Dāwid]], y es «*el [[ʿAmmon|ʿAmmōnī]]*» (*2 Samuel* 23:37; *1 Crónicas* 11:39). [[ʿAmmon|ʿAmmōn]] es el pueblo vecino, al oriente del [[Yarden|Yařdén]]. [[Dawid|Dāwid]] le hizo una guerra larga y tomó su capital.
 
-¿Cómo llegó allí este hombre? El texto no lo explica. No es el único extranjero de la tropa: la primera lista termina con [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] el Ḥittī (*2 Samuel* 23:39).
+¿Cómo llegó allí este hombre? El texto no lo explica. No es el único extranjero de la tropa: la primera lista termina con [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] el [[Ḥitti|Ḥittī]] (*2 Samuel* 23:39).
 
 ## Cómo lo sabemos
 

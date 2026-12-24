@@ -10,7 +10,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shəmařyāhū* / שְׁמַרְיָהוּ) significa «Yāhū ha guardado», ha protegido. *Yāhū* es una forma corta de **YHWH**.
 
@@ -18,7 +18,7 @@
 
 El verbo *shāmař* se dice de un pastor que vela por sus animales, o de un guardia ante una puerta. Es ese verbo el que lleva el nombre de Shəmařyāhū.
 
-Es de Binyāmin. Se une a Dāwid en Tsīqəlag, con [[Beʿalyah|Bəʿalyāh]] y otros tres (*1 Crónicas* 12:6 (12:5)). La ciudad será quemada poco después, un día en que Dāwid y sus hombres se habían marchado (*1 Samuel* 30:1). No se sabe si Shəmařyāhū estaba en esa partida.
+Es de [[Binyamin|Binyāmin]]. Se une a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]], con [[Beʿalyah|Bəʿalyāh]] y otros tres (*1 Crónicas* 12:6 (12:5)). La ciudad será quemada poco después, un día en que [[Dawid|Dāwid]] y sus hombres se habían marchado (*1 Samuel* 30:1). No se sabe si Shəmařyāhū estaba en esa partida.
 
 ## Cómo lo sabemos
 

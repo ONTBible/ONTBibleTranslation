@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*Ḥāřūts* / חָרוּץ). We do not know what this name means.
 
 ## The grandfather of a mèlèkh
 
-When a new **mèlèkh** begins to reign over Yəhūdāh, the book of *Kings* often says who his mother is, and who her father was. Ḥāřūts is named for that reason, only once. His daughter [[Meshullemet|Məshullèmèth]] is the mother of [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*2 Kings* 21:19).
+When a new **mèlèkh** begins to reign over [[Yehudah|Yəhūdāh]], the book of *Kings* often says who his mother is, and who her father was. Ḥāřūts is named for that reason, only once. His daughter [[Meshullemet|Məshullèmèth]] is the mother of [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*2 Kings* 21:19).
 
-He is from Yotvāh. The text does not say where this place is, nor how his daughter entered the house of the **mèlèkh**.
+He is from [[Yotvah|Yotvāh]]. The text does not say where this place is, nor how his daughter entered the house of the **mèlèkh**.
 
 ## See also
 

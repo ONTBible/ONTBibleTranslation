@@ -8,7 +8,7 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Shəʾāl* / שְׁאָל) means “request”, from the verb *shāʾal*, to ask.
 

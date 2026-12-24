@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה) viene de *yādaʿ*, conocer. Significa «Yāh ha conocido». *Yāh* es una forma corta de **YHWH**.
 
 ## El segundo Yədaʿyāh
 
-Veintidós jefes de **kohănīm** volvieron de Bāvèl con Zəřubbāvèl. La lista contiene dos Yədaʿyāh. El [[Yedaʿyah-fils-de-Yoyariv|primero]] sigue a Yōyāřīv (*Nehemías* 12:6). Este cierra la lista, un versículo más abajo (*Nehemías* 12:7).
+Veintidós jefes de **kohănīm** volvieron de [[Bavel|Bāvèl]] con [[Zerubbavel|Zəřubbāvèl]]. La lista contiene dos Yədaʿyāh. El [[Yedaʿyah-fils-de-Yoyariv|primero]] sigue a [[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] (*Nehemías* 12:6). Este cierra la lista, un versículo más abajo (*Nehemías* 12:7).
 
-No es un error de copia, porque la lista de la generación siguiente también tiene dos. Al primero lo reemplaza ʿUzzī, y al segundo [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Nehemías* 12:19 y 21).
+No es un error de copia, porque la lista de la generación siguiente también tiene dos. Al primero lo reemplaza [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]], y al segundo [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|Nəthanʾél]] (*Nehemías* 12:19 y 21).
 
 ## El mismo nombre
 

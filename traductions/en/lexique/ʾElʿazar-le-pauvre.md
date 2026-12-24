@@ -8,9 +8,9 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-==The same **shém**== as that of ʾAhăřon's son, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: ==**ʾÉl** has helped==. Greek writes it Λάζαρος, *Lazaros*: it is the same name, shortened.
+==The same **shém**== as that of [[ʾAharon|ʾAhăřon]]'s son, [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]: ==**ʾÉl** has helped==. Greek writes it Λάζαρος, *Lazaros*: it is the same name, shortened.
 
 ## A name in a parable
 
@@ -20,15 +20,15 @@ A rich man dresses in purple and fine linen, and holds a brilliant feast every d
 
 The poor man dies, and ==the **malʾākhīm** carry him to the bosom of [[ʾAvřāhām]]== — the Greek says *kolpos*, the place against the chest, that of the guest lying closest to the host. The rich man dies too, ==and he is buried== (16:22).
 
-From the **Shəʾōl** — the Greek says *hadēs*, the word by which the Septuagint renders it —, the rich man raises his eyes and sees ʾAvřāhām from far off, and ʾÈlʿāzāř against him. He asks that ʾÈlʿāzāř be sent to him ==to dip the tip of his finger in water== and cool his tongue (16:23-24). ʾAvřāhām answers that a great gulf is set between them, and that the rich man's brothers have Moshèh and the **nəvīʾīm**: “*let them listen to them*” (16:26, 29).
+From the **Shəʾōl** — the Greek says *hadēs*, the word by which the Septuagint renders it —, the rich man raises his eyes and sees [[ʾAvraham|ʾAvřāhām]] from far off, and ʾÈlʿāzāř against him. He asks that ʾÈlʿāzāř be sent to him ==to dip the tip of his finger in water== and cool his tongue (16:23-24). [[ʾAvraham|ʾAvřāhām]] answers that a great gulf is set between them, and that the rich man's brothers have [[Mosheh|Moshèh]] and the **nəvīʾīm**: “*let them listen to them*” (16:26, 29).
 
 ## What the story does with the name
 
-==Of all the characters that Yéshūaʿ invents in his parables, he alone has a name.== ʾAvřāhām is named too, but the listeners already knew him. The rich man has none: the text calls him only *plousios*, the rich man. The poor man has his own, and it is this one — ==**ʾÉl** has helped==. He does not say a word in the whole story. The story does not comment on his name: it gives it, and gives it only to him.
+==Of all the characters that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invents in his parables, he alone has a name.== [[ʾAvraham|ʾAvřāhām]] is named too, but the listeners already knew him. The rich man has none: the text calls him only *plousios*, the rich man. The poor man has his own, and it is this one — ==**ʾÉl** has helped==. He does not say a word in the whole story. The story does not comment on his name: it gives it, and gives it only to him.
 
 ## See also
 
-The same **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, son of ʾAhăřon]], the **kohén**; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř of Béth-ʿAnyāh]], whom Yéshūaʿ calls out of the tomb — a different man, and one who is not a character in a story; [[ʾElʿazar-l-exorciste]].
+The same **shém**: [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, son of ʾAhăřon]], the **kohén**; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř of Béth-ʿAnyāh]], whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] calls out of the tomb — a different man, and one who is not a character in a story; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, the exorcist]].
 
 The one who welcomes him: [[ʾAvřāhām]]. The place of waiting: the **Shəʾōl**.
 

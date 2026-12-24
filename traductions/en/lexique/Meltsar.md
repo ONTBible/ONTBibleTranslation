@@ -7,13 +7,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*Mèltsař* / מֶּלְצַר). It is a word from Bāvèl, which may mean “guardian”. The Hebrew writes “*the mèltsař*”, with the article: so it is probably a title. The man's name is not known.
+(*Mèltsař* / מֶּלְצַר). It is a word from [[Bavel|Bāvèl]], which may mean “guardian”. The Hebrew writes “*the mèltsař*”, with the article: so it is probably a title. The man's name is not known.
 
 ## He agrees to the test
 
-The chief of the palace servants has put him in charge of watching over four boys from Yəhūdāh. [[Daniyyeʾl|Dāniyyéʾl]] asks him to feed them vegetables and water for ten days, then to judge by how they look (*Daniel* 1:11-13).
+The chief of the palace servants has put him in charge of watching over four boys from [[Yehudah|Yəhūdāh]]. [[Daniyyeʾl|Dāniyyéʾl]] asks him to feed them vegetables and water for ten days, then to judge by how they look (*Daniel* 1:11-13).
 
 The chief had been afraid of losing his head. The guardian says yes. The test succeeds, and he goes on: he takes away the king's meat and wine, and gives them vegetables (*Daniel* 1:16).
 

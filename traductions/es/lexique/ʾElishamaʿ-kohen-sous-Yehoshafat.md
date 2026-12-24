@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīshāmāʿ* / אֱלִישָׁמָע) significa «Dios ha oído».
 
 ## Uno de los dos kohănīm
 
-En el grupo enviado por el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], solo hay dos **kohănīm**, hombres que sirven en el altar: ʾĔlīshāmāʿ y [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (*2 Crónicas* 17:8). Cierran la lista. Ofrecer los sacrificios no es su única tarea. Un **kohén** debe también enseñar al pueblo lo que **YHWH** pide (*Levítico* 10:11). Es lo que ʾĔlīshāmāʿ va a hacer, lejos del altar, en las ciudades de Yəhūdāh.
+En el grupo enviado por el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], solo hay dos **kohănīm**, hombres que sirven en el altar: ʾĔlīshāmāʿ y [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (*2 Crónicas* 17:8). Cierran la lista. Ofrecer los sacrificios no es su única tarea. Un **kohén** debe también enseñar al pueblo lo que **YHWH** pide (*Levítico* 10:11). Es lo que ʾĔlīshāmāʿ va a hacer, lejos del altar, en las ciudades de [[Yehudah|Yəhūdāh]].
 
 ## El mismo nombre
 

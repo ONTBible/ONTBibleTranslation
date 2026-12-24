@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾāv* / אֱלִיאָב) means “God is father”.
 
 ## Faces of lions
 
-Dāwid is hiding in the desert, in a refuge that is hard to reach. Men of Gād come to him, with the large shield and the spear. The text describes them: “*their faces are the faces of a lion*”. On the mountains, they are as fast as gazelles (*1 Chronicles* 12:9 (12:8)).
+[[Dawid|Dāwid]] is hiding in the desert, in a refuge that is hard to reach. Men of [[Gad-fils-de-Yaʿaqov|Gād]] come to him, with the large shield and the spear. The text describes them: “*their faces are the faces of a lion*”. On the mountains, they are as fast as gazelles (*1 Chronicles* 12:9 (12:8)).
 
-Eleven leaders are named, each with a number. ʾĔlīʾāv is “*the third*” (*1 Chronicles* 12:10 (12:9)). Dāwid's eldest brother was also called [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. That one had grown angry with him (*1 Samuel* 17:28).
+Eleven leaders are named, each with a number. ʾĔlīʾāv is “*the third*” (*1 Chronicles* 12:10 (12:9)). [[Dawid|Dāwid]]'s eldest brother was also called [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. That one had grown angry with him (*1 Samuel* 17:28).
 
 ## The same name
 

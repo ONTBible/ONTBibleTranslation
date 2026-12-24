@@ -4,17 +4,17 @@
 
 *doh-DOH* — the stress is on *DOH*.
 
-## The shém
+## The **Shém**
 
 (*Dōdō* / דּוֹדוֹ). The name means “his beloved”.
 
 ## The father of one of the three
 
-Three men are above all the other fighters of [[Dawid|Dāwid]]. The second is [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], “*son of Dōdō*” (*1 Chronicles* 11:12). The family is linked to [[ʾAḥoaḥ|ʾĂḥōaḥ]], probably a man of the tribe of Binyāmin.
+Three men are above all the other fighters of [[Dawid|Dāwid]]. The second is [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], “*son of Dōdō*” (*1 Chronicles* 11:12). The family is linked to [[ʾAḥoaḥ|ʾĂḥōaḥ]], probably a man of the tribe of [[Binyamin|Binyāmin]].
 
 ## Leader of a troop?
 
-Further on, a list presents the twelve troops of the army, one for each month of the year. The leader of the second month's troop is “*Dōday the ʾĂḥōḥī*”, with [[Miqlot-chef-dans-l-armee-de-Dawid|Miqlōth]] at his side. It counts twenty-four thousand men (*1 Chronicles* 27:4).
+Further on, a list presents the twelve troops of the army, one for each month of the year. The leader of the second month's troop is “*Dōday the [[ʾAḥoaḥ|ʾĂḥōḥī]]*”, with [[Miqlot-chef-dans-l-armee-de-Dawid|Miqlōth]] at his side. It counts twenty-four thousand men (*1 Chronicles* 27:4).
 
 Dōday and Dōdō are very much alike, and the clan is the same. It is probably the same man. In that case, the father was still in command while the son was making a name for himself. But the son's name may also have dropped out of the list. The text does not allow us to be sure.
 

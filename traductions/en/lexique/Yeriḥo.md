@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yəřīḥō* / יְרִיחוֹ) — ==we do not know where the name comes from==. Scholars are divided between two leads.
 
@@ -29,15 +29,15 @@ Where there is a spring, people come to live. At Tell es-Sultan, the mound of th
 
 The people arrive from the east, and the [[Yařdén]] is crossed at fords. On the other side stands Yəřīḥō, with its walls and its gate, which is shut in the evening.
 
-Yəhōshuaʿ sends two men there in secret (*Joshua* 2:1). Then, for seven days, no one fights: ==they walk around the city==. At the sound of the horn, the people shout, and the wall falls (6:20).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] sends two men there in secret (*Joshua* 2:1). Then, for seven days, no one fights: ==they walk around the city==. At the sound of the horn, the people shout, and the wall falls (6:20).
 
 No one is to keep anything. The silver and the gold go to the treasury of **YHWH**, the rest is burned (6:24). One man takes something all the same and hides it. ==It is before the next city, [[ʿAi|ʿĀy]], that the whole people will pay for it== (7:1-5).
 
 ## A water that is healed
 
-Yəhōshuaʿ had cursed whoever would rebuild it. Centuries later, a man rebuilds it, and it costs him two sons (*Joshua* 6:26; *1 Kings* 16:34).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had cursed whoever would rebuild it. Centuries later, a man rebuilds it, and it costs him two sons (*Joshua* 6:26; *1 Kings* 16:34).
 
-Then ʾĔlīshāʿ passes through. The place is good, the inhabitants tell him, but the water is bad. He throws salt into the spring, and he says in the name of **YHWH**: “*I have healed these waters*” (*2 Kings* 2:19-22).
+Then [[ʾElishaʿ|ʾĔlīshāʿ]] passes through. The place is good, the inhabitants tell him, but the water is bad. He throws salt into the spring, and he says in the name of **YHWH**: “*I have healed these waters*” (*2 Kings* 2:19-22).
 
 ==The first city that fell ends with a healed spring.==
 

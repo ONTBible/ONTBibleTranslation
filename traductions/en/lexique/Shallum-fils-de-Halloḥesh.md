@@ -9,13 +9,13 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallūm* / שַׁלּוּם) may mean “repayment”, what is given back to someone.
 
 ## “He and his daughters”
 
-Shallūm is the **sař**, the leader, of half the district of Yəřūshālayim. He repairs his part of the wall, and the verse adds: “*he and his daughters*” (*Nehemiah* 3:12). ==In the whole list of the builders, these are the only women spoken of.== Their names are not given. The leader of the other half of the district, [[Refayah-fils-de-Ḥur|Řəfāyāh]], works a little higher up. Elsewhere, “daughters” sometimes means the villages around a city, and some understand it that way. But here, the word follows a man's name.
+Shallūm is the **sař**, the leader, of half the district of [[Yerushalayim|Yəřūshālayim]]. He repairs his part of the wall, and the verse adds: “*he and his daughters*” (*Nehemiah* 3:12). ==In the whole list of the builders, these are the only women spoken of.== Their names are not given. The leader of the other half of the district, [[Refayah-fils-de-Ḥur|Řəfāyāh]], works a little higher up. Elsewhere, “daughters” sometimes means the villages around a city, and some understand it that way. But here, the word follows a man's name.
 
 ## See also
 

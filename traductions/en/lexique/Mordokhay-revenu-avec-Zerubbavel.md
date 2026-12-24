@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Mořdŏkhay* / מׇרְדֳּכַי) is a name of foreign origin. We do not know for certain what it means.
 
 ## The same one as with ʾÈstéř?
 
-A Mořdŏkhay comes back from Bāvèl to Yəřūshālayim, among the men who lead the convoy with [[Zerubbavel|Zəřubbāvèl]] (*Ezra* 2:2; *Nehemiah* 7:7). Another [[Mordekhai|Mořdŏkhay]] is much more famous. He brings up his cousin ʾÈstéř, who becomes queen. That one lives in Shūshan, the city of the king of Pāřas, and the book of *Esther* does not speak of a return. Nothing in the text says that the two men are one and the same.
+A Mořdŏkhay comes back from [[Bavel|Bāvèl]] to [[Yerushalayim|Yəřūshālayim]], among the men who lead the convoy with [[Zerubbavel|Zəřubbāvèl]] (*Ezra* 2:2; *Nehemiah* 7:7). Another [[Mordekhai|Mořdŏkhay]] is much more famous. He brings up his cousin [[ʾEster|ʾÈstéř]], who becomes queen. That one lives in [[Shushan|Shūshan]], the city of the king of [[Paras|Pāřas]], and the book of *Esther* does not speak of a return. Nothing in the text says that the two men are one and the same.
 
 ## The same name
 

@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəmūʾél* / נְמוּאֵל). We do not know what this name means.
 
 ## The brother we do not see
 
-[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], of the tribe of Řəʾūvén, has three sons. Two of them, [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], are famous: they rebelled against Moshèh, and the earth swallowed them.
+[[ʾEliʾav-fils-de-Palluʾ|ʾĔlīʾāv]], of the tribe of [[Reʾuven|Řəʾūvén]], has three sons. Two of them, [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]], are famous: they rebelled against [[Mosheh|Moshèh]], and the earth swallowed them.
 
-The story of the rebellion never speaks of the third. We discover Nəmūʾél later, when the people are counted in the plains of Mōʾāv. He is even named before his brothers (*Numbers* 26:9). Nothing says that he took part in their rebellion.
+The story of the rebellion never speaks of the third. We discover Nəmūʾél later, when the people are counted in the plains of [[Moʾav|Mōʾāv]]. He is even named before his brothers (*Numbers* 26:9). Nothing says that he took part in their rebellion.
 
 ## See also
 

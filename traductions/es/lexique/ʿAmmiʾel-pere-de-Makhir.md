@@ -8,21 +8,21 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīʾél* / עַמִּיאֵל). El nombre significa «**ʾÉl** es mi pariente»: **ʾÉl** es un nombre de Dios, y el principio habla de la familia, de los allegados.
 
-## Una casa en Loʾ Dəvāř
+## Una casa en Lō Dəvāř
 
-A ʿAmmīʾél se lo conoce por su hijo, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Cada vez que este hijo aparece, lo presentan de la misma manera: «*Mākhīř, hijo de ʿAmmīʾél*», de Loʾ Dəvāř (*2 Samuel* 9:4-5).
+A ʿAmmīʾél se lo conoce por su hijo, [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]. Cada vez que este hijo aparece, lo presentan de la misma manera: «[[Makhir-fils-d-ʿAmmiʾel|Mākhīř]]*, hijo de ʿAmmīʾél*», de [[Lo-Devar|Lō Dəvāř]] (*2 Samuel* 9:4-5).
 
-En esa casa vive escondido el nieto de Shāʾūl, [[Mefivoshet|Məfīvoshèth]], cuando [[Dawid|Dāwid]] manda buscarlo. El texto no dice si ʿAmmīʾél vivía todavía cuando su hijo le abrió la puerta al joven.
+En esa casa vive escondido el nieto de [[Shaʾul-fils-de-Qish|Shāʾūl]], [[Mefivoshet|Məfīvoshèth]], cuando [[Dawid|Dāwid]] manda buscarlo. El texto no dice si ʿAmmīʾél vivía todavía cuando su hijo le abrió la puerta al joven.
 
 ## Un nombre que llevan otros
 
-Su nombre vuelve una última vez cuando Dāwid, en fuga, recibe comida. Mākhīř es uno de los tres hombres que lo ayudan (*2 Samuel* 17:27).
+Su nombre vuelve una última vez cuando [[Dawid|Dāwid]], en fuga, recibe comida. [[Makhir-fils-d-ʿAmmiʾel|Mākhīř]] es uno de los tres hombres que lo ayudan (*2 Samuel* 17:27).
 
-Otro versículo habla de un ʿAmmīʾél, padre de Bath-Shūaʿ, una **ʾishshāh** de Dāwid (*1 Crónicas* 3:5). Nada indica que sea el de Loʾ Dəvāř. *2 Samuel* 11:3 llama, por cierto, ʾĔlīʿām a ese padre.
+Otro versículo habla de un ʿAmmīʾél, padre de [[Bat-Shevaʿ|Bath-Shūaʿ]], una **ʾishshāh** de [[Dawid|Dāwid]] (*1 Crónicas* 3:5). Nada indica que sea el de [[Lo-Devar|Lō Dəvāř]]. *2 Samuel* 11:3 llama, por cierto, [[ʾEliʿam-pere-de-Bat-Shevaʿ|ʾĔlīʿām]] a ese padre.
 
 ## Ver también
 

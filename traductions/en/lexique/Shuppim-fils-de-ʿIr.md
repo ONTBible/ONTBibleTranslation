@@ -9,17 +9,17 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shuppim* / שֻׁפִּם). We do not know what this name means.
 
 ## Always with Ḥuppim
 
-We never read this Shuppim without his brother [[Ḥuppim-fils-de-ʿIr|Ḥuppim]]. They are first the sons of [[ʿIr-pere-de-Shuppim|ʿĪř]] (*1 Chronicles* 7:12). Then they appear in the marriage of Mākhīř, one of whose wives seems to come from their family (*1 Chronicles* 7:15).
+We never read this Shuppim without his brother [[Ḥuppim-fils-de-ʿIr|Ḥuppim]]. They are first the sons of [[ʿIr-pere-de-Shuppim|ʿĪř]] (*1 Chronicles* 7:12). Then they appear in the marriage of [[Makhir-fils-de-Menashsheh|Mākhīř]], one of whose wives seems to come from their family (*1 Chronicles* 7:15).
 
-The book of *Numbers* gives Binyāmin two sons with similar names, Shəfūfām and Ḥūfām (*Numbers* 26:39). They are perhaps the same families.
+The book of *Numbers* gives [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] two sons with similar names, [[Muppim|Shəfūfām]] and [[Ḥuppim-fils-de-Binyamin|Ḥūfām]] (*Numbers* 26:39). They are perhaps the same families.
 
-[[Shuppim-le-portier|Another Shuppim]] guards a gate on the west, in the time of Dāwid (*1 Chronicles* 26:16).
+[[Shuppim-le-portier|Another Shuppim]] guards a gate on the west, in the time of [[Dawid|Dāwid]] (*1 Chronicles* 26:16).
 
 ## See also
 

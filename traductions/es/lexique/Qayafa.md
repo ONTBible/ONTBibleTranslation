@@ -8,7 +8,7 @@
 - *ʾ*: se escribe, pero aquí no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 No es su nombre. Es ==el nombre de su familia==, o un apodo que llegó a serlo. Josefo, el historiador del Segundo Templo, lo llama «*Yōséf, a quien llamaban también Qayafa*». Su nombre de pila era, pues, Yōséf, y *Qayyāfāʾ* decía de qué casa era.
 
@@ -18,15 +18,15 @@ El sentido de la palabra no está establecido.
 
 ## Lo que el corpus hace con él
 
-Es **kohén gādōl**, y por mucho tiempo. Josefo lo muestra nombrado por el prefecto Valerio Grato y depuesto por Vitelio, el gobernador de Siria: eso hace cerca de dieciocho años. Es el yerno de Ḥānan, que lo fue antes que él (*Juan* 18:13). *Lucas* fecha por ellos dos el momento en que la palabra viene sobre [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] en el desierto (*Lucas* 3:2).
+Es **kohén gādōl**, y por mucho tiempo. Josefo lo muestra nombrado por el prefecto Valerio Grato y depuesto por Vitelio, el gobernador de Siria: eso hace cerca de dieciocho años. Es el yerno de [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]], que lo fue antes que él (*Juan* 18:13). *Lucas* fecha por ellos dos el momento en que la palabra viene sobre [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] en el desierto (*Lucas* 3:2).
 
 El **kohén** es el que mantiene abiertos el uno al otro el dominio de los hombres y el de **YHWH**. El relato coloca a ese hombre, con ese cargo, en el punto donde todo se decide.
 
 Un consejo se reúne, inquieto por lo que hace [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y por lo que Roma podría concluir de ello. Qayafa toma la palabra: «*ustedes no saben nada. No comprenden que es mejor para ustedes que un solo hombre muera por el pueblo, y que la nación entera no perezca*» (*Juan* 11:49-50).
 
-*Juan* añade enseguida un comentario, y es ese comentario el que hace de Qayafa un caso: ==no lo dijo por sí mismo==. Siendo **kohén gādōl** aquel año, anunció que Yéshūaʿ iba a morir por la nación (*Juan* 11:51). El texto une la palabra al cargo, no al hombre. «*Aquel año*» no puede significar un mandato de un año, puesto que permaneció en el cargo mucho más tiempo: es el año del que habla el relato.
+*Juan* añade enseguida un comentario, y es ese comentario el que hace de Qayafa un caso: ==no lo dijo por sí mismo==. Siendo **kohén gādōl** aquel año, anunció que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] iba a morir por la nación (*Juan* 11:51). El texto une la palabra al cargo, no al hombre. «*Aquel año*» no puede significar un mandato de un año, puesto que permaneció en el cargo mucho más tiempo: es el año del que habla el relato.
 
-Es en su patio donde los grandes **kohănīm** y los ancianos se reúnen (*Mateo* 26:3), y es a él a quien Ḥānan envía a Yéshūaʿ, con las manos atadas (*Juan* 18:24). Y en las *Gəvūřōth ha-Nəvīʾīm*, está todavía entre los que interrogan a [[Kéfāʾ]] y a [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Hechos de los Apóstoles* 4:6).
+Es en su patio donde los grandes **kohănīm** y los ancianos se reúnen (*Mateo* 26:3), y es a él a quien [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] envía a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], con las manos atadas (*Juan* 18:24). Y en las *Gəvūřōth ha-Nəvīʾīm*, está todavía entre los que interrogan a [[Kéfāʾ]] y a [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Hechos de los Apóstoles* 4:6).
 
 ## Ver también
 

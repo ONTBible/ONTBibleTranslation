@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). Es una palabra del hebreo: lo que se oye, una noticia, un rumor. Viene de *shāmaʿ*, oír.
 
 ## El valle donde se detuvo la luna
 
-ʾAyyālōn es una ciudad por encima de un valle. Yəhōshuaʿ había pedido allí a la luna que se quedara inmóvil (*Josué* 10:12). Shèmaʿ es uno de sus jefes, con [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Juntos, expulsan a la gente de Gath, una ciudad de los Pəlishtīm (*1 Crónicas* 8:13).
+[[ʾAyyalon|ʾAyyālōn]] es una ciudad por encima de un valle. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] había pedido allí a la luna que se quedara inmóvil (*Josué* 10:12). Shèmaʿ es uno de sus jefes, con [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]]. Juntos, expulsan a la gente de [[Gat|Gath]], una ciudad de los [[Pelishtim|Pəlishtīm]] (*1 Crónicas* 8:13).
 
-Los hijos de Bəřiʿāh son nombrados justo después. Los de Shèmaʿ no lo son. Más adelante, sin embargo, la lista da nueve hijos a un tal Shimʿī (*1 Crónicas* 8:19-21): el nombre es muy parecido, y quizá sea el mismo hombre.
+Los hijos de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] son nombrados justo después. Los de Shèmaʿ no lo son. Más adelante, sin embargo, la lista da nueve hijos a un tal [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Crónicas* 8:19-21): el nombre es muy parecido, y quizá sea el mismo hombre.
 
 ## Ver también
 

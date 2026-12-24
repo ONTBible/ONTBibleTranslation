@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾIddō* / אִדּוֹ). No se sabe qué significa este nombre.
 
 ## El jefe de Kāsifyāʾ
 
-ʾIddō dirige un lugar llamado Kāsifyāʾ, que ya no se sabe situar. Allí viven servidores del santuario. ʿÈzřāʾ, camino de Yəřūshālayim, los necesita. Le envía once hombres, y pone «*palabras en su boca*»: les dicta el mensaje (*Esdras* 8:17).
+ʾIddō dirige un lugar llamado [[Kasifyaʾ|Kāsifyāʾ]], que ya no se sabe situar. Allí viven servidores del santuario. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], camino de [[Yerushalayim|Yəřūshālayim]], los necesita. Le envía once hombres, y pone «*palabras en su boca*»: les dicta el mensaje (*Esdras* 8:17).
 
-ʾIddō debió de aceptar. Los enviados vuelven con Shéřévəyāh, un hombre sensato, y sus dieciocho parientes, y luego con otros veinte hombres de Léwī y doscientos veinte servidores (*Esdras* 8:18-20).
+ʾIddō debió de aceptar. Los enviados vuelven con [[Shereveyah-de-la-famille-de-Maḥli|Shéřévəyāh]], un hombre sensato, y sus dieciocho parientes, y luego con otros veinte hombres de [[Lewi|Léwī]] y doscientos veinte servidores (*Esdras* 8:18-20).
 
 ## Cómo lo sabemos
 

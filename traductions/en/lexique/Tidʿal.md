@@ -6,13 +6,13 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Tidʿāl* / תִּדְעָל), king of [[Goyyim|Gōyim]]. Hebrew does not explain it. But the name looks very much like *Tudhaliya*, which four Hittite kings bore between about 1400 and 1200 BCE. Their country was Anatolia, today's Turkey. ==It is a kinship of names==: it does not say which of these kings would be ours, or even whether he is one of them.
 
 ## King of what?
 
-His title is strange. The others are kings of a country: [[Shinʿāř]], ʾÈllāsāř, [[ʿÉlām]]. He is king of *gōyim*, and **gōyim** is the ordinary word for ==the peoples==.
+His title is strange. The others are kings of a country: [[Shinʿāř]], [[ʾEllasar|ʾÈllāsāř]], [[ʿÉlām]]. He is king of *gōyim*, and **gōyim** is the ordinary word for ==the peoples==.
 
 It has been understood in several ways, for a long time:
 

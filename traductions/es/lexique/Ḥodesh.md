@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Ḥodèsh* / חֹדֶשׁ). Es una palabra corriente del hebreo: la luna nueva, y el mes que empieza con ella.
 
 ## La luna y las auroras
 
-[[Shaḥarayim|Shaḥăřayim]], cuyo nombre hace pensar en la aurora, tiene por **ʾishshāh** a una mujer que se llama «luna nueva». Están en los campos de Mōʾāv. Antes, él despidió a sus otras dos mujeres.
+[[Shaḥarayim|Shaḥăřayim]], cuyo nombre hace pensar en la aurora, tiene por **ʾishshāh** a una mujer que se llama «luna nueva». Están en los campos de [[Moʾav|Mōʾāv]]. Antes, él despidió a sus otras dos mujeres.
 
 Ḥodèsh da a luz siete hijos, de [[Yovav-fils-de-Shaḥarayim|Yōvāv]] a [[Mirmah|Miřmāh]] (*1 Crónicas* 8:9-10). La lista añade que son jefes de familia. De las tres mujeres, es ella la que tiene más hijos. El texto no dice de qué pueblo viene.
 

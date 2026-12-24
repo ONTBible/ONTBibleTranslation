@@ -9,15 +9,15 @@
 - *sh*: as in “ship”.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). We do not know what this name means.
 
 ## A descendant of Dāwid
 
-The first two leaders who leave Bāvèl with ʿÈzřāʾ are **kohănīm**. The third, Ḥattūsh, is from the family of [[Dawid|Dāwid]], the **mèlèkh** (*Ezra* 8:2). There is no longer any question of a throne: the country obeys the king of Pāřas, and Ḥattūsh comes back like the others.
+The first two leaders who leave [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] are **kohănīm**. The third, Ḥattūsh, is from the family of [[Dawid|Dāwid]], the **mèlèkh** (*Ezra* 8:2). There is no longer any question of a throne: the country obeys the king of [[Paras|Pāřas]], and Ḥattūsh comes back like the others.
 
-The list of the descendants of Dāwid also contains a [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], of the family of a certain Shəkhanyāh (*1 Chronicles* 3:22). Now this name Shəkhanyāh comes right after that of Ḥattūsh in the book of *Ezra*. Perhaps he is the same man.
+The list of the descendants of [[Dawid|Dāwid]] also contains a [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], of the family of a certain [[Shekhanyah-descendant-de-Zerubbavel|Shəkhanyāh]] (*1 Chronicles* 3:22). Now this name [[Shekhanyah-nomme-avec-Parʿosh|Shəkhanyāh]] comes right after that of Ḥattūsh in the book of *Ezra*. Perhaps he is the same man.
 
 ## The same name
 

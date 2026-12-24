@@ -9,7 +9,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəřaḥməʾél* / יְרַחְמְאֵל) means “may **ʾÉl** have compassion”.
 
@@ -17,11 +17,7 @@
 
 The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] has burned the scroll down to the last piece. He sends Yəřaḥməʾél and two others to seize [[Barukh|Bāřūkh]] the scribe and [[Yirmeyahu|Yiřməyāhū]] the **nāvīʾ**. The search finds nothing: “**YHWH** *hid them*” (*Jeremiah* 36:26).
 
-“Son of the **mèlèkh**” does not necessarily mean son of Yəhōyāqīm, who was then about thirty years old. He could be another member of the royal family, or it could be a title borne at the palace.
-
-## See also
-
-His house: ha-Mèlèkh his father.
+“Son of the **mèlèkh**” does not necessarily mean son of [[Yehoyaqim|Yəhōyāqīm]], who was then about thirty years old. He could be another member of the royal family, or it could be a title borne at the palace.
 
 ## The same name
 

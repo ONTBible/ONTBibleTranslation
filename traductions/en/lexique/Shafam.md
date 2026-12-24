@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Shāfām* / שָׁפָם). We do not know what this name means.
 
 ## Number two of the tribe
 
-The tribe of Gād has a leader, [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél]]. Shāfām comes right after him. The Hebrew calls him “*the second*”, *ha-mishnèh* (*1 Chronicles* 5:12). Elsewhere, the same word means the one who stands in for an important person or who helps him in his office.
+The tribe of [[Gad-fils-de-Yaʿaqov|Gād]] has a leader, [[Yoʾel-chef-dans-la-tribu-de-Gad|Yōʾél]]. Shāfām comes right after him. The Hebrew calls him “*the second*”, *ha-mishnèh* (*1 Chronicles* 5:12). Elsewhere, the same word means the one who stands in for an important person or who helps him in his office.
 
-He lives in the land of Bāshān, north of the lands of Řəʾūvén. No other man in the Bible is called Shāfām.
+He lives in the land of [[Bashan|Bāshān]], north of the lands of [[Reʾuven|Řəʾūvén]]. No other man in the Bible is called Shāfām.
 
 ## How we know this
 

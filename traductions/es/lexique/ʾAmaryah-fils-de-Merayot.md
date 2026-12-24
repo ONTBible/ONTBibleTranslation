@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). El nombre significa «Yāh ha prometido», del verbo *ʾāmař*, decir. *Yāh* es una forma corta de **YHWH**.
 
 ## El abuelo del kohén de Dāwid
 
-ʾĂmařyāh es hijo de [[Merayot|Məřāyōth]], en la familia de los **kohănīm**. Tiene por hijo a [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], y por nieto a Tsādōq, que servirá en el santuario bajo Dāwid (*1 Crónicas* 5:33-34 (6:7-8)).
+ʾĂmařyāh es hijo de [[Merayot|Məřāyōth]], en la familia de los **kohănīm**. Tiene por hijo a [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]], y por nieto a [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], que servirá en el santuario bajo [[Dawid|Dāwid]] (*1 Crónicas* 5:33-34 (6:7-8)).
 
-Siete generaciones más adelante, la misma lista tiene un segundo [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], también él padre de un ʾĂḥītūv y abuelo de un Tsādōq (*1 Crónicas* 5:37-38 (6:11-12)).
+Siete generaciones más adelante, la misma lista tiene un segundo [[ʾAmaryah-fils-de-ʿAzaryah|ʾĂmařyāh]], también él padre de un [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] y abuelo de un [[Tsadoq-pere-de-Shallum|Tsādōq]] (*1 Crónicas* 5:37-38 (6:11-12)).
 
 ## Ver también
 

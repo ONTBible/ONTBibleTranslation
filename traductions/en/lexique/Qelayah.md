@@ -7,15 +7,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Qélāyāh* / קֵלָיָה). We do not know what this name means.
 
 ## The man with two names
 
-In the long list of men married to foreign women, only one receives an added detail: “*Qélāyāh, that is Qəlītāʾ*” (*Ezra* 10:23). He must have been better known by this second name. He is of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]].
+In the long list of men married to foreign women, only one receives an added detail: “*Qélāyāh, that is [[Qelitaʾ|Qəlītāʾ]]*” (*Ezra* 10:23). He must have been better known by this second name. He is of the tribe of [[Lewi|Léwī]].
 
-A Qəlītāʾ later explains Moshèh's instructions to the people (*Nehemiah* 8:7), then puts his seal on a written pledge (*Nehemiah* 10:11 (10:10)). It is probably him. The pledge in fact forbids marriages with foreigners.
+A [[Qelitaʾ|Qəlītāʾ]] later explains [[Mosheh|Moshèh]]'s instructions to the people (*Nehemiah* 8:7), then puts his seal on a written pledge (*Nehemiah* 10:11 (10:10)). It is probably him. The pledge in fact forbids marriages with foreigners.
 
 ## How we know this
 

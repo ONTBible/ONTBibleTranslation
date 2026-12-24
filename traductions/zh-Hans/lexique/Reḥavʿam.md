@@ -1,0 +1,66 @@
+# Řəḥavʿām
+
+## 读音
+
+*ře-ḥav-ʿAM*——重音在 *ʿAM*。
+
+- *ř*：舌尖颤动，“rrr”，像西班牙语、意大利语或阿拉伯语的 r。绝不是拼音的 *r*（“日”），那个音舌尖不颤。
+- *ře*：*e* 极短，几乎吞掉，像轻声字“的”(de)里的 e。
+- *ḥ*：一个又强又热的 *h*，从喉咙深处呼出来，就像对着玻璃哈气。喉咙稍微收紧，但没有刮擦的声音。
+- *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+- *m*：要发出来：先发 *a*，再合上嘴唇发 *m*。
+
+## **Shém**（名字）
+
+（*Řəḥavʿām* / רְחַבְעָם）。这个名字的意思是“百姓扩展了”。他作王，一开头却几乎失去了全体百姓。
+
+## “减轻我们的担子”
+
+[[Shelomoh|Shəlomoh]] 死了。他的儿子 Řəḥavʿām 四十一岁。他到 [[Shekhem|Shəkhèm]] 去，全 [[Yisraʾel|Yisřāʾél]] 都来到那里，要立他作 **mèlèkh**。
+
+百姓提了一个条件。[[Shelomoh|Shəlomoh]] 叫他们做了许多苦工：“*你父亲使我们的轭沉重*”。他要是减轻一些，他们就服事他（*列王纪上* 12:4）。轭就是套在牛脖子上的那根木头。Řəḥavʿām 要三天时间。
+
+他先问那些给他父亲出过主意的长者。他们说：用 **tōv** 的话好好回答他们，他们就永远是你的人。然后他又问和他一起长大的年轻人。这些人教他把话说得更硬。
+
+## “我要用蝎子”
+
+第三天，[[Yarovʿam|Yāřovʿām]] 和百姓回来了。Řəḥavʿām 照着年轻人的话说：“*我父亲用鞭子责打你们，我要用蝎子责打你们*”（*列王纪上* 12:14）。
+
+回答马上就来了：“*我们在 [[Dawid|Dāwid]] 那里有什么份呢？[[Yisraʾel|Yisřāʾél]]，回你的帐篷去吧！*”（*列王纪上* 12:16）。大家就各自回家去了。
+
+Řəḥavʿām 派管苦役的 [[ʾAdoram|ʾĂdořām]] 到他们那里去。众人用石头把他打死了。==**mèlèkh** 急忙跳上车，逃回 [[Yerushalayim|Yəřūshālayim]]。==他手里只剩下 [[Yehudah|Yəhūdāh]]，还有 [[Binyamin|Binyāmin]]。故事又说，这事出于 **YHWH**，他早就对 [[Yarovʿam|Yāřovʿām]] 说过了。
+
+## 一句话止住的战争
+
+他召集了十八万人，要夺回失去的。**ʾĔlohīm** 的人 [[Shemaʿyah-naviʾ-au-temps-de-Reḥavʿam|Shəmaʿyāh]] 来对他说，不要和自己的弟兄打仗。Řəḥavʿām 听了，众人都回家去了（*列王纪上* 12:24）。
+
+于是他修筑了十五座坚固的城，其中有 [[Beit-Leḥem|Béth Lèḥèm]] 和 [[Ḥevron|Ḥèvřōn]]。他在城里安置了长官、粮食和兵器（*历代志下* 11:5-12）。他有十八个妻子，六十个妾。他最爱的是 [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]。他培养儿子 [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]，好在他以后作王。
+
+## 铜盾牌
+
+第五年，[[Mitsrayim|Mitsřayim]] 的王 [[Shishaq|Shīshaq]] 上来攻打 [[Yerushalayim|Yəřūshālayim]]。他夺走了宝物，还有 [[Shelomoh|Shəlomoh]] 的金盾牌。
+
+Řəḥavʿām 叫人另外造了一些，是铜的。他每次到 **YHWH** 的殿去，护卫兵就拿着盾牌走在他前面，然后再放回他们的房间里（*列王纪上* 14:27-28）。
+
+他作王十七年。*历代志下*用一句话评断他：他行了 **řaʿ**，“*因为他没有立定他的* **lév** *去寻求* **YHWH**”（*历代志下* 12:14）。他的名字也在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 祖先的名单里（*马太福音* 1:7）。
+
+## 另见
+
+父母：父亲 [[Shelomoh|Shəlomoh]]，母亲 [[Naʿamah-mere-de-Reḥavʿam|Naʿămāh]]。
+
+姐妹：[[Tafat|Tāfath]] 和 [[Basemat|Bāsəmath]]。
+
+他的妻子：[[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]]、[[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] 和 [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]]。
+
+儿女：[[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]]、[[Yeʿush-fils-de-Reḥavʿam|Yəʿūsh]]、[[Shemaryah-fils-de-Reḥavʿam|Shəmařyāh]]、[[Zaham|Zāham]]、[[ʿAttay-fils-de-Reḥavʿam|ʿAttay]]、[[Zizaʾ-fils-de-Reḥavʿam|Zīzāʾ]] 和 [[Shelomit-enfant-de-Reḥavʿam|Shəlomīth]]。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 50 次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 רְחַבְעָם 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 7346。
+
+## Source
+
+7346 · רְחַבְעָם

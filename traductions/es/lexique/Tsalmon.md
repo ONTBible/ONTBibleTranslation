@@ -7,15 +7,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Tsalmōn* / צַלְמוֹן). No se sabe con certeza qué significa este nombre. Es también el de una montaña cubierta de árboles, cerca de Shəkhèm (*Jueces* 9:48).
+(*Tsalmōn* / צַלְמוֹן). No se sabe con certeza qué significa este nombre. Es también el de una montaña cubierta de árboles, cerca de [[Shekhem|Shəkhèm]] (*Jueces* 9:48).
 
 ## El ʾĂḥōḥī
 
-Tsalmōn es uno de los Treinta, la tropa escogida de Dāwid (*2 Samuel* 23:28). Desciende de [[ʾAḥoaḥ|ʾĂḥōaḥ]], como [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], uno de los tres primeros combatientes.
+Tsalmōn es uno de los Treinta, la tropa escogida de [[Dawid|Dāwid]] (*2 Samuel* 23:28). Desciende de [[ʾAḥoaḥ|ʾĂḥōaḥ]], como [[ʾElʿazar-fils-de-Dodo|ʾÈlʿāzāř]], uno de los tres primeros combatientes.
 
-La otra lista da en el mismo lugar a «*ʿĪlay el ʾĂḥōḥī*» (*1 Crónicas* 11:29). El clan es el mismo, el nombre es distinto. Probablemente es el mismo hombre, y uno de los dos nombres pudo copiarse mal.
+La otra lista da en el mismo lugar a «*ʿĪlay el [[ʾAḥoaḥ|ʾĂḥōḥī]]*» (*1 Crónicas* 11:29). El clan es el mismo, el nombre es distinto. Probablemente es el mismo hombre, y uno de los dos nombres pudo copiarse mal.
 
 ## Cómo lo sabemos
 

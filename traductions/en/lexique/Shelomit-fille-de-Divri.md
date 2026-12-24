@@ -8,13 +8,13 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Shəlomīth* / שְׁלֹמִית). The name is linked to **shālōm**, the state of one who lacks nothing. Men bear it too.
 
 ## The only woman named in the book
 
-Shəlomīth is of the tribe of Dān. She had a son with a man from Mitsřayim. One day, in the camp, this son fights with a man of Yisřāʾél. He speaks the **shém** of **YHWH** and curses (*Leviticus* 24:11).
+Shəlomīth is of the tribe of [[Dan|Dān]]. She had a son with a man from [[Mitsrayim|Mitsřayim]]. One day, in the camp, this son fights with a man of [[Yisraʾel|Yisřāʾél]]. He speaks the **shém** of **YHWH** and curses (*Leviticus* 24:11).
 
 He is kept locked up, until it is known what **YHWH** decides. Then he is led out of the camp, and the people kill him by throwing stones (*Leviticus* 24:23). The story keeps silent about the son's name and gives that of the mother. It does not say what becomes of her.
 

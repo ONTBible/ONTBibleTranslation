@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «**ʾÉl** restablece». **ʾÉl** es un nombre de Dios.
 
 ## El único cantor
 
-En el santuario, unos cantores alaban a Dios durante el servicio. Ciento veintiocho habían vuelto de Bāvèl con el primer grupo (*Esdras* 2:41). Cuando ʿÈzřāʾ manda examinar los matrimonios con extranjeras, ==se nombra a un solo cantor: ʾÈlyāshīv== (*Esdras* 10:24).
+En el santuario, unos cantores alaban a Dios durante el servicio. Ciento veintiocho habían vuelto de [[Bavel|Bāvèl]] con el primer grupo (*Esdras* 2:41). Cuando [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] manda examinar los matrimonios con extranjeras, ==se nombra a un solo cantor: ʾÈlyāshīv== (*Esdras* 10:24).
 
 Inmediatamente después vienen tres porteros, con [[Shallum-portier-marie-à-une-etrangere|Shallum]] a la cabeza. Así la lista ordena a cada uno según su trabajo.
 

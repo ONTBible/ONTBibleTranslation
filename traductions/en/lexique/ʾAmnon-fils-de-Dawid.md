@@ -8,35 +8,35 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾAmnōn* / אַמְנוֹן). The name means “faithful”.
 
 ## The firstborn
 
-ʾAmnōn is the eldest of the sons of [[Dawid|Dāwid]]. He was born in Ḥèvřōn, before his father reigned over all Yisřāʾél. His mother is [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], from Yizřəʿèʾl (*2 Samuel* 3:2).
+ʾAmnōn is the eldest of the sons of [[Dawid|Dāwid]]. He was born in [[Ḥevron|Ḥèvřōn]], before his father reigned over all [[Yisraʾel|Yisřāʾél]]. His mother is [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], from Yizřəʿèʾl (*2 Samuel* 3:2).
 
 ## A false illness
 
-His half brother ʾAvshālōm has a very beautiful sister, [[Tamar-fille-de-Dawid|Tāmāř]]. ʾAmnōn desires her so much that he falls ill over it. His cousin [[Yonadav|Yōnādāv]], a clever man, notices how unwell he looks and gives him an idea: go to bed, and ask the **mèlèkh** to have Tāmāř come and prepare food for him.
+His half brother [[ʾAvshalom|ʾAvshālōm]] has a very beautiful sister, [[Tamar-fille-de-Dawid|Tāmāř]]. ʾAmnōn desires her so much that he falls ill over it. His cousin [[Yonadav|Yōnādāv]], a clever man, notices how unwell he looks and gives him an idea: go to bed, and ask the **mèlèkh** to have [[Tamar-fille-de-Dawid|Tāmāř]] come and prepare food for him.
 
-Dāwid lets himself be deceived and sends his daughter. She kneads the dough in front of ʾAmnōn and bakes cakes. He refuses to eat, sends everyone out, then asks her to bring the dish into his bedroom (*2 Samuel* 13:10).
+[[Dawid|Dāwid]] lets himself be deceived and sends his daughter. She kneads the dough in front of ʾAmnōn and bakes cakes. He refuses to eat, sends everyone out, then asks her to bring the dish into his bedroom (*2 Samuel* 13:10).
 
 ## The crime
 
-He seizes her. She begs him: “*No, my brother, do not do me violence. That is not done in Yisřāʾél*” (*2 Samuel* 13:12). She tells him to speak to the **mèlèkh** instead. ==He will not listen to her, and he rapes her.==
+He seizes her. She begs him: “*No, my brother, do not do me violence. That is not done in [[Yisraʾel|Yisřāʾél]]*” (*2 Samuel* 13:12). She tells him to speak to the **mèlèkh** instead. ==He will not listen to her, and he rapes her.==
 
 Immediately afterward, he begins to hate her, more strongly than he had loved her. “*Get up, go away*”, he tells her (*2 Samuel* 13:15). She answers that driving her out is even worse. He calls his servant, has her thrown outside and has the door shut behind her.
 
-Tāmāř tears her robe and goes away crying out. ʾAvshālōm takes her into his house. Dāwid learns everything and becomes very angry. The story does not say that he punished ʾAmnōn.
+[[Tamar-fille-de-Dawid|Tāmāř]] tears her robe and goes away crying out. [[ʾAvshalom|ʾAvshālōm]] takes her into his house. [[Dawid|Dāwid]] learns everything and becomes very angry. The story does not say that he punished ʾAmnōn.
 
 ## The shearing feast
 
-[[ʾAvshalom|ʾAvshālōm]] hates ʾAmnōn, but he says nothing. Two years pass. He has his sheep sheared and invites all the sons of the **mèlèkh** to the feast. Dāwid is surprised that he insists on having ʾAmnōn: “*Why would he go with you?*” (*2 Samuel* 13:26). In the end he gives in.
+[[ʾAvshalom|ʾAvshālōm]] hates ʾAmnōn, but he says nothing. Two years pass. He has his sheep sheared and invites all the sons of the **mèlèkh** to the feast. [[Dawid|Dāwid]] is surprised that he insists on having ʾAmnōn: “*Why would he go with you?*” (*2 Samuel* 13:26). In the end he gives in.
 
-ʾAvshālōm has given his orders. When the wine has made ʾAmnōn merry, his servants strike him and kill him. The other sons jump on their mules and flee.
+[[ʾAvshalom|ʾAvshālōm]] has given his orders. When the wine has made ʾAmnōn merry, his servants strike him and kill him. The other sons jump on their mules and flee.
 
-At first Dāwid is told that all his sons are dead. It is Yōnādāv, the same cousin, who sets him right: “*Only ʾAmnōn is dead*” (*2 Samuel* 13:32). ʾAvshālōm had been preparing this, he says, since the day his sister was raped.
+At first [[Dawid|Dāwid]] is told that all his sons are dead. It is [[Yonadav|Yōnādāv]], the same cousin, who sets him right: “*Only ʾAmnōn is dead*” (*2 Samuel* 13:32). [[ʾAvshalom|ʾAvshālōm]] had been preparing this, he says, since the day his sister was raped.
 
 ## See also
 

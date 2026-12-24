@@ -6,13 +6,13 @@
 
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Sallāy* / סַלָּי). No se sabe qué significa este nombre.
 
 ## Novecientos veintiocho
 
-Sallāy viene justo antes de un número: 928. Es el total de los hombres de Binyāmin que viven en Yəřūshālayim en tiempos de Nəḥèmyāh (*Nehemías* 11:8). Son casi el doble que los de Pèřèts, de la tribu de Yəhūdāh, que son 468 (*Nehemías* 11:6).
+Sallāy viene justo antes de un número: 928. Es el total de los hombres de [[Binyamin|Binyāmin]] que viven en [[Yerushalayim|Yəřūshālayim]] en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 11:8). Son casi el doble que los de [[Perets-fils-de-Yehudah|Pèřèts]], de la tribu de [[Yehudah|Yəhūdāh]], que son 468 (*Nehemías* 11:6).
 
 El nombre de Sallāy se parece al de [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], en el versículo anterior. Está pegado al de [[Gabbay]], sin «y». El texto no permite saber si se trata de dos hombres o de uno solo.
 

@@ -17,11 +17,11 @@ These are two different acts, and Hebrew names the second.
 
 **Mōřèh** (מוֹרֶה) comes from *yāřāh* (*yāřāh* / יָרָה) — and the first meaning of this verb is not to teach. It is ==to throw, to cast, to shoot==. The song of the sea uses it for what is done to an army: *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — he ==threw== it into the sea (*Exodus* 15:4). Nothing of a teacher in that.
 
-And the word **mōřèh** itself, in exactly this form, refers to ==the archer in the act of shooting==. Yəhōnāthān sends his boy to look for the arrows *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — the ones that I shoot —, and the end of the verse says the bare verb again: he shot the arrow (*1 Samuel* 20:36). The participle and the verb answer each other in the same breath, and they speak only of a path through the air.
+And the word **mōřèh** itself, in exactly this form, refers to ==the archer in the act of shooting==. [[Yehonatan|Yəhōnāthān]] sends his boy to look for the arrows *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — the ones that I shoot —, and the end of the verse says the bare verb again: he shot the arrow (*1 Samuel* 20:36). The participle and the verb answer each other in the same breath, and they speak only of a path through the air.
 
 The same form serves elsewhere for a contemptible man who ==makes signs with his fingers==: *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), in the book of *Proverbs* (6:13). ==He points==, and that is enough to show what he means.
 
-And here is the gesture from the beginning, the one about the way. Yaʿăqov is going down to his son Yōséf, and he sends Yəhūdāh ahead of him *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==to show the way== to Goshèn (*Genesis* 46:28). It is the same verb. This is not about a lesson: it is about arriving.
+And here is the gesture from the beginning, the one about the way. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is going down to his son [[Yosef-fils-de-Yaʿaqov|Yōséf]], and he sends [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] ahead of him *lə-hōřoth* (*lə-hōřoth* / לְהוֹרֹת), ==to show the way== to Goshèn (*Genesis* 46:28). It is the same verb. This is not about a lesson: it is about arriving.
 
 There is the whole word. A hand that throws, a hand that shows: ==a single gesture, and it always goes from here to there==. To teach, in this language, is ==to direct someone's attention toward a precise place==. It is not to fill — it is to aim.
 
@@ -73,7 +73,7 @@ The most beautiful passage is in *Yəshaʿyāhū*. “*Your eyes will see your *
 
 The English word means someone who ==possesses knowledge== and passes it on. We measure his skill by what he knows, and one can know a great deal without having lived through anything.
 
-Hebrew puts the **mōřèh** beside **daʿath**. “*To whom will he teach* (yōřèh) déʿāh*?*”, asks *Yəshaʿyāhū* (*Isaiah* 28:9), with a word of the same family. And the lips of the **kohén** “*keep* **daʿath**” when people seek *tōřāh* from his mouth (*Malachi* 2:7). Now this knowing is also said of the **ʾādām** and of Ḥawwāh, his **ʾishshāh** (*Genesis* 4:1). It is to know ==from having come near==, not from having read.
+Hebrew puts the **mōřèh** beside **daʿath**. “*To whom will he teach* (yōřèh) déʿāh*?*”, asks *Yəshaʿyāhū* (*Isaiah* 28:9), with a word of the same family. And the lips of the **kohén** “*keep* **daʿath**” when people seek *tōřāh* from his mouth (*Malachi* 2:7). Now this knowing is also said of the **ʾādām** and of [[Ḥawwah|Ḥawwāh]], his **ʾishshāh** (*Genesis* 4:1). It is to know ==from having come near==, not from having read.
 
 In other words:
 
@@ -88,11 +88,11 @@ The same word names ==a place==, and so the reader who touches one arrives here.
 
 Imagine the arrival. A man has left his house, his kindred, the city of his father. He moves forward in a land he has never seen and where he owns ==nothing== — not a field, not a well, not a tomb. He has no right to this soil. The corpus takes the trouble to say so in the same sentence: ==the [[Kenaʿani|Kənaʿănī]] was then in the land==.
 
-He goes through as far as the ==place== of [[Shekhem|Shəkhèm]] — and the verse says literally *məqōm Shəkhèm* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), the **māqōm**, that which keeps standing what is found there. Then he stops under a tree: *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
+He goes through as far as the ==place== of [[Shekhem|Shəkhèm]] — and the verse says literally *məqōm [[Shekhem|Shəkhèm]]* (*məqōm Shəkhèm* / מְקוֹם שְׁכֶם), the **māqōm**, that which keeps standing what is found there. Then he stops under a tree: *ʾélōn Mōřèh* (*ʾélōn Mōřèh* / אֵלוֹן מוֹרֶה).
 
 We do not know exactly which tree it was. The Greek translation says “the tall oak”, and many scholars lean toward a terebinth.
 
-A large tree standing alone, in that world, is not scenery. It is ==what you see from far away== when everything else is flat and dry, the only shaded spot for hours of walking, the landmark you give to someone who has to find you. People sit down there because that is where people sit down. ==What follows is a reading, not the verse==: some have seen in *ʾélōn Mōřèh* a tree where people came to seek a direction. The name lends itself to this, and the corpus knows other trees where people come to seek a word: the palm tree where they go up to Dəvōřāh for **mishpāt** (*Judges* 4:5), and, near Shəkhèm in fact, the *ʾélōn məʿōnənīm*, “the diviners' tree” (*Judges* 9:37). ==The verse itself names only the place and the tree.==
+A large tree standing alone, in that world, is not scenery. It is ==what you see from far away== when everything else is flat and dry, the only shaded spot for hours of walking, the landmark you give to someone who has to find you. People sit down there because that is where people sit down. ==What follows is a reading, not the verse==: some have seen in *ʾélōn Mōřèh* a tree where people came to seek a direction. The name lends itself to this, and the corpus knows other trees where people come to seek a word: the palm tree where they go up to [[Devorah|Dəvōřāh]] for **mishpāt** (*Judges* 4:5), and, near [[Shekhem|Shəkhèm]] in fact, the *ʾélōn məʿōnənīm*, “the diviners' tree” (*Judges* 9:37). ==The verse itself names only the place and the tree.==
 
 So [[ʾAvřām]] is not in a desert. He is ==at the most visible point of another man's land==, with nothing to hold him there.
 
@@ -110,13 +110,13 @@ The corpus states the fact and does not say one word more about it.
 
 The name comes back twice, and never as a mere point on a map.
 
-*Dəvāřīm* recalls it ==in the plural== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), the trees of Mořèh — to locate two mountains, Gəřizīm and ʿÉvāl, opposite Gilgal (*Deuteronomy* 11:29-30).
+*Dəvāřīm* recalls it ==in the plural== — *ʾélōné Mořèh* (*ʾélōné Mořèh* / אֵלוֹנֵי מֹרֶה), the trees of Mořèh — to locate two mountains, [[Gerizim|Gəřizīm]] and [[ʿEval-la-montagne|ʿÉvāl]], opposite [[Gilgal|Gilgāl]] (*Deuteronomy* 11:29-30).
 
-*Shofətīm* names a ==hill== (*Judges* 7:1): *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). Gidʿōn camps facing it, at the spring of Ḥăřod; the camp of Midyān stretches to the north, in the valley, ==from that very hill==. This time, the place that shows the direction is on the side of what has to be faced.
+*Shofətīm* names a ==hill== (*Judges* 7:1): *Givʿath ha-Mōřèh* (*Givʿath ha-Mōřèh* / גִּבְעַת הַמּוֹרֶה). [[Gidʿon|Gidʿōn]] camps facing it, at the spring of [[Ḥarod|Ḥăřod]]; the camp of [[Midyan|Midyān]] stretches to the north, in the valley, ==from that very hill==. This time, the place that shows the direction is on the side of what has to be faced.
 
 ## Its place among the five
 
-Shəmūʾél, as he hands over the leading of the people to a king, still promises them one thing: “*I will teach you the way that is **tōv** and straight*” (*1 Samuel* 12:23). It is the verb of the **mōřèh**, in the mouth of a **nāvīʾ**.
+[[Shemuʾel|Shəmūʾél]], as he hands over the leading of the people to a king, still promises them one thing: “*I will teach you the way that is **tōv** and straight*” (*1 Samuel* 12:23). It is the verb of the **mōřèh**, in the mouth of a **nāvīʾ**.
 
 So the ONT places teaching among the five tasks it counts for the **nāvīʾ**, and this one is ==the one that remains after him==. The **məvasséř** carries outward, the **ḥozèh** enters into what is veiled, the **řoʿèh** leads. The **mōřèh** ==builds what will last==: people able to receive, and so to pass on in their turn.
 

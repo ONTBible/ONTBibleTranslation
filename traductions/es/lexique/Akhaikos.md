@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Akhaikos* / Ἀχαϊκός). El nombre es griego: «el de Akhaia», el país de Korinthos.
+(*Akhaikos* / Ἀχαϊκός). El nombre es griego: «el de [[Akhaia]]», el país de [[Korinthos]].
 
 ## Tres visitantes de Korinthos
 
-Shāʾūl está en Efesos, al otro lado del mar, cuando llegan tres hombres de Korinthos: [[Stefanas]], [[Fortounatos]] y Akhaikos. «*Lo que me faltaba de ustedes, ellos lo han colmado*», escribe (*1 Corintios* 16:17).
+[[Shaʾul-de-Tarsos|Shāʾūl]] está en [[Efesos]], al otro lado del mar, cuando llegan tres hombres de [[Korinthos]]: [[Stefanas]], [[Fortounatos]] y Akhaikos. «*Lo que me faltaba de ustedes, ellos lo han colmado*», escribe (*1 Corintios* 16:17).
 
-Akhaikos es nombrado en último lugar. Quizá pertenecía a la casa de Stefanas, pero no está escrito. Shāʾūl pide a los de Korinthos que sepan reconocer a hombres así (*1 Corintios* 16:18).
+Akhaikos es nombrado en último lugar. Quizá pertenecía a la casa de [[Stefanas]], pero no está escrito. [[Shaʾul-de-Tarsos|Shāʾūl]] pide a los de [[Korinthos]] que sepan reconocer a hombres así (*1 Corintios* 16:18).
 
 ## Cómo lo sabemos
 

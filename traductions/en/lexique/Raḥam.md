@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Řaḥam* / רַחַם). We are not sure of the meaning. The name could mean “young girl”. It also has the same letters as the word “compassion”.
 
 ## Grandson of Ḥèvřōn
 
-Řaḥam is the son of [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], and the grandson of Ḥèvřōn. He is the “*father of [[Yorqoʿam|Yořqŏʿām]]*” (*1 Chronicles* 2:44).
+Řaḥam is the son of [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]], and the grandson of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]]. He is the “*father of [[Yorqoʿam|Yořqŏʿām]]*” (*1 Chronicles* 2:44).
 
-His name contains the letters found in the middle of Yəřaḥməʾél, “may **ʾÉl** have compassion”. Now Yəřaḥməʾél is the brother of his ancestor Kālév. This may be only a coincidence. The text points out nothing.
+His name contains the letters found in the middle of Yəřaḥməʾél, “may **ʾÉl** have compassion”. Now [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] is the brother of his ancestor [[Kalev-fils-de-Ḥetsron|Kālév]]. This may be only a coincidence. The text points out nothing.
 
 ## See also
 

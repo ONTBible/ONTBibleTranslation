@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Řèshèf* / רֶשֶׁף). The same word means “flame” or “lightning”.
 
 ## A missing word
 
-In this verse, each name is followed by “*his son*”. Řèfaḥ his son, [[Telaḥ|Tèlaḥ]] his son, Taḥan his son. Only Řèshèf does not have these words (*1 Chronicles* 7:25).
+In this verse, each name is followed by “*his son*”. [[Refaḥ|Řèfaḥ]] his son, [[Telaḥ|Tèlaḥ]] his son, [[Taḥan-fils-de-Telaḥ|Taḥan]] his son. Only Řèshèf does not have these words (*1 Chronicles* 7:25).
 
-Is he the brother of [[Refaḥ|Řèfaḥ]] or his son? We cannot know. In any case, he belongs to the family of ʾÈfřayim from which Yəhōshuaʿ will come.
+Is he the brother of [[Refaḥ|Řèfaḥ]] or his son? We cannot know. In any case, he belongs to the family of [[ʾEfrayim|ʾÈfřayim]] from which [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] will come.
 
 ## See also
 

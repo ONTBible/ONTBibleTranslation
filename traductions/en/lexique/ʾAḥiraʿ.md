@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīřaʿ* / אֲחִירַע). The name seems to say “my brother is **řaʿ**”, that is, bad. It is a surprising name for a child, and the text does not explain it.
 
 ## The last of the twelve
 
-ʾĂḥīřaʿ is the leader of the tribe of [[Naftali|Naftālī]]. On all the lists of that time, he comes last: when the leaders who will help Moshèh are named (*Numbers* 1:15), when the camp is set in order (*Numbers* 2:29), when they set out (*Numbers* 10:27). He is at the head of 53,400 men.
+ʾĂḥīřaʿ is the leader of the tribe of [[Naftali|Naftālī]]. On all the lists of that time, he comes last: when the leaders who will help [[Mosheh|Moshèh]] are named (*Numbers* 1:15), when the camp is set in order (*Numbers* 2:29), when they set out (*Numbers* 10:27). He is at the head of 53,400 men.
 
 ## The day the total is counted
 

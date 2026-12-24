@@ -8,15 +8,15 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Wayzāthāʾ* / וַיְזָתָא). Es un nombre extranjero, probablemente de Persia. No se sabe qué significa.
 
 ## El décimo y último
 
-Wayzāthāʾ cierra la lista de los hijos de [[Haman|Hāmān]] (*Ester* 9:9). Después de él viene el total: «*los diez hijos de Hāmān, hijo de Hammədāthāʾ*» (*Ester* 9:10).
+Wayzāthāʾ cierra la lista de los hijos de [[Haman|Hāmān]] (*Ester* 9:9). Después de él viene el total: «*los diez hijos de [[Haman|Hāmān]], hijo de [[Hammedataʾ|Hammədāthāʾ]]*» (*Ester* 9:10).
 
-Al día siguiente, a petición de la reina ʾÈstéř, su cuerpo es colgado con los de sus hermanos (*Ester* 9:14). De ese combate nace una fiesta, Fūřīm. Toma su nombre del *pūř*, la suerte que Hāmān había echado (*Ester* 9:26).
+Al día siguiente, a petición de la reina [[ʾEster|ʾÈstéř]], su cuerpo es colgado con los de sus hermanos (*Ester* 9:14). De ese combate nace una fiesta, Fūřīm. Toma su nombre del *pūř*, la suerte que [[Haman|Hāmān]] había echado (*Ester* 9:26).
 
 ## Ver también
 

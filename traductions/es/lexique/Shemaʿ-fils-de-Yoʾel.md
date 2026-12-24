@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). El nombre viene del verbo *shāmaʿ*, oír. En hebreo, *shémaʿ* es el ruido que se oye, la noticia que circula.
 
 ## Una familia de ganaderos
 
-Shèmaʿ es el abuelo de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], de la tribu de Řəʾūvén (*1 Crónicas* 5:8). Sus descendientes tienen tantos animales que sus tierras se extienden hasta el borde del desierto (*1 Crónicas* 5:9).
+Shèmaʿ es el abuelo de [[Belaʿ-fils-de-ʿAzaz|Bèlaʿ]], de la tribu de [[Reʾuven|Řəʾūvén]] (*1 Crónicas* 5:8). Sus descendientes tienen tantos animales que sus tierras se extienden hasta el borde del desierto (*1 Crónicas* 5:9).
 
-En tiempos del **mèlèkh** Shāʾūl, esta tribu hace la guerra a los Hagřiʾīm, un pueblo del desierto. Vence y se instala en sus tiendas (*1 Crónicas* 5:10). El texto no dice si Shèmaʿ vivió antes o después de esa guerra.
+En tiempos del **mèlèkh** [[Shaʾul-fils-de-Qish|Shāʾūl]], esta tribu hace la guerra a los [[Hagri|Hagřiʾīm]], un pueblo del desierto. Vence y se instala en sus tiendas (*1 Crónicas* 5:10). El texto no dice si Shèmaʿ vivió antes o después de esa guerra.
 
 ## Ver también
 

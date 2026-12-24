@@ -9,13 +9,13 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʿAshwāth* / עַשְׁוָת). No se sabe bien qué significa este nombre.
 
 ## El tercer hijo de Yaflét
 
-ʿAshwāth cierra la corta lista de los hijos de [[Yaflet|Yaflét]], en la tribu de ʾĀshéř (*1 Crónicas* 7:33). Con él, estamos en la quinta generación desde Yaʿăqov: ʾĀshéř, Bəřīʿāh, Ḥèvèř, Yaflét, ʿAshwāth. La lista no baja más por ese lado. Vuelve atrás y pasa al hermano de su padre.
+ʿAshwāth cierra la corta lista de los hijos de [[Yaflet|Yaflét]], en la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Crónicas* 7:33). Con él, estamos en la quinta generación desde [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], [[Yaflet|Yaflét]], ʿAshwāth. La lista no baja más por ese lado. Vuelve atrás y pasa al hermano de su padre.
 
 ## Ver también
 

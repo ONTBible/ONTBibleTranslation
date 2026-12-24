@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Pāséaḥ* / פָּסֵחַ) means “one who limps”.
 
 ## A nickname that became a name?
 
-The same verb, to limp, is used to tell of the accident of Məfīvoshèth, the grandson of Shāʾūl: at the age of five, he falls from his nurse's arms (*2 Samuel* 4:4). As for Pāséaḥ, we do not know if he limped. We know his son, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], who rebuilds the gate of the Yəshānāh in Yəřūshālayim (*Nehemiah* 3:6). A family of Temple servants is also called [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Ezra* 2:49).
+The same verb, to limp, is used to tell of the accident of [[Mefivoshet|Məfīvoshèth]], the grandson of [[Shaʾul-fils-de-Qish|Shāʾūl]]: at the age of five, he falls from his nurse's arms (*2 Samuel* 4:4). As for Pāséaḥ, we do not know if he limped. We know his son, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], who rebuilds the gate of the Yəshānāh in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:6). A family of Temple servants is also called [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Ezra* 2:49).
 
 ## See also
 

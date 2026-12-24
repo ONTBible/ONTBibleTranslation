@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
 
 ## El guardián repara
 
-Shəmaʿyāh guarda la Puerta del Oriente, la que mira al sol naciente (*Nehemías* 3:29). Es probablemente una puerta del Templo. Un guardián abre por la mañana, cierra por la noche y vigila quién pasa. Durante las obras, repara además un trozo de la muralla, a continuación de [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. Su padre se llama [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]. Otro [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], en la misma época, se deja pagar para asustar a Nəḥèmyāh (*Nehemías* 6:10-12).
+Shəmaʿyāh guarda la Puerta del Oriente, la que mira al sol naciente (*Nehemías* 3:29). Es probablemente una puerta del Templo. Un guardián abre por la mañana, cierra por la noche y vigila quién pasa. Durante las obras, repara además un trozo de la muralla, a continuación de [[Tsadoq-fils-de-ʾImmer|Tsādōq]]. Su padre se llama [[Shekhanyah-fils-de-Yeḥiʾel|Shəkhanyāh]]. Otro [[Shemaʿyah-fils-de-Delayah|Shəmaʿyāh]], en la misma época, se deja pagar para asustar a [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 6:10-12).
 
 ## Ver también
 

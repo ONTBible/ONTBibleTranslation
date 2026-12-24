@@ -1,4 +1,4 @@
-# Ḥannīʾél, hijo de Shūʿāl
+# Ḥannīʾél, hijo de ʿUllāʾ
 
 ## Pronunciación
 
@@ -8,19 +8,19 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥannīʾél* / חַנִּיאֵל). El nombre significa «favor de **ʾÉl**», favor de Dios.
 
 ## Un jefe de ʾĀshéř
 
-A Ḥannīʾél se lo nombra entre [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] y Řitsyāʾ. El versículo los hace hijos de ʿUllāʾ, que es quizá [[Shuʿal|Shūʿāl]] (*1 Crónicas* 7:39).
+A Ḥannīʾél se lo nombra entre [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] y [[Ritsyaʾ|Řitsyāʾ]]. El versículo los hace hijos de [[ʿUllaʾ|ʿUllāʾ]], que es quizá [[Shuʿal|Shūʿāl]] (*1 Crónicas* 7:39).
 
-En tiempos del reparto del país, [[Ḥanniʾel-fils-d-ʾEfod|otro Ḥannīʾél]] representa a la tribu de Mənashshèh. Ayuda a dar a cada familia su parte de tierra (*Números* 34:23).
+En tiempos del reparto del país, [[Ḥanniʾel-fils-d-ʾEfod|otro Ḥannīʾél]] representa a la tribu de [[Menashsheh|Mənashshèh]]. Ayuda a dar a cada familia su parte de tierra (*Números* 34:23).
 
 ## Ver también
 
-Su casa: [[Shuʿal|Shūʿāl]], su padre.
+Su casa: [[ʿUllaʾ|ʿUllāʾ]], su padre, quizá [[Shuʿal|Shūʿāl]].
 
 Sus hermanos: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] y [[Ritsyaʾ|Řitsyāʾ]].
 

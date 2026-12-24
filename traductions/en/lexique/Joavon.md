@@ -11,7 +11,7 @@
 
 [[ʾAvřāhām]] is a young man, and his father makes gods. To make him see that these gods are worth nothing, he compares them with one another, the way people compare goods for sale.
 
-At the top, there is [[Zucheus]], who is made of gold. Right beside him stands ==Joavon, who is made of silver==. He is worth more than [[Barisat]], says the young man, because Barisat is only wood.
+At the top, there is [[Zucheus]], who is made of gold. Right beside him stands ==Joavon, who is made of silver==. He is worth more than [[Barisat]], says the young man, because [[Barisat]] is only wood.
 
 We know nothing else about him. He does not speak, he does nothing, and his name does not come back.
 
@@ -25,7 +25,7 @@ The name too changes from one copy to another: *Joavon*, *Joauv*, *Joav*, *Jav*.
 
 ## The tree before the god
 
-In these lines, the young man looks at Barisat, and he remembers the tree. Before it was a god, it had roots in the earth. It was tall, it was wonderful, with its branches and its flowers.
+In these lines, the young man looks at [[Barisat]], and he remembers the tree. Before it was a god, it had roots in the earth. It was tall, it was wonderful, with its branches and its flowers.
 
 Then it was cut down with an axe. “*It fell from the height to the ground, it passed from greatness to smallness.*” Its sap went away, and it dried up.
 

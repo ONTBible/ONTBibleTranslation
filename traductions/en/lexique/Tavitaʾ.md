@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Tavīthāʾ* / טַבִיתָא | *Tabitha* / Ταβιθά). This is an Aramaic name, written in Greek letters. It means “gazelle”. The text itself translates it into Greek: *Dorkas* (*Acts of the Apostles* 9:36).
 
 ## Tunics shown through tears
 
-Tavīthāʾ is a disciple in Yāfō, by the sea. She does much good around her and gives to the poor. She falls ill and dies. Her body is washed and laid in the upper room.
+Tavīthāʾ is a disciple in [[Yafo|Yāfō]], by the sea. She does much good around her and gives to the poor. She falls ill and dies. Her body is washed and laid in the upper room.
 
-Kéfāʾ is very near, at Lod. Two men run to get him. When he goes up, the widows surround him, weeping. ==They show him the tunics and the cloaks that Tavīthāʾ used to sew when she was with them== (*Acts of the Apostles* 9:39).
+[[Kefaʾ|Kéfāʾ]] is very near, at [[Lod]]. Two men run to get him. When he goes up, the widows surround him, weeping. ==They show him the tunics and the cloaks that Tavīthāʾ used to sew when she was with them== (*Acts of the Apostles* 9:39).
 
 ## “Get up”
 

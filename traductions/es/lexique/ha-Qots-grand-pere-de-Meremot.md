@@ -9,7 +9,7 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ha-Qōts* / הַקּוֹץ) significa «la espina».
 
@@ -17,7 +17,7 @@
 
 Uno de los constructores de la muralla es [[Meremot-fils-d-ʾUriyyah|Məřémōth]], hijo de [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], hijo de ha-Qōts. Repara dos tramos del muro (*Nehemías* 3:4 y 3:21).
 
-ha-Qōts es también el nombre de [[ha-Qots-dont-la-famille-est-ecartee|una familia]] de **kohănīm**, los que sirven en el santuario. A la vuelta de Bāvèl, no encontró su nombre en los registros, y la apartaron del servicio (*Esdras* 2:61-62). «Hijo de ha-Qōts» quizá quiere decir aquí que Məřémōth es de esa familia. El texto no lo precisa.
+ha-Qōts es también el nombre de [[ha-Qots-dont-la-famille-est-ecartee|una familia]] de **kohănīm**, los que sirven en el santuario. A la vuelta de [[Bavel|Bāvèl]], no encontró su nombre en los registros, y la apartaron del servicio (*Esdras* 2:61-62). «Hijo de ha-Qōts» quizá quiere decir aquí que [[Meremot-fils-d-ʾUriyyah|Məřémōth]] es de esa familia. El texto no lo precisa.
 
 ## Ver también
 

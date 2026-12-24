@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yāřīv* / יָרִיב) means “he pleads”: he comes to someone's defense.
 
 ## Among the envoys
 
-Yāřīv is the fifth of the eleven men whom ʿÈzřāʾ charges with finding Ləwiyyim, the men of Léwī who serve in the sanctuary (*Ezra* 8:16). The same verse names [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv]]. It is almost the same name, with that of **YHWH** added.
+Yāřīv is the fifth of the eleven men whom [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] charges with finding [[Lewi|Ləwiyyim]], the men of [[Lewi|Léwī]] who serve in the sanctuary (*Ezra* 8:16). The same verse names [[Yoyariv-envoye-vers-ʾIddo|Yōyāřīv]]. It is almost the same name, with that of **YHWH** added.
 
 Another [[Yariv-kohen-de-la-famille-de-Yeshuaʿ|Yāřīv]] appears further on in the book. He is a **kohén** who married a foreign woman (*Ezra* 10:18). Nothing says that he is the same man.
 

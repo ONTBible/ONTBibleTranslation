@@ -6,7 +6,7 @@
 
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 *Yāvāl* (*Yāvāl* / יָבָל) hace oír un verbo que significa ==conducir, llevar==. Un salmo pregunta: «*¿quién me conducirá a la ciudad fuerte?*» (*Salmos* 60:11 (60:9)). Un pastor conduce a sus animales, y el nombre le va bien al oficio.
 
@@ -26,7 +26,7 @@ Imagina la tarde en que se llega. Se clavan las estacas, se tiende la tela, el r
 
 Su antepasado [[Qayin]] había construido una ciudad. Él funda lo contrario: una casa sin muros. El mismo capítulo cuenta las dos.
 
-Más tarde, [[ʾAvraham|ʾAvřāhām]] vivirá de esta manera. Planta su tienda cerca de Béth-ʾÉl (*Génesis* 12:8), y está sentado a la entrada de su tienda cuando **YHWH** se le deja ver (*Génesis* 18:1). ==Lo que empieza en la casa de [[Qayin]], la casa de la promesa lo vivirá también.==
+Más tarde, [[ʾAvraham|ʾAvřāhām]] vivirá de esta manera. Planta su tienda cerca de [[Bet-ʾEl|Béth-ʾÉl]] (*Génesis* 12:8), y está sentado a la entrada de su tienda cuando **YHWH** se le deja ver (*Génesis* 18:1). ==Lo que empieza en la casa de [[Qayin]], la casa de la promesa lo vivirá también.==
 
 ## Ver también
 

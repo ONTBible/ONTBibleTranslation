@@ -9,13 +9,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Pāřūaḥ* / פָּרוּחַ). The name means “in bloom”. It comes from the verb *pāřaḥ*, to bud, to blossom.
 
 ## A father in Yissākhāř
 
-Pāřūaḥ appears in a single verse. His son [[Yehoshafat-fils-de-Paruaḥ|Yəhōshāfāt]] is the steward of [[Shelomoh|Shəlomoh]] for the tribe of Yissākhāř (*1 Kings* 4:17). The family may have been of that tribe, but this is not written. The father's name serves above all to identify the son, because another Yəhōshāfāt served at the same court.
+Pāřūaḥ appears in a single verse. His son [[Yehoshafat-fils-de-Paruaḥ|Yəhōshāfāt]] is the steward of [[Shelomoh|Shəlomoh]] for the tribe of [[Yissakhar|Yissākhāř]] (*1 Kings* 4:17). The family may have been from that tribe, but this is not written. The father's name serves above all to identify the son, for another [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]] served at the same court.
 
 ## See also
 

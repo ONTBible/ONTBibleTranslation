@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Pāséaḥ* / פָּסֵחַ) significa «el que cojea».
 
 ## Un apodo vuelto nombre de familia
 
-¿Cojeaba el antepasado? Su nombre lo hace pensar, pero ningún versículo lo cuenta. Se lo dejó a una familia de servidores del templo. En la vuelta de Bāvèl, se la cuenta después de la de [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49; *Nehemías* 7:51). En tiempos de Nəḥèmyāh, el hijo de otro [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] repara una puerta de Yəřūshālayim (*Nehemías* 3:6).
+¿Cojeaba el antepasado? Su nombre lo hace pensar, pero ningún versículo lo cuenta. Se lo dejó a una familia de servidores del templo. En la vuelta de [[Bavel|Bāvèl]], se la cuenta después de la de [[ʿUzzaʾ-ancêtre-de-serviteurs-du-temple|ʿUzzāʾ]] (*Esdras* 2:49; *Nehemías* 7:51). En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], el hijo de otro [[Paseaḥ-pere-de-Yoyadaʿ|Pāséaḥ]] repara una puerta de [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:6).
 
 ## El mismo nombre
 

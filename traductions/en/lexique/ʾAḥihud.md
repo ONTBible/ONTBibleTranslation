@@ -10,15 +10,15 @@
 - *oo*: as in “moon”.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīhūd* / אֲחִיהוּד). The name means “brother of majesty”.
 
 ## The leader of ʾĀshéř
 
-ʾĂḥīhūd is the last but one of the ten leaders named for the division of Kənaʿan. He represents [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Numbers* 34:27).
+ʾĂḥīhūd is the last but one of the ten leaders named for the division of [[Kenaʿan|Kənaʿan]]. He represents [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*Numbers* 34:27).
 
-The lot of his tribe goes down to the sea, to the west, and borders on the land of Tsīdon (*Joshua* 19:28). Yet some of the towns will remain with the people of the land: ʾĀshéř settles in their midst, without driving them out (*Judges* 1:31-32).
+The lot of his tribe goes down to the sea, to the west, and borders on the land of [[Tsidon|Tsīdon]] (*Joshua* 19:28). Yet some of the towns will remain with the people of the land: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] settles in their midst, without driving them out (*Judges* 1:31-32).
 
 ## See also
 

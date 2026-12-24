@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥéfèř* / חֵפֶר). We do not know exactly what this name means.
 
 ## One name, three men and a land
 
-This Ḥéfèř is the second son of [[ʾAshḥur|ʾAshḥūř]] and [[Naʿarah|Naʿăřāh]], in the tribe of Yəhūdāh (*1 Chronicles* 4:6). [[Ḥefer-fils-de-Gilʿad|Another]], of the tribe of Mənashshèh, is better known because of his granddaughters, who claimed their share of land. [[Ḥefer-le-Mekherati|A third]] fought for Dāwid. In the time of Shəlomoh, there is also mention of the “*land of Ḥéfèř*” (*1 Kings* 4:10).
+This Ḥéfèř is the second son of [[ʾAshḥur|ʾAshḥūř]] and [[Naʿarah|Naʿăřāh]], in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:6). [[Ḥefer-fils-de-Gilʿad|Another]], of the tribe of [[Menashsheh|Mənashshèh]], is better known because of his granddaughters, who claimed their share of land. [[Ḥefer-le-Mekherati|A third]] fought for [[Dawid|Dāwid]]. In the time of [[Shelomoh|Shəlomoh]], there is also mention of the “*land of [[Ḥefer-ville-de-Kenaʿan|Ḥéfèř]]*” (*1 Kings* 4:10).
 
 ## See also
 

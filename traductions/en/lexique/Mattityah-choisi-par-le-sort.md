@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה | *Matthias* / Ματθίας). The Greek shortens a Hebrew name, “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The twelfth
 
-Yéshūaʿ had chosen twelve **shəlīḥīm**, twelve envoys. Yəhūdāh handed him over, then he died. In Yəřūshālayim, about a hundred and twenty disciples are gathered. Kéfāʾ stands up: someone must take the empty place. It has to be a man who has been there since the beginning, and who can say with them that Yéshūaʿ has risen again.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] had chosen twelve **shəlīḥīm**, twelve envoys. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] handed him over, then he died. In [[Yerushalayim|Yəřūshālayim]], about a hundred and twenty disciples are gathered. [[Kefaʾ|Kéfāʾ]] stands up: someone must take the empty place. It has to be a man who has been there since the beginning, and who can say with them that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has risen again.
 
 Two are put forward, [[Yosef-appele-Barsabbas|Yōséf]] and Mattithyāh. They do not vote. They pray: “*You, Lord, who know the hearts of all, show which of these two you have chosen*” (*Acts of the Apostles* 1:24).
 

@@ -6,23 +6,23 @@
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yōvāv* / יוֹבָב). We do not know what this name means.
 
 ## From Botsřāh
 
-Yōvāv is the second **mèlèkh**, the second king of ʾĔdōm. He takes the place of [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], who has just died (*Genesis* 36:33).
+Yōvāv is the second **mèlèkh**, the second king of [[ʾEdom|ʾĔdōm]]. He takes the place of [[Belaʿ-fils-de-Beʿor|Bèlaʿ]], who has just died (*Genesis* 36:33).
 
-He is “*son of Zèřaḥ, from Botsřāh*”. This town will remain one of the great strongholds of the country. When ʿĀmōs announces fire on ʾĔdōm, it is the one he names: the fire will eat “*the palaces of Botsřāh*” (*Amos* 1:12).
+He is “*son of [[Zeraḥ-pere-de-Yovav|Zèřaḥ]], from [[Botsrah|Botsřāh]]*”. This town will remain one of the great strongholds of the country. When [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] announces fire on [[ʾEdom|ʾĔdōm]], it is the one he names: the fire will eat “*the palaces of [[Botsrah|Botsřāh]]*” (*Amos* 1:12).
 
 ## A grandson of Řəʿūʾél?
 
-A little higher in the same chapter, a [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] is the son of Řəʿūʾél and the grandson of ʿÉsāw. He is the leader of a clan. If he is the father of Yōvāv, this king belongs to ʿÉsāw's direct family. The text does not make the link, and the name is fairly common.
+A little higher in the same chapter, a [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] is the son of [[Reʿuʾel-fils-d-ʿEsaw|Řəʿūʾél]] and the grandson of [[ʿEsaw|ʿÉsāw]]. He is the leader of a clan. If he is the father of Yōvāv, this king belongs to [[ʿEsaw|ʿÉsāw]]'s direct family. The text does not make the link, and the name is fairly common.
 
 ## After him
 
-Yōvāv dies in his turn. [[Ḥusham|Ḥushām]], who came from the country of Témān, reigns in his place (*Genesis* 36:34). The story keeps no war and no building of Yōvāv's. *1 Chronicles* 1:44-45 knows no more.
+Yōvāv dies in his turn. [[Ḥusham|Ḥushām]], who came from the country of [[Teman|Témān]], reigns in his place (*Genesis* 36:34). The story keeps no war and no building of Yōvāv's. *1 Chronicles* 1:44-45 knows no more.
 
 ## See also
 

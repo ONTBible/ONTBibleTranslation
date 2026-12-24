@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Bèn-ʿAmmī* / בֶּן־עַמִּי) — *bèn*, «hijo»; *ʿammī*, «mi *ʿam*». Y esta pequeña palabra tiene dos sentidos.
 
@@ -22,13 +22,13 @@ La mayor llama al suyo [[Mōʾāv]]. Se oye en él *mé-ʾāv*, ==«del padre»=
 
 La menor dice *Bèn-ʿAmmī*, «hijo de mi pariente». Es lo mismo, ==dicho desde más lejos==: la palabra «padre» ya no está.
 
-Rashi, en el siglo XI, ya señalaba esta diferencia. La mayor habla sin pudor, escribe; la menor habla «*en lenguaje limpio*». Él ve la huella de ello mucho más tarde. Para Mōʾāv, la orden es: no los provoques «*a la guerra*» (*Deuteronomio* 2:9). Para ʿAmmōn, es más amplia: no los provoques, sin nada más (2:19). El relato, por su parte, da los dos nombres y sigue adelante.
+Rashi, en el siglo XI, ya señalaba esta diferencia. La mayor habla sin pudor, escribe; la menor habla «*en lenguaje limpio*». Él ve la huella de ello mucho más tarde. Para [[Moʾav|Mōʾāv]], la orden es: no los provoques «*a la guerra*» (*Deuteronomio* 2:9). Para [[ʿAmmon|ʿAmmōn]], es más amplia: no los provoques, sin nada más (2:19). El relato, por su parte, da los dos nombres y sigue adelante.
 
 ## Un pueblo, y una tierra
 
-«*Él es el padre de los hijos de ʿAmmōn, hasta este día*» (*Génesis* 19:38). El nombre del niño se convierte en el de un pueblo, que vivirá al otro lado del [[Yařdén]]. Será un vecino, y a menudo un enemigo.
+«*Él es el padre de los hijos de [[ʿAmmon|ʿAmmōn]], hasta el día de hoy*» (*Génesis* 19:38). El nombre del niño se convierte en el de un pueblo, que vivirá al otro lado del [[Yařdén]]. Será un vecino, y a menudo un enemigo.
 
-Sin embargo, cuando Yisřāʾél pasa cerca de ellos, **YHWH** lo detiene. No los ataques, dice, no te daré nada de su país: «*es a los hijos de* [[Lōt]] *a quienes lo he dado en posesión*» (*Deuteronomio* 2:19).
+Sin embargo, cuando [[Yisraʾel|Yisřāʾél]] pasa cerca de ellos, **YHWH** lo detiene. No los ataques, dice, no te daré nada de su país: «*es a los hijos de* [[Lōt]] *a quienes lo he dado en posesión*» (*Deuteronomio* 2:19).
 
 ==Lo que empezó en una cueva recibió una tierra, y nadie tiene derecho a quitársela.==
 

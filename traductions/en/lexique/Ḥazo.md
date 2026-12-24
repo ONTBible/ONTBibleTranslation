@@ -6,13 +6,13 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Ḥăzō* / חֲזוֹ). We do not know what this name means.
 
 ## News from the family
 
-[[ʾAvraham|ʾAvřāhām]] has just come back down from the mountain with his son [[Yitsḥaq|Yitsḥāq]], alive. Then he is told that [[Milkah|Milkāh]] “*has borne sons, she too, to Nāḥōř, your brother*” (*Genesis* 22:20).
+[[ʾAvraham|ʾAvřāhām]] has just come back down from the mountain with his son [[Yitsḥaq|Yitsḥāq]], alive. Then he is told that [[Milkah|Milkāh]] “*has borne sons, she too, to [[Naḥor-fils-de-Teraḥ|Nāḥōř]], your brother*” (*Genesis* 22:20).
 
 Ḥăzō is the fifth of these sons (*Genesis* 22:22). His name is written only there. The Bible does not say what became of him.
 

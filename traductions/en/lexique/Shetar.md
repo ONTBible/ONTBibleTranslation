@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shéthāř* / שֵׁתָר). This is a foreign name, probably Persian. We do not know what it means.
 
 ## Beside the king
 
-In the list of the seven great men of Pāřas and Māday, Shéthāř follows [[Karshenaʾ|Kařshənāʾ]] (*Esther* 1:14). Pāřas and Māday are two neighboring peoples, the Persians and the Medes, united under a single king. The verse does not say which of the two Shéthāř comes from.
+In the list of the seven great men of [[Paras|Pāřas]] and [[Madai|Māday]], Shéthāř follows [[Karshenaʾ|Kařshənāʾ]] (*Esther* 1:14). [[Paras|Pāřas]] and [[Madai|Māday]] are two neighboring peoples, the Persians and the Medes, united under a single king. The verse does not say which of the two Shéthāř comes from.
 
-He is present at the council where it is decided that Washtī will no longer be queen. A law of the two peoples, they say there, is not taken back (*Esther* 1:19). Shéthāř is one of those who approve it.
+He is present at the council where it is decided that [[Washti|Washtī]] will no longer be queen. A law of the two peoples, they say there, is not taken back (*Esther* 1:19). Shéthāř is one of those who approve it.
 
 ## How we know this
 

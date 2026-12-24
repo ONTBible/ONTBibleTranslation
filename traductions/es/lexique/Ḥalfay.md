@@ -6,25 +6,25 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Ḥalfay* / חַלְפַי | *Alfaios* / Ἀλφαῖος). El griego transcribe un nombre hebreo o arameo. No se sabe con certeza qué significa.
 
 ## El padre de uno de los Doce
 
-Ḥalfay nunca aparece él mismo. Su nombre sirve para reconocer a su hijo. Entre los Doce hay dos [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]]: uno es hijo de Zavday, el otro «*el de Ḥalfay*» (*Mateo* 10:3). *Marcos*, *Lucas* y los *Hechos* los distinguen de la misma manera.
+Ḥalfay nunca aparece él mismo. Su nombre sirve para reconocer a su hijo. Entre los Doce hay dos [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]]: uno es hijo de [[Zavday]], el otro «*el de Ḥalfay*» (*Mateo* 10:3). *Marcos*, *Lucas* y los *Hechos* los distinguen de la misma manera.
 
 ## ¿Otro hijo, en la oficina de impuestos?
 
-*Marcos* cuenta que Yéshūaʿ pasa un día delante de la oficina donde se cobran los impuestos. Hay un hombre sentado allí: «*Léwī, el hijo de Ḥalfay*». Yéshūaʿ le dice: «*Sígueme*». Él se levanta y lo sigue (*Marcos* 2:14).
+*Marcos* cuenta que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pasa un día delante de la oficina donde se cobran los impuestos. Hay un hombre sentado allí: «[[Lewi-fils-de-Ḥalfay|Léwī]]*, el hijo de Ḥalfay*». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice: «*Sígueme*». Él se levanta y lo sigue (*Marcos* 2:14).
 
-En la misma escena, *Mateo* llama a ese hombre [[Mattityahu|Mattithyāhū]]. ¿Es hermano de Yaʿăqov, o es solo que sus padres llevaban el mismo nombre? El texto no lo precisa. Ninguna lista de los Doce dice que esos dos sean hermanos, mientras que de otros sí lo dice.
+En la misma escena, *Mateo* llama a ese hombre [[Mattityahu|Mattithyāhū]]. ¿Es hermano de [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]], o es solo que sus padres llevaban el mismo nombre? El texto no lo precisa. Ninguna lista de los Doce dice que esos dos sean hermanos, mientras que de otros sí lo dice.
 
 ## Ver también
 
-Su **ʾishshāh**: [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]].
+Quizá su **ʾishshāh**: [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]].
 
-Sus hijos: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] y [[Mattityahu|Mattithyāhū]].
+Sus hijos: [[Yaʿaqov-fils-de-Ḥalfay|Yaʿăqov]] y quizá [[Mattityahu|Mattithyāhū]].
 
 ## Cómo lo sabemos
 

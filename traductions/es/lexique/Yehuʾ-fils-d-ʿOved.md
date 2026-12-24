@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yéhūʾ* / יֵהוּא). El nombre significa «**YHWH** es él», es decir: es él quien es **ʾĔlohīm**.
 
@@ -16,7 +16,7 @@
 
 [[Yehuʾ|Un rey de Yisřāʾél]] se llama Yéhūʾ. Es conocido por conducir su carro como un loco (*2 Reyes* 9:20). Este no tiene carro ni tiene historia.
 
-Es el hijo de [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] y el padre de [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], en una familia de Yəhūdāh (*1 Crónicas* 2:38). Su nombre y el de su hijo hablan los dos de **YHWH**. Hasta ahí, ningún nombre de esta línea lo hacía desde ʿAttay.
+Es el hijo de [[ʿOved-fils-d-ʾEflal|ʿŌvéd]] y el padre de [[ʿAzaryah-fils-de-Yehuʾ|ʿĂzařyāh]], en una familia de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:38). Su nombre y el de su hijo hablan los dos de **YHWH**. Hasta ahí, ningún nombre de esta línea lo hacía desde [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]].
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿūzay* / אֶלְעוּזַי) significa «Dios es mi fuerza».
 
 ## Nombres que se responden
 
-En este versículo se nombra a cinco hombres de Binyāmin, y ʾÈlʿūzay es el primero (*1 Crónicas* 12:6 (12:5)). Cuatro de esos nombres hablan de Dios. Es mi fuerza, dice este. Es dueño, dice [[Beʿalyah|Bəʿalyāh]]. Ha guardado, dice [[Shemaryahu|Shəmařyāhū]]. Ha juzgado, dice [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]].
+En este versículo se nombra a cinco hombres de [[Binyamin|Binyāmin]], y ʾÈlʿūzay es el primero (*1 Crónicas* 12:6 (12:5)). Cuatro de esos nombres hablan de Dios. Es mi fuerza, dice este. Es dueño, dice [[Beʿalyah|Bəʿalyāh]]. Ha guardado, dice [[Shemaryahu|Shəmařyāhū]]. Ha juzgado, dice [[Shefatyahu-archer-de-Binyamin|Shəfatyāhū]].
 
-Estos hombres vienen a Tsīqəlag a combatir por Dāwid. Sus padres les habían puesto nombre mucho antes, sin saber de qué lado irían.
+Estos hombres vienen a [[Tsiqlag|Tsīqəlag]] a combatir por [[Dawid|Dāwid]]. Sus padres les habían puesto nombre mucho antes, sin saber de qué lado irían.
 
 ## Cómo lo sabemos
 

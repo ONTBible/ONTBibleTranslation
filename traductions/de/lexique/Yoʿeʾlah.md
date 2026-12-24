@@ -1,0 +1,34 @@
+# Yōʿéʾlāh
+
+## Aussprache
+
+*jo-ʿé-LA* — betont wird *LA*.
+
+- *ʿ*: Die Kehle wird an derselben Stelle eng wie beim Anhauchen einer Fensterscheibe, und die Stimme klingt trotzdem durch. Der Laut ist voll, ein wenig gepresst.
+- *ʾ*: wird geschrieben, ist hier aber nicht zu hören.
+- *h*: am Wortende hört man es nicht.
+
+## Der **Shém**
+
+(*Yōʿéʾlāh* / יוֹעֵאלָה) bedeutet vielleicht „möge er nützlich sein!“. Das wäre ein Wunsch der Eltern. Niemand sonst trägt diesen Namen.
+
+## Der erste der beiden Brüder
+
+Yōʿéʾlāh und [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]] beschließen die Liste der ersten Männer, die nach [[Tsiqlag|Tsīqəlag]] gekommen sind (*1. Chronik* 12:8 (12:7)). Sie stammen aus [[Gedor-ville-de-Yehudah|Gədōř]], und ihr Vater heißt [[Yeroḥam-de-Gedor|Yəřoḥām]].
+
+[[Dawid|Dāwid]] ist noch nichts als ein Flüchtling. Er hat weder Palast noch Königreich zu bieten. Trotzdem kommen Brüder, zu zweit, und stellen sich in seinen Dienst. Wenn der Name Yōʿéʾlāh wirklich ein Wunsch ist, dann ist er hier erfüllt.
+
+## Siehe auch
+
+Das Haus: [[Yeroḥam-de-Gedor|Yəřoḥām]], der Vater.
+
+Der Bruder: [[Zevadyah-fils-de-Yeroḥam|Zəvadyāh]].
+
+## Woher wir das wissen
+
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort einmal.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יוֹעֵאלָה.
+
+## Source
+
+3132 · יוֹעֵאלָה

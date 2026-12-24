@@ -16,15 +16,15 @@ Un camello berrea. El burro se asusta, se desboca, y los dioses caen. ==Tres est
 
 ## Probablemente Paddan-ʾĂřām
 
-Ningún otro libro conoce un país llamado Fandana. Los traductores del libro piensan en *Paddan-ʾĂřām*, cuyo nombre se habría estropeado al pasar de una lengua a otra. ==Es probable, no está probado.==
+Ningún otro libro conoce un país llamado Fandana. Los traductores del libro piensan en [[Paddan-ʾAram|Paddan-ʾĂřām]], cuyo nombre se habría estropeado al pasar de una lengua a otra. ==Es probable, no está probado.==
 
-*Paddan-ʾĂřām* está en el *Génesis*, y la familia de [[ʾAvřāhām]] tiene un vínculo estrecho con él. De allí viene Rivqāh, la mujer de [[Yitsḥāq]] (*Génesis* 25:20). Allí irá [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a buscar esposa, y servirá allí veinte años (*Génesis* 28:2 y 31:41).
+[[Paddan-ʾAram|Paddan-ʾĂřām]] está en el *Génesis*, y la familia de [[ʾAvřāhām]] tiene un vínculo estrecho con él. De allí viene [[Rivqah|Řivqāh]], la mujer de [[Yitsḥāq]] (*Génesis* 25:20). Allí irá [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a buscar esposa, y servirá allí veinte años (*Génesis* 28:2 y 31:41).
 
 La ONT conserva, sin embargo, *Fandana*, porque es lo que escriben los manuscritos.
 
 ## Un camino que el *Génesis* conoce
 
-Unos camellos cargados que bajan a [[Mitsřayim]]: el *Génesis* también los muestra. Son Yishməʿéʾlīm que vienen de Gilʿād, con gomas y bálsamos, y es a ellos a quienes unos hermanos venderán a su hermano (*Génesis* 37:25-28).
+Unos camellos cargados que bajan a [[Mitsřayim]]: el *Génesis* también los muestra. Son [[Yishmaʿeʾl|Yishməʿéʾlīm]] que vienen de [[Gilʿad|Gilʿād]], con gomas y bálsamos, y es a ellos a quienes unos hermanos venderán a su hermano (*Génesis* 37:25-28).
 
 El libro sitúa, pues, su historia ==en un camino corriente, en medio de los negocios==. Y lo que hace caer a los dioses no es ni un combate ni un milagro. Es un camello que berrea.
 

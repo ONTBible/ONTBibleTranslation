@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
 ## A family raised in rank
 
-Shəmaʿyāh leads two hundred men, the sons of [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Chronicles* 15:8). In the desert, this ʾĔlītsāfān was at the head of all the families of Qəhāth, the ones who guarded the ark of **YHWH** (*Numbers* 3:30-31). Much later, his descendants form a separate group, with their own **sař**, their leader. [[Dawid|Dāwid]] asks Shəmaʿyāh and his people to prepare themselves, then to bring the ark up to Yəřūshālayim (*1 Chronicles* 15:11-12).
+Shəmaʿyāh leads two hundred men, the sons of [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] (*1 Chronicles* 15:8). In the desert, this [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]] was at the head of all the families of [[Qehat|Qəhāth]], the ones who guarded the ark of **YHWH** (*Numbers* 3:30-31). Much later, his descendants form a separate group, with their own **sař**, their leader. [[Dawid|Dāwid]] asks Shəmaʿyāh and his people to prepare themselves, then to bring the ark up to [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 15:11-12).
 
 ## The same name
 

@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Naḥřay* / נַחְרַי). We do not know for certain what this name means.
 
 ## The one who carries the weapons
 
-Naḥřay is one of Dāwid's Thirty, and he has a precise task: he carries the weapons of [[Yoʾav|Yōʾāv]], the commander of the army (*2 Samuel* 23:37). In battle, then, he stands very close to him.
+Naḥřay is one of [[Dawid|Dāwid]]'s Thirty, and he has a precise task: he carries the weapons of [[Yoʾav|Yōʾāv]], the commander of the army (*2 Samuel* 23:37). In battle, then, he stands very close to him.
 
-He is “*the Bəʾéřōthī*”, the man from Bəʾéřōth. It was one of the towns of the people of Givʿōn, with whom [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had made peace (*Joshua* 9:17). Two men of Bəʾéřōth had murdered a son of Shāʾūl (*2 Samuel* 4:5). Naḥřay serves in the king's army.
+He is “*the [[Beʾerot|Bəʾéřōthī]]*”, the man from [[Beʾerot|Bəʾéřōth]]. It was one of the towns of the people of [[Givʿon|Givʿōn]], with whom [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] had made peace (*Joshua* 9:17). Two men of [[Beʾerot|Bəʾéřōth]] had murdered a son of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*2 Samuel* 4:5). Naḥřay serves in the king's army.
 
 ## How we know this
 

@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *oh*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿOmřī* / עׇמְרִי): we do not know what this name means.
 
 ## Before the mèlèkh of the same name
 
-A few generations after Dāwid, a general named [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] will take power and become **mèlèkh** of Yisřāʾél (*1 Kings* 16:16). The ʿOmřī of this entry is older and much less known. He is the leader of the tribe of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]], in the time of Dāwid, and the son of Mīkhāʾél (*1 Chronicles* 27:18). The book gives his name and his tribe, without telling anything about him.
+A few generations after [[Dawid|Dāwid]], a general named [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] will take power and become **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*1 Kings* 16:16). The ʿOmřī of this entry is older and much less known. He is the leader of the tribe of [[Yissakhar|Yissākhāř]], in the time of [[Dawid|Dāwid]], and the son of [[Mikhaʾel-pere-de-ʿOmri|Mīkhāʾél]] (*1 Chronicles* 27:18). The book gives his name and his tribe, without telling anything about him.
 
 ## See also
 

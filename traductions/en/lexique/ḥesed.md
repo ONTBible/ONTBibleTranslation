@@ -10,35 +10,40 @@
 
 ## What the word says
 
-Dāwid has become king. His friend Yəhōnāthān has been dead for years, and this friend's family is that of his former enemy. No one is asking anything of him. Yet he puts the question: “*is there still anyone left of the house of Shāʾūl, so that I may do ḥèsèd with him, because of Yəhōnāthān?*” (2 Samuel 9:1).
+[[Dawid|Dāwid]] is king now. His friend [[Yehonatan|Yəhōnāthān]] has been dead for years, and that friend belonged to the family of his old enemy. No one is asking [[Dawid|Dāwid]] for anything. Yet he puts the question himself: “*is there still anyone left of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]], so that I may do ḥèsèd with him, because of [[Yehonatan|Yəhōnāthān]]?*” (2 Samuel 9:1).
 
-A son is found, lame in both feet. Dāwid gives him back the lands of his family and has him eat at his table every day. There was a promise: long ago, Yəhōnāthān had asked him never to withdraw his ḥèsèd from his house (1 Samuel 20:15).
+They find a son, lame in both feet. [[Dawid|Dāwid]] gives him back his family's land and has him eat at the king's table, every day. There had been a promise: long ago, [[Yehonatan|Yəhōnāthān]] had asked him never to take his ḥèsèd away from his house (1 Samuel 20:15).
 
-That is ==ḥèsèd== (*ḥèsèd* / חֶסֶד): ==to do good to someone you hold to, and not to stop==.
+That is ==ḥèsèd== (*ḥèsèd* / חֶסֶד): ==doing good to someone you are bound to, and not stopping==. It is what you go on doing when nobody would blame you for giving up.
 
-## It is done, and it is done between two
+## You do it, and you do it with someone
 
-In Hebrew, people do not mostly say that they feel ḥèsèd. They say that they ==do== it, and that they do it ==with== someone. It supposes a bond: family, friendship, hospitality, an oath, a **bəřīth**.
+In Hebrew, people do not talk much about *feeling* ḥèsèd. They ==do== it, and they do it ==with== someone. There is a bond behind it: family, friendship, a guest under your roof, an oath, a **bəřīth**.
 
-The one who has received some is expected to give some back. Řāḥāv hid the two envoys on her roof, and she asks them at once to swear: “*I have done ḥèsèd with you; you too, do it with the house of my father*” (Joshua 2:12).
+And whoever has received some is expected to give some back. [[Raḥav|Řāḥāv]] has hidden two men on her roof, and she asks them at once to swear: “*I have done ḥèsèd with you; you too, do it with the house of my father*” (Joshua 2:12).
 
-## Why our words fall short
+## One word, and many English ones
 
-- ==“Kindness”== is close, but one can be kind to a passer-by. Ḥèsèd ==holds over time==.
-- ==“Mercy”== comes from Latin. It makes us think of a powerful person who takes pity. But ḥèsèd also goes from one poor woman to another.
-- ==“Grace”== makes us think of a present that nothing called for. Ḥèsèd, for its part, ==answers to a bond==.
+You have probably read this word without knowing it. In the King James Version, [[Dawid|Dāwid]] shows “kindness”, [[Lot|Lōt]] is shown “mercy”, and elsewhere it is “lovingkindness”. The translators of 1611 say in their preface that they varied their words on purpose. So nothing on the page tells you that it is ==the same word every time==.
 
-## From high to low, and between equals
+- ==“Kindness”== is close, but you can be kind to a stranger on the bus and never see him again. [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]] ==lasts==.
+- ==“Mercy”== makes us think of someone with power who chooses not to use it. But ḥèsèd also goes from one poor widow to another.
+- ==“Grace”== suggests a present that nothing called for. [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]] ==answers a bond==.
+- ==“Loyalty”== has the bond, and it can be cold. [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]] sets a place for you at the table.
+
+In 1535, Miles Coverdale put two words side by side in his psalms, “louynge kyndnesse”, loving kindness. ==One would not do alone.==
+
+## From above, and between equals
 
 The word is the same for **YHWH** and for human beings.
 
-“*For his **Ḥèsèd** is **lə-ʿōlām***”: this refrain comes back 42 times in the Bible, and psalm 136 repeats it in every one of its verses. Farther than the eye can reach, it still holds.
+“*For his **Ḥèsèd** is **lə-ʿōlām***”: that refrain comes back 42 times in the Bible, and psalm 136 repeats it in every single verse. As far as the eye can reach, and farther, it holds.
 
-And Noʿŏmī, a widow, without sons, says to her two daughters-in-law: “*may **YHWH** do ḥèsèd with you, as you have done with the dead and with me*” (Ruth 1:8). ==She asks **YHWH** to do what two young widows have already done.==
+And [[Naʿomi|Noʿŏmī]], a widow who has lost her sons, says to her two daughters-in-law: “*may **YHWH** do ḥèsèd with you, as you have done with the dead and with me*” (Ruth 1:8). ==She is asking **YHWH** to do what two young widows have already done.==
 
 ## The first time
 
-The word first appears in the mouth of a man who is fleeing. [[Lot|Lōt]] comes out of [[Sedom|Sədom]] and says: “*you have made great the ḥèsèd that you have done with me, by keeping my **nèfèsh** alive*” (Genesis 19:19). Someone took him by the hand, and he is alive.
+The word first appears in the mouth of a man who is running for his life. [[Lot|Lōt]] comes out of [[Sedom|Sədom]] and says: “*you have made great the ḥèsèd that you have done with me, by keeping my **nèfèsh** alive*” (Genesis 19:19). Someone took him by the hand, and he is alive.
 
 ## How we know this
 
@@ -46,6 +51,7 @@ The word first appears in the mouth of a man who is fleeing. [[Lot|Lōt]] comes 
 - [Jakub M. Pogonowski, “חֶסֶד ḥèsed”](https://pthu.github.io/sahd/words/chesed/), in *Semantics of Ancient Hebrew Database*, 2025. He too counts 245 uses. He shows that the word supposes a relationship, that something is expected in return, and that it refers first of all to acts. The origin of the word is unknown.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under חֶסֶד: “goodness, kindness”, between human beings and from God toward human beings.
 - ==The Septuagint==, the ancient Greek translation, through the Hebrew-Greek alignment of the MACULA project. Out of 158 uses compared, it writes *eleos*, “pity”, 142 times; it is by this path that “mercy” came down to us. The alignment is automatic: it can be trusted for an overall count, not for a single verse.
+- For the English words: [the King James Version](https://www.gutenberg.org/cache/epub/10/pg10.txt), in the verses quoted, and [its preface](https://en.wikisource.org/wiki/Bible_%28King_James%29/Preface), 1611; [Coverdale's Bible, psalm 89](https://biblehub.com/coverdale/psalms/89.htm); [*The American Heritage Dictionary*, *mercy*](https://www.ahdictionary.com/word/search.html?q=mercy), “compassionate treatment, especially of those under one's power”.
 
 ## Formes
 

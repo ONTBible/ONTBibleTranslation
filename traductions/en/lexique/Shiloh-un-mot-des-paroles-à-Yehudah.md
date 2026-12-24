@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shīloh* / שִׁילֹה). The word may not be a person's name. It can be understood as “the one to whom this belongs”.
 
 ## A word in the mouth of a dying man
 
-Yaʿăqov is about to die. He gathers his twelve sons and speaks to each one. To [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], he promises power: the staff of the one who commands will not leave him, “*until Shīloh comes*” (*Genesis* 49:10). The peoples will obey him.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is about to die. He gathers his twelve sons and speaks to each one. To [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], he promises power: the staff of the one who commands will not leave him, “*until Shīloh comes*” (*Genesis* 49:10). The peoples will obey him.
 
-Who is Shīloh? The text does not explain. It may be a man to come, or else “the one to whom” this staff “belongs”. A city also bears almost the same name: one could then read “until he comes to Shiloh”. The verse does not decide.
+Who is Shīloh? The text does not explain. It may be a man to come, or else “the one to whom” this staff “belongs”. A city also bears almost the same name: one could then read “until he comes to [[Shiloh]]”. The verse does not decide.
 
 ## How we know this
 

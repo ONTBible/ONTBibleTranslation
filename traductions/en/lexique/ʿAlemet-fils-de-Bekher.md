@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿĀlèmèth* / עָלֶמֶת). We do not know what this name means. It is also the name of a town.
 
 ## The man and the town
 
-ʿĀlèmèth is the last of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]], in the tribe of Binyāmin (*1 Chronicles* 7:8). Now a town in Binyāmin has the same name. It is one of those that were given to the **kohănīm**, those who serve at the sanctuary. The list names it just before ʿĂnāthōth (*1 Chronicles* 6:45 (6:60)).
+ʿĀlèmèth is the last of the nine sons of [[Bekher-fils-de-Binyamin|Bèkhèř]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:8). Now a town in [[Binyamin|Binyāmin]] has the same name. It is one of those that were given to the **kohănīm**, those who serve at the sanctuary. The list names it just before [[ʿAnatot|ʿĂnāthōth]] (*1 Chronicles* 6:45 (6:60)).
 
 And ʿĂnāthōth is precisely the name of his [[ʿAnatot-fils-de-Bekher|brother]]. So the two towns and the two brothers go together.
 

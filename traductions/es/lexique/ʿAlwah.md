@@ -8,15 +8,15 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿAlwāh* / עַלְוָה). No se sabe qué significa este nombre.
 
 ## Segundo jefe de once
 
-*Génesis* 36 termina con once nombres de jefes, ordenados «*según sus familias, según sus lugares*» (*Génesis* 36:40). ʿAlwāh es el segundo, después de [[Timnaʿ|Timnāʿ]]. Es *ʾallūf*, jefe de clan en el país de ʾĔdōm.
+*Génesis* 36 termina con once nombres de jefes, ordenados «*según sus familias, según sus lugares*» (*Génesis* 36:40). ʿAlwāh es el segundo, después de [[Timnaʿ|Timnāʿ]]. Es *ʾallūf*, jefe de clan en el país de [[ʾEdom|ʾĔdōm]].
 
-No le dan padre. En *1 Crónicas* 1:51, su nombre está escrito con las letras de ʿAlyāh. Un hijo de Shōvāl, [[ʿAlwan|ʿAlwān]], lleva un nombre cercano al suyo y conoce el mismo cambio.
+No le dan padre. En *1 Crónicas* 1:51, su nombre está escrito con las letras de ʿAlyāh. Un hijo de [[Shoval-fils-de-Seʿir|Shōvāl]], [[ʿAlwan|ʿAlwān]], lleva un nombre cercano al suyo y conoce el mismo cambio.
 
 ## Cómo lo sabemos
 

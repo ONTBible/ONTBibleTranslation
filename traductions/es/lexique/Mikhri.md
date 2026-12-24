@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Mikhřī* / מִכְרִי). El nombre se parece al verbo *mākhař*, «vender». El sentido sigue siendo incierto.
 
 ## Un abuelo de Binyāmin
 
-Mikhřī es el padre de [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] y el abuelo de [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], que vive en Yəřūshālayim después de la vuelta de Bāvèl (*1 Crónicas* 9:8). Ningún otro hombre de la Biblia se llama así. Se ignora dónde vivió él mismo. Dos generaciones antes del nieto, quizá estaba todavía entre los deportados.
+Mikhřī es el padre de [[ʿUzzi-fils-de-Mikhri|ʿUzzī]] y el abuelo de [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], que vive en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]] (*1 Crónicas* 9:8). Ningún otro hombre de la Biblia se llama así. Se ignora dónde vivió él mismo. Dos generaciones antes del nieto, quizá estaba todavía entre los deportados.
 
 ## Ver también
 

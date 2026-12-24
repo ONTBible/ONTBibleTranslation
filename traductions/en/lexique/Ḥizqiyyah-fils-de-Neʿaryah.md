@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥizqiyyāh* / חִזְקִיָּה). The name means “**YHWH** has made strong”.
 
 ## The name of a royal ancestor
 
-Ten verses earlier, the same list mentions Ḥizqiyyāhū, **mèlèkh** of Yəhūdāh, one of the most highly regarded kings (*1 Chronicles* 3:13). Ḥizqiyyāh, son of [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], descends from him and bears the same name, in a shorter form. He is the second of three brothers (*1 Chronicles* 3:23). Between the ancestor and him, there were the capture of Yəřūshālayim, the captivity in Bāvèl and the return. He himself is not king.
+Ten verses earlier, the same list mentions [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** of [[Yehudah|Yəhūdāh]], one of the most highly regarded kings (*1 Chronicles* 3:13). Ḥizqiyyāh, son of [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]], descends from him and bears the same name, in a shorter form. He is the second of three brothers (*1 Chronicles* 3:23). Between the ancestor and him, there were the capture of [[Yerushalayim|Yəřūshālayim]], the captivity in [[Bavel|Bāvèl]] and the return. He himself is not king.
 
 ## See also
 

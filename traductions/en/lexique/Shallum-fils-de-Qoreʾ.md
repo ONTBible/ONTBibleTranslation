@@ -9,13 +9,13 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallūm* / שַׁלּוּם). The name may mean “repayment”, what is given back to someone for what he has done.
 
 ## “Shallūm is the leader”
 
-Four gatekeepers are named in Yəřūshālayim, after the return from Bāvèl. Shallūm is the first, and the text repeats his name to state his rank: “*Shallūm is the leader*” (*1 Chronicles* 9:17). His post is on the east, at the gate of the **mèlèkh**, the king (*1 Chronicles* 9:18).
+Four gatekeepers are named in [[Yerushalayim|Yəřūshālayim]], after the return from [[Bavel|Bāvèl]]. Shallūm is the first, and the text repeats his name to state his rank: “*Shallūm is the leader*” (*1 Chronicles* 9:17). His post is on the east, at the gate of the **mèlèkh**, the king (*1 Chronicles* 9:18).
 
 ## A family trade
 
@@ -23,7 +23,7 @@ Shallūm descends from [[Qoraḥ|Qořaḥ]]. He and his brothers guard the thres
 
 ## A family that comes home
 
-“*The sons of Shallūm*” open the list of the gatekeepers who came back from Bāvèl (*Ezra* 2:42 and *Nehemiah* 7:45). Is it the family of this Shallūm, or that of an ancestor with the same name? The text does not say.
+“*The sons of Shallūm*” open the list of the gatekeepers who came back from [[Bavel|Bāvèl]] (*Ezra* 2:42 and *Nehemiah* 7:45). Is it the family of this Shallūm, or that of an ancestor with the same name? The text does not say.
 
 ## See also
 

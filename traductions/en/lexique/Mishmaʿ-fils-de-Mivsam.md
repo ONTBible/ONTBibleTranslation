@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Mishmāʿ* / מִשְׁמָע). The name comes from the verb *shāmaʿ*, to hear. It means “what is heard”.
 
 ## A starting point
 
-The list of Shimʿōn goes down from son to son, only one in each generation: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. There it pauses and starts again from him: “*and the sons of Mishmāʿ*” (*1 Chronicles* 4:25-26). Then come [[Ḥammuʾel|Ḥammūʾél]], Zakkūř and Shimʿī.
+The list of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] goes down from son to son, only one in each generation: [[Shallum-fils-de-Shaʾul|Shallum]], [[Mivsam-fils-de-Shallum|Mivsām]], Mishmāʿ. There it pauses and starts again from him: “*and the sons of Mishmāʿ*” (*1 Chronicles* 4:25-26). Then come [[Ḥammuʾel|Ḥammūʾél]], [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]] and [[Shimʿi-fils-de-Zakkur|Shimʿī]].
 
-So Mishmāʿ must have been the ancestor whom one branch of the tribe claimed as its own. A son of Yishmāʿéʾl bears the same name (*Genesis* 25:14).
+So Mishmāʿ must have been the ancestor whom one branch of the tribe claimed as its own. A son of [[Yishmaʿeʾl|Yishmāʿéʾl]] bears the same name (*Genesis* 25:14).
 
 ## See also
 

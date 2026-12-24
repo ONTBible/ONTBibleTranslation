@@ -6,13 +6,13 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Filētos* / Φίλητος). El nombre es griego. Viene del verbo «amar» y significa «digno de ser amado».
 
 ## «Ya ha ocurrido»
 
-Filētos enseña una cosa con [[Humenaios]]: el levantamiento de los muertos «*ya ha tenido lugar*» (*2 Timoteo* 2:18). Ya no habría, pues, nada que esperar. Shāʾūl compara a esos dos hombres con tiradores: han «*errado el blanco*».
+Filētos enseña una cosa con [[Humenaios]]: el levantamiento de los muertos «*ya ha tenido lugar*» (*2 Timoteo* 2:18). Ya no habría, pues, nada que esperar. [[Shaʾul-de-Tarsos|Shāʾūl]] compara a esos dos hombres con tiradores: han «*errado el blanco*».
 
 Su palabra se extiende como una llaga que corroe, dice, y hace caer a algunos. ¿Cómo entendían ese levantamiento ya llegado? La carta solo da esa frase.
 

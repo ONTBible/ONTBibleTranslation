@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Naḥūm* / נַחוּם | *Naoum* / Ναούμ). It is a Hebrew name, “comfort”. Greek has no letter for the sound in the middle, the *ḥ*, and it drops it.
 
@@ -16,7 +16,7 @@
 
 Naḥūm is the son of [[Esli]]. He calls his son [[ʿAmos-fils-de-Naḥum|ʿĀmōs]] (*Luke* 3:25). So father and son each have the name of a **nāvīʾ**, a man who carries the word of **YHWH**.
 
-The [[Naḥum-le-naviʾ|Naḥūm]] whose book the Bible keeps is another man. He came from a town named ʾÈlqosh, and he spoke against Nīnəwéh.
+The [[Naḥum-le-naviʾ|Naḥūm]] whose book the Bible keeps is another man. He came from a town named [[ʾElqosh|ʾÈlqosh]], and he spoke against [[Ninweh|Nīnəwéh]].
 
 ## See also
 

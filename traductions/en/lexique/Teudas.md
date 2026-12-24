@@ -7,13 +7,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Theudas* / Θευδᾶς). We do not know what this name means.
 
 ## Four hundred men
 
-We know Theudas only through a speech by Gamlīʾél, a teacher of the *tōřāh*. The great council of Yəřūshālayim wants to kill the envoys of Yéshūaʿ. Gamlīʾél advises them to wait, and he gives this example.
+We know Theudas only through a speech by [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], a teacher of the *tōřāh*. The great council of [[Yerushalayim|Yəřūshālayim]] wants to kill the envoys of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] advises them to wait, and he gives this example.
 
 Theudas rose up saying “*that he was somebody*” (*Acts of the Apostles* 5:36). About four hundred men followed him. He was killed, his followers scattered, and nothing was left of it. The text does not say where he came from, or what he wanted, or who killed him.
 

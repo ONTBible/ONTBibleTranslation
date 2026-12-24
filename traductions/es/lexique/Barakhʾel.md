@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
-(*Bařakhʾél* / בַּרַכְאֵל). El nombre significa «ʾÉl bendice».
+(*Bařakhʾél* / בַּרַכְאֵל). El nombre significa «**ʾÉl** bendice».
 
 ## Un padre bien situado
 
-Bařakhʾél es el padre de [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], el joven que toma la palabra cuando los tres amigos de ʾIyyōv ya no tienen nada que decir. De los amigos, el libro solo da el país. De ʾĔlīhūʾ da el padre, el pueblo y el clan: «*hijo de Bařakhʾél, el Būzī, de la familia de Řām*» (*Job* 32:2).
+Bařakhʾél es el padre de [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], el joven que toma la palabra cuando los tres amigos de [[ʾIyyov|ʾIyyōv]] ya no tienen nada que decir. De los amigos, el libro solo da el país. De [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]] da el padre, el pueblo y el clan: «*hijo de Bařakhʾél, el [[Buz-fils-de-Naḥor|Būzī]], de la familia de [[Ram-de-la-famille-d-ʾElihuʾ|Řām]]*» (*Job* 32:2).
 
-Būz es un sobrino de ʾAvřāhām (*Génesis* 22:21). La familia de Bařakhʾél quizá se vinculaba a él. El nombre vuelve una vez, en el momento en que su hijo empieza a hablar (*Job* 32:6).
+[[Buz-fils-de-Naḥor|Būz]] es un sobrino de [[ʾAvraham|ʾAvřāhām]] (*Génesis* 22:21). La familia de Bařakhʾél quizá se vinculaba a él. El nombre vuelve una vez, en el momento en que su hijo empieza a hablar (*Job* 32:6).
 
 ## Ver también
 

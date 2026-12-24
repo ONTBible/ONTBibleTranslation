@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). We do not know what this name means. Men and women bear it in the Bible.
 
 ## Man or woman?
 
-The verse says “*Ḥānān, son of Maʿăkhāh*” (*1 Chronicles* 11:43), and [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]] is one of Dāwid's strong men. In general, the father is named. But sometimes the mother is named: three of Dāwid's war leaders, Yōʾāv and his brothers, are called “sons of Tsəřūyāh”, and Tsəřūyāh is a woman.
+The verse says “[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]*, son of Maʿăkhāh*” (*1 Chronicles* 11:43), and [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]] is one of [[Dawid|Dāwid]]'s strong men. In general, the father is named. But sometimes the mother is named: three of [[Dawid|Dāwid]]'s war leaders, [[Yoʾav|Yōʾāv]] and his brothers, are called “sons of [[Tseruyah|Tsəřūyāh]]”, and [[Tseruyah|Tsəřūyāh]] is a woman.
 
-So Maʿăkhāh may be the father or the mother of Ḥānān. The Hebrew of the verse fits both.
+So Maʿăkhāh may be the father or the mother of [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]. The Hebrew of the verse fits both.
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shiloh* / שִׁלֹה) — ==the etymology is not settled==. People think of the verb *shālāh* (*shālāh* / שָׁלָה), ==to be at ease==; no verse explains it this way. The text writes it ==in three ways==: שִׁלֹה, שִׁלוֹ and שִׁילוֹ.
 
@@ -19,17 +19,17 @@ A city in the heights of [[ʾÈfřayim]], north of [[Bet-ʾEl|Béth-ʾÉl]]. It 
 
 ### The house of ʿÉlī
 
-People go up there every year. ʾÈlqānāh goes up to bow down before ==**YHWH** Tsəvāʾōth== — the first verse of the Hebrew Bible to have this **shém** (*1 Samuel* 1:3). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], his **ʾishshāh**, has no child; she prays at Shiloh, and the **kohén** ʿÉlī thinks she is drunk. The child she obtains, [[Shemuʾel|Shəmūʾél]], grows up at Shiloh. ==It is there that **YHWH** calls him==, at night, by his **shém**, three times, before the child knows who is speaking (*1 Samuel* 3).
+People go up there every year. [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] goes up to bow down before ==**YHWH** Tsəvāʾōth== — the first verse of the Hebrew Bible to have this **shém** (*1 Samuel* 1:3). [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], his **ʾishshāh**, has no child; she prays at Shiloh, and the **kohén** [[ʿEli-kohen-à-Shiloh|ʿÉlī]] thinks she is drunk. The child she obtains, [[Shemuʾel|Shəmūʾél]], grows up at Shiloh. ==It is there that **YHWH** calls him==, at night, by his **shém**, three times, before the child knows who is speaking (*1 Samuel* 3).
 
 ### The ark that leaves
 
-Then the house of ʿÉlī becomes corrupt, and the ark is taken from Shiloh into battle the way one carries a weapon. It is captured by the [[Pelishtim|Pəlishtīm]]. ʿÉlī falls over backward and dies. His daughter-in-law gives birth that day, and names the child ʾĪ-Khāvōd: ==where is the **kāvōd**?==, or “no **kāvōd**”. And she says: “*the* **kāvōd** *has gone into exile, far from* [[Yisřāʾél]]” (*1 Samuel* 4:21).
+Then the house of [[ʿEli-kohen-à-Shiloh|ʿÉlī]] becomes corrupt, and the ark of **YHWH** is taken from Shiloh into battle the way one carries a weapon. It is captured by the [[Pelishtim|Pəlishtīm]]. [[ʿEli-kohen-à-Shiloh|ʿÉlī]] falls over backward and dies. His daughter-in-law gives birth that day, and names the child [[ʾI-Khavod|ʾĪ-Khāvōd]]: ==where is the **kāvōd**?==, or “no **kāvōd**”. And she says: “*the* **kāvōd** *has gone into exile, far from* [[Yisřāʾél]]” (*1 Samuel* 4:21).
 
 The corpus does not tell of the fall of the city. It ==recalls== it: *he abandoned the dwelling of Shiloh, the tent he had made to dwell among men* (*Psalms* 78:60). And [[Yirmeyahu|Yiřməyāhū]] will use it at the gate of the house of **YHWH**, in [[Yerushalayim|Yəřūshālayim]]: *go then to my **māqōm** that was at Shiloh, where I had made my **shém** dwell at the beginning, and see what I did to it* (*Jeremiah* 7:12).
 
 ==A place can bear the **shém** of **YHWH**, and lose it.== This is the lesson that [[Yirmeyahu|Yiřməyāhū]] draws from Shiloh: “*I will do to this house as I did to Shiloh*” (7:14).
 
-The earth has kept the trace of a fire. On the hill, the excavations have uncovered buildings with pillars, dozens of jars and silos, ==burned in the middle of the 11th century== BCE. Many see in this the wars against the Pəlishtīm. The place of the tent itself has not been found.
+The earth has kept the trace of a fire. On the hill, the excavations have uncovered buildings with pillars, dozens of jars and silos, ==burned in the middle of the 11th century== BCE. Many see in this the wars against the [[Pelishtim|Pəlishtīm]]. The place of the tent itself has not been found.
 
 ### The nāvīʾ of Shiloh
 
@@ -45,7 +45,7 @@ What the tent carries there: **qāhāl**, **kāvōd**, **māqōm**.
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The name appears in it 32 times: ten in *1 Samuel*, eight in *Joshua*, five in *Judges* and five in *Jeremiah*.
 - [“Shiloh”, Biblical Archaeology](https://biblical-archaeology.org/en/locations/shiloh/), for the excavations of Khirbet Seilūn: the buildings, the jars and the fire of the middle of the 11th century.
-- [“Shiloh”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shiloh-%282%29.html), 1915: *Judges* 21:19 describes the road so well that the site is not in doubt; it is Seilūn, north of Béth-ʾÉl.
+- [“Shiloh”, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/shiloh-%282%29.html), 1939: *Judges* 21:19 describes the road so well that the site is not in doubt; it is Seilūn, north of Béth-ʾÉl.
 
 ## Formes
 

@@ -7,13 +7,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Gamlīʾél* / גַּמְלִיאֵל). El nombre significa «recompensa de **ʾÉl**».
 
 ## La tribu más pequeña
 
-Gamlīʾél es el jefe de [[Menashsheh-fils-de-Yosef|Mənashshèh]], una de las dos tribus salidas de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Números* 1:10). Cuando se cuenta a los hombres del campamento, la suya queda la última en número: 32 200. En el recuento siguiente, al final de los años de desierto, tendrá 52 700 (*Números* 26:34).
+Gamlīʾél es el jefe de [[Menashsheh|Mənashshèh]], una de las dos tribus salidas de [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*Números* 1:10). Cuando se cuenta a los hombres del campamento, la suya queda la última en número: 32 200. En el recuento siguiente, al final de los años de desierto, tendrá 52 700 (*Números* 26:34).
 
 ## Una pequeña copa de oro
 
@@ -21,7 +21,7 @@ El octavo día de las ofrendas es su turno (*Números* 7:54). Pone delante del a
 
 ## Su lugar en la marcha
 
-Mənashshèh acampa al occidente, al lado de ʾÈfřayim, la tribu hermana (*Números* 2:20). En camino, Gamlīʾél sigue, pues, a [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], el jefe de ʾÈfřayim (*Números* 10:23). Después de esa partida, la Biblia no habla más de él.
+[[Menashsheh|Mənashshèh]] acampa al occidente, al lado de [[ʾEfrayim|ʾÈfřayim]], la tribu hermana (*Números* 2:20). En camino, Gamlīʾél sigue, pues, a [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], el jefe de [[ʾEfrayim|ʾÈfřayim]] (*Números* 10:23). Después de esa partida, la Biblia no habla más de él.
 
 ## Ver también
 

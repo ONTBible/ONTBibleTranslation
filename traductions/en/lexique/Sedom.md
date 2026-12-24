@@ -7,7 +7,7 @@
 - *suh*: a very short *uh*, almost swallowed.
 - *m*: clearly sounded: say *oh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Sədom* / סְדֹם) is one of the cities of the plain of the [[Yarden|Yařdén]]. We do not know what its name means. ==Nor do we know where it was.==
 

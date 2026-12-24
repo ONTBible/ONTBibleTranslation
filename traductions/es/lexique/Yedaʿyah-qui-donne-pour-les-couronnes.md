@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה). El nombre viene de *yādaʿ*, conocer. Significa «Yāh ha conocido». *Yāh* es una forma corta de **YHWH**.
 
 ## Coronas guardadas en el templo
 
-Yədaʿyāh vuelve de Bāvèl. Con [[Ḥelday|Ḥèlday]] y Tōviyyāh, trae una parte de la plata y del oro con que se harán las coronas de Yəhōshuaʿ (*Zacarías* 6:10-11).
+Yədaʿyāh vuelve de [[Bavel|Bāvèl]]. Con [[Ḥelday|Ḥèlday]] y [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]], trae una parte de la plata y del oro con que se harán las coronas de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] (*Zacarías* 6:10-11).
 
 Esas coronas no se quedarán en su cabeza. Se depositarán en el templo de **YHWH**, para que se recuerde a los que dieron: cuatro nombres, entre ellos el de Yədaʿyāh (*Zacarías* 6:14). Un grupo de **kohănīm** lleva el mismo nombre. El texto no dice si él formaba parte de ese grupo.
 

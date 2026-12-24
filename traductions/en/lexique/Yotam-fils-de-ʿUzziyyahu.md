@@ -7,9 +7,9 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Yōthām* / יוֹתָם). The name means “**YHWH** is perfect”, whole, without flaw. A son of Gidʿōn already bore it, long before him (*Judges* 9:5).
+(*Yōthām* / יוֹתָם). The name means “**YHWH** is perfect”, whole, without flaw. A son of [[Gidʿon|Gidʿōn]] already bore it, long before him (*Judges* 9:5).
 
 ## The son who takes his father's place
 
@@ -19,11 +19,11 @@ He has to live apart, in a separate house, until his death. ==Yōthām then runs
 
 ## A builder
 
-When ʿUzziyyāhū dies, he is twenty-five. He reigns sixteen years in Yəřūshālayim. His mother is called [[Yerushaʾ|Yəřūshāʾ]].
+When [[ʿUzziyyahu|ʿUzziyyāhū]] dies, he is twenty-five. He reigns sixteen years in [[Yerushalayim|Yəřūshālayim]]. His mother is called [[Yerushaʾ|Yəřūshāʾ]].
 
-Yōthām builds a great deal. He rebuilds the upper gate of the house of **YHWH**. He works on the wall of the ʿOfèl, a height in Yəřūshālayim. He builds towns in the hill country of Yəhūdāh, and in the woods fortresses and towers (*2 Chronicles* 27:3-4).
+Yōthām builds a great deal. He rebuilds the upper gate of the house of **YHWH**. He works on the wall of the [[ʿOfel|ʿOfèl]], a height in [[Yerushalayim|Yəřūshālayim]]. He builds towns in the hill country of [[Yehudah|Yəhūdāh]], and in the woods fortresses and towers (*2 Chronicles* 27:3-4).
 
-He also wins a war against the people of ʿAmmōn. For three years, they pay him each year a hundred talents of silver, ten thousand measures of wheat and as much barley.
+He also wins a war against the people of [[ʿAmmon|ʿAmmōn]]. For three years, they pay him each year a hundred talents of silver, ten thousand measures of wheat and as much barley.
 
 ## What the book says about him
 
@@ -33,11 +33,11 @@ The people, for their part, do not change. They go on making offerings and burni
 
 ## The threat arrives
 
-During his reign, two neighbors begin to attack Yəhūdāh: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of ʾĂřām, and [[Peqaḥ|Pèqaḥ]], **mèlèkh** of Yisřāʾél (*2 Kings* 15:37). It is his son [[ʾAḥaz|ʾĀḥāz]] who will have to face them.
+During his reign, two neighbors begin to attack [[Yehudah|Yəhūdāh]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]], and [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|Yisřāʾél]] (*2 Kings* 15:37). It is his son [[ʾAḥaz|ʾĀḥāz]] who will have to face them.
 
-Yōthām is buried in the city of Dāwid. *2 Kings* 15:30 speaks of a twentieth year of Yōthām, although his reign counts sixteen. Perhaps the years when he stood in for his father were added.
+Yōthām is buried in the city of [[Dawid|Dāwid]]. *2 Kings* 15:30 speaks of a twentieth year of Yōthām, although his reign counts sixteen. Perhaps the years when he stood in for his father were added.
 
-Three **nəvīʾīm** speak during his lifetime: Yəshaʿyāhū, Hōshéaʿ and Mīkhāh. And his name appears in the list of the ancestors of Yéshūaʿ (*Matthew* 1:9).
+Three **nəvīʾīm** speak during his lifetime: [[Yeshaʿyahu|Yəshaʿyāhū]], [[Hosheaʿ|Hōshéaʿ]] and [[Mikhah|Mīkhāh]]. And his name appears in the list of the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:9).
 
 ## See also
 

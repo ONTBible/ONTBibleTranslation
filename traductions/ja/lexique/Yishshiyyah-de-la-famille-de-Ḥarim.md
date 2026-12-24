@@ -1,0 +1,38 @@
+# Yishshiyyāh、Ḥāřimの一族の人
+
+## 発音
+
+*yish-shiy-YA* — *YA*を強く発音します。
+
+- *sh*：「シャ」の最初の音です。
+- *h*：語の終わりでは聞こえません。
+- *shsh*：この音の上で一瞬とどまります。
+
+## **Shém**（名）
+
+(*Yishshiyyāh* / יִשִּׁיָּה)は「Yāhは貸すだろう」という意味です。Yāhは**YHWH**の短い形です。
+
+## Ḥāřimの二番目
+
+Yishshiyyāhは、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]の一族の中で、[[ʾEliʿezer-de-la-famille-de-Ḥarim|ʾĔlīʿèzèř]]の次に来ます（*エズラ記* 10:31）。[[Bavel|Bāvèl]]からの最初の帰還のとき、この一族は小さく、320人でした（*エズラ記* 2:32）。それなのに、よその国の女性をめとった人が八人いました。大きな[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]の一族と同じ人数です。はるか前に、同じ名の人が、[[Shaʾul-fils-de-Qish|Shāʾūl]]から逃げていた[[Dawid|Dāwid]]のもとに、[[Tsiqlag|Tsīqəlag]]で加わっていました（*歴代誌上* 12:1-7）。
+
+## 同じ名の人
+
+ほかに3人がこの名を持っています。
+
+- [[Yishshiyyah-fils-de-Yizraḥyah|Yishshiyyāh、Yizřaḥyāhの息子]]
+- [[Yishshiyyah-fils-de-Reḥavyah|Yishshiyyāh、Řəḥavyāhの息子]]
+- [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh、ʿUzzīʾélの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יִשִּׁיָּהの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3449番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · יִשִּׁיָּה
+
+この名を持つ人は何人もいます。3449番は、その全員に共通の番号です。

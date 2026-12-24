@@ -1,0 +1,49 @@
+# Naʿămāh，Řəḥavʿām 的母亲
+
+## 读音
+
+*na-ʿa-MA*——重音在 *MA*。
+
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+- *h*：在词尾，不发音。
+
+## **Shém**（名字）
+
+（*Naʿămāh* / נַעֲמָה）。这个名字来自一个词，意思是“令人愉快的”“可喜的”。
+
+## Yəřūshālayim 的 ʿAmmōnīth
+
+Naʿămāh 来自 [[ʿAmmon|ʿAmmōn]]，那是 [[Yarden|Yařdén]] 河东边的邻国。她是 [[Shelomoh|Shəlomoh]] 众多外族妻子中的一个。*列王纪*说到他所爱的女子，其中就有 [[ʿAmmon|ʿAmmōn]] 的女子（*列王纪上* 11:1）。
+
+她的儿子 [[Reḥavʿam|Řəḥavʿām]] 作 **mèlèkh** 的时候四十一岁（*列王纪上* 14:21）。而 [[Shelomoh|Shəlomoh]] 作王四十年。可见这孩子在父亲登上王位以前，在 [[Dawid|Dāwid]] 的时代，就已经出生了。
+
+## 两次提到她的名字
+
+[[Yehudah|Yəhūdāh]] 的每一位 **mèlèkh**，或者说几乎每一位，故事都写出他母亲的名字。Naʿămāh 的名字却写了两次：在她儿子开始作王的时候，还有他下葬的时候。“*他母亲的 **shém** 是 Naʿămāh，那位 [[ʿAmmon|ʿAmmōnīth]]*”（*列王纪上* 14:31）。*历代志下* 12:13 又说了一遍。
+
+文本没有作任何评论。可是它讲过，[[Shelomoh|Shəlomoh]] 在 [[Yerushalayim|Yəřūshālayim]] 对面的山上，为 [[ʿAmmon|ʿAmmōn]] 的神建了一个敬拜的地方（*列王纪上* 11:7）。它没有说那是不是为了她。
+
+## 另见
+
+**ʾīsh**：[[Shelomoh|Shəlomoh]]。
+
+儿子：[[Reḥavʿam|Řəḥavʿām]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Naʿamah|Naʿămāh，Lèmèkh 的女儿]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现三次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 נַעֲמָה 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 5279。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · נַעֲמָה
+
+叫这个名字的不止一个人；编号 5279 是他们共用的。

@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾAḥyān* / אַחְיָן). El nombre significa «fraternal». Viene de *ʾāḥ*, el hermano.
 
 ## El primer hijo de Shəmīdāʿ
 
-ʾAḥyān es el primero de los cuatro hijos de [[Shemidaʿ|Shəmīdāʿ]] (*1 Crónicas* 7:19). La familia de Shəmīdāʿ forma parte de la tribu de Mənashshèh. Recibió su parte cuando se dividió el país, al occidente del Yařdén (*Josué* 17:2). Él es el único que lleva este nombre en la Biblia.
+ʾAḥyān es el primero de los cuatro hijos de [[Shemidaʿ|Shəmīdāʿ]] (*1 Crónicas* 7:19). La familia de [[Shemidaʿ|Shəmīdāʿ]] forma parte de la tribu de [[Menashsheh|Mənashshèh]]. Recibió su parte cuando se dividió el país, al occidente del [[Yarden|Yařdén]] (*Josué* 17:2). Él es el único que lleva este nombre en la Biblia.
 
 ## Ver también
 

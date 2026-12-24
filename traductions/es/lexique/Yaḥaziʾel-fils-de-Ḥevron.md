@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) significa «**ʾÉl** ve». **ʾÉl** es un nombre de Dios.
 
 ## El arca ya no viaja
 
-Yaḥăzīʾél es el tercero de los cuatro hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Crónicas* 23:19 y 24:23). Su familia pertenece al grupo de Qəhāth, que antes llevaba al hombro los objetos del santuario. Pero Dāwid anuncia un cambio: los Ləwiyyim ya no tendrán que llevar la morada de **YHWH** (*1 Crónicas* 23:26). Va a quedarse en Yəřūshālayim. Ellos se ocuparán de los patios, de las salas, de los panes, y del canto de la mañana y de la tarde.
+Yaḥăzīʾél es el tercero de los cuatro hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]] (*1 Crónicas* 23:19 y 24:23). Su familia pertenece al grupo de [[Qehat|Qəhāth]], que antes llevaba al hombro los objetos del santuario. Pero [[Dawid|Dāwid]] anuncia un cambio: los [[Lewi|Ləwiyyim]] ya no tendrán que llevar la morada de **YHWH** (*1 Crónicas* 23:26). Va a quedarse en [[Yerushalayim|Yəřūshālayim]]. Ellos se ocuparán de los patios, de las salas, de los panes, y del canto de la mañana y de la tarde.
 
 ## Ver también
 

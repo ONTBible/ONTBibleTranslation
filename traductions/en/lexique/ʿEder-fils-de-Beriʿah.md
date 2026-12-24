@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÈdèř* / עֶדֶר). The name resembles the word *ʿédèř*, “the flock”.
 
 ## The sixth son
 
-The list of the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] moves forward three names at a time. ʿÈdèř closes the second group, after [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]] and [[ʿArad|ʿĂřād]] (*1 Chronicles* 8:15). He is from the tribe of Binyāmin.
+The list of the sons of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] moves forward three names at a time. ʿÈdèř closes the second group, after [[Zevadyah-fils-de-Beriʿah|Zəvadyāh]] and [[ʿArad|ʿĂřād]] (*1 Chronicles* 8:15). He is from the tribe of [[Binyamin|Binyāmin]].
 
-[[ʿEder-fils-de-Mushi|The other man]] with this name is from the tribe of Léwī. He is one of the three sons of Mūshī, and his family carries the equipment of the sanctuary (*1 Chronicles* 23:23).
+[[ʿEder-fils-de-Mushi|The other man]] with this name is from the tribe of [[Lewi|Léwī]]. He is one of the three sons of [[Mushi|Mūshī]], and his family carries the equipment of the sanctuary (*1 Chronicles* 23:23).
 
 ## See also
 

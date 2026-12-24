@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shèlèmyāhū* / שֶׁלֶמְיָהוּ) contiene *Yāhū*, una forma corta de **YHWH**, y probablemente *shèlèm*, la comida de agradecimiento ofrecida a **YHWH**. El sentido exacto no es seguro.
 
 ## Entre Kūshī y Yəhūdī
 
-Shèlèmyāhū es el abuelo de [[Yehudi|Yəhūdī]], un mensajero del palacio en tiempos del **mèlèkh** Yəhōyāqīm (*Jeremías* 36:14).
+Shèlèmyāhū es el abuelo de [[Yehudi|Yəhūdī]], un mensajero del palacio en tiempos del **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] (*Jeremías* 36:14).
 
-Su padre se llama «hombre de Kūsh», su nieto «hombre de Yəhūdāh». Algunos lectores ven ahí la historia de una familia venida de lejos, instalada poco a poco en el país. El texto, por su parte, solo da los nombres.
+Su padre se llama «hombre de [[Koush|Kūsh]]», su nieto «hombre de [[Yehudah|Yəhūdāh]]». Algunos lectores ven ahí la historia de una familia venida de lejos, instalada poco a poco en el país. El texto, por su parte, solo da los nombres.
 
 ## Ver también
 

@@ -1,0 +1,41 @@
+# Qīsh，ʿAvdī 的儿子
+
+## 读音
+
+*QISH*——只有一个音节。
+
+- *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
+- *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Qīsh* / קִישׁ）：我们不知道这个名字是什么意思。第一位王 [[Shaʾul-fils-de-Qish|Shāʾūl]] 的父亲也叫这个名字。
+
+## 一直到 Qidřōn 溪
+
+有两个 [[Merari|Məřāřī]] 族的 [[Lewi|Ləwiyyim]] 来清洁圣殿，Qīsh 是第一个提到的（*历代志下* 29:12）。这项工作分两步。**kohănīm** 进到殿的最里面，把一切玷污它的东西搬到院子里。然后 [[Lewi|Ləwiyyim]] 接手：把这些东西运出去，一直运到城脚下的 [[Qidron|Qidřōn]] 溪（*历代志下* 29:16）。
+
+## 另见
+
+家人：父亲 [[ʿAvdi-pere-de-Qish|ʿAvdī]]。
+
+## 同名的人
+
+另有三个人也叫这个名字。
+
+- [[Qish-ancêtre-de-Mordokhay|Qīsh，Mořdŏkhay 的祖先]]
+- [[Qish-fils-de-Maḥli|Qīsh，Maḥlī 的儿子]]
+- [[Qish|Qīsh，Shāʾūl 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 קִישׁ 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 7027。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · קִישׁ
+
+叫这个名字的不止一个人；编号 7027 是他们共用的。

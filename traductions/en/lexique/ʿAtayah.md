@@ -8,15 +8,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂthāyāh* / עֲתָיָה). We do not know what this name means. No one else has it in the Bible.
 
 ## One of the first inhabitants of the rebuilt city
 
-Yəřūshālayim is wide, and there are few people inside it: the houses have not been rebuilt (*Nehemiah* 7:4). The leaders settle there. For the rest of the people, lots are cast, and one in ten has to leave his village (*Nehemiah* 11:1).
+[[Yerushalayim|Yəřūshālayim]] is wide, and there are few people inside it: the houses have not been rebuilt (*Nehemiah* 7:4). The leaders settle there. For the rest of the people, lots are cast, and one in ten has to leave his village (*Nehemiah* 11:1).
 
-==ʿĂthāyāh is the first named of those who live in the city.== He is from the tribe of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], from the branch of [[Perets-fils-de-Yehudah|Pèřèts]] (*Nehemiah* 11:4). With him, 468 men of this branch live in Yəřūshālayim (*Nehemiah* 11:6).
+==ʿĂthāyāh is the first named of those who live in the city.== He is from the tribe of [[Yehudah|Yəhūdāh]], from the branch of [[Perets-fils-de-Yehudah|Pèřèts]] (*Nehemiah* 11:4). With him, 468 men of this branch live in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:6).
 
 ## See also
 

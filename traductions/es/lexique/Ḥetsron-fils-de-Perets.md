@@ -9,35 +9,35 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Ḥètsřōn* / חֶצְרוֹן). El nombre viene de *ḥātséř*, un patio cerrado por una cerca. Dos lugares del país de Yəhūdāh, al mediodía, lo llevan también.
+(*Ḥètsřōn* / חֶצְרוֹן). El nombre viene de *ḥātséř*, un patio cerrado por una cerca. Dos lugares del país de [[Yehudah|Yəhūdāh]], al mediodía, lo llevan también.
 
 ## Un nieto de Yəhūdāh
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] tuvo gemelos de Tāmāř. Uno de los dos, [[Perets-fils-de-Yehudah|Pèřèts]], es el padre de Ḥètsřōn. Cuando la familia baja a Mitsřayim, la lista de los viajeros nombra ya a Ḥètsřōn y a su hermano Ḥāmūl (*Génesis* 46:12).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] tuvo gemelos de [[Tamar-belle-fille-de-Yehudah|Tāmāř]]. Uno de los dos, [[Perets-fils-de-Yehudah|Pèřèts]], es el padre de Ḥètsřōn. Cuando la familia baja a [[Mitsrayim|Mitsřayim]], la lista de los viajeros nombra ya a Ḥètsřōn y a su hermano [[Ḥamul|Ḥāmūl]] (*Génesis* 46:12).
 
-En el desierto, sus descendientes forman un clan de la tribu de Yəhūdāh (*Números* 26:21). La tribu de Řəʾūvén tiene también un clan del mismo nombre: viene de [[Ḥetsron-fils-de-Reʾuven|otro Ḥètsřōn]], hijo de Řəʾūvén (*Números* 26:6).
+En el desierto, sus descendientes forman un clan de la tribu de [[Yehudah|Yəhūdāh]] (*Números* 26:21). La tribu de [[Reʾuven|Řəʾūvén]] tiene también un clan del mismo nombre: viene de [[Ḥetsron-fils-de-Reʾuven|otro Ḥètsřōn]], hijo de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Números* 26:6).
 
 ## En la línea de Dāwid
 
-El libro de *Rut* termina con una lista de diez nombres, de padre a hijo. Parte de Pèřèts y se detiene en Dāwid. Ḥètsřōn es el segundo: «*Pèřèts engendró a Ḥètsřōn, y Ḥètsřōn engendró a Řām*» (*Rut* 4:18-19).
+El libro de *Rut* termina con una lista de diez nombres, de padre a hijo. Parte de [[Perets-fils-de-Yehudah|Pèřèts]] y se detiene en [[Dawid|Dāwid]]. Ḥètsřōn es el segundo: «[[Perets-fils-de-Yehudah|Pèřèts]] *engendró a Ḥètsřōn, y Ḥètsřōn engendró a [[Ram-fils-de-Ḥetsron|Řām]]*» (*Rut* 4:18-19).
 
-La línea pasa, pues, por [[Ram-fils-de-Ḥetsron|Řām]]. Sin embargo, no es el primogénito. *1 Crónicas* 2:9 da tres hijos a Ḥètsřōn: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], luego Řām, luego Kəlūvāy. Este último es probablemente aquel a quien el resto del capítulo llama [[Kalev-fils-de-Ḥetsron|Kālév]], «*hijo de Ḥètsřōn*» (*1 Crónicas* 2:18).
+La línea pasa, pues, por [[Ram-fils-de-Ḥetsron|Řām]]. Sin embargo, no es el primogénito. *1 Crónicas* 2:9 da tres hijos a Ḥètsřōn: [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], luego [[Ram-fils-de-Ḥetsron|Řām]], luego [[Kalev-fils-de-Ḥetsron|Kəlūvāy]]. Este último es probablemente aquel a quien el resto del capítulo llama [[Kalev-fils-de-Ḥetsron|Kālév]], «*hijo de Ḥètsřōn*» (*1 Crónicas* 2:18).
 
-*Mateo* 1:3 y *Lucas* 3:33 retoman su nombre entre los antepasados de Yéshūaʿ.
+*Mateo* 1:3 y *Lucas* 3:33 retoman su nombre entre los antepasados de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## Un matrimonio a los sesenta años
 
-«*Después, Ḥètsřōn fue a la hija de Mākhīř, padre de Gilʿād. La tomó cuando tenía sesenta años*» (*1 Crónicas* 2:21). [[Makhir-fils-de-Menashsheh|Mākhīř]] es de la tribu de Mənashshèh. El texto no da el nombre de la joven.
+«*Después, Ḥètsřōn fue a la hija de [[Makhir-fils-de-Menashsheh|Mākhīř]], padre de [[Gilʿad-fils-de-Makhir|Gilʿād]]. La tomó cuando tenía sesenta años*» (*1 Crónicas* 2:21). [[Makhir-fils-de-Menashsheh|Mākhīř]] es de la tribu de [[Menashsheh|Mənashshèh]]. El texto no da el nombre de la joven.
 
-Ella da a luz a [[Seguv-fils-de-Ḥetsron|Səgūv]]. ==El hijo de Səgūv, Yāʾīř, posee veintitrés ciudades en el país de Gilʿād==, al oriente del Yařdén (*1 Crónicas* 2:22). Por ese matrimonio tardío, una rama de Yəhūdāh se instala lejos del resto de la tribu.
+Ella da a luz a [[Seguv-fils-de-Ḥetsron|Səgūv]]. ==El hijo de [[Seguv-fils-de-Ḥetsron|Səgūv]], [[Yaʾir-fils-de-Seguv|Yāʾīř]], posee veintitrés ciudades en el país de [[Gilʿad|Gilʿād]]==, al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 2:22). Por ese matrimonio tardío, una rama de [[Yehudah|Yəhūdāh]] se instala lejos del resto de la tribu.
 
 ## Un hijo nacido después de su muerte
 
-El versículo sobre su muerte es difícil de leer. Dice más o menos: «*Después de la muerte de Ḥètsřōn en Kālév ʾÈfřāthāh, la **ʾishshāh** de Ḥètsřōn, ʾĂviyyāh, le dio a luz a ʾAshḥūř, padre de Təqōaʿ*» (*1 Crónicas* 2:24).
+El versículo sobre su muerte es difícil de leer. Dice más o menos: «*Después de la muerte de Ḥètsřōn en Kālév [[ʾEfratah|ʾÈfřāthāh]], la **ʾishshāh** de Ḥètsřōn, [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]], le dio a luz a [[ʾAshḥur|ʾAshḥūř]], padre de [[Teqoaʿ|Təqōaʿ]]*» (*1 Crónicas* 2:24).
 
-El niño habría nacido, pues, cuando su padre ya no estaba. Təqōaʿ es una ciudad de Yəhūdāh. En hebreo se dice con facilidad de un hombre que es el «padre» de una ciudad, cuando sus descendientes viven en ella.
+El niño habría nacido, pues, cuando su padre ya no estaba. [[Teqoaʿ|Təqōaʿ]] es una ciudad de [[Yehudah|Yəhūdāh]]. En hebreo se dice con facilidad de un hombre que es el «padre» de una ciudad, cuando sus descendientes viven en ella.
 
 *1 Crónicas* 2 sigue después a los hijos de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], su primogénito. Casi toda la lista de la tribu, en este capítulo, desciende de Ḥètsřōn.
 
@@ -47,7 +47,7 @@ Su casa: [[Perets-fils-de-Yehudah|Pèřèts]], su padre.
 
 Su hermano: [[Ḥamul|Ḥāmūl]].
 
-Sus mujeres: [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]] y [[ʾEfratah|ʾÈfřāthāh]].
+Sus mujeres: [[ʾAviyyah-femme-de-Ḥetsron|ʾĂviyyāh]] y la hija de [[Makhir-fils-de-Menashsheh|Mākhīř]].
 
 Sus hijos: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], [[Kalev-fils-de-Ḥetsron|Kālév]], [[Seguv-fils-de-Ḥetsron|Səgūv]] y [[ʾAshḥur|ʾAshḥūř]].
 

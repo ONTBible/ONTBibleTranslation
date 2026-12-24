@@ -9,17 +9,17 @@
 - *s*: as in “sun”, even between two vowels.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīsāmākh* / אֲחִיסָמָךְ). The name means “My brother has supported”.
 
 ## The craftsman's father
 
-ʾĂḥīsāmākh is from the tribe of Dān. We know him through his son, [[ʾOholiʾav|ʾOhŏlīʾāv]], one of the two men who direct the work on the tent of **YHWH**.
+ʾĂḥīsāmākh is from the tribe of [[Dan|Dān]]. We know him through his son, [[ʾOholiʾav|ʾOhŏlīʾāv]], one of the two men who direct the work on the tent of **YHWH**.
 
-His name comes back three times, always in the same way: “*ʾOhŏlīʾāv, son of ʾĂḥīsāmākh, from the tribe of Dān*”. The first time, **YHWH** chooses the craftsmen (*Exodus* 31:6). The second, Moshèh presents them to the people (*Exodus* 35:34). The third, the work is finished and the accounts are drawn up (*Exodus* 38:23).
+His name comes back three times, always in the same way: “[[ʾOholiʾav|ʾOhŏlīʾāv]]*, son of ʾĂḥīsāmākh, from the tribe of [[Dan|Dān]]*”. The first time, **YHWH** chooses the craftsmen (*Exodus* 31:6). The second, [[Mosheh|Moshèh]] presents them to the people (*Exodus* 35:34). The third, the work is finished and the accounts are drawn up (*Exodus* 38:23).
 
-Did he practice the same craft as his son? The text does not say. It says only that the skill of ʾOhŏlīʾāv comes to him from **YHWH**.
+Did he practice the same craft as his son? The text does not say. It says only that the skill of [[ʾOholiʾav|ʾOhŏlīʾāv]] comes to him from **YHWH**.
 
 ## See also
 

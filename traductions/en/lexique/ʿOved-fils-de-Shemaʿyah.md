@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʿŌvéd* / עוֹבֵד) means “the one who serves”, the one who worships God.
 
 ## The grandfather's name
 
-The grandfather is called [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. The grandson bears the first half of that name. He is the third son named of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chronicles* 26:7). ʿŌvéd and his brothers are not simple guards: the verse before says that the sons of Shəmaʿyāh lead their father's house (*1 Chronicles* 26:6). Their service is to guard the gates of the house of **YHWH**.
+The grandfather is called [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]]. The grandson bears the first half of that name. He is the third son named of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Chronicles* 26:7). ʿŌvéd and his brothers are not simple guards: the verse before says that the sons of [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] lead their father's house (*1 Chronicles* 26:6). Their service is to guard the gates of the house of **YHWH**.
 
 ## See also
 

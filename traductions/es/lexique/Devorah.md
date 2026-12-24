@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Dəvōřāh* / דְּבוֹרָה) — ==la abeja==. La palabra está hecha ==con las tres letras de **dāvāř**== — ד ב ר, la palabra y la cosa. Que la abeja tome su nombre de esa raíz no está establecido. Ernest Klein ve en él más bien ==una palabra que imita el zumbido==; otros lo acercan al árabe *dibr*, el enjambre. El origen sigue siendo desconocido.
 
@@ -19,23 +19,23 @@ Pero el texto, en cambio, sí juega con las dos palabras. Su canto la llama por 
 
 Dos mujeres llevan este **shém**.
 
-La primera es ==la nodriza de [[Řivqāh]]==. Muere y la entierran bajo un roble, más abajo de [[Bet-ʾEl|Béth-ʾÉl]]; el lugar se llamará ʾAllōn Bākhūth, ==el roble de los llantos== (*Génesis* 35:8).
+La primera es ==la nodriza de [[Řivqāh]]==. Muere y la entierran bajo un roble, más abajo de [[Bet-ʾEl|Béth-ʾÉl]]; el lugar se llamará [[ʾAllon-Bakhut|ʾAllōn Bākhūth]], ==el roble de los llantos== (*Génesis* 35:8).
 
-La segunda es la de *Jueces*. ==Se sienta bajo una palmera== — la palmera de Dəvōřāh, entre Řāmāh y [[Bet-ʾEl|Béth-ʾÉl]], en la montaña de [[ʾÈfřayim]] (*Jueces* 4:5). Ningún versículo une a las dos mujeres. El texto las coloca, sin embargo, ==bajo un árbol y cerca del mismo lugar==.
+La segunda es la de *Jueces*. ==Se sienta bajo una palmera== — la palmera de Dəvōřāh, entre [[Ramah|Řāmāh]] y [[Bet-ʾEl|Béth-ʾÉl]], en la montaña de [[ʾÈfřayim]] (*Jueces* 4:5). Ningún versículo une a las dos mujeres. El texto las coloca, sin embargo, ==bajo un árbol y cerca del mismo lugar==.
 
 ## Lo que el texto hace con él
 
 El versículo que la presenta acumula sus títulos: *ʾishshāh nəvīʾāh*, una **ʾishshāh** que es **nāvīʾ** — la palabra lleva aquí su forma femenina; *ʾéshèth* [[Lappidot|Lappīdōth]]; ==ejerce la función de **shofét**== sobre [[Yisřāʾél]] en aquel tiempo. Y los hijos de [[Yisřāʾél]] ==suben a ella para el **mishpāt**== (*Jueces* 4:4-5).
 
-Ella no combate. ==Convoca==: manda llamar a Bāřāq y le transmite la orden de **YHWH**. Él responde: si vienes conmigo, iré. Ella va — y le anuncia que el honor del camino no será para él, ==porque **YHWH** venderá a Sisera en mano de una **ʾishshāh**== (*Jueces* 4:8-9).
+Ella no combate. ==Convoca==: manda llamar a [[Baraq|Bāřāq]] y le transmite la orden de **YHWH**. Él responde: si vienes conmigo, iré. Ella va — y le anuncia que el honor del camino no será para él, ==porque **YHWH** venderá a Sisera en mano de una **ʾishshāh**== (*Jueces* 4:8-9).
 
-Se creería que habla de sí misma. Será Yāʿél, bajo una tienda, con una estaca (4:21). ==La palabra de Dəvōřāh se cumple por medio de otra que no es ella.==
+Se creería que habla de sí misma. Será [[Yaʿel|Yāʿél]], bajo una tienda, con una estaca (4:21). ==La palabra de Dəvōřāh se cumple por medio de otra que no es ella.==
 
 ### El canto
 
-*Jueces* 5 es el canto que ella canta con Bāřāq. Los reyes de [[Kenaʿan|Kənaʿan]] combaten allí en Taʿnakh, ==cerca de las aguas de [[Megiddo|Məgiddō]]==; las estrellas combaten desde sus caminos; el torrente de Qīshōn barre al enemigo.
+*Jueces* 5 es el canto que ella canta con [[Baraq|Bāřāq]]. Los reyes de [[Kenaʿan|Kənaʿan]] combaten allí en [[Taʿnakh]], ==cerca de las aguas de [[Megiddo|Məgiddō]]==; las estrellas combaten desde sus caminos; el torrente de [[Qishon|Qīshōn]] barre al enemigo.
 
-El canto la nombra: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-Yisřāʾél* — el verbo es **qūm**, levantarse, mantenerse en pie. La forma en *-tī* es de ordinario la primera persona: ==me levanté, yo, Dəvōřāh, madre en [[Yisřāʾél]]==. Rashi la lee así. Pero el hebreo conserva a veces un viejo *-tī* para decir «tú» a una mujer: ==te levantaste==, diría entonces el canto a la que acaba de llamar. La Septuaginta, por su parte, dice «ella se levantó». El versículo (5:7) se lee de las dos maneras.
+El canto la nombra: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|Yisřāʾél]]* — el verbo es **qūm**, levantarse, mantenerse en pie. La forma en *-tī* es de ordinario la primera persona: ==me levanté, yo, Dəvōřāh, madre en [[Yisřāʾél]]==. Rashi la lee así. Pero el hebreo conserva a veces un viejo *-tī* para decir «tú» a una mujer: ==te levantaste==, diría entonces el canto a la que acaba de llamar. La Septuaginta, por su parte, dice «ella se levantó». El versículo (5:7) se lee de las dos maneras.
 
 Luego el país permanece en reposo cuarenta años (*Jueces* 5:31).
 

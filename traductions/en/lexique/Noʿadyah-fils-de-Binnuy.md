@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Nōʿadyāh* / נוֹעַדְיָה) means “meeting with Yāh”. Yāh is a short form of **YHWH**.
 
 ## Four witnesses for the gold
 
-ʿÈzřāʾ's journey is over. On the fourth day, in Yəřūshālayim, the silver, the gold and the objects brought back from Bāvèl are weighed. Four men are there to receive them. Nōʿadyāh, son of [[Binnuy-pere-de-Noʿadyah|Binnūy]], is the last one named. He is of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]], like [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] (*Ezra* 8:33).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]'s journey is over. On the fourth day, in [[Yerushalayim|Yəřūshālayim]], the silver, the gold and the objects brought back from [[Bavel|Bāvèl]] are weighed. Four men are there to receive them. Nōʿadyāh, son of [[Binnuy-pere-de-Noʿadyah|Binnūy]], is the last one named. He is of the tribe of [[Lewi|Léwī]], like [[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]] (*Ezra* 8:33).
 
-A woman also bears this name: [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]], who speaks in the name of God and tries to frighten Nəḥèmyāh (*Nehemiah* 6:14).
+A woman also bears this name: [[Noʿadyah-qui-veut-effrayer-Neḥemyah|Nōʿadyāh]], who speaks in the name of God and tries to frighten [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 6:14).
 
 ## See also
 

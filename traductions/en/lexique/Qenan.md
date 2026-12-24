@@ -7,7 +7,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 *Qénān* (*Qénān* / קֵינָן) looks very much like [[Qayin]]: ==it is almost the same name, a little longer==. If they have the same origin, it too may mean “blacksmith”. We are not sure of this. In South Arabia, the same name is that of a deity.
 

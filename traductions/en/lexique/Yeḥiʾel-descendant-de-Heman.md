@@ -8,13 +8,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God. The letters of this verse read rather as *Yəḥūʾél*.
 
 ## Son or descendant?
 
-Yəḥīʾél is “*of the sons of Hémān*”, like [[Shimʿi-descendant-de-Heman|Shimʿī]] (*2 Chronicles* 29:14). [[Heman-le-chanteur|Hémān]] was a singer in the time of Dāwid, nearly three centuries earlier. So here “sons” means “descendants”. Yəḥīʾél helps to purify the Temple. A [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] oversees the storerooms of the Temple shortly afterward, it seems (*2 Chronicles* 31:13). Nothing says whether it is him.
+Yəḥīʾél is “*of the sons of [[Heman-le-chanteur|Hémān]]*”, like [[Shimʿi-descendant-de-Heman|Shimʿī]] (*2 Chronicles* 29:14). [[Heman-le-chanteur|Hémān]] was a singer in the time of [[Dawid|Dāwid]], nearly three centuries earlier. So here “sons” means “descendants”. Yəḥīʾél helps to purify the Temple. A [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] oversees the storerooms of the Temple shortly afterward, it seems (*2 Chronicles* 31:13). Nothing says whether it is him.
 
 ## See also
 

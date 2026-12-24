@@ -7,15 +7,15 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾāsh* / יוֹאָשׁ). The name means “**YHWH** is strong”. *Yō* is a short form of **YHWH**.
 
 ## The son who stayed in the city
 
-His father [[ʾAḥʾav|ʾAḥʾāv]] goes off to war against ʾĂřām. Yōʾāsh does not seem to go with him: it is to him and to [[ʾAmon-chef-de-la-ville-de-Shomeron|ʾĀmon]], the leader of the city, that Mīkhāyhū must be handed over, the **nāvīʾ** whom the **mèlèkh** is having imprisoned (*1 Kings* 22:26).
+His father [[ʾAḥʾav|ʾAḥʾāv]] goes off to war against [[ʾAram|ʾĂřām]]. Yōʾāsh does not seem to go with him: it is to him and to [[ʾAmon-chef-de-la-ville-de-Shomeron|ʾĀmon]], the leader of the city, that [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] must be handed over, the **nāvīʾ** whom the **mèlèkh** is having imprisoned (*1 Kings* 22:26).
 
-The verse calls him only “*son of the **mèlèkh***”, without naming the father. Yōʾāsh does not reign. After ʾAḥʾāv, it is another son, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], who takes his place. *2 Chronicles* 18:25 copies this scene, and the name does not come back.
+The verse calls him only “*son of the **mèlèkh***”, without naming the father. Yōʾāsh does not reign. After [[ʾAḥʾav|ʾAḥʾāv]], it is another son, [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāhū]], who takes his place. *2 Chronicles* 18:25 copies this scene, and the name does not come back.
 
 ## The same name
 

@@ -7,21 +7,21 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *quh*: a very short *uh*, almost swallowed.
 
-## The shém
+## The **Shém**
 
-(*Qənaz* / קְנַז). We are not sure what this name means. A grandson of ʿÉsāw already bore it (*Genesis* 36:11).
+(*Qənaz* / קְנַז). We are not sure what this name means. A grandson of [[ʿEsaw|ʿÉsāw]] already bore it (*Genesis* 36:11).
 
 ## A name in his son's sentence
 
-Qənaz does nothing in the story. He is named to say who [[ʿOtniʾel|ʿOthnīʾél]] is, the man who takes Qiřyath Séfèř (*Joshua* 15:17), then the first judge of Yisřāʾél (*Judges* 3:9). *1 Chronicles* 4:13 gives him a second son, [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Qənaz does nothing in the story. He is named to say who [[ʿOtniʾel|ʿOthnīʾél]] is, the man who takes [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] (*Joshua* 15:17), then the first judge of [[Yisraʾel|Yisřāʾél]] (*Judges* 3:9). *1 Chronicles* 4:13 gives him a second son, [[Serayah-fils-de-Qenaz|Səřāyāh]].
 
 ## Kālév's brother?
 
-The text says: “*ʿOthnīʾél, son of Qənaz, brother of Kālév*”. In Hebrew as in English, this can be understood in two ways. The brother of [[Kalev|Kālév]] is Qənaz, and ʿOthnīʾél married his cousin. Or else it is ʿOthnīʾél, and he married his niece. *Judges* 1:13 adds “*younger than he*”, without removing the doubt.
+The text says: “[[ʿOtniʾel|ʿOthnīʾél]]*, son of Qənaz, brother of [[Kalev|Kālév]]*”. In Hebrew as in English, this can be understood in two ways. The brother of [[Kalev|Kālév]] is Qənaz, and [[ʿOtniʾel|ʿOthnīʾél]] married his cousin. Or else it is [[ʿOtniʾel|ʿOthnīʾél]], and he married his niece. *Judges* 1:13 adds “*younger than he*”, without removing the doubt.
 
 ## The Qənizzī
 
-Kālév himself is called “*son of Yəfunnèh, the Qənizzī*” (*Numbers* 32:12). Qənizzī means: of the family of Qənaz. So it may be that Qənaz is first of all an ancestor, whose name a whole clan bore. The text does not say.
+[[Kalev|Kālév]] himself is called “*son of [[Yefunneh-pere-de-Kalev|Yəfunnèh]], the Qənizzī*” (*Numbers* 32:12). Qənizzī means: of the family of Qənaz. So it may be that Qənaz is first of all an ancestor, whose name a whole clan bore. The text does not say.
 
 ## See also
 

@@ -11,13 +11,13 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yəḥizqiyyāhū* / יְחִזְקִיָּהוּ) means “**YHWH** makes strong”.
 
 ## The same name as the future king
 
-At the same moment, at Yəřūshālayim, a son of the **mèlèkh** ʾĀḥāz bears this name: [[Ḥizqiyyahu|Ḥizqiyyāhū]], whom the book often writes Yəḥizqiyyāhū. The man we are speaking of here lives in the other kingdom, the one in the north. He is a leader in ʾÈfřayim. When the army comes back from Yəhūdāh with captive women and children, he stands up with three other leaders to have them set free (*2 Chronicles* 28:12). He is named third.
+At the same moment, at Yəřūshālayim, a son of the **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] bears this name: [[Ḥizqiyyahu|Ḥizqiyyāhū]], whom the book often writes Yəḥizqiyyāhū. The man we are speaking of here lives in the other kingdom, the one in the north. He is a leader in [[ʾEfrayim|ʾÈfřayim]]. When the army comes back from [[Yehudah|Yəhūdāh]] with captive women and children, he stands up with three other leaders to have them set free (*2 Chronicles* 28:12). He is named third.
 
 ## See also
 

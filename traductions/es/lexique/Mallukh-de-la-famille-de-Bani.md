@@ -8,13 +8,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Mallūkh* / מַלּוּךְ) viene de *mālakh*, el verbo «reinar» en hebreo.
 
 ## El segundo de Bānī
 
-Mallūkh viene después de [[Meshullam-de-la-famille-de-Bani|Məshullām]] en la familia de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esdras* 10:29). Tres versículos más adelante, otro [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh]] es citado en la familia de Ḥāřim (*Esdras* 10:32). Los dos habían, dice el hebreo, «*hecho habitar*» en su casa a mujeres extranjeras. Es el verbo que el libro emplea para estos matrimonios (*Esdras* 10:10). Hace ver a la mujer que entra en la casa y se queda a vivir en ella.
+Mallūkh viene después de [[Meshullam-de-la-famille-de-Bani|Məshullām]] en la familia de [[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]] (*Esdras* 10:29). Tres versículos más adelante, otro [[Mallukh-de-la-famille-de-Ḥarim|Mallūkh]] es citado en la familia de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] (*Esdras* 10:32). Los dos habían, dice el hebreo, «*hecho habitar*» en su casa a mujeres extranjeras. Es el verbo que el libro emplea para estos matrimonios (*Esdras* 10:10). Hace ver a la mujer que entra en la casa y se queda a vivir en ella.
 
 ## El mismo nombre
 

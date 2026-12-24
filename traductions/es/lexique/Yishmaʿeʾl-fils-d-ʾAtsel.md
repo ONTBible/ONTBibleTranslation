@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yishmāʿéʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es un nombre de Dios.
 
 ## El nombre del primer hijo de ʾAvřāhām
 
-Una sirvienta embarazada, Hāgāř, había huido al desierto. Allí se le dio este nombre a [[Yishmaʿeʾl|su hijo]], porque **YHWH** había oído su pena (*Génesis* 16:11).
+Una sirvienta embarazada, [[Hagar|Hāgāř]], había huido al desierto. Allí se le dio este nombre a [[Yishmaʿeʾl|su hijo]], porque **YHWH** había oído su pena (*Génesis* 16:11).
 
-Mucho más tarde, una familia de Binyāmin lo retoma. Este Yishmāʿéʾl es el tercer hijo de [[ʾAtsel|ʾĀtsél]], un descendiente del rey Shāʾūl (*1 Crónicas* 8:38 y 9:44).
+Mucho más tarde, una familia de [[Binyamin|Binyāmin]] lo retoma. Este Yishmāʿéʾl es el tercer hijo de [[ʾAtsel|ʾĀtsél]], un descendiente del rey [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Crónicas* 8:38 y 9:44).
 
 ## Ver también
 

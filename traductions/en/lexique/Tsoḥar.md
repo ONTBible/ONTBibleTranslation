@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsoḥař* / צֹחַר). We do not know what this name means.
 
 ## The seller's father
 
-Tsoḥař never acts in the story. His name serves to identify his son exactly. [[ʾAvraham|ʾAvřāhām]], who is looking for a tomb for Sāřāh, asks people to speak for him to “*ʿÈfřōn, son of Tsoḥař*” (*Genesis* 23:8).
+Tsoḥař never acts in the story. His name serves to identify his son exactly. [[ʾAvraham|ʾAvřāhām]], who is looking for a tomb for [[Sarah|Sāřāh]], asks people to speak for him to “[[ʿEfron|ʿÈfřōn]]*, son of Tsoḥař*” (*Genesis* 23:8).
 
-The name comes back when ʾAvřāhām is buried in the field bought from [[ʿEfron|ʿÈfřōn]] (*Genesis* 25:9). The family is from Ḥéth, in the region of Ḥèvřōn. A son of Shimʿōn is also called Tsoḥař; he is another man.
+The name comes back when [[ʾAvraham|ʾAvřāhām]] is buried in the field bought from [[ʿEfron|ʿÈfřōn]] (*Genesis* 25:9). The family is from [[Ḥet|Ḥéth]], in the region of [[Ḥevron|Ḥèvřōn]]. A son of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] is also called Tsoḥař; he is another man.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿādāh* / אֶלְעָדָה). El nombre significa «Dios ha adornado», como quien pone una joya.
 
 ## Entre dos Taḥath
 
-ʾÈlʿādāh es de la tribu de ʾÈfřayim. Su padre se llama [[Taḥat-fils-de-Bered|Taḥath]], y él da ese nombre a su propio hijo, [[Taḥat-fils-d-ʾElʿadah|Taḥath]] (*1 Crónicas* 7:20). El niño lleva, pues, el nombre de su abuelo.
+ʾÈlʿādāh es de la tribu de [[ʾEfrayim|ʾÈfřayim]]. Su padre se llama [[Taḥat-fils-de-Bered|Taḥath]], y él da ese nombre a su propio hijo, [[Taḥat-fils-d-ʾElʿadah|Taḥath]] (*1 Crónicas* 7:20). El niño lleva, pues, el nombre de su abuelo.
 
-Un nombre casi igual, ʾÈlʿād, se lee en el versículo siguiente. Es otro hombre.
+Un nombre casi igual, [[ʾElʿad|ʾÈlʿād]], se lee en el versículo siguiente. Es otro hombre.
 
 ## Ver también
 

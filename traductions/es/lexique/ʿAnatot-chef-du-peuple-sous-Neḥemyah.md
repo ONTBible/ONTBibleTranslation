@@ -7,9 +7,9 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). No se sabe qué significa este nombre. Es también el de una ciudad cercana a Yəřūshālayim, al septentrión: la de Yiřməyāhū (*Jeremías* 1:1).
+(*ʿĂnāthōth* / עֲנָתוֹת). No se sabe qué significa este nombre. Es también el de una ciudad cercana a [[Yerushalayim|Yəřūshālayim]], al septentrión: la de [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 1:1).
 
 ## ¿Un hombre o una ciudad?
 

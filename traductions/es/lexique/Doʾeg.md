@@ -6,21 +6,21 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
-(*Doʾég* / דֹּאֵג) No se sabe qué significa este nombre. Al hombre lo llaman «el ʾĂdomī»: viene de ʾĔdōm, el pueblo de ʿÉsāw.
+(*Doʾég* / דֹּאֵג) No se sabe qué significa este nombre. Al hombre lo llaman «el [[ʾEdom|ʾĂdomī]]»: viene de [[ʾEdom|ʾĔdōm]], el pueblo de [[ʿEsaw|ʿÉsāw]].
 
 ## El hombre que lo vio todo
 
-Doʾég sirve a Shāʾūl, el **mèlèkh** (el rey). El texto lo llama el más fuerte de sus pastores. Un día se encuentra en Nov, la ciudad de los **kohănīm**, los que sirven en el santuario. Está allí «*retenido delante de **YHWH***» (*1 Samuel* 21:8 (21:7)). El texto no dice por qué.
+Doʾég sirve a [[Shaʾul-fils-de-Qish|Shāʾūl]], el **mèlèkh** (el rey). El texto lo llama el más fuerte de sus pastores. Un día se encuentra en [[Nov]], la ciudad de los **kohănīm**, los que sirven en el santuario. Está allí «*retenido delante de **YHWH***» (*1 Samuel* 21:8 (21:7)). El texto no dice por qué.
 
-Ese día, Dāwid llega huyendo. El **kohén** ʾĂḥīmèlèkh le da pan y la espada de Golyāth. Doʾég está allí. Más tarde, Shāʾūl reprocha a sus servidores que le oculten cosas. Doʾég toma la palabra y cuenta lo que ha visto (*1 Samuel* 22:9-10).
+Ese día, [[Dawid|Dāwid]] llega huyendo. El **kohén** [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] le da pan y la espada de [[Golyat|Golyāth]]. Doʾég está allí. Más tarde, [[Shaʾul-fils-de-Qish|Shāʾūl]] reprocha a sus servidores que le oculten cosas. Doʾég toma la palabra y cuenta lo que ha visto (*1 Samuel* 22:9-10).
 
 ## El día de Nov
 
-Shāʾūl hace venir a ʾĂḥīmèlèkh y a los suyos. Ordena a sus guardias que los maten. Los guardias se niegan a alzar la mano contra los **kohănīm** de **YHWH**. Entonces el **mèlèkh** se vuelve hacia Doʾég, y Doʾég obedece. ==Mata aquel día a ochenta y cinco hombres que llevan el efod de lino==, la vestidura de su servicio (*1 Samuel* 22:18).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] hace venir a [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] y a los suyos. Ordena a sus guardias que los maten. Los guardias se niegan a alzar la mano contra los **kohănīm** de **YHWH**. Entonces el **mèlèkh** se vuelve hacia Doʾég, y Doʾég obedece. ==Mata aquel día a ochenta y cinco hombres que llevan el efod de lino==, la vestidura de su servicio (*1 Samuel* 22:18).
 
-Un hijo de ʾĂḥīmèlèkh escapa y avisa a Dāwid. Dāwid confiesa que se lo temía: al ver a Doʾég en Nov, había sabido que aquel hombre hablaría (*1 Samuel* 22:22).
+Un hijo de [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] escapa y avisa a [[Dawid|Dāwid]]. [[Dawid|Dāwid]] confiesa que se lo temía: al ver a Doʾég en [[Nov]], había sabido que aquel hombre hablaría (*1 Samuel* 22:22).
 
 El título del *Salmo* 52 recuerda esa denuncia. El canto se dirige a un hombre poderoso cuya lengua corta «*como una navaja afilada*» (*Salmos* 52:4).
 

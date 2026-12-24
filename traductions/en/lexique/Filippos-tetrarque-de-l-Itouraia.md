@@ -6,15 +6,15 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Filippos* / Φίλιππος). It is a Greek name: “who loves horses”, from *filos*, friend, and *hippos*, horse.
 
 ## The brother next door
 
-In the fifteenth year of [[Tiberios]], the land is divided. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] holds the Gālīl. His brother Filippos is a tetrarch, a minor prince under the authority of Rōmē, “*of the country of Itouraia and Trakhōnitis*” (*Luke* 3:1). These lands are east of the Yařdén, toward the north.
+In the fifteenth year of [[Tiberios]], the land is divided. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] holds the [[Galil|Gālīl]]. His brother Filippos is a tetrarch, a minor prince under the authority of [[Rome|Rōmē]], “*of the country of Itouraia and [[Trakhonitis|Trakhōnitis]]*” (*Luke* 3:1). These lands are east of the [[Yarden|Yařdén]], toward the north.
 
-Another verse speaks of a [[Filippos-premier-mari-de-Herodias|Filippos]], also a brother of Hērōdēs: Hērōdēs took Hērōdias, his **ʾishshāh**, from him (*Matthew* 14:3). The text does not say whether it is this one or a second brother of the same name.
+Another verse speaks of a [[Filippos-premier-mari-de-Herodias|Filippos]], also a brother of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]]: [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] took [[Herodias|Hērōdias]], his **ʾishshāh**, from him (*Matthew* 14:3). The text does not say whether it is this one or a second brother of the same name.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Zīaʿ* / זִיעַ). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
 
 ## El penúltimo hermano
 
-Zīaʿ es el sexto de los siete hijos de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Crónicas* 5:13). Su tribu, Gād, vive en Gilʿād y en Bāshān, con sus aldeas y sus pastos.
+Zīaʿ es el sexto de los siete hijos de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]] (*1 Crónicas* 5:13). Su tribu, [[Gad-fils-de-Yaʿaqov|Gād]], vive en [[Gilʿad|Gilʿād]] y en [[Bashan|Bāshān]], con sus aldeas y sus pastos.
 
-Hombres de Gād, con los de Řəʾūvén y la mitad de Mənashshèh, parten un día a la guerra contra los Hagřiʾīm. Saben llevar el escudo y tirar con el arco (*1 Crónicas* 5:18-19). El texto no dice si Zīaʿ estaba allí.
+Hombres de [[Gad-fils-de-Yaʿaqov|Gād]], con los de [[Reʾuven|Řəʾūvén]] y la mitad de [[Menashsheh|Mənashshèh]], parten un día a la guerra contra los [[Hagri|Hagřiʾīm]]. Saben llevar el escudo y tirar con el arco (*1 Crónicas* 5:18-19). El texto no dice si Zīaʿ estaba allí.
 
 ## Ver también
 

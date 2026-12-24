@@ -9,13 +9,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Yəhōshāmāʿ* / יְהוֹשָׁמָע). El nombre significa «**YHWH** ha oído». El único versículo que lo trae lo escribe más corto, *Hōshāmāʿ*.
 
 ## Un nombre dado lejos de la tierra
 
-La lista de *1 Crónicas* 3 sigue la casa de Dāwid, de padre a hijo, hasta después de la caída de Yəřūshālayim. Yəhōshāmāʿ es en ella el penúltimo de seis nombres, puestos después del de [[Sheʾaltiʾel|Shəʾaltīʾél]] (*1 Crónicas* 3:18). Su padre, o su abuelo, es el rey llevado cautivo a Bāvèl: la frase permite las dos cosas. En esa familia que lo ha perdido todo, a un niño lo llaman «**YHWH** ha oído». El versículo no dice nada más de él.
+La lista de *1 Crónicas* 3 sigue la casa de [[Dawid|Dāwid]], de padre a hijo, hasta después de la caída de [[Yerushalayim|Yəřūshālayim]]. Yəhōshāmāʿ es en ella el penúltimo de seis nombres, puestos después del de [[Sheʾaltiʾel|Shəʾaltīʾél]] (*1 Crónicas* 3:18). Su padre, o su abuelo, es el rey llevado cautivo a [[Bavel|Bāvèl]]: la frase permite las dos cosas. En esa familia que lo ha perdido todo, a un niño lo llaman «**YHWH** ha oído». El versículo no dice nada más de él.
 
 ## Ver también
 

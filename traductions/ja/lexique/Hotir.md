@@ -1,0 +1,32 @@
+# Hōthīř
+
+## 発音
+
+*ho-THIŘ* — *THIŘ*を強く発音します。
+
+- *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
+- *th*：英語の*think*の*th*。舌先を歯に当て、そのすき間から息を出します。
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+
+## **Shém**（名）
+
+(*Hōthīř* / הוֹתִיר)は「豊かさ」、必要なものを超えて持っているもの、という意味です。
+
+## 十四人の最後から二番目
+
+[[Heman-le-chanteur|Hémān]]の十三番目の息子Hōthīřは、兄弟の一覧のほとんど終わりにいます（*歴代誌上* 25:4）。くじの順番でも、ほとんど終わりです。二十一番目の組が、彼とその息子たち、兄弟たち、合わせて十二人に当たります（*歴代誌上* 25:28）。息子が十四人いる家なら、「豊かさ」という名の子がいても不思議はありません。けれども本文は、この名を説明していません。
+
+## あわせて読む
+
+家：父[[Heman-le-chanteur|Hémān]]。
+
+兄弟：[[Buqqiyyahu|Buqqiyyāhū]]、[[Mattanyahu-fils-de-Heman|Mattanyāhū]]、[[ʿUzziʾel-fils-de-Heman|ʿUzzīʾél]]、[[Shevuʾel-fils-de-Heman|Shəvūʾél]]、[[Yerimot-fils-de-Heman|Yəřīmōth]]、[[Ḥananyah-fils-de-Heman|Ḥănanyāh]]、[[Ḥanani-fils-de-Heman|Ḥănānī]]、[[ʾEliʾatah|ʾĔlīʾāthāh]]、[[Giddalti|Giddaltī]]、[[Romamti-ʿEzer|Řomamtī ʿÈzèř]]、[[Yoshbeqashah|Yoshbəqāshāh]]、[[Malloti|Mallōthī]]、ほか。
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、הוֹתִירの項。
+
+## Source
+
+1956 · הוֹתִיר

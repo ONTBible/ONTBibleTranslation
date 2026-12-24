@@ -7,17 +7,17 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʿAzgād* / עַזְגָּד). People think they hear two Hebrew words in it, *ʿaz*, strong, and *gad*, luck. The meaning of the whole is not certain.
 
 ## The largest gap between the two lists
 
-How many men of ʿAzgād came home from Bāvèl? *Ezra* answers 1,222 (*Ezra* 2:12). *Nehemiah*, which copies the same list, answers 2,322 (*Nehemiah* 7:17). ==The gap is 1,100 men.== For the other families, the difference is much smaller, or there is none. The text does not say which count is the right one.
+How many men of ʿAzgād came home from [[Bavel|Bāvèl]]? *Ezra* answers 1,222 (*Ezra* 2:12). *Nehemiah*, which copies the same list, answers 2,322 (*Nehemiah* 7:17). ==The gap is 1,100 men.== For the other families, the difference is much smaller, or there is none. The text does not say which count is the right one.
 
 ## With ʿÈzřāʾ
 
-Part of the family had stayed in Bāvèl. One hundred and ten men leave it later with ʿÈzřāʾ. [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān]] leads them. His father has a name that means “the little one”, [[Qatan|ha-Qātān]] (*Ezra* 8:12). The family does not appear on the list of marriages with foreign women.
+Part of the family had stayed in [[Bavel|Bāvèl]]. One hundred and ten men leave it later with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān]] leads them. His father has a name that means “the little one”, [[Qatan|ha-Qātān]] (*Ezra* 8:12). The family does not appear on the list of marriages with foreign women.
 
 ## The same name
 

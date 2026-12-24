@@ -6,13 +6,13 @@
 
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). The Greek writes a Hebrew name, “he adds”. The man has two other names: Barsabbas, in Aramaic, and Ioustos, from the Latin *Justus*, “the just”.
 
 ## The one whom the lot did not choose
 
-One man is missing from the Twelve, for Yəhūdāh the Iskariōtēs is dead. Kéfāʾ proposes to replace him. It must be someone who followed Yéshūaʿ from the **təvīlāh** of Yōḥānān, the immersion in water, until the last day.
+One man is missing from the Twelve, for [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] the [[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]] is dead. [[Kefaʾ|Kéfāʾ]] proposes to replace him. It must be someone who followed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] from the **təvīlāh** of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the immersion in water, until the last day.
 
 Two men are suitable: Yōséf and [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Acts of the Apostles* 1:23). They pray, then they cast lots. The lot falls on the other. So Yōséf had seen everything from the beginning. No book speaks of him before that day, or after.
 

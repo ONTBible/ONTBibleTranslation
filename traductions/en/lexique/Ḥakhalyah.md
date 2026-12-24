@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate. It is made much farther forward than *ḥ*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăkhalyāh* / חֲכַלְיָה). The meaning of this name is debated. It perhaps means “wait for **YHWH**”. The end of the name, Yāh, is a short form of **YHWH**.
 
 ## The father of Nəḥèmyāh
 
-His name is read in the very first sentence of a book: “*Words of Nəḥèmyāh, son of Ḥăkhalyāh*” (*Nehemiah* 1:1). His son [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is then serving drink to the **mèlèkh** of Pāřas, the king, in the fortress of Shūshan. He obtains from him permission to go and rebuild Yəřūshālayim.
+His name is read in the very first sentence of a book: “*Words of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], son of Ḥăkhalyāh*” (*Nehemiah* 1:1). His son [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is then serving drink to the **mèlèkh** of [[Paras|Pāřas]], the king, in the fortress of [[Shushan|Shūshan]]. He obtains from him permission to go and rebuild [[Yerushalayim|Yəřūshālayim]].
 
-Later, Yisřāʾél commits itself in writing to follow the Tōřāh. The first signature is that of Nəḥèmyāh, and the name of Ḥăkhalyāh is there again (*Nehemiah* 10:2 (10:1)). Of Ḥăkhalyāh himself, the Bible tells nothing.
+Later, [[Yisraʾel|Yisřāʾél]] commits itself in writing to follow the Tōřāh. The first signature is that of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], and the name of Ḥăkhalyāh is there again (*Nehemiah* 10:2 (10:1)). Of Ḥăkhalyāh himself, the Bible tells nothing.
 
 ## See also
 

@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yəkholyāhū* / יְכָלְיָהוּ). El nombre significa «Yāhū pudo», fue capaz de ello. *Yāhū* es una forma corta de **YHWH**.
 
 ## Una mujer de Yəřūshālayim
 
-Yəkholyāhū nació en Yəřūshālayim. Se casó con el **mèlèkh** [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]. A su hijo, [[ʿUzziyyahu|ʿUzziyyāhū]], lo llaman también ʿĂzařyāhū.
+Yəkholyāhū nació en [[Yerushalayim|Yəřūshālayim]]. Se casó con el **mèlèkh** [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]]. A su hijo, [[ʿUzziyyahu|ʿUzziyyāhū]], lo llaman también [[ʿUzziyyahu|ʿĂzařyāhū]].
 
-Unos hombres de la ciudad matan a ʾĂmatsyāhū, y el pueblo toma a ese hijo, de dieciséis años, para hacerlo **mèlèkh**. Reina cincuenta y dos años (*2 Reyes* 15:2). Es al comienzo de ese largo reinado cuando se nombra a su madre, aquí y en *2 Crónicas* 26:3. El texto no cuenta nada de ella.
+Unos hombres de la ciudad matan a [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāhū]], y el pueblo toma a ese hijo, de dieciséis años, para hacerlo **mèlèkh**. Reina cincuenta y dos años (*2 Reyes* 15:2). Es al comienzo de ese largo reinado cuando se nombra a su madre, aquí y en *2 Crónicas* 26:3. El texto no cuenta nada de ella.
 
 ## Ver también
 

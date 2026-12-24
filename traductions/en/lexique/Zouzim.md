@@ -9,15 +9,15 @@
 
 ## A people struck in passing
 
-(*ha-zūzīm* / הַזּוּזִים). Kings from the east come down toward the south, east of the Yařdén, and strike everything they find on their road. The text counts the blows: the **řəfāʾīm** at [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==the Zūzīm at [[Ham|Hām]]==, the [[ʾEmim|ʾÉmīm]] at [[Shaweh-Qiryatayim|Shāwéh Qiřyāthāyim]], then the [[Ḥorim|Ḥořīm]] in the mountains (Genesis 14:5-6).
+(*ha-zūzīm* / הַזּוּזִים). Kings from the east come down toward the south, east of the [[Yarden|Yařdén]], and strike everything they find on their road. The text counts the blows: the **řəfāʾīm** at [[ʿAshterot-Qarnayim|ʿAshtəřoth Qařnayim]], ==the Zūzīm at [[Ham|Hām]]==, the [[ʾEmim|ʾÉmīm]] at [[Shaweh-Qiryatayim|Shāwéh Qiřyāthayim]], then the [[Ḥorim|Ḥořīm]] in the mountains (Genesis 14:5-6).
 
-These four names have something in common. They are, in the memory of Yisřāʾél, ==the people from before==: those who held these lands when ʿAmmōn, Moʾāv and ʾĔdōm were not there yet. The war of the kings crosses a world older than that of the readers.
+These four names have something in common. They are, in the memory of [[Yisraʾel|Yisřāʾél]], ==the people from before==: those who held these lands when [[ʿAmmon|ʿAmmōn]], [[Moʾav|Mōʾāv]] and [[ʾEdom|ʾĔdōm]] were not there yet. The war of the kings crosses a world older than that of the readers.
 
 ## A single verse, and perhaps another name
 
-We read ==Zūzīm== nowhere else. But another book speaks of a people with an almost identical name, in the same place: the ==Zamzummīm==. That, it says, is what the ʿAmmonīm called the **řəfāʾīm** who lived there before them, “*a people great, numerous, and tall*” (Deuteronomy 2:20-21).
+We read ==Zūzīm== nowhere else. But another book speaks of a people with an almost identical name, in the same place: the [[Zamzummim|Zamzummīm]]. That, it says, is what the [[ʿAmmon|ʿAmmonīm]] called the **řəfāʾīm** who lived there before them, “*a people great, numerous, and tall*” (Deuteronomy 2:20-21).
 
-Is it the same people? This has been thought for a long time. A scroll found at Qumrān, which tells of the same war in Aramaic, already writes “the Zumzamim, who were in ʿAmmōn”, where *Genesis* 14 has ==Zūzīm==. But it may be an explanation, and not a memory.
+Is it the same people? This has been thought for a long time. A scroll found at Qumrān, which tells of the same war in Aramaic, already writes “the Zumzamim, who were in [[ʿAmmon|ʿAmmōn]]”, where *Genesis* 14 has ==Zūzīm==. But it may be an explanation, and not a memory.
 
 ## What the name means
 

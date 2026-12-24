@@ -8,15 +8,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉqèř* / עֵקֶר). The same word is read once in the law. There it means a member of a foreign family settled in the land (*Leviticus* 25:47).
 
 ## The third son of Řām
 
-ʿÉqèř is mentioned only once, after his brothers Maʿats and Yāmīn. Their father [[Ram-fils-de-Yeraḥmeʾel|Řām]] is the firstborn of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chronicles* 2:27).
+ʿÉqèř is mentioned only once, after his brothers [[Maʿats]] and [[Yamin-fils-de-Ram|Yāmīn]]. Their father [[Ram-fils-de-Yeraḥmeʾel|Řām]] is the firstborn of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chronicles* 2:27).
 
-With these three names, the branch of Řām is already finished. The next verse moves on to another family. Does the name of ʿÉqèř mean that foreigners had entered the family? We may wonder. The text says nothing about it.
+With these three names, the branch of [[Ram-fils-de-Yeraḥmeʾel|Řām]] is already finished. The next verse moves on to another family. Does the name of ʿÉqèř mean that foreigners had entered the family? We may wonder. The text says nothing about it.
 
 ## See also
 

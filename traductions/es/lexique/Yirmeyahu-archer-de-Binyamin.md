@@ -9,15 +9,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yiřməyāhū* / יִרְמְיָהוּ) quizá significa «Yāhū desata». *Yāhū* es una forma corta de **YHWH**. El versículo lo escribe más corto: Yiřməyāh.
 
 ## Tres Yiřməyāh para Dāwid
 
-Tres hombres de este nombre se unen a Dāwid durante su huida. Los otros dos son jefes de la tribu de Gād, el quinto y el décimo de su lista. Este es de Binyāmin (*1 Crónicas* 12:5 (12:4)).
+Tres hombres de este nombre se unen a [[Dawid|Dāwid]] durante su huida. Los otros dos son jefes de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], el quinto y el décimo de su lista. Este es de [[Binyamin|Binyāmin]] (*1 Crónicas* 12:5 (12:4)).
 
-Llega a Tsīqəlag con [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] y otros arqueros. Ninguno de los tres es el [[Yirmeyahu|Yiřməyāhū]] del libro de *Jeremías*, que vivirá mucho más tarde.
+Llega a [[Tsiqlag|Tsīqəlag]] con [[Yaḥaziʾel-archer-de-Binyamin|Yaḥăzīʾél]] y otros arqueros. Ninguno de los tres es el [[Yirmeyahu|Yiřməyāhū]] del libro de *Jeremías*, que vivirá mucho más tarde.
 
 ## El mismo nombre
 

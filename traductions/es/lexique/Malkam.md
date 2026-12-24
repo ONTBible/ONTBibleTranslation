@@ -6,13 +6,13 @@
 
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Malkām* / מַלְכָּם). En hebreo, esta palabra significa «su rey», el rey de ellos. Pero las mismas consonantes escriben también *Milkom*, el nombre del dios de los ʿAmmonīm.
+(*Malkām* / מַלְכָּם). En hebreo, esta palabra significa «su rey», el rey de ellos. Pero las mismas consonantes escriben también [[Milkom|Milkom]], el nombre del dios de los [[ʿAmmon|ʿAmmonīm]].
 
 ## Un nombre del otro lado del Yařdén
 
-Malkām nace en el campo de Mōʾāv, cuarto hijo de [[Ḥodesh|Ḥodèsh]] (*1 Crónicas* 8:9). Los ʿAmmonīm, cuyo dios se llama Milkom (*1 Reyes* 11:5), son los vecinos de Mōʾāv. ¿Pensaron sus padres en el rey, o en ese dios? El texto no lo dice. Simplemente cuenta a Malkām entre los jefes de familia de Binyāmin.
+Malkām nace en el campo de [[Moʾav|Mōʾāv]], cuarto hijo de [[Ḥodesh|Ḥodèsh]] (*1 Crónicas* 8:9). Los [[ʿAmmon|ʿAmmonīm]], cuyo dios se llama [[Milkom]] (*1 Reyes* 11:5), son los vecinos de [[Moʾav|Mōʾāv]]. ¿Pensaron sus padres en el rey, o en ese dios? El texto no lo dice. Simplemente cuenta a Malkām entre los jefes de familia de [[Binyamin|Binyāmin]].
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *be*: una *e* brevísima, casi comida.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bənāyāh* / בְּנָיָה) significa «Yāh ha construido». Yāh es una forma corta de **YHWH**.
 
 ## Bānī, Bənāyāh
 
-En *Bənāyāh* se oye el verbo *bānāh*, construir. El nombre de su familia, [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], viene quizá del mismo verbo. Es el cuarto de los veintisiete hombres de esta familia que tomaron mujeres extranjeras (*Esdras* 10:35). Otros tres Bənāyāh están en la lista, uno por familia: en la de [[Benayah-de-la-famille-de-Parʿosh|Pařʿosh]], en la de [[Benayah-de-la-famille-de-Paḥat-Moʾav|Paḥath Mōʾāv]] y en la de [[Benayah-de-la-famille-de-Nevo|Nəvō]].
+En *Bənāyāh* se oye el verbo *bānāh*, construir. El nombre de su familia, [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], viene quizá del mismo verbo. Es el cuarto de los veintisiete hombres de esta familia que tomaron mujeres extranjeras (*Esdras* 10:35). Otros tres Bənāyāh están en la lista, uno por familia: en la de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]], en la de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] y en la de [[Nevo|Nəvō]].
 
 ## El mismo nombre
 

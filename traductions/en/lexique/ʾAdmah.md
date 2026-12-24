@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾAdmāh* / אַדְמָה) is written with the same consonants as **ʾădāmāh**, ==the soil that is worked==. The text does not explain the name, and the resemblance proves nothing. It has also been connected with the color red. But a Hebrew reader could see the soil in this word.
 
@@ -21,7 +21,7 @@ The city with the name of soil has become dead soil.
 
 ## The heart that turns over
 
-In the book of Hōshéaʿ, **YHWH** speaks of Yisřāʾél as of a child whom he taught to walk, and who went away. Everything is ready for the sentence. And he stops: “*how could I make you an ʾAdmāh? how could I make you like* [[Tsevoyim|Tsəvoyīm]]*? My **lév** turns over within me*” (*Hosea* 11:8).
+In the book of [[Hosheaʿ|Hōshéaʿ]], **YHWH** speaks of [[Yisraʾel|Yisřāʾél]] as of a child whom he taught to walk, and who went away. Everything is ready for the sentence. And he stops: “*how could I make you an ʾAdmāh? how could I make you like* [[Tsevoyim|Tsəvoyīm]]*? My **lév** turns over within me*” (*Hosea* 11:8).
 
 Look at the verb. “Turns over” is *nèhpakh*. And for the cities, “overturned” is *hāfakh*. ==It is the same one.==
 

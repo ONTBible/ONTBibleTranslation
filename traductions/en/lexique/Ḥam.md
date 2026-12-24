@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Ḥām* / חָם). ==We do not know where this name comes from.==
 
@@ -35,7 +35,7 @@ For centuries, people said that ==Ḥām== had been cursed and that his children
 
 He has four sons: [[Koush|Kūsh]], [[Mitsrayim|Mitsřayim]], [[Put|Pūt]] and [[Kenaʿan|Kənaʿan]] (Genesis 10:6). They are lands as much as persons. The chapter draws ==a map of the peoples==, it does not rank them by worth.
 
-In the songs, his name ends up referring to only one of these lands. Yaʿăqov “*stayed in the land of Ḥām*”: this is [[Mitsrayim|Mitsřayim]] (Psalms 105:23).
+In the songs, his name ends up referring to only one of these lands. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] “*stayed in the land of Ḥām*”: this is [[Mitsrayim|Mitsřayim]] (Psalms 105:23).
 
 ## How we know this
 

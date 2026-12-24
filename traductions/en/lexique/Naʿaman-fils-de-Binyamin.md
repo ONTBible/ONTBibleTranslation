@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Naʿămān* / נַעֲמָן). The name means “pleasant”. A general of ʾĂřām, healed of his skin disease in the Yařdén, also bears it (*2 Kings* 5:1-14).
+(*Naʿămān* / נַעֲמָן). The name means “pleasant”. A general of [[ʾAram|ʾĂřām]], healed of his skin disease in the [[Yarden|Yařdén]], also bears it (*2 Kings* 5:1-14).
 
 ## Son or grandson?
 
-Naʿămān is the fifth of the ten sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] in the list of the departure for Mitsřayim (*Genesis* 46:21).
+Naʿămān is the fifth of the ten sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] in the list of the departure for [[Mitsrayim|Mitsřayim]] (*Genesis* 46:21).
 
-Elsewhere, a [[Naʿaman-fils-de-Belaʿ|Naʿămān]] is a son of Bèlaʿ, and so a grandson of Binyāmin, and he has his clan (*Numbers* 26:40). Is he the same man? In *1 Chronicles* 8:2, none of the five sons of Binyāmin is called Naʿămān. Some have proposed to recognize him in the fourth, Nōḥāh, but the two names are not much alike.
+Elsewhere, a [[Naʿaman-fils-de-Belaʿ|Naʿămān]] is a son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]], and so a grandson of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], and he has his clan (*Numbers* 26:40). Is he the same man? In *1 Chronicles* 8:2, none of the five sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is called Naʿămān. Some have proposed to recognize him in the fourth, [[Noḥah-fils-de-Binyamin|Nōḥāh]], but the two names are not much alike.
 
 ## See also
 

@@ -11,13 +11,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yəhōshuaʿ* / יְהוֹשֻׁעַ). The name means “**YHWH** is salvation”, that is, help. *Yəhō*, at the beginning, is a form of **YHWH**.
 
 ## A gate with his name
 
-Yəhōshuaʿ is “*the **sař** of the city*”: he is in charge of it. A gate is called “*the gate of Yəhōshuaʿ*”. The verse does not name the city. One thinks of Yəřūshālayim, where the whole story takes place.
+Yəhōshuaʿ is “*the **sař** of the city*”: he is in charge of it. A gate is called “*the gate of Yəhōshuaʿ*”. The verse does not name the city. One thinks of [[Yerushalayim|Yəřūshālayim]], where the whole story takes place.
 
 At the entrance of this gate, on the left, there were *bāmōth*, places where sacrifices were offered. The **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] has them torn down (*2 Kings* 23:8). The text does not say what Yəhōshuaʿ thought of it, nor even whether he was still alive.
 

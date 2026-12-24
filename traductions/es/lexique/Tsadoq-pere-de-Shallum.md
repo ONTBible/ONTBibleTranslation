@@ -7,19 +7,19 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*Tsādōq* / צָדוֹק). El nombre significa «justo». Es de la misma familia que **tsədāqāh**, el orden justo, lo que es recto.
 
 ## El nombre de un antepasado célebre
 
-Este Tsādōq es de la familia de los **kohănīm**, en tiempos de los reyes de Yəhūdāh. Tiene por padre a [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] y por hijo a [[Shallum-fils-de-Tsadoq|Shallūm]] (*1 Crónicas* 5:38 (6:12)).
+Este Tsādōq es de la familia de los **kohănīm**, en tiempos de los reyes de [[Yehudah|Yəhūdāh]]. Tiene por padre a [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]] y por hijo a [[Shallum-fils-de-Tsadoq|Shallūm]] (*1 Crónicas* 5:38 (6:12)).
 
-Otro [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], más antiguo, servía bajo Dāwid y derramó el aceite sobre la cabeza de Shəlomoh. Su padre se llamaba también ʾĂḥītūv. Los dos hombres tienen, pues, el mismo nombre y un padre del mismo nombre. Siete generaciones los separan en la lista.
+Otro [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], más antiguo, servía bajo [[Dawid|Dāwid]] y derramó el aceite sobre la cabeza de [[Shelomoh|Shəlomoh]]. Su padre se llamaba también [[ʾAḥituv-pere-du-kohen-de-Dawid|ʾĂḥītūv]]. Los dos hombres tienen, pues, el mismo nombre y un padre del mismo nombre. Siete generaciones los separan en la lista.
 
 ## Tres listas que no concuerdan del todo
 
-El libro de *Esdras* retoma la misma sucesión de padre a hijo: ʾĂḥītūv, Tsādōq, Shallūm (*Esdras* 7:2). Pero dos registros de Yəřūshālayim colocan un hombre más por encima de él: «*Tsādōq, hijo de Məřāyōth, hijo de ʾĂḥītūv*» (*1 Crónicas* 9:11; *Nehemías* 11:11).
+El libro de *Esdras* retoma la misma sucesión de padre a hijo: [[ʾAḥituv-grand-pere-de-Shallum|ʾĂḥītūv]], Tsādōq, [[Shallum-fils-de-Tsadoq|Shallūm]] (*Esdras* 7:2). Pero dos registros de [[Yerushalayim|Yəřūshālayim]] colocan un hombre más por encima de él: «*Tsādōq, hijo de [[Merayot|Məřāyōth]], hijo de ʾĂḥītūv*» (*1 Crónicas* 9:11; *Nehemías* 11:11).
 
 Estas listas no siempre dicen todos los nombres. «Hijo» puede querer decir en ellas «descendiente». Es difícil saber cuál es la más completa. De la vida de Tsādōq, ninguna cuenta nada.
 

@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) means “**ʾÉl** sees”. **ʾÉl** is a name of God.
 
 ## Sounding without ceasing
 
-The ark of the **bəřīth**, the commitment of **ʾĔlohīm**, is at last in its tent in Yəřūshālayim. The feast is over, but [[Dawid|Dāwid]] does not want silence to return. He places a group of musicians before the ark. Two **kohănīm** join them with trumpets: [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] and Yaḥăzīʾél. Their task is to sound them “*without ceasing*” (*1 Chronicles* 16:6). Yaḥăzīʾél was not among the seven trumpets of the procession (*1 Chronicles* 15:24). We discover him here.
+The ark of the **bəřīth**, the commitment of **ʾĔlohīm**, is at last in its tent in [[Yerushalayim|Yəřūshālayim]]. The feast is over, but [[Dawid|Dāwid]] does not want silence to return. He places a group of musicians before the ark. Two **kohănīm** join them with trumpets: [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] and Yaḥăzīʾél. Their task is to sound them “*without ceasing*” (*1 Chronicles* 16:6). Yaḥăzīʾél was not among the seven trumpets of the procession (*1 Chronicles* 15:24). We discover him here.
 
 ## The same name
 

@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Bèřèd* / בֶּרֶד). The name resembles *bāřād*, hail. We are not sure it comes from it.
 
 ## From father to son
 
-The list of ʾÈfřayim advances one generation with each name: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], “*Bèřèd his son, Taḥath his son*”, and so on (*1 Chronicles* 7:20). Bèřèd is therefore a grandson of ʾÈfřayim, himself a son of Yōséf.
+The list of [[ʾEfrayim|ʾÈfřayim]] advances one generation with each name: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], “*Bèřèd his son, [[Taḥat-fils-de-Bered|Taḥath]] his son*”, and so on (*1 Chronicles* 7:20). Bèřèd is therefore a grandson of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], himself a son of [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
-A place also bears this name, in the southern desert. The well where Hāgāř stopped lies between Qādésh and it (*Genesis* 16:14).
+A place also bears this name, in the southern desert. The well where [[Hagar|Hāgāř]] stopped lies between [[Qadesh|Qādésh]] and it (*Genesis* 16:14).
 
 ## See also
 

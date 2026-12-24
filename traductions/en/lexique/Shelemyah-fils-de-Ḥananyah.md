@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) joins *Yāh*, a short form of **YHWH**, and probably *shèlèm*, the meal of thanks offered to **YHWH**. The exact meaning is debated.
 
 ## Between a grandfather and a guard
 
-Shèlèmyāh is named when his son [[Yirʾiyyayh|Yiřʾiyyāyh]] is introduced, the officer on guard at the Gate of Binyāmin (*Jeremiah* 37:13). It is this son who takes Yiřməyāhū for a traitor and arrests him.
+Shèlèmyāh is named when his son [[Yirʾiyyayh|Yiřʾiyyāyh]] is introduced, the officer on guard at the Gate of [[Binyamin|Binyāmin]] (*Jeremiah* 37:13). It is this son who takes [[Yirmeyahu|Yiřməyāhū]] for a traitor and arrests him.
 
-Yəřūshālayim had several men of this name at the time. So the text adds the grandfather, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], so that we know which one it is speaking of.
+[[Yerushalayim|Yəřūshālayim]] had several men of this name at the time. So the text adds the grandfather, [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh]], so that we know which one it is speaking of.
 
 ## See also
 

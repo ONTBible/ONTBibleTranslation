@@ -8,17 +8,17 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). The name probably comes from the verb *ʿāvad*, to serve.
 
 ## Seventy donkeys
 
-ʿAvdōn judges Yisřāʾél for eight years, after ʾÉlōn. He is from Piřʿāthōn, in the land of ʾÈfřayim (*Judges* 12:13).
+ʿAvdōn judges [[Yisraʾel|Yisřāʾél]] for eight years, after [[ʾElon-qui-juge-Yisraʾel|ʾÉlōn]]. He is from [[Pirʿaton|Piřʿāthōn]], in the land of [[ʾEfrayim|ʾÈfřayim]] (*Judges* 12:13).
 
 ==His forty sons and his thirty grandsons each have their own mount: seventy young donkeys== (*Judges* 12:14). In a land where people go on foot, it is a sign of wealth and rank.
 
-He is buried in his own town, in “*the mountain of the ʿĂmāléqī*” (*Judges* 12:15). ʿĂmāléq is a people hostile to Yisřāʾél, and the text does not explain this place name.
+He is buried in his own town, in “*the mountain of the [[ʿAmaleq|ʿĂmāléqī]]*” (*Judges* 12:15). [[ʿAmaleq|ʿĂmāléq]] is a people hostile to [[Yisraʾel|Yisřāʾél]], and the text does not explain this place name.
 
 ## See also
 

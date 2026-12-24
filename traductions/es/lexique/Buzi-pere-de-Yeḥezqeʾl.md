@@ -6,15 +6,15 @@
 
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Būzī* / בּוּזִי). Tal como está escrito, el nombre significa «el de Būz». Būz es un nombre de familia y de pueblo. El texto no explica por qué lo lleva este hombre.
 
 ## Un padre que quedó a la sombra del hijo
 
-Būzī solo es nombrado una vez, en la primera página del libro de [[Yeḥezqeʾl|Yəḥèzqéʾl]]. La palabra de **YHWH** le llega al hijo lejos de su casa, en el país de los Kasdīm, a orillas del río Kəvāř (*Ezequiel* 1:3).
+Būzī solo es nombrado una vez, en la primera página del libro de [[Yeḥezqeʾl|Yəḥèzqéʾl]]. La palabra de **YHWH** le llega al hijo lejos de su casa, en el país de los [[Kasdim|Kasdīm]], a orillas del río [[Kevar|Kəvāř]] (*Ezequiel* 1:3).
 
-El versículo dice: «*Yəḥèzqéʾl, hijo de Būzī, el **kohén***». En hebreo, la última palabra puede designar tanto al padre como al hijo. De todos modos, se es **kohén** de padre a hijo: el que sirve en el santuario recibe ese cargo de su familia.
+El versículo dice: «[[Yeḥezqeʾl|Yəḥèzqéʾl]]*, hijo de Būzī, el **kohén***». En hebreo, la última palabra puede designar tanto al padre como al hijo. De todos modos, se es **kohén** de padre a hijo: el que sirve en el santuario recibe ese cargo de su familia.
 
 ## Ver también
 

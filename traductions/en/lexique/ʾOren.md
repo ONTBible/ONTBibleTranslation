@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *eh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾOřèn* / אֹרֶן) is the name of a tree, probably a kind of pine.
 
@@ -16,7 +16,7 @@
 
 The word is read one other time in the Bible, for the tree itself. A man wants wood to make himself a god: “*he plants an ʾořèn, and the rain makes it grow*” (*Isaiah* 44:14).
 
-The man who bears this name is the third son of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], in the tribe of Yəhūdāh (*1 Chronicles* 2:25). We know nothing of his life.
+The man who bears this name is the third son of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]], in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 2:25). We know nothing of his life.
 
 ## See also
 

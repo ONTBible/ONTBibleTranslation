@@ -12,19 +12,19 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Kūshan Řishʿāthayim* / כּוּשַׁן רִשְׁעָתַיִם). The second part means “double wickedness”. It is probably a nickname given by his enemies, and not the name he gave himself.
 
 ## A king from very far away
 
-Kūshan is the **mèlèkh**, the king, of ʾĂřam Nahăřāyim, “ʾĂřām of the two rivers”. It is the country between the great rivers, far to the north of Kənaʿan.
+Kūshan is the **mèlèkh**, the king, of [[ʾAram-Naharayim|ʾĂřam Nahăřāyim]], “[[ʾAram|ʾĂřām]] of the two rivers”. It is the country between the great rivers, far to the north of [[Kenaʿan|Kənaʿan]].
 
-[[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] has begun to serve other gods. **YHWH** hands it over to this king, and the people serves him for eight years (*Judges* 3:8).
+[[Yisraʾel|Yisřāʾél]] has begun to serve other gods. **YHWH** hands it over to this king, and the people serves him for eight years (*Judges* 3:8).
 
 ## Eight years, then a man stands up
 
-The people cries out to **YHWH**. A man of Yəhūdāh, [[ʿOtniʾel|ʿOthnīʾél]], goes out to fight, and Kūshan Řishʿāthayim is delivered into his hands (*Judges* 3:10).
+The people cries out to **YHWH**. A man of [[Yehudah|Yəhūdāh]], [[ʿOtniʾel|ʿOthnīʾél]], goes out to fight, and Kūshan Řishʿāthayim is delivered into his hands (*Judges* 3:10).
 
 The story is very short. It does not say where they fought, or what became of the king. But it repeats his full name four times in three verses, with the “double wickedness”.
 

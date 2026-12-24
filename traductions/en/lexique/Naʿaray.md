@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Naʿăřay* / נַעֲרַי) comes from *naʿař*, “young man”.
 
 ## N or P?
 
-One of Dāwid's fighters is called Naʿăřay, son of [[ʾEzbay|ʾÈzbāy]] (*1 Chronicles* 11:37). The other list, in *2 Samuel* 23:35, names him [[Paʿaray|Paʿăřay]]. In Hebrew, a single letter separates them, the first: נ for one, פ for the other.
+One of [[Dawid|Dāwid]]'s fighters is called Naʿăřay, son of [[ʾEzbay|ʾÈzbāy]] (*1 Chronicles* 11:37). The other list, in *2 Samuel* 23:35, names him [[Paʿaray|Paʿăřay]]. In Hebrew, a single letter separates them, the first: נ for one, פ for the other.
 
-Naʿăřay is easier to understand: in Dāwid's troop, there were many *nəʿāřīm*, young men. This is not proof. A copyist sometimes replaces a rare name with one he understands.
+Naʿăřay is easier to understand: in [[Dawid|Dāwid]]'s troop, there were many *nəʿāřīm*, young men. This is not proof. A copyist sometimes replaces a rare name with one he understands.
 
 ## See also
 

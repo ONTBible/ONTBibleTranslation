@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Yishwī* / יִשְׁוִי). El nombre viene quizá de un verbo que significa «ser igual».
 
@@ -17,9 +17,9 @@ Cuando [[Shaʾul-fils-de-Qish|Shāʾūl]] llega a ser **mèlèkh**, el relato pr
 
 ## Un nombre que desaparece
 
-Tres hijos de Shāʾūl mueren con él en la batalla: Yōnāthān, [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] y Malkī-Shūaʿ (*1 Samuel* 31:2). El lugar de Yishwī lo ocupa ʾĂvīnādāv. La gran lista de la familia tampoco conoce a ningún Yishwī (*1 Crónicas* 8:33).
+Tres hijos de [[Shaʾul-fils-de-Qish|Shāʾūl]] mueren con él en la batalla: [[Yehonatan|Yōnāthān]], [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]] y [[Malki-Shuaʿ|Malkī-Shūaʿ]] (*1 Samuel* 31:2). El lugar de Yishwī lo ocupa [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]. La gran lista de la familia tampoco conoce a ningún Yishwī (*1 Crónicas* 8:33).
 
-Algunos piensan que es otro nombre de ʾĂvīnādāv; otros, el de un cuarto hijo. ==Ningún pasaje lo dice.==
+Algunos piensan que es otro nombre de [[ʾAvinadav-fils-de-Shaʾul|ʾĂvīnādāv]]; otros, el de un cuarto hijo. ==Ningún pasaje lo dice.==
 
 ## Ver también
 

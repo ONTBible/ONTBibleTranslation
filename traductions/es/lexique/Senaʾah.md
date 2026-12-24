@@ -8,21 +8,21 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Sənāʾāh* / סְנָאָה): el sentido no es seguro. Se ha oído en él «la mal amada», la que es rechazada.
 
 ## ¿Una familia, una ciudad u otra cosa?
 
-La lista del regreso de Bāvèl cuenta a «*los hijos de Sənāʾāh*» en último lugar, justo antes de los **kohănīm**. ==Es el número más grande de toda la lista: 3 630 hombres== (*Esdras* 2:35). *Nehemías* da incluso 3 930 (*Nehemías* 7:38). El nombre llega después de varios nombres de ciudades, como Yəřīḥō. Sənāʾāh es entonces quizá una ciudad, y no un hombre. También se ha pensado en las familias pobres de Yəřūshālayim, las «mal amadas». El texto no decide.
+La lista del regreso de [[Bavel|Bāvèl]] cuenta a «*los hijos de Sənāʾāh*» en último lugar, justo antes de los **kohănīm**. ==Es el número más grande de toda la lista: 3 630 hombres== (*Esdras* 2:35). *Nehemías* da incluso 3 930 (*Nehemías* 7:38). El nombre llega después de varios nombres de ciudades, como [[Yeriḥo|Yəřīḥō]]. Sənāʾāh es entonces quizá una ciudad, y no un hombre. También se ha pensado en las familias pobres de [[Yerushalayim|Yəřūshālayim]], las «mal amadas». El texto no decide.
 
 ## La Puerta del Pescado
 
-En tiempos de Nəḥèmyāh, los hijos de Sənāʾāh trabajan en la muralla de Yəřūshālayim. Construyen la Puerta del Pescado. Colocan las vigas, luego las hojas, los cerrojos y las barras (*Nehemías* 3:3).
+En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], los hijos de Sənāʾāh trabajan en la muralla de [[Yerushalayim|Yəřūshālayim]]. Construyen la Puerta del Pescado. Colocan las vigas, luego las hojas, los cerrojos y las barras (*Nehemías* 3:3).
 
 ## Un nombre entre los hijos de Binyāmin
 
-Dos hombres de la tribu de Binyāmin están ligados a un nombre casi igual, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] es uno de ellos (*1 Crónicas* 9:7). El otro, [[Yehudah-second-sur-la-ville|Yəhūdāh]], es el segundo responsable de la ciudad (*Nehemías* 11:9). No se sabe si Sənāʾāh y Sənūʾāh son el mismo nombre.
+Dos hombres de la tribu de [[Binyamin|Binyāmin]] están ligados a un nombre casi igual, Sənūʾāh. [[Hodawyah-pere-de-Meshullam|Hōdawyāh]] es uno de ellos (*1 Crónicas* 9:7). El otro, [[Yehudah-second-sur-la-ville|Yəhūdāh]], es el segundo responsable de la ciudad (*Nehemías* 11:9). No se sabe si Sənāʾāh y Sənūʾāh son el mismo nombre.
 
 ## Ver también
 

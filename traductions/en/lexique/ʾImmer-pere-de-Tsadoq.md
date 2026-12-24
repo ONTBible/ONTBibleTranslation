@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾImméř* / אִמֵּר). We do not know what this name means.
 
 ## A family of kohănīm
 
-Above the Horse Gate, some **kohănīm** repair the wall, each one in front of his own house. Just after them comes [[Tsadoq-fils-de-ʾImmer|Tsādōq]], son of ʾImméř (*Nehemiah* 3:28-29). Now ʾImméř is the name of a great family of **kohănīm**, which came back from Bāvèl with one thousand and fifty-two people (*Ezra* 2:37). The first known [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] lived long before. So “son of ʾImméř” perhaps means “of the family of ʾImméř”. The verse does not allow us to decide.
+Above the Horse Gate, some **kohănīm** repair the wall, each one in front of his own house. Just after them comes [[Tsadoq-fils-de-ʾImmer|Tsādōq]], son of ʾImméř (*Nehemiah* 3:28-29). Now ʾImméř is the name of a great family of **kohănīm**, which came back from [[Bavel|Bāvèl]] with one thousand and fifty-two people (*Ezra* 2:37). The first known [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] lived long before. So “son of ʾImméř” perhaps means “of the family of ʾImméř”. The verse does not allow us to decide.
 
 ## See also
 

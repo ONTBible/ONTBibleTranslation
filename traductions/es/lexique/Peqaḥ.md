@@ -7,29 +7,29 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
-(*Pèqaḥ* / פֶּקַח). El nombre viene de un verbo que significa «abrir», sobre todo abrir los ojos. El **mèlèkh** al que asesina se llama casi como él, Pəqaḥyāh.
+(*Pèqaḥ* / פֶּקַח). El nombre viene de un verbo que significa «abrir», sobre todo abrir los ojos. El **mèlèkh** al que asesina se llama casi como él, [[Peqaḥyah|Pəqaḥyāh]].
 
 ## El oficial que toma el trono
 
-Pèqaḥ, hijo de [[Remalyahu|Řəmalyāhū]], es oficial de [[Peqaḥyah|Pəqaḥyāh]], **mèlèkh** de Yisřāʾél. Con cincuenta hombres de Gilʿād, lo mata en su palacio, en Shoməřōn. Luego reina. El libro le cuenta veinte años de reinado y dice que hizo lo que es **řaʿ** (*2 Reyes* 15:25-28).
+Pèqaḥ, hijo de [[Remalyahu|Řəmalyāhū]], es oficial de [[Peqaḥyah|Pəqaḥyāh]], **mèlèkh** de [[Yisraʾel|Yisřāʾél]]. Con cincuenta hombres de [[Gilʿad|Gilʿād]], lo mata en su palacio, en [[Shomron|Shoməřōn]]. Luego reina. El libro le cuenta veinte años de reinado y dice que hizo lo que es **řaʿ** (*2 Reyes* 15:25-28).
 
 ## Dos trozos de leña que humean
 
-Se alía con [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de ʾĂřām. Juntos marchan contra Yəřūshālayim, donde reina [[ʾAḥaz|ʾĀḥāz]]. Quieren poner en su lugar a un hombre suyo, el hijo de Tāvəʾal (*Isaías* 7:6).
+Se alía con [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]]. Juntos marchan contra [[Yerushalayim|Yəřūshālayim]], donde reina [[ʾAḥaz|ʾĀḥāz]]. Quieren poner en su lugar a un hombre suyo, el hijo de [[Taveʾal|Tāvəʾal]] (*Isaías* 7:6).
 
-En la ciudad, la gente tiembla como los árboles del bosque bajo el viento. El **nāvīʾ** Yəshaʿyāhū le dice a ʾĀḥāz que conserve la calma. ==Llama a los dos reyes «*dos cabos de tizones que humean*»==, trozos de leña casi apagados (*Isaías* 7:4). Sitian la ciudad y no la toman (*2 Reyes* 16:5).
+En la ciudad, la gente tiembla como los árboles del bosque bajo el viento. El **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] le dice a [[ʾAḥaz|ʾĀḥāz]] que conserve la calma. ==Llama a los dos reyes «*dos cabos de tizones que humean*»==, trozos de leña casi apagados (*Isaías* 7:4). Sitian la ciudad y no la toman (*2 Reyes* 16:5).
 
 ## Los prisioneros devueltos
 
-*2 Crónicas* 28:6 cuenta, sin embargo, un desastre para Yəhūdāh: ciento veinte mil soldados muertos por Pèqaḥ en un solo día. Su ejército se lleva también a una multitud de prisioneros, mujeres y niños.
+*2 Crónicas* 28:6 cuenta, sin embargo, un desastre para [[Yehudah|Yəhūdāh]]: ciento veinte mil soldados muertos por Pèqaḥ en un solo día. Su ejército se lleva también a una multitud de prisioneros, mujeres y niños.
 
-A la entrada de Shoməřōn, un **nāvīʾ** llamado ʿOdéd detiene a los soldados. Esta gente son sus hermanos, les dice, devuélvanlos. Unos jefes de ʾÈfřayim lo apoyan. Visten a los prisioneros, les dan de comer y de beber, montan a los más débiles en asnos, y los llevan de vuelta a Yəřīḥō (*2 Crónicas* 28:15). A Pèqaḥ no se lo nombra en esta escena.
+A la entrada de [[Shomron|Shoməřōn]], un **nāvīʾ** llamado [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] detiene a los soldados. Esta gente son sus hermanos, les dice, devuélvanlos. Unos jefes de [[ʾEfrayim|ʾÈfřayim]] lo apoyan. Visten a los prisioneros, les dan de comer y de beber, montan a los más débiles en asnos, y los llevan de vuelta a [[Yeriḥo|Yəřīḥō]] (*2 Crónicas* 28:15). A Pèqaḥ no se lo nombra en esta escena.
 
 ## El final
 
-ʾĀḥāz ha pedido ayuda a [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], **mèlèkh** de ʾAshshūř. Este le quita a Pèqaḥ todo el septentrión de su país, con Gilʿād, y se lleva a los habitantes (*2 Reyes* 15:29).
+[[ʾAḥaz|ʾĀḥāz]] ha pedido ayuda a [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]], **mèlèkh** de [[ʾAssur|ʾAshshūř]]. Este le quita a Pèqaḥ todo el septentrión de su país, con [[Gilʿad|Gilʿād]], y se lleva a los habitantes (*2 Reyes* 15:29).
 
 Pèqaḥ termina como había empezado. Un hombre conspira contra él, lo mata y reina en su lugar: [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]] (*2 Reyes* 15:30).
 

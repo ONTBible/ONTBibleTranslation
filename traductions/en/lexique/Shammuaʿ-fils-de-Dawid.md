@@ -10,15 +10,15 @@
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shammūaʿ* / שַׁמּוּעַ). We do not know what this name means.
 
 ## At the head of the second list
 
-[[Dawid|Dāwid]] leaves Ḥèvřōn and makes Yəřūshālayim his city. Other sons are born to him there. The first one named is Shammūaʿ (*2 Samuel* 5:14).
+[[Dawid|Dāwid]] leaves [[Ḥevron|Ḥèvřōn]] and makes [[Yerushalayim|Yəřūshālayim]] his city. Other sons are born to him there. The first one named is Shammūaʿ (*2 Samuel* 5:14).
 
-Another list puts Shimʿāʾ in this place, and gives him [[Bat-Shevaʿ|Bath-Shèvaʿ]] as his mother (*1 Chronicles* 3:5). It is probably the same son, with a slightly different name. He is mentioned before Shəlomoh, but it is Shəlomoh who will reign. No story speaks of Shammūaʿ.
+Another list puts Shimʿāʾ in this place, and gives him [[Bat-Shevaʿ|Bath-Shèvaʿ]] as his mother (*1 Chronicles* 3:5). It is probably the same son, with a slightly different name. He is mentioned before [[Shelomoh|Shəlomoh]], but it is [[Shelomoh|Shəlomoh]] who will reign. No story speaks of Shammūaʿ.
 
 ## See also
 

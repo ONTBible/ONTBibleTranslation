@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʿÉlām* / עֵילָם). No se sabe con certeza qué significa este nombre. Es también el de un país lejano, al oriente de Bāvèl.
+(*ʿÉlām* / עֵילָם). No se sabe con certeza qué significa este nombre. Es también el de un país lejano, al oriente de [[Bavel|Bāvèl]].
 
 ## Un país, un antepasado, un hijo
 
-El primer ʿÉlām es [[ʿElam|un hijo de Shém]], hijo a su vez de Noaḥ (*Génesis* 10:22). El país tomó su nombre. Dāniyyéʾl se verá más tarde, en visión, en su gran ciudad, Shūshan (*Daniel* 8:2).
+El primer ʿÉlām es [[ʿElam|un hijo de Shém]], hijo a su vez de [[Noaḥ]] (*Génesis* 10:22). El país tomó su nombre. [[Daniyyeʾl|Dāniyyéʾl]] se verá más tarde, en visión, en su gran ciudad, [[Shushan|Shūshan]] (*Daniel* 8:2).
 
-El hombre de esta lista no tiene vínculo conocido con ese país. Es el octavo hijo de [[Shashaq|Shāshāq]], de la tribu de Binyāmin (*1 Crónicas* 8:24).
+El hombre de esta lista no tiene vínculo conocido con ese país. Es el octavo hijo de [[Shashaq|Shāshāq]], de la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:24).
 
 ## Ver también
 

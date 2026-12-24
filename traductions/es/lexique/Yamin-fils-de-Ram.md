@@ -6,15 +6,15 @@
 
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yāmīn* / יָמִין). El nombre significa «la derecha», la mano derecha.
 
 ## Entre Maʿats y ʿÉqèř
 
-Yāmīn es el segundo de los tres hijos de [[Ram-fils-de-Yeraḥmeʾel|Řām]], en la tribu de Yəhūdāh (*1 Crónicas* 2:27).
+Yāmīn es el segundo de los tres hijos de [[Ram-fils-de-Yeraḥmeʾel|Řām]], en la tribu de [[Yehudah|Yəhūdāh]] (*1 Crónicas* 2:27).
 
-El nombre es más conocido en otros lugares. [[Yamin-fils-de-Shimʿon|Un hijo de Shimʿōn]] lo llevaba, y sus descendientes formaban todo un clan. [[Yamin-qui-explique-la-torah|Un tercer Yāmīn]] ayuda al pueblo a comprender la lectura de la ley, en tiempos de ʿÈzřāʾ (*Nehemías* 8:7). De este solo se conoce la familia.
+El nombre es más conocido en otros lugares. [[Yamin-fils-de-Shimʿon|Un hijo de Shimʿōn]] lo llevaba, y sus descendientes formaban todo un clan. [[Yamin-qui-explique-la-torah|Un tercer Yāmīn]] ayuda al pueblo a comprender la lectura de la ley, en tiempos de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemías* 8:7). De este solo se conoce la familia.
 
 ## Ver también
 

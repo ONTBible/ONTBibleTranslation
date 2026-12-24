@@ -8,29 +8,29 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Pəlishtīm* / פְּלִשְׁתִּים): son ==los filisteos==, el pueblo de la llanura costera, al suroeste de [[Kenaʿan|Kənaʿan]]. El texto no explica su nombre.
+(*Pəlishtīm* / פְּלִשְׁתִּים): son ==los filisteos==, el pueblo de la llanura costera, al mediodía-occidente de [[Kenaʿan|Kənaʿan]]. El texto no explica su nombre.
 
-Tienen cinco ciudades, cada una con su jefe, un *séřèn*: ʿAzzāh, ʾAshdōd, ʾAshqəlōn, Gath y ʿÈqřōn (Josué 13:3).
+Tienen cinco ciudades, cada una con su jefe, un *séřèn*: [[ʿAzzah|ʿAzzāh]], [[ʾAshdod|ʾAshdōd]], [[ʾAshqelon|ʾAshqəlōn]], [[Gat|Gath]] y [[ʿEqron|ʿÈqřōn]] (Josué 13:3).
 
 ## De dónde vienen
 
-La tabla de las naciones los une a la casa de [[Mitsřayim]]: nombra a los [[Kasluḥim|Kasluḥīm]], «*de donde salieron los Pəlishtīm*», y luego a los [[Kaftorim|Kaftořīm]] (Génesis 10:14). Otros versículos dicen que vinieron de Kaftōř, una isla o una costa (Amós 9:7; Jeremías 47:4). Se la suele buscar por el lado de Creta.
+La tabla de las naciones los une a la casa de [[Mitsřayim]]: nombra a los [[Kasluḥim|Kasluḥīm]], «*de donde salieron los Pəlishtīm*», y luego a los [[Kaftorim|Kaftořīm]] (Génesis 10:14). Otros versículos dicen que vinieron de [[Kaftorim|Kaftōř]], una isla o una costa (Amós 9:7; Jeremías 47:4). Se la suele buscar por el lado de Creta.
 
-Egipto también se acuerda de ellos. En los muros del templo de Medinet Habu, Ramsés III cuenta, en el año 8 de su reinado, una alianza de pueblos venidos de las islas: los ==Peleset== son los primeros que se nombran. La mayoría de los estudiosos reconocen en ellos a los Pəlishtīm.
+[[Mitsrayim|Mitsřayim]] también se acuerda de ellos. En los muros del templo de Medinet Habu, Ramsés III cuenta, en el año 8 de su reinado, una alianza de pueblos venidos de las islas: los ==Peleset== son los primeros que se nombran. La mayoría de los estudiosos reconocen en ellos a los Pəlishtīm.
 
 ## Unos vecinos que no se pueden evitar
 
-Atraviesan todo el relato, de Shimshōn a Shāʾūl y a Dāwid. Más de la mitad de sus menciones están en el primer libro de Samuel, en el tiempo en que Yisřāʾél se busca un rey.
+Atraviesan todo el relato, de [[Shimshon|Shimshōn]] a [[Shaʾul-fils-de-Qish|Shāʾūl]] y a [[Dawid|Dāwid]]. Más de la mitad de sus menciones están en el primer libro de Samuel, en el tiempo en que [[Yisraʾel|Yisřāʾél]] se busca un rey.
 
-Se los cree siempre enemigos, y no es exacto. Su rey ʾĂvīmèlèkh concluye una **bəřīth** con ʾAvřāhām, y luego con Yitsḥāq (Génesis 21:32; 26:28). Y cuando Dāwid huye de Shāʾūl, es en casa de ʾĀkhīsh, rey de Gath, donde encuentra refugio con sus seiscientos hombres (1 Samuel 27:2).
+Se los cree siempre enemigos, y no es exacto. Su rey [[ʾAvimelekh|ʾĂvīmèlèkh]] concluye una **bəřīth** con [[ʾAvraham|ʾAvřāhām]], y luego con [[Yitsḥaq|Yitsḥāq]] (Génesis 21:32; 26:28). Y cuando [[Dawid|Dāwid]] huye de [[Shaʾul-fils-de-Qish|Shāʾūl]], es en casa de [[ʾAkhish|ʾĀkhīsh]], rey de [[Gat|Gath]], donde encuentra refugio con sus seiscientos hombres (1 Samuel 27:2).
 
-## La frase de Amós
+## La frase de ʿĀmōs
 
-«*¿No hice yo subir a Yisřāʾél de la tierra de [[Mitsřayim]], y a los Pəlishtīm de Kaftōř, y a ʾĂřām de Qīř?*» (Amós 9:7).
+«*¿No hice yo subir a [[Yisraʾel|Yisřāʾél]] de la tierra de [[Mitsřayim]], y a los Pəlishtīm de [[Kaftorim|Kaftōř]], y a [[ʾAram|ʾĂřām]] de [[Qir|Qīř]]?*» (Amós 9:7).
 
-**YHWH** habla de sí mismo, y pone ==tres salidas en la misma línea==. El que condujo a Yisřāʾél condujo también a sus adversarios. El versículo se dirige a Yisřāʾél, y comienza con otra comparación: «*¿No son ustedes para mí como los hijos de [[Koush|Kūsh]]?*»
+**YHWH** habla de sí mismo, y pone ==tres salidas en la misma línea==. El que condujo a [[Yisraʾel|Yisřāʾél]] condujo también a sus adversarios. El versículo se dirige a [[Yisraʾel|Yisřāʾél]], y comienza con otra comparación: «*¿No son ustedes para mí como los hijos de [[Koush|Kūsh]]?*»
 
 ## Ver también
 

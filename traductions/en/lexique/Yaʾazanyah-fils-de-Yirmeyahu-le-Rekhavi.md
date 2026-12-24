@@ -8,15 +8,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yaʾăzanyāh* / יַאֲזַנְיָה) means “Yāh listens”. We hear in it the word *ʾozèn*, “ear”. *Yāh* is a short form of **YHWH**.
 
 ## Full cups in front of him
 
-Yaʾăzanyāh is one of the Řékhāvīm, a clan that lives in tents and drinks no wine. The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] takes him with his brothers and his sons into a room of the house of **YHWH**. He sets full jugs and cups in front of them: “*Drink wine*” (*Jeremiah* 35:5).
+Yaʾăzanyāh is one of the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], a clan that lives in tents and drinks no wine. The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] takes him with his brothers and his sons into a room of the house of **YHWH**. He sets full jugs and cups in front of them: “*Drink wine*” (*Jeremiah* 35:5).
 
-They refuse. Their ancestor Yōnādāv forbade it, and they have obeyed him for generations. Yiřməyāhū holds them up as an example to the whole city. ==They listen to a man long dead, and Yəhūdāh does not listen to **YHWH**.==
+They refuse. Their ancestor [[Yehonadav|Yōnādāv]] forbade it, and they have obeyed him for generations. [[Yirmeyahu|Yiřməyāhū]] holds them up as an example to the whole city. ==They listen to a man long dead, and [[Yehudah|Yəhūdāh]] does not listen to **YHWH**.==
 
 ## See also
 

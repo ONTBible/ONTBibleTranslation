@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Shāfāt* / שָׁפָט). El nombre significa «él ha juzgado», ha dictado una decisión.
 
 ## Cinco nombres para seis
 
-Shāfāt cierra la lista de los hijos de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], en la casa de Dāwid. Justo después de él, el versículo hace la cuenta: «*seis*» (*1 Crónicas* 3:22). Pero si se vuelve a contar, se encuentran cinco nombres: Ḥattūsh, Yigʾāl, Bāřīaḥ, Nəʿařyāh y Shāfāt. Quizá se perdió un nombre al copiar. O bien el número cuenta también a su padre, Shəmaʿyāh. El más conocido de los Shāfāt es [[Shafat-pere-d-ʾElishaʿ|el padre]] del **nāvīʾ** ʾĔlīshāʿ (*1 Reyes* 19:16).
+Shāfāt cierra la lista de los hijos de [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]], en la casa de [[Dawid|Dāwid]]. Justo después de él, el versículo hace la cuenta: «*seis*» (*1 Crónicas* 3:22). Pero si se vuelve a contar, se encuentran cinco nombres: [[Ḥattush-fils-de-Shemaʿyah|Ḥattūsh]], [[Yigʾal-fils-de-Shemaʿyah|Yigʾāl]], [[Bariaḥ|Bāřīaḥ]], [[Neʿaryah-fils-de-Shemaʿyah|Nəʿařyāh]] y Shāfāt. Quizá se perdió un nombre al copiar. O bien el número cuenta también a su padre, [[Shemaʿyah-pere-de-Ḥattush|Shəmaʿyāh]]. El más conocido de los Shāfāt es [[Shafat-pere-d-ʾElishaʿ|el padre]] del **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] (*1 Reyes* 19:16).
 
 ## Ver también
 

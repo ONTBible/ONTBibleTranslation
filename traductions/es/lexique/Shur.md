@@ -8,9 +8,9 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*Shūř* / שׁוּר). Un nombre común *shūř* significa ==el muro==. Por eso se ha pensado en una línea de fuertes que cerraba Egipto por el lado del desierto.
+(*Shūř* / שׁוּר). Un nombre común *shūř* significa ==el muro==. Por eso se ha pensado en una línea de fuertes que cerraba [[Mitsrayim|Mitsřayim]] por el lado del desierto.
 
 Una línea así existió. En un viejo cuento egipcio, Sinuhé huye y llega a los «*Muros del Príncipe*», construidos para detener a la gente del desierto. Se esconde en un matorral, por miedo a que el guardia lo vea. ==¿Era Shūř?== Quizá. Nada lo prueba.
 

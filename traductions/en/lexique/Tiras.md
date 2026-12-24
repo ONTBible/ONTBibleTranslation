@@ -6,11 +6,11 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tīřās* / תִּירָס) is the seventh and last son of [[Yafet|Yèfèth]]. ==We do not know which people he stands for.==
 
-In the first century, Flavius Josephus answered: the Thracians, north of Greece. The Greek name is a little similar, but only a little. Others think of the *Turusha*. An Egyptian inscription from the thirteenth century BCE names them among the peoples who came from the sea to attack Egypt. Still others think of the Etruscans of Italy.
+In the first century, Flavius Josephus answered: the Thracians, north of Greece. The Greek name is a little similar, but only a little. Others think of the *Turusha*. An Egyptian inscription from the thirteenth century BCE names them among the peoples who came from the sea to attack [[Mitsrayim|Mitsřayim]]. Still others think of the Etruscans of Italy.
 
 ## What the text gives him
 

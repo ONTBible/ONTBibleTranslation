@@ -11,13 +11,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yəhōshuaʿ* / יְהוֹשֻׁעַ). The name means “**YHWH** saves”. *Yəhō* is a short form of **YHWH**.
 
 ## A cart in his field
 
-It is the wheat harvest, in the valley of Béth Shèmèsh. The people look up and see a cart coming, pulled by two cows, with no driver. It is carrying the ark of **YHWH**, the box that marks his presence. The Pəlishtīm, the people of the coast, had taken it in battle, and they are sending it back.
+It is the wheat harvest, in the valley of [[Bet-Shemesh|Béth Shèmèsh]]. The people look up and see a cart coming, pulled by two cows, with no driver. It is carrying the ark of **YHWH**, which marks his presence. The [[Pelishtim|Pəlishtīm]], the people of the coast, had taken it in battle, and they are sending it back.
 
 ==The cart goes into Yəhōshuaʿ's field and stops, near a large stone.== The wood of the cart is split and the cows are offered as an **ʿolāh**, burned entirely for **YHWH** (*1 Samuel* 6:14). The stone stayed in this field, says the story, “*to this day*” (*1 Samuel* 6:18). Of Yəhōshuaʿ himself, we know nothing more.
 

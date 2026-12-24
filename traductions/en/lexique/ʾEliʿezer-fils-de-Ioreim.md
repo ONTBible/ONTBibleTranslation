@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר | *Eliezer* / Ἐλιέζερ). Greek keeps this Hebrew name almost intact: “God is help”.
 
@@ -16,7 +16,7 @@
 
 ʾĔlīʿèzèř, “God is help”, calls his son [[Yeshuaʿ-fils-d-ʾEliʿezer|Yéshūaʿ]], “**YHWH** is salvation”. Father and son carry almost the same meaning in two different names.
 
-His own father is [[Ioreim|Iōreim]] (*Luke* 3:29). The name ʾĔlīʿèzèř is ancient: ʾAvřāhām already had in his house an [[ʾEliʿezer|ʾĔlīʿèzèř]], who he thought would be his heir (*Genesis* 15:2).
+His own father is [[Ioreim|Iōreim]] (*Luke* 3:29). The name ʾĔlīʿèzèř is ancient: [[ʾAvraham|ʾAvřāhām]] already had in his house an [[ʾEliʿezer|ʾĔlīʿèzèř]], who he thought would be his heir (*Genesis* 15:2).
 
 ## See also
 

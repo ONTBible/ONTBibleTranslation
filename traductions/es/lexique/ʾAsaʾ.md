@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*ʾĀsāʾ* / אָסָא) — ==un nombre cuyo sentido no es seguro==. Se lo ha relacionado con el arameo *ʾāsāʾ*, ==curar==, de donde *ʾasyaʾ*, el médico: el nombre diría *sanador*. Es la lectura que se propone más a menudo; no es más que una propuesta, y el texto no explica el nombre.
 
@@ -15,15 +15,15 @@
 
 Reina cuarenta y un años en [[Yerushalayim|Yəřūshālayim]] (*1 Reyes* 15:10). Expulsa del país a los *qədéshīm*, a quienes se entiende de ordinario como gente ligada a los santuarios, y quita los ídolos que sus padres habían hecho (15:12).
 
-Y hace una cosa que el texto no cuenta de ningún otro rey: destituye a su propia madre. Maʿăkhāh — el texto la dice su madre, y la da también por madre de su padre (15:2, 10) — tenía el cargo de *gəvīřāh*, ==la madre del rey==, una función de corte. Había hecho ==un horror== para [[ʾĂshéřāh]]. ʾĀsāʾ le quita el cargo, derriba el objeto, y lo quema en el torrente del Qidřōn (15:13).
+Y hace una cosa que el texto no cuenta de ningún otro rey: destituye a su propia madre. [[Maʿakhah-mere-d-ʾAviyyah|Maʿăkhāh]] — el texto la dice su madre, y la da también por madre de su padre (15:2, 10) — tenía el cargo de *gəvīřāh*, ==la madre del rey==, una función de corte. Había hecho ==un horror== para [[ʾĂshéřāh]]. ʾĀsāʾ le quita el cargo, derriba el objeto, y lo quema en el torrente del [[Qidron|Qidřōn]] (15:13).
 
 ### En qué se apoya
 
 *2 Crónicas* cuenta su reinado en torno a ==un solo verbo==, *shāʿan*: apoyarse.
 
-Zèřaḥ, un hombre de [[Koush|Kūsh]], sube contra él con un ejército inmenso. ʾĀsāʾ clama: ==solo estás tú para ayudar, entre el fuerte y el que no tiene fuerza; ayúdanos, **YHWH**, porque en ti nos apoyamos== (*2 Crónicas* 14:10 (14:11)). El ejército es puesto en fuga.
+[[Zeraḥ-de-Kush|Zèřaḥ]], un hombre de [[Koush|Kūsh]], sube contra él con un ejército inmenso. ʾĀsāʾ clama: ==solo estás tú para ayudar, entre el fuerte y el que no tiene fuerza; ayúdanos, **YHWH**, porque en ti nos apoyamos== (*2 Crónicas* 14:10 (14:11)). El ejército es puesto en fuga.
 
-Años más tarde, amenazado por el rey de [[Yisřāʾél]], toma ==la plata y el oro de la casa de **YHWH**==, y los de su propia casa (16:2), y los envía al rey de [[ʾĂřām]] para comprar su alianza. [[Ḥănānī]] el **řoʾèh** viene a verlo: ==porque te apoyaste en el rey de ʾĂřām, y no en **YHWH**==… (16:7). Y añade: ==los ojos de **YHWH** recorren toda la **ʾèřèts**, para sostener a aquellos cuyo **lévāv** está entero hacia él== (16:9). ʾĀsāʾ se enoja y hace poner al **řoʾèh** en el cepo (16:10).
+Años más tarde, amenazado por el rey de [[Yisřāʾél]], toma ==la plata y el oro de la casa de **YHWH**==, y los de su propia casa (16:2), y los envía al rey de [[ʾĂřām]] para comprar su alianza. [[Ḥănānī]] el **řoʾèh** viene a verlo: ==porque te apoyaste en el rey de [[ʾAram|ʾĂřām]], y no en **YHWH**==… (16:7). Y añade: ==los ojos de **YHWH** recorren toda la **ʾèřèts**, para sostener a aquellos cuyo **lévāv** está entero hacia él== (16:9). ʾĀsāʾ se enoja y hace poner al **řoʾèh** en el cepo (16:10).
 
 ### Los pies
 

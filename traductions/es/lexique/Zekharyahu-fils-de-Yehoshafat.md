@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) significa «Yāhū se ha acordado», de *zākhař*, acordarse. Yāhū es una forma corta de **YHWH**.
 
 ## El tercero de los seis hermanos
 
-Zəkhařyāhū es hijo de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de Yəhūdāh. Es el tercero en la lista de los que no reinarán (*2 Crónicas* 21:2). Su padre le da, como a los demás, regalos y ciudades rodeadas de muros.
+Zəkhařyāhū es hijo de [[Yehoshafat|Yəhōshāfāt]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Es el tercero en la lista de los que no reinarán (*2 Crónicas* 21:2). Su padre le da, como a los demás, regalos y ciudades rodeadas de muros.
 
 [[Yoram-fils-de-Yehoshafat|Yəhōřām]], el primogénito, ya tiene el reino. Aun así hace matar a Zəkhařyāhū y a todos sus hermanos (*2 Crónicas* 21:4). ¿Tenía miedo de esos hermanos que tenían ciudades fuertes? El texto no da ninguna razón.
 

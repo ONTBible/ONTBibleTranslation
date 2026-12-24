@@ -29,7 +29,7 @@ A god who is replaced within the day, and whose job is to heat a meal. ==The fat
 
 ## The same wood
 
-Yəshaʿyāhū had told the same scene, without giving the god a name. A man cuts down a tree: “*he takes some of it and warms himself, he kindles it and bakes bread; he also makes an **ʾÉl** of it and bows down*” (*Isaiah* 44:15). Same tree, same afternoon. ==Half warms the soup, the other half receives the prayer.==
+[[Yeshaʿyahu|Yəshaʿyāhū]] had told the same scene, without giving the god a name. A man cuts down a tree: “*he takes some of it and warms himself, he kindles it and bakes bread; he also makes an **ʾÉl** of it and bows down*” (*Isaiah* 44:15). Same tree, same afternoon. ==Half warms the soup, the other half receives the prayer.==
 
 ## See also
 

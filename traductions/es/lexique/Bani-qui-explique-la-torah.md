@@ -4,23 +4,23 @@
 
 *ba-NI* — el acento va en *NI*.
 
-## El shém
+## El **Shém**
 
 (*Bānī* / בָּנִי) viene quizá del verbo *bānāh*, construir.
 
 ## En medio de la multitud
 
-Bānī es un Léwī, un hombre de la tribu que sirve en el templo. El día de la gran lectura, es el segundo de los trece hombres que hacen comprender la *tōřāh* al pueblo. [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] es nombrado justo antes que él (*Nehemías* 8:7). La gente se queda en su sitio, y son ellos los que explican.
+Bānī es un [[Lewi|Léwī]], un hombre de la tribu que sirve en el templo. El día de la gran lectura, es el segundo de los trece hombres que hacen comprender la *tōřāh* al pueblo. [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] es nombrado justo antes que él (*Nehemías* 8:7). La gente se queda en su sitio, y son ellos los que explican.
 
 ## El grito en las gradas
 
-El día veinticuatro del mismo mes, el pueblo vuelve. Ayuna, cubierto de tela de saco y de tierra. Bānī sube con otros siete a las gradas de los Ləwiyyim. Gritan «*con voz fuerte hacia **YHWH** su Dios*» (*Nehemías* 9:4). Hay dos Bānī en este versículo; [[Bani-second-du-nom-sur-les-marches|el otro]] es nombrado más adelante.
+El día veinticuatro del mismo mes, el pueblo vuelve. Ayuna, cubierto de tela de saco y de tierra. Bānī sube con otros siete a las gradas de los [[Lewi|Ləwiyyim]]. Gritan «*con voz fuerte hacia **YHWH** su Dios*» (*Nehemías* 9:4). Hay dos Bānī en este versículo; [[Bani-second-du-nom-sur-les-marches|el otro]] es nombrado más adelante.
 
 Luego un grupo llama a la multitud a levantarse para bendecir a **YHWH**. También en él hay un Bānī (*Nehemías* 9:5).
 
 ## ¿Bānī o Binnūy?
 
-Otras dos listas de Ləwiyyim empiezan por Yéshūaʿ y [[Qadmiʾel|Qadmīʾél]]. Entre los dos, no se lee en ellas Bānī, sino Binnūy (*Nehemías* 10:10 (10:9) y 12:8). En hebreo, los dos nombres se parecen mucho. Quizá es el mismo hombre. El texto no lo precisa.
+Otras dos listas de [[Lewi|Ləwiyyim]] empiezan por [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] y [[Qadmiʾel|Qadmīʾél]]. Entre los dos, no se lee en ellas Bānī, sino Binnūy (*Nehemías* 10:10 (10:9) y 12:8). En hebreo, los dos nombres se parecen mucho. Quizá es el mismo hombre. El texto no lo precisa.
 
 ## El mismo nombre
 

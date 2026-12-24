@@ -1,4 +1,4 @@
-# ʾĀřaḥ, son of Shūʿāl
+# ʾĀřaḥ, son of ʿUllāʾ
 
 ## Pronunciation
 
@@ -8,19 +8,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾĀřaḥ* / אָרַח). The name may mean “traveler”. *ʾOřaḥ* is the road.
 
 ## Son of ʿUllāʾ
 
-The verse says “*the sons of ʿUllāʾ*”, and ʾĀřaḥ is the first (*1 Chronicles* 7:39). This ʿUllāʾ has not been introduced before. It is thought that he may be [[Shuʿal|Shūʿāl]], a son of Tsōfaḥ, in the tribe of ʾĀshéř.
+The verse says “*the sons of [[ʿUllaʾ|ʿUllāʾ]]*”, and ʾĀřaḥ is the first (*1 Chronicles* 7:39). This [[ʿUllaʾ|ʿUllāʾ]] has not been introduced before. It is thought that he may be [[Shuʿal|Shūʿāl]], a son of [[Tsofaḥ|Tsōfaḥ]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
-A large family also bears this name, that of [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|another ʾĀřaḥ]]. It comes back from Bāvèl centuries later, with 775 people (*Ezra* 2:5).
+A large family also bears this name, that of [[ʾAraḥ-ancêtre-d-une-famille-du-premier-retour|another ʾĀřaḥ]]. It comes back from [[Bavel|Bāvèl]] centuries later, with 775 people (*Ezra* 2:5).
 
 ## See also
 
-House: [[Shuʿal|Shūʿāl]], the father.
+His house: [[ʿUllaʾ|ʿUllāʾ]] his father, perhaps [[Shuʿal|Shūʿāl]].
 
 Brothers: [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]] and [[Ritsyaʾ|Řitsyāʾ]].
 

@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾŪzay* / אוּזַי): we do not know what this name means.
 

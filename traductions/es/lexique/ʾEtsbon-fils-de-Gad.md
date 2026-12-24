@@ -8,15 +8,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈtsbōn* / אֶצְבּוֹן). No se sabe qué significa este nombre.
 
 ## Sustituido por ʾOznī
 
-ʾÈtsbōn es el cuarto de los siete hijos de [[Gad-fils-de-Yaʿaqov|Gād]] que bajan a Mitsřayim (*Génesis* 46:16).
+ʾÈtsbōn es el cuarto de los siete hijos de [[Gad-fils-de-Yaʿaqov|Gād]] que bajan a [[Mitsrayim|Mitsřayim]] (*Génesis* 46:16).
 
-Cuando se cuenta al pueblo cerca del Yařdén, el cuarto clan de Gād se llama «*el clan del ʾOznī*» (*Números* 26:16). ʾÈtsbōn ya no está. ¿Es ʾOznī otro nombre del mismo hombre? Es posible, puesto que los otros seis hermanos siguen allí, en el mismo orden. El texto no lo dice. Otro [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]] es de la tribu de Binyāmin (*1 Crónicas* 7:7).
+Cuando se cuenta al pueblo cerca del [[Yarden|Yařdén]], el cuarto clan de [[Gad-fils-de-Yaʿaqov|Gād]] se llama «*el clan del ʾOznī*» (*Números* 26:16). ʾÈtsbōn ya no está. ¿Es ʾOznī otro nombre del mismo hombre? Es posible, puesto que los otros seis hermanos siguen allí, en el mismo orden. El texto no lo dice. Otro [[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]] es de la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 7:7).
 
 ## Ver también
 

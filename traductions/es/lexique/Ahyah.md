@@ -6,13 +6,13 @@
 
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 
-## El shém
+## El **Shém**
 
 (*Ahyah* / ההיה) — ==la otra forma== del **shém** de [[Hahyah]].
 
-Los fragmentos arameos de Qumrán escriben el nombre con una *h* al principio. No llevan las vocales, y *Hahyah* es la lectura más cercana a las letras. ==*Ahyah*, sin la primera *h*, viene de otra parte==: es la forma que conservaban los maniqueos de Asia central, que seguían leyendo el libro siglos más tarde.
+Los fragmentos arameos de Qumrán escriben el nombre con una *h* al principio. No llevan las vocales, y [[Hahyah|Hahyah]] es la lectura más cercana a las letras. ==*Ahyah*, sin la primera *h*, viene de otra parte==: es la forma que conservaban los maniqueos de Asia central, que seguían leyendo el libro siglos más tarde.
 
-El Talmud tiene casi la misma. Nombra a Sīḥōn y ʿŌg, dos reyes a los que Moshèh venció, «*hijos de ʾĂḥiyyāh, hijo de Shamḥazaʾy*». Se reconoce ahí a Shemiḥazah, el padre de nuestros dos hermanos. ==El nombre había sobrevivido, pues, en dos mundos que no se leían.== La ONT conserva las dos formas.
+El Talmud tiene casi la misma. Nombra a [[Siḥon|Sīḥōn]] y [[ʿOg|ʿŌg]], dos reyes a los que [[Mosheh|Moshèh]] venció, «*hijos de ʾĂḥiyyāh, hijo de [[Shemiḥazah|Shamḥazaʾy]]*». Se reconoce ahí a [[Shemiḥazah]], el padre de nuestros dos hermanos. ==El nombre había sobrevivido, pues, en dos mundos que no se leían.== La ONT conserva las dos formas.
 
 ## Dos maneras de leer, un solo personaje
 

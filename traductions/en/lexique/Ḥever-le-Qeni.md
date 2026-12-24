@@ -8,19 +8,19 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥèvèř* / חֶבֶר). It is also a word in Hebrew: *ḥèvèř*, a group of people bound together.
 
 ## A tent set apart
 
-The Qénī descend from the family of the wife of [[Mosheh|Moshèh]]. Ḥèvèř is one of them, but he has separated from his people. He has pitched his tent far from them, near a great tree, in the direction of Qèdèsh (*Judges* 4:11).
+The [[Qeni|Qénī]] descend from the family of the wife of [[Mosheh|Moshèh]]. Ḥèvèř is one of them, but he has separated from his people. He has pitched his tent far from them, near a great tree, in the direction of [[Qedesh-de-Naftali|Qèdèsh]] (*Judges* 4:11).
 
 The story gives this detail in the middle of the preparations for a battle, without explaining it. We understand it six verses further on: the beaten commander is going to pass that way.
 
 ## At peace with the enemy
 
-The two houses live in peace: “*there was **shālōm** between Yāvīn, **mèlèkh** of Ḥātsōř, and the house of Ḥèvèř the Qénī*” (*Judges* 4:17). So [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], commander of Yāvīn's army, thinks he is safe when he arrives on foot in front of this tent.
+The two houses live in peace: “*there was **shālōm** between [[Yavin-maître-de-Siseraʾ|Yāvīn]], **mèlèkh** of [[Ḥatsor|Ḥātsōř]], and the house of Ḥèvèř the [[Qeni|Qénī]]*” (*Judges* 4:17). So [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]], commander of [[Yavin-maître-de-Siseraʾ|Yāvīn]]'s army, thinks he is safe when he arrives on foot in front of this tent.
 
 ==Ḥèvèř is not in the scene.== It is his **ʾishshāh**, [[Yaʿel|Yāʿél]], who welcomes the fugitive and who kills him. The text does not say where he was, nor what he thought of it. The song that follows names him only to say whose **ʾishshāh** she is (*Judges* 5:24).
 

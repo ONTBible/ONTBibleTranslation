@@ -6,13 +6,13 @@
 
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Minyāmīn* / מִנְיָמִין) significa «de la mano derecha». Para un hebreo, la mano derecha es la de la fuerza.
 
 ## Una familia que había perdido a su jefe
 
-Minyāmīn es uno de los siete **kohănīm** que tocan la trompeta en la casa de Dios (*Nehemías* 12:41). Su nombre es también el de una familia. En la lista de los jefes, bajo el gran **kohén** Yōyāqīm, se lee «*por Minyāmīn*», y después nada más: falta el nombre del hombre (*Nehemías* 12:17). El que toca la trompeta era quizá de esa casa. El texto no lo precisa.
+Minyāmīn es uno de los siete **kohănīm** que tocan la trompeta en la casa de Dios (*Nehemías* 12:41). Su nombre es también el de una familia. En la lista de los jefes, bajo el gran **kohén** [[Yoyaqim|Yōyāqīm]], se lee «*por Minyāmīn*», y después nada más: falta el nombre del hombre (*Nehemías* 12:17). El que toca la trompeta era quizá de esa casa. El texto no lo precisa.
 
 ## El mismo nombre
 

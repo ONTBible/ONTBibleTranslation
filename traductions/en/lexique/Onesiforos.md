@@ -7,15 +7,15 @@
 - *s*: always as in “sun”, and it is heard at the end of the word.
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 
-## The shém
+## The **Shém**
 
 (*Onēsiforos* / Ὀνησίφορος). The name is Greek and means “one who brings what is useful”.
 
 ## He searched, he found
 
-Being the friend of a prisoner could be dangerous. Yet Onēsiforos comes to Rōmē, a huge city, and looks for the place where Shāʾūl has been locked up. “*He searched for me eagerly, and he found me*” (*2 Timothy* 1:17). He came back often, and was not ashamed of his chain.
+Being the friend of a prisoner could be dangerous. Yet Onēsiforos comes to [[Rome|Rōmē]], a huge city, and looks for the place where [[Shaʾul-de-Tarsos|Shāʾūl]] has been locked up. “*He searched for me eagerly, and he found me*” (*2 Timothy* 1:17). He came back often, and was not ashamed of his chain.
 
-Shāʾūl asks for his house the **ḥèsèd** of the Lord, his faithful kindness (*2 Timothy* 1:16). At the end, he again greets “*the house of Onēsiforos*”, but not him (*2 Timothy* 4:19). Was he dead, or on a journey? We do not know.
+[[Shaʾul-de-Tarsos|Shāʾūl]] asks for his house the **ḥèsèd** of the Lord, his faithful kindness (*2 Timothy* 1:16). At the end, he again greets “*the house of Onēsiforos*”, but not him (*2 Timothy* 4:19). Was he dead, or on a journey? We do not know.
 
 ## How we know this
 

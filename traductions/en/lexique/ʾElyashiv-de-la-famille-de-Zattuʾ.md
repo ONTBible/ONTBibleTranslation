@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) means “God restores”, God puts back in place.
 
 ## Three ʾÈlyāshīv married to foreign women
 
-[[ʾElyashiv-chanteur-marie-à-une-etrangere|The first]] is a singer (*Ezra* 10:24). The second is this one, of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] (*Ezra* 10:27). [[ʾElyashiv-de-la-seconde-famille-de-Bani|The third]] comes a few lines further down (*Ezra* 10:36). All of them married women of other peoples, after the return from Bāvèl. ʿÈzřāʾ, who knows the law of Moshèh, asks that they separate from these women. For this ʾÈlyāshīv, the book does not tell what followed.
+[[ʾElyashiv-chanteur-marie-à-une-etrangere|The first]] is a singer (*Ezra* 10:24). The second is this one, of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] (*Ezra* 10:27). [[ʾElyashiv-de-la-seconde-famille-de-Bani|The third]] comes a few lines further down (*Ezra* 10:36). All of them married women of other peoples, after the return from [[Bavel|Bāvèl]]. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], who knows the law of [[Mosheh|Moshèh]], asks that they separate from these women. For this ʾÈlyāshīv, the book does not tell what followed.
 
 ## The same name
 

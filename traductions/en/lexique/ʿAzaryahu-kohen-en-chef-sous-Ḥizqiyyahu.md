@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## Heaps and heaps
 
-The people bring wheat, wine, oil, honey and animals to the Temple. They are piled up in heaps, from the third to the seventh month. [[Ḥizqiyyahu|Ḥizqiyyāhū]] asks for an explanation. ʿĂzařyāhū answers: he is the chief **kohén**, of the house of Tsādōq. ==“*We have eaten, we have had our fill, and much of it is left*”== (*2 Chronicles* 31:10). The king then has rooms prepared to store what is left. ʿĂzařyāhū appoints the overseers with him. There he has another title: “*leader of the house of **ʾĔlohīm***”, the Temple (*2 Chronicles* 31:13).
+The people bring wheat, wine, oil, honey and animals to the Temple. They are piled up in heaps, from the third to the seventh month. [[Ḥizqiyyahu|Ḥizqiyyāhū]] asks for an explanation. ʿĂzařyāhū answers: he is the chief **kohén**, of the house of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. ==“*We have eaten, we have had our fill, and much of it is left*”== (*2 Chronicles* 31:10). The king then has rooms prepared to store what is left. ʿĂzařyāhū appoints the overseers with him. There he has another title: “*leader of the house of **ʾĔlohīm***”, the Temple (*2 Chronicles* 31:13).
 
 ## The same name
 

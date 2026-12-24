@@ -6,13 +6,13 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Tāmaḥ* / תָּמַח): we do not know what this name means.
 
 ## Toward the end of the list
 
-The list of the servants of the temple who came back from Bāvèl has more than thirty families. That of Tāmaḥ is one of the last three. It follows that of [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] and comes before that of [[Netsiaḥ|Nətsīaḥ]] (*Ezra* 2:53-54; *Nehemiah* 7:55-56). The Bible never speaks of Tāmaḥ outside these two lists.
+The list of the servants of the temple who came back from [[Bavel|Bāvèl]] has more than thirty families. That of Tāmaḥ is one of the last three. It follows that of [[Siseraʾ-ancêtre-de-serviteurs-du-temple|Sīsəřāʾ]] and comes before that of [[Netsiaḥ|Nətsīaḥ]] (*Ezra* 2:53-54; *Nehemiah* 7:55-56). The Bible never speaks of Tāmaḥ outside these two lists.
 
 ## How we know this
 

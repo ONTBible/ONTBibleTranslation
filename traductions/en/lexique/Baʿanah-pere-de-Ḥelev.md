@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Baʿănāh* / בַּעֲנָה). We do not know for certain what this name means.
 
 ## A man of Nətofāh
 
-Baʿănāh is known through his son [[Ḥelev|Ḥélèv]], one of Dāwid's elite fighters (*2 Samuel* 23:29). The family is from Nətofāh, a village named next to Béth Lèḥèm.
+Baʿănāh is known through his son [[Ḥelev|Ḥélèv]], one of [[Dawid|Dāwid]]'s elite fighters (*2 Samuel* 23:29). The family is from [[Netofah|Nətofāh]], a village named next to [[Beit-Leḥem|Béth Lèḥèm]].
 
-The same book speaks of [[Baʿanah-fils-de-Rimmon|another Baʿănāh]], who had killed a son of Shāʾūl in his bed and brought his head to Dāwid (*2 Samuel* 4:8). Dāwid had him put to death. Only the name is shared by the two men.
+The same book speaks of [[Baʿanah-fils-de-Rimmon|another Baʿănāh]], who had killed a son of [[Shaʾul-fils-de-Qish|Shāʾūl]] in his bed and brought his head to [[Dawid|Dāwid]] (*2 Samuel* 4:8). [[Dawid|Dāwid]] had him put to death. Only the name is shared by the two men.
 
 ## See also
 

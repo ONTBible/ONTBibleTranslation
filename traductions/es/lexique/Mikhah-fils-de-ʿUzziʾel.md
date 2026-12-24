@@ -7,21 +7,21 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Mīkhāh* / מִיכָה) es una forma corta de Mīkhāyāh: «¿Quién es como Yāh?» Yāh es una forma corta de **YHWH**.
 
 ## Unos hijos que el Éxodo no conoce
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] es hijo de Qəhāth y nieto de Léwī. El *Éxodo* le da tres hijos: Mīshāʾél, ʾÈltsāfān y Sithřī (*Éxodo* 6:22). Mīkhāh no está entre ellos.
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] es hijo de [[Qehat|Qəhāth]] y nieto de [[Lewi-fils-de-Yaʿaqov|Léwī]]. El *Éxodo* le da tres hijos: [[Mishaʾel-fils-de-ʿUzziʾel|Mīshāʾél]], [[ʾElitsafan-fils-de-ʿUzziʾel|ʾÈltsāfān]] y [[Sitri|Sithřī]] (*Éxodo* 6:22). Mīkhāh no está entre ellos.
 
-Aparece en tiempos de [[Dawid|Dāwid]], cuando se cuenta a los Ləwiyyim. Es entonces «*el jefe*» de los hijos de ʿUzzīʾél, y [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] es el segundo (*1 Crónicas* 23:20). Han pasado siglos desde ʿUzzīʾél. Mīkhāh es, pues, probablemente un descendiente lejano, a la cabeza de la familia.
+Aparece en tiempos de [[Dawid|Dāwid]], cuando se cuenta a los [[Lewi|Ləwiyyim]]. Es entonces «*el jefe*» de los hijos de [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]], y [[Yishshiyyah-fils-de-ʿUzziʾel|Yishshiyyāh]] es el segundo (*1 Crónicas* 23:20). Han pasado siglos desde [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]]. Mīkhāh es, pues, probablemente un descendiente lejano, a la cabeza de la familia.
 
 ## Echados a suertes
 
-En el capítulo siguiente se echa a suertes el orden del servicio. Cada casa está representada por un nombre. Para la de Mīkhāh es [[Shamir|Shāmīř]] (*1 Crónicas* 24:24). Para la de su hermano es Zəkhařyāhū (*1 Crónicas* 24:25).
+En el capítulo siguiente se echa a suertes el orden del servicio. Cada casa está representada por un nombre. Para la de Mīkhāh es [[Shamir|Shāmīř]] (*1 Crónicas* 24:24). Para la de su hermano es [[Zekharyahu-fils-de-Yishshiyyah|Zəkhařyāhū]] (*1 Crónicas* 24:25).
 
-El sorteo se hace ante Dāwid, ante Tsādōq y ante los jefes de familia de los **kohănīm** y de los Ləwiyyim (*1 Crónicas* 24:31).
+El sorteo se hace ante [[Dawid|Dāwid]], ante [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] y ante los jefes de familia de los **kohănīm** y de los [[Lewi|Ləwiyyim]] (*1 Crónicas* 24:31).
 
 ## Ver también
 

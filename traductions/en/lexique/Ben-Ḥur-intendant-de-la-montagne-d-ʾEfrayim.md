@@ -9,15 +9,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bèn-Ḥūř* / בֶּן־חוּר). The name means “son of Ḥūř”.
 
 ## The first of the twelve
 
-Shəlomoh divides the land into twelve regions. In each, a steward must feed the king and his house for one month of the year (*1 Kings* 4:7).
+[[Shelomoh|Shəlomoh]] divides the land into twelve regions. In each, a steward must feed the king and his house for one month of the year (*1 Kings* 4:7).
 
-Bèn-Ḥūř is the first on the list. He has the mountain of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], in the center of the land (*1 Kings* 4:8). We do not know whether he also had a name of his own. Several stewards of this list are called in the same way, only by the name of their father.
+Bèn-Ḥūř is the first on the list. He has the mountain of [[ʾEfrayim|ʾÈfřayim]], in the center of the land (*1 Kings* 4:8). We do not know whether he also had a name of his own. Several stewards of this list are called in the same way, only by the name of their father.
 
 ## See also
 

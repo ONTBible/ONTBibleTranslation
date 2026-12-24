@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿAvdāʾ* / עַבְדָּא). El nombre significa «servidor de *Yāh*». *Yāh* es una forma corta de **YHWH**.
 
 ## El padre del jefe del trabajo forzado
 
-A ʿAvdāʾ se lo conoce por su hijo ʾĂdonīřām, llamado en otro lugar [[ʾAdoram|ʾĂdořām]]. La lista de los hombres de Shəlomoh dice que ese hijo está «*sobre el trabajo forzado*» (*1 Reyes* 4:6). Manda a los que deben trabajar para el rey sin haberlo elegido.
+A ʿAvdāʾ se lo conoce por su hijo [[ʾAdoram|ʾĂdonīřām]], llamado en otro lugar [[ʾAdoram|ʾĂdořām]]. La lista de los hombres de [[Shelomoh|Shəlomoh]] dice que ese hijo está «*sobre el trabajo forzado*» (*1 Reyes* 4:6). Manda a los que deben trabajar para el rey sin haberlo elegido.
 
 El padre lleva un nombre de servidor, y el hijo dirige a hombres obligados a servir. El texto no hace por sí mismo esa relación. Más tarde, el pueblo enfurecido mató a ese hijo a pedradas (*1 Reyes* 12:18).
 

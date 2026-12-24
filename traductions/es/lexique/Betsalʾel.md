@@ -8,7 +8,7 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 Tres piezas, y una frase: *b-* (בְּ), ==en==; *tsél* (צֵל), ==la sombra==; y **ʾÉl**. *Bətsalʾél*: ==en la sombra de **ʾÉl**==.
 
@@ -16,7 +16,7 @@ Hay que estar en el desierto para oírlo. En mitad del día, la sombra no es una
 
 ## Llamado por su nombre
 
-**YHWH** dice a Moshèh: «*mira: he llamado por su* **shém** *a Bətsalʾél, hijo de ʾŪřī, hijo de Ḥūř, de la tribu de Yəhūdāh*» (*Éxodo* 31:2). No es un **nāvīʾ**, ni un **kohén**, ni un jefe. Es ==un artesano==. Y la fórmula es la que *Isaías* empleará para [[Yisřāʾél]] (43:1) y para [[Kōřèsh]] (45:3-4): llamar por el **shém** (*qāřāʾ və-shém*).
+**YHWH** dice a [[Mosheh|Moshèh]]: «*mira: he llamado por su* **shém** *a Bətsalʾél, hijo de [[ʾUri-fils-de-Ḥur|ʾŪřī]], hijo de [[Ḥur-de-Yehudah|Ḥūř]], de la tribu de [[Yehudah|Yəhūdāh]]*» (*Éxodo* 31:2). No es un **nāvīʾ**, ni un **kohén**, ni un jefe. Es ==un artesano==. Y la fórmula es la que *Isaías* empleará para [[Yisřāʾél]] (43:1) y para [[Kōřèsh]] (45:3-4): llamar por el **shém** (*qāřāʾ və-shém*).
 
 «*Lo he llenado de la* **řūaḥ** de **ʾĔlohīm**, *de* **ḥokhmāh**, *de discernimiento, de* **daʿath** *y de toda obra*» (*wā-ʾămalléʾ ʾothō řūaḥ ʾĔlohīm bə-ḥokhmāh ū-vi-thvūnāh ū-və-daʿath ū-və-khol məlāʾkhāh* / וָאֲמַלֵּא אֹתוֹ רוּחַ אֱלֹהִים בְּחָכְמָה וּבִתְבוּנָה וּבְדַעַת וּבְכָל מְלָאכָה), *Éxodo* 31:3.
 
@@ -26,15 +26,15 @@ La **řūaḥ** de **ʾĔlohīm** llena aquí a un hombre ==para que sepa trabaj
 
 ## Lo que hicieron sus manos
 
-Recibe como compañero a ʾOhŏlīʾāv, de la tribu de [[Dān]]. Y recibe un don más: ==el de enseñar== (*ū-le-hōřoth*, *Éxodo* 35:34), de la raíz que da *Tōřāh*. No construye solo; ==hace construir==.
+Recibe como compañero a [[ʾOholiʾav|ʾOhŏlīʾāv]], de la tribu de [[Dān]]. Y recibe un don más: ==el de enseñar== (*ū-le-hōřoth*, *Éxodo* 35:34), de la raíz que da *Tōřāh*. No construye solo; ==hace construir==.
 
-Hace con sus manos la caja del arca, de madera de acacia, dos codos y medio (*Éxodo* 37:1). Y el texto resume todo su trabajo en una frase: «*hizo todo lo que* **YHWH** *había ordenado a Moshèh*» (*Éxodo* 38:22). ==La orden fue dada a otro; es él quien la hizo tenerse en pie.==
+Hace con sus manos el arca de la **bəřīth**, de madera de acacia, dos codos y medio (*Éxodo* 37:1). Y el texto resume todo su trabajo en una frase: «*hizo todo lo que* **YHWH** *había ordenado a [[Mosheh|Moshèh]]*» (*Éxodo* 38:22). ==La orden fue dada a otro; es él quien la hizo tenerse en pie.==
 
 ## Lo que queda de él
 
-Varios siglos más tarde, el altar de bronce ==que Bətsalʾél había hecho== está todavía allí, delante del *Mishkān*, en [[Givʿōn]]. [[Shelomoh|Shəlomoh]] y todo el **qāhāl** vienen a buscarlo allí (*2 Crónicas* 1:5). El texto ==designa el altar por el que lo hizo==: no el altar de Moshèh, ni el altar del desierto, sino el altar que hizo Bətsalʾél.
+Varios siglos más tarde, el altar de bronce ==que Bətsalʾél había hecho== está todavía allí, delante del *Mishkān*, en [[Givʿōn]]. [[Shelomoh|Shəlomoh]] y todo el **qāhāl** vienen a buscarlo allí (*2 Crónicas* 1:5). El texto ==designa el altar por el que lo hizo==: no el altar de [[Mosheh|Moshèh]], ni el altar del desierto, sino el altar que hizo Bətsalʾél.
 
-Otro Bətsalʾél aparece a la vuelta del exilio, en una lista (*Esdras* 10:30).
+Otro [[Betsalʾel-de-la-famille-de-Paḥat-Moʾav|Bətsalʾél]] aparece a la vuelta del exilio, en una lista (*Esdras* 10:30).
 
 ## Ver también
 

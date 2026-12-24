@@ -8,15 +8,15 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) significa «obra de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## El primerísimo nombre
 
-ʿÈzřāʾ y unos jefes de familia se sentaron durante tres meses para examinar los matrimonios con extranjeras. El resultado es una larga lista. ==Empieza por un **kohén**, de la familia del gran **kohén** [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]]: Maʿăséyāh== (*Esdras* 10:18).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] y unos jefes de familia se sentaron durante tres meses para examinar los matrimonios con extranjeras. El resultado es una larga lista. ==Empieza por un **kohén**, de la familia del gran **kohén** [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]: Maʿăséyāh== (*Esdras* 10:18).
 
-En otras dos familias de **kohănīm**, la investigación encuentra también un Maʿăséyāh: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|uno]] en la de Ḥāřim, [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|el otro]] en la de Pashḥūř. El nombre es entonces muy corriente.
+En otras dos familias de **kohănīm**, la investigación encuentra también un Maʿăséyāh: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|uno]] en la de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]], [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|el otro]] en la de [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. El nombre es entonces muy corriente.
 
 ## El mismo nombre
 

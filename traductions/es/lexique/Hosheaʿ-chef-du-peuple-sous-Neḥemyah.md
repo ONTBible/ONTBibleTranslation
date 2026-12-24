@@ -9,7 +9,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Hōshéaʿ* / הוֹשֵׁעַ) significa «liberación», auxilio.
 
@@ -17,7 +17,7 @@
 
 Hōshéaʿ es el trigésimo de los jefes del pueblo que sellan el compromiso, delante de [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh]] (*Nehemías* 10:24 (10:23)). De él solo se sabe eso.
 
-Su nombre, en cambio, tiene una historia. Yəhōshuaʿ, hijo de Nūn, se llamaba primero Hōshéaʿ (*Números* 13:16). [[Hosheaʿ|Un **nāvīʾ**]] lo llevó, el del libro de *Oseas*. Y [[Hosheaʿ-fils-d-ʾElah|el último **mèlèkh**]] de Yisřāʾél, en Shoməřōn, también (*2 Reyes* 17:1).
+Su nombre, en cambio, tiene una historia. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nun|Nūn]], se llamaba primero Hōshéaʿ (*Números* 13:16). [[Hosheaʿ|Un nāvīʾ]] lo llevó, el del libro de *Oseas*. Y [[Hosheaʿ-fils-d-ʾElah|el último mèlèkh]] de [[Yisraʾel|Yisřāʾél]], en [[Shomron|Shoməřōn]], también (*2 Reyes* 17:1).
 
 ## El mismo nombre
 

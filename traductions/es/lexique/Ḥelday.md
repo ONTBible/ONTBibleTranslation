@@ -6,13 +6,13 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Ḥèlday* / חֶלְדַּי). No se sabe qué significa este nombre.
 
 ## El primero en dar
 
-Unos hombres llegan de Bāvèl a Yəřūshālayim con plata y oro. **YHWH** dice a Zəkhařyāh que los reciba de Ḥèlday, de [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] y de Yədaʿyāh, ese mismo día (*Zacarías* 6:10). Con ese metal hará coronas y las pondrá sobre la cabeza de Yəhōshuaʿ, el **kohén gādōl**, el primero de los que sirven en el templo.
+Unos hombres llegan de [[Bavel|Bāvèl]] a [[Yerushalayim|Yəřūshālayim]] con plata y oro. **YHWH** dice a [[Zekharyah-le-naviʾ|Zəkhařyāh]] que los reciba de Ḥèlday, de [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]] y de [[Yedaʿyah-qui-donne-pour-les-couronnes|Yədaʿyāh]], ese mismo día (*Zacarías* 6:10). Con ese metal hará coronas y las pondrá sobre la cabeza de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]], el **kohén gādōl**, el primero de los que sirven en el templo.
 
 Cuatro versículos más adelante vuelve la lista de los donantes. En lugar de Ḥèlday se lee *Ḥélèm* (*Zacarías* 6:14). Es probablemente el mismo hombre, escrito de otra forma.
 

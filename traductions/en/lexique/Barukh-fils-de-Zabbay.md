@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Bāřūkh* / בָּרוּךְ) means “blessed”.
 

@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Řāḥél* / רָחֵל) — ==la oveja==. No es un nombre culto: es la palabra de todos los días para la hembra del rebaño. El corpus la emplea en el mismo sentido en la boca de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], cuando hace las cuentas de veinte años de servicio: «*tus ovejas y tus cabras no han abortado*» (*řəḥélèkhā wə-ʿizzèkhā loʾ shikkélū*), *Génesis* 31:38. E *Isaías* 53:7 habla de aquel que calla «*como una oveja delante de quienes la esquilan*» (*ū-khə-řāḥél lifné gozəzèhā*) — el verbo es **gāzaz**.
 
@@ -17,25 +17,25 @@
 
 ==Los siete años.== Ella es «*bella de forma y bella de aspecto*» (29:17). Él sirve siete años por ella, «*y fueron a sus ojos como unos pocos días, porque la amaba*» (29:20). La mañana de las bodas, es [[Léʾāh]] quien está en la tienda.
 
-==La estéril.== **YHWH** abre el seno de [[Léʾāh]]; Řāḥél no tiene hijos. Ella dice a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: «*dame hijos; si no, estoy muerta*» (*Génesis* 30:1). Él le responde que no está en el lugar de **ʾĔlohīm**. Ella da a su **shifḥāh**; luego **ʾĔlohīm** se acuerda de ella, y da a luz a Yōséf, «*que él añada*».
+==La estéril.== **YHWH** abre el seno de [[Léʾāh]]; Řāḥél no tiene hijos. Ella dice a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: «*dame hijos; si no, estoy muerta*» (*Génesis* 30:1). Él le responde que no está en el lugar de **ʾĔlohīm**. Ella da a su **shifḥāh**; luego **ʾĔlohīm** se acuerda de ella, y da a luz a [[Yosef-fils-de-Yaʿaqov|Yōséf]], «*que él añada*».
 
 ==Los təřāfīm.== Mientras [[Lāvān]] ha ido a esquilar sus ovejas, Řāḥél se lleva las figuras de la casa de su padre (*Génesis* 31:19). Cuando él registra la tienda, ella está sentada encima, en la silla del camello, y se disculpa por no levantarse: «*el camino de las mujeres está sobre mí*» (31:35). Él no encuentra nada.
 
-==El camino.== Muere al dar a luz al segundo hijo, en el camino de ʾÈfřāth, y le pone por nombre [[Bèn-ʾŌnī]] antes de morir. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] levanta una estela sobre su tumba, «*que es la estela del sepulcro de Řāḥél hasta este día*» (*Génesis* 35:20). No está enterrada con los otros en Makhpélāh, donde descansa [[Léʾāh]] (*Génesis* 49:31). Y años más tarde, el anciano se lo dice todavía a Yōséf: «*Řāḥél se me murió en el camino*» (*méthāh ʿālay Řāḥél*, 48:7).
+==El camino.== Muere al dar a luz al segundo hijo, en el camino de [[ʾEfratah|ʾÈfřāth]], y le pone por nombre [[Bèn-ʾŌnī]] antes de morir. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] levanta una estela sobre su tumba, «*que es la estela del sepulcro de Řāḥél hasta el día de hoy*» (*Génesis* 35:20). No está enterrada con los otros en [[Makhpelah|Makhpélāh]], donde descansa [[Léʾāh]] (*Génesis* 49:31). Y años más tarde, el anciano se lo dice todavía a [[Yosef-fils-de-Yaʿaqov|Yōséf]]: «*Řāḥél se me murió en el camino*» (*méthāh ʿālay Řāḥél*, 48:7).
 
 ### El sepulcro, situado dos veces
 
-El texto lo sitúa en el camino de ʾÈfřāth, «*que es [[Beit-Leḥem|Béth Lèḥèm]]*» (*Génesis* 35:19; 48:7). *1 Samuel* 10:2 lo sitúa «*en el territorio de [[Binyāmīn]]*», en Tsèltsaḥ. ==El texto da los dos==, y cada uno tiene su apoyo. Para el mediodía, están esos dos versículos del *Génesis*, que nombran la ciudad. Para el septentrión, está [[Yirmeyahu|Yiřməyāhū]], que oye a Řāḥél llorar en Řāmāh (*Jeremías* 31:15); ahora bien, Řāmāh es una ciudad de Binyāmin (*Josué* 18:25).
+El texto lo sitúa en el camino de [[ʾEfratah|ʾÈfřāth]], «*que es [[Beit-Leḥem|Béth Lèḥèm]]*» (*Génesis* 35:19; 48:7). *1 Samuel* 10:2 lo sitúa «*en el territorio de [[Binyāmin]]*», en [[Tseltsaḥ|Tsèltsaḥ]]. ==El texto da los dos==, y cada uno tiene su apoyo. Para el mediodía, están esos dos versículos del *Génesis*, que nombran la ciudad. Para el septentrión, está [[Yirmeyahu|Yiřməyāhū]], que oye a Řāḥél llorar en [[Ramah|Řāmāh]] (*Jeremías* 31:15); ahora bien, [[Ramah|Řāmāh]] es una ciudad de [[Binyamin|Binyāmin]] (*Josué* 18:25).
 
 ## La que llora a sus hijos
 
-Siglos más tarde, cuando los hijos son llevados al exilio, [[Yirmeyahu|Yiřməyāhū]] la oye todavía: «*una voz se oye en Řāmāh ... Řāḥél llora por sus hijos, se niega a ser consolada, porque ya no están*» (*Jeremías* 31:15). *Mateo* 2:18 retoma el versículo en [[Beit-Leḥem|Béth Lèḥèm]].
+Siglos más tarde, cuando los hijos son llevados al exilio, [[Yirmeyahu|Yiřməyāhū]] la oye todavía: «*una voz se oye en [[Ramah|Řāmāh]] ... Řāḥél llora por sus hijos, se niega a ser consolada, porque ya no están*» (*Jeremías* 31:15). *Mateo* 2:18 retoma el versículo en [[Beit-Leḥem|Béth Lèḥèm]].
 
-Y cuando, a la puerta de [[Beit-Leḥem|Béth Lèḥèm]], los ancianos expresan su deseo para la casa de [[Boʿaz]] y de [[Rut|Řūth]], nombran a las dos hermanas juntas: «*como Řāḥél y como Léʾāh, que entre las dos construyeron la casa de [[Yisřāʾél]]*» (*Rut* 4:11).
+Y cuando, a la puerta de [[Beit-Leḥem|Béth Lèḥèm]], los ancianos expresan su deseo para la casa de [[Boʿaz]] y de [[Rut|Řūth]], nombran a las dos hermanas juntas: «*como Řāḥél y como [[Leʾah|Léʾāh]], que entre las dos construyeron la casa de [[Yisřāʾél]]*» (*Rut* 4:11).
 
 ## Ver también
 
-Su casa: [[Lāvān]], su padre; [[Léʾāh]], su hermana; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su **ʾīsh**; Yōséf y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], sus hijos.
+Su casa: [[Lāvān]], su padre; [[Léʾāh]], su hermana; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], su **ʾīsh**; [[Yosef-fils-de-Yaʿaqov|Yōséf]] y [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], sus hijos.
 
 El nombre que da al morir: [[Bèn-ʾŌnī]].
 

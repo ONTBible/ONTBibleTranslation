@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) is a question: “Who is like **ʾÉl**?”, that is, like God.
 
 ## The singer's great-grandfather
 
-Eleven people bear this name in the Bible. This one is from the tribe of Léwī. His father is [[Baʿaseyah|Baʿăséyāh]], his son [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Chronicles* 6:25 (6:40)).
+Eleven people bear this name in the Bible. This one is from the tribe of [[Lewi|Léwī]]. His father is [[Baʿaseyah|Baʿăséyāh]], his son [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Chronicles* 6:25 (6:40)).
 
-Three generations after him ʾĀsāf is born, whom Dāwid puts in charge of singing before the ark. It is because of ʾĀsāf that the name of Mīkhāʾél has been kept: the book wanted to say from whom the singer descended.
+Three generations after him [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] is born, whom [[Dawid|Dāwid]] puts in charge of singing before the ark of **YHWH**. It is because of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] that the name of Mīkhāʾél has been kept: the book wanted to say from whom the singer descended.
 
 ## See also
 

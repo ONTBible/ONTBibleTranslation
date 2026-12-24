@@ -9,13 +9,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *a*: la pequeña *a* del final viene sola, porque la boca tiene que abrirse antes del último sonido. No lleva el acento.
 
-## El shém
+## El **Shém**
 
 (*Hōshéaʿ* / הוֹשֵׁעַ) significa «liberación».
 
 ## Un nombre de su tribu
 
-Hōshéaʿ dirige la tribu de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] en tiempos de Dāwid (*1 Crónicas* 27:20). En esa tribu, un hombre célebre había llevado ya este nombre. Es [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], el que hizo entrar al pueblo en el país. Se llamaba primero Hōshéaʿ, y Moshèh cambió su nombre (*Números* 13:16). El jefe elegido bajo Dāwid lleva, pues, el antiguo nombre del héroe de su tribu. El texto no dice si era a propósito.
+Hōshéaʿ dirige la tribu de [[ʾEfrayim|ʾÈfřayim]] en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 27:20). En esa tribu, un hombre célebre había llevado ya este nombre. Es [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], el que hizo entrar al pueblo en el país. Se llamaba primero Hōshéaʿ, y [[Mosheh|Moshèh]] cambió su nombre (*Números* 13:16). El jefe elegido bajo [[Dawid|Dāwid]] lleva, pues, el antiguo nombre del héroe de su tribu. El texto no dice si era a propósito.
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Mivtsāř* / מִבְצָר). The word means “stronghold”, a city protected by walls.
 
 ## A man or a citadel?
 
-“*The ʾallūf Qənaz, the ʾallūf Témān, the ʾallūf Mivtsāř*”: the whole verse consists of these three names (*Genesis* 36:42; *1 Chronicles* 1:53). An *ʾallūf* is a clan chief.
+“*The ʾallūf [[Qenaz-fils-d-ʾElifaz|Qənaz]], the ʾallūf [[Teman|Témān]], the ʾallūf Mivtsāř*”: the whole verse consists of these three names (*Genesis* 36:42; *1 Chronicles* 1:53). An *ʾallūf* is a clan chief.
 
-[[Qenaz-fils-d-ʾElifaz|Qənaz]] and [[Teman|Témān]] are known as grandsons of ʿÉsāw. Mivtsāř does not appear in any list of sons. A psalm uses this word for a city of ʾĔdōm: “*Who will bring me to the city of the mivtsāř? Who will lead me as far as ʾĔdōm?*” (*Psalms* 108:11 (108:10)). The chief perhaps held that place.
+[[Qenaz-fils-d-ʾElifaz|Qənaz]] and [[Teman|Témān]] are known as grandsons of [[ʿEsaw|ʿÉsāw]]. Mivtsāř does not appear in any list of sons. A psalm uses this word for a city of [[ʾEdom|ʾĔdōm]]: “*Who will bring me to the city of the mivtsāř? Who will lead me as far as [[ʾEdom|ʾĔdōm]]?*” (*Psalms* 108:11 (108:10)). The chief perhaps held that place.
 
 ## How we know this
 

@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kk*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zakkūř* / זַכּוּר). El nombre viene del verbo *zākhař*, acordarse.
 
@@ -16,7 +16,7 @@
 
 Zakkūř no hace nada en este relato. Se lo nombra para decir de quién es hijo [[Ḥanan-fils-de-Zakkur|Ḥānān]].
 
-Nəḥèmyāh acaba de elegir a tres hombres para guardar los almacenes de la casa de Dios. Ḥānān debe ayudarlos. Solo a él se lo presenta con su padre y su abuelo: «*Ḥānān, hijo de Zakkūř, hijo de Mattanyāh*» (*Nehemías* 13:13). El versículo da la razón de todas estas elecciones: se los tenía por hombres de confianza.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] acaba de elegir a tres hombres para guardar los almacenes de la casa de Dios. [[Ḥanan-fils-de-Zakkur|Ḥānān]] debe ayudarlos. Solo a él se lo presenta con su padre y su abuelo: «[[Ḥanan-fils-de-Zakkur|Ḥānān]]*, hijo de Zakkūř, hijo de [[Mattanyah-grand-pere-de-Ḥanan|Mattanyāh]]*» (*Nehemías* 13:13). El versículo da la razón de todas estas elecciones: se los tenía por hombres de confianza.
 
 ## Ver también
 

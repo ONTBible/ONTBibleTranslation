@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
-(*ʾÈlyādāʿ* / אֶלְיָדָע). The name means “**ʾÉl** knows”. A son of Dāwid also bears it.
+(*ʾÈlyādāʿ* / אֶלְיָדָע). The name means “**ʾÉl** knows”. A son of [[Dawid|Dāwid]] also bears it.
 
 ## Father of an enemy
 
-ʾÈlyādāʿ is known only through his son, [[Rezon|Řəzōn]]. This son served [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** of Tsōvāh, in the land of ʾĂřām. He fled, he became the leader of a band, then the adversary of [[Shelomoh|Shəlomoh]] (*1 Kings* 11:23). The verse does not say what people the father was from.
+ʾÈlyādāʿ is known only through his son, [[Rezon|Řəzōn]]. This son served [[Hadadʿezer|Hădadʿèzèř]], **mèlèkh** of [[Tsovah|Tsōvāh]], in the land of [[ʾAram|ʾĂřām]]. He fled, he became the leader of a band, then the adversary of [[Shelomoh|Shəlomoh]] (*1 Kings* 11:23). The verse does not say what people the father was from.
 
 ## See also
 

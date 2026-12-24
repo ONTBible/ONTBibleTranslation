@@ -4,13 +4,13 @@
 
 *mi-la-LAI* — el acento va en *LAI*.
 
-## El shém
+## El **Shém**
 
 (*Milălay* / מִלֲלַי). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
 
 ## Casi el mismo que su vecino
 
-Milălay se nombra justo antes de [[Gilalay|Gilălay]] (*Nehemías* 12:36). Una sola letra separa los dos nombres. Cabe preguntarse si un copista no escribió dos veces el mismo. Pero nada lo prueba, y el texto cuenta claramente ocho músicos. Tocan mientras marchan sobre la muralla de Yəřūshālayim, en el cortejo al que precede [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el escriba.
+Milălay se nombra justo antes de [[Gilalay|Gilălay]] (*Nehemías* 12:36). Una sola letra separa los dos nombres. Cabe preguntarse si un copista no escribió dos veces el mismo. Pero nada lo prueba, y el texto cuenta claramente ocho músicos. Tocan mientras marchan sobre la muralla de [[Yerushalayim|Yəřūshālayim]], en el cortejo al que precede [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] el escriba.
 
 ## Ver también
 

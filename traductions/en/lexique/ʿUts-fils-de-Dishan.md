@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ʿŪts* / עוּץ). We do not know what this name means. It is also that of a land.
 
 ## A name tied to the land of ʾĔdōm
 
-ʿŪts is the first of the two sons of [[Dishan-pere-de-ʿUts|Dīshān]], among the Ḥořī of Séʿīř (*Genesis* 36:28; *1 Chronicles* 1:42).
+ʿŪts is the first of the two sons of [[Dishan-pere-de-ʿUts|Dīshān]], among the [[Ḥorim|Ḥořī]] of [[Seʿir|Séʿīř]] (*Genesis* 36:28; *1 Chronicles* 1:42).
 
-Three men have this name in *Genesis*. This one lives in the mountain that will become ʾĔdōm. And *Lamentations* speaks to the “*daughter of ʾĔdōm, who live in the land of ʿŪts*” (*Lamentations* 4:21). It is also “*in the land of ʿŪts*” that ʾIyyōv lives (*Job* 1:1). This land may owe its name to the son of Dīshān, but no verse says so.
+Three men have this name in *Genesis*. This one lives in the mountain that will become [[ʾEdom|ʾĔdōm]]. And *Lamentations* speaks to the “*daughter of [[ʾEdom|ʾĔdōm]], who live in the land of ʿŪts*” (*Lamentations* 4:21). It is also “*in the land of [[ʿOuts|ʿŪts]]*” that [[ʾIyyov|ʾIyyōv]] lives (*Job* 1:1). This land may owe its name to the son of [[Dishan-pere-de-ʿUts|Dīshān]], but no verse says so.
 
 ## See also
 

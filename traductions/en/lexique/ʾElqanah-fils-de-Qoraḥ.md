@@ -8,15 +8,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה). The name means “**ʾÉl** has created”, or “**ʾÉl** has acquired”. The Hebrew verb has both meanings.
 
 ## Brother or son?
 
-*Exodus* gives three sons to [[Qoraḥ|Qořaḥ]]: ʾAssīř, ʾÈlqānāh and ʾĂvīʾāsāf (*Exodus* 6:24). *Chronicles* lines up the same names in another way, as if they followed one another from father to son: “*ʾÈlqānāh his son, and ʾÈvyāsāf his son*” (*1 Chronicles* 6:8 (6:23)). The text does not explain the difference.
+*Exodus* gives three sons to [[Qoraḥ|Qořaḥ]]: [[ʾAssir-fils-de-Qoraḥ|ʾAssīř]], ʾÈlqānāh and [[ʾEvyasaf|ʾĂvīʾāsāf]] (*Exodus* 6:24). *Chronicles* lines up the same names in another way, as if they followed one another from father to son: “*ʾÈlqānāh his son, and [[ʾEvyasaf|ʾÈvyāsāf]] his son*” (*1 Chronicles* 6:8 (6:23)). The text does not explain the difference.
 
-The name stays in the family. Much later, another [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], a descendant of Qořaḥ, will be the father of Shəmūʾél.
+The name stays in the family. Much later, another [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]], a descendant of [[Qoraḥ|Qořaḥ]], will be the father of [[Shemuʾel|Shəmūʾél]].
 
 ## See also
 

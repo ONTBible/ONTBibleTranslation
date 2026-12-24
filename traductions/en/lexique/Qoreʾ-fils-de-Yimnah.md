@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Qōřéʾ* / קוֹרֵא) means “the one who calls”, from the verb *qāřāʾ*, to call.
 
 ## At the east gate
 
-Qōřéʾ is a gatekeeper. He guards the gate of the Temple that faces east, the side where the sun rises. Under the **mèlèkh** Ḥizqiyyāhū, he is given one charge more. People freely offer gifts to **ʾĔlohīm**. ==He is the one who shares them out among those who serve at the Temple== (*2 Chronicles* 31:14). Six men work under his orders in the towns where the **kohănīm** live (*2 Chronicles* 31:15). An older [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] is also from a family of gatekeepers (*1 Chronicles* 9:19).
+Qōřéʾ is a gatekeeper. He guards the gate of the Temple that faces east, the side where the sun rises. Under the **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], he is given one charge more. People freely offer gifts to **ʾĔlohīm**. ==He is the one who shares them out among those who serve at the Temple== (*2 Chronicles* 31:14). Six men work under his orders in the towns where the **kohănīm** live (*2 Chronicles* 31:15). An older [[Qoreʾ-fils-d-ʾEvyasaf|Qōřéʾ]] is also from a family of gatekeepers (*1 Chronicles* 9:19).
 
 ## See also
 

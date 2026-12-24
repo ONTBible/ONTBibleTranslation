@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*ʿĂmāsay* / עֲמָשַׂי): no se sabe qué significa este nombre.
 
 ## Siete trompetas
 
-Siete **kohănīm** caminan delante del arca de **ʾĔlohīm** y tocan la trompeta. ʿĂmāsay está en medio, el cuarto (*1 Crónicas* 15:24). Este instrumento está reservado a los **kohănīm**, los que sirven en el santuario. Los Ləwiyyim tienen las arpas, las liras y los címbalos. La regla es antigua: «*Los hijos de ʾAhăřon, los **kohănīm**, tocarán las trompetas*» (*Números* 10:8).
+Siete **kohănīm** caminan delante del arca de **ʾĔlohīm** y tocan la trompeta. ʿĂmāsay está en medio, el cuarto (*1 Crónicas* 15:24). Este instrumento está reservado a los **kohănīm**, los que sirven en el santuario. Los [[Lewi|Ləwiyyim]] tienen las arpas, las liras y los címbalos. La regla es antigua: «*Los hijos de [[ʾAharon|ʾAhăřon]], los **kohănīm**, tocarán las trompetas*» (*Números* 10:8).
 
 ## El mismo nombre
 

@@ -9,23 +9,23 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yəhōyāqīm* / יְהוֹיָקִים) — *Yəhō-*, **YHWH**, y *yāqīm*, ==él hace que se levante, él establece==: el verbo es **qūm** en su forma causativa. El nombre dice ==Yāh establece==.
 
-==No es el nombre de su nacimiento.== Se llamaba ʾÈlyāqīm — ==ʾÉl establece==. Cuando [[Pařʿoh]] Nəkhoh lo pone en el trono, ==le cambia el nombre== a Yəhōyāqīm (*2 Reyes* 23:34). El verbo se queda; solo cambia el nombre divino, de **ʾÉl** a *Yāh*.
+==No es el nombre de su nacimiento.== Se llamaba ʾÈlyāqīm — ==ʾÉl establece==. Cuando [[Pařʿoh]] [[Nekho|Nəkhoh]] lo pone en el trono, ==le cambia el nombre== a Yəhōyāqīm (*2 Reyes* 23:34). El verbo se queda; solo cambia el nombre divino, de **ʾÉl** a *Yāh*.
 
 Es un vencedor extranjero quien le pone nombre, y quien le da un nombre de **YHWH**.
 
 ## Lo que el corpus hace con él
 
-Su padre [[Yoʾshiyyāhū]] acaba de morir en [[Megiddo|Məgiddō]]. Pařʿoh depone al hermano que el pueblo había elegido, instala a este, e impone un tributo; Yəhōyāqīm lo recauda del pueblo ==hombre por hombre, según lo que se estimaba a cada uno== (23:35). Tiene veinticinco años, y reina once años (23:36).
+Su padre [[Yoʾshiyyāhū]] acaba de morir en [[Megiddo|Məgiddō]]. [[Nekho|Pařʿoh]] depone al hermano que el pueblo había elegido, instala a este, e impone un tributo; Yəhōyāqīm lo recauda del pueblo ==hombre por hombre, según lo que se estimaba a cada uno== (23:35). Tiene veinticinco años, y reina once años (23:36).
 
 Construye. [[Yirmeyahu|Yiřməyāhū]] lo ve hacerlo: ==ay de quien construye su casa sin **tsèdèq**, y sus habitaciones altas sin **mishpāt**==, de quien hace trabajar a su prójimo por nada (*Jeremías* 22:13), la reviste de cedro y la pinta de bermellón (22:14).
 
 Y le habla de su padre: ==¿no comía tu padre, no bebía? Hacía **mishpāt** y **tsədāqāh**, y era **tōv** para él. Juzgaba la causa del **ʿānī** y del pobre — ¿no es eso la **daʿath** de mí?== (22:15-16).
 
-Hace traer de [[Mitsřayim]] a un **nāvīʾ**, ʾŪřiyyāhū, que había hablado como Yiřməyāhū, y lo hace herir con la espada (*Jeremías* 26:23).
+Hace traer de [[Mitsřayim]] a un **nāvīʾ**, [[ʾUriyyahu|ʾŪřiyyāhū]], que había hablado como [[Yirmeyahu|Yiřməyāhū]], y lo hace herir con la espada (*Jeremías* 26:23).
 
 ### El rollo y el brasero
 
@@ -37,21 +37,21 @@ Un hombre lee. Cada vez que se han leído tres o cuatro columnas, ==las cortan c
 
 El verbo del cortaplumas es *qāřaʿ* (קָרַע), ==rasgar==. Al oído, está muy cerca de *qāřāʾ*, ==leer==, que acaba de aparecer en el mismo versículo. *Qāřaʿ* es también el verbo de su padre: cuando habían leído el libro encontrado delante de [[Yoʾshiyyāhū]], ==el rey se había rasgado la ropa== (*2 Reyes* 22:11). Aquí el texto anota: ==no temblaron, y no se rasgaron la ropa== (*Jeremías* 36:24). El padre se había rasgado la ropa ante un libro; ante el hijo, es el libro lo que se rasga.
 
-Hace buscar a Bāřūkh y a Yiřməyāhū. ==**YHWH** los había escondido== — el verbo es el del **séthèř** (36:26). Yiřməyāhū toma otro rollo, se lo dicta de nuevo a Bāřūkh, ==y se le añadieron muchas otras palabras semejantes== (36:32).
+Hace buscar a [[Barukh|Bāřūkh]] y a [[Yirmeyahu|Yiřməyāhū]]. ==**YHWH** los había escondido== — el verbo es el del **séthèř** (36:26). [[Yirmeyahu|Yiřməyāhū]] toma otro rollo, se lo dicta de nuevo a [[Barukh|Bāřūkh]], ==y se le añadieron muchas otras palabras semejantes== (36:32).
 
 ### El final
 
-Se convierte en vasallo de [[Nevukhadnettsar|Nəvūkhadnètstsař]], y luego se rebela al cabo de tres años (*2 Reyes* 24:1). Las crónicas de Bāvèl dan el trasfondo: la victoria de Nəvūkhadnètstsař en Karkemish en 605 antes de nuestra era, y luego, al año siguiente, ==todos los reyes de la región== que vienen a llevarle su tributo. No nombran a Yəhōyāqīm. *Dāniyyéʾl* se abre con ==el tercer año de su reinado== (*Daniel* 1:1).
+Se convierte en vasallo de [[Nevukhadnettsar|Nəvūkhadnètstsař]], y luego se rebela al cabo de tres años (*2 Reyes* 24:1). Las crónicas de [[Bavel|Bāvèl]] dan el trasfondo: la victoria de [[Nevukhadnettsar|Nəvūkhadnètstsař]] en Karkemish en 605 antes de nuestra era, y luego, al año siguiente, ==todos los reyes de la región== que vienen a llevarle su tributo. No nombran a Yəhōyāqīm. *Dāniyyéʾl* se abre con ==el tercer año de su reinado== (*Daniel* 1:1).
 
-Yiřməyāhū había dicho que no lo llorarían: ni «*ay, hermano mío*», ni «*ay, señor*». ==Será sepultado como se entierra a un asno==, arrastrado y arrojado fuera de las puertas de [[Yerushalayim|Yəřūshālayim]] (*Jeremías* 22:18-19). El libro de los *Reyes* dice solamente que se acostó con sus padres (*2 Reyes* 24:6). Las *Crónicas* dicen que el rey de Bāvèl lo ató con cadenas de bronce para llevárselo (*2 Crónicas* 36:6). ==Los tres textos no encajan entre sí==, y la ONT no los hace encajar en lugar de ellos.
+[[Yirmeyahu|Yiřməyāhū]] había dicho que no lo llorarían: ni «*ay, hermano mío*», ni «*ay, señor*». ==Será sepultado como se entierra a un asno==, arrastrado y arrojado fuera de las puertas de [[Yerushalayim|Yəřūshālayim]] (*Jeremías* 22:18-19). El libro de los *Reyes* dice solamente que se acostó con sus padres (*2 Reyes* 24:6). Las *Crónicas* dicen que el rey de [[Bavel|Bāvèl]] lo ató con cadenas de bronce para llevárselo (*2 Crónicas* 36:6). ==Los tres textos no encajan entre sí==, y la ONT no los hace encajar en lugar de ellos.
 
-La genealogía de *Mateo* 1:11 pasa de Yoʾshiyyāhū a su nieto ==sin nombrarlo==.
+La genealogía de *Mateo* 1:11 pasa de [[Yoʾshiyyahu|Yoʾshiyyāhū]] a su nieto ==sin nombrarlo==.
 
 ## Ver también
 
 Su casa: [[Yoʾshiyyāhū]], su padre; [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], su hermano; [[Dāwid]], su antepasado.
 
-Frente a él: [[Yirmeyahu|Yiřməyāhū]], [[Bāřūkh]], [[Néřiyyāhū]], padre de Bāřūkh.
+Frente a él: [[Yirmeyahu|Yiřməyāhū]], [[Bāřūkh]], [[Néřiyyāhū]], padre de [[Barukh|Bāřūkh]].
 
 Sus amos: [[Pařʿoh]], [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Su nombre de antes: ʾÈlyāqīm.
 

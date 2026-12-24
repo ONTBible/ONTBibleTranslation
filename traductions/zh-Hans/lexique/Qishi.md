@@ -1,0 +1,34 @@
+# Qīshī
+
+## 读音
+
+*qi-SHI*——重音在 *SHI*。
+
+- *q*：在口腔最深处、贴着小舌发出的 *k*。不是拼音的 q。
+- *sh*：像英语 she 的 sh，舌头不卷，不是拼音的 sh（“诗”）。后面的 i 读“衣”。
+
+## **Shém**（名字）
+
+（*Qīshī* / קִישִׁי）。我们不知道这个名字是什么意思。
+
+## 同一个人的两种写法
+
+歌手 [[Yedutun|ʾÉthān]] 两次和他父亲的名字一起介绍。第一次，他是“*Qīshī 的儿子*”（*历代志上* 6:29 (6:44)）。第二次，是“*Qūshāyāhū 的儿子*”（*历代志上* 15:17）。
+
+说的是同一位父亲。长的形式以 *Yāhū* 结尾，那是 **YHWH** 的一种形式；短的形式把它丢掉了。这一家是 [[Lewi-fils-de-Yaʿaqov|Léwī]] 第三个儿子 [[Merari|Məřāřī]] 的后代。**YHWH** 的约柜进 [[Yerushalayim|Yəřūshālayim]] 的那天，Qīshī 的儿子和 [[Heman-le-chanteur|Hémān]]、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] 一起敲铜钹（*历代志上* 15:19）。
+
+## 另见
+
+家人：父亲 [[ʿAvdi-fils-de-Mallukh|ʿAvdī]]。
+
+儿女：[[Yedutun|Yədūthūn]] 和 [[ʾEtan-fils-de-Qishi|ʾÉthān]]。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现两次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 קִישִׁי 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 7029。
+
+## Source
+
+7029 · קִישִׁי

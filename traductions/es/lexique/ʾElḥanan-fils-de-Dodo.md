@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʾÈlḥānān* / אֶלְחָנָן). El nombre significa «**ʾÉl** se ha mostrado favorable». **ʾÉl** es un nombre de Dios.
 
 ## Entre los Treinta
 
-Los Treinta son la tropa de élite de Dāwid. En la lista, ʾÈlḥānān viene justo después de [[ʿAsahʾel|ʿĂsāhʾél]], el hermano de [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). Su padre es [[Dodo-pere-d-ʾElḥanan|Dodō]], y es de Béth Lèḥèm, como Dāwid.
+Los Treinta son la tropa de élite de [[Dawid|Dāwid]]. En la lista, ʾÈlḥānān viene justo después de [[ʿAsahʾel|ʿĂsāhʾél]], el hermano de [[Yoʾav|Yōʾāv]] (*2 Samuel* 23:24). Su padre es [[Dodo-pere-d-ʾElḥanan|Dodō]], y es de [[Beit-Leḥem|Béth Lèḥèm]], como [[Dawid|Dāwid]].
 
-[[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Otro ʾÈlḥānān]] de Béth Lèḥèm venció a un gigante de Gath. Su padre lleva un nombre distinto. Por eso se los cuenta como dos hombres, sin poder afirmarlo.
+[[ʾElḥanan-fils-de-Yaʿare-ʾOregim|Otro ʾÈlḥānān]] de [[Beit-Leḥem|Béth Lèḥèm]] venció a un gigante de [[Gat|Gath]]. Su padre lleva un nombre distinto. Por eso se los cuenta como dos hombres, sin poder afirmarlo.
 
 ## Ver también
 

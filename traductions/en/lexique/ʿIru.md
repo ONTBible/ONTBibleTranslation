@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĪřū* / עִירוּ). We do not know exactly what this name means.
 
 ## The first son of Kālév
 
-[[Kalev|Kālév]], son of Yəfunnèh, received Ḥèvřōn for himself and his descendants, because he had followed **YHWH** all the way (*Joshua* 14:14). *1 Chronicles* 4:15 names three of his sons, and ʿĪřū comes first. So he is one of those who inherited that mountain. His sister ʿAkhsāh has a whole story. He has only this line.
+[[Kalev|Kālév]], son of [[Yefunneh-pere-de-Kalev|Yəfunnèh]], received [[Ḥevron|Ḥèvřōn]] for himself and his descendants, because he had followed **YHWH** all the way (*Joshua* 14:14). *1 Chronicles* 4:15 names three of his sons, and ʿĪřū comes first. So he is one of those who inherited that mountain. His sister [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]] has a whole story. He has only this line.
 
 ## See also
 

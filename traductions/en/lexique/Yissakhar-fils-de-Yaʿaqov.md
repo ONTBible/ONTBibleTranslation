@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ss*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yissākhāř* / יִשָּׂשכָר) — from *sākhař* (*sākhāř* / שָׂכָר), ==wages==: what a worker is paid for his work. The name has been read as *yésh sākhař*, ==there are wages==, or *ʾīsh sākhař*, ==the man of wages==. The first meaning remains uncertain; the text does not choose, and neither does the ONT.
 
@@ -24,7 +24,7 @@ A child born of a bargain between two sisters, and named with the word for pay.
 
 On his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] calls him a “*bony donkey, lying down between the pens*”. The last word, *mishpəthayim*, is rare and debated: the sheep pens, or the hearths of the camp. He sees that rest is **tōv** and that the land is pleasant — “*and he offered his shoulder to carry, and became a forced laborer*” (*Genesis* 49:14-15). The son of wages ends up ==in forced labor==. The text does not comment.
 
-The word is addressed to the son; it already looks toward the tribe that will come from him. He goes down to [[Mitsřayim]] with four sons, Tōlāʿ, Puwwāh, Yov and Shimron (*Genesis* 46:13), and their names will come back in that tribe.
+The word is addressed to the son; it already looks toward the tribe that will come from him. He goes down to [[Mitsřayim]] with four sons, [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], [[Puwwah|Puwwāh]], Yov and Shimron (*Genesis* 46:13), and their names will come back in that tribe.
 
 ## See also
 
@@ -32,7 +32,7 @@ His house: [[Léʾāh]] his mother, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] his
 
 What his name will become: [[Yissākhāř]], the tribe.
 
-The same **shém**, borne by another: a gatekeeper, the seventh son of ʿOvéd ʾĔdōm (*1 Chronicles* 26:5).
+The same **shém**, borne by another: a gatekeeper, the seventh son of [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] (*1 Chronicles* 26:5).
 
 ## The same name
 

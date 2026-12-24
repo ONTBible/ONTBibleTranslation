@@ -8,7 +8,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pōřāthāʾ* / פּוֹרָתָא). Es un nombre de Persia. No se sabe qué significa.
 
@@ -16,7 +16,7 @@
 
 Pōřāthāʾ es el cuarto de los diez hijos de [[Haman|Hāmān]] (*Ester* 9:8). Lo matan el trece de ʾĂdāř.
 
-La reina ʾÈstéř pide entonces una cosa más: un segundo día de combate en Shūshan, y los diez hijos «*colgados del poste*» (*Ester* 9:13). Ya están muertos. Se exponen sus cuerpos, como habían colgado a su padre. El rey lo concede, y así se hace (*Ester* 9:14).
+La reina [[ʾEster|ʾÈstéř]] pide entonces una cosa más: un segundo día de combate en [[Shushan|Shūshan]], y los diez hijos «*colgados del poste*» (*Ester* 9:13). Ya están muertos. Se exponen sus cuerpos, como habían colgado a su padre. El rey lo concede, y así se hace (*Ester* 9:14).
 
 ## Ver también
 

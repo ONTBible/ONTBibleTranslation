@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shimřī* / שִׁמְרִי) viene de *shāmař*, guardar, velar por algo.
 
 ## Puesto a la cabeza por su padre
 
-[[Ḥosah|Ḥosāh]] es un portero de la familia de Məřāřī. Tiene cuatro hijos. De costumbre, el primogénito pasa delante. Aquí no: «*no era primogénito, y su padre lo puso a la cabeza*» (*1 Crónicas* 26:10). ==Shimřī llega a ser jefe por la elección de su padre, y no por su nacimiento.== El texto no dice por qué lo prefirió Ḥosāh. Tampoco dice quién era el mayor, ni qué había sido de él.
+[[Ḥosah|Ḥosāh]] es un portero de la familia de [[Merari|Məřāřī]]. Tiene cuatro hijos. De costumbre, el primogénito pasa delante. Aquí no: «*no era primogénito, y su padre lo puso a la cabeza*» (*1 Crónicas* 26:10). ==Shimřī llega a ser jefe por la elección de su padre, y no por su nacimiento.== El texto no dice por qué lo prefirió [[Ḥosah|Ḥosāh]]. Tampoco dice quién era el mayor, ni qué había sido de él.
 
 ## Ver también
 

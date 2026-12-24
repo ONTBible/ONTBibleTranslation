@@ -7,13 +7,13 @@
 - *n*: clearly sounded: say *ee*, then *n*.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Miyyāmin* / מִיָּמִן): we do not really know what this name means. You can hear in it *yāmīn*, the right hand.
 
 ## The sixth turn
 
-Twenty-four groups of **kohănīm** share the service of the altar. The lot places Miyyāmin sixth (*1 Chronicles* 24:9). A quarter of the list is then written. His name is not lost. Among the chiefs of the **kohănīm** who come back from Bāvèl, we find a Miyyāmin (*Nehemiah* 12:5). He is not the same man, for centuries separate them. But a family can keep the name of its ancestor, and that is perhaps the case here.
+Twenty-four groups of **kohănīm** share the service of the altar. The lot places Miyyāmin sixth (*1 Chronicles* 24:9). A quarter of the list is then written. His name is not lost. Among the chiefs of the **kohănīm** who come back from [[Bavel|Bāvèl]], we find a Miyyāmin (*Nehemiah* 12:5). He is not the same man, for centuries separate them. But a family can keep the name of its ancestor, and that is perhaps the case here.
 
 ## The same name
 

@@ -8,13 +8,13 @@ The text does not give her name. It does not say that she came to be healed. She
 
 ## Straight
 
-Yéshūaʿ sees her and calls her: “*Woman, you are now untied from your weakness*” (*Luke* 13:12). He lays his hands on her. At once she straightens up, and she gives **kāvōd** to **ʾĔlohīm**: she says his greatness aloud.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sees her and calls her: “*Woman, you are now untied from your weakness*” (*Luke* 13:12). He lays his hands on her. At once she straightens up, and she gives **kāvōd** to **ʾĔlohīm**: she says his greatness aloud.
 
 ## They argue because of her
 
-The leader of the synagogue is angry. The Shabbāth is the day when people stop working. He attacks neither her nor Yéshūaʿ: he speaks to the crowd. There are six days for working, he says, come and be healed on those days.
+The leader of the synagogue is angry. The Shabbāth is the day when people stop working. He attacks neither her nor [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: he speaks to the crowd. There are six days for working, he says, come and be healed on those days.
 
-Yéshūaʿ answers that everyone unties his ox or his donkey, on that day too, to take it to drink. And she, “*a daughter of ʾAvřāhām, whom the accuser had bound eighteen years ago*”, should she not have been untied? (*Luke* 13:16). His opponents are ashamed, the crowd rejoices. The woman, on her feet, is not mentioned again.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers that everyone unties his ox or his donkey, on that day too, to take it to drink. And she, “*a daughter of [[ʾAvraham|ʾAvřāhām]], whom the accuser had bound eighteen years ago*”, should she not have been untied? (*Luke* 13:16). His opponents are ashamed, the crowd rejoices. The woman, on her feet, is not mentioned again.
 
 ## How we know this
 

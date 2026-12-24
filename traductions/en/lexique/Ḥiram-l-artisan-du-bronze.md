@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Ḥīřām* / חִירָם). It is probably a shortened form of the name ʾĂḥīřām. No meaning is certain. The **mèlèkh** of Tsoř, in the same period, is also called [[Ḥiram-roi-de-Tsor|Ḥīřām]].
+(*Ḥīřām* / חִירָם). It is probably a shortened form of the name ʾĂḥīřām. No meaning is certain. The **mèlèkh** of [[Tsor|Tsoř]], in the same period, is also called [[Ḥiram-roi-de-Tsor|Ḥīřām]].
 
 ## The son of a widow
 
-[[Shelomoh|Shəlomoh]] is building the house of **YHWH**. He brings Ḥīřām from Tsoř, a foreign city beside the sea. His father, a man of Tsoř, already worked bronze. His mother is a widow of the tribe of Naftālī (*1 Kings* 7:14). *2 Chronicles* 2:13 (2:14) connects her with the tribe of Dān; the two books do not agree.
+[[Shelomoh|Shəlomoh]] is building the house of **YHWH**. He brings Ḥīřām from [[Tsor|Tsoř]], a foreign city beside the sea. His father, a man of [[Tsor|Tsoř]], already worked bronze. His mother is a widow of the tribe of [[Naftali|Naftālī]] (*1 Kings* 7:14). *2 Chronicles* 2:13 (2:14) connects her with the tribe of [[Dan|Dān]]; the two books do not agree.
 
 He is “*filled with wisdom, with understanding and with knowledge*”, and all this knowledge is in his hands: he knows how to make any work of bronze.
 

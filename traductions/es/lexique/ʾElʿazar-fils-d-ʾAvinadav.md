@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר). El nombre significa «**ʾÉl** ha socorrido»: Dios ha venido en ayuda.
 
 ## El guardián del arca
 
-Los hombres de Qiřyath Yəʿāřīm instalan el arca, el cofre de **YHWH**, en la casa de su padre, [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]. Luego ponen aparte a ʾÈlʿāzāř, «*para guardar el arca de **YHWH***» (*1 Samuel* 7:1).
+Los hombres de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] instalan el arca, el cofre de **YHWH**, en la casa de su padre, [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]]. Luego ponen aparte a ʾÈlʿāzāř, «*para guardar el arca de **YHWH***» (*1 Samuel* 7:1).
 
-No se cuenta cómo cumplió esa tarea. El arca se queda allí al menos veinte años. Cuando Dāwid viene a buscarla, otros dos hijos de ʾĂvīnādāv conducen el carro. A ʾÈlʿāzāř no se le nombra.
+No se cuenta cómo cumplió esa tarea. El arca se queda allí al menos veinte años. Cuando [[Dawid|Dāwid]] viene a buscarla, otros dos hijos de [[ʾAvinadav-de-Qiryat-Yeʿarim|ʾĂvīnādāv]] conducen el carro. A ʾÈlʿāzāř no se le nombra.
 
 ## Ver también
 

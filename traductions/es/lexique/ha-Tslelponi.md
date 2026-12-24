@@ -7,13 +7,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*ha-Tslèlpōnī* / הַצְלֶלְפּוֹנִי). El nombre parece una pequeña oración: «¡da sombra, tú que te vuelves hacia mí!»
 
 ## La hermana a la que no olvidaron
 
-El versículo cita a tres hermanos, ligados a la ciudad de ʿÉtām, en Yəhūdāh: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], Yishmāʾ y Yidbāsh. Luego añade: «*y el **shém** de su hermana era ha-Tslèlpōnī*» (*1 Crónicas* 4:3).
+El versículo cita a tres hermanos, ligados a la ciudad de [[ʿEtam|ʿÉtām]], en [[Yehudah|Yəhūdāh]]: [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]], [[Yishmaʾ|Yishmāʾ]] y [[Yidbash|Yidbāsh]]. Luego añade: «*y el **shém** de su hermana era ha-Tslèlpōnī*» (*1 Crónicas* 4:3).
 
 En estas listas, las mujeres son raras. De ordinario, se las nombra como madres o como esposas. A ella se la nombra sin marido y sin hijos. El texto no da la razón.
 

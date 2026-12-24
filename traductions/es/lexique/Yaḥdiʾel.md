@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yaḥdīʾél* / יַחְדִּיאֵל). El nombre significa «**ʾÉl** da alegría». **ʾÉl** es el nombre de Dios en singular.
 
 ## El último de los siete jefes
 
-Yaḥdīʾél cierra la lista de los jefes de la media tribu de Mənashshèh que vive al oriente del Yařdén (*1 Crónicas* 5:24). Justo después de su nombre vienen los elogios, para los siete: hombres fuertes y conocidos.
+Yaḥdīʾél cierra la lista de los jefes de la media tribu de [[Menashsheh|Mənashshèh]] que vive al oriente del [[Yarden|Yařdén]] (*1 Crónicas* 5:24). Justo después de su nombre vienen los elogios, para los siete: hombres fuertes y conocidos.
 
-Lo que sigue es menos alegre que su nombre. ʾAshshūř se lleva al exilio a la media tribu, hasta el río de Gōzān (*1 Crónicas* 5:26). Nadie más se llama Yaḥdīʾél en la Biblia.
+Lo que sigue es menos alegre que su nombre. [[ʾAssur|ʾAshshūř]] se lleva al exilio a la media tribu, hasta el río de [[Gozan|Gōzān]] (*1 Crónicas* 5:26). Nadie más se llama Yaḥdīʾél en la Biblia.
 
 ## Cómo lo sabemos
 

@@ -10,7 +10,7 @@
 - *oo*: as in “moon”.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥilqiyyāhū* / חִלְקִיָּהוּ). The name means “my share is Yāh”. *Yāh* is a short form of **YHWH**.
 
@@ -24,13 +24,13 @@ These workers are not asked to account for the money. They work honestly, says t
 
 While the money is being taken out, Ḥilqiyyāhū comes across a book (*2 Chronicles* 34:14). He announces it to the scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]: “*I have found the book of the* tōřāh *in the house of **YHWH***” (*2 Kings* 22:8). The *tōřāh* is the teaching given by **YHWH**.
 
-The text does not say where this book was, nor how long it had been lost from sight. Shāfān reads it to the **mèlèkh**, who tears his clothes.
+The text does not say where this book was, nor how long it had been lost from sight. [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] reads it to the **mèlèkh**, who tears his clothes.
 
-Ḥilqiyyāhū then sets out at the head of five men to consult [[Ḥuldah|Ḥuldāh]], who carries the word of **YHWH** (*2 Kings* 22:14). So it is a woman of the city who tells the high **kohén** what **YHWH** thinks of all this.
+Ḥilqiyyāhū then sets out with four men to consult [[Ḥuldah|Ḥuldāh]], who carries the word of **YHWH** (*2 Kings* 22:14). So it is a woman of the city who tells the high **kohén** what **YHWH** thinks of all this.
 
 ## He empties the Temple
 
-The **mèlèkh** gives him a new order: to take out of the Temple all the objects made for Baʿal, for ʾĂshéřāh and for the army of the sky. Baʿal and ʾĂshéřāh are gods of the country, and the army of the sky is the sun, the moon and the stars. ==These objects were in the very house of **YHWH**.== They are burned outside the city, in the fields of the Qidřōn (*2 Kings* 23:4).
+The **mèlèkh** gives him a new order: to take out of the Temple all the objects made for [[Baʿal]], for [[ʾAsherah|ʾĂshéřāh]] and for the army of the sky. [[Baʿal]] and [[ʾAsherah|ʾĂshéřāh]] are gods of the country, and the army of the sky is the sun, the moon and the stars. ==These objects were in the very house of **YHWH**.== They are burned outside the city, in the fields of the [[Qidron|Qidřōn]] (*2 Kings* 23:4).
 
 Then a great feast of Pèsaḥ is celebrated. Ḥilqiyyāhū is named with two other men in charge of the house of **ʾĔlohīm**. The three of them give the **kohănīm** two thousand six hundred sheep and goats and three hundred cattle (*2 Chronicles* 35:8).
 
@@ -38,13 +38,13 @@ Then a great feast of Pèsaḥ is celebrated. Ḥilqiyyāhū is named with two o
 
 His father is called [[Shallum-fils-de-Tsadoq|Shallūm]] in one list (*1 Chronicles* 5:39 (6:13)), Məshullām in another (*1 Chronicles* 9:11). The two names look very much alike in Hebrew, and it is probably the same man.
 
-Among his descendants is ʿÈzřāʾ, the scribe who will come back from Bāvèl with the *tōřāh* (*Ezra* 7:1). The name of Ḥilqiyyāhū is in the list of his fathers.
+Among his descendants is [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], the scribe who will come back from [[Bavel|Bāvèl]] with the *tōřāh* (*Ezra* 7:1). The name of Ḥilqiyyāhū is in the list of his fathers.
 
 ## See also
 
 House: [[Shallum-fils-de-Tsadoq|Shallūm]], the father.
 
-Children: [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]] and [[Gemaryah|Gəmařyāh]].
+Son: [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]].
 
 ## The same name
 

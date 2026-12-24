@@ -7,7 +7,7 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Shāfān* / שָׁפָן). The name is that of an animal, the hyrax: a creature the size of a rabbit, which lives in groups among the rocks.
 
@@ -15,7 +15,7 @@
 
 Shāfān appears here only to say whose son [[Yaʾazanyahu|Yaʾăzanyāhū]] is. This son is burning incense before carved images, in a dark room of the temple (*Ezekiel* 8:11).
 
-A well-known [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] had lived one generation earlier: the secretary of the **mèlèkh** Yoʾshiyyāhū, the man who had read to him the book of the *tōřāh* found in the temple (*2 Kings* 22:8-10). Yaʾăzanyāhū may be his son. The text does not say.
+A well-known [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] had lived one generation earlier: the secretary of the **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], the man who had read to him the book of the *tōřāh* found in the temple (*2 Kings* 22:8-10). [[Yaʾazanyahu|Yaʾăzanyāhū]] may be his son. The text does not say.
 
 ## See also
 

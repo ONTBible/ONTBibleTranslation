@@ -9,13 +9,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) means “Yāh has taken account”. *Yāh* is a short form of **YHWH**.
 
 ## The grandfather of the man in charge
 
-When Yəřūshālayim is peopled again, a man of Léwī named [[ʿUzzi-fils-de-Bani|ʿUzzī]] directs the other Ləwiyyim of the city. Ḥăshavyāh is his grandfather (*Nehemiah* 11:22). The family has sung since the time of Dāwid: it descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. [[Ḥashavyah-fils-de-Bunni|Another Ḥăshavyāh]] appears seven verses earlier, also among the Ləwiyyim (*Nehemiah* 11:15). But his father is called Būnnī, not Mattanyāh.
+When [[Yerushalayim|Yəřūshālayim]] is peopled again, a man of [[Lewi|Léwī]] named [[ʿUzzi-fils-de-Bani|ʿUzzī]] directs the other [[Lewi|Ləwiyyim]] of the city. Ḥăshavyāh is his grandfather (*Nehemiah* 11:22). The family has sung since the time of [[Dawid|Dāwid]]: it descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. [[Ḥashavyah-fils-de-Bunni|Another Ḥăshavyāh]] appears seven verses earlier, also among the [[Lewi|Ləwiyyim]] (*Nehemiah* 11:15). But his father is called [[Bunni-pere-de-Ḥashavyah|Būnnī]], not [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]].
 
 ## See also
 

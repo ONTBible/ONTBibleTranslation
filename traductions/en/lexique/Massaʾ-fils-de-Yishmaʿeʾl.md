@@ -7,7 +7,7 @@
 - *ʾ*: written, but not heard here.
 - *ss*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Massāʾ* / מַשָּׂא). The same word means “load, burden”. It is also used for a grave word that a **nāvīʾ** must carry.
 
@@ -15,7 +15,7 @@
 
 Massāʾ is the seventh son of [[Yishmaʿeʾl|Yishmāʿéʾl]] (*Genesis* 25:14). He gives his name to a people and to its country.
 
-A page of *Proverbs* may come from there. It opens with Ləmūʾél, a **mèlèkh** whose mother is teaching him a lesson (*Proverbs* 31:1). The word *massāʾ* follows at once. One can read “Ləmūʾél, **mèlèkh** of Massāʾ”, or else “Ləmūʾél, **mèlèkh**: a grave word”. The Hebrew allows both.
+A page of *Proverbs* may come from there. It opens with [[Lemuʾel|Ləmūʾél]], a **mèlèkh** whose mother is teaching him a lesson (*Proverbs* 31:1). The word *massāʾ* follows at once. One can read “[[Lemuʾel|Ləmūʾél]], **mèlèkh** of Massāʾ”, or else “[[Lemuʾel|Ləmūʾél]], **mèlèkh**: a grave word”. The Hebrew allows both.
 
 ## See also
 

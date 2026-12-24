@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 *Kənaʿan* (*Kənaʿan* / כְּנַעַן) es el nombre de un hombre, y luego el de todo un país. ==Su origen no se conoce con certeza.== Se ha propuesto «el país bajo», o el color púrpura, que se fabricaba en esa costa.
 
-Un oído hebreo oye otra cosa: el verbo *kānaʿ* (*kānaʿ* / כָּנַע), ==doblegarse, quedar sometido==. *Jueces* 4:23 pone seguidas las dos palabras: **ʾĔlohīm** «*doblegó a Yāvīn, el rey de Kənaʿan*». Es un eco, no el origen del nombre.
+Un oído hebreo oye otra cosa: el verbo *kānaʿ* (*kānaʿ* / כָּנַע), ==doblegarse, quedar sometido==. *Jueces* 4:23 pone seguidas las dos palabras: **ʾĔlohīm** «*doblegó a [[Yavin-maître-de-Siseraʾ|Yāvīn]], el rey de Kənaʿan*». Es un eco, no el origen del nombre.
 
-El nombre es antiguo. Se lo lee en cartas enviadas al rey de Egipto más de mil trescientos años antes de nuestra era, bajo la forma *Kinaḫḫi*.
+El nombre es antiguo. Se lo lee en cartas enviadas al rey de [[Mitsrayim|Mitsřayim]] más de mil trescientos años antes de nuestra era, bajo la forma *Kinaḫḫi*.
 
 ## El que carga con la palabra
 
@@ -36,7 +36,7 @@ Es después el nombre del país, y es así como más se lo encuentra. [[ʾAvraha
 
 ## Un pueblo de comerciantes
 
-La gente de la costa comerciaba mucho. El nombre acabó por significar ==«comerciante»==. Cuando *Sofonías* 1:11 escribe «*todo el pueblo de Kənaʿan ha sido aniquilado*», habla de los comerciantes de Yəřūshālayim.
+La gente de la costa comerciaba mucho. El nombre acabó por significar ==«comerciante»==. Cuando *Sofonías* 1:11 escribe «*todo el pueblo de Kənaʿan ha sido aniquilado*», habla de los comerciantes de [[Yerushalayim|Yəřūshālayim]].
 
 ## Ver también
 

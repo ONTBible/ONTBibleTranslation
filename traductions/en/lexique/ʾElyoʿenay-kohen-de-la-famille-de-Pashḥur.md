@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) means “toward **YHWH**, my eyes”: I look toward him. *Yō*, in the middle of the name, is a short form of **YHWH**.
 
@@ -15,7 +15,7 @@
 
 Of all the families of **kohănīm**, that of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] has the most men married to foreign women: six. ʾÈlyōʿénay opens the line, ahead of [[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|Maʿăséyāh]] (*Ezra* 10:22).
 
-Five verses further on, another [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] is on the list. He is not a **kohén**: he is of the family of Zattūʾ (*Ezra* 10:27).
+Five verses further on, another [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlyōʿénay]] is on the list. He is not a **kohén**: he is of the family of [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] (*Ezra* 10:27).
 
 ## The same name
 

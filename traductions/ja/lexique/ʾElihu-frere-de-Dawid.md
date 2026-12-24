@@ -1,0 +1,40 @@
+# ʾĔlīhū、Dāwidの兄弟
+
+## 発音
+
+*ʾe-li-HU* — *HU*を強く発音します。
+
+- *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
+- *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
+- *u*：「ウ」。ふだんの「ウ」よりも唇を丸くすぼめ、前に突き出します。
+
+## **Shém**（名）
+
+(*ʾĔlīhū* / אֱלִיהוּ)は「彼はわたしの神だ」という意味です。
+
+## ほかでは見つからない兄弟
+
+[[Yehudah|Yəhūdāh]]の部族の長はʾĔlīhūといいます。「[[Dawid|Dāwid]]*の兄弟の一人*」です（*歴代誌上* 27:18）。ところが同じ書は、[[Dawid|Dāwid]]の父[[Yishai|Yishay]]の息子たちの名を挙げていて、そこにʾĔlīhūはいません（*歴代誌上* 2:13-15）。長子の名は[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]です。二つの名は似ていて、その人かもしれません。けれども*サムエル記上* 16:10-11は息子を八人と数え、一覧は七人の名しか挙げていません。ʾĔlīhūは八人目なのかもしれません。本文は決めていません。
+
+## あわせて読む
+
+兄弟：[[Dawid|Dāwid]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[ʾElihu-fils-de-Shemaʿyah|ʾĔlīhū、Shəmaʿyāhの息子]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֱלִיהוּの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、453番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · אֱלִיהוּ
+
+この名を持つ人は何人もいます。453番は、その全員に共通の番号です。

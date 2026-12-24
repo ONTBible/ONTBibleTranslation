@@ -6,21 +6,21 @@
 
 - *kk*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Zakkay* / זַכַּי | *Zakkhaios* / Ζακχαῖος). The Greek writes out a Hebrew name that means “pure”, from a verb that means to be clean. [[Zakkay-ancêtre-d-une-famille-du-premier-retour|Another Zakkay]] is the ancestor of a family that came back from Bāvèl.
+(*Zakkay* / זַכַּי | *Zakkhaios* / Ζακχαῖος). The Greek writes out a Hebrew name that means “pure”, from a verb that means to be clean. [[Zakkay-ancêtre-d-une-famille-du-premier-retour|Another Zakkay]] is the ancestor of a family that came back from [[Bavel|Bāvèl]].
 
 ## A rich man in a tree
 
-Zakkay lives in Yəřīḥō. He is a chief tax collector, and he is rich (*Luke* 19:2). He wants to see who [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is, but the crowd prevents him, for he is short.
+Zakkay lives in [[Yeriḥo|Yəřīḥō]]. He is a chief tax collector, and he is rich (*Luke* 19:2). He wants to see who [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is, but the crowd prevents him, for he is short.
 
-So he runs ahead and climbs a sycamore, at the side of the road. Yéshūaʿ arrives, looks up and calls him by his name: “*Zakkay, hurry and come down. Today, I must stay in your house*” (*Luke* 19:5). He comes down quickly and welcomes him with joy.
+So he runs ahead and climbs a sycamore, at the side of the road. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrives, looks up and calls him by his name: “*Zakkay, hurry and come down. Today, I must stay in your house*” (*Luke* 19:5). He comes down quickly and welcomes him with joy.
 
 ## Half of his possessions
 
-Everyone grumbles. Those who collected the tax were looked down on, and were suspected of taking too much. Yéshūaʿ is going to stay with a man like that!
+Everyone grumbles. Those who collected the tax were looked down on, and were suspected of taking too much. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is going to stay with a man like that!
 
-Zakkay stands and says: “*See, Lord, half of my possessions, I give to the poor. And if I have taken anything unjustly from anyone, I give him back four times as much*” (*Luke* 19:8). Yéshūaʿ declares that salvation has come to this house today, for he too is “*a son of ʾAvřāhām*” (*Luke* 19:9).
+Zakkay stands and says: “*See, Lord, half of my possessions, I give to the poor. And if I have taken anything unjustly from anyone, I give him back four times as much*” (*Luke* 19:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] declares that salvation has come to this house today, for he too is “*a son of [[ʾAvraham|ʾAvřāhām]]*” (*Luke* 19:9).
 
 ## The same name
 

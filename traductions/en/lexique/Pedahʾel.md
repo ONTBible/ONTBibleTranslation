@@ -8,7 +8,7 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Pədahʾél* / פְּדַהְאֵל). The name means “**ʾÉl** has redeemed”: God has paid to set free.
 
@@ -16,7 +16,7 @@
 
 Pədahʾél, son of [[ʿAmmihud-pere-de-Pedahʾel|ʿAmmīhūd]], is the last of the ten leaders appointed. He represents [[Naftali|Naftālī]] (*Numbers* 34:28).
 
-The next verse sums up their task: “*These are the ones whom **YHWH** ordered to share out the inheritance to the sons of Yisřāʾél, in the land of Kənaʿan*” (*Numbers* 34:29). When the lots are drawn, Naftālī's will also come out toward the end, second to last (*Joshua* 19:32).
+The next verse sums up their task: “*These are the ones whom **YHWH** ordered to share out the inheritance to the sons of [[Yisraʾel|Yisřāʾél]], in the land of [[Kenaʿan|Kənaʿan]]*” (*Numbers* 34:29). When the lots are drawn, [[Naftali|Naftālī]]'s will also come out toward the end, second to last (*Joshua* 19:32).
 
 ## See also
 

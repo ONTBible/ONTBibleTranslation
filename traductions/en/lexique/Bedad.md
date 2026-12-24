@@ -7,13 +7,13 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Bədad* / בְּדַד). The name resembles the word *bādād*, “alone”, “apart”. That may be its meaning.
 
 ## The father of the victor
 
-Bədad is the father of [[Hadad-fils-de-Bedad|Hădad]], the fourth **mèlèkh** of ʾĔdōm, the one who defeated Midyān (*Genesis* 36:35). In Hebrew, father and son have almost the same name: in *Hădad bèn Bədad*, only one letter changes.
+Bədad is the father of [[Hadad-fils-de-Bedad|Hădad]], the fourth **mèlèkh** of [[ʾEdom|ʾĔdōm]], the one who defeated [[Midyan|Midyān]] (*Genesis* 36:35). In Hebrew, father and son have almost the same name: in [[Hadad-fils-de-Bedad|Hădad]] *bèn Bədad*, only one letter changes.
 
 The list does not put him among the kings. The throne passed to his son at the death of [[Ḥusham|Ḥushām]], a man from another region. *1 Chronicles* 1:46 repeats the verse.
 

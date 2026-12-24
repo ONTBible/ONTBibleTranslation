@@ -8,13 +8,13 @@
 - *w*: as in “week”, with rounded lips.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿAzmāwèth* / עַזְמָוֶת). We do not know for certain what this name means. You can recognize *māwèth*, “death”, in it.
 
 ## The key to the treasures
 
-ʿAzmāwèth, son of [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], is the first of the twelve men who manage Dāwid's goods. He is in charge of the “*treasures of the **mèlèkh***” (*1 Chronicles* 27:25). A second keeper, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], looks after the storerooms that are outside the capital, in the fields, the towns, the villages and the towers. So ʿAzmāwèth probably keeps those of Yəřūshālayim.
+ʿAzmāwèth, son of [[ʿAdiʾel-pere-de-ʿAzmawet|ʿĂdīʾél]], is the first of the twelve men who manage [[Dawid|Dāwid]]'s goods. He is in charge of the “*treasures of the **mèlèkh***” (*1 Chronicles* 27:25). A second keeper, [[Yehonatan-fils-de-ʿUzziyyahu|Yəhōnāthān]], looks after the storerooms that are outside the capital, in the fields, the towns, the villages and the towers. So ʿAzmāwèth probably keeps those of [[Yerushalayim|Yəřūshālayim]].
 
 ## See also
 

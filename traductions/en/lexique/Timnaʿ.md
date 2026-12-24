@@ -7,19 +7,19 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Timnāʿ* / תִּמְנָע). We do not know what this name means.
 
 ## ʾĔlīfaz's concubine
 
-Timnāʿ lives in the land of Séʿīř, where [[ʾEdom|ʿÉsāw]] came to settle. The eldest son of ʿÉsāw, [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], takes her as a concubine: a woman of lower rank in the house.
+Timnāʿ lives in the land of [[Seʿir|Séʿīř]], where [[ʿEsaw|ʿÉsāw]] came to settle. The eldest son of [[ʿEsaw|ʿÉsāw]], [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], takes her as a concubine: a woman of lower rank in the house.
 
-She gives him a son, [[ʿAmaleq|ʿĂmāléq]] (*Genesis* 36:12). The list stops on purpose to say so, although it does not mention the mother of the other sons. A people will bear this child's name, and that people will make war on Yisřāʾél as soon as it comes out of Mitsřayim (*Exodus* 17:8).
+She gives him a son, [[ʿAmaleq|ʿĂmāléq]] (*Genesis* 36:12). The list stops on purpose to say so, although it does not mention the mother of the other sons. A people will bear this child's name, and that people will make war on [[Yisraʾel|Yisřāʾél]] as soon as it comes out of [[Mitsrayim|Mitsřayim]] (*Exodus* 17:8).
 
 ## Lōtān's sister
 
-Ten verses later, we learn where she comes from: “*the sister of Lōtān was Timnāʿ*” (*Genesis* 36:22). [[Lotan|Lōtān]] is the first of the sons of Séʿīř, the Ḥořī, who lived in the land before ʿÉsāw.
+Ten verses later, we learn where she comes from: “*the sister of [[Lotan|Lōtān]] was Timnāʿ*” (*Genesis* 36:22). [[Lotan|Lōtān]] is the first of the sons of [[Seʿir|Séʿīř]], the [[Ḥorim|Ḥořī]], who lived in the land before [[ʿEsaw|ʿÉsāw]].
 
 Timnāʿ is therefore a daughter of the old inhabitants, who entered the family of the newcomers.
 

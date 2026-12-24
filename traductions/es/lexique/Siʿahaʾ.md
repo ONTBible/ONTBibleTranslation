@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Sīʿăhāʾ* / סִיעֲהָא): no se sabe qué significa este nombre.
 
 ## Una letra menos en Nehemías
 
-*Esdras* escribe Sīʿăhāʾ (*Esdras* 2:44). *Nehemías*, que copia la misma lista, escribe Sīʿāʾ, sin la ה (*Nehemías* 7:47). Es la misma familia, en el mismo lugar, entre [[Qeros|Qéřos]] y [[Padon|Pādōn]]. Forma parte de los *nəthīnīm*, los servidores asignados al templo. Al final de la lista se da el número de todos esos servidores, con los descendientes de los de Shəlomoh: 392 (*Esdras* 2:58).
+*Esdras* escribe Sīʿăhāʾ (*Esdras* 2:44). *Nehemías*, que copia la misma lista, escribe Sīʿāʾ, sin la ה (*Nehemías* 7:47). Es la misma familia, en el mismo lugar, entre [[Qeros|Qéřos]] y [[Padon|Pādōn]]. Forma parte de los [[Netinim|nəthīnīm]], los servidores asignados al templo. Al final de la lista se da el número de todos esos servidores, con los descendientes de los de [[Shelomoh|Shəlomoh]]: 392 (*Esdras* 2:58).
 
 ## Cómo lo sabemos
 

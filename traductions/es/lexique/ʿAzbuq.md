@@ -8,13 +8,13 @@
 - *u*: como en «luna».
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 
-## El shém
+## El **Shém**
 
 (*ʿAzbūq* / עַזְבּוּק): no se sabe qué significa este nombre.
 
 ## El padre del otro Nəḥèmyāh
 
-El libro de Nehemías habla mucho de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], hijo de Ḥăkhalyāh, que dirige las obras. Ahora bien, uno de los jefes que reparan la muralla lleva el mismo nombre. Para que no se los confunda, el versículo da su padre: «*[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]], hijo de ʿAzbūq*» (*Nehemías* 3:16). A ʿAzbūq solo se lo nombra en ese lugar. No se sabe nada de su vida.
+El libro de Nehemías habla mucho de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], hijo de [[Ḥakhalyah|Ḥăkhalyāh]], que dirige las obras. Ahora bien, uno de los jefes que reparan la muralla lleva el mismo nombre. Para que no se los confunda, el versículo da su padre: «[[Neḥemyah-fils-de-ʿAzbuq|Nəḥèmyāh]]*, hijo de ʿAzbūq*» (*Nehemías* 3:16). A ʿAzbūq solo se lo nombra en ese lugar. No se sabe nada de su vida.
 
 ## Ver también
 

@@ -6,13 +6,13 @@
 
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Amplias* / Ἀμπλίας) es un nombre latino escrito a la griega. Es la forma corta de Ampliatos, «agrandado». Según las ediciones del texto griego, se lee una o la otra.
 
 ## Una línea para él solo
 
-En la larga serie de saludos que cierra la carta a Rōmē, Amplias tiene derecho a un versículo entero, muy corto: «*Saluden a Ampliatos, mi amado en el Señor*» (*Romanos* 16:8). Shāʾūl no dice ni de dónde lo conoce, ni qué hace. Viene después de [[Andronikos]] y [[Iounia|Iounias]]. Ningún otro pasaje habla de él.
+En la larga serie de saludos que cierra la carta a [[Rome|Rōmē]], Amplias tiene derecho a un versículo entero, muy corto: «*Saluden a Ampliatos, mi amado en el Señor*» (*Romanos* 16:8). [[Shaʾul-de-Tarsos|Shāʾūl]] no dice ni de dónde lo conoce, ni qué hace. Viene después de [[Andronikos]] y [[Iounia|Iounias]]. Ningún otro pasaje habla de él.
 
 ## Cómo lo sabemos
 

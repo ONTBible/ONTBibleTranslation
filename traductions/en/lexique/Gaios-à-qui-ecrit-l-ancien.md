@@ -7,7 +7,7 @@
 - *g*: always hard, as in “garden”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Gaios* / Γάϊος). It is a very common Latin name, written the Greek way. We do not know what it means.
 

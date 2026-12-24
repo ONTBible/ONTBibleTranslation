@@ -7,13 +7,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yōqīm* / יוֹקִים). El nombre significa «**YHWH** levanta», pone en pie.
 
 ## En una casa de gente de oficio
 
-Yōqīm está colocado entre los hijos de [[Shelah|Shélāh]]. Abre un versículo donde se suceden unos hombres, una aldea, Kozévāʾ, y un recuerdo de Mōʾāv (*1 Crónicas* 4:22). A su alrededor, la familia trabaja con las manos. Unos tejen el lino fino. Otros «*son los alfareros*», y viven cerca del **mèlèkh**, el rey, para su obra (*1 Crónicas* 4:21-23). El oficio de Yōqīm, en cambio, no se indica.
+Yōqīm está colocado entre los hijos de [[Shelah|Shélāh]]. Abre un versículo donde se suceden unos hombres, una aldea, [[Kozevaʾ|Kozévāʾ]], y un recuerdo de [[Moʾav|Mōʾāv]] (*1 Crónicas* 4:22). A su alrededor, la familia trabaja con las manos. Unos tejen el lino fino. Otros «*son los alfareros*», y viven cerca del **mèlèkh**, el rey, para su obra (*1 Crónicas* 4:21-23). El oficio de Yōqīm, en cambio, no se indica.
 
 ## Ver también
 

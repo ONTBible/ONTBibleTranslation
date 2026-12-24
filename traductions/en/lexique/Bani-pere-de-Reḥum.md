@@ -4,13 +4,13 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי) may come from the verb *bānāh*, to build.
 
 ## A son among the Ləwiyyim
 
-The Ləwiyyim, the men of the tribe of Léwī, help the **kohănīm** at the Temple. They too come to repair the wall of Yəřūshālayim. The first named is [[Reḥum-fils-de-Bani|Řəḥūm]], son of Bānī (*Nehemiah* 3:17). Many men are called Bānī in those years. [[Bani-qui-explique-la-torah|One of them]] explains the Tōřāh to the people (*Nehemiah* 8:7). It may be the same one, but nothing proves it.
+The [[Lewi|Ləwiyyim]], the men of the tribe of [[Lewi|Léwī]], help the **kohănīm** at the Temple. They too come to repair the wall of [[Yerushalayim|Yəřūshālayim]]. The first named is [[Reḥum-fils-de-Bani|Řəḥūm]], son of Bānī (*Nehemiah* 3:17). Many men are called Bānī in those years. [[Bani-qui-explique-la-torah|One of them]] explains the Tōřāh to the people (*Nehemiah* 8:7). It may be the same one, but nothing proves it.
 
 ## See also
 

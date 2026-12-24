@@ -4,15 +4,15 @@
 
 *pahl-TEE* — the stress is on *TEE*.
 
-## The shém
+## The **Shém**
 
 (*Paltī* / פַּלְטִי). The name comes from the verb *pālat*, to escape, to be put out of danger.
 
 ## Sent by Binyāmin
 
-Paltī represents the tribe of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] among the twelve men who explore Kənaʿan (*Numbers* 13:9).
+Paltī represents the tribe of [[Binyamin|Binyāmin]] among the twelve men who explore [[Kenaʿan|Kənaʿan]] (*Numbers* 13:9).
 
-Back in the camp, Kālév proposes going up at once to take the land. Those who went with him answer: “*We will not be able to go up against this people, for it is stronger than we are*” (*Numbers* 13:31). Paltī is one of them. Another [[Palti-fils-de-Layish|Paltī]], in the time of Shāʾūl, will be Mīkhal's husband for a while.
+Back in the camp, [[Kalev|Kālév]] proposes going up at once to take the land. Those who went with him answer: “*We will not be able to go up against this people, for it is stronger than we are*” (*Numbers* 13:31). Paltī is one of them. Another [[Palti-fils-de-Layish|Paltī]], in the time of [[Shaʾul-fils-de-Qish|Shāʾūl]], will be [[Mikhal|Mīkhal]]'s husband for a while.
 
 ## See also
 

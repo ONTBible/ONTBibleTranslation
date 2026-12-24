@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Gilʿād* / גִּלְעָד) — ==la etimología se discute==. Circulan dos explicaciones:
 
@@ -17,7 +17,7 @@
 
 ## El país
 
-Un país alto ==al oriente del [[Yařdén]]==, a un lado y otro del Yabboq. *Shīř ha-Shīřīm* compara una cabellera con las cabras que bajan de él (*Cantar de los Cantares* 4:1). Por el septentrión, toca el [[Bāshān]]. Es ==un país de ganado==, dice el texto (*Números* 32:1). [[Reʾuven|Řəʾūvén]] y Gad, que tienen rebaños numerosos, se lo piden a [[Moshèh]] en vez de pasar el río; la media tribu de [[Menashsheh|Mənashshèh]] se instala también allí.
+Un país alto ==al oriente del [[Yařdén]]==, a un lado y otro del [[Yabboq]]. *Shīř ha-Shīřīm* compara una cabellera con las cabras que bajan de él (*Cantar de los Cantares* 4:1). Por el septentrión, toca el [[Bāshān]]. Es ==un país de ganado==, dice el texto (*Números* 32:1). [[Reʾuven|Řəʾūvén]] y Gad, que tienen rebaños numerosos, se lo piden a [[Moshèh]] en vez de pasar el río; la media tribu de [[Menashsheh|Mənashshèh]] se instala también allí.
 
 ## El montón-testigo
 
@@ -25,11 +25,11 @@ La primera vez que el corpus nombra la montaña de Gilʿād (*Génesis* 31:21), 
 
 ## El bálsamo
 
-Gilʿād es también ==el país del bálsamo==, el *tsŏřī* (*tsŏřī* / צֳרִי), una resina que cura. Los mercaderes que comprarán a Yōséf llegan de Gilʿād, con los camellos cargados de *tsŏřī*, y bajan hacia [[Mitsřayim]] (*Génesis* 37:25). De ahí la pregunta de [[Yirmeyahu|Yiřməyāhū]] ante la herida de su pueblo: «¿no hay *tsŏřī* en Gilʿād? ¿no hay allí médico?» (*Jeremías* 8:22). El versículo continúa: ¿por qué entonces ==no sube la curación==?
+Gilʿād es también ==el país del bálsamo==, el *tsŏřī* (*tsŏřī* / צֳרִי), una resina que cura. Los mercaderes que comprarán a [[Yosef-fils-de-Yaʿaqov|Yōséf]] llegan de Gilʿād, con los camellos cargados de *tsŏřī*, y bajan hacia [[Mitsřayim]] (*Génesis* 37:25). De ahí la pregunta de [[Yirmeyahu|Yiřməyāhū]] ante la herida de su pueblo: «¿no hay *tsŏřī* en Gilʿād? ¿no hay allí médico?» (*Jeremías* 8:22). El versículo continúa: ¿por qué entonces ==no sube la curación==?
 
 ## Los que vienen de allí
 
-Tres hombres, por lo menos, vienen de ese país del otro lado del río. Yiftāḥ el Gilʿādī, hijo de una *zōnāh*, echado por sus hermanos y vuelto a llamar por los ancianos de Gilʿād (*Jueces* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, que ejerce la función de **shofét** (*Jueces* 10:3). Y [[ʾÉliyyāhū]] el Tishbī, ==uno de los residentes de Gilʿād== — *toshāv*, el que habita un lugar sin tener tierra en él —, que se planta ante [[ʾAḥʾāv]] sin que el relato lo haya presentado (*1 Reyes* 17:1).
+Tres hombres, por lo menos, vienen de ese país del otro lado del río. [[Yiftaḥ|Yiftāḥ]] el Gilʿādī, hijo de una *zōnāh*, echado por sus hermanos y vuelto a llamar por los ancianos de Gilʿād (*Jueces* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, que ejerce la función de **shofét** (*Jueces* 10:3). Y [[ʾÉliyyāhū]] el [[Tishbi|Tishbī]], ==uno de los residentes de Gilʿād== — *toshāv*, el que habita un lugar sin tener tierra en él —, que se planta ante [[ʾAḥʾāv]] sin que el relato lo haya presentado (*1 Reyes* 17:1).
 
 ## Ver también
 

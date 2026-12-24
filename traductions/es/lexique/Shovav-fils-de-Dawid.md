@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Shōvāv* / שׁוֹבָב). La misma palabra significa «rebelde», el que se aparta. *Jeremías* 3:14 la emplea así. No se sabe por qué un niño habría recibido este nombre.
 
 ## Nacido en Yəřūshālayim
 
-Las listas de los hijos de [[Dawid|Dāwid]] nacidos en Yəřūshālayim ponen siempre a Shōvāv en segundo lugar, entre Shammūaʿ y Nāthān (*2 Samuel* 5:14). Según *1 Crónicas* 3:5, su madre es [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Es, pues, hermano de Shəlomoh, de padre y de madre.
+Las listas de los hijos de [[Dawid|Dāwid]] nacidos en [[Yerushalayim|Yəřūshālayim]] ponen siempre a Shōvāv en segundo lugar, entre [[Shammuaʿ-fils-de-Dawid|Shammūaʿ]] y [[Natan-fils-de-Dawid|Nāthān]] (*2 Samuel* 5:14). Según *1 Crónicas* 3:5, su madre es [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Es, pues, hermano de [[Shelomoh|Shəlomoh]], de padre y de madre.
 
 Los libros no han guardado ningún recuerdo de su vida.
 

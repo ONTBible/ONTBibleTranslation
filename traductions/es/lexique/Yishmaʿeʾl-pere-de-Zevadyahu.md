@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yishmāʿéʾl* / יִשְׁמָעֵאל) significa «**ʾÉl** oye». **ʾÉl** es el nombre de Dios en singular.
 
 ## El padre de un alto responsable
 
-Su nombre sirve para presentar a su hijo, [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]. El **mèlèkh** Yəhōshāfāt acaba de instalar un tribunal en Yəřūshālayim. Confía a Zəvadyāhū, «*hijo de Yishmāʿéʾl*», los asuntos que tocan al **mèlèkh** (*2 Crónicas* 19:11).
+Su nombre sirve para presentar a su hijo, [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]]. El **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] acaba de instalar un tribunal en [[Yerushalayim|Yəřūshālayim]]. Confía a [[Zevadyahu-fils-de-Yishmaʿeʾl|Zəvadyāhū]], «*hijo de Yishmāʿéʾl*», los asuntos que tocan al **mèlèkh** (*2 Crónicas* 19:11).
 
-La familia cuenta, pues, en [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Pero no se sabe nada más de este padre. Lleva el mismo nombre que el primer hijo de ʾAvřāhām, el que Hāgāř trajo al mundo (*Génesis* 16:15).
+La familia cuenta, pues, en [[Yehudah|Yəhūdāh]]. Pero no se sabe nada más de este padre. Lleva el mismo nombre que el primer hijo de [[ʾAvraham|ʾAvřāhām]], el que [[Hagar|Hāgāř]] trajo al mundo (*Génesis* 16:15).
 
 ## Ver también
 

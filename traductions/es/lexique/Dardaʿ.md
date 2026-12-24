@@ -7,7 +7,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Dařdaʿ* / דַּרְדַּע). No se sabe qué significa este nombre.
 
@@ -15,7 +15,7 @@
 
 Dařdaʿ es el último de los cuatro sabios a los que [[Shelomoh|Shəlomoh]] superó. Junto con [[Kalkol-fils-de-Maḥol|Kalkol]], se lo llama hijo de [[Maḥol|Māḥōl]] (*1 Reyes* 5:11 (4:31)).
 
-*1 Crónicas* 2:6 da una lista casi igual: ʾÉthān, Hémān, Kalkol y Dāřaʿ. Pero allí son hijos de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], y el último nombre tiene una letra menos. Es probablemente el mismo hombre bajo dos formas de su nombre. En cuanto al padre, los dos libros no concuerdan.
+*1 Crónicas* 2:6 da una lista casi igual: [[ʾEtan-fils-de-Zeraḥ|ʾÉthān]], [[Heman-fils-de-Zeraḥ|Hémān]], [[Kalkol-fils-de-Zeraḥ|Kalkol]] y [[Daraʿ|Dāřaʿ]]. Pero allí son hijos de [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], y el último nombre tiene una letra menos. Es probablemente el mismo hombre bajo dos formas de su nombre. En cuanto al padre, los dos libros no concuerdan.
 
 ## Ver también
 

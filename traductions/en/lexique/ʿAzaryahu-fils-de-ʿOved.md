@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## Dāwid's spears
 
-Of the five commanders who help [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], two are called ʿĂzařyāhū. They are told apart by their fathers: [[ʿAzaryahu-fils-de-Yeroḥam|the first]] is the son of Yəřoḥām, this one is the son of [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Chronicles* 23:1).
+Of the five commanders who help [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], two are called ʿĂzařyāhū. They are told apart by their fathers: [[ʿAzaryahu-fils-de-Yeroḥam|the first]] is the son of [[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]], this one is the son of [[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]] (*2 Chronicles* 23:1).
 
-When the day comes, the **kohén** Yəhōyādāʿ hands these commanders weapons kept in the Temple: spears and shields “*of the **mèlèkh** Dāwid*” (*2 Chronicles* 23:9). It is with them that a boy of seven, Yōʾāsh, is protected while he is being made **mèlèkh**.
+When the day comes, the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] hands these commanders weapons kept in the Temple: spears and shields “*of the **mèlèkh** [[Dawid|Dāwid]]*” (*2 Chronicles* 23:9). It is with them that a boy of seven, [[Yoʾash|Yōʾāsh]], is protected while he is being made **mèlèkh**.
 
 ## See also
 

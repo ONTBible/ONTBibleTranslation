@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂnāyāh* / עֲנָיָה) significa «Yāh ha respondido», de *ʿānāh*, responder. Yāh es una forma corta de **YHWH**.
 
 ## Como un solo hombre
 
-El primer día del séptimo mes, todo el pueblo se reúne «*como un solo hombre*» en la plaza, delante de la Puerta de las Aguas, en Yəřūshālayim (*Nehemías* 8:1). Pide a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] que traiga el libro de la *tōřāh* de Moshèh.
+El primer día del séptimo mes, todo el pueblo se reúne «*como un solo hombre*» en la plaza, delante de la Puerta de las Aguas, en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 8:1). Pide a [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] que traiga el libro de la *tōřāh* de [[Mosheh|Moshèh]].
 
-ʿÈzřāʾ sube a una tarima de madera. ʿĂnāyāh está de pie a su derecha, el tercero de seis hombres (*Nehemías* 8:4). El texto no dice ni su oficio ni su familia. Un [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]], jefe del pueblo, sella después el compromiso común; quizá sea él.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sube a una tarima de madera. ʿĂnāyāh está de pie a su derecha, el tercero de seis hombres (*Nehemías* 8:4). El texto no dice ni su oficio ni su familia. Un [[ʿAnayah-chef-du-peuple-sous-Neḥemyah|ʿĂnāyāh]], jefe del pueblo, sella después el compromiso común; quizá sea él.
 
 ## El mismo nombre
 

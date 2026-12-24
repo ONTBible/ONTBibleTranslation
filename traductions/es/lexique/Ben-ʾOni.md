@@ -7,7 +7,7 @@
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*Bèn-ʾŌnī* / בֶּן־אוֹנִי) — *bén*, el hijo, y *ʾōnī*. ==Y esta segunda palabra tiene dos lecturas==, que las letras no permiten separar.
 
@@ -21,7 +21,7 @@
 
 El nombre solo vive ==el tiempo de una frase==.
 
-[[Řāḥél]] había llamado a su primer hijo Yōséf, *que él añada*: «*que **YHWH** me añada otro hijo*» (*Génesis* 30:24). Años más tarde, en el camino de Efrat, llega el otro hijo, y el parto es duro. La partera le dice: «*no temas, porque también este es para ti un hijo*» — ==el que ella había pedido==.
+[[Řāḥél]] había llamado a su primer hijo [[Yosef-fils-de-Yaʿaqov|Yōséf]], *que él añada*: «*que **YHWH** me añada otro hijo*» (*Génesis* 30:24). Años más tarde, en el camino de Efrat, llega el otro hijo, y el parto es duro. La partera le dice: «*no temas, porque también este es para ti un hijo*» — ==el que ella había pedido==.
 
 Y el texto continúa: «*cuando salía su **nèfèsh** — pues moría — llamó su **shém** Bèn-ʾŌnī; y su padre lo llamó [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]*» (*Génesis* 35:18). Es ==el último acto de [[Řāḥél]]==: poner un nombre. Da al hijo un nombre que contiene su propia fuerza, o su propio dolor, en el momento en que una y otro la abandonan.
 

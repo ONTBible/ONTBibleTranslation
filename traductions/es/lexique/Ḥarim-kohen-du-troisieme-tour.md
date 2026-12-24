@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥāřim* / חָרִם) significa «consagrado», puesto aparte para un uso reservado.
 
@@ -18,13 +18,13 @@
 
 ## Mil diecisiete
 
-La familia atraviesa el exilio. En la vuelta de Bāvèl se cuentan mil diecisiete «*hijos de Ḥāřim*» entre los **kohănīm** (*Esdras* 2:39 y *Nehemías* 7:42). «Hijos» significa aquí descendientes: Ḥāřim murió hace siglos.
+La familia atraviesa el exilio. En la vuelta de [[Bavel|Bāvèl]] se cuentan mil diecisiete «*hijos de Ḥāřim*» entre los **kohănīm** (*Esdras* 2:39 y *Nehemías* 7:42). «Hijos» significa aquí descendientes: Ḥāřim murió hace siglos.
 
 ## Una lista de hombres casados
 
-Más tarde, ʿÈzřāʾ hace elaborar la lista de los hombres que se han casado con mujeres de otros pueblos. Cinco de ellos son hijos de Ḥāřim: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] y [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
+Más tarde, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] hace elaborar la lista de los hombres que se han casado con mujeres de otros pueblos. Cinco de ellos son hijos de Ḥāřim: [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|Maʿăséyāh]], [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]], [[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|Shəmaʿyāh]], [[Yeḥiʾel-kohen-de-la-famille-de-Ḥarim|Yəḥīʾél]] y [[ʿUzziyyah-kohen-de-la-famille-de-Ḥarim|ʿUzziyyāh]] (*Esdras* 10:21).
 
-Diez versículos más adelante, el nombre de Ḥāřim vuelve con otros hombres (*Esdras* 10:31). Pero la lista va entonces por la gente común de Yisřāʾél, y ya no por los **kohănīm**. Se trata probablemente de otra familia. La vuelta de Bāvèl conoce, en efecto, dos que llevan este nombre.
+Diez versículos más adelante, el nombre de Ḥāřim vuelve con otros hombres (*Esdras* 10:31). Pero la lista va entonces por la gente común de [[Yisraʾel|Yisřāʾél]], y ya no por los **kohănīm**. Se trata probablemente de otra familia. La vuelta de [[Bavel|Bāvèl]] conoce, en efecto, dos que llevan este nombre.
 
 ## El mismo nombre
 

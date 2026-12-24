@@ -10,19 +10,23 @@
 
 ## A word that never changes
 
-In English, to attach a sentence to a noun, you have to choose: *who*, *which*, *whose*, *where*, *when*, *to whom*. Hebrew says *ʾăshèř*, and that is all. ==Masculine, feminine, only one or several, the word stays the same.== It is written nearly five thousand times.
+*The woman who, the tree which, the king whose, the place where, the day when.* To attach a sentence to a noun, careful English picks the right hook each time. Relaxed English often uses just one: *the woman that I saw, the tree that fell, the day that he left*.
+
+Hebrew is like relaxed English. It says *ʾăshèř*, and that is all. ==Masculine, feminine, only one or several, the word stays the same.== It is written nearly five thousand times. And it goes further than *that*, for it also covers *whose* and *where*.
 
 Hebrew also has a very short form, *shè-*, joined to the next word. It is found mostly in *Ecclesiastes*, the *Song of Songs* and a few *Psalms*.
 
 ## It attaches, then the sentence makes it clear
 
-How then do we know whether to understand “whose” or “where”? A little further on, Hebrew often puts ==a small word that recalls the noun==. Look at these three sentences:
+How do you know, then, whether to understand “whose” or “where”? A little further on, Hebrew often puts ==a small word that recalls the noun==. Look at these three sentences:
 
 - “*a fruit tree* ʾăshèř *its seed is ==in it==*” (Genesis 1:11). We say: *whose* seed is in it;
 - “*the land of* [[Ḥawilah|Ḥăwīlāh]], ʾăshèř *==there==, is the gold*” (2:11). We say: *where* the gold is;
 - “*the* **māqōm** ʾăshèř *you are ==there==*” (13:14). We say: the place *where* you are.
 
-Hebrew attaches first, and it explains afterward. English has to choose at once. So when you read “whose” or “where” in the ONT, it is the translator who chose, by looking at what follows.
+You have probably heard English do this too. Someone starts a sentence, gets lost, and saves it with a small word: “This is the girl that I don't know what *she* said.” In English, careful writers avoid it. ==In Hebrew, it is ordinary grammar.==
+
+Hebrew attaches first, and explains afterward. So when you read “whose” or “where” in the ONT, the translator chose it, by looking at what follows.
 
 ## “All that”
 
@@ -30,9 +34,11 @@ With *kol*, “all”, it forms *kol ʾăshèř*, “all that”. There are more
 
 ## With a small letter in front
 
-*ʾĂshèř* fuses with what comes before it. With *kə-*, “like”, it gives *ka-ʾăshèř*, “as” or “when”: “*when he came near* [[Mitsřayim]]” (Genesis 12:11). It is this word too, at the bush, that holds together the two halves of a sentence no one can exhaust: *ʾèhyèh ʾăshèř ʾèhyèh* (Exodus 3:14). “I am who I am”, “I will be what I will be”: the word does not choose for us.
+[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] fuses with what comes before it. With *kə-*, “like”, it gives *ka-ʾăshèř*, and here English has a perfect match: *as*. It compares (“do as I do”), and it also tells the time: “*as he came near* [[Mitsřayim]]” (Genesis 12:11).
 
-## Where does he come from?
+At the bush, *ʾăshèř* holds together the two halves of a sentence no one can exhaust: *ʾèhyèh ʾăshèř ʾèhyèh* (Exodus 3:14). The King James Version keeps the plain little hook: “I am that I am”. Many later versions write “I am who I am”. It can also be “I will be what I will be”. *That*, *who*, *what*: English has to pick, and ==the Hebrew word does not choose for us==.
+
+## Where does it come from?
 
 People do not agree. For many, it was first a noun, “the trace, the place”, like the Aramaic *ʾatřā* and the Akkadian *ašru*. For others, it was formed around the small *sh-*. The first opinion has the advantage of an image: ==following the trace of a word==. But a beautiful image is not a proof.
 
@@ -42,6 +48,8 @@ People do not agree. For many, it was first a noun, “the trace, the place”, 
 - [*Gesenius' Hebrew Grammar*, chapter 138](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/138), 1910, on this word that never changes and on the small word that recalls the noun.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under אֲשֶׁר. They set out the two origins proposed, and what each one lacks.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, under אֲשֶׁר. He follows the first: “trace, place”.
+- [Wikipedia, *Resumptive pronoun*](https://en.wikipedia.org/wiki/Resumptive_pronoun), for the English sentence about the girl, and for the fact that such sentences are common in speech.
+- [BibleHub, the English versions side by side](https://biblehub.com/exodus/3-14.htm), for “I am that I am” and “I am who I am”.
 
 ## Formes
 

@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ) means “**YHWH** is salvation”, **YHWH** saves. It is a short form of Yəhōshuaʿ.
 
 ## Group facing group, to sing
 
-Yéshūaʿ is one of the leaders of the Ləwiyyim, with [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] and [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Their brothers stand facing them, “*guard facing guard*”, to praise and thank God (*Nehemiah* 12:24). It was [[Dawid|Dāwid]] who had ordered it so, centuries earlier.
+Yéshūaʿ is one of the leaders of the [[Lewi|Ləwiyyim]], with [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] and [[Shereveyah-Lewi-qui-scelle-l-engagement|Shéřévəyāh]]. Their brothers stand facing them, “*guard facing guard*”, to praise and thank God (*Nehemiah* 12:24). It was [[Dawid|Dāwid]] who had ordered it so, centuries earlier.
 
 In other lists, a [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] and a [[Qadmiʾel|Qadmīʾél]] are side by side, without being father and son (*Ezra* 2:40). The word “son” perhaps comes from a copying mistake.
 

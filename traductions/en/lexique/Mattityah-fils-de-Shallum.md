@@ -8,13 +8,13 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattithyāh* / מַתִּתְיָה) means “gift of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The man of the flat cakes
 
-His father, [[Shallum-fils-de-Qoreʾ|Shallūm]], is the head of the gatekeepers of Yəřūshālayim. Mattithyāh is the eldest, but his work is not at the gate: he is entrusted with “*the making of the flat cakes baked on the griddle*” (*1 Chronicles* 9:31). So near the sanctuary there is a warm place, which smells of flour and oil.
+His father, [[Shallum-fils-de-Qoreʾ|Shallūm]], is the head of the gatekeepers of [[Yerushalayim|Yəřūshālayim]]. Mattithyāh is the eldest, but his work is not at the gate: he is entrusted with “*the making of the flat cakes baked on the griddle*” (*1 Chronicles* 9:31). So near the sanctuary there is a warm place, which smells of flour and oil.
 
 For him the verse uses the word *ʾĕmūnāh*, what is firm, what one can lean on. He was given this charge because he could be relied on.
 

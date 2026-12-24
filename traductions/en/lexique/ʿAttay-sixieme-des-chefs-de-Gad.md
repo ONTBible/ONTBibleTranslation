@@ -7,7 +7,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAttay* / עַתַּי). We do not know what this name means.
 
@@ -15,7 +15,7 @@
 
 ʿAttay is “*the sixth*” (*1 Chronicles* 12:12 (12:11)). There are five leaders ahead of him and five behind. [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél]] follows him.
 
-On coming from the Yařdén, the band of Gād put to flight the people of the valleys, “*to the east and to the west*” (*1 Chronicles* 12:16 (12:15)). So Dāwid sees them coming with a reputation already made. Another [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], an older one, had as his father a servant from Mitsřayim (*1 Chronicles* 2:34-35).
+On coming from the [[Yarden|Yařdén]], the band of [[Gad-fils-de-Yaʿaqov|Gād]] put to flight the people of the valleys, “*to the east and to the west*” (*1 Chronicles* 12:16 (12:15)). So [[Dawid|Dāwid]] sees them coming with a reputation already made. Another [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], an older one, had as his father a servant from [[Mitsrayim|Mitsřayim]] (*1 Chronicles* 2:34-35).
 
 ## The same name
 

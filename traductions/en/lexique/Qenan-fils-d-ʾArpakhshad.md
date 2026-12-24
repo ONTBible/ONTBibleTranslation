@@ -7,9 +7,9 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Qénān* / קֵינָן | *Kainan* / Καϊνάν). The Greek transcribes a Hebrew name whose meaning is not known. An older ancestor, [[Qenan|Qénān]] son of ʾĔnōsh, bore it before the waters of the time of Noaḥ.
+(*Qénān* / קֵינָן | *Kainan* / Καϊνάν). The Greek transcribes a Hebrew name whose meaning is not known. An older ancestor, [[Qenan|Qénān]] son of [[ʾEnosh|ʾĔnōsh]], bore it before the waters of the time of [[Noaḥ]].
 
 ## A man the Hebrew does not know
 

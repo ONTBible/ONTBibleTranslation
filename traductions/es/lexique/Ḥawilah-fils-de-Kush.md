@@ -8,13 +8,13 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăwīlāh* / חֲוִילָה). No se sabe qué significa este nombre. Es también el de un país, «*allí donde está el oro*» (*Génesis* 2:11).
 
 ## Dos Ḥăwīlāh en la misma lista
 
-*Génesis* 10 ordena los pueblos de la tierra como una gran familia, después de las aguas del tiempo de Noaḥ. Ḥăwīlāh es en ella el segundo hijo de [[Koush|Kūsh]] (*Génesis* 10:7).
+*Génesis* 10 ordena los pueblos de la tierra como una gran familia, después de las aguas del tiempo de [[Noaḥ]]. Ḥăwīlāh es en ella el segundo hijo de [[Koush|Kūsh]] (*Génesis* 10:7).
 
 Veintidós versículos más adelante, el nombre vuelve: esta vez, [[Ḥawilah-fils-de-Yoqtan|Ḥăwīlāh]] es un hijo de [[Yoqtan|Yoqtān]]. El texto no dice qué vínculo hay entre los dos, ni cuál dio su nombre al país del oro. *1 Crónicas* 1:9 copia la lista sin añadir nada.
 

@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Divlayim* / דִּבְלַיִם). We do not know what this name means. It is like the word *dəvélāh*, the cake of pressed figs, but nothing proves that it comes from it.
 
 ## The father of the bride
 
-Divlayim is the father of [[Gomer-fille-de-Divlayim|Gomèř]], the woman whom [[Hosheaʿ|Hōshéaʿ]] marries. His name is written only once, at the moment of the marriage: “*He went and took Gomèř, daughter of Divlayim*” (*Hosea* 1:3).
+Divlayim is the father of [[Gomer-fille-de-Divlayim|Gomèř]], the woman whom [[Hosheaʿ|Hōshéaʿ]] marries. His name is written only once, at the moment of the marriage: “*He went and took [[Gomer-fille-de-Divlayim|Gomèř]], daughter of Divlayim*” (*Hosea* 1:3).
 
-The children of this marriage will have names full of meaning, which **YHWH** chooses and explains. For Gomèř and for her father, the text explains nothing.
+The children of this marriage will have names full of meaning, which **YHWH** chooses and explains. For [[Gomer-fille-de-Divlayim|Gomèř]] and for her father, the text explains nothing.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה) means “servant of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The second
 
-In the list of the leaders of Gād, ʿOvadyāh is “*the second*”, right after [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Chronicles* 12:10 (12:9)). The text says what these men are worth: “*one for a hundred, the small one, and the great one for a thousand*” (*1 Chronicles* 12:15 (12:14)). The weakest stands up to a hundred enemies, or else he commands a hundred. The Hebrew allows both.
+In the list of the leaders of [[Gad-fils-de-Yaʿaqov|Gād]], ʿOvadyāh is “*the second*”, right after [[ʿEzer-premier-des-chefs-de-Gad|ʿÉzèř]] (*1 Chronicles* 12:10 (12:9)). The text says what these men are worth: “*one for a hundred, the small one, and the great one for a thousand*” (*1 Chronicles* 12:15 (12:14)). The weakest stands up to a hundred enemies, or else he commands a hundred. The Hebrew allows both.
 
-The land of Gād is east of the Yařdén. So they had to cross the river to reach Dāwid.
+The land of [[Gad-fils-de-Yaʿaqov|Gād]] is east of the [[Yarden|Yařdén]]. So they had to cross the river to reach [[Dawid|Dāwid]].
 
 ## The same name
 

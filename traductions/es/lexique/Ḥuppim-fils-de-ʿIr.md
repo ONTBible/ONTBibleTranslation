@@ -9,15 +9,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *pp*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥuppim* / חֻפִּם). No se sabe qué significa este nombre.
 
 ## Dos nombres que van juntos
 
-Después de las familias de Binyāmin viene una línea aislada: «*Shuppim y Ḥuppim, hijos de ʿĪř*» (*1 Crónicas* 7:12). El *Génesis* ya conoce a un [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], hijo de Binyāmin, citado con Muppīm (*Génesis* 46:21). ¿Es el mismo, ordenado de otra manera? El texto no decide.
+Después de las familias de [[Binyamin|Binyāmin]] viene una línea aislada: «[[Shuppim-fils-de-ʿIr|Shuppim]] *y Ḥuppim, hijos de [[ʿIr-pere-de-Shuppim|ʿĪř]]*» (*1 Crónicas* 7:12). El *Génesis* ya conoce a un [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]], hijo de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], citado con [[Muppim|Muppīm]] (*Génesis* 46:21). ¿Es el mismo, ordenado de otra manera? El texto no decide.
 
-Los dos nombres vuelven más adelante. [[Makhir-fils-de-Menashsheh|Mākhīř]] toma una **ʾishshāh**, una esposa, «*para Ḥuppīm y para Shuppīm*» (*1 Crónicas* 7:15). La frase es difícil. Se puede entender que la toma de la familia de ellos.
+Los dos nombres vuelven más adelante. [[Makhir-fils-de-Menashsheh|Mākhīř]] toma una **ʾishshāh**, una esposa, «*para [[Ḥuppim-fils-de-Binyamin|Ḥuppīm]] y para [[Shuppim-fils-de-ʿIr|Shuppīm]]*» (*1 Crónicas* 7:15). La frase es difícil. Se puede entender que la toma de la familia de ellos.
 
 ## Ver también
 

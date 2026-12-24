@@ -6,13 +6,13 @@
 
 - *h*: al final de la palabra, se oye: un soplo ligero.
 
-## El shém
+## El **Shém**
 
 (*Nogah* / נֹגַהּ). El nombre significa «resplandor», «claridad». Es la palabra empleada para la luz que se levanta (*Isaías* 60:3).
 
 ## Un hijo de rey presente en dos listas de tres
 
-[[Dawid|Dāwid]] tiene varios hijos en Yəřūshālayim. Nogah es uno de ellos (*1 Crónicas* 3:7). Su nombre vuelve en una segunda lista (*1 Crónicas* 14:6).
+[[Dawid|Dāwid]] tiene varios hijos en [[Yerushalayim|Yəřūshālayim]]. Nogah es uno de ellos (*1 Crónicas* 3:7). Su nombre vuelve en una segunda lista (*1 Crónicas* 14:6).
 
 Una tercera lista, probablemente más antigua, cita a los mismos hijos y lo olvida (*2 Samuel* 5:14-16). ¿Se lo saltaron al copiar? ¿Murió joven? Nadie lo sabe. De los hermanos de Nogah, solo uno llega a ser **mèlèkh**: [[Shelomoh|Shəlomoh]].
 

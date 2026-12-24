@@ -4,19 +4,19 @@
 
 *tahl-MAHY* — the stress is on *MAHY*.
 
-## The shém
+## The **Shém**
 
 (*Talmay* / תַּלְמַי). We do not know what this name means.
 
 ## Father-in-law of Dāwid
 
-Talmay is the **mèlèkh** of Gəshūř, a small kingdom of the land of ʾĂřām. His father is called ʿAmmīhūd. His daughter [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]] marries Dāwid, who is then reigning at Ḥèvřōn (*2 Samuel* 3:3). Their son is ʾAvshālōm.
+Talmay is the **mèlèkh** of [[Geshur|Gəshūř]], a small kingdom of the land of [[ʾAram|ʾĂřām]]. His father is called [[ʿAmmihud-pere-de-Talmay|ʿAmmīhūd]]. His daughter [[Maʿakhah-fille-de-Talmay|Maʿăkhāh]] marries [[Dawid|Dāwid]], who is then reigning at [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:3). Their son is [[ʾAvshalom|ʾAvshālōm]].
 
 ## A refuge for his grandson
 
-[[ʾAvshalom|ʾAvshālōm]] has ʾAmnōn killed, his half brother, who had raped Tāmāř. He can no longer stay near his father. He flees to Talmay (*2 Samuel* 13:37), abroad, and stays there three years.
+[[ʾAvshalom|ʾAvshālōm]] has [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] killed, his half brother, who had raped [[Tamar-fille-de-Dawid|Tāmāř]]. He can no longer stay near his father. He flees to Talmay (*2 Samuel* 13:37), abroad, and stays there three years.
 
-It is [[Yoʾav|Yōʾāv]] who comes there to get him and bring him back to Yəřūshālayim (*2 Samuel* 14:23). We never hear Talmay speak. We do not know whether he approved of his grandson.
+It is [[Yoʾav|Yōʾāv]] who comes there to get him and bring him back to [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 14:23). We never hear Talmay speak. We do not know whether he approved of his grandson.
 
 ## See also
 

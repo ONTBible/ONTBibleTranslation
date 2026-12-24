@@ -9,15 +9,15 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥūshāh* / חוּשָׁה). The name perhaps comes from the verb *ḥūsh*, to hurry.
 
 ## A son, or a village
 
-The verse names him like a son: “*ʿÉzèř, father of Ḥūshāh*” (*1 Chronicles* 4:4). But Ḥūshāh is also a place, in Yəhūdāh. In these lists, a village is often written as the child of the one who founded it, here [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
+The verse names him like a son: “[[ʿEzer-pere-de-Ḥushah|ʿÉzèř]]*, father of Ḥūshāh*” (*1 Chronicles* 4:4). But Ḥūshāh is also a place, in [[Yehudah|Yəhūdāh]]. In these lists, a village is often written as the child of the one who founded it, here [[ʿEzer-pere-de-Ḥushah|ʿÉzèř]].
 
-One man from there made a name for himself: Sibbəkhay the Ḥushāthī, a fighter of Dāwid's. He killed Saf, a descendant of giants, in a war against the Pəlishtīm (*2 Samuel* 21:18).
+One man from there made a name for himself: [[Sibbekhay|Sibbəkhay]] the Ḥushāthī, a fighter of [[Dawid|Dāwid]]'s. He killed [[Saf]], a descendant of giants, in a war against the [[Pelishtim|Pəlishtīm]] (*2 Samuel* 21:18).
 
 ## See also
 

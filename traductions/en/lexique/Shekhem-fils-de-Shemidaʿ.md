@@ -8,13 +8,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Shèkhèm* / שֶׁכֶם). The same word means “shoulder” in Hebrew. It is also the name of a city.
 
 ## The nephew, or the brother?
 
-Shèkhèm is here the second son of [[Shemidaʿ|Shəmīdāʿ]] (*1 Chronicles* 7:19). In the book of *Numbers*, a [[Shekhem-fils-de-Gilʿad|Shèkhèm]] is instead the brother of Shəmīdāʿ: both are sons of Gilʿād (*Numbers* 26:31-32).
+Shèkhèm is here the second son of [[Shemidaʿ|Shəmīdāʿ]] (*1 Chronicles* 7:19). In the book of *Numbers*, a [[Shekhem-fils-de-Gilʿad|Shèkhèm]] is instead the brother of [[Shemidaʿ|Shəmīdāʿ]]: both are sons of [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Numbers* 26:31-32).
 
 Are these two men, an uncle and his nephew, or a single family placed in two spots? Both readings are possible.
 

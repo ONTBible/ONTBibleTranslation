@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). The name comes from the verb *shāmaʿ*, to hear.
 
 ## Twenty-two children
 
-“*And Shimʿī had sixteen sons and six daughters*” (*1 Chronicles* 4:27). It is the only detail that this list gives about a man of Shimʿōn. If it is noted, it is because it was surprising. The sentence goes on: “*but his brothers did not have many sons*”.
+“*And Shimʿī had sixteen sons and six daughters*” (*1 Chronicles* 4:27). It is the only detail that this list gives about a man of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. If it is noted, it is because it was surprising. The sentence goes on: “*but his brothers did not have many sons*”.
 
-The whole tribe stayed small. It did not multiply “*as much as the sons of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]*”, its neighbors. It lived in towns of the south, around Bəʾéř Shèvaʿ (*1 Chronicles* 4:28).
+The whole tribe stayed small. It did not multiply “*as much as the sons of [[Yehudah|Yəhūdāh]]*”, its neighbors. It lived in towns of the south, around [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] (*1 Chronicles* 4:28).
 
 Shimʿī's father is [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]].
 

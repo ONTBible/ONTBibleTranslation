@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. Yāhū is a short form of **YHWH**.
 
 ## Sent with the silver
 
-Maʿăséyāhū is “*the **sař** of the city*”, the leader of Yəřūshālayim. In the eighteenth year of his reign, Yoʾshiyyāhū wants to repair the Temple. He sends three trusted men: the scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], the leader of the city, and [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], the man of the archives (*2 Chronicles* 34:8). They go to the **kohén** Ḥilqiyyāhū. The silver given by the people then passes to the workmen, who buy cut stone and wood (*2 Chronicles* 34:9-11).
+Maʿăséyāhū is “*the **sař** of the city*”, the leader of [[Yerushalayim|Yəřūshālayim]]. In the eighteenth year of his reign, [[Yoʾshiyyahu|Yoʾshiyyāhū]] wants to repair the Temple. He sends three trusted men: the scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], the leader of the city, and [[Yoʾaḥ-fils-de-Yoʾaḥaz|Yōʾāḥ]], the man of the archives (*2 Chronicles* 34:8). They go to the **kohén** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]]. The silver given by the people then passes to the workmen, who buy cut stone and wood (*2 Chronicles* 34:9-11).
 
 ## The same name
 

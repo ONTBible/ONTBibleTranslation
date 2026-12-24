@@ -7,35 +7,35 @@
 - *nuh*: a very short *uh*, almost swallowed.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
-(*Nəkhō* / נְכוֹ) is a name from Mitsřayim. We do not know what it means. The Bible often calls him *Pařʿoh Nəkhoh*: *Pařʿoh* is the title of the kings of Mitsřayim, Nəkhō is his own name.
+(*Nəkhō* / נְכוֹ) is a name from [[Mitsrayim|Mitsřayim]]. We do not know what it means. The Bible often calls him *Pařʿoh Nəkhoh*: [[Parʿoh|Pařʿoh]] is the title of the kings of [[Mitsrayim|Mitsřayim]], Nəkhō is his own name.
 
 ## On the way to the river
 
-Nəkhō leaves his country with an army. He goes up toward the Pəřāth, the great river of the north, as far as the city of Kařkəmīsh (*2 Chronicles* 35:20). *2 Kings* 23:29 says that he is going “*against*” the king of ʾAshshūř, or else “*to*” him: the little Hebrew word *ʿal* allows both. The documents of Bāvèl show that Mitsřayim was supporting ʾAshshūř at the time.
+Nəkhō leaves his country with an army. He goes up toward the [[Prat|Pəřāth]], the great river of the north, as far as the city of [[Karkemish|Kařkəmīsh]] (*2 Chronicles* 35:20). *2 Kings* 23:29 says that he is going “*against*” the king of [[ʾAssur|ʾAshshūř]], or else “*to*” him: the little Hebrew word *ʿal* allows both. The documents of [[Bavel|Bāvèl]] show that [[Mitsrayim|Mitsřayim]] was supporting [[ʾAssur|ʾAshshūř]] at the time.
 
-To get there, he has to cross the land. [[Yoʾshiyyahu|Yoʾshiyyāhū]], the **mèlèkh** of Yəhūdāh, comes out to block his way.
+To get there, he has to cross the land. [[Yoʾshiyyahu|Yoʾshiyyāhū]], the **mèlèkh** of [[Yehudah|Yəhūdāh]], comes out to block his way.
 
 ## A message before the battle
 
-Nəkhō does not want this fight. He sends messengers: “*What is there between you and me, **mèlèkh** of Yəhūdāh? It is not against you that I come today*” (*2 Chronicles* 35:21). He adds that **ʾĔlohīm** has told him to hurry, and that Yoʾshiyyāhū must not stand in the way.
+Nəkhō does not want this fight. He sends messengers: “*What is there between you and me, **mèlèkh** of [[Yehudah|Yəhūdāh]]? It is not against you that I come today*” (*2 Chronicles* 35:21). He adds that **ʾĔlohīm** has told him to hurry, and that [[Yoʾshiyyahu|Yoʾshiyyāhū]] must not stand in the way.
 
-==The book says he is right==: these words came “*from the mouth of **ʾĔlohīm***” (*2 Chronicles* 35:22). So a foreign king is telling the truth, and the king of Yəhūdāh does not listen to him. Yoʾshiyyāhū disguises himself and comes to fight in the plain of Məgiddō. Archers hit him. *2 Kings* 23:29 is shorter: Nəkhō “*put him to death at Məgiddō as soon as he saw him*”.
+==The book says he is right==: these words came “*from the mouth of **ʾĔlohīm***” (*2 Chronicles* 35:22). So a foreign king is telling the truth, and the king of [[Yehudah|Yəhūdāh]] does not listen to him. [[Yoʾshiyyahu|Yoʾshiyyāhū]] disguises himself and comes to fight in the plain of [[Megiddo|Məgiddō]]. Archers hit him. *2 Kings* 23:29 is shorter: Nəkhō “*put him to death at [[Megiddo|Məgiddō]] as soon as he saw him*”.
 
 ## He chooses the king of Yəhūdāh
 
-The people put on the throne [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], a son of the dead king. He reigns three months. Nəkhō has him put in chains at Řivlāh, in the land of Ḥămāth, then takes him to Mitsřayim, where he will die (*2 Kings* 23:33-34).
+The people put on the throne [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]], a son of the dead king. He reigns three months. Nəkhō has him put in chains at [[Rivlah|Řivlāh]], in the land of [[Ḥamat|Ḥămāth]], then takes him to [[Mitsrayim|Mitsřayim]], where he will die (*2 Kings* 23:33-34).
 
-In his place, he sets up another son, ʾÈlyāqīm, and changes his name: he will be called [[Yehoyaqim|Yəhōyāqīm]]. Giving a king a new name shows that you are his master. The country must also pay one hundred *kikkāř* of silver and one of gold. A *kikkāř* weighs more than thirty kilos. Yəhōyāqīm takes this money from the inhabitants, from each according to his property (*2 Kings* 23:35).
+In his place, he sets up another son, ʾÈlyāqīm, and changes his name: he will be called [[Yehoyaqim|Yəhōyāqīm]]. Giving a king a new name shows that you are his master. The country must also pay one hundred *kikkāř* of silver and one of gold. A *kikkāř* weighs more than thirty kilos. [[Yehoyaqim|Yəhōyāqīm]] takes this money from the inhabitants, from each according to his property (*2 Kings* 23:35).
 
 ## The defeat at Kařkəmīsh
 
-Nəkhō's domination does not last long. In the fourth year of Yəhōyāqīm, [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** of Bāvèl, defeats his army on the bank of the Pəřāth, at Kařkəmīsh (*Jeremiah* 46:2).
+Nəkhō's domination does not last long. In the fourth year of [[Yehoyaqim|Yəhōyāqīm]], [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** of [[Bavel|Bāvèl]], defeats his army on the bank of the [[Prat|Pəřāth]], at [[Karkemish|Kařkəmīsh]] (*Jeremiah* 46:2).
 
-The **nāvīʾ** Yiřməyāhū makes a mocking song of it. In it they shout: “*Pařʿoh, **mèlèkh** of Mitsřayim: noise! He let the moment pass*” (*Jeremiah* 46:17). This part of the song does not give the king's name. It may be aimed at Nəkhō, or perhaps at one of those who came after him.
+The **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] makes a mocking song of it. In it they shout: “*Pařʿoh, **mèlèkh** of [[Mitsrayim|Mitsřayim]]: noise! He let the moment pass*” (*Jeremiah* 46:17). This part of the song does not give the king's name. It may be aimed at Nəkhō, or perhaps at one of those who came after him.
 
-*2 Kings* 24:7 gives the end of the story. The king of Mitsřayim no longer comes out of his country, for Bāvèl has taken from him all that he held as far as the Pəřāth.
+*2 Kings* 24:7 gives the end of the story. The king of [[Mitsrayim|Mitsřayim]] no longer comes out of his country, for [[Bavel|Bāvèl]] has taken from him all that he held as far as the [[Prat|Pəřāth]].
 
 ## How we know this
 

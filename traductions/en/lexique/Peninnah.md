@@ -8,19 +8,19 @@
 - *h*: at the end of the word, it is silent.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Pəninnāh* / פְּנִנָּה). We are not sure what this name means. It looks like a word for pearls or coral.
 
 ## Two women at the same table
 
-[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] has two wives. Pəninnāh has sons and daughters. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] has no child. Every year, the family offers a sacrifice at Shiloh, then the meat is shared out. Pəninnāh receives a portion for herself and one for each of her children (*1 Samuel* 1:4).
+[[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]] has two wives. Pəninnāh has sons and daughters. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] has no child. Every year, the family offers a sacrifice at [[Shiloh]], then the meat is shared out. Pəninnāh receives a portion for herself and one for each of her children (*1 Samuel* 1:4).
 
 ## The rival
 
-At that point the story no longer calls her by her name. It says “*her rival*”. She wounds Ḥannāh to make her tremble with anger, because **YHWH** has not given her a child (*1 Samuel* 1:6). It happens again on every journey. Ḥannāh weeps and stops eating.
+At that point the story no longer calls her by her name. It says “*her rival*”. She wounds [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] to make her tremble with anger, because **YHWH** has not given her a child (*1 Samuel* 1:6). It happens again on every journey. [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] weeps and stops eating.
 
-We can guess a reason, though the text does not give it: Ḥannāh is the one their husband loves (*1 Samuel* 1:5). Pəninnāh does not say a word, and we do not see her again.
+We can guess a reason, though the text does not give it: [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]] is the one their husband loves (*1 Samuel* 1:5). Pəninnāh does not say a word, and we do not see her again.
 
 ## See also
 

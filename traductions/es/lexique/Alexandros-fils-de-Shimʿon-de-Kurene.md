@@ -7,15 +7,15 @@
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Alexandros* / Ἀλέξανδρος). Es un nombre griego: «el que defiende a los hombres». El gran rey de Macedonia lo había hecho corriente en todo el oriente.
 
 ## Un nombre que los lectores quizá conocían
 
-Unos soldados llevan a Yéshūaʿ para clavarlo en una cruz. Un transeúnte vuelve del campo: lo obligan a cargar el madero. Es [[Shimʿon-de-Kurene|Shimʿōn]], de Kurēnē, una ciudad de África.
+Unos soldados llevan a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] para clavarlo en una cruz. Un transeúnte vuelve del campo: lo obligan a cargar el madero. Es [[Shimʿon-de-Kurene|Shimʿōn]], de [[Kurene|Kurēnē]], una ciudad de África.
 
-*Marcos* añade que es «*el padre de Alexandros y de Roufos*» (*Marcos* 15:21). No explica quiénes son esos dos hijos. Así se presenta a un hombre ante gente que ya conoce a sus hijos, y quizá era el caso de los primeros lectores. *Mateo* y *Lucas* cuentan la misma escena sin nombrar a los hijos.
+*Marcos* añade que es «*el padre de Alexandros y de [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]*» (*Marcos* 15:21). No explica quiénes son esos dos hijos. Así se presenta a un hombre ante gente que ya conoce a sus hijos, y quizá era el caso de los primeros lectores. *Mateo* y *Lucas* cuentan la misma escena sin nombrar a los hijos.
 
 ## Ver también
 

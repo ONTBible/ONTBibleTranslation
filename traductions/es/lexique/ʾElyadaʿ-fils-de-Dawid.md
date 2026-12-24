@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyādāʿ* / אֶלְיָדָע). El nombre significa «**ʾÉl** sabe». Reúne **ʾÉl**, un nombre de Dios, y el verbo *yādaʿ*, saber, conocer.
 
 ## Nacido en Yəřūshālayim
 
-[[Dawid|Dāwid]] reinó primero en Ḥèvřōn, donde le nacieron seis hijos. Luego se instala en Yəřūshālayim, toma allí otras mujeres, y la familia sigue creciendo.
+[[Dawid|Dāwid]] reinó primero en [[Ḥevron|Ḥèvřōn]], donde le nacieron seis hijos. Luego se instala en [[Yerushalayim|Yəřūshālayim]], toma allí otras mujeres, y la familia sigue creciendo.
 
 *2 Samuel* 5 da los nombres de once hijos nacidos en esa ciudad. ʾÈlyādāʿ es el penúltimo, justo antes de [[ʾElifalet|ʾĔlīfālèt]] (*2 Samuel* 5:16). El texto no dice quién es su madre, y no cuenta nada de su vida.
 
@@ -21,7 +21,7 @@
 
 La misma lista vuelve dos veces en *1 Crónicas*. La primera vez se lee en ella ʾÈlyādāʿ (*1 Crónicas* 3:8). La segunda vez, en el mismo lugar, se llama Bəʿèlyādāʿ (*1 Crónicas* 14:7).
 
-==Bəʿèlyādāʿ significa «Baʿal sabe».== La palabra *baʿal* quiere decir «dueño». Es también el nombre de un dios servido en Kənaʿan. El texto no explica por qué cambia el nombre. Tampoco dice cuál de los dos recibió el niño al nacer.
+==Bəʿèlyādāʿ significa «[[Baʿal]] sabe».== La palabra *baʿal* quiere decir «dueño». Es también el nombre de un dios servido en [[Kenaʿan|Kənaʿan]]. El texto no explica por qué cambia el nombre. Tampoco dice cuál de los dos recibió el niño al nacer.
 
 ## Ver también
 

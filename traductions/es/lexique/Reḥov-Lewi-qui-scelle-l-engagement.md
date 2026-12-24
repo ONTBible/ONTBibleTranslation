@@ -9,15 +9,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
-(*Řəḥōv* / רְחוֹב) es una palabra hebrea corriente: la plaza, el lugar ancho de una ciudad. Es en una *řəḥōv* de Yəřūshālayim donde ʿÈzřāʾ lee la *tōřāh* a todo el pueblo (*Nehemías* 8:1).
+(*Řəḥōv* / רְחוֹב) es una palabra hebrea corriente: la plaza, el lugar ancho de una ciudad. Es en una *řəḥōv* de [[Yerushalayim|Yəřūshālayim]] donde [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] lee la *tōřāh* a todo el pueblo (*Nehemías* 8:1).
 
 ## Un nombre, un sello
 
-Řəḥōv solo es conocido por su sello. Es el décimo de los Ləwiyyim comprometidos por escrito, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] y [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Nehemías* 10:12 (10:11)).
+Řəḥōv solo es conocido por su sello. Es el décimo de los [[Lewi|Ləwiyyim]] comprometidos por escrito, entre [[Mikhaʾ-Lewi-qui-scelle-l-engagement|Mīkhāʾ]] y [[Ḥashavyah-venu-de-Kasifyaʾ|Ḥăshavyāh]] (*Nehemías* 10:12 (10:11)).
 
-Mucho tiempo antes, otro [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] tenía por hijo a Hădadʿèzèř, un **mèlèkh** al que Dāwid derrotó (*2 Samuel* 8:3). El hombre de Léwī y ese hombre del país de ʾĂřām solo tienen en común el nombre.
+Mucho tiempo antes, otro [[Reḥov-pere-de-Hadadʿezer|Řəḥōv]] tenía por hijo a [[Hadadʿezer|Hădadʿèzèř]], un **mèlèkh** al que [[Dawid|Dāwid]] derrotó (*2 Samuel* 8:3). El hombre de [[Lewi|Léwī]] y ese hombre del país de [[ʾAram|ʾĂřām]] solo tienen en común el nombre.
 
 ## El mismo nombre
 

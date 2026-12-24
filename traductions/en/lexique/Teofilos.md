@@ -7,7 +7,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Theofilos* / Θεόφιλος). This is a Greek name, made of *theos*, God, and *filos*, friend: “friend of God”, or “loved by God”.
 

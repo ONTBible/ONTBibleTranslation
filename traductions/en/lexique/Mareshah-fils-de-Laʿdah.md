@@ -8,15 +8,15 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Māřéshāh* / מָרֵשָׁה). We do not know exactly what this name means. In it one may perhaps hear *řoʾsh*, the head, the summit.
 
 ## A town given as a son
 
-In the list, the father of Māřéshāh is [[Laʿdah|Laʿdāh]], a grandson of Yəhūdāh (*1 Chronicles* 4:21). It is above all the name of a town in the low hills (*Joshua* 15:44). King Řəḥavʿām fortifies it (*2 Chronicles* 11:8). The **nāvīʾ** Mīkhāh announces to it the coming of a conqueror (*Micah* 1:15).
+In the list, the father of Māřéshāh is [[Laʿdah|Laʿdāh]], a grandson of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] (*1 Chronicles* 4:21). It is above all the name of a town in the low hills (*Joshua* 15:44). King [[Reḥavʿam|Řəḥavʿām]] fortifies it (*2 Chronicles* 11:8). The **nāvīʾ** [[Mikhah|Mīkhāh]] announces to it the coming of a conqueror (*Micah* 1:15).
 
-Another list connects [[Mareshah-pere-de-Ḥevron|Māřéshāh]] with the house of Kālév. Two families may have lived in the same town.
+Another list connects [[Mareshah-pere-de-Ḥevron|Māřéshāh]] with the house of [[Kalev-fils-de-Ḥetsron|Kālév]]. Two families may have lived in the same town.
 
 ## See also
 

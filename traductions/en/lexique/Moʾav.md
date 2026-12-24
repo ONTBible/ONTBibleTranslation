@@ -7,7 +7,7 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Mōʾāv* / מוֹאָב). The ear hears in it *mé-ʾāv*, ==who comes from the father==. The Hebrew lets the reader hear it alone. The Greek translation writes it out: “*she called him Moab, saying: from my father*” (*Genesis* 19:37). This is the story's explanation. ==The true origin of the name is not known.==
 
@@ -19,15 +19,15 @@ The narrator does not condemn, he does not excuse. ==He tells, and he gives the 
 
 ## The neighbor across the way
 
-The child becomes a people, settled east of the Salt Sea. With Yisřāʾél, the history is mixed:
+The child becomes a people, settled east of the Salt Sea. With [[Yisraʾel|Yisřāʾél]], the history is mixed:
 
 - **YHWH** forbids attacking him, for he has given this land “*to the sons of [[Lōt]]*” (*Deuteronomy* 2:9);
-- a king of Mōʾāv rules over Yisřāʾél for eighteen years (*Judges* 3:14);
-- Dāwid, on the run, entrusts his father and mother to the king of Mōʾāv (*1 Samuel* 22:3).
+- a king of Mōʾāv rules over [[Yisraʾel|Yisřāʾél]] for eighteen years (*Judges* 3:14);
+- [[Dawid|Dāwid]], on the run, entrusts his father and mother to the king of Mōʾāv (*1 Samuel* 22:3).
 
-Mōʾāv has also spoken, with its own voice. ==A large stone carved by its king Méshaʿ== tells how he took his towns back from Yisřāʾél, in the ninth century BCE. It is in the Louvre. Its language is a close relative of Hebrew.
+Mōʾāv has also spoken, with its own voice. ==A large stone carved by its king [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== tells how he took his towns back from [[Yisraʾel|Yisřāʾél]], in the ninth century BCE. It is in the Louvre. Its language is a close relative of Hebrew.
 
-And then there is Řūth. She is from Mōʾāv, she follows her mother-in-law to Béth Lèḥèm, and her son will be ==the grandfather of Dāwid== (*Ruth* 4:17).
+And then there is [[Rut|Řūth]]. She is from Mōʾāv, she follows her mother-in-law to [[Beit-Leḥem|Béth Lèḥèm]], and her son will be ==the grandfather of [[Dawid|Dāwid]]== (*Ruth* 4:17).
 
 ## See also
 

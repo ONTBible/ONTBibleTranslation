@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל): we do not know what this name means.
 
 ## Until nightfall
 
-Yəʿīʾél is the fifth of the six leaders of the Ləwiyyim who offer animals for *pèsaḥ* (*2 Chronicles* 35:9). On the day of the feast, the **kohănīm** are busy at the altar until nightfall. So the Ləwiyyim prepare their meal as well. They keep some for the singers and for the gatekeepers, who cannot leave their posts (*2 Chronicles* 35:14-15). The book does not say what Yəʿīʾél himself was doing that day.
+Yəʿīʾél is the fifth of the six leaders of the [[Lewi|Ləwiyyim]] who offer animals for *pèsaḥ* (*2 Chronicles* 35:9). On the day of the feast, the **kohănīm** are busy at the altar until nightfall. So the [[Lewi|Ləwiyyim]] prepare their meal as well. They keep some for the singers and for the gatekeepers, who cannot leave their posts (*2 Chronicles* 35:14-15). The book does not say what Yəʿīʾél himself was doing that day.
 
 ## The same name
 

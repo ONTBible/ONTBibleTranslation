@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyādāʿ* / אֶלְיָדָע) significa «Dios conoce».
 
 ## Arcos y escudos
 
-Tres de los cinco comandantes del ejército de Yəhōshāfāt son de Yəhūdāh. Los dos últimos son de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], la tribu vecina, al septentrión de Yəřūshālayim. ʾÈlyādāʿ es el primero de los dos.
+Tres de los cinco comandantes del ejército de [[Yehoshafat|Yəhōshāfāt]] son de [[Yehudah|Yəhūdāh]]. Los dos últimos son de [[Binyamin|Binyāmin]], la tribu vecina, al septentrión de [[Yerushalayim|Yəřūshālayim]]. ʾÈlyādāʿ es el primero de los dos.
 
 Lo llaman «***gibbōř** de valor*», un combatiente poderoso. Sus doscientos mil hombres están «*armados con el arco y el escudo*» (*2 Crónicas* 17:17). Es la única tropa de la lista cuyas armas se conocen.
 

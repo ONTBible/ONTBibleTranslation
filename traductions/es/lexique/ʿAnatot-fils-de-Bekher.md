@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). No se sabe qué significa este nombre. Es también el de una ciudad, cerca de Yəřūshālayim.
+(*ʿĂnāthōth* / עֲנָתוֹת). No se sabe qué significa este nombre. Es también el de una ciudad, cerca de [[Yerushalayim|Yəřūshālayim]].
 
 ## El nombre de un pueblo famoso
 
-ʿĂnāthōth es el octavo de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Crónicas* 7:8). La ciudad del mismo nombre se encuentra en el país de su tribu, Binyāmin. Allí nacerá, siglos después, el **nāvīʾ** Yiřməyāhū, que llevará la palabra de **YHWH** (*Jeremías* 1:1).
+ʿĂnāthōth es el octavo de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]] (*1 Crónicas* 7:8). La ciudad del mismo nombre se encuentra en el país de su tribu, [[Binyamin|Binyāmin]]. Allí nacerá, siglos después, el **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]], que llevará la palabra de **YHWH** (*Jeremías* 1:1).
 
 ¿Tomó la ciudad el nombre de este hombre, o su familia el de la ciudad? El texto no lo explica.
 

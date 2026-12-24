@@ -8,15 +8,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿÉvèř* / עֵבֶר). La misma palabra designa en hebreo la otra orilla, lo que está del otro lado.
 
 ## Al otro lado del río
 
-Para alguien de Yəřūshālayim, este ʿÉvèř lleva bien su nombre: su tribu, la de Gād, vive del otro lado del Yařdén. El propio texto no hace esa relación.
+Para alguien de [[Yerushalayim|Yəřūshālayim]], este ʿÉvèř lleva bien su nombre: su tribu, la de [[Gad-fils-de-Yaʿaqov|Gād]], vive del otro lado del [[Yarden|Yařdén]]. El propio texto no hace esa relación.
 
-ʿÉvèř es el último de siete hermanos. El versículo da sus nombres, y luego cuenta: «*siete*» (*1 Crónicas* 5:13). Un [[ʿEver|ʿÉvèř]] mucho más antiguo es un antepasado de ʾAvřāhām (*Génesis* 11:16-26).
+ʿÉvèř es el último de siete hermanos. El versículo da sus nombres, y luego cuenta: «*siete*» (*1 Crónicas* 5:13). Un [[ʿEver|ʿÉvèř]] mucho más antiguo es un antepasado de [[ʾAvraham|ʾAvřāhām]] (*Génesis* 11:16-26).
 
 ## Ver también
 

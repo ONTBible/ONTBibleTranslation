@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂdāyāh* / עֲדָיָה). El nombre significa «Yāh se ha adornado», como quien se pone una joya. *Yāh* es una forma corta de **YHWH**.
 
 ## El hombre de Botsqath
 
-ʿĂdāyāh vive en Botsqath. Es una ciudad de Yəhūdāh, citada en otro lugar entre Lākhīsh y ʿÈglōn (*Josué* 15:39). Su hija [[Yedidah|Yədīdāh]] se casó con el **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
+ʿĂdāyāh vive en [[Botsqat|Botsqath]]. Es una ciudad de [[Yehudah|Yəhūdāh]], citada en otro lugar entre [[Lakhish|Lākhīsh]] y [[ʿEglon-ville-de-Kenaʿan|ʿÈglōn]] (*Josué* 15:39). Su hija [[Yedidah|Yədīdāh]] se casó con el **mèlèkh** [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]].
 
 El hijo de ambos, [[Yoʾshiyyahu|Yoʾshiyyāhū]], llega a ser **mèlèkh** a los ocho años. ʿĂdāyāh es, pues, el abuelo de un rey niño. Solo se lo conoce por esta frase (*2 Reyes* 22:1).
 

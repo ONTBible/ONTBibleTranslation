@@ -10,7 +10,7 @@
 - *w*: as in “week”, with rounded lips.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Ḥătsařmāwèth* / חֲצַרְמָוֶת) is ==the Hadhramaut==, on the south coast of Arabia, in the Yemen of today. The country has never changed its name. In the inscriptions of ancient Arabia, we read *ḥḍrmwt*; in Arabic, *Ḥaḍramawt*.
 

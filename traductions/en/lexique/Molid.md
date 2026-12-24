@@ -6,7 +6,7 @@
 
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Mōlīd* / מוֹלִיד). The name means “the one who causes birth”, the father of a child.
 

@@ -8,13 +8,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה). The name means “Yāh has promised”. *Yāh* is a short form of **YHWH**.
 
 ## In the middle of four fathers
 
-The book of [[Tsefanyah|Tsəfanyāh]] begins with a long series of fathers: Kūshī, Gədalyāh, ʾĂmařyāh, Ḥizqiyyāh (*Zephaniah* 1:1). ʾĂmařyāh is the great-grandfather. Ordinarily, a book of this kind names the father and stops there.
+The book of [[Tsefanyah|Tsəfanyāh]] begins with a long series of fathers: [[Kushi-fils-de-Gedalyah|Kūshī]], [[Gedalyah-fils-d-ʾAmaryah|Gədalyāh]], ʾĂmařyāh, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]] (*Zephaniah* 1:1). ʾĂmařyāh is the great-grandfather. Ordinarily, a book of this kind names the father and stops there.
 
 If his own father, [[Ḥizqiyyah-pere-d-ʾAmaryah|Ḥizqiyyāh]], is the **mèlèkh** who bore that name, then ʾĂmařyāh was a king's son. The text does not say so. No other book gives this king a son of that name.
 

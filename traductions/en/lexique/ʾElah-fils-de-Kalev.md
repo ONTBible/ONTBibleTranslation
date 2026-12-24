@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÉlāh* / אֵלָה). The name is that of a tree, the terebinth, tall and wide.
 
 ## Son of the man who was not afraid
 
-His father [[Kalev|Kālév]] was one of the twelve sent to explore the land. Almost all of them were afraid to enter it. Kālév silenced the people: “*let us go up!*” (*Numbers* 13:30).
+His father [[Kalev|Kālév]] was one of the twelve sent to explore the land. Almost all of them were afraid to enter it. [[Kalev|Kālév]] silenced the people: “*let us go up!*” (*Numbers* 13:30).
 
-ʾÉlāh is the second of his three sons (*1 Chronicles* 4:15). In Yəhūdāh, a valley has the same name, the valley of the Terebinth. It is there that Dāwid will face Golyāth (*1 Samuel* 17:2). Nothing says that the valley gets its name from this man.
+ʾÉlāh is the second of his three sons (*1 Chronicles* 4:15). In [[Yehudah|Yəhūdāh]], a valley has the same name, the valley of the Terebinth. It is there that [[Dawid|Dāwid]] will face [[Golyat|Golyāth]] (*1 Samuel* 17:2). Nothing says that the valley gets its name from this man.
 
 ## See also
 
@@ -23,7 +23,7 @@ House: [[Kalev|Kālév]], the father.
 
 Brothers and sisters: [[ʿAkhsah-femme-de-ʿOtniʾel|ʿAkhsāh]], [[ʿIru|ʿĪřū]] and [[Naʿam|Nāʿam]].
 
-Children: [[Qenaz-fils-de-ʾElah|Qənaz]] and [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
+His children: [[Qenaz-fils-de-ʾElah|Qənaz]] and perhaps [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]].
 
 ## The same name
 

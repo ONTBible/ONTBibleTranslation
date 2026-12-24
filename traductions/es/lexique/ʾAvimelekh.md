@@ -8,7 +8,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvīmèlèkh* / אֲבִימֶלֶךְ) — un nombre compuesto: *ʾăvī*, ==mi padre==, y **mèlèkh**. Lo primero que se oye es ==mi padre es **mèlèkh**==. Otros leen en él el nombre de un dios: ==Mèlèkh es mi padre==. El hebreo deja las dos lecturas, y la ONT no decide. El texto da este nombre ==a varios hombres==.
 
@@ -34,11 +34,11 @@ Entonces [[ʾAvřāhām]] reza, y **ʾĔlohīm** ==cura== a ʾĂvīmèlèkh, a s
 
 ## Lo que sigue
 
-Más tarde, ʾĂvīmèlèkh vuelve con Pīkhol, el comandante de su ejército, y sella con [[ʾAvřāhām]] una **bəřīth** junto al pozo de Bəʾéř-Shèvaʿ. Un ʾĂvīmèlèkh de [[Gerar|Gəřāř]] tratará del mismo modo con [[Yitsḥāq]], por los mismos pozos; ==el texto no dice si es el mismo hombre==.
+Más tarde, ʾĂvīmèlèkh vuelve con [[Pikhol|Pīkhol]], el comandante de su ejército, y sella con [[ʾAvřāhām]] una **bəřīth** junto al pozo de [[Beʾer-Shevaʿ|Bəʾéř-Shèvaʿ]]. Un ʾĂvīmèlèkh de [[Gerar|Gəřāř]] tratará del mismo modo con [[Yitsḥāq]], por los mismos pozos; ==el texto no dice si es el mismo hombre==.
 
 ## El otro ʾĂvīmèlèkh
 
-El **shém** vuelve en el libro de los Jueces, llevado por ==un hijo de [[Gidʿōn]]==. Su padre, que se había negado a reinar sobre Yisřāʾél (Jueces 8:23), le dio sin embargo este nombre: «mi padre es **mèlèkh**» (Jueces 8:31). Mata a sus setenta hermanos sobre una sola piedra y se hace rey en [[Shekhem|Shəkhèm]]. Muere después de que una **ʾishshāh** le lanza una piedra de molino desde lo alto de una torre (Jueces 9). No es el mismo hombre.
+El **shém** vuelve en el libro de los Jueces, llevado por ==un hijo de [[Gidʿōn]]==. Su padre, que se había negado a reinar sobre [[Yisraʾel|Yisřāʾél]] (Jueces 8:23), le dio sin embargo este nombre: «mi padre es **mèlèkh**» (Jueces 8:31). Mata a sus setenta hermanos sobre una sola piedra y se hace rey en [[Shekhem|Shəkhèm]]. Muere después de que una **ʾishshāh** le lanza una piedra de molino desde lo alto de una torre (Jueces 9). No es el mismo hombre.
 
 ## Ver también
 

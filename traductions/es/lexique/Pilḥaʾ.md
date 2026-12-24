@@ -7,7 +7,7 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pilḥāʾ* / פִּלְחָא) se parece a *pèlaḥ*, un trozo, una rodaja. Es la palabra empleada para un trozo de torta de higos (*1 Samuel* 30:12).
 

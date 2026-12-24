@@ -10,7 +10,7 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
@@ -18,7 +18,7 @@
 
 Məshullām y su padre [[Meshillemit|Məshillémīth]] tienen nombres de la misma raíz hebrea. Al oído, el hijo responde al padre.
 
-Forma parte de los antepasados de Maʿsay, un **kohén** que vive en Yəřūshālayim después de la vuelta de Bāvèl (*1 Crónicas* 9:12). La lista de *Nehemías* 11:13, que da casi el mismo linaje, no lo nombra. Pasa de ʾAḥzay a Məshillémōth.
+Forma parte de los antepasados de [[Maʿsay]], un **kohén** que vive en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]] (*1 Crónicas* 9:12). La lista de *Nehemías* 11:13, que da casi el mismo linaje, no lo nombra. Pasa de ʾAḥzay a [[Meshillemit|Məshillémōth]].
 
 ## Ver también
 

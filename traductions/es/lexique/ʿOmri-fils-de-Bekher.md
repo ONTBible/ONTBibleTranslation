@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿOmřī* / עׇמְרִי). No se sabe bien qué significa este nombre.
 
 ## Antes del rey del mismo nombre
 
-ʿOmřī es el quinto de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]], un hijo de Binyāmin (*1 Crónicas* 7:8). Es jefe de una casa de su tribu.
+ʿOmřī es el quinto de los nueve hijos de [[Bekher-fils-de-Binyamin|Bèkhèř]], un hijo de [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] (*1 Crónicas* 7:8). Es jefe de una casa de su tribu.
 
-Mucho más tarde, un comandante del ejército llamado [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] llega a ser **mèlèkh**, rey, de Yisřāʾél. Es él quien construye la ciudad de Shoməřōn (*1 Reyes* 16:24). La Biblia no dice de qué tribu era, y nada lo une a este.
+Mucho más tarde, un comandante del ejército llamado [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]] llega a ser **mèlèkh**, rey, de [[Yisraʾel|Yisřāʾél]]. Es él quien construye la ciudad de [[Shomron|Shoməřōn]] (*1 Reyes* 16:24). La Biblia no dice de qué tribu era, y nada lo une a este.
 
 ## Ver también
 

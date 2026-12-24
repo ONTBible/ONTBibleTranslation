@@ -10,7 +10,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”. *Yāhū* is a short form of **YHWH**.
 
@@ -18,11 +18,11 @@
 
 Zəkhařyāhū is the eldest son of [[Meshelemyahu|Məshèlèmyāhū]] (*1 Chronicles* 26:2). His post is at the entrance of the tent of meeting, where people come to God (*1 Chronicles* 9:21).
 
-In Dāwid's time, the gates are drawn by lot. His father receives the east, he the north. The text adds a word about the son, and about him alone: he is a “*wise counselor*” (*1 Chronicles* 26:14). ==So at this gate, there was someone you could ask for advice.==
+In [[Dawid|Dāwid]]'s time, the gates are drawn by lot. His father receives the east, he the north. The text adds a word about the son, and about him alone: he is a “*wise counselor*” (*1 Chronicles* 26:14). ==So at this gate, there was someone you could ask for advice.==
 
 ## The same man, with a harp?
 
-Dāwid has the ark of God brought up to Yəřūshālayim. In the celebration, a Zəkhařyāhū is named among the brothers “*of the second rank*” (*1 Chronicles* 15:18). He plays a stringed instrument (*1 Chronicles* 15:20). Afterward, before the ark, he is the second, just after the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 16:5).
+[[Dawid|Dāwid]] has the ark of God brought up to [[Yerushalayim|Yəřūshālayim]]. In the celebration, a Zəkhařyāhū is named among the brothers “*of the second rank*” (*1 Chronicles* 15:18). He plays a stringed instrument (*1 Chronicles* 15:20). Afterward, before the ark, he is the second, just after the singer [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] (*1 Chronicles* 16:5).
 
 A Zəkhařyāhū also blows a trumpet that day, but he is a **kohén**, he serves in the sanctuary (*1 Chronicles* 15:24). He is probably someone else. The name was very common. And nothing proves that the gatekeeper and the musician are one man.
 

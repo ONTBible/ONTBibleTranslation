@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*ʾĔwī* / אֱוִי). The name may mean “desire”.
 
 ## The first of the five
 
-ʾĔwī is one of the five **məlākhīm**, the kings, of Midyān. Moshèh sends a thousand men from each tribe against them, twelve thousand in all. The five are killed, and ʾĔwī is named first (*Numbers* 31:8).
+ʾĔwī is one of the five **məlākhīm**, the kings, of [[Midyan|Midyān]]. [[Mosheh|Moshèh]] sends a thousand men from each tribe against them, twelve thousand in all. The five are killed, and ʾĔwī is named first (*Numbers* 31:8).
 
-*Joshua* 13:21 recalls their death when it describes the land given to Řəʾūvén. This time, they are no longer called **məlākhīm**. They are leaders of Midyān, in the service of [[Siḥon|Sīḥōn]], the **mèlèkh** of the ʾĔmořī, and they lived in that country.
+*Joshua* 13:21 recalls their death when it describes the land given to [[Reʾuven|Řəʾūvén]]. This time, they are no longer called **məlākhīm**. They are leaders of [[Midyan|Midyān]], in the service of [[Siḥon|Sīḥōn]], the **mèlèkh** of the [[ʾEmori|ʾĔmořī]], and they lived in that country.
 
 ## How we know this
 

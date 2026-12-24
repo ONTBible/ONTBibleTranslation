@@ -11,19 +11,19 @@
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*ʾÉsař-Ḥaddōn* / אֵסַר־חַדּוֹן). No se sabe qué significa este nombre. Viene de la lengua de ʾAshshūř.
+(*ʾÉsař-Ḥaddōn* / אֵסַר־חַדּוֹן). No se sabe qué significa este nombre. Viene de la lengua de [[ʾAssur|ʾAshshūř]].
 
 ## Mèlèkh después de un asesinato
 
-A [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** de ʾAshshūř, lo matan dos de sus hijos en el templo de su dios. Los asesinos huyen. Entonces «*ʾÉsař-Ḥaddōn, su hijo, reinó en su lugar*» (*2 Reyes* 19:37). El texto no dice si tomó parte en el asunto. *Isaías* 37:38 repite la frase.
+A [[Sanḥeriv|Sanḥéřīv]], **mèlèkh** de [[ʾAssur|ʾAshshūř]], lo matan dos de sus hijos en el templo de su dios. Los asesinos huyen. Entonces «*ʾÉsař-Ḥaddōn, su hijo, reinó en su lugar*» (*2 Reyes* 19:37). El texto no dice si tomó parte en el asunto. *Isaías* 37:38 repite la frase.
 
 ## Todavía se habla de él mucho más tarde
 
-Han pasado años. La gente de Yəhūdāh ha vuelto de Bāvèl y reconstruye el templo. Unos vecinos vienen a ver a [[Zerubbavel|Zəřubbāvèl]] y ofrecen su ayuda.
+Han pasado años. La gente de [[Yehudah|Yəhūdāh]] ha vuelto de [[Bavel|Bāvèl]] y reconstruye el templo. Unos vecinos vienen a ver a [[Zerubbavel|Zəřubbāvèl]] y ofrecen su ayuda.
 
-Dicen que buscan al mismo **ʾĔlohīm** y que le ofrecen sacrificios «*desde los días de ʾÉsař-Ḥaddōn, **mèlèkh** de ʾAshshūř, que nos hizo subir aquí*» (*Esdras* 4:2). Así se sabe una cosa que el libro de los *Reyes* no decía: ==ʾÉsař-Ḥaddōn trasladó a gente de un país a otro y la instaló allí.==
+Dicen que buscan al mismo **ʾĔlohīm** y que le ofrecen sacrificios «*desde los días de ʾÉsař-Ḥaddōn, **mèlèkh** de [[ʾAssur|ʾAshshūř]], que nos hizo subir aquí*» (*Esdras* 4:2). Así se sabe una cosa que el libro de los *Reyes* no decía: ==ʾÉsař-Ḥaddōn trasladó a gente de un país a otro y la instaló allí.==
 
 Su ofrecimiento es rechazado (*Esdras* 4:3).
 

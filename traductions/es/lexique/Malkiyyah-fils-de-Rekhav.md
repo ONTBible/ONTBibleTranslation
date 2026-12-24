@@ -7,13 +7,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». Yāh es una forma corta de **YHWH**.
 
 ## Un jefe en la Puerta de la Basura
 
-Por esa puerta se sacaba de la ciudad lo que se tiraba. Quien la reconstruye es sin embargo un **sař**, un jefe. Malkiyyāh manda el distrito de Béth ha-Kāřèm, cuyo nombre significa «casa de la viña». El versículo lo muestra en plena obra: «*la construye, levanta sus hojas, sus cerrojos y sus barras*» (*Nehemías* 3:14). En tiempos de Yiřməyāhū se encendía en Béth ha-Kāřèm un fuego para avisar del peligro (*Jeremías* 6:1).
+Por esa puerta se sacaba de la ciudad lo que se tiraba. Quien la reconstruye es sin embargo un **sař**, un jefe. Malkiyyāh manda el distrito de [[Bet-ha-Kerem|Béth ha-Kāřèm]], cuyo nombre significa «casa de la viña». El versículo lo muestra en plena obra: «*la construye, levanta sus hojas, sus cerrojos y sus barras*» (*Nehemías* 3:14). En tiempos de [[Yirmeyahu|Yiřməyāhū]] se encendía en [[Bet-ha-Kerem|Béth ha-Kāřèm]] un fuego para avisar del peligro (*Jeremías* 6:1).
 
 ## Ver también
 

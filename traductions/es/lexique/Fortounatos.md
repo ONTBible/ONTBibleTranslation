@@ -8,15 +8,15 @@
 - *u*: como en «luna».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Fortounatos* / Φορτουνᾶτος). Es un nombre latino escrito a la griega. Significa «el que tiene suerte».
 
 ## El segundo de los tres
 
-Primero había salido una carta de Korinthos: Shāʾūl la responde punto por punto (*1 Corintios* 7:1). También han venido unos hombres. Fortounatos es uno de ellos, entre [[Stefanas]] y [[Akhaikos]] (*1 Corintios* 16:17).
+Primero había salido una carta de [[Korinthos]]: [[Shaʾul-de-Tarsos|Shāʾūl]] la responde punto por punto (*1 Corintios* 7:1). También han venido unos hombres. Fortounatos es uno de ellos, entre [[Stefanas]] y [[Akhaikos]] (*1 Corintios* 16:17).
 
-¿Trajeron esa carta? ¿Volvieron con la respuesta? Es posible, pero Shāʾūl no lo cuenta. Solo dice su alegría de verlos: por ellos, tiene un poco de Korinthos a su lado.
+¿Trajeron esa carta? ¿Volvieron con la respuesta? Es posible, pero [[Shaʾul-de-Tarsos|Shāʾūl]] no lo cuenta. Solo dice su alegría de verlos: por ellos, tiene un poco de [[Korinthos]] a su lado.
 
 ## Cómo lo sabemos
 

@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). No se sabe qué significa este nombre. Hombres y mujeres lo llevan en la Biblia.
 
 ## ¿Hombre o mujer?
 
-El versículo dice «*Ḥānān, hijo de Maʿăkhāh*» (*1 Crónicas* 11:43), y [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]] es uno de los hombres fuertes de Dāwid. En general se nombra al padre. Pero a veces se nombra a la madre: a tres jefes de guerra de Dāwid, Yōʾāv y sus hermanos, los llaman «hijos de Tsəřūyāh», y Tsəřūyāh es una mujer.
+El versículo dice «[[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]*, hijo de Maʿăkhāh*» (*1 Crónicas* 11:43), y [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]] es uno de los hombres fuertes de [[Dawid|Dāwid]]. En general se nombra al padre. Pero a veces se nombra a la madre: a tres jefes de guerra de [[Dawid|Dāwid]], [[Yoʾav|Yōʾāv]] y sus hermanos, los llaman «hijos de [[Tseruyah|Tsəřūyāh]]», y [[Tseruyah|Tsəřūyāh]] es una mujer.
 
-Maʿăkhāh puede ser, pues, el padre o la madre de Ḥānān. El hebreo del versículo conviene a los dos.
+Maʿăkhāh puede ser, pues, el padre o la madre de [[Ḥanan-enfant-de-Maʿakhah|Ḥānān]]. El hebreo del versículo conviene a los dos.
 
 ## Ver también
 

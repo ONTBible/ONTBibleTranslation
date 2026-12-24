@@ -10,15 +10,15 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Məřodakh Balʾădān* / מְרֹדַךְ בַּלְאֲדָן) es un nombre de Bāvèl. Significa «Marduk ha dado un hijo». Marduk, en hebreo Məřodakh, era el gran dios de esa ciudad. *2 Reyes* 20:12 escribe el nombre con una *b*: Bəřoʾdakh.
+(*Məřodakh Balʾădān* / מְרֹדַךְ בַּלְאֲדָן) es un nombre de [[Bavel|Bāvèl]]. Significa «[[Merodakh|Marduk]] ha dado un hijo». [[Merodakh|Marduk]], en hebreo Məřodakh, era el gran dios de esa ciudad. *2 Reyes* 20:12 escribe el nombre con una *b*: Bəřoʾdakh.
 
 ## Cartas y un regalo
 
-Məřodakh Balʾădān es **mèlèkh** de Bāvèl. Se entera de que [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** de Yəhūdāh, ha estado enfermo y se ha recuperado. Le envía cartas y un regalo (*Isaías* 39:1).
+Məřodakh Balʾădān es **mèlèkh** de [[Bavel|Bāvèl]]. Se entera de que [[Ḥizqiyyahu|Ḥizqiyyāhū]], **mèlèkh** de [[Yehudah|Yəhūdāh]], ha estado enfermo y se ha recuperado. Le envía cartas y un regalo (*Isaías* 39:1).
 
-Ḥizqiyyāhū se alegra y se lo muestra todo a los enviados: la plata, el oro, los aromas, el aceite fino, las armas. El **nāvīʾ** Yəshaʿyāhū le pregunta: ¿qué han visto? Todo. ==Entonces todo será llevado a Bāvèl, no quedará nada== (*Isaías* 39:6).
+[[Ḥizqiyyahu|Ḥizqiyyāhū]] se alegra y se lo muestra todo a los enviados: la plata, el oro, los aromas, el aceite fino, las armas. El **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] le pregunta: ¿qué han visto? Todo. ==Entonces todo será llevado a [[Bavel|Bāvèl]], no quedará nada== (*Isaías* 39:6).
 
 ## Ver también
 

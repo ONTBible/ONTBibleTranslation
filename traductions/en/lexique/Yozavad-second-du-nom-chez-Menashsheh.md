@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) means “**YHWH** has given”. The name comes from the verb *zāvad*, to give a present.
 
 ## The fifth of the seven
 
-Seven leaders of Mənashshèh join [[Dawid|Dāwid]] on the road to Tsīqəlag. This Yōzāvād is the fifth, between [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] and [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Chronicles* 12:21 (12:20)). The [[Yozavad-premier-du-nom-chez-Menashsheh|first Yōzāvād]] has already been named in second place. One might think of a copyist's error, the name having been written twice. But the Hebrew text does count them both, and it calls them all “*heads of thousands*”: each has a thousand men under his orders.
+Seven leaders of [[Menashsheh|Mənashshèh]] join [[Dawid|Dāwid]] on the road to [[Tsiqlag|Tsīqəlag]]. This Yōzāvād is the fifth, between [[Mikhaʾel-chef-de-mille-de-Menashsheh|Mīkhāʾél]] and [[ʾElihuʾ-chef-de-mille-de-Menashsheh|ʾĔlīhūʾ]] (*1 Chronicles* 12:21 (12:20)). The [[Yozavad-premier-du-nom-chez-Menashsheh|first Yōzāvād]] has already been named in second place. One might think of a copyist's error, the name having been written twice. But the Hebrew text does count them both, and it calls them all “*heads of thousands*”: each has a thousand men under his orders.
 
 ## The same name
 

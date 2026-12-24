@@ -9,15 +9,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pəthaḥyāh* / פְּתַחְיָה) significa «Yāh ha abierto». *Yāh* es una forma corta de **YHWH**.
 
 ## La voz del pueblo ante el rey
 
-Después de la vuelta de Bāvèl, ya no hay rey en Yəřūshālayim. El país obedece al **mèlèkh** de Persia, que vive muy lejos. Pəthaḥyāh hace de enlace. Está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). «A la mano», en hebreo, quiere decir a su lado, a su servicio. El texto no dice si vivía en la corte o en Yəřūshālayim.
+Después de la vuelta de [[Bavel|Bāvèl]], ya no hay rey en [[Yerushalayim|Yəřūshālayim]]. El país obedece al **mèlèkh** de Persia, que vive muy lejos. Pəthaḥyāh hace de enlace. Está «*a la mano del **mèlèkh**, para todo asunto del pueblo*» (*Nehemías* 11:24). «A la mano», en hebreo, quiere decir a su lado, a su servicio. El texto no dice si vivía en la corte o en [[Yerushalayim|Yəřūshālayim]].
 
-Es de la tribu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], por [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
+Es de la tribu de [[Yehudah|Yəhūdāh]], por [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 ## Ver también
 

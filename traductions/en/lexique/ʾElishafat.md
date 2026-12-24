@@ -8,15 +8,15 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshāfāt* / אֱלִישָׁפָט) means “God has judged”.
 
 ## The last of the five leaders
 
-ʾĔlīshāfāt, son of [[Zikhri-pere-d-ʾElishafat|Zikhřī]], commands a hundred men. He is the fifth officer to make a pledge with the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] to give the kingdom back to young Yōʾāsh (*2 Chronicles* 23:1).
+ʾĔlīshāfāt, son of [[Zikhri-pere-d-ʾElishafat|Zikhřī]], commands a hundred men. He is the fifth officer to make a pledge with the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] to give the kingdom back to young [[Yoʾash|Yōʾāsh]] (*2 Chronicles* 23:1).
 
-The plan succeeds. Queen ʿĂthalyāhū arrives at the Temple, sees the child crowned and cries out that it is a plot. Yəhōyādāʿ then gives an order to these leaders: to bring her out between the ranks, for she must not be killed in the house of **YHWH** (*2 Chronicles* 23:14). No one else in the Bible bears the name ʾĔlīshāfāt.
+The plan succeeds. Queen [[ʿAtalyah|ʿĂthalyāhū]] arrives at the Temple, sees the child crowned and cries out that it is a plot. [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] then gives an order to these leaders: to bring her out between the ranks, for she must not be killed in the house of **YHWH** (*2 Chronicles* 23:14). No one else in the Bible bears the name ʾĔlīshāfāt.
 
 ## See also
 

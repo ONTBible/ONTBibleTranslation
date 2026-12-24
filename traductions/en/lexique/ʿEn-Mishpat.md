@@ -9,7 +9,7 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʿÉn Mishpāt* / עֵין מִשְׁפָּט). *ʿAyin* is ==the spring==, and it is also the eye: the water that shines at ground level, like an open eye. *Mishpāt* is ==the judgment that is given==. ==The spring of the **mishpāt**.== And the text adds: “*it is [[Qādésh]]*” (*Genesis* 14:7).
 
@@ -23,7 +23,7 @@ A more precise explanation has been proposed. *Numbers* 5:17 describes an ordeal
 
 In *Genesis* 14, there is nothing like this: an army arrives, and it strikes “*all the open country of the [[ʿAmaleqim|ʿĂmāléqī]]*”.
 
-The name will take on its weight later. At [[Qādésh]], the people quarrel with **YHWH** over water, and there [[Mosheh|Moshèh]] and ʾAhăřon learn that they will not enter the land (*Numbers* 20:12-13). ==A spring, a quarrel, a sentence==: the old name was fitting. It is we who bring the two scenes together, the text does not.
+The name will take on its weight later. At [[Qādésh]], the people quarrel with **YHWH** over water, and there [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]] learn that they will not enter the land (*Numbers* 20:12-13). ==A spring, a quarrel, a sentence==: the old name was fitting. It is we who bring the two scenes together, the text does not.
 
 ## See also
 

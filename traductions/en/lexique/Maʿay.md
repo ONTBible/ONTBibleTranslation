@@ -6,13 +6,13 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Māʿay* / מָעַי). We do not know what this name means. No one else bears it in the Bible.
 
 ## Three letters in a list
 
-The name of Māʿay is one of the shortest at the celebration of the wall: three letters in Hebrew. He is in the middle of the musicians, between [[Gilalay|Gilălay]] and [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] (*Nehemiah* 12:36). For that day, people had gone to fetch the Ləwiyyim from everywhere they lived. Many singers lived in villages around Yəřūshālayim (*Nehemiah* 12:27-29). Māʿay perhaps came from one of them.
+The name of Māʿay is one of the shortest at the celebration of the wall: three letters in Hebrew. He is in the middle of the musicians, between [[Gilalay|Gilălay]] and [[Netanʾel-musicien-à-la-fête-du-mur|Nəthanʾél]] (*Nehemiah* 12:36). For that day, people had gone to fetch the [[Lewi|Ləwiyyim]] from everywhere they lived. Many singers lived in villages around [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 12:27-29). Māʿay perhaps came from one of them.
 
 ## See also
 

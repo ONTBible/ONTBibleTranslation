@@ -7,13 +7,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yizlīʾāh* / יִזְלִיאָה). No se sabe qué significa este nombre.
 
 ## Un nombre único
 
-En esta lista, muchos nombres sirven varias veces. Este sirve una sola. Yizlīʾāh es el sexto de los hijos de [[ʾElpaʿal|ʾÈlpaʿal]] nombrados seguidos, justo antes del último, [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] (*1 Crónicas* 8:18). Es de la tribu de Binyāmin. Si se sigue la lista, una de sus abuelas es [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], la mujer a la que Shaḥăřayim había despedido.
+En esta lista, muchos nombres sirven varias veces. Este sirve una sola. Yizlīʾāh es el sexto de los hijos de [[ʾElpaʿal|ʾÈlpaʿal]] nombrados seguidos, justo antes del último, [[Yovav-fils-d-ʾElpaʿal|Yōvāv]] (*1 Crónicas* 8:18). Es de la tribu de [[Binyamin|Binyāmin]]. Si se sigue la lista, una de sus abuelas es [[Ḥushim-femme-de-Shaḥarayim|Ḥūshīm]], la mujer a la que [[Shaḥarayim|Shaḥăřayim]] había despedido.
 
 ## Ver también
 

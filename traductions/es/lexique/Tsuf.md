@@ -7,19 +7,19 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Tsūf* / צוּף). El nombre significa «panal de miel», la cera de las abejas llena de miel.
 
 ## El más antiguo de la lista
 
-Cuando el relato presenta a la familia de Shəmūʾél, se remonta hasta Tsūf y se detiene ahí. Lo llama «*ʾÈfřāthī*» (*1 Samuel* 1:1). La palabra puede designar a alguien de la tribu de ʾÈfřayim, o a alguien de ʾÈfřāth, cerca de Béth Lèḥèm. Tampoco se sabe si se refiere a Tsūf o a su descendiente.
+Cuando el relato presenta a la familia de [[Shemuʾel|Shəmūʾél]], se remonta hasta Tsūf y se detiene ahí. Lo llama «*ʾÈfřāthī*» (*1 Samuel* 1:1). La palabra puede designar a alguien de la tribu de [[ʾEfrayim|ʾÈfřayim]], o a alguien de [[ʾEfratah|ʾÈfřāth]], cerca de [[Beit-Leḥem|Béth Lèḥèm]]. Tampoco se sabe si se refiere a Tsūf o a su descendiente.
 
-Las *Crónicas* se remontan más arriba y ponen a la familia entre los hijos de Léwī. Dan a Tsūf un padre, [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh]]. Escriben su nombre Tsōfay en una lista (*1 Crónicas* 6:11 (6:26)), y Tsīf o Tsūf en la otra (*1 Crónicas* 6:20 (6:35)).
+Las *Crónicas* se remontan más arriba y ponen a la familia entre los hijos de [[Lewi|Léwī]]. Dan a Tsūf un padre, [[ʾElqanah-fils-d-ʾAḥimot|ʾÈlqānāh]]. Escriben su nombre Tsōfay en una lista (*1 Crónicas* 6:11 (6:26)), y Tsīf o Tsūf en la otra (*1 Crónicas* 6:20 (6:35)).
 
 ## Una tierra del mismo nombre
 
-Años más tarde, el joven Shāʾūl busca las asnas perdidas de su padre. Llega «*a la tierra de Tsūf*», y es allí donde encuentra a Shəmūʾél (*1 Samuel* 9:5). Esa tierra debe quizá su nombre a este antepasado. El texto no lo dice.
+Años más tarde, el joven [[Shaʾul-fils-de-Qish|Shāʾūl]] busca las asnas perdidas de su padre. Llega «*a la tierra de Tsūf*», y es allí donde encuentra a [[Shemuʾel|Shəmūʾél]] (*1 Samuel* 9:5). Esa tierra debe quizá su nombre a este antepasado. El texto no lo dice.
 
 ## Ver también
 

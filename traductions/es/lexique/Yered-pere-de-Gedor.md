@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yèřèd* / יֶרֶד). El nombre viene del verbo *yāřad*, descender.
 
 ## Una ciudad, dos fundadores
 
-Yèřèd es el mayor de los hijos de [[Yehudiyyah|la Yəhudiyyāh]]. Lo llaman «*padre de Gədōř*» (*1 Crónicas* 4:18). Gədōř es una ciudad de las montañas (*Josué* 15:58). Ahora bien, unas líneas más arriba, el «*padre de Gədoř*» era otro hombre, [[Penuʾel-pere-de-Gedor|Pənūʾél]] (*1 Crónicas* 4:4). Quizá dos familias se instalaron en el mismo lugar. Quizá también había dos ciudades.
+Yèřèd es el mayor de los hijos de [[Yehudiyyah|la Yəhudiyyāh]]. Lo llaman «*padre de [[Gedor-ville-de-Yehudah|Gədōř]]*» (*1 Crónicas* 4:18). [[Gedor-ville-de-Yehudah|Gədōř]] es una ciudad de las montañas (*Josué* 15:58). Ahora bien, unas líneas más arriba, el «*padre de [[Gedor-ville-de-Yehudah|Gədōř]]*» era otro hombre, [[Penuʾel-pere-de-Gedor|Pənūʾél]] (*1 Crónicas* 4:4). Quizá dos familias se instalaron en el mismo lugar. Quizá también había dos ciudades.
 
-[[Yered|El otro Yèřèd]] vivía antes de las grandes aguas. Es el padre de Ḥănōkh (*Génesis* 5:18).
+[[Yered|El otro Yèřèd]] vivía antes de las grandes aguas. Es el padre de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Génesis* 5:18).
 
 ## Ver también
 

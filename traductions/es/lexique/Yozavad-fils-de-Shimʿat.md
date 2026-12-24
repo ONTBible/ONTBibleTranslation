@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Yōzāvād* / יוֹזָבָד). El nombre significa «**YHWH** ha dado». Su cómplice se llama Yəhōzāvād: es el mismo nombre, un poco más largo. *2 Crónicas* 24:26 lo escribe simplemente *Zāvād*.
+(*Yōzāvād* / יוֹזָבָד). El nombre significa «**YHWH** ha dado». Su cómplice se llama [[Yehozavad-fils-de-Shomer|Yəhōzāvād]]: es el mismo nombre, un poco más largo. *2 Crónicas* 24:26 lo escribe simplemente *Zāvād*.
 
 ## Dos servidores contra su rey
 
-Yōzāvād sirve al **mèlèkh** [[Yoʾash|Yōʾāsh]] en Yəřūshālayim. Un día se pone de acuerdo con [[Yehozavad-fils-de-Shomer|Yəhōzāvād]] para matarlo. *2 Reyes* 12:21-22 (12:20-21) sitúa la escena en Béth Milloʾ, un edificio de la ciudad. *2 Crónicas* 24:25 dice que el **mèlèkh** estaba acostado, herido por la guerra, y que lo mataron en su cama.
+Yōzāvād sirve al **mèlèkh** [[Yoʾash|Yōʾāsh]] en [[Yerushalayim|Yəřūshālayim]]. Un día se pone de acuerdo con [[Yehozavad-fils-de-Shomer|Yəhōzāvād]] para matarlo. *2 Reyes* 12:21-22 (12:20-21) sitúa la escena en [[Bet-Milloʾ|Béth Milloʾ]], un edificio de la ciudad. *2 Crónicas* 24:25 dice que el **mèlèkh** estaba acostado, herido por la guerra, y que lo mataron en su cama.
 
-Fue, dice ese libro, a causa de la sangre de los hijos de Yəhōyādāʿ, el **kohén**. *2 Crónicas* precisa también que la madre de Yōzāvād, [[Shimʿat|Shimʿāth]], era del pueblo de ʿAmmōn. El **mèlèkh** siguiente lo hace ejecutar.
+Fue, dice ese libro, a causa de la sangre de los hijos de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], el **kohén**. *2 Crónicas* precisa también que la madre de Yōzāvād, [[Shimʿat|Shimʿāth]], era del pueblo de [[ʿAmmon|ʿAmmōn]]. El **mèlèkh** siguiente lo hace ejecutar.
 
 ## Ver también
 

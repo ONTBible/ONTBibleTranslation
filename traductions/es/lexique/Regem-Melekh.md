@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *e* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Řègèm Mèlèkh* / רֶגֶם מֶלֶךְ). La segunda palabra es **mèlèkh**, rey. No se sabe qué significa la primera. El conjunto es quizá un título más que un nombre.
 
 ## ¿Hay que seguir llorando?
 
-El cuarto año de Dāřəyāwèsh, una delegación viene al templo de Yəřūshālayim, que se está reconstruyendo. Řègèm Mèlèkh está en ella, «*con sus hombres*» (*Zacarías* 7:2).
+El cuarto año de [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], una delegación viene al templo de [[Yerushalayim|Yəřūshālayim]], que se está reconstruyendo. Řègèm Mèlèkh está en ella, «*con sus hombres*» (*Zacarías* 7:2).
 
 La pregunta es sencilla. El primer templo ardió en el quinto mes (*2 Reyes* 25:8-9). Desde entonces se ayuna ese mes: «*¿Debo llorar en el quinto mes, como lo he hecho desde hace tantos años?*» (*Zacarías* 7:3). **YHWH** responde con otra pregunta: cuando ayunaban, ¿era por mí por quien ayunaban? (*Zacarías* 7:5).
 

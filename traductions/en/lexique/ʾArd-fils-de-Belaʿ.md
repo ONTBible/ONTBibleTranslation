@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*ʾAřd* / אַרְדְּ). We do not know what this name means.
 
@@ -16,7 +16,7 @@
 
 At the count of the tribes, [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] has two sons, ʾAřd and [[Naʿaman-fils-de-Belaʿ|Naʿămān]], and each is at the head of a family. That of ʾAřd is called the ʾAřdī (*Numbers* 26:40).
 
-*Genesis* gives the same two names, but among the sons of Binyāmin, one step higher (*Genesis* 46:21). These may be two uncles and two nephews, or the same two men listed differently. The text does not say.
+*Genesis* gives the same two names, but among the sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], one step higher (*Genesis* 46:21). These may be two uncles and two nephews, or the same two men listed differently. The text does not say.
 
 ## See also
 

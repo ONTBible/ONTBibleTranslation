@@ -9,11 +9,11 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 The name reaches us only in Greek, in the *Bəsōřōth*: *Beelzeboul* (Βεελζεβούλ). Under the Greek, we read *Baʿal*, the master, and a second word that the Greek does not allow us to fix.
 
-The most widely followed reading is *zəvul* (זְבֻל), ==the lofty dwelling==. It is the word of [[Shelomoh|Shəlomoh]] at the dedication of the Temple: *bānoh vānīthī béth zəvul lākh*, “*I have built, yes, built for you a house of dwelling*” (*1 Kings* 8:13). And the tablets of Ugarit give Baʿal the title *zbl*, “prince”. ==The master of the dwelling==, or ==the prince Baʿal==.
+The most widely followed reading is *zəvul* (זְבֻל), ==the lofty dwelling==. It is the word of [[Shelomoh|Shəlomoh]] at the dedication of the Temple: *bānoh vānīthī béth zəvul lākh*, “*I have built, yes, built for you a house of dwelling*” (*1 Kings* 8:13). And the tablets of Ugarit give [[Baʿal]] the title *zbl*, “prince”. ==The master of the dwelling==, or ==the prince [[Baʿal]]==.
 
 Others hear in it a word of later Hebrew, *zevel*, dung: an insult rather than a title. Dictionaries treat this as a popular reading. The ONT does not decide.
 

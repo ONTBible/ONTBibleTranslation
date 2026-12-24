@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿazyāh* / מַעַזְיָה). We do not know exactly what this name means. It ends with Yāh, a short form of **YHWH**.
 
 ## The last turn of service
 
-Under Dāwid, the **kohănīm** serve in turn, in twenty-four groups drawn by lot. The twenty-fourth, the last, is called Maʿazyāhū, a long form of the same name (*1 Chronicles* 24:18).
+Under [[Dawid|Dāwid]], the **kohănīm** serve in turn, in twenty-four groups drawn by lot. The twenty-fourth, the last, is called [[Maʿazyahu|Maʿazyāhū]], a long form of the same name (*1 Chronicles* 24:18).
 
-At the first return from Bāvèl, the fourteenth leader of the **kohănīm** is named Maʿadyāh (*Nehemiah* 12:5). In the next generation, the family is called Mōʿadyāh, and [[Piltay|Piltāy]] leads it (*Nehemiah* 12:17). It is thought that this is still Maʿazyāh: only one letter changes in the middle, and the place on the list is the same. The text does not say so.
+At the first return from [[Bavel|Bāvèl]], the fourteenth leader of **kohănīm** is named Maʿadyāh (*Nehemiah* 12:5). In the next generation, the family is called Mōʿadyāh, and [[Piltay|Piltāy]] leads it (*Nehemiah* 12:17). It is thought that this is still Maʿazyāh: the three names are written almost the same way, and the place on the list is the same. The text does not say.
 
 ## His seal
 

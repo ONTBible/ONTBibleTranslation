@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Zimřān* / זִמְרָן). We do not know what this name means. It looks like the verb *zāmař*, to play an instrument, but the link is not certain.
 

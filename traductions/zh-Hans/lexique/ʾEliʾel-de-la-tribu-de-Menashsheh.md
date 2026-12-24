@@ -1,0 +1,42 @@
+# Mənashshèh 支派的 ʾĔlīʾél
+
+## 读音
+
+*ʾê-li-ʾÊL*——重音在 *ʾÊL*。
+
+- *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
+
+## **Shém**（名字）
+
+（*ʾĔlīʾél* / אֱלִיאֵל）。这个名字的意思是“我的上帝是 **ʾÉl**”。**ʾÉl** 是上帝的名字，用的是单数。
+
+## 在 Ḥèřmōn 山脚下
+
+[[Yarden|Yařdén]] 河把 [[Menashsheh|Mənashshèh]] 支派分成两半。ʾĔlīʾél 是住在东边那一半的首领。他们的地方从 [[Bashan|Bāshān]] 一带一直伸到 [[Ḥermon|Ḥèřmōn]] 山，北方的那座高山（*历代志上* 5:23）。
+
+七个首领里，他排第三。文本说他们都是“*有名声的人*”（*历代志上* 5:24）。可是他们立过什么功，一件也没有讲。
+
+## 同名的人
+
+另有七个人也叫这个名字。
+
+- [[ʾEliʾel-chef-des-fils-de-Ḥevron|ʾĔlīʾél，Ḥèvřōn 子孙的首领]]
+- [[ʾEliʾel-fils-de-Shimʿi|ʾĔlīʾél，Shimʿī 的儿子]]
+- [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél，Shāshāq 的儿子]]
+- [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél，和 ʿŌvéd 一起点名的 gibbōř]]
+- [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél，Maḥăwīm]]
+- [[ʾEliʾel-septieme-des-chefs-de-Gad|ʾĔlīʾél，Gād 的第七位首领]]
+- [[ʾEliʾel-surveillant-sous-Ḥizqiyyahu|ʾĔlīʾél，Ḥizqiyyāhū 时期的监督]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֱלִיאֵל 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 447。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · אֱלִיאֵל
+
+叫这个名字的不止一个人；编号 447 是他们共用的。

@@ -6,7 +6,7 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es Dios». La misma palabra está dos veces.
 
@@ -14,7 +14,7 @@
 
 A ʾĔlīʾél lo llaman «*ha-Maḥăwīm*» (*1 Crónicas* 11:46). *Ha-* es el artículo, «el». Pero *-īm* es la marca del plural. «El» con un plural: para un solo hombre, es curioso. Quizá la palabra fue mal copiada. No se sabe de qué lugar se trata.
 
-Sigue siendo uno de los hombres fuertes de Dāwid. Un segundo [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél]] llega en el versículo siguiente, sin ningún sobrenombre. Es, pues, esa palabra extraña la que permite no confundirlos.
+Sigue siendo uno de los hombres fuertes de [[Dawid|Dāwid]]. Un segundo [[ʾEliʾel-gibbor-nomme-avec-ʿOved|ʾĔlīʾél]] llega en el versículo siguiente, sin ningún sobrenombre. Es, pues, esa palabra extraña la que permite no confundirlos.
 
 ## El mismo nombre
 

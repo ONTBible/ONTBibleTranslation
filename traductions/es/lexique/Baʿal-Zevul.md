@@ -9,11 +9,11 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 El nombre solo nos llega en griego, en las *Bəsōřōth*: *Beelzeboul* (Βεελζεβούλ). Bajo el griego se lee *Baʿal*, el señor, y una segunda palabra que el griego no permite fijar.
 
-La lectura más seguida es *zəvul* (זְבֻל), ==la morada elevada==. Es la palabra de [[Shelomoh|Shəlomoh]] en la dedicación del Templo: *bānoh vānīthī béth zəvul lākh*, «*he construido, sí, construido para ti una casa de morada*» (*1 Reyes* 8:13). Y las tablillas de Ugarit dan al Baʿal el título *zbl*, «príncipe». ==El señor de la morada==, o ==el Baʿal príncipe==.
+La lectura más seguida es *zəvul* (זְבֻל), ==la morada elevada==. Es la palabra de [[Shelomoh|Shəlomoh]] en la dedicación del Templo: *bānoh vānīthī béth zəvul lākh*, «*he construido, sí, construido para ti una casa de morada*» (*1 Reyes* 8:13). Y las tablillas de Ugarit dan al [[Baʿal]] el título *zbl*, «príncipe». ==El señor de la morada==, o ==el [[Baʿal]] príncipe==.
 
 Otros oyen en él una palabra del hebreo más tardío, *zevel*, el estiércol: un insulto más que un título. Los diccionarios consideran popular esta lectura. La ONT no decide.
 

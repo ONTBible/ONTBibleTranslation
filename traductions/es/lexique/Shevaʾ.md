@@ -9,7 +9,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəvāʾ* / שְׁבָא) es ==Saba==, un reino del mediodía de Arabia, en el Yemen de hoy. Se enriqueció con el comercio del incienso y de los perfumes. Dos reyes asirios dicen haber recibido de él oro, incienso y camellos, en 733 y en 715 antes de nuestra era.
 
@@ -27,11 +27,11 @@ Búscalo en el *Génesis*. Lo encuentras tres veces, con tres padres diferentes:
 
 ## La reina
 
-Un día, la reina de Shəvāʾ oye hablar de Shəlomoh. Viene con sus camellos, oro, especias aromáticas y piedras preciosas. No ha venido a vender. ==Ha venido a plantearle enigmas== (*1 Reyes* 10:1-2).
+Un día, la reina de Shəvāʾ oye hablar de [[Shelomoh|Shəlomoh]]. Viene con sus camellos, oro, especias aromáticas y piedras preciosas. No ha venido a vender. ==Ha venido a plantearle enigmas== (*1 Reyes* 10:1-2).
 
 Él responde a todo. Ella mira la casa, la mesa, los sirvientes, y «*ya no hubo en ella* **řūaḥ**» (10:5). Se queda sin aliento, se diría en español. El hebreo dice casi lo mismo.
 
-Luego habla, y es a **YHWH** a quien bendice: ha hecho de Shəlomoh un rey «*para cumplir* **mishpāt** *y* **tsədāqāh**» (10:9). ==La extranjera le dice al rey para qué sirve un rey.==
+Luego habla, y es a **YHWH** a quien bendice: ha hecho de [[Shelomoh|Shəlomoh]] un rey «*para cumplir* **mishpāt** *y* **tsədāqāh**» (10:9). ==La extranjera le dice al rey para qué sirve un rey.==
 
 ## El incienso no basta
 
@@ -39,7 +39,7 @@ Luego habla, y es a **YHWH** a quien bendice: ha hecho de Shəlomoh un rey «*pa
 
 ## Ver también
 
-Su casa: [[Raʿamah|Řaʿmāh]], su padre; [[Koush|Kūsh]], su abuelo; su hermano [[Dedan|Dədān]].
+En *Génesis* 10:7, [[Raʿamah|Řaʿmāh]], su padre; [[Koush|Kūsh]], su abuelo; [[Dedan|Dədān]], su hermano.
 
 El nombre que se le parece: [[Sevaʾ|Səvāʾ]].
 

@@ -9,15 +9,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Tsilləthay* / צִלְּתַי). The name comes from *tsél*, “shade”. In a country of strong sun, shade protects.
 
 ## The fifth of nine brothers
 
-Tsilləthay is a son of [[Shimʿi-pere-de-Yaqim|Shimʿī]], from the tribe of Binyāmin (*1 Chronicles* 8:20). His family is one of those that live in Yəřūshālayim (*1 Chronicles* 8:28).
+Tsilləthay is a son of [[Shimʿi-pere-de-Yaqim|Shimʿī]], from the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:20). His family is one of those that live in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
 
-[[Tsilletay-chef-de-mille-de-Menashsheh|The other Tsilləthay]] is from the tribe of Mənashshèh. He is a commander of a thousand men. He leaves his own people to join Dāwid, when Dāwid is going back to Tsīqəlag (*1 Chronicles* 12:21 (12:20)).
+[[Tsilletay-chef-de-mille-de-Menashsheh|The other Tsilləthay]] is from the tribe of [[Menashsheh|Mənashshèh]]. He is a commander of a thousand men. He leaves his own people to join [[Dawid|Dāwid]], when [[Dawid|Dāwid]] is going back to [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:21 (12:20)).
 
 ## See also
 

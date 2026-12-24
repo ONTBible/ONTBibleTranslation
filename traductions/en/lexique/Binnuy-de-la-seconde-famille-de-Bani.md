@@ -7,13 +7,13 @@
 - *oo*: as in “moon”.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Binnūy* / בִּנּוּי) means “built”, from the verb *bānāh*, to build.
 
 ## Bānī and Binnūy
 
-In Hebrew, the two names have the same first letters, and they stand side by side: “*and Bānī, and Binnūy, Shimʿī*” (*Ezra* 10:38). Binnūy is the fourteenth of the twenty-seven men of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] married to foreign women: thirteen names before him, thirteen after. In *Nehemiah*, a [[Binnuy-fils-de-Ḥenadad|Binnūy]] repairs the wall of Yəřūshālayim, but he is the son of Ḥénādād (*Nehemiah* 3:24).
+In Hebrew, the two names have the same first letters, and they stand side by side: “*and [[Bani-de-la-seconde-famille-de-Bani|Bānī]], and Binnūy, [[Shimʿi-de-la-seconde-famille-de-Bani|Shimʿī]]*” (*Ezra* 10:38). Binnūy is the fourteenth of the twenty-seven men of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] married to foreign women: thirteen names before him, thirteen after. In *Nehemiah*, a [[Binnuy-fils-de-Ḥenadad|Binnūy]] repairs the wall of [[Yerushalayim|Yəřūshālayim]], but he is the son of [[Ḥenadad-pere-de-Binnuy|Ḥénādād]] (*Nehemiah* 3:24).
 
 ## The same name
 

@@ -6,21 +6,21 @@
 
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Kařmī* / כַּרְמִי). The name comes from *kèřèm*, the vineyard. It may mean “vinedresser”.
 
 ## The last of the four
 
-[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] is the eldest of the sons of Yaʿăqov. He has four boys, and Kařmī always closes the list (*Genesis* 46:9; *Exodus* 6:14; *1 Chronicles* 5:3). No verse tells what he did.
+[[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] is the eldest of the sons of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. He has four boys, and Kařmī always closes the list (*Genesis* 46:9; *Exodus* 6:14; *1 Chronicles* 5:3). No verse tells what he did.
 
-He makes the journey when the whole family leaves Kənaʿan, driven by hunger, to join Yōséf in Mitsřayim. On that day, seventy people are counted.
+He makes the journey when the whole family leaves [[Kenaʿan|Kənaʿan]], driven by hunger, to join [[Yosef-fils-de-Yaʿaqov|Yōséf]] in [[Mitsrayim|Mitsřayim]]. On that day, seventy people are counted.
 
 ## A clan with his name
 
-Many years later, the people have come out of Mitsřayim and are camping on the banks of the Yařdén. [[Mosheh|Moshèh]] has the men who are able to fight counted. Kařmī's descendants then form “*the clan of the Kařmī*” (*Numbers* 26:6).
+Many years later, the people have come out of [[Mitsrayim|Mitsřayim]] and are camping on the banks of the [[Yarden|Yařdén]]. [[Mosheh|Moshèh]] has the men who are able to fight counted. Kařmī's descendants then form “*the clan of the Kařmī*” (*Numbers* 26:6).
 
-Another [[Karmi-fils-de-Zavdi|Kařmī]] is from the tribe of Yəhūdāh. His son ʿĀkhān stole part of the plunder of Yəřīḥō (*Joshua* 7:1). The two families must not be confused.
+Another [[Karmi-fils-de-Zavdi|Kařmī]] is from the tribe of [[Yehudah|Yəhūdāh]]. His son [[ʿAkhan|ʿĀkhān]] stole part of the plunder of [[Yeriḥo|Yəřīḥō]] (*Joshua* 7:1). The two families must not be confused.
 
 ## See also
 

@@ -6,9 +6,9 @@
 
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Gāmūl* / גָּמוּל) significa «destetado». Es el niño que ya no mama. ʾAvřāhām da un gran banquete el día en que Yitsḥāq es destetado (*Génesis* 21:8).
+(*Gāmūl* / גָּמוּל) significa «destetado». Es el niño que ya no mama. [[ʾAvraham|ʾAvřāhām]] da un gran banquete el día en que [[Yitsḥaq|Yitsḥāq]] es destetado (*Génesis* 21:8).
 
 ## El turno vigésimo segundo
 

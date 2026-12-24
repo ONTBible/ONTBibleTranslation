@@ -10,23 +10,23 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Géřəshom* / גֵּרְשֹׁם). El texto relaciona este nombre con la palabra *géř*, el extranjero que vive en tierra de otros. [[Mosheh|Moshèh]] explica su elección: «*Fui un extranjero en un país extranjero*» (*Éxodo* 2:22).
 
 ## Nacido lejos de los suyos
 
-Moshèh huyó de Mitsřayim, donde quieren matarlo. En el país de Midyān, se casa con [[Tsipporah|Tsippořāh]]. Géřəshom es su primer hijo. Cuando Moshèh y el pueblo acampan en el desierto, su abuelo Yithřō lo lleva allí con su madre y su hermano (*Éxodo* 18:3-5).
+[[Mosheh|Moshèh]] huyó de [[Mitsrayim|Mitsřayim]], donde quieren matarlo. En el país de [[Midyan|Midyān]], se casa con [[Tsipporah|Tsippořāh]]. Géřəshom es su primer hijo. Cuando [[Mosheh|Moshèh]] y el pueblo acampan en el desierto, su abuelo [[Yitro|Yithřō]] lo lleva allí con su madre y su hermano (*Éxodo* 18:3-5).
 
 ## Un descendiente ante un ídolo
 
-La tribu de Dān se apodera de una ciudad y levanta en ella una estatua. El **kohén** que la sirve se llama [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], «*hijo de Géřəshom, hijo de Mənashshèh*» (*Jueces* 18:30).
+La tribu de [[Dan|Dān]] se apodera de una ciudad y levanta en ella una estatua. El **kohén** que la sirve se llama [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], «*hijo de Géřəshom, hijo de Mənashshèh*» (*Jueces* 18:30).
 
-Pero Géřəshom es hijo de Moshèh. En hebreo, una sola letra separa los dos nombres, y algunos manuscritos la escriben por encima de la línea, como añadida. Muchos leen, pues, «hijo de Moshèh»: este **kohén** vendría de la familia del propio Moshèh.
+Pero Géřəshom es hijo de [[Mosheh|Moshèh]]. En hebreo, una sola letra separa los dos nombres, y algunos manuscritos la escriben por encima de la línea, como añadida. Muchos leen, pues, «hijo de [[Mosheh|Moshèh]]»: este **kohén** vendría de la familia del propio [[Mosheh|Moshèh]].
 
 ## Los guardianes de los tesoros
 
-En tiempos de Dāwid, otro descendiente, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], es responsable de los tesoros de la casa de **YHWH** (*1 Crónicas* 26:24). «Hijo de Géřəshom» quiere decir aquí que es de su familia, varias generaciones más tarde.
+En tiempos de [[Dawid|Dāwid]], otro descendiente, [[Shevuʾel-fils-de-Gereshom|Shəvūʾél]], es responsable de los tesoros de la casa de **YHWH** (*1 Crónicas* 26:24). «Hijo de Géřəshom» quiere decir aquí que es de su familia, varias generaciones más tarde.
 
 ## Ver también
 

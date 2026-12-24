@@ -4,23 +4,23 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי) may come from the verb *bānāh*, to build.
 
 ## In the midst of the crowd
 
-Bānī is a man of Léwī, the tribe that serves at the temple. On the day of the great reading, he is the second of the thirteen men who make the people understand the *tōřāh*. [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] is named just before him (*Nehemiah* 8:7). The people stay in their places, and these men are the ones who explain.
+Bānī is a man of [[Lewi|Léwī]], the tribe that serves at the temple. On the day of the great reading, he is the second of the thirteen men who make the people understand the *tōřāh*. [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] is named just before him (*Nehemiah* 8:7). The people stay in their places, and these men are the ones who explain.
 
 ## The cry on the steps
 
-On the twenty-fourth day of the same month, the people come back. They fast, covered in sackcloth and earth. Bānī goes up with seven others onto the steps of the Ləwiyyim. They cry out “*with a loud voice to **YHWH** their God*” (*Nehemiah* 9:4). There are two Bānī in this verse; [[Bani-second-du-nom-sur-les-marches|the other]] is named further on.
+On the twenty-fourth day of the same month, the people come back. They fast, covered in sackcloth and earth. Bānī goes up with seven others onto the steps of the [[Lewi|Ləwiyyim]]. They cry out “*with a loud voice to **YHWH** their God*” (*Nehemiah* 9:4). There are two Bānī in this verse; [[Bani-second-du-nom-sur-les-marches|the other]] is named further on.
 
 Then a group calls the crowd to stand up to bless **YHWH**. A Bānī is among them too (*Nehemiah* 9:5).
 
 ## Bānī or Binnūy?
 
-Two other lists of Ləwiyyim begin with Yéshūaʿ and [[Qadmiʾel|Qadmīʾél]]. Between the two, they have not Bānī but Binnūy (*Nehemiah* 10:10 (10:9) and 12:8). In Hebrew, the two names look very much alike. It may be the same man. The text does not say.
+Two other lists of [[Lewi|Ləwiyyim]] begin with [[Yeshuaʿ-fils-d-ʾAzanyah|Yéshūaʿ]] and [[Qadmiʾel|Qadmīʾél]]. Between the two, they have not Bānī but Binnūy (*Nehemiah* 10:10 (10:9) and 12:8). In Hebrew, the two names look very much alike. It may be the same man. The text does not say.
 
 ## The same name
 

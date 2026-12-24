@@ -9,19 +9,19 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). The name probably means “he comes to help”.
 
 ## The second son
 
-Yəʿūsh's father is ʿÉshèq, the brother of [[ʾAtsel|ʾĀtsél]]. He is named between [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], the eldest, and [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]] (*1 Chronicles* 8:39). The family is from Binyāmin.
+Yəʿūsh's father is [[ʿEsheq|ʿÉshèq]], the brother of [[ʾAtsel|ʾĀtsél]]. He is named between [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], the eldest, and [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]] (*1 Chronicles* 8:39). The family is from [[Binyamin|Binyāmin]].
 
-The name is ancient. [[Yeʿush-fils-de-ʿEsaw|A son of ʿÉsāw]] bore it, in the time of Yaʿăqov (*Genesis* 36:5). [[Yeʿush-fils-de-Bilhan|Another man of Binyāmin]] has the same name, one chapter earlier (*1 Chronicles* 7:10).
+The name is ancient. [[Yeʿush-fils-de-ʿEsaw|A son of ʿÉsāw]] bore it, in the time of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Genesis* 36:5). [[Yeʿush-fils-de-Bilhan|Another man of Binyāmin]] has the same name, one chapter earlier (*1 Chronicles* 7:10).
 
 ## See also
 
-House: [[ʾElʿasah-descendant-de-Shaʾul|ʾÈlʿāsāh]], the father.
+House: [[ʿEsheq|ʿÉshèq]], the father.
 
 Brothers: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]] and [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]].
 

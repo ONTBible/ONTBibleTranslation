@@ -8,17 +8,17 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Řitsyāʾ* / רִצְיָא). The name is connected to the verb *řātsāh*, “to take pleasure in”.
 
 ## The last name of ʾĀshéř
 
-Řitsyāʾ is the last man that the list of ʾĀshéř names (*1 Chronicles* 7:39). His father is called ʿUllāʾ there; this may be [[Shuʿal|Shūʿāl]]. Right after, the book gives the total of the tribe: leaders, fighters, 26,000 men (*1 Chronicles* 7:40). Then it comes back to Binyāmin.
+Řitsyāʾ is the last man that the list of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] names (*1 Chronicles* 7:39). His father is called [[ʿUllaʾ|ʿUllāʾ]] there; this may be [[Shuʿal|Shūʿāl]]. Right after, the book gives the total of the tribe: leaders, fighters, 26,000 men (*1 Chronicles* 7:40). Then it comes back to [[Binyamin|Binyāmin]].
 
 ## See also
 
-House: [[Shuʿal|Shūʿāl]], the father.
+His house: [[ʿUllaʾ|ʿUllāʾ]] his father, perhaps [[Shuʿal|Shūʿāl]].
 
 Brothers: [[ʾAraḥ-fils-de-Shuʿal|ʾĀřaḥ]] and [[Ḥanniʾel-fils-de-Shuʿal|Ḥannīʾél]].
 

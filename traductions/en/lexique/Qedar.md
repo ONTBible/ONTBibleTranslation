@@ -7,7 +7,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Qédāř* / קֵדָר). The name may mean “the dark one”, or “the one with the black tents”.
 
@@ -19,21 +19,21 @@ Of the man himself, we know nothing else. Everywhere else, Qédāř is the name 
 
 ## Black tents
 
-These people live in dark tents. A young woman browned by the sun uses them to describe herself: “*I am black and beautiful, daughters of Yəřūshālayim, like the tents of Qédāř*” (*Song of Songs* 1:5).
+These people live in dark tents. A young woman browned by the sun uses them to describe herself: “*I am black and beautiful, daughters of [[Yerushalayim|Yəřūshālayim]], like the tents of Qédāř*” (*Song of Songs* 1:5).
 
 In a psalm, a man complains of living as a stranger, “*near the tents of Qédāř*” (*Psalms* 120:5). He speaks of **shālōm**, of peace, he says, and around him people want war.
 
 ## Flocks at the market
 
-Qédāř raises sheep and goats. Its leaders trade with Tsoř, the great port: they sell it lambs, rams and goats (*Ezekiel* 27:21).
+Qédāř raises sheep and goats. Its leaders trade with [[Tsor|Tsoř]], the great port: they sell it lambs, rams and goats (*Ezekiel* 27:21).
 
-Yəshaʿyāhū pictures these flocks on the way to Yəřūshālayim: “*All the flocks of Qédāř will gather to you*” (*Isaiah* 60:7). Elsewhere, he invites the villages of Qédāř to raise their voice, along with the whole desert (*Isaiah* 42:11).
+[[Yeshaʿyahu|Yəshaʿyāhū]] pictures these flocks on the way to [[Yerushalayim|Yəřūshālayim]]: “*All the flocks of Qédāř will gather to you*” (*Isaiah* 60:7). Elsewhere, he invites the villages of Qédāř to raise their voice, along with the whole desert (*Isaiah* 42:11).
 
 ## The end announced
 
-Qédāř also has archers, **gibbōřīm**, fighters who are feared. Yet Yəshaʿyāhū announces that in one year, counted to the day, “*all the **kāvōd** of Qédāř will come to an end*”: everything that makes its weight and its strength. Of the archers, few will be left (*Isaiah* 21:16-17).
+Qédāř also has archers, **gibbōřīm**, fighters who are feared. Yet [[Yeshaʿyahu|Yəshaʿyāhū]] announces that in one year, counted to the day, “*all the **kāvōd** of Qédāř will come to an end*”: everything that makes its weight and its strength. Of the archers, few will be left (*Isaiah* 21:16-17).
 
-Yiřməyāhū speaks of the blow dealt to them by [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** of Bāvèl. The order is given to take their tents, their flocks and their camels (*Jeremiah* 49:28-29). ==It is a people that lives undisturbed, says the text, without gates or bolts== (*Jeremiah* 49:31).
+[[Yirmeyahu|Yiřməyāhū]] speaks of the blow dealt to them by [[Nevukhadnettsar|Nəvūkhadnètstsař]], **mèlèkh** of [[Bavel|Bāvèl]]. The order is given to take their tents, their flocks and their camels (*Jeremiah* 49:28-29). ==It is a people that lives undisturbed, says the text, without gates or bolts== (*Jeremiah* 49:31).
 
 ## See also
 

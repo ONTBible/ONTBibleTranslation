@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Ḥāřim* / חָרִם) significa «consagrado», puesto aparte para Dios.
 
 ## Un padre, o un antepasado
 
-Cerca de la torre de los Hornos, uno de los constructores es [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], hijo de Ḥāřim (*Nehemías* 3:11). Ḥāřim puede ser su padre. Pero es también el nombre de [[Ḥarim-ancêtre-de-320-hommes-revenus|una familia]] que volvió de Bāvèl, de trescientas veinte personas (*Esdras* 2:32). «Hijo de Ḥāřim» querría decir entonces «de la familia de Ḥāřim». El hebreo emplea la misma palabra en los dos casos, y el versículo no dice más.
+Cerca de la torre de los Hornos, uno de los constructores es [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]], hijo de Ḥāřim (*Nehemías* 3:11). Ḥāřim puede ser su padre. Pero es también el nombre de [[Ḥarim-ancêtre-de-320-hommes-revenus|una familia]] que volvió de [[Bavel|Bāvèl]], de trescientas veinte personas (*Esdras* 2:32). «Hijo de Ḥāřim» querría decir entonces «de la familia de Ḥāřim». El hebreo emplea la misma palabra en los dos casos, y el versículo no dice más.
 
 ## Ver también
 

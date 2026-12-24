@@ -8,13 +8,13 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). Se reconoce en él el verbo *shāmaʿ*, oír. El sentido exacto del nombre no es seguro.
 
 ## El hombre de Řāmāh
 
-Las viñas del **mèlèkh** Dāwid están confiadas a Shimʿī, un hombre de Řāmāh (*1 Crónicas* 27:27). Varias ciudades se llaman así, porque la palabra significa «altura». No se sabe cuál es la suya. Su trabajo termina en la cosecha. El vino, una vez almacenado, pasa a la guarda de otro, [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]]. Dieciséis hombres llevan el nombre de Shimʿī en la Biblia.
+Las viñas del **mèlèkh** [[Dawid|Dāwid]] están confiadas a Shimʿī, un hombre de [[Ramah|Řāmāh]] (*1 Crónicas* 27:27). Varias ciudades se llaman así, porque la palabra significa «altura». No se sabe cuál es la suya. Su trabajo termina en la cosecha. El vino, una vez almacenado, pasa a la guarda de otro, [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]]. Dieciséis hombres llevan el nombre de Shimʿī en la Biblia.
 
 ## El mismo nombre
 

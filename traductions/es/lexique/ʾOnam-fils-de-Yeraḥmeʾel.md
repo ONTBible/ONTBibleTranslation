@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾŌnām* / אוֹנָם). El nombre significa «vigoroso».
 
@@ -15,7 +15,7 @@
 
 [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] tiene seis hijos. De cuatro de ellos solo se lee el nombre. ʾŌnām, el hijo de la segunda mujer, tiene derecho a casi todo lo que sigue.
 
-Tiene dos hijos, [[Shammay-fils-d-ʾOnam|Shammay]] y [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] (*1 Crónicas* 2:28). El linaje de Shammay continúa durante generaciones, hasta el final de la lista (*1 Crónicas* 2:41). El de Yādāʿ se cierra antes.
+Tiene dos hijos, [[Shammay-fils-d-ʾOnam|Shammay]] y [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] (*1 Crónicas* 2:28). El linaje de [[Shammay-fils-d-ʾOnam|Shammay]] continúa durante generaciones, hasta el final de la lista (*1 Crónicas* 2:41). El de [[Yadaʿ-fils-de-ʾOnam|Yādāʿ]] se cierra antes.
 
 ## Ver también
 

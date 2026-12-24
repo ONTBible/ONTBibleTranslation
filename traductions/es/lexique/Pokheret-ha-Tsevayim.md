@@ -13,13 +13,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Pokhèřèth ha-Tsəvāyim* / פֹּכֶרֶת הַצְּבָיִם) significa «la que ata las gacelas».
 
 ## ¿Un oficio convertido en nombre?
 
-Este nombre se parece a un oficio: atrapar las gacelas y atarlas. Tiene la forma de una palabra femenina, pero el hebreo da a veces esa forma a una función, aunque la ejerza un hombre. La familia desciende de los servidores del rey Shəlomoh. Vuelve de Bāvèl con la primera caravana, justo antes de la de [[ʾAmi|ʾĀmī]] (*Esdras* 2:57; *Nehemías* 7:59). Quizá se cazaba la gacela para la mesa del rey, pero el texto no dice nada de ello aquí.
+Este nombre se parece a un oficio: atrapar las gacelas y atarlas. Tiene la forma de una palabra femenina, pero el hebreo da a veces esa forma a una función, aunque la ejerza un hombre. La familia desciende de los servidores del rey [[Shelomoh|Shəlomoh]]. Vuelve de [[Bavel|Bāvèl]] con la primera caravana, justo antes de la de [[ʾAmi|ʾĀmī]] (*Esdras* 2:57; *Nehemías* 7:59). Quizá se cazaba la gacela para la mesa del rey, pero el texto no dice nada de ello aquí.
 
 ## Cómo lo sabemos
 

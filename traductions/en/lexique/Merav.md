@@ -7,25 +7,25 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Méřav* / מֵרַב). We do not know what this name means.
 
 ## Promised to Dāwid
 
-Méřav is the elder of the two daughters of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:49). Her father offers her to [[Dawid|Dāwid]], the young man who wins his battles: “*Here is my elder daughter, Méřav. She is the one I will give you as **ʾishshāh***” (*1 Samuel* 18:17). In exchange, Dāwid will have to fight.
+Méřav is the elder of the two daughters of [[Shaʾul-fils-de-Qish|Shāʾūl]] (*1 Samuel* 14:49). Her father offers her to [[Dawid|Dāwid]], the young man who wins his battles: “*Here is my elder daughter, Méřav. She is the one I will give you as **ʾishshāh***” (*1 Samuel* 18:17). In exchange, [[Dawid|Dāwid]] will have to fight.
 
-The story says what Shāʾūl has in mind. He hopes that the Pəlishtīm will kill Dāwid in his place.
+The story says what [[Shaʾul-fils-de-Qish|Shāʾūl]] has in mind. He hopes that the [[Pelishtim|Pəlishtīm]] will kill [[Dawid|Dāwid]] in his place.
 
 ## Given to another
 
-Dāwid answers that he is too small a person to become the son-in-law of the **mèlèkh**. When the time comes, Méřav is given to [[ʿAdriʾel|ʿAdřīʾél]] (*1 Samuel* 18:19). No one explains why, and we do not know what she thinks of it. It is her sister Mīkhal whom Dāwid marries.
+[[Dawid|Dāwid]] answers that he is too small a person to become the son-in-law of the **mèlèkh**. When the time comes, Méřav is given to [[ʿAdriʾel|ʿAdřīʾél]] (*1 Samuel* 18:19). No one explains why, and we do not know what she thinks of it. It is her sister [[Mikhal|Mīkhal]] whom [[Dawid|Dāwid]] marries.
 
 ## Five sons put to death
 
-Shāʾūl had put people of Givʿōn to death. Years later, they demand seven men of his family. Dāwid hands over to them two sons of Shāʾūl and five of his grandsons, born to ʿAdřīʾél (*2 Samuel* 21:8).
+[[Shaʾul-fils-de-Qish|Shāʾūl]] had put people of [[Givʿon|Givʿōn]] to death. Years later, they demand seven men of his family. [[Dawid|Dāwid]] hands over to them two sons of [[Shaʾul-fils-de-Qish|Shāʾūl]] and five of his grandsons, born to [[ʿAdriʾel|ʿAdřīʾél]] (*2 Samuel* 21:8).
 
-The Hebrew says that their mother is Mīkhal. But Mīkhal had no child (*2 Samuel* 6:23), and ʿAdřīʾél is Méřav's husband. So several translations write “Méřav” here.
+The Hebrew says that their mother is [[Mikhal|Mīkhal]]. But [[Mikhal|Mīkhal]] had no child (*2 Samuel* 6:23), and [[ʿAdriʾel|ʿAdřīʾél]] is Méřav's husband. So several translations write “Méřav” here.
 
 ## See also
 

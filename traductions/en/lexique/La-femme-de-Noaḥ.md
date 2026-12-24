@@ -2,7 +2,7 @@
 
 ## Expected on board
 
-**ʾĔlohīm** announces the waters to [[Noaḥ]] and tells him who will go up into the great wooden box: “*you, your sons, your **ʾishshāh** and your sons' wives with you*” (*Genesis* 6:18). So she has her place before anything begins. It is Noaḥ who is told. The story does not tell how she learns of it.
+**ʾĔlohīm** announces the waters to [[Noaḥ]] and tells him who will go up into the great wooden box: “*you, your sons, your **ʾishshāh** and your sons' wives with you*” (*Genesis* 6:18). So she has her place before anything begins. It is [[Noaḥ]] who is told. The story does not tell how she learns of it.
 
 Her name is never given. The three sons, however, are named at every stage. The book of Jubilees, much later, calls her Emzara.
 

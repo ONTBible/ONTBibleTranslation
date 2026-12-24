@@ -6,17 +6,17 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל) means “**YHWH** is God”.
 
 ## Guarding what was given
 
-Yōʾél is a man of Léwī from the family of Géřəshōn. When [[Dawid|Dāwid]] counts the Ləwiyyim, he is the third and last of the sons of Laʿdān (*1 Chronicles* 23:8). He receives a definite task with [[Zetam|Zéthām]]: to watch over “*the treasures of the house*” of **YHWH** (*1 Chronicles* 26:22). In this second verse, Zéthām and he are the sons of [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]. In the first, they seem to be his brothers.
+Yōʾél is a man of [[Lewi|Léwī]] from the family of [[Gereshon|Géřəshōn]]. When [[Dawid|Dāwid]] counts the [[Lewi|Ləwiyyim]], he is the third and last of the sons of [[Livni-fils-de-Gereshon|Laʿdān]] (*1 Chronicles* 23:8). He receives a definite task with [[Zetam|Zéthām]]: to watch over “*the treasures of the house*” of **YHWH** (*1 Chronicles* 26:22). In this second verse, [[Zetam|Zéthām]] and he are the sons of [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]. In the first, they seem to be his brothers.
 
 ## See also
 
-House: [[Livni-fils-de-Gereshon|Livnī]], the father.
+House: [[Livni-fils-de-Gereshon|Laʿdān]], the father. Laʿdān may be another name for [[Livni-fils-de-Gereshon|Livnī]].
 
 Brothers: [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] and [[Zetam|Zéthām]].
 

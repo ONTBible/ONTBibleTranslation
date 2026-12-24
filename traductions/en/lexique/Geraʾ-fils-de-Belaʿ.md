@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Géřāʾ* / גֵּרָא). We are not sure of the meaning of this name.
 
@@ -16,7 +16,7 @@
 
 Géřāʾ is the second son of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] (*1 Chronicles* 8:3). Two verses further down, in the same string of names, we read again “*and Géřāʾ*” (*1 Chronicles* 8:5). Two brothers with the same name? One name copied twice? We do not know.
 
-The tribe of Binyāmin loved this name. *Genesis* gives it to a [[Geraʾ-fils-de-Binyamin|son of Binyāmin]] (*Genesis* 46:21). In Dāwid's time, it is the name of the [[Geraʾ-pere-de-Shimʿi|father of Shimʿī]], the man who throws stones at the **mèlèkh** Dāwid, the king (*2 Samuel* 16:5-6).
+The tribe of [[Binyamin|Binyāmin]] loved this name. *Genesis* gives it to a [[Geraʾ-fils-de-Binyamin|son of Binyāmin]] (*Genesis* 46:21). In [[Dawid|Dāwid]]'s time, it is the name of the [[Geraʾ-pere-de-Shimʿi|father of Shimʿī]], the man who throws stones at the **mèlèkh** [[Dawid|Dāwid]], the king (*2 Samuel* 16:5-6).
 
 ## See also
 

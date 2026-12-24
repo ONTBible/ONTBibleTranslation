@@ -7,13 +7,13 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bənāyāh* / בְּנָיָה) means “Yāh has built”. Yāh is a short form of **YHWH**.
 
 ## The very last name
 
-==The list of men married to foreign women counts more than a hundred names, and it stops at the name of Bənāyāh== (*Ezra* 10:43). He is the seventh of the men of Nəvō, after [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]. The sentence that follows also ends the book of *Ezra*: all these men had taken foreign wives, and some had had children (*Ezra* 10:44). The book closes there, without saying what became of them.
+==The list of men married to foreign women counts more than a hundred names, and it stops at the name of Bənāyāh== (*Ezra* 10:43). He is the seventh of the men of [[Nevo|Nəvō]], after [[Yoʾel-de-la-famille-de-Nevo|Yōʾél]]. The sentence that follows also ends the book of *Ezra*: all these men had taken foreign wives, and some had had children (*Ezra* 10:44). The book closes there, without saying what became of them.
 
 ## The same name
 

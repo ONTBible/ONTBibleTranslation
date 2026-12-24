@@ -7,19 +7,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yaʿăzīʾél* / יַעֲזִיאֵל): no se sabe qué significa este nombre. Termina en **ʾÉl**, un nombre de Dios.
 
 ## Tres versículos, tres maneras de escribirlo
 
-Este hombre de Léwī es un músico de [[Dawid|Dāwid]]. Se lo puede seguir de versículo en versículo gracias a sus vecinos, porque su nombre cambia cada vez.
+Este hombre de [[Lewi|Léwī]] es un músico de [[Dawid|Dāwid]]. Se lo puede seguir de versículo en versículo gracias a sus vecinos, porque su nombre cambia cada vez.
 
-Cuando se elige a los músicos, se llama Yaʿăzīʾél (*1 Crónicas* 15:18). Dos versículos más adelante, es ʿĂzīʾél, entre los mismos dos hombres, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] y [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Crónicas* 15:20). En el capítulo siguiente, se lee en ese lugar Yəʿīʾél (*1 Crónicas* 16:5). Un copista pudo equivocarse. El verdadero nombre era quizá ʿUzzīʾél, que es corriente entre los Ləwiyyim.
+Cuando se elige a los músicos, se llama Yaʿăzīʾél (*1 Crónicas* 15:18). Dos versículos más adelante, es ʿĂzīʾél, entre los mismos dos hombres, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]] y [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Crónicas* 15:20). En el capítulo siguiente, se lee en ese lugar Yəʿīʾél (*1 Crónicas* 16:5). Un copista pudo equivocarse. El verdadero nombre era quizá ʿUzzīʾél, que es corriente entre los [[Lewi|Ləwiyyim]].
 
 ## Su trabajo
 
-Toca el arpa mientras el arca de **YHWH** sube a Yəřūshālayim. Después, Dāwid lo conserva entre los músicos que sirven delante del arca, en su tienda. Si es de verdad el Yəʿīʾél del versículo 5, ocupa allí el tercer lugar, después de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y Zəkhařyāhū.
+Toca el arpa mientras el arca de **YHWH** sube a [[Yerushalayim|Yəřūshālayim]]. Después, [[Dawid|Dāwid]] lo conserva entre los músicos que sirven delante del arca, en su tienda. Si es de verdad el Yəʿīʾél del versículo 5, ocupa allí el tercer lugar, después de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]].
 
 ## Cómo lo sabemos
 

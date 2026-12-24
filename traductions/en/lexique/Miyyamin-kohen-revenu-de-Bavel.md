@@ -7,13 +7,13 @@
 - *n*: clearly sounded: say *ee*, then *n*.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Miyyāmin* / מִיָּמִן): we do not know exactly what this name means.
 
 ## Three ways to write it
 
-Miyyāmin is a chief of **kohănīm**, those who serve in the sanctuary. He comes up from Bāvèl at the first return, the thirteenth on the list. There, his name is written Miyyāmīn (*Nehemiah* 12:5). In the next generation, we read Minyāmīn (*Nehemiah* 12:17). On the pledge of the people, it is Miyyāmin (*Nehemiah* 10:8 (10:7)). It is the same name in three forms.
+Miyyāmin is a chief of **kohănīm**, those who serve in the sanctuary. He comes up from [[Bavel|Bāvèl]] at the first return, the thirteenth on the list. There, his name is written Miyyāmīn (*Nehemiah* 12:5). In the next generation, we read Minyāmīn (*Nehemiah* 12:17). On the pledge of the people, it is Miyyāmin (*Nehemiah* 10:8 (10:7)). It is the same name in three forms.
 
 ## The missing chief
 

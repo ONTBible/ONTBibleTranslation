@@ -8,15 +8,15 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*ʿAzmāwèth* / עַזְמָוֶת). No se sabe con certeza qué significa este nombre. Se reconoce en él *māwèth*, «la muerte».
 
 ## ¿Padre, o aldea?
 
-Dos arqueros llegan junto a Dāwid en Tsīqəlag: [[Yeziʾel|Yəzīʾél]] y [[Pelet-fils-de-ʿAzmawet|Pèlèt]], «*hijos de ʿAzmāwèth*» (*1 Crónicas* 12:3).
+Dos arqueros llegan junto a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]]: [[Yeziʾel|Yəzīʾél]] y [[Pelet-fils-de-ʿAzmawet|Pèlèt]], «*hijos de ʿAzmāwèth*» (*1 Crónicas* 12:3).
 
-ʿAzmāwèth es quizá su padre. Es también el nombre de un pueblo cercano a Yəřūshālayim: 42 hombres de allí volverán de Bāvèl (*Esdras* 2:24). «Hijos de» un pueblo, en hebreo, quiere decir «gente de ese pueblo». Por último, uno de los hombres fuertes de Dāwid se llama también [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]] (*2 Samuel* 23:31).
+ʿAzmāwèth es quizá su padre. Es también el nombre de un pueblo cercano a [[Yerushalayim|Yəřūshālayim]]: 42 hombres de allí volverán de [[Bavel|Bāvèl]] (*Esdras* 2:24). «Hijos de» un pueblo, en hebreo, quiere decir «gente de ese pueblo». Por último, uno de los hombres fuertes de [[Dawid|Dāwid]] se llama también [[ʿAzmawet-de-Baḥurim|ʿAzmāwèth]] (*2 Samuel* 23:31).
 
 ## Ver también
 

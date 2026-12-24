@@ -7,21 +7,21 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsoř* / צֹר) — you can hear ==rock== in it: *tsoř* means hard stone, and *tsūř* (צוּר), a very close word, solid rock. The name suits the city: an island of rock, seven hundred paces from the shore, just under a kilometer, south of [[Tsīdon]]. A city of merchants and sailors, set on the sea. Alexander had to build a causeway in the water to take it, and the island has been joined to the coast ever since. *Joshua* 19:29 already calls it “*the fortified city of Tsoř*”.
 
 ## The hands that built the house
 
-The corpus first knows it as ==an ally==. Ḥīřām, king of Tsoř, sends [[Dāwid]] cedar, carpenters and stonecutters (*2 Samuel* 5:11). Then he sends [[Shelomoh|Shəlomoh]] the timber of the [[Levanon|Ləvānōn]] for the house of **YHWH**, and the two kings make a **bəřīth** (*1 Kings* 5:26 (5:12)).
+The corpus first knows it as ==an ally==. [[Ḥiram-roi-de-Tsor|Ḥīřām]], king of Tsoř, sends [[Dāwid]] cedar, carpenters and stonecutters (*2 Samuel* 5:11). Then he sends [[Shelomoh|Shəlomoh]] the timber of the [[Levanon|Ləvānōn]] for the house of **YHWH**, and the two kings make a **bəřīth** (*1 Kings* 5:26 (5:12)).
 
-Another Ḥīřām, son of a widow and of a father from Tsoř, casts the bronze for the columns of the house (*1 Kings* 7:13-14). ==The house of **YHWH** bears the work of Tsoř.==
+Another [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], son of a widow and of a father from Tsoř, casts the bronze for the columns of the house (*1 Kings* 7:13-14). ==The house of **YHWH** bears the work of Tsoř.==
 
-Ḥīřām calls Shəlomoh “*my brother*” (*1 Kings* 9:13). Much later, *Amos* 1:9 will reproach Tsoř for not having remembered “*the* **bəřīth** *of brothers*”.
+[[Ḥiram-roi-de-Tsor|Ḥīřām]] calls [[Shelomoh|Shəlomoh]] “*my brother*” (*1 Kings* 9:13). Much later, *Amos* 1:9 will reproach Tsoř for not having remembered “*the* **bəřīth** *of brothers*”.
 
 ## The city that called itself complete
 
-Then comes the judgment, and it is long: *Isaiah* 23, and three chapters of *Ezekiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] paints the city as a ship: planking of cypress, a mast of cedar from the Ləvānōn, a sail of embroidered linen from [[Mitsřayim]], rowers from the neighboring cities. She says to herself: “*I am* **kālīl** *in beauty*” — ==complete==. The ship sinks in the heart of the seas (*Ezekiel* 27).
+Then comes the judgment, and it is long: *Isaiah* 23, and three chapters of *Ezekiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] paints the city as a ship: planking of cypress, a mast of cedar from the [[Levanon|Ləvānōn]], a sail of embroidered linen from [[Mitsřayim]], rowers from the neighboring cities. She says to herself: “*I am* **kālīl** *in beauty*” — ==complete==. The ship sinks in the heart of the seas (*Ezekiel* 27).
 
 The city whose name is “rock” will be scraped until it is nothing more ==than bare rock==, a place where nets are spread out (*Ezekiel* 26:4-5). And *Zechariah* 9:3 makes its name ring out: Tsoř has built itself a *mātsōř*, ==a rampart==.
 
@@ -35,7 +35,7 @@ The text speaks to the king of a real city, and gives him a story that goes back
 
 ## In the time of the Bəsōřōth
 
-The city is still there in the time of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. People come from the region of Tsoř and Tsīdon to hear him (*Mark* 3:8). He himself goes into this territory, where a woman who is not from [[Yisřāʾél]] asks him for the crumbs that fall from the table (*Mark* 7:24-30). Later, a boat unloads its cargo at Tsoř; the travelers find disciples there and stay seven days, then everyone, ==women and children included==, walks with them out of the city and kneels on the shore to pray (*Acts of the Apostles* 21:3-6).
+The city is still there in the time of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. People come from the region of Tsoř and [[Tsidon|Tsīdon]] to hear him (*Mark* 3:8). He himself goes into this territory, where a woman who is not from [[Yisřāʾél]] asks him for the crumbs that fall from the table (*Mark* 7:24-30). Later, a boat unloads its cargo at Tsoř; the travelers find disciples there and stay seven days, then everyone, ==women and children included==, walks with them out of the city and kneels on the shore to pray (*Acts of the Apostles* 21:3-6).
 
 ## See also
 

@@ -9,7 +9,7 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Tsəvoyīm* / צְבֹיִים) es una de las cinco ciudades de la llanura. Su rey se llama [[Shèmʾévèř]] (*Génesis* 14:2). Nadie ha encontrado la ciudad, y el texto no explica su nombre.
 
@@ -19,11 +19,11 @@ Los escribas lo escriben de tres maneras. ==Sin embargo, es una sola ciudad==:
 - צביים, en *Génesis* 14:2 y 14:8, y en *Deuteronomio* 29:22 (29:23);
 - כִּצְבֹאיִם, con una *ʾālèf* de más, en *Oseas* 11:8.
 
-Existe también un valle de Tsəvoʿīm, que mira hacia el desierto (*1 Samuel* 13:18). Se escribe con una *ʿayin*. ==Es otro lugar.==
+Existe también un valle de [[Tsevoʿim|Tsəvoʿīm]], que mira hacia el desierto (*1 Samuel* 13:18). Se escribe con una *ʿayin*. ==Es otro lugar.==
 
 ## Una guerra, luego una ruina
 
-La ciudad aparece primero en una frontera. *Génesis* 10:19 dice hasta dónde llegan los Kənaʿănīm, y ella sirve de punto de referencia.
+La ciudad aparece primero en una frontera. *Génesis* 10:19 dice hasta dónde llegan los [[Kenaʿani|Kənaʿănīm]], y ella sirve de punto de referencia.
 
 Luego entra en guerra. Los cinco reyes de la llanura sirvieron a [[Kedorlaʿomer|Kədořlāʿomèř]] doce años, y en el año decimotercero se rebelan (*Génesis* 14:4). Pierden la batalla.
 

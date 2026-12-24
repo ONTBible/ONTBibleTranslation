@@ -7,13 +7,13 @@
 - *puh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Pədāyāh* / פְּדָיָה) means “**YHWH** has redeemed”, as one pays to set someone free.
 
 ## A family of Binyāmin
 
-Pədāyāh is the third ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Nehemiah* 11:7). His tribe, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], lives very close to Yəřūshālayim, on the north side. After the return from Bāvèl, some of its people stay in the villages, at Gèvaʿ, at Béth ʾÉl, at ʿĂnāthōth (*Nehemiah* 11:31-32). Others come to live in the city, like Sallūʾ. The text does not say where Pədāyāh had lived.
+Pədāyāh is the third ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]] (*Nehemiah* 11:7). His tribe, [[Binyamin|Binyāmin]], lives very close to [[Yerushalayim|Yəřūshālayim]], on the north side. After the return from [[Bavel|Bāvèl]], some of its people stay in the villages, at [[Gevaʿ|Gèvaʿ]], at [[Bet-ʾEl|Béth ʾÉl]], at [[ʿAnatot|ʿĂnāthōth]] (*Nehemiah* 11:31-32). Others come to live in the city, like [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. The text does not say where Pədāyāh had lived.
 
 ## See also
 

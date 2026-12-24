@@ -1,0 +1,57 @@
+# Ḥănanyāh, Sohn von Shāshāq
+
+## Aussprache
+
+*ḥa-nan-JA* — betont wird *JA*.
+
+- *ḥ*: ein starkes, warmes *h*, tief aus der Kehle gehaucht, wie beim Anhauchen einer Fensterscheibe. Die Kehle wird ein wenig eng, aber nichts kratzt.
+- *n*: deutlich zu hören, wie im Deutschen: erst *a*, dann *n*.
+- *h*: am Wortende hört man es nicht.
+
+## Der **Shém**
+
+(*Ḥănanyāh* / חֲנַנְיָה) bedeutet „Yāh hat Gunst erwiesen“. *Yāh* ist eine Kurzform von **YHWH**.
+
+## Ein häufiger Name
+
+Ḥănanyāh ist der siebte Sohn von [[Shashaq|Shāshāq]] (*1. Chronik* 8:24). Der Name ist einer der häufigsten in der Bibel.
+
+Einer von denen, die ihn tragen, ist [[Ḥananyah-compagnon-de-Daniyyeʾl|ein junger Mann aus Yəhūdāh]], der mit [[Daniyyeʾl|Dāniyyéʾl]] nach [[Bavel|Bāvèl]] gebracht wird (*Daniel* 1:6). Ein anderer, [[Ḥananyah-fils-de-ʿAzzur|Sohn von ʿAzzūř]], kommt aus [[Givʿon|Givʿōn]], einer Stadt in [[Binyamin|Binyāmin]], dem Stamm unseres Mannes. Er stellt sich vor dem ganzen Volk gegen [[Yirmeyahu|Yiřməyāhū]] (*Jeremia* 28:1).
+
+## Siehe auch
+
+Das Haus: [[Shashaq|Shāshāq]], der Vater.
+
+Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEliʾel-fils-de-Shashaq|ʾĔlīʾél]], [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]], [[Zikhri-fils-de-Shashaq|Zikhřī]], [[Ḥanan-fils-de-Shashaq|Ḥānān]], [[ʿElam-fils-de-Shashaq|ʿÉlām]], [[ʿAntotiyyah|ʿAnthothiyyāh]], [[Yifdeyah|Yifdəyāh]] und [[Penuʾel-fils-de-Shashaq|Pənūʾél]].
+
+## Derselbe Name
+
+Fünfzehn weitere Personen tragen ihn.
+
+- [[Ḥananyah-de-Dammaseq|Ḥănanyāh von Dammèsèq]]
+- [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh aus der Familie von Bévay]]
+- [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh aus der Familie von Yiřməyāh]]
+- [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|Ḥănanyāh, Oberhaupt des Volkes unter Nəḥèmyāh]]
+- [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, Gefährte von Dāniyyéʾl]]
+- [[Ḥananyah-fils-de-Heman|Ḥănanyāh, Sohn von Hémān]]
+- [[Ḥananyah-fils-de-Shelemyah|Ḥănanyāh, Sohn von Shèlèmyāh]]
+- [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh, Sohn von Zəřubbāvèl]]
+- [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, Sohn von ʿAzzūř]]
+- [[Ḥananyah-grand-pere-de-Yirʾiyyayh|Ḥănanyāh, Großvater von Yiřʾiyyāyh]]
+- [[Ḥananyah-joueur-de-trompette-à-la-fête|Ḥănanyāh, Trompeter beim Fest]]
+- [[Ḥananyah-le-kohen-gadol|Ḥănanyāh, der kohén gādōl]]
+- [[Ḥananyah-le-parfumeur|Ḥănanyāh, der Salbenmacher]]
+- [[Ḥananyah-sar-de-la-forteresse|Ḥănanyāh, sař der Festung]]
+- [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh, ʾīsh von Shappīřāʾ]]
+
+## Woher wir das wissen
+
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort einmal.
+- [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort חֲנַנְיָה.
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Diese Liste trennt die Personen, die denselben Namen tragen.
+
+## Source
+
+— · חֲנַנְיָה
+
+Mehrere Personen tragen diesen Namen; die Nummer 2608 gehört ihnen allen.

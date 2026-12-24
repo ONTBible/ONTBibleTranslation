@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Pařʿosh* / פַּרְעֹשׁ). Es la palabra hebrea para la pulga, el pequeño insecto que salta.
 
 ## Una familia que vuelve en dos veces
 
-Un grupo de ciento cincuenta hombres parte de Bāvèl con ʿÈzřāʾ. Su jefe es [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], «*de los hijos de Pařʿosh*» (*Esdras* 8:3). Pařʿosh es, pues, el antepasado cuyo nombre conserva la familia.
+Un grupo de ciento cincuenta hombres parte de [[Bavel|Bāvèl]] con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. Su jefe es [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]], «*de los hijos de Pařʿosh*» (*Esdras* 8:3). Pařʿosh es, pues, el antepasado cuyo nombre conserva la familia.
 
-Una familia [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] ya había vuelto la primera vez, con Zəřubbāvèl: 2 172 hombres, a la cabeza de la lista del pueblo (*Esdras* 2:3). Se trata muy probablemente de la misma. Una parte se había ido, otra se había quedado en Bāvèl.
+Una familia [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] ya había vuelto la primera vez, con [[Zerubbavel|Zəřubbāvèl]]: 2 172 hombres, a la cabeza de la lista del pueblo (*Esdras* 2:3). Se trata muy probablemente de la misma. Una parte se había ido, otra se había quedado en [[Bavel|Bāvèl]].
 
 ## El mismo nombre
 

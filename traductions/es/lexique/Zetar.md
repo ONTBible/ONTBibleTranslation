@@ -7,13 +7,13 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zéthař* / זֵתַר). Es un nombre de Persia. No se sabe qué significa.
 
 ## El penúltimo
 
-Zéthař es el sexto de los siete hombres que sirven en persona al rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], en Shūshan. Con ellos es enviado a la reina Washtī el último día del banquete (*Ester* 1:10).
+Zéthař es el sexto de los siete hombres que sirven en persona al rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], en [[Shushan|Shūshan]]. Con ellos es enviado a la reina [[Washti|Washtī]] el último día del banquete (*Ester* 1:10).
 
 En ese momento, la reina tiene sus propios invitados: ha convidado a las mujeres. Los siete servidores entran, pues, en otra fiesta, con una orden del rey. Zéthař y sus compañeros no tienen palabras en el relato.
 

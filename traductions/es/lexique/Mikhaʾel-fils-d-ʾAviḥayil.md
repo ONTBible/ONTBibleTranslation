@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). El nombre es una pregunta: «¿Quién es como **ʾÉl**?» **ʾÉl** es el nombre de Dios en singular.
 
 ## El nombre de un antepasado
 
-Mīkhāʾél se nombra el primero de los siete hijos de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], en la tribu de Gād (*1 Crónicas* 5:13).
+Mīkhāʾél se nombra el primero de los siete hijos de [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], en la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 5:13).
 
 El versículo siguiente remonta la familia, de padre en padre. Allí se encuentra [[Mikhaʾel-fils-de-Yeshishay|otro Mīkhāʾél]], cinco generaciones más arriba (*1 Crónicas* 5:14). El hijo lleva, pues, el nombre de uno de sus antepasados. El texto no dice si fue a propósito.
 

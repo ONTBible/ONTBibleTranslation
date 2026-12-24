@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן) divides into two: *Yo-*, the short form of the divine Name that opens so many names, and *ḥānan* (חָנַן), ==to lean toward== someone, to show him favor. So it is a sentence: ==**YHWH** has leaned down==.
 
@@ -25,21 +25,21 @@ He stays in the desert, on the bank of the [[Yařdén]]. He wears a garment of c
 
 A reader who knows the books of the **nəvīʾīm** recognizes the figure. When king [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]] asks what the man who stopped his messengers looked like, he is told: “*a man, master of hair, a leather belt tight around his waist*” — and the king says: it is [[ʾÉliyyāhū]] (*2 Kings* 1:8). ==The garment is a quotation==: the “*leather belt*” of *Mark* is, word for word, that of the Greek translation of *Kings*. “Master of hair” can mean a cloak of hair, or a hairy man; the Septuagint understood “*hairy*”.
 
-The *Bəsōřōth* say it, and do not say it with one voice. In *Luke*, he will walk “*in the* **řūaḥ** *and the strength of ʾÉliyyāhū*”, to bring the **lév** of the fathers back to the children (*Luke* 1:17) — the very words of [[Malʾākhī]], who announced that ʾÉliyyāhū would be sent (*Malachi* 3:23-24 (4:5-6)). In *Matthew*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says of him: “*if you are willing to receive him, he is ʾÉliyyāhū who is to come*” (*Matthew* 11:14). In *John*, when he is asked whether he is ʾÉliyyāhū, he answers: “*I am not*” (*John* 1:21). The two answers stay side by side: one tells the task he fulfills, the other what he says about himself.
+The *Bəsōřōth* say it, and do not say it with one voice. In *Luke*, he will walk “*in the* **řūaḥ** *and the strength of [[ʾEliyyahu|ʾÉliyyāhū]]*”, to bring the **lév** of the fathers back to the children (*Luke* 1:17) — the very words of [[Malʾākhī]], who announced that [[ʾEliyyahu|ʾÉliyyāhū]] would be sent (*Malachi* 3:23-24 (4:5-6)). In *Matthew*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says of him: “*if you are willing to receive him, he is [[ʾEliyyahu|ʾÉliyyāhū]] who is to come*” (*Matthew* 11:14). In *John*, when he is asked whether he is [[ʾEliyyahu|ʾÉliyyāhū]], he answers: “*I am not*” (*John* 1:21). The two answers stay side by side: one tells the task he fulfills, the other what he says about himself.
 
-*Luke* introduces him with the very formula of the **nəvīʾīm**: the word came upon Yōḥānān son of Zəkhařyāh, in the desert. And he dates it by the high **kohănīm** of the year, Ḥānan and [[Qayafa|Qayyāfāʾ]] (*Luke* 3:2). This is the verse that gives him his full name.
+*Luke* introduces him with the very formula of the **nəvīʾīm**: the word came upon Yōḥānān son of [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], in the desert. And he dates it by the high **kohănīm** of the year, [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] and [[Qayafa|Qayyāfāʾ]] (*Luke* 3:2). This is the verse that gives him his full name.
 
-He immerses for **təshūvāh** (*Mark* 1:4): the **təvīlāh**. Washing the body in water is an act the Torah already asks for after impurity (*Leviticus* 15); he applies it to the turning back of a whole people. Yéshūaʿ comes from [[Natsrat|Nātsəřath]] and has himself immersed by him (*Mark* 1:9). *John* sets this place at a Béth-ʿAnyāh “*beyond the Yařdén*”, which is not the village of Marta (*John* 1:28).
+He immerses for **təshūvāh** (*Mark* 1:4): the **təvīlāh**. Washing the body in water is an act the *Tōřāh* already asks for after impurity (*Leviticus* 15); he applies it to the turning back of a whole people. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comes from [[Natsrat|Nātsəřath]] and has himself immersed by him (*Mark* 1:9). *John* sets this place at a [[Beit-Anyah|Béth-ʿAnyāh]] “*beyond the [[Yarden|Yařdén]]*”, which is not the village of Marta (*John* 1:28).
 
 ## His death
 
-*Hērōdēs* Antipas (Herod Antipas), who holds the [[Gālīl]], has him locked up: Yōḥānān kept telling him that he was not allowed to have his brother's wife (*Mark* 6:17-18). Then he has him beheaded, on the evening of a banquet, and his disciples come to take the body and lay it in a tomb (*Mark* 6:21-29).
+[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] [[Herodes-le-tetrarque-de-Galil|Antipas]] (Herod Antipas), who holds the [[Gālīl]], has him locked up: Yōḥānān kept telling him that he was not allowed to have his brother's wife (*Mark* 6:17-18). Then he has him beheaded, on the evening of a banquet, and his disciples come to take the body and lay it in a tomb (*Mark* 6:21-29).
 
 *Yōséf bén Mattithyāhū* (Josephus) also tells of his death, and gives another reason for it. Yōḥānān, he writes, was a good man, who called his people to justice toward one another and to piety, and to come to the immersion. The crowd listened to him. Herod feared an uprising, and had him put to death in the fortress of *Makhairous*.
 
 ## See also
 
-The same **shém**, borne by others: [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]], one of the Twelve, under whose name the fourth *bəsōřāh*, some letters and the *maḥăzèh* come to us; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]], whom *John* gives as father to Shimʿōn. The Hebrew text also gives it to Yōḥānān son of Qāřéaḥ, who takes [[Yirmeyahu|Yiřməyāhū]] away to [[Mitsřayim]], and to several **kohănīm**; the *Gəvūřōth ha-Nəvīʾīm*, to Yōḥānān who is called Mařqūs (*Acts of the Apostles* 12:12) and to a man of the family of the high **kohănīm** (*Acts of the Apostles* 4:6).
+The same **shém**, borne by others: [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]], one of the Twelve, under whose name the fourth *bəsōřāh*, some letters and the *maḥăzèh* come to us; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, father of Kéfāʾ]], whom *John* gives as father to [[Kefaʾ|Shimʿōn]]. The Hebrew text also gives it to [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] son of [[Qareaḥ|Qāřéaḥ]], who takes [[Yirmeyahu|Yiřməyāhū]] away to [[Mitsřayim]], and to several **kohănīm**; the *Gəvūřōth ha-Nəvīʾīm*, to Yōḥānān who is called [[Markos|Mařqūs]] (*Acts of the Apostles* 12:12) and to a man of the family of the high **kohănīm** (*Acts of the Apostles* 4:6).
 
 His parents: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] and [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. The one who gives the name: [[Gavřīʾél]]. His relative: [[Miryam-mère-de-Yeshuaʿ|Miřyām]], at whose voice he leaps before he is born (*Luke* 1:41).
 
@@ -49,13 +49,14 @@ The one whose garment he wears: [[ʾÉliyyāhū]]; the one who announced him: [[
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān of the family of the kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]
 - [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, son of ʾÈlyōʿénay]]

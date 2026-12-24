@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Baʿănāʾ* / בַּעֲנָא). The name means “son of distress”. Another steward of the same list is also called [[Baʿanaʾ-fils-d-ʾAḥilud|Baʿănāʾ]].
 
 ## Perhaps the son of a friend of Dāwid
 
-Baʿănāʾ is the ninth of the twelve stewards. He looks after the land of ʾĀshéř and Bəʿālōth (*1 Kings* 4:16).
+Baʿănāʾ is the ninth of the twelve stewards. He looks after the land of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] and [[Beʿalot|Bəʿālōth]] (*1 Kings* 4:16).
 
-His father is called [[Ḥushay|Ḥūshay]]. That is the name of a faithful friend of Dāwid, who came back into the city to serve him in secret during the revolt of ʾAvshālōm (*2 Samuel* 15:37). Many think it is the same man. The **mèlèkh** Shəlomoh would then have given an office to the son of the one who had helped his father. The verse does not say.
+His father is called [[Ḥushay|Ḥūshay]]. That is the name of a faithful friend of [[Dawid|Dāwid]], who came back into the city to serve him in secret during the revolt of [[ʾAvshalom|ʾAvshālōm]] (*2 Samuel* 15:37). Many think it is the same man. The **mèlèkh** [[Shelomoh|Shəlomoh]] would then have given an office to the son of the one who had helped his father. The verse does not say.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Miřmāh* / מִרְמָה). El nombre se escribe como una palabra corriente, *miřmāh*, que significa «engaño». El texto no explica por qué lo habría recibido un niño.
 
 ## Una palabra conocida en otro lugar
 
-El viejo Yitsḥāq emplea esta palabra cuando se entera de que Yaʿăqov se hizo pasar por su hermano: «*tu hermano vino con engaño*» (*Génesis* 27:35).
+El viejo [[Yitsḥaq|Yitsḥāq]] emplea esta palabra cuando se entera de que [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se hizo pasar por su hermano: «*tu hermano vino con engaño*» (*Génesis* 27:35).
 
-Aquí es un nombre de hombre. Miřmāh es el último de los siete hijos de [[Shaḥarayim|Shaḥăřayim]] y de [[Ḥodesh|Ḥodèsh]], nacidos en el país de Mōʾāv (*1 Crónicas* 8:10). Es jefe de familia, como sus hermanos.
+Aquí es un nombre de hombre. Miřmāh es el último de los siete hijos de [[Shaḥarayim|Shaḥăřayim]] y de [[Ḥodesh|Ḥodèsh]], nacidos en el país de [[Moʾav|Mōʾāv]] (*1 Crónicas* 8:10). Es jefe de familia, como sus hermanos.
 
 ## Ver también
 

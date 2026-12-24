@@ -7,27 +7,29 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *d*: heard, even at the end of the word.
 
-## Up to
+## As far as, until
 
-*ʿAd* (*ʿad* / עַד) means ==up to, until==. English says exactly the same thing, and there is nothing to lose in translating. But this little word sets limits, and the limits of a story are worth looking at.
+English measures a road with “as far as” and an afternoon with “until”. Hebrew uses the same little word for both: *ʿad* (*ʿad* / עַד). Nothing is lost in translating it. But this word sets limits, and the limits in a story are worth watching.
 
-[[Teraḥ|Tèřaḥ]] leaves [[ʾUr Kasdim|ʾŪř Kasdīm]] with his family “*to go toward the land of Kənaʿan, and they came ʿad [[Ḥaran|Ḥāřān]], and they settled there*” (*Genesis* 11:31). The sentence says where they wanted to go, then ==how far they went==. Everything is in the gap. A few verses later, [[ʾAvřām]] sets out again and crosses the land “*ʿad the place of Shəkhèm*” (12:6).
+[[Teraḥ|Tèřaḥ]] leaves [[ʾUr Kasdim|ʾŪř Kasdīm]] with his family “*to go toward the land of [[Kenaʿan|Kənaʿan]], and they came ʿad [[Ḥaran|Ḥāřān]], and they settled there*” (*Genesis* 11:31). The sentence says where they wanted to go, then ==how far they got==. The whole story is in the gap. A few verses later, [[ʾAvřām]] sets out again and crosses the land “*ʿad the place of [[Shekhem|Shəkhèm]]*” (12:6).
 
 ## “Until your return”
 
-**YHWH** **ʾĔlohīm** says to the **ʾĀdām** after the fracture: “*by the sweat of your face you will eat bread, ʿad your return to the **ʾădāmāh***” (*ʿad shūvəkhā ʾèl hā-ʾădāmāh* / עַד שׁוּבְךָ אֶל־הָאֲדָמָה, *Genesis* 3:19).
+**YHWH** **ʾĔlohīm** says to the **ʾĀdām**, once the fruit has been eaten: “*by the sweat of your face you will eat bread, ʿad your return to the **ʾădāmāh***” (*ʿad shūvəkhā ʾèl hā-ʾădāmāh* / עַד שׁוּבְךָ אֶל־הָאֲדָמָה, *Genesis* 3:19).
 
-It is the first time the word appears in *Genesis*. ==It sets a limit to a life, and that limit is death.==
+This is the first *ʿad* in *Genesis*. ==It sets a limit to a life, and that limit is death.==
 
 ## “From the young to the old”
 
-With *min*, “from”, it says ==all== by naming the two ends. The men of [[Sedom|Sədom]] surround the house of [[Lōt]] “*from the young to the old*” (*mi-naʿař wə-ʿad zāqén* / מִנַּעַר וְעַד־זָקֵן, *Genesis* 19:4). The sentence does not describe a crowd of various ages. It says that ==no one stayed home==, and the verse adds it: “*all the people, without exception*”.
+Put *min*, “from”, in front of it, and the pair says ==everyone, everything==, by naming the two ends. English does the same with “from top to bottom”.
+
+The men of [[Sedom|Sədom]] surround the house of [[Lōt]] “*from the young to the old*” (*mi-naʿař wə-ʿad zāqén* / מִנַּעַר וְעַד־זָקֵן, *Genesis* 19:4). The sentence is not describing a crowd of mixed ages. It says that ==no one stayed home==, and the verse adds: “*all the people, without exception*”.
 
 In the same way, before the waters, **YHWH** will wipe out “*from the **ʾādām** ʿad the animal, ʿad the creeping thing, and ʿad the bird of the **shāmayim***” (6:7). Each *ʿad* widens the circle.
 
-## To where one can no longer see
+## As far as you can see, and further
 
-**YHWH** shows the land to [[ʾAvřām]]: “*I will give it to you, to you and to your seed, **ʿad-ʿōlām***” (*Genesis* 13:15). The word that sets limits is attached here to **ʿōlām**, ==the horizon that slips away==. “Up to” something whose end cannot be seen.
+**YHWH** shows the land to [[ʾAvřām]]: “*I will give it to you, to you and to your seed, **ʿad-ʿōlām***” (*Genesis* 13:15). Here the word that sets limits is tied to **ʿōlām**, ==the horizon that slips away==. “Up to” something whose end no one can see.
 
 ## Three words under two letters
 
@@ -35,9 +37,9 @@ Hebrew has other words that are written ע־ד:
 
 - *ʿad*, “up to, until”: 1,262 uses;
 - *ʿad*, “always, time without end”: 51 uses, as in *lā-ʿad*, “forever”;
-- *ʿéd*, “the witness”: 70 uses. “*You are ʿédīm today*”, says Boʿaz to the elders at the gate (*Ruth* 4:9).
+- *ʿéd*, “the witness”: 70 uses. “*You are ʿédīm today*”, says [[Boʿaz]] to the elders at the gate (*Ruth* 4:9).
 
-==The first two are pronounced the same.== Only the sentence tells them apart. The dictionaries even think that they are related: both would come from a verb that means “to advance”.
+==The first two sound the same==, and only the sentence tells them apart. The dictionaries think that they may be family: both would come from a verb that means “to advance”.
 
 ## See also
 

@@ -8,19 +8,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
 
 ## Chosen for joy
 
-[[Dawid|Dāwid]] gives an order to the leaders of the Ləwiyyim: to place musicians, “*to make the voice go up, with joy*” (*1 Chronicles* 15:16). Three masters are named first. Yəḥīʾél comes next, among their brothers of the second rank (*1 Chronicles* 15:18).
+[[Dawid|Dāwid]] gives an order to the leaders of the [[Lewi|Ləwiyyim]]: to place musicians, “*to make the voice go up, with joy*” (*1 Chronicles* 15:16). Three masters are named first. Yəḥīʾél comes next, among their brothers of the second rank (*1 Chronicles* 15:18).
 
-He receives a harp (*1 Chronicles* 15:20). When the day comes, there are shouts, the horn, the trumpets, the cymbals, the harps and the lyres. All Yisřāʾél brings up the ark of **YHWH**.
+He receives a harp (*1 Chronicles* 15:20). When the day comes, there are shouts, the horn, the trumpets, the cymbals, the harps and the lyres. All [[Yisraʾel|Yisřāʾél]] brings up the ark of **YHWH**.
 
 ## Before the tent
 
-Once the feast is over, the music has to go on. Dāwid appoints about ten men, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] at their head. Yəḥīʾél is one of them, right after [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chronicles* 16:5). That day, for the first time, Dāwid entrusts them with giving thanks to **YHWH** (*1 Chronicles* 16:7).
+Once the feast is over, the music has to go on. [[Dawid|Dāwid]] appoints about ten men, with [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] at their head. Yəḥīʾél is one of them, right after [[Shemiramot-joueur-de-harpe-sous-Dawid|Shəmīřāmōth]] (*1 Chronicles* 16:5). That day, for the first time, [[Dawid|Dāwid]] entrusts them with giving thanks to **YHWH** (*1 Chronicles* 16:7).
 
 ## The same name
 

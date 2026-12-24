@@ -6,19 +6,19 @@
 
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tāmāř* / תָּמָר). Es la palabra hebrea para «palmera», el árbol que da los dátiles.
 
 ## Llamada junto a un enfermo
 
-Tāmāř es la hija de [[Dawid|Dāwid]] y la hermana de ʾAvshālōm. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], su medio hermano, la desea. Por consejo de [[Yonadav|Yōnādāv]], finge estar enfermo. Pide que su hermana venga a prepararle de comer.
+Tāmāř es la hija de [[Dawid|Dāwid]] y la hermana de [[ʾAvshalom|ʾAvshālōm]]. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], su medio hermano, la desea. Por consejo de [[Yonadav|Yōnādāv]], finge estar enfermo. Pide que su hermana venga a prepararle de comer.
 
-Dāwid no desconfía y la envía. Tāmāř amasa la masa delante de ʾAmnōn y cuece unas tortas (*2 Samuel* 13:8). Él se niega a comer y hace salir a todo el mundo. Luego la hace entrar en su cuarto y la agarra.
+[[Dawid|Dāwid]] no desconfía y la envía. Tāmāř amasa la masa delante de [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] y cuece unas tortas (*2 Samuel* 13:8). Él se niega a comer y hace salir a todo el mundo. Luego la hace entrar en su cuarto y la agarra.
 
 ## Lo que ella dice
 
-Ella se niega, y habla con claridad. «*No, hermano mío, no me hagas violencia, porque no se actúa así en Yisřāʾél*» (*2 Samuel* 13:12). Pregunta adónde llevaría su vergüenza. Le dice que se dirija al padre de ambos, el **mèlèkh**. ʾAmnōn no quiere escucharla. ==Es más fuerte que ella, y la viola== (*2 Samuel* 13:14).
+Ella se niega, y habla con claridad. «*No, hermano mío, no me hagas violencia, porque no se actúa así en [[Yisraʾel|Yisřāʾél]]*» (*2 Samuel* 13:12). Pregunta adónde llevaría su vergüenza. Le dice que se dirija al padre de ambos, el **mèlèkh**. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] no quiere escucharla. ==Es más fuerte que ella, y la viola== (*2 Samuel* 13:14).
 
 Inmediatamente después, empieza a odiarla. Le ordena que se vaya. Ella protesta otra vez: echarla sería peor que lo que acaba de hacer (*2 Samuel* 13:16). Él la hace echar fuera, y un servidor cierra la puerta con cerrojo.
 
@@ -30,9 +30,9 @@ Tāmāř llevaba la larga túnica de las hijas del **mèlèkh**. La desgarra. Se
 
 ## Dos años más tarde
 
-Dāwid se entera de todo y se enoja mucho (*2 Samuel* 13:21). El relato no cuenta ningún acto de su parte. ʾAvshālōm, en cambio, no vuelve a dirigirle la palabra a ʾAmnōn. Dos años después, lo hace matar durante una comida de fiesta. Yōnādāv da la razón: estaba decidido desde el día en que ʾAmnōn había violado a Tāmāř (*2 Samuel* 13:32).
+[[Dawid|Dāwid]] se entera de todo y se enoja mucho (*2 Samuel* 13:21). El relato no cuenta ningún acto de su parte. [[ʾAvshalom|ʾAvshālōm]], en cambio, no vuelve a dirigirle la palabra a [[ʾAmnon-fils-de-Dawid|ʾAmnōn]]. Dos años después, lo hace matar durante una comida de fiesta. [[Yonadav|Yōnādāv]] da la razón: estaba decidido desde el día en que [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] había violado a Tāmāř (*2 Samuel* 13:32).
 
-No se la vuelve a ver. ʾAvshālōm tendrá una hija, que se llamará también Tāmāř (*2 Samuel* 14:27). En *1 Crónicas*, la lista de los hijos de Dāwid termina con estas palabras: «*y Tāmāř, su hermana*» (*1 Crónicas* 3:9).
+No se la vuelve a ver. [[ʾAvshalom|ʾAvshālōm]] tendrá una hija, que se llamará también Tāmāř (*2 Samuel* 14:27). En *1 Crónicas*, la lista de los hijos de [[Dawid|Dāwid]] termina con estas palabras: «*y Tāmāř, su hermana*» (*1 Crónicas* 3:9).
 
 ## Ver también
 

@@ -6,13 +6,13 @@
 
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yōʾél* / יוֹאֵל) means “**YHWH** is God”.
 
 ## Like the nāvīʾ
 
-Fourteen men are called Yōʾél in the Bible. The best known is [[Yoʾel|Yōʾél]] the **nāvīʾ**, a man who carries the word of **YHWH**; a book has kept what he said. This one comes from Nəvō, a small group of 52 men at the first return from Bāvèl (*Ezra* 2:29). He is the last but one in the whole list of men married to foreign women (*Ezra* 10:43). Only [[Benayah-de-la-famille-de-Nevo|Bənāyāh]] comes after him.
+Fourteen men are called Yōʾél in the Bible. The best known is [[Yoʾel|Yōʾél]] the **nāvīʾ**, a man who carries the word of **YHWH**; a book has kept what he said. This one comes from [[Nevo|Nəvō]], a small group of 52 men at the first return from [[Bavel|Bāvèl]] (*Ezra* 2:29). He is the last but one in the whole list of men married to foreign women (*Ezra* 10:43). Only [[Benayah-de-la-famille-de-Nevo|Bənāyāh]] comes after him.
 
 ## The same name
 

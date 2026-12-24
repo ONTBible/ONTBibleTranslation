@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Shimřī* / שִׁמְרִי). The name may come from the verb *shāmař*, to guard, to watch over something.
 
 ## A family of shepherds
 
-Shimřī is of the tribe of Shimʿōn. He is the fourth ancestor of [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], one of the leaders who go looking for pastures near Gədoř (*1 Chronicles* 4:37-39).
+Shimřī is of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is the fourth ancestor of [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], one of the leaders who go looking for pastures near [[Gedor-ville-de-Yehudah|Gədoř]] (*1 Chronicles* 4:37-39).
 
-Of all these leaders, Zīzāʾ is the one whose family is traced the furthest back. This is how Shimřī, dead long since, has his name on the list. The text tells nothing about him.
+Of all these leaders, [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] is the one whose family is traced the furthest back. This is how Shimřī, dead long since, has his name on the list. The text tells nothing about him.
 
 ## See also
 

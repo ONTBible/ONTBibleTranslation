@@ -9,13 +9,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *tt*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Ḥattūsh* / חַטּוּשׁ). No se sabe qué significa este nombre.
 
 ## Presente, luego ausente
 
-Ḥattūsh es un jefe de **kohănīm** que subió de Bāvèl en la primera vuelta, el sexto de la lista (*Nehemías* 12:2). Un Ḥattūsh pone también su sello en el compromiso del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 10:5 (10:4)). Dos generaciones separan las dos listas: es quizá un descendiente.
+Ḥattūsh es un jefe de **kohănīm** que subió de [[Bavel|Bāvèl]] en la primera vuelta, el sexto de la lista (*Nehemías* 12:2). Un Ḥattūsh pone también su sello en el compromiso del pueblo, en tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemías* 10:5 (10:4)). Dos generaciones separan las dos listas: es quizá un descendiente.
 
 Una tercera lista da, familia por familia, los jefes de la generación siguiente (*Nehemías* 12:12-21). [[Mallukh-kohen-chef-de-famille|Mallūkh]], su vecino, está en ella. Ḥattūsh no está. El texto no dice por qué.
 

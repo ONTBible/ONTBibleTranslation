@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Zikhřī* / זִכְרִי). The name is linked to the verb *zākhař*, to remember.
 
 ## Three Zikhřīs in nine verses
 
-Zikhřī is the second son of [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Chronicles* 8:19). Four verses further down, [[Zikhri-fils-de-Shashaq|a son of Shāshāq]] has the same name. Another four verses, and it is [[Zikhri-fils-de-Yeroḥam|a son of Yəřoḥām]]. All three are from the tribe of Binyāmin, and their families live in Yəřūshālayim (*1 Chronicles* 8:28). In the same city, then, you needed the father's name to know which Zikhřī was meant.
+Zikhřī is the second son of [[Shimʿi-pere-de-Yaqim|Shimʿī]] (*1 Chronicles* 8:19). Four verses further down, [[Zikhri-fils-de-Shashaq|a son of Shāshāq]] has the same name. Another four verses, and it is [[Zikhri-fils-de-Yeroḥam|a son of Yəřoḥām]]. All three are from the tribe of [[Binyamin|Binyāmin]], and their families live in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28). In the same city, then, you needed the father's name to know which Zikhřī was meant.
 
 ## See also
 

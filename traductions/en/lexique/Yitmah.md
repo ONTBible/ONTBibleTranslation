@@ -7,15 +7,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yithmāh* / יִתְמָה). We do not know exactly what this name means. It resembles the word *yāthōm*, “orphan”.
 
 ## A foreigner in the troop
 
-Yithmāh is “*the Mōʾāvī*”: he is from Mōʾāv, the land on the other side of the Dead Sea (*1 Chronicles* 11:46). The list includes other foreigners, such as [[Tseleq|Tsèlèq]] the ʿAmmōnī and ʾŪřiyyāh the Ḥittī.
+Yithmāh is “*the [[Moʾav|Mōʾāvī]]*”: he is from [[Moʾav|Mōʾāv]], the land on the other side of the Dead Sea (*1 Chronicles* 11:46). The list includes other foreigners, such as [[Tseleq|Tsèlèq]] the [[ʿAmmon|ʿAmmōnī]] and [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]] the [[Ḥitti|Ḥittī]].
 
-Dāwid has ties with Mōʾāv. Řūth, his great-grandmother, came from there. He hid his father and his mother there when Shāʾūl was hunting for him (*1 Samuel* 22:3-4). Later, he defeated that people (*2 Samuel* 8:2). Yithmāh stands between the two.
+[[Dawid|Dāwid]] has ties with [[Moʾav|Mōʾāv]]. [[Rut|Řūth]], his great-grandmother, came from there. He hid his father and his mother there when [[Shaʾul-fils-de-Qish|Shāʾūl]] was hunting for him (*1 Samuel* 22:3-4). Later, he defeated that people (*2 Samuel* 8:2). Yithmāh stands between the two.
 
 ## How we know this
 

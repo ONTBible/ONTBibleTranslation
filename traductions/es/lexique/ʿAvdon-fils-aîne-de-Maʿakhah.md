@@ -8,19 +8,19 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʿAvdōn* / עַבְדּוֹן). El nombre viene probablemente del verbo *ʿāvad*, «servir».
 
 ## El primogénito de Givʿōn
 
-Givʿōn es una gran ciudad de la tierra de Binyāmin. ʿAvdōn es el hijo primogénito de aquel a quien el texto llama «el padre de Givʿōn» y de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Crónicas* 8:30 y 9:36).
+[[Givʿon|Givʿōn]] es una gran ciudad de la tierra de [[Binyamin|Binyāmin]]. ʿAvdōn es el hijo primogénito de aquel a quien el texto llama «el padre de [[Givʿon|Givʿōn]]» y de [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] (*1 Crónicas* 8:30 y 9:36).
 
-El primogénito recibía por lo común una parte doble, y la dirección de la familia después de su padre. Sin embargo, la lista no sigue su descendencia. Deja a ʿAvdōn y va hacia la de Néř, de donde saldrá [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer rey (*1 Crónicas* 8:33).
+El primogénito recibía por lo común una parte doble, y la dirección de la familia después de su padre. Sin embargo, la lista no sigue su descendencia. Deja a ʿAvdōn y va hacia la de [[Ner-fils-de-ʾAviʾel|Néř]], de donde saldrá [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer rey (*1 Crónicas* 8:33).
 
 ## Ver también
 
-Sus padres: [[ʾAviʾel|ʾĂvīʾél]], su padre, y [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre.
+Su casa: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], su madre; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]], su padre.
 
 Sus hermanos: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[Gedor|Gədōř]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] y [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

@@ -10,7 +10,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Yəshaʿyāhū* / יְשַׁעְיָהוּ) significa «liberación de Yāhū». *Yāhū* es una forma corta de **YHWH**.
 

@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bəʿalyāh* / בְּעַלְיָה) means “Yāh is master”. *Yāh* is a short form of **YHWH**.
 
 ## A dangerous word
 
-“Master” is *baʿal*. It is also the name of a god of the land, Baʿal, the one people prayed to for rain. In the time of Dāwid, one could still say of **YHWH** that he is *baʿal*, the master. Later, the book of *Hosea* will no longer accept it: “*you will no longer call me: my baʿal*” (*Hosea* 2:18 (2:16)).
+“Master” is *baʿal*. It is also the name of a god of the land, [[Baʿal]], the one people prayed to for rain. In the time of [[Dawid|Dāwid]], one could still say of **YHWH** that he is *baʿal*, the master. Later, the book of *Hosea* will no longer accept it: “*you will no longer call me: my baʿal*” (*Hosea* 2:18 (2:16)).
 
-Bəʿalyāh is one of the men of Binyāmin who came to Tsīqəlag (*1 Chronicles* 12:6 (12:5)). He is listed between [[Yerimot-archer-de-Binyamin|Yəřīmōth]] and [[Shemaryahu|Shəmařyāhū]].
+Bəʿalyāh is one of the men of [[Binyamin|Binyāmin]] who came to [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:6 (12:5)). He is listed between [[Yerimot-archer-de-Binyamin|Yəřīmōth]] and [[Shemaryahu|Shəmařyāhū]].
 
 ## How we know this
 

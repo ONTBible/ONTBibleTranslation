@@ -6,19 +6,19 @@
 
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yōnāh* / יוֹנָה) — ==la paloma==. La misma palabra que el ave que [[Noaḥ]] envía fuera de la **tévāh** para ver si las aguas han bajado (*Génesis* 8:8).
 
-Su padre se llama *ʾĂmittay* (אֲמִתַּי), de *ʾĕmèth* (אֱמֶת) — ==la firmeza, lo que se sostiene==, la familia de la **ʾĕmūnāh**. ==La paloma, hijo de lo que se sostiene.== El libro no juega nunca con estos dos nombres.
+Su padre se llama [[ʾAmittay|ʾĂmittay]] (אֲמִתַּי), de *ʾĕmèth* (אֱמֶת) — ==la firmeza, lo que se sostiene==, la familia de la **ʾĕmūnāh**. ==La paloma, hijo de lo que se sostiene.== El libro no juega nunca con estos dos nombres.
 
 El resto de la Biblia, en cambio, hace de la paloma ==el ave que huye y que gime==: «*¿quién me dará alas como la paloma? me iría volando*» (*Salmos* 55:7 (55:6)); [[ʾÈfřayim]] es «*como una paloma ingenua, sin* **lév**» (*Oseas* 7:11). La comparación es del lector. ==El texto no la hace.==
 
 ## Una frase en los anales
 
-Aparece primero ==en una sola frase==, en los anales de un rey. Yāřovʿām, hijo de Yōʾāsh, rey de [[Yisřāʾél]], restablece la frontera del reino «*según la palabra de* **YHWH**… *por mano de su servidor Yōnāh hijo de ʾĂmittay, el* **nāvīʾ**, *de Gath-ha-Ḥéfèř*» (*2 Reyes* 14:25).
+Aparece primero ==en una sola frase==, en los anales de un rey. [[Yarovʿam-fils-de-Yoʾash|Yāřovʿām]], hijo de [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]], rey de [[Yisřāʾél]], restablece la frontera del reino «*según la palabra de* **YHWH**… *por mano de su servidor Yōnāh hijo de [[ʾAmittay|ʾĂmittay]], el* **nāvīʾ**, *de [[Gat-ha-Ḥefer|Gath-ha-Ḥéfèř]]*» (*2 Reyes* 14:25).
 
-Un **nāvīʾ** del septentrión, de un pueblo de Zəvūlun, en [[Gālīl]], que se sitúa a pocos kilómetros de [[Natsrat|Nātsəřath]] (*Josué* 19:13). ==Un **nāvīʾ** cuya palabra se cumplió==, y para bien de su país.
+Un **nāvīʾ** del septentrión, de un pueblo de [[Zevulun|Zəvūlun]], en [[Gālīl]], que se sitúa a pocos kilómetros de [[Natsrat|Nātsəřath]] (*Josué* 19:13). ==Un **nāvīʾ** cuya palabra se cumplió==, y para bien de su país.
 
 ### La huida
 
@@ -38,7 +38,7 @@ El libro termina con una pregunta de **YHWH**, a propósito de una planta que cr
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] niega una señal a quienes la piden, ==salvo la señal de Yōnāh==: tres días y tres noches en el vientre del pez, tres días y tres noches en el corazón de la tierra (*Mateo* 12:39-41). Y la gente de [[Ninweh|Nīnəwéh]] se levantará en el juicio contra esta generación, porque ellos sí hicieron **təshūvāh**.
 
-Otro portador, quizá: a [[Kéfāʾ]] lo llaman *Shimʿōn bař Yōnāh* (*Mateo* 16:17). Pero ==las ediciones griegas divergen== sobre su padre en *Juan* 1:42 — una escribe *hijo de Yōḥānān*, la otra *hijo de Yōnāh*. La ONT no decide.
+Otro portador, quizá: a [[Kéfāʾ]] lo llaman [[Kefaʾ|Shimʿōn]] *bař Yōnāh* (*Mateo* 16:17). Pero ==las ediciones griegas divergen== sobre su padre en *Juan* 1:42 — una escribe *hijo de [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]]*, la otra *hijo de Yōnāh*. La ONT no decide.
 
 ## El libro que lleva su nombre
 

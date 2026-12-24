@@ -9,19 +9,19 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**. Se lo llama también Nèḥĕlāmī, por su lugar o su familia, que no se conoce.
+(*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». *Yāh* es una forma corta de **YHWH**. Se lo llama también [[Neḥelami|Nèḥĕlāmī]], por su lugar o su familia, que no se conoce.
 
 ## Una queja enviada desde Bāvèl
 
-[[Yirmeyahu|Yiřməyāhū]] ha escrito a los exiliados: será largo, construyan casas. En Bāvèl, Shəmaʿyāh se indigna. Escribe a Yəřūshālayim, en su propio nombre, a todo el pueblo y al **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
+[[Yirmeyahu|Yiřməyāhū]] ha escrito a los exiliados: será largo, construyan casas. En [[Bavel|Bāvèl]], Shəmaʿyāh se indigna. Escribe a [[Yerushalayim|Yəřūshālayim]], en su propio nombre, a todo el pueblo y al **kohén** [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]].
 
-Le recuerda su cargo: poner en el cepo y en la argolla a todo loco que se haga pasar por **nāvīʾ**, portador de una palabra de **YHWH**. «*¿Por qué, pues, no has amenazado a Yiřməyāhū?*» (*Jeremías* 29:27).
+Le recuerda su cargo: poner en el cepo y en la argolla a todo loco que se haga pasar por **nāvīʾ**, portador de una palabra de **YHWH**. «*¿Por qué, pues, no has amenazado a [[Yirmeyahu|Yiřməyāhū]]?*» (*Jeremías* 29:27).
 
 ## La carta se vuelve contra él
 
-Tsəfanyāh no detiene a nadie. Lee la carta en voz alta delante de Yiřməyāhū. Entonces sale una respuesta hacia todos los exiliados.
+[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] no detiene a nadie. Lee la carta en voz alta delante de [[Yirmeyahu|Yiřməyāhū]]. Entonces sale una respuesta hacia todos los exiliados.
 
 **YHWH** no ha enviado a Shəmaʿyāh, que les ha hecho creer una mentira. Ninguno de sus descendientes quedará en medio del pueblo. No verá el **tōv**, ese bien que **YHWH** prepara para los suyos (*Jeremías* 29:32).
 

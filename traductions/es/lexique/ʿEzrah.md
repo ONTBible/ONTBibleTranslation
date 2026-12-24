@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿÈzřāh* / עֶזְרָה). El nombre significa «ayuda».
 
@@ -16,7 +16,7 @@
 
 La línea comienza sin vínculo con lo que precede: «*y el hijo de ʿÈzřāh*», y luego vienen cuatro nombres (*1 Crónicas* 4:17). El hebreo escribe, en efecto, «*hijo*» en singular.
 
-No se sabe ni de quién desciende ʿÈzřāh, ni dónde vivía. Uno de sus hijos, [[Mered|Mèřèd]], se casó con la hija de un Pařʿoh. El nombre se pronuncia como el del escriba ʿÈzřāʾ, que volvió de Bāvèl. Solo cambia la última letra.
+No se sabe ni de quién desciende ʿÈzřāh, ni dónde vivía. Uno de sus hijos, [[Mered|Mèřèd]], se casó con la hija de un [[Parʿoh-pere-de-Bityah|Pařʿoh]]. El nombre se pronuncia como el del escriba [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], que volvió de [[Bavel|Bāvèl]]. Solo cambia la última letra.
 
 ## Ver también
 

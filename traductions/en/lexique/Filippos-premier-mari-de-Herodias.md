@@ -6,19 +6,19 @@
 
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Filippos* / Φίλιππος). It is a Greek name: *filos*, friend, and *hippos*, horse. It means “who loves horses”.
 
 ## The brother whose wife is taken
 
-Filippos is the brother of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], who governs the Gālīl. He was married to [[Herodias|Hērōdias]]. Hērōdēs took her for himself. The story tells neither how it happened, nor what Filippos thought of it.
+Filippos is the brother of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], who governs the [[Galil|Gālīl]]. He was married to [[Herodias|Hērōdias]]. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] took her for himself. The story tells neither how it happened, nor what Filippos thought of it.
 
-It is [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] who protests. The law of Moshèh forbids a man to take his brother's **ʾishshāh** (*Leviticus* 20:21). He says so to Hērōdēs, and he is put in prison (*Matthew* 14:3-4). *Luke* reports the same matter, without giving the brother's name (*Luke* 3:19).
+It is [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] who protests. The law of [[Mosheh|Moshèh]] forbids a man to take his brother's **ʾishshāh** (*Leviticus* 20:21). He says so to [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], and he is put in prison (*Matthew* 14:3-4). *Luke* reports the same matter, without giving the brother's name (*Luke* 3:19).
 
 ## One Filippos or two?
 
-*Luke* also mentions a [[Filippos-tetrarque-de-l-Itouraia|Filippos]], brother of Hērōdēs, who governs regions to the east of the Yařdén (*Luke* 3:1). Is it the same man? Nothing in the stories says so. It is often thought that these are two different brothers.
+*Luke* also mentions a [[Filippos-tetrarque-de-l-Itouraia|Filippos]], brother of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], who governs regions to the east of the [[Yarden|Yařdén]] (*Luke* 3:1). Is it the same man? Nothing in the stories says so. It is often thought that these are two different brothers.
 
 ## See also
 

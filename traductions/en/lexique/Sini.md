@@ -4,7 +4,7 @@
 
 *see-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Sīnī* / הַסִּינִי) means a people of the north of [[Kenaʿan|Kənaʿan]]. The Bible names it only ==in two lists==, which are the same one: Genesis 10:17 and 1 Chronicles 1:15. It tells nothing about it.
 
@@ -18,7 +18,7 @@ Others have thought of Sin, a ruined city that Jerome knew near Arqa. Others sti
 
 ## A name, and that is all
 
-In the ninth century, a king of *Siannu* fought against Assyria beside ʾAḥʾāv of Yisřāʾél. If it is indeed they, this small people once counted among “twelve kings”. Genesis keeps its name, ==in its place, among its neighbors==.
+In the ninth century, a king of *Siannu* fought against Assyria beside [[ʾAḥʾav|ʾAḥʾāv]] of [[Yisraʾel|Yisřāʾél]]. If it is indeed they, this small people once counted among “twelve kings”. Genesis keeps its name, ==in its place, among its neighbors==.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Mivtsāř* / מִבְצָר). La palabra significa «plaza fuerte», una ciudad protegida por muros.
 
 ## ¿Un hombre o una ciudadela?
 
-«*El ʾallūf Qənaz, el ʾallūf Témān, el ʾallūf Mivtsāř*»: el versículo entero cabe en esos tres nombres (*Génesis* 36:42; *1 Crónicas* 1:53). Un *ʾallūf* es un jefe de clan.
+«*El ʾallūf [[Qenaz-fils-d-ʾElifaz|Qənaz]], el ʾallūf [[Teman|Témān]], el ʾallūf Mivtsāř*»: el versículo entero cabe en esos tres nombres (*Génesis* 36:42; *1 Crónicas* 1:53). Un *ʾallūf* es un jefe de clan.
 
-[[Qenaz-fils-d-ʾElifaz|Qənaz]] y [[Teman|Témān]] son conocidos como nietos de ʿÉsāw. Mivtsāř no aparece en ninguna lista de hijos. Un salmo emplea esta palabra para una ciudad de ʾĔdōm: «*¿Quién me llevará a la ciudad del mivtsāř? ¿Quién me conducirá hasta ʾĔdōm?*» (*Salmos* 108:11 (108:10)). Quizá el jefe tenía esa plaza.
+[[Qenaz-fils-d-ʾElifaz|Qənaz]] y [[Teman|Témān]] son conocidos como nietos de [[ʿEsaw|ʿÉsāw]]. Mivtsāř no aparece en ninguna lista de hijos. Un salmo emplea esta palabra para una ciudad de [[ʾEdom|ʾĔdōm]]: «*¿Quién me llevará a la ciudad del mivtsāř? ¿Quién me conducirá hasta [[ʾEdom|ʾĔdōm]]?*» (*Salmos* 108:11 (108:10)). Quizá el jefe tenía esa plaza.
 
 ## Cómo lo sabemos
 

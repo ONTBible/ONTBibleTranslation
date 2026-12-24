@@ -7,17 +7,17 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Mèshèkh* / מֶשֶׁךְ) es ==un pueblo de Anatolia==, en la Turquía de hoy. Los asirios lo llaman *Mushki* y lo combaten desde el siglo XII antes de nuestra era. Los griegos dicen *Moskhoi*, los moscos. En su época viven más al oriente, cerca del mar Negro.
 
-Aparece casi siempre con [[Tuval|Tūvāl]]. *Yəḥèzqéʾl* los ve en el mercado de Tsoř (*Ezequiel* 27:13), entre los muertos (32:26), y en el ejército de Gōg (38:2).
+Aparece casi siempre con [[Tuval|Tūvāl]]. *Yəḥèzqéʾl* los ve en el mercado de [[Tsor|Tsoř]] (*Ezequiel* 27:13), entre los muertos (32:26), y en el ejército de [[Gog-du-pays-de-Magog|Gōg]] (38:2).
 
 ## Demasiado tiempo lejos
 
-Una sola vez, el nombre aparece sin [[Tuval|Tūvāl]] en medio de una oración. *Salmos* 120:5 — «*ay de mí, porque residí en Mèshèkh, habité cerca de las tiendas de Qédāř*».
+Una sola vez, el nombre aparece sin [[Tuval|Tūvāl]] en medio de una oración. *Salmos* 120:5 — «*ay de mí, porque residí en Mèshèkh, habité cerca de las tiendas de [[Qedar|Qédāř]]*».
 
-Toma un mapa. Mèshèkh está al septentrión, en Anatolia. Qédāř es un pueblo del desierto, que *Ezequiel* 27:21 nombra junto con Arabia. ==Nadie vive en los dos a la vez.== El que habla no da su dirección. Nombra dos extremos del mundo para decir: vivo entre gente que no es la mía.
+Toma un mapa. Mèshèkh está al septentrión, en Anatolia. [[Qedar|Qédāř]] es un pueblo del desierto, que *Ezequiel* 27:21 nombra junto con Arabia. ==Nadie vive en los dos a la vez.== El que habla no da su dirección. Nombra dos extremos del mundo para decir: vivo entre gente que no es la mía.
 
 Lo que sigue dice lo que le pesa. «*Demasiado tiempo ha habitado mi **nèfèsh** con quien odia el **shālōm**. Yo soy **shālōm**; pero en cuanto hablo, ellos están por la guerra*» (120:6-7). ==La lejanía de la que se queja no es una distancia. Es vivir en medio del odio.==
 

@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 *ʿĀdāh* (*ʿĀdāh* / עָדָה) hace oír el verbo «adornarse». Es el de la novia que «*se adorna con sus joyas*» (*Isaías* 61:10). ==El adorno==: eso es lo que se oye en hebreo.
 
@@ -33,7 +33,7 @@ Les canta que ha matado a un hombre por una herida. El texto no dice qué respon
 
 ## Otra ʿĀdāh
 
-Mucho después, ʿÉsāw, el hermano de Yaʿăqov, se casa con una mujer del mismo nombre, la hija de un hombre de [[Ḥet|Ḥéth]] (*Génesis* 36:2). Es otra persona.
+Mucho después, [[ʿEsaw|ʿÉsāw]], el hermano de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], se casa con una mujer del mismo nombre, la hija de un hombre de [[Ḥet|Ḥéth]] (*Génesis* 36:2). Es otra persona.
 
 ## Ver también
 

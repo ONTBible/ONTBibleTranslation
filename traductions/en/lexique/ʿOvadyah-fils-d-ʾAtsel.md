@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה). The name means “servant of *Yāh*”. *Yāh* is a short form of **YHWH**.
 
 ## The fifth son
 
-ʿOvadyāh is named between [[Sheʿaryah|Shəʿařyāh]] and [[Ḥanan-fils-d-ʾAtsel|Ḥānān]], among the six sons of [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:38 and 9:44). He is from the family of King Shāʾūl.
+ʿOvadyāh is named between [[Sheʿaryah|Shəʿařyāh]] and [[Ḥanan-fils-d-ʾAtsel|Ḥānān]], among the six sons of [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:38 and 9:44). He is from the family of King [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
-Many men have this name. A short book of the Bible, that [[ʿOvadyah|of the **nāvīʾ** ʿOvadyāh]], a man who reports a word from God, bears it too (*Obadiah* 1:1). He is not the same man.
+Many men have this name. A short book of the Bible, that [[ʿOvadyah|of the nāvīʾ ʿOvadyāh]], a man who reports a word from God, bears it too (*Obadiah* 1:1). He is not the same man.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת). No se sabe qué significa este nombre.
 
 ## Llegado a Tsīqəlag
 
-Tsīqəlag está lejos de Binyāmin, al mediodía, del lado de los Pəlishtīm. Para ir allí, hay que atravesar la tierra de Yəhūdāh con el arco a la espalda, mientras Shāʾūl reina todavía. Yəřīmōth hizo ese camino (*1 Crónicas* 12:6 (12:5)).
+[[Tsiqlag|Tsīqəlag]] está lejos de [[Binyamin|Binyāmin]], al mediodía, del lado de los [[Pelishtim|Pəlishtīm]]. Para ir allí, hay que atravesar la tierra de [[Yehudah|Yəhūdāh]] con el arco a la espalda, mientras [[Shaʾul-fils-de-Qish|Shāʾūl]] reina todavía. Yəřīmōth hizo ese camino (*1 Crónicas* 12:6 (12:5)).
 
-Es el segundo de los cinco hombres del versículo, después de [[ʾElʿuzay|ʾÈlʿūzay]]. La Biblia conoce a otros Yəřīmōth, entre ellos un hijo de Dāwid (*2 Crónicas* 11:18). El arquero no dejó más que esta línea.
+Es el segundo de los cinco hombres del versículo, después de [[ʾElʿuzay|ʾÈlʿūzay]]. La Biblia conoce a otros Yəřīmōth, entre ellos un hijo de [[Dawid|Dāwid]] (*2 Crónicas* 11:18). El arquero no dejó más que esta línea.
 
 ## El mismo nombre
 

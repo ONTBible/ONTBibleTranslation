@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʾĂřīdāthāʾ* / אֲרִידָתָא). It is a name from Persia. We do not know what it means. One of his brothers has a very similar name, [[ʾAriday|ʾĂřiday]].
 
 ## The sixth son
 
-ʾĂřīdāthāʾ is named once, in the middle of the ten sons of [[Haman|Hāmān]] killed in Shūshan (*Esther* 9:8).
+ʾĂřīdāthāʾ is named once, in the middle of the ten sons of [[Haman|Hāmān]] killed in [[Shushan|Shūshan]] (*Esther* 9:8).
 
-That same evening, the number of the dead is brought to the king. He repeats it to ʾÈstéř: five hundred men, “*and the ten sons of Hāmān*”. Then he asks her what more she wants (*Esther* 9:12).
+That same evening, the number of the dead is brought to the king. He repeats it to [[ʾEster|ʾÈstéř]]: five hundred men, “*and the ten sons of [[Haman|Hāmān]]*”. Then he asks her what more she wants (*Esther* 9:12).
 
 ## See also
 

@@ -9,39 +9,37 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-(*ʾAřtaḥshastāʾ* / אַרְתַּחְשַׁשְׂתָּא). This name comes from Pāřas, the great kingdom of the east. The Bible does not give its meaning. Several kings of Pāřas bore it, and the Bible does not specify which one it is speaking of.
+(*ʾAřtaḥshastāʾ* / אַרְתַּחְשַׁשְׂתָּא). This name comes from [[Paras|Pāřas]], the great kingdom of the east. The Bible does not give its meaning. Several kings of [[Paras|Pāřas]] bore it, and the Bible does not specify which one it is speaking of.
 
 ## The letter that accuses
 
-Yəřūshālayim is in ruins. People who have come back from Bāvèl are raising its walls again. In Shoməřōn, to the north, this is not welcome. Two men in charge of the country, [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] and [[Shimshay]], write to the **mèlèkh**, the king: if this city is rebuilt, it will no longer pay the tax (*Ezra* 4:13).
+[[Yerushalayim|Yəřūshālayim]] is in ruins. People who have come back from [[Bavel|Bāvèl]] are raising its walls again. In [[Shomron|Shoməřōn]], to the north, this is not welcome. Two men in charge of the country, [[Reḥum-qui-ecrit-contre-Yerushalayim|Řəḥūm]] and [[Shimshay]], write to the **mèlèkh**, the king: if this city is rebuilt, it will no longer pay the tax (*Ezra* 4:13).
 
-ʾAřtaḥshastāʾ has the archives searched. It is found there that the city has already risen up against kings. So he orders the work to be stopped, “*until the order comes from me*” (*Ezra* 4:21). As soon as his letter is read, the accusers run to Yəřūshālayim and bring the building work to a halt by force.
+ʾAřtaḥshastāʾ has the archives searched. It is found there that the city has already risen up against kings. So he orders the work to be stopped, “*until the order comes from me*” (*Ezra* 4:21). As soon as his letter is read, the accusers run to [[Yerushalayim|Yəřūshālayim]] and bring the building work to a halt by force.
 
 ## Silver, wheat, and salt without counting
 
-In the seventh year of his reign, he does the opposite. He lets [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leave Bāvèl, a **kohén** who knows the *tōřāh*, the instructions given by Moshèh. Whoever wants to follow him may follow him.
+In the seventh year of his reign, he does the opposite. He lets [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leave [[Bavel|Bāvèl]], a **kohén** who knows the *tōřāh*, the instructions given by [[Mosheh|Moshèh]]. Whoever wants to follow him may follow him.
 
 He and his seven counselors give silver and gold for the house of God. He writes to the treasurers of the region to supply whatever is lacking, with a limit for each thing: a hundred measures of wheat, a hundred of wine, a hundred of oil. ==For salt, he sets none== (*Ezra* 7:22). Those who serve in this house will not pay tax.
 
 ## “Why is your face sad?”
 
-Thirteen years later, a man from Yəhūdāh serves him wine. It is Nəḥèmyāh. The **mèlèkh** notices his face: “*you are not ill*”, this can only be a sorrow of the **lév**, of the heart (*Nehemiah* 2:2). Nəḥèmyāh is afraid, then he answers. The city where his fathers are buried is in ruins, and its gates have burned.
+Thirteen years later, a man from [[Yehudah|Yəhūdāh]] serves him wine. It is [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. The **mèlèkh** notices his face: “*you are not ill*”, this can only be a sorrow of the **lév**, of the heart (*Nehemiah* 2:2). [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is afraid, then he answers. The city where his fathers are buried is in ruins, and its gates have burned.
 
-“*What are you asking for?*” says the **mèlèkh**. Nəḥèmyāh wants to go and rebuild it. ʾAřtaḥshastāʾ, with his queen seated beside him, asks only how long the journey will take. He grants letters, wood from his forest, officers and horsemen.
+“*What are you asking for?*” says the **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] wants to go and rebuild it. ʾAřtaḥshastāʾ, with his queen seated beside him, asks only how long the journey will take. He grants letters, wood from his forest, officers and horsemen.
 
 ## Twelve years of absence
 
-Nəḥèmyāh governs Yəhūdāh from the twentieth to the thirty-second year of the reign (*Nehemiah* 5:14). Then he returns to the **mèlèkh**, and once more asks him for permission to leave again (*Nehemiah* 13:6).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] governs [[Yehudah|Yəhūdāh]] from the twentieth to the thirty-second year of the reign (*Nehemiah* 5:14). Then he returns to the **mèlèkh**, and once more asks him for permission to leave again (*Nehemiah* 13:6).
 
-ʾAřtaḥshastāʾ had stopped work in Yəřūshālayim. Yet the book of *Ezra* names him after [[Koresh|Kōřèsh]] and [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], among the kings whose orders made it possible to finish the house of God (*Ezra* 6:14).
+ʾAřtaḥshastāʾ had stopped work in [[Yerushalayim|Yəřūshālayim]]. Yet the book of *Ezra* names him after [[Koresh|Kōřèsh]] and [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]], among the kings whose orders made it possible to finish the house of God (*Ezra* 6:14).
 
 ## See also
 
 House: [[ʾAḥashwerosh|ʾĂḥashwéřōsh]], the father.
-
-Brother: [[Dareyawesh-le-Madi|Dāřəyāwèsh]].
 
 ## How we know this
 

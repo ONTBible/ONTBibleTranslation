@@ -9,13 +9,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Məshillémōth* / מְשִׁלֵּמוֹת): we do not know exactly what this name means. It resembles the verb *shillém*, to give back what one owes.
 
 ## The father of a chief of ʾÈfřayim
 
-Four men stand up in Shoməřōn to defend captives. One of them is [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], “*son of Məshillémōth*” (*2 Chronicles* 28:12). That is all we know of the father. What the son did, on the other hand, has a sequel: the prisoners are brought back to their brothers at Yəřīḥō, “*the city of palm trees*” (*2 Chronicles* 28:15).
+Four men stand up in [[Shomron|Shoməřōn]] to defend captives. One of them is [[Berekhyahu-fils-de-Meshillemot|Bèřèkhyāhū]], “*son of Məshillémōth*” (*2 Chronicles* 28:12). That is all we know of the father. What the son did, on the other hand, has a sequel: the prisoners are brought back to their brothers at [[Yeriḥo|Yəřīḥō]], “*the city of palm trees*” (*2 Chronicles* 28:15).
 
 ## See also
 

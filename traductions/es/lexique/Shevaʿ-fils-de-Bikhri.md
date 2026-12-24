@@ -8,27 +8,27 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shèvaʿ* / שֶׁבַע). En hebreo, *shèvaʿ* significa «siete».
 
 ## Un toque de cuerno
 
-[[ʾAvshalom|ʾAvshālōm]] ha muerto y [[Dawid|Dāwid]] vuelve. Las tribus ya discuten a su alrededor. Shèvaʿ, un hombre de Binyāmin a quien el texto trata de canalla, toca el cuerno: «*No tenemos parte con Dāwid*». Y llama a cada uno a volver a su casa, «*a sus tiendas*» (*2 Samuel* 20:1).
+[[ʾAvshalom|ʾAvshālōm]] ha muerto y [[Dawid|Dāwid]] vuelve. Las tribus ya discuten a su alrededor. Shèvaʿ, un hombre de [[Binyamin|Binyāmin]] a quien el texto trata de canalla, toca el cuerno: «*No tenemos parte con [[Dawid|Dāwid]]*». Y llama a cada uno a volver a su casa, «*a sus tiendas*» (*2 Samuel* 20:1).
 
-Los hombres de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]] lo siguen. Solo los de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] permanecen apegados a su rey.
+Los hombres de [[Yisraʾel|Yisřāʾél]] lo siguen. Solo los de [[Yehudah|Yəhūdāh]] permanecen apegados a su rey.
 
 ## La persecución
 
-Dāwid se inquieta. Shèvaʿ puede hacer más daño que ʾAvshālōm, si encuentra ciudades fortificadas (*2 Samuel* 20:6). Lanza a sus mejores soldados tras él.
+[[Dawid|Dāwid]] se inquieta. Shèvaʿ puede hacer más daño que [[ʾAvshalom|ʾAvshālōm]], si encuentra ciudades fortificadas (*2 Samuel* 20:6). Lanza a sus mejores soldados tras él.
 
-Shèvaʿ atraviesa todo el país hacia el septentrión y se encierra en la ciudad de ʾĀvél Béth Maʿăkhāh. [[Yoʾav|Yōʾāv]] lo asedia y hace atacar la muralla.
+Shèvaʿ atraviesa todo el país hacia el septentrión y se encierra en la ciudad de [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. [[Yoʾav|Yōʾāv]] lo asedia y hace atacar la muralla.
 
 ## La mujer sobre el muro
 
-Una mujer sabia llama a Yōʾāv desde la ciudad. ¿Por qué destruir una ciudad entera? Yōʾāv solo quiere a un hombre, el que «*ha levantado la mano contra el **mèlèkh***». Ella responde: «*Su cabeza te será arrojada por encima del muro*» (*2 Samuel* 20:21).
+Una mujer sabia llama a [[Yoʾav|Yōʾāv]] desde la ciudad. ¿Por qué destruir una ciudad entera? [[Yoʾav|Yōʾāv]] solo quiere a un hombre, el que «*ha levantado la mano contra el **mèlèkh***». Ella responde: «*Su cabeza te será arrojada por encima del muro*» (*2 Samuel* 20:21).
 
-==Habla a los habitantes, y ellos cortan la cabeza de Shèvaʿ.== Yōʾāv toca a su vez el cuerno. Cada uno vuelve a sus tiendas (*2 Samuel* 20:22).
+==Habla a los habitantes, y ellos cortan la cabeza de Shèvaʿ.== [[Yoʾav|Yōʾāv]] toca a su vez el cuerno. Cada uno vuelve a sus tiendas (*2 Samuel* 20:22).
 
 ## Ver también
 

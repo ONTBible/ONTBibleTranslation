@@ -4,13 +4,13 @@
 
 *yah-ZEEZ* — the stress is on *ZEEZ*.
 
-## The shém
+## The **Shém**
 
 (*Yāzīz* / יָזִיז): we do not know what this name means.
 
 ## The Hagřī and the sheep
 
-Dāwid's sheep and goats are kept by Yāzīz, a [[Hagri|Hagřī]] (*1 Chronicles* 27:31). The Hagřīm are a people of herders, east of Gilʿād. In Shāʾūl's time, the tribe of Řəʾūvén had made war on them (*1 Chronicles* 5:10). Yet Yāzīz works for the king of Yisřāʾél, in a position of trust. He is the last in the list. The text concludes: “*all these were the **sāřīm** over the goods of the **mèlèkh** Dāwid*”, the men in charge of them.
+[[Dawid|Dāwid]]'s sheep and goats are kept by Yāzīz, a [[Hagri|Hagřī]] (*1 Chronicles* 27:31). The [[Hagri|Hagřīm]] are a people of herders, east of [[Gilʿad|Gilʿād]]. In [[Shaʾul-fils-de-Qish|Shāʾūl]]'s time, the tribe of [[Reʾuven|Řəʾūvén]] had made war on them (*1 Chronicles* 5:10). Yet Yāzīz works for the king of [[Yisraʾel|Yisřāʾél]], in a position of trust. He is the last in the list. The text concludes: “*all these were the **sāřīm** over the goods of the **mèlèkh** [[Dawid|Dāwid]]*”, the men in charge of them.
 
 ## How we know this
 

@@ -8,21 +8,21 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Qořaḥ* / קֹרַח). The name may mean “baldness”, a head without hair.
 
 ## Not the one from the desert
 
-The Qořaḥ everyone knows is [[Qoraḥ|a Léwī]]. In the desert, he rises up against Moshèh, and the ground opens under him and his people (*Numbers* 16:32).
+The Qořaḥ everyone knows is [[Qoraḥ|a Léwī]]. In the desert, he rises up against [[Mosheh|Moshèh]], and the ground opens under him and his people (*Numbers* 16:32).
 
-This one has nothing to do with that story. He is of the tribe of Yəhūdāh. The list gives him as the first son of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], a name that is also that of a town (*1 Chronicles* 2:43). So Qořaḥ may stand for a family settled there.
+This one has nothing to do with that story. He is of the tribe of [[Yehudah|Yəhūdāh]]. The list gives him as the first son of [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], a name that is also that of a town (*1 Chronicles* 2:43). So Qořaḥ may stand for a family settled there.
 
 ## See also
 
 House: [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], the father.
 
-Brothers: [[Tappuaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] and [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
+Brothers: [[Tappuaḥ|Tappūaḥ]], [[Reqem-fils-de-Ḥevron|Řèqèm]] and [[Shemaʿ-fils-de-Ḥevron|Shèmaʿ]].
 
 ## The same name
 

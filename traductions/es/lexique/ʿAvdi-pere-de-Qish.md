@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʿAvdī* / עַבְדִּי) significa «siervo de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Una familia de Məřāřī
 
-Su hijo [[Qish-fils-de-ʿAvdi|Qīsh]] es un hombre de Léwī, dedicado al servicio del Templo, de la rama de Məřāřī. Ayuda a limpiar la casa de **YHWH** (*2 Crónicas* 29:12). En una lista más antigua de la misma rama se encuentra ya un [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], cuyo hijo se llama Qīshī (*1 Crónicas* 6:29 (6:44)). Los mismos nombres volvían quizá de generación en generación.
+Su hijo [[Qish-fils-de-ʿAvdi|Qīsh]] es un hombre de [[Lewi|Léwī]], dedicado al servicio del Templo, de la rama de [[Merari|Məřāřī]]. Ayuda a limpiar la casa de **YHWH** (*2 Crónicas* 29:12). En una lista más antigua de la misma rama se encuentra ya un [[ʿAvdi-fils-de-Mallukh|ʿAvdī]], cuyo hijo se llama [[Qishi|Qīshī]] (*1 Crónicas* 6:29 (6:44)). Los mismos nombres volvían quizá de generación en generación.
 
 ## Ver también
 

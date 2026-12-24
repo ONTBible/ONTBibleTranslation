@@ -8,21 +8,21 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾAḥʾāv* / אַחְאָב) means “brother of the father”.
 
 ## A bearer of false words
 
-ʾAḥʾāv lives in Bāvèl, among the people of Yəhūdāh taken into exile. He speaks to them in the name of **YHWH**, with another man, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
+ʾAḥʾāv lives in [[Bavel|Bāvèl]], among the people of [[Yehudah|Yəhūdāh]] taken into exile. He speaks to them in the name of **YHWH**, with another man, [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]].
 
-From Yəřūshālayim, [[Yirmeyahu|Yiřməyāhū]] writes that these words are false, and that **YHWH** did not send them. He adds that the two men slept with their neighbors' wives (*Jeremiah* 29:23).
+From [[Yerushalayim|Yəřūshālayim]], [[Yirmeyahu|Yiřməyāhū]] writes that these words are false, and that **YHWH** did not send them. He adds that the two men slept with their neighbors' wives (*Jeremiah* 29:23).
 
 ## A curse in his name
 
-**YHWH** will hand them over to the **mèlèkh** of Bāvèl, who will put them to death before the eyes of the exiles. Their name will then be used to curse someone: “*May **YHWH** treat you like Tsidqiyyāhū and like ʾAḥʾāv, whom the **mèlèkh** of Bāvèl roasted in the fire*” (*Jeremiah* 29:22).
+**YHWH** will hand them over to the **mèlèkh** of [[Bavel|Bāvèl]], who will put them to death before the eyes of the exiles. Their name will then be used to curse someone: “*May **YHWH** treat you like [[Tsidqiyyahu-fils-de-Maʿaseyah|Tsidqiyyāhū]] and like ʾAḥʾāv, whom the **mèlèkh** of [[Bavel|Bāvèl]] roasted in the fire*” (*Jeremiah* 29:22).
 
-The Hebrew plays with the sounds: *Qōlāyāh*, the father, *qəlālāh*, “curse”, and *qālām*, “he roasted them”. A **mèlèkh** of Yisřāʾél, much older, was also called ʾAḥʾāv.
+The Hebrew plays with the sounds: [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], the father, *qəlālāh*, “curse”, and *qālām*, “he roasted them”. A **mèlèkh** of [[Yisraʾel|Yisřāʾél]], much older, was also called [[ʾAḥʾav|ʾAḥʾāv]].
 
 ## See also
 

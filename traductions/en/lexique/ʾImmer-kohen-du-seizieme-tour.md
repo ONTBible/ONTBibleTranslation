@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾImméř* / אִמֵּר): we do not know what this name means.
 
@@ -24,7 +24,7 @@ Nearly four centuries later, [[Pashḥur-fils-d-ʾImmer|Pashḥūř]], “*son o
 
 The ruin that was announced comes. The city falls and the people are taken away. The family of ʾImméř does not disappear for all that. At the return, it counts one thousand and fifty-two people (*Ezra* 2:37 and *Nehemiah* 7:40).
 
-When ʿÈzřāʾ has a search made for the men married to women of other peoples, he finds two of them in this family: [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] and [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Ezra* 10:20).
+When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] has a search made for the men married to women of other peoples, he finds two of them in this family: [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] and [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Ezra* 10:20).
 
 ## The same name
 

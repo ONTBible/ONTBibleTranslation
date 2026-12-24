@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzī* / עֻזִּי). The name comes from *ʿoz*, “strength”.
 
 ## Between a grandfather and a grandson
 
-ʿUzzī is named in the middle of three men: [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], his son, comes before, and [[Mikhri|Mikhřī]], his father, comes after (*1 Chronicles* 9:8). That is the order of these lists, which start from the living man and go back up. ʾÉlāh lives in Yəřūshālayim. ʿUzzī himself is not counted among the inhabitants.
+ʿUzzī is named in the middle of three men: [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]], his son, comes before, and [[Mikhri|Mikhřī]], his father, comes after (*1 Chronicles* 9:8). That is the order of these lists, which start from the living man and go back up. [[ʾElah-fils-de-ʿUzzi|ʾÉlāh]] lives in [[Yerushalayim|Yəřūshālayim]]. ʿUzzī himself is not counted among the inhabitants.
 
 In the same tribe, much earlier, [[ʿUzzi-fils-de-Belaʿ|a son of Bèlaʿ]] was already called ʿUzzī (*1 Chronicles* 7:7).
 

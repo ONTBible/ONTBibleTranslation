@@ -7,13 +7,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yōqīm* / יוֹקִים). The name means “**YHWH** raises up”, he sets on their feet.
 
 ## In a house of craftsmen
 
-Yōqīm is placed among the sons of [[Shelah|Shélāh]]. He opens a verse where there follow some men, a village, Kozévāʾ, and a memory of Mōʾāv (*1 Chronicles* 4:22). Around him, the family works with its hands. Some weave fine linen. Others “*are the potters*”, and they live near the **mèlèkh**, the king, for his work (*1 Chronicles* 4:21-23). Yōqīm's own trade is not given.
+Yōqīm is placed among the sons of [[Shelah|Shélāh]]. He opens a verse where there follow some men, a village, [[Kozevaʾ|Kozévāʾ]], and a memory of [[Moʾav|Mōʾāv]] (*1 Chronicles* 4:22). Around him, the family works with its hands. Some weave fine linen. Others “*are the potters*”, and they live near the **mèlèkh**, the king, for his work (*1 Chronicles* 4:21-23). Yōqīm's own trade is not given.
 
 ## See also
 

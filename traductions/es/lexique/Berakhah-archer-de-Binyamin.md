@@ -9,15 +9,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bəřākhāh* / בְּרָכָה) significa «bendición», o «regalo».
 
 ## Un hombre y un valle
 
-Esta palabra se dice todos los días en hebreo. Como nombre de hombre, solo se encuentra aquí. Bəřākhāh es uno de los arqueros de Binyāmin que vinieron a ver a Dāwid en Tsīqəlag (*1 Crónicas* 12:3). Es citado sin padre y sin ciudad.
+Esta palabra se dice todos los días en hebreo. Como nombre de hombre, solo se encuentra aquí. Bəřākhāh es uno de los arqueros de [[Binyamin|Binyāmin]] que vinieron a ver a [[Dawid|Dāwid]] en [[Tsiqlag|Tsīqəlag]] (*1 Crónicas* 12:3). Es citado sin padre y sin ciudad.
 
-Un valle lleva el mismo nombre. Mucho después de Dāwid, un pueblo salvado de la guerra se reúne allí para bendecir a **YHWH**. Desde entonces, lo llaman «*el valle de Bəřākhāh*» (*2 Crónicas* 20:26).
+Un valle lleva el mismo nombre. Mucho después de [[Dawid|Dāwid]], un pueblo salvado de la guerra se reúne allí para bendecir a **YHWH**. Desde entonces, lo llaman «*el valle de Bəřākhāh*» (*2 Crónicas* 20:26).
 
 ## Cómo lo sabemos
 

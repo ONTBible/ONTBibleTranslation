@@ -6,21 +6,21 @@
 
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Shéshay* / שֵׁשַׁי). We do not know what this name means.
 
 ## One of the three of Ḥèvřōn
 
-Shéshay lives in Ḥèvřōn with his brothers [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] and [[Talmay-fils-de-ʿAnaq|Talmay]]. The city is then called Qiřyath ʾAřbaʿ, after ʾAřbaʿ, the father of [[ʿAnaq|ʿĂnāq]] (*Joshua* 15:13).
+Shéshay lives in [[Ḥevron|Ḥèvřōn]] with his brothers [[ʾAḥiman-fils-de-ʿAnaq|ʾĂḥīman]] and [[Talmay-fils-de-ʿAnaq|Talmay]]. The city is then called [[Ḥevron|Qiřyath ʾAřbaʿ]], after [[ʾArbaʿ|ʾAřbaʿ]], the father of [[ʿAnaq|ʿĂnāq]] (*Joshua* 15:13).
 
-The explorers sent by Moshèh see them as they pass through (*Numbers* 13:22). They do not dare to face them. Back at the camp, they speak of them as a reason not to enter the land.
+The explorers sent by [[Mosheh|Moshèh]] see them as they pass through (*Numbers* 13:22). They do not dare to face them. Back at the camp, they speak of them as a reason not to enter the land.
 
 ## The end of the three brothers
 
 When the list is given again, many years later, Shéshay is named first. It is the day of the defeat.
 
-The book of *Joshua* says that [[Kalev|Kālév]] drives them out of the city (*Joshua* 15:14). The book of *Judges* says that the men of Yəhūdāh defeat them (*Judges* 1:10). In both stories, Ḥèvřōn changes hands, and nothing more is heard of the three brothers.
+The book of *Joshua* says that [[Kalev|Kālév]] drives them out of the city (*Joshua* 15:14). The book of *Judges* says that the men of [[Yehudah|Yəhūdāh]] defeat them (*Judges* 1:10). In both stories, [[Ḥevron|Ḥèvřōn]] changes hands, and nothing more is heard of the three brothers.
 
 ## See also
 

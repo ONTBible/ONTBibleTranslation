@@ -7,15 +7,15 @@
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Mnasōn* / Μνάσων). No se sabe qué significa este nombre.
 
 ## Una cama para el final del viaje
 
-Shāʾūl y sus compañeros suben a Yəřūshālayim. Le han advertido que allí lo espera la cárcel. Unos discípulos de Kaisareia hacen el camino con ellos y los llevan a casa del hombre que va a alojarlos: «*un tal Mnasōn, de Kupros, un antiguo discípulo*» (*Hechos de los Apóstoles* 21:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] y sus compañeros suben a [[Yerushalayim|Yəřūshālayim]]. Le han advertido que allí lo espera la cárcel. Unos discípulos de [[Kaisareia-au-bord-de-la-mer|Kaisareia]] hacen el camino con ellos y los llevan a casa del hombre que va a alojarlos: «*un tal Mnasōn, de [[Kupros]], un antiguo discípulo*» (*Hechos de los Apóstoles* 21:16).
 
-Kupros es la gran isla frente a Siria. «Antiguo» significa aquí que es discípulo desde los comienzos. El texto no precisa si su casa está en la propia Yəřūshālayim o en una aldea, en la etapa.
+[[Kupros]] es la gran isla frente a Siria. «Antiguo» significa aquí que es discípulo desde los comienzos. El texto no precisa si su casa está en la propia [[Yerushalayim|Yəřūshālayim]] o en una aldea, en la etapa.
 
 ## Cómo lo sabemos
 

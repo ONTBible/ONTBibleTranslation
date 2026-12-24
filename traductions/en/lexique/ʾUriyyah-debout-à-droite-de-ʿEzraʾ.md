@@ -10,7 +10,7 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾŪřiyyāh* / אוּרִיָּה) means “flame of Yāh”, or else “my light is Yāh”. Yāh is a short form of **YHWH**.
 
@@ -18,7 +18,7 @@
 
 ʾŪřiyyāh is on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], fourth of six (*Nehemiah* 8:4). The reading began at daybreak.
 
-At that time, another [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] is the father of Məřémōth, a **kohén**. This Məřémōth receives and weighs the silver and the gold brought back from Bāvèl (*Ezra* 8:33), then repairs two sections of the wall (*Nehemiah* 3:4 and 3:21). Is he the man on the platform? The text gives the name alone, with no father and no trade.
+At that time, another [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]] is the father of [[Meremot-fils-d-ʾUriyyah|Məřémōth]], a **kohén**. This [[Meremot-fils-d-ʾUriyyah|Məřémōth]] receives and weighs the silver and the gold brought back from [[Bavel|Bāvèl]] (*Ezra* 8:33), then repairs two sections of the wall (*Nehemiah* 3:4 and 3:21). Is he the man on the platform? The text gives the name alone, with no father and no trade.
 
 ## The same name
 

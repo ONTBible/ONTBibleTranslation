@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Shūʿāʾ* / שׁוּעָא). The meaning of this name is not certain.
 
 ## Their sister
 
-The list of ʾĀshéř lines up dozens of men. In the middle a woman appears: [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] has three sons, “*and Shūʿāʾ, their sister*” (*1 Chronicles* 7:32).
+The list of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] lines up dozens of men. In the middle a woman appears: [[Ḥever-fils-de-Beriʿah|Ḥèvèř]] has three sons, “*and Shūʿāʾ, their sister*” (*1 Chronicles* 7:32).
 
-Another woman is named in the same list, two verses earlier: Sèřaḥ, the daughter of ʾĀshéř (*1 Chronicles* 7:30). The book does not say why it wanted to write these two names. It names neither a husband nor children for Shūʿāʾ.
+Another woman is named in the same list, two verses earlier: [[Seraḥ|Sèřaḥ]], the daughter of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:30). The book does not say why it wanted to write these two names. It names neither a husband nor children for Shūʿāʾ.
 
 ## See also
 

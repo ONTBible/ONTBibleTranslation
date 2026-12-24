@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʾŌnām* / אוֹנָם). The name means “vigorous”.
 
 ## The fifth name
 
-With ʾŌnām ends the list of the sons of [[Shoval-fils-de-Seʿir|Shōvāl]], who is a clan leader among the Ḥořī (*Genesis* 36:23). In *1 Chronicles* 1:40, two of his brothers have one letter changed in their names; his has remained intact.
+With ʾŌnām ends the list of the sons of [[Shoval-fils-de-Seʿir|Shōvāl]], who is a clan leader among the [[Ḥorim|Ḥořī]] (*Genesis* 36:23). In *1 Chronicles* 1:40, two of his brothers have one letter changed in their names; his has remained intact.
 
-We know another [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]], of the tribe of Yəhūdāh, son of Yəřaḥməʾél (*1 Chronicles* 2:26). About that one we know a little more: his own children are named. For the Ḥořī, the list stops with him.
+We know another [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]], of the tribe of [[Yehudah|Yəhūdāh]], son of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chronicles* 2:26). About that one we know a little more: his own children are named. For the [[Ḥorim|Ḥořī]], the list stops with him.
 
 ## See also
 

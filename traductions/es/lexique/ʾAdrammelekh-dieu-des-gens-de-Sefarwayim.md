@@ -9,15 +9,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). El nombre significa quizá «Adar es príncipe», siendo Adar un dios. Se oye en él la palabra *mèlèkh*, el que reina.
 
 ## Un dios venido con los deportados
 
-ʾAdřammèlèkh no es un hombre. Es un dios. El **mèlèkh** de ʾAshshūř vació Shoməřōn de sus habitantes. En su lugar instala a gente tomada de otros países. Algunos vienen de Səfařwayim (*2 Reyes* 17:24).
+ʾAdřammèlèkh no es un hombre. Es un dios. El **mèlèkh** de [[ʾAssur|ʾAshshūř]] vació [[Shomron|Shoməřōn]] de sus habitantes. En su lugar instala a gente tomada de otros países. Algunos vienen de [[Sefarwayim|Səfařwayim]] (*2 Reyes* 17:24).
 
-Cada pueblo guarda sus dioses. Los de Səfařwayim tienen dos, ʾAdřammèlèkh y [[ʿAnammelekh-dieu-des-gens-de-Sefarwayim|ʿĂnammèlèkh]]. Para ellos queman a sus propios hijos en el fuego (*2 Reyes* 17:31). Un hijo del **mèlèkh** Sanḥéřīv lleva el mismo nombre (*Isaías* 37:38).
+Cada pueblo guarda sus dioses. Los de [[Sefarwayim|Səfařwayim]] tienen dos, ʾAdřammèlèkh y [[ʿAnammelekh-dieu-des-gens-de-Sefarwayim|ʿĂnammèlèkh]]. Para ellos queman a sus propios hijos en el fuego (*2 Reyes* 17:31). Un hijo del **mèlèkh** [[Sanḥeriv|Sanḥéřīv]] lleva el mismo nombre (*Isaías* 37:38).
 
 ## El mismo nombre
 

@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
 
-## The shém
+## The **Shém**
 
 (*Stakhus* / Στάχυς) is a common Greek word: “the ear”, that of wheat.
 
 ## A name taken from the fields
 
-Shāʾūl greets Stakhus in Rōmē, in the same sentence as [[Ourbanos]]. The two greetings are not alike. Ourbanos is “*our fellow worker*”. Stakhus is “*my beloved*” (*Romans* 16:9), the word that Shāʾūl has just used for [[Amplias]].
+[[Shaʾul-de-Tarsos|Shāʾūl]] greets Stakhus in [[Rome|Rōmē]], in the same sentence as [[Ourbanos]]. The two greetings are not alike. [[Ourbanos]] is “*our fellow worker*”. Stakhus is “*my beloved*” (*Romans* 16:9), the word that [[Shaʾul-de-Tarsos|Shāʾūl]] has just used for [[Amplias]].
 
-So he is a friend. Where did they meet, since Shāʾūl has not yet gone to Rōmē? The letter does not tell.
+So he is a friend. Where did they meet, since [[Shaʾul-de-Tarsos|Shāʾūl]] has not yet gone to [[Rome|Rōmē]]? The letter does not tell.
 
 ## How we know this
 

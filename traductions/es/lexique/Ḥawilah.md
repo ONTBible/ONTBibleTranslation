@@ -8,7 +8,7 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 *Ḥăwīlāh* (*Ḥăwīlāh* / חֲוִילָה) es el país que rodea el río [[Pīshōn]]. El sentido del nombre no es seguro. Se piensa a menudo en *ḥōl*, «la arena»: ==el país de las arenas==. Es posible, sin más.
 
@@ -24,7 +24,7 @@ El oro allí es **tōv**: es la palabra del primer capítulo del *Génesis*, la 
 
 El nombre vuelve en la tabla de las naciones, y ==dos veces==: una vez entre los hijos de [[Koush|Kūsh]] (*Génesis* 10:7), una vez entre los hijos de [[Yoqtān]] (*Génesis* 10:29). [[Koush|Kūsh]] desciende de [[Ḥām]], y [[Yoqtān]] de [[Shem-fils-de-Noaḥ|Shém]]. El mismo nombre se encuentra, pues, en dos familias.
 
-Sirve también de mojón en el mapa. Los hijos de Yishmāʿéʾl habitan «*desde Ḥăwīlāh hasta [[Shūř]]*», frente a [[Mitsřayim]] (*Génesis* 25:18). El rey Shāʾūl derrota a ʿĂmāléq en la misma extensión (*1 Samuel* 15:7).
+Sirve también de mojón en el mapa. Los hijos de [[Yishmaʿeʾl|Yishmāʿéʾl]] habitan «*desde Ḥăwīlāh hasta [[Shūř]]*», frente a [[Mitsřayim]] (*Génesis* 25:18). El rey [[Shaʾul-fils-de-Qish|Shāʾūl]] derrota a [[ʿAmaleq|ʿĂmāléq]] en la misma extensión (*1 Samuel* 15:7).
 
 ¿Es siempre el mismo lugar? El texto no lo dice. Los investigadores han propuesto Arabia, el desierto de Siria o la costa de África, y la pregunta sigue abierta. ==La ONT conserva el nombre tal cual, sin elegir==.
 

@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה) means “**YHWH** has helped”.
 
 ## Presents and cities
 
-The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] has seven sons. The eldest, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], receives the kingdom. The six others receive silver, gold, precious objects and fortified cities in Yəhūdāh. ʿĂzařyāh is the first named of the six (*2 Chronicles* 21:2-3).
+The **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] has seven sons. The eldest, [[Yoram-fils-de-Yehoshafat|Yəhōřām]], receives the kingdom. The six others receive silver, gold, precious objects and fortified cities in [[Yehudah|Yəhūdāh]]. ʿĂzařyāh is the first named of the six (*2 Chronicles* 21:2-3).
 
-Their father dies. ==As soon as Yəhōřām is firmly established, he kills all his brothers by the sword== (*2 Chronicles* 21:4). The text does not say why. We have no other detail about the death of ʿĂzařyāh.
+Their father dies. ==As soon as [[Yoram-fils-de-Yehoshafat|Yəhōřām]] is firmly established, he kills all his brothers by the sword== (*2 Chronicles* 21:4). The text does not say why. We have no other detail about the death of ʿĂzařyāh.
 
 ## See also
 

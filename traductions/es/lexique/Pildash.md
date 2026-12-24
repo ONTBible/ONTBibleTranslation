@@ -6,15 +6,15 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Pildāsh* / פִּלְדָּשׁ). No se sabe qué significa este nombre.
 
 ## El que se quedó lejos
 
-[[Naḥor-fils-de-Teraḥ|Nāḥōř]] no siguió a su hermano [[ʾAvraham|ʾAvřāhām]] a Kənaʿan. Sus hijos crecen lejos de allí, y el tío de ellos conoce sus nombres porque vienen a decírselos.
+[[Naḥor-fils-de-Teraḥ|Nāḥōř]] no siguió a su hermano [[ʾAvraham|ʾAvřāhām]] a [[Kenaʿan|Kənaʿan]]. Sus hijos crecen lejos de allí, y el tío de ellos conoce sus nombres porque vienen a decírselos.
 
-Pildāsh es el sexto de los ocho hijos de [[Milkah|Milkāh]], entre Ḥăzō y Yidlāf (*Génesis* 22:22). Es el único versículo donde se lo nombra.
+Pildāsh es el sexto de los ocho hijos de [[Milkah|Milkāh]], entre [[Ḥazo|Ḥăzō]] y [[Yidlaf|Yidlāf]] (*Génesis* 22:22). Es el único versículo donde se lo nombra.
 
 ## Ver también
 

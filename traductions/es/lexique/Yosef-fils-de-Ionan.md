@@ -6,15 +6,15 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). Nombre hebreo que el griego casi no modifica: «él añade».
 
 ## El primer Yōséf de la línea
 
-Tres hombres de esta lista se llaman Yōséf. Este es el más antiguo: viene siete generaciones después de Dāwid (*Lucas* 3:30). El último es [[Yosef-epoux-de-Miryam|el esposo de Miřyām]].
+Tres hombres de esta lista se llaman Yōséf. Este es el más antiguo: viene siete generaciones después de [[Dawid|Dāwid]] (*Lucas* 3:30). El último es [[Yosef-epoux-de-Miryam|el esposo de Miřyām]].
 
-Es el hijo de [[Ionan|Iōnan]], y llama a su hijo [[Yehudah-fils-de-Yosef|Yəhūdāh]]. En el *Génesis*, Yōséf y Yəhūdāh son dos hermanos. Uno había propuesto vender al otro (*Génesis* 37:26-27).
+Es el hijo de [[Ionan|Iōnan]], y llama a su hijo [[Yehudah-fils-de-Yosef|Yəhūdāh]]. En el *Génesis*, Yōséf y [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] son dos hermanos. Uno había propuesto vender al otro (*Génesis* 37:26-27).
 
 ## Ver también
 

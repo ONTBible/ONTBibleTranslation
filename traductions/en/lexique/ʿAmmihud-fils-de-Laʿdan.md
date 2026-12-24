@@ -10,21 +10,21 @@
 - *d*: heard, even at the end of the word.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). The name means “my kinsman is majesty”. The kinsman, here, is someone from the family; it is probably God.
 
 ## Father of a leader
 
-ʿAmmīhūd is from the tribe of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. In *Numbers*, he appears only behind his son [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]. The son helps Moshèh count the men, then leads the tribe in the desert (*Numbers* 1:10; 10:22).
+ʿAmmīhūd is from the tribe of [[ʾEfrayim|ʾÈfřayim]]. In *Numbers*, he appears only behind his son [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]. The son helps [[Mosheh|Moshèh]] count the men, then leads the tribe in the desert (*Numbers* 1:10; 10:22).
 
 Four other men named ʿAmmīhūd are known as someone's father, and nothing more. About this one, we know a little more.
 
 ## A family that leads to Yəhōshuaʿ
 
-A list in *1 Chronicles* gives the line of generations in the house of ʾÈfřayim. We read there: Laʿdān, then ʿAmmīhūd, then ʾĔlīshāmāʿ, then Nūn, then Yəhōshuaʿ (*1 Chronicles* 7:26-27).
+A list in *1 Chronicles* gives the line of generations in the house of [[ʾEfrayim|ʾÈfřayim]]. We read there: [[Laʿdan|Laʿdān]], then ʿAmmīhūd, then [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], then [[Nun|Nūn]], then [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*1 Chronicles* 7:26-27).
 
-==Yəhōshuaʿ, who will bring the people into Kənaʿan, would then be the great-grandson of ʿAmmīhūd.== *Numbers* says nothing about it, but the names of the father and the son are the same, and so is the tribe.
+==[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], who will bring the people into [[Kenaʿan|Kənaʿan]], would then be the great-grandson of ʿAmmīhūd.== *Numbers* says nothing about it, but the names of the father and the son are the same, and so is the tribe.
 
 ## See also
 

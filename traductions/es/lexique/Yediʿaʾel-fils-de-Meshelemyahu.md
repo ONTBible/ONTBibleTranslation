@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yədīʿăʾél* / יְדִיעֲאֵל) reúne el verbo *yādaʿ*, conocer, y **ʾÉl**, Dios. Se puede entender «el que conoce a Dios» o «aquel a quien Dios conoce».
 
 ## El hermano del consejero
 
-Yədīʿăʾél es el segundo hijo de [[Meshelemyahu|Məshèlèmyāhū]], un portero de la familia de Qořaḥ (*1 Crónicas* 26:2). El primogénito, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], es conocido por sus buenos consejos, y recibe su propia puerta, al septentrión (*1 Crónicas* 26:14). Del segundo, solo se dice el rango. Es uno de los dieciocho hijos y hermanos de esta casa, «*hombres de valor*» (*1 Crónicas* 26:9).
+Yədīʿăʾél es el segundo hijo de [[Meshelemyahu|Məshèlèmyāhū]], un portero de la familia de [[Qoraḥ|Qořaḥ]] (*1 Crónicas* 26:2). El primogénito, [[Zekharyahu-fils-de-Meshelemyahu|Zəkhařyāhū]], es conocido por sus buenos consejos, y recibe su propia puerta, al septentrión (*1 Crónicas* 26:14). Del segundo, solo se dice el rango. Es uno de los dieciocho hijos y hermanos de esta casa, «*hombres de valor*» (*1 Crónicas* 26:9).
 
 ## Ver también
 

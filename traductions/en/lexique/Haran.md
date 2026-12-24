@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Hāřān* / הָרָן). The text does not explain it. We hear in it *hař* (הַר), ==the mountain==, and “the mountain man” has been proposed. It is not certain.
 
@@ -16,11 +16,11 @@
 
 ## Before his father
 
-He fits into five verses, and one of them is his death: “*Hāřān died before Tèřaḥ his father, in the land of his birth, at [[ʾŪř Kasdīm]]*” (*Genesis* 11:28).
+He fits into five verses, and one of them is his death: “*Hāřān died before [[Teraḥ|Tèřaḥ]] his father, in the land of his birth, at [[ʾŪř Kasdīm]]*” (*Genesis* 11:28).
 
 *ʿAl-pəné*, says the Hebrew: “on the face of”. His father is there. ==He sees it.==
 
-Usually, a son buries his father. He takes his place, keeps his animals and his land, and the house goes forward. Here, life goes the wrong way. Hèvèl too had died before his parents, but killed by his brother (*Genesis* 4:8). For Hāřān, the text gives no cause. It tells only the place, and the father's gaze.
+Usually, a son buries his father. He takes his place, keeps his animals and his land, and the house goes forward. Here, life goes the wrong way. [[Hevel|Hèvèl]] too had died before his parents, but killed by his brother (*Genesis* 4:8). For Hāřān, the text gives no cause. It tells only the place, and the father's gaze.
 
 A word from this verse will come back. *Bə-ʾèřèts mōladtō*, “in the land of his birth”. Five verses further on, **YHWH** says to [[ʾAvřām]]: go away “*mi-mōladtəkhā*”, from your birth (*Genesis* 12:1). ==The brother dies in the very place the other will have to leave.==
 

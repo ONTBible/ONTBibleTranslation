@@ -7,15 +7,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Tařshīsh* / תַּרְשִׁישׁ). The same word names a precious stone and a distant port, where the great ships go. Here, it is a man of the court of Persia. We do not know whether his name is linked to this Hebrew word.
 
 ## The fourth of the seven
 
-Tařshīsh is in the exact middle of the list: three names before him, three after (*Esther* 1:14). He is one of the small group that comes near King ʾĂḥashwéřōsh and that is consulted on the law.
+Tařshīsh is in the exact middle of the list: three names before him, three after (*Esther* 1:14). He is one of the small group that comes near King [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] and that is consulted on the law.
 
-He is there when [[Memukhan|Məmūkhān]] proposes to take away from Washtī her title of queen. His name is not written again after that.
+He is there when [[Memukhan|Məmūkhān]] proposes to take away from [[Washti|Washtī]] her title of queen. His name is not written again after that.
 
 ## The same name
 

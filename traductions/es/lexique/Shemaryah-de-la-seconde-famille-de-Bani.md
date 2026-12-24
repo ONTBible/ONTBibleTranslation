@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmařyāh* / שְׁמַרְיָה) significa «**YHWH** ha guardado», ha protegido.
 
 ## Dos veces en la investigación
 
-El nombre aparece una primera vez al final de la línea de Ḥāřim; es [[Shemaryah-de-la-famille-de-Ḥarim|otro Shəmařyāh]] (*Esdras* 10:32). Este es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], la más afectada por la investigación. En ella es el vigésimo cuarto, y solo quedan tres nombres después de él (*Esdras* 10:41). Su mujer era de otro pueblo. La Biblia no dice nada más sobre él.
+El nombre aparece una primera vez al final de la línea de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]; es [[Shemaryah-de-la-famille-de-Ḥarim|otro Shəmařyāh]] (*Esdras* 10:32). Este es de la familia de [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]], la más afectada por la investigación. En ella es el vigésimo cuarto, y solo quedan tres nombres después de él (*Esdras* 10:41). Su mujer era de otro pueblo. La Biblia no dice nada más sobre él.
 
 ## El mismo nombre
 

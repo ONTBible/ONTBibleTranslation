@@ -9,9 +9,9 @@
 - *h*: at the end of the word, it is silent.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Mənashshèh* / מְנַשֶּׁה) — from *nāshāh* (*nāshāh* / נָשָׁה), ==to forget==: *the one who makes one forget*. It is the name Yōséf gives in [[Mitsřayim]] to his first son, [[Menashsheh-fils-de-Yosef|Mənashshèh]]: “*for* **ʾĔlohīm** *has made me forget all my hardship and all my father's house*” (*Genesis* 41:51). Then the name becomes that of a people. Yaʿăqov had said it of the boy: “*he too will become a people*” (*Genesis* 48:19).
+(*Mənashshèh* / מְנַשֶּׁה) — from *nāshāh* (*nāshāh* / נָשָׁה), ==to forget==: *the one who makes one forget*. It is the name [[Yosef-fils-de-Yaʿaqov|Yōséf]] gives in [[Mitsřayim]] to his first son, [[Menashsheh-fils-de-Yosef|Mənashshèh]]: “*for* **ʾĔlohīm** *has made me forget all my hardship and all my father's house*” (*Genesis* 41:51). Then the name becomes that of a people. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] had said it of the boy: “*he too will become a people*” (*Genesis* 48:19).
 
 Here, it is about ==the tribe and its land==. The man and the king who bore this **shém** each have their own page.
 
@@ -19,35 +19,35 @@ Here, it is about ==the tribe and its land==. The man and the king who bore this
 
 It is the only tribe ==cut in two by the [[Yařdén]]==.
 
-When [[Reʾuven|Řəʾūvén]] and Gad ask [[Moshèh]] for the cattle country east of the river, Mənashshèh asks for nothing. But at the moment of the gift, ==half of his tribe appears in the verse==: Moshèh gives the kingdom of Sīḥōn and that of [[ʿŌg]] to the sons of Gad, to the sons of Řəʾūvén, “*and to half of the tribe of Mənashshèh, son of Yōséf*” (*Numbers* 32:33). The sons of Mākhīř, son of Mənashshèh, go to [[Gilʿād]] and take it (32:39). The half-tribe of the east holds Gilʿād and [[Bāshān]] (*Deuteronomy* 3:13; *Joshua* 13:29-31).
+When [[Reʾuven|Řəʾūvén]] and Gad ask [[Moshèh]] for the cattle country east of the river, Mənashshèh asks for nothing. But at the moment of the gift, ==half of his tribe appears in the verse==: [[Mosheh|Moshèh]] gives the kingdom of [[Siḥon|Sīḥōn]] and that of [[ʿŌg]] to the sons of Gad, to the sons of [[Reʾuven|Řəʾūvén]], “*and to half of the tribe of Mənashshèh, son of [[Yosef-fils-de-Yaʿaqov|Yōséf]]*” (*Numbers* 32:33). The sons of [[Makhir-fils-de-Menashsheh|Mākhīř]], son of Mənashshèh, go to [[Gilʿād]] and take it (32:39). The half-tribe of the east holds [[Gilʿad|Gilʿād]] and [[Bāshān]] (*Deuteronomy* 3:13; *Joshua* 13:29-31).
 
-The other half receives its lot in the west, in the hills, ==because he was the firstborn of Yōséf== — *kī hūʾ bəkhōř Yōséf* (*Joshua* 17:1). It does not drive out all the inhabitants: at Béth-Shəʾān, at Taʿnakh, at Məgiddō, ==the Kənaʿănī stubbornly stays== (*Joshua* 17:12; *Judges* 1:27).
+The other half receives its lot in the west, in the hills, ==because he was the firstborn of [[Yosef-fils-de-Yaʿaqov|Yōséf]]== — *kī hūʾ bəkhōř [[Yosef-fils-de-Yaʿaqov|Yōséf]]* (*Joshua* 17:1). It does not drive out all the inhabitants: at [[Bet-Sheʾan|Béth-Shəʾān]], at [[Taʿnakh]], at [[Megiddo|Məgiddō]], ==the [[Kenaʿani|Kənaʿănī]] stubbornly stays== (*Joshua* 17:12; *Judges* 1:27).
 
 ## The altar at the river's edge
 
 The river that cuts the tribe nearly causes a war.
 
-Back home, the sons of Řəʾūvén, of Gad and ==half of Mənashshèh== build an altar near the Yařdén, ==a big altar, so that it can be seen== (*Joshua* 22:10). The other tribes gather to go up against them: they think it is a break.
+Back home, the sons of [[Reʾuven|Řəʾūvén]], of Gad and ==half of Mənashshèh== build an altar near the [[Yarden|Yařdén]], ==a big altar, so that it can be seen== (*Joshua* 22:10). The other tribes gather to go up against them: they think it is a break.
 
-Those of the east answer that the altar is not for making offerings. They built it for fear that one day the sons of the west would say to theirs: ==you have no share in **YHWH**== (22:24-27). And the sons of Řəʾūvén and of Gad give it a name: *ʿéd*, ==witness== — “*for it is a witness between us that* **YHWH** *is* **ʾĔlohīm**” (22:34).
+Those of the east answer that the altar is not for making offerings. They built it for fear that one day the sons of the west would say to theirs: ==you have no share in **YHWH**== (22:24-27). And the sons of [[Reʾuven|Řəʾūvén]] and of Gad give it a name: *ʿéd*, ==witness== — “*for it is a witness between us that* **YHWH** *is* **ʾĔlohīm**” (22:34).
 
 ## Those who come from it
 
-It is from this tribe that ==the daughters of Tsəlofḥād== come, from the house of Mākhīř. Their father died without a son. They stand before Moshèh, before [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] the **kohén** and before the whole assembly, and claim his share. **YHWH** says they are right, and their request becomes a law (*Numbers* 27:1-11; 36). And [[Gidʿōn]], who objects: “*look, my thousand is the weakest in Mənashshèh, and I am the smallest in my father's house*” (*Judges* 6:15).
+It is from this tribe that ==the daughters of [[Tselofḥad|Tsəlofḥād]]== come, from the house of [[Makhir-fils-de-Menashsheh|Mākhīř]]. Their father died without a son. They stand before [[Mosheh|Moshèh]], before [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] the **kohén** and before the whole assembly, and claim his share. **YHWH** says they are right, and their request becomes a law (*Numbers* 27:1-11; 36). And [[Gidʿōn]], who objects: “*look, my thousand is the weakest in Mənashshèh, and I am the smallest in my father's house*” (*Judges* 6:15).
 
 ## A name the books take up again
 
-The *Təhillīm* put the tribe in the mouth of **ʾĔlohīm**: “*mine is Gilʿād, mine is Mənashshèh*” (*Psalms* 60:9 (60:7)). And *Yəshaʿyāhū* shows the two brothers one against the other: “*Mənashshèh against ʾÈfřayim, and ʾÈfřayim against Mənashshèh; together, they are against Yəhūdāh*” (*Isaiah* 9:20 (9:21)). In the division in *Yəḥèzqéʾl*, each tribe receives a strip from east to west, and Mənashshèh ==only one== (*Ezekiel* 48:4).
+The *Təhillīm* put the tribe in the mouth of **ʾĔlohīm**: “*mine is [[Gilʿad|Gilʿād]], mine is Mənashshèh*” (*Psalms* 60:9 (60:7)). And *Yəshaʿyāhū* shows the two brothers one against the other: “*Mənashshèh against [[ʾEfrayim|ʾÈfřayim]], and [[ʾEfrayim|ʾÈfřayim]] against Mənashshèh; together, they are against [[Yehudah|Yəhūdāh]]*” (*Isaiah* 9:20 (9:21)). In the division in *Yəḥèzqéʾl*, each tribe receives a strip from east to west, and Mənashshèh ==only one== (*Ezekiel* 48:4).
 
 ## See also
 
-The one it comes from: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]]. The same **shém**, borne by a king of Yəhūdāh: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of Ḥizqiyyāhū]].
+The one it comes from: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]]. The same **shém**, borne by a king of [[Yehudah|Yəhūdāh]]: [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, son of Ḥizqiyyāhū]].
 
 The sister tribe and neighbor: [[ʾÈfřayim]]. Its lands beyond the [[Yařdén]]: [[Gilʿād]], [[Bāshān]]. From its tribe: [[Gidʿōn]].
 
-The **shém** appears again for two men of the return from exile (*Ezra* 10:30, 33), and in *Judges* 18:30 for the grandfather of Yəhōnāthān, **kohén** of the idol that the tribe of [[Dān]] made for itself. The *nūn* of Mənashshèh is written there ==above the line==, hanging: without it, one would read *Moshèh*.
+The **shém** appears again for two men of the return from exile (*Ezra* 10:30, 33), and in *Judges* 18:30 for the grandfather of [[Yehonatan-fils-de-Gereshom|Yəhōnāthān]], **kohén** of the idol that the tribe of [[Dān]] made for itself. The *nūn* of Mənashshèh is written there ==above the line==, hanging: without it, one would read [[Mosheh|Moshèh]].
 
-The masters of the Talmud explained this letter. The man really was the grandson of [[Moshèh]], they say, for Moshèh has a son named Gēřəshōm (*1 Chronicles* 23:15). But he acted like Mənashshèh, the **mèlèkh** with the idols, and the verse attached him to that king. Rashi adds that the letter was put there ==out of respect for Moshèh==, and hung so that people would know it was he.
+The masters of the Talmud explained this letter. The man really was the grandson of [[Moshèh]], they say, for [[Mosheh|Moshèh]] has a son named [[Gereshom-fils-de-Mosheh|Géřəshom]] (*1 Chronicles* 23:15). But he acted like [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], the **mèlèkh** with the idols, and the verse attached him to that king. Rashi adds that the letter was put there ==out of respect for [[Mosheh|Moshèh]]==, and hung so that people would know it was he.
 
 ## How we know this
 

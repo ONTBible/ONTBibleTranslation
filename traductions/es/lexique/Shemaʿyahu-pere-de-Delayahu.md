@@ -10,15 +10,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído». *Yāhū* es una forma corta de **YHWH**.
 
 ## El padre de un alto responsable
 
-Shəmaʿyāhū tiene un hijo en el palacio, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. Ese hijo es uno de los hombres a quienes se les cuenta la lectura hecha por Bāřūkh (*Jeremías* 36:12), y pedirá al **mèlèkh** que no queme el rollo.
+Shəmaʿyāhū tiene un hijo en el palacio, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. Ese hijo es uno de los hombres a quienes se les cuenta la lectura hecha por [[Barukh|Bāřūkh]] (*Jeremías* 36:12), y pedirá al **mèlèkh** que no queme el rollo.
 
-En la misma época, el padre de ʾŪřiyyāhū, el hombre matado por ese mismo **mèlèkh**, se llama también Shəmaʿyāhū. Nada dice que sea la misma persona.
+En la misma época, el padre de [[ʾUriyyahu|ʾŪřiyyāhū]], el hombre matado por ese mismo **mèlèkh**, se llama también [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]. Nada dice que sea la misma persona.
 
 ## Ver también
 

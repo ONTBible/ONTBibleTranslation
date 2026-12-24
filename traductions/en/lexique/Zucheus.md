@@ -25,7 +25,7 @@ So he changes ladders and moves on to the elements: fire, water, earth, the sun,
 
 ## Whose god he was
 
-The manuscripts do not agree. The oldest one names this god's owner *Oron*, and in it we recognize [[Hāřān]]. Others say *Naḥor*, the other brother. The ONT follows the oldest.
+The manuscripts do not agree. The oldest one names this god's owner *Oron*, and in it we recognize [[Hāřān]]. Others say *Nāḥōř*, the other brother. The ONT follows the oldest.
 
 ## A name that came from far away
 
@@ -39,7 +39,7 @@ The name itself shifts from one copy to another: *zukhe*, *zukhej*, *zukhij*. Th
 
 ## What it may have meant
 
-No one knows. One editor of the text, Ryszard Rubinkiewicz, sees in it, probably, the name of *Kōřesh*, Cyrus, the king of the Persians. Other names of idols in this book seem to hide a country or a mockery.
+No one knows. One editor of the text, Ryszard Rubinkiewicz, sees in it, probably, the name of [[Koresh|Kōřèsh]], Cyrus, the king of the Persians. Other names of idols in this book seem to hide a country or a mockery.
 
 That is why the name here keeps the form given by the translations from the Slavonic. To give it Hebrew letters would be to invent them.
 
@@ -49,9 +49,9 @@ That is why the name here keeps the form given by the translations from the Slav
 
 ## How we know this
 
-- [G. H. Box and J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. The passage is on pages 40 and 41, with the variants *Oron* and *Naḥor*. The history of the text is in the introduction, from page X on.
+- [G. H. Box and J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. The passage is on pages 40 and 41, with the variants *Oron* and *Nāḥōř*. The history of the text is in the introduction, from page X on.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, in J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volume 1, 1983, pages 681 to 692. For the dates, the Slavonic forms of the name and the reading “Cyrus”.
-- [Alexander Kulik, English translation of the same book](https://www.marquette.edu/maqom/kuliktranslation.html). He writes the name *Zoukh*, and gives this god to Naḥor.
+- [Alexander Kulik, English translation of the same book](https://www.marquette.edu/maqom/kuliktranslation.html). He writes the name *Zoukh*, and gives this god to Nāḥōř.
 
 ## Source
 

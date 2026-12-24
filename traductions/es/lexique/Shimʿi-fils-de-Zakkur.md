@@ -8,15 +8,15 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shimʿī* / שִׁמְעִי). El nombre viene del verbo *shāmaʿ*, oír.
 
 ## Veintidós hijos
 
-«*Y Shimʿī tuvo dieciséis hijos y seis hijas*» (*1 Crónicas* 4:27). Es el único detalle que esta lista da sobre un hombre de Shimʿōn. Si se anotó, es que asombraba. La frase continúa: «*pero sus hermanos no tuvieron muchos hijos*».
+«*Y Shimʿī tuvo dieciséis hijos y seis hijas*» (*1 Crónicas* 4:27). Es el único detalle que esta lista da sobre un hombre de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Si se anotó, es que asombraba. La frase continúa: «*pero sus hermanos no tuvieron muchos hijos*».
 
-La tribu entera siguió siendo pequeña. No se multiplicó «*tanto como los hijos de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]*», sus vecinos. Habitaba ciudades del mediodía, alrededor de Bəʾéř Shèvaʿ (*1 Crónicas* 4:28).
+La tribu entera siguió siendo pequeña. No se multiplicó «*tanto como los hijos de [[Yehudah|Yəhūdāh]]*», sus vecinos. Habitaba ciudades del mediodía, alrededor de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]] (*1 Crónicas* 4:28).
 
 El padre de Shimʿī es [[Zakkur-fils-de-Ḥammuʾel|Zakkūř]].
 

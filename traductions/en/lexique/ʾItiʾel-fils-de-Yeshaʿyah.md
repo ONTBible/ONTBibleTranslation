@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʾĪthīʾél* / אִיתִיאֵל). It is not certain what this name means. It ends with **ʾÉl**, God.
 
 ## A name that Proverbs repeats
 
-ʾĪthīʾél is an ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], a man of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] who lives in Yəřūshālayim after the return from Bāvèl (*Nehemiah* 11:7). The name is read in only one other place. In the book of *Proverbs*, a certain ʾĀgūř addresses his words “*to ʾĪthīʾél, to ʾĪthīʾél*” (*Proverbs* 30:1). This [[ʾItiʾel-à-qui-parle-ʾAgur|other ʾĪthīʾél]] is just as little known, and nothing connects them.
+ʾĪthīʾél is an ancestor of [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]], a man of [[Binyamin|Binyāmin]] who lives in [[Yerushalayim|Yəřūshālayim]] after the return from [[Bavel|Bāvèl]] (*Nehemiah* 11:7). The name is read in only one other place. In the book of *Proverbs*, a certain [[ʾAgur|ʾĀgūř]] addresses his words “*to ʾĪthīʾél, to ʾĪthīʾél*” (*Proverbs* 30:1). This [[ʾItiʾel-à-qui-parle-ʾAgur|other ʾĪthīʾél]] is just as little known, and nothing connects them.
 
 ## See also
 

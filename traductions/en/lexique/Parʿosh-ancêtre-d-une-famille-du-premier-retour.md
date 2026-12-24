@@ -8,17 +8,17 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
-(*Pařʿosh* / פַּרְעֹשׁ) means “flea”, the small insect. Dāwid one day compares himself to “*a single flea*” that King Shāʾūl wastes his time chasing (*1 Samuel* 24:15).
+(*Pařʿosh* / פַּרְעֹשׁ) means “flea”, the small insect. [[Dawid|Dāwid]] one day compares himself to “*a single flea*” that King [[Shaʾul-fils-de-Qish|Shāʾūl]] wastes his time chasing (*1 Samuel* 24:15).
 
 ## The first family counted
 
-After the names of the leaders, the list of the return from Bāvèl counts the people. It begins with “*the sons of Pařʿosh*”: 2,172 men (*Ezra* 2:3). *Nehemiah* 7:8 gives exactly the same number. Of Pařʿosh himself, we know nothing. His name became that of a large family, which kept it all through the stay in Bāvèl.
+After the names of the leaders, the list of the return from [[Bavel|Bāvèl]] counts the people. It begins with “*the sons of Pařʿosh*”: 2,172 men (*Ezra* 2:3). *Nehemiah* 7:8 gives exactly the same number. Of Pařʿosh himself, we know nothing. His name became that of a large family, which kept it all through the stay in [[Bavel|Bāvèl]].
 
 ## What becomes of the family
 
-Not all of them had left. Later, 150 other men of Pařʿosh set out with ʿÈzřāʾ, led by Zəkhařyāh (*Ezra* 8:3). In Yəřūshālayim, the inquiry into the marriages with foreign women finds seven men of this family. [[Ramyah|Řamyāh]] is the first one named (*Ezra* 10:25). A son of Pařʿosh, [[Pedayah-fils-de-Parʿosh|Pədāyāh]], also works to raise the wall of the city again (*Nehemiah* 3:25). He may be of the same family.
+Not all of them had left. Later, 150 other men of Pařʿosh set out with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], led by [[Zekharyah-de-la-famille-de-Parʿosh|Zəkhařyāh]] (*Ezra* 8:3). In [[Yerushalayim|Yəřūshālayim]], the inquiry into the marriages with foreign women finds seven men of this family. [[Ramyah|Řamyāh]] is the first one named (*Ezra* 10:25). A son of Pařʿosh, [[Pedayah-fils-de-Parʿosh|Pədāyāh]], also works to raise the wall of the city again (*Nehemiah* 3:25). He may be of the same family.
 
 ## The same name
 

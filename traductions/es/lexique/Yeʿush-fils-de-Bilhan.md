@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ). El nombre significa probablemente «él viene en auxilio».
 
 ## Una vocal que vacila
 
-A Yəʿūsh se lo nombra el primero entre los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], en la tribu de Binyāmin (*1 Crónicas* 7:10). En el texto copiado a mano, las letras dan más bien Yəʿīsh. Los lectores leían Yəʿūsh.
+A Yəʿūsh se lo nombra el primero entre los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 7:10). En el texto copiado a mano, las letras dan más bien Yəʿīsh. Los lectores leían Yəʿūsh.
 
-La misma duda existe para un [[Yeʿush-fils-de-ʿEsaw|hijo de ʿÉsāw]] (*Génesis* 36:5). Otro [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]], mucho más tarde, es también de la tribu de Binyāmin (*1 Crónicas* 8:39).
+La misma duda existe para un [[Yeʿush-fils-de-ʿEsaw|hijo de ʿÉsāw]] (*Génesis* 36:5). Otro [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]], mucho más tarde, es también de la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:39).
 
 ## Ver también
 

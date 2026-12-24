@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavyāhū* / חֲשַׁבְיָהוּ) significa «Yāhū ha tenido en cuenta». *Yāhū* es una forma corta de **YHWH**.
 
 ## Se anuncian seis, se leen cinco
 
-La lista de los hijos de [[Yedutun|Yədūthūn]] termina con «*seis*». Pero el hebreo solo da cinco nombres, y Ḥăshavyāhū es el cuarto (*1 Crónicas* 25:3). Falta alguien. Más adelante, en el décimo turno, aparece un tal Shimʿī al que el capítulo no había nombrado todavía (*1 Crónicas* 25:17). Quizá sea él el sexto hijo. Ḥăshavyāhū, por su parte, recibe el duodécimo turno, justo en la mitad de los veinticuatro (*1 Crónicas* 25:19).
+La lista de los hijos de [[Yedutun|Yədūthūn]] termina con «*seis*». Pero el hebreo solo da cinco nombres, y Ḥăshavyāhū es el cuarto (*1 Crónicas* 25:3). Falta alguien. Más adelante, en el décimo turno, aparece un tal [[Shimʿi-chef-du-dixieme-tour-des-chanteurs|Shimʿī]] al que el capítulo no había nombrado todavía (*1 Crónicas* 25:17). Quizá sea él el sexto hijo. Ḥăshavyāhū, por su parte, recibe el duodécimo turno, justo en la mitad de los veinticuatro (*1 Crónicas* 25:19).
 
 ## Ver también
 

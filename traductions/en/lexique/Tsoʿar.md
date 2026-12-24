@@ -8,7 +8,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Tsoʿař* / צֹעַר), ==the small one==. You can hear in it *tsāʿař*, to be of little account, and the text plays on the word. “*It is small*”, says [[Lōt]], pointing to it: *mitsʿāř*, from the same root. “*That is why the city was called Tsoʿař*” (*Genesis* 19:22).
 
@@ -26,7 +26,7 @@ And then he does not stay there. “*He was afraid to live in Tsoʿař*”. He g
 
 ## A landmark for those who look
 
-The little city lasted. From the top of mount Nəvō, Moshèh looks at the land he will not enter, and his view stops at it: “*as far as Tsoʿař*” (*Deuteronomy* 34:3). The refugees of [[Moʾav|Mōʾāv]] run there (*Isaiah* 15:5).
+The little city lasted. From the top of mount [[Nevo|Nəvō]], [[Mosheh|Moshèh]] looks at the land he will not enter, and his view stops at it: “*as far as Tsoʿař*” (*Deuteronomy* 34:3). The refugees of [[Moʾav|Mōʾāv]] run there (*Isaiah* 15:5).
 
 In the first century, Flavius Josephus says that it still has this name, “*for that is how the Hebrews say a small thing*”. In the Middle Ages, the Arab geographers called the Dead Sea ==the sea of Zugar==. The city is usually placed southeast of this sea, at Ghor es-Safi, in Jordan.
 

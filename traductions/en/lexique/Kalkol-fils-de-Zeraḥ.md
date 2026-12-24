@@ -4,13 +4,13 @@
 
 *kahl-KOHL* — the stress is on *KOHL*.
 
-## The shém
+## The **Shém**
 
 (*Kalkol* / כַּלְכֹּל). The name perhaps comes from the verb *kilkél*, to feed, to provide for someone.
 
 ## The same name among the wise men
 
-[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], son of Yəhūdāh, has five sons. Kalkol is the fourth (*1 Chronicles* 2:6).
+[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]], son of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], has five sons. Kalkol is the fourth (*1 Chronicles* 2:6).
 
 Now a [[Kalkol-fils-de-Maḥol|Kalkol]] is mentioned elsewhere, with three of the same names, or almost. They are men famous for their wisdom, and Shəlomoh surpasses them all. But those are called “*sons of Māḥōl*” (*1 Kings* 5:11 (4:31)). Is it the same man, attached to a more distant ancestor? Or another? The two books do not say.
 

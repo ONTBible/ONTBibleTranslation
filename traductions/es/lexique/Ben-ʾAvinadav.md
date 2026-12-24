@@ -8,15 +8,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
-(*Bèn-ʾĂvīnādāv* / בֶּן־אֲבִינָדָב). El nombre significa «hijo de ʾĂvīnādāv».
+(*Bèn-ʾĂvīnādāv* / בֶּן־אֲבִינָדָב). El nombre significa «hijo de [[ʾAvinadav-pere-du-gendre-de-Shelomoh|ʾĂvīnādāv]]».
 
 ## Yerno del mèlèkh
 
-Bèn-ʾĂvīnādāv es el cuarto de los doce administradores. Tiene a su cargo toda la región de Doʾř (*1 Reyes* 4:11).
+Bèn-ʾĂvīnādāv es el cuarto de los doce administradores. Tiene a su cargo toda la región de [[Dor|Doʾř]] (*1 Reyes* 4:11).
 
-El versículo añade una cosa sobre su vida: [[Tafat|Tāfath]], hija de [[Shelomoh|Shəlomoh]], «*fue su **ʾishshāh***». El que alimenta un mes al año la mesa del **mèlèkh** es, pues, también de su familia. Solo otro administrador está en ese caso, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], en Naftālī.
+El versículo añade una cosa sobre su vida: [[Tafat|Tāfath]], hija de [[Shelomoh|Shəlomoh]], «*fue su **ʾishshāh***». El que alimenta un mes al año la mesa del **mèlèkh** es, pues, también de su familia. Solo otro administrador está en ese caso, [[ʾAḥimaʿats-gendre-de-Shelomoh|ʾĂḥīmaʿats]], en [[Naftali|Naftālī]].
 
 ## Ver también
 

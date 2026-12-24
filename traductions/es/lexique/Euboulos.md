@@ -7,13 +7,13 @@
 - *u*: como en «luna».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Euboulos* / Εὔβουλος). El nombre es griego. Empieza por *eu*, bien, y el resto viene del verbo «querer, decidir». Significa «el que decide bien».
 
 ## El primero en saludar
 
-«*Date prisa en venir antes del invierno. Euboulos te saluda*» (*2 Timoteo* 4:21). Shāʾūl apremia a Timotheos: en invierno, los barcos ya no se hacían a la mar.
+«*Date prisa en venir antes del invierno. Euboulos te saluda*» (*2 Timoteo* 4:21). [[Shaʾul-de-Tarsos|Shāʾūl]] apremia a [[Timoteos|Timotheos]]: en invierno, los barcos ya no se hacían a la mar.
 
 Un poco más arriba, escribía que [[Loukas]] era el único que estaba con él. Aquí hay, sin embargo, cuatro nombres, y «*todos los hermanos*». Euboulos vivía probablemente en la misma ciudad, sin estar junto al prisionero. El texto no explica esa diferencia.
 

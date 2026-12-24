@@ -7,21 +7,21 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
 (*Kimhām* / כִּמְהָם). We do not know what this name means. The same story once writes it *Kimhān*.
 
 ## In an old man's place
 
-[[Dawid|Dāwid]] wants to take to Yəřūshālayim [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]], who fed him while he was on the run. At eighty years old, Bařzillay declines. He puts someone else forward: “*Here is your servant Kimhām: let him cross over with my master the **mèlèkh***” (*2 Samuel* 19:38 (19:37)).
+[[Dawid|Dāwid]] wants to take to [[Yerushalayim|Yəřūshālayim]] [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]], who fed him while he was on the run. At eighty years old, [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] declines. He puts someone else forward: “*Here is your servant Kimhām: let him cross over with my master the **mèlèkh***” (*2 Samuel* 19:38 (19:37)).
 
-Dāwid accepts. He promises to do for Kimhām whatever Bařzillay judges **tōv**, good. And Kimhām crosses the Yařdén at his side, as far as the Gilgāl (*2 Samuel* 19:41 (19:40)).
+[[Dawid|Dāwid]] accepts. He promises to do for Kimhām whatever [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] judges **tōv**, good. And Kimhām crosses the [[Yarden|Yařdén]] at his side, as far as the [[Gilgal|Gilgāl]] (*2 Samuel* 19:41 (19:40)).
 
 ## His son, probably
 
-The text does not say what he is to Bařzillay. People think of a son: at the end of his life, Dāwid asks that “*the sons of Bařzillay*” eat at the royal table (*1 Kings* 2:7).
+The text does not say what he is to [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]. People think of a son: at the end of his life, [[Dawid|Dāwid]] asks that “*the sons of [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]]*” eat at the royal table (*1 Kings* 2:7).
 
-About four centuries later, people fleeing toward Mitsřayim stop near Béth Lèḥèm, Dāwid's town, at a place called Géřūth Kimhām (*Jeremiah* 41:17). Kimhām had perhaps received land there. The book of *Jeremiah* does not explain this name.
+About four centuries later, people fleeing toward [[Mitsrayim|Mitsřayim]] stop near [[Beit-Leḥem|Béth Lèḥèm]], [[Dawid|Dāwid]]'s town, at a place called [[Gerut-Kimham|Géřūth Kimhām]] (*Jeremiah* 41:17). Kimhām had perhaps received land there. The book of *Jeremiah* does not explain this name.
 
 ## How we know this
 

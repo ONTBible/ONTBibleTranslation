@@ -10,15 +10,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) means “Yāhū has heard”. *Yāhū* is a short form of **YHWH**.
 
 ## The father of a high official
 
-Shəmaʿyāhū has a son at the palace, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. This son is one of the men to whom the reading done by Bāřūkh is reported (*Jeremiah* 36:12), and he will ask the **mèlèkh** not to burn the scroll.
+Shəmaʿyāhū has a son at the palace, [[Delayahu-fils-de-Shemaʿyahu|Dəlāyāhū]]. This son is one of the men to whom the reading done by [[Barukh|Bāřūkh]] is reported (*Jeremiah* 36:12), and he will ask the **mèlèkh** not to burn the scroll.
 
-In the same period, the father of ʾŪřiyyāhū, the man killed by this same **mèlèkh**, is also called Shəmaʿyāhū. Nothing says that he is the same person.
+In the same period, the father of [[ʾUriyyahu|ʾŪřiyyāhū]], the man killed by this same **mèlèkh**, is also called [[Shemaʿyahu-pere-d-ʾUriyyahu|Shəmaʿyāhū]]. Nothing says that he is the same person.
 
 ## See also
 

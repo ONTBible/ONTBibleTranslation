@@ -9,13 +9,13 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallum* / שַׁלֻּם): we do not know exactly what this name means. It resembles the verb *shillém*, to give back what one owes.
 
 ## A name borne in ʾÈfřayim
 
-Shallum is the father of [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], one of the leaders of ʾÈfřayim who have the captives of Yəhūdāh set free (*2 Chronicles* 28:12). Before this war, in the same kingdom, [[Shallum-fils-de-Yavesh|another Shallum]] killed the **mèlèkh** to take his place. He held on for only one month (*2 Kings* 15:10-13). Nothing allows us to connect the two men. Of the father of Yəḥizqiyyāhū, we have only the name.
+Shallum is the father of [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], one of the leaders of [[ʾEfrayim|ʾÈfřayim]] who have the captives of [[Yehudah|Yəhūdāh]] set free (*2 Chronicles* 28:12). Before this war, in the same kingdom, [[Shallum-fils-de-Yavesh|another Shallum]] killed the **mèlèkh** to take his place. He held on for only one month (*2 Kings* 15:10-13). Nothing allows us to connect the two men. Of the father of [[Yeḥizqiyyahu|Yəḥizqiyyāhū]], we have only the name.
 
 ## See also
 

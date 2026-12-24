@@ -7,15 +7,15 @@
 - *sh*: as in “ship”.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yishʿī* / יִשְׁעִי). The name means “saving”: one who brings help. It belongs to the family of the Hebrew verb that means to save.
 
 ## The second leader
 
-Yishʿī commands a large family of the half-tribe of Mənashshèh, near Mount Ḥèřmōn. He is named after [[ʿEfer-de-la-tribu-de-Menashsheh|ʿÉfèř]] (*1 Chronicles* 5:24).
+Yishʿī commands a large family of the half-tribe of [[Menashsheh|Mənashshèh]], near Mount [[Ḥermon|Ḥèřmōn]]. He is named after [[ʿEfer-de-la-tribu-de-Menashsheh|ʿÉfèř]] (*1 Chronicles* 5:24).
 
-With Řəʾūvén and Gād, this half-tribe can put 44,760 men in the field. They carry the shield and the sword, and they shoot with the bow (*1 Chronicles* 5:18). Three other Yishʿī are known, in the tribes of Yəhūdāh and Shimʿōn.
+With [[Reʾuven|Řəʾūvén]] and [[Gad-fils-de-Yaʿaqov|Gād]], this half-tribe can put 44,760 men in the field. They carry the shield and the sword, and they shoot with the bow (*1 Chronicles* 5:18). Three other Yishʿī are known, in the tribes of [[Yehudah|Yəhūdāh]] and [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]].
 
 ## The same name
 

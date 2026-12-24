@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
 
 ## Quizá nombrado dos veces
 
-Shəmaʿyāh es el último de los tres jefes de la familia de [[ʾAdoniqam|ʾĂdonīqām]]. Con [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] y [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]], conduce a sesenta hombres fuera de Bāvèl (*Esdras* 8:13).
+Shəmaʿyāh es el último de los tres jefes de la familia de [[ʾAdoniqam|ʾĂdonīqām]]. Con [[ʾElifelet-de-la-famille-d-ʾAdoniqam|ʾĔlīfèlèt]] y [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]], conduce a sesenta hombres fuera de [[Bavel|Bāvèl]] (*Esdras* 8:13).
 
-Tres versículos más adelante, ʿÈzřāʾ elige en el campamento a unos jefes para una misión. Uno de ellos se llama [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] (*Esdras* 8:16). Quizá sea él, pero el texto no da ningún otro detalle.
+Tres versículos más adelante, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] elige en el campamento a unos jefes para una misión. Uno de ellos se llama [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] (*Esdras* 8:16). Quizá sea él, pero el texto no da ningún otro detalle.
 
 ## El mismo nombre
 

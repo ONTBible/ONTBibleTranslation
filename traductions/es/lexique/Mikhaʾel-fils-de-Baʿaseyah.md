@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל) es una pregunta: «¿Quién es como **ʾÉl**?», es decir, como Dios.
 
 ## El bisabuelo del cantor
 
-Once personas llevan este nombre en la Biblia. Este es de la tribu de Léwī. Su padre es [[Baʿaseyah|Baʿăséyāh]], su hijo [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Crónicas* 6:25 (6:40)).
+Once personas llevan este nombre en la Biblia. Este es de la tribu de [[Lewi|Léwī]]. Su padre es [[Baʿaseyah|Baʿăséyāh]], su hijo [[Shimʿaʾ-fils-de-Mikhaʾel|Shimʿāʾ]] (*1 Crónicas* 6:25 (6:40)).
 
-Tres generaciones después de él nace ʾĀsāf, a quien Dāwid encarga cantar ante el arca. Es por ʾĀsāf por lo que se conservó el nombre de Mīkhāʾél: el libro quería decir de quién descendía el cantor.
+Tres generaciones después de él nace [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], a quien [[Dawid|Dāwid]] encarga cantar ante el arca de **YHWH**. Es por [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] por lo que se conservó el nombre de Mīkhāʾél: el libro quería decir de quién descendía el cantor.
 
 ## Ver también
 

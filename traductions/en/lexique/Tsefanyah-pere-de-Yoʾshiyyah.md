@@ -9,15 +9,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*Tsəfanyāh* / צְפַנְיָה). The name means “YHWH has put in store”, the way one hides a treasure. *Yāh* is a short form of **YHWH**.
+(*Tsəfanyāh* / צְפַנְיָה). The name means “Yāh has put in a safe place”, from *tsāfan*, to hide, to put in a safe place. *Yāh* is a short form of **YHWH**.
 
 ## A father and two names for a son
 
-Tsəfanyāh is there only to say who is being spoken of. The first time, he is the father of [[Yoʾshiyyah|Yoʾshiyyāh]], at whose house the gold from Bāvèl is received (*Zechariah* 6:10). The second time, he is the father of Ḥén, one of the four whose memory the temple will keep (*Zechariah* 6:14).
+Tsəfanyāh is there only to say who is being spoken of. The first time, he is the father of [[Yoʾshiyyah|Yoʾshiyyāh]], at whose house the gold from [[Bavel|Bāvèl]] is received (*Zechariah* 6:10). The second time, he is the father of [[Yoʾshiyyah|Ḥén]], one of the four whose memory the temple will keep (*Zechariah* 6:14).
 
-Yoʾshiyyāh and Ḥén are perhaps the same man. If not, Tsəfanyāh had two sons in Yəřūshālayim. Nothing says whether he was still alive.
+[[Yoʾshiyyah|Yoʾshiyyāh]] and [[Yoʾshiyyah|Ḥén]] are perhaps the same man. If not, Tsəfanyāh had two sons in [[Yerushalayim|Yəřūshālayim]]. Nothing says whether he was still alive.
 
 ## See also
 

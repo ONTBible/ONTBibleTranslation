@@ -6,7 +6,7 @@
 
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 *Nōd* (*Nōd* / נוֹד) makes you hear ==wandering==. The same word is a common noun in a psalm: “*you have counted my wanderings*” (*Psalms* 56:9 (56:8)).
 

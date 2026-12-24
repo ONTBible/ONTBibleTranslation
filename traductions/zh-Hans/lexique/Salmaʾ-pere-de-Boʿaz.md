@@ -1,0 +1,50 @@
+# Salmāʾ，Boʿaz 的父亲
+
+## 读音
+
+*sal-MA*——重音在 *MA*。
+
+- *ʾ*：写出来，但在这里不发音。
+
+## **Shém**（名字）
+
+（*Salmāʾ* / שַׂלְמָא）。不能确定这个名字是什么意思。它和 *salmāh*（外衣）这个词很像。
+
+## 一个名字，三种写法
+
+*历代志上* 2:11 叫他 Salmāʾ。*路得记* 这卷书在一节里写 Salmāh，在下一节里写 Salmōn（*路得记* 4:20-21）。这确实是同一个人：每一次，他都是 [[Naḥshon|Naḥshōn]] 的儿子，[[Boʿaz]] 的父亲。
+
+这几节是一份家谱，一直通到 [[Dawid|Dāwid]]，*路得记* 这卷书就在这里结束。[[Boʿaz]] 娶了外族女子 [[Rut|Řūth]]，他们的儿子 [[ʿOved|ʿŌvéd]] 后来成了那位王的祖父。所以 Salmāʾ 是 [[Boʿaz]] 的父亲，也就是 [[Dawid|Dāwid]] 祖父的祖父。
+
+## 很久以后才写出名字的女人
+
+希伯来文的名单没有说 Salmāʾ 是和谁生了这个儿子。几百年以后，一份用希腊文写的文本给出了一个名字：[[Raḥav|Řāḥāv]]（*马太福音* 1:5）。
+
+人们马上会想到 [[Yeriḥo|Yəřīḥō]] 的那个女人，她把 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] 派来的两个人藏了起来。*马太福音* 没有作任何说明。==如果就是她，那么 [[Boʿaz]] 娶外族女子以前，自己的母亲就已经是外族人了。==
+
+## 另见
+
+家人：父亲 [[Naḥshon|Naḥshōn]]。
+
+**ʾishshāh**：[[Raḥav|Řāḥāv]]。
+
+儿子：[[Boʿaz]]。
+
+## 同名的人
+
+另有一个人也叫这个名字。
+
+- [[Salmaʾ-pere-de-Bet-Leḥem|Salmāʾ，Béth Lèḥèm 的父亲]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现四次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שַׂלְמָא 条。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 8007。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · שַׂלְמָא
+
+叫这个名字的不止一个人；编号 8007 是他们共用的。

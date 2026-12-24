@@ -6,13 +6,13 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל). El nombre significa «mi Dios es **ʾÉl**». **ʾÉl** es el nombre de Dios en singular.
 
 ## Al pie del Ḥèřmōn
 
-La tribu de Mənashshèh está cortada en dos por el Yařdén. ʾĔlīʾél es un jefe de la mitad que vive al oriente. Se extiende desde el país de Bāshān hasta el monte Ḥèřmōn, la alta montaña del septentrión (*1 Crónicas* 5:23).
+La tribu de [[Menashsheh|Mənashshèh]] está cortada en dos por el [[Yarden|Yařdén]]. ʾĔlīʾél es un jefe de la mitad que vive al oriente. Se extiende desde el país de [[Bashan|Bāshān]] hasta el monte [[Ḥermon|Ḥèřmōn]], la alta montaña del septentrión (*1 Crónicas* 5:23).
 
 Es el tercero de los siete jefes. El texto dice que son «*hombres de renombre*» (*1 Crónicas* 5:24). Sin embargo, no cuenta ninguna de sus hazañas.
 

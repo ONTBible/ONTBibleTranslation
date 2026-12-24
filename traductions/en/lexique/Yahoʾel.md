@@ -7,7 +7,7 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yahōʾél* / יַהוֹאֵל). Two divine names set one against the other: ==Yaho==, a short form of **YHWH**, and ==**ʾÉl**==.
 

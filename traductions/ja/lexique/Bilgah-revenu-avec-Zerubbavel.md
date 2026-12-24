@@ -1,0 +1,41 @@
+# Bilgāh、Zəřubbāvèlとともに帰った人
+
+## 発音
+
+*bil-GA* — *GA*を強く発音します。
+
+- *h*：語の終わりでは聞こえません。
+
+## **Shém**（名）
+
+(*Bilgāh* / בִּלְגָּה)は、おそらく「明るさ」という意味です。
+
+## 二十二人の長の一人
+
+最初の捕囚の人々が、[[Bavel|Bāvèl]]を離れて国に帰ります。聖所に仕える**kohănīm**も、いっしょに旅をします。Bilgāhは、その二十二人の長の一人です（*ネヘミヤ記* 12:5）。名は[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]と[[Maʿazyah|Maʿazyāh]]とともに挙げられています。次の長[[Shammuaʿ-de-la-famille-de-Bilgah|Shammūaʿ]]の代になっても、一族はBilgāhの名を保っています（*ネヘミヤ記* 12:18）。
+
+## 誓約に押された印
+
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]の時代、民は神の*tōřāh*に従うことを書面で約束します。そこに印を押す**kohănīm**の中に、*Bilgay*という名が読めます（*ネヘミヤ記* 10:9 (10:8)）。ほとんど同じ名で、隣に並ぶのもやはり[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]と[[Maʿazyah|Maʿazyāh]]です。けれども、二つの一覧の間には百年近い隔たりがあります。帰還のときのあの人は、おそらくもう生きていませんでした。誰かが一族の名で署名したのかもしれません。
+
+## もっと古い名
+
+[[Dawid|Dāwid]]の時代にも、[[Bilgah-kohen-du-quinzieme-tour|Bilgāh]]という人が**kohănīm**の組の一つを率いていました。くじで第十五の組に当たった人です（*歴代誌上* 24:14）。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[Bilgah-kohen-du-quinzieme-tour|Bilgāh、第十五の組のkohén]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は3回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בִּלְגָּהの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · בִּלְגָּה
+
+この名を持つ人は何人もいます。1083番は、その全員に共通の番号です。

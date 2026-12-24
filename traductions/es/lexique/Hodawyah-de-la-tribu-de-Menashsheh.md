@@ -7,15 +7,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Hōdawyāh* / הוֹדַוְיָה). El nombre une probablemente *hōd*, «majestad», y *Yāh*, una forma corta de **YHWH**.
 
 ## Jefes, y luego el exilio
 
-Hōdawyāh es el sexto de los siete jefes de la media tribu de Mənashshèh. Los llaman **gibbōřīm**, combatientes poderosos (*1 Crónicas* 5:24).
+Hōdawyāh es el sexto de los siete jefes de la media tribu de [[Menashsheh|Mənashshèh]]. Los llaman **gibbōřīm**, combatientes poderosos (*1 Crónicas* 5:24).
 
-El versículo siguiente cambia de tono. Esas tribus abandonan al Dios de sus padres para seguir a «*los **ʾĕlohīm** de los pueblos del país*» (*1 Crónicas* 5:25). El **mèlèkh** de ʾAshshūř se las lleva entonces lejos de su tierra. El texto no dice qué jefes vivían todavía ese día.
+El versículo siguiente cambia de tono. Esas tribus abandonan al Dios de sus padres para seguir a «*los **ʾĕlohīm** de los pueblos del país*» (*1 Crónicas* 5:25). El **mèlèkh** de [[ʾAssur|ʾAshshūř]] se las lleva entonces lejos de su tierra. El texto no dice qué jefes vivían todavía ese día.
 
 ## El mismo nombre
 

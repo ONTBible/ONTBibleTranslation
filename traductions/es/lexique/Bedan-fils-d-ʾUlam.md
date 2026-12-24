@@ -7,15 +7,15 @@
 - *be*: una *e* brevísima, casi comida.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Bədān* / בְּדָן). No se sabe qué significa este nombre.
 
 ## Un nombre que recuerda a otro
 
-Bədān es el hijo de [[ʾUlam-fils-de-Sharesh|ʾŪlām]], en la tribu de Mənashshèh. Con él se detiene la lista de la gente de Gilʿād (*1 Crónicas* 7:17).
+Bədān es el hijo de [[ʾUlam-fils-de-Sharesh|ʾŪlām]], en la tribu de [[Menashsheh|Mənashshèh]]. Con él se detiene la lista de la gente de [[Gilʿad|Gilʿād]] (*1 Crónicas* 7:17).
 
-Un Bədān aparece en un discurso de Shəmūʾél. Este recuerda al pueblo a los que **YHWH** envió para librarlo de sus enemigos: Yəřubbaʿal, Bədān, Yiftāḥ (*1 Samuel* 12:11). Ningún otro libro cuenta lo que hizo ese salvador. ¿Es el mismo hombre? El texto no lo dice.
+Un Bədān aparece en un discurso de [[Shemuʾel|Shəmūʾél]]. Este recuerda al pueblo a los que **YHWH** envió para librarlo de sus enemigos: [[Gidʿon|Yəřubbaʿal]], Bədān, [[Yiftaḥ|Yiftāḥ]] (*1 Samuel* 12:11). Ningún otro libro cuenta lo que hizo ese salvador. ¿Es el mismo hombre? El texto no lo dice.
 
 ## Ver también
 

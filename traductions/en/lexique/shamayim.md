@@ -5,23 +5,41 @@
 *shah-MAH-yeem* — the stress is on *MAH*.
 
 - *sh*: as in “ship”.
-- *m*: clearly sounded: say *ee*, then *m*.
+- *ah*: say the first one fully too. English tends to swallow it.
 
-## What the word says
+## Sky or heaven?
 
-The word is a plural, like *mayim*, the waters, and the singular has been lost for both. Hebrew never says “a heaven”.
+Look up. In English you have to choose a word before you say what you see.
 
-The ear hears the waters in the name, and the masters of the Talmud played on it: *shāmayim* is *shām mayim*, ==“there, there is water”==. Anyone who has seen rain fall understands. But it is a play on words, not the origin of the word. Almost all the languages of the family share it, Akkadian *shamū* first among them, and it is thought to have meant first ==height==, what is above.
+If you say “sky”, you have clouds and airplanes. If you say “heaven”, you have God, and for many people the place where they hope to go when they die. ==The two words have divorced, and they no longer share a house.== In Hebrew no one ever moved out. There is one word for all of it: ==shāmayim== (*shāmayim* / שָׁמַיִם).
 
-So it is not our sky — space, the atmosphere, the infinity where galaxies float. The ==shāmayim== (*shāmayim* / שָׁמַיִם) are ==the domain above==. On the second day, **ʾĔlohīm** first gives this name to the *řāqīaʿ* itself, the stretched surface that holds back the waters above (*Genesis* 1:8). The word then covers everything that is overhead: the lights, the rain, the birds, and those who live up there. A story of the building, not an abstraction.
+So when an English Bible says “heaven” in one verse and “sky” in another, the translators had to choose. The Hebrew did not. Leave aside, too, the question of where the dead go: this word does not raise it.
 
-The first verse pairs them with the **ʾèřèts**: the ==shāmayim== and the ==**ʾèřèts**==, above and below (*Genesis* 1:1). It is the Hebrew way of saying *everything* — not by an abstract totality, but ==by its two domains==. And the second chapter reverses the order within a single verse (*Genesis* 2:4): the ==**ʾèřèts**== and the ==shāmayim==, because we have just moved to the point of view of the Earth.
+## A plural, and a play on words
 
-This makes what follows readable. The lights are installed *in* the *řāqīaʿ* of the ==shāmayim==, like lamps fixed to a ceiling; the birds fly *over the face* of the *řāqīaʿ*, below it (*Genesis* 1:14 and 1:20). Each has its own story of the building. The **ʿīřīn** who come down do not cross a distance but ==a border between domains== — and this is why their fault produces beings without a place, neither guardians of the Heavens nor servants of the Earth.
+The word is a plural, like *mayim*, the waters, and both have lost their singular. Hebrew never says “a heaven”. English remembers something of this when it says “the heavens opened” in a downpour.
 
-And it is from there that half of the **mabbūl** comes: the floodgates of the ==shāmayim== open (*Genesis* 7:11). The water that was held above falls back, that of the *təhōm* rises, and the space cleared between the two ceases to exist.
+The ear hears water in the name, and the masters of the Talmud played on it: *shāmayim* is *shām mayim*, ==“there, there is water”==. Anyone who has seen rain fall understands. But this is a play on words, not the origin of the word. Almost all the languages of the family share it, Akkadian *shamū* first among them, and it is thought to have meant first ==height==, what is above.
 
-On the day when he inaugurates the Bayith, Shəlomoh says that “*the **shāmayim** and the **shāmayim** of the **shāmayim** do not contain you*” (*1 Kings* 8:27). The sentence has force only if the word means a real domain, with edges, and not infinity.
+## The upper floor
+
+Now put away one more picture: space, the atmosphere, endless galaxies. The ==shāmayim== are ==the domain above==, and that domain is part of a building.
+
+On the second day, **ʾĔlohīm** first gives this name to the *řāqīaʿ* itself, the stretched surface that holds back the waters above (*Genesis* 1:8). The word then covers everything overhead: the lights, the rain, the birds, and those who live up there. Think of an upper floor, with people on it.
+
+The first verse pairs it with the **ʾèřèts**: the ==shāmayim== and the ==**ʾèřèts**==, above and below (*Genesis* 1:1). This is how Hebrew says *everything*. It has no need of an abstract word like “universe”. It names ==the two domains==, and nothing is left out.
+
+The second chapter turns the order around within a single verse (*Genesis* 2:4): the ==**ʾèřèts**== and the ==shāmayim==, because the story has just moved down to the point of view of the Earth.
+
+## Everyone on their own floor
+
+Once you see the building, the rest becomes readable. The lights are installed *in* the *řāqīaʿ* of the ==shāmayim==, like lamps fixed to a ceiling. The birds fly *over the face* of the *řāqīaʿ*, below it (*Genesis* 1:14 and 1:20).
+
+The **ʿīřīn** are the wakeful ones who live up there. Those who come down cross more than a distance. They cross ==a border between domains==. This is why their fault produces beings without a place, neither guardians of the Heavens nor servants of the Earth.
+
+Half of the **mabbūl** comes from up there: the floodgates of the ==shāmayim== open (*Genesis* 7:11). The water that was held above falls back, the water of the *təhōm* rises, and the space cleared between the two is gone.
+
+On the day he inaugurates the Bayith, [[Shelomoh|Shəlomoh]] says that “*the **shāmayim** and the **shāmayim** of the **shāmayim** do not contain you*” (*1 Kings* 8:27). The sentence has force only if the word means a real domain, with edges. If it already meant infinity, there would be nothing to say.
 
 ## How we know this
 
@@ -30,6 +48,7 @@ On the day when he inaugurates the Bayith, Shəlomoh says that “*the **shāmay
 - ==Ben-Yehuda==, *Thesaurus* of the Hebrew language, under שָׁמַיִם. He says that the word is common to the Semitic languages, and sees height as its probable starting meaning.
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume 17, Š, part 1, p. 339 and following, for *šamû*.
 - [Babylonian Talmud, *Ḥagigah* 12a](https://www.sefaria.org/Chagigah.12a), for the play on *shām mayim*.
+- *The American Heritage Dictionary of the English Language*, fifth edition, under [“heaven”](https://www.ahdictionary.com/word/search.html?q=heaven) and [“sky”](https://www.ahdictionary.com/word/search.html?q=sky), for the two English words.
 
 ## Formes
 

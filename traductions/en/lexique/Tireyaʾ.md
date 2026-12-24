@@ -8,13 +8,13 @@
 - *řuh*: a very short *uh*, almost swallowed.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Tīřəyāʾ* / תִּירְיָא). We do not know what this name means.
 
 ## Between Zīfāh and ʾĂsařʾél
 
-Tīřəyāʾ is the third of the four sons of [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], in the tribe of Yəhūdāh (*1 Chronicles* 4:16). In this corner of the list, the writing is very tight: a father, four names, and then on to another family. There is no age, no town, no trade. Tīřəyāʾ has no child named, and no one else in the Bible is called by this name.
+Tīřəyāʾ is the third of the four sons of [[Yehallelʾel-pere-de-Zif|Yəhallèlʾél]], in the tribe of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:16). In this corner of the list, the writing is very tight: a father, four names, and then on to another family. There is no age, no town, no trade. Tīřəyāʾ has no child named, and no one else in the Bible is called by this name.
 
 ## See also
 

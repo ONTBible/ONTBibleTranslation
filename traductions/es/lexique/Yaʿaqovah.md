@@ -9,15 +9,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yaʿăqovāh* / יַעֲקֹבָה). Es el nombre de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], con una sílaba más al final. No se sabe qué añade esa sílaba.
 
 ## Casi el nombre del antepasado
 
-Yaʿăqov es el padre de las doce tribus. Ningún otro hombre del tiempo de los reyes lleva su nombre en la Biblia. Yaʿăqovāh es el que más se le acerca.
+[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] es el padre de las doce tribus. Ningún otro hombre del tiempo de los reyes lleva su nombre en la Biblia. Yaʿăqovāh es el que más se le acerca.
 
-Es jefe de un clan de Shimʿōn, una de esas doce tribus. Su nombre es el segundo de un versículo que tiene siete (*1 Crónicas* 4:36). Parte con los otros jefes a buscar pasto para los rebaños, por la zona de Gədoř.
+Es jefe de un clan de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], una de esas doce tribus. Su nombre es el segundo de un versículo que tiene siete (*1 Crónicas* 4:36). Parte con los otros jefes a buscar pasto para los rebaños, por la zona de [[Gedor-ville-de-Yehudah|Gədoř]].
 
 ## Cómo lo sabemos
 

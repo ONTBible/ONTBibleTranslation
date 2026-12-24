@@ -7,9 +7,9 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Yōḥānān* / יוֹחָנָן) se divide en dos: *Yo-*, la forma breve del Nombre divino que abre tantos nombres, y *ḥānan* (חָנַן), ==inclinarse hacia== alguien, hacerle favor. O sea, una frase: ==**YHWH** se ha inclinado==.
+(*Yōḥānān* / יוֹחָנָן) se divide en dos: *Yo-*, la forma breve del Nombre divino que abre tantos nombres, y *ḥānan* (חָנַן), ==inclinarse hacia== alguien, mostrarle su favor. O sea, una frase: ==**YHWH** se ha inclinado==.
 
 *Lucas* cuenta el día en que se pone este nombre, y la escena dice lo que tiene de inesperado (*Lucas* 1:59-63).
 
@@ -25,21 +25,21 @@ Está en el desierto, a orillas del [[Yařdén]]. Lleva una ropa de pelo de came
 
 El lector que conoce los libros de los **nəvīʾīm** reconoce la silueta. Cuando el rey [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]] pregunta cómo era el hombre que detuvo a sus mensajeros, le responden: «*un hombre dueño de pelo, un cinturón de cuero ceñido a la cintura*» — y el rey dice: es [[ʾÉliyyāhū]] (*2 Reyes* 1:8). ==La ropa es una cita==: el «*cinturón de cuero*» de *Marcos* es, palabra por palabra, el de la traducción griega de los *Reyes*. «Dueño de pelo» puede decir un manto de pelo, o un hombre velludo; la Septuaginta entendió «*velludo*».
 
-Las *Bəsōřōth* lo dicen, y no lo dicen con una sola voz. En *Lucas*, caminará «*en la* **řūaḥ** *y la fuerza de ʾÉliyyāhū*», para hacer volver el **lév** de los padres hacia los hijos (*Lucas* 1:17) — las palabras mismas de [[Malʾākhī]], que anunciaba el envío de ʾÉliyyāhū (*Malaquías* 3:23-24 (4:5-6)). En *Mateo*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice de él: «*si quieren recibirlo, es él, ʾÉliyyāhū que ha de venir*» (*Mateo* 11:14). En *Juan*, cuando le preguntan si es ʾÉliyyāhū, responde: «*no lo soy*» (*Juan* 1:21). Las dos respuestas quedan lado a lado: una dice el cargo que cumple, la otra lo que él dice de sí mismo.
+Las *Bəsōřōth* lo dicen, y no lo dicen con una sola voz. En *Lucas*, caminará «*en la* **řūaḥ** *y la fuerza de [[ʾEliyyahu|ʾÉliyyāhū]]*», para hacer volver el **lév** de los padres hacia los hijos (*Lucas* 1:17) — las palabras mismas de [[Malʾākhī]], que anunciaba el envío de [[ʾEliyyahu|ʾÉliyyāhū]] (*Malaquías* 3:23-24 (4:5-6)). En *Mateo*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice de él: «*si quieren recibirlo, es él, [[ʾEliyyahu|ʾÉliyyāhū]] que ha de venir*» (*Mateo* 11:14). En *Juan*, cuando le preguntan si es [[ʾEliyyahu|ʾÉliyyāhū]], responde: «*no lo soy*» (*Juan* 1:21). Las dos respuestas quedan lado a lado: una dice el cargo que cumple, la otra lo que él dice de sí mismo.
 
-*Lucas* lo presenta con la fórmula misma de los **nəvīʾīm**: la palabra vino sobre Yōḥānān, hijo de Zəkhařyāh, en el desierto. Y la fecha por los grandes **kohănīm** del año, Ḥānan y [[Qayafa|Qayyāfāʾ]] (*Lucas* 3:2). Es el versículo que le da su nombre entero.
+*Lucas* lo presenta con la fórmula misma de los **nəvīʾīm**: la palabra vino sobre Yōḥānān, hijo de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], en el desierto. Y la fecha por los grandes **kohănīm** del año, [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānan]] y [[Qayafa|Qayyāfāʾ]] (*Lucas* 3:2). Es el versículo que le da su nombre entero.
 
-Sumerge para la **təshūvāh** (*Marcos* 1:4): la **təvīlāh**. Lavarse el cuerpo en agua es un gesto que la Torá pide ya después de la impureza (*Levítico* 15); él lo aplica a la media vuelta de todo un pueblo. Yéshūaʿ viene de [[Natsrat|Nātsəřath]] y se hace sumergir por él (*Marcos* 1:9). *Juan* sitúa ese lugar en una Béth-ʿAnyāh «*más allá del Yařdén*», que no es la aldea de Marta (*Juan* 1:28).
+Sumerge para la **təshūvāh** (*Marcos* 1:4): la **təvīlāh**. Lavarse el cuerpo en agua es un gesto que la *Tōřāh* pide ya después de la impureza (*Levítico* 15); él lo aplica a la media vuelta de todo un pueblo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] viene de [[Natsrat|Nātsəřath]] y se hace sumergir por él (*Marcos* 1:9). *Juan* sitúa ese lugar en una [[Beit-Anyah|Béth-ʿAnyāh]] «*más allá del [[Yarden|Yařdén]]*», que no es la aldea de Marta (*Juan* 1:28).
 
 ## Su muerte
 
-*Hērōdēs* Antipas (Herodes Antipas), que gobierna la [[Gālīl]], lo hace encerrar: Yōḥānān le decía que no le estaba permitido tener a la mujer de su hermano (*Marcos* 6:17-18). Luego lo hace decapitar, la noche de un banquete, y sus discípulos vienen a tomar el cuerpo y lo ponen en una tumba (*Marcos* 6:21-29).
+[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] [[Herodes-le-tetrarque-de-Galil|Antipas]] (Herodes Antipas), que gobierna el [[Gālīl]], lo hace encerrar: Yōḥānān le decía que no le estaba permitido tener a la mujer de su hermano (*Marcos* 6:17-18). Luego lo hace decapitar, la noche de un banquete, y sus discípulos vienen a tomar el cuerpo y lo ponen en una tumba (*Marcos* 6:21-29).
 
 *Yōséf bén Mattithyāhū* (Josefo) cuenta también su muerte, y da otra razón. Yōḥānān, escribe, era un hombre de bien, que llamaba a los suyos a la justicia entre ellos y a la piedad, y a venir a la inmersión. La multitud lo escuchaba. Herodes temió un levantamiento, y lo hizo matar en la fortaleza de *Makhairous*.
 
 ## Ver también
 
-El mismo **shém**, llevado por otros: [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]], uno de los Doce, bajo cuyo nombre nos llegan la cuarta *bəsōřāh*, unas cartas y el *maḥăzèh*; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]], a quien *Juan* da por padre a Shimʿōn. El texto hebreo lo da además a Yōḥānān, hijo de Qāřéaḥ, que se lleva a [[Yirmeyahu|Yiřməyāhū]] a [[Mitsřayim]], y a varios **kohănīm**; las *Gəvūřōth ha-Nəvīʾīm*, a Yōḥānān, a quien llaman Mařqūs (*Hechos de los Apóstoles* 12:12), y a un hombre de la familia de los grandes **kohănīm** (*Hechos de los Apóstoles* 4:6).
+El mismo **shém**, llevado por otros: [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]], uno de los Doce, bajo cuyo nombre nos llegan la cuarta *bəsōřāh*, unas cartas y el *maḥăzèh*; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, padre de Kéfāʾ]], a quien *Juan* da por padre a [[Kefaʾ|Shimʿōn]]. El texto hebreo lo da además a [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]], hijo de [[Qareaḥ|Qāřéaḥ]], que se lleva a [[Yirmeyahu|Yiřməyāhū]] a [[Mitsřayim]], y a varios **kohănīm**; las *Gəvūřōth ha-Nəvīʾīm*, a Yōḥānān, a quien llaman [[Markos|Mařqūs]] (*Hechos de los Apóstoles* 12:12), y a un hombre de la familia de los grandes **kohănīm** (*Hechos de los Apóstoles* 4:6).
 
 Sus padres: [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] y [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]]. El que da el nombre: [[Gavřīʾél]]. Su pariente: [[Miryam-mère-de-Yeshuaʿ|Miřyām]], a cuya voz se estremece antes de nacer (*Lucas* 1:41).
 
@@ -49,13 +49,14 @@ Aquel cuya ropa lleva: [[ʾÉliyyāhū]]; el que lo anunciaba: [[Malʾākhī]]. 
 
 ## El mismo nombre
 
-Otras once personas lo llevan.
+Otras doce personas lo llevan.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, arquero de Binyāmin]]
 - [[Yoḥanan-de-la-famille-du-kohen-gadol|Yōḥānān de la familia del kohén gādōl]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, hijo de Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, hijo de Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, hijo de Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, hijo de Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, hijo de Zavday]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, hijo de ha-Qātān]]
 - [[Yoḥanan-fils-de-ʾElyoʿenay|Yōḥānān, hijo de ʾÈlyōʿénay]]
@@ -69,7 +70,7 @@ Otras once personas lo llevan.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre, en su forma corta, aparece allí veintidós veces. *2 Reyes* 1:8 y *Malaquías* 3:23-24 (4:5-6) para la figura de ʾÉliyyāhū.
 - ==La Septuaginta== de [*2 Reyes* 1](https://ebible.org/grcbrent/2KI01.htm): *zōnēn dermatinēn*, «cinturón de cuero», las palabras de *Marcos* 1:6.
 - [Josefo, *Antigüedades judías*](https://www.gutenberg.org/ebooks/2848), en la traducción de Whiston, XVIII, 5, 2: el hombre, su inmersión, el temor de Herodes y la muerte en Makhairous.
-- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יוֹחָנָן: «**YHWH** ha hecho favor».
+- [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יוֹחָנָן: «**YHWH** ha mostrado su favor».
 
 ## Source
 

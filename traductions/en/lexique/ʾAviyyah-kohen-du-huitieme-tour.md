@@ -9,7 +9,7 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾĂviyyāh* / אֲבִיָּה) means “Yāh is my father”. Yāh is a short form of **YHWH**.
 
@@ -17,7 +17,7 @@
 
 In the time of [[Dawid|Dāwid]], the lot gives ʾĂviyyāh the eighth division of the **kohănīm**, which serve in turn (*1 Chronicles* 24:10). He looks like no more than one name among twenty-four.
 
-About a thousand years later, in the time of Herod, the divisions still exist. *Luke* 1:5 introduces a **kohén** named Zəkhařyāh in this way: he is “*of the division of ʾĂviyyāh*”. He will be the father of Yōḥānān, the one who plunges people into the Yařdén. It is during the service of his group that he enters the house of **YHWH** to burn the incense (*Luke* 1:8-9).
+About a thousand years later, in the time of Herod, the divisions still exist. *Luke* 1:5 introduces a **kohén** named [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] in this way: he is “*of the division of ʾĂviyyāh*”. He will be the father of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who plunges people into the [[Yarden|Yařdén]]. It is during the service of his group that he enters the house of **YHWH** to burn the incense (*Luke* 1:8-9).
 
 ## The same name
 

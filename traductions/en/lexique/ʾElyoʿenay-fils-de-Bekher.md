@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי) means “toward **YHWH** are my eyes”.
 
 ## A look inside a name
 
-ʾÈlyōʿénay is the fourth son of [[Bekher-fils-de-Binyamin|Bèkhèř]], in the tribe of Binyāmin (*1 Chronicles* 7:8). His name is a whole short sentence: in it we hear *ʿénay*, “my eyes”. The psalms say the same thing with the same words: “*My eyes are always toward **YHWH***” (*Psalms* 25:15).
+ʾÈlyōʿénay is the fourth son of [[Bekher-fils-de-Binyamin|Bèkhèř]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 7:8). His name is a whole short sentence: in it we hear *ʿénay*, “my eyes”. The psalms say the same thing with the same words: “*My eyes are always toward **YHWH***” (*Psalms* 25:15).
 
-Five other men bear this name. Most of them live much later, around the return from Bāvèl.
+Five other men bear this name. Most of them live much later, around the return from [[Bavel|Bāvèl]].
 
 ## See also
 

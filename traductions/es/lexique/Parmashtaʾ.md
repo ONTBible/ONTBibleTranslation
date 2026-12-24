@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Pařmashtāʾ* / פַּרְמַשְׁתָּא). Es un nombre de Persia. No se sabe qué significa.
 
@@ -16,7 +16,7 @@
 
 La lista de los hijos de [[Haman|Hāmān]] cabe en tres versículos. Pařmashtāʾ abre el último (*Ester* 9:9).
 
-A estos diez hombres no se los cuenta con los otros muertos de Shūshan. Están los quinientos, ninguno de los cuales tiene nombre, y están «*los diez hijos de Hāmān*», nombrados uno por uno. Su padre se había declarado enemigo de todos los Yəhūdīm. El libro insiste en decir que su casa ha acabado.
+A estos diez hombres no se los cuenta con los otros muertos de [[Shushan|Shūshan]]. Están los quinientos, ninguno de los cuales tiene nombre, y están «*los diez hijos de [[Haman|Hāmān]]*», nombrados uno por uno. Su padre se había declarado enemigo de todos los [[Yehudah|Yəhūdīm]]. El libro insiste en decir que su casa ha acabado.
 
 ## Ver también
 

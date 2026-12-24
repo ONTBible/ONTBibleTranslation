@@ -8,9 +8,9 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʿĂnāqīm* / עֲנָקִים) — ==los del ʿĂnāq==, el pueblo que lleva el **shém** de su antepasado, [[ʿĂnāq]]. La palabra *ʿănāq* designa también el collar, lo que se lleva al cuello. Los diccionarios entienden, pues, ==«los de cuello largo»==, es decir, los hombres muy altos. Los maestros del Talmud lo explicaban de otro modo: eran tan altos que parecían ==llevar el sol como collar==. La ONT no decide entre los dos.
+(*ʿĂnāqīm* / עֲנָקִים) — ==los del [[ʿAnaq|ʿĂnāq]]==, el pueblo que lleva el **shém** de su antepasado, [[ʿĂnāq]]. La palabra *ʿănāq* designa también el collar, lo que se lleva al cuello. Los diccionarios entienden, pues, ==«los de cuello largo»==, es decir, los hombres muy altos. Los maestros del Talmud lo explicaban de otro modo: eran tan altos que parecían ==llevar el sol como collar==. La ONT no decide entre los dos.
 
 El texto hebreo solo lo escribe ==en plural==: no se encuentra a un ʿĂnāqī solo, se encuentra ==un pueblo==.
 
@@ -20,13 +20,13 @@ Son ==la medida de la altura==. Cuando *Dəvāřīm* quiere decir que un pueblo 
 
 Ese es su papel en el relato: ==el nombre de lo que da miedo==. Cuando el pueblo se niega a entrar en el país, dice: «*nuestros hermanos han hecho derretirse nuestro* **lév**», porque cuentan haber visto allí «*hijos de ʿĂnāqīm*» (*Deuteronomio* 1:28). El relato de los exploradores va más lejos: hace de los hijos de [[ʿĂnāq]] unos **nəfīlīm**, a cuyo lado se sentían «*como saltamontes*» (*Números* 13:33).
 
-En vísperas de entrar, [[Moshèh]] retoma su nombre, y el proverbio que lo acompañaba: «*¿quién se mantendrá en pie delante de los hijos de ʿĂnāq?*» Luego responde que es **YHWH** quien pasa delante (*Deuteronomio* 9:2-3).
+En vísperas de entrar, [[Moshèh]] retoma su nombre, y el proverbio que lo acompañaba: «*¿quién se mantendrá en pie delante de los hijos de [[ʿAnaq|ʿĂnāq]]?*» Luego responde que es **YHWH** quien pasa delante (*Deuteronomio* 9:2-3).
 
 ### Lo que queda de él
 
 [[Kālév]] tiene ochenta y cinco años cuando pide la montaña de [[Ḥèvřōn]]. «*Los ʿĂnāqīm están allí, con grandes ciudades fuertes; quizá* **YHWH** *esté conmigo, y los desposeeré*» (*Josué* 14:12). La obtiene.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] elimina a los ʿĂnāqīm de la montaña — de [[Ḥèvřōn]], de Dəvīř, de ʿĂnāv, de toda la montaña de [[Yehudah|Yəhūdāh]] y de [[Yisřāʾél]]. El texto hace la cuenta de lo que queda: ==solo permanecieron en [[ʿAzzāh]], en [[Gat|Gath]] y en [[ʾAshdōd]]==, tres ciudades que ocuparán los [[Pelishtim|Pəlishtīm]] (*Josué* 11:21-22). De [[Gat|Gath]] saldrá más tarde otro hombre desmesurado, Golyāth (*1 Samuel* 17:4).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] elimina a los ʿĂnāqīm de la montaña — de [[Ḥèvřōn]], de [[Devir-ville-de-Yehudah|Dəvīř]], de [[ʿAnav|ʿĂnāv]], de toda la montaña de [[Yehudah|Yəhūdāh]] y de [[Yisřāʾél]]. El texto hace la cuenta de lo que queda: ==solo permanecieron en [[ʿAzzāh]], en [[Gat|Gath]] y en [[ʾAshdōd]]==, tres ciudades que ocuparán los [[Pelishtim|Pəlishtīm]] (*Josué* 11:21-22). De [[Gat|Gath]] saldrá más tarde otro hombre desmesurado, [[Golyat|Golyāth]] (*1 Samuel* 17:4).
 
 ## Ver también
 

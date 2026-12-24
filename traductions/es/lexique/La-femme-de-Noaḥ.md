@@ -2,7 +2,7 @@
 
 ## Esperada a bordo
 
-**ʾĔlohīm** anuncia las aguas a [[Noaḥ]] y le dice quién subirá a la gran caja de madera: «*tú, tus hijos, tu **ʾishshāh** y las mujeres de tus hijos contigo*» (*Génesis* 6:18). Ella tiene, pues, su lugar antes de que nada empiece. Es a Noaḥ a quien se le dice. El relato no cuenta cómo se entera ella.
+**ʾĔlohīm** anuncia las aguas a [[Noaḥ]] y le dice quién subirá a la gran caja de madera: «*tú, tus hijos, tu **ʾishshāh** y las mujeres de tus hijos contigo*» (*Génesis* 6:18). Ella tiene, pues, su lugar antes de que nada empiece. Es a [[Noaḥ]] a quien se le dice. El relato no cuenta cómo se entera ella.
 
 Su nombre no se da nunca. A los tres hijos, en cambio, se los nombra en cada etapa. El libro de los Jubileos, mucho más tardío, la llama Emzara.
 

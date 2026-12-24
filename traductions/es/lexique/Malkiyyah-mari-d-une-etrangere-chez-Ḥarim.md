@@ -7,13 +7,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». Yāh es una forma corta de **YHWH**.
 
 ## ¿Un constructor de la muralla?
 
-Este Malkiyyāh es el tercero de los hombres de Ḥāřim que se casaron con extranjeras (*Esdras* 10:31). En el libro de *Nehemías*, un [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]] «*hijo de Ḥāřim*» repara una parte de la muralla de Yəřūshālayim, y la Torre de los Hornos (*Nehemías* 3:11). El nombre y la familia son los mismos. Es quizá el mismo hombre, unos años más tarde. El texto no lo dice.
+Este Malkiyyāh es el tercero de los hombres de [[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]] que se casaron con extranjeras (*Esdras* 10:31). En el libro de *Nehemías*, un [[Malkiyyah-fils-de-Ḥarim|Malkiyyāh]] «*hijo de [[Ḥarim-pere-de-Malkiyyah|Ḥāřim]]*» repara una parte de la muralla de [[Yerushalayim|Yəřūshālayim]], y la Torre de los Hornos (*Nehemías* 3:11). El nombre y la familia son los mismos. Es quizá el mismo hombre, unos años más tarde. El texto no lo dice.
 
 ## El mismo nombre
 

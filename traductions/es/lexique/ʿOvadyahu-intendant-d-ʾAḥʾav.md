@@ -9,7 +9,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāhū* / עֹבַדְיָהוּ). El nombre significa «servidor de Yāh». *Yāh* es una forma corta de **YHWH**.
 
@@ -21,15 +21,15 @@
 
 ## Un encuentro en el camino
 
-No ha llovido desde hace mucho tiempo. ʾAḥʾāv y él se reparten el país para buscar hierba y salvar a los caballos. Cada uno parte solo, por su lado.
+No ha llovido desde hace mucho tiempo. [[ʾAḥʾav|ʾAḥʾāv]] y él se reparten el país para buscar hierba y salvar a los caballos. Cada uno parte solo, por su lado.
 
-En su camino, ʿOvadyāhū se encuentra con [[ʾEliyyahu|ʾÉliyyāhū]], a quien el **mèlèkh** hace buscar por todas partes. Se echa con el rostro en tierra: «*¿Eres de verdad tú, mi señor ʾÉliyyāhū?*» (*1 Reyes* 18:7).
+En su camino, ʿOvadyāhū se encuentra con [[ʾEliyyahu|ʾÉliyyāhū]], a quien el **mèlèkh** hace buscar por todas partes. Se echa con el rostro en tierra: «*¿Eres de verdad tú, mi señor [[ʾEliyyahu|ʾÉliyyāhū]]?*» (*1 Reyes* 18:7).
 
 ## «Me matará»
 
-El **nāvīʾ** le pide que vaya a anunciarlo a ʾAḥʾāv. ʿOvadyāhū se asusta. Si te dejo, dice, la **řūaḥ** de **YHWH**, su soplo, te llevará no sé adónde. ʾAḥʾāv no te encontrará, y «*me matará*» (*1 Reyes* 18:12).
+El **nāvīʾ** le pide que vaya a anunciarlo a [[ʾAḥʾav|ʾAḥʾāv]]. ʿOvadyāhū se asusta. Si te dejo, dice, la **řūaḥ** de **YHWH**, su soplo, te llevará no sé adónde. [[ʾAḥʾav|ʾAḥʾāv]] no te encontrará, y «*me matará*» (*1 Reyes* 18:12).
 
-ʾÉliyyāhū le jura que se mostrará ese mismo día. ʿOvadyāhū va, pues, a avisar al **mèlèkh** (*1 Reyes* 18:16). El relato no vuelve a hablar de él.
+[[ʾEliyyahu|ʾÉliyyāhū]] le jura que se mostrará ese mismo día. ʿOvadyāhū va, pues, a avisar al **mèlèkh** (*1 Reyes* 18:16). El relato no vuelve a hablar de él.
 
 ## El mismo nombre
 

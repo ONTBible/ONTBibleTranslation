@@ -9,9 +9,9 @@
 - *u*: como en «luna».
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
-(*Yəvūsī* / הַיְבוּסִי) significa «el de Yəvūs». El hebreo dice «el Yəvūsī» en singular para hablar de todo el pueblo. Y *Yəvūs* es ==Yəřūshālayim==, como lo explican *Jueces* 19:10 y *1 Crónicas* 11:4.
+(*Yəvūsī* / הַיְבוּסִי) significa «el de Yəvūs». El hebreo dice «el Yəvūsī» en singular para hablar de todo el pueblo. Y *Yəvūs* es [[Yerushalayim|Yəřūshālayim]], como lo explican *Jueces* 19:10 y *1 Crónicas* 11:4.
 
 Sin embargo, la ciudad ya llevaba su gran nombre. Unas cartas en arcilla, escritas por uno de sus jefes en el siglo XIV antes de nuestra era, la llaman *Urusalim*. *Yəvūs* es, pues, más bien un segundo nombre, sacado del de sus habitantes.
 
@@ -19,19 +19,19 @@ Un diccionario clasifica este nombre bajo *būs* (*būs* / בּוּס), ==«piso
 
 ## Aquellos a quienes no expulsaron
 
-Yəhōshuaʿ pasa, y los Yəvūsī se quedan. Los hijos de Yəhūdāh no pueden expulsarlos (*Josué* 15:63). Los de Binyāmin tampoco (*Jueces* 1:21). El texto añade las dos veces: viven allí «*hasta el día de hoy*».
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] pasa, y los Yəvūsī se quedan. Los hijos de [[Yehudah|Yəhūdāh]] no pueden expulsarlos (*Josué* 15:63). Los de [[Binyamin|Binyāmin]] tampoco (*Jueces* 1:21). El texto añade las dos veces: viven allí «*hasta el día de hoy*».
 
 Una tarde, un viajero llega ante sus muros. Cae la noche, y su sirviente quiere detenerse. Él se niega: es «*una ciudad de extranjeros*» (*Jueces* 19:12).
 
-Luego viene Dāwid, y toma la ciudad. Sus habitantes se habían burlado de él: hasta los ciegos y los cojos bastarían para rechazarte (*2 Samuel* 5:6-7).
+Luego viene [[Dawid|Dāwid]], y toma la ciudad. Sus habitantes se habían burlado de él: hasta los ciegos y los cojos bastarían para rechazarte (*2 Samuel* 5:6-7).
 
 ## La era
 
-La escena más hermosa viene después. La desgracia golpea el país, y el **malʾākh** de **YHWH** se detiene cerca de una era donde se trilla el grano. Pertenece a ʾĂřawnāh, un Yəvūsī (*2 Samuel* 24:16).
+La escena más hermosa viene después. La desgracia golpea el país, y el **malʾākh** de **YHWH** se detiene cerca de una era donde se trilla el grano. Pertenece a [[ʾOrnan|ʾĂřawnāh]], un Yəvūsī (*2 Samuel* 24:16).
 
-Dāwid quiere construir allí un altar. ʾĂřawnāh se lo ofrece todo, la era, los bueyes, la leña. Dāwid se niega: no le ofrecerá a **YHWH** «***ʿolōth** que no cuesten nada*» (24:24). Paga.
+[[Dawid|Dāwid]] quiere construir allí un altar. [[ʾOrnan|ʾĂřawnāh]] se lo ofrece todo, la era, los bueyes, la leña. [[Dawid|Dāwid]] se niega: no le ofrecerá a **YHWH** «***ʿolōth** que no cuesten nada*» (24:24). Paga.
 
-En esa era construirá Shəlomoh la casa de **YHWH** (*2 Crónicas* 3:1). ==El lugar del Bayith no fue arrebatado a un Yəvūsī. Le fue comprado.==
+En esa era construirá [[Shelomoh|Shəlomoh]] la casa de **YHWH** (*2 Crónicas* 3:1). ==El lugar del Bayith no fue arrebatado a un Yəvūsī. Le fue comprado.==
 
 ## Ver también
 

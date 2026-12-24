@@ -8,7 +8,7 @@ Pide lo mismo a un segundo hombre. Este golpea, y lo hiere. Es lo que necesitaba
 
 ## Una historia inventada
 
-Se aposta en el camino del **mèlèkh** de Yisřāʾél, [[ʾAḥʾav|ʾAḥʾāv]], con una venda sobre los ojos para que no lo reconozcan. El rey vuelve de la guerra. Ha vencido a Bèn-Hădad, el rey de ʾĂřām, y lo ha dejado irse libre.
+Se aposta en el camino del **mèlèkh** de [[Yisraʾel|Yisřāʾél]], [[ʾAḥʾav|ʾAḥʾāv]], con una venda sobre los ojos para que no lo reconozcan. El rey vuelve de la guerra. Ha vencido a [[Ben-Hadad-fils-de-Tavrimmon|Bèn-Hădad]], el rey de [[ʾAram|ʾĂřām]], y lo ha dejado irse libre.
 
 El herido grita hacia él. Le habían confiado un prisionero, cuenta, y debía pagar con su vida, o con un gran peso de plata, si el hombre desaparecía. «*Tu siervo estaba ocupado aquí y allá, y él ya no estaba*» (*1 Reyes* 20:40). El rey responde sin dudar: «*Es tu **mishpāt**. Tú mismo lo has decidido*». El **mishpāt** es la decisión del juez.
 

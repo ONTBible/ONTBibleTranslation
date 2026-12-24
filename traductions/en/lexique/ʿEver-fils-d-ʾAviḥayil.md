@@ -8,15 +8,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʿÉvèř* / עֵבֶר). In Hebrew the same word means the other bank, what is on the other side.
 
 ## On the other side of the river
 
-For someone from Yəřūshālayim, this ʿÉvèř is well named: his tribe, that of Gād, lives on the other side of the Yařdén. The text itself does not make this connection.
+For someone from [[Yerushalayim|Yəřūshālayim]], this ʿÉvèř is well named: his tribe, that of [[Gad-fils-de-Yaʿaqov|Gād]], lives on the other side of the [[Yarden|Yařdén]]. The text itself does not make this connection.
 
-ʿÉvèř is the last of seven brothers. The verse gives their names, then it counts: “*seven*” (*1 Chronicles* 5:13). A much older [[ʿEver|ʿÉvèř]] is an ancestor of ʾAvřāhām (*Genesis* 11:16-26).
+ʿÉvèř is the last of seven brothers. The verse gives their names, then it counts: “*seven*” (*1 Chronicles* 5:13). A much older [[ʿEver|ʿÉvèř]] is an ancestor of [[ʾAvraham|ʾAvřāhām]] (*Genesis* 11:16-26).
 
 ## See also
 

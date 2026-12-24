@@ -10,21 +10,21 @@
 - *oo*: as in “moon”.
 - *m*: clearly sounded: say *oo*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*Řəḥūm* / רְחוּם). The name may mean “compassion”. Other men named Řəḥūm are men of Yisřāʾél. This one serves the king of Pāřas.
+(*Řəḥūm* / רְחוּם). The name may mean “compassion”. Other men named Řəḥūm are men of [[Yisraʾel|Yisřāʾél]]. This one serves the king of [[Paras|Pāřas]].
 
 ## The one who gives the orders
 
-Řəḥūm bears an Aramaic title, *bəʿél təʿém*: the master of the decree. He is the one who has the orders of the **mèlèkh** carried out in Shoməřōn. Around him live people who came from everywhere, from Bāvèl, from Shūshan, from ʿÉlām, whom a king settled there long ago.
+Řəḥūm bears an Aramaic title, *bəʿél təʿém*: the master of the decree. He is the one who has the orders of the **mèlèkh** carried out in [[Shomron|Shoməřōn]]. Around him live people who came from everywhere, from [[Bavel|Bāvèl]], from [[Shushan|Shūshan]], from [[ʿElam|ʿÉlām]], whom a king settled there long ago.
 
-With [[Shimshay]], the scribe, he sends a letter to [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. In it he calls Yəřūshālayim “*the rebellious and evil city*” (*Ezra* 4:12). He gives a warning: if its walls are finished, the king will soon have nothing left on this side of the river.
+With [[Shimshay]], the scribe, he sends a letter to [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]. In it he calls [[Yerushalayim|Yəřūshālayim]] “*the rebellious and evil city*” (*Ezra* 4:12). He gives a warning: if its walls are finished, the king will soon have nothing left on this side of the river.
 
 ## They set out in haste
 
 The answer comes. It is addressed to Řəḥūm first, and it says he is right: let these men stop building.
 
-It is read before him. ==Then he and his companions go “*in haste*” to Yəřūshālayim== and stop the work “*by force and power*” (*Ezra* 4:23). After that, the Bible does not speak of him again.
+It is read before him. ==Then he and his companions go “*in haste*” to [[Yerushalayim|Yəřūshālayim]]== and stop the work “*by force and power*” (*Ezra* 4:23). After that, the Bible does not speak of him again.
 
 ## The same name
 

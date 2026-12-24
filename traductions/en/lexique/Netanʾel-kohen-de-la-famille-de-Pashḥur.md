@@ -9,13 +9,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Nəthanʾél* / נְתַנְאֵל) means “**ʾÉl** has given”. **ʾÉl** is a name of God.
 
 ## Before the heads of families
 
-The inquiry into the marriages with foreign women began on the first day of the tenth month, in winter. ʿÈzřāʾ sits with heads of families. The men concerned come on a set date, with the elders and judges of their town (*Ezra* 10:14-16).
+The inquiry into the marriages with foreign women began on the first day of the tenth month, in winter. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sits with heads of families. The men concerned come on a set date, with the elders and judges of their town (*Ezra* 10:14-16).
 
 Nəthanʾél had to appear before them. He is a **kohén**, of the family of [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]. His name is written down between [[Yishmaʿeʾl-kohen-de-la-famille-de-Pashḥur|Yishmāʿéʾl]] and [[Yozavad-kohen-de-la-famille-de-Pashḥur|Yōzāvād]] (*Ezra* 10:22).
 

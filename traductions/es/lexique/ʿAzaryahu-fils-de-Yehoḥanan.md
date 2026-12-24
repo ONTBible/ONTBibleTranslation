@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) significa «**YHWH** ha ayudado».
 
 ## Detiene a sus propios soldados
 
-ʿĂzařyāhū es un jefe de la tribu de ʾÈfřayim. Su bando acaba de ganar la guerra contra Yəhūdāh. El ejército quiere hacer entrar a sus prisioneros en Shoməřōn para convertirlos en esclavos. El **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] acaba de decir que eso es una falta. ʿĂzařyāhū es el primer nombrado de los cuatro hombres que se plantan entonces ante los vencedores (*2 Crónicas* 28:12). Dicen: «*Es grande nuestra falta*» (*2 Crónicas* 28:13). Los cautivos serán devueltos.
+ʿĂzařyāhū es un jefe de la tribu de [[ʾEfrayim|ʾÈfřayim]]. Su bando acaba de ganar la guerra contra [[Yehudah|Yəhūdāh]]. El ejército quiere hacer entrar a sus prisioneros en [[Shomron|Shoməřōn]] para convertirlos en esclavos. El **nāvīʾ** [[ʿOded-naviʾ-à-Shomeron|ʿOdéd]] acaba de decir que eso es una falta. ʿĂzařyāhū es el primer nombrado de los cuatro hombres que se plantan entonces ante los vencedores (*2 Crónicas* 28:12). Dicen: «*Es grande nuestra falta*» (*2 Crónicas* 28:13). Los cautivos serán devueltos.
 
 ## Ver también
 

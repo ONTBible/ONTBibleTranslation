@@ -9,37 +9,37 @@
 - *h*: at the end of the word, it is silent.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Mənashshèh* / מְנַשֶּׁה) — from *nāshāh* (*nāshāh* / נָשָׁה), ==to forget==: *the one who makes one forget*. It is the name of the first son of Yōséf, [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]], and of the tribe that comes from him, [[Menashsheh|Mənashshèh]]. So a king of [[Yehudah|Yəhūdāh]] receives ==the name of a tribe from the house of Yōséf==. His father, [[Ḥizqiyyāhū]], had seen [[Shomron|Shoməřōn]] fall (*2 Kings* 18:9-11), and he had written to ʾÈfřayim and to Mənashshèh to come up to the Pèsaḥ of [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 30:1). The text does not say why the son bears this name.
+(*Mənashshèh* / מְנַשֶּׁה) — from *nāshāh* (*nāshāh* / נָשָׁה), ==to forget==: *the one who makes one forget*. It is the name of the first son of [[Yosef-fils-de-Yaʿaqov|Yōséf]], [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]], and of the tribe that comes from him, [[Menashsheh|Mənashshèh]]. So a king of [[Yehudah|Yəhūdāh]] receives ==the name of a tribe from the house of [[Yosef-fils-de-Yaʿaqov|Yōséf]]==. His father, [[Ḥizqiyyāhū]], had seen [[Shomron|Shoməřōn]] fall (*2 Kings* 18:9-11), and he had written to [[ʾEfrayim|ʾÈfřayim]] and to Mənashshèh to come up to the Pèsaḥ of [[Yerushalayim|Yəřūshālayim]] (*2 Chronicles* 30:1). The text does not say why the son bears this name.
 
 ## The king who reigns the longest
 
-He comes to the throne at twelve years old, and he reigns ==fifty-five years== in Yəřūshālayim — the longest reign of all the kings of Yəhūdāh (*2 Kings* 21:1). His mother is called Ḥèftsī-vāh, *my pleasure is in her*.
+He comes to the throne at twelve years old, and he reigns ==fifty-five years== in [[Yerushalayim|Yəřūshālayim]] — the longest reign of all the kings of [[Yehudah|Yəhūdāh]] (*2 Kings* 21:1). His mother is called Ḥèftsī-vāh, *my pleasure is in her*.
 
-*2 Kings* 21 says nothing good of him. He rebuilds the high places his father had torn down, sets up an altar to [[Baʿal]] and an [[ʾĂshéřāh]], and places the image of *hā-ʾĂshéřāh* in the house of **YHWH** (21:7). He makes his son pass through the fire (21:6), and ==sheds innocent blood until Yəřūshālayim is filled with it== — *pèh lā-fèh*, from mouth to mouth (21:16).
+*2 Kings* 21 says nothing good of him. He rebuilds the high places his father had torn down, sets up an altar to [[Baʿal]] and an [[ʾĂshéřāh]], and places the image of *hā-[[ʾAsherah|ʾĂshéřāh]]* in the house of **YHWH** (21:7). He makes his son pass through the fire (21:6), and ==sheds innocent blood until [[Yerushalayim|Yəřūshālayim]] is filled with it== — *pèh lā-fèh*, from mouth to mouth (21:16).
 
-When the city falls, the book will write that it was “*because of the* **ḥattāʾth** *of Mənashshèh*” (*2 Kings* 24:3). And *Yiřməyāhū* says it again: “*because of Mənashshèh, son of Yəḥizqiyyāhū,* **mèlèkh** *of Yəhūdāh, for what he did in Yəřūshālayim*” (*Jeremiah* 15:4).
+When the city falls, the book will write that it was “*because of the* **ḥattāʾth** *of Mənashshèh*” (*2 Kings* 24:3). And *Yiřməyāhū* says it again: “*because of Mənashshèh, son of [[Ḥizqiyyahu|Yəḥizqiyyāhū]],* **mèlèkh** *of [[Yehudah|Yəhūdāh]], for what he did in [[Yerushalayim|Yəřūshālayim]]*” (*Jeremiah* 15:4).
 
 ## What *2 Kings* does not tell
 
-*2 Chronicles* 33 tells a sequel that *2 Kings* does not know. The army chiefs of [[ʾAssur|ʾAshshūř]] take him with hooks, bind him with bronze chains and carry him off to [[Bāvèl]]. In his distress, he pleads with **YHWH**, makes himself very low before the **ʾĔlohīm** of his fathers, prays; **YHWH** lets himself be moved and brings him back to Yəřūshālayim, to his kingship. “*And Mənashshèh knew*” — *kī YHWH hūʾ hā-ʾĔlohīm*, that **YHWH** is **ʾĔlohīm** (33:11-13).
+*2 Chronicles* 33 tells a sequel that *2 Kings* does not know. The army chiefs of [[ʾAssur|ʾAshshūř]] take him with hooks, bind him with bronze chains and carry him off to [[Bāvèl]]. In his distress, he pleads with **YHWH**, makes himself very low before the **ʾĔlohīm** of his fathers, prays; **YHWH** lets himself be moved and brings him back to [[Yerushalayim|Yəřūshālayim]], to his kingship. “*And Mənashshèh knew*” — *kī YHWH hūʾ hā-ʾĔlohīm*, that **YHWH** is **ʾĔlohīm** (33:11-13).
 
 ==Two books, two accounts of the same reign.== One is silent about the captivity, the other makes it the turning point. Nothing in the text makes them agree.
 
-Qumran has preserved in Hebrew a piece of a prayer under this title: “*Prayer of Mənashshèh, king of Yəhūdāh, when the king of ʾAshshūř imprisoned him*”.
+Qumran has preserved in Hebrew a piece of a prayer under this title: “*Prayer of Mənashshèh, king of [[Yehudah|Yəhūdāh]], when the king of [[ʾAssur|ʾAshshūř]] imprisoned him*”.
 
 ## His name among the kings of ʾAshshūř
 
-The Assyrians named him. Their king ʾÉsař-Ḥaddōn lists twenty-two kings ordered to supply beams and stones for his palace in [[Ninweh|Nīnəwéh]]. ==Mənashshèh, king of Yəhūdāh, comes second in it==, just after the king of [[Tsoř]]. The inscription speaks of neither revolt nor captivity: he pays there, like the others.
+The Assyrians named him. Their king [[ʾEsar-Ḥaddon|ʾÉsař-Ḥaddōn]] lists twenty-two kings ordered to supply beams and stones for his palace in [[Ninweh|Nīnəwéh]]. ==Mənashshèh, king of [[Yehudah|Yəhūdāh]], comes second in it==, just after the king of [[Tsoř]]. The inscription speaks of neither revolt nor captivity: he pays there, like the others.
 
 ## In the line
 
-He appears again in the line of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], between his father and his son ʾĀmōn (*Matthew* 1:10).
+He appears again in the line of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], between his father and his son [[ʾAmon-fils-de-Menashsheh|ʾĀmōn]] (*Matthew* 1:10).
 
 ## See also
 
-The same **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]], the son of Yōséf, and the tribe that comes from him, [[Menashsheh|Mənashshèh]].
+The same **shém**: [[Menashsheh-fils-de-Yosef|Mənashshèh, son of Yōséf]], the son of [[Yosef-fils-de-Yaʿaqov|Yōséf]], and the tribe that comes from him, [[Menashsheh|Mənashshèh]].
 
 His line: [[Ḥizqiyyāhū]] his father, [[ʾĀḥāz]] his grandfather, [[Dāwid]] his ancestor. The one who tears down his altars: [[Yoʾshiyyāhū]], his grandson (*2 Kings* 23:12).
 

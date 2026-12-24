@@ -8,15 +8,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ře*: una *e* brevísima, casi comida.
 
-## El shém
+## El **Shém**
 
-(*Mithřədāth* / מִתְרְדָת). Es un nombre de Pāřas, el gran reino del oriente. La Biblia no da su sentido.
+(*Mithřədāth* / מִתְרְדָת). Es un nombre de [[Paras|Pāřas]], el gran reino del oriente. La Biblia no da su sentido.
 
 ## El segundo firmante
 
 Mithřədāth escribe al **mèlèkh** [[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]] con [[Bishlam|Bishlām]], [[Taveʾel|Tāvəʾél]] y otros compañeros (*Esdras* 4:7). No se sabe ni qué cargo tenía ni dónde vivía.
 
-El mismo libro habla de otro [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], más antiguo. Aquel era tesorero del **mèlèkh** Kōřèsh. Contó los objetos de la casa de **YHWH** que se enviaban de vuelta a Yəřūshālayim (*Esdras* 1:8).
+El mismo libro habla de otro [[Mitredat-le-tresorier-de-Koresh|Mithřədāth]], más antiguo. Aquel era tesorero del **mèlèkh** [[Koresh|Kōřèsh]]. Contó los objetos de la casa de **YHWH** que se enviaban de vuelta a [[Yerushalayim|Yəřūshālayim]] (*Esdras* 1:8).
 
 ## El mismo nombre
 

@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾŪzāl* / אוּזָל). The text does not explain this name. Arab tradition, for its part, says that the city of ==Sanaa==, in Yemen, was once called *Azāl*. So people have recognized the one in the other.
 
@@ -19,7 +19,7 @@ Not everyone agrees. The scholar Eduard Glaser placed ʾŪzāl much farther nort
 
 ## Iron and perfumes
 
-We perhaps find ʾŪzāl again in the market of Tsoř. *Ezekiel* 27:19 lists the goods: wrought iron, cassia and fragrant reed. The word that says where they come from, *mə-ʾŪzzāl*, can be read “==from ʾŪzāl==”.
+We perhaps find ʾŪzāl again in the market of [[Tsor|Tsoř]]. *Ezekiel* 27:19 lists the goods: wrought iron, cassia and fragrant reed. The word that says where they come from, *mə-ʾŪzzāl*, can be read “==from ʾŪzāl==”.
 
 The verse is difficult. Some see another country in it, *Izalla*, near the upper Tigris, known for its wine.
 

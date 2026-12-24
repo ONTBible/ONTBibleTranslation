@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥuldāh* / חֻלְדָּה) — ==la etimología se discute==, y la ONT no decide. La mayoría de las veces se lee en él *ḥolèd* (חֹלֶד), ==un pequeño animal que excava== — la comadreja o el topo —, que *Levítico* 11:29 pone entre lo que pulula por el suelo. Los nombres de animales no son raros para las mujeres del corpus: [[Řāḥél]] es la oveja, [[Devorah|Dəvōřāh]] la abeja.
 
@@ -18,13 +18,13 @@ El texto no explica el nombre.
 
 ## Lo que el corpus hace con él
 
-Ella es ==*ha-nəvīʾāh*==, la forma femenina de **nāvīʾ**. Está casada con Shallum, hijo de Tiqwāh, ==el guardián de las vestiduras== — probablemente las del rey, o las de la casa de **YHWH**. Y vive en [[Yerushalayim|Yəřūshālayim]], ==en el *mishnèh*==, el segundo barrio — la ciudad nueva que se había añadido a la antigua (*2 Reyes* 22:14).
+Ella es ==*ha-nəvīʾāh*==, la forma femenina de **nāvīʾ**. Está casada con [[Shallum-fils-de-Tiqwah|Shallum]], hijo de [[Tiqwah-fils-de-Ḥarḥas|Tiqwāh]], ==el guardián de las vestiduras== — probablemente las del rey, o las de la casa de **YHWH**. Y vive en [[Yerushalayim|Yəřūshālayim]], ==en el *mishnèh*==, el segundo barrio — la ciudad nueva que se había añadido a la antigua (*2 Reyes* 22:14).
 
 Solo aparece una vez. Y esa vez, ==un reino la espera==.
 
 ### El libro reencontrado
 
-En el año decimoctavo del rey [[Yoʾshiyyāhū]], se repara la casa de **YHWH**. Y el **kohén gādōl** Ḥilqiyyāhū encuentra, durante las obras, ==el libro de la *tōřāh*== (*2 Reyes* 22:8). Se lo leen al rey. Él se rasga las vestiduras. Envía a cinco hombres — el **kohén gādōl**, el escriba, unos servidores — ==a preguntar a **YHWH**== acerca de las palabras de ese libro.
+En el año decimoctavo del rey [[Yoʾshiyyāhū]], se repara la casa de **YHWH**. Y el **kohén gādōl** [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]] encuentra, durante las obras, ==el libro de la *tōřāh*== (*2 Reyes* 22:8). Se lo leen al rey. Él se rasga las vestiduras. Envía a cinco hombres — el **kohén gādōl**, el escriba, unos servidores — ==a preguntar a **YHWH**== acerca de las palabras de ese libro.
 
 No van a ver a [[Yirmeyahu|Yiřməyāhū]], que sin embargo ya habla desde hace cinco años. No van a ver a [[Tsefanyah|Tsəfanyāh]]. ==Van a verla a ella.== El texto no dice por qué. Los sabios del Talmud propusieron razones: era pariente suya, él estaba ausente, o bien las mujeres tienen más compasión.
 
@@ -38,7 +38,7 @@ El rey reúne entonces a todo el pueblo, lee el libro ante él, y ==corta la **b
 
 ### Lo que el texto no comenta
 
-Trece años más tarde, [[Yoʾshiyyāhū]] muere en [[Megiddo|Məgiddō]], a manos de [[Pařʿoh]] Nəkhoh (*2 Reyes* 23:29). ==Una muerte violenta==, para aquel a quien se le había prometido el **shālōm**. El texto pone las dos frases a pocas páginas una de otra, y ==no las relaciona==. El **shālōm** prometido es quizá ==no ver== la caída de la ciudad, que vendrá después de él. Pero el texto no lo dice.
+Trece años más tarde, [[Yoʾshiyyāhū]] muere en [[Megiddo|Məgiddō]], a manos de [[Pařʿoh]] [[Nekho|Nəkhoh]] (*2 Reyes* 23:29). ==Una muerte violenta==, para aquel a quien se le había prometido el **shālōm**. El texto pone las dos frases a pocas páginas una de otra, y ==no las relaciona==. El **shālōm** prometido es quizá ==no ver== la caída de la ciudad, que vendrá después de él. Pero el texto no lo dice.
 
 ## Lo que guarda su nombre
 

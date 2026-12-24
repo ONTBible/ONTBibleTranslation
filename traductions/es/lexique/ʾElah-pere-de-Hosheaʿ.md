@@ -7,19 +7,19 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÉlāh* / אֵלָה). El nombre significa «terebinto», un gran árbol de las colinas del país.
 
 ## El padre del último rey
 
-ʾÉlāh tiene un hijo, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]. Este mata al **mèlèkh** [[Peqaḥ|Pèqaḥ]] y reina sobre Yisřāʾél en su lugar (*2 Reyes* 15:30). Será el último en reinar en Shoməřōn.
+ʾÉlāh tiene un hijo, [[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]]. Este mata al **mèlèkh** [[Peqaḥ|Pèqaḥ]] y reina sobre [[Yisraʾel|Yisřāʾél]] en su lugar (*2 Reyes* 15:30). Será el último en reinar en [[Shomron|Shoməřōn]].
 
-El nombre del padre acompaña al hijo en las fechas oficiales. Abre el relato de su reinado (*2 Reyes* 17:1). Sirve después para situar el de [[Ḥizqiyyahu|Ḥizqiyyāhū]], en Yəřūshālayim (*2 Reyes* 18:1).
+El nombre del padre acompaña al hijo en las fechas oficiales. Abre el relato de su reinado (*2 Reyes* 17:1). Sirve después para situar el de [[Ḥizqiyyahu|Ḥizqiyyāhū]], en [[Yerushalayim|Yəřūshālayim]] (*2 Reyes* 18:1).
 
 ## La última mención
 
-Se lee «Hōshéaʿ, hijo de ʾÉlāh» por última vez cuando el ejército de ʾAshshūř sube contra Shoməřōn y la rodea (*2 Reyes* 18:9). El asedio dura tres años. No se dice nada de la vida de ʾÉlāh, ni de su tribu. Otro ʾÉlāh había reinado sobre Yisřāʾél, mucho antes: el texto no establece ninguna relación entre ellos.
+Se lee «[[Hosheaʿ-fils-d-ʾElah|Hōshéaʿ]], hijo de ʾÉlāh» por última vez cuando el ejército de [[ʾAssur|ʾAshshūř]] sube contra [[Shomron|Shoməřōn]] y la rodea (*2 Reyes* 18:9). El asedio dura tres años. No se dice nada de la vida de ʾÉlāh, ni de su tribu. Otro [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] había reinado sobre [[Yisraʾel|Yisřāʾél]], mucho antes: el texto no establece ninguna relación entre ellos.
 
 ## Ver también
 

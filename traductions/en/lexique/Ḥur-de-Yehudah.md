@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Ḥūř* / חוּר) — ==the text does not explain it==, and its origin remains uncertain. Two connections have been proposed:
 
@@ -21,29 +21,29 @@ The text names Ḥūř in two kinds of texts. ==A story==, in which he goes up t
 
 ### The one who holds up the hands
 
-In the desert, [[ʿĂmāléq]] attacks. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] goes down to fight in the plain. Moshèh, ʾAhăřon and Ḥūř go up to the top of the hill (*Exodus* 17:10). As long as Moshèh keeps his hands raised, Yisřāʾél prevails; when he lowers them, ʿĂmāléq prevails. And his hands become ==heavy== — *kəvédīm*, from the root of **kāvōd**.
+In the desert, [[ʿĂmāléq]] attacks. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] goes down to fight in the plain. [[Mosheh|Moshèh]], [[ʾAharon|ʾAhăřon]] and Ḥūř go up to the top of the hill (*Exodus* 17:10). As long as [[Mosheh|Moshèh]] keeps his hands raised, [[Yisraʾel|Yisřāʾél]] prevails; when he lowers them, [[ʿAmaleq|ʿĂmāléq]] prevails. And his hands become ==heavy== — *kəvédīm*, from the root of **kāvōd**.
 
-They take a stone, they put it under him, he sits down. “*And ʾAhăřon and Ḥūř were supporting his hands, one on one side, the other on the other; and his hands were* **ʾĕmūnāh** *until the setting of the sun*” (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exodus* 17:12.
+They take a stone, they put it under him, he sits down. “*And [[ʾAharon|ʾAhăřon]] and Ḥūř were supporting his hands, one on one side, the other on the other; and his hands were* **ʾĕmūnāh** *until the setting of the sun*” (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exodus* 17:12.
 
-==This is the first use of the noun **ʾĕmūnāh** in the Torah.== It does not speak of a belief: it speaks of hands ==that hold==, that can be counted on until evening. And they hold because ==two others are carrying them==.
+==This is the first use of the noun **ʾĕmūnāh** in the *Tōřāh*.== It does not speak of a belief: it speaks of hands ==that hold==, that can be counted on until evening. And they hold because ==two others are carrying them==.
 
 ### The one who is left in charge
 
-When Moshèh goes up the mountain with Yəhōshuaʿ, he says to the elders: “*stay here until we come back; look, ʾAhăřon and Ḥūř are with you: whoever has a matter, let him go to them*” (*Exodus* 24:14).
+When [[Mosheh|Moshèh]] goes up the mountain with [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], he says to the elders: “*stay here until we come back; look, [[ʾAharon|ʾAhăřon]] and Ḥūř are with you: whoever has a matter, let him go to them*” (*Exodus* 24:14).
 
-So Ḥūř is ==the one who is named beside ʾAhăřon== when someone is needed to hold firm. Then he disappears from the story. When the people come to ʾAhăřon to have the calf made, ==Ḥūř is not named== (*Exodus* 32:1). The text does not say why. Later teachers filled this silence: Ḥūř is said to have stood up against the people, and to have been killed (*Shəmōth Řabbāh* 41:7; Babylonian Talmud, *Sanhédřīn* 7a).
+So Ḥūř is ==the one who is named beside [[ʾAharon|ʾAhăřon]]== when someone is needed to hold firm. Then he disappears from the story. When the people come to [[ʾAharon|ʾAhăřon]] to have the calf made, ==Ḥūř is not named== (*Exodus* 32:1). The text does not say why. Later teachers filled this silence: Ḥūř is said to have stood up against the people, and to have been killed (*Shəmōth Řabbāh* 41:7; Babylonian Talmud, *Sanhédřīn* 7a).
 
 ### The grandfather of the builder
 
-When **YHWH** appoints the builder of the *Mishkān*, he calls him by his **shém**, and goes back as far as his grandfather: “*see, I have called by* **shém** *Bətsalʾél, son of ʾŪřī, son of Ḥūř, of the tribe of Yəhūdāh*” (*Exodus* 31:2). The phrase comes back twice more (35:30; 38:22), and *2 Chronicles* 1:5 takes it up for the altar of bronze. His son is [[ʾUri-fils-de-Ḥur|ʾŪřī]].
+When **YHWH** appoints the builder of the *Mishkān*, he calls him by his **shém**, and goes back as far as his grandfather: “*see, I have called by* **shém** [[Betsalʾel|Bətsalʾél]]*, son of [[ʾUri-fils-de-Ḥur|ʾŪřī]], son of Ḥūř, of the tribe of [[Yehudah|Yəhūdāh]]*” (*Exodus* 31:2). The phrase comes back twice more (35:30; 38:22), and *2 Chronicles* 1:5 takes it up for the altar of bronze. His son is [[ʾUri-fils-de-Ḥur|ʾŪřī]].
 
-*Chronicles* gives him ancestors. *1 Chronicles* 2:19-20 has him born of a Kālév, son of Ḥètsřōn, and of ʾÈfřāth — we do not know whether this [[Kālév]] is also the son of Yəfunnèh, one of the twelve who were sent. *1 Chronicles* 4:1 counts him among the sons of Yəhūdāh. And his own sons — he is the ==firstborn of ʾÈfřāthāh== — are the fathers of Qiřyath Yəʿāřīm and of [[Beit-Leḥem|Béth Lèḥèm]] (*1 Chronicles* 2:50-51; 4:4).
+*Chronicles* gives him ancestors. *1 Chronicles* 2:19-20 has him born of a [[Kalev-fils-de-Ḥetsron|Kālév]], son of [[Ḥetsron-fils-de-Perets|Ḥètsřōn]], and of [[ʾEfratah|ʾÈfřāth]] — we do not know whether this [[Kālév]] is also the son of [[Yefunneh-pere-de-Kalev|Yəfunnèh]], one of the twelve who were sent. *1 Chronicles* 4:1 counts him among the sons of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. And the sons of this Ḥūř, ==firstborn of [[ʾEfratah|ʾÈfřāthāh]]==, are the fathers of [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] and of [[Beit-Leḥem|Béth Lèḥèm]] (*1 Chronicles* 2:50-51; 4:4).
 
 ### The question that remains open
 
-Is he the same man as the one on the hill? ==The text does not say.== It gives the Ḥūř of *Exodus* 17 and 24 neither father nor tribe, and it does not show the grandfather of Bətsalʾél doing anything.
+Is he the same man as the one on the hill? ==The text does not say.== It gives the Ḥūř of *Exodus* 17 and 24 neither father nor tribe, and it does not show the grandfather of [[Betsalʾel|Bətsalʾél]] doing anything.
 
-Flavius Josephus, at the end of the first century, makes Ḥūř the husband of [[Miryam-sœur-de-Mosheh|Miřyām]]. The Midrash and Rashi make him her son: they say that ʾÈfřāth, the wife of Kālév, is another name of Miřyām. ==These are traditions, and the text carries none of them.==
+Flavius Josephus, at the end of the first century, makes Ḥūř the husband of [[Miryam-sœur-de-Mosheh|Miřyām]]. The Midrash and Rashi make him her son: they say that [[ʾEfratah|ʾÈfřāth]], the wife of [[Kalev-fils-de-Ḥetsron|Kālév]], is another name of [[Miryam-sœur-de-Mosheh|Miřyām]]. ==These are traditions, and the text carries none of them.==
 
 ## See also
 
@@ -51,7 +51,7 @@ Those on the hill: [[Moshèh]], [[ʾAhăřon]], and [[Yehoshuaʿ-fils-de-Nun|Yə
 
 His line, according to *Exodus* 31:2, is [[ʾUri-fils-de-Ḥur|ʾŪřī]], [[Betsalʾel|Bətsalʾél]]. According to *Chronicles*: [[Kālév]].
 
-The same **shém**: [[Ḥur-melekh-de-Midyan|Ḥūř]], one of the five **məlākhīm** of Midyān. Yet another Ḥūř is the father of Řəfāyāh, leader of a half-district of Yəřūshālayim at the return from exile (*Nehemiah* 3:9).
+The same **shém**: [[Ḥur-melekh-de-Midyan|Ḥūř]], one of the five **məlākhīm** of [[Midyan|Midyān]]. Yet another [[Ḥur-pere-de-Refayah|Ḥūř]] is the father of [[Refayah-fils-de-Ḥur|Řəfāyāh]], leader of a half-district of [[Yerushalayim|Yəřūshālayim]] at the return from exile (*Nehemiah* 3:9).
 
 **ʾĕmūnāh**, for the hands that hold. **kāvōd**, for their weight.
 
@@ -77,4 +77,4 @@ Three other people bear it.
 
 Several people bear this name; the number 2354 belongs to all of them.
 
-The Hebrew text also has, under another number, a word written in the same way, *ḥūř*, the white cloth of *Esther* 1:6 (2353), and the name of Ben-Ḥur, a steward of Shəlomoh (1133).
+The Hebrew text also has, under another number, a word written in the same way, *ḥūř*, the white cloth of *Esther* 1:6 (number 2353), and the name of Ben-Ḥur, a steward of Shəlomoh (number 1133).

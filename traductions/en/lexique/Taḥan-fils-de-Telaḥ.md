@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Taḥan* / תַּחַן). We do not know what this name means.
 
 ## Five generations before Yəhōshuaʿ
 
-Taḥan is the son of [[Telaḥ|Tèlaḥ]] and the father of [[Laʿdan|Laʿdān]] (*1 Chronicles* 7:25-26). From him to Yəhōshuaʿ, we count five births: Laʿdān, ʿAmmīhūd, ʾĔlīshāmāʿ, Nūn, Yəhōshuaʿ.
+Taḥan is the son of [[Telaḥ|Tèlaḥ]] and the father of [[Laʿdan|Laʿdān]] (*1 Chronicles* 7:25-26). From him to [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], we count five births: [[Laʿdan|Laʿdān]], [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]], [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], [[Nun|Nūn]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
-[[Taḥan-fils-d-ʾEfrayim|Another Taḥan]] is given as a son of ʾÈfřayim, and a family of the tribe bears his name (*Numbers* 26:35).
+[[Taḥan-fils-d-ʾEfrayim|Another Taḥan]] is given as a son of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], and a family of the tribe bears his name (*Numbers* 26:35).
 
 ## See also
 

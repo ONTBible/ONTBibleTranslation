@@ -7,13 +7,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yāqīm* / יָקִים) means “he raises”, he makes stand upright.
 
 ## In the middle of the list
 
-With Yāqīm, half of the divisions have been assigned. His group of **kohănīm** comes out twelfth of twenty-four, after that of [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv]] (*1 Chronicles* 24:12). The two names follow each other in the verse and answer each other: one says “restore”, the other “raise”. It is chance, since the lot decided. Yāqīm appears nowhere else. [[Yaqim-fils-de-Shimʿi|Another Yāqīm]] is from the tribe of Binyāmin (*1 Chronicles* 8:19).
+With Yāqīm, half of the divisions have been assigned. His group of **kohănīm** comes out twelfth of twenty-four, after that of [[ʾElyashiv-kohen-du-onzieme-tour|ʾÈlyāshīv]] (*1 Chronicles* 24:12). The two names follow each other in the verse and answer each other: one says “restore”, the other “raise”. It is chance, since the lot decided. Yāqīm appears nowhere else. [[Yaqim-fils-de-Shimʿi|Another Yāqīm]] is from the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:19).
 
 ## The same name
 

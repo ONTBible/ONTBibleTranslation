@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yaḥath* / יַחַת): no se sabe qué significa este nombre.
 
 ## El primero de los cuatro
 
-[[Shimʿi-fils-de-Gereshon|Shimʿī]], nieto de Léwī, tiene cuatro hijos. Yaḥath es «*el jefe*» (*1 Crónicas* 23:11). Tiene, pues, su propia casa, contada aparte cuando [[Dawid|Dāwid]] organiza el servicio de los Ləwiyyim. [[Zizah|Zīzāh]] viene en segundo lugar. Los dos más jóvenes tienen que compartir un solo puesto, por falta de descendientes. El nombre Yaḥath vuelve varias veces entre los Ləwiyyim.
+[[Shimʿi-fils-de-Gereshon|Shimʿī]], nieto de [[Lewi-fils-de-Yaʿaqov|Léwī]], tiene cuatro hijos. Yaḥath es «*el jefe*» (*1 Crónicas* 23:11). Tiene, pues, su propia casa, contada aparte cuando [[Dawid|Dāwid]] organiza el servicio de los [[Lewi|Ləwiyyim]]. [[Zizah|Zīzāh]] viene en segundo lugar. Los dos más jóvenes tienen que compartir un solo puesto, por falta de descendientes. El nombre Yaḥath vuelve varias veces entre los [[Lewi|Ləwiyyim]].
 
 ## Ver también
 
@@ -23,8 +23,9 @@ Sus hermanos: [[Zizah|Zīzāh]], [[Yeʿush-fils-de-Shimʿi|Yəʿūsh]] y [[Beri�
 
 ## El mismo nombre
 
-Otras tres personas lo llevan.
+Otras cuatro personas lo llevan.
 
+- [[Yaḥat-ancêtre-d-ʾAsaf|Yaḥath, antepasado de ʾĀsāf]]
 - [[Yaḥat-fils-de-Shelomit|Yaḥath, hijo de Shəlomīth]]
 - [[Yaḥat-fils-de-Reʾayah|Yaḥath, hijo de Řəʾāyāh]]
 - [[Yaḥat-surveillant-du-chantier-du-Temple|Yaḥath, supervisor de las obras del Templo]]

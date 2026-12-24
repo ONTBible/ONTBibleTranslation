@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Yéshūaʿ* / יֵשׁוּעַ | *Iēsous* / Ἰησοῦς). The Hebrew name means “**YHWH** is salvation”, **YHWH** saves. Greek does not have the sound *sh* and adds an *s* at the end.
 
 ## An ancestor with the same name
 
-The list in *Luke* gives the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and here is one of them who has the same name, letter for letter (*Luke* 3:29). ==Twenty-seven generations separate this man from Yōséf, the husband of Miřyām.==
+The list in *Luke* gives the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], and here is one of them who has the same name, letter for letter (*Luke* 3:29). ==Twenty-seven generations separate this man from [[Yosef-epoux-de-Miryam|Yōséf]], the husband of [[Miryam-mère-de-Yeshuaʿ|Miřyām]].==
 
 Other editions of the Greek text have a slightly different name here, *Iōsē*. His father is [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]], his son [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]]. Nothing is told about him.
 

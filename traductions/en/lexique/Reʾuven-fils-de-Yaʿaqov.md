@@ -11,7 +11,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *n*: clearly sounded: say *ay*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Řəʾūvén* / רְאוּבֵן) — *řəʾū bén*: ==see, a son!== It is [[Léʾāh]] who gives it, to her first child. She is the wife who was not chosen, and she says: “*for **YHWH** has seen my **ʿŏnī**; now my **ʾīsh** will love me*” (*kī-řāʾāh YHWH bə-ʿonyī, kī ʿattāh yèʾĕhāvanī ʾīshī* / כִּי־רָאָה יְהוָה בְּעָנְיִי כִּי עַתָּה יֶאֱהָבַנִי אִישִׁי), *Genesis* 29:32.
 
@@ -21,9 +21,9 @@ The name says *see*; the reason says ==**YHWH** has seen==. The look she waits f
 
 ==The mandrakes.== His first gesture is that of a child for his mother: at the time of the wheat harvest, he brings her mandrakes from the fields (*Genesis* 30:14). Everything that follows between the two sisters starts from there — up to the birth of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
 
-==His father's bed.== A very short verse says that he went and lay with Bilhāh, his father's concubine — the one who had been the **shifḥāh** of [[Řāḥél]] —, “*and Yisřāʾél heard of it*” (*Genesis* 35:22). The text says nothing more — at that moment.
+==His father's bed.== A very short verse says that he went and lay with [[Bilhah|Bilhāh]], his father's concubine — the one who had been the **shifḥāh** of [[Řāḥél]] —, “*and [[Yisraʾel|Yisřāʾél]] heard of it*” (*Genesis* 35:22). The text says nothing more — at that moment.
 
-==The cistern.== At [[Dotan|Dothān]], when the brothers want to kill Yōséf, it is he who says: no blood, throw him into this cistern — ==with the idea of coming back to take him out==. He comes back: the cistern is empty. He tears his clothes: “*the child is no more; and I, where am I to go?*” (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Genesis* 37:29-30). Years later, in [[Mitsřayim]], when misfortune falls on the brothers, he reminds them of it: “*did I not tell you: do not commit **ḥātāʾ** against the child? And you did not listen*” (*Genesis* 42:22).
+==The cistern.== At [[Dotan|Dothān]], when the brothers want to kill [[Yosef-fils-de-Yaʿaqov|Yōséf]], it is he who says: no blood, throw him into this cistern — ==with the idea of coming back to take him out==. He comes back: the cistern is empty. He tears his clothes: “*the child is no more; and I, where am I to go?*” (*ha-yèlèd ʾénènnū, wa-ʾănī ʾānāh ʾănī-vāʾ*, *Genesis* 37:29-30). Years later, in [[Mitsřayim]], when misfortune falls on the brothers, he reminds them of it: “*did I not tell you: do not commit **ḥātāʾ** against the child? And you did not listen*” (*Genesis* 42:22).
 
 ==The guarantee refused.== So that his father will let [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] go, he offers his own two sons: “*you shall put them to death if I do not bring him back to you*” (42:37). The father refuses. A few verses later, he accepts the guarantee of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
@@ -31,7 +31,7 @@ The name says *see*; the reason says ==**YHWH** has seen==. The look she waits f
 
 On his deathbed, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] begins with him: “*Řəʾūvén, you are my firstborn, my strength and the beginning of my* ʾōn *... boiling like water, you shall not have the surplus, for you went up onto your father's bed*” (*Genesis* 49:3-4). The beginning of my *ʾōn*: *řéʾshīth ʾōnī*. The verse of *Genesis* 35 had been brief; this one does not forget it.
 
-*1 Chronicles* 5:1 draws the consequence: the birthright passes to the sons of Yōséf. And the next verse adds that it is [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] who **gāvař** among his brothers (5:2).
+*1 Chronicles* 5:1 draws the consequence: the birthright passes to the sons of [[Yosef-fils-de-Yaʿaqov|Yōséf]]. And the next verse adds that it is [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] who **gāvař** among his brothers (5:2).
 
 The word *ʾōnī* in this verse is that of [[Bèn-ʾŌnī]], the last son, named by [[Řāḥél]] as she was dying. The ear hears the same thing, and yet they are ==two words==: here vigor, there sorrow. ==The first son and the last bear the same letters.==
 

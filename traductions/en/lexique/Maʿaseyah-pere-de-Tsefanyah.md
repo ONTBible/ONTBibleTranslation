@@ -8,19 +8,19 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The father of a messenger
 
-We know Maʿăséyāh only through his son [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], a **kohén**. The son lives in Yəřūshālayim in the last years of the city. He is the link between the palace and the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]].
+We know Maʿăséyāh only through his son [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]], a **kohén**. The son lives in [[Yerushalayim|Yəřūshālayim]] in the last years of the city. He is the link between the palace and the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]].
 
-Twice, the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends him with another man. The first time, they are to ask whether **YHWH** will make the army of Bāvèl leave (*Jeremiah* 21:1-2). The second, they are to ask him to pray for the city (*Jeremiah* 37:3).
+Twice, the **mèlèkh** [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] sends him with another man. The first time, they are to ask whether **YHWH** will make the army of [[Bavel|Bāvèl]] leave (*Jeremiah* 21:1-2). The second, they are to ask him to pray for the city (*Jeremiah* 37:3).
 
 ## A letter from Bāvèl
 
-Between the two, a letter arrives from Bāvèl in the name of the “*son of Maʿăséyāh, the **kohén***” (*Jeremiah* 29:25). He is blamed for letting Yiřməyāhū speak. Tsəfanyāh does not punish the **nāvīʾ**: he reads him the letter.
+Between the two, a letter arrives from [[Bavel|Bāvèl]]. It is addressed to “[[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]]*, son of Maʿăséyāh, the **kohén***” (*Jeremiah* 29:25). He is blamed for letting [[Yirmeyahu|Yiřməyāhū]] speak. [[Tsefanyah-fils-de-Maʿaseyah|Tsəfanyāh]] does not punish the **nāvīʾ**: he reads him the letter.
 
 Was the father a **kohén** too? His son was, and this charge passes from father to son. But no verse speaks of Maʿăséyāh for himself.
 

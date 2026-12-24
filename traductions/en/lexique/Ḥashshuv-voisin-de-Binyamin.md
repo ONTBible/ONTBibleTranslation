@@ -10,13 +10,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥashshūv* / חַשּׁוּב) means “thoughtful”, one who thinks of others.
 
 ## In front of their house
 
-The quarter is that of the **kohănīm**, very close to the house of the **kohén gādōl**, their head. Ḥashshūv lives there with [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], and the two of them raise the wall again right in front of their home (*Nehemiah* 3:23). Was he a **kohén** himself? The verse says nothing about it. Another [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], son of Paḥath Mōʾāv, works on the Tower of the Ovens (*Nehemiah* 3:11). Since no father is named for this one, we cannot rule out that he is the same man.
+The quarter is that of the **kohănīm**, very close to the house of the **kohén gādōl**, their head. Ḥashshūv lives there with [[Binyamin-voisin-de-Ḥashshuv|Binyāmin]], and the two of them raise the wall again right in front of their home (*Nehemiah* 3:23). Was he a **kohén** himself? The verse says nothing about it. Another [[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]], son of [[Paḥat-Moʾav-pere-de-Ḥashshuv|Paḥath Mōʾāv]], works on the Tower of the Ovens (*Nehemiah* 3:11). Since no father is named for this one, we cannot rule out that he is the same man.
 
 ## The same name
 

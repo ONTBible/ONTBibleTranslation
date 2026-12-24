@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yizřəʿèʾl* / יִזְרְעֶאל). The name means “**ʾÉl** sows”. **ʾÉl** is the name of God in the singular.
 
 ## The name of a town and of two men
 
-Two towns are also called Yizřəʿèʾl. One is in the north. The other is in the mountains of Yəhūdāh (*Joshua* 15:56), this man's tribe.
+Two towns are also called [[Yizreʿeʾl|Yizřəʿèʾl]]. One is in the north. The other is in the mountains of [[Yehudah|Yəhūdāh]] (*Joshua* 15:56), this man's tribe.
 
-He is the first of the three brothers linked to the town of ʿÉtām (*1 Chronicles* 4:3). The other man of this name is [[Yizreʿeʾl-fils-de-Hosheaʿ|a son]] of the **nāvīʾ** Hōshéaʿ. **YHWH** himself chooses that name for the child (*Hosea* 1:4). Here, no one explains the choice.
+He is the first of the three brothers linked to the town of [[ʿEtam|ʿÉtām]] (*1 Chronicles* 4:3). The other man of this name is [[Yizreʿeʾl-fils-de-Hosheaʿ|a son]] of the **nāvīʾ** [[Hosheaʿ|Hōshéaʿ]]. **YHWH** himself chooses that name for the child (*Hosea* 1:4). Here, no one explains the choice.
 
 ## See also
 

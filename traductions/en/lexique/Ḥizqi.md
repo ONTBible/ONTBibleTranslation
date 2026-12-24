@@ -7,13 +7,13 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Ḥizqī* / חִזְקִי). The name comes from the verb *ḥāzaq*, “to be strong”.
 
 ## Only one Ḥizqī
 
-This root is found in longer names, like that of King Ḥizqiyyāhū. In this short form, there is only one man in the whole Bible. He is a son of [[ʾElpaʿal|ʾÈlpaʿal]], the third of seven brothers named together (*1 Chronicles* 8:17-18). The chapter places these brothers among the heads of families of Binyāmin who lived in Yəřūshālayim (*1 Chronicles* 8:28).
+This root is found in longer names, like that of King [[Ḥizqiyyahu|Ḥizqiyyāhū]]. In this short form, there is only one man in the whole Bible. He is a son of [[ʾElpaʿal|ʾÈlpaʿal]], the third of seven brothers named together (*1 Chronicles* 8:17-18). The chapter places these brothers among the heads of families of [[Binyamin|Binyāmin]] who lived in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
 
 ## See also
 

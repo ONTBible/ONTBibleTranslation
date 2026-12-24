@@ -9,21 +9,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīʿèzèř* / אֲחִיעֶזֶר). El nombre significa «mi hermano es socorro».
 
 ## Una gran tribu al septentrión
 
-ʾĂḥīʿèzèř es el jefe de la tribu de Dān (*Números* 1:12). Cuenta con 62 700 hombres; solo la de Yəhūdāh tiene más. Planta su estandarte al septentrión de la tienda de **YHWH**, con las tribus de ʾĀshéř y de Naftālī (*Números* 2:25).
+ʾĂḥīʿèzèř es el jefe de la tribu de [[Dan|Dān]] (*Números* 1:12). Cuenta con 62 700 hombres; solo la de [[Yehudah|Yəhūdāh]] tiene más. Planta su estandarte al septentrión de la tienda de **YHWH**, con las tribus de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] y de [[Naftali|Naftālī]] (*Números* 2:25).
 
 El décimo día de las ofrendas, se presenta a su vez con sus platos de plata y sus animales (*Números* 7:66).
 
 ## El que cierra la marcha
 
-Cuando el pueblo deja el Sīnay, Dān parte en último lugar. El hebreo dice que su estandarte «*recoge todos los campamentos*» (*Números* 10:25). ==Las nueve tribus que han partido antes que ellos suman más de cuatrocientos mil hombres.== Nadie viene después de las tres tribus del septentrión.
+Cuando el pueblo deja el [[Sinai|Sīnay]], [[Dan|Dān]] parte en último lugar. El hebreo dice que su estandarte «*recoge todos los campamentos*» (*Números* 10:25). ==Las nueve tribus que han partido antes que ellos suman más de cuatrocientos mil hombres.== Nadie viene después de las tres tribus del septentrión.
 
-ʾĂḥīʿèzèř va a su cabeza. Es la última vez que la Biblia habla de él. Otro [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], un arquero, se unirá a Dāwid mucho más tarde.
+ʾĂḥīʿèzèř va a su cabeza. Es la última vez que la Biblia habla de él. Otro [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], un arquero, se unirá a [[Dawid|Dāwid]] mucho más tarde.
 
 ## Ver también
 

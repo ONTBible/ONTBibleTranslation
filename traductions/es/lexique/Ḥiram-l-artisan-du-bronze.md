@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*Ḥīřām* / חִירָם). Es probablemente una forma abreviada del nombre ʾĂḥīřām. Ningún sentido es seguro. El **mèlèkh** de Tsoř, en la misma época, se llama también [[Ḥiram-roi-de-Tsor|Ḥīřām]].
+(*Ḥīřām* / חִירָם). Es probablemente una forma abreviada del nombre ʾĂḥīřām. Ningún sentido es seguro. El **mèlèkh** de [[Tsor|Tsoř]], en la misma época, se llama también [[Ḥiram-roi-de-Tsor|Ḥīřām]].
 
 ## El hijo de una viuda
 
-[[Shelomoh|Shəlomoh]] construye la casa de **YHWH**. Hace venir a Ḥīřām de Tsoř, una ciudad extranjera a la orilla del mar. Su padre, un hombre de Tsoř, ya trabajaba el bronce. Su madre es una viuda de la tribu de Naftālī (*1 Reyes* 7:14). *2 Crónicas* 2:13 (2:14) la relaciona con la tribu de Dān; los dos libros no coinciden.
+[[Shelomoh|Shəlomoh]] construye la casa de **YHWH**. Hace venir a Ḥīřām de [[Tsor|Tsoř]], una ciudad extranjera a la orilla del mar. Su padre, un hombre de [[Tsor|Tsoř]], ya trabajaba el bronce. Su madre es una viuda de la tribu de [[Naftali|Naftālī]] (*1 Reyes* 7:14). *2 Crónicas* 2:13 (2:14) la relaciona con la tribu de [[Dan|Dān]]; los dos libros no coinciden.
 
 Está «*lleno de sabiduría, de inteligencia y de conocimiento*», y todo ese saber está en sus manos: sabe hacer cualquier obra de bronce.
 

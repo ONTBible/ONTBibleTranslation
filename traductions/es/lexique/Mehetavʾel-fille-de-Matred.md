@@ -9,15 +9,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Məhétavʾél* / מְהֵיטַבְאֵל). El nombre significa «**ʾÉl** hace bien». Se reconoce en él la familia de la palabra **tōv**.
 
 ## La única esposa de la lista
 
-Ocho reyes de ʾĔdōm se suceden en *Génesis* 36. Para siete de ellos no se nombra a ninguna mujer. El octavo, [[Hadad-mari-de-Mehetavʾel|Hădad]], vive en la ciudad de Pāʿū, y el texto añade: «*el **shém** de su **ʾishshāh** era Məhétavʾél*» (*Génesis* 36:39).
+Ocho reyes de [[ʾEdom|ʾĔdōm]] se suceden en *Génesis* 36. Para siete de ellos no se nombra a ninguna mujer. El octavo, [[Hadad-mari-de-Mehetavʾel|Hădad]], vive en la ciudad de [[Paʿu|Pāʿū]], y el texto añade: «*el **shém** de su **ʾishshāh** era Məhétavʾél*» (*Génesis* 36:39).
 
-Da después a su madre, [[Matred|Matřéd]], y luego a Mé Zāhāv. *1 Crónicas* 1:50 conserva esos tres nombres. No se le conoce ningún hijo.
+Da después a su madre, [[Matred|Matřéd]], y luego a [[Me-Zahav|Mé Zāhāv]]. *1 Crónicas* 1:50 conserva esos tres nombres. No se le conoce ningún hijo.
 
 ## Ver también
 

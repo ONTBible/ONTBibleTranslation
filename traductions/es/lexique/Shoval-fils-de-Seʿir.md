@@ -7,25 +7,25 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Shōvāl* / שׁוֹבָל). No se sabe qué significa este nombre.
 
 ## Un jefe de los Ḥořī
 
-Los Ḥořī habitan la montaña de Séʿīř antes de la llegada de ʿÉsāw. *Génesis* 36 los ordena en siete familias, una por cada hijo de [[Seʿir|Séʿīř]]. Shōvāl es el segundo, después de [[Lotan|Lōtān]] (*Génesis* 36:20).
+Los [[Ḥorim|Ḥořī]] habitan la montaña de [[Seʿir|Séʿīř]] antes de la llegada de [[ʿEsaw|ʿÉsāw]]. *Génesis* 36 los ordena en siete familias, una por cada hijo de [[Seʿir|Séʿīř]]. Shōvāl es el segundo, después de [[Lotan|Lōtān]] (*Génesis* 36:20).
 
 Como sus hermanos, es *ʾallūf*, jefe de clan (*Génesis* 36:29).
 
 ## La casa más numerosa
 
-Shōvāl tiene cinco hijos (*Génesis* 36:23). Ninguno de sus hermanos tiene tantos en esta lista: Lōtān tiene dos, ʾÉtsèř tiene tres.
+Shōvāl tiene cinco hijos (*Génesis* 36:23). Ninguno de sus hermanos tiene tantos en esta lista: [[Lotan|Lōtān]] tiene dos, [[ʾEtser|ʾÉtsèř]] tiene tres.
 
-Dos de esos cinco nombres cambian un poco en *1 Crónicas* 1:40. ʿAlwān pasa a ser ʿAlyān, y Shəfō pasa a ser Shəfī. Cada vez, una sola letra es distinta, y son dos letras que se parecen.
+Dos de esos cinco nombres cambian un poco en *1 Crónicas* 1:40. [[ʿAlwan|ʿAlwān]] pasa a ser [[ʿAlwan|ʿAlyān]], y [[Shefo|Shəfō]] pasa a ser [[Shefo|Shəfī]]. Cada vez, una sola letra es distinta, y son dos letras que se parecen.
 
 ## Otro Shōvāl
 
-El nombre reaparece en la tribu de Yəhūdāh: a [[Shoval-fils-de-Ḥur|Shōvāl]], hijo de Ḥūř, se lo llama padre de Qiřyath Yəʿāřīm (*1 Crónicas* 2:50). Vive en Yisřāʾél, y nada en el texto lo relaciona con el jefe ḥořī.
+El nombre reaparece en la tribu de [[Yehudah|Yəhūdāh]]: a [[Shoval-fils-de-Ḥur|Shōvāl]], hijo de [[Ḥur-de-Yehudah|Ḥūř]], se lo llama padre de [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Crónicas* 2:50). Vive en [[Yisraʾel|Yisřāʾél]], y nada en el texto lo relaciona con el jefe ḥořī.
 
 ## Ver también
 

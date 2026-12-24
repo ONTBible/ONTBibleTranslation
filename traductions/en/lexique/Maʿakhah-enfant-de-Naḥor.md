@@ -8,7 +8,7 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). We do not know what this name means. Men and women bear it in the Bible.
 
@@ -16,7 +16,7 @@
 
 With Maʿăkhāh ends the list of the children of [[Naḥor-fils-de-Teraḥ|Nāḥōř]]. The mother is [[Reʾumah|Řəʾūmāh]], the concubine (*Genesis* 22:24). Maʿăkhāh is usually counted among the sons, but the verse says neither “son” nor “daughter”.
 
-A people also bears this name, the Maʿăkhāthī, neighbors of the land of Bāshān (*Deuteronomy* 3:14). The text does not say whether they descend from this child of Nāḥōř.
+A people also bears this name, the [[Maʿakhah-royaume-arameen|Maʿăkhāthī]], neighbors of the land of [[Bashan|Bāshān]] (*Deuteronomy* 3:14). The text does not say whether they descend from this child of [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
 
 ## See also
 

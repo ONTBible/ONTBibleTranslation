@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shilshāh* / שִׁלְשָׁה). El nombre se relaciona con *shālosh*, el número tres.
 
 ## El nombre del tío, un poco cambiado
 
-Shilshāh es el noveno de los once hijos de [[Tsofaḥ|Tsōfaḥ]] (*1 Crónicas* 7:37). Su padre tiene un hermano que se llama Shélèsh (*1 Crónicas* 7:35). Los dos nombres vienen de la misma palabra, tres. Quizá se quiso recordar al tío al nombrar al sobrino. Todos son de la tribu de ʾĀshéř.
+Shilshāh es el noveno de los once hijos de [[Tsofaḥ|Tsōfaḥ]] (*1 Crónicas* 7:37). Su padre tiene un hermano que se llama [[Shelesh|Shélèsh]] (*1 Crónicas* 7:35). Los dos nombres vienen de la misma palabra, tres. Quizá se quiso recordar al tío al nombrar al sobrino. Todos son de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ## Ver también
 

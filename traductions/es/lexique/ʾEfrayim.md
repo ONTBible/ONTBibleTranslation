@@ -8,11 +8,11 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾÈfřayim* / אֶפְרַיִם) — de *pāřāh* (*pāřāh* / פָּרָה), ==dar fruto==. A menudo se lee en la terminación *-ayim* un dual, *doble fecundidad*. Pero es también una terminación de nombres de lugares, que ahí no dice «dos». El texto, por su parte, solo habla del fruto.
 
-Es primero el nombre del segundo hijo de Yōséf, nacido en [[Mitsřayim]] y llamado así por el fruto venido ==en el país del doblegamiento==; esa escena, y la de las manos cruzadas, se leen bajo el nombre del hombre, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Aquí se sigue lo que el nombre llegó a ser: ==una tribu, una montaña, luego el nombre de todo el septentrión==.
+Es primero el nombre del segundo hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]], nacido en [[Mitsřayim]] y llamado así por el fruto venido ==en el país del doblegamiento==; esa escena, y la de las manos cruzadas, se leen bajo el nombre del hombre, [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. Aquí se sigue lo que el nombre llegó a ser: ==una tribu, una montaña, luego el nombre de todo el septentrión==.
 
 ## La tribu en el corazón de las colinas
 
@@ -30,7 +30,7 @@ Luego [[Yarovʿam|Yāřovʿām]], un hombre de ʾÈfřayim (*1 Reyes* 11:26), pa
 
 Los **nəvīʾīm** hablan de ʾÈfřayim como de un hijo.
 
-[[Hōshéaʿ]] oye a **YHWH** decir: «*¿cómo te entregaría, ʾÈfřayim? ... mi **lév** se da la vuelta en mí*» (*Oseas* 11:8). Y lo que sigue en el versículo dice que sus *niḥūmīm* (נִחוּמִים), de la raíz de **nāḥam**, ==se han encendido a la vez== — *nikhməřū* (נִכְמְרוּ), el verbo mismo de las entrañas de Yōséf ante su hermano (*Génesis* 43:30).
+[[Hōshéaʿ]] oye a **YHWH** decir: «*¿cómo te entregaría, ʾÈfřayim? ... mi **lév** se da la vuelta en mí*» (*Oseas* 11:8). Y lo que sigue en el versículo dice que sus *niḥūmīm* (נִחוּמִים), de la raíz de **nāḥam**, ==se han encendido a la vez== — *nikhməřū* (נִכְמְרוּ), el verbo mismo de las entrañas de [[Yosef-fils-de-Yaʿaqov|Yōséf]] ante su hermano (*Génesis* 43:30).
 
 Y [[Yirmeyahu|Yiřməyāhū]]: «*¿Es ʾÈfřayim para mí un hijo precioso, un niño de delicias? Cada vez que hablo contra él, me acuerdo de él todavía; por eso mis entrañas se estremecen por él*» (*Jeremías* 31:20). Unos versículos antes, el menor ha recibido el rango que no le habían dado al nacer: «*ʾÈfřayim es mi primogénito*» (*Jeremías* 31:9).
 
@@ -38,7 +38,7 @@ Y [[Yirmeyahu|Yiřməyāhū]]: «*¿Es ʾÈfřayim para mí un hijo precioso, un
 
 El hombre cuyo nombre lleva: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
-Su hermana: [[Menashsheh|Mənashshèh]]. Su vecina al mediodía: [[Binyāmīn]]. El reino al que se enfrenta: [[Yehudah|Yəhūdāh]].
+Su hermana: [[Menashsheh|Mənashshèh]]. Su vecina al mediodía: [[Binyāmin]]. El reino al que se enfrenta: [[Yehudah|Yəhūdāh]].
 
 Los que hablan de ella como de un hijo: [[Hōshéaʿ]], [[Yirmeyahu|Yiřməyāhū]].
 

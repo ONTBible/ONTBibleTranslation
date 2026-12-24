@@ -4,15 +4,15 @@
 
 *bah-NEE* — the stress is on *NEE*.
 
-## The shém
+## The **Shém**
 
 (*Bānī* / בָּנִי). The name may come from the verb *bānāh*, “to build”.
 
 ## On the other side of the Yařdén
 
-Bānī is one of the Thirty, Dāwid's elite troop. He is called “*the Gādī*”: he is of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] (*2 Samuel* 23:36). This tribe lived east of the Yařdén.
+Bānī is one of the Thirty, [[Dawid|Dāwid]]'s elite troop. He is called “*the [[Gad-fils-de-Yaʿaqov|Gādī]]*”: he is of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] (*2 Samuel* 23:36). This tribe lived east of the [[Yarden|Yařdén]].
 
-Men of Gād had joined Dāwid very early, when he was hiding in the desert. They are described as swift “*like gazelles on the mountains*” (*1 Chronicles* 12:9 (12:8)). Bānī is not in their list, and nothing says when he came.
+Men of [[Gad-fils-de-Yaʿaqov|Gād]] had joined [[Dawid|Dāwid]] very early, when he was hiding in the desert. They are described as swift “*like gazelles on the mountains*” (*1 Chronicles* 12:9 (12:8)). Bānī is not in their list, and nothing says when he came.
 
 ## The same name
 

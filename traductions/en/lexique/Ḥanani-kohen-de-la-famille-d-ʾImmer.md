@@ -6,15 +6,15 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Ḥănānī* / חֲנָנִי). The name is linked to the verb *ḥānan*, to show one's favor.
 
 ## Two men out of a large family
 
-The family of [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] is a family of **kohănīm**. At the first return from Bāvèl, it numbered 1,052 men (*Ezra* 2:37). When ʿÈzřāʾ investigates the marriages with foreign women, only two names are found in it: Ḥănānī and [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Ezra* 10:20).
+The family of [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] is a family of **kohănīm**. At the first return from [[Bavel|Bāvèl]], it numbered 1,052 men (*Ezra* 2:37). When [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] investigates the marriages with foreign women, only two names are found in it: Ḥănānī and [[Zevadyah-kohen-de-la-famille-d-ʾImmer|Zəvadyāh]] (*Ezra* 10:20).
 
-A few years later, another [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], the brother of Nəḥèmyāh, brings him bad news from Yəřūshālayim.
+A few years later, another [[Ḥanani-frere-de-Neḥemyah|Ḥănānī]], the brother of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], brings him bad news from [[Yerushalayim|Yəřūshālayim]].
 
 ## The same name
 

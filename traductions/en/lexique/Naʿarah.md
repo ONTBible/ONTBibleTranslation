@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Naʿăřāh* / נַעֲרָה). The name is an everyday word: “girl”.
 
@@ -16,7 +16,7 @@
 
 Naʿăřāh is the second **ʾishshāh** of [[ʾAshḥur|ʾAshḥūř]]. The verse says: “*Naʿăřāh bore him*” four sons, then it concludes: “*these are the sons of Naʿăřāh*” (*1 Chronicles* 4:6). Her name opens and closes the list.
 
-ʾAshḥūř is called “*father of Təqōaʿ*”. It is a small town of shepherds, south of Béth Lèḥèm. Centuries later, the **nāvīʾ** ʿĀmōs will come from it (*Amos* 1:1). A town of the country also bears the name Naʿăřāh (*Joshua* 16:7).
+[[ʾAshḥur|ʾAshḥūř]] is called “*father of [[Teqoaʿ|Təqōaʿ]]*”. It is a small town of shepherds, south of [[Beit-Leḥem|Béth Lèḥèm]]. Centuries later, the **nāvīʾ** [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] will come from it (*Amos* 1:1). A town of the country also bears the name Naʿăřāh (*Joshua* 16:7).
 
 ## See also
 

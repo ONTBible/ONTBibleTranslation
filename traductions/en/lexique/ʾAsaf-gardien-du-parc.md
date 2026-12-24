@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *s*: as in “sun”, even between two vowels.
 
-## The shém
+## The **Shém**
 
-(*ʾĀsāf* / אָסָף) — from *ʾāsāf*, ==to gather, to collect==: the name says ==he has gathered==, or ==the one who gathers==. It is also the name of Dāwid's singer, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]].
+(*ʾĀsāf* / אָסָף) — from *ʾāsāf*, ==to gather, to collect==: the name says ==he has gathered==, or ==the one who gathers==. It is also the name of [[Dawid|Dāwid]]'s singer, [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]].
 
 ## The wood for the gates
 
-[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is cupbearer to the king of [[Pāřas]], in Shūshan. The king asks him what he wants, and he asks for letters: for the governors beyond the river, so that they let him pass as far as Yəhūdāh; ==and a letter for ʾĀsāf, the keeper of the king's *pařdés*==, “*so that he may give me wood, to make the timberwork of the gates of the citadel of the house, for the wall of the city, and for the house I will enter*”. “*And the king gave them to me, according to the hand* **tōv** *of my* **ʾĔlohīm** *upon me*” (*Nehemiah* 2:7-8).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] is cupbearer to the king of [[Pāřas]], in [[Shushan|Shūshan]]. The king asks him what he wants, and he asks for letters: for the governors beyond the river, so that they let him pass as far as [[Yehudah|Yəhūdāh]]; ==and a letter for ʾĀsāf, the keeper of the king's *pařdés*==, “*so that he may give me wood, to make the timberwork of the gates of the citadel of the house, for the wall of the city, and for the house I will enter*”. “*And the king gave them to me, according to the hand* **tōv** *of my* **ʾĔlohīm** *upon me*” (*Nehemiah* 2:7-8).
 
 That is all. ʾĀsāf does not appear anywhere else. The next chapter sets up the timberwork of the gates, one by one (*Nehemiah* 3:3, 6); it does not say where the wood comes from.
 
@@ -25,11 +25,11 @@ The title of ʾĀsāf tells his office: *shoméř*, ==the one who keeps==. It is
 
 ## Whose man?
 
-The text does not say where he comes from. He keeps the trees of a king of Pāřas, and he bears ==the name of Dāwid's singer==. Nothing more is written.
+The text does not say where he comes from. He keeps the trees of a king of [[Paras|Pāřas]], and he bears ==the name of [[Dawid|Dāwid]]'s singer==. Nothing more is written.
 
 ## See also
 
-The same **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]], the singer; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, father of Yōʾāḥ]], in the time of Ḥizqiyyāhū.
+The same **shém**: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf, son of Bèřèkhyāhū]], the singer; [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf, father of Yōʾāḥ]], in the time of [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
 The one who writes to him: [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]. The king he serves: [[Pāřas]].
 

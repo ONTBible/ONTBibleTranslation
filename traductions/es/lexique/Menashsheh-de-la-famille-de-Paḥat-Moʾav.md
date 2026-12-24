@@ -9,13 +9,13 @@
 - *h*: al final de la palabra, no se oye.
 - *shsh*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Mənashshèh* / מְנַשֶּׁה) significa «el que hace olvidar». Cuando Yōséf da este nombre a [[Menashsheh-fils-de-Yosef|su hijo primogénito]], dice que **ʾĔlohīm** le hizo olvidar toda su pena (*Génesis* 41:51).
+(*Mənashshèh* / מְנַשֶּׁה) significa «el que hace olvidar». Cuando [[Yosef-fils-de-Yaʿaqov|Yōséf]] da este nombre a [[Menashsheh-fils-de-Yosef|su hijo primogénito]], dice que **ʾĔlohīm** le hizo olvidar toda su pena (*Génesis* 41:51).
 
 ## El último de los ocho
 
-Este Mənashshèh vive mucho tiempo después del hijo de Yōséf. Es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], y su nombre cierra la línea de los ocho hombres que se casaron con extranjeras (*Esdras* 10:30). Otro [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh]] está en el mismo caso, tres versículos más adelante, en la familia de Ḥāshum (*Esdras* 10:33). El hijo primogénito de Yōséf, por su parte, había nacido de una madre de Mitsřayim (*Génesis* 41:50-51).
+Este Mənashshèh vive mucho tiempo después del hijo de [[Yosef-fils-de-Yaʿaqov|Yōséf]]. Es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], y su nombre cierra la línea de los ocho hombres que se casaron con extranjeras (*Esdras* 10:30). Otro [[Menashsheh-de-la-famille-de-Ḥashum|Mənashshèh]] está en el mismo caso, tres versículos más adelante, en la familia de [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] (*Esdras* 10:33). El hijo primogénito de [[Yosef-fils-de-Yaʿaqov|Yōséf]], por su parte, había nacido de una madre de [[Mitsrayim|Mitsřayim]] (*Génesis* 41:50-51).
 
 ## El mismo nombre
 

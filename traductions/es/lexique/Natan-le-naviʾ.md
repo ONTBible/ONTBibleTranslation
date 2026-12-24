@@ -7,7 +7,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Nāthān* / נָתָן) — ==él ha dado==. El verbo *nāthan* (נָתַן), en pasado, sin sujeto. La forma completa diría quién da: *Nəthanyāh*, ==**YHWH** ha dado==, o *Nəthanʾél*. El nombre breve conserva el gesto y calla al que da.
 
@@ -25,7 +25,7 @@ Nāthān vuelve y se lo dice todo al rey. ==El **nāvīʾ** había respondido po
 
 ### Tú eres el ʾīsh
 
-La segunda escena es la más conocida. [[Dāwid]] ha tomado a [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de ʾŪřiyyāh, y ha hecho matar a ʾŪřiyyāh. **YHWH** ==envía== a Nāthān — el verbo *shālaḥ*, el del **shālīaḥ** (*2 Samuel* 12:1).
+La segunda escena es la más conocida. [[Dāwid]] ha tomado a [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]], y ha hecho matar a [[ʾUriyyah-le-Ḥitti|ʾŪřiyyāh]]. **YHWH** ==envía== a Nāthān — el verbo *shālaḥ*, el del **shālīaḥ** (*2 Samuel* 12:1).
 
 Nāthān no empieza por la acusación. Cuenta ==una historia de animales==: un rico de rebaños inmensos, un pobre que solo tenía una ovejita, a la que alimentaba con su pan y que dormía junto a él. Llega un viajero; el rico toma la oveja del pobre.
 
@@ -35,7 +35,7 @@ Nāthān no empieza por la acusación. Cuenta ==una historia de animales==: un r
 
 ### El que nombra, y el que hace rey
 
-Cuando nace [[Shelomoh|Shəlomoh]], Nāthān es enviado de nuevo, y por su mano el niño ==recibe un segundo nombre==: *Yədīdəyāh*, ==el amado de *Yāh*== (*2 Samuel* 12:25). Al final, el rey es viejo, y [[ʾĂdoniyyāh]] ya se hace aclamar. Es Nāthān quien prepara el plan con [[Bat-Shevaʿ|Bath-Shèvaʿ]], quien entra a ver al rey en el momento justo, y quien ==unge a [[Shelomoh|Shəlomoh]] con Tsādōq el **kohén**== en la fuente del [[Gīḥōn]] (*1 Reyes* 1:11-45). El **nāvīʾ** que había dicho no a una casa de piedra ==hace al rey que la construirá==.
+Cuando nace [[Shelomoh|Shəlomoh]], Nāthān es enviado de nuevo, y por su mano el niño ==recibe un segundo nombre==: [[Shelomoh|Yədīdəyāh]], ==el amado de *Yāh*== (*2 Samuel* 12:25). Al final, el rey es viejo, y [[ʾĂdoniyyāh]] ya se hace aclamar. Es Nāthān quien prepara el plan con [[Bat-Shevaʿ|Bath-Shèvaʿ]], quien entra a ver al rey en el momento justo, y quien ==unge a [[Shelomoh|Shəlomoh]] con [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] el **kohén**== en la fuente del [[Gīḥōn]] (*1 Reyes* 1:11-45). El **nāvīʾ** que había dicho no a una casa de piedra ==hace al rey que la construirá==.
 
 ## Tres títulos en un versículo
 
@@ -45,7 +45,7 @@ El título del *Salmo* 51 lo nombra otra vez: ==cuando Nāthān el **nāvīʾ** 
 
 ## Los otros Nāthān
 
-Un hijo de [[Dāwid]], nacido en [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 5:14). Es por él, ==y no por [[Shelomoh|Shəlomoh]]==, por donde pasa el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en Lūqās (*Lucas* 3:31), que escribe *Natham*. Las listas nombran a otros más. Nada los une al **nāvīʾ**.
+Un hijo de [[Dāwid]], nacido en [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 5:14). Es por él, ==y no por [[Shelomoh|Shəlomoh]]==, por donde pasa el linaje de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Loukas|Lūqās]] (*Lucas* 3:31), que escribe *Natham*. Las listas nombran a otros más. Nada los une al **nāvīʾ**.
 
 ## Ver también
 

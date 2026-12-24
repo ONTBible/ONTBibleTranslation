@@ -9,7 +9,7 @@
 - *u*: como en «luna».
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīhūd* / אֱלִיהוּד | *Elioud* / Ἐλιούδ). El texto solo tiene la forma griega. Se reconocen en ella dos palabras hebreas: **ʾÉl**, Dios, y *hōd*, la majestad.
 
@@ -17,7 +17,7 @@
 
 Este nombre no está escrito en ninguna parte en los libros hebreos de la Biblia. Solo se lee en *Mateo*, que coloca a ʾĔlīhūd entre [[Akheim]], su padre, y [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], su hijo (*Mateo* 1:14-15).
 
-Después de él vienen todavía ʾÈlʿāzāř, Mattān y Yaʿăqov. Luego la lista llega a [[Yosef-epoux-de-Miryam|Yōséf]], y se vuelve a encontrar por fin a alguien cuya historia se cuenta.
+Después de él vienen todavía [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], [[Mattan-fils-d-ʾElʿazar|Mattān]] y [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]. Luego la lista llega a [[Yosef-epoux-de-Miryam|Yōséf]], y se vuelve a encontrar por fin a alguien cuya historia se cuenta.
 
 ## Ver también
 

@@ -6,13 +6,13 @@
 
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Kislōn* / כִּסְלוֹן). The meaning of this name is not certain.
 
 ## Father of the leader of Binyāmin
 
-Kislōn appears in a list of ten men, at the end of the years in the desert. They are to divide Kənaʿan among the tribes, with the **kohén** ʾÈlʿāzāř and Yəhōshuaʿ. The one for [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is called [[ʾElidad|ʾĔlīdād]], and Kislōn is his father (*Numbers* 34:21).
+Kislōn appears in a list of ten men, at the end of the years in the desert. They are to divide [[Kenaʿan|Kənaʿan]] among the tribes, with the **kohén** [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]] and [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. The one for [[Binyamin|Binyāmin]] is called [[ʾElidad|ʾĔlīdād]], and Kislōn is his father (*Numbers* 34:21).
 
 Of Kislōn, we know nothing more. His son is to enter the land. He himself was probably one of those who died on the way, like almost all the men of his age (*Numbers* 26:65).
 

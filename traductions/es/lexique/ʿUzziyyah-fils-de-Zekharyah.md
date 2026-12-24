@@ -9,13 +9,13 @@
 - *h*: al final de la palabra, no se oye.
 - *zz*: uno se detiene un instante en la letra. La *z* zumba, como en el inglés *zoo*.
 
-## El shém
+## El **Shém**
 
 (*ʿUzziyyāh* / עֻזִּיָּה) significa «mi fuerza es **YHWH**».
 
 ## El padre del que se instala
 
-El hijo de ʿUzziyyāh, [[ʿAtayah|ʿĂthāyāh]], viene a vivir a Yəřūshālayim después del regreso de Bāvèl. El texto no dice si ʿUzziyyāh vivía ya allí, ni siquiera si estaba todavía vivo (*Nehemías* 11:4). Da solamente su lugar: el primero de los cinco antepasados nombrados, en la tribu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Un **mèlèkh** de Yəhūdāh, un rey, había llevado el mismo nombre, tres siglos antes.
+El hijo de ʿUzziyyāh, [[ʿAtayah|ʿĂthāyāh]], viene a vivir a [[Yerushalayim|Yəřūshālayim]] después del regreso de [[Bavel|Bāvèl]]. El texto no dice si ʿUzziyyāh vivía ya allí, ni siquiera si estaba todavía vivo (*Nehemías* 11:4). Da solamente su lugar: el primero de los cinco antepasados nombrados, en la tribu de [[Yehudah|Yəhūdāh]]. Un **mèlèkh** de [[Yehudah|Yəhūdāh]], un rey, había llevado el mismo nombre, tres siglos antes.
 
 ## Ver también
 

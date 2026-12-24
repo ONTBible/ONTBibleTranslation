@@ -10,13 +10,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāhū* / שְׁמַעְיָהוּ) significa «Yāhū ha oído», de *shāmaʿ*, oír. Yāhū es una forma corta de **YHWH**.
 
 ## Un don venido de los jefes
 
-Para la fiesta de *pèsaḥ* de Yoʾshiyyāhū, todo el mundo da. El rey da al pueblo, los jefes del Templo dan a los **kohănīm**, los jefes de los Ləwiyyim a los Ləwiyyim. Shəmaʿyāhū es de estos últimos. Es nombrado el segundo, justo después de su hermano [[Konanyahu|Kōnanyāhū]] y antes de [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Crónicas* 35:9).
+Para la fiesta de *pèsaḥ* de [[Yoʾshiyyahu|Yoʾshiyyāhū]], todo el mundo da. El rey da al pueblo, los jefes del Templo dan a los **kohănīm**, los jefes de los [[Lewi|Ləwiyyim]] a los [[Lewi|Ləwiyyim]]. Shəmaʿyāhū es de estos últimos. Es nombrado el segundo, justo después de su hermano [[Konanyahu|Kōnanyāhū]] y antes de [[Netanʾel-frere-de-Konanyahu|Nəthanʾél]] (*2 Crónicas* 35:9).
 
 ## El mismo nombre
 

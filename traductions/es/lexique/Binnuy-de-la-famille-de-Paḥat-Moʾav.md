@@ -7,7 +7,7 @@
 - *u*: como en «luna».
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Binnūy* / בִּנּוּי) significa «construido», del verbo *bānāh*, construir.
 

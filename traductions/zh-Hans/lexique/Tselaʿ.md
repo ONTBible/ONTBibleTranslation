@@ -1,0 +1,35 @@
+# Tsélaʿ
+
+## 读音
+
+*TSÊ-laʿ*——重音在 *TSÊ*。
+
+- *ts*：一口气发出来，像拼音的 z（“杂”）。后面的 i 读“衣”。
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+
+## **Shém**（名字）
+
+（*Tsélaʿ* / צֵלַע）。这个词的意思是“肋骨”，也是“旁边”“侧面”。用在一个地方，也许是指山丘的一侧。
+
+## 家族的坟墓
+
+[[Shaʾul-fils-de-Qish|Shāʾūl]] 是 [[Yisraʾel|Yisřāʾél]] 的第一位 **mèlèkh**，第一位王，他和儿子 [[Yehonatan|Yəhōnāthān]] 一起阵亡了。他们的骨头葬在远离家乡的地方，在 [[Yarden|Yařdén]] 的另一边，在 [[Yavesh-Gilʿad|Yāvésh Gilʿād]]。
+
+[[Dawid|Dāwid]] 去把它们取回来。人们把他们葬“*在 [[Binyamin|Binyāmin]] 地的 Tsélāʿ，在他父亲 [[Qish|Qīsh]] 的坟墓里*”（*撒母耳记下* 21:14）。这位王就这样回到了自己家人中间。
+
+这座城也在 [[Binyamin|Binyāmin]] 的名单上（*约书亚记* 18:28）。那里的下一个词是 *hā-[[ʾElef|ʾÈlèf]]*。这是另一座城，还是同一个名字的后半截，我们不知道。这个地方还没有找到。
+
+## 另见
+
+安息在那里的人：[[Qish|Qīsh]]、[[Shaʾul-fils-de-Qish|Shāʾūl]]、[[Yehonatan|Yəhōnāthān]]。
+
+他们的骨头原先所在的地方：[[Yavesh-Gilʿad|Yāvésh Gilʿād]]。
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现两次：*约书亚记* 18:28 和 *撒母耳记下* 21:14。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 צֵלַע 条。
+
+## Source
+
+6762 · צֵלַע

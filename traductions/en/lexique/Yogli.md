@@ -4,15 +4,15 @@
 
 *yohg-LEE* — the stress is on *LEE*.
 
-## The shém
+## The **Shém**
 
 (*Yoglī* / יׇגְלִי). The name perhaps means “taken far away”, like an exile.
 
 ## A father's name
 
-Yoglī is from the tribe of Dān. We know him from a single sentence, the one that designates his son: “*for the tribe of the sons of Dān, a leader: [[Buqqi-fils-de-Yogli|Buqqī]], son of Yoglī*” (*Numbers* 34:22).
+Yoglī is from the tribe of [[Dan|Dān]]. We know him from a single sentence, the one that designates his son: “*for the tribe of the sons of [[Dan|Dān]], a leader: [[Buqqi-fils-de-Yogli|Buqqī]], son of Yoglī*” (*Numbers* 34:22).
 
-This son is to take part in dividing up Kənaʿan. In such a list, the father's name serves to show which man is meant: another [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] lives in the family of the **kohănīm**.
+This son is to take part in dividing up [[Kenaʿan|Kənaʿan]]. In such a list, the father's name serves to show which man is meant: another [[Buqqi-fils-d-ʾAvishuaʿ|Buqqī]] lives in the family of the **kohănīm**.
 
 ## See also
 

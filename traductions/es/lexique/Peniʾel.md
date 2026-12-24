@@ -7,9 +7,9 @@
 - *pe*: una *e* brevísima, casi comida.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
-(*Pənīʾél* / פְּנִיאֵל) — *pəné*, ==la faz de==, y **ʾÉl**. ==Faz de ʾÉl.== Es [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] quien lo da, y el texto dice por qué: «*porque he visto a **ʾĔlohīm** faz a faz, y mi **nèfèsh** ha sido librada*» (*kī-řāʾīthī ʾĔlohīm pānīm ʾèl-pānīm wa-tinnātsél nafshī* / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי), *Génesis* 32:31 (32:30).
+(*Pənīʾél* / פְּנִיאֵל) — *pəné*, ==la faz de==, y **ʾÉl**. ==Faz de **ʾÉl**.== Es [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] quien lo da, y el texto dice por qué: «*porque he visto a **ʾĔlohīm** faz a faz, y mi **nèfèsh** ha sido librada*» (*kī-řāʾīthī ʾĔlohīm pānīm ʾèl-pānīm wa-tinnātsél nafshī* / כִּי־רָאִיתִי אֱלֹהִים פָּנִים אֶל־פָּנִים וַתִּנָּצֵל נַפְשִׁי), *Génesis* 32:31 (32:30).
 
 ==El texto escribe el nombre de dos maneras, a un versículo de distancia.== Cuando [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] lo da: *Pənīʾél*, con una *i*. En el versículo siguiente, cuando se marcha de allí: *Pənūʾél* (פְּנוּאֵל), con una *ū* — y es esta segunda forma la que guardan todos los demás libros. Es el mismo lugar.
 
@@ -17,9 +17,9 @@
 
 ## El vado, la noche, la mañana
 
-==El vado.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vuelve de casa de [[Lāvān]], y su hermano [[ʿÉsāw]] viene a su encuentro con cuatrocientos hombres. De noche, hace pasar el vado del Yabboq a sus dos **nāshīm**, a sus dos **shəfāḥōth**, a sus once hijos, a todo lo que tiene. «*Y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se quedó solo*», *Génesis* 32:25 (32:24).
+==El vado.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vuelve de casa de [[Lāvān]], y su hermano [[ʿÉsāw]] viene a su encuentro con cuatrocientos hombres. De noche, hace pasar el vado del [[Yabboq]] a sus dos **nāshīm**, a sus dos **shəfāḥōth**, a sus once hijos, a todo lo que tiene. «*Y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se quedó solo*», *Génesis* 32:25 (32:24).
 
-==La lucha.== «*Un **ʾīsh** luchó con él hasta que subió el alba.*» El verbo, *wa-yéʾāvéq*, suena como el nombre del torrente, *Yabboq*, y como el del hombre, *Yaʿăqov* — el texto los hace oír juntos.
+==La lucha.== «*Un **ʾīsh** luchó con él hasta que subió el alba.*» El verbo, *wa-yéʾāvéq*, suena como el nombre del torrente, [[Yabboq|Yabboq]], y como el del hombre, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — el texto los hace oír juntos.
 
 El **ʾīsh** no lo vence; toca la cadera de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que se disloca. Pide marcharse, porque sube el alba. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] responde: «*no te dejaré ir si no me has dotado*». Recibe otro **shém**, [[Yisřāʾél]]. Pide el suyo al **ʾīsh**, que se niega: «*¿por qué preguntas mi **shém**?*» — y lo dota allí.
 
@@ -31,7 +31,7 @@ El **ʾīsh** no lo vence; toca la cadera de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿă
 
 ## La ciudad que guarda el nombre
 
-El lugar se convierte en una ciudad al oriente del [[Yařdén]], con una torre. Sus hombres niegan pan a los soldados agotados de [[Gidʿōn]]; él vuelve, derriba la torre y mata a los hombres de la ciudad (*Jueces* 8:8-9, 17). Más tarde, [[Yarovʿam|Yāřovʿām]] la reconstruye (*1 Reyes* 12:25). En esos libros se llama siempre *Pənūʾél*. ==No se sabe con certeza dónde estaba==: el texto la sitúa a orillas del Yabboq, y los estudiosos han propuesto varias colinas.
+El lugar se convierte en una ciudad al oriente del [[Yařdén]], con una torre. Sus hombres niegan pan a los soldados agotados de [[Gidʿōn]]; él vuelve, derriba la torre y mata a los hombres de la ciudad (*Jueces* 8:8-9, 17). Más tarde, [[Yarovʿam|Yāřovʿām]] la reconstruye (*1 Reyes* 12:25). En esos libros se llama siempre *Pənūʾél*. ==No se sabe con certeza dónde estaba==: el texto la sitúa a orillas del [[Yabboq]], y los estudiosos han propuesto varias colinas.
 
 ## Ver también
 

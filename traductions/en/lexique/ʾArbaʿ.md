@@ -8,19 +8,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾAřbaʿ* / אַרְבַּע). It is the same word as the number “four”.
 
 ## The greatest of the ʿĂnāqīm
 
-Before it was called Ḥèvřōn, the city was named Qiřyath ʾAřbaʿ, “the city of ʾAřbaʿ”. The text says why: ʾAřbaʿ was “*the greatest man among the ʿĂnāqīm*” (*Joshua* 14:15).
+Before it was called [[Ḥevron|Ḥèvřōn]], the city was named [[Ḥevron|Qiřyath ʾAřbaʿ]], “the city of ʾAřbaʿ”. The text says why: ʾAřbaʿ was “*the greatest man among the [[ʿAnaqim|ʿĂnāqīm]]*” (*Joshua* 14:15).
 
-The ʿĂnāqīm descend from his son, [[ʿAnaq|ʿĂnāq]]. They were so tall that the men sent by Moshèh had felt like grasshoppers in front of them (*Numbers* 13:33).
+The [[ʿAnaqim|ʿĂnāqīm]] descend from his son, [[ʿAnaq|ʿĂnāq]]. They were so tall that the men sent by [[Mosheh|Moshèh]] had felt like grasshoppers in front of them (*Numbers* 13:33).
 
 ## The city changes hands
 
-[[Kalev|Kālév]] was one of those who had been sent, and he had not been afraid. At eighty-five, he asks for precisely this mountain (*Joshua* 14:10-12). He drives out of it three descendants of ʿĂnāq (*Joshua* 15:14). The city will then be given to the **kohănīm**, the sons of ʾAhăřon, and Kālév will keep the fields around it (*Joshua* 21:11-12).
+[[Kalev|Kālév]] was one of those who had been sent, and he had not been afraid. At eighty-five, he asks for precisely this mountain (*Joshua* 14:10-12). He drives out of it three descendants of [[ʿAnaq|ʿĂnāq]] (*Joshua* 15:14). The city will then be given to the **kohănīm**, the sons of [[ʾAharon|ʾAhăřon]], and [[Kalev|Kālév]] will keep the fields around it (*Joshua* 21:11-12).
 
 ## A man or a number?
 

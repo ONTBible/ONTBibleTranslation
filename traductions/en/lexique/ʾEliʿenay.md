@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʿénay* / אֱלִיעֵינַי). It is probably a short form of ʾÈlyōʿénay, “toward **YHWH** are my eyes”.
 
 ## The fourth son
 
-ʾĔlīʿénay is one of the nine sons of [[Shimʿi-pere-de-Yaqim|Shimʿī]], in the tribe of Binyāmin (*1 Chronicles* 8:20). The long form of his name is borne by several men, two of whom married foreign women after the return from Bāvèl (*Ezra* 10:22 and 10:27). The short form is his alone. The list names him between [[Zavdi-fils-de-Shimʿi|Zavdī]] and Tsilləthay, and moves on.
+ʾĔlīʿénay is one of the nine sons of [[Shimʿi-pere-de-Yaqim|Shimʿī]], in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:20). The long form of his name is borne by several men, two of whom married foreign women after the return from [[Bavel|Bāvèl]] (*Ezra* 10:22 and 10:27). The short form is his alone. The list names him between [[Zavdi-fils-de-Shimʿi|Zavdī]] and [[Tsilletay-fils-de-Shimʿi|Tsilləthay]], and moves on.
 
 ## See also
 

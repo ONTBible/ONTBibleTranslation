@@ -7,13 +7,13 @@
 - *tuh*: a very short *uh*, almost swallowed.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattənay* / מַתְּנַי) is a short form of *Mattanyāh*, “gift of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Following Yōyāřīv
 
-[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] was among the leaders of the **kohănīm** who came back with Zəřubbāvèl. Under the high **kohén** Yōyāqīm, Mattənay leads his family (*Nehemiah* 12:19). This house had a place of honor: when lots had been drawn for the order of service, in the time of Dāwid, its name had come out first (*1 Chronicles* 24:7). The next family, that of [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], has [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] as its leader at that time.
+[[Yoyariv-chef-de-famille-de-kohanim|Yōyāřīv]] was among the leaders of the **kohănīm** who came back with [[Zerubbavel|Zəřubbāvèl]]. Under the high **kohén** [[Yoyaqim|Yōyāqīm]], Mattənay leads his family (*Nehemiah* 12:19). This house had a place of honor: when lots had been drawn for the order of service, in the time of [[Dawid|Dāwid]], its name had come out first (*1 Chronicles* 24:7). The next family, that of [[Yedaʿyah-fils-de-Yoyariv|Yədaʿyāh]], has [[ʿUzzi-de-la-famille-de-Yedaʿyah|ʿUzzī]] as its leader at that time.
 
 ## The same name
 

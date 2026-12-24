@@ -7,15 +7,15 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *e* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yāshén* / יָשֵׁן). En hebreo, *yāshén* significa «dormido».
 
 ## Hijos sin nombre
 
-En la lista de los Treinta, los escogidos de Dāwid, se lee de pronto «*los hijos de Yāshén*» (*2 Samuel* 23:32). La frase no dice ni cuántos son, ni cómo se llaman. La palabra siguiente es [[Yonatan-le-Harari|Yōnāthān]], que tiene otro padre.
+En la lista de los Treinta, los escogidos de [[Dawid|Dāwid]], se lee de pronto «*los hijos de Yāshén*» (*2 Samuel* 23:32). La frase no dice ni cuántos son, ni cómo se llaman. La palabra siguiente es [[Yonatan-le-Harari|Yōnāthān]], que tiene otro padre.
 
-La otra lista escribe «*los hijos de Hāshém el Gizōnī*» (*1 Crónicas* 11:34). Yāshén y Hāshém designan probablemente al mismo hombre. La palabra «hijos» pudo añadirse por error: Yāshén sería entonces él mismo el combatiente.
+La otra lista escribe «*los hijos de Hāshém el [[Gizoni|Gizōnī]]*» (*1 Crónicas* 11:34). Yāshén y Hāshém designan probablemente al mismo hombre. La palabra «hijos» pudo añadirse por error: Yāshén sería entonces él mismo el combatiente.
 
 ## Cómo lo sabemos
 

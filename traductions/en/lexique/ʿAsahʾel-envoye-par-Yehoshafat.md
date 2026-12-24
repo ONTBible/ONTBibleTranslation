@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsāhʾél* / עֲשָׂהאֵל) means “**ʾÉl** has made”. **ʾÉl** is the name of God in the singular.
 
 ## The fourth from Léwī
 
-With the officials of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], nine men of [[Lewi-fils-de-Yaʿaqov|Léwī]] set out. ʿĂsāhʾél is the fourth (*2 Chronicles* 17:8). Usually, these men sing, keep the gates or help at the sanctuary of Yəřūshālayim. This time, they take to the road and teach the people where they live. A better-known ʿĂsāhʾél, a nephew of Dāwid, ran as fast as a gazelle (*2 Samuel* 2:18). The two have only the name in common.
+With the officials of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]], nine men of [[Lewi|Léwī]] set out. ʿĂsāhʾél is the fourth (*2 Chronicles* 17:8). Usually, these men sing, keep the gates or help at the sanctuary of [[Yerushalayim|Yəřūshālayim]]. This time, they take to the road and teach the people where they live. A better-known ʿĂsāhʾél, a nephew of [[Dawid|Dāwid]], ran as fast as a gazelle (*2 Samuel* 2:18). The two have only the name in common.
 
 ## The same name
 

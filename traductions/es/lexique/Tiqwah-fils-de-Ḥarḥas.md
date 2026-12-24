@@ -8,7 +8,7 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Tiqwāh* / תִּקְוָה). El nombre significa «esperanza», lo que se espera.
 

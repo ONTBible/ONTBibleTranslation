@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīfèlèt* / אֱלִיפֶלֶט) significa «**ʾÉl** es liberación». **ʾÉl** es un nombre de Dios.
 
 ## Los últimos de su familia
 
-Para la familia de [[ʾAdoniqam|ʾĂdonīqām]], la lista añade una palabra: estos son «*los últimos*» (*Esdras* 8:13). Los demás, 666 hombres, habían salido de Bāvèl en el primer regreso. Quedaba este grupo.
+Para la familia de [[ʾAdoniqam|ʾĂdonīqām]], la lista añade una palabra: estos son «*los últimos*» (*Esdras* 8:13). Los demás, 666 hombres, habían salido de [[Bavel|Bāvèl]] en el primer regreso. Quedaba este grupo.
 
 ʾĔlīfèlèt es el primero de sus tres jefes. Conduce a sesenta hombres con [[Yeʿiʾel-de-la-famille-d-ʾAdoniqam|Yəʿīʾél]] y [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]].
 

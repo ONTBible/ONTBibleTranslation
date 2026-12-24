@@ -8,7 +8,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*Yəřīvay* / יְרִיבַי) comes from the verb *řīv*, to quarrel, to defend one's cause.
 
@@ -16,7 +16,7 @@
 
 The father of Yəřīvay is called [[ʾElnaʿam|ʾÈlnāʿam]], “God is gentleness”. The son has a name of quarrel. The verse puts them side by side without a word of explanation (*1 Chronicles* 11:46).
 
-Yəřīvay and his brother [[Yoshawyah|Yōshawyāh]] fight for Dāwid. They are among the sixteen strong men whom only *1 Chronicles* has kept, at the end of the list. None of their battles is told.
+Yəřīvay and his brother [[Yoshawyah|Yōshawyāh]] fight for [[Dawid|Dāwid]]. They are among the sixteen strong men whom only *1 Chronicles* has kept, at the end of the list. None of their battles is told.
 
 ## See also
 

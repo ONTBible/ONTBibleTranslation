@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Baʿănāʾ* / בַּעֲנָא). El nombre significa «hijo de la angustia».
 
 ## Las ciudades del gran valle
 
-Baʿănāʾ es el quinto de los doce administradores de [[Shelomoh|Shəlomoh]]. Su territorio está descrito con cuidado: Taʿnakh, Məgiddō, todo Béth Shəʾān por debajo de Yizřəʿèʾl, y todavía hasta ʾĀvél Məḥōlāh (*1 Reyes* 4:12).
+Baʿănāʾ es el quinto de los doce administradores de [[Shelomoh|Shəlomoh]]. Su territorio está descrito con cuidado: [[Taʿnakh]], [[Megiddo|Məgiddō]], todo [[Bet-Sheʾan|Béth Shəʾān]] por debajo de [[Yizreʿeʾl|Yizřəʿèʾl]], y todavía hasta [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]] (*1 Reyes* 4:12).
 
-Su padre se llama [[ʾAḥilud|ʾĂḥīlūd]]. Unas líneas más arriba, otro hijo de ʾĂḥīlūd tiene un cargo en la corte: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], el que lleva los anales (*1 Reyes* 4:3). Los dos hombres son, pues, probablemente hermanos.
+Su padre se llama [[ʾAḥilud|ʾĂḥīlūd]]. Unas líneas más arriba, otro hijo de [[ʾAḥilud|ʾĂḥīlūd]] tiene un cargo en la corte: [[Yehoshafat-fils-d-ʾAḥilud|Yəhōshāfāt]], el que lleva los anales (*1 Reyes* 4:3). Los dos hombres son, pues, probablemente hermanos.
 
 ## Ver también
 

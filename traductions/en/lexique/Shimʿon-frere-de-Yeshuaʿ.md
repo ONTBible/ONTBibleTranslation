@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Shimʿōn* / שִׁמְעוֹן | *Simōn* / Σίμων). The Greek transcribes a Hebrew name, taken from the verb *shāmaʿ*, to hear.
 
 ## Named by astonished neighbors
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comes back to the town where he grew up and speaks in the synagogue. The people cannot get over it. Where does he get this wisdom? They know his family: his mother [[Miryam-mère-de-Yeshuaʿ|Miřyām]], “*and his brothers, Yaʿăqov, Yōséf, Shimʿōn and Yəhūdāh*” (*Matthew* 13:55).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comes back to the town where he grew up and speaks in the synagogue. The people cannot get over it. Where does he get this wisdom? They know his family: his mother [[Miryam-mère-de-Yeshuaʿ|Miřyām]], “*and his brothers, [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yose-frere-de-Yeshuaʿ|Yōséf]], Shimʿōn and [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]]*” (*Matthew* 13:55).
 
 *Mark* gives the same four brothers, and puts Shimʿōn last (*Mark* 6:3). Sisters are mentioned too, without their names. This is all we know of this Shimʿōn. No other passage speaks of him by name.
 
@@ -23,7 +23,7 @@
 
 House: [[Miryam-mère-de-Yeshuaʿ|Miřyām]], the mother.
 
-Brothers: [[Yeshuaʿ-de-Natsrat|ʿImmānūʾél]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yose-frere-de-Yeshuaʿ|Yōsé]] and [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
+Brothers: [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], [[Yose-frere-de-Yeshuaʿ|Yōsé]] and [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]].
 
 ## The same name
 

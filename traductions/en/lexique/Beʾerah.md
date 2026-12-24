@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Bəʾéřāh* / בְּאֵרָה). We do not know what this name means.
 
 ## A leader taken into exile
 
-Bəʾéřāh is the leader of the tribe of [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. It lives east of the Yařdén, on the side from which the armies of ʾAshshūř arrive. The **mèlèkh** [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] invades the country and takes him away (*1 Chronicles* 5:6).
+Bəʾéřāh is the leader of the tribe of [[Reʾuven|Řəʾūvén]]. It lives east of the [[Yarden|Yařdén]], on the side from which the armies of [[ʾAssur|ʾAshshūř]] arrive. The **mèlèkh** [[Tiglat-Pilʾeser|Tiglath Pilʾèsèř]] invades the country and takes him away (*1 Chronicles* 5:6).
 
-==He does not leave alone.== The tribes of Řəʾūvén and Gād, and half of the tribe of Mənashshèh, are deported far from home, as far as the river of Gōzān. The book adds that they are still there “*to this day*” (*1 Chronicles* 5:26).
+==He does not leave alone.== The tribes of [[Reʾuven|Řəʾūvén]] and [[Gad-fils-de-Yaʿaqov|Gād]], and half of the tribe of [[Menashsheh|Mənashshèh]], are deported far from home, as far as the river of [[Gozan|Gōzān]]. The book adds that they are still there “*to this day*” (*1 Chronicles* 5:26).
 
 ## See also
 

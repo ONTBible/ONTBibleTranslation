@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Řəʿélāyāh* / רְעֵלָיָה) may mean “Yāh has made tremble”. Yāh is a short form of **YHWH**.
 
 ## One letter's difference
 
-In *Ezra*, the fifth man of the group that brings the people back from Bāvèl is called Řəʿélāyāh (*Ezra* 2:2). *Nehemiah* copies the same list, and in the same place we read Řaʿamyāh (*Nehemiah* 7:7). A single letter has changed, a ל become מ. It is probably the same man, and one of the two copies made a mistake. The text does not let us know which.
+In *Ezra*, the fifth man of the group that brings the people back from [[Bavel|Bāvèl]] is called Řəʿélāyāh (*Ezra* 2:2). *Nehemiah* copies the same list, and in the same place we read Řaʿamyāh (*Nehemiah* 7:7). A single letter has changed, a ל become מ. It is probably the same man, and one of the two copies made a mistake. The text does not let us know which.
 
 ## How we know this
 

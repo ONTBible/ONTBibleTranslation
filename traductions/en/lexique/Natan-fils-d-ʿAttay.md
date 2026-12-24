@@ -7,15 +7,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Nāthān* / נָתָן). The name means “he has given”.
 
 ## He has given, and then again
 
-Nāthān is the grandson of the servant Yařḥāʿ. His father is [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], his son [[Zavad-fils-de-Natan|Zāvād]] (*1 Chronicles* 2:36).
+Nāthān is the grandson of the servant [[Yarḥaʿ|Yařḥāʿ]]. His father is [[ʿAttay-fils-de-Yarḥaʿ|ʿAttay]], his son [[Zavad-fils-de-Natan|Zāvād]] (*1 Chronicles* 2:36).
 
-The names of the father and the son answer each other. Nāthān means “he has given”. Zāvād means the same thing, with another verb. In a family that had nearly died out for lack of a boy, it is easy to understand giving thanks for a child. The text itself does not comment on these names.
+The names of the father and the son answer each other. Nāthān means “he has given”. [[Zavad-fils-de-Natan|Zāvād]] means the same thing, with another verb. In a family that had nearly died out for lack of a boy, it is easy to understand giving thanks for a child. The text itself does not comment on these names.
 
 ## See also
 

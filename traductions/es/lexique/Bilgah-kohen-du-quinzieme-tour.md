@@ -6,13 +6,13 @@
 
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Bilgāh* / בִּלְגָּה) significa «alegría», el aire claro de quien recobra la sonrisa.
 
 ## El turno decimoquinto
 
-Bilgāh es **kohén**. Cuando se echan a suertes los veinticuatro grupos, el suyo sale el decimoquinto (*1 Crónicas* 24:14). Eso le da su lugar en el año: su grupo entra en servicio cuando el decimocuarto sale de él. El relevo se hace de un shabbath a otro (*2 Crónicas* 23:8). El nombre vuelve después del exilio. Un [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] está entre los jefes de los **kohănīm** que volvieron de Bāvèl (*Nehemías* 12:5).
+Bilgāh es **kohén**. Cuando se echan a suertes los veinticuatro grupos, el suyo sale el decimoquinto (*1 Crónicas* 24:14). Eso le da su lugar en el año: su grupo entra en servicio cuando el decimocuarto sale de él. El relevo se hace de un shabbath a otro (*2 Crónicas* 23:8). El nombre vuelve después del exilio. Un [[Bilgah-revenu-avec-Zerubbavel|Bilgāh]] está entre los jefes de los **kohănīm** que volvieron de [[Bavel|Bāvèl]] (*Nehemías* 12:5).
 
 ## El mismo nombre
 

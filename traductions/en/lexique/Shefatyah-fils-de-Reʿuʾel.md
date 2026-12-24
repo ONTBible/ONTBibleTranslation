@@ -8,13 +8,13 @@
 - *shuh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāh* / שְׁפַטְיָה). The name means “Yāh has judged”, in the sense of giving someone justice. *Yāh* is a short form of **YHWH**.
 
 ## A father in the list of the return
 
-Shəfatyāh is the father of [[Meshullam-fils-de-Shefatyah|Məshullām]], a leader of a family of Binyāmin in Yəřūshālayim (*1 Chronicles* 9:8). Dāwid had already given this name to [[Shefatyah-fils-de-Dawid|one of his sons]], born at Ḥèvřōn (*2 Samuel* 3:4). In the parallel list, a family of Yəhūdāh also counts [[Shefatyah-fils-de-Mahalalʾel|a Shəfatyāh]] among its ancestors (*Nehemiah* 11:4).
+Shəfatyāh is the father of [[Meshullam-fils-de-Shefatyah|Məshullām]], a leader of a family of [[Binyamin|Binyāmin]] in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 9:8). [[Dawid|Dāwid]] had already given this name to [[Shefatyah-fils-de-Dawid|one of his sons]], born at [[Ḥevron|Ḥèvřōn]] (*2 Samuel* 3:4). In the parallel list, a family of [[Yehudah|Yəhūdāh]] also counts [[Shefatyah-fils-de-Mahalalʾel|a Shəfatyāh]] among its ancestors (*Nehemiah* 11:4).
 
 ## See also
 

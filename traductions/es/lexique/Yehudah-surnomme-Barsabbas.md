@@ -8,19 +8,19 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). Es el nombre hebreo Yəhūdāh, escrito a la griega. Léʾāh se lo había dado a su hijo diciendo: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35). A este hombre lo apodan Barsabbas. *Bar* significa «hijo» en arameo; el sentido del resto se discute.
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). Es el nombre hebreo Yəhūdāh, escrito a la griega. [[Leʾah|Léʾāh]] se lo había dado a su hijo diciendo: «*Esta vez, alabaré a **YHWH***» (*Génesis* 29:35). A este hombre lo apodan Barsabbas. *Bar* significa «hijo» en arameo; el sentido del resto se discute.
 
 ## Una carta que llevar
 
-¿Hace falta que los discípulos venidos de los **gōyim**, los otros pueblos, reciban la **mīlāh**, el signo inciso en la carne? En Yəřūshālayim, se responde que no, y se pone por escrito. Hacen falta hombres de confianza para llevar la carta a Antiokheia. Eligen a Yəhūdāh y a [[Silas]], «*hombres que conducen a los hermanos*» (*Hechos de los Apóstoles* 15:22). [[Barnabas]] y Shāʾūl hacen el camino con ellos.
+¿Hace falta que los discípulos venidos de los **gōyim**, los otros pueblos, reciban la **mīlāh**, el signo inciso en la carne? En [[Yerushalayim|Yəřūshālayim]], se responde que no, y se pone por escrito. Hacen falta hombres de confianza para llevar la carta a [[Antiokheia-de-Syrie|Antiokheia]]. Eligen a Yəhūdāh y a [[Silas]], «*hombres que conducen a los hermanos*» (*Hechos de los Apóstoles* 15:22). [[Barnabas]] y [[Shaʾul-de-Tarsos|Shāʾūl]] hacen el camino con ellos.
 
 ## Más que mensajeros
 
 La carta lo dice: estos dos hombres repetirán de viva voz lo que está escrito (*Hechos de los Apóstoles* 15:27). Así, nadie podrá creer que es falsa.
 
-En Antiokheia, leen la carta y se alegran. Yəhūdāh y Silas son también **nəvīʾīm**, portadores de la palabra de **ʾĔlohīm**. Les hablan largamente a los hermanos y los fortalecen (*Hechos de los Apóstoles* 15:32). Se quedan algún tiempo, y luego los dejan partir en **shālōm**. Después de eso, ya no se oye hablar de Yəhūdāh.
+En [[Antiokheia-de-Syrie|Antiokheia]], leen la carta y se alegran. Yəhūdāh y [[Silas]] son también **nəvīʾīm**, portadores de la palabra de **ʾĔlohīm**. Les hablan largamente a los hermanos y los fortalecen (*Hechos de los Apóstoles* 15:32). Se quedan algún tiempo, y luego los dejan partir en **shālōm**. Después de eso, ya no se oye hablar de Yəhūdāh.
 
 ## El mismo nombre
 

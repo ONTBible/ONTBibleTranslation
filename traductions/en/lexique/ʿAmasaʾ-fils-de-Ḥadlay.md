@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
-(*ʿĂmāsāʾ* / עֲמָשָׂא) is linked to *ʿāmas*, to carry a load. It may mean “burden”.
+(*ʿĂmāsāʾ* / עֲמָשָׂא) is often compared with *ʿāmas*, to carry a load. It would then mean “burden”. But that verb is written with a different letter. The meaning is not certain.
 
 ## The fourth to stand up
 
-Soldiers arrive at Shoməřōn with a crowd of prisoners taken in Yəhūdāh. Four leaders of ʾÈfřayim stand up to bar their way. ʿĂmāsāʾ is named last (*2 Chronicles* 28:12). Their order is clear: “*You will not bring the captives in here*” (*2 Chronicles* 28:13). The soldiers obey. [[ʿAmasaʾ|Another ʿĂmāsāʾ]], much earlier, commanded the army in revolt against Dāwid (*2 Samuel* 17:25).
+Soldiers arrive at [[Shomron|Shoməřōn]] with a crowd of prisoners taken in [[Yehudah|Yəhūdāh]]. Four leaders of [[ʾEfrayim|ʾÈfřayim]] stand up to bar their way. ʿĂmāsāʾ is named last (*2 Chronicles* 28:12). Their order is clear: “*You will not bring the captives in here*” (*2 Chronicles* 28:13). The soldiers obey. [[ʿAmasaʾ|Another ʿĂmāsāʾ]], much earlier, commanded the army in revolt against [[Dawid|Dāwid]] (*2 Samuel* 17:25).
 
 ## See also
 

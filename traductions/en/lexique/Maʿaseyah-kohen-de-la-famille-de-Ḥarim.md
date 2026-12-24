@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of Yāh”. Yāh is a short form of **YHWH**.
 
 ## At the head of five names
 
-The family of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] is one of the four great families of **kohănīm** that came back from Bāvèl. It then numbered 1,017 men (*Ezra* 2:39). In the time of ʿÈzřāʾ, five of them are married to foreign women. Maʿăséyāh is named first, before [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] (*Ezra* 10:21).
+The family of [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] is one of the four great families of **kohănīm** that came back from [[Bavel|Bāvèl]]. It then numbered 1,017 men (*Ezra* 2:39). In the time of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], five of them are married to foreign women. Maʿăséyāh is named first, before [[ʾEliyyah-kohen-de-la-famille-de-Ḥarim|ʾÉliyyāh]] (*Ezra* 10:21).
 
 The text speaks only of the men. It gives neither the names of the women nor their country.
 

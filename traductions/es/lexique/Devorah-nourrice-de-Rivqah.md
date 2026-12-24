@@ -9,7 +9,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Dəvořāh* / דְּבֹרָה). «Abeja».
 
@@ -17,7 +17,7 @@
 
 Cuando [[Rivqah|Řivqāh]] dejó a su familia para casarse, su nodriza partió con ella (*Génesis* 24:59). El texto no la nombraba. Se conoce su nombre el día de su muerte, mucho más tarde: Dəvořāh.
 
-Viaja entonces con Yaʿăqov, el hijo de Řivqāh. La Biblia no explica cómo se unió a él. La entierran cerca de Béth ʾÉl, bajo un gran árbol, y a ese árbol lo llaman ʾAllōn Bākhūth, «roble de los llantos» (*Génesis* 35:8). A una nodriza, pues, la lloraron tanto que un lugar conserva su nombre.
+Viaja entonces con [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el hijo de [[Rivqah|Řivqāh]]. La Biblia no explica cómo se unió a él. La entierran cerca de [[Bet-ʾEl|Béth ʾÉl]], bajo un gran árbol, y a ese árbol lo llaman [[ʾAllon-Bakhut|ʾAllōn Bākhūth]], «roble de los llantos» (*Génesis* 35:8). A una nodriza, pues, la lloraron tanto que un lugar conserva su nombre.
 
 ## El mismo nombre
 

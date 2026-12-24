@@ -7,13 +7,13 @@
 - *g*: always hard, as in “garden”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Filologos* / Φιλόλογος). The name is Greek: *filos*, the one who loves, and *logos*, the word. It means “the one who loves words”, and was said of an educated man.
 
 ## The first of his group
 
-Filologos is named at the head of a group in Rōmē, with [[Ioulia]] (*Romans* 16:15). Were they husband and wife? Many have thought so. Shāʾūl greets them together, without explaining the tie between them.
+Filologos is named at the head of a group in [[Rome|Rōmē]], with [[Ioulia]] (*Romans* 16:15). Were they husband and wife? Many have thought so. [[Shaʾul-de-Tarsos|Shāʾūl]] greets them together, without explaining the tie between them.
 
 Other people are with them. The verse does not say whether they met at his house. His trade is not given either: only the name brings books to mind.
 

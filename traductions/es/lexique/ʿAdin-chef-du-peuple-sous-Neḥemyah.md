@@ -7,13 +7,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *n*: se oye: se dice *i* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*ʿĀdīn* / עָדִין) es una palabra hebrea: alguien que ama el placer, la vida cómoda.
 
 ## Su parte de siclo
 
-ʿĀdīn es el undécimo de los jefes del pueblo que sellan el compromiso, después de [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] (*Nehemías* 10:17 (10:16)). Una familia [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] había seguido al mismo Bigway en la lista de la primera vuelta (*Esdras* 2:14-15).
+ʿĀdīn es el undécimo de los jefes del pueblo que sellan el compromiso, después de [[Bigway-chef-du-peuple-sous-Neḥemyah|Bigway]] (*Nehemías* 10:17 (10:16)). Una familia [[ʿAdin-ancêtre-d-une-famille-du-premier-retour|ʿĀdīn]] había seguido al mismo [[Bigway-ancêtre-d-une-famille-du-premier-retour|Bigway]] en la lista de la primera vuelta (*Esdras* 2:14-15).
 
 Estos jefes fijan un impuesto para el templo. Cada uno dará cada año un tercio de siclo, un pequeño peso de plata (*Nehemías* 10:33 (10:32)). Con eso se pagarán el pan, las ofrendas y el mantenimiento de la casa de Dios.
 

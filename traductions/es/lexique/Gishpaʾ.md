@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Gishpāʾ* / גִּשְׁפָּא). No se sabe qué significa este nombre. Nadie más lo lleva en la Biblia.
 
 ## En la colina de ʿOfèl
 
-En el santuario hay unos servidores a los que se llama los *nəthīnīm*, «los dados»: Dāwid y sus **sāřīm**, sus altos responsables, los habían dado a los Ləwiyyim para ayudarlos (*Esdras* 8:20). En tiempos de Nəḥèmyāh, viven en ʿOfèl, un barrio de Yəřūshālayim. Dos hombres están a su cabeza, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] y Gishpāʾ (*Nehemías* 11:21).
+En el santuario hay unos servidores a los que se llama los [[Netinim|nəthīnīm]], «los dados»: [[Dawid|Dāwid]] y sus **sāřīm**, sus altos responsables, los habían dado a los [[Lewi|Ləwiyyim]] para ayudarlos (*Esdras* 8:20). En tiempos de [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], viven en [[ʿOfel|ʿOfèl]], un barrio de [[Yerushalayim|Yəřūshālayim]]. Dos hombres están a su cabeza, [[Tsiḥaʾ-responsable-des-netinim|Tsīḥāʾ]] y Gishpāʾ (*Nehemías* 11:21).
 
 ## Cómo lo sabemos
 

@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿOvadyāh* / עֹבַדְיָה). El nombre significa «servidor de Yāh». Yāh es una forma corta de **YHWH**.
 
 ## Una generación, cuatro nombres vueltos hacia Dios
 
-ʿOvadyāh es el segundo hijo de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], en la tribu de Yissākhāř (*1 Crónicas* 7:3). Él y sus tres hermanos tienen todos un nombre donde se oye **YHWH** o **ʾÉl**, Dios. Su padre también.
+ʿOvadyāh es el segundo hijo de [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]], en la tribu de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:3). Él y sus tres hermanos tienen todos un nombre donde se oye **YHWH** o **ʾÉl**, Dios. Su padre también.
 
 Esos hermanos son jefes. Su tribu entera cuenta con 87 000 combatientes inscritos (*1 Crónicas* 7:5).
 

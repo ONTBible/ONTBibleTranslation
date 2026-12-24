@@ -7,9 +7,9 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
-(*ʿĂnāthōth* / עֲנָתוֹת). We do not know what this name means. It is also the name of a town near Yəřūshālayim, to the north: the town of Yiřməyāhū (*Jeremiah* 1:1).
+(*ʿĂnāthōth* / עֲנָתוֹת). We do not know what this name means. It is also the name of a town near [[Yerushalayim|Yəřūshālayim]], to the north: the town of [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 1:1).
 
 ## A man or a town?
 

@@ -7,15 +7,15 @@
 - *oo*: as in “moon”.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Mūshī* / מוּשִׁי). We do not know what this name means.
 
 ## Always the second
 
-Mūshī appears in ten verses, and always in a list. Most often, he comes just after his brother: “*The sons of Məřāřī: Maḥlī and Mūshī*” (*Exodus* 6:19). Their father [[Merari|Məřāřī]] is the third son of Léwī.
+Mūshī appears in ten verses, and always in a list. Most often, he comes just after his brother: “*The sons of [[Merari|Məřāřī]]: [[Maḥli-fils-de-Merari|Maḥlī]] and Mūshī*” (*Exodus* 6:19). Their father [[Merari|Məřāřī]] is the third son of [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
-The first of these lists interrupts a story. Moshèh must go back and speak to Pařʿoh, and he hesitates. The text then stops to introduce his family, the tribe of Léwī, with all its branches. Mūshī's is one of them.
+The first of these lists interrupts a story. [[Mosheh|Moshèh]] must go back and speak to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]], and he hesitates. The text then stops to introduce his family, the tribe of [[Lewi|Léwī]], with all its branches. Mūshī's is one of them.
 
 ## The pegs and the ropes
 
@@ -25,13 +25,13 @@ Their task is that of carpenters: the planks, the columns, the bases, and also t
 
 ## Drawn by lot
 
-In the time of Dāwid, three names are written down for Mūshī: [[Maḥli-fils-de-Mushi|Maḥlī]], who bears his uncle's name, then [[ʿEder-fils-de-Mushi|ʿÉdèř]] and Yəřīmōth (*1 Chronicles* 23:23).
+In the time of [[Dawid|Dāwid]], three names are written down for Mūshī: [[Maḥli-fils-de-Mushi|Maḥlī]], who bears his uncle's name, then [[ʿEder-fils-de-Mushi|ʿÉdèř]] and [[Yerimot-fils-de-Mushi|Yəřīmōth]] (*1 Chronicles* 23:23).
 
 To know who will serve and when, they draw lots before the **mèlèkh**. The first of a family is treated like the smallest of his brothers (*1 Chronicles* 24:30-31).
 
 ## A singer
 
-One of Mūshī's descendants sings before the tent of **YHWH**: this is ʾÉthān. Three men lead the singing at that time. Hémān is in the middle, ʾÉthān stands to his left. His line goes back from father to son as far as “*Maḥlī, son of Mūshī, son of Məřāřī, son of Léwī*” (*1 Chronicles* 6:32 (6:47)).
+One of Mūshī's descendants sings before the tent of **YHWH**: this is [[ʾEtan-fils-de-Qishi|ʾÉthān]]. Three men lead the singing at that time. [[Heman-le-chanteur|Hémān]] is in the middle, [[ʾEtan-fils-de-Qishi|ʾÉthān]] stands to his left. His line goes back from father to son as far as “[[Maḥli-fils-de-Mushi|Maḥlī]]*, son of Mūshī, son of [[Merari|Məřāřī]], son of [[Lewi-fils-de-Yaʿaqov|Léwī]]*” (*1 Chronicles* 6:32 (6:47)).
 
 ## See also
 

@@ -8,7 +8,7 @@
 - *h*: at the end of the word, it is silent.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yishshiyyāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Yishshiyyāh is the last of the sons of [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]]. When you count the sons, you find four. Yet the verse concludes: “*five, all of them leaders*” (*1 Chronicles* 7:3).
 
-Perhaps it counts the father with them: Yizřaḥyāh and his four sons make five. The text does not explain it. The family is of the tribe of Yissākhāř.
+Perhaps it counts the father with them: [[Yizraḥyah-fils-de-ʿUzzi|Yizřaḥyāh]] and his four sons make five. The text does not explain it. The family is of the tribe of [[Yissakhar|Yissākhāř]].
 
 ## See also
 

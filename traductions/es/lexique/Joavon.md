@@ -11,7 +11,7 @@
 
 [[ʾAvřāhām]] es un hombre joven, y su padre fabrica dioses. Para hacerle ver que esos dioses no valen nada, los compara entre sí, como se comparan mercancías.
 
-Arriba está [[Zucheus]], que es de oro. Justo al lado está ==Joavon, que es de plata==. Vale más que [[Barisat]], dice el joven, porque Barisat es solo de madera.
+Arriba está [[Zucheus]], que es de oro. Justo al lado está ==Joavon, que es de plata==. Vale más que [[Barisat]], dice el joven, porque [[Barisat]] es solo de madera.
 
 No se sabe nada más de él. No habla, no hace nada, y su nombre no vuelve.
 
@@ -25,7 +25,7 @@ También el nombre cambia de una copia a otra: *Joavon*, *Joauv*, *Joav*, *Jav*.
 
 ## El árbol de antes del dios
 
-En esas líneas, el joven mira a Barisat, y se acuerda del árbol. Antes de ser un dios, tenía raíces en la tierra. Era grande, era admirable, con sus ramas y sus flores.
+En esas líneas, el joven mira a [[Barisat]], y se acuerda del árbol. Antes de ser un dios, tenía raíces en la tierra. Era grande, era admirable, con sus ramas y sus flores.
 
 Luego lo cortaron con el hacha. «*Cayó de la altura al suelo, pasó de la grandeza a la pequeñez.*» Su savia se fue, y se secó.
 

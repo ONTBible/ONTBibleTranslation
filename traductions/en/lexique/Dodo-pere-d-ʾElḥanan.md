@@ -4,15 +4,15 @@
 
 *doh-DOH* — the stress is on *DOH*.
 
-## The shém
+## The **Shém**
 
 (*Dodō* / דֹּדוֹ). The name means “his beloved”.
 
 ## A father from Béth Lèḥèm
 
-[[ʾElḥanan-fils-de-Dodo|ʾÈlḥānān]], “*son of Dodō, from Béth Lèḥèm*”, is one of the Thirty, the elite troop of Dāwid (*2 Samuel* 23:24). Dodō is known only through him.
+[[ʾElḥanan-fils-de-Dodo|ʾÈlḥānān]], “*son of Dodō, from [[Beit-Leḥem|Béth Lèḥèm]]*”, is one of the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:24). Dodō is known only through him.
 
-Béth Lèḥèm is the town where Dāwid grew up. So Dodō was perhaps a neighbor of his family. In the same list, another father bears this name: [[Dodo-pere-d-ʾElʿazar|the father of ʾÈlʿāzāř]]. The two are from different clans.
+[[Beit-Leḥem|Béth Lèḥèm]] is the town where [[Dawid|Dāwid]] grew up. So Dodō was perhaps a neighbor of his family. In the same list, another father bears this name: [[Dodo-pere-d-ʾElʿazar|the father of ʾÈlʿāzāř]]. The two are from different clans.
 
 ## See also
 

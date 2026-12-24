@@ -9,13 +9,13 @@
 - *sh*: as in “ship”.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yaʿăřèshyāh* / יַעֲרֶשְׁיָה). The name ends with *Yāh*, the short form of **YHWH**. We do not know what the beginning means.
 
 ## The fourth son
 
-Yaʿăřèshyāh is a son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], with [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] and [[Zikhri-fils-de-Yeroḥam|Zikhřī]] in the same verse (*1 Chronicles* 8:27). The next sentence concludes this whole part: these men are heads of families, and they live in Yəřūshālayim (*1 Chronicles* 8:28). His name, long and rare, is written nowhere else.
+Yaʿăřèshyāh is a son of [[Yeroḥam-pere-de-Shamsheray|Yəřoḥām]], with [[ʾEliyyah-fils-de-Yeroḥam|ʾÉliyyāh]] and [[Zikhri-fils-de-Yeroḥam|Zikhřī]] in the same verse (*1 Chronicles* 8:27). The next sentence concludes this whole part: these men are heads of families, and they live in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28). His name, long and rare, is written nowhere else.
 
 ## See also
 

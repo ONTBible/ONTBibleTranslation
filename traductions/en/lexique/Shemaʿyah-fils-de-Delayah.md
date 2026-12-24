@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) means “Yāh has heard”. Yāh is a short form of **YHWH**.
 
 ## A paid warning
 
-The wall of Yəřūshālayim is almost finished. Nəḥèmyāh, the governor, goes into the house of Shəmaʿyāh, who is staying shut up at home. The text does not say why. Shəmaʿyāh suggests to him that they both hide deep inside the temple: “*at night, they are coming to kill you*” (*Nehemiah* 6:10).
+The wall of [[Yerushalayim|Yəřūshālayim]] is almost finished. [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], the governor, goes into the house of Shəmaʿyāh, who is staying shut up at home. The text does not say why. Shəmaʿyāh suggests to him that they both hide deep inside the temple: “*at night, they are coming to kill you*” (*Nehemiah* 6:10).
 
-Nəḥèmyāh refuses. A man like him does not run away. Then he understands: **ʾĔlohīm** did not send Shəmaʿyāh. ==Two enemies of the wall, Tōviyyāh and Sanvallat, paid him to frighten him== (*Nehemiah* 6:12-13).
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] refuses. A man like him does not run away. Then he understands: **ʾĔlohīm** did not send Shəmaʿyāh. ==Two enemies of the wall, [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] and [[Sanvallat]], paid him to frighten him== (*Nehemiah* 6:12-13).
 
 ## See also
 

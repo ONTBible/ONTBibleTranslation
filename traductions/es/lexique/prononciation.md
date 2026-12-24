@@ -4,13 +4,15 @@ Esta hoja parte de cero. Al final, sabrás decir en voz alta cualquier palabra h
 
 Es larga. Léela en varias veces, ==en voz alta==. Un sonido se aprende con la boca, no con los ojos.
 
+Y empiezas con ventaja. La *r* fuerte, la jota y las cinco vocales, que a otros les cuestan mucho, ==tú ya las tienes==.
+
 ## Leer una palabra en tres gestos
 
 1. ==Cortar== la palabra en trozos. Un trozo es una vocal y lo que la rodea: *shā-lōm*.
 2. ==Encontrar el trozo donde la voz se apoya==: *sha-LOM*. Es casi siempre el último o el penúltimo.
 3. ==Decir== el trozo acentuado solo, luego la palabra entera: *LOM*, *sha-LOM*.
 
-Todo el resto de esta hoja sirve para hacer estos tres gestos sin error.
+El resto de la hoja sirve para hacer bien estos tres gestos.
 
 Cuando mostramos cómo decir una palabra, la escribimos a la española, con el trozo acentuado en mayúsculas. La *u* se lee ahí como en «luna». Las letras cuyo sonido no tiene equivalente seguro en español conservan su signo, como *ř*, *ḥ*, *ʿ*, *kh*, *q*, *th*.
 
@@ -20,7 +22,7 @@ Toma [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], חֲנוֹךְ. Quien hab
 
 - *ḥ*: un soplo caliente desde el fondo de la garganta, como para empañar un vidrio;
 - *ă*: una *a* muy breve;
-- *n*: la nuestra;
+- *n*: la de siempre;
 - *ō*: una *o* que se sostiene;
 - *kh*: el *ch* del alemán *Bach*, como la jota de «jamón», contra el fondo del paladar.
 
@@ -32,9 +34,9 @@ Son siete. Tómalos uno a uno. Cada uno tiene su gesto, un ejercicio y una palab
 
 ### ř — ר
 
-La *r* que rueda, como en español, en italiano o en árabe. La punta de la lengua golpea detrás de los dientes de arriba. ==Nunca es la *r* francesa==, que se hace en la garganta.
+==Es la *rr* de «perro»: ya la tienes.== La punta de la lengua golpea varias veces detrás de los dientes de arriba.
 
-*El ejercicio.* Este sonido ya lo tienes. Di «perro» despacio, y quédate en el centro: tu lengua hace rodar una *ř*. Conserva ese movimiento, también al principio y al final de la palabra, y ponlo entre dos *a*: *ařa*.
+*El ejercicio.* Lo único nuevo es dónde ponerla. En español, una sola *r* en medio de la palabra es suave, como en «pero». Aquí, aunque veas una sola letra, rueda siempre: en medio, *ařa*, suena «arra»; y al final también, *ʾōř*.
 
 *Una palabra.* *ʾèřèts*, la tierra: *ʾE-řets*.
 
@@ -46,7 +48,7 @@ Una *h* fuerte y caliente. Es la ح del árabe.
 
 *El ejercicio.* Sopla sobre un vidrio para empañarlo. Vuelve a hacerlo cerrando un poco el fondo de la garganta, ahí donde se siente pasar lo que uno traga. El soplo se vuelve más fuerte y más caliente. Es la *ḥ*.
 
-*La comprobación.* ==Nada raspa y nada vibra.== No es ni la *jota* de «jamón», ni la *r* francesa, ni la hache muda de «hotel».
+*La comprobación.* ==Nada raspa y nada vibra.== Este es el error más fácil en español: poner una jota. La jota de «jamón» raspa; la *ḥ* no. Y tampoco es la hache muda de «hotel».
 
 *Una palabra.* **ḥèsèd**: *ḤE-sed*.
 
@@ -62,7 +64,9 @@ La garganta se cierra en el mismo sitio que para la *ḥ*, pero ==la voz pasa==.
 
 ### kh — כ sin punto
 
-El *ch* del alemán *Bach*, o la *jota* del español en «jamón». El aire roza el fondo del paladar.
+La jota de «jamón», cuando raspa. Es también el *ch* del alemán *Bach*. El aire roza el fondo del paladar.
+
+Si en tu tierra la jota es apenas un soplo, ese soplo te servirá para la *h*. Para la *kh*, deja que el aire raspe.
 
 *El ejercicio.* Di *k* y retén el aire. Luego déjalo pasar sin despegar del todo la lengua: la *k* se convierte en roce.
 
@@ -70,7 +74,7 @@ El *ch* del alemán *Bach*, o la *jota* del español en «jamón». El aire roza
 
 ### q — ק
 
-Una *k* hecha en el fondo mismo de la boca, contra la campanilla. Es la ق del árabe.
+Una *k* hecha en el fondo mismo de la boca, contra la campanilla. Es la ق del árabe. Si haces gárgaras, sientes dónde está.
 
 *El ejercicio.* Di «cu», y siente dónde toca la lengua. Repítelo tocando lo más atrás posible. El sonido se vuelve más sordo y más hueco.
 
@@ -107,15 +111,16 @@ Y **ḥokhmāh** lleva los dos soplos a la vez: *ḥokh-MA*. La *ḥ* se hace en
 
 Estas piden poco esfuerzo. Es su escritura la que puede engañar.
 
-- *sh*: la del inglés «she», no la «ch» de «chico». *Shabbāth* empieza así.
+- *sh*: la del inglés «she», o la de «¡sh!» para pedir silencio; no la «ch» de «chico». Si eres de Buenos Aires o de Montevideo, quizá sea la que haces en «yo». *Shabbāth* empieza así.
 - *ts*: de un solo golpe, como en «pizza».
-- *w*: la *w* del inglés «week», con los labios redondeados. *Dāwid*: *da-WID*.
-- *y*: suave, la «i» de «bien». *Yisřāʾél*.
+- *w*: el comienzo de «hueso», con los labios redondeados y sin poner una *g* delante. *Dāwid*: *da-WID*.
+- *y*: suave, la «i» de «bien», también al principio de la palabra; no la de «yo» dicho con fuerza. [[Yisraʾel|Yisřāʾél]].
 - *h*: un verdadero soplo, como en el inglés *house*. En español es muda, aquí se oye: *ʾĔlohīm* se dice *ʾe-lo-HIM*, y no «elo-im». Al final de una palabra, casi nunca se oye.
-- *g*: siempre la de «gato», nunca la de «gente», incluso ante *i* y *é*: **gibbōř**.
+- *g*: siempre la de «gato», nunca la de «gente». Ante *i* y *é* suena como en «guitarra», sin que se escriba la *u*: **gibbōř**.
 - *s*: siempre la de «sol», también entre dos vocales: **ḥèsèd** no lleva ningún zumbido.
 - *z*: zumba, como en el inglés «zoo»; ni «zapato» ni «sol».
-- *b*, *d*, *f*, *k*, *l*, *m*, *n*, *p*, *t*: como en español, con la be de «barco» y la de de «dos» siempre firmes. La *v* es la del inglés «very», los dientes sobre el labio; no es una be.
+- *b*, *d*, *f*, *k*, *l*, *m*, *n*, *p*, *t*: como en español, con una diferencia. En «nada», la *d* es blanda, y en «lobo», la *b* casi no se cierra. En hebreo, tal como lo escribe la ONT, la *b* es siempre la de «barco» y la *d* la de «dos».
+- *v*: ==no es una be==. Los dientes de arriba tocan el labio de abajo, y zumba, como en el inglés «very».
 
 ==Todas las letras se dicen, incluso la última.== El español deja caer a veces el final, y «verdad» se oye «verdá»; el hebreo, nunca. **ḥèsèd** termina en una *d* que se oye, **bəřīth** en una *th* que se oye.
 
@@ -134,6 +139,8 @@ Otra letra se divide en dos por el lugar de un punto encima: שׁ se dice *sh*, 
 
 ## Las vocales
 
+Tus cinco vocales bastan: limpias, sin arrastrarlas.
+
 En hebreo, la consonante es una letra, y la vocal un pequeño signo puesto debajo, encima o dentro. Aquí está cada signo bajo la letra א.
 
 ### a — אַ pataḥ
@@ -146,11 +153,11 @@ La misma *a*, llena, que se puede sostener. **ʾādām**: *ʾa-DAM*.
 
 ### é — אֵ tséré
 
-La *e* de «mesa», más bien cerrada. *shém*, el nombre.
+La *e* de «mesa», un poco cerrada. *shém*, el nombre.
 
 ### è — אֶ segol
 
-La *e* de «perro», más abierta. **nèfèsh**: *NE-fesh*.
+La *e* de «perro», un poco más abierta. **nèfèsh**: *NE-fesh*. Si no notas la diferencia, no te preocupes: di tu *e*, y se te entenderá.
 
 ### i — אִ ḥiriq
 
@@ -193,7 +200,7 @@ La barra de *ī*, *ō*, *ū* dice otra cosa: que una letra, en el texto hebreo, 
 
 ## Las letras dobles
 
-Una letra escrita dos veces se sostiene un instante, como en italiano. **mabbūl**: cierra los labios en la primera *b*, espera, abre en la segunda. *Shabbāth*: *shab-BATH*.
+Una letra escrita dos veces se sostiene un instante, como la doble ene de «innato» dicha con cuidado. **mabbūl**: cierra los labios en la primera *b*, espera, abre en la segunda. *Shabbāth*: *shab-BATH*.
 
 ==Hay un doble que no se escribe.== Después de *ha-*, que quiere decir «el», «la», «los» o «las», la consonante siguiente se sostiene también. *ha-shāmayim*, los cielos, se dice *hash-sha-MA-yim*. Lo mismo ocurre después de *wa-* ante un verbo: *wa-yoʾmèř*, «y dijo», se dice *way-YO-meř*. Las letras de la garganta y la *ř* no se duplican: *hā-ʾāřèts*, *ha-ʾA-řets*.
 
@@ -326,15 +333,16 @@ Respira después de *ʾĔlohīm*: los escribas marcaron ahí el gran descanso de
 
 **YHWH** se escribe con cuatro consonantes, y nosotros solo escribimos lo que sabemos. Los puntos que los escribas le dieron son de ordinario los de otra palabra, **ʾĂdonāy**, «mi Señor»: recordaban al lector que dijera esa palabra en su lugar. Si lees en voz alta, puedes hacer como ellos: *ʾa-do-NAY*. La ficha de **YHWH** dice lo que se sabe de su pronunciación, y lo que se ignora.
 
-## Los siete errores que hay que evitar
+## Los ocho errores del español
 
-- Decir la *r* suave de «pero». La del hebreo rueda en la punta de la lengua, como en «perro».
+- Decir la *r* suave de «pero». La del hebreo es la de «perro».
+- Poner una jota donde hay una *ḥ*. La *ḥ* no raspa.
 - Cambiar la eme del final en ene: «Adán», «shalón».
 - Decir la *v* como en «vaca». Es la del inglés «very».
 - Olvidar la *h* de *ʾĔlohīm* y de *ʾAvřāhām*.
 - Comerse la última consonante.
-- Decir *s* en lugar de una *z*: la zeta hebrea zumba.
-- Apoyar la voz donde lo haría el español. En hebreo, un trozo de la palabra domina a los demás, y es casi siempre el último.
+- Decir la *z* como en «zapato». La hebrea zumba.
+- Decir las palabras como si fueran «casa» o «mesa», con la fuerza al principio. En hebreo cae al final tres veces de cada cuatro, como en «canción».
 
 ## Practicar
 
@@ -353,7 +361,7 @@ Los puntos y los acentos del texto vienen de escribas que vivían en Tiberíades
 - *ř*: en Tiberíades se decía a menudo en la garganta (Khan, página 223). Antes, rodaba.
 - *ā*: en Tiberíades era una *o* muy abierta, como en el inglés «law» (página 244). Los griegos, mucho antes, escriben ese sonido con una *a* (página 253).
 - *ə*: en Tiberíades era las más de las veces una *a* breve (página 305). Los griegos y los latinos la escriben a menudo con una *e* (páginas 306 y 307).
-- *d* y *g* sin punto se suavizaban: *d* se convertía en la *th* del inglés *this*, *g* en un roce de la garganta (páginas 154 a 156). La ONT no anota esa diferencia.
+- *d* y *g* sin punto se suavizaban: *d* se convertía en la *th* del inglés *this*, muy cerca de la *d* de «nada»; *g*, en un roce de la garganta (páginas 154 a 156). La ONT no anota esa diferencia.
 - *ts*: en Tiberíades era una *s* espesa, la ص del árabe (página 220). La ONT conserva la *ts* que se oye en el hebreo de hoy.
 - *t* se escribe de dos maneras en hebreo, ט y תּ. La primera era más espesa, como la ط del árabe (página 199). La ONT escribe *t* para las dos.
 

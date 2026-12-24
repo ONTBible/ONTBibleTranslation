@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Taḥan* / תַּחַן). We do not know what this name means.
 
@@ -15,7 +15,7 @@
 
 Taḥan closes the short list of the sons of [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]: three men, three families, counted before the land is divided. His is called the Taḥănī (*Numbers* 26:35).
 
-The same tribe had another [[Taḥan-fils-de-Telaḥ|Taḥan]], several generations further down in the list of *1 Chronicles*. He is one of the ancestors of Yəhōshuaʿ, the one who leads the people into Kənaʿan (*1 Chronicles* 7:25-27).
+The same tribe had another [[Taḥan-fils-de-Telaḥ|Taḥan]], several generations further down in the list of *1 Chronicles*. He is one of the ancestors of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], the one who leads the people into [[Kenaʿan|Kənaʿan]] (*1 Chronicles* 7:25-27).
 
 ## See also
 

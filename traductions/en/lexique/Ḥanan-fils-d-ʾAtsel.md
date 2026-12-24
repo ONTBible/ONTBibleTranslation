@@ -7,15 +7,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Ḥānān* / חָנָן) means “kindly”. It comes from *ḥānan*, to lean toward someone with kindness.
 
 ## The last name of the family
 
-Ḥānān is the sixth son of [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:38). The list of the descendants of Shāʾūl, begun with the king's ancestors, ends with him. In chapter 9, it finishes at the same place (*1 Chronicles* 9:44).
+Ḥānān is the sixth son of [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:38). The list of the descendants of [[Shaʾul-fils-de-Qish|Shāʾūl]], begun with the king's ancestors, ends with him. In chapter 9, it finishes at the same place (*1 Chronicles* 9:44).
 
-He must have been born long after the king's death, ten or twelve generations later. [[Ḥanan-fils-de-Shashaq|A son of Shāshāq]], in the same tribe, is also called Ḥānān (*1 Chronicles* 8:23).
+He must have been born long after the king's death, ten or twelve generations later. [[Ḥanan-fils-de-Shashaq|A son of Shāshāq]], in the same tribe, is also called [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Chronicles* 8:23).
 
 ## See also
 

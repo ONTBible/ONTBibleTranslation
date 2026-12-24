@@ -9,9 +9,9 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
-The name has two parts. The second is clear: *Qayin* (*Qayin* / קַיִן) is ==the name of the ancestor==, the one who killed his brother. It is also a word that means “smith” in Arabic and in Aramaic. For the man who works metal, the name fits twice.
+The name has two parts. The second is clear: [[Qayin|Qayin]] (*Qayin* / קַיִן) is ==the name of the ancestor==, the one who killed his brother. It is also a word that means “smith” in Arabic and in Aramaic. For the man who works metal, the name fits twice.
 
 The first part, *Tūval*, is less certain. It rhymes with the names of his half-brothers, [[Yāvāl]] and [[Youval|Yūvāl]]. It is also ==the name of a people==, [[Tūval]], who sold objects of bronze (*Ezekiel* 27:13). Many have connected the two. The link is not proven.
 

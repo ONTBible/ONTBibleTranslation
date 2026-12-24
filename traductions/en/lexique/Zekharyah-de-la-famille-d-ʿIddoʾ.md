@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. *Yāh* is a short form of **YHWH**.
 
 ## Is he the nāvīʾ?
 
-The family of [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] serves in the sanctuary. In the time of the high **kohén** Yōyāqīm, Zəkhařyāh is its head (*Nehemiah* 12:16).
+The family of [[ʿIddoʾ-revenu-avec-Zerubbavel|ʿIddōʾ]] serves in the sanctuary. In the time of the high **kohén** [[Yoyaqim|Yōyāqīm]], Zəkhařyāh is its head (*Nehemiah* 12:16).
 
-A book of the Bible bears the same name, that of the [[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]. He urged the people to rebuild the house of God, and he too was of the family of an ʿIddōʾ (*Zechariah* 1:1). The name, the family and the period agree. So it is possible that the **nāvīʾ** and this family head are one person. The text does not confirm it.
+A book of the Bible bears the same name, that of the [[Zekharyah-le-naviʾ|nāvīʾ Zəkhařyāh]]. He urged the people to rebuild the house of God, and he too was of the family of an [[ʿIddoʾ-grand-pere-du-naviʾ-Zekharyah|ʿIddōʾ]] (*Zechariah* 1:1). The name, the family and the period agree. So it is possible that the **nāvīʾ** and this family head are one person. The text does not confirm it.
 
 ## The same name
 

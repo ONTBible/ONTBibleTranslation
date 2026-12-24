@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāyāhū* / מִיכָיָהוּ) es una pregunta: «¿quién es como Yāhū?» *Yāhū* es una forma corta de **YHWH**.
 
 ## El quinto enviado
 
-Mīkhāyāhū es el último de los cinco **sāřīm**, los jefes que [[Yehoshafat|Yəhōshāfāt]] envía a enseñar en las ciudades (*2 Crónicas* 17:7). El mismo rey se encontrará más tarde con otro [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], un **nāvīʾ**, que anunciará una desgracia que el rey de Yisřāʾél no quería oír (*1 Reyes* 22:17). Los dos nombres son casi iguales, pero no son los mismos hombres. Este sirve al rey en su propio reino.
+Mīkhāyāhū es el último de los cinco **sāřīm**, los jefes que [[Yehoshafat|Yəhōshāfāt]] envía a enseñar en las ciudades (*2 Crónicas* 17:7). El mismo rey se encontrará más tarde con otro [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], un **nāvīʾ**, que anunciará una desgracia que el rey de [[Yisraʾel|Yisřāʾél]] no quería oír (*1 Reyes* 22:17). Los dos nombres son casi iguales, pero no son los mismos hombres. Este sirve al rey en su propio reino.
 
 ## Cómo lo sabemos
 

@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר | *Eleazar* / Ἐλεάζαρ). Greek keeps the Hebrew name almost as it is. It means “**ʾÉl** has helped”: God has come to someone's aid.
 
 ## Yōséf's great-grandfather
 
-Counting from [[Yosef-epoux-de-Miryam|Yōséf]], Miřyām's husband, we go back to Yaʿăqov, his father, then to [[Mattan-fils-d-ʾElʿazar|Mattān]], his grandfather, then to ʾÈlʿāzāř (*Matthew* 1:15-16).
+Counting from [[Yosef-epoux-de-Miryam|Yōséf]], [[Miryam-mère-de-Yeshuaʿ|Miřyām]]'s husband, we go back to [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]], his father, then to [[Mattan-fils-d-ʾElʿazar|Mattān]], his grandfather, then to ʾÈlʿāzāř (*Matthew* 1:15-16).
 
-Many people bore his name. The first to have it is a son of ʾAhăřon, **kohén** after his father. Two men whom Yéshūaʿ names or meets have this same name in a shorter Greek form, *Lazaros*: the [[ʾElʿazar-le-pauvre|poor man]] in one of his stories, and the [[ʾElʿazar-de-Beit-Anyah|brother]] of Miřyām and Marta.
+Many people bore his name. The first to have it is a son of [[ʾAharon|ʾAhăřon]], **kohén** after his father. Two men whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] names or meets have this same name in a shorter Greek form, *Lazaros*: the [[ʾElʿazar-le-pauvre|poor man]] in one of his stories, and the [[ʾElʿazar-de-Beit-Anyah|brother]] of [[Miryam-de-Beit-Anyah|Miřyām]] and Marta.
 
 ## See also
 

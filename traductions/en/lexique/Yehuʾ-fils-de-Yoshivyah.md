@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Yéhūʾ* / יֵהוּא). The name means “it is he, **YHWH**”.
 
 ## A leader of shepherds
 
-[[Yehuʾ|The best known Yéhūʾ]] is a king, who came to the throne by force of arms. This one leads a family and its flocks. He is from the tribe of Shimʿōn, son of [[Yoshivyah|Yōshivyāh]] (*1 Chronicles* 4:35).
+[[Yehuʾ|The best known Yéhūʾ]] is a king, who came to the throne by force of arms. This one leads a family and its flocks. He is from the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], son of [[Yoshivyah|Yōshivyāh]] (*1 Chronicles* 4:35).
 
-He is one of the leaders who left their lands, which had become too narrow, in the time of King Ḥizqiyyāhū. They drove out the people of a valley rich in grass and stayed there (*1 Chronicles* 4:39-41).
+He is one of the leaders who left their lands, which had become too narrow, in the time of King [[Ḥizqiyyahu|Ḥizqiyyāhū]]. They drove out the people of a valley rich in grass and stayed there (*1 Chronicles* 4:39-41).
 
 ## See also
 

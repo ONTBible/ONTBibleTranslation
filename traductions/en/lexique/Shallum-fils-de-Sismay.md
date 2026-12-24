@@ -9,7 +9,7 @@
 - *m*: clearly sounded: say *oo*, then *m*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shallūm* / שַׁלּוּם). The name may mean “repayment”, what is given back to someone for what he has done.
 
@@ -17,7 +17,7 @@
 
 At least thirteen men are called Shallūm in the Bible: kings, gatekeepers, **kohănīm**. To know which one is meant, you need the father's name.
 
-This one is the son of [[Sismay]] and the father of [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] (*1 Chronicles* 2:40-41). He is the third from last in the long line that starts from Shéshān and his servant. The book does not say in what period he lived.
+This one is the son of [[Sismay]] and the father of [[Yeqamyah-fils-de-Shallum|Yəqamyāh]] (*1 Chronicles* 2:40-41). He is the third from last in the long line that starts from [[Sheshan|Shéshān]] and his servant. The book does not say in what period he lived.
 
 ## See also
 

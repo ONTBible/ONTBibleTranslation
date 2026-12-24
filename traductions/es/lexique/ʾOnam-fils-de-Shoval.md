@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*ʾŌnām* / אוֹנָם). El nombre significa «vigoroso».
 
 ## El quinto nombre
 
-Con ʾŌnām termina la lista de los hijos de [[Shoval-fils-de-Seʿir|Shōvāl]], que es jefe de clan entre los Ḥořī (*Génesis* 36:23). En *1 Crónicas* 1:40, dos de sus hermanos tienen una letra cambiada en su nombre; el suyo ha quedado intacto.
+Con ʾŌnām termina la lista de los hijos de [[Shoval-fils-de-Seʿir|Shōvāl]], que es jefe de clan entre los [[Ḥorim|Ḥořī]] (*Génesis* 36:23). En *1 Crónicas* 1:40, dos de sus hermanos tienen una letra cambiada en su nombre; el suyo ha quedado intacto.
 
-Se conoce a otro [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]], de la tribu de Yəhūdāh, hijo de Yəřaḥməʾél (*1 Crónicas* 2:26). De aquel se sabe un poco más: se nombra a sus propios hijos. Para el Ḥořī, la lista se detiene en él.
+Se conoce a otro [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]], de la tribu de [[Yehudah|Yəhūdāh]], hijo de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Crónicas* 2:26). De aquel se sabe un poco más: se nombra a sus propios hijos. Para el [[Ḥorim|Ḥořī]], la lista se detiene en él.
 
 ## Ver también
 

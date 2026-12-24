@@ -10,15 +10,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
-(*ʾĔwīl Məřodakh* / אֱוִיל מְרֹדַךְ) es un nombre de Bāvèl. Significa «hombre de Məřodakh». Məřodakh, o Marduk, era el gran dios de esa ciudad.
+(*ʾĔwīl Məřodakh* / אֱוִיל מְרֹדַךְ) es un nombre de [[Bavel|Bāvèl]]. Significa «hombre de Məřodakh». Məřodakh, o [[Merodakh|Marduk]], era el gran dios de esa ciudad.
 
 ## El prisionero al que hace salir
 
-ʾĔwīl Məřodakh es el hijo de Nəvūkhadnètstsař, y reina después de él, poco más de dos años. [[Yehoyakhin|Yəhōyākhīn]], **mèlèkh** de Yəhūdāh, lleva entonces treinta y siete años preso en Bāvèl.
+ʾĔwīl Məřodakh es el hijo de [[Nevukhadnettsar|Nəvūkhadnètstsař]], y reina después de él, poco más de dos años. [[Yehoyakhin|Yəhōyākhīn]], **mèlèkh** de [[Yehudah|Yəhūdāh]], lleva entonces treinta y siete años preso en [[Bavel|Bāvèl]].
 
-El año en que llega a ser **mèlèkh**, ʾĔwīl Məřodakh «*levantó la cabeza*» de Yəhōyākhīn: lo sacó de la cárcel (*2 Reyes* 25:27). ==Le habló con bondad y puso su asiento por encima del de los otros reyes cautivos.== Yəhōyākhīn dejó sus ropas de prisionero y comió a su mesa hasta el final de su vida.
+El año en que llega a ser **mèlèkh**, ʾĔwīl Məřodakh «*levantó la cabeza*» de [[Yehoyakhin|Yəhōyākhīn]]: lo sacó de la cárcel (*2 Reyes* 25:27). ==Le habló con bondad y puso su asiento por encima del de los otros reyes cautivos.== [[Yehoyakhin|Yəhōyākhīn]] dejó sus ropas de prisionero y comió a su mesa hasta el final de su vida.
 
 El texto no dice por qué. *Jeremías* 52:31 cuenta la misma escena, con dos días de diferencia: el veinticinco del mes, en lugar del veintisiete.
 

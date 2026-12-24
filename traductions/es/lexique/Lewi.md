@@ -6,13 +6,13 @@
 
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
 (*Léwī* / לֵוִי) — el relato lo explica por *lāwāh* (*lāwāh* / לָוָה), ==unirse, juntarse a alguien== (*Génesis* 29:34). Si el nombre viene de verdad de ese verbo, los diccionarios todavía lo discuten. Es primero el nombre del tercer hijo de [[Léʾāh]], nacido del deseo de que un **ʾīsh** se una por fin a ella: la escena está en su ficha, [[Lewi-fils-de-Yaʿaqov|Léwī]]. Esta sigue aquello en lo que el nombre se convirtió: ==una tribu sin país, y la casa de los **kohănīm**==.
 
 ## La dispersión convertida en un encargo
 
-Su padre había dicho de Léwī y de Shimʿōn: «*los repartiré en Yaʿăqov, los dispersaré en Yisřāʾél*» (*Génesis* 49:7). La dispersión sí ocurre, pero de otra forma.
+Su padre había dicho de Léwī y de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: «*los repartiré en [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], los dispersaré en [[Yisraʾel|Yisřāʾél]]*» (*Génesis* 49:7). La dispersión sí ocurre, pero de otra forma.
 
 Al pie de la montaña, después del becerro de oro, [[Moshèh]] se pone a la puerta del campamento y grita: «*¿quién está por **YHWH**? ¡A mí!*» — y ==todos los hijos de Léwī== se reúnen junto a él (*Éxodo* 32:26).
 
@@ -36,7 +36,7 @@ El hombre cuyo nombre lleva: [[Lewi-fils-de-Yaʿaqov|Léwī]].
 
 Los que salen de ella: [[Moshèh]], [[ʾAhăřon]], y todos los **kohănīm**.
 
-La otra casa de los hijos de Léʾāh, la de los reyes: [[Yehudah|Yəhūdāh]].
+La otra casa de los hijos de [[Leʾah|Léʾāh]], la de los reyes: [[Yehudah|Yəhūdāh]].
 
 ## Cómo lo sabemos
 

@@ -6,13 +6,13 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Layish* / לַיִשׁ) No se sabe qué significa este nombre.
 
 ## El padre de un segundo marido
 
-A Layish solo se lo conoce por su hijo, [[Palti-fils-de-Layish|Paltī]]. Shāʾūl da a ese hijo a su propia hija Mīkhal, que era ya la **ʾishshāh**, la mujer, de Dāwid. El versículo precisa que la familia es de Gallīm (*1 Samuel* 25:44). *Isaías* 10:30 nombra esa ciudad al lado de ʿĂnāthōth. En *2 Samuel* 3:15, las letras del nombre son un poco diferentes: לוש en lugar de ליש. Se trata del mismo hombre, puesto que es otra vez el padre del marido de Mīkhal.
+A Layish solo se lo conoce por su hijo, [[Palti-fils-de-Layish|Paltī]]. [[Shaʾul-fils-de-Qish|Shāʾūl]] da a ese hijo a su propia hija [[Mikhal|Mīkhal]], que era ya la **ʾishshāh**, la mujer, de [[Dawid|Dāwid]]. El versículo precisa que la familia es de [[Gallim|Gallīm]] (*1 Samuel* 25:44). *Isaías* 10:30 nombra esa ciudad al lado de [[ʿAnatot|ʿĂnāthōth]]. En *2 Samuel* 3:15, las letras del nombre son un poco diferentes: לוש en lugar de ליש. Se trata del mismo hombre, puesto que es otra vez el padre del marido de [[Mikhal|Mīkhal]].
 
 ## Ver también
 

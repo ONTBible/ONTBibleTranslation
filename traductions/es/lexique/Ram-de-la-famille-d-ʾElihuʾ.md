@@ -7,19 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řām* / רָם). El nombre significa «alto», «elevado».
 
 ## El nombre de un clan
 
-Řām solo aparece en la presentación de [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], hijo de Bařakhʾél, «*de la familia de Řām*» (*Job* 32:2). Es, pues, el antepasado cuyo nombre lleva el clan. Debió de vivir mucho antes que ʾĔlīhūʾ.
+Řām solo aparece en la presentación de [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], hijo de [[Barakhʾel|Bařakhʾél]], «*de la familia de Řām*» (*Job* 32:2). Es, pues, el antepasado cuyo nombre lleva el clan. Debió de vivir mucho antes que [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]].
 
-Otro [[Ram-fils-de-Ḥetsron|Řām]] es un antepasado de Dāwid, en la tribu de Yəhūdāh. Nada une a los dos. El libro de *Job* transcurre en el país de ʿŪts, lejos de esa tribu, y no explica quién era su Řām.
-
-## Ver también
-
-Su hijo: Būzī.
+Otro [[Ram-fils-de-Ḥetsron|Řām]] es un antepasado de [[Dawid|Dāwid]], en la tribu de [[Yehudah|Yəhūdāh]]. Nada une a los dos. El libro de *Job* transcurre en el país de [[ʿOuts|ʿŪts]], lejos de esa tribu, y no explica quién era su Řām.
 
 ## El mismo nombre
 

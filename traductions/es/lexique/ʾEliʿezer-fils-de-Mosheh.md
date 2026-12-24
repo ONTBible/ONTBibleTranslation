@@ -8,21 +8,21 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
-(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר). El nombre significa «**ʾÉl** es socorro». Su padre explica esta elección: «*El **ʾĔlohīm** de mi padre es mi socorro, y me libró de la espada de Pařʿoh*» (*Éxodo* 18:4).
+(*ʾĔlīʿèzèř* / אֱלִיעֶזֶר). El nombre significa «**ʾÉl** es socorro». Su padre explica esta elección: «*El **ʾĔlohīm** de mi padre es mi socorro, y me libró de la espada de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]*» (*Éxodo* 18:4).
 
 ## El hijo al que se nombra más tarde
 
-Cuando [[Mosheh|Moshèh]] deja Midyān para ir a Mitsřayim, hace montar a sus hijos en el asno (*Éxodo* 4:20). Entonces solo se conoce a uno, Géřəshom. El nombre del segundo no aparece hasta mucho más tarde, en el desierto, cuando su abuelo Yithřō lo lleva a Moshèh con su madre [[Tsipporah|Tsippořāh]].
+Cuando [[Mosheh|Moshèh]] deja [[Midyan|Midyān]] para ir a [[Mitsrayim|Mitsřayim]], hace montar a sus hijos en el asno (*Éxodo* 4:20). Entonces solo se conoce a uno, [[Gereshom-fils-de-Mosheh|Géřəshom]]. El nombre del segundo no aparece hasta mucho más tarde, en el desierto, cuando su abuelo [[Yitro|Yithřō]] lo lleva a [[Mosheh|Moshèh]] con su madre [[Tsipporah|Tsippořāh]].
 
-El mayor lleva en su nombre el recuerdo del exilio. El segundo lleva el de la huida lograda: Pařʿoh quería matar a Moshèh, y falló.
+El mayor lleva en su nombre el recuerdo del exilio. El segundo lleva el de la huida lograda: [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] quería matar a [[Mosheh|Moshèh]], y falló.
 
 ## Un solo hijo, una multitud de descendientes
 
-ʾĔlīʿèzèř tiene un solo hijo, [[Reḥavyah|Řəḥavyāh]]. Pero «*los hijos de Řəḥavyāh fueron muy numerosos*» (*1 Crónicas* 23:17).
+ʾĔlīʿèzèř tiene un solo hijo, [[Reḥavyah|Řəḥavyāh]]. Pero «*los hijos de [[Reḥavyah|Řəḥavyāh]] fueron muy numerosos*» (*1 Crónicas* 23:17).
 
-En tiempos de Dāwid, uno de ellos, [[Shelomot-fils-de-Zikhri|Shəlomōth]], guarda con sus hermanos un tesoro particular. Son los botines de guerra que Dāwid y sus jefes reservaron para la casa de **YHWH** (*1 Crónicas* 26:25-27).
+En tiempos de [[Dawid|Dāwid]], uno de ellos, [[Shelomot-fils-de-Zikhri|Shəlomōth]], guarda con sus hermanos un tesoro particular. Son los botines de guerra que [[Dawid|Dāwid]] y sus jefes reservaron para la casa de **YHWH** (*1 Crónicas* 26:25-27).
 
 ## Ver también
 

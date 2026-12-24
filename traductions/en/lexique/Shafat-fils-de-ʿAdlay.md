@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Shāfāt* / שָׁפָט) means “he has judged”.
 
 ## The oxen of the valleys
 
-Dāwid has too many oxen for a single keeper. So he has divided them. Those of the plain of Shāřōn, near the sea, are under [[Shitray|Shitřay]]. Those of the valleys are under Shāfāt, son of [[ʿAdlay|ʿAdlāy]] (*1 Chronicles* 27:29). A valley keeps water and grass longer than the hills. Another Shāfāt is better known, because of his son: he is the father of the **nāvīʾ** ʾĔlīshāʿ, who was also plowing with oxen (*1 Kings* 19:19).
+[[Dawid|Dāwid]] has too many oxen for a single keeper. So he has divided them. Those of the plain of [[Sharon|Shāřōn]], near the sea, are under [[Shitray|Shitřay]]. Those of the valleys are under Shāfāt, son of [[ʿAdlay|ʿAdlāy]] (*1 Chronicles* 27:29). A valley keeps water and grass longer than the hills. Another [[Shafat-pere-d-ʾElishaʿ|Shāfāt]] is better known, because of his son: he is the father of the **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]], who was also plowing with oxen (*1 Kings* 19:19).
 
 ## See also
 

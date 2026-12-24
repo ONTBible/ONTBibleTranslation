@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattanyāhū* / מַתַּנְיָהוּ) means “gift of Yāhū”. *Yāhū* is a short form of **YHWH**.
 
 ## Second son, ninth turn
 
-[[Heman-le-chanteur|Hémān]] has fourteen sons, and the text says that it is God who gave them to him (*1 Chronicles* 25:5). One of them is called, precisely, “gift”. He is the second, Mattanyāhū. His group of twelve singers has the ninth turn (*1 Chronicles* 25:16). Much later, another [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], of the family of ʾĀsāf, helps to put the house of **YHWH** back in order (*2 Chronicles* 29:13).
+[[Heman-le-chanteur|Hémān]] has fourteen sons, and the text says that it is God who gave them to him (*1 Chronicles* 25:5). One of them is called, precisely, “gift”. He is the second, Mattanyāhū. His group of twelve singers has the ninth turn (*1 Chronicles* 25:16). Much later, another [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], of the family of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], helps to put the house of **YHWH** back in order (*2 Chronicles* 29:13).
 
 ## See also
 

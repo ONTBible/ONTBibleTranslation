@@ -7,21 +7,21 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shèmaʿ* / שֶׁמַע). El nombre viene del verbo *shāmaʿ*, oír. La misma palabra designa una noticia que se oye, un rumor que corre.
 
 ## El último hermano, el primero al que se sigue
 
-Shèmaʿ es el cuarto y último hijo de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Crónicas* 2:43). Es por él, sin embargo, por quien continúa la lista. Él «*engendró a [[Raḥam|Řaḥam]], padre de Yořqŏʿām*» (*1 Crónicas* 2:44).
+Shèmaʿ es el cuarto y último hijo de [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]] (*1 Crónicas* 2:43). Es por él, sin embargo, por quien continúa la lista. Él «*engendró a [[Raḥam|Řaḥam]], padre de [[Yorqoʿam|Yořqŏʿām]]*» (*1 Crónicas* 2:44).
 
-Una ciudad del mediodía de Yəhūdāh se llama Shəmaʿ, con las mismas letras (*Josué* 15:26). El texto no dice si tiene relación con él.
+Una ciudad del mediodía de [[Yehudah|Yəhūdāh]] se llama [[Shemaʿ-ville-de-Yehudah|Shəmaʿ]], con las mismas letras (*Josué* 15:26). El texto no dice si tiene relación con él.
 
 ## Ver también
 
 Su casa: [[Ḥevron-fils-de-Mareshah|Ḥèvřōn]], su padre.
 
-Sus hermanos: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ]] y [[Reqem-fils-de-Ḥevron|Řèqèm]].
+Sus hermanos: [[Qoraḥ-fils-de-Ḥevron|Qořaḥ]], [[Tappuaḥ|Tappūaḥ]] y [[Reqem-fils-de-Ḥevron|Řèqèm]].
 
 Su hijo: [[Raḥam|Řaḥam]].
 

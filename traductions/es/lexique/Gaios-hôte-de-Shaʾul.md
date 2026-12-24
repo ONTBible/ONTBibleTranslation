@@ -7,15 +7,15 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *s*: siempre la de «sol», y se oye al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Gaios* / Γάϊος). Es un nombre latino muy corriente, escrito a la griega. No se sabe qué significa.
 
 ## Una casa abierta a todos
 
-Shāʾūl se aloja en casa de un tal Gaios cuando escribe a los de Rōmē: «*Los saluda Gaios, que me hospeda a mí y a todo el* **qāhāl**» (*Romanos* 16:23). El **qāhāl** es la asamblea. Su casa debía de ser grande, si todos podían ser recibidos en ella.
+[[Shaʾul-de-Tarsos|Shāʾūl]] se aloja en casa de un tal Gaios cuando escribe a los de [[Rome|Rōmē]]: «*Los saluda Gaios, que me hospeda a mí y a todo el* **qāhāl**» (*Romanos* 16:23). El **qāhāl** es la asamblea. Su casa debía de ser grande, si todos podían ser recibidos en ella.
 
-En Korinthos, Shāʾūl sumergió con su propia mano a un Gaios, al mismo tiempo que a [[Krispos]] (*1 Corintios* 1:14). Es probablemente el mismo hombre, pero ninguno de los dos versículos lo dice. Aparecen todavía otros Gaios: un [[Gaios-de-Makedonia|compañero de camino]] atrapado en el motín de Efesos, y un [[Gaios-de-Derbe|hombre de Derbē]].
+En [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] sumergió con su propia mano a un Gaios, al mismo tiempo que a [[Krispos]] (*1 Corintios* 1:14). Es probablemente el mismo hombre, pero ninguno de los dos versículos lo dice. Aparecen todavía otros Gaios: un [[Gaios-de-Makedonia|compañero de camino]] atrapado en el motín de [[Efesos]], y un [[Gaios-de-Derbe|hombre de Derbē]].
 
 ## El mismo nombre
 

@@ -7,13 +7,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yōřām* / יוֹרָם). The name means “**YHWH** is exalted”. *Yō* is a short form of **YHWH**.
 
 ## On a visit to the victor
 
-Yōřām is the son of [[Toʿi|Toʿī]], **mèlèkh** of Ḥămāth. His father sends him to congratulate [[Dawid|Dāwid]], who has just defeated their common enemy, [[Hadadʿezer|Hădadʿèzèř]]. He arrives with his hands full of objects of silver, gold and bronze (*2 Samuel* 8:10).
+Yōřām is the son of [[Toʿi|Toʿī]], **mèlèkh** of [[Ḥamat|Ḥămāth]]. His father sends him to congratulate [[Dawid|Dāwid]], who has just defeated their common enemy, [[Hadadʿezer|Hădadʿèzèř]]. He arrives with his hands full of objects of silver, gold and bronze (*2 Samuel* 8:10).
 
 *1 Chronicles* tells of the same visit, but calls this son Hădōřām (*1 Chronicles* 18:10). The text explains neither this difference, nor why a foreigner bears here a name that contains that of **YHWH**.
 

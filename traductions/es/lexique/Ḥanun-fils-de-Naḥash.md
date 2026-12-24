@@ -8,27 +8,27 @@
 - *u*: como en «luna».
 - *n*: se oye: se dice *u* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānūn* / חָנוּן). El nombre significa «aquel a quien se muestra favor».
 
 ## Visitantes de duelo
 
-[[Naḥash-pere-de-Ḥanun|Nāḥāsh]], **mèlèkh** de los hijos de ʿAmmōn, acaba de morir. Ḥānūn, su hijo, reina en su lugar. [[Dawid|Dāwid]] se acuerda del **ḥèsèd**, de la bondad fiel, que el padre le había mostrado. Quiere hacer lo mismo con el hijo y le envía hombres para consolarlo (*2 Samuel* 10:2).
+[[Naḥash-pere-de-Ḥanun|Nāḥāsh]], **mèlèkh** de los hijos de [[ʿAmmon|ʿAmmōn]], acaba de morir. Ḥānūn, su hijo, reina en su lugar. [[Dawid|Dāwid]] se acuerda del **ḥèsèd**, de la bondad fiel, que el padre le había mostrado. Quiere hacer lo mismo con el hijo y le envía hombres para consolarlo (*2 Samuel* 10:2).
 
-Los **sāřīm** de ʿAmmōn, los responsables del país, desconfían. Para ellos, esa gente son espías: vienen a «*explorar la ciudad*» para derribarla (*2 Samuel* 10:3).
+Los **sāřīm** de [[ʿAmmon|ʿAmmōn]], los responsables del país, desconfían. Para ellos, esa gente son espías: vienen a «*explorar la ciudad*» para derribarla (*2 Samuel* 10:3).
 
 ## La mitad de la barba
 
 Ḥānūn cree a sus **sāřīm**. Hace afeitar a los enviados la mitad de la barba. Les corta las ropas por la mitad, hasta las nalgas, y los despide así (*2 Samuel* 10:4).
 
-Los hombres sienten vergüenza. Dāwid les manda decir que se queden en Yəřīḥō hasta que les haya vuelto a crecer la barba.
+Los hombres sienten vergüenza. [[Dawid|Dāwid]] les manda decir que se queden en [[Yeriḥo|Yəřīḥō]] hasta que les haya vuelto a crecer la barba.
 
 ## Mil kikkāř de plata
 
-Ḥānūn comprende demasiado tarde lo que ha hecho. En vez de disculparse, gasta mil *kikkāř* de plata, toneladas de metal, para alquilar carros y jinetes en los países de ʾĂřām (*1 Crónicas* 19:6).
+Ḥānūn comprende demasiado tarde lo que ha hecho. En vez de disculparse, gasta mil *kikkāř* de plata, toneladas de metal, para alquilar carros y jinetes en los países de [[ʾAram|ʾĂřām]] (*1 Crónicas* 19:6).
 
-==Una visita de pésame se ha convertido en una guerra.== Sus aliados son derrotados dos veces, luego su ciudad de Řabbāh es sitiada y tomada. Dāwid recibe allí la pesada corona de oro del **mèlèkh** (*2 Samuel* 12:30). El texto no dice qué fue de Ḥānūn.
+==Una visita de pésame se ha convertido en una guerra.== Sus aliados son derrotados dos veces, luego su ciudad de [[Rabbah|Řabbāh]] es sitiada y tomada. [[Dawid|Dāwid]] recibe allí la pesada corona de oro del **mèlèkh** (*2 Samuel* 12:30). El texto no dice qué fue de Ḥānūn.
 
 ## Ver también
 

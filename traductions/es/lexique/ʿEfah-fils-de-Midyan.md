@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿÉfāh* / עֵיפָה). La misma palabra significa «oscuridad».
 
@@ -15,7 +15,7 @@
 
 ʿÉfāh es el mayor de los cinco hijos de [[Midyan|Midyān]] (*Génesis* 25:4). Es el único de los cinco cuyo nombre vuelve más tarde, en boca de un **nāvīʾ**.
 
-Yəshaʿyāhū habla a Yəřūshālayim, que va a levantarse. Ve llegar a ella una multitud de camellos, «*los camellos jóvenes de Midyān y de ʿÉfāh*». Otros vienen de Shəvāʾ, con oro e incienso (*Isaías* 60:6). ʿÉfāh es entonces el nombre de una tribu de Arabia, al lado del de su padre.
+[[Yeshaʿyahu|Yəshaʿyāhū]] habla a [[Yerushalayim|Yəřūshālayim]], que va a levantarse. Ve llegar a ella una multitud de camellos, «*los camellos jóvenes de [[Midyan|Midyān]] y de ʿÉfāh*». Otros vienen de [[Shevaʾ|Shəvāʾ]], con oro e incienso (*Isaías* 60:6). ʿÉfāh es entonces el nombre de una tribu de Arabia, al lado del de su padre.
 
 ## Ver también
 

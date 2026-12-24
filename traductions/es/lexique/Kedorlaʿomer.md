@@ -8,7 +8,7 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Kədořlāʿomèř* / כְּדָרְלָעֹמֶר), rey de [[ʿÉlām]]. No es un nombre hebreo: ==es un nombre de su país==. Se reconocen en él dos partes que se encuentran por separado en los textos de Elam: *kutir*, «servidor», y *Lagamar*, una divinidad. ==El servidor de Lagamar.==
 

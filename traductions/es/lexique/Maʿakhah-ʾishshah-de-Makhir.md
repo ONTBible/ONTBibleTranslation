@@ -8,15 +8,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Maʿăkhāh* / מַעֲכָה). No se sabe qué significa este nombre. Hombres y mujeres lo llevan en la Biblia.
 
 ## ¿Hermana de quién?
 
-[[Makhir-fils-de-Menashsheh|Mākhīř]] toma una **ʾishshāh**, una esposa, ligada a Ḥuppīm y a Shuppīm. «*El **shém** de su hermana era Maʿăkhāh*», dice el texto (*1 Crónicas* 7:15). ¿La hermana de quién? ¿De Mākhīř, o de los otros dos? La frase no permite saberlo.
+[[Makhir-fils-de-Menashsheh|Mākhīř]] toma una **ʾishshāh**, una esposa, ligada a [[Ḥuppim-fils-de-ʿIr|Ḥuppīm]] y a [[Shuppim-fils-de-ʿIr|Shuppīm]]. «*El **shém** de su hermana era Maʿăkhāh*», dice el texto (*1 Crónicas* 7:15). ¿La hermana de quién? ¿De [[Makhir-fils-de-Menashsheh|Mākhīř]], o de los otros dos? La frase no permite saberlo.
 
-El versículo siguiente es más claro: Maʿăkhāh es «*la **ʾishshāh** de Mākhīř*». Trae al mundo un hijo, y es ella quien elige su nombre: [[Peresh|Pèřèsh]] (*1 Crónicas* 7:16).
+El versículo siguiente es más claro: Maʿăkhāh es «*la **ʾishshāh** de [[Makhir-fils-de-Menashsheh|Mākhīř]]*». Trae al mundo un hijo, y es ella quien elige su nombre: [[Peresh|Pèřèsh]] (*1 Crónicas* 7:16).
 
 ## Ver también
 

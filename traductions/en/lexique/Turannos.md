@@ -8,15 +8,15 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Turannos* / Τύραννος) is a Greek word, the one that gave “tyrant”: a master who governs alone.
 
 ## Two years in his school
 
-At Efesos, Shāʾūl speaks for three months in the synagogue. Some refuse to listen to him and speak ill of the Way in front of everyone. He leaves with the disciples, and from then on speaks every day “*in the school of Turannos*” (*Acts of the Apostles* 19:9).
+At [[Efesos]], [[Shaʾul-de-Tarsos|Shāʾūl]] speaks for three months in the synagogue. Some refuse to listen to him and speak ill of the Way in front of everyone. He leaves with the disciples, and from then on speaks every day “*in the school of Turannos*” (*Acts of the Apostles* 19:9).
 
-The Greek word, *skholē*, means a hall where people teach. Turannos perhaps gave his lessons there, or else it belonged to him. The text does not say, nor does it say whether he was a disciple. Shāʾūl stays there two years (*Acts of the Apostles* 19:10).
+The Greek word, *skholē*, means a hall where people teach. Turannos perhaps gave his lessons there, or else it belonged to him. The text does not say, nor does it say whether he was a disciple. [[Shaʾul-de-Tarsos|Shāʾūl]] stays there two years (*Acts of the Apostles* 19:10).
 
 ## How we know this
 

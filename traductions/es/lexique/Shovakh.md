@@ -8,17 +8,17 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Shōvakh* / שׁוֹבַךְ). No se sabe qué significa este nombre. *1 Crónicas* lo escribe Shōfakh.
 
 ## A la cabeza de los ʾĂřām
 
-[[Hadadʿezer|Hădadʿèzèř]] es un **mèlèkh** poderoso del país de ʾĂřām. Sus tropas acaban de ser rechazadas por Yōʾāv. Hace venir otras, del otro lado del gran río. Shōvakh, **sař** de su ejército, es decir, su jefe, marcha delante de ellas hasta Ḥélām (*2 Samuel* 10:16).
+[[Hadadʿezer|Hădadʿèzèř]] es un **mèlèkh** poderoso del país de [[ʾAram|ʾĂřām]]. Sus tropas acaban de ser rechazadas por [[Yoʾav|Yōʾāv]]. Hace venir otras, del otro lado del gran río. Shōvakh, **sař** de su ejército, es decir, su jefe, marcha delante de ellas hasta [[Ḥelam|Ḥélām]] (*2 Samuel* 10:16).
 
 ## Una sola batalla
 
-[[Dawid|Dāwid]] reúne a todo Yisřāʾél, cruza el Yařdén y viene en persona. Los ʾĂřām huyen. Shōvakh es herido y muere allí mismo (*2 Samuel* 10:18). Perdido su ejército, los reyes que servían a Hădadʿèzèř hacen la paz con Yisřāʾél.
+[[Dawid|Dāwid]] reúne a todo [[Yisraʾel|Yisřāʾél]], cruza el [[Yarden|Yařdén]] y viene en persona. Los [[ʾAram|ʾĂřām]] huyen. Shōvakh es herido y muere allí mismo (*2 Samuel* 10:18). Perdido su ejército, los reyes que servían a [[Hadadʿezer|Hădadʿèzèř]] hacen la paz con [[Yisraʾel|Yisřāʾél]].
 
 Los dos relatos no cuentan las pérdidas de la misma manera. *2 Samuel* 10:18 habla de setecientos carros y de cuarenta mil jinetes. *1 Crónicas* 19:18 habla de siete mil carros y de cuarenta mil hombres a pie. Sobre la muerte del jefe están de acuerdo.
 

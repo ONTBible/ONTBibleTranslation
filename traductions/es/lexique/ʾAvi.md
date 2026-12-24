@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾĂvī* / אֲבִי). El nombre significa «mi padre». *2 Crónicas* 29:1 lo da entero: *ʾĂviyyāh*, «Yāh es mi padre». *Yāh* es una forma corta de **YHWH**.
 
 ## La madre de Ḥizqiyyāhū
 
-ʾĂvī es hija de [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]]. Se casa con [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de Yəhūdāh. El libro cuenta que este hizo pasar a uno de sus hijos por el fuego (*2 Reyes* 16:3).
+ʾĂvī es hija de [[Zekharyah-pere-d-ʾAvi|Zəkhařyāh]]. Se casa con [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. El libro cuenta que este hizo pasar a uno de sus hijos por el fuego (*2 Reyes* 16:3).
 
 Otro hijo, el de ʾĂvī, llega a ser **mèlèkh** a los veinticinco años. Es [[Ḥizqiyyahu|Ḥizqiyyāhū]], que hace desaparecer los lugares altos donde se ofrecían sacrificios, y reina veintinueve años (*2 Reyes* 18:2-4). A su madre solo se la nombra al principio de su reinado.
 

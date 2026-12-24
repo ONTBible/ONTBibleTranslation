@@ -8,15 +8,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tsoḥař* / צֹחַר). No se sabe qué significa este nombre.
 
 ## El padre del vendedor
 
-Tsoḥař no actúa nunca en el relato. Su nombre sirve para designar a su hijo con exactitud. [[ʾAvraham|ʾAvřāhām]], que busca una tumba para Sāřāh, pide que hablen por él a «*ʿÈfřōn, hijo de Tsoḥař*» (*Génesis* 23:8).
+Tsoḥař no actúa nunca en el relato. Su nombre sirve para designar a su hijo con exactitud. [[ʾAvraham|ʾAvřāhām]], que busca una tumba para [[Sarah|Sāřāh]], pide que hablen por él a «[[ʿEfron|ʿÈfřōn]]*, hijo de Tsoḥař*» (*Génesis* 23:8).
 
-El nombre vuelve cuando entierran a ʾAvřāhām en el campo comprado a [[ʿEfron|ʿÈfřōn]] (*Génesis* 25:9). La familia es de Ḥéth, en la región de Ḥèvřōn. Un hijo de Shimʿōn se llama también Tsoḥař; es otro hombre.
+El nombre vuelve cuando entierran a [[ʾAvraham|ʾAvřāhām]] en el campo comprado a [[ʿEfron|ʿÈfřōn]] (*Génesis* 25:9). La familia es de [[Ḥet|Ḥéth]], en la región de [[Ḥevron|Ḥèvřōn]]. Un hijo de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] se llama también Tsoḥař; es otro hombre.
 
 ## Ver también
 

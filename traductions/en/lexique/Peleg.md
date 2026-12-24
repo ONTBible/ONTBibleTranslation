@@ -4,7 +4,7 @@
 
 *PEH-lehg* — the stress is on *PEH*.
 
-## The shém
+## The **Shém**
 
 (*Pèlèg* / פֶּלֶג). The text explains this name on the spot: “*for in his days the earth was divided*” (*Genesis* 10:25). In Hebrew, you can hear the play on words: *Pèlèg*, and *nifləgāh*, “was divided”.
 

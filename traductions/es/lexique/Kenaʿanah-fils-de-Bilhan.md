@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
-(*Kənaʿănāh* / כְּנַעֲנָה). Es la forma femenina de Kənaʿan, el nombre del país. Aquí la lleva un hombre. No se sabe por qué.
+(*Kənaʿănāh* / כְּנַעֲנָה). Es la forma femenina de [[Kenaʿan|Kənaʿan]], el nombre del país. Aquí la lleva un hombre. No se sabe por qué.
 
 ## Un nombre que llevan dos hombres
 
-Kənaʿănāh es el cuarto de los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], en la tribu de Binyāmin (*1 Crónicas* 7:10).
+Kənaʿănāh es el cuarto de los siete hijos de [[Bilhan-fils-de-Yediʿaʾel|Bilhān]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 7:10).
 
-Al [[Kenaʿanah-pere-de-Tsidqiyyahu|otro Kənaʿănāh]] solo se lo conoce por su hijo, Tsidqiyyāh. Este se fabrica un día unos cuernos de hierro, para anunciar al **mèlèkh** de Yisřāʾél, el rey, que va a ganar la guerra (*1 Reyes* 22:11).
+Al [[Kenaʿanah-pere-de-Tsidqiyyahu|otro Kənaʿănāh]] solo se lo conoce por su hijo, [[Tsidqiyyahu-fils-de-Kenaʿanah|Tsidqiyyāh]]. Este se fabrica un día unos cuernos de hierro, para anunciar al **mèlèkh** de [[Yisraʾel|Yisřāʾél]], el rey, que va a ganar la guerra (*1 Reyes* 22:11).
 
 ## Ver también
 

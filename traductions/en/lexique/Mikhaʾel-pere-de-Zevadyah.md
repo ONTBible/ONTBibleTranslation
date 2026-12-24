@@ -7,15 +7,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). The name is a question: “Who is like **ʾÉl**?” **ʾÉl** is a name of God.
 
 ## A name borne by many others
 
-About ten men in the Bible are called Mīkhāʾél. It is also the name of [[Mikhaʾel|the heavenly being]] who defends the people of Yisřāʾél in the book of *Daniel*.
+About ten men in the Bible are called Mīkhāʾél. It is also the name of [[Mikhaʾel|the heavenly being]] who defends the people of [[Yisraʾel|Yisřāʾél]] in the book of *Daniel*.
 
-This one is from the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]. He is named only once, as the father of [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], a chief who comes back from Bāvèl with ʿÈzřāʾ (*Ezra* 8:8).
+This one is from the family of [[Shefatyah-ancêtre-de-372-hommes-revenus|Shəfatyāh]]. He is named only once, as the father of [[Zevadyah-fils-de-Mikhaʾel|Zəvadyāh]], a chief who comes back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 8:8).
 
 ## See also
 

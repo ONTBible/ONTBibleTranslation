@@ -7,7 +7,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yōnāthān* / יוֹנָתָן) significa «**YHWH** ha dado». *Yō* es una forma corta de **YHWH**.
 
@@ -15,7 +15,7 @@
 
 Su hermano [[Yeter-fils-de-Yadaʿ|Yèthèř]] muere sin hijos. Yōnāthān, en cambio, tiene dos: [[Pelet-fils-de-Yonatan|Pèlèth]] y [[Zazaʾ|Zāzāʾ]] (*1 Crónicas* 2:32-33).
 
-Después de estos dos nombres, el libro escribe una frase de conclusión: «*Esos fueron los hijos de Yəřaḥməʾél*». Se cree que la lista ha terminado. Y sin embargo se reanuda en el versículo siguiente, con la historia de Shéshān y de su sirviente.
+Después de estos dos nombres, el libro escribe una frase de conclusión: «*Esos fueron los hijos de [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]]*». Se cree que la lista ha terminado. Y sin embargo se reanuda en el versículo siguiente, con la historia de [[Sheshan|Shéshān]] y de su sirviente.
 
 ## Ver también
 

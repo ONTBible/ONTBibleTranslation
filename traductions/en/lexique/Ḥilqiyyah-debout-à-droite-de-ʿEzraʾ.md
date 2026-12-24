@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥilqiyyāh* / חִלְקִיָּה) means “my share is **YHWH**”. The share is what comes to each person when something is divided. Yāh, at the end, is a short form of **YHWH**.
 
 ## “ʾĀmén, ʾāmén”
 
-Ḥilqiyyāh is the fifth of the six men standing on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4). Before reading, ʿÈzřāʾ blesses **YHWH**. All the people lift up their hands and answer twice “*ʾāmén*”: it is sure, it is true. Then each one bows down, face to the ground (*Nehemiah* 8:6).
+Ḥilqiyyāh is the fifth of the six men standing on the right of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4). Before reading, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] blesses **YHWH**. All the people lift up their hands and answer twice “*ʾāmén*”: it is sure, it is true. Then each one bows down, face to the ground (*Nehemiah* 8:6).
 
 Another [[Ḥilqiyyah-revenu-avec-Zerubbavel|Ḥilqiyyāh]] is a leader of **kohănīm** at the time of the first return. Nothing says which family this one is from.
 

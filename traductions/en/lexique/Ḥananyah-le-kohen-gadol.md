@@ -8,15 +8,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה | *Ananias* / Ἀνανίας). The Greek text writes this Hebrew name the Greek way. It means “Yāh has shown his favor”. *Yāh* is a short form of **YHWH**.
 
 ## “Strike him on the mouth”
 
-Ḥănanyāh is **kohén gādōl**, the first among those who serve in the Temple. [[Shaʾul-de-Tarsos|Shāʾūl]] begins to speak before the council. Ḥănanyāh orders him to be struck on the mouth. Shāʾūl answers that **ʾĔlohīm** will strike him in turn, and calls him a “*whitewashed wall*” (*Acts of the Apostles* 23:3). People reproach him for insulting the **kohén gādōl**. He says he did not know that it was he.
+Ḥănanyāh is **kohén gādōl**, the first among those who serve in the Temple. [[Shaʾul-de-Tarsos|Shāʾūl]] begins to speak before the council. Ḥănanyāh orders him to be struck on the mouth. [[Shaʾul-de-Tarsos|Shāʾūl]] answers that **ʾĔlohīm** will strike him in turn, and calls him a “*whitewashed wall*” (*Acts of the Apostles* 23:3). People reproach him for insulting the **kohén gādōl**. He says he did not know that it was he.
 
-Five days later, Ḥănanyāh goes down to Kaisareia with some elders and a lawyer, [[Tertullos]]. He comes to accuse Shāʾūl before the governor (*Acts of the Apostles* 24:1).
+Five days later, Ḥănanyāh goes down to [[Kaisareia-au-bord-de-la-mer|Kaisareia]] with some elders and a lawyer, [[Tertullos]]. He comes to accuse [[Shaʾul-de-Tarsos|Shāʾūl]] before the governor (*Acts of the Apostles* 24:1).
 
 ## The same name
 

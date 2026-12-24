@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʾŪʾél* / אוּאֵל) means “will of God”. The end of the name is **ʾÉl**, God.
 
 ## Third in the family of Bānī
 
-ʾŪʾél is named only once. He comes after [[Maʿaday|Maʿăday]] and ʿAmřām, in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:34). He married a foreign woman after the return from Bāvèl. The inquiry that showed it began on the first day of the tenth month and ended on the first day of the first month (*Ezra* 10:16-17).
+ʾŪʾél is named only once. He comes after [[Maʿaday|Maʿăday]] and [[ʿAmram-de-la-seconde-famille-de-Bani|ʿAmřām]], in the family of [[Bani-ancêtre-de-la-famille-de-Maʿaday|Bānī]] (*Ezra* 10:34). He married a foreign woman after the return from [[Bavel|Bāvèl]]. The inquiry that showed it began on the first day of the tenth month and ended on the first day of the first month (*Ezra* 10:16-17).
 
 ## How we know this
 

@@ -8,13 +8,13 @@
 - *h*: a real breath, as in “house”.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Shoham* / שֹׁהַם) is the name of a precious stone. We no longer know which one, perhaps onyx.
 
 ## A Léwī with the name of a stone
 
-Two stones of *shoham* were fixed to the shoulders of the high **kohén**. The names of the twelve sons of Yisřāʾél had been engraved on them (*Exodus* 28:9-12). So for a Léwī to be named Shoham is not just any name: the stone belongs to the world of the sanctuary. He himself is of the family of Məřāřī, in the house of [[Yaʿaziyyahu|Yaʿăziyyāhū]] (*1 Chronicles* 24:27). He is listed for the drawing of lots for the service. The Bible says no more about him.
+Two stones of *shoham* were fixed to the shoulders of the high **kohén**. The names of the twelve sons of [[Yisraʾel|Yisřāʾél]] had been engraved on them (*Exodus* 28:9-12). So for a [[Lewi|Léwī]] to be named Shoham is not just any name: the stone belongs to the world of the sanctuary. He himself is of the family of [[Merari|Məřāřī]], in the house of [[Yaʿaziyyahu|Yaʿăziyyāhū]] (*1 Chronicles* 24:27). He is listed for the drawing of lots for the service. The Bible says no more about him.
 
 ## See also
 

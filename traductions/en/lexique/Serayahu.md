@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Səřāyāhū* / שְׂרָיָהוּ) means “Yāhū holds firm”. *Yāhū* is a short form of **YHWH**.
 
 ## An order that fails
 
-Səřāyāhū is “*son of [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]*”. The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] charges him, with two other men, to go and seize Bāřūkh and Yiřməyāhū (*Jeremiah* 36:26).
+Səřāyāhū is “*son of [[ʿAzriʾel-pere-de-Serayahu|ʿAzřīʾél]]*”. The **mèlèkh** [[Yehoyaqim|Yəhōyāqīm]] charges him, with two other men, to go and seize [[Barukh|Bāřūkh]] and [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 36:26).
 
 The two men had already taken shelter: officials of the palace had advised them to hide without saying where. The text adds that **YHWH** himself was hiding them.
 

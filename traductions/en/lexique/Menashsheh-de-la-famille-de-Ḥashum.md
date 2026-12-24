@@ -9,13 +9,13 @@
 - *h*: at the end of the word, it is silent.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mənashshèh* / מְנַשֶּׁה) means “the one who makes one forget”, from the verb *nāshāh*, to forget.
 
 ## A king's name
 
-A **mèlèkh** of Yəhūdāh, a king, was called [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], long before the fall of Yəřūshālayim. This man lives after the return from Bāvèl. He is from the family of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], and his wife comes from another people. He is the second to last of the seven men of Ḥāshum in this situation (*Ezra* 10:33). Another [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] is listed three verses earlier, in the family of Paḥath Mōʾāv.
+A **mèlèkh** of [[Yehudah|Yəhūdāh]], a king, was called [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]], long before the fall of [[Yerushalayim|Yəřūshālayim]]. This man lives after the return from [[Bavel|Bāvèl]]. He is from the family of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]], and his wife comes from another people. He is the second to last of the seven men of [[Ḥashum-ancêtre-d-une-famille-du-premier-retour|Ḥāshum]] in this situation (*Ezra* 10:33). Another [[Menashsheh-de-la-famille-de-Paḥat-Moʾav|Mənashshèh]] is listed three verses earlier, in the family of [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]].
 
 ## The same name
 

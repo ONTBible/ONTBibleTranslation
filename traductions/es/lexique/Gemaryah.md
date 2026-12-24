@@ -9,21 +9,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Gəmařyāh* / גְּמַרְיָה) significa «Yāh ha llevado a término». *Yāh* es una forma corta de **YHWH**.
 
 ## Dos enviados a Bāvèl
 
-Gəmařyāh viaja con [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Su **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], los envía ante Nəvūkhadnètstsař. Llevan al mismo tiempo una carta de [[Yirmeyahu|Yiřməyāhū]] a los exiliados (*Jeremías* 29:3). Dice que el exilio durará setenta años, y que hay que instalarse.
+Gəmařyāh viaja con [[ʾElʿasah-fils-de-Shafan|ʾÈlʿāsāh]]. Su **mèlèkh**, [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]], los envía ante [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Llevan al mismo tiempo una carta de [[Yirmeyahu|Yiřməyāhū]] a los exiliados (*Jeremías* 29:3). Dice que el exilio durará setenta años, y que hay que instalarse.
 
-Su padre se llama Ḥilqiyyāh. Era el nombre del **kohén gādōl**, el primero de los **kohănīm**, que había encontrado el libro en la casa de **YHWH** unos treinta años antes. Es también el nombre del padre de Yiřməyāhū. El texto no dice de qué Ḥilqiyyāh se trata.
+Su padre se llama [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]]. Era el nombre del **kohén gādōl**, el primero de los **kohănīm**, que había encontrado el libro en la casa de **YHWH** unos treinta años antes. Es también el nombre del padre de [[Yirmeyahu|Yiřməyāhū]]. El texto no dice de qué Ḥilqiyyāh se trata.
 
 ## Ver también
 
-Su casa: [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], su padre.
-
-Su hermano: [[ʿAzaryah-fils-de-Ḥilqiyyahu|ʿĂzařyāh]].
+Su casa: [[Ḥilqiyyah-pere-de-Gemaryah|Ḥilqiyyāh]], su padre.
 
 ## Cómo lo sabemos
 

@@ -9,19 +9,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. *Yāh* is a short form of **YHWH**.
 
 ## Who is the Shilonī?
 
-Zəkhařyāh is an ancestor of [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], a leader of Yəhūdāh who lives in Yəřūshālayim. Above him, the verse no longer gives a name but a surname. He is “*son of the Shilonī*” (*Nehemiah* 11:5).
+Zəkhařyāh is an ancestor of [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], a leader of [[Yehudah|Yəhūdāh]] who lives in [[Yerushalayim|Yəřūshālayim]]. Above him, the verse no longer gives a name but a byname. He is “*son of the [[Shiloh|Shilonī]]*” (*Nehemiah* 11:5).
 
-This word can be understood in two ways. It can refer to a man from the town of Shiloh. It can also refer to the family of Shélāh, one of the sons of Yəhūdāh: it bears a very similar name, Shélānī (*Numbers* 26:20). The text does not decide.
+This word can be understood in two ways. It can refer to a man from the town of [[Shiloh]]. It can also refer to the family of [[Shelah|Shélāh]], one of the sons of [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]: it bears a very similar name, [[Shelah|Shélānī]] (*Numbers* 26:20). The text does not decide.
 
 ## See also
 
-His house: Shilonī his ancestor.
+His house: [[Shiloh|Shilonī]] his ancestor.
 
 Son: [[Yoyariv-fils-de-Zekharyah|Yōyāřīv]].
 

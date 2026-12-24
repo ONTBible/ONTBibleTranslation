@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Ḥānān* / חָנָן) significa «benévolo». Viene de *ḥānan*, inclinarse hacia alguien con bondad.
 
 ## La sala de sus hijos
 
-La casa de **YHWH** estaba rodeada de salas. Una de ellas se llamaba «*la sala de los hijos de Ḥānān*» (*Jeremías* 35:4). Es ahí donde [[Yirmeyahu|Yiřməyāhū]] hace sentarse a los Řékhāvīm y les ofrece vino, que ellos rechazan.
+La casa de **YHWH** estaba rodeada de salas. Una de ellas se llamaba «*la sala de los hijos de Ḥānān*» (*Jeremías* 35:4). Es ahí donde [[Yirmeyahu|Yiřməyāhū]] hace sentarse a los [[Rekhav-pere-de-Yehonadav|Řékhāvīm]] y les ofrece vino, que ellos rechazan.
 
 «Hijos» puede designar a sus hijos, o a unos alumnos reunidos en torno a él. En todo caso, había que ser respetado para tener una sala en ese lugar, justo al lado de la de los **sāřīm**, los altos responsables del reino.
 

@@ -8,27 +8,27 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾAḥʾāv* / אַחְאָב) — *ʾāḥ* (אָח), ==the brother==, and *ʾāv* (אָב), ==the father==. It is most often read ==brother of the father==. Perhaps people meant that the child looked like his father. But the meaning of the names formed with *ʾāḥ* is uncertain, and the ONT does not decide.
 
 ## What the corpus does with it
 
-He is the son of ʿOmřī, and he reigns twenty-two years over [[Yisřāʾél]], at [[Shomron|Shoməřōn]]. He marries [[ʾĪzèvèl]], the daughter of [[ʾEtbaʿal|ʾÈthbaʿal]], king of the people of [[Tsīdon]]; he serves [[Baʿal]], builds him a house in his capital, sets up an altar in it, and makes the [[ʾĂshéřāh]]. The text sums him up in one sentence (1 Kings 16:33): ==he did more of this than all the kings of Yisřāʾél before him==.
+He is the son of [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]], and he reigns twenty-two years over [[Yisřāʾél]], at [[Shomron|Shoməřōn]]. He marries [[ʾĪzèvèl]], the daughter of [[ʾEtbaʿal|ʾÈthbaʿal]], king of the people of [[Tsīdon]]; he serves [[Baʿal]], builds him a house in his capital, sets up an altar in it, and makes the [[ʾĂshéřāh]]. The text sums him up in one sentence (1 Kings 16:33): ==he did more of this than all the kings of [[Yisraʾel|Yisřāʾél]] before him==.
 
-And yet his children have **YHWH** in their names — [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]]. ==The house that serves Baʿal names its sons after **YHWH**.== The text does not remark on it; it lets the names speak against the acts.
+And yet his children have **YHWH** in their names — [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]]. ==The house that serves [[Baʿal]] names its sons after **YHWH**.== The text does not remark on it; it lets the names speak against the acts.
 
-Three years without rain. When at last he sees [[ʾÉliyyāhū]], he throws at him: “*Is it you, the one who troubles Yisřāʾél?*” — *ʿokhéř*, the verb for the trouble that [[ʿĀkhān]] had brought on the camp. ʾÉliyyāhū turns it back on him: ==it is not I, it is you, and the house of your father==. Then comes the [[Kařmèl]].
+Three years without rain. When at last he sees [[ʾÉliyyāhū]], he throws at him: “*Is it you, the one who troubles [[Yisraʾel|Yisřāʾél]]?*” — *ʿokhéř*, the verb for the trouble that [[ʿĀkhān]] had brought on the camp. [[ʾEliyyahu|ʾÉliyyāhū]] turns it back on him: ==it is not I, it is you, and the house of your father==. Then comes the [[Kařmèl]].
 
-The vineyard of [[Navot|Nāvōth]] shows him from up close. He wanted the vineyard next to his palace; Nāvōth refuses to sell the inheritance of his fathers. ʾAḥʾāv goes home ==gloomy and angry==, lies down, turns his face away, and does not eat. It is his wife who gets up: “*Is it you who now exercise the* **məlūkhāh** *over Yisřāʾél?*” Nāvōth is stoned on the word of false witnesses. ʾÉliyyāhū is waiting for him in the vineyard: “==*Have you killed, and do you also take possession?*==” — “*Have you found me, my enemy?*”
+The vineyard of [[Navot|Nāvōth]] shows him from up close. He wanted the vineyard next to his palace; [[Navot|Nāvōth]] refuses to sell the inheritance of his fathers. ʾAḥʾāv goes home ==gloomy and angry==, lies down, turns his face away, and does not eat. It is his wife who gets up: “*Is it you who now exercise the* **məlūkhāh** *over [[Yisraʾel|Yisřāʾél]]?*” [[Navot|Nāvōth]] is stoned on the word of false witnesses. [[ʾEliyyahu|ʾÉliyyāhū]] is waiting for him in the vineyard: “==*Have you killed, and do you also take possession?*==” — “*Have you found me, my enemy?*”
 
-Then ʾAḥʾāv tears his clothes, puts sackcloth on his **bāsāř**, fasts, lies down in the sackcloth and walks ==with slow steps==. And **YHWH** says to ʾÉliyyāhū: “*Have you seen how ʾAḥʾāv* ==*has lowered himself*== *before me?*” The harm is put off to the days of his son. The text holds the two together, without making them agree: ==no one sold himself as he did to do the **řaʿ**==, and it is his lowering of himself that **YHWH** points out.
+Then ʾAḥʾāv tears his clothes, puts sackcloth on his **bāsāř**, fasts, lies down in the sackcloth and walks ==with slow steps==. And **YHWH** says to [[ʾEliyyahu|ʾÉliyyāhū]]: “*Have you seen how ʾAḥʾāv* ==*has lowered himself*== *before me?*” The harm is put off to the days of his son. The text holds the two together, without making them agree: ==no one sold himself as he did to do the **řaʿ**==, and it is his lowering of himself that **YHWH** points out.
 
-He dies in war, at Řāmoth [[Gilʿād]]. Only one **nāvīʾ**, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], announces his fall to him; ʾAḥʾāv hates him, he says, ==because he never announces the **tōv** to him, only the **řaʿ**==. He sets out in disguise. A man shoots with a bow ==at random== — the Hebrew says *lə-thummō*, in his simplicity — and the arrow goes in ==between the *dəvāqīm* and the armor==. He is held upright in his chariot until evening, facing [[ʾĂřām]], and his blood runs down to the floor of the chariot. At the pool of Shoməřōn, the dogs lick it up.
+He dies in war, at [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]]. Only one **nāvīʾ**, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], announces his fall to him; ʾAḥʾāv hates him, he says, ==because he never announces the **tōv** to him, only the **řaʿ**==. He sets out in disguise. A man shoots with a bow ==at random== — the Hebrew says *lə-thummō*, in his simplicity — and the arrow goes in ==between the *dəvāqīm* and the armor==. He is held upright in his chariot until evening, facing [[ʾĂřām]], and his blood runs down to the floor of the chariot. At the pool of [[Shomron|Shoməřōn]], the dogs lick it up.
 
 He is also known through his enemies. In 853 BCE, the king of [[ʾAssur|ʾAshshūř]] faces a coalition of kings at Qarqar, and his stele counts the troops: “*two thousand chariots and ten thousand men of ʾAḥʾāv the Israelite*”. No other ally has so many chariots, and the figure makes more than one historian doubt. The Hebrew text does not speak of this battle.
 
-The name remains after him as a measure: [[Mīkhāh]] reproaches his people for keeping ==the works of the house of ʾAḥʾāv==. And Jeremiah 29:21-22 knows another ʾAḥʾāv, son of Qōlāyāh, who speaks as a **nāvīʾ** of lies in [[Bāvèl]], and whom the king has burned.
+The name remains after him as a measure: [[Mīkhāh]] reproaches his people for keeping ==the works of the house of ʾAḥʾāv==. And Jeremiah 29:21-22 knows another [[ʾAḥʾav-fils-de-Qolayah|ʾAḥʾāv]], son of [[Qolayah-pere-d-ʾAḥʾav|Qōlāyāh]], who speaks as a **nāvīʾ** of lies in [[Bāvèl]], and whom the king has burned.
 
 ## See also
 

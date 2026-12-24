@@ -9,7 +9,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*Shūaḥ* / שׁוּחַ). We do not know what this name means.
 
@@ -17,7 +17,7 @@
 
 Shūaḥ closes the list of the sons of [[Qeturah|Qətūřāh]] and [[ʾAvraham|ʾAvřāhām]] (*Genesis* 25:2). Like his brothers, he leaves for the east with a gift from his father.
 
-In the book of *Job*, three friends come to sit beside ʾIyyōv, who has lost everything. One of them is “*Bildad ha-Shūḥī*”, Bildad the man of Shūaḥ (*Job* 2:11). He may descend from this son of ʾAvřāhām. The text does not say so.
+In the book of *Job*, three friends come to sit beside [[ʾIyyov|ʾIyyōv]], who has lost everything. One of them is “[[Bildad]] *ha-Shūḥī*”, [[Bildad]] the man of Shūaḥ (*Job* 2:11). He may descend from this son of [[ʾAvraham|ʾAvřāhām]]. The text does not say so.
 
 ## See also
 

@@ -8,19 +8,19 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*ʿĪřāʾ* / עִירָא). We do not know for certain what this name means.
 
 ## From Təqōaʿ
 
-ʿĪřāʾ, son of [[ʿIqqesh|ʿIqqésh]], is counted among the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:26). He comes from Təqōaʿ, south of Béth Lèḥèm. Dāwid had kept his father's flocks in the same region.
+ʿĪřāʾ, son of [[ʿIqqesh|ʿIqqésh]], is counted among the Thirty, the elite troop of [[Dawid|Dāwid]] (*2 Samuel* 23:26). He comes from [[Teqoaʿ|Təqōaʿ]], south of [[Beit-Leḥem|Béth Lèḥèm]]. [[Dawid|Dāwid]] had kept his father's flocks in the same region.
 
-Two other men around the king are also called ʿĪřāʾ. One is [[ʿIraʾ-le-kohen-de-Dawid|his **kohén**]]. The other, [[ʿIraʾ-le-Yitri|the Yithřī]], is in the same troop as he is. That is why it helps to give the father and the town each time.
+Two other men around the king are also called ʿĪřāʾ. One is [[ʿIraʾ-le-kohen-de-Dawid|his kohén]]. The other, [[ʿIraʾ-le-Yitri|the Yithřī]], is in the same troop as he is. That is why it helps to give the father and the town each time.
 
 ## One month a year
 
-Dāwid divides the army into twelve troops, one for each month. ʿĪřāʾ commands the one for the sixth month. It counts twenty-four thousand men (*1 Chronicles* 27:9). The fighter has become a commander.
+[[Dawid|Dāwid]] divides the army into twelve troops, one for each month. ʿĪřāʾ commands the one for the sixth month. It counts twenty-four thousand men (*1 Chronicles* 27:9). The fighter has become a commander.
 
 ## See also
 

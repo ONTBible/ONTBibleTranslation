@@ -7,13 +7,13 @@
 - *sh*: as in “ship”.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Shammay* / שַׁמַּי). We do not know exactly what this name means.
 
 ## Grandson of a king of Mitsřayim?
 
-Shammay is named between [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] and [[Yishbaḥ]] (*1 Chronicles* 4:17). The next verse speaks of the “*sons of [[Bityah|Bithyāh]], daughter of Pařʿoh*”. If these three are indeed the ones meant, Shammay had as his grandfather the king of Mitsřayim, and as his father a man placed in the tribe of Yəhūdāh. The text says nothing of his life. Two other men of the same tribe bear this name.
+Shammay is named between [[Miryam-enfant-de-la-famille-de-Mered|Miřyām]] and [[Yishbaḥ]] (*1 Chronicles* 4:17). The next verse speaks of the “*sons of [[Bityah|Bithyāh]], daughter of [[Parʿoh-pere-de-Bityah|Pařʿoh]]*”. If these three are indeed the ones meant, Shammay had as his grandfather the king of [[Mitsrayim|Mitsřayim]], and as his father a man placed in the tribe of [[Yehudah|Yəhūdāh]]. The text says nothing of his life. Two other men of the same tribe bear this name.
 
 ## See also
 

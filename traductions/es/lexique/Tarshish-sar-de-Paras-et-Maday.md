@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Tařshīsh* / תַּרְשִׁישׁ). La misma palabra designa una piedra preciosa y un puerto lejano, adonde van los grandes barcos. Aquí es un hombre de la corte de Persia. No se sabe si su nombre tiene un lazo con esa palabra hebrea.
 
 ## El cuarto de los siete
 
-Tařshīsh está en el medio exacto de la lista: tres nombres antes de él, tres después (*Ester* 1:14). Forma parte del pequeño grupo que se acerca al rey ʾĂḥashwéřōsh y al que se consulta sobre la ley.
+Tařshīsh está en el medio exacto de la lista: tres nombres antes de él, tres después (*Ester* 1:14). Forma parte del pequeño grupo que se acerca al rey [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] y al que se consulta sobre la ley.
 
-Está allí cuando [[Memukhan|Məmūkhān]] propone quitarle a Washtī su título de reina. Su nombre no vuelve a escribirse después.
+Está allí cuando [[Memukhan|Məmūkhān]] propone quitarle a [[Washti|Washtī]] su título de reina. Su nombre no vuelve a escribirse después.
 
 ## El mismo nombre
 

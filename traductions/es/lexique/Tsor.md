@@ -7,21 +7,21 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tsoř* / צֹר) — se oye en él ==la roca==: *tsoř* dice la piedra dura, y *tsūř* (צוּר), una palabra muy cercana, la peña. El nombre le va bien a la ciudad: una isla de roca, a setecientos pasos de la orilla, un kilómetro escaso, al mediodía de [[Tsīdon]]. Una ciudad de mercaderes y de marinos, puesta sobre el mar. Alejandro tuvo que construir una calzada en el agua para tomarla, y desde entonces la isla está unida a la costa. *Josué* 19:29 la llama ya «*la ciudad fuerte de Tsoř*».
 
 ## Las manos que construyeron la casa
 
-El corpus la conoce primero como ==aliada==. Ḥīřām, rey de Tsoř, envía a [[Dāwid]] cedro, carpinteros y canteros (*2 Samuel* 5:11). Luego, a [[Shelomoh|Shəlomoh]], las maderas del [[Levanon|Ləvānōn]] para la casa de **YHWH**, y los dos reyes hacen una **bəřīth** (*1 Reyes* 5:26 (5:12)).
+El corpus la conoce primero como ==aliada==. [[Ḥiram-roi-de-Tsor|Ḥīřām]], rey de Tsoř, envía a [[Dāwid]] cedro, carpinteros y canteros (*2 Samuel* 5:11). Luego, a [[Shelomoh|Shəlomoh]], las maderas del [[Levanon|Ləvānōn]] para la casa de **YHWH**, y los dos reyes hacen una **bəřīth** (*1 Reyes* 5:26 (5:12)).
 
-Otro Ḥīřām, hijo de una viuda y de un padre de Tsoř, funde el bronce de las columnas de la casa (*1 Reyes* 7:13-14). ==La casa de **YHWH** lleva el trabajo de Tsoř.==
+Otro [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], hijo de una viuda y de un padre de Tsoř, funde el bronce de las columnas de la casa (*1 Reyes* 7:13-14). ==La casa de **YHWH** lleva el trabajo de Tsoř.==
 
-Ḥīřām llama a Shəlomoh «*mi hermano*» (*1 Reyes* 9:13). Mucho más tarde, *Amós* 1:9 reprochará a Tsoř no haberse acordado de «*la* **bəřīth** *de los hermanos*».
+[[Ḥiram-roi-de-Tsor|Ḥīřām]] llama a [[Shelomoh|Shəlomoh]] «*mi hermano*» (*1 Reyes* 9:13). Mucho más tarde, *Amós* 1:9 reprochará a Tsoř no haberse acordado de «*la* **bəřīth** *de los hermanos*».
 
 ## La ciudad que se decía acabada
 
-Luego viene el juicio, y es largo: *Isaías* 23, y tres capítulos de *Ezequiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] la pinta como un navío: un casco de ciprés, un mástil de cedro del Ləvānōn, una vela de lino bordado venida de [[Mitsřayim]], remeros de las ciudades vecinas. Ella se dice: «*soy* **kālīl** *de belleza*» — ==acabada==. El navío se hunde en el corazón de los mares (*Ezequiel* 27).
+Luego viene el juicio, y es largo: *Isaías* 23, y tres capítulos de *Ezequiel*. [[Yeḥezqeʾl|Yəḥèzqéʾl]] la pinta como un navío: un casco de ciprés, un mástil de cedro del [[Levanon|Ləvānōn]], una vela de lino bordado venida de [[Mitsřayim]], remeros de las ciudades vecinas. Ella se dice: «*soy* **kālīl** *de belleza*» — ==acabada==. El navío se hunde en el corazón de los mares (*Ezequiel* 27).
 
 La ciudad que se llama «roca» será raspada hasta no ser más ==que una peña desnuda==, un lugar donde se tienden las redes (*Ezequiel* 26:4-5). Y *Zacarías* 9:3 hace sonar su nombre: Tsoř se ha construido un *mātsōř*, ==un baluarte==.
 
@@ -35,7 +35,7 @@ El texto habla al rey de una ciudad real, y le atribuye una historia que se remo
 
 ## En tiempos de las Bəsōřōth
 
-La ciudad sigue ahí en tiempos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Viene gente de la región de Tsoř y de Tsīdon para oírlo (*Marcos* 3:8). Él mismo pasa por ese territorio, donde una mujer que no es de [[Yisřāʾél]] le pide las migajas que caen de la mesa (*Marcos* 7:24-30). Más tarde, un barco descarga su mercancía en Tsoř; allí encuentran discípulos, se quedan siete días, y luego todos, ==mujeres y niños incluidos==, acompañan a los viajeros fuera de la ciudad y se arrodillan en la orilla para orar (*Hechos de los Apóstoles* 21:3-6).
+La ciudad sigue ahí en tiempos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Viene gente de la región de Tsoř y de [[Tsidon|Tsīdon]] para oírlo (*Marcos* 3:8). Él mismo pasa por ese territorio, donde una mujer que no es de [[Yisřāʾél]] le pide las migajas que caen de la mesa (*Marcos* 7:24-30). Más tarde, un barco descarga su mercancía en Tsoř; allí encuentran discípulos, se quedan siete días, y luego todos, ==mujeres y niños incluidos==, acompañan a los viajeros fuera de la ciudad y se arrodillan en la orilla para orar (*Hechos de los Apóstoles* 21:3-6).
 
 ## Ver también
 

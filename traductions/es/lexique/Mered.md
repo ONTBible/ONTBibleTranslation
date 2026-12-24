@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Mèřèd* / מֶרֶד). La misma palabra significa «rebelión».
 
 ## El yerno de Pařʿoh
 
-Mèřèd es hijo de [[ʿEzrah|ʿÈzřāh]]. Tiene dos mujeres. A una la llaman «*la Yəhudiyyāh*», la mujer de Yəhūdāh. La otra es [[Bityah|Bithyāh]], «*hija de Pařʿoh, a la que Mèřèd había tomado*» (*1 Crónicas* 4:18). Pařʿoh es el título del rey de Mitsřayim. ¿Cómo se casó un hombre de Yəhūdāh con su hija? Ningún relato lo cuenta.
+Mèřèd es hijo de [[ʿEzrah|ʿÈzřāh]]. Tiene dos mujeres. A una la llaman «*la [[Yehudiyyah|Yəhudiyyāh]]*», la mujer de [[Yehudah|Yəhūdāh]]. La otra es [[Bityah|Bithyāh]], «*hija de [[Parʿoh-pere-de-Bityah|Pařʿoh]], a la que Mèřèd había tomado*» (*1 Crónicas* 4:18). [[Parʿoh|Pařʿoh]] es el título del rey de [[Mitsrayim|Mitsřayim]]. ¿Cómo se casó un hombre de [[Yehudah|Yəhūdāh]] con su hija? Ningún relato lo cuenta.
 
-De esta casa salen varias ciudades: ʾÈshtəmoaʿ, Gədōř, Sōkhō, Zānōaḥ. A los hijos se los llama «padres» de ellas.
+De esta casa salen varias ciudades: [[ʾEshtemoaʿ|ʾÈshtəmoaʿ]], [[Gedor-ville-de-Yehudah|Gədōř]], [[Sokho|Sōkhō]], [[Zanoaḥ|Zānōaḥ]]. A los hijos se los llama «padres» de ellas.
 
 Los dos versículos parecen desordenados. No siempre se ve qué madre tuvo a qué hijos.
 

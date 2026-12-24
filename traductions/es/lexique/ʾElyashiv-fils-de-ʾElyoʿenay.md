@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב). El nombre significa «Dios restablece», vuelve a poner en su sitio lo que estaba perdido.
 
 ## En una familia sin trono
 
-ʾÈlyāshīv es el segundo de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Crónicas* 3:24). Sus antepasados reinaron en Yəřūshālayim hasta la cautividad. Él nace bajo los reyes de Persia. El nombre gustaba en aquel tiempo. Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es entonces el gran **kohén**, el primero de los que sirven en el santuario. Es él quien empieza a levantar de nuevo la muralla, en la Puerta de las Ovejas (*Nehemías* 3:1).
+ʾÈlyāshīv es el segundo de los siete hijos de [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] (*1 Crónicas* 3:24). Sus antepasados reinaron en [[Yerushalayim|Yəřūshālayim]] hasta la cautividad. Él nace bajo los reyes de Persia. El nombre gustaba en aquel tiempo. Otro [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]] es entonces el gran **kohén**, el primero de los que sirven en el santuario. Es él quien empieza a levantar de nuevo la muralla, en la Puerta de las Ovejas (*Nehemías* 3:1).
 
 ## Ver también
 

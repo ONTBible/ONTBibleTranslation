@@ -6,19 +6,19 @@
 
 - *s*: la de «sol», también entre dos vocales.
 
-## El shém
+## El **Shém**
 
 (*Yōséf* / יוֹסֵף | *Iōsēf* / Ἰωσήφ). Es un nombre hebreo escrito a la griega. Significa «él añade».
 
 ## Un miembro del consejo
 
-Yōséf es rico. Viene de Harimathaia, una ciudad de Yəhūdāh, y se sienta en el consejo, en Yəřūshālayim. Ese consejo entregó a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] al gobernador. Él no estaba de acuerdo. *Lucas* lo llama bueno y **tsaddīq**, un hombre recto (*Lucas* 23:50-51).
+Yōséf es rico. Viene de [[Harimathaia]], una ciudad de [[Yehudah|Yəhūdāh]], y se sienta en el consejo, en [[Yerushalayim|Yəřūshālayim]]. Ese consejo entregó a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] al gobernador. Él no estaba de acuerdo. *Lucas* lo llama bueno y **tsaddīq**, un hombre recto (*Lucas* 23:50-51).
 
-*Juan* añade que era discípulo de Yéshūaʿ, «*pero en secreto, por miedo a los Yəhūdīm*» (*Juan* 19:38).
+*Juan* añade que era discípulo de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], «*pero en secreto, por miedo a los [[Yehudah|Yəhūdīm]]*» (*Juan* 19:38).
 
 ## Se atreve
 
-Yéshūaʿ ha muerto, y cae la tarde. El sábado va a empezar. ==Yōséf «*se atrevió a entrar en casa de [[Pilatos]], y pidió el cuerpo de Yéshūaʿ*»== (*Marcos* 15:43). El que se escondía se muestra, pues, ante el gobernador. Pilatos comprueba que Yéshūaʿ está realmente muerto, y luego le da el cuerpo.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ha muerto, y cae la tarde. El sábado va a empezar. ==Yōséf «*se atrevió a entrar en casa de [[Pilatos]], y pidió el cuerpo de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*»== (*Marcos* 15:43). El que se escondía se muestra, pues, ante el gobernador. [[Pilatos]] comprueba que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está realmente muerto, y luego le da el cuerpo.
 
 ## Su propia tumba
 

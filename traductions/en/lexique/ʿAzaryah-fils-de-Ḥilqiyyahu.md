@@ -8,27 +8,25 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāh* / עֲזַרְיָה). The name means “Yāh has helped”. *Yāh* is a short form of **YHWH**.
 
 ## Between a find and a disaster
 
-His father is [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], the high **kohén** who finds the forgotten book in the temple (*2 Kings* 22:8). His son is [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], **kohén** at the time when the armies of Bāvèl burn this temple (*2 Kings* 25:18). He himself stands between the two (*1 Chronicles* 5:39-40 (6:13-14)).
+His father is [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], the high **kohén** who finds the forgotten book in the temple (*2 Kings* 22:8). His son is [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], **kohén** at the time when the armies of [[Bavel|Bāvèl]] burn this temple (*2 Kings* 25:18). He himself stands between the two (*1 Chronicles* 5:39-40 (6:13-14)).
 
 ==The text tells about the father, it tells about the son, and of ʿĂzařyāh it says only his name.== Some thirty years, more or less, separate the two events.
 
 ## One name in place of another
 
-Two registers give the **kohănīm** of Yəřūshālayim. They are alike almost word for word. One begins with “*ʿĂzařyāh, son of Ḥilqiyyāh*” (*1 Chronicles* 9:11). The other writes “*Səřāyāh, son of Ḥilqiyyāh*” (*Nehemiah* 11:11). Is it the father in one and the son in the other? Or a name badly copied? We do not know.
+Two registers give the **kohănīm** of [[Yerushalayim|Yəřūshālayim]]. They are alike almost word for word. One begins with “*ʿĂzařyāh, son of [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*” (*1 Chronicles* 9:11). The other writes “*Səřāyāh, son of [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*” (*Nehemiah* 11:11). Is it the father in one and the son in the other? Or a name badly copied? We do not know.
 
-Finally, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descends from this family: “*son of Səřāyāh, son of ʿĂzařyāh, son of Ḥilqiyyāh*” (*Ezra* 7:1).
+Finally, [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] descends from this family: “*son of [[Serayah-fils-d-ʿAzaryah|Səřāyāh]], son of ʿĂzařyāh, son of [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāh]]*” (*Ezra* 7:1).
 
 ## See also
 
 House: [[Ḥilqiyyahu-fils-de-Shallum|Ḥilqiyyāhū]], the father.
-
-Brother: [[Gemaryah|Gəmařyāh]].
 
 Son: [[Serayah-fils-d-ʿAzaryah|Səřāyāh]].
 

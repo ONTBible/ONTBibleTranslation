@@ -6,7 +6,7 @@
 
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 *Nōd* (*Nōd* / נוֹד) hace oír ==el andar errante==. La misma palabra es un nombre común en un salmo: «*has contado mis andanzas errantes*» (*Salmos* 56:9 (56:8)).
 

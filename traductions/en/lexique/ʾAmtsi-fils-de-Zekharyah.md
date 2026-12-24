@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ts*: in a single movement, as at the end of “cats”.
 
-## The shém
+## The **Shém**
 
 (*ʾAmtsī* / אַמְצִי) is linked to the verb *ʾāmats*, to be strong, to stand firm.
 
 ## In the family of a kohén
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is one of the **kohănīm**, those who serve at the sanctuary. He lives in Yəřūshālayim, with 242 men of his family (*Nehemiah* 11:13). The book of *Nehemiah* gives six of his ancestors, and ʾAmtsī is the third (*Nehemiah* 11:12). The book of *Chronicles* introduces the same ʿĂdāyāh but skips several names: it goes from Yəřoḥām to [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chronicles* 9:12). ʾAmtsī is one of those left out.
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] is one of the **kohănīm**, those who serve at the sanctuary. He lives in [[Yerushalayim|Yəřūshālayim]], with 242 men of his family (*Nehemiah* 11:13). The book of *Nehemiah* gives six of his ancestors, and ʾAmtsī is the third (*Nehemiah* 11:12). The book of *Chronicles* introduces the same [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]] but skips several names: it goes from [[Yeroḥam-fils-de-Pelalyah|Yəřoḥām]] to [[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]] (*1 Chronicles* 9:12). ʾAmtsī is one of those left out.
 
 ## See also
 

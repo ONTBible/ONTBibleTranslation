@@ -8,13 +8,13 @@
 - *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Suntukhē* / Συντύχη). The name is Greek. It comes from a verb that means “to meet”: it is what happens, the chance of a meeting.
 
 ## She fought alongside Shāʾūl
 
-Suntukhē no longer gets along with [[Euodia]] (*Philippians* 4:2). Shāʾūl asks someone, whom he calls “*true companion*” without giving a name, to help them both.
+Suntukhē no longer gets along with [[Euodia]] (*Philippians* 4:2). [[Shaʾul-de-Tarsos|Shāʾūl]] asks someone, whom he calls “*true companion*” without giving a name, to help them both.
 
 He also says why they matter: “*They fought alongside me for the announcement*” (*Philippians* 4:3). The Greek verb is that of athletes who struggle side by side. He adds that the names of those who work with him “*are in the book of life*”.
 

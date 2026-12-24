@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 *ʾĔnōsh* (*ʾĔnōsh* / אֱנוֹשׁ) es un nombre propio, y es también una palabra corriente: ==el humano==. En eso se parece a **ʾādām**, que es las dos cosas a la vez.
 

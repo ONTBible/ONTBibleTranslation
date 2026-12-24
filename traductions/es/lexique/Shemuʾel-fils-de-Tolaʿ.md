@@ -9,15 +9,15 @@
 - *u*: como en «luna».
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Shəmūʾél* / שְׁמוּאֵל). El nombre significa probablemente «nombre de **ʾÉl**», nombre de Dios.
 
 ## El mismo nombre que el nāvīʾ
 
-Este Shəmūʾél es el último nombrado de los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], en la tribu de Yissākhāř (*1 Crónicas* 7:2). Está a la cabeza de una casa de combatientes.
+Este Shəmūʾél es el último nombrado de los seis hijos de [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], en la tribu de [[Yissakhar|Yissākhāř]] (*1 Crónicas* 7:2). Está a la cabeza de una casa de combatientes.
 
-No hay que tomarlo por el gran [[Shemuʾel|Shəmūʾél]], el **nāvīʾ**, el que lleva la palabra de **YHWH** y derrama el aceite sobre la cabeza de Dāwid. Aquel es hijo de ʾÈlqānāh.
+No hay que tomarlo por el gran [[Shemuʾel|Shəmūʾél]], el **nāvīʾ**, el que lleva la palabra de **YHWH** y derrama el aceite sobre la cabeza de Dāwid. Aquel es hijo de [[ʾElqanah-fils-de-Yeroḥam|ʾÈlqānāh]].
 
 ## Ver también
 

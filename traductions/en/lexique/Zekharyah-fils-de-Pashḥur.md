@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. *Yāh* is a short form of **YHWH**.
 
 ## A third Zəkhařyāh in the same list
 
-The list of the inhabitants of Yəřūshālayim gives each one his ancestors. [[Zekharyah-fils-d-ʾAmaryah|A first]] Zəkhařyāh appears in it in verse 4, [[Zekharyah-fils-du-Shiloni|a second]] in verse 5, both from the tribe of Yəhūdāh. This one is of a family of **kohănīm**, the men who serve in the sanctuary. He is the ancestor of [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], four generations further back (*Nehemiah* 11:12).
+The list of the inhabitants of [[Yerushalayim|Yəřūshālayim]] gives each one his ancestors. [[Zekharyah-fils-d-ʾAmaryah|A first]] Zəkhařyāh appears in it in verse 4, [[Zekharyah-fils-du-Shiloni|a second]] in verse 5, both from the tribe of [[Yehudah|Yəhūdāh]]. This one is of a family of **kohănīm**, the men who serve in the sanctuary. He is the ancestor of [[ʿAdayah-fils-de-Yeroḥam|ʿĂdāyāh]], four generations further back (*Nehemiah* 11:12).
 
 ## See also
 

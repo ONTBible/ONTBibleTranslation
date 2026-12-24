@@ -6,7 +6,7 @@
 
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Pèlèth* / פֶּלֶת). We do not know what this name means.
 
@@ -14,7 +14,7 @@
 
 Pèlèth is the elder of the two sons of [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], in the family of [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] (*1 Chronicles* 2:33).
 
-Another [[Pelet-pere-de-ʾOn|Pèlèth]] is mentioned in *Numbers*. He is of the tribe of Řəʾūvén, and his son ʾŌn rises up against Moshèh with Qořaḥ (*Numbers* 16:1). The two men have only the name in common. About this one, the list tells nothing.
+Another [[Pelet-pere-de-ʾOn|Pèlèth]] is mentioned in *Numbers*. He is of the tribe of [[Reʾuven|Řəʾūvén]], and his son [[ʾOn|ʾŌn]] rises up against [[Mosheh|Moshèh]] with [[Qoraḥ|Qořaḥ]] (*Numbers* 16:1). The two men have only the name in common. About this one, the list tells nothing.
 
 ## See also
 

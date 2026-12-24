@@ -6,13 +6,13 @@
 
 - *n*: se oye: se dice *o* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Pādōn* / פָּדוֹן) significa «rescate», el precio pagado para dejar libre a alguien.
 
 ## Un nombre de liberación en la vuelta de Bāvèl
 
-La familia de Pādōn sirve en el templo. Está entre los *nəthīnīm*, los «dados», que se cuentan en la vuelta de Bāvèl, después de las de [[Qeros|Qéřos]] y de Sīʿăhāʾ (*Esdras* 2:44; *Nehemías* 7:47). Pādōn, el antepasado, vivió antes de esa vuelta, no se sabe cuándo. Nadie puede decir por qué sus padres lo habían llamado «rescate». Ningún otro hombre lleva este nombre en la Biblia.
+La familia de Pādōn sirve en el templo. Está entre los [[Netinim|nəthīnīm]], los «dados», que se cuentan en la vuelta de [[Bavel|Bāvèl]], después de las de [[Qeros|Qéřos]] y de [[Siʿahaʾ|Sīʿăhāʾ]] (*Esdras* 2:44; *Nehemías* 7:47). Pādōn, el antepasado, vivió antes de esa vuelta, no se sabe cuándo. Nadie puede decir por qué sus padres lo habían llamado «rescate». Ningún otro hombre lleva este nombre en la Biblia.
 
 ## Cómo lo sabemos
 

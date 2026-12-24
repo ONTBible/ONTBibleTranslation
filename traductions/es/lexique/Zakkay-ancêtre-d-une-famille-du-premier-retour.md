@@ -6,13 +6,13 @@
 
 - *kk*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Zakkay* / זַכַּי) significa «puro», de un verbo que significa ser claro, estar limpio.
 
 ## Setecientos sesenta, dos veces
 
-Los hijos de Zakkay son la séptima familia contada a la vuelta de Bāvèl: 760 hombres (*Esdras* 2:9). Para muchas familias, *Esdras* y *Nehemías* dan números diferentes. Para esta, coinciden (*Nehemías* 7:14). Después, la familia desaparece. No está entre las que suben más tarde con ʿÈzřāʾ, ni en la lista de los matrimonios con extranjeras. De Zakkay, el antepasado, la Biblia solo guarda el nombre.
+Los hijos de Zakkay son la séptima familia contada a la vuelta de [[Bavel|Bāvèl]]: 760 hombres (*Esdras* 2:9). Para muchas familias, *Esdras* y *Nehemías* dan números diferentes. Para esta, coinciden (*Nehemías* 7:14). Después, la familia desaparece. No está entre las que suben más tarde con [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], ni en la lista de los matrimonios con extranjeras. De Zakkay, el antepasado, la Biblia solo guarda el nombre.
 
 ## El mismo nombre
 

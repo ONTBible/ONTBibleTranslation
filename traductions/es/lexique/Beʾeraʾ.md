@@ -8,13 +8,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Bəʾéřāʾ* / בְּאֵרָא). El nombre viene de *bəʾéř*, el pozo.
 
 ## El undécimo hijo
 
-Bəʾéřāʾ es el último nombrado de los once hijos de [[Tsofaḥ|Tsōfaḥ]] (*1 Crónicas* 7:37). En un país donde falta el agua una parte del año, un pozo da vida a una familia y a sus animales. Se entiende que un niño haya podido recibir ese nombre. La Biblia conoce también una ciudad llamada Bəʾéř, «Pozo». Él es de la tribu de ʾĀshéř.
+Bəʾéřāʾ es el último nombrado de los once hijos de [[Tsofaḥ|Tsōfaḥ]] (*1 Crónicas* 7:37). En un país donde falta el agua una parte del año, un pozo da vida a una familia y a sus animales. Se entiende que un niño haya podido recibir ese nombre. La Biblia conoce también una ciudad llamada [[Beʾer|Bəʾéř]], «Pozo». Él es de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]].
 
 ## Ver también
 

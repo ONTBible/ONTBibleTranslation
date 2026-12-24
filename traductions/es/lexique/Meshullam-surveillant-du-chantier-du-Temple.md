@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם): no se sabe con exactitud qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
 ## El cuarto jefe de obra
 
-Məshullām es un hombre de Léwī, de la rama de [[Qehat|Qəhāth]]. Con [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]], dirige las reparaciones del Templo bajo Yoʾshiyyāhū (*2 Crónicas* 34:12). Otro [[Meshullam-grand-pere-de-Shafan|Məshullām]] toca la misma historia: es el abuelo de Shāfān, el escriba que lleva el dinero de las obras (*2 Reyes* 22:3). Nada dice que los dos hombres sean parientes.
+Məshullām es un hombre de [[Lewi|Léwī]], de la rama de [[Qehat|Qəhāth]]. Con [[Zekharyah-surveillant-du-chantier-du-Temple|Zəkhařyāh]], dirige las reparaciones del Templo bajo [[Yoʾshiyyahu|Yoʾshiyyāhū]] (*2 Crónicas* 34:12). Otro [[Meshullam-grand-pere-de-Shafan|Məshullām]] toca la misma historia: es el abuelo de [[Shafan-fils-d-ʾAtsalyahu|Shāfān]], el escriba que lleva el dinero de las obras (*2 Reyes* 22:3). Nada dice que los dos hombres sean parientes.
 
 ## El mismo nombre
 

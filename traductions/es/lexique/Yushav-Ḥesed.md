@@ -11,13 +11,13 @@
 - *s*: la de «sol», también entre dos vocales.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yūshav Ḥèsèd* / יוּשַׁב חֶסֶד). El nombre está hecho de dos palabras: «el **ḥèsèd** será devuelto». El **ḥèsèd** es la bondad fiel, la que cumple su palabra.
 
 ## Una frase por nombre
 
-Casi todos los nombres de la lista caben en una palabra. Este es una pequeña frase. Yūshav viene del verbo volver, *shūv*, el que se emplea también para los cautivos que regresan a su tierra. Ahora bien, el padre del niño, [[Zerubbavel|Zəřubbāvèl]], es justamente el hombre que condujo la vuelta de Bāvèl. El texto no hace por sí mismo esta relación. Yūshav Ḥèsèd es el último nombrado de sus hijos (*1 Crónicas* 3:20).
+Casi todos los nombres de la lista caben en una palabra. Este es una pequeña frase. Yūshav viene del verbo volver, *shūv*, el que se emplea también para los cautivos que regresan a su tierra. Ahora bien, el padre del niño, [[Zerubbavel|Zəřubbāvèl]], es justamente el hombre que condujo la vuelta de [[Bavel|Bāvèl]]. El texto no hace por sí mismo esta relación. Yūshav Ḥèsèd es el último nombrado de sus hijos (*1 Crónicas* 3:20).
 
 ## Ver también
 

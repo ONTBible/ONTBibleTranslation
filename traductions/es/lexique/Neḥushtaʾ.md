@@ -10,7 +10,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Nəḥushtāʾ* / נְחֻשְׁתָּא). El nombre se parece a *nəḥoshèth*, el cobre. Vendría de ahí.
 
@@ -18,7 +18,7 @@
 
 Nəḥushtāʾ es la **ʾishshāh** de [[Yehoyaqim|Yəhōyāqīm]]. Su hijo [[Yehoyakhin|Yəhōyākhīn]] llega a ser **mèlèkh** a los dieciocho años, y a ella se la nombra en esa ocasión (*2 Reyes* 24:8).
 
-Tres meses más tarde, el ejército de Bāvèl está allí. El joven rey sale a rendirse, «*él y su madre*» (*2 Reyes* 24:12). Ella parte con él hacia Bāvèl. Yiřməyāhū se lo había anunciado al hijo: tú y «*tu madre que te dio a luz*», morirán allá (*Jeremías* 22:26).
+Tres meses más tarde, el ejército de [[Bavel|Bāvèl]] está allí. El joven rey sale a rendirse, «*él y su madre*» (*2 Reyes* 24:12). Ella parte con él hacia [[Bavel|Bāvèl]]. [[Yirmeyahu|Yiřməyāhū]] se lo había anunciado al hijo: tú y «*tu madre que te dio a luz*», morirán allá (*Jeremías* 22:26).
 
 ## Ver también
 

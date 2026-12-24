@@ -7,7 +7,7 @@
 - *oo*: as in “moon”.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Binnūy* / בִּנּוּי) means “built”, from the verb *bānāh*, to build.
 

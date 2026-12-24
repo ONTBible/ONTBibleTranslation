@@ -8,7 +8,7 @@
 - *u*: como en «luna».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*Yāshūv* / יָשׁוּב). El nombre significa «él vuelve», o «él volverá», del verbo *shūv*, volver.
 
@@ -16,11 +16,11 @@
 
 [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] tiene cuatro hijos. El tercero, en el *Génesis*, se llama Yōv (*Génesis* 46:13). El nombre es más corto: le falta una letra, la *shīn*.
 
-Cuando Moshèh manda contar las tribus antes de la entrada en Kənaʿan, el mismo lugar lo ocupa Yāshūv, y su familia se llama los Yāshūvī (*Números* 26:24). *1 Crónicas* 7:1 da también este nombre, siempre en tercer lugar, con una pequeña diferencia de escritura. La Biblia no dice si el hombre cambió de nombre o si una de las listas lo copió mal.
+Cuando [[Mosheh|Moshèh]] manda contar las tribus antes de la entrada en [[Kenaʿan|Kənaʿan]], el mismo lugar lo ocupa Yāshūv, y su familia se llama los Yāshūvī (*Números* 26:24). *1 Crónicas* 7:1 da también este nombre, siempre en tercer lugar, con una pequeña diferencia de escritura. La Biblia no dice si el hombre cambió de nombre o si una de las listas lo copió mal.
 
 ## Una tribu numerosa
 
-Las cuatro familias de Yissākhāř dan juntas sesenta y cuatro mil trescientos hombres de veinte años o más (*Números* 26:25). Del propio Yāshūv no se cuenta ningún gesto. Se sabe que era hijo de Yissākhāř y que había gente que decía venir de él.
+Las cuatro familias de [[Yissakhar|Yissākhāř]] dan juntas sesenta y cuatro mil trescientos hombres de veinte años o más (*Números* 26:25). Del propio Yāshūv no se cuenta ningún gesto. Se sabe que era hijo de [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]] y que había gente que decía venir de él.
 
 ## Ver también
 

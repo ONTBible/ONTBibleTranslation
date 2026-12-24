@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
-(*ʿÉdèř* / עֵדֶר) means “flock”. It is the word used for the sheep that Dāwid looks after when he is young (*1 Samuel* 17:34).
+(*ʿÉdèř* / עֵדֶר) means “flock”. It is the word used for the sheep that [[Dawid|Dāwid]] looks after when he is young (*1 Samuel* 17:34).
 
 ## The second of three
 
-ʿÉdèř is a man of Léwī from the family of Məřāřī. His father, [[Mushi|Mūshī]], has three sons, and ʿÉdèř is in the middle, between [[Maḥli-fils-de-Mushi|Maḥlī]] and [[Yerimot-fils-de-Mushi|Yəřīmōth]] (*1 Chronicles* 23:23). In the time of the desert, the sons of Məřāřī carried the boards and the columns of the tent of **YHWH** (*Numbers* 4:31). Under [[Dawid|Dāwid]], that work is over. Lots are cast for their place in the new service, and ʿÉdèř is on the list again (*1 Chronicles* 24:30).
+ʿÉdèř is a man of [[Lewi|Léwī]] from the family of [[Merari|Məřāřī]]. His father, [[Mushi|Mūshī]], has three sons, and ʿÉdèř is in the middle, between [[Maḥli-fils-de-Mushi|Maḥlī]] and [[Yerimot-fils-de-Mushi|Yəřīmōth]] (*1 Chronicles* 23:23). In the time of the desert, the sons of [[Merari|Məřāřī]] carried the boards and the columns of the tent of **YHWH** (*Numbers* 4:31). Under [[Dawid|Dāwid]], that work is over. Lots are cast for their place in the new service, and ʿÉdèř is on the list again (*1 Chronicles* 24:30).
 
 ## See also
 

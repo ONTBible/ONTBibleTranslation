@@ -15,17 +15,19 @@ When they come out of the ark, the text counts the family in this way: “[[Noa�
 
 ## Walking with ʾĔlohīm
 
-Here is the verse where this small word carries everything: “[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] *walked ==with==* the **ʾĔlohīm**” (Genesis 5:22, then 5:24).
+Here is a verse that stands on this small word: “[[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] *walked ==with==* the **ʾĔlohīm**” (Genesis 5:22, then 5:24).
 
-The text could have said “before”. It says it for [[ʾAvřām]]: “*Walk ==before== me*” (17:1). It could have said “behind”, as one follows a master. ==With==: two who go at the same pace.
+The text could have said “before”. It says so for [[ʾAvřām]]: “*Walk ==before== me*” (17:1). It could have said “behind”, as a servant walks behind his master. ==With==: two who go at the same pace.
 
-The Bible uses this turn of phrase only for [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] and for [[Noaḥ]] (6:9). Much later, **YHWH** will say almost the same thing of Léwī: “*He walked with me, in* **shālōm**” (Malachi 2:6).
+The Bible uses this turn of phrase only for [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] and for [[Noaḥ]] (6:9). Much later, **YHWH** will say almost the same thing of [[Lewi|Léwī]]: “*He walked with me, in* **shālōm**” (Malachi 2:6).
 
 ## When someone is with you
 
-It is also the word of a promise. **YHWH** says to [[Yitsḥāq]], at night: “*Do not be afraid, for I am ==with you==*” (Genesis 26:24). The story says it of a child driven out into the desert: “**ʾĔlohīm** *was ==with== the boy, and he grew up*” (21:20). And of Yōséf, sold as a slave: “**YHWH** *was ==with== Yōséf*” (39:2).
+“I am with you.” In English too, this can be said by someone who is far away. It means: you are not facing this alone.
 
-It serves, finally, for the **bəřīth**: “*I will make my* **bəřīth** *stand ==with you==*” (6:18).
+It is also the word of a promise. **YHWH** says to [[Yitsḥāq]], at night: “*Do not be afraid, for I am ==with you==*” (Genesis 26:24). The story says it of a child driven out into the desert: “**ʾĔlohīm** *was ==with== the boy, and he grew up*” (21:20). And of [[Yosef-fils-de-Yaʿaqov|Yōséf]], sold as a slave: “**YHWH** *was ==with== [[Yosef-fils-de-Yaʿaqov|Yōséf]]*” (39:2). The desert is still a desert, and [[Yosef-fils-de-Yaʿaqov|Yōséf]] is still a slave. Someone is there.
+
+Finally, it serves for the **bəřīth**: “*I will make my* **bəřīth** *stand ==with you==*” (6:18).
 
 ## Its twin
 

@@ -10,13 +10,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*ʿAqqūv* / עַקּוּב). The name resembles the verb *ʿāqav*, to grab by the heel or to deceive. It is also the verb that is heard in the name of Yaʿăqov.
+(*ʿAqqūv* / עַקּוּב). The name resembles the verb *ʿāqav*, to grab by the heel or to deceive. It is also the verb that is heard in the name of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## In the middle of seven brothers
 
-[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] has seven sons. ʿAqqūv is the fourth, and so the one in the middle: three before him, three after (*1 Chronicles* 3:24). They are of the house of Dāwid, long after the return from Bāvèl. In that period, other men named ʿAqqūv serve in Yəřūshālayim. [[ʿAqquv-chef-d-une-famille-de-portiers|One]] is a gatekeeper (*1 Chronicles* 9:17), [[ʿAqquv-qui-explique-la-torah|another]] explains the law to the people (*Nehemiah* 8:7).
+[[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]] has seven sons. ʿAqqūv is the fourth, and so the one in the middle: three before him, three after (*1 Chronicles* 3:24). They are of the house of [[Dawid|Dāwid]], long after the return from [[Bavel|Bāvèl]]. In that period, other men named ʿAqqūv serve in [[Yerushalayim|Yəřūshālayim]]. [[ʿAqquv-chef-d-une-famille-de-portiers|One]] is a gatekeeper (*1 Chronicles* 9:17), [[ʿAqquv-qui-explique-la-torah|another]] explains the law to the people (*Nehemiah* 8:7).
 
 ## See also
 

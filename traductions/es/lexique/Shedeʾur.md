@@ -10,15 +10,15 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Shədéʾūř* / שְׁדֵיאוּר). No se sabe con certeza qué significa este nombre. El final se parece a la palabra *ʾūř*, la llama.
 
 ## Cinco veces detrás de su hijo
 
-Shədéʾūř es de la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]]. Su hijo [[ʾElitsur|ʾĔlītsūř]] es su jefe en el desierto.
+Shədéʾūř es de la tribu de [[Reʾuven|Řəʾūvén]]. Su hijo [[ʾElitsur|ʾĔlītsūř]] es su jefe en el desierto.
 
-En el censo, **YHWH** dicta a Moshèh los nombres de los que lo ayudarán. Los da con el de su padre: «*Por Řəʾūvén, ʾĔlītsūř, hijo de Shədéʾūř*» (*Números* 1:5). La fórmula vuelve cuando se colocan las tiendas, el día en que ʾĔlītsūř lleva sus presentes, y otra vez en el momento de la partida (*Números* 2:10; 7:30; 7:35; 10:18).
+En el censo, **YHWH** dicta a [[Mosheh|Moshèh]] los nombres de los que lo ayudarán. Los da con el de su padre: «*Por [[Reʾuven|Řəʾūvén]], [[ʾElitsur|ʾĔlītsūř]], hijo de Shədéʾūř*» (*Números* 1:5). La fórmula vuelve cuando se colocan las tiendas, el día en que [[ʾElitsur|ʾĔlītsūř]] lleva sus presentes, y otra vez en el momento de la partida (*Números* 2:10; 7:30; 7:35; 10:18).
 
 No se sabe nada más de Shədéʾūř. El texto no dice si seguía vivo en ese momento.
 

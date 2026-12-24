@@ -1,0 +1,40 @@
+# ʾĀsāʾ、ʾÈlqānāhの息子
+
+## 発音
+
+*ʾa-SA* — *SA*を強く発音します。
+
+- *ʾ*：語の頭では、ほとんど聞こえません。声が、すぱっと始まります。
+- *s*：「サ」の最初の音。母音にはさまれても、「ザ」のようには濁りません。
+
+## **Shém**（名）
+
+(*ʾĀsāʾ* / אָסָא)は「いやす人」という意味かもしれません。
+
+## あるmèlèkhの名
+
+名高い[[ʾAsaʾ|ʾĀsāʾ]]は、[[Yehudah|Yəhūdāh]]の**mèlèkh**、王でした。こちらの[[ʾAsaʾ|ʾĀsāʾ]]は[[Lewi|Léwī]]の人で、息子の[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]を通してしか知られていません（*歴代誌上* 9:16）。家族は、[[Netofah|Nətofāh]]の人々の村々とつながりがあります。彼の名は、[[Bavel|Bāvèl]]からの帰還の後に国に住む人々の一覧にあります。似た一覧を載せる*ネヘミヤ記* 11章は、彼のことも息子のことも語っていません。
+
+## あわせて読む
+
+家：父[[ʾElqanah-pere-d-ʾAsaʾ|ʾÈlqānāh]]。
+
+息子：[[Berekhyah-fils-d-ʾAsaʾ|Bèřèkhyāh]]。
+
+## 同じ名の人
+
+ほかに1人がこの名を持っています。
+
+- [[ʾAsaʾ|ʾĀsāʾ、Yəhūdāhのmèlèkh]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אָסָאの項。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · אָסָא
+
+この名を持つ人は何人もいます。609番は、その全員に共通の番号です。

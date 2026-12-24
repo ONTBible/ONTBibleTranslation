@@ -10,21 +10,21 @@
 - *d*: se oye, incluso al final de la palabra.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). El nombre significa «mi pariente es majestad». El pariente, aquí, es alguien de la familia; se trata probablemente de Dios.
 
 ## Padre de un jefe
 
-ʿAmmīhūd es de la tribu de [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]. En los *Números* solo aparece detrás de su hijo [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]. Este ayuda a Moshèh a contar a los hombres, y luego conduce a la tribu por el desierto (*Números* 1:10; 10:22).
+ʿAmmīhūd es de la tribu de [[ʾEfrayim|ʾÈfřayim]]. En los *Números* solo aparece detrás de su hijo [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]]. Este ayuda a [[Mosheh|Moshèh]] a contar a los hombres, y luego conduce a la tribu por el desierto (*Números* 1:10; 10:22).
 
 A otros cuatro hombres llamados ʿAmmīhūd se los conoce como padres de alguien, y nada más. De este se sabe un poco más.
 
 ## Una familia que lleva a Yəhōshuaʿ
 
-Una lista de *1 Crónicas* da la sucesión de las generaciones en la casa de ʾÈfřayim. En ella se lee: Laʿdān, luego ʿAmmīhūd, luego ʾĔlīshāmāʿ, luego Nūn, luego Yəhōshuaʿ (*1 Crónicas* 7:26-27).
+Una lista de *1 Crónicas* da la sucesión de las generaciones en la casa de [[ʾEfrayim|ʾÈfřayim]]. En ella se lee: [[Laʿdan|Laʿdān]], luego ʿAmmīhūd, luego [[ʾElishamaʿ-fils-de-ʿAmmihud|ʾĔlīshāmāʿ]], luego [[Nun|Nūn]], luego [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*1 Crónicas* 7:26-27).
 
-==Yəhōshuaʿ, que hará entrar al pueblo en Kənaʿan, sería, pues, el bisnieto de ʿAmmīhūd.== Los *Números* no dicen nada de ello, pero los nombres del padre y del hijo son los mismos, y la tribu también.
+==[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], que hará entrar al pueblo en [[Kenaʿan|Kənaʿan]], sería, pues, el bisnieto de ʿAmmīhūd.== Los *Números* no dicen nada de ello, pero los nombres del padre y del hijo son los mismos, y la tribu también.
 
 ## Ver también
 

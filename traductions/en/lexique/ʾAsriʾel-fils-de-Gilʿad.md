@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾAsřīʾél* / אַשְׂרִיאֵל). We do not know what this name means. It ends in **ʾÉl**, God.
 
 ## The third on the list
 
-When the tribes are counted on the banks of the Yařdén, ʾAsřīʾél is the third of the six sons of [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Numbers* 26:31). He keeps the same place when lots are drawn for the land of the families of [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Joshua* 17:2).
+When the tribes are counted on the banks of the [[Yarden|Yařdén]], ʾAsřīʾél is the third of the six sons of [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Numbers* 26:31). He keeps the same place when lots are drawn for the land of the families of [[Menashsheh|Mənashshèh]] (*Joshua* 17:2).
 
-*1 Chronicles* 7:14 also mentions an [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], but it calls him a son of Mənashshèh, born of his concubine, a woman of ʾĂřām. Is he another man, or the same one attached differently? The text does not allow us to decide.
+*1 Chronicles* 7:14 also mentions an [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾél]], but it calls him a son of [[Menashsheh-fils-de-Yosef|Mənashshèh]], born of his concubine, a woman of [[ʾAram|ʾĂřām]]. Is he another man, or the same one attached differently? The text does not allow us to decide.
 
 ## See also
 

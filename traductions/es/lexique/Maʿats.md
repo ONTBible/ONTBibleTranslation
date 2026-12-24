@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Maʿats* / מַעַץ). No se sabe qué significa este nombre.
 
 ## Tres generaciones de primogénitos
 
-Su abuelo [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] es un primogénito. Su padre [[Ram-fils-de-Yeraḥmeʾel|Řām]] también. A Maʿats se lo nombra a la cabeza de los hijos de Řām: es probablemente, a su vez, el primogénito (*1 Crónicas* 2:27).
+Su abuelo [[Yeraḥmeʾel-fils-de-Ḥetsron|Yəřaḥməʾél]] es un primogénito. Su padre [[Ram-fils-de-Yeraḥmeʾel|Řām]] también. A Maʿats se lo nombra a la cabeza de los hijos de [[Ram-fils-de-Yeraḥmeʾel|Řām]]: es probablemente, a su vez, el primogénito (*1 Crónicas* 2:27).
 
-De ordinario, el primogénito recibe la mayor parte de la herencia. Sin embargo, la lista no le conoce ningún hijo, y sigue con los hijos de un tío más joven, ʾŌnām.
+De ordinario, el primogénito recibe la mayor parte de la herencia. Sin embargo, la lista no le conoce ningún hijo, y sigue con los hijos de un tío más joven, [[ʾOnam-fils-de-Yeraḥmeʾel|ʾŌnām]].
 
 ## Ver también
 

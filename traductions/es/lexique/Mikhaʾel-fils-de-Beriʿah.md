@@ -7,15 +7,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). El nombre es una pregunta: «¿Quién es como Dios?»
 
 ## El nombre de un jefe del cielo
 
-Mīkhāʾél es el séptimo hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], en la tribu de Binyāmin (*1 Crónicas* 8:16). Otros diez llevan este nombre en la Biblia.
+Mīkhāʾél es el séptimo hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]], en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:16). Otros diez llevan este nombre en la Biblia.
 
-[[Mikhaʾel|El más conocido]] no es un hombre. En el libro de Dāniyyéʾl es un **sař**, un jefe entre los que están de pie ante Dios, y acude en ayuda del que habla a Dāniyyéʾl (*Daniel* 10:13). Nuestro Mīkhāʾél, en cambio, es un hombre de familia. Solo se conoce a su padre y a sus hermanos.
+[[Mikhaʾel|El más conocido]] no es un hombre. En el libro de [[Daniyyeʾl|Dāniyyéʾl]] es un **sař**, un jefe entre los que están de pie ante Dios, y acude en ayuda del que habla a [[Daniyyeʾl|Dāniyyéʾl]] (*Daniel* 10:13). Nuestro Mīkhāʾél, en cambio, es un hombre de familia. Solo se conoce a su padre y a sus hermanos.
 
 ## Ver también
 

@@ -7,13 +7,13 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*ʾÈshkol* / אֶשְׁכֹּל), ==el racimo==. Es la palabra corriente para un racimo de uvas.
 
 ## El aliado
 
-[[ʾAvřām]] vive junto a los robles de [[Mamřéʾ]], cerca de [[Ḥèvřōn]]. Tiene vecinos: [[Mamřéʾ]] el [[ʾĔmořī]], y sus dos hermanos, [[ʾÈshkol]] y [[ʿĀnéř]]. Los tres están unidos a él por una **bəřīth** (*Génesis* 14:13). Cuando se llevan a [[Lōt]], salen con él, y a la vuelta él se ocupa de que tengan su parte (14:24).
+[[ʾAvřām]] vive junto a los robles de [[Mamřéʾ]], cerca de [[Ḥèvřōn]]. Tiene vecinos: [[Mamřéʾ]] el [[ʾĔmořī]], y sus dos hermanos, ʾÈshkol y [[ʿĀnéř]]. Los tres están unidos a él por una **bəřīth** (*Génesis* 14:13). Cuando se llevan a [[Lōt]], salen con él, y a la vuelta él se ocupa de que tengan su parte (14:24).
 
 ## El racimo
 

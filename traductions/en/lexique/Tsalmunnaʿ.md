@@ -9,25 +9,25 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *nn*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
-(*Tsalmunnāʿ* / צַלְמֻנָּע). A Hebrew ear can hear “shade refused” in it. But this man is from Midyān, and we do not know if that is the true meaning of his name.
+(*Tsalmunnāʿ* / צַלְמֻנָּע). A Hebrew ear can hear “shade refused” in it. But this man is from [[Midyan|Midyān]], and we do not know if that is the true meaning of his name.
 
 ## The one they do not believe is beaten
 
-Tsalmunnāʿ and [[Zevaḥ|Zèvaḥ]] are the **məlākhīm**, the kings, of Midyān. Their army is routed. [[Gidʿon|Gidʿōn]] has crossed the river Yařdén to capture them, with three hundred exhausted men.
+Tsalmunnāʿ and [[Zevaḥ|Zèvaḥ]] are the **məlākhīm**, the kings, of [[Midyan|Midyān]]. Their army is routed. [[Gidʿon|Gidʿōn]] has crossed the river [[Yarden|Yařdén]] to capture them, with three hundred exhausted men.
 
-At Sukkōth, he asks for bread. The **sāřīm** of the town mock him: “*Is the hand of Zèvaḥ and Tsalmunnāʿ already in yours, that we should give bread to your army?*” (*Judges* 8:6). They are afraid of betting on the wrong side. Gidʿōn promises to come back and punish them.
+At [[Sukkot|Sukkōth]], he asks for bread. The **sāřīm** of the town mock him: “*Is the hand of [[Zevaḥ|Zèvaḥ]] and Tsalmunnāʿ already in yours, that we should give bread to your army?*” (*Judges* 8:6). They are afraid of betting on the wrong side. [[Gidʿon|Gidʿōn]] promises to come back and punish them.
 
 ## The capture
 
-They have fifteen thousand men left, at Qařqoř. The camp believes it is safe when Gidʿōn attacks. The two **məlākhīm** flee. He pursues them and takes them alive (*Judges* 8:12). Then he goes back through Sukkōth and shows them to those who had laughed.
+They have fifteen thousand men left, at [[Qarqor|Qařqoř]]. The camp believes it is safe when [[Gidʿon|Gidʿōn]] attacks. The two **məlākhīm** flee. He pursues them and takes them alive (*Judges* 8:12). Then he goes back through [[Sukkot|Sukkōth]] and shows them to those who had laughed.
 
 ## Moons on the necks of the camels
 
-Gidʿōn questions them about some men they killed at Tāvōř. They were his brothers. He would have spared the two prisoners, he says, if they had let them live.
+[[Gidʿon|Gidʿōn]] questions them about some men they killed at [[Tavor|Tāvōř]]. They were his brothers. He would have spared the two prisoners, he says, if they had let them live.
 
-His son does not dare to strike. The prisoners then say to Gidʿōn: “*Get up yourself, and strike us, for as the man is, so is his strength*” (*Judges* 8:21). ==He kills them, and takes the moon-shaped ornaments hanging from the necks of their camels.==
+His son does not dare to strike. The prisoners then say to [[Gidʿon|Gidʿōn]]: “*Get up yourself, and strike us, for as the man is, so is his strength*” (*Judges* 8:21). ==He kills them, and takes the moon-shaped ornaments hanging from the necks of their camels.==
 
 ## How we know this
 

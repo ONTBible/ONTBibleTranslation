@@ -1,0 +1,46 @@
+# Géřāʾ、Bèlaʿの息子
+
+## 発音
+
+*ge-ŘA* — *ŘA*を強く発音します。
+
+- *g*：いつも「ガ」の最初の音です。「ジ」の音にはなりません。
+- *ř*：舌先を震わせる巻き舌の「ルルル」。スペイン語、イタリア語、アラビア語の*r*と同じです。日本語のラ行のように一度はじくだけでも、英語の*r*のように舌を丸めるだけでもありません。
+- *ʾ*：文字としては書きますが、ここでは聞こえません。
+
+## **Shém**（名）
+
+(*Géřāʾ* / גֵּרָא)。この名の意味は確かではありません。
+
+## 同じ一覧に二度
+
+Géřāʾは[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]の二番目の息子です（*歴代誌上* 8:3）。二節あと、同じ名の並びの中に、もう一度「*そしてGéřāʾ*」とあります（*歴代誌上* 8:5）。同じ名の兄弟が二人いたのでしょうか。一つの名が二度書き写されたのでしょうか。分かっていません。
+
+[[Binyamin|Binyāmin]]の部族は、この名を好みました。*創世記*は、[[Geraʾ-fils-de-Binyamin|Binyāminの息子]]の一人をこの名で呼んでいます（*創世記* 46:21）。[[Dawid|Dāwid]]の時代には、[[Geraʾ-pere-de-Shimʿi|Shimʿīの父]]の名です。[[Shimʿi-fils-de-Geraʾ|Shimʿī]]は、**mèlèkh**、つまり王である[[Dawid|Dāwid]]に石を投げる男です（*サムエル記下* 16:5-6）。
+
+## あわせて読む
+
+家：父[[Belaʿ-fils-de-Binyamin|Bèlaʿ]]。
+
+兄弟：[[ʾArd-fils-de-Belaʿ|ʾAřd]]、[[Naʿaman-fils-de-Belaʿ|Naʿămān]]、[[ʾEtsbon-fils-de-Belaʿ|ʾÈtsbōn]]、[[ʿUzzi-fils-de-Belaʿ|ʿUzzī]]、[[ʿUzziʾel-fils-de-Belaʿ|ʿUzzīʾél]]、[[Yerimot-fils-de-Belaʿ|Yəřīmōth]]、[[ʿIri|ʿĪřī]]、[[ʾAddar|ʾAddāř]]、[[ʾAvihud-fils-de-Belaʿ|ʾĂvīhūd]]、[[ʾAvishuaʿ-fils-de-Belaʿ|ʾĂvīshūaʿ]]、[[ʾAḥoaḥ|ʾĂḥōaḥ]]。
+
+## 同じ名の人
+
+ほかに3人がこの名を持っています。
+
+- [[Geraʾ-fils-d-ʾEhud|Géřāʾ、ʾÉhūdの息子]]
+- [[Geraʾ-fils-de-Binyamin|Géřāʾ、Binyāminの息子]]
+- [[Geraʾ-pere-de-Shimʿi|Géřāʾ、Shimʿīの父]]
+
+## どうして分かるのか
+
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、גֵּרָאの項。
+- [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、1617番。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。同じ名を持つ人たちを一人ずつ分けた一覧です。
+
+## Source
+
+— · גֵּרָא
+
+この名を持つ人は何人もいます。1617番は、その全員に共通の番号です。

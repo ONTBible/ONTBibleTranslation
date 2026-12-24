@@ -10,13 +10,13 @@
 - *u*: como en «luna».
 - *m*: se oye: se dice *u* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Řəḥūm* / רְחוּם) significa quizá «compasión», o «dulzura».
 
 ## Un hombre de Léwī en la muralla
 
-Řəḥūm es de la tribu de Léwī. Sus hermanos y él sirven de ordinario en el Templo. Aquí reparan un trozo de la muralla, después de la parte que bordea las tumbas de Dāwid (*Nehemías* 3:17). Su vecino es [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], un jefe venido de Qəʿīlāh. Un [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] firma más tarde el compromiso de seguir la Tōřāh, pero entre los jefes del pueblo, y no entre los Ləwiyyim (*Nehemías* 10:26 (10:25)). Probablemente es, pues, otro.
+Řəḥūm es de la tribu de [[Lewi|Léwī]]. Sus hermanos y él sirven de ordinario en el Templo. Aquí reparan un trozo de la muralla, después de la parte que bordea las tumbas de [[Dawid|Dāwid]] (*Nehemías* 3:17). Su vecino es [[Ḥashavyah-chef-à-Qeʿilah|Ḥăshavyāh]], un jefe venido de [[Qeʿilah|Qəʿīlāh]]. Un [[Reḥum-chef-du-peuple-sous-Neḥemyah|Řəḥūm]] firma más tarde el compromiso de seguir la Tōřāh, pero entre los jefes del pueblo, y no entre los [[Lewi|Ləwiyyim]] (*Nehemías* 10:26 (10:25)). Probablemente es, pues, otro.
 
 ## Ver también
 

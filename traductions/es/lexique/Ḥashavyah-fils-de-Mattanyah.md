@@ -9,13 +9,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Ḥăshavyāh* / חֲשַׁבְיָה) significa «Yāh ha tenido en cuenta». *Yāh* es una forma corta de **YHWH**.
 
 ## El abuelo del responsable
 
-Cuando se repuebla Yəřūshālayim, un hombre de Léwī llamado [[ʿUzzi-fils-de-Bani|ʿUzzī]] dirige a los demás Ləwiyyim de la ciudad. Ḥăshavyāh es su abuelo (*Nehemías* 11:22). La familia canta desde los tiempos de Dāwid: desciende de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. [[Ḥashavyah-fils-de-Bunni|Otro Ḥăshavyāh]] aparece siete versículos antes, también entre los Ləwiyyim (*Nehemías* 11:15). Pero su padre se llama Būnnī, y no Mattanyāh.
+Cuando se repuebla [[Yerushalayim|Yəřūshālayim]], un hombre de [[Lewi|Léwī]] llamado [[ʿUzzi-fils-de-Bani|ʿUzzī]] dirige a los demás [[Lewi|Ləwiyyim]] de la ciudad. Ḥăshavyāh es su abuelo (*Nehemías* 11:22). La familia canta desde los tiempos de [[Dawid|Dāwid]]: desciende de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]. [[Ḥashavyah-fils-de-Bunni|Otro Ḥăshavyāh]] aparece siete versículos antes, también entre los [[Lewi|Ləwiyyim]] (*Nehemías* 11:15). Pero su padre se llama [[Bunni-pere-de-Ḥashavyah|Būnnī]], y no [[Mattanyah-arriere-grand-pere-d-ʿUzzi|Mattanyāh]].
 
 ## Ver también
 

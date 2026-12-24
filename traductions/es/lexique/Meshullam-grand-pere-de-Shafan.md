@@ -10,13 +10,13 @@
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *ll*: son dos *l*, no la *ll* de «llave». Uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Məshullām* / מְשֻׁלָּם). No se sabe exactamente qué significa este nombre. Una veintena de hombres lo llevan en la Biblia.
 
 ## El primer nombre de una familia de escribas
 
-Məshullām se cita una sola vez, al final de la presentación de su nieto: «*Shāfān, hijo de ʾĂtsalyāhū, hijo de Məshullām, el escriba*» (*2 Reyes* 22:3). Es [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] el escriba, el hombre que escribe y lee para el **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
+Məshullām se cita una sola vez, al final de la presentación de su nieto: «[[Shafan-fils-d-ʾAtsalyahu|Shāfān]]*, hijo de [[ʾAtsalyahu|ʾĂtsalyāhū]], hijo de Məshullām, el escriba*» (*2 Reyes* 22:3). Es [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] el escriba, el hombre que escribe y lee para el **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]].
 
 Decir el padre y el abuelo es mostrar de dónde viene un hombre. El texto no precisa si Məshullām ya era escriba.
 

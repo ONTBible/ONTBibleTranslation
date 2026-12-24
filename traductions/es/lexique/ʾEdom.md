@@ -7,9 +7,9 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *m*: se oye: se dice *o* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
-(*ʾĔdōm* / אֱדוֹם) — ==el pelirrojo, el rojo==. Es el color del niño al nacer, *ʾadmōnī* (*Génesis* 25:25), y el del plato por el que vende su primogenitura: «*hazme tragar de ese rojo, de ese rojo de ahí*» — «*por eso lo llamaron ʾĔdōm*» (25:30). El nombre pasa después del hombre a su pueblo y a su tierra: «*ʿÉsāw, es ʾĔdōm*» (*Génesis* 36:1).
+(*ʾĔdōm* / אֱדוֹם) — ==el pelirrojo, el rojo==. Es el color del niño al nacer, *ʾadmōnī* (*Génesis* 25:25), y el del plato por el que vende su primogenitura: «*hazme tragar de ese rojo, de ese rojo de ahí*» — «*por eso lo llamaron ʾĔdōm*» (25:30). El nombre pasa después del hombre a su pueblo y a su tierra: «[[ʿEsaw|ʿÉsāw]]*, es ʾĔdōm*» (*Génesis* 36:1).
 
 Son también ==las consonantes de **ʾădāmāh**== y de **ʾĀdām** (אדם). La relación entre el rojo y la arcilla se discute; las letras, en cambio, son las mismas.
 
@@ -17,7 +17,7 @@ Son también ==las consonantes de **ʾădāmāh**== y de **ʾĀdām** (אדם). 
 
 Está ==al mediodía-oriente del mar de la Sal==, en la montaña de [[Séʿīř]] y más allá: un macizo cortado por gargantas profundas, junto al que pasa el camino de las caravanas, del mar Rojo a [[Dammeseq|Dammèsèq]]. Alrededor de Petra, los acantilados son rosados. El texto no habla del color de las piedras; la tierra lo muestra.
 
-El nombre es antiguo. Un papiro de Egipto, de finales del siglo XIII antes de nuestra era, habla ya de los *Shasu* de ʾĔdōm, unos nómadas a los que se deja pasar la frontera.
+El nombre es antiguo. Un papiro de [[Mitsrayim|Mitsřayim]], de finales del siglo XIII antes de nuestra era, habla ya de los *Shasu* de ʾĔdōm, unos nómadas a los que se deja pasar la frontera.
 
 ## Lo que el corpus hace con él
 
@@ -31,7 +31,7 @@ El nombre es antiguo. Un papiro de Egipto, de finales del siglo XIII antes de nu
 
 ==El rojo, otra vez.== *Isaías* 63:1-2 ve venir a alguien de ʾĔdōm, «*con la ropa enrojecida*», y pregunta por qué su vestido es rojo — *ʾādom*. El nombre del país y el color de la ropa son la misma palabra.
 
-==En tiempos del Segundo Templo==, el nombre se desplazó. Empujada hacia el occidente, gente de ʾĔdōm se estableció al mediodía de Yəhūdāh, hasta cerca de [[Ḥevron|Ḥèvřōn]], y es esa comarca la que el griego llama Idumea. Entre las multitudes que vienen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Gālīl]], *Marcos* 3:8 cuenta a gente venida de Idumea.
+==En tiempos del Segundo Templo==, el nombre se desplazó. Empujada hacia el occidente, gente de ʾĔdōm se estableció al mediodía de [[Yehudah|Yəhūdāh]], hasta cerca de [[Ḥevron|Ḥèvřōn]], y es esa comarca la que el griego llama Idumea. Entre las multitudes que vienen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en [[Gālīl]], *Marcos* 3:8 cuenta a gente venida de Idumea.
 
 ## Ver también
 

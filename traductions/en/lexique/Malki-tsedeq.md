@@ -7,14 +7,14 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
 (*Malkī-Tsèdèq* / מַלְכִּי־צֶדֶק). Two words: *mèlèkh*, the king, and **tsèdèq**, right order. How do they fit together? There are two ways.
 
 - ==My king is **tsèdèq**.== That is how many ancient names are built, and *Tsèdèq* could even be a divine name of the city here.
 - ==King of **tsèdèq**.== Josephus understood it this way in the first century: “*the righteous king*”.
 
-Another king has a name built the same way: *ʾĂdonī-Tsèdèq*, king of Yəřūshālayim (*Joshua* 10:1).
+Another king has a name built the same way: [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]], king of [[Yerushalayim|Yəřūshālayim]] (*Joshua* 10:1).
 
 ## Bread and wine
 

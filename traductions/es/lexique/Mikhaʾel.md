@@ -7,7 +7,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Mīkhāʾél* / מִיכָאֵל). Tres trozos pequeños: *mī*, «quién»; *khā*, «como»; *ʾÉl*. ==¿Quién es como **ʾÉl**?==
 
@@ -23,7 +23,7 @@ Las otras tres están en *Daniel*, y ahí todo cambia.
 
 ## El que está de pie por un pueblo
 
-*Daniel* tiene una visión. Un mensajero le explica su retraso: lo detuvo el **sař** del reino de Pāřas, Persia. Y alguien vino a ayudarlo, «[[Mīkhāʾél]]*, uno de los primeros* **sāřīm**» (*Daniel* 10:13).
+[[Dāniyyéʾl]] tiene una visión. Un mensajero le explica su retraso: lo detuvo el **sař** del reino de [[Paras|Pāřas]], Persia. Y alguien vino a ayudarlo, «[[Mīkhāʾél]]*, uno de los primeros* **sāřīm**» (*Daniel* 10:13).
 
 Un poco más adelante es «*el* **sař** *de ustedes*» (10:21). Luego viene la última escena, en el tiempo de la gran angustia: «*en aquel tiempo se pondrá de pie* [[Mīkhāʾél]]*, el gran* **sař***, el que está de pie sobre los hijos de tu pueblo*» (12:1).
 

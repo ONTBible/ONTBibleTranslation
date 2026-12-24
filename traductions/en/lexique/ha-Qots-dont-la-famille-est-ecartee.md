@@ -9,13 +9,13 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ha-Qōts* / הַקּוֹץ) means “the thorn”.
 
 ## Set aside, then back again?
 
-In the time of Dāwid, the seventh group of **kohănīm**, those who serve in the sanctuary, was already called [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Chronicles* 24:10). But on the return from Bāvèl, the family does not find its name in the registers. The service is taken away from it (*Ezra* 2:61-62). Later, a certain Məřémōth, son of ʾŪřiyyāh, son of [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], repairs the wall (*Nehemiah* 3:4). Now a **kohén** named Məřémōth, son of ʾŪřiyyāh, weighs the gold of the temple (*Ezra* 8:33). The family may have been restored.
+In the time of [[Dawid|Dāwid]], the seventh group of **kohănīm**, those who serve in the sanctuary, was already called [[ha-Qots-kohen-du-septieme-tour|ha-Qōts]] (*1 Chronicles* 24:10). But on the return from [[Bavel|Bāvèl]], the family does not find its name in the registers. The service is taken away from it (*Ezra* 2:61-62). Later, a certain [[Meremot-fils-d-ʾUriyyah|Məřémōth]], son of [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], son of [[ha-Qots-grand-pere-de-Meremot|ha-Qōts]], repairs the wall (*Nehemiah* 3:4). Now a **kohén** named [[Meremot-fils-d-ʾUriyyah|Məřémōth]], son of [[ʾUriyyah-fils-de-ha-Qots|ʾŪřiyyāh]], weighs the gold of the temple (*Ezra* 8:33). The family may have been restored.
 
 ## The same name
 

@@ -7,21 +7,21 @@
 - *sh*: as in “ship”.
 - *t*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Shāfāt* / שָׁפָט). The name means “he has judged”.
 
 ## A farm at ʾĀvél Məḥōlāh
 
-Shāfāt is the father of [[ʾElishaʿ|ʾĔlīshāʿ]]. The family lives at ʾĀvél Məḥōlāh. It has land and animals: when [[ʾEliyyahu|ʾÉliyyāhū]] arrives, twelve pairs of oxen are plowing, and the son is driving the last one (*1 Kings* 19:19).
+Shāfāt is the father of [[ʾElishaʿ|ʾĔlīshāʿ]]. The family lives at [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. It has land and animals: when [[ʾEliyyahu|ʾÉliyyāhū]] arrives, twelve pairs of oxen are plowing, and the son is driving the last one (*1 Kings* 19:19).
 
-ʾÉliyyāhū throws his cloak over the young man. It is a call to follow him. ʾĔlīshāʿ asks for only one thing: “*Let me kiss my father and my mother, and I will go behind you*” (*1 Kings* 19:20). Then he kills his pair of oxen, makes a meal for the people, and leaves.
+[[ʾEliyyahu|ʾÉliyyāhū]] throws his cloak over the young man. It is a call to follow him. [[ʾElishaʿ|ʾĔlīshāʿ]] asks for only one thing: “*Let me kiss my father and my mother, and I will go behind you*” (*1 Kings* 19:20). Then he kills his pair of oxen, makes a meal for the people, and leaves.
 
 ## “Son of Shāfāt”
 
-After that, the father's name follows the son even among the **məlākhīm**. In the middle of a war, a **nāvīʾ** is being looked for. A servant answers: “*There is ʾĔlīshāʿ here, son of Shāfāt*” (*2 Kings* 3:11).
+After that, the father's name follows the son even among the **məlākhīm**. In the middle of a war, a **nāvīʾ** is being looked for. A servant answers: “*There is [[ʾElishaʿ|ʾĔlīshāʿ]] here, son of Shāfāt*” (*2 Kings* 3:11).
 
-Later, Shoməřōn is besieged and dying of hunger. The **mèlèkh**, beside himself, swears to bring down “*the head of ʾĔlīshāʿ, son of Shāfāt*” that very day (*2 Kings* 6:31). He will not manage it.
+Later, [[Shomron|Shoməřōn]] is besieged and dying of hunger. The **mèlèkh**, beside himself, swears to bring down “*the head of [[ʾElishaʿ|ʾĔlīshāʿ]], son of Shāfāt*” that very day (*2 Kings* 6:31). He will not manage it.
 
 ## See also
 

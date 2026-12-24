@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Shāmāʿ* / שָׁמָע) viene del verbo *shāmaʿ*, oír, escuchar.
 
 ## Dos hermanos en la tropa
 
-Shāmāʿ y [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]] son «*los hijos de Ḥōthām, el hombre de ʿĂřoʿéř*» (*1 Crónicas* 11:44). El nombre de su ciudad le era conocido a Dāwid. Después de una victoria, envió una parte del botín a la gente de una ʿĂřoʿéř, entre los que lo habían ayudado (*1 Samuel* 30:26-28). No se sabe si es la misma ciudad: varias llevaban ese nombre.
+Shāmāʿ y [[Yeʿiʾel-fils-de-Ḥotam|Yəʿīʾél]] son «*los hijos de [[Ḥotam-de-ʿAroʿer|Ḥōthām]], el hombre de [[ʿAroʿer|ʿĂřoʿéř]]*» (*1 Crónicas* 11:44). El nombre de su ciudad le era conocido a [[Dawid|Dāwid]]. Después de una victoria, envió una parte del botín a la gente de una [[ʿAroʿer|ʿĂřoʿéř]], entre los que lo habían ayudado (*1 Samuel* 30:26-28). No se sabe si es la misma ciudad: varias llevaban ese nombre.
 
 Uno de los dos hermanos tiene un nombre que habla de escuchar. El otro tiene un nombre que ya no se entiende.
 

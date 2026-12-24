@@ -8,9 +8,9 @@ El griego puede querer decir «el hijo» o «un hijo». En *Lucas* 23:47, dice o
 
 ## Pilatos lo interroga
 
-Al atardecer, [[Yosef-de-Harimataia|Yōséf]], un hombre de Harimathaia, viene a pedir el cuerpo. [[Pilatos]], el gobernador, se extraña de que Yéshūaʿ haya muerto ya. En una cruz se podía tardar días en morir. Manda, pues, llamar al centurión y le pregunta si es verdad, y si hace mucho (*Marcos* 15:44).
+Al atardecer, [[Yosef-de-Harimataia|Yōséf]], un hombre de [[Harimathaia]], viene a pedir el cuerpo. [[Pilatos]], el gobernador, se extraña de que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] haya muerto ya. En una cruz se podía tardar días en morir. Manda, pues, llamar al centurión y le pregunta si es verdad, y si hace mucho (*Marcos* 15:44).
 
-El centurión se lo confirma. Solo entonces entrega Pilatos el cuerpo a Yōséf (*Marcos* 15:45). ==La muerte de Yéshūaʿ fue constatada por el oficial que montaba la guardia.==
+El centurión se lo confirma. Solo entonces entrega [[Pilatos]] el cuerpo a [[Yosef-de-Harimataia|Yōséf]] (*Marcos* 15:45). ==La muerte de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fue constatada por el oficial que montaba la guardia.==
 
 ## Cómo lo sabemos
 

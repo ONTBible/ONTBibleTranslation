@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂmasyāh* / עֲמַסְיָה) means “Yāh has loaded”, from *ʿāmas*, to put a load on someone. Yāh is a short form of **YHWH**.
 
 ## The volunteer
 
-Five men command the army of the **mèlèkh** Yəhōshāfāt. For the others, the book gives mostly a name and a number. About ʿĂmasyāh, son of [[Zikhri-pere-de-ʿAmasyah|Zikhřī]], it says one more thing: he is “*the one who offered himself of his own accord to **YHWH***” (*2 Chronicles* 17:16).
+Five men command the army of the **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. For the others, the book gives mostly a name and a number. About ʿĂmasyāh, son of [[Zikhri-pere-de-ʿAmasyah|Zikhřī]], it says one more thing: he is “*the one who offered himself of his own accord to **YHWH***” (*2 Chronicles* 17:16).
 
 So no one forced him. The text does not tell on what occasion he came forward, nor what he gave. Two hundred thousand fighting men are with him.
 

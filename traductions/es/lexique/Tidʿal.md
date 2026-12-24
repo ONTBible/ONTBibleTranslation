@@ -6,13 +6,13 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Tidʿāl* / תִּדְעָל), rey de [[Goyyim|Gōyim]]. El hebreo no lo explica. Pero el nombre se parece mucho a *Tudhaliya*, que llevaron cuatro reyes hititas entre 1400 y 1200 aproximadamente antes de nuestra era. Su país era Anatolia, la Turquía de hoy. ==Es un parentesco de nombre==: no dice cuál de esos reyes sería el nuestro, ni siquiera si es uno de ellos.
 
 ## ¿Rey de qué?
 
-Su título es extraño. Los otros son reyes de un país: [[Shinʿāř]], ʾÈllāsāř, [[ʿÉlām]]. Él es rey de *gōyim*, y **gōyim** es la palabra corriente para decir ==los pueblos==.
+Su título es extraño. Los otros son reyes de un país: [[Shinʿāř]], [[ʾEllasar|ʾÈllāsāř]], [[ʿÉlām]]. Él es rey de *gōyim*, y **gōyim** es la palabra corriente para decir ==los pueblos==.
 
 Se ha entendido de varias maneras, desde hace mucho tiempo:
 

@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Yəʿūsh* / יְעוּשׁ) significa probablemente «él acude en ayuda».
 
 ## Contado con su hermano
 
-Yəʿūsh es el tercer hijo de [[Shimʿi-fils-de-Gereshon|Shimʿī]], un hombre de Léwī de la rama de Géřəshōn (*1 Crónicas* 23:10). Sus descendientes son pocos, como los de [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]. A la hora de repartir el trabajo, los dos grupos forman uno solo: «*una sola casa, una sola cuenta*» (*1 Crónicas* 23:11). El mismo nombre se le había dado a un [[Yeʿush-fils-de-ʿEsaw|hijo]] de ʿÉsāw, mucho tiempo antes (*Génesis* 36:5).
+Yəʿūsh es el tercer hijo de [[Shimʿi-fils-de-Gereshon|Shimʿī]], un hombre de [[Lewi|Léwī]] de la rama de [[Gereshon|Géřəshōn]] (*1 Crónicas* 23:10). Sus descendientes son pocos, como los de [[Beriʿah-fils-de-Shimʿi|Bəřīʿāh]]. A la hora de repartir el trabajo, los dos grupos forman uno solo: «*una sola casa, una sola cuenta*» (*1 Crónicas* 23:11). El mismo nombre se le había dado a un [[Yeʿush-fils-de-ʿEsaw|hijo]] de [[ʿEsaw|ʿÉsāw]], mucho tiempo antes (*Génesis* 36:5).
 
 ## Ver también
 

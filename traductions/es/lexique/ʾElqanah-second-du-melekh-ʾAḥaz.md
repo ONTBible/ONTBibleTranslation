@@ -8,7 +8,7 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה) significa «Dios ha creado», o «Dios ha adquirido»: el mismo verbo hebreo dice las dos cosas.
 

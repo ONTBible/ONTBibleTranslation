@@ -8,13 +8,13 @@
 - *sh*: as in “ship”.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Naḥshōn* / נַחְשׁוֹן). We do not know what this name means. It resembles the word *nāḥāsh*, the snake.
 
 ## One man for each tribe
 
-The people came out of Mitsřayim a year ago. **YHWH** asks Moshèh to count the men able to fight. To help him, he appoints a leader in each tribe. For [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], it is “*Naḥshōn, son of ʿAmmīnādāv*” (*Numbers* 1:7).
+The people came out of [[Mitsrayim|Mitsřayim]] a year ago. **YHWH** asks [[Mosheh|Moshèh]] to count the men able to fight. To help him, he appoints a leader in each tribe. For [[Yehudah|Yəhūdāh]], it is “*Naḥshōn, son of [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]*” (*Numbers* 1:7).
 
 His tribe is the largest: 74,600 men. In the camp, it pitches its tents on the east, facing the rising sun (*Numbers* 2:3-4).
 
@@ -26,13 +26,13 @@ He offers a silver dish and a silver basin filled with fine flour mixed with oil
 
 ## At the head of the march
 
-One day, the cloud rises above the tent: it is time to leave. The banner of Yəhūdāh sets out “*first*”, and Naḥshōn commands its troops (*Numbers* 10:14). The other tribes follow in order.
+One day, the cloud rises above the tent: it is time to leave. The banner of [[Yehudah|Yəhūdāh]] sets out “*first*”, and Naḥshōn commands its troops (*Numbers* 10:14). The other tribes follow in order.
 
 ## The brother-in-law and the ancestor
 
-His sister [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] is the **ʾishshāh** of ʾAhăřon. So Naḥshōn is the uncle of the first **kohănīm** (*Exodus* 6:23).
+His sister [[ʾElishevaʿ-fille-d-ʿAmminadav|ʾĔlīshèvaʿ]] is the **ʾishshāh** of [[ʾAharon|ʾAhăřon]]. So Naḥshōn is the uncle of the first **kohănīm** (*Exodus* 6:23).
 
-His son is called [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]. Salmāʾ is the father of Boʿaz, the man who will marry Řūth. And Boʿaz is the great-grandfather of Dāwid (*Ruth* 4:20-22). Naḥshōn is also among the ancestors of Yéshūaʿ (*Matthew* 1:4).
+His son is called [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]]. [[Salmaʾ-pere-de-Boʿaz|Salmāʾ]] is the father of [[Boʿaz]], the man who will marry [[Rut|Řūth]]. And [[Boʿaz]] is the great-grandfather of [[Dawid|Dāwid]] (*Ruth* 4:20-22). Naḥshōn is also among the ancestors of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 1:4).
 
 ## See also
 

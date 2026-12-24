@@ -7,15 +7,15 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Qallay* / קַלַּי). We do not know what this name means. No one else bears it in the Bible.
 
 ## Two names that rhyme
 
-“*For Sallay, Qallay*” (*Nehemiah* 12:20). The list of the leaders of the **kohănīm** goes so fast that it puts down only two words: the name of the family, then that of the man. Here, the two sound almost the same.
+“*For [[Sallu|Sallay]], Qallay*” (*Nehemiah* 12:20). The list of the leaders of the **kohănīm** goes so fast that it puts down only two words: the name of the family, then that of the man. Here, the two sound almost the same.
 
-Sallay is probably the house of [[Sallu|Sallū]], who came home from Bāvèl with the first exiles. Qallay leads it in the time of the high **kohén** Yōyāqīm. We have no other trace of him.
+[[Sallu|Sallay]] is probably the house of [[Sallu|Sallū]], who came home from [[Bavel|Bāvèl]] with the first exiles. Qallay leads it in the time of the high **kohén** [[Yoyaqim|Yōyāqīm]]. We have no other trace of him.
 
 ## How we know this
 

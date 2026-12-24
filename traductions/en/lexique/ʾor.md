@@ -4,42 +4,44 @@
 
 *ʾOHŘ* — a single syllable.
 
-- *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
+- *ʾ*: the small catch in the middle of “uh-oh”. At the start of a word you hardly hear it: the voice simply begins cleanly.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
 ## The first word spoken
 
-There is still only the water and the *ḥoshèkh*. **ʾĔlohīm** formulates two words: *yəhī ʾōř*, “let there be light”. The text answers with the same two words: *wa-yəhī ʾōř*, “and there was light” (Genesis 1:3). ==It is the first word spoken in the Bible.==
+There is only water, and the *ḥoshèkh* over it. **ʾĔlohīm** formulates two words: *yəhī ʾōř*, “let there be light”. The text answers with the same two words: *wa-yəhī ʾōř*, “and there was light” (Genesis 1:3). ==Nothing in the Bible is spoken before this.==
 
-The reader of today is surprised. The sun, the moon and the stars do not arrive until the fourth day (1:14-16). Where does this light come from?
+Then you read on, and something puzzles you. The sun, the moon and the stars do not arrive until the fourth day (1:14-16). First the light, and three days later the lamps. So where does this light come from?
+
+The text does not answer that question. It shows what the light is for.
 
 ## Its name is “day”
 
-Look at what the text does with it. **ʾĔlohīm** ==separates== the light and the *ḥoshèkh*. Then he gives it a name, and this name is not that of a brightness: “*He called the light* day” (Genesis 1:5).
+**ʾĔlohīm** ==separates== the light and the *ḥoshèkh*. Then he gives it a name, and the name is not about brightness: “*He called the light* day” (Genesis 1:5).
 
-To separate, then to name: ==here, *ʾōř* serves to distinguish==. With it, there is a day and a night, an evening and a morning. Time can begin. An ancient Jewish commentary has **ʾĔlohīm** say, when he gives it its name: “*the day will be your domain*”. And Job speaks of an edge traced on the waters, “*to the boundary of the light and the* ḥoshèkh” (Job 26:10).
+To separate, then to name: ==here, *ʾōř* is what lets you tell one thing from another==. English comes close when we “shed light” on a question. Nothing in the question has moved, but now you can see its parts. With *ʾōř*, there is a day and a night, an evening and a morning. Time can begin.
 
-We see it also through its opposite. When the *ḥoshèkh* falls on Mitsřayim, “*they no longer saw one another*”; and among the sons of Yisřāʾél, there was *ʾōř* (Exodus 10:23).
+An ancient Jewish commentary imagines what **ʾĔlohīm** said as he gave the light its name: “*the day will be your domain*”. And Job speaks of an edge traced on the waters, “*to the boundary of the light and the* ḥoshèkh” (Job 26:10).
 
-So much for the scene. The word itself is quite simple.
+The opposite shows it too. When the *ḥoshèkh* falls on [[Mitsrayim|Mitsřayim]], “*they no longer saw one another*”, while among the sons of [[Yisraʾel|Yisřāʾél]] there was *ʾōř* (Exodus 10:23).
 
 ## Everyday light
 
-In Hebrew, *ʾōř* is the light we see. It is:
+After that first page, the word may surprise you by how ordinary it is. *ʾŌř* is the light you see by. It is:
 
-- early morning: a woman lies at the threshold “*until the light*” (Judges 19:26);
+- early morning, as when we say “at first light”: a woman lies at the threshold “*until the light*” (Judges 19:26);
 - the brightness of the moon and that of the sun (Isaiah 30:26), and once the sun itself (Job 31:26);
 - lightning, which God holds in his hands (Job 36:32).
 
 And **YHWH** asks Job: “*Where is the road to the house of the light?*” (Job 38:19). No one knows how to answer.
 
-## Those who carry it
+## The lamps of the sky
 
-On the fourth day, the lamps of the sky are called *məʾořoth*. We hear *ʾōř* in it. They are given a task: to govern the day and the night, and “*to separate the light and the* ḥoshèkh” (Genesis 1:18). It is the act of the first day, entrusted to others.
+On the fourth day, the lamps of the sky are called *məʾořoth*. You can hear *ʾōř* inside the word. They are given work to do: to govern the day and the night, and “*to separate the light and the* ḥoshèkh” (Genesis 1:18). The light did this on the first day. ==Now the task is handed to them.==
 
 ## Walking in the light
 
-“*Come, let us walk in the light of* **YHWH**” (Isaiah 2:5). The one who walks in the light sees where he sets his foot.
+“*Come, let us walk in the light of* **YHWH**” (Isaiah 2:5). Someone who walks in the light sees where to put a foot down.
 
 The same book says of a servant: “*I make you the light of the* **gōyim**” (49:6). And *Proverbs* says it of teaching: “*The* tōřāh *is a light*” (6:23).
 

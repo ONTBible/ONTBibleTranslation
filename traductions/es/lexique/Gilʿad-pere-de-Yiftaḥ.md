@@ -8,15 +8,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
-(*Gilʿād* / גִּלְעָד). No se sabe qué significa este nombre. Es también el de todo un país, al oriente del río Yařdén.
+(*Gilʿād* / גִּלְעָד). No se sabe qué significa este nombre. Es también el de todo un país, al oriente del río [[Yarden|Yařdén]].
 
 ## Dos mujeres, hijos enemigos
 
 Gilʿād tuvo a [[Yiftaḥ|Yiftāḥ]] de una prostituta. Su **ʾishshāh** le da otros hijos. Cuando son grandes, echan a su medio hermano: «*No tendrás parte en la casa de nuestro padre, porque eres hijo de otra mujer*» (*Jueces* 11:2). El texto no dice qué piensa de ello Gilʿād, ni si vive todavía.
 
-Lleva el nombre del país donde vive. Por eso algunos se preguntan si «Gilʿād» es aquí un hombre, o una manera de decir que el padre de Yiftāḥ era alguien de Gilʿād. Pero el versículo le da una casa y una **ʾishshāh**.
+Lleva el nombre del país donde vive. Por eso algunos se preguntan si «Gilʿād» es aquí un hombre, o una manera de decir que el padre de [[Yiftaḥ|Yiftāḥ]] era alguien de Gilʿād. Pero el versículo le da una casa y una **ʾishshāh**.
 
 ## Ver también
 

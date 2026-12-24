@@ -9,13 +9,13 @@
 - *oo*: as in “moon”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Ḥăsūfāʾ* / חֲשׂוּפָא) resembles a Hebrew verb that means to lay bare. We know nothing more about the meaning of this name.
 
 ## The “given ones”
 
-After the gatekeepers, the list of the return from Bāvèl counts the *nəthīnīm*. The word means “given”. Dāwid and the **sāřīm**, his leaders, had given them to the Ləwiyyim to help them in the Temple (*Ezra* 8:20). The family of Ḥăsūfāʾ is the second, between those of [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|Tsīḥāʾ]] and [[Tabbaʿot|Tabbāʿōth]] (*Ezra* 2:43; *Nehemiah* 7:46). The book does not say how many men it numbered.
+After the gatekeepers, the list of the return from [[Bavel|Bāvèl]] counts the [[Netinim|nəthīnīm]]. The word means “given”. [[Dawid|Dāwid]] and the **sāřīm**, his leaders, had given them to the [[Lewi|Ləwiyyim]] to help them in the Temple (*Ezra* 8:20). The family of Ḥăsūfāʾ is the second, between those of [[Tsiḥaʾ-ancêtre-d-une-famille-du-premier-retour|Tsīḥāʾ]] and [[Tabbaʿot|Tabbāʿōth]] (*Ezra* 2:43; *Nehemiah* 7:46). The book does not say how many men it numbered.
 
 ## How we know this
 

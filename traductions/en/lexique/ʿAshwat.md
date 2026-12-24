@@ -9,13 +9,13 @@
 - *w*: as in “week”, with rounded lips.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*ʿAshwāth* / עַשְׁוָת). We do not really know what this name means.
 
 ## The third son of Yaflét
 
-ʿAshwāth closes the short list of the sons of [[Yaflet|Yaflét]], in the tribe of ʾĀshéř (*1 Chronicles* 7:33). With him, we are at the fifth generation after Yaʿăqov: ʾĀshéř, Bəřīʿāh, Ḥèvèř, Yaflét, ʿAshwāth. The list does not go down any further on this side. It goes back and moves on to his father's brother.
+ʿAshwāth closes the short list of the sons of [[Yaflet|Yaflét]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:33). With him, we are at the fifth generation after [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]: [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]], [[Ḥever-fils-de-Beriʿah|Ḥèvèř]], [[Yaflet|Yaflét]], ʿAshwāth. The list does not go down any further on this side. It goes back and moves on to his father's brother.
 
 ## See also
 

@@ -8,15 +8,15 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾŪřī* / אוּרִי) means “fiery”. Or else it is a short form of ʾŪřiyyāh, “flame of Yāh”.
 
 ## The third gatekeeper
 
-The name of ʾŪřī is ancient. In the desert, the father of Bətsalʾél, the craftsman of the cloth sanctuary, was already called [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Exodus* 31:2).
+The name of ʾŪřī is ancient. In the desert, the father of [[Betsalʾel|Bətsalʾél]], the craftsman of the cloth sanctuary, was already called [[ʾUri-fils-de-Ḥur|ʾŪřī]] (*Exodus* 31:2).
 
-This one guards the gates of the sanctuary of Yəřūshālayim. The inquiry into marriages with foreign women names him after [[Telem|Tèlèm]] (*Ezra* 10:24). With him ends the list of the people of the sanctuary. The next verse moves on to the rest of the people.
+This one guards the gates of the sanctuary of [[Yerushalayim|Yəřūshālayim]]. The inquiry into marriages with foreign women names him after [[Telem|Tèlèm]] (*Ezra* 10:24). With him ends the list of the people of the sanctuary. The next verse moves on to the rest of the people.
 
 ## The same name
 

@@ -8,15 +8,15 @@ Ella ve una cesta en medio de los juncos y envía a su sirvienta a tomarla. La a
 
 ## Críamelo
 
-Una niña se acerca. Es la hermana del bebé, que vigilaba. Propone ir a buscar una nodriza entre las mujeres de los hebreos. La hija de Pařʿoh responde con una palabra: «*Ve*» (*Éxodo* 2:8). La hermana trae a la madre del niño.
+Una niña se acerca. Es la hermana del bebé, que vigilaba. Propone ir a buscar una nodriza entre las mujeres de los hebreos. La hija de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] responde con una palabra: «*Ve*» (*Éxodo* 2:8). La hermana trae a la madre del niño.
 
-«*Llévate a este niño y amamántalo para mí, y yo te daré tu salario*» (*Éxodo* 2:9). ==A la madre le pagan por amamantar a su propio hijo.== El texto no dice si la hija de Pařʿoh lo había adivinado.
+«*Llévate a este niño y amamántalo para mí, y yo te daré tu salario*» (*Éxodo* 2:9). ==A la madre le pagan por amamantar a su propio hijo.== El texto no dice si la hija de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] lo había adivinado.
 
 ## Pasa a ser su hijo
 
 Cuando el niño ha crecido, se lo llevan, y «*fue para ella un hijo*» (*Éxodo* 2:10). Ella lo llama [[Mosheh|Moshèh]]: «*porque lo saqué de las aguas*».
 
-Más tarde se recordará que ella lo crió «*como hijo suyo*» (*Hechos de los Apóstoles* 7:21), y que él, ya mayor, se negó a que lo llamaran «*hijo de la hija de Pařʿoh*» (*Hebreos* 11:24).
+Más tarde se recordará que ella lo crió «*como hijo suyo*» (*Hechos de los Apóstoles* 7:21), y que él, ya mayor, se negó a que lo llamaran «*hijo de la hija de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]*» (*Hebreos* 11:24).
 
 ## Cómo lo sabemos
 

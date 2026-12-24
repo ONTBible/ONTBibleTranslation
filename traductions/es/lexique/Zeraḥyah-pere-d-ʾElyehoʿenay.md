@@ -9,15 +9,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəřaḥyāh* / זְרַחְיָה) significa «Yāh ha salido», como sale el sol. Yāh es una forma corta de **YHWH**.
 
 ## Conocido por su hijo
 
-Zəřaḥyāh es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exiliada en Bāvèl. Su hijo [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] trae de vuelta desde allí a doscientos hombres hacia Yəřūshālayim (*Esdras* 8:4). De él mismo, no se sabe si hizo el viaje.
+Zəřaḥyāh es de la familia de [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]], exiliada en [[Bavel|Bāvèl]]. Su hijo [[ʾElyehoʿenay-fils-de-Zeraḥyah|ʾÈlyəhōʿénay]] trae de vuelta desde allí a doscientos hombres hacia [[Yerushalayim|Yəřūshālayim]] (*Esdras* 8:4). De él mismo, no se sabe si hizo el viaje.
 
-Un [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] más antiguo es antepasado de ʿÈzřāʾ, el **kohén** que dirige esta vuelta (*Esdras* 7:4).
+Un [[Zeraḥyah-fils-de-ʿUzzi|Zəřaḥyāh]] más antiguo es antepasado de [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], el **kohén** que dirige esta vuelta (*Esdras* 7:4).
 
 ## Ver también
 

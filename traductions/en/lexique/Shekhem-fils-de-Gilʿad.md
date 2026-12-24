@@ -8,15 +8,15 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *m*: clearly sounded: say *eh*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Shèkhèm* / שֶׁכֶם). The same word means “shoulder” in Hebrew. It is also the name of a city.
 
 ## Among the six families
 
-Shèkhèm is the fourth of the six sons of [[Gilʿad-fils-de-Makhir|Gilʿād]]. Moshèh counts his family before the entry into Kənaʿan, and it is called the Shikhmī (*Numbers* 26:31). Later, it receives land with the rest of [[Menashsheh-fils-de-Yosef|Mənashshèh]] (*Joshua* 17:2).
+Shèkhèm is the fourth of the six sons of [[Gilʿad-fils-de-Makhir|Gilʿād]]. [[Mosheh|Moshèh]] counts his family before the entry into [[Kenaʿan|Kənaʿan]], and it is called the Shikhmī (*Numbers* 26:31). Later, it receives land with the rest of [[Menashsheh|Mənashshèh]] (*Joshua* 17:2).
 
-The border of this tribe passes in fact close to the city of Shəkhèm (*Joshua* 17:7). The text does not say whether the man and the city are linked. The city, for its part, already existed in the time of Yaʿăqov.
+The border of this tribe passes in fact close to the city of [[Shekhem|Shəkhèm]] (*Joshua* 17:7). The text does not say whether the man and the city are linked. The city, for its part, already existed in the time of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].
 
 ## See also
 

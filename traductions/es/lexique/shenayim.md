@@ -10,30 +10,32 @@
 
 ## Una forma para los pares
 
-*Shənayim* (שְׁנַיִם) significa ==dos==. Escucha su final: *-ayim*. Es la terminación de una forma que el español no tiene, el ==dual==. El hebreo tiene el singular, el plural, y esta tercera forma para ==lo que va de dos en dos==.
+*Shənayim* (שְׁנַיִם) significa ==dos==. Escucha cómo termina: *-ayim*. Es la terminación de una forma que el español no tiene, el ==dual==. El hebreo tiene el singular, el plural, y esta tercera forma para ==lo que va en pareja==.
 
 - *yādayim*, las dos manos;
 - *ʾoznayim*, las dos orejas;
 - *naʿălayim*, un par de sandalias;
 - *yōmayim*, dos días, y *shənāthayim*, dos años.
 
-Solo los nombres la toman: ni los verbos, ni los adjetivos. Y sigue unida al par incluso cuando se cuenta más allá. Los seres que Yəshaʿyāhū ve alrededor del trono tienen «*seis alas*», y «alas» conserva ahí la forma de dos (*Isaías* 6:2).
+En español lo más parecido es una palabra suelta, *ambos*: solo sirve para dos. El hebreo lleva ese «ambos» metido en el final del nombre.
 
-Cuidado con dos palabras muy conocidas: **shāmayim**, los cielos, y *mayim*, las aguas. Terminan también en *-ayim*, y a menudo se las toma por duales. Los gramáticos explican que ==no lo son==: son plurales, que solo tienen esa apariencia. No hay, pues, «dos cielos» escondidos en la palabra.
+Solo los nombres lo llevan: ni los verbos, ni los adjetivos. Y sigue pegado al par aunque la cuenta pase de dos. Los seres que [[Yeshaʿyahu|Yəshaʿyāhū]] ve alrededor del trono tienen «*seis alas*», y «alas» conserva ahí la forma de dos (*Isaías* 6:2).
+
+Cuidado con dos palabras muy conocidas: **shāmayim**, los cielos, y *mayim*, las aguas. Terminan también en *-ayim*, y a menudo se las toma por duales. Los gramáticos explican que ==no lo son==: son plurales que solo lo parecen. No hay «dos cielos» escondidos en la palabra.
 
 ## Concuerda, y eso no va a durar
 
-*Shənayim* acompaña a un nombre masculino, *shətayim* a un nombre femenino. Nada extraño para nosotros. La sorpresa viene con el número siguiente: de tres a diez, el hebreo ==cruza los géneros==, y una forma de aspecto femenino cuenta nombres masculinos. *ḥāmésh*, cinco, lo muestra bien.
+*Shənayim* acompaña a un nombre masculino, *shətayim* a uno femenino. En español «dos» no cambia, pero «uno» y «una» sí, así que nada nos extraña. La sorpresa viene con el número siguiente: de tres a diez, el hebreo ==cruza los géneros==, y una forma de aspecto femenino cuenta nombres masculinos. *ḥāmésh*, cinco, lo muestra bien.
 
-## La forma que uno encuentra
+## La forma que más se encuentra
 
-En una frase, se lee a menudo *shəné*, «los dos de», o *shəté* en femenino.
+En una frase se lee a menudo *shəné*, «los dos de», o *shəté* en femenino.
 
 - *shəné ha-məʾořoth*, «las dos luminarias», la grande y la pequeña (*Génesis* 1:16);
 - *shəté nāshīm*, «dos **nāshīm**», las que toma [[Lamekh-fils-de-Metoushael|Lèmèkh]]: es el primer hombre del *Génesis* del que se dice eso (*Génesis* 4:19);
-- *shəné ha-malʾākhīm*, «los dos **malʾākhīm**» que llegan por la tarde a [[Sedom|Sədom]] (*Génesis* 19:1).
+- *shəné ha-malʾākhīm*, «los dos **malʾākhīm**» que llegan al anochecer a [[Sedom|Sədom]] (*Génesis* 19:1).
 
-Y se encuentra *shənayim* entero en la historia de [[Noaḥ]]. Los animales vienen hacia él *shənayim shənayim*, «*dos, dos*» (*Génesis* 7:9). ==El hebreo repite el número, allí donde nosotros decimos «de dos en dos».==
+Y *shənayim* aparece entero en la historia de [[Noaḥ]]. Los animales vienen hacia él *shənayim shənayim*, «*dos, dos*» (*Génesis* 7:9). ==Nosotros decimos «de dos en dos»; el hebreo repite el número, y basta.==
 
 ## Por qué hay que ser dos
 

@@ -6,15 +6,15 @@
 
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 
-## El shém
+## El **Shém**
 
-(*Léwī* / לֵוִי | *Leui* / Λευΐ). El griego transcribe este nombre hebreo letra por letra. Cuando Léʾāh se lo da a su hijo, piensa en el verbo «unirse»: esta vez, dice, mi marido se unirá a mí (*Génesis* 29:34).
+(*Léwī* / לֵוִי | *Leui* / Λευΐ). El griego transcribe este nombre hebreo letra por letra. Cuando [[Leʾah|Léʾāh]] se lo da a su hijo, piensa en el verbo «unirse»: esta vez, dice, mi marido se unirá a mí (*Génesis* 29:34).
 
 ## Un Léwī que no es de la tribu de Léwī
 
-De ordinario, este nombre hace pensar en la tribu que sirve en el Templo. Pero la lista de *Lucas* se remonta a Dāwid, y Dāwid es de la tribu de Yəhūdāh. Este hombre lleva, pues, el nombre de una tribu y pertenece a otra.
+De ordinario, este nombre hace pensar en la tribu que sirve en el Templo. Pero la lista de *Lucas* se remonta a [[Dawid|Dāwid]], y [[Dawid|Dāwid]] es de la tribu de [[Yehudah|Yəhūdāh]]. Este hombre lleva, pues, el nombre de una tribu y pertenece a otra.
 
-Es el bisabuelo de [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de Miřyām, por [[Mattat-pere-de-ʿEli|Mattāth]] y [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Lucas* 3:23-24).
+Es el bisabuelo de [[Yosef-epoux-de-Miryam|Yōséf]], el esposo de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], por [[Mattat-pere-de-ʿEli|Mattāth]] y [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Lucas* 3:23-24).
 
 ## Ver también
 

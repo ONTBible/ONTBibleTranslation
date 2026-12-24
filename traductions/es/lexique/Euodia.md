@@ -4,15 +4,15 @@
 
 *eu-o-DI-a* — el acento va en *DI*.
 
-## El shém
+## El **Shém**
 
 (*Euodia* / Εὐοδία). El nombre es griego: *eu*, bien, y *hodos*, el camino. Significa «buen viaje».
 
 ## Dos mujeres en desacuerdo
 
-En medio de una carta llena de alegría, Shāʾūl se detiene en una disputa: «*A Euodia la animo, y a Suntukhē la animo, a pensar lo mismo en el Señor*» (*Filipenses* 4:2). Repite el verbo, una vez para cada una. No da la razón ni a una ni a otra.
+En medio de una carta llena de alegría, [[Shaʾul-de-Tarsos|Shāʾūl]] se detiene en una disputa: «*A Euodia la animo, y a [[Suntukhe|Suntukhē]] la animo, a pensar lo mismo en el Señor*» (*Filipenses* 4:2). Repite el verbo, una vez para cada una. No da la razón ni a una ni a otra.
 
-No se sabe qué la enfrentaba a [[Suntukhe|Suntukhē]]. La carta debía leerse delante de todos, en Filippoi: todo el mundo oyó, pues, los nombres de las dos.
+No se sabe qué la enfrentaba a [[Suntukhe|Suntukhē]]. La carta debía leerse delante de todos, en [[Filippoi]]: todo el mundo oyó, pues, los nombres de las dos.
 
 ## Cómo lo sabemos
 

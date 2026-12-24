@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת): no se sabe qué significa este nombre.
 
 ## Una larga serie de hermanos
 
-Yəřīmōth es el quinto hijo de [[Heman-le-chanteur|Hémān]] (*1 Crónicas* 25:4). Recibe el decimoquinto turno de canto, y su nombre se escribe allí Yəřémōth (*1 Crónicas* 25:22). A partir de él, todos los turnos van a su familia. A las otras dos familias ya les han salido todos sus nombres. Del decimoquinto al vigesimocuarto turno, ya solo se leen, pues, hijos de Hémān, diez seguidos.
+Yəřīmōth es el quinto hijo de [[Heman-le-chanteur|Hémān]] (*1 Crónicas* 25:4). Recibe el decimoquinto turno de canto, y su nombre se escribe allí Yəřémōth (*1 Crónicas* 25:22). A partir de él, todos los turnos van a su familia. A las otras dos familias ya les han salido todos sus nombres. Del decimoquinto al vigesimocuarto turno, ya solo se leen, pues, hijos de [[Heman-le-chanteur|Hémān]], diez seguidos.
 
 ## Ver también
 

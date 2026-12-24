@@ -7,9 +7,9 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
-(*Qénān* / קֵינָן | *Kainan* / Καϊνάν). El griego transcribe un nombre hebreo cuyo sentido no se conoce. Un antepasado más viejo, [[Qenan|Qénān]], hijo de ʾĔnōsh, lo llevaba antes de las aguas del tiempo de Noaḥ.
+(*Qénān* / קֵינָן | *Kainan* / Καϊνάν). El griego transcribe un nombre hebreo cuyo sentido no se conoce. Un antepasado más viejo, [[Qenan|Qénān]], hijo de [[ʾEnosh|ʾĔnōsh]], lo llevaba antes de las aguas del tiempo de [[Noaḥ]].
 
 ## Un hombre que el hebreo no conoce
 

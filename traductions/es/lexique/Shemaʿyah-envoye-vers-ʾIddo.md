@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Shəmaʿyāh* / שְׁמַעְיָה) significa «Yāh ha oído». Yāh es una forma corta de **YHWH**.
 
 ## Un jefe tomado en el campamento
 
-ʿÈzřāʾ necesita mensajeros. Los elige entre la gente reunida con él al partir de Bāvèl. Shəmaʿyāh es el tercero, después de [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]] y [[ʾAriʾel-envoye-vers-ʾIddo|ʾĂřīʾél]] (*Esdras* 8:16).
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] necesita mensajeros. Los elige entre la gente reunida con él al partir de [[Bavel|Bāvèl]]. Shəmaʿyāh es el tercero, después de [[ʾEliʿezer-envoye-vers-ʾIddo|ʾĔlīʿèzèř]] y [[ʾAriʾel-envoye-vers-ʾIddo|ʾĂřīʾél]] (*Esdras* 8:16).
 
-Un [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] acaba justamente de ser nombrado entre los jefes de familia del viaje (*Esdras* 8:13). Quizá sea a él a quien ʿÈzřāʾ envía. El versículo no da ni su padre, ni su familia.
+Un [[Shemaʿyah-de-la-famille-d-ʾAdoniqam|Shəmaʿyāh]] acaba justamente de ser nombrado entre los jefes de familia del viaje (*Esdras* 8:13). Quizá sea a él a quien [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] envía. El versículo no da ni su padre, ni su familia.
 
 ## El mismo nombre
 

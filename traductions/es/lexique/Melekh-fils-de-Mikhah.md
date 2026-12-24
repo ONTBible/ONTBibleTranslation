@@ -6,13 +6,13 @@
 
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 
-## El shém
+## El **Shém**
 
 (*Mèlèkh* / מֶלֶךְ). Es la palabra «rey».
 
 ## Un nombre de rey en una familia que ya no reina
 
-Mèlèkh desciende de Shāʾūl, el primer **mèlèkh**, el primer rey de Yisřāʾél. Entre los dos están Yəhōnāthān, Məfīvoshèth y [[Mikhah-fils-de-Mefivoshet|Mīkhāh]], su padre (*1 Crónicas* 8:34-35). Cuando nace, el trono ha pasado hace mucho a la familia de Dāwid. Aun así, sus padres lo llamaron «rey». ¿Pensaban en su antepasado, o en Dios? El texto no lo explica. Lo nombra otra vez en la segunda lista (*1 Crónicas* 9:41).
+Mèlèkh desciende de [[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**, el primer rey de [[Yisraʾel|Yisřāʾél]]. Entre los dos están [[Yehonatan|Yəhōnāthān]], [[Mefivoshet|Məfīvoshèth]] y [[Mikhah-fils-de-Mefivoshet|Mīkhāh]], su padre (*1 Crónicas* 8:34-35). Cuando nace, el trono ha pasado hace mucho a la familia de [[Dawid|Dāwid]]. Aun así, sus padres lo llamaron «rey». ¿Pensaban en su antepasado, o en Dios? El texto no lo explica. Lo nombra otra vez en la segunda lista (*1 Crónicas* 9:41).
 
 ## Ver también
 

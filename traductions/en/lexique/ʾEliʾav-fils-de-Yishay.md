@@ -7,25 +7,25 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīʾāv* / אֱלִיאָב). The name means “**ʾÉl** is father”.
 
 ## The one we would have chosen
 
-**YHWH** sends [[Shemuʾel|Shəmūʾél]] to Béth Lèḥèm to pour the oil on a son of Yishay, the future **mèlèkh**. ʾĔlīʾāv, the eldest, comes in first. He is tall. Shəmūʾél thinks that he is the one.
+**YHWH** sends [[Shemuʾel|Shəmūʾél]] to [[Beit-Leḥem|Béth Lèḥèm]] to pour the oil on a son of [[Yishai|Yishay]], the future **mèlèkh**. ʾĔlīʾāv, the eldest, comes in first. He is tall. [[Shemuʾel|Shəmūʾél]] thinks that he is the one.
 
 **YHWH** stops him: “*Do not look at his appearance or at his great height, for I have set him aside*”. A human being sees what is before his eyes, and **YHWH** sees the **lév**, the inside (*1 Samuel* 16:7). The choice will fall on the youngest.
 
 ## The big brother's anger
 
-Some time later, ʾĔlīʾāv is at war with Shāʾūl, facing the giant of the Pəlishtīm. [[Dawid|Dāwid]] arrives at the camp with food and asks the soldiers questions. ʾĔlīʾāv hears him and gets angry: with whom has he left his few sheep? “*I know your arrogance and the evil of your **lév***”, he throws at him (*1 Samuel* 17:28).
+Some time later, ʾĔlīʾāv is at war with [[Shaʾul-fils-de-Qish|Shāʾūl]], facing the giant of the [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] arrives at the camp with food and asks the soldiers questions. ʾĔlīʾāv hears him and gets angry: with whom has he left his few sheep? “*I know your arrogance and the evil of your **lév***”, he throws at him (*1 Samuel* 17:28).
 
-“*What have I done now?*” Dāwid replies. Then he turns to someone else.
+“*What have I done now?*” [[Dawid|Dāwid]] replies. Then he turns to someone else.
 
 ## His family among the kings
 
-ʾĔlīʾāv did not reign, but his daughter [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]] is named among the relatives of a wife of Řəḥavʿām, Dāwid's grandson (*2 Chronicles* 11:18).
+ʾĔlīʾāv did not reign, but his daughter [[ʾAviḥayil-fille-d-ʾEliʾav|ʾĂvīḥayil]] is named among the relatives of a wife of [[Reḥavʿam|Řəḥavʿām]], [[Dawid|Dāwid]]'s grandson (*2 Chronicles* 11:18).
 
 ## See also
 

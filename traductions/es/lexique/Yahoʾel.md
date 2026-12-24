@@ -7,7 +7,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yahōʾél* / יַהוֹאֵל). Dos nombres divinos puestos uno contra otro: ==Yaho==, una forma corta de **YHWH**, y ==**ʾÉl**==.
 

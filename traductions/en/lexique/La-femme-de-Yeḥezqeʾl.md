@@ -2,7 +2,7 @@
 
 ## The desire of his eyes
 
-[[Yeḥezqeʾl|Yəḥèzqéʾl]] lives in exile in Bāvèl. **YHWH** says to him: “*I am going to take from you at one stroke the desire of your eyes*” (*Ezekiel* 24:16). It is his **ʾishshāh**. The text does not give her name. It does not say what she was like, only that she was what his eyes loved to look at.
+[[Yeḥezqeʾl|Yəḥèzqéʾl]] lives in exile in [[Bavel|Bāvèl]]. **YHWH** says to him: “*I am going to take from you at one stroke the desire of your eyes*” (*Ezekiel* 24:16). It is his **ʾishshāh**. The text does not give her name. It does not say what she was like, only that she was what his eyes loved to look at.
 
 An order follows. He will not have the right to weep for her in front of the others. “*Groan in silence*” (*Ezekiel* 24:17). He will keep his turban on his head and his sandals on his feet, whereas people in mourning take them off. He will not eat the bread that the neighbors bring.
 
@@ -12,9 +12,9 @@ An order follows. He will not have the right to weep for her in front of the oth
 
 ## Why are you doing this?
 
-The people see that he is not weeping and ask him what this means for them. He answers. **YHWH** is going to let his house in Yəřūshālayim be profaned, “*the desire of your eyes*” (*Ezekiel* 24:21). Their sons and their daughters who stayed there will fall by the sword.
+The people see that he is not weeping and ask him what this means for them. He answers. **YHWH** is going to let his house in [[Yerushalayim|Yəřūshālayim]] be profaned, “*the desire of your eyes*” (*Ezekiel* 24:21). Their sons and their daughters who stayed there will fall by the sword.
 
-They too will not be able to mourn. “*Yəḥèzqéʾl will be a sign for you: all that he has done, you will do*” (*Ezekiel* 24:24).
+They too will not be able to mourn. “[[Yeḥezqeʾl|Yəḥèzqéʾl]] *will be a sign for you: all that he has done, you will do*” (*Ezekiel* 24:24).
 
 ==The same words serve for her and for the Temple.== On the day he loses her, he becomes the image of what the whole people is going to lose. Of his own grief, he writes nothing more.
 

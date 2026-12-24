@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
 
 ## The brother of Zəřubbāvèl
 
-Two brothers were born to [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], in the house of Dāwid. [[Zerubbavel|Zəřubbāvèl]] brings a group of captives back to Yəřūshālayim, and at least four books speak of him. Shimʿī has only one word in one verse (*1 Chronicles* 3:19). Did he leave with his brother, or stay in Bāvèl? No one says. The list then gives the children of Zəřubbāvèl, and none for him.
+Two brothers were born to [[Pedayah-pere-de-Zerubbavel|Pədāyāh]], in the house of [[Dawid|Dāwid]]. [[Zerubbavel|Zəřubbāvèl]] brings a group of captives back to [[Yerushalayim|Yəřūshālayim]], and at least four books speak of him. Shimʿī has only one word in one verse (*1 Chronicles* 3:19). Did he leave with his brother, or stay in [[Bavel|Bāvèl]]? No one says. The list then gives the children of [[Zerubbavel|Zəřubbāvèl]], and none for him.
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Miřyām* / מִרְיָם) — the name of the sister of [[Moshèh]] and [[ʾAhăřon]]. The text does not explain it, and the readings that have been given of it are under [[Miryam-sœur-de-Mosheh|her entry]]. ==It is the same **shém**.== A woman of [[Gālīl]] bears, many centuries later, the name of the one who danced by the sea.
 
@@ -15,7 +15,7 @@ The Greek calls her Μαρία ἡ Μαγδαληνή, *Maria hē Magdalēnē* �
 
 ## The women who follow
 
-*Luke* 8:1-3 names her among the women who follow [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with the Twelve, from town to village, and who support them with what they own: Miřyām, “*from whom seven demons had gone out*”; then Yoḥanah, wife of the steward of King *Hērōdēs*, and Shoshannah. The text says nothing more about her life.
+*Luke* 8:1-3 names her among the women who follow [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with the Twelve, from town to village, and who support them with what they own: Miřyām, “*from whom seven demons had gone out*”; then [[Yoḥanah|Yōḥānāh]], wife of the steward of [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], and Shoshannah. The text says nothing more about her life.
 
 ## There, to the end
 
@@ -25,15 +25,15 @@ She is there ==when he dies==, at a distance, with other women (*Mark* 15:40). S
 
 *John* 20:11-18 leaves her alone before the tomb, in tears. Someone speaks to her, and she takes him for the gardener.
 
-He says her name. The Greek story called her Μαρία, *Maria*; in the mouth of Yéshūaʿ, it writes Μαριάμ, *Mariam* (*John* 20:16) — ==the form that keeps the Hebrew name==. Not all the manuscripts agree, and the Byzantine text writes Μαρία here too.
+He says her name. The Greek story called her Μαρία, *Maria*; in the mouth of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], it writes Μαριάμ, *Mariam* (*John* 20:16) — ==the form that keeps the Hebrew name==. Not all the manuscripts agree, and the Byzantine text writes Μαρία here too.
 
 She turns around, and she answers *rabbuni*, my master. ==In Hebrew==, the text adds.
 
-In *John*, she is ==the first to see him==, and the first sent to tell the others that she has seen him (*John* 20:17-18). The long ending of *Mark* says it too: he appeared first to her (*Mark* 16:9). *Matthew*, for its part, shows her with another Miřyām when he comes to meet them (*Matthew* 28:1, 9).
+In *John*, she is ==the first to see him==, and the first sent to tell the others that she has seen him (*John* 20:17-18). The long ending of *Mark* says it too: he appeared first to her (*Mark* 16:9). *Matthew*, for its part, shows her with another [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]] when he comes to meet them (*Matthew* 28:1, 9).
 
 ## What the text does not say
 
-==It does not say what a later tradition attributed to her.== In Rome, about the year 591, a homily of Pope Gregory merged her with the nameless sinner of *Luke* 7:36-50 and with [[Miryam-de-Beit-Anyah|Miřyām]], and the West read her that way for almost fourteen centuries. That is where the repentant prostitute of the paintings comes from. The texts themselves give each woman her name, her place and her scene.
+==The text does not say what a later tradition attributed to her.== In Rome, about the year 591, a homily of Pope Gregory merged her with the nameless sinner of *Luke* 7:36-50 and with [[Miryam-de-Beit-Anyah|Miřyām]], and the West read her that way for almost fourteen centuries. That is where the repentant prostitute of the paintings comes from. The texts themselves give each woman her name, her place and her scene.
 
 ## See also
 

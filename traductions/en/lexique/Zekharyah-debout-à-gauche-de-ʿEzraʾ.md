@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāh* / זְכַרְיָה) means “Yāh has remembered”, from *zākhař*, to remember. Yāh is a short form of **YHWH**.
 
@@ -17,7 +17,7 @@
 
 Zəkhařyāh is the last but one of the seven men on the left of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Nehemiah* 8:4).
 
-On the day after this reading, the heads of families come back to study the book. They find in it that people must live in shelters made of branches, in that month. Everyone goes out to cut olive, myrtle and palm (*Nehemiah* 8:15). It had not been done like this since the time of Yéshūaʿ, son of Nūn, says the text (*Nehemiah* 8:17).
+On the day after this reading, the heads of families come back to study the book. They find in it that people must live in shelters made of branches, in that month. Everyone goes out to cut olive, myrtle and palm (*Nehemiah* 8:15). It had not been done like this since the time of [[Yehoshuaʿ-fils-de-Nun|Yéshūaʿ]], son of [[Nun|Nūn]], says the text (*Nehemiah* 8:17).
 
 ## The same name
 

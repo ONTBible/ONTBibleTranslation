@@ -10,13 +10,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Zəkhařyāhū* / זְכַרְיָהוּ) means “Yāhū has remembered”, from *zākhař*, to remember. Yāhū is a short form of **YHWH**.
 
 ## From the family of singers
 
-Zəkhařyāhū descends from ʾĀsāf, a great singer of Dāwid's time. With [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], he comes to clean the Temple, which had been left closed (*2 Chronicles* 29:13). More than a century earlier, another [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] of the same family had had a son, Yaḥăzīʾél, who spoke before the whole army of Yəhūdāh (*2 Chronicles* 20:14). So the name was handed down among the sons of ʾĀsāf.
+Zəkhařyāhū descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], a great singer of [[Dawid|Dāwid]]'s time. With [[Mattanyahu-descendant-d-ʾAsaf|Mattanyāhū]], he comes to clean the Temple, which had been left closed (*2 Chronicles* 29:13). More than a century earlier, another [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]] of the same family had had a son, [[Yaḥaziʾel|Yaḥăzīʾél]], who spoke before the whole army of [[Yehudah|Yəhūdāh]] (*2 Chronicles* 20:14). So the name was handed down among the sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
 ## The same name
 

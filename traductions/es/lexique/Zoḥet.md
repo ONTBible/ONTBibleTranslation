@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Zōḥéth* / זוֹחֵת). No se sabe qué significa este nombre.
 
 ## Un nombre escrito dos veces
 
-Zōḥéth es hijo de [[Yishʿi-pere-de-Zoḥet|Yishʿī]], en las listas de Yəhūdāh. Su nombre aparece dos veces seguidas: «*Zōḥéth y [[Ben-Zoḥet|Bèn-Zōḥéth]]*» (*1 Crónicas* 4:20). Como *bèn* significa «hijo», la segunda vez habla quizá de su propio hijo, cuyo nombre falta. Nada permite decidir. A Zōḥéth no se lo nombra en ningún otro pasaje de la Biblia.
+Zōḥéth es hijo de [[Yishʿi-pere-de-Zoḥet|Yishʿī]], en las listas de [[Yehudah|Yəhūdāh]]. Su nombre aparece dos veces seguidas: «*Zōḥéth y [[Ben-Zoḥet|Bèn-Zōḥéth]]*» (*1 Crónicas* 4:20). Como *bèn* significa «hijo», la segunda vez habla quizá de su propio hijo, cuyo nombre falta. Nada permite decidir. A Zōḥéth no se lo nombra en ningún otro pasaje de la Biblia.
 
 ## Ver también
 

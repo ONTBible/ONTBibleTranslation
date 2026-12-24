@@ -8,15 +8,15 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can hear in this name the verb *shāmaʿ*, to listen. Its exact meaning is not certain.
 
 ## A common name in Binyāmin
 
-Shimʿī is the grandfather of [[Mordekhai|Mořdŏkhay]], who lives in Shūshan, at the court of Persia. The text places him between [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], his son, and Qīsh, his father (*Esther* 2:5).
+Shimʿī is the grandfather of [[Mordekhai|Mořdŏkhay]], who lives in [[Shushan|Shūshan]], at the court of Persia. The text places him between [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], his son, and [[Qish-ancêtre-de-Mordokhay|Qīsh]], his father (*Esther* 2:5).
 
-Another [[Shimʿi-fils-de-Geraʾ|Shimʿī]] of the same tribe is still famous: a relative of Shāʾūl, he had thrown stones at Dāwid while cursing him (*2 Samuel* 16:5-6). Some think that the list goes back to him, skipping generations. The verse does not say so.
+Another [[Shimʿi-fils-de-Geraʾ|Shimʿī]] of the same tribe is still famous: a relative of [[Shaʾul-fils-de-Qish|Shāʾūl]], he had thrown stones at [[Dawid|Dāwid]] while cursing him (*2 Samuel* 16:5-6). Some think that the list goes back to him, skipping generations. The verse does not say so.
 
 ## See also
 

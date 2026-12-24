@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Gèvèř* / גֶּבֶר). El nombre significa «hombre», el hombre en su fuerza.
 
 ## El último de los doce
 
-Gèvèř, hijo de [[ʾUri-père-de-Gever|ʾUřī]], cierra la lista de los administradores. Tiene el país de Gilʿād, al oriente del Yařdén. Era en otro tiempo la tierra de dos **məlākhīm** vencidos en la época de Moshèh: [[Siḥon|Sīḥōn]] y [[ʿOg|ʿŌg]] (*1 Reyes* 4:19).
+Gèvèř, hijo de [[ʾUri-père-de-Gever|ʾUřī]], cierra la lista de los administradores. Tiene el país de [[Gilʿad|Gilʿād]], al oriente del [[Yarden|Yařdén]]. Era en otro tiempo la tierra de dos **məlākhīm** vencidos en la época de [[Mosheh|Moshèh]]: [[Siḥon|Sīḥōn]] y [[ʿOg|ʿŌg]] (*1 Reyes* 4:19).
 
 El versículo termina con «*y un solo administrador que estaba en el país*». ¿Es todavía Gèvèř? ¿O un hombre más, al que no se nombra? La frase sigue siendo oscura.
 

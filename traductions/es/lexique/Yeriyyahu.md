@@ -10,13 +10,13 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Yəřiyyāhū* / יְרִיָּהוּ): no se sabe bien qué significa este nombre. El final, Yāhū, es una forma corta de **YHWH**.
 
 ## Encontrados en Gilʿād
 
-Yəřiyyāhū es «*el jefe*» de los hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], unos Ləwiyyim (*1 Crónicas* 23:19). Otro pasaje habla probablemente de él, con el nombre de Yəřiyyāh. El cuadragésimo año de su reinado, [[Dawid|Dāwid]] hace buscar a la gente de Ḥèvřōn. Se encuentran entre ellos unos **gibbōřīm**, hombres poderosos, en Yaʿzéř, en Gilʿād. Yəřiyyāh es su jefe. Dāwid confía a sus hermanos, dos mil setecientos hombres, dos tribus y media del otro lado del Yařdén (*1 Crónicas* 26:31-32).
+Yəřiyyāhū es «*el jefe*» de los hijos de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]], unos [[Lewi|Ləwiyyim]] (*1 Crónicas* 23:19). Otro pasaje habla probablemente de él, con el nombre de [[Yeriyyah|Yəřiyyāh]]. El cuadragésimo año de su reinado, [[Dawid|Dāwid]] hace buscar a la gente de [[Ḥevron-fils-de-Qehat|Ḥèvřōn]]. Se encuentran entre ellos unos **gibbōřīm**, hombres poderosos, en [[Yaʿzer|Yaʿzéř]], en [[Gilʿad|Gilʿād]]. [[Yeriyyah|Yəřiyyāh]] es su jefe. [[Dawid|Dāwid]] confía a sus hermanos, dos mil setecientos hombres, dos tribus y media del otro lado del [[Yarden|Yařdén]] (*1 Crónicas* 26:31-32).
 
 ## Ver también
 

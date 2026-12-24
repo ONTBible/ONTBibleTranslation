@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlzāvād* / אֶלְזָבָד) significa «Dios ha hecho un regalo».
 
 ## Casi el nombre de su tío
 
-ʾÈlzāvād es el cuarto hijo nombrado de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Crónicas* 26:7). Su tío se llama [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], «**YHWH** ha hecho un regalo». Es el mismo verbo, y cambia el nombre de Dios: **ʾÉl** para el sobrino, una forma de **YHWH** para el tío. Los dos son porteros de la casa de **YHWH**. La Biblia conoce a otro [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]], un combatiente que vino a unirse a Dāwid (*1 Crónicas* 12:13 (12:12)).
+ʾÈlzāvād es el cuarto hijo nombrado de [[Shemaʿyah-fils-de-ʿOved-ʾEdom|Shəmaʿyāh]] (*1 Crónicas* 26:7). Su tío se llama [[Yehozavad-fils-de-ʿOved-ʾEdom|Yəhōzāvād]], «**YHWH** ha hecho un regalo». Es el mismo verbo, y cambia el nombre de Dios: **ʾÉl** para el sobrino, una forma de **YHWH** para el tío. Los dos son porteros de la casa de **YHWH**. La Biblia conoce a otro [[ʾElzavad-neuvieme-des-chefs-de-Gad|ʾÈlzāvād]], un combatiente que vino a unirse a [[Dawid|Dāwid]] (*1 Crónicas* 12:13 (12:12)).
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəḥīʾél* / יְחִיאֵל) means “may **ʾÉl** live”. **ʾÉl** is a name of God.
 
 ## The father of a leader
 
-Yəḥīʾél is of the family of [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]. His son [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] leads two hundred and eighteen men of it when ʿÈzřāʾ leaves Bāvèl for Yəřūshālayim (*Ezra* 8:9).
+Yəḥīʾél is of the family of [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]. His son [[ʿOvadyah-fils-de-Yeḥiʾel|ʿOvadyāh]] leads two hundred and eighteen men of it when [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] leaves [[Bavel|Bāvèl]] for [[Yerushalayim|Yəřūshālayim]] (*Ezra* 8:9).
 
-The name comes back three times in chapter 10 of the same book: for the [[Yeḥiʾel-pere-de-Shekhanyah|father]] of a man who speaks before the crowd, and for two men married to foreign women. None of them is of the family of Yōʾāv.
+The name comes back three times in chapter 10 of the same book: for the [[Yeḥiʾel-pere-de-Shekhanyah|father]] of a man who speaks before the crowd, and for two men married to foreign women. None of them is of the family of [[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]].
 
 ## See also
 

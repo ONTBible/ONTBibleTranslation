@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 
-## El shém
+## El **Shém**
 
 (*Yəřīmōth* / יְרִימוֹת): no se sabe qué significa este nombre.
 
 ## Un hijo ausente de las listas
 
-El mismo libro da los nombres de los hijos de [[Dawid|Dāwid]], y Yəřīmōth no está. Pero la lista avisa de que está hecha «*sin contar a los hijos de las esposas de segundo rango*» (*1 Crónicas* 3:9). Quizá era uno de ellos. Solo se lo conoce por su hija [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], que se casa con Řəḥavʿām, hijo de Shəlomoh (*2 Crónicas* 11:18). El marido y la mujer tienen, pues, el mismo abuelo.
+El mismo libro da los nombres de los hijos de [[Dawid|Dāwid]], y Yəřīmōth no está. Pero la lista avisa de que está hecha «*sin contar a los hijos de las esposas de segundo rango*» (*1 Crónicas* 3:9). Quizá era uno de ellos. Solo se lo conoce por su hija [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]], que se casa con [[Reḥavʿam|Řəḥavʿām]], hijo de [[Shelomoh|Shəlomoh]] (*2 Crónicas* 11:18). El marido y la mujer tienen, pues, el mismo abuelo.
 
 ## Ver también
 

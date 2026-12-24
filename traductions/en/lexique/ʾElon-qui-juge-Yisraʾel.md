@@ -7,15 +7,15 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÉlōn* / אֵלוֹן). It is also a Hebrew word: a large tree, like the oak.
 
 ## Ten years without a story
 
-ʾÉlōn is of the tribe of Zəvūlun. He comes after ʾIvtsān and judges Yisřāʾél for ten years (*Judges* 12:11). The book tells nothing of those years: no war, no family, no words.
+ʾÉlōn is of the tribe of [[Zevulun|Zəvūlun]]. He comes after [[ʾIvtsan|ʾIvtsān]] and judges [[Yisraʾel|Yisřāʾél]] for ten years (*Judges* 12:11). The book tells nothing of those years: no war, no family, no words.
 
-He is buried at ʾAyyālōn, in the land of [[Zevulun|Zəvūlun]] (*Judges* 12:12). In Hebrew, his name and that of this place can be written with the same letters. The ancestor Zəvūlun already had a son called ʾÉlōn (*Genesis* 46:14): the name stayed in the tribe.
+He is buried at [[ʾAyyalon|ʾAyyālōn]], in the land of [[Zevulun|Zəvūlun]] (*Judges* 12:12). In Hebrew, his name and that of this place can be written with the same letters. The ancestor [[Zevulun|Zəvūlun]] already had a son called ʾÉlōn (*Genesis* 46:14): the name stayed in the tribe.
 
 ## The same name
 

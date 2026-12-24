@@ -8,7 +8,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «Dios restablece», Dios vuelve a poner en su lugar.
 
@@ -18,9 +18,9 @@ En la casa de Dios, unas salas sirven para guardar el grano, el vino nuevo, el a
 
 ## Los muebles afuera
 
-Nəḥèmyāh no está allí: ha vuelto junto al rey. Cuando regresa, comprende lo que ha hecho ʾÈlyāshīv (*Nehemías* 13:7). «*Arrojé todos los objetos de la casa de Tōviyyāh afuera, fuera de la sala*» (*Nehemías* 13:8). Luego manda poner allí de nuevo las ofrendas y el incienso.
+[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] no está allí: ha vuelto junto al rey. Cuando regresa, comprende lo que ha hecho ʾÈlyāshīv (*Nehemías* 13:7). «*Arrojé todos los objetos de la casa de [[Toviyyah-l-ʿAmmoni|Tōviyyāh]] afuera, fuera de la sala*» (*Nehemías* 13:8). Luego manda poner allí de nuevo las ofrendas y el incienso.
 
-El [[ʾElyashiv-fils-de-Yoyaqim|gran kohén]] de esa época también se llama ʾÈlyāshīv. ¿Es él? El libro dice aquí solo «*el **kohén***», y no decide.
+El [[ʾElyashiv-fils-de-Yoyaqim|gran kohén]] de esa época también se llama [[ʾElyashiv-qui-bâtit-la-porte-des-Brebis|ʾÈlyāshīv]]. ¿Es él? El libro dice aquí solo «*el **kohén***», y no decide.
 
 ## El mismo nombre
 

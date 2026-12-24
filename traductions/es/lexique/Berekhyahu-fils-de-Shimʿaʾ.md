@@ -9,21 +9,21 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Bèřèkhyāhū* / בֶּרֶכְיָהוּ). El nombre significa «Yāh bendice». Yāh es una forma corta de **YHWH**.
 
 ## El padre de un cantor
 
-Dāwid ha hecho traer el arca, el cofre del compromiso con **ʾĔlohīm**, a Yəřūshālayim. Ella ha encontrado un lugar donde descansar. Ahora hacen falta hombres para cantar delante de ella.
+[[Dawid|Dāwid]] ha hecho traer el arca, el cofre del compromiso con **ʾĔlohīm**, a [[Yerushalayim|Yəřūshālayim]]. Ella ha encontrado un lugar donde descansar. Ahora hacen falta hombres para cantar delante de ella.
 
-Tres cantores son puestos a la cabeza. [[Heman-le-chanteur|Hémān]] está en medio. A su derecha está [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el hijo de Bèřèkhyāhū (*1 Crónicas* 6:24 (6:39)). El texto remonta luego de padre en padre, desde Bèřèkhyāhū hasta Léwī, para decir de qué familia viene ʾĀsāf.
+Tres cantores son puestos a la cabeza. [[Heman-le-chanteur|Hémān]] está en medio. A su derecha está [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el hijo de Bèřèkhyāhū (*1 Crónicas* 6:24 (6:39)). El texto remonta luego de padre en padre, desde Bèřèkhyāhū hasta [[Lewi-fils-de-Yaʿaqov|Léwī]], para decir de qué familia viene [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]].
 
 ## El día en que sube el arca
 
-El nombre vuelve el día del traslado del arca. Los Ləwiyyim, los hombres de la tribu de Léwī, eligen a sus músicos: ʾĀsāf, «*hijo de Bèřèkhyāhū*», es uno de ellos (*1 Crónicas* 15:17). Tocará címbalos de bronce.
+El nombre vuelve el día del traslado del arca. Los [[Lewi|Ləwiyyim]], los hombres de la tribu de [[Lewi|Léwī]], eligen a sus músicos: [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], «*hijo de Bèřèkhyāhū*», es uno de ellos (*1 Crónicas* 15:17). Tocará címbalos de bronce.
 
-Unas líneas más adelante, un Bèřèkhyāh guarda la entrada junto al arca con [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]]: son «*porteros para el arca*» (*1 Crónicas* 15:23). Es el mismo nombre, un poco más corto. ¿Es el padre de ʾĀsāf, u otro hombre? El texto no lo dice.
+Unas líneas más adelante, un Bèřèkhyāh guarda la entrada junto al arca con [[ʾElqanah-portier-devant-le-coffre|ʾÈlqānāh]]: son «*porteros para el arca*» (*1 Crónicas* 15:23). Es el mismo nombre, un poco más corto. ¿Es el padre de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], u otro hombre? El texto no lo dice.
 
 ## Ver también
 

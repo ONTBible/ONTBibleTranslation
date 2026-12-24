@@ -7,15 +7,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) means “**YHWH** has given”. The name comes from the verb *zāvad*, to give a present.
 
 ## Near the scales
 
-The gold and silver of Bāvèl had been entrusted, at the start, to **kohănīm** and Ləwiyyim. On arrival, it is the same. The **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] and ʾÈlʿāzāř receive the load, and two Ləwiyyim are with them: Yōzāvād, son of [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], and [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Ezra* 8:33).
+The gold and silver of [[Bavel|Bāvèl]] had been entrusted, at the start, to **kohănīm** and [[Lewi|Ləwiyyim]]. On arrival, it is the same. The **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] and [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] receive the load, and two [[Lewi|Ləwiyyim]] are with them: Yōzāvād, son of [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], and [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Ezra* 8:33).
 
-A [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] of Léwī is named soon after among the men married to foreign women (*Ezra* 10:23). He is perhaps the same man.
+A [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] of [[Lewi|Léwī]] is named soon after among the men married to foreign women (*Ezra* 10:23). He is perhaps the same man.
 
 ## See also
 

@@ -7,7 +7,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*Yaʿbéts* / יַעְבֵּץ). Es su madre quien elige este nombre: «*porque he dado a luz con dolor*» (*1 Crónicas* 4:9). Dolor se dice *ʿotsèv*. Las letras son las mismas, en otro orden.
 
@@ -17,7 +17,7 @@ En medio de una larga lista de nombres, el texto se detiene en un solo hombre. Y
 
 Llama al **ʾĔlohīm** de [[Yaʿaqov-fils-de-Yitsḥaq|Yisřāʾél]]: bendíceme, ensancha mi territorio, que tu mano esté conmigo, guárdame del mal, «*que yo no tenga dolor*». Es la palabra de su nacimiento, que vuelve. ==«*Y **ʾĔlohīm** hizo venir lo que él había pedido*»== (*1 Crónicas* 4:10).
 
-Una ciudad de escribas, en Yəhūdāh, se llama también Yaʿbéts (*1 Crónicas* 2:55).
+Una ciudad de escribas, en [[Yehudah|Yəhūdāh]], se llama también [[Yaʿbets-ville-de-Yehudah|Yaʿbéts]] (*1 Crónicas* 2:55).
 
 ## Ver también
 

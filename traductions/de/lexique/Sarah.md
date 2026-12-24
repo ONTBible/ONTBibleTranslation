@@ -7,13 +7,13 @@
 - *ř*: mit der Zungenspitze gerollt, „rrr“, wie im Spanischen, Italienischen oder Arabischen. Nie das übliche deutsche *r*, das im Rachen entsteht.
 - *h*: am Wortende hört man es nicht.
 
-## Der shém
+## Der **Shém**
 
 (*Sāřāh* / שָׂרָה), ==die Fürstin, die den Rang eines Oberhaupts hat==. Es ist die weibliche Form von **sař**.
 
 Vorher hieß sie [[Sarai|Sāřay]]. **ʾĔlohīm** ändert ihren Namen zur selben Zeit wie den ihres **ʾīsh**: „*Du sollst sie nicht mehr [[Sarai|Sāřay]] nennen, denn Sāřāh ist ihr Name*“ (*Genesis* 17:15).
 
-Was ändert ein Buchstabe? Man hat in *Sāřay* oft „*meine* Fürstin“ gehört, die von jemandem, und in *Sāřāh* „*die* Fürstin“, ohne Zusatz. Andere meinen, *-ay* sei eine alte weibliche Wortendung und beide Namen hätten dasselbe gesagt. Der Text erklärt es nicht. Er sagt, was daraus hervorgeht: „*Sie wird zu **gōyim** werden, Könige von Völkern werden von ihr kommen*“ (17:16).
+Was ändert ein Buchstabe? Man hat in [[Sarai|Sāřay]] oft „*meine* Fürstin“ gehört, die von jemandem, und in *Sāřāh* „*die* Fürstin“, ohne Zusatz. Andere meinen, *-ay* sei eine alte weibliche Wortendung und beide Namen hätten dasselbe gesagt. Der Text erklärt es nicht. Er sagt, was daraus hervorgeht: „*Sie wird zu **gōyim** werden, Könige von Völkern werden von ihr kommen*“ (17:16).
 
 ## Die lacht
 
@@ -29,7 +29,7 @@ Als das Kind geboren wird, nennt man es [[Yitsḥāq]], *er lacht*. Und sie lach
 
 Sie stirbt mit hundertsiebenundzwanzig Jahren in [[Ḥèvřōn]] (*Genesis* 23:1-2). [[ʾAvřāhām]] weint um sie. Dann steht er auf und verhandelt.
 
-Er ist ein Fremder, er hat kein Stück Land. Man bietet ihm eine Höhle umsonst an. Er lehnt ab, er wiegt vor aller Augen vierhundert Schekel Silber ab, und das Feld von Makhpélāh gehört ihm. ==Das erste Stück des versprochenen Landes, das er kauft, kauft er, um sie dort hinzulegen.==
+Er ist ein Fremder, er hat kein Stück Land. Man bietet ihm eine Höhle umsonst an. Er lehnt ab, er wiegt vor aller Augen vierhundert Schekel Silber ab, und das Feld von [[Makhpelah|Makhpélāh]] gehört ihm. ==Das erste Stück des versprochenen Landes, das er kauft, kauft er, um sie dort hinzulegen.==
 
 Lange danach wird ein **nāvīʾ** den Mutlosen sagen: „*Schaut auf [[ʾAvřāhām]], euren Vater, und auf Sāřāh, die euch geboren hat*“ (*Jesaja* 51:2).
 

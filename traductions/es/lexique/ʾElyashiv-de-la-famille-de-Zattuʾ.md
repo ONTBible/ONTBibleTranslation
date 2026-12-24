@@ -8,13 +8,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlyāshīv* / אֶלְיָשִׁיב) significa «Dios restablece», Dios vuelve a poner en su lugar.
 
 ## Tres ʾÈlyāshīv casados con extranjeras
 
-[[ʾElyashiv-chanteur-marie-à-une-etrangere|El primero]] es un cantor (*Esdras* 10:24). El segundo es este, de la familia de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] (*Esdras* 10:27). [[ʾElyashiv-de-la-seconde-famille-de-Bani|El tercero]] viene unas líneas más abajo (*Esdras* 10:36). Todos se casaron con mujeres de otros pueblos, después de la vuelta de Bāvèl. ʿÈzřāʾ, que conoce la ley de Moshèh, pide que se separen de esas mujeres. En cuanto a este ʾÈlyāshīv, el libro no cuenta lo que siguió.
+[[ʾElyashiv-chanteur-marie-à-une-etrangere|El primero]] es un cantor (*Esdras* 10:24). El segundo es este, de la familia de [[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]] (*Esdras* 10:27). [[ʾElyashiv-de-la-seconde-famille-de-Bani|El tercero]] viene unas líneas más abajo (*Esdras* 10:36). Todos se casaron con mujeres de otros pueblos, después de la vuelta de [[Bavel|Bāvèl]]. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], que conoce la ley de [[Mosheh|Moshèh]], pide que se separen de esas mujeres. En cuanto a este ʾÈlyāshīv, el libro no cuenta lo que siguió.
 
 ## El mismo nombre
 

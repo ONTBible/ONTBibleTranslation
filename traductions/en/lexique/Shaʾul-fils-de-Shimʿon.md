@@ -8,19 +8,19 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
-(*Shāʾūl* / שָׁאוּל). The name means “asked for”. It is also the name of the first **mèlèkh** of Yisřāʾél.
+(*Shāʾūl* / שָׁאוּל). The name means “asked for”. It is also the name of the first **mèlèkh** of [[Yisraʾel|Yisřāʾél]].
 
 ## The son of the woman of Kənaʿan
 
-Shāʾūl is the last of the six sons of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is the only one whose mother the list mentions: “*Shāʾūl, son of the [[ha-Kenaʿanit-mere-de-Shaʾul|Kənaʿănīth]]*” (*Genesis* 46:10). So she was from the land of Kənaʿan. Do the others have another mother? It is usually understood in this way, but the text does not say so.
+Shāʾūl is the last of the six sons of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. He is the only one whose mother the list mentions: “*Shāʾūl, son of the [[ha-Kenaʿanit-mere-de-Shaʾul|Kənaʿănīth]]*” (*Genesis* 46:10). So she was from the land of [[Kenaʿan|Kənaʿan]]. Do the others have another mother? It is usually understood in this way, but the text does not say so.
 
 ## The branch whose names are followed
 
-In the desert, his descendants form a clan, like those of his brothers (*Numbers* 26:13). *1 Chronicles* goes further. Of all the sons of Shimʿōn, it is Shāʾūl whose descendants it gives: [[Shallum-fils-de-Shaʾul|Shallum]], then Mivsām, then Mishmāʿ (*1 Chronicles* 4:25).
+In the desert, his descendants form a clan, like those of his brothers (*Numbers* 26:13). *1 Chronicles* goes further. Of all the sons of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], it is Shāʾūl whose descendants it gives: [[Shallum-fils-de-Shaʾul|Shallum]], then [[Mivsam-fils-de-Shallum|Mivsām]], then [[Mishmaʿ-fils-de-Mivsam|Mishmāʿ]] (*1 Chronicles* 4:25).
 
-Three generations further down comes a certain Shimʿī, father of sixteen sons and six daughters. His brothers, however, have few children. The tribe never becomes as numerous as that of Yəhūdāh (*1 Chronicles* 4:27).
+Three generations further down comes a certain [[Shimʿi-fils-de-Zakkur|Shimʿī]], father of sixteen sons and six daughters. His brothers, however, have few children. The tribe never becomes as numerous as that of [[Yehudah|Yəhūdāh]] (*1 Chronicles* 4:27).
 
 ## See also
 

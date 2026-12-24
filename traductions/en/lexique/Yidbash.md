@@ -6,13 +6,13 @@
 
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Yidbāsh* / יִדְבָּשׁ). The name perhaps comes from *dəvash*, honey.
 
 ## A brother from ʿÉtām
 
-Yidbāsh is the third of three brothers, with [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] and [[Yishmaʾ|Yishmāʾ]] (*1 Chronicles* 4:3). The beginning of the verse is obscure. Word for word it says: “*and these, the father of ʿÉtām*”. It is understood that the three are sons of the man who founded ʿÉtām, or that they founded it together. ʿÉtām is a town of Yəhūdāh. Later, King Řəḥavʿām surrounded it with walls (*2 Chronicles* 11:6).
+Yidbāsh is the third of three brothers, with [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] and [[Yishmaʾ|Yishmāʾ]] (*1 Chronicles* 4:3). The beginning of the verse is obscure. Word for word it says: “*and these, the father of [[ʿEtam|ʿÉtām]]*”. It is understood that the three are sons of the man who founded [[ʿEtam|ʿÉtām]], or that they founded it together. [[ʿEtam|ʿÉtām]] is a town of [[Yehudah|Yəhūdāh]]. Later, King [[Reḥavʿam|Řəḥavʿām]] surrounded it with walls (*2 Chronicles* 11:6).
 
 ## See also
 

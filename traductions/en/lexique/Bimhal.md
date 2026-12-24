@@ -7,13 +7,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *h*: a real breath, as in “house”.
 
-## The shém
+## The **Shém**
 
 (*Bimhāl* / בִּמְהָל). We do not know what this name means.
 
 ## In the middle of three brothers
 
-Bimhāl is the second son of [[Yaflet|Yaflét]] (*1 Chronicles* 7:33). He is named between [[Pasakh|Pāsakh]] and ʿAshwāth. Their tribe, ʾĀshéř, received the seashore in the north of the country, as far as the area of the great city of Tsīdon (*Joshua* 19:28). The text does not say where Bimhāl himself lived.
+Bimhāl is the second son of [[Yaflet|Yaflét]] (*1 Chronicles* 7:33). He is named between [[Pasakh|Pāsakh]] and [[ʿAshwat|ʿAshwāth]]. Their tribe, [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]], received the seashore in the north of the country, as far as the area of the great city of [[Tsidon|Tsīdon]] (*Joshua* 19:28). The text does not say where Bimhāl himself lived.
 
 ## See also
 

@@ -7,15 +7,15 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bètsèř* / בֶּצֶר) means “fortress”, a place no one can enter.
 
 ## The man and the city in the desert
 
-Bètsèř is the sixth son of [[Tsofaḥ|Tsōfaḥ]], in the tribe of ʾĀshéř (*1 Chronicles* 7:37).
+Bètsèř is the sixth son of [[Tsofaḥ|Tsōfaḥ]], in the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] (*1 Chronicles* 7:37).
 
-A city bears the same name, very far from there, on the other side of the Yařdén, on the plateau of Řəʾūvén. It is one of the cities of refuge: the one who has killed someone without meaning to can run there and stay alive (*Joshua* 20:8-9). Nothing indicates a link between the city and this man.
+A city bears the same name, very far from there, on the other side of the [[Yarden|Yařdén]], on the plateau of [[Reʾuven|Řəʾūvén]]. It is one of the cities of refuge: the one who has killed someone without meaning to can run there and stay alive (*Joshua* 20:8-9). Nothing indicates a link between the city and this man.
 
 ## See also
 

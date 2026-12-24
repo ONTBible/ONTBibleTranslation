@@ -4,13 +4,13 @@
 
 *el-mo-DAM* — el acento va en *DAM*.
 
-## El shém
+## El **Shém**
 
 (*Elmōdam* / Ἐλμωδάμ). No se sabe qué significa este nombre. No todas las copias griegas lo escriben de la misma manera: se encuentra también *Elmadam*.
 
 ## Un nombre que quizá cambió por el camino
 
-Se ha pensado en *ʾAlmōdād*, un descendiente de Shém nombrado en el *Génesis* (*Génesis* 10:26). Un nombre hebreo copiado en griego, siglo tras siglo, puede acabar siendo irreconocible. No es más que una suposición.
+Se ha pensado en [[ʾAlmodad|ʾAlmōdād]], un descendiente de [[Shem-fils-de-Noaḥ|Shém]] nombrado en el *Génesis* (*Génesis* 10:26). Un nombre hebreo copiado en griego, siglo tras siglo, puede acabar siendo irreconocible. No es más que una suposición.
 
 En la lista, Elmōdam es el hijo de [[ʿEr-fils-de-Yeshuaʿ|ʿÉř]] y el padre de [[Kosam|Kōsam]] (*Lucas* 3:28).
 

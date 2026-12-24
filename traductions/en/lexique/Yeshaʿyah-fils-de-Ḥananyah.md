@@ -9,13 +9,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yəshaʿyāh* / יְשַׁעְיָה). The name means “the deliverance of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The grandson of the leader of the return
 
-Yəshaʿyāh bears, in a shorter form, the name of the great **nāvīʾ** Yəshaʿyāhū, who spoke to the kings of Yəhūdāh long before the captivity. He himself comes after it. His grandfather [[Zerubbavel|Zəřubbāvèl]] brought captives back from Bāvèl. His father is [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], and his brother Pəlatyāh is mentioned just before him (*1 Chronicles* 3:21). That is all we know of his life.
+Yəshaʿyāh bears, in a shorter form, the name of the great **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]], who spoke to the kings of [[Yehudah|Yəhūdāh]] long before the captivity. He himself comes after it. His grandfather [[Zerubbavel|Zəřubbāvèl]] brought captives back from [[Bavel|Bāvèl]]. His father is [[Ḥananyah-fils-de-Zerubbavel|Ḥănanyāh]], and his brother [[Pelatyah-fils-de-Ḥananyah|Pəlatyāh]] is mentioned just before him (*1 Chronicles* 3:21). That is all we know of his life.
 
 ## See also
 

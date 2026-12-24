@@ -10,7 +10,7 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Gəmařyāhū* / גְּמַרְיָהוּ) means “Yāhū has brought to completion”. *Yāhū* is a short form of **YHWH**.
 
@@ -18,11 +18,11 @@
 
 Gəmařyāhū is the son of the scribe [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]. He has a room in the upper courtyard, at the entrance of the new gate of the house of **YHWH**.
 
-One day of fasting, the crowd has come from all the towns of Yəhūdāh. [[Barukh|Bāřūkh]] settles in this room and reads aloud the scroll of the words of [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 36:10). Gəmařyāhū is not there: he is sitting at the palace with the other **sāřīm**, the high officials.
+One day of fasting, the crowd has come from all the towns of [[Yehudah|Yəhūdāh]]. [[Barukh|Bāřūkh]] settles in this room and reads aloud the scroll of the words of [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 36:10). Gəmařyāhū is not there: he is sitting at the palace with the other **sāřīm**, the high officials.
 
 ## His son runs to the palace
 
-[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], Gəmařyāhū's son, has heard everything. He goes down to the palace and repeats to his father and the others what has just been read. They send for Bāřūkh, listen in their turn, and look at one another, frightened.
+[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], Gəmařyāhū's son, has heard everything. He goes down to the palace and repeats to his father and the others what has just been read. They send for [[Barukh|Bāřūkh]], listen in their turn, and look at one another, frightened.
 
 ## Do not burn it
 

@@ -8,7 +8,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *dd*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 *Ḥiddèqèl* (*Ḥiddèqèl* / חִדֶּקֶל) is ==the Tigris==, one of the two great rivers of Mesopotamia. It flows for close to 1,850 kilometers.
 
@@ -18,13 +18,13 @@ Some Jewish sages heard in the name two Hebrew words, *ḥad* and *qal*, “shar
 
 ## The third river
 
-> “*The name of the third river is Ḥiddèqèl: it is the one that goes to the east of ʾAshshūř.*” (*Genesis* 2:14)
+> “*The name of the third river is Ḥiddèqèl: it is the one that goes to the east of [[ʾAssur|ʾAshshūř]].*” (*Genesis* 2:14)
 
-It is here that the story touches a land its readers knew. The first river surrounds a faraway land; this one runs along ʾAshshūř, Assyria. ==The garden is told with names from the real world==. The Hebrew can also be read “facing ʾAshshūř”, and the Septuagint understood it this way.
+It is here that the story touches a land its readers knew. The first river surrounds a faraway land; this one runs along [[ʾAssur|ʾAshshūř]], Assyria. ==The garden is told with names from the real world==. The Hebrew can also be read “facing [[ʾAssur|ʾAshshūř]]”, and the Septuagint understood it this way.
 
 ## The vision beside the water
 
-The name comes back only ==once==, much later. Dāniyyéʾl is far from his country, in the empire of the Persians. He has been in mourning for three weeks, without meat and without wine.
+The name comes back only ==once==, much later. [[Daniyyeʾl|Dāniyyéʾl]] is far from his country, in the empire of the Persians. He has been in mourning for three weeks, without meat and without wine.
 
 > “*I was beside the great river, it is the Ḥiddèqèl. I lifted up my eyes and I saw: an **ʾīsh** clothed in linen.*” (*Daniel* 10:4-5)
 

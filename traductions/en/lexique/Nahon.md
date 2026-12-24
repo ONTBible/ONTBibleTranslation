@@ -17,9 +17,9 @@ That is all we will know of him. He was standing, the other was on the ground, a
 
 ## Another god on the ground
 
-The Bible tells of a similar fall. The [[Pelishtim|Pəlishtīm]] have set the ark of **YHWH** beside Dāgōn, their god. In the morning, “*see, Dāgōn had fallen on his face, to the ground*” (*1 Samuel* 5:3). They stand him up again. The next day he has fallen again, and ==his head is cut off== (5:4).
+The Bible tells of a similar fall. The [[Pelishtim|Pəlishtīm]] have set the ark of **YHWH** beside [[Dagon|Dāgōn]], their god. In the morning, “*see, [[Dagon|Dāgōn]] had fallen on his face, to the ground*” (*1 Samuel* 5:3). They stand him up again. The next day he has fallen again, and ==his head is cut off== (5:4).
 
-Here too, the stone god is on the ground, he is stood up again, and ==his head comes off==. The book does not quote this old story. But there is a difference: Dāgōn fell before **YHWH**. Merumath fell only before ==a piece of iron==.
+Here too, the stone god is on the ground, he is stood up again, and ==his head comes off==. The book does not quote this old story. But there is a difference: [[Dagon|Dāgōn]] fell before **YHWH**. [[Merumath]] fell only before ==a piece of iron==.
 
 ## A name that changes from copy to copy
 

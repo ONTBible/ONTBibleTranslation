@@ -6,13 +6,13 @@
 
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 
-## El shém
+## El **Shém**
 
 (*Hégay* / הֵגַי). Es probablemente un nombre de Persia. No se sabe qué significa. También se escribe *Hégèʾ* (*Ester* 2:3).
 
 ## La casa de las mujeres
 
-El rey ya no tiene reina. Se reúne entonces en Shūshan a las jóvenes más bellas del imperio, y se las confía a Hégay. Es el guardián de las mujeres, y les proporciona los aceites y los perfumes (*Ester* 2:3). Los cuidados duran un año: seis meses de aceite de mirra, seis meses de sustancias aromáticas (*Ester* 2:12).
+El rey ya no tiene reina. Se reúne entonces en [[Shushan|Shūshan]] a las jóvenes más bellas del imperio, y se las confía a Hégay. Es el guardián de las mujeres, y les proporciona los aceites y los perfumes (*Ester* 2:3). Los cuidados duran un año: seis meses de aceite de mirra, seis meses de sustancias aromáticas (*Ester* 2:12).
 
 ## Elige a ʾÈstéř antes que el rey
 
@@ -20,7 +20,7 @@ Entre ellas llega [[ʾEster|ʾÈstéř]]. Ella le agrada, y se gana su benevolen
 
 ## Un consejo seguido
 
-Cuando le llega el turno de ir donde el rey, cada joven puede llevarse lo que quiera. ʾÈstéř no pide nada, «*salvo lo que dijera Hégay*» (*Ester* 2:15). Él conoce al rey mejor que ella. El libro no dice qué le aconsejó. ==Ella se convierte en **malkāh**.==
+Cuando le llega el turno de ir donde el rey, cada joven puede llevarse lo que quiera. [[ʾEster|ʾÈstéř]] no pide nada, «*salvo lo que dijera Hégay*» (*Ester* 2:15). Él conoce al rey mejor que ella. El libro no dice qué le aconsejó. ==Ella se convierte en **malkāh**.==
 
 ## Cómo lo sabemos
 

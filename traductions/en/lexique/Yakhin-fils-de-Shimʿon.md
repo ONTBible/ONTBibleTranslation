@@ -7,13 +7,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *n*: clearly sounded: say *ee*, then *n*.
 
-## The shém
+## The **Shém**
 
-(*Yākhīn* / יָכִין). The name means “he will establish”. One of the two great columns set up at the entrance of the house of **YHWH**, in Yəřūshālayim, is also called Yākhīn (*1 Kings* 7:21).
+(*Yākhīn* / יָכִין). The name means “he will establish”. One of the two great columns set up at the entrance of the house of **YHWH**, in [[Yerushalayim|Yəřūshālayim]], is also called Yākhīn (*1 Kings* 7:21).
 
 ## The fourth son
 
-Yākhīn is the fourth of the six sons of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Genesis* 46:10). He leaves for Mitsřayim with the whole family of Yaʿăqov. *Exodus* names him again, at the moment when **YHWH** sends Moshèh and ʾAhăřon to speak to Pařʿoh (*Exodus* 6:15). On the banks of the Yařdén, his descendants form a clan (*Numbers* 26:12).
+Yākhīn is the fourth of the six sons of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*Genesis* 46:10). He leaves for [[Mitsrayim|Mitsřayim]] with the whole family of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. *Exodus* names him again, at the moment when **YHWH** sends [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]] to speak to [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Exodus* 6:15). On the banks of the [[Yarden|Yařdén]], his descendants form a clan (*Numbers* 26:12).
 
 ## A name changed in the last list
 

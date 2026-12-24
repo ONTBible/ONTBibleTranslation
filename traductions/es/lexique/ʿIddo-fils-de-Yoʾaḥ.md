@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *dd*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿIddō* / עִדּוֹ). No se sabe exactamente qué significa este nombre.
 
 ## ¿ʿIddō o ʿĂdāyāh?
 
-ʿIddō es de la tribu de Léwī, de la familia de Géřəshōn. Una lista baja de padre a hijo: [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]], ʿIddō, [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Crónicas* 6:6 (6:21)).
+ʿIddō es de la tribu de [[Lewi|Léwī]], de la familia de [[Gereshon|Géřəshōn]]. Una lista baja de padre a hijo: [[Yoʾaḥ-pere-de-ʿIddo|Yōʾāḥ]], ʿIddō, [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] (*1 Crónicas* 6:6 (6:21)).
 
-Veinte versículos más adelante, la misma familia se da en sentido ascendente. Antes de Zèřaḥ se lee allí ʿĂdāyāh, y no ʿIddō (*1 Crónicas* 6:26 (6:41)). Quizá sea el mismo hombre, cuyo nombre se anotó de dos maneras. El texto no lo dice.
+Veinte versículos más adelante, la misma familia se da en sentido ascendente. Antes de [[Zeraḥ-fils-de-ʿIddo|Zèřaḥ]] se lee allí ʿĂdāyāh, y no ʿIddō (*1 Crónicas* 6:26 (6:41)). Quizá sea el mismo hombre, cuyo nombre se anotó de dos maneras. El texto no lo dice.
 
 ## Ver también
 

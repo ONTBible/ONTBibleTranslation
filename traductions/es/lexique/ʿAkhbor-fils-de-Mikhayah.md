@@ -8,7 +8,7 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʿAkhbōř* / עַכְבּוֹר). El nombre significa «ratón».
 
@@ -16,13 +16,13 @@
 
 El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] acaba de oír el libro encontrado en el templo, y tiene miedo. Elige a cinco hombres para que vayan a consultar a **YHWH**. ʿAkhbōř es uno de ellos, con un **kohén** y un escriba. Van a casa de [[Ḥuldah|Ḥuldāh]] (*2 Reyes* 22:12-14).
 
-*2 Crónicas* 34:20 cuenta la misma escena, pero escribe «*ʿAvdōn, hijo de Mīkhāh*». Seguramente es el mismo hombre. No se sabe de dónde viene la diferencia.
+*2 Crónicas* 34:20 cuenta la misma escena, pero escribe «*ʿAvdōn, hijo de [[Mikhayah-pere-d-ʿAkhbor|Mīkhāh]]*». Seguramente es el mismo hombre. No se sabe de dónde viene la diferencia.
 
 ## El padre de ʾÈlnāthān
 
-Unos años más tarde, [[Yehoyaqim|Yəhōyāqīm]] es **mèlèkh** a su vez. A su servicio se encuentra un hijo de ʿAkhbōř, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. Yəhōyāqīm lo envía a Mitsřayim a buscar a un **nāvīʾ** que se ha refugiado allí. Traen de vuelta al hombre y lo matan (*Jeremías* 26:22-23).
+Unos años más tarde, [[Yehoyaqim|Yəhōyāqīm]] es **mèlèkh** a su vez. A su servicio se encuentra un hijo de ʿAkhbōř, [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]]. [[Yehoyaqim|Yəhōyāqīm]] lo envía a [[Mitsrayim|Mitsřayim]] a buscar a un **nāvīʾ** que se ha refugiado allí. Traen de vuelta al hombre y lo matan (*Jeremías* 26:22-23).
 
-Otra vez, el mismo ʾÈlnāthān suplica al **mèlèkh** que no queme el rollo de Yiřməyāhū (*Jeremías* 36:25). El rey no escucha.
+Otra vez, el mismo [[ʾElnatan-fils-de-ʿAkhbor|ʾÈlnāthān]] suplica al **mèlèkh** que no queme el rollo de [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:25). El rey no escucha.
 
 ## Ver también
 

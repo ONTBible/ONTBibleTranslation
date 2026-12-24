@@ -6,7 +6,7 @@
 
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 
-## El shém
+## El **Shém**
 
 (*Shāshay* / שָׁשַׁי): no se sabe qué significa este nombre.
 

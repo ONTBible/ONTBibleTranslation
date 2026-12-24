@@ -8,13 +8,13 @@
 - *h*: al final de la palabra, no se oye.
 - *nn*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Řinnāh* / רִנָּה). La palabra designa un grito, las más de las veces un grito de alegría: «*por la tarde se instala el llanto, y por la mañana, la řinnāh*» (*Salmos* 30:6 (30:5)).
 
 ## El segundo hijo de Shīmōn
 
-A Řinnāh se lo nombra después de [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], entre los hijos de [[Shimon|Shīmōn]] (*1 Crónicas* 4:20). Las dos palabras que siguen, *bèn Ḥānān*, plantean una pregunta. Muchas veces se hace de ellas un tercer hermano. También se las puede leer «hijo de Ḥānān» y unirlas a Řinnāh. Su padre sería entonces Ḥānān, y Shīmōn un antepasado.
+A Řinnāh se lo nombra después de [[ʾAmnon-fils-de-Shimon|ʾAmnōn]], entre los hijos de [[Shimon|Shīmōn]] (*1 Crónicas* 4:20). Las dos palabras que siguen, *bèn Ḥānān*, plantean una pregunta. Muchas veces se hace de ellas un tercer hermano. También se las puede leer «hijo de Ḥānān» y unirlas a Řinnāh. Su padre sería entonces Ḥānān, y [[Shimon|Shīmōn]] un antepasado.
 
 ## Ver también
 

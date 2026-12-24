@@ -8,13 +8,13 @@
 - *oo*: as in “moon”.
 - *zz*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿUzzī* / עֻזִּי) is linked to *ʿoz*, strength.
 
 ## The singer who leads the Ləwiyyim
 
-Two hundred and eighty-four Ləwiyyim live in Yəřūshālayim (*Nehemiah* 11:18). ʿUzzī is the man in charge of them. He comes from a family of musicians, “*from among the sons of ʾĀsāf, the singers*” (*Nehemiah* 11:22).
+Two hundred and eighty-four [[Lewi|Ləwiyyim]] live in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:18). ʿUzzī is the man in charge of them. He comes from a family of musicians, “*from among the sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singers*” (*Nehemiah* 11:22).
 
 These singers have a special place: an order from the **mèlèkh**, the king, provides them each day with what they need (*Nehemiah* 11:23). The land depends at that time on the king of Persia. It is probably he. So ʿUzzī leads men who can sing without having to look for their bread.
 

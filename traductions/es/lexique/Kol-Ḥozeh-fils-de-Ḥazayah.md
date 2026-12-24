@@ -7,15 +7,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Kol-Ḥozèh* / כׇּל־חֹזֶה) está hecho de dos palabras: *kol*, «todo», y *ḥozèh*, el que ve lo que los demás no ven. Se puede entender «todo vidente».
 
 ## Ver, de padre a hijo
 
-El nombre de su padre, [[Ḥazayah|Ḥăzāyāh]], viene del mismo verbo, *ḥāzāh*, ver. ==El padre se llama «Yāh ha visto», y el hijo «todo vidente».== El texto no dice si alguien tenía ese cargo en la familia. Nombra a Kol-Ḥozèh porque su nieto, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], vive en Yəřūshālayim (*Nehemías* 11:5).
+El nombre de su padre, [[Ḥazayah|Ḥăzāyāh]], viene del mismo verbo, *ḥāzāh*, ver. ==El padre se llama «Yāh ha visto», y el hijo «todo vidente».== El texto no dice si alguien tenía ese cargo en la familia. Nombra a Kol-Ḥozèh porque su nieto, [[Maʿaseyah-fils-de-Barukh|Maʿăséyāh]], vive en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 11:5).
 
-Un [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]] es también el padre de Shallūn, que reparó una puerta de la ciudad (*Nehemías* 3:15). Es quizá el mismo hombre.
+Un [[Kol-Ḥozeh-pere-de-Shallun|Kol-Ḥozèh]] es también el padre de [[Shallun|Shallūn]], que reparó una puerta de la ciudad (*Nehemías* 3:15). Es quizá el mismo hombre.
 
 ## Ver también
 

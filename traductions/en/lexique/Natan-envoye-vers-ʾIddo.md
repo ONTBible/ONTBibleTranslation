@@ -7,15 +7,15 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Nāthān* / נָתָן) means “he has given”.
 
 ## Going to find those who are missing
 
-On the bank of the river ʾAhăwāʾ, ʿÈzřāʾ notices that no man of Léwī is on the journey. Yet some are needed to serve in the sanctuary of Yəřūshālayim. He chooses eleven messengers. Nāthān is the seventh, between an [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] and [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Ezra* 8:16).
+On the bank of the river [[ʾAhawaʾ|ʾAhăwāʾ]], [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] notices that no man of [[Lewi|Léwī]] is on the journey. Yet some are needed to serve in the sanctuary of [[Yerushalayim|Yəřūshālayim]]. He chooses eleven messengers. Nāthān is the seventh, between an [[ʾElnatan-deuxieme-envoye-de-ce-nom|ʾÈlnāthān]] and [[Zekharyah-envoye-vers-ʾIddo|Zəkhařyāh]] (*Ezra* 8:16).
 
-The best-known [[Natan-le-naviʾ|Nāthān]] in the Bible lived long before him: he is the **nāvīʾ** who spoke to Dāwid.
+The best-known [[Natan-le-naviʾ|Nāthān]] in the Bible lived long before him: he is the **nāvīʾ** who spoke to [[Dawid|Dāwid]].
 
 ## The same name
 

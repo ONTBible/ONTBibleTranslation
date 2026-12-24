@@ -9,7 +9,7 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Dəvōřāh* / דְּבוֹרָה) — ==the bee==. The word is made ==of the three letters of **dāvāř**== — ד ב ר, the word and the thing. It is not established that the bee takes its name from this root. Ernest Klein sees in it rather ==a word that imitates the buzzing==; others compare it with the Arabic *dibr*, the swarm. The origin remains unknown.
 
@@ -19,23 +19,23 @@ But the text, for its part, plays the two words against each other. Its song cal
 
 Two women bear this **shém**.
 
-The first is ==the nurse of [[Řivqāh]]==. She dies and is buried under an oak, below [[Bet-ʾEl|Béth-ʾÉl]]; the place will be called ʾAllōn Bākhūth, ==the oak of weeping== (*Genesis* 35:8).
+The first is ==the nurse of [[Řivqāh]]==. She dies and is buried under an oak, below [[Bet-ʾEl|Béth-ʾÉl]]; the place will be called [[ʾAllon-Bakhut|ʾAllōn Bākhūth]], ==the oak of weeping== (*Genesis* 35:8).
 
-The second is the one in *Judges*. She ==sits under a palm tree== — the palm tree of Dəvōřāh, between Řāmāh and [[Bet-ʾEl|Béth-ʾÉl]], in the hill country of [[ʾÈfřayim]] (*Judges* 4:5). No verse connects the two women. Yet the text places them ==under a tree and near the same place==.
+The second is the one in *Judges*. She ==sits under a palm tree== — the palm tree of Dəvōřāh, between [[Ramah|Řāmāh]] and [[Bet-ʾEl|Béth-ʾÉl]], in the hill country of [[ʾÈfřayim]] (*Judges* 4:5). No verse connects the two women. Yet the text places them ==under a tree and near the same place==.
 
 ## What the text does with it
 
 The verse that introduces her piles up her titles: *ʾishshāh nəvīʾāh*, an **ʾishshāh** who is a **nāvīʾ** — here the word has its feminine form; *ʾéshèth* [[Lappidot|Lappīdōth]]; ==she holds the function of **shofét**== over [[Yisřāʾél]] at that time. And the sons of [[Yisřāʾél]] ==go up to her for **mishpāt**== (*Judges* 4:4-5).
 
-She does not fight. She ==summons==: she sends for Bāřāq and passes on to him the order of **YHWH**. He answers: if you come with me, I will go. She comes — and she announces to him that the honor of the road will not be his, ==for **YHWH** will sell Sisera into the hand of an **ʾishshāh**== (*Judges* 4:8-9).
+She does not fight. She ==summons==: she sends for [[Baraq|Bāřāq]] and passes on to him the order of **YHWH**. He answers: if you come with me, I will go. She comes — and she announces to him that the honor of the road will not be his, ==for **YHWH** will sell Sisera into the hand of an **ʾishshāh**== (*Judges* 4:8-9).
 
-One would think that she is speaking of herself. It will be Yāʿél, in a tent, with a peg (4:21). ==The word of Dəvōřāh comes true through someone other than her.==
+One would think that she is speaking of herself. It will be [[Yaʿel|Yāʿél]], in a tent, with a peg (4:21). ==The word of Dəvōřāh comes true through someone other than her.==
 
 ### The song
 
-*Judges* 5 is the song she sings with Bāřāq. In it the kings of [[Kenaʿan|Kənaʿan]] fight at Taʿnakh, ==near the waters of [[Megiddo|Məgiddō]]==; the stars fight from their paths; the stream of Qīshōn sweeps the enemy away.
+*Judges* 5 is the song she sings with [[Baraq|Bāřāq]]. In it the kings of [[Kenaʿan|Kənaʿan]] fight at [[Taʿnakh]], ==near the waters of [[Megiddo|Məgiddō]]==; the stars fight from their paths; the stream of [[Qishon|Qīshōn]] sweeps the enemy away.
 
-The song names her: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-Yisřāʾél* — the verb is **qūm**, to rise, to stand. The form in *-tī* is usually the first person: ==I rose, I, Dəvōřāh, a mother in [[Yisřāʾél]]==. Rashi reads it this way. But Hebrew sometimes keeps an old *-tī* to say “you” to a woman: ==you rose==, the song would then say to the one it has just called. The Septuagint, for its part, says “she rose”. The verse (5:7) can be read both ways.
+The song names her: *ʿad sha-qamtī Dəvōřāh, sha-qamtī ʾém bə-[[Yisraʾel|Yisřāʾél]]* — the verb is **qūm**, to rise, to stand. The form in *-tī* is usually the first person: ==I rose, I, Dəvōřāh, a mother in [[Yisřāʾél]]==. Rashi reads it this way. But Hebrew sometimes keeps an old *-tī* to say “you” to a woman: ==you rose==, the song would then say to the one it has just called. The Septuagint, for its part, says “she rose”. The verse (5:7) can be read both ways.
 
 Then the land stays at rest for forty years (*Judges* 5:31).
 

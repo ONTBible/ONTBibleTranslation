@@ -6,17 +6,17 @@
 
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yōʾél* / יוֹאֵל) significa «**YHWH** es Dios».
 
 ## Guardar lo que se ha dado
 
-Yōʾél es un hombre de Léwī de la familia de Géřəshōn. Cuando [[Dawid|Dāwid]] cuenta a los Ləwiyyim, es el tercero y último de los hijos de Laʿdān (*1 Crónicas* 23:8). Recibe un cargo preciso con [[Zetam|Zéthām]]: velar por «*los tesoros de la casa*» de **YHWH** (*1 Crónicas* 26:22). En este segundo versículo, Zéthām y él son los hijos de [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]. En el primero, parecen ser sus hermanos.
+Yōʾél es un hombre de [[Lewi|Léwī]] de la familia de [[Gereshon|Géřəshōn]]. Cuando [[Dawid|Dāwid]] cuenta a los [[Lewi|Ləwiyyim]], es el tercero y último de los hijos de [[Livni-fils-de-Gereshon|Laʿdān]] (*1 Crónicas* 23:8). Recibe un cargo preciso con [[Zetam|Zéthām]]: velar por «*los tesoros de la casa*» de **YHWH** (*1 Crónicas* 26:22). En este segundo versículo, [[Zetam|Zéthām]] y él son los hijos de [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]]. En el primero, parecen ser sus hermanos.
 
 ## Ver también
 
-Su casa: [[Livni-fils-de-Gereshon|Livnī]], su padre.
+Su casa: [[Livni-fils-de-Gereshon|Laʿdān]], su padre. Laʿdān es quizá otro nombre de [[Livni-fils-de-Gereshon|Livnī]].
 
 Sus hermanos: [[Yeḥiʾel-le-gardien-du-tresor|Yəḥīʾél]] y [[Zetam|Zéthām]].
 

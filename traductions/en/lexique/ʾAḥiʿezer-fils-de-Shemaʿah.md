@@ -9,15 +9,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥīʿèzèř* / אֲחִיעֶזֶר) means “my brother is help”.
 
 ## The leader of the archers
 
-Shāʾūl wants Dāwid dead. Dāwid has taken refuge in Tsīqəlag, a town given to him by a king of the Pəlishtīm. And now men of Binyāmin, Shāʾūl's own tribe, come to stand at his side (*1 Chronicles* 12:1-2). They shoot with the bow and throw stones, with the right hand as well as with the left.
+[[Shaʾul-fils-de-Qish|Shāʾūl]] wants [[Dawid|Dāwid]] dead. [[Dawid|Dāwid]] has taken refuge in [[Tsiqlag|Tsīqəlag]], a town given to him by a king of the [[Pelishtim|Pəlishtīm]]. And now men of [[Binyamin|Binyāmin]], [[Shaʾul-fils-de-Qish|Shāʾūl]]'s own tribe, come to stand at his side (*1 Chronicles* 12:1-2). They shoot with the bow and throw stones, with the right hand as well as with the left.
 
-ʾĂḥīʿèzèř is “*the leader*” (*1 Chronicles* 12:3). His brother [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] comes next. Their family is from Givʿāh, like Shāʾūl.
+ʾĂḥīʿèzèř is “*the leader*” (*1 Chronicles* 12:3). His brother [[Yoʾash-fils-de-Shemaʿah|Yōʾāsh]] comes next. Their family is from [[Givʿah-de-Binyamin|Givʿāh]], like [[Shaʾul-fils-de-Qish|Shāʾūl]].
 
 ## See also
 

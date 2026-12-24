@@ -7,19 +7,19 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yimnāh* / יִמְנָה). El nombre se parece a la palabra *yāmīn*, la mano derecha. No se está seguro de su sentido.
 
 ## Siempre el primero
 
-[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] tiene varios hijos y una hija, [[Seraḥ|Sèřaḥ]]. Yimnāh va a la cabeza en las tres listas: en la bajada a Mitsřayim (*Génesis* 46:17), en el recuento de las tribus (*Números* 26:44) y en *1 Crónicas* 7:30.
+[[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] tiene varios hijos y una hija, [[Seraḥ|Sèřaḥ]]. Yimnāh va a la cabeza en las tres listas: en la bajada a [[Mitsrayim|Mitsřayim]] (*Génesis* 46:17), en el recuento de las tribus (*Números* 26:44) y en *1 Crónicas* 7:30.
 
 ## Un nombre para el hombre y para la familia
 
-Por lo general, la familia toma una pequeña terminación: se dice los Bəřīʿī para la gente de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]. En su caso no cambia nada. La familia se llama «el Yimnāh», exactamente como su antepasado.
+Por lo general, la familia toma una pequeña terminación: se dice los [[Beriʿah-fils-d-ʾAsher|Bəřīʿī]] para la gente de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]. En su caso no cambia nada. La familia se llama «el Yimnāh», exactamente como su antepasado.
 
-Con sus hermanos, hace de ʾĀshéř una tribu de cincuenta y tres mil cuatrocientos hombres (*Números* 26:47). Las Crónicas cuentan después la continuación de los hijos de Bəřīʿāh. De los de Yimnāh no dicen nada.
+Con sus hermanos, hace de [[ʾAsher-fils-de-Yisraʾel|ʾĀshéř]] una tribu de cincuenta y tres mil cuatrocientos hombres (*Números* 26:47). Las Crónicas cuentan después la continuación de los hijos de [[Beriʿah-fils-d-ʾAsher|Bəřīʿāh]]. De los de Yimnāh no dicen nada.
 
 ## Ver también
 

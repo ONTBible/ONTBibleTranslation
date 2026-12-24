@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) means “work of Yāhū”. *Yāhū* is a short form of **YHWH**.
 
 ## His room is on the ground floor
 
-To say where the room is to which he takes the Řékhāvīm, Yiřməyāhū gives the rooms around it: beside it, the room of the **sāřīm**, the high officials; below it, that of Maʿăséyāhū, “*son of Shallum, keeper of the threshold*” (*Jeremiah* 35:4).
+To say where the room is to which he takes the [[Rekhav-pere-de-Yehonadav|Řékhāvīm]], [[Yirmeyahu|Yiřməyāhū]] gives the rooms around it: beside it, the room of the **sāřīm**, the high officials; below it, that of Maʿăséyāhū, “*son of [[Shallum-pere-de-Maʿaseyahu|Shallum]], keeper of the threshold*” (*Jeremiah* 35:4).
 
 Keeping the threshold was an important charge. Three men held it, and they received the silver that the people brought to the house of **YHWH** (*2 Kings* 22:4; 25:18). The sentence does not say clearly whether the keeper is Maʿăséyāhū or his father [[Shallum-pere-de-Maʿaseyahu|Shallum]].
 

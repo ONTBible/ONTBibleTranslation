@@ -7,13 +7,13 @@
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Yōʾāḥ* / יוֹאָח) significa «**YHWH** es hermano». *Yō* es una forma corta de **YHWH**.
 
 ## El que recuerda
 
-Yōʾāḥ tiene el título de *mazkīř*, «el que recuerda»: probablemente lleva los archivos del rey. El **mèlèkh** Yoʾshiyyāhū lo envía, con [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] y [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]], a hacer reparar el Templo (*2 Crónicas* 34:8). Durante esas obras se encuentra el libro de la *tōřāh* (*2 Crónicas* 34:14). Unos noventa años antes, bajo Ḥizqiyyāhū, otro [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] ya tenía exactamente este título (*2 Reyes* 18:18).
+Yōʾāḥ tiene el título de *mazkīř*, «el que recuerda»: probablemente lleva los archivos del rey. El **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]] lo envía, con [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] y [[Maʿaseyahu-chef-de-la-ville-de-Yerushalayim|Maʿăséyāhū]], a hacer reparar el Templo (*2 Crónicas* 34:8). Durante esas obras se encuentra el libro de la *tōřāh* (*2 Crónicas* 34:14). Unos noventa años antes, bajo [[Ḥizqiyyahu|Ḥizqiyyāhū]], otro [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] ya tenía exactamente este título (*2 Reyes* 18:18).
 
 ## Ver también
 

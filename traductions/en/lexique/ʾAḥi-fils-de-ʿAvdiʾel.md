@@ -7,13 +7,13 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*ʾĂḥī* / אֲחִי). The name comes from *ʾāḥ*, “brother”. It may be a short form of ʾĂḥiyyāh, “brother of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## Leader of a family
 
-The register of the tribe of Gād has just given two long lists of names: seven brothers, then seven ancestors. ʾĂḥī comes next. He is given a title: “*leader of the house of their fathers*” (*1 Chronicles* 5:15).
+The register of the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] has just given two long lists of names: seven brothers, then seven ancestors. ʾĂḥī comes next. He is given a title: “*leader of the house of their fathers*” (*1 Chronicles* 5:15).
 
 So he leads a large family. We do not know whether it is that of [[ʾAviḥayil-fils-de-Ḥuri|ʾĂvīḥayil]], of whom the preceding verse speaks, or another one.
 

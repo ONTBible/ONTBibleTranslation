@@ -9,13 +9,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Maʿăséyāhū* / מַעֲשֵׂיָהוּ) significa «obra de Yāhū». Yāhū es una forma corta de **YHWH**.
 
 ## ¿Para un solo día?
 
-Maʿăséyāhū es un hombre de Léwī elegido para la música cuando [[Dawid|Dāwid]] hace venir el arca de **YHWH** (*1 Crónicas* 15:18). Toca el arpa con otros siete, al lado de [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Crónicas* 15:20). Luego el arca llega, y Dāwid nombra a los que tocarán en adelante delante de ella. Los demás arpistas están casi todos. Maʿăséyāhū y [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] no están (*1 Crónicas* 16:5). No se da la razón.
+Maʿăséyāhū es un hombre de [[Lewi|Léwī]] elegido para la música cuando [[Dawid|Dāwid]] hace venir el arca de **YHWH** (*1 Crónicas* 15:18). Toca el arpa con otros siete, al lado de [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] (*1 Crónicas* 15:20). Luego el arca llega, y [[Dawid|Dāwid]] nombra a los que tocarán en adelante delante de ella. Los demás arpistas están casi todos. Maʿăséyāhū y [[ʿUnni-joueur-de-harpe-sous-Dawid|ʿUnnī]] no están (*1 Crónicas* 16:5). No se da la razón.
 
 ## El mismo nombre
 

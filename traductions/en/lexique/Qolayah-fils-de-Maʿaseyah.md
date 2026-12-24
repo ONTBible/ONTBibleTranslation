@@ -7,13 +7,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Qōlāyāh* / קוֹלָיָה) means “voice of Yāh”. *Yāh* is a short form of **YHWH**.
 
 ## The fourth ancestor of Sallūʾ
 
-Nine hundred and twenty-eight men of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] live in Yəřūshālayim in the time of Nəḥèmyāh (*Nehemiah* 11:8). The first named is [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. Going back through his family, we meet Qōlāyāh, in fourth place (*Nehemiah* 11:7). He must have lived before the exile in Bāvèl, or during it: no date is given. [[Qolayah-pere-d-ʾAḥʾav|Another Qōlāyāh]] is mentioned by Yiřməyāhū, as the father of an exiled man (*Jeremiah* 29:21).
+Nine hundred and twenty-eight men of [[Binyamin|Binyāmin]] live in [[Yerushalayim|Yəřūshālayim]] in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] (*Nehemiah* 11:8). The first named is [[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]. Going back through his family, we meet Qōlāyāh, in fourth place (*Nehemiah* 11:7). He must have lived before the exile in [[Bavel|Bāvèl]], or during it: no date is given. [[Qolayah-pere-d-ʾAḥʾav|Another Qōlāyāh]] is mentioned by [[Yirmeyahu|Yiřməyāhū]], as the father of an exiled man (*Jeremiah* 29:21).
 
 ## See also
 

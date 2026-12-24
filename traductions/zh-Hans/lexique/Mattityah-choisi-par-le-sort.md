@@ -1,0 +1,43 @@
+# Mattithyāh，抽签选出的人
+
+## 读音
+
+*mat-tith-YA*——重音在 *YA*。
+
+- *th*：像英语 *think* 的 *th*：舌尖碰着牙齿，气流从中间通过。
+- *h*：在词尾，不发音。
+- *tt*：在这个字母上停留片刻。
+
+## **Shém**（名字）
+
+（*Mattithyāh* / מַתִּתְיָה | *Matthias* / Ματθίας）。希腊文缩短了一个希伯来名字，意思是“Yāh 的礼物”。Yāh 是 **YHWH** 的简短形式。
+
+## 第十二个
+
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 选过十二个 **shəlīḥīm**，十二个奉派的人。[[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] 把他交了出去，后来死了。在 [[Yerushalayim|Yəřūshālayim]]，大约一百二十个门徒聚在一起。[[Kefaʾ|Kéfāʾ]] 站起来说：空出来的位置要有人补上。这个人必须从一开始就在场，能和他们一起说：[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 又站起来了。
+
+大家提出两个人：[[Yosef-appele-Barsabbas|Yōséf]] 和 Mattithyāh。他们不投票。他们祷告：“*主啊，你认识所有人的心，求你指明，这两个人里你选了哪一个*”（*使徒行传* 1:24）。
+
+然后他们抽签。==“*签落在 Mattithyāh 身上，他就和十一个 **shəlīḥīm** 同列*”==（*使徒行传* 1:26）。从那以后，他的名字再也没有出现。门徒用这种方法选人，也只有这一次。
+
+## 同名的人
+
+另有五个人也叫这个名字。
+
+- [[Mattityah-de-la-famille-de-Nevo|Nəvō 家族的 Mattithyāh]]
+- [[Mattityah-debout-à-droite-de-ʿEzraʾ|Mattithyāh，站在 ʿÈzřāʾ 右边的人]]
+- [[Mattityah-fils-de-Shallum|Mattithyāh，Shallūm 的儿子]]
+- [[Mattityah-fils-de-Shimʿi|Mattithyāh，Shimʿī 的儿子]]
+- [[Mattityah-fils-de-ʿAmos|Mattithyāh，ʿĀmōs 的儿子]]
+
+## 我们从哪里知道
+
+- ==希腊文本==：新约，据[圣经文学学会（Society of Biblical Literature）的版本](https://www.sblgnt.com/)。
+- [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希腊文词典，编号 3159。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · מַתִּתְיָה
+
+新约是希腊文的，只这样写这个名字：Ματθίας。这里给出的希伯来文，是站在它背后的那个名字。

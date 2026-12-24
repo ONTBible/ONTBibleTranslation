@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*ʿĪřām* / עִירָם). We hear in it the word *ʿīř*, the city, but the meaning of the name is not certain.
 
 ## The last word of the chapter
 
-ʿĪřām is the eleventh and last clan chief of ʾĔdōm (*Genesis* 36:43; *1 Chronicles* 1:54). After him, *Genesis* closes the long list of this family: “*These are the chiefs of ʾĔdōm, by their dwelling places, in the land that belongs to them. This is [[ʾEdom|ʿÉsāw]], the father of ʾĔdōm.*”
+ʿĪřām is the eleventh and last clan chief of [[ʾEdom|ʾĔdōm]] (*Genesis* 36:43; *1 Chronicles* 1:54). After him, *Genesis* closes the long list of this family: “*These are the chiefs of [[ʾEdom|ʾĔdōm]], by their dwelling places, in the land that belongs to them. This is [[ʿEsaw|ʿÉsāw]], the father of [[ʾEdom|ʾĔdōm]].*”
 
-The next chapter moves on to the house of his twin, Yaʿăqov, and begins the story of Yōséf.
+The next chapter moves on to the house of his twin, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and begins the story of [[Yosef-fils-de-Yaʿaqov|Yōséf]].
 
 ## How we know this
 

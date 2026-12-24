@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Shèvnāʾ* / שֶׁבְנָא) — ==a name whose meaning is not certain==. It is often seen as a short form of *Shəvanyāhū*, a name built on *-yahu*, **YHWH**; others believe it is Aramaic. The text does not explain it. It writes it in two ways: with a final alef, *Shèvnāʾ*, and with a he, *Shèvnāh* (שֶׁבְנָה), in *2 Kings* 18.
 
 ## What the text does with it
 
-He is ==the one who is over the house== (*ʾăshèř ʿal ha-bayith*) in the time of [[Ḥizqiyyāhū]]: the steward of the palace, the first of the king's servants. [[Yeshaʿyahu|Yəshaʿyāhū]] is ordered to go and find him. ==Go, go in to this *sokhén*, to Shèvnāʾ, who is over the house== (*Isaiah* 22:15). The word *sokhén*, the steward, is used only here; the Bible has it again only in the feminine, for ʾĂvīshag, who took care of the aged [[Dāwid]] (*1 Kings* 1:2, 4).
+He is ==the one who is over the house== (*ʾăshèř ʿal ha-bayith*) in the time of [[Ḥizqiyyāhū]]: the steward of the palace, the first of the king's servants. [[Yeshaʿyahu|Yəshaʿyāhū]] is ordered to go and find him. ==Go, go in to this *sokhén*, to Shèvnāʾ, who is over the house== (*Isaiah* 22:15). The word *sokhén*, the steward, is used only here; the Bible has it again only in the feminine, for [[ʾAvishag|ʾĂvīshag]], who took care of the aged [[Dāwid]] (*1 Kings* 1:2, 4).
 
 And the **nāvīʾ** catches him at a very particular piece of work: ==what do you have here, and whom do you have here, that you have cut a tomb for yourself here?== He is cutting his tomb up high, he is digging himself a dwelling in the rock (22:16). Three times *here*, in the same breath. And *dwelling* translates *mishkān* — the word for the tent where **YHWH** lives in the midst of the people.
 
@@ -22,13 +22,13 @@ And the **nāvīʾ** catches him at a very particular piece of work: ==what do y
 
 **YHWH** will roll him ==like a ball== toward a wide **ʾèřèts**; ==there you will die, and there will be the chariots of your **kāvōd**, O shame of your master's house== (22:18). *Shame* translates *qālōn*, from a verb that means ==to be held as of little weight==. It is the opposite of **kāvōd**, what is heavy. The verse puts the two words side by side: the chariots of his weight, and how little he is.
 
-==I will drive you from your post, and you will be torn from your place== (22:19). Then comes the other name: [[ʾÈlyāqīm]], son of Ḥilqiyyāhū, who will receive his tunic, his belt and his office (22:20-21).
+==I will drive you from your post, and you will be torn from your place== (22:19). Then comes the other name: [[ʾÈlyāqīm]], son of [[Ḥilqiyyahu-pere-d-ʾElyaqim|Ḥilqiyyāhū]], who will receive his tunic, his belt and his office (22:20-21).
 
 ### What the stories keep of it
 
-When the army of [[ʾAssur|ʾAshshūř]] camps below the wall, three men go out to speak to the king's officer: ==ʾÈlyāqīm, who is over the house, Shèvnāʾ the scribe==, and Yōʾāḥ son of [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]], the chancellor (*2 Kings* 18:18; *Isaiah* 36:3). Shèvnāʾ is no longer *over the house*: he is *the scribe*, and it is ʾÈlyāqīm who holds the office. ==The text does not say that this is the same fall==; it sets out the titles, and leaves the reader to compare them.
+When the army of [[ʾAssur|ʾAshshūř]] camps below the wall, three men go out to speak to the king's officer: ==[[ʾElyaqim|ʾÈlyāqīm]], who is over the house, Shèvnāʾ the scribe==, and [[Yoʾaḥ-fils-d-ʾAsaf|Yōʾāḥ]] son of [[ʾAsaf-père-de-Yoaḥ|ʾĀsāf]], the chancellor (*2 Kings* 18:18; *Isaiah* 36:3). Shèvnāʾ is no longer *over the house*: he is *the scribe*, and it is [[ʾElyaqim|ʾÈlyāqīm]] who holds the office. ==The text does not say that this is the same fall==; it sets out the titles, and leaves the reader to compare them.
 
-A tomb cut into the rock at Silwan, facing the city of [[Dāwid]], bears the inscription of a man ==“who is over the house”==. The beginning of the name is broken, and only its end, *-yahu*, can be read. The writing is from the time of Ḥizqiyyāhū, and some have proposed to read Shəvanyāhū. The man who published it says so himself: ==it is a conjecture==.
+A tomb cut into the rock at Silwan, facing the city of [[Dāwid]], bears the inscription of a man ==“who is over the house”==. The beginning of the name is broken, and only its end, *-yahu*, can be read. The writing is from the time of [[Ḥizqiyyahu|Ḥizqiyyāhū]], and some have proposed to read Shəvanyāhū. The man who published it says so himself: ==it is a conjecture==.
 
 ## See also
 

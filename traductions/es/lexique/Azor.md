@@ -6,7 +6,7 @@
 
 - *r*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro».
 
-## El shém
+## El **Shém**
 
 (*Azōr* / Ἀζώρ). No se sabe qué significa este nombre. Viene probablemente del hebreo, pero no se conoce con certeza su forma de partida.
 
@@ -14,7 +14,7 @@
 
 Azōr es el hijo de [[ʾElyaqim-fils-d-ʾAvihud|ʾÈlyāqīm]] y el padre de [[Tsadoq-fils-d-Azor|Tsādōq]] (*Mateo* 1:13-14).
 
-Habría vivido entre el regreso de Bāvèl y el nacimiento de Yéshūaʿ. De esos siglos, los libros hebreos de la Biblia no cuentan casi nada. *Mateo* no indica de dónde saca los nombres de este período. Azōr no es citado en ningún otro lugar.
+Habría vivido entre el regreso de [[Bavel|Bāvèl]] y el nacimiento de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. De esos siglos, los libros hebreos de la Biblia no cuentan casi nada. *Mateo* no indica de dónde saca los nombres de este período. Azōr no es citado en ningún otro lugar.
 
 ## Ver también
 

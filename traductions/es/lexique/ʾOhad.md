@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾOhad* / אֹהַד). No se sabe qué significa este nombre.
 
 ## El hijo que falta después
 
-ʾOhad es el tercero de los seis hijos de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Se le nombra cuando la familia parte hacia Mitsřayim (*Génesis* 46:10), y luego en la lista de las familias (*Éxodo* 6:15).
+ʾOhad es el tercero de los seis hijos de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. Se le nombra cuando la familia parte hacia [[Mitsrayim|Mitsřayim]] (*Génesis* 46:10), y luego en la lista de las familias (*Éxodo* 6:15).
 
-Después, nada más. A orillas del Yařdén, cada hijo de Shimʿōn ha dado un clan, salvo él (*Números* 26:12-13). *1 Crónicas* 4:24 tampoco lo nombra. ¿Murió sin hijos, o se extinguió su familia en el desierto? El texto no lo dice.
+Después, nada más. A orillas del [[Yarden|Yařdén]], cada hijo de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] ha dado un clan, salvo él (*Números* 26:12-13). *1 Crónicas* 4:24 tampoco lo nombra. ¿Murió sin hijos, o se extinguió su familia en el desierto? El texto no lo dice.
 
 ## Ver también
 

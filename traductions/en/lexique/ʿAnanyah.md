@@ -8,13 +8,13 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂnanyāh* / עֲנַנְיָה) may mean “Yāh covers”, like a cloud: *ʿānān* is the word for the cloud. Yāh is a short form of **YHWH**.
 
 ## A grandfather, and a town
 
-[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] repairs the wall beside his house. The verse names his father, [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]], then his grandfather, ʿĂnanyāh (*Nehemiah* 3:23). ʿĂnanyāh is also the name of a town where people of Binyāmin settle, not far from Yəřūshālayim (*Nehemiah* 11:32). The man and the town may be connected. The book does not say so.
+[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařyāh]] repairs the wall beside his house. The verse names his father, [[Maʿaseyah-fils-de-ʿAnanyah|Maʿăséyāh]], then his grandfather, ʿĂnanyāh (*Nehemiah* 3:23). ʿĂnanyāh is also the name of a town where people of [[Binyamin|Binyāmin]] settle, not far from [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 11:32). The man and the town may be connected. The book does not say so.
 
 ## See also
 

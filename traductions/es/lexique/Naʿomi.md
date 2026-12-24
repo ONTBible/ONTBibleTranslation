@@ -6,7 +6,7 @@
 
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*Noʿŏmī* / נָעֳמִי) — de *noʿam* (*noʿam* / נֹעַם), ==lo que es dulce, agradable de vivir==. *Noʿŏmī*: ==mi dulzura==, o ==mi encanto==. La terminación *-ī* puede ser la de «mi». La misma raíz da el **shém** de [[Naʿămāh]], y el adjetivo de *Salmos* 133:1, cuando dice que es bueno y dulce vivir juntos.
 
@@ -14,7 +14,7 @@
 
 El relato la sigue del primer capítulo al último.
 
-En el tiempo en que los **shofətīm** juzgaban (*Rut* 1:1), el hambre expulsa a su casa de [[Beit-Leḥem|Béth Lèḥèm]] hacia los campos de [[Mōʾāv]]. Allí muere [[ʾĔlīmèlèkh]], su **ʾīsh**. Sus dos hijos se casan con unas Mōʾăviyyōth, y mueren a su vez. Ella se queda ==sin **ʾīsh** y sin hijos==, con dos nueras extranjeras.
+En el tiempo en que los **shofətīm** juzgaban (*Rut* 1:1), el hambre expulsa a su casa de [[Beit-Leḥem|Béth Lèḥèm]] hacia los campos de [[Mōʾāv]]. Allí muere [[ʾĔlīmèlèkh]], su **ʾīsh**. Sus dos hijos se casan con unas [[Moʾav|Mōʾăviyyōth]], y mueren a su vez. Ella se queda ==sin **ʾīsh** y sin hijos==, con dos nueras extranjeras.
 
 Ella regresa. [[Rut|Řūth]] se aferra a ella y no la deja.
 

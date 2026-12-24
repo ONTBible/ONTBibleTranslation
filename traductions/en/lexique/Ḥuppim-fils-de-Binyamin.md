@@ -9,7 +9,7 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *pp*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Ḥuppīm* / חֻפִּים). We do not know what this name means.
 
@@ -19,9 +19,9 @@
 
 ## A name that shifts
 
-Beside the Yařdén, we find Shəfūfām and Ḥūfām in this place, each with his clan (*Numbers* 26:39). Ḥūfām is probably the same name as Ḥuppīm, said in another way.
+Beside the [[Yarden|Yařdén]], we find [[Muppim|Shəfūfām]] and Ḥūfām in this place, each with his clan (*Numbers* 26:39). Ḥūfām is probably the same name as Ḥuppīm, said in another way.
 
-*1 Chronicles* 7:12 has “*Shuppim and Ḥuppim, sons of ʿĪř*”. So here they are sons of another man of the tribe. And *1 Chronicles* 8:5 ends the list of the children of Bèlaʿ with Shəfūfān and Ḥūřām. It is perhaps still the same family, which each list arranges in its own way. The text does not give the key.
+*1 Chronicles* 7:12 has “[[Shuppim-fils-de-ʿIr|Shuppim]] *and [[Ḥuppim-fils-de-ʿIr|Ḥuppim]], sons of [[ʿIr-pere-de-Shuppim|ʿĪř]]*”. So here they are sons of another man of the tribe. And *1 Chronicles* 8:5 ends the list of the children of [[Belaʿ-fils-de-Binyamin|Bèlaʿ]] with [[Muppim|Shəfūfān]] and Ḥūřām. It is perhaps still the same family, which each list arranges in its own way. The text does not give the key.
 
 ## See also
 

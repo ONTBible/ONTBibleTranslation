@@ -7,15 +7,15 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Zèřaḥ* / זֶרַח). El nombre significa «salida», como la salida del sol.
 
 ## Un hombre de Botsřāh
 
-Zèřaḥ es el padre de [[Yovav-fils-de-Zeraḥ|Yōvāv]], el segundo **mèlèkh** de ʾĔdōm. El versículo da una ciudad a esta familia, Botsřāh (*Génesis* 36:33; *1 Crónicas* 1:44). No dice si Zèřaḥ tenía allí un cargo.
+Zèřaḥ es el padre de [[Yovav-fils-de-Zeraḥ|Yōvāv]], el segundo **mèlèkh** de [[ʾEdom|ʾĔdōm]]. El versículo da una ciudad a esta familia, [[Botsrah|Botsřāh]] (*Génesis* 36:33; *1 Crónicas* 1:44). No dice si Zèřaḥ tenía allí un cargo.
 
-El nieto de ʿÉsāw que se llama también [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] era jefe de clan en el mismo país. Quizá sea el mismo hombre. Veinte versículos separan las dos menciones, y el texto no las relaciona.
+El nieto de [[ʿEsaw|ʿÉsāw]] que se llama también [[Zeraḥ-fils-de-Reʿuʾel|Zèřaḥ]] era jefe de clan en el mismo país. Quizá sea el mismo hombre. Veinte versículos separan las dos menciones, y el texto no las relaciona.
 
 ## Ver también
 

@@ -7,15 +7,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yōʿèzèř* / יוֹעֶזֶר) significa «**YHWH** es socorro». *Yō* es una forma corta de **YHWH**.
 
 ## La palabra que vuelve por todas partes
 
-*ʿÉzèř*, «socorro», «ayuda»: todo el capítulo está construido sobre esta palabra. Los que vienen a Tsīqəlag «*ayudan en el combate*» (*1 Crónicas* 12:1). Su jefe se llama [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], «mi hermano es socorro». [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] lleva el mismo verbo. Y pronto un hombre dirá a Dāwid: «*tu Dios te ayuda*» (*1 Crónicas* 12:19 (12:18)).
+*ʿÉzèř*, «socorro», «ayuda»: todo el capítulo está construido sobre esta palabra. Los que vienen a [[Tsiqlag|Tsīqəlag]] «*ayudan en el combate*» (*1 Crónicas* 12:1). Su jefe se llama [[ʾAḥiʿezer-fils-de-Shemaʿah|ʾĂḥīʿèzèř]], «mi hermano es socorro». [[ʿAzarʾel-Qorḥi-venu-à-Tsiqelag|ʿĂzařʾél]] lleva el mismo verbo. Y pronto un hombre dirá a [[Dawid|Dāwid]]: «*tu Dios te ayuda*» (*1 Crónicas* 12:19 (12:18)).
 
-Yōʿèzèř es uno de los cinco Qořḥīm de la tropa (*1 Crónicas* 12:7 (12:6)). Su nombre dice de dónde viene la ayuda.
+Yōʿèzèř es uno de los cinco [[Qoraḥ|Qořḥīm]] de la tropa (*1 Crónicas* 12:7 (12:6)). Su nombre dice de dónde viene la ayuda.
 
 ## Cómo lo sabemos
 

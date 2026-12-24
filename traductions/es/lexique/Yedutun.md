@@ -9,7 +9,7 @@
 - *th*: la *th* del inglés *think*: la punta de la lengua toca los dientes, y el aire pasa.
 - *n*: se oye: se dice *u* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Yədūthūn* / יְדוּתוּן) — un nombre que se suele relacionar con *yādāh* (*yādāh* / יָדָה), ==dar gracias, celebrar, reconocer==: la raíz de *hōdū*, *celebren*, y de *tōdāh*, la acción de gracias. La formación exacta del nombre sigue siendo incierta, y el texto no la explica. Pero dos veces, cuando el texto dice lo que hace Yədūthūn, pone la raíz muy cerca del nombre: está ahí ==para celebrar== a **YHWH**, *lə-hodōth* (1 Crónicas 16:41; igualmente 25:3).
 
@@ -17,21 +17,21 @@
 
 ## Lo que el corpus hace con él
 
-Es uno de los ==tres jefes del canto== que [[Dāwid]] instala ante **YHWH**, con [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y Hémān. Cuando el arca está en Yəřūshālayim, Hémān y Yədūthūn están con las trompetas y los címbalos, ==para celebrar a **YHWH**, porque su **ḥèsèd** es para el **ʿōlām**== (1 Crónicas 16:41-42).
+Es uno de los ==tres jefes del canto== que [[Dāwid]] instala ante **YHWH**, con [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] y [[Heman-le-chanteur|Hémān]]. Cuando el arca de **YHWH** está en [[Yerushalayim|Yəřūshālayim]], [[Heman-le-chanteur|Hémān]] y Yədūthūn están con las trompetas y los címbalos, ==para celebrar a **YHWH**, porque su **ḥèsèd** es para el **ʿōlām**== (1 Crónicas 16:41-42).
 
-Sus seis hijos tocan bajo su mano, y el texto dice de él que ==profetiza con la lira, para celebrar y alabar a **YHWH**== (1 Crónicas 25:3). Como en el caso de ʾĀsāf, el canto se cuenta entre las maneras de profetizar.
+Sus seis hijos tocan bajo su mano, y el texto dice de él que ==profetiza con la lira, para celebrar y alabar a **YHWH**== (1 Crónicas 25:3). Como en el caso de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], el canto se cuenta entre las maneras de profetizar.
 
-Cuando el arca sube hacia la ciudad, otra lista da para el tercer jefe otro nombre, ʾÉthān (1 Crónicas 15:17 y 15:19). Muchos lectores piensan que es el mismo hombre con dos nombres; el texto no lo dice.
+Cuando el arca sube hacia la ciudad, otra lista da para el tercer jefe otro nombre, [[ʾEtan-fils-de-Qishi|ʾÉthān]] (1 Crónicas 15:17 y 15:19). Muchos lectores piensan que es el mismo hombre con dos nombres; el texto no lo dice.
 
 ### La casa llena
 
-El día en que [[Shelomoh|Shəlomoh]] consagra la casa, los Ləwiyyim cantores están ahí, los de ʾĀsāf, de Hémān y de Yədūthūn, vestidos de lino, con los címbalos, las arpas y las liras, de pie al oriente del altar; con ellos, ciento veinte **kohănīm** que tocan la trompeta (2 Crónicas 5:12).
+El día en que [[Shelomoh|Shəlomoh]] consagra la casa, los [[Lewi|Ləwiyyim]] cantores están ahí, los de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], de [[Heman-le-chanteur|Hémān]] y de Yədūthūn, vestidos de lino, con los címbalos, las arpas y las liras, de pie al oriente del altar; con ellos, ciento veinte **kohănīm** que tocan la trompeta (2 Crónicas 5:12).
 
 ==Y fueron como uno solo, para hacer oír una sola voz==, para alabar y celebrar a **YHWH**: porque él es **tōv**, porque su **ḥèsèd** es para el **ʿōlām** (5:13). Entonces la casa se llenó de una nube, ==y los **kohănīm** ya no podían mantenerse en pie para servir==, porque la **kāvōd** de **YHWH** llenaba la casa (5:14).
 
 ### El ḥozèh del rey
 
-En el gran Pèsaḥ de [[Yoʾshiyyāhū]], los cantores están en su puesto ==según la orden de Dāwid, de ʾĀsāf, de Hémān y de Yədūthūn, el **ḥozèh** del rey== (2 Crónicas 35:15). El título sigue a su nombre; el hebreo permite referirlo solo a él, o a los tres. En otro lugar se dice de Hémān que es ==**ḥozèh** del rey== (1 Crónicas 25:5), y de ʾĀsāf que es ==el **ḥozèh**== (2 Crónicas 29:30).
+En el gran Pèsaḥ de [[Yoʾshiyyāhū]], los cantores están en su puesto ==según la orden de [[Dawid|Dāwid]], de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], de [[Heman-le-chanteur|Hémān]] y de Yədūthūn, el **ḥozèh** del rey== (2 Crónicas 35:15). El título sigue a su nombre; el hebreo permite referirlo solo a él, o a los tres. En otro lugar se dice de [[Heman-le-chanteur|Hémān]] que es ==**ḥozèh** del rey== (1 Crónicas 25:5), y de [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] que es ==el **ḥozèh**== (2 Crónicas 29:30).
 
 ### Los salmos
 

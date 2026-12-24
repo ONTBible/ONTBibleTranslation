@@ -7,7 +7,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Savtāʾ* / סַבְתָּא) is the third son of [[Koush|Kūsh]]. ==We do not know for certain where this people lived.==
 

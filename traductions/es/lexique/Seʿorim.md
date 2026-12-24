@@ -9,13 +9,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Səʿořīm* / שְׂעֹרִים) significa «cebadas». La cebada es el primer cereal que se siega en primavera.
 
 ## El cuarto turno
 
-Səʿořīm está a la cabeza de una familia de **kohănīm**, los que sirven en el altar. Cuando se echa a suertes el orden de los veinticuatro grupos, el suyo sale en cuarto lugar, justo después del de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*1 Crónicas* 24:8). Su nombre no vuelve nunca. En las listas del regreso de Bāvèl, varias de las veinticuatro familias todavía son nombradas. La suya no. No se sabe qué fue de ella.
+Səʿořīm está a la cabeza de una familia de **kohănīm**, los que sirven en el altar. Cuando se echa a suertes el orden de los veinticuatro grupos, el suyo sale en cuarto lugar, justo después del de [[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]] (*1 Crónicas* 24:8). Su nombre no vuelve nunca. En las listas del regreso de [[Bavel|Bāvèl]], varias de las veinticuatro familias todavía son nombradas. La suya no. No se sabe qué fue de ella.
 
 ## Cómo lo sabemos
 

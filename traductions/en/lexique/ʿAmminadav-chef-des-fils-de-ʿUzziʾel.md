@@ -8,13 +8,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīnādāv* / עַמִּינָדָב) means “my kinsman is noble”.
 
 ## The last of the six leaders
 
-ʿAmmīnādāv brings one hundred and twelve men, the sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Chronicles* 15:10). With him, the count of the bearers is complete: six leaders, and eight hundred and sixty-two men. [[Dawid|Dāwid]] calls them together with the two **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chronicles* 15:11). An older man has the same name: the [[ʿAmminadav-fils-de-Ram|father-in-law]] of ʾAhăřon, in the time of the departure from Mitsřayim (*Exodus* 6:23).
+ʿAmmīnādāv brings one hundred and twelve men, the sons of [[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾél]] (*1 Chronicles* 15:10). With him, the count of the bearers is complete: six leaders, and eight hundred and sixty-two men. [[Dawid|Dāwid]] calls them together with the two **kohănīm**, [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] and [[ʾEvyatar|ʾÈvyāthāř]] (*1 Chronicles* 15:11). An older man has the same name: the [[ʿAmminadav-fils-de-Ram|father-in-law]] of [[ʾAharon|ʾAhăřon]], in the time of the departure from [[Mitsrayim|Mitsřayim]] (*Exodus* 6:23).
 
 ## The same name
 

@@ -8,7 +8,7 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Tsoʿař* / צֹעַר), ==la pequeña==. Se oye en él *tsāʿař*, ser poca cosa, y el texto juega con la palabra. «*Es pequeña*», dice [[Lōt]] al señalarla: *mitsʿāř*, de la misma raíz. «*Por eso llamaron a la ciudad Tsoʿař*» (*Génesis* 19:22).
 
@@ -26,7 +26,7 @@ Y luego no se queda. «*Tuvo miedo de vivir en Tsoʿař*». Sube a la montaña c
 
 ## Un límite para los que miran
 
-La pequeña ciudad duró. Desde lo alto del monte Nəvō, Moshèh mira el país en el que no entrará, y su vista se detiene en ella: «*hasta Tsoʿař*» (*Deuteronomio* 34:3). Los refugiados de [[Moʾav|Mōʾāv]] corren hacia allí (*Isaías* 15:5).
+La pequeña ciudad duró. Desde lo alto del monte [[Nevo|Nəvō]], [[Mosheh|Moshèh]] mira el país en el que no entrará, y su vista se detiene en ella: «*hasta Tsoʿař*» (*Deuteronomio* 34:3). Los refugiados de [[Moʾav|Mōʾāv]] corren hacia allí (*Isaías* 15:5).
 
 En el siglo I, Flavio Josefo dice que lleva todavía ese nombre, «*porque así llaman los hebreos a una cosa pequeña*». En la Edad Media, los geógrafos árabes llamaban al mar Muerto ==el mar de Zugar==. Se la sitúa de ordinario al mediodía-oriente de ese mar, en Ghor es-Safi, en Jordania.
 

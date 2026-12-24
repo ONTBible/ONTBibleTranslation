@@ -11,7 +11,7 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 A man is cornered. A troop in front of him, a wall behind, and the space between the two is closing. Hebrew calls this *tsāřāh* (צָרָה), distress, a word of the same family as *tsař* (צַר), ==narrow==. One is hemmed in.
 
@@ -25,7 +25,7 @@ Look at who is the subject of the sentence. It is not the one who bears the name
 
 ## A name that was changed for him
 
-He was not born with it. He was called *Hōshéaʿ* (הוֹשֵׁעַ), “he has delivered” or “deliver”, without saying who. When it is time to send twelve men to see the country, [[Moshèh]] adds the beginning of the Name: “[[Moshèh]] *named Hōshéaʿ, son of Nūn, Yəhōshuaʿ*”, *Numbers* 13:16. ==The verb receives its subject.==
+He was not born with it. He was called *Hōshéaʿ* (הוֹשֵׁעַ), “he has delivered” or “deliver”, without saying who. When it is time to send twelve men to see the country, [[Moshèh]] adds the beginning of the Name: “[[Moshèh]] *named Hōshéaʿ, son of [[Nun|Nūn]], Yəhōshuaʿ*”, *Numbers* 13:16. ==The verb receives its subject.==
 
 In Hebrew, it all comes down to one small letter, a *yōd*, placed at the beginning of the name. The ancient teachers told where it came from: it is the letter taken away from [[Sarai|Sāřay]] when she became [[Sarah|Sāřāh]]. It complained before **ʾĔlohīm** of having been removed from so great a name, and he found it a place in this one. It is a story, much later than the text. It shows how closely they read these names.
 
@@ -35,7 +35,7 @@ In Hebrew, it all comes down to one small letter, a *yōd*, placed at the beginn
 
 Yəhōshuaʿ is the other half of the act. We first meet him in battle, against [[ʿAmaleqim|ʿĂmāléq]], *Exodus* 17:9. He is then the young man who does not leave the tent where **YHWH** speaks with [[Moshèh]], *Exodus* 33:11. Then comes the charge, and the reason for it: he is “*an **ʾīsh** in whom there is a **řūaḥ***”, *Numbers* 27:18. And his task fits in one sentence: “*it is he who will cross at the head of this people, and it is he who will make it inherit the **ʾèřèts** that you will see*”, *Deuteronomy* 3:28.
 
-The text never calls him **nāvīʾ**. Yet he carries the **dāvāř**. He speaks to the people with the formula of the **nəvīʾīm**, “*thus has **YHWH** spoken*”, *Joshua* 24:2. And centuries later, when a man rebuilds [[Yeriḥo|Yəřīḥō]] and loses his sons there, the book of Kings says that this happened “*according to the **dāvāř** of **YHWH**, which he had spoken by the hand of Yəhōshuaʿ, son of Nūn*”, *1 Kings* 16:34.
+The text never calls him **nāvīʾ**. Yet he carries the **dāvāř**. He speaks to the people with the formula of the **nəvīʾīm**, “*thus has **YHWH** spoken*”, *Joshua* 24:2. And centuries later, when a man rebuilds [[Yeriḥo|Yəřīḥō]] and loses his sons there, the book of Kings says that this happened “*according to the **dāvāř** of **YHWH**, which he had spoken by the hand of Yəhōshuaʿ, son of [[Nun|Nūn]]*”, *1 Kings* 16:34.
 
 ## The water, the city, the trick
 

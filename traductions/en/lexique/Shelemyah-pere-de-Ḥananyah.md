@@ -8,7 +8,7 @@
 - *m*: clearly sounded: say *eh*, then *m*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shèlèmyāh* / שֶׁלֶמְיָה) contains Yāh, a short form of **YHWH**, and probably *shèlèm*, the meal offered to God to thank him. The meaning of the whole is not certain.
 

@@ -10,15 +10,15 @@
 - *d*: se oye, incluso al final de la palabra.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). El nombre significa «mi pariente es majestad». El pariente, aquí, es alguien de la familia; se trata probablemente de Dios.
 
 ## El padre de un habitante de Yəřūshālayim
 
-Después de la vuelta de Bāvèl, *1 Crónicas* 9 nombra a gente instalada en Yəřūshālayim. El primero es [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], y ʿAmmīhūd es su padre (*1 Crónicas* 9:4). La familia es de la tribu de Yəhūdāh.
+Después de la vuelta de [[Bavel|Bāvèl]], *1 Crónicas* 9 nombra a gente instalada en [[Yerushalayim|Yəřūshālayim]]. El primero es [[ʿUtay-fils-de-ʿAmmihud|ʿŪthay]], y ʿAmmīhūd es su padre (*1 Crónicas* 9:4). La familia es de la tribu de [[Yehudah|Yəhūdāh]].
 
-[[ʿAmmihud-fils-de-Laʿdan|Otro ʿAmmīhūd]] vivía en el tiempo del desierto, en la tribu de ʾÈfřayim. Su nieto será el padre de Yəhōshuaʿ.
+[[ʿAmmihud-fils-de-Laʿdan|Otro ʿAmmīhūd]] vivía en el tiempo del desierto, en la tribu de [[ʾEfrayim|ʾÈfřayim]]. Su nieto será el padre de [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]].
 
 ## Ver también
 

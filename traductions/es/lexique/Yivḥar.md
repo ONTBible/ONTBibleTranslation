@@ -8,13 +8,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Yivḥāř* / יִבְחָר). El nombre significa «él elige». El que elige es probablemente **ʾÉl**, o **YHWH**.
 
 ## Después de los hijos de Bath-Shèvaʿ
 
-Una vez en Yəřūshālayim, [[Dawid|Dāwid]] toma todavía más mujeres y concubinas (*2 Samuel* 5:13). Sus nuevos hijos están ordenados en una lista. Los cuatro primeros son los de [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Yivḥāř viene inmediatamente después, en las tres listas que tenemos.
+Una vez en [[Yerushalayim|Yəřūshālayim]], [[Dawid|Dāwid]] toma todavía más mujeres y concubinas (*2 Samuel* 5:13). Sus nuevos hijos están ordenados en una lista. Los cuatro primeros son los de [[Bat-Shevaʿ|Bath-Shèvaʿ]]. Yivḥāř viene inmediatamente después, en las tres listas que tenemos.
 
 El nombre de su madre no se da. Él mismo no aparece en ningún otro lugar, y no se sabe si tuvo hijos.
 

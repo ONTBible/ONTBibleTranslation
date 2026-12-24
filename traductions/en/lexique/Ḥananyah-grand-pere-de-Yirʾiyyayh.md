@@ -8,15 +8,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”.
 
 ## The grandfather of a guard
 
-At the gate of Binyāmin, an officer of the guard arrests Yiřməyāhū. It is [[Yirʾiyyayh|Yiřʾiyyāyh]], “*son of Shèlèmyāh, son of Ḥănanyāh*” (*Jeremiah* 37:13).
+At the gate of [[Binyamin|Binyāmin]], an officer of the guard arrests [[Yirmeyahu|Yiřməyāhū]]. It is [[Yirʾiyyayh|Yiřʾiyyāyh]], “*son of [[Shelemyah-fils-de-Ḥananyah|Shèlèmyāh]], son of Ḥănanyāh*” (*Jeremiah* 37:13).
 
-A few years earlier, a Ḥănanyāh from Givʿōn had stood up against Yiřməyāhū and had died for it. Some readers wonder whether the guard might be his grandson. The text says nothing about it, and the name was very common.
+A few years earlier, a [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh]] from [[Givʿon|Givʿōn]] had stood up against [[Yirmeyahu|Yiřməyāhū]] and had died for it. Some readers wonder whether the guard might be his grandson. The text says nothing about it, and the name was very common.
 
 ## See also
 

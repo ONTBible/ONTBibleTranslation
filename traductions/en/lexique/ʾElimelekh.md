@@ -7,7 +7,7 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīmèlèkh* / אֱלִימֶלֶךְ) — a compound name, and a transparent one: *ʾélī*, ==my **ʾÉl**==, and **mèlèkh**. ==My **ʾÉl** is **mèlèkh**.==
 
@@ -21,7 +21,7 @@ The time in which he lives is the one that *Judges* 21:25 sums up as its last wo
 
 ### What remains of him
 
-All the rest of the book ==works for its dead==. He leaves a plot of field, and a house that is in danger of dying out: his two sons, Maḥlōn and Kilyōn, died without children. At the gate of the town, [[Boʿaz]] buys back “*all that was ʾĔlīmèlèkh's*”, and takes [[Rut|Řūth]], Maḥlōn's widow, as **ʾishshāh** ==to raise up the **shém** of the dead man on his inheritance, so that this **shém** will not be cut off from among his brothers==.
+All the rest of the book ==works for its dead==. He leaves a plot of field, and a house that is in danger of dying out: his two sons, [[Maḥlon|Maḥlōn]] and [[Kilyon|Kilyōn]], died without children. At the gate of the town, [[Boʿaz]] buys back “*all that was ʾĔlīmèlèkh's*”, and takes [[Rut|Řūth]], [[Maḥlon|Maḥlōn]]'s widow, as **ʾishshāh** ==to raise up the **shém** of the dead man on his inheritance, so that this **shém** will not be cut off from among his brothers==.
 
 He does not speak a word in the whole story. ==And it is his house that the story raises up again.==
 

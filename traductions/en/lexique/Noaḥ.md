@@ -7,7 +7,7 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 *Noaḥ* (*Noaḥ* / נֹחַ) makes you hear the verb *nūaḥ* (*nūaḥ* / נוּחַ), ==to settle, to find rest==. It is what a bird does when it has flown enough, or someone who arrives at last.
 
@@ -21,7 +21,7 @@ Keep both. ==Rest is in the name, consolation is in the father's mouth.==
 
 ## The one who found favor
 
-The **ʾèřèts** has filled with violence. **YHWH** is **nāḥam** at having made the **ʾādām**, “*and he was in pain to the depths of his* **lév**” (*Genesis* 6:6). It is the very verb his father had used. Then comes a very short sentence:
+The **ʾèřèts** has filled with violence. **YHWH** is **nāḥam** at having made the **ʾādām**, “*and he was hurt to the depths of his* **lév**” (*Genesis* 6:6). It is the very verb that Noaḥ's father had used. Then comes a very short sentence:
 
 > “*But Noaḥ found favor in the eyes of **YHWH**.*” (*Genesis* 6:8)
 

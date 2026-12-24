@@ -7,7 +7,7 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Shāfān* / שָׁפָן). El nombre es el de un animal, el damán: una bestia del tamaño de un conejo, que vive en grupo en las rocas.
 
@@ -15,7 +15,7 @@
 
 Shāfān solo aparece aquí para decir de quién es hijo [[Yaʾazanyahu|Yaʾăzanyāhū]]. Este hijo quema incienso ante imágenes grabadas, en una habitación oscura del templo (*Ezequiel* 8:11).
 
-Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] muy conocido había vivido una generación antes: el secretario del **mèlèkh** Yoʾshiyyāhū, el que le había leído el libro de la *tōřāh* encontrado en el templo (*2 Reyes* 22:8-10). Yaʾăzanyāhū es quizá su hijo. El texto no lo precisa.
+Un [[Shafan-fils-d-ʾAtsalyahu|Shāfān]] muy conocido había vivido una generación antes: el secretario del **mèlèkh** [[Yoʾshiyyahu|Yoʾshiyyāhū]], el que le había leído el libro de la *tōřāh* encontrado en el templo (*2 Reyes* 22:8-10). [[Yaʾazanyahu|Yaʾăzanyāhū]] es quizá su hijo. El texto no lo precisa.
 
 ## Ver también
 

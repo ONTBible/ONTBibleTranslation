@@ -6,15 +6,15 @@
 
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Būz* / בּוּז). No se sabe qué significa este nombre.
 
 ## El hermano del mayor
 
-Būz es el segundo hijo de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] y de [[Milkah|Milkāh]]. El versículo lo presenta por su hermano mayor: «*ʿŪts, su primogénito, y Būz, su hermano*» (*Génesis* 22:21).
+Būz es el segundo hijo de [[Naḥor-fils-de-Teraḥ|Nāḥōř]] y de [[Milkah|Milkāh]]. El versículo lo presenta por su hermano mayor: «[[ʿUts-fils-de-Naḥor|ʿŪts]]*, su primogénito, y Būz, su hermano*» (*Génesis* 22:21).
 
-El nombre reaparece en el libro de *Job*. El joven que se enoja con ʾIyyōv se llama ʾĔlīhūʾ, hijo de Bařakhʾél, «*el Būzī*», el hombre de Būz (*Job* 32:2). ¿Desciende de este Būz? El texto no lo precisa.
+El nombre reaparece en el libro de *Job*. El joven que se enoja con [[ʾIyyov|ʾIyyōv]] se llama [[ʾElihuʾ-fils-de-Barakhʾel|ʾĔlīhūʾ]], hijo de [[Barakhʾel|Bařakhʾél]], «*el Būzī*», el hombre de Būz (*Job* 32:2). ¿Desciende de este Būz? El texto no lo precisa.
 
 ## Ver también
 

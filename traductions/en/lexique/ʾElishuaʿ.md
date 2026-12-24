@@ -10,15 +10,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ah*: the small *ah* at the end comes by itself, because the mouth has to open before the last sound. It is not stressed.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlīshūaʿ* / אֱלִישׁוּעַ). The name means “**ʾÉl** is salvation”, or “**ʾÉl** is wealth”.
 
 ## Three lists, two names
 
-ʾĔlīshūaʿ is a son of [[Dawid|Dāwid]], born in Yəřūshālayim. Two lists place him just after [[Yivḥar|Yivḥāř]] (*2 Samuel* 5:15; *1 Chronicles* 14:5).
+ʾĔlīshūaʿ is a son of [[Dawid|Dāwid]], born in [[Yerushalayim|Yəřūshālayim]]. Two lists place him just after [[Yivḥar|Yivḥāř]] (*2 Samuel* 5:15; *1 Chronicles* 14:5).
 
-The third, in the same place, writes ʾĔlīshāmāʿ (*1 Chronicles* 3:6). Now another son of Dāwid already has that name, further on in the same list. A copyist may have confused the two names, which begin the same way. We know no more than that.
+The third, in the same place, writes ʾĔlīshāmāʿ (*1 Chronicles* 3:6). Now another son of [[Dawid|Dāwid]] already has that name, further on in the same list. A copyist may have confused the two names, which begin the same way. We know no more than that.
 
 ## See also
 

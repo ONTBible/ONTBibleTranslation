@@ -8,21 +8,21 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *d*: heard, even at the end of the word.
 
-## The shém
+## The **Shém**
 
-(*Gilʿād* / גִּלְעָד). We do not know what this name means. It is first of all the name of a mountain country, to the east of the Yařdén. *Genesis* explains it by a heap of stones set up between Yaʿăqov and Lāvān: *galʿéd*, “the witness heap” (*Genesis* 31:48).
+(*Gilʿād* / גִּלְעָד). We do not know what this name means. It is first of all the name of a mountain country, to the east of the [[Yarden|Yařdén]]. *Genesis* explains it by a heap of stones set up between [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] and [[Lavan|Lāvān]]: *galʿéd*, “the witness heap” (*Genesis* 31:48).
 
 ## A man or a country?
 
-“*Mākhīř fathered Gilʿād*”: the sentence is clear, it speaks of a son (*Numbers* 26:29). So he is the grandson of [[Menashsheh-fils-de-Yosef|Mənashshèh]], and [[Yosef-fils-de-Yaʿaqov|Yōséf]] is his great-grandfather.
+“[[Makhir-fils-de-Menashsheh|Mākhīř]] *fathered Gilʿād*”: the sentence is clear, it speaks of a son (*Numbers* 26:29). So he is the grandson of [[Menashsheh-fils-de-Yosef|Mənashshèh]], and [[Yosef-fils-de-Yaʿaqov|Yōséf]] is his great-grandfather.
 
-Elsewhere, the same name means the land. [[Makhir-fils-de-Menashsheh|Mākhīř]] is “*father of the Gilʿād*”, and he receives the Gilʿād and the Bāshān “*because he was a man of war*” (*Joshua* 17:1). The people of Mākhīř took this country by force of arms (*Numbers* 32:39). The family and the land bear the same name, and the text passes from one to the other without warning.
+Elsewhere, the same name means the land. [[Makhir-fils-de-Menashsheh|Mākhīř]] is “*father of the Gilʿād*”, and he receives the Gilʿād and the [[Bashan|Bāshān]] “*because he was a man of war*” (*Joshua* 17:1). The people of [[Makhir-fils-de-Menashsheh|Mākhīř]] took this country by force of arms (*Numbers* 32:39). The family and the land bear the same name, and the text passes from one to the other without warning.
 
 ## Six families
 
-At the count of the tribes, Gilʿād has six sons, and each one gives his name to a family (*Numbers* 26:30-32). ==Almost all of Mənashshèh descends from him.== When five sisters come to claim the land of their father [[Tselofḥad|Tsəlofḥād]], they go back as far as him to say who they are (*Numbers* 27:1).
+At the count of the tribes, Gilʿād has six sons, and each one gives his name to a family (*Numbers* 26:30-32). ==Almost all of [[Menashsheh|Mənashshèh]] descends from him.== When five sisters come to claim the land of their father [[Tselofḥad|Tsəlofḥād]], they go back as far as him to say who they are (*Numbers* 27:1).
 
-He is usually given as mother [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]], the **ʾishshāh** of Mākhīř. But the verses that speak of her do not say that she gave birth to him.
+He is usually given as mother [[Maʿakhah-ʾishshah-de-Makhir|Maʿăkhāh]], the **ʾishshāh** of [[Makhir-fils-de-Menashsheh|Mākhīř]]. But the verses that speak of her do not say that she gave birth to him.
 
 ## See also
 

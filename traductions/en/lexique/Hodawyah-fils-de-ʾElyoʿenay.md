@@ -7,13 +7,13 @@
 - *h*: a real breath, as in “house”.
 - *w*: as in “week”, with rounded lips.
 
-## The shém
+## The **Shém**
 
 (*Hōdawyāh* / הוֹדַוְיָה). The name may mean “splendor of Yāh”, from *hōd*, the brightness of a king. *Yāh* is a short form of **YHWH**.
 
 ## Letters out of order
 
-Hōdawyāh is the first of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], at the end of the list of the house of Dāwid (*1 Chronicles* 3:24). In this verse, the letters of his name are not in the expected order: we read הדיוהו. The reading tradition puts the letters back in place and says *Hōdawyāhū*. The copyist kept what he saw. Of the man himself, we have only the name and the place of eldest son, or of first one named.
+Hōdawyāh is the first of the seven sons of [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay]], at the end of the list of the house of [[Dawid|Dāwid]] (*1 Chronicles* 3:24). In this verse, the letters of his name are not in the expected order: we read הדיוהו. The reading tradition puts the letters back in place and says *Hōdawyāhū*. The copyist kept what he saw. Of the man himself, we have only the name and the place of eldest son, or of first one named.
 
 ## See also
 

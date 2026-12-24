@@ -7,13 +7,13 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Qéřos* / קֵרֹס): we do not know what this name means.
 
 ## A name in the list of servants
 
-The family of Qéřos is the fourth of the *nəthīnīm*, the servants “given” to the temple, who come home from Bāvèl (*Ezra* 2:44; *Nehemiah* 7:47). It comes before that of [[Siʿahaʾ|Sīʿăhāʾ]]. At the return, these families do not yet have a temple to serve in: it first has to be rebuilt. Of Qéřos himself, the Bible says nothing.
+The family of Qéřos is the fourth of the [[Netinim|nəthīnīm]], the servants “given” to the temple, who come home from [[Bavel|Bāvèl]] (*Ezra* 2:44; *Nehemiah* 7:47). It comes before that of [[Siʿahaʾ|Sīʿăhāʾ]]. At the return, these families do not yet have a temple to serve in: it first has to be rebuilt. Of Qéřos himself, the Bible says nothing.
 
 ## How we know this
 

@@ -6,23 +6,23 @@
 
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Lōtān* / לוֹטָן). No se sabe qué significa este nombre.
 
 ## Los que estaban allí antes
 
-Cuando ʿÉsāw llega a la montaña de Séʿīř, ya está habitada. *Génesis* 36:20 se detiene para presentar a esa gente: «*los hijos de Séʿīř el Ḥořī, los habitantes del país*». Lōtān es el primero que se nombra.
+Cuando [[ʿEsaw|ʿÉsāw]] llega a la montaña de [[Seʿir|Séʿīř]], ya está habitada. *Génesis* 36:20 se detiene para presentar a esa gente: «*los hijos de [[Seʿir|Séʿīř]] el [[Ḥorim|Ḥořī]], los habitantes del país*». Lōtān es el primero que se nombra.
 
-Es *ʾallūf*, jefe de clan (*Génesis* 36:29). Sus hermanos también. El *Deuteronomio* cuenta qué fue de su pueblo: los hijos de ʿÉsāw tomaron su país y se instalaron en su lugar (*Deuteronomio* 2:12).
+Es *ʾallūf*, jefe de clan (*Génesis* 36:29). Sus hermanos también. El *Deuteronomio* cuenta qué fue de su pueblo: los hijos de [[ʿEsaw|ʿÉsāw]] tomaron su país y se instalaron en su lugar (*Deuteronomio* 2:12).
 
 ## Una hermana en casa de ʿÉsāw
 
 Lōtān tiene dos hijos, [[Ḥorim|Ḥořī]], que lleva el nombre mismo de su pueblo, y [[Hemam|Hémām]] (*Génesis* 36:22).
 
-El versículo añade una cosa que no dice de ningún otro hermano: «*la hermana de Lōtān era Timnāʿ*». A [[Timnaʿ|Timnāʿ]] ya la hemos encontrado diez versículos más arriba. Es la concubina de ʾĔlīfaz, el hijo primogénito de ʿÉsāw, y la madre de ʿĂmāléq.
+El versículo añade una cosa que no dice de ningún otro hermano: «*la hermana de Lōtān era [[Timnaʿ|Timnāʿ]]*». A [[Timnaʿ|Timnāʿ]] ya la hemos encontrado diez versículos más arriba. Es la concubina de [[ʾElifaz-fils-de-ʿEsaw|ʾĔlīfaz]], el hijo primogénito de [[ʿEsaw|ʿÉsāw]], y la madre de [[ʿAmaleq|ʿĂmāléq]].
 
-La familia de Lōtān y la de ʿÉsāw, pues, se mezclaron. *1 Crónicas* 1:38-39 retoma los mismos nombres.
+La familia de Lōtān y la de [[ʿEsaw|ʿÉsāw]], pues, se mezclaron. *1 Crónicas* 1:38-39 retoma los mismos nombres.
 
 ## Ver también
 

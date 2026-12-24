@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yədaʿyāh* / יְדַעְיָה). The name comes from *yādaʿ*, to know. It means “Yāh has known”. *Yāh* is a short form of **YHWH**.
 
 ## Crowns kept in the temple
 
-Yədaʿyāh comes back from Bāvèl. With [[Ḥelday|Ḥèlday]] and Tōviyyāh, he brings a share of the silver and gold from which the crowns of Yəhōshuaʿ will be made (*Zechariah* 6:10-11).
+Yədaʿyāh comes back from [[Bavel|Bāvèl]]. With [[Ḥelday|Ḥèlday]] and [[Toviyyah-venu-de-Bavel-avec-Ḥelday|Tōviyyāh]], he brings a share of the silver and gold from which the crowns of [[Yehoshuaʿ-fils-de-Yehotsadaq|Yəhōshuaʿ]] will be made (*Zechariah* 6:10-11).
 
 These crowns will not stay on his head. They will be placed in the temple of **YHWH**, so that those who gave may be remembered: four names, including that of Yədaʿyāh (*Zechariah* 6:14). A group of **kohănīm** bears the same name. The text does not say whether he belonged to it.
 

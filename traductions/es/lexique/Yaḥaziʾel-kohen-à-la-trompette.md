@@ -7,13 +7,13 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *ʾ*: una pequeña parada de la voz, como entre los dos «ah» de «¡ah! ¡ah!».
 
-## El shém
+## El **Shém**
 
 (*Yaḥăzīʾél* / יַחֲזִיאֵל) significa «**ʾÉl** ve». **ʾÉl** es un nombre de Dios.
 
 ## Tocar sin cesar
 
-El arca de la **bəřīth**, el compromiso de **ʾĔlohīm**, está por fin en su tienda en Yəřūshālayim. La fiesta ha terminado, pero [[Dawid|Dāwid]] no quiere que vuelva el silencio. Coloca delante del arca un equipo de músicos. Dos **kohănīm** se unen a ellos con trompetas: [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] y Yaḥăzīʾél. Su tarea es tocar «*sin cesar*» (*1 Crónicas* 16:6). Yaḥăzīʾél no estaba entre los siete trompetistas del cortejo (*1 Crónicas* 15:24). Lo descubrimos aquí.
+El arca de la **bəřīth**, el compromiso de **ʾĔlohīm**, está por fin en su tienda en [[Yerushalayim|Yəřūshālayim]]. La fiesta ha terminado, pero [[Dawid|Dāwid]] no quiere que vuelva el silencio. Coloca delante del arca un equipo de músicos. Dos **kohănīm** se unen a ellos con trompetas: [[Benayahu-musicien-devant-le-coffre|Bənāyāhū]] y Yaḥăzīʾél. Su tarea es tocar «*sin cesar*» (*1 Crónicas* 16:6). Yaḥăzīʾél no estaba entre los siete trompetistas del cortejo (*1 Crónicas* 15:24). Lo descubrimos aquí.
 
 ## El mismo nombre
 

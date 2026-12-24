@@ -6,15 +6,15 @@
 
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʾél* / אֱלִיאֵל) significa «**ʾÉl** es Dios», o «mi Dios es Dios». La misma palabra está dos veces.
 
 ## Nada más que su nombre
 
-El último versículo de la lista de los hombres fuertes de Dāwid cabe en cuatro palabras hebreas: «*ʾĔlīʾél, ʿŌvéd y Yaʿăsīʾél ha-Mətsovāyāh*» (*1 Crónicas* 11:47). ʾĔlīʾél es el primero. Ni padre, ni ciudad, ni hazaña.
+El último versículo de la lista de los hombres fuertes de [[Dawid|Dāwid]] cabe en cuatro palabras hebreas: «*ʾĔlīʾél, [[ʿOved-gibbor-de-Dawid|ʿŌvéd]] y [[Yaʿasiʾel-le-Metsovayah|Yaʿăsīʾél]] ha-[[Metsovayah|Mətsovāyāh]]*» (*1 Crónicas* 11:47). ʾĔlīʾél es el primero. Ni padre, ni ciudad, ni hazaña.
 
-En el versículo anterior, otro [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] tenía un sobrenombre. Un tercero, de la tribu de Gād, se unirá a Dāwid en el desierto (*1 Crónicas* 12:12 (12:11)). ¿Es el mismo que este? No se puede decir.
+En el versículo anterior, otro [[ʾEliʾel-le-Maḥawim|ʾĔlīʾél]] tenía un sobrenombre. Un tercero, de la tribu de [[Gad-fils-de-Yaʿaqov|Gād]], se unirá a [[Dawid|Dāwid]] en el desierto (*1 Crónicas* 12:12 (12:11)). ¿Es el mismo que este? No se puede decir.
 
 ## El mismo nombre
 

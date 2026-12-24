@@ -9,15 +9,15 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ts*: de un solo golpe, como en «pizza».
 
-## El shém
+## El **Shém**
 
 (*ʾĂḥīmaʿats* / אֲחִימַעַץ). El nombre significa «mi hermano es ira».
 
 ## El único sin nombre de padre
 
-ʾĂḥīmaʿats es administrador en la tierra de Naftālī. «*También él*», dice el versículo, tomó por **ʾishshāh** a una hija del **mèlèkh**: [[Basemat|Bāsəmath]] (*1 Reyes* 4:15). Antes que él, [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]] se había casado con la hermana de ella.
+ʾĂḥīmaʿats es administrador en la tierra de [[Naftali|Naftālī]]. «*También él*», dice el versículo, tomó por **ʾishshāh** a una hija del **mèlèkh**: [[Basemat|Bāsəmath]] (*1 Reyes* 4:15). Antes que él, [[Ben-ʾAvinadav|Bèn-ʾĂvīnādāv]] se había casado con la hermana de ella.
 
-De los doce administradores, es el único de quien la lista no nombra al padre. Un hombre del mismo nombre era conocido en la corte de Dāwid: [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], hijo del **kohén** Tsādōq, que corría tan rápido (*2 Samuel* 18:23). ¿Es él, convertido en yerno de Shəlomoh? El texto no decide.
+De los doce administradores, es el único de quien la lista no nombra al padre. Un hombre del mismo nombre era conocido en la corte de [[Dawid|Dāwid]]: [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], hijo del **kohén** [[Tsadoq-le-kohen-de-Dawid|Tsādōq]], que corría tan rápido (*2 Samuel* 18:23). ¿Es él, convertido en yerno de [[Shelomoh|Shəlomoh]]? El texto no decide.
 
 ## Ver también
 

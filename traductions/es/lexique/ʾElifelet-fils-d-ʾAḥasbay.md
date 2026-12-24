@@ -7,15 +7,15 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *t*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīfèlèt* / אֱלִיפֶלֶט). El nombre significa «**ʾÉl** es liberación». **ʾÉl** es un nombre de Dios.
 
 ## Uno de los Treinta
 
-ʾĔlīfèlèt forma parte de la tropa de élite de Dāwid. Su padre es [[ʾAḥasbay|ʾĂḥasbay]], y su familia viene de un lugar llamado Maʿăkhāh (*2 Samuel* 23:34). El versículo nombra con él a [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], el hijo de un consejero del rey.
+ʾĔlīfèlèt forma parte de la tropa de élite de [[Dawid|Dāwid]]. Su padre es [[ʾAḥasbay|ʾĂḥasbay]], y su familia viene de un lugar llamado [[Maʿakhah-royaume-arameen|Maʿăkhāh]] (*2 Samuel* 23:34). El versículo nombra con él a [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]], el hijo de un consejero del rey.
 
-Dāwid dio este mismo nombre a [[ʾElifalet|uno de sus hijos]], nacido en Yəřūshālayim (*2 Samuel* 5:16). La otra lista de los combatientes pone más o menos en este lugar a [[ʾElifal|ʾĔlīfal]], hijo de ʾŪř (*1 Crónicas* 11:35). Quizá sea el mismo hombre, con un nombre mal copiado.
+[[Dawid|Dāwid]] dio este mismo nombre a [[ʾElifalet|uno de sus hijos]], nacido en [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 5:16). La otra lista de los combatientes pone más o menos en este lugar a [[ʾElifal|ʾĔlīfal]], hijo de [[ʾUr|ʾŪř]] (*1 Crónicas* 11:35). Quizá sea el mismo hombre, con un nombre mal copiado.
 
 ## Ver también
 

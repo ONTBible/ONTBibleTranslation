@@ -7,24 +7,25 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yōḥānān* / יוֹחָנָן | *Iōannēs* / Ἰωάννης). It is a Hebrew name written the Greek way: “**YHWH** has shown his favor”. *Yō* is a short form of **YHWH**.
 
 ## Two Yōḥānān face to face
 
-That morning, there are two Yōḥānān in the room. [[Yoḥanan-fils-de-Zavdai|One]], a disciple of Yéshūaʿ, is standing in the middle, with Kéfāʾ: he is being questioned. The other sits among those who are asking the questions, between [[Qayafa|Qayyāfāʾ]] and [[Alexandros-de-la-famille-du-kohen-gadol|Alexandros]] (*Acts of the Apostles* 4:6).
+That morning, there are two Yōḥānān in the room. [[Yoḥanan-fils-de-Zavdai|One]], a disciple of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], is standing in the middle, with [[Kefaʾ|Kéfāʾ]]: he is being questioned. The other sits among those who are asking the questions, between [[Qayafa|Qayyāfāʾ]] and [[Alexandros-de-la-famille-du-kohen-gadol|Alexandros]] (*Acts of the Apostles* 4:6).
 
 The judges see that the healed man is there, and they find nothing to answer. They threaten the two disciples, then let them go (*Acts of the Apostles* 4:14-21). Of this Yōḥānān, we know only that he was of the family of the **kohén gādōl**, or close to it.
 
 ## The same name
 
-Eleven other people bear it.
+Twelve other people bear it.
 
+- [[Yehoḥanan-archer-de-Binyamin|Yōḥānān, archer of Binyāmin]]
 - [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān, son of Qāřéaḥ]]
 - [[Yoḥanan-fils-de-Resa|Yōḥānān, son of Rēsa]]
-- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Yoyadaʿ|Yōḥānān, son of Yōyādāʿ]]
+- [[Yoḥanan-fils-de-Yoʾshiyyahu|Yōḥānān, son of Yoʾshiyyāhū]]
 - [[Yoḥanan-fils-de-Zavdai|Yōḥānān, son of Zavday]]
 - [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, son of Zəkhařyāh]]
 - [[Yoḥanan-fils-de-ha-Qatan|Yōḥānān, son of ha-Qātān]]

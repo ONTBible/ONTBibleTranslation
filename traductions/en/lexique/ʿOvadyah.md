@@ -8,45 +8,27 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
-(*ʿOvadyāh* / עֹבַדְיָה) — *ʿōvéd*, ==the one who serves==, and *Yāh*. ==The one who serves **YHWH**.== The verb is *ʿāvad* (עָבַד), the one used for the service of the sanctuary: what the men of Léwī do for the tent, and the **ʾĀdām** in the Garden. A ==servant== in the sense of an office, not of a condition.
+(*ʿOvadyāh* / עֹבַדְיָה) — *ʿōvéd*, ==the one who serves==, and *Yāh*. ==The one who serves **YHWH**.== The verb is *ʿāvad* (עָבַד), the one used for the service of the sanctuary: what the men of [[Lewi|Léwī]] do for the tent, and the **ʾĀdām** in the Garden. A ==servant== in the sense of an office, not of a condition.
 
-## Two men under this name
+## A dozen men with this name
 
-The Hebrew Bible gives it to ==a dozen men==. Two matter here, and tradition has sometimes merged them into one. ==The text itself does not link them.==
+The Hebrew Bible gives it to ==a dozen men==. One of them, [[ʿOvadyahu-intendant-d-ʾAḥʾav|ʿOvadyāhū]], is the steward of the palace of [[ʾAḥʾāv]]: he hides a hundred **nəvīʾīm** to save them (*1 Kings* 18:4).
 
-### The king's steward
+## The nāvīʾ of the book
 
-The first is ==the steward of the palace of King [[ʾAḥʾāv]]== — *ʾăshèř ʿal ha-bayith*, the one who is over the house (*1 Kings* 18:3). The first servant of a king who serves [[Baʿal]].
-
-And the text says of him, in a single stroke: ==he feared **YHWH** greatly== — the **yiřʾāh**, the posture of someone who keeps to his place before what is greater than he is. He proves it ==in secret==. When [[ʾĪzèvèl]] has the **nəvīʾīm** of **YHWH** killed, he takes a hundred of them, hides them in groups of fifty in a cave, and ==feeds them with bread and water== (*1 Kings* 18:4). In the very palace that is hunting them down.
-
-### The meeting on the road
-
-It is the third year of the drought. The king and his steward divide the land between them to look for grass for the horses: ʾAḥʾāv by one road, ʿOvadyāhū by the other (*1 Kings* 18:5-6). On his own road, ==he meets [[ʾÉliyyāhū]]==, and falls on his face. ʾÉliyyāhū tells him: go and tell your master that I am here.
-
-Then the man who hid a hundred **nəvīʾīm** is afraid. He knows how ʾÉliyyāhū disappears: “*the* **řūaḥ** *of* **YHWH** *will carry you I do not know where, I will go and tell* [[ʾAḥʾāv]], *he will not find you, and he will kill me*” (*1 Kings* 18:12). ==He recalls what he has done, not to boast of it: so as not to be handed over.==
-
-ʾÉliyyāhū swears that he will show himself. And ʿOvadyāhū goes.
-
-### The nāvīʾ of the book
-
-The second is ==the **nāvīʾ**== whose name the book bears: “*vision of ʿOvadyāh*” (*Obadiah* 1:1). No father, no town, no date. ==Twenty-one verses==, the shortest book of the Hebrew Bible, all of it turned against [[ʾĔdōm]] — the brother who watched [[Yerushalayim|Yəřūshālayim]] fall and stood at the crossroads to cut off the escape of the survivors.
+This one is ==the **nāvīʾ**== whose name the book bears: “*vision of ʿOvadyāh*” (*Obadiah* 1:1). No father, no town, no date. ==Twenty-one verses==, the shortest book of the Hebrew Bible, turned from beginning to end against [[ʾĔdōm]] — the brother who watched [[Yerushalayim|Yəřūshālayim]] fall and stationed himself at the crossroads to cut off the escape of the survivors.
 
 Part of his oracle is found again almost word for word in [[Yirmeyahu|Yiřməyāhū]] (*Jeremiah* 49:7-22). And the book ends on a short line: ==the **məlūkhāh** will belong to **YHWH**== (*Obadiah* 1:21).
 
-### Only one man?
+## Only one man?
 
 The Talmud makes the steward of [[ʾAḥʾāv]] the **nāvīʾ** of the book: he is said to have received this share for having hidden the hundred. And a teacher, Rabbi Méʾīř, makes him a man of [[ʾĔdōm]] who came to **YHWH**. ==The text says so nowhere==, and the two stories have neither a date nor a detail in common. The ONT does not decide.
 
 ## See also
 
-Those around him: [[ʾAḥʾāv]] whom he serves, [[ʾĪzèvèl]] whom he outwits, [[ʾÉliyyāhū]] whom he is afraid to announce.
-
 The one the book is aimed at: [[ʾĔdōm]], [[ʿÉsāw]].
-
-What he has: the **yiřʾāh**.
 
 ## The same name
 

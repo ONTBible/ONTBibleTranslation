@@ -8,15 +8,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 
-## The shém
+## The **Shém**
 
 (*Yəʿīʾél* / יְעִיאֵל). The name ends with **ʾÉl**, God. We do not know what the beginning means.
 
 ## “The chief”
 
-After [[Beʾerah|Bəʾéřāh]], who was taken into exile, the text moves on to “*his brothers, by their clans*”: the other families of the tribe of Řəʾūvén. They were entered in a register. The first name is that of Yəʿīʾél, with his title: “*the chief*” (*1 Chronicles* 5:7).
+After [[Beʾerah|Bəʾéřāh]], who was taken into exile, the text moves on to “*his brothers, by their clans*”: the other families of the tribe of [[Reʾuven|Řəʾūvén]]. They were entered in a register. The first name is that of Yəʿīʾél, with his title: “*the chief*” (*1 Chronicles* 5:7).
 
-Here “brothers” means kin, people of the same tribe. The text does not say whether Yəʿīʾél was in command before or after Bəʾéřāh was taken away.
+Here “brothers” means kin, people of the same tribe. The text does not say whether Yəʿīʾél was in command before or after [[Beʾerah|Bəʾéřāh]] was taken away.
 
 ## The same name
 

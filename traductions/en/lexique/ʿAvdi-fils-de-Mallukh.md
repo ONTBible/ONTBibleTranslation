@@ -7,15 +7,15 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
 (*ʿAvdī* / עַבְדִּי) means “servant of Yāh”. Yāh is a short form of **YHWH**.
 
 ## On the left side
 
-In the time of Dāwid, three families of Léwī sing before the ark. That of [[Merari|Məřāřī]] is placed “*on the left*” (*1 Chronicles* 6:29 (6:44)). Its singer is [[Yedutun|ʾÉthān]], and ʿAvdī is his grandfather.
+In the time of [[Dawid|Dāwid]], three families of [[Lewi|Léwī]] sing before the ark of **YHWH**. That of [[Merari|Məřāřī]] is placed “*on the left*” (*1 Chronicles* 6:29 (6:44)). Its singer is [[Yedutun|ʾÉthān]], and ʿAvdī is his grandfather.
 
-Another [[ʿAvdi-pere-de-Qish|ʿAvdī]], also of the family of Məřāřī, lives much later (*2 Chronicles* 29:12). People readily gave the same names again from one century to the next.
+Another [[ʿAvdi-pere-de-Qish|ʿAvdī]], also of the family of [[Merari|Məřāřī]], lives much later (*2 Chronicles* 29:12). People readily gave the same names again from one century to the next.
 
 ## See also
 

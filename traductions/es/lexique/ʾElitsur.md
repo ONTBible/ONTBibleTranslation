@@ -9,19 +9,19 @@
 - *u*: como en «luna».
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlītsūř* / אֱלִיצוּר). El nombre significa «**ʾÉl** es una roca».
 
 ## El primero de la lista
 
-En el desierto, **YHWH** hace contar a los hombres capaces de combatir. Él mismo nombra a un jefe por tribu para ayudar a Moshèh. La lista se abre con ʾĔlītsūř, hijo de [[Shedeʾur|Shədéʾūř]], para la tribu de [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] (*Números* 1:5). Řəʾūvén era el mayor de los hijos de Yaʿăqov, y su tribu es nombrada primero.
+En el desierto, **YHWH** hace contar a los hombres capaces de combatir. Él mismo nombra a un jefe por tribu para ayudar a [[Mosheh|Moshèh]]. La lista se abre con ʾĔlītsūř, hijo de [[Shedeʾur|Shədéʾūř]], para la tribu de [[Reʾuven|Řəʾūvén]] (*Números* 1:5). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] era el mayor de los hijos de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], y su tribu es nombrada primero.
 
 ## Pero el segundo en partir
 
-Sobre el terreno, el orden cambia. Yəhūdāh acampa al oriente y marcha a la cabeza. ʾĔlītsūř planta el estandarte de Řəʾūvén al mediodía, con 46 500 hombres. Otras dos tribus acampan con él, Shimʿōn y Gād (*Números* 2:10-16).
+Sobre el terreno, el orden cambia. [[Yehudah|Yəhūdāh]] acampa al oriente y marcha a la cabeza. ʾĔlītsūř planta el estandarte de [[Reʾuven|Řəʾūvén]] al mediodía, con 46 500 hombres. Otras dos tribus acampan con él, [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] y [[Gad-fils-de-Yaʿaqov|Gād]] (*Números* 2:10-16).
 
-Cuando el campamento se pone en camino, su tropa parte después de la de Yəhūdāh. Entre las dos marchan los portadores de la tienda de **YHWH** (*Números* 10:17-18).
+Cuando el campamento se pone en camino, su tropa parte después de la de [[Yehudah|Yəhūdāh]]. Entre las dos marchan los portadores de la tienda de **YHWH** (*Números* 10:17-18).
 
 ## El cuarto día
 

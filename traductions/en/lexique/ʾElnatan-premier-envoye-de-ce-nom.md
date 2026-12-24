@@ -8,13 +8,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlnāthān* / אֶלְנָתָן) means “**ʾÉl** has given”. **ʾÉl** is a name of God.
 
 ## Three times in the same verse
 
-ʿÈzřāʾ sends eleven men to look for Ləwiyyim, those who help the **kohănīm** in the sanctuary. ==In the list, the name ʾÈlnāthān comes three times== (*Ezra* 8:16). This one is the first, in fourth place, between [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] and [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. He is a leader.
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] sends eleven men to look for [[Lewi|Ləwiyyim]], those who help the **kohănīm** in the sanctuary. ==In the list, the name ʾÈlnāthān comes three times== (*Ezra* 8:16). This one is the first, in fourth place, between [[Shemaʿyah-envoye-vers-ʾIddo|Shəmaʿyāh]] and [[Yariv-envoye-vers-ʾIddo|Yāřīv]]. He is a leader.
 
 It is possible to find three men of the same name in so small a group. It may also be that a copyist repeated the name. We cannot know.
 

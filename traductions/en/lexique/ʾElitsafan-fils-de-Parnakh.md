@@ -8,17 +8,17 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʾĔlītsāfān* / אֱלִיצָפָן). The name means “**ʾÉl** has protected”, or “has hidden”: God has put in a safe place.
 
 ## The leader of Zəvūlun
 
-Ten men are to divide up Kənaʿan. ʾĔlītsāfān is the one for [[Zevulun|Zəvūlun]] (*Numbers* 34:25).
+Ten men are to divide up [[Kenaʿan|Kənaʿan]]. ʾĔlītsāfān is the one for [[Zevulun|Zəvūlun]] (*Numbers* 34:25).
 
 His tribe will receive the third lot, when lots are drawn for the last seven. The book of *Joshua* follows its border, hill after hill, and counts twelve towns with their villages (*Joshua* 19:10-16).
 
-Another [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], a man of Léwī, is a family leader in the same period.
+Another [[ʾElitsafan-fils-de-ʿUzziʾel|ʾĔlītsāfān]], a man of [[Lewi|Léwī]], is a family leader in the same period.
 
 ## See also
 

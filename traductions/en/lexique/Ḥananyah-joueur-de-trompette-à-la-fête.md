@@ -8,15 +8,15 @@
 - *n*: clearly sounded: say *ah*, then *n*.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Ḥănanyāh* / חֲנַנְיָה) means “**YHWH** has shown his favor”.
 
 ## The seventh trumpet
 
-Ḥănanyāh is the last of the seven **kohănīm** who hold a trumpet, in the house of God (*Nehemiah* 12:41). People sing, they bring great offerings, everyone rejoices. The women and the children take part in the feast, and “*the joy of Yəřūshālayim was heard from far away*” (*Nehemiah* 12:43).
+Ḥănanyāh is the last of the seven **kohănīm** who hold a trumpet, in the house of God (*Nehemiah* 12:41). People sing, they bring great offerings, everyone rejoices. The women and the children take part in the feast, and “*the joy of [[Yerushalayim|Yəřūshālayim]] was heard from far away*” (*Nehemiah* 12:43).
 
-A [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] was head of a family of **kohănīm** in the time of the high **kohén** Yōyāqīm (*Nehemiah* 12:12). He may be an older relative, or the same man.
+A [[Ḥananyah-de-la-famille-de-Yirmeyah|Ḥănanyāh]] was head of a family of **kohănīm** in the time of the high **kohén** [[Yoyaqim|Yōyāqīm]] (*Nehemiah* 12:12). He may be an older relative, or the same man.
 
 ## The same name
 

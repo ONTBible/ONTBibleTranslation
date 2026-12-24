@@ -8,13 +8,13 @@
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*ʾĔlīʿèzèř* / אֱלִיעֶזֶר) significa «**ʾÉl** es auxilio». **ʾÉl** es un nombre de Dios.
 
 ## Una mano dada
 
-Después de tres meses de investigación, la lista de los hombres casados con extranjeras está lista. Los **kohănīm** van a la cabeza. ʾĔlīʿèzèř es el segundo, después de [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh]] (*Esdras* 10:18). Es de la familia de [[Yeshuaʿ-du-neuvieme-groupe-de-kohanim|Yéshūaʿ]], el gran **kohén** del primer regreso.
+Después de tres meses de investigación, la lista de los hombres casados con extranjeras está lista. Los **kohănīm** van a la cabeza. ʾĔlīʿèzèř es el segundo, después de [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|Maʿăséyāh]] (*Esdras* 10:18). Es de la familia de [[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]], el gran **kohén** del primer regreso.
 
 Él y los suyos «*dieron su mano*»: se comprometen a despedir a sus mujeres. Ofrecen un carnero por su falta (*Esdras* 10:19). Qué fue de esas mujeres, el libro no lo cuenta.
 

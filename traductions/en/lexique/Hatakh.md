@@ -8,7 +8,7 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 
-## The shém
+## The **Shém**
 
 (*Hăthākh* / הֲתָךְ). It is probably a foreign name. We do not know what it means.
 
@@ -20,11 +20,11 @@ He goes to find him in the city square, in front of the king's gate (*Esther* 4:
 
 ## What he carries
 
-Mořdŏkhay tells him everything: the sum of money promised by Hāmān, the people who are going to be destroyed. He hands him a copy of the law, so that he can show it to the queen. Hăthākh comes back and repeats his words (*Esther* 4:9).
+[[Mordekhai|Mořdŏkhay]] tells him everything: the sum of money promised by [[Haman|Hāmān]], the people who are going to be destroyed. He hands him a copy of the law, so that he can show it to the queen. Hăthākh comes back and repeats his words (*Esther* 4:9).
 
-ʾÈstéř sends him back with an answer: anyone who goes in to the king without being called risks death (*Esther* 4:10-11). ==A secret that could cost her life passes through this man, and he does not betray it.==
+[[ʾEster|ʾÈstéř]] sends him back with an answer: anyone who goes in to the king without being called risks death (*Esther* 4:10-11). ==A secret that could cost her life passes through this man, and he does not betray it.==
 
-After that, the story says only that ʾÈstéř's words “*were reported*” (*Esther* 4:12). Hăthākh is not named again.
+After that, the story says only that [[ʾEster|ʾÈstéř]]'s words “*were reported*” (*Esther* 4:12). Hăthākh is not named again.
 
 ## How we know this
 

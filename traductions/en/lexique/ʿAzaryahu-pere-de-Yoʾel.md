@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*ʿĂzařyāhū* / עֲזַרְיָהוּ) means “**YHWH** has helped”.
 
 ## Two ʿĂzařyāhūs a few words apart
 
-This one is the father of [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], a man of Léwī from the branch of Qəhāth. [[ʿAzaryahu-fils-de-Yehallelʾel|The other]] is from the branch of Məřāřī, and he takes part in the work himself (*2 Chronicles* 29:12). Of the first, the verse says only that he is the father. His son goes into the Temple with thirteen other men to take out of it everything that has no place there.
+This one is the father of [[Yoʾel-fils-de-ʿAzaryahu|Yōʾél]], a man of [[Lewi|Léwī]] from the branch of [[Qehat|Qəhāth]]. [[ʿAzaryahu-fils-de-Yehallelʾel|The other]] is from the branch of [[Merari|Məřāřī]], and he takes part in the work himself (*2 Chronicles* 29:12). Of the first, the verse says only that he is the father. His son goes into the Temple with thirteen other men to take out of it everything that has no place there.
 
 ## See also
 

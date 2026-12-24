@@ -9,19 +9,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəřaḥyāh* / זְרַחְיָה). The name means “Yāh has risen”, as the sun rises and shines. *Yāh* is a short form of **YHWH**.
 
 ## The seventh
 
-Zəřaḥyāh is of the family of the **kohănīm**, those who serve in the sanctuary. Counting from ʾAhăřon, he is the seventh. His father is [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], his son [[Merayot|Məřāyōth]] (*1 Chronicles* 5:32 (6:6)).
+Zəřaḥyāh is of the family of the **kohănīm**, those who serve in the sanctuary. Counting from [[ʾAharon|ʾAhăřon]], he is the seventh. His father is [[ʿUzzi-fils-de-Buqqi|ʿUzzī]], his son [[Merayot|Məřāyōth]] (*1 Chronicles* 5:32 (6:6)).
 
-The list is given again in the next chapter, just after a sentence about the family's work: ʾAhăřon and his sons make the offerings smoke on the altar of the **ʿolāh** and on that of the incense (*1 Chronicles* 6:34-36 (6:49-51)). So we know what his work was, without knowing anything about his life.
+The list is given again in the next chapter, just after a sentence about the family's work: [[ʾAharon|ʾAhăřon]] and his sons make the offerings smoke on the altar of the **ʿolāh** and on that of the incense (*1 Chronicles* 6:34-36 (6:49-51)). So we know what his work was, without knowing anything about his life.
 
 ## In the family of ʿÈzřāʾ
 
-The book of *Ezra* names him among the ancestors of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 7:4). In the following chapter, we meet a second [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]]. That one is not named among the **kohănīm**. His son brings back two hundred men from Bāvèl (*Ezra* 8:4).
+The book of *Ezra* names him among the ancestors of [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] (*Ezra* 7:4). In the following chapter, we meet a second [[Zeraḥyah-pere-d-ʾElyehoʿenay|Zəřaḥyāh]]. That one is not named among the **kohănīm**. His son brings back two hundred men from [[Bavel|Bāvèl]] (*Ezra* 8:4).
 
 ## See also
 

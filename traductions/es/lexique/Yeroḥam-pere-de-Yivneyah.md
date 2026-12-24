@@ -9,15 +9,15 @@
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 - *m*: se oye: se dice *a* y luego *m*, con los labios cerrados. No suena como una *n*.
 
-## El shém
+## El **Shém**
 
 (*Yəřoḥām* / יְרֹחָם). El nombre es un deseo: «que tengan piedad de él».
 
 ## Conocido por su hijo
 
-Yəřoḥām es el padre de [[Yivneyah|Yivnəyāh]], uno de los jefes de familia de Binyāmin que viven en Yəřūshālayim después de la vuelta de Bāvèl (*1 Crónicas* 9:8). Para los dos hombres nombrados después, el texto se remonta más lejos en los antepasados. Para Yivnəyāh, se detiene en el padre.
+Yəřoḥām es el padre de [[Yivneyah|Yivnəyāh]], uno de los jefes de familia de [[Binyamin|Binyāmin]] que viven en [[Yerushalayim|Yəřūshālayim]] después de la vuelta de [[Bavel|Bāvèl]] (*1 Crónicas* 9:8). Para los dos hombres nombrados después, el texto se remonta más lejos en los antepasados. Para [[Yivneyah|Yivnəyāh]], se detiene en el padre.
 
-Un capítulo más arriba, [[Yeroḥam-pere-de-Shamsheray|otro Yəřoḥām]] de Binyāmin tiene seis hijos, en la misma ciudad. Ninguno se llama Yivnəyāh.
+Un capítulo más arriba, [[Yeroḥam-pere-de-Shamsheray|otro Yəřoḥām]] de [[Binyamin|Binyāmin]] tiene seis hijos, en la misma ciudad. Ninguno se llama [[Yivneyah|Yivnəyāh]].
 
 ## Ver también
 

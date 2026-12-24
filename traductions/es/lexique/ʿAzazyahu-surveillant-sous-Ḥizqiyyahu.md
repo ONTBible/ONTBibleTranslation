@@ -8,13 +8,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*ʿĂzazyāhū* / עֲזַזְיָהוּ) significa «**YHWH** es poderoso».
 
 ## El segundo de diez
 
-Para guardar los dones del pueblo, el rey [[Ḥizqiyyahu|Ḥizqiyyāhū]] y el jefe del Templo nombran a diez supervisores. ʿĂzazyāhū viene en segundo lugar, después de [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] (*2 Crónicas* 31:13). No hay que confundirlo con un [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] más antiguo, que tocaba la lira delante del arca de **YHWH** en tiempos de Dāwid (*1 Crónicas* 15:21).
+Para guardar los dones del pueblo, el rey [[Ḥizqiyyahu|Ḥizqiyyāhū]] y el jefe del Templo nombran a diez supervisores. ʿĂzazyāhū viene en segundo lugar, después de [[Yeḥiʾel-surveillant-sous-Ḥizqiyyahu|Yəḥīʾél]] (*2 Crónicas* 31:13). No hay que confundirlo con un [[ʿAzazyahu-joueur-de-lyre-sous-Dawid|ʿĂzazyāhū]] más antiguo, que tocaba la lira delante del arca de **YHWH** en tiempos de [[Dawid|Dāwid]] (*1 Crónicas* 15:21).
 
 ## El mismo nombre
 

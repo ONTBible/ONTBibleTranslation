@@ -8,7 +8,7 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *ʾ*: written, but not heard here.
 
-## The shém
+## The **Shém**
 
 (*Béth-Tsaydāʾ*), which English calls Bethsaida. *Béth*, ==the house of==. *Tsaida* is from the root *tsūd* (צוּד) — ==to lie in wait, to take with a net or in the hunt==. From it Hebrew makes *tsayid*, game, and *tsayyād*, the one who hunts (Jeremiah 16:16). Aramaic likewise has *tsédāʾ*, the catch, the game.
 
@@ -16,9 +16,9 @@ The name would then be ==the house of the catch==, the hunter's or the fisherman
 
 ## What the corpus does with it
 
-A village ==north of the lake of *Kinnèřèth*==, near the place where the [[Yařdén]] enters it — east of the river, on the land governed by Filippos, one of the sons of the king. Josephus tells how this Filippos raised the village to the rank of a city and called it Julias, after the name of the emperor's daughter. ==Where exactly it stood is debated==: two sites claim it, et-Tell, on a height inland, and el-Araj, at the water's edge.
+A village ==north of the lake of [[Kinneret|Kinnèřèth]]==, near the place where the [[Yařdén]] enters it — east of the river, on the land governed by [[Filippos-tetrarque-de-l-Itouraia|Filippos]], one of the sons of the king. Josephus tells how this [[Filippos-tetrarque-de-l-Itouraia|Filippos]] raised the village to the rank of a city and called it Julias, after the name of the emperor's daughter. ==Where exactly it stood is debated==: two sites claim it, et-Tell, on a height inland, and el-Araj, at the water's edge.
 
-Three of the first who follow [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] come from it: Filippos — not the prince —, Andreas, and his brother [[Kéfāʾ]] (John 1:44). Fishermen, in a village whose name may speak of fishing.
+Three of the first who follow [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] come from it: [[Filippos-l-un-des-Douze|Filippos]] — not the prince —, [[Andreas]], and his brother [[Kéfāʾ]] (John 1:44). Fishermen, in a village whose name may speak of fishing.
 
 ### The blind man who is led outside
 

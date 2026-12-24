@@ -6,13 +6,13 @@
 
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Ḥănānī* / חֲנָנִי) comes from *ḥānan*, to bend toward someone with kindness.
 
 ## Two brothers, almost the same name
 
-In the list of the sons of [[Heman-le-chanteur|Hémān]], Ḥănānī follows [[Ḥananyah-fils-de-Heman|Ḥănanyāh]]. Their names come from the same verb. That of his brother also says who bends toward someone: Yāh, that is, **YHWH** (*1 Chronicles* 25:4). The drawing of lots keeps them almost neighbors. Ḥănanyāh has the sixteenth turn of singing, and Ḥănānī the eighteenth (*1 Chronicles* 25:25). Between them comes another of their brothers.
+In the list of the sons of [[Heman-le-chanteur|Hémān]], Ḥănānī follows [[Ḥananyah-fils-de-Heman|Ḥănanyāh]]. Their names come from the same verb. That of his brother also says who bends toward someone: Yāh, that is, **YHWH** (*1 Chronicles* 25:4). The drawing of lots keeps them almost neighbors. [[Ḥananyah-fils-de-Heman|Ḥănanyāh]] has the sixteenth turn of singing, and Ḥănānī the eighteenth (*1 Chronicles* 25:25). Between them comes another of their brothers.
 
 ## See also
 

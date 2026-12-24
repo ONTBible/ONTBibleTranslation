@@ -8,7 +8,7 @@
 - *n*: clearly sounded: say *oh*, then *n*.
 - *ll*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾAllōn* / אַלּוֹן). In Hebrew, *ʾallōn* means “oak”.
 
@@ -16,7 +16,7 @@
 
 Many men of the Bible bear a name that speaks of God. This one bears the name of a tree. The oak is tall, it lasts a long time, and people sit in its shade.
 
-ʾAllōn is the grandfather of [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], a leader of the tribe of Shimʿōn. The text goes back through the ancestors of Zīzāʾ over five generations. ʾAllōn is the second (*1 Chronicles* 4:37). Nothing else is said about him.
+ʾAllōn is the grandfather of [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]], a leader of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. The text goes back through the ancestors of [[Zizaʾ-fils-de-Shifʿi|Zīzāʾ]] over five generations. ʾAllōn is the second (*1 Chronicles* 4:37). Nothing else is said about him.
 
 ## See also
 

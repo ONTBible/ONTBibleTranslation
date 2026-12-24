@@ -7,13 +7,13 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *n*: clearly sounded: say *oh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Pīthōn* / פִּיתוֹן). We do not know what this name means.
 
 ## A descendant of the first king
 
-Pīthōn is the first named of the four sons of [[Mikhah-fils-de-Mefivoshet|Mīkhāh]] (*1 Chronicles* 8:35 and 9:41). Going back, we find his grandfather Məfīvoshèth, the disabled man whom Dāwid had eat at his table, then Yəhōnāthān, then King [[Shaʾul-fils-de-Qish|Shāʾūl]]. The family kept the list of its names, even without power. The line goes on through another son, [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]]. Of Pīthōn's children, we read nothing.
+Pīthōn is the first named of the four sons of [[Mikhah-fils-de-Mefivoshet|Mīkhāh]] (*1 Chronicles* 8:35 and 9:41). Going back, we find his grandfather [[Mefivoshet|Məfīvoshèth]], the disabled man whom [[Dawid|Dāwid]] had eat at his table, then [[Yehonatan|Yəhōnāthān]], then King [[Shaʾul-fils-de-Qish|Shāʾūl]]. The family kept the list of its names, even without power. The line goes on through another son, [[ʾAḥaz-fils-de-Mikhah|ʾĀḥāz]]. Of Pīthōn's children, we read nothing.
 
 ## See also
 

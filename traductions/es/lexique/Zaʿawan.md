@@ -8,13 +8,13 @@
 - *w*: la *w* del inglés *week*, como la *u* de «hueso», con los labios redondeados.
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
 
-## El shém
+## El **Shém**
 
 (*Zaʿăwān* / זַעֲוָן). No se sabe qué significa este nombre.
 
 ## Entre dos hermanos
 
-[[ʾEtser|ʾÉtsèř]], el sexto hijo de Séʿīř, tiene tres hijos; Zaʿăwān es el de en medio (*Génesis* 36:27). Sigue a [[Bilhan-fils-de-ʾEtser|Bilhān]] y precede a [[Yaʿaqan|Yaʿăqān]].
+[[ʾEtser|ʾÉtsèř]], el sexto hijo de [[Seʿir|Séʿīř]], tiene tres hijos; Zaʿăwān es el de en medio (*Génesis* 36:27). Sigue a [[Bilhan-fils-de-ʾEtser|Bilhān]] y precede a [[Yaʿaqan|Yaʿăqān]].
 
 La lista de *1 Crónicas* 1:42 es la misma. Ningún otro hombre lleva este nombre en la Biblia.
 

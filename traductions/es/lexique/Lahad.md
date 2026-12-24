@@ -7,13 +7,13 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Lāhad* / לָהַד). No se sabe qué significa este nombre.
 
 ## Dos hermanos para un pueblo
 
-A Lāhad se lo nombra una vez, después de su hermano [[ʾAḥumay|ʾĂḥūmay]]. Su padre es [[Yaḥat-fils-de-Reʾayah|Yaḥath]], y el bisabuelo de ambos, [[Shoval-fils-de-Ḥur|Shōvāl]] (*1 Crónicas* 4:2). Este Shōvāl se da como el padre de una ciudad, Qiřyath Yəʿāřīm (*1 Crónicas* 2:50). Sus descendientes se extendieron hasta Tsořʿāh, un pueblo de las colinas bajas. Lāhad es uno de los dos antepasados que ese pueblo reconoce.
+A Lāhad se lo nombra una vez, después de su hermano [[ʾAḥumay|ʾĂḥūmay]]. Su padre es [[Yaḥat-fils-de-Reʾayah|Yaḥath]], y el bisabuelo de ambos, [[Shoval-fils-de-Ḥur|Shōvāl]] (*1 Crónicas* 4:2). Este [[Shoval-fils-de-Ḥur|Shōvāl]] se da como el padre de una ciudad, [[Qiryat-Yeʿarim|Qiřyath Yəʿāřīm]] (*1 Crónicas* 2:50). Sus descendientes se extendieron hasta [[Tsorʿah|Tsořʿāh]], un pueblo de las colinas bajas. Lāhad es uno de los dos antepasados que ese pueblo reconoce.
 
 ## Ver también
 

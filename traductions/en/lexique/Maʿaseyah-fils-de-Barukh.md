@@ -8,15 +8,15 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Maʿăséyāh* / מַעֲשֵׂיָה) means “work of **YHWH**”.
 
 ## A resident of Yəřūshālayim
 
-The book of *Nehemiah* gives the names of the leaders who live in the city after the walls are repaired. For the tribe of Yəhūdāh, it names two: [[ʿAtayah|ʿĂthāyāh]], then Maʿăséyāh, with seven names of ancestors (*Nehemiah* 11:5).
+The book of *Nehemiah* gives the names of the leaders who live in the city after the walls are repaired. For the tribe of [[Yehudah|Yəhūdāh]], it names two: [[ʿAtayah|ʿĂthāyāh]], then Maʿăséyāh, with seven names of ancestors (*Nehemiah* 11:5).
 
-A list in the book of *Chronicles* closely resembles this one. In this place, it names “*ʿĂsāyāh, the firstborn*”, of the group of the Shīlōnī (*1 Chronicles* 9:5). The two names are close. It may be the same man.
+A list in the book of *Chronicles* closely resembles this one. In this place, it names “[[ʿAsayah-aîne-des-Shiloni|ʿĂsāyāh]]*, the firstborn*”, of the group of the [[Shiloh|Shīlōnī]] (*1 Chronicles* 9:5). The two names are close. It may be the same man.
 
 ## See also
 

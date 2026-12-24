@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾImméř* / אִמֵּר). We do not know what this name means.
 
 ## The last name, and so the oldest
 
-The line of Maʿsay, a **kohén** of Yəřūshālayim, is read going back in time. ʾImméř is at the end: he is the ancestor (*1 Chronicles* 9:12 and *Nehemiah* 11:13).
+The line of [[Maʿsay]], a **kohén** of [[Yerushalayim|Yəřūshālayim]], is read going back in time. ʾImméř is at the end: he is the ancestor (*1 Chronicles* 9:12 and *Nehemiah* 11:13).
 
-His name is that of a great family. “*The sons of ʾImméř*” are 1,052 to return from Bāvèl (*Ezra* 2:37). Long before, in the time of Dāwid, an [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] is already at the head of the sixteenth division of the **kohănīm** (*1 Chronicles* 24:14). He is perhaps the same ancestor. The text does not say.
+His name is that of a great family. “*The sons of ʾImméř*” are 1,052 to return from [[Bavel|Bāvèl]] (*Ezra* 2:37). Long before, in the time of [[Dawid|Dāwid]], an [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] is already at the head of the sixteenth division of the **kohănīm** (*1 Chronicles* 24:14). He is perhaps the same ancestor. The text does not say.
 
 ## See also
 

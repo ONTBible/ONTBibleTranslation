@@ -8,15 +8,15 @@
 - *g*: always hard, as in “garden”.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Fugellos* / Φύγελλος). We do not really know what this name means. It resembles the Greek verb that means “to flee”.
 
 ## Named for his absence
 
-Fugellos is a man from Asia, the region of Efesos. All that we know about him fits in one sentence: with [[Hermogenes|Hermogenēs]], he turned away from Shāʾūl the prisoner (*2 Timothy* 1:15).
+Fugellos is a man from [[Asia]], the region of [[Efesos]]. All that we know about him fits in one sentence: with [[Hermogenes|Hermogenēs]], he turned away from [[Shaʾul-de-Tarsos|Shāʾūl]] the prisoner (*2 Timothy* 1:15).
 
-Shāʾūl does not say that he stopped being attached to Yéshūaʿ. He says: “*They turned away from me.*” The next verse shows the opposite: Onēsiforos, for his part, was not ashamed of the chains.
+[[Shaʾul-de-Tarsos|Shāʾūl]] does not say that he stopped being attached to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He says: “*They turned away from me.*” The next verse names a man who did the opposite: [[Onesiforos|Onēsiforos]] was not ashamed of [[Shaʾul-de-Tarsos|Shāʾūl]]'s chains.
 
 ## How we know this
 

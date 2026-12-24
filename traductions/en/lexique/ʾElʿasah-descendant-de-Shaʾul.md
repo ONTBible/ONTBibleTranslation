@@ -9,29 +9,29 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʾÈlʿāsāh* / אֶלְעָשָׂה) means “**ʾÉl** has made”. **ʾÉl** is a name of God.
 
 ## In the family of the first king
 
-ʾÈlʿāsāh is of the tribe of Binyāmin. Through Yəhōnāthān, he descends from king Shāʾūl. The list names him between [[Rafah-fils-de-Binʿaʾ|Řāfāh]] and [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:37 and 9:43).
+ʾÈlʿāsāh is of the tribe of [[Binyamin|Binyāmin]]. Through [[Yehonatan|Yəhōnāthān]], he descends from king [[Shaʾul-fils-de-Qish|Shāʾūl]]. The list names him between [[Rafah-fils-de-Binʿaʾ|Řāfāh]] and [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:37 and 9:43).
 
-After each of these names, the text writes “*his son*”. It can be read to mean that ʾÈlʿāsāh is the son of Řāfāh, and the father of ʾĀtsél. It can also be read to mean that the three are brothers, sons of [[Binʿaʾ|Binʿāʾ]]. The text does not choose.
+After each of these names, the text writes “*his son*”. It can be read to mean that ʾÈlʿāsāh is the son of [[Rafah-fils-de-Binʿaʾ|Řāfāh]], and the father of [[ʾAtsel|ʾĀtsél]]. It can also be read to mean that the three are brothers, sons of [[Binʿaʾ|Binʿāʾ]]. The text does not choose.
 
 ## ʿÉshèq, the brother named afterward
 
-Just after, the list speaks of “*ʿÉshèq his brother*”, the brother of ʾĀtsél (*1 Chronicles* 8:39). If ʾÈlʿāsāh is indeed the father of ʾĀtsél, ʿÉshèq is also his son. He would then be the grandfather of [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], whose sons are known as archers.
+Just after, the list speaks of “[[ʿEsheq|ʿÉshèq]] *his brother*”, the brother of [[ʾAtsel|ʾĀtsél]] (*1 Chronicles* 8:39). If ʾÈlʿāsāh is indeed the father of [[ʾAtsel|ʾĀtsél]], [[ʿEsheq|ʿÉshèq]] is also his son. He would then be the grandfather of [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], whose sons are known as archers.
 
-The same name is borne by [[ʾElʿasah-fils-de-Shafan|a messenger]]. He carried to Bāvèl the letter that Yiřməyāhū was writing to the exiles (*Jeremiah* 29:3).
+The same name is borne by [[ʾElʿasah-fils-de-Shafan|a messenger]]. He carried to [[Bavel|Bāvèl]] the letter that [[Yirmeyahu|Yiřməyāhū]] was writing to the exiles (*Jeremiah* 29:3).
 
 ## See also
 
 House: [[Binʿaʾ|Binʿāʾ]], the father.
 
-Brothers: [[Rafah-fils-de-Binʿaʾ|Řāfāh]] and [[ʾAtsel|ʾĀtsél]].
+Perhaps his brothers: [[Rafah-fils-de-Binʿaʾ|Řāfāh]] and [[ʾAtsel|ʾĀtsél]].
 
-Children: [[ʾUlam-fils-de-ʿEsheq|ʾŪlām]], [[Yeʿush-fils-de-ʿEsheq|Yəʿūsh]] and [[ʾElifelet-fils-de-ʿEsheq|ʾĔlīfèlèt]].
+Or perhaps his sons: [[ʾAtsel|ʾĀtsél]] and [[ʿEsheq|ʿÉshèq]].
 
 ## The same name
 

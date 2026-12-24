@@ -7,19 +7,19 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Bèkhèř* / בֶּכֶר). The name means “young camel”.
 
 ## Present here, missing there
 
-Bèkhèř is the second of the sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] who go down to Mitsřayim (*Genesis* 46:21). At the edge of the Yařdén, his family should be counted with the others. It is not there (*Numbers* 26:38-41).
+Bèkhèř is the second of the sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] who go down to [[Mitsrayim|Mitsřayim]] (*Genesis* 46:21). At the edge of the [[Yarden|Yařdén]], his family should be counted with the others. It is not there (*Numbers* 26:38-41).
 
-A clan of the same name is found in another tribe, that of ʾÈfřayim (*Numbers* 26:35). Had the family changed tribe, by a marriage for example? Some have supposed so. The text says nothing about it.
+A clan of the same name is found in another tribe, that of [[ʾEfrayim|ʾÈfřayim]] (*Numbers* 26:35). Had the family changed tribe, by a marriage for example? Some have supposed so. The text says nothing about it.
 
 ## Nine sons and two villages
 
-*1 Chronicles* 7:6 puts him back among the sons of Binyāmin, then gives him nine sons. Two of them, [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]], bear names of villages of the land of Binyāmin. It is at ʿĂnāthōth that the **nāvīʾ** Yiřməyāhū will be born (*Jeremiah* 1:1).
+*1 Chronicles* 7:6 puts him back among the sons of [[Binyamin-fils-de-Yaʿaqov|Binyāmin]], then gives him nine sons. Two of them, [[ʿAnatot-fils-de-Bekher|ʿĂnāthōth]] and [[ʿAlemet-fils-de-Bekher|ʿĀlèmèth]], bear names of villages of the land of [[Binyamin|Binyāmin]]. It is at [[ʿAnatot|ʿĂnāthōth]] that the **nāvīʾ** [[Yirmeyahu|Yiřməyāhū]] will be born (*Jeremiah* 1:1).
 
 His descendants are twenty thousand two hundred, all **gibbōřīm**, ready to fight (*1 Chronicles* 7:9).
 

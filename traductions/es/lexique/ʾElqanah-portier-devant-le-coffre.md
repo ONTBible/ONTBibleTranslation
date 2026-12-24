@@ -8,13 +8,13 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾÈlqānāh* / אֶלְקָנָה) significa «Dios ha creado», o «Dios ha tomado posesión». El verbo hebreo permite las dos cosas.
 
 ## Guardar lo que no se toca
 
-El arca de **YHWH** viaja en medio del pueblo. En el primer viaje, un hombre había extendido la mano para sujetarla, y había muerto (*1 Crónicas* 13:9-10). Esta vez se ponen porteros junto a ella. ʾÈlqānāh es uno de ellos, con Bèřèkhyāh (*1 Crónicas* 15:23). El versículo siguiente añade otros dos: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y Yəḥiyyāh. ʾÈlqānāh es un nombre frecuente entre los Ləwiyyim. De este no se indica ni padre ni familia.
+El arca de **YHWH** viaja en medio del pueblo. En el primer viaje, un hombre había extendido la mano para sujetarla, y había muerto (*1 Crónicas* 13:9-10). Esta vez se ponen porteros junto a ella. ʾÈlqānāh es uno de ellos, con Bèřèkhyāh (*1 Crónicas* 15:23). El versículo siguiente añade otros dos: [[ʿOved-ʾEdom|ʿOvéd ʾĔdōm]] y [[Yeʿiʾel-portier-et-joueur-de-lyre|Yəḥiyyāh]]. ʾÈlqānāh es un nombre frecuente entre los [[Lewi|Ləwiyyim]]. De este no se indica ni padre ni familia.
 
 ## El mismo nombre
 

@@ -15,7 +15,9 @@ A craftsman is finishing. For six days, he has looked at each piece as it left h
 
 “*And **ʾĔlohīm** examined all that he had made, and see: **tōv məʾod***” (Genesis 1:31).
 
-==tōv məʾod== (*tōv məʾod* / טוֹב מְאֹד) is made of two words. **tōv** says that a thing is as it should be. *Məʾod* comes to add the force: ==very, much, extremely==. It is first of all a noun, which means “strength, abundance”. It can still be heard in the sentence “*you will love **YHWH** your **ʾĔlohīm** with all your **lév**, with all your **nèfèsh** and with all your* məʾod” (Deuteronomy 6:5): with all that you can.
+In English, “very good” is what a teacher writes at the top of a page. It is one step above “good”, and one below “excellent”. Forget the grades. Nothing here has improved since the day before. ==What has changed is how much he is looking at.==
+
+==tōv məʾod== (*tōv məʾod* / טוֹב מְאֹד) is made of two words. **tōv** says that a thing is as it should be. *Məʾod* adds the force: ==very, much, extremely==. It began as a noun, which means “strength, abundance”. You can still hear it in the sentence “*you will love **YHWH** your **ʾĔlohīm** with all your **lév**, with all your **nèfèsh** and with all your* məʾod” (Deuteronomy 6:5): with everything you have in you.
 
 ## Six times, then once
 
@@ -28,19 +30,21 @@ Count along with the chapter. The simple **tōv** comes back six times:
 5. for the living things of the waters and the sky (verse 21);
 6. for the animals of the land (verse 25).
 
-The seventh time, the formula grows. This time the look takes in “*all that he had made*”.
+The seventh time, the sentence grows. Now the look takes in “*all that he had made*”.
 
-==One day received nothing.== On the second, when the waters are separated, the Hebrew text does not say **tōv**. The Greek translation added it. It has been explained this way: the work of the waters is finished only on the third day. The text does not say so.
+==One day received nothing.== On the second, when the waters are separated, the Hebrew text does not say **tōv**. The Greek translation added it. Some have explained the gap this way: the work of the waters is finished only on the third day. The text does not say so.
 
-## What more the whole has
+## What the whole has that the pieces do not
 
-The lights mark the times. The earth bears what feeds. Each domain has its inhabitants. Taken one by one, the pieces were already **tōv**. What does *məʾod* add? Sforno, in the sixteenth century, answers: the purpose of the whole is “**tōv** *məʾod*, *more than the particular purposes*”. Ramban said it before him, and he added something weightier: in the whole there is also **řaʿ**, and yet the whole is **tōv məʾod**. ==The pieces hold together, even those one would not have chosen.==
+The lights mark the times. The earth bears what feeds. Each domain has its inhabitants. Taken one by one, the pieces were already **tōv**. What does *məʾod* add?
+
+Sforno, in the sixteenth century, answers: the purpose of the whole is “**tōv** *məʾod*, *more than the purposes of the parts*”. Ramban had said it before him, and he added something harder: in the whole there is also **řaʿ**, and yet the whole is **tōv məʾod**. ==The pieces hold together, even the ones we would not have chosen.==
 
 ## Elsewhere in the Bible
 
-The expression is not reserved for this verse. The two envoys who come back from [[Kenaʿan|Kənaʿan]] say of the land that it is “*tōv məʾod məʾod*”, with the word doubled (Numbers 14:7). And Yiřməyāhū sees in a basket figs that are *tōvōth məʾod* (Jeremiah 24:2-3).
+These two words are not kept for this verse alone. The two envoys who come back from [[Kenaʿan|Kənaʿan]] say of the land that it is “*tōv məʾod məʾod*”, with the last word doubled (Numbers 14:7). And [[Yirmeyahu|Yiřməyāhū]] sees in a basket figs that are *tōvōth məʾod* (Jeremiah 24:2-3).
 
-==But only once is it said of everything.== And in the next chapter the contrast arrives, with the first *loʾ tōv*: “*it is not **tōv** that the **ʾĀdām** should be alone*” (Genesis 2:18).
+==But only once is it said of everything.== And in the next chapter comes the contrast, with the first *loʾ tōv*: “*it is not **tōv** that the **ʾĀdām** should be alone*” (Genesis 2:18).
 
 ## How we know this
 

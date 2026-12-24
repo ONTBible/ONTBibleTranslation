@@ -10,7 +10,7 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
 (*Gəmařyāhū* / גְּמַרְיָהוּ) significa «Yāhū ha llevado a término». *Yāhū* es una forma corta de **YHWH**.
 
@@ -18,11 +18,11 @@
 
 Gəmařyāhū es hijo del escriba [[Shafan-fils-d-ʾAtsalyahu|Shāfān]]. Tiene una sala en el patio de arriba, a la entrada de la Puerta Nueva de la casa de **YHWH**.
 
-Un día de ayuno, la multitud ha venido de todas las ciudades de Yəhūdāh. [[Barukh|Bāřūkh]] se instala en esa sala y lee en voz alta el rollo de las palabras de [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:10). Gəmařyāhū no está allí: está en sesión en el palacio con los otros **sāřīm**, los altos responsables.
+Un día de ayuno, la multitud ha venido de todas las ciudades de [[Yehudah|Yəhūdāh]]. [[Barukh|Bāřūkh]] se instala en esa sala y lee en voz alta el rollo de las palabras de [[Yirmeyahu|Yiřməyāhū]] (*Jeremías* 36:10). Gəmařyāhū no está allí: está en sesión en el palacio con los otros **sāřīm**, los altos responsables.
 
 ## Su hijo corre al palacio
 
-[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], el hijo de Gəmařyāhū, lo ha oído todo. Baja al palacio y repite a su padre y a los demás lo que se acaba de leer. Hacen venir a Bāřūkh, escuchan a su vez, y se miran, asustados.
+[[Mikhayehu-fils-de-Gemaryahu|Mīkhāyhū]], el hijo de Gəmařyāhū, lo ha oído todo. Baja al palacio y repite a su padre y a los demás lo que se acaba de leer. Hacen venir a [[Barukh|Bāřūkh]], escuchan a su vez, y se miran, asustados.
 
 ## No lo quemes
 

@@ -7,13 +7,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Tèvaḥ* / טֶבַח). No se sabe qué significa este nombre.
 
 ## El mayor de su madre
 
-Tèvaḥ es el primero de los cuatro hijos que [[Reʾumah|Řəʾūmāh]] da a [[Naḥor-fils-de-Teraḥ|Nāḥōř]] (*Génesis* 22:24). Se lo nombra a la cabeza, pero solo en el grupo de su madre: el texto ya ha citado a los ocho hijos de [[Milkah|Milkāh]], y es a ʿŪts a quien llama el primogénito. De Tèvaḥ solo se conoce este nacimiento.
+Tèvaḥ es el primero de los cuatro hijos que [[Reʾumah|Řəʾūmāh]] da a [[Naḥor-fils-de-Teraḥ|Nāḥōř]] (*Génesis* 22:24). Se lo nombra a la cabeza, pero solo en el grupo de su madre: el texto ya ha citado a los ocho hijos de [[Milkah|Milkāh]], y es a [[ʿUts-fils-de-Naḥor|ʿŪts]] a quien llama el primogénito. De Tèvaḥ solo se conoce este nacimiento.
 
 ## Ver también
 

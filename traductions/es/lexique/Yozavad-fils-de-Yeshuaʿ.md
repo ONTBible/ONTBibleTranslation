@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yōzāvād* / יוֹזָבָד) significa «**YHWH** ha dado». El nombre viene del verbo *zāvad*, hacer un regalo.
 
 ## Junto a la balanza
 
-El oro y la plata de Bāvèl se confiaron, a la salida, a unos **kohănīm** y a unos Ləwiyyim. A la llegada ocurre lo mismo. El **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] y ʾÈlʿāzāř reciben la carga, y dos Ləwiyyim están con ellos: Yōzāvād, hijo de [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], y [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Esdras* 8:33).
+El oro y la plata de [[Bavel|Bāvèl]] se confiaron, a la salida, a unos **kohănīm** y a unos [[Lewi|Ləwiyyim]]. A la llegada ocurre lo mismo. El **kohén** [[Meremot-fils-d-ʾUriyyah|Məřémōth]] y [[ʾElʿazar-fils-de-Pineḥas|ʾÈlʿāzāř]] reciben la carga, y dos [[Lewi|Ləwiyyim]] están con ellos: Yōzāvād, hijo de [[Yeshuaʿ-pere-de-Yozavad|Yéshūaʿ]], y [[Noʿadyah-fils-de-Binnuy|Nōʿadyāh]] (*Esdras* 8:33).
 
-A un [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] de Léwī se lo nombra poco después entre los hombres casados con extranjeras (*Esdras* 10:23). Es quizá el mismo.
+A un [[Yozavad-Lewi-marie-à-une-etrangere|Yōzāvād]] de [[Lewi|Léwī]] se lo nombra poco después entre los hombres casados con extranjeras (*Esdras* 10:23). Es quizá el mismo.
 
 ## Ver también
 

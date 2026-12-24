@@ -8,17 +8,17 @@
 - *guh*: a very short *uh*, almost swallowed.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 (*Gədōř* / גְּדוֹר). The name comes from a word that means “wall”, “fence”.
 
 ## Also the name of a town
 
-A town of Yəhūdāh is called Gədōř, in the hill country (*Joshua* 15:58). A man of Givʿōn bears the same name. He is a son of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] and of the founder of Givʿōn, listed after [[Nadav-fils-de-Maʿakhah|Nādāv]] (*1 Chronicles* 8:31 and 9:37). Nothing connects the man and the town. In Dāwid's time, a certain Yəřoḥām of Gədōř will have two sons among Dāwid's fighters (*1 Chronicles* 12:8 (12:7)).
+A town of [[Yehudah|Yəhūdāh]] is called [[Gedor-ville-de-Yehudah|Gədōř]], in the hill country (*Joshua* 15:58). A man of [[Givʿon|Givʿōn]] bears the same name. He is a son of [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] and of the founder of [[Givʿon|Givʿōn]], listed after [[Nadav-fils-de-Maʿakhah|Nādāv]] (*1 Chronicles* 8:31 and 9:37). Nothing connects the man and the town. In [[Dawid|Dāwid]]'s time, a certain [[Yeroḥam-de-Gedor|Yəřoḥām]] of [[Gedor-ville-de-Yehudah|Gədōř]] will have two sons among [[Dawid|Dāwid]]'s fighters (*1 Chronicles* 12:8 (12:7)).
 
 ## See also
 
-Parents: [[ʾAviʾel|ʾĂvīʾél]], the father, and [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]], the mother.
+His house: [[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]] his mother; [[Yeʿiʾel-pere-de-Givʿon|Yəʿīʾél]] his father.
 
 Brothers: [[Qish|Qīsh]], [[Ner-fils-de-ʾAviʾel|Néř]], [[ʿAvdon-fils-aîne-de-Maʿakhah|ʿAvdōn]], [[Tsur-fils-de-Maʿakhah|Tsūř]], [[Baʿal-fils-de-Maʿakhah|Baʿal]], [[Nadav-fils-de-Maʿakhah|Nādāv]], [[ʾAḥyo-fils-de-Maʿakhah|ʾAḥyō]], [[Zekher|Zèkhèř]] and [[Miqlot-pere-de-Shimʾah|Miqlōth]].
 

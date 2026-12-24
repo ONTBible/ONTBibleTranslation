@@ -7,13 +7,13 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *m*: clearly sounded: say *ah*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Yivsām* / יִבְשָׂם). The name perhaps comes from *bosèm*, the perfume drawn from plants.
 
 ## In the tribe of Yissākhāř
 
-Yivsām is the fifth of the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], who was himself the first son of Yissākhāř. All six are heads of families, and their men are **gibbōřīm**, solid fighters. In the time of [[Dawid|Dāwid]], 22,600 of them are counted for the family of Tōlāʿ alone (*1 Chronicles* 7:2). The name of Yivsām is found only there.
+Yivsām is the fifth of the six sons of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]], who was himself the first son of [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]]. All six are heads of families, and their men are **gibbōřīm**, solid fighters. In the time of [[Dawid|Dāwid]], 22,600 of them are counted for the family of [[Tolaʿ-fils-de-Yissakhar|Tōlāʿ]] alone (*1 Chronicles* 7:2). The name of Yivsām is found only there.
 
 ## See also
 

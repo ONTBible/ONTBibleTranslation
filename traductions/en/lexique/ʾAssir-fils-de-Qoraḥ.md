@@ -8,15 +8,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ss*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʾAssīř* / אַסִּיר). In Hebrew, the same word means “prisoner”.
 
 ## The sons who do not die
 
-His father [[Qoraḥ|Qořaḥ]] rises up against Moshèh in the desert, and the earth swallows him. One might think his whole house was lost. But the book of *Numbers* adds: “*The sons of Qořaḥ did not die*” (*Numbers* 26:11).
+His father [[Qoraḥ|Qořaḥ]] rises up against [[Mosheh|Moshèh]] in the desert, and the earth swallows him. One might think his whole house was lost. But the book of *Numbers* adds: “*The sons of [[Qoraḥ|Qořaḥ]] did not die*” (*Numbers* 26:11).
 
-ʾAssīř is the first of these sons (*Exodus* 6:24). Their descendants form a large family, which will sing and guard the gates of the house of **YHWH**. Another ʾAssīř will be born among them.
+ʾAssīř is the first of these sons (*Exodus* 6:24). Their descendants form a large family, which will sing and guard the gates of the house of **YHWH**. Another [[ʾAssir-fils-d-ʾEvyasaf|ʾAssīř]] will be born among them.
 
 ## See also
 

@@ -8,13 +8,13 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Zəvīnāʾ* / זְבִינָא) significa «comprado».
 
 ## Un nombre sin explicación
 
-¿Por qué llamar a un niño «comprado»? La Biblia no lo dice, y solo cita a este hombre una vez. Zəvīnāʾ viene de Nəvō. Está exactamente en medio de su línea, cuarto de siete, entre [[Zavad-de-la-famille-de-Nevo|Zāvād]] y [[Yiddo-de-la-famille-de-Nevo|Yiddō]] (*Esdras* 10:43). Como los otros hombres de la lista, se había casado con una extranjera. Ningún otro hombre lleva este nombre.
+¿Por qué llamar a un niño «comprado»? La Biblia no lo dice, y solo cita a este hombre una vez. Zəvīnāʾ viene de [[Nevo|Nəvō]]. Está exactamente en medio de su línea, cuarto de siete, entre [[Zavad-de-la-famille-de-Nevo|Zāvād]] y [[Yiddo-de-la-famille-de-Nevo|Yiddō]] (*Esdras* 10:43). Como los otros hombres de la lista, se había casado con una extranjera. Ningún otro hombre lleva este nombre.
 
 ## Cómo lo sabemos
 

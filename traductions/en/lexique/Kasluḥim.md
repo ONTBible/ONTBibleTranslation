@@ -8,17 +8,17 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *m*: clearly sounded: say *ee*, then *m*.
 
-## The shém
+## The **Shém**
 
 (*Kasluḥīm* / כַּסְלֻחִים) is a people that the table places among the sons of [[Mitsrayim|Mitsřayim]]. ==It has never been identified.== It disappeared without anyone knowing where it lived.
 
 ## What came out of it
 
-It could have gone unnoticed, but the list stops on it for the length of one sentence: “*from there came out the* [[Pelishtim|Pəlishtīm]]” (*Genesis* 10:14). So the Philistines, the opponents of Shimshōn and Dāwid, would come from a forgotten people.
+It could have gone unnoticed, but the list stops on it for the length of one sentence: “*from there came out the* [[Pelishtim|Pəlishtīm]]” (*Genesis* 10:14). So the Philistines, the opponents of [[Shimshon|Shimshōn]] and [[Dawid|Dāwid]], would come from a forgotten people.
 
 ## A sentence that was moved?
 
-Here is the problem. Everywhere else, the [[Pelishtim|Pəlishtīm]] come from another place, *Kaftōř*. *Amos* 9:7 says it clearly: **YHWH** brought up “*the* [[Pelishtim|Pəlishtīm]] *from Kaftōř*”. *Jeremiah* 47:4 too.
+Here is the problem. Everywhere else, the [[Pelishtim|Pəlishtīm]] come from another place, [[Kaftorim|Kaftōř]]. *Amos* 9:7 says it clearly: **YHWH** brought up “*the* [[Pelishtim|Pəlishtīm]] *from [[Kaftorim|Kaftōř]]*”. *Jeremiah* 47:4 too.
 
 Now, in the list, the [[Kaftorim|Kaftořīm]] are the next name. Some scholars think that the sentence was first written after them, and that a copyist slipped it in one word too early.
 

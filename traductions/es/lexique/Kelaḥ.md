@@ -6,7 +6,7 @@
 
 - *ḥ*: una *h* fuerte y caliente, soplada desde el fondo de la garganta, como para empañar un vidrio. La garganta se cierra un poco, pero nada raspa: no es una *j*.
 
-## El shém
+## El **Shém**
 
 (*Kèlaḥ* / כֶּלַח) es la ciudad que los asirios llamaban ==*Kalḫu*==, junto al Tigris. El texto no explica este **shém**. El versículo la nombra bajo la forma *Kālaḥ*, con la vocal larga del final de frase.
 

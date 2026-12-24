@@ -8,15 +8,15 @@
 - *h*: at the end of the word, it is silent.
 - *tt*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Mattanyāh* / מַתַּנְיָה) means “gift of Yāh”. Yāh is a short form of **YHWH**.
 
 ## The oldest on the list
 
-To introduce [[Yaḥaziʾel|Yaḥăzīʾél]], who is going to speak before all the people, the book goes back from son to father: Zəkhařyāhū, Bənāyāh, Yəʿīʾél, then Mattanyāh. The list stops with him and adds “*the Léwī, of the sons of ʾĀsāf*” (*2 Chronicles* 20:14).
+To introduce [[Yaḥaziʾel|Yaḥăzīʾél]], who is going to speak before all the people, the book goes back from son to father: [[Zekharyahu-fils-de-Benayah|Zəkhařyāhū]], [[Benayah-fils-de-Yeʿiʾel|Bənāyāh]], [[Yeʿiʾel-fils-de-Mattanyah|Yəʿīʾél]], then Mattanyāh. The list stops with him and adds “*the [[Lewi|Léwī]], of the sons of [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]*” (*2 Chronicles* 20:14).
 
-It is not clear whether these words refer to Mattanyāh or to Yaḥăzīʾél. It does not change much: the whole family is of the tribe of [[Lewi-fils-de-Yaʿaqov|Léwī]], and it descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer.
+It is not clear whether these words refer to Mattanyāh or to [[Yaḥaziʾel|Yaḥăzīʾél]]. It does not change much: the whole family is of the tribe of [[Lewi|Léwī]], and it descends from [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]], the singer.
 
 ## See also
 

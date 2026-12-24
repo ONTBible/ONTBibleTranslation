@@ -7,15 +7,15 @@
 - *yuh*: a very short *uh*, almost swallowed.
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 
-## The shém
+## The **Shém**
 
 (*Yəthéth* / יְתֵת). We do not know what this name means.
 
 ## After the death of the last king
 
-Yəthéth is the third of the eleven chiefs of ʾĔdōm named at the end of *Genesis* 36 (*Genesis* 36:40).
+Yəthéth is the third of the eleven chiefs of [[ʾEdom|ʾĔdōm]] named at the end of *Genesis* 36 (*Genesis* 36:40).
 
-*1 Chronicles* 1:51 introduces this list differently: “*Hădad died. And the chiefs of ʾĔdōm were…*”. This can be understood to mean that the clan chiefs come after the kings. Yəthéth would then have led his people at a time when [[Hadad-mari-de-Mehetavʾel|Hădad]], the eighth **mèlèkh**, was no longer there. *Genesis* itself does not say when he lived.
+*1 Chronicles* 1:51 introduces this list differently: “[[Hadad-mari-de-Mehetavʾel|Hădad]] *died. And the chiefs of [[ʾEdom|ʾĔdōm]] were…*”. This can be understood to mean that the clan chiefs come after the kings. Yəthéth would then have led his people at a time when [[Hadad-mari-de-Mehetavʾel|Hădad]], the eighth **mèlèkh**, was no longer there. *Genesis* itself does not say when he lived.
 
 ## How we know this
 

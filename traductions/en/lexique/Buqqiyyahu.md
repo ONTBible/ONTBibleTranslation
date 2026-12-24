@@ -9,13 +9,13 @@
 - *h*: a real breath, as in “house”.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Buqqiyyāhū* / בֻּקִּיָּהוּ) means “tested by Yāhū”, put to the test by him. *Yāhū* is a short form of **YHWH**.
 
 ## The eldest of the largest family
 
-Three families sing for Dāwid. ʾĀsāf brings four sons, Yədūthūn six, and [[Heman-le-chanteur|Hémān]] fourteen. Buqqiyyāhū opens the list of the fourteen (*1 Chronicles* 25:4). When lots are drawn, the first five divisions go to the other two families. Hémān's family waits. Its first division is the sixth, and it falls to Buqqiyyāhū (*1 Chronicles* 25:13). No other man in the Bible bears this name.
+Three families sing for [[Dawid|Dāwid]]. [[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]] brings four sons, [[Yedutun|Yədūthūn]] six, and [[Heman-le-chanteur|Hémān]] fourteen. Buqqiyyāhū opens the list of the fourteen (*1 Chronicles* 25:4). When lots are drawn, the first five divisions go to the other two families. [[Heman-le-chanteur|Hémān]]'s family waits. Its first division is the sixth, and it falls to Buqqiyyāhū (*1 Chronicles* 25:13). No other man in the Bible bears this name.
 
 ## See also
 

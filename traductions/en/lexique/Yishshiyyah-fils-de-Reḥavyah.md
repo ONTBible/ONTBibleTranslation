@@ -8,19 +8,19 @@
 - *h*: at the end of the word, it is silent.
 - *shsh*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Yishshiyyāh* / יִשִּׁיָּה) means “Yāh will lend”. Yāh is a short form of **YHWH**.
 
 ## The head of a large family
 
-Moshèh has a grandson, [[Reḥavyah|Řəḥavyāh]], whose descendants are “*very numerous*” (*1 Chronicles* 23:17). Yishshiyyāh is their chief when the service is shared out among the Ləwiyyim (*1 Chronicles* 24:21). Another list gives Řəḥavyāh a son with a rather similar name, Yəshaʿyāhū (*1 Chronicles* 26:25). Was it the same man? The two names have different meanings, and the text does not connect them.
+[[Mosheh|Moshèh]] has a grandson, [[Reḥavyah|Řəḥavyāh]], whose descendants are “*very numerous*” (*1 Chronicles* 23:17). Yishshiyyāh is their chief when the service is shared out among the [[Lewi|Ləwiyyim]] (*1 Chronicles* 24:21). Another list gives [[Reḥavyah|Řəḥavyāh]] a son with a rather similar name, Yəshaʿyāhū (*1 Chronicles* 26:25). Was it the same man? The two names have different meanings, and the text does not connect them.
 
 ## See also
 
 House: [[Reḥavyah|Řəḥavyāh]], the father.
 
-Son: [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
+Perhaps his son: [[Yoram-fils-de-Yeshaʿyahu|Yořām]].
 
 ## The same name
 

@@ -8,13 +8,13 @@
 - *m*: clearly sounded: say *ee*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Shimʿī* / שִׁמְעִי). You can recognize the verb *shāmaʿ*, to hear, in it. The exact meaning of the name is not certain.
 
 ## The man from Řāmāh
 
-The vineyards of the **mèlèkh** Dāwid are entrusted to Shimʿī, a man from Řāmāh (*1 Chronicles* 27:27). Several towns are called this, for the word means “height”. We do not know which one is his. His work stops at the harvest. The wine, once in store, passes into the keeping of another man, [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]]. Sixteen men bear the name Shimʿī in the Bible.
+The vineyards of the **mèlèkh** [[Dawid|Dāwid]] are entrusted to Shimʿī, a man from [[Ramah|Řāmāh]] (*1 Chronicles* 27:27). Several towns are called this, for the word means “height”. We do not know which one is his. His work stops at the harvest. The wine, once in store, passes into the keeping of another man, [[Zavdi-gardien-du-vin-de-Dawid|Zavdī]]. Sixteen men bear the name Shimʿī in the Bible.
 
 ## The same name
 

@@ -7,7 +7,7 @@
 - *ʾ*: al principio de la palabra apenas se oye: la voz arranca con un golpe limpio.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾAdmāh* / אַדְמָה) se escribe con las mismas consonantes que **ʾădāmāh**, ==el suelo que se trabaja==. El texto no explica el nombre, y el parecido no prueba nada. También se lo ha relacionado con el color rojo. Pero un lector hebreo podía ver la tierra en esta palabra.
 
@@ -21,7 +21,7 @@ La ciudad con nombre de suelo se convirtió en un suelo muerto.
 
 ## El corazón que se trastorna
 
-En el libro de Hōshéaʿ, **YHWH** habla de Yisřāʾél como de un niño al que enseñó a andar, y que se fue. Todo está listo para la condena. Y se detiene: «*¿cómo haría yo de ti una ʾAdmāh? ¿cómo te volvería igual a* [[Tsevoyim|Tsəvoyīm]]*? Mi **lév** se trastorna en mí*» (*Oseas* 11:8).
+En el libro de [[Hosheaʿ|Hōshéaʿ]], **YHWH** habla de [[Yisraʾel|Yisřāʾél]] como de un niño al que enseñó a andar, y que se fue. Todo está listo para la condena. Y se detiene: «*¿cómo haría yo de ti una ʾAdmāh? ¿cómo te volvería igual a* [[Tsevoyim|Tsəvoyīm]]*? Mi **lév** se trastorna en mí*» (*Oseas* 11:8).
 
 Mira el verbo. «Se trastorna» es *nèhpakh*. Y para las ciudades, «trastornó» es *hāfakh*. ==Es el mismo.==
 

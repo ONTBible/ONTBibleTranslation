@@ -8,13 +8,13 @@
 - *muh*: a very short *uh*, almost swallowed.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Yiřməyāh* / יִרְמְיָה) perhaps means “Yāh unties”. *Yāh* is a short form of **YHWH**.
 
 ## The river in flood
 
-Yiřməyāh is “*the fifth*” of the eleven leaders of Gād (*1 Chronicles* 12:11 (12:10)). To come, his troop crossed the Yařdén in the first month of the year. It is spring: the snow is melting, and the river “*fills all its banks*” (*1 Chronicles* 12:16 (12:15)). In that season, crossing is dangerous. They crossed.
+Yiřməyāh is “*the fifth*” of the eleven leaders of [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chronicles* 12:11 (12:10)). To come, his troop crossed the [[Yarden|Yařdén]] in the first month of the year. It is spring: the snow is melting, and the river “*fills all its banks*” (*1 Chronicles* 12:16 (12:15)). In that season, crossing is dangerous. They crossed.
 
 The tenth leader has almost the same name, with one more syllable: [[Yirmeyahu-dixieme-des-chefs-de-Gad|Yiřməyāhū]]. It is the number that tells them apart.
 

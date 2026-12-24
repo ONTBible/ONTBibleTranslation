@@ -7,13 +7,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *n*: clearly sounded: say *eh*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*ʿÉdèn* / עֵדֶן). The same word means “pleasure” in Hebrew. It is also the name of the land where the Garden grows (*Genesis* 2:8).
 
 ## The first assistant
 
-ʿÉdèn is named at the head of the six men placed beside [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] to share out the gifts. They go into the towns of the **kohănīm** and give “*to the great as to the small*” (*2 Chronicles* 31:15). A man of Léwī named [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]], son of Yōʾāḥ, helped to clean the Temple at the beginning of the same reign (*2 Chronicles* 29:12). Perhaps it is he; the text does not make the connection.
+ʿÉdèn is named at the head of the six men placed beside [[Qoreʾ-fils-de-Yimnah|Qōřéʾ]] to share out the gifts. They go into the towns of the **kohănīm** and give “*to the great as to the small*” (*2 Chronicles* 31:15). A man of [[Lewi|Léwī]] named [[ʿEden-fils-de-Yoʾaḥ|ʿÉdèn]], son of [[Yoʾaḥ-pere-de-ʿEden|Yōʾāḥ]], helped to clean the Temple at the beginning of the same reign (*2 Chronicles* 29:12). Perhaps it is he; the text does not make the connection.
 
 ## The same name
 

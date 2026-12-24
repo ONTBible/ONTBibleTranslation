@@ -10,15 +10,15 @@
 - *d*: heard, even at the end of the word.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAmmīhūd* / עַמִּיהוּד). The name means “my kinsman is majesty”.
 
 ## The last father on the list
 
-The list of the men who will divide up Kənaʿan ends with the tribe of [[Naftali|Naftālī]]: “*a leader: [[Pedahʾel|Pədahʾél]], son of ʿAmmīhūd*” (*Numbers* 34:28).
+The list of the men who will divide up [[Kenaʿan|Kənaʿan]] ends with the tribe of [[Naftali|Naftālī]]: “*a leader: [[Pedahʾel|Pədahʾél]], son of ʿAmmīhūd*” (*Numbers* 34:28).
 
-The same name has already come up earlier, for the tribe of Shimʿōn: that other [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] is the father of Shəmūʾél. A third, in ʾÈfřayim, is the grandfather of Nūn, the father of Yəhōshuaʿ. So the name was common in that period.
+The same name has already come up earlier, for the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]: that other [[ʿAmmihud-pere-de-Shemuʾel|ʿAmmīhūd]] is the father of [[Shemuʾel-fils-de-ʿAmmihud|Shəmūʾél]]. A third, in [[ʾEfrayim|ʾÈfřayim]], is the grandfather of [[Nun|Nūn]], the father of [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. So the name was common in that period.
 
 ## See also
 

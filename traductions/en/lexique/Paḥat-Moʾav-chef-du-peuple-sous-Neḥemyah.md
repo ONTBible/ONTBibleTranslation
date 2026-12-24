@@ -9,13 +9,13 @@
 - *ʾ*: a small stop of the voice, like the catch in the middle of “uh-oh”.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). The two words read “pit of Mōʾāv”. Mōʾāv is a neighboring country, on the other side of the Dead Sea. The text does not explain this name.
+(*Paḥath Mōʾāv* / פַּחַת מוֹאָב). The two words read “pit of [[Moʾav|Mōʾāv]]”. [[Moʾav|Mōʾāv]] is a neighboring country, on the other side of the Dead Sea. The text does not explain this name.
 
 ## A very large family
 
-At the first return from Bāvèl, [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] is the largest family at the beginning of the list: 2,812 men (*Ezra* 2:6). With ʿÈzřāʾ, two hundred others arrive later (*Ezra* 8:4).
+At the first return from [[Bavel|Bāvèl]], [[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]] is the largest family at the beginning of the list: 2,812 men (*Ezra* 2:6). With [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]], two hundred others arrive later (*Ezra* 8:4).
 
 When the people seal their pledge, this name is the second among the leaders, after [[Parʿosh-chef-du-peuple-sous-Neḥemyah|Pařʿosh]] (*Nehemiah* 10:15 (10:14)). A name like this seems to be that of a family rather than of a man. The one who set the seal probably did it for all his people.
 

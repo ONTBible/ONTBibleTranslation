@@ -7,13 +7,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) significa «Yāh es mi rey». Yāh es una forma corta de **YHWH**.
 
 ## Dos Malkiyyāh en el mismo versículo
 
-Siete hombres de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] se casaron con mujeres de otros pueblos. Cuando se leen sus nombres, Malkiyyāh vuelve dos veces: en tercer lugar, y luego [[Malkiyyah-second-du-nom-chez-Parʿosh|en el sexto]] (*Esdras* 10:25). Este es el primero de los dos. No se nombra a ningún padre para distinguirlos. Solo se sabe que son de la misma familia, y que la investigación llevada por ʿÈzřāʾ en Yəřūshālayim los encontró a los dos.
+Siete hombres de la familia de [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] se casaron con mujeres de otros pueblos. Cuando se leen sus nombres, Malkiyyāh vuelve dos veces: en tercer lugar, y luego [[Malkiyyah-second-du-nom-chez-Parʿosh|en el sexto]] (*Esdras* 10:25). Este es el primero de los dos. No se nombra a ningún padre para distinguirlos. Solo se sabe que son de la misma familia, y que la investigación llevada por [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] en [[Yerushalayim|Yəřūshālayim]] los encontró a los dos.
 
 ## El mismo nombre
 

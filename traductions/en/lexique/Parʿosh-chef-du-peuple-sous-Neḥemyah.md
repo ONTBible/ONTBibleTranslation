@@ -8,13 +8,13 @@
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 - *sh*: as in “ship”.
 
-## The shém
+## The **Shém**
 
 (*Pařʿosh* / פַּרְעֹשׁ) means “flea”, the small insect that jumps.
 
 ## Always at the head
 
-When the families that came back from Bāvèl are counted, [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] is the first: 2,172 men (*Ezra* 2:3). When the leaders of the people seal the pledge, in the time of Nəḥèmyāh, Pařʿosh is again the first (*Nehemiah* 10:15 (10:14)).
+When the families that came back from [[Bavel|Bāvèl]] are counted, [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] is the first: 2,172 men (*Ezra* 2:3). When the leaders of the people seal the pledge, in the time of [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]], Pařʿosh is again the first (*Nehemiah* 10:15 (10:14)).
 
 Between the two, several generations have passed. The leader who sets his seal may bear the ancestor's name, or else he signs in the name of the family. The text says nothing about it.
 

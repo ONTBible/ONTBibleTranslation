@@ -8,7 +8,7 @@
 - *m*: clearly sounded: say *ah*, then *m*.
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Řomamtī ʿÈzèř* / רֹמַמְתִּי עֶזֶר) means “I have raised help up high”.
 

@@ -6,15 +6,15 @@
 
 - *ü*: a sound English does not have: say *ee*, and round your lips as if for *oo*.
 
-## The shém
+## The **Shém**
 
-(*Ludia* / Λυδία). This name means “the Lydian woman”. Lydia is a region of Asia, and this woman's city, Thuateira, is there.
+(*Ludia* / Λυδία). This name means “the Lydian woman”. Lydia is a region of Asia, and this woman's city, [[Thuateira]], is there.
 
 ## An open house
 
-Ludia sells purple cloth, a red and costly fabric. She lives in Filippoi. One shabbath day, beside a river, she listens to [[Shaʾul-de-Tarsos|Shāʾūl]] speaking to women who have gathered to pray. She already fears **ʾĔlohīm**. The Lord “*opened her **lév***”, the place where one decides (*Acts of the Apostles* 16:14).
+Ludia sells purple cloth, a red and costly fabric. She lives in [[Filippoi]]. One Sabbath day, beside a river, she listens to [[Shaʾul-de-Tarsos|Shāʾūl]] speaking to women who have gathered to pray. She already fears **ʾĔlohīm**. The Lord “*opened her **lév***”, the place where one decides (*Acts of the Apostles* 16:14).
 
-She and her house receive the **təvīlāh**, the immersion. ==Then she almost forces Shāʾūl and his companions to stay at her home== (*Acts of the Apostles* 16:15). When Shāʾūl and Silas come out of prison, it is to her house that they go. There they find the brothers and encourage them before leaving (*Acts of the Apostles* 16:40).
+She and her house receive the **təvīlāh**, the immersion. ==Then she almost forces [[Shaʾul-de-Tarsos|Shāʾūl]] and his companions to stay at her home== (*Acts of the Apostles* 16:15). When [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Silas]] come out of prison, it is to her house that they go. There they find the brothers and encourage them before leaving (*Acts of the Apostles* 16:40).
 
 ## How we know this
 

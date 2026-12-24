@@ -7,13 +7,13 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Zikhřī* / זִכְרִי). El nombre está vinculado al verbo *zākhař*, «acordarse».
 
 ## En medio de los once
 
-Zikhřī es el quinto hijo de [[Shashaq|Shāshāq]], entre [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]] y [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Crónicas* 8:23). El nombre es corriente: doce hombres lo llevan en la Biblia. Uno de ellos, en la tribu de ʾÈfřayim, es [[Zikhri-gibbor-d-ʾEfrayim|un combatiente]] que mata al hijo del rey ʾĀḥāz durante una guerra (*2 Crónicas* 28:7). El hijo de Shāshāq, en cambio, solo es citado por su familia.
+Zikhřī es el quinto hijo de [[Shashaq|Shāshāq]], entre [[ʿAvdon-fils-de-Shashaq|ʿAvdōn]] y [[Ḥanan-fils-de-Shashaq|Ḥānān]] (*1 Crónicas* 8:23). El nombre es corriente: doce hombres lo llevan en la Biblia. Uno de ellos, en la tribu de [[ʾEfrayim|ʾÈfřayim]], es [[Zikhri-gibbor-d-ʾEfrayim|un combatiente]] que mata al hijo del rey [[ʾAḥaz|ʾĀḥāz]] durante una guerra (*2 Crónicas* 28:7). El hijo de [[Shashaq|Shāshāq]], en cambio, solo es citado por su familia.
 
 ## Ver también
 

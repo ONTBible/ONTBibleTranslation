@@ -7,13 +7,13 @@
 - *sh*: como en el inglés *she*, el sonido de «¡sh!» para pedir silencio. No es la *ch* de «chico».
 - *ʾ*: se escribe, pero aquí no se oye.
 
-## El shém
+## El **Shém**
 
 (*Yishmāʾ* / יִשְׁמָא). No se sabe con exactitud qué significa este nombre.
 
 ## Por la parte de ʿÉtām
 
-A Yishmāʾ se lo nombra entre sus hermanos [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] y [[Yidbash|Yidbāsh]], con la hermana de ellos (*1 Crónicas* 4:3). Los cuatro están ligados a ʿÉtām, un lugar de Yəhūdāh. En el hueco de una roca de ʿÉtām fue a esconderse de los Pəlishtīm Shimshōn, el hombre de la fuerza inmensa (*Jueces* 15:8). Quizá se trata del mismo lugar. De Yishmāʾ solo se tiene el nombre.
+A Yishmāʾ se lo nombra entre sus hermanos [[Yizreʿeʾl-de-ʿEtam|Yizřəʿèʾl]] y [[Yidbash|Yidbāsh]], con la hermana de ellos (*1 Crónicas* 4:3). Los cuatro están ligados a [[ʿEtam|ʿÉtām]], un lugar de [[Yehudah|Yəhūdāh]]. En el hueco de una roca de [[ʿEtam|ʿÉtām]] fue a esconderse de los [[Pelishtim|Pəlishtīm]] [[Shimshon|Shimshōn]], el hombre de la fuerza inmensa (*Jueces* 15:8). Quizá se trata del mismo lugar. De Yishmāʾ solo se tiene el nombre.
 
 ## Ver también
 

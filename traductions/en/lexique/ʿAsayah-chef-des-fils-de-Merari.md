@@ -8,13 +8,13 @@
 - *s*: as in “sun”, even between two vowels.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה) means “Yāh has made”. Yāh is a short form of **YHWH**.
 
 ## The largest group
 
-Six leaders of the Ləwiyyim come with their men to carry the ark of **YHWH** to Yəřūshālayim. ʿĂsāyāh brings two hundred and twenty men, more than all the others (*1 Chronicles* 15:6). They are the sons of [[Merari|Məřāřī]]. In the desert, their ancestors had the heaviest load: the boards, the columns and the bases of the tent of **YHWH** (*Numbers* 4:31-32). [[Dawid|Dāwid]] calls ʿĂsāyāh by his name, with the five other leaders (*1 Chronicles* 15:11).
+Six leaders of the [[Lewi|Ləwiyyim]] come with their men to carry the ark of **YHWH** to [[Yerushalayim|Yəřūshālayim]]. ʿĂsāyāh brings two hundred and twenty men, more than all the others (*1 Chronicles* 15:6). They are the sons of [[Merari|Məřāřī]]. In the desert, their ancestors had the heaviest load: the boards, the columns and the bases of the tent of **YHWH** (*Numbers* 4:31-32). [[Dawid|Dāwid]] calls ʿĂsāyāh by his name, with the five other leaders (*1 Chronicles* 15:11).
 
 ## The same name
 

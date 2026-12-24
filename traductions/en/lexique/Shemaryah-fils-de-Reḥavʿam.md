@@ -9,13 +9,13 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Shəmařyāh* / שְׁמַרְיָה) means “Yāh has kept”. *Yāh* is a short form of **YHWH**.
 
 ## Princes in the fortified cities
 
-Shəmařyāh is the second son of [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] and of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chronicles* 11:19). Only one son can reign. The king scatters the others among the fortified cities of Yəhūdāh and of Binyāmin. He gives them plenty of food and seeks many wives for them (*2 Chronicles* 11:23). Shəmařyāh probably lived in this way, far from the capital.
+Shəmařyāh is the second son of [[Maḥalat-epouse-de-Reḥavʿam|Maḥălath]] and of the **mèlèkh** [[Reḥavʿam|Řəḥavʿām]] (*2 Chronicles* 11:19). Only one son can reign. The king scatters the others among the fortified cities of [[Yehudah|Yəhūdāh]] and of [[Binyamin|Binyāmin]]. He gives them plenty of food and seeks many wives for them (*2 Chronicles* 11:23). Shəmařyāh probably lived in this way, far from the capital.
 
 ## See also
 

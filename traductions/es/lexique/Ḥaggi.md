@@ -8,15 +8,15 @@
 - *g*: siempre la de «gato», nunca la de «gente». Ante *e* o *i* se escribe aquí *gu*, como en «guitarra».
 - *gg*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*Ḥaggī* / חַגִּי). El nombre significa «de fiesta». Viene de *ḥag*, la fiesta en que todo el pueblo se reúne. Un **nāvīʾ**, Ḥaggay, lleva casi el mismo nombre.
+(*Ḥaggī* / חַגִּי). El nombre significa «de fiesta». Viene de *ḥag*, la fiesta en que todo el pueblo se reúne. Un **nāvīʾ**, [[Ḥaggai|Ḥaggay]], lleva casi el mismo nombre.
 
 ## El segundo hijo de Gād
 
-Ḥaggī es el segundo de los siete hijos de [[Gad-fils-de-Yaʿaqov|Gād]] en la lista de los que parten hacia Mitsřayim (*Génesis* 46:16). A orillas del Yařdén, su familia es «*el clan del Ḥaggī*» (*Números* 26:15).
+Ḥaggī es el segundo de los siete hijos de [[Gad-fils-de-Yaʿaqov|Gād]] en la lista de los que parten hacia [[Mitsrayim|Mitsřayim]] (*Génesis* 46:16). A orillas del [[Yarden|Yařdén]], su familia es «*el clan del Ḥaggī*» (*Números* 26:15).
 
-Los hombres de Gād tienen entonces grandes rebaños. Piden quedarse al oriente del río, donde la hierba es buena (*Números* 32:1-5). Es allí donde vivirán los descendientes de Ḥaggī.
+Los hombres de [[Gad-fils-de-Yaʿaqov|Gād]] tienen entonces grandes rebaños. Piden quedarse al oriente del río, donde la hierba es buena (*Números* 32:1-5). Es allí donde vivirán los descendientes de Ḥaggī.
 
 ## Ver también
 

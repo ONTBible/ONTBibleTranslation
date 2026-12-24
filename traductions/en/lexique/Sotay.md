@@ -4,13 +4,13 @@
 
 *soh-TAHY* — the stress is on *TAHY*.
 
-## The shém
+## The **Shém**
 
 (*Sotay* / סֹטַי): we do not know what this name means.
 
 ## Descendant of a servant of the king
 
-King [[Shelomoh|Shəlomoh]] had put to forced labor the peoples who had stayed in the land from before Yisřāʾél (*1 Kings* 9:20-21). “*The sons of the servants of Shəlomoh*”, who come back from Bāvèl, may descend from those people. The family of Sotay is the first named among them (*Ezra* 2:55; *Nehemiah* 7:57). The book does not say what their work was.
+King [[Shelomoh|Shəlomoh]] had put to forced labor the peoples who had stayed in the land from before [[Yisraʾel|Yisřāʾél]] (*1 Kings* 9:20-21). “*The sons of the servants of [[Shelomoh|Shəlomoh]]*”, who come back from [[Bavel|Bāvèl]], may descend from those people. The family of Sotay is the first named among them (*Ezra* 2:55; *Nehemiah* 7:57). The book does not say what their work was.
 
 ## How we know this
 

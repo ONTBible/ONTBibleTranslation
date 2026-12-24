@@ -8,13 +8,13 @@
 - *kh*: the *ch* of German *Bach* or Scottish *loch*: the air rubs against the back of the palate.
 - *mm*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿĂnammèlèkh* / עֲנַמֶּלֶךְ). This name comes from the languages of the east. We can probably recognize in it Anu, a great god of those lands, followed by a word close to *mèlèkh*, the one who reigns.
 
 ## Children in the fire
 
-ʿĂnammèlèkh is a god, honored beside [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. His worshippers come from Səfařwayim. ʾAshshūř moved them by force into the towns around Shoməřōn, whose inhabitants had been taken far away.
+ʿĂnammèlèkh is a god, honored beside [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]. His worshippers come from [[Sefarwayim|Səfařwayim]]. [[ʾAssur|ʾAshshūř]] moved them by force into the towns around [[Shomron|Shoməřōn]], whose inhabitants had been taken far away.
 
 They learn to fear **YHWH**, the god of the land, but go on serving their own (*2 Kings* 17:33). For these two gods, they burn their children (*2 Kings* 17:31). This verse is the only one to name ʿĂnammèlèkh.
 

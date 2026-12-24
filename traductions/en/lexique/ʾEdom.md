@@ -7,9 +7,9 @@
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 - *m*: clearly sounded: say *oh*, then *m*.
 
-## The shém
+## The **Shém**
 
-(*ʾĔdōm* / אֱדוֹם) — ==the reddish one, the red one==. It is the color of the child at his birth, *ʾadmōnī* (*Genesis* 25:25), and the color of the dish for which he sells his birthright: “*let me swallow some of this red, of this red here*” — “*that is why he was called ʾĔdōm*” (25:30). The name then passes from the man to his people and to his land: “*ʿÉsāw is ʾĔdōm*” (*Genesis* 36:1).
+(*ʾĔdōm* / אֱדוֹם) — ==the reddish one, the red one==. It is the color of the child at his birth, *ʾadmōnī* (*Genesis* 25:25), and the color of the dish for which he sells his birthright: “*let me swallow some of this red, of this red here*” — “*that is why he was called ʾĔdōm*” (25:30). The name then passes from the man to his people and to his land: “[[ʿEsaw|ʿÉsāw]] *is ʾĔdōm*” (*Genesis* 36:1).
 
 These are also ==the consonants of **ʾădāmāh**== and of **ʾĀdām** (אדם). The link between the red and the clay is debated; the letters, for their part, are the same.
 
@@ -17,7 +17,7 @@ These are also ==the consonants of **ʾădāmāh**== and of **ʾĀdām** (אדם
 
 It lies ==southeast of the Salt Sea==, on the mountain of [[Séʿīř]] and beyond: a highland cut by deep gorges, with the caravan road running along it, from the Red Sea to [[Dammeseq|Dammèsèq]]. Around Petra, the cliffs are pink. The text does not speak of the color of the stones; the land shows it.
 
-The name is ancient. A papyrus from Egypt, at the end of the 13th century BCE, already speaks of the *Shasu* of ʾĔdōm, nomads who are allowed to cross the border.
+The name is ancient. A papyrus from [[Mitsrayim|Mitsřayim]], at the end of the 13th century BCE, already speaks of the *Shasu* of ʾĔdōm, nomads who are allowed to cross the border.
 
 ## What the corpus does with it
 
@@ -31,7 +31,7 @@ The name is ancient. A papyrus from Egypt, at the end of the 13th century BCE, a
 
 ==The red, again.== *Isaiah* 63:1-2 sees someone coming from ʾĔdōm, “*his clothes reddened*”, and asks why his garment is red — *ʾādom*. The name of the land and the color of the garment are the same word.
 
-==In the time of the Second Temple==, the name moved. Pushed westward, people from ʾĔdōm settled in the south of Yəhūdāh, as far as [[Ḥevron|Ḥèvřōn]], and it is this region that Greek calls Idumea. Among the crowds that come to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Gālīl]], *Mark* 3:8 counts people who came from Idumea.
+==In the time of the Second Temple==, the name moved. Pushed westward, people from ʾĔdōm settled in the south of [[Yehudah|Yəhūdāh]], as far as [[Ḥevron|Ḥèvřōn]], and it is this region that Greek calls Idumea. Among the crowds that come to [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Gālīl]], *Mark* 3:8 counts people who came from Idumea.
 
 ## See also
 

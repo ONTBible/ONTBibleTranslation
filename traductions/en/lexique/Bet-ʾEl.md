@@ -7,11 +7,11 @@
 - *th*: as in “think”: the tip of the tongue touches the teeth, and the air passes.
 - *ʾ*: at the start of the word, you hardly hear it: the voice starts cleanly, all at once.
 
-## The shém
+## The **Shém**
 
 (*Béth-ʾÉl* / בֵּית־אֵל). Two words that Hebrew keeps separate: *béth*, the house of, and **ʾÉl**. ==The house of **ʾÉl**.==
 
-It was a city of the heights, a good fifteen kilometers north of Yəřūshālayim. It is usually recognized in the village of Beitin.
+It was a city of the heights, a good fifteen kilometers north of [[Yerushalayim|Yəřūshālayim]]. It is usually recognized in the village of Beitin.
 
 ## A tent and an altar
 
@@ -31,7 +31,7 @@ In the time of [[ʾAvřām]], then, the city was still called Lūz. The story us
 
 ## What the house became
 
-Centuries later, the kingdom is torn apart. King Yāřovʿām sets up ==a golden calf at Béth-ʾÉl==, and another at Dān (*1 Kings* 12:28-29). The house of **ʾÉl** becomes “*a king's sanctuary*”. That is what the priest of the place answers ʿĀmōs, as he drives him out (*Amos* 7:13).
+Centuries later, the kingdom is torn apart. King [[Yarovʿam|Yāřovʿām]] sets up ==a golden calf at Béth-ʾÉl==, and another at [[Dan|Dān]] (*1 Kings* 12:28-29). The house of **ʾÉl** becomes “*a king's sanctuary*”. That is what the **kohén** of the place answers [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], as he drives him out (*Amos* 7:13).
 
 Same name, same hill. ==A place does not keep, all by itself, what its name promises.==
 

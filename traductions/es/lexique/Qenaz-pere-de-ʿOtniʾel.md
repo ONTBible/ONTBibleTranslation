@@ -7,21 +7,21 @@
 - *q*: una *k* hecha en el fondo mismo de la boca, contra la campanilla.
 - *qe*: una *e* brevísima, casi comida.
 
-## El shém
+## El **Shém**
 
-(*Qənaz* / קְנַז). No hay seguridad sobre el sentido de este nombre. Un nieto de ʿÉsāw ya lo llevaba (*Génesis* 36:11).
+(*Qənaz* / קְנַז). No hay seguridad sobre el sentido de este nombre. Un nieto de [[ʿEsaw|ʿÉsāw]] ya lo llevaba (*Génesis* 36:11).
 
 ## Un nombre en la frase de su hijo
 
-Qənaz no hace nada en el relato. Se lo nombra para decir quién es [[ʿOtniʾel|ʿOthnīʾél]], el hombre que toma Qiřyath Séfèř (*Josué* 15:17), y luego el primer juez de Yisřāʾél (*Jueces* 3:9). *1 Crónicas* 4:13 le da un segundo hijo, [[Serayah-fils-de-Qenaz|Səřāyāh]].
+Qənaz no hace nada en el relato. Se lo nombra para decir quién es [[ʿOtniʾel|ʿOthnīʾél]], el hombre que toma [[Devir-ville-de-Yehudah|Qiřyath Séfèř]] (*Josué* 15:17), y luego el primer juez de [[Yisraʾel|Yisřāʾél]] (*Jueces* 3:9). *1 Crónicas* 4:13 le da un segundo hijo, [[Serayah-fils-de-Qenaz|Səřāyāh]].
 
 ## ¿Hermano de Kālév?
 
-El texto dice: «*ʿOthnīʾél, hijo de Qənaz, hermano de Kālév*». En hebreo como en español, se puede entender de dos maneras. El hermano de [[Kalev|Kālév]] es Qənaz, y ʿOthnīʾél se casó con su prima. O bien es ʿOthnīʾél, y se casó con su sobrina. *Jueces* 1:13 añade «*más joven que él*», sin quitar la duda.
+El texto dice: «[[ʿOtniʾel|ʿOthnīʾél]]*, hijo de Qənaz, hermano de [[Kalev|Kālév]]*». En hebreo como en español, se puede entender de dos maneras. El hermano de [[Kalev|Kālév]] es Qənaz, y [[ʿOtniʾel|ʿOthnīʾél]] se casó con su prima. O bien es [[ʿOtniʾel|ʿOthnīʾél]], y se casó con su sobrina. *Jueces* 1:13 añade «*más joven que él*», sin quitar la duda.
 
 ## Los Qənizzī
 
-Al propio Kālév lo llaman «*hijo de Yəfunnèh, el Qənizzī*» (*Números* 32:12). Qənizzī quiere decir: de la familia de Qənaz. Es posible, pues, que Qənaz sea ante todo un antepasado, cuyo nombre llevaba todo un clan. El texto no lo precisa.
+Al propio [[Kalev|Kālév]] lo llaman «*hijo de [[Yefunneh-pere-de-Kalev|Yəfunnèh]], el Qənizzī*» (*Números* 32:12). Qənizzī quiere decir: de la familia de Qənaz. Es posible, pues, que Qənaz sea ante todo un antepasado, cuyo nombre llevaba todo un clan. El texto no lo precisa.
 
 ## Ver también
 

@@ -8,15 +8,15 @@
 - *s*: la de «sol», también entre dos vocales.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʿĂsāyāh* / עֲשָׂיָה). El nombre significa «Yāh ha hecho». *Yāh* es una forma corta de **YHWH**.
 
 ## Un país bien abierto
 
-ʿĂsāyāh es un jefe de familia de la tribu de Shimʿōn (*1 Crónicas* 4:36). Con otros doce, conduce a los suyos fuera de sus tierras, que se han vuelto demasiado estrechas.
+ʿĂsāyāh es un jefe de familia de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] (*1 Crónicas* 4:36). Con otros doce, conduce a los suyos fuera de sus tierras, que se han vuelto demasiado estrechas.
 
-Encuentran «*un pasto graso y **tōv***», una hierba rica y buena. El país es amplio, tranquilo, apacible (*1 Crónicas* 4:40). Pero ya vive gente en él. En tiempos del **mèlèkh** Ḥizqiyyāhū, los hombres de Shimʿōn derriban sus tiendas y ocupan su lugar (*1 Crónicas* 4:41).
+Encuentran «*un pasto graso y **tōv***», una hierba rica y buena. El país es amplio, tranquilo, apacible (*1 Crónicas* 4:40). Pero ya vive gente en él. En tiempos del **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]], los hombres de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] derriban sus tiendas y ocupan su lugar (*1 Crónicas* 4:41).
 
 ## El mismo nombre
 

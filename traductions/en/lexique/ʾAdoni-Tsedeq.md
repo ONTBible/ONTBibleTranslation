@@ -8,21 +8,21 @@
 - *ts*: in a single movement, as at the end of “cats”.
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 
-## The shém
+## The **Shém**
 
-(*ʾĂdonī-Tsèdèq* / אֲדֹנִי־צֶדֶק). The name means “my lord is **tsèdèq**”, the right order. Long before him, another **mèlèkh** of the land, in the time of ʾAvřāhām, had a name built in the same way: Malkī-Tsèdèq.
+(*ʾĂdonī-Tsèdèq* / אֲדֹנִי־צֶדֶק). The name means “my lord is **tsèdèq**”, the right order. Long before him, another **mèlèkh** of the land, in the time of [[ʾAvraham|ʾAvřāhām]], had a name built in the same way: [[Malki-tsedeq|Malkī-Tsèdèq]].
 
 ## Fear in Yəřūshālayim
 
-ʾĂdonī-Tsèdèq is the **mèlèkh**, the king, of Yəřūshālayim. He learns that Yəřīḥō and ʿAy have fallen. Worse: Givʿōn, a great city of warriors, has just made peace with Yisřāʾél (*Joshua* 10:1-2).
+ʾĂdonī-Tsèdèq is the **mèlèkh**, the king, of [[Yerushalayim|Yəřūshālayim]]. He learns that [[Yeriḥo|Yəřīḥō]] and [[ʿAi|ʿAy]] have fallen. Worse: [[Givʿon|Givʿōn]], a great city of warriors, has just made peace with [[Yisraʾel|Yisřāʾél]] (*Joshua* 10:1-2).
 
-He calls four other kings: “*Come up to me and help me, let us strike Givʿōn*” (*Joshua* 10:4).
+He calls four other kings: “*Come up to me and help me, let us strike [[Givʿon|Givʿōn]]*” (*Joshua* 10:4).
 
 ## The cave
 
-Givʿōn calls for help. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marches all night and surprises the five armies in the morning. They flee, and stones fall from the sky on them.
+[[Givʿon|Givʿōn]] calls for help. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] marches all night and surprises the five armies in the morning. They flee, and stones fall from the sky on them.
 
-The five kings hide in a cave, at Maqqédāh. Large stones are rolled in front of the entrance. When the fighting is over, they are brought out and killed (*Joshua* 10:26-27).
+The five kings hide in a cave, at [[Maqqedah|Maqqédāh]]. Large stones are rolled in front of the entrance. When the fighting is over, they are brought out and killed (*Joshua* 10:26-27).
 
 ## How we know this
 

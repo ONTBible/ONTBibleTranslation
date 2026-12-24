@@ -8,7 +8,7 @@
 - *oo*: as in “moon”.
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 
-## The shém
+## The **Shém**
 
 From *ʾūř* (אוּר) — ==flame, the fire that gives light==: the word that *Yəshaʿyāhū* uses for the fire of **YHWH** in [[Tsiyyōn]] (*Isaiah* 31:9) or for the fire where people warm themselves (44:16). *ʾŪřī*: ==my flame==, ==my light==.
 
@@ -18,15 +18,15 @@ The name is perhaps ==the short form== of a longer name, *ʾŪřiyyāh* or ʾŪ�
 
 He is the son of [[Ḥur-de-Yehudah|Ḥūř]], of the tribe of [[Yehudah|Yəhūdāh]], and the father of [[Betsalʾel|Bətsalʾél]], the builder of the *Mishkān* (*Exodus* 31:2; 35:30; 38:22). He does nothing in the story, and says nothing. ==His six mentions all place him between his father and his son.== His name is a link: the one by which the text ties the craftsman to his tribe and to his grandfather.
 
-When **YHWH** designates Bətsalʾél, he does not say only his name: “*see, I have called by the* **shém** *Bətsalʾél, son of ʾŪřī, son of Ḥūř*” (*Exodus* 31:2). The **shém** of the craftsman ==is said along with that of his father==, and *1 Chronicles* 2:20 makes the chain again: ==Ḥūř fathered ʾŪřī, and ʾŪřī fathered Bətsalʾél==. The text does not tell the story of ʾŪřī: it has him ==hold a place== between two others. It is through him that Bətsalʾél is of [[Yehudah|Yəhūdāh]].
+When **YHWH** designates [[Betsalʾel|Bətsalʾél]], he does not say only his name: “*see, I have called by the* **shém** [[Betsalʾel|Bətsalʾél]]*, son of ʾŪřī, son of [[Ḥur-de-Yehudah|Ḥūř]]*” (*Exodus* 31:2). The **shém** of the craftsman ==is said along with that of his father==, and *1 Chronicles* 2:20 makes the chain again: ==[[Ḥur-de-Yehudah|Ḥūř]] fathered ʾŪřī, and ʾŪřī fathered [[Betsalʾel|Bətsalʾél]]==. The text does not tell the story of ʾŪřī: it has him ==hold a place== between two others. It is through him that [[Betsalʾel|Bətsalʾél]] is of [[Yehudah|Yəhūdāh]].
 
 ## Not to be confused
 
-The *ʾŪřīm* of the breastpiece of ʾAhăřon (*Exodus* 28:30; *Numbers* 27:21) are written with the same letters, and perhaps come from the same word, *ʾūř*, flame; their origin is not certain. It is a different word from the name.
+The *ʾŪřīm* of the breastpiece of [[ʾAharon|ʾAhăřon]] (*Exodus* 28:30; *Numbers* 27:21) are written with the same letters, and perhaps come from the same word, *ʾūř*, flame; their origin is not certain. It is a different word from the name.
 
 ## See also
 
-The same **shém**: [[ʾUri-père-de-Gever|ʾŪřī]], whose son is a steward of Shəlomoh in Gilʿād. Yet another ʾŪřī is a keeper of the gates at the return from exile, in the list of those who had taken foreign wives (*Ezra* 10:24).
+The same **shém**: [[ʾUri-père-de-Gever|ʾŪřī]], whose son is a steward of [[Shelomoh|Shəlomoh]] in [[Gilʿad|Gilʿād]]. Yet another [[ʾUri-portier-marie-à-une-etrangere|ʾŪřī]] is a keeper of the gates at the return from exile, in the list of those who had taken foreign wives (*Ezra* 10:24).
 
 His line: [[Ḥur-de-Yehudah|Ḥūř]] his father, [[Betsalʾel|Bətsalʾél]] his son, the tribe of [[Yehudah|Yəhūdāh]].
 

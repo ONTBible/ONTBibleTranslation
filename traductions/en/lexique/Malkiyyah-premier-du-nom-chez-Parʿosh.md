@@ -7,13 +7,13 @@
 - *h*: at the end of the word, it is silent.
 - *yy*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*Malkiyyāh* / מַלְכִּיָּה) means “Yāh is my king”. Yāh is a short form of **YHWH**.
 
 ## Two men named Malkiyyāh in the same verse
 
-Seven men of the family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] married women from other peoples. When we read their names, Malkiyyāh comes twice: in third place, then [[Malkiyyah-second-du-nom-chez-Parʿosh|in sixth]] (*Ezra* 10:25). This one is the first of the two. No father is named to tell them apart. We only know that they are of the same family, and that the inquiry led by ʿÈzřāʾ in Yəřūshālayim found them both.
+Seven men of the family of [[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]] married women from other peoples. When we read their names, Malkiyyāh comes twice: in third place, then [[Malkiyyah-second-du-nom-chez-Parʿosh|in sixth]] (*Ezra* 10:25). This one is the first of the two. No father is named to tell them apart. We only know that they are of the same family, and that the inquiry led by [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] in [[Yerushalayim|Yəřūshālayim]] found them both.
 
 ## The same name
 

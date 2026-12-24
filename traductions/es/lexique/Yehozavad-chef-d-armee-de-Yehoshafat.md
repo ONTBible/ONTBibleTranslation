@@ -9,15 +9,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *d*: se oye, incluso al final de la palabra.
 
-## El shém
+## El **Shém**
 
 (*Yəhōzāvād* / יְהוֹזָבָד) significa «**YHWH** ha dado».
 
 ## El último de los cinco
 
-Yəhōzāvād cierra la lista de los jefes que sirven al **mèlèkh** Yəhōshāfāt. Es de Binyāmin, como [[ʾElyadaʿ-gibbor-de-Binyamin|ʾÈlyādāʿ]], que va antes que él. Su tropa es la más pequeña de las cinco: ciento ochenta mil hombres, «*equipados para el ejército*» (*2 Crónicas* 17:18).
+Yəhōzāvād cierra la lista de los jefes que sirven al **mèlèkh** [[Yehoshafat|Yəhōshāfāt]]. Es de [[Binyamin|Binyāmin]], como [[ʾElyadaʿ-gibbor-de-Binyamin|ʾÈlyādāʿ]], que va antes que él. Su tropa es la más pequeña de las cinco: ciento ochenta mil hombres, «*equipados para el ejército*» (*2 Crónicas* 17:18).
 
-Estos hombres no son los únicos soldados del reino. El libro añade que el **mèlèkh** puso a otros en las ciudades fortificadas, por todo Yəhūdāh (*2 Crónicas* 17:19).
+Estos hombres no son los únicos soldados del reino. El libro añade que el **mèlèkh** puso a otros en las ciudades fortificadas, por todo [[Yehudah|Yəhūdāh]] (*2 Crónicas* 17:19).
 
 ## El mismo nombre
 

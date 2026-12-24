@@ -8,7 +8,7 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Zəvadyāh* / זְבַדְיָה) means “Yāh has given a present”. Yāh is a short form of **YHWH**.
 
@@ -16,7 +16,7 @@
 
 Among the **kohănīm**, the list of men married to foreign women goes family by family. That of [[ʾImmer-kohen-du-seizieme-tour|ʾImméř]] fits on one line. It has only two names, [[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]] and Zəvadyāh (*Ezra* 10:20).
 
-Zəvadyāh is not the [[Zevadyah-fils-de-Mikhaʾel|leader]] with the same name who came back from Bāvèl with ʿÈzřāʾ. That one belongs to another family, which is not a family of **kohănīm**.
+Zəvadyāh is not the [[Zevadyah-fils-de-Mikhaʾel|leader]] with the same name who came back from [[Bavel|Bāvèl]] with [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]. That one belongs to another family, which is not a family of **kohănīm**.
 
 ## The same name
 

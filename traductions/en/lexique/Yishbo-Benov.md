@@ -8,15 +8,15 @@
 - *buh*: a very short *uh*, almost swallowed.
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 
-## The shém
+## The **Shém**
 
-(*Yishbō Bənov* / יִשְׁבּוֹ בְּנֹב). It can be read as “his dwelling is at Nov”. Is it really a man's name? Some doubt it.
+(*Yishbō Bənov* / יִשְׁבּוֹ בְּנֹב). It can be read as “his dwelling is at [[Nov]]”. Is it really a man's name? Some doubt it.
 
 ## The day Dāwid was tired
 
-The war has started again against the Pəlishtīm. [[Dawid|Dāwid]] fights and grows exhausted. Yishbō, a descendant of [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], wants to strike him down. The point of his spear weighs three hundred weights of bronze, and he carries a new weapon (*2 Samuel* 21:16).
+The war has started again against the [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] fights and grows exhausted. Yishbō, a descendant of [[Rafah-l-ancêtre-des-guerriers-de-Gat|Řāfāh]], wants to strike him down. The point of his spear weighs three hundred weights of bronze, and he carries a new weapon (*2 Samuel* 21:16).
 
-[[ʾAvishay|ʾĂvīshay]] comes to the king's rescue and kills the man. The soldiers then make Dāwid swear not to come into battle again: “*You shall not put out the lamp of Yisřāʾél*” (*2 Samuel* 21:17).
+[[ʾAvishay|ʾĂvīshay]] comes to the king's rescue and kills the man. The soldiers then make [[Dawid|Dāwid]] swear not to come into battle again: “*You shall not put out the lamp of [[Yisraʾel|Yisřāʾél]]*” (*2 Samuel* 21:17).
 
 ## See also
 

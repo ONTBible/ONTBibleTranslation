@@ -7,11 +7,11 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 
-## The shém
+## The **Shém**
 
 (*Yèřaḥ* / יֶרַח). In Hebrew, this word means ==the month==. The moon is said almost the same way, *yāřéaḥ* (יָרֵחַ), with the same letters. This is easy to understand: ==a month is the time of one moon==.
 
-This is how the hidden child is counted. In *Exodus* 2:2, the mother of Moshèh keeps him “*three yəřāḥīm*”, three moons, before entrusting him to the river.
+This is how the hidden child is counted. In *Exodus* 2:2, the mother of [[Mosheh|Moshèh]] keeps him “*three yəřāḥīm*”, three moons, before entrusting him to the river.
 
 Does this man's name come from there? Many have thought so, because the moon was honored throughout the south of Arabia. ==The text does not explain it.==
 

@@ -9,13 +9,13 @@
 - *m*: se oye: se dice *i* y luego *m*, con los labios cerrados. No suena como una *n*.
 - *pp*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*Shuppīm* / שֻׁפִּים): no se sabe qué significa este nombre.
 
 ## Del lado del camino que sube
 
-La suerte designa a «*Shuppīm y Ḥosāh para el occidente, con la puerta Shallèkhèth, en el camino que sube, una guardia frente a la otra*» (*1 Crónicas* 26:16). Los dos hombres se reparten, pues, el lado del sol poniente. A [[Ḥosah|Ḥosāh]] se lo presentó más arriba, con sus hijos. Shuppīm, en cambio, llega sin padre, sin hijos y sin familia. Ninguna otra lista de porteros habla de él.
+La suerte designa a «*Shuppīm y [[Ḥosah|Ḥosāh]] para el occidente, con la puerta Shallèkhèth, en el camino que sube, una guardia frente a la otra*» (*1 Crónicas* 26:16). Los dos hombres se reparten, pues, el lado del sol poniente. A [[Ḥosah|Ḥosāh]] se lo presentó más arriba, con sus hijos. Shuppīm, en cambio, llega sin padre, sin hijos y sin familia. Ninguna otra lista de porteros habla de él.
 
 ## El mismo nombre
 

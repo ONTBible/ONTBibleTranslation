@@ -8,19 +8,19 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *ʿ*: la garganta se cierra en el mismo sitio que para empañar un vidrio con el aliento, y aun así la voz pasa. El sonido es lleno, un poco ahogado.
 
-## El shém
+## El **Shém**
 
 (*ʾAřbaʿ* / אַרְבַּע). Es la misma palabra que el número «cuatro».
 
 ## El más grande de los ʿĂnāqīm
 
-Antes de llamarse Ḥèvřōn, la ciudad se llamaba Qiřyath ʾAřbaʿ, «la ciudad de ʾAřbaʿ». El texto dice por qué: ʾAřbaʿ era «*el hombre más grande entre los ʿĂnāqīm*» (*Josué* 14:15).
+Antes de llamarse [[Ḥevron|Ḥèvřōn]], la ciudad se llamaba [[Ḥevron|Qiřyath ʾAřbaʿ]], «la ciudad de ʾAřbaʿ». El texto dice por qué: ʾAřbaʿ era «*el hombre más grande entre los [[ʿAnaqim|ʿĂnāqīm]]*» (*Josué* 14:15).
 
-Los ʿĂnāqīm descienden de su hijo, [[ʿAnaq|ʿĂnāq]]. Eran tan altos que los hombres enviados por Moshèh se habían sentido ante ellos como langostas (*Números* 13:33).
+Los [[ʿAnaqim|ʿĂnāqīm]] descienden de su hijo, [[ʿAnaq|ʿĂnāq]]. Eran tan altos que los hombres enviados por [[Mosheh|Moshèh]] se habían sentido ante ellos como langostas (*Números* 13:33).
 
 ## La ciudad cambia de manos
 
-[[Kalev|Kālév]] era uno de aquellos enviados, y él no había tenido miedo. A los ochenta y cinco años pide justamente esa montaña (*Josué* 14:10-12). Expulsa de ella a tres descendientes de ʿĂnāq (*Josué* 15:14). La ciudad se dará después a los **kohănīm**, los hijos de ʾAhăřon, y Kālév conservará los campos de alrededor (*Josué* 21:11-12).
+[[Kalev|Kālév]] era uno de aquellos enviados, y él no había tenido miedo. A los ochenta y cinco años pide justamente esa montaña (*Josué* 14:10-12). Expulsa de ella a tres descendientes de [[ʿAnaq|ʿĂnāq]] (*Josué* 15:14). La ciudad se dará después a los **kohănīm**, los hijos de [[ʾAharon|ʾAhăřon]], y [[Kalev|Kālév]] conservará los campos de alrededor (*Josué* 21:11-12).
 
 ## ¿Un hombre o un número?
 

@@ -9,13 +9,13 @@
 - *u*: como en «luna».
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*ʾĂdoniyyāhū* / אֲדֹנִיָּהוּ) significa «**YHWH** es mi amo».
 
 ## Tres nombres que se parecen
 
-ʾĂdoniyyāhū es uno de los nueve hombres de [[Lewi-fils-de-Yaʿaqov|Léwī]] enviados a enseñar en las ciudades de Yəhūdāh. Justo después de él vienen [[Toviyyahu|Tōviyyāhū]] y luego [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2 Crónicas* 17:8). El tercer nombre parece hecho con los dos primeros. Algunos se preguntan, pues, si no viene de un error de copia. ʾĂdoniyyāhū, por su parte, lleva el nombre de un hijo de Dāwid que había querido tomar el lugar de Shəlomoh (*1 Reyes* 1:5).
+ʾĂdoniyyāhū es uno de los nueve hombres de [[Lewi|Léwī]] enviados a enseñar en las ciudades de [[Yehudah|Yəhūdāh]]. Justo después de él vienen [[Toviyyahu|Tōviyyāhū]] y luego [[Tov-ʾAdoniyyah|Tōv ʾĂdoniyyāh]] (*2 Crónicas* 17:8). El tercer nombre parece hecho con los dos primeros. Algunos se preguntan, pues, si no viene de un error de copia. ʾĂdoniyyāhū, por su parte, lleva el nombre de un hijo de [[Dawid|Dāwid]] que había querido tomar el lugar de [[Shelomoh|Shəlomoh]] (*1 Reyes* 1:5).
 
 ## El mismo nombre
 

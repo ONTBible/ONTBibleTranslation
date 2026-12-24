@@ -7,7 +7,7 @@
 - *q*: a *k* made at the very back of the mouth, against the uvula, the small flap that hangs there.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Diqlāh* / דִּקְלָה). In it one hears ==the date palm==. Aramaic calls it *diqlā*, and Arabic has a related word.
 
@@ -15,7 +15,7 @@ The Hebrew of the Bible, however, never uses this word for the tree. It says *t�
 
 ## Under the palm trees
 
-Think of a road in the sand. You walk, then you see palms: there, there is water. This is how Yisřāʾél arrives at ʾÉlim, where twelve springs and “*seventy palm trees*” are waiting (*Exodus* 15:27).
+Think of a road in the sand. You walk, then you see palms: there, there is water. This is how [[Yisraʾel|Yisřāʾél]] arrives at [[ʾElim|ʾÉlim]], where twelve springs and “*seventy palm trees*” are waiting (*Exodus* 15:27).
 
 A place named “palm tree” is probably ==an oasis==. Which one? The oasis of the Jawf, in the north of Arabia, has been suggested. Others remain cautious: the place is unknown.
 

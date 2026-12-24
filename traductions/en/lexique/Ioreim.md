@@ -6,7 +6,7 @@
 
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 
-## The shém
+## The **Shém**
 
 (*Iōreim* / Ἰωρείμ). We do not know what this name means. It is perhaps a variant of *Yōřām*, “**YHWH** is raised high”, the name of two kings. It is not certain.
 
@@ -14,7 +14,7 @@
 
 Iōreim is the son of the oldest [[Mattat-pere-de-Ioreim|Mattāth]] in the list, and the father of [[ʾEliʿezer-fils-de-Ioreim|ʾĔlīʿèzèř]] (*Luke* 3:29).
 
-The list in *Matthew* follows the kings: Shəlomoh, Řəḥavʿām, and those who reigned after them. The one in *Luke* passes beside the throne. That is why men like Iōreim appear in it, while the books of *Kings* do not mention them.
+The list in *Matthew* follows the kings: [[Shelomoh|Shəlomoh]], [[Reḥavʿam|Řəḥavʿām]], and those who reigned after them. The one in *Luke* passes beside the throne. That is why men like Iōreim appear in it, while the books of *Kings* do not mention them.
 
 ## See also
 

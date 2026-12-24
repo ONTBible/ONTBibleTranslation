@@ -8,13 +8,13 @@
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 - *h*: al final de la palabra, no se oye.
 
-## El shém
+## El **Shém**
 
 (*ʾĂmařyāh* / אֲמַרְיָה) significa «Yāh ha prometido». *Yāh* es una forma corta de **YHWH**.
 
 ## En medio del linaje de ʿĂthāyāh
 
-Los muros de Yəřūshālayim están levantados de nuevo, pero la ciudad está casi vacía. Se echan suertes para traer a ella a un habitante de cada diez. El libro nombra entonces a los jefes instalados en la ciudad, remontándose de padre en padre. Para [[ʿAtayah|ʿĂthāyāh]], de la tribu de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], la lista cuenta cinco antepasados. ʾĂmařyāh es el de en medio, el bisabuelo (*Nehemías* 11:4). No hay nada más escrito sobre él.
+Los muros de [[Yerushalayim|Yəřūshālayim]] están levantados de nuevo, pero la ciudad está casi vacía. Se echan suertes para traer a ella a un habitante de cada diez. El libro nombra entonces a los jefes instalados en la ciudad, remontándose de padre en padre. Para [[ʿAtayah|ʿĂthāyāh]], de la tribu de [[Yehudah|Yəhūdāh]], la lista cuenta cinco antepasados. ʾĂmařyāh es el de en medio, el bisabuelo (*Nehemías* 11:4). No hay nada más escrito sobre él.
 
 ## Ver también
 

@@ -6,7 +6,7 @@
 
 - *ʿ*: the throat tightens in the same place as when you fog up a window with your breath, and the voice comes through all the same. The sound is full, a little strangled.
 
-## The shém
+## The **Shém**
 
 (*Yādāʿ* / יָדָע). The name means “he who knows”. It comes from the verb *yādaʿ*, to know.
 
@@ -14,7 +14,7 @@
 
 Yādāʿ is the brother of [[Shammay-fils-d-ʾOnam|Shammay]]. He has two boys. The elder, [[Yeter-fils-de-Yadaʿ|Yèthèř]], dies without having a son. The other, [[Yonatan-fils-de-Yadaʿ|Yōnāthān]], has two (*1 Chronicles* 2:32-33).
 
-In Shammay's house, the same thing happens in the next generation: a grandson dies without a son, and his brother continues the family. The text notes these two deaths with the same words.
+In [[Shammay-fils-d-ʾOnam|Shammay]]'s house, the same thing happens in the next generation: a grandson dies without a son, and his brother continues the family. The text notes these two deaths with the same words.
 
 ## See also
 

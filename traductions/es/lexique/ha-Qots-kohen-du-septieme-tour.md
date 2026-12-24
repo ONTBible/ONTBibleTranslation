@@ -9,13 +9,13 @@
 - *ts*: de un solo golpe, como en «pizza».
 - *qq*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
 (*ha-Qōts* / הַקּוֹץ) significa «la espina». El comienzo, *ha-*, es el artículo: «el», «la».
 
 ## Una familia que busca sus papeles
 
-La suerte da a ha-Qōts el séptimo turno de servicio entre los **kohănīm** (*1 Crónicas* 24:10). A la vuelta de Bāvèl, unas personas se presentan como «*los hijos de ha-Qōts*». Quieren servir en el altar, ellos también. Pero hay que probar de quién se desciende. «*Buscaron su escrito*», la lista de sus antepasados, pero no los encontraron en ella (*Esdras* 2:61-62). Se los aparta, pues, del servicio, mientras tanto. Son probablemente los descendientes del **kohén** del séptimo turno.
+La suerte da a ha-Qōts el séptimo turno de servicio entre los **kohănīm** (*1 Crónicas* 24:10). A la vuelta de [[Bavel|Bāvèl]], unas personas se presentan como «*los hijos de ha-Qōts*». Quieren servir en el altar, ellos también. Pero hay que probar de quién se desciende. «*Buscaron su escrito*», la lista de sus antepasados, pero no los encontraron en ella (*Esdras* 2:61-62). Se los aparta, pues, del servicio, mientras tanto. Son probablemente los descendientes del **kohén** del séptimo turno.
 
 ## El mismo nombre
 

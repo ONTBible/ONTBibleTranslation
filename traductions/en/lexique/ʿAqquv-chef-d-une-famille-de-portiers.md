@@ -10,15 +10,15 @@
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
 - *qq*: stay on the letter for a moment.
 
-## The shém
+## The **Shém**
 
 (*ʿAqqūv* / עַקּוּב) comes from the same word as Yaʿăqov: *ʿāqév*, the heel. We do not know exactly what the name means.
 
 ## He is there every time
 
-Five verses name him, and each time among the gatekeepers, after the return from Bāvèl. “*The sons of ʿAqqūv*” are one of the six families of gatekeepers who come home: 139 men for the six, according to *Ezra* 2:42. *Nehemiah* 7:45 counts 138.
+Five verses name him, and each time among the gatekeepers, after the return from [[Bavel|Bāvèl]]. “*The sons of ʿAqqūv*” are one of the six families of gatekeepers who come home: 139 men for the six, according to *Ezra* 2:42. *Nehemiah* 7:45 counts 138.
 
-In Yəřūshālayim, he is named among the four gatekeepers of *1 Chronicles* 9:17. In *Nehemiah* 11:19, he moves to first place: “*ʿAqqūv, Talmōn and their brothers, who keep watch at the gates*”. They are then 172.
+In [[Yerushalayim|Yəřūshālayim]], he is named among the four gatekeepers of *1 Chronicles* 9:17. In *Nehemiah* 11:19, he moves to first place: “*ʿAqqūv, [[Talmon|Talmōn]] and their brothers, who keep watch at the gates*”. They are then 172.
 
 ## What is behind the gate
 

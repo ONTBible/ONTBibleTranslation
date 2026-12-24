@@ -8,15 +8,15 @@
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
 - *u*: como en «luna».
 
-## El shém
+## El **Shém**
 
-(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). Es el nombre hebreo Yəhūdāh, escrito en letras griegas. En el *Génesis*, Léʾāh une este nombre al verbo alabar (*Génesis* 29:35).
+(*Yəhūdāh* / יְהוּדָה | *Ioudas* / Ἰούδας). Es el nombre hebreo Yəhūdāh, escrito en letras griegas. En el *Génesis*, [[Leʾah|Léʾāh]] une este nombre al verbo alabar (*Génesis* 29:35).
 
 ## La casa donde espera Shāʾūl
 
-En el camino de Dammèsèq, una luz dejó ciego a [[Shaʾul-de-Tarsos|Shāʾūl]]. Lo llevaron de la mano a la ciudad. Durante tres días, no come ni bebe.
+En el camino de [[Dammeseq|Dammèsèq]], una luz dejó ciego a [[Shaʾul-de-Tarsos|Shāʾūl]]. Lo llevaron de la mano a la ciudad. Durante tres días, no come ni bebe.
 
-Se aloja en casa de Yəhūdāh. Lo sabemos por la orden que el Señor da a un discípulo: ve «*a la calle llamada Recta*», y busca a Shāʾūl «*en la casa de Yəhūdāh*» (*Hechos de los Apóstoles* 9:11). ¿Era discípulo el propio Yəhūdāh? El texto no dice nada de ello.
+Se aloja en casa de Yəhūdāh. Lo sabemos por la orden que el Señor da a un discípulo: ve «*a la calle llamada Recta*», y busca a [[Shaʾul-de-Tarsos|Shāʾūl]] «*en la casa de Yəhūdāh*» (*Hechos de los Apóstoles* 9:11). ¿Era discípulo el propio Yəhūdāh? El texto no dice nada de ello.
 
 ## El mismo nombre
 

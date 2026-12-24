@@ -4,29 +4,29 @@
 
 *mig-DAL* — el acento va en *DAL*.
 
-## El shém
+## El **Shém**
 
 (*Migdāl*), que el español llama Magdala. De *gādal* (גָּדַל) — ==ser grande, crecer==. Un *migdāl* (מִגְדָּל) es lo que se hace crecer en altura: ==una torre==. El nombre de la ciudad dice, pues, ==la Torre==.
 
-El primer *migdāl* del texto hebreo es el de [[Bāvèl]], «*una torre, y su cabeza en los* **shāmayim**» (*Génesis* 11:4). Varios lugares se llaman después *Migdāl-* algo, como *Migdal-ʾÉl* (*Josué* 19:38). ==Ningún texto dice que uno de esos lugares sea esta ciudad==, ni vincula su nombre con la torre de Bāvèl.
+El primer *migdāl* del texto hebreo es el de [[Bāvèl]], «*una torre, y su cabeza en los* **shāmayim**» (*Génesis* 11:4). Varios lugares se llaman después *Migdāl-* algo, como [[Migdal-ʾEl|Migdal-ʾÉl]] (*Josué* 19:38). ==Ningún texto dice que uno de esos lugares sea esta ciudad==, ni vincula su nombre con la torre de [[Bavel|Bāvèl]].
 
 ## Lo que el texto hace con él
 
-Una ciudad de la orilla occidental del lago de *Kinnèřèth*, al mediodía de [[Kefar-Naḥum|Kəfař-Naḥūm]]. ==Una ciudad de pescado==, por lo que dicen los vecinos. El Talmud nombra una *Migdal Nūnayyāʾ*, ==la Torre de los peces==, a una milla de Tiberíades. Estrabón, un geógrafo griego, habla de un lugar llamado *Tarikheai*, «las salazones», donde el lago da «*excelentes peces para salar*». Josefo tuvo allí su campamento durante la guerra contra Roma.
+Una ciudad de la orilla occidental del lago de [[Kinneret|Kinnèřèth]], al mediodía de [[Kefar-Naḥum|Kəfař-Naḥūm]]. ==Una ciudad de pescado==, por lo que dicen los vecinos. El Talmud nombra una *Migdal Nūnayyāʾ*, ==la Torre de los peces==, a una milla de Tiberíades. Estrabón, un geógrafo griego, habla de un lugar llamado *Tarikheai*, «las salazones», donde el lago da «*excelentes peces para salar*». Josefo tuvo allí su campamento durante la guerra contra Roma.
 
 Por lo general se considera que esos nombres son los de una sola ciudad. Ninguno de esos textos lo dice.
 
 En 2009 se desenterró allí ==una sinagoga anterior a la ruina del Bayith==. En ella había una piedra esculpida, con la *mənōřāh* de siete brazos.
 
-Las Bəsōřōth no cuentan nada que ocurra allí. El nombre solo vive en ellas ==en el de una mujer==: [[Miryam-de-Migdal|Miřyām]] de Migdāl, a quien el griego llama *Magdalēnē*.
+Las Bəsōřōth no cuentan nada que ocurra allí. El nombre solo vive en ellas ==en el de una mujer==: [[Miryam-de-Migdal|Miřyām]] de Migdāl, a quien el griego llama [[Miryam-de-Migdal|Magdalēnē]].
 
 ## La mujer que lleva el nombre
 
-*Lucas* 8:2 la presenta entre las que siguen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y lo sostienen con sus bienes: Miřyām, «*de quien habían salido siete demonios*». El texto no dice nada más de su vida, y ==no dice lo que una tradición más tardía le atribuyó==.
+*Lucas* 8:2 la presenta entre las que siguen a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y lo sostienen con sus bienes: [[Miryam-de-Migdal|Miřyām]], «*de quien habían salido siete demonios*». El texto no dice nada más de su vida, y ==no dice lo que una tradición más tardía le atribuyó==.
 
 Lo que el texto dice, en cambio, es preciso. Ella está ahí ==cuando él muere==, a distancia (*Marcos* 15:40). Está ahí ==cuando lo ponen en el sepulcro==, y mira dónde (*Marcos* 15:47). Vuelve ==el primer día de la semana, cuando todavía está oscuro==, y encuentra la piedra quitada (*Juan* 20:1).
 
-Y *Juan* 20:11-18 la deja sola ante el sepulcro, llorando. Alguien le habla, y ella lo toma por el jardinero. Él dice su nombre: «*Miřyām*». Ella se vuelve. En *Juan*, es ==la primera en verlo==, y la primera enviada a decir a los demás que lo ha visto. *Marcos* 16:9 dice también que se le aparece primero a ella. *Mateo* 28:1-10 la muestra con otra Miřyām, y lo ven juntas.
+Y *Juan* 20:11-18 la deja sola ante el sepulcro, llorando. Alguien le habla, y ella lo toma por el jardinero. Él dice su nombre: «[[Miryam-de-Migdal|Miřyām]]». Ella se vuelve. En *Juan*, es ==la primera en verlo==, y la primera enviada a decir a los demás que lo ha visto. *Marcos* 16:9 dice también que se le aparece primero a ella. *Mateo* 28:1-10 la muestra con otra [[Miryam-mere-de-Yaʿaqov-et-de-Yose|Miřyām]], y lo ven juntas.
 
 ## Ver también
 

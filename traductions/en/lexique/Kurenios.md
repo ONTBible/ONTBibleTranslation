@@ -8,7 +8,7 @@
 - *r*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic.
 - *s*: always as in “sun”, and it is heard at the end of the word.
 
-## The shém
+## The **Shém**
 
 (*Kurēnios* / Κυρήνιος). It is the Greek form of a Latin name, *Quirinius*. We do not know what this name means.
 
@@ -16,7 +16,7 @@
 
 In those days, people did not count the years as we do. To date an event, they said who was governing. *Luke* speaks of the registration ordered by [[Augoustos]], then he specifies: it was the first one, “*when Kurēnios was governing Syria*” (*Luke* 2:2).
 
-*Acts* also recalls “*the days of the registration*”: a certain [[Yehudah-de-Galil|Yəhūdāh]], from the Gālīl, had then drawn people after him (*Acts of the Apostles* 5:37). Kurēnios himself is named only once.
+*Acts* also recalls “*the days of the registration*”: a certain [[Yehudah-de-Galil|Yəhūdāh]], from the [[Galil|Gālīl]], had then drawn people after him (*Acts of the Apostles* 5:37). Kurēnios himself is named only once.
 
 ## How we know this
 

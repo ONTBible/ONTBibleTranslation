@@ -7,15 +7,15 @@
 - *v*: la *v* del inglés *very*: los dientes de arriba rozan el labio de abajo. No suena como una *b*, aunque en hebreo es la misma letra, ב, sin su punto.
 - *ř*: rodada con la punta de la lengua, «rrr», como la *rr* de «perro». Nunca se hace en la garganta.
 
-## El shém
+## El **Shém**
 
 (*Divřī* / דִּבְרִי). El nombre se relaciona quizá con **dāvāř**, la palabra.
 
 ## El abuelo del condenado
 
-En el desierto, dos hombres pelean en el campamento. Uno de ellos, cuyo padre es de Mitsřayim, pronuncia el **shém** de **YHWH**, su nombre, y maldice. Lo llevan ante Moshèh.
+En el desierto, dos hombres pelean en el campamento. Uno de ellos, cuyo padre es de [[Mitsrayim|Mitsřayim]], pronuncia el **shém** de **YHWH**, su nombre, y maldice. Lo llevan ante [[Mosheh|Moshèh]].
 
-El texto no dice cómo se llama. Nombra a su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], «*hija de Divřī, de la tribu de Dān*» (*Levítico* 24:11). A Divřī solo se lo conoce por este versículo. Sirve para situar a la familia, ya que el padre del culpable no tiene tribu en Yisřāʾél.
+El texto no dice cómo se llama. Nombra a su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], «*hija de Divřī, de la tribu de [[Dan|Dān]]*» (*Levítico* 24:11). A Divřī solo se lo conoce por este versículo. Sirve para situar a la familia, ya que el padre del culpable no tiene tribu en [[Yisraʾel|Yisřāʾél]].
 
 ## Ver también
 

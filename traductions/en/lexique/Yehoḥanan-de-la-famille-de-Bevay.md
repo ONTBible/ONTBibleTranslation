@@ -9,20 +9,19 @@
 - *ḥ*: a strong, warm *h*, breathed from deep in the throat, as when you fog up a window. The throat tightens a little, but nothing scrapes.
 - *n*: clearly sounded: say *ah*, then *n*.
 
-## The shém
+## The **Shém**
 
 (*Yəhōḥānān* / יְהוֹחָנָן) means “**YHWH** has shown his favor”. It has the same meaning as the name of his neighbor in the verse, [[Ḥananyah-de-la-famille-de-Bevay|Ḥănanyāh]]. The two names are made of the same words, in the opposite order.
 
 ## Two Yəhōḥānāns in the same affair
 
-[[Yehoḥanan-fils-d-ʾElyashiv|One]] has a room to which ʿÈzřāʾ withdraws when he leaves the house of God. ʿÈzřāʾ eats no bread and drinks no water, so deep is his mourning over the marriages with foreign women (*Ezra* 10:6). That Yəhōḥānān is the son of ʾÈlyāshīv. The other is the man of this entry: he is of the family of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], and he made one of these marriages. He is named first among his family (*Ezra* 10:28).
+[[Yehoḥanan-fils-d-ʾElyashiv|One]] has a room to which [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] withdraws when he leaves the house of God. [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] eats no bread and drinks no water, so deep is his mourning over the marriages with foreign women (*Ezra* 10:6). That Yəhōḥānān is the son of [[ʾElyashiv-pere-de-Yehoḥanan|ʾÈlyāshīv]]. The other is the man of this entry: he is of the family of [[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]], and he made one of these marriages. He is named first among his family (*Ezra* 10:28).
 
 ## The same name
 
-Nine other people bear it.
+Eight other people bear it.
 
 - [[Yehoḥanan-de-la-famille-d-ʾAmaryah|Yəhōḥānān of the family of ʾĂmařyāh]]
-- [[Yehoḥanan-archer-de-Binyamin|Yəhōḥānān, archer of Binyāmin]]
 - [[Yehoḥanan-chef-d-armee-de-Yehoshafat|Yəhōḥānān, army commander of Yəhōshāfāt]]
 - [[Yehoḥanan-fils-d-ʾElyashiv|Yəhōḥānān, son of ʾÈlyāshīv]]
 - [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān, son of Məshèlèmyāhū]]

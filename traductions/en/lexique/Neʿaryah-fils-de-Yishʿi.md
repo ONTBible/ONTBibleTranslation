@@ -9,15 +9,15 @@
 - *ř*: rolled with the tip of the tongue, “rrr”, as in Spanish, Italian or Arabic. Never the English *r*, where the tongue touches nothing.
 - *h*: at the end of the word, it is silent.
 
-## The shém
+## The **Shém**
 
 (*Nəʿařyāh* / נְעַרְיָה). The name means “servant of Yāh”. It joins *naʿař*, young man or servant, and *Yāh*, a short form of **YHWH**.
 
 ## Toward the mountain of Séʿīř
 
-Nəʿařyāh and his three brothers lead five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. They march on Séʿīř, a range of mountains east of their desert, in the land of ʾĔdōm (*1 Chronicles* 4:42).
+Nəʿařyāh and his three brothers lead five hundred men of the tribe of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]. They march on [[Seʿir|Séʿīř]], a range of mountains east of their desert, in the land of [[ʾEdom|ʾĔdōm]] (*1 Chronicles* 4:42).
 
-People of ʿĂmāléq live there, survivors of older wars. ʿĂmāléq was an old enemy: it had attacked Yisřāʾél on the way out of Mitsřayim (*Exodus* 17:8). Nəʿařyāh's troop strikes them and takes their place.
+People of [[ʿAmaleq|ʿĂmāléq]] live there, survivors of older wars. [[ʿAmaleq|ʿĂmāléq]] was an old enemy: it had attacked [[Yisraʾel|Yisřāʾél]] on the way out of [[Mitsrayim|Mitsřayim]] (*Exodus* 17:8). Nəʿařyāh's troop strikes them and takes their place.
 
 ## See also
 

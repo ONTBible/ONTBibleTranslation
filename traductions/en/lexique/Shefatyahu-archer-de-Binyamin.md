@@ -9,15 +9,15 @@
 - *h*: a real breath, as in “house”.
 - *oo*: as in “moon”.
 
-## The shém
+## The **Shém**
 
 (*Shəfatyāhū* / שְׁפַטְיָהוּ) means “Yāhū has judged”, he has given his decision. *Yāhū* is a short form of **YHWH**.
 
-## A surname with two readings
+## A byname with two readings
 
-Of the five men of Binyāmin named in the verse, he alone has a surname (*1 Chronicles* 12:6 (12:5)). But it is written in one way and read in another: *Ḥařīfī* or *Ḥařūfī*. It is perhaps the name of a family. There are in fact “*sons of Ḥāřīf*” at the return from Bāvèl (*Nehemiah* 7:24).
+Of the five men of [[Binyamin|Binyāmin]] named in the verse, he alone has a byname (*1 Chronicles* 12:6 (12:5)). But it is written in one way and read in another: *Ḥařīfī* or *Ḥařūfī*. It is perhaps the name of a family. There are in fact “*sons of [[Ḥarif|Ḥāřīf]]*” at the return from [[Bavel|Bāvèl]] (*Nehemiah* 7:24).
 
-Shəfatyāhū arrives at Tsīqəlag with [[Shemaryahu|Shəmařyāhū]], mentioned just before him.
+Shəfatyāhū arrives at [[Tsiqlag|Tsīqəlag]] with [[Shemaryahu|Shəmařyāhū]], mentioned just before him.
 
 ## The same name
 

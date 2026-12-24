@@ -9,15 +9,15 @@
 - *kh*: como la *j* de «jamón», con fuerza: el aire roza el fondo del paladar.
 - *mm*: uno se detiene un instante en la letra.
 
-## El shém
+## El **Shém**
 
-(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). El nombre significa quizá «Adar es príncipe», siendo Adar un dios. Un dios de la gente de Səfařwayim se llama también ʾAdřammèlèkh: quemaban a sus hijos para él (*2 Reyes* 17:31).
+(*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ). El nombre significa quizá «Adar es príncipe», siendo Adar un dios. Un dios de la gente de [[Sefarwayim|Səfařwayim]] se llama también [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]: quemaban a sus hijos para él (*2 Reyes* 17:31).
 
 ## Mata a su padre
 
-[[Sanḥeriv|Sanḥéřīv]] ha vuelto a Nīnəwéh después de fracasar ante Yəřūshālayim. Está postrado en la casa de Nisřokh, su dios. ʾAdřammèlèkh y su hermano [[Sarʾetser|Sařʾètsèř]] «*lo golpearon con la espada*» (*2 Reyes* 19:37).
+[[Sanḥeriv|Sanḥéřīv]] ha vuelto a [[Ninweh|Nīnəwéh]] después de fracasar ante [[Yerushalayim|Yəřūshālayim]]. Está postrado en la casa de [[Nisrokh|Nisřokh]], su dios. ʾAdřammèlèkh y su hermano [[Sarʾetser|Sařʾètsèř]] «*lo golpearon con la espada*» (*2 Reyes* 19:37).
 
-Yəshaʿyāhū lo había anunciado: ese hombre caería por la espada en su propio país (*2 Reyes* 19:7). Los dos hijos escapan al país de ʾĂřāřāt. ʾAdřammèlèkh no llega a ser **mèlèkh**: es otro hermano el que reina.
+[[Yeshaʿyahu|Yəshaʿyāhū]] lo había anunciado: ese hombre caería por la espada en su propio país (*2 Reyes* 19:7). Los dos hijos escapan al país de [[ʾArarat|ʾĂřāřāt]]. ʾAdřammèlèkh no llega a ser **mèlèkh**: es otro hermano el que reina.
 
 ## Ver también
 

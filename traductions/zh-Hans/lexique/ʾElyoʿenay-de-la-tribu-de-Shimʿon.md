@@ -1,0 +1,40 @@
+# Shimʿōn 支派的 ʾÈlyōʿénay
+
+## 读音
+
+*ʾêl-yo-ʿê-NAI*——重音在 *NAI*。
+
+- *ʾ*：在词首几乎听不见：声音干脆地一下子起来。
+- *ʿ*：喉咙收紧的位置和对着玻璃哈气时一样，但声音照样通过。这个音很饱满，有一点像被掐住。
+
+## **Shém**（名字）
+
+（*ʾÈlyōʿénay* / אֶלְיוֹעֵינַי）。这个名字是一句短短的话：“我的眼睛望着 **YHWH**”。中间的 *Yō* 是 **YHWH** 的一个简短形式。
+
+## 地方不够用的牧人
+
+[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] 支派的首领名单里，有一行七个名字，ʾÈlyōʿénay 排在最前面（*历代志上* 4:36）。这些人住在南方，靠牛羊过日子。
+
+他们的家族“*人数大大增多*”（*历代志上* 4:38）。要喂的牲口也更多了。于是在 **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]] 的时代，ʾÈlyōʿénay 和别的首领出发去找新的草场。
+
+## 同名的人
+
+另有五个人也叫这个名字。
+
+- [[ʾElyoʿenay-de-la-famille-de-Zattuʾ|Zattūʾ 家族的 ʾÈlyōʿénay]]
+- [[ʾElyoʿenay-fils-de-Bekher|ʾÈlyōʿénay，Bèkhèř 的儿子]]
+- [[ʾElyoʿenay-fils-de-Neʿaryah|ʾÈlyōʿénay，Nəʿařyāh 的儿子]]
+- [[ʾElyoʿenay-joueur-de-trompette-à-la-fête|ʾÈlyōʿénay，庆典上的吹号人]]
+- [[ʾElyoʿenay-kohen-de-la-famille-de-Pashḥur|ʾÈlyōʿénay，Pashḥūř 家族的 kohén]]
+
+## 我们从哪里知道
+
+- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
+- [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֶלְיוֹעֵינַי 条。
+- [STEPBible，*Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)，Tyndale House，剑桥。这份名单把同名的人一一分开。
+
+## Source
+
+— · אֶלְיוֹעֵינַי
+
+叫这个名字的不止一个人；编号 454 是他们共用的。

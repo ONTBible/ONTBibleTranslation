@@ -9,13 +9,13 @@
 - *h*: al final de la palabra, no se oye.
 - *yy*: uno se detiene un instante en la letra. La *y*, suave, como la *i* de «bien».
 
-## El shém
+## El **Shém**
 
 (*Tōv ʾĂdoniyyāh* / טוֹב אֲדֹנִיָּה) significa «es bueno, mi Señor **YHWH**». Es un nombre de dos palabras, cosa poco común.
 
 ## Dos vecinos en un solo nombre
 
-Es el último de los nueve Ləwiyyim que el **mèlèkh** Yəhōshāfāt envía a enseñar en Yəhūdāh (*2 Crónicas* 17:8). Justo antes de él, la lista da a [[ʾAdoniyyahu-de-la-tribu-de-Lewi|ʾĂdoniyyāhū]], y luego a [[Toviyyahu|Tōviyyāhū]]. Su propio nombre se parece a los otros dos puestos uno tras otro.
+Es el último de los nueve [[Lewi|Ləwiyyim]] que el **mèlèkh** [[Yehoshafat|Yəhōshāfāt]] envía a enseñar en [[Yehudah|Yəhūdāh]] (*2 Crónicas* 17:8). Justo antes de él, la lista da a [[ʾAdoniyyahu-de-la-tribu-de-Lewi|ʾĂdoniyyāhū]], y luego a [[Toviyyahu|Tōviyyāhū]]. Su propio nombre se parece a los otros dos puestos uno tras otro.
 
 Por eso algunos se preguntan si un copista no escribió dos veces los mismos nombres. El texto que tenemos cuenta de verdad un hombre más, y no se puede decir otra cosa.
 
