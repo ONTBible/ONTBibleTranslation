@@ -165,8 +165,8 @@ critère d'inclusion de l'ONT écarte.
 manuscrits latins au Moyen Âge== parce qu'il la refusait. Robert Bensly l'a
 retrouvé en 1875 dans un manuscrit du IXᵉ siècle d'Amiens qui avait échappé au
 couteau — mais son édition n'existe qu'en fac-similé, et son OCR est illisible.
-Le syriaque, lui, n'a jamais subi cette censure : c'est par là que la lacune se
-comblera.
+Le syriaque, lui, n'a jamais subi cette censure : depuis le 24 décembre 2026,
+le passage se lit dans `syr-ocp/`, le second témoin de ce livre (plus bas).
 
 **Et la numérotation est celle de la norme, parce qu'un numéro de verset est un
 système de renvoi.** « Ḥazon Ezra 7:120 » doit désigner la même chose ici et
@@ -185,6 +185,11 @@ tenu sur quatre ancres — 7:36, 44, 50 et 68 tombant sur 7:106, 114, 120 et 138
     clémentine 7:1-35    →  7:1-35            inchangé
     clémentine 7:36-68   →  7:106-138         décalé de +70
     clémentine 7:69      →  7:139 + 7:140     défusionné
+    clémentine 5:55      →  5:55 + 5:56       défusionné à « Et dixi »
+
+La seconde fusion a été trouvée le 24 décembre 2026, en alignant le syriaque :
+lui portait un 5:56, et la réponse d'Ezra — *« Et dixi : Rogo Domine… »* — était
+collée à la fin du 5:55 latin.
 
 Les versets 36 à 105 n'existent donc pas dans ce fichier, et c'est la vérité :
 ils manquent au témoin latin.
@@ -192,32 +197,54 @@ ils manquent au témoin latin.
 L'épreuve garde la règle qui va avec : une source qui déclare une lacune doit
 dire ce que sa numérotation en fait.
 
-## Le syriaque, et un seul manuscrit
+## Le syriaque, un manuscrit pour deux livres
 
-*Ḥazon Barukh* ne survit, entier, que dans ==un seul manuscrit== : le Codex
-Ambrosianus de Milan (B 21 inf., VIᵉ-VIIᵉ siècle), sigle `7a1`. Son hébreu est
-perdu. Le manuscrit le dit lui-même dans sa suscription, gardée au manifeste :
-*« le livre de la révélation de Baruch fils de Nériah, traduit du grec en
-syriaque »*. ==C'est un témoin de second degré==, comme le guèze et le latin.
+Le Codex Ambrosianus de Milan (B 21 inf., VIᵉ-VIIᵉ siècle), sigle `7a1`, porte
+les deux apocalypses que `syr-ocp/` contient :
 
-**La saisie est celle de l'*Online Critical Pseudepigrapha*** (`2Bar-Syr.xml`),
-publiée sous CC BY 4.0. Ken Penner, qui dirige le projet, nous a en plus
-accordé une permission écrite le 2 septembre 2026 (issue #34 de leur dépôt ;
-`context/etat-des-sources.md`). Le fichier est épinglé par commit et par
-empreinte : un amont qui change arrête l'import.
+- ==*Ḥazon Barukh*==, dont c'est le seul témoin complet. Son hébreu est perdu.
+  Le manuscrit le dit lui-même dans sa suscription, gardée au manifeste : *« le
+  livre de la révélation de Baruch fils de Nériah, traduit du grec en
+  syriaque »* ;
+- ==*Ḥazon Ezra*==, à côté du latin : les deux témoins sont côte à côte, comme
+  les deux grecs, et le syriaque porte les 70 versets que le latin a perdus.
+  Décision de l'auteur du 24 décembre 2026.
+
+==C'est un témoin de second degré==, comme le guèze et le latin.
+
+**La saisie est celle de l'*Online Critical Pseudepigrapha*** (`2Bar-Syr.xml`,
+et la version syriaque de `4Ezra.xml`, saisie par Andy Chi Kit Wong), publiée
+sous CC BY 4.0. Ken Penner, qui dirige le projet, nous a en plus accordé une
+permission écrite le 2 septembre 2026 qui nomme `2Bar-Syr.xml` (issue #34 de
+leur dépôt ; `context/etat-des-sources.md`). Chaque fichier est épinglé par
+commit et par empreinte : un amont qui change arrête l'import.
 
 **On prend le texte établi, non l'apparat.** Chaque unité du fichier porte une
 ou plusieurs leçons ; l'`option="0"` est celle que l'éditeur a retenue — le
 manuscrit presque toujours, une correction savante parfois (Dedering, Ceriani,
 Charles). L'apparat n'est pas importé.
 
-**Trois choses sont déclarées plutôt que masquées :**
+**Pour Baruch, trois choses sont déclarées plutôt que masquées :**
 
 - ==les chapitres 1 à 77 seulement==. La Lettre de Baruch (78-87) a eu sa
   propre transmission, et le fichier amont ne la porte pas ;
 - ==le verset 27:8 n'a pas de ligne==. Le manuscrit n'y porte que des blancs, et
   l'édition garde le numéro ; le manifeste le nomme (`versets_sans_texte`) ;
 - ==la suscription n'est pas un verset==. Elle va au manifeste, où elle se lit.
+
+**Pour Ezra, la numérotation est celle du latin**, la moderne, pour qu'un renvoi
+désigne le même verset dans les deux témoins. Trois écarts de l'amont y sont
+ramenés, chacun vérifié contre la traduction anglaise que l'OCP publie à côté :
+
+    second 10:4      →  10:44            un chiffre perdu : « la femme que tu
+                                          as vue, c'est Sion » est 10:44
+    7:139            →  7:139 + 7:140    défusionné à « ܘܐܠܐ ܠܐ ܡܫܬܚܪ »,
+                                          « sinon, il ne resterait »
+    14:11-12         absents              le syriaque ne les porte pas
+
+Les deux témoins ont ainsi les mêmes numéros, à deux exceptions près, et elles
+sont dans les manuscrits : 7:36-105 n'est que syriaque, 14:11-12 n'est que
+latin.
 
 **Le syriaque s'écrit de droite à gauche**, et la liseuse le sait déjà
 (`Temoins.swift` range `syr` avec l'hébreu). Il lui faut une police qui porte
@@ -474,7 +501,7 @@ reprise — seulement le lemme.
     ./scripts/importer-le-gueze-de-chanokh.py
     ./scripts/importer-le-latin-de-ḥazon-ezra.py
     ./scripts/importer-l-apparat-du-sblgnt.py
-    ./scripts/importer-le-syriaque-de-chazon-barukh.py
+    ./scripts/importer-le-syriaque-de-l-ambrosianus.py
     ./scripts/eprouver-les-sources.py
 
 Les trois premiers écrivent chacun leur part de `MANIFEST.json` **sans toucher à
