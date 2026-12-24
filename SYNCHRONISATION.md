@@ -14043,3 +14043,33 @@ langue courante. Une langue de plus de 2 Mo gzippés n'embarque que son index.
 | `ONTBibleWebapp` | `corpus-publie.py` publie `shemot/` et `shemot/<langue>/` avec empreintes, écrit les cartes `shemot` et `shemot.languages`, garde `fichiers.shemot`, et laisse `SCHEMA_DU_MANIFESTE` à 2. Le site compile toujours `shemot.json` entier |
 | `ONTBibleTranslation` | les fiches traduites gardent la clé française, et `## Source` et `## Formes` en français ; les renvois restent dans la langue de la fiche |
 | Pinkha | lit le manifeste de `/corpus/` : deux cartes facultatives de plus, rien de retiré |
+
+## 24 décembre 2026 — l'ordre des ḥuqqot est celui que déclare l'introduction
+
+Gloire lit maintenant les ḥuqqot sur son téléphone. Il y a vu deux défauts :
+
+- la feuille d'introduction montrait au lecteur une table de noms de fichiers ;
+- l'app rangeait les ḥuqqot par ordre alphabétique, et non dans l'ordre déclaré.
+
+**Le texte.** La table d'ordre de l'introduction devient une liste numérotée.
+Chaque item commence par le titre exact d'une ḥuqqah, tel que l'écrit sa
+ligne `# `, puis dit ce qu'elle ajoute.
+
+**Le pipeline (ONTBibleApp #917, issue #916).** Le rang d'une ḥuqqah est la
+position de l'item qui commence par son titre, dans la première liste
+numérotée de l'introduction.
+
+- La comparaison se fait sur le texte brut, balisage compris, par préfixe et à
+  une frontière de mot ; le plus long titre l'emporte.
+- L'introduction garde le rang 0.
+- Une ḥuqqah que la liste ne nomme pas passe à la fin, par ordre alphabétique.
+- Le rapport signale ces ḥuqqot et les items orphelins, dans la section
+  « Chuqqot et liste d'ordre en désaccord ».
+
+> ==Le titre d'une ḥuqqah et sa ligne dans la liste d'ordre changent ensemble.==
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleApp` | fait (#917). L'ordre atteint les lecteurs au prochain paquet construit avec le pipeline de `device` |
+| `ONTBibleWebapp` | rien : le site reçoit `chuqqot.json` déjà trié |
+| `ONTBibleTranslation` | qui retouche le titre d'une ḥuqqah retouche la même ligne de la liste d'ordre ; sinon la ḥuqqah passe en fin de liste, et le rapport le dit |
