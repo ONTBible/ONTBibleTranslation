@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Tout ce qui touche au roi peut porter ce mot. L'adjectif (*basilikos* / βασιλικός) se dit de la route du roi, de ses amis, de ses dettes.
+Tout ce qui touche au roi peut porter ce mot. L'adjectif (*basilikos* / βασιλικός) se dit de la route du roi, de ses amis, des dettes que l'on a envers lui.
 
 Un homme vient trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour son fils malade à [[Kefar-Naḥum|Kəfař-Naḥūm]]. C'est « *un certain* basilikos » (*Jean* 4:46), quelqu'un ==au service du roi==. Le texte ne dit ni son nom, ni sa charge.
 

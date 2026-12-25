@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-Un arbuste d'épines, une ronce. Personne n'y cherche du raisin, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *on ne vendange pas non plus de grappe sur une* batos » (*Luc* 6:44).
+Un arbuste d'épines, une ronce. Personne n'y cherche du raisin, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *on ne vendange pas non plus de grappe sur une* batou » (*Luc* 6:44).
 
-C'est pourtant là que [[Mosheh|Moshèh]] voit le feu. Un **malʾākh** lui apparaît au désert du mont [[Sinai|Sīnay]], « *dans la flamme de feu d'une* batos » (*Actes* 7:30). L'hébreu de ce récit dit *sənèh*, le buisson (*Exode* 3:2), et la Septante, la traduction grecque de la Bible hébraïque, le rend déjà par (*batos* / βάτος).
+C'est pourtant là que [[Mosheh|Moshèh]] voit le feu. Un **malʾākh** lui apparaît au désert du mont [[Sinai|Sīnay]], « *dans la flamme de feu d'une* batou » (*Actes* 7:30). L'hébreu de ce récit dit *sənèh*, le buisson (*Exode* 3:2), et la Septante, la traduction grecque de la Bible hébraïque, le rend déjà par (*batos* / βάτος).
 
-==La ronce a même servi d'adresse.== Pour renvoyer à ce passage du livre de [[Mosheh|Moshèh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit simplement « *à la* batos » (*Marc* 12:26).
+==La ronce a même servi d'adresse.== Pour renvoyer à ce passage du livre de [[Mosheh|Moshèh]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit simplement « *à la* batou » (*Marc* 12:26).
 
-Un autre mot s'écrit de la même façon : une mesure pour les liquides. Un débiteur doit « *cent* batoi *d'huile* » (*Luc* 16:6).
+Un autre mot s'écrit de la même façon : une mesure pour les liquides. Un débiteur doit « *cent* batous *d'huile* » (*Luc* 16:6).
 
 ## D'où nous le savons
 

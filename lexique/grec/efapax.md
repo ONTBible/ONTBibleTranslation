@@ -12,7 +12,7 @@ La lettre aux Hébreux l'emploie trois fois, et le contraste lui donne sa force.
 
 ### Tous à la fois
 
-Le mot a un autre sens : « en une seule fois », ensemble. L'Oint ressuscité « *est apparu à plus de cinq cents frères* efapax » (*1 Corinthiens* 15:6). Ici, rien n'interdit que la chose se répète. Il est question du nombre de gens présents au même moment.
+Le mot a un autre sens : « en une seule fois », ensemble. L'Oint ressuscité « *est apparu à plus de cinq cents frères* efapax » (*1 Corinthiens* 15:6). Ces gens étaient là au même moment.
 
 ## D'où nous le savons
 

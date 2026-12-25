@@ -11,7 +11,7 @@
 
 ### Être sans force
 
-« *Seigneur, voici, celui que tu aimes* asthenei » (*Jean* 11:3). Deux sœurs font porter ce message au sujet de leur frère [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]]. (*Astheneō* / ἀσθενέω), c'est être sans force, et souvent, comme ici, être malade. Ceux qu'on dépose sur les places pour qu'ils touchent le manteau de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont *hoi asthenountes*, « ceux qui sont sans force » (*Marc* 6:56).
+« *Seigneur, voici, celui que tu aimes* asthenei » (*Jean* 11:3). Deux sœurs font porter ce message au sujet de leur frère [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]]. (*Astheneō* / ἀσθενέω), c'est être sans force, et souvent, comme ici, être malade. Ceux qu'on dépose sur les places pour qu'ils touchent au moins la frange du manteau de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont *hoi asthenountes*, « ceux qui sont sans force » (*Marc* 6:56).
 
 ### L'hébreu trébuche
 
@@ -19,7 +19,7 @@ La Septante, la traduction grecque de la Bible hébraïque, emploie le verbe en 
 
 ### Faible dans la confiance
 
-Le verbe sert aussi hors du corps. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Accueillez l'*asthenounta *dans la confiance* » (*Romains* 14:1). Celui-là ne mange que des légumes, l'autre mange de tout. À l'inverse, [[ʾAvraham|ʾAvřāhām]] à cent ans regarde son corps déjà comme mort, « *n'ayant pas* asthenēsas *dans la confiance* » (*Romains* 4:19).
+Le verbe sert aussi hors du corps. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Accueillez l'*asthenounta *dans la confiance* » (*Romains* 14:1). Celui-là ne mange que des légumes, l'autre mange de tout. À l'inverse, [[ʾAvraham|ʾAvřāhām]] à cent ans environ regarde son corps déjà comme mort, « *non* asthenēsas *dans la confiance* » (*Romains* 4:19), sans y avoir faibli.
 
 Et quand [[Shaʾul-de-Tarsos|Shāʾūl]] énumère ce qui pèse sur lui, il demande : « *Qui* asthenei, *et je n'*asthenō *pas ?* » (*2 Corinthiens* 11:29).
 

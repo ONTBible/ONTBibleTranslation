@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-Ce qu'on roule en soi sans le dire, voilà une (*enthumēsis* / ἐνθύμησις). Deux fois, dans *Matthieu*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] voit celles de gens qui le jugent, et c'est à elles qu'il répond (*Matthieu* 9:4 ; 12:25).
+Ce qu'on roule en soi sans le dire, voilà une (*enthumēsis* / ἐνθύμησις). Deux fois, dans *Matthieu*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] connaît celles de gens qui le jugent, et c'est à elles qu'il répond (*Matthieu* 9:4 ; 12:25).
 
-À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] donne au mot un autre tour. La divinité, dit-il, ne ressemble pas à de l'or, de l'argent ou de la pierre, « *gravure de l'art et de* l'enthumēseōs *d'un homme* » (*Actes* 17:29). C'est ici l'idée que l'artisan a en tête avant que sa main la grave. ==Une statue sort d'abord d'une pensée.==
+À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] donne au mot un autre tour. Il ne faut pas croire, dit-il, que la divinité ressemble à de l'or, à de l'argent ou à de la pierre, « *gravure de l'art et de* l'enthumēseōs *d'un homme* » (*Actes* 17:29). C'est ici l'idée que l'artisan a en tête avant que sa main la grave.
 
-La lettre aux Hébreux dit enfin que le **dāvāř** d'**ʾĔlohīm** est vivant, et qu'il juge « *les* enthumēseōn *et les* ennoiōn *du* **lév** » (*Hébreux* 4:12). Les deux mots sont proches. On a proposé de les distinguer : l'*ennoia* serait plutôt l'idée claire, l'*enthumēsis* ce que l'on ressent. Le verset n'en dit pas plus.
+La lettre aux Hébreux dit enfin que le **dāvāř** d'**ʾĔlohīm** est vivant, et qu'il sait juger « *les* enthumēseōn *et les* ennoiōn *du* **lév** » (*Hébreux* 4:12). Les deux mots sont proches. On a proposé de les distinguer : l'*ennoia* serait plutôt l'idée claire, l'*enthumēsis* ce que l'on ressent. Le verset n'en dit pas plus.
 
 ## D'où nous le savons
 

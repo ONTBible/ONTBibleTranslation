@@ -14,7 +14,7 @@ On creuse une tranchée et l'on rejette la terre ; on déterre une plante, un mo
 
 À [[Kefar-Naḥum|Kəfař-Naḥūm]], quatre hommes portent un paralysé, et la foule bouche l'entrée. Ils découvrent le toit, « *et,* exoruxantes, *ils descendent le grabat où le paralysé était couché* » (*Marc* 2:4). Le verbe dit comment ils font : ils creusent.
 
-Les Grecs avaient aussi cet emploi terrible : ==arracher les yeux==. [[Shaʾul-de-Tarsos|Shāʾūl]] le retourne en preuve d'affection. Il rappelle aux Galates l'accueil qu'ils lui ont fait quand il était malade : « *si cela avait été possible, vos yeux,* exoruxantes, *vous me les auriez donnés* » (*Galates* 4:15). Certains en concluent qu'il souffrait des yeux ; le texte ne le dit pas.
+Les Grecs avaient aussi cet emploi terrible : ==arracher les yeux==. [[Shaʾul-de-Tarsos|Shāʾūl]] le retourne en preuve d'affection. Il rappelle aux Galates l'accueil qu'ils lui ont fait quand il était malade : « *si cela avait été possible, vos yeux,* exoruxantes, *vous me les auriez donnés* » (*Galates* 4:15). Le texte ne dit pas que ses propres yeux étaient malades.
 
 ## D'où nous le savons
 

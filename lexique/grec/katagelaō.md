@@ -10,7 +10,7 @@
 
 On peut rire avec quelqu'un. (*katagelaō* / καταγελάω), c'est rire contre lui : *gelaō*, « rire », et *kata*, qui dirige le rire sur une personne.
 
-Le Nouveau Testament n'a qu'une scène pour ce mot, racontée trois fois. La fille d'un chef de synagogue vient de mourir. Dans la maison, on pleure, on fait du bruit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre et dit : « *l'enfant n'est pas morte, elle dort* ». « *Et ils* kategelōn *de lui* » (*Marc* 5:40). La forme du verbe montre un rire qui dure.
+Le Nouveau Testament n'a qu'une scène pour ce mot, racontée trois fois. La fille d'un chef de synagogue vient de mourir. Dans la maison, on pleure, on fait du bruit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre et dit : « *l'enfant n'est pas morte, elle dort* » (*Marc* 5:39). « *Et ils* kategelōn *de lui* » (*Marc* 5:40). La forme du verbe montre un rire qui dure.
 
 *Luc* donne la raison des rieurs : « *sachant qu'elle était morte* » (*Luc* 8:53). *Matthieu* place le rire au même endroit, juste après la parole sur le sommeil (*Matthieu* 9:24).
 

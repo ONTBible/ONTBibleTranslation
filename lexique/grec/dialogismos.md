@@ -17,7 +17,7 @@ On pose les recettes d'un côté, les dépenses de l'autre, et l'on calcule. Le 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, neuf emplois sur onze répondent à (*maḥăshāvāh* / מַחֲשָׁבָה | *dialogismos* / διαλογισμός). Le mot hébreu dit une pensée qui prépare quelque chose : un dessein, parfois un complot.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume où l'hébreu a ce mot : « **YHWH** *connaît les* dialogismoi *des sages : ils sont vains* » (*1 Corinthiens* 3:20). L'hébreu disait : les desseins de l'**ʾādām** (*Psaumes* 94:11).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume où l'hébreu a ce mot : « **YHWH** *connaît les* dialogismous *des sages : ils sont vains* » (*1 Corinthiens* 3:20). L'hébreu disait : les desseins de l'**ʾādām** (*Psaumes* 94:11).
 
 ### Dans le **lév**
 
@@ -25,7 +25,7 @@ Ces pensées ont un lieu. « *Du* **lév** *sortent des* dialogismoi *mauvais*�
 
 Le mot peut dire un doute. Aux disciples effrayés, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande pourquoi des *dialogismoi* montent dans leur **lév** (*Luc* 24:38).
 
-Il peut dire aussi une dispute. Un *dialogismos* entre chez les disciples : lequel d'entre eux serait le plus grand (*Luc* 9:46) ? Et quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Faites tout sans murmures ni* dialogismoi » (*Philippiens* 2:14), on peut entendre des hésitations ou des contestations.
+Il peut dire aussi une dispute. Un *dialogismos* entre chez les disciples : lequel d'entre eux serait le plus grand (*Luc* 9:46) ? Et quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Faites tout sans murmures ni* dialogismōn » (*Philippiens* 2:14), on peut entendre des hésitations ou des contestations.
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@ On peut tenir quelque chose en soi, par exemple une colère contre quelqu'un. [[
 
 On peut aussi être soi-même tenu. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Galates : « *Tenez donc bon, et ne soyez pas de nouveau* enekhesthe *sous un joug d'esclavage* » (*Galates* 5:1).
 
-Chez *Luc*, des scribes et des *Pəřūshīm* se mettent à « *terriblement* enekhein » contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 11:53). Est-ce lui en vouloir, ou le presser de près ? Les deux sens existent. La suite parle de questions sur toutes sortes de sujets.
+Chez *Luc*, des scribes et des [[Farisaioi|Pəřūshīm]] se mettent à « *terriblement* enekhein » contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 11:53). Est-ce lui en vouloir, ou le presser de près ? Les deux sens existent. La suite parle de questions sur toutes sortes de sujets.
 
 ## D'où nous le savons
 

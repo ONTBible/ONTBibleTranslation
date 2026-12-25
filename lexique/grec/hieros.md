@@ -22,11 +22,11 @@ Une phrase de [[Shaʾul-de-Tarsos|Shāʾūl]] montre le passage d'un sens à l'a
 
 ### Des lettres
 
-Comme simple adjectif, on ne le trouve qu'une fois. On rappelle à [[Timoteos|Timotheos]] que depuis sa petite enfance il connaît « *les* hiera *lettres* » (*2 Timothée* 3:15). L'expression est grecque : elle nommait ailleurs les hiéroglyphes.
+Comme simple adjectif, on ne le trouve qu'une fois. On rappelle à [[Timoteos|Timotheos]] que depuis sa petite enfance il connaît des « hiera grammata », des lettres consacrées (*2 Timothée* 3:15) : les Écritures. L'expression existait déjà en grec, où elle a nommé aussi les hiéroglyphes.
 
 ### L'autre mot
 
-Le grec avait aussi *hagios*. C'est lui, et non *hieros*, que la Septante, la traduction grecque de la Bible hébraïque, a pris pour rendre **qādōsh**. Dans les livres traduits de l'hébreu, *hieros* n'a que quelques emplois. Les textes parlent donc d'une **Řūaḥ** *hagia* ou d'un peuple *hagios*, et laissent *hieros* au Temple.
+Le grec avait aussi *hagios*. C'est lui, et non *hieros*, que la Septante, la traduction grecque de la Bible hébraïque, a pris pour rendre **qādōsh**. Dans les livres traduits de l'hébreu, *hieros* n'a que quelques emplois. Le Nouveau Testament suit : il dit *pneuma hagion* pour la **Řūaḥ ha-Qodèsh**, et garde surtout *hieros* pour le Temple.
 
 ## D'où nous le savons
 

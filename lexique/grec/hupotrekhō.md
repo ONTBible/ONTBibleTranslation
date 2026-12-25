@@ -11,9 +11,9 @@
 
 ## Ce que le mot dit
 
-On court se mettre dessous : sous le bras levé d'un adversaire, à portée de son javelot, à l'abri. C'est (*hupotrekhō* / ὑποτρέχω), de *hupo*, « sous », et *trekhō*, « courir ».
+On court se mettre dessous : sous la lance d'un adversaire, à portée de son javelot, à l'abri. C'est (*hupotrekhō* / ὑποτρέχω), de *hupo*, « sous », et *trekhō*, « courir ».
 
-Les marins l'emploient pour un bateau qui passe ==du côté abrité d'une île==. Celui qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'être emporté par le vent, sans pouvoir lui tenir tête. Alors, « hupodramontes *une petite île appelée* Kauda, *nous avons pu à grand-peine nous rendre maîtres de la barque* » (*Actes* 27:16).
+Les marins l'emploient pour un bateau qui passe ==du côté abrité d'une île==. Celui qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'être emporté par le vent, sans pouvoir lui tenir tête. Alors, « hupodramontes *une petite île appelée* [[Kauda]], *nous avons pu à grand-peine nous rendre maîtres de la barque* » (*Actes* 27:16).
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@ Celui qui passe un gué se mouille le genou ; une éponge s'imbibe ; le Nil déb
 
 ### Faire pleuvoir
 
-Le verbe sert aussi pour la pluie : cinq des sept emplois de la *Bəřīth Ḥădāshāh*. Dans la Septante, la traduction grecque de la Bible hébraïque, 11 emplois sur les 15 comparés rendent (*māṭař* / מָטַר | *brekhō* / βρέχω), « pleuvoir ». En français, il pleut, et personne n'agit. ==Ici, quelqu'un peut envoyer la pluie== : le Père « brekhei *sur des* **tsaddīqīm** *et sur des injustes* » (*Matthieu* 5:45).
+Le verbe sert aussi pour la pluie : cinq des sept emplois de la *Bəřīth Ḥădāshāh*. Dans la Septante, la traduction grecque de la Bible hébraïque, 11 emplois sur les 15 comparés rendent (*mātař* / מָטַר | *brekhō* / βρέχω), « pleuvoir ». En français, il pleut, et personne n'agit. ==Ici, quelqu'un peut envoyer la pluie== : le Père « brekhei *sur des* **tsaddīqīm** *et sur des injustes* » (*Matthieu* 5:45).
 
 Ce qui tombe n'est pas toujours de l'eau. Le jour où [[Lot|Lōt]] sortit de [[Sedom|Sədom]], « *il fit pleuvoir du feu et du soufre depuis le* **shāmayim** » (*Luc* 17:29).
 

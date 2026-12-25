@@ -12,7 +12,7 @@
 
 Le grec monte trois marches : *mala*, « très » ; *mallon*, « plus » ; (*malista* / μάλιστα), « le plus ». Après *malista*, il n'y a plus rien au-dessus. On le rend d'ordinaire par « surtout ».
 
-À [[Miletos|Milētos]], les anciens d'[[Efesos]] pleurent au cou de [[Shaʾul-de-Tarsos|Shāʾūl]], « *affligés* malista *de la parole qu'il avait dite, qu'ils ne verraient plus son visage* » (*Actes* 20:38). Tout le départ leur fait mal, et cela plus que le reste.
+À [[Miletos|Milētos]], les anciens d'[[Efesos]] pleurent au cou de [[Shaʾul-de-Tarsos|Shāʾūl]], « *affligés* malista *de la parole qu'il avait dite, qu'ils ne verraient plus son visage* » (*Actes* 20:38).
 
 ### Mettre en avant sans exclure
 

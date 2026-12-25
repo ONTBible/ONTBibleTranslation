@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Une étoffe sans pli, une intention sans arrière-pensée : l'(*haplotēs* / ἁπλότης) est la qualité de ce qui est *haplous*, simple. Chez quelqu'un, c'est la franchise. Une seule chose est voulue, et elle se voit.
+Une intention sans arrière-pensée : l'(*haplotēs* / ἁπλότης) est la qualité de ce qui est *haplous*, simple, par opposition à ce qui est double. Chez quelqu'un, c'est la franchise, la droiture.
 
 Aux esclaves, il est demandé d'obéir « *dans* l'haplotēs *du* **lév** », et non pour être vus (*Colossiens* 3:22). [[Shaʾul-de-Tarsos|Shāʾūl]] craint que les pensées des Corinthiens ne se gâtent et ne s'écartent « *de* l'haplotēs […] *envers l'Oint* » (*2 Corinthiens* 11:3).
 
-Le mot prend un autre visage quand on donne. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que la joie et la pauvreté profonde de ceux de [[Makedonia]] ont débordé dans la « *richesse de leur* haplotēs » (*2 Corinthiens* 8:2). On traduit alors « générosité » : ==celui qui donne n'a pas d'autre idée en tête==. Dans *Romains* 12:8, « *celui qui partage, dans* l'haplotēs », les deux sens sont possibles.
+Le mot prend un autre visage quand on donne. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que la joie et la pauvreté profonde de ceux de [[Makedonia]] ont débordé dans la « *richesse de leur* haplotēs » (*2 Corinthiens* 8:2). On traduit alors « générosité » : ==la franchise passe dans la main qui donne==. Dans *Romains* 12:8, « *celui qui partage, dans* l'haplotēs », les deux sens sont possibles.
 
 ## D'où nous le savons
 

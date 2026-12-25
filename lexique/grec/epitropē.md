@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] raconte sa route vers [[Dammeseq|Dammèsèq]] au roi [[Agrippas]]. Il allait y poursuivre les disciples, et il n'y allait pas de lui-même : il marchait « *avec l'autorité et* l'epitropē *des chefs des* **kohănīm** » (*Actes* 26:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] raconte sa route vers [[Dammeseq|Dammèsèq]] au roi [[Agrippas]]. Il allait y poursuivre les disciples, et il n'y allait pas de lui-même : il marchait « *avec l'autorité et* l'epitropēs *des chefs des* **kohănīm** » (*Actes* 26:12).
 
 L'(*epitropē* / ἐπιτροπή) est le pouvoir de décider qu'on a reçu d'un autre. Les Grecs emploient le mot quand on remet un procès à un arbitre, ou quand un envoyé part négocier avec pleins pouvoirs. C'est le nom tiré d'*epitrepō*, laisser une affaire à quelqu'un.
 

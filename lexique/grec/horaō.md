@@ -17,7 +17,7 @@ Avec 476 emplois, c'est un des grands verbes de ces textes. Au présent, il est 
 
 ### Voir, comprendre, prendre garde
 
-On voit une étoile (*Matthieu* 2:2), un ami. On voit aussi ce qui ne se voit pas avec les yeux. Des gens apportent un paralysé, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « idōn *leur confiance* », « voyant leur confiance », lui parle (*Matthieu* 9:2).
+On voit une étoile (*Matthieu* 2:2). On voit aussi ce qui ne se voit pas avec les yeux. Des gens apportent un paralysé, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « idōn *leur confiance* », « voyant leur confiance », lui parle (*Matthieu* 9:2).
 
 À l'impératif, le verbe avertit : « Hora, *n'en dis rien à personne* » (*Matthieu* 8:4). Il peut aussi renvoyer quelqu'un à ses affaires. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] avoue avoir livré un sang innocent. On lui répond : « *Que nous importe ? À toi de voir* » (*Matthieu* 27:4).
 

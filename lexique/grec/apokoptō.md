@@ -6,13 +6,13 @@
 
 ## Ce que le mot dit
 
-Un seul coup, et le morceau tombe. (*apokoptō* / ἀποκόπτω), c'est trancher net : une main, un bourgeon, une corde. Le grec le dit aussi d'une voix coupée ou d'une phrase arrêtée court.
+On coupe, et le morceau se détache. (*apokoptō* / ἀποκόπτω), c'est trancher : une main, un bourgeon, une corde. Le grec le dit aussi d'une voix coupée ou d'une phrase arrêtée court.
 
 « *Si ta main te fait tomber,* apokopson*-la* » (*Marc* 9:43) : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit de la main, puis du pied. Dans *Jean*, [[Kefaʾ|Kéfāʾ]] tire une épée, frappe le serviteur du **kohén gādōl** et lui tranche l'oreille droite (*Jean* 18:10). L'homme s'appelle [[Malkhos]].
 
 Sur un navire pris dans la tempête, des soldats coupent les cordes du canot et le laissent tomber (*Actes* 27:32).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert enfin contre ceux qui poussent les Galates à la **mīlāh** : « *qu'ils* apokopsontai *donc, ceux qui vous bouleversent !* » (*Galates* 5:12). Sous cette forme, le verbe se disait de l'homme qui se fait eunuque.
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert enfin contre ceux qui poussent les Galates à la **mīlāh** : « *si seulement ils* apokopsontai *aussi, ceux qui vous bouleversent !* » (*Galates* 5:12). Sous cette forme, le verbe se disait de l'homme qui se fait eunuque.
 
 ## D'où nous le savons
 

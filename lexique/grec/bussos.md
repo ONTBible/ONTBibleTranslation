@@ -13,7 +13,7 @@ Le lin le plus fin, et la toile qu'on en tisse : (*bussos* / βύσσος). Le m
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 31 emplois sur les 32 comparés rendent pourtant un autre mot : (*shésh* / שֵׁשׁ | *bussos* / βύσσος). C'est ==le lin de la Demeure==, celui du voile où l'on figure des **kəřūv** (*Exode* 26:31).
 
-Dans une parabole, un homme riche en fait son habit ordinaire : il « *s'habillait de pourpre et de* bussos » (*Luc* 16:19). Un pauvre couvert d'ulcères est couché à son portail.
+Dans une parabole, un homme riche en fait son habit ordinaire : il « *s'habillait de pourpre et de* busson » (*Luc* 16:19). Un pauvre couvert d'ulcères est couché à son portail.
 
 ## D'où nous le savons
 

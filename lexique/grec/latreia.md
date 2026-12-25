@@ -10,9 +10,9 @@
 
 « *Qu'est-ce que ce service pour vous ?* » demanderont les enfants devant la Pâque (*Exode* 12:26). L'hébreu dit *ʿăvodāh*, le service, le travail. La Septante, la traduction grecque de la Bible hébraïque, écrit là (*latreia* / λατρεία).
 
-Chez les Grecs, c'est d'abord la condition de celui qu'on embauche et qui travaille pour un autre, puis le service rendu aux dieux. Dans nos cinq emplois, ==il s'agit toujours du service rendu à **ʾĔlohīm**==. Les **kohănīm** entrent dans la première tente « *pour accomplir les* latreias » (*Hébreux* 9:6). [[Shaʾul-de-Tarsos|Shāʾūl]] compte la *latreia* parmi ce qui appartient à [[Yisraʾel|Yisřāʾél]] (*Romains* 9:4).
+Chez les Grecs, c'est d'abord la condition de celui qu'on embauche et qui travaille pour un autre, puis le service rendu aux dieux. Dans nos cinq emplois, ==il s'agit toujours du service rendu à **ʾĔlohīm**==. Les **kohănīm** entrent dans la première tente « *en accomplissant les* latreias » (*Hébreux* 9:6). [[Shaʾul-de-Tarsos|Shāʾūl]] compte la *latreia* parmi ce qui appartient à [[Yisraʾel|Yisřāʾél]] (*Romains* 9:4).
 
-Il demande aussi aux gens de [[Rome|Rōmē]] d'offrir leurs corps en offrande vivante : « *c'est votre* latreia *raisonnable* » (*Romains* 12:1).
+Il demande aussi aux gens de [[Rome|Rōmē]] d'offrir leurs corps en offrande vivante : c'est « *votre* latreia *raisonnable* » (*Romains* 12:1).
 
 Le mot peut couvrir le pire : « *quiconque vous tuera pensera offrir une* latreian *à* **ʾĔlohīm** » (*Jean* 16:2).
 

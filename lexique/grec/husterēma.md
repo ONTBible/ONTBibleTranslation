@@ -15,7 +15,7 @@ Il y a ce qu'il faudrait avoir et ce qu'on a. L'écart entre les deux est l'(*hu
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'oppose au surplus quand il demande une aide pour d'autres communautés : « *votre surplus pour leur* husterēma, *afin que leur surplus aussi soit pour votre* husterēma, *afin qu'il y ait égalité* » (*2 Corinthiens* 8:14).
 
-Le manque se comble. Trois hommes venus de [[Korinthos]] l'ont fait : « *votre* husterēma, *eux l'ont rempli* » (*1 Corinthiens* 16:17). Leur présence compense l'absence des autres. [[Shaʾul-de-Tarsos|Shāʾūl]] dit aussi qu'il complète dans son **bāsāř** « *les* husterēmata *des détresses de l'Oint* », pour son corps, le **qāhāl** (*Colossiens* 1:24). La phrase est difficile, et l'on discute de ce qui pouvait manquer.
+Le manque se comble. Trois hommes venus de [[Korinthos]] l'ont fait : « *votre* husterēma, *eux l'ont rempli* » (*1 Corinthiens* 16:17). Leur présence compense l'absence des autres. [[Shaʾul-de-Tarsos|Shāʾūl]] dit aussi qu'il complète dans son **bāsāř** « *les* husterēmata *des détresses de l'Oint* », pour le corps de l'Oint, le **qāhāl** (*Colossiens* 1:24). La phrase est difficile, et l'on discute de ce qui pouvait manquer.
 
 Une veuve, enfin, jette dans le tronc non pas un surplus, mais de son *husterēma*, « *toute la vie qu'elle avait* », c'est-à-dire de quoi vivre (*Luc* 21:4).
 

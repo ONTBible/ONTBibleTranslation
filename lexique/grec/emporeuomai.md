@@ -12,7 +12,7 @@ Le marchand grec est d'abord un homme en route. (*Emporeuomai* / ἐμπορεύ
 
 *Jacques* fait parler des gens qui ont tout prévu : « *Aujourd'hui ou demain nous irons dans telle ville, nous y passerons un an, nous* emporeusometha *et nous gagnerons de l'argent* » (*Jacques* 4:13). La route, le séjour, le commerce, le gain : tout le sens du mot est déplié dans la phrase. Le verset suivant leur répond qu'ils ne savent pas de quoi demain sera fait.
 
-Quand le verbe a une personne pour objet, il tourne mal. La marchandise, c'est elle. La deuxième lettre de [[Kefaʾ|Kéfāʾ]] dit de faux enseignants : « *par cupidité, avec des paroles fabriquées, ils* emporeusontai *de vous* » (*2 Pierre* 2:3). Ils feront commerce de vous, ou vous exploiteront.
+Quand le verbe a une personne pour objet, il tourne mal : on tire profit d'elle, on la trompe. La deuxième lettre de [[Kefaʾ|Kéfāʾ]] dit de faux enseignants : « *par cupidité, avec des paroles fabriquées, ils* emporeusontai *de vous* » (*2 Pierre* 2:3). Ils feront commerce de vous, ou vous exploiteront.
 
 ## D'où nous le savons
 

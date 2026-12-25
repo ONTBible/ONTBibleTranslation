@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une écorce parfumée : (*kinnamōmon* / κιννάμωμον), la cannelle, ou une plante voisine, la casse. Les Grecs avaient pris le mot aux Phéniciens, et l'hébreu dit presque pareil : *qinnāmōn*. Ils parlaient aussi d'un oiseau fabuleux qui faisait son nid avec ces brindilles.
+Une épice parfumée : (*kinnamōmon* / κιννάμωμον), la cannelle. Un dictionnaire précise : une sorte supérieure de casse. Les Grecs avaient pris le mot aux Phéniciens, et l'hébreu dit presque pareil : *qinnāmōn*. Ils parlaient aussi d'un oiseau fabuleux qui faisait son nid avec des brindilles de cannelle.
 
 La Septante, la traduction grecque de la Bible hébraïque, met *kinnamōmon* dans le jardin du *Cantique* (*Cantique* 4:14).
 

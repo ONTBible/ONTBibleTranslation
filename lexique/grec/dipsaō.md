@@ -10,7 +10,7 @@
 
 La gorge est sèche, et tout le corps réclame de l'eau. Le grec dit (*dipsaō* / διψάω) de l'homme qui a soif, et aussi du sol desséché ou d'un arbre. Dans la Septante, la traduction grecque de la Bible hébraïque, huit des onze emplois comparés répondent à (*tsāméʾ* / צָמֵא | *dipsaō* / διψάω), « avoir soif », « assoiffé ».
 
-C'est d'abord une soif qu'on peut soulager. « Edipsēsa, *et vous m'avez donné à boire* » (*Matthieu* 25:35). Même pour l'ennemi : « *s'il* dipsa, *donne-lui à boire* » (*Romains* 12:20), une phrase reprise de *Proverbes* 25:21.
+C'est la soif du corps, celle qu'un autre peut soulager. « Edipsēsa, *et vous m'avez donné à boire* » (*Matthieu* 25:35). Même pour l'ennemi : « *s'il* dipsa, *donne-lui à boire* » (*Romains* 12:20), une phrase reprise de *Proverbes* 25:21.
 
 ### Avoir soif de la tsədāqāh
 

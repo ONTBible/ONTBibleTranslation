@@ -10,7 +10,7 @@
 
 À force de refaire un geste, on s'y habitue. (*ethizō* / ἐθίζω) veut dire accoutumer, donner une habitude ; il vient d'*ethos*, la coutume.
 
-Son seul emploi est une forme passive, *to eithismenon* : « ce qui est devenu habituel ». Les parents de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'amènent au Temple « *pour faire à son sujet selon l'*eithismenon *de la* Tōřāh » (*Luc* 2:27). Un peu plus haut, le récit parle de l'enfant présenté au Seigneur et d'une paire d'oiseaux offerte. ==La règle écrite est devenue ce que l'on fait d'habitude.==
+Son seul emploi est une forme passive, *to eithismenon* : « ce qui est devenu habituel ». Les parents de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'amènent au Temple « *pour faire à son sujet selon l'*eithismenon *de la* Tōřāh » (*Luc* 2:27). Un peu plus haut, le récit parle de l'enfant présenté au Seigneur et de deux oiseaux à offrir, comme l'écrit la *Tōřāh*.
 
 ## D'où nous le savons
 

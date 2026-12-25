@@ -6,15 +6,13 @@
 
 ## Ce que le mot dit
 
-### Chercher jusqu'à trouver
+Le verbe (*ekzēteō* / ἐκζητέω) est fait sur *zēteō*, « chercher », avec *ek-*, « hors de ». Il dit une recherche poussée. Des **nəvīʾīm** ont ainsi « *cherché et fouillé* » au sujet de la délivrance (*1 Pierre* 1:10).
 
-Le verbe (*ekzēteō* / ἐκζητέω) ajoute *ek-*, « hors de », à *zēteō*, « chercher ». On cherche une chose pour la faire sortir. Des **nəvīʾīm** ont ainsi « *cherché et fouillé* » au sujet de la délivrance (*1 Pierre* 1:10).
-
-La Septante, la traduction grecque de la Bible hébraïque, s'en sert surtout pour (*dāřash* / דָּרַשׁ | *ekzēteō* / ἐκζητέω), « chercher » : 46 emplois sur les 65 comparés. ==C'est le verbe de celui qui cherche **ʾĔlohīm**.== Quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit « *il n'y a personne qui* ekzētōn **ʾĔlohīm** » (*Romains* 3:11), il cite un psaume où se lit *dořésh* (*Psaumes* 14:2).
+La Septante, la traduction grecque de la Bible hébraïque, s'en sert surtout pour (*dāřash* / דָּרַשׁ | *ekzēteō* / ἐκζητέω), « chercher » : 46 emplois sur les 65 comparés. ==C'est le verbe de celui qui cherche **ʾĔlohīm**.== Quand [[Shaʾul-de-Tarsos|Shāʾūl]] écrit « *il n'y a pas celui qui cherche* **ʾĔlohīm** » (*Romains* 3:11), il cite un psaume où se lit *dořésh* (*Psaumes* 14:2).
 
 ### Réclamer un sang
 
-Le même verbe hébreu réclame des comptes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle ainsi du sang de tous les **nəvīʾīm**, qui sera « *réclamé à cette génération* » (*Luc* 11:50). Le compte remonte au sang de [[Hevel|Hèvèl]] (*Luc* 11:51).
+Chercher peut vouloir dire demander des comptes : *dāřash* a déjà ce sens, et le grec le garde. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle ainsi du sang de tous les **nəvīʾīm**, qui sera « *réclamé à cette génération* » (*Luc* 11:50). Le compte remonte au sang de [[Hevel|Hèvèl]] (*Luc* 11:51).
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Dans les comptes d'un marchand, il y a ce qui rentre et ce qui sort. Ce qui rentre est le (*kerdos* / κέρδος), le gain. Ce qui sort est la *zēmia*, la perte. Au pluriel, il peut dire aussi les ruses, les tours de l'homme habile.
+Dans les comptes d'un marchand, il y a ce qui rentre et ce qui sort. Ce qui rentre est le (*kerdos* / κέρδος), le gain. Ce qui sort est la *zēmia*, la perte. Au pluriel, *kerdos* peut dire aussi les ruses, les tours de l'homme habile.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] refait ses comptes. Il énumère ce dont il pouvait être fier, sa naissance, sa conduite selon la *Tōřāh*, et il conclut : « *ce qui était pour moi* kerdē, *je l'ai estimé une perte à cause de l'Oint* » (*Philippiens* 3:7). Il est alors prisonnier et ne sait pas s'il vivra : « *pour moi, vivre, c'est l'Oint, et mourir, un* kerdos » (*Philippiens* 1:21).
 

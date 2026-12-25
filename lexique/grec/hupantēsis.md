@@ -14,7 +14,7 @@ Une ville entière sort de ses murs « *à* l'hupantēsin *de* [[Yeshuaʿ-de-Na
 
 Les trois emplois ont la même tournure, *eis hupantēsin*, « à la rencontre de », et chaque fois après le verbe « sortir ». Dix jeunes filles sortent avec leurs lampes « *à* l'hupantēsin *de l'époux* » (*Matthieu* 25:1). À [[Yerushalayim|Yəřūshālayim]], une foule prend des branches de palmier et sort vers [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], en criant : « *Hosanna !* » (*Jean* 12:13).
 
-Un autre retour, plus ancien, a la même tournure dans la Septante, la traduction grecque de la Bible hébraïque. [[Yiftaḥ|Yiftāḥ]] rentre vainqueur, et [[La-fille-de-Yiftaḥ|sa fille]] sort à sa rencontre avec des tambourins (*Juges* 11:34). Il avait fait un vœu, et il déchire ses vêtements en la voyant.
+La Septante, la traduction grecque de la Bible hébraïque, a la même tournure dans un récit du livre des *Juges*. [[Yiftaḥ|Yiftāḥ]] rentre vainqueur, et [[La-fille-de-Yiftaḥ|sa fille]] sort à sa rencontre avec des tambourins (*Juges* 11:34). Il avait fait un vœu, et il déchire ses vêtements en la voyant.
 
 ## D'où nous le savons
 

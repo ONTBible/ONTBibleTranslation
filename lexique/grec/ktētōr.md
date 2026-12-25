@@ -10,7 +10,7 @@
 
 Celui qui a un bien en main, son propriétaire : le (*ktētōr* / κτήτωρ). Le nom est fait sur le verbe « acquérir », comme *ktēma*, la chose possédée. L'un nomme le bien, l'autre la personne.
 
-Le mot ne paraît qu'une fois ici, au pluriel, à propos des premiers disciples. Personne ne manquait de rien parmi eux, « *car tous ceux qui étaient* ktētores *de terrains ou de maisons les vendaient et apportaient le prix de ce qui était vendu* » (*Actes* 4:34). On les nomme propriétaires au moment où ils cessent de l'être.
+Le mot ne paraît qu'une fois ici, au pluriel, à propos des premiers disciples. Personne ne manquait de rien parmi eux, « *car tous ceux qui étaient* ktētores *de terrains ou de maisons les vendaient et apportaient le prix de ce qui était vendu* » (*Actes* 4:34).
 
 ## D'où nous le savons
 

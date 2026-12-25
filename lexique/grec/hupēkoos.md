@@ -12,7 +12,7 @@
 
 On tend l'oreille vers celui qui parle, et l'on fait ce qu'il dit. Dans (*hupēkoos* / ὑπήκοος), il y a le verbe *akouō*, « entendre ». Notre « obéissant » le cache. Les Grecs appellent aussi *hupēkooi* les peuples sujets d'un autre, par exemple les alliés soumis à [[Athenai|Athēnai]].
 
-[[Stefanos]] raconte un refus d'écouter. [[Mosheh|Moshèh]] avait reçu des paroles vivantes, et « *nos pères ne voulurent pas lui devenir* hupēkooi ; *ils le repoussèrent, et dans leurs* **lév** *ils se tournèrent vers* [[Mitsrayim|Mitsřayim]] » (*Actes* 7:39).
+[[Stefanos]] raconte un refus d'écouter. [[Mosheh|Moshèh]] avait reçu des paroles vivantes, et « *nos pères ne voulurent pas lui devenir* hupēkooi, *mais le repoussèrent, et dans leurs* **lév** *ils se tournèrent vers* [[Mitsrayim|Mitsřayim]] » (*Actes* 7:39).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] veut savoir si les gens de [[Korinthos]] sont *hupēkooi* « *en tout* » (*2 Corinthiens* 2:9). Et il écrit de l'Oint qu'il « *s'abaissa lui-même, devenu* hupēkoos *jusqu'à la mort, et la mort de la croix* » (*Philippiens* 2:8).
 

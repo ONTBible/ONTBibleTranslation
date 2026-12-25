@@ -11,7 +11,7 @@
 
 On emmène un peuple loin de sa terre. L'(*aikhmalōsia* / αἰχμαλωσία) est l'état de captif, et aussi ==la troupe des captifs== elle-même. Le mot vient d'*aikhmalōtos*, « pris à la lance ».
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie beaucoup. Sur 71 emplois comparés, 27 fois l'hébreu a (*shəvī* / שְׁבִי | *aikhmalōsia* / αἰχμαλωσία), qui dit lui aussi la captivité et le captif. Douze fois, il a *gōlāh*, l'autre mot de la captivité. Quand des *Yəhūdīm* de langue grecque entendaient *aikhmalōsia*, ils pouvaient donc penser à cette histoire-là.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie beaucoup. Sur 71 emplois comparés, 27 fois l'hébreu a (*shəvī* / שְׁבִי | *aikhmalōsia* / αἰχμαλωσία), qui dit lui aussi la captivité et le captif. Douze fois, il a *gōlāh*, l'autre mot de la captivité. Quand des [[Ioudaioi|Yəhūdīm]] de langue grecque entendaient *aikhmalōsia*, ils pouvaient donc penser à cette histoire-là.
 
 L'Apocalypse en fait une phrase dure, presque sans verbe : « *si quelqu'un est pour* l'aikhmalōsia, *il va à* l'aikhmalōsia » (*Apocalypse* 13:10). Elle conclut en parlant d'endurance.
 

@@ -10,7 +10,7 @@
 
 On met un plant en terre : c'est la (*futeia* / φυτεία). Le mot dit l'action de planter, et aussi ce qu'on a planté, un arbre ou toute une plantation.
 
-Les disciples viennent dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que des *Pəřūshīm* ont été choqués par sa parole. Il répond : « *Toute* futeia *que n'a pas plantée mon père, celui des* **shāmayim**, *sera déracinée* » (*Matthieu* 15:13). Il ne dit pas qui est la plante. Ce peut être ces hommes, ou ce qu'ils enseignent.
+Les disciples viennent dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que les [[Farisaioi|Pəřūshīm]] ont été choqués par sa parole. Il répond : « *Toute* futeia *que n'a pas plantée mon père, celui des* **shāmayim**, *sera déracinée* » (*Matthieu* 15:13). Il ne dit pas qui est la plante. Ce peut être ces hommes, ou ce qu'ils enseignent.
 
 ## D'où nous le savons
 

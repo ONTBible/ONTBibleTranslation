@@ -16,7 +16,7 @@ Luc et les *Actes* ont dix-huit des vingt et un emplois. Un **malʾākh** se tie
 
 ### Tomber sur quelqu'un
 
-L'arrivée peut être hostile. Des **kohănīm** surviennent pendant que [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] parlent au peuple (*Actes* 4:1). D'autres fondent sur [[Stefanos]] et l'emmènent (*Actes* 6:12).
+L'arrivée peut être hostile. Des **kohănīm**, le chef de la garde du Temple et les Sadducéens surviennent pendant que [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] parlent au peuple (*Actes* 4:1). D'autres fondent sur [[Stefanos]] et l'emmènent (*Actes* 6:12).
 
 Un malheur fait de même : quand les gens diront « **shālōm** *et sécurité, alors une ruine soudaine* fond sur *eux* » (*1 Thessaloniciens* 5:3).
 

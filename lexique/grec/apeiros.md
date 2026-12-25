@@ -11,7 +11,7 @@
 
 *Peira*, c'est l'essai, ce qu'on a tenté soi-même. (*apeiros* / ἄπειρος) est celui à qui l'essai a manqué : ==il n'a pas la pratique==. Le grec a un autre *apeiros*, écrit pareil, qui veut dire « sans limite », et que les philosophes ont rendu célèbre. Ce n'est pas lui ici.
 
-La lettre aux Hébreux s'impatiente un peu : ils devraient enseigner, et il leur faut encore du lait. « *Quiconque en est au lait est* apeiros *de la parole de* **tsədāqāh**, *car c'est un petit enfant* » (*Hébreux* 5:13). Le verset suivant parle au contraire de sens exercés par l'habitude.
+La lettre aux Hébreux fait un reproche : vous devriez enseigner, et il vous faut encore du lait. « *Quiconque en est au lait est* apeiros *de la parole de* **tsədāqāh**, *car c'est un petit enfant* » (*Hébreux* 5:13). Le verset suivant parle au contraire de sens exercés par l'habitude.
 
 ## D'où nous le savons
 

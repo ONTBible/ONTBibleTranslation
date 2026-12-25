@@ -11,7 +11,7 @@
 
 Faire du bien à une personne, rendre de grands services à une cité entière : c'est (*euergeteō* / εὐεργετέω). Chez les Grecs, cela pouvait valoir un titre officiel, celui de bienfaiteur.
 
-[[Kefaʾ|Kéfāʾ]] raconte ainsi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à des gens des **gōyim**, dans la maison de [[Kornelios|Kornēlios]] : « *il est passé en* euergetōn *et en guérissant tous ceux que le* diabolos *tenait sous son pouvoir* » (*Actes* 10:38). Le verbe grec dit bien un trajet : il traversait le pays, et il faisait du bien en chemin.
+[[Kefaʾ|Kéfāʾ]] raconte ainsi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à des gens des **gōyim**, dans la maison de [[Kornelios|Kornēlios]] : « *il est passé en* euergetōn *et en guérissant tous ceux que le* diabolos *tenait sous son pouvoir* » (*Actes* 10:38). « Il est passé » rend un autre verbe, *dierkhomai*, qui dit un trajet : il allait à travers le pays, et il faisait du bien en chemin.
 
 ## D'où nous le savons
 

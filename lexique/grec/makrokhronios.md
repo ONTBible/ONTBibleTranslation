@@ -12,9 +12,9 @@
 
 Le mot est fait de *makros*, « long », et de *khronos*, « temps ». Est (*makrokhronios* / μακροχρόνιος) ce qui dure longtemps, ou celui qui vit longtemps.
 
-La lettre aux Éphésiens rappelle aux enfants la parole sur le père et la mère, avec sa promesse : « *afin qu'il t'arrive du bien et que tu sois* makrokhronios *sur l'***ʾèřèts** » (*Éphésiens* 6:3).
+La lettre aux Éphésiens rappelle aux enfants la parole sur le père et la mère, avec sa promesse : « *afin qu'il t'arrive du bien et que tu sois* makrokhronios *sur* l'**ʾèřèts** » (*Éphésiens* 6:3).
 
-La Septante employait déjà ce mot pour cette promesse. L'hébreu, lui, n'a pas d'adjectif. Il fait bouger les jours : *yaʾăřikhūn yāmèkhā*, « *que tes jours s'allongent* », et la terre y est l'**ʾădāmāh** (*Exode* 20:12).
+La Septante employait déjà ce mot pour cette promesse. L'hébreu, lui, n'y met pas d'adjectif. Il fait bouger les jours : *yaʾăřikhūn yāmèkhā*, « *que tes jours s'allongent* », et la terre y est l'**ʾădāmāh** (*Exode* 20:12).
 
 ## D'où nous le savons
 

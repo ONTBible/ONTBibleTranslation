@@ -20,7 +20,7 @@ La frontière n'est pas toujours nette. « *Comme le Père* m'apestalken, *moi 
 
 La Septante, la traduction grecque de la Bible hébraïque, permet de comparer 476 emplois. Dans 454, l'hébreu a (*shālaḥ* / שָׁלַח | *apostellō* / ἀποστέλλω), « envoyer ». C'est plus de neuf fois sur dix.
 
-Le verbe hébreu dit aussi ==laisser aller==. Dans la synagogue de [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit [[Yeshaʿyahu|Yəshaʿyāhū]], et le verbe grec y paraît deux fois dans la même phrase : « *il* m'apestalken *proclamer aux captifs le relâchement* […], aposteilai *relâchés ceux qui sont brisés* » (*Luc* 4:18). La première fois, il est envoyé. La seconde, il fait partir libres. À l'endroit du premier verbe, *Ésaïe* 61:1 a bien *shālaḥ*.
+Le verbe hébreu dit aussi ==laisser aller==. Dans la synagogue de [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lit [[Yeshaʿyahu|Yəshaʿyāhū]], et le verbe grec y paraît deux fois dans la même phrase : « *il* m'apestalken *proclamer aux captifs le relâchement* […], aposteilai *relâchés ceux qui sont brisés* » (*Luc* 4:18). La première fois, il est envoyé. La seconde, il fait partir libres. À l'endroit du premier verbe, *Ésaïe* 61:1 a bien *shālaḥ*. La seconde phrase rappelle *Ésaïe* 58:6, où l'hébreu a encore *shālaḥ*, pour renvoyer libres des écrasés.
 
 ### Ceux qui sont envoyés
 
@@ -28,7 +28,7 @@ Un **malʾākh** se présente ainsi à [[Zekharyah-père-de-Yoḥanan|Zəkhařy�
 
 De ce verbe vient *apostolos*, le **shālīaḥ**, celui qu'on envoie. [[Shaʾul-de-Tarsos|Shāʾūl]] mesure sa tâche à son envoi : « *l'Oint ne* m'apesteilen *pas immerger, mais annoncer la bonne nouvelle* » (*1 Corinthiens* 1:17). Et il demande : « *comment proclameront-ils, s'ils ne sont pas* apostalōsin *?* » (*Romains* 10:15).
 
-### Sans personne au bout
+### Quand l'envoyé n'est pas quelqu'un, ou n'est pas nommé
 
 Une fois, c'est un outil qui part. Quand le grain est mûr, l'homme « apostellei *la faucille, parce que la moisson est là* » (*Marc* 4:29). Et [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]], qui fait tuer les enfants de [[Beit-Leḥem|Béth Lèḥèm]], « aposteilas » (*Matthieu* 2:16) : ayant envoyé. Le verset ne dit pas qui.
 

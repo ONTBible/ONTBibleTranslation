@@ -11,7 +11,7 @@
 
 Les Grecs pouvaient mettre un lieu sous malédiction : personne n'avait plus le droit d'y habiter. Ce lieu était (*eparatos* / ἐπάρατος), « maudit ». Le mot se disait aussi des personnes. Il vient d'un verbe qui veut dire « lancer une malédiction sur ».
 
-À [[Yerushalayim|Yəřūshālayim]], des gardes reviennent sans avoir arrêté [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des *Pəřūshīm* leur répondent : les chefs, eux, n'ont pas mis leur confiance en lui. « *Mais cette foule qui ne connaît pas la* Tōřāh, *ils sont* eparatoi » (*Jean* 7:49).
+À [[Yerushalayim|Yəřūshālayim]], des gardes reviennent sans avoir arrêté [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des [[Farisaioi|Pəřūshīm]] leur demandent si un seul des chefs, ou des leurs, lui a fait confiance. « *Mais cette foule qui ne connaît pas la* Tōřāh, *ils sont* eparatoi » (*Jean* 7:49).
 
 Le mot ne paraît qu'ici.
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-L'éclair déchire le ciel, et tout blanchit d'un coup. (*exastraptō* / ἐξαστράπτω) ajoute *ex*, « hors de », au verbe *astraptō*, lancer des éclairs : la lumière jaillit de la chose même.
+Briller comme l'éclair : (*exastraptō* / ἐξαστράπτω) ajoute *ex*, « hors de », au verbe *astraptō*, lancer des éclairs. Un auteur grec le dit aussi de la lumière du soleil.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est monté sur la montagne pour prier. Pendant qu'il prie, son visage devient autre, « *et son vêtement, blanc,* exastraptōn » (*Luc* 9:29).
 

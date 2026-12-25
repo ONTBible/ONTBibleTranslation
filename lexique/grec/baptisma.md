@@ -16,7 +16,7 @@ Le français en a fait « baptême », un rite avec son nom à lui. ==Le grec 
 
 ### Celle du désert
 
-Treize emplois sur dix-neuf parlent de celle de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Il proclame dans le désert « *un* baptisma *de* metanoia *en vue de la remise des manquements* » (*Marc* 1:4). Plus tard, à [[Efesos]], des disciples ne connaissent encore que celle-là. [[Shaʾul-de-Tarsos|Shāʾūl]] leur demande dans quoi ils ont été immergés : « *Dans le* baptisma *de* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (*Actes* 19:3).
+Treize emplois sur dix-neuf parlent de celle de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Il proclame dans le désert « *un* baptisma *de* metanoia *en vue de la remise des manquements* » (*Marc* 1:4). Plus tard, à [[Efesos]], des disciples ne connaissent encore que celle-là. [[Shaʾul-de-Tarsos|Shāʾūl]] leur demande dans quoi ils ont été immergés. Ils répondent : « *Dans le* baptisma *de* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (*Actes* 19:3).
 
 ### Celle qu'on subit
 

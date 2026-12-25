@@ -22,7 +22,7 @@ Ailleurs, aucun paiement n'est dit. Des torturés refusent leur *apolutrōsis*, 
 
 ### Ce qu'on attend encore
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en parle aussi comme d'une chose à venir : « *nous gémissons en nous-mêmes, attendant* […] l'apolutrōsin *de notre corps* » (*Romains* 8:23). ==C'est le corps qui est relâché==, et non quelqu'un qui serait relâché de son corps.
+[[Shaʾul-de-Tarsos|Shāʾūl]] en parle aussi comme d'une chose à venir : « *nous gémissons en nous-mêmes, attendant* […] l'apolutrōsin *de notre corps* » (*Romains* 8:23). On l'entend d'ordinaire ainsi : ==c'est le corps lui-même qui est relâché==. Les mots grecs, seuls, n'excluent pas « relâchés de notre corps ».
 
 Et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], après avoir annoncé des signes dans le ciel et sur la mer, dit : « *redressez-vous et levez la tête, car elle approche, votre* apolutrōsis » (*Luc* 21:28).
 

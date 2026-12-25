@@ -18,7 +18,7 @@ Un cocher, un pilote, un archer qui ne valent rien dans leur métier : le grec a
 
 Il y a le mal commis. [[Pilatos]] demande à la foule, à propos de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Qu'a-t-il donc fait de* kakon *?* » (*Matthieu* 27:23).
 
-Et il y a le mal subi. Un geôlier va se tuer ; [[Shaʾul-de-Tarsos|Shāʾūl]] lui crie : « *Ne te fais aucun* kakon » (*Actes* 16:28). Plus tard, une bête s'accroche à la main de [[Shaʾul-de-Tarsos|Shāʾūl]]. Il la secoue dans le feu et « *ne subit aucun* kakon » (*Actes* 28:5). Dans une parabole, un pauvre couvert d'ulcères a reçu « *les* kaka » pendant sa vie, et un riche les biens (*Luc* 16:25). Il s'agit là de malheurs, non de fautes.
+Et il y a le mal subi. Un geôlier va se tuer ; [[Shaʾul-de-Tarsos|Shāʾūl]] lui crie : « *Ne te fais aucun* kakon » (*Actes* 16:28). Plus tard, une bête s'accroche à la main de [[Shaʾul-de-Tarsos|Shāʾūl]]. Il la secoue dans le feu et « *ne subit aucun* kakon » (*Actes* 28:5). Dans un récit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un pauvre couvert d'ulcères a reçu « *les* kaka » pendant sa vie, et un riche les biens (*Luc* 16:25). Il s'agit là de malheurs, non de fautes.
 
 ### Le **řaʿ** derrière
 
@@ -28,9 +28,9 @@ Il l'oppose au **tōv**. « *J'ai mis devant toi aujourd'hui la vie et le* **t�
 
 ### Ce que je ne veux pas
 
-La lettre aux Romains emploie le mot plus que tout autre livre d'ici, quinze fois. [[Shaʾul-de-Tarsos|Shāʾūl]] y décrit un homme divisé : « *Le* kakon *que je ne veux pas, c'est cela que je pratique* » (*Romains* 7:19).
+La lettre aux Romains emploie le mot plus que tout autre livre d'ici, quinze fois. [[Shaʾul-de-Tarsos|Shāʾūl]] y fait parler un « je » divisé : « *Le* kakon *que je ne veux pas, c'est cela que je pratique* » (*Romains* 7:19).
 
-Plus loin, il en parle comme d'un adversaire : « *Ne sois pas vaincu par le* kakon, *mais vaincs le* kakon *par le bien* » (*Romains* 12:21).
+Plus loin, il en parle comme d'un adversaire : « *Ne sois pas vaincu par le* kakou, *mais vaincs le* kakon *par le bien* » (*Romains* 12:21).
 
 ## D'où nous le savons
 

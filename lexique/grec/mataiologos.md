@@ -11,7 +11,7 @@
 
 Le (*mataiologos* / ματαιολόγος) est l'homme dont la parole part au hasard et n'aboutit pas. Le français dirait un beau parleur, ou un bavard, mais « bavard » est trop gentil ici.
 
-La lettre à [[Titos]] parle de la [[Krētē]] : « *il y a beaucoup d'insoumis, des* mataiologoi *et des trompeurs, surtout ceux de la* **mīlāh** » (*Tite* 1:10). Ces paroles creuses ont des effets. Le verset suivant dit qu'ils renversent des maisons entières, en enseignant ce qu'il ne faut pas, pour un gain honteux.
+La lettre à [[Titos]] parle de l'île de [[Krete|Krētē]] : « *il y a beaucoup d'insoumis, des* mataiologoi *et des trompeurs, surtout ceux de la* **mīlāh** » (*Tite* 1:10). Ces paroles creuses ont des effets. Le verset suivant dit qu'ils renversent des maisons entières, en enseignant ce qu'il ne faut pas, pour un gain honteux.
 
 ## D'où nous le savons
 

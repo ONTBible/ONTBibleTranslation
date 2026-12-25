@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Une corde qu'on a tirée est tendue. L'adjectif (*ektenēs* / ἐκτενής) vient du verbe *ekteinō*, « étendre », comme on étend la main. Les Grecs l'emploient pour une personne très attachée à une autre, ou assidue auprès d'elle. Ils le disent aussi d'un lait abondant.
+Étendu, tendu : l'adjectif (*ektenēs* / ἐκτενής) vient du verbe *ekteinō*, « étendre ». Les Grecs l'emploient pour une personne très attachée à une autre, ou assidue auprès d'elle. Ils le disent aussi d'un lait abondant.
 
-La lettre de [[Kefaʾ|Kéfāʾ]] le met à côté de l'amour : « *avant tout, ayez les uns pour les autres un amour* ektenē, *parce que l'amour couvre une foule de manquements* » (*1 Pierre* 4:8). « Fervent », que l'on lit souvent, parle de chaleur. ==Le grec parle de tension== : un amour qui ne se relâche pas.
+La lettre de [[Kefaʾ|Kéfāʾ]] le met à côté de l'amour : « *avant tout, ayez les uns pour les autres un amour* ektenē, *parce que l'amour couvre une foule de manquements* » (*1 Pierre* 4:8). « Fervent », en français, fait penser à la chaleur. ==L'image du grec est celle d'une chose tendue.==
 
 ## D'où nous le savons
 

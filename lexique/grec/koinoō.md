@@ -12,7 +12,7 @@ Je partage une nouvelle, un pouvoir, une fortune. Les Grecs disaient (*koinoō* 
 
 ### Par où cela passe
 
-Des *Pəřūshīm* reprochent aux disciples de manger sans s'être lavé les mains. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Ce n'est pas ce qui entre dans la bouche qui* koinoi *l'homme, mais ce qui sort de la bouche* » (*Matthieu* 15:11). Ce qui sort de la bouche vient du **lév** (*Matthieu* 15:18). Dix emplois sur quatorze appartiennent à cette discussion.
+Des [[Farisaioi|Pəřūshīm]] reprochent aux disciples de manger sans s'être lavé les mains. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond : « *Ce n'est pas ce qui entre dans la bouche qui* koinoi *l'homme, mais ce qui sort de la bouche* » (*Matthieu* 15:11). Ce qui sort de la bouche vient du **lév** (*Matthieu* 15:18). Dix emplois sur quatorze appartiennent à cette discussion.
 
 ### Le Temple, les bêtes, la cendre
 

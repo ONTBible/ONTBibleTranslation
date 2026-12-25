@@ -16,7 +16,7 @@ Dans une barque, deux frères et leur père « katartizontas *leurs filets* »
 
 ### Remettre quelqu'un en place
 
-Si un homme est pris dans une faute, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « katartizete *un tel homme, dans une* **řūaḥ** *de douceur* » (*Galates* 6:1). ==Le verbe du filet et de l'os déboîté convient bien== : on ne jette pas, on remet en usage.
+Si un homme est pris dans une faute, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « katartizete *un tel homme, dans une* **řūaḥ** *de douceur* » (*Galates* 6:1). ==C'est le verbe du filet et du membre déboîté.==
 
 Aux Corinthiens qui se disputent, il demande qu'il n'y ait pas parmi eux de *skhismata*, des déchirures, mais qu'ils soient « katērtismenoi *dans la même pensée* » (*1 Corinthiens* 1:10).
 

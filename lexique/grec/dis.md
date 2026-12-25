@@ -12,7 +12,7 @@
 
 La Septante, la traduction grecque de la Bible hébraïque, le met six fois sur sept pour (*paʿam* / פַּעַם | *dis* / δίς), un mot qui dit le coup, le battement. L'hébreu compte les fois comme des coups frappés.
 
-Avec *hapax*, « une fois », il forme une expression : « *et une fois et* dis », autrement dit plus d'une fois. Ceux de [[Filippoi]] ont ainsi envoyé à [[Shaʾul-de-Tarsos|Shāʾūl]] de quoi vivre (*Philippiens* 4:16), et lui a voulu « *et une fois et* dis » revenir à [[Thessalonike|Thessalonikē]] (*1 Thessaloniciens* 2:18).
+Avec *hapax*, « une fois », il forme une expression : « *et une fois et* dis », autrement dit plus d'une fois. Ceux de [[Filippoi]] ont ainsi envoyé à [[Shaʾul-de-Tarsos|Shāʾūl]] de quoi répondre à ses besoins (*Philippiens* 4:16), et lui a voulu « *et une fois et* dis » revenir à [[Thessalonike|Thessalonikē]] (*1 Thessaloniciens* 2:18).
 
 La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] parle d'arbres d'automne sans fruit, « dis *morts* » (*Jude* 1:12).
 

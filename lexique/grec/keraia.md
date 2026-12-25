@@ -14,7 +14,7 @@ En hébreu, un trait pareil peut suffire à changer de lettre. Abbott-Smith donn
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend cette pointe pour dire ce qu'il y a de plus petit dans un texte : « *jusqu'à ce que passent le* **shāmayim** *et la* **ʾèřèts**, *pas un seul* iōta, *pas une seule* keraia *ne passera de la* Tōřāh » (*Matthieu* 5:18). Chez [[Loukas|Lūqās]], il est plus facile que le **shāmayim** et la **ʾèřèts** passent « *que de voir tomber une seule* keraian *de la* Tōřāh » (*Luc* 16:17).
 
-Les traductions disent souvent « un trait de lettre ».
+On peut traduire par « un trait de lettre ».
 
 ## D'où nous le savons
 

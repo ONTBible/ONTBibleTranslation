@@ -11,7 +11,7 @@
 
 Une bataille dont les armes et l'enjeu sont des mots : c'est la (*logomakhia* / λογομαχία). Un auteur latin, Varron, en a fait le titre d'une satire.
 
-La première lettre à [[Timoteos|Timotheos]] parle d'un homme qui enseigne autre chose que la parole reçue. Elle le dit enflé, ignorant, « *malade de recherches et de* logomakhias » (*1 Timothée* 6:4). ==La dispute y est décrite comme une maladie.== Les suites sont énumérées aussitôt : envie, querelle, insultes, mauvais soupçons.
+La première lettre à [[Timoteos|Timotheos]] parle d'un homme qui enseigne autre chose que les paroles saines du Seigneur. Elle le dit enflé, ignorant, « *malade de recherches et de* logomakhias » (*1 Timothée* 6:4). ==La dispute y est décrite comme une maladie.== Les suites sont énumérées aussitôt : envie, querelle, insultes, mauvais soupçons.
 
 ## D'où nous le savons
 

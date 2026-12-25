@@ -10,7 +10,7 @@
 
 ### Poser dessus
 
-Le berger retrouve sa brebis et « epitithēsin *sur ses épaules, tout joyeux* » (*Luc* 15:5). C'est (*epitithēmi* / ἐπιτίθημι), de *epi*, « sur », et *tithēmi*, « poser ». Les Grecs posent ainsi l'offrande sur l'autel, les plats sur la table, le couvercle sur la boîte.
+Le berger retrouve sa brebis et « epitithēsin *sur ses épaules, tout joyeux* » (*Luc* 15:5). C'est (*epitithēmi* / ἐπιτίθημι), de *epi*, « sur », et *tithēmi*, « poser ». Les Grecs posent ainsi l'offrande sur l'autel, les plats sur la table, le couvercle sur le carquois.
 
 Ce qu'on pose peut peser. D'autres épaules, chez *Matthieu*, reçoivent de lourds fardeaux (*Matthieu* 23:4). Des coups se posent aussi, ceux des brigands sur un voyageur (*Luc* 10:30). Un nom aussi se pose : « *il* epethēken *à* [[Kefaʾ|Shimʿōn]] *le nom de* [[Kefaʾ|Kéfāʾ]] » (*Marc* 3:16).
 

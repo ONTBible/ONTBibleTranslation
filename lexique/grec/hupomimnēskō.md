@@ -12,11 +12,11 @@
 
 « *Et* [[Kefaʾ|Kéfāʾ]] hupemnēsthē *de la parole du Seigneur* » (*Luc* 22:61). Le coq vient de chanter, le Seigneur s'est retourné et l'a regardé. La parole avait été dite plus tôt. Un regard la fait remonter, et [[Kefaʾ|Kéfāʾ]] sort pleurer.
 
-Le verbe (*hupomimnēskō* / ὑπομιμνῄσκω) veut dire rappeler, remettre une chose en mémoire ; au passif, comme ici, se souvenir. ==Il suppose qu'on savait déjà.== La seconde lettre de [[Kefaʾ|Kéfāʾ]] le dit sans détour : « *je vais toujours vous* hupomimnēskein *ces choses, bien que vous les sachiez* » (*2 Pierre* 1:12). *Jude* 1:5 fait de même.
+Le verbe (*hupomimnēskō* / ὑπομιμνῄσκω) veut dire rappeler, remettre une chose en mémoire ; au passif, comme ici, se souvenir. ==Il suppose qu'on savait déjà.== La seconde lettre de [[Kefaʾ|Kéfāʾ]] le dit sans détour : « *je vais toujours vous* hupomimnēskein *à propos de ces choses, bien que vous les sachiez* » (*2 Pierre* 1:12). *Jude* 1:5 fait de même.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour la **Řūaḥ ha-Qodèsh**, qui « *vous enseignera tout et vous* hupomnēsei *tout ce que je vous ai dit* » (*Jean* 14:26).
 
-Rappeler peut aussi être un reproche. L'auteur de *3 Jean* prévient qu'à sa venue il rappellera les actes d'un homme qui parle contre lui (*3 Jean* 1:10).
+Rappeler peut aussi être un reproche. L'auteur de *3 Jean* prévient qu'à sa venue il rappellera les actes d'un homme qui tient de mauvais propos contre lui et les siens (*3 Jean* 1:10).
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@
 
 Une vipère s'accroche à la main de [[Shaʾul-de-Tarsos|Shāʾūl]], sur l'île de [[Melite|Melitē]]. Les habitants attendent qu'il enfle ou qu'il tombe mort. Mais ils voient « *qu'il ne lui arrive rien* d'atopon » (*Actes* 28:6). Ici, le mot garde son sens d'étrange, d'anormal.
 
-Ailleurs, il touche la conduite. Sur le bois, l'un des deux condamnés dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *celui-ci n'a rien fait* d'atopon » (*Luc* 23:41). [[Festos|Fēstos]] invite les accusateurs de [[Shaʾul-de-Tarsos|Shāʾūl]] à parler, s'il y a en lui quelque chose d'*atopon* (*Actes* 25:5). Et une lettre demande qu'on prie, « *pour que nous soyons délivrés des hommes* atopōn *et mauvais* » (*2 Thessaloniciens* 3:2).
+Ailleurs, il touche la conduite. L'un des deux malfaiteurs suspendus avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de lui : « *celui-ci n'a rien fait* d'atopon » (*Luc* 23:41). [[Festos|Fēstos]] invite les accusateurs de [[Shaʾul-de-Tarsos|Shāʾūl]] à parler, s'il y a en lui quelque chose d'*atopon* (*Actes* 25:5). Et une lettre demande qu'on prie, « *pour que nous soyons délivrés des hommes* atopōn *et mauvais* » (*2 Thessaloniciens* 3:2).
 
 ## D'où nous le savons
 

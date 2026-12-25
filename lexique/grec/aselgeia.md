@@ -17,11 +17,11 @@ Passer les bornes, sans aucune retenue : c'est l'(*aselgeia* / ἀσέλγεια
 
 ### Dans les listes
 
-Le mot se trouve surtout dans des énumérations, et ses voisins l'éclairent. Chez [[Shaʾul-de-Tarsos|Shāʾūl]], il suit l'inconduite sexuelle et l'impureté parmi les œuvres du **bāsāř** (*Galates* 5:19). Ailleurs, il vient après les beuveries et les « couches » (*Romains* 13:13). Dans *Marc*, il est entre la ruse et l'œil mauvais, parmi ce qui sort du **lév** des hommes (*Marc* 7:22). Là, rien n'oblige à le limiter au sexe.
+La moitié de ses dix emplois sont dans des énumérations, et ses voisins l'éclairent. Chez [[Shaʾul-de-Tarsos|Shāʾūl]], il suit l'inconduite sexuelle et l'impureté parmi les œuvres du **bāsāř** (*Galates* 5:19). Ailleurs, il vient après les beuveries et les « couches » (*Romains* 13:13). Dans *Marc*, il est entre la ruse et l'œil mauvais, parmi ce qui sort du **lév** des hommes (*Marc* 7:22). Là, rien n'oblige à le limiter au sexe.
 
 ### Hors des listes
 
-La seconde lettre de [[Kefaʾ|Kéfāʾ]] parle de la conduite des gens de [[Sedom|Sədom]], qui accablait [[Lot|Lōt]] (*2 Pierre* 2:7). La lettre de Jude accuse des hommes entrés en cachette : ils changent « *la faveur de notre* **ʾĔlohīm** *en* aselgeian » (*Jude* 1:4).
+La seconde lettre de [[Kefaʾ|Kéfāʾ]] dit que [[Lot|Lōt]], à [[Sedom|Sədom]], était accablé par la conduite de gens sans loi, vécue « *dans l'*aselgeia » (*2 Pierre* 2:7). La lettre de Jude accuse des hommes entrés en cachette : ils changent « *la faveur de notre* **ʾĔlohīm** *en* aselgeian » (*Jude* 1:4).
 
 ## D'où nous le savons
 

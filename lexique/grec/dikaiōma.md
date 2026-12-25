@@ -12,7 +12,7 @@ Une sentence prononcée, un acte juste accompli, une ordonnance écrite : le gre
 
 ### Les ordonnances
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout dans le sens de la règle posée. Sur 76 emplois comparés, 36 répondent à (**mishpāt** / מִשְׁפָּט | *dikaiōma* / δικαίωμα), le jugement rendu. Trente-deux autres se partagent à égalité entre *ḥoq* et **ḥuqqāh**, l'ordonnance.
+La Septante, la traduction grecque de la Bible hébraïque, le place devant les mots du droit. Sur 76 emplois comparés, 36 répondent à (**mishpāt** / מִשְׁפָּט | *dikaiōma* / δικαίωμα), le jugement rendu. Trente-deux autres se partagent à égalité entre *ḥoq* et **ḥuqqāh**, l'ordonnance.
 
 *Luc* parle cette langue pour présenter [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], « *marchant dans tous les commandements et* dikaiōmasin *du Seigneur, sans reproche* » (*Luc* 1:6).
 

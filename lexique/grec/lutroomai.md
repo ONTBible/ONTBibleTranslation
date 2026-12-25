@@ -17,7 +17,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il est fréquen
 
 Sur la route, deux disciples déçus parlent de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec cet espoir-là : « *nous espérions que c'était lui qui allait* lutrousthai [[Yisraʾel|Yisřāʾél]] » (*Luc* 24:21).
 
-[[Kefaʾ|Kéfāʾ]] garde l'image du paiement, mais il change la monnaie : « *ce n'est pas par des choses périssables, argent ou or, que vous avez été* elutrōthēte » (*1 Pierre* 1:18). La suite nomme le sang de l'Oint.
+[[Kefaʾ|Kéfāʾ]] garde l'image du paiement, mais il change la monnaie : « *ce n'est pas par des choses périssables, argent ou or, que vous* elutrōthēte » (*1 Pierre* 1:18). La suite nomme le sang de l'Oint.
 
 ## D'où nous le savons
 
@@ -34,4 +34,4 @@ lutroomai · lutrousthai · lutrōsētai · elutrōthēte
 
 G3084 · λυτρόομαι
 Nature : verbe
-Thème : justice et faute
+Thème : métiers et commerce

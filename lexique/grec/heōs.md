@@ -11,9 +11,9 @@
 
 ### Aller au bout
 
-Aux noces, il faut de l'eau. « *Remplissez les jarres* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *et ils les remplirent* heōs *en haut* » (*Jean* 2:7). Le mot (*heōs* / ἕως) pose une limite et dit qu'on l'atteint : « jusqu'à ».
+À des noces, le vin a manqué. « *Remplissez les jarres* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *et ils les remplirent* heōs *en haut* » (*Jean* 2:7). Le mot (*heōs* / ἕως) pose une limite et dit qu'on l'atteint : « jusqu'à ».
 
-La limite peut être un lieu. Les disciples seront témoins à [[Yerushalayim|Yəřūshālayim]], dans le pays alentour, et « heōs *l'extrémité de la* **ʾèřèts** » (*Actes* 1:8). Elle peut être un moment : la parole aux Corinthiens promet de les affermir « heōs *la fin* » (*1 Corinthiens* 1:8). Elle peut être quelqu'un : *Matthieu* compte les générations « d'[[ʾAvraham|ʾAvřāhām]] heōs [[Dawid|Dāwid]] » (*Matthieu* 1:17).
+La limite peut être un lieu. Les disciples seront témoins à [[Yerushalayim|Yəřūshālayim]], dans le pays alentour, et « heōs *l'extrémité de la* **ʾèřèts** » (*Actes* 1:8). Elle peut être un moment : [[Shaʾul-de-Tarsos|Shāʾūl]] promet aux Corinthiens qu'ils seront affermis « heōs *la fin* » (*1 Corinthiens* 1:8). Elle peut être quelqu'un : *Matthieu* compte les générations « d'[[ʾAvraham|ʾAvřāhām]] heōs [[Dawid|Dāwid]] » (*Matthieu* 1:17).
 
 ### Attendre que quelque chose arrive
 
@@ -23,7 +23,7 @@ Avec *pote*, « quand », il fait une question, « jusqu'à quand » : « h
 
 ### Le petit mot hébreu dessous
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le lien est l'un des plus fermes qui soient : 1006 emplois comparés sur 1087 ont (*ʿad* / עַד | *heōs* / ἕως), « jusqu'à ». Lui aussi sert pour le lieu et pour le temps. [[Shemuʾel|Shəmūʾél]] dresse une pierre et dit : « ʿad *ici,* **YHWH** *nous a secourus* » (*1 Samuel* 7:12). On peut l'entendre de l'endroit comme du moment.
+Dans la Septante, la traduction grecque de la Bible hébraïque, le lien est très ferme : 1006 emplois comparés sur 1087 ont (*ʿad* / עַד | *heōs* / ἕως), « jusqu'à ». Lui aussi sert pour le lieu et pour le temps. [[Shemuʾel|Shəmūʾél]] dresse une pierre et dit : « ʿad *ici,* **YHWH** *nous a secourus* » (*1 Samuel* 7:12). On peut l'entendre de l'endroit comme du moment.
 
 ### Une mesure
 

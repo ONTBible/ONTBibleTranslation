@@ -8,7 +8,7 @@
 
 ### Une coupe plate
 
-Large, basse, ouverte comme une soucoupe : on boit dans une (*fialē* / φιάλη), et l'on s'en sert pour verser une offrande aux dieux. Il y en a d'argent et d'or, qu'on dépose dans les sanctuaires. Notre mot « fiole » vient de là, mais il trompe : une fiole a un col étroit, la *fialē* est tout ouverte.
+Large, basse, ouverte comme une soucoupe : on boit dans une (*fialē* / φιάλη), et l'on s'en sert pour verser une offrande aux dieux. Il y en a d'argent et d'or, qu'on dépose dans les sanctuaires. Le mot ressemble à notre « fiole », mais la *fialē* n'a pas de col : elle est tout ouverte.
 
 ### Les bassins du Temple
 

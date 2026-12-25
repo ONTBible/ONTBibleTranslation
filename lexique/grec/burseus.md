@@ -12,9 +12,9 @@
 
 Une peau de bête, le grec l'appelle *bursa*. Celui qui la travaille pour en faire du cuir est le (*burseus* / βυρσεύς), le tanneur. C'est un mot tardif ; le grec plus ancien en avait un autre, *bursodepsēs*, tiré du même *bursa*.
 
-Les trois emplois parlent du même homme, [[Shimʿon-le-tanneur|Shimʿōn]], qui habite [[Yafo|Yāfō]]. [[Kefaʾ|Kéfāʾ]] y reste « *bien des jours, chez un certain* [[Shimʿon-le-tanneur|Shimʿōn]], burseus » (*Actes* 9:43).
+Les trois emplois parlent du même homme, [[Shimʿon-le-tanneur|Shimʿōn]], qui habite [[Yafo|Yāfō]]. [[Kefaʾ|Kéfāʾ]] y reste « *bien des jours* […] *chez un certain* [[Shimʿon-le-tanneur|Shimʿōn]], bursei » (*Actes* 9:43).
 
-Son métier sert ensuite d'adresse. Un **malʾākh** dit à [[Kornelios|Kornēlios]] qui envoyer chercher, et où : [[Kefaʾ|Kéfāʾ]] « *loge chez un certain* [[Shimʿon-le-tanneur|Shimʿōn]], burseus, *qui a une maison au bord de la mer* » (*Actes* 10:6). La précision est utile : ==[[Kefaʾ|Kéfāʾ]] s'appelle lui aussi [[Kefaʾ|Shimʿōn]]==, et le métier sépare les deux hommes.
+Son métier sert ensuite d'adresse. Un **malʾākh** dit à [[Kornelios|Kornēlios]] qui envoyer chercher, et où : [[Kefaʾ|Kéfāʾ]] « *loge chez un certain* [[Shimʿon-le-tanneur|Shimʿōn]], bursei, *qui a une maison au bord de la mer* » (*Actes* 10:6). La précision est utile : ==[[Kefaʾ|Kéfāʾ]] s'appelle lui aussi [[Kefaʾ|Shimʿōn]]==, et le métier sépare les deux hommes.
 
 ## D'où nous le savons
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Certains, à Thessalonique, ne travaillent pas et se mêlent de tout. [[Shaʾul-de-Tarsos|Shāʾūl]] leur demande de gagner leur propre pain dans le calme. Puis il se tourne vers les autres : « *Et vous, frères, ne vous lassez pas de* » (*kalopoieō* / καλοποιέω), « faire ce qui est bien » (*2 Thessaloniciens* 3:13).
+Certains, à [[Thessalonike|Thessalonikē]], ne travaillent pas et se mêlent de tout. [[Shaʾul-de-Tarsos|Shāʾūl]] leur demande de travailler dans le calme et de manger leur propre pain. Puis il se tourne vers les autres : « *Mais vous, frères, ne vous lassez pas de* bien faire » (*2 Thessaloniciens* 3:13). C'est le verbe (*kalopoieō* / καλοποιέω).
 
 Le verbe assemble *kalos*, « beau, bon », et *poieō*, « faire ». On peut y entendre la bonté envers quelqu'un, ou simplement une conduite droite : la phrase ne nomme personne à qui l'on ferait du bien. Écrivant aux Galates, [[Shaʾul-de-Tarsos|Shāʾūl]] dit presque la même chose en deux mots séparés, « *faire le* kalon » (*Galates* 6:9).
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un repas trop lourd, une charge à payer, une personne qu'il faut nourrir : tout cela pèse. (*epibareō* / ἐπιβαρέω), c'est peser sur quelqu'un.
+Un repas trop lourd pèse, une personne qu'il faut nourrir aussi. (*epibareō* / ἐπιβαρέω), c'est peser sur quelqu'un.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Thessaloniciens comment lui et ses compagnons ont vécu chez eux : « *travaillant nuit et jour pour ne* epibarēsai *aucun de vous, nous vous avons annoncé la bonne nouvelle* d'**ʾĔlohīm** » (*1 Thessaloniciens* 2:9). La seconde lettre reprend presque les mêmes mots, et précise qu'ils n'ont mangé gratuitement le pain de personne (*2 Thessaloniciens* 3:8).
 

@@ -15,7 +15,7 @@ La Septante, la traduction grecque de la Bible hébraïque, tourne le verbe autr
 
 Dans une parabole, un collecteur d'impôts se tient à distance, se frappe la poitrine et dit : « **ʾĔlohīm**, hilasthēti *pour moi, celui qui manque la cible* » (*Luc* 18:13).
 
-La lettre aux Hébreux met les fautes elles-mêmes après le verbe : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] devait ressembler en tout à ses frères, pour être un **kohén gādōl** digne de confiance et « hilaskesthai *les* **ḥattāʾth** *du peuple* » (*Hébreux* 2:17). Les uns comprennent « les effacer », les autres « rendre **ʾĔlohīm** favorable à leur sujet ». Le verset ne tranche pas.
+La lettre aux Hébreux met les manquements eux-mêmes après le verbe : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] devait ressembler en tout à ses frères, pour être un **kohén gādōl** digne de confiance et « hilaskesthai *les* **ḥattāʾth** *du peuple* » (*Hébreux* 2:17). Les uns comprennent « les effacer », les autres « rendre **ʾĔlohīm** favorable à leur sujet ». Le verset ne tranche pas.
 
 ## D'où nous le savons
 

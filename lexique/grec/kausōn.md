@@ -11,7 +11,7 @@
 
 Des ouvriers ont travaillé depuis le matin. Au moment de la paie, ils protestent : les derniers venus reçoivent autant que nous, « *qui avons porté le poids du jour et le* kausōna » (*Matthieu* 20:12). Le (*kausōn* / καύσων) est la chaleur brûlante. C'est aussi un vent, celui qui apporte cette chaleur.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le rattache au vent du midi : « *quand vous voyez souffler le vent du midi, vous dites : il y aura du* kausōn, *et cela arrive* » (*Luc* 12:55).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le rattache au vent du midi : « *quand le vent du midi souffle, vous dites : il y aura du* kausōn, *et cela arrive* » (*Luc* 12:55).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il vient de l'orient. Six fois sur 7, l'hébreu a (*qādīm* / קָדִים | *kausōn* / καύσων), « l'orient ». Un vent *qādīm* se lève ainsi contre [[Yonah|Yōnāh]], et le soleil lui frappe la tête (*Jonas* 4:8).
 

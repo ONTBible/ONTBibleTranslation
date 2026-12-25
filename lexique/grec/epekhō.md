@@ -12,7 +12,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait de même à table, quand il remarque comment les invités choisissent les premières places (*Luc* 14:7). Et [[Timoteos|Timotheos]] reçoit ce conseil : « epekhe *à toi-même et à l'enseignement* » (*1 Timothée* 4:16).
 
-Deux emplois sont à part. En *Actes* 19:22, [[Shaʾul-de-Tarsos|Shāʾūl]] « tient » un temps en Asie : il y reste. En *Philippiens* 2:16, il écrit : « epekhontes *la parole de vie* ». On peut comprendre que les disciples de [[Filippoi]] la tendent aux autres, comme on présente une coupe, ou qu'ils la tiennent bien. Le verbe permet les deux.
+Deux emplois sont à part. En *Actes* 19:22, [[Shaʾul-de-Tarsos|Shāʾūl]] « tient » un temps en Asie : il y reste. En *Philippiens* 2:16, il écrit : « epekhontes *la parole de vie* ». On peut comprendre que les disciples de [[Filippoi]] la tendent aux autres, ou qu'ils la tiennent bien. Le verbe permet les deux.
 
 ## D'où nous le savons
 

@@ -19,7 +19,7 @@ Dans la *Bəřīth Ḥădāshāh*, c'est d'ordinaire une fête du calendrier d'[
 
 La Septante, la traduction grecque de la Bible hébraïque, a pris *heortē* pour (*ḥag* / חַג | *heortē* / ἑορτή), la fête : 48 fois sur 58 emplois comparés. Ce *ḥag* n'a pas reçu là d'autre nom grec.
 
-Huit autres fois, l'hébreu a *mōʿéd*, le moment fixé, le rendez-vous. ==Le grec a un seul mot où l'hébreu en tient deux== : la fête, et la date convenue.
+Huit autres fois, l'hébreu a *mōʿéd*, le moment fixé, le rendez-vous. ==Là, le grec dit la fête où l'hébreu dit la date convenue==. Mais ce *mōʿéd* reçoit le plus souvent un autre mot grec.
 
 ### Un jour qu'on craint
 

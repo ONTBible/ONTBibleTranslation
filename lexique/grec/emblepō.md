@@ -20,9 +20,9 @@ Dans sept des onze emplois, ==une parole suit ce regard==. Un homme riche vient 
 
 Un aveugle retrouve la vue en deux temps. D'abord il aperçoit des hommes « *comme des arbres* » qui marchent (*Marc* 8:24). Puis « *il* eneblepen *tout clairement* » (*Marc* 8:25).
 
-À l'inverse, [[Shaʾul-de-Tarsos|Shāʾūl]] raconte qu'il « *ne* eneblepon *plus, à cause de la* **kāvōd** *de cette lumière* », et qu'on l'a mené par la main jusqu'à [[Dammeseq|Dammèsèq]] (*Actes* 22:11).
+À l'inverse, [[Shaʾul-de-Tarsos|Shāʾūl]] raconte qu'il « *ne* eneblepon *pas, à cause de la* **kāvōd** *de cette lumière* », et qu'on l'a mené par la main jusqu'à [[Dammeseq|Dammèsèq]] (*Actes* 22:11).
 
-Le regard peut enfin devenir réflexion : « Emblepsate *vers les oiseaux du ciel* » (*Matthieu* 6:26).
+Le regard peut enfin devenir réflexion : « Emblepsate *vers les oiseaux du* **shāmayim** » (*Matthieu* 6:26).
 
 ## D'où nous le savons
 

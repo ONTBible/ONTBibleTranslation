@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Grand, plus grand, le plus grand : *megas*, *meizōn*, (*megistos* / μέγιστος). C'est le dernier degré. Le grec de ces textes s'en sert très peu. Pour demander quel est « *le plus grand* » commandement, *Matthieu* 22:36 dit simplement *megalē*, « grand ».
+Grand, plus grand, le plus grand : *megas*, *meizōn*, (*megistos* / μέγιστος). C'est le dernier degré. Le grec de ces textes s'en sert très peu. Pour demander quel est le plus grand commandement, *Matthieu* 22:36 dit simplement *megalē*, « grand ».
 
 La forme pleine ne paraît qu'une fois, dans la deuxième lettre de [[Kefaʾ|Kéfāʾ]] : « *les précieuses et* megista *promesses nous ont été données* » (*2 Pierre* 1:4). Aucune comparaison ne suit. On peut entendre « les plus grandes », ou seulement « très grandes ».
 

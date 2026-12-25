@@ -8,7 +8,7 @@
 
 Un propriétaire a loué sa vigne. Il envoie un serviteur chercher sa part de la récolte : on le bat et on le renvoie les mains vides. Il en envoie un autre, et « *celui-là aussi, ils* ekefaliōsan *et l'humilièrent* » (*Marc* 12:4).
 
-Le verbe (*kefalioō* / κεφαλιόω) vient du nom de la tête, *kefalē*. On comprend donc « frapper à la tête ». D'autres manuscrits l'écrivent *kefalaioō*. Ce verbe-là est connu, mais il veut dire « résumer », ce qui ne va pas ici. Le sens se devine d'après la scène.
+Le verbe (*kefalioō* / κεφαλιόω) vient du nom de la tête, *kefalē*. On comprend donc « frapper à la tête ». D'autres manuscrits l'écrivent *kefalaioō*. Ce verbe-là est connu, mais il veut dire d'ordinaire « résumer », ce qui ne va pas ici. Le sens se devine d'après la scène.
 
 ## D'où nous le savons
 

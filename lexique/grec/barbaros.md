@@ -15,7 +15,7 @@ Quelqu'un parle, et l'on n'entend que des sons. Le mot (*barbaros* / βάρβα�
 
 Le français « barbare » trompe donc, surtout à [[Melite|Melitē]]. Les *barbaroi* de l'île accueillent les naufragés : ils allument un feu et les reçoivent tous, à cause de la pluie et du froid, avec « *une humanité peu ordinaire* » (*Actes* 28:2).
 
-Ailleurs, « *Grecs et* barbaroi » veut dire tout le monde (*Romains* 1:14).
+Ailleurs, « *Aux Grecs et aux* barbarois » veut dire à tout le monde (*Romains* 1:14).
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que deux emplois comparés. Dans l'un, l'hébreu a *loʿéz*, un verbe qui dit marmonner : c'est le peuple étranger d'où sort [[Yisraʾel|Yisřāʾél]] (*Psaumes* 114:1).
 

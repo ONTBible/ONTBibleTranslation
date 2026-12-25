@@ -10,7 +10,7 @@ Une porte se ferme, et quelqu'un est resté dehors. (*apokleiō* / ἀποκλε
 
 Dans la Septante, 15 des 16 emplois comparés rendent (*sāgař* / סָגַר | *apokleiō* / ἀποκλείω), fermer. Le roi [[Shaʾul-fils-de-Qish|Shāʾūl]] croit ainsi tenir [[Dawid|Dāwid]], enfermé dans une ville « *à portes et à verrou* » (*1 Samuel* 23:7).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle, lui, d'un maître de maison qui se lève et « apokleisē *la porte* » (*Luc* 13:25). Dehors, on frappe, on demande à entrer. Il répond qu'il ne sait pas d'où ils sont.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle, lui, d'un maître de maison qui se lève et « apokleisē *la porte* » (*Luc* 13:25). Dehors, on frappe, on demande à entrer. Le maître répond qu'il ne sait pas d'où ils sont.
 
 ## D'où nous le savons
 

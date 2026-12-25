@@ -15,9 +15,9 @@ Le dauphin tient son museau hors de l'eau pour respirer. Un astre passe au-dessu
 
 ### Qui est plus haut ?
 
-Deux lettres pensent au pouvoir. « *Que toute* **nèfèsh** *se soumette aux autorités* huperekhousai » (*Romains* 13:1) ; et [[Kefaʾ|Kéfāʾ]] parle du roi « *comme* huperekhōn » (*1 Pierre* 2:13).
+Deux lettres pensent au pouvoir. « *Que toute* **nèfèsh** *se soumette aux autorités* huperekhousais » (*Romains* 13:1) ; et [[Kefaʾ|Kéfāʾ]] parle du roi « *comme* huperekhonti » (*1 Pierre* 2:13).
 
-La lettre aux Philippiens retourne la question. Que chacun, avec humilité, regarde les autres comme « huperekhontas *par rapport à soi-même* » (*Philippiens* 2:3). ==Le plus haut, c'est l'autre.==
+La lettre aux Philippiens retourne la question. « *Avec humilité, regardez-vous les uns les autres comme* huperekhontas *par rapport à vous-mêmes* » (*Philippiens* 2:3). ==Le plus haut, c'est l'autre.==
 
 La même lettre l'emploie pour ce qui n'a pas de rang : « *le* **shālōm** d'**ʾĔlohīm**, huperekhousa *toute pensée, gardera vos* **lév** » (*Philippiens* 4:7).
 

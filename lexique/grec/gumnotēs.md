@@ -10,13 +10,13 @@
 
 ## Ce que le mot dit
 
-Avoir froid parce qu'on n'a rien à se mettre. [[Shaʾul-de-Tarsos|Shāʾūl]] finit par là une longue liste de ce qu'il a traversé : « *dans le froid et la* gumnotēs » (*2 Corinthiens* 11:27). La (*gumnotēs* / γυμνότης) est l'état de celui qui est *gumnos*, nu ou mal vêtu.
+Avoir froid parce qu'on n'a rien à se mettre. [[Shaʾul-de-Tarsos|Shāʾūl]] le dit vers la fin d'une longue liste de ce qu'il a traversé : « *dans le froid et la* gumnotēs » (*2 Corinthiens* 11:27). La (*gumnotēs* / γυμνότης) est l'état de celui qui est *gumnos*, nu ou mal vêtu.
 
 Le mot revient dans une autre liste, entre la faim et le danger, quand il demande ce qui pourrait nous séparer de l'amour de l'Oint (*Romains* 8:35). Dans les deux cas, c'est le dénuement, celui du pauvre et du poursuivi.
 
 ### Le riche qui est nu
 
-L'*Apocalypse* le retourne. Une communauté se croit riche, et on lui répond qu'elle est nue. Il lui faut acheter des vêtements blancs, « *pour que ne paraisse pas la honte de ta* gumnotēs » (*Apocalypse* 3:18). Ici, il n'est plus question de froid : ==c'est d'être vu qu'il s'agit==.
+L'*Apocalypse* le retourne. Une communauté se croit riche, et on lui répond qu'elle est nue. On lui conseille d'acheter des vêtements blancs, « *pour que ne paraisse pas la honte de ta* gumnotēs » (*Apocalypse* 3:18). Ici, il n'est plus question de froid : ==c'est d'être vu qu'il s'agit==.
 
 ## D'où nous le savons
 

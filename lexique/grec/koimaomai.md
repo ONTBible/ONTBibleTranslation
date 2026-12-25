@@ -20,7 +20,7 @@ Elle est chez elle en hébreu aussi. Dans la Septante, la traduction grecque de 
 
 « [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] *notre ami* kekoimētai, *mais je vais le réveiller* » (*Jean* 11:11). Les disciples prennent la phrase au pied de la lettre.
 
-[[Stefanos]] meurt sous les pierres, et *Actes* 7:60 dit seulement : « ekoimēthē ». [[Shaʾul-de-Tarsos|Shāʾūl]] appelle l'Oint relevé d'entre les morts « *les prémices des* kekoimēmenoi » (*1 Corinthiens* 15:20), la première part d'une récolte. Il ne veut pas que les Thessaloniciens s'attristent pour les *koimōmenoi* « *comme les autres, qui n'ont pas d'espérance* » (*1 Thessaloniciens* 4:13).
+[[Stefanos]] meurt sous les pierres, et *Actes* 7:60 dit seulement : « ekoimēthē ». [[Shaʾul-de-Tarsos|Shāʾūl]] appelle l'Oint relevé d'entre les morts « *les prémices des* kekoimēmenōn » (*1 Corinthiens* 15:20), la première part d'une récolte. Il ne veut pas que les Thessaloniciens s'attristent pour les *koimōmenoi* « *comme les autres, qui n'ont pas d'espérance* » (*1 Thessaloniciens* 4:13).
 
 ## D'où nous le savons
 

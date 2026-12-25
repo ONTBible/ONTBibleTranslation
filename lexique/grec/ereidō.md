@@ -10,7 +10,7 @@
 
 Le navire de [[Shaʾul-de-Tarsos|Shāʾūl]] donne contre un lieu pris entre deux mers. « *La proue,* ereisasa, *resta immobile, et la poupe se défaisait sous la violence* » (*Actes* 27:41). L'avant est planté, l'arrière se brise.
 
-(*Ereidō* / ἐρείδω), c'est appuyer une chose contre une autre jusqu'à ce qu'elle tienne : caler, étayer, planter fermement le pied. Le verbe dit d'ordinaire un appui solide. Ici, c'est cette solidité qui perd le bateau : il ne peut plus bouger.
+(*Ereidō* / ἐρείδω), c'est appuyer une chose contre une autre jusqu'à ce qu'elle tienne : caler, étayer, planter fermement le pied. Au combat, chez les Grecs, un bouclier peut ainsi s'appuyer contre un autre bouclier.
 
 ## D'où nous le savons
 

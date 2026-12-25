@@ -13,7 +13,7 @@ Une foule crie, et son cri n'est pas grec. (*hallēlouia* / ἁλληλουϊά)
 
 La Septante, la traduction grecque de la Bible hébraïque, avait déjà gardé le cri sans le traduire, en tête de plusieurs psaumes et à la fin du dernier.
 
-Ici, il n'est que dans l'*Apocalypse*, quatre fois en six versets. La grande ville vient de tomber. Une foule nombreuse le dit dans le **shāmayim** (*Apocalypse* 19:1), le répète, puis les vingt-quatre anciens et les quatre vivants répondent : « *Amen,* hallēlouia » (*Apocalypse* 19:4). Les deux mots se suivent aussi à la fin d'un psaume (*Psaumes* 106:48).
+Ici, il n'est que dans l'*Apocalypse*, quatre fois en six versets. La grande ville vient de tomber. Une foule nombreuse le dit dans le **shāmayim** (*Apocalypse* 19:1), le répète, puis les vingt-quatre anciens et les quatre vivants se prosternent en disant : « *Amen,* hallēlouia » (*Apocalypse* 19:4). Les deux mots se suivent aussi à la fin d'un psaume (*Psaumes* 106:48).
 
 ## D'où nous le savons
 

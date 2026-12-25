@@ -8,7 +8,7 @@
 
 « *Il y eut alors les* enkainia *à* [[Yerushalayim|Yəřūshālayim]] *; c'était l'hiver* » (*Jean* 10:22). Dans (*enkainia* / ἐγκαίνια), on entend *kainos*, « neuf ». C'est la fête où l'on remet à neuf, où l'on rouvre un lieu pour son service.
 
-Celle-ci rappelle la remise en service du Temple par Judas Maccabée. L'hébreu l'appelle *ḥănukkāh*, la dédicace. Le même mot se lit en *Néhémie* 12:27, pour la muraille de [[Yerushalayim|Yəřūshālayim]], et la Septante, la traduction grecque de la Bible hébraïque, y met *enkainia*.
+Celle-ci rappelle la remise en service du Temple par Judas Maccabée. L'hébreu a un mot pour une dédicace, *ḥănukkāh*. On le lit en *Néhémie* 12:27, pour la muraille de [[Yerushalayim|Yəřūshālayim]]. La Septante, la traduction grecque de la Bible hébraïque, y met *enkainia*.
 
 ## D'où nous le savons
 

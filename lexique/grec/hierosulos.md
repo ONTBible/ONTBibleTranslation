@@ -13,7 +13,7 @@
 
 À [[Efesos]], la foule a traîné au théâtre deux compagnons de [[Shaʾul-de-Tarsos|Shāʾūl]] en criant le nom d'[[Artemis|Artémis]]. Le secrétaire de la ville la calme et prend leur défense : « *Vous avez amené ces hommes, qui ne sont ni* hierosulous *ni blasphémateurs de notre déesse* » (*Actes* 19:37).
 
-L'(*hierosulos* / ἱερόσυλος) est le pilleur de temple. Le mot s'élargit à quiconque s'en prend à ce qui est consacré. Dans une ville qui se dit gardienne du temple d'[[Artemis|Artémis]] (*Actes* 19:35), l'accusation aurait été lourde. L'homme qui parle l'écarte devant tous.
+L'(*hierosulos* / ἱερόσυλος) est le pilleur de temple. Le mot s'élargit à quiconque s'en prend à ce qui est consacré. La ville se dit gardienne du temple d'[[Artemis|Artémis]], rappelle le secrétaire (*Actes* 19:35). Il écarte pourtant l'accusation devant tous.
 
 ## D'où nous le savons
 

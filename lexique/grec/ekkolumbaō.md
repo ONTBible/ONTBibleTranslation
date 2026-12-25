@@ -10,7 +10,7 @@
 
 Se jeter d'un navire et gagner la terre à la nage : c'est (*ekkolumbaō* / ἐκκολυμβάω), de *kolumbaō*, « nager ».
 
-Le bateau qui porte [[Shaʾul-de-Tarsos|Shāʾūl]] s'est échoué, et l'arrière se brise sous les vagues. Les soldats veulent tuer les prisonniers, « *de peur que l'un d'eux,* ekkolumbēsas, *ne s'échappe* » (*Actes* 27:42). Le centurion les en empêche. Il ordonne même à ceux qui savent nager de sauter les premiers (*Actes* 27:43).
+Le bateau qui porte [[Shaʾul-de-Tarsos|Shāʾūl]] s'est échoué, et l'arrière se disloque. Les soldats veulent tuer les prisonniers, « *de peur que quelqu'un,* ekkolumbēsas, *ne s'échappe* » (*Actes* 27:42). Le centurion les en empêche. Il ordonne même à ceux qui savent nager de sauter les premiers (*Actes* 27:43).
 
 ## D'où nous le savons
 

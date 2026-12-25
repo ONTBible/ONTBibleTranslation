@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-Une brebis tombe dans un trou un jour de *shabbāth*. Qui ne la saisirait pas pour la relever (*Matthieu* 12:11) ? Deux aveugles se conduisent l'un l'autre : « *est-ce que les deux ne* empesountai *pas dans un trou ?* » (*Luc* 6:39). Le verbe (*empiptō* / ἐμπίπτω) ajoute « dans » à *piptō*, tomber.
+Une brebis tombe dans un trou un jour de *shabbāth*. Qui ne la saisirait pas pour la relever (*Matthieu* 12:11) ? Un aveugle en guide un autre : « *est-ce que les deux ne* empesountai *pas dans un trou ?* » (*Luc* 6:39). Le verbe (*empiptō* / ἐμπίπτω) ajoute « dans » à *piptō*, tomber.
 
 Le grec l'étend à ce qui prend un homme sans prévenir : une maladie, le sommeil, l'ennemi. Un voyageur attaqué est, mot à mot, tombé « *dans les brigands* » (*Luc* 10:36).
 
-La première lettre à [[Timoteos|Timotheos]] l'emploie trois fois pour des trous qu'on ne voit pas : un jugement, l'insulte et le piège, puis l'épreuve, pour « *ceux qui veulent être riches* » (*1 Timothée* 3:6 ; 3:7 ; 6:9).
+La première lettre à [[Timoteos|Timotheos]] l'emploie trois fois au figuré : on y tombe dans un jugement, dans l'insulte et le piège, puis dans l'épreuve, pour « *ceux qui veulent être riches* » (*1 Timothée* 3:6 ; 3:7 ; 6:9).
 
 Une fois, il n'y a plus de trou, mais des mains : « *Il est redoutable* d'empesein *dans les mains du* **ʾĔlohīm** *vivant* » (*Hébreux* 10:31).
 

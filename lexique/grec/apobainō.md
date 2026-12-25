@@ -8,7 +8,7 @@
 
 On quitte le bateau et l'on pose le pied à terre : (*apobainō* / ἀποβαίνω). Au bord du lac, les pêcheurs « *en étaient* apobantes *et lavaient les filets* » (*Luc* 5:2). Un matin, les disciples « apebēsan *à terre* » et voient un feu de braises, avec du poisson dessus, et du pain (*Jean* 21:9).
 
-Le même verbe se dit des événements. Une affaire aussi finit par toucher terre quelque part : le grec demande ==à quoi elle aboutit==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce aux siens qu'on les arrêtera et qu'on les mènera devant des rois : « *cela* apobēsetai *pour vous en témoignage* » (*Luc* 21:13).
+Le même verbe se dit des événements, pour dire ==à quoi ils aboutissent==. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce aux siens qu'on les arrêtera et qu'on les mènera devant des rois : « *cela* apobēsetai *pour vous en témoignage* » (*Luc* 21:13).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit dans les chaînes : « *je sais que cela* apobēsetai *pour moi en délivrance, par votre prière* » (*Philippiens* 1:19).
 

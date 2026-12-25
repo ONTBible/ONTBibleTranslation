@@ -15,13 +15,13 @@ Un filet est jeté à la mer et ramasse des prises « *de tout* genous » (*Ma
 
 Le mot peut être étroit ou large. C'est une famille, quand il s'agit de ceux « *qui étaient de* genous *de* **kohén gādōl** » (*Actes* 4:6). C'est un peuple entier, quand [[Shaʾul-de-Tarsos|Shāʾūl]] énumère ses dangers : « *dangers venant du* genous, *dangers venant des* **gōyim** » (*2 Corinthiens* 11:26). Son *genos*, ce sont ici les siens.
 
-C'est aussi la descendance. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se dit « *la racine et le* genos *de* [[Dawid|Dāwid]] » (*Apocalypse* 22:16). À Athènes, [[Shaʾul-de-Tarsos|Shāʾūl]] cite un poète grec sur **ʾĔlohīm** : « *car nous sommes aussi son* genos » (*Actes* 17:28).
+C'est aussi la descendance. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se dit « *la racine et le* genos *de* [[Dawid|Dāwid]] » (*Apocalypse* 22:16). À Athènes, [[Shaʾul-de-Tarsos|Shāʾūl]] reprend, à propos d'**ʾĔlohīm**, ce qu'ont dit des poètes grecs : « *car nous sommes aussi son* genos » (*Actes* 17:28).
 
 ### L'espèce
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 17 des 29 emplois comparés rendent (*min* / מִין | *genos* / γένος), l'espèce. C'est le mot du premier chapitre de la *Genèse*, où l'arbre donne du fruit « *lə-mīnō* », selon son espèce (*Genèse* 1:11).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] garde ce sens quand il compte parmi les dons « *des* genē *de langues* » (*1 Corinthiens* 12:10), des sortes de langues. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aussi, devant un *daimonion* tenace : « *Ce* genos *ne peut sortir par rien, sinon par la prière* » (*Marc* 9:29).
+[[Shaʾul-de-Tarsos|Shāʾūl]] garde ce sens quand il compte parmi les dons « *des* genē *de langues* » (*1 Corinthiens* 12:10), des sortes de langues. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aussi, quand ses disciples lui demandent pourquoi ils n'ont pas pu chasser une **řūaḥ** : « *Ce* genos *ne peut sortir par rien, sinon par la prière* » (*Marc* 9:29).
 
 ## D'où nous le savons
 

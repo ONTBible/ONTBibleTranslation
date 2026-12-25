@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-« Et pourtant. » (*kaitoi* / καίτοι) relance une phrase contre ce qu'on vient de dire. Il soude *kai*, « et », à *toi*, une particule qui insiste. Les orateurs grecs l'aimaient pour s'opposer une objection à eux-mêmes, souvent sous forme de question.
+« Et pourtant. » (*kaitoi* / καίτοι) relance une phrase contre ce qu'on vient de dire. Il soude *kai*, « et », à *toi*, une particule qui insiste. En grec, celui qui parle s'en sert pour s'opposer une objection à lui-même, souvent sous forme de question.
 
 Dans les *Actes*, des gens prennent [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour des dieux. Les deux hommes protestent. **ʾĔlohīm**, disent-ils, a laissé jadis tous les **gōyim** suivre leurs chemins ; « kaitoi *il ne s'est pas laissé lui-même sans témoin* » (*Actes* 14:17). Le témoin, ce sont les pluies et les saisons qui portent du fruit.
 

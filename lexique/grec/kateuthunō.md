@@ -11,7 +11,7 @@
 
 Des vaches tirent un chariot, et elles vont droit sur la route de [[Bet-Shemesh|Béth Shèmèsh]], sans tourner à droite ni à gauche. C'est la scène de *1 Samuel* 6:12, et la Septante, la traduction grecque de la Bible hébraïque, y met notre verbe : (*kateuthunō* / κατευθύνω), aller droit, rendre droit, diriger. On y entend *euthus*, « droit ». Les Grecs le disent d'un navire qu'on gouverne.
 
-Dans le Nouveau Testament, quelqu'un d'autre tient toujours la direction. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] chante la lumière qui vient « *pour diriger nos pieds sur un chemin de* **shālōm** » (*Luc* 1:79). [[Shaʾul-de-Tarsos|Shāʾūl]] demande qu'**ʾĔlohīm** et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dirigent son chemin vers les Thessaloniciens, qu'il voudrait revoir (*1 Thessaloniciens* 3:11).
+Dans le Nouveau Testament, quelqu'un d'autre tient toujours la direction. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] chante la lumière qui vient « *pour diriger nos pieds sur un chemin de* **shālōm** » (*Luc* 1:79). [[Shaʾul-de-Tarsos|Shāʾūl]] voudrait revoir les Thessaloniciens, et il demande qu'**ʾĔlohīm** et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] veuillent « *diriger notre chemin vers vous* » (*1 Thessaloniciens* 3:11).
 
 La troisième fois, ce ne sont plus des pieds : « *que le Seigneur dirige vos* **lév** *vers l'amour* d'**ʾĔlohīm** » (*2 Thessaloniciens* 3:5).
 

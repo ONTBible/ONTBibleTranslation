@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-On inspecte une troupe, on fait le tour d'une oliveraie. Regarder ainsi, avec soin, pour savoir, c'est (*katamanthanō* / καταμανθάνω). Le verbe contient *manthanō*, « apprendre » : ==les yeux regardent, et l'on en sort instruit==.
+On inspecte une troupe, on examine une oliveraie. Regarder ainsi, avec soin, pour savoir, c'est (*katamanthanō* / καταμανθάνω). Le verbe contient *manthanō*, « apprendre » : ==les yeux regardent, et l'on en sort instruit==.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour des fleurs. On s'inquiète du vêtement ? « Katamathete *les lis du champ, comme ils croissent : ils ne peinent pas et ne filent pas* » (*Matthieu* 6:28). Il ajoute que [[Shelomoh|Shəlomoh]], dans toute sa **kāvōd**, n'était pas vêtu comme l'un d'eux (6:29).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour des fleurs, en parlant à ceux qui s'inquiètent du vêtement : « Katamathete *les lis du champ, comme ils croissent : ils ne peinent pas et ne filent pas* » (*Matthieu* 6:28). Il ajoute que [[Shelomoh|Shəlomoh]], dans toute sa **kāvōd**, n'était pas vêtu comme l'un d'eux (6:29).
 
 ## D'où nous le savons
 

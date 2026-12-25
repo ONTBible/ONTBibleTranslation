@@ -9,11 +9,9 @@
 
 ## Ce que le mot dit
 
-### Tordu
-
 Du bois gauchi, un pied tourné, un visage qui grimace : le grec dit de tout cela (*diastrefō* / διαστρέφω), tordre. ==Ce qui était droit ne l'est plus.== De là, fausser une parole ou égarer quelqu'un.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'écrie : « *Ô génération sans confiance et* diestrammenē, *jusqu'à quand serai-je avec vous ?* » (*Matthieu* 17:17). La lettre aux Philippiens parle aussi d'une génération « *courbe et* diestrammenēs » (*Philippiens* 2:15). Le chant de [[Mosheh|Moshèh]] disait déjà cela du peuple, « génération tordue », et la Septante, la traduction grecque de la Bible hébraïque, y emploie ce verbe (*Deutéronome* 32:5).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'écrie : « *Ô génération sans confiance et* diestrammenē, *jusqu'à quand serai-je avec vous ?* » (*Matthieu* 17:17). La lettre aux Philippiens parle aussi d'une génération « *courbe et* diestrammenēs » (*Philippiens* 2:15). Le chant de [[Mosheh|Moshèh]] disait déjà cela du peuple, « *génération tordue* », et la Septante, la traduction grecque de la Bible hébraïque, y emploie ce verbe (*Deutéronome* 32:5).
 
 ### Une accusation qui va et vient
 

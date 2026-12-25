@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Ce que la terre a fait venir, le raisin sur la vigne, le grain dans le champ, c'est un (*genēma* / γένημα) : un produit du sol. Le nom sort de *ginomai*, « venir à l'existence ». Il ne faut pas le confondre avec *gennēma*, avec deux *n*, qui vient d'« engendrer » et se dit des petits d'un animal. Certaines éditions du texte grec ont pourtant mis l'un pour l'autre.
+Ce que la terre a fait venir, le raisin sur la vigne, le grain dans le champ, c'est un (*genēma* / γένημα) : un produit du sol. Le nom sort de *ginomai*, « venir à l'existence ». Il ne faut pas le confondre avec *gennēma*, avec deux *n*, qui vient d'« engendrer » et se dit des petits d'un homme ou d'un animal. Certaines éditions du texte grec ont pourtant mis l'un pour l'autre.
 
-Trois des quatre emplois sont la même parole, dite autour d'une coupe. « *Je ne boirai plus du* genēma *de la vigne, jusqu'à ce jour où je le boirai, nouveau, dans le règne* d'**ʾĔlohīm** » (*Marc* 14:25). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne dit pas « le vin » : il nomme ce que la vigne donne.
+Trois des quatre emplois sont la même parole, dite autour d'une coupe. « *Je ne boirai plus du* genēmatos *de la vigne, jusqu'à ce jour où je le boirai, nouveau, dans le règne* d'**ʾĔlohīm** » (*Marc* 14:25). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne dit pas « le vin » : il nomme ce que la vigne donne.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le mot en image. **ʾĔlohīm** fournit la semence au semeur, et il fera croître « *les* genēmata *de votre* **tsədāqāh** » (*2 Corinthiens* 9:10).
 

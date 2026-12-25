@@ -11,9 +11,9 @@
 
 ### Aller devant
 
-Chez Homère, une déesse passe devant, et l'on marche derrière elle. Ce geste, c'est (*hēgeomai* / ἡγέομαι). Le verbe veut dire conduire, puis commander.
+Chez Homère, un homme passe devant, et la déesse Athéna le suit. Passer devant, c'est (*hēgeomai* / ἡγέομαι). Le verbe veut dire conduire, puis commander.
 
-Les textes d'ici gardent ce sens dans une forme, *hēgoumenos*, « celui qui conduit ». [[Yosef-fils-de-Yaʿaqov|Yōséf]] est établi *hēgoumenos* sur [[Mitsrayim|Mitsřayim]] (*Actes* 7:10). La lettre aux Hébreux donne ce nom à ceux qui ont annoncé aux siens la parole d'**ʾĔlohīm** (*Hébreux* 13:7). Et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande que « l'hēgoumenos *soit comme celui qui sert* » (*Luc* 22:26).
+Les textes d'ici gardent ce sens dans une forme, *hēgoumenos*, « celui qui conduit ». [[Yosef-fils-de-Yaʿaqov|Yōséf]] est établi *hēgoumenos* sur [[Mitsrayim|Mitsřayim]] (*Actes* 7:10). La lettre aux Hébreux donne ce nom à ceux qui ont dit la parole d'**ʾĔlohīm** (*Hébreux* 13:7). Et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande que « l'hēgoumenos *soit comme celui qui sert* » (*Luc* 22:26).
 
 La Septante, la traduction grecque de la Bible hébraïque, a sous ce verbe plusieurs mots de chef. Le premier est (*nāgīd* / נָגִיד | *hēgeomai* / ἡγέομαι), le chef, 21 fois sur 62 emplois comparés. C'est le titre que **YHWH** donne à [[Dawid|Dāwid]], pris derrière le troupeau pour être *nāgīd* sur son peuple (*2 Samuel* 7:8).
 

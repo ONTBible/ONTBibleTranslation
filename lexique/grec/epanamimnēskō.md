@@ -10,7 +10,7 @@
 
 On redit une chose à quelqu'un qui la sait déjà. (*epanamimnēskō* / ἐπαναμιμνῄσκω) ajoute *epi* à un verbe qui veut dire « rappeler » : c'est rappeler encore, remettre en mémoire une fois de plus.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert avec tact, vers la fin de sa lettre aux Romains. Il vient de leur dire qu'ils sont remplis de toute connaissance. Il s'explique donc : « *Je vous ai écrit avec un peu d'audace, par endroits, comme pour vous remettre en mémoire* » (*Romains* 15:15). Il invoque pour cela la faveur que **ʾĔlohīm** lui a donnée.
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert vers la fin de sa lettre aux Romains. Il vient de leur dire qu'ils sont remplis de toute connaissance. Il s'explique donc : « *Je vous ai écrit avec un peu d'audace, par endroits, comme pour vous remettre en mémoire* » (*Romains* 15:15). Il invoque pour cela la faveur que **ʾĔlohīm** lui a donnée.
 
 Le verbe ne paraît nulle part ailleurs dans la *Bəřīth Ḥădāshāh*.
 

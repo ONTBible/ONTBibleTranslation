@@ -11,7 +11,7 @@
 
 On remet une chose en état, on la rend prête à servir : l'acte porte un nom, (*katartisis* / κατάρτισις). Il vient du verbe *katartizō*, réparer, ajuster. Les Grecs l'emploient pour un rétablissement, et aussi pour la formation de quelqu'un.
 
-À la fin d'une lettre sévère, [[Shaʾul-de-Tarsos|Shāʾūl]] se réjouit d'être faible quand les Corinthiens sont forts. Il ajoute : « *C'est cela aussi que nous demandons, votre* katartisin » (*2 Corinthiens* 13:9). « Perfection », qu'on lit dans des traductions, fait penser à un sommet. Ici, on peut entendre plus simplement ==que tout soit remis en place chez eux==.
+À la fin d'une lettre sévère, [[Shaʾul-de-Tarsos|Shāʾūl]] dit aux Corinthiens : nous nous réjouissons quand nous sommes faibles et que vous êtes forts. Il ajoute : « *C'est cela aussi que nous demandons, votre* katartisin » (*2 Corinthiens* 13:9). « Perfection », qu'on lit dans des traductions, fait penser à un sommet. Ici, on peut entendre plus simplement ==que tout soit remis en place chez eux==.
 
 ## D'où nous le savons
 

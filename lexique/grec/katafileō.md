@@ -8,7 +8,7 @@
 
 ### Le baiser donné
 
-Un fils revient, encore loin. Son père le voit, court, « *se jeta à son cou et le* katefilēsen » (*Luc* 15:20). Le verbe (*katafileō* / καταφιλέω) est fait sur *fileō*, « aimer, donner un baiser ». On le traduit souvent par « embrasser tendrement ». Une femme en pleurs « *lui* katefilei *les pieds* » (*Luc* 7:38), et les anciens d'[[Efesos]] font de même au cou de [[Shaʾul-de-Tarsos|Shāʾūl]], qui les quitte (*Actes* 20:37).
+Un fils revient, encore loin. Son père le voit, court, « *se jeta à son cou et le* katefilēsen » (*Luc* 15:20). Le verbe (*katafileō* / καταφιλέω) est fait sur *fileō*, « aimer, donner un baiser ». On le comprend parfois « embrasser avec tendresse ». Une femme en pleurs « *lui* katefilei *les pieds* » (*Luc* 7:38), et les anciens d'[[Efesos]] font de même au cou de [[Shaʾul-de-Tarsos|Shāʾūl]], qui les quitte (*Actes* 20:37).
 
 C'est aussi le baiser de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]]. Il avait annoncé : « *celui que j'embrasserai* », avec *fileō*. Puis « *il le* katefilēsen » (*Matthieu* 26:49). ==Le signe convenu a le verbe simple, le geste a le verbe fort.==
 

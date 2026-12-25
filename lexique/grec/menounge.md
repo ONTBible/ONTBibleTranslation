@@ -15,7 +15,7 @@ Une fois, il arrête un adversaire. L'homme vient de demander comment **ʾĔloh�
 
 Une autre fois, il répond à sa propre question. « *N'ont-ils pas entendu ?* Menounge ! » (*Romains* 10:18). Mais si, au contraire. Un psaume suit, où la voix va par toute la **ʾèřèts**.
 
-La troisième fois, il renchérit sur lui-même. Il vient d'écrire que ses anciens gains, il les tient pour une perte. Il reprend plus haut : « *mais* menounge, *je tiens tout pour une perte* » (*Philippiens* 3:8).
+La troisième fois, il renchérit sur lui-même. Il vient d'écrire que ses anciens gains, il les tient pour une perte. Il reprend plus haut : « *mais* menounge, *je tiens même tout pour une perte* » (*Philippiens* 3:8).
 
 ## D'où nous le savons
 

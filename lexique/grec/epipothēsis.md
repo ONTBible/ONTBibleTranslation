@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-[[Titos]] arrive avec des nouvelles de [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] avait écrit une lettre qui avait fait mal. On lui rapporte maintenant « *votre* epipothēsin, *vos lamentations, votre ardeur pour moi* » (*2 Corinthiens* 7:7). L'(*epipothēsis* / ἐπιπόθησις) est le désir ardent de ce qu'on n'a pas. Le verset ne dit pas de quoi ; on comprend d'ordinaire : de le revoir.
+[[Titos]] arrive avec des nouvelles de [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] avait écrit une lettre qui avait fait mal. On lui rapporte maintenant « *votre* epipothēsin, *votre lamentation, votre ardeur pour moi* » (*2 Corinthiens* 7:7). L'(*epipothēsis* / ἐπιπόθησις) est le désir ardent de ce qu'on n'a pas. Le verset ne dit pas de quoi ; on comprend d'ordinaire : de le revoir.
 
 Quelques lignes plus loin, le mot revient dans une liste de ce que la tristesse a produit chez eux : de l'empressement, une défense, de l'indignation, de la crainte, une *epipothēsis*, de l'ardeur, une punition (*2 Corinthiens* 7:11).
 

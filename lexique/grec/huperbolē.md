@@ -14,7 +14,7 @@ Les disques volent, et l'un d'eux tombe plus loin que les autres : c'est une (*h
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] est le seul à l'employer ici, huit fois, dont cinq dans *2 Corinthiens*. Cinq fois, il écrit *kath' huperbolēn*, « à l'excès ». Il le dit de son propre passé : « kath' huperbolēn *je persécutais le* **qāhāl** d'**ʾĔlohīm** » (*Galates* 1:13).
 
-Une fois, il redouble le mot, faute d'en trouver un plus grand. La détresse légère du moment produit « kath' huperbolēn eis huperbolēn *un poids* aiōnios *de* **kāvōd** » (*2 Corinthiens* 4:17) : d'excès en excès.
+Une fois, il redouble le mot. La détresse légère du moment produit « kath' huperbolēn eis huperbolēn *un poids* aiōnios *de* **kāvōd** » (*2 Corinthiens* 4:17) : d'excès en excès.
 
 Ailleurs, l'excès a un propriétaire. Le trésor est dans des vases d'argile, « *afin que* l'huperbolē *de la puissance soit* d'**ʾĔlohīm** *et ne vienne pas de nous* » (*2 Corinthiens* 4:7).
 

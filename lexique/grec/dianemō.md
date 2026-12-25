@@ -6,9 +6,9 @@
 
 ## Ce que le mot dit
 
-Le verbe (*dianemō* / διανέμω) sert à distribuer : des honneurs, des parts, des biens. Chacun en reçoit un peu, et la chose finit par être partout.
+Le verbe (*dianemō* / διανέμω) sert à distribuer : des honneurs, des parts, des biens.
 
-C'est ce que craint le conseil réuni à [[Yerushalayim|Yəřūshālayim]]. [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ont guéri un homme, tout le monde le sait. Il faut menacer les deux hommes, « *afin que cela ne* dianemēthē *pas davantage dans le peuple* » (*Actes* 4:17). Nous disons qu'une nouvelle « se répand », comme de l'eau. ==Le grec la distribue==, de l'un à l'autre.
+Une nouvelle aussi peut se distribuer. C'est ce que craint le conseil réuni à [[Yerushalayim|Yəřūshālayim]]. [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ont guéri un homme, tout le monde le sait. Il faut menacer les deux hommes, « *afin que cela ne* dianemēthē *pas davantage dans le peuple* » (*Actes* 4:17). Nous disons qu'une nouvelle « se répand », comme de l'eau. ==Le grec la distribue==, comme des parts.
 
 ## D'où nous le savons
 

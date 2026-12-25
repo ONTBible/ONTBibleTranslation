@@ -18,9 +18,9 @@ Chez les Grecs, le même mot sert aussi pour le temps : « après que », « 
 
 ### Sinon
 
-Un troisième emploi surprend davantage, et neuf phrases environ le montrent. *Epei* y veut dire « sinon ». ==Une moitié de la phrase est restée muette== : « puisque, [si c'était autrement]… ».
+Un troisième emploi surprend davantage, et huit ou neuf phrases le montrent. *Epei* y veut dire « sinon ». ==Une moitié de la phrase est restée muette== : « puisque, [si c'était autrement]… ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] avertit celui qui se croit solide : demeure dans la bonté d'**ʾĔlohīm**, « epei *toi aussi tu seras retranché* » (*Romains* 11:22). Il s'en sert volontiers pour montrer qu'une idée ne tient pas. **ʾĔlohīm** serait-il injuste ? « *Que cela n'arrive pas !* Epei *comment* **ʾĔlohīm** *jugera-t-il le monde ?* » (*Romains* 3:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] avertit celui qui tient par la confiance : demeure dans la bonté d'**ʾĔlohīm**, « epei *toi aussi tu seras retranché* » (*Romains* 11:22). Il s'en sert volontiers pour montrer qu'une idée ne tient pas. **ʾĔlohīm** serait-il injuste ? « *Que cela n'arrive pas !* Epei *comment* **ʾĔlohīm** *jugera-t-il le monde ?* » (*Romains* 3:6).
 
 Aux Corinthiens, il n'a pas interdit de croiser les gens avides ou les voleurs de ce monde, « epei *il vous faudrait donc sortir du monde* » (*1 Corinthiens* 5:10).
 

@@ -13,7 +13,7 @@ Deux armées sont en guerre, et un homme passe de l'une à l'autre avec un messa
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] prend ce nom deux fois, dans les lettres à [[Timoteos|Timotheos]] : « *j'ai été établi* kērux *et* **shālīaḥ** » (*1 Timothée* 2:7). Les deux mots se suivent aussi dans *2 Timothée* 1:11. Le second dit qu'il est envoyé, le premier qu'il le dit tout haut.
 
-Un ancien porte ce titre, lui aussi. **ʾĔlohīm** « *garda* [[Noaḥ]], *le huitième,* kēruka *de* **tsədāqāh** » (*2 Pierre* 2:5), quand il fit venir le **mabbūl**.
+Un homme des premiers temps porte ce titre, lui aussi. **ʾĔlohīm** « *garda* [[Noaḥ]], *le huitième,* kēruka *de* **tsədāqāh** » (*2 Pierre* 2:5), quand il fit venir le **mabbūl**.
 
 ## D'où nous le savons
 

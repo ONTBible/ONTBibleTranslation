@@ -20,11 +20,11 @@ Le verbe répond d'abord à une recherche. « *Cherchez, et vous* heurēsete �
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours pour un seul verbe : (*mātsāʾ* / מָצָא | *heuriskō* / εὑρίσκω), 273 fois sur 297 emplois comparés.
 
-Une façon de parler hébraïque passe avec lui. [[Noaḥ]] « *trouva faveur aux yeux de* **YHWH** » (*Genèse* 6:8), et l'hébreu a bien *mātsāʾ*. Le **malʾākh** le redit en grec à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « heures *faveur auprès* d'**ʾĔlohīm** » (*Luc* 1:30). ==La faveur se trouve, comme une chose posée sur le chemin.== Elle vient d'un autre.
+Une façon de parler hébraïque passe avec lui. [[Noaḥ]] « *trouva faveur aux yeux de* **YHWH** » (*Genèse* 6:8), et l'hébreu a bien *mātsāʾ*. Le **malʾākh** le redit en grec à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « heures *faveur auprès* d'**ʾĔlohīm** » (*Luc* 1:30). Dans les deux langues, ==la faveur se trouve==.
 
 ### Être trouvé tel
 
-Au passif, le verbe dit ce qui se découvre de quelqu'un. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] « heurethē *enceinte* » (*Matthieu* 1:18). À des intendants, on demande « *que l'on* heurethē *digne de confiance* » (*1 Corinthiens* 4:2). C'est le mot de l'examen, quand on regarde de près et qu'on dit ce qu'il en est.
+Au passif, le verbe dit ce qui se découvre de quelqu'un. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] « heurethē *enceinte* » (*Matthieu* 1:18). À des intendants, on demande « *que l'on* heurethē *digne de confiance* » (*1 Corinthiens* 4:2).
 
 Avec une négation, il dit la disparition. [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] « *n'était plus trouvé, parce* qu'**ʾĔlohīm** *l'avait transféré* » (*Hébreux* 11:5).
 

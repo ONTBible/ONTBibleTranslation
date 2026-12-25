@@ -12,7 +12,7 @@ Un homme est assis, et il est habillé. Pour l'habit, le grec a (*himatizō* / �
 
 Cet homme était celui que les *daimonia* tenaient. *Luc* a prévenu : depuis longtemps, il ne portait plus d'*himation* et vivait dans les tombeaux (*Luc* 8:27). Les gens de l'endroit viennent voir. Ils le trouvent « *assis,* himatismenon *et dans son bon sens, aux pieds de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *et ils eurent peur* » (*Luc* 8:35).
 
-*Marc* 5:15 aligne les trois mêmes mots : assis, vêtu, sensé. Mais il n'a pas dit avant que l'homme était nu. ==Chez lui, c'est l'habit retrouvé qui l'apprend.== Personne ne raconte qui a donné le vêtement.
+*Marc* 5:15 aligne les trois mêmes mots : assis, vêtu, sensé. Mais il n'a pas dit avant que l'homme était nu. ==Chez lui, seul l'habit retrouvé le laisse entendre.== Aucun des deux récits ne dit d'où vient le vêtement.
 
 ## D'où nous le savons
 

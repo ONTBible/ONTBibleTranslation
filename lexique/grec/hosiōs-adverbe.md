@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Comment s'est-on conduit chez des gens qui vous ont vu travailler de nuit comme de jour ? [[Shaʾul-de-Tarsos|Shāʾūl]] répond par trois adverbes, et le premier est (*hosiōs* / ὁσίως) : à la manière de celui qui est *hosios*, qui respecte ce qu'il doit à **ʾĔlohīm**.
+[[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux gens de [[Thessalonike|Thessalonikē]] qu'il a travaillé chez eux de nuit comme de jour. Trois adverbes disent comment il s'y est conduit, et le premier est (*hosiōs* / ὁσίως) : à la manière de celui qui est *hosios*, qui respecte ce qu'il doit à **ʾĔlohīm**.
 
 « *Vous êtes témoins, et* **ʾĔlohīm** *aussi, combien c'est* hosiōs, *justement et sans reproche que nous avons été envers vous qui faites confiance* » (*1 Thessaloniciens* 2:10).
 

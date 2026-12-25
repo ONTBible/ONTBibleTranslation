@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-Tirer sur la plante jusqu'à ce que la racine vienne. *Rhiza* est la racine, *ek* veut dire « hors de » : (*ekrizoō* / ἐκριζόω), c'est déraciner. Une plante coupée peut repartir ; celle-là, non.
+Tirer sur la plante jusqu'à ce que la racine vienne. *Rhiza* est la racine, *ek* veut dire « hors de » : (*ekrizoō* / ἐκριζόω), c'est déraciner.
 
 Dans un champ, l'ivraie a poussé avec le blé. Les serviteurs veulent l'arracher. Le maître refuse : « *Non, de peur qu'en ramassant l'ivraie vous n'*ekrizōsēte *le blé avec elle* » (*Matthieu* 13:29).
 
-Ailleurs, la confiance suffit à déplacer un arbre. Grosse comme une graine de moutarde, elle permettrait de dire à ce mûrier : « Ekrizōthēti *et plante-toi dans la mer* » (*Luc* 17:6).
+Ailleurs, la confiance suffit à déplacer un arbre. Grosse comme une graine de moutarde, elle permettrait de dire à ce mûrier : « Ekrizōthēti *et sois planté dans la mer* » (*Luc* 17:6).
 
-La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] s'en sert contre des gens qui festoient sans crainte aux repas des frères : des arbres d'automne sans fruit, « *deux fois morts,* ekrizōthenta » (*Jude* 1:12).
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] s'en sert contre des gens qui festoient sans crainte dans les repas d'amour : des arbres d'automne sans fruit, « *deux fois morts,* ekrizōthenta » (*Jude* 1:12).
 
 ## D'où nous le savons
 

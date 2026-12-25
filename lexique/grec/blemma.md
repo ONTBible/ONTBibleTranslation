@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un coup d'œil, un regard qu'on jette : c'est (*blemma* / βλέμμα), nom tiré de *blepō*, « regarder ». D'ordinaire, il dit la façon dont quelqu'un regarde.
+Un coup d'œil, un regard qu'on jette : c'est (*blemma* / βλέμμα), nom tiré de *blepō*, « regarder ». D'ordinaire, il dit le regard que quelqu'un pose.
 
 Ici, il dit plutôt ce qui entre par les yeux. [[Lot|Lōt]] habite au milieu de gens sans loi. « *Par le* blemma *et par l'ouïe* », ce **tsaddīq** tourmentait chaque jour sa **nèfèsh** à cause de ce qu'ils faisaient (*2 Pierre* 2:8).
 

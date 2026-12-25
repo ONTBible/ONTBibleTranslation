@@ -12,7 +12,7 @@
 
 Une eau, un plat qui n'est plus froid et qui ne brûle pas : (*khliaros* / χλιαρός), « tiède ». Le mot vient d'un verbe qui veut dire « devenir chaud ». Il n'a rien de blâmable en soi.
 
-L'Apocalypse le dit d'un **qāhāl**, celui de [[Laodikeia]] : « *parce que tu es* khliaros, *ni brûlant ni froid, je vais te vomir de ma bouche* » (*Apocalypse* 3:16). L'image est celle de ce qu'on a mis en bouche. Le verset d'avant souhaite que ce **qāhāl** soit « *froid ou brûlant* » : ==les deux bouts conviennent, le milieu non.==
+Dans l'Apocalypse, une lettre est adressée au **malʾākh** du **qāhāl** de [[Laodikeia]] : « *parce que tu es* khliaros, *ni brûlant ni froid, je vais te vomir de ma bouche* » (*Apocalypse* 3:16). Le verset d'avant disait : « *Si seulement tu étais froid ou brûlant* » (3:15) : ==les deux bouts conviennent, le milieu non.==
 
 ## D'où nous le savons
 

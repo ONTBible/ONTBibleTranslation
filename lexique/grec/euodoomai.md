@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-Avoir bonne route : c'est le premier sens de (*euodoomai* / εὐοδόομαι), fait de *eu*, « bien », et de *hodos*, le chemin. Les Grecs l'ont dit ensuite de tout ce qui avance comme il faut, une affaire, une vie. « Réussir » fait oublier qu'il y avait un voyage.
+Avoir bonne route : c'est le premier sens de (*euodoomai* / εὐοδόομαι), fait de *eu*, « bien », et de *hodos*, le chemin. Les Grecs l'ont dit ensuite des choses qui avancent comme il faut, une affaire par exemple. « Réussir » fait oublier qu'il y avait un voyage.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le sait encore. Il demande dans ses prières « *si enfin, un jour,* euodōthēsomai, *par la volonté* d'**ʾĔlohīm**, *pour venir vers vous* » (*Romains* 1:10). ==Il s'agit bien d'aller à [[Rome|Rōmē]].==
 
-Ailleurs, le chemin a disparu. Pour la collecte, chacun met de côté chez lui, le premier jour de la semaine, « *ce en quoi il* euodōtai » (*1 Corinthiens* 16:2), selon ce qu'il a pu gagner. Et l'ancien écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] : « *je souhaite qu'en tout tu* euodousthai *et sois en bonne santé, comme* euodoutai *ta* **nèfèsh** » (*3 Jean* 1:2).
+Ailleurs, le chemin a disparu. Pour la collecte, chacun met de côté chez lui, chaque premier jour de la semaine, « *ce en quoi il* euodōtai » (*1 Corinthiens* 16:2), selon ce qu'il a pu gagner. Et l'ancien écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] : « *je souhaite qu'en tout tu* euodousthai *et sois en bonne santé, comme* euodoutai *ta* **nèfèsh** » (*3 Jean* 1:2).
 
 ## D'où nous le savons
 

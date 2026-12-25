@@ -22,9 +22,9 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, ce verbe est su
 
 ### Réjouir quelqu'un
 
-Une seule fois, le verbe est actif. [[Shaʾul-de-Tarsos|Shāʾūl]] a fait de la peine aux Corinthiens, et il le regrette pour lui aussi : « *qui est* l'eufrainōn *pour moi, sinon celui que j'attriste ?* » (*2 Corinthiens* 2:2).
+Une seule fois, le verbe est actif. [[Shaʾul-de-Tarsos|Shāʾūl]] a décidé de ne pas retourner chez les Corinthiens dans la tristesse. S'il les attriste, demande-t-il, « *qui est* l'eufrainōn *pour moi, sinon celui que j'attriste ?* » (*2 Corinthiens* 2:2).
 
-La joie peut aussi être mauvaise. Dans l'Apocalypse, deux **nəvīʾīm** sont morts, et les habitants de la **ʾèřèts** « eufrainontai *et s'enverront des cadeaux* » (*Apocalypse* 11:10).
+On se réjouit aussi d'une mort. Dans l'Apocalypse, deux **nəvīʾīm** ont été tués, et les habitants de la **ʾèřèts** « eufrainontai *et s'enverront des cadeaux* » (*Apocalypse* 11:10).
 
 ## D'où nous le savons
 

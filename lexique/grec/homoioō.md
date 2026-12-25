@@ -10,7 +10,7 @@
 
 ### Mettre côte à côte
 
-« *À quoi donc* homoiōsō *les hommes de cette génération ?* » (*Luc* 7:31). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cherche une image, et il la trouve sur la place du marché : des enfants assis qui s'interpellent. Comparer, c'est l'un des deux sens du verbe (*homoioō* / ὁμοιόω), tiré de *homoios*, « pareil ». Il ouvre volontiers les paraboles : huit de ses quinze emplois sont en *Matthieu*.
+« *À quoi donc* homoiōsō *les hommes de cette génération ?* » (*Luc* 7:31). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cherche une image, et il la trouve sur la place du marché : des enfants assis qui s'interpellent. Comparer, c'est l'un des deux sens du verbe (*homoioō* / ὁμοιόω), tiré de *homoios*, « pareil ». Il sert à ouvrir des paraboles : « *Le règne des* **shāmayim** hōmoiōthē *à un homme qui a semé une bonne semence* » (*Matthieu* 13:24).
 
 ### Devenir pareil
 
@@ -20,7 +20,7 @@ L'autre sens touche la chose elle-même : rendre semblable, ou devenir semblable
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que huit emplois comparés. Six fois l'hébreu a (*dāmāh* / דָּמָה | *homoioō* / ὁμοιόω), « ressembler ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite un de ces versets, de [[Yeshaʿyahu|Yəshaʿyāhū]]. Sans la **zèřaʿ** que **YHWH** nous a laissée, « *comme* [[Sedom|Sədom]] *nous serions devenus, et comme* [[ʿAmorah|ʿĂmořāh]] *nous* hōmoiōthēmen » (*Romains* 9:29). En hébreu, le verset finit sur *dāmīnū*, « nous ressemblerions » (*Ésaïe* 1:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite un de ces versets, de [[Yeshaʿyahu|Yəshaʿyāhū]]. Si **YHWH** ne nous avait pas laissé une semence, « *comme* [[Sedom|Sədom]] *nous serions devenus, et comme* [[ʿAmorah|ʿĂmořāh]] *nous* hōmoiōthēmen » (*Romains* 9:29). En hébreu, le verset finit sur *dāmīnū*, « nous ressemblerions » (*Ésaïe* 1:9).
 
 ## D'où nous le savons
 

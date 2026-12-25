@@ -16,13 +16,13 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prévient [[Kefaʾ|Kéfāʾ]] : « *en cette nuit, avant qu'un coq chante, trois fois tu m'*aparnēsē » (*Matthieu* 26:34). Il répond qu'il mourrait plutôt. Dans *Luc*, l'annonce dit le contenu exact : « *trois fois tu* aparnēsē *me connaître* » (*Luc* 22:34).
 
-Le grec fait alors une chose curieuse. Quand la servante l'interroge et que cela arrive, *Matthieu* et *Luc* écrivent le verbe court, *arneomai* (*Matthieu* 26:70 ; *Luc* 22:57). Le verbe long revient au moment où il se souvient de la phrase (*Matthieu* 26:75).
+Quand cela arrive, devant une servante, *Matthieu* et *Luc* écrivent le verbe court, *arneomai* (*Matthieu* 26:70 ; *Luc* 22:57). Le verbe long revient au moment où il se souvient de la phrase (*Matthieu* 26:75 ; *Luc* 22:61).
 
 ### Se renier soi-même
 
-« *Si quelqu'un veut venir derrière moi, qu'il* aparnēsasthō *soi-même, qu'il prenne sa croix et me suive* » (*Marc* 8:34). Le français reçu dit « renoncer à soi-même », et l'on pense à des privations. Le verbe est celui de [[Kefaʾ|Kéfāʾ]] cette nuit-là : dire de soi ce qu'il a dit d'un autre, « je ne le connais pas ».
+« *Si quelqu'un veut venir derrière moi, qu'il* aparnēsasthō *soi-même, qu'il prenne sa croix et me suive* » (*Marc* 8:34). Le français reçu dit « renoncer à soi-même », et l'on pense à des privations. Mais c'est le même verbe que pour [[Kefaʾ|Kéfāʾ]]. On peut donc l'entendre ainsi : dire de soi ce qu'il a dit d'un autre, « *je ne le connais pas* » (*Luc* 22:57).
 
-Une phrase de *Luc* met les deux verbes en regard : celui qui m'aura renié devant les hommes « aparnēthēsetai *devant les* **malʾākhīm** » d'**ʾĔlohīm** (*Luc* 12:9).
+Une phrase de *Luc* met les deux verbes en regard : celui qui m'aura renié devant les hommes « aparnēthēsetai *devant les* **malʾākhīm** d'**ʾĔlohīm** » (*Luc* 12:9).
 
 ## D'où nous le savons
 

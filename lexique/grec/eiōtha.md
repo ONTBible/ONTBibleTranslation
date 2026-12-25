@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive à [[Natsrat|Nātsəřath]], où il a été élevé. Le jour du *shabbāth*, il entre dans la synagogue « *selon son habitude* » (*Luc* 4:16). Le grec dit *kata to eiōthos*, d'après le verbe (*eiōtha* / εἴωθα), avoir l'habitude. Un autre récit le montre devant les foules : « *comme il* eiōthei, *de nouveau il les enseignait* » (*Marc* 10:1).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive à [[Natsrat|Nātsəřath]], où il a été élevé. Le jour du *shabbāth*, il entre dans la synagogue « *selon son habitude* » (*Luc* 4:16). Le grec dit *kata to eiōthos*, d'après le verbe (*eiōtha* / εἴωθα), avoir l'habitude. Un autre récit le montre devant les foules : « *comme il* eiōthei, *de nouveau il les enseignait* » (*Marc* 10:1), comme il en avait l'habitude.
 
-Sa forme est curieuse. C'est celle du passé accompli, mais elle vaut pour le présent : ==on s'est habitué, donc on a l'habitude==.
+Sa forme est curieuse. *Eiōtha* est au passé accompli, mais il vaut pour le présent : ==on s'est habitué, donc on a l'habitude==.
 
-Le même tour décrit [[Shaʾul-de-Tarsos|Shāʾūl]] à [[Thessalonike|Thessalonikē]]. « *Selon l'habitude de* [[Shaʾul-de-Tarsos|Shāʾūl]] », il entre chez les *Yəhūdīm*, et pendant trois *shabbāth* il discute avec eux à partir des Écritures (*Actes* 17:2).
+Le même tour décrit [[Shaʾul-de-Tarsos|Shāʾūl]] à [[Thessalonike|Thessalonikē]]. « *Selon l'habitude de* [[Shaʾul-de-Tarsos|Shāʾūl]] », il entre chez les [[Ioudaioi|Yəhūdīm]], et pendant trois *shabbāth* il discute avec eux à partir des Écritures (*Actes* 17:2).
 
-Une habitude peut aussi appartenir à une charge. À la fête, le gouverneur « eiōthei », avait coutume de relâcher à la foule un prisonnier, celui qu'elle voulait (*Matthieu* 27:15).
+Une habitude peut aussi appartenir à une charge. À la fête, le gouverneur « eiōthei *relâcher à la foule un prisonnier, celui qu'ils voulaient* » : il en avait la coutume (*Matthieu* 27:15).
 
 ## D'où nous le savons
 

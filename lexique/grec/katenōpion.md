@@ -10,7 +10,7 @@
 
 Se tenir sous les yeux de quelqu'un, bien en face. (*katenōpion* / κατενώπιον) est un mot renforcé : *enōpion* veut déjà dire « devant », et *kata* y ajoute le face-à-face. Son voisin *katenanti* sert volontiers pour un village ou un bâtiment. Lui, dans le Nouveau Testament, ne sert que pour **ʾĔlohīm** et sa **kāvōd**.
 
-Ses trois emplois se ressemblent beaucoup. **ʾĔlohīm** nous a choisis pour que nous soyons « **qādōsh** *et sans défaut* katenōpion *lui, dans l'amour* » (*Éphésiens* 1:4). Il a réconcilié ses ennemis pour les présenter **qādōsh**, sans défaut et sans reproche devant lui (*Colossiens* 1:22). Et il a la force de vous faire tenir debout « katenōpion *sa* **kāvōd**, *sans défaut, dans l'allégresse* » (*Jude* 1:24). ==Chaque fois, « sans défaut » accompagne le mot.==
+Ses trois emplois se ressemblent beaucoup. **ʾĔlohīm** nous a choisis pour que nous soyons « **qādōsh** *et sans défaut* katenōpion *lui, dans l'amour* » (*Éphésiens* 1:4). D'anciens ennemis ont été réconciliés, « *pour vous présenter* **qādōsh**, *sans défaut et sans reproche* katenōpion *lui* » (*Colossiens* 1:22). Et **ʾĔlohīm** peut vous faire tenir debout « katenōpion *sa* **kāvōd**, *sans défaut, dans l'allégresse* » (*Jude* 1:24). ==Chaque fois, « sans défaut » accompagne le mot.==
 
 La Septante l'emploie aussi, surtout dans *Josué*, là où l'hébreu dit « au visage de ». Cinq emplois seulement ont pu être comparés.
 

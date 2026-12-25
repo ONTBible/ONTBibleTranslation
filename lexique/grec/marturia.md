@@ -13,13 +13,13 @@
 
 Le tribunal cherche contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] une *marturia* pour le faire mourir, et n'en trouve pas (*Marc* 14:55). Beaucoup viennent mentir, mais « *les* marturiai *n'étaient pas égales* » (*Marc* 14:56). La (*marturia* / μαρτυρία) est la déposition, ce que le témoin déclare. On peut la peser, la comparer, la refuser.
 
-*Jean* aime ce mot autant que son verbe : 14 emplois sur 37. À la fin, quelqu'un répond du disciple qui a écrit : « *nous savons que sa* marturia *est vraie* » (*Jean* 21:24).
+Le mot revient surtout chez *Jean* : 14 emplois sur 37. À la fin, quelqu'un répond du disciple qui a écrit : « *nous savons que sa* marturia *est vraie* » (*Jean* 21:24).
 
-### Ce que YHWH déclare
+### Un témoignage sûr
 
-La Septante, la traduction grecque de la Bible hébraïque, emploie *marturia* pour (*ʿédūth* / עֵדוּת | *marturia* / μαρτυρία), « témoignage », dans 9 cas comparés sur 14. Dans les Psaumes, « *la* ʿédūth *de* **YHWH** *est sûre, elle rend sage le simple* » (*Psaumes* 19:8 (19:7)). Le témoin, ici, est **YHWH**, et son témoignage s'apprend.
+La Septante, la traduction grecque de la Bible hébraïque, emploie *marturia* pour (*ʿédūth* / עֵדוּת | *marturia* / μαρτυρία), « témoignage », dans 9 cas comparés sur 14. Dans les Psaumes, « *la* ʿédūth *de* **YHWH** *est sûre, rendant sage le simple* » (*Psaumes* 19:8 (19:7)). Le mot désigne là ce que **YHWH** a déclaré et que l'on peut apprendre.
 
-### Celle de Yéshūaʿ
+### Portée par lui, ou sur lui
 
 L'Apocalypse parle de ceux qui « *ont la* marturia *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Apocalypse* 12:17). Le grec laisse deux lectures : la parole que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a portée, ou celle que l'on porte à son sujet.
 

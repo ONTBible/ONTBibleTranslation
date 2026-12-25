@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Un rire peut faire partie d'un supplice. La lettre aux Hébreux rappelle ce que d'autres ont enduré avant ses auditeurs : « *d'autres ont fait l'épreuve des* empaigmoi *et des fouets, et encore des liens et de la prison* » (*Hébreux* 11:36). Le mot (*empaigmos* / ἐμπαιγμός) est la moquerie subie. Ici elle est au pluriel : des moqueries, coup après coup.
+Un rire peut faire partie d'un supplice. La lettre aux Hébreux rappelle ce que d'autres ont enduré avant ses auditeurs : « *d'autres ont fait l'épreuve des* empaigmoi *et des fouets, et encore des liens et de la prison* » (*Hébreux* 11:36). Le mot (*empaigmos* / ἐμπαιγμός) est la moquerie subie. Ici elle est au pluriel.
 
-La liste la place à côté du fouet et de la prison. Elle compte donc parmi les choses qu'on endure, comme les coups. Le verbe de la même famille, *empaizō*, sert dans les récits de la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+La liste la place à côté du fouet et de la prison. Le verbe de la même famille, *empaizō*, sert dans les récits de la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## D'où nous le savons
 

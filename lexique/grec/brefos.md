@@ -13,9 +13,9 @@ L'enfant dans le ventre de sa mère, et le même enfant à peine né : le grec a
 
 Luc emploie le mot des deux côtés de la naissance. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] entend la salutation de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], et « *le* brefos *bondit dans son ventre* » (*Luc* 1:41). Au chapitre suivant, des bergers reçoivent un signe : « *vous trouverez un* brefos *emmailloté et couché dans une mangeoire* » (*Luc* 2:12).
 
-Dire « depuis le *brefos* », c'est dire « depuis le berceau ». [[Timoteos|Timotheos]] connaît ainsi les écrits sacrés « *depuis le* brefos » (*2 Timothée* 3:15).
+[[Timoteos|Timotheos]] connaît les écrits sacrés « *depuis le* brefous » (*2 Timothée* 3:15), comme on dit en français « depuis le berceau ».
 
-Une lettre en fait une comparaison. Elle parle à des adultes et leur demande de désirer le lait pur « *comme des* brefē *nouveau-nés* » (*1 Pierre* 2:2).
+Une lettre en fait une comparaison. Elle demande à ceux qui la reçoivent de désirer le lait pur « *comme des* brefē *nouveau-nés* » (*1 Pierre* 2:2).
 
 ## D'où nous le savons
 

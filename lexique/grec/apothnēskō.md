@@ -13,7 +13,7 @@
 
 Une fille d'environ douze ans est au plus mal : « *elle se mourait* » (*Luc* 8:42). Dans *Marc*, des gens arrivent de la maison du père : « *Ta fille est morte* » (*Marc* 5:35). C'est chaque fois (*apothnēskō* / ἀποθνῄσκω). La forme du verbe change : la première montre la mort en train de venir, la seconde la donne pour faite.
 
-Le verbe est *thnēskō*, mourir, renforcé par *apo*. En prose grecque, c'est la forme ordinaire. Il se dit de l'homme malade, d'un troupeau noyé (*Matthieu* 8:32), d'un grain dans la terre.
+Le verbe est *thnēskō*, mourir, renforcé par *apo*. Au présent, c'est la forme ordinaire de la prose grecque. Il se dit de l'homme malade, d'un troupeau noyé (*Matthieu* 8:32), d'un grain semé : « *Si le grain de blé tombé en terre ne meurt pas, il reste seul ; mais s'il meurt, il porte beaucoup de fruit* » (*Jean* 12:24).
 
 Il sert aussi pour ==celui qu'on fait mourir==. Le grec dit alors qu'il « meurt » de la main d'un autre, ou par décision de la cité. Ainsi, dans la lettre aux Hébreux, des hommes « *moururent, tués par l'épée* » (*Hébreux* 11:37).
 
@@ -27,11 +27,9 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour (*mū
 
 ### Mourir à
 
-Le verbe peut prendre un complément qui étonne en français : mourir *à* quelque chose. C'est rompre avec elle, n'être plus sous sa prise. « *Nous qui sommes morts à la* **ḥattāʾth**, *comment vivrons-nous encore en elle ?* » (*Romains* 6:2). [[Shaʾul-de-Tarsos|Shāʾūl]] dit de même qu'il est mort à la loi (*Galates* 2:19).
+Le verbe peut prendre un complément qui étonne en français : mourir *à* quelque chose. C'est rompre avec elle, n'être plus sous sa prise. « *Nous qui sommes morts à la* **ḥattāʾth**, *comment vivrons-nous encore en elle ?* » (*Romains* 6:2). [[Shaʾul-de-Tarsos|Shāʾūl]] dit de même qu'il est mort à la *Tōřāh* (*Galates* 2:19).
 
 Il dit aussi, au présent : « *Chaque jour, je meurs* » (*1 Corinthiens* 15:31). Autour de cette phrase, il parle des dangers qu'il court.
-
-Un grain aussi peut mourir : « *Si le grain de blé tombé en terre ne meurt pas, il reste seul ; mais s'il meurt, il porte beaucoup de fruit* » (*Jean* 12:24).
 
 ## D'où nous le savons
 

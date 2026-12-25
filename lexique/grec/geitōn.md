@@ -13,7 +13,7 @@ Le mot vient de *gē*, la terre. Le (*geitōn* / γείτων) est celui dont la
 
 *Luc* le met à côté des amis. Le berger qui a retrouvé sa brebis « *appelle ensemble les amis et les* geitonas » pour se réjouir (*Luc* 15:6). La femme qui a retrouvé sa pièce fait de même avec ses amies et ses voisines (*Luc* 15:9). Mais pour un repas, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] conseille de ne pas inviter « *des* geitonas *riches* », qui rendraient l'invitation (*Luc* 14:12).
 
-Un aveugle de naissance revient, et il voit. Les *geitones*, et ceux qui le connaissaient comme mendiant, demandent : « *N'est-ce pas celui qui était assis et mendiait ?* » (*Jean* 9:8). Les avis se partagent.
+Un aveugle de naissance revient, et il voit. Les *geitones*, et ceux qui le voyaient mendier auparavant, demandent : « *N'est-ce pas celui qui était assis et mendiait ?* » (*Jean* 9:8). Les avis se partagent.
 
 ## D'où nous le savons
 

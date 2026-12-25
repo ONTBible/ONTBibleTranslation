@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Il perce le mur de la maison, il vient à une heure que personne ne connaît (*Matthieu* 24:43). Le (*kleptēs* / κλέπτης) est le voleur, celui qui agit ==en cachette==. Le brigand qui attaque à découvert a un autre nom, *lēstēs*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met les deux ensemble : qui escalade au lieu d'entrer par la porte de l'enclos, « *celui-là est un* kleptēs *et un brigand* » (*Jean* 10:1).
+Il perce la maison, il vient à une heure que le maître ne connaît pas (*Matthieu* 24:43). Le (*kleptēs* / κλέπτης) est le voleur, celui qui agit ==en cachette==. Le brigand qui attaque à découvert a un autre nom, *lēstēs*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met les deux ensemble : qui escalade au lieu d'entrer par la porte de l'enclos, « *celui-là est un* kleptēs *et un brigand* » (*Jean* 10:1).
 
-La Septante, la traduction grecque de la Bible hébraïque, y voit presque toujours le (*gannāv* / גַּנָּב | *kleptēs* / κλέπτης), 13 fois sur 14 emplois comparés.
+La Septante, la traduction grecque de la Bible hébraïque, met ce mot presque toujours pour le (*gannāv* / גַּנָּב | *kleptēs* / κλέπτης), 13 fois sur 14 emplois comparés.
 
 ### Celui qu'on n'attend pas
 

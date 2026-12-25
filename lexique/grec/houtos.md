@@ -20,11 +20,11 @@ Placé à côté d'un nom, *houtos* devient notre « ce » : « *cette coupe*
 
 ### Un mot qui peut mépriser
 
-Montrer quelqu'un sans dire son nom, ce peut être une façon de le rabaisser. Les gens de la ville où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a grandi demandent : « houtos *n'est-il pas le fils de l'artisan ?* » (*Matthieu* 13:55). Abbott-Smith entend du dédain dans ce verset, comme les Grecs en mettaient déjà dans ce mot. Le ton, lui, ne s'écrit pas : c'est la scène qui le suggère.
+Montrer quelqu'un sans dire son nom, ce peut être une façon de le rabaisser. Dans la patrie de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], ceux qui l'écoutent demandent : « houtos *n'est-il pas le fils de l'artisan ?* » (*Matthieu* 13:55). Abbott-Smith entend du dédain dans ce verset, comme les Grecs en mettaient déjà dans ce mot. Le ton, lui, ne s'écrit pas : c'est la scène qui le suggère.
 
 ### Derrière ou devant
 
-Dans un récit, *houtos* renvoie d'ordinaire à ce qu'on vient de dire. [[Yosef-epoux-de-Miryam|Yōséf]] pense à se séparer de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sans éclat ; puis la phrase suivante reprend : « *comme il réfléchissait à* tauta », et un **malʾākh** lui apparaît (*Matthieu* 1:20).
+Dans un récit, *houtos* renvoie volontiers à ce qu'on vient de dire. [[Yosef-epoux-de-Miryam|Yōséf]] pense à se séparer de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] en secret ; puis la phrase suivante reprend : « *comme il réfléchissait à* tauta », et un **malʾākh** lui apparaît (*Matthieu* 1:20).
 
 Mais il peut aussi annoncer. « hautē *est le jugement : que la lumière est venue dans le monde, et les hommes ont aimé la ténèbre plus que la lumière* » (*Jean* 3:19). Ici, il faut attendre la suite pour savoir ce que *hautē* désigne.
 

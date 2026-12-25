@@ -11,9 +11,9 @@
 
 ## Ce que le mot dit
 
-Rouge : (*eruthros* / ἐρυθρός) se dit en grec du sang, du nectar, d'un navire peint au vermillon, de boutons sur la peau. Ici, la couleur ne sert plus que dans un nom, *Eruthra Thalassa*, la mer Rouge.
+Rouge : (*eruthros* / ἐρυθρός) se dit en grec du sang, du nectar, d'un navire peint au vermillon, de boutons sur la peau. Dans ces textes, la couleur ne sert plus que dans un nom, *Eruthra Thalassa*, la mer Rouge (*Actes* 7:36 ; *Hébreux* 11:29).
 
-L'hébreu ne parle pas de rouge. Il dit (*yam sūf* / יַם סוּף), la mer du *sūf*, le roseau (*Exode* 13:18). ==C'est la Septante qui a mis une couleur à la place d'une plante.== Elle a repris un nom que les Grecs donnaient déjà à ces eaux, et même à l'océan Indien.
+L'hébreu ne parle pas de rouge. Il dit (*yam sūf* / יַם סוּף), et *sūf* se comprend d'ordinaire comme le roseau (*Exode* 13:18). ==La Septante met donc une couleur là où l'hébreu nomme sans doute une plante.== Elle a repris un nom que les Grecs donnaient déjà à ces eaux, et même à l'océan Indien.
 
 « *Par confiance, ils traversèrent la mer* Eruthra *comme par une terre sèche* » (*Hébreux* 11:29).
 

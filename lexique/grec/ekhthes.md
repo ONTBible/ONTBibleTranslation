@@ -12,7 +12,7 @@
 
 Hier : (*ekhthes* / ἐχθές). Les Grecs disaient aussi *khthes*, sans la première voyelle.
 
-Un père dont l'enfant est malade demande à ses serviteurs l'heure où il s'est trouvé mieux. « Ekhthes, *à la septième heure, la fièvre l'a quitté* » (*Jean* 4:52). Tout le récit tient dans ce mot : c'est la veille qu'il avait reçu la parole « *ton fils vit* ».
+Un père dont l'enfant est malade demande à ses serviteurs l'heure où il s'est trouvé mieux. « Ekhthes, *à la septième heure, la fièvre l'a quitté* » (*Jean* 4:52). C'est l'heure où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui avait dit : « *Ton fils vit* » (*Jean* 4:53).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, c'est d'abord (*təmōl* / תְּמוֹל | *ekhthes* / ἐχθές), 18 fois sur 28. [[Dawid|Dāwid]] dit ainsi « *comme hier, avant-hier* » pour « comme auparavant » (*1 Samuel* 21:6 (21:5)). En hébreu, « hier » peut donc s'étendre au passé.
 

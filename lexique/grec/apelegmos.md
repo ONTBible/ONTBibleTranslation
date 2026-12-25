@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Une affirmation est démontée devant tout le monde, et plus personne n'y croit. (*apelegmos* / ἀπελεγμός) vient d'un verbe qui veut dire réfuter, convaincre d'erreur. C'est la réfutation, puis le discrédit qui en sort.
+On démonte une affirmation, et elle perd son crédit. (*apelegmos* / ἀπελεγμός) vient d'un verbe qui veut dire réfuter, convaincre d'erreur. C'est la réfutation, puis le discrédit qui en sort.
 
 À [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrique des temples d'[[Artemis|Artémis]] en argent. [[Shaʾul-de-Tarsos|Shāʾūl]] dit que les dieux faits de main d'homme ne sont pas des dieux. L'orfèvre avertit les artisans : « *ce n'est pas seulement notre métier qui risque de tomber en* apelegmos » (*Actes* 19:27). Il nomme ensuite le temple de la déesse.
 

@@ -21,7 +21,7 @@ Les Grecs réservaient le mot au pain de blé et l'opposaient à la *maza*, une 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *artos* est presque toujours (*lèḥèm* / לֶחֶם | *artos* / ἄρτος) : 229 fois sur 247. Le mot hébreu dit le pain, et ==aussi la nourriture en général==.
 
-Le grec du Nouveau Testament en a pris le pli. Un shabbat, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre chez un chef des *Pəřūshīm* « *pour manger l'*arton » (*Luc* 14:1) : il vient prendre un repas. Et [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle : « *nous n'avons mangé gratuitement l'*arton *de personne* » (*2 Thessaloniciens* 3:8).
+Le grec du Nouveau Testament en a pris le pli. Un shabbat, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre chez un chef des [[Farisaioi|Pəřūshīm]] « *pour manger l'*arton » (*Luc* 14:1) : il vient prendre un repas. Et [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle : « *nous n'avons mangé gratuitement l'*arton *de personne* » (*2 Thessaloniciens* 3:8).
 
 ### Les pains de la Face
 
@@ -31,7 +31,7 @@ Le grec du Nouveau Testament en a pris le pli. Un shabbat, [[Yeshuaʿ-de-Natsrat
 
 Les premiers disciples persévèrent dans « *la fraction de l'*artou » (*Actes* 2:42). [[Shaʾul-de-Tarsos|Shāʾūl]] part de là : « *puisqu'il y a un seul* artos, *nous sommes un seul corps, nous qui sommes nombreux* » (*1 Corinthiens* 10:17).
 
-Dans l'Évangile de Jean, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend le mot pour lui : « *Je suis l'*artos *de la vie ; celui qui vient à moi n'aura pas faim* » (*Jean* 6:35).
+Dans *Jean*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend le mot pour lui : « *Je suis l'*artos *de la vie ; celui qui vient à moi n'aura pas faim* » (*Jean* 6:35).
 
 ## D'où nous le savons
 

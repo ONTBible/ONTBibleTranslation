@@ -16,11 +16,11 @@ Il plonge les gens dans l'eau du [[Yarden|Yařdén]]. On l'appelle donc (*baptis
 
 ### Dans la bouche des autres
 
-Lui-même, dans ces versets, ne se donne pas ce titre. Ses messagers le disent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *le* baptistēs *nous a envoyés vers toi* » (*Luc* 7:20). La foule le dit aussi, quand elle prend [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour lui (*Marc* 8:28).
+Lui-même, dans ces versets, ne se donne pas ce titre. Ses messagers le disent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *le* baptistēs *nous a envoyés vers toi* » (*Luc* 7:20). Des gens prennent même [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour lui, et les disciples rapportent leur avis avec ce titre (*Marc* 8:28).
 
 Chez *Marc*, on voit encore le surnom à côté du verbe. La mère de la jeune fille demande la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] « *qui immerge* » (*Marc* 6:24). La fille court répéter la demande au roi : « *Je veux que tu me donnes tout de suite, sur un plat, la tête de* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *le* baptistou » (*Marc* 6:25).
 
-*Jean*, lui, n'emploie jamais ce surnom. Il écrit [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], sans rien ajouter.
+*Jean*, lui, n'emploie jamais ce surnom. Il écrit [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], sans ce titre.
 
 ## D'où nous le savons
 

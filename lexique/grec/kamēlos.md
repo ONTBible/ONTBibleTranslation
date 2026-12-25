@@ -12,7 +12,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se sert de sa taille pour des images impossibles. « *Il est plus facile à un* kamēlon *de passer par le trou d'une aiguille qu'à un riche d'entrer dans le règne* d'**ʾĔlohīm** » (*Luc* 18:25).
 
-L'autre image vise des scribes et des *Pəřūshīm*, minutieux pour la dîme de la menthe et oublieux du plus lourd : « *guides aveugles, qui filtrez le moucheron et avalez le* kamēlon » (*Matthieu* 23:24).
+L'autre image vise des scribes et des [[Farisaioi|Pəřūshīm]], minutieux pour la dîme de la menthe et oublieux du plus lourd : « *guides aveugles, qui filtrez le moucheron et avalez le* kamēlon » (*Matthieu* 23:24).
 
 ## D'où nous le savons
 

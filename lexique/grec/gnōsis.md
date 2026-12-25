@@ -23,7 +23,7 @@ Cela s'entend encore quand la *gnōsis* a une personne pour objet. [[Shaʾul-de-
 
 ### Une clé, une odeur
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche aux spécialistes de la *Tōřāh* d'avoir enlevé « *la clé de la* gnōseōs » : ils ne sont pas entrés, et ils ont empêché les autres d'entrer (*Luc* 11:52). [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'une odeur. **ʾĔlohīm** répand par lui et les siens « *l'odeur de sa* gnōseōs […] *en tout lieu* » (*2 Corinthiens* 2:14). Il lui voit aussi un terme : « *la* gnōsis, *elle sera abolie* » (*1 Corinthiens* 13:8).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche aux spécialistes de la *Tōřāh* d'avoir enlevé « *la clé de la* gnōseōs » : ils ne sont pas entrés, et ils ont empêché ceux qui entraient (*Luc* 11:52). [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'une odeur. **ʾĔlohīm** fait paraître « *l'odeur de sa* gnōseōs *par nous, en tout lieu* » (*2 Corinthiens* 2:14). Il lui voit aussi un terme : « *la* gnōsis, *elle sera abolie* » (*1 Corinthiens* 13:8).
 
 ## D'où nous le savons
 

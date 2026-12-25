@@ -11,7 +11,7 @@
 
 Une garnison tient une ville. Elle peut protéger les habitants, ou les empêcher de sortir. Le verbe (*froureō* / φρουρέω) vient de *frouros*, le garde, et il vaut pour ==les deux==.
 
-À [[Dammeseq|Dammèsèq]], c'est le piège. L'homme du roi [[Aretas]] « efrourei *la ville des Damascènes pour me saisir* », raconte [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corinthiens* 11:32). Il s'en échappe par une fenêtre de la muraille.
+À [[Dammeseq|Dammèsèq]], c'est le piège. Le gouverneur du roi [[Aretas]] « efrourei *la ville des Damascènes pour me saisir* », raconte [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corinthiens* 11:32). Il s'en échappe par une fenêtre de la muraille.
 
 Le même [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour la *Tōřāh* : « *avant que vienne la confiance,* efrouroumetha *sous la* Tōřāh, *enfermés* » (*Galates* 3:23) : « nous étions gardés ». Prison ou protection, on peut hésiter ; « enfermés » pousse vers la première.
 

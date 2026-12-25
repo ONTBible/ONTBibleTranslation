@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Un bateau s'est brisé. Les rescapés sont sur l'île de [[Melite|Melitē]]. « *Les* barbaroi *nous montrèrent une* filanthrōpian *peu ordinaire : ils allumèrent un feu et nous accueillirent tous, à cause de la pluie qui tombait et à cause du froid* » (*Actes* 28:2). Voilà la (*filanthrōpia* / φιλανθρωπία) : ==la bonté qu'on a pour un être humain==. Et ceux qui la montrent sont des *barbaroi*, des gens dont la langue n'est pas le grec.
+Un bateau s'est brisé. Les rescapés sont sur l'île de [[Melite|Melitē]]. « *Les* barbaroi *nous montrèrent une* filanthrōpian *peu ordinaire, car ils allumèrent un feu et nous accueillirent tous, à cause de la pluie qui tombait et à cause du froid* » (*Actes* 28:2). Voilà la (*filanthrōpia* / φιλανθρωπία) : ==la bonté qu'on a pour un être humain==. Et ceux qui la montrent sont des *barbaroi*, des gens dont la langue n'est pas le grec.
 
 « Philanthropie » a pris chez nous le sens de grands dons d'argent. Le mot ancien va de la simple courtoisie à la clémence d'un puissant. On le disait même d'une loi douce.
 
-Les Grecs l'employaient aussi pour l'amour d'un dieu envers les hommes. La lettre à [[Titos]] fait de même. Autrefois, dit-elle, nous nous haïssions les uns les autres. « *Mais quand parurent la bonté et la* filanthrōpia d'**ʾĔlohīm** *notre sauveur* » (*Tite* 3:4).
+Les Grecs l'employaient aussi pour l'amour d'un dieu envers les hommes. La lettre à [[Titos]] fait de même. Autrefois, dit-elle, nous nous haïssions les uns les autres. « *Mais quand parurent la bonté et la* filanthrōpia d'**ʾĔlohīm** *notre sauveur* […] *il nous sauva* » (*Tite* 3:4-5).
 
 ## D'où nous le savons
 

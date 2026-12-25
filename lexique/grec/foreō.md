@@ -12,9 +12,9 @@ Porter une fois, c'est *ferō*. Porter tous les jours, sur soi, avec soi, c'est 
 
 On porte ainsi des vêtements fins dans les maisons des rois (*Matthieu* 11:8), un habit brillant qui vous vaut la bonne place (*Jacques* 2:3). Celui qui gouverne porte l'épée, et « *ce n'est pas pour rien qu'il* forei *l'épée* » (*Romains* 13:4).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sort devant la foule, « forōn *la couronne d'épines et le manteau de pourpre* » (*Jean* 19:5). Des soldats l'en ont habillé pour rire de lui.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sort dehors, « forōn *la couronne d'épines et le manteau de pourpre* » (*Jean* 19:5). Des soldats l'en ont habillé pour rire de lui.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en fait un vêtement plus intime : « *comme nous avons* eforesamen *l'image de celui qui est de poussière, nous* foresomen *aussi l'image de celui du* **shāmayim** » (*1 Corinthiens* 15:49).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie en image : « *comme nous* eforesamen *l'image de celui qui est de poussière, nous* foresomen *aussi l'image de celui du* **shāmayim** » (*1 Corinthiens* 15:49).
 
 ## D'où nous le savons
 

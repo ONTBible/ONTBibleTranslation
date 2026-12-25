@@ -17,13 +17,13 @@
 
 ### Sous les yeux de quelqu'un
 
-Suivi d'un nom, il veut dire « devant » une personne, qui voit et qui juge. « *Que votre lumière brille* emprosthen *des hommes, pour qu'ils voient vos belles œuvres* » (*Matthieu* 5:16). Ou encore : il nous faut tous paraître « emprosthen *du tribunal de l'Oint* » (*2 Corinthiens* 5:10).
+Suivi d'un nom, il veut dire « devant » quelqu'un, qui voit et qui parfois juge. « *Que votre lumière brille* emprosthen *des hommes, pour qu'ils voient vos belles œuvres* » (*Matthieu* 5:16). Ou encore : il nous faut tous paraître « emprosthen *du tribunal de l'Oint* » (*2 Corinthiens* 5:10).
 
 L'hébreu, pour cela, dit le visage. Dans la Septante, la traduction grecque de la Bible hébraïque, ce mot répond à (*pānīm* / פָּנִים | *emprosthen* / ἔμπροσθεν), la face, 36 fois sur 50 emplois comparés. ==Être devant quelqu'un, c'est être à sa face.==
 
 ### Avant, ou plus haut
 
-Le grec ancien l'emploie aussi pour le temps, et pour le rang. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dit : « *Celui qui vient derrière moi est passé* emprosthen *de moi, parce qu'avant moi il était* » (*Jean* 1:15). La phrase joue sur derrière et devant. On comprend d'ordinaire un rang : il m'a dépassé. Mais la fin parle de temps, et l'image de deux hommes sur une route reste visible.
+Le grec ancien l'emploie aussi pour le temps, et pour le rang. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dit : « *Celui qui vient derrière moi est passé* emprosthen *de moi, parce qu'avant moi il était* » (*Jean* 1:15). La phrase joue sur derrière et devant. On comprend d'ordinaire un rang : il m'a dépassé. Mais la fin de la phrase parle de temps.
 
 ## D'où nous le savons
 

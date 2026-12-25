@@ -22,7 +22,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 175 emplois sur
 
 ### L'or passé au feu
 
-L'or se vérifie par le feu. La première lettre de [[Kefaʾ|Kéfāʾ]] compare la confiance éprouvée à ce métal, et la dit « *bien plus précieuse que le* khrusiou *qui périt* » (*1 Pierre* 1:7). À l'assemblée de [[Laodikeia]], qui se croit riche, il est conseillé d'acheter « *du* khrusion *purifié au feu* » (*Apocalypse* 3:18).
+L'or se vérifie par le feu. La première lettre de [[Kefaʾ|Kéfāʾ]] compare la confiance éprouvée à ce métal, et la dit « *bien plus précieuse que le* khrusiou *qui périt* » (*1 Pierre* 1:7). À l'assemblée de [[Laodikeia]], qui se croit riche, il est conseillé d'acheter « *du* khrusion *passé au feu* » (*Apocalypse* 3:18).
 
 La ville que décrit la fin du livre est elle-même « khrusion *pur, semblable à du verre pur* » (*Apocalypse* 21:18).
 

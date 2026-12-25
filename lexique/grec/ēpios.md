@@ -10,7 +10,7 @@
 
 Un père avec ses enfants, un roi sans dureté, un remède qui calme sans brûler, une fièvre qui baisse : les Grecs disent de tout cela (*ēpios* / ἤπιος), « doux ». Pour les remèdes, ils l'opposent à « fort ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Thessaloniciens qu'il aurait pu peser sur eux. « *Mais nous avons été* ēpioi *au milieu de vous, comme une nourrice qui réchauffe ses propres enfants* » (*1 Thessaloniciens* 2:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Thessaloniciens que lui et ses compagnons auraient pu peser sur eux. « *Mais nous avons été* ēpioi *au milieu de vous, comme une nourrice qui réchauffe ses propres enfants* » (*1 Thessaloniciens* 2:7).
 
 Des manuscrits ont ici un autre mot, à une lettre près : *nēpioi*, « tout-petits ». Le mot d'avant finit par un *n*, et l'oreille ou l'œil a pu le compter deux fois, ou l'oublier. Les éditions ne choisissent pas toutes la même lecture.
 

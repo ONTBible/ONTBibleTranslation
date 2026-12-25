@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Porter un nom, être appelé d'après quelqu'un ou quelque chose : c'est (*eponomazomai* / ἐπονομάζομαι). On y entend *onoma*, le nom. [[Shaʾul-de-Tarsos|Shāʾūl]] interpelle ainsi un homme : « *Mais si toi, tu* eponomazē Yəhūdī, *et que tu te reposes sur la* Tōřāh… » (*Romains* 2:17). La suite lui demandera ce qu'il fait de ce nom.
+Porter un nom, être appelé d'après quelqu'un ou quelque chose : c'est (*eponomazomai* / ἐπονομάζομαι). On y entend *onoma*, le nom. [[Shaʾul-de-Tarsos|Shāʾūl]] interpelle ainsi un homme : « *Mais si toi, tu* eponomazē [[Ioudaioi|Yəhūdī]], *et que tu te reposes sur la* Tōřāh… » (*Romains* 2:17). La suite lui demandera ce qu'il fait de ce nom.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 21 emplois comparés sur 24 rendent l'hébreu (*qāřāʾ* / קָרָא | *eponomazomai* / ἐπονομάζομαι), « appeler ».
 

@@ -9,13 +9,13 @@
 
 ## Ce que le mot dit
 
-Le travail est fini, et l'on verse ce qui est dû. Le mot (*misthapodosia* / μισθαποδοσία) réunit *misthos*, la paie, et le verbe *apodidōmi*, remettre ce qu'on doit : c'est le versement du salaire. La lettre aux Hébreux est seule à l'employer, trois fois.
+Le travail est fini, et l'on verse ce qui est dû. Le mot (*misthapodosia* / μισθαποδοσία) réunit *misthos*, la paie, et le verbe *apodidōmi*, remettre ce qu'on doit : c'est le versement du salaire. Dans le Nouveau Testament, seule la lettre aux Hébreux l'emploie, trois fois.
 
 ### Dans les deux sens
 
 ==Le mot ne dit pas si le versement est bon à recevoir.== Quand il s'agit de fautes, c'est une peine : « *toute transgression et toute désobéissance reçut une juste* misthapodosian » (*Hébreux* 2:2).
 
-Quand il s'agit de tenir bon, c'est une récompense. À ceux qui ont accepté qu'on leur prenne leurs biens, la lettre écrit : « *Ne jetez donc pas votre assurance, elle qui a une grande* misthapodosian » (*Hébreux* 10:35). Et [[Mosheh|Moshèh]] laisse les trésors de [[Mitsrayim|Mitsřayim]], « *car il regardait vers la* misthapodosian » (*Hébreux* 11:26).
+Quand il s'agit de tenir bon, c'est une récompense. À ceux qui ont accepté qu'on leur prenne leurs biens, la lettre écrit : « *Ne jetez donc pas votre assurance, elle qui a une grande* misthapodosian » (*Hébreux* 10:35). Et [[Mosheh|Moshèh]] estime que l'opprobre de l'Oint vaut plus que les trésors de [[Mitsrayim|Mitsřayim]], « *car il regardait vers la* misthapodosian » (*Hébreux* 11:26).
 
 ## D'où nous le savons
 

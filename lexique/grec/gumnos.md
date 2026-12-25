@@ -14,11 +14,11 @@
 
 Une épée hors du fourreau, un arc sorti de son étui, un guerrier sans armure, un homme sans vêtement : le grec les dit tous (*gumnos* / γυμνός). ==Il manque ce qui couvre d'ordinaire.==
 
-Le mot n'exige donc pas la nudité entière. Celui qui ne garde que son vêtement de dessous est déjà *gumnos*. Quand [[Kefaʾ|Kéfāʾ]], dans la barque, remet son vêtement « *car il était* gumnos » (*Jean* 21:7), les deux images restent possibles. Dans *Matthieu* 25:36, le roi parle à ceux qui l'ont secouru : « gumnos, *et vous m'avez vêtu* ». Il s'agit de quelqu'un qui n'a pas de quoi s'habiller.
+Le mot n'exige donc pas la nudité entière. Celui qui ne garde que son vêtement de dessous est déjà *gumnos*. Quand [[Kefaʾ|Kéfāʾ]], dans la barque, noue sur lui son vêtement « *car il était* gumnos » (*Jean* 21:7), les deux images restent possibles. Dans *Matthieu* 25:36, le roi parle à ceux qui l'ont secouru : « gumnos, *et vous m'avez vêtu* ». Il s'agit de quelqu'un qui n'a pas de quoi s'habiller.
 
 ### Ce que la Septante traduisait
 
-Dans la traduction grecque de la Bible hébraïque, *gumnos* rend surtout deux mots voisins, (*ʿāřōm* / עָרוֹם | *gumnos* / γυμνός) et *ʿéřom* : quatorze emplois sur les dix-sept comparés. Tous deux veulent dire « nu ». C'est le mot du Jardin, quand les yeux des deux s'ouvrent et qu'ils savent qu'ils sont nus (*Genèse* 3:7).
+Dans la traduction grecque de la Bible hébraïque, *gumnos* rend surtout deux mots voisins, (*ʿāřōm* / עָרוֹם | *gumnos* / γυμνός) et *ʿéřom* : quatorze emplois sur les dix-sept comparés. Tous deux veulent dire « nu ». Le second est le mot du Jardin, quand les yeux des deux s'ouvrent et qu'ils savent qu'ils sont nus (*Genèse* 3:7).
 
 ### Le grain et le regard
 

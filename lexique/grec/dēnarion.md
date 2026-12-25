@@ -23,7 +23,7 @@ Les autres sommes se lisent à partir de là. [[Filippos-l-un-des-Douze|Filippos
 
 ### Le prix du blé
 
-Dans l'*Apocalypse*, un cavalier noir tient une balance, et une voix annonce : « *Une mesure de blé pour un* dēnarion, *et trois mesures d'orge pour un* dēnarion » (*Apocalypse* 6:6). La mesure est un *khoinix*. Dans la parabole de la vigne, un *dēnarion* payait la journée.
+Dans l'*Apocalypse*, un cavalier, sur un cheval noir, tient une balance, et une voix annonce : « *Une mesure de blé pour un* dēnarion, *et trois mesures d'orge pour un* dēnarion » (*Apocalypse* 6:6). La mesure est un *khoinix*. Dans la parabole de la vigne, un *dēnarion* payait la journée.
 
 ## D'où nous le savons
 

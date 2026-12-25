@@ -10,7 +10,7 @@
 
 L'olivier du verger, celui qu'on a planté et qu'on soigne, c'est le (*kallielaios* / καλλιέλαιος). Son nom réunit la beauté et l'olivier, *elaia*. En face de lui, le grec met l'*agrielaios*, l'olivier sauvage.
 
-Dans la *Bəřīth Ḥădāshāh*, le mot ne paraît que dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] y parle aux **gōyim** : « *si toi, tu as été coupé de l'olivier sauvage par nature, et greffé contre nature sur un* kallielaion *[…]* » (*Romains* 11:24). ==L'arbre cultivé est ici celui qui reçoit la branche.== Quant aux branches qu'on lui avait ôtées, [[Shaʾul-de-Tarsos|Shāʾūl]] dit qu'elles seront greffées « *sur leur propre olivier* ».
+Dans la *Bəřīth Ḥădāshāh*, le mot ne paraît que dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] y parle aux **gōyim** : « *si toi, tu as été coupé de l'olivier sauvage par nature, et greffé contre nature sur un* kallielaion *[…]* » (*Romains* 11:24). ==L'arbre cultivé est ici celui qui reçoit la branche.== Quant aux branches qu'on lui avait ôtées, [[Shaʾul-de-Tarsos|Shāʾūl]] dit qu'elles seront greffées, à plus forte raison, « *sur leur propre olivier* », si elles ne restent pas dans le manque de confiance (*Romains* 11:23-24).
 
 ## D'où nous le savons
 

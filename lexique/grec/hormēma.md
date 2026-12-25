@@ -11,7 +11,7 @@
 
 L'aigle qui fond, la troupe qui charge, la pierre qui tombe : les Grecs appellent cela un (*hormēma* / ὅρμημα). Le mot vient de *hormaō*, « s'élancer ». Il désigne l'élan lui-même, pris d'un coup.
 
-Un **malʾākh** soulève une pierre grande comme une meule, la jette dans la mer et dit : « *Ainsi, d'un* hormēma, *sera jetée* [[Bavel|Bāvèl]] *la grande ville, et on ne la trouvera plus* » (*Apocalypse* 18:21). C'est son seul emploi dans la Bəřīth Ḥădāshāh.
+Un **malʾākh** soulève une pierre grande comme une meule, la jette dans la mer et dit : « *Ainsi, d'un* hormēma, *sera jetée* [[Bavel|Bāvèl]] *la grande ville, et on ne la trouvera plus* » (*Apocalypse* 18:21). C'est son seul emploi dans la *Bəřīth Ḥădāshāh*.
 
 ## D'où nous le savons
 

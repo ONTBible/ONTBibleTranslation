@@ -10,7 +10,7 @@
 
 Presser, écraser, faire sortir en serrant : les Grecs disent (*apothlibō* / ἀποθλίβω). Le verbe simple, *thlibō*, veut déjà dire presser. Il se dit aussi d'une foule qui se colle à quelqu'un.
 
-Une femme vient de toucher le bord du manteau de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il demande qui l'a touché. [[Kefaʾ|Kéfāʾ]] s'étonne : « *Maître, les foules te serrent et t'écrasent* » (*Luc* 8:45). La question, elle, distingue une main parmi tous ces corps.
+Une femme vient de toucher le bord du manteau de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il demande qui l'a touché. [[Kefaʾ|Kéfāʾ]] répond : « *Maître, les foules te serrent et t'écrasent* » (*Luc* 8:45). Mais il maintient : « *Quelqu'un m'a touché* » (*Luc* 8:46).
 
 ## D'où nous le savons
 
@@ -26,4 +26,4 @@ apothlibō · apothlibousin
 
 G598 · ἀποθλίβω
 Nature : verbe
-Thème : corps
+Thème : mouvement et geste

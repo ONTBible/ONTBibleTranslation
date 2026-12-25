@@ -8,7 +8,7 @@
 
 Des gens sont devant le siège du juge, et on les fait partir. C'est (*apelaunō* / ἀπελαύνω) : pousser au loin, chasser. Les Grecs le disent de celui qu'on expulse d'une maison ou d'une ville, et même d'une peur qu'on écarte.
 
-À [[Korinthos]], des *Yəhūdīm* accusent [[Shaʾul-de-Tarsos|Shāʾūl]] devant [[Gallion|Galliōn]]. Il refuse de juger : ce sont, dit-il, des questions de mots, de noms et de votre loi. « *Et il les* apēlasen *du tribunal* » (*Actes* 18:16).
+À [[Korinthos]], des [[Ioudaioi|Yəhūdīm]] accusent [[Shaʾul-de-Tarsos|Shāʾūl]] devant [[Gallion|Galliōn]]. Il refuse de juger : ce sont, dit-il, des questions de mots, de noms et de votre loi. « *Et il les* apēlasen *du tribunal* » (*Actes* 18:16).
 
 ## D'où nous le savons
 

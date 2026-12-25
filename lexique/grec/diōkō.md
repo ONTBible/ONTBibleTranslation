@@ -8,7 +8,7 @@
 
 ### Courir après
 
-Le chasseur court après la bête, le soldat après le fuyard, le philosophe après la vérité. Le grec dit chaque fois (*diōkō* / διώκω). Le verbe marque l'élan de celui qui poursuit. Il ne dit pas s'il veut du mal ou du bien à ce qu'il poursuit.
+Le chasseur court après la bête, le soldat après le fuyard, et l'on peut courir aussi après la vérité. Le grec dit chaque fois (*diōkō* / διώκω). Le verbe marque l'élan de celui qui poursuit. Il ne dit pas s'il veut du mal ou du bien à ce qu'il poursuit.
 
 Le français doit choisir : « persécuter » les personnes, « rechercher » les choses. [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le même verbe des deux façons à quelques lignes d'écart. Il a été, dit-il, « diōkōn *le* **qāhāl** » (*Philippiens* 3:6). Et maintenant, « *vers le but* diōkō, *pour le prix* » (*Philippiens* 3:14).
 
@@ -18,7 +18,7 @@ Près de [[Dammeseq|Dammèsèq]], il tombe à terre et entend : « [[Shaʾul-de
 
 ### Poursuivre le shālōm
 
-La Septante, la traduction grecque de la Bible hébraïque, fait surtout de *diōkō* le verbe de (*řādaf* / רָדַף | *diōkō* / διώκω), « poursuivre » : 28 emplois sur les 30 comparés. L'hébreu court déjà après les deux. *Genèse* 14:15 l'emploie pour des rois en fuite, et *Psaumes* 34:15 (34:14) pour le **shālōm**. La première lettre de [[Kefaʾ|Kéfāʾ]] reprend ce psaume : « *qu'il cherche le* **shālōm** *et qu'il le* diōxatō » (*1 Pierre* 3:11).
+La Septante, la traduction grecque de la Bible hébraïque, fait surtout de *diōkō* le verbe de (*řādaf* / רָדַף | *diōkō* / διώκω), « poursuivre » : 28 emplois sur les 30 comparés. L'hébreu poursuit déjà un ennemi comme un bien. *Genèse* 14:15 l'emploie pour des rois en fuite, et *Psaumes* 34:15 (34:14) pour le **shālōm**. La première lettre de [[Kefaʾ|Kéfāʾ]] reprend ce psaume : « *qu'il cherche le* **shālōm** *et qu'il le* diōxatō » (*1 Pierre* 3:11).
 
 ## D'où nous le savons
 

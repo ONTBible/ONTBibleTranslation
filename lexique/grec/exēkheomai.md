@@ -10,9 +10,9 @@
 
 Une trompette sonne, le tonnerre roule, et le bruit va loin. (*exēkheomai* / ἐξηχέομαι) est fait d'*ex*, « hors de », et d'*ēkheō*, retentir, de la famille de notre « écho ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] le dit d'une parole. Il écrit aux Thessaloniciens : « *de chez vous, en effet, la parole du Seigneur* exēkhētai, *non seulement en* [[Makedonia]] *et en* [[Akhaia]] » (*1 Thessaloniciens* 1:8). La nouvelle de leur confiance est arrivée partout. ==Il n'a même plus besoin d'en parler== : les gens la racontent eux-mêmes.
+[[Shaʾul-de-Tarsos|Shāʾūl]] le dit d'une parole. Il écrit aux Thessaloniciens : « *de chez vous, en effet, la parole du Seigneur* exēkhētai, *non seulement en* [[Makedonia]] *et en* [[Akhaia]] » (*1 Thessaloniciens* 1:8). La nouvelle de leur confiance est arrivée partout. ==Il n'a même plus besoin d'en parler== : les gens racontent eux-mêmes comment les Thessaloniciens ont quitté les idoles pour **ʾĔlohīm** (*1 Thessaloniciens* 1:9).
 
-La forme du verbe indique un son parti une fois et que l'on entend encore.
+La forme du verbe indique un son déjà parti, dont l'effet dure.
 
 ## D'où nous le savons
 

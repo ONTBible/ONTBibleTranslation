@@ -10,7 +10,7 @@
 
 Une maison pour une idole, et l'on y mange : voilà un (*eidōleion* / εἰδωλεῖον). Le mot est tiré de *eidōlon*, l'image, l'idole.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] imagine un homme de [[Korinthos]] qui a la **daʿath** : il sait qu'une idole n'est rien. Il va donc s'attabler « *dans un* eidōleion » (*1 Corinthiens* 8:10). Un autre le voit, dont la conscience est faible, et se trouve poussé à manger des viandes offertes aux idoles. [[Shaʾul-de-Tarsos|Shāʾūl]] ne discute pas ce que sait le premier. Il regarde ce que son repas fait au second.
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'adresse à quelqu'un de [[Korinthos]] qui a la **daʿath** : il sait qu'une idole n'est rien (*1 Corinthiens* 8:4). Il s'attable « *dans un* eidōleion » (*1 Corinthiens* 8:10). Un autre le voit, dont la conscience est faible, et se trouve poussé à manger des viandes offertes aux idoles. [[Shaʾul-de-Tarsos|Shāʾūl]] ne discute pas ce que sait le premier. Il regarde ce que son repas fait au second.
 
 ## D'où nous le savons
 

@@ -17,7 +17,7 @@ Le mot change de forme selon la personne : *heauton* pour un homme, *heautēn* p
 
 ### Lui, mais aussi nous et vous
 
-Au départ, le mot parle de quelqu'un dont on parle : lui, elle, eux. Mais il déborde. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] lance à ceux qui viennent le voir : « *N'allez pas dire en* heautois : *nous avons pour père* [[ʾAvraham|ʾAvřāhām]] » (*Matthieu* 3:9). Ici, c'est « en vous-mêmes ». Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *nous gémissons en* heautois » (*Romains* 8:23), « en nous-mêmes ». Il faut donc regarder le verbe pour savoir de qui il s'agit.
+Au départ, le mot parle de quelqu'un dont on parle : lui, elle, eux. Mais il déborde. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] lance à ceux qui viennent le voir : « *Ne pensez pas dire en* heautois : *nous avons pour père* [[ʾAvraham|ʾAvřāhām]] » (*Matthieu* 3:9). Ici, c'est « en vous-mêmes ». Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *nous gémissons en* heautois » (*Romains* 8:23), « en nous-mêmes ». Il faut donc regarder le verbe pour savoir de qui il s'agit.
 
 Au pluriel, il peut aussi dire « les uns aux autres ». Des femmes marchent vers le tombeau et se demandent « pros heautas » qui leur roulera la pierre (*Marc* 16:3). Elles parlent entre elles.
 

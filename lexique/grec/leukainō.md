@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Laver un vêtement jusqu'à ce qu'il soit blanc, c'est (*leukainō* / λευκαίνω), « rendre blanc ». Le verbe est fait sur *leukos*, « blanc, brillant ».
+Blanchir un mur à l'enduit, blanchir une étoffe : le grec dit (*leukainō* / λευκαίνω), « rendre blanc ». Le verbe est fait sur *leukos*, « blanc, brillant ».
 
 Sur la montagne, les vêtements de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deviennent d'un blanc « *tel qu'un foulon sur la* **ʾèřèts** *ne peut pas* leukanai *ainsi* » (*Marc* 9:3). Le foulon est l'artisan qui nettoie les étoffes. *Marc* mesure l'éclat à ce que ce métier sait faire.
 

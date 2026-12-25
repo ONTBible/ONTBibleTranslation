@@ -17,7 +17,7 @@ Dans le Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] renverse les tables des chang
 
 ### Le siège de Moshèh
 
-« *Sur la* kathedra *de* [[Mosheh|Moshèh]] *se sont assis les scribes et les Pəřūshīm* » (*Matthieu* 23:2). Le mot désigne ici la place de celui qui enseigne la *Tōřāh*. Était-ce un meuble que l'on pouvait montrer, ou une façon de dire l'autorité ? Le verset ne le précise pas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande de faire ce qu'ils disent et de ne pas faire ce qu'ils font (*Matthieu* 23:3).
+« *Sur la* kathedra *de* [[Mosheh|Moshèh]] *se sont assis les scribes et les* [[Farisaioi|Pəřūshīm]] » (*Matthieu* 23:2). Le mot désigne ici la place de celui qui enseigne la *Tōřāh*. Était-ce un meuble que l'on pouvait montrer, ou une façon de dire l'autorité ? Le verset ne le précise pas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande de faire ce qu'ils disent et de ne pas faire ce qu'ils font (*Matthieu* 23:3).
 
 ## D'où nous le savons
 

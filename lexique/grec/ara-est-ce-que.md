@@ -12,7 +12,7 @@
 
 À l'écrit, seul l'accent le sépare de ἄρα, « donc ». Et il est rare : trois emplois.
 
-Il ne dit pas d'avance la réponse. Le reste de la phrase s'en charge. Les dictionnaires y entendent une inquiétude ou une impatience : « *Le fils de* l'**ʾādām**, *quand il viendra, trouvera-t-il la confiance sur la* **ʾèřèts** *?* » (*Luc* 18:8). La question reste sans réponse.
+Il ne dit pas d'avance la réponse. Le reste de la phrase s'en charge. Les dictionnaires y entendent une inquiétude ou une impatience : « *Le fils de* l'**ʾādām**, *quand il viendra, trouvera-t-il la confiance sur la* **ʾèřèts** *?* » (*Luc* 18:8). Abbott-Smith y attend un « non » ; le texte laisse la question sans réponse.
 
 Dans *Galates* 2:17, la réponse suit aussitôt : « *l'Oint serait-il donc serviteur de la* **ḥattāʾth** *? Certes non !* »
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Devant le tribunal de [[Korinthos]], des accusateurs amènent [[Shaʾul-de-Tarsos|Shāʾūl]]. Le gouverneur [[Gallion|Galliōn]] les arrête avant même la défense : « *S'il y avait quelque* adikēma *ou quelque mauvais coup, ô Yəhūdīm, j'aurais raison de vous supporter* » (*Actes* 18:14). Il n'y voit qu'une querelle de mots, de noms et de loi entre eux, et il les renvoie.
+Devant le tribunal de [[Korinthos]], des accusateurs amènent [[Shaʾul-de-Tarsos|Shāʾūl]]. Le gouverneur [[Gallion|Galliōn]] les arrête avant même la défense : « *S'il y avait quelque* adikēma *ou quelque mauvais coup, ô [[Ioudaioi|Yəhūdīm]], j'aurais raison de vous supporter* » (*Actes* 18:14). Il n'y voit qu'une querelle de mots, de noms et de loi entre eux, et il les renvoie.
 
 (*adikēma* / ἀδίκημα) est ==le tort une fois commis==, un acte qu'on peut nommer et juger. Il vient d'*adikeō*, « faire tort ». Les Grecs le distinguaient de l'erreur et de la malchance : l'*adikēma* est voulu.
 

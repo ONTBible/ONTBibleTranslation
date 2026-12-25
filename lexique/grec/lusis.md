@@ -11,9 +11,9 @@
 
 Dénouer un lien, libérer un prisonnier, racheter ce qu'on avait mis en gage : c'est chaque fois une (*lusis* / λύσις), du verbe *luō*, « délier ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour le mariage, et le nom répond au verbe : « *Es-tu lié à une* **ʾishshāh** *? Ne cherche pas de* lusin. *Es-tu délié d'une* **ʾishshāh** *? Ne cherche pas d'***ʾishshāh** » (*1 Corinthiens* 7:27).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour le mariage, et le nom répond au verbe : « *Es-tu lié à une* **ʾishshāh** *? Ne cherche pas de* lusin. *Es-tu délié d'une* **ʾishshāh** *? Ne cherche pas* d'**ʾishshāh** » (*1 Corinthiens* 7:27).
 
-La Septante s'en sert une fois pour l'explication d'une parole difficile (*Ecclésiaste* 8:1). ==Une énigme aussi se dénoue.==
+La Septante, la traduction grecque de la Bible hébraïque, s'en sert pour l'explication d'une parole (*Ecclésiaste* 8:1). ==Une parole aussi se dénoue.==
 
 ## D'où nous le savons
 

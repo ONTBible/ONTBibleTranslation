@@ -12,7 +12,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'assied en face, et regarde. La foule jette de la monnaie dans le (*gazofulakion* / γαζοφυλάκιον), et beaucoup de riches en jettent beaucoup. Une veuve pauvre arrive avec deux petites pièces. Il appelle ses disciples : elle « *a mis plus que tous ceux qui mettent dans le* gazofulakion » (*Marc* 12:43).
 
-Le mot est fait de *gaza*, « trésor », et de *fulakē*, « garde ». C'est le lieu où l'on garde le trésor, ici celui du Temple. Dans la Septante, la traduction grecque de la Bible hébraïque, 5 emplois comparés sur 7 rendent (*lishkāh* / לִשְׁכָּה | *gazofulakion* / γαζοφυλάκιον), « la chambre ». On y portait les prémices et les dons (*Néhémie* 10:38).
+Le mot est fait de *gaza*, « trésor », et de *fulakē*, « garde ». C'est le lieu où l'on garde le trésor, ici celui du Temple. Dans la Septante, la traduction grecque de la Bible hébraïque, 5 emplois comparés sur 7 rendent (*lishkāh* / לִשְׁכָּה | *gazofulakion* / γαζοφυλάκιον), « la chambre ». On y portait les prémices et les dons (*Néhémie* 10:38 (10:37)).
 
 Une chambre ou un coffre ? ==Dans le récit de la veuve, on y jette des pièces== : Abbott-Smith pense aux troncs en forme de trompette du Temple. Chez *Jean*, on y parle : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit ces paroles « *dans le* gazofulakiō, *en enseignant dans le Temple* » (*Jean* 8:20). C'est alors un endroit du Temple.
 

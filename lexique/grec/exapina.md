@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Sur la montagne, une nuée a couvert les disciples, et une voix en est sortie. « *Et* exapina, *regardant autour d'eux, ils ne virent plus personne, sinon* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *seul avec eux* » (*Marc* 9:8).
+Sur la montagne, une nuée a couvert de son ombre ceux qui étaient là, et une voix en est sortie. « *Et* exapina, *regardant autour d'eux, ils ne virent plus personne, sinon* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *seul avec eux* » (*Marc* 9:8).
 
 (*exapina* / ἐξάπινα) veut dire « soudain ». C'est une forme tardive d'un vieux mot grec, *exapinēs*, et un proche parent de *exaifnēs*, que *Marc* emploie aussi (*Marc* 13:36). Entre les deux, le sens ne change pas. ==Ce qui est soudain ici, c'est une absence.==
 

@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Quelqu'un se retourne vite, trouve la réplique, fait rire la table. Le mot vient de *eu*, « bien », et de *trepō*, « tourner ». Pour les Grecs, (*eutrapelia* / εὐτραπελία) est le plus souvent une qualité : la vivacité, le sens de la repartie. Il lui arrive de désigner ==la blague grossière==.
+Répondre vite, trouver le bon mot, plaisanter : c'est un art de la conversation. Le mot vient de *eu*, « bien », et de *trepō*, « tourner ». Pour les Grecs, (*eutrapelia* / εὐτραπελία) est le plus souvent une qualité : la vivacité, le sens de la repartie. Il lui arrive de désigner ==la blague grossière==.
 
-La lettre aux Éphésiens la prend en mauvaise part. Elle la range avec l'obscénité et les propos stupides, « *ou* eutrapelia, *choses qui ne conviennent pas, mais plutôt le remerciement* » (*Éphésiens* 5:4). Le verset d'avant parle de débauche, ce qui oriente vers les plaisanteries sales. Il ne parle pas du rire en général.
+La lettre aux Éphésiens la prend en mauvaise part. Elle la range avec l'obscénité et les propos stupides, « *ou* eutrapelia, *choses qui ne conviennent pas, mais plutôt le remerciement* » (*Éphésiens* 5:4). Le verset d'avant parle de débauche, ce qui oriente vers les plaisanteries sales.
 
 ## D'où nous le savons
 

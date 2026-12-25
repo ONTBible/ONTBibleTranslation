@@ -13,7 +13,7 @@
 
 Des hommes venus d'Orient entrent dans une maison. Ils voient l'enfant avec [[Miryam-mère-de-Yeshuaʿ|Miřyām]] sa mère, ouvrent leurs coffres, et « *lui présentèrent des* dōra, *de l'or, de l'encens et de la myrrhe* » (*Matthieu* 2:11). Le (*dōron* / δῶρον) est le cadeau, la chose qu'on tend à quelqu'un.
 
-### Le plus souvent, sur l'autel
+### Le plus souvent, une offrande
 
 Cette scène est pourtant une exception. Sur dix-neuf emplois, seize parlent de ce qu'on offre à **ʾĔlohīm**. « *Laisse là ton* dōron *devant l'autel* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à celui dont le frère a quelque chose contre lui. Qu'il aille d'abord se réconcilier (*Matthieu* 5:24).
 

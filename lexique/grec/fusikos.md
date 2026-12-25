@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Les Grecs appelaient *fusikoi* les dents de lait : celles qui viennent toutes seules. L'adjectif (*fusikos* / φυσικός) vient de *fusis*, la nature d'une chose. Il dit ce qui naît avec elle, par opposition à ce qu'on apprend ou à ce que la coutume établit. Notre « physique » en descend, et chez les Grecs déjà le mot nommait l'étude de la nature.
+L'adjectif (*fusikos* / φυσικός) vient de *fusis*, la nature d'une chose. Il dit ce qui naît avec elle, par opposition à ce qu'on apprend ou à ce que la coutume établit. Les Grecs l'employaient même pour les dents de lait. Notre « physique » en descend, et chez les Grecs déjà le mot nommait l'étude de la nature.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois de suite, à propos des rapports entre femmes et hommes. Des femmes « *ont échangé le rapport* fusikēn *contre celui qui est contre la nature* » (*Romains* 1:26), et des hommes « *ont laissé le rapport* fusikēn *avec la femme* » (*Romains* 1:27). Le mot y a pour contraire *para fusin*, « à côté de la nature, contre elle ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois de suite, à propos des rapports sexuels. Des femmes « *ont échangé le rapport* fusikēn *contre celui qui est contre la nature* » (*Romains* 1:26), et des hommes « *ont laissé le rapport* fusikēn *avec la femme* » (*Romains* 1:27). Le mot y a pour contraire *para fusin*, « à côté de la nature, contre elle ».
 
 La deuxième lettre de [[Kefaʾ|Kéfāʾ]] s'en sert pour des bêtes. Elle compare des gens qui insultent ce qu'ils ne connaissent pas à « *des animaux sans raison, nés* fusika *pour être pris et détruits* » (*2 Pierre* 2:12). Ici, le mot parle d'instinct.
 

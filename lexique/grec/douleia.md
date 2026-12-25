@@ -14,7 +14,7 @@
 
 ### De quoi l'on sort
 
-Dans les lettres, le mot garde souvent une sortie avec lui. « *Vous n'avez pas reçu une* **řūaḥ** *de* douleias *pour retourner à la peur* » (*Romains* 8:15) ; ce qu'on a reçu en échange, c'est d'être fils. La création sera libérée « *de la* douleias *de la corruption* » (*Romains* 8:21). La lettre aux Hébreux pense à ceux que la peur de la mort tenait, leur vie entière, dans la *douleia* (*Hébreux* 2:15).
+Dans les lettres, le mot garde souvent une sortie avec lui. « *Vous n'avez pas reçu une* **řūaḥ** *de* douleias *pour retourner à la peur* » (*Romains* 8:15) ; celle qu'on a reçue est une **řūaḥ** qui fait de nous des fils. La création sera libérée « *de la* douleias *de la corruption* » (*Romains* 8:21). La lettre aux Hébreux pense à ceux que la peur de la mort tenait, leur vie entière, dans la *douleia* (*Hébreux* 2:15).
 
 Aux Galates, [[Shaʾul-de-Tarsos|Shāʾūl]] fait de [[Hagar|Hāgāř]] l'image d'une **bəřīth** venue du mont [[Sinai|Sīnay]], qui enfante « *pour la* douleian » (*Galates* 4:24). Il en tire une consigne : ne vous laissez pas remettre sous « *un joug de* douleias » (*Galates* 5:1).
 

@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Un manteau assez grand pour être porté plié en deux, une cuirasse à l'endroit où deux pièces se recouvrent : le grec les dit (*diplous* / διπλοῦς), « double ».
+Un manteau que l'on porte en double, une cuirasse à l'endroit où deux pièces se recouvrent : le grec les dit (*diplous* / διπλοῦς), « double ».
 
 La Septante, la traduction grecque de la Bible hébraïque, en fait cinq fois sur dix-sept le vis-à-vis de (*shənayim* / שְׁנַיִם | *diplous* / διπλοῦς), « deux ». Trois fois, *diplous* y tient la place d'un nom de lieu : [[Makhpelah|Makhpélāh]], où [[ʾAvraham|ʾAvřāhām]] achète une grotte. Le traducteur semble avoir entendu dans ce nom le verbe hébreu « doubler », et compris « la grotte double ».
 
-Le double peut être un honneur : les anciens qui président bien, « *qu'on les juge dignes d'un* diplēs *honneur* » (*1 Timothée* 5:17). Le verset suivant parle du salaire de l'ouvrier, et le mot rendu par « honneur » peut aussi dire le prix. Le double peut être un châtiment : la coupe de [[Bavel|Bāvèl]] lui est mélangée « diploun » (*Apocalypse* 18:6).
+Le double peut être un honneur : les anciens qui président bien, « *qu'on les juge dignes d'un* diplēs *honneur* » (*1 Timothée* 5:17). Le verset suivant parle du salaire de l'ouvrier, et le mot rendu par « honneur » peut aussi dire le prix. Le double peut être un châtiment : la coupe de [[Bavel|Bāvèl]], une voix demande qu'on la lui mélange « diploun » (*Apocalypse* 18:6).
 
 ## D'où nous le savons
 

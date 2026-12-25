@@ -8,7 +8,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de chasser un *daimonion*. Certains l'accusent, d'autres réclament un signe pour l'éprouver. « *Mais lui, connaissant leurs* dianoēmata, *leur dit : Tout règne divisé contre lui-même est réduit en désert* » (*Luc* 11:17).
 
-Le (*dianoēma* / διανόημα) est une pensée, ==ce que l'on a en tête== plutôt que la faculté de penser. Les Grecs l'opposent parfois aux mots qui l'expriment. Il peut aussi désigner une intention, et même l'idée fixe d'un malade.
+Le (*dianoēma* / διανόημα) est une pensée, ==ce que l'on a en tête== plutôt que la faculté de penser. Les Grecs l'opposent parfois aux mots qui l'expriment. Il peut aussi désigner une intention, un caprice, et même une lubie de malade.
 
 ## D'où nous le savons
 

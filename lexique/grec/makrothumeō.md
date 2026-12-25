@@ -12,21 +12,21 @@
 
 ### Avoir l'élan long
 
-Un homme doit une somme énorme. Il tombe à genoux : « Makrothumēson *envers moi, et je te rendrai tout* » (*Matthieu* 18:26). Il demande du temps, et que la colère ne tombe pas tout de suite.
+Un homme doit une somme énorme. Il tombe à genoux : « Makrothumēson *envers moi, et je te rendrai tout* » (*Matthieu* 18:26). Il demande du temps.
 
-Le verbe (*makrothumeō* / μακροθυμέω) est bâti sur *makros*, « long », et *thumos*, l'ardeur, la colère. Le français « être patient » vient d'un mot qui dit souffrir. Le grec parle plutôt de ==quelqu'un dont la colère met longtemps à venir==.
+Le verbe (*makrothumeō* / μακροθυμέω) est bâti sur *makros*, « long », et *thumos*, l'ardeur, la colère. Il parle de ==quelqu'un dont la colère met longtemps à venir==. « Patienter » n'en garde que la durée.
 
 Dans la parabole, le maître laisse aller cet homme. Un autre serviteur lui adresse ensuite la même prière, presque mot pour mot. Lui refuse (*Matthieu* 18:29-30).
 
 ### Attendre la pluie
 
-Le verbe sert aussi pour l'attente, sans colère à retenir. « *Voici, le cultivateur attend le fruit précieux de la terre,* makrothumōn *à son sujet, jusqu'à ce qu'il reçoive la pluie précoce et la tardive* » (*Jacques* 5:7). C'est ainsi que [[ʾAvraham|ʾAvřāhām]] obtint la promesse (*Hébreux* 6:15).
+Le verbe sert aussi pour l'attente, sans colère à retenir. « *Voici, le cultivateur attend le fruit précieux de la terre,* makrothumōn *à son sujet, jusqu'à ce qu'il reçoive la pluie précoce et la tardive* » (*Jacques* 5:7). En attendant de cette façon, [[ʾAvraham|ʾAvřāhām]] obtint la promesse (*Hébreux* 6:15).
 
-### Quand c'est ʾĔlohīm
+### Quand c'est **ʾĔlohīm**
 
 La seconde lettre de [[Kefaʾ|Kéfāʾ]] répond à ceux qui parlent de retard : le Seigneur « makrothumei *envers vous, ne voulant pas que certains se perdent* » (*2 Pierre* 3:9).
 
-Une phrase de Luc reste difficile. **ʾĔlohīm** fera justice à ceux qui crient vers lui jour et nuit, « *et il* makrothumei *à leur sujet* » (*Luc* 18:7). On peut comprendre qu'il est patient avec eux, ou se demander s'il les fait attendre : le grec connaît aussi le sens « tarder à secourir ».
+Une phrase de Luc reste difficile. **ʾĔlohīm** fera justice à ceux qui crient vers lui jour et nuit, « *et il* makrothumei *à leur sujet ?* » (*Luc* 18:7). On peut comprendre qu'il est patient avec eux, ou se demander s'il les fait attendre : le grec connaît aussi le sens « tarder à secourir ».
 
 ## D'où nous le savons
 

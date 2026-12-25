@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Un dieu consulté répond, et l'on garde sa réponse mot pour mot. Les Grecs nomment (*logion* / λόγιον) cette parole reçue d'en haut, surtout quand elle est ancienne et conservée. Le mot est de la famille de *logos*, la parole.
+Un dieu consulté répond, et l'on garde sa réponse. Les Grecs nomment (*logion* / λόγιον) cette parole reçue d'en haut, surtout quand elle est ancienne et conservée. Le mot est de la famille de *logos*, la parole.
 
-Les quatre emplois du Nouveau Testament sont au pluriel, *logia*. Trois fois, le texte précise : d'**ʾĔlohīm**. [[Shaʾul-de-Tarsos|Shāʾūl]] se demande ce que les *Yəhūdīm* ont en plus, et répond d'abord que « *les* logia *d'***ʾĔlohīm** *leur ont été confiés* » (*Romains* 3:2). ==Une parole ainsi confiée se garde, comme un dépôt.==
+Les quatre emplois du Nouveau Testament sont au pluriel, *logia*. Trois fois, le texte précise : d'**ʾĔlohīm**. [[Shaʾul-de-Tarsos|Shāʾūl]] se demande ce que les [[Ioudaioi|Yəhūdīm]] ont en plus, et répond d'abord que « *les* logia d'**ʾĔlohīm** *leur ont été confiés* » (*Romains* 3:2).
 
 [[Stefanos]] dit de [[Mosheh|Moshèh]], au mont [[Sinai|Sīnay]], qu'il « *reçut des* logia *vivants pour nous les donner* » (*Actes* 7:38).
 

@@ -14,9 +14,9 @@
 
 ### Le dehors et le dedans
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'adresse à des scribes et à des *Pəřūshīm*. Ils nettoient l'extérieur de la coupe et du plat, « *mais au-dedans* gemousin *de pillage et d'excès* » (*Matthieu* 23:25). Il les compare ensuite à des tombeaux blanchis, beaux au-dehors, et qui au-dedans « gemousin *d'ossements de morts et de toute impureté* » (*Matthieu* 23:27).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'adresse à des scribes et à des [[Farisaioi|Pəřūshīm]]. Ils nettoient l'extérieur de la coupe et du plat, « *mais au-dedans* gemousin *de pillage et d'excès* » (*Matthieu* 23:25). Il les compare ensuite à des tombeaux blanchis, beaux au-dehors, et qui au-dedans « gemousin *d'ossements de morts et de toute impureté* » (*Matthieu* 23:27).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume qui parle d'une bouche : « *leur bouche* gemei *de malédiction et d'amertume* » (*Romains* 3:14). Dans l'hébreu de *Psaumes* 10:7, le verbe est *māléʾ*, « être plein ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] décrit, avec les mots d'un psaume, des gens « *dont la bouche* gemei *de malédiction et d'amertume* » (*Romains* 3:14). Dans l'hébreu de *Psaumes* 10:7, le verbe est *māléʾ*, « être plein ».
 
 ### Les visions
 

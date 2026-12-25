@@ -10,9 +10,9 @@
 
 Un enfant sorti du ventre avant le temps, et mort : c'est l'(*ektrōma* / ἔκτρωμα). Le mot est rude, et les Grecs en ont fait aussi une insulte.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se l'applique. Il énumère ceux à qui l'Oint relevé s'est montré, puis il ajoute : « *et en tout dernier, comme à l'*ektrōma, *il s'est montré à moi aussi* » (*1 Corinthiens* 15:8). Parle-t-il d'une naissance brutale, ou reprend-il une injure ? ==Il ne l'explique pas.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] se l'applique. L'Oint relevé s'est montré à d'autres, « *et en tout dernier, comme à l'*ektrōma, *il s'est montré à moi aussi* » (*1 Corinthiens* 15:8). Parle-t-il d'une naissance brutale, ou reprend-il une injure ? Il ajoute seulement qu'il est « *le moindre des* **shəlīḥīm** » (*1 Corinthiens* 15:9).
 
-La Septante, la traduction grecque de la Bible hébraïque, met ce mot chez [[ʾIyyov|ʾIyyōv]], qui voudrait avoir été comme lui, sans voir la lumière (*Job* 3:16).
+La Septante, la Bible hébraïque en grec, met ce mot chez [[ʾIyyov|ʾIyyōv]], qui voudrait avoir été comme lui, sans voir la lumière (*Job* 3:16).
 
 ## D'où nous le savons
 

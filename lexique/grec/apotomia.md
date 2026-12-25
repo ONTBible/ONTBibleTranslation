@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Le bord d'une falaise tombe net, comme tranché. C'est la première image de (*apotomia* / ἀποτομία), tirée du verbe « couper ». De là, le mot passe aux lois et aux reproches : une rigueur qui coupe court.
+Une coupe nette, une pente raide : on trouve ces deux images dans (*apotomia* / ἀποτομία), tirée du verbe « couper ». Les Grecs disent aussi le mot des lois et des reproches : c'est alors la rigueur.
 
 Il paraît deux fois dans un seul verset. [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'un olivier dont certaines branches ont été cassées, et d'autres greffées. « *Vois donc la bonté et* l'apotomian d'**ʾĔlohīm** : *sur ceux qui sont tombés,* apotomia ; *sur toi, bonté* d'**ʾĔlohīm**, *si tu restes dans cette bonté* » (*Romains* 11:22).
 

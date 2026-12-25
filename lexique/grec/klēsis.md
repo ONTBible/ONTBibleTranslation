@@ -10,7 +10,7 @@
 
 ### Un nom crié, une invitation
 
-On appelle quelqu'un de loin. On l'invite à un repas. On le convoque devant un juge. Pour tout cela, les Grecs ont la (*klēsis* / κλῆσις), l'appel, du verbe *kaleō*, « appeler ». Le mot pouvait même désigner le nom que l'on porte.
+On appelle quelqu'un. On l'invite à un repas. On le convoque devant un juge. Pour tout cela, les Grecs ont la (*klēsis* / κλῆσις), l'appel, du verbe *kaleō*, « appeler ». Le mot pouvait même désigner le nom que l'on porte.
 
 Dans les lettres, les seuls textes qui l'emploient ici, celui qui appelle est toujours **ʾĔlohīm**.
 
@@ -18,7 +18,7 @@ Dans les lettres, les seuls textes qui l'emploient ici, celui qui appelle est to
 
 « *Regardez votre* klēsis, *frères* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] aux Corinthiens : « *pas beaucoup de sages selon la* **bāsāř**, *pas beaucoup de puissants, pas beaucoup de gens bien nés* » (*1 Corinthiens* 1:26). Il leur demande de se rappeler qui ils étaient quand l'appel est venu.
 
-Plus loin, il écrit : « *Que chacun demeure dans la* klēsis *où il a été appelé* » (*1 Corinthiens* 7:20). La phrase vient entre la **mīlāh** et l'esclavage. On peut y lire l'appel lui-même, ou la condition où il a trouvé chacun. Notre mot « vocation », qui fait penser à un métier choisi, ne convient à aucune des deux lectures.
+Plus loin, il écrit : « *Que chacun demeure dans la* klēsis *où il a été appelé* » (*1 Corinthiens* 7:20). La phrase vient entre la **mīlāh** et l'esclavage. On peut y lire l'appel lui-même, ou la condition où il a trouvé chacun.
 
 ### Un appel qui tient
 

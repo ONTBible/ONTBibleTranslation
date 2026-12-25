@@ -18,7 +18,7 @@ On l'entend dans l'ordre des mots. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] 
 
 Sur 76 emplois, 41 sont dans la *bonne nouvelle* selon [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y parle souvent de ce qui est à lui, et de qui il le tient : « *L'enseignement* emē *n'est pas* emē, *mais de celui qui m'a envoyé* » (*Jean* 7:16). La phrase joue sur le mot. Elle dit « mien », puis elle le retire.
 
-Plus loin, il s'adresse au Père : « *tout ce qui est* ema *est tien, et ce qui est tien est* emon » (*Jean* 17:10).
+Plus loin, il s'adresse au Père : « *tout ce qui est* ema *est tien, et ce qui est tien est* ema » (*Jean* 17:10).
 
 ### Sans nom à côté
 
@@ -26,7 +26,7 @@ Seul, avec l'article, le mot désigne ce qu'on possède. Dans une parabole, un p
 
 ### De moi, ou envers moi
 
-« Ma mémoire » peut être celle que j'ai, ou celle qu'on a de moi. ==*Emos* porte les deux sens.== Au dernier repas, après avoir rompu le pain, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *faites ceci pour la* emēn *mémoire* » (*Luc* 22:19). C'est le second sens : qu'on se souvienne de lui.
+« Ma mémoire » peut être celle que j'ai, ou celle qu'on a de moi. ==*Emos* porte les deux sens.== Au dernier repas, après avoir rompu le pain, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *faites ceci pour la* emēn *mémoire* » (*Luc* 22:19 ; les mêmes mots en *1 Corinthiens* 11:24). C'est le second sens : qu'on se souvienne de lui.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], lui, signe : « *La salutation, de la main* emē, *de* [[Shaʾul-de-Tarsos|Shāʾūl]] » (*1 Corinthiens* 16:21). Le nom vient préciser à qui est la main.
 

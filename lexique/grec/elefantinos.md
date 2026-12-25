@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-*Elefas*, en grec, c'est l'éléphant, et c'est aussi sa défense. L'adjectif (*elefantinos* / ἐλεφάντινος) veut dire « en ivoire ». Les Grecs le disaient de sièges, de maisons décorées, et d'un front très blanc.
+*Elefas*, en grec, c'est l'éléphant, et c'est aussi sa défense. L'adjectif (*elefantinos* / ἐλεφάντινος) veut dire « en ivoire ». Les Grecs le disaient de sièges, de maisons, et d'un front blanc comme l'ivoire.
 
 Quand la grande ville tombe, les marchands pleurent leur cargaison que plus personne n'achète. La liste compte de l'or, de la pourpre, « *et tout objet* elefantinon » (*Apocalypse* 18:12).
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour *shén*, ==la dent==, quatre fois dans ce qui a pu être comparé. Le trône de [[Shelomoh|Shəlomoh]] en était fait (*1 Rois* 10:18).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour *shén*, ==la dent==, qui est aussi l'ivoire : quatre fois dans ce qui a pu être comparé. Le trône de [[Shelomoh|Shəlomoh]] en était fait (*1 Rois* 10:18).
 
 ## D'où nous le savons
 
@@ -20,6 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour *shé
 - Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%90%CE%BB%CE%B5%CF%86%CE%AC%CE%BD%CF%84%CE%B9%CE%BD%CE%BF%CF%82), 1940, à l'entrée ἐλεφάντινος.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet [MACULA](https://github.com/Clear-Bible/macula-hebrew). Cet alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
+- Strong, [*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 1661.
 
 ## Formes
 

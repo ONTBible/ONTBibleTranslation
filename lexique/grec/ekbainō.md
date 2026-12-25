@@ -8,7 +8,7 @@
 
 Descendre d'un bateau ou d'un char, sortir de la mer, quitter un lieu : (*ekbainō* / ἐκβαίνω), c'est mettre le pied dehors. *Ek* veut dire « hors de » et *bainō* « marcher ».
 
-La lettre aux Hébreux parle de ceux qui se disaient étrangers et cherchaient une patrie : « *s'ils s'étaient souvenus de celle d'où ils* exebēsan, *ils auraient eu le temps de retourner* » (*Hébreux* 11:15). C'est le seul emploi du mot, et le texte byzantin ne l'a pas.
+La lettre aux Hébreux parle de ceux qui se disaient étrangers et cherchaient une patrie : « *si c'est de celle-là qu'ils se souviennent, celle d'où ils* exebēsan, *ils auraient le temps d'y retourner* » (*Hébreux* 11:15). C'est le seul emploi du mot, et le texte byzantin ne l'a pas.
 
 ## D'où nous le savons
 

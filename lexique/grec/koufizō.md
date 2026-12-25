@@ -10,7 +10,7 @@
 
 Un bateau trop chargé s'enfonce. On jette ce qu'on peut, et il remonte. Rendre léger, de *koufos*, « léger », c'est (*koufizō* / κουφίζω). Les Grecs le disent des navires qu'on décharge, et aussi du malade qui se sent soulagé.
 
-Le bateau de [[Shaʾul-de-Tarsos|Shāʾūl]] est dans la tempête depuis des jours. L'équipage a déjà jeté une partie de la charge, puis le gréement. Une fois rassasiés, « ekoufizon *le bateau en jetant le blé à la mer* » (*Actes* 27:38). La forme du verbe montre une action qui dure : ils allégeaient, peu à peu.
+Le bateau de [[Shaʾul-de-Tarsos|Shāʾūl]] est dans la tempête depuis des jours. On a déjà jeté de la charge, puis le gréement. Une fois rassasiés, « ekoufizon *le bateau en jetant le blé à la mer* » (*Actes* 27:38). La forme du verbe montre une action qui dure : ils allégeaient, peu à peu.
 
 ## D'où nous le savons
 

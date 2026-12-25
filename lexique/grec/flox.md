@@ -14,7 +14,7 @@ Dans la Septante, elle répond à deux mots voisins, sur 24 emplois comparés : 
 
 Six des sept emplois précisent « de feu ». Au désert du [[Sinai|Sīnay]], un **malʾākh** se fait voir à [[Mosheh|Moshèh]] « *dans la* flogi *de feu d'un buisson* » (*Actes* 7:30). Trois fois, *Apocalypse* décrit ainsi un regard : « *ses yeux, comme une* flox *de feu* » (*Apocalypse* 1:14).
 
-La seule *flox* sans ce mot est celle d'une parabole. Le riche mort demande une goutte d'eau pour sa langue, « *car je souffre dans cette* flogi » (*Luc* 16:24).
+La seule *flox* sans ce mot est celle d'une parabole. Un riche, mort, demande qu'un doigt trempé dans l'eau vienne rafraîchir sa langue, « *car je souffre dans cette* flogi » (*Luc* 16:24).
 
 ## D'où nous le savons
 

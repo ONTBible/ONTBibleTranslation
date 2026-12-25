@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Des chevaux s'affolent, une assemblée s'échauffe. (*ektarassō* / ἐκταράσσω), c'est agiter à fond. *Tarassō* suffit déjà pour « troubler » ; *ek* le renforce.
+Des chevaux s'affolent, un peuple s'agite. (*ektarassō* / ἐκταράσσω), c'est agiter à fond. *Tarassō* suffit déjà pour « troubler » ; *ek* le renforce.
 
-À [[Filippoi]], des maîtres viennent de perdre l'argent que leur rapportait une servante. Ils traînent [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] devant les magistrats. De l'argent, ils ne disent rien. Ils accusent : « *Ces hommes* ektarassousin *notre ville, étant des* Yəhūdīm » (*Actes* 16:20).
+À [[Filippoi]], des maîtres viennent de perdre l'argent que leur rapportait une servante. Ils traînent [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] devant les magistrats. De l'argent, ils ne disent rien. Ils accusent : « *Ces hommes* ektarassousin *notre ville, étant des* [[Ioudaioi|Yəhūdīm]] » (*Actes* 16:20).
 
 ## D'où nous le savons
 

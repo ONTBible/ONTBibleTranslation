@@ -10,7 +10,7 @@
 
 Les astres reviennent à la place qu'ils occupaient l'année d'avant. Le malade se remet. La lune reparaît après l'éclipse. On relève un temple abîmé. Pour tout cela, le grec dit (*apokatastasis* / ἀποκατάστασις) : la chose est ==remise dans son état premier==.
 
-[[Kefaʾ|Kéfāʾ]] emploie le mot une fois, devant le peuple. Il dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que « *le* **shāmayim** *doit le recevoir jusqu'aux temps de* l'apokatastaseōs *de tout ce dont a parlé* **ʾĔlohīm** *par la bouche de ses* **qādōsh** **nəvīʾīm** » (*Actes* 3:21). On peut aussi comprendre : jusqu'aux temps du rétablissement de tout, ces temps dont il a parlé.
+[[Kefaʾ|Kéfāʾ]] emploie le mot une fois, devant le peuple. Il dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que « *le* **shāmayim** *doit le recevoir jusqu'aux temps de* l'apokatastaseōs *de tout ce dont a parlé* **ʾĔlohīm** *par la bouche de ses* **qādōsh** **nəvīʾīm**, *depuis l'âge* » (*Actes* 3:21). On peut aussi comprendre : jusqu'aux temps du rétablissement de tout, ces temps dont il a parlé.
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 Celui qui trouve du neuf, qui met au point ce que personne n'avait encore fait : (*efeuretēs* / ἐφευρετής), l'inventeur. Derrière, il y a le verbe *heuriskō*, « trouver ». Le mot en lui-même ne dit pas si la trouvaille est bonne.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] dit laquelle. Dans une longue liste de conduites, entre les vantards et ceux qui n'obéissent pas à leurs parents, il place les « efeuretas *de choses mauvaises* » (*Romains* 1:30). Faire le mal connu ne leur suffit pas : ils en imaginent d'autre. Le deuxième livre des Maccabées a une expression proche, « inventeur de malheur ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] dit laquelle. Dans une longue liste de gens, entre les vantards et ceux qui n'obéissent pas à leurs parents, il place les « efeuretas *de choses mauvaises* » (*Romains* 1:30). Le deuxième livre des Maccabées a une expression proche, « inventeur de méchanceté ».
 
 ## D'où nous le savons
 

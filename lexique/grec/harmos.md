@@ -12,7 +12,7 @@
 
 Deux pierres taillées se touchent dans un mur : l'endroit où elles se joignent est un (*harmos* / ἁρμός). Les Grecs disent aussi ce mot de la fente laissée par une porte mal ajustée, d'une cheville de bois, et de l'articulation de l'épaule.
 
-C'est le corps qui paraît dans la lettre aux Hébreux. La parole d'**ʾĔlohīm** y est plus tranchante qu'une épée à deux tranchants, « *et elle pénètre jusqu'à séparer* **nèfèsh** *et* **řūaḥ**, harmōn *et moelles* » (*Hébreux* 4:12). La lame va là où les choses tiennent ensemble de plus près.
+C'est le corps qui paraît dans la lettre aux Hébreux. La parole d'**ʾĔlohīm** y est plus tranchante qu'une épée à deux tranchants, « *et elle pénètre jusqu'à séparer* **nèfèsh** *et* **řūaḥ**, harmōn *et moelles* » (*Hébreux* 4:12).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@ Dompter une bête, soumettre un homme : (*damazō* / δαμάζω). Le verbe dit
 
 *Marc* l'emploie pour un homme qui vit parmi les tombes. On l'a souvent lié, il a rompu les chaînes et brisé les entraves, « *et personne n'avait la force de le* damasai » (*Marc* 5:4).
 
-La lettre de Jacques l'emploie trois fois d'affilée. Toute espèce de bêtes, d'oiseaux, de reptiles et d'animaux marins « damazetai *et* dedamastai *par l'espèce humaine* » : elle est domptée, et elle l'a déjà été (*Jacques* 3:7). Puis vient l'exception : « *mais la langue, aucun des hommes ne peut la* damasai » (*Jacques* 3:8).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'emploie trois fois d'affilée. Toute espèce de bêtes, d'oiseaux, de reptiles et d'animaux marins « damazetai *et* dedamastai *par l'espèce humaine* » : elle est domptée, et elle l'a déjà été (*Jacques* 3:7). Puis vient l'exception : « *mais la langue, aucun des hommes ne peut la* damasai » (*Jacques* 3:8).
 
 ## D'où nous le savons
 

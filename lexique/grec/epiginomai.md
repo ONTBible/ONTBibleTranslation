@@ -10,7 +10,7 @@
 
 Une chose est là, une autre survient par-dessus. Les Grecs disent (*epiginomai* / ἐπιγίνομαι) de la nuit qui tombe, de la saison qui suit, des enfants qui naîtront après nous.
 
-Ici, c'est un vent. Le bateau qui mène [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Rome|Rōmē]] fait halte à Rēgion. « *Un jour après, le vent du midi* epigenomenou, *nous arrivâmes le deuxième jour à Potioloi* » (*Actes* 28:13). Le verbe est fait de *epi*, « sur, en plus », et de *ginomai*, « advenir ». Il ne dit pas si l'on attendait ce vent.
+Ici, c'est un vent. Le bateau qui mène [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Rome|Rōmē]] fait halte à [[Region|Rēgion]]. « *Un jour après, le vent du midi* epigenomenou, *nous arrivâmes le deuxième jour à* [[Potioloi]] » (*Actes* 28:13). Le verbe est fait de *epi*, « sur, en plus », et de *ginomai*, « advenir ». Il ne dit pas si l'on attendait ce vent.
 
 ## D'où nous le savons
 

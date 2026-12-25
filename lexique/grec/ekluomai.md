@@ -10,7 +10,7 @@
 
 On détend la corde d'un arc, et le bois n'a plus de force. Le verbe actif dit ce geste : délier, relâcher. À la forme (*ekluomai* / ἐκλύομαι), c'est la personne qui se détend trop : elle défaille, ses membres lâchent.
 
-Il y a d'abord la faim. Une foule est restée trois jours auprès de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et n'a rien à manger. Il ne veut pas la renvoyer à jeun, « *de peur qu'ils ne* ekluthōsin *en chemin* » (*Matthieu* 15:32).
+Il y a d'abord la faim. Une foule est restée trois jours auprès de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et n'a rien à manger. Il ne veut pas la renvoyer à jeun, « *de peur qu'ils n'*ekluthōsin *en chemin* » (*Matthieu* 15:32).
 
 Il y a aussi la fatigue de tenir longtemps. La lettre aux Hébreux propose de penser à celui qui a supporté une telle opposition, « *afin que vous ne vous lassiez pas,* ekluomenoi *dans vos* **nèfèsh** » (*Hébreux* 12:3). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit à ceux qui font le bien : « *au moment voulu nous moissonnerons, si nous ne sommes pas* ekluomenoi » (*Galates* 6:9).
 

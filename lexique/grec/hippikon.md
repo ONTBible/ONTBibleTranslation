@@ -11,7 +11,7 @@
 
 « Ce qui est à cheval » : l'(*hippikon* / ἱππικόν) est un adjectif devenu nom. On sous-entend « troupe », et l'on obtient la cavalerie.
 
-Le mot paraît une seule fois, avec un nombre : « *le nombre des troupes de* l'hippikon *était de deux myriades de myriades ; j'en ai entendu le nombre* » (*Apocalypse* 9:16). Une myriade, c'est dix mille. Deux fois dix mille fois dix mille font deux cents millions. ==Celui qui raconte ne dit pas qu'il a compté : il a entendu.== Il ne voit les chevaux qu'au verset suivant, avec des têtes comme des têtes de lions.
+Le mot paraît une seule fois, avec un nombre : « *le nombre des troupes de* l'hippikou *était de deux myriades de myriades ; j'en ai entendu le nombre* » (*Apocalypse* 9:16). Une myriade, c'est dix mille. Deux fois dix mille fois dix mille font deux cents millions. ==Celui qui raconte ne dit pas qu'il a compté : il a entendu.== Il ne voit les chevaux qu'au verset suivant, avec des têtes comme des têtes de lions.
 
 ## D'où nous le savons
 

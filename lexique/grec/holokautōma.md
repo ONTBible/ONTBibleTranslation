@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Sur l'autel, l'offrande brûle tout entière. Le grec le dit dans le mot : (*holokautōma* / ὁλοκαύτωμα), de *holos*, « tout entier », et de *kaiō*, « brûler ». Le français en a tiré « holocauste ».
+Sur l'autel, l'offrande brûle tout entière. Le grec le dit dans le mot : (*holokautōma* / ὁλοκαύτωμα), de *holos*, « tout entier », et de *kaiō*, « brûler ». Le français « holocauste » est de la même famille.
 
 L'hébreu regardait ailleurs. La Septante, la traduction grecque de la Bible hébraïque, prend ce mot 158 fois sur 177 pour (**ʿolāh** / עֹלָה | *holokautōma* / ὁλοκαύτωμα), qui se rattache au verbe *ʿālāh*, « monter ». ==Le grec nomme le feu, l'hébreu nomme la montée.==
 
-Les trois emplois d'ici mettent cette offrande à côté d'autre chose. Un scribe dit qu'aimer **ʾĔlohīm** et aimer son prochain « *est bien plus que tous les* holokautōmata *et les sacrifices* » (*Marc* 12:33). La lettre aux Hébreux cite deux fois un psaume : « *aux* holokautōmata *et à ce qu'on offre pour la* **ḥattāʾth**, *tu n'as pas pris plaisir* » (*Hébreux* 10:6 ; repris en 10:8). L'hébreu y porte bien **ʿolāh** (*Psaumes* 40:7 (40:6)).
+Un scribe dit à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qu'aimer **ʾĔlohīm** et aimer son prochain « *est bien plus que tous les* holokautōmatōn *et les sacrifices* » (*Marc* 12:33). La lettre aux Hébreux cite deux fois un psaume : « *aux* holokautōmata *et à ce qu'on offre pour la* **ḥattāʾth**, *tu n'as pas pris plaisir* » (*Hébreux* 10:6 ; repris en 10:8). L'hébreu y porte bien **ʿolāh** (*Psaumes* 40:7 (40:6)).
 
 ## D'où nous le savons
 

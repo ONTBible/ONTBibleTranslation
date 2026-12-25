@@ -10,7 +10,7 @@ Une couverture sur un lit, une tenture, un voile sur la tête, un bandage par-de
 
 Dans le Nouveau Testament, c'est ==une pièce de raccommodage==. « *Personne* n'epiballei *un* epiblēma *de tissu non foulé sur un vieux vêtement* » (*Matthieu* 9:16). La phrase grecque fait entendre le nom et son verbe côte à côte. La pièce tire sur l'étoffe, et la déchirure devient pire.
 
-Chez Luc, on va plus loin dans l'absurde : la pièce a été arrachée à un vêtement neuf. Il est gâché, et l'*epiblēma* ne s'accorde pas avec le vieux (*Luc* 5:36).
+Chez Luc, la pièce a été arrachée à un vêtement neuf. Il est déchiré, et l'*epiblēma* ne s'accorde pas avec le vieux (*Luc* 5:36).
 
 ## D'où nous le savons
 

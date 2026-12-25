@@ -10,11 +10,11 @@
 
 ### Construire et garnir
 
-Une maison se bâtit, puis se remplit de ce qu'il faut pour y vivre. (*kataskeuazō* / κατασκευάζω) couvre les deux. On y entend *skeuos*, l'ustensile, l'équipement. ==Le verbe dit qu'une chose est faite, et prête à servir.== Les Grecs l'emploient pour un navire avec tous ses agrès, pour un temple, et même pour une histoire fabriquée de toutes pièces.
+Une maison se bâtit, puis se remplit de ce qu'il faut pour y vivre. (*kataskeuazō* / κατασκευάζω) couvre les deux. On y entend *skeuos*, l'ustensile, l'équipement. ==Le verbe dit qu'une chose est faite, et prête à servir.== Les Grecs l'emploient pour un navire avec tous ses agrès, pour un temple, et même pour une affaire montée de toutes pièces.
 
 ### Une arche, une tente, une maison
 
-La lettre aux Hébreux l'aime : six emplois sur onze. [[Noaḥ]], averti de ce qu'on ne voyait pas encore, « kateskeuasen *une arche* » (*Hébreux* 11:7). Pour la première tente aussi, on lit *kateskeuasthē*, « fut installée », avec son chandelier et sa table (*Hébreux* 9:2) : l'installation compte autant que la charpente.
+La lettre aux Hébreux l'aime : six emplois sur onze. [[Noaḥ]], averti de ce qu'on ne voyait pas encore, « kateskeuasen *une arche* » (*Hébreux* 11:7). Pour la première tente aussi, on lit *kateskeuasthē*, « fut installée », avec son chandelier et sa table (*Hébreux* 9:2).
 
 Un raisonnement tient tout entier dans ce verbe : « *Toute maison* kataskeuazetai *par quelqu'un, et celui qui a tout* kataskeuasas, *c'est* **ʾĔlohīm** » (*Hébreux* 3:4).
 
@@ -22,7 +22,7 @@ Un raisonnement tient tout entier dans ce verbe : « *Toute maison* kataskeuaze
 
 Trois récits citent la même parole au sujet de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *Voici, j'envoie mon* **malʾākh** *devant ta face, lui qui* kataskeuasei *ton chemin* » (*Marc* 1:2). *Malachie* 3:1 parle d'un chemin qu'on dégage.
 
-Avant même sa naissance, on annonce son travail : « *apprêter pour le Seigneur un peuple* kateskeuasmenon » (*Luc* 1:17), un peuple mis en état de le recevoir.
+Avant même sa naissance, on annonce son travail : « *apprêter pour le Seigneur un peuple* kateskeuasmenon » (*Luc* 1:17).
 
 ## D'où nous le savons
 

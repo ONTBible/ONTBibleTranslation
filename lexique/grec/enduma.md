@@ -10,9 +10,9 @@
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] « *avait son* enduma *fait de poils de chameau, et une ceinture de peau autour des reins* » (*Matthieu* 3:4). L'(*enduma* / ἔνδυμα) est ce dans quoi l'on est entré : l'habit, du verbe *enduō*, s'habiller. Le mot ne dit ni la coupe ni l'étoffe.
 
-*Matthieu* l'emploie sept fois sur huit, et plusieurs fois l'habit parle de celui qui le porte. Les faux **nəvīʾīm** viennent « *en* endumasi *de brebis, mais au-dedans ce sont des loups rapaces* » (*Matthieu* 7:15). Au repas du roi, un homme est assis sans l'*enduma* des noces. On lui demande comment il est entré, et il reste muet (*Matthieu* 22:12). Le **malʾākh** du tombeau a le sien « *blanc comme la neige* » (*Matthieu* 28:3).
+*Matthieu* l'emploie sept fois sur huit, et plusieurs fois l'habit parle de celui qui le porte. Les faux **nəvīʾīm** viennent « *en* endumasi *de brebis, mais au-dedans ce sont des loups rapaces* » (*Matthieu* 7:15). Au repas du roi, un homme est là sans l'*enduma* des noces. On lui demande comment il est entré, et il reste muet (*Matthieu* 22:12). Le **malʾākh** du tombeau a le sien « *blanc comme la neige* » (*Matthieu* 28:3).
 
-Ailleurs, le mot sert à remettre l'habit à sa place : « *Le corps n'est-il pas plus que* l'enduma ? » (*Matthieu* 6:25).
+Ailleurs, le mot sert à remettre l'habit à sa place : « *La* **nèfèsh** *n'est-elle pas plus que la nourriture, et le corps plus que* l'enduma ? » (*Matthieu* 6:25).
 
 ## D'où nous le savons
 

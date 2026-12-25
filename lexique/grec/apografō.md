@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un éleveur déclare douze agneaux : il les fait mettre par écrit comme étant à lui. Le verbe (*apografō* / ἀπογράφω) veut dire copier, puis porter sur une liste. Très souvent, chez les Grecs, on s'inscrit ou l'on déclare soi-même : à un concours, à une charge, à l'impôt.
+Un éleveur déclare douze agneaux : il les fait mettre par écrit comme étant à lui. Le verbe (*apografō* / ἀπογράφω) veut dire copier, puis porter sur une liste. Souvent, chez les Grecs, on s'inscrit ou l'on se déclare soi-même, pour être candidat à une charge ou pour l'impôt.
 
 Un ordre de l'empereur met ainsi les gens en route. « *Et tous allaient* apografesthai*, chacun dans sa propre ville* » (*Luc* 2:3). [[Yosef-epoux-de-Miryam|Yōséf]] monte de [[Natsrat|Nātsəřath]] à [[Beit-Leḥem|Béth Lèḥèm]] pour le faire « *avec* [[Miryam-mère-de-Yeshuaʿ|Miřyām]]*, sa fiancée, qui était enceinte* » (*Luc* 2:5).
 

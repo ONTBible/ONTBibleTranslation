@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, offre 17 emplois com
 
 Matthieu, lui, cite [[Yeshaʿyahu|Yəshaʿyāhū]] avec le même verbe : « *mon bien-aimé, en qui mon* **Nèfèsh** eudokēsen » (*Matthieu* 12:18). L'hébreu de ce verset a *řātsāh*, et il parle du serviteur (*Ésaïe* 42:1).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] met après ce verbe ce que personne n'agrée : « eudokō *dans les faiblesses, dans les outrages* […] *pour l'Oint* » (*2 Corinthiens* 12:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]] met après ce verbe des choses pénibles : « eudokō *dans les faiblesses, dans les outrages* […] *pour l'Oint* » (*2 Corinthiens* 12:10).
 
 ## D'où nous le savons
 

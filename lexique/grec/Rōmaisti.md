@@ -11,7 +11,7 @@
 
 « À la romaine », donc « en latin » : (*Rōmaisti* / Ῥωμαϊστί) nomme la langue d'après la ville, [[Rome|Rōmē]].
 
-[[Pilatos]] a écrit un écriteau et l'a placé sur la croix de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. On y lit : « *le roi des* Yəhūdīm ». « *Et c'était écrit en hébreu*, Rōmaisti, *en grec* » (*Jean* 19:20). Le verset dit que beaucoup l'ont lu, parce que le lieu était près de la ville. Le mot ne paraît que là dans le Nouveau Testament.
+[[Pilatos]] a écrit un écriteau et l'a placé sur la croix de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. On y lit : « *le roi des* [[Ioudaioi|Yəhūdīm]] ». « *Et c'était écrit en hébreu*, Rōmaisti, *en grec* » (*Jean* 19:20). Le verset dit que beaucoup l'ont lu, parce que le lieu était près de la ville. Le mot ne paraît que là dans le Nouveau Testament.
 
 ## D'où nous le savons
 

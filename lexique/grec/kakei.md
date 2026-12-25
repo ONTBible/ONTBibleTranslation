@@ -22,7 +22,7 @@ Parfois ce qui arrive là-bas est imprévu. Tu apportes ton offrande à l'autel,
 
 ### Là aussi
 
-L'autre sens de *kai* peut prendre le dessus. Des adversaires venus de [[Thessalonike|Thessalonikē]] apprennent que [[Shaʾul-de-Tarsos|Shāʾūl]] annonce le **dāvāř** d'**ʾĔlohīm** dans une autre ville : « *ils vinrent* kakei *agiter et troubler les foules* » (*Actes* 17:13). On comprend qu'ils l'avaient fait chez eux d'abord.
+L'autre sens de *kai* peut prendre le dessus. Des [[Ioudaioi|Yəhūdīm]] de [[Thessalonike|Thessalonikē]] apprennent que [[Shaʾul-de-Tarsos|Shāʾūl]] annonce le **dāvāř** d'**ʾĔlohīm** dans une autre ville : « *ils vinrent* kakei *agiter et troubler les foules* » (*Actes* 17:13). Ils l'avaient déjà fait dans leur propre ville (*Actes* 17:5).
 
 ## D'où nous le savons
 

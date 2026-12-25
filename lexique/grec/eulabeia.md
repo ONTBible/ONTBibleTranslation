@@ -10,7 +10,7 @@ Avant de poser le pied, on regarde où l'on marche. Pour les Grecs, l'(*eulabeia
 
 La lettre aux Hébreux l'emploie deux fois. On y sert **ʾĔlohīm** « *avec* eulabeias *et crainte* », et la phrase suivante dit pourquoi : « *notre* **ʾĔlohīm** *est un feu qui dévore* » (*Hébreux* 12:28-29).
 
-L'autre verset parle de l'Oint, aux jours de son **bāsāř**. Il a présenté des supplications, « *avec un grand cri et des larmes* », et il a été « *entendu* apo tēs eulabeias » (*Hébreux* 5:7). On comprend d'ordinaire « à cause de son respect ». Mais la préposition *apo* dit aussi « loin de », et le mot peut dire la peur : certains lisent donc « entendu, et tiré de sa crainte ».
+L'autre verset parle de l'Oint, aux jours de son **bāsāř**. Il a présenté des supplications, « *avec un grand cri et des larmes* », et il a été « *entendu* apo tēs eulabeias » (*Hébreux* 5:7). On comprend d'ordinaire « à cause de son respect ». Mais la préposition *apo* dit aussi « loin de », et le mot peut dire une prudence craintive : certains lisent donc « entendu, et tiré de sa crainte ».
 
 ## D'où nous le savons
 

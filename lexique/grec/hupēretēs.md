@@ -19,13 +19,13 @@ Il rame, et un autre commande. L'(*hupēretēs* / ὑπηρέτης) tire son no
 
 ### Des gardes, le plus souvent
 
-Treize emplois sur vingt désignent les gardes des autorités de [[Yerushalayim|Yəřūshālayim]]. On les envoie prendre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 7:32). Ils reviennent les mains vides et répondent : « *Jamais un homme n'a parlé ainsi* » (*Jean* 7:46).
+Treize emplois sur vingt désignent les gardes des autorités de [[Yerushalayim|Yəřūshālayim]]. On les envoie prendre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 7:32). Ils reviennent sans lui et répondent : « *Jamais un homme n'a parlé ainsi* » (*Jean* 7:46).
 
 À [[Natsrat|Nātsəřath]], l'*hupēretēs* a une autre tâche : c'est à lui que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rend le rouleau qu'il vient de lire (*Luc* 4:20).
 
 ### Au service d'une parole
 
-*Luc* parle de ceux qui ont transmis le récit, « *témoins oculaires et* hupēretai *de la parole* » (*Luc* 1:2). [[Shaʾul-de-Tarsos|Shāʾūl]] prend le mot pour lui et ses compagnons : « *Qu'on nous regarde comme des* hupēretai *de l'Oint et des intendants des secrets* d'**ʾĔlohīm** » (*1 Corinthiens* 4:1).
+*Luc* parle de ceux qui ont transmis le récit, « *témoins oculaires et* hupēretai *de la parole* » (*Luc* 1:2). [[Shaʾul-de-Tarsos|Shāʾūl]] prend le mot pour lui et ses compagnons : « *Qu'on nous regarde comme des* hupēretas *de l'Oint et des intendants des secrets* d'**ʾĔlohīm** » (*1 Corinthiens* 4:1).
 
 ## D'où nous le savons
 

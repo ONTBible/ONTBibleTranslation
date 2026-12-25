@@ -8,13 +8,13 @@
 
 ### Prendre part, faire part
 
-Une bourse, un travail, un danger : on y a sa part avec d'autres. Le verbe (*koinōneō* / κοινωνέω) va ==dans les deux sens==. Celui qui reçoit une part *koinōnei*, et celui qui en donne une aussi.
+Une affaire, un travail, un danger : on y a sa part avec d'autres. Le verbe (*koinōneō* / κοινωνέω) va ==dans les deux sens==. Celui qui reçoit une part *koinōnei*, et celui qui en donne une aussi.
 
-Le même verset peut faire entendre les deux : « *que celui qu'on instruit dans la parole* koinōneitō *avec celui qui l'instruit, en tous biens* » (*Galates* 6:6). L'un a reçu un enseignement, l'autre reçoit de quoi vivre.
+Le même verset peut faire entendre les deux : « *que celui qu'on instruit dans la parole* koinōneitō *avec celui qui l'instruit, en tous biens* » (*Galates* 6:6). L'un a reçu un enseignement, l'autre reçoit une part des biens. De quels biens s'agit-il, de la table et de l'argent, ou de tout ce qui est bon ? Le verset ne le précise pas.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle même en comptable aux gens de [[Filippoi]]. « *Aucun* **qāhāl** ekoinōnēsen *avec moi pour un compte de don et de reçu, sinon vous seuls* » (*Philippiens* 4:15).
 
-La part peut aussi compromettre. Celui qui salue un homme venu avec un autre enseignement « koinōnei *à ses œuvres mauvaises* » (*2 Jean* 1:11).
+La part peut aussi compromettre. Quelqu'un vient sans apporter l'enseignement de l'Oint : celui qui le salue « koinōnei *à ses œuvres mauvaises* » (*2 Jean* 1:11).
 
 ## D'où nous le savons
 

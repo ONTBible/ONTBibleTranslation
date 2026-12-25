@@ -8,9 +8,9 @@
 
 Un orateur répète son discours dans sa tête, un apprenti refait les gestes de son métier. Les Grecs disent de l'un et de l'autre (*meletaō* / μελετάω). Le verbe vient de *meletē*, le soin qu'on prend d'une chose. Il va de « s'occuper de » à « s'exercer », et de là à « méditer ».
 
-Une lettre à [[Timoteos|Timotheos]] lui parle de lecture publique et d'enseignement, puis ajoute : « *ces choses,* meleta-*les ; sois tout entier en elles* » (*1 Timothée* 4:15). Faut-il les pratiquer, ou y réfléchir ? Les deux se défendent.
+Une lettre à [[Timoteos|Timotheos]] lui parle de lecture publique et d'enseignement, puis ajoute : « *ces choses,* meleta-*les ; sois en elles* » (*1 Timothée* 4:15). Faut-il les pratiquer, ou y réfléchir ? Les deux se défendent.
 
-L'autre emploi est une citation : « *Pourquoi les* **gōyim** *se sont-ils agités, et des peuples* emeletēsan-*ils des choses vides ?* » (*Actes* 4:25). L'hébreu du psaume a là le verbe *hāgāh* (*Psaumes* 2:1), qui se fait avec la bouche : ==murmurer à mi-voix==. Le même verbe sert à celui qui pense à **ʾĔlohīm** pendant les veilles de la nuit (*Psaumes* 63:7).
+L'autre emploi est une citation : « *Pourquoi les* **gōyim** *se sont-ils agités, et des peuples* emeletēsan-*ils des choses vides ?* » (*Actes* 4:25). L'hébreu du psaume a là le verbe *hāgāh* (*Psaumes* 2:1), qui se fait avec la bouche : ==murmurer à mi-voix==. Le même verbe sert à celui qui, sur sa couche, se souvient d'**ʾĔlohīm** pendant les veilles (*Psaumes* 63:7).
 
 ## D'où nous le savons
 

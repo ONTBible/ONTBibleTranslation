@@ -6,9 +6,9 @@
 
 ## Ce que le mot dit
 
-On abat des arbres, on découpe de la viande, on taille une armée en pièces, les mites mangent la laine. Le grec a pour tout cela (*katakoptō* / κατακόπτω), de *koptō*, « frapper, couper ». Le verbe dit aussi les coups que des femmes en deuil se donnent sur la poitrine.
+On abat des arbres, on découpe de la viande, on taille une armée en pièces, les mites mangent la laine. Le grec a pour tout cela (*katakoptō* / κατακόπτω), de *koptō*, « frapper, couper ». Le verbe se dit aussi de quelqu'un qui se frappe la poitrine dans un grand chagrin.
 
-Dans le Nouveau Testament, un homme se le fait à lui-même. C'est [[L-homme-des-tombes-de-Gerasa|l'homme des tombes de Gerasa]], que personne ne peut plus lier. « *Sans cesse, nuit et jour, dans les tombes et dans les montagnes, il criait et se* katakoptōn *lui-même avec des pierres* » (*Marc* 5:5). Se tailladait-il, ou se meurtrissait-il ? Le verbe permet les deux.
+Dans le Nouveau Testament, un homme se le fait à lui-même. C'est [[L-homme-des-tombes-de-Gerasa|l'homme des tombes de Gerasa]], que personne ne peut plus lier. « *Sans cesse, nuit et jour, dans les tombes et dans les montagnes, il criait et se* katakoptōn *lui-même avec des pierres* » (*Marc* 5:5). Il se tailladait, ou il se meurtrissait : le verbe permet les deux.
 
 ## D'où nous le savons
 

@@ -22,13 +22,13 @@ La Septante, la traduction grecque de la Bible hébraïque, rend par *legō* sur
 
 ### Dire en soi, dire par écrit
 
-Le verbe ne demande pas toujours une bouche. On peut dire en silence : « *Ne pensez pas* legein *en vous-mêmes : Nous avons pour père* [[ʾAvraham|ʾAvřāhām]] » (*Matthieu* 3:9). Un livre parle aussi : « *comme il* legei *en* [[Hosheaʿ|Hōshéaʿ]] » (*Romains* 9:25).
+Le verbe ne demande pas toujours une bouche. On peut dire en silence : « *Ne pensez pas* legein *en vous-mêmes : Nous avons pour père* [[ʾAvraham|ʾAvřāhām]] » (*Matthieu* 3:9). Un texte écrit parle aussi : « *Que* legei *l'Écriture ?* » (*Romains* 4:3).
 
 Il sert à donner un nom, « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *celui qui est* legomenos *Oint* » (*Matthieu* 1:16), et à préciser ce qu'on veut dire : « *la conscience,* legō, *non pas la sienne propre, mais celle de l'autre* » (*1 Corinthiens* 10:29).
 
 ### « Moi, je vous dis »
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour engager sa propre parole : « *Mais moi, je vous* legō » (*Matthieu* 5:22). Devant [[Pilatos]], qui lui demande s'il est le roi des *Yəhūdīm*, il répond seulement : « *Tu le* legeis » (*Luc* 23:3). On discute de la portée de cette réponse : elle ne dit clairement ni oui ni non.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour engager sa propre parole : « *Mais moi, je vous* legō » (*Matthieu* 5:22). Devant [[Pilatos]], qui lui demande s'il est le roi des [[Ioudaioi|Yəhūdīm]], il répond seulement : « *Tu le* legeis » (*Luc* 23:3). On discute de la portée de cette réponse : elle ne dit clairement ni oui ni non.
 
 ## D'où nous le savons
 

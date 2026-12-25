@@ -11,7 +11,7 @@
 
 « *Les fils de cet âge-ci* gamousin *et* gamiskontai » (*Luc* 20:34). Deux verbes pour un mariage : le premier dit épouser, le second, (*gamiskō* / γαμίσκω), être donnée en mariage. Il équivaut à *gamizō*, qui est plus fréquent et que *Luc* emploie dès le verset suivant.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à une question sur une femme qui a eu sept maris : duquel sera-t-elle la femme, à la résurrection ? Il commence par dire ce qui se fait dans cet âge-ci. Puis il l'oppose à l'âge qui vient (*Luc* 20:35).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à une question sur une femme qui a eu sept maris : duquel sera-t-elle la femme, à la résurrection ? Il commence par dire ce qui se fait dans cet âge-ci. Puis il lui oppose « *cet âge-là* », celui de la résurrection, où l'on n'épouse plus (*Luc* 20:35).
 
 ## D'où nous le savons
 

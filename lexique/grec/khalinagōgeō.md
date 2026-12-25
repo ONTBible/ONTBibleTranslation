@@ -11,7 +11,7 @@
 
 On mène un cheval par le mors. Le verbe (*khalinagōgeō* / χαλιναγωγέω) est fait de ces deux choses : *khalinos*, le mors, et *agō*, conduire. « Tenir en bride » en garde la moitié. L'autre moitié est qu'==on va quelque part==.
 
-Seule la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] emploie ce verbe ici, deux fois, et jamais pour un animal. La première fois, il s'agit de la langue : « *Si quelqu'un croit être religieux, sans* khalinagōgōn *sa langue* […], *sa religion est vaine* » (*Jacques* 1:26).
+Seule la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] emploie ce verbe ici, deux fois, et jamais pour un animal. La première fois, il s'agit de la langue : « *Si quelqu'un croit être religieux, sans* khalinagōgōn *sa langue* […], *la religion de cet homme est vaine* » (*Jacques* 1:26).
 
 La seconde fois, l'image s'élargit. Celui qui ne trébuche pas en parole est un homme accompli, « *capable de* khalinagōgēsai *aussi le corps entier* » (*Jacques* 3:2). Le verset suivant montre alors de vrais chevaux, avec le mors dans la bouche.
 

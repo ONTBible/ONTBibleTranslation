@@ -16,11 +16,11 @@ Le contraire du plaisir, pour un Grec, c'est la (*lupē* / λύπη) : une doule
 
 ### Une tristesse qui pèse
 
-Elle endort les disciples pendant que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie : il les trouve « *couchés, endormis à cause de la* lupēs » (*Luc* 22:45). Elle s'empile : un compagnon de [[Shaʾul-de-Tarsos|Shāʾūl]] a failli mourir, et sa guérison lui a évité « lupēn *sur* lupēn » (*Philippiens* 2:27).
+Elle endort les disciples pendant que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie : il les trouve « *endormis à cause de la* lupēs » (*Luc* 22:45). Elle s'empile : un compagnon de [[Shaʾul-de-Tarsos|Shāʾūl]] a failli mourir, et sa guérison lui a évité « lupēn *sur* lupēn » (*Philippiens* 2:27).
 
 ### Deux tristesses
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en distingue deux. « *La* lupē *selon* **ʾĔlohīm** *produit une* metanoia *qui mène à la délivrance et qu'on ne regrette pas ; mais la* lupē *du monde produit la mort* » (*2 Corinthiens* 7:10). La première retourne celui qui la ressent.
+[[Shaʾul-de-Tarsos|Shāʾūl]] en distingue deux. « *La* lupē *selon* **ʾĔlohīm** *produit une* metanoia *qui mène à la délivrance et qu'on ne regrette pas ; mais la* lupē *du monde produit la mort* » (*2 Corinthiens* 7:10).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour des mots hébreux très divers : dix emplois comparés, et aucun qui domine. L'un d'eux est la peine annoncée à l'**ʾishshāh** du Jardin (*Genèse* 3:16).
 

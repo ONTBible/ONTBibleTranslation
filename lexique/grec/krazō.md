@@ -10,7 +10,7 @@
 
 ### Le cri du corbeau
 
-Le corbeau croasse, la grenouille coasse : les Grecs disent (*krazō* / κράζω). Le verbe semble imiter le bruit. Pour un humain, c'est crier d'une voix rauque, parfois sans un mot. Un homme vit parmi les tombes, et nuit et jour « *il était* krazōn *et se meurtrissant avec des pierres* » (*Marc* 5:5).
+Le corbeau croasse, la grenouille coasse : les Grecs disent (*krazō* / κράζω). Le verbe semble imiter le bruit. Pour un humain, c'est crier fort, parfois sans un mot. Un homme vit parmi les tombes, et nuit et jour « *il était* krazōn *et se meurtrissant avec des pierres* » (*Marc* 5:5). Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] meurt, *Matthieu* ne rapporte pas non plus de paroles : « *ayant de nouveau* kraxas *d'une voix forte, il laissa aller la* **řūaḥ** » (*Matthieu* 27:50).
 
 ### Crier des mots
 
@@ -28,11 +28,9 @@ Les Psaumes montrent bien cet appel. « *Mon* **ʾĔlohīm**, *j'appelle le jou
 
 ### Ce qui crie sans bouche
 
-Des ouvriers ont moissonné, et on ne les a pas payés. « *Le salaire […] dont vous les avez frustrés* krazei » (*Jacques* 5:4). Leurs propres cris sont montés jusqu'aux oreilles du Seigneur.
+Des ouvriers ont moissonné, et on ne les a pas payés. « *Le salaire […] que vous avez retenu* krazei » (*Jacques* 5:4). Leurs propres cris sont montés jusqu'aux oreilles du Seigneur.
 
 Près de [[Yerushalayim|Yəřūshālayim]], on demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de reprendre ses disciples, qui louent **ʾĔlohīm** à pleine voix. Il répond : « *si ceux-ci se taisent, les pierres* kraxousin » (*Luc* 19:40).
-
-Pour son dernier cri, *Matthieu* ne rapporte aucune parole : « *ayant de nouveau* kraxas *d'une voix forte, il laissa aller la* **řūaḥ** » (*Matthieu* 27:50).
 
 ## D'où nous le savons
 

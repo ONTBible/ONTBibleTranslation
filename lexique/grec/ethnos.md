@@ -25,13 +25,13 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu est l
 
 Au pluriel et avec l'article, *ta ethnē*, ce sont ==les autres peuples==. L'hébreu fait de même avec *ha-gōyim*. Les Grecs avaient d'ailleurs un usage voisin : *ta ethnē*, pour eux, c'étaient les peuples étrangers.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle de l'Oint mis en croix, « *pour les* Yəhūdīm *un piège, pour les* ethnesin *une folie* » (*1 Corinthiens* 1:23). Il se dit lui-même « **shālīaḥ** *des* ethnōn » (*Romains* 11:13), envoyé vers eux. Dans d'autres lignes, le mot vise ceux d'entre eux qui ont fait confiance à l'Oint.
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle de l'Oint mis en croix, « *pour les* [[Ioudaioi|Yəhūdīm]] *un piège, pour les* ethnesin *une folie* » (*1 Corinthiens* 1:23). Il se dit lui-même « **shālīaḥ** *des* ethnōn » (*Romains* 11:13), envoyé vers eux. Dans d'autres lignes, le mot vise ceux d'entre eux qui ont fait confiance à l'Oint.
 
 Le français a dit « les Gentils », « les nations », « les païens ». Le dernier mot parle de religion. Le grec dit d'abord un peuple.
 
 ### « Notre peuple »
 
-Le singulier sert aussi pour les *Yəhūdīm*. Leurs anciens recommandent un centurion à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *il aime notre* ethnos » (*Luc* 7:5). Des chefs s'inquiètent : les Romains « *viendront et enlèveront notre lieu et notre* ethnos » (*Jean* 11:48). Et [[Pilatos]] lance au prisonnier : « *Ton* ethnos *et les chefs des* **kohănīm** *t'ont livré à moi* » (*Jean* 18:35).
+Le singulier sert aussi pour les [[Ioudaioi|Yəhūdīm]]. Leurs anciens recommandent un centurion à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *il aime notre* ethnos » (*Luc* 7:5). Des chefs s'inquiètent : les Romains « *viendront et enlèveront notre lieu et notre* ethnos » (*Jean* 11:48). Et [[Pilatos]] lance au prisonnier : « *Ton* ethnos *et les chefs des* **kohănīm** *t'ont livré à moi* » (*Jean* 18:35).
 
 ## D'où nous le savons
 

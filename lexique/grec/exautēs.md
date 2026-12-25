@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« Sur l'heure », dit le français. Le grec dit la même chose en sautant le mot : (*exautēs* / ἐξαυτῆς), c'est « à partir de celle-ci », et l'on comprend *hōra*, l'heure. L'expression s'est soudée en un seul adverbe : aussitôt, tout de suite.
+Aussitôt, tout de suite. (*exautēs* / ἐξαυτῆς) soude en un seul adverbe une expression qui veut dire « à partir de celle-ci même ». Un nom est sous-entendu, et les dictionnaires ne s'accordent pas : pour l'un c'est *hōra*, l'heure, comme dans notre « sur l'heure » ; pour l'autre c'est *hodos*, la route.
 
 Il accompagne des gens pressés. La fille de [[Herodias|Hērōdias]] demande au roi : « *Je veux que tu me donnes* exautēs, *sur un plat, la tête de* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] […] » (*Marc* 6:25). À [[Yerushalayim|Yəřūshālayim]], une foule bat [[Shaʾul-de-Tarsos|Shāʾūl]] ; le tribun prend « exautēs » des soldats et accourt (*Actes* 21:32).
 

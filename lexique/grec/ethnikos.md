@@ -11,9 +11,9 @@
 
 « *Et si vous saluez seulement vos frères, que faites-vous de plus ? Les* ethnikoi *aussi ne font-ils pas la même chose ?* » (*Matthieu* 5:47).
 
-L'(*ethnikos* / ἐθνικός) est l'homme des **gōyim**, celui qui n'est pas d'[[Yisraʾel|Yisřāʾél]]. En grec, l'adjectif veut d'abord dire « national », puis « étranger ». Il vient d'*ethnos*, le peuple. « Païen » en fait une affaire de religion ; ici, c'est d'abord ==celui du dehors==.
+L'(*ethnikos* / ἐθνικός) est l'homme des **gōyim**, celui qui n'est pas d'[[Yisraʾel|Yisřāʾél]]. En grec, l'adjectif veut d'abord dire « national », puis « étranger ». Il vient d'*ethnos*, le peuple. « Païen » en fait une affaire de religion ; le mot grec part ==du peuple==. Abbott-Smith note pourtant qu'il vise ici une manière d'être plus qu'une simple appartenance.
 
-*Matthieu* l'emploie trois fois, comme point de comparaison. Il ne faut pas rabâcher en priant « *comme les* ethnikoi » (*Matthieu* 6:7). Le frère qui n'écoute même pas le **qāhāl** sera « *comme l'*ethnikos *et le collecteur d'impôts* » (*Matthieu* 18:17).
+*Matthieu* l'emploie trois fois, comme point de comparaison. Il ne faut pas rabâcher en priant « *comme les* ethnikoi » (*Matthieu* 6:7). Le frère qui n'écoute même pas le **qāhāl**, « *qu'il soit pour toi comme l'*ethnikos *et le collecteur d'impôts* » (*Matthieu* 18:17).
 
 Le quatrième emploi parle d'argent. Des frères sont partis pour le **Shém**, « *ne recevant rien des* ethnikōn » (*3 Jean* 1:7).
 

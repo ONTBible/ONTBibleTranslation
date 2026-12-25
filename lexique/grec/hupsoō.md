@@ -19,11 +19,11 @@ Le verbe s'oppose à *tapeinoō*, abaisser. « *Celui qui* hupsōsei *lui-même
 
 ### Levé de terre
 
-Le livre de *Jean* l'emploie cinq fois : une pour un serpent, quatre pour le fils de l'homme. « *Comme* [[Mosheh|Moshèh]] hupsōsen *le serpent dans le désert, ainsi le fils de l'homme doit-il* hupsōthēnai » (*Jean* 3:14). Le serpent de bronze avait été placé en haut d'une hampe. Plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *et moi, si je suis* hupsōthō *de terre, je tirerai tous les hommes à moi* » (*Jean* 12:32). Le récit précise qu'il indiquait ainsi « *de quelle mort il allait mourir* » (*Jean* 12:33). ==Un seul verbe porte le corps dressé et le rang donné.==
+Le livre de *Jean* l'emploie cinq fois : une pour un serpent, quatre pour le fils de l'homme. « *Comme* [[Mosheh|Moshèh]] hupsōsen *le serpent dans le désert, ainsi le fils de l'homme doit-il* hupsōthēnai » (*Jean* 3:14). Le serpent de bronze avait été placé sur une perche (*Nombres* 21:9). Plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *et moi, si je suis* hupsōthō *de* l'**ʾèřèts**, *je les tirerai tous à moi* » (*Jean* 12:32). Le récit précise qu'il indiquait ainsi « *de quelle mort il allait mourir* » (*Jean* 12:33). ==Un seul verbe porte le corps dressé et le rang donné.==
 
 ### Les verbes hébreux
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 74 emplois ont pu être comparés : 30 fois l'hébreu a (*řūm* / רוּם | *hupsoō* / ὑψόω), s'élever, et 14 fois *gāvah*, être haut. [[Yeshaʿyahu|Yəshaʿyāhū]] réunit ces deux verbes pour le serviteur de **YHWH** (*Ésaïe* 52:13).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 74 emplois ont pu être comparés : 30 fois l'hébreu a (*řūm* / רוּם | *hupsoō* / ὑψόω), s'élever, et 14 fois *gāvah*, être haut. [[Yeshaʿyahu|Yəshaʿyāhū]] emploie ces deux verbes côte à côte, avec un troisième, pour le serviteur de **YHWH** (*Ésaïe* 52:13).
 
 ## D'où nous le savons
 

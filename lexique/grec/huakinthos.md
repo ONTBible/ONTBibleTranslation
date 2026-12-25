@@ -13,7 +13,7 @@
 
 L'(*huakinthos* / ὑάκινθος) est d'abord une fleur bleue. Les Grecs la disaient née du sang d'un jeune homme, Huakinthos, qu'Apollon avait tué d'un disque mal lancé. Notre mot « jacinthe » vient de là, mais on ne sait pas au juste quelle fleur c'était.
 
-Le nom est passé à une pierre précieuse de la même couleur, peut-être le saphir. C'est elle qu'on trouve ici : elle orne la onzième des douze assises de la muraille, dans la ville que décrit l'Apocalypse (*Apocalypse* 21:20).
+Le nom est passé à une pierre précieuse de la même couleur, peut-être le saphir. C'est elle qu'on trouve ici : elle est la onzième des douze pierres qui ornent les fondations de la muraille, dans la ville que décrit l'Apocalypse (*Apocalypse* 21:20).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, ce mot rend surtout *təkhélèth*, le bleu des tentures du sanctuaire (*Exode* 36:8).
 

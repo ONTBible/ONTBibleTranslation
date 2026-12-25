@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-On creuse sous un mur, et le mur tombe. *Skaptō*, c'est creuser ; (*kataskaptō* / κατασκάπτω), c'est saper, puis raser jusqu'au sol. Les Grecs le disent surtout des villes et des maisons qu'on détruit entièrement.
+On creuse sous un mur, et le mur tombe. *Skaptō*, c'est creuser ; (*kataskaptō* / κατασκάπτω), c'est saper, puis raser jusqu'au sol. En grec, ce second sens est le plus courant : détruire entièrement.
 
-Les deux emplois sont dans des citations de l'Écriture. [[ʾEliyyahu|ʾÉliyyāhū]] se plaint d'[[Yisraʾel|Yisřāʾél]] : « *Seigneur, ils ont tué tes* **nəvīʾīm**, *ils ont* kateskapsan *tes autels* » (*Romains* 11:3). Il se croit seul.
+Les deux emplois sont dans des citations de l'Écriture. [[ʾEliyyahu|ʾÉliyyāhū]] se plaint d'[[Yisraʾel|Yisřāʾél]] : « *Seigneur, ils ont tué tes* **nəvīʾīm**, *ils* kateskapsan *tes autels* » (*Romains* 11:3). Il se croit seul.
 
 L'autre parole va en sens inverse. La tente de [[Dawid|Dāwid]] est tombée ; « *ses* kateskammena, *je les rebâtirai, et je la redresserai* » (*Actes* 15:16). Le mot désigne là ce qui a été abattu, les ruines. Dans les deux versets hébreux cités, *1 Rois* 19:10 et *Amos* 9:11, on lit la même racine, celle de *hāřas*, renverser.
 

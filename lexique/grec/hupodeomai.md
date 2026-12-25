@@ -13,7 +13,7 @@ La sandale antique tient par des lanières. Se chausser, c'est « lier dessous�
 
 On se chausse pour partir. En prison, le **malʾākh** dit à [[Kefaʾ|Kéfāʾ]] : « *Mets ta ceinture et* hupodēsai *tes sandales* » (*Actes* 12:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie les Douze sur la route sans pain ni sac, mais les pieds « hupodedemenous *de sandales* » (*Marc* 6:9).
 
-La lettre aux Éphésiens habille un combattant, pièce par pièce. Après la ceinture et la cuirasse viennent les pieds : « hupodēsamenoi *les pieds de l'empressement de la bonne nouvelle du* **shālōm** » (*Éphésiens* 6:15). Le mot rendu par « empressement » peut aussi se comprendre « préparation ».
+La lettre aux Éphésiens habille un combattant, pièce par pièce. Après la ceinture et la cuirasse viennent les pieds : « hupodēsamenoi *les pieds avec l'empressement de la bonne nouvelle du* **shālōm** » (*Éphésiens* 6:15). Le mot rendu par « empressement » peut aussi se comprendre « préparation ».
 
 ## D'où nous le savons
 

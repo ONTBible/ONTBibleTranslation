@@ -17,7 +17,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il répond surt
 
 ### La phrase qui revient
 
-Sept des neuf emplois sont la même phrase : « *là seront le* klauthmos *et le grincement des dents* » (*Matthieu* 8:12). Elle vise ceux qui sont jetés dehors, dans l'obscurité, ou dans le feu (*Matthieu* 13:42). *Luc* dit ce qu'ils voient à ce moment : les pères et les **nəvīʾīm** dans le règne d'**ʾĔlohīm**, et eux-mêmes chassés (*Luc* 13:28).
+Sept des neuf emplois sont la même phrase : « *là seront le* klauthmos *et le grincement des dents* » (*Matthieu* 8:12). Elle vise, presque partout, ceux qui sont jetés dehors, dans l'obscurité, ou dans le feu (*Matthieu* 13:42). *Luc* dit ce qu'ils voient à ce moment : les pères et les **nəvīʾīm** dans le règne d'**ʾĔlohīm**, et eux-mêmes chassés (*Luc* 13:28).
 
 ## D'où nous le savons
 

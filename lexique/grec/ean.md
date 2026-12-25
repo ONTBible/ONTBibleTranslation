@@ -30,7 +30,7 @@ Répété, il pèse deux possibilités. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit :
 
 Dans le grec de cette époque, *ean* remplace souvent *an* derrière un mot comme « celui qui » ou « où ». Il ne veut alors plus dire « si » : il élargit. *Hos*, « celui qui », devient *hos ean*, « quiconque ».
 
-[[Kefaʾ|Kéfāʾ]] cite ainsi le livre de *Joël* : « *tout homme,* hos ean *invoque le* **Shém** *de* **YHWH**, *sera délivré* » (*Actes* 2:21). L'hébreu porte *ʾăshèř*, « qui » (*Joël* 3:5). Le grec ajoute de quoi entendre : qui que ce soit.
+[[Kefaʾ|Kéfāʾ]] cite ainsi le livre de *Joël* : « *tout homme,* hos ean *invoque le* **Shém** *de* **YHWH**, *sera délivré* » (*Actes* 2:21). L'hébreu dit la même chose avec *kol ʾăshèř*, « tout homme qui » (*Joël* 3:5).
 
 ## D'où nous le savons
 

@@ -10,13 +10,13 @@ Le pain est dans les mains, on le rompt en morceaux pour le distribuer. Les Grec
 
 ### Prendre, bénir, rompre, donner
 
-Les mêmes gestes reviennent d'un récit à l'autre. Devant la foule assise sur l'herbe, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend les cinq pains, lève les yeux, bénit, « *et, ayant* klasas, *il donna les pains aux disciples* » (*Matthieu* 14:19).
+Les mêmes gestes reviennent d'un récit à l'autre. Devant la foule assise sur l'herbe, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend les cinq pains, lève les yeux, bénit, « *et*, klasas, *il donna les pains aux disciples* » (*Matthieu* 14:19).
 
 Au dernier repas, il prend du pain, rend grâces, « eklasen *et le leur donna, en disant : Ceci est mon corps* » (*Luc* 22:19). Sur la route, deux disciples ne l'ont pas reconnu ; à table, il fait les mêmes gestes, et leurs yeux s'ouvrent (*Luc* 24:30-31).
 
 ### Après lui
 
-Les premiers disciples rompent le pain de maison en maison et prennent leur nourriture avec joie (*Actes* 2:46). [[Shaʾul-de-Tarsos|Shāʾūl]] le fait sur un bateau en détresse, devant tous, et se met à manger (*Actes* 27:35).
+Les premiers disciples rompent le pain dans les maisons et prennent leur nourriture avec joie (*Actes* 2:46). [[Shaʾul-de-Tarsos|Shāʾūl]] le fait sur un bateau en détresse, devant tous, et se met à manger (*Actes* 27:35).
 
 Il demande aux Corinthiens : « *le pain que nous* klōmen, *n'est-il pas une mise en commun du corps de l'Oint ?* » (*1 Corinthiens* 10:16).
 

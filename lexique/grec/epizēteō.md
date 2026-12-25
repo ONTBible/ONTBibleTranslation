@@ -22,7 +22,7 @@ Du manque, on passe à la demande. Une génération « epizētei *un signe* »
 
 Que manger, que boire, de quoi se vêtir ? « *Tout cela, les* **gōyim** l'epizētousin » (*Matthieu* 6:32).
 
-La lettre aux Hébreux met au bout du verbe tout autre chose. Ceux qui se disent étrangers sur la terre « *montrent qu'ils* epizētousin *une patrie* » (*Hébreux* 11:14). Et plus loin : « *nous n'avons pas ici de ville qui demeure, mais nous* epizētoumen *celle qui vient* » (*Hébreux* 13:14).
+La lettre aux Hébreux met au bout du verbe tout autre chose. Ceux qui se disent étrangers sur l'**ʾèřèts** « *montrent qu'ils* epizētousin *une patrie* » (*Hébreux* 11:14). Et plus loin : « *nous n'avons pas ici de ville qui demeure, mais nous* epizētoumen *celle qui vient* » (*Hébreux* 13:14).
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Avoir assez, et le tenir de soi. Le mot (*autarkeia* / αὐτάρκεια) nomme l'état de celui qui suffit à ses besoins sans dépendre d'un autre. Il peut désigner aussi, tout simplement, la quantité qui suffit. Notre « autarcie » en est sorti, avec l'idée d'un pays qui se ferme. Le grec n'oblige pas à fermer la porte.
+Avoir assez, et le tenir de soi. Le mot (*autarkeia* / αὐτάρκεια) nomme l'état de celui qui suffit à ses besoins sans dépendre d'un autre. Il peut désigner aussi, tout simplement, la quantité qui suffit. Notre « autarcie » en est sortie, avec l'idée d'un pays qui se ferme.
 
 Dans la lettre aux Corinthiens, on a assez pour pouvoir donner. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit qu'**ʾĔlohīm** peut faire abonder pour eux toute faveur, « *afin qu'ayant en tout, toujours, toute* autarkeian, *vous abondiez pour toute œuvre bonne* » (*2 Corinthiens* 9:8). ==Ce qui suffit déborde vers d'autres.==
 

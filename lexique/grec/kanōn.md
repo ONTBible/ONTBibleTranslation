@@ -12,7 +12,7 @@ Une tige bien droite : voilà le (*kanōn* / κανών). On le rapproche du ros
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie de deux façons. Aux Galates, il vient d'écrire que ni la **mīlāh** ni la **ʿořlāh** ne comptent, mais une création nouvelle. Il ajoute : « *tous ceux qui marcheront selon ce* kanoni, **shālōm** *sur eux* » (*Galates* 6:16). La règle tient dans cette phrase.
 
-Aux Corinthiens, il parle plutôt d'une étendue mesurée, la part de travail qu'**ʾĔlohīm** lui a donnée et qui allait jusqu'à eux (*2 Corinthiens* 10:13). Il ne veut pas se vanter « *dans le* kanoni *d'un autre* », de ce qui est déjà fait (*2 Corinthiens* 10:16).
+Aux Corinthiens, le mot semble plutôt désigner une étendue mesurée, la part de travail qu'**ʾĔlohīm** lui a donnée et qui allait jusqu'à eux (*2 Corinthiens* 10:13). Il ne veut pas se vanter « *dans le* kanoni *d'un autre* », de ce qui est déjà fait (*2 Corinthiens* 10:16).
 
 ## D'où nous le savons
 

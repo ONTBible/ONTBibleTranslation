@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un orateur, Tertullos, accuse [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur [[Felix|Fēlix]]. Il s'excuse d'abord de lui prendre du temps : « *pour ne pas te retenir davantage, je te prie de nous écouter brièvement, selon ton* epieikeia » (*Actes* 24:4).
+Un orateur, [[Tertullos]], accuse [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur [[Felix|Fēlix]]. Il s'excuse d'abord de lui prendre du temps : « *pour ne pas te retenir davantage, je te prie de nous écouter brièvement, selon ton* epieikeia » (*Actes* 24:4).
 
 L'(*epieikeia* / ἐπιείκεια) est la qualité de celui qui ne va pas au bout de son droit. Les Grecs l'opposent à la loi stricte : la règle est là, et celui qui l'applique garde de la mesure. « Bonté » serait plus vague, « indulgence » plus mou. Le mot convient bien à un homme qui a du pouvoir et qui pourrait en user davantage.
 

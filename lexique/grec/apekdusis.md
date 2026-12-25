@@ -11,7 +11,7 @@
 
 Un vêtement qu'on retire et qu'on laisse derrière soi : ce geste a un nom, (*apekdusis* / ἀπέκδυσις). Les dictionnaires n'en citent qu'un seul emploi, dans la lettre aux Colossiens.
 
-Ce qu'on y ôte n'est pas une étoffe : « *en lui aussi vous avez été circoncis d'une* **mīlāh** *non faite de main d'homme, dans* l'apekdusis *du corps du* **bāsāř**, *dans la* **mīlāh** *de l'Oint* » (*Colossiens* 2:11). La **mīlāh** retranche un morceau de chair. Ici, c'est « *le corps du* **bāsāř** » entier qui tombe, comme un habit.
+Ce qu'on y ôte n'est pas une étoffe : « *en lui vous avez aussi été circoncis d'une* **mīlāh** *non faite de main d'homme, dans* l'apekdusis *du corps du* **bāsāř**, *dans la* **mīlāh** *de l'Oint* » (*Colossiens* 2:11). La **mīlāh** retranche une petite part du **bāsāř**. Ici, c'est « *le corps du* **bāsāř** » entier qui tombe, comme un habit.
 
 ## D'où nous le savons
 

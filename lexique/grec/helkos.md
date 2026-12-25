@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] est couché devant la porte d'un riche. Il est couvert de plaies, « *et même les chiens venaient lécher ses* helkē » (*Luc* 16:21). L'(*helkos* / ἕλκος) est une plaie ouverte. Les Grecs l'ont dit d'une blessure, puis surtout de la plaie qui suppure, celle qui ne se ferme pas. Notre « ulcère » a un cousin latin de ce mot, *ulcus*.
+[[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] est couché devant la porte d'un riche. Il est couvert de plaies, « *et même les chiens venaient lécher ses* helkē » (*Luc* 16:21). L'(*helkos* / ἕλκος) est une plaie ouverte. Les Grecs l'ont dit d'une blessure, puis surtout de la plaie qui suppure, celle qui ne se ferme pas. Le latin *ulcus*, d'où vient notre « ulcère », est son cousin.
 
 ### L'ulcère de l'*Exode*
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, les six emplois comparés ont tous le même mot dessous : (*shəḥīn* / שְׁחִין | *helkos* / ἕλκος), l'ulcère. C'est lui qui éclate sur les hommes et les bêtes en [[Mitsrayim|Mitsřayim]] (*Exode* 9:9). C'est lui qui frappe [[ʾIyyov|ʾIyyōv]] « *de la plante du pied au sommet du crâne* » (*Job* 2:7).
+Dans la Septante, la traduction grecque de la Bible hébraïque, les six emplois comparés ont tous le même mot dessous : (*shəḥīn* / שְׁחִין | *helkos* / ἕλκος), l'ulcère. C'est lui qui éclate sur les hommes et les bêtes en [[Mitsrayim|Mitsřayim]] (*Exode* 9:9). C'est lui qui frappe [[ʾIyyov|ʾIyyōv]] « *de la plante de son pied jusqu'à son crâne* » (*Job* 2:7).
 
 Dans l'*Apocalypse*, une coupe est versée sur la **ʾèřèts**, et vient « *un* helkos *mauvais et malfaisant* » sur ceux qui portent la marque de la bête (*Apocalypse* 16:2). Une des plaies de [[Mitsrayim|Mitsřayim]] portait déjà ce nom en grec.
 

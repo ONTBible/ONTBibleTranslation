@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-À [[Yerushalayim|Yəřūshālayim]], on porte les malades dehors, jusque dans les grandes rues. On les pose « *sur des* klinaria *et des grabats* » (*Actes* 5:15). On espère que [[Kefaʾ|Kéfāʾ]], en passant, couvrira l'un d'eux au moins de son ombre.
+À [[Yerushalayim|Yəřūshālayim]], on porte les malades dehors, jusque dans les grandes rues. On les pose « *sur des* klinariōn *et des grabats* » (*Actes* 5:15). On espère que, au passage de [[Kefaʾ|Kéfāʾ]], son ombre au moins couvrira l'un d'eux.
 
 Le (*klinarion* / κλινάριον) est un petit lit : c'est le diminutif de *klinē*, le lit. Le verset met à côté un autre mot, *krabattos*, le grabat. Il ne dit pas en quoi les deux différaient. Le mot ne paraît qu'ici.
 

@@ -11,9 +11,9 @@
 
 Un vêtement blanc qui accroche la lumière, une étoile, une eau si claire qu'on voit au travers : le grec dit de chacun qu'il est (*lampros* / λαμπρός), brillant. Le mot vient de *lampō*, « briller ». Il peut aussi se dire d'une voix nette ou d'un vent vif.
 
-Dans six emplois sur neuf, c'est un habit qui brille. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] se moque de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et le revêt « *d'un vêtement* lampran » avant de le renvoyer à [[Pilatos]] (*Luc* 23:11). La lettre de Jacques imagine un homme aux doigts bagués, « *en vêtement* lampra », qui entre en même temps qu'un pauvre à l'habit sale (*Jacques* 2:2). ==Le même éclat sert à honorer un riche et à railler un prisonnier.==
+Dans six emplois sur neuf, c'est un habit qui brille. [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] se moque de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et le revêt « *d'un vêtement* lampran » avant de le renvoyer à [[Pilatos]] (*Luc* 23:11). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagine un homme aux doigts bagués, « *en vêtement* lampra », qui entre en même temps qu'un pauvre à l'habit sale (*Jacques* 2:2). ==Le même éclat sert à honorer un riche et à railler un prisonnier.==
 
-L'*Apocalypse* en habille des **malʾākhīm** (*Apocalypse* 15:6). Elle voit aussi un fleuve d'eau de la vie, « lampron *comme du cristal* » (*Apocalypse* 22:1), et finit sur « *l'étoile* lampros, *celle du matin* » (*Apocalypse* 22:16).
+L'*Apocalypse* en habille des **malʾākhīm** (*Apocalypse* 15:6). Elle voit aussi un fleuve d'eau de la vie, « lampron *comme du cristal* » (*Apocalypse* 22:1), et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'y dit « *l'étoile* lampros, *celle du matin* » (*Apocalypse* 22:16).
 
 ## D'où nous le savons
 

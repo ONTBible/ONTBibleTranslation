@@ -11,7 +11,7 @@
 
 *Misthos*, c'est le salaire. L'(*antimisthia* / ἀντιμισθία) est ce qui revient à quelqu'un en échange de ce qu'il a fait ou donné. Le mot ne dit pas si c'est bon ou mauvais. Ses deux emplois vont dans les deux sens.
 
-Aux Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que son **lév** s'est élargi pour eux, et qu'ils sont, eux, à l'étroit. Il demande le même geste en retour : « *la même* antimisthian, *je parle comme à des enfants : élargissez-vous, vous aussi* » (*2 Corinthiens* 6:13).
+Aux Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *notre* **lév** *s'est élargi* » (*2 Corinthiens* 6:11). Eux, ils sont à l'étroit. Il demande le même geste en retour : « *la même* antimisthian, *je parle comme à des enfants : élargissez-vous, vous aussi* » (*2 Corinthiens* 6:13).
 
 Dans la lettre aux Romains, c'est une peine. Des hommes brûlent de désir les uns pour les autres, et reçoivent en eux-mêmes « l'antimisthian *qu'il fallait, celle de leur égarement* » (*Romains* 1:27). [[Shaʾul-de-Tarsos|Shāʾūl]] ne précise pas laquelle.
 

@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le met six fois sur 
 
 ### Au-dedans ou à voix haute
 
-Des scribes assis « dialogizomenoi *dans leurs* **lév** » (*Marc* 2:6). Ils n'ont rien dit tout haut, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur demande pourquoi ils pensent cela. Ailleurs, les disciples *dialogizontai* « *les uns avec les autres* », parce qu'ils n'ont pas de pains (*Marc* 8:16). Le même verbe couvre donc la réflexion muette et la discussion.
+Des scribes assis « dialogizomenoi *dans leurs* **lév** » (*Marc* 2:6). Ils n'ont rien dit tout haut, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur demande pourquoi ils pensent cela. Ailleurs, les disciples « dielogizonto *les uns avec les autres* », parce qu'ils n'ont pas de pains (*Marc* 8:16). Le même verbe couvre donc la réflexion muette et la discussion.
 
 ### Sans reproche
 

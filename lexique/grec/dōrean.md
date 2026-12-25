@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Prenez le mot « don », *dōrea*, et faites-en un adverbe : (*dōrean* / δωρεάν), « en don », donc sans payer. « *Vous avez reçu* dōrean, *donnez* dōrean », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux Douze (*Matthieu* 10:8). [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie aussi pour le pain : il n'en a mangé *dōrean* chez personne (*2 Thessaloniciens* 3:8).
+Prenez le mot « don », *dōrea*, et faites-en un adverbe : (*dōrean* / δωρεάν), « en don », donc sans payer. « *Vous avez reçu* dōrean, *donnez* dōrean », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux Douze (*Matthieu* 10:8). [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie aussi pour le pain : ses compagnons et lui n'en ont mangé *dōrean* chez personne (*2 Thessaloniciens* 3:8).
 
 Mais ce qui n'a pas de prix peut aussi n'avoir pas de raison, ou pas d'effet. ==Gratuit, sans motif, pour rien== : le mot va de l'un à l'autre.
 

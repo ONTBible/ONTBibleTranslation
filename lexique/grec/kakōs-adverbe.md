@@ -16,7 +16,7 @@ Le soir vient, le soleil est couché. On apporte à [[Yeshuaʿ-de-Natsrat|Yésh�
 
 ### Parler mal, demander mal
 
-Giflé pour une réponse, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Si j'ai parlé* kakōs, *témoigne de ce qui est mal* » (*Jean* 18:23). « Mal parler » ne vise pas ici la langue, mais ce qui a été dit.
+Giflé pour une réponse, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Si j'ai parlé* kakōs, *témoigne de ce qui est mal* » (*Jean* 18:23). « Mal parler » ne veut pas dire ici faire des fautes de langue : il s'agit de ce qui a été dit.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « *Du chef de ton peuple tu ne parleras pas* kakōs » (*Actes* 23:5). L'hébreu est plus dur : « tu ne maudiras pas » (*Exode* 22:27 (22:28)).
 

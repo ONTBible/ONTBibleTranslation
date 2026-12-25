@@ -11,7 +11,7 @@
 
 On dit d'un chien hargneux qu'il est (*authadēs* / αὐθάδης), et aussi d'un homme têtu, qui n'en fait qu'à sa tête. Le mot commence par *autos*, « soi-même ». La suite vient, d'après les dictionnaires, d'une racine qui dit le plaisir : ==celui qui se plaît à lui-même==.
 
-« Arrogant » en rend une partie. L'arrogant regarde les autres de haut ; l'*authadēs*, d'abord, ne les écoute pas.
+« Arrogant » en rend une partie. Mais l'arrogant se place au-dessus des autres ; l'*authadēs*, d'abord, suit son propre gré.
 
 La lettre à [[Titos]] le met en tête de ce que ne doit pas être celui qui veille sur une communauté : « *ni* authadē, *ni coléreux, ni buveur, ni violent* […] » (*Tite* 1:7). La raison est donnée juste avant : il est l'intendant d'**ʾĔlohīm**.
 

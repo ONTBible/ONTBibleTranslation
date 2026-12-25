@@ -24,7 +24,7 @@ Vingt-quatre fois, l'hébreu a **tsèdèq**, l'ordre juste. Le marchand doit avo
 
 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] « *étaient tous deux* dikaioi *devant* **ʾĔlohīm** » (*Luc* 1:6). [[Yosef-epoux-de-Miryam|Yōséf]] l'est aussi, « *étant* dikaios *et ne voulant pas l'exposer* » : il veut renvoyer [[Miryam-mère-de-Yeshuaʿ|Miřyām]] en secret (*Matthieu* 1:19). Le grec ne dit pas si c'est parce qu'il est **tsaddīq**, ou bien qu'il le soit.
 
-Le mot vaut aussi pour une chose qui convient. Un maître de vigne promet à ses ouvriers : « *ce qui sera* dikaion, *je vous le donnerai* » (*Matthieu* 20:4).
+Le mot vaut aussi pour une chose qui convient. Un maître de vigne promet à des ouvriers : « *ce qui sera* dikaion, *je vous le donnerai* » (*Matthieu* 20:4).
 
 ### Celui qui vivra
 

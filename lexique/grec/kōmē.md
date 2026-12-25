@@ -8,13 +8,13 @@
 
 ### Un lieu sans murailles
 
-Des maisons, des champs autour, et pas de rempart. Pour les Grecs, c'est ce qui fait la (*kōmē* / κώμη), le village, face à la ville fortifiée. Le mot pouvait aussi désigner un quartier dans une ville.
+Des maisons, et pas de rempart. Pour les Grecs, c'est ce qui fait la (*kōmē* / κώμη), le village, face à la ville fortifiée. Le mot pouvait aussi désigner un quartier dans une ville.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *parcourait toutes les villes et les* kōmas » (*Matthieu* 9:35). Les deux mots vont ensemble pour dire tout le pays. [[Beit-Leḥem|Béth Lèḥèm]], le lieu de [[Dawid|Dāwid]], est une *kōmē* chez *Jean* (*Jean* 7:42), et le village de [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] aussi (*Jean* 11:1).
 
 ### Les filles de la ville
 
-La Septante, la traduction grecque de la Bible hébraïque, réserve une surprise. Treize emplois comparés sur vingt ont (*bath* / בַּת | *kōmē* / κώμη). Or *bath* veut dire « fille ». L'hébreu parle d'une ville et de ses filles : ce sont les villages qui dépendent d'elle. [[Yisraʾel|Yisřāʾél]] s'installe ainsi « *à* [[Ḥeshbon|Ḥèshbōn]] *et dans toutes ses filles* » (*Nombres* 21:25). ==Le grec garde le village et perd l'image.==
+La Septante, la traduction grecque de la Bible hébraïque, réserve une surprise. Treize emplois comparés sur vingt ont (*bath* / בַּת | *kōmē* / κώμη). Or *bath* veut dire « fille ». L'hébreu parle d'une ville et de ses filles : ce sont les villages qui dépendent d'elle. [[Dawid|Dāwid]] prend ainsi aux [[Pelishtim|Pəlishtīm]] « [[Gat|Gath]] *et ses filles* » (*1 Chroniques* 18:1). ==Le grec garde le village et perd l'image.==
 
 ### Accueillir ou non
 

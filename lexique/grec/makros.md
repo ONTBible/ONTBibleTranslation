@@ -21,9 +21,9 @@ Le français a deux mots, « long » et « loin ». Le grec se contente ici 
 
 Ailleurs, il s'agit de distance. Le plus jeune fils part « *pour un pays* makran » (*Luc* 15:13). Le plus souvent, cette forme *makran* se fige et veut dire simplement « loin ».
 
-La Septante suit la même pente : sur onze emplois comparés, neuf rendent la racine hébraïque du lointain, surtout (*řāḥōq* / רָחוֹק | *makros* / μακρός).
+La Septante suit la même pente : sur onze emplois comparés, dix rendent la racine hébraïque du lointain, surtout (*řāḥōq* / רָחוֹק | *makros* / μακρός).
 
-Le mot finit par désigner des gens. [[Kefaʾ|Kéfāʾ]] annonce la promesse « *à tous ceux qui sont* makran » (*Actes* 2:39). Aux Éphésiens, on écrit : « *vous qui autrefois étiez* makran, *vous êtes devenus proches* » (*Éphésiens* 2:13). Derrière ces mots, on entend Ésaïe : « **Shālōm**, **shālōm** *au lointain et au proche* » (*Ésaïe* 57:19).
+Le mot finit par désigner des gens. [[Kefaʾ|Kéfāʾ]] annonce la promesse « *à tous ceux qui sont* makran » (*Actes* 2:39). Aux Éphésiens, on écrit : « *vous qui autrefois étiez* makran, *vous êtes devenus proches* » (*Éphésiens* 2:13). Derrière ces mots, on peut entendre Ésaïe : « **Shālōm**, **shālōm** *au lointain et au proche* » (*Ésaïe* 57:19).
 
 ## D'où nous le savons
 

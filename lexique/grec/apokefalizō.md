@@ -10,7 +10,7 @@ Le mot se lit tout seul : *apo*, « loin de », et *kefalē*, la tête. (*apok
 
 Les quatre emplois parlent d'un seul mort, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge. Le roi [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] donne l'ordre, et un garde va le faire « *dans la prison* » (*Marc* 6:27).
 
-Mais quand le roi en parle, il ne nomme pas le garde. On lui rapporte ce que fait [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il dit : « *Celui que moi j'ai* apekefalisa, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]*, c'est lui qui s'est relevé* » (*Marc* 6:16). ==Le « moi » est écrit en toutes lettres==, et le grec n'en avait pas besoin. Dans *Luc*, il le dit encore, puis demande qui est cet homme dont il entend parler (*Luc* 9:9).
+Mais quand le roi en parle, il ne nomme pas le garde. On lui rapporte ce que fait [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et il dit : « *Celui que moi j'ai* apekefalisa, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]*, c'est lui qui a été relevé* » (*Marc* 6:16). ==Le « moi » est écrit en toutes lettres==, et le grec n'en avait pas besoin. Dans *Luc*, il le dit encore, puis demande qui est cet homme dont il entend parler (*Luc* 9:9).
 
 ## D'où nous le savons
 

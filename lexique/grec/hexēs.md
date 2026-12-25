@@ -11,9 +11,9 @@
 
 Des choses rangées l'une à côté de l'autre, sans trou : le grec les dit (*hexēs* / ἑξῆς), « à la suite ». Le mot sert pour des lignes tracées en ordre ou des nombres qui se suivent. Pour abréger une liste, on écrivait « et les *hexēs* », comme nous écrivons « et cetera ».
 
-Ici, il ne sert qu'au temps. Le jour *hexēs* est ==celui qui touche au jour d'avant==, le lendemain. Un compagnon de [[Shaʾul-de-Tarsos|Shāʾūl]] raconte ainsi leur navigation : « *nous sommes allés à Kos, et le jour* hexēs *à Rhodes* » (*Actes* 21:1).
+Ici, il ne sert qu'au temps. Le jour *hexēs* est ==celui qui touche au jour d'avant==, le lendemain. Un compagnon de [[Shaʾul-de-Tarsos|Shāʾūl]] raconte ainsi leur navigation : « *nous sommes allés à Kos, et le* hexēs *à Rhodes* » (*Actes* 21:1). Le mot « jour » n'est pas écrit, mais l'article grec, au féminin, le laisse entendre.
 
-Une fois, le mot « jour » n'y est pas, et la forme grecque fait plutôt attendre « temps ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se rend « *dans le* hexēs » à la ville appelée Naïn (*Luc* 7:11) : dans le temps qui suivit, peu après. Le récit garde l'ordre des événements sans compter les jours.
+Une fois, l'article n'est pas au féminin, et l'on comprend plutôt « temps ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se rend « *dans le* hexēs » à la ville appelée Naïn (*Luc* 7:11) : dans le temps qui suivit, peu après. Le récit garde l'ordre des événements sans compter les jours.
 
 ## D'où nous le savons
 

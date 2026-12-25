@@ -15,7 +15,7 @@ Un homme fait tourner sa roue et façonne la terre. Le (*kerameus* / κεραμ�
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les neuf emplois comparés rendent tous le même hébreu : (*yōtséř* / יוֹצֵר | *kerameus* / κεραμεύς), « celui qui façonne ». C'est le participe de *yātsař*, le verbe dont [[Yirmeyahu|Yiřməyāhū]] tire sa scène. Il descend chez le *yōtséř* ; le vase se gâte dans sa main ; l'homme en refait un autre. Alors **YHWH** dit à la maison d'[[Yisraʾel|Yisřāʾél]] qu'elle est dans sa main comme l'argile (*Jérémie* 18:2-6).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] reprend l'image : « *Le* kerameus *n'a-t-il pas pouvoir sur l'argile, pour faire de la même pâte un vase pour l'honneur et un autre pour le déshonneur ?* » (*Romains* 9:21).
+[[Shaʾul-de-Tarsos|Shāʾūl]] se sert de la même image : « *Le* kerameus *n'a-t-il pas pouvoir sur l'argile, pour faire de la même pâte un vase pour l'honneur et un autre pour le déshonneur ?* » (*Romains* 9:21).
 
 ### Un champ
 

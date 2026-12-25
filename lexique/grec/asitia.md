@@ -10,7 +10,7 @@
 
 Un ventre qui n'a rien reçu depuis longtemps. L'(*asitia* / ἀσιτία) est le fait de rester sans manger. Les Grecs emploient le mot dans trois cas : on n'a rien à manger, on s'en prive, ou l'on n'a plus d'appétit.
 
-Il paraît une fois ici, sur un bateau pris dans la tempête. « *Comme il y avait beaucoup d'*asitias », [[Shaʾul-de-Tarsos|Shāʾūl]] se tient debout au milieu des hommes et leur parle (*Actes* 27:21). Le verset d'avant dit que le soleil et les étoiles ne se montraient plus et que tout espoir s'en allait. Le récit ne dit pas pourquoi l'on ne mangeait pas : ==les trois sens restent possibles==.
+Il paraît une fois ici, sur un bateau pris dans la tempête. « *Comme il y avait beaucoup d'*asitias », [[Shaʾul-de-Tarsos|Shāʾūl]] se tient debout au milieu des hommes et leur parle (*Actes* 27:21). Le verset d'avant dit que le soleil et les étoiles ne se montraient plus et que tout espoir s'en allait. Il restait pourtant du blé à bord (*Actes* 27:38). ==Le récit ne dit pas pourquoi l'on ne mangeait pas.==
 
 ## D'où nous le savons
 

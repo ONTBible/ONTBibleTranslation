@@ -12,7 +12,7 @@ Casser une chose, c'est une action ; ce mot en est le nom : (*klasis* / κλάσ
 
 Les deux emplois d'ici disent « *la* klasis *du pain* ».
 
-[[Kleopas]] et son compagnon ont marché avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sans savoir que c'était lui. Revenus à [[Yerushalayim|Yəřūshālayim]], ils racontent « *comment il s'était fait connaître d'eux dans la* klasei *du pain* » (*Luc* 24:35).
+[[Kleopas]] et [[Le-compagnon-de-Kleopas|son compagnon]] ont marché avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sans savoir que c'était lui. Revenus à [[Yerushalayim|Yəřūshālayim]], ils racontent « *comment il s'était fait connaître d'eux dans la* klasei *du pain* » (*Luc* 24:35).
 
 Dans les *Actes*, le geste est compté parmi les habitudes. Les disciples sont assidus à l'enseignement des **shəlīḥīm**, à la mise en commun, « *à la* klasei *du pain et aux prières* » (*Actes* 2:42). Repas ordinaire, ou souvenir du dernier repas : le verset ne le précise pas.
 

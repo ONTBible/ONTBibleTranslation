@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-On monte la garde sur un rempart, sans relâche. Garder se dit *fulassō* ; avec *dia*, le verbe (*diafulassō* / διαφυλάσσω) dit une garde attentive. Les Grecs l'emploient volontiers pour le soin des dieux.
+On monte la garde sur un rempart ou sur une ville. Garder se dit *fulassō* ; avec *dia*, le verbe (*diafulassō* / διαφυλάσσω) dit une garde attentive. Les Grecs l'emploient volontiers pour le soin des dieux.
 
 La Septante le met 13 fois sur 14 pour (*shāmař* / שָׁמַר | *diafulassō* / διαφυλάσσω), « garder ». C'est la promesse faite à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] : « *je te garderai partout où tu iras* » (*Genèse* 28:15).
 

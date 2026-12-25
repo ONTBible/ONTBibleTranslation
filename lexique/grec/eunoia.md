@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-On peut faire un travail et souhaiter du mal à celui qui le commande. L'(*eunoia* / εὔνοια) est la disposition contraire : vouloir du bien à quelqu'un. Les Grecs l'attendaient d'un ami, d'un allié, d'un citoyen envers sa cité. Le mot pouvait même désigner le cadeau qui en était la marque.
+On peut faire un travail et souhaiter du mal à celui qui le commande. L'(*eunoia* / εὔνοια) est la disposition contraire : vouloir du bien à quelqu'un. Les Grecs la distinguaient de l'amitié, et ils en parlaient aussi pour l'attachement à la patrie. Le mot pouvait même désigner le cadeau qui en était la marque.
 
 La lettre aux Éphésiens la demande à des esclaves : « *servant avec* eunoias, *comme pour le Seigneur et non pour des* **ʾănāshīm** » (*Éphésiens* 6:7). Le verset d'avant écarte ==le service fait sous l'œil du maître==, pour lui plaire.
 

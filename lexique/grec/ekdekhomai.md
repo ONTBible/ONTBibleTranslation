@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Le verbe (*ekdekhomai* / ἐκδέχομαι) a d'abord voulu dire recevoir de quelqu'un : un bouclier qu'on vous tend, un métier appris d'un père, une royauté dont on hérite. De là, il en est venu à dire « attendre ». Celui qui attend se tient prêt à recevoir.
+Le verbe (*ekdekhomai* / ἐκδέχομαι) veut dire recevoir de quelqu'un : un bouclier qu'on vous tend, un métier appris d'un père, une royauté dont on hérite. Il veut dire aussi « attendre », et c'est le sens qu'il a dans les lettres et dans les *Actes*.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] attend ainsi ses compagnons à [[Athenai|Athēnai]] (*Actes* 17:16). Et [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] montre un paysan : « *Voici, le cultivateur* ekdekhetai *le précieux fruit de la* **ʾèřèts**, *patientant à son sujet jusqu'à ce qu'il reçoive pluie précoce et pluie tardive* » (*Jacques* 5:7).
 

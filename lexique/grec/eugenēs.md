@@ -13,7 +13,7 @@ Un cheval de race, un bon plant, un fils de grande maison : tous sont (*eugenēs
 
 Les trois emplois gardent les deux sens. Dans une parabole, « *un certain homme* eugenēs » part au loin recevoir la royauté (*Luc* 19:12). Aux Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle qui ils étaient quand ils furent appelés : pas beaucoup de sages, pas beaucoup de puissants, « *pas beaucoup* d'eugeneis » (*1 Corinthiens* 1:26). Là, il s'agit de la naissance.
 
-À Beroia, il s'agit de la conduite. Les *Yəhūdīm* de la ville « *étaient* eugenesteroi *que ceux de* [[Thessalonike|Thessalonikē]] » (*Actes* 17:11), plus nobles qu'eux. Le verset dit à quoi on le voit : ils accueillent la parole avec empressement, et chaque jour ils examinent les Écritures pour savoir s'il en est bien ainsi.
+À [[Beroia]], il s'agit de la conduite. Les [[Ioudaioi|Yəhūdīm]] de la ville « *étaient* eugenesteroi *que ceux de* [[Thessalonike|Thessalonikē]] » (*Actes* 17:11), plus nobles qu'eux. Le verset dit à quoi on le voit : ils accueillent la parole avec empressement, et chaque jour ils examinent les Écritures pour savoir s'il en est bien ainsi.
 
 ## D'où nous le savons
 

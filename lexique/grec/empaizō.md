@@ -18,9 +18,9 @@ Au passif, le mot peut dire qu'on a été trompé. [[Herodes-melekh-quand-naît-
 
 ### Le jeu du roi
 
-Les autres emplois touchent presque tous à la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il l'annonce lui-même : les **gōyim** « empaixousin *de lui, et cracheront sur lui, et le fouetteront, et le tueront* » (*Marc* 10:34).
+Les onze autres emplois touchent tous à la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il l'annonce lui-même : les **gōyim** « empaixousin *de lui, et cracheront sur lui, et le fouetteront, et le tueront* » (*Marc* 10:34).
 
-Puis les soldats le font. Une couronne d'épines, un roseau dans la main droite, le genou plié devant lui : « enepaixan *de lui en disant : Salut, roi des* [[Yehudah|Yəhūdīm]] » (*Matthieu* 27:29). ==C'est un jeu au sens propre==, avec un costume et un rôle. Il s'arrête quand ils lui ôtent le manteau et lui remettent ses vêtements (27:31).
+Puis les soldats le font. Une couronne d'épines, un roseau dans la main droite, le genou plié devant lui : « enepaixan *de lui en disant : Salut, roi des* [[Ioudaioi|Yəhūdīm]] » (*Matthieu* 27:29). ==C'est un jeu au sens propre==, avec un costume et un rôle. Il s'arrête quand ils lui ôtent le manteau et lui remettent ses vêtements (27:31).
 
 ## D'où nous le savons
 

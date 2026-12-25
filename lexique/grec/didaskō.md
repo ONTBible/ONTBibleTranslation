@@ -22,13 +22,13 @@ Et ce qu'il transmet s'exerce. **YHWH** « *enseigne mes mains au combat* » (
 
 ### Dans la synagogue, et ailleurs
 
-Plus de la moitié des emplois sont dans les quatre récits de la vie de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Tous les quatre le montrent à la synagogue : un jour de shabbat, à [[Kefar-Naḥum|Kəfař-Naḥūm]], « *étant entré dans la synagogue, il* edidasken » (*Marc* 1:21). Il enseigne aussi assis sur une montagne (*Matthieu* 5:2).
+Plus de la moitié des emplois sont dans les quatre récits de la vie de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Tous les quatre le montrent à la synagogue : un jour de shabbat, à [[Kefar-Naḥum|Kəfař-Naḥūm]], il « edidasken *à la synagogue* » (*Marc* 1:21). Il enseigne aussi assis sur une montagne (*Matthieu* 5:2).
 
 ### Qui a appris cela à qui ?
 
 Le verbe ne garantit pas que la leçon soit bonne. Des soldats reçoivent de l'argent et une version à répéter : « *ayant pris l'argent, ils firent comme ils* edidakhthēsan », comme on le leur avait appris (*Matthieu* 28:15).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] retourne la question contre le maître : « *toi donc qui* didaskōn *un autre, tu ne te* didaskeis *pas toi-même ?* » (*Romains* 2:21). Et de la bonne nouvelle qu'il porte, il dit qu'il ne l'a pas reçue d'un homme, et que personne ne la lui a enseignée (*Galates* 1:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] retourne la question contre le maître : « *toi donc,* didaskōn *un autre, tu ne te* didaskeis *pas toi-même ?* » (*Romains* 2:21). Et de la bonne nouvelle qu'il porte, il dit qu'il ne l'a pas reçue d'un homme, et qu'on ne la lui a pas enseignée (*Galates* 1:12).
 
 ## D'où nous le savons
 

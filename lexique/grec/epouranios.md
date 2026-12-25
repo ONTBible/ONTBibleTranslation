@@ -12,13 +12,13 @@
 
 ### Qui est dans les shāmayim
 
-*Ouranos*, ce sont les **shāmayim** ; *epi* les prend pour séjour. Est donc (*epouranios* / ἐπουράνιος) ce qui se tient là-haut. Les poètes grecs le disaient des dieux. « Céleste » le rend bien.
+*Ouranos*, ce sont les **shāmayim**. Ce qui s'y tient, ou leur appartient, est (*epouranios* / ἐπουράνιος). Les poètes grecs le disaient des dieux. « Céleste » le rend bien.
 
-Le mot va souvent avec son contraire, *epigeios*, ce qui est sur l'**ʾèřèts**. « *Si je vous ai dit les choses de* l'**ʾèřèts** *et que vous ne faites pas confiance, comment ferez-vous confiance si je vous dis les* epourania *?* » (*Jean* 3:12). Une fois, il y a trois étages : tout genou fléchit, « *des* epouraniōn, *de ceux de* l'**ʾèřèts** *et de ceux de dessous* » (*Philippiens* 2:10).
+Le mot va plusieurs fois avec son contraire, *epigeios*, ce qui est sur l'**ʾèřèts**. « *Si je vous ai dit les choses de* l'**ʾèřèts** *et que vous ne faites pas confiance, comment ferez-vous confiance si je vous dis les* epourania *?* » (*Jean* 3:12). Une fois, il y a trois étages : tout genou fléchit, « *des* epouraniōn, *de ceux de* l'**ʾèřèts** *et de ceux de dessous* » (*Philippiens* 2:10).
 
 ### Dans les epourania
 
-Cinq fois, la lettre aux Éphésiens dit « *dans les* epouraniois », sans préciser : des lieux, des choses, des êtres ? On y reçoit la bénédiction (*Éphésiens* 1:3). Mais on y rencontre aussi les puissances mauvaises contre lesquelles il faut lutter (*Éphésiens* 6:12). ==Là-haut, tout n'est pas en paix.==
+Cinq fois, la lettre aux Éphésiens dit « *dans les* epouraniois », sans préciser : des lieux, des choses, des êtres ? On y reçoit la bénédiction (*Éphésiens* 1:3). Mais on y rencontre aussi les puissances mauvaises contre lesquelles il faut lutter (*Éphésiens* 6:12).
 
 ### Le modèle et l'ombre
 

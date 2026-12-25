@@ -10,7 +10,7 @@ On prend à quelqu'un la dixième part de ce qu'il a : c'est (*dekatoō* / δε�
 
 La lettre aux Hébreux joue sur ces deux côtés. [[Malki-tsedeq|Malkī-Tsèdèq]], qui n'est pas de la lignée de [[Lewi-fils-de-Yaʿaqov|Léwī]], « dedekatōken [[ʾAvraham|ʾAvřāhām]] » : il a prélevé sur lui la dîme (*Hébreux* 7:6). Alors vient un renversement : « *par* [[ʾAvraham|ʾAvřāhām]], [[Lewi-fils-de-Yaʿaqov|Léwī]] *aussi, lui qui reçoit les dîmes,* dedekatōtai », y a été soumis (*Hébreux* 7:9).
 
-Comment, puisqu'il n'était pas né ? Le verset suivant répond qu'il était encore dans les reins de son père. L'auteur sait que l'idée est hardie, et il la fait précéder de « *pour ainsi dire* ».
+Comment, puisqu'il n'était pas né ? Le verset suivant répond qu'il était encore dans les reins de son père. L'auteur fait précéder l'idée de « *pour ainsi dire* ».
 
 ## D'où nous le savons
 

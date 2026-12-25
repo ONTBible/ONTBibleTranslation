@@ -12,7 +12,7 @@
 
 Choisir une manière de penser, et se retrouver avec ceux qui ont fait le même choix : la (*hairesis* / αἵρεσις) vient du verbe « choisir ». Les Grecs disent ainsi le choix, puis une école de philosophie. ==Le mot n'est pas une insulte.== Notre « hérésie » en vient, mais il a durci en route.
 
-Les *Actes* appellent *hairesis* le groupe des Sadducéens (*Actes* 5:17) et celui des *Pəřūshīm* (*Actes* 15:5). [[Shaʾul-de-Tarsos|Shāʾūl]] dit lui-même : « *selon* l'hairesis *la plus stricte de notre culte, j'ai vécu* Farisaios » (*Actes* 26:5). Devant ceux qui l'accusent, pourtant, il laisse le mot aux autres. Il sert le **ʾĔlohīm** de ses pères « *selon la Voie, qu'ils appellent* hairesis » (*Actes* 24:14).
+Les *Actes* appellent *hairesis* le groupe des Sadducéens (*Actes* 5:17) et celui des [[Farisaioi|Pəřūshīm]] (*Actes* 15:5). [[Shaʾul-de-Tarsos|Shāʾūl]] dit lui-même : « *selon* l'hairesis *la plus stricte de notre culte, j'ai vécu* Farisaios » (*Actes* 26:5). Devant ceux qui l'accusent, pourtant, il laisse le mot aux autres. Il sert le **ʾĔlohīm** de ses pères « *selon la Voie, qu'ils appellent* hairesis » (*Actes* 24:14).
 
 Dans les lettres, le ton change. Les *haireseis* sont rangées avec les disputes et les divisions (*Galates* 5:20), et *2 Pierre* 2:1 parle de « haireseis *de perdition* ». On peut y entendre des partis, ou des opinions : les deux lectures se défendent.
 

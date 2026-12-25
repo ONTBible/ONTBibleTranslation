@@ -11,7 +11,7 @@
 
 Le boxeur frappe, et l'adversaire qu'il vise est son propre corps. [[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler des coureurs et des athlètes ; il boxe, dit-il, sans battre l'air. Puis : « *mais je meurtris mon corps et je le* doulagōgō » (*1 Corinthiens* 9:27).
 
-Le verbe (*doulagōgeō* / δουλαγωγέω) réunit *doulos*, l'esclave, et *agō*, conduire : emmener quelqu'un comme esclave, le traiter comme tel. L'image a changé en route, du ring à la servitude. ==Le corps vaincu devient celui qui sert.==
+Le verbe (*doulagōgeō* / δουλαγωγέω) réunit *doulos*, l'esclave, et *agō*, conduire : emmener quelqu'un comme esclave, le traiter comme tel. L'image a changé en route, du ring à la servitude.
 
 Il en donne la raison : ne pas être lui-même écarté, *adokimos*, après avoir proclamé pour d'autres.
 

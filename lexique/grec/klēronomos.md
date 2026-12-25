@@ -19,7 +19,7 @@ Des vignerons ont frappé les serviteurs du propriétaire. Il envoie son fils. I
 
 ### Héritiers d'une promesse
 
-La promesse faite à [[ʾAvraham|ʾAvřāhām]] et à sa **zèřaʿ** était d'être « klēronomos *du monde* » (*Romains* 4:13). [[Shaʾul-de-Tarsos|Shāʾūl]] l'étend à ceux qui sont à l'Oint : ils sont « *la* **zèřaʿ** » d'[[ʾAvraham|ʾAvřāhām]], « klēronomoi *selon la promesse* » (*Galates* 3:29).
+La promesse faite à [[ʾAvraham|ʾAvřāhām]] et à sa **zèřaʿ** était d'être « klēronomos *du monde* » (*Romains* 4:13). [[Shaʾul-de-Tarsos|Shāʾūl]] l'étend à ceux qui sont à l'Oint : ils sont la **zèřaʿ** d'[[ʾAvraham|ʾAvřāhām]], « klēronomoi *selon la promesse* » (*Galates* 3:29).
 
 Il va plus loin encore : « klēronomoi » d'**ʾĔlohīm**, « *et cohéritiers de l'Oint* » (*Romains* 8:17). La lettre aux Hébreux dit du Fils qu'**ʾĔlohīm** l'a établi « klēronomos *de toutes choses* » (*Hébreux* 1:2).
 

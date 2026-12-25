@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-L'homme qu'on équipe pour tenir debout a déjà la ceinture et la cuirasse. Viennent les pieds : « *chaussés de l'*hetoimasia *de la bonne nouvelle du* **shālōm** » (*Éphésiens* 6:15).
+La lettre aux Éphésiens dit de tenir debout, équipé comme un soldat : la ceinture, la cuirasse, puis les pieds, « *chaussés de l'*hetoimasia *de la bonne nouvelle du* **shālōm** » (*Éphésiens* 6:15).
 
 L'(*hetoimasia* / ἑτοιμασία) est d'abord le fait d'être prêt, ou ce qu'on a préparé. On comprend alors : prêt à porter la bonne nouvelle, ou rendu prêt par elle.
 
-Une autre lecture part de la Septante, la traduction grecque de la Bible hébraïque, où le mot dit parfois une base solide. Les pieds auraient alors un appui ferme. Les deux se défendent.
+Une autre lecture part de la Septante, la traduction grecque de la Bible hébraïque, où le mot dit parfois une base solide. Les pieds auraient alors un appui ferme. Cette lecture est discutée.
 
 ## D'où nous le savons
 

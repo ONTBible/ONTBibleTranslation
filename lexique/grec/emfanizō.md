@@ -10,13 +10,13 @@
 
 Quelqu'un sort de l'ombre et on le voit. (*emfanizō* / ἐμφανίζω), c'est rendre visible. Le verbe vient d'*emfanēs*, « visible ».
 
-« *Je l'aimerai et je lui* emfanisō *moi-même* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de celui qui l'aime (*Jean* 14:21). [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]], « *pas l'Iskariōtēs* », s'étonne : pourquoi à nous, et non au monde ? (*Jean* 14:22). La réponse parle d'une demeure, chez celui qui garde sa parole.
+« *Je l'aimerai et je lui* emfanisō *moi-même* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de celui qui l'aime (*Jean* 14:21). [[Yehudah-le-shaliaḥ-fils-de-Yaʿaqov|Yəhūdāh]] (non pas l'[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]], précise le verset) s'étonne : pourquoi à nous, et non au monde ? (*Jean* 14:22). La réponse parle d'une demeure, chez celui qui garde sa parole.
 
 La lettre aux Hébreux tourne le mot dans l'autre sens. L'Oint est entré dans le **shāmayim** « *pour* emfanisthēnai *maintenant devant la face* d'**ʾĔlohīm** *en notre faveur* » (*Hébreux* 9:24).
 
 ### Porter à la connaissance
 
-Rendre visible, c'est aussi faire savoir. ==Dans les *Actes*, les cinq emplois ont ce sens, et chaque fois l'information monte vers un officier ou un gouverneur.== Des hommes complotent contre [[Shaʾul-de-Tarsos|Shāʾūl]] et disent aux chefs : « emfanisate *au commandant* » qu'il faut le faire descendre (*Actes* 23:15). Un jeune homme prévient l'officier, qui lui recommande de ne dire à personne « *que tu m'as* enefanisas *cela* » (*Actes* 23:22). Plus loin, le verbe prend la couleur d'une plainte : on vient devant le gouverneur parler « *contre* [[Shaʾul-de-Tarsos|Shāʾūl]] » (*Actes* 24:1). Les Grecs l'employaient déjà pour dénoncer quelqu'un.
+Rendre visible, c'est aussi faire savoir. ==Dans les *Actes*, les cinq emplois ont ce sens, et chaque fois l'information monte vers un officier ou un gouverneur.== Des hommes complotent contre [[Shaʾul-de-Tarsos|Shāʾūl]] et disent aux chefs : « emfanisate *au commandant* » qu'il faut le faire descendre (*Actes* 23:15). Un jeune homme prévient l'officier, qui lui recommande de ne dire à personne « *que tu* enefanisas *cela auprès de moi* » (*Actes* 23:22). Plus loin, le verbe prend la couleur d'une plainte : on vient devant le gouverneur parler « *contre* [[Shaʾul-de-Tarsos|Shāʾūl]] » (*Actes* 24:1). Les Grecs l'employaient déjà pour dénoncer quelqu'un.
 
 ## D'où nous le savons
 

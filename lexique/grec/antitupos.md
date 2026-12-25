@@ -15,7 +15,7 @@ Le mot dit une correspondance entre deux choses. ==Il ne dit pas laquelle des de
 
 Dans la lettre aux Hébreux, c'est la copie. L'Oint n'est pas entré dans un lieu fait de main d'homme, « antitupa *des vrais* », la réplique des vrais lieux, mais dans le **shāmayim** lui-même (*Hébreux* 9:24).
 
-Dans la lettre de [[Kefaʾ|Kéfāʾ]], c'est l'inverse. Au temps de [[Noaḥ]], huit personnes furent sauvées à travers l'eau. Cette eau trouve maintenant son *antitupon* : la **təvīlāh**, l'immersion, qui « *vous délivre maintenant, vous aussi* » (*1 Pierre* 3:21). L'image est ancienne, et ce qui lui répond est présent.
+Dans la lettre de [[Kefaʾ|Kéfāʾ]], c'est l'inverse. Au temps de [[Noaḥ]], huit personnes furent sauvées à travers l'eau. La phrase grecque est difficile. On comprend d'ordinaire que cette eau a maintenant son *antitupon* : la **təvīlāh**, l'immersion, qui « *vous délivre maintenant, vous aussi* » (*1 Pierre* 3:21).
 
 ## D'où nous le savons
 

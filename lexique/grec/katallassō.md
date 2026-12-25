@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Une femme s'est séparée de son mari. Qu'elle reste seule, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *ou qu'elle soit* katallagētō *avec son mari* » (*1 Corinthiens* 7:11). Deux personnes étaient brouillées, elles reviennent l'une à l'autre. (*katallassō* / καταλλάσσω) a d'abord voulu dire changer de l'argent, puis changer une inimitié en amitié.
+Une femme s'est séparée de son mari. Qu'elle reste sans mari, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *ou qu'elle soit* katallagētō *avec son mari* » (*1 Corinthiens* 7:11). Deux personnes étaient séparées, elles reviennent l'une à l'autre. (*katallassō* / καταλλάσσω) a d'abord voulu dire changer de l'argent, puis changer une inimitié en amitié.
 
-Les cinq autres emplois parlent d'**ʾĔlohīm** et des humains. ==C'est **ʾĔlohīm** qui réconcilie, et ce sont les humains qui sont réconciliés.== Aucun de ces versets ne dit l'inverse. « *Alors que nous étions ennemis, nous avons été* katēllagēmen *avec* **ʾĔlohīm** *par la mort de son fils* » (*Romains* 5:10).
+Les cinq autres emplois parlent d'**ʾĔlohīm** et des humains. ==C'est **ʾĔlohīm** qui réconcilie, et ce sont les humains qui sont réconciliés.== Aucun de ces versets ne dit l'inverse. « *Si, étant ennemis, nous avons été* katēllagēmen *avec* **ʾĔlohīm** *par la mort de son fils, à plus forte raison* […] *serons-nous sauvés* » (*Romains* 5:10).
 
-Un appel suit : « *nous vous en prions pour l'Oint*, katallagēte *avec* **ʾĔlohīm** » (*2 Corinthiens* 5:20).
+Une autre lettre en fait un appel : « *nous vous en prions pour l'Oint*, katallagēte *avec* **ʾĔlohīm** » (*2 Corinthiens* 5:20).
 
 ## D'où nous le savons
 

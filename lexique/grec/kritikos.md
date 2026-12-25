@@ -11,7 +11,7 @@
 
 Savoir faire la différence entre deux choses, c'est être (*kritikos* / κριτικός). Chez les Grecs, le mot désigne aussi le lettré qui juge les textes, et le français « critique » en vient. Il n'a pas forcément le ton du reproche.
 
-Dans son seul emploi ici, il ne qualifie pas une personne. C'est la parole d'**ʾĔlohīm** qui est vivante, plus coupante qu'une épée à deux tranchants, « *et* kritikos *des réflexions et des intentions du* **lév** » (*Hébreux* 4:12). Elle passe entre des choses très proches, jusqu'à séparer **nèfèsh** et **řūaḥ**.
+Dans son seul emploi ici, il ne qualifie pas une personne. C'est la parole d'**ʾĔlohīm** qui est vivante, plus coupante qu'une épée à deux tranchants, « *et* kritikos *des réflexions et des intentions du* **lév** » (*Hébreux* 4:12). Le même verset dit qu'elle pénètre jusqu'à la séparation de la **nèfèsh** et de la **řūaḥ**, des jointures et des moelles.
 
 ## D'où nous le savons
 

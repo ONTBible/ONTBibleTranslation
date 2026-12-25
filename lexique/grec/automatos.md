@@ -16,7 +16,7 @@ Dans les vieux poèmes grecs, les portes de l'Olympe s'ouvrent seules, et les tr
 
 L'autre emploi est plus calme. Un homme a jeté la semence. Il dort, il se lève, et il ne sait pas comment elle pousse. « Automatē, *la terre porte du fruit : d'abord l'herbe, puis l'épi, puis plein de blé dans l'épi* » (*Marc* 4:28). « Automatique » ferait penser à une machine. ==Ici, c'est la terre qui travaille.==
 
-La Septante, la traduction grecque de la Bible hébraïque, emploie rarement ce mot : deux emplois seulement ont pu être comparés. On l'y trouve pour le (*sāfīaḥ* / סָפִיחַ), le grain qui repousse sans semailles.
+La Septante, la traduction grecque de la Bible hébraïque, emploie rarement ce mot : deux emplois seulement ont pu être comparés. L'un des deux rend (*sāfīaḥ* / סָפִיחַ), ce qui repousse tout seul après la récolte (*2 Rois* 19:29).
 
 ## D'où nous le savons
 

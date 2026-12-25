@@ -20,7 +20,7 @@ On retrouve ce double sens en français : une cause produit un effet, et une cau
 
 ### L'écriteau
 
-[[Pilatos]] dit : « *Moi, je ne trouve en lui aucune* aitia » (*Jean* 18:38). Il n'y a rien qui mérite une peine. Un écriteau est pourtant posé, car il faut un motif : « *l'inscription de son* aitia *portait : Le roi des* Yəhūdīm » (*Marc* 15:26).
+[[Pilatos]] dit : « *Moi, je ne trouve en lui aucune* aitia » (*Jean* 18:38). Il n'y a rien qui mérite une peine. Un écriteau est pourtant posé, car il faut un motif : « *l'inscription de son* aitia *portait : Le roi des* [[Ioudaioi|Yəhūdīm]] » (*Marc* 15:26).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] racontera la même chose de son propre procès : aucune *aitia* de mort en lui (*Actes* 28:18).
 

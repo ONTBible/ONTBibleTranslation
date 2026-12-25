@@ -10,7 +10,7 @@
 
 ### Défaire ce qui était posé
 
-Un traité a été conclu, une promesse faite, un nom inscrit sur un registre. Quelqu'un tient cela pour rien : c'est (*atheteō* / ἀθετέω). Le verbe est bâti sur *tithēmi*, « poser », avec le *a-* qui nie. Les savants grecs l'emploient aussi pour un vers qu'ils jugent faux et qu'ils écartent d'un texte.
+Un traité a été conclu, une promesse faite, un nom inscrit sur un registre. Quelqu'un tient cela pour rien : c'est (*atheteō* / ἀθετέω). Le verbe est bâti sur *tithēmi*, « poser », avec le *a-* qui nie. Les savants grecs l'emploient aussi pour un passage qu'ils jugent faux et qu'ils écartent d'un texte.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] prend l'exemple d'un acte en règle : « *même celle d'un homme, une* **bəřīth** *ratifiée, personne ne* l'athetei » (*Galates* 3:15).
 
@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, offre vingt-six empl
 
 ### Une personne derrière la chose
 
-Les deux regards se retrouvent dans le Nouveau Testament. On *atheteō* un commandement (*Marc* 7:9), mais aussi quelqu'un. Le roi [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], lié par ses serments, « *ne voulut pas* l'athetēsai » (*Marc* 6:26) : il ne voulut pas repousser la jeune fille, ou lui manquer de parole.
+Les deux regards se retrouvent dans le Nouveau Testament. Ce qu'on rejette ainsi peut être un commandement (*Marc* 7:9), mais aussi quelqu'un. Le roi [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], lié par ses serments, « *ne voulut pas* l'athetēsai » (*Marc* 6:26) : il ne voulut pas repousser la jeune fille, ou lui manquer de parole.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ceux qu'il envoie : « *celui qui vous* athetei m'athetei, *et celui qui* m'athetei athetei *celui qui m'a envoyé* » (*Luc* 10:16).
 

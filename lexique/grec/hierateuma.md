@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un seul homme est *hiereus*. Un groupe entier de **kohănīm**, pris ensemble, est un (*hierateuma* / ἱεράτευμα). Le mot peut dire la charge, mais surtout le corps de ceux qui la tiennent.
+Un seul homme est *hiereus*. Un groupe entier de **kohănīm**, pris ensemble, est un (*hierateuma* / ἱεράτευμα). Le mot peut dire la charge, ou le corps entier de ceux qui la tiennent.
 
 Il vient du [[Sinai|Sīnay]]. **YHWH** y dit au peuple : « *vous serez pour moi un royaume de* **kohănīm** *et un* **gōy** **qādōsh** » (*Exode* 19:6). Pour « *royaume de* **kohănīm** », en hébreu *mamlèkhèth kohănīm* (מַמְלֶכֶת כֹּהֲנִים), la Septante, la traduction grecque, écrit *basileion hierateuma*, « un *hierateuma* royal ».
 

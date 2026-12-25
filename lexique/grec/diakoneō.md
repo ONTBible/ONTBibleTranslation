@@ -12,7 +12,7 @@ La belle-mère de [[Kefaʾ|Kéfāʾ]] avait une forte fièvre. La fièvre la qui
 
 Les douze l'emploient encore au sens le plus simple : « *Il ne convient pas que nous laissions le* **Dāvāř** d'**ʾĔlohīm** *pour* diakonein *aux tables* » (*Actes* 6:2).
 
-### Celui qui est assis, celui qui sert
+### Celui qui est à table, celui qui sert
 
 « *Qui est le plus grand, celui qui est à table ou celui qui* diakonōn *? N'est-ce pas celui qui est à table ? Or moi, je suis au milieu de vous comme celui qui* diakonōn » (*Luc* 22:27). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] garde l'ordre ordinaire des places, et il prend la seconde.
 

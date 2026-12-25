@@ -11,7 +11,7 @@
 
 Ce qui sort de l'atelier du potier, ou ce qui lui appartient, est (*keramikos* / κεραμικός). Le grec classique le dit surtout de la terre à poterie, du tour, du métier lui-même. Ici l'adjectif qualifie des vases : ils sont en argile, donc ils cassent.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promet au vainqueur l'autorité sur les **gōyim** : « *il les fera paître avec un bâton de fer, comme on brise les vases* keramika » (*Apocalypse* 2:27). L'image vient de *Psaumes* 2:9, où l'hébreu parle du (**kəlī** / כְּלִי) d'un *yōtséř*, le potier. Le berger et le vase brisé sont dans la même phrase.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promet au vainqueur l'autorité sur les **gōyim** : « *il les fera paître avec un bâton de fer, comme on brise les vases* keramika » (*Apocalypse* 2:27). L'image vient de *Psaumes* 2:9, où l'hébreu parle du (**kəlī** / כְּלִי) d'un *yōtséř*, le potier.
 
 ## D'où nous le savons
 

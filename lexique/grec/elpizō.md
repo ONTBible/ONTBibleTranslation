@@ -16,7 +16,7 @@ L'attente n'est pas toujours belle. Le gouverneur [[Felix|Fēlix]] fait venir so
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe change de poids. Sur 53 emplois comparés, 28 rendent (*bātaḥ* / בָּטַח | *elpizō* / ἐλπίζω), se fier à quelqu'un. Dix autres rendent *ḥāsāh*, chercher refuge, et sept *yāḥal*, attendre. ==On ne regarde plus seulement vers demain : on s'appuie sur quelqu'un.==
 
-De là vient un tour où l'on « espère en » une personne. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle ainsi de « [[Mosheh|Moshèh]], *en qui vous* ēlpikate » (*Jean* 5:45).
+On peut aussi « espérer en » une personne, tour que les Grecs connaissaient. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle ainsi de « [[Mosheh|Moshèh]], *en qui vous* ēlpikate » (*Jean* 5:45).
 
 ### Les gōyim et son nom
 

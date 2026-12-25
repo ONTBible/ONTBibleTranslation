@@ -10,7 +10,7 @@
 
 Une barque est au bord du lac. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y monte et demande à [[Kefaʾ|Shimʿōn]] de l'écarter un peu de la terre. Quand il a fini de parler à la foule, il lui dit : « Epanagage *vers le profond, et lâchez vos filets pour une prise* » (*Luc* 5:4).
 
-(*epanagō* / ἐπανάγω) contient *agō*, « mener », et *ana*, « vers le haut ». Pour un bateau, c'est gagner le large. Le grec ne prend pas la peine de nommer le bateau : le verbe suffit. ==Pour lui, le large est en haut==, comme nous disons « la haute mer ».
+(*epanagō* / ἐπανάγω) contient *agō*, « mener », et *ana*, « vers le haut ». Pour un bateau, c'est gagner le large. Le grec ne prend pas la peine de nommer le bateau : le verbe suffit. Le français dit aussi « la haute mer ».
 
 Mais *ana* veut dire aussi « en arrière ». Le même verbe signifie donc ramener, ou revenir. C'est le sens du troisième emploi : « *Le matin,* epanagōn *vers la ville, il eut faim* » (*Matthieu* 21:18). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait passé la nuit à [[Beit-Anyah|Béth-ʿAnyāh]] et retournait à [[Yerushalayim|Yəřūshālayim]].
 

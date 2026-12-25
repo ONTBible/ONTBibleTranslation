@@ -16,7 +16,7 @@ Une chose est cachée, et quelqu'un la rend visible. C'est (*faneroō* / φαν�
 
 Le livre de *Jean*, la première lettre de *Jean* et la deuxième aux Corinthiens en ont neuf emplois chacun, plus de la moitié du total. On y met au jour un **shém**, une **kāvōd**, une vie.
 
-À [[Qanah-de-Galil|Qānāh]], après l'eau changée en vin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « efanerōse *sa* **Kāvōd**, *et ses disciples lui firent confiance* » (*Jean* 2:11). Plus tard, il se montre lui-même, au bord de la mer, aux disciples (*Jean* 21:1). La lettre dit : « *la vie* efanerōthē, *et nous avons vu* » (*1 Jean* 1:2).
+À [[Qanah-de-Galil|Qānāh]], après l'eau changée en vin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « efanerōsen *sa* **Kāvōd**, *et ses disciples lui firent confiance* » (*Jean* 2:11). Plus tard, il se montre lui-même, au bord de la mer, aux disciples (*Jean* 21:1). La lettre dit : « *la vie* efanerōthē, *et nous avons vu* » (*1 Jean* 1:2).
 
 ### Être mis à découvert
 
@@ -24,7 +24,7 @@ Le verbe se tourne aussi vers nous. Le Seigneur « fanerōsei *les desseins des
 
 ### Un seul verset dans la Septante
 
-La traduction grecque de la Bible hébraïque ne s'en sert qu'en *Jérémie* 33:6. L'hébreu y a le verbe *gālāh*, « découvrir » : **YHWH** promet de découvrir aux siens **shālōm** et vérité.
+La traduction grecque de la Bible hébraïque ne s'en sert qu'en *Jérémie* 33:6. L'hébreu y a le verbe *gālāh*, « découvrir » : **YHWH** promet de découvrir aux siens une abondance de **shālōm** et de vérité.
 
 ## D'où nous le savons
 

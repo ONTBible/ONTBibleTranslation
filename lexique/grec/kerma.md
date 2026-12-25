@@ -10,7 +10,7 @@
 
 Couper se dit *keirō*. Le (*kerma* / κέρμα) est un morceau coupé, puis une petite pièce : la monnaie de cuivre, qu'on distingue de l'argent. Nous disons de même « de la petite monnaie ».
 
-Le mot paraît une fois, au pluriel, dans le Temple. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait un fouet avec des cordes. Il chasse les vendeurs, les brebis et les bœufs, « *il répandit les* kermata *des changeurs et renversa les tables* » (*Jean* 2:15).
+Le mot paraît une fois, au pluriel, dans le Temple. Des vendeurs et des changeurs s'y tiennent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait un fouet avec des cordes. Il les chasse tous dehors, avec les brebis et les bœufs. Puis « *il répandit les* kermata *des changeurs et renversa les tables* » (*Jean* 2:15).
 
 ## D'où nous le savons
 

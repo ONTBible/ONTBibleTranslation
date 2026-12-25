@@ -12,7 +12,7 @@
 
 Être limpide et briller comme du cristal : un seul verbe grec le dit, (*krustallizō* / κρυσταλλίζω), tiré de *krustallos*, « glace » ou « cristal ».
 
-On ne le lit qu'une fois ici. Du haut d'une montagne, le voyant regarde [[Yerushalayim|Yəřūshālayim]] descendre du **shāmayim** avec la **kāvōd** d'**ʾĔlohīm**. « *Son éclat est semblable à une pierre très précieuse, comme une pierre de jaspe* krustallizonti » (*Apocalypse* 21:11). La phrase procède par ressemblances, « semblable à », « comme ». Elle décrit une lumière.
+On ne le lit qu'une fois ici. Du haut d'une montagne, le voyant regarde [[Yerushalayim|Yəřūshālayim]] descendre du **shāmayim** avec la **kāvōd** d'**ʾĔlohīm**. « *Son éclat est semblable à une pierre très précieuse, comme une pierre de jaspe* krustallizonti » (*Apocalypse* 21:11). La phrase procède par ressemblances, « semblable à », « comme ».
 
 ## D'où nous le savons
 

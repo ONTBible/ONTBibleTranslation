@@ -17,7 +17,7 @@ Une maladie arrive au point où elle tourne, vers le mieux ou vers le pire : les
 
 ### Le tribunal et le grand jour
 
-Chez *Matthieu*, celui qui tue « *sera passible de la* krisei » (*Matthieu* 5:21). On y voit d'ordinaire un tribunal local, car le conseil, plus haut placé, vient au verset suivant. Ailleurs, c'est le jugement attendu à la fin : « *pour* [[Tsor|Tsoř]] *et* [[Tsidon|Tsīdon]], *ce sera plus supportable lors de la* krisei *que pour vous* » (*Luc* 10:14).
+Chez *Matthieu*, celui qui tue « *sera passible de la* krisei » (*Matthieu* 5:21). On peut y voir un tribunal local : le verset suivant nomme aussi le *sunedrion*, le conseil. Ailleurs, c'est le jugement attendu à la fin : « *pour* [[Tsor|Tsoř]] *et* [[Tsidon|Tsīdon]], *ce sera plus supportable lors de la* krisei *que pour vous* » (*Luc* 10:14).
 
 ### Le droit rendu
 

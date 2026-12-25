@@ -19,7 +19,7 @@ Le mot revient quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle d'une maison à pi
 
 ### Ce qui frappe
 
-Les Grecs le disent d'un homme robuste, d'une armée, d'un sol dur, d'un froid violent. Une famine peut être *iskhura* (*Luc* 15:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie « *avec un cri* iskhuras *et des larmes* » (*Hébreux* 5:7). Les adversaires de [[Shaʾul-de-Tarsos|Shāʾūl]] admettent que ses lettres sont « *pesantes et* iskhurai » ; c'est sa présence qu'ils trouvent faible (*2 Corinthiens* 10:10).
+Les Grecs le disent d'un homme robuste, d'une armée, d'un sol dur, d'un froid violent. Une famine peut être *iskhura* (*Luc* 15:14). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie « *avec un cri* iskhuras *et des larmes* » (*Hébreux* 5:7). À propos de [[Shaʾul-de-Tarsos|Shāʾūl]], quelqu'un dit que ses lettres sont « *pesantes et* iskhurai », mais que sa présence est faible (*2 Corinthiens* 10:10).
 
 ### Le puissant, en hébreu
 

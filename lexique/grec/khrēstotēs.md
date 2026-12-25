@@ -12,7 +12,7 @@
 
 Le nom de la bonté, quand elle se rend utile à quelqu'un, est (*khrēstotēs* / χρηστότης). Il vient de *khrēstos*, « bon à l'usage ». Chez les Grecs, il dit l'honnêteté, puis la bonté du caractère. Il peut même devenir moqueur, pour un homme trop bon et un peu naïf.
 
-### Faire le tōv
+### Faire le **tōv**
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les huit emplois comparés rendent tous l'hébreu (**tōv** / טוֹב | *khrēstotēs* / χρηστότης) ou un nom de la même famille. [[Shaʾul-de-Tarsos|Shāʾūl]] cite un psaume : « *il n'y en a pas un qui fasse* khrēstotēta » (*Romains* 3:12). L'hébreu dit : « *personne ne fait le* **tōv** » (*Psaumes* 14:3). C'est une chose que l'on fait.
 
@@ -22,7 +22,7 @@ Quatre fois sur dix, le mot voisine avec *makrothumia*, la longue patience. C'es
 
 ### Une bonté qui conduit
 
-La moitié des emplois est dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] parle à celui qui juge les autres et fait comme eux : « *Méprises-tu la richesse de sa* khrēstotētos ? » (*Romains* 2:4). Cette bonté, ajoute-t-il, te conduit à la *metanoia*.
+La moitié des emplois est dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] parle à celui qui juge les autres et fait comme eux : « *Méprises-tu la richesse de sa* khrēstotētos […] ? » (*Romains* 2:4). Cette bonté, ajoute-t-il, te conduit à la *metanoia*.
 
 Plus loin, il la place en face d'*apotomia*, la rigueur qui tranche : « *Vois donc la* khrēstotēta *et la rigueur* d'**ʾĔlohīm** » (*Romains* 11:22).
 

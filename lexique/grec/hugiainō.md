@@ -24,7 +24,7 @@ L'ancien écrit à [[Gaios-à-qui-ecrit-l-ancien|Gaios]] : « *je souhaite, en 
 
 Huit des douze emplois sont dans les lettres à [[Timoteos|Timotheos]] et à [[Titos|Titos]]. La santé y est celle des paroles, de l'enseignement ou de la confiance. Les Grecs parlaient déjà ainsi de gens sensés en politique.
 
-==« Saine doctrine » a fini par sonner comme une formule.== L'image reste pourtant celle du corps. Un temps viendra, dit une lettre, où des gens ne supporteront plus « *l'enseignement* hugiainousēs » ; ils se chercheront des maîtres, car l'oreille leur démange (*2 Timothée* 4:3).
+Le français en a fait « la saine doctrine ». ==L'image est celle d'un corps qui va bien.== Un temps viendra, dit une lettre, où des gens ne supporteront plus « *l'enseignement* hugiainousēs » ; ils se chercheront des maîtres, car l'oreille leur démange (*2 Timothée* 4:3).
 
 ## D'où nous le savons
 

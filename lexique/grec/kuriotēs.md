@@ -14,7 +14,7 @@ Le pouvoir d'un maître, pris en lui-même : la (*kuriotēs* / κυριότης
 
 Deux lettres le rangent dans une liste de puissances. **ʾĔlohīm** a fait asseoir l'Oint « *au-dessus de tout commandement, pouvoir, puissance et* kuriotētos » (*Éphésiens* 1:21). Et tout a été créé en lui, le visible et l'invisible, « *trônes,* kuriotētes, *commandements, pouvoirs* » (*Colossiens* 1:16). Aucune des deux n'explique ce qui distingue ces rangs.
 
-Deux autres parlent de gens qui « *méprisent la* kuriotētos » (*2 Pierre* 2:10) ou la rejettent (*Jude* 1:8). S'agit-il de l'autorité du Seigneur, ou de toute autorité ? Les versets ne le précisent pas.
+Deux autres parlent de gens qui « *méprisent la* kuriotētos » (*2 Pierre* 2:10) ou la rejettent (*Jude* 1:8). Ce peut être l'autorité du Seigneur, ou toute autorité : les versets ne le précisent pas.
 
 ## D'où nous le savons
 

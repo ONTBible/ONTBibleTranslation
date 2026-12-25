@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Celui qui a pitié, et chez qui cette pitié est un trait durable, est (*eleēmōn* / ἐλεήμων). « *Heureux les* eleēmones » (*Matthieu* 5:7).
+Celui qui a pitié est (*eleēmōn* / ἐλεήμων). L'adjectif vient du verbe *eleeō*, « avoir pitié ». « *Heureux les* eleēmones » (*Matthieu* 5:7).
 
-La Septante, la traduction grecque de la Bible hébraïque, y met surtout (*ḥannūn* / חַנּוּן | *eleēmōn* / ἐλεήμων), « qui accorde sa faveur » : 12 emplois sur les 18 comparés. ==C'est ainsi que **YHWH** se nomme== quand il passe devant [[Mosheh|Moshèh]] : « **ʾÉl** *compatissant et* ḥannūn » (*Exode* 34:6). Il le redit à propos du pauvre dont on a pris le manteau : si cet homme crie, « *j'entendrai, car je suis* ḥannūn » (*Exode* 22:26 (22:27)).
+La Septante, la traduction grecque de la Bible hébraïque, y met surtout (*ḥannūn* / חַנּוּן | *eleēmōn* / ἐλεήμων), « qui accorde sa faveur » : 12 emplois sur les 18 comparés. ==C'est ainsi que **YHWH** se nomme== quand il passe devant [[Mosheh|Moshèh]] : « **ʾÉl** *compatissant et* ḥannūn » (*Exode* 34:6). Il le redit à propos du pauvre dont on a pris le manteau en gage : si cet homme crie, « *j'entendrai, car je suis* ḥannūn » (*Exode* 22:26 (22:27)).
 
 La lettre aux Hébreux le dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], rendu semblable en tout à ses frères « *afin de devenir un* eleēmōn *et fidèle* **kohén gādōl** » (*Hébreux* 2:17).
 

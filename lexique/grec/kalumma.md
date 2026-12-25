@@ -12,7 +12,7 @@
 
 Dans ce récit, l'hébreu a (*maswèh* / מַסְוֶה | *kalumma* / κάλυμμα), un voile, et la Septante, la traduction grecque, le rend ainsi trois fois (*Exode* 34:33-35). [[Mosheh|Moshèh]] l'ôtait pour entrer devant **YHWH**.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] part de là. Il écrit aux Corinthiens que [[Mosheh|Moshèh]] mettait un *kalumma* sur son visage. Puis il déplace l'étoffe : chez les fils d'[[Yisraʾel|Yisřāʾél]], quand on lit [[Mosheh|Moshèh]], « *un* kalumma *est posé sur leur* **lév** » (*2 Corinthiens* 3:15). ==Du visage de celui qui parle, le voile est passé sur ceux qui écoutent.== Et il finit comme le récit ancien, par le geste de l'ôter : « *quand on se tourne vers le Seigneur, le* kalumma *est enlevé* » (*2 Corinthiens* 3:16).
+[[Shaʾul-de-Tarsos|Shāʾūl]] part de là. Il écrit aux Corinthiens que [[Mosheh|Moshèh]] mettait un *kalumma* sur son visage. Puis il déplace l'étoffe : chez les fils d'[[Yisraʾel|Yisřāʾél]], quand on lit [[Mosheh|Moshèh]], « *un* kalumma *est posé sur leur* **lév** » (*2 Corinthiens* 3:15). ==Du visage de celui qui parle, le voile est passé sur ceux qui écoutent.== Et il reprend le geste du récit ancien, celui de l'ôter : « *quand on se tourne vers le Seigneur, le* kalumma *est enlevé* » (*2 Corinthiens* 3:16).
 
 ## D'où nous le savons
 

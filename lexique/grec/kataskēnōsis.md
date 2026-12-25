@@ -10,7 +10,7 @@
 
 Une troupe s'arrête et prend ses quartiers : le lieu où elle s'installe est une (*kataskēnōsis* / κατασκήνωσις). Dans le mot, il y a la tente, *skēnē*. On le dit aussi des oiseaux, pour l'endroit où ils se posent et s'abritent. « Nid » est donc un peu étroit : ==un oiseau peut loger dans un arbre sans y avoir bâti.==
 
-Un homme promet à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de le suivre partout. Il reçoit cette réponse : « *Les renards ont des tanières, et les oiseaux du* **shāmayim** *des* kataskēnōseis, *mais le fils de* l'**ʾādām** *n'a pas où poser la tête* » (*Matthieu* 8:20). Luc rapporte la même phrase, dite en chemin (*Luc* 9:58).
+Un scribe promet à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de le suivre partout. Il reçoit cette réponse : « *Les renards ont des tanières, et les oiseaux du* **shāmayim** *des* kataskēnōseis, *mais le fils de* l'**ʾādām** *n'a pas où poser la tête* » (*Matthieu* 8:20). Luc rapporte la même phrase, dite en chemin (*Luc* 9:58).
 
 ## D'où nous le savons
 

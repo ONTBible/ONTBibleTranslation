@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-À [[Yerushalayim|Yəřūshālayim]], une foule vient de crier contre [[Shaʾul-de-Tarsos|Shāʾūl]]. Il se met à lui parler dans la langue des Hébreux. « *En entendant cela, ils firent encore plus d'*hēsukhian » (*Actes* 22:2). L'(*hēsukhia* / ἡσυχία) est le calme : l'absence de bruit, de guerre, d'agitation. Le grec le disait aussi d'un lieu à l'écart.
+À [[Yerushalayim|Yəřūshālayim]], une foule vient de crier contre [[Shaʾul-de-Tarsos|Shāʾūl]]. Il se met à lui parler. « *En entendant qu'il s'adressait à eux dans la langue des Hébreux, ils firent encore plus d'*hēsukhian » (*Actes* 22:2). L'(*hēsukhia* / ἡσυχία) est le calme : l'absence de bruit, de guerre, d'agitation. Le grec le disait aussi d'un lieu à l'écart.
 
 « Silence » n'en est donc qu'une partie. La deuxième lettre aux Thessaloniciens vise des gens qui ne travaillent pas et se mêlent de tout. Elle leur demande de manger leur propre pain « *en travaillant avec* hēsukhias » (*2 Thessaloniciens* 3:12). On ne leur impose pas de se taire : on leur demande de se tenir tranquilles.
 

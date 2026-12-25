@@ -15,7 +15,7 @@ Des gens accourent ensemble vers un même endroit. (*episuntrekhō* / ἐπισ�
 
 Le mot est très rare. *Marc* l'emploie une fois, au moment où un père vient de crier pour son enfant : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *voyant qu'une foule* episuntrekhei, *réprimanda la* **řūaḥ** *impure* » (*Marc* 9:25).
 
-Les dictionnaires hésitent sur le petit *epi*. L'un comprend que la foule accourt à cet endroit. L'autre, qu'elle accourt de nouveau : une foule était déjà venue quelques versets plus haut.
+Les dictionnaires hésitent sur le petit *epi*. L'un comprend que la foule accourt à cet endroit. L'autre, qu'elle accourt de nouveau : une foule était déjà là quelques versets plus haut.
 
 ## D'où nous le savons
 

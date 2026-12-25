@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-On étend [[Shaʾul-de-Tarsos|Shāʾūl]] pour le fouetter. Il demande au centurion qui se tient là : « *Un homme romain, et non condamné, vous est-il permis de le* mastizein *?* » (*Actes* 22:25). La question arrête tout.
+On étend [[Shaʾul-de-Tarsos|Shāʾūl]] pour le fouetter. Il demande au centurion qui se tient là : « *Un homme romain, et non condamné, vous est-il permis de le* mastizein *?* » (*Actes* 22:25).
 
 Le verbe (*mastizō* / μαστίζω) dit la même chose que *mastigoō*, fouetter. C'est une affaire d'époque et de style. *Mastizō* est la forme des vieux poèmes, où l'on fouette les chevaux pour les lancer. Les Athéniens préféraient *mastigoō*, et la prose tardive a repris l'ancien mot.
 

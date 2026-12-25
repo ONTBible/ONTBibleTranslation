@@ -10,7 +10,7 @@
 
 Une servante vient de montrer [[Kefaʾ|Kéfāʾ]] à ceux qui se tiennent là : il est des leurs. Il nie encore. Peu après, les autres reprennent : « *Vraiment, tu es des leurs, car tu es de* [[Galil|Gālīl]], *et ta façon de parler* homoiazei » (*Marc* 14:70).
 
-Le verbe (*homoiazō* / ὁμοιάζω), « être semblable », est tiré de l'adjectif *homoios*, « pareil ». Il est très rare en grec. La phrase s'arrête sur lui, sans dire à quoi ce parler ressemble. On comprend : à celui des autres, ou à celui de la région.
+Le verbe (*homoiazō* / ὁμοιάζω), « être semblable », est tiré de l'adjectif *homoios*, « pareil ». Il est très rare en grec. La phrase s'arrête sur lui, sans dire à quoi ce parler ressemble. On comprend : à celui de [[Galil|Gālīl]].
 
 ## D'où nous le savons
 

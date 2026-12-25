@@ -13,7 +13,7 @@ Trois morceaux se lisent dans (*autokatakritos* / αὐτοκατάκριτος)
 
 La lettre à [[Titos]] parle d'un homme qui divise. Qu'on l'avertisse une fois, puis une seconde ; ensuite, qu'on s'écarte, « *sachant qu'un tel homme est dévoyé et qu'il manque la cible, étant* autokatakritos » (*Tite* 3:11).
 
-Le verset n'explique pas comment l'homme s'est condamné : par ses actes, après deux avertissements, ou dans sa propre conscience.
+Le verset n'explique pas comment l'homme s'est condamné.
 
 ## D'où nous le savons
 

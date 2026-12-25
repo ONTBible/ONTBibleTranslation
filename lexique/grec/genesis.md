@@ -11,9 +11,9 @@
 
 D'où vient une chose, comment elle est entrée dans l'existence : c'est sa (*genesis* / γένεσις). Le nom vient du verbe *ginomai*, « devenir, naître ». Il dit l'origine, la lignée ou la naissance, selon la phrase.
 
-*Matthieu* commence ainsi : « *Livre de la* genesis *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint, fils de* [[Dawid|Dāwid]], *fils* d'[[ʾAvraham|ʾAvřāhām]] » (*Matthieu* 1:1). La Septante, la traduction grecque de la Bible hébraïque, avait déjà écrit « livre de la *genesis* » en *Genèse* 5:1, là où l'hébreu a « *séfèř tōlədoth ʾādām* », le livre des engendrements d'**ʾādām**. ==Le livre s'ouvre sur la formule des vieilles lignées.== Plus loin, le même mot raconte la naissance elle-même (*Matthieu* 1:18).
+*Matthieu* commence ainsi : « *Livre de la* geneseōs *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint, fils de* [[Dawid|Dāwid]], *fils* d'[[ʾAvraham|ʾAvřāhām]] » (*Matthieu* 1:1). La Septante, la traduction grecque de la Bible hébraïque, avait déjà écrit « livre de la *genesis* » en *Genèse* 5:1, là où l'hébreu a « *séfèř tōlədoth ʾādām* », le livre des engendrements d'**ʾādām**. ==Le livre s'ouvre sur la formule des vieilles lignées.== Plus loin, le même mot raconte la naissance elle-même (*Matthieu* 1:18).
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] en fait deux images. Un homme regarde dans un miroir « *le visage de sa* genesis » (*Jacques* 1:23), celui avec lequel il est né. Et la langue enflamme « *la roue de la* genesis » (*Jacques* 3:6) : le cours de la vie, ou celui de tout ce qui naît.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] en fait deux images. Un homme regarde dans un miroir « *le visage de sa* geneseōs » (*Jacques* 1:23), celui avec lequel il est né. Et la langue enflamme « *la roue de la* geneseōs » (*Jacques* 3:6) : le cours de la vie, ou celui de tout ce qui naît.
 
 ## D'où nous le savons
 

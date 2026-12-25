@@ -14,7 +14,7 @@
 
 On vous sert un plat chez quelqu'un, et l'on vous dit d'où il vient : « *Ceci est* hierothuton » (*1 Corinthiens* 10:28). Le mot (*hierothutos* / ἱερόθυτος) réunit *hieros*, « consacré », et *thuō*, « offrir en sacrifice » : ce qui a été offert à un dieu.
 
-Ce mot ne juge pas l'offrande. Ailleurs dans la même lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] dit *eidōlothuton*, « offert à une idole ». Ici, il laisse à l'autre un mot sans mépris. Le texte grec longtemps imprimé porte *eidōlothuton* dans ce verset aussi.
+Ce mot ne juge pas l'offrande. Ailleurs dans la même lettre, [[Shaʾul-de-Tarsos|Shāʾūl]] dit *eidōlothuton*, « offert à une idole ». Ici, la phrase vient d'un autre, et le mot est neutre. Le texte grec longtemps imprimé porte *eidōlothuton* dans ce verset aussi.
 
 Son conseil est de ne pas en manger, « *à cause de celui qui vous a prévenus et de la conscience* » : celle de l'autre, précise-t-il.
 

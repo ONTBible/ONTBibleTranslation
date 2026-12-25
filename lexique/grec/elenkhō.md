@@ -10,7 +10,7 @@
 
 ### Mettre au jour
 
-Celui qui fait le mal ne vient pas à la lumière, « *pour que ses œuvres ne soient pas* elenkhthē » (*Jean* 3:20). Le verbe (*elenkhō* / ἐλέγχω) fait apparaître ce qu'une chose est. Les Grecs l'emploient pour interroger un témoin, éprouver une valeur, réfuter un argument, convaincre quelqu'un de sa faute.
+Celui qui fait le mal ne vient pas à la lumière, « *pour que ses œuvres ne soient pas* elenkhthē » (*Jean* 3:20). Le verbe (*elenkhō* / ἐλέγχω) fait apparaître ce qu'une chose est. Les Grecs l'emploient pour interroger quelqu'un, éprouver une valeur, réfuter un argument, convaincre quelqu'un de sa faute.
 
 « Reprendre » n'en dit qu'une partie. On peut gronder sans rien prouver. ==*Elenkhō* suppose que la chose est montrée.==
 
@@ -18,9 +18,9 @@ Celui qui fait le mal ne vient pas à la lumière, « *pour que ses œuvres ne 
 
 « *Si ton frère manque la cible contre toi, va,* elenxon*-le entre toi et lui seul* » (*Matthieu* 18:15). Le but est dit aussitôt : gagner ce frère.
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] le fait devant [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], au sujet de [[Herodias|Hērōdias]] et de tous ses méfaits (*Luc* 3:19). [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] l'enferme en prison.
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] reprend ainsi [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], au sujet de [[Herodias|Hērōdias]], la femme de son frère, et de tout le mal qu'il a fait (*Luc* 3:19). [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] le fait enfermer en prison (*Luc* 3:20).
 
-La lettre aux Éphésiens demande de ne pas prendre part aux œuvres des ténèbres : « *plutôt,* elenkhete*-les* » (*Éphésiens* 5:11).
+La lettre aux Éphésiens demande de ne pas prendre part aux œuvres des ténèbres : « *mais plutôt* elenkhete*-les* » (*Éphésiens* 5:11).
 
 ### Un mot de juge
 

@@ -10,9 +10,9 @@
 
 Un voyageur de [[Shomron|Shoməřōn]] rencontre un homme blessé. Il panse ses plaies, le fait monter « *sur son propre* ktēnos » et le conduit à l'auberge (*Luc* 10:34). Le récit ne dit pas si c'est un âne, un mulet ou un cheval.
 
-Le (*ktēnos* / κτῆνος) est la bête qui appartient à quelqu'un. Le nom vient, comme *ktēma*, « le bien », du verbe « acquérir ». ==La bête est d'abord une richesse==, le troupeau que l'on possède. Le grec l'oppose à l'animal sauvage. Dans la langue tardive, c'est surtout la bête de somme ou la monture : on en prépare pour emmener [[Shaʾul-de-Tarsos|Shāʾūl]] jusqu'au gouverneur [[Felix|Fēlix]] (*Actes* 23:24).
+Le (*ktēnos* / κτῆνος) est la bête qui appartient à quelqu'un. Le nom vient, comme *ktēma*, « le bien », du verbe « acquérir ». ==La bête est d'abord une richesse==, le troupeau que l'on possède. Le grec l'oppose à l'animal sauvage. Dans la langue tardive, c'est surtout la bête de somme ou la monture : deux centurions doivent en préparer pour emmener [[Shaʾul-de-Tarsos|Shāʾūl]] jusqu'au gouverneur [[Felix|Fēlix]] (*Actes* 23:24).
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*bəhémāh* / בְּהֵמָה | *ktēnos* / κτῆνος), l'animal : 140 fois sur 185 emplois comparés. [[Shaʾul-de-Tarsos|Shāʾūl]] range les vivants à peu près comme le récit des commencements : « *autre est la* **bāsāř** *des* ktēnōn, *autre la* **bāsāř** *des oiseaux, autre celle des poissons* » (*1 Corinthiens* 15:39).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*bəhémāh* / בְּהֵמָה | *ktēnos* / κτῆνος), l'animal : 140 fois sur 185 emplois comparés. C'est l'un des groupes de vivants que [[Shaʾul-de-Tarsos|Shāʾūl]] distingue, à côté des hommes : « *autre est la* **bāsāř** *des* ktēnōn, *autre la* **bāsāř** *des oiseaux, autre celle des poissons* » (*1 Corinthiens* 15:39).
 
 ## D'où nous le savons
 

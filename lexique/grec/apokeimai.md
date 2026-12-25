@@ -10,7 +10,7 @@ De l'argent est rangé dans la maison, pour plus tard. Il est là, on n'y touche
 
 Un serviteur rend à son maître la somme reçue : « *voici ta mine, que je gardais* apokeimenēn *dans un linge* » (*Luc* 19:20). La mine est une somme d'argent, et il n'en a rien fait.
 
-Ce qui est en réserve peut être promis à quelqu'un. C'est l'espérance « apokeimenēn *pour vous dans les* **shāmayim** » (*Colossiens* 1:5). C'est aussi la couronne de la **tsədāqāh**, au bout de la course : « *désormais elle* apokeitai *pour moi* » (*2 Timothée* 4:8).
+Ce qui est en réserve peut être promis à quelqu'un. C'est l'espérance « apokeimenēn *pour vous dans les* **shāmayim** » (*Colossiens* 1:5). C'est aussi, au bout de la course : « *désormais* apokeitai *pour moi la couronne de la* **tsədāqāh** » (*2 Timothée* 4:8).
 
 La lettre aux Hébreux emploie le même mot pour la mort. Il « apokeitai *aux hommes de mourir une seule fois* » (*Hébreux* 9:27).
 

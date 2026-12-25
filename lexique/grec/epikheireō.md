@@ -11,9 +11,9 @@
 
 On tend la main vers le plat, vers l'ouvrage, vers l'ennemi. Le verbe (*epikheireō* / ἐπιχειρέω) contient *kheir*, « la main » : c'est ==mettre la main à quelque chose==. Les Grecs le disent d'un repas qu'on attaque, d'une évasion qu'on tente, d'un homme qu'on agresse.
 
-Il dit qu'on s'y met, pas qu'on réussit. À [[Yerushalayim|Yəřūshālayim]], des hommes « epekheiroun *de tuer* » [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 9:29) ; les frères l'apprennent et le font partir. Des *Yəhūdīm* qui chassent les mauvais esprits « epekheirēsan » de le faire au nom de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 19:13), et l'affaire tourne mal pour eux.
+Il dit qu'on s'y met, pas qu'on réussit. À [[Yerushalayim|Yəřūshālayim]], des hommes « epekheiroun *de tuer* » [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 9:29) ; les frères l'apprennent et le font partir. Des [[Ioudaioi|Yəhūdīm]] qui chassent les mauvais esprits « epekheirēsan » de le faire au nom de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Actes* 19:13), et l'affaire tourne mal pour eux.
 
-*Luc* ouvre son livre avec ce verbe : « *Puisque beaucoup* epekheirēsan *de composer un récit des faits accomplis parmi nous* » (*Luc* 1:1). Trouve-t-il ces récits insuffisants ? Le mot le permet, sans le dire.
+*Luc* ouvre son livre avec ce verbe : « *Puisque beaucoup* epekheirēsan *de composer un récit des faits accomplis parmi nous* » (*Luc* 1:1). Le verbe ne dit pas ce qu'il pense de leur résultat.
 
 ## D'où nous le savons
 

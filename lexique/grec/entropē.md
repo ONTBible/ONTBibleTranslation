@@ -10,7 +10,7 @@
 
 Des membres d'une même communauté se font des procès devant des juges du dehors. [[Shaʾul-de-Tarsos|Shāʾūl]] leur écrit : « *C'est pour votre* entropēn *que je le dis. N'y a-t-il donc parmi vous aucun sage* […] *?* » (*1 Corinthiens* 6:5). L'(*entropē* / ἐντροπή) est ici la honte.
 
-Le mot n'était pas toujours aussi rude. Il vient d'*entrepō*, « se tourner vers », et chez les Grecs il pouvait dire le respect qu'on a pour quelqu'un, ou la pudeur. Une personne qui en est capable ==se voit avec les yeux d'un autre==.
+Le mot n'était pas toujours aussi rude. Il vient d'*entrepō*, « se tourner vers », et chez les Grecs il pouvait dire le respect qu'on a pour quelqu'un, ou la pudeur.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] n'emploie ce nom que deux fois, dans la même lettre et avec la même tournure. La seconde, c'est au sujet de la résurrection des morts, que certains contestent : « *quelques-uns ont une ignorance* d'**ʾĔlohīm** *; c'est pour votre* entropēn *que je parle* » (*1 Corinthiens* 15:34).
 

@@ -16,11 +16,11 @@ Le grec a deux verbes courants pour « vouloir » : *thelō* et (*boulomai* / 
 
 ### Demander avec égards
 
-« Si tu veux », *ei boulei*, est en grec une formule polie. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie avec elle : « *Père*, ei boulei, *écarte de moi cette coupe* » (*Luc* 22:42). [[Pilatos]] s'en sert aussi quand il laisse le choix : « boulesthe *donc que je vous relâche le roi des* Yəhūdīm ? » (*Jean* 18:39).
+« Si tu veux », *ei boulei*, est en grec une formule polie. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie avec elle : « *Père*, ei boulei, *écarte de moi cette coupe* » (*Luc* 22:42). [[Pilatos]] emploie le même verbe quand il laisse le choix à la foule : « boulesthe *donc que je vous relâche le roi des* [[Ioudaioi|Yəhūdīm]] ? » (*Jean* 18:39).
 
 ### Sous le grec, l'hébreu
 
-La Septante est la traduction grecque de la Bible hébraïque. Sur 47 emplois comparés, 15 rendent (*ḥāféts* / חָפֵץ | *boulomai* / βούλομαι), « prendre plaisir à ». Treize rendent *ʾāvāh*, « consentir ». L'hébreu distingue ainsi l'envie et l'accord. *Deutéronome* 25:7 a les deux, pour un homme qui ne veut pas épouser la veuve de son frère.
+La Septante est la traduction grecque de la Bible hébraïque. Sur 47 emplois comparés, 15 rendent (*ḥāféts* / חָפֵץ | *boulomai* / βούλομαι), « prendre plaisir à ». Treize rendent *ʾāvāh*, « consentir ». *Deutéronome* 25:7 a les deux, pour un homme qui ne veut pas épouser la veuve de son frère.
 
 ### Selon ce qu'elle veut
 

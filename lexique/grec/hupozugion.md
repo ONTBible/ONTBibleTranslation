@@ -15,7 +15,7 @@ Une bête qui passe sous le joug : (*hupozugion* / ὑποζύγιον) vient de
 
 La Septante, la traduction grecque de la Bible hébraïque, va dans ce sens : sur 8 emplois comparés, 8 ont (*ḥămōř* / חֲמוֹר | *hupozugion* / ὑποζύγιον), l'âne.
 
-Un **nāvīʾ** avait annoncé un roi qui vient, doux, monté « *sur une ânesse, et sur un ânon, petit d'un* hupozugiou » (*Matthieu* 21:5). L'hébreu de *Zacharie* 9:9 dit : petit d'ânesses. Le mot grec, lui, rappelle le joug et le travail.
+Un **nāvīʾ** avait annoncé un roi qui vient, doux, monté « *sur un âne, et sur un ânon, petit d'un* hupozugiou » (*Matthieu* 21:5). L'hébreu de *Zacharie* 9:9 dit : petit d'ânesses. Le mot grec, lui, rappelle le joug et le travail.
 
 L'autre emploi est l'ânesse de [[Bilʿam|Bilʿām]], « *un* hupozugion *sans voix, qui parla avec une voix d'homme* » et arrêta la folie du **nāvīʾ** (*2 Pierre* 2:16).
 

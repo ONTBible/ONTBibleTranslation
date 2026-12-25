@@ -12,7 +12,7 @@
 
 Un fleuve en crue arrache et emporte. Un pillard traîne derrière lui ce qu'il a pris. (*katasurō* / κατασύρω) dit cette force qui tire sans demander l'avis de personne.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour un homme en route vers le magistrat avec son adversaire. Tant qu'ils marchent, il peut encore se libérer de lui. Après, c'est trop tard : « *de peur qu'il ne te traîne devant le juge, et que le juge ne te livre à l'huissier, et que l'huissier ne te jette en prison* » (*Luc* 12:58). ==Au début de la phrase, l'homme marche ; ensuite, on le traîne, on le livre, on le jette.==
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour un homme en route vers le magistrat avec son adversaire. Tant qu'ils marchent, il peut encore se libérer de lui. Il doit y travailler, « *de peur qu'il ne te traîne devant le juge, et que le juge ne te livre à l'huissier, et que l'huissier ne te jette en prison* » (*Luc* 12:58).
 
 ## D'où nous le savons
 

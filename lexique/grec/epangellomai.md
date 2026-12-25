@@ -18,7 +18,7 @@ Le grec avait un autre verbe pour la promesse faite à qui la demande. Celui-ci 
 
 Le plus souvent, c'est **ʾĔlohīm** qui promet. [[ʾAvraham|ʾAvřāhām]] n'a pas de quoi poser le pied dans le pays, et **ʾĔlohīm** « epēngeilato *de le lui donner en possession, et à sa* **zèřaʿ** *après lui, alors qu'il n'avait pas d'enfant* » (*Actes* 7:5).
 
-La lettre aux Hébreux en fait presque un titre. [[Sarah|Sāřāh]] « *tint pour digne de confiance celui qui avait promis* » (*Hébreux* 11:11) ; le grec le dit d'un seul mot, *ton epangeilamenon*.
+La lettre aux Hébreux en fait presque un titre. À propos de l'enfant de [[ʾAvraham|ʾAvřāhām]] et de [[Sarah|Sāřāh]], on lit : « *tint pour digne de confiance celui qui avait promis* » (*Hébreux* 11:11). « Celui qui avait promis » tient en un seul mot, après l'article : *ton epangeilamenon*. Selon la lecture du grec, c'est [[ʾAvraham|ʾAvřāhām]] ou [[Sarah|Sāřāh]] qui fait ici confiance.
 
 ### Se dire quelque chose
 

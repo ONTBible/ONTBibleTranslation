@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Le verbe *apotrepō* veut dire détourner : repousser un coup, dissuader un homme. Tourné vers soi, (*apotrepomai* / ἀποτρέπομαι), c'est se détourner, éviter.
+Le verbe *apotrepō* veut dire détourner : repousser un coup, dissuader un homme. Tourné vers soi (*apotrepomai* / ἀποτρέπομαι), il dit qu'on se détourne, qu'on évite.
 
-[[Timoteos|Timotheos]] reçoit cet ordre en trois mots, après une longue liste de gens sans amour. Ils gardent l'apparence du respect envers **ʾĔlohīm**, mais ils en ont renié la force : « *et de ceux-là, détourne-toi* » (*2 Timothée* 3:5).
+[[Timoteos|Timotheos]] reçoit cet ordre en trois mots, après une longue liste : des hommes qui aiment leur personne, l'argent, le plaisir. Ils gardent l'apparence du respect envers **ʾĔlohīm**, mais ils en ont renié la force : « *et de ceux-là, détourne-toi* » (*2 Timothée* 3:5).
 
 ## D'où nous le savons
 

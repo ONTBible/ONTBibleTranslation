@@ -19,9 +19,9 @@ Près de la moitié de ses emplois, 21 sur 45, sont dans l'*Apocalypse*. Celui q
 
 ### Personne comme toi
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est presque toujours (*kəmō* / כְּמוֹ | *homoios* / ὅμοιος), « comme » : 25 emplois comparés sur 31. **ʾĔlohīm** dit ainsi à [[Shelomoh|Shəlomoh]] qu'avant lui il n'y a eu personne « comme toi », *kāmōkhā* (*1 Rois* 3:12).
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est le plus souvent (*kəmō* / כְּמוֹ | *homoios* / ὅμοιος), « comme » : 25 emplois comparés sur 31. **ʾĔlohīm** dit ainsi à [[Shelomoh|Shəlomoh]] qu'avant lui il n'y a eu personne « comme toi », *kāmōkhā* (*1 Rois* 3:12).
 
-Une lettre tourne ce mot vers ce qui n'est pas encore visible : « *nous lui serons* homoioi, *parce que nous le verrons tel qu'il est* » (*1 Jean* 3:2).
+La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] parle de ce qui n'est pas encore visible : « *nous lui serons* homoioi, *parce que nous le verrons tel qu'il est* » (*1 Jean* 3:2).
 
 ## D'où nous le savons
 

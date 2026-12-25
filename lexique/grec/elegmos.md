@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-« *Toute écriture est soufflée par* **ʾĔlohīm** *et utile pour l'enseignement, pour l'*elegmon, *pour redresser, pour l'éducation dans la* **tsədāqāh** » (*2 Timothée* 3:16). Entre apprendre et redresser, il y a donc une étape : l'(*elegmos* / ἐλεγμός), ==le moment où l'on montre à quelqu'un ce qui est faux==.
+« *Toute écriture est soufflée par* **ʾĔlohīm** *et utile pour l'enseignement, pour l'*elegmon, *pour redresser, pour l'éducation dans la* **tsədāqāh** » (*2 Timothée* 3:16). Entre apprendre et redresser, il y a donc une étape : l'(*elegmos* / ἐλεγμός), ==montrer à quelqu'un ce qui est faux==.
 
 Le nom vient du verbe *elenkhō*, « mettre à l'épreuve, montrer la faute ». La Septante, la traduction grecque de la Bible hébraïque, s'en sert dans les Psaumes pour *tōkhāḥōth*, « les réprimandes » (*Psaumes* 39:12 (39:11)).
 

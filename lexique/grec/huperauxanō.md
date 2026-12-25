@@ -28,4 +28,4 @@ huperauxanō · huperauxanei
 
 G5232 · ὑπεραυξάνω
 Nature : verbe
-Thème : bêtes et plantes
+Thème : taille et qualité

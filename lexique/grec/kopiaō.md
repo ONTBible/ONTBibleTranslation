@@ -10,7 +10,7 @@
 
 Des pêcheurs sont revenus les filets vides : « *toute la nuit* kopiasantes, *nous n'avons rien pris* » (*Luc* 5:5). Le verbe (*kopiaō* / κοπιάω) dit ==à la fois l'effort et la fatigue qu'il laisse==. Le français doit choisir entre « travailler dur » et « être fatigué ».
 
-Parfois, seule la fatigue est là. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « kekopiakōs *de la marche* », s'assoit au bord d'une source vers la sixième heure (*Jean* 4:6). C'est lui aussi qui appelle « *vous tous qui* kopiōntes *et portez un fardeau* » (*Matthieu* 11:28). Et les fleurs des champs, dit-il, « *ne* kopiōsin *pas et ne filent pas* » (*Matthieu* 6:28).
+Parfois, seule la fatigue est là. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « kekopiakōs *de la marche* », s'assoit au bord d'une source vers la sixième heure (*Jean* 4:6). C'est lui aussi qui appelle « *vous tous qui* kopiōntes *et êtes chargés* » (*Matthieu* 11:28). Et les fleurs des champs, dit-il, « *ne* kopiōsin *pas et ne filent pas* » (*Matthieu* 6:28).
 
 ### Des mains qui servent
 

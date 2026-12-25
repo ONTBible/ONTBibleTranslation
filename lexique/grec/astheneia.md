@@ -21,7 +21,7 @@ Le français choisit entre « maladie » et « faiblesse ». Le grec n'a pas
 
 ### S'en vanter
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le mot pour lui-même. Il a demandé trois fois d'être débarrassé d'un mal, et il rapporte la réponse : « *Ma faveur te suffit, car la puissance s'accomplit dans l'*astheneia » (*2 Corinthiens* 12:9). Il en conclut qu'il se vantera plutôt de ses *astheneiai*. Il ne dit pas clairement si ce mal est une maladie.
+[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le mot pour lui-même. Il a demandé trois fois d'être débarrassé d'un mal, et il rapporte la réponse du Seigneur : « *Ma faveur te suffit, car la puissance s'accomplit dans l'*astheneia » (*2 Corinthiens* 12:9). Il en conclut qu'il se vantera plutôt de ses *astheneiai*. Il ne dit pas clairement si ce mal est une maladie.
 
 ## D'où nous le savons
 

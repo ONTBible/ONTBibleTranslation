@@ -14,13 +14,13 @@ La Septante, la traduction grecque de la Bible hébraïque, le pose chaque fois 
 
 ### Le mont
 
-Huit emplois sur douze nomment un lieu, le « mont des Oliviers », près de [[Yerushalayim|Yəřūshālayim]]. [[Dawid|Dāwid]] monte en pleurant « *la montée des Oliviers* » (*2 Samuel* 15:30). C'est dans la descente de ce mont que les disciples acclament [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 19:37).
+Huit emplois sur douze nomment un lieu, le « mont des Oliviers », près de [[Yerushalayim|Yəřūshālayim]]. [[Dawid|Dāwid]] monte en pleurant « *la montée des Oliviers* » (*2 Samuel* 15:30). À la descente de ce mont, quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] approche, les disciples se mettent à louer **ʾĔlohīm** à grande voix (*Luc* 19:37).
 
 ### L'arbre greffé
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle à quelqu'un des **gōyim** comme à un rameau sauvage, greffé parmi les branches : il a maintenant part « *à la racine, à la graisse de l'*elaia » (*Romains* 11:17). Les branches naturelles sont celles d'[[Yisraʾel|Yisřāʾél]]. ==C'est la racine qui nourrit la greffe.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle à quelqu'un des **gōyim** comme à un rameau sauvage, greffé parmi les branches : il a maintenant part « *à la racine, à la graisse de l'*elaia » (*Romains* 11:17). Les branches naturelles sont celles d'[[Yisraʾel|Yisřāʾél]]. ==Ce n'est pas lui qui porte la racine, c'est la racine qui le porte== (*Romains* 11:18).
 
-Deux *elaiai* se dressent aussi devant le Seigneur de l'**ʾèřèts**, en compagnie de deux porte-lampes (*Apocalypse* 11:4). [[Zekharyah-le-naviʾ|Zəkhařyāh]] avait vu deux oliviers de part et d'autre d'un porte-lampes d'or (*Zacharie* 4:3).
+Dans l'*Apocalypse*, deux témoins sont appelés « *les deux* elaiai *et les deux porte-lampes* » qui se tiennent devant le Seigneur de l'**ʾèřèts** (*Apocalypse* 11:4). [[Zekharyah-le-naviʾ|Zəkhařyāh]] avait vu deux oliviers de part et d'autre d'un porte-lampes d'or (*Zacharie* 4:3).
 
 ## D'où nous le savons
 

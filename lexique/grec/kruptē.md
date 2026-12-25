@@ -11,7 +11,7 @@
 
 Une pièce voûtée, une cave : la (*kruptē* / κρύπτη) est un lieu où les choses sont hors de vue. Le mot est tiré de *kruptos*, « caché », et le français en a fait « crypte ».
 
-« *Personne n'allume une lampe pour la mettre dans une* kruptēn *ou sous le boisseau, mais sur le porte-lampe, pour que ceux qui entrent voient la clarté* » (*Luc* 11:33). Certaines éditions du texte grec lisent ici *krupton*, « un endroit caché ». L'image change peu : la lampe brûle, et personne ne la voit.
+« *Personne n'allume une lampe pour la mettre dans une* kruptēn *ou sous le boisseau, mais sur le porte-lampe, pour que ceux qui entrent voient la clarté* » (*Luc* 11:33). Certaines éditions du texte grec lisent ici *krupton*, « un endroit caché ». L'image change peu.
 
 ## D'où nous le savons
 

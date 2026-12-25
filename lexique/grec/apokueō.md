@@ -12,7 +12,7 @@ Une grossesse arrive à son terme, et l'enfant sort. (*apokueō* / ἀποκυέ
 
 [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'emploie deux fois, à trois versets d'écart. D'abord pour une suite de naissances : « *le désir, ayant conçu, enfante la* **ḥattāʾth**, *et la* **ḥattāʾth**, *arrivée à son terme,* apokuei *la mort* » (*Jacques* 1:15).
 
-Puis pour **ʾĔlohīm**, que la lettre vient d'appeler père : « *l'ayant voulu, il nous a* apekuēsen *par une parole de vérité, pour que nous soyons comme les prémices de ses créatures* » (*Jacques* 1:18). Les prémices sont les premiers fruits de la récolte. ==Le verbe de la femme qui accouche a ici pour sujet un père.== D'un côté naît la mort, de l'autre « nous ».
+Puis pour **ʾĔlohīm**, que la lettre vient d'appeler père : « *l'ayant voulu, il nous a* apekuēsen *par une parole de vérité, pour que nous soyons comme les prémices de ses créatures* » (*Jacques* 1:18). Les prémices sont les premiers fruits de la récolte. ==Le verbe de la femme qui accouche a ici pour sujet un père.==
 
 ## D'où nous le savons
 

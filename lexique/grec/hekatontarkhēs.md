@@ -21,9 +21,9 @@ La Septante, la traduction grecque de la Bible hébraïque, a déjà ce titre. A
 
 Treize emplois sur dix-sept sont dans les *Actes*. [[Kornelios|Kornēlios]] y est « hekatontarkhēs *de la cohorte appelée Italique* » (*Actes* 10:1), à [[Kaisareia-au-bord-de-la-mer|Kaisareia]]. Un autre apprend que [[Shaʾul-de-Tarsos|Shāʾūl]], qu'on allait fouetter, est citoyen romain, et il va avertir son supérieur (*Actes* 22:26). Un autre encore l'emmène en Italie. Quand le navire se brise et que les soldats veulent tuer les prisonniers, « l'hekatontarkhēs, *voulant sauver* [[Shaʾul-de-Tarsos|Shāʾūl]], *les empêcha* » (*Actes* 27:43).
 
-### Sous un toit, puis devant une mort
+### Sous un toit, puis à la croix
 
-Chez [[Loukas|Lūqās]], l'un d'eux envoie dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *je ne suis pas digne que tu entres sous mon toit* » (*Luc* 7:6). Un autre, en le voyant mourir, rend **kāvōd** à **ʾĔlohīm** et dit : « *Réellement, cet homme était* **tsaddīq** » (*Luc* 23:47).
+Chez [[Loukas|Lūqās]], l'un d'eux envoie dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *je ne suis pas digne que tu entres sous mon toit* » (*Luc* 7:6). À la croix, un *hekatontarkhēs* voit ce qui vient d'arriver. Il rend **kāvōd** à **ʾĔlohīm** et dit : « *Réellement, cet homme était* **tsaddīq** » (*Luc* 23:47).
 
 ## D'où nous le savons
 

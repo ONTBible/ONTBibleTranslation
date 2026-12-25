@@ -22,7 +22,7 @@ L'hébreu a deux mots principaux sous le grec de la Septante, la traduction de l
 
 ### Ce qui sèche
 
-C'est le *ḥātsīř* qui a donné l'image la plus connue. « *Tout* **bāsāř** *est du* ḥātsīř » (*Ésaïe* 40:6). La lettre de [[Kefaʾ|Kéfāʾ]] cite ce passage : « *Tout* **bāsāř** *est comme le* khortos […] *le* khortos *a séché, et la fleur est tombée* » (*1 Pierre* 1:24).
+C'est le *ḥātsīř* qu'on lit chez [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Tout* **bāsāř** *est du* ḥātsīř » (*Ésaïe* 40:6). La lettre de [[Kefaʾ|Kéfāʾ]] cite ce passage : « *Tout* **bāsāř** *est comme le* khortos […] *le* khortos *a séché, et la fleur est tombée* » (*1 Pierre* 1:24).
 
 Ailleurs, l'herbe des champs est là aujourd'hui, et demain elle est jetée au four. **ʾĔlohīm** l'habille pourtant (*Matthieu* 6:30).
 

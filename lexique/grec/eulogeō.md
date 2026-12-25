@@ -14,7 +14,7 @@ Pour un Grec, (*eulogeō* / εὐλογέω), c'est parler en bien de quelqu'un 
 
 ### Le verbe hébreu qui l'a rempli
 
-La Septante, la traduction grecque de la Bible hébraïque, l'a pris pour (*bāřakh* / בָּרַךְ | *eulogeō* / εὐλογέω) : 180 emplois comparés sur 190. Or *bāřakh* fait davantage qu'un éloge. Quand **ʾĔlohīm** le dit à quelqu'un, il lui donne de quoi vivre et porter du fruit. ==Le verbe grec a gardé la forme d'un compliment et reçu le poids d'un don.==
+La Septante, la traduction grecque de la Bible hébraïque, l'a pris pour (*bāřakh* / בָּרַךְ | *eulogeō* / εὐλογέω) : 180 emplois comparés sur 190. Or *bāřakh* fait davantage qu'un éloge. Quand **ʾĔlohīm** le dit à quelqu'un, il le fait prospérer. ==Le verbe grec a gardé la forme d'un compliment et reçu le poids d'un don.==
 
 ### Dans trois directions
 
@@ -22,7 +22,7 @@ Il descend. **ʾĔlohīm** a envoyé son serviteur « eulogounta *vous, en dét
 
 Il monte aussi. La bouche de [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] s'ouvre, et il parle « eulogōn **ʾĔlohīm** » (*Luc* 1:64). Devant cinq pains et deux poissons, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lève les yeux vers le **shāmayim**, puis « eulogēsen, *et, ayant rompu les pains, il les donna aux disciples* » (*Matthieu* 14:19).
 
-Il va enfin d'une personne à l'autre. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] crie à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « eulogēmenē *es-tu parmi les* **nāshīm** » (*Luc* 1:42). Et [[Shaʾul-de-Tarsos|Shāʾūl]] étend la chose à ceux qui font du mal : « eulogeite *ceux qui vous poursuivent,* eulogeite *et ne maudissez pas* » (*Romains* 12:14).
+Il va enfin d'une personne à l'autre. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] crie à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « eulogēmenē *es-tu parmi les* **nāshīm** » (*Luc* 1:42). Et [[Shaʾul-de-Tarsos|Shāʾūl]] étend la chose à ceux qui font du mal : « eulogeite *ceux qui persécutent,* eulogeite *et ne maudissez pas* » (*Romains* 12:14).
 
 ## D'où nous le savons
 

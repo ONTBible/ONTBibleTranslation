@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Une chose est (*didaktos* / διδακτός) quand elle peut s'enseigner, ou quand elle a été enseignée. Un poète grec l'oppose à ce qui ne se dit pas. Une personne aussi peut être *didaktos* : elle a reçu une instruction, et l'on précise volontiers de qui.
+Une chose est (*didaktos* / διδακτός) quand elle peut s'enseigner, ou quand elle a été enseignée. Un auteur grec oppose ces choses-là à celles qui ne se disent pas. Une personne aussi peut être *didaktos* : elle a reçu une instruction, et l'on précise volontiers de qui.
 
-C'est ce « de qui » qui compte dans les trois emplois d'ici. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite les **nəvīʾīm** : « *Et ils seront tous* didaktoi d'**ʾĔlohīm** » (*Jean* 6:45). L'hébreu d'*Ésaïe* 54:13 parle à une ville de ses fils, qui seront *limmūdé* **YHWH** (לִמּוּדֵי יְהוָה). Un *limmūd* est un disciple. ==Le grec dit un enseignement reçu ; l'hébreu dit une appartenance.==
+C'est ce « de qui » qui compte dans les trois emplois d'ici. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite les **nəvīʾīm** : « *Et ils seront tous* didaktoi d'**ʾĔlohīm** » (*Jean* 6:45). L'hébreu d'*Ésaïe* 54:13 parle à une ville de ses fils, qui seront *limmūdé* **YHWH** (לִמּוּדֵי יְהוָה). Un *limmūd* est un disciple. ==Le grec dit qu'ils ont été enseignés ; l'hébreu les nomme disciples.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] applique le mot à des paroles. Il écrit : « *nous en parlons, non en paroles* didaktoi *d'une sagesse humaine, mais en* didaktoi *de la* **Řūaḥ** » (*1 Corinthiens* 2:13).
+[[Shaʾul-de-Tarsos|Shāʾūl]] applique le mot à des paroles. Il écrit : « *nous en parlons, non en paroles* didaktois *d'une sagesse humaine, mais en* didaktois *de la* **Řūaḥ** » (*1 Corinthiens* 2:13).
 
 ## D'où nous le savons
 

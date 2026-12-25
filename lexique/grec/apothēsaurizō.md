@@ -14,7 +14,7 @@ Mettre de côté, en réserve, pour plus tard : (*apothēsaurizō* / ἀποθη
 
 Le mot ne paraît qu'une fois, à propos des riches. [[Timoteos|Timotheos]] doit leur dire de donner volontiers et de partager, « *amassant pour eux-mêmes un beau fondement pour l'avenir* » (*1 Timothée* 6:19).
 
-L'image est double, et un peu étrange : on amasse d'ordinaire des pièces, et l'on pose un fondement. Ici, ce qui s'amasse est ==ce qu'on a donné==.
+Deux images se croisent : on amasse un trésor, on pose un fondement. Au verset d'avant, la richesse qu'il leur demande est faite de « *belles œuvres* ».
 
 ## D'où nous le savons
 

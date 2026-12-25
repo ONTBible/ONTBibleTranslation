@@ -11,9 +11,9 @@
 
 L'(*himatismos* / ἱματισμός) est l'habillement : non une pièce, mais ce qu'on a sur soi, ou ce qu'on possède en étoffes. Il vient du verbe *himatizō*, « vêtir ».
 
-Plusieurs emplois sentent le luxe. Les gens « *dans un* himatismos *éclatant et dans les délices* » vivent dans les maisons des rois (*Luc* 7:25). [[Shaʾul-de-Tarsos|Shāʾūl]] le met à côté des métaux précieux : « *Je n'ai désiré l'argent, ni l'or, ni* l'himatismos *de personne* » (*Actes* 20:33).
+Plusieurs emplois sentent le luxe. Les gens « *dans un* himatismō *éclatant et dans les délices* » vivent dans les maisons des rois (*Luc* 7:25). [[Shaʾul-de-Tarsos|Shāʾūl]] le met à côté des métaux précieux : « *Je n'ai désiré l'argent, ni l'or, ni* l'himatismou *de personne* » (*Actes* 20:33).
 
-Des soldats ont mis [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au poteau. Ils ont partagé ses vêtements, et décident de tirer sa tunique au sort. *Jean* 19:24 cite alors un psaume : « *Ils se sont partagé mes* himatia, *et sur mon* himatismos *ils ont jeté le sort* ». L'hébreu a deux mots, lui aussi : *bègèd*, le vêtement, puis *ləvūsh*, l'habit (*Psaumes* 22:19 (22:18)). Dans le psaume, les deux lignes se répondent. *Jean* raconte deux gestes : quatre parts, puis une tunique sans couture qu'on ne veut pas déchirer.
+Des soldats ont mis [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] au poteau. Ils ont partagé ses vêtements, et décident de tirer sa tunique au sort. *Jean* 19:24 cite alors un psaume : « *Ils se sont partagé mes* himatia, *et sur mon* himatismon *ils ont jeté le sort* ». L'hébreu a deux mots, lui aussi : *bègèd*, le vêtement, puis *ləvūsh*, l'habit (*Psaumes* 22:19 (22:18)). Dans le psaume, les deux lignes se répondent. *Jean* raconte deux gestes : quatre parts, puis une tunique sans couture qu'on ne veut pas déchirer.
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 De grandes ailes tournent au-dessus d'un corps mort. « *Là où est le cadavre, là se rassembleront les* aetoi » (*Matthieu* 24:28).
 
-(*aetos* / ἀετός) est l'aigle. Pour les Grecs, c'est l'oiseau de Zeus, celui des présages ; pour les armées de [[Rome|Rōmē]], une enseigne. Mais quand il est question de charogne, comme ici, on entend plutôt le vautour.
+(*aetos* / ἀετός) est l'aigle. Pour les Grecs, c'est l'oiseau de [[Zeus]], celui des présages ; pour les armées de [[Rome|Rōmē]], une enseigne. Mais quand il est question de charogne, comme ici, on entend plutôt le vautour.
 
 L'hébreu ne fait pas la différence. Dans la Septante, la traduction grecque de la Bible hébraïque, *aetos* rend toujours (*nèshèř* / נֶשֶׁר | *aetos* / ἀετός), 22 fois sur 22 emplois comparés. ==Le même oiseau porte et dévore.== **YHWH** a porté son peuple « *sur des ailes de* nəshāřīm » (*Exode* 19:4). Mais en *Job* 39, on lit de lui : « *où sont les tués, il est là* » (*Job* 39:30).
 

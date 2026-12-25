@@ -8,7 +8,7 @@
 
 ==Dire d'avance le mal que l'on fera== : c'est l'(*apeilē* / ἀπειλή), la menace. Les Grecs l'ont dit aussi de l'orage qui vient.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], avant la route de [[Dammeseq|Dammèsèq]], « *respirait encore l'*apeilēs *et le meurtre contre les disciples du Seigneur* » (*Actes* 9:1). Le mot est là comme un souffle. Un peu plus tôt, les disciples menacés avaient prié : « *Seigneur, regarde leurs* apeilas, *et donne à tes serviteurs de dire ta parole avec toute assurance* » (*Actes* 4:29). Ils ne demandent pas qu'elles cessent.
+[[Shaʾul-de-Tarsos|Shāʾūl]], avant la route de [[Dammeseq|Dammèsèq]], « *respirait encore l'*apeilēs *et le meurtre contre les disciples du Seigneur* » (*Actes* 9:1). Plus tôt dans le livre, les disciples menacés avaient prié : « *Seigneur, regarde leurs* apeilas, *et donne à tes serviteurs de dire ta parole avec toute assurance* » (*Actes* 4:29). Ils ne demandent pas qu'elles cessent.
 
 Aux maîtres d'esclaves, la lettre aux Éphésiens demande de laisser là l'*apeilē*, car le Seigneur des uns et des autres est dans les **shāmayim** (*Éphésiens* 6:9).
 

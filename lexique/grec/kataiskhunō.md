@@ -12,9 +12,9 @@
 
 ### Faire perdre la face
 
-Un chef de synagogue reproche une guérison faite le jour du shabbāth. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond, et « *tous ses adversaires* katēskhunonto » (*Luc* 13:17). Le verbe (*kataiskhunō* / καταισχύνω) vient de *aiskhunē*, la honte. Il met quelqu'un dans la honte, ou il abîme ce qu'il avait d'honneur.
+Un chef de synagogue reproche une guérison faite le jour du shabbāth. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond, et « *tous ses adversaires* katēskhunonto » (*Luc* 13:17). Le verbe (*kataiskhunō* / καταισχύνω) est de la famille d'*aiskhunē*, la honte. Il met quelqu'un dans la honte, ou il abîme ce qu'il avait d'honneur.
 
-À Corinthe, ceux qui mangent sans attendre « kataiskhunete *ceux qui n'ont rien* » (*1 Corinthiens* 11:22). Ailleurs, c'est l'ordre du monde qui est retourné : **ʾĔlohīm** a choisi ce qui est fou aux yeux du monde « *pour* kataiskhunē *les sages* » (*1 Corinthiens* 1:27).
+À Corinthe, ceux qui mangent sans attendre « kataiskhunete *ceux qui n'ont rien* » (*1 Corinthiens* 11:22). Ailleurs, c'est l'ordre du monde qui est retourné : **ʾĔlohīm** a choisi ce que le monde a de fou « *pour* kataiskhunē *les sages* » (*1 Corinthiens* 1:27).
 
 ### L'espoir déçu
 

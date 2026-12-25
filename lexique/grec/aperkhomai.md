@@ -23,7 +23,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 145 emplois ont
 
 L'hébreu dit « aller derrière » pour « suivre », et le grec de [[Markos|Mařqūs]] garde cette tournure. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] laissent leur père dans la barque avec les ouvriers, et « apēlthon *derrière lui* » (*Marc* 1:20).
 
-Un autre jour, beaucoup de disciples font le contraire : « apēlthon *en arrière, et ils ne marchaient plus avec lui* » (*Jean* 6:66). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande aux Douze s'ils veulent partir aussi. [[Kefaʾ|Kéfāʾ]] répond avec le même verbe : « *Seigneur, vers qui* apeleusometha *?* » (*Jean* 6:68).
+Un autre jour, beaucoup de disciples font le contraire : « apēlthon *en arrière, et ils ne marchaient plus avec lui* » (*Jean* 6:66). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande aux Douze s'ils veulent partir aussi. [[Kefaʾ|Kéfāʾ]] répond avec *aperkhomai* : « *Seigneur, vers qui* apeleusometha *?* » (*Jean* 6:68).
 
 ### Ce qui s'en va aussi
 

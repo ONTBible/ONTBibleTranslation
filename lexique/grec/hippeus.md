@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Un homme à cheval, ou derrière des chevaux : l'(*hippeus* / ἱππεύς), de *hippos*, le cheval. Chez les vieux poètes grecs, il combat depuis un char. C'est aussi le cavalier. Dans plusieurs cités, le mot nomme encore une classe de la société, les « chevaliers ».
+Un homme à cheval, ou derrière des chevaux : l'(*hippeus* / ἱππεύς), de *hippos*, le cheval. Les Grecs le disaient de celui qui combat sur un char, et aussi du cavalier. Dans plusieurs cités, le mot nomme encore une classe de la société, les « chevaliers ».
 
 La Septante, la traduction grecque de la Bible hébraïque, le prend 19 fois sur 23 pour (*pāřāsh* / פָּרָשׁ | *hippeus* / ἱππεύς). Ce mot hébreu dit le cavalier, et parfois le cheval lui-même.
 
-Ici, le mot ne sert que dans une seule affaire. Un tribun fait sortir [[Shaʾul-de-Tarsos|Shāʾūl]] de [[Yerushalayim|Yəřūshālayim]] de nuit, avec deux cents soldats et « *soixante-dix* hippeis » (*Actes* 23:23). Le lendemain, les fantassins rentrent à la caserne, « *laissant les* hippeis *s'en aller avec lui* » (*Actes* 23:32). Le reste de la route, jusqu'à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], se fait avec eux.
+Dans les *Actes*, le mot ne sert que pour un seul voyage. Un tribun fait sortir [[Shaʾul-de-Tarsos|Shāʾūl]] de [[Yerushalayim|Yəřūshālayim]] de nuit, avec une escorte de deux cents soldats, « *soixante-dix* hippeis » et deux cents autres hommes (*Actes* 23:23). Le lendemain, les fantassins rentrent à la caserne, « *laissant les* hippeis *s'en aller avec lui* » (*Actes* 23:32). Le reste de la route, jusqu'à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], se fait avec eux.
 
 ## D'où nous le savons
 

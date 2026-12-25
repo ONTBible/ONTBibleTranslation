@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« *S'il s'est endormi, il sera sauvé* », disent les disciples (*Jean* 11:12). Ils croient que [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] se repose. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parlait de sa mort ; « *eux pensaient qu'il parlait de la* koimēsis *du sommeil* » (*Jean* 11:13).
+« *S'il s'est endormi, il sera sauvé* », disent les disciples (*Jean* 11:12). Ils croient que [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] se repose. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parlait de sa mort ; « *eux crurent qu'il parlait de la* koimēseōs *du sommeil* » (*Jean* 11:13).
 
 La (*koimēsis* / κοίμησις) est le fait de se coucher pour dormir, du verbe *koimaomai*. Les Grecs le disaient aussi du sommeil de la mort. Le mot a donc les deux sens. Le verset, son seul emploi ici, précise « *du sommeil* ».
 

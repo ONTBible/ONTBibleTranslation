@@ -20,7 +20,7 @@ Ne pas se soucier peut aussi être une liberté. « *Tu as été appelé esclav
 
 ### Une fois sans négation
 
-La première lettre de [[Kefaʾ|Kéfāʾ]] affirme, sans négation ni question : jetez sur lui toute votre inquiétude, « *car* autō melei *à votre sujet* » (*1 Pierre* 5:7).
+La première lettre de [[Kefaʾ|Kéfāʾ]] affirme, sans négation ni question : jetez sur **ʾĔlohīm** toute votre inquiétude, « *car* autō melei *à votre sujet* » (*1 Pierre* 5:7).
 
 ## D'où nous le savons
 

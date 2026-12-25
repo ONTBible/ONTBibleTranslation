@@ -12,9 +12,9 @@
 
 À la lance, un homme en bat un autre : son trait est tombé plus loin. *Huper*, « au-delà », et *ballō*, « lancer » : (*huperballō* / ὑπερβάλλω), c'est dépasser la marque. Le mot sert aussi pour la course, quand on double quelqu'un, puis pour tout ce qui passe la limite.
 
-Dans ces textes, l'image du lancer s'est effacée. Les cinq emplois ont la même forme, « qui dépasse », et qualifient chaque fois une chose qui vient d'**ʾĔlohīm** ou de l'Oint : une **kāvōd**, une faveur, une puissance, une richesse, un amour. Ainsi « *la grandeur* huperballon *de sa puissance envers nous* » (*Éphésiens* 1:19).
+Dans ces textes, l'image du lancer s'est effacée. Les cinq emplois ont la même forme, « qui dépasse ». Ils qualifient une **kāvōd**, une faveur, la grandeur d'une puissance, une richesse, un amour. Ainsi « *la grandeur* huperballon *de sa puissance envers nous* » (*Éphésiens* 1:19).
 
-La même lettre en tire une phrase étrange. Elle souhaite à ses destinataires de « *connaître l'amour de l'Oint,* huperballousa *la connaissance* » (*Éphésiens* 3:19). ==On demande de connaître ce qui passe le connaître.==
+La même lettre en tire une phrase étrange. Elle souhaite à ses destinataires de « *connaître l'amour de l'Oint,* huperballousan *la connaissance* » (*Éphésiens* 3:19). ==On demande de connaître ce qui passe le connaître.==
 
 ## D'où nous le savons
 

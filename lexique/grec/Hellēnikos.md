@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Ce qui est grec : une langue, une armée, une manière de faire. L'adjectif (*Hellēnikos* / Ἑλληνικός) vient de *Hellēn*, « un Grec ».
+Ce qui est grec : une langue, une armée, une manière de faire. L'adjectif (*Hellēnikos* / Ἑλληνικός) vient de [[Hellenes|Hellēn]], « un Grec ».
 
 L'*Apocalypse* l'emploie pour la langue, sans dire le mot « langue ». Le roi de l'abîme porte un nom en hébreu, *Abaddōn*, « *et* en tē Hellēnikē *il a pour nom Apolluōn* » (*Apocalypse* 9:11). Les deux noms sont donnés l'un à côté de l'autre. *Apolluōn* veut dire « celui qui détruit ».
 

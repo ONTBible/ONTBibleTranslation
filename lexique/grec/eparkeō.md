@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Avoir assez de force pour qu'un autre en profite : voilà d'où part (*eparkeō* / ἐπαρκέω). Chez les vieux poètes grecs, on écarte ainsi un malheur de quelqu'un. Puis le verbe veut dire aider, fournir ce qui manque. Il garde aussi le sens de « suffire ».
+Être assez fort pour une chose : voilà d'où part (*eparkeō* / ἐπαρκέω). Chez les vieux poètes grecs, on écarte ainsi un malheur de quelqu'un. Puis le verbe veut dire aider, fournir ce qui manque. Il garde aussi le sens de « suffire ».
 
-Ses trois emplois sont dans la même page, et il s'agit de veuves. Pour être inscrite sur la liste, une veuve doit avoir « *secouru ceux qui étaient dans la détresse* » (*1 Timothée* 5:10). ==Celle qu'on aide a d'abord aidé.==
+Ses trois emplois sont dans la même page, et il s'agit de veuves. Pour être inscrite sur la liste, une veuve doit avoir « *secouru ceux qui étaient dans la détresse* » (*1 Timothée* 5:10).
 
-Le verbe revient deux fois dans une seule phrase. Une femme qui a la confiance et qui a des veuves chez elle, « *qu'elle les* eparkeitō, *et que le* **qāhāl** *n'en porte pas la charge, afin qu'il* eparkesē *à celles qui sont vraiment veuves* » (*1 Timothée* 5:16). La « vraie » veuve, dans cette page, est celle qui est restée seule (*1 Timothée* 5:5).
+Le verbe revient deux fois dans une seule phrase. Si une femme qui fait confiance a des veuves auprès d'elle, « *qu'elle les* eparkeitō, *et que le* **qāhāl** *n'en porte pas la charge, afin qu'il* eparkesē *à celles qui sont vraiment veuves* » (*1 Timothée* 5:16). La « vraie » veuve, dans cette page, est celle qui est restée seule (*1 Timothée* 5:5).
 
 ## D'où nous le savons
 

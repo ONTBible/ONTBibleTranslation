@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Quelqu'un parle d'un ton qui n'admet pas de doute. Il affirme, il soutient, il y revient : (*diabebaioomai* / διαβεβαιόομαι). Le verbe est bâti sur *bebaioō*, « rendre ferme », et le petit mot *dia*, placé devant, le renforce.
+Quelqu'un parle d'un ton qui n'admet pas de doute. Il affirme, il soutient : (*diabebaioomai* / διαβεβαιόομαι). Le verbe est bâti sur *bebaioō*, « rendre ferme », et le petit mot *dia*, placé devant, le renforce.
 
 Les deux emplois se trouvent dans deux lettres voisines, et ils se font face. Dans l'une, des gens veulent enseigner la *Tōřāh*, « *sans comprendre ni ce qu'ils disent, ni ce sur quoi ils* diabebaiountai » (*1 Timothée* 1:7). ==Le ton est ferme, le savoir manque.==
 

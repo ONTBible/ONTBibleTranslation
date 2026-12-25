@@ -13,7 +13,7 @@ Deux hommes, dans ces textes, sont habillés avec ce verbe, et tous deux portent
 
 Le premier est le riche de la parabole. Il « enedidusketo *de pourpre et de lin fin, faisant la fête chaque jour avec éclat* » (*Luc* 16:19). La forme du verbe dit une habitude, et qu'il s'habille lui-même.
 
-Le second la reçoit par moquerie. Les soldats ont [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre les mains : « *Ils l'*endiduskousin *de pourpre et posent autour de sa tête une couronne d'épines qu'ils ont tressée* » (*Marc* 15:17). Ils la lui retirent ensuite, et lui remettent ses propres vêtements (*Marc* 15:20). Là, le texte emploie le verbe simple.
+Le second la reçoit par moquerie. Les soldats ont [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre les mains : « *Ils l'*endiduskousin *de pourpre et lui mettent autour une couronne d'épines qu'ils ont tressée* » (*Marc* 15:17). Ils la lui retirent ensuite, et lui remettent ses propres vêtements (*Marc* 15:20). Là, le texte emploie le verbe simple.
 
 ## D'où nous le savons
 

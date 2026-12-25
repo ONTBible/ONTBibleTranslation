@@ -8,7 +8,7 @@
 
 Devenir vain, tourner à rien : c'est (*mataioomai* / ματαιόομαι), le verbe tiré de *mataios*. [[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit de ceux qui ont connu **ʾĔlohīm** sans lui rendre **kāvōd** ni merci : « *ils* emataiōthēsan *dans leurs raisonnements, et leur* **lév** *sans intelligence s'est enténébré* » (*Romains* 1:21).
 
-La Septante, la traduction grecque de la Bible hébraïque, avait déjà ce verbe pour les pères qui suivent les idoles. L'hébreu y joue sur un seul mot : « *ils allèrent derrière le* hèvèl, *et ils devinrent* hèvèl » (*2 Rois* 17:15). *Hèvèl*, c'est la vanité. ==On finit par ressembler à ce que l'on suit.==
+La Septante, la traduction grecque de la Bible hébraïque, avait déjà ce verbe pour les pères qui suivent les idoles. L'hébreu y joue sur un seul mot : « *ils allèrent derrière le* hèvèl, *et ils devinrent* hèvèl » (*2 Rois* 17:15). *Hèvèl*, c'est la vanité.
 
 ## D'où nous le savons
 

@@ -11,9 +11,9 @@
 
 Les Grecs employaient ce verbe en particulier pour une épouse maltraitée. (*kakoukheomai* / κακουχέομαι), c'est être traité durement, être tenu dans le mal : on y reconnaît *kakos*, mauvais, et *ekhō*, avoir, tenir.
 
-La lettre aux Hébreux l'emploie deux fois. La première, pour des gens d'autrefois qui allaient couverts de peaux de moutons et de chèvres, « *manquant de tout, opprimés,* kakoukhoumenoi » (*Hébreux* 11:37).
+La lettre aux Hébreux l'emploie deux fois. La première, pour des gens d'autrefois qui allaient couverts de peaux de moutons et de chèvres, « *dans le manque, opprimés,* kakoukhoumenoi » (*Hébreux* 11:37).
 
-La seconde, pour des gens du moment. « *Souvenez-vous* […] *des* kakoukhoumenōn, *comme étant vous aussi dans un corps* » (*Hébreux* 13:3). On peut comprendre : vous avez un corps qui peut souffrir comme le leur. D'autres y entendent le corps que forme l'assemblée.
+La seconde, pour des gens du moment. « *Souvenez-vous* […] *des* kakoukhoumenōn, *comme étant vous aussi dans un corps* » (*Hébreux* 13:3). Le grec s'arrête là, sur ce corps. On peut comprendre : un corps qui peut souffrir comme le leur.
 
 ## D'où nous le savons
 

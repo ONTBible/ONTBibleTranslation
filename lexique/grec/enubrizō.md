@@ -11,7 +11,7 @@
 
 Insulter quelqu'un, le bafouer, se moquer de lui : (*enubrizō* / ἐνυβρίζω). Le verbe est fait sur *hubrizō*, « outrager ». D'ordinaire, on le fait à quelqu'un.
 
-La lettre aux Hébreux parle de celui qui a foulé aux pieds le fils d'**ʾĔlohīm**, tenu pour ordinaire le sang de la **bəřīth**, « *et* enubrisas *la* **Řūaḥ** *de la faveur* » (*Hébreux* 10:29). Le verbe de l'insulte lancée à quelqu'un ==a ici pour objet la **Řūaḥ**==, celle par qui vient la faveur.
+La lettre aux Hébreux parle de celui qui a foulé aux pieds le fils d'**ʾĔlohīm**, tenu pour ordinaire le sang de la **bəřīth**, « *et* enubrisas *la* **Řūaḥ** *de la faveur* » (*Hébreux* 10:29). Elle demande de quel châtiment il sera jugé digne, bien pire que celui de l'homme qui avait rejeté la *Tōřāh* de [[Mosheh|Moshèh]] (*Hébreux* 10:28).
 
 ## D'où nous le savons
 

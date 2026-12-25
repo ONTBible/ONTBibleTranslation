@@ -11,7 +11,7 @@
 
 Le doigt : (*daktulos* / δάκτυλος). Avec lui, les Grecs comptaient les mois et mesuraient les petites longueurs. Ils ont donné son nom à la datte.
 
-### Lever le petit doigt
+### Remuer, toucher
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de gens qui chargent les épaules des autres : « *eux-mêmes, de leur* daktulō, *ils ne veulent pas les remuer* » (*Matthieu* 23:4). Il s'agit des fardeaux. Il met lui-même ses doigts dans les oreilles d'un sourd (*Marc* 7:33), et [[Toma]] réclame de mettre le sien à la marque des clous (*Jean* 20:25).
 

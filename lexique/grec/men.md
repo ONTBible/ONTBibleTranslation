@@ -16,17 +16,17 @@
 
 ### Partager une foule
 
-Le couple sert à répartir. Sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les avis se divisent : « *les uns,* men, *disaient : Il est bon. D'autres disaient : Non, il égare la foule* » (*Jean* 7:12). À Corinthe, chacun a son drapeau : « *Moi,* men, *je suis à* [[Shaʾul-de-Tarsos|Shāʾūl]] ; *moi, à* [[Apollos|Apollōs]] ; *moi, à* [[Kefaʾ|Kéfāʾ]] » (*1 Corinthiens* 1:12). Le premier porte *men*, tous les suivants portent *de*. Dans la parabole du semeur, le grain rend « *l'un,* men, *cent, l'autre soixante, l'autre trente* » (*Matthieu* 13:8).
+Le couple sert à répartir. Sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les avis se divisent : « *les uns,* men, *disaient : Il est bon. D'autres disaient : Non, il égare la foule* » (*Jean* 7:12). À [[Korinthos]], chacun se range derrière un nom : « *Moi,* men, *je suis à* [[Shaʾul-de-Tarsos|Shāʾūl]] ; *moi, à* [[Apollos|Apollōs]] ; *moi, à* [[Kefaʾ|Kéfāʾ]] ; *moi, à l'Oint* » (*1 Corinthiens* 1:12). Le premier porte *men*, tous les suivants portent *de*. Dans la parabole du semeur, le grain rend « *l'un,* men, *cent, l'autre soixante, l'autre trente* » (*Matthieu* 13:8).
 
 ### Quand la suite ne vient pas
 
-Il arrive que *men* reste seul. La lettre aux Romains commence ainsi : « *D'abord,* men, *je remercie mon* **ʾĔlohīm** » (*Romains* 1:8). On attend un « ensuite », et il n'y en a pas. Le livre des *Actes* s'ouvre de même : « *Le premier récit,* men, *je l'ai fait* […], *ô* [[Teofilos|Theofilos]] » (*Actes* 1:1). La seconde moitié, le récit nouveau, n'est pas annoncée.
+Il arrive que *men* reste seul. La lettre aux Romains commence ainsi : « *D'abord,* men, *je remercie mon* **ʾĔlohīm** » (*Romains* 1:8). On attend un « ensuite », et il n'y en a pas. Le livre des *Actes* s'ouvre de même : « *Le premier récit,* men, *je l'ai fait* […], *ô* [[Teofilos|Theofilos]] » (*Actes* 1:1). La seconde moitié, le récit nouveau, n'est pas annoncée en face.
 
 Avec *oun*, « donc », *men* aide un récit à repartir : « *Eux* men oun, *s'étant réunis, l'interrogeaient* » (*Actes* 1:6).
 
 ### Un vieux serment
 
-Le mot vient d'une forme plus forte, *mēn*, qui appuyait une affirmation : « oui, vraiment ». Homère l'emploie encore dans des serments. De là vient peut-être sa façon de poser fermement le premier terme, avant de laisser venir le second.
+Le mot vient d'une forme plus forte, *mēn*, qui appuyait une affirmation : « oui, vraiment ». La vieille langue épique emploie encore *men* dans des serments. De là vient peut-être sa façon de poser fermement le premier terme, avant de laisser venir le second.
 
 ## D'où nous le savons
 

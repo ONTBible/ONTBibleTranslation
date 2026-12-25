@@ -11,9 +11,9 @@
 
 ### Le tout, puis chacun
 
-« *Tous allaient se faire inscrire,* hekastos *dans sa propre ville* » (*Luc* 2:3). La phrase commence par la foule et finit par un homme sur la route de chez lui. (*Hekastos* / ἕκαστος) fait ce passage : ==il prend un ensemble et le défait, un par un==. C'est « chacun », ou « chaque » devant un nom.
+« *Tous allaient se faire inscrire,* hekastos *dans sa propre ville* » (*Luc* 2:3). La phrase commence par la foule et finit par un seul homme et sa ville. (*Hekastos* / ἕκαστος) fait ce passage : ==il prend un ensemble et le défait, un par un==. C'est « chacun », ou « chaque » devant un nom.
 
-Le grec aime laisser le verbe au pluriel et poser *hekastos* à côté, au singulier. « *Vous serez dispersés,* hekastos *chez soi* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à ses disciples (*Jean* 16:32). Ils sont plusieurs à partir, et chacun part seul.
+Le grec aime laisser le verbe au pluriel et poser *hekastos* à côté, au singulier. « *Vous serez dispersés,* hekastos *chez soi* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à ses disciples (*Jean* 16:32).
 
 ### L'hébreu dit « un homme »
 

@@ -10,7 +10,7 @@
 
 ### Un tour complet
 
-Les saisons passent, et le même jour revient. L'(*eniautos* / ἐνιαυτός) est d'abord ce retour, l'anniversaire, puis le cycle entier : l'année. Des Grecs appelaient aussi « grand *eniautos* » des périodes bien plus longues, dont une de dix-neuf ans.
+Les saisons passent, et le même jour revient. L'(*eniautos* / ἐνιαυτός) est d'abord ce retour, l'anniversaire, puis le cycle entier : l'année. Des Grecs ont aussi donné ce nom à des périodes bien plus longues, dont une de dix-neuf ans.
 
 Dans ces textes, le mot veut dire « an », et l'on s'en sert pour compter. [[Shaʾul-de-Tarsos|Shāʾūl]] reste à [[Korinthos]] « *un* eniauton *et six mois* » (*Actes* 18:11). Des marchands font leurs plans : « *nous y passerons un* eniauton, *nous ferons du commerce et nous gagnerons* » (*Jacques* 4:13).
 

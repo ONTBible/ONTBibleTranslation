@@ -11,7 +11,7 @@
 
 Le feu qui se jette en avant, le choc d'une vague, l'assaut d'une troupe : c'est l'(*hormē* / ὁρμή). Le mot dit aussi l'élan du dedans, l'envie qui pousse à agir. ==Dehors ou dedans, c'est la même poussée.==
 
-Les deux emplois d'ici montrent chacun un côté. À [[Ikonion]], « *il y eut une* hormē *des* **gōyim** *et des Yəhūdīm, avec leurs chefs, pour les outrager et les lapider* » (*Actes* 14:5). Les menacés l'apprennent et s'enfuient au verset suivant. Était-ce déjà un assaut, ou un projet qui montait ? Le mot laisse le choix.
+Les deux emplois d'ici montrent chacun un côté. À [[Ikonion]], « *il y eut une* hormē *des* **gōyim** *et des [[Ioudaioi|Yəhūdīm]], avec leurs chefs, pour les outrager et les lapider* » (*Actes* 14:5). Les menacés l'apprennent et s'enfuient au verset suivant. Était-ce déjà un assaut, ou un projet qui montait ? Le mot laisse le choix.
 
 *Jacques* regarde de grands bateaux que poussent des vents durs. Un tout petit gouvernail les mène « *là où l'*hormē *de celui qui dirige le veut* » (*Jacques* 3:4). Cette fois, l'élan est celui du pilote : sa volonté, ou la poussée de sa main.
 

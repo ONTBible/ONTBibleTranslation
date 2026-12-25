@@ -15,7 +15,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour [[Yis
 
 À [[Yerushalayim|Yəřūshālayim]], on se demande où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compte partir : « *Va-t-il aller vers la* diaspora *des Grecs, et enseigner les Grecs ?* » (*Jean* 7:35).
 
-Deux lettres s'ouvrent sur ce mot. L'une salue « *les douze tribus qui sont dans la* diaspora » (*Jacques* 1:1). L'autre s'adresse à ceux qui vivent en étrangers de passage, dispersés entre le [[Pontos]] et l'[[Asia]] (*1 Pierre* 1:1). S'agit-il des *Yəhūdīm* au loin, ou de tous ceux qui suivent l'Oint ? Le mot seul ne le dit pas.
+Deux lettres s'ouvrent sur ce mot. L'une salue « *les douze tribus qui sont dans la* diaspora » (*Jacques* 1:1). L'autre s'adresse à ceux qui vivent en étrangers de passage, dispersés dans le [[Pontos]], l'[[Asia]] et trois autres régions (*1 Pierre* 1:1). On peut y voir les [[Ioudaioi|Yəhūdīm]] au loin, ou, par image, tous ceux qui suivent l'Oint. Le mot seul ne tranche pas.
 
 ## D'où nous le savons
 

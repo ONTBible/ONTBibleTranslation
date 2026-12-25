@@ -10,7 +10,7 @@
 
 Un bouclier de mauvaise qualité, une armée médiocre, une affaire sans importance : le grec dit de tout cela (*faulos* / φαῦλος). Le mot part de ce qui est léger, facile, bon marché. De là, il arrive à ce qui est mauvais.
 
-Dans ces six emplois, il juge des actes ou des paroles. « *Car celui qui fait des choses* faula *hait la lumière et ne vient pas à la lumière* » (*Jean* 3:20). Trois fois, il est l'opposé direct de *agathos*, « bon ». Les jumeaux de [[Rivqah|Řivqāh]] n'étaient pas encore nés, et ils n'avaient rien fait « *de bon ou de* faulon » (*Romains* 9:11).
+Dans ces six emplois, il juge des actes ou des paroles. « *Car quiconque fait des choses* faula *hait la lumière et ne vient pas à la lumière* » (*Jean* 3:20). Trois fois, il est l'opposé direct d'*agathos*, « bon ». Les jumeaux de [[Rivqah|Řivqāh]] n'étaient pas encore nés, et ils n'avaient rien fait « *de bon ou de* faulon » (*Romains* 9:11).
 
 « Mauvais » convient. Il perd seulement l'idée d'origine, celle ==d'une chose sans valeur==. Là où il y a jalousie et rivalité, écrit [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], il y a du désordre « *et toute affaire* faulon » (*Jacques* 3:16).
 

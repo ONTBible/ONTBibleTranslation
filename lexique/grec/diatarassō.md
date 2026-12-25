@@ -11,7 +11,7 @@
 
 *Tarassō*, c'est remuer, troubler. Avec *dia* devant, le trouble est plus fort. (*diatarassō* / διαταράσσω) veut dire bouleverser, jeter dans la confusion.
 
-Un **malʾākh** entre chez [[Miryam-mère-de-Yeshuaʿ|Miřyām]] et la salue. « *Elle fut* dietarakhthē *par cette parole, et elle se demandait ce que pouvait être cette salutation* » (*Luc* 1:29). Le verset dit ce qui la bouleverse : ==la parole==, et non l'apparition. Le trouble ne l'arrête pas, puisqu'elle réfléchit dans la même phrase.
+Un **malʾākh** entre chez [[Miryam-mère-de-Yeshuaʿ|Miřyām]] et la salue. « *Elle fut* dietarakhthē *par cette parole, et elle se demandait ce que pouvait être cette salutation* » (*Luc* 1:29). Le verset dit ce qui la bouleverse : ==la parole==, et non l'apparition.
 
 ## D'où nous le savons
 

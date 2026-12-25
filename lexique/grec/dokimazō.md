@@ -10,7 +10,7 @@
 
 On chauffe l'or pour savoir s'il est bon. (*dokimazō* / δοκιμάζω), c'est cet essai. On essaie de même une teinture de pourpre, un médecin, un candidat à une charge. Dans une parabole, un invité s'excuse : il vient d'acheter cinq paires de bœufs, et il va les *dokimasai* (*Luc* 14:19).
 
-Le verbe a deux temps, et le grec les tient ensemble : ==mettre à l'essai, puis juger bon==. Le français doit choisir. Quand des hommes n'ont pas *edokimasan* de garder **ʾĔlohīm** dans leur connaissance (*Romains* 1:28), on traduit : ils n'ont pas jugé bon.
+Le verbe a deux temps, et le grec les tient ensemble : ==mettre à l'essai, puis juger bon==. Le français doit choisir. Des hommes « *n'ont pas* edokimasan » de garder **ʾĔlohīm** dans leur connaissance (*Romains* 1:28) : on traduit qu'ils ne l'ont pas jugé bon.
 
 ### L'hébreu sous le verbe
 
@@ -20,7 +20,7 @@ Chez [[Yirmeyahu|Yiřməyāhū]], c'est **YHWH** qui éprouve, et ce qu'il épro
 
 ### À chacun de le faire
 
-Il demande aussi qu'on s'y mette. « *Que chacun* dokimazetō *son propre ouvrage* » (*Galates* 6:4). Il écrit ailleurs : « *Mais* dokimazete *tout, retenez ce qui est bon* » (*1 Thessaloniciens* 5:21). Un jour viendra où l'examen se fera autrement : « *l'ouvrage de chacun, quel qu'il soit, le feu lui-même le* dokimasei » (*1 Corinthiens* 3:13).
+Il demande aussi qu'on s'y mette. « *Que chacun* dokimazetō *son propre ouvrage* » (*Galates* 6:4). Il écrit ailleurs : « *Mais* dokimazete *tout, retenez ce qui est bon* » (*1 Thessaloniciens* 5:21). Un jour viendra où l'examen se fera autrement : « *ce que vaut l'ouvrage de chacun, le feu lui-même le* dokimasei » (*1 Corinthiens* 3:13).
 
 ## D'où nous le savons
 

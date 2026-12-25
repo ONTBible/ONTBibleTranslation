@@ -14,7 +14,7 @@ Le vent tombe sur le lac, la barque se remplit, « *et ils* ekinduneuon » (*L
 
 En grec, il a deux faces. On peut s'exposer soi-même, tenter le coup, partir au combat. On peut aussi être menacé sans l'avoir cherché, comme un malade, ou comme ces disciples dans la barque.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Pourquoi, nous aussi*, kinduneuomen *à toute heure ?* » (*1 Corinthiens* 15:30). On y entend plutôt le risque accepté : si les morts ne se relèvent pas, à quoi bon s'y exposer ?
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Pourquoi nous aussi* kinduneuomen *à toute heure ?* » (*1 Corinthiens* 15:30). On y entend plutôt le risque accepté : si les morts ne se relèvent pas, à quoi bon s'y exposer ?
 
 À [[Efesos]], le mot sert deux fois en public. L'orfèvre [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] craint pour son métier et pour le temple d'[[Artemis|Artémis]] (*Actes* 19:27). Puis le secrétaire de la ville calme la foule : « kinduneuomen *d'être accusés de soulèvement* » (*Actes* 19:40).
 

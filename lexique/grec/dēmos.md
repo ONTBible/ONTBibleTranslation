@@ -10,7 +10,7 @@
 
 Un pays et ceux qui l'habitent, puis le peuple des citoyens quand il s'assemble et décide : (*dēmos* / δῆμος). C'est lui qu'on entend dans « démocratie ». *Okhlos* dit la foule en désordre ; ==le *dēmos* est un corps qui a une voix.==
 
-Les quatre emplois sont dans les *Actes*, et dans des villes. À [[Thessalonike|Thessalonikē]], on cherche à amener [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] « *devant le* dēmon » (*Actes* 17:5). À [[Efesos]], il veut lui-même « *entrer vers le* dēmon », et les disciples ne le laissent pas faire (*Actes* 19:30). Devant [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], le *dēmos* crie : « *Voix d'un* **ʾĕlohīm**, *et non d'un homme !* » (*Actes* 12:22).
+Les quatre emplois sont dans les *Actes*, et dans des villes. À [[Thessalonike|Thessalonikē]], on cherche à amener [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] « *vers le* dēmon » (*Actes* 17:5). À [[Efesos]], [[Shaʾul-de-Tarsos|Shāʾūl]] veut lui-même « *entrer vers le* dēmon », et les disciples ne le laissent pas faire (*Actes* 19:30). Devant [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]], le *dēmos* crie : « *Voix d'un* **ʾĕlohīm**, *et non d'un homme !* » (*Actes* 12:22).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'a pris pour autre chose. Dans 166 emplois comparés sur 171, il rend (*mishpāḥāh* / מִשְׁפָּחָה | *dēmos* / δῆμος), la famille au sens large : plus petite que la tribu, plus grande que la maison (*Josué* 7:14).
 

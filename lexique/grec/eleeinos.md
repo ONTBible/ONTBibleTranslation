@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-À le voir, on a pitié : celui-là est (*eleeinos* / ἐλεεινός). L'adjectif vient d'*eleos*, la pitié. ==Il décrit l'effet produit sur celui qui regarde.== Les Grecs l'ont dit aussi, plus rarement, de celui qui éprouve la pitié, ou de la larme qu'elle fait couler.
+À le voir, on a pitié : celui-là est (*eleeinos* / ἐλεεινός). L'adjectif vient d'*eleos*, la pitié. ==Il décrit l'effet produit sur celui qui regarde.== Les Grecs l'ont dit aussi de ce qui montre de la pitié, comme une larme.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie au comparatif. Si les morts ne se relèvent pas, dit-il, et « *si c'est pour cette vie seulement que nous avons mis notre espoir dans l'Oint, nous sommes* eleeinoteroi *que tous les hommes* » (*1 Corinthiens* 15:19).
 

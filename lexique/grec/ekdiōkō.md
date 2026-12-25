@@ -8,7 +8,7 @@
 
 *Diōkō*, c'est poursuivre. Avec *ek*, « hors de », on poursuit quelqu'un jusqu'à ce qu'il soit parti : (*ekdiōkō* / ἐκδιώκω), c'est chasser, bannir. Le verbe peut aussi vouloir dire persécuter, s'acharner sur quelqu'un.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Thessaloniciens, qui souffrent par leurs propres compatriotes. Il rapproche leur sort de celui des assemblées de [[Yehudah|Yəhūdāh]], et parle d'adversaires issus de son peuple à lui, « *qui nous ont* ekdiōxantōn » (*1 Thessaloniciens* 2:15). Chassés, ou persécutés : les deux sens conviennent à la phrase.
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Thessaloniciens, qui souffrent par leurs propres compatriotes. Il rapproche leur sort de celui des assemblées de [[Yehudah|Yəhūdāh]], qui ont souffert de la part des [[Ioudaioi|Yəhūdīm]]. De ces derniers, il dit qu'ils ont tué le Seigneur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et les **nəvīʾīm**, « *et nous* ekdiōxantōn », nous ont chassés (*1 Thessaloniciens* 2:15). Chassés, ou persécutés : les deux sens conviennent à la phrase.
 
 ## D'où nous le savons
 

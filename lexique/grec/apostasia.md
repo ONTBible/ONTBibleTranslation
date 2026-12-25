@@ -10,9 +10,9 @@
 
 Se détacher d'une puissance dont on dépendait : l'(*apostasia* / ἀποστασία) est cette défection. ==On se tenait avec quelqu'un, on s'en écarte.== En grec, le mot sert pour la révolte politique. La Septante, la traduction grecque de la Bible hébraïque, l'a pris pour l'infidélité envers **YHWH**, par exemple celle du **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] (*2 Chroniques* 29:19).
 
-À [[Yerushalayim|Yəřūshālayim]], on répète à [[Shaʾul-de-Tarsos|Shāʾūl]] ce qui se dit de lui : « *tu enseignes une* apostasian *loin de* [[Mosheh|Moshèh]] *à tous les* Yəhūdīm *qui sont parmi les* **gōyim** » (*Actes* 21:21). C'est une rumeur qu'on lui rapporte.
+À [[Yerushalayim|Yəřūshālayim]], on répète à [[Shaʾul-de-Tarsos|Shāʾūl]] ce qui se dit de lui : « *tu enseignes une* apostasian *loin de* [[Mosheh|Moshèh]] *à tous les* [[Ioudaioi|Yəhūdīm]] *qui sont parmi les* **gōyim** » (*Actes* 21:21). C'est une rumeur qu'on lui rapporte.
 
-La deuxième lettre aux Thessaloniciens en fait un événement : il faut « *que vienne* l'apostasia *d'abord* » (*2 Thessaloniciens* 2:3). Elle dit « l' », comme d'une chose connue, et n'explique pas laquelle.
+La deuxième lettre aux Thessaloniciens en fait un événement. Elle demande de ne pas se troubler si l'on dit que le jour du Seigneur est là, car « *si ne vient pas* l'apostasia *d'abord* […] » (*2 Thessaloniciens* 2:3), et la phrase reste en suspens. Elle dit « l' », comme d'une chose connue, et n'explique pas laquelle.
 
 ## D'où nous le savons
 

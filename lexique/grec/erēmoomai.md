@@ -10,7 +10,7 @@
 
 Des rames sans rameurs, une ville sans hommes, un sanctuaire dépouillé : quand une chose est vidée de ce qui la faisait vivre, le grec dit (*erēmoomai* / ἐρημόομαι), « être rendu désert ». Dans les cinq emplois du Nouveau Testament, la chose subit.
 
-On accuse [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de chasser les *daimonia* par leur chef. Il répond : « *Tout règne divisé contre lui-même* erēmoutai » (*Matthieu* 12:25).
+On accuse [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de chasser les *daimonia* par leur chef. Il répond : « *Tout règne divisé contre lui-même* erēmoutai » (*Matthieu* 12:25). *Luc* 11:17 rapporte la même parole.
 
 Les trois autres emplois visent la grande ville de l'*Apocalypse*, peinte en femme. La bête et les dix cornes la rendront « ērēmōmenēn *et nue* » (*Apocalypse* 17:16). Les marchands, qui se tiennent loin, la pleurent : « *en une seule heure* ērēmōthē *une si grande richesse* » (*Apocalypse* 18:17).
 

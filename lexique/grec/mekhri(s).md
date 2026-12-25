@@ -22,7 +22,7 @@ Le mot mesure aussi un degré. L'Oint s'est abaissé, « *devenu obéissant* me
 
 ### Des voisins
 
-*Heōs* et *akhri* disent eux aussi « jusqu'à », et il est difficile de leur trouver un sens séparé. Dans la Septante, la traduction grecque de la Bible hébraïque, *mekhri* rend 12 fois sur 13 emplois comparés le mot hébreu (*ʿad* / עַד | *mekhri(s)* / μέχρι(ς)), « jusqu'à ». Mais ce *ʿad* passe bien plus souvent par *heōs*.
+*Heōs* et *akhri* disent eux aussi « jusqu'à ». Dans la Septante, la traduction grecque de la Bible hébraïque, *mekhri* rend 12 fois sur 13 emplois comparés le mot hébreu (*ʿad* / עַד | *mekhri(s)* / μέχρι(ς)), « jusqu'à ». Mais ce *ʿad* passe bien plus souvent par *heōs*.
 
 ## D'où nous le savons
 

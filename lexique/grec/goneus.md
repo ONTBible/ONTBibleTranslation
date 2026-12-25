@@ -13,7 +13,7 @@ Celui qui engendre, c'est le (*goneus* / γονεύς). Le mot est de la famille
 
 ### Ceux qu'on interroge
 
-Un homme est né aveugle, et l'on cherche un coupable : « *Qui a manqué la cible, lui ou ses* goneis, *pour qu'il soit né aveugle ?* » (*Jean* 9:2). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] écarte les deux réponses. Une fois l'homme guéri, on convoque les *goneis*. Ils reconnaissent leur fils et sa cécité de naissance. Pour le reste, ils ont peur et renvoient la question : « *Il a l'âge, interrogez-le* » (*Jean* 9:23).
+Un homme est né aveugle, et les disciples demandent : « *Qui a manqué la cible, lui ou ses* goneis, *pour qu'il soit né aveugle ?* » (*Jean* 9:2). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] écarte les deux réponses. Une fois l'homme guéri, on convoque les *goneis*. Ils reconnaissent leur fils et sa cécité de naissance. Pour le reste, ils ont peur et renvoient la question : « *Il a l'âge, interrogez-le* » (*Jean* 9:23).
 
 ### Ce qu'on se doit
 

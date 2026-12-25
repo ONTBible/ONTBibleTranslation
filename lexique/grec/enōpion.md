@@ -10,7 +10,7 @@
 
 ### Sous les yeux
 
-On lui tend un morceau de poisson grillé. « *L'ayant pris, il mangea* enōpion *eux* » (*Luc* 24:43). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mange, et les disciples le regardent faire. Le mot (*enōpion* / ἐνώπιον) veut dire « devant », mais devant quelqu'un qui voit. Il est fait de *en*, « dans », et de *ōps*, un mot de la vue et du visage.
+On lui tend un morceau de poisson grillé. « *L'ayant pris, il mangea* enōpion *eux* » (*Luc* 24:43). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mange, et les disciples le regardent faire. Le mot (*enōpion* / ἐνώπιον) veut dire « devant », sous les yeux de quelqu'un. Il est fait de *en*, « dans », et de *ōps*, un mot de la vue et du visage.
 
 Il compte 94 emplois, dont 35 dans l'Apocalypse et 22 chez *Luc*. *Matthieu* et *Marc* ne l'écrivent jamais.
 
@@ -24,13 +24,13 @@ Ce petit mot grec a porté un corps hébreu. Dans la Septante, la traduction gre
 
 Le mot sert ainsi pour qui se présente devant un plus grand. « *Je suis* [[Gavriʾel|Gavřīʾél]], *celui qui se tient* enōpion **ʾĔlohīm** » (*Luc* 1:19). Dans l'Apocalypse, sept lampes brûlent « enōpion *le trône* » (*Apocalypse* 4:5), et les vingt-quatre anciens y jettent leurs couronnes.
 
-Quand [[Dawid|Dāwid]] dit « *je voyais le Seigneur* enōpion *moi sans cesse* » (*Actes* 2:25), il cite *Psaumes* 16:8. L'hébreu y emploie un troisième mot, *nègèd*, « en face ».
+Quand [[Dawid|Dāwid]] dit « *je voyais* **YHWH** enōpion *moi sans cesse* » (*Actes* 2:25), il cite *Psaumes* 16:8. L'hébreu y emploie un troisième mot, *nègèd*, « en face ».
 
 ### Au jugement de
 
 Être vu, c'est aussi être évalué. Des femmes racontent le tombeau vide aux **shəlīḥīm**, et leurs paroles « *parurent* enōpion *eux comme du délire* » (*Luc* 24:11). « À leurs yeux », dirait le français, qui a gardé la même image.
 
-Le fils qui rentre chez son père lui dit : « *j'ai manqué la cible contre le* **shāmayim** *et* enōpion *toi* » (*Luc* 15:21). Et [[Shaʾul-de-Tarsos|Shāʾūl]] prend un témoin qui voit tout : « *ce que je vous écris, voici,* enōpion **ʾĔlohīm**, *je ne mens pas* » (*Galates* 1:20).
+Le fils qui rentre chez son père lui dit : « *j'ai manqué la cible contre le* **shāmayim** *et* enōpion *toi* » (*Luc* 15:21). Et [[Shaʾul-de-Tarsos|Shāʾūl]] prend **ʾĔlohīm** à témoin : « *ce que je vous écris, voici,* enōpion **ʾĔlohīm**, *je ne mens pas* » (*Galates* 1:20).
 
 ## D'où nous le savons
 

@@ -6,9 +6,9 @@
 
 ## Ce que le mot dit
 
-[[Yosef-de-Harimataia|Yōséf de Harimathaia]] et [[Naqdimon|Nikodēmos]] prennent le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils le lient de bandes de lin, avec des aromates, « *comme c'est la coutume chez les* Yəhūdīm d'entafiazein » (*Jean* 19:40). Le verbe (*entafiazō* / ἐνταφιάζω) veut dire apprêter un mort. On y entend *tafos*, la tombe : c'est ce qui se fait en vue d'elle.
+[[Yosef-de-Harimataia|Yōséf de Harimathaia]] et [[Naqdimon|Nikodēmos]] prennent le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils le lient de bandes de lin, avec des aromates, « *comme c'est la coutume chez les* [[Ioudaioi|Yəhūdīm]] d'entafiazein » (*Jean* 19:40). Le verbe (*entafiazō* / ἐνταφιάζω) veut dire apprêter un mort. On y entend *tafos*, la tombe : c'est ce qui se fait en vue d'elle.
 
-Comment on s'y prend dépend du peuple. Le verset précise donc : selon la coutume des *Yəhūdīm*. Dans la *Genèse*, [[Yosef-fils-de-Yaʿaqov|Yōséf]], en [[Mitsrayim|Mitsřayim]], ordonne aux guérisseurs d'embaumer son père (*Genèse* 50:2). L'hébreu y a le verbe *ḥānat*, « embaumer », et la Septante, la traduction grecque, a mis *entafiazō*. C'est le seul emploi que l'on puisse comparer.
+Dans la *Genèse*, [[Yosef-fils-de-Yaʿaqov|Yōséf]], en [[Mitsrayim|Mitsřayim]], ordonne aux guérisseurs d'embaumer son père (*Genèse* 50:2). L'hébreu y a le verbe *ḥānat*, « embaumer », et la Septante, la traduction grecque, a mis *entafiazō*. C'est le seul passage que l'on puisse comparer.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se sert du même verbe de son vivant, à propos de la femme au parfum : « *en versant ce parfum sur mon corps, c'est pour* m'entafiasai *qu'elle l'a fait* » (*Matthieu* 26:12).
 

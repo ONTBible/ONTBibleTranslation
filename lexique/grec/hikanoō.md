@@ -10,7 +10,7 @@
 
 Quelqu'un n'est pas à la hauteur d'une tâche, et un autre le rend capable. Le verbe est (*hikanoō* / ἱκανόω), tiré de *hikanos*, « suffisant » : rendre suffisant, rendre apte.
 
-Le Nouveau Testament l'emploie deux fois, et celui qui agit est chaque fois **ʾĔlohīm**. [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'écrire que sa capacité ne vient pas de lui. Il continue : « *c'est lui aussi qui nous* hikanōsen *serviteurs d'une* **bəřīth** *nouvelle, non de la lettre, mais de la* **řūaḥ** » (*2 Corinthiens* 3:6).
+Le Nouveau Testament l'emploie deux fois, et celui qui agit est chaque fois **ʾĔlohīm**. [[Shaʾul-de-Tarsos|Shāʾūl]] vient d'écrire, en disant « nous », que leur capacité vient d'**ʾĔlohīm**. Il continue : « *c'est lui aussi qui nous* hikanōsen *serviteurs d'une* **bəřīth** *nouvelle, non de la lettre, mais de la* **řūaḥ** » (*2 Corinthiens* 3:6).
 
 La lettre aux Colossiens invite à remercier « *le Père qui vous a rendus aptes à la part du lot des* hagioi *dans la lumière* » (*Colossiens* 1:12). Le grec dit d'une seule manière ce que le français partage entre « rendre capable » d'une tâche et « donner droit » à une part.
 

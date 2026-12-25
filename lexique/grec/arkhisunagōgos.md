@@ -16,7 +16,7 @@ La lecture de la *Tōřāh* et des **nəvīʾīm** vient de finir. À [[Antiokhe
 
 Une même synagogue pouvait donc en avoir plusieurs. [[Yaʾir-chef-de-synagogue|Yāʾīř]] est « *l'un des* arkhisunagōgoi » (*Marc* 5:22). Il tombe aux pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], parce que sa fille se meurt.
 
-Un autre, dans *Luc* 13:14, s'indigne d'une guérison faite le jour du shabbat, et il le dit à la foule. À [[Korinthos]], [[Krispos]] fait confiance au Seigneur « *avec toute sa maison* » (*Actes* 18:8).
+Un autre, dans *Luc* 13:14, s'indigne d'une guérison faite le jour du *shabbāth*, et il le dit à la foule. À [[Korinthos]], l'*arkhisunagōgos* [[Krispos]] fait confiance au Seigneur « *avec toute sa maison* » (*Actes* 18:8).
 
 ## D'où nous le savons
 

@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Des animaux peints, une loi mise par écrit, un contrat : le grec dit tout cela (*graptos* / γραπτός). L'adjectif vient de *grafō*, qui veut dire écrire et aussi dessiner. Est *graptos* ce qui porte une trace qu'on peut voir.
+Des animaux peints, une loi mise par écrit, un contrat : le grec dit tout cela (*graptos* / γραπτός). L'adjectif vient de *grafō*, qui veut dire écrire et aussi dessiner.
 
-Dans la lettre aux Romains, la trace est au-dedans. Des **gōyim** qui n'ont pas la *Tōřāh* font pourtant ce qu'elle demande. « *Ils montrent l'œuvre de la loi* graptos *dans leurs* **lév** » (*Romains* 2:15). Dans le grec, l'adjectif s'accorde avec « l'œuvre » : ==ce qui est écrit, c'est l'œuvre de la loi==.
+Dans la lettre aux Romains, l'écrit est au-dedans. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de **gōyim** qui n'ont pas la *Tōřāh* et qui font d'eux-mêmes ce qu'elle demande. « *Ils montrent l'œuvre de la* Tōřāh grapton *dans leurs* **lév** » (*Romains* 2:15). Dans le grec, l'adjectif s'accorde avec « l'œuvre » : ==ce qui est écrit, c'est l'œuvre de la *Tōřāh*==.
 
 ## D'où nous le savons
 

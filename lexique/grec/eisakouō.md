@@ -15,7 +15,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie 143 fois s
 
 Écouter une prière, d'abord. Un **malʾākh** dit à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] : « *ta demande* eisēkousthē », a été écoutée (*Luc* 1:13). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de ceux qui multiplient les mots et croient ainsi qu'ils « eisakousthēsontai », seront écoutés (*Matthieu* 6:7).
 
-Obéir, ensuite. [[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture sur un peuple à qui l'on parle dans une langue étrangère, « *et même ainsi ils ne* m'eisakousontai *pas* » (*1 Corinthiens* 14:21). L'hébreu d'*Ésaïe* 28:12 a bien là *shāmaʿ*.
+Obéir, ensuite. [[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture sur un peuple à qui l'on parle dans une langue étrangère, « *et même ainsi ils ne* m'eisakousontai *pas* » (*1 Corinthiens* 14:21), ils ne m'écouteront pas. L'hébreu d'*Ésaïe* 28:12 a bien là *shāmaʿ*.
 
 ## D'où nous le savons
 

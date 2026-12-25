@@ -12,7 +12,7 @@
 
 Le grec a un verbe courant pour « donner », *didōmi*. Celui-ci, (*dōreomai* / δωρέομαι), est bâti sur *dōron*, le cadeau : c'est faire présent de quelque chose. En grec ancien, un dieu peut ainsi offrir des chevaux. Ici, le cadeau est un mort, et celui qui l'accorde est le gouverneur.
 
-Les deux autres emplois se suivent dans la deuxième lettre de [[Kefaʾ|Kéfāʾ]]. La puissance divine nous a fait présent de tout ce qui regarde la vie (*2 Pierre* 1:3). Puis « *les précieuses et très grandes promesses nous ont été offertes* », dit le verset suivant, toujours avec ce verbe (*2 Pierre* 1:4). La forme grecque y parle d'un don déjà fait, et qui reste acquis.
+Les deux autres emplois se suivent dans la deuxième lettre de [[Kefaʾ|Kéfāʾ]]. La puissance divine nous a fait présent de tout ce qui regarde la vie (*2 Pierre* 1:3). Le verset suivant garde le même verbe : « *il nous a fait présent des précieuses et très grandes promesses* » (*2 Pierre* 1:4). La forme grecque peut aussi se lire « elles nous ont été offertes ». Dans les deux cas, elle dit un don déjà fait, et qui reste acquis.
 
 ## D'où nous le savons
 

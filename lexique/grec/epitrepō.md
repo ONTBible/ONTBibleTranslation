@@ -16,7 +16,7 @@ Un homme tourne une affaire vers quelqu'un d'autre et la lui laisse : une maison
 
 Le verbe suppose quelqu'un qui pourrait dire non. « *Seigneur,* epitrepson*-moi d'abord de m'en aller et d'ensevelir mon père* », demande un disciple (*Matthieu* 8:21). [[Yosef-de-Harimataia|Yōséf de Harimathaia]] veut enlever le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *et* [[Pilatos]] epetrepsen » (*Jean* 19:38). Arrêté, [[Shaʾul-de-Tarsos|Shāʾūl]] demande de même à parler au peuple (*Actes* 21:39).
 
-Les *daimonia* aussi demandent. Ils supplient [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de les laisser entrer dans des porcs, « *et il le leur* epetrepsen » (*Luc* 8:32). ==Même eux n'y vont pas sans permission.==
+Les *daimonia* aussi demandent. Ils supplient [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de les laisser entrer dans des porcs, « *et il le leur* epetrepsen » (*Luc* 8:32).
 
 ### Permettre n'est pas vouloir
 

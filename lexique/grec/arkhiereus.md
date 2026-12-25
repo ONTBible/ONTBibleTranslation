@@ -12,7 +12,7 @@
 
 ### Le premier des kohănīm
 
-Un seul homme entre dans la partie la plus retirée du sanctuaire, et une seule fois dans l'année : « *dans la seconde tente, une fois l'an, l'*arkhiereus *seul, et non sans du sang* » (*Hébreux* 9:7). Le mot (*arkhiereus* / ἀρχιερεύς) met devant *hiereus*, le **kohén**, l'élément *arkhi-*, qui dit le premier rang.
+Un seul homme entre dans la partie la plus retirée du sanctuaire, et une seule fois dans l'année. Dans la seconde tente entre, « *une fois l'an, l'*arkhiereus *seul, non sans du sang* » (*Hébreux* 9:7). Le mot (*arkhiereus* / ἀρχιερεύς) met devant *hiereus*, le **kohén**, l'élément *arkhi-*, qui dit le premier rang.
 
 Les cités grecques avaient leurs *arkhiereis*, et l'on nommait ainsi en grec le grand pontife de Rome. À [[Yerushalayim|Yəřūshālayim]], c'est le **kohén gādōl**, « le grand **kohén** ». La *Tōřāh* le décrit comme « *le* **kohén** *plus grand que ses frères, sur la tête de qui est versée l'huile de l'onction* » (*Lévitique* 21:10). La Septante, la traduction grecque de la Bible hébraïque, n'emploie presque pas *arkhiereus* : deux cas seulement ont pu être comparés.
 

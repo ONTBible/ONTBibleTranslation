@@ -36,7 +36,7 @@ Il s'en sert aussi pour ce qui se passe dans une seule personne : « *même si 
 
 ### « Voici l'anthrōpos »
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sort, avec la couronne d'épines et le manteau de pourpre. [[Pilatos]] dit : « *Voici* l'anthrōpos » (*Jean* 19:5). En grec courant, cela peut vouloir dire simplement « voilà l'homme en question ». On peut aussi y entendre davantage. Le récit n'explique rien.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sort, avec la couronne d'épines et le manteau de pourpre. [[Pilatos]] dit : « *Voici* l'anthrōpos » (*Jean* 19:5). Le grec courant disait ainsi « l'homme en question », parfois avec pitié. Le récit ne dit pas sur quel ton il parle.
 
 ## D'où nous le savons
 

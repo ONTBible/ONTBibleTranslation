@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un homme a une poutre dans l'œil et propose d'ôter la brindille qui est dans l'œil de son frère. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui répond : « *Ôte d'abord de ton œil la poutre, et alors tu* diablepseis *pour ôter la brindille de l'œil de ton frère* » (*Matthieu* 7:5). *Luc* 6:42 rapporte la même parole.
+Un homme a une poutre dans l'œil et propose d'ôter la brindille qui est dans l'œil de son frère. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « *Ôte d'abord de ton œil la poutre, et alors tu* diablepseis *pour ôter la brindille de l'œil de ton frère* » (*Matthieu* 7:5). *Luc* 6:42 rapporte la même parole.
 
 Voir se dit *blepō*. Avec *dia*, « à travers », le verbe (*diablepō* / διαβλέπω) prend plus de force : ouvrir grand les yeux, fixer, ou voir nettement.
 

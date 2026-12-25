@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Une plante bien venue, épaisse, pleine de sève : les Grecs disent sa vigueur avec le mot (*hadrotēs* / ἁδρότης). Il sert aussi pour une voix forte, pour un style qui a du corps, et enfin pour l'abondance.
+Une plante bien venue, épaisse : les Grecs disent sa vigueur avec le mot (*hadrotēs* / ἁδρότης). Il sert aussi pour une voix forte, pour un style qui a du corps, et enfin pour l'abondance.
 
 Chez [[Shaʾul-de-Tarsos|Shāʾūl]], c'est une collecte, destinée aux *hagioi*, ceux qui sont mis à part (8:4). La somme est grosse, et il ne la porte pas seul, « *pour éviter que quelqu'un nous blâme dans cette* hadrotēs *dont nous avons le service* » (*2 Corinthiens* 8:20). Il tient à ce que tout soit correct devant le Seigneur, et aussi devant les hommes.
 

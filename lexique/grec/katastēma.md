@@ -10,7 +10,7 @@
 
 L'état où se trouve une chose : le grec le dit d'un corps en bonne ou mauvaise santé, du temps qu'il fait, d'une cité et de ses institutions. Appliqué à une personne, (*katastēma* / κατάστημα) devient sa tenue, sa façon d'être telle qu'elle se voit.
 
-La lettre à [[Titos]] demande que les femmes âgées soient « *dans leur* katastēma *comme il convient à ce qui est* **qādōsh** » (*Tite* 2:3). La suite donne deux exemples : ne pas accuser les autres, ne pas être esclaves du vin. Le mot couvre donc davantage que l'habit ou les bonnes manières. Il prend la personne entière, comme on dirait d'un ciel qu'il est calme.
+La lettre à [[Titos]] demande que les femmes âgées soient « *dans leur* katastēma *comme il convient au sacré* » (*Tite* 2:3). La suite précise : ne pas accuser les autres, ne pas être esclaves du vin. Puis une qualité : enseigner ce qui est beau et bon.
 
 ## D'où nous le savons
 

@@ -8,9 +8,9 @@
 
 On compte la récolte, et une part sur dix est mise de côté : c'est la dîme, *dekatē*, « la dixième ». Le verbe (*apodekatoō* / ἀποδεκατόω) va dans deux sens : ==donner la dîme, ou la prélever==.
 
-Certains la donnent sur les moindres herbes : « *vous* apodekatoute *la menthe, l'aneth et le cumin, et vous avez laissé ce qui pèse le plus dans la* Tōřāh, *le jugement, la miséricorde et la confiance* » (*Matthieu* 23:23). La suite ne condamne pas la dîme : il fallait faire ceci sans laisser cela.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à des scribes et à des [[Farisaioi|Pəřūshīm]] qui la donnent jusque sur les herbes : « *vous* apodekatoute *la menthe, l'aneth et le cumin, et vous avez laissé ce qui pèse le plus dans la* Tōřāh, *le jugement, la miséricorde et la confiance* » (*Matthieu* 23:23). La suite ne condamne pas la dîme : il fallait faire ceci sans laisser cela.
 
-Un *Pəřūshī* dit dans sa prière : « *je jeûne deux fois par semaine,* j'apodekatō *tout ce que j'acquiers* » (*Luc* 18:12).
+Dans une parabole, l'un des [[Farisaioi|Pəřūshīm]] dit en priant : « *je jeûne deux fois par semaine,* j'apodekatō *tout ce que j'acquiers* » (*Luc* 18:12).
 
 Dans l'autre sens, les fils de [[Lewi-fils-de-Yaʿaqov|Léwī]] qui deviennent **kohănīm** ont l'ordre d'*apodekatoun* le peuple (*Hébreux* 7:5). Ce sont eux qui la reçoivent.
 

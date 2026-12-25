@@ -13,7 +13,7 @@ Le grain est mûr dans l'épi. L'homme qui a semé « *envoie aussitôt le* dre
 
 Le (*drepanon* / δρέπανον) est une lame courbe, faite pour cueillir : son nom vient de *drepō*, « cueillir ». Le grec appelle ainsi la faucille, la serpe du vigneron, la faux, et même un sabre recourbé. Le français doit choisir ; le grec garde ==un seul outil pour l'épi et pour la grappe==.
 
-L'Apocalypse en profite. Les sept autres emplois tiennent en six versets. Un être « *semblable à un fils d'homme* », assis sur une nuée, tient un *drepanon* tranchant, et la **ʾèřèts** est moissonnée (*Apocalypse* 14:14-16). Puis un **malʾākh** vient avec le sien, et ce sont les grappes de la vigne qui tombent (*Apocalypse* 14:18-19).
+L'Apocalypse en profite. Les sept autres emplois tiennent en six versets. Un être « *semblable à un fils d'homme* », assis sur une nuée, tient un *drepanon* tranchant, et la **ʾèřèts** est moissonnée (*Apocalypse* 14:14-16). Puis un **malʾākh** vient avec le sien, et cette fois c'est la vigne de la **ʾèřèts** qu'on vendange (*Apocalypse* 14:18-19).
 
 Le livre de Joël avait déjà lié les deux récoltes : « *Envoyez la faucille, car la moisson est mûre* », et tout de suite après, le pressoir est plein (*Joël* 4:13).
 

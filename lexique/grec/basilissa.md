@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une reine se met en route depuis le bout de la terre pour écouter un homme. La (*basilissa* / βασίλισσα) du midi, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *est venue des extrémités de la terre entendre la* **ḥokhmāh** *de* [[Shelomoh|Shəlomoh]] » (*Matthieu* 12:42). C'est la reine de [[Shevaʾ|Shəvāʾ]], et l'hébreu l'appelle *malkāh* (*1 Rois* 10:1).
+Une reine se met en route depuis le bout de la terre pour écouter un homme. La (*basilissa* / βασίλισσα) du midi, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *est venue des extrémités de la terre entendre la* **ḥokhmāh** *de* [[Shelomoh|Shəlomoh]] » (*Matthieu* 12:42). On y reconnaît la reine de [[Shevaʾ|Shəvāʾ]], venue éprouver [[Shelomoh|Shəlomoh]] par des énigmes (*1 Rois* 10:1). L'hébreu l'appelle *malkāh*.
 
 La Septante, la traduction grecque de la Bible hébraïque, met d'ordinaire *basilissa* pour ce mot : (*malkāh* / מַלְכָּה | *basilissa* / βασίλισσα), 21 emplois comparés sur 27.
 

@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-### Une graine, un troupeau, un moment
+### Une graine, un peu de levain, un moment
 
-Une graine de moutarde est « *plus* mikron *que toutes les semences qui sont sur* l'**ʾèřèts** » (*Marc* 4:31). Un peu de levain est (*mikros* / μικρός) lui aussi, et il fait lever toute la pâte (*1 Corinthiens* 5:6).
+Une graine de moutarde est « mikroteron *que toutes les semences qui sont sur* l'**ʾèřèts** » (*Marc* 4:31) : plus petite. Un peu de levain est (*mikros* / μικρός) lui aussi, et il fait lever toute la pâte (*1 Corinthiens* 5:6).
 
 L'adjectif mesure tout : la taille, la quantité, l'importance. Il mesure aussi le temps. « *Encore un* mikron *temps je suis avec vous* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 7:33). Au neutre et tout seul, *mikron* devient « un peu » ou « bientôt ».
 
@@ -23,7 +23,7 @@ La Septante, la traduction grecque de la Bible hébraïque, place ce mot sous *q
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle plusieurs fois de « *l'un de ces* mikrōn ». Leur donner à boire « *une coupe d'eau fraîche* » ne reste pas sans salaire (*Matthieu* 10:42). Ce ne sont pas forcément des enfants : dans ce verset, on leur donne à boire « *au nom de disciple* ».
 
-Il dit aussi de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] que personne, parmi ceux qui sont nés de femmes, n'est plus grand ; « *mais le plus* mikros *dans le règne* d'**ʾĔlohīm** *est plus grand que lui* » (*Luc* 7:28).
+Il dit aussi de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] que personne, parmi ceux qui sont nés de femmes, n'est plus grand ; « *mais le* mikroteros *dans le règne* d'**ʾĔlohīm** *est plus grand que lui* » (*Luc* 7:28). Le mot dit « plus petit », ou « le plus petit ».
 
 ## D'où nous le savons
 

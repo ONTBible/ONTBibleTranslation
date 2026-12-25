@@ -12,7 +12,7 @@ Le verbe (*ektithēmi* / ἐκτίθημι) dit « poser dehors ». On pose de
 
 [[Stefanos]] l'emploie pour l'enfant : [[Mosheh|Moshèh]] « *ayant été exposé, la fille de* [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] *le recueillit* » (*Actes* 7:21).
 
-Les trois autres emplois, tous dans les *Actes*, vont vers la parole. On reproche à [[Kefaʾ|Kéfāʾ]] d'avoir mangé chez des hommes qui n'ont pas la **mīlāh** ; il leur « exetitheto […] *dans l'ordre* » ce qui s'est passé (*Actes* 11:4). [[Priskilla]] et [[Akulas]] prennent à part [[Apollos|Apollōs]], qui enseigne déjà, et lui exposent « *plus exactement* » la voie (*Actes* 18:26). À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] le fait « *du matin jusqu'au soir* » (*Actes* 28:23).
+Les trois autres emplois, tous dans les *Actes*, vont vers la parole. On reproche à [[Kefaʾ|Kéfāʾ]] d'être entré chez des hommes qui n'ont pas la **mīlāh** et d'avoir mangé avec eux ; il leur « exetitheto […] *dans l'ordre* » ce qui s'est passé (*Actes* 11:4). [[Priskilla]] et [[Akulas]] prennent à part [[Apollos|Apollōs]], qui enseigne déjà, et lui exposent « *plus exactement* » la voie d'**ʾĔlohīm** (*Actes* 18:26). À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] le fait « *du matin jusqu'au soir* » (*Actes* 28:23).
 
 ## D'où nous le savons
 

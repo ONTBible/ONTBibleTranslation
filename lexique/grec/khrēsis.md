@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-On fait usage du vent pour naviguer, d'une terre, d'un mot. La (*khrēsis* / χρῆσις) est cet usage, le nom tiré de *khraomai*, « se servir ». Les Grecs l'opposent à la possession : on peut avoir une chose sans s'en servir. Le mot se dit aussi des rapports familiers entre des personnes.
+On fait usage des vents, d'un objet, d'un mot. La (*khrēsis* / χρῆσις) est cet usage, le nom tiré de *khraomai*, « se servir ». Les Grecs l'opposent à la possession : on peut avoir une chose sans s'en servir. Le mot se dit aussi des rapports familiers entre des personnes.
 
-Il paraît ici deux fois, dans deux versets qui se suivent, et il s'agit de l'union des corps. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de ceux qui ont servi la créature à la place du créateur. Parmi eux, dit-il, les femmes ont échangé « *la* khrēsin *naturelle contre celle qui va contre la nature* » (*Romains* 1:26). Les hommes, de même, ont laissé « *la* khrēsin *naturelle de la femme* » (*Romains* 1:27).
+Il paraît ici deux fois, dans deux versets qui se suivent, et il s'agit de l'union des corps. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de ceux qui ont servi la créature à la place du créateur. Parmi eux, dit-il, leurs femmes ont échangé « *la* khrēsin *naturelle contre celle qui va contre la nature* » (*Romains* 1:26). Les hommes, de même, ont laissé « *la* khrēsin *naturelle de la femme* » (*Romains* 1:27).
 
-Les traductions mettent « rapports » ou « relations ». Le grec garde le mot de tous les jours, l'usage.
+Des traductions mettent « rapports » ou « relations ». Le grec garde le mot de tous les jours, l'usage.
 
 ## D'où nous le savons
 

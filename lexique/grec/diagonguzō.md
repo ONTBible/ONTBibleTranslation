@@ -13,7 +13,7 @@ Des gens se parlent à voix basse, et ils ne sont pas contents. *Gonguzō*, c'es
 
 La Septante l'emploie 8 fois sur 9 pour (*lūn* / לוּן | *diagonguzō* / διαγογγύζω), « murmurer ». C'est le verbe du désert : toute l'assemblée murmure contre [[Mosheh|Moshèh]] et [[ʾAharon|ʾAhăřon]] (*Exode* 16:2).
 
-*Luc* le reprend deux fois, et les deux fois pour le même reproche. Les *Pəřūshīm* et les scribes « diegonguzon, *disant : Celui-ci accueille ceux qui manquent la cible et mange avec eux* » (*Luc* 15:2). Plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre chez [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]]. Cette fois, tous « diegonguzon, *disant : C'est chez un homme qui manque la cible qu'il est entré loger* » (*Luc* 19:7).
+*Luc* le reprend deux fois, et les deux fois pour le même reproche. Les [[Farisaioi|Pəřūshīm]] et les scribes « diegonguzon, *disant : Celui-ci accueille ceux qui manquent la cible et mange avec eux* » (*Luc* 15:2). Plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre chez [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]]. Cette fois, tous « diegonguzon, *disant : C'est chez un homme qui manque la cible qu'il est entré loger* » (*Luc* 19:7).
 
 ## D'où nous le savons
 

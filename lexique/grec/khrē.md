@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-« *De la même bouche sortent bénédiction et malédiction. Il ne* khrē *pas, mes frères, que cela se passe ainsi* » (*Jacques* 3:10). (*khrē* / χρή) veut dire « il faut », « il convient ». Il n'a pas de « je » ni de « tu ». C'était sans doute, à l'origine, un nom : « nécessité ».
+« *De la même bouche sortent bénédiction et malédiction. Il ne* khrē *pas, mes frères, que cela se passe ainsi* » (*Jacques* 3:10). (*khrē* / χρή) veut dire « il faut », « il convient ». Il n'a pas de « je » ni de « tu ». À l'origine, c'était sans doute un nom.
 
-Les Grecs l'emploient beaucoup. Ici, il ne paraît qu'une fois : pour « il faut », on trouve d'ordinaire *dei*. La lettre continue avec une image : une source fait-elle jaillir du même trou le doux et l'amer ?
+Il ne paraît ici qu'une fois : pour « il faut », on trouve d'ordinaire *dei*. La lettre continue avec une image : une source fait-elle jaillir du même trou le doux et l'amer ?
 
 ## D'où nous le savons
 

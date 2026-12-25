@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Se battre, avec des armes ou avec des mots : (*makhomai* / μάχομαι) couvre les deux. Chez les Grecs, c'est le verbe du combattant dans la bataille. Ici, il sert surtout pour des gens qui devraient s'entendre.
+Se battre, avec des armes ou avec des mots : (*makhomai* / μάχομαι) couvre les deux. Chez les Grecs, c'est le verbe du combattant dans la bataille. Dans le Nouveau Testament, il paraît quatre fois, surtout pour des querelles.
 
-[[Stefanos]] raconte ainsi une journée de [[Mosheh|Moshèh]] : deux hommes de son peuple *se battaient*, et il les poussait vers le **shālōm** en leur disant : « ==*vous êtes frères*== » (*Actes* 7:26). L'un d'eux le repousse.
+[[Stefanos]] raconte ainsi une journée de [[Mosheh|Moshèh]] : deux hommes de son peuple se battaient, et il les poussait vers le **shālōm** en leur disant : « ==*vous êtes frères*== » (*Actes* 7:26). L'un d'eux le repousse.
 
-Les Yəhūdīm qui ont entendu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parler du pain « emakhonto *entre eux* » (*Jean* 6:52). Là, on se bat à coups de questions : comment peut-il nous donner sa **bāsāř** à manger ?
+Les [[Ioudaioi|Yəhūdīm]] qui ont entendu [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parler du pain « emakhonto *entre eux* » (*Jean* 6:52). Là, on se bat à coups de questions : comment peut-il nous donner son **bāsāř** à manger ?
 
 La seconde lettre à [[Timoteos|Timotheos]] tranche pour celui qui sert : « *un serviteur du Seigneur ne doit pas* makhesthai, *mais être doux envers tous* » (*2 Timothée* 2:24).
 

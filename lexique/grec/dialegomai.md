@@ -16,7 +16,7 @@ Le sujet n'est pas toujours élevé. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de
 
 ### De ville en ville
 
-Dix des treize emplois sont dans les *Actes*, et c'est chaque fois [[Shaʾul-de-Tarsos|Shāʾūl]] qui est en cause. Il discute « *à partir des Écritures* » trois *shabbāth* de suite (*Actes* 17:2). Ailleurs, c'est à la synagogue et « *sur la place, chaque jour, avec ceux qui se trouvaient là* » (*Actes* 17:17).
+Dix des treize emplois sont dans les *Actes*, et c'est chaque fois [[Shaʾul-de-Tarsos|Shāʾūl]] qui est en cause. Il discute « *à partir des Écritures* » pendant trois *shabbāth* (*Actes* 17:2). Ailleurs, c'est à la synagogue et « *sur la place, chaque jour, avec ceux qui se trouvaient là* » (*Actes* 17:17).
 
 Une nuit, l'entretien se prolonge. Un jeune homme, [[Eutukhos]], assis sur une fenêtre, s'endort profondément « *tandis que* [[Shaʾul-de-Tarsos|Shāʾūl]] dialegomenou *plus longuement* », et il tombe du troisième étage (*Actes* 20:9).
 

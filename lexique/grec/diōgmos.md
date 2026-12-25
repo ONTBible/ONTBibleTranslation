@@ -11,15 +11,15 @@
 
 ### La chasse
 
-À la chasse ou à la guerre, le (*diōgmos* / διωγμός) est la poursuite : quelqu'un court devant, quelqu'un court derrière. Le mot vient du verbe *diōkō*, « poursuivre ». Il a pris ensuite le sens de harcèlement, et c'est le seul que l'on trouve dans le Nouveau Testament.
+À la chasse, le (*diōgmos* / διωγμός) est la poursuite : quelqu'un court devant, quelqu'un court derrière. Le mot vient du verbe *diōkō*, « poursuivre ». Il a pris ensuite le sens de harcèlement, et c'est le seul que l'on trouve dans le Nouveau Testament.
 
-« Persécution » a perdu ce mouvement. *Actes* 8:1 le laisse voir. Après la mort de [[Stefanos]], « *il y eut ce jour-là un grand* diōgmos *contre le* **qāhāl** *qui était à* [[Yerushalayim|Yəřūshālayim]] », et tous, sauf les **shəlīḥīm**, se dispersèrent dans le pays.
+« Persécution » a perdu ce mouvement. *Actes* 8:1 le laisse voir. Après la mort de [[Stefanos]], « *il y eut ce jour-là un grand* diōgmos *contre le* **qāhāl** *qui était à* [[Yerushalayim|Yəřūshālayim]] », et tous, sauf les **shəlīḥīm**, furent dispersés dans le pays.
 
 ### Avec la détresse
 
 Quatre fois sur dix, le mot vient avec *thlipsis*, la détresse, ce qui presse. Dans la parabole du semeur, l'homme sans racine tient un moment. « *Vienne une détresse ou un* diōgmou *à cause de la parole, aussitôt il trébuche* » (*Matthieu* 13:21).
 
-*Marc* 10:30 le glisse dans une promesse. Qui a quitté maison, famille et champs en recevra cent fois plus, dès maintenant, « *avec des* diōgmōn ».
+*Marc* 10:30 le glisse dans une promesse. Qui a quitté maison, famille ou champs à cause de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et de la bonne nouvelle en recevra cent fois plus, dès maintenant, « *avec des* diōgmōn ».
 
 ## D'où nous le savons
 

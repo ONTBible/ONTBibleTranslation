@@ -10,7 +10,7 @@
 
 Une armée se défait, chacun n'est plus à son poste : elle est (*ataktos* / ἄτακτος). Le mot nie *tassō*, « ranger, mettre en ordre ». Les médecins le disent d'une fièvre ou d'un pouls irréguliers, les musiciens d'un air sans rythme.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Thessaloniciens : « *Avertissez les* ataktous, *encouragez ceux qui perdent courage, soutenez les faibles, soyez patients envers tous* » (*1 Thessaloniciens* 5:14). À chacun son geste, et celui-là reçoit un avertissement. La phrase ne dit pas ce que ces gens font. La seconde lettre, avec des mots de la même famille, parlera de ceux qui ne travaillent pas.
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Thessaloniciens : « *Avertissez les* ataktous, *encouragez ceux qui perdent courage, soutenez les faibles, soyez patients envers tous* » (*1 Thessaloniciens* 5:14). À chaque groupe son geste. Pour les *ataktoi*, c'est un avertissement. La phrase ne dit pas ce que ces gens font. La seconde lettre, avec des mots de la même famille, parlera de ceux qui ne travaillent pas.
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 ### Travailler pour quelqu'un
 
-Un homme loue ses bras et travaille pour un maître : le grec ancien dit (*latreuō* / λατρεύω). Le verbe s'est étendu à d'autres liens. On peut *latreuein* des lois, une occasion, la beauté. On le dit aussi du service des dieux, avec prières et offrandes. C'est ce dernier sens que gardent les vingt et un emplois.
+Un homme loue ses bras et travaille pour un maître : le grec ancien dit (*latreuō* / λατρεύω). Le verbe s'est étendu à d'autres liens. On peut *latreuein* aux lois, aux circonstances, à la beauté. On le dit aussi du service des dieux, avec prières et offrandes. C'est ce dernier sens que gardent les vingt et un emplois.
 
 ### Un seul verbe en hébreu
 

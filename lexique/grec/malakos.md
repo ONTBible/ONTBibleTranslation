@@ -10,9 +10,9 @@
 
 Un lit, une joue, une prairie, un tissu : ce qui cède sous la main est (*malakos* / μαλακός). Les Grecs le disent aussi d'un vin léger, d'une voix douce, d'un climat clément.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à la foule de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *Qu'êtes-vous sortis voir ? Un homme vêtu de choses* malaka *? Voici, ceux qui portent les choses* malaka *sont dans les maisons des rois* » (*Matthieu* 11:8). Le mot désigne là une étoffe fine. On était sorti au désert.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] interroge la foule au sujet de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *Qu'êtes-vous sortis voir ? Un homme vêtu de* malakois *? Voici, ceux qui portent les* malaka *sont dans les maisons des rois* » (*Matthieu* 11:8). Le mot désigne là une étoffe fine. Or la foule était sortie au désert (*Matthieu* 11:7).
 
-Une fois, il s'applique à des hommes. [[Shaʾul-de-Tarsos|Shāʾūl]] énumère ceux qui n'hériteront pas du règne d'**ʾĔlohīm**, et les *malakoi* sont dans la liste (*1 Corinthiens* 6:9). Il n'explique pas le mot. « Mous », « efféminés » : on en discute. Abbott-Smith y entend probablement un sens sexuel, à cause de l'emploi du mot chez d'autres auteurs.
+Une fois, il s'applique à des hommes. [[Shaʾul-de-Tarsos|Shāʾūl]] énumère ceux qui n'hériteront pas du règne d'**ʾĔlohīm**, et les *malakoi* sont dans la liste (*1 Corinthiens* 6:9). Il n'explique pas le mot. « Mous », « efféminés » : on en discute. Abbott-Smith y entend probablement un sens sexuel.
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 « *Combien de fois mon frère manquera-t-il la cible envers moi, et lui pardonnerai-je ? Jusqu'à* heptakis *?* » (*Matthieu* 18:21). C'est [[Kefaʾ|Kéfāʾ]] qui demande. Le mot (*heptakis* / ἑπτάκις) est fait de *hepta*, sept, et veut dire « sept fois ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond en reprenant le nombre pour le faire éclater : « *Je ne te dis pas jusqu'à* heptakis, *mais jusqu'à soixante-dix fois sept* » (*Matthieu* 18:22). On peut aussi comprendre soixante-dix-sept fois. *Luc* garde le nombre sept, mais le met dans une seule journée : « *et si* heptakis *par jour il manque la cible envers toi* […] *tu lui pardonneras* » (*Luc* 17:4).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reprend le nombre et le multiplie : « *Je ne te dis pas jusqu'à* heptakis, *mais jusqu'à soixante-dix fois sept* » (*Matthieu* 18:22). On peut aussi comprendre soixante-dix-sept fois. *Luc* garde le nombre sept, mais le met dans une seule journée : « *et si* heptakis *par jour il manque la cible envers toi* […] *tu lui pardonneras* » (*Luc* 17:4).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, *heptakis* répond 13 fois sur 18 à une tournure qui emploie (*paʿam* / פַּעַם | *heptakis* / ἑπτάκις), le coup, la fois. L'hébreu compte ainsi « sept coups », en deux mots. C'est le nombre de bains que l'on ordonne à [[Naʿaman|Naʿămān]] dans le [[Yarden|Yařdén]] (*2 Rois* 5:10).
 

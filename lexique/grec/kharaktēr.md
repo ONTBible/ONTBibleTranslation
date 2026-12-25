@@ -11,7 +11,7 @@
 
 Pour frapper une monnaie, il faut un coin gravé. On appelle (*kharaktēr* / χαρακτήρ) le graveur, son outil, et surtout l'empreinte laissée sur la pièce ou le sceau. Le mot vient de *kharassō*, graver. Notre « caractère » en descend. Il garde ce premier sens quand on parle des caractères d'imprimerie.
 
-La lettre aux Hébreux dit du Fils qu'il est « *le rayonnement de la* **Kāvōd** *et le* kharaktēr *de son* hupostasis » (*Hébreux* 1:3), celle d'**ʾĔlohīm**. *Hupostasis* est un mot difficile : ce qui se tient dessous, la réalité d'une chose.
+La lettre aux Hébreux dit du Fils d'**ʾĔlohīm** qu'il est « *le rayonnement de la* **Kāvōd** *et le* kharaktēr *de son* hupostasis » (*Hébreux* 1:3). « *Son* » renvoie à **ʾĔlohīm**. *Hupostasis* est un mot difficile : ce qui se tient dessous, la réalité d'une chose.
 
 ## D'où nous le savons
 

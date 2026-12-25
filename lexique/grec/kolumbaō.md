@@ -10,7 +10,7 @@
 
 Plonger la tête la première, puis nager : (*kolumbaō* / κολυμβάω) couvre les deux gestes.
 
-Le navire s'est échoué, et l'arrière se défait sous les vagues. Les soldats veulent tuer les prisonniers, de peur que l'un d'eux ne s'échappe à la nage. Le centurion veut sauver [[Shaʾul-de-Tarsos|Shāʾūl]] et les en empêche. Il ordonne « *que ceux qui peuvent* kolumban *se jettent les premiers et gagnent la terre* » (*Actes* 27:43). Les autres suivent sur des planches ou des débris, et tous arrivent.
+Le navire s'est échoué, et l'arrière se défait « *sous la violence* ». Les soldats veulent tuer les prisonniers, de peur que l'un d'eux ne s'échappe à la nage. Le centurion veut sauver [[Shaʾul-de-Tarsos|Shāʾūl]] et les en empêche. Il ordonne « *que ceux qui peuvent* kolumban *se jettent les premiers et gagnent la terre* » (*Actes* 27:43). Les autres suivent sur des planches ou des débris, et tous arrivent.
 
 ## D'où nous le savons
 

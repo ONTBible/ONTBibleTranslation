@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-La (*lonkhē* / λόγχη) est d'abord la pointe de fer d'une lance, avec ses barbes. Le nom est passé à l'arme entière, puis à la troupe qui la porte : on comptait des soldats en « lances ».
+La (*lonkhē* / λόγχη) est d'abord la pointe d'une lance, avec ses barbes. Le nom est passé à l'arme entière, puis à la troupe qui la porte : on comptait des soldats en « lances ».
 
 Un seul verset du Nouveau Testament la nomme. Les soldats voient que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est déjà mort et ne lui brisent pas les jambes. « *Mais l'un des soldats lui piqua le côté d'une* lonkhē, *et aussitôt il sortit du sang et de l'eau* » (*Jean* 19:34).
 

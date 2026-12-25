@@ -10,7 +10,7 @@
 
 À [[Efesos]], une foule crie depuis deux heures. Le secrétaire de la ville la calme : qui donc ignore que la cité est la gardienne du temple « *de la grande* [[Artemis|Artémis]] *et du* diopetous » ? (*Actes* 19:35).
 
-(*Diopetēs* / διοπετής) se dit d'un objet tombé du ciel, ou tombé de Zeus : les dictionnaires donnent les deux. Le verset ne nomme pas l'objet. On comprend une statue, une image sacrée, à laquelle on prêtait cette origine.
+(*Diopetēs* / διοπετής) se dit d'un objet tombé du ciel, ou tombé de [[Zeus]] : les dictionnaires donnent les deux. Le verset ne nomme pas l'objet. On comprend une statue, une image sacrée, à laquelle on prêtait cette origine.
 
 ## D'où nous le savons
 

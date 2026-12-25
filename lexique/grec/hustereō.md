@@ -17,7 +17,7 @@ Une armée se présente un jour après la date convenue. Une autre arrive trop t
 
 ### Il n'y en a plus
 
-À la noce de Kana, le vin « husterēsantos » : il vient à manquer (*Jean* 2:3). Le fils parti au loin a tout dépensé, une famine arrive, « *et lui-même commença à* hustereisthai » (*Luc* 15:14).
+À la noce de [[Qanah-de-Galil|Qānāh]], le vin « husterēsantos » : il vient à manquer (*Jean* 2:3). Le fils parti au loin a tout dépensé, une famine arrive, « *et lui-même commença à* hustereisthai » (*Luc* 15:14).
 
 Le jeune homme qui a tout gardé demande : « *en quoi suis-je encore* husterō *?* » (*Matthieu* 19:20). Dans un autre récit, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à un homme riche : « *Une chose te* husterei » (*Marc* 10:21).
 

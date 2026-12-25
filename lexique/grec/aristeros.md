@@ -11,7 +11,7 @@
 
 ### Un mot poli pour la gauche
 
-Pour lire les signes du ciel, un Grec se tournait vers le septentrion. Ceux qui venaient de la gauche annonçaient le malheur. Alors on évitait de nommer ce côté, et l'on disait (*aristeros* / ἀριστερός), qui voulait dire à peu près « le meilleur ». ==Le nom flatte ce que l'on craint.==
+Pour lire les signes du ciel, un Grec se tournait vers le septentrion. Ceux qui venaient de la gauche annonçaient le malheur. Alors on évitait de nommer ce côté, et l'on disait (*aristeros* / ἀριστερός), qui voulait dire à peu près « meilleur ». ==Le nom flatte ce que l'on craint.==
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il répond surtout à (*səmoʾl* / שְׂמֹאל | *aristeros* / ἀριστερός), 30 emplois sur 41. L'hébreu y voit la gauche, et aussi le septentrion.
 
@@ -19,7 +19,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il répond surt
 
 Le mot seul peut désigner la main : « *Quand tu fais l'aumône, que ta* aristera *ne sache pas ce que fait ta droite* » (*Matthieu* 6:3).
 
-Il désigne aussi une place. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] demandent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de siéger « *l'un à ta droite et l'un à ta gauche, dans ta* **kāvōd** » (*Marc* 10:37). Le mot revient au lieu appelé le Crâne : deux malfaiteurs sont mis en croix avec lui, « *l'un à droite, l'autre à gauche* » (*Luc* 23:33).
+Il désigne aussi une place. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] demandent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de siéger « *l'un à ta droite et l'un à gauche, dans ta* **kāvōd** » (*Marc* 10:37). Le mot revient au lieu appelé le Crâne : deux malfaiteurs sont mis en croix avec lui, « *l'un à droite, l'autre à gauche* » (*Luc* 23:33).
 
 ## D'où nous le savons
 

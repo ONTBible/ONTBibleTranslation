@@ -11,7 +11,7 @@
 
 On libère une ville. On dégage l'entrée d'un port. On tient quitte un homme qui devait de l'argent. Pour tout cela, le grec dit (*eleutheroō* / ἐλευθερόω), rendre libre : ce qui était retenu ne l'est plus.
 
-« *La vérité vous* eleutherōsei », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à des *Yəhūdīm* qui lui ont fait confiance (*Jean* 8:32). Ils s'étonnent : ils n'ont jamais été, disent-ils, esclaves de personne. Il répond en parlant d'une maison : l'esclave n'y demeure pas toujours, le fils y demeure. « *Si donc le fils vous* eleutherōsē*, vous serez réellement libres* » (*Jean* 8:36).
+« *La vérité vous* eleutherōsei », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à des [[Ioudaioi|Yəhūdīm]] qui lui ont fait confiance (*Jean* 8:32). Ils s'étonnent : ils n'ont jamais été, disent-ils, esclaves de personne. Il répond en parlant d'une maison : l'esclave n'y demeure pas toujours, le fils y demeure. « *Si donc le fils vous* eleutherōsē*, vous serez réellement libres* » (*Jean* 8:36).
 
 Quatre des sept emplois sont dans la lettre aux Romains. Le verbe y prend un tour inattendu : « eleutherōthentes *de la* **ḥattāʾth**, *vous avez été asservis à la* **tsədāqāh** » (*Romains* 6:18). ==On quitte un maître et l'on en sert un autre.==
 

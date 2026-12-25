@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Un médecin examine un malade et dit ce qu'il a. Un interprète dit ce que vaut un rêve. Les Grecs ont employé pour l'un et l'autre (*diakrisis* / διάκρισις), l'acte de distinguer, tiré de *diakrinō*.
+Un médecin examine un malade et dit ce qu'il a. Un interprète dit ce qu'annonce un rêve. Les Grecs ont employé pour l'un et l'autre (*diakrisis* / διάκρισις), l'acte de distinguer, tiré de *diakrinō*.
 
-La lettre aux Hébreux en fait le fruit d'un entraînement. La nourriture solide est pour les adultes, « *ceux qui, par l'habitude, ont les sens exercés à la* diakrisis *du bien et du mal* » (*Hébreux* 5:14). Celui qui en reste au lait est un petit enfant.
+La lettre aux Hébreux en fait le fruit d'un entraînement. La nourriture solide est pour les adultes, « *ceux qui, par l'habitude, ont les sens exercés à la* diakrisin *du bien et du mal* » (*Hébreux* 5:14). Celui qui en reste au lait est un petit enfant.
 
 ### Deux emplois au pluriel
 

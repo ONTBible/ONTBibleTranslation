@@ -14,7 +14,7 @@ Le miel, le jaune d'œuf, la jeune pousse, le visage d'un homme qui a peur : le 
 
 Avant le partage des pains, on fait asseoir la foule « *sur l'herbe* khlōrō » (*Marc* 6:39). L'herbe est fraîche, vivante.
 
-L'Apocalypse garde ce vert pour les plantes : « *toute herbe* khlōros *fut brûlée* » (*Apocalypse* 8:7). Mais elle donne aussi la même couleur à un cheval : « *et voici un cheval* khlōros, *et celui qui était assis dessus avait pour nom la Mort* » (*Apocalypse* 6:8). On peut comprendre « pâle » ou « verdâtre ». Le grec ne change pas de mot entre le pré et la Mort.
+L'Apocalypse garde ce vert pour les plantes : « *toute herbe* khlōros *fut brûlée* » (*Apocalypse* 8:7). Mais elle donne aussi la même couleur à un cheval : « *et voici un cheval* khlōros, *et celui qui était assis dessus avait pour nom la Mort* » (*Apocalypse* 6:8). On peut comprendre « pâle » ou « verdâtre ».
 
 ## D'où nous le savons
 

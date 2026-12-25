@@ -12,7 +12,7 @@
 
 Dans les cités grecques, un chœur coûtait cher. Un riche citoyen payait la troupe pour la fête : c'était *khorēgeō*. Le verbe a fini par dire « fournir », largement. Avec *epi* devant, (*epikhorēgeō* / ἐπιχορηγέω) garde ce sens. On le trouve pour un mari qui donne à sa femme ce qu'il lui faut.
 
-Les lettres le disent d'**ʾĔlohīm**, « *celui qui* epikhorēgōn *la semence au semeur* » (*2 Corinthiens* 9:10), et qui fournit aussi la **Řūaḥ** (*Galates* 3:5). Le corps entier est de même nourri par ses jointures (*Colossiens* 2:19).
+Les lettres le disent d'**ʾĔlohīm**, « *celui qui* epikhorēgōn *la semence au semeur* » (*2 Corinthiens* 9:10), et qui fournit aussi la **Řūaḥ** (*Galates* 3:5). Le corps entier est de même pourvu par ses jointures et ses ligaments (*Colossiens* 2:19).
 
 La deuxième lettre de [[Kefaʾ|Kéfāʾ]] s'en sert dans les deux sens. D'abord un ordre : « epikhorēgēsate *dans votre* **ʾĕmūnāh** *la valeur* » (*2 Pierre* 1:5). Puis une promesse, six versets plus loin : l'entrée dans le règne « *vous* epikhorēgēthēsetai *richement* » (*2 Pierre* 1:11).
 

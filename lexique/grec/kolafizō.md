@@ -8,7 +8,7 @@
 
 Des coups portés à la main sur quelqu'un qui les subit : c'est (*kolafizō* / κολαφίζω). Les dictionnaires hésitent sur la main. Pour l'un, elle est fermée, et ce sont des coups de poing. L'autre pense aussi à la gifle.
 
-Le conseil vient de déclarer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passible de mort. On lui crache au visage, « *et ils* ekolafisan auton ; *d'autres le giflèrent* » (*Matthieu* 26:67). Ici, les deux gestes ont chacun leur verbe.
+Le conseil vient de déclarer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passible de mort. On lui crache au visage, « *et ils le* ekolafisan ; *d'autres le giflèrent* » (*Matthieu* 26:67). Ici, les deux gestes ont chacun leur verbe.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] compte ces coups dans la vie des **shəlīḥīm** : « *nous avons faim, nous avons soif, nous sommes nus,* kolafizometha » (*1 Corinthiens* 4:11).
 

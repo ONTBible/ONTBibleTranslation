@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-*Exousia* est le pouvoir, le droit d'agir. (*katexousiazō* / κατεξουσιάζω), c'est l'exercer sur quelqu'un, et *kata* fait sentir le poids : le pouvoir vient d'en haut et il appuie.
+*Exousia* est le pouvoir, le droit d'agir. (*katexousiazō* / κατεξουσιάζω), c'est l'exercer sur quelqu'un. Le *kata* du début marque que ce pouvoir s'applique à d'autres, placés dessous.
 
 Les deux emplois du Nouveau Testament sont la même parole. Dix disciples s'indignent contre deux autres. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les appelle et leur dit : « *Vous savez que les chefs des* **gōyim** *dominent sur eux, et que les grands* katexousiazousin *sur eux* » (*Matthieu* 20:25 ; presque de même *Marc* 10:42).
 

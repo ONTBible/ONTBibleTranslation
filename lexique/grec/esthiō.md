@@ -23,11 +23,11 @@ Au passé, le mot change entièrement de visage : *efagon*, « j'ai mangé ».
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu est presque toujours (*ʾākhal* / אָכַל | *esthiō* / ἐσθίω) : 169 fois sur 186. C'est le verbe du Jardin : « *De tout arbre du jardin, manger, tu mangeras* » (*Genèse* 2:16).
 
-L'hébreu dit couramment « manger du pain » pour « prendre un repas ». La tournure passe dans le grec de ces textes. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Thessaloniciens : « *nous n'avons pas* efagomen *gratuitement de pain chez quelqu'un* » (*2 Thessaloniciens* 3:8). Il ajoute qu'il a travaillé nuit et jour, pour ne peser sur personne.
+L'hébreu dit couramment « manger du pain » pour « prendre un repas ». La tournure passe dans le grec de ces textes. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Thessaloniciens : « *nous n'avons pas* efagomen *gratuitement de pain chez quelqu'un* » (*2 Thessaloniciens* 3:8). Il ajoute qu'ils ont travaillé nuit et jour, pour ne peser sur personne.
 
 ### Ce que mange le feu
 
-Le feu mange aussi, en hébreu comme en grec. **YHWH** est appelé « *un feu qui mange* », *ʾésh ʾokhəlāh* (*Deutéronome* 4:24). La lettre aux Hébreux parle d'une ardeur de feu « *qui va* esthiein *les adversaires* » (*Hébreux* 10:27). ==Ce qui est mangé disparaît.== La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] le dit même de la rouille : celle de l'or entassé mangera les chairs des riches (*Jacques* 5:3).
+Le feu mange aussi, en hébreu comme en grec. **YHWH** est appelé « *un feu qui mange* », *ʾésh ʾokhəlāh* (*Deutéronome* 4:24). La lettre aux Hébreux parle d'une ardeur de feu « *qui va* esthiein *les adversaires* » (*Hébreux* 10:27). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] le dit même de la rouille : celle de l'or et de l'argent mangera les chairs des riches (*Jacques* 5:3).
 
 ### Tout, ou des légumes
 

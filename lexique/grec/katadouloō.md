@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-*Douloō*, c'est faire de quelqu'un un esclave. Avec *kata*, le verbe (*katadouloō* / καταδουλόω) insiste : on l'asservit tout à fait. Les Grecs le disaient d'une cité soumise, et aussi d'une peur ou d'un amour qui ôte à un homme son courage.
+*Douloō*, c'est faire de quelqu'un un esclave. Avec *kata*, le verbe (*katadouloō* / καταδουλόω) dit qu'on l'y réduit. Les Grecs l'employaient pour une cité soumise, et aussi pour une peur ou un amour qui asservit un homme du dedans.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois, chaque fois contre des hommes qui s'imposent parmi les frères. Aux Corinthiens, il écrit avec ironie : « *Vous supportez qu'on vous* katadouloi, *qu'on vous dévore, qu'on vous prenne, qu'on s'élève, qu'on vous frappe au visage* » (*2 Corinthiens* 11:20).
 

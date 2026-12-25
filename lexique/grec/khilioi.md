@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-### Mille, à la grecque
+### Le nombre
 
-Mille drachmes, mille cavaliers, mille jours : (*khilioi* / χίλιοι) est le nombre, et il s'accorde avec ce qu'il compte. On ajoute le reste à la suite. Deux témoins parlent ainsi « *mille deux cent soixante jours* » (*Apocalypse* 11:3).
+Mille drachmes, mille cavaliers, mille jours : (*khilioi* / χίλιοι) est le nombre, et il s'accorde avec ce qu'il compte. Dans l'Apocalypse, une voix annonce que ses deux témoins parleront en **nəvīʾīm** pendant « khilias *deux cent soixante jours* » (*Apocalypse* 11:3).
 
 Sous ce mot, la Septante, la traduction grecque de la Bible hébraïque, a presque toujours (*ʾèlèf* / אֶלֶף | *khilioi* / χίλιοι) : 159 emplois comparés sur 166.
 
@@ -20,7 +20,7 @@ Une lettre de [[Kefaʾ|Kéfāʾ]] demande de ne pas oublier une chose : « *un 
 
 ### Les mille ans de l'Apocalypse
 
-Le chapitre 20 de l'Apocalypse répète « mille ans » dans six versets de suite. Le dragon est lié « khilia *ans* » (*Apocalypse* 20:2) ; d'autres revivent et règnent avec l'Oint pendant ce temps (20:4). Le texte ne dit pas s'il faut compter des années, ou entendre une durée immense, comme dans le psaume.
+Le chapitre 20 de l'Apocalypse répète « mille ans » dans six versets de suite. Le dragon est lié « khilia *ans* » (*Apocalypse* 20:2) ; d'autres vivent et règnent avec l'Oint pendant ce temps (20:4). Le texte ne dit pas s'il faut compter des années, ou entendre une durée immense, comme dans le psaume.
 
 ## D'où nous le savons
 

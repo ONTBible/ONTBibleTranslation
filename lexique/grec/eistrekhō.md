@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-[[Rode|Rodē]] est venue écouter à la porte où l'on frappe. Elle reconnaît la voix de [[Kefaʾ|Kéfāʾ]]. « *De joie, elle n'ouvrit pas le portail, mais,* eisdramousa, *elle annonça que* [[Kefaʾ|Kéfāʾ]] *se tenait devant le portail* » (*Actes* 12:14).
+[[Rode|Rodē]] est venue répondre à la porte où l'on frappe. Elle reconnaît la voix de [[Kefaʾ|Kéfāʾ]]. « *De joie, elle n'ouvrit pas le portail, mais,* eisdramousa, *elle annonça que* [[Kefaʾ|Kéfāʾ]] *se tenait devant le portail* » (*Actes* 12:14).
 
 Le verbe (*eistrekhō* / εἰστρέχω) veut dire courir vers l'intérieur : *eis*, « dedans », et *trekhō*, « courir ». La forme *eisdramousa*, « étant rentrée en courant », vient d'une autre racine que le grec prête à ce verbe pour le passé.
 

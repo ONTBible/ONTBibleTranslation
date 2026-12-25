@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Une femme saigne depuis douze ans. Elle a « *beaucoup souffert de la part de nombreux* iatrōn, *et dépensé tout ce qu'elle avait, sans en tirer aucun profit* » (*Marc* 5:26). L'(*iatros* / ἰατρός) est celui qui soigne : le médecin, et aussi le chirurgien. Son nom vient du verbe *iaomai*, « guérir ». L'histoire de cette femme montre l'écart qu'il peut y avoir entre le nom et le résultat.
+Une femme saigne depuis douze ans. Elle a « *beaucoup souffert de la part de nombreux* iatrōn, *et dépensé tout ce qu'elle avait, sans en tirer aucun profit* » (*Marc* 5:26). L'(*iatros* / ἰατρός) est celui qui soigne : le médecin, et aussi le chirurgien. Son nom vient du verbe *iaomai*, « guérir ».
 
 À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] devine le proverbe qu'on va lui opposer : « *Iatre, soigne-toi toi-même* » (*Luc* 4:23). Les gens veulent voir chez eux ce qu'il a fait à [[Kefar-Naḥum|Kəfař-Naḥūm]].
 

@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Une pièce d'argent que tous les marchands acceptent est (*dokimos* / δόκιμος) : elle a cours. Le mot vient de *dekhomai*, recevoir. ==Est *dokimos* ce que l'on reçoit sans hésiter==, parce qu'on l'a vérifié. Il se dit du métal, puis d'un homme à qui l'on se fie.
+Une pièce d'argent que tous les marchands acceptent est (*dokimos* / δόκιμος) : elle a cours. Le mot vient de *dekhomai*, recevoir. ==Est *dokimos* ce que l'on accepte après l'avoir vérifié==. Il se dit du métal, puis d'un homme à qui l'on se fie.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie ainsi quand [[ʾAvraham|ʾAvřāhām]] achète un champ : il pèse quatre cents sicles d'argent, un argent qui a cours chez le marchand (*Genèse* 23:16). Ailleurs, c'est l'or ou l'argent affiné (*1 Chroniques* 29:4). Les emplois comparés ne sont que trois.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie ainsi quand [[ʾAvraham|ʾAvřāhām]] achète un champ : il pèse quatre cents sicles d'argent, un argent qui a cours chez le marchand (*Genèse* 23:16). Ailleurs, c'est l'or affiné (*1 Chroniques* 28:18), ou l'argent affiné (*1 Chroniques* 29:4). Les emplois comparés ne sont que trois.
 
 Appliqué à quelqu'un, le mot demande : reçu par qui ? [[Shaʾul-de-Tarsos|Shāʾūl]] répond : « *Ce n'est pas celui qui se recommande lui-même qui est* dokimos, *mais celui que le Seigneur recommande* » (*2 Corinthiens* 10:18). Il salue à [[Rome|Rōmē]] un certain [[Apelles|Apellēs]], « *le* dokimon *en l'Oint* » (*Romains* 16:10), sans dire ce que cet homme a traversé.
 

@@ -12,7 +12,7 @@ De la myrrhe, de l'aloès, une matière à l'odeur forte : (*arōma* / ἄρωμ
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les quinze emplois comparés rendent tous (*bèsèm* / בֶּשֶׂם | *arōma* / ἄρωμα), « épice ». La reine de [[Shevaʾ|Shəvāʾ]] en fait porter par ses chameaux, avec de l'or et des pierres (*2 Chroniques* 9:1). Des fils de **kohănīm** en préparent le mélange (*1 Chroniques* 9:30).
 
-Le Nouveau Testament a le mot quatre fois, toujours pour le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mort. Deux hommes le lient de linges « *avec les* arōmatōn, *comme les* Yəhūdīm *ont coutume d'ensevelir* » (*Jean* 19:40). Trois femmes en achètent, une fois le shabbat passé, pour venir l'oindre (*Marc* 16:1). À l'aube, des femmes les apportent au tombeau (*Luc* 24:1).
+Le Nouveau Testament a le mot quatre fois, toujours pour le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mort. Deux hommes le lient de linges « *avec les* arōmatōn, *comme les* [[Ioudaioi|Yəhūdīm]] *ont coutume d'ensevelir* » (*Jean* 19:40). Trois femmes en achètent, une fois le shabbat passé, pour venir l'oindre (*Marc* 16:1). À l'aube, des femmes les apportent au tombeau (*Luc* 24:1).
 
 ## D'où nous le savons
 

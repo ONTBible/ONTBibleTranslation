@@ -14,7 +14,7 @@ Il joue de la lyre, et il chante en même temps. Le nom (*kitharōdos* / κιθ�
 
 L'*Apocalypse* a deux fois le mot, et deux fois avec une voix. La première descend du **shāmayim** : « *la voix que j'entendis était comme celle de* kitharōdōn » (*Apocalypse* 14:2). Des gens chantent alors un chant nouveau devant le trône (*Apocalypse* 14:3).
 
-La seconde s'éteint. Un **malʾākh** jette dans la mer une pierre grande comme une meule et dit à la grande ville, [[Bavel|Bāvèl]] : « *la voix des* kitharōdōn, *des musiciens, des joueurs de flûte et de trompette ne sera plus entendue chez toi* » (*Apocalypse* 18:22). Le même verset fait taire aussi les artisans et le bruit du moulin.
+La seconde s'éteint. Un **malʾākh** jette dans la mer une pierre grande comme une meule et dit à la grande ville, [[Bavel|Bāvèl]] : « *la voix des* kitharōdōn, *des musiciens, des joueurs de flûte et de trompette ne sera plus entendue chez toi* » (*Apocalypse* 18:22). D'après le même verset, on n'y trouvera plus d'artisan, et on n'y entendra plus le moulin.
 
 ## D'où nous le savons
 

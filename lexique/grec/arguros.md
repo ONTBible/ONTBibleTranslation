@@ -13,7 +13,7 @@
 
 Un métal blanc qui luit : c'est l'argent, (*arguros* / ἄργυρος). On rattache son nom à un ancien adjectif qui voulait dire « brillant ». Le mot désigne d'abord la matière, celle qu'on extrait et qu'on travaille. Pour la monnaie, le grec a plutôt *argurion*, mais la frontière n'est pas étanche.
 
-Il vient volontiers en compagnie de l'or. « *Ne vous procurez ni or, ni* arguros, *ni cuivre pour vos ceintures* » (*Matthieu* 10:9), dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux Douze qu'il envoie. La liste descend du métal le plus cher au moins cher.
+Dans ses cinq emplois, il vient en compagnie de l'or. « *Ne vous procurez ni or, ni* arguros, *ni cuivre pour vos ceintures* » (*Matthieu* 10:9), dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux Douze qu'il envoie.
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'en prend aux riches : « *Votre or et votre* arguros *sont rouillés, et leur rouille sera un témoignage contre vous* » (*Jacques* 5:3).
 

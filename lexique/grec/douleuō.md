@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe rend p
 
 ### Changer de maître
 
-Des auditeurs protestent devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : ils sont **zèřaʿ** d'[[ʾAvraham|ʾAvřāhām]], « *et nous ne* dedouleukamen *à personne, jamais* » (*Jean* 8:33). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, nomme d'autres maîtres que les hommes. On ne doit plus *douleuein* la **ḥattāʾth** (*Romains* 6:6). Et il demande aux Galates, appelés à la liberté, d'en faire ceci : « *par l'amour,* douleuete *les uns aux autres* » (*Galates* 5:13).
+Des auditeurs protestent devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : ils sont **zèřaʿ** d'[[ʾAvraham|ʾAvřāhām]], « *et nous ne* dedouleukamen *à personne, jamais* » (*Jean* 8:33). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, nomme d'autres maîtres que les hommes. L'homme d'avant a été crucifié avec l'Oint, « *pour que nous ne* douleuein *plus la* **ḥattāʾth** » (*Romains* 6:6). Et il demande aux Galates, appelés à la liberté, d'en faire ceci : « *par l'amour,* douleuete *les uns aux autres* » (*Galates* 5:13).
 
 ## D'où nous le savons
 

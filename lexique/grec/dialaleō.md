@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-Un muet vient de retrouver la parole : [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] parle de nouveau. Et voilà que tout le pays parle à son tour. « *Dans toute la région montagneuse de* [[Yehudah|Yəhūdāh]], dielaleito *toutes ces choses* » (*Luc* 1:65) : on se les racontait, on en discutait partout.
+Un muet vient de retrouver la parole : [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] parle de nouveau. Et voilà que toute une région parle à son tour. « *Dans toute la région montagneuse de* [[Yehudah|Yəhūdāh]], dielaleito *toutes ces choses* » (*Luc* 1:65) : on se les racontait, on en discutait partout.
 
 Le verbe (*dialaleō* / διαλαλέω) est fait de *laleō*, parler, et de *dia*, qui fait ici passer la parole de l'un à l'autre. ==C'est parler d'une chose à plusieurs.==
 
-Le second emploi est plus sombre. Des scribes et des *Pəřūshīm* viennent de voir une main guérie un jour de *shabbāth*. Ils sont remplis d'une rage folle, « *et ils* dielaloun *entre eux de ce qu'ils pourraient faire à* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Luc* 6:11). Seul Luc emploie ce verbe dans le Nouveau Testament.
+Le second emploi est plus sombre. Des scribes et des [[Farisaioi|Pəřūshīm]] viennent de voir une main guérie un jour de *shabbāth*. Ils sont remplis d'une rage folle, « *et ils* dielaloun *entre eux de ce qu'ils pourraient faire à* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Luc* 6:11). Seul Luc emploie ce verbe dans le Nouveau Testament.
 
 ## D'où nous le savons
 

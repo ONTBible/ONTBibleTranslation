@@ -15,7 +15,7 @@ Seule la lettre aux Hébreux a le mot, deux fois. La première, c'est une règle
 
 La seconde a de quoi surprendre, car on y traite un manquement comme un acte qu'on annule. L'Oint « *a été manifesté pour* l'athetēsin *de la* **ḥattāʾth** *par son sacrifice* », une seule fois, alors que le **kohén gādōl** entre chaque année dans le lieu **qādōsh** (*Hébreux* 9:26).
 
-Dans la Septante, d'après Abbott-Smith, le nom désigne plutôt une conduite infidèle ou rebelle.
+Dans la Septante, la traduction grecque de la Bible hébraïque, le nom désigne plutôt une conduite infidèle ou rebelle.
 
 ## D'où nous le savons
 

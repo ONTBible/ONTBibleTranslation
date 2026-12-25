@@ -12,7 +12,7 @@
 
 Le berger appelle ses brebis par leur nom, « *et il les* exagei » (*Jean* 10:3). Une fois dehors, il marche devant elles. (*exagō* / ἐξάγω) est fait de *ex*, « hors de », et de *agō*, « mener ». Les Grecs le disent d'un prisonnier qu'on relâche, d'un condamné qu'on mène à la mort, d'une marchandise qu'on exporte.
 
-Les récits connaissent les deux premiers cas. Des soldats « exagousin » [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *pour le mettre en croix* » (*Marc* 15:20). Et quatre fois dans les *Actes*, on sort de prison. Un **malʾākh** ouvre les portes de nuit et fait sortir les envoyés (*Actes* 5:19). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, refuse de partir en cachette : que les magistrats « *viennent eux-mêmes et nous* exagagetōsan » (*Actes* 16:37).
+Les récits connaissent les deux premiers cas. Des soldats « exagousin » [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *pour le mettre en croix* » (*Marc* 15:20). Et quatre fois dans les *Actes*, on sort de prison. Un **malʾākh** ouvre les portes de nuit et fait sortir les **shəlīḥīm** (*Actes* 5:19). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, refuse de partir en cachette : que les magistrats « *viennent eux-mêmes et nous* exagagetōsan » (*Actes* 16:37).
 
 ### La sortie d'un peuple
 

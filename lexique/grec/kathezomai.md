@@ -12,7 +12,7 @@ Il est environ midi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], fatigué de la route, �
 
 ### Assis pour apprendre, assis pour enseigner
 
-À douze ans, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est retrouvé dans le Temple, « kathezomenon *au milieu des maîtres, les écoutant et les interrogeant* » (*Luc* 2:46). Le jour de son arrestation, il rappelle à la foule : « *chaque jour, dans le Temple*, ekathezomēn *à enseigner, et vous ne m'avez pas saisi* » (*Matthieu* 26:55). Les Grecs disaient aussi ce verbe d'un maître qui tient sa leçon.
+À douze ans, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est retrouvé dans le Temple, « kathezomenon *au milieu des maîtres, les écoutant et les interrogeant* » (*Luc* 2:46). Au moment où on l'arrête, il rappelle à la foule : « *chaque jour, dans le Temple*, ekathezomēn *à enseigner, et vous ne m'avez pas saisi* » (*Matthieu* 26:55). Les Grecs disaient aussi ce verbe d'un maître qui tient sa leçon.
 
 Il désigne encore ceux qui siègent. Au conseil qui juge [[Stefanos]], tous « *les* kathezomenoi » fixent les yeux sur lui, et ils voient son visage « *comme un visage de* **malʾākh** » (*Actes* 6:15).
 

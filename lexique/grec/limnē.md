@@ -12,13 +12,13 @@ En grec, *limnē* désigne une eau qui reste : une mare laissée par le fleuve, 
 
 ### Le lac de Gennēsaret
 
-Chez *Luc*, les cinq emplois parlent du même lac. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tient « *près de la* limnē *de Gennēsaret* » (*Luc* 5:1). Il dit à ses disciples : « *Passons de l'autre côté de la* limnē » (*Luc* 8:22). Pendant la traversée, un tourbillon de vent s'abat sur elle, et la barque se remplit (*Luc* 8:23).
+Chez *Luc*, les cinq emplois parlent du même lac. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tient « *près de la* limnēn *de Gennēsaret* » (*Luc* 5:1). Il dit à ses disciples : « *Passons de l'autre côté de la* limnēs » (*Luc* 8:22). Pendant la traversée, un tourbillon de vent s'abat sur l'eau, et ils sont en danger (*Luc* 8:23).
 
 ### L'étang de feu
 
-Les six autres emplois sont dans l'*Apocalypse*, et cette *limnē* brûle. La bête et le faux **nāvīʾ** y sont jetés vivants, dans « *la* limnē *de feu qui brûle avec du soufre* » (*Apocalypse* 19:20). Le *diabolos* les y rejoint (*Apocalypse* 20:10).
+Les six autres emplois sont dans l'*Apocalypse*, et cette *limnē* brûle. La bête et le faux **nāvīʾ** y sont jetés vivants, dans « *la* limnēn *de feu qui brûle avec du soufre* » (*Apocalypse* 19:20). Le *diabolos* les y rejoint (*Apocalypse* 20:10).
 
-Puis vient ce qu'on n'attend pas : « *Et la mort et le* hadēs *furent jetés dans la* limnē *de feu. Cette mort est la deuxième, la* limnē *de feu* » (*Apocalypse* 20:14). ==La mort elle-même y est jetée.== Le *hadēs* est le séjour des morts. Le livre distingue donc deux lieux, que le mot « enfer » a souvent fondus en français.
+Quelques versets plus loin : « *Et la mort et le* hadēs *furent jetés dans la* limnēn *de feu. Ceci est la deuxième mort, la* limnē *de feu* » (*Apocalypse* 20:14). ==La mort elle-même y est jetée.== Le *hadēs* est le lieu où sont les morts. Le livre distingue donc deux lieux, que le mot « enfer » a souvent fondus en français.
 
 ## D'où nous le savons
 

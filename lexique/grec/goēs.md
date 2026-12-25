@@ -11,7 +11,7 @@
 
 Un homme prétend agir par des forces que les autres n'ont pas. Les Grecs l'appellent (*goēs* / γόης) : le sorcier, puis l'escamoteur et le charlatan. On rattache parfois le mot à *goaō*, gémir, se lamenter : le *goēs* aurait d'abord été celui qui se lamente.
 
-Une lettre à [[Timoteos|Timotheos]] annonce des temps durs : « *des hommes mauvais et des* goētes *iront vers le pire, égarant et égarés* » (*2 Timothée* 3:13). « Imposteurs » convient. La suite, « *égarant et égarés* », va dans ce sens. Celui de sorcier reste possible derrière.
+Une lettre à [[Timoteos|Timotheos]] annonce des temps durs : « *des hommes mauvais et des* goētes *iront vers le pire, égarant et égarés* » (*2 Timothée* 3:13). « Imposteurs » convient. La suite, « *égarant et égarés* », va dans ce sens. Mais le texte n'exclut pas des sorciers.
 
 ## D'où nous le savons
 

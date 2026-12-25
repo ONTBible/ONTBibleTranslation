@@ -18,7 +18,7 @@ Il veut dire perdre. Il veut dire aussi ==détruire, faire périr==. Et quand le
 
 Des disciples, dans une barque qui se remplit, réveillent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Maître, cela ne te fait rien que nous* apollumetha *?* » (*Marc* 4:38). De vieilles outres où l'on verse du vin nouveau éclatent, et elles aussi périssent (*Luc* 5:37). [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] va chercher l'enfant pour le faire périr, et c'est encore ce verbe (*Matthieu* 2:13).
 
-La parabole du fils parti au loin joue sur les deux sens. Loin de chez lui, il dit : « *moi, ici, je* apollumai *de faim* » (*Luc* 15:17). À son retour, le père dit : « *il était* apolōlōs, *et il a été trouvé* » (*Luc* 15:24). Le fils parlait de mourir, le père parle d'un fils perdu.
+La parabole du fils parti au loin joue sur les deux sens. Loin de chez lui, il dit : « *moi, ici,* j'apollumai *de faim* » (*Luc* 15:17). À son retour, le père dit : « *il était* apolōlōs, *et il a été trouvé* » (*Luc* 15:24). Le fils parlait de mourir, le père parle d'un fils perdu.
 
 ### L'hébreu avait déjà ce mot double
 
@@ -28,7 +28,7 @@ Or *ʾāvad* couvre le même terrain. Les ânesses de [[Qish|Qīsh]] se sont ég
 
 ==Ce qui est perdu ainsi, on peut encore le chercher.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de même chez [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]] : le fils de l'homme est venu « *chercher et délivrer ce qui est* apolōlos » (*Luc* 19:10).
 
-### Perdre son nèfèsh
+### Perdre son **nèfèsh**
 
 « *Celui qui voudra sauver son* **nèfèsh** l'apolesei ; *mais celui qui* apolesē *son* **nèfèsh** *à cause de moi le trouvera* » (*Matthieu* 16:25). Le **nèfèsh** est la vie d'un être qui respire.
 

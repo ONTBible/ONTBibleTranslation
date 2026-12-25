@@ -18,7 +18,7 @@ Le français partage tout cela entre « travail », « action », « ouvrag
 
 ### Dire et faire
 
-L'*ergon* s'oppose volontiers à la parole. Deux disciples, après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], se souviennent d'un **nāvīʾ** « *puissant en* ergō *et en parole* » (*Luc* 24:19). Lui-même disait des scribes et des *Pəřūshīm* : « *ne faites pas selon leurs* erga, *car ils disent et ne font pas* » (*Matthieu* 23:3).
+L'*ergon* s'oppose volontiers à la parole. Deux disciples, après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], se souviennent d'un **nāvīʾ** « *puissant en* ergō *et en parole* » (*Luc* 24:19). Lui-même disait des scribes et des [[Farisaioi|Pəřūshīm]] : « *ne faites pas selon leurs* erga, *car ils disent et ne font pas* » (*Matthieu* 23:3).
 
 ### Deux mots hébreux
 

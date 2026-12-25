@@ -23,7 +23,7 @@ Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], des hommes règlent un salaire : « 
 
 ### Ce qu'il n'achète pas
 
-[[Shimʿon-le-magicien|Shimʿōn, le magicien]], offre une somme pour avoir le pouvoir des **shəlīḥīm**. [[Kefaʾ|Kéfāʾ]] lui répond : « *Que ton* argurion *aille à la perte avec toi, parce que tu as cru acquérir à prix d'argent le don* d'**ʾĔlohīm** » (*Actes* 8:20).
+[[Shimʿon-le-magicien|Shimʿōn, le magicien]], offre une somme pour avoir le pouvoir des **shəlīḥīm**. [[Kefaʾ|Kéfāʾ]] lui répond : « *Que ton* argurion *aille à la perte avec toi, parce que tu as cru acquérir avec des richesses le don* d'**ʾĔlohīm** » (*Actes* 8:20).
 
 ## D'où nous le savons
 

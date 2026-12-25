@@ -14,7 +14,7 @@ On noue une corde à une poutre, on fixe une chose à une autre : c'est le premi
 
 ### S'attacher à, toucher
 
-Les autres ont la forme où l'on agit pour soi : s'attacher à, saisir, toucher. ==C'est un contact qui tient.== Un homme couvert de lèpre demande à être purifié. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *étendit la main et* l'hēpsato » (*Matthieu* 8:3). Le geste vient avant la parole qui purifie.
+Les autres ont la forme où l'on agit pour soi : s'attacher à, saisir, toucher. ==C'est un contact qui tient.== Un lépreux demande à être purifié. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *étendit la main et* l'hēpsato » (*Matthieu* 8:3).
 
 Une femme fait le geste dans l'autre sens, au milieu d'une foule, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se retourne : « *Qui* hēpsato *mes vêtements ?* » (*Marc* 5:30).
 

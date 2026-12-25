@@ -12,7 +12,7 @@ Un homme court et ne s'arrête qu'en un lieu où l'on ne peut plus le prendre, u
 
 À [[Ikonion]], des gens s'apprêtent à outrager et à lapider [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]]. Ils l'apprennent, et « katefugon *dans les villes de* [[Lukaonia]], [[Lustra]] *et* [[Derbe|Derbē]] » (*Actes* 14:6).
 
-La lettre aux Hébreux parle d'un refuge sans murs : « *nous qui avons* katafugontes *pour saisir l'espérance placée devant nous* » (*Hébreux* 6:18). Le verset suivant la compare à une ancre, solide, qui entre jusque derrière le voile.
+La lettre aux Hébreux parle d'un refuge sans murs : « *nous, les* katafugontes, *pour saisir l'espérance placée devant nous* » (*Hébreux* 6:18). Le verset suivant la compare à une ancre, solide, qui entre jusque derrière le voile.
 
 ## D'où nous le savons
 

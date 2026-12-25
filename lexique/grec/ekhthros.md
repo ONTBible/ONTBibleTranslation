@@ -13,7 +13,7 @@
 
 ### Haï, et qui hait
 
-Pendant que les gens dorment, un homme sème de la mauvaise herbe dans le champ d'un autre. Le maître comprend tout de suite : « *Un homme* ekhthros *a fait cela* » (*Matthieu* 13:28).
+Pendant que les gens dorment, un homme sème de la mauvaise herbe dans le champ d'un autre. Le maître dit à ses serviteurs : « *Un homme* ekhthros *a fait cela* » (*Matthieu* 13:28).
 
 (*ekhthros* / ἐχθρός) vient d'*ekhthos*, la haine. Le mot marche dans les deux sens : celui qu'on hait, et celui qui hait. Les Grecs le distinguaient du *polemios*, l'adversaire à la guerre. L'*ekhthros* pouvait être ==un ancien ami==, dont on s'est éloigné.
 

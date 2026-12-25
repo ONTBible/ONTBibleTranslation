@@ -11,7 +11,7 @@
 
 Un homme quitte sa charge, un autre la prend : le second est le (*diadokhos* / διάδοχος). Le nom vient du verbe *diadekhomai*, « recevoir à son tour ». Les Grecs l'emploient pour le commandement d'une armée ou d'une flotte, et aussi pour la lumière qui succède au sommeil.
 
-Ici, c'est un gouverneur : « *Deux ans s'étant accomplis,* [[Felix|Fēlix]] *reçut pour* diadokhon *Porkios* [[Festos|Fēstos]] » (*Actes* 24:27). Le successeur trouve [[Shaʾul-de-Tarsos|Shāʾūl]] encore lié : [[Felix|Fēlix]] l'a laissé ainsi pour plaire aux *Yəhūdīm*.
+Ici, c'est un gouverneur : « *Deux ans s'étant accomplis,* [[Felix|Fēlix]] *reçut pour* diadokhon *Porkios* [[Festos|Fēstos]] » (*Actes* 24:27). Le successeur trouve [[Shaʾul-de-Tarsos|Shāʾūl]] encore lié : [[Felix|Fēlix]] l'a laissé ainsi pour plaire aux [[Ioudaioi|Yəhūdīm]].
 
 ## D'où nous le savons
 

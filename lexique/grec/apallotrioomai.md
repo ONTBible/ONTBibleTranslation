@@ -10,7 +10,7 @@
 
 *Allotrios*, c'est « ce qui est à un autre ». Le verbe (*apallotrioomai* / ἀπαλλοτριόομαι) dit que l'on est devenu cet autre : ==étranger à ce dont on pourrait être==. Les Grecs l'employaient aussi pour un bien qui passe en d'autres mains.
 
-Dans les trois versets où il paraît, il décrit un état d'autrefois ou des **gōyim**. Aux Éphésiens, la lettre rappelle : vous étiez « apēllotriōmenoi *de la cité d'*[[Yisraʾel|Yisřāʾél]] *et étrangers aux* **bəřīthōth** *de la promesse* » (*Éphésiens* 2:12). Aux Colossiens : « *vous qui étiez autrefois* apēllotriōmenous *et ennemis par la pensée* » (*Colossiens* 1:21). Les deux fois, un « *mais maintenant* » suit aussitôt. Le troisième emploi parle des **gōyim** coupés de la vie d'**ʾĔlohīm** (*Éphésiens* 4:18).
+Dans les trois versets où il paraît, il décrit les **gōyim**, ou ce que l'on était autrefois. Aux Éphésiens, la lettre rappelle : vous étiez « apēllotriōmenoi *de la cité d'[[Yisraʾel|Yisřāʾél]] **et étrangers aux* **bəřīthōth** *de la promesse* » (*Éphésiens* 2:12). Aux Colossiens : « *vous qui étiez autrefois* apēllotriōmenous *et ennemis par la pensée* » (*Colossiens* 1:21). Les deux fois, un « *mais maintenant* » suit aussitôt. Le troisième emploi parle des **gōyim** coupés de la vie d'**ʾĔlohīm** (*Éphésiens* 4:18).
 
 La Septante l'emploie peu. On l'y trouve dans un psaume, où un homme se plaint : « *je suis devenu un étranger pour mes frères* » (*Psaumes* 69:9 (69:8)).
 

@@ -22,7 +22,7 @@ De même, [[Kefaʾ|Kéfāʾ]] cite un psaume : « *tu n'abandonneras pas ma* **
 
 ### La Tōřāh donnée au-dedans
 
-*Jérémie* 31:33 annonce une **bəřīth** où **YHWH** *nāthan* sa *Tōřāh* au milieu d'eux et l'écrit sur leur **lév**. La lettre aux Hébreux le reprend avec *didōmi* : « *donnant mes lois dans leur pensée* » (*Hébreux* 8:10).
+*Jérémie* 31:33 annonce une **bəřīth** où **YHWH** *nāthan* sa *Tōřāh* au milieu d'eux et l'écrit sur leur **lév**. La lettre aux Hébreux le reprend avec *didōmi* : « didous *mes lois dans leur pensée* », en les donnant (*Hébreux* 8:10).
 
 ### Sans dire qui donne
 

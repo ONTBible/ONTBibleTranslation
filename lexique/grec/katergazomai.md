@@ -15,7 +15,7 @@ Le paysan retourne un champ jusqu'à ce qu'il soit cultivable. Les dents broient
 
 ### Ce qui sort d'une épreuve
 
-Le mot paraît 22 fois dans le Nouveau Testament, dont 11 dans la lettre aux Romains. Le sujet est plusieurs fois une chose qui en fait naître une autre. « *La détresse produit* l'hupomonē » (*Romains* 5:3). « *La mise à l'épreuve de votre confiance produit* l'hupomonē » (*Jacques* 1:3). Et une détresse légère, d'un moment, produit pour nous un poids de **kāvōd** (*2 Corinthiens* 4:17).
+Le mot paraît 22 fois dans le Nouveau Testament, dont 11 dans la lettre aux Romains. Le sujet est plusieurs fois une chose qui en fait naître une autre. « *La détresse produit* l'hupomonē » (*Romains* 5:3), c'est-à-dire l'endurance. « *La mise à l'épreuve de votre confiance produit* l'hupomonē » (*Jacques* 1:3). Et une détresse légère, d'un moment, produit pour nous un poids de **kāvōd** (*2 Corinthiens* 4:17).
 
 Le résultat n'est pas toujours bon : « *la tristesse du monde produit la mort* » (*2 Corinthiens* 7:10).
 
@@ -25,7 +25,7 @@ Le résultat n'est pas toujours bon : « *la tristesse du monde produit la mort
 
 ### La délivrance à mener à bien
 
-« *Avec crainte et tremblement, menez à bien votre délivrance* » (*Philippiens* 2:12). La phrase suivante donne la raison : c'est **ʾĔlohīm** qui agit en vous, pour vouloir et pour faire.
+« *Avec crainte et tremblement, menez à bien votre propre délivrance* » (*Philippiens* 2:12). La phrase suivante donne la raison : c'est **ʾĔlohīm** qui agit en vous, pour vouloir et pour faire.
 
 ## D'où nous le savons
 

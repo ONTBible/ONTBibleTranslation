@@ -12,15 +12,15 @@
 
 ### La faveur devenue chose
 
-*Kharis* est la faveur. *Kharizomai*, c'est la faire. Le (*kharisma* / χάρισμα) est ce qui en reste dans les mains : le cadeau. Le mot est rare en grec avant ces textes. Ici, il compte dix-sept emplois, tous dans des lettres.
+*Kharis* est la faveur. *Kharizomai*, c'est la faire. Le (*kharisma* / χάρισμα) est ce qui en reste dans les mains : le cadeau. Les exemples qu'on en connaît viennent surtout d'ici : dix-sept emplois, tous dans des lettres.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] le place face à une paye de soldat : « *la solde de la* **ḥattāʾth**, *c'est la mort ; le* kharisma d'**ʾĔlohīm**, *c'est la vie* aiōnios » (*Romains* 6:23). La solde est due. Le *kharisma* est donné. *Aiōnios* se dit de ce qui appartient à l'âge, au temps long.
+[[Shaʾul-de-Tarsos|Shāʾūl]] le place face à une paye de soldat : « *la solde de la* **ḥattāʾth**, *c'est la mort ; mais le* kharisma d'**ʾĔlohīm**, *c'est la vie* aiōnios » (*Romains* 6:23). La solde est due. Le *kharisma* est donné. *Aiōnios* se dit de ce qui appartient à l'âge, au temps long.
 
 ### Chacun le sien
 
 Le français en a tiré « charisme », l'éclat d'une personne. Dans les lettres, c'est un don reçu pour agir. Certains ont celui de guérir (*1 Corinthiens* 12:9). À propos de vivre sans se marier, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *chacun a son propre* kharisma *venant* d'**ʾĔlohīm**, *l'un ainsi, l'autre autrement* » (*1 Corinthiens* 7:7).
 
-La première lettre de [[Kefaʾ|Kéfāʾ]] dit à quoi il sert : « *selon le* kharisma *que chacun a reçu, mettez-le au service les uns des autres* » (*1 Pierre* 4:10). On le tient comme un intendant tient le bien d'un autre.
+La première lettre de [[Kefaʾ|Kéfāʾ]] dit à quoi il sert : « *selon le* kharisma *que chacun a reçu, mettez-le au service les uns des autres* » (*1 Pierre* 4:10). Le verset compare ceux qui l'ont reçu à de bons intendants.
 
 ### À ranimer
 

@@ -12,7 +12,7 @@
 
 Une bête a été offerte à l'image d'un dieu, et sa viande se mange ensuite. Cette viande est l'(*eidōlothuton* / εἰδωλόθυτον) : *eidōlon*, l'image, et *thuō*, offrir en sacrifice.
 
-Il existe un autre mot, sans jugement. [[Shaʾul-de-Tarsos|Shāʾūl]] imagine un repas chez quelqu'un qui n'a pas la confiance. Si l'on vous y dit : « *ceci est* hierothuton », « offert à un dieu », n'en mangez pas (*1 Corinthiens* 10:28). *Eidōlothuton*, lui, juge : ==le dieu y est réduit à son image==.
+Il existe un autre mot. [[Shaʾul-de-Tarsos|Shāʾūl]] imagine un repas chez quelqu'un qui n'a pas la confiance. Si l'on vous y dit : « *ceci est* hierothuton », « offert à un dieu », n'en mangez pas (*1 Corinthiens* 10:28). Dans *eidōlothuton*, il n'est plus question d'un dieu : ==le mot ne nomme que l'image==.
 
 En manger ou non : la question occupe [[Shaʾul-de-Tarsos|Shāʾūl]] dans sa première lettre aux Corinthiens, qui porte cinq des neuf emplois. Il raconte que certains, par habitude de l'*eidōlon*, mangent cette viande « *comme un* eidōlothuton », et que leur conscience, faible, en est salie (*1 Corinthiens* 8:7).
 

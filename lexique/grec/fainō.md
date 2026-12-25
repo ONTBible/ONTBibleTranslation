@@ -8,7 +8,7 @@
 
 ### La lampe
 
-Une lampe allumée éclaire la pièce : elle fait ce que dit (*fainō* / φαίνω). Le verbe veut dire « briller », « donner de la lumière ». « *Et la lumière* fainei *dans la ténèbre* » (*Jean* 1:5). De [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit qu'il était « *la lampe qui brûle et qui* fainei » (*Jean* 5:35).
+Une lampe allumée éclaire la pièce : elle fait ce que dit (*fainō* / φαίνω). Le verbe veut dire « briller », « donner de la lumière ». « *Et la lumière* fainei *dans la ténèbre* » (*Jean* 1:5). De [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit qu'il était « *la lampe qui brûle, et* fainōn » (*Jean* 5:35), « brillante ».
 
 ### Ce qui se montre
 
@@ -18,7 +18,7 @@ Ce qui est éclairé devient visible. À une autre forme du verbe, *fainomai*, l
 
 Se montrer, c'est aussi ==avoir l'air de==. Le verbe ne dit pas si l'apparence est vraie. Ceux qui jeûnent en public se défont le visage pour que leur jeûne se voie (*Matthieu* 6:16). Les tombeaux blanchis « *au-dehors* fainontai *beaux, mais au-dedans sont pleins d'ossements de morts* » (*Matthieu* 23:27).
 
-De là, le mot passe à l'avis qu'on se fait. Le récit des femmes, au retour du tombeau, paraît aux **shəlīḥīm** « *comme du délire* » (*Luc* 24:11). Et quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est interrogé, le **kohén gādōl** se tourne vers le conseil : « *Que vous* fainetai-*t-il ?* » (*Marc* 14:64), que vous en semble ?
+De là, le mot passe à l'avis qu'on se fait. Le récit des femmes, au retour du tombeau, paraît aux **shəlīḥīm** « *comme du délire* » (*Luc* 24:11). Et quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est interrogé, le **kohén gādōl** se tourne vers le conseil : « *Que vous* fainetai *?* » (*Marc* 14:64), que vous en semble ?
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un cheval au pied sûr, qui ne bronche pas sur les cailloux : les Grecs le disent (*aptaistos* / ἄπταιστος). Le *a-* nie le verbe *ptaiō*, trébucher. Le mot vaut aussi pour la route, quand elle est unie et ne fait tomber personne.
+Un cheval au pied sûr, qui ne bronche pas : les Grecs le disent (*aptaistos* / ἄπταιστος). Le *a-* nie le verbe *ptaiō*, trébucher. Le mot vaut aussi pour la route, quand elle est unie et ne fait tomber personne.
 
 La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] s'achève par une louange « *à celui qui peut vous garder* aptaistous *et vous placer debout devant sa* **kāvōd** » (*Jude* 1:24). Ne pas tomber, se tenir debout : la phrase reste tout entière dans l'image de la marche.
 

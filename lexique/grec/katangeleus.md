@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Quelqu'un proclame en public ce qui va avoir lieu. Des inscriptions grecques donnent ce titre à celui qui annonce des jeux : (*katangeleus* / καταγγελεύς), de *katangellō*, « annoncer ».
+C'est celui qui proclame, le héraut. Des inscriptions grecques donnent ce titre à celui qui annonce des jeux : (*katangeleus* / καταγγελεύς), de *katangellō*, « annoncer ».
 
-À [[Athenai|Athēnai]], des philosophes épicuriens et stoïciens discutent avec [[Shaʾul-de-Tarsos|Shāʾūl]]. Certains le classent ainsi : « *Il semble être un* katangeleus *de* daimonia *étrangers* » (*Actes* 17:18). *Daimonia* désigne ici, dans leur bouche, des divinités. Le récit donne la raison de leur idée : il annonçait [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et le relèvement des morts, *anastasis*.
+À [[Athenai|Athēnai]], des philosophes épicuriens et stoïciens discutent avec [[Shaʾul-de-Tarsos|Shāʾūl]]. Certains le classent ainsi : « *Il semble être un* katangeleus *de* daimonia *étrangers* » (*Actes* 17:18). *Daimonia* désigne ici, dans leur bouche, des divinités. Le récit donne la raison de leur idée : il annonçait [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et le relèvement, *anastasis*.
 
 ## D'où nous le savons
 

@@ -8,9 +8,9 @@
 
 On vide un lieu de ses habitants, des mains de leurs cadeaux, un corps de son sang. Le verbe (*kenoō* / κενόω) vient de *kenos*, « vide ». Son contraire est *plēroō*, « remplir ».
 
-Dans quatre versets sur cinq, ce qui se vide, ou risque de se vider, est une chose. La croix de l'Oint, si l'on compte sur la sagesse des discours (*1 Corinthiens* 1:17). La confiance, si seuls héritent ceux qui se réclament de la *Tōřāh* : « kekenōtai *la confiance, et la promesse est annulée* » (*Romains* 4:14). La fierté de [[Shaʾul-de-Tarsos|Shāʾūl]], deux fois.
+Dans quatre versets sur cinq, ce qui se vide, ou risque de se vider, est une chose. La croix de l'Oint, si l'on compte sur la sagesse des discours (*1 Corinthiens* 1:17). La confiance, si seuls héritent ceux qui se réclament de la *Tōřāh* : « *la confiance* kekenōtai, *et la promesse est annulée* » (*Romains* 4:14). La fierté de [[Shaʾul-de-Tarsos|Shāʾūl]], deux fois (*1 Corinthiens* 9:15 ; *2 Corinthiens* 9:3).
 
-Le cinquième verset parle de quelqu'un. L'Oint, qui était « *en forme* d'**ʾĔlohīm** », « ekenōsen *lui-même, prenant une forme d'esclave* » (*Philippiens* 2:7). De quoi s'est-il vidé ? ==La phrase n'a pas de complément.== Elle dit seulement ce qu'il a pris. On en discute depuis longtemps.
+Le cinquième verset parle de quelqu'un. L'Oint, qui était « *en forme* d'**ʾĔlohīm** », « ekenōsen *lui-même, prenant une forme d'esclave* » (*Philippiens* 2:7). De quoi s'est-il vidé ? ==La phrase n'a pas de complément.== Elle dit seulement ce qu'il a pris. On en discute.
 
 ## D'où nous le savons
 

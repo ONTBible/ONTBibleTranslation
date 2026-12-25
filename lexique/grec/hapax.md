@@ -18,11 +18,11 @@
 
 La lettre aux Hébreux a plus de la moitié des emplois, 8 sur 14. Elle part d'un fait : dans la seconde tente, le **kohén gādōl** entre seul, « hapax *dans l'année* » (*Hébreux* 9:7). Une fois, mais à refaire chaque année.
 
-Puis elle parle de l'Oint, qui n'a pas à s'offrir souvent : il a été « hapax *offert* » (*Hébreux* 9:28). ==Le même mot dit alors « une fois pour toutes ».== Rien dans sa forme ne prévient du changement, il faut suivre la phrase. *1 Pierre* 3:18 l'emploie de même : l'Oint « hapax *a souffert* ».
+Puis elle parle de l'Oint, qui n'a pas à s'offrir souvent : il a été « hapax *offert* » (*Hébreux* 9:28). ==Le même mot dit alors « une fois pour toutes ».== Rien dans sa forme ne prévient du changement, il faut suivre la phrase. *1 Pierre* 3:18 l'emploie de même : l'Oint « hapax *a souffert pour des manquements* ».
 
 ### Le coup et le un
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout deux mots : (*paʿam* / פַּעַם | *hapax* / ἅπαξ), le battement, 17 fois sur 31 emplois comparés, et **ʾèḥād**, « un », 11 fois. C'est ce dernier que l'on trouve, au féminin, pour le rite de [[ʾAharon|ʾAhăřon]] à l'autel, « *une fois dans l'année* » (*Exode* 30:10).
+Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout deux mots : (*paʿam* / פַּעַם | *hapax* / ἅπαξ), 17 fois sur 31 emplois comparés, et **ʾèḥād**, « un », 11 fois. *Paʿam* dit un battement, un coup, et il sert à compter les fois. [[ʾAvishay|ʾĂvīshay]] veut frapper [[Shaʾul-fils-de-Qish|Shāʾūl]] de la lance « *une seule fois* », *paʿam ʾaḥath* (*1 Samuel* 26:8). C'est **ʾèḥād** que l'on trouve, au féminin, pour le rite de [[ʾAharon|ʾAhăřon]] à l'autel, « *une fois dans l'année* » (*Exode* 30:10).
 
 ## D'où nous le savons
 

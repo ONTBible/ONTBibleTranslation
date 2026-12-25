@@ -8,13 +8,13 @@
 
 ### Le mal d'une journée
 
-« *À chaque jour suffit sa* kakia » (*Matthieu* 6:34). « Sa méchanceté » n'irait pas : le jour n'a rien fait. Le français dit « sa peine ». Pourtant le mot (*kakia* / κακία) est celui qui, partout ailleurs dans ces textes, touche à la malveillance.
+« *À chaque jour suffit sa* kakia » (*Matthieu* 6:34). « Sa méchanceté » n'irait pas : le jour n'a rien fait. Le français dit « sa peine ». Pourtant le mot (*kakia* / κακία) est celui qui, partout ailleurs dans ces textes, parle du mal que l'on fait ou que l'on porte en soi.
 
 ### Ce qui est mauvais dans une chose
 
 Chez les Grecs, la *kakia* est d'abord un ==défaut de qualité== : ce qui manque à une chose pour être bonne en son genre. On le dit de cochers qui conduisent mal. On le dit du soldat qui a peur. C'est l'opposé de l'*aretē*, l'excellence.
 
-De là, le mot passe à la conduite. [[Shaʾul-de-Tarsos|Shāʾūl]] demande de célébrer la fête sans « *levain de* kakia » (*1 Corinthiens* 5:8). [[Kefaʾ|Kéfāʾ]] dit à [[Shimʿon-le-magicien|Shimʿōn]], qui offrait de l'argent pour le don d'**ʾĔlohīm**, de se retourner « *de cette* kakia *qui est tienne* » (*Actes* 8:22).
+De là, le mot passe à la conduite. [[Shaʾul-de-Tarsos|Shāʾūl]] demande de célébrer la fête sans « *levain de* kakias » (*1 Corinthiens* 5:8). [[Kefaʾ|Kéfāʾ]] dit à [[Shimʿon-le-magicien|Shimʿōn]], qui offrait de l'argent pour le don d'**ʾĔlohīm**, de se retourner « *de cette* kakias *qui est tienne* » (*Actes* 8:22).
 
 ### Un malheur ou une faute
 

@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-À [[Dammeseq|Dammèsèq]], on surveille les portes de la ville, jour et nuit. Des *Yəhūdīm* veulent tuer [[Shaʾul-de-Tarsos|Shāʾūl]], mais « *leur* epiboulē *fut connue de lui* » (*Actes* 9:24).
+À [[Dammeseq|Dammèsèq]], on surveille les portes de la ville, jour et nuit. Des [[Ioudaioi|Yəhūdīm]] veulent tuer [[Shaʾul-de-Tarsos|Shāʾūl]], mais « *leur* epiboulē *fut connue de lui* » (*Actes* 9:24).
 
 (*epiboulē* / ἐπιβουλή) est un plan formé contre quelqu'un : un complot. *Boulē*, c'est le dessein, le projet ; *epi* dit sur qui il doit tomber.
 
-Le mot ne paraît que dans les Actes, quatre fois, et la cible est toujours la même. En Grèce, au moment d'embarquer pour la Syrie, [[Shaʾul-de-Tarsos|Shāʾūl]] est visé par un complot ; il décide de repartir par la [[Makedonia]] (*Actes* 20:3). Devant les anciens d'[[Efesos]], il parle au pluriel : des *epiboulai* lui ont valu des larmes et des épreuves (*Actes* 20:19). Et c'est à cause d'une *epiboulē* que le tribun l'envoie au gouverneur, comme il l'écrit lui-même (*Actes* 23:30).
+Le mot ne paraît que dans les Actes, quatre fois, et la cible est toujours la même. En Grèce, au moment d'embarquer pour la Syrie, [[Shaʾul-de-Tarsos|Shāʾūl]] est visé par un complot ; il décide de repartir par la [[Makedonia]] (*Actes* 20:3). Devant les anciens d'[[Efesos]], il parle au pluriel : il rappelle ses larmes, et les épreuves qui lui sont venues « *dans les* epiboulais *des* [[Ioudaioi|Yəhūdīm]] » (*Actes* 20:19). Et c'est à cause d'une *epiboulē* que le tribun l'envoie au gouverneur, comme il l'écrit lui-même (*Actes* 23:30).
 
 ## D'où nous le savons
 

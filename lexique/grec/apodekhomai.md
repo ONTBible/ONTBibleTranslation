@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une foule attend [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. À son retour, « *la foule* l'apedexato, *car tous l'attendaient* » (*Luc* 8:40). (*apodekhomai* / ἀποδέχομαι), c'est recevoir de bon gré, ouvrir sa porte. Le verbe simple, *dekhomai*, dit seulement qu'on reçoit.
+Une foule attend [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. À son retour, « *la foule* l'apedexato, *car tous l'attendaient* » (*Luc* 8:40). (*apodekhomai* / ἀποδέχομαι), c'est recevoir de bon gré. Le verbe simple, *dekhomai*, dit seulement qu'on reçoit.
 
 Seuls *Luc* et les *Actes* l'emploient. Les foules suivent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] alors qu'il s'était retiré à l'écart, et il les accueille (*Luc* 9:11). [[Shaʾul-de-Tarsos|Shāʾūl]], pendant deux ans, dans un logement qu'il loue, « apedekheto *tous ceux qui entraient chez lui* » (*Actes* 28:30).
 

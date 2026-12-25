@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Des scribes et des *Pəřūshīm* lient de lourdes charges, les posent sur les épaules des autres, et eux-mêmes « *ne veulent pas les* kinēsai *de leur doigt* » (*Matthieu* 23:4). (*kineō* / κινέω), c'est mettre en mouvement : bouger une chose, l'ôter de sa place, secouer. Le grec le dit du berceau qu'on balance et de la terre qu'on retourne.
+Des scribes et des [[Farisaioi|Pəřūshīm]] lient de lourdes charges, les posent sur les épaules des autres, et eux-mêmes « *ne veulent pas les* kinēsai *de leur doigt* » (*Matthieu* 23:4). (*kineō* / κινέω), c'est mettre en mouvement : bouger une chose, l'ôter de sa place, secouer. Le grec le dit du berceau qu'on balance et de la terre qu'on retourne.
 
 ### La tête, la ville, le porte-lampes
 
@@ -14,7 +14,7 @@ Devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crucifié, les passants l'insultent «
 
 Une foule aussi se met en branle : à [[Yerushalayim|Yəřūshālayim]], « *la ville entière* ekinēthē » contre [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 21:30).
 
-Et le **qāhāl** d'[[Efesos]] reçoit cet avertissement : « kinēsō *ton porte-lampes de sa place* » (*Apocalypse* 2:5).
+Et le **qāhāl** d'[[Efesos]] reçoit cet avertissement, s'il ne revient pas à ses premières œuvres : « kinēsō *ton porte-lampes de sa place* » (*Apocalypse* 2:5).
 
 ### Vivre et bouger
 

@@ -17,19 +17,19 @@
 
 ### Chacun a les siens
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] n'est pas le seul maître. « *Les* mathētai *de* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *jeûnent souvent* », lui fait-on remarquer, et ceux des *Pəřūshīm* aussi (*Luc* 5:33). Des gens lancent à un aveugle guéri : « *Toi, tu es* mathētēs *de celui-là ; nous, c'est de* [[Mosheh|Moshèh]] *que nous sommes* mathētai » (*Jean* 9:28).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] n'est pas le seul maître. « *Les* mathētai *de* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] *jeûnent souvent* », lui fait-on remarquer, et ceux des [[Farisaioi|Pəřūshīm]] aussi (*Luc* 5:33). Des gens lancent à un aveugle guéri : « *Toi, tu es* mathētēs *de celui-là ; nous, c'est de* [[Mosheh|Moshèh]] *que nous sommes* mathētai » (*Jean* 9:28).
 
 ### Devenir comme son maître
 
-« *Un* mathētēs *n'est pas au-dessus du maître* » (*Matthieu* 10:24). Mais il lui suffit de devenir comme lui, dit le verset d'après. ==On n'apprend pas seulement ce que le maître sait, on apprend à être comme il est.==
+« *Un* mathētēs *n'est pas au-dessus du maître* » (*Matthieu* 10:24). Mais il lui suffit de devenir comme lui, dit le verset d'après. ==L'élève cherche à ressembler à celui qui l'enseigne.==
 
-Le prix est haut. Celui qui vient sans mettre au second rang son père, sa mère et jusqu'à son **nèfèsh** « *ne peut pas être mon* mathētēs » (*Luc* 14:26). Tous ne restent pas : « *beaucoup de ses* mathētai *s'en retournèrent, et ils ne marchaient plus avec lui* » (*Jean* 6:66). Le mot est donc plus large que les Douze.
+Le prix est haut. Celui qui vient à lui « *et ne hait pas son père et sa mère* […] *et jusqu'à son* **nèfèsh**, *ne peut pas être mon* mathētēs » (*Luc* 14:26). Tous ne restent pas : « *beaucoup de ses* mathētai *s'en retournèrent, et ils ne marchaient plus avec lui* » (*Jean* 6:66). Le mot est donc plus large que les Douze.
 
 Un signe les fera reconnaître : « *à ceci tous sauront que vous êtes mes* mathētai, *si vous avez de l'amour les uns pour les autres* » (*Jean* 13:35).
 
 ### Un mot qui s'arrête
 
-Dans les *Actes*, les *mathētai* sont tous ceux qui suivent cette voie. Leur nombre grandit à [[Yerushalayim|Yəřūshālayim]] (*Actes* 6:1). À [[Antiokheia-de-Syrie|Antiokheia]], on leur donne pour la première fois un autre nom, *Khristianoi* (*Actes* 11:26).
+Dans les *Actes*, les *mathētai* sont tous ceux qui suivent cette voie. Leur nombre grandit à [[Yerushalayim|Yəřūshālayim]] (*Actes* 6:1). À [[Antiokheia-de-Syrie|Antiokheia]], on leur donne pour la première fois un autre nom, [[Khristianoi]] (*Actes* 11:26).
 
 Puis le mot disparaît. Ses 262 emplois sont tous dans les quatre récits et les *Actes*. Les lettres et l'Apocalypse ne l'ont jamais.
 

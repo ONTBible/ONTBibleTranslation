@@ -12,7 +12,7 @@ Un navire dérive dans la nuit. À bord, on craint les rochers. On jette quatre 
 
 Parfois, celui à qui l'on parle est nommé : « *nous* eukhometha *vers* **ʾĔlohīm** *que vous ne fassiez rien de* **řaʿ** » (*2 Corinthiens* 13:7). Parfois la phrase dit seulement pour qui l'on parle : « eukhesthe *les uns pour les autres, afin que vous soyez guéris* » (*Jacques* 5:16).
 
-Et parfois le souhait ne peut pas s'accomplir. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit de ses frères de race : « ēukhomēn *en effet être anathème, moi-même, loin de l'Oint, pour mes frères* » (*Romains* 9:3). La forme du verbe laisse le vœu en suspens, comme notre « j'aurais voulu ».
+Et parfois le souhait reste sans suite. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit de ses frères de race : « ēukhomēn *en effet être anathème, moi-même, loin de l'Oint, pour mes frères* » (*Romains* 9:3). La forme du verbe laisse le vœu en suspens, comme notre « j'aurais voulu ».
 
 ## D'où nous le savons
 

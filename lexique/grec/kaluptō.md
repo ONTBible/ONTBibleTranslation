@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Une grande secousse agite la mer, « *au point que la barque était* couverte *par les vagues* » (*Matthieu* 8:24). Le verbe est (*kaluptō* / καλύπτω) : mettre une chose sous une autre, qui la recouvre. On couvre une lampe avec un récipient (*Luc* 8:16). On supplie les collines : « *Couvrez-nous* » (*Luc* 23:30).
+Une grande secousse agite la mer, « *au point que la barque était* couverte *par les vagues* » (*Matthieu* 8:24). Le verbe est (*kaluptō* / καλύπτω) : mettre une chose sous une autre, qui la recouvre. Personne n'allume une lampe pour la couvrir d'un récipient (*Luc* 8:16). Des jours viennent, annonce [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], où l'on dira aux collines : « Couvrez*-nous* » (*Luc* 23:30).
 
-Ce qui est couvert ne se voit plus. [[Shaʾul-de-Tarsos|Shāʾūl]] dit ainsi de sa bonne nouvelle qu'elle peut être « *couverte* », voilée, pour ceux qui se perdent (*2 Corinthiens* 4:3).
+Ce qui est couvert ne se voit plus. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit ainsi que, si « *notre bonne nouvelle* » est couverte, elle l'est pour ceux qui se perdent (*2 Corinthiens* 4:3).
 
 ### Couvrir une faute
 

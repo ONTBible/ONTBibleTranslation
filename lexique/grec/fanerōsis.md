@@ -13,7 +13,7 @@ Un astre était caché, il redevient visible : les astronomes grecs appelaient c
 
 « *À chacun est donnée la* fanerōsis *de la* **Řūaḥ** *pour ce qui est utile* » (*1 Corinthiens* 12:7). Suivent une parole de **ḥokhmāh**, une parole de **daʿath**, des guérisons, des langues. Le grec laisse deux lectures : chacun montre la **Řūaḥ**, ou la **Řūaḥ** se montre en chacun.
 
-L'autre emploi s'oppose à ce qui se cache. [[Shaʾul-de-Tarsos|Shāʾūl]] dit avoir renoncé « *aux choses cachées de la honte* ». Il ne ruse pas, il ne falsifie pas la parole. Il se présente aux consciences « *par la* fanerōsis *de la vérité* » (*2 Corinthiens* 4:2).
+L'autre emploi s'oppose à ce qui se cache. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *nous avons renoncé aux choses cachées de la honte* ». Ses compagnons et lui ne rusent pas, ils ne falsifient pas la parole d'**ʾĔlohīm**. Ils se présentent à toute conscience « *par la* fanerōsis *de la vérité* » (*2 Corinthiens* 4:2).
 
 ## D'où nous le savons
 

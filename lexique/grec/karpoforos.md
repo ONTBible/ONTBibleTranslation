@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-À [[Lustra]], la foule prend [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour des dieux et veut leur offrir un sacrifice. Ils l'arrêtent et parlent de l'**ʾĔlohīm** vivant. Il a laissé partout un signe de lui, disent-ils, « *en vous donnant du* **shāmayim** *des pluies et des saisons* karpoforous » (*Actes* 14:17).
+À [[Lustra]], la foule prend [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour des dieux et veut leur offrir un sacrifice. Ils l'arrêtent et parlent de l'**ʾĔlohīm** vivant. Il ne s'est pas laissé sans témoin, disent-ils, « *en vous donnant du* **shāmayim** *des pluies et des saisons* karpoforous » (*Actes* 14:17).
 
 L'adjectif (*karpoforos* / καρποφόρος) assemble *karpos*, le fruit, et le verbe porter. Les Grecs le disaient d'un arbre, d'une plaine, et de la déesse Démèter. ==Ici, ce sont les saisons qui portent le fruit==, et **ʾĔlohīm** qui les donne.
 

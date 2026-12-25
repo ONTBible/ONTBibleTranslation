@@ -11,7 +11,7 @@
 
 Ce qui ne dure qu'un jour est (*efēmeros* / ἐφήμερος), notre « éphémère ». Le mot est fait de *epi* et de *hēmera*, le jour. Les Grecs appelaient aussi les hommes *efēmeroi*, des êtres d'un jour.
 
-Mais il a un second sens, plus terre à terre : ce qu'il faut pour la journée. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagine un frère ou une sœur sans vêtements, « *qui manquent de la nourriture* efēmerou » (*Jacques* 2:15). Il s'agit du repas d'aujourd'hui. Quelqu'un leur dit : « *réchauffez-vous, rassasiez-vous* », et ne leur donne rien.
+Mais il a un second sens, plus terre à terre : ce qu'il faut pour la journée. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] imagine un frère ou une sœur sans vêtements, « *qui manquent de la nourriture* efēmerou » (*Jacques* 2:15). Il s'agit du repas d'aujourd'hui. Quelqu'un leur dit : « *réchauffez-vous, rassasiez-vous* », sans qu'on leur donne ce dont leur corps a besoin (*Jacques* 2:16).
 
 ## D'où nous le savons
 

@@ -8,9 +8,9 @@
 
 Bondir sur quelqu'un : (*efallomai* / ἐφάλλομαι), de *epi*, « sur », et *hallomai*, « sauter ». Les Grecs le disaient du guerrier qui attaque.
 
-À [[Efesos]], sept fils d'un certain Skeuas veulent chasser une **řūaḥ** mauvaise. L'homme qui la porte, « efalomenos *sur eux* », les maîtrise, et ils s'enfuient nus et blessés (*Actes* 19:16).
+À [[Efesos]], sept fils d'un certain [[Skeuas]] veulent chasser une **řūaḥ** mauvaise. L'homme en qui elle se trouve, « efalomenos *sur eux* », les maîtrise, et ils s'enfuient nus et blessés (*Actes* 19:16).
 
-La Septante, la traduction grecque de la Bible hébraïque, n'a ce verbe que trois fois, chaque fois pour la **Řūaḥ** d'**ʾĔlohīm**. Elle bondit deux fois sur [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qish|Qīsh]] (*1 Samuel* 10:6 ; 11:6), puis une fois sur [[Dawid|Dāwid]] (*1 Samuel* 16:13).
+La Septante, la traduction grecque de la Bible hébraïque, n'a ce verbe que trois fois, chaque fois pour la **Řūaḥ** d'**ʾĔlohīm**. [[Shaʾul-fils-de-Qish|Shāʾūl]], fils de [[Qish|Qīsh]], apprend d'avance qu'elle bondira sur lui (*1 Samuel* 10:6), et elle le fait (*1 Samuel* 11:6). Plus tard, elle bondit sur [[Dawid|Dāwid]] (*1 Samuel* 16:13).
 
 ## D'où nous le savons
 

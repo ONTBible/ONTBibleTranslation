@@ -16,7 +16,7 @@ Devant le roi [[Agrippas]], [[Shaʾul-de-Tarsos|Shāʾūl]] demande : « *Pourq
 
 Dit de quelqu'un, le mot regarde de deux côtés. Chez les Grecs, l'*apistos* est l'homme à qui l'on ne peut pas se fier. C'est aussi celui qui ne se fie à personne.
 
-[[Toma]] n'a pas cru les autres disciples. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui fait avancer la main vers son côté : « *ne deviens pas* apistos, *mais* pistos » (*Jean* 20:27). ==Une seule lettre sépare les deux mots grecs.==
+[[Toma]] n'a pas cru les autres disciples. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit d'avancer la main et de la mettre dans son côté : « *ne deviens pas* apistos, *mais* pistos » (*Jean* 20:27). ==Une seule lettre sépare les deux mots grecs.==
 
 ### Celui du dehors
 

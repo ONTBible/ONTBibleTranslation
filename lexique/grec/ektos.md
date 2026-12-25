@@ -10,7 +10,7 @@
 
 Une coupe a un dedans et un dehors. « *Purifie d'abord l'intérieur de la coupe et du plat, pour que son* ektos *aussi devienne pur* » (*Matthieu* 23:26). Le petit mot (*ektos* / ἐκτός) vient de *ek*, « hors de », et marque ==ce qui est de l'autre côté de la limite==.
 
-Devant un nom, il dit « hors de ». [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'un homme enlevé jusqu'au troisième **shāmayim** : « *dans un corps, je ne sais pas ; ou* ektos *du corps, je ne sais pas ;* **ʾĔlohīm** *sait* » (*2 Corinthiens* 12:2).
+Devant un nom, il dit « hors de ». [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'un homme enlevé jusqu'au troisième **shāmayim** : « *si c'est dans un corps, je ne sais pas ; si c'est* ektos *du corps, je ne sais pas ;* **ʾĔlohīm** *le sait* » (*2 Corinthiens* 12:2).
 
 De « hors de », on passe à « sauf ». Devant le roi [[Agrippas]], il assure ne rien dire « ektos *ce que les* **nəvīʾīm** *et* [[Mosheh|Moshèh]] *ont dit devoir arriver* » (*Actes* 26:22). Suivi de *ei mē*, le mot veut dire « à moins que » (*1 Corinthiens* 14:5).
 

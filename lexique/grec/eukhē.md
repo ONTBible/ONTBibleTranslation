@@ -12,7 +12,7 @@ Un homme s'est fait tondre la tête à [[Kenkhreai]], « *car il avait une* euk
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, c'est surtout le vœu : 20 emplois comparés sur 28 rendent (*nèdèř* / נֶדֶר | *eukhē* / εὐχή). La *Tōřāh* le prend au sérieux : quand un **ʾīsh** a fait un *nèdèř* à **YHWH**, « *selon tout ce qui est sorti de sa bouche, il fera* » (*Nombres* 30:3 (30:2)).
 
-À [[Yerushalayim|Yəřūshālayim]], quatre hommes « *ont sur eux une* eukhēn » (*Actes* 21:23), et là encore il est question de têtes à raser. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] emploie le mot dans l'autre sens, auprès d'un malade : « l'eukhē *de la confiance délivrera celui qui est à bout de forces* » (*Jacques* 5:15).
+À [[Yerushalayim|Yəřūshālayim]], quatre hommes ont une *eukhē*, de leur propre chef (*Actes* 21:23), et là encore il est question de têtes à raser. La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] emploie le mot dans l'autre sens, auprès d'un malade : « l'eukhē *de la confiance délivrera celui qui est à bout de forces* » (*Jacques* 5:15).
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@
 
 Une cité grecque veut des bateaux. Il y a ceux qu'elle va construire, et ceux qui *huparkhousin*, qui sont déjà là. Dans (*huparkhō* / ὑπάρχω) on entend *arkhō*, « commencer ». Le verbe a d'abord voulu dire prendre l'initiative, puis ==être là au départ, être déjà là==, et enfin, tout simplement, être.
 
-Le français n'a que « être » pour tout cela. Le grec avait *einai*, le verbe le plus simple, et celui-ci, qui regarde souvent vers une situation déjà établie. [[Shaʾul-de-Tarsos|Shāʾūl]] veut emmener [[Timoteos|Timotheos]] ; tous savaient, dans la région, « *que son père* hupērkhen *Grec* » (*Actes* 16:3). [[ʾAvraham|ʾAvřāhām]] regarde son corps, « *lui qui* huparkhōn *âgé d'environ cent ans* » (*Romains* 4:19).
+Le français n'a que « être » pour tout cela. Le grec avait *einai*, le verbe le plus simple, et celui-ci, qui regarde souvent vers une situation déjà établie. [[Shaʾul-de-Tarsos|Shāʾūl]] veut emmener [[Timoteos|Timotheos]] ; tous savaient, dans la région, « *que son père* hupērkhen *Grec* » (*Actes* 16:3). [[ʾAvraham|ʾAvřāhām]] regarde son corps, « huparkhōn *âgé d'environ cent ans* » (*Romains* 4:19).
 
 ### Ce qu'on a sous la main
 
@@ -29,7 +29,7 @@ Quarante des soixante emplois sont dans *Luc* et dans les *Actes*. La Septante, 
 
 ### Une phrase discutée
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit de l'Oint : « *lui qui,* huparkhōn *en forme* d'**ʾĔlohīm**, *n'a pas regardé comme une prise à saisir d'être égal à* **ʾĔlohīm** » (*Philippiens* 2:6). Certains entendent ici le sens ancien : « étant dès le départ ». D'autres lisent simplement « étant ». Le verbe permet les deux. La phrase continue : « *mais il s'est vidé lui-même, prenant une forme d'esclave* » (*Philippiens* 2:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit de l'Oint : « *lui qui,* huparkhōn *en forme* d'**ʾĔlohīm**, *n'a pas regardé comme une prise d'être égal à* **ʾĔlohīm** » (*Philippiens* 2:6). Certains entendent ici le sens ancien : « étant dès le départ ». D'autres lisent simplement « étant ». Le verbe permet les deux. La phrase continue : « *mais il s'est vidé lui-même, prenant une forme d'esclave* » (*Philippiens* 2:7).
 
 ## D'où nous le savons
 

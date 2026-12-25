@@ -14,17 +14,17 @@
 
 La finale *-then* veut dire « à partir de ». Avec *makros*, « long, lointain », elle donne (*makrothen* / μακρόθεν), « de loin ». Dans onze emplois sur quatorze, on ajoute encore *apo*, « depuis » : le grec dit alors deux fois le point de départ.
 
-La Septante l'emploie pour l'hébreu du lointain : 20 fois sur 30 pour (*řāḥōq* / רָחוֹק | *makrothen* / μακρόθεν), 7 fois pour *mèřḥāq*, « distance ». L'hébreu aussi aime dire « depuis le loin », *mé-řāḥōq*.
+La Septante l'emploie pour l'hébreu du lointain : 20 fois sur 30 pour (*řāḥōq* / רָחוֹק | *makrothen* / μακρόθεν), 7 fois pour *mèřḥāq*, « distance ». L'hébreu dit lui aussi « depuis le loin », *mé-řāḥōq*.
 
 ### Ceux qui gardent la distance
 
-On a arrêté [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Kefaʾ|Kéfāʾ]] le suit « *de* makrothen, *jusqu'à la cour du* **kohén gādōl** » (*Matthieu* 26:58). Il ne le quitte pas, il ne s'approche pas non plus. Plus tard, des **nāshīm** venues du [[Galil|Gālīl]] regardent, elles aussi, « *de* makrothen » (*Matthieu* 27:55).
+On a arrêté [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Kefaʾ|Kéfāʾ]] le suit « *de* makrothen, *jusqu'à la cour du* **kohén gādōl** » (*Matthieu* 26:58). Plus tard, des **nāshīm** venues du [[Galil|Gālīl]] regardent, elles aussi, « *de* makrothen » (*Matthieu* 27:55).
 
-Dans une parabole, un collecteur de taxes se tient *makrothen* et n'ose pas lever les yeux (*Luc* 18:13). Et quand [[Bavel|Bāvèl]] brûle, les rois restent « *debout de* makrothen, *par crainte de son tourment* » (*Apocalypse* 18:10).
+Dans une parabole, un collecteur de taxes se tient *makrothen* et ne veut pas même lever les yeux (*Luc* 18:13). Et quand [[Bavel|Bāvèl]] brûle, les rois restent « *debout de* makrothen, *par crainte de son tourment* » (*Apocalypse* 18:10).
 
-### Celui qui la franchit
+### Celui qui accourt
 
-Un seul la traverse en courant. L'homme qui vit parmi les tombeaux, « *voyant* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de* makrothen, *courut et se prosterna devant lui* » (*Marc* 5:6).
+L'homme qui vit parmi les tombeaux, « *voyant* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *de* makrothen, *courut et se prosterna devant lui* » (*Marc* 5:6).
 
 ## D'où nous le savons
 

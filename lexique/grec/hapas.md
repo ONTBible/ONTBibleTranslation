@@ -13,11 +13,11 @@
 
 Le grec a un petit mot pour « tout », *pas*. Il en a aussi une forme plus forte, (*hapas* / ἅπας) : tout entier, tous ensemble, sans reste. La syllabe ajoutée devant, *ha-*, vient d'une vieille racine qui dit « un ». Un objet « *hapas* d'argent » est en argent massif.
 
-[[Loukas|Lūqās]] l'aime plus que les autres : 21 des 32 emplois sont dans son récit et dans les *Actes*. « *Comme* hapas *le peuple était immergé* », écrit-il avant de raconter que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'est aussi (*Luc* 3:21). On amène des malades autour de [[Yerushalayim|Yəřūshālayim]], et ils « *étaient guéris* hapantes » (*Actes* 5:16).
+[[Loukas|Lūqās]] l'aime plus que les autres : 21 des 32 emplois sont dans son récit et dans les *Actes*. « *Comme* hapanta *le peuple était immergé* », écrit-il avant de raconter que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'est aussi (*Luc* 3:21). Des villes autour de [[Yerushalayim|Yəřūshālayim]], on amène des malades, et ils « *étaient guéris* hapantes » (*Actes* 5:16).
 
 ### Fort, ou simplement tout
 
-La différence avec *pas* ne s'entend pas toujours. Une même phrase peut employer les deux : « *toutes* » ces choses, les **gōyim** les recherchent, et « *votre Père* […] *sait que vous avez besoin d'elles* hapantōn » (*Matthieu* 6:32).
+La différence avec *pas* ne s'entend pas toujours. Un même verset peut employer les deux : « *toutes* » ces choses, les **gōyim** les recherchent, et « *votre Père* […] *sait que vous avez besoin d'elles* hapantōn » (*Matthieu* 6:32).
 
 Au neutre, la forme des choses, *hapanta* veut dire « tout ». Les premiers disciples « *avaient* hapanta *en commun* » (*Actes* 2:44). [[La-Samaritaine|La femme du puits]] attend l'Oint : « *quand il viendra, celui-là, il nous annoncera* hapanta » (*Jean* 4:25).
 

@@ -22,7 +22,7 @@ Le même verbe mesure une distance. Le fils revient, et « *comme il* apekhonto
 
 ### Se tenir à l'écart
 
-À la forme où l'on agit sur soi, *apekhomai* veut dire se tenir loin d'une chose, s'en abstenir. L'assemblée de [[Yerushalayim|Yəřūshālayim]] décide d'écrire aux **gōyim** de s'abstenir, entre autres, du sang (*Actes* 15:20).
+À la forme où l'on agit sur soi, *apekhomai* veut dire se tenir loin d'une chose, s'en abstenir. À [[Yerushalayim|Yəřūshālayim]], [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] propose d'écrire à ceux des **gōyim** qui se tournent vers **ʾĔlohīm** de s'abstenir, entre autres, du sang (*Actes* 15:20).
 
 ## D'où nous le savons
 

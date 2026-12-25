@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-Qu'est-ce qui fait qu'un homme est **kohén** ? L'(*hierōsunē* / ἱερωσύνη) est cette qualité même, l'état de celui qui est *hiereus*. Le grec a un mot voisin, *hierateia*, qui nomme plutôt la charge et son exercice. Les deux se recouvrent souvent.
+Être **kohén** est un état, et cet état a un nom : l'(*hierōsunē* / ἱερωσύνη), la qualité de celui qui est *hiereus*. Le grec a un mot voisin, *hierateia*, qui nomme plutôt la charge et son exercice. Les deux se recouvrent en partie.
 
 Dans le Nouveau Testament, seule la lettre aux Hébreux l'emploie, trois fois, dans un même chapitre. Elle part d'une question : si tout était achevé « *par l'*hierōsunēs *lévitique* », pourquoi annoncer un autre **kohén**, selon l'ordre de [[Malki-tsedeq|Malkī-Tsèdèq]] (*Hébreux* 7:11) ? Elle en tire une suite : « *quand l'*hierōsunēs *est changée, il y a forcément aussi changement de* Tōřāh » (*Hébreux* 7:12).
 

@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 67 emplois sur 
 
 ### Le dessein d'ʾĔlohīm
 
-Sept emplois sur douze parlent de ce qu'**ʾĔlohīm** a résolu. [[Dawid|Dāwid]] a servi, en son temps, « *la* boulē d'**ʾĔlohīm** » (*Actes* 13:36). Les *Pəřūshīm* et les hommes de loi, eux, l'ont rejetée pour eux-mêmes (*Luc* 7:30). La lettre aux Hébreux parle du « *caractère immuable de sa* boulē » (*Hébreux* 6:17).
+Sept emplois sur douze parlent de ce qu'**ʾĔlohīm** a résolu. [[Dawid|Dāwid]] a servi, en son temps, « *la* boulē d'**ʾĔlohīm** » (*Actes* 13:36). Les [[Farisaioi|Pəřūshīm]] et les hommes de loi, eux, l'ont rejetée pour eux-mêmes (*Luc* 7:30). La lettre aux Hébreux parle du « *caractère immuable de sa* boulē » (*Hébreux* 6:17).
 
 ## D'où nous le savons
 

@@ -17,7 +17,7 @@ Mais chercher comment faire, c'est déjà viser un résultat. Le mot a donc glis
 
 ### Le même geste, deux buts
 
-*Matthieu* l'emploie 17 fois, plus que tous les autres. Un passage montre bien ce que le mot permet. Certains donnent aux pauvres en faisant sonner la trompette, « hopōs *ils reçoivent* **kāvōd** *des hommes* » (*Matthieu* 6:2). Toi, que ta main gauche ignore ce que fait la droite, « hopōs *ton don soit dans le secret* » (*Matthieu* 6:4). ==Le don est le même ; *hopōs* montre où va le regard.==
+*Matthieu* l'emploie 17 fois, plus que tous les autres. Un passage montre bien ce que le mot permet. Certains donnent aux pauvres en faisant sonner la trompette, « hopōs *ils reçoivent* **kāvōd** *des hommes* » (*Matthieu* 6:2). Toi, que ta main gauche ignore ce que fait la droite, « hopōs *ton don soit dans le secret* » (*Matthieu* 6:4).
 
 Avec une négation, il dit ce que l'on veut éviter : « hopōs *aucun* **bāsāř** *ne se vante devant* **ʾĔlohīm** » (*1 Corinthiens* 1:29).
 

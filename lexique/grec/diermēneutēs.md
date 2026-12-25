@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Dans une assemblée de [[Korinthos]], quelqu'un parle en une langue que les autres n'entendent pas. Il faut une seconde personne, le (*diermēneutēs* / διερμηνευτής), pour dire ce que cela signifie : un interprète. Le nom vient du verbe *diermēneuō*, « traduire, expliquer ».
+Dans une assemblée de [[Korinthos]], quelqu'un parle en une langue que les autres n'entendent pas. Celui qui dit ce que cela signifie est le (*diermēneutēs* / διερμηνευτής), l'interprète. Le nom vient du verbe *diermēneuō*, « traduire, expliquer ».
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] fixe l'ordre : deux ou trois parlent, chacun à son tour, et un seul interprète. « *Mais s'il n'y a pas de* diermēneutēs, *qu'il se taise dans le* **qāhāl**, *et qu'il parle à lui-même et à* **ʾĔlohīm** » (*1 Corinthiens* 14:28).
 

@@ -10,7 +10,7 @@
 
 Se dresser d'un coup contre quelqu'un. Le verbe (*katefistēmi* / κατεφίστημι) empile deux petits mots devant « se tenir debout » : *kata*, « contre », et *epi*, « sur ». On se lève, on tombe sur l'autre.
 
-Il ne se lit que dans un verset. [[Shaʾul-de-Tarsos|Shāʾūl]] enseigne à [[Korinthos]] depuis un an et demi. [[Gallion|Galliōn]] est alors gouverneur de la province. Des *Yəhūdīm* « *se dressèrent d'un même élan contre* [[Shaʾul-de-Tarsos|Shāʾūl]] *et le menèrent au tribunal* » (*Actes* 18:12). L'affaire tourne court : [[Gallion|Galliōn]] refuse de juger une querelle de mots, de noms et de loi, et il les renvoie.
+Il ne se lit que dans un verset. [[Shaʾul-de-Tarsos|Shāʾūl]] est resté un an et demi à [[Korinthos]], à enseigner. [[Gallion|Galliōn]] est alors gouverneur de la province. Les [[Ioudaioi|Yəhūdīm]] « *se dressèrent d'un même élan contre* [[Shaʾul-de-Tarsos|Shāʾūl]] *et le menèrent au tribunal* » (*Actes* 18:12). L'affaire tourne court : [[Gallion|Galliōn]] refuse de juger une querelle de mots, de noms et de loi, et il les renvoie.
 
 ## D'où nous le savons
 

@@ -16,7 +16,7 @@ Chez les Grecs, on appelle ainsi un conseil à se réunir, un témoin, un dieu q
 
 C'est aussi le mot ordinaire de ==l'invitation==. Les invités sont les *keklēmenoi*, « ceux qu'on a appelés ». Un roi envoie ses serviteurs « kalesai *les* keklēmenous *à la noce, et ils ne voulaient pas venir* » (*Matthieu* 22:3). Le français perd l'écho : appeler les appelés.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] garde le verbe pour ce que fait **ʾĔlohīm** : « *Il est fidèle,* **ʾĔlohīm**, *par qui vous avez été appelés à la communion de son fils* » (*1 Corinthiens* 1:9). Le français reçu en a fait une « vocation ». Le grec a le même mot que pour un repas.
+[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour une invitation à dîner (*1 Corinthiens* 10:27), et aussi pour ce que fait **ʾĔlohīm** : « *Il est fidèle,* **ʾĔlohīm**, *par qui vous avez été appelés à la communion de son fils* » (*1 Corinthiens* 1:9). Le français reçu en a fait une « vocation ». Le grec a le même mot que pour un repas.
 
 ### Donner un **shém**
 

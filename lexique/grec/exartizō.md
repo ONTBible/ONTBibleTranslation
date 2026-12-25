@@ -12,7 +12,7 @@ Un bateau prêt à partir a tout ce qu'il lui faut à bord. Le grec le dit *exē
 
 Les deux emplois suivent ces deux chemins. À [[Tsor|Tsoř]], [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons ont passé sept jours avec les disciples. « *Quand il nous arriva* d'exartisai *les jours* », ils repartent (*Actes* 21:5). ==Les jours sont au complet.==
 
-Dans la deuxième lettre à [[Timoteos|Timotheos]], c'est une personne que l'on équipe. L'Écriture sert à enseigner et à redresser, « *afin que l'homme* d'**ʾĔlohīm** *soit* artios, exērtismenos *pour toute œuvre bonne* » (*2 Timothée* 3:17). Les deux mots de la même famille se touchent dans la phrase.
+Dans la deuxième lettre à [[Timoteos|Timotheos]], c'est une personne que l'on équipe. L'Écriture sert à enseigner et à redresser, « *afin que l'homme* d'**ʾĔlohīm** *soit* artios, exērtismenos *pour toute œuvre bonne* » (*2 Timothée* 3:17). En grec, *artios* vient au début de la phrase, et *exērtismenos*, de la même famille, la ferme.
 
 ## D'où nous le savons
 

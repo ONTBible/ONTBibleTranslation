@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-De la tête, *kefalē*, le grec a tiré le (*kefalaion* / κεφάλαιον) : ce qui vient en tête, le principal. Dans un discours, c'est le point essentiel, le résumé. Dans un compte, c'est la somme. Le français a fait un chemin semblable avec « capital », qui vient du nom latin de la tête.
+De la tête, *kefalē*, le grec a tiré le (*kefalaion* / κεφάλαιον) : ce qui vient en tête, le principal. Dans un discours, c'est le point essentiel, le résumé. Dans un compte, c'est la somme.
 
 Les deux emplois montrent les deux côtés. L'un est affaire d'argent. À [[Yerushalayim|Yəřūshālayim]], un officier romain apprend que son prisonnier, [[Shaʾul-de-Tarsos|Shāʾūl]], est citoyen de [[Rome|Rōmē]]. Il répond : « *Moi, c'est pour un gros* kefalaiou *que j'ai acquis cette citoyenneté.* » [[Shaʾul-de-Tarsos|Shāʾūl]] dit : « *Moi, je l'ai même de naissance* » (*Actes* 22:28).
 

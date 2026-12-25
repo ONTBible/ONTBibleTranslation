@@ -10,7 +10,7 @@
 
 ### L'outre et le vin
 
-« *On met du vin nouveau dans des outres* kainous » (*Matthieu* 9:17). Le français dirait « nouveau » deux fois. Le grec change de mot. Le vin est *neos* : il est jeune, il vient d'être fait. L'outre est (*kainos* / καινός) : elle n'a pas encore servi, et son cuir n'est pas usé.
+« *On met le vin nouveau dans des outres* kainous » (*Matthieu* 9:17). Le français dirait « nouveau » deux fois. Le grec change de mot. Le vin est *neos* : il est jeune, il vient d'être fait. L'outre est (*kainos* / καινός) : elle n'a pas encore servi, et son cuir n'est pas usé.
 
 *Neos* regarde plutôt l'âge, et *kainos* l'état. La frontière n'est pas étanche : la lettre aux Hébreux emploie les deux pour la même **bəřīth**.
 
@@ -18,7 +18,7 @@
 
 ### Ce qu'on n'avait jamais entendu
 
-Le mot a une autre pente : l'inédit, parfois l'étrange. À [[Athenai|Athēnai]], on demande à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Pouvons-nous savoir quel est cet enseignement* kainē *dont tu parles ?* » (*Actes* 17:19). Chez les Grecs, des dieux *kainoi* sont des dieux venus d'ailleurs.
+Le mot a une autre pente : l'inédit, parfois l'étrange. À [[Athenai|Athēnai]], on demande à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Pouvons-nous savoir quel est cet enseignement* kainē *dont tu parles ?* » (*Actes* 17:19). Chez les Grecs, des dieux *kainoi* sont des dieux étrangers, qu'on ne connaissait pas.
 
 ### Un seul mot hébreu
 

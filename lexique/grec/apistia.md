@@ -14,13 +14,13 @@ Un père amène son fils tourmenté. « *Tout est possible à celui qui fait co
 
 ### Ce qu'elle empêche
 
-Dans sa patrie, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne fait que peu d'actes de puissance, « *à cause de leur* apistia » (*Matthieu* 13:58). [[Markos|Mařqūs]] dit qu'il s'en étonne (*Marc* 6:6). La lettre aux Hébreux y voit un danger pour les siens : que se trouve en l'un d'eux « *un* **lév** **řaʿ** d'apistia, *qui s'éloigne* d'**ʾĔlohīm** *vivant* » (*Hébreux* 3:12).
+Dans sa patrie, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne fait que peu d'actes de puissance, « *à cause de leur* apistia » (*Matthieu* 13:58). [[Markos|Mařqūs]] dit qu'il s'en étonne (*Marc* 6:6). La lettre aux Hébreux y voit un danger pour les siens : que se trouve en l'un d'eux « *un* **lév** **řaʿ** d'apistia, *en s'éloignant* d'**ʾĔlohīm** *vivant* » (*Hébreux* 3:12).
 
 ### Ne pas croire, ou trahir
 
 En grec, l'*apistia* est aussi le manque de parole, la déloyauté. Les deux sens se touchent chez [[Shaʾul-de-Tarsos|Shāʾūl]] : « *si certains ont manqué de confiance, leur* apistia *annulera-t-elle la* **ʾĕmūnāh** d'**ʾĔlohīm** *?* » (*Romains* 3:3). Face à la fidélité d'**ʾĔlohīm**, leur *apistia* peut être une infidélité autant qu'un doute.
 
-De lui-même, au temps où il persécutait, il écrit : « *j'ai agi sans savoir, dans* l'apistia » (*1 Timothée* 1:13).
+Du temps où il persécutait, il écrit : « *j'ai agi sans savoir, dans* l'apistia » (*1 Timothée* 1:13).
 
 ## D'où nous le savons
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un contremaître surveille un travail. Le soleil, disent les poètes, regarde tout d'en haut. Pour cette façon de voir, le grec a (*epopteuō* / ἐποπτεύω) : suivre des yeux, observer. Il l'emploie aussi pour l'initié admis au dernier degré des mystères, qui voit enfin ce que les autres ne voient pas.
+Un contremaître surveille un travail. Le soleil, disent les poètes, regarde tout d'en haut. Pour cette façon de voir, le grec a (*epopteuō* / ἐποπτεύω) : suivre des yeux, observer. Il l'emploie aussi pour l'initié admis au plus haut degré des mystères, ces cultes réservés à ceux qu'on y avait introduits.
 
 Le Nouveau Testament n'a le mot que deux fois, dans la même lettre, et ceux qui observent sont des gens du dehors. Les **gōyim** disent du mal des disciples ; la lettre souhaite que « *d'après vos belles œuvres, en les* epopteuontes, *ils rendent* **kāvōd** *à* **ʾĔlohīm** » (*1 Pierre* 2:12). Puis viennent des maris qui n'obéissent pas à la parole. Ils peuvent être gagnés sans parole, « epopteusantes *votre conduite pure, dans la crainte* » (*1 Pierre* 3:2).
 

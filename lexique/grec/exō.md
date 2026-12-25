@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-### De l'autre côté du mur
+### Dehors
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle encore aux foules, et « *sa mère et ses frères se tenaient* exō, *cherchant à lui parler* » (*Matthieu* 12:46). Un seul petit mot pose le mur : (*exō* / ἔξω), « dehors ».
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle encore aux foules, et « *sa mère et ses frères se tenaient* exō, *cherchant à lui parler* » (*Matthieu* 12:46). C'est (*exō* / ἔξω), « dehors ».
 
-C'est l'adverbe tiré d'*ex*, « hors de ». Il sert pour l'endroit où l'on est, et pour l'endroit où l'on va. [[Kefaʾ|Kéfāʾ]], après avoir nié trois fois, « *sorti* exō, *pleura amèrement* » (*Luc* 22:62). Suivi d'un nom, il veut dire « hors de » : *exō* de la ville, *exō* du Sanhédrin.
+L'adverbe est tiré d'*ex*, « hors de ». Il sert pour l'endroit où l'on est, et pour l'endroit où l'on va. [[Kefaʾ|Kéfāʾ]], après avoir nié trois fois, « *sorti* exō, *pleura amèrement* » (*Luc* 22:62). Suivi d'un nom, il veut dire « hors de » : *exō* de la ville, *exō* du Sanhédrin.
 
 ### Hors du camp
 

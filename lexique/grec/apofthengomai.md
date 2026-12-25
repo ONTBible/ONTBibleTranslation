@@ -11,11 +11,11 @@
 
 On frappe un vase, et il sonne. S'il est abîmé, cela s'entend. Le grec peut le dire avec (*apofthengomai* / ἀποφθέγγομαι). Pour un homme, c'est parler net, dire tout haut ce qu'il pense, ou lancer une sentence. Notre « apophtegme », la parole brève qu'on retient, vient de là.
 
-Le verbe n'est que dans les *Actes*, trois fois. À la fête, tous sont remplis de **Řūaḥ ha-Qodèsh** et parlent d'autres langues « *selon que la* **Řūaḥ** *leur donnait* d'apofthengesthai » (*Actes* 2:4). Aussitôt après, [[Kefaʾ|Kéfāʾ]] élève la voix, et c'est encore ce verbe (2:14).
+Le verbe n'est que dans les *Actes*, trois fois. À la fête, tous sont remplis de **Řūaḥ ha-Qodèsh** et parlent d'autres langues « *selon que la* **Řūaḥ** *leur donnait* d'apofthengesthai » (*Actes* 2:4). Des gens se moquent et parlent de vin doux. [[Kefaʾ|Kéfāʾ]] élève la voix pour leur répondre, et c'est encore ce verbe (2:14).
 
 La troisième fois, [[Festos|Fēstos]] vient de crier à [[Shaʾul-de-Tarsos|Shāʾūl]] qu'il est fou. Il répond : « *Je ne suis pas fou, très excellent* [[Festos|Fēstos]]*, mais ce sont des paroles de vérité et de bon sens que* j'apofthengomai » (*Actes* 26:25).
 
-Dans la Septante, quatre emplois seulement ont pu être comparés. Tous touchent à la parole des **nəvīʾīm** ou à celle des devins.
+Dans la Septante, quatre emplois seulement ont pu être comparés. Tous touchent à la parole des **nəvīʾīm** ou à la divination.
 
 ## D'où nous le savons
 

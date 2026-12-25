@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Sur un bateau, il tient la barre et choisit la route : c'est le (*kubernētēs* / κυβερνήτης), le pilote. Le grec le distingue du *nauklēros*, le patron du navire. Par image, le mot peut désigner celui qui guide ou qui gouverne.
+Sur un bateau, il tient la barre : c'est le (*kubernētēs* / κυβερνήτης), le pilote. Le grec le distingue du *nauklēros*, le patron du navire. Par image, le mot peut désigner celui qui guide ou qui gouverne.
 
 Les Actes montrent les deux hommes ensemble. [[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier à bord, avertit que la traversée coûtera cher, en marchandises et en vies. Mais « *le centurion se fiait au* kubernētē *et au patron plus qu'à ce que disait* [[Shaʾul-de-Tarsos|Shāʾūl]] » (*Actes* 27:11).
 

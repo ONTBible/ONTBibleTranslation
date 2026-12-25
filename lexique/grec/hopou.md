@@ -11,7 +11,7 @@
 
 ### L'endroit où
 
-Quatre hommes portent un paralysé, et la foule bouche le passage. Ils ouvrent le toit « hopou *il était* », puis descendent le brancard « hopou *le paralysé était couché* » (*Marc* 2:4). Le mot (*hopou* / ὅπου) attache une action à un lieu : « là où ». Il ne pose pas la question ; pour cela, le grec a *pou*, « où ? ».
+Quatre hommes portent un paralysé, et la foule bouche le passage. Ils ouvrent le toit « hopou *il était* », au-dessus de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], puis descendent le brancard « hopou *le paralysé était couché* » (*Marc* 2:4). Le mot (*hopou* / ὅπου) attache une action à un lieu : « là où ». Il ne pose pas la question ; pour cela, le grec a *pou*, « où ? ».
 
 Les deux se croisent dans une même phrase : « Pou *est ma salle,* hopou *je mangerai la* Pèsaḥ *avec mes disciples ?* » (*Marc* 14:14).
 

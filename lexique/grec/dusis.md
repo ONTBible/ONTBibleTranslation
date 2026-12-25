@@ -13,8 +13,6 @@ Le soleil s'enfonce : c'est la (*dusis* / δύσις), du verbe *dunō*, « plo
 
 Il paraît une seule fois, dans une fin brève de Marc que toutes les éditions n'ont pas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y envoie par ses disciples, « *du levant jusqu'à la* duseōs », l'annonce sainte et impérissable de la délivrance (après *Marc* 16:8).
 
-Les deux bouts du ciel sont nommés, le levant et le couchant.
-
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot n'y paraît qu'une fois.

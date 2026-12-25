@@ -10,7 +10,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a fini de lire. Il roule le livre et le rend au serviteur, *apodous*, puis il s'assoit (*Luc* 4:20). (*apodidōmi* / ἀποδίδωμι), c'est donner, *didōmi*, avec *apo* : la chose repart vers celui à qui elle revient.
 
-De là, payer une dette. À celui qui irait en prison, il est dit : « *tu ne sortiras pas de là jusqu'à ce que tu* apodōs *le dernier sou* » (*Matthieu* 5:26). On rend de même un compte, un serment, un salaire. « *Ce qui est à César,* apodote-*le à César, et ce qui est à* **ʾĔlohīm**, *à* **ʾĔlohīm** » (*Marc* 12:17). ==Qui *apodidōmi*, d'ordinaire, devait déjà.==
+De là, payer une dette. À celui qui irait en prison, il est dit : « *tu ne sortiras pas de là jusqu'à ce que tu* apodōs *le dernier sou* » (*Matthieu* 5:26). On rend de même un compte, un serment, un salaire. « *Ce qui est à César,* apodote-*le à César, et ce qui est à* **ʾĔlohīm**, *à* **ʾĔlohīm** » (*Marc* 12:17). ==D'ordinaire, ce qu'on rend ainsi, on le devait.==
 
 ### Faire revenir
 
@@ -20,7 +20,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 53 des 141 empl
 
 ### Vendre
 
-À la forme où l'on agit pour soi, le verbe change de sens : on cède la chose contre un prix. Les pères des tribus, jaloux de [[Yosef-fils-de-Yaʿaqov|Yōséf]], « *le* apedonto *pour* [[Mitsrayim|Mitsřayim]] » (*Actes* 7:9). Dans la Septante, 31 des emplois comparés rendent ainsi l'hébreu *mākhař*, vendre.
+À la forme où l'on agit pour soi, le verbe change de sens : on cède la chose contre un prix. Les pères des tribus, jaloux de [[Yosef-fils-de-Yaʿaqov|Yōséf]], le vendent : ils « apedonto *pour* [[Mitsrayim|Mitsřayim]] » (*Actes* 7:9). Dans la Septante, 31 des emplois comparés rendent ainsi l'hébreu *mākhař*, vendre.
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-On agace un chien, on défie un homme à la boxe, on irrite une plaie, on attise un feu : c'est (*erethizō* / ἐρεθίζω). Le verbe met en mouvement ce qui était calme, et le plus souvent c'est la colère qui se lève.
+On agace un chien, on défie un homme à la boxe, on irrite le corps, on attise un feu : c'est (*erethizō* / ἐρεθίζω). Le verbe met en mouvement ce qui était calme, et d'abord la colère.
 
 « *Pères,* n'erethizete *pas vos enfants, pour qu'ils ne perdent pas courage* » (*Colossiens* 3:21).
 

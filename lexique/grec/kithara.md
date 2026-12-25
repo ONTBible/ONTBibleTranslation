@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Des cordes tendues, que les doigts font sonner. La (*kithara* / κιθάρα) est la lyre des Grecs. Notre « cithare » a gardé son nom. On traduit souvent par « harpe », qui fait penser aujourd'hui à un grand instrument posé au sol.
+Un instrument à cordes, que l'on pince. La (*kithara* / κιθάρα) est la lyre des Grecs. Notre « cithare » a gardé son nom. On traduit aussi par « harpe », qui fait penser aujourd'hui à un grand instrument posé au sol.
 
 ### La lyre de l'hébreu
 
-La Septante, la traduction grecque de la Bible hébraïque, y reconnaît surtout le (*kinnōř* / כִּנּוֹר | *kithara* / κιθάρα), 11 fois sur 14 emplois comparés. [[Lavan|Lāvān]] reproche ainsi à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] d'être parti en cachette : il l'aurait renvoyé avec des chants, au tambourin et au *kinnōř* (*Genèse* 31:27).
+La Septante, la traduction grecque de la Bible hébraïque, met ce mot surtout pour le (*kinnōř* / כִּנּוֹר | *kithara* / κιθάρα), 11 fois sur 14 emplois comparés. [[Lavan|Lāvān]] reproche ainsi à [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] d'être parti en cachette : il l'aurait renvoyé avec des chants, au tambourin et au *kinnōř* (*Genèse* 31:27).
 
 ### Dans les visions
 

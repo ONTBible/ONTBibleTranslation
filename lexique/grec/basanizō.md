@@ -12,13 +12,13 @@ L'or se frotte sur une pierre sombre, et la trace dit s'il est pur. Cette pierre
 
 ### Une douleur qui ne lâche pas
 
-C'est ce dernier sens que l'on trouve ici. Un centurion parle de son garçon, enfant ou serviteur, couché chez lui, paralysé, « *terriblement* basanizomenos » (*Matthieu* 8:6). Une femme crie dans les douleurs de l'accouchement, *basanizomenē* pour mettre au monde (*Apocalypse* 12:2). Des hommes possédés supplient ou protestent : « *Es-tu venu ici avant le temps pour nous* basanisai *?* » (*Matthieu* 8:29).
+C'est ce dernier sens que l'on trouve ici. Un centurion parle de son garçon, enfant ou serviteur, couché chez lui, paralysé, « *terriblement* basanizomenos » (*Matthieu* 8:6). Une femme crie dans les douleurs de l'accouchement, *basanizomenē* pour mettre au monde (*Apocalypse* 12:2). Deux hommes tourmentés par des *daimonia* crient à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Es-tu venu ici avant le temps pour nous* basanisai *?* » (*Matthieu* 8:29).
 
 ### Le bateau et les rameurs
 
 Le verbe sort aussi du corps malade. Le bateau des disciples est *basanizomenon* par les vagues, car le vent est contraire (*Matthieu* 14:24). L'autre récit le dit des hommes : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les voit « basanizomenous *à ramer* » (*Marc* 6:48).
 
-[[Lot|Lōt]], à [[Sedom|Sədom]], souffre de ce qu'il voit et entend chaque jour. La phrase est étonnante, car il en est le sujet : ce **tsaddīq** « ebasanizen *son* **nèfèsh** » (*2 Pierre* 2:8). Il se tourmentait lui-même, devant les actes des autres.
+[[Lot|Lōt]], à [[Sedom|Sədom]], souffre de ce qu'il voit et entend chaque jour. La phrase est étonnante, car il en est le sujet : ce **tsaddīq** « ebasanizen *son* **nèfèsh** […] » (*2 Pierre* 2:8). Il se tourmentait lui-même, devant les actes des autres.
 
 ## D'où nous le savons
 

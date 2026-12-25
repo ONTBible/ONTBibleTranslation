@@ -11,9 +11,9 @@
 
 Les os de la tête : le (*kranion* / κρανίον) est le crâne, de *kara*, « tête ». Notre mot « crâne » lui ressemble encore.
 
-Il ne sert ici qu'à nommer un endroit. On y mène [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour le crucifier. *Matthieu*, *Marc* et *Jean* donnent deux noms, l'un en langue du pays, l'autre en grec : « *Golgotha, c'est-à-dire le lieu dit du* Kraniou » (*Matthieu* 27:33). *Luc* laisse le premier et garde le second : « *le lieu appelé* Kranion » (*Luc* 23:33).
+Il ne sert ici qu'à nommer un endroit. On y mène [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour le crucifier. *Matthieu*, *Marc* et *Jean* donnent deux noms, l'un en langue du pays, l'autre en grec : « [[Golgotha]], *c'est-à-dire le lieu dit du* Kraniou » (*Matthieu* 27:33). *Luc* laisse le premier et garde le second : « *le lieu appelé* Kranion » (*Luc* 23:33).
 
-*Golgotha* rappelle l'hébreu (*gulgolèth* / גֻּלְגֹּלֶת | *kranion* / κρανίον), le crâne. La Septante, la traduction grecque de la Bible hébraïque, rend ce mot par *kranion* dans deux récits de mort. Une meule jetée d'une tour brise le crâne d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] (*Juges* 9:53). Et d'[[ʾIzevel|ʾĪzèvèl]], on ne retrouve que le crâne, les pieds et les mains (*2 Rois* 9:35).
+[[Golgotha]] rappelle l'hébreu (*gulgolèth* / גֻּלְגֹּלֶת | *kranion* / κρανίον), le crâne. La Septante, la traduction grecque de la Bible hébraïque, rend ce mot par *kranion* dans deux récits de mort. Une meule jetée d'une tour brise le crâne d'[[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]] (*Juges* 9:53). Et d'[[ʾIzevel|ʾĪzèvèl]], on ne retrouve que le crâne, les pieds et les mains (*2 Rois* 9:35).
 
 ==Aucun des quatre textes n'explique le nom.== La forme du terrain, des ossements, autre chose : ils ne le disent pas.
 

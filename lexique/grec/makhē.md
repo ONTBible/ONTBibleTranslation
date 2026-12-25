@@ -10,9 +10,9 @@
 
 Deux armées se heurtent, ou deux hommes : c'est une (*makhē* / μάχη). Les Grecs l'emploient d'abord pour la bataille, puis pour la dispute, et leurs logiciens pour deux idées qui se contredisent.
 
-Dans les lettres, où le mot vient quatre fois, toujours au pluriel, personne ne tire l'épée. Ce sont des querelles. Les questions sottes « *engendrent des* makhai » (*2 Timothée* 2:23). [[Titos]] doit se tenir à l'écart des *makhai* sur la loi (*Tite* 3:9).
+Dans les lettres, où le mot vient quatre fois, toujours au pluriel, il s'agit le plus souvent de querelles. Les discussions sottes « *engendrent des* makhas » (*2 Timothée* 2:23). [[Titos]] doit se tenir à l'écart des *makhai* sur la loi (*Tite* 3:9).
 
-[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] garde pourtant toute la force militaire du mot : « *D'où viennent les guerres, et d'où les* makhai *parmi vous ?* » (*Jacques* 4:1). [[Shaʾul-de-Tarsos|Shāʾūl]], arrivé en [[Makedonia]], n'a pas de repos : « *au-dehors des* makhai, *au-dedans des craintes* » (*2 Corinthiens* 7:5). Il ne dit pas qui l'attaque.
+[[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] met pourtant le mot à côté de la guerre : « *D'où viennent les guerres, et d'où les* makhai *parmi vous ?* » (*Jacques* 4:1). [[Shaʾul-de-Tarsos|Shāʾūl]], arrivé en [[Makedonia]] avec les siens, dit que leur **bāsāř** n'a eu aucun repos : « *au-dehors des* makhai, *au-dedans des craintes* » (*2 Corinthiens* 7:5). Il ne dit pas qui l'attaque.
 
 ## D'où nous le savons
 

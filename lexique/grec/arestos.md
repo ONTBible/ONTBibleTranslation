@@ -11,7 +11,7 @@
 
 Un vin servi en quantité suffisante, une personne que l'on approuve, une chose qui convient : tout cela est (*arestos* / ἀρεστός). L'adjectif vient d'*areskō*, « plaire ». Il se place du côté de celui qui juge : ce qui est *arestos* l'est ==pour quelqu'un==.
 
-Il faut donc regarder qui est satisfait. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de celui qui l'a envoyé : « *il ne m'a pas laissé seul, parce que moi, je fais toujours ce qui lui est* areston » (*Jean* 8:29). Dans les Actes, le roi [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] a fait tuer [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] ; « *voyant que c'était* areston *aux* Yəhūdīm », il fait arrêter aussi [[Kefaʾ|Kéfāʾ]] (*Actes* 12:3). L'adjectif est le même.
+Il faut donc regarder qui est satisfait. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de celui qui l'a envoyé : « *il ne m'a pas laissé seul, parce que moi, je fais toujours ce qui lui est* areston » (*Jean* 8:29). Dans les Actes, le roi [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] a fait tuer [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] ; « *voyant que c'était* areston *aux* [[Ioudaioi|Yəhūdīm]] », il fait arrêter aussi [[Kefaʾ|Kéfāʾ]] (*Actes* 12:3). L'adjectif est le même.
 
 Il sert encore à écarter une solution. Les Douze déclarent : « *Il n'est pas* areston *que nous laissions la parole* d'**ʾĔlohīm** *pour servir aux tables* » (*Actes* 6:2).
 

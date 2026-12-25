@@ -14,7 +14,7 @@ Une ville grecque vote un honneur à l'homme qui l'a bien servie. Ce qu'il a fai
 
 [[Kefaʾ|Kéfāʾ]] s'en sert devant les chefs du peuple et les anciens. Un homme qui ne marchait pas est debout, et l'on interroge ceux qui l'ont relevé. Il dit sur quoi : « *on nous interroge aujourd'hui sur* l'euergesia *faite à un homme malade* » (*Actes* 4:9).
 
-L'autre emploi parle d'esclaves dont les maîtres partagent la confiance. Qu'ils servent mieux encore, puisque ces maîtres sont « *ceux qui reçoivent* l'euergesias » (*1 Timothée* 6:2). Dans cette traduction, le bienfait vient de l'esclave, et c'est le maître qui en profite.
+L'autre emploi parle d'esclaves dont les maîtres partagent la confiance. Qu'ils servent mieux encore, puisque ces maîtres sont « *ceux qui reçoivent* l'euergesias » (*1 Timothée* 6:2). Dans cette traduction, le bienfait vient de l'esclave, et c'est le maître qui en profite. On peut aussi comprendre « ceux qui s'appliquent au bienfait » : alors il vient des maîtres.
 
 ## D'où nous le savons
 

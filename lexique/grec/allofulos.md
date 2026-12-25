@@ -11,9 +11,9 @@
 
 L'(*allofulos* / ἀλλόφυλος), pour les Grecs, vient d'une autre tribu : *allos*, « autre », et *fulē*, « tribu ».
 
-La Septante, la traduction grecque de la Bible hébraïque, en a fait presque un nom propre. Sur 229 emplois comparés, 215 rendent (*Pəlishtīm* / פְּלִשְׁתִּים | *allofuloi* / ἀλλόφυλοι). ==Les [[Pelishtim|Pəlishtīm]] y sont « ceux de l'autre tribu ».==
+La Septante, la traduction grecque de la Bible hébraïque, en a fait presque un nom propre. Sur 229 emplois comparés, 215 rendent ([[Pelishtim|Pəlishtīm]] / פְּלִשְׁתִּים | *allofuloi* / ἀλλόφυλοι). ==Les [[Pelishtim|Pəlishtīm]] y sont « ceux de l'autre tribu ».==
 
-[[Kefaʾ|Kéfāʾ]] prononce le mot dans la maison de [[Kornelios|Kornēlios]], un officier romain. Il rappelle qu'un homme des *Yəhūdīm* n'a pas le droit de « *se lier à un* allofulos *ou de s'approcher de lui* » (*Actes* 10:28). Il vient pourtant d'entrer chez lui. **ʾĔlohīm**, dit-il, lui a montré de n'appeler aucun homme souillé ou impur.
+[[Kefaʾ|Kéfāʾ]] prononce le mot dans la maison de [[Kornelios|Kornēlios]], un officier romain. Il rappelle qu'un homme des [[Ioudaioi|Yəhūdīm]] n'a pas le droit de « *se lier à un* allofulos *ou de s'approcher de lui* » (*Actes* 10:28). Il vient pourtant d'entrer chez lui. **ʾĔlohīm**, dit-il, lui a montré de n'appeler aucun homme souillé ou impur.
 
 ## D'où nous le savons
 

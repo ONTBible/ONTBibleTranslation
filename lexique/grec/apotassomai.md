@@ -28,4 +28,4 @@ apotassomai · apotaxamenos · apotaxasthai · apotassetai
 
 G657 · ἀποτάσσομαι
 Nature : verbe
-Thème : parole
+Thème : mouvement et geste

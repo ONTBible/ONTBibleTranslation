@@ -12,7 +12,7 @@ On pose quelque chose par terre, on verse une somme, on met un bien en dépôt. 
 
 Quand on le fait pour soi, le verbe prend une couleur de placement. ==On dépose une faveur chez quelqu'un, comme on dépose de l'argent.== Les Grecs avaient cette tournure, et les *Actes* s'en servent pour deux gouverneurs de suite.
 
-[[Felix|Fēlix]] s'en va, remplacé : « *voulant déposer une faveur auprès des* Yəhūdīm, [[Felix|Fēlix]] *laissa* [[Shaʾul-de-Tarsos|Shāʾūl]] *enchaîné* » (*Actes* 24:27). [[Festos|Fēstos]] arrive, et il veut la même chose. Il demande donc au prisonnier s'il accepte de monter à [[Yerushalayim|Yəřūshālayim]] pour y être jugé (*Actes* 25:9). Les deux fois, la faveur est placée chez les uns, et c'est [[Shaʾul-de-Tarsos|Shāʾūl]] qui la paie.
+[[Felix|Fēlix]] s'en va, remplacé : « *voulant déposer une faveur auprès des* [[Ioudaioi|Yəhūdīm]], [[Felix|Fēlix]] *laissa* [[Shaʾul-de-Tarsos|Shāʾūl]] *enchaîné* » (*Actes* 24:27). [[Festos|Fēstos]] arrive, et il veut la même chose. Il demande donc au prisonnier s'il accepte de monter à [[Yerushalayim|Yəřūshālayim]] pour y être jugé (*Actes* 25:9).
 
 ## D'où nous le savons
 

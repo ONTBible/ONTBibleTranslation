@@ -10,7 +10,7 @@
 
 Un athlète a gagné aux jeux, et on le fête en cortège, avec des chants. Ce cortège s'appelle (*kōmos* / κῶμος). Le mot sert aussi pour les fêtes d'un dieu, comme celles de Dionysos, pour la troupe des fêtards, et pour la chanson elle-même. Chez les Grecs, un *kōmos* peut être un honneur.
 
-Dans les lettres, il n'en reste que le désordre. Les trois emplois sont au pluriel, chaque fois dans une liste, et chaque fois ==près de la boisson==. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Marchons décemment, comme en plein jour, pas dans les* kōmois *et les ivresses* » (*Romains* 13:13). Il les compte aussi parmi les œuvres du **bāsāř** (*Galates* 5:21).
+Dans les lettres, il n'en reste que le désordre. Les trois emplois sont au pluriel, chaque fois dans une liste, et chaque fois ==près de la boisson==. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Marchons décemment, comme de jour, pas dans les* kōmois *et les ivresses* » (*Romains* 13:13). Il les compte aussi parmi les œuvres du **bāsāř** (*Galates* 5:21).
 
 La lettre de [[Kefaʾ|Kéfāʾ]] parle à des gens qui ont connu cela : assez de temps a passé à vivre comme les **gōyim**, dans « *les ivrogneries, les* kōmois, *les beuveries* » (*1 Pierre* 4:3). Elle ajoute aussitôt le culte des idoles.
 

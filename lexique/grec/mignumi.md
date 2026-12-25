@@ -11,7 +11,7 @@
 
 Quatre fois, deux choses se trouvent mêlées qui d'ordinaire ne vont pas ensemble. Le verbe est (*mignumi* / μίγνυμι), mêler.
 
-À l'endroit appelé Golgotha, on tend à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *du vin* memigmenon *avec du fiel* » (*Matthieu* 27:34). Il goûte, et il ne veut pas boire.
+À l'endroit appelé [[Golgotha]], on tend à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *du vin* memigmenon *avec du fiel* » (*Matthieu* 27:34). Il goûte, et il ne veut pas boire.
 
 Dans l'Apocalypse, « *grêle et feu* memigmena *dans du sang* » sont jetés sur l'**ʾèřèts** (*Apocalypse* 8:7). Plus loin paraît « *comme une mer de verre* memigmenēn *de feu* » (*Apocalypse* 15:2).
 

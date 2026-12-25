@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Raconter une chose après l'autre, sans rien laisser : le résultat s'appelle (*diēgēsis* / διήγησις), un récit. Dans un discours grec, c'est aussi la partie où l'orateur expose les faits de l'affaire.
+Quand on a raconté une chose en détail, le résultat s'appelle une (*diēgēsis* / διήγησις), un récit. Dans un discours grec, c'est aussi la partie où l'orateur expose les faits de l'affaire.
 
-Le livre de [[Loukas|Lūqās]] s'ouvre avec ce mot. « *Puisque beaucoup ont entrepris de composer une* diēgēsis *des faits accomplis parmi nous* » (*Luc* 1:1), l'auteur décide d'écrire à son tour. Il dit avoir tout suivi depuis le début, et vouloir écrire avec ordre (*Luc* 1:3).
+Le livre de [[Loukas|Lūqās]] s'ouvre avec ce mot. « *Puisque beaucoup ont entrepris de composer une* diēgēsin *des faits accomplis parmi nous* » (*Luc* 1:1), l'auteur décide d'écrire à son tour. Il dit avoir tout suivi depuis le début, et vouloir écrire avec ordre (*Luc* 1:3).
 
 ## D'où nous le savons
 

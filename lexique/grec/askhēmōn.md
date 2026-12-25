@@ -12,7 +12,7 @@
 
 Ce qui n'a pas belle forme, ce qu'on ne montre pas : (*askhēmōn* / ἀσχήμων) réunit le *a-* qui nie et *skhēma*, la forme, la tenue. Le mot peut dire « laid » ou « indécent ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] compare l'assemblée à un corps. Il y a des parties qu'on expose et d'autres qu'on habille : « *nos* askhēmona *ont davantage de tenue* » (*1 Corinthiens* 12:23). Le grec répond par le mot contraire, *euskhēmosunē*, la belle tenue. ==Les parties qu'on cache sont celles qu'on entoure de plus de soin.== [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas lesquelles.
+[[Shaʾul-de-Tarsos|Shāʾūl]] compare l'assemblée à un corps. Les parties qui semblent les moins honorables, dit-il, nous les entourons de plus d'honneur, et « *nos* askhēmona *ont davantage de tenue* » (*1 Corinthiens* 12:23). Le grec répond par le mot contraire, *euskhēmosunē*, la belle tenue. Le verset ne nomme pas ces parties.
 
 ## D'où nous le savons
 

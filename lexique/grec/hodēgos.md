@@ -12,9 +12,9 @@
 
 Celui qui ouvre la marche parce qu'il connaît le chemin : l'(*hodēgos* / ὁδηγός), le guide. Le mot réunit *hodos*, « chemin », et *hēgeomai*, « mener ». Les Grecs appelaient même ainsi un bateau pilote.
 
-Quatre emplois sur cinq mettent le guide à côté d'un aveugle. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit des *Pəřūshīm* : « *ce sont des* hodēgoi *aveugles d'aveugles* » (*Matthieu* 15:14). Il y revient deux fois, face aux scribes et aux *Pəřūshīm*, en *Matthieu* 23:16 et 23:24. [[Shaʾul-de-Tarsos|Shāʾūl]] s'adresse à un homme instruit dans la *Tōřāh* : « *tu es convaincu d'être toi-même un* hodēgos *d'aveugles, une lumière de ceux qui sont dans la ténèbre* » (*Romains* 2:19). Ici, c'est l'autre qui ne voit pas. La suite lui demande s'il s'enseigne lui-même.
+Quatre emplois sur cinq parlent aussi d'aveugles, et dans trois d'entre eux c'est le guide qui ne voit pas. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit des [[Farisaioi|Pəřūshīm]] : « *ce sont des* hodēgoi *aveugles d'aveugles* » (*Matthieu* 15:14). Il y revient deux fois, face aux scribes et aux [[Farisaioi|Pəřūshīm]], en *Matthieu* 23:16 et 23:24. [[Shaʾul-de-Tarsos|Shāʾūl]] s'adresse à un homme instruit dans la *Tōřāh* : « *tu es convaincu d'être toi-même un* hodēgon *d'aveugles, une lumière de ceux qui sont dans la ténèbre* » (*Romains* 2:19). Ici, c'est l'autre qui ne voit pas. La suite lui demande s'il s'enseigne lui-même.
 
-Le cinquième guide est d'une autre sorte. [[Kefaʾ|Kéfāʾ]] parle de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], « *devenu* hodēgos *de ceux qui ont arrêté* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 1:16).
+Le cinquième guide est d'une autre sorte. [[Kefaʾ|Kéfāʾ]] parle de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], « *devenu* hodēgou *de ceux qui ont arrêté* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 1:16).
 
 ## D'où nous le savons
 

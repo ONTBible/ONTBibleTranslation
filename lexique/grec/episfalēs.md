@@ -10,7 +10,7 @@
 
 Une chose tient debout, mais un rien la ferait tomber. Elle est (*episfalēs* / ἐπισφαλής), de *sfallō*, « faire trébucher ». Le mot se dit de ce qui chancelle, puis de ce qui met en danger, comme une maladie.
 
-Le navire qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] a perdu beaucoup de temps le long de la [[Krete|Krētē]]. « *La navigation était déjà* episfalous, *parce que même le jeûne était déjà passé* » (*Actes* 27:9). La date du jeûne sert ici de repère : la saison est trop avancée. [[Shaʾul-de-Tarsos|Shāʾūl]] avertit, et le centurion écoute plutôt le pilote.
+Le navire qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] est arrivé avec peine dans un port de [[Krete|Krētē]], et beaucoup de temps a passé. « *La navigation était déjà* episfalous, *parce que même le jeûne était déjà passé* » (*Actes* 27:9). La date du jeûne sert ici de repère : la saison est trop avancée. [[Shaʾul-de-Tarsos|Shāʾūl]] avertit, et le centurion écoute plutôt le pilote et le patron du navire (*Actes* 27:11).
 
 ## D'où nous le savons
 

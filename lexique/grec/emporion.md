@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un port où l'on décharge, une place où les marchands se retrouvent : c'est un (*emporion* / ἐμπόριον). À [[Athenai|Athēnai]], on appelait ainsi le lieu où les négociants se rendaient.
+Un comptoir, un marché, une place où les marchands se retrouvent : c'est un (*emporion* / ἐμπόριον). À [[Athenai|Athēnai]], on appelait ainsi le lieu où les négociants se rendaient.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] trouve dans le Temple des vendeurs de bœufs, de brebis et de colombes, et des changeurs assis. Il dit à ceux qui vendent les colombes : « *Enlevez cela d'ici, ne faites pas de la maison de mon Père une maison* d'emporion » (*Jean* 2:16). ==Le mot nomme un lieu.== Le reproche porte sur ce que la maison est devenue.
 

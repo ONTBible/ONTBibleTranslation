@@ -12,7 +12,7 @@ La grêle, et le grêlon : (*khalaza* / χάλαζα). Le grec donne aussi ce no
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend presque toujours (*bāřād* / בָּרָד | *khalaza* / χάλαζα) : 25 emplois sur 27. Le *bāřād* est l'un des coups qui frappent [[Mitsrayim|Mitsřayim]] : « *il y eut du* bāřād, *et un feu qui s'allumait au milieu du* bāřād » (*Exode* 9:24).
 
-L'*Apocalypse*, le seul livre à employer *khalaza* ici, reprend ce mélange de grêle et de feu. Au premier son de trompette, « *il y eut une* khalaza *et du feu mêlés de sang* » (*Apocalypse* 8:7). Plus loin, elle tombe sur les hommes, énorme, « *comme du poids d'un talent* » (*Apocalypse* 16:21).
+L'*Apocalypse*, le seul livre à employer *khalaza* ici, montre elle aussi la grêle et le feu mêlés. Au premier son de trompette, « *il y eut une* khalaza *et du feu mêlés de sang* » (*Apocalypse* 8:7). Plus loin, elle tombe sur les hommes, énorme, « *comme du poids d'un talent* » (*Apocalypse* 16:21).
 
 ## D'où nous le savons
 

@@ -17,9 +17,9 @@ Une personne a son *ethos*, bon ou mauvais. Certains délaissent les réunions, 
 
 ### Ce que l'on se transmet
 
-Un peuple a aussi le sien. On enveloppe un corps de linges avec des aromates, « *comme c'est l'*ethos *des* Yəhūdīm » (*Jean* 19:40). Chez les Romains, l'*ethos* veut qu'un accusé rencontre ses accusateurs avant d'être livré (*Actes* 25:16).
+Un peuple a aussi le sien. On enveloppe un corps de linges avec des aromates, « *comme c'est l'*ethos *des* [[Ioudaioi|Yəhūdīm]] » (*Jean* 19:40). Chez les Romains, l'*ethos* veut qu'un accusé rencontre ses accusateurs avant d'être livré (*Actes* 25:16).
 
-« Coutume » paraît parfois léger. ==Ici, le mot touche à la loi.== Des témoins accusent [[Stefanos]] d'avoir annoncé que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *changera les* ethē *que* [[Mosheh|Moshèh]] *nous a transmis* » (*Actes* 6:14). D'autres enseignent que, sans la **mīlāh** « *selon l'*ethei *de* [[Mosheh|Moshèh]] », on ne peut pas être sauvé (*Actes* 15:1).
+« Coutume » paraît parfois léger. ==Ici, le mot touche à la loi.== De faux témoins accusent [[Stefanos]] d'avoir annoncé que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *changera les* ethē *que* [[Mosheh|Moshèh]] *nous a transmis* » (*Actes* 6:14). D'autres enseignent que, sans la **mīlāh** « *selon l'*ethei *de* [[Mosheh|Moshèh]] », on ne peut pas être sauvé (*Actes* 15:1).
 
 ## D'où nous le savons
 

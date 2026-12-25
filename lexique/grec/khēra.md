@@ -17,7 +17,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot répond presque toujours à (*ʾalmānāh* / אַלְמָנָה | *khēra* / χήρα) : 48 emplois sur 52. Et presque chaque *ʾalmānāh* comparée est devenue *khēra*. Or l'*ʾalmānāh* a un défenseur : **YHWH** « *fait le* **mishpāt** *de l'orphelin et de l'*ʾalmānāh » (*Deutéronome* 10:18).
 
-Les mêmes deux figures reviennent chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] : le culte pur est de « *visiter les orphelins et les* khēras *dans leur détresse* » (*Jacques* 1:27).
+Les mêmes deux figures reviennent chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] : le culte pur, c'est de « *visiter les orphelins et les* khēras *dans leur détresse* », et de se garder sans tache (*Jacques* 1:27).
 
 ### Être vue, être oubliée
 

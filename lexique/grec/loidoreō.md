@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Un homme né aveugle voit clair, et on l'interroge pour la seconde fois. Il finit par demander à ses juges s'ils veulent, eux aussi, devenir disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Alors « *ils l'*eloidorēsan *et dirent : C'est toi qui es disciple de celui-là* » (*Jean* 9:28). Le verbe (*loidoreō* / λοιδορέω) veut dire insulter quelqu'un, le couvrir de reproches. ==L'injure arrive quand les réponses manquent.==
+Un homme né aveugle voit clair, et on l'interroge pour la seconde fois. Il finit par demander à ces hommes s'ils veulent, eux aussi, devenir disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Alors « *ils l'*eloidorēsan *et dirent : C'est toi qui es disciple de celui-là ; nous, c'est de* [[Mosheh|Moshèh]] *que nous sommes disciples* » (*Jean* 9:28). Le verbe (*loidoreō* / λοιδορέω) veut dire insulter quelqu'un, le couvrir de reproches.
 
-On le lance aussi à [[Shaʾul-de-Tarsos|Shāʾūl]]. Il vient d'appeler « mur blanchi » l'homme qui le fait frapper, et les assistants s'indignent : « *Tu* loidoreis *le* **kohén gādōl** *d'***ʾĔlohīm** *?* » (*Actes* 23:4). Il répond qu'il ne savait pas à qui il parlait.
+On le lance aussi à [[Shaʾul-de-Tarsos|Shāʾūl]]. Il vient d'appeler « mur blanchi » l'homme qui le fait frapper, et les assistants s'indignent : « *Tu* loidoreis *le* **kohén gādōl** d'**ʾĔlohīm** *?* » (*Actes* 23:4). Il répond qu'il ne savait pas que c'était lui.
 
 Les deux autres emplois sont du côté de celui qui reçoit. « Loidoroumenoi, *nous bénissons* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] (*1 Corinthiens* 4:12). Et de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], [[Kefaʾ|Kéfāʾ]] dit : « *lui qui,* loidoroumenos, *ne rendait pas l'insulte* » (*1 Pierre* 2:23).
 

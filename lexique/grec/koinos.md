@@ -10,13 +10,13 @@
 
 ### À tous
 
-Un autel, une aide, la caisse de la cité : ce qui n'est pas à un seul est (*koinos* / κοινός), « commun ». Le contraire est *idios*, « à soi ». Ceux qui font confiance, à [[Yerushalayim|Yəřūshālayim]], « *avaient tout* koina » (*Actes* 2:44). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à [[Titos]], son enfant « *selon une* **ʾĕmūnāh** koinē » (*Tite* 1:4), celle qu'ils partagent.
+Un autel, une aide, la caisse de la cité : ce qui n'est pas à un seul est (*koinos* / κοινός), « commun ». Le contraire est *idios*, « à soi ». Ceux qui font confiance, à [[Yerushalayim|Yəřūshālayim]], « *avaient tout* koina » (*Actes* 2:44). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à [[Titos]], son enfant « *selon une* **ʾĕmūnāh** koinēn » (*Tite* 1:4), celle qu'ils partagent.
 
 ### À n'importe quoi
 
 Ce qui sert à tous n'est réservé à personne. De là un second sens, que les textes juifs écrits en grec connaissent : ordinaire, donc pas mis à part, ==le contraire de== **qādōsh**. « Commun » en français ne va pas jusque-là.
 
-Des disciples mangent « *avec des mains* koinai, *c'est-à-dire non lavées* » (*Marc* 7:2). *Marc* explique le mot, sans doute parce qu'il pouvait surprendre. [[Kefaʾ|Kéfāʾ]] proteste : « *Jamais je n'ai mangé rien de* koinon *ni d'impur* » (*Actes* 10:14). Plus tard, chez [[Kornelios|Kornēlios]], il en tire autre chose : **ʾĔlohīm** lui a montré « *à ne dire* koinon *ou impur aucun homme* » (*Actes* 10:28).
+Des disciples mangent « *avec des mains* koinais, *c'est-à-dire non lavées* » (*Marc* 7:2). *Marc* explique le mot, sans doute parce qu'il pouvait surprendre. [[Kefaʾ|Kéfāʾ]] proteste : « *Jamais je n'ai mangé rien de* koinon *ni d'impur* » (*Actes* 10:14). Plus tard, chez [[Kornelios|Kornēlios]], il en tire autre chose : **ʾĔlohīm** lui a montré « *à ne dire* koinon *ou impur aucun homme* » (*Actes* 10:28).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *rien n'est* koinon *par soi-même ; mais pour celui qui tient une chose pour* koinon, *elle est* koinon » (*Romains* 14:14). Il parle de ce qu'on mange. La lettre aux Hébreux emploie le mot pour celui qui a tenu pour *koinon* le sang de la **bəřīth** (*Hébreux* 10:29).
 

@@ -13,7 +13,7 @@ La poussière qui se lève sous les pas : (*koniortos* / κονιορτός) r�
 
 Quatre des cinq emplois la montrent collée aux pieds. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie les siens de ville en ville. Là où l'on ne les reçoit pas, « *en sortant de cette ville, secouez le* koniorton *de vos pieds, en témoignage contre eux* » (*Luc* 9:5). [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] le font quand on les chasse (*Actes* 13:51).
 
-Une seule fois, la poussière vole. À [[Yerushalayim|Yəřūshālayim]], une foule réclame la mort de [[Shaʾul-de-Tarsos|Shāʾūl]] : ils crient, agitent leurs manteaux « *et jettent du* koniorton *en l'air* » (*Actes* 22:23).
+Une seule fois, la poussière vole. À [[Yerushalayim|Yəřūshālayim]], une foule réclame la mort de [[Shaʾul-de-Tarsos|Shāʾūl]] : ils crient, jettent leurs manteaux « *et jettent du* koniorton *en l'air* » (*Actes* 22:23).
 
 ## D'où nous le savons
 

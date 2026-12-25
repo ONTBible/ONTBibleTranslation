@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-On lit souvent ce mot sur des tombes, à l'éloge d'une épouse : (*filandros* / φίλανδρος), « aimant son mari ». *Anēr*, *andros* en composition, c'est l'homme, et aussi l'époux.
+On lit souvent ce mot sur des tombes, à l'éloge d'une épouse : (*filandros* / φίλανδρος), « aimant son mari ». *Anēr*, qui devient *andr-* dans les mots composés, c'est l'homme, et aussi l'époux.
 
 La lettre à [[Titos]] confie aux femmes âgées le soin d'apprendre aux jeunes « *à être* filandrous, *à aimer leurs enfants* » (*Tite* 2:4). ==Cet amour-là s'apprend==, et il s'apprend d'une femme à une autre.
 

@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le met 15 fois sur 3
 
 Le grec, comme le français, dit aussi « saisir » pour comprendre. [[Kefaʾ|Kéfāʾ]] parle ainsi chez [[Kornelios|Kornēlios]] : « *En vérité, je* katalambanomai qu'**ʾĔlohīm** *ne fait pas de différence entre les personnes* » (*Actes* 10:34).
 
-D'où une phrase célèbre et ouverte : « *la lumière brille dans la ténèbre, et la ténèbre ne l'a pas* katelaben » (*Jean* 1:5). Elle ne l'a pas arrêtée, ou elle ne l'a pas comprise ? Plus loin, le même livre dit : marchez, « *afin que la ténèbre ne vous* katalabē *pas* » (*Jean* 12:35). Cela appuie le premier sens, sans fermer le second.
+D'où une phrase célèbre et ouverte : « *la lumière brille dans la ténèbre, et la ténèbre ne l'a pas* katelaben » (*Jean* 1:5). On peut entendre qu'elle ne l'a pas rattrapée, ou qu'elle ne l'a pas comprise. Plus loin, dans le même livre, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de marcher tant qu'on a la lumière, « *afin que la ténèbre ne vous* katalabē *pas* » (*Jean* 12:35). Cela appuie le premier sens, sans fermer le second.
 
 ## D'où nous le savons
 

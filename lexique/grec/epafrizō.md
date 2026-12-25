@@ -10,7 +10,7 @@
 
 La mer agitée rejette son écume. Le verbe (*epafrizō* / ἐπαφρίζω) le dit, avec *afros*, l'écume, et *epi*, « sur » : mousser à la surface, ou rejeter en écume.
 
-La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] décrit des gens qui se sont glissés dans l'assemblée. Elle les compare à des nuages sans eau, à des arbres sans fruit, puis à des « *vagues sauvages de la mer*, epafrizonta *leurs propres hontes* » (*Jude* 1:13). L'écume est ce que la mer fait remonter : ==ce qu'ils ont au fond se voit==.
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] décrit des gens qui se sont glissés parmi ceux à qui elle écrit. Elle les compare à des nuages sans eau, à des arbres sans fruit, puis à des « *vagues sauvages de la mer*, epafrizonta *leurs propres hontes* » (*Jude* 1:13). Après les vagues viennent, dans la même phrase, des astres errants.
 
 ## D'où nous le savons
 

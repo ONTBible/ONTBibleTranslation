@@ -8,7 +8,7 @@
 
 ### Le pied dans la barque
 
-On lève le pied, on le pose à l'intérieur, et l'on est dedans. (*embainō* / ἐμβαίνω) dit ce pas : *en*, « dans », et un verbe qui veut dire marcher. Les Grecs montent ainsi en voiture ou à bord d'un bateau. Un cocher de poème le lance à ses chevaux pour les faire avancer.
+On lève le pied, on le pose à l'intérieur, et l'on est dedans. (*embainō* / ἐμβαίνω) dit ce pas : *en*, « dans », et un verbe qui veut dire marcher. Les Grecs montent ainsi sur un char ou à bord d'un bateau. Un cocher de poème le lance à ses chevaux pour les faire avancer.
 
 Dans la *Bəřīth Ḥădāshāh*, les dix-sept emplois parlent tous d'==une barque ou d'un navire==. Une fois, la barque n'est pas nommée, mais la suite la montre (*Marc* 8:13). « Embarquer » convient donc très bien.
 

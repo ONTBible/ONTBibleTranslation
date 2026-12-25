@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Porter un titre est une chose, exercer le pouvoir en est une autre. Le verbe (*basileuō* / βασιλεύω) dit l'acte : être roi, régner. [[Yosef-epoux-de-Miryam|Yōséf]] apprend qu'*Arkhelaos* « basileuei *sur* [[Yehudah|Yəhūdāh]] *à la place de son père* », et il a peur d'y aller (*Matthieu* 2:22).
+Porter un titre est une chose, exercer le pouvoir en est une autre. Le verbe (*basileuō* / βασιλεύω) dit l'acte : être roi, régner. [[Yosef-epoux-de-Miryam|Yōséf]] apprend qu'[[Arkhelaos]] « basileuei *sur* [[Yehudah|Yəhūdāh]] *à la place de son père* », et il a peur d'y aller (*Matthieu* 2:22).
 
 ### Commencer à régner
 

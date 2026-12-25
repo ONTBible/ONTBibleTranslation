@@ -12,9 +12,9 @@
 
 De la musique sort d'une maison, et l'on danse en groupe. Le (*khoros* / χορός) est cette danse, puis la troupe qui danse et chante aux fêtes des dieux, puis le chœur du théâtre. Notre « chœur » en vient.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, huit emplois comparés sur douze répondent à deux mots voisins, *māḥōl* et (*məḥolāh* / מְחֹלָה | *khoros* / χορός), « la danse ». Ainsi [[Miryam-sœur-de-Mosheh|Miřyām]] sort avec toutes les femmes, tambourins en main (*Exode* 15:20).
+Dans la Septante, la traduction grecque de la Bible hébraïque, huit emplois comparés sur douze répondent à deux mots voisins, *māḥōl* et (*məḥolāh* / מְחֹלָה | *khoros* / χορός), « la danse ». Ainsi, après la traversée de la mer, toutes les femmes sortent derrière [[Miryam-sœur-de-Mosheh|Miřyām]], avec des tambourins et des danses (*Exode* 15:20).
 
-Dans la parabole, le fils aîné revient des champs. Près de la maison, « *il entendit de la musique et des* khorōn » (*Luc* 15:25). Il n'entre pas, il demande ce que c'est.
+Dans la parabole, le fils aîné revient des champs. Près de la maison, « *il entendit de la musique et des* khorōn » (*Luc* 15:25). Il appelle un serviteur et demande ce que c'est.
 
 ## D'où nous le savons
 

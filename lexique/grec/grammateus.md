@@ -26,7 +26,7 @@ La foule compare. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne « *comme ayant a
 
 ### Adversaires, mais pas tous
 
-Les récits les montrent d'ordinaire en face de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], avec les *Pəřūshīm* ou avec les chefs des **kohănīm**. Il leur adresse des reproches sévères : « *Malheur à vous,* grammateis *et* Pəřūshīm […] *!* » (*Matthieu* 23:13).
+Les récits les montrent d'ordinaire en face de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], avec les [[Farisaioi|Pəřūshīm]] ou avec les chefs des **kohănīm**. Il leur adresse des reproches sévères : « *Malheur à vous,* grammateis *et* [[Farisaioi|Pəřūshīm]] […] *!* » (*Matthieu* 23:13).
 
 Il y a pourtant celui qui l'interroge sur le premier des commandements, l'approuve, et s'entend dire qu'il n'est pas loin du règne d'**ʾĔlohīm** (*Marc* 12:28-34). Il y a aussi ce portrait : « *tout* grammateus *devenu disciple du règne du* **shāmayim** *est semblable à un maître de maison qui tire de son trésor du neuf et de l'ancien* » (*Matthieu* 13:52).
 

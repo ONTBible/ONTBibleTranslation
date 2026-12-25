@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Jeter du sel sur un aliment : (*halizō* / ἁλίζω) est le verbe tiré de *hals*, le sel. Ici, les deux emplois sont étranges.
+Mettre du sel sur un aliment : (*halizō* / ἁλίζω) est le verbe tiré de *hals*, le sel. Ici, aucun des deux emplois ne parle simplement de cuisine.
 
 Dans le premier, c'est le sel lui-même qui aurait besoin d'être salé. « *Si le sel devient fade, avec quoi* halisthēsetai *?* » (*Matthieu* 5:13). Le grec dit « sera-t-il salé » sans répéter de quoi il parle.
 
-Dans le second, le feu prend la place du sel : « *Car chacun* halisthēsetai *par le feu* » (*Marc* 9:49). La phrase d'avant parle d'un feu qui ne s'éteint pas ; celle d'après dit que le sel est bon. Le verset n'explique pas son image, et l'on en discute.
+Dans le second, le feu prend la place du sel : « *Car chacun* halisthēsetai *par le feu* » (*Marc* 9:49). La phrase d'avant parle d'un feu qui ne s'éteint pas ; celle d'après dit que le sel est bon. Le verset n'explique pas son image.
 
 Saler avait sa place à l'autel. « *Toute offrande de ton tribut, tu la saleras de sel* » (*Lévitique* 2:13) : la Septante, la traduction grecque de la Bible hébraïque, y a ce même verbe.
 

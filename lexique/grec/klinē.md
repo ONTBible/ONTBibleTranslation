@@ -14,9 +14,9 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, elle répond su
 
 ### Portée, posée, éclairée
 
-Un paralysé arrive devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], étendu « *sur une* klinē » que d'autres portent (*Matthieu* 9:2). Une petite fille délivrée d'un *daimonion* est retrouvée couchée sur la sienne (*Marc* 7:30). Une lampe, elle, ne se met pas « *sous la* klinē » (*Marc* 4:21) : elle va sur son support.
+Un paralysé arrive devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], étendu « *sur une* klinēs » que d'autres portent (*Matthieu* 9:2). Une petite fille délivrée d'un *daimonion* est retrouvée couchée sur la sienne (*Marc* 7:30). Une lampe, elle, ne se met pas « *sous la* klinēn » (*Marc* 4:21) : elle va sur son support.
 
-Un message de l'Apocalypse vise une femme qui égare des serviteurs : « *Voici, je la jette sur une* klinē » (*Apocalypse* 2:22). La phrase continue par une grande détresse. On y voit donc d'ordinaire un lit de malade.
+Un message de l'Apocalypse vise une femme qui égare des serviteurs : « *Voici, je la jette sur une* klinēn » (*Apocalypse* 2:22). La phrase continue par une grande détresse. On y voit donc d'ordinaire un lit de malade.
 
 ## D'où nous le savons
 

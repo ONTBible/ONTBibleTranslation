@@ -10,7 +10,7 @@
 
 Une chose peut accepter qu'on la change, qu'on en discute, qu'on la fasse. C'est ainsi que le grec en vient à dire « il est possible ». Le verbe veut d'abord dire recevoir, admettre. À la forme (*endekhetai* / ἐνδέχεται), sans personne pour sujet, il devient : « cela s'admet », « cela se peut ».
 
-Des *Pəřūshīm* viennent dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] veut le tuer. Il répond qu'il doit continuer sa route, « *car il n'*endekhetai *pas qu'un* **nāvīʾ** *périsse hors de* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 13:33). C'est le seul emploi du mot dans ces textes.
+Des [[Farisaioi|Pəřūshīm]] viennent dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] que [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] veut le tuer. Il répond qu'il doit continuer sa route, « *car il n'*endekhetai *pas qu'un* **nāvīʾ** *périsse hors de* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 13:33). C'est le seul emploi du mot dans ces textes.
 
 ## D'où nous le savons
 

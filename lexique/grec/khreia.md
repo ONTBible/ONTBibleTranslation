@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-« *Ce ne sont pas les bien-portants qui ont* khreian *d'un médecin, mais ceux qui vont mal* » (*Marc* 2:17). La (*khreia* / χρεία) est le besoin : une chose manque, et il la faut. Le grec dit comme nous « avoir besoin ».
+« *Ce ne sont pas ceux qui ont leurs forces qui ont* khreian *d'un médecin, mais ceux qui vont mal* » (*Marc* 2:17). La (*khreia* / χρεία) est le besoin : une chose manque, et il la faut. Le grec dit comme nous « avoir besoin ».
 
 ### Un besoin qui règle le partage
 
-Les premiers disciples vendent leurs biens et partagent l'argent, « *selon que quelqu'un avait* khreian » (*Actes* 2:45). La mesure est ce qui manque à chacun. Au pluriel, le mot désigne les besoins de tous les jours. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle : « *à mes* khreiais *et à ceux qui étaient avec moi, ces mains ont pourvu* » (*Actes* 20:34).
+Les premiers disciples vendent leurs biens et partagent l'argent, « *selon que quelqu'un avait* khreian » (*Actes* 2:45). La mesure est ce qui manque à chacun. Au pluriel, ce sont les besoins d'une personne ou d'un groupe. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle : « *à mes* khreiais *et à ceux qui étaient avec moi, ces mains ont pourvu* » (*Actes* 20:34).
 
 ### Une tâche à remplir
 
@@ -21,7 +21,7 @@ Le mot a un autre sens, que « besoin » ne rend pas : une affaire, une charge
 
 ### N'avoir besoin de rien
 
-L'assemblée de [[Laodikeia]] se croit riche : « *je n'ai* khreian *de rien* » (*Apocalypse* 3:17). On lui répond qu'elle est pauvre, aveugle et nue. À la fin du même livre, une ville n'a réellement plus *khreian* du soleil ni de la lune, « *car la* **kāvōd** d'**ʾĔlohīm** *l'a éclairée* » (*Apocalypse* 21:23).
+L'assemblée de [[Laodikeia]] se croit riche : « *je n'ai* khreian *de rien* » (*Apocalypse* 3:17). On lui répond qu'elle est pauvre, aveugle et nue. À la fin du même livre, la nouvelle [[Yerushalayim|Yəřūshālayim]] n'a *khreian* ni du soleil ni de la lune, « *car la* **kāvōd** d'**ʾĔlohīm** *l'a éclairée* » (*Apocalypse* 21:23).
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@ Les gardes sont debout devant les portes, la prison est bien fermée. On ouvre :
 
 Précédé de l'article, il désigne des gens : « *ceux du* esō », les membres du groupe, face à ceux du dehors (*1 Corinthiens* 5:12).
 
-Les lettres parlent enfin de « *l'homme du* esō ». [[Shaʾul-de-Tarsos|Shāʾūl]] l'oppose à celui du dehors, qui s'use : « *celui du* esō *se renouvelle jour après jour* » (*2 Corinthiens* 4:16).
+Les lettres parlent enfin de « *l'homme du* esō ». [[Shaʾul-de-Tarsos|Shāʾūl]] l'oppose à celui du dehors, qui s'use : « *celui du* esō *[…] se renouvelle jour après jour* » (*2 Corinthiens* 4:16).
 
 ## D'où nous le savons
 

@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Des gens qui se tenaient ensemble se tiennent maintenant à part. C'est l'image contenue dans (*dikhostasia* / διχοστασία) : *dikha*, « séparément », et l'idée de se tenir debout. Le grec s'en sert pour la discorde, et aussi pour la sédition dans une cité.
+Des gens qui se tenaient ensemble se tiennent maintenant à part. C'est l'image contenue dans (*dikhostasia* / διχοστασία) : *dikha*, « séparément », et l'idée de se tenir debout. Le grec s'en sert pour la discorde, et aussi pour la sédition.
 
-« Désaccord » serait faible. On peut être en désaccord et rester à la même table ; ici, chacun a pris sa place de son côté.
+« Désaccord » ne dit qu'une différence d'avis. Le mot grec fait voir des gens qui se sont écartés les uns des autres.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Romains d'avoir l'œil sur « *ceux qui font les* dikhostasias *et les pièges, contre l'enseignement que vous avez appris* », et de s'écarter d'eux (*Romains* 16:17). Aux Galates, il range les *dikhostasiai* parmi les œuvres de la **bāsāř**, entre les rivalités et les *haireseis*, les partis (*Galates* 5:20).
 

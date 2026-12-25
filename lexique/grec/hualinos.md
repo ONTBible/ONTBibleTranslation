@@ -12,9 +12,9 @@
 
 Devant un trône, « *comme une mer* hualinē, *semblable à du cristal* » (*Apocalypse* 4:6). Est (*hualinos* / ὑάλινος) ce qui est en verre, ou qui a l'aspect du verre. Le mot vient d'*hualos*, le verre.
 
-Le texte dit « *comme* une mer ». Il décrit ce que l'on croit voir : une étendue lisse et claire.
+Le texte dit « *comme* une mer ». Il compare, et le cristal ajoute la transparence.
 
-La même mer revient plus loin, et elle a changé : « *comme une mer* hualinē *mêlée de feu* » (*Apocalypse* 15:2). Ceux qui ont vaincu la bête s'y tiennent debout, des cithares à la main. Sont-ils sur la mer ou au bord ? La petite préposition grecque, *epi*, permet les deux.
+Une mer pareille revient plus loin, avec autre chose dedans : « *comme une mer* hualinē *mêlée de feu* » (*Apocalypse* 15:2). Ceux qui ont vaincu la bête s'y tiennent debout, avec des cithares. Sont-ils sur la mer ou au bord ? La petite préposition grecque, *epi*, permet les deux.
 
 ## D'où nous le savons
 

@@ -14,7 +14,7 @@ Le (*katharismos* / καθαρισμός) est l'acte de rendre propre, ou pur. L
 
 ### Des jours, des jarres, une offrande
 
-Ici, le mot touche surtout des gestes réglés par la *Tōřāh*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie l'homme guéri de la lèpre se montrer au **kohén** : « *offre pour ton* katharismos *ce que* [[Mosheh|Moshèh]] *a ordonné* » (*Marc* 1:44). Après une naissance, des jours sont comptés avant de monter à [[Yerushalayim|Yəřūshālayim]], « *les jours de leur* katharismos » (*Luc* 2:22). Dans une maison en noce, six jarres de pierre attendent, « *selon le* katharismos *des Yəhūdīm* » (*Jean* 2:6). La purification a donc une durée, de l'eau, une offrande.
+Ici, le mot touche surtout des gestes réglés par la *Tōřāh*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie l'homme guéri de la lèpre se montrer au **kohén** : « *offre pour ton* katharismos *ce que* [[Mosheh|Moshèh]] *a ordonné* » (*Marc* 1:44). Après une naissance, des jours sont comptés avant de monter à [[Yerushalayim|Yəřūshālayim]], « *les jours de leur* katharismos » (*Luc* 2:22). Dans une maison en noce, six jarres de pierre attendent, « *selon le* katharismos *des* [[Ioudaioi|Yəhūdīm]] » (*Jean* 2:6). La purification a donc une durée, de l'eau, une offrande.
 
 ### Celui des ḥattāʾth
 

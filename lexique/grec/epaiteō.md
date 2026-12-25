@@ -10,7 +10,7 @@ Un intendant va perdre sa place. Il cherche ce qui lui reste : « *Creuser, je 
 
 Il est fait de *aiteō*, « demander », et de *epi*, qui ajoute. Chez les Grecs, il a d'abord voulu dire « demander en plus », « en réclamer encore ». Puis il a servi pour celui qui tend la main chaque jour pour vivre.
 
-L'autre emploi est sur la route, près de [[Yeriḥo|Yəřīḥō]]. « *Un aveugle était assis au bord du chemin,* epaitōn » (*Luc* 18:35). Quand il apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe, il se met à crier. Il ne demande pas une pièce : « *aie pitié de moi* » (*Luc* 18:38).
+L'autre emploi est sur la route, près de [[Yeriḥo|Yəřīḥō]]. « *Un aveugle était assis au bord du chemin,* epaitōn » (*Luc* 18:35). Quand il apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passe, il se met à crier : « *aie pitié de moi* » (*Luc* 18:38).
 
 L'hébreu n'a pas besoin d'un mot à part dans le psaume où la Septante emploie ce verbe. Il dit seulement « demander », (*shāʾal* / שָׁאַל | *epaiteō* / ἐπαιτέω), à propos de fils réduits à errer (*Psaumes* 109:10). Ce n'est qu'un seul exemple.
 

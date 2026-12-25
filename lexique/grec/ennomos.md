@@ -10,7 +10,7 @@
 
 À [[Efesos]], une foule crie depuis deux heures. Le secrétaire de la ville rappelle qu'il existe un lieu pour débattre : « *cela se réglera dans* l'ennomō *assemblée* » (*Actes* 19:39). Celle qui se tient selon les règles. Le mot (*ennomos* / ἔννομος) est fait de *en*, « dans », et de *nomos*, « la loi » : ==ce qui est dans la loi==.
 
-Il se dit aussi d'une personne, qui vit à l'intérieur d'une loi et lui répond. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte qu'il s'est fait « sans loi » avec ceux qui sont sans loi. Il précise aussitôt : « *n'étant pas sans loi* d'**ʾĔlohīm**, *mais* ennomos *de l'Oint* » (*1 Corinthiens* 9:21). L'image se comprend mieux en grec, où les deux mots s'opposent : *anomos*, sans loi, et *ennomos*, dedans.
+Il se dit aussi d'une personne, qui vit à l'intérieur d'une loi et lui répond. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte qu'il s'est fait comme « sans loi » avec ceux qui sont sans loi. Il précise aussitôt : « *n'étant pas sans loi* d'**ʾĔlohīm**, *mais* ennomos *de l'Oint* » (*1 Corinthiens* 9:21). L'image se comprend mieux en grec, où les deux mots s'opposent : *anomos*, sans loi, et *ennomos*, dedans.
 
 ## D'où nous le savons
 

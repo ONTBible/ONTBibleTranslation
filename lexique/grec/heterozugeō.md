@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-*Zugos* est le joug, la pièce de bois qui attelle deux bêtes ensemble. Avec *heteros*, « autre », (*heterozugeō* / ἑτεροζυγέω) veut dire être mal attelé, tirer avec une bête qui ne va pas avec soi.
+*Zugos* est le joug, la pièce de bois qui attelle deux bêtes ensemble. Avec *heteros*, « autre », (*heterozugeō* / ἑτεροζυγέω) veut dire être mal attelé, tirer sous le même joug que quelqu'un avec qui l'on ne va pas.
 
 « *Ne devenez pas* heterozugountes *avec ceux qui ne font pas confiance* » (*2 Corinthiens* 6:14). [[Shaʾul-de-Tarsos|Shāʾūl]] ne nomme aucune sorte de lien en particulier.
 

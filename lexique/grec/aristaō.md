@@ -15,7 +15,7 @@ Le verbe (*aristaō* / ἀριστάω) veut dire prendre l'*ariston*, le repas 
 
 La suite attend la fin du repas : « *Quand donc ils eurent mangé* », [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande à [[Kefaʾ|Shimʿōn Kéfāʾ]] s'il l'aime (*Jean* 21:15).
 
-Dans *Luc* 11:37, un *Pāřūsh* prie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de venir *aristaō* chez lui. L'heure n'est pas dite.
+Dans *Luc* 11:37, un *Pāřūsh* demande à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de venir *aristaō* chez lui. L'heure n'est pas dite.
 
 ## D'où nous le savons
 

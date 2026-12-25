@@ -12,7 +12,7 @@ Celui qui aime recevoir l'étranger est (*filoxenos* / φιλόξενος). Les 
 
 Dans deux lettres, c'est une qualité qu'on exige. L'*episkopos*, celui qui veille sur une communauté, doit être « *sobre, réfléchi, ordonné,* filoxenon, *capable d'enseigner* » (*1 Timothée* 3:2). *Tite* 1:8 le demande aussi, juste avant *filagathos*, « ami du bien », bâti de la même façon.
 
-La troisième fois, le mot s'adresse à tout le monde : « *Soyez* filoxenoi *les uns envers les autres, sans murmure* » (*1 Pierre* 4:9). L'étranger du mot est ici quelqu'un de la communauté, et la lettre pense à celui qui ouvre sa porte en se plaignant.
+La troisième fois, le mot s'adresse à tout le monde : « *Soyez* filoxenoi *les uns envers les autres, sans murmure* » (*1 Pierre* 4:9). L'étranger du mot est ici quelqu'un de la communauté.
 
 ## D'où nous le savons
 

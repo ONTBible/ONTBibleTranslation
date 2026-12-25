@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une route descend jusqu'à la mer ; un tour de parole arrive à celui qui attend ; une fête tombe tel jour. Le verbe (*kathēkō* / καθήκω) est fait de *kata*, « en descendant », et de *hēkō*, « être arrivé ». De ce qui arrive à quelqu'un, le grec est passé à ce qui lui revient, puis à ==ce qui convient==.
+Une chose s'étend jusqu'à la mer ; un tour de parole arrive à celui qui attend ; une fête tombe tel jour. Le verbe (*kathēkō* / καθήκω) est fait de *kata*, « en descendant », et de *hēkō*, « être arrivé ». De ce qui arrive à quelqu'un, le grec est passé à ce qui lui revient, puis à ==ce qui convient==.
 
 Les deux emplois du Nouveau Testament sont négatifs. À [[Yerushalayim|Yəřūshālayim]], la foule écoute [[Shaʾul-de-Tarsos|Shāʾūl]] jusqu'au moment où il dit avoir été envoyé vers les **gōyim**. Alors elle crie : « *enlève de la* **ʾèřèts** *un tel homme, car il ne* kathēken *pas qu'il vive* » (*Actes* 22:22). Et la lettre aux Romains parle de gens livrés à une pensée sans valeur, « *pour faire les* mē kathēkonta », les choses qui ne conviennent pas (*Romains* 1:28).
 

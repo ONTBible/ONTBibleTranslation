@@ -8,7 +8,7 @@
 
 Ce que coûte une chose, l'argent qu'il faudra y mettre : (*dapanē* / δαπάνη). Les Grecs en parlaient à propos de chevaux, et le mot allait parfois jusqu'à la prodigalité.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à ceux qui veulent le suivre : « *Lequel d'entre vous, s'il veut bâtir une tour, ne s'assied pas d'abord pour calculer la* dapanēn, *s'il a de quoi achever ?* » (*Luc* 14:28). ==S'asseoir, puis compter.== Celui qui n'a posé que les fondations fait rire les passants (*Luc* 14:29).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à ceux qui veulent le suivre : « *Lequel d'entre vous, s'il veut bâtir une tour, ne s'assied pas d'abord pour calculer la* dapanēn, *s'il a de quoi achever ?* » (*Luc* 14:28). ==S'asseoir, puis compter.== Celui qui n'a posé que les fondations fait rire ceux qui le voient (*Luc* 14:29).
 
 ## D'où nous le savons
 

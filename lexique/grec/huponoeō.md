@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Il fait nuit, le bateau dérive depuis quatorze jours. « *Vers le milieu de la nuit, les marins* hupenooun *qu'une terre approchait d'eux* » (*Actes* 27:27). Ils ne la voient pas. Ils jettent la sonde, et le fond remonte.
+C'est la quatorzième nuit, et le bateau dérive sur la mer. « *Vers le milieu de la nuit, les marins* hupenooun *qu'une terre approchait d'eux* » (*Actes* 27:27). Ils ne la voient pas. Ils jettent la sonde, et le fond remonte.
 
 Le verbe (*huponoeō* / ὑπονοέω), de *hupo*, « sous », et *noeō*, « penser », dit une idée qu'on a sans preuve : deviner, supposer, soupçonner. Elle peut être juste, comme celle des marins, ou fausse.
 
-Dans les deux autres emplois, l'idée se trouve démentie. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] demande : « *Que* huponoeite-*vous que je suis ? Je ne le suis pas* » (*Actes* 13:25). Et [[Festos|Fēstos]], qui juge [[Shaʾul-de-Tarsos|Shāʾūl]], s'étonne : les accusateurs n'apportent aucun des méfaits « *que moi, j'*hupenooun » (*Actes* 25:18).
+Dans les deux autres emplois, l'idée se trouve démentie. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] demande : « *Que* huponoeite-*vous que je suis ? Je ne le suis pas* » (*Actes* 13:25). Et [[Festos|Fēstos]], qui a fait comparaître [[Shaʾul-de-Tarsos|Shāʾūl]], raconte que les accusateurs n'apportaient aucun des méfaits « *que moi, j'*hupenooun » (*Actes* 25:18).
 
 ## D'où nous le savons
 

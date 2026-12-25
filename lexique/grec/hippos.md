@@ -11,7 +11,7 @@
 
 ### Le mors et la bête
 
-« *Quand nous mettons le mors dans la bouche des* hippoi *pour qu'ils nous obéissent, nous menons aussi leur corps tout entier* » (*Jacques* 3:3). L'(*hippos* / ἵππος) est le cheval, et la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] regarde comment un petit objet le dirige. Les seize autres emplois du mot sont tous dans l'*Apocalypse*.
+« *Si nous mettons les mors dans la bouche des* hippōn *pour qu'ils nous obéissent, nous menons aussi leur corps tout entier* » (*Jacques* 3:3). L'(*hippos* / ἵππος) est le cheval, et la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] regarde comment un petit objet le dirige. Les seize autres emplois du mot sont tous dans l'*Apocalypse*.
 
 ### Quatre couleurs
 

@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-La couronne du coureur est faite pour se faner (*1 Corinthiens* 9:25). Est (*fthartos* / φθαρτός) tout ce qui peut s'abîmer et finir, du verbe *ftheirō*, détruire, gâter. Le mot ne reproche rien à la chose. Il dit ce qu'elle deviendra.
+La couronne que gagne le coureur ne dure pas (*1 Corinthiens* 9:25). Est (*fthartos* / φθαρτός) tout ce qui peut s'abîmer et finir, du verbe *ftheirō*, détruire, gâter. Le mot ne reproche rien à la chose. Il dit ce qu'elle deviendra.
 
-On s'attend à le trouver près de l'homme et des plantes. La première lettre de [[Kefaʾ|Kéfāʾ]] y met le métal : « *ce n'est pas par des choses* fthartois, *argent ou or, que vous avez été rachetés* » (*1 Pierre* 1:18). ==Même l'or est du côté de ce qui passe.==
+La première lettre de [[Kefaʾ|Kéfāʾ]] range là jusqu'au métal : « *ce n'est pas par des choses* fthartois, *argent ou or, que vous avez été rachetés* » (*1 Pierre* 1:18). ==Même l'or est du côté de ce qui passe.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'oppose chaque fois à ce qui ne se gâte pas, *afthartos*. Des hommes ont échangé la **kāvōd** d'**ʾĔlohīm** contre « *l'image d'un homme* fthartou » (*Romains* 1:23). Et lorsqu'il parle des morts qui se relèvent, il prend l'image d'un vêtement : « *il faut que ce* ftharton *revête ce qui ne se gâte pas* » (*1 Corinthiens* 15:53).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'oppose chaque fois à ce qui ne se gâte pas, avec *afthartos* ou le nom qui en vient, *aftharsia*. Des hommes ont échangé la **kāvōd** d'**ʾĔlohīm** contre « *l'image d'un homme* fthartou » (*Romains* 1:23). Et lorsqu'il parle des morts qui se relèvent, il prend l'image d'un vêtement : « *il faut que ce* ftharton *revête ce qui ne se gâte pas* » (*1 Corinthiens* 15:53).
 
 ## D'où nous le savons
 

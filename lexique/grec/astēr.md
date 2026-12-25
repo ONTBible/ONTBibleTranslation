@@ -11,13 +11,13 @@
 
 ### Un point de lumière
 
-Une étoile dans la nuit, celle que l'on montre du doigt : (*astēr* / ἀστήρ). Le grec donne aussi ce nom à l'étoile filante, à une fleur et à l'étoile de mer.
+Une étoile, une seule, qu'on distingue parmi les autres : (*astēr* / ἀστήρ). Le grec donne aussi ce nom à l'étoile filante, à une fleur et à l'étoile de mer.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*kōkhāv* / כּוֹכָב | *astēr* / ἀστήρ), l'étoile : 14 emplois comparés sur 16.
 
 ### Celle qu'on suit
 
-Des mages arrivent à [[Yerushalayim|Yəřūshālayim]] et demandent le roi qui vient de naître : « *nous avons vu son* astera *à l'orient* » (*Matthieu* 2:2). Elle marche ensuite devant eux et s'arrête au-dessus de l'endroit où est l'enfant. « *En voyant l'*astera, *ils se réjouirent d'une très grande joie* » (*Matthieu* 2:10).
+Des mages arrivent à [[Yerushalayim|Yəřūshālayim]] et demandent le roi qui vient de naître : « *nous avons vu son* astera *à l'orient* » (*Matthieu* 2:2). On peut aussi comprendre « à son lever ». Elle marche ensuite devant eux et s'arrête au-dessus de l'endroit où est l'enfant. « *En voyant l'*astera, *ils se réjouirent d'une très grande joie* » (*Matthieu* 2:10).
 
 ### Celles qui tombent
 

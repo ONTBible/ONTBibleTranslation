@@ -11,13 +11,13 @@
 
 ### Ce qui atteint la mesure
 
-On verse jusqu'à ce qu'il y en ait assez. Ce qui atteint la mesure est (*hikanos* / ἱκανός), « suffisant ». Le mot est rattaché à un verbe qui veut dire « atteindre, arriver ».
+Ce qui atteint la mesure est (*hikanos* / ἱκανός), « suffisant ». Le mot est rattaché à un verbe qui veut dire « atteindre, arriver ».
 
 ### Des choses : assez, puis beaucoup
 
 De « assez », le mot glisse vers « pas mal », puis « beaucoup ». C'est l'usage courant chez Luc et dans les Actes, qui portent 27 des 40 emplois. On lit « *un temps* hikanō » pour un long temps (*Actes* 8:11), et « *il y avait des lampes* hikanai » dans la chambre haute (*Actes* 20:8).
 
-Des formules toutes faites en viennent. [[Pilatos]] veut « *faire à la foule* to hikanon » : la contenter (*Marc* 15:15). Des magistrats reçoivent d'[[Iason|Iasōn]] « to hikanon », une caution, avant de le relâcher (*Actes* 17:9).
+Des formules toutes faites en viennent. [[Pilatos]] veut « *faire à la foule* to hikanon » : la contenter (*Marc* 15:15). Des magistrats reçoivent d'[[Iason|Iasōn]] et des autres « to hikanon », une caution, puis les relâchent (*Actes* 17:9).
 
 ### Des gens : à la hauteur
 

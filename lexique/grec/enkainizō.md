@@ -8,9 +8,9 @@
 
 Un homme a bâti une maison neuve et ne l'a pas encore inaugurée : qu'il quitte l'armée et rentre chez lui (*Deutéronome* 20:5). L'hébreu dit *ḥānakh*. La Septante, la traduction grecque de la Bible hébraïque, dit (*enkainizō* / ἐγκαινίζω). On y entend *kainos*, « neuf ». Les emplois comparés sont peu nombreux : quatre en tout.
 
-Le verbe sert deux fois, toutes deux dans la lettre aux Hébreux. La première **bəřīth**, dit-elle, « *n'a pas été* enkekainistai *sans du sang* » (*Hébreux* 9:18). La suite rappelle [[Mosheh|Moshèh]] aspergeant le livre et tout le peuple. ==Une **bəřīth** s'inaugure, comme une maison.==
+Le verbe sert deux fois, toutes deux dans la lettre aux Hébreux. La première **bəřīth** elle-même, dit-elle, « *n'a pas été* enkekainistai *sans du sang* » (*Hébreux* 9:18). La suite rappelle [[Mosheh|Moshèh]] aspergeant le livre et tout le peuple. ==Une **bəřīth** s'inaugure, comme une maison.==
 
-Plus loin, c'est un chemin. L'entrée du lieu **qādōsh**, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « enekainisen *pour nous, route récente et vivante, à travers le voile* » (*Hébreux* 10:20). Le grec connaît cet emploi pour une route : l'ouvrir, ou la refaire.
+Plus loin, c'est un chemin. L'entrée du lieu **qādōsh**, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « enekainisen *pour nous, route récente et vivante, à travers le voile* » (*Hébreux* 10:20).
 
 ## D'où nous le savons
 

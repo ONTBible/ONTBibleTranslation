@@ -12,7 +12,7 @@
 
 Un général que personne n'a nommé et qui s'est désigné tout seul, un citoyen qui prend une charge à ses frais, un malheur qu'on s'est attiré : le grec a pour eux le même mot (*authairetos* / αὐθαίρετος), « choisi par soi-même », d'*autos*, « soi », et du verbe qui veut dire « choisir ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois dans la même page, à propos d'une collecte. Les communautés de [[Makedonia]] sont pauvres. Elles ont donné « *selon leurs moyens, je l'atteste, et au-delà de leurs moyens,* authairetoi » (*2 Corinthiens* 8:3). Personne n'a eu à insister : ce sont elles, dit la suite, qui ont demandé avec force à prendre part.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois dans la même page, à propos d'une collecte. Les communautés de [[Makedonia]] sont pauvres. Elles ont donné « *selon leurs moyens, je l'atteste, et au-delà de leurs moyens,* authairetoi » (*2 Corinthiens* 8:3). Ce sont elles, dit la suite, qui ont demandé avec insistance à prendre part.
 
 Puis vient [[Titos]]. On l'a encouragé à partir, et il a accepté. Mais il était déjà si empressé que « *c'est* authairetos *qu'il est parti vers vous* » (*2 Corinthiens* 8:17). ==Appelé, et parti de lui-même== : la phrase tient les deux.
 

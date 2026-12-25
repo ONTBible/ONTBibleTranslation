@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-L'(*hagnismos* / ἁγνισμός) est la purification que l'on accomplit avant d'approcher du lieu **qādōsh**. Elle prend des jours, et elle a une fin que l'on déclare.
+L'(*hagnismos* / ἁγνισμός) est la purification, celle du rite. Le verbe *hagnizō*, dont il vient, se dit surtout de l'eau qui lave.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'y soumet à [[Yerushalayim|Yəřūshālayim]], avec quatre hommes liés par un vœu. Il entre au Temple « *annonçant l'achèvement des jours de* l'hagnismos, *jusqu'à ce que soit présentée l'offrande pour chacun d'eux* » (*Actes* 21:26). Le verset suivant parle de sept jours.
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'y soumet à [[Yerushalayim|Yəřūshālayim]], avec quatre hommes liés par un vœu. Il entre au Temple « *annonçant l'achèvement des jours de* l'hagnismou, *jusqu'à ce que soit présentée l'offrande pour chacun d'eux* » (*Actes* 21:26). Le verset suivant parle de sept jours.
 
-Dans la Septante, le mot est rare. Il y désigne deux fois une **ḥattāʾth**, dans des passages où l'on purifie avec de l'eau (*Nombres* 8:7 et 19:17).
+Dans la Septante, le mot est rare. Il y rend deux fois **ḥattāʾth**, dans des passages où l'on purifie avec de l'eau (*Nombres* 8:7 et 19:17).
 
 ## D'où nous le savons
 

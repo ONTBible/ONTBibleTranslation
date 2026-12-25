@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Au-dessus du coffre de la **bəřīth**, couvert d'or de tous côtés, il y a des figures ailées. « Huperanō *de lui, des* kheroubin *de* **kāvōd**, *couvrant de leur ombre le* hilastērion », le couvercle du coffre (*Hébreux* 9:5). Le mot (*huperanō* / ὑπεράνω) réunit *huper*, « au-dessus », et *anō*, « en haut ». Son contraire est *hupokatō*, « en dessous ».
+Au-dessus du coffre de la **bəřīth**, couvert d'or de tous côtés, il y a des figures. « Huperanō *de lui, des* kheroubin *de* **kāvōd**, *couvrant de leur ombre le* hilastērion », le couvercle du coffre (*Hébreux* 9:5). Le mot (*huperanō* / ὑπεράνω) réunit *huper*, « au-dessus », et *anō*, « en haut ». Son contraire est *hupokatō*, « en dessous ».
 
-La Septante, la traduction grecque de la Bible hébraïque, le met le plus souvent là où l'hébreu dit simplement « sur » : (*ʿal* / עַל | *huperanō* / ὑπεράνω), huit fois sur douze emplois comparés. ==Le grec ajoute de la hauteur là où l'hébreu pose une chose sur une autre.==
+La Septante, la traduction grecque de la Bible hébraïque, le met le plus souvent là où l'hébreu dit simplement « sur » : (*ʿal* / עַל | *huperanō* / ὑπεράνω), huit fois sur douze emplois comparés.
 
 La lettre aux Éphésiens l'emploie deux fois, pour l'Oint. Il est assis « huperanō *de tout pouvoir, autorité, puissance et seigneurie* » (*Éphésiens* 1:21). Et celui qui est descendu est aussi celui qui est monté « huperanō *de tous les* **shāmayim** » (*Éphésiens* 4:10).
 

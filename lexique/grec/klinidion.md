@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Des hommes descendent un malade par le toit, « *avec son* klinidion, *au milieu, devant* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Luc* 5:19). Le (*klinidion* / κλινίδιον) est un petit lit, un lit qu'on peut porter. Les Grecs employaient le mot pour la litière. C'est un diminutif de *klinē*, le lit.
+Des hommes descendent un malade par le toit, « *avec son* klinidiō, *au milieu, devant* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Luc* 5:19). Le (*klinidion* / κλινίδιον) est un petit lit, un lit qu'on peut porter. Les Grecs employaient le mot pour la litière. C'est un diminutif de *klinē*, le lit.
 
 *Luc* est seul à s'en servir, et seulement dans ce récit. Il avait d'abord écrit *klinē*, quand les hommes cherchaient encore à entrer (*Luc* 5:18). C'est le même objet.
 

@@ -11,7 +11,7 @@
 
 *Heortē* est la fête, et (*heortazō* / ἑορτάζω) veut dire la célébrer. On l'a dit aussi d'une victoire que l'on fête.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler de la *Pèsaḥ* et du vieux levain qu'il faut ôter. Il enchaîne : « *ainsi,* heortazōmen, *non avec un vieux levain, ni avec un levain de méchanceté et de* **řaʿ**, *mais avec des pains sans levain de pureté et de vérité* » (*1 Corinthiens* 5:8).
+[[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler de la *Pèsaḥ* et du vieux levain qu'il faut ôter. Il enchaîne : « *ainsi,* heortazōmen, *non avec un vieux levain, ni avec un levain de méchanceté et de* **řaʿ**, *mais avec des pains sans levain de pureté et de vérité* » (*1 Corinthiens* 5:8). La forme du verbe est une invitation : « célébrons la fête ».
 
 ## D'où nous le savons
 

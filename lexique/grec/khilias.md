@@ -11,7 +11,7 @@
 
 ### Mille en bloc
 
-Un roi va à la guerre avec dix mille hommes contre vingt mille. Il s'assied d'abord, et il compte (*Luc* 14:31). Le grec dit « dix *khiliades* » : la (*khilias* / χιλιάς) est ==un paquet de mille==, un nom, comme nous disons « un millier ». L'adjectif *khilioi*, lui, se colle à la chose comptée.
+Un roi a dix mille hommes, et l'autre roi vient avec vingt mille. Il s'assied d'abord, et se demande s'il peut lui tenir tête (*Luc* 14:31). Le grec dit « dix *khiliades* » : la (*khilias* / χιλιάς) est ==un paquet de mille==, un nom, comme nous disons « un millier ». L'adjectif *khilioi*, lui, se colle à la chose comptée.
 
 ### L'*ʾèlèf*, un nombre et un clan
 
@@ -19,7 +19,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, le mot répond 
 
 ### Douze fois douze
 
-L'Apocalypse porte dix-neuf des vingt-trois emplois. Elle compte les marqués du sceau : « *cent quarante-quatre* khiliades […] *de toute tribu des fils* d'[[Yisraʾel|Yisřāʾél]] » (*Apocalypse* 7:4). Suivent les tribus, douze *khiliades* pour chacune. On peut y lire un nombre ; on peut aussi y entendre un peuple rangé par clans.
+L'Apocalypse porte dix-neuf des vingt-trois emplois. Elle compte les marqués du sceau : « *cent quarante-quatre* khiliades […] *de toute tribu des fils* d'[[Yisraʾel|Yisřāʾél]] » (*Apocalypse* 7:4). Suivent les tribus, douze *khiliades* pour chacune.
 
 Ailleurs, le compte déborde. Autour du trône, les **malʾākhīm** sont « *des myriades de myriades et des* khiliades *de* khiliadōn » (*Apocalypse* 5:11).
 

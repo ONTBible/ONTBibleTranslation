@@ -11,7 +11,7 @@
 
 Un pieu taillé en pointe : (*kharax* / χάραξ). Le vigneron y attache sa vigne. Le soldat en plante une rangée autour du camp, et le mot passe alors du pieu à la palissade entière.
 
-C'est la guerre qu'on entend dans l'unique emploi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à la ville de [[Yerushalayim|Yəřūshālayim]] : « *des jours viendront sur toi où tes ennemis dresseront un* kharaka *contre toi, t'encercleront et te presseront de partout* » (*Luc* 19:43). La ville a ses murs, et l'ennemi en dresse un autre tout autour.
+C'est la guerre qu'on entend dans l'unique emploi. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à la ville de [[Yerushalayim|Yəřūshālayim]] : « *des jours viendront sur toi où tes ennemis dresseront un* kharaka *contre toi, t'encercleront et te presseront de partout* » (*Luc* 19:43).
 
 ## D'où nous le savons
 

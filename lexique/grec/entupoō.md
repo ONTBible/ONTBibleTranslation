@@ -10,7 +10,7 @@
 
 Sur une monnaie, une figure est frappée dans le métal. Sur un bouclier, le sculpteur Phidias avait taillé, dit-on, son propre visage. Le verbe (*entupoō* / ἐντυπόω) sert pour ces deux gestes : marquer une forme dans une matière.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour les tables de [[Mosheh|Moshèh]]. Il parle d'un service « *de la mort, en lettres*, entetupōmenē *dans des pierres* », venu pourtant avec une telle **kāvōd** que les fils de [[Yisraʾel|Yisřāʾél]] ne pouvaient fixer le visage de [[Mosheh|Moshèh]] (*2 Corinthiens* 3:7). La phrase précédente oppose la lettre à la **řūaḥ**, qui fait vivre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour les tables de [[Mosheh|Moshèh]]. Il parle d'un service « *de la mort, en lettres*, entetupōmenē *dans des pierres* », venu pourtant avec une telle **kāvōd** que les fils de [[Yisraʾel|Yisřāʾél]] ne pouvaient fixer le visage de [[Mosheh|Moshèh]] (*2 Corinthiens* 3:7). La phrase précédente oppose la lettre, qui tue, à la **Řūaḥ**, qui fait vivre.
 
 ## D'où nous le savons
 

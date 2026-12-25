@@ -10,9 +10,9 @@
 
 Se vanter, c'est *kaukhaomai*. Le faire aux dépens d'un autre, le regarder d'en haut parce qu'on croit l'emporter, c'est (*katakaukhaomai* / κατακαυχάομαι).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle aux **gōyim** avec l'image d'un olivier. Des branches ont été cassées, et une branche d'olivier sauvage greffée à leur place. Il lui dit : « *Ne te* katakaukhō *pas contre les branches. Si tu te* katakaukhasai, *ce n'est pas toi qui portes la racine, c'est la racine qui te porte* » (*Romains* 11:18).
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle aux **gōyim** avec l'image d'un olivier. Des branches ont été cassées, et une branche d'olivier sauvage greffée à leur place. [[Shaʾul-de-Tarsos|Shāʾūl]] dit à celle-ci : « *Ne te* katakaukhō *pas contre les branches. Si tu te* katakaukhasai, *ce n'est pas toi qui portes la racine, c'est la racine qui te porte* » (*Romains* 11:18).
 
-La lettre de *Jacques* emploie le verbe deux fois. À ceux qui ont une jalousie amère dans le **lév**, elle dit de ne pas se vanter et mentir contre la vérité (*Jacques* 3:14). L'autre emploi est surprenant, car aucun homme n'y parle : le jugement est sans pitié pour qui n'a pas eu pitié, mais « *la pitié* katakaukhatai *du jugement* » (*Jacques* 2:13).
+La lettre de *Jacques* emploie le verbe deux fois. À ceux qui ont une jalousie amère dans le **lév**, elle dit de ne pas se vanter et mentir contre la vérité (*Jacques* 3:14). L'autre emploi est surprenant, car ce n'est pas un homme qui se vante : le jugement est sans pitié pour qui n'a pas eu pitié, mais « *la pitié* katakaukhatai *du jugement* » (*Jacques* 2:13).
 
 ## D'où nous le savons
 

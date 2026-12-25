@@ -10,7 +10,7 @@
 
 Pousser hors de. (*exōtheō* / ἐξωθέω) dit une poussée forte : on expulse un homme de son pays, on refoule des gens, on arrache une lance. Les marins l'emploient quand un navire est poussé hors de la mer, sur le rivage.
 
-Les *Actes* ont les deux emplois. [[Stefanos]] rappelle l'entrée dans le pays, avec la tente, chez « *les* **gōyim** *que* **ʾĔlohīm** exōsen *devant la face de nos pères* » (*Actes* 7:45).
+Les *Actes* ont les deux emplois. [[Stefanos]] rappelle l'entrée dans le pays, avec la tente, chez « *les* **gōyim** *que* **ʾĔlohīm** exōsen *de devant la face de nos pères* » (*Actes* 7:45).
 
 Bien plus loin, le bateau de [[Shaʾul-de-Tarsos|Shāʾūl]] dérive depuis des nuits. Au jour, on aperçoit une baie avec une plage, et l'on se demande si l'on pourrait y « exōsai *le navire* » (*Actes* 27:39). Une édition du grec lit ici un mot presque pareil, *eksōsai*, « sauver » : mettre le navire à l'abri.
 

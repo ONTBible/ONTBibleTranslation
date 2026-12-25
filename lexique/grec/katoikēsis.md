@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Un homme sort d'entre les tombes et vient au-devant de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui descend de la barque. Une **řūaḥ** impure est sur lui. « *Il avait sa* katoikēsin *dans les tombeaux* » (*Marc* 5:3).
+Un homme sort d'entre les tombes et vient au-devant de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui descend de la barque. Il est avec une **řūaḥ** impure. « *Il avait sa* katoikēsin *dans les tombeaux* » (*Marc* 5:3).
 
-La (*katoikēsis* / κατοίκησις) est l'habitation, le lieu où l'on vit, ou bien le fait de s'y installer. C'est un mot ordinaire, celui qu'on prendrait pour n'importe quel logement. Ici, il est posé chez les morts. Nuit et jour, l'homme y crie et se blesse avec des pierres (*Marc* 5:5).
+La (*katoikēsis* / κατοίκησις) est l'habitation, le lieu où l'on vit, ou bien le fait de s'y installer. Ici, c'est chez les morts. Nuit et jour, l'homme y crie et se blesse avec des pierres (*Marc* 5:5).
 
 ## D'où nous le savons
 

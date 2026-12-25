@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-*Pontos*, c'est la mer, le large. (*katapontizomai* / καταποντίζομαι), c'est y couler, être englouti par l'eau. Les Grecs le disent d'un homme qu'on jette à la mer, et aussi d'un navire.
+[[Pontos]], c'est la mer, le large. (*katapontizomai* / καταποντίζομαι), c'est y couler, être englouti par l'eau. Les Grecs le disent d'un homme qu'on jette à la mer, et aussi d'un navire.
 
 [[Kefaʾ|Kéfāʾ]] est descendu de la barque et marche sur les eaux. Il voit le vent, il prend peur. « *Commençant à* katapontizesthai, *il cria : Seigneur, sauve-moi !* » (*Matthieu* 14:30).
 
-L'autre emploi est sans retour. Pour celui qui ferait trébucher un de ces petits, mieux vaudrait qu'on lui pende au cou une meule d'âne « *et qu'il* katapontisthē *au large de la mer* » (*Matthieu* 18:6). La meule d'âne est la grosse, celle qu'une bête fait tourner.
+L'autre emploi est sans retour. Pour celui qui ferait trébucher un de ces petits, mieux vaudrait qu'on lui pende au cou une meule d'âne « *et qu'il* katapontisthē *au large de la mer* » (*Matthieu* 18:6). La meule d'âne est celle qu'un âne fait tourner.
 
 ## D'où nous le savons
 

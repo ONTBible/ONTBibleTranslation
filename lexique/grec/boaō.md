@@ -18,7 +18,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe recouv
 
 ### Crier vers quelqu'un
 
-Près d'un chemin, un aveugle apprend qui passe. Il crie : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *fils de* [[Dawid|Dāwid]], *aie pitié de moi* » (*Luc* 18:38). Un peu plus haut dans le récit, une parole annonce qu'**ʾĔlohīm** fera justice à ceux qu'il a choisis, « *qui crient vers lui jour et nuit* » (*Luc* 18:7).
+Près d'un chemin, un aveugle apprend qui passe. Il crie : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *fils de* [[Dawid|Dāwid]], *aie pitié de moi* » (*Luc* 18:38). Un peu plus haut dans le récit, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande si **ʾĔlohīm** ne fera pas justice à ceux qu'il a choisis, « *qui crient vers lui jour et nuit* » (*Luc* 18:7).
 
 À la neuvième heure, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] crie d'une voix forte : « *Mon* **ʾĔlohīm**, *mon* **ʾĔlohīm**, *pourquoi m'as-tu abandonné ?* » (*Marc* 15:34).
 

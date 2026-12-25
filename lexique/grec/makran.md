@@ -9,13 +9,13 @@
 
 ## Ce que le mot dit
 
-Un fils revient. « *Il était encore* makran *quand son père le vit* » (*Luc* 15:20). Et c'est le père qui court.
+Un fils revient. « *Comme il était encore* makran, *son père le vit* » (*Luc* 15:20). Et c'est le père qui court.
 
 Le mot (*makran* / μακράν) veut dire « loin ». C'est l'adjectif *makros*, « long », figé dans une forme où l'on sous-entend « route » : ==une longue route==. La distance est celle qu'il reste à marcher.
 
 Dans la Septante, sur 38 emplois comparés, 34 rendent la même racine hébraïque, celle du lointain : (*řāḥōq* / רָחוֹק | *makran* / μακράν) et le verbe *řāḥaq*, « s'éloigner ».
 
-On peut mesurer ainsi autre chose qu'un chemin. À un scribe qui a bien répondu, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Tu n'es pas* makran *du règne d'***ʾĔlohīm** » (*Marc* 12:34). La phrase ne dit pas qu'il y est entré.
+On peut mesurer ainsi autre chose qu'un chemin. À un scribe qui a bien répondu, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Tu n'es pas* makran *du règne* d'**ʾĔlohīm** » (*Marc* 12:34).
 
 ## D'où nous le savons
 

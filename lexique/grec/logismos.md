@@ -9,13 +9,13 @@
 
 ## Ce que le mot dit
 
-On compte des jours, on vérifie une dépense, on apprend le calcul : tout cela est du (*logismos* / λογισμός). Puis les chiffres s'effacent, et il reste l'opération de l'esprit : peser, raisonner, tirer une conclusion.
+On compte des jours, on vérifie une dépense, on apprend le calcul : tout cela est du (*logismos* / λογισμός). Puis les chiffres s'effacent, et il reste le travail de la pensée : peser, raisonner, tirer une conclusion.
 
 ### Ce que l'on trame
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les cinq emplois comparés rendent tous le même mot hébreu : (*maḥăshāvāh* / מַחֲשָׁבָה | *logismos* / λογισμός), un plan que l'on forme, parfois un complot. ==L'hébreu y voit un projet plus qu'une idée.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] semble proche de ce sens quand il se décrit au combat, « *renversant des* logismous » et toute hauteur dressée contre la connaissance d'**ʾĔlohīm** (*2 Corinthiens* 10:4). Ces raisonnements-là sont des remparts.
+[[Shaʾul-de-Tarsos|Shāʾūl]] semble proche de ce sens quand il se décrit au combat, « *renversant des* logismous » et toute hauteur dressée contre la connaissance d'**ʾĔlohīm** (*2 Corinthiens* 10:4-5). Ces raisonnements-là sont mis avec les forteresses à abattre.
 
 Ailleurs, ce sont les voix d'un débat intérieur. Chez des **gōyim** qui n'ont pas la *Tōřāh*, les *logismoi* « *accusent ou même défendent* » (*Romains* 2:15), comme dans un procès.
 

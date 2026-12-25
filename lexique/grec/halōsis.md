@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-La ville est prise, l'oiseau est pris, le poisson est pris : les Grecs disent (*halōsis* / ἅλωσις) dans les trois cas. Le mot vient d'un verbe qui veut dire « être pris ». Au tribunal, il sert aussi pour celui que l'on condamne.
+La ville est prise, l'oiseau est pris, le poisson est pris : les Grecs disent (*halōsis* / ἅλωσις) dans les trois cas. Le mot vient d'un verbe qui veut dire « être pris ». Au tribunal, il sert aussi pour la condamnation.
 
 Son seul emploi ici regarde la bête. *2 Pierre* 2:12 parle de gens qui insultent ce qu'ils ne connaissent pas, « *comme des animaux sans raison, nés par nature pour* l'halōsis *et la destruction* ».
 

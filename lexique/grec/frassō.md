@@ -11,7 +11,7 @@
 
 On bouche une brèche, on entoure un champ, on serre des boucliers le long d'un rempart. Le verbe (*frassō* / φράσσω) dit ce geste : ==fermer pour que rien ne passe==, avec une idée de défense.
 
-Des trois emplois du Nouveau Testament, deux ferment une bouche. Il y a celle des bêtes. Des gens d'autrefois, par la confiance, « *fermèrent des bouches de lions* » (*Hébreux* 11:33). Il y a celle des hommes. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que la *Tōřāh* parle « *afin que toute bouche* fragē *et que le monde entier soit soumis au jugement* d'**ʾĔlohīm** » (*Romains* 3:19). Plus personne n'a de réponse à faire.
+Des trois emplois du Nouveau Testament, deux ferment une bouche. Il y a celle des bêtes. Des gens d'autrefois, par la confiance, « *fermèrent des bouches de lions* » (*Hébreux* 11:33). Il y a celle des hommes. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que la *Tōřāh* parle « *afin que toute bouche* fragē *et que le monde entier soit soumis au jugement* d'**ʾĔlohīm** » (*Romains* 3:19).
 
 La troisième fois, c'est une fierté qu'on n'arrêtera pas. [[Shaʾul-de-Tarsos|Shāʾūl]] n'a rien coûté aux Corinthiens, et il y tient : « *cette fierté ne me sera pas barrée dans les régions d'Achaïe* » (*2 Corinthiens* 11:10).
 

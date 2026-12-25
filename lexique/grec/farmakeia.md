@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Des herbes, des potions, des poudres. Celui qui les manie peut soigner, empoisonner ou jeter un sort. La (*farmakeia* / φαρμακεία) est cet emploi des drogues, bon ou mauvais. Les médecins grecs parlaient ainsi des purges. Notre mot « pharmacie » n'a gardé que le bon côté.
+Des purges, des potions, des philtres. Celui qui les donne peut soigner, empoisonner ou jeter un sort. La (*farmakeia* / φαρμακεία) est cet emploi des drogues, bon ou mauvais. Notre mot « pharmacie » n'a gardé que le bon côté.
 
 Les deux emplois d'ici regardent l'autre côté. Dans la lettre aux Galates, la *farmakeia* est rangée parmi les œuvres du **bāsāř**, entre le culte des idoles et les haines (*Galates* 5:20). On traduit par « magie » ou « sorcellerie », et l'on perd ainsi le produit qu'on fait boire.
 

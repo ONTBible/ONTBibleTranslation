@@ -13,7 +13,7 @@
 
 Des mots aimables, bien choisis, agréables à entendre : (*khrēstologia* / χρηστολογία) joint *khrēstos*, « bon », et la famille de *legō*, « parler ». Rien de mauvais dans ces deux morceaux. Pourtant, le mot se prend en mauvaise part : le beau parleur.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] met en garde contre des gens qui sèment des divisions. Ils servent leur ventre, dit-il, et « *par la* khrēstologias *et les belles paroles, ils trompent le* **lév** *de ceux qui ne pensent pas à mal* » (*Romains* 16:18). Le second mot, *eulogia*, est d'ordinaire celui de la bénédiction. Ici, les deux servent d'appât.
+[[Shaʾul-de-Tarsos|Shāʾūl]] met en garde contre des gens qui sèment des divisions. Ils servent leur ventre, dit-il, et « *par la* khrēstologias *et les belles paroles, ils trompent les* **lév** *de ceux qui ne pensent pas à mal* » (*Romains* 16:18). Le second mot, *eulogia*, est d'ordinaire celui de la bénédiction.
 
 ## D'où nous le savons
 

@@ -20,7 +20,7 @@ C'est encore *dāvaq* que porte *Genèse* 2:24, que [[Yeshuaʿ-de-Natsrat|Yésh�
 
 ### À qui l'on se colle
 
-Un fils ruiné « ekollēthē *à l'un des citoyens de ce pays* », qui l'envoie garder les porcs (*Luc* 15:15). [[Shaʾul-de-Tarsos|Shāʾūl]], arrivé à [[Yerushalayim|Yəřūshālayim]], essaie de *kollasthai* aux disciples, et tous ont peur de lui (*Actes* 9:26). Il écrira plus tard : « kollōmenoi *à ce qui est bon* » (*Romains* 12:9).
+Un fils ruiné « ekollēthē *à l'un des citoyens de ce pays* », qui l'envoie garder les porcs (*Luc* 15:15). [[Shaʾul-de-Tarsos|Shāʾūl]], arrivé à [[Yerushalayim|Yəřūshālayim]], essaie de *kollasthai* aux disciples, et tous ont peur de lui (*Actes* 9:26). Il écrit aux Romains : « kollōmenoi *à ce qui est bon* » (*Romains* 12:9).
 
 ## D'où nous le savons
 

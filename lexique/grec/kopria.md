@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Derrière la ferme, le fumier s'entasse. Ce tas, et le fumier lui-même, c'est la (*kopria* / κοπρία). En Égypte, le mot désigne le dépotoir. On y ramassait parfois des enfants abandonnés.
+Un tas de fumier, et le fumier lui-même : c'est la (*kopria* / κοπρία). En Égypte, le mot désigne le dépotoir. On y ramassait parfois des enfants abandonnés.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du sel qui a perdu son goût : « *Il n'est bon ni pour la terre, ni pour la* koprian ; *on le jette dehors* » (*Luc* 14:35). Même le tas d'ordures n'en veut pas. Le mot ne se trouve que dans ce verset.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du sel qui a perdu son goût : « *Il n'est bon ni pour la terre, ni pour la* koprian ; *on le jette dehors* » (*Luc* 14:35). Le mot ne se trouve que dans ce verset.
 
 ## D'où nous le savons
 

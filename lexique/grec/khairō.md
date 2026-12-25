@@ -11,7 +11,7 @@
 
 ### La joie devant quelque chose
 
-Un homme retrouve la brebis qu'il avait perdue et la met sur ses épaules, *khairōn*, « tout joyeux » (*Luc* 15:5). (*Khairō* / χαίρω), c'est se réjouir. Le verbe dit la joie au moment où elle arrive, devant une chose précise : des hommes voient l'étoile et « ekharēsan *d'une très grande joie* » (*Matthieu* 2:10).
+Un homme retrouve la brebis qu'il avait perdue et la met sur ses épaules, *khairōn*, « tout joyeux » (*Luc* 15:5). (*Khairō* / χαίρω), c'est se réjouir. La joie peut venir d'une chose précise : des hommes voient l'étoile et « ekharēsan *d'une très grande joie* » (*Matthieu* 2:10).
 
 La chose peut être mauvaise. Quand [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] propose de livrer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], les chefs des **kohănīm** « ekharēsan » eux aussi (*Marc* 14:11).
 
@@ -19,7 +19,7 @@ La chose peut être mauvaise. Quand [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Q
 
 On se rencontre, et l'on dit *khaire*, « réjouis-toi ». C'est le salut grec ordinaire. Il faut donc choisir à chaque fois entre la politesse et le sens plein. Quand le **malʾākh** entre chez [[Miryam-mère-de-Yeshuaʿ|Miřyām]] et lui dit *khaire* (*Luc* 1:28), le grec permet les deux : « bonjour », ou « réjouis-toi ».
 
-Des soldats s'en servent pour se moquer : « Khaire, *roi des* Yəhūdīm » (*Matthieu* 27:29).
+Des soldats s'en servent pour se moquer : « Khaire, *roi des* [[Ioudaioi|Yəhūdīm]] » (*Matthieu* 27:29).
 
 Dans les lettres, la forme *khairein* suit le nom de celui qui écrit et de celui qui reçoit. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] ouvre ainsi la sienne (*Jacques* 1:1), et un officier romain fait de même (*Actes* 23:26).
 
@@ -27,7 +27,7 @@ Dans les lettres, la forme *khairein* suit le nom de celui qui écrit et de celu
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 11 emplois sur 36 rendent (*sāmaḥ* / שָׂמַח | *khairō* / χαίρω), se réjouir. Trois autres rendent l'adjectif de la même racine, « joyeux ». Vient ensuite *gīl*, sept fois. Dans *Joël* 2:21, l'hébreu met les deux verbes côte à côte, et il les adresse à l'**ʾădāmāh**, le sol qu'on cultive.
 
-Abbott-Smith relève un cas à part. Là où l'hébreu dit qu'il n'y a pas de **shālōm** pour les **rəshāʿīm** (*Ésaïe* 48:22), le grec a mis *khairein*. ==Le mot du salut grec a pris la place du mot du salut hébreu.==
+Abbott-Smith relève un cas à part. Là où l'hébreu dit qu'il n'y a pas de **shālōm** pour les **rəshāʿīm** (*Ésaïe* 48:22), le grec a mis *khairein*. ==Le mot dont les Grecs se saluent a pris la place de celui des Hébreux.==
 
 ### Se réjouir quand même
 

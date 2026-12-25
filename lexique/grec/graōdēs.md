@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Une vieille femme se dit *graus* en grec. De ce nom vient l'adjectif (*graōdēs* / γραώδης) : « de vieille femme ». Le mot est peu aimable. Il range d'office les histoires sans valeur du côté des grands-mères, et l'un des dictionnaires le rapproche du bavardage.
+Une vieille femme se dit *graus* en grec. De ce nom vient l'adjectif (*graōdēs* / γραώδης) : « de vieille femme ». L'un des dictionnaires le rapproche du bavardage. Le mot est peu aimable.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'applique à des récits : « *les mythes profanes et* graōdeis, *écarte-les* » (*1 Timothée* 4:7). Il ne dit pas quels récits il vise. Juste après, il demande à [[Timoteos|Timotheos]] de s'entraîner à la piété. Le reproche porte sur les mythes ; aucune femme n'est nommée dans la phrase.
 

@@ -10,7 +10,7 @@
 
 Un feu que personne ne nourrit baisse, puis s'éteint. C'est le premier emploi de (*marainomai* / μαραίνομαι). Les Grecs l'ont dit ensuite d'un corps qu'une maladie use, et plus tard d'une fleur qui se fane.
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] part de la fleur. Le soleil se lève, brûlant ; l'herbe sèche, la fleur tombe, sa beauté se perd. « *Ainsi le riche aussi, dans ses marches*, maranthēsetai » (*Jacques* 1:11). Le mot traduit par « marches » peut désigner ses voyages ou ses affaires. ==Il se fane en plein mouvement.==
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] part de la fleur. Le soleil se lève, brûlant ; l'herbe sèche, la fleur tombe, sa beauté se perd. « *Ainsi le riche aussi, dans ses marches*, maranthēsetai » (*Jacques* 1:11). Le mot traduit par « marches » se dit d'un voyage, ou du chemin que l'on suit.
 
 Le contraire existe : *amarantos*, « qui ne se fane pas », dit d'un héritage (*1 Pierre* 1:4).
 

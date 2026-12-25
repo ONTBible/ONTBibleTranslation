@@ -12,7 +12,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] est accusé. Le gouverneur [[Felix|Fēlix]] lui fait signe de parler. Il commence ainsi : « *Sachant que depuis beaucoup d'années tu es juge pour cette nation, c'est* euthumōs *que je présente ma défense* » (*Actes* 24:10).
 
-L'adverbe (*euthumōs* / εὐθύμως) veut dire « de bon cœur », « avec confiance ». [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas qu'il est gai. Il dit qu'il parle ==sans crainte==, et il en donne la raison : celui qui l'écoute connaît le pays depuis longtemps.
+L'adverbe (*euthumōs* / εὐθύμως) veut dire « de bon cœur », « avec confiance ». [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas qu'il est gai. Il dit qu'il parle ==sans crainte==, et il en donne la raison : celui qui l'écoute juge cette nation depuis longtemps.
 
 ## D'où nous le savons
 

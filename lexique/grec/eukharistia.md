@@ -12,7 +12,7 @@
 
 ### La reconnaissance
 
-Un orateur, Tertullos, flatte le gouverneur : « *nous l'accueillons*, *très excellent* [[Felix|Fēlix]], *avec toute* eukharistias » (*Actes* 24:3). L'(*eukharistia* / εὐχαριστία) est ici la gratitude envers un homme puissant, comme dans les décrets des cités grecques. Le mot désigne le sentiment, et aussi les paroles qui le disent.
+Un orateur, [[Tertullos]], flatte le gouverneur : « *nous l'accueillons*, *très excellent* [[Felix|Fēlix]], *avec toute* eukharistias » (*Actes* 24:3). L'(*eukharistia* / εὐχαριστία) est ici la gratitude envers un homme puissant, comme dans les décrets des cités grecques. Le mot désigne le sentiment, et aussi les paroles qui le disent.
 
 ### Les paroles
 

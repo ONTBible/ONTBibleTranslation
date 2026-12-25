@@ -14,7 +14,7 @@ Un homme avec deux **nèfèsh**. Le mot (*dipsukhos* / δίψυχος) est fait 
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] est seule à l'employer. Elle parle de celui qui demande en hésitant, pareil à la vague que le vent soulève. C'est « *un homme* dipsukhos, *instable dans tous ses chemins* » (*Jacques* 1:8).
 
-Le mot revient plus loin, comme un appel : « *Nettoyez vos mains, vous qui manquez la cible, et purifiez vos* **lév**, dipsukhoi » (*Jacques* 4:8). On venait de leur dire que l'amitié du monde est hostilité envers **ʾĔlohīm** (*Jacques* 4:4). « Indécis » serait trop léger.
+Le mot revient plus loin, comme un appel : « *Nettoyez vos mains, vous qui manquez la cible, et purifiez vos* **lév**, dipsukhoi » (*Jacques* 4:8). On venait de leur dire que l'amitié du monde est hostilité envers **ʾĔlohīm** (*Jacques* 4:4).
 
 ## D'où nous le savons
 

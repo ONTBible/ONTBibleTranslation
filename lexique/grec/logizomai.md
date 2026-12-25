@@ -18,11 +18,11 @@ Calculer des intérêts, inscrire une somme au compte de quelqu'un : c'est d'abo
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 22 emplois comparés sur 29 rendent (*ḥāshav* / חָשַׁב | *logizomai* / λογίζομαι). Ce verbe hébreu dit à la fois penser, compter et concevoir un ouvrage.
 
-C'est lui qu'on lit en *Genèse* 15:6, au sujet d'[[ʾAvraham|ʾAvřāhām]]. [[Shaʾul-de-Tarsos|Shāʾūl]] cite ce verset en grec : « *il fit confiance à* **ʾĔlohīm**, *et cela lui fut* elogisthē *en* **tsədāqāh** » (*Romains* 4:3).
+C'est lui qu'on lit en *Genèse* 15:6, au sujet d'[[ʾAvraham|ʾAvřāhām]]. [[Shaʾul-de-Tarsos|Shāʾūl]] cite ce verset en grec : [[ʾAvraham|ʾAvřāhām]] « *fit confiance à* **ʾĔlohīm**, *et cela lui fut* elogisthē *en* **tsədāqāh** » (*Romains* 4:3).
 
 ### Le salaire et le don
 
-Près de la moitié des emplois, 19 sur 40, sont dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] y joue sur le sens commercial : « *à celui qui travaille, le salaire n'est pas* logizetai *comme une faveur, mais comme un dû* » (*Romains* 4:4). ==Dans un registre, une même somme peut être une dette ou un cadeau.== [[Shaʾul-de-Tarsos|Shāʾūl]] place [[ʾAvraham|ʾAvřāhām]] du côté de la faveur.
+Près de la moitié des emplois, 19 sur 40, sont dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] y joue sur le sens commercial : « *à celui qui travaille, le salaire n'est pas* logizetai *comme une faveur, mais comme un dû* » (*Romains* 4:4). ==Dans un registre, une même somme peut être une dette ou un cadeau.== Le verset suivant parle de celui qui ne travaille pas, et qui fait confiance.
 
 ## D'où nous le savons
 

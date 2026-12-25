@@ -12,7 +12,7 @@ Dans un champ, on rassemble les épis et on les serre d'un lien. Autour d'un hom
 
 Les trois emplois se partagent ainsi. Deux fois, ce sont des gens qu'on attache. [[Shaʾul-de-Tarsos|Shāʾūl]] dit qu'il a poursuivi cette voie jusqu'à la mort, « desmeuōn *et livrant aux prisons hommes et femmes* » (*Actes* 22:4). Et un homme tourmenté par un *daimonion* « edesmeueto *avec des chaînes et des entraves* », qu'il brisait (*Luc* 8:29).
 
-La troisième fois, c'est un paquet qu'on ficelle. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle des scribes et des *Pəřūshīm* : « *Ils* desmeuousin *des charges lourdes et les posent sur les épaules des hommes, mais eux-mêmes ne veulent pas les remuer de leur doigt* » (*Matthieu* 23:4). Le verbe est celui des gerbes, ==et le fardeau est fait pour le dos d'un autre==.
+La troisième fois, c'est un paquet qu'on ficelle. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle des scribes et des [[Farisaioi|Pəřūshīm]] : « *Ils* desmeuousin *des charges lourdes et les posent sur les épaules des hommes, mais eux-mêmes ne veulent pas les remuer de leur doigt* » (*Matthieu* 23:4).
 
 ## D'où nous le savons
 

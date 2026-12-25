@@ -18,7 +18,7 @@ Deux barques sont sur le lac. Les filets se déchirent tant il y a de poissons, 
 
 ### Un autre, tout court
 
-Avec le temps, la paire s'efface, et *heteros* s'emploie comme son voisin *allos*, « un de plus ». *Luc* résume ainsi la parole de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *par beaucoup d'*hetera *exhortations, il annonçait la bonne nouvelle au peuple* » (*Luc* 3:18). Du fond de sa prison, le même [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] fait demander : « *Es-tu celui qui vient, ou devons-nous en attendre un* heteron *?* » (*Matthieu* 11:3).
+Avec le temps, la paire s'efface, et *heteros* s'emploie comme son voisin *allos*, « autre ». *Luc* résume ainsi la parole de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *par beaucoup d'*hetera *exhortations, il annonçait la bonne nouvelle au peuple* » (*Luc* 3:18). De sa prison, le même [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] fait demander : « *Es-tu celui qui vient, ou devons-nous en attendre un* heteron *?* » (*Matthieu* 11:3).
 
 ### Une autre sorte
 

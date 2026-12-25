@@ -12,7 +12,7 @@
 
 ### La montagne et la muraille
 
-Une montagne, un mur, un pays de plateaux : (*hupsēlos* / ὑψηλός) dit ce qui est haut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] emmène [[Kefaʾ|Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] « *sur une montagne* hupsēlon, *à l'écart, seuls* » (*Marc* 9:2). La lettre aux Hébreux s'en sert au pluriel pour les **shāmayim** : l'Oint s'est assis « *à la droite de la Majesté, dans les* hupsēlois » (*Hébreux* 1:3).
+Une montagne, un mur, un pays de plateaux : (*hupsēlos* / ὑψηλός) dit ce qui est haut. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait monter [[Kefaʾ|Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] « *sur une montagne* hupsēlon, *à l'écart, seuls* » (*Marc* 9:2). La lettre aux Hébreux s'en sert au pluriel pour les **shāmayim** : le fils s'est assis « *à la droite de la Majesté, dans les* hupsēlois » (*Hébreux* 1:3).
 
 ### Les hauts lieux
 

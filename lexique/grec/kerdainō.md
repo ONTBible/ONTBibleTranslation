@@ -10,13 +10,13 @@
 
 ### Faire du profit
 
-Des marchands parlent de leurs projets : « *Aujourd'hui ou demain nous irons dans telle ville, nous y passerons un an, nous ferons du commerce et nous* kerdēsomen » (*Jacques* 4:13). (*Kerdainō* / κερδαίνω), c'est gagner, au sens de la boutique. L'esclave qui a reçu cinq talents « *en* ekerdēsen *cinq autres* » (*Matthieu* 25:16).
+Des marchands parlent de leurs projets : « *Aujourd'hui ou demain nous irons dans telle ville, nous y passerons un an, nous ferons du commerce et nous* kerdēsomen » (*Jacques* 4:13). (*Kerdainō* / κερδαίνω), c'est gagner, au sens de la boutique. L'esclave qui a reçu cinq talents « ekerdēsen *cinq autres* » (*Matthieu* 25:16).
 
 Le contraire est *zēmioō*, subir une perte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met les deux colonnes face à face : à quoi sert-il à un homme de *kerdēsai* le monde entier, s'il perd sa **nèfèsh** (*Marc* 8:36) ?
 
 ### Gagner quelqu'un
 
-Le verbe peut avoir pour objet une personne. Un frère t'a fait du tort, tu vas lui parler seul à seul : « *s'il t'écoute, tu as* ekerdēsas *ton frère* » (*Matthieu* 18:15). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit cinq fois en quatre versets : « *libre à l'égard de tous, je me suis fait l'esclave de tous, afin de* kerdēsō *le plus grand nombre* » (*1 Corinthiens* 9:19).
+Le verbe peut avoir pour objet une personne. Un frère a manqué la cible envers toi, tu vas lui parler seul à seul : « *s'il t'écoute, tu* ekerdēsas *ton frère* » (*Matthieu* 18:15). [[Shaʾul-de-Tarsos|Shāʾūl]] le dit cinq fois en quatre versets : « *libre à l'égard de tous, je me suis fait l'esclave de tous, afin de* kerdēsō *le plus grand nombre* » (*1 Corinthiens* 9:19).
 
 ### Gagner un dommage
 

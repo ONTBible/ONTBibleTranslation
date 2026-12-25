@@ -10,7 +10,7 @@
 
 Dans les cités grecques, bien des charges se donnaient par tirage au sort. (*klēroō* / κληρόω), c'est tirer au sort, ou désigner quelqu'un par ce moyen. Le verbe vient de *klēros*, le sort, puis la part qu'on reçoit.
 
-Il ne paraît qu'une fois, au passif : « *en lui aussi nous* eklērōthēmen, *désignés d'avance selon le projet* » d'**ʾĔlohīm** (*Éphésiens* 1:11). On le comprend de plusieurs façons. Ou bien « nous avons reçu notre part ». Ou bien « nous avons été choisis comme sa part ». Les deux tiennent dans le mot, et le verset ne dit rien de plus pour trancher.
+Il ne paraît qu'une fois, au passif : « *en lui aussi nous* eklērōthēmen, *désignés d'avance selon le projet de celui qui met tout en œuvre* » (*Éphésiens* 1:11). On le comprend de plusieurs façons. Ou bien « nous avons reçu notre part ». Ou bien « nous avons été choisis comme sa part ». Les deux tiennent dans le mot, et le verset ne dit rien de plus pour trancher.
 
 ## D'où nous le savons
 
@@ -26,4 +26,4 @@ klēroō · eklērōthēmen
 
 G2820 · κληρόω
 Nature : verbe
-Thème : justice et faute
+Thème : mouvement et geste

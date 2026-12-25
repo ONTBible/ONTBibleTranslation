@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est au Temple, « *tandis qu'il* hierateuein *devant* **ʾĔlohīm**, *au tour de sa classe* » (*Luc* 1:8). Le verbe (*hierateuō* / ἱερατεύω) dit faire l'office de **kohén**. Les inscriptions grecques l'emploient pour les prêtres et les prêtresses de leurs dieux.
+[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est au Temple, « *tandis qu'il* hierateuein, *au tour de sa classe, devant* **ʾĔlohīm** » (*Luc* 1:8). Le verbe (*hierateuō* / ἱερατεύω) dit faire l'office de **kohén**. Les inscriptions grecques l'emploient pour les prêtres et les prêtresses de leurs dieux.
 
 L'hébreu a un verbe tout proche, *kāhan*, de la même racine que **kohén**. Dix des treize emplois comparés de la Septante, la traduction grecque, le rendent. Ainsi pour [[ʾAharon|ʾAhăřon]] et ses fils, que [[Mosheh|Moshèh]] doit faire approcher pour qu'ils remplissent cet office (*Exode* 28:1).
 

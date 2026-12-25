@@ -11,7 +11,7 @@
 
 N'avoir presque rien sur le dos : c'est (*gumniteuō* / γυμνιτεύω), un verbe tiré de *gumnos*, « nu ». Il se dit de qui est nu, ou trop peu vêtu. Chez les Grecs, il se dit aussi du soldat armé à la légère.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] décrit sa vie et celle des **shəlīḥīm** aux gens de [[Korinthos]], qu'il vient de dire forts et honorés : « *jusqu'à l'heure présente nous avons faim, nous avons soif,* gumniteuomen, *nous recevons des coups, nous n'avons pas de demeure* » (*1 Corinthiens* 4:11). Le verbe est au présent, comme ses voisins : c'est leur état de tous les jours.
+[[Shaʾul-de-Tarsos|Shāʾūl]] décrit sa vie et celle des **shəlīḥīm** aux gens de [[Korinthos]], qu'il vient de dire forts et honorés : « *jusqu'à l'heure présente nous avons faim, nous avons soif,* gumniteuomen, *nous recevons des coups, nous n'avons pas de demeure* » (*1 Corinthiens* 4:11).
 
 ## D'où nous le savons
 

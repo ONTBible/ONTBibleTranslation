@@ -11,9 +11,9 @@
 
 ### La même chose, encore
 
-Un maître de vigne sort chercher des ouvriers le matin. Il ressort vers la sixième heure, puis vers la neuvième, et « *il fit* hōsautōs » (*Matthieu* 20:5). Le mot (*hōsautōs* / ὡσαύτως) réunit *hōs*, « comme », et l'adverbe d'*autos*, « le même » : de la même façon.
+Un maître de vigne sort le matin chercher des ouvriers, puis ressort plusieurs fois. Vers la sixième heure et vers la neuvième, « *il fit* hōsautōs » (*Matthieu* 20:5). Le mot (*hōsautōs* / ὡσαύτως) réunit *hōs*, « comme », et l'adverbe d'*autos*, « le même » : de la même façon.
 
-Il évite de redire. Sept frères épousent l'un après l'autre la même femme et meurent sans enfant ; au troisième, le récit dit seulement « *et le troisième* hōsautōs » (*Marc* 12:21). Souvent le verbe manque, et c'est à la phrase d'avant de le fournir. Pour la coupe du repas : « hōsautōs *aussi la coupe, après le dîner* » (*1 Corinthiens* 11:25).
+Il évite de redire. Dans une histoire racontée à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], sept frères épousent l'un après l'autre la même femme et meurent sans enfant ; au troisième, le récit dit seulement « *et le troisième* hōsautōs » (*Marc* 12:21). Souvent le verbe manque, et c'est à la phrase d'avant de le fournir. Pour la coupe du repas : « hōsautōs *aussi la coupe, après le dîner* » (*1 Corinthiens* 11:25).
 
 ### Presque un synonyme
 

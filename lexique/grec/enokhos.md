@@ -21,7 +21,7 @@ Le tribunal a adopté le mot. On est *enokhos* quand la justice a prise sur vous
 
 ### Envers qui
 
-« Coupable » regarde la faute en elle-même. *Enokhos* peut nommer aussi ==celui ou ce que l'on a blessé==. Qui mange le pain et boit la coupe du Seigneur indignement sera « enokhos *du corps et du sang du Seigneur* » (*1 Corinthiens* 11:27). Et pour [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], celui qui garde toute la loi mais trébuche sur un seul point « *est devenu* enokhos *de tous* » (*Jacques* 2:10).
+« Coupable » regarde la faute en elle-même. *Enokhos* peut nommer aussi ==celui ou ce que l'on a blessé==. Qui mange le pain ou boit la coupe du Seigneur indignement sera « enokhos *du corps et du sang du Seigneur* » (*1 Corinthiens* 11:27). Et pour [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], celui qui garde toute la loi mais trébuche sur un seul point « *est devenu* enokhos *de tous* » (*Jacques* 2:10).
 
 ## D'où nous le savons
 

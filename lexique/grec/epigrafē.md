@@ -11,7 +11,7 @@
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se fait apporter un denier. « *De qui est cette image, et* l'epigrafē *?* » On lui répond : « *De César* » (*Marc* 12:16). L'(*epigrafē* / ἐπιγραφή) est ce qu'on écrit sur une chose pour dire ce qu'elle est ou à qui elle revient. Les Grecs nomment ainsi le texte gravé sur une stèle, le titre d'un livre, le nom d'un navire. Notre « épigraphe » en vient.
 
-Trois des cinq emplois concernent cette pièce de monnaie. Les deux autres concernent l'écriteau de la croix : « *Et* l'epigrafē *de son motif était inscrite : Le roi des* Yəhūdīm » (*Marc* 15:26). Le motif, c'est ce dont on l'accuse. ==Le même mot dit donc à qui est l'argent, et pourquoi un homme est mis à mort.==
+Trois des cinq emplois concernent cette pièce de monnaie. Les deux autres concernent l'écriteau de la croix : « *Et* l'epigrafē *de son motif était inscrite : Le roi des* [[Ioudaioi|Yəhūdīm]] » (*Marc* 15:26). Le motif, c'est ce dont on l'accuse. ==Le même mot dit donc à qui est l'argent, et pourquoi un homme est mis à mort.==
 
 ## D'où nous le savons
 

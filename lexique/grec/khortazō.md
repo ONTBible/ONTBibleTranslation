@@ -11,17 +11,17 @@
 
 ### Comme on nourrit le bétail
 
-On amène les bêtes à l'herbe, et elles mangent jusqu'à n'en plus vouloir. Le verbe (*khortazō* / χορτάζω) vient de *khortos*, le fourrage : engraisser un animal, le rassasier. Puis le grec courant l'a dit des gens, sans mépris. L'Apocalypse garde l'ancien usage : les oiseaux « ekhortasthēsan » du **bāsāř** des vaincus (*Apocalypse* 19:21).
+On amène les bêtes à l'herbe, et elles mangent jusqu'à n'en plus vouloir. Le verbe (*khortazō* / χορτάζω) vient de *khortos*, le fourrage : engraisser un animal, le rassasier. Puis le grec tardif l'a dit aussi des gens. L'Apocalypse garde l'ancien usage : les oiseaux « ekhortasthēsan » du **bāsāř** des vaincus (*Apocalypse* 19:21).
 
 ### Le ventre plein
 
-Cinq mille hommes sont assis sur l'herbe. « *Tous mangèrent et* ekhortasthēsan » (*Marc* 6:42). Il ne s'agit pas d'un morceau pour chacun, mais de la faim qui cesse. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le rappelle ensuite à ceux qui le cherchent : « *vous avez mangé des pains et vous* ekhortasthēte » (*Jean* 6:26).
+Cinq mille hommes sont assis sur l'herbe. « *Tous mangèrent et* ekhortasthēsan » (*Marc* 6:42). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le rappelle ensuite à ceux qui le cherchent : « *vous avez mangé des pains et vous* ekhortasthēte » (*Jean* 6:26).
 
 ### Rassasié de pain, ou de honte
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les neuf emplois comparés ont tous (*sāvéaʿ* / שָׂבֵעַ | *khortazō* / χορτάζω), « être rassasié ». L'hébreu le dit du pain, mais pas seulement. Un homme peut être rassasié de honte (*Lamentations* 3:30).
 
-On comprend mieux alors une autre faim : « *Heureux ceux qui ont faim et soif de la* **tsədāqāh**, *parce qu'ils* khortasthēsontai » (*Matthieu* 5:6).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle aussi d'une autre faim : « *Heureux ceux qui ont faim et soif de la* **tsədāqāh**, *parce qu'ils* khortasthēsontai » (*Matthieu* 5:6).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 Une fois le pain rompu, il reste des morceaux. Chacun est un (*klasma* / κλάσμα), du verbe *klaō*, « rompre » : ==ce qui vient de la cassure==.
 
-Les neuf emplois parlent des mêmes repas, ceux où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nourrit une foule avec quelques pains. Tous ont mangé, tous sont rassasiés, et « *on emporta ce qui restait des* klasmatōn, *douze paniers pleins* » (*Matthieu* 14:20).
+Les neuf emplois parlent de deux repas, ceux où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nourrit une foule avec quelques pains. Tous ont mangé, tous sont rassasiés, et « *on emporta ce qui restait des* klasmatōn, *douze paniers pleins* » (*Matthieu* 14:20).
 
 *Jean* est le seul à rapporter l'ordre donné aux disciples : « *Rassemblez les* klasmata *qui restent, afin que rien ne se perde* » (*Jean* 6:12).
 

@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Des chiens suivent une piste, le nez sur les traces. Le grec dit qu'ils cherchent ainsi : (*eraunaō* / ἐραυνάω). On fouille un endroit, on sonde une question. L'écriture plus ancienne du mot est *ereunaō*.
+Des chiens suivent des traces : c'est (*eraunaō* / ἐραυνάω). On fouille un endroit, on sonde une question. L'écriture plus ancienne du mot est *ereunaō*.
 
 On peut le faire dans un texte. « Eraunate *les Écritures, parce que vous pensez avoir en elles la vie* aiōnios », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 5:39). La forme grecque se lit de deux façons : un ordre, « scrutez », ou un constat, « vous scrutez ». Le texte laisse les deux.
 
-On peut le faire aussi dans quelqu'un. **ʾĔlohīm** est « *celui qui* eraunōn *les* **lév** » (*Romains* 8:27). La **Řūaḥ**, elle, va dans l'autre sens : elle « erauna *tout, même les profondeurs* d'**ʾĔlohīm** » (*1 Corinthiens* 2:10).
+On peut le faire aussi dans quelqu'un. Il y a « *celui qui* eraunōn *les* **lév** » (*Romains* 8:27) : le verset ne le nomme pas, mais on y reconnaît d'ordinaire **ʾĔlohīm**. La **Řūaḥ**, elle, va dans l'autre sens : elle « erauna *tout, même les profondeurs* d'**ʾĔlohīm** » (*1 Corinthiens* 2:10).
 
 ## D'où nous le savons
 

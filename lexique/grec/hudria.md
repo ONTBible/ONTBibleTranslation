@@ -12,7 +12,7 @@
 
 La femme de [[Shomron|Shoməřōn]] était venue puiser. Après avoir parlé avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *elle laissa donc son* hudrian *et s'en alla à la ville* » (*Jean* 4:28). L'(*hudria* / ὑδρία) est la cruche à eau ; son nom est tiré d'*hudōr*, l'eau.
 
-Il y en a de bien plus grandes. À la noce de [[Qanah-de-Galil|Qānāh]], six *hudriai* de pierre attendent « *pour la purification des* Yəhūdīm » (*Jean* 2:6). Chacune contient deux ou trois *metrētai*, une mesure grecque. C'est leur eau qui devient du vin (*Jean* 2:9).
+Il y en a de bien plus grandes. À la noce de [[Qanah-de-Galil|Qānāh]], six *hudriai* de pierre attendent « *pour la purification des* [[Ioudaioi|Yəhūdīm]] » (*Jean* 2:6). Chacune contient deux ou trois *metrētai*, une mesure grecque. C'est leur eau qui devient du vin (*Jean* 2:9).
 
 Les Grecs ont gardé le nom quand le contenu changeait. ==Une *hudria* pouvait contenir du vin, des pièces de monnaie, les votes d'un tribunal ou les cendres d'un mort.==
 

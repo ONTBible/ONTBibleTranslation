@@ -16,9 +16,9 @@ La Septante, la traduction grecque de la Bible hébraïque, n'offre que trois em
 
 ### Dans les lettres
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se présente comme « klētos **shālīaḥ** » (*Romains* 1:1) : c'est un appel qui l'a fait envoyé. Il donne le même titre à ceux qui le lisent. Ils sont « klētoi *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint* » (*Romains* 1:6), puis « klētoi **qādōsh** » (*Romains* 1:7). L'origine ne compte pas : il parle des *klētoi*, « *Yəhūdīm et Grecs* » (*1 Corinthiens* 1:24).
+[[Shaʾul-de-Tarsos|Shāʾūl]] se présente comme « klētos **shālīaḥ** » (*Romains* 1:1) : c'est un appel qui l'a fait envoyé. Il donne le même titre à ceux qui le lisent. Ils sont « klētoi *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint* » (*Romains* 1:6), puis « klētois **qādōsh** » (*Romains* 1:7). Ils viennent de partout : « klētois, [[Ioudaioi|Yəhūdīm]] *et Grecs* » (*1 Corinthiens* 1:24).
 
-Chez lui, le mot ne s'oppose plus à « choisi ». Il nomme ceux qui ont entendu et qui sont là. L'Apocalypse réunit même les deux mots pour les compagnons de l'Agneau : « klētoi, *choisis et fidèles* » (*Apocalypse* 17:14).
+Dans ses lettres, le mot ne s'oppose jamais à « choisi ». L'Apocalypse réunit même les deux mots pour les compagnons de l'Agneau : « klētoi, *choisis et fidèles* » (*Apocalypse* 17:14).
 
 ## D'où nous le savons
 

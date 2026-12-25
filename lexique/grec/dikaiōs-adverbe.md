@@ -12,7 +12,7 @@ Deux malfaiteurs sont suspendus à côté de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 L'adverbe (*dikaiōs* / δικαίως) vient de *dikaios*, **tsaddīq**. Il dit qu'une chose se fait selon ce qui est dû. Chez les Grecs, on peut ainsi faire sa cour *dikaiōs*, dans les formes et loyalement.
 
-Le mot vaut donc pour un châtiment et pour une conduite. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Thessaloniciens comment il s'est tenu parmi eux, « *de façon pieuse,* dikaiōs *et sans reproche* » (*1 Thessaloniciens* 2:10). Il vaut aussi pour un juge : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], insulté, « *s'en remettait à celui qui juge* dikaiōs » (*1 Pierre* 2:23).
+Le mot vaut donc pour un châtiment et pour une conduite. [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle aux Thessaloniciens comment ses compagnons et lui se sont conduits envers eux, « *de façon pieuse, et* dikaiōs, *et sans reproche* » (*1 Thessaloniciens* 2:10). Il vaut aussi pour un juge : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], insulté, « *s'en remettait à celui qui juge* dikaiōs » (*1 Pierre* 2:23).
 
 ## D'où nous le savons
 

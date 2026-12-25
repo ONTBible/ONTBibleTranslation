@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Il part en avant, il regarde, il revient dire ce qu'il a vu. Le (*kataskopos* / κατάσκοπος) est l'éclaireur, l'espion. En grec, le mot sert aussi pour un inspecteur, un homme chargé d'examiner. L'idée commune est celle du regard : *skopos* est celui qui observe.
+Le (*kataskopos* / κατάσκοπος) est l'éclaireur, l'espion, celui qu'on envoie voir. En grec, le mot sert aussi pour un inspecteur, un homme chargé d'examiner. L'idée commune est celle du regard : *skopos* est celui qui observe.
 
 Le Nouveau Testament ne l'emploie qu'une fois, à propos de [[Raḥav|Řāḥāv]], la prostituée. La phrase d'avant parle des murailles de [[Yeriḥo|Yəřīḥō]] qui tombent. Elle, par confiance, « *ne périt pas avec ceux qui avaient désobéi, ayant accueilli les* kataskopoi *avec* **shālōm** » (*Hébreux* 11:31).
 

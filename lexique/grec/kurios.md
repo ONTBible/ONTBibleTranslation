@@ -30,7 +30,7 @@ L'hébreu a aussi un mot pour « seigneur », (*ʾādōn* / אָדוֹן | *ku
 
 [[Toma]] a devant lui celui qui est revenu de la mort, et lui dit : « *Mon* kurios *et mon* **ʾĔlohīm** » (*Jean* 20:28). [[Shaʾul-de-Tarsos|Shāʾūl]] parle de « *nombreux* kurioi », puis ajoute : pour nous, « *un seul* kurios, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint* » (*1 Corinthiens* 8:5 et 8:6).
 
-Dans une même page aux Romains, il faut dire de la bouche que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est *kurios* (*Romains* 10:9) ; et quiconque appelle « *le* **shém** *du* kuriou » sera délivré (*Romains* 10:13). Cette seconde phrase vient de [[Yoʾel|Yōʾél]], où l'hébreu porte **YHWH** (*Joël* 3:5).
+Dans une même page aux Romains, il faut dire de la bouche que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est *kurios* (*Romains* 10:9) ; et quiconque appelle « *le* **shém** *du* kuriou » sera délivré (*Romains* 10:13). Cette seconde phrase vient de [[Yoʾel|Yōʾél]], où l'hébreu porte **YHWH** (*Joël* 3:5 (2:32)).
 
 ## D'où nous le savons
 

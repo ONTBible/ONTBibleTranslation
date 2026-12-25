@@ -21,7 +21,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque
 
 ### Ce qu'on ne tient pas
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] donne une voix au lendemain : « *Ne vous inquiétez pas pour* l'aurion, *car* l'aurion *s'inquiétera de lui-même* » (*Matthieu* 6:34). Quatre versets plus haut, l'herbe des champs est là aujourd'hui « *et* aurion *jetée au four* » (6:30).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prête au lendemain ses propres soucis : « *Ne vous inquiétez pas pour* l'aurion, *car* l'aurion *s'inquiétera de lui-même* » (*Matthieu* 6:34). Quatre versets plus haut, l'herbe des champs est là aujourd'hui « *et* aurion *jetée au four* » (6:30).
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'adresse à ceux qui disent : « *Aujourd'hui ou* aurion, *nous irons dans telle ville* » (*Jacques* 4:13). Ils ne savent pas, répond-elle, de quoi ce jour sera fait.
 

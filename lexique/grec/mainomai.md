@@ -8,9 +8,9 @@
 
 Chez les poètes grecs, le dieu de la guerre est pris de (*mainomai* / μαίνομαι), et la lance aussi : tous deux font rage. Le verbe dit la fureur, puis la tête qui se perd, par le vin, par la colère ou par un dieu.
 
-Ici, il vise chaque fois quelqu'un qui parle. ==« Tu es fou » répond à une parole qu'on ne reçoit pas.== On le dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Il a un daimonion et* mainetai ; *pourquoi l'écoutez-vous ?* » (*Jean* 10:20). On le dit à [[Rode|Rodē]], la servante qui annonce que [[Kefaʾ|Kéfāʾ]] est à la porte, et qui dit vrai (*Actes* 12:15).
+Ici, il vise chaque fois quelqu'un qui parle. ==« Tu es fou » répond à une parole qu'on ne reçoit pas.== On le dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Il a un* daimonion *et* mainetai ; *pourquoi l'écoutez-vous ?* » (*Jean* 10:20). On le dit à [[Rode|Rodē]], la servante qui annonce que [[Kefaʾ|Kéfāʾ]] est à la porte, et qui dit vrai (*Actes* 12:15).
 
-[[Festos|Fēstos]] le crie à [[Shaʾul-de-Tarsos|Shāʾūl]], qui lui répond : « *Je ne suis pas fou, très excellent* [[Festos|Fēstos]] » (*Actes* 26:25). Et [[Shaʾul-de-Tarsos|Shāʾūl]] prévient les Corinthiens : si tous parlent en langues à la fois, l'homme du dehors qui entre dira « *que vous êtes fous* » (*1 Corinthiens* 14:23).
+[[Festos|Fēstos]] le crie à [[Shaʾul-de-Tarsos|Shāʾūl]], qui lui répond : « *Je ne suis pas fou, très excellent* [[Festos|Fēstos]] » (*Actes* 26:25). Et [[Shaʾul-de-Tarsos|Shāʾūl]] prévient les Corinthiens : si tous parlent en langues et qu'entrent des gens simples ou sans confiance, « *ne diront-ils pas que vous êtes fous ?* » (*1 Corinthiens* 14:23).
 
 ## D'où nous le savons
 

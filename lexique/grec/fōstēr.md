@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Le soleil, la lune, une étoile : chacun est un (*fōstēr* / φωστήρ), un corps qui donne de la lumière. *Fōs* est la lumière elle-même, *fōstēr* est ce qui la porte. La Septante a choisi ce mot pour les *məʾořoth*, les luminaires qu'**ʾĔlohīm** place dans la voûte du **shāmayim** (*Genèse* 1:14).
+Le soleil, la lune, une étoile : chacun est un (*fōstēr* / φωστήρ), un corps qui donne de la lumière. *Fōs* est la lumière elle-même, *fōstēr* est ce qui la porte. La Septante a choisi ce mot pour les *məʾořoth*, les luminaires qu'**ʾĔlohīm** appelle dans la voûte du **shāmayim** (*Genèse* 1:14).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] le dit de gens ordinaires, au milieu d'une génération tordue : « *vous paraissez comme des* fōstēres *dans le monde* » (*Philippiens* 2:15). Au verset d'avant, il leur demandait de tout faire sans murmures ni disputes.
+[[Shaʾul-de-Tarsos|Shāʾūl]] le dit de ceux à qui il écrit, au milieu d'une génération tordue : « *vous paraissez comme des* fōstēres *dans le monde* » (*Philippiens* 2:15). Au verset d'avant, il leur demandait de tout faire sans murmures ni disputes.
 
 L'autre emploi est pour une ville, [[Yerushalayim|Yəřūshālayim]] descendant du **shāmayim** : « *son* fōstēr *est semblable à une pierre très précieuse, comme une pierre de jaspe cristalline* » (*Apocalypse* 21:11). Ici, le mot peut dire l'éclat plutôt que l'astre.
 

@@ -14,7 +14,7 @@
 
 La somme vient de l'*Exode* : « *la moitié du* shèqèl, *au* shèqèl *du* **qodèsh** » (*Exode* 30:13). Mais la Septante, la traduction grecque de la Bible hébraïque, compte autrement. Vingt et une fois sur vingt-deux, elle écrit (*shèqèl* / שֶׁקֶל | *didrakhmon* / δίδραχμον). ==Chez elle, la pièce vaut un sicle entier ; dans *Matthieu*, elle en vaut la moitié.== Le nom est resté, la mesure a changé.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait payer pour deux, [[Kefaʾ|Kéfāʾ]] et lui, avec une seule pièce plus grosse, un statère trouvé dans la bouche d'un poisson (*Matthieu* 17:27).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Kefaʾ|Kéfāʾ]] de payer pour eux deux avec une seule pièce, un statère qu'il trouvera dans la bouche d'un poisson (*Matthieu* 17:27).
 
 ## D'où nous le savons
 

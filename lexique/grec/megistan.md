@@ -12,7 +12,7 @@
 
 Pour son anniversaire, [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] donne un dîner « *à ses* megistasin, *aux chefs de mille et aux premiers du* [[Galil|Gālīl]] » (*Marc* 6:21). Un (*megistan* / μεγιστάν) est un homme du premier rang, un grand du pays. Le mot est tiré de *megistos*, « le plus grand », et se met d'ordinaire au pluriel : on parle ==des grands==, comme en français.
 
-L'*Apocalypse* les fait paraître deux fois. Quand le sixième sceau s'ouvre, « *les rois de la* **ʾèřèts**, *les* megistanes, *les chefs de mille, les riches* » se cachent dans les cavernes, avec les esclaves et les hommes libres (*Apocalypse* 6:15). Plus loin, une voix dit à [[Bavel|Bāvèl]] : « *tes marchands étaient les* megistanes *de la* **ʾèřèts** » (*Apocalypse* 18:23). Là, le rang vient du commerce.
+L'*Apocalypse* les fait paraître deux fois. Quand le sixième sceau s'ouvre, « *les rois de la* **ʾèřèts** *et les* megistanes *et les chefs de mille et les riches* » se cachent dans les cavernes, avec les esclaves et les hommes libres (*Apocalypse* 6:15). Plus loin, un **malʾākh** dit à [[Bavel|Bāvèl]] : « *tes marchands étaient les* megistanes *de la* **ʾèřèts** » (*Apocalypse* 18:23). Là, le rang vient du commerce.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les cinq emplois comparés se partagent entre plusieurs mots hébreux. L'un d'eux est *sař*, le chef, deux fois.
 

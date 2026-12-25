@@ -10,7 +10,7 @@
 
 ### Le dire tout haut
 
-Au bord du [[Yarden|Yařdén]], des gens se font immerger « exomologoumenoi *leurs manquements* » (*Matthieu* 3:6). Le verbe (*exomologeō* / ἐξομολογέω) est fait d'*ex*, « hors de », et d'*homologeō*, reconnaître, être d'accord. ==Ce qu'on savait en soi, on le dit dehors.== Dans les papiers d'affaires, un Grec reconnaît ainsi avoir reçu une somme.
+Dans le [[Yarden|Yařdén]], des gens se font immerger « exomologoumenoi *leurs manquements* » (*Matthieu* 3:6). Le verbe (*exomologeō* / ἐξομολογέω) est fait d'*ex*, « hors de », et d'*homologeō*, reconnaître, être d'accord. ==Ce qu'on savait en soi, on le dit dehors.== Dans les formules de droit, un Grec reconnaît ainsi avoir reçu quelque chose, ou devoir quelque chose.
 
 À l'actif, c'est accepter une affaire. On promet de l'argent à [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], « *et il* exōmologēsen » (*Luc* 22:6) : il donna son accord.
 

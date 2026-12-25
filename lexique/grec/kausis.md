@@ -10,7 +10,7 @@
 
 Brûler une offrande, cautériser une plaie, fondre du cuivre : pour chacun de ces gestes, le grec peut dire (*kausis* / καῦσις), « l'action de brûler ». Le mot vient de *kaiō*, « brûler ».
 
-Ici, c'est un champ. Une terre a bu la pluie bien des fois. Si elle donne des plantes utiles, elle est bénie. Mais si elle porte des épines et des chardons, elle est sans valeur, proche de la malédiction, « *et sa fin, c'est la* kausis » (*Hébreux* 6:8).
+Ici, c'est un champ. Une terre a bu la pluie bien des fois. Si elle donne des plantes utiles, elle est bénie. Mais si elle porte des épines et des chardons, elle est sans valeur, proche de la malédiction, et « *sa fin va à la* kausin » (*Hébreux* 6:8).
 
 ## D'où nous le savons
 

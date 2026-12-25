@@ -21,7 +21,7 @@ Douze des quinze emplois sont dans les *Actes*. On y voyage beaucoup, et plusieu
 
 ==Un bateau aussi descend==, quand il quitte le large pour le port. « *Nous descendîmes à* [[Tsor|Tsoř]] », raconte un voyageur, car le navire devait y décharger (*Actes* 21:3).
 
-### Une ḥokhmāh qui ne descend pas
+### Une **ḥokhmāh** qui ne descend pas
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle d'une habileté jalouse et querelleuse : « *cette* **ḥokhmāh** *n'est pas celle qui descend d'en haut* » (*Jacques* 3:15). Elle est de la terre, dit-il. Celle d'en haut est d'abord pure, puis paisible (*Jacques* 3:17).
 

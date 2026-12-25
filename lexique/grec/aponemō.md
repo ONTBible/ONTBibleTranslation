@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-On partage, et chacun reçoit la part qui lui revient. (*Aponemō* / ἀπονέμω), c'est attribuer : *nemō* veut dire distribuer. ==La part est due, elle n'est pas un cadeau.==
+On partage, et chacun reçoit la part qui lui revient. (*Aponemō* / ἀπονέμω), c'est attribuer : *nemō* veut dire distribuer. Un papyrus le dit d'un préfet qui rend ==à chacun son dû==.
 
 Le verbe ne paraît qu'une fois, dans des mots adressés aux maris. Qu'ils vivent avec leurs femmes « *comme avec un* **kəlī** *plus faible, le féminin, leur* aponemontes *de l'honneur, comme aussi à des cohéritières de la faveur de vie* » (*1 Pierre* 3:7). Ici **kəlī** rend *skeuos*, un vase, un ustensile.
 

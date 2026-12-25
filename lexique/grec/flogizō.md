@@ -12,7 +12,7 @@ Mettre en flammes, brûler, roussir : le verbe (*flogizō* / φλογίζω) est
 
 Une seule phrase l'emploie, et deux fois. *Jacques* vient de rappeler quelle grande forêt un petit feu allume. Puis il en vient à la langue : « *elle qui souille tout le corps et* flogizousa *la roue de la* genesis, *et* flogizomenē *par la géhenne* » (*Jacques* 3:6). La langue met le feu, puis on apprend ==qui met le feu à la langue==.
 
-La « roue de la *genesis* » est une image difficile. *Genesis* dit la naissance, l'origine, et l'on comprend d'ordinaire le cours entier de l'existence, qui tourne comme une roue. Le sens exact reste discuté.
+La « roue de la *genesis* » est une image difficile. *Genesis* dit la naissance, l'origine. On peut y entendre le cours entier de l'existence, qui tourne comme une roue, mais le sens exact reste discuté.
 
 ## D'où nous le savons
 

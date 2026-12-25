@@ -12,7 +12,7 @@
 
 Avant l'œuvre, il y a l'esquisse : quelques traits qui donnent la forme, et qu'on remplira ensuite. C'est la (*hupotupōsis* / ὑποτύπωσις). Les Grecs l'opposent au travail achevé. Le mot désigne aussi le brouillon d'un livre ; un philosophe, Sextus Empiricus, a intitulé ainsi son résumé d'une doctrine. De l'esquisse, on passe au modèle : ce d'après quoi d'autres travailleront.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se présente comme le premier de ceux qui manquent la cible. S'il lui a été fait miséricorde, c'est « *en vue d'une* hupotupōsin *de ceux qui allaient faire confiance à lui* » (*1 Timothée* 1:16). Son histoire est le premier dessin ; d'autres suivront le trait.
+[[Shaʾul-de-Tarsos|Shāʾūl]] se présente comme le premier de ceux qui manquent la cible. S'il lui a été fait miséricorde, c'est « *en vue d'une* hupotupōsin *de ceux qui allaient faire confiance à lui* » (*1 Timothée* 1:16).
 
 Il écrit aussi à [[Timoteos|Timotheos]] : « *Tiens une* hupotupōsin *de paroles saines, celles que tu as entendues de moi* » (*2 Timothée* 1:13). On peut comprendre un modèle à suivre, ou un abrégé à garder. Les deux sens existent en grec.
 

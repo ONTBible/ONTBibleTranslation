@@ -13,7 +13,7 @@ Derrière la drogue, il y a celui qui la prépare. Le (*farmakos* / φάρμακ
 
 Le mot ne paraît que dans deux listes, à la fin de l'*Apocalypse*. La première énumère ceux dont la part est dans l'étang de feu : les *farmakoi* y viennent entre les débauchés et ceux qui servent les idoles (*Apocalypse* 21:8).
 
-La seconde montre une ville et ses portes. Certains y entrent. « *Dehors les chiens, les* farmakoi, *les débauchés, les meurtriers, les serviteurs des idoles* » (*Apocalypse* 22:15). La Septante prend ce mot pour l'hébreu *məkhashshéf*, celui qui pratique la magie.
+La seconde montre une ville et ses portes. Certains y entrent. « *Dehors les chiens, les* farmakoi, *les débauchés, les meurtriers, les serviteurs des idoles* » (*Apocalypse* 22:15). La Septante, la traduction grecque de la Bible hébraïque, prend ce mot pour l'hébreu *məkhashshéf*, celui qui pratique la magie.
 
 ## D'où nous le savons
 

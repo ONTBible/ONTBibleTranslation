@@ -13,7 +13,7 @@ Le grec forme des noms de choses avec la finale *-ma* : le résultat de l'action
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] fait la guerre à des raisonnements. Il parle de forteresses à démolir, et de « *tout* hupsōma *qui se dresse contre la* **daʿath** d'**ʾĔlohīm** » (*2 Corinthiens* 10:5). On voit un rempart qui barre le passage.
 
-Dans une autre lettre, le mot ferme une longue liste. « *Ni* hupsōma *ni profondeur* » ne pourra nous séparer de l'amour d'**ʾĔlohīm** (*Romains* 8:39). Les astrologues grecs appelaient *hupsōma* le point où un astre est à son plus haut. [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas s'il pense à eux, ou simplement au haut et au bas du monde.
+Dans une autre lettre, le mot ferme une longue liste. « *Ni* hupsōma *ni profondeur* » ne pourra nous séparer de l'amour d'**ʾĔlohīm** (*Romains* 8:39). Les astrologues grecs appelaient *hupsōma* la position où un astre a, selon eux, le plus de force. [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas s'il pense à eux, ou simplement au haut et au bas du monde.
 
 ## D'où nous le savons
 

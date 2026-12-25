@@ -14,7 +14,7 @@ D'abord, on écarte deux choses et l'on met un espace entre elles. De là, (*dia
 
 Le Nouveau Testament ne garde que l'ordre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le donne presque toujours pour qu'on se taise, et il n'est pas toujours obéi : « *plus il le leur* diestelleto, *plus ils le proclamaient* » (*Marc* 7:36).
 
-À [[Yerushalayim|Yəřūshālayim]], on écrit au sujet de gens qui ont troublé les frères : « *nous ne leur avions rien* diesteilametha » (*Actes* 15:24). Au [[Sinai|Sīnay]], c'est la limite posée autour de la montagne que le peuple ne supporte pas (*Hébreux* 12:20).
+À [[Yerushalayim|Yəřūshālayim]], on écrit au sujet de gens qui ont troublé les frères : « *nous ne leur avions rien* diesteilametha » (*Actes* 15:24). Au [[Sinai|Sīnay]], c'est l'ordre de ne pas toucher la montagne, même pour une bête, que le peuple ne supporte pas (*Hébreux* 12:20).
 
 ## D'où nous le savons
 

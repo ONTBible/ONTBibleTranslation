@@ -16,9 +16,9 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie dans la *T
 
 ### En échange de beaucoup
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire à ses disciples que le premier parmi eux sera serviteur. Il ajoute que le fils de l'homme est venu « *pour servir et donner sa* **nèfèsh** *en* lutron *en échange de beaucoup* » (*Marc* 10:45). *Matthieu* 20:28 a la même phrase.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire à ses disciples que celui qui veut être le premier sera l'esclave de tous. Il ajoute que le fils de l'homme est venu « *pour servir et donner sa* **nèfèsh** *en* lutron *en échange de beaucoup* » (*Marc* 10:45). *Matthieu* 20:28 a presque la même phrase.
 
-==Ici, le prix versé est une vie.== Le texte dit pour qui elle est donnée. Il ne dit pas à qui le prix serait payé, et la question a beaucoup occupé ceux qui sont venus après.
+==Ici, le prix versé est une vie.== Le texte dit pour qui elle est donnée. Il ne dit pas à qui le prix serait payé.
 
 ## D'où nous le savons
 

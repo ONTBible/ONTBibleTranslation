@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-On apporte une offrande à une image, on la sert comme un dieu. L'(*eidōlolatria* / εἰδωλολατρία) est ce service. Le mot est fait de deux autres : *eidōlon*, l'image d'un dieu, et *latreia*, le service rendu à un dieu. Le français en a tiré « idolâtrie ».
+On apporte une offrande à une image, et on sert cette image comme un dieu. L'(*eidōlolatria* / εἰδωλολατρία) est ce service. Le mot est fait de deux autres : *eidōlon*, l'image d'un dieu, et *latreia*, le service rendu à un dieu. Le français en a tiré « idolâtrie ».
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Corinthiens : « *fuyez loin de* l'eidōlolatria » (*1 Corinthiens* 10:14). Il vient de rappeler le peuple au désert, qui s'était assis pour manger et boire. La suite parle encore de table et de coupe.
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une étoffe pend et cache ce qui est derrière : c'est un (*katapetasma* / καταπέτασμα), un rideau, un voile. Dans la Septante, la traduction grecque de la Bible hébraïque, il rend vingt-deux fois sur vingt-sept (*pāřokhèth* / פָּרֹכֶת | *katapetasma* / καταπέτασμα). C'est le voile tendu dans la demeure, celui qui sépare « *entre le* **qodèsh** *et le* **qodèsh** *des* qodāshīm » (*Exode* 26:33). Les cinq autres fois, il s'agit du rideau d'une entrée, *māsākh*.
+Une étoffe pend et cache ce qui est derrière : c'est un (*katapetasma* / καταπέτασμα), un rideau, un voile. Dans la Septante, la traduction grecque de la Bible hébraïque, il rend vingt-deux fois sur vingt-sept (*pāřokhèth* / פָּרֹכֶת | *katapetasma* / καταπέτασμα). C'est le voile tendu dans la demeure, celui qui sépare « *entre le* **qodèsh** *et le* **qodèsh** *des* qodāshīm » (*Exode* 26:33). Les cinq autres fois, l'hébreu a *māsākh*, le rideau de l'entrée.
 
 À la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *le* katapetasma *du sanctuaire se déchira en deux, du haut jusqu'en bas* » (*Marc* 15:38). Matthieu et Luc le rapportent aussi.
 

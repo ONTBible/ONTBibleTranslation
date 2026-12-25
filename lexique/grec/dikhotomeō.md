@@ -12,7 +12,7 @@ Les géomètres grecs emploient (*dikhotomeō* / διχοτομέω) pour une li
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le met dans une histoire de serviteur. L'homme a la charge de la maison. Son maître tarde, alors il frappe les autres, il mange et il s'enivre. Le maître revient un jour qu'il n'attend pas, « *et il le* dikhotomēsei, *et il mettra sa part avec ceux qui ne font pas confiance* » (*Luc* 12:46). *Matthieu* 24:51 dit la même chose, avec « *les hypocrites* » à la fin.
 
-Faut-il entendre un corps tranché en deux ? Le grec connaît aussi un sens élargi, punir avec la dernière rigueur, et l'on a pensé à de terribles coups de fouet. La suite, où l'homme reçoit encore « *sa part* », laisse la question ouverte.
+Faut-il entendre un corps tranché en deux ? Le grec connaît aussi un sens élargi, punir avec la dernière rigueur, et l'on a pensé à de terribles coups de fouet. Le verset ne tranche pas. Dans *Luc*, la phrase suivante parle justement de coups : le serviteur qui savait et n'a rien fait en recevra beaucoup (*Luc* 12:47).
 
 ## D'où nous le savons
 

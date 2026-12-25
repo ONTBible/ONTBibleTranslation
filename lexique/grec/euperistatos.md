@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Des coureurs se débarrassent de ce qui pèse. « *Déposant tout fardeau et la* **ḥattāʾth** euperistaton, *courons avec* hupomonē *la course placée devant nous* » (*Hébreux* 12:1).
+Des coureurs se débarrassent de ce qui pèse. « *Déposant tout fardeau et la* **ḥattāʾth** euperistaton, *courons avec* hupomonēs *la course placée devant nous* » (*Hébreux* 12:1).
 
 Le mot (*euperistatos* / εὐπερίστατος) ne se lit que là dans le Nouveau Testament, et son sens se devine. On y voit *eu*, ici « facilement », *peri*, « autour », et le verbe « se tenir ». D'où la lecture courante : ==ce qui vous entoure sans peine==, et gêne la course. Un dictionnaire propose aussi, avec un « peut-être », ce qui mène à la détresse.
 

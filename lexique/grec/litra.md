@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-[[Miryam-de-Beit-Anyah|Miřyām]] prend « *une* litra *de parfum de nard pur, de grand prix* » et en oint les pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La maison se remplit de l'odeur (*Jean* 12:3).
+[[Miryam-de-Beit-Anyah|Miřyām]] prend « *une* litran *de parfum de nard* […] *de grand prix* » et en oint les pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. La maison se remplit de l'odeur (*Jean* 12:3).
 
 La (*litra* / λίτρα) est un poids, la livre romaine. Le latin dit *libra*, d'où vient notre « livre », et les deux mots sont parents. En Sicile, *litra* était aussi le nom d'une pièce d'argent.
 
 ==Une seule *litra* de ce parfum vaut trois cents deniers==, à entendre [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] (*Jean* 12:5).
 
-Le mot revient une fois, dans le même récit, pour la mise au tombeau. [[Naqdimon|Nikodēmos]] apporte « *un mélange de myrrhe et d'aloès, environ cent* litras » (*Jean* 19:39). On en enveloppe le corps avec des bandes de lin.
+Le mot revient une fois, dans le même récit, pour la mise au tombeau. [[Naqdimon|Nikodēmos]] apporte « *un mélange de myrrhe et d'aloès, environ cent* litras » (*Jean* 19:39). On lie le corps avec des bandes de lin et ces aromates (*Jean* 19:40).
 
 ## D'où nous le savons
 

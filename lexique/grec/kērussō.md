@@ -24,7 +24,7 @@ C'est encore *qāřāʾ* que l'on trouve dans l'hébreu d'*Ésaïe* 61:1, le pas
 
 ### Qui proclame, et quoi
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] le fait dans le désert : il proclame « *une* **təvīlāh** *de* metanoia » (*Marc* 1:4). [[Filippos-un-des-Sept|Filippos]] descend dans une ville de [[Shomron|Shoməřōn]] et « *leur* ekērussen *l'Oint* » (*Actes* 8:5).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] le fait dans le désert : il proclame « *une* **təvīlāh** *de* metanoia » (*Marc* 1:4). [[Filippos-un-des-Sept|Filippos]] descend dans la ville de [[Shomron|Shoməřōn]] et « *leur* ekērussen *l'Oint* » (*Actes* 8:5).
 
 D'autres le font contre l'ordre reçu. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a guéri un homme sourd, il demande qu'on n'en parle à personne. Plus il le demande, « *plus ils* ekērusson » (*Marc* 7:36).
 

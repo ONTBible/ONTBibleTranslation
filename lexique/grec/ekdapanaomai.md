@@ -10,7 +10,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] va revenir chez les Corinthiens, et il ne veut pas de leurs biens. Ce sont les parents, dit-il, qui doivent mettre de côté pour les enfants. Il ajoute : « *Et moi, très volontiers, je dépenserai et je* ekdapanēthēsomai *pour vos* **nèfèsh** » (*2 Corinthiens* 12:15).
 
-Les deux verbes se suivent. Au premier, il paie. ==Au second, il est lui-même la somme.==
+Le premier verbe est actif, le second passif : il dépense, puis c'est lui qu'on dépense.
 
 ## D'où nous le savons
 

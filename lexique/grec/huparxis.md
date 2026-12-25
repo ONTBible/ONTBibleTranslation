@@ -15,7 +15,7 @@
 
 Le mot vient du verbe *huparkhō*, « exister, être là ». Chez les philosophes grecs, il dit d'abord l'existence, le fait d'être réel. Puis il a servi pour l'avoir : ce qui est là, à la disposition de quelqu'un.
 
-La lettre aux Hébreux met les deux mots de la famille face à face. Ceux à qui elle s'adresse ont été dépouillés, et ils l'ont accepté avec joie : « *le pillage de vos* huparkhonta […] *sachant que vous avez vous-mêmes une meilleure* huparxis, *et qui demeure* » (*Hébreux* 10:34). Les *huparkhonta*, ce sont les biens qu'on leur a pris. L'*huparxis* est un bien aussi, mais ==celui-là reste==.
+La lettre aux Hébreux met les deux mots de la famille face à face. Ceux à qui elle s'adresse ont été dépouillés, et ils l'ont accepté avec joie : « *le pillage de vos* huparkhontōn […] *sachant que vous avez vous-mêmes une meilleure* huparxin, *et qui demeure* » (*Hébreux* 10:34). Les *huparkhonta* (*huparkhontōn* dans la phrase), ce sont les biens qu'on leur a pris. L'*huparxis* est un bien aussi, mais ==celui-là reste==.
 
 ## D'où nous le savons
 

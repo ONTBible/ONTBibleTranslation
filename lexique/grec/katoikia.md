@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Une ferme, un village, une colonie de soldats en [[Mitsrayim|Mitsřayim]], une communauté de *Yəhūdīm* installée à [[Hierapolis]] : le grec appelle tout cela une (*katoikia* / κατοικία). C'est l'endroit où des gens se sont établis, et parfois le groupe lui-même.
+Une ferme, un village, une colonie de soldats en [[Mitsrayim|Mitsřayim]], une communauté de [[Ioudaioi|Yəhūdīm]] installée à [[Hierapolis]] : le grec appelle tout cela une (*katoikia* / κατοικία). C'est l'endroit où des gens se sont établis, et parfois le groupe lui-même.
 
 À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour tous les peuples à la fois. **ʾĔlohīm** les a fait habiter sur toute la face de l'**ʾèřèts**, « *ayant fixé des temps ordonnés et les bornes de leur* katoikias » (*Actes* 17:26).
 

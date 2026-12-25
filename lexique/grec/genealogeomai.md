@@ -10,7 +10,7 @@
 
 Quelqu'un remonte de père en fils et dit de qui il descend. Le verbe (*genealogeomai* / γενεαλογέομαι) désigne ce compte des ancêtres. Il réunit *genea*, la génération, et la famille de *legō*, dire.
 
-Il paraît une seule fois, à la forme passive et avec une négation. Les fils de [[Lewi|Léwī]] prennent la dîme parce qu'ils sont de cette lignée. [[Malki-tsedeq|Malkī-Tsèdèq]], lui, « *qui n'est pas* genealogoumenos *à partir d'eux, a pris la dîme* d'[[ʾAvraham|ʾAvřāhām]] » (*Hébreux* 7:6). ==Son nom manque dans leur registre==, et il bénit pourtant celui qui a reçu les promesses.
+Il paraît une seule fois, à la forme passive et avec une négation. Les fils de [[Lewi|Léwī]] prennent la dîme parce qu'ils sont de cette lignée. [[Malki-tsedeq|Malkī-Tsèdèq]], lui, « *qui n'est pas* genealogoumenos *à partir d'eux, a pris la dîme* d'[[ʾAvraham|ʾAvřāhām]] » (*Hébreux* 7:6). Et c'est lui qui bénit [[ʾAvraham|ʾAvřāhām]], celui qui a les promesses.
 
 ## D'où nous le savons
 

@@ -17,13 +17,13 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, plusieurs verbe
 
 ### Se cacher
 
-[[Mosheh|Moshèh]], à sa naissance, « ekrubē *trois mois par ses parents* » (*Hébreux* 11:23). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], quand on ramasse des pierres contre lui, « ekrubē *et sortit du Temple* » (*Jean* 8:59). Devant le trône, des rois et des esclaves demandent aux montagnes de tomber sur eux : « krupsate-*nous* » (*Apocalypse* 6:16).
+[[Mosheh|Moshèh]], à sa naissance, « ekrubē *trois mois par ses parents* » (*Hébreux* 11:23) : il fut caché. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], quand on ramasse des pierres contre lui, « ekrubē *et sortit du Temple* » (*Jean* 8:59) : la même forme se comprend ici « se cacha ». Des rois et des esclaves, réfugiés dans les grottes, demandent aux montagnes de tomber sur eux : « krupsate-*nous de la face de celui qui est assis sur le trône* » (*Apocalypse* 6:16).
 
 ### Ce qui travaille caché
 
 Une femme prend du levain. On attendrait qu'elle le mélange ; le grec dit qu'elle « ekrupsen » ce levain dans trois mesures de farine, « *jusqu'à ce que tout ait levé* » (*Luc* 13:21). C'est une image du règne d'**ʾĔlohīm**.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Colossiens : « *votre vie* kekruptai *avec l'Oint en* **ʾĔlohīm** » (*Colossiens* 3:3). Le verset suivant annonce qu'elle paraîtra.
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Colossiens : « *votre vie* kekruptai *avec l'Oint en* **ʾĔlohīm** » (*Colossiens* 3:3). Au verset suivant, l'Oint est lui-même cette vie : quand il paraîtra, ils paraîtront avec lui.
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@
 
 Trois mots de la même famille se partagent le travail. *Kaukhaomai* est le verbe, « se vanter ». *Kaukhēma* est ce dont on est fier. La (*kaukhēsis* / καύχησις) est ==l'acte== : le fait de se vanter, la fierté qui s'exprime. La frontière entre les deux noms n'est pas étanche.
 
-Un refus d'abord. [[Shaʾul-de-Tarsos|Shāʾūl]] vient de dire que tous sont déclarés **tsaddīqīm** par confiance. Il demande : « *Où est donc la* kaukhēsis ? *Elle a été mise dehors* » (*Romains* 3:27). [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] vise des marchands qui font leurs plans comme si demain leur appartenait : « *toute* kaukhēsis *de ce genre est mauvaise* » (*Jacques* 4:16).
+Un refus d'abord. [[Shaʾul-de-Tarsos|Shāʾūl]] vient de dire que ceux qui font confiance sont déclarés **tsaddīqīm** par faveur. Il demande : « *Où est donc la* kaukhēsis ? *Elle a été mise dehors* » (*Romains* 3:27). [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] vise des marchands qui font leurs plans comme si demain leur appartenait : « *toute* kaukhēsis *de ce genre est mauvaise* » (*Jacques* 4:16).
 
 ### Celle qu'on garde
 

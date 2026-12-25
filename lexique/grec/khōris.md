@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Dans le tombeau, il y a des linges posés. Le linge qui couvrait la tête de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] n'est pas avec eux, « *mais roulé* khōris, *à une autre place* » (*Jean* 20:7). (*khōris* / χωρίς) veut dire « à part ». C'est le seul verset où il est employé seul, comme un adverbe.
+Dans le tombeau, il y a des linges posés. Le linge qui couvrait la tête de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] n'est pas avec eux, « *mais* khōris, *roulé en un seul endroit* » (*Jean* 20:7). (*khōris* / χωρίς) veut dire « à part ». C'est le seul verset où il est employé seul, comme un adverbe.
 
 ### Sans
 

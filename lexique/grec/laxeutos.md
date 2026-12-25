@@ -10,7 +10,7 @@
 
 Une chambre creusée à même le roc est (*laxeutos* / λαξευτός). Le mot réunit la pierre, *las*, et un verbe qui veut dire racler, *xeō*. On y entend l'outil qui gratte.
 
-[[Yosef-de-Harimataia|Yōséf de Harimathaia]] enveloppe le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans un drap et le dépose « *dans un tombeau* laxeutō, *où personne encore n'avait été couché* » (*Luc* 23:53). *Matthieu* et *Marc*, pour ce même tombeau, prennent un autre verbe de carrier, *latomeō*, « couper la pierre ».
+[[Yosef-de-Harimataia|Yōséf de Harimathaia]] enveloppe le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans un drap et le dépose « *dans un tombeau* laxeutō, *où personne encore n'avait été couché* » (*Luc* 23:53). *Matthieu* et *Marc*, pour ce même tombeau, prennent un verbe de carrier, *latomeō*, « couper la pierre ».
 
 ## D'où nous le savons
 

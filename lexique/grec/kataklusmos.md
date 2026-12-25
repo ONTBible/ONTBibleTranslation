@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-L'eau monte et recouvre tout. (*kataklusmos* / κατακλυσμός) est en grec un mot de tous les jours : une inondation. Les médecins le prennent même pour une douche. Notre « cataclysme » en vient.
+L'eau monte et recouvre tout. (*kataklusmos* / κατακλυσμός) désigne en grec une inondation. Au figuré, il se dit d'un bouleversement politique. Les médecins le prennent même pour une douche. Notre « cataclysme » en vient.
 
 La Septante, la traduction grecque de la Bible hébraïque, en a surtout fait le nom d'une seule inondation. Ses dix emplois comparés rendent tous (**mabbūl** / מַבּוּל | *kataklusmos* / κατακλυσμός), les eaux du temps de [[Noaḥ]]. ==Et le **mabbūl** ne reçoit jamais d'autre nom== dans ces comptes.
 

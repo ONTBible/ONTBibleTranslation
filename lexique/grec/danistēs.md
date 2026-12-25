@@ -10,7 +10,7 @@
 
 Son métier est de prêter de l'argent : c'est le (*danistēs* / δανιστής). Le nom vient du verbe *daneizō*, « prêter ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à table chez [[Shimʿon-le-Farisaios|Shimʿōn]], et il lui pose un petit problème : « *Un certain* danistē *avait deux débiteurs ; l'un devait cinq cents deniers, l'autre cinquante* » (*Luc* 7:41). Aucun des deux ne peut rendre. ==Le prêteur fait alors le contraire de son métier== : il leur remet à tous deux ce qu'ils doivent. Lequel l'aimera le plus ? (*Luc* 7:42).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à table chez [[Shimʿon-le-Farisaios|Shimʿōn]], et il lui pose un petit problème : « *Un certain* danistē *avait deux débiteurs ; l'un devait cinq cents deniers, l'autre cinquante* » (*Luc* 7:41). Aucun des deux ne peut rendre. ==Le prêteur fait le contraire de son métier== : il leur remet à tous deux ce qu'ils doivent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande alors lequel des deux l'aimera le plus (*Luc* 7:42).
 
 ## D'où nous le savons
 

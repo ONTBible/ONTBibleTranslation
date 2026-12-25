@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Devant tout le monde, [[Shaʾul-de-Tarsos|Shāʾūl]] interpelle [[Kefaʾ|Kéfāʾ]] : « *Si toi, qui es* Yəhūdī, *tu vis* ethnikōs *et non à la manière des* Yəhūdīm, *comment forces-tu les* **gōyim** *à vivre en* Yəhūdīm *?* » (*Galates* 2:14).
+Devant tout le monde, [[Shaʾul-de-Tarsos|Shāʾūl]] interpelle [[Kefaʾ|Kéfāʾ]] : « *Si toi, qui es* [[Ioudaioi|Yəhūdī]], *tu vis* ethnikōs *et non à la manière des* [[Ioudaioi|Yəhūdīm]], *comment forces-tu les* **gōyim** *à vivre en* [[Ioudaioi|Yəhūdīm]] *?* » (*Galates* 2:14).
 
 (*ethnikōs* / ἐθνικῶς), c'est « à la façon des **gōyim** ». L'adverbe ne dit pas ce que l'on est, mais ==comment l'on vit==. L'affaire est une question de table : [[Kefaʾ|Kéfāʾ]] mangeait avec des **gōyim**, puis il s'est mis à l'écart quand des gens sont arrivés de chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]].
 

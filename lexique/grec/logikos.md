@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le mot (*logikos* / λογικός) vient de *logos*, qui est à la fois la parole et la raison. Il a gardé les deux côtés. Chez les Grecs, les parties *logikai* du corps sont les organes de la parole ; un être *logikos* est capable de raisonner. Notre « logique » en descend.
+Le mot (*logikos* / λογικός) vient de *logos*, qui est à la fois la parole et la raison. Il a gardé les deux côtés. Chez les Grecs, les organes *logika* sont ceux de la parole ; un être *logikos* est capable de raisonner. Notre « logique » en descend.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Romains d'offrir leurs corps, « *offrande vivante,* **qādōsh**, *agréable à* **ʾĔlohīm** » : c'est, dit-il, « *votre* logikēn *service* » (*Romains* 12:1). On peut entendre un service sensé, qui engage l'intelligence. Le verset suivant parle justement de l'intelligence à renouveler.
 

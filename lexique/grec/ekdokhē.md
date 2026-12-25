@@ -10,7 +10,7 @@
 
 Chez les Grecs, le nom (*ekdokhē* / ἐκδοχή) dit le fait de recevoir de quelqu'un, de prendre la suite, ou encore la façon dont on comprend une parole. Il vient d'*ekdekhomai*, qui veut dire « recevoir » et « attendre ».
 
-La lettre aux Hébreux n'en garde que l'attente. Pour ceux qui manquent la cible volontairement, après avoir reçu la connaissance de la vérité, il reste « *une* ekdokhē *terrible de jugement, et l'ardeur d'un feu qui va dévorer les adversaires* » (*Hébreux* 10:27). ==Le verset ne décrit pas encore le jugement, il décrit l'attente==, et c'est elle qu'il appelle terrible.
+La lettre aux Hébreux n'en garde que l'attente. Si nous manquons la cible volontairement, dit-elle, après avoir reçu la connaissance de la vérité, il reste « *une certaine* ekdokhē *terrible de jugement, et l'ardeur d'un feu qui va dévorer les adversaires* » (*Hébreux* 10:27). « Terrible » porte ici sur l'attente.
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un juge n'a encore entendu personne. Il a lu une lettre, demandé à l'accusé sa province, et il renvoie l'affaire : « Diakousomai *de toi quand tes accusateurs seront arrivés eux aussi* » (*Actes* 23:35). C'est le gouverneur [[Felix|Fēlix]] qui parle à [[Shaʾul-de-Tarsos|Shāʾūl]].
+Un gouverneur a lu une lettre et demandé à l'accusé de quelle province il est. Il remet l'affaire à plus tard : « Diakousomai *de toi quand tes accusateurs seront arrivés eux aussi* » (*Actes* 23:35). C'est [[Felix|Fēlix]] qui parle à [[Shaʾul-de-Tarsos|Shāʾūl]].
 
 Le verbe (*diakouō* / διακούω) ajoute *dia*, « à travers, jusqu'au bout », à *akouō*, entendre. Il se dit d'un tribunal qui instruit une cause : ==entendre l'affaire en entier==. Les Grecs l'emploient aussi pour l'élève qui suit les leçons d'un maître.
 

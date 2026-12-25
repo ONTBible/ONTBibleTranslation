@@ -12,7 +12,7 @@
 
 « Notre » peut se dire en grec avec un simple petit mot, *hēmōn*, « de nous ». Il existe aussi un adjectif, (*hēmeteros* / ἡμέτερος), tiré d'*hēmeis*, « nous ». Il est rare ici : sept emplois.
 
-Une phrase emploie les deux. L'Oint, écrit *1 Jean*, agit « *pour nos* **ḥattāʾth**, *et pas seulement pour les* hēmeterai, *mais aussi pour le monde entier* » (*1 Jean* 2:2). Le premier « nos » est *hēmōn*. L'adjectif vient ensuite, là où ==on oppose les nôtres à celles des autres==.
+Une phrase emploie les deux. La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] dit que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rétablit la relation avec le Père « *pour nos* **ḥattāʾth**, *et pas seulement pour les* hēmeterai, *mais aussi pour le monde entier* » (*1 Jean* 2:2). Le premier « nos » est *hēmōn*. L'adjectif vient ensuite, là où ==on oppose les nôtres à celles des autres==.
 
 La foule de [[Yerushalayim|Yəřūshālayim]] s'étonne de même d'entendre parler « *dans les langues* hēmeterai » (*Actes* 2:11), chacun reconnaissant la sienne.
 

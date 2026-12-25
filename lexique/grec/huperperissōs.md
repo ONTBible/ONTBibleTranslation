@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-Un homme sourd, qui parlait avec peine, vient d'être guéri dans la région de la [[Dekapolis]]. La nouvelle court, malgré l'ordre de se taire. « *Et ils étaient* huperperissōs *frappés, disant : Il a tout bien fait ; il fait entendre les sourds et parler les muets* » (*Marc* 7:37).
+[[L-homme-sourd-de-la-Dekapolis|L'homme sourd]], qui parlait avec peine, vient d'être guéri dans la région de la [[Dekapolis]]. La nouvelle court, malgré l'ordre de se taire. « *Et ils étaient* huperperissōs *frappés, disant : Il a tout bien fait ; il fait entendre les sourds et parler les muets* » (*Marc* 7:37).
 
 L'adverbe (*huperperissōs* / ὑπερπερισσῶς) part d'un mot qui veut déjà dire « à l'excès », et lui ajoute *huper*, « au-delà ». C'est donc « au-delà de toute mesure ».
 

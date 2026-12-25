@@ -18,11 +18,11 @@ Une ressemblance peut être due au hasard. L'*eikōn*, elle, ==tient de quelqu'u
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que dix emplois comparés. Six fois, l'hébreu a (*tsèlèm* / צֶלֶם | *eikōn* / εἰκών). C'est le mot du commencement : **ʾĔlohīm** crée l'**ʾādām** « *dans son* tsèlèm » (*Genèse* 1:27). C'est aussi celui du fils : [[Shet|Shéth]] naît selon le *tsèlèm* de son père (*Genèse* 5:3).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] garde les deux côtés : « *comme nous avons porté* l'eikona *de celui qui est fait de poussière, nous porterons aussi* l'eikona *de celui du ciel* » (*1 Corinthiens* 15:49). La lettre aux Colossiens dit de l'Oint qu'il est « eikōn *de* l'**ʾĔlohīm** *invisible* » (*Colossiens* 1:15).
+[[Shaʾul-de-Tarsos|Shāʾūl]] met face à face le premier **ʾādām**, tiré de la terre, et l'Oint : « *comme nous avons porté* l'eikona *de celui qui est fait de poussière, nous porterons aussi* l'eikona *de celui du ciel* » (*1 Corinthiens* 15:49). La lettre aux Colossiens dit de l'Oint qu'il est « eikōn *de* l'**ʾĔlohīm** *invisible* » (*Colossiens* 1:15).
 
 ### L'image qui parle
 
-Dix des vingt-trois emplois sont dans l'*Apocalypse*. On y fabrique une *eikōn* pour la bête ; elle reçoit une **řūaḥ**, elle parle, et l'on tue ceux qui ne se prosternent pas devant elle (*Apocalypse* 13:15).
+Dix des vingt-trois emplois sont dans l'*Apocalypse*. On y fabrique une *eikōn* pour la bête ; on lui donne une **řūaḥ** pour qu'elle parle, et pour que soient tués ceux qui ne se prosternent pas devant elle (*Apocalypse* 13:15).
 
 ## D'où nous le savons
 

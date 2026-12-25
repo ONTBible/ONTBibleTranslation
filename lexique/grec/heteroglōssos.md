@@ -11,9 +11,9 @@
 
 ## Ce que le mot dit
 
-*Glōssa* est la langue, celle de la bouche et celle qu'on parle. L'homme (*heteroglōssos* / ἑτερόγλωσσος) a une autre langue : c'est l'étranger dont on ne comprend pas les mots.
+*Glōssa* est la langue, celle de la bouche et celle qu'on parle. L'homme (*heteroglōssos* / ἑτερόγλωσσος) a une autre langue : il parle une langue étrangère.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Par des* heteroglōssois *et par des lèvres d'autres gens je parlerai à ce peuple, et même ainsi ils ne m'écouteront pas* » (*1 Corinthiens* 14:21). L'hébreu dit *lāshōn ʾaḥèřèth*, « une langue autre » (*Ésaïe* 28:11). La citation sert ici à parler des « langues » que l'assemblée de [[Korinthos]] entend sans les comprendre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Par des* heteroglōssois *et par les lèvres d'autres, je parlerai à ce peuple, et même ainsi ils ne m'écouteront pas* » (*1 Corinthiens* 14:21). L'hébreu dit *lāshōn ʾaḥèřèth*, « une langue autre » (*Ésaïe* 28:11). La citation sert ici à parler des « langues » que l'assemblée de [[Korinthos]] entend sans les comprendre.
 
 ## D'où nous le savons
 

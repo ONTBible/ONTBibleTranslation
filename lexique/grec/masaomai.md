@@ -10,7 +10,7 @@
 
 Mâcher, c'est le sens tout simple de (*masaomai* / μασάομαι). Le mot est familier : on le trouve chez l'auteur comique Aristophane, pas dans la tragédie.
 
-Il paraît une seule fois ici. Une coupe est versée sur le trône de la bête, son règne tombe dans les ténèbres, « *et ils se* emasōnto *la langue de douleur* » (*Apocalypse* 16:10). La forme du verbe dit que cela durait. Le verset suivant ajoute qu'ils insultent l'**ʾĔlohīm** des **shāmayim**, et qu'ils ne se détournent pas de leurs œuvres. La même langue sert aux deux.
+Il paraît une seule fois ici. Une coupe est versée sur le trône de la bête, son règne tombe dans les ténèbres, « *et ils se* emasōnto *la langue de douleur* » (*Apocalypse* 16:10). La forme du verbe dit que cela durait. Le verset suivant ajoute qu'ils insultent l'**ʾĔlohīm** des **shāmayim**, et qu'ils ne se détournent pas de leurs œuvres.
 
 ## D'où nous le savons
 

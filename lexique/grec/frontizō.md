@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Une idée occupe l'esprit et n'en sort plus : c'est *frontis*, la pensée et le souci. Le verbe (*frontizō* / φροντίζω) en vient. Il veut dire réfléchir à une chose, s'en préoccuper, y veiller. Dans une comédie grecque, on dit avec ce verbe à quelqu'un : « tu as l'air soucieux ».
+Le grec appelle *frontis* la pensée, celle qui réfléchit et celle qui s'inquiète. Le verbe (*frontizō* / φροντίζω) en vient. Il veut dire réfléchir à une chose, s'en préoccuper, y veiller. Dans une comédie grecque, on dit avec ce verbe à quelqu'un : « tu as l'air soucieux ».
 
-La lettre à [[Titos]] demande d'insister sur certaines paroles, « *afin que ceux qui ont fait confiance à* **ʾĔlohīm** frontizōsin *de s'appliquer à de belles œuvres* » (*Tite* 3:8). Les belles œuvres sont ici une chose à garder en tête, ==comme un souci==.
+La lettre à [[Titos]] demande d'insister sur certaines paroles, « *afin que ceux qui ont fait confiance à* **ʾĔlohīm** frontizōsin *de s'appliquer à de belles œuvres* » (*Tite* 3:8).
 
 ## D'où nous le savons
 

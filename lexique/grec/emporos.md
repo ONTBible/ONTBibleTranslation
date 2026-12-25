@@ -13,7 +13,7 @@ L'(*emporos* / ἔμπορος) est d'abord celui qui voyage : un passager sur u
 
 La Septante, la traduction grecque de la Bible hébraïque, le met sur deux verbes du commerce : (*sāḥař* / סָחַר | *emporos* / ἔμπορος) et *řākhal*, sept fois chacun sur quinze emplois comparés. Plusieurs sont dans *Ézéchiel* 27, la plainte sur [[Tsor|Tsoř]], la ville marchande.
 
-*Apocalypse* 18 pleure une autre ville, [[Bavel|Bāvèl]], et quatre des cinq emplois sont là. « *Les* emporoi *de la* **ʾèřèts** *pleurent et sont en deuil sur elle, parce que leur cargaison, personne ne l'achète plus* » (*Apocalypse* 18:11).
+*Apocalypse* 18 annonce la chute d'une autre ville, [[Bavel|Bāvèl]], et quatre des cinq emplois sont là. « *Les* emporoi *de la* **ʾèřèts** *pleurent et sont en deuil sur elle, parce que leur cargaison, personne ne l'achète plus* » (*Apocalypse* 18:11).
 
 Le cinquième est seul et cherche « *de belles perles* » (*Matthieu* 13:45). Il en trouve une, et il vend tout ce qu'il a pour l'acheter.
 

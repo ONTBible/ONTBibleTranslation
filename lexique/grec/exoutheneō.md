@@ -19,7 +19,7 @@ Le grec dit « rien » *ouden*, ou *outhen*. Il en a tiré un verbe : (*exouth
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] a le mot huit fois sur onze. À [[Rome|Rōmē]], les uns mangent de tout, les autres non. À chaque camp, il interdit une faute différente : « *Que celui qui mange n'*exoutheneitō *pas celui qui ne mange pas, et que celui qui ne mange pas ne juge pas celui qui mange* » (*Romains* 14:3).
 
-Lui-même y a goûté. On dit de lui, à [[Korinthos]], que ses lettres ont du poids, mais que sa parole est « exouthenēmenos » (*2 Corinthiens* 10:10).
+Le mot le vise aussi. On dit de lui, à [[Korinthos]], que ses lettres ont du poids, mais que sa parole est « exouthenēmenos » (*2 Corinthiens* 10:10).
 
 ### La pierre rejetée
 

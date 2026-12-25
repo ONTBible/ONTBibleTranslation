@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un olivier planté dans un champ, un trait de caractère qu'on a depuis la naissance : le grec dit des deux (*emfutos* / ἔμφυτος). Le mot parle de ce qui pousse au-dedans.
+Un olivier planté dans un champ, un trait de caractère qu'on a depuis la naissance : le grec dit des deux (*emfutos* / ἔμφυτος).
 
 [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] demande de rejeter toute saleté, puis d'accueillir avec douceur « *la parole* emfutos *qui peut sauver vos* **nèfèsh** » (*Jacques* 1:21). Est-elle innée, ou plantée ? Le mot permet les deux. Mais la phrase demande de l'accueillir, ce qui va mieux avec « plantée ».
 

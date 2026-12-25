@@ -13,7 +13,7 @@ Une loi est votée, un contrat conclu, un objet adjugé au plus offrant. À part
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert dans un raisonnement de juriste : « *même quand c'est la* **bəřīth** *d'un homme, une fois* kekurōmenēn, *personne ne l'annule ni n'y ajoute* » (*Galates* 3:15). Il en tire que la *Tōřāh*, venue 430 ans plus tard, ne défait pas ce qu'**ʾĔlohīm** avait promis à [[ʾAvraham|ʾAvřāhām]].
 
-L'autre emploi est plus inattendu. À [[Korinthos]], un homme a été blâmé par la plupart, et il risque d'être englouti par la tristesse. « *Je vous exhorte donc à* kurōsai *envers lui l'amour* » (*2 Corinthiens* 2:8). Le mot des décisions officielles s'applique à l'amour qu'on doit lui montrer.
+L'autre emploi est plus inattendu. À [[Korinthos]], un homme a été blâmé par la plupart, et il risque d'être englouti par la tristesse. « *Je vous exhorte donc à* kurōsai *envers lui l'amour* » (*2 Corinthiens* 2:8).
 
 ## D'où nous le savons
 

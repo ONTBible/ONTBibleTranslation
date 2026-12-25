@@ -12,9 +12,9 @@ Deux personnes ne sont pas d'accord, et cela se dit à voix haute. L'(*antilogia
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 17 emplois ont été comparés. Sept fois, l'hébreu a (*řīv* / רִיב | *antilogia* / ἀντιλογία), la dispute, celle aussi que l'on porte devant des juges. Six fois, il a *məřīvāh*, de la même famille. C'est le nom des eaux où [[Yisraʾel|Yisřāʾél]] querella **YHWH** au désert (*Nombres* 20:13).
 
-La lettre aux Hébreux garde le sens de litige : entre les hommes, le serment met fin « *à toute* antilogias » (*Hébreux* 6:16). « *Sans aucune* antilogias » veut dire « sans discussion possible » (*Hébreux* 7:7).
+La lettre aux Hébreux connaît le litige : entre les hommes, le serment met fin « *à toute* antilogias » (*Hébreux* 6:16). « *Sans aucune* antilogias » veut dire « sans discussion possible » (*Hébreux* 7:7). Plus loin, le mot durcit : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a supporté « *une telle* antilogian » de la part de ceux qui manquent la cible (*Hébreux* 12:3).
 
-*Jude* pense à une révolte du désert. Des gens « *ont péri dans* l'antilogia *de* [[Qoraḥ|Qořaḥ]] » (*Jude* 1:11), l'homme qui s'est dressé contre [[Mosheh|Moshèh]].
+*Jude* pense à une révolte du désert. Des gens « *ont péri par* l'antilogia *de* [[Qoraḥ|Qořaḥ]] » (*Jude* 1:11), l'homme qui s'est dressé contre [[Mosheh|Moshèh]].
 
 ## D'où nous le savons
 

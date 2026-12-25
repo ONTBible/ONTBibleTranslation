@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Un chien remue la queue sans arrêt : le grec peut le dire avec (*diaseiō* / διασείω), agiter fortement. Le grec l'a dit ensuite des gens que l'on secoue pour leur faire peur, puis ==pour leur prendre de l'argent==. Le français dit « racketter ».
+Une bête remue la queue sans arrêt : le grec peut le dire avec (*diaseiō* / διασείω), agiter fortement. Le grec l'a dit ensuite des gens que l'on secoue pour leur faire peur, puis ==pour leur prendre de l'argent==. Le français dit « racketter ».
 
-Des soldats demandent à [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], venu dans la région du [[Yarden|Yařdén]] : et nous, que ferons-nous ? Il répond : « *Ne* diaseisēte *personne, n'accusez personne à tort, et contentez-vous de votre solde* » (*Luc* 3:14). Il ne leur demande pas de quitter l'armée. Il nomme ce qu'un homme armé peut obtenir d'un autre qui ne l'est pas.
+Des soldats demandent à [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], venu dans la région du [[Yarden|Yařdén]] : et nous, que ferons-nous ? Il répond : « *Ne* diaseisēte *personne, n'accusez personne à tort, et contentez-vous de votre solde* » (*Luc* 3:14). Il ne leur demande pas de quitter l'armée.
 
 ## D'où nous le savons
 

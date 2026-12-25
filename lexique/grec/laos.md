@@ -24,7 +24,7 @@ L'usage a chargé la différence. Le *laos*, c'est d'ordinaire [[Yisraʾel|Yisř
 
 *Laos* prend volontiers un possessif. Un **malʾākh** annonce à [[Yosef-epoux-de-Miryam|Yōséf]] que l'enfant « *délivrera son* laon *de leurs manquements* » (*Matthieu* 1:21). [[Shaʾul-de-Tarsos|Shāʾūl]] cite une parole d'**ʾĔlohīm** : « *je serai leur* **ʾĔlohīm**, *et eux seront mon* laos » (*2 Corinthiens* 6:16).
 
-==Ce possessif peut se perdre et se retrouver.== Chez [[Hosheaʿ|Hōshéaʿ]], un enfant s'appelle [[Loʾ-ʿAmmi|Loʾ ʿAmmī]], « pas mon peuple », et **YHWH** promet de lui dire : « *tu es mon* ʿam » (*Osée* 2:25 (2:23)). [[Shaʾul-de-Tarsos|Shāʾūl]] reprend le passage : « *J'appellerai celui qui n'est pas mon* laon : *mon* laon » (*Romains* 9:25). Il vient de nommer des appelés, pris « *non seulement parmi les* Yəhūdīm, *mais aussi parmi les* **gōyim** » (*Romains* 9:24).
+==Ce possessif peut se perdre et se retrouver.== Chez [[Hosheaʿ|Hōshéaʿ]], un enfant s'appelle [[Loʾ-ʿAmmi|Loʾ ʿAmmī]], « pas mon peuple », et **YHWH** promet de lui dire : « *tu es mon* ʿam » (*Osée* 2:25 (2:23)). [[Shaʾul-de-Tarsos|Shāʾūl]] reprend le passage : « *Celui qui n'est pas mon* laon, *je l'appellerai mon* laon » (*Romains* 9:25). Il vient de nommer des appelés, pris « *non seulement parmi les* [[Ioudaioi|Yəhūdīm]], *mais aussi parmi les* **gōyim** » (*Romains* 9:24).
 
 ### Pris parmi les autres
 

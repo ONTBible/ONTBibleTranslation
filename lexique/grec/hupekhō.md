@@ -14,7 +14,7 @@ On tend la main pour recevoir quelque chose. On place une coupe sous le vase d'o
 
 De là, le grec est passé à ce qui tombe sur quelqu'un et qu'il doit recevoir. Avec *dikē*, la peine, l'expression se lit chez les poètes tragiques : subir sa peine.
 
-C'est ainsi que Jude parle de [[Sedom|Sədom]], de [[ʿAmorah|ʿĂmořāh]] et des villes d'alentour : elles sont là « *comme un exemple,* hupekhousai *la peine d'un feu* aiōnios » (*Jude* 1:7). Le verbe est au présent.
+C'est ainsi que Jude parle de [[Sedom|Sədom]], de [[ʿAmorah|ʿĂmořāh]] et des villes d'alentour : elles « *sont là en exemple,* hupekhousai *la peine d'un feu* aiōnios » (*Jude* 1:7). Le verbe est au présent.
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Des visiteurs sont à la porte, et on les appelle à l'intérieur : c'est (*eiskaleomai* / εἰσκαλέομαι), de *eis*, « vers l'intérieur », et *kaleō*, « appeler ». Les Grecs l'emploient pour inviter chez soi, ou pour faire venir un médecin.
+Des visiteurs sont à la porte, et on les appelle à l'intérieur : c'est (*eiskaleomai* / εἰσκαλέομαι), d'*eis*, « vers l'intérieur », et *kaleō*, « appeler ». Les Grecs l'emploient pour inviter chez soi, ou pour faire venir un médecin.
 
 [[Kefaʾ|Kéfāʾ]] loge à [[Yafo|Yāfō]] quand trois hommes viennent le chercher de la part de [[Kornelios|Kornēlios]], un centurion. Ils disent leur message. « *Les ayant donc appelés à l'intérieur, il les logea* » (*Actes* 10:23). En grec, *eiskalesamenos*. Le lendemain, il part avec eux.
 

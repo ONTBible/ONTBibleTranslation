@@ -12,7 +12,7 @@ Des disciples amènent un ânon. « *Ayant* epiripsantes *leurs manteaux sur l'
 
 La première lettre de [[Kefaʾ|Kéfāʾ]] le fait faire avec une chose qui ne se prend pas en main : « epiripsantes *sur lui tout votre souci, parce qu'il prend soin de vous* » (*1 Pierre* 5:7). *Lui*, c'est **ʾĔlohīm**.
 
-La phrase reprend un psaume. L'hébreu y dit : « jette sur **YHWH** ton fardeau » (*Psaumes* 55:23). ==Le verbe hébreu est lui aussi celui qu'on emploie pour jeter un objet.==
+La phrase reprend un psaume. L'hébreu y dit : « *jette sur* **YHWH** *ton fardeau* » (*Psaumes* 55:23). ==Le verbe hébreu est lui aussi celui qu'on emploie pour jeter un objet.==
 
 ## D'où nous le savons
 

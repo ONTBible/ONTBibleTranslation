@@ -11,9 +11,9 @@
 
 *Themis*, chez les Grecs, est l'usage établi, ce qui est de droit. Est (*athemitos* / ἀθέμιτος) ce que cet usage ne permet pas : cela ne se fait pas. Le mot se dit des actes, et parfois des gens.
 
-[[Kefaʾ|Kéfāʾ]] entre dans une maison pleine de monde, à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], et commence par là : « *Vous savez combien il est* athemiton *pour un homme* Yəhūdī *de se lier à un étranger ou d'aller chez lui* » (*Actes* 10:28). Il enchaîne aussitôt : **ʾĔlohīm** lui a montré qu'il ne faut dire d'aucun humain qu'il est souillé ou impur.
+[[Kefaʾ|Kéfāʾ]] entre dans une maison pleine de monde, à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], et commence par là : « *Vous savez combien il est* athemiton *pour un homme* [[Ioudaioi|Yəhūdī]] *de se lier à un étranger ou d'aller chez lui* » (*Actes* 10:28). Il enchaîne aussitôt : **ʾĔlohīm** lui a montré qu'il ne faut dire d'aucun humain qu'il est souillé ou impur.
 
-« Illégal » serait un peu étroit. [[Kefaʾ|Kéfāʾ]] parle d'une chose que tous savent, une barrière de coutume autant que de loi.
+« Illégal » serait un peu étroit : le mot touche à la coutume autant qu'à la loi.
 
 La première lettre de [[Kefaʾ|Kéfāʾ]] emploie le mot dans une liste, à côté des excès de vin et des beuveries : les « athemitois *cultes d'idoles* » où l'on marchait autrefois (*1 Pierre* 4:3).
 

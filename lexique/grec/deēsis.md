@@ -12,15 +12,15 @@
 
 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] et sa femme n'ont pas d'enfant. Un **malʾākh** lui dit : « *N'aie pas peur* […] *: ta* deēsis *a été entendue, et ta femme* […] *t'enfantera un fils* » (*Luc* 1:13). La (*deēsis* / δέησις) est la demande de celui à qui quelque chose manque. Le nom vient de *deomai*, « avoir besoin », puis « prier quelqu'un de ». Chez les Grecs, il veut dire à la fois le besoin et la requête, même écrite.
 
-« Prière » le traduit sans le trahir, mais le grec a un autre mot plus large, *proseukhē*, réservé à celle qu'on adresse au ciel. La *deēsis* ==garde le creux d'où elle part==. Une lettre met les deux ensemble : « *Par toute* proseukhēs *et* deēseōs, *priant en tout temps en* **Řūaḥ** » (*Éphésiens* 6:18).
+« Prière » le traduit sans le trahir, mais le grec a un autre mot plus large, *proseukhē*, réservé à celle qu'on adresse à **ʾĔlohīm**. La *deēsis* ==garde le creux d'où elle part==. Une lettre met les deux ensemble : « *Par toute* proseukhēs *et* deēseōs, *priant en tout temps en* **Řūaḥ** » (*Éphésiens* 6:18).
 
 ### Quand la Maison est inaugurée
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est d'abord (*təḥinnāh* / תְּחִנָּה | *deēsis* / δέησις), la supplication : 8 emplois comparés sur 22. Cinq fois, c'est *təfillāh*, la prière. Les deux se suivent quand [[Shelomoh|Shəlomoh]] inaugure la Maison et parle de « *toute* təfillāh, *toute* təḥinnāh » qui s'élèvera du peuple (*1 Rois* 8:38).
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est d'abord (*təḥinnāh* / תְּחִנָּה | *deēsis* / δέησις), la supplication : 8 emplois comparés sur 22. Cinq fois, c'est *təfillāh*, la prière. Les deux se suivent quand [[Shelomoh|Shəlomoh]] inaugure la Maison et parle de « *toute* təfillāh, *toute* təḥinnāh » qui viendra du peuple (*1 Rois* 8:38).
 
 ### Pour un autre
 
-On la fait aussi pour autrui. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit des siens, [[Yisraʾel|Yisřāʾél]] : « *le désir de mon* **lév** *et ma* deēsis *à* **ʾĔlohīm** *pour eux vont vers leur délivrance* » (*Romains* 10:1). Et il compte sur celle des Corinthiens, qui l'aident ainsi (*2 Corinthiens* 1:11).
+On la fait aussi pour autrui. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit des siens, [[Yisraʾel|Yisřāʾél]] : « *le désir de mon* **lév** *et ma* deēsis *à* **ʾĔlohīm** *pour eux visent la délivrance* » (*Romains* 10:1). Et il compte sur celle des Corinthiens, qui l'aident ainsi (*2 Corinthiens* 1:11).
 
 ## D'où nous le savons
 

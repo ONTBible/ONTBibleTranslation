@@ -8,7 +8,7 @@
 
 [[Lot|Lōt]] habite [[Sedom|Sədom]]. Ce qui s'y fait, il le voit et l'entend tous les jours. Le verbe (*enkatoikeō* / ἐγκατοικέω) ajoute *en*, « dans, parmi », à *katoikeō*, « habiter, être établi ». C'est vivre installé au milieu des autres.
 
-La deuxième lettre de [[Kefaʾ|Kéfāʾ]] dit que ce **tsaddīq**, « enkatoikōn *parmi eux, jour après jour, tourmentait sa* **nèfèsh** *de* **tsaddīq** *à cause d'actes sans loi* » (*2 Pierre* 2:8). Il n'est pas de passage. Le tourment vient de ce qu'il reste là, un jour après l'autre.
+La deuxième lettre de [[Kefaʾ|Kéfāʾ]] dit que ce **tsaddīq**, « enkatoikōn *parmi eux, jour après jour, tourmentait sa* **nèfèsh** *de* **tsaddīq** *à cause d'actes sans loi* » (*2 Pierre* 2:8). C'est le seul emploi du verbe dans le Nouveau Testament.
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@ Un navire est à quai et l'on vide sa cale. Ce qu'on en sort, c'est le (*gomos* 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons débarquent à [[Tsor|Tsoř]], « *car c'est là que le bateau déchargeait son* gomon » (*Actes* 21:3). ==Leur escale dépend de la marchandise.==
 
-Dans l'*Apocalypse*, la grande ville, [[Bavel|Bāvèl]], tombe. Les marchands pleurent sur elle, « *parce que leur* gomon, *personne ne l'achète plus* » (*Apocalypse* 18:11). La liste du chargement suit : l'or, l'argent, les perles, la pourpre, l'ivoire, le bronze, le marbre (*Apocalypse* 18:12). Elle continue par les épices, le vin, le blé, le bétail, et se termine par des vies humaines (*Apocalypse* 18:13).
+Dans l'*Apocalypse*, la grande ville, [[Bavel|Bāvèl]], tombe. Les marchands pleurent sur elle, « *parce que leur* gomon, *personne ne l'achète plus* » (*Apocalypse* 18:11). La liste du chargement suit : l'or, l'argent, les perles, la pourpre, l'ivoire, le bronze, le marbre (*Apocalypse* 18:12). Elle continue par les épices, le vin, le blé, le bétail, et se termine par des **nèfèsh** d'hommes (*Apocalypse* 18:13).
 
 ## D'où nous le savons
 

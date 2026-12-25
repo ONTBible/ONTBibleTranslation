@@ -11,9 +11,9 @@
 
 Rouge quand il est pur, le cuivre se mêle à l'étain et devient du bronze. Le grec n'a qu'un mot pour les deux : (*khalkos* / χαλκός). Les poètes nomment ainsi l'épée, la hache ou l'hameçon qu'on en fait.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, il répond à (*nəḥoshèth* / נְחֹשֶׁת | *khalkos* / χαλκός), dans 59 emplois sur 61. L'hébreu non plus ne sépare pas le cuivre du bronze.
+Dans la Septante, la traduction grecque de la Bible hébraïque, il répond à (*nəḥoshèth* / נְחֹשֶׁת | *khalkos* / χαλκός) dans 59 emplois sur 61.
 
-C'est aussi la petite monnaie. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] regarde « *comment la foule jette du* khalkon *dans le trésor* » (*Marc* 12:41). Quand il envoie les Douze, il leur dit de ne rien prendre pour la route, « *pas de* khalkon *dans la ceinture* » (*Marc* 6:8).
+C'est aussi la petite monnaie. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] regarde « *comment la foule jette du* khalkon *dans le trésor* » (*Marc* 12:41). Quand il envoie les Douze, il leur dit de ne rien prendre pour la route, sinon un bâton : « *pas de* khalkon *dans la ceinture* » (*Marc* 6:8).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], lui, pense au bruit du métal qu'on frappe. S'il parle les langues des humains et celles des **malʾākhīm** sans avoir l'amour, « *je suis devenu un* khalkos *qui résonne ou une cymbale qui retentit* » (*1 Corinthiens* 13:1).
 

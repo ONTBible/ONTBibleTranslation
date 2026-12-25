@@ -21,13 +21,13 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, *kheir* rend (*
 
 De là des tournures proches de l'hébreu. Être « dans la main » de quelqu'un, c'est dépendre de lui. [[Kefaʾ|Kéfāʾ]], sorti de prison, comprend que le Seigneur l'a arraché « *de la* kheiros *de* [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] » (*Actes* 12:11). C'est le pouvoir du roi, et non son bras.
 
-Agir « par la main » de quelqu'un, c'est passer par lui. **YHWH** avait parlé « *bə-yad* [[Mosheh|Moshèh]] », par la main de [[Mosheh|Moshèh]] (*Exode* 9:35). Les *Actes* disent encore qu'**ʾĔlohīm** donne la délivrance « *par sa* kheiros » (*Actes* 7:25), en parlant du même homme.
+Agir « par la main » de quelqu'un, c'est passer par lui. **YHWH** avait parlé « *bə-yad* [[Mosheh|Moshèh]] », par la main de [[Mosheh|Moshèh]] (*Exode* 9:35). Dans les *Actes*, le même homme pense que ses frères comprendront : **ʾĔlohīm** leur donne la délivrance « *par sa* kheiros » (*Actes* 7:25). Ils ne comprennent pas.
 
 ### La main du Seigneur
 
 Elle peut accompagner. On se demande ce que sera l'enfant [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], « *car la* kheir *du Seigneur était avec lui* » (*Luc* 1:66). Elle peut frapper : « *la* kheir *du Seigneur est sur toi, et tu seras aveugle* » (*Actes* 13:11), dit [[Shaʾul-de-Tarsos|Shāʾūl]] à un homme qui lui résiste.
 
-Elle peut attendre. [[Shaʾul-de-Tarsos|Shāʾūl]] reprend une parole de [[Yeshaʿyahu|Yəshaʿyāhū]] où l'hébreu a bien *yād* (*Ésaïe* 65:2) : « *Tout le jour j'ai tendu mes* kheiras *vers un peuple qui refuse et qui contredit* » (*Romains* 10:21).
+Elle peut se tendre. [[Shaʾul-de-Tarsos|Shāʾūl]] reprend une parole de [[Yeshaʿyahu|Yəshaʿyāhū]] où l'hébreu a bien *yād* (*Ésaïe* 65:2) : « *Tout le jour j'ai tendu mes* kheiras *vers un peuple qui refuse et qui contredit* » (*Romains* 10:21).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle enfin de la sienne et de celle du Père, à propos de ses brebis : « *personne ne les arrachera de ma* kheiros » (*Jean* 10:28).
 

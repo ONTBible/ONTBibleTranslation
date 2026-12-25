@@ -12,7 +12,7 @@ On porte déjà un vêtement, et l'on en passe un autre par-dessus. C'est (*epen
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois, dans une image surprenante. Le vêtement est une maison. Nous vivons sous une tente, dit-il, et nous gémissons, « *désirant* ependusasthai *notre demeure qui vient du* **shāmayim** » (*2 Corinthiens* 5:2).
 
-Le petit *epi* compte. Il l'explique lui-même deux versets plus loin : « *nous ne voulons pas être dévêtus, mais* ependusasthai, *afin que ce qui est mortel soit englouti par la vie* » (*2 Corinthiens* 5:4). Il ne souhaite pas ôter l'un pour mettre l'autre. ==Le nouveau vient sur l'ancien, et le recouvre.==
+Le petit *epi* compte. [[Shaʾul-de-Tarsos|Shāʾūl]] le montre deux versets plus loin : « *nous ne voulons pas être dévêtus, mais* ependusasthai, *afin que ce qui est mortel soit englouti par la vie* » (*2 Corinthiens* 5:4). Il ne souhaite pas ôter l'un pour mettre l'autre.
 
 ## D'où nous le savons
 

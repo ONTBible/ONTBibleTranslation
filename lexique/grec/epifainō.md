@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Sur la mer, en pleine tempête, le ciel est fermé : « *ni soleil ni étoiles* n'epifainontōn *depuis plusieurs jours* » (*Actes* 27:20). Le verbe (*epifainō* / ἐπιφαίνω) est fait de *epi*, « sur », et de *fainō*, « faire briller, montrer ». Il dit la lumière qui se montre à ceux qui sont dessous.
+Sur la mer, en pleine tempête, le ciel est fermé : « *ni soleil ni étoiles* n'epifainontōn *pendant plusieurs jours* » (*Actes* 27:20). Le verbe (*epifainō* / ἐπιφαίνω) est fait de *epi*, « sur », et de *fainō*, « faire briller, montrer ». Il se dit bien d'un astre ou du jour qui paraît.
 
 Les Grecs l'emploient aussi pour l'ennemi qui surgit, pour un rêve, pour un dieu qui se fait voir.
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Une flèche touche le but : le tireur a réussi son coup. Le grec dit (*epitunkhanō* / ἐπιτυγχάνω). Il le dit aussi de celui qui tombe sur quelqu'un par hasard, qui trouve une porte ouverte, qui gagne son procès. Dans les cinq emplois du Nouveau Testament, c'est obtenir, atteindre ce qu'on cherchait.
+Toucher le but qu'on visait : le grec dit (*epitunkhanō* / ἐπιτυγχάνω). Il le dit aussi de celui qui tombe sur quelqu'un par hasard, qui trouve une porte ouverte, qui gagne son procès. Dans les cinq emplois du Nouveau Testament, c'est obtenir, atteindre ce qu'on cherchait.
 
 Deux fois, la chose obtenue était promise. [[ʾAvraham|ʾAvřāhām]], « *ayant patienté,* epetukhen *la promesse* » (*Hébreux* 6:15). D'autres, plus loin, « epetukhon *des promesses* » par la confiance (*Hébreux* 11:33).
 

@@ -14,7 +14,7 @@ Un acte (*hekousios* / ἑκούσιος) est un acte qu'on a voulu. Le mot vien
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] aurait aimé garder [[Onesimos|Onēsimos]] près de lui. Il le renvoie pourtant à [[Filemon|Filēmōn]] et lui explique pourquoi : « *afin que ton bienfait ne soit pas comme par contrainte, mais* kata hekousion » (*Philémon* 1:14), « de plein gré ».
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a quatre fois sur cinq *nədāvāh*, un don que rien n'oblige à faire. Cinq emplois comparés, c'est peu.
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a quatre fois sur cinq *nədāvāh*, qui dit lui aussi le plein gré. Cinq emplois comparés, c'est peu.
 
 ## D'où nous le savons
 

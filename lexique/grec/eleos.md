@@ -10,11 +10,11 @@
 
 ### Faire, et pas seulement sentir
 
-Un blessé gisait sur la route, et trois hommes l'ont vu. Lequel a été son prochain ? « *Celui qui a fait* l'eleos *avec lui* » (*Luc* 10:37). En grec, l'(*eleos* / ἔλεος) est d'abord la pitié, celle qui saisit devant le malheur d'un autre. À Athènes, on lui rendait même un culte, comme à une personne. Mais ici, l'*eleos* ==se fait==, et il se fait « avec » quelqu'un. Cette tournure vient de l'hébreu.
+Un blessé gisait sur la route, et trois hommes l'ont vu. Lequel a été son prochain ? « *Celui qui a fait* l'eleos *avec lui* » (*Luc* 10:37). En grec, l'(*eleos* / ἔλεος) est d'abord la pitié, celle qui saisit devant le malheur d'un autre. À Athènes, on lui rendait même un culte, comme à une personne. Mais ici, l'*eleos* ==se fait==, et il se fait « avec » quelqu'un. L'hébreu connaît la même tournure : faire le **ḥèsèd** avec quelqu'un (*Genèse* 21:23).
 
 ### Sous le mot, le ḥèsèd
 
-La Septante, la traduction grecque de la Bible hébraïque, le montre sans hésiter. Sur 160 emplois comparés, 142 rendent (**ḥèsèd** / חֶסֶד | *eleos* / ἔλεος). Le **ḥèsèd** est la bonté fidèle, celle qu'on tient envers quelqu'un à qui l'on est lié. La pitié peut ne durer qu'un instant. Le **ḥèsèd** tient dans le temps.
+La Septante, la traduction grecque de la Bible hébraïque, le montre. Sur 160 emplois comparés, 142 rendent (**ḥèsèd** / חֶסֶד | *eleos* / ἔλεος). Le **ḥèsèd** est la bonté fidèle, celle qu'on tient envers quelqu'un à qui l'on est lié.
 
 On l'entend dans le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *son* eleos *est de génération en génération pour ceux qui le craignent* » (*Luc* 1:50).
 

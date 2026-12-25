@@ -12,7 +12,7 @@
 
 Une cité déclare la guerre. Quelqu'un dénonce un complot. Un symptôme annonce une crise. Le grec a pour ces cas (*katangellō* / καταγγέλλω), de la famille d'*angellō*, porter une nouvelle. Ici, la nouvelle est ==rendue publique==.
 
-Onze des dix-huit emplois sont dans les *Actes*. Les chefs du Temple s'irritent d'entendre les disciples « katangellein *en* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *le relèvement d'entre les morts* » (*Actes* 4:2). À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] part d'un autel dédié à un **ʾĕlohīm** inconnu : « *ce que vous vénérez sans le connaître, moi, je vous le* katangellō » (*Actes* 17:23).
+Onze des dix-huit emplois sont dans les *Actes*. Des **kohănīm**, le commandant du Temple et des *Tsaddūqīm* s'irritent de voir [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] « katangellein *en* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *le relèvement d'entre les morts* » (*Actes* 4:2). À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] part d'un autel dédié à un **ʾĕlohīm** inconnu : « *ce que vous vénérez sans le connaître, moi, je vous le* katangellō » (*Actes* 17:23).
 
 ### Qui annonce, et comment
 

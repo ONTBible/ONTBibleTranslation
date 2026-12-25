@@ -15,7 +15,7 @@ On monte. L'(*huperōon* / ὑπερῷον) est la pièce du haut. Dans les vie
 
 La Septante, la traduction grecque de la Bible hébraïque, offre cinq emplois comparés seulement. Quatre fois, l'hébreu a (*ʿăliyyāh* / עֲלִיָּה | *huperōon* / ὑπερῷον), la chambre haute.
 
-Dans ces textes, on ne trouve le mot que dans les *Actes*, en trois lieux. À [[Yerushalayim|Yəřūshālayim]], les disciples « *montèrent dans* l'huperōon *où ils demeuraient* » (*Actes* 1:13). À [[Yafo|Yāfō]], on y dépose le corps lavé de [[Tavitaʾ|Tavīthāʾ]] (*Actes* 9:37). À [[Troas|Trōas]], on y est réuni tard dans la nuit : « *il y avait beaucoup de lampes dans* l'huperōon » (*Actes* 20:8).
+Dans ces textes, on ne trouve le mot que dans les *Actes*, en trois lieux. À [[Yerushalayim|Yəřūshālayim]], les disciples « *montèrent dans* l'huperōon *où ils demeuraient* » (*Actes* 1:13). À [[Yafo|Yāfō]], on y dépose le corps lavé de [[Tavitaʾ|Tavīthāʾ]] (*Actes* 9:37). À [[Troas|Trōas]], on y est réuni tard dans la nuit : « *il y avait beaucoup de lampes dans* l'huperōō » (*Actes* 20:8).
 
 ## D'où nous le savons
 

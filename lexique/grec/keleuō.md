@@ -10,11 +10,11 @@
 
 Un homme presse ses chevaux. C'est l'emploi ancien de (*keleuō* / κελεύω) : pousser en avant, exciter. De là, le verbe passe aux gens. On les presse, on les invite, on leur donne un ordre.
 
-Ici, c'est surtout ==le verbe de celui qui commande==. L'ordre est donné, et le récit passe à la suite. [[Yosef-de-Harimataia|Yōséf]] demande le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et [[Pilatos]] « ekeleusen *qu'on le lui remette* » (*Matthieu* 27:58). Le tétrarque [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], attristé mais tenu par ses serments, « ekeleusen *qu'on la donne* » : il s'agit de la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] (*Matthieu* 14:9).
+Ici, c'est surtout ==le verbe de celui qui commande==. [[Yosef-de-Harimataia|Yōséf]] demande le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et [[Pilatos]] « ekeleusen *qu'on le lui remette* » (*Matthieu* 27:58). Le tétrarque [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], attristé mais tenu par ses serments, « ekeleusen *qu'on la donne* » : il s'agit de la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] (*Matthieu* 14:9).
 
 ### Le livre des ordres
 
-Sur 25 emplois, 17 sont dans les *Actes*. On y passe d'un tribunal à une caserne, et chacun y commande. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] se lève dans le conseil et « ekeleusen *de faire sortir un moment les hommes* » (*Actes* 5:34). Au naufrage, le centurion « ekeleusen » à ceux qui savent nager de se jeter à l'eau les premiers (*Actes* 27:43).
+Sur 25 emplois, 17 sont dans les *Actes*. On y commande devant le conseil, à la caserne, sur un bateau. [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] se lève dans le conseil et « ekeleusen *de faire sortir un moment les hommes* » (*Actes* 5:34). Au naufrage, le centurion « ekeleusen » à ceux qui savent nager de se jeter à l'eau les premiers (*Actes* 27:43).
 
 ### Des ordres simples
 

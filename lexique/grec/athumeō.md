@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le *thumos*, pour un Grec, est l'élan intérieur, l'ardeur. Quand il manque, on (*athumeō* / ἀθυμέω) : le courage tombe. On le dit d'un malade qui se laisse abattre.
+Le *thumos*, pour un Grec, est l'élan intérieur, l'ardeur. Perdre cet élan, sentir son courage tomber, c'est (*athumeō* / ἀθυμέω). On le dit d'un malade qui se laisse abattre.
 
 La lettre aux Colossiens pense aux enfants. Elle vient de leur demander d'obéir à leurs parents, et se tourne vers les pères : « *n'irritez pas vos enfants, pour qu'ils* n'athumōsin *pas* » (*Colossiens* 3:21).
 

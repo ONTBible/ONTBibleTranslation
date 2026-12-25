@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme de haute naissance part pour un pays lointain « *recevoir pour lui une* basileia, *et revenir* » (*Luc* 19:12). Il ne part pas conquérir un pays : il va chercher le droit de régner sur le sien. La (*basileia* / βασιλεία) est d'abord cela : ==le pouvoir d'un roi, le fait qu'il règne==. Le pays et le peuple viennent ensuite.
+Un homme de haute naissance part pour un pays lointain « *recevoir pour lui une* basileian, *et revenir* » (*Luc* 19:12). Il ne part pas conquérir un pays : il va chercher le droit de régner sur le sien. La (*basileia* / βασιλεία) est d'abord cela : ==le pouvoir d'un roi, le fait qu'il règne==. Le pays et le peuple viennent ensuite.
 
 ### Règne ou royaume
 

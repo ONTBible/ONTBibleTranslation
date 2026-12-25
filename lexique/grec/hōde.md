@@ -10,7 +10,7 @@
 
 ### Ici, là où je parle
 
-Une foule a faim, et l'on a trouvé peu de chose : « *Il y a* hōde *un petit garçon qui a cinq pains d'orge et deux petits poissons* » (*Jean* 6:9). Le mot (*hōde* / ὧδε) désigne l'endroit où se trouve celui qui parle. Son contraire est *ekei*, « là-bas ».
+Une foule nombreuse arrive, et il faudrait du pain pour elle. [[Andreas]] dit : « *Il y a* hōde *un petit garçon qui a cinq pains d'orge et deux petits poissons* » (*Jean* 6:9). Le mot (*hōde* / ὧδε) désigne l'endroit où se trouve celui qui parle. Son contraire est *ekei*, « là-bas ».
 
 Il dit aussi le mouvement vers cet endroit. Les deux hommes tourmentés par des *daimonia* crient à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Es-tu venu* hōde *avant le temps pour nous tourmenter ?* » (*Matthieu* 8:29). Le français sépare d'ordinaire « ici » et « jusqu'ici ». Le grec de ces textes n'en fait qu'un mot.
 

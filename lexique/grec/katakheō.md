@@ -10,9 +10,9 @@
 
 Verser d'en haut, laisser couler sur quelqu'un : (*katakheō* / καταχέω). Chez les poètes grecs, on verse ainsi de l'eau, la neige tombe sur la terre, un sommeil doux descend sur les yeux.
 
-Les deux emplois racontent la même scène, à [[Beit-Anyah|Béth-ʿAnyāh]], chez [[Shimʿon-le-lepreux|Shimʿōn le lépreux]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est étendu à table. Une femme s'approche avec un vase d'albâtre plein de parfum « *et le* katekheen *sur sa tête* » (*Matthieu* 26:7). *Marc* précise que c'est du nard, de grand prix, et qu'elle brise le vase : « *ayant brisé l'albâtre, elle* katekheen *sur sa tête* » (*Marc* 14:3).
+Les deux emplois racontent la même scène, à [[Beit-Anyah|Béth-ʿAnyāh]], chez [[Shimʿon-le-lepreux|Shimʿōn le lépreux]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est étendu à table. Une femme s'approche avec un vase d'albâtre plein de parfum « *et le* katekheen *sur sa tête* » (*Matthieu* 26:7). *Marc* précise que c'est du nard, et qu'elle brise le vase : « *ayant brisé l'albâtre, elle* katekheen *sur sa tête* » (*Marc* 14:3).
 
-Ceux qui regardent s'indignent : « *À quoi bon cette perte ?* » (*Matthieu* 26:8). Chez *Marc*, ils ont fait le compte : plus de trois cents deniers (*Marc* 14:5).
+Les disciples s'indignent : « *À quoi bon cette perte ?* » (*Matthieu* 26:8). Chez *Marc*, ceux qui protestent font le compte : plus de trois cents deniers (*Marc* 14:5).
 
 ## D'où nous le savons
 

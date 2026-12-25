@@ -14,7 +14,7 @@ Un ouvrage est commencé. Il reste à le mener à son terme : c'est (*epiteleō*
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'oppose volontiers au verbe « commencer ». Aux Philippiens : « *celui qui a commencé en vous une bonne œuvre* l'epitelesei *jusqu'au jour de l'Oint* » (*Philippiens* 1:6). Aux Galates, avec une pointe : « *ayant commencé par la* **Řūaḥ**, *est-ce maintenant par le* **bāsāř** *que vous* epiteleisthe ? » (*Galates* 3:3).
 
-La même paire revient pour l'argent. L'année d'avant, les Corinthiens avaient été les premiers à vouloir la collecte. Qu'ils finissent donc de la faire, afin qu'à l'élan de vouloir réponde « *aussi le fait* d'epitelesai, *selon ce que vous avez* » (*2 Corinthiens* 8:11).
+La même paire revient pour l'argent. Depuis l'année d'avant, les Corinthiens avaient commencé la collecte, et ils l'avaient voulue. Qu'ils finissent donc de la faire, afin qu'à l'élan de vouloir réponde « *aussi le fait* d'epitelesai, *selon ce que vous avez* » (*2 Corinthiens* 8:11).
 
 ### Le service de la tente
 

@@ -8,7 +8,7 @@
 
 Une pointe fine, un trou à l'autre bout : (*belonē* / βελόνη) est l'aiguille. Le mot est parent de *belos*, le trait qu'on lance. Il a pu désigner la pointe d'une lance, et même un poisson long et mince.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Il est plus facile à un chameau d'entrer par le trou d'une* belonēs *qu'à un riche d'entrer dans le règne* d'**ʾĔlohīm** » (*Luc* 18:25). Le grec parle bien d'une aiguille et d'un chameau. D'autres manuscrits de ce verset ont *rhafis*, un autre nom de l'aiguille. L'image reste la même.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Il est plus facile à un chameau d'entrer par le trou d'une* belonēs *qu'à un riche d'entrer dans le règne* d'**ʾĔlohīm** » (*Luc* 18:25). Le grec parle bien d'une aiguille et d'un chameau. D'autres manuscrits de ce verset ont *rafis*, un autre nom de l'aiguille. L'image reste la même.
 
 ## D'où nous le savons
 

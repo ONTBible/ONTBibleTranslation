@@ -11,9 +11,9 @@
 
 Un nouveau-né crie, une armée pousse son cri de guerre, un chœur récite. Le verbe (*fthengomai* / φθέγγομαι) couvre tout cela : ==faire sortir un son de sa gorge==. Les bêtes en sont capables aussi.
 
-C'est ce qui rend le mot si juste pour l'ânesse de [[Bilʿam|Bilʿām]]. « *Une bête de somme sans voix,* fthenxamenon *avec une voix d'homme, arrêta la folie du* **nāvīʾ** » (*2 Pierre* 2:16). Deux versets plus loin, la même lettre l'emploie pour des hommes qui « *profèrent des énormités vides* » (*2 Pierre* 2:18).
+C'est ce qui rend le mot si juste pour l'ânesse de [[Bilʿam|Bilʿām]]. « *Une bête de somme sans voix,* fthenxamenon *avec une voix d'homme, arrêta la folie du* **nāvīʾ** » (*2 Pierre* 2:16). Deux versets plus loin, la même lettre l'emploie pour des hommes qui en séduisent d'autres, « *proférant des énormités vides* » (*2 Pierre* 2:18).
 
-À [[Yerushalayim|Yəřūshālayim]], les chefs ordonnent à [[Kefaʾ|Kéfāʾ]] et à [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] « *de ne plus du tout* fthengesthai *ni enseigner au nom de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 4:18). Le choix du verbe rend l'ordre plus dur que « ne pas parler » : pas un son.
+À [[Yerushalayim|Yəřūshālayim]], les chefs ordonnent à [[Kefaʾ|Kéfāʾ]] et à [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] « *de ne plus du tout* fthengesthai *ni enseigner au nom de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 4:18). Entre eux, juste avant, ils avaient employé le verbe ordinaire, *laleō*, parler (*Actes* 4:17).
 
 ## D'où nous le savons
 

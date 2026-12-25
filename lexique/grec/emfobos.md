@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-La peur est entrée, et l'on est dedans. (*emfobos* / ἔμφοβος) joint *en*, « dans », et *fobos*, la peur. Les Grecs l'ont dit d'abord d'un spectacle effrayant, puis de la personne effrayée. Ici, les cinq emplois parlent de gens saisis, et toujours avec le verbe « devenir ».
+La peur est entrée, et l'on est dedans. (*emfobos* / ἔμφοβος) joint *en*, « dans », et *fobos*, la peur. Les Grecs l'ont dit de déesses terribles, qui font peur, et aussi de la personne effrayée. Ici, les cinq emplois parlent de gens saisis, et toujours avec le verbe « devenir ».
 
-Des femmes, au tombeau, voient deux hommes au vêtement éclatant : « *elles devinrent* emfoboi *et inclinaient le visage vers la terre* » (*Luc* 24:5). Plus tard, les disciples croient voir une **řūaḥ** (*Luc* 24:37). [[Kornelios|Kornēlios]] fixe un **malʾākh** qui l'appelle par son nom (*Actes* 10:4).
+Des femmes, au tombeau, voient deux hommes au vêtement éclatant : « *elles devinrent* emfobōn *et inclinaient le visage vers la terre* » (*Luc* 24:5). Plus tard, les disciples croient voir une **řūaḥ** (*Luc* 24:37). [[Kornelios|Kornēlios]] fixe un **malʾākh** qui l'appelle par son nom (*Actes* 10:4).
 
 Une parole suffit aussi. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de **tsədāqāh**, de maîtrise de soi et du jugement qui vient. Le gouverneur [[Felix|Fēlix]] « *devint* emfobos » et le renvoya : « *Pour le moment, va* » (*Actes* 24:25).
 

@@ -16,15 +16,15 @@ Au passif, on est attristé, peiné. Un homme à qui [[Yeshuaʿ-de-Natsrat|Yésh
 
 ### Un mot voisin de la colère
 
-La Septante, la traduction grecque de la Bible hébraïque, en offre onze emplois comparés. Six rendent (*qātsaf* / קָצַף | *lupeō* / λυπέω), s'irriter. ==L'hébreu dit la colère, le grec dit la peine.== On est blessé, et cela peut donner l'une ou l'autre.
+La Septante, la traduction grecque de la Bible hébraïque, en offre onze emplois comparés. Six rendent (*qātsaf* / קָצַף | *lupeō* / λυπέω), s'irriter. ==L'hébreu dit la colère, le grec dit la peine.==
 
 ### La lettre qui a fait mal
 
-Près de la moitié des emplois, 12 sur 26, sont dans la deuxième lettre aux Corinthiens. [[Shaʾul-de-Tarsos|Shāʾūl]] leur avait écrit durement. « *Si moi, je vous* lupō, *qui donc me réjouira, sinon celui qui est* lupoumenos *par moi ?* » (*2 Corinthiens* 2:2). Plus loin, il dit ne pas regretter sa lettre, car cette peine les a conduits à la *metanoia*, le retournement (7:9).
+Près de la moitié des emplois, 12 sur 26, sont dans la deuxième lettre aux Corinthiens. Une lettre de [[Shaʾul-de-Tarsos|Shāʾūl]] leur avait fait mal, et il s'explique. « *Si moi, je vous* lupō, *qui donc me réjouira, sinon celui qui est* lupoumenos *par moi ?* » (*2 Corinthiens* 2:2). Plus loin, il dit ne pas regretter sa lettre, car cette peine les a conduits à la *metanoia* (7:9).
 
-### Peiner la Řūaḥ
+### Peiner la **Řūaḥ**
 
-Une autre lettre emploie le verbe pour **ʾĔlohīm** : « *Ne* lupeite *pas la* **Řūaḥ ha-Qodèsh** *d'***ʾĔlohīm** » (*Éphésiens* 4:30). Le contexte parle de paroles mauvaises, d'amertume et de cris.
+La lettre aux Éphésiens emploie le verbe pour la **Řūaḥ** : « *Ne* lupeite *pas la* **Řūaḥ ha-Qodèsh** d'**ʾĔlohīm** » (*Éphésiens* 4:30). Le contexte parle de paroles mauvaises, d'amertume et de cris.
 
 ## D'où nous le savons
 

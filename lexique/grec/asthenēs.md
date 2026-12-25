@@ -19,13 +19,13 @@ Le *sthenos*, c'est la vigueur. Celui à qui elle manque est (*asthenēs* / ἀ�
 
 Onze emplois sur 26 sont dans la première lettre aux Corinthiens. [[Shaʾul-de-Tarsos|Shāʾūl]] y parle de ceux qui mangent encore la viande offerte aux idoles en pensant à l'idole : « *leur conscience, étant* asthenēs, *est souillée* » (*1 Corinthiens* 8:7). Il demande aux autres d'y prendre garde.
 
-Il écrit aussi que, dans un corps, les membres qui paraissent les plus faibles « *sont nécessaires* » (*1 Corinthiens* 12:22). Et il ose le mot pour **ʾĔlohīm** : « l'asthenes d'**ʾĔlohīm** *est plus fort que les hommes* » (*1 Corinthiens* 1:25).
+Il écrit aussi que, dans un corps, les membres qui paraissent plus faibles « *sont nécessaires* » (*1 Corinthiens* 12:22). Et il ose le mot pour **ʾĔlohīm** : « l'asthenes d'**ʾĔlohīm** *est plus fort que les hommes* » (*1 Corinthiens* 1:25).
 
 ### Ce qu'on disait de lui
 
 On le lui applique aussi. Ses lettres ont du poids, dit-on, « *mais sa présence de corps est* asthenēs » (*2 Corinthiens* 10:10).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, les treize emplois comparés se partagent entre trop de mots hébreux pour qu'un seul se dégage.
+Dans la Septante, la traduction grecque de la Bible hébraïque, les treize emplois comparés se partagent entre plusieurs mots hébreux, sans qu'un seul se dégage.
 
 ## D'où nous le savons
 

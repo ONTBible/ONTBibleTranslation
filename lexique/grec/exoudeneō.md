@@ -10,7 +10,7 @@
 
 Il y a « rien » dans ce verbe : *ouden*. (*exoudeneō* / ἐξουδενέω), c'est tenir quelqu'un pour rien et le traiter ainsi. *Exoutheneō* en est une autre écriture, bien plus courante dans le Nouveau Testament.
 
-En descendant de la montagne, les disciples interrogent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur la venue d'[[ʾEliyyahu|ʾÉliyyāhū]]. Il leur renvoie une question : « *comment est-il écrit, au sujet du fils de l'homme, qu'il doit souffrir beaucoup et* exoudenēthē *?* » (*Marc* 9:12). Il ne dit pas quel passage de l'Écriture il a en tête.
+En descendant de la montagne, les disciples interrogent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur la venue d'[[ʾEliyyahu|ʾÉliyyāhū]]. Il répond, puis demande à son tour : « *comment est-il écrit, au sujet du fils de l'homme, qu'il souffre beaucoup et* exoudenēthē *?* » (*Marc* 9:12). Il ne dit pas quel passage de l'Écriture il a en tête.
 
 ## D'où nous le savons
 

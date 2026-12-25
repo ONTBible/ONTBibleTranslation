@@ -11,7 +11,7 @@
 
 ### Ce qui dépasse
 
-Un filet est tiré à terre, plein de « *poissons* megalōn, *cent cinquante-trois* » (*Jean* 21:11). Le mot (*megas* / μέγας) dit d'abord la taille : un homme de haute stature, une montagne, une tour, un poisson. Il s'oppose à *mikros*, « petit ». Il a donné notre « méga ».
+Un filet est tiré à terre, plein de « *poissons* megalōn, *cent cinquante-trois* » (*Jean* 21:11). Le mot (*megas* / μέγας) dit d'abord la taille : un homme de haute stature, une montagne, une tour, un poisson. Il s'oppose à *mikros*, « petit ».
 
 ### Grand se dit aussi d'un vent, d'une peur, d'une voix
 
@@ -21,7 +21,7 @@ La voix est un cas à part, tant elle revient : une *fōnē megalē* est une voi
 
 ### Qui est le plus grand ?
 
-Le mot dit enfin le rang. À [[Efesos]], la foule crie pendant deux heures : « Megalē *est* l'[[Artemis|Artémis]] *des Éphésiens !* » (*Actes* 19:34). C'était un titre courant pour les dieux.
+Le mot dit enfin le rang. À [[Efesos]], la foule crie pendant environ deux heures : « Megalē *est* l'[[Artemis|Artémis]] *des Éphésiens !* » (*Actes* 19:34). C'était un titre courant pour les dieux.
 
 Les disciples, eux, se comparent. « *Qui donc est* meizōn *dans le règne des* **shāmayim** *?* » (*Matthieu* 18:1). *Meizōn*, « plus grand », est la forme de comparaison de *megas*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond ailleurs : « *celui qui est le plus petit parmi vous tous, c'est lui qui est* megas » (*Luc* 9:48).
 

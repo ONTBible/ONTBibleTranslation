@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-*Dēlos* se dit de ce qui est clair, visible. *Ek* placé devant le renforce : une chose (*ekdēlos* / ἔκδηλος) saute aux yeux. Les Grecs le disent d'un guerrier qui se fait remarquer parmi les siens, ou d'une évidence tout à fait nette.
+*Dēlos* se dit de ce qui est clair, visible. *Ek* placé devant le renforce : une chose (*ekdēlos* / ἔκδηλος) saute aux yeux. Les Grecs le disent d'un homme qui se fait remarquer parmi les siens, ou d'une évidence tout à fait nette.
 
 La deuxième lettre à [[Timoteos|Timotheos]] parle de gens qui s'opposent à la vérité, comme [[Iannes|Iannēs]] et [[Iambres|Iambrēs]] s'étaient opposés à [[Mosheh|Moshèh]]. « *Ils n'iront pas plus loin, car leur folie sera* ekdēlos *pour tous, comme le fut aussi celle de ceux-là* » (*2 Timothée* 3:9).
 

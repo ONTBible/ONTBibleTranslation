@@ -16,7 +16,7 @@ Un navire peut *apeithein* à son gouvernail : on tourne la barre, et il ne suit
 
 Le français doit choisir, et les traductions varient. *Jean* oppose deux hommes : « *Celui qui fait confiance au Fils a la vie de l'âge ; celui qui* apeithōn *au Fils ne verra pas la vie* » (*Jean* 3:36). Face à « faire confiance », on attendrait « ne pas faire confiance ». Le verbe dit davantage un refus.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] joue sur la famille du mot. Il parle de ceux « *qui* apeithousi *à la vérité et obéissent à l'injustice* » (*Romains* 2:8). En grec, « obéir » est ici *peithomai*, le même verbe sans le *a-* qui nie. Ces gens-là se laissent donc convaincre, mais par autre chose.
+[[Shaʾul-de-Tarsos|Shāʾūl]] joue sur la famille du mot. Il parle de ceux « *qui* apeithousi *à la vérité et obéissent à l'injustice* » (*Romains* 2:8). En grec, « obéir » est ici *peithomai*, de la même famille, sans le *a-* qui nie. Ces gens-là se laissent donc convaincre, mais par autre chose.
 
 ### Se rebeller
 

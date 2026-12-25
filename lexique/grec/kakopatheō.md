@@ -12,9 +12,9 @@
 
 (*kakopatheō* / κακοπαθέω) réunit *kakos*, mauvais, et l'idée de subir, que l'on retrouve dans *pathos*. C'est ==passer par de mauvais jours== : la misère, la maladie, un corps qui souffre. Les Grecs le disaient même d'une plante ou d'un arbre mal en point.
 
-Le verbe regarde l'épreuve du côté de celui qui la traverse, sans nommer de coupable. Plus loin, la même lettre en fait une consigne : « kakopathēson », accepte la peine (*2 Timothée* 4:5).
+Le verbe regarde l'épreuve du côté de celui qui la traverse, sans nommer de coupable. Plus loin, la même lettre en fait une consigne : « kakopathēson », endure la peine (*2 Timothée* 4:5).
 
-*Jacques* en tire une question toute simple : « Kakopathei *quelqu'un parmi vous ? Qu'il prie* » (*Jacques* 5:13).
+*Jacques* demande : « Kakopathei *quelqu'un parmi vous ? Qu'il prie* » (*Jacques* 5:13).
 
 ## D'où nous le savons
 

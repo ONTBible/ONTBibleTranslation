@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Le navire est pris dans la tempête, et l'on jette des choses à la mer pour l'alléger. Les Grecs ont un mot pour cela : l'(*ekbolē* / ἐκβολή), « le fait de jeter dehors », de *ekballō*, « jeter dehors ».
+Un navire est pris dans la tempête, et l'on jette la cargaison par-dessus bord. Les Grecs ont un mot pour cela : l'(*ekbolē* / ἐκβολή), « le fait de jeter dehors », de *ekballō*, « jeter dehors ».
 
 Le récit du voyage de [[Shaʾul-de-Tarsos|Shāʾūl]] le met à sa place : « *Comme nous étions violemment battus par la tempête, le lendemain ils firent une* ekbolē » (*Actes* 27:18). Le verset ne dit pas ce qui est jeté. Le troisième jour, c'est l'équipement du bateau qui part (*Actes* 27:19).
 

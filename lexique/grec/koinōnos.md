@@ -12,13 +12,13 @@
 
 Deux barques sur le lac, et des filets qui se déchirent sous le poisson. Ceux de l'autre barque viennent aider. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], les fils de [[Zavday]], « *étaient* koinōnoi *de* [[Kefaʾ|Shimʿōn]] » (*Luc* 5:10).
 
-Le (*koinōnos* / κοινωνός) est celui qui a une part dans la même affaire. Les Grecs le disent d'un copropriétaire, ou des membres d'une société qui afferme les taxes d'un port. ==C'est un associé plus qu'un ami.==
+Le (*koinōnos* / κοινωνός) est celui qui a une part dans la même affaire. Les Grecs le disent d'un copropriétaire, ou des membres d'une société qui afferme les taxes d'un port. Le mot peut aussi vouloir dire « compagnon » ; dans cette barque, c'est ==l'associé==.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'appuie sur ce titre quand il renvoie [[Onesimos|Onēsimos]] à [[Filemon|Filēmōn]] : « *si donc tu me tiens pour* koinōnon, *accueille-le comme moi* » (*Philémon* 1:17). Il prend aussitôt les dettes à son compte.
 
 ### Avoir part au bien ou au mal
 
-La part peut être une faute. Des scribes et des *Pəřūshīm* assurent qu'au temps de leurs pères, « *nous n'aurions pas été leurs* koinōnoi *dans le sang des* **nəvīʾīm** » (*Matthieu* 23:30). Le grec ordinaire connaît ce sens : le *koinōnos* d'un méfait est un complice.
+La part peut être une faute. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche à des scribes et à des [[Farisaioi|Pəřūshīm]] de dire qu'au temps de leurs pères, « *nous n'aurions pas été leurs* koinōnoi *dans le sang des* **nəvīʾīm** » (*Matthieu* 23:30). Le grec ordinaire connaît ce sens : le *koinōnos* d'un méfait est un complice.
 
 Elle peut être une épreuve : « *comme vous êtes* koinōnoi *des souffrances, ainsi de la consolation* » (*2 Corinthiens* 1:7).
 

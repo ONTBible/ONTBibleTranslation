@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un héros sort de la mer et veut ôter le sel de ses épaules : les Grecs disent (*apolouomai* / ἀπολούομαι). C'est se laver en faisant ==partir== quelque chose, le sel, la sueur, le sang. *Louō* veut dire laver, *apo* dit que la saleté s'en va.
+Ôter de ses épaules le sel de la mer : les Grecs disent (*apolouomai* / ἀπολούομαι). C'est se laver en faisant ==partir== quelque chose, le sel ou le sang. *Louō* veut dire laver, *apo* dit que la saleté s'en va.
 
 Le Nouveau Testament l'emploie deux fois, et ce qui s'en va n'est pas de la boue. À [[Shaʾul-de-Tarsos|Shāʾūl]], [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] dit : « *lève-toi, fais-toi immerger et* apolousai *tes manquements* » (*Actes* 22:16).
 

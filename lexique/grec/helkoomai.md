@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une plaie ouverte se dit *helkos*. Le verbe (*helkoomai* / ἑλκόομαι) veut dire en être couvert, en souffrir. Les Grecs l'emploient aussi pour une entaille faite dans l'écorce d'un arbre.
+Une plaie ouverte se dit *helkos*. Le verbe (*helkoomai* / ἑλκόομαι) veut dire en être couvert, en souffrir. Les Grecs l'emploient aussi pour une entaille faite dans un arbre.
 
 Devant le portail d'un riche vêtu de pourpre et de lin fin gît un pauvre du nom de [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]], « heilkōmenos » (*Luc* 16:20) : couvert de plaies. Le verset suivant reprend le mot simple : « *les chiens venaient lécher ses* helkē » (16:21).
 

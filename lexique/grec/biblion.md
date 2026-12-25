@@ -12,7 +12,7 @@
 
 Dans la synagogue, on donne à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le (*biblion* / βιβλίον) du **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]]. Il le déroule et trouve le passage (*Luc* 4:17). Puis il le roule et le rend (*Luc* 4:20). ==Il n'y a pas de pages à tourner.== L'*Apocalypse* s'en sert pour une image : le **shāmayim** se retire « *comme un* biblion *qu'on enroule* » (*Apocalypse* 6:14).
 
-Le mot est un diminutif de *biblos*. Il désigne d'abord un morceau de papyrus, donc aussi un simple papier : une requête, un acte. Des *Pəřūshīm* demandent pourquoi [[Mosheh|Moshèh]] a commandé « *de donner un* biblion *de renvoi* » à la femme qu'on répudie (*Matthieu* 19:7).
+Le mot est un diminutif de *biblos*. Il désigne d'abord un morceau de papyrus, donc aussi un simple papier : une requête, un acte. Des [[Farisaioi|Pəřūshīm]] demandent pourquoi [[Mosheh|Moshèh]] a commandé « *de donner un* biblion *de renvoi* » à la femme qu'on répudie (*Matthieu* 19:7).
 
 ### Le mot du *séfèř*
 
@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, en fait le mot du (*
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] demande qu'on lui apporte le manteau laissé à [[Troas|Trōas]], « *et les* biblia, *surtout les parchemins* » (*2 Timothée* 4:13).
 
-Vingt-trois des trente-quatre emplois sont dans l'*Apocalypse*. On y voit un *biblion* fermé de sept sceaux (*Apocalypse* 5:1). Plus loin, des *biblia* sont ouverts devant le trône, puis un autre, celui de la vie (*Apocalypse* 20:12).
+Vingt-trois des trente-quatre emplois sont dans l'*Apocalypse*. On y voit un *biblion* fermé de sept sceaux (*Apocalypse* 5:1). Plus loin, les morts se tiennent devant le trône ; des *biblia* sont ouverts, puis un autre, celui de la vie (*Apocalypse* 20:12).
 
 ## D'où nous le savons
 

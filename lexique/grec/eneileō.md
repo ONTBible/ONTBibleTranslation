@@ -8,7 +8,7 @@
 
 Un enfant emmailloté, les mains prises dans les bandes ; un objet roulé dans une toile de lin. Le verbe (*eneileō* / ἐνειλέω) dit cela : enrouler dans, envelopper en faisant tourner l'étoffe.
 
-Il n'apparaît qu'une fois ici. [[Yosef-de-Harimataia|Yōséf]] de Harimathaia a obtenu de [[Pilatos]] le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il achète une toile de lin, descend le corps, « eneilēsen *dans la toile, et le déposa dans un tombeau qui avait été taillé dans le roc* » (*Marc* 15:46). Puis il roule une pierre contre l'entrée.
+Il n'apparaît qu'une fois ici. [[Yosef-de-Harimataia|Yōséf]] de [[Harimathaia]] a obtenu de [[Pilatos]] le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Il achète une toile de lin, descend le corps, « eneilēsen *dans la toile, et le déposa dans un tombeau qui avait été taillé dans le roc* » (*Marc* 15:46). Puis il roule une pierre contre l'entrée.
 
 ## D'où nous le savons
 

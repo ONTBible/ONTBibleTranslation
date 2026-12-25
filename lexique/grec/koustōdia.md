@@ -11,7 +11,7 @@
 
 Des hommes postés devant une porte ou une tombe, pour que personne n'entre : c'est une (*koustōdia* / κουστωδία). Le mot n'est pas grec. C'est le latin *custodia*, la garde, écrit en lettres grecques. Il ne se trouve que chez *Matthieu*, trois fois, toujours pour la tombe de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
-Les chefs des **kohănīm** et les *Pəřūshīm* craignent qu'on vole le corps. [[Pilatos]] leur répond : « *Vous avez une* koustōdian ; *allez, mettez en sûreté comme vous savez* » (*Matthieu* 27:65). ==Le grec se lit de deux façons== : « vous avez une garde », ou « prenez une garde ». Dans le second cas, les hommes viennent de [[Pilatos]].
+Les chefs des **kohănīm** et les [[Farisaioi|Pəřūshīm]] craignent qu'on vole le corps. [[Pilatos]] leur répond : « *Vous avez une* koustōdian ; *allez, mettez en sûreté comme vous savez* » (*Matthieu* 27:65). ==Le grec se lit de deux façons== : « vous avez une garde », ou « prenez une garde ». Dans le second cas, les hommes seraient donnés par [[Pilatos]].
 
 Ils scellent la pierre, la garde avec eux. Plus tard, « *quelques-uns de la* koustōdias » vont en ville raconter tout ce qui est arrivé (*Matthieu* 28:11). On leur donne de l'argent pour dire autre chose.
 

@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Un homme porte les armes d'un autre : elles pèsent sur lui, et il avance. C'est (*hupoferō* / ὑποφέρω), « porter en étant dessous », de *hupo*, « sous », et *ferō*, « porter ». Au figuré, on porte ainsi des peines et des dangers. Son voisin *hupomenō* dit qu'on reste sous la charge ; *hupoferō* dit ==qu'on la porte==.
+Un homme porte les armes d'un autre : elles pèsent sur lui, et il avance. C'est (*hupoferō* / ὑποφέρω), « porter en étant dessous », de *hupo*, « sous », et *ferō*, « porter ». Au figuré, on porte ainsi des peines et des dangers. Son voisin *hupomenō* dit qu'on tient sans reculer ; *hupoferō* dit que la charge pèse et ==qu'on la porte==.
 
 Les trois emplois sont figurés. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux Corinthiens que **ʾĔlohīm** « *fera, avec l'épreuve, aussi l'issue, pour que vous puissiez l'*hupenenkein » (*1 Corinthiens* 10:13). La sortie est promise, et il faut pourtant porter.
 

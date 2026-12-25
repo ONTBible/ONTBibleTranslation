@@ -13,9 +13,9 @@ Une flèche part et passe à côté. Le *stokhos* est la cible qu'on vise ; (*as
 
 L'image est proche de celle d'*hamartanō*, manquer la cible, le verbe habituel de ces textes pour la faute. *Astokheō* est bien plus rare. Ses trois emplois sont dans les lettres à [[Timoteos|Timotheos]], et chaque fois ==on dit ce qui a été manqué==.
 
-Certains ont visé à côté de l'amour, d'un **lév** pur, d'une bonne conscience et d'une confiance sincère, et « *se sont détournés vers des paroles vides* » (*1 Timothée* 1:6). D'autres, au nom d'une prétendue connaissance, « ēstokhēsan *au sujet de la confiance* » (*1 Timothée* 6:21).
+Certains ont visé à côté de l'amour, celui qui vient d'un **lév** pur, d'une bonne conscience et d'une confiance sincère, et « *se sont détournés vers des paroles vides* » (*1 Timothée* 1:6). D'autres, au nom d'une prétendue connaissance, « ēstokhēsan *au sujet de la confiance* » (*1 Timothée* 6:21).
 
-Les derniers ont un nom, [[Humenaios]] et [[Filetos|Filētos]]. Ils ont manqué la vérité « *en disant que la résurrection a déjà eu lieu* » (*2 Timothée* 2:18).
+Les derniers sont nommés : [[Humenaios]] et [[Filetos|Filētos]]. Ils ont manqué la vérité « *en disant que la résurrection a déjà eu lieu* » (*2 Timothée* 2:18).
 
 ## D'où nous le savons
 

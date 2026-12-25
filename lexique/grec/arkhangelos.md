@@ -13,9 +13,9 @@
 
 Parmi les messagers, un chef. Le mot (*arkhangelos* / ἀρχάγγελος) met devant *angelos*, le **malʾākh**, l'élément *arkh-*, qui dit le premier rang. Notre « archange » le recopie sans le traduire.
 
-Il paraît deux fois. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que le Seigneur descendra des **shāmayim** « *à la voix d'un* arkhangelos *et au son du shofar* d'**ʾĔlohīm** » (*1 Thessaloniciens* 4:16). Aucun nom n'est donné.
+Il paraît deux fois. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que le Seigneur descendra des **shāmayim** « *à la voix d'un* arkhangelos *et à la trompette* d'**ʾĔlohīm** » (*1 Thessaloniciens* 4:16). Aucun nom n'est donné.
 
-La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] en nomme un, l'*arkhangelos* [[Mikhaʾel|Mīkhāʾél]]. Il se disputait avec le *diabolos* au sujet du corps de [[Mosheh|Moshèh]]. Malgré son rang, il n'osa pas prononcer lui-même de jugement. Il dit : « *Que le Seigneur te réprimande* » (*Jude* 1:9). Ce sont presque les mots que **YHWH** adresse à **ha-sātān** dans *Zacharie* 3:2.
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] en nomme un, l'*arkhangelos* [[Mikhaʾel|Mīkhāʾél]]. Il se disputait avec le *diabolos* au sujet du corps de [[Mosheh|Moshèh]]. Il n'osa pas porter contre lui un jugement injurieux. Il dit : « *Que le Seigneur te réprimande* » (*Jude* 1:9). Ce sont presque les mots que **YHWH** adresse à **ha-sātān** dans *Zacharie* 3:2.
 
 Le livre de [[Daniyyeʾl|Dāniyyéʾl]] appelait déjà [[Mikhaʾel|Mīkhāʾél]] « *l'un des premiers chefs* » (*Daniel* 10:13).
 

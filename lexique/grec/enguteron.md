@@ -13,7 +13,7 @@
 
 *Engus* veut dire « près » ; (*enguteron* / ἐγγύτερον) veut dire « plus près ». Le mot compare deux distances, celle d'avant et celle d'aujourd'hui.
 
-La lettre aux Romains l'emploie pour le temps. C'est l'heure, dit-elle, de se réveiller du sommeil : « *car maintenant la délivrance est* enguteron *de nous que lorsque nous avons fait confiance* » (*Romains* 13:11). Le verset suivant continue dans la même image : la nuit est avancée, le jour s'est approché.
+La lettre aux Romains l'emploie pour le temps. C'est l'heure, dit-elle, de se réveiller du sommeil : « *car maintenant la délivrance est* enguteron *de nous que lorsque nous avons fait confiance* » (*Romains* 13:11). On peut aussi rattacher « de nous » à la délivrance : « notre délivrance est plus près ». Le verset suivant continue dans la même image : la nuit est avancée, le jour s'est approché.
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 Un homme vend un bien. Il se porte garant : l'acheteur ne sera pas dépossédé. En grec, le verbe (*bebaioō* / βεβαιόω) sert à cela, et plus largement à rendre ferme ce qui pourrait être contesté. On affermit ainsi sa parole en la tenant.
 
-« Confirmer » convient, si l'on y entend plus qu'un simple « oui, c'est exact ». [[Shaʾul-de-Tarsos|Shāʾūl]] dit que l'Oint s'est fait serviteur « *pour* bebaiōsai *les promesses des pères* » (*Romains* 15:8). Les promesses étaient dites. ==Il fallait encore qu'elles tiennent.==
+« Confirmer » convient, si l'on y entend plus qu'un simple « oui, c'est exact ». [[Shaʾul-de-Tarsos|Shāʾūl]] dit que l'Oint est devenu serviteur de la **mīlāh** « *pour* bebaiōsai *les promesses des pères* » (*Romains* 15:8). Les promesses étaient dites. ==Il fallait encore qu'elles tiennent.==
 
 Le verbe prend aussi des personnes pour objet. « *Celui qui nous* bebaiōn *avec vous en l'Oint, et qui nous a oints, c'est* **ʾĔlohīm** » (*2 Corinthiens* 1:21). Et la lettre aux Hébreux, qui met en garde contre des enseignements de toutes sortes, trouve bon « *que le* **lév** *soit* bebaiousthai *par la faveur, non par des aliments* » (*Hébreux* 13:9).
 

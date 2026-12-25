@@ -12,7 +12,7 @@
 
 Un lieu a un nom, et le récit s'arrête pour dire dans quelle langue. (*Hebraisti* / Ἑβραϊστί) veut dire « en langue hébraïque ». La terminaison *-isti* sert à cela : *Hellēnisti*, « en grec », *Rōmaisti*, « en latin ».
 
-Cinq emplois sur sept sont dans *Jean*. Le siège où [[Pilatos]] s'assied est au Pavé, « Hebraisti *Gabbatha* » (*Jean* 19:13). [[Miryam-de-Migdal|Miřyām]] se retourne et dit « Hebraisti : *Rabbouni* » (*Jean* 20:16). Pour ces mots de *Jean*, Abbott-Smith comprend l'araméen, la langue parlée alors dans le pays. ==Le grec ne fait pas la différence== : c'est la langue des Hébreux.
+Cinq emplois sur sept sont dans *Jean*. Le siège où [[Pilatos]] s'assied est au Pavé, « Hebraisti [[Gabbatha]] » (*Jean* 19:13). [[Miryam-de-Migdal|Miřyām]] se retourne et dit « Hebraisti : *Rabbouni* » (*Jean* 20:16). Pour ces mots de *Jean*, Abbott-Smith comprend l'araméen, la langue parlée alors dans le pays. ==Le grec ne fait pas la différence== : c'est la langue des Hébreux.
 
 L'*Apocalypse* l'emploie deux fois, pour des noms. Celui du **malʾākh** de l'abîme est « Hebraisti *Abaddōn* » (*Apocalypse* 9:11). Ce mot-là est bien hébreu : *Job* 26:6 le place à côté du **shəʾōl**.
 

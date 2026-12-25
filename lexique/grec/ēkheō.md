@@ -10,7 +10,7 @@
 
 On frappe le bronze, et il résonne : c'est (*ēkheō* / ἠχέω). Le verbe se dit du métal d'un bouclier, d'un chant qu'on fait sonner, de la cigale, et même des oreilles qui tintent.
 
-« *Si je parle les langues des* **ʾănāshīm** *et des* **malʾākhīm**, *mais que je n'aie pas d'amour, je suis devenu un bronze qui* ēkhei *ou une cymbale qui crie* » (*1 Corinthiens* 13:1). [[Shaʾul-de-Tarsos|Shāʾūl]] choisit deux objets qui font beaucoup de bruit et ne disent aucune parole.
+« *Si je parle les langues des* **ʾănāshīm** *et des* **malʾākhīm**, *mais que je n'aie pas d'amour, je suis devenu un bronze* ēkhōn *ou une cymbale qui crie* » (*1 Corinthiens* 13:1). *Ēkhōn*, c'est « résonnant ». [[Shaʾul-de-Tarsos|Shāʾūl]] choisit deux objets qui font beaucoup de bruit et ne disent aucune parole.
 
 ## D'où nous le savons
 

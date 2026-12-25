@@ -23,7 +23,7 @@ Les dix-sept emplois sont tous dans la bouche de [[Yeshuaʿ-de-Natsrat|Yéshūa�
 
 Le mot ne vise pourtant pas toujours une comédie voulue. « Hupokrita, *ôte d'abord la poutre de ton œil* » (*Luc* 6:42) : cet homme-là veut aider son frère et ne remarque pas ce qui l'aveugle. D'autres savent lire l'aspect de l'**ʾèřèts** et du **shāmayim**, et pas le temps où ils sont (*Luc* 12:56). ==L'écart peut échapper à celui qui le porte.==
 
-La Septante, la traduction grecque de la Bible hébraïque, ne l'emploie qu'en deux versets de *Job*, pour un mot hébreu qui dit le profane, l'impie. Le théâtre n'y est pour rien.
+La Septante, la traduction grecque de la Bible hébraïque, ne l'emploie qu'en deux versets de *Job*, pour un mot hébreu qui dit le profane.
 
 ## D'où nous le savons
 

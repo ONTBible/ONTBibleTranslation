@@ -14,7 +14,7 @@ La Septante, la traduction grecque de la Bible hébraïque, a trente et un emplo
 
 ### Le même couple chez Shāʾūl
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] oppose les deux mots grecs de la même façon. Le corps « *est semé dans* l'atimia, *il se relève dans la* **kāvōd** » (*1 Corinthiens* 15:43). Et il dit avancer, avec les siens, « *à travers* **kāvōd** *et* atimias » (*2 Corinthiens* 6:8).
+[[Shaʾul-de-Tarsos|Shāʾūl]] oppose de la même façon *doxa*, la **kāvōd**, et *atimia*. Le corps « *est semé dans* l'atimia, *il se relève dans la* **kāvōd** » (*1 Corinthiens* 15:43). Et il se présente, avec les siens, comme serviteur d'**ʾĔlohīm** « *à travers* **kāvōd** *et* atimias » (*2 Corinthiens* 6:8).
 
 Une grande maison a aussi ses objets : ceux d'or et d'argent, ceux de bois et de terre, « *les uns pour l'honneur, les autres pour* l'atimian » (*2 Timothée* 2:20).
 

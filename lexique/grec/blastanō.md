@@ -14,7 +14,7 @@ Dans une parabole, un homme a jeté la semence. Il dort, il se lève, nuit et jo
 
 Le verbe a aussi un sens actif, plus tardif : faire pousser. Après la prière d'[[ʾEliyyahu|ʾÉliyyāhū]], « *le* **shāmayim** *donna de la pluie et la* **ʾèřèts** eblastēsen *son fruit* » (*Jacques* 5:18). Cette fois, c'est la terre qui produit.
 
-L'emploi le plus surprenant est celui d'un morceau de bois coupé. La lettre aux Hébreux range dans le coffre de la **bəřīth** « *le bâton* d'[[ʾAharon|ʾAhăřon]] *qui avait bourgeonné* » (*Hébreux* 9:4). *Nombres* 17:23 raconte la chose : la fleur, puis les amandes.
+L'emploi le plus surprenant est celui d'un morceau de bois coupé. La lettre aux Hébreux range dans le coffre de la **bəřīth** « *le bâton* d'[[ʾAharon|ʾAhăřon]] *qui avait bourgeonné* » (*Hébreux* 9:4). *Nombres* 17:23 raconte la chose : le bourgeon, la fleur, puis les amandes.
 
 ## D'où nous le savons
 

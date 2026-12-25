@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Le verbe (*ektrefō* / ἐκτρέφω) couvre des années : nourrir un petit, et continuer jusqu'à ce qu'il soit élevé. Il est fait de *trefō*, « nourrir », et de *ek-*, qui mène l'action à son terme. Les Grecs le disent d'enfants, de jeunes lions, de ce qui fait pousser une racine.
+Le verbe (*ektrefō* / ἐκτρέφω) couvre des années : nourrir un petit, et continuer jusqu'à ce qu'il soit élevé. Il est fait sur *trefō*, « nourrir », avec *ek-*. Les Grecs le disent d'enfants, de jeunes lions, de ce qui nourrit une racine.
 
 La lettre aux Éphésiens l'emploie deux fois, et ces deux emplois sont les seuls. Le premier regarde le corps : « *personne n'a jamais haï son propre* **bāsāř**, *mais il l'*ektrefei *et le réchauffe* » (*Éphésiens* 5:29). Le second regarde les enfants : « *Pères, ne poussez pas vos enfants à la colère, mais* ektrefete*-les dans l'éducation et l'avertissement du Seigneur* » (*Éphésiens* 6:4).
 
-Le français prend « nourrir » pour l'un et « élever » pour l'autre. ==Le grec n'a qu'un geste.==
+Le français prend « nourrir » pour l'un et « élever » pour l'autre. ==Le grec n'a qu'un verbe.==
 
 ## D'où nous le savons
 

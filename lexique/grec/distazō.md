@@ -12,7 +12,7 @@
 
 Le verbe (*distazō* / διστάζω) vient de *dis*, « deux fois ». On est tiré de deux côtés et l'on ne tranche pas. Les Grecs le font suivre de « si », de « comment », de « lequel des deux ». « Douter » convient, si l'on y entend l'hésitation.
 
-Le mot revient à la dernière page de *Matthieu*. Les Onze sont sur la montagne, en [[Galil|Gālīl]]. « *Et en le voyant ils se prosternèrent, mais eux* edistasan » (*Matthieu* 28:17). Le grec ne précise pas qui est ce « eux » : quelques-uns du groupe, ou les mêmes qui viennent de se prosterner.
+Le mot revient tout à la fin de *Matthieu*. Les Onze sont sur la montagne, en [[Galil|Gālīl]]. « *Et en le voyant ils se prosternèrent, mais eux* edistasan » (*Matthieu* 28:17). Le grec ne précise pas qui est ce « eux » : quelques-uns du groupe, ou les mêmes qui viennent de se prosterner.
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-À [[Lustra]], la foule veut offrir des taureaux à [[Barnabas]] et à [[Shaʾul-de-Tarsos|Shāʾūl]], qu'elle prend pour des dieux. Ils crient de se tourner « *de ces* mataiōn *vers un* **ʾĔlohīm** *vivant* » (*Actes* 14:15). Est (*mataios* / μάταιος) ce qui ne mène à rien : une dépense inutile, une prière sans effet, un homme creux.
+À [[Lustra]], la foule veut offrir des taureaux à [[Barnabas]] et à [[Shaʾul-de-Tarsos|Shāʾūl]], qu'elle prend pour des dieux. Ils leur crient de se tourner, « *loin de ces* mataiōn, *vers un* **ʾĔlohīm** *vivant* » (*Actes* 14:15). Est (*mataios* / μάταιος) ce qui ne mène à rien : une dépense inutile, une prière sans effet, un homme creux.
 
 La Septante, la traduction grecque de la Bible hébraïque, le met d'abord sur (*hèvèl* / הֶבֶל | *mataios* / μάταιος), « vanité » : 12 cas comparés sur 34. Vient ensuite *shāwʾ*, le vain et le faux, 7 fois. Par *hèvèl*, l'hébreu désigne aussi les idoles, et le grec dit alors *ta mataia*, « les choses vaines ». C'est l'expression criée à [[Lustra]].
 

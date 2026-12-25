@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Le manque de force, c'est l'*astheneia*. L'(*asthenēma* / ἀσθένημα) en est un effet précis, une faiblesse qu'on peut montrer : un malaise, une infirmité, un scrupule.
+Le manque de force, c'est l'*astheneia*. L'(*asthenēma* / ἀσθένημα) en est un effet précis, une faiblesse particulière : un malaise, une infirmité, un scrupule.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert une fois, au pluriel : « *Nous, les forts, nous devons porter les* asthenēmata *de ceux qui ne sont pas forts, et ne pas nous plaire à nous-mêmes* » (*Romains* 15:1). Le chapitre d'avant montre de quoi il parle : l'un mange de tout, l'autre n'ose manger que des légumes. Le verbe *bastazō*, porter, est celui d'une charge qu'on prend sur soi.
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert une fois, au pluriel : « *Nous, les forts, nous devons porter les* asthenēmata *de ceux qui ne sont pas forts, et ne pas nous plaire à nous-mêmes* » (*Romains* 15:1). Le chapitre d'avant montre de quoi il parle : l'un mange de tout, l'autre ne mange que des légumes. Le verbe *bastazō*, porter, est celui d'une charge qu'on prend sur soi.
 
 ## D'où nous le savons
 

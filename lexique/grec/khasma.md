@@ -11,7 +11,7 @@
 
 Une gueule de lion grande ouverte, une faille dans le rocher : le grec y voit la même chose, un (*khasma* / χάσμα). Le nom vient d'un verbe qui veut dire bâiller, s'ouvrir largement. Les Grecs l'ont dit du Tartare, leur gouffre souterrain.
 
-[[ʾAvraham|ʾAvřāhām]] en parle dans une parabole. Un riche mort, dans la flamme, demande que [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] vienne lui rafraîchir la langue. Il s'entend répondre : « *entre nous et vous, un grand* khasma *a été fixé* » (*Luc* 16:26). Ceux qui voudraient passer ne le peuvent pas, ni dans un sens, ni dans l'autre.
+[[ʾAvraham|ʾAvřāhām]] en parle dans un récit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un riche mort, dans la flamme, demande que [[ʾElʿazar-le-pauvre|ʾÈlʿāzāř]] vienne lui rafraîchir la langue. Il s'entend répondre : « *entre nous et vous, un grand* khasma *a été fixé* » (*Luc* 16:26). Ceux qui voudraient passer ne le peuvent pas, ni dans un sens, ni dans l'autre.
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-La tempête secoue le navire. Les marins « ekhrōnto *des secours, en ceinturant le bateau* » (*Actes* 27:17). Ils se servent de ce qu'ils ont. (*khraomai* / χράομαι), c'est prendre une chose en main pour qu'elle serve.
+La tempête secoue le navire. Les marins « ekhrōnto *des secours, en ceinturant le bateau* » (*Actes* 27:17). Ils se servent de ce qu'ils ont. (*khraomai* / χράομαι), c'est se servir d'une chose.
 
 ### User de tout
 

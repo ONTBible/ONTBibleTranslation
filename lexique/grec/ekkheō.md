@@ -10,7 +10,7 @@
 
 ### Ce qu'on ne ramasse plus
 
-Une outre craque, et le vin est par terre. « *Le vin* ekkheitai, *et les outres sont perdues* » (*Matthieu* 9:17). (*ekkheō* / ἐκχέω), c'est verser hors de, répandre. Le verbe se dit d'abord des liquides, mais aussi des pièces de monnaie : au Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « execheen » celles des changeurs (*Jean* 2:15).
+Une outre craque, et le vin est par terre. « *Le vin* ekkheitai, *et les outres sont perdues* » (*Matthieu* 9:17). (*ekkheō* / ἐκχέω), c'est verser hors de, répandre. Le verbe se dit d'abord des liquides, mais aussi des pièces de monnaie : au Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « exekheen » celles des changeurs (*Jean* 2:15).
 
 ### Le sang
 

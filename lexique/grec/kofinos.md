@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Tout le monde a mangé, et il reste du pain. Les disciples ramassent les morceaux et « *remplirent douze* kofinous » (*Jean* 6:13). Le (*kofinos* / κόφινος) est un panier, sans doute en osier. Des auteurs grecs tardifs en parlent comme du panier des *Yəhūdīm*. En Béotie, le mot servait de mesure pour le grain.
+Tout le monde avait mangé, et il restait du pain. Les disciples ramassèrent les morceaux et « *remplirent douze* kofinous » (*Jean* 6:13). Le (*kofinos* / κόφινος) est un panier, sans doute en osier. À une époque tardive, on le trouve employé surtout chez les [[Ioudaioi|Yəhūdīm]]. En Béotie, le mot servait de mesure pour le grain.
 
 Les quatre récits de ce repas, cinq pains et deux poissons pour cinq mille hommes, disent tous *kofinos*, et tous comptent douze.
 
-Un autre repas nourrit quatre mille personnes. Il laisse sept paniers, et le mot change : *spuris*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] garde la différence quand il interroge ses disciples sur les deux repas : « *Combien de* kofinoi *pleins de morceaux avez-vous emportés ?* » (*Marc* 8:19), puis combien de *spurides* (*Marc* 8:20).
+Un autre repas nourrit quatre mille personnes. Il laisse sept paniers, et le mot change : *spuris*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] garde la différence quand il interroge ses disciples sur les deux repas : « *Combien de* kofinous *pleins de morceaux avez-vous emportés ?* » (*Marc* 8:19), puis combien de *spurides* (*Marc* 8:20).
 
 ## D'où nous le savons
 

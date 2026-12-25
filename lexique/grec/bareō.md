@@ -10,11 +10,11 @@
 
 Des paupières qui tombent. À [[Gat-Shemanim|Gath-Shəmānīm]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] revient vers ses disciples et les trouve endormis, « *car leurs yeux étaient* bebarēmenoi » (*Matthieu* 26:43). Le verbe (*bareō* / βαρέω) veut dire charger, faire peser. Dans ces textes, il est toujours au passif : ==on est alourdi==, par quelque chose qui n'est pas toujours nommé.
 
-Sur la montagne, c'est le sommeil qui pèse sur [[Kefaʾ|Kéfāʾ]] et ses compagnons (*Luc* 9:32). Ailleurs, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en garde : l'ivresse et les soucis de la vie peuvent alourdir le **lév** (*Luc* 21:34).
+Sur la montagne, c'est le sommeil qui pèse sur [[Kefaʾ|Kéfāʾ]] et ses compagnons (*Luc* 9:32). Ailleurs, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en garde : les excès de vin et les soucis de la vie peuvent alourdir le **lév** (*Luc* 21:34).
 
-La charge peut écraser. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte une détresse en Asie : « *À l'excès, au-delà de nos forces,* ebarēthēmen, *au point de désespérer même de vivre* » (*2 Corinthiens* 1:8).
+La charge peut écraser. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte une détresse en [[Asia]] : « *À l'excès, au-delà de nos forces,* ebarēthēmen, *au point de désespérer même de vivre* » (*2 Corinthiens* 1:8).
 
-Elle peut aussi se compter en argent. Les Grecs emploient ce verbe pour un peuple accablé d'impôts. Une lettre demande à la croyante qui a des veuves chez elle de les aider, pour que le **qāhāl** ne soit pas alourdi et puisse aider les autres (*1 Timothée* 5:16).
+Elle peut aussi se compter en argent. Les Grecs emploient ce verbe pour un peuple accablé d'impôts. Une lettre demande à la croyante qui a des veuves chez elle de les aider, pour que le **qāhāl** ne soit pas alourdi et puisse aider celles qui sont vraiment veuves (*1 Timothée* 5:16).
 
 ## D'où nous le savons
 

@@ -26,7 +26,7 @@ Une formule hébraïque met deux verbes de parole à la suite : « **YHWH** *pa
 
 ### Être envoyé pour parler
 
-« *Je suis* [[Gavriʾel|Gavřīʾél]], *celui qui se tient devant* **ʾĔlohīm**, *et j'ai été envoyé pour te* lalēsai » (*Luc* 1:19). Dans les *Actes*, tous sont remplis de **řūaḥ** **qādōsh** et commencent à « lalein *en d'autres langues, selon ce que la* **Řūaḥ** *leur donnait de prononcer* » (*Actes* 2:4).
+« *Je suis* [[Gavriʾel|Gavřīʾél]], *celui qui se tient devant* **ʾĔlohīm**, *et j'ai été envoyé pour te* lalēsai » (*Luc* 1:19). Dans les *Actes*, tous sont remplis de **Řūaḥ** **qādōsh** et commencent à « lalein *en d'autres langues, selon ce que la* **Řūaḥ** *leur donnait de prononcer* » (*Actes* 2:4).
 
 ## D'où nous le savons
 

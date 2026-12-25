@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-[[Kornelios|Kornēlios]], un étranger, envoie chercher [[Kefaʾ|Kéfāʾ]]. Un Yəhūdī, d'ordinaire, ne se lie pas avec les gens d'un autre peuple. [[Kefaʾ|Kéfāʾ]] vient pourtant, et il explique : **ʾĔlohīm** lui a montré qu'il ne faut dire aucun homme impur. « *C'est pourquoi je suis venu* anantirrētōs *quand on m'a fait chercher* » (*Actes* 10:29).
+[[Kornelios|Kornēlios]], un étranger, envoie chercher [[Kefaʾ|Kéfāʾ]]. Un [[Ioudaioi|Yəhūdī]], d'ordinaire, ne se lie pas avec les gens d'un autre peuple. [[Kefaʾ|Kéfāʾ]] vient pourtant, et il explique : **ʾĔlohīm** lui a montré qu'il ne faut dire aucun homme impur. « *C'est pourquoi je suis venu* anantirrētōs *quand on m'a fait chercher* » (*Actes* 10:29).
 
 (*anantirrētōs* / ἀναντιρρήτως) veut dire « sans rien dire contre ». Le mot décrit une manière de faire : ==partir sans discuter==. La scène a du sel, car un peu plus tôt, devant la vision, [[Kefaʾ|Kéfāʾ]] avait bel et bien commencé par dire non (*Actes* 10:14).
 

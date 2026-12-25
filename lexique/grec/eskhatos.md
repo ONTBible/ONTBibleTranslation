@@ -11,7 +11,7 @@
 
 ### Au bout
 
-L'adversaire a livré l'homme au juge, et l'homme est en prison. Il n'en sortira pas, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *avant d'avoir rendu l'*eskhaton *quadrant* » (*Matthieu* 5:26), la dernière petite pièce.
+Mets-toi vite d'accord avec ton adversaire, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], sinon tu seras jeté en prison. Et tu n'en sortiras pas « *avant d'avoir rendu l'*eskhaton *quadrant* » (*Matthieu* 5:26), la dernière petite pièce.
 
 (*eskhatos* / ἔσχατος) désigne ce après quoi il n'y a plus rien. Les Grecs l'emploient pour l'espace autant que pour le temps : la chambre du fond, les hommes du bout du monde, le degré extrême d'un malheur. Le français « dernier » fait surtout penser à une file. Le mot grec dit ==l'extrémité==.
 
@@ -21,7 +21,7 @@ C'est ainsi que les disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] seront ses t
 
 Il y a aussi un bout dans les rangs. À une noce, mieux vaut s'installer « *à la place* eskhaton » et se faire dire de monter plus haut (*Luc* 14:10).
 
-Les Douze ont discuté en chemin pour savoir lequel était le plus grand. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'assied et leur répond : « *Si quelqu'un veut être premier, il sera l'*eskhatos *de tous et le serviteur de tous* » (*Marc* 9:35).
+Les disciples ont discuté en chemin pour savoir lequel était le plus grand. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'assied, appelle les Douze et leur dit : « *Si quelqu'un veut être premier, il sera l'*eskhatos *de tous et le serviteur de tous* » (*Marc* 9:35).
 
 ### La fin des jours
 

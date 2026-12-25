@@ -10,7 +10,7 @@
 
 Tenir le rôle du *brabeus*, l'arbitre des jeux : c'est (*brabeuō* / βραβεύω). De là, le verbe passe à toute décision : trancher un droit, présider un vote. Plus tard, il veut dire aussi diriger.
 
-« *Et que le* **shālōm** *de l'Oint* brabeuetō *dans vos* **lév** » (*Colossiens* 3:15). On peut comprendre de deux façons. Ou bien le **shālōm** règne, il gouverne. Ou bien il arbitre : quand des avis s'opposent, c'est lui qui décide. Juste avant, la lettre parlait de reproches que l'on peut avoir les uns contre les autres.
+« *Et que le* **shālōm** *de l'Oint* brabeuetō *dans vos* **lév** » (*Colossiens* 3:15). On peut comprendre de deux façons. Ou bien le **shālōm** règne, il gouverne. Ou bien il arbitre : quand des avis s'opposent, c'est lui qui décide. Deux versets plus haut, la lettre parlait de reproches que l'on peut avoir les uns contre les autres.
 
 ## D'où nous le savons
 

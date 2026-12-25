@@ -11,9 +11,9 @@
 
 Une pierre est (*elafros* / ἐλαφρός) quand on la soulève sans peine. Le contraire se dit *barus*, « lourd ». Les Grecs étendent le mot à une douleur supportable, à une question facile, à une digestion sans gêne, et à des jambes agiles.
 
-« *Mon joug est bon, et ma charge est* elafron » (*Matthieu* 11:30). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à ceux qui peinent sous un fardeau. ==Il y a encore une charge à porter== ; elle ne les écrasera pas.
+« *Mon joug est bon, et ma charge est* elafron » (*Matthieu* 11:30). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à ceux qui peinent sous un fardeau. ==Il y a encore une charge à porter.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] fait jouer les deux plateaux d'une balance : « *le léger de notre détresse, pour le moment, produit pour nous, d'excès en excès, un poids* aiōnion *de* **kāvōd** » (*2 Corinthiens* 4:17), un poids « de l'âge ». Le « poids », *baros*, est de la famille de *barus*. Il ne dit pas que la détresse est légère à vivre : il la pèse contre autre chose.
+[[Shaʾul-de-Tarsos|Shāʾūl]] oppose le léger et le lourd : « *le léger de notre détresse, pour le moment, produit pour nous, d'excès en excès, un poids* aiōnion *de* **kāvōd** » (*2 Corinthiens* 4:17), un poids « de l'âge ». Le « poids », *baros*, est de la famille de *barus*.
 
 ## D'où nous le savons
 

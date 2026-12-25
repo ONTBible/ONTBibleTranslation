@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Des guêpes qui n'ont plus de chef errent. Un discours s'éloigne de son sujet. Les Grecs disent les deux avec (*apoplanaō* / ἀποπλανάω) : *planaō*, faire errer, et *apo*, loin de. ==On savait où aller, et l'on est emmené ailleurs.==
+Des guêpes qui n'ont plus de chef errent. Un discours s'éloigne de son sujet. Les Grecs disent les deux avec (*apoplanaō* / ἀποπλανάω) : *planaō*, faire errer, et *apo*, loin de. C'est ==s'écarter, ou écarter quelqu'un==, de là où l'on était.
 
 L'égarement peut venir de quelqu'un. Des faux oints et des faux **nəvīʾīm** se lèveront et donneront des signes « *pour* apoplanan, *si possible, ceux qui ont été choisis* » (*Marc* 13:22). « Si possible » : la phrase ne dit pas qu'ils y arrivent.
 

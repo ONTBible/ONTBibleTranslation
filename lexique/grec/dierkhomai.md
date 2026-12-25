@@ -21,9 +21,9 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a le 
 
 ### Ce qui traverse les corps et les foules
 
-Tout ce qui passe n'est pas un marcheur. [[Shimʿon-le-tsaddiq|Shimʿōn]] annonce à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *et toi-même, une épée te* dieleusetai *la* **nèfèsh** » (*Luc* 2:35). Une nouvelle passe aussi de bouche en bouche (*Luc* 5:15). Et la mort : entrée dans le monde par la **ḥattāʾth**, elle « diēlthen *à tous les hommes* » (*Romains* 5:12).
+Tout ce qui passe n'est pas un marcheur. [[Shimʿon-le-tsaddiq|Shimʿōn]] annonce à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *et toi-même, une épée te* dieleusetai *la* **nèfèsh** » (*Luc* 2:35). Une nouvelle aussi passe et se répand (*Luc* 5:15). Et la mort : entrée dans le monde par la **ḥattāʾth**, elle « diēlthen *à tous les hommes* » (*Romains* 5:12).
 
-La lettre aux Hébreux élargit le trajet. Elle parle d'un grand **kohén** « *qui a* dielēluthota *les* **shāmayim** » (*Hébreux* 4:14).
+La lettre aux Hébreux élargit le trajet. Elle parle d'un **kohén gādōl** « dielēluthota *les* **shāmayim** », qui les a traversés (*Hébreux* 4:14).
 
 ## D'où nous le savons
 

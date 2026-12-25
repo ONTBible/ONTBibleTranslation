@@ -10,7 +10,7 @@
 
 Là où une chose en touche une autre, il y a (*hafē* / ἁφή). Le nom vient d'un verbe qui veut dire attacher, et aussi toucher. Les Grecs l'emploient pour le sens du toucher, pour les doigts sur les cordes d'une harpe, pour la prise du lutteur. Dans le corps, c'est le point où deux parties se joignent.
 
-C'est ce dernier sens que prennent deux lettres. Tout le corps, « *pourvu et tenu ensemble par les* hafai *et les liens, grandit* » (*Colossiens* 2:19). *Éphésiens* 4:16 reprend l'image.
+C'est ce dernier sens que prennent deux lettres. Tout le corps, « *pourvu et tenu ensemble par les* hafōn *et les liens, grandit* » (*Colossiens* 2:19). *Éphésiens* 4:16 reprend l'image.
 
 ### Un tout autre emploi
 

@@ -8,7 +8,7 @@
 
 Le chagrin fait baisser les yeux. Une vieille définition grecque de la (*katēfeia* / κατήφεια) le dit ainsi : une tristesse qui fait regarder vers le bas. ==Le mot nomme un visage autant qu'une peine.==
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'adresse à des gens partagés, qu'elle presse de s'approcher d'**ʾĔlohīm** : « *que votre rire se change en deuil, et votre joie en* katēfeia » (*Jacques* 4:9). Le regard ne reste pas à terre. Le verset suivant demande de s'abaisser devant le Seigneur, « *et il vous élèvera* ».
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'adresse à des gens partagés, qu'elle presse de s'approcher d'**ʾĔlohīm** : « *que votre rire se change en deuil, et votre joie en* katēfeia » (*Jacques* 4:9). Le verset suivant demande de s'abaisser devant le Seigneur, « *et il vous élèvera* ».
 
 ## D'où nous le savons
 

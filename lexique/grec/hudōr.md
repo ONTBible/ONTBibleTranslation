@@ -14,7 +14,7 @@
 
 Une femme de [[Shomron|Shoməřōn]] vient au puits « *puiser de* l'hudōr » (*Jean* 4:7). C'est l'(*hudōr* / ὕδωρ), l'eau : celle qu'on boit, celle de la pluie, celle des fleuves.
 
-On en offre à l'hôte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le fait remarquer chez un homme qui l'a invité : « *je suis entré dans ta maison, tu ne m'as pas donné* d'hudōr *pour les pieds* » (*Luc* 7:44). On en donne aussi à qui a soif. Un simple gobelet d'*hudatos* donné aux disciples ne restera pas sans salaire (*Marc* 9:41).
+On en offre à l'hôte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le fait remarquer chez un homme qui l'a invité : « *je suis entré dans ta maison, tu ne m'as pas donné* d'hudōr *pour les pieds* » (*Luc* 7:44). On en donne aussi à qui a soif. Un gobelet d'*hudatos* donné aux disciples ne restera pas sans salaire (*Marc* 9:41).
 
 Les tribunaux grecs s'en servaient pour mesurer le temps. L'eau coulait d'une horloge, et l'orateur devait finir avant elle. « Dans mon eau » voulait dire : pendant mon temps de parole.
 
@@ -32,7 +32,7 @@ Elle a aussi un sens plus haut. Chez [[Yirmeyahu|Yiřməyāhū]], **YHWH** se no
 
 ### L'eau et la Řūaḥ
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] oppose deux gestes : « *Moi, je vous ai immergés avec de* l'hudati, *mais lui vous immergera dans la* **Řūaḥ ha-Qodèsh** » (*Marc* 1:8). Ailleurs les deux vont ensemble. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à [[Naqdimon|Nikodēmos]] de naître « d'hudatos *et de* **řūaḥ** » (*Jean* 3:5). Il ne précise pas de quelle eau il s'agit.
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] oppose deux gestes : « *Moi, je vous ai immergés avec de* l'hudati, *mais lui vous immergera dans la* **Řūaḥ ha-Qodèsh** » (*Marc* 1:8). Ailleurs les deux vont ensemble. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à [[Naqdimon|Nikodēmos]] de naître « d'hudatos *et de* **Řūaḥ** » (*Jean* 3:5). Il ne précise pas de quelle eau il s'agit.
 
 ## D'où nous le savons
 

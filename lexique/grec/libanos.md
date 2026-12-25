@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-Une larme de résine sèche sur l'écorce. Jetée sur des braises, elle brûle à l'offrande. Le (*libanos* / λίβανος) est l'encens, et c'est d'abord l'arbre qui le donne.
+En grec, (*libanos* / λίβανος) nomme d'abord un arbre, puis la résine qu'on en tire et qu'on brûle : l'encens.
 
 Le mot n'est pas né grec. Il vient des langues sémitiques, la famille de l'hébreu. ==La Septante le remet donc sur un mot parent== : (*ləvonāh* / לְבֹנָה | *libanos* / λίβανος), 14 fois sur 18 emplois comparés. Les quatre autres fois, il s'agit du mont [[Levanon|Ləvānōn]], qui s'écrit pareil en grec.
 
 La *ləvonāh* entre dans l'encens du sanctuaire (*Exode* 30:34) et se pose sur l'offrande de farine (*Lévitique* 2:1).
 
-Les mages ouvrent leurs trésors devant l'enfant : « *de l'or, du* libanos *et de la myrrhe* » (*Matthieu* 2:11). *Ésaïe* 60:6 voyait déjà venir de [[Shevaʾ|Shəvāʾ]] l'or et la *ləvonāh*. L'autre emploi est dans une liste de marchandises que plus personne n'achète, entre le parfum et le vin (*Apocalypse* 18:13).
+Les mages ouvrent leurs trésors devant l'enfant : « *de l'or, du* libanon *et de la myrrhe* » (*Matthieu* 2:11). *Ésaïe* 60:6 voyait déjà venir de [[Shevaʾ|Shəvāʾ]] l'or et la *ləvonāh*. L'autre emploi est dans une liste de marchandises que plus personne n'achète, entre le parfum et le vin (*Apocalypse* 18:13).
 
 ## D'où nous le savons
 

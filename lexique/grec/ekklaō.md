@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Une branche cède sous la main et se détache du tronc. (*ekklaō* / ἐκκλάω), c'est casser pour séparer, de *klaō*, « rompre ». Les Grecs l'employaient aussi pour un courage brisé, un homme affaibli.
+Une branche casse et se détache de l'arbre. (*ekklaō* / ἐκκλάω), c'est casser pour séparer, de *klaō*, « rompre ». Les Grecs l'employaient aussi pour un courage brisé, un homme affaibli.
 
 Les trois emplois sont dans une même page, où [[Shaʾul-de-Tarsos|Shāʾūl]] parle aux **gōyim** d'un olivier. « *Quelques-unes des branches* exeklasthēsan » (*Romains* 11:17), et une branche d'olivier sauvage a été greffée parmi les autres. Il prévient celle-ci de ne pas se vanter.
 

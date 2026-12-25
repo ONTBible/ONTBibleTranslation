@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-[[Mosheh|Moshèh]] doit faire une huile parfumée, mise à part pour le sanctuaire (*Exode* 30:25). On en versait sur la tête du **kohén** (*Exode* 29:7). L'hébreu l'appelle « huile de *mishḥāh* », huile d'onction. Dans la Septante, la traduction grecque de la Bible hébraïque, six emplois sur sept de (*khrisma* / χρῖσμα) rendent ce mot : (*mishḥāh* / מִשְׁחָה | *khrisma* / χρῖσμα).
+[[Mosheh|Moshèh]] doit faire une huile parfumée, mise à part pour le sanctuaire (*Exode* 30:25). Une huile d'onction est aussi versée sur la tête d'[[ʾAharon|ʾAhăřon]] (*Exode* 29:7). L'hébreu l'appelle « huile de *mishḥāh* », huile d'onction. Dans la Septante, la traduction grecque de la Bible hébraïque, six emplois sur sept de (*khrisma* / χρῖσμα) rendent ce mot : (*mishḥāh* / מִשְׁחָה | *khrisma* / χρῖσμα).
 
 Le nom vient de *khriō*, « oindre ». Désigne-t-il l'huile, ou l'onction reçue ? On en discute. Chez les Grecs, il peut même s'agir de l'enduit d'un mur.
 

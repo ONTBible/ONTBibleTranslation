@@ -15,7 +15,7 @@ Quelqu'un est fort, et il piétine un autre parce qu'il le peut : voilà l'(*hub
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle du côté de celui qui reçoit. Il se plaît « *dans les faiblesses, dans les* hubreis, *dans les contraintes* […] *pour l'Oint* » (*2 Corinthiens* 12:10).
 
-En mer, plus personne n'est arrogant, et le mot reste. Avant le naufrage, [[Shaʾul-de-Tarsos|Shāʾūl]] avertit que la traversée se fera « *avec* hubris *et beaucoup de perte* » (*Actes* 27:10). C'est la violence du mauvais temps, ou le dommage qu'elle cause.
+Le mot sert aussi pour un malheur en mer. Avant le naufrage, [[Shaʾul-de-Tarsos|Shāʾūl]] avertit que la traversée se fera « *avec* hubris *et beaucoup de perte* » (*Actes* 27:10). C'est la violence du mauvais temps, ou le dommage qu'elle cause.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 7 emplois comparés sur 18 rendent (*gāʾōn* / גָּאוֹן | *hubris* / ὕβρις), « l'orgueil ». Deux mots voisins, de la même famille, en ajoutent quatre. L'hébreu regarde celui qui s'élève ; le grec entend aussi celui qu'il écrase.
 

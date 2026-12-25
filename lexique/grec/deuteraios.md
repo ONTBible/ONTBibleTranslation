@@ -11,7 +11,7 @@
 
 « Le deuxième jour » : le grec peut le dire d'un seul adjectif, (*deuteraios* / δευτεραῖος), de *deuteros*, deuxième. Et il l'accorde avec les voyageurs, comme s'ils étaient eux-mêmes « du deuxième jour ».
 
-Le bateau qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Rome|Rōmē]] a touché Rhēgion. « *Un jour après, le vent du midi s'étant levé,* deuteraioi *nous arrivâmes à Potioloi* » (*Actes* 28:13). Celui qui raconte dit « nous » : il est du voyage.
+Le bateau qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] vers [[Rome|Rōmē]] a touché Rhēgion. « *Un jour après, le vent du midi s'étant levé,* deuteraioi *nous arrivâmes à* [[Potioloi]] » (*Actes* 28:13). Celui qui raconte dit « nous » : il est du voyage.
 
 ## D'où nous le savons
 

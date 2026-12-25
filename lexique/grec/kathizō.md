@@ -20,7 +20,7 @@ La lettre aux Hébreux tire beaucoup de ce geste. Tout **kohén** « *se tient 
 
 ### S'asseoir et rester
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 131 fois sur 143 pour (*yāshav* / יָשַׁב | *kathizō* / καθίζω), qui veut dire « s'asseoir » et « habiter ». Ce double sens passe dans ce grec-ci : à [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] « ekathisen *un an et six mois* » (*Actes* 18:11). Il y est resté.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 131 fois sur 143 pour (*yāshav* / יָשַׁב | *kathizō* / καθίζω), qui veut dire « s'asseoir » et « habiter ». Le verbe grec pouvait déjà se dire de gens qui s'établissent en un lieu. À [[Korinthos]], [[Shaʾul-de-Tarsos|Shāʾūl]] « ekathisen *un an et six mois* » (*Actes* 18:11). Il y est resté.
 
 ## D'où nous le savons
 

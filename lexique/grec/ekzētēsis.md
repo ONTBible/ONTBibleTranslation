@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-À [[Efesos]], [[Timoteos|Timotheos]] doit demander à certains de ne plus s'attacher « *à des mythes et à des généalogies sans fin, qui fournissent des* ekzētēseis *plutôt que l'œuvre d'intendance de* **ʾĔlohīm**, *celle qui est dans la confiance* » (*1 Timothée* 1:4).
+À [[Efesos]], [[Timoteos|Timotheos]] doit demander à certains de ne plus s'attacher « *à des mythes et à des généalogies sans fin, qui fournissent des* ekzētēseis *plutôt que l'intendance* d'**ʾĔlohīm**, *celle qui est dans la confiance* » (*1 Timothée* 1:4).
 
-Le nom (*ekzētēsis* / ἐκζήτησις) vient du verbe *ekzēteō*, « rechercher ». Pour un dictionnaire, c'est la recherche elle-même. Pour un autre, c'est la question qu'on soulève, la matière à dispute. ==Le mot ne condamne pas de lui-même== : le verset vise des recherches nourries de fables, et leur oppose une charge à tenir.
+Le nom (*ekzētēsis* / ἐκζήτησις) vient du verbe *ekzēteō*, « rechercher ». Pour un dictionnaire, c'est la recherche elle-même. Pour un autre, c'est la question qu'on soulève, la matière à dispute. ==Le mot ne condamne pas de lui-même== : le verset vise les recherches que nourrissent ces mythes.
 
 ## D'où nous le savons
 

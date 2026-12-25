@@ -20,7 +20,7 @@ Quand on la dit tournée contre **ʾĔlohīm**, elle peut coûter la vie. À ceu
 
 ### Celle qui n'est pas remise
 
-« *Toute* **ḥattāʾth** *et* blasfēmia *sera remise aux hommes, mais la* blasfēmia *contre la* **Řūaḥ** *ne sera pas remise* » (*Matthieu* 12:31). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à des *Pəřūshīm* qui attribuaient ses actes au chef des *daimonia*. *Marc* ajoute une explication à la même parole : « *parce qu'ils disaient : il a une* **řūaḥ** *impure* » (*Marc* 3:30).
+« *Toute* **ḥattāʾth** *et* blasfēmia *sera remise aux hommes, mais la* blasfēmia *contre la* **Řūaḥ** *ne sera pas remise* » (*Matthieu* 12:31). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à des [[Farisaioi|Pəřūshīm]] qui attribuaient ses actes au chef des *daimonia*. *Marc* ajoute une explication à la même parole : « *parce qu'ils disaient : il a une* **řūaḥ** *impure* » (*Marc* 3:30).
 
 ## D'où nous le savons
 

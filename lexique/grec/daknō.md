@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Le chien mord, le moucheron pique, on se mord la lèvre pour se taire : c'est (*daknō* / δάκνω).
+Le chien mord, le moucheron pique, on se mord la langue pour se taire : c'est (*daknō* / δάκνω).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, neuf emplois sur les dix comparés rendent (*nāshakh* / נָשַׁךְ | *daknō* / δάκνω), « mordre ». C'est la morsure du serpent chez [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], dans une comparaison : un homme rentre chez lui, pose la main au mur, et il est mordu (*Amos* 5:19).
 

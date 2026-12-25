@@ -12,7 +12,7 @@ Une chose est faite sur le modèle d'une autre, ou selon un ordre reçu. Le peti
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour l'hébreu (*kaʾăshèř* / כַּאֲשֶׁר | *katha* / καθά) : les bêtes entrent dans l'arche « *comme* **ʾĔlohīm** *l'avait ordonné à* [[Noaḥ]] » (*Genèse* 7:9).
 
-Le Nouveau Testament ne l'a qu'une fois, et c'est dans une citation de l'Écriture, avec le même verbe « ordonner ». On donne les trente pièces d'argent pour le champ du potier, « katha **YHWH** *me l'a ordonné* » (*Matthieu* 27:10).
+Le Nouveau Testament ne l'a qu'une fois, et c'est dans une citation de l'Écriture. On donne les trente pièces d'argent pour le champ du potier, « katha **YHWH** *me l'a ordonné* » (*Matthieu* 27:10).
 
 ## D'où nous le savons
 

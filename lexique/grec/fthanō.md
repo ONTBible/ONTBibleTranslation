@@ -10,7 +10,7 @@
 
 Deux personnes vont au même endroit, et l'une y est avant l'autre. Le verbe (*fthanō* / φθάνω) dit d'abord cela : ==devancer==. Plus tard, l'idée de course s'est effacée, et il a pu vouloir dire simplement arriver, atteindre.
 
-Le Nouveau Testament a les deux. [[Shaʾul-de-Tarsos|Shāʾūl]] rassure les Thessaloniciens au sujet de leurs morts : à la venue du Seigneur, les vivants « *ne* fthasōmen *pas ceux qui se sont endormis* » (*1 Thessaloniciens* 4:15). Personne ne passera devant eux.
+Le Nouveau Testament a les deux. [[Shaʾul-de-Tarsos|Shāʾūl]] rassure les Thessaloniciens au sujet de leurs morts : « *nous les vivants, ceux qui restent jusqu'à la venue du Seigneur, nous ne* fthasōmen *pas ceux qui se sont endormis* » (*1 Thessaloniciens* 4:15).
 
 Ailleurs, il s'agit d'atteindre. [[Yisraʾel|Yisřāʾél]] poursuivait une *Tōřāh* de **tsədāqāh**, et « *n'est pas arrivé jusqu'à la* Tōřāh » (*Romains* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, est arrivé jusqu'aux Corinthiens avec la bonne nouvelle (*2 Corinthiens* 10:14).
 

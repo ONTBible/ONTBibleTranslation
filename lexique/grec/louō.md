@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-Le français n'a que « laver ». Le grec sépare. (*louō* / λούω), c'est baigner le corps ; *niptō*, laver une partie, les mains, les pieds, le visage ; *plunō*, laver des vêtements.
+En français, « laver » sert pour tout. Le grec sépare. (*louō* / λούω), c'est baigner le corps ; *niptō*, laver une partie, les mains, les pieds, le visage ; *plunō*, laver des vêtements.
 
-Un verset ne se comprend qu'ainsi. [[Kefaʾ|Kéfāʾ]] veut que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui lave aussi les mains et la tête. Réponse : « *celui qui est* leloumenos *n'a pas besoin de se laver, sinon les pieds* » (*Jean* 13:10). ==Qui s'est baigné n'a plus que la poussière des pieds à ôter== : le grec change de verbe en cours de phrase.
+Un verset ne se comprend qu'ainsi. [[Kefaʾ|Kéfāʾ]] veut que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui lave aussi les mains et la tête. Réponse : « *celui qui est* leloumenos *n'a pas besoin de se laver, sinon les pieds* » (*Jean* 13:10). ==Qui s'est baigné n'a plus que les pieds à laver== : le grec change de verbe en cours de phrase.
 
 ### Des corps bien réels
 
-On lave [[Tavitaʾ|Tavīthāʾ]] morte avant de la déposer à l'étage (*Actes* 9:37). À [[Filippoi]], [[Le-gardien-de-la-prison-de-Filippoi|le gardien de la prison]] lave les plaies de ses prisonniers en pleine nuit (*Actes* 16:33). Un proverbe parle même d'une truie *lousamenē*, « *lavée* », qui retourne à la boue (*2 Pierre* 2:22).
+On lave [[Tavitaʾ|Tavīthāʾ]] morte avant de la déposer à l'étage (*Actes* 9:37). À [[Filippoi]], [[Le-gardien-de-la-prison-de-Filippoi|le gardien de la prison]] lave en pleine nuit ses prisonniers couverts de plaies (*Actes* 16:33). Un proverbe parle même d'une truie *lousamenē*, « qui s'est lavée », et qui retourne à la boue (*2 Pierre* 2:22).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les 23 emplois comparés rendent tous (*řāḥats* / רָחַץ | *louō* / λούω), laver. Ainsi [[Mosheh|Moshèh]] lave [[ʾAharon|ʾAhăřon]] et ses fils avec de l'eau (*Lévitique* 8:6).
 

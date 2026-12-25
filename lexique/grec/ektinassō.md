@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-On prend un vêtement et on le secoue pour en faire tomber la poussière. C'est le geste de (*ektinassō* / ἐκτινάσσω). Les Grecs le disent de la laine et des habits qu'on nettoie, et même de dents qu'un coup fait sauter.
+On prend un vêtement et on le secoue pour en faire tomber la poussière. C'est le geste de (*ektinassō* / ἐκτινάσσω). Les Grecs le disent de la laine et des habits qu'on nettoie, et même de dents qui sautent.
 
-Trois des quatre emplois parlent de la poussière des pieds. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie les siens de maison en maison. Là où l'on ne les reçoit pas, ils sortiront : « *secouez la terre qui est sous vos pieds, en témoignage pour eux* » (*Marc* 6:11). ==Le geste parle à ceux qui restent.== Chassés d'une ville, [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] secouent la poussière de leurs pieds « *contre eux* » (*Actes* 13:51).
+Trois des quatre emplois parlent de la poussière des pieds. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie les Douze, deux par deux. Là où on ne les reçoit pas, qu'ils sortent : « *secouez la terre qui est sous vos pieds, en témoignage pour eux* » (*Marc* 6:11). ==Le geste parle à ceux qui restent.== Chassés d'une ville, [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] secouent la poussière de leurs pieds « *contre eux* » (*Actes* 13:51).
 
-Une fois, ce sont les habits. À [[Korinthos]], devant ceux qui s'opposent à lui, [[Shaʾul-de-Tarsos|Shāʾūl]], « ektinaxamenos *ses vêtements* », leur dit : « *Votre sang est sur votre tête ; moi, je suis pur* » (*Actes* 18:6).
+Une fois, ce sont les habits. À [[Korinthos]], devant ceux qui s'opposent à lui, [[Shaʾul-de-Tarsos|Shāʾūl]], « ektinaxamenos *ses vêtements* », leur dit : « *Votre sang sur votre tête ! Moi, je suis pur* » (*Actes* 18:6).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 Guérir en train de se faire, ou une fois fait : la (*iasis* / ἴασις) est l'action de guérir, la cure. Le mot vient de *iaomai*. On l'employait aussi pour une réparation.
 
-Des *Pəřūshīm* préviennent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] veut le tuer. Il leur donne un message pour « *ce renard* » : « *Voici, je chasse des* daimonia *et j'accomplis des* iaseis *aujourd'hui et demain* » (*Luc* 13:32).
+Des [[Farisaioi|Pəřūshīm]] préviennent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] veut le tuer. Il leur donne un message pour « *ce renard* » : « *Voici, je chasse des* daimonia *et j'accomplis des* iaseis *aujourd'hui et demain* » (*Luc* 13:32).
 
 Dans les *Actes*, un homme de plus de quarante ans, infirme, s'est mis à marcher. Le récit appelle cela « *ce signe de la* iaseōs » (*Actes* 4:22). Relâchés avec des menaces, [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] rejoignent les leurs, qui demandent d'oser parler, pendant que le Seigneur étendra sa main « *pour une* iasin, *des signes et des prodiges* » (*Actes* 4:30). Les deux fois, la guérison et le signe vont ensemble.
 

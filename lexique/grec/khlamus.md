@@ -12,7 +12,7 @@
 
 Une pièce d'étoffe courte, jetée sur la tunique : la (*khlamus* / χλαμύς) est d'abord le manteau du cavalier. Les jeunes Grecs la portent pendant leur service, puis les soldats à pied, les généraux, les rois. Le mot « manteau » ne dit pas cela : ==celui-ci sent l'armée et le pouvoir.==
 
-Dans le prétoire, les soldats du gouverneur déshabillent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et « *mirent sur lui une* khlamuda *écarlate* » (*Matthieu* 27:28). Viennent ensuite la couronne d'épines, le roseau dans la main droite, et le salut au « *roi des* Yəhūdīm » (27:29). Le texte ne dit pas à qui était l'étoffe.
+Dans le prétoire, les soldats du gouverneur déshabillent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils « *mirent sur lui une* khlamuda *écarlate* » (*Matthieu* 27:28). Viennent ensuite la couronne d'épines, le roseau dans la main droite, et le salut au « *roi des* [[Ioudaioi|Yəhūdīm]] » (27:29). Le texte ne dit pas à qui était l'étoffe.
 
 La moquerie finie, ils la lui retirent et lui remettent « *ses vêtements* » (27:31).
 

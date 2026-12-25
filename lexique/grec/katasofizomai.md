@@ -10,9 +10,9 @@
 
 On peut écraser un peuple par la force. On peut aussi être plus rusé que lui. C'est ce second geste que dit (*katasofizomai* / κατασοφίζομαι) : user d'habileté contre quelqu'un, le jouer. On y entend *sofos*, « sage », « habile ».
 
-[[Stefanos]] parle du roi de [[Mitsrayim|Mitsřayim]] qui n'avait pas connu [[Yosef-fils-de-Yaʿaqov|Yōséf]] : « *celui-ci, usant de ruse contre notre race, maltraita nos pères* » (*Actes* 7:19).
+[[Stefanos]] parle du roi de [[Mitsrayim|Mitsřayim]] qui n'avait pas connu [[Yosef-fils-de-Yaʿaqov|Yōséf]] : « *celui-ci, ayant usé de ruse contre notre race, maltraita les pères* » (*Actes* 7:19).
 
-La Septante, la traduction grecque de la Bible hébraïque, avait déjà ce verbe pour la même histoire, en *Exode* 1:10. L'hébreu y a un verbe de la famille de **ḥokhmāh**, l'habileté qui fait aboutir : (*nithḥakkəmāh* / נִתְחַכְּמָה), « *soyons habiles* ».
+La Septante, la traduction grecque de la Bible hébraïque, avait déjà ce verbe pour la même histoire, en *Exode* 1:10. L'hébreu y a un verbe de la famille de **ḥokhmāh**, l'habileté qui fait aboutir : (*nithḥakkəmāh* / נִתְחַכְּמָה), « *soyons habiles* » envers lui.
 
 ## D'où nous le savons
 

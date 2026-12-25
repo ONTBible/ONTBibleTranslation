@@ -13,7 +13,7 @@ On tient une terre et on ne la lâche pas : c'est la (*kataskhesis* / κατάσ
 
 La Septante, la traduction grecque de la Bible hébraïque, lui a donné la terre. Trente et une fois sur quarante-deux, il rend (*ʾăḥuzzāh* / אֲחֻזָּה | *kataskhesis* / κατάσχεσις), la possession. C'est le mot de *Genèse* 17:8, quand le pays est promis à [[ʾAvraham|ʾAvřāhām]].
 
-Les Actes rappellent cette promesse. **ʾĔlohīm** ne lui donne pas même de quoi poser le pied, mais il promet de lui donner le pays « *en* kataskhesin, *et à sa* **zèřaʿ** *après lui, alors qu'il n'avait pas d'enfant* » (*Actes* 7:5). Plus loin, les pères entrent avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] dans la *kataskhesei* des **gōyim** : là, c'est la prise de possession (*Actes* 7:45).
+Les Actes rappellent cette promesse. **ʾĔlohīm** ne lui donne pas même de quoi poser le pied, mais il promet de lui donner le pays « *en* kataskhesin, *et à sa* **zèřaʿ** *après lui, alors qu'il n'avait pas d'enfant* » (*Actes* 7:5). Plus loin, les pères font entrer la tente dans le pays, avec [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], lors de la *kataskhesei* des **gōyim** : là, c'est la prise de possession (*Actes* 7:45).
 
 ## D'où nous le savons
 

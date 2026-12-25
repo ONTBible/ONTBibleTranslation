@@ -12,11 +12,11 @@
 
 Dans une armée, dans une maison, chacun a sa place dans un ordre, et certaines places sont au-dessous d'autres. La (*hupotagē* / ὑποταγή) est le fait d'être rangé dessous. Le mot est tiré du verbe *hupotassō*, « placer sous ».
 
-Des quatre emplois, l'un est un refus. Des hommes se sont glissés parmi les frères pour surveiller leur liberté. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *À ceux-là, pas même une heure nous n'avons cédé par la* hupotagē » (*Galates* 2:5).
+Des quatre emplois, l'un est un refus. De faux frères se sont glissés là pour épier la liberté des autres. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *À ceux-là, pas même une heure nous n'avons cédé par la* hupotagē » (*Galates* 2:5).
 
-Ailleurs, il s'agit d'enfants tenus « *en* hupotagē, *avec toute dignité* » (*1 Timothée* 3:4), et d'une **ʾishshāh** qui apprend « *en toute* hupotagē » (*1 Timothée* 2:11). Ce dernier verset ne précise pas à qui ou à quoi elle se soumet : le mot y reste sans complément.
+Ailleurs, il s'agit d'enfants tenus « *en* hupotagē, *avec toute dignité* » (*1 Timothée* 3:4), et d'une **ʾishshāh**, qui doit apprendre dans le calme, « *en toute* hupotagē » (*1 Timothée* 2:11). Ce dernier verset ne précise pas à qui ou à quoi elle se soumet.
 
-Le quatrième emploi regarde un don. Les Corinthiens envoient de l'aide, et l'on rend **kāvōd** à **ʾĔlohīm** « *pour la* hupotagē *de votre déclaration envers la bonne nouvelle* » (*2 Corinthiens* 9:13).
+Le quatrième emploi regarde un don. Les Corinthiens ont promis une aide. Ceux qui la recevront rendront **kāvōd** à **ʾĔlohīm** « *pour la* hupotagē *de votre déclaration envers la bonne nouvelle* » (*2 Corinthiens* 9:13).
 
 ## D'où nous le savons
 

@@ -10,13 +10,13 @@
 
 ## Ce que le mot dit
 
-La (*lutrōsis* / λύτρωσις) est le rachat en train de se faire : des captifs qu'on libère, un gage qu'on reprend. La rançon, *lutron*, est la somme ; ceci est la délivrance obtenue.
+La (*lutrōsis* / λύτρωσις) est l'acte de racheter : des captifs qu'on libère, un gage qu'on reprend. La rançon, *lutron*, est la somme ; la *lutrōsis* est ce qu'elle obtient.
 
-Les deux premiers emplois sont au début de *Luc*, dans la bouche de deux personnes âgées ou près d'elles. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] bénit **ʾĔlohīm**, qui « *a fait une* lutrōsin *pour son peuple* » (*Luc* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] parle de l'enfant à tous ceux qui « *attendaient la* lutrōsin *de* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 2:38). ==C'est un peuple et une ville qu'il s'agit de libérer.==
+Les deux premiers emplois sont au début de *Luc*, auprès de deux personnes âgées. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] bénit **ʾĔlohīm**, qui « *a fait une* lutrōsin *pour son peuple* » (*Luc* 1:68). [[Ḥannah-fille-de-Penuʾel|Ḥannāh]] parle de l'enfant à tous ceux qui « *attendaient la* lutrōsin *de* [[Yerushalayim|Yəřūshālayim]] » (*Luc* 2:38). ==C'est un peuple et une ville qu'il s'agit de libérer.==
 
 Un psaume portait déjà cette attente : auprès de **YHWH** est le **ḥèsèd**, et abondante est la *pədūth*, le rachat (*Psaumes* 130:7). La Septante, la traduction grecque de la Bible hébraïque, y met *lutrōsis*.
 
-La lettre aux Hébreux dit que l'Oint est entré une fois pour toutes dans le lieu **qādōsh**, « *ayant trouvé une* lutrōsin *de l'âge* » (*Hébreux* 9:12).
+La lettre aux Hébreux dit que l'Oint est entré une fois pour toutes dans les lieux **qādōsh**, « *ayant trouvé une* lutrōsin *de l'âge* » (*Hébreux* 9:12).
 
 ## D'où nous le savons
 
@@ -32,4 +32,4 @@ lutrōsis · lutrōsin
 ## Source
 
 G3085 · λύτρωσις
-Thème : justice et faute
+Thème : royauté et guerre

@@ -13,7 +13,7 @@ Deux hommes courent vers une tombe. « *Ils couraient tous deux* homou ; *et l'
 
 C'est bien un lieu qu'il indique au bord du lac, où [[Kefaʾ|Kéfāʾ]], [[Toma]], [[Netanʾel-de-Kana-en-Galil|Nəthanʾél]] et d'autres « *étaient* homou » (*Jean* 21:2). De même au jour de la Pentecôte : « *ils étaient tous* homou *au même lieu* » (*Actes* 2:1).
 
-Il peut aussi laisser le lieu de côté. Un proverbe sépare celui qui sème et celui qui moissonne. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les réunit : « *afin que le semeur se réjouisse* homou *avec le moissonneur* » (*Jean* 4:36).
+Il peut aussi laisser le lieu de côté. Un proverbe sépare celui qui sème et celui qui moissonne. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les réunit : « *afin que celui qui sème se réjouisse* homou, *et celui qui moissonne* » (*Jean* 4:36).
 
 ## D'où nous le savons
 

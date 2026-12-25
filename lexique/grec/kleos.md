@@ -10,7 +10,7 @@
 
 On parle de quelqu'un, et la nouvelle court : c'est le (*kleos* / κλέος), le bruit qui circule, puis la bonne renommée, puis la gloire que chantent les poètes grecs. Leurs héros la gagnaient à la guerre.
 
-La première lettre de [[Kefaʾ|Kéfāʾ]] l'emploie une seule fois, en s'adressant à des serviteurs maltraités : « *quel* kleos *y a-t-il, si vous supportez d'être frappés quand vous avez manqué la cible ?* » (*1 Pierre* 2:20). Supporter en ayant fait le bien, dit la suite, voilà une faveur auprès d'**ʾĔlohīm**.
+La première lettre de [[Kefaʾ|Kéfāʾ]] l'emploie une seule fois, en s'adressant à des serviteurs maltraités : « *quel* kleos *y a-t-il, si vous supportez d'être frappés quand vous avez manqué la cible ?* » (*1 Pierre* 2:20). Souffrir alors qu'on fait le bien, et le supporter, dit la suite, voilà une faveur auprès d'**ʾĔlohīm**.
 
 ## D'où nous le savons
 

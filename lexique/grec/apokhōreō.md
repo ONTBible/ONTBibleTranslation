@@ -13,7 +13,7 @@ Une armée battue se retire. Le verbe (*apokhōreō* / ἀποχωρέω) dit qu
 
 Ses trois emplois ont tous « loin de » quelqu'un. À ceux qui se réclament de son **shém**, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dira : « *Je ne vous ai jamais connus.* Apokhōreite *loin de moi, vous qui pratiquez ce qui est contre la loi* » (*Matthieu* 7:23).
 
-Un père parle de la **řūaḥ** qui saisit son fils : « *à peine* apokhōrei-t-elle *de lui, en le brisant* » (*Luc* 9:39).
+Un père parle de la **řūaḥ** qui saisit son fils : « *c'est avec peine qu'elle* apokhōrei *de lui, en le brisant* » (*Luc* 9:39).
 
 Et [[Markos|Yōḥānān]], qu'on appelle aussi [[Markos]], quitte [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons à [[Perge|Pergē]] pour rentrer à [[Yerushalayim|Yəřūshālayim]] (*Actes* 13:13). Le récit n'en donne pas la raison.
 

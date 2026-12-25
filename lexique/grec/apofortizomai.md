@@ -10,7 +10,7 @@
 
 Un navire arrive au port, et l'on sort ce qu'il a dans le ventre. (*apofortizomai* / ἀποφορτίζομαι), c'est se décharger de sa cargaison. Le verbe est fait sur *fortizō*, « charger », avec *apo* qui retire. Les Grecs l'emploient aussi quand on jette la charge par-dessus bord, et même pour un estomac qui se vide.
 
-Le mot paraît une seule fois, dans un voyage de [[Shaʾul-de-Tarsos|Shāʾūl]] raconté à la première personne du pluriel : « *nous sommes descendus à* [[Tsor|Tsoř]]*, car c'est là que le navire* apofortizomenon *la cargaison* » (*Actes* 21:3). C'est donc le commerce du bateau qui décide de l'escale.
+Le mot paraît une seule fois, dans un voyage de [[Shaʾul-de-Tarsos|Shāʾūl]] raconté à la première personne du pluriel : « *nous sommes descendus à* [[Tsor|Tsoř]]*, car c'est là que le navire était* apofortizomenon *la cargaison* » (*Actes* 21:3). C'est donc le commerce du bateau qui décide de l'escale.
 
 ## D'où nous le savons
 

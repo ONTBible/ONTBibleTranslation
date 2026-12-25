@@ -13,7 +13,7 @@ De toutes petites graines qui parfument un plat : le (*kuminon* / κύμινο�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle lui aussi d'une exactitude poussée jusque-là : « *vous donnez la dîme de la menthe, de l'aneth et du* kuminon, *et vous avez laissé ce qui pèse le plus dans la* Tōřāh *: le* **mishpāt**, *la compassion et la confiance* » (*Matthieu* 23:23). Il ne leur reproche pas la dîme : il fallait, dit-il, faire l'un sans laisser l'autre.
 
-En hébreu, le cumin s'appelle *kammōn* (*Ésaïe* 28:27), et la Septante, la traduction grecque de la Bible hébraïque, y met *kuminon*. Les deux noms se ressemblent.
+En hébreu, le cumin s'appelle *kammon* (*Ésaïe* 28:27), et la Septante, la traduction grecque de la Bible hébraïque, y met *kuminon*. Les deux noms se ressemblent.
 
 ## D'où nous le savons
 

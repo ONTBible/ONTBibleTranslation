@@ -11,9 +11,9 @@
 
 Celui qui est (*gennētos* / γεννητός) a été mis au monde. Les Grecs l'emploient parfois pour dire « mortel » : qui est né mourra.
 
-Il paraît deux fois, dans une même parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *parmi les* gennētois *de* **nāshīm**, *il ne s'en est pas levé de plus grand que* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (*Matthieu* 11:11). *Luc* 7:28 la donne avec un ordre des mots un peu différent.
+Il paraît deux fois, dans une même parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *parmi les* gennētois *de* **nāshīm**, *il ne s'en est pas levé de plus grand que* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] […] » (*Matthieu* 11:11). *Luc* 7:28 la donne presque dans les mêmes mots.
 
-« Né d'une **ʾishshāh** » est ==une manière hébraïque de dire « un être humain »==. Elle vient de *Job* 14:1 : « **ʾādām** *yəlūd* **ʾishshāh** *qətsař yāmīm* », l'**ʾādām** né d'une **ʾishshāh**, court de jours. La Septante, la traduction grecque de la Bible hébraïque, y met déjà *gennētos*.
+« Né d'une **ʾishshāh** » est ==une manière hébraïque de dire « un être humain »==. On la lit dans *Job* 14:1 : « **ʾādām** *yəlūd* **ʾishshāh** *qətsař yāmīm* », l'**ʾādām** né d'une **ʾishshāh**, court de jours. La Septante, la traduction grecque de la Bible hébraïque, y met déjà *gennētos*.
 
 La phrase de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] continue pourtant : « *mais le plus petit dans le règne du* **shāmayim** *est plus grand que lui* ».
 

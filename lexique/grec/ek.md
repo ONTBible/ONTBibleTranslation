@@ -14,7 +14,7 @@ Il est partout : 913 emplois, dont 165 chez *Jean*. Le français le rend le plus
 
 ### D'où l'on vient
 
-Ce dont on sort, c'est aussi ce dont on est né. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] a ses fils « ek [[Tamar-belle-fille-de-Yehudah|Tāmāř]] » (*Matthieu* 1:3). [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] est « ek *des filles* d'[[ʾAharon|ʾAhăřon]] » (*Luc* 1:5). Le mot dit alors la mère, la lignée, la ville.
+Ce dont on sort, c'est aussi ce dont on est né. [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] a deux fils « ek [[Tamar-belle-fille-de-Yehudah|Tāmāř]] » (*Matthieu* 1:3). [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] est « ek *des filles* d'[[ʾAharon|ʾAhăřon]] » (*Luc* 1:5). Le mot dit alors la mère, la lignée, la ville.
 
 Il dit aussi l'autorité qui est derrière un acte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande d'où venait la **təvīlāh** de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « ex *du* **shāmayim** *ou* ex *des hommes ?* » (*Matthieu* 21:25).
 

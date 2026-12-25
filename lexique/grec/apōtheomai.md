@@ -10,7 +10,7 @@
 
 ### Loin de soi
 
-Deux frères se battent, et [[Mosheh|Moshèh]] s'interpose. Celui qui faisait tort à l'autre « *le repoussa en disant : Qui t'a établi chef et juge sur nous ?* » (*Actes* 7:27). Le verbe est (*apōtheomai* / ἀπωθέομαι) : pousser loin de soi, comme on écarte une pierre ou comme on chasse quelqu'un de la maison.
+Des hommes se battent, et [[Mosheh|Moshèh]] veut les réconcilier : ils sont frères. Celui qui faisait tort à l'autre « *le repoussa en disant : Qui t'a établi chef et juge sur nous ?* » (*Actes* 7:27). Le verbe est (*apōtheomai* / ἀπωθέομαι) : pousser loin de soi, comme on écarte une pierre ou comme on chasse quelqu'un de la maison.
 
 [[Stefanos]], qui raconte la scène, reprend le mot douze versets plus loin. Cette fois, ce sont les pères au désert qui repoussent [[Mosheh|Moshèh]] (*Actes* 7:39).
 

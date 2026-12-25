@@ -18,13 +18,13 @@ Dans la langue familière, les Grecs l'ont dit aussi des coups, un peu comme nou
 
 On bat des serviteurs. Dans la parabole de la vigne, les vignerons saisissent ceux que le maître envoie : « *l'un, ils le* edeiran, *l'autre, ils le tuèrent* » (*Matthieu* 21:35).
 
-On bat aussi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un garde vient de le gifler devant le **kohén gādōl**. Il lui demande : « *Si j'ai mal parlé, montre ce qui est mal. Mais si j'ai bien parlé, pourquoi me* dereis*-tu ?* » (*Jean* 18:23).
+On bat aussi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un garde vient de le gifler devant le **kohén gādōl**. Il lui demande : « *Si j'ai mal parlé, témoigne de ce qui est mal. Mais si j'ai bien parlé, pourquoi me* dereis*-tu ?* » (*Jean* 18:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] a connu les deux côtés. Il rappelle qu'il emprisonnait et battait, de synagogue en synagogue, ceux qui faisaient confiance au Seigneur (*Actes* 22:19). À [[Filippoi]], c'est lui qu'on a battu en public, sans jugement (*Actes* 16:37).
 
 ### Frapper l'air
 
-Une fois, l'image vient du pugilat : « *je boxe, non comme quelqu'un qui* derōn *l'air* » (*1 Corinthiens* 9:26). Les Grecs avaient une expression faite des mêmes mots pour dire une peine perdue.
+Une fois, l'image vient du pugilat : « *je boxe, non comme quelqu'un qui* derōn *l'air* » (*1 Corinthiens* 9:26). Battre l'air, c'est se donner de la peine pour rien.
 
 ## D'où nous le savons
 

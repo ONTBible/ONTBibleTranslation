@@ -10,7 +10,7 @@
 
 Des gens parlent beaucoup, et rien n'en sort. La (*mataiologia* / ματαιολογία) réunit *mataios*, « vain, sans effet », et la famille de *legō*, « dire ».
 
-Une lettre à [[Timoteos|Timotheos]] vient de nommer le but : l'amour, qui sort d'un **lév** pur, d'une bonne conscience et d'une confiance sans masque. Certains ont manqué cela et « *se sont détournés vers la* mataiologia » (*1 Timothée* 1:6). Ils veulent enseigner la *Tōřāh*, dit la suite, et ne comprennent « *ni ce qu'ils disent, ni ce qu'ils affirment* » (*1 Timothée* 1:7). ==Le sujet est grave, et la parole tourne à vide.==
+Une lettre à [[Timoteos|Timotheos]] vient de nommer le but : l'amour, qui sort d'un **lév** pur, d'une bonne conscience et d'une confiance sans masque. Certains ont manqué cela et « *se sont détournés vers la* mataiologia » (*1 Timothée* 1:6). Ils veulent enseigner la *Tōřāh*, dit la suite, et ne comprennent « *ni ce qu'ils disent, ni les choses sur lesquelles ils affirment* » (*1 Timothée* 1:7).
 
 ## D'où nous le savons
 

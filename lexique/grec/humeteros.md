@@ -15,7 +15,7 @@
 
 (*humeteros* / ὑμέτερος) veut dire « votre », « le vôtre ». Le grec a une façon plus courante de le dire : *humōn*, « de vous ». ==Choisir *humeteros*, c'est appuyer.== Le mot vient d'*humeis*, « vous ».
 
-L'insistance se voit quand deux personnes sont mises face à face. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à ses frères : « *Mon moment à moi n'est pas encore là, mais votre moment,* l'humeteros, *est toujours prêt* » (*Jean* 7:6). Les yeux levés vers ses disciples, il dit aux pauvres : « humetera *est le règne* d'**ʾĔlohīm** » (*Luc* 6:20). Le mot est mis en tête.
+L'insistance se voit quand deux personnes sont mises face à face. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à ses frères : « *Mon moment n'est pas encore là, mais le moment* humeteros *est toujours prêt* » (*Jean* 7:6). Les yeux levés vers ses disciples, il dit : « *Heureux les pauvres, car* humetera *est le règne* d'**ʾĔlohīm** » (*Luc* 6:20). Le mot passe avant le verbe.
 
 ### Ce qui est à autrui, ce qui est à vous
 

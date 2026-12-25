@@ -30,7 +30,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, *aiteō* rend t
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] regarde l'autre côté. « *Vous demandez et vous ne recevez pas, parce que vous demandez mal, pour dépenser dans vos plaisirs* » (*Jacques* 4:3).
 
-On demande aussi entre gens qui ne se fréquentent pas. Au puits, une femme de [[Shomron|Shoməřōn]] s'étonne qu'un *Yəhūdī* lui demande à boire (*Jean* 4:9). C'est par cette demande que la conversation commence.
+On demande aussi entre gens qui ne se fréquentent pas. Au puits, une femme de [[Shomron|Shoməřōn]] s'étonne qu'un [[Ioudaioi|Yəhūdī]] lui demande à boire (*Jean* 4:9). C'est par cette demande que la conversation commence.
 
 ## D'où nous le savons
 

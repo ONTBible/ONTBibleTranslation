@@ -10,7 +10,7 @@
 
 Quelqu'un déclare une chose et la soutient : c'est (*faskō* / φάσκω). Le verbe est de la famille de *fēmi*, « dire ». Dans ses trois emplois, celui qui raconte ==ne se porte pas garant== de ce qui est affirmé.
 
-Au procès de [[Shaʾul-de-Tarsos|Shāʾūl]], les Yəhūdīm appuient l'accusation, « faskontes *qu'il en était ainsi* » (*Actes* 24:9).
+Au procès de [[Shaʾul-de-Tarsos|Shāʾūl]], les [[Ioudaioi|Yəhūdīm]] appuient l'accusation, « faskontes *qu'il en était ainsi* » (*Actes* 24:9).
 
 Plus tard, [[Festos|Fēstos]] résume l'affaire à [[Agrippas]]. Il est question, dit-il, « *d'un certain* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *mort, que* [[Shaʾul-de-Tarsos|Shāʾūl]] efasken *vivant* » (*Actes* 25:19). Le gouverneur rapporte la chose de loin, sans se prononcer.
 

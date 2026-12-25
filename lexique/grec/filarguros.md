@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-« *Vous ne pouvez pas servir* **ʾĔlohīm** *et* Mamōnas », vient de dire [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 16:13). Mamōnas, c'est la richesse, nommée comme un maître. Des auditeurs réagissent : « *Les* Pəřūshīm, *qui étaient* filarguroi, *entendaient tout cela, et ils se moquaient de lui* » (*Luc* 16:14).
+« *Vous ne pouvez pas servir* **ʾĔlohīm** *et* Mamōnas », vient de dire [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 16:13). Mamōnas, c'est la richesse, nommée comme un maître. Des auditeurs réagissent : « *Les* [[Farisaioi|Pəřūshīm]], *qui étaient* filarguroi, *entendaient tout cela, et ils se moquaient de lui* » (*Luc* 16:14).
 
 Est (*filarguros* / φιλάργυρος) celui qui aime l'argent, *arguros*. « Avare » n'en rend qu'une moitié : l'avare garde, le *filarguros* peut aussi courir après ce qu'il n'a pas. Le mot ne dit pas combien il possède.
 

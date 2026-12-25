@@ -18,7 +18,7 @@ Un verset dit seulement « *des choses cachées depuis la* katabolēs » (*Mat
 
 ### La semence
 
-Reste une phrase discutée : par confiance, [[Sarah|Sāřāh]] reçut la force « *pour la* katabolēn *de la* **zèřaʿ** », de la semence (*Hébreux* 11:11). En grec, l'expression se dit surtout de l'homme qui engendre. Des traductions comprennent pourtant qu'elle put concevoir.
+Reste une phrase discutée, où quelqu'un reçoit par confiance la force « *pour la* katabolēn *de la* **zèřaʿ** », de la semence (*Hébreux* 11:11). En grec, l'expression se dit de l'homme qui engendre. On peut lire que [[ʾAvraham|ʾAvřāhām]] reçut cette force, avec [[Sarah|Sāřāh]]. D'autres font de [[Sarah|Sāřāh]] le sujet, et comprennent qu'elle put concevoir. Les deux lectures ne diffèrent en grec que par la finale de deux mots.
 
 ## D'où nous le savons
 

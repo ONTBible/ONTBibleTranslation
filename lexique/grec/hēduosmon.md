@@ -13,7 +13,7 @@
 
 Le nom de cette plante parle de son parfum : *hēdus*, « doux, agréable », et *osmē*, « l'odeur ». L'(*hēduosmon* / ἡδύοσμον), « la bonne-odeur », c'est ==la menthe==. Le grec avait un autre nom pour elle, *minthē*, tout proche du nôtre.
 
-Elle ne paraît que dans un reproche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], rapporté par deux livres. Des *Pəřūshīm* mettent à part la dîme, le dixième, jusque sur les herbes : « l'hēduosmon, *l'aneth et le cumin* » (*Matthieu* 23:23). Chez *Luc*, la liste change : « l'hēduosmon, *la rue et tout légume* » (*Luc* 11:42). La menthe vient en tête des deux.
+Elle ne paraît que dans un reproche de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], rapporté par deux livres. Des scribes et des [[Farisaioi|Pəřūshīm]] mettent à part la dîme, le dixième, jusque sur les herbes : « l'hēduosmon, *l'aneth et le cumin* » (*Matthieu* 23:23). Chez *Luc*, la liste change : « l'hēduosmon, *la rue et tout légume* » (*Luc* 11:42). La menthe vient en tête des deux.
 
 En face, *Matthieu* met ce qui pèse le plus lourd dans la *Tōřāh* : le jugement, la compassion et la confiance. La dîme de la menthe n'est pas condamnée pour autant : « *il fallait faire ceci, sans laisser cela* ».
 

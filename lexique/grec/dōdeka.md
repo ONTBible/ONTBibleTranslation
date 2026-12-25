@@ -14,7 +14,7 @@ C'est d'abord un nombre ordinaire. Une femme perd son sang depuis douze ans (*Ma
 
 ### Les fils de Yaʿăqov
 
-En hébreu, douze est ==le compte d'un peuple entier==. « *Tous ceux-là sont les tribus* d'[[Yisraʾel|Yisřāʾél]], *douze* » (*Genèse* 49:28). Au pied de la montagne, [[Mosheh|Moshèh]] dresse douze pierres pour ces douze tribus (*Exode* 24:4).
+Dans la *Tōřāh*, douze est ==le compte des tribus==. « *Tous ceux-là sont les tribus* d'[[Yisraʾel|Yisřāʾél]], *douze* » (*Genèse* 49:28). Au pied de la montagne, [[Mosheh|Moshèh]] dresse douze pierres pour ces douze tribus (*Exode* 24:4).
 
 Des siècles plus tard, [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] adresse encore sa lettre « *aux* dōdeka *tribus qui sont dans la dispersion* » (*Jacques* 1:1).
 

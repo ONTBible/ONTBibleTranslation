@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Une porte, une lance, une statue : dès qu'une chose est faite de cuivre ou de bronze, elle est (*khalkous* / χαλκοῦς). C'est l'adjectif tiré de *khalkos*. Les Grecs disaient ainsi « un Zeus *khalkous* » pour une statue du dieu.
+Un seuil, une lance, une statue : dès qu'une chose est faite de cuivre ou de bronze, elle est (*khalkous* / χαλκοῦς). C'est l'adjectif tiré de *khalkos*. Les Grecs disaient ainsi « un [[Zeus]] *khalkous* » pour une statue du dieu.
 
-La Septante, la traduction grecque de la Bible hébraïque, y met surtout *nəḥoshèth*, le nom du métal : l'hébreu dit « l'autel du bronze » (*1 Rois* 8:64), là où le grec aime mieux un adjectif.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout là où l'hébreu a le nom du métal, (*nəḥoshèth* / נְחֹשֶׁת | *khalkous* / χαλκοῦς) : 52 emplois sur 62. L'hébreu dit « l'autel du bronze » (*1 Rois* 8:64) ; le grec a un adjectif.
 
 Le seul emploi ici vise justement des statues. Les survivants des fléaux ne renoncent pas à se prosterner devant « *les idoles d'or, d'argent,* khalka, *de pierre et de bois, qui ne peuvent ni voir, ni entendre, ni marcher* » (*Apocalypse* 9:20).
 

@@ -12,7 +12,7 @@ Ce qui est au *dēmos*, au peuple : la terre de l'État, les bains ouverts à to
 
 Une seule fois, il qualifie un lieu : on met les **shəlīḥīm** « *dans une garde* dēmosia » (*Actes* 5:18), la prison publique.
 
-Les trois autres fois, la forme *dēmosia* veut dire « en public ». [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour refuser un départ discret : « *Ils nous ont battus* dēmosia, *sans jugement* […], *et maintenant c'est en cachette qu'ils nous font sortir ?* » (*Actes* 16:37). ==L'affront a été public ; il veut que la sortie le soit.==
+Les trois autres fois, la forme *dēmosia* veut dire « en public ». [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour refuser un départ discret : « *Ils nous ont battus* dēmosia, *sans jugement* […], *et maintenant c'est en cachette qu'ils nous font sortir ?* » (*Actes* 16:37). Il exige que les magistrats viennent eux-mêmes les faire sortir.
 
 Aux anciens d'[[Efesos]], il rappelle qu'il les a enseignés « dēmosia *et dans les maisons* » (*Actes* 20:20). Et c'est *dēmosia* qu'[[Apollos|Apollōs]] débat en [[Akhaia]], les Écritures à l'appui (*Actes* 18:28).
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Se rengorger, parler haut de ce qu'on est ou de ce qu'on va faire : (*aukheō* / αὐχέω). Le mot peut dire aussi une assurance tranquille, celle de qui déclare que la chose arrivera.
+Se rengorger, parler haut de ce qu'on est ou de ce qu'on va faire : (*aukheō* / αὐχέω). Le mot peut dire aussi une assurance fière, celle de qui déclare que la chose arrivera.
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] vient de parler des grands bateaux qu'un tout petit gouvernail dirige. « *De même la langue est un petit membre, et elle* aukhei *de grandes choses* » (*Jacques* 3:5). Le verset oppose la taille et la prétention.
 

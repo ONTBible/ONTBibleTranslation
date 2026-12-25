@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Le chargement d'un âne, la cargaison d'un navire, le charbon qu'un homme rapporte : le (*fortion* / φορτίον) est ce qu'on a à porter. Les Grecs l'ont dit aussi de l'enfant dans le ventre de sa mère.
+La cargaison d'un navire, la récolte, le charbon qu'un homme rapporte : le (*fortion* / φορτίον) est ce qu'on a à porter. Les Grecs l'ont dit aussi de l'enfant dans le ventre de sa mère.
 
-Avant de reprendre la mer, [[Shaʾul-de-Tarsos|Shāʾūl]] avertit que l'on risque de perdre « *non seulement le* fortiou *et le bateau, mais aussi nos* **nèfèsh** » (*Actes* 27:10).
+Avant de reprendre la mer, [[Shaʾul-de-Tarsos|Shāʾūl]] avertit que la traversée apportera une grande perte, « *non seulement du* fortiou *et du bateau, mais aussi de nos* **nèfèsh** » (*Actes* 27:10).
 
 ### Lourd ou léger
 

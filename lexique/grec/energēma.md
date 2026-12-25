@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le verbe *energeō* dit l'action en cours. L'(*energēma* / ἐνέργημα) est ce qu'elle produit : une action faite, un effet que l'on peut constater et compter. Les deux fois où [[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit, dans une même page, il le met au pluriel.
+Le verbe *energeō* dit l'action en cours. L'(*energēma* / ἐνέργημα) est ce qu'elle produit : une action faite, un effet produit. Les deux fois où [[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit, dans une même page, il le met au pluriel.
 
 Il range côte à côte ce qui est donné aux Corinthiens : des dons, des services, des effets. Et chaque fois il ramène le divers à un seul : « *Il y a des répartitions d'*energēmatōn, *mais le même* **ʾĔlohīm**, *celui qui opère tout en tous* » (*1 Corinthiens* 12:6). « Celui qui opère » est, en grec, le verbe de la même famille.
 

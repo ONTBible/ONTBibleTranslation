@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-« Des *Yəhūdīm* », ce qui appartient au peuple juif : c'est tout ce que dit l'adjectif (*Ioudaikos* / Ἰουδαϊκός).
+« Des [[Ioudaioi|Yəhūdīm]] », ce qui appartient au peuple juif : c'est tout ce que dit l'adjectif (*Ioudaikos* / Ἰουδαϊκός).
 
 Il ne sert qu'une fois, dans la lettre à [[Titos]], qui est resté en [[Krete|Krētē]]. Il doit reprendre des gens pour qu'ils ne s'attachent pas « *à des mythes* Ioudaikois *et à des commandements d'hommes* » (*Tite* 1:14). *Muthos*, c'est un récit, une fable. La lettre ne raconte aucun de ces récits. Le mot dit d'où ils viennent, et rien de leur contenu.
 

@@ -15,13 +15,13 @@ Chez Homère, (*hadēs* / ᾅδης) est quelqu'un : le dieu qui règne sur les 
 
 ### Le mot du **shəʾōl**
 
-Quand il a fallu mettre en grec le domaine où descendent les morts, les traducteurs de la Septante ont pris ce mot-là : (**shəʾōl** / שְׁאוֹל | *hadēs* / ᾅδης), 39 fois sur 55 emplois comparés. L'hébreu nomme un lieu, sans dieu qui y règne. ==Le nom grec est resté, le personnage est tombé.==
+Quand il a fallu mettre en grec le domaine où descendent les morts, les traducteurs de la Septante ont pris ce mot-là : (**shəʾōl** / שְׁאוֹל | *hadēs* / ᾅδης), 39 fois sur 55 emplois comparés. L'hébreu nomme un lieu, non un dieu. ==Le nom grec est resté, le personnage est tombé.==
 
-« Enfer » rend mal ce mot. Dans le psaume que [[Kefaʾ|Kéfāʾ]] cite, celui qui parle compte bien n'y être pas laissé : « *tu n'abandonneras pas mon* **nèfèsh** *au* hadēs » (*Actes* 2:27). L'hébreu y a bien **shəʾōl** (*Psaumes* 16:10).
+« Enfer » rend mal ce mot. Dans le psaume que [[Kefaʾ|Kéfāʾ]] cite, celui qui parle compte bien n'y être pas laissé : « *tu n'abandonneras pas mon* **nèfèsh** *au* hadēn » (*Actes* 2:27). L'hébreu y a bien **shəʾōl** (*Psaumes* 16:10).
 
 ### En bas, avec des portes
 
-On y descend. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Kefar-Naḥum|Kəfař-Naḥūm]] : « *jusqu'au* hadēs *tu descendras* » (*Matthieu* 11:23), à l'opposé du **shāmayim**. Il a des portes (*Matthieu* 16:18) et des clés, que tient celui qui a été mort et qui vit (*Apocalypse* 1:18).
+On y descend. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Kefar-Naḥum|Kəfař-Naḥūm]] : « *jusqu'au* hadou *tu descendras* » (*Matthieu* 11:23), à l'opposé du **shāmayim**. Il a des portes (*Matthieu* 16:18) et des clés, que tient celui qui a été mort et qui vit (*Apocalypse* 1:18).
 
 Un récit y montre un riche dans les tourments, qui voit [[ʾAvraham|ʾAvřāhām]] de loin (*Luc* 16:23). L'*Apocalypse* en refait presque un personnage : il suit la mort (6:8), rend ses morts, puis il est jeté avec elle dans l'étang de feu (20:13-14).
 

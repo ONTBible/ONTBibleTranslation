@@ -19,7 +19,7 @@ Une forme fréquente, *hestēka*, porte les deux ensemble : je me suis levé, et
 
 La Septante, la traduction grecque de la Bible hébraïque, prend *histēmi* 294 fois sur 453 pour (*ʿāmad* / עָמַד | *histēmi* / ἵστημι), se tenir debout. Bien plus rarement, 62 fois, c'est (*qūm* / קוּם | *histēmi* / ἵστημι), se lever.
 
-*ʿĀmad* dit aussi un service. [[ʾEliyyahu|ʾÉliyyāhū]] jure par « **YHWH** […] *devant qui je me tiens* » (*1 Rois* 17:1). Les fils de [[Lewi-fils-de-Yaʿaqov|Léwī]] sont mis à part « *pour se tenir devant* **YHWH** *pour le servir* » (*Deutéronome* 10:8). Quand [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] voit « *un* **malʾākh** *du Seigneur debout à droite de l'autel de l'encens* » (*Luc* 1:11), c'est cette posture-là, dans le lieu du service.
+*ʿĀmad* dit aussi un service. [[ʾEliyyahu|ʾÉliyyāhū]] jure par « **YHWH** […] *devant qui je me tiens* » (*1 Rois* 17:1). Les fils de [[Lewi-fils-de-Yaʿaqov|Léwī]] sont mis à part « *pour se tenir devant* **YHWH** *pour le servir* » (*Deutéronome* 10:8). Quand [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] voit « *un* **malʾākh** *du Seigneur debout à droite de l'autel de l'encens* » (*Luc* 1:11), on peut y reconnaître cette posture, dans le lieu du service.
 
 ### Tenir, ne pas tomber
 
@@ -29,7 +29,7 @@ Il le dit aussi de la *Tōřāh*. Est-ce que nous l'annulons par la confiance ? 
 
 ### Trente pièces
 
-Pour peser, on place le métal sur la balance, et le même verbe sert. Les chefs des **kohănīm** traitent avec [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] : « *ils lui* estēsan *trente pièces d'argent* » (*Matthieu* 26:15). On peut comprendre « ils lui pesèrent ». Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], l'hébreu dit bien : « *ils pesèrent mon salaire, trente d'argent* » (*Zacharie* 11:12).
+Pour peser, on place le métal sur la balance, et le même verbe sert. Les chefs des **kohănīm** traitent avec [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] : « *ils lui* estēsan *trente pièces d'argent* » (*Matthieu* 26:15). On peut comprendre « ils lui pesèrent », ou « ils lui fixèrent ». Chez [[Zekharyah-le-naviʾ|Zəkhařyāh]], l'hébreu dit bien : « *ils pesèrent mon salaire, trente d'argent* » (*Zacharie* 11:12).
 
 ## D'où nous le savons
 

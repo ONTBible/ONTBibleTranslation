@@ -11,7 +11,7 @@
 
 Accueillir quelqu'un (*filofronōs* / φιλοφρόνως), c'est le recevoir en ami. Les Grecs joignent volontiers cet adverbe aux verbes « saluer » et « recevoir ».
 
-Sur l'île de [[Melite|Melitē]], après le naufrage, le premier personnage du lieu possède des terres. Il s'appelle [[Poplios]]. « *Il nous accueillit et nous logea trois jours* filofronōs » (*Actes* 28:7). Un peu plus haut, les gens de l'île avaient allumé un feu pour les rescapés. Ici, l'accueil a un toit et dure trois jours. Le père de [[Poplios]] est alors au lit avec la fièvre, et [[Shaʾul-de-Tarsos|Shāʾūl]] le guérit (28:8).
+Sur l'île de [[Melite|Melitē]], après le naufrage, le premier personnage du lieu possède des terres. Il s'appelle [[Poplios]]. « *Il nous accueillit et nous logea trois jours* filofronōs » (*Actes* 28:7). Un peu plus haut, les gens de l'île avaient allumé un feu pour les rescapés. Le père de [[Poplios]] est alors au lit avec la fièvre, et [[Shaʾul-de-Tarsos|Shāʾūl]] le guérit (28:8).
 
 ## D'où nous le savons
 

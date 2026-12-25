@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-À [[Yafo|Yāfō]] vit une femme, [[Tavitaʾ|Tavīthāʾ]], que l'on appelle en grec Dorkas. Les *Actes* la présentent d'un mot : (*mathētria* / μαθήτρια), une disciple (*Actes* 9:36). C'est le féminin de *mathētēs*, « celui qui apprend », et il ne paraît nulle part ailleurs dans ces textes.
+À [[Yafo|Yāfō]] vit une femme, [[Tavitaʾ|Tavīthāʾ]], dont le nom se traduit en grec [[Tavitaʾ|Dorkas]]. Les *Actes* la présentent d'un mot : (*mathētria* / μαθήτρια), une disciple (*Actes* 9:36). C'est le féminin de *mathētēs*, « celui qui apprend », et il ne paraît nulle part ailleurs dans ces textes.
 
 Le verset la dit « *pleine de bonnes œuvres et des dons qu'elle faisait* ». Quand elle meurt, les veuves en pleurs montrent à [[Kefaʾ|Kéfāʾ]] les tuniques et les manteaux qu'elle faisait lorsqu'elle était avec elles (*Actes* 9:39).
 

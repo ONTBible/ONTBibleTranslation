@@ -15,11 +15,11 @@ Celui qui se montre au-dessus des autres : c'est ainsi qu'on explique d'ordinair
 
 ### Un proverbe cité deux fois
 
-« **ʾĔlohīm** *s'oppose aux* huperēfanoi, *mais aux humbles il donne faveur* » (*Jacques* 4:6). [[Kefaʾ|Kéfāʾ]] cite la même phrase (*1 Pierre* 5:5). Elle vient de *Proverbes* 3:34, dans sa forme grecque. L'hébreu y parle des moqueurs (*léts* / לֵץ | *huperēfanos* / ὑπερήφανος) : ==de ceux qui se moquent, lui se moque==. Le grec a remplacé la moquerie par la hauteur.
+« **ʾĔlohīm** *s'oppose aux* huperēfanois, *mais aux humbles il donne faveur* » (*Jacques* 4:6). [[Kefaʾ|Kéfāʾ]] cite la même phrase (*1 Pierre* 5:5). Elle vient de *Proverbes* 3:34, dans sa forme grecque. L'hébreu y parle des moqueurs (*léts* / לֵץ | *huperēfanos* / ὑπερήφανος) : ==de ceux qui se moquent, lui se moque==. Le grec a remplacé la moquerie par la hauteur.
 
 ### Dispersés
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] le chante aussi : « *il a dispersé des* huperēfanoi *par la pensée de leur* **lév** » (*Luc* 1:51). La hauteur est logée au-dedans, là où l'on décide.
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] emploie aussi le mot : « *il a dispersé des* huperēfanous *par la pensée de leur* **lév** » (*Luc* 1:51). La hauteur est logée au-dedans, là où l'on décide.
 
 ## D'où nous le savons
 

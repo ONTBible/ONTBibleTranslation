@@ -11,7 +11,7 @@
 
 L'adverbe (*gnēsiōs* / γνησίως) dit qu'une chose est faite pour de bon, sans contrefaçon. Il vient de *gnēsios*, « né dans le mariage », donc « légitime », puis « authentique ». En grec, on peut supporter une épreuve *gnēsiōs*, noblement, ou vivre avec quelqu'un *gnēsiōs*, selon la loi.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] veut envoyer [[Timoteos|Timotheos]] à [[Filippoi]]. Il explique pourquoi lui : « *Je n'ai personne d'égal à lui, qui se souciera* gnēsiōs *de ce qui vous concerne* » (*Philippiens* 2:20). Une autre lettre appelle ce même [[Timoteos|Timotheos]] un enfant *gnēsios* (*1 Timothée* 1:2).
+[[Shaʾul-de-Tarsos|Shāʾūl]] veut envoyer [[Timoteos|Timotheos]] à [[Filippoi]]. Il explique pourquoi lui : « *Je n'ai personne d'une* **nèfèsh** *égale, qui se souciera* gnēsiōs *de ce qui vous concerne* » (*Philippiens* 2:20). Une autre lettre appelle ce même [[Timoteos|Timotheos]] un enfant *gnēsios* (*1 Timothée* 1:2).
 
 ## D'où nous le savons
 

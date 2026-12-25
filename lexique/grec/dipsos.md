@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-La soif, celle du corps : (*dipsos* / δίψος). La Septante, la traduction grecque de la Bible hébraïque, y a mis huit fois sur dix le mot (*tsāmāʾ* / צָמָא | *dipsos* / δίψος), la soif.
+La soif, celle du corps : (*dipsos* / δίψος). Dans la Septante, la traduction grecque de la Bible hébraïque, huit emplois sur dix répondent à (*tsāmāʾ* / צָמָא | *dipsos* / δίψος), la soif aussi.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] compte ce que sa route lui a coûté : le travail et la peine, les veilles, « *la faim et le* dipsei, *les jeûnes, souvent, le froid et la nudité* » (*2 Corinthiens* 11:27). La faim, la soif et la nudité se suivaient déjà dans *Deutéronome* 28:48, parmi les malheurs d'un peuple livré à ses ennemis.
 

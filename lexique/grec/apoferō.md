@@ -12,9 +12,9 @@ Un vent pousse un bateau hors de sa route. Une maladie prend quelqu'un. On rappo
 
 Ce qu'on emporte peut être une chose. [[Shaʾul-de-Tarsos|Shāʾūl]] enverra des hommes choisis « apenenkein *votre faveur à* [[Yerushalayim|Yəřūshālayim]] » (*1 Corinthiens* 16:3) ; cette faveur, c'est l'argent mis de côté.
 
-Ce peut être une personne. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lié, est emmené et livré à [[Pilatos]] (*Marc* 15:1). Dans une parabole, un pauvre meurt, et il est « *emporté par les* **malʾākhīm** *dans le sein* d'[[ʾAvraham|ʾAvřāhām]] » (*Luc* 16:22). Du riche, la même phrase dit seulement qu'il mourut et fut enseveli.
+Ce peut être une personne. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lié, est emmené et livré à [[Pilatos]] (*Marc* 15:1). Dans un récit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un pauvre meurt, et il est « *emporté par les* **malʾākhīm** *dans le sein* d'[[ʾAvraham|ʾAvřāhām]] » (*Luc* 16:22). Du riche, la même phrase dit seulement qu'il mourut et fut enseveli.
 
-Dans* l'Apocalypse*, un **malʾākh** emporte ainsi celui qui voit, « *en* **řūaḥ** », une fois vers un désert (17:3), une fois sur une grande et haute montagne (21:10).
+Dans l'*Apocalypse*, un **malʾākh** emporte ainsi celui qui voit, « *en* **řūaḥ** », une fois vers un désert (17:3), une fois sur une grande et haute montagne (21:10).
 
 ## D'où nous le savons
 

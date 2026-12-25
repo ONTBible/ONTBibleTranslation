@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Deux marcheurs arrivent à leur village avec un inconnu. Ils le pressent : « *Reste avec nous, car on va vers l'*hespera, *et le jour a déjà décliné* » (*Luc* 24:29). L'(*hespera* / ἑσπέρα) est le soir. Les Grecs disaient aussi *hespera* pour l'occident, le côté où le soleil descend.
+Deux disciples approchent du village où ils vont. Un inconnu marche avec eux, et ils le pressent : « *Reste avec nous, car on va vers l'*hespera, *et le jour a déjà décliné* » (*Luc* 24:29). L'(*hespera* / ἑσπέρα) est le soir. Les Grecs disaient aussi *hespera* pour l'occident, le côté où le soleil descend.
 
-Le soir arrête les affaires. [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sont gardés jusqu'au lendemain, « *car c'était déjà l'*hespera » (*Actes* 4:3). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, parle à ses visiteurs « *depuis le matin jusqu'à l'*hespera » (*Actes* 28:23).
+[[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] sont gardés jusqu'au lendemain, « *car c'était déjà l'*hespera » (*Actes* 4:3). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, parle à ses visiteurs « *depuis le matin jusqu'à l'*hespera » (*Actes* 28:23).
 
 ### Le soir qui vient en premier
 

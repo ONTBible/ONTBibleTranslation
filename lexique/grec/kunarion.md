@@ -14,7 +14,7 @@ Un petit chien, ou un chiot : le (*kunarion* / κυνάριον). Le mot est un
 
 Une femme étrangère supplie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour sa fille. Il répond : « *Il n'est pas bon de prendre le pain des enfants et de le jeter aux* kunariois » (*Matthieu* 15:26). La réponse est rude. Le diminutif l'adoucit-il ? On en discute.
 
-La femme garde le mot et le retourne. Chez Marc, ces chiens-là sont dans la maison : « *Seigneur, même les* kunaria, *sous la table, mangent des miettes des petits enfants* » (*Marc* 7:28). Chez Matthieu, les miettes tombent « *de la table de leurs maîtres* » (*Matthieu* 15:27). Dans les deux récits, elle obtient ce qu'elle demande.
+La femme garde le mot et le retourne. Chez Marc, elle répond : « *Seigneur, même les* kunaria, *sous la table, mangent des miettes des petits enfants* » (*Marc* 7:28). Chez Matthieu, les miettes tombent « *de la table de leurs maîtres* » (*Matthieu* 15:27). Dans les deux récits, elle obtient ce qu'elle demande.
 
 ## D'où nous le savons
 

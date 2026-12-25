@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, s'en sert presque to
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite l'Écriture : l'être humain vivra « *de toute parole* ekporeuomenō *par la bouche* d'**ʾĔlohīm** » (*Matthieu* 4:4). *Deutéronome* 8:3 dit en hébreu *mōtsāʾ*, un nom tiré de *yātsāʾ* : « ce qui sort » de la bouche de **YHWH**.
 
-De la bouche humaine, il sort de tout. « *Ce qui* ekporeuetai *de l'homme, voilà ce qui rend l'homme impur* » (*Marc* 7:20). La lettre aux Éphésiens demande qu'aucune parole pourrie n'en sorte (*Éphésiens* 4:29).
+La lettre aux Éphésiens demande qu'aucune parole pourrie ne sorte de la bouche (*Éphésiens* 4:29). Chez *Marc*, ce qui sort vient de plus loin que la bouche : « *ce qui est* ekporeuomenon *de l'homme, voilà ce qui rend l'homme impur* » (*Marc* 7:20). Le verset suivant nomme le **lév**, d'où sortent les mauvais desseins, les vols, les meurtres.
 
 ### Une source
 

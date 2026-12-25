@@ -17,7 +17,7 @@ Huit des neuf emplois tiennent dans un seul verset. [[Shaʾul-de-Tarsos|Shāʾū
 
 La liste mêle les lieux et les gens.
 
-Le neuvième emploi est dans une autre liste. Qu'est-ce qui nous séparera de l'amour de l'Oint ? « *la détresse, ou l'angoisse, ou la persécution, ou la faim, ou la nudité, ou le* kindunos, *ou l'épée ?* » (*Romains* 8:35).
+Le neuvième emploi est dans une autre liste. Qui nous séparera de l'amour de l'Oint ? « *la détresse, ou l'angoisse, ou la persécution, ou la faim, ou la nudité, ou le* kindunos, *ou l'épée ?* » (*Romains* 8:35).
 
 ## D'où nous le savons
 

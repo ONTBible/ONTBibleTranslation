@@ -13,13 +13,13 @@
 
 [[Martaʾ|Māřthāʾ]] apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive. Elle n'attend pas qu'il soit à la maison : « *elle* hupēntēsen *à lui ; mais* [[Miryam-de-Beit-Anyah|Miřyām]] *restait assise dans la maison* » (*Jean* 11:20). Le verbe (*hupantaō* / ὑπαντάω) veut dire aller à la rencontre de quelqu'un, ou se trouver face à lui.
 
-Le français doit choisir entre « rencontrer », qui peut arriver par hasard, et « aller au-devant », qui est voulu. ==Le verbe grec couvre les deux.== Des esclaves descendent vers leur maître pour lui annoncer que son enfant vit (*Jean* 4:51) : ils viennent pour lui. Une servante croise [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons sur le chemin de la prière (*Actes* 16:16) : rien ne dit qu'elle les cherchait.
+Le français doit choisir entre « rencontrer », qui peut arriver par hasard, et « aller au-devant », qui est voulu. ==Le verbe grec couvre les deux.== Un père descend vers sa maison ; ses esclaves le rejoignent et lui annoncent que son enfant vit (*Jean* 4:51) : ils viennent pour lui. Une servante croise [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons sur le chemin de la prière (*Actes* 16:16) : rien ne dit qu'elle les cherchait.
 
 ### En ami ou en armes
 
 La rencontre peut être une bataille. Un roi se demande s'il est capable, « *avec dix mille,* d'hupantēsai *à celui qui vient contre lui avec vingt mille* » (*Luc* 14:31).
 
-Elle peut aussi faire peur. À peine [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] descendu de la barque, « hupēntēsen *à lui, sortant des tombeaux, un homme avec une* **řūaḥ** *impure* » (*Marc* 5:2).
+Elle peut aussi être soudaine. À peine [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] descendu de la barque, « hupēntēsen *à lui, venant des tombeaux, un homme avec une* **řūaḥ** *impure* » (*Marc* 5:2).
 
 ### Celui qu'on n'attendait pas
 

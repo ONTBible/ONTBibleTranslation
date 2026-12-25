@@ -11,7 +11,7 @@
 
 Un travail est commencé, et il reste des choses de travers ou inachevées. (*epidiorthoō* / ἐπιδιορθόω), c'est les remettre d'aplomb, en plus de ce qui est déjà fait. On y reconnaît *orthos*, « droit ».
 
-[[Titos]] a été laissé en [[Krete|Krētē]], et la lettre lui rappelle pourquoi : « *afin que tu* epidiorthōsēi *ce qui reste, et que tu établisses des anciens dans chaque ville* » (*Tite* 1:5).
+[[Titos]] a été laissé en [[Krete|Krētē]], et la lettre lui rappelle pourquoi : « *afin que tu* epidiorthōsē *ce qui reste, et que tu établisses des anciens dans chaque ville* » (*Tite* 1:5).
 
 ## D'où nous le savons
 

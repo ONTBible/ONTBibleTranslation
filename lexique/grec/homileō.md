@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Être avec les gens, les fréquenter, et donc parler avec eux : (*homileō* / ὁμιλέω) vient de *homilos*, la foule, la compagnie. En grec, le verbe peut dire l'amitié, les leçons qu'on suit chez un maître, et même deux armées qui se rencontrent. Notre « homélie » est de cette famille, mais le mot grec n'a rien d'une chaire : ==on y parle ensemble==.
+Être avec les gens, les fréquenter, et donc parler avec eux : (*homileō* / ὁμιλέω) vient de *homilos*, la foule, la compagnie. En grec, le verbe peut dire l'amitié, les leçons qu'on suit chez un maître, et même deux armées qui se rencontrent. Notre « homélie » est de cette famille, et le verbe grec peut aussi vouloir dire « s'adresser à quelqu'un ». Chez *Luc* et dans les *Actes*, ==on parle en compagnie==.
 
 Deux disciples marchent vers [[Emmaous]]. « *Pendant qu'ils* homilein *et discutaient,* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *lui-même s'approcha, et il marchait avec eux* » (*Luc* 24:15).
 
-À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] rompt le pain, mange, puis, « homilēsas *longtemps, jusqu'à l'aube* », il s'en va (*Actes* 20:11). Plus tard, il est prisonnier. [[Felix|Fēlix]] le fait venir souvent « *et* homilei *avec lui* » (*Actes* 24:26). Le verset donne la raison de cette assiduité : il espérait de l'argent.
+À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] rompt le pain, mange, puis, « homilēsas *longtemps, jusqu'à l'aube* », il s'en va (*Actes* 20:11). Plus tard, il est prisonnier. [[Felix|Fēlix]] le fait venir souvent « *et* hōmilei *avec lui* » (*Actes* 24:26). Le verset en donne la raison : il espérait aussi que [[Shaʾul-de-Tarsos|Shāʾūl]] lui donnerait de l'argent.
 
 ## D'où nous le savons
 

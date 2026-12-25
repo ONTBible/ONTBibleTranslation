@@ -11,7 +11,7 @@
 
 ### La voie est libre
 
-Des disciples arrachent des épis un jour de shabbat. Des *Pəřūshīm* s'en plaignent à leur maître : ils font « *ce qu'il n'*exestin *pas de faire* » (*Matthieu* 12:2). Le verbe (*exesti(n)* / ἔξεστι(ν)) n'a pas de personne pour sujet, comme notre « il faut ». Il dit que la chose est permise, ou simplement possible. Il est fait d'*ex*, « hors de », et du verbe « être ».
+Des disciples arrachent des épis un jour de shabbat. Des [[Farisaioi|Pəřūshīm]] s'en plaignent à leur maître : ils font « *ce qu'il n'*exestin *pas de faire* » (*Matthieu* 12:2). Le verbe (*exesti(n)* / ἔξεστι(ν)) n'a pas de personne pour sujet, comme notre « il faut ». Il dit que la chose est permise, ou simplement possible. Il est fait d'*ex*, « hors de », et du verbe « être ».
 
 « Il est légal » serait trop étroit. Le mot ne nomme pas la règle. Il dit seulement si l'on peut.
 

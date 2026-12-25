@@ -10,13 +10,13 @@
 
 ### Se souvenir, au bon moment
 
-Tu portes ton présent à l'autel, et là « mnēsthēs *que ton frère a quelque chose contre toi* » (*Matthieu* 5:23). Une chose oubliée revient à l'esprit, et elle change ce qu'on allait faire. C'est (*mimnēskomai* / μιμνῄσκομαι), se souvenir.
+Tu portes ton présent à l'autel, « *et là tu te* mnēsthēs *que ton frère a quelque chose contre toi* » (*Matthieu* 5:23). Une chose oubliée revient en mémoire, et elle change ce qu'on allait faire. C'est (*mimnēskomai* / μιμνῄσκομαι), se souvenir.
 
 ### Quand ʾĔlohīm se souvient
 
 La Septante, la traduction grecque de la Bible hébraïque, rend par ce verbe l'hébreu (*zākhař* / זָכַר | *mimnēskomai* / μιμνῄσκομαι) : 106 emplois comparés sur 124.
 
-En hébreu, ce souvenir est suivi d'un acte. Pendant le **mabbūl**, « **ʾĔlohīm** *se souvint de* [[Noaḥ]] » ; dans la même phrase il fait passer une **řūaḥ** sur l'**ʾèřèts**, et les eaux baissent (*Genèse* 8:1). **YHWH** se souvient de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], et elle conçoit un fils (*1 Samuel* 1:19-20). Rien ne dit qu'il les avait oubliés : ==se souvenir de quelqu'un, c'est se tourner vers lui pour agir==.
+Quand c'est lui qui se souvient, un acte peut suivre. Pendant le **mabbūl**, « **ʾĔlohīm** *se souvint de* [[Noaḥ]] » ; dans la même phrase il fait passer une **řūaḥ** sur l'**ʾèřèts**, et les eaux baissent (*Genèse* 8:1). **YHWH** se souvient de [[Ḥannah-mère-de-Shemuʾel|Ḥannāh]], et elle conçoit un fils (*1 Samuel* 1:19-20). Rien ne dit qu'il les avait oubliés : ==se souvenir de quelqu'un, c'est se tourner vers lui pour agir==.
 
 [[Miryam-mère-de-Yeshuaʿ|Miřyām]] chante dans cette langue : « *Il a secouru* [[Yisraʾel|Yisřāʾél]] *son serviteur,* mnēsthēnai *de sa bonté* », c'est-à-dire en se souvenant d'elle (*Luc* 1:54).
 

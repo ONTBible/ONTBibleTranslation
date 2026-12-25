@@ -13,7 +13,7 @@ Le chien aboie, le corbeau croasse : le grec a pour eux (*kraugazō* / κραυ�
 
 Six des neuf emplois sont chez *Jean*, et cinq fois c'est un groupe qui crie ensemble. La foule sort avec des palmes et « ekraugazon : *Hōsanna !* » (*Jean* 12:13). Devant [[Pilatos]], d'autres voix : « ekraugasan : *Enlève, enlève, crucifie-le !* » (*Jean* 19:15). ==Le même verbe pour l'accueil et pour la mise à mort.==
 
-Une fois, chez *Jean*, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui crie, devant une tombe : « *d'une voix forte il* ekraugasen : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]], *ici, dehors !* » (*Jean* 11:43).
+Une fois, chez *Jean*, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui crie, devant une tombe : « *d'une voix forte il* ekraugasen : [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]], *viens dehors !* » (*Jean* 11:43).
 
 *Matthieu* cite pourtant à son sujet une parole du livre d'*Ésaïe* : « *Il ne se disputera pas, il ne* kraugasei *pas* » (*Matthieu* 12:19). L'hébreu y a *tsāʿaq*, le verbe du cri (*Ésaïe* 42:2). La suite ajoute que personne n'entendra sa voix sur les places.
 

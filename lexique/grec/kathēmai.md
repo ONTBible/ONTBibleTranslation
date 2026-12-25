@@ -22,7 +22,7 @@ L'Apocalypse compte à elle seule 33 des 91 emplois. Un trône y revient sans ce
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie 103 fois sur 110 pour (*yāshav* / יָשַׁב | *kathēmai* / κάθημαι). Or *yāshav* veut dire à la fois « être assis » et « habiter ». ==S'asseoir quelque part, pour l'hébreu, c'est aussi y demeurer.==
 
-Le grec du Nouveau Testament en garde la trace. Un jour viendra « *sur tous ceux qui sont* kathēmenous *sur la face de toute la* **ʾèřèts** » (*Luc* 21:35) : ce sont ses habitants. De même, « *le peuple* kathēmenos *dans l'obscurité a vu une grande lumière* » (*Matthieu* 4:16). Dans l'hébreu de [[Yeshaʿyahu|Yəshaʿyāhū]], ce peuple marche dans l'obscurité ; c'est la ligne suivante qui a *yāshav* (*Ésaïe* 9:1).
+Le grec connaissait déjà cet emploi du verbe, « résider », et le Nouveau Testament l'a aussi. Un jour viendra « *sur tous ceux qui sont* kathēmenous *sur la face de toute la* **ʾèřèts** » (*Luc* 21:35) : ce sont ses habitants. De même, « *le peuple* kathēmenos *dans l'obscurité a vu une grande lumière* » (*Matthieu* 4:16). Dans l'hébreu de [[Yeshaʿyahu|Yəshaʿyāhū]], ce peuple marche dans l'obscurité ; c'est la ligne suivante qui a *yāshav* (*Ésaïe* 9:1).
 
 ### « Assieds-toi à ma droite »
 

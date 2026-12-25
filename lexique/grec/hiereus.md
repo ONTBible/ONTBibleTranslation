@@ -12,7 +12,7 @@
 
 ### Celui qui offre
 
-Quelqu'un présente l'offrande des autres à celui qu'ils honorent : c'est l'(*hiereus* / ἱερεύς). Chaque dieu grec avait les siens. À [[Lustra]], celui de Zeus amène des taureaux et des guirlandes, et veut offrir un sacrifice à [[Barnabas]] et à [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 14:13).
+Quelqu'un présente l'offrande des autres à celui qu'ils honorent : c'est l'(*hiereus* / ἱερεύς). Chaque dieu grec avait les siens. À [[Lustra]], celui de [[Zeus]] amène des taureaux et des guirlandes, et veut offrir un sacrifice à [[Barnabas]] et à [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 14:13).
 
 ### Le **kohén**
 

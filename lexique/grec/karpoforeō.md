@@ -10,7 +10,7 @@
 
 « *D'elle-même la terre* porte du fruit, *d'abord l'herbe, puis l'épi, puis du blé plein l'épi* » (*Marc* 4:28). Le semeur dort et se lève, et il ne sait pas comment. Le verbe (*karpoforeō* / καρποφορέω) dit cela en un mot : *karpos*, le fruit, et *foreō*, porter.
 
-La même image passe aux gens. Dans la parabole du semeur, la bonne terre est celui qui entend la parole et la comprend, « *qui* porte du fruit *et fait, l'un cent, l'autre soixante, l'autre trente* » (*Matthieu* 13:23).
+La même image passe aux gens. Dans la parabole du semeur, le grain semé dans la bonne terre est celui qui entend la parole et la comprend, « *qui* porte du fruit *et fait, l'un cent, l'autre soixante, l'autre trente* » (*Matthieu* 13:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour dire à qui va la récolte. Il écrit aux Romains : « *afin que nous* portions du fruit *pour* **ʾĔlohīm** » (*Romains* 7:4). Mais juste après, il parle d'un temps où les passions agissaient en nous, « *pour* porter du fruit *pour la mort* » (*Romains* 7:5). ==Le verbe ne dit pas si le fruit est bon.==
 

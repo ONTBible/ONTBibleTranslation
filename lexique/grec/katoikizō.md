@@ -8,7 +8,7 @@
 
 On installe des gens dans une ville neuve, on peuple un pays. C'est (*katoikizō* / κατοικίζω), « faire habiter ». Un auteur grec dit même qu'on installe des espoirs dans la pensée de quelqu'un.
 
-Le seul emploi est difficile : « *la* **Řūaḥ** *qu'il a* katōkisen *en nous* » (*Jacques* 4:5). La phrase parle aussi de désir et de jalousie. On peut comprendre qu'**ʾĔlohīm** désire jalousement cette **Řūaḥ** qu'il a installée, ou que c'est elle qui désire. D'autres manuscrits ont un verbe voisin, *katōkēsen* : la **Řūaḥ** « *qui a habité* » en nous.
+Le seul emploi est difficile : « *la* **Řūaḥ** *qu'il a* katōkisen *en nous* » (*Jacques* 4:5). La phrase parle aussi de désir et de jalousie. On peut comprendre qu'**ʾĔlohīm** désire jalousement cette **Řūaḥ** qu'il a installée, ou que c'est elle qui désire. Certains y entendent plutôt le souffle mis dans l'homme. D'autres manuscrits ont un verbe voisin, *katōkēsen* : la **Řūaḥ** « *qui a habité* » en nous.
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-On glisse du bois dessous, pour le feu. On met des pieds sous un meuble. Le verbe (*hupotithēmi* / ὑποτίθημι) dit ce geste : *hupo*, « sous », et *tithēmi*, « poser ». Il a pris un second sens : ==poser une idée devant quelqu'un==, la proposer, donner un conseil.
+On glisse du bois dessous, pour le feu. Un cheval qui se cabre ramène ses jambes arrière sous lui. Le verbe (*hupotithēmi* / ὑποτίθημι) dit ce geste : *hupo*, « sous », et *tithēmi*, « poser ». Il a pris un second sens : ==poser une idée devant quelqu'un==, la proposer, donner un conseil.
 
 Les deux emplois du Nouveau Testament se partagent ces deux sens. [[Shaʾul-de-Tarsos|Shāʾūl]] salue [[Priskilla|Priska]] et [[Akulas]], « *eux qui, pour ma* **nèfèsh**, hupethēkan *leur propre cou* » (*Romains* 16:4). L'image dit qu'ils ont risqué leur vie. La lettre ne raconte pas en quelle occasion.
 

@@ -10,9 +10,9 @@
 
 « *Vanité des vanités* », dit [[Qohelet|Qohèlèth]] (*Ecclésiaste* 1:2). En grec : « mataiotēs mataiotētōn ». La Septante, la traduction grecque de la Bible hébraïque, a pris la (*mataiotēs* / ματαιότης) pour rendre (*hèvèl* / הֶבֶל | *mataiotēs* / ματαιότης) : 41 emplois comparés sur 45. En français, « vanité » fait penser à l'orgueil. Ici, c'est ce qui n'aboutit pas.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'étend à toute la création : « *à la* mataiotēs *la création a été soumise, non de son gré, mais à cause de celui qui l'a soumise, dans l'espérance* » (*Romains* 8:20). La suite annonce qu'elle en sera libérée. Le verset ne nomme pas celui qui l'a soumise.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'étend à toute la création : « *à la* mataiotēs *la création a été soumise, non de son gré, mais à cause de celui qui l'a soumise, dans l'espérance* » (*Romains* 8:20). La suite annonce qu'elle sera libérée. Le verset ne nomme pas celui qui l'a soumise.
 
-Ailleurs, le mot vise des personnes. Les **gōyim** marchent « *dans la* mataiotēs *de leur intelligence* » (*Éphésiens* 4:17). Et des maîtres trompeurs lancent « *des énormités de* mataiotēs » (*2 Pierre* 2:18) pour appâter.
+Ailleurs, le mot vise des personnes. Les **gōyim** marchent « *dans la* mataiotēs *de leur intelligence* » (*Éphésiens* 4:17). Et des maîtres trompeurs lancent « *des énormités de* mataiotētos » (*2 Pierre* 2:18) pour appâter.
 
 ## D'où nous le savons
 

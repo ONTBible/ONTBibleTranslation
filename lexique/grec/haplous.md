@@ -14,7 +14,7 @@ Un mur d'un seul rang, une sandale à une seule semelle, une chose sans mélange
 
 Ici, c'est un œil qui est *haplous*. « *La lampe du corps, c'est l'œil. Si donc ton œil est* haplous, *tout ton corps sera lumineux* » (*Matthieu* 6:22). *Luc* 11:34 rapporte la même parole.
 
-On traduit souvent « sain », ou « clair ». Mais l'œil contraire n'est pas dit malade ou trouble : il est « *mauvais* ». L'image tient du corps et de la conduite à la fois. Dans *Matthieu*, le verset d'avant parle du trésor et du **lév**, et un peu plus loin vient la phrase : « *personne ne peut servir deux maîtres* » (*Matthieu* 6:24).
+On traduit par « sain », ou par « clair ». Mais l'œil contraire n'est pas dit malade ou trouble : il est « *mauvais* ». L'image tient du corps et de la conduite à la fois. Dans *Matthieu*, le verset d'avant parle du trésor et du **lév**, et un peu plus loin vient la phrase : « *personne ne peut servir deux maîtres* » (*Matthieu* 6:24).
 
 ## D'où nous le savons
 

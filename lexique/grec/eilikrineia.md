@@ -10,7 +10,7 @@
 
 Une chose est pure quand on n'y a rien mêlé. L'(*eilikrineia* / εἰλικρίνεια) est cet état. Les Grecs l'opposent au mélange. Ils le disent ensuite d'une personne droite, et l'on traduit alors « sincérité ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] a l'image sous la main quand il parle de la fête. Il faut la célébrer sans vieux levain, « *mais avec des pains sans levain* d'eilikrineia *et de vérité* » (*1 Corinthiens* 5:8). Le levain est justement ce qui se mêle à toute la pâte.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie en parlant d'une fête. Il invite à la célébrer sans vieux levain, « *mais avec des pains sans levain* d'eilikrineia *et de vérité* » (*1 Corinthiens* 5:8). Le levain est justement ce qu'on mêle à la pâte.
 
 Ailleurs, il l'oppose au commerce : « *nous ne sommes pas comme la plupart, qui trafiquent le* **dāvāř** d'**ʾĔlohīm**, *mais c'est comme par* eilikrineia, *mais c'est comme venant* d'**ʾĔlohīm** […] *que nous parlons* » (*2 Corinthiens* 2:17).
 

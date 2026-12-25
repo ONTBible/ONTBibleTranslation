@@ -13,7 +13,7 @@ Donner le fouet : voilà (*mastigoō* / μαστιγόω), de *mastix*, le fouet
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en prévient les Douze : « *dans leurs synagogues, ils vous* mastigōsousin » (*Matthieu* 10:17). Il l'annonce aussi pour le fils de l'homme, entre les crachats et la mise à mort (*Marc* 10:34). Et cela arrive : « *Alors* [[Pilatos]] *prit* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *et* emastigōsen » (*Jean* 19:1). Le verset ne décrit rien de plus.
 
-Une seule fois, l'image vise l'éducation : le Seigneur « mastigoi *tout fils qu'il accueille* » (*Hébreux* 12:6). La lettre cite les Proverbes d'après la Septante, la traduction grecque de la Bible hébraïque. L'hébreu que nous lisons ne parle pas de fouet à cet endroit. Il dit que **YHWH** reprend celui qu'il aime, « *et comme un père, le fils qu'il agrée* » (*Proverbes* 3:12).
+Une seule fois, l'image vise l'éducation : **YHWH** « mastigoi *tout fils qu'il accueille* » (*Hébreux* 12:6). La lettre cite les Proverbes d'après la Septante, la traduction grecque de la Bible hébraïque. L'hébreu que nous lisons ne parle pas de fouet à cet endroit. Il dit que **YHWH** reprend celui qu'il aime, « *et comme un père, le fils qu'il agrée* » (*Proverbes* 3:12).
 
 ## D'où nous le savons
 

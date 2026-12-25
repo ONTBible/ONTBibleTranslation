@@ -11,7 +11,7 @@
 
 Pour les Grecs, les mauvais présages venaient de la gauche. Plutôt que de la nommer, on l'appelait (*euōnumos* / εὐώνυμος), « au beau nom », de *eu*, « bien », et *onoma*, « nom ». ==On parle bien de ce qu'on redoute.==
 
-L'hébreu n'a pas ce détour. Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend (*səmoʾl* / שְׂמֹאל | *euōnumos* / εὐώνυμος), la gauche, 13 emplois comparés sur 15.
+Le mot hébreu, lui, dit simplement la gauche, parfois le septentrion. Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend (*səmoʾl* / שְׂמֹאל | *euōnumos* / εὐώνυμος), 13 emplois comparés sur 15.
 
 Dans les récits, il sert surtout à dire une place. Une mère demande que ses deux fils siègent « *l'un à ta droite et l'un à ton* euōnumōn, *dans ton règne* » (*Matthieu* 20:21). Dans le même livre, les chevreaux sont mis de ce côté, les brebis de l'autre (*Matthieu* 25:33), et deux bandits sont mis en croix, un à droite et un à gauche (*Matthieu* 27:38).
 

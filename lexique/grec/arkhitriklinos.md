@@ -14,7 +14,7 @@ Trois lits où les convives s'allongent pour manger : la salle s'appelle *trikli
 
 On ne le rencontre qu'à la noce de [[Qanah-de-Galil|Qānāh]]. Le vin a manqué. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait remplir des jarres d'eau, puis dit aux servants : « *Puisez maintenant, et portez-en à l'*arkhitriklinos » (*Jean* 2:8).
 
-Il goûte, et « *il ne savait pas d'où cela venait, mais les servants le savaient* » (*Jean* 2:9). ==Le responsable de la table est le moins renseigné.== Il appelle le marié et lui fait remarquer qu'on sert d'ordinaire le bon vin en premier.
+Il goûte l'eau devenue vin, et « *il ne savait pas d'où cela venait, mais les servants le savaient* » (*Jean* 2:9). Il appelle le marié et lui fait remarquer qu'on sert d'ordinaire le bon vin en premier.
 
 ## D'où nous le savons
 

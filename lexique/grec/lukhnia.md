@@ -11,17 +11,17 @@
 
 ### Le pied de la lampe
 
-Une petite lampe posée au sol éclaire mal. On la met donc sur un support : la (*lukhnia* / λυχνία), le porte-lampe. Le mot vient de *lukhnos*, la lampe. « Chandelier » fait penser à des bougies ; ici, c'est une lampe que l'on pose.
+La lampe antique se porte à la main, et d'ordinaire elle se pose sur un support : la (*lukhnia* / λυχνία), le porte-lampe. Le mot vient de *lukhnos*, la lampe. « Chandelier » fait penser à des bougies ; ici, c'est une lampe que l'on pose.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en tire une image : on n'allume pas une lampe pour la mettre sous un boisseau, « *mais sur la* lukhnian, *et elle brille pour tous ceux qui sont dans la maison* » (*Matthieu* 5:15).
 
 ### La *mənōřāh*
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, les 30 emplois comparés rendent tous le même mot : (*mənōřāh* / מְנוֹרָה | *lukhnia* / λυχνία). C'est le porte-lampe d'or pur que [[Mosheh|Moshèh]] doit faire battre, avec sa tige et ses fleurs (*Exode* 25:31). ==Qui lisait la Bible en grec retrouvait la *mənōřāh* dans ce mot de tous les jours.== La lettre aux Hébreux la place dans la première tente, avec la table et les pains (*Hébreux* 9:2).
+Dans la Septante, la traduction grecque de la Bible hébraïque, les 30 emplois comparés rendent tous le même mot : (*mənōřāh* / מְנוֹרָה | *lukhnia* / λυχνία). C'est le porte-lampe d'or pur que [[Mosheh|Moshèh]] doit faire, avec sa tige et ses fleurs (*Exode* 25:31). ==Qui lisait la Bible en grec retrouvait la *mənōřāh* dans ce mot de tous les jours.== La lettre aux Hébreux la place dans la première tente, avec la table et les pains (*Hébreux* 9:2).
 
 ### Sept, puis deux
 
-Plus de la moitié des emplois, 7 sur 12, sont dans l'*Apocalypse*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] se retourne vers une voix : « *je vis sept* lukhnias *d'or* » (*Apocalypse* 1:12). Il apprend que ce sont sept **qāhāl** (1:20). Celui d'[[Efesos]] est averti que la sienne peut être ôtée de sa place (2:5). Plus loin, deux témoins sont appelés « *les deux* lukhniai » dressées devant le Seigneur (*Apocalypse* 11:4).
+Plus de la moitié des emplois, 7 sur 12, sont dans l'*Apocalypse*. [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] se retourne vers une voix : « *je vis sept* lukhnias *d'or* » (*Apocalypse* 1:12). Il apprend que ce sont sept **qāhāl** (1:20). Celui d'[[Efesos]] est averti que la sienne peut être ôtée de sa place (2:5). Plus loin, deux témoins sont appelés « *les deux oliviers et les deux* lukhniai », dressés devant le Seigneur (*Apocalypse* 11:4).
 
 ## D'où nous le savons
 

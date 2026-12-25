@@ -14,13 +14,13 @@
 
 ### Apprendre à faire
 
-La Septante, la traduction grecque de la Bible hébraïque, place ce verbe sur (*lāmad* / לָמַד | *manthanō* / μανθάνω), apprendre, dans 7 des 10 emplois comparés. ==On y apprend surtout à faire quelque chose.== Un jeune lion « *apprit à déchirer une proie* » (*Ézéchiel* 19:3). Et [[Yeshaʿyahu|Yəshaʿyāhū]] demande : « *Apprenez à bien faire* » (*Ésaïe* 1:17).
+La Septante, la traduction grecque de la Bible hébraïque, place ce verbe sur (*lāmad* / לָמַד | *manthanō* / μανθάνω), apprendre, dans 7 des 10 emplois comparés. ==On peut y apprendre un geste autant qu'une leçon.== Un jeune lion « *apprit à déchirer une proie* » (*Ézéchiel* 19:3). Et chez [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** ordonne : « *Apprenez à bien faire* » (*Ésaïe* 1:17).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] renvoie de même ceux qui lui reprochent sa table : « *Allez*, mathete *ce que c'est :* **ḥèsèd** *je veux, et non sacrifice* » (*Matthieu* 9:13). La phrase est de [[Hosheaʿ|Hōshéaʿ]] (*Osée* 6:6).
 
 ### Par ce que l'on traverse
 
-Le grec dit aussi *manthanō* d'une habitude prise à force de vivre. « *Moi, j'ai* emathon, *dans l'état où je suis, à me suffire* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] (*Philippiens* 4:11). Il a connu l'abondance et le manque.
+Le grec dit aussi *manthanō* d'une habitude prise à force de vivre. « *Moi*, emathon, *dans l'état où je suis, à me suffire* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] (*Philippiens* 4:11). Il a connu l'abondance et le manque.
 
 La lettre aux Hébreux le dit du fils : « *il* emathen, *de ce qu'il a souffert, l'obéissance* » (*Hébreux* 5:8). En grec, « il apprit » et « il souffrit », *emathen* et *epathen*, sonnent presque pareil.
 

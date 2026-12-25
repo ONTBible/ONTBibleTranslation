@@ -17,7 +17,7 @@ Le mot vient du verbe *areskō*, « plaire », avec *eu*, « bien », devant
 
 Sur neuf emplois, huit regardent vers **ʾĔlohīm** ou vers le Seigneur. [[Shaʾul-de-Tarsos|Shāʾūl]] demande qu'on offre son corps « *en sacrifice vivant*, **qādōsh**, euareston *à* **ʾĔlohīm** » (*Romains* 12:1).
 
-Ce qui lui plaît n'est pas toujours donné d'avance. Il faut le chercher, « *en éprouvant ce qui est* euareston *au Seigneur* » (*Éphésiens* 5:10). Le verbe « éprouver » est celui qu'on emploie pour vérifier.
+La lettre aux Éphésiens invite à le chercher, « *en éprouvant ce qui est* euareston *au Seigneur* » (*Éphésiens* 5:10). Le verbe « éprouver » est celui qu'on emploie pour vérifier.
 
 Le neuvième emploi reste entre humains : des esclaves, envers leurs maîtres (*Tite* 2:9).
 

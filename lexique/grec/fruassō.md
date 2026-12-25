@@ -12,7 +12,7 @@
 
 Un cheval bien nourri hennit, piaffe, impatient de courir. C'est le premier sens de (*fruassō* / φρυάσσω). On l'a dit aussi d'un coq, puis des hommes qui prennent de grands airs.
 
-Les disciples prient d'une seule voix. Ils reprennent une parole de [[Dawid|Dāwid]] : « *Pourquoi les* **gōyim** *ont-ils* efruaxan, *et les peuples médité des choses vides ?* » (*Actes* 4:25). C'est le début de *Psaumes* 2:1, dans les mots de la Septante. L'hébreu y a le verbe *rāgash*, s'attrouper. ==Le grec fait entendre des chevaux où l'hébreu montre une foule.==
+Les disciples prient d'une seule voix. Ils reprennent une parole de [[Dawid|Dāwid]] : « *Pourquoi les* **gōyim** *ont-ils* efruaxan, *et les peuples médité des choses vides ?* » (*Actes* 4:25). C'est *Psaumes* 2:1, dans les mots de la Septante. L'hébreu y a le verbe *rāgash*, s'attrouper. L'hébreu montre une foule. Le grec peut y faire entendre des chevaux, si le premier sens du verbe se sent encore.
 
 ## D'où nous le savons
 

@@ -11,7 +11,7 @@
 
 Avant le lever du jour, une étoile annonce le soleil : c'est la planète Vénus. Les Grecs l'appellent (*fōsforos* / φωσφόρος), « porte-lumière », de *fōs*, la lumière, et *ferō*, porter. Le mot se disait aussi d'une déesse tenant une torche.
 
-La deuxième lettre de [[Kefaʾ|Kéfāʾ]] compare la parole des **nəvīʾīm** à une lampe dans un lieu sombre. Il faut la garder sous les yeux « *jusqu'à ce que le jour perce et que* fōsforos *se lève dans vos* **lév** » (*2 Pierre* 1:19).
+La deuxième lettre de [[Kefaʾ|Kéfāʾ]] compare la parole des **nəvīʾīm** à une lampe dans un lieu sombre. Elle dit qu'on fait bien de s'y attacher, « *jusqu'à ce que le jour perce et que* fōsforos *se lève dans vos* **lév** » (*2 Pierre* 1:19).
 
 ## D'où nous le savons
 

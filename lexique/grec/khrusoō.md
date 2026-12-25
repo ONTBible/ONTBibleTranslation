@@ -17,7 +17,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie quand on r
 
 ### Une femme, une ville
 
-L'*Apocalypse* a le verbe deux fois, avec presque les mêmes mots. D'abord pour une femme assise sur une bête : elle est vêtue de pourpre et d'écarlate, « kekhrusōmenē *d'or, de pierre précieuse et de perles* » (*Apocalypse* 17:4). Ensuite pour la grande ville, que les marchands pleurent dans la même parure (*Apocalypse* 18:16). ==La femme et la ville ne font qu'une== : le texte l'a dit entre les deux (*Apocalypse* 17:18).
+L'*Apocalypse* a le verbe deux fois, avec presque les mêmes mots. D'abord pour une femme assise sur une bête : elle est vêtue de pourpre et d'écarlate, « kekhrusōmenē *d'or, de pierre précieuse et de perles* » (*Apocalypse* 17:4). Ensuite pour la grande ville : les marchands qui la pleurent lui donnent la même parure (*Apocalypse* 18:16). ==La femme et la ville ne font qu'une== : le texte l'a dit entre les deux (*Apocalypse* 17:18).
 
 Mot à mot, elle est « dorée d'or ». Le grec garde la répétition, et l'étend aux pierres et aux perles.
 

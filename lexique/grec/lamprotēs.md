@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-C'est midi, sur la route de [[Dammeseq|Dammèsèq]]. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte au roi : « *j'ai vu, venant du* **shāmayim**, *plus forte que la* lamprotēs *du soleil, une lumière briller autour de moi et de ceux qui faisaient route avec moi* » (*Actes* 26:13).
+C'est midi, sur la route de [[Dammeseq|Dammèsèq]]. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte au roi [[Agrippas]] : « *j'ai vu, venant du* **shāmayim**, *plus forte que la* lamprotēs *du soleil, une lumière briller autour de moi et de ceux qui faisaient route avec moi* » (*Actes* 26:13).
 
-La (*lamprotēs* / λαμπρότης) est l'éclat, le nom de ce qui est *lampros*, brillant. Les Grecs le disent des armes, d'une armée en bon ordre, puis du rang et des honneurs d'un homme. Ici, c'est la lumière elle-même : ==l'éclat du soleil à son plus haut sert de mesure, et il est dépassé.== C'est le seul emploi du mot dans ces textes.
+La (*lamprotēs* / λαμπρότης) est l'éclat, le nom de ce qui est *lampros*, brillant. Les Grecs le disent des armes, d'une armée, puis du rang et des honneurs d'un homme. Ici, c'est la lumière elle-même : ==l'éclat du soleil à son plus haut sert de mesure, et il est dépassé.== C'est le seul emploi du mot dans ces textes.
 
 ## D'où nous le savons
 

@@ -12,15 +12,15 @@
 
 Quelqu'un parle fort de ce qu'il a, de ce qu'il vaut, ou de celui sur qui il s'appuie. C'est (*kaukhaomai* / καυχάομαι), « se vanter », « mettre sa fierté dans ». Le grec y entend d'abord la voix : avoir le verbe haut.
 
-« Se vanter » est toujours un défaut en français. Le verbe grec ne juge pas encore. ==Tout dépend de ce sur quoi on s'appuie.==
+En français, « se vanter » sonne comme un défaut. Le verbe grec ne juge pas encore. ==Tout dépend de ce sur quoi on s'appuie.==
 
-### La même chose que louer
+### L'hébreu dit aussi « louer »
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que 13 emplois comparés. Dans 8 d'entre eux, l'hébreu a (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), un verbe qui dit aussi la louange. Chez [[Yirmeyahu|Yiřməyāhū]], le sage ne doit pas se vanter de sa sagesse, ni le riche de sa richesse, mais de connaître **YHWH** (*Jérémie* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] le résume : « *que celui qui* kaukhōmenos, kaukhasthō *en* **YHWH** » (*1 Corinthiens* 1:31).
+La Septante, la traduction grecque de la Bible hébraïque, n'offre que 13 emplois comparés. Dans 8 d'entre eux, l'hébreu a (*hālal* / הָלַל | *kaukhaomai* / καυχάομαι), un verbe qui dit aussi la louange. Chez [[Yirmeyahu|Yiřməyāhū]], le sage ne doit pas se vanter de sa sagesse, ni le riche de sa richesse, mais de connaître **YHWH** (*Jérémie* 9:22-23 (9:23-24)). [[Shaʾul-de-Tarsos|Shāʾūl]] le résume : « *que le* kaukhōmenos kaukhasthō *en* **YHWH** » (*1 Corinthiens* 1:31), que celui qui se vante le fasse en lui.
 
 ### Un verbe de lettres
 
-Sur 36 emplois, 20 sont dans la seconde lettre aux Corinthiens. [[Shaʾul-de-Tarsos|Shāʾūl]] y répond à des gens qui se vantent. Il s'y met à son tour, en demandant qu'on le prenne pour un fou, et il retourne le jeu : « *S'il faut* kaukhasthai, *c'est de ce qui est de ma faiblesse que je* kaukhēsomai » (*2 Corinthiens* 11:30).
+Sur 36 emplois, 20 sont dans la seconde lettre aux Corinthiens. [[Shaʾul-de-Tarsos|Shāʾūl]] y répond à des gens qui se vantent. Il s'y met à son tour, en avertissant qu'il parle « *comme dans la folie* » (*2 Corinthiens* 11:17). Puis il retourne le jeu : « *S'il faut* kaukhasthai, *c'est de ce qui est de ma faiblesse que je* kaukhēsomai » (*2 Corinthiens* 11:30).
 
 Il refuse aussi ce que d'autres veulent tirer de la **mīlāh** : ils la demandent « *afin qu'ils* kaukhēsōntai *dans votre* **bāsāř** » (*Galates* 6:13).
 

@@ -13,7 +13,7 @@ Une foule est déjà là, et d'autres gens arrivent. (*epathroizomai* / ἐπα�
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de répondre à une femme dans la foule. « *Comme les foules s'amassaient encore, il se mit à dire : Cette génération est une génération mauvaise ; elle cherche un signe* » (*Luc* 11:29). Il ne lui en sera donné qu'un, celui de [[Yonah|Yōnāh]].
 
-Le verbe est rare. Abbott-Smith ne le signale, hors d'ici, que chez Plutarque.
+Abbott-Smith ne signale le verbe, hors d'ici, que chez Plutarque.
 
 ## D'où nous le savons
 

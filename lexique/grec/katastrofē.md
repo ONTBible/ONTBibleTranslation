@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Au théâtre, les Grecs appellent (*katastrofē* / καταστροφή) la fin de la pièce, le moment où tout se dénoue. Ils le disent aussi de la fin d'une vie. Le mot vient de *katastrefō*, « retourner », « renverser ». Notre « catastrophe » n'en a gardé que le désastre.
+Au théâtre, les Grecs appellent (*katastrofē* / καταστροφή) la fin de la pièce, le moment où tout se dénoue. Ils le disent aussi de la fin d'une vie. Le mot vient de *katastrefō*, « retourner », « renverser ». Notre « catastrophe » en a surtout gardé le désastre.
 
 Le Nouveau Testament l'emploie de deux façons. D'abord pour des villes. **ʾĔlohīm** réduit en cendres [[Sedom|Sədom]] et [[ʿAmorah|ʿĂmořāh]], et « *les condamna à la* katastrofē » (*2 Pierre* 2:6). Ce mot-là manque dans certaines éditions du texte.
 
-Ensuite pour des gens qui écoutent. [[Timoteos|Timotheos]] doit avertir les siens de ne pas se battre sur des mots : cela ne sert à rien, « *pour la* katastrofē *de ceux qui entendent* » (*2 Timothée* 2:14). ==Une dispute peut renverser celui qui n'y prend pas part.== Au verset suivant, l'image devient celle d'un ouvrier qui n'a pas à rougir de son travail.
+Ensuite pour des gens qui écoutent. [[Timoteos|Timotheos]] doit avertir les siens de ne pas se battre sur des mots : cela ne sert à rien, « *pour la* katastrofē *de ceux qui entendent* » (*2 Timothée* 2:14). Au verset suivant, l'image devient celle d'un ouvrier qui n'a pas à rougir de son travail.
 
 ## D'où nous le savons
 

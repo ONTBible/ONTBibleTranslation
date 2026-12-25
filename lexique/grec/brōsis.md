@@ -13,11 +13,11 @@
 
 Là où *brōma* nomme l'aliment, (*brōsis* / βρῶσις) nomme d'abord ==le fait de manger==. Il va volontiers avec *posis*, le fait de boire : « *le règne* d'**ʾĔlohīm** *n'est pas* brōsis *et* posis, *mais* **tsədāqāh**, **shālōm** *et joie* » (*Romains* 14:17).
 
-La limite n'est pas étanche. Le mot désigne aussi la nourriture, ou un repas : [[ʿEsaw|ʿÉsāw]] a cédé son droit d'aînesse « *pour une seule* brōsis » (*Hébreux* 12:16).
+La limite n'est pas étanche. Le mot désigne aussi la nourriture, ou un repas : [[ʿEsaw|ʿÉsāw]] a cédé son droit d'aînesse « *pour une seule* brōseōs » (*Hébreux* 12:16).
 
 ### Le verbe hébreu derrière
 
-La Septante, la traduction grecque de la Bible hébraïque, donne 32 emplois comparés. Douze fois l'hébreu a le verbe (*ʾākhal* / אָכַל | *brōsis* / βρῶσις), « manger » ; neuf fois *maʾăkhāl*, « nourriture ». Dès le premier chapitre, les plantes et les fruits sont donnés pour être mangés (*Genèse* 1:29).
+La Septante, la traduction grecque de la Bible hébraïque, donne 32 emplois comparés. Douze fois l'hébreu a le verbe (*ʾākhal* / אָכַל | *brōsis* / βρῶσις), « manger » ; neuf fois *maʾăkhāl*, « nourriture ». Trois fois, c'est *ʾokhlāh*, « nourriture », un nom de la même famille : les plantes et les fruits sont donnés « *pour* ʾokhlāh » (*Genèse* 1:29).
 
 ### Ce qui ronge
 
@@ -25,7 +25,7 @@ Manger peut aussi détruire. Sur la terre, « *la mite et la* brōsis *font dis
 
 ### Celle qui demeure
 
-*Jean* joue sur le mot. « *J'ai à manger une* brōsis *que vous ne connaissez pas* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 4:32), et ses disciples se demandent qui lui a apporté un repas. Plus tard, à une foule qu'il a nourrie de pain, il parle de « *la* brōsis *qui demeure pour la vie de l'âge* » (*Jean* 6:27).
+*Jean* joue sur le mot. « *J'ai à manger une* brōsin *que vous ne connaissez pas* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 4:32), et ses disciples se demandent qui lui a apporté un repas. Plus tard, à une foule qu'il a nourrie de pain, il parle de « *la* brōsin *qui demeure pour la vie de l'âge* » (*Jean* 6:27).
 
 ## D'où nous le savons
 

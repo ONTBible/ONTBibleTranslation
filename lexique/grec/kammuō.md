@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Les paupières descendent, et l'on ne voit plus. (*kammuō* / καμμύω), c'est fermer les yeux. Le verbe est une forme raccourcie de *katamuō*, où *kata* marque le mouvement vers le bas.
+Fermer les yeux se dit en un seul verbe, (*kammuō* / καμμύω). C'est la forme raccourcie de *katamuō*.
 
 Il paraît deux fois, dans la même parole de [[Yeshaʿyahu|Yəshaʿyāhū]] : « *leurs yeux, ils les ont* fermés, *de peur qu'ils ne voient de leurs yeux* » (*Matthieu* 13:15). [[Shaʾul-de-Tarsos|Shāʾūl]] la cite de nouveau à [[Rome|Rōmē]] (*Actes* 28:27).
 

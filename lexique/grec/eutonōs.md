@@ -12,7 +12,7 @@ Un corps vigoureux, un mécanisme bien tendu, un vent qui souffle fort : l'adjec
 
 Les deux emplois sont des paroles contre quelqu'un, l'une chez *Luc*, l'autre dans les *Actes*. Devant [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne répond rien. En face, « *les chefs des* **kohănīm** *et les scribes se tenaient là, l'accusant* eutonōs » (*Luc* 23:10).
 
-[[Apollos|Apollōs]], en [[Akhaia]], discute en public avec les *Yəhūdīm* : « eutonōs *il les réfutait […], montrant par les Écritures que l'Oint, c'est* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 18:28). Le mot ne dit pas qui a raison. Il dit avec quelle énergie on parle.
+[[Apollos|Apollōs]], en [[Akhaia]], discute en public avec les [[Ioudaioi|Yəhūdīm]] : « eutonōs *il les réfutait […], montrant par les Écritures que l'Oint, c'est* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Actes* 18:28).
 
 ## D'où nous le savons
 

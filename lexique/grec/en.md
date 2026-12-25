@@ -28,7 +28,7 @@ Parfois les deux lectures tiennent. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à plusieurs reprises « en *l'Oint* ». Le **qāhāl** de [[Korinthos|Korinthos]] est mis à part « en *l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*1 Corinthiens* 1:2). On peut entendre « par lui ». On peut entendre un lieu où l'on se tient, comme on est en ville ou en paix.
 
-Une image de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] va dans ce second sens. Le sarment ne porte pas de fruit « *s'il ne demeure* en *la vigne* » (*Jean* 15:4).
+Une image de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va dans ce second sens. Le sarment ne porte pas de fruit « *s'il ne demeure* en *la vigne* » (*Jean* 15:4).
 
 ## D'où nous le savons
 

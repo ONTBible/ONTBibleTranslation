@@ -13,7 +13,7 @@
 
 Pour l'âge, une veuve n'est inscrite que si elle n'a « *pas* elatton *de soixante ans* » (*1 Timothée* 5:9).
 
-Pour le rang, [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle ce qui fut dit à [[Rivqah|Řivqāh]] au sujet de ses deux fils : « *Le plus grand servira l'*elassoni » (*Romains* 9:12). L'hébreu a ici *tsāʿīř*, « petit » (*Genèse* 25:23). La lettre aux Hébreux en fait une règle, à propos de la bénédiction reçue par [[ʾAvraham|ʾAvřāhām]] : « *sans aucune discussion, l'*elatton *est béni par celui qui est meilleur* » (*Hébreux* 7:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] rappelle ce qui fut dit à [[Rivqah|Řivqāh]] au sujet de ses deux fils : « *Le plus grand servira l'*elassoni » (*Romains* 9:12). L'hébreu a ici *tsāʿīř*, « petit » (*Genèse* 25:23). Pour le rang, la lettre aux Hébreux pose une règle, à propos de la bénédiction reçue par [[ʾAvraham|ʾAvřāhām]] : « *sans aucune discussion, l'*elatton *est béni par le supérieur* » (*Hébreux* 7:7).
 
 ## D'où nous le savons
 

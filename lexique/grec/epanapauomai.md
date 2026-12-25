@@ -10,7 +10,7 @@ Une chose vient se poser sur une autre et y trouve son repos. (*epanapauomai* / 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie des disciples devant lui. Dans la maison où ils entreront, ils diront d'abord **shālōm**. « *S'il y a là un fils de* **shālōm**, *votre* **shālōm** epanapaēsetai *sur lui ; sinon, il reviendra vers vous* » (*Luc* 10:6). ==Le **shālōm** se pose, ou il repart.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour un appui. Il s'adresse à un homme qui porte le nom de *Yəhūdī* : « *tu* epanapauē *sur la* Tōřāh *et tu te vantes en* **ʾĔlohīm** » (*Romains* 2:17). Se reposer sur elle, c'est compter sur elle. La suite de la lettre demande à cet homme s'il fait ce qu'il enseigne.
+[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le verbe pour un appui. Il s'adresse à un homme : « *si toi, tu portes le nom de* [[Ioudaioi|Yəhūdī]], *si tu* epanapauē *sur la* Tōřāh *et te vantes en* **ʾĔlohīm** » (*Romains* 2:17). Se reposer sur elle, c'est compter sur elle. La suite de la lettre demande à cet homme s'il fait ce qu'il enseigne.
 
 Abbott-Smith signale que la Septante rend ainsi un verbe hébreu qui veut dire « s'appuyer », *shāʿan*.
 

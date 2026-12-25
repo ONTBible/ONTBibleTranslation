@@ -10,7 +10,7 @@
 
 Le grain est en terre. L'homme dort, se lève, la nuit, le jour, « *et la semence germe et* mēkunētai, *lui-même ne sait comment* » (*Marc* 4:27).
 
-Le verbe (*mēkunomai* / μηκύνομαι) vient de *mēkos*, la longueur : « s'allonger ». Les Grecs allongeaient ainsi un discours, un cri, une syllabe ou un délai. Ici, c'est la tige qui prend de la longueur. « Grandir » est juste, mais le grec montre dans quel sens.
+Le verbe (*mēkunomai* / μηκύνομαι) vient de *mēkos*, la longueur : « s'allonger ». Les Grecs allongeaient ainsi un discours, une vie ou une syllabe. Ici, c'est la tige qui prend de la longueur. « Grandir » est juste, mais le grec montre dans quel sens.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie déjà pour un arbre que la pluie fait pousser (*Ésaïe* 44:14).
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-« À la manière des *Yəhūdīm* », le peuple juif : c'est l'adverbe (*Ioudaikōs* / Ἰουδαϊκῶς). Il parle d'une façon de vivre.
+« À la manière des [[Ioudaioi|Yəhūdīm]] », le peuple juif : c'est l'adverbe (*Ioudaikōs* / Ἰουδαϊκῶς). Il parle d'une façon de vivre.
 
 Il ne paraît qu'une fois, dans un reproche. À [[Antiokheia-de-Syrie|Antiokheia]], [[Kefaʾ|Kéfāʾ]] mangeait avec les **gōyim**, puis il s'est tenu à l'écart (*Galates* 2:12). [[Shaʾul-de-Tarsos|Shāʾūl]] lui dit devant tous : « *Si toi, qui es* Ioudaios, *tu vis à la manière des* **gōyim** *et non* Ioudaikōs, *comment forces-tu les* **gōyim** *à vivre comme des* Ioudaioi *?* » (*Galates* 2:14).
 

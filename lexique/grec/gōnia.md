@@ -10,7 +10,7 @@
 
 Deux murs se rencontrent, deux rues se croisent, deux lignes se coupent : l'angle est une (*gōnia* / γωνία). Le mot finit encore notre « polygone ». On le rapproche de *gonu*, le genou.
 
-Certains aiment prier debout « *aux* gōniais *des grandes rues* », pour qu'on les voie (*Matthieu* 6:5). À l'inverse, [[Shaʾul-de-Tarsos|Shāʾūl]] dit au roi [[Agrippas]] que l'affaire n'a pas été faite « *dans une* gōnia », dans un recoin (*Actes* 26:26).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle d'hypocrites qui aiment prier debout « *aux* gōniais *des grandes rues* », pour qu'on les voie (*Matthieu* 6:5). À l'inverse, [[Shaʾul-de-Tarsos|Shāʾūl]] répond à [[Festos|Fēstos]], devant le roi [[Agrippas]], que l'affaire n'a pas été faite « *dans une* gōnia », dans un recoin (*Actes* 26:26).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot traduit surtout (*pinnāh* / פִּנָּה | *gōnia* / γωνία), l'angle d'une construction, 12 fois sur 18. Un psaume parle d'une pierre rejetée par les bâtisseurs et devenue *řoʾsh pinnāh*, « tête d'angle » (*Psaumes* 118:22). Le grec garde l'image mot à mot : « *celle-là est devenue tête de* gōnias » (*Marc* 12:10). ==La phrase ne dit pas si cette pierre est en bas ou en haut du mur.==
 

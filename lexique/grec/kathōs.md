@@ -19,7 +19,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie de la mêm
 
 ### « Comme il est écrit »
 
-Vingt-cinq fois, il ouvre une formule : *kathōs gegraptai*, « comme il est écrit ». Plus de la moitié de ces emplois sont dans la lettre aux Romains. Ce qui vient d'être dit est posé contre l'Écriture, et l'on montre que les deux s'ajustent : « kathōs *il est écrit : le* **tsaddīq** *vivra de la confiance* » (*Romains* 1:17).
+Vingt-cinq fois, il ouvre une formule : *kathōs gegraptai*, « comme il est écrit ». Plus de la moitié de ces emplois sont dans la lettre aux Romains. Ce qui vient d'être dit est posé contre l'Écriture, et l'on montre que les deux s'ajustent : « kathōs *il est écrit : mais le* **tsaddīq** *vivra de la confiance* » (*Romains* 1:17).
 
 ### « Comme moi, vous aussi »
 

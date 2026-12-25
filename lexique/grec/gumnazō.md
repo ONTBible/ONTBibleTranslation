@@ -11,7 +11,7 @@
 
 Les Grecs s'entraînaient nus. De *gumnos*, « nu », ils ont fait (*gumnazō* / γυμνάζω) : s'exercer sans vêtement, puis s'entraîner tout court. On le dit du corps, de l'orateur, de l'enfant qu'on habitue à une tâche.
 
-La lettre aux Hébreux parle ainsi des adultes, à qui convient la nourriture solide : ils ont, par l'habitude, « *les sens* gegumnasmena *pour distinguer le bon et le mauvais* » (*Hébreux* 5:14). Le discernement s'acquiert comme un geste, en recommençant.
+La lettre aux Hébreux parle ainsi des adultes, à qui convient la nourriture solide : ils ont, par l'habitude, « *les sens* gegumnasmena *pour distinguer le bon et le mauvais* » (*Hébreux* 5:14).
 
 ### S'entraîner au pire
 

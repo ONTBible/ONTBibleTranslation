@@ -13,9 +13,9 @@
 
 ### Faire demi-tour
 
-Un cavalier fait tourner son cheval. Des soldats en fuite se retournent. Une maladie qu'on croyait finie revient. Pour tout cela, le grec peut dire (*hupostrefō* / ὑποστρέφω). Le sens courant est plus simple : ==rentrer, revenir d'où l'on est parti==.
+Un cavalier fait tourner son cheval. Des combattants font volte-face et s'enfuient. Une maladie qu'on croyait finie revient. Pour tout cela, le grec peut dire (*hupostrefō* / ὑποστρέφω). Le sens courant est plus simple : ==rentrer, revenir d'où l'on est parti==.
 
-C'est un mot de *Luc* et des *Actes* : 32 emplois sur 35 sont dans ces deux livres. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] reste environ trois mois chez sa parente, puis elle « hupestrepsen *dans sa maison* » (*Luc* 1:56).
+C'est un mot de *Luc* et des *Actes* : 32 emplois sur 35 sont dans ces deux livres. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] reste environ trois mois chez [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]], puis elle « hupestrepsen *dans sa maison* » (*Luc* 1:56).
 
 ### Un seul sur dix
 

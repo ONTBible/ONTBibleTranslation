@@ -18,7 +18,7 @@ Une **řūaḥ** impure est sortie d'un homme. Elle ne trouve pas de repos et se
 
 ### D'où il suit que
 
-==Une idée aussi vient de quelque part.== Le français fait le même pas avec « d'où » : le lieu devient la raison. « *et maintenant beaucoup d'*antikhristoi *sont là ;* hothen *nous connaissons que c'est la dernière heure* » (*1 Jean* 2:18).
+==Une idée aussi vient de quelque part.== Le français fait le même pas avec « d'où » : le lieu devient la raison. « *et maintenant beaucoup d'*antikhristoi *ont paru ;* hothen *nous reconnaissons que c'est la dernière heure* » (*1 Jean* 2:18).
 
 La lettre aux Hébreux aime ce tour : six des quinze emplois sont chez elle. « hothen *il devait en tout être rendu semblable à ses frères* » (*Hébreux* 2:17).
 

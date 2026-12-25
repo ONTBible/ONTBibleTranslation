@@ -10,7 +10,7 @@
 
 Un bateau dans le gros temps ne va plus où il veut. (*kludōnizomai* / κλυδωνίζομαι), c'est être secoué par la houle, le *kludōn*. Les Grecs employaient surtout le verbe en image, pour quelqu'un que tout secoue.
 
-La lettre aux Éphésiens fait de même : « *afin que nous ne soyons plus de petits enfants,* kludōnizomenoi *et emportés à tout vent d'enseignement* » (*Éphésiens* 4:14). Le vent, ici, ce sont des hommes qui trompent. L'image contraire vient juste après : grandir vers celui qui est la tête, l'Oint (*Éphésiens* 4:15).
+La lettre aux Éphésiens fait de même : « *afin que nous ne soyons plus de petits enfants,* kludōnizomenoi *et emportés à tout vent d'enseignement* » (*Éphésiens* 4:14). Derrière ce vent, le verset met la ruse d'hommes qui trompent. L'image contraire vient juste après : grandir vers celui qui est la tête, l'Oint (*Éphésiens* 4:15).
 
 ## D'où nous le savons
 

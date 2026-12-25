@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-À [[Korinthos]], quand on se réunit, chacun apporte quelque chose : l'un a un psaume, un autre un enseignement, un autre « *a une langue* », un autre « *a une* hermēneia » (*1 Corinthiens* 14:26). Sans cette dernière, la langue parlée resterait fermée aux autres.
+À [[Korinthos]], quand on se réunit, chacun apporte quelque chose : l'un a un psaume, un autre un enseignement, un autre « *a une langue* », un autre « *a une* hermēneia » (*1 Corinthiens* 14:26). S'il n'y a personne pour faire comprendre, celui qui parle en langue doit se taire dans l'assemblée (14:28).
 
-L'(*hermēneia* / ἑρμηνεία) fait passer un sens à celui qui ne l'avait pas. Les Grecs l'ont dit de la traduction, de l'explication, et aussi de l'expression : mettre une pensée en mots, c'est déjà une *hermēneia*. Les musiciens l'avaient pour leur jeu, comme nous parlons d'« interprétation ».
+L'(*hermēneia* / ἑρμηνεία) fait passer un sens à celui qui ne l'avait pas. Les Grecs l'ont dit de la traduction, de l'explication, et aussi de l'expression : mettre une pensée en mots, c'est déjà une *hermēneia*. En musique aussi, le mot disait l'expression.
 
 Le mot ne paraît que dans cette lettre. L'autre emploi est dans une liste de ce que donne la **Řūaḥ** : « *à un autre, des sortes de langues ; à un autre, l'*hermēneia *des langues* » (*1 Corinthiens* 12:10). Parler et faire comprendre y sont deux dons séparés. Notre mot « herméneutique », l'art d'interpréter, vient de cette famille.
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Ce qui ne pèse rien s'envole au premier souffle. L'(*elafria* / ἐλαφρία) est la légèreté, et le grec, comme le français, passe du poids au caractère : quelqu'un de léger promet et ne tient pas.
+L'(*elafria* / ἐλαφρία) est la légèreté. Le nom vient de l'adjectif *elafros*, « léger », celui d'une pierre facile à soulever. Le grec, comme le français, passe du poids au caractère : on est léger quand on manque de sérieux.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] avait annoncé aux Corinthiens une visite, puis une seconde au retour de [[Makedonia]]. Il se défend : « *En voulant cela, ai-je donc usé de l'*elafria *?* » (*2 Corinthiens* 1:17). La phrase suivante dit de quoi il s'agit : avoir en même temps ==le « *oui, oui* » et le « *non, non* »==.
 

@@ -12,7 +12,7 @@ Quelqu'un appelle, et il s'adresse à plusieurs : (*deute* / δεῦτε), « v
 
 ### Qui le dit
 
-Au bord de la mer, à deux frères qui jettent leur filet : « Deute *derrière moi, et je ferai de vous des pêcheurs d'hommes* » (*Matthieu* 4:19). À tous ceux qui n'en peuvent plus : « Deute *vers moi, vous tous qui peinez et qui êtes chargés, et moi je vous donnerai du repos* » (*Matthieu* 11:28). Après une nuit de pêche, à ses disciples : « Deute, *mangez* » (*Jean* 21:12).
+Au bord de la mer, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit à deux frères qui jettent leur filet : « Deute *derrière moi, et je ferai de vous des pêcheurs d'hommes* » (*Matthieu* 4:19). À tous ceux qui n'en peuvent plus : « Deute *vers moi, vous tous qui peinez et qui êtes chargés, et moi je vous donnerai du repos* » (*Matthieu* 11:28). Après une nuit de pêche, à ses disciples : « Deute, *mangez* » (*Jean* 21:12).
 
 [[La-Samaritaine|La femme du puits]] le dit aux gens de sa ville : « Deute, *voyez un homme qui m'a dit tout ce que j'ai fait* » (*Jean* 4:29).
 

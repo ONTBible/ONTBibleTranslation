@@ -16,7 +16,7 @@ Le grec courant l'emploie pour le manque de forme, la maladresse, la conduite in
 
 La Septante, la traduction grecque de la Bible hébraïque, a fait de ce mot pudique son mot habituel : les 24 emplois comparés répondent tous à (*ʿèřwāh* / עֶרְוָה | *askhēmosunē* / ἀσχημοσύνη), la nudité. Les **kohănīm** portent des caleçons de lin pour la couvrir (*Exode* 28:42), et « découvrir la *ʿèřwāh* » d'un proche parent est interdit (*Lévitique* 18:6).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *des hommes, avec des hommes, accomplissant l'*askhēmosunēn » (*Romains* 1:27). Là, le mot désigne un acte, et le laisse à demi voilé.
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *des hommes, avec des hommes, accomplissant l'*askhēmosunēn » (*Romains* 1:27). Là, le mot désigne un acte.
 
 ## D'où nous le savons
 

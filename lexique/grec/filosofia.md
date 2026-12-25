@@ -10,7 +10,7 @@
 
 Aimer la *sofia*, la sagesse ou le savoir, et la chercher : c'est la (*filosofia* / φιλοσοφία). Pour les Grecs, le mot va loin. Il couvre l'étude méthodique d'un sujet, l'art de raisonner, la recherche de la vérité.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ne l'écrit qu'une fois, pour mettre en garde : « *Prenez garde que personne ne fasse de vous son butin par la* filosofias *et une tromperie vide, selon la tradition des hommes* » (*Colossiens* 2:8). Le verset vise un enseignement qu'on propose aux Colossiens. Juge-t-il toute philosophie, ou celle-là, qui en prenait le nom ? Abbott-Smith comprend la seconde chose.
+[[Shaʾul-de-Tarsos|Shāʾūl]] ne l'écrit qu'une fois, pour mettre en garde : « *Prenez garde que personne ne fasse de vous son butin par la* filosofias *et une tromperie vide, selon la tradition des hommes* » (*Colossiens* 2:8). Le verset vise un enseignement qu'on propose aux Colossiens. Juge-t-il toute philosophie, ou celle-là, qui en prenait le nom ? Un dictionnaire comprend la seconde chose.
 
 ## D'où nous le savons
 

@@ -14,11 +14,11 @@
 
 (*hupagō* / ὑπάγω) est fait d'*agō*, « mener », et d'*hupo*, « sous ». Les Grecs l'employaient d'abord pour des chevaux : on les amène sous le joug. Puis pour une armée qu'on ramène en arrière. Celui qui se retire lui-même *hupagei* : il s'en va.
 
-Dans les récits sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], c'est un verbe de la langue de tous les jours. Il est absent des lettres de [[Shaʾul-de-Tarsos|Shāʾūl]]. Les disciples n'ont plus le temps de manger, « *car ceux qui venaient et ceux qui* hupagontes *étaient nombreux* » (*Marc* 6:31).
+Dans les récits sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], c'est un verbe de la langue de tous les jours. Il est absent des lettres de [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invite les siens à se reposer à l'écart, « *car ceux qui venaient et ceux qui* hupagontes *étaient nombreux* » (*Marc* 6:31). Ils n'avaient même pas le temps de manger.
 
 ### « Va »
 
-Le verbe sert beaucoup à donner un ordre. *Hupage*, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à ceux qu'il guérit : « hupage *en* **shālōm** » (*Marc* 5:34), « hupage *dans ta maison* » (*Marc* 2:11). ==L'ordre renvoie la personne à sa vie.==
+Le verbe sert beaucoup à donner un ordre. *Hupage*, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à ceux qu'il guérit : « hupage *en* **shālōm** » (*Marc* 5:34), « hupage *dans ta maison* » (*Marc* 2:11).
 
 Un second ordre suit souvent, sans « et » entre les deux. « Hupage, *lave-toi* », entend l'aveugle (*Jean* 9:7). Le premier verbe met en route, le second dit quoi faire.
 
@@ -28,7 +28,7 @@ Le même mot peut chasser. À l'accusateur qui l'éprouve, [[Yeshuaʿ-de-Natsrat
 
 Trente-deux des soixante-dix-neuf emplois sont dans *Jean*. Une question y revient : d'où vient-il, et où *hupagei*-t-il ? Elle se pose d'abord pour le vent, ou la **řūaḥ**, car le grec n'a qu'un mot : « *tu ne sais pas d'où il vient et où il* hupagei » (*Jean* 3:8).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit ensuite de lui-même : « *Où moi je* hupagō, *vous ne pouvez pas venir* » (*Jean* 8:21). Ceux qui l'écoutent se demandent s'il va se tuer. Aux disciples, il dit plus clairement : « *je* hupagō *vers celui qui m'a envoyé* » (*Jean* 16:5).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit ensuite de lui-même : « *Où moi je* hupagō, *vous ne pouvez pas venir* » (*Jean* 8:21). Ceux qui l'écoutent se demandent s'il va se tuer. Aux disciples, il dit vers qui il va : « *je* hupagō *vers celui qui m'a envoyé* » (*Jean* 16:5).
 
 Dans *Matthieu*, le verbe parle de sa mort sans la nommer : « *Le fils de l'homme* hupagei, *comme il est écrit à son sujet* » (*Matthieu* 26:24).
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme de cent ans attend un fils. Son corps est déjà comme mort, dit la lettre aux Romains, et le ventre de [[Sarah|Sāřāh]] aussi. Pourtant [[ʾAvraham|ʾAvřāhām]] « enedunamōthē *par la confiance* » (*Romains* 4:20). (*endunamoō* / ἐνδυναμόω) veut dire mettre de la force, *dunamis*, au-dedans de quelqu'un.
+Un homme de cent ans environ attend un fils. Son corps est déjà comme mort, dit la lettre aux Romains, et le ventre de [[Sarah|Sāřāh]] aussi. Pourtant [[ʾAvraham|ʾAvřāhām]] « enedunamōthē *par la confiance* » (*Romains* 4:20). (*endunamoō* / ἐνδυναμόω) veut dire mettre de la force, *dunamis*, au-dedans de quelqu'un.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] dit d'où elle lui vient : « *Je peux tout en celui qui* m'endunamounti » (*Philippiens* 4:13). La phrase d'avant parle de choses très simples : savoir être rassasié et avoir faim, être dans l'abondance et manquer.
 

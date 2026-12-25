@@ -10,9 +10,9 @@
 
 Des frères arrivent, et ce sont des étrangers. Leur ouvre-t-on ? Tout se joue sur un verbe, (*epidekhomai* / ἐπιδέχομαι), « recevoir », « admettre ».
 
-L'auteur de la lettre a écrit à la communauté, « *mais* [[Diotrefes|Diotrefēs]]*, qui aime être le premier parmi eux, ne nous* epidekhetai *pas* » (*3 Jean* 1:9). Le verset suivant ajoute : « *lui-même* n'epidekhetai *pas non plus les frères* ». Et ceux qui voudraient le faire, il les en empêche et les chasse (*3 Jean* 1:10).
+L'auteur de la lettre a écrit au **qāhāl**, « *mais* [[Diotrefes|Diotrefēs]]*, qui aime être le premier parmi eux, ne nous* epidekhetai *pas* » (*3 Jean* 1:9). Le verset suivant ajoute : « *lui-même* n'epidekhetai *pas non plus les frères* ». Et ceux qui voudraient le faire, il les en empêche et les chasse du **qāhāl** (*3 Jean* 1:10).
 
-La seconde fois, il s'agit d'accueillir des gens chez soi. La première fois, on peut comprendre de même, ou penser que [[Diotrefes|Diotrefēs]] n'accepte pas l'autorité de celui qui écrit. En grec, le verbe se dit aussi des choses : on *epidekhetai* un contrat, une charge, une condition.
+La seconde fois, il s'agit d'accueillir des gens chez soi. La première fois, on peut comprendre de même, ou penser que [[Diotrefes|Diotrefēs]] n'accepte pas l'autorité de celui qui écrit. En grec, le verbe se dit aussi d'une tâche dont on se charge, ou des clauses d'un bail qu'on accepte.
 
 ## D'où nous le savons
 

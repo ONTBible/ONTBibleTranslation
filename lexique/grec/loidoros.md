@@ -11,7 +11,7 @@
 
 Certains ont l'insulte à la bouche. Le grec a un nom pour eux : le (*loidoros* / λοίδορος), celui qui injurie. Le mot peut aussi qualifier une dispute, quand elle est faite d'injures.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois, à un chapitre de distance, et les deux fois dans une liste. Si un homme porte le nom de frère et qu'il est « *cupide, ou idolâtre, ou* loidoros, *ou ivrogne, ou rapace* », il ne faut pas même manger avec lui (*1 Corinthiens* 5:11). Plus loin, ni les voleurs ni les ivrognes, « *ni les* loidoroi, *ni les rapaces n'hériteront du règne d'***ʾĔlohīm** » (*1 Corinthiens* 6:10). ==L'homme qui blesse par la parole est rangé avec celui qui vole.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois, à un chapitre de distance, et les deux fois dans une liste. Si un homme porte le nom de frère et qu'il est « *cupide, ou idolâtre, ou* loidoros, *ou ivrogne, ou rapace* », il ne faut pas même manger avec lui (*1 Corinthiens* 5:11). Plus loin, ni les voleurs ni les ivrognes, « *ni les* loidoroi, *ni les rapaces n'hériteront du règne* d'**ʾĔlohīm** » (*1 Corinthiens* 6:10). ==L'homme qui blesse par la parole est rangé avec celui qui vole.==
 
 La Septante, la traduction grecque de la Bible hébraïque, le met pour l'homme ou la femme de querelles dans les *Proverbes*. Deux emplois seulement ont pu être comparés.
 

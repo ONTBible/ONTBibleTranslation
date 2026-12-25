@@ -10,9 +10,9 @@
 
 ### Faire voir par des actes
 
-On peut dire qu'on aime. On peut aussi le faire voir, et c'est (*endeiknumi* / ἐνδείκνυμι) : montrer du doigt, puis, dans la forme employée ici, ==montrer ce qu'on a en soi==. La lettre aux Hébreux parle de « *l'amour que vous avez* enedeixasthe *pour son* **shém** », en servant les autres (*Hébreux* 6:10).
+On peut dire qu'on aime. On peut aussi le faire voir, et c'est (*endeiknumi* / ἐνδείκνυμι) : montrer du doigt, puis, dans la forme employée ici, ==montrer ce qu'on a en soi==. La lettre aux Hébreux parle de « *l'amour que vous avez* enedeixasthe *pour son* **shém** », en servant ceux qui sont **qādōsh** (*Hébreux* 6:10).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] le dit de **gōyim** qui n'ont pas la *Tōřāh* : ils « endeiknuntai *l'œuvre de la* Tōřāh *écrite dans leur* **lév** » (*Romains* 2:15). Ce qui est écrit au-dedans se lit au-dehors.
+[[Shaʾul-de-Tarsos|Shāʾūl]] le dit de **gōyim** qui n'ont pas la *Tōřāh* : ils « endeiknuntai *l'œuvre de la* Tōřāh *écrite dans leur* **lév** » (*Romains* 2:15).
 
 ### Montrer du mal
 

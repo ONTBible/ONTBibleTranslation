@@ -8,7 +8,7 @@
 
 Dans la vieille langue grecque, (*apeileō* / ἀπειλέω) voulait dire ==annoncer haut ce que l'on va faire==. Cela pouvait être une promesse, une vantardise ou une menace. L'usage a gardé surtout la menace.
 
-À [[Yerushalayim|Yəřūshālayim]], un infirme a été guéri, tout le monde le sait, et le conseil ne peut pas le nier. Il lui reste ce moyen : « apeilēsōmetha, *qu'ils ne parlent plus à aucun homme en ce* **shém** » (*Actes* 4:17).
+À [[Yerushalayim|Yəřūshālayim]], un infirme a été guéri, tout le monde le sait, et le conseil ne peut pas le nier. Il lui reste la menace : « apeilēsōmetha, *qu'ils ne parlent plus à aucun homme en ce* **shém** » (*Actes* 4:17).
 
 La première lettre de [[Kefaʾ|Kéfāʾ]] regarde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de l'autre côté, celui de l'homme frappé : « *insulté, il ne rendait pas l'insulte ; souffrant, il n'*ēpeilei *pas, il s'en remettait à celui qui juge avec* **tsədāqāh** » (*1 Pierre* 2:23).
 

@@ -10,7 +10,7 @@
 
 ### Un doigt tendu
 
-« Idou *de l'eau ! Qu'est-ce qui empêche que je sois immergé ?* » (*Actes* 8:36). L'homme voyage, il aperçoit un point d'eau, il le montre. (*Idou* / ἰδού) vient du verbe voir, à la forme de l'ordre : « regarde ». Mais il s'est figé. Il ne porte plus le même accent que l'ordre, et il ne commande plus rien : il attire l'attention. « Voici » et « voilà » le rendent bien.
+« Idou *de l'eau ! Qu'est-ce qui empêche que je sois immergé ?* » (*Actes* 8:36). L'homme est en route, il arrive près d'un point d'eau, il le montre. (*Idou* / ἰδού) vient du verbe voir, à la forme de l'ordre : « regarde ». Mais il s'est figé. Il ne porte plus le même accent que l'ordre, et il ne commande plus rien : il attire l'attention. « Voici » et « voilà » le rendent bien.
 
 Dans la phrase de la route, aucun verbe ne dit « il y a ». *Idou* suffit. Les disciples parlent de même : « *Seigneur,* idou *ici deux épées* » (*Luc* 22:38).
 
@@ -22,11 +22,11 @@ Le grec classique l'emploie bien moins que ces textes. On trouve d'où vient l'h
 
 ### « Me voici »
 
-Un **malʾākh** de **YHWH** appelle [[ʾAvraham|ʾAvřāhām]] depuis le **shāmayim**. Il répond d'un mot : (*hinnénī* / הִנֵּנִי), « me voici » (*Genèse* 22:11). À [[Dammeseq|Dammèsèq]], un disciple appelé par son **shém** dans une vision répond en grec : « Idou *moi, Seigneur* » (*Actes* 9:10).
+Un **malʾākh** de **YHWH** appelle [[ʾAvraham|ʾAvřāhām]] depuis le **shāmayim**. [[ʾAvraham|ʾAvřāhām]] répond d'un mot : (*hinnénī* / הִנֵּנִי), « me voici » (*Genèse* 22:11). À [[Dammeseq|Dammèsèq]], un disciple appelé par son **shém** dans une vision répond en grec : « Idou *moi, Seigneur* » (*Actes* 9:10).
 
 ### Regarder avec l'oreille
 
-Le mot annonce aussi des paroles. Le grec ancien le disait déjà devant un bruit qu'on entend. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « Idou, *je vous dis un mystère* » (*1 Corinthiens* 15:51). Il n'y a rien à voir, il faut écouter.
+Le mot annonce aussi des paroles. Le grec ancien le disait déjà devant un bruit qu'on entend. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « Idou, *je vous dis un mystère* » (*1 Corinthiens* 15:51).
 
 Il marque enfin ce qui vient d'arriver : « *Les choses anciennes sont passées,* idou, *des choses nouvelles sont advenues* » (*2 Corinthiens* 5:17).
 

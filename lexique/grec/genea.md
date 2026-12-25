@@ -18,9 +18,9 @@ Le mot peut porter un jugement. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] soupire et de
 
 ### Le *dōř* hébreu
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 91 des 103 emplois comparés rendent (*dōř* / דּוֹר | *genea* / γενεά), la génération. L'hébreu aime le redoubler pour dire une durée qui passe de l'un à l'autre : la fidélité de **YHWH** tient « *ʿad doř wā-doř* », de génération en génération (*Psaumes* 100:5). Le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] garde ce pas : la bonté d'**ʾĔlohīm** va « *vers des* geneai *et des* geneai » (*Luc* 1:50).
+Dans la Septante, la traduction grecque de la Bible hébraïque, 91 des 103 emplois comparés rendent (*dōř* / דּוֹר | *genea* / γενεά), la génération. L'hébreu peut le redoubler, pour dire une durée qui passe de l'un à l'autre : la fidélité de **YHWH** tient « *ʿad doř wā-doř* », de génération en génération (*Psaumes* 100:5). Le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] garde ce pas : la bonté d'**ʾĔlohīm** va « *vers des* geneas *et des* geneas » (*Luc* 1:50).
 
-Un autre écho vient de *Deutéronome* 32:5, où le peuple est appelé « *dōř ʿiqqésh ū-fəthaltol* », une génération tordue et retorse. [[Shaʾul-de-Tarsos|Shāʾūl]] veut ses amis de [[Filippoi]] sans reproche « *au milieu d'une* genea *tordue et pervertie* » (*Philippiens* 2:15).
+Un autre écho vient de *Deutéronome* 32:5, où le peuple est appelé « *dōř ʿiqqésh ū-fəthaltol* », une génération tordue et retorse. [[Shaʾul-de-Tarsos|Shāʾūl]] veut ses amis de [[Filippoi]] sans reproche « *au milieu d'une* geneas *tordue et pervertie* » (*Philippiens* 2:15).
 
 ## D'où nous le savons
 

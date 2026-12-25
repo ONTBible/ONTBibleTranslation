@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Deux frères, au bord de la mer de [[Galil|Gālīl]], lancent un (*amfiblēstron* / ἀμφίβληστρον) : [[Kefaʾ|Shimʿōn]], qu'on appelle [[Kefaʾ|Kéfāʾ]], et Andreas, « *car ils étaient pêcheurs* » (*Matthieu* 4:18).
+Deux frères, au bord de la mer de [[Galil|Gālīl]], lancent un (*amfiblēstron* / ἀμφίβληστρον) : [[Kefaʾ|Shimʿōn]], qu'on appelle [[Kefaʾ|Kéfāʾ]], et [[Andreas]], « *car ils étaient pêcheurs* » (*Matthieu* 4:18).
 
 Le nom est fait de *amfi*, « autour », et de *ballō*, « jeter ». C'est ==ce qu'on jette autour== : ici l'épervier, un filet lancé à la main qui retombe sur le poisson et l'enferme. Les poètes grecs l'ont dit aussi d'un vêtement qui emprisonne celui qui le porte.
 

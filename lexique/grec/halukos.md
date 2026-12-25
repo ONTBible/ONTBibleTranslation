@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-De l'eau que l'on ne peut pas boire : (*halukos* / ἁλυκός) se dit de ce qui a le goût du sel, *hals*, et en particulier de l'eau saumâtre.
+Ce qui est salé, comme une eau saumâtre : (*halukos* / ἁλυκός) vient de *hals*, le sel.
 
-*Jacques* parle de la langue, qui bénit et qui maudit. Il prend la source en exemple, puis le figuier et la vigne, et finit ainsi : « *de* l'halukon *ne peut pas non plus faire de l'eau douce* » (*Jacques* 3:12).
+*Jacques* parle de la langue, qui bénit et qui maudit. Il prend la source en exemple, puis le figuier et la vigne, et finit ainsi : « *et ce qui est* halukon *ne peut pas non plus faire de l'eau douce* » (*Jacques* 3:12).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour la mer du Sel (*Nombres* 34:3), celle que nous appelons la mer Morte. On n'a pu y comparer que quatre emplois, et tous rendent *mèlaḥ*, le sel.
 

@@ -12,7 +12,7 @@
 
 La maison où l'on tient des gens attachés, la prison : (*desmōtērion* / δεσμωτήριον), un mot de la famille de *desmos*, le lien. L'autre nom, *fulakē*, vient de la garde qu'on y monte. Les deux peuvent désigner le même endroit : dans le récit des **shəlīḥīm** arrêtés à [[Yerushalayim|Yəřūshālayim]], on passe de l'un à l'autre d'une phrase à la suivante.
 
-On y envoie chercher les prisonniers, et les gardes reviennent : « *Le* desmōtērion, *nous l'avons trouvé fermé en toute sûreté, et les gardiens debout aux portes ; mais ayant ouvert, nous n'avons trouvé personne dedans* » (*Actes* 5:23).
+On y envoie chercher les prisonniers, et les hommes envoyés reviennent dire : « *Le* desmōtērion, *nous l'avons trouvé fermé en toute sûreté, et les gardiens debout aux portes ; mais ayant ouvert, nous n'avons trouvé personne dedans* » (*Actes* 5:23).
 
 À [[Filippoi]], ce sont les fondations du *desmōtērion* qui sont secouées (*Actes* 16:26). Et c'est dans un *desmōtērion* que [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] entend parler des œuvres de l'Oint, et qu'il envoie ses disciples lui demander : « *Es-tu celui qui vient, ou devons-nous en attendre un autre ?* » (*Matthieu* 11:3).
 

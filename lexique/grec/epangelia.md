@@ -26,7 +26,7 @@ Le mot glisse aussi de la parole à la chose. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]
 
 De là vient une tension dans la lettre aux Hébreux. Les anciens avaient la parole, et ils sont morts « *sans avoir reçu les* epangeliai, *mais ils les avaient vues de loin et saluées* » (*Hébreux* 11:13).
 
-D'autres s'impatientent et se moquent : « *Où est* l'epangelia *de sa venue ?* » (*2 Pierre* 3:4).
+Des moqueurs, eux, demandent : « *Où est* l'epangelia *de sa venue ?* » (*2 Pierre* 3:4).
 
 ### Quel hébreu dessous ?
 

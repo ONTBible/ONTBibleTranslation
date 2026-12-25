@@ -11,7 +11,7 @@
 
 Le verbe *fagein* veut dire « manger ». On en tire un nom pour celui qui mange trop : (*fagos* / φάγος), le glouton. Dans ses deux emplois, c'est une insulte.
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] est venu sans manger de pain ni boire de vin, et on a dit : il a un *daimonion*. Le fils de l'homme est venu en mangeant et en buvant. « *Et vous dites : Voici un homme* fagos *et buveur de vin, ami des péagers et de ceux qui manquent la cible* » (*Luc* 7:34).
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] est venu sans manger de pain ni boire de vin, et l'on a dit qu'il avait un *daimonion*. Le fils de l'homme est venu en mangeant et en buvant. « *Et vous dites : Voici un homme* fagos *et buveur de vin, ami des péagers et de ceux qui manquent la cible* » (*Luc* 7:34).
 
 *Matthieu* 11:19 rapporte la même parole, avec « ils disent » au lieu de « vous dites ». Dans les deux récits, c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui-même qui répète l'insulte. Il la met à côté de l'autre reproche : l'un ne mangeait pas, l'autre mange trop.
 

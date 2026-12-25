@@ -11,7 +11,7 @@
 
 Une armée détruite, une ville ruinée, des arbres perdus : (*kataftheirō* / καταφθείρω), c'est abîmer jusqu'au bout. *Ftheirō* veut déjà dire « gâter, détruire ». Le verbe se dit aussi des personnes que l'on corrompt.
 
-La deuxième lettre à [[Timoteos|Timotheos]] parle d'hommes qui apprennent toujours et n'arrivent jamais à connaître la vérité. Elle les compare à [[Iannes|Iannēs]] et [[Iambres|Iambrēs]], qui s'opposèrent à [[Mosheh|Moshèh]] : « *eux aussi s'opposent à la vérité, hommes à l'intelligence* kateftharmenoi » (*2 Timothée* 3:8). La forme dit un état : le dégât est fait. Le verset ajoute que leur confiance n'a pas résisté à l'épreuve.
+La deuxième lettre à [[Timoteos|Timotheos]] parle d'hommes qui s'introduisent dans les maisons et y captivent des femmes (*2 Timothée* 3:6). Elle les compare à [[Iannes|Iannēs]] et [[Iambres|Iambrēs]], qui s'opposèrent à [[Mosheh|Moshèh]] : « *eux aussi s'opposent à la vérité, hommes à l'intelligence* kateftharmenoi » (*2 Timothée* 3:8). La forme dit un état : le dégât est fait. Le verset ajoute que, pour la confiance, ils ne passent pas l'épreuve.
 
 ## D'où nous le savons
 

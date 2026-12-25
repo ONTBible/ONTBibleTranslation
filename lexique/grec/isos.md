@@ -12,7 +12,7 @@ Des ouvriers ont peiné toute la journée. Les derniers venus n'ont travaillé q
 
 On le dit aussi de deux choses qui se recouvrent. Beaucoup témoignent faussement contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *et les témoignages n'étaient pas* isai » (*Marc* 14:56) : ils ne concordaient pas. Prêter pour recevoir *ta isa*, c'est attendre l'équivalent (*Luc* 6:34).
 
-Dans *Jean*, des *Yəhūdīm* cherchent à tuer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Entre autres raisons, il appelait **ʾĔlohīm** son propre père, « *se faisant lui-même* ison *à* **ʾĔlohīm** » (*Jean* 5:18).
+Dans *Jean*, les [[Ioudaioi|Yəhūdīm]] cherchent à tuer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Entre autres raisons, il appelait **ʾĔlohīm** son propre père, « *se faisant lui-même* ison *à* **ʾĔlohīm** » (*Jean* 5:18).
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu placé dessous est assez souvent un petit préfixe, (*kə-* / כְּ), « comme » : sept emplois sur dix-sept.
 

@@ -6,9 +6,9 @@
 
 ## Ce que le mot dit
 
-Au désert, un matin, le sol est couvert de quelque chose de fin. Les fils de [[Yisraʾel|Yisřāʾél]] se demandent : « *mān hūʾ* », car « *ils ne savaient pas ce que c'était* » (*Exode* 16:15). Ils l'appellent (*mān* / מָן | *manna* / μάννα). Le grec a pris le mot tel quel, sans le traduire.
+Au désert, un matin, le sol est couvert de quelque chose de fin. Les fils de [[Yisraʾel|Yisřāʾél]] se demandent : « *mān hūʾ* », « qu'est-ce ? », car « *ils ne savaient pas ce que c'était* » (*Exode* 16:15). Ils l'appellent (*mān* / מָן | *manna* / μάννα). Le grec a gardé le mot sans le traduire.
 
-Il avait déjà un *manna* à lui : la poudre, les petits grains de l'encens. Les deux mots se ressemblent par hasard, semble-t-il.
+Il avait déjà un *manna* à lui : la poudre, les petits grains de l'encens. Les deux mots se ressemblent, mais celui du désert vient de l'hébreu.
 
 À [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], la foule rappelle : « *Nos pères ont mangé le* manna *dans le désert* » (*Jean* 6:31). Il répond : « *Vos pères ont mangé dans le désert le* manna, *et ils sont morts* » (*Jean* 6:49). Il vient de dire qu'il est, lui, le pain de la vie.
 

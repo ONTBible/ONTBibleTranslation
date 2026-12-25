@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Deux cents deniers de pain. C'est la somme que les disciples avancent devant la foule à nourrir (*Marc* 6:37). [[Filippos-l-un-des-Douze|Filippos]] trouve que ce serait encore trop peu : « *des pains pour* diakosioi *deniers ne leur suffisent pas, pour que chacun en reçoive un peu* » (*Jean* 6:7).
+Deux cents deniers de pain. C'est la somme que les disciples nomment devant la foule à nourrir (*Marc* 6:37). [[Filippos-l-un-des-Douze|Filippos]] trouve que ce serait encore trop peu : « *des pains pour* diakosiōn *deniers ne leur suffisent pas, pour que chacun en reçoive un peu* » (*Jean* 6:7).
 
-Le nombre (*diakosioi* / διακόσιοι), « deux cents », sert à compter des pièces, des hommes, une distance. La barque des disciples est à environ deux cents coudées de la terre (*Jean* 21:8). Pour emmener [[Shaʾul-de-Tarsos|Shāʾūl]] de nuit à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], l'officier fait préparer « diakosioi *soldats* », et encore deux cents hommes d'une autre troupe (*Actes* 23:23).
+Le nombre (*diakosioi* / διακόσιοι), « deux cents », sert à compter des pièces, des hommes, une distance. La barque des disciples est à environ deux cents coudées de la terre (*Jean* 21:8). Pour emmener [[Shaʾul-de-Tarsos|Shāʾūl]] de nuit à [[Kaisareia-au-bord-de-la-mer|Kaisareia]], l'officier fait préparer « diakosious *soldats* », soixante-dix cavaliers et encore deux cents hommes d'une autre troupe (*Actes* 23:23).
 
 ### Deux fois cent, en un mot
 

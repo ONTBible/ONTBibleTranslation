@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un linge de lin, une serviette qu'on noue sur soi pour servir ou s'essuyer : (*lention* / λέντιον). Le mot est latin, *linteum*, passé en grec. Le même nom a donné celui d'un employé, sans doute le garçon des bains. Ses deux emplois se suivent, dans une même scène.
+Un linge de lin, une serviette : c'est le (*lention* / λέντιον). Le mot est latin, *linteum*, passé en grec. Le même nom a donné celui d'un employé, sans doute le garçon des bains. Ses deux emplois se suivent, dans une même scène.
 
 Pendant le repas, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lève, dépose ses vêtements, « *et, prenant un* lention, *il s'en ceignit* » (*Jean* 13:4). Il verse de l'eau dans un bassin. Il se met à laver les pieds des disciples « *et à les essuyer avec le* lentiō *dont il était ceint* » (*Jean* 13:5).
 

@@ -8,7 +8,7 @@
 
 Une corde bien tendue ne pend nulle part. L'(*ekteneia* / ἐκτένεια) est cette tension chez quelqu'un : une ardeur qui ne se relâche pas. Le mot vient d'un adjectif, *ektenēs*, « tendu ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] se défend devant le roi [[Agrippas]]. On le juge, dit-il, pour l'espérance donnée aux pères, celle que « *nos douze tribus, rendant leur culte en* ekteneia *nuit et jour, espèrent atteindre* » (*Actes* 26:7). Et ce sont des *Yəhūdīm*, ajoute-t-il, qui l'accusent pour cette espérance-là.
+[[Shaʾul-de-Tarsos|Shāʾūl]] se défend devant le roi [[Agrippas]]. On le juge, dit-il, parce qu'il espère en la promesse faite aux pères, celle que « *nos douze tribus, rendant leur culte en* ekteneia *nuit et jour, espèrent atteindre* » (*Actes* 26:7). Et ce sont des [[Ioudaioi|Yəhūdīm]], ajoute-t-il, qui l'accusent pour cette espérance-là.
 
 ## D'où nous le savons
 

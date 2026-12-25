@@ -16,13 +16,13 @@ Son contraire est bâtir. [[Shaʾul-de-Tarsos|Shāʾūl]] les oppose : « *si j
 
 ### Défaire une loi
 
-En grec, on *kataluō* aussi une loi, quand on lui ôte sa force. « *Ne pensez pas que je sois venu* katalusai *la* Tōřāh *ou les* **nəvīʾīm** » (*Matthieu* 5:17). La même phrase dit en face : remplir.
+Le verbe se dit aussi d'une loi à laquelle on ôte sa force. « *Ne pensez pas que je sois venu* katalusai *la* Tōřāh *ou les* **nəvīʾīm** » (*Matthieu* 5:17). La même phrase dit en face : remplir.
 
-[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] applique le verbe à ce que font les disciples. Si elle vient des hommes, « *elle sera* kataluthēsetai ». Si elle vient d'**ʾĔlohīm**, « *vous ne pourrez pas les* katalusai » (*Actes* 5:38-39).
+[[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] applique le verbe à l'œuvre des disciples. Si elle vient des hommes, dit-il, elle sera défaite. Si elle vient d'**ʾĔlohīm**, « *vous ne pourrez pas les* katalusai » (*Actes* 5:38-39).
 
 ### Défaire l'attelage
 
-Le soir venu, le voyageur délie ses bêtes. Le verbe a donc pris un sens paisible : ==faire halte, loger==. Il paraît deux fois ainsi. Les Douze veulent que la foule aille « katalusōsin » dans les villages (*Luc* 9:12). Et l'on murmure contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], entré « katalusai » chez un homme qui manque la cible (*Luc* 19:7).
+Le soir venu, le voyageur délie ses bêtes. Le verbe a donc pris un sens paisible : ==faire halte, loger==. Il paraît deux fois ainsi. Le jour baisse, et les Douze demandent que la foule aille loger dans les villages et les fermes d'alentour (*Luc* 9:12). Ailleurs, on murmure contre [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Il est entré* katalusai *chez un homme qui manque la cible* » (*Luc* 19:7).
 
 ## D'où nous le savons
 

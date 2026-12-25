@@ -10,7 +10,7 @@
 
 ### Le mot grec : un testament
 
-Un homme dispose de ses biens pour le jour où il sera mort. Chez les Grecs, cet acte s'appelle le plus souvent (*diathēkē* / διαθήκη), du verbe *diatithemai*, « disposer ». Le français l'a rendu par « testament », jusque dans le titre « Nouveau Testament ». [[Shaʾul-de-Tarsos|Shāʾūl]] part de là : la *diathēkē* d'un homme, « *une fois ratifiée, personne ne l'annule ni n'y ajoute* » (*Galates* 3:15).
+Un homme dispose de ses biens pour le jour où il sera mort. Chez les Grecs, cet acte s'appelle le plus souvent (*diathēkē* / διαθήκη), du verbe *diatithemai*, « disposer ». Le français l'a rendu par « testament », jusque dans le titre « Nouveau Testament ». [[Shaʾul-de-Tarsos|Shāʾūl]] prend l'exemple de la *diathēkē* d'un homme : « *une fois ratifiée, personne ne l'annule ni n'y ajoute* » (*Galates* 3:15). On y lit un testament, ou un accord entre hommes ; on en discute.
 
 ### Le mot hébreu : la bəřīth
 

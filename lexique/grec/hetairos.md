@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-On mange à la même table, on sert le même chef, on suit le même maître : on est (*hetairos* / ἑταῖρος), compagnon. Les Grecs l'ont dit des compagnons d'armes, des élèves de Socrate, des cavaliers des rois de Macédoine. Le mot dit qu'on partage quelque chose. Il ne dit pas forcément qu'on s'aime, comme le fait *filos*, « ami ».
+On mange à la même table, on sert le même chef, on suit le même maître : on est (*hetairos* / ἑταῖρος), compagnon. Les Grecs l'ont dit des compagnons d'armes, des élèves de Socrate, des cavaliers des rois de Macédoine. Le mot dit qu'on partage quelque chose.
 
 *Matthieu* est seul à l'employer, trois fois, et toujours pour interpeller quelqu'un. Un maître répond à l'ouvrier qui se plaint : « Hetaire, *je ne te fais pas de tort* » (*Matthieu* 20:13). Un roi s'adresse à un convive : « Hetaire, *comment es-tu entré ici sans avoir un vêtement de noces ?* » (*Matthieu* 22:12).
 

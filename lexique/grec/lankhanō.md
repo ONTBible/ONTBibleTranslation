@@ -10,7 +10,7 @@
 
 Des soldats ont devant eux une tunique sans couture. « *Ne la déchirons pas, mais* lakhōmen *pour elle, à qui elle sera* » (*Jean* 19:24) : tirons-la au sort. Voilà (*lankhanō* / λαγχάνω). Le plus souvent, le verbe regarde le résultat : ==recevoir par le sort, avoir en partage==. Les Grecs le disent d'une part de butin.
 
-[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est **kohén**. Selon l'usage du service, « elakhe *d'entrer dans le sanctuaire du Seigneur pour brûler l'encens* » (*Luc* 1:9). Le sort l'a désigné.
+[[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] est **kohén**. Selon l'usage du service, « elakhe *de brûler l'encens, en entrant dans le sanctuaire du Seigneur* » (*Luc* 1:9). Le sort l'a désigné.
 
 Deux autres emplois ne montrent aucun tirage. [[Kefaʾ|Kéfāʾ]] dit de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] : « elakhen *la part de ce service* » (*Actes* 1:17). Et une lettre s'adresse « *à ceux qui* lakhousin *une confiance du même prix que la nôtre* » (*2 Pierre* 1:1) : la confiance aussi s'y reçoit en partage.
 

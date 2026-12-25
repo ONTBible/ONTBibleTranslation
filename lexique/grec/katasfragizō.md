@@ -12,7 +12,7 @@
 
 On presse un sceau, et la chose est fermée. Personne ne l'ouvrira sans que cela se voie. *Sfragizō* veut dire sceller ; (*katasfragizō* / κατασφραγίζω), c'est sceller complètement, tenir bien clos.
 
-Dans la main droite de celui qui est assis sur le trône, il y a un livre, « *écrit au-dedans et au dos,* katesfragismenon *de sept sceaux* » (*Apocalypse* 5:1). L'écriture est là, des deux côtés, et on ne peut pas la lire. La suite du récit cherche qui est digne de l'ouvrir.
+Sur la main droite de celui qui est assis sur le trône, il y a un livre, « *écrit au-dedans et au dos,* katesfragismenon *de sept sceaux* » (*Apocalypse* 5:1). L'écriture est là, des deux côtés, et on ne peut pas la lire. La suite du récit cherche qui est digne de l'ouvrir.
 
 ## D'où nous le savons
 

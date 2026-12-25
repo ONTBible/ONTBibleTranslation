@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le verbe (*eunoukhizō* / εὐνουχίζω) veut dire castrer, faire de quelqu'un un *eunoukhos*, un eunuque. C'est un geste de lame, et les Grecs l'emploient au sens propre.
+Le verbe (*eunoukhizō* / εὐνουχίζω) veut dire castrer, faire de quelqu'un un *eunoukhos*, un eunuque. Les Grecs l'emploient au sens propre.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie deux fois dans une même phrase, et le verbe y change de sujet. Il y a ceux qui « eunoukhisthēsan *par les* **ʾănāshīm** » : on le leur a fait. Il y a ceux qui « eunoukhisan *eux-mêmes à cause du règne du* **shāmayim** » : ils se le sont fait (*Matthieu* 19:12).
 

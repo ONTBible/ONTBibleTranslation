@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Cinq mille hommes sont dans un lieu désert, et le soir vient. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ses disciples : « *Faites-les s'étendre par* klisiai *d'environ cinquante* » (*Luc* 9:14). Le mot ne paraît qu'ici.
+Cinq mille hommes sont dans un lieu désert, et le soir vient. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à ses disciples : « *Faites-les s'étendre par* klisias *d'environ cinquante* » (*Luc* 9:14). Le mot ne paraît qu'ici.
 
-Une (*klisia* / κλισία) est d'abord un endroit où l'on s'allonge, de *klinō*, « incliner ». Dans la vieille poésie grecque, c'est la cabane, ou la baraque du soldat. Puis c'est le lit de table, et enfin le groupe de gens qui mangent ensemble. *Luc* prend ce dernier sens. Il n'y a pourtant ni lit ni table : on s'étend par terre, comme des convives.
+Une (*klisia* / κλισία) est d'abord un endroit où l'on s'allonge, de *klinō*, « incliner ». Dans la vieille poésie grecque, c'est la cabane, ou la baraque du soldat. Puis c'est le lit de table, et enfin le groupe de gens qui mangent ensemble. *Luc* prend ce dernier sens. Le lieu est pourtant désert, et il n'y a que cinq pains et deux poissons (*Luc* 9:12-13).
 
 ## D'où nous le savons
 

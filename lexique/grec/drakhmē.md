@@ -15,7 +15,7 @@ La (*drakhmē* / δραχμή) est la monnaie d'argent des Grecs. Elle vaut six 
 
 Avant d'être une pièce, c'était un poids. Et le nom vient d'un verbe qui veut dire empoigner, *drassomai* : ==ce que la main peut tenir==, une poignée.
 
-La parabole ne dit pas ce que la femme possède d'autre, ni pourquoi elle a ces dix pièces. Elle compte seulement : dix, puis une qui manque.
+La parabole ne dit pas ce que la femme possède d'autre, ni pourquoi elle a ces dix pièces.
 
 ## D'où nous le savons
 

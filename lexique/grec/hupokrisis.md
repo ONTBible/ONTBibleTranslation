@@ -11,11 +11,11 @@
 
 ## Ce que le mot dit
 
-L'(*hupokrisis* / ὑπόκρισις) est d'abord le jeu de l'acteur. C'est aussi la manière dont un orateur dit son discours, et jusqu'au ton d'un chien qui aboie : le chasseur y reconnaît si la bête cherche ou si elle a trouvé. Dans tous les cas, il s'agit de ==ce qui s'entend et se voit du dehors==. De là vient notre « hypocrisie ».
+L'(*hupokrisis* / ὑπόκρισις) est, à Athènes, le jeu de l'acteur. C'est aussi la manière dont un orateur dit son discours, et jusqu'au ton d'un chien qui aboie : le chasseur y reconnaît si la bête cherche ou si elle a trouvé. Dans tous les cas, il s'agit de ==ce qui s'entend et se voit du dehors==. De là vient notre « hypocrisie ».
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] oppose justement les deux côtés : « *au-dehors vous paraissez aux hommes* **tsaddīqīm**, *mais au-dedans vous êtes pleins d'*hupokrisis » (*Matthieu* 23:28). Ailleurs, il la compare à un levain (*Luc* 12:1).
 
-Elle peut naître de la peur. À [[Antiokheia-de-Syrie|Antiokheia]], [[Kefaʾ|Kéfāʾ]] mangeait avec les **gōyim**. Des gens arrivent d'auprès de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], il les craint et se met à part. D'autres font comme lui, « *si bien que même* [[Barnabas]] *fut entraîné par leur* hupokrisis » (*Galates* 2:13).
+Elle peut naître de la peur. À [[Antiokheia-de-Syrie|Antiokheia]], [[Kefaʾ|Kéfāʾ]] mangeait avec les **gōyim**. Des gens arrivent d'auprès de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], il les craint et se met à part. Les autres [[Ioudaioi|Yəhūdīm]] font comme lui, « *si bien que même* [[Barnabas]] *fut entraîné par leur* hupokrisis » (*Galates* 2:13).
 
 ## D'où nous le savons
 

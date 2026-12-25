@@ -16,15 +16,15 @@ Il est partout : 5 546 emplois. Le plus souvent, (*autos* / αὐτός) remplac
 
 Le verbe grec se passe de sujet : sa terminaison suffit. Quand *autos* est là en plus, comme sujet, il appuie. « *Tu appelleras son* **shém** [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *car* autos *délivrera son peuple* » (*Matthieu* 1:21) : ==c'est lui qui==. Les vagues recouvrent la barque, « *mais* autos *dormait* » (*Matthieu* 8:24).
 
-Il peut appuyer sur n'importe qui. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dit à ses disciples : « autoi, *vous-mêmes, vous me rendez témoignage* » (*Jean* 3:28). Dans une maison grecque, *autos* tout seul pouvait vouloir dire « le maître ». Et notre « auto- » en sort : ce qui se fait de soi-même.
+Il peut appuyer sur n'importe qui. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dit à ses disciples : « autoi, *vous-mêmes, vous me rendez témoignage* » (*Jean* 3:28). Chez les Grecs, *autos* tout seul pouvait vouloir dire « le maître ». Et notre « auto- » en sort : ce qui se fait de soi-même.
 
 ### Le même
 
-Avec l'article devant, le sens change : *ho autos*, « le même ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'éloigne une deuxième fois et prie « *en disant la même parole* » (*Marc* 14:39). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Il y a diversité de dons, mais c'est la même* **Řūaḥ** » (*1 Corinthiens* 12:4). Et *epi to auto*, « sur le même », veut dire « ensemble, au même endroit » : les *Pəřūshīm* s'y rassemblent (*Matthieu* 22:34).
+Avec l'article devant, le sens change : *ho autos*, « le même ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'éloigne une deuxième fois et prie « *en disant la même parole* » (*Marc* 14:39). [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Il y a diversité de dons, mais c'est la même* **Řūaḥ** » (*1 Corinthiens* 12:4). Et *epi to auto*, « sur le même », veut dire « ensemble, au même endroit » : les [[Farisaioi|Pəřūshīm]] s'y rassemblent (*Matthieu* 22:34).
 
 ### Une habitude d'hébreu
 
-La Septante, la traduction grecque de la Bible hébraïque, emploie ce mot sans arrêt : 13 534 emplois comparés, la grande majorité pour le pronom hébreu « il, lui ». L'hébreu l'accroche volontiers au bout du nom : *shém*, « nom », *shəmō*, « son nom ». Le grec a besoin d'un mot à part, et *autos* revient sans cesse.
+La Septante, la traduction grecque de la Bible hébraïque, emploie ce mot sans arrêt : 13 534 emplois comparés, la grande majorité pour le pronom hébreu « il, lui ». L'hébreu l'accroche volontiers au bout du nom : **shém**, « nom », *shəmō*, « son nom ». Le grec a besoin d'un mot à part, et *autos* revient sans cesse.
 
 L'hébreu répète aussi « lui » là où le grec s'en passerait. Une femme vient, « *dont la petite fille* d'elle *avait une* **řūaḥ** *impure* » (*Marc* 7:25). En français, ce « d'elle » est de trop. Abbott-Smith le rapproche de la tournure hébraïque.
 

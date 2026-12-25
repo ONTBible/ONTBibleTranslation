@@ -14,13 +14,13 @@ C'est chez *Luc* qu'on trouve ce nombre le plus souvent : 11 emplois sur 25. Dix
 
 ### « Les dix »
 
-Avec l'article, le nombre devient un groupe. À [[Athenai|Athēnai]], « les dix » étaient les grands orateurs. Ici, ce sont les disciples moins deux : quand [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ont demandé les premières places, « *les* deka, *ayant entendu, commencèrent à s'indigner* » (*Marc* 10:41).
+Avec l'article, le nombre devient un groupe. À [[Athenai|Athēnai]], « les dix » étaient les grands orateurs. Ici, ce sont les Douze moins deux : quand [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] ont demandé les premières places, « *les* deka, *ayant entendu, commencèrent à s'indigner* » (*Marc* 10:41).
 
 ### L'hébreu dessous
 
 La Septante, la traduction grecque de la Bible hébraïque, offre 233 emplois comparés. Dans 141, l'hébreu a (*ʿèsèř* / עֶשֶׂר | *deka* / δέκα) ou sa seconde forme, *ʿăsāřāh*, car l'hébreu accorde ce nombre avec ce qu'il compte. C'est aussi le nombre des « *dix* **dəvāřīm** » écrits sur les tables (*Exode* 34:28).
 
-« *Vous aurez une détresse de* deka *jours* », dit l'*Apocalypse* à une communauté qu'elle encourage (*Apocalypse* 2:10). On y entend d'ordinaire un temps court.
+« *Vous aurez une détresse de* deka *jours* », dit l'*Apocalypse* à une communauté qu'elle encourage (*Apocalypse* 2:10). On peut y entendre un temps court.
 
 ## D'où nous le savons
 

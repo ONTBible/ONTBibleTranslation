@@ -13,7 +13,7 @@ Avoir la main sur quelqu'un ou sur quelque chose. (*exousiazō* / ἐξουσι�
 
 Au repas, les disciples se disputent la première place. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur montre les rois des **gōyim** : « *ceux qui* exousiazontes *sur eux se font appeler bienfaiteurs* » (*Luc* 22:25). Puis il ajoute : « *Vous, pas ainsi* » (*Luc* 22:26).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] joue sur la parenté du mot avec *exestin*, « il est permis » : « *Tout m'est permis, mais moi, je n'*exousiasthēsomai *par rien* » (*1 Corinthiens* 6:12). Rien n'aura la main sur lui.
+[[Shaʾul-de-Tarsos|Shāʾūl]] joue sur la parenté du mot avec *exestin*, « il est permis » : « *Tout m'est permis, mais moi, je n'*exousiasthēsomai *par rien* » (*1 Corinthiens* 6:12). Le grec permet aussi « par personne ».
 
 Sur le couple, il écrit une phrase à deux faces. « *La* **ʾishshāh** n'exousiazei *pas sur son propre corps, mais* l'**ʾīsh** » ; et « *de même* » pour l'**ʾīsh**, dont le corps relève de la **ʾishshāh** (*1 Corinthiens* 7:4).
 

@@ -14,7 +14,7 @@ Une balance penche d'un côté. Une armée recule. Une tête se pose. Pour ces m
 
 ### Le jour, les armées
 
-Le jour aussi s'incline. Deux disciples retiennent un voyageur : « *Reste avec nous, car le soir approche et déjà le jour* » penche (*Luc* 24:29). La lettre aux Hébreux parle de ceux qui « eklinan *des armées étrangères* » (*Hébreux* 11:34), qui les firent plier.
+Le jour aussi s'incline. Deux disciples retiennent un voyageur : « *Reste avec nous, car le soir approche et déjà le jour* kekliken » (*Luc* 24:29). La lettre aux Hébreux parle de ceux qui « eklinan *des armées étrangères* » (*Hébreux* 11:34), qui les firent plier.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le verbe rend surtout (*nātāh* / נָטָה | *klinō* / κλίνω), « étendre », 16 fois sur 21. C'est ce verbe hébreu qu'on entend dans la prière « *Incline ton oreille,* **YHWH**, *et écoute* » (*2 Rois* 19:16).
 

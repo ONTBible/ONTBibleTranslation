@@ -12,7 +12,7 @@ Le (*gala* / γάλα) est le lait. Le grec le voyait aussi dans la sève blanch
 
 La Septante, la traduction grecque de la Bible hébraïque, le prend pour (*ḥālāv* / חָלָב | *gala* / γάλα) dans 33 emplois comparés sur 35. C'est le lait de l'**ʾèřèts** promise, où coulent « lait et miel » (*Deutéronome* 6:3).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle une fois du lait ordinaire : le berger se nourrit de celui de son troupeau (*1 Corinthiens* 9:7). Les autres emplois sont des images, et elles ne vont pas dans le même sens. Aux Corinthiens, il écrit : « *Je vous ai fait boire du* gala, *non de la nourriture solide, car vous n'en étiez pas encore capables* » (*1 Corinthiens* 3:2). La lettre aux Hébreux fait le même reproche à des gens qui devraient déjà enseigner (*Hébreux* 5:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle une fois du lait ordinaire : le berger se nourrit de celui de son troupeau (*1 Corinthiens* 9:7). Les autres emplois sont des images, et elles ne vont pas dans le même sens. Aux Corinthiens, il écrit : « *Je vous ai fait boire du* gala, *non de la nourriture, car vous n'en étiez pas encore capables* » (*1 Corinthiens* 3:2). La lettre aux Hébreux fait le même reproche à des gens qui devraient déjà enseigner (*Hébreux* 5:12).
 
 [[Kefaʾ|Kéfāʾ]], lui, en fait un désir : « *comme des enfants qui viennent de naître, désirez le* gala […] *sans tromperie* » (*1 Pierre* 2:2).
 

@@ -16,9 +16,9 @@ Un homme vient d'être guéri de sa lèpre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l
 
 ### Les tables et la tente
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*ʿédūth* / עֵדוּת | *marturion* / μαρτύριον), « témoignage » : 33 emplois comparés sur 53. Cette *ʿédūth* a un poids et une place. Ce sont les deux tables, « *tables de pierre écrites du doigt d'***ʾĔlohīm** » (*Exode* 31:18), et on les pose dans le coffre (*Exode* 25:16).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour (*ʿédūth* / עֵדוּת | *marturion* / μαρτύριον), « témoignage » : 33 emplois comparés sur 53. Cette *ʿédūth* a un poids et une place. Ce sont les deux tables, « *tables de pierre écrites du doigt* d'**ʾĔlohīm** » (*Exode* 31:18), et on les pose dans le coffre (*Exode* 25:16).
 
-De là vient « *la tente du* marturion », que les pères avaient au désert (*Actes* 7:44) et que l'Apocalypse voit s'ouvrir dans les **shāmayim** (*Apocalypse* 15:5). En hébreu, cette tente s'appelle souvent celle du *mōʿéd*, de la rencontre. ==Le grec a entendu le témoignage là où l'hébreu disait le rendez-vous.==
+Les pères avaient au désert « *la tente du* marturion » (*Actes* 7:44). Dans l'Apocalypse, c'est le sanctuaire de cette tente qui s'ouvre dans les **shāmayim** (*Apocalypse* 15:5). Dans la Septante, l'expression traduit l'hébreu *ʾohèl mōʿéd*, la tente de la rencontre. ==Le grec dit le témoignage là où l'hébreu disait le rendez-vous.==
 
 ### Ce qu'on annonce
 

@@ -11,7 +11,7 @@
 
 Un homme a été condamné, et il va mourir. Le grec l'appelle (*epithanatios* / ἐπιθανάτιος), « condamné à mort », de *epi* et de *thanatos*, « la mort ». Le même adjectif se dit des torches qu'on porte à des funérailles.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour lui-même et ses compagnons, face à des Corinthiens qui se croient déjà rois : « **ʾĔlohīm** *nous a exposés, nous les* **shəlīḥīm**, *les derniers, comme des* epithanatioi, *car nous sommes devenus un spectacle pour le monde, pour les* **malʾākhīm** *et pour les humains* » (*1 Corinthiens* 4:9). « Spectacle » est en grec *theatron*, le théâtre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour lui-même et ses compagnons, face à des Corinthiens qui se croient déjà rois. Il lui semble, dit-il, que « **ʾĔlohīm** *nous a exposés, nous les* **shəlīḥīm**, *les derniers, comme des* epithanatioi, *car nous sommes devenus un spectacle pour le monde, pour les* **malʾākhīm** *et pour les humains* » (*1 Corinthiens* 4:9). « Spectacle » est en grec *theatron*, le théâtre.
 
 ## D'où nous le savons
 

@@ -22,7 +22,7 @@ Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Heureux les doux, car ils* k
 
 Un homme accourt, tombe à genoux devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et demande : « *Que ferai-je pour* klēronomēsō *la vie* aiōnios *?* » (*Marc* 10:17). Un expert de la *Tōřāh* pose presque la même question, pour l'éprouver (*Luc* 10:25).
 
-Le verbe sert aussi à fermer la porte. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Les injustes ne* klēronomēsousin *pas le règne* » d'**ʾĔlohīm** (*1 Corinthiens* 6:9). Et il reprend la parole de [[Sarah|Sāřāh]] contre [[Hagar|Hāgāř]] : le fils de la servante « *ne* klēronomēsei *pas avec le fils de la femme libre* » (*Galates* 4:30).
+Le verbe sert aussi à fermer la porte. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Des injustes ne* klēronomēsousin *pas le règne* » d'**ʾĔlohīm** (*1 Corinthiens* 6:9). Et il reprend la parole de [[Sarah|Sāřāh]] contre [[Hagar|Hāgāř]] : le fils de la servante « *ne* klēronomēsei *pas avec le fils de la femme libre* » (*Galates* 4:30).
 
 ## D'où nous le savons
 

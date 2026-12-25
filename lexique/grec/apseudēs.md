@@ -10,7 +10,7 @@
 
 D'un oracle, d'un devin, d'un dieu, les Grecs disaient parfois qu'il était (*apseudēs* / ἀψευδής) : sans mensonge, sûr. *Pseudos* est le mensonge, que nous gardons dans « pseudonyme » ; le *a-* le nie.
 
-La lettre à [[Titos]] le dit une fois, d'**ʾĔlohīm**. Elle parle d'une espérance de vie *aiōnios* « *que* l'apseudēs **ʾĔlohīm** *a promise avant les temps de l'âge* » (*Tite* 1:2). Dix versets plus loin, un proverbe traite les gens de [[Krete|Krētē]] de *pseustai*, « menteurs ». Les deux mots sont de la même famille.
+La lettre à [[Titos]] le dit une fois, d'**ʾĔlohīm**. Elle parle d'une espérance de vie *aiōnios* « *que* l'apseudēs **ʾĔlohīm** *a promise avant les temps de l'âge* » (*Tite* 1:2). Dix versets plus loin, la lettre cite un homme de [[Krete|Krētē]], qui traite les siens de *pseustai*, « menteurs ». Les deux mots sont de la même famille.
 
 ## D'où nous le savons
 

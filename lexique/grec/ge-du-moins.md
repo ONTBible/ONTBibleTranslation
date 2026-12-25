@@ -10,13 +10,13 @@
 
 ### Un appui de la voix
 
-(*ge* / γέ) est un mot minuscule qui se colle à celui qui le précède et le fait ressortir. En français, nous le ferions avec la voix, ou en écrivant le mot en italique. Quand on le traduit, c'est par « du moins », « au moins », « justement ». Souvent, il ne se traduit pas.
+(*ge* / γέ) est un mot minuscule qui se colle à celui qui le précède et le fait ressortir. En français, nous le ferions avec la voix, ou en écrivant le mot en italique. Quand on le traduit, c'est par « du moins », « au moins », « vraiment ». Souvent, il ne se traduit pas.
 
-Un homme frappe la nuit chez son ami. Celui-ci ne se lèvera peut-être pas par amitié, mais il le fera « *à cause,* ge, *de son sans-gêne* » (*Luc* 11:8). ==Le petit mot écarte l'autre raison et retient celle-ci.== [[Shaʾul-de-Tarsos|Shāʾūl]] écrit de même : « *Si pour d'autres je ne suis pas* **shālīaḥ**, *pour vous,* ge, *je le suis* » (*1 Corinthiens* 9:2).
+Un homme va demander du pain à son ami au milieu de la nuit. Celui-ci ne se lèvera peut-être pas par amitié, mais il le fera « *à cause,* ge, *de son sans-gêne* » (*Luc* 11:8). ==Le petit mot écarte l'autre raison et retient celle-ci.== [[Shaʾul-de-Tarsos|Shāʾūl]] écrit de même : « *Si pour d'autres je ne suis pas* **shālīaḥ**, *mais* ge *pour vous je le suis* » (*1 Corinthiens* 9:2).
 
 ### En compagnie
 
-Il s'accroche volontiers à d'autres petits mots. *Ei de mē ge* veut dire « sinon » : « *sinon, vous n'avez pas de salaire* » (*Matthieu* 6:1). *Ara ge* ouvre une question : « *Comprends-tu* ge *ce que tu lis ?* » (*Actes* 8:30).
+Il s'accroche volontiers à d'autres petits mots. *Ei de mē ge* veut dire « sinon » : « *sinon, vous n'avez pas de salaire* » (*Matthieu* 6:1). *Ara ge* ouvre une question : « Ara ge *comprends-tu ce que tu lis ?* » (*Actes* 8:30). Avec un autre accent, il tire une conclusion, « ainsi donc » (*Matthieu* 7:20).
 
 *Kai ge* veut dire « et même », « et aussi ». La Septante, la traduction grecque de la Bible hébraïque, a mis *ge* sur (*gam* / גַּם | *ge* / γέ), « aussi », dans 125 emplois comparés sur 130. [[Kefaʾ|Kéfāʾ]] cite ainsi [[Yoʾel|Yōʾél]] : « *Et,* ge, *sur mes serviteurs et sur mes servantes, en ces jours-là, je répandrai de ma* **Řūaḥ** » (*Actes* 2:18). L'hébreu a *wə-gam*, « et aussi » (*Joël* 3:2 (2:29)).
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un petit enfant appelle sa mère : *mammē*. C'est un mot de tout-petit, deux syllabes qui se répètent. Chez les Grecs, (*mammē* / μάμμη) a d'abord nommé la mère, et aussi le sein. Plus tard, il a désigné la grand-mère. Notre « mamie » a une histoire voisine.
+C'est un mot de tout-petit, deux syllabes qui se répètent. Chez les Grecs, (*mammē* / μάμμη) a d'abord nommé la mère, et aussi le sein. Plus tard, il a désigné la grand-mère. Notre « mamie » sonne presque pareil.
 
 [[Timoteos|Timotheos]] reçoit cette phrase, dans la lettre qui lui est adressée : « *la confiance sans feinte qui est en toi, elle qui a habité d'abord en ta* mammē [[Lois|Lōis]] *et en ta mère* [[Eunike|Eunikē]] » (*2 Timothée* 1:5). La grand-mère est nommée la première.
 

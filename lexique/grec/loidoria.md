@@ -10,7 +10,7 @@
 
 La (*loidoria* / λοιδορία) est l'injure elle-même, les paroles qui rabaissent quelqu'un.
 
-[[Kefaʾ|Kéfāʾ]] la traite comme une monnaie qu'on refuse de rendre : « *ne rendant pas mal pour mal, ni* loidorian *pour* loidorias ; *au contraire, bénissez* » (*1 Pierre* 3:9). Le même mot revient deux fois, avec *anti*, « en échange de », entre les deux. ==L'insulte appelle l'insulte, coup pour coup==, et la phrase coupe la chaîne.
+[[Kefaʾ|Kéfāʾ]] la traite comme une monnaie qu'on refuse de rendre : « *ne rendant pas mal pour mal, ni* loidorian *pour* loidorias ; *au contraire, en bénissant* » (*1 Pierre* 3:9). Le même mot revient deux fois, avec *anti*, « en échange de », entre les deux. ==L'insulte appelle l'insulte, coup pour coup==, et la phrase coupe la chaîne.
 
 La première lettre à [[Timoteos|Timotheos]] conseille aux jeunes veuves de se marier et de tenir leur maison, pour « *ne donner à l'adversaire aucune occasion de* loidorias » (*1 Timothée* 5:14). Ici, l'injure viendrait du dehors, d'un adversaire qui guette une prise. Le texte ne dit pas qui il est.
 

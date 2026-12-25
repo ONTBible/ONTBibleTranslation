@@ -12,7 +12,7 @@
 
 On porte un objet d'un endroit à l'autre : (*diaferō* / διαφέρω), de *dia*, « à travers », et *ferō*, « porter ». Entré dans le Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *ne laissait personne* dienenkē *un objet à travers le Temple* » (*Marc* 11:16).
 
-Ce qui se porte partout se répand : « *le* **Dāvāř** *du Seigneur* diefereto *à travers tout le pays* » (*Actes* 13:49). Ce que la mer porte en tous sens est ballotté. C'est le sort d'un navire, la quatorzième nuit d'une tempête (*Actes* 27:27).
+Ce qui se porte partout se répand : « *le* **Dāvāř** *du Seigneur* diefereto *à travers tout le pays* » (*Actes* 13:49). Ce que la mer porte en tous sens est ballotté. C'est ce qui arrive en mer à [[Shaʾul-de-Tarsos|Shāʾūl]] et à ses compagnons, la quatorzième nuit d'une tempête (*Actes* 27:27).
 
 ### Se porter à part
 
@@ -20,7 +20,7 @@ De là vient un autre sens : s'écarter, différer. « *Une étoile* diaferei *
 
 ### Valoir plus
 
-Différer en mieux, c'est valoir plus. Des oiseaux qui ne sèment pas sont nourris, et la question suit : « *Vous, ne* diaferete *-vous pas davantage qu'eux ?* » (*Matthieu* 6:26). Et encore : « *Vous* diaferete *de beaucoup de moineaux* » (*Luc* 12:7), vous valez plus qu'eux.
+Différer en mieux, c'est valoir plus. Des oiseaux qui ne sèment pas sont nourris, et la question suit : « *Est-ce que vous, vous ne* diaferete *pas davantage qu'eux ?* » (*Matthieu* 6:26). Et encore : « *Vous* diaferete *de beaucoup de moineaux* » (*Luc* 12:7), vous valez plus qu'eux.
 
 Ces deux sens se touchent dans une expression de [[Shaʾul-de-Tarsos|Shāʾūl]], discerner *ta diaferonta* (*Romains* 2:18, *Philippiens* 1:10). On traduit ==« les choses qui diffèrent »== ou ==« les choses qui valent le mieux »==. Les deux lectures se défendent.
 

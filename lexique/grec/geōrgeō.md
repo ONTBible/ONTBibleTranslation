@@ -11,7 +11,7 @@
 
 Labourer, semer, soigner un champ ou des arbres : le verbe (*geōrgeō* / γεωργέω) dit tout ce travail de la terre. Il vient de *geōrgos*, le cultivateur.
 
-Son seul emploi décrit un sol qui répond à la peine qu'on se donne. Une terre boit la pluie qui vient souvent sur elle, « *et enfante une herbe utile à ceux pour qui elle* geōrgeitai », pour qui elle est cultivée (*Hébreux* 6:7). Le verset suivant montre l'autre terre, celle qui ne donne que des épines et des chardons.
+Dans son seul emploi, une terre boit la pluie qui vient souvent sur elle, « *et enfante une herbe utile à ceux pour qui elle* geōrgeitai », pour qui elle est cultivée (*Hébreux* 6:7). Le verset suivant montre l'autre terre, celle qui ne donne que des épines et des chardons.
 
 ## D'où nous le savons
 

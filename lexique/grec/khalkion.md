@@ -11,7 +11,7 @@
 
 Un chaudron, une bouilloire, un récipient de cuivre : (*khalkion* / χαλκίον). Le nom vient de *khalkos*, le cuivre, comme on dit en français « les cuivres » d'une cuisine. En Grèce, il pouvait aussi désigner une cymbale ou une piécette.
 
-*Marc* le cite une seule fois, dans une liste de vaisselle. Il explique les usages reçus que gardent les *Pəřūshīm* et les *Yəhūdīm* : « *des immersions de coupes, de pots et de* khalkiōn » (*Marc* 7:4). On plonge ces objets dans l'eau, comme on se lave les mains avant de manger.
+*Marc* le cite une seule fois, dans une liste de vaisselle. Il explique les usages reçus que gardent les [[Farisaioi|Pəřūshīm]] et les [[Ioudaioi|Yəhūdīm]] : « *des immersions de coupes, de pots et de* khalkiōn » (*Marc* 7:4). On plonge ces objets dans l'eau, comme on se lave les mains avant de manger.
 
 ## D'où nous le savons
 

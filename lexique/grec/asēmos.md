@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-De l'or sans frappe, du bétail sans marque au fer, un bouclier sans emblème : tout cela est (*asēmos* / ἄσημος), « sans signe ». Le mot nie *sēma*, la marque. De là, on le dit de quelqu'un ou d'une ville dont personne ne parle.
+De l'or sans frappe, du bétail sans marque au fer, des armes sans emblème : tout cela est (*asēmos* / ἄσημος), « sans signe ». Le mot nie *sēma*, la marque. De là, on le dit de quelqu'un ou d'une ville dont personne ne parle.
 
-Un officier romain prend [[Shaʾul-de-Tarsos|Shāʾūl]] pour un meneur de [[Mitsrayim|Mitsřayim]]. Il répond qu'il est *Yəhūdī*, de [[Tarsos]] en Cilicie, « *citoyen d'une ville qui n'est pas* asēmou » (*Actes* 21:39). La tournure est retenue : nier « sans renom », c'est dire « bien connue ».
+Un officier romain prend [[Shaʾul-de-Tarsos|Shāʾūl]] pour un meneur de [[Mitsrayim|Mitsřayim]]. Il répond qu'il est [[Ioudaioi|Yəhūdī]], de [[Tarsos]] en Cilicie, « *citoyen d'une ville qui n'est pas* asēmou » (*Actes* 21:39). La tournure est retenue : nier « sans renom », c'est dire « bien connue ».
 
 ## D'où nous le savons
 

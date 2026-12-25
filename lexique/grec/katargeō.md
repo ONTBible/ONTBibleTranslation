@@ -11,7 +11,7 @@
 
 ### Un figuier qui prend la place
 
-Depuis trois ans, un propriétaire cherche des figues et n'en trouve pas. Il dit au vigneron : « *Coupe-le. Pourquoi* katargei *-t-il encore la terre ?* » (*Luc* 13:7). L'arbre ne détruit pas le sol. Il l'occupe, et la terre ne donne rien.
+Depuis trois ans, un propriétaire cherche des figues et n'en trouve pas. Il dit au vigneron : « *Coupe-le. Pourquoi* katargei *-t-il en plus la terre ?* » (*Luc* 13:7). L'arbre ne détruit pas le sol. Il l'occupe, et la terre ne donne rien.
 
 (*katargeō* / καταργέω) est fait sur *argos*, « sans travail ». ==C'est mettre une chose au repos forcé : elle n'agit plus.== Des mains, une terre, une règle peuvent être dans ce cas.
 
@@ -21,11 +21,11 @@ Les lettres emploient le verbe vingt-six fois, dont neuf dans la première aux C
 
 Une loi donnée quatre cent trente ans après une promesse ne peut pas la *katargēsai* (*Galates* 3:17). La femme dont le mari meurt « katērgētai *de la loi du mari* » (*Romains* 7:2) : cette loi ne la tient plus. Et la **kāvōd** du visage de [[Mosheh|Moshèh]] était *katargoumenēn*, elle passait (*2 Corinthiens* 3:7).
 
-L'homme adulte range ce qui ne sert plus : « *devenu homme,* katērgēka *les choses du petit enfant* » (*1 Corinthiens* 13:11).
+[[Shaʾul-de-Tarsos|Shāʾūl]] le dit aussi de l'âge : « *quand je suis devenu homme,* katērgēka *les choses du petit enfant* » (*1 Corinthiens* 13:11).
 
 ### Une question, une réponse
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] sent venir l'objection : « *Est-ce que nous* katargoumen *la* Tōřāh *par la confiance ? Certes non ! Nous faisons tenir la* Tōřāh *debout* » (*Romains* 3:31).
+Aux Romains, il pose la question et y répond aussitôt : « *Est-ce que nous* katargoumen *la* Tōřāh *par la confiance ? Certes non ! Nous faisons tenir la* Tōřāh *debout* » (*Romains* 3:31).
 
 ## D'où nous le savons
 

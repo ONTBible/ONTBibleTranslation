@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Le mot a eu deux vies presque contraires. (*Ekdikos* / ἔκδικος) réunit *ek*, « hors de », et *dikē*, « la justice ». Les Grecs l'ont dit de ce qui est en dehors du droit : l'injuste, le sans-loi. Puis ils l'ont dit de celui qui fait valoir le droit : le vengeur, l'avocat public, le représentant de quelqu'un devant la loi.
+Le mot a eu deux vies presque contraires. (*Ekdikos* / ἔκδικος) réunit *ek*, « hors de », et *dikē*, « la justice ». Les Grecs l'ont dit de ce qui est en dehors du droit : l'injuste, le sans-loi. Ils l'ont dit aussi de celui qui fait valoir le droit : le vengeur, l'avocat public, le représentant de quelqu'un devant la loi.
 
-Les deux emplois sont du second côté. À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle de l'autorité qui porte l'épée : elle est au service d'**ʾĔlohīm**, « ekdikos *pour la colère envers celui qui fait le mal* » (*Romains* 13:4).
+Les deux emplois sont du second côté. Dans la lettre aux gens de [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle de l'autorité qui porte l'épée : elle est au service d'**ʾĔlohīm**, « ekdikos *pour la colère envers celui qui fait le mal* » (*Romains* 13:4).
 
 Aux Thessaloniciens, il demande que personne ne lèse son frère, « *car le Seigneur est* ekdikos *pour toutes ces choses* » (*1 Thessaloniciens* 4:6).
 

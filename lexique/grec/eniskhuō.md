@@ -12,7 +12,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] n'a ni mangé ni bu depuis trois jours. Ses yeux s'ouvrent, on l'immerge. « *Et, ayant pris de la nourriture, il* eniskhusen » (*Actes* 9:19) : il reprit des forces. Le verbe (*eniskhuō* / ἐνισχύω) est fait de *en*, « dans », et d'*iskhuō*, « avoir de la force ».
 
-Il va dans deux directions. Ici, on retrouve soi-même sa force. Ailleurs, on la donne à un autre. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie avant son arrestation, un **malʾākh** du **shāmayim** lui apparaît, « eniskhuōn *lui* » : il le fortifie (*Luc* 22:43).
+Il va dans deux directions. Ici, on retrouve soi-même sa force. Ailleurs, on la donne à un autre. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prie avant son arrestation, un **malʾākh** du **shāmayim** lui apparaît, « eniskhuōn *lui* » : il le fortifie (*Luc* 22:43). Abbott-Smith met ce verset entre crochets : tous les manuscrits ne l'ont pas.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, treize emplois ont pu être comparés. Six rendent (*ḥāzaq* / חָזַק | *eniskhuō* / ἐνισχύω) : fortifier, tenir, l'emporter. Cette force-là n'est pas toujours bonne. Dans *2 Rois* 25:3, c'est la famine qui devient forte dans la ville assiégée.
 

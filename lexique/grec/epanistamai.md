@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Se lever de son lit, se lever pour parler : (*epanistamai* / ἐπανίσταμαι) peut dire cela en grec. Mais *epi* y prend vite le sens de « contre ». On se lève alors contre un maître ou une cité, et c'est un soulèvement.
+Se lever de son lit, se lever pour parler : (*epanistamai* / ἐπανίσταμαι) peut dire cela en grec. Mais *epi* y prend vite le sens de « contre ». On se lève alors contre quelqu'un, et c'est un soulèvement.
 
 Dans la *Bəřīth Ḥădāshāh*, le soulèvement a lieu dans la famille. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prévient ses disciples : « *un frère livrera son frère à la mort, un père son enfant, et des enfants* epanastēsontai *contre des parents et les feront mourir* » (*Matthieu* 10:21). *Marc* 13:12 a presque la même phrase.
 

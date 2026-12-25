@@ -14,7 +14,7 @@ Un roi donne une terre à l'un de ses hommes. En grec, ce domaine est une (*dōr
 
 ### Toujours d'en haut
 
-Le mot paraît onze fois dans la Bəřīth Ḥădāshāh. Jamais il n'y désigne un cadeau entre deux humains. ==La *dōrea* vient chaque fois d'**ʾĔlohīm** ou de l'Oint.== C'est ce que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] offre de faire connaître à la femme du puits : « *Si tu connaissais la* dōrean d'**ʾĔlohīm** » (*Jean* 4:10). Dans les Actes, c'est quatre fois la **Řūaḥ** elle-même, reçue ou répandue. La lettre aux Romains l'emploie pour la **tsədāqāh** (*Romains* 5:17).
+Le mot paraît onze fois dans la Bəřīth Ḥădāshāh. Jamais il n'y désigne un cadeau entre deux humains. ==La *dōrea* vient chaque fois d'**ʾĔlohīm** ou de l'Oint.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] en parle à la femme du puits : « *Si tu connaissais la* dōrean d'**ʾĔlohīm** » (*Jean* 4:10). Dans les Actes, c'est quatre fois la **Řūaḥ** elle-même, reçue ou répandue. La lettre aux Romains l'emploie pour la **tsədāqāh** (*Romains* 5:17).
 
 ### Ce qui ne s'achète pas
 

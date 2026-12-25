@@ -10,7 +10,7 @@
 
 Maltraiter, abîmer, ravager : le verbe (*lumainomai* / λυμαίνομαι) est lié à *lumē*, l'outrage. Il se dit aussi de ce que l'on corrompt ou que l'on souille.
 
-[[Stefanos]] vient d'être enterré. « *Quant à* [[Shaʾul-de-Tarsos|Shāʾūl]], *il* elumaineto *le* **qāhāl**, *entrant de maison en maison, et, traînant hommes et femmes, il les livrait à la prison* » (*Actes* 8:3). La forme du verbe montre une action qui dure. ==Le ravage se fait porte après porte.==
+Des hommes viennent d'enterrer [[Stefanos]]. « *Quant à* [[Shaʾul-de-Tarsos|Shāʾūl]], *il* elumaineto *le* **qāhāl**, *entrant de maison en maison, et, traînant hommes et femmes, il les livrait à la prison* » (*Actes* 8:3). La forme du verbe montre une action qui dure. ==Le ravage se fait porte après porte.==
 
 ## D'où nous le savons
 

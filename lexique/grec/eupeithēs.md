@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Une rêne obéit à la main, une voix se laisse conduire, un homme se laisse convaincre : (*eupeithēs* / εὐπειθής) se dit de ==ce qui ne se raidit pas==. Le mot est fait de *eu*, « bien », et de *peithomai*, « se laisser persuader », « obéir ».
+Un homme prêt à obéir, une voix qu'on maîtrise, une matière qui prend la forme voulue : (*eupeithēs* / εὐπειθής) se dit de ==ce qui ne se raidit pas==. Le mot est fait de *eu*, « bien », et de *peithomai*, « se laisser persuader », « obéir ».
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] le met dans le portrait de la **ḥokhmāh** qui vient d'en haut. Elle est « *d'abord pure, puis pacifique, bienveillante,* eupeithēs, *pleine de compassion et de bons fruits* » (*Jacques* 3:17). Juste avant, il parlait de jalousie et de rivalité. On traduit « docile » ou « conciliante » : elle écoute, et elle peut céder.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] le met dans le portrait de la **ḥokhmāh** qui vient d'en haut. Elle est « *d'abord pure, puis pacifique, bienveillante,* eupeithēs, *pleine de compassion et de bons fruits* » (*Jacques* 3:17). Juste avant, il parlait de jalousie et de rivalité. On traduit « docile » ou « conciliante ».
 
 ## D'où nous le savons
 

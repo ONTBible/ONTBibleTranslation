@@ -11,7 +11,7 @@
 
 ### Fort, capable, possible
 
-Un roi part en guerre avec dix mille hommes. L'autre en a vingt mille. Il s'assied d'abord et se demande s'il est (*dunatos* / δυνατός) de lui tenir tête (*Luc* 14:31). Le mot dit la force, et la capacité de faire une chose précise.
+Un roi a dix mille hommes. Un autre roi marche contre lui avec vingt mille. Avant de partir en guerre, le premier s'assied et se demande s'il est (*dunatos* / δυνατός) de lui tenir tête (*Luc* 14:31). Le mot dit la force, et la capacité de faire une chose précise.
 
 Appliqué à une chose, il change de côté : elle est « possible ». ==Le grec a un seul mot pour l'homme qui peut et pour la chose qui se peut.== « *Pour des humains, c'est impossible, mais pour* **ʾĔlohīm** *tout est* dunata » (*Matthieu* 19:26).
 

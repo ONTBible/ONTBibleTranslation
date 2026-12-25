@@ -22,13 +22,13 @@ L'Apocalypse est le livre qui emploie le plus ce mot, 22 fois sur 93. Elle décr
 
 « Encore » peut aussi compter. Si ton frère ne t'écoute pas, prends avec toi « eti *un ou deux* » (*Matthieu* 18:16). C'est « en plus ». Devant « plus », il renforce : que votre amour abonde « eti *plus et plus* » (*Philippiens* 1:9).
 
-Après un repas où l'on a fait venir les pauvres, le serviteur rapporte : « eti *il y a de la place* » (*Luc* 14:22).
+Il dit aussi ce qui reste. Les pauvres de la ville sont entrés au festin, et le serviteur rapporte : « eti *il y a de la place* » (*Luc* 14:22).
 
 ### L'hébreu ʿōd
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'accord est très net : (*ʿōd* / עוֹד | *eti* / ἔτι), 308 fois sur 353. ==Le petit mot hébreu fait les mêmes travaux.==
 
-Il dit ce qui dure. Un vieux père apprend que son fils n'est pas mort : « ʿōd [[Yosef-fils-de-Yaʿaqov|Yōséf]] *mon fils est vivant* » (*Genèse* 45:28).
+Il dit ce qui dure. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] apprend que son fils n'est pas mort : « ʿōd [[Yosef-fils-de-Yaʿaqov|Yōséf]] *mon fils est vivant* » (*Genèse* 45:28).
 
 Il dit aussi ce qui cesse, avec une négation. Après le **mabbūl**, **YHWH** déclare : « *je ne recommencerai pas* ʿōd *à frapper tout vivant, comme je l'ai fait* » (*Genèse* 8:21).
 

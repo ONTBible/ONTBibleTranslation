@@ -21,7 +21,7 @@ Un psaume le dit d'une ardeur. Les disciples s'en souviennent devant les tables 
 
 ### Manger des gens
 
-Des scribes « *dévorent les maisons des veuves* » (*Marc* 12:40). Un fils a dévoré le bien de son père, dit son frère (*Luc* 15:30). Et [[Shaʾul-de-Tarsos|Shāʾūl]] avertit les Galates : « *si vous vous mordez et vous dévorez les uns les autres, prenez garde de ne pas être détruits les uns par les autres* » (*Galates* 5:15).
+Des scribes « *dévorent les maisons des veuves* » (*Marc* 12:40). Un fils a dévoré le bien de son père, dit son frère (*Luc* 15:30). Et [[Shaʾul-de-Tarsos|Shāʾūl]] avertit les Galates : « *si vous vous mordez et vous dévorez les uns les autres, prenez garde de ne pas être consumés les uns par les autres* » (*Galates* 5:15).
 
 ### Le petit livre
 

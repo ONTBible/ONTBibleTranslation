@@ -9,13 +9,11 @@
 
 ## Ce que le mot dit
 
-Un (*katoikētērion* / κατοικητήριον) est une demeure : l'endroit où quelqu'un a choisi de vivre. Le mot ne paraît que deux fois, et les deux occupants s'opposent.
+Un (*katoikētērion* / κατοικητήριον) est une demeure : l'endroit où quelqu'un habite. Le mot ne paraît que deux fois, et les deux occupants s'opposent.
 
-Dans une lettre, la demeure est faite de gens. Tout l'édifice grandit pour devenir un temple, « *en qui vous aussi, vous êtes bâtis ensemble en* katoikētērion d'**ʾĔlohīm**, *dans la* **Řūaḥ** » (*Éphésiens* 2:22). L'habitant est **ʾĔlohīm**, et la maison, ce sont eux.
+Dans une lettre, la demeure est faite de gens. Tout l'édifice grandit jusqu'à devenir un temple dans le Seigneur, « *en qui vous aussi, vous êtes bâtis ensemble en* katoikētērion d'**ʾĔlohīm**, *dans la* **Řūaḥ** » (*Éphésiens* 2:22). L'habitant est **ʾĔlohīm**, et la maison, ce sont eux.
 
-Dans l'autre, un **malʾākh** crie que la grande ville est tombée : « *elle est tombée, elle est tombée,* [[Bavel|Bāvèl]] *la grande, et elle est devenue un* katoikētērion *de* daimonia » (*Apocalypse* 18:2). Les *daimonia* sont des puissances mauvaises. La suite y ajoute les oiseaux et les bêtes impurs.
-
-==Une demeure se définit par celui qui l'occupe.==
+Dans l'autre, un **malʾākh** crie que la grande ville est tombée : « *elle est tombée, elle est tombée,* [[Bavel|Bāvèl]] *la grande, et elle est devenue un* katoikētērion *de* daimonia » (*Apocalypse* 18:2). La suite y ajoute toute **řūaḥ** impure, puis les oiseaux et les bêtes impurs.
 
 ## D'où nous le savons
 

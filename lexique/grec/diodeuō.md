@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-Une route traverse un pays, et l'on va jusqu'au bout. (*Diodeuō* / διοδεύω) est fait de *dia*, « à travers », et de *hodeuō*, « faire route », où l'on reconnaît *hodos*, le chemin. Les Grecs le disent d'un voyageur, et aussi d'une troupe en marche.
+Faire route à travers un pays, passer d'un lieu à l'autre. (*Diodeuō* / διοδεύω) est fait de *dia*, « à travers », et de *hodeuō*, « faire route », où l'on reconnaît *hodos*, le chemin. Les Grecs le disent d'un voyageur, et aussi d'une troupe en marche.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « diōdeuen *par ville et village, proclamant et annonçant la bonne nouvelle du règne* d'**ʾĔlohīm** », et les Douze étaient avec lui (*Luc* 8:1). Le temps du verbe montre une marche qui dure, étape après étape.
 
-L'autre emploi est un simple passage. [[Shaʾul-de-Tarsos|Shāʾūl]] et les siens traversent deux villes, Amfipolis et Apollōnia : « diodeusantes », ils arrivent à [[Thessalonike|Thessalonikē]], où il y a une synagogue (*Actes* 17:1).
+L'autre emploi est un simple passage. [[Shaʾul-de-Tarsos|Shāʾūl]] et les siens traversent deux villes, [[Amfipolis]] et Apollōnia : « diodeusantes », ils arrivent à [[Thessalonike|Thessalonikē]], où il y a une synagogue (*Actes* 17:1).
 
 ## D'où nous le savons
 

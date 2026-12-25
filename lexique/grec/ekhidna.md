@@ -10,7 +10,7 @@
 
 Sur l'île de [[Melite|Melitē]], il pleut et il fait froid. Les habitants ont allumé un feu. [[Shaʾul-de-Tarsos|Shāʾūl]] y met une brassée de bois sec, et « *une* ekhidna, *sortie à cause de la chaleur, s'accrocha à sa main* » (*Actes* 28:3). L'(*ekhidna* / ἔχιδνα) est la vipère. Il secoue la bête dans le feu et n'a aucun mal.
 
-Les quatre autres emplois sont des injures, et toujours la même : « *petits de vipères* », *gennēmata ekhidnōn*. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] la lance à ceux qui viennent se faire immerger : « *qui vous a montré comment fuir la colère qui vient ?* » (*Matthieu* 3:7). Dans *Matthieu*, il vise des *Pəřūshīm* et des Sadducéens ; dans *Luc* 3:7, les foules.
+Les quatre autres emplois sont des injures, et toujours la même : « *petits de vipères* », *gennēmata ekhidnōn*. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] la lance à ceux qui viennent se faire immerger : « *qui vous a montré comment fuir la colère qui vient ?* » (*Matthieu* 3:7). Dans *Matthieu*, il vise des [[Farisaioi|Pəřūshīm]] et des Sadducéens ; dans *Luc* 3:7, les foules.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la reprend deux fois. L'une d'elles touche à la bouche : « *Petits* d'ekhidnōn, *comment pouvez-vous dire de bonnes choses, vous qui êtes mauvais ?* » (*Matthieu* 12:34).
 

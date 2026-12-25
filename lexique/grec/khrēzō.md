@@ -11,7 +11,7 @@
 
 Au milieu de la nuit, un homme va chez son ami. Il lui faut trois pains, un voyageur vient d'arriver. L'autre finira par se lever et « *lui donnera tout ce dont il* khrēzei » (*Luc* 11:8). (*khrēzō* / χρῄζω), c'est manquer d'une chose et en avoir besoin. Chez les Grecs, celui qui *khrēzei*, sans rien ajouter, est un pauvre. Le verbe peut aussi vouloir dire « désirer ».
 
-Manger, boire, s'habiller : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne dit pas que cela compte peu. « *Votre père qui est dans les* **shāmayim** *sait que vous* khrēzete *de tout cela* » (*Matthieu* 6:32).
+Manger, boire, s'habiller : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande de ne pas s'en inquiéter. « *Votre père qui est dans les* **shāmayim** *sait que vous* khrēzete *de tout cela* » (*Matthieu* 6:32).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour des affaires pratiques. Il demande que l'on aide [[Foibe|Foibē]] « *en toute affaire où elle* khrēzē *de vous* » (*Romains* 16:2). Et il interroge les Corinthiens : « *Ou bien* khrēzomen-*nous, comme certains, de lettres de recommandation* […] ? » (*2 Corinthiens* 3:1).
 

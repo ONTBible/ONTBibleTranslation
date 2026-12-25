@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Un homme sourd parle avec peine. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le prend à l'écart, crache, « *et il lui toucha la* glōssēs » (*Marc* 7:33). La (*glōssa* / γλῶσσα) est d'abord ==cet organe dans la bouche==.
+Un homme sourd parle avec peine. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le prend à l'écart, crache, et « *toucha sa* glōssēs » (*Marc* 7:33). La (*glōssa* / γλῶσσα) est d'abord ==cet organe dans la bouche==.
 
 ### L'organe et le parler
 
-Comme en français, le même mot nomme ce que la langue produit : le parler d'un peuple. À [[Yerushalayim|Yəřūshālayim]], la foule s'étonne : « *nous les entendons dire dans nos* glōssais *les grandes choses* d'**ʾĔlohīm** » (*Actes* 2:11). L'*Apocalypse* compte les hommes par « *tribus, peuples et* glōssōn » (*Apocalypse* 7:9).
+Comme en français, le même mot nomme ce que la langue produit : le parler d'un peuple. À [[Yerushalayim|Yəřūshālayim]], la foule s'étonne : « *nous les entendons dire dans nos* glōssais *les grandes choses* d'**ʾĔlohīm** » (*Actes* 2:11). L'*Apocalypse* montre une foule sans nombre, « *de tout* **gōy**, *et de tribus, et de peuples, et de* glōssōn » (*Apocalypse* 7:9).
 
 ### Le *lāshōn* hébreu
 

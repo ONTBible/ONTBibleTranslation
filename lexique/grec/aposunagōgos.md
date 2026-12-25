@@ -14,7 +14,7 @@ Un homme né aveugle voit maintenant. On interroge ses parents, et ils se dérob
 
 Le mot est fait de *apo*, « hors de », et de *sunagōgē*, le rassemblement, la synagogue. ==Il nomme celui qui n'a plus sa place parmi les siens.== La *Bəřīth Ḥădāshāh* ne l'a que trois fois, toutes dans *Jean*.
 
-La même crainte fait taire des chefs. Beaucoup ont mis leur confiance en lui, mais ils ne le disent pas, à cause des *Pəřūshīm*, « *pour ne pas devenir* aposunagōgoi » (*Jean* 12:42).
+La même crainte fait taire des chefs. Beaucoup ont mis leur confiance en lui, mais ils ne le disent pas, à cause des [[Farisaioi|Pəřūshīm]], « *pour ne pas devenir* aposunagōgoi » (*Jean* 12:42).
 
 La troisième fois, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prévient ses disciples : « *Ils feront de vous des* aposunagōgous » (*Jean* 16:2). La suite du verset va plus loin et parle de les tuer.
 

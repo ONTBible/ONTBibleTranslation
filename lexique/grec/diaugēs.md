@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Une eau où l'on voit le fond, une améthyste, une étoile : les Grecs disent de tout cela qu'il est (*diaugēs* / διαυγής). Le mot est bâti sur *augē*, l'éclat. ==La lumière passe, et la chose brille.==
+Une eau où l'on voit le fond, une améthyste, une étoile : pour tout cela, les Grecs ont l'adjectif (*diaugēs* / διαυγής), transparent ou brillant. Le mot est bâti sur *augē*, l'éclat. ==La lumière passe, et la chose brille.==
 
 La ville que voit [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] a pour portes douze perles. Puis vient la rue : « *la place de la ville était d'or pur, comme du verre* diaugēs » (*Apocalypse* 21:21). L'or que nous connaissons arrête la lumière. Celui-ci est comparé au verre, déjà trois versets plus haut, où toute la ville est d'or « *semblable à du verre pur* » (21:18).
 

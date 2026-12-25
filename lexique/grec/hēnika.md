@@ -10,11 +10,11 @@
 
 (*hēnika* / ἡνίκα) relie deux faits qui tombent au même moment : « à l'heure où ». Suivi de la petite particule *an*, il prend un sens qui se répète : « chaque fois que ».
 
-Le Nouveau Testament ne l'a que deux fois, dans deux phrases qui se suivent. [[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler du voile que [[Mosheh|Moshèh]] mettait sur son visage. Il écrit : « *Jusqu'à aujourd'hui*, hēnika [[Mosheh|Moshèh]] *est lu, un voile est posé sur leur* **lév**. Hēnika *l'on se tourne vers le Seigneur, le voile est retiré* » (*2 Corinthiens* 3:15-16). Dans la seconde phrase, le grec ne dit pas qui se tourne.
+Le Nouveau Testament ne l'a que deux fois, dans deux phrases qui se suivent. [[Shaʾul-de-Tarsos|Shāʾūl]] vient de parler du voile que [[Mosheh|Moshèh]] mettait sur son visage. Il écrit : « *Jusqu'à aujourd'hui*, hēnika [[Mosheh|Moshèh]] *est lu, un voile est posé sur leur* **lév**. *Mais* hēnika *l'on se tourne vers le Seigneur, le voile est retiré* » (*2 Corinthiens* 3:15-16). Dans la seconde phrase, le grec ne dit pas qui se tourne.
 
 La seconde phrase rappelle une habitude de [[Mosheh|Moshèh]] : quand il entrait devant **YHWH** pour lui parler, il ôtait le voile (*Exode* 34:34).
 
-La Septante, la traduction grecque de la Bible hébraïque, s'en sert surtout là où l'hébreu n'a qu'un petit préfixe collé au verbe : *kə-* 31 fois et *bə-* 15 fois, sur 65 emplois comparés.
+La Septante, la traduction grecque de la Bible hébraïque, s'en sert surtout là où l'hébreu n'a qu'un petit préfixe collé au mot suivant : *kə-* 31 fois et *bə-* 15 fois, sur 65 emplois comparés.
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 Dix lépreux ont été guéris, un seul revient. « *Les dix n'ont-ils pas été purifiés ? Et les* ennea, *où sont-ils ?* » demande [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 17:17). Le mot (*ennea* / ἐννέα) est le nombre neuf. Il ne change jamais de forme. Le latin *novem*, d'où vient notre « neuf », est son cousin.
 
-Les quatre autres emplois sont dans « quatre-vingt-dix-neuf ». Un berger a cent bêtes et en perd une : « *ne laisse-t-il pas les quatre-vingt-dix-*ennea *dans le désert* » pour aller la chercher (*Luc* 15:4) ? ==À chaque fois, neuf est ce qui reste quand il en manque un.==
+Les quatre autres emplois sont dans « quatre-vingt-dix-neuf ». Un berger a cent bêtes et en perd une : « *ne laisse-t-il pas les quatre-vingt-dix-*ennea *dans le désert* » pour aller la chercher (*Luc* 15:4) ? ==À chaque fois, un seul est mis en face de tous les autres.==
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 25 emplois comparés sur 28 rendent (*téshaʿ* / תֵּשַׁע | *ennea* / ἐννέα), le même nombre. Un poète grec écrit aussi « trois fois neuf » pour dire beaucoup.
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Dire à quelqu'un qu'il a bien fait, c'est (*epaineō* / ἐπαινέω) : approuver, féliciter. Le verbe *aineō*, plus court, ne sert ici que pour **ʾĔlohīm** ; *epaineō* s'adresse presque toujours à des gens.
+Dire à quelqu'un qu'il a bien fait, c'est (*epaineō* / ἐπαινέω) : approuver, féliciter. Le verbe *aineō*, plus court, ne sert dans le Nouveau Testament que pour **ʾĔlohīm** ; *epaineō* s'adresse presque toujours à des gens.
 
 Dans une parabole, le maître « epēnesen *l'intendant malhonnête, parce qu'il avait agi en homme avisé* » (*Luc* 16:8). La phrase surprend. Elle dit pourquoi on le félicite : pour son habileté.
 

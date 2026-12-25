@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Deux roues, des chevaux attelés : l'(*harma* / ἅρμα) est le char, d'abord celui de la guerre, puis celui de la course et du voyage.
+Une voiture tirée par des chevaux : l'(*harma* / ἅρμα) est le char, surtout celui de la guerre, mais aussi celui de la course et celui du voyage.
 
 C'est en voyage qu'on le rencontre : [[Le-ministre-venu-de-Kush|le ministre venu de Kūsh]] rentre de [[Yerushalayim|Yəřūshālayim]], « *assis sur son* harma, *et il lisait le* **nāvīʾ** [[Yeshaʿyahu|Yəshaʿyāhū]] » (*Actes* 8:28). La **Řūaḥ** envoie [[Filippos-un-des-Sept|Filippos]] rejoindre ce char. Il y monte, et plus loin le char s'arrête près de l'eau.
 

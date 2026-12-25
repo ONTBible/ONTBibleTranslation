@@ -12,7 +12,7 @@
 
 Un vent souffle d'entre l'occident et le septentrion : le nord-ouest. Les marins le nomment (*khōros* / χῶρος). Le nom vient du latin *corus*.
 
-Le grec n'indique pas ici un point sur une carte, il nomme des vents. Le navire qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] est dans un port de [[Krete|Krētē]] mal fait pour l'hiver. La plupart veulent repartir et gagner Foinix, un autre port de l'île, qui « *regarde vers le* lips *et vers le* khōron » (*Actes* 27:12). Le *lips* est un autre vent. Un port se décrit ainsi par les vents vers lesquels il s'ouvre.
+Le grec n'indique pas ici un point sur une carte, il nomme des vents. Le navire qui emmène [[Shaʾul-de-Tarsos|Shāʾūl]] est dans un port de [[Krete|Krētē]] mal fait pour l'hiver. La plupart veulent repartir et gagner Foinix, un autre port de l'île, qui « *regarde vers le* lips *et vers le* khōron » (*Actes* 27:12). Le *lips* est un autre vent.
 
 ## D'où nous le savons
 

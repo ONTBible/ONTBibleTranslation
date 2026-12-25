@@ -16,9 +16,9 @@ Au pluriel, ce sont les torches qu'un geôlier réclame dans la nuit (*Actes* 16
 
 ### Le premier mot dit
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 94 des 112 emplois comparés rendent (*ʾōř* / אוֹר | *fōs* / φῶς). C'est ce qu'**ʾĔlohīm** appelle en premier : « *Que soit* ʾōř, *et fut* ʾōř » (*Genèse* 1:3). Les luminaires, soleil et lune, ne viennent que onze versets plus loin. ==La lumière est là avant ce qui éclaire.==
+Dans la Septante, la traduction grecque de la Bible hébraïque, 94 des 112 emplois comparés rendent (*ʾōř* / אוֹר | *fōs* / φῶς). C'est ce qu'**ʾĔlohīm** appelle en premier : « *Que soit* ʾōř, *et fut* ʾōř » (*Genèse* 1:3). Les luminaires ne viennent que onze versets plus loin. ==La lumière est là avant ce qui éclaire.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] pense à ce commencement quand il écrit : « **ʾĔlohīm**, *qui a dit : Du fond de la ténèbre brillera le* fōs, *a brillé dans nos* **lév** » (*2 Corinthiens* 4:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] pense à ce commencement quand il écrit : « **ʾĔlohīm**, *qui a dit : De la ténèbre brillera le* fōs, *a brillé dans nos* **lév** » (*2 Corinthiens* 4:6).
 
 ### Pour ceux qui sont dans le noir
 

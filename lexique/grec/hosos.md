@@ -31,7 +31,7 @@ Redoublé, il rapetisse : « *encore un peu,* hoson hoson, *celui qui vient arr
 
 ### L'hébreu ne mesure pas
 
-La Septante, la traduction grecque de la Bible hébraïque, met *hosos* presque toujours là où l'hébreu a (*ʾăshèř* / אֲשֶׁר | *hosos* / ὅσος) : 412 fois sur 456 emplois comparés. Or *ʾăshèř* est un simple « que », « qui ». Il ne parle ni de nombre ni de taille.
+La Septante, la traduction grecque de la Bible hébraïque, écrit souvent *hosos*. Dessous, l'hébreu a presque toujours (*ʾăshèř* / אֲשֶׁר | *hosos* / ὅσος) : 412 fois sur 456 emplois comparés. Or *ʾăshèř* est un simple « que », « qui ». Il ne parle ni de nombre ni de taille.
 
 L'hébreu dit par exemple *kol ʾăshèř ʿāsāh* (כָּל אֲשֶׁר עָשָׂה), « tout ce qu'il avait fait » (*Genèse* 1:31). ==La mesure est dans *kol*, « tout » ; le grec, lui, peut la mettre dans le « que ».== Ce n'est qu'un choix parmi d'autres : *ʾăshèř* ne devient *hosos* que 9 fois sur 100.
 

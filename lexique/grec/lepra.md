@@ -12,7 +12,7 @@ La peau s'écaille : la (*lepra* / λέπρα) tire son nom de *lepis*, l'écail
 
 La Septante, la traduction grecque de la Bible hébraïque, a pris ce mot pour (*tsāřaʿath* / צָרַעַת | *lepra* / λέπρα), 35 fois sur 35 emplois comparés. ==Or la *tsāřaʿath* ne touche pas que la peau.== Elle peut atteindre un vêtement de laine ou de lin (*Lévitique* 13:47). Pour la peau, c'est le **kohén** qui regarde la marque et la déclare (*Lévitique* 13:3).
 
-Un homme « *plein de* lepra » tombe sur sa face devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et lui demande de le purifier, non de le guérir (*Luc* 5:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tend la main et le touche : « *Je le veux, sois purifié.* » Puis « *aussitôt la* lepra *s'en alla de lui* » (*Luc* 5:13).
+Un homme « *plein de* lepras » tombe sur sa face devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et lui demande de le purifier, non de le guérir (*Luc* 5:12). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tend la main et le touche : « *Je le veux, sois purifié.* » Puis « *aussitôt la* lepra *s'en alla de lui* » (*Luc* 5:13).
 
 ## D'où nous le savons
 

@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Chez les Grecs, le (*mimētēs* / μιμητής) peut être un artiste, un acteur, et parfois un imposteur. Celui qui imite les écritures est un faussaire. Dans les lettres du Nouveau Testament, le mot est toujours pris en bonne part.
+Chez les Grecs, le (*mimētēs* / μιμητής) peut être un artiste, un acteur, et parfois un imposteur. Celui qui imite l'écriture des autres est un faussaire. Dans les lettres du Nouveau Testament, le mot est toujours pris en bonne part.
 
 ### Comme un enfant son père
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] dit aux Corinthiens qu'ils ont peut-être dix mille surveillants, mais pas beaucoup de pères, et que lui les a engendrés. Il conclut : « *Je vous y appelle donc : devenez mes* mimētai » (*1 Corinthiens* 4:16). La même image revient ailleurs : « *Devenez donc des* mimētai d'**ʾĔlohīm**, *comme des enfants aimés* » (*Éphésiens* 5:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] dit aux Corinthiens que, même avec dix mille surveillants, ils n'ont pas beaucoup de pères, et que c'est lui qui les a engendrés. Il conclut : « *Je vous y appelle donc : devenez mes* mimētai » (*1 Corinthiens* 4:16). La même image revient ailleurs : « *Devenez donc des* mimētai d'**ʾĔlohīm**, *comme des enfants aimés* » (*Éphésiens* 5:1).
 
 ### Sans l'avoir cherché
 
@@ -31,4 +31,4 @@ mimētēs · mimētai
 ## Source
 
 G3402 · μιμητής
-Thème : famille
+Thème : mouvement et geste

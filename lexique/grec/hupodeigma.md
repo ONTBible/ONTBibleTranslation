@@ -12,7 +12,7 @@
 
 On montre à quelqu'un comment faire, et il refait le geste. Ce qu'on lui a montré est un (*hupodeigma* / ὑπόδειγμα), du verbe *hupodeiknumi*, « montrer, indiquer ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de laver les pieds de ses disciples : « *je vous ai donné un* hupodeigma, *pour que, comme moi je vous ai fait, vous aussi vous fassiez* » (*Jean* 13:15).
 
-Le modèle n'est pas toujours à suivre. [[Sedom|Sədom]] et [[ʿAmorah|ʿĂmořāh]], réduites en cendres, sont un *hupodeigma* pour les impies à venir (*2 Pierre* 2:6). ==Un exemple peut attirer ou avertir.== Seule la phrase le dit.
+Le modèle n'est pas toujours à suivre. [[Sedom|Sədom]] et [[ʿAmorah|ʿĂmořāh]], réduites en cendres, sont un *hupodeigma* de ce qui attend les impies (*2 Pierre* 2:6). ==Un exemple peut attirer ou avertir.== Seule la phrase le dit.
 
 La lettre aux Hébreux prend le mot dans l'autre sens, du côté de la copie. Les **kohănīm** servent « *un* hupodeigma *et une ombre des choses célestes* » (*Hébreux* 8:5). Ici, l'original est en haut, et ce qu'on voit sur l'**ʾèřèts** le reproduit.
 

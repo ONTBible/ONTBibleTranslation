@@ -16,7 +16,7 @@
 
 ### Les fils ne paient pas
 
-À [[Kefar-Naḥum|Kəfař-Naḥūm]], il questionne [[Kefaʾ|Kéfāʾ]] : les rois de la terre, de qui prennent-ils les taxes « *ou le* kēnson *? De leurs fils, ou des étrangers ?* » (*Matthieu* 17:25). Des étrangers, répond [[Kefaʾ|Kéfāʾ]].
+À [[Kefar-Naḥum|Kəfař-Naḥūm]], il questionne [[Kefaʾ|Kéfāʾ]] : les rois de la terre, de qui prennent-ils les taxes « *ou le* kēnson *? De leurs fils, ou des étrangers ?* » (*Matthieu* 17:25). Des étrangers, répond [[Kefaʾ|Kéfāʾ]]. « *Les fils sont donc libres* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 17:26).
 
 ## D'où nous le savons
 

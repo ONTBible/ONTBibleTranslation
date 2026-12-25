@@ -11,7 +11,7 @@
 
 Est (*megaleios* / μεγαλεῖος) ce qui a de la grandeur : une parole, un bien, une action magnifique. Le mot vient de *megas*, « grand ». D'une personne, il peut dire qu'elle est majestueuse, ou hautaine.
 
-À [[Yerushalayim|Yəřūshālayim]], des gens venus de partout entendent parler des Galiléens et s'étonnent : « *nous les entendons dire dans nos langues* ta megaleia *d'***ʾĔlohīm** » (*Actes* 2:11), « les grandes choses ». Ce sont des actes, pas une qualité.
+À [[Yerushalayim|Yəřūshālayim]], des gens venus de partout entendent parler des gens du [[Galil|Gālīl]] et s'étonnent : « *nous les entendons dire dans nos langues* ta megaleia d'**ʾĔlohīm** » (*Actes* 2:11), « les grandes choses ». Ce sont des actes, pas une qualité.
 
 Un psaume le dit de même : « **ʾĔlohīm**, *toi qui as fait de grandes choses* » (*Psaumes* 71:19). La Septante, la traduction grecque de la Bible hébraïque, y emploie ce mot.
 

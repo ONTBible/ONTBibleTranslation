@@ -14,7 +14,7 @@ Travailler pour être bien vu : c'est ce que fait l'(*anthrōpareskos* / ἀνθ
 
 Les deux emplois du Nouveau Testament s'adressent à des esclaves, et les deux fois le mot est à côté d'un autre, *ofthalmodoulia*, le service fait « pour l'œil ». Ils doivent obéir « *non pas en servant pour l'œil, comme des* anthrōpareskoi, *mais comme des esclaves de l'Oint* » (*Éphésiens* 6:6). La lettre aux Colossiens oppose à ces gens-là « *la simplicité du* **lév** » (*Colossiens* 3:22).
 
-==Le reproche ne vise pas le fait de plaire==, mais le fait de travailler pour un regard humain. Le mot est rare. Avant ces lettres, Abbott-Smith ne le relève qu'une fois dans la Bible grecque, dans un psaume.
+Les deux lettres demandent ensuite de servir comme pour le Seigneur, et non pour des hommes (*Éphésiens* 6:7, *Colossiens* 3:23). Le mot est rare. Avant ces lettres, Abbott-Smith ne le relève qu'une fois dans la Bible grecque, dans un psaume.
 
 ## D'où nous le savons
 

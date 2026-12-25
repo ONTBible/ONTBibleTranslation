@@ -11,7 +11,7 @@
 
 Le rêve est, en grec, « ce qui est dans le sommeil » : *en*, « dans », *hupnos*, « sommeil », et cela donne (*enupnion* / ἐνύπνιον). Certains réservaient *oneiros* au songe qui annonce, et *enupnion* au rêve ordinaire, mais l'usage n'a guère suivi.
 
-La Septante, la traduction grecque de la Bible hébraïque, ne fait pas ce tri : l'*enupnion* y rend (*ḥălōm* / חֲלוֹם | *enupnion* / ἐνύπνιον), « rêve », 26 fois sur 30. C'est aussi le mot hébreu que cite [[Kefaʾ|Kéfāʾ]] : « *vos anciens rêveront des* enupniois » (*Actes* 2:17, d'après *Joël* 3:1 (2:28)).
+La Septante, la traduction grecque de la Bible hébraïque, ne fait pas ce tri : l'*enupnion* y rend (*ḥălōm* / חֲלוֹם | *enupnion* / ἐνύπνιον), « rêve », 26 fois sur 30. C'est aussi le mot hébreu du verset que cite [[Kefaʾ|Kéfāʾ]] : « *vos anciens rêveront des* enupniois » (*Actes* 2:17, d'après *Joël* 3:1 (2:28)).
 
 ## D'où nous le savons
 

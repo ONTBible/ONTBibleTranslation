@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Ce qui saute aux yeux, puis ce qui est clair pour la pensée : (*dēlos* / δῆλος). Le grec ancien l'a dit d'abord d'une chose qu'on voit bien de loin ; l'usage courant en a fait « évident ».
+Ce qui saute aux yeux, puis ce qui est clair pour la pensée : (*dēlos* / δῆλος). Le grec ancien l'a dit d'abord d'une chose bien visible ; l'usage courant en a fait « évident ».
 
-Dans la cour, [[Kefaʾ|Kéfāʾ]] jure qu'il ne connaît pas [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ceux qui sont là lui disent : « *ta façon de parler te rend* dēlon » (*Matthieu* 26:73). ==Son accent le trahit.==
+[[Kefaʾ|Kéfāʾ]] jure qu'il ne connaît pas [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ceux qui sont là lui disent : « *Vraiment, toi aussi tu es l'un d'eux, car ta façon de parler te rend* dēlon » (*Matthieu* 26:73).
 
 Les deux autres fois, le mot ouvre ou ferme un raisonnement : *dēlon*, « c'est évident ». [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que par la *Tōřāh* nul n'est tenu pour **tsaddīq** devant **ʾĔlohīm**, « *c'est* dēlon », et il s'appuie sur une parole de l'Écriture : « *le* **tsaddīq** *vivra de* **ʾĕmūnāh** » (*Galates* 3:11).
 

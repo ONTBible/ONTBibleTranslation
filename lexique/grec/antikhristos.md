@@ -12,7 +12,7 @@
 
 (*antikhristos* / ἀντίχριστος) : *anti*, et *khristos*, « l'Oint ». *Anti* veut dire « contre », et aussi « à la place de ». L'*antikhristos* s'oppose donc à l'Oint, ou il prend sa place. Le mot permet d'entendre les deux.
 
-Seules deux lettres l'emploient, la première et la deuxième de *Jean*. On imagine un seul personnage, à la fin des temps. ==La lettre, elle, en compte beaucoup.== « *Vous avez entendu qu'un* antikhristos *vient, et maintenant beaucoup* d'antikhristoi *sont là* » (*1 Jean* 2:18). Elle ajoute qu'ils sont sortis du groupe même (*1 Jean* 2:19).
+Seules deux lettres l'emploient, la première et la deuxième de *Jean*. On imagine un seul personnage, à la fin des temps. ==La lettre, elle, en compte beaucoup.== « *Comme vous avez entendu qu'un* antikhristos *vient, maintenant aussi beaucoup* d'antikhristoi *ont paru* » (*1 Jean* 2:18). Elle ajoute qu'ils sont sortis du groupe même, sans en être vraiment (*1 Jean* 2:19).
 
 Elle dit aussi à quoi on le reconnaît : c'est « *celui qui nie le Père et le Fils* » (*1 Jean* 2:22). Pour la deuxième lettre, ce sont ceux qui ne reconnaissent pas [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], l'Oint, « *venant dans le* **bāsāř** » (*2 Jean* 1:7).
 

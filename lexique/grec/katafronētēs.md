@@ -13,7 +13,7 @@ Celui qui tient pour peu ce qu'il devrait prendre au sérieux est un (*katafron�
 
 À [[Antiokheia-de-Pisidia|Antiokheia]], dans la synagogue, [[Shaʾul-de-Tarsos|Shāʾūl]] finit son discours par un avertissement tiré des **nəvīʾīm** : « *Voyez, les* katafronētai, *étonnez-vous et disparaissez, car je fais une œuvre en vos jours* » (*Actes* 13:41).
 
-C'est *Habacuc* 1:5. Le texte hébreu que nous avons ne parle pas à des moqueurs. Il dit : « *Regardez* ba-**gōyim** », parmi les **gōyim**. La phrase citée suit la Septante, la traduction grecque. On peut penser que le traducteur a lu là un autre mot, *bōgədīm*, « ceux qui trahissent », très proche à l'écrit.
+C'est *Habacuc* 1:5. Le texte hébreu que nous avons ne s'adresse pas à des gens qui méprisent. Il dit : « *Regardez* ba-**gōyim** », parmi les **gōyim**. La phrase citée suit la Septante, la traduction grecque. On peut penser que le traducteur a lu là un autre mot, *bōgədīm*, « ceux qui trahissent », très proche à l'écrit.
 
 ## D'où nous le savons
 

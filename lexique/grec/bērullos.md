@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Une pierre couleur d'eau de mer, entre le vert et le bleu : la (*bērullos* / βήρυλλος) est le béryl. On ne sait pas d'où vient le mot.
+Une pierre couleur d'eau de mer, entre le vert et le bleu : c'est le béryl (*bērullos* / βήρυλλος). On ne sait pas d'où vient le mot.
 
-Dans l'*Apocalypse*, le mur de la ville a douze fondations, ornées de pierres précieuses. Le béryl vient au huitième rang, entre deux autres : « *la septième, chrysolithe ; la huitième,* bērullos *; la neuvième, topaze* » (*Apocalypse* 21:20). Les noms anciens des pierres ne recouvrent pas toujours les nôtres. Ici, c'est la couleur qui guide, et le texte lui-même ne la donne pas.
+Dans l'*Apocalypse*, le mur de la ville a douze fondations, ornées de pierres précieuses. Le béryl vient au huitième rang, entre deux autres : « *la septième, chrysolithe ; la huitième,* bērullos *; la neuvième, topaze* » (*Apocalypse* 21:20). La couleur est donnée par les dictionnaires du grec. Le verset, lui, nomme la pierre sans la décrire.
 
 ## D'où nous le savons
 

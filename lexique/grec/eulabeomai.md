@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un Grec qui voit un chien méchant fait attention : il (*eulabeomai* / εὐλαβέομαι). Le verbe dit que l'on se garde, que l'on prend ses précautions avant que la chose arrive.
+Un Grec qui voit un chien méchant fait attention : c'est le verbe (*eulabeomai* / εὐλαβέομαι). Il dit que l'on se garde, que l'on prend ses précautions avant que la chose arrive.
 
 La lettre aux Hébreux le dit de [[Noaḥ]]. Averti « *de ce qu'on ne voyait pas encore,* eulabētheis, *il bâtit une arche pour la délivrance de sa maison* » (*Hébreux* 11:7). On traduit par « saisi de crainte » ou par « avec respect ». Les deux se défendent, et le sens ordinaire du verbe reste dessous : ==il a pris l'avertissement au sérieux==, et il a construit.
 

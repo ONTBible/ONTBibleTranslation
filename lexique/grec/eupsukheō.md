@@ -11,7 +11,7 @@
 
 Sur des tombes grecques, on gravait ce mot pour le mort : *eupsukhei*, ==« bon courage »==, qui valait un adieu. Le verbe (*eupsukheō* / εὐψυχέω) est fait de *eu*, « bien », et de *psukhē*, la **nèfèsh** : avoir la **nèfèsh** en bon état, reprendre courage.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, l'écrit à propos des vivants. Il espère envoyer bientôt [[Timoteos|Timotheos]] chez les Philippiens, « *afin que moi aussi,* eupsukhō *en apprenant ce qui vous concerne* » (*Philippiens* 2:19). Ce « moi aussi » suppose qu'ils en auront autant.
+[[Shaʾul-de-Tarsos|Shāʾūl]], prisonnier, l'écrit de lui-même. Il espère envoyer bientôt [[Timoteos|Timotheos]] chez les Philippiens, « *afin que moi aussi* eupsukhō *en apprenant ce qui vous concerne* » (*Philippiens* 2:19).
 
 ## D'où nous le savons
 

@@ -23,7 +23,7 @@ L'intelligence du *fronimos* n'a pas toujours bonne mine. [[Yeshuaʿ-de-Natsrat|
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] se méfie de ceux qui s'attribuent le mot. « *Ne soyez pas* fronimoi *à vos propres yeux* » (*Romains* 12:16) : l'avertissement est déjà dans *Proverbes* 3:7. Aux Corinthiens, il l'écrit avec ironie : « *vous supportez volontiers les insensés, vous qui êtes* fronimoi » (*2 Corinthiens* 11:19).
 
-La Septante, la traduction grecque de la Bible hébraïque, place le mot sous plusieurs termes hébreux. Sur neuf emplois comparés, quatre ont *təvūnāh*, l'intelligence, et trois *ḥākhām*, le sage.
+La Septante, la traduction grecque de la Bible hébraïque, rend par ce mot plusieurs termes hébreux. Sur neuf emplois comparés, quatre ont *təvūnāh*, l'intelligence, et trois *ḥākhām*, le sage.
 
 ## D'où nous le savons
 

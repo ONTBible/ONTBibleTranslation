@@ -14,7 +14,7 @@ Un **malʾākh** parle en rêve à [[Yosef-epoux-de-Miryam|Yōséf]] : « *Fuis
 
 ### Avec un verbe qui bouge
 
-Le grec possède un autre mot, *ekeise*, pour dire « vers là-bas ». Mais *ekei* le remplace volontiers. Les disciples demandent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui veut retourner en [[Yehudah|Yəhūdāh]] : « *On cherchait à te lapider, et de nouveau tu vas* ekei *?* » (*Jean* 11:8). Le français fait pareil : « j'y suis », « j'y vais ».
+Le grec possède un autre mot, *ekeise*, pour dire « vers là-bas ». Mais *ekei* le remplace volontiers. Les disciples demandent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui veut retourner en [[Yehudah|Yəhūdāh]] : « *Tout récemment les* [[Ioudaioi|Yəhūdīm]] *cherchaient à te lapider, et de nouveau tu vas* ekei *?* » (*Jean* 11:8). Le français fait pareil : « j'y suis », « j'y vais ».
 
 ### L'hébreu derrière
 
@@ -24,7 +24,7 @@ L'hébreu a pourtant une tournure à lui. Il dit « le lieu où… là », en 
 
 ### Là où… là
 
-Le mot répond souvent à un « où ». Les deux moitiés se referment l'une sur l'autre : « *Où est ton trésor,* ekei *sera aussi ton* **lév** » (*Matthieu* 6:21). Et encore : « *Où deux ou trois sont réunis en mon* **shém**, ekei *je suis, au milieu d'eux* » (*Matthieu* 18:20).
+Le mot peut répondre à un « où ». Les deux moitiés se referment l'une sur l'autre : « *Où est ton trésor,* ekei *sera aussi ton* **lév** » (*Matthieu* 6:21). Et encore : « *Où deux ou trois sont réunis en mon* **shém**, ekei *je suis, au milieu d'eux* » (*Matthieu* 18:20).
 
 Chez les Grecs, « ceux de là-bas » pouvait désigner les morts, d'un mot discret. Dans *Matthieu* 26:71, « *ceux* ekei » sont simplement les gens qui se trouvent près du portail.
 

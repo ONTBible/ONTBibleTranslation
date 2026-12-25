@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un intendant va perdre sa place. Il convoque un à un ceux qui doivent à son maître et fait baisser leur dette, pour qu'ils l'accueillent ensuite chez eux. Le maître l'apprend. Il « *loua l'intendant de l'injustice d'avoir agi* fronimōs » (*Luc* 16:8).
+Un intendant va perdre sa place. Il convoque un à un ceux qui doivent à son maître et fait baisser leur dette, pour qu'ils l'accueillent ensuite chez eux. Le maître « *loua l'intendant de l'injustice d'avoir agi* fronimōs » (*Luc* 16:8).
 
 (*fronimōs* / φρονίμως) est l'adverbe de *fronimos*, avisé : avec présence d'esprit. ==L'éloge porte sur cela==, et la phrase garde le mot « injustice ». La suite du verset reprend l'adjectif : les fils de cet âge sont, avec leurs pareils, « fronimōteroi *que les fils de la lumière* », plus avisés qu'eux.
 

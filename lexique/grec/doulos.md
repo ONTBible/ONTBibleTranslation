@@ -13,7 +13,7 @@
 
 « *Fais ceci* », dit un officier à son (*doulos* / δοῦλος), « *et il le fait* » (*Matthieu* 8:9). Le *doulos* appartient à un maître. Le grec distingue volontiers l'homme né dans cette condition de celui qu'on y a réduit, puis le mot vaut pour tous. En face de lui se tient l'homme libre, *eleutheros*, ou bien le maître, *kurios*.
 
-Les traductions hésitent entre « serviteur » et « esclave ». Le premier fait oublier l'appartenance ; le second fait surtout penser aux chaînes. Dans les récits, des *douloi* viennent à la rencontre de leur maître pour lui dire que son enfant vit (*Jean* 4:51).
+Les traductions hésitent entre « serviteur » et « esclave ». Le premier fait oublier l'appartenance ; le second fait surtout penser aux chaînes. Dans un récit, des *douloi* viennent à la rencontre de leur maître pour lui dire que son enfant vit (*Jean* 4:51).
 
 ### L'hébreu ʿèvèd
 

@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Un vêtement qu'on n'a pas porté, un discours que personne n'avait tenu : ils ont en commun la (*kainotēs* / καινότης). Le mot vient de *kainos*, « neuf ». Il nomme la qualité elle-même, la fraîcheur d'une chose qui n'a pas servi, ou l'effet de surprise.
+Un vêtement qu'on n'a pas porté, un discours que personne n'avait tenu : ils ont en commun la (*kainotēs* / καινότης). Le mot vient de *kainos*, « neuf ». Il nomme la qualité elle-même, la fraîcheur d'une chose qui n'a pas servi, ou la nouveauté de ce qu'on n'avait pas encore entendu.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est le seul à l'écrire ici, deux fois, dans la lettre aux Romains. L'Oint a été relevé d'entre les morts, dit-il, « *afin que nous aussi nous marchions dans une* kainotēs *de vie* » (*Romains* 6:4). Le grec aime ces tours où la qualité passe devant. Le français dirait plutôt « une vie neuve ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] est le seul à l'écrire ici, deux fois, dans la lettre aux Romains. L'Oint a été relevé d'entre les morts, dit-il, « *afin que* […] *nous aussi nous marchions dans une* kainotēs *de vie* » (*Romains* 6:4). Le français dirait plutôt « une vie neuve ».
 
 Plus loin, le mot reçoit son contraire, *palaiotēs*, l'état de ce qui a vieilli : servir « *dans la* kainotēs *de la* **řūaḥ** *et non dans la vétusté de la lettre* » (*Romains* 7:6).
 

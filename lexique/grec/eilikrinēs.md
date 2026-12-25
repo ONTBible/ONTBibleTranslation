@@ -13,7 +13,7 @@ Un auteur grec dit d'une population qu'elle est restée grecque (*eilikrinēs* /
 
 On l'a parfois expliqué par la lumière du soleil, à laquelle on juge un objet. Les autres dictionnaires consultés ne reprennent pas cette origine, et elle reste incertaine.
 
-Dans les lettres, il parle de personnes. [[Shaʾul-de-Tarsos|Shāʾūl]] demande pour les Philippiens que leur amour grandisse en discernement, « *afin que vous soyez* eilikrineis *et sans faux pas pour le jour de l'Oint* » (*Philippiens* 1:10). *2 Pierre* 3:1 veut réveiller chez les siens leur « eilikrinē *pensée* », une pensée où rien de trouble n'est entré.
+Dans les lettres, il parle de personnes. [[Shaʾul-de-Tarsos|Shāʾūl]] demande pour les Philippiens que leur amour grandisse en connaissance et en discernement, « *afin que vous soyez* eilikrineis *et sans faux pas pour le jour de l'Oint* » (*Philippiens* 1:10). *2 Pierre* 3:1 veut réveiller chez les siens leur « eilikrinē *pensée* », une pensée sans mélange.
 
 ## D'où nous le savons
 

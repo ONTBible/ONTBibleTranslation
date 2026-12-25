@@ -17,9 +17,9 @@ La Septante, la traduction grecque de la Bible hébraïque, a un partenaire pres
 
 ### « Il est écrit »
 
-La forme la plus fréquente est *gegraptai*. Le français la rend par « il est écrit ». Ce temps du grec, le parfait, dit une chose faite dont l'effet dure : cela a été écrit, et cela tient encore. La formule ouvre une citation. « *Comme il est* gegraptai : *Le* **tsaddīq** *vivra par la confiance* » (*Romains* 1:17). Les chefs des **kohănīm** et les scribes répondent de même quand le roi [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] demande où doit naître l'Oint : « *ainsi est-il* gegraptai *par le* **nāvīʾ** » (*Matthieu* 2:5).
+La forme la plus fréquente est *gegraptai*. Le français la rend par « il est écrit ». Ce temps du grec, le parfait, dit une chose faite dont l'effet dure : cela a été écrit, et cela tient encore. La formule ouvre une citation. « *Comme il est* gegraptai : *Le* **tsaddīq** *vivra par la confiance* » (*Romains* 1:17). Les chefs des **kohănīm** et les scribes répondent de même quand le roi [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] demande où doit naître l'Oint : « *car ainsi est-il* gegraptai *par le* **nāvīʾ** » (*Matthieu* 2:5).
 
-[[Pilatos]] emploie ce même temps, pour l'écriteau de la croix. On veut qu'il change la phrase. Il répond : « *Ce que j'ai* gegrafa, *je l'ai* gegrafa » (*Jean* 19:22).
+[[Pilatos]] emploie ce même temps, pour l'écriteau de la croix. Les chefs des **kohănīm** veulent qu'il change la phrase. Il répond : « *Ce que j'ai* gegrafa, *je l'ai* gegrafa » (*Jean* 19:22).
 
 ### Une main qui écrit
 

@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Une garde prend la place d'une autre. Un homme prend la parole à son tour, un fils reçoit la royauté. Dans tous ces cas le grec dit (*diadekhomai* / διαδέχομαι) : recevoir de celui qui précède.
+Une garde prend la place d'une autre. Un homme prend la parole à son tour, un roi succède à un autre. Dans tous ces cas le grec dit (*diadekhomai* / διαδέχομαι) : recevoir de celui qui précède.
 
-[[Stefanos]] raconte ainsi le voyage de la tente du désert. Elle avait été faite au temps de [[Mosheh|Moshèh]]. Ceux qui la firent entrer dans le pays sont leurs descendants : « diadexamenoi, *nos pères l'introduisirent avec* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] » (*Actes* 7:45). Ils l'avaient ==reçue à leur tour==.
+[[Stefanos]] raconte ainsi le voyage de la tente du désert. Elle avait été faite au temps de [[Mosheh|Moshèh]]. Ceux qui la firent entrer dans le pays l'avaient ==reçue à leur tour== : « diadexamenoi, *nos pères l'introduisirent avec* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] » (*Actes* 7:45). On peut comprendre aussi qu'ils avaient pris la suite de ceux d'avant.
 
 ## D'où nous le savons
 

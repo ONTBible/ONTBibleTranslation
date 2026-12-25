@@ -11,7 +11,7 @@
 
 Un homme qui n'avait jamais marché se lève et marche. À [[Lustra]], la foule crie alors « Lukaonisti », dans la langue du pays, la [[Lukaonia]] : « *Les* **ʾĕlohīm** *se sont faits semblables aux hommes et sont descendus vers nous* » (*Actes* 14:11).
 
-(*Lukaonisti* / Λυκαονιστί) veut dire « en lycaonien ». [[Barnabas]] est pris pour Zeus et [[Shaʾul-de-Tarsos|Shāʾūl]] pour [[Hermes|Hermēs]] (*Actes* 14:12). Le récit note la langue du cri. Il ne dit pas si les deux hommes la comprenaient.
+(*Lukaonisti* / Λυκαονιστί) veut dire « en lycaonien ». [[Barnabas]] est pris pour [[Zeus]] et [[Shaʾul-de-Tarsos|Shāʾūl]] pour [[Hermes|Hermēs]] (*Actes* 14:12). Le récit note la langue du cri. Il ne dit pas si les deux hommes la comprenaient.
 
 ## D'où nous le savons
 

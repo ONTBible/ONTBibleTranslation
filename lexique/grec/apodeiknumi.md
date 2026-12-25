@@ -12,7 +12,7 @@ On sort une chose de l'ombre, on la pose devant tous, et chacun peut juger : (*a
 
 Le grec l'emploie aussi pour présenter quelqu'un, et même pour le proclamer dans une charge. [[Kefaʾ|Kéfāʾ]] parle de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] comme d'un homme « apodedeigmenon *par* **ʾĔlohīm** *auprès de vous par des actes de puissance, des prodiges et des signes* » (*Actes* 2:22).
 
-Être montré n'est pas toujours un honneur. « **ʾĔlohīm** *nous a* apedeixen, *nous les* **shəlīḥīm**, *les derniers, comme des condamnés à mort* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] ; ils sont devenus un spectacle pour le monde (*1 Corinthiens* 4:9).
+Être montré n'est pas toujours un honneur. « *À ce qu'il me semble,* **ʾĔlohīm** *nous* apedeixen, *nous les* **shəlīḥīm**, *les derniers, comme des condamnés à mort* », écrit [[Shaʾul-de-Tarsos|Shāʾūl]] ; ils sont devenus un spectacle pour le monde (*1 Corinthiens* 4:9).
 
 Et l'on peut se présenter soi-même. L'homme sans loi s'assoit dans le Temple, « apodeiknunta *lui-même qu'il est* **ʾĕlohīm** » (*2 Thessaloniciens* 2:4).
 

@@ -10,11 +10,11 @@
 
 On regarde quelqu'un et on dit de lui : en voilà un d'heureux. Le verbe (*makarizō* / μακαρίζω) fait cela. Il ne rend pas heureux, il ==déclare== heureux. Les Grecs l'emploient pour féliciter, et parfois avec ironie.
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] le met au futur, dans son chant : « *Voici, désormais toutes les générations me* makariousin » (*Luc* 1:48). Toutes diront : heureuse, celle-là.
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] le met au futur, dans son chant : « *Voici, désormais toutes les générations me* makariousin » (*Luc* 1:48).
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] choisit des gens qu'on plaindrait plutôt : « *Voici, nous* makarizomen *ceux qui ont tenu* » (*Jacques* 5:11). L'exemple qui suit est [[ʾIyyov|ʾIyyōv]].
 
-La Septante n'offre qu'un emploi comparable, et il est amer : « *maintenant, nous déclarons heureux les arrogants* » (*Malachie* 3:15).
+La Septante n'offre qu'un emploi comparable, dans un verset amer. L'hébreu y dit : « *maintenant, nous déclarons heureux les arrogants* » (*Malachie* 3:15).
 
 ## D'où nous le savons
 

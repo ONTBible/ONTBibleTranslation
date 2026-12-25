@@ -13,7 +13,7 @@ Le verbe se lit en deux morceaux : *gonu*, le genou, et *piptō*, tomber. (*Gonu
 
 Trois hommes le font devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et chacun demande quelque chose. Un père parle pour son fils malade (*Matthieu* 17:14). Un lépreux dit, « gonupetōn » : « *Si tu veux, tu peux me rendre* **tāhōř** » (*Marc* 1:40). Un homme accourt sur la route et, « gonupetēsas », demande ce qu'il doit faire pour hériter de la vie *aiōnios* (*Marc* 10:17). Celui-là repartira triste, parce qu'il a beaucoup de biens (*Marc* 10:22).
 
-La quatrième fois, le geste est joué. Des soldats ont mis à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un manteau rouge, une couronne d'épines, un roseau dans la main droite. « *Et,* gonupetēsantes *devant lui, ils se moquèrent de lui en disant : Salut, roi des* Yəhūdīm *!* » (*Matthieu* 27:29).
+La quatrième fois, le geste est joué. Des soldats ont mis à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un manteau rouge, une couronne d'épines, un roseau dans la main droite. « *Et,* gonupetēsantes *devant lui, ils se moquèrent de lui en disant : Salut, roi des* [[Ioudaioi|Yəhūdīm]] *!* » (*Matthieu* 27:29).
 
 ## D'où nous le savons
 

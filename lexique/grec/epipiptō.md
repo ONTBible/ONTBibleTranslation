@@ -12,9 +12,9 @@ Un père voit de loin son fils qui revient. Il court et « epepesen *sur son co
 
 Chez les auteurs grecs, c'est aussi le verbe de l'attaque, de la tempête, de la maladie et du chagrin.
 
-### Ce qui vient d'en haut
+### La peur et la **Řūaḥ**
 
-La peur tombe ainsi sur les gens. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] voit un **malʾākh**, « *et la peur* epepesen *sur lui* » (*Luc* 1:12). La **Řūaḥ ha-Qodèsh** aussi : elle tombe sur tous ceux qui écoutent [[Kefaʾ|Kéfāʾ]], alors qu'il parle encore (*Actes* 10:44). ==Dans ces phrases, c'est la peur ou la **Řūaḥ** qui agit, et l'homme reçoit.==
+La peur aussi tombe sur les gens. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] voit un **malʾākh**, « *et la peur* epepesen *sur lui* » (*Luc* 1:12). La **Řūaḥ ha-Qodèsh** fait de même : elle tombe sur tous ceux qui écoutent [[Kefaʾ|Kéfāʾ]], alors qu'il parle encore (*Actes* 10:44). ==Dans ces phrases, c'est la peur ou la **Řūaḥ** qui agit, et l'homme reçoit.==
 
 ### Le verbe hébreu
 

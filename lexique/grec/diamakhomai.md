@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une assemblée se coupe en deux et l'on crie. Des scribes du parti des *Pəřūshīm* se lèvent ; ils « diemakhonto, *disant : Nous ne trouvons rien de mauvais en cet homme* » (*Actes* 23:9). L'homme est [[Shaʾul-de-Tarsos|Shāʾūl]]. Ils ajoutent : et si une **řūaḥ** lui avait parlé, ou un **malʾākh** ?
+Une assemblée se coupe en deux et l'on crie. Des scribes du parti des [[Farisaioi|Pəřūshīm]] se lèvent ; ils « diemakhonto, *disant : Nous ne trouvons rien de mauvais en cet homme* » (*Actes* 23:9). L'homme est [[Shaʾul-de-Tarsos|Shāʾūl]]. Ils ajoutent : et si une **řūaḥ** lui avait parlé, ou un **malʾākh** ?
 
 Le verbe (*diamakhomai* / διαμάχομαι) contient *makhomai*, combattre. Il se dit du combat par le fer. Il se dit aussi de celui qui soutient son avis avec force et ne cède pas. Ici, les armes sont des paroles.
 

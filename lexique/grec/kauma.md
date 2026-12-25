@@ -8,7 +8,7 @@
 
 Le soleil est haut et il brûle. Cette chaleur-là, c'est le (*kauma* / καῦμα), du verbe *kaiō*, « brûler ». Le grec s'en sert aussi pour la fièvre, pour les braises, et même pour la brûlure du gel.
 
-L'*Apocalypse* est seule à l'employer, deux fois, et les deux passages se répondent. Devant le trône, une foule est mise à l'abri : « *le soleil ne tombera plus sur eux, ni aucun* kauma » (*Apocalypse* 7:16). Elle n'aura plus faim ni soif.
+L'*Apocalypse* l'emploie deux fois. Devant le trône, une foule est mise à l'abri : « *le soleil ne tombera pas sur eux, ni aucun* kauma » (*Apocalypse* 7:16). Elle n'aura plus faim ni soif.
 
 Plus loin, un **malʾākh** verse sa coupe sur le soleil. « *Les hommes furent brûlés d'un grand* kauma, *et ils insultèrent le* **Shém** d'**ʾĔlohīm** » (*Apocalypse* 16:9).
 

@@ -12,7 +12,7 @@
 
 Au-delà de là-bas : (*huperekeina* / ὑπερέκεινα) soude *huper*, « au-delà », et *ekeina*, « ces choses-là ». Le mot montre un endroit, puis ce qu'il y a derrière.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux gens de [[Korinthos]]. Il est venu jusqu'à eux, et il espère aller plus loin quand leur confiance aura grandi : « *annoncer la bonne nouvelle dans les régions* huperekeina *de vous* » (*2 Corinthiens* 10:16). Il ne les nomme pas. Il précise seulement qu'il ne veut pas se vanter d'un travail déjà fait, sur le terrain d'un autre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux gens de [[Korinthos]]. Il est venu jusqu'à eux, et il espère aller plus loin quand leur confiance aura grandi : « *jusqu'à ce qui est* huperekeina *de vous, annoncer la bonne nouvelle* » (*2 Corinthiens* 10:16). Il ne nomme pas ces régions. Il précise seulement qu'il ne veut pas se vanter d'un travail déjà fait, sur le terrain d'un autre.
 
 ## D'où nous le savons
 

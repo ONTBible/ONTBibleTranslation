@@ -10,7 +10,7 @@
 
 ### Faire lever
 
-On fait lever un homme de son siège, des soldats de leur cachette, une bête de son gîte, tout un peuple de son pays. C'est (*exanistēmi* / ἐξανίστημι), « faire lever hors de », ou « se lever » quand on le fait soi-même. Ainsi, à [[Yerushalayim|Yəřūshālayim]], « exanestēsan *quelques-uns du parti des* Pəřūshīm », pour prendre la parole (*Actes* 15:5).
+On fait lever un homme de son siège, des soldats de leur cachette, une bête de son gîte, tout un peuple de son pays. C'est (*exanistēmi* / ἐξανίστημι), « faire lever hors de », ou « se lever » quand on le fait soi-même. Ainsi, à [[Yerushalayim|Yəřūshālayim]], « exanestēsan *quelques-uns du parti des* [[Farisaioi|Pəřūshīm]] », pour prendre la parole (*Actes* 15:5).
 
 ### Faire lever une descendance
 

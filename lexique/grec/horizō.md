@@ -15,7 +15,7 @@ Un fleuve sépare deux pays : il les (*horizō* / ὁρίζω). Le verbe vient d
 
 On peut fixer un jour. **ʾĔlohīm** « horizei *de nouveau un certain jour,* “*Aujourd'hui*” » (*Hébreux* 4:7). On peut aussi désigner quelqu'un : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est « *celui qui a été* hōrismenos *par* **ʾĔlohīm** *juge des vivants et des morts* » (*Actes* 10:42).
 
-*Romains* 1:4 le dit « horistheis *fils* d'**ʾĔlohīm** *en puissance* […] *à partir du relèvement des morts* ». Les uns entendent « établi », les autres « déclaré ». ==Le verbe dit qu'une limite est posée ; il ne dit pas si elle existait déjà.==
+*Romains* 1:4 le dit « horistheis *fils* d'**ʾĔlohīm** *en puissance* […] *à partir du relèvement des morts* ». Les uns entendent « établi », les autres « déclaré ». Le verbe grec admet les deux.
 
 En *Luc* 22:22, le Fils de l'**ʾādām** s'en va « *selon ce qui a été* hōrismenon », puis vient un « malheur » pour l'homme qui le livre.
 

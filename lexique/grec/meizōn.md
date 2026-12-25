@@ -10,7 +10,7 @@
 
 Entre deux êtres, l'un dépasse l'autre : il est (*meizōn* / μείζων), « plus grand ». C'est la forme de comparaison de *megas*, « grand », et elle ne lui ressemble qu'à moitié, comme « meilleur » à côté de « bon ».
 
-La deuxième lettre de [[Kefaʾ|Kéfāʾ]] parle d'hommes arrogants, qui insultent sans trembler. Elle leur oppose des êtres plus forts qu'eux : « *là où des* **malʾākhīm**, *qui sont* meizones *en force et en puissance, ne portent pas contre eux de jugement insultant* » (*2 Pierre* 2:11). « Contre eux » peut viser les arrogants, ou ceux qu'ils insultent.
+La deuxième lettre de [[Kefaʾ|Kéfāʾ]] parle d'hommes arrogants, qui insultent sans trembler. Elle met en face des êtres plus forts, qui ne font pas de même : « *là où des* **malʾākhīm**, *qui sont* meizones *en force et en puissance, ne portent pas contre eux de jugement insultant* » (*2 Pierre* 2:11). « Contre eux » peut viser les arrogants, ou ceux qu'ils insultent.
 
 ## D'où nous le savons
 

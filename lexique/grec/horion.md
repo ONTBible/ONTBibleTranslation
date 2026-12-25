@@ -14,7 +14,7 @@
 
 Un champ finit quelque part, un pays aussi. Le (*horion* / ὅριον) est cette limite. Le mot vient de *horos*, la borne. Au pluriel, *horia*, il dit les frontières, puis le territoire qu'elles enferment.
 
-Dans la Bəřīth Ḥădāshāh, il est toujours au pluriel. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *s'en alla vers les* horia *de* [[Tsor|Tsoř]] » (*Marc* 7:24) : est-ce le bord du pays, ou le pays lui-même ? Le mot permet les deux.
+Dans la *Bəřīth Ḥădāshāh*, il est toujours au pluriel. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *s'en alla vers les* horia *de* [[Tsor|Tsoř]] » (*Marc* 7:24) : est-ce le bord du pays, ou le pays lui-même ? Le mot permet les deux.
 
 ### Le mot des partages
 

@@ -10,7 +10,7 @@
 
 Des bateaux chargés, des achats au loin : l'(*emporia* / ἐμπορία) est le commerce, et d'abord, chez beaucoup d'auteurs grecs, celui qui passe par la mer. Le mot vaut aussi pour une affaire particulière, et pour la marchandise elle-même.
 
-Dans la parabole des noces, tout est prêt et le roi fait appeler ses invités. Ils n'en tiennent pas compte et s'en vont, « *l'un à son propre champ, l'autre à son* emporia » (*Matthieu* 22:5). Le champ et le commerce, l'un près de la maison, l'autre peut-être au loin : la phrase ne donne pas d'autre excuse.
+Dans la parabole des noces, tout est prêt et le roi fait appeler ses invités. Ils n'en tiennent pas compte et s'en vont, « *l'un à son propre champ, l'autre à son* emporia » (*Matthieu* 22:5). La phrase ne donne pas d'autre excuse.
 
 ## D'où nous le savons
 

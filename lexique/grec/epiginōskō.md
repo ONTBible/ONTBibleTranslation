@@ -21,7 +21,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le met surtout pour 
 
 ### Connaître comme on est connu
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] joue sur le verbe simple et sur le verbe composé : « *Maintenant je connais en partie, mais alors* epignōsomai *comme j'ai aussi été* epegnōsthēn » (*1 Corinthiens* 13:12). La phrase d'avant parle d'un miroir, puis d'un face à face.
+[[Shaʾul-de-Tarsos|Shāʾūl]] joue sur le verbe simple et sur le verbe composé : « *Maintenant je connais en partie, mais alors* epignōsomai *comme j'ai aussi été* epegnōsthēn » (*1 Corinthiens* 13:12). Le début du verset parle d'un miroir, puis d'un face à face.
 
 ## D'où nous le savons
 

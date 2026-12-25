@@ -16,7 +16,7 @@ La lettre cite un psaume sur l'être humain : « *Tu l'as abaissé* brakhu ti *
 
 L'hébreu du psaume a *məʿat*, « peu », et il compare l'homme à **ʾĔlohīm**, là où la lettre nomme les **malʾākhīm** (*Psaumes* 8:6 (8:5)).
 
-Deux versets plus loin, la lettre reprend les mêmes mots pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *abaissé* brakhu ti *par rapport aux* **malʾākhīm** » et maintenant couronné « *de* **kāvōd** *et d'honneur* » (*Hébreux* 2:9). Le passage de l'abaissement à la couronne fait pencher vers la durée ; le psaume, lui, parle d'un rang.
+Deux versets plus loin, la lettre reprend les mêmes mots pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *abaissé* brakhu ti *par rapport aux* **malʾākhīm** » et maintenant couronné « *de* **kāvōd** *et d'honneur* » (*Hébreux* 2:9).
 
 ## D'où nous le savons
 

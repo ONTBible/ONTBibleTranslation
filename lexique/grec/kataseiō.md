@@ -10,7 +10,7 @@
 
 Le verbe a de la force : (*kataseiō* / κατασείω), c'est d'abord secouer de haut en bas, jeter à terre, un mur par exemple. Avec la main, ce n'est plus qu'un signe. On l'agite, et les autres comprennent qu'il faut se taire ou écouter.
 
-Les quatre emplois sont dans les Actes, et tous parlent de la main. [[Kefaʾ|Kéfāʾ]], sorti de prison, arrive chez des amis stupéfaits. « kataseisas *de la main pour qu'ils se taisent* », il leur raconte tout (*Actes* 12:17). [[Shaʾul-de-Tarsos|Shāʾūl]] fait le geste en se levant pour parler (*Actes* 13:16). Il le refait sur des marches, face au peuple, et « *il se fit un grand silence* » (*Actes* 21:40).
+Les quatre emplois sont dans les Actes, et tous parlent de la main. [[Kefaʾ|Kéfāʾ]], sorti de prison, arrive chez des amis stupéfaits. « kataseisas *de la main pour qu'ils se taisent* », il leur raconte comment le Seigneur l'a fait sortir (*Actes* 12:17). [[Shaʾul-de-Tarsos|Shāʾūl]] fait le geste en se levant pour parler (*Actes* 13:16). Il le refait sur des marches, face au peuple, et « *il se fit un grand silence* » (*Actes* 21:40).
 
 Une fois, cela échoue. À [[Efesos]], [[Alexandros-que-la-foule-d-Efesos-fait-taire|Alexandros]] « kataseisas *la main, voulait se défendre devant le peuple* » (*Actes* 19:33). La foule crie pendant deux heures.
 

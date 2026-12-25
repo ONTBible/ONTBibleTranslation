@@ -11,7 +11,7 @@
 
 Des hommes portent un paralysé sur un lit et cherchent à le porter dedans, (*eisferō* / εἰσφέρω), pour le poser devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 5:18). Le verbe réunit *eis*, « vers l'intérieur », et *ferō*, « porter ».
 
-Son contraire est *ekferō*, « porter dehors ». Une lettre joue des deux : « *nous n'avons rien* eisēnenkamen *dans le monde, et nous ne pouvons rien en emporter* » (*1 Timothée* 6:7).
+Son contraire est *ekferō*, « porter dehors ». Une lettre joue des deux : « *nous n'avons rien* eisēnenkamen *dans le monde, parce que nous ne pouvons rien en emporter non plus* » (*1 Timothée* 6:7).
 
 On peut aussi apporter une parole. À [[Athenai|Athēnai]], on dit à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *tu* eisfereis *des choses étranges à nos oreilles* » (*Actes* 17:20).
 

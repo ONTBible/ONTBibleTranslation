@@ -14,7 +14,7 @@ Tout dépend ensuite de la forme du nom qui suit. Le grec change la fin de ses n
 
 ### Contre
 
-Avec la première forme, le mot tombe sur quelqu'un : « contre ». Des *Pəřūshīm* tiennent conseil « kat' *lui, pour le faire périr* » (*Marc* 3:6). À l'inverse, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Qui n'est pas* kath' *nous est pour nous* » (*Marc* 9:40).
+Avec la première forme, le mot tombe sur quelqu'un : « contre ». Des [[Farisaioi|Pəřūshīm]] tiennent conseil « kat' *lui, pour le faire périr* » (*Marc* 3:6). À l'inverse, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Qui n'est pas* kath' *nous est pour nous* » (*Marc* 9:40).
 
 La même forme sert à jurer « par » quelqu'un. **ʾĔlohīm** n'avait personne de plus grand par qui jurer, alors « *il jura* kath' *lui-même* » (*Hébreux* 6:13).
 
@@ -32,7 +32,7 @@ Avec l'autre forme, *kata* suit une ligne : « le long de », « selon ». C
 
 L'hébreu n'a pas un mot unique pour tout cela. Dans la Septante, la traduction grecque de la Bible hébraïque, 1 094 emplois ont été comparés. *Kata* y répond 410 fois à *kə-*, « comme », et 314 fois à *lə-*, « à, pour ». Ce sont de simples lettres collées au mot suivant.
 
-On lit la seconde au commencement : les bêtes sont faites chacune *lə-mīnéhū*, « selon son espèce » (*Genèse* 1:25), et le grec écrit *kata*. ==Être « selon » quelque chose, c'est ici avoir sa place dans un ordre.==
+On lit la seconde au commencement : ce qui rampe sur l'**ʾădāmāh** est fait *lə-mīnéhū*, « selon son espèce » (*Genèse* 1:25), et le grec écrit *kata*.
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-*Augē*, c'est l'éclat, la clarté. L'(*apaugasma* / ἀπαύγασμα) est la lumière qui sort d'un corps lumineux et vient jusqu'à nous. ==C'est la clarté en tant qu'elle rayonne.==
+*Augē*, c'est l'éclat, la clarté. L'(*apaugasma* / ἀπαύγασμα) est la lumière qui sort d'un corps lumineux. ==C'est la clarté en tant qu'elle rayonne.==
 
 Le verbe de la même famille peut dire « rayonner » ou « refléter ». Pour le nom, les dictionnaires retiennent le rayonnement.
 

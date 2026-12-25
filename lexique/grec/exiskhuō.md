@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Avoir assez de force pour y arriver : c'est (*exiskhuō* / ἐξισχύω). Le verbe simple, *iskhuō*, dit déjà qu'on est fort, qu'on peut. Le préfixe *ex* pousse jusqu'au résultat.
+Avoir assez de force pour y arriver : c'est (*exiskhuō* / ἐξισχύω). Le verbe simple, *iskhuō*, dit déjà qu'on est fort, qu'on peut. Le préfixe *ex* le renforce : on en a tout à fait la force.
 
-La lettre aux Éphésiens demande cette force pour une chose qu'on ne soulève pas : « *afin que vous* exiskhusēte *saisir, avec tous les* **qādōsh**, *quelle est la largeur, et la longueur, et la hauteur, et la profondeur* » (*Éphésiens* 3:18). Les quatre mesures sont données, et la phrase ne dit pas de quoi. Le verset suivant parle de l'amour de l'Oint, qui dépasse la connaissance.
+La lettre aux Éphésiens demande cette force pour comprendre : « *afin que vous* exiskhusēte *saisir, avec tous les* **qādōsh**, *quelle est la largeur, et la longueur, et la hauteur, et la profondeur* » (*Éphésiens* 3:18). Les quatre mesures sont données, et la phrase ne dit pas de quoi. Le verset suivant parle de l'amour de l'Oint, qui dépasse la connaissance.
 
 ## D'où nous le savons
 

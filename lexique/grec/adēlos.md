@@ -10,7 +10,7 @@
 
 Un homme marche dans un champ. Sous ses pieds, une tombe que rien ne signale. Le grec dit d'elle qu'elle est (*adēlos* / ἄδηλος) : *a-*, « non », et *dēlos*, « visible, clair ».
 
-C'est l'image que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lance aux Pharisiens : « *vous êtes comme les tombes* adēla, *et les hommes qui marchent dessus ne le savent pas* » (*Luc* 11:44). Pour des *Yəhūdīm*, la chose est grave. Selon *Nombres* 19:16, qui touche une tombe n'est plus **tāhōř** pendant sept jours. ==Le mal vient de ce qu'on n'a rien vu.==
+C'est l'image que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lance aux Pharisiens : « *vous êtes comme les tombes* adēla, *et les hommes qui marchent dessus ne le savent pas* » (*Luc* 11:44). Pour des [[Ioudaioi|Yəhūdīm]], la chose est grave. Selon *Nombres* 19:16, qui touche une tombe n'est plus **tāhōř** pendant sept jours. ==Le mal vient de ce qu'on n'a rien vu.==
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] applique le mot à l'oreille : « *si la trompette donne un son* adēlos, *qui se préparera au combat ?* » (*1 Corinthiens* 14:8). La trompette sonne bel et bien. Mais le soldat ne distingue pas quel ordre elle donne, et il ne bouge pas.
 

@@ -12,9 +12,9 @@
 
 L'(*hagnotēs* / ἁγνότης) est la qualité de ce qui est *hagnos*, intact, sans mélange. Le mot ne se lit que chez [[Shaʾul-de-Tarsos|Shāʾūl]], deux fois dans la même lettre.
 
-La première fois, il ouvre une liste. Après les coups, les prisons et les nuits sans sommeil viennent les qualités qui recommandent un serviteur : « *en* hagnotēs, *en connaissance, en patience, en bonté* » (*2 Corinthiens* 6:6). On y entend l'intégrité.
+La première fois, il ouvre une liste. Après les coups, les prisons et les nuits sans sommeil viennent les qualités qui recommandent un serviteur : « *en* hagnotēti, *en connaissance, en patience, en bonté* » (*2 Corinthiens* 6:6). On y entend l'intégrité.
 
-La seconde fois, l'image est celle d'une fiancée. Il craint que, comme le serpent trompa [[Ḥawwah|Ḥawwāh]], les pensées des Corinthiens ne s'abîment et ne s'écartent « *de la simplicité et de* l'hagnotēs *envers l'Oint* » (*2 Corinthiens* 11:3). C'est la fidélité à un seul. L'édition byzantine n'a pas le mot dans ce verset.
+La seconde fois, l'image est celle d'une fiancée. Il craint que, comme le serpent trompa [[Ḥawwah|Ḥawwāh]], les pensées des Corinthiens ne s'abîment et ne s'écartent « *de la simplicité et de* l'hagnotētos *envers l'Oint* » (*2 Corinthiens* 11:3). C'est la fidélité à un seul. L'édition byzantine n'a pas le mot dans ce verset.
 
 ## D'où nous le savons
 

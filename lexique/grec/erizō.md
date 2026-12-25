@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Deux hommes se tiennent tête, chacun veut avoir le dernier mot : c'est (*erizō* / ἐρίζω), se quereller. Le verbe vient d'*eris*, la dispute.
+Se quereller, tenir tête à quelqu'un : c'est (*erizō* / ἐρίζω). Le verbe vient d'*eris*, la dispute.
 
 Il paraît une seule fois, et pour dire ce qui n'arrivera pas. *Matthieu* applique à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] des paroles de [[Yeshaʿyahu|Yəshaʿyāhū]] sur le serviteur d'**ʾĔlohīm** : « *Il ne* erisei *pas et ne criera pas, et personne n'entendra sa voix dans les rues* » (*Matthieu* 12:19).
 
-L'hébreu du passage n'a pas de dispute. Il dit « *il ne criera pas* » (*Ésaïe* 42:2). L'évangile grec a donc ici une image de plus, celle de la querelle.
+L'hébreu du passage ne parle pas de querelle. Il dit que le serviteur ne criera pas, n'élèvera pas la voix et ne la fera pas entendre au-dehors (*Ésaïe* 42:2). D'où vient la querelle dans le grec de *Matthieu*, on ne le sait pas.
 
 ## D'où nous le savons
 

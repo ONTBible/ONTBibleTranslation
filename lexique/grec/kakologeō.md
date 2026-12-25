@@ -10,9 +10,9 @@
 
 Parler mal de quelqu'un, l'injurier : c'est (*kakologeō* / κακολογέω), de *kakos*, mauvais, et *logos*, la parole.
 
-Le mot est grave quand il vise un père. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Mosheh|Moshèh]] : « *Celui qui* kakologōn *père ou mère, qu'il finisse par la mort* » (*Marc* 7:10). L'hébreu du verset cité porte (*məqallél* / מְקַלֵּל | *kakologōn* / κακολογῶν), d'un verbe qui veut dire « rendre léger » (*Exode* 21:17). L'image n'est pas la même. ==Le grec parle de mots mauvais, l'hébreu parle de poids.== Maudire son père, c'est le traiter comme s'il ne pesait rien.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite [[Mosheh|Moshèh]] : « *Celui qui* kakologōn *père ou mère, qu'il finisse par la mort* » (*Marc* 7:10). L'hébreu du verset cité porte (*məqallél* / מְקַלֵּל | *kakologōn* / κακολογῶν), d'un verbe qui veut dire « rendre léger » (*Exode* 21:17). L'image n'est pas la même. ==Le grec parle de mots mauvais, l'hébreu parle de poids.== Maudire son père, c'est le traiter comme s'il ne pesait rien.
 
-Ailleurs, le verbe garde son sens courant. « *Il n'y a personne qui fera un acte de puissance en mon* **shém** *et pourra aussitôt* kakologēsai *de moi* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 9:39). On peut aussi décrier une chose : à [[Efesos]], certains le font du « chemin » devant la foule (*Actes* 19:9).
+Ailleurs, le verbe garde son sens courant. « *Il n'y a personne qui fera un acte de puissance en mon* **shém** *et pourra vite me* kakologēsai », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 9:39). On peut aussi décrier une chose : à [[Efesos]], certains le font du « chemin » devant la foule (*Actes* 19:9).
 
 ## D'où nous le savons
 

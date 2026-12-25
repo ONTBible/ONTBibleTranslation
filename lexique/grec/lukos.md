@@ -17,7 +17,7 @@ Le (*lukos* / λύκος), c'est le loup, celui des bergers et des proverbes. «
 
 La Septante, la traduction grecque de la Bible hébraïque, le met cinq fois sur six pour (*zəʾév* / זְאֵב | *lukos* / λύκος), le loup. L'hébreu en faisait déjà l'image des puissants : *Ézéchiel* 22:27 compare les chefs à des loups qui déchirent une proie.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] avertit de même les anciens d'[[Efesos]] : après son départ viendront « *des* lukoi *redoutables, qui n'épargneront pas le troupeau* » (*Actes* 20:29). Et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en garde contre ceux qui viennent en vêtements de brebis, « *mais au-dedans ce sont des* lukoi *rapaces* » (*Matthieu* 7:15).
+[[Shaʾul-de-Tarsos|Shāʾūl]] avertit de même les anciens d'[[Efesos]] : après son départ viendront « *des* lukoi *redoutables, qui n'épargneront pas le troupeau* » (*Actes* 20:29). Et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en garde contre les faux **nəvīʾīm** qui viennent en vêtements de brebis, « *mais au-dedans ce sont des* lukoi *rapaces* » (*Matthieu* 7:15).
 
 ## D'où nous le savons
 

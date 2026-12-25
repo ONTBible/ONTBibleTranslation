@@ -11,9 +11,9 @@
 
 On enroule un tissu, un char tourne autour de la borne : (*helissō* / ἑλίσσω) dit ce mouvement, tourner ou rouler.
 
-Dans la *Bəřīth Ḥădāshāh*, c'est le ciel qu'on enroule. La lettre aux Hébreux parle des **shāmayim** qui vieilliront comme un vêtement : « *et comme un manteau tu les* helixeis » (*Hébreux* 1:12). Elle cite un psaume, où l'hébreu dit autre chose : tu les changeras, tu les feras passer (*Psaumes* 102:27 (102:26)).
+Dans la *Bəřīth Ḥădāshāh*, c'est le ciel qu'on enroule. La lettre aux Hébreux parle des **shāmayim** qui vieilliront comme un vêtement : « *et comme un manteau tu les* helixeis » (*Hébreux* 1:12). Elle cite un psaume, où l'hébreu dit autre chose : tu les changeras, et ils passeront (*Psaumes* 102:27 (102:26)).
 
-L'*Apocalypse* change d'objet : « *le* **shāmayim** *se retira comme un rouleau* helissomenon » (*Apocalypse* 6:14). L'image est chez [[Yeshaʿyahu|Yəshaʿyāhū]] : les **shāmayim** « *seront roulés comme un rouleau* » (*Ésaïe* 34:4).
+L'*Apocalypse* change d'objet : « *le* **shāmayim** *se retira comme un rouleau* helissomenon » (*Apocalypse* 6:14). L'image est chez [[Yeshaʿyahu|Yəshaʿyāhū]] : les **shāmayim** « *seront roulés comme un rouleau* » (*Ésaïe* 34:4). Selon Abbott-Smith, la Septante, la traduction grecque de la Bible hébraïque, y emploie déjà *helissō*.
 
 ## D'où nous le savons
 

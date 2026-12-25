@@ -13,7 +13,7 @@ Un verbe rare, (*kharitoō* / χαριτόω), est bâti sur *kharis*, la faveur
 
 Le **malʾākh** [[Gavriʾel|Gavřīʾél]] en fait presque un nom. Il entre chez [[Miryam-mère-de-Yeshuaʿ|Miřyām]] et lui dit : « *Réjouis-toi,* kekharitōmenē, *le Seigneur est avec toi* » (*Luc* 1:28). La forme indique une chose déjà faite et qui dure : « toi qui as reçu la faveur ». On dit souvent « pleine de grâce ». Le grec ne parle pas de plénitude : il dit qu'un autre a agi envers elle. Les deux premiers mots se répondent à l'oreille, *khaire*, *kekharitōmenē*, et ils sont de la même famille.
 
-L'autre emploi est au pluriel. La lettre aux Éphésiens loue la faveur d'**ʾĔlohīm**, « *dont il nous a* ekharitōsen *dans le bien-aimé* » (*Éphésiens* 1:6). Le grec met côte à côte le nom et le verbe, comme si l'on disait « la faveur dont il nous a favorisés ».
+L'autre emploi parle de « nous ». La lettre aux Éphésiens loue la faveur d'**ʾĔlohīm**, « *dont il nous a* ekharitōsen *dans le bien-aimé* » (*Éphésiens* 1:6). Le grec met côte à côte le nom et le verbe, comme si l'on disait « la faveur dont il nous a favorisés ».
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] raconte aux Galates sa vie d'avant : « *Vous avez entendu parler de ma conduite autrefois* en tō Ioudaismō » (*Galates* 1:13). Le mot (*Ioudaismos* / Ἰουδαϊσμός) vient du verbe *ioudaizō*, vivre à la manière des *Yəhūdīm*, le peuple juif.
+[[Shaʾul-de-Tarsos|Shāʾūl]] raconte aux Galates sa vie d'avant : « *Vous avez entendu parler de ma conduite autrefois* en tō Ioudaismō » (*Galates* 1:13). Le mot (*Ioudaismos* / Ἰουδαϊσμός) vient du verbe *ioudaizō*, vivre à la manière des [[Ioudaioi|Yəhūdīm]], le peuple juif.
 
 ==Il désigne donc d'abord une manière de vivre.== Le verset parle de conduite, *anastrofē*. Le suivant dit que [[Shaʾul-de-Tarsos|Shāʾūl]] y avançait plus que beaucoup de son âge, « *bien plus zélé pour les traditions de mes pères* » (*Galates* 1:14). Le français « judaïsme » fait penser à une religion parmi d'autres. Dans ces deux versets, il est question de ce qu'on fait et de ce qu'on a reçu de ses pères.
 

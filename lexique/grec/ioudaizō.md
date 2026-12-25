@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-À [[Antiokheia-de-Syrie|Antiokheia]], [[Kefaʾ|Kéfāʾ]] mangeait avec les **gōyim**. Puis des gens arrivent, et il se retire et se met à part. [[Shaʾul-de-Tarsos|Shāʾūl]] lui dit devant tous : « *Si toi, qui es* Yəhūdī, *tu vis à la manière des* **gōyim** […], *comment contrains-tu les* **gōyim** *à* ioudaizein *?* » (*Galates* 2:14).
+À [[Antiokheia-de-Syrie|Antiokheia]], [[Kefaʾ|Kéfāʾ]] mangeait avec les **gōyim**. Puis des gens arrivent, et il se retire et se met à part. [[Shaʾul-de-Tarsos|Shāʾūl]] lui dit devant tous : « *Si toi, qui es* [[Ioudaioi|Yəhūdī]], *tu vis à la manière des* **gōyim** […], *comment contrains-tu les* **gōyim** *à* ioudaizein *?* » (*Galates* 2:14).
 
-(*Ioudaizō* / ἰουδαΐζω), c'est vivre comme les *Yəhūdīm*, suivre leurs usages. Le mot vise ici des gens qui ne sont pas nés parmi eux.
+(*Ioudaizō* / ἰουδαΐζω), c'est vivre comme les [[Ioudaioi|Yəhūdīm]], suivre leurs usages. Le mot vise ici des gens qui ne sont pas nés parmi eux.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie en *Esther* 8:17, pour des gens d'autres peuples que la peur pousse de ce côté.
 

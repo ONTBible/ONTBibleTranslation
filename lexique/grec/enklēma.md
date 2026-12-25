@@ -8,9 +8,9 @@
 
 Le plaignant met son affaire par écrit et la dépose. Dans le droit grec, cette plainte écrite s'appelle (*enklēma* / ἔγκλημα). Le mot désigne plus largement ce que l'on reproche à quelqu'un, le chef d'accusation. Il vient du verbe *enkaleō*, « accuser ».
 
-Il ne paraît que deux fois, toujours sous la plume ou dans la bouche d'un officier de [[Rome|Rōmē]], et toujours au sujet de [[Shaʾul-de-Tarsos|Shāʾūl]]. Le tribun [[Lusias]] écrit au gouverneur [[Felix|Fēlix]] qu'il n'a trouvé contre lui « *aucun* enklēma *qui mérite la mort ou les chaînes* » (*Actes* 23:29).
+Il ne paraît que deux fois, toujours sous la plume ou dans la bouche d'un représentant de [[Rome|Rōmē]], et toujours au sujet de [[Shaʾul-de-Tarsos|Shāʾūl]]. Le tribun [[Lusias]] écrit au gouverneur [[Felix|Fēlix]] qu'il n'a trouvé contre lui « *aucun* enklēma *qui mérite la mort ou les chaînes* » (*Actes* 23:29).
 
-Plus tard, [[Festos|Fēstos]] explique la coutume romaine au roi [[Agrippas]]. On ne livre pas un homme avant qu'il ait ses accusateurs en face de lui et qu'il puisse se défendre « *au sujet* de l'enklēmatos » (*Actes* 25:16).
+Plus tard, [[Festos|Fēstos]] explique la coutume romaine au roi [[Agrippas]]. On ne livre pas un homme avant qu'il ait ses accusateurs en face de lui et qu'il puisse se défendre « *au sujet de* l'enklēmatos » (*Actes* 25:16).
 
 ## D'où nous le savons
 

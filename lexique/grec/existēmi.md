@@ -16,7 +16,7 @@ La raison aussi peut être déplacée. Les Grecs disaient « sortir quelqu'un d
 
 ### Stupéfaits
 
-C'est l'emploi le plus fréquent ici. Un paralysé prend son lit et sort devant tout le monde, « *si bien que tous* existasthai » (*Marc* 2:12). À [[Shomron|Shoməřōn]], [[Shimʿon-le-magicien|Shimʿōn]] le magicien stupéfiait le peuple (*Actes* 8:9). Puis il voit les signes qui accompagnent [[Filippos-un-des-Sept|Filippos]], et c'est lui qui « existato » (*Actes* 8:13).
+C'est l'emploi le plus fréquent ici. Un paralysé prend son lit et sort devant tout le monde, « *si bien que tous* existasthai » (*Marc* 2:12). À [[Shomron|Shoməřōn]], [[Shimʿon-le-magicien|Shimʿōn]] le magicien stupéfiait le peuple (*Actes* 8:9). Puis il s'attache à [[Filippos-un-des-Sept|Filippos]], voit les signes qui se produisent, et c'est lui qui « existato » (*Actes* 8:13).
 
 ### Trembler
 

@@ -10,7 +10,7 @@
 
 Faire le tour d'une chose, ou l'enfermer dans un cercle : (*kukleuō* / κυκλεύω). Le verbe vient de *kuklos*, le cercle. Les Grecs le disent d'une bande qu'on enroule, du soleil qui tourne autour de la terre, de la roue qui monte l'eau pour arroser.
 
-Ici, c'est une armée qui se referme. Les **gōyim** rassemblés pour la guerre montent, « *et ils* ekukleusan *le camp des* **qādōsh** *et la ville aimée* » (*Apocalypse* 20:9). Le verset s'achève autrement qu'un siège : un feu descend du **shāmayim** et les dévore.
+Ici, c'est une armée qui se referme. Les **gōyim** rassemblés pour la guerre montent, « *et ils* ekukleusan *le camp des* **qādōsh** *et la ville aimée* » (*Apocalypse* 20:9). Un feu descend alors du **shāmayim** et les dévore.
 
 ## D'où nous le savons
 

@@ -16,17 +16,17 @@ La Septante, la traduction grecque de la Bible hébraïque, y met presque toujou
 
 Au jardin, l'**ʾādām** et son **ʾishshāh** entendent « *le* qōl *de* **YHWH** **ʾĔlohīm** » qui va et vient (*Genèse* 3:8). Bruit de pas ou voix ? L'hébreu ne choisit pas.
 
-Quand on interroge [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sur lui-même, il répond avec *Ésaïe* 40:3, où l'hébreu a *qōl* : « *Moi, je suis la* fōnē *de celui qui crie dans le désert* » (*Jean* 1:23). Il ne se donne pas d'autre titre.
+Quand on interroge [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sur lui-même, il répond avec *Ésaïe* 40:3, où l'hébreu a *qōl* : « *Moi, je suis la* fōnē *de celui qui crie dans le désert* » (*Jean* 1:23).
 
 ### Entendre sans voir
 
 Le vent « *souffle où il veut, et tu entends sa* fōnēn, *mais tu ne sais pas d'où il vient ni où il va* » (*Jean* 3:8). En grec, vent et **řūaḥ** sont ici un seul mot.
 
-Sur la route de [[Dammeseq|Dammèsèq]], les compagnons de [[Shaʾul-de-Tarsos|Shāʾūl]] restent muets, « *entendant la* fōnēs, *mais ne voyant personne* » (*Actes* 9:7). Quand il raconte lui-même la scène, il dit qu'ils ont vu la lumière mais « *n'ont pas entendu la* fōnēn *de celui qui me parlait* » (*Actes* 22:9). Beaucoup comprennent : un bruit, sans les paroles. Le texte laisse les deux phrases côte à côte.
+Sur la route de [[Dammeseq|Dammèsèq]], les compagnons de [[Shaʾul-de-Tarsos|Shāʾūl]] restent muets, « *entendant la* fōnēs, *mais ne voyant personne* » (*Actes* 9:7). Quand il raconte lui-même la scène, il dit qu'ils ont vu la lumière mais « *n'ont pas entendu la* fōnēn *de celui qui me parlait* » (*Actes* 22:9). On peut comprendre : un bruit, sans les paroles. Le texte laisse les deux phrases côte à côte.
 
 ### Voir la voix
 
-Plus du tiers des 139 emplois est dans *Apocalypse*. On y entend des *fōnai* pareilles aux grandes eaux, au tonnerre, à des joueurs de cithare (*Apocalypse* 14:2). Au début du livre, l'homme qui écrit se retourne « *pour voir la* fōnēn *qui parlait avec moi* » (*Apocalypse* 1:12). Au pied de la montagne, déjà, l'hébreu disait que tout le peuple ==voyait les *qōlōth*== (*Exode* 20:18).
+Plus du tiers des 139 emplois est dans *Apocalypse*. On y entend une *fōnē* pareille aux grandes eaux, au tonnerre, à des joueurs de cithare (*Apocalypse* 14:2). Au début du livre, l'homme qui écrit se retourne « *pour voir la* fōnēn *qui parlait avec moi* » (*Apocalypse* 1:12). Au pied de la montagne, déjà, l'hébreu disait que tout le peuple ==voyait les *qōloth*== (*Exode* 20:18).
 
 ## D'où nous le savons
 

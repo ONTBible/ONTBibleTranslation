@@ -20,7 +20,7 @@ Dans la plupart des douze emplois, un gouverneur y siège pour juger. [[Pilatos]
 
 ### Tous devant l'estrade
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] demande à ceux qui jugent leur frère de quoi ils se mêlent : « *Tous, en effet, nous nous présenterons devant le* bēmati d'**ʾĔlohīm** » (*Romains* 14:10). Aux Corinthiens, il parle du « bēmatos *de l'Oint* », où chacun recevra selon ce qu'il a fait (*2 Corinthiens* 5:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]] demande à ceux qui jugent leur frère pourquoi ils le font : « *Tous, en effet, nous nous présenterons devant le* bēmati d'**ʾĔlohīm** » (*Romains* 14:10). Aux Corinthiens, il parle du « bēmatos *de l'Oint* », où chacun recevra selon ce qu'il a fait (*2 Corinthiens* 5:10).
 
 ## D'où nous le savons
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Au retour de la fête, un enfant de douze ans manque dans la caravane. Ses parents le cherchent « *parmi les proches et les* gnōstois » (*Luc* 2:44). Ce sont les gens qu'on connaît. L'adjectif (*gnōstos* / γνωστός) veut dire « connu » ; il vient de *ginōskō*, connaître.
+Au retour de la fête, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui a douze ans, manque dans la caravane. Ses parents le cherchent « *parmi les proches et les* gnōstois » (*Luc* 2:44). Ce sont les gens qu'on connaît. L'adjectif (*gnōstos* / γνωστός) veut dire « connu » ; il vient de *ginōskō*, connaître.
 
 ### Les gens qu'on connaît
 

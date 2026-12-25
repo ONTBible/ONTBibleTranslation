@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Mettre sur quelqu'un une charge trop lourde : (*katabareō* / καταβαρέω). Le grec le dit des fatigues qui pèsent sur le corps, d'une armée écrasée au combat, et des dépenses qu'on impose à autrui.
+Mettre sur quelqu'un une charge trop lourde : (*katabareō* / καταβαρέω). Le grec le dit des fatigues qui pèsent sur le corps, d'une armée écrasée au combat, et de ce qu'on impose à autrui.
 
 C'est d'argent que parle [[Shaʾul-de-Tarsos|Shāʾūl]]. Il s'apprête à venir pour la troisième fois et dit aux Corinthiens : « *je ne cherche pas vos biens, mais vous* » (*2 Corinthiens* 12:14). Puis : « *Soit ! moi, je ne vous ai pas* katebarēsa. *Mais, rusé comme je suis, je vous ai pris par tromperie* » (*2 Corinthiens* 12:16). La seconde phrase semble reprendre ce qu'on dit de lui, car il demande aussitôt lequel de ses envoyés les a exploités.
 

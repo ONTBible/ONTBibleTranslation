@@ -10,7 +10,7 @@
 
 La bile monte, la colère avec elle. Le verbe (*kholaō* / χολάω) vient de *kholē*, la bile. Il a d'abord voulu dire « avoir trop de bile noire », donc être atteint de folie sombre. Ensuite, il dit simplement « être en colère ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie devant la foule. On fait la **mīlāh** le jour du shabbat, pour que la *Tōřāh* de [[Mosheh|Moshèh]] ne soit pas défaite. « *Et contre moi vous* kholate, *parce que j'ai rendu un homme tout entier bien portant un jour de shabbat ?* » (*Jean* 7:23). Le grec oppose une partie du corps au corps entier.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie devant la foule. On fait la **mīlāh** le jour du shabbat, pour que la *Tōřāh* de [[Mosheh|Moshèh]] ne soit pas défaite. « *Et contre moi vous* kholate, *parce que j'ai rendu un homme tout entier bien portant un jour de shabbat ?* » (*Jean* 7:23).
 
 ## D'où nous le savons
 

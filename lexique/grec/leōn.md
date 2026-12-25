@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Il rugit, il rôde, il cherche qui avaler. C'est ainsi que la première lettre de Pierre peint l'adversaire, le *diabolos* : « *comme un* leōn *rugissant* » (*1 Pierre* 5:8). Le (*leōn* / λέων) est le lion.
+Il rugit, il rôde, il cherche qui avaler. C'est ainsi que la première lettre de [[Kefaʾ|Kéfāʾ]] peint l'adversaire, le *diabolos* : « *comme un* leōn *rugissant* » (*1 Pierre* 5:8). Le (*leōn* / λέων) est le lion.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] emploie l'image pour lui-même. Personne ne s'était tenu à ses côtés lors de sa première défense. Le Seigneur, dit-il, l'a fortifié, « *et j'ai été tiré de la gueule du* leōn » (*2 Timothée* 4:17). Il ne dit pas qui est ce lion.
+[[Shaʾul-de-Tarsos|Shāʾūl]] emploie l'image pour lui-même. Personne ne s'était tenu à ses côtés lors de sa première défense. Le Seigneur, dit-il, l'a fortifié, « *et j'ai été tiré de la gueule d'un* leontos » (*2 Timothée* 4:17). Il ne dit pas qui est ce lion.
 
 ### Le lion de Yəhūdāh
 

@@ -12,7 +12,7 @@ Quelqu'un agit au hasard, sans plan ni but. Le grec dit qu'il agit (*eikē* / ε
 
 « Sans raison » convient mieux à l'homme « *gonflé* eikē *par la pensée de son* **bāsāř** » (*Colossiens* 2:18). Quant à l'autorité, « *ce n'est pas* eikē *qu'elle porte l'épée* » (*Romains* 13:4) : la phrase accepte les deux nuances.
 
-L'édition byzantine a un emploi de plus, en *Matthieu* 5:22 : celui qui se met en colère contre son frère *eikē*, « sans raison ». Le texte suivi ici n'a pas ce mot, et la parole y vaut pour toute colère.
+L'édition byzantine a un emploi de plus, en *Matthieu* 5:22 : celui qui se met en colère contre son frère *eikē*, « sans raison ». Le texte suivi ici n'a pas ce mot, et la parole y vaut pour toute colère contre un frère.
 
 ## D'où nous le savons
 

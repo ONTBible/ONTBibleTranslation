@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Du vin nouveau, et l'outre où le verser. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire que, dans de vieilles outres, ce vin ferait éclater le cuir et se perdrait. Il conclut : « *mais du vin nouveau, c'est dans des outres neuves qu'il est* blēteon » (*Luc* 5:38).
+Du vin nouveau, et l'outre où le verser. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire que, dans de vieilles outres, ce vin ferait éclater le cuir et se répandrait. Il conclut : « *mais du vin nouveau, c'est dans des outres neuves qu'il est* blēteon » (*Luc* 5:38).
 
 Le mot (*blēteos* / βλητέος) vient de *ballō*, « jeter, mettre ». Sa terminaison ajoute une obligation : ==« à mettre », « qu'il faut mettre »==. Le français a besoin de plusieurs mots là où le grec en forge un seul. C'est son unique emploi ici.
 

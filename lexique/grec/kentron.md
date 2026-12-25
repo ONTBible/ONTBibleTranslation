@@ -17,9 +17,9 @@ Sur la route, [[Shaʾul-de-Tarsos|Shāʾūl]] entend une voix qui lui parle en l
 
 ### Le dard de la mort
 
-« *Où est, mort, ton* kentron *?* » (*1 Corinthiens* 15:55). La phrase vient d'*Osée* 13:14. L'hébreu y a *qotèv*, « la destruction » ; la Septante, la traduction grecque, y a mis *kentron*, et [[Shaʾul-de-Tarsos|Shāʾūl]] suit le grec. Il ajoute : « *Le* kentron *de la mort, c'est la* **ḥattāʾth** » (*1 Corinthiens* 15:56). Dard ou aiguillon, le mot permet les deux.
+« *Où est, mort, ton* kentron *?* » (*1 Corinthiens* 15:55). La phrase vient d'*Osée* 13:14. L'hébreu y a *qotèv*, « la destruction » ; la Septante, la traduction grecque, y a mis *kentron*, et c'est ce mot qu'on lit chez [[Shaʾul-de-Tarsos|Shāʾūl]]. Il ajoute : « *Le* kentron *de la mort, c'est la* **ḥattāʾth** » (*1 Corinthiens* 15:56). Dard ou aiguillon, le mot permet les deux.
 
-Dans l'Apocalypse, des sauterelles ont des queues de scorpion « *et des* kentra » (*Apocalypse* 9:10).
+Dans l'Apocalypse, des sauterelles ont des queues semblables à des scorpions « *et des* kentra » (*Apocalypse* 9:10).
 
 ## D'où nous le savons
 

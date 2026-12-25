@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un moment arrive, et maintenant il est là, debout devant nous. Le verbe (*enistēmi* / ἐνίστημι) est fait de *en*, « dans », et d'*histēmi*, « placer, dresser ». Au passé accompli, il dit ==ce qui s'est installé, donc ce qui est présent==.
+Un moment arrive, et maintenant il est là. Le verbe (*enistēmi* / ἐνίστημι) est fait de *en*, « dans », et d'*histēmi*, « placer, dresser ». Au passé accompli, il dit ==ce qui s'est installé, donc ce qui est présent==.
 
 Deux fois, il fait la paire avec l'avenir : « *ni les* enestōta *ni les choses à venir* » ne pourront nous séparer de l'amour d'**ʾĔlohīm** (*Romains* 8:38). La même paire revient en *1 Corinthiens* 3:22.
 

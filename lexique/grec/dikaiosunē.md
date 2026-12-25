@@ -11,7 +11,7 @@
 
 ### Une chose qui se fait
 
-« *Gardez-vous de faire votre* dikaiosunē *devant les hommes pour être vus d'eux* » (*Matthieu* 6:1). La (*dikaiosunē* / δικαιοσύνη) est donc quelque chose que l'on fait, et que les voisins peuvent voir. La phrase suivante donne un exemple : l'aumône.
+« *Gardez-vous de faire votre* dikaiosunēn *devant les hommes pour être vus d'eux* » (*Matthieu* 6:1). La (*dikaiosunē* / δικαιοσύνη) est donc quelque chose que l'on fait, et que les voisins peuvent voir. Le verset suivant donne un exemple : l'aumône.
 
 Le mot est bâti sur *dikaios*, « juste ». Pour les Grecs, il nomme la qualité de l'homme juste, et aussi la justice que rend un juge. Dans une langue d'initiés, il a même désigné une mesure à grain.
 
@@ -23,13 +23,13 @@ Quelquefois, elle le met même pour **ḥèsèd**. [[Lot|Lōt]], tiré de la vil
 
 ### Comptée à ʾAvřāhām
 
-Un tiers des emplois, 33 sur 91, sont dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] y revient à une phrase de la *Genèse* : « [[ʾAvraham|ʾAvřāhām]] *fit confiance à* **ʾĔlohīm**, *et cela lui fut compté comme* dikaiosunē » (*Romains* 4:3). L'hébreu a bien **tsədāqāh** (*Genèse* 15:6). Le verbe est celui des comptes, et [[Shaʾul-de-Tarsos|Shāʾūl]] continue en parlant de salaire.
+Un tiers des emplois, 33 sur 91, sont dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] y revient à une phrase de la *Genèse* : « [[ʾAvraham|ʾAvřāhām]] *fit confiance à* **ʾĔlohīm**, *et cela lui fut compté comme* dikaiosunēn » (*Romains* 4:3). L'hébreu a bien **tsədāqāh** (*Genèse* 15:6). Le verbe est celui des comptes, et [[Shaʾul-de-Tarsos|Shāʾūl]] continue en parlant de salaire.
 
 Dans la même lettre, il écrit que « *la* dikaiosunē d'**ʾĔlohīm** *se dévoile* » dans la bonne nouvelle (*Romains* 1:17). Est-ce celle qu'il a, ou celle qu'il donne ? Les deux lectures ont leurs défenseurs, et l'on peut tenir les deux ensemble.
 
 ### Un roi, une maison
 
-La lettre aux Hébreux traduit le nom de [[Malki-tsedeq|Malkī-Tsèdèq]] : « *roi de* dikaiosunē » (*Hébreux* 7:2). L'hébreu *tsèdèq* s'y entend encore.
+La lettre aux Hébreux traduit le nom de [[Malki-tsedeq|Malkī-Tsèdèq]] : « *roi de* dikaiosunēs » (*Hébreux* 7:2). L'hébreu **tsèdèq** s'y entend encore.
 
 Et la seconde lettre de [[Kefaʾ|Kéfāʾ]] attend de nouveaux **shāmayim** et une **ʾèřèts** nouvelle, « *où la* dikaiosunē *habite* » (*2 Pierre* 3:13).
 

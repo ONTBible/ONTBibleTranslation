@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-[[Le-ministre-venu-de-Kush|Le ministre venu de Kūsh]] voyage sur son char. Il sert la reine [[Kandake|Kandakē]], et il « *était sur toute sa* gazēs » (*Actes* 8:27). La (*gaza* / γάζα) est le trésor, surtout celui d'un roi. Le grec a pris ce mot au perse.
+[[Le-ministre-venu-de-Kush|Le ministre venu de Kūsh]] voyage sur son char. Il sert la reine [[Kandake|Kandakē]], et il « *était sur toute sa* gazēs » (*Actes* 8:27). La (*gaza* / γάζα) est le trésor, par exemple celui d'un roi. Le grec a pris ce mot au perse.
 
-Il s'écrit en grec comme la ville de Gaza, en hébreu [[ʿAzzah|ʿAzzāh]]. Or la route où roule ce char descend justement vers elle (*Actes* 8:26). Les deux noms se suivent à un verset d'écart, et ==ils n'ont rien à voir== : l'un vient de l'hébreu, l'autre de la Perse.
+Il s'écrit en grec comme la ville de Gaza, en hébreu [[ʿAzzah|ʿAzzāh]]. Or la route où roule ce char descend justement vers elle (*Actes* 8:26). Les deux mots se suivent à un verset d'écart, mais ==ils n'ont pas la même origine== : le nom de la ville est celui que porte l'hébreu, le trésor est un mot perse.
 
 ## D'où nous le savons
 

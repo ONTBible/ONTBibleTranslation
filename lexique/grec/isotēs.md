@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Les uns ont trop, les autres manquent. [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens de partager, et il précise qu'il ne veut pas les mettre dans la gêne. Leur surplus comblera le manque des autres, pour que le surplus des autres comble aussi le leur, « *de sorte qu'il y ait* isotēs » (*2 Corinthiens* 8:14). L'(*isotēs* / ἰσότης) est l'égalité, de *isos*, « égal ». Elle se fait ici par un va-et-vient.
+Les uns ont trop, les autres manquent. [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens de partager, et il précise qu'il ne veut pas les mettre dans la gêne. Leur surplus comblera le manque des autres, pour que le surplus des autres comble aussi le leur, « *de sorte qu'il y ait* isotēs » (*2 Corinthiens* 8:14). L'(*isotēs* / ἰσότης) est l'égalité, d'*isos*, « égal ». Elle se fait ici par un va-et-vient.
 
 Les Grecs en ont fait un mot politique : l'égalité entre citoyens. Il dit aussi l'équité, la façon de traiter chacun sans favoritisme.
 
-C'est ce dernier sens qu'on retient d'ordinaire dans la lettre aux Colossiens. Elle s'adresse aux maîtres : « *Accordez à vos esclaves ce qui est juste et* l'isotēta, *sachant que vous aussi, vous avez un maître dans le* **shāmayim** » (*Colossiens* 4:1). Le grec porte les deux idées, équité et égalité.
+Ce dernier sens convient bien à la lettre aux Colossiens. Elle s'adresse aux maîtres : « *Accordez aux esclaves ce qui est juste et* l'isotēta, *sachant que vous aussi, vous avez un maître dans le* **shāmayim** » (*Colossiens* 4:1). Le grec porte les deux idées, équité et égalité.
 
 ## D'où nous le savons
 

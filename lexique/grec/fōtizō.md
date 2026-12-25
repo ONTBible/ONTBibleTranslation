@@ -14,13 +14,13 @@ Le verbe garde ce sens simple quand la source change. À la fin de l'Apocalypse,
 
 ### Sortir une chose du noir
 
-Éclairer un objet, c'est aussi le rendre visible à tous. Les Grecs disaient *fōtizō* pour révéler un choix ou publier un écrit. [[Shaʾul-de-Tarsos|Shāʾūl]] demande de ne pas juger avant l'heure : le Seigneur viendra, lui « *qui* fōtisei *les choses cachées des ténèbres* » (*1 Corinthiens* 4:5).
+Éclairer un objet, c'est aussi le rendre visible à tous. Les Grecs disaient *fōtizō* pour révéler un choix ou mettre au jour des lettres saisies. [[Shaʾul-de-Tarsos|Shāʾūl]] demande de ne pas juger avant l'heure : le Seigneur viendra, lui « *qui* fōtisei *les choses cachées des ténèbres* » (*1 Corinthiens* 4:5).
 
 ### Éclairer quelqu'un
 
-Le verbe prend enfin une personne pour objet, et il veut dire instruire, faire comprendre. Une lettre parle de gens qui ont « *les yeux du* **lév** *éclairés* » (*Éphésiens* 1:18). Une autre, de « *ceux qui ont été une fois éclairés* » (*Hébreux* 6:4). On a dit ensuite *fōtizō* pour l'immersion ; le verset, lui, ne parle pas d'eau.
+Le verbe prend enfin une personne pour objet, et il veut dire instruire, faire comprendre. Une lettre écrit « *les yeux de votre* **lév** *éclairés* » (*Éphésiens* 1:18). Une autre, de « *ceux qui ont été une fois éclairés* » (*Hébreux* 6:4). On a dit ensuite *fōtizō* pour l'immersion ; le verset, lui, ne parle pas d'eau.
 
-La Septante n'offre que quatre emplois comparés. Trois ont le verbe hébreu qui vient de *ʾōř*, la lumière. C'est le cas de la colonne de feu qui éclaire la route, la nuit (*Néhémie* 9:12).
+La Septante n'offre que quatre emplois comparés. Trois ont le verbe hébreu de la même famille que *ʾōř*, la lumière. C'est le cas de la colonne de feu qui éclaire la route, la nuit (*Néhémie* 9:12).
 
 ## D'où nous le savons
 

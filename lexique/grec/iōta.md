@@ -8,7 +8,7 @@
 
 Un petit trait droit, et la lettre est faite. L'(*iōta* / ἰῶτα) est le *i* des Grecs, ι. Il répond au *yōd* hébreu, י, la plus petite lettre de l'alphabet. Les Grecs en ont fait une façon de parler, pour dire une chose minuscule.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de la *Tōřāh* : « *Jusqu'à ce que passent le* **shāmayim** *et* l'**ʾèřèts**, *pas un seul* iōta, *pas un seul petit trait ne passera de la* Tōřāh, *jusqu'à ce que tout arrive* » (*Matthieu* 5:18). Le texte grec nomme la lettre grecque. Dans un rouleau hébreu, on pense au *yōd*.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de la *Tōřāh* : « *Jusqu'à ce que passent le* **shāmayim** *et* l'**ʾèřèts**, *pas un seul* iōta, *pas un seul petit trait ne passera de la* Tōřāh, *jusqu'à ce que tout arrive* » (*Matthieu* 5:18). Le texte grec nomme la lettre grecque ; dans un rouleau hébreu, la plus petite est le *yōd*.
 
 ## D'où nous le savons
 

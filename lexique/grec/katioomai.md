@@ -8,7 +8,7 @@
 
 Un métal se couvre d'une croûte et perd son éclat. C'est (*katioomai* / κατιόομαι), « se rouiller », « se ternir ». Le mot est bâti sur *ios*, la rouille ; *kata*, placé devant, le renforce.
 
-Une lettre s'adresse ainsi aux riches : « *Votre or et votre argent* katiōtai, *et leur* ios *sera un témoignage contre vous* » (*Jacques* 5:3). La rouille devient un témoin. Le verset d'avant parle de richesse pourrie et de vêtements mangés par les vers. La fin du nôtre reproche d'avoir amassé des trésors « *dans les derniers jours* ».
+Une lettre s'adresse ainsi aux riches : « *Votre or et votre argent* katiōtai, *et leur* ios *sera un témoignage contre vous* » (*Jacques* 5:3). La rouille devient un témoin. Le verset d'avant parle de richesse pourrie et de vêtements mangés par les mites. La fin du nôtre reproche d'avoir amassé des trésors « *dans les derniers jours* ».
 
 ## D'où nous le savons
 

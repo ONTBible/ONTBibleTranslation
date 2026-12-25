@@ -15,11 +15,11 @@ Une lampe est posée sur son pied, « *afin que ceux qui* eisporeuontai *voient
 
 [[Markos|Mařqūs]] l'emploie plus que les autres, huit fois sur dix-huit. Chez lui, partout où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *eisporeueto*, « *dans des villages, dans des villes ou dans des campagnes* », on déposait les malades sur les places (*Marc* 6:56).
 
-Le même geste peut faire peur. [[Shaʾul-de-Tarsos|Shāʾūl]] ravageait le **qāhāl**, « eisporeuomenos *maison après maison* », et il traînait hommes et femmes en prison (*Actes* 8:3).
+Le verbe sert aussi pour une rafle. [[Shaʾul-de-Tarsos|Shāʾūl]] ravageait le **qāhāl**, « eisporeuomenos *maison après maison* », et il traînait hommes et femmes en prison (*Actes* 8:3).
 
 ### Ce qui entre dans l'homme
 
-Le verbe sert aussi pour des choses. La nourriture n'« eisporeuetai *pas dans son* **lév**, *mais dans son ventre* » (*Marc* 7:19). Dans la parabole du semeur, ce sont les soucis, la tromperie de la richesse et les autres désirs qui, « eisporeuomenai, *étouffent la parole* » (*Marc* 4:19).
+Des choses entrent, elles aussi. La nourriture n'« eisporeuetai *pas dans son* **lév**, *mais dans son ventre* » (*Marc* 7:19). Dans la parabole du semeur, ce sont les soucis, la tromperie de la richesse et les autres désirs qui, « eisporeuomenai, *étouffent la parole* » (*Marc* 4:19).
 
 ### L'hébreu n'a qu'un verbe
 

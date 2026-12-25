@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Donner, et ne rien ajouter : ni condition, ni rappel. (*haplōs* / ἁπλῶς) est l'adverbe de *haplous*, « simple ». Les Grecs l'emploient pour parler sans détour, pour agir franchement, ou pour dire « absolument, tout court ».
+Simplement, d'une seule manière : (*haplōs* / ἁπλῶς) est l'adverbe de *haplous*, « simple ». Les Grecs l'emploient pour parler sans détour, pour agir franchement, ou pour dire « absolument, tout court ».
 
-*Jacques* s'adresse à celui qui manque de **ḥokhmāh** : « *qu'il demande à* **ʾĔlohīm**, *qui donne à tous* haplōs *et ne fait pas de reproche* » (*Jacques* 1:5). On hésite entre « simplement » et « généreusement ». Le nom de la même famille, *haplotēs*, a les deux sens. La fin de la phrase écarte en tout cas le don que l'on fait payer par des mots.
+*Jacques* s'adresse à celui qui manque de **ḥokhmāh** : « *qu'il demande à* **ʾĔlohīm**, *qui donne à tous* haplōs *et ne fait pas de reproche* » (*Jacques* 1:5). On hésite entre « simplement » et « généreusement ». Le nom de la même famille, *haplotēs*, a les deux sens.
 
 ## D'où nous le savons
 

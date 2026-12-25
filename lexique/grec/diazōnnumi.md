@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-On passe une étoffe autour de sa taille et on la noue : c'est (*diazōnnumi* / διαζώννυμι), se ceindre. Le grec le dit aussi d'une terre que les montagnes entourent. Seul *Jean* emploie le mot, dans deux scènes, et ==ni l'une ni l'autre ne parle d'une ceinture ordinaire==.
+On passe une étoffe autour de sa taille : c'est (*diazōnnumi* / διαζώννυμι), se ceindre. Le grec le dit aussi d'une terre que les montagnes entourent. Seul *Jean* emploie le mot, dans deux scènes, et ==ni l'une ni l'autre ne parle d'une ceinture ordinaire==.
 
 Pendant le dîner, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lève et dépose ses vêtements, « *et, prenant un linge, il se* diezōsen » (*Jean* 13:4). Il lave alors les pieds de ses disciples et les essuie « *avec le linge dont il était* diezōsmenos » (*Jean* 13:5).
 
-Plus tard, sur le lac, [[Kefaʾ|Kéfāʾ]] entend que c'est le Seigneur. « *Il se* diezōsato *du vêtement de dessus, car il était nu, et il se jeta à la mer* » (*Jean* 21:7). On enlève d'ordinaire un vêtement pour nager. Lui le met, et le texte n'explique pas pourquoi.
+Plus tard, sur le lac, [[Kefaʾ|Kéfāʾ]] entend que c'est le Seigneur. « *Il se* diezōsato *du vêtement de dessus, car il était nu, et il se jeta à la mer* » (*Jean* 21:7). On enlève d'ordinaire un vêtement pour nager. Lui le met.
 
 ## D'où nous le savons
 

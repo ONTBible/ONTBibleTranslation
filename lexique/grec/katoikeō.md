@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie sans cesse
 
 ### Qui habite, et où
 
-Les habitants sont parfois inattendus. Des **řūaḥ** mauvaises entrent dans un homme « *et* katoikei *là* » (*Luc* 11:26). [[Shaʾul-de-Tarsos|Shāʾūl]] demande que l'Oint vienne « katoikēsai *par la confiance dans vos* **lév** » (*Éphésiens* 3:17).
+Les habitants sont parfois inattendus. Des **řūaḥ** mauvaises entrent dans un homme et « katoikei *là* » (*Luc* 11:26). [[Shaʾul-de-Tarsos|Shāʾūl]] demande que l'Oint vienne « katoikēsai *par la confiance dans vos* **lév** » (*Éphésiens* 3:17).
 
 Et [[Stefanos]] rappelle une limite, après avoir parlé de la maison bâtie par [[Shelomoh|Shəlomoh]] : « *le Très-Haut ne* katoikei *pas dans ce que des mains ont fait* » (*Actes* 7:48).
 

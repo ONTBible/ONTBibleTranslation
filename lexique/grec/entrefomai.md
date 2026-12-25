@@ -10,7 +10,7 @@
 
 Un enfant grandit dans une maison, et ce qu'on y mange, ce qu'on y dit, le forme. Les Grecs avaient pour cela le verbe (*entrefomai* / ἐντρέφομαι), « être nourri dans », « être élevé dans » : dans des exercices, des poèmes, des usages. On y reconnaît *trefō*, « nourrir ».
 
-La première lettre à [[Timoteos|Timotheos]] le dit de lui : il sera un bon serviteur de l'Oint, « entrefomenos *des paroles de la confiance et du bon enseignement que tu as suivi* » (*1 Timothée* 4:6). Le verbe est au présent : il se nourrit encore.
+La première lettre à [[Timoteos|Timotheos]] le dit de lui : s'il expose tout cela aux frères, il sera un bon serviteur de l'Oint, « entrefomenos *des paroles de la confiance et du bon enseignement que tu as suivi* » (*1 Timothée* 4:6). Le verbe est au présent : il se nourrit encore.
 
 ## D'où nous le savons
 

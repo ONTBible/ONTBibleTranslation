@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-Un fardeau que l'on ficelle, puis que l'on pose sur les épaules d'un autre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit des scribes et des *Pərūshīm* : « *Ils lient des charges* bareia, *et les mettent sur les épaules des* **ʾănāshīm** » (*Matthieu* 23:4). L'adjectif (*barus* / βαρύς) veut dire lourd.
+Un fardeau que l'on ficelle, puis que l'on pose sur les épaules d'un autre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit des scribes et des [[Farisaioi|Pəřūshīm]] : « *Ils lient des charges* barea, *et les mettent sur les épaules des* **ʾănāshīm** » (*Matthieu* 23:4). L'adjectif (*barus* / βαρύς) veut dire lourd.
 
 ### Ce qui pèse, ce qui compte
 
-Le lourd peut écraser. Il peut aussi avoir de l'importance. Les mêmes hommes, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], paient la dîme sur la menthe et laissent « *les choses plus* bareia *de la* Tōřāh » (*Matthieu* 23:23). Les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]] sont *bareiai* et fortes, disent ses critiques, mais sa présence est faible (*2 Corinthiens* 10:10). Des loups *bareis*, eux, sont féroces (*Actes* 20:29).
+Le lourd peut écraser. Il peut aussi avoir de l'importance. Les mêmes hommes, dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], paient la dîme sur la menthe et laissent de côté « *les* barutera *de la* Tōřāh » (*Matthieu* 23:23), ce qui y pèse davantage. Les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]] sont *bareiai* et fortes, disent ses critiques, mais sa présence est faible (*2 Corinthiens* 10:10). Des loups *bareis*, eux, sont féroces (*Actes* 20:29).
 
 La Septante, la traduction grecque de la Bible hébraïque, rend surtout par ce mot l'hébreu (*kāvéd* / כָּבֵד | *barus* / βαρύς), « lourd » : 16 emplois comparés sur 26. C'est le mot du joug que [[Shelomoh|Shəlomoh]] a mis sur le peuple, et que l'on demande à son fils d'alléger (*1 Rois* 12:4). Les commandements d'**ʾĔlohīm**, écrit la première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], « *ne sont pas* bareiai » (*1 Jean* 5:3).
 

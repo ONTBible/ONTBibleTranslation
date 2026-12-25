@@ -12,7 +12,7 @@
 
 L'(*elaion* / ἔλαιον) est l'huile, d'abord celle de l'olive, dont elle porte le nom : *elaia*. Les Grecs s'en frottaient après le bain et avant la lutte. Ils ont fini par appeler ainsi d'autres corps gras.
 
-La Septante, la traduction grecque de la Bible hébraïque, y met presque toujours (*shèmèn* / שֶׁמֶן | *elaion* / ἔλαιον), « huile » : 150 emplois sur les 174 comparés.
+La Septante, la traduction grecque de la Bible hébraïque, y met d'ordinaire (*shèmèn* / שֶׁמֶן | *elaion* / ἔλαιον), « huile » : 150 emplois sur les 174 comparés.
 
 ### Brûler, soigner, accueillir
 

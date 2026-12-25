@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Des hommes sont assis hors de vue, et ils attendent. Le mot (*enedra* / ἐνέδρα) contient *hedra*, le siège : c'est l'endroit où l'on s'assied pour guetter. Il nomme l'embuscade, et aussi la troupe qui s'y cache. En image, c'est la traîtrise, le contraire de ce qui se fait au grand jour.
+Des hommes sont assis hors de vue, et ils attendent. Le mot (*enedra* / ἐνέδρα) contient *hedra*, le siège : c'est le fait de s'asseoir quelque part pour guetter. Il nomme l'embuscade, et aussi la troupe qui s'y cache. En image, c'est la traîtrise, le contraire de ce qui se fait au grand jour.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie quand **YHWH** dit à [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] de cacher des hommes derrière la ville de [[ʿAi|ʿAy]] (*Josué* 8:2). Six fois sur sept, l'hébreu a le verbe (*ʾāřav* / אָרַב | *enedra* / ἐνέδρα), se tenir en embuscade.
 

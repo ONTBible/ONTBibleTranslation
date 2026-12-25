@@ -12,7 +12,7 @@ Faire la paix entre deux adversaires, ou vivre en paix avec eux : (*eirēneuō* 
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit à ses disciples juste après avoir parlé du sel : « *ayez du sel en vous-mêmes, et* eirēneuete *les uns avec les autres* » (*Marc* 9:50). Un peu plus tôt, ils avaient discuté en chemin pour savoir lequel était le plus grand (*Marc* 9:34).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] y met une limite que le français « vivre en paix » n'annonce pas : « *si c'est possible, pour ce qui dépend de vous,* eirēneuontes *avec tous les* **ʾănāshīm** » (*Romains* 12:18). L'autre peut refuser.
+[[Shaʾul-de-Tarsos|Shāʾūl]] y met une limite : « *si c'est possible, pour ce qui dépend de vous,* eirēneuontes *avec tous les* **ʾănāshīm** » (*Romains* 12:18). L'autre peut refuser.
 
 Aux Corinthiens, il en fait un des derniers mots de sa lettre, à côté de « *ayez la même pensée* » (*2 Corinthiens* 13:11).
 

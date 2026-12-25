@@ -10,7 +10,7 @@
 
 ### Freiner un arbre
 
-On arrête la croissance d'un amandier qui pousse trop : le grec parle de (*kolasis* / κόλασις). Pour un être humain, c'est le châtiment, la peine qu'on lui inflige.
+On freine la croissance d'un arbre, surtout d'un amandier : le grec parle de (*kolasis* / κόλασις). Pour un être humain, c'est le châtiment, la peine qu'on lui inflige.
 
 Aristote séparait deux mots. La *kolasis* vise celui qui la subit, pour le corriger. La *timōria* vise la satisfaction de celui qui punit. Dans le grec plus tardif, cette séparation ne tient pas toujours : le mot seul ne dit donc pas laquelle des deux est en vue.
 

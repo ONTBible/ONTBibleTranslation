@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-(*Hekatontaetēs* / ἑκατονταετής) : *hekaton*, « cent », et *etos*, « année ». C'est l'âge de [[ʾAvraham|ʾAvřāhām]] quand un fils lui est promis.
+(*Hekatontaetēs* / ἑκατονταετής) veut dire « âgé de cent ans » : *hekaton*, « cent », et *etos*, « année ». C'est à peu près l'âge de [[ʾAvraham|ʾAvřāhām]] quand un fils lui est promis.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le montre qui regarde les choses en face : « *sans faiblir dans la confiance, il considéra son propre corps, rendu comme mort, lui qui était à peu près* hekatontaetēs » (*Romains* 4:19).
 

@@ -30,9 +30,9 @@ Avec la préposition *kata*, le mot forme une expression fixe, *kat' idian* : à
 
 Avec le temps, le mot s'est usé. Dans le grec tardif, il remplace souvent un simple « son ». Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] arrive « *dans* l'idian *ville* » (*Matthieu* 9:1), « sa ville » suffit.
 
-Ailleurs, il pèse davantage. Tu vois la paille dans l'œil de ton frère, « *mais la poutre qui est dans ton* idiō *œil, tu ne la remarques pas* » (*Luc* 6:41). Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit d'**ʾĔlohīm** : « *lui qui n'a pas épargné* l'idiou *fils* » (*Romains* 8:32). C'est la phrase qui dit s'il faut appuyer.
+Ailleurs, il pèse davantage. « *Pourquoi regardes-tu la paille qui est dans l'œil de ton frère, et ne remarques-tu pas la poutre qui est dans ton* idiō *œil ?* » (*Luc* 6:41). Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit d'**ʾĔlohīm** : « *lui qui n'a pas épargné* l'idiou *fils* » (*Romains* 8:32). C'est la phrase qui dit s'il faut appuyer.
 
-La Septante, la traduction grecque de la Bible hébraïque, aide peu : sept emplois seulement ont pu être comparés. L'hébreu y a surtout une petite terminaison collée au mot, celle qui dit « son » ou « leur ».
+La Septante, la traduction grecque de la Bible hébraïque, aide peu : sept emplois seulement ont pu être comparés. L'hébreu y a surtout une petite terminaison collée au mot, celle qui dit « son », « ton » ou « leur ».
 
 ## D'où nous le savons
 

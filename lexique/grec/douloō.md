@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une ville tombe aux mains d'un ennemi, et ses habitants perdent leur liberté. (*douloō* / δουλόω), c'est asservir, faire de quelqu'un un *doulos*. ==*Douleuō* dit l'état, *douloō* dit comment on y entre.==
+Des peuples tombent sous le pouvoir des Perses, et ils perdent leur liberté. (*douloō* / δουλόω), c'est asservir, faire de quelqu'un un *doulos*. ==*Douleuō* dit l'état, *douloō* dit comment on y entre.==
 
 [[Stefanos]] rappelle ainsi ce qui fut annoncé à [[ʾAvraham|ʾAvřāhām]] : ses descendants vivront en terre étrangère, « *on les* doulōsousin *et on les maltraitera quatre cents ans* » (*Actes* 7:6). L'hébreu de *Genèse* 15:13 a là le verbe *ʿāvad*, servir.
 

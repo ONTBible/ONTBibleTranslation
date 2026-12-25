@@ -15,13 +15,13 @@ Rendre service à quelqu'un, lui accorder ce qu'il aime, donner sans faire payer
 
 ### Remettre une dette
 
-Deux hommes doivent de l'argent au même prêteur, l'un dix fois plus que l'autre. « *Comme ils n'avaient pas de quoi rendre, il* ekharisato *à tous les deux* » (*Luc* 7:42). ==La dette devient un cadeau.== De là, le verbe prend le sens de pardonner, dans la moitié environ de ses 23 emplois. À propos d'un homme qui a causé de la tristesse, [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens de « kharisasthai *et l'encourager, de peur que cet homme ne soit englouti par une tristesse excessive* » (*2 Corinthiens* 2:7).
+Deux hommes doivent de l'argent au même prêteur, l'un dix fois plus que l'autre. « *Comme ils n'avaient pas de quoi rendre, il* ekharisato *à tous les deux* » (*Luc* 7:42). ==La dette devient un cadeau.== De là, le verbe prend le sens de pardonner, dans la moitié environ de ses 23 emplois. À propos d'un homme qui a causé de la tristesse, [[Shaʾul-de-Tarsos|Shāʾūl]] demande aux Corinthiens de « kharisasthai *et d'encourager, de peur que cet homme ne soit englouti par une tristesse excessive* » (*2 Corinthiens* 2:7).
 
 ### Livrer un homme
 
 On peut aussi faire cadeau d'une personne, et la chose devient grave. [[Kefaʾ|Kéfāʾ]] rappelle au peuple qu'il a refusé le **tsaddīq** : « *vous avez demandé qu'un meurtrier vous soit* kharisthēnai » (*Actes* 3:14). Pour celui-là, c'est la liberté.
 
-Pour [[Shaʾul-de-Tarsos|Shāʾūl]] devant [[Festos|Fēstos]], ce serait la mort. Le gouverneur veut plaire à ceux qui l'accusent. L'accusé répond : « *personne ne peut me* kharisasthai *à eux ; j'en appelle à César* » (*Actes* 25:11).
+Pour [[Shaʾul-de-Tarsos|Shāʾūl]] devant [[Festos|Fēstos]], ce pourrait être la mort. Le gouverneur veut plaire à ceux qui l'accusent. L'accusé répond : « *personne ne peut me* kharisasthai *à eux ; j'en appelle à César* » (*Actes* 25:11).
 
 ## D'où nous le savons
 

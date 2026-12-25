@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Pour arrêter une guerre, les Grecs versaient une boisson aux dieux. Cette libation, la *spondē*, a donné son nom à la trêve. (*Aspondos* / ἄσπονδος) dit d'abord ce qui se passe sans elle : une guerre sans trêve, une mort à qui l'on ne verse rien. Puis il se dit d'un homme avec qui ==aucun accord n'est possible==.
+Pour arrêter une guerre, les Grecs versaient une boisson aux dieux. Cette libation, la *spondē*, a donné son nom à la trêve. (*Aspondos* / ἄσπονδος) dit d'abord ce qui se passe sans elle : une guerre sans trêve, ou la mort, ce dieu à qui l'on ne verse rien. Puis il se dit d'un homme avec qui ==aucun accord n'est possible==.
 
-C'est ce dernier sens qui convient dans une liste de *2 Timothée* 3:3, où l'on décrit les hommes des derniers jours : « *sans affection,* aspondoi, *accusateurs, sans maîtrise d'eux-mêmes* ». La liste ne donne aucune explication.
+C'est ce dernier sens qui convient dans une liste de *2 Timothée* 3:3, où l'on décrit les hommes des derniers jours : « *sans affection,* aspondoi, *accusateurs, sans maîtrise d'eux-mêmes* ».
 
 ## D'où nous le savons
 

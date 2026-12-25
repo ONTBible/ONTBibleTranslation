@@ -12,9 +12,9 @@
 
 Deux partis se mettent d'accord : en grec, ils « posent ensemble » les termes, *suntithemai*. Celui qui est (*asunthetos* / ἀσύνθετος) ne tient pas ce qui a été convenu, ou n'entre dans aucun accord.
 
-Le mot vient dans une liste de [[Shaʾul-de-Tarsos|Shāʾūl]], juste après un autre qui lui ressemble à l'oreille : « asunetous, asunthetous », « *sans intelligence, sans parole tenue* » (*Romains* 1:31). Une seule syllabe les sépare.
+Le mot vient dans une liste de [[Shaʾul-de-Tarsos|Shāʾūl]], juste après un autre qui lui ressemble à l'oreille : « asunetous, asunthetous », « *sans intelligence, sans parole tenue* » (*Romains* 1:31). En grec, une seule lettre les distingue, le θ.
 
-La Septante, la traduction grecque de la Bible hébraïque, le met en *Jérémie* 3:11. Il y qualifie [[Yehudah|Yəhūdāh]], que l'hébreu appelle *bogédāh*, « celle qui trahit ».
+La Septante, la traduction grecque de la Bible hébraïque, ne l'emploie que dans un passage, au troisième chapitre de *Jérémie*. Il y qualifie [[Yehudah|Yəhūdāh]], que l'hébreu appelle *bogédāh*, « celle qui trahit » (*Jérémie* 3:11).
 
 Pour les objets, le mot a un autre sens : ce qui est simple, non composé.
 

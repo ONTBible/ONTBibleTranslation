@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-C'est d'abord la glace, l'eau prise par le froid. (*krustallos* / κρύσταλλος) vient de *kruos*, le gel. Un proverbe grec parle de l'enfant et du *krustallos* : il ne peut pas le garder dans sa main, et il ne veut pas le lâcher. Puis le nom est passé au cristal de roche, transparent comme la glace.
+C'est d'abord la glace, l'eau prise par le froid. Le mot (*krustallos* / κρύσταλλος) vient de *kruos*, le gel. Un proverbe grec parle de l'enfant et du *krustallos* : il ne peut pas le garder dans sa main, et il ne veut pas le lâcher. Puis le nom est passé au cristal de roche, transparent comme la glace.
 
 L'*Apocalypse* l'emploie deux fois, toujours pour comparer. Devant le trône, il y a « *comme une mer de verre, semblable à du* krustallō » (*Apocalypse* 4:6). Et du trône sort un fleuve d'eau de la vie, « *brillant comme du* krustallon » (*Apocalypse* 22:1).
 

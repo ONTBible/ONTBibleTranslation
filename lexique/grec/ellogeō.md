@@ -10,9 +10,9 @@
 
 Quelqu'un tient un livre de comptes et y inscrit une dette. (*ellogeō* / ἐλλογέω) dit ce geste : porter au compte de quelqu'un. On y entend *logos*, qui veut dire aussi « compte ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour de bon. Il écrit à [[Filemon|Filēmōn]] au sujet d'[[Onesimos|Onēsimos]] : « *S'il t'a fait quelque tort, ou s'il te doit quelque chose, cela,* elloga *pour moi* » (*Philémon* 1:18). Il ajoute qu'il l'écrit de sa propre main et qu'il paiera.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour de bon. Il écrit à [[Filemon|Filēmōn]] au sujet d'[[Onesimos|Onēsimos]] : « *S'il t'a fait quelque tort, ou s'il te doit quelque chose, cela,* elloga *à moi* » (*Philémon* 1:18), autrement dit à mon compte. Il ajoute qu'il l'écrit de sa propre main et qu'il paiera.
 
-L'autre emploi garde l'image du registre. Avant la *Tōřāh*, la **ḥattāʾth** était déjà dans le monde, « *mais la* **ḥattāʾth** *ne* ellogeitai *pas quand il n'y a pas de* Tōřāh » (*Romains* 5:13). ==La chose est là, et la ligne n'est pas inscrite.== La mort régnait pourtant, dit la phrase suivante, d'**ʾĀdām** jusqu'à [[Mosheh|Moshèh]].
+L'autre emploi garde l'image du registre. Avant la *Tōřāh*, la **ḥattāʾth** était déjà dans le monde, « *mais la* **ḥattāʾth** *ne* ellogeitai *pas quand il n'y a pas de* Tōřāh » (*Romains* 5:13). ==La chose est là, et la ligne n'est pas inscrite.== La mort régnait pourtant, dit la phrase suivante, d'[[ʾadam|ʾĀdām]] jusqu'à [[Mosheh|Moshèh]].
 
 ## D'où nous le savons
 

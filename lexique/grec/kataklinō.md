@@ -8,7 +8,7 @@
 
 Le repas est prêt, et les convives s'étendent près de la table. (*kataklinō* / κατακλίνω), c'est ==faire s'étendre quelqu'un==, ou s'étendre soi-même. Le même verbe couche un enfant dans son lit, et dit d'un malade qu'il s'alite.
 
-Dans le Nouveau Testament, seul *Luc* l'emploie, cinq fois, et toujours pour manger. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'étend chez un des *Pəřūshīm*, qui l'a invité (*Luc* 7:36). Aux noces, il conseille de ne pas s'étendre à la première place (14:8).
+Dans le Nouveau Testament, seul *Luc* l'emploie, cinq fois, et toujours pour manger. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'étend chez un des [[Farisaioi|Pəřūshīm]], qui l'a invité (*Luc* 7:36). Aux noces, il conseille de ne pas s'étendre à la première place (14:8).
 
 Le repas peut aussi se prendre dehors. Devant cinq mille hommes, il dit à ses disciples : « Kataklinate-*les par groupes d'environ cinquante* » (*Luc* 9:14).
 

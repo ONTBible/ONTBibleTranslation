@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Quelqu'un arrive, et l'on se lève pour lui laisser son siège. Les Grecs disent ce geste avec (*hupeikō* / ὑπείκω) : se retirer, faire place, céder. Ils le disent aussi d'une matière molle, qui s'enfonce sous la main.
+Quelqu'un arrive, et l'on se lève pour lui laisser son siège. Les Grecs disent ce geste avec (*hupeikō* / ὑπείκω) : se retirer, faire place, céder. Ils le disent aussi d'une matière molle, qui ne résiste pas.
 
 La lettre aux Hébreux l'emploie au figuré : « *Laissez-vous persuader par ceux qui vous conduisent, et* hupeikete, *car eux veillent sur vos* **nèfèsh**, *comme devant en rendre compte* » (*Hébreux* 13:17). « Être soumis » dirait un état. Le verbe dit plutôt qu'on cède, qu'on ne se raidit pas. La phrase donne aussitôt la charge de l'autre côté : ceux qui conduisent auront des comptes à rendre.
 

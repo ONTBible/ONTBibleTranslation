@@ -15,7 +15,7 @@ La fête est finie, tout le monde reprend la route. « [[Yeshuaʿ-de-Natsrat|Y�
 
 ### Ne pas lâcher pied
 
-À la guerre, le même verbe se dit de celui qui attend l'attaque sans reculer. Puis il se dit de tout ce qu'on supporte : une peine, un procès, un esclavage. Celui qui *hupomenei* pourrait partir, et ==il ne bouge pas==.
+À la guerre, le même verbe se dit de celui qui attend l'attaque sans reculer. Puis il se dit de tout ce qu'on supporte : une peine, un procès, un esclavage. Celui qui *hupomenei* ==ne cède pas la place==.
 
 « *Celui qui aura* hupomeinas *jusqu'au bout, celui-là sera sauvé* » (*Marc* 13:13). La phrase vient après l'annonce de familles qui se déchirent. La lettre aux Hébreux dit que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « hupemeinen *une croix, méprisant la honte* » (*Hébreux* 12:2). Et l'amour, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « hupomenei *tout* » (*1 Corinthiens* 13:7).
 

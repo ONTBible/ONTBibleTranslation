@@ -8,9 +8,9 @@
 
 Pour les Grecs, la (*mania* / μανία) est la folie, mais pas toujours une maladie. Elle peut être un transport envoyé par un dieu, ou un désir qui dévore. Ils l'opposaient à la *sōfrosunē*, le bon sens qui se tient.
 
-[[Festos|Fēstos]] coupe la parole à [[Shaʾul-de-Tarsos|Shāʾūl]] d'une voix forte : « *Tes grandes études te tournent à la* mania » (*Actes* 26:24). Il ne le croit pas ignorant. Il croit qu'il a trop lu.
+[[Festos|Fēstos]] coupe la parole à [[Shaʾul-de-Tarsos|Shāʾūl]] d'une voix forte : « *Tes grandes études te tournent à la* manian » (*Actes* 26:24). Le mot traduit par « études » est *grammata*, les lettres, ce qui s'écrit et s'apprend.
 
-La réponse reprend l'opposition grecque : [[Shaʾul-de-Tarsos|Shāʾūl]] dit prononcer « *des paroles de vérité et de* sōfrosunē » (*Actes* 26:25).
+La réponse va chercher le mot opposé. [[Shaʾul-de-Tarsos|Shāʾūl]] dit prononcer « *des paroles de vérité et de* sōfrosunēs » (*Actes* 26:25).
 
 ## D'où nous le savons
 

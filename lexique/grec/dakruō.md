@@ -13,7 +13,7 @@ Des larmes coulent : (*dakruō* / δακρύω), le verbe tiré de *dakruon*, la
 
 [[Miryam-de-Beit-Anyah|Miřyām]] pleure son frère, et ceux qui l'accompagnent pleurent aussi. Pour eux, le texte emploie *klaiō*, ==pleurer à voix haute== (*Jean* 11:33). Deux versets plus loin, le verbe change : « edakrusen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Jean* 11:35), il versa des larmes. Le verset tient en trois mots grecs.
 
-Les *Yəhūdīm* présents le voient et disent : « *Voyez comme il l'aimait* » (*Jean* 11:36).
+Les [[Ioudaioi|Yəhūdīm]] présents le voient et disent : « *Voyez comme il l'aimait* » (*Jean* 11:36).
 
 ## D'où nous le savons
 

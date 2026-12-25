@@ -12,9 +12,9 @@
 
 *Hagios* se dit de ce qui est mis à part. L'(*hagiotēs* / ἁγιότης) est la qualité elle-même, le fait d'être ainsi, comme on passe en français de « blanc » à « blancheur ».
 
-Le mot est rare. La lettre aux Hébreux le garde pour **ʾĔlohīm**. Nos pères nous corrigeaient peu de jours, à leur idée ; lui le fait pour notre bien, « *pour que nous ayons part à son* hagiotēs » (*Hébreux* 12:10). C'est la sienne, et il la partage.
+Le mot est rare. La lettre aux Hébreux le garde pour **ʾĔlohīm**. Nos pères nous corrigeaient peu de jours, à leur idée ; lui le fait pour notre bien, « *pour que nous ayons part à son* hagiotētos » (*Hébreux* 12:10). C'est la sienne, et il la partage.
 
-L'autre emploi n'est pas sûr. [[Shaʾul-de-Tarsos|Shāʾūl]] dit s'être conduit dans le monde « *avec* l'hagiotēs *et la sincérité* d'**ʾĔlohīm** » (*2 Corinthiens* 1:12). D'autres éditions du texte grec lisent ici *haplotēs*, « simplicité ». En grec, deux lettres seulement séparent les deux mots.
+L'autre emploi n'est pas sûr. [[Shaʾul-de-Tarsos|Shāʾūl]] dit s'être conduit dans le monde « *avec* l'hagiotēti *et la sincérité* d'**ʾĔlohīm** » (*2 Corinthiens* 1:12). D'autres éditions du texte grec lisent ici *haplotēs*, « simplicité ». En grec, deux lettres seulement séparent les deux mots.
 
 ## D'où nous le savons
 

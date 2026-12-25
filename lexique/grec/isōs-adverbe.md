@@ -10,7 +10,7 @@
 
 (*Isōs* / ἴσως) vient d'*isos*, « égal ». Il a d'abord voulu dire « également », « équitablement ». Puis les Grecs s'en sont servis pour adoucir une affirmation : « sans doute », « peut-être ».
 
-Son seul emploi est dans une parabole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le maître d'une vigne a envoyé trois serviteurs, et les vignerons les ont maltraités tous les trois. Il se demande que faire : « *J'enverrai mon fils bien-aimé ;* isōs, *celui-là, ils le respecteront* » (*Luc* 20:13). Le mot dit son espoir, et aussi qu'il n'est pas certain.
+Son seul emploi est dans une parabole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le maître d'une vigne a envoyé trois serviteurs, et les vignerons les ont maltraités tous les trois. Il se demande que faire : « *J'enverrai mon fils bien-aimé ;* isōs, *celui-là, ils le respecteront* » (*Luc* 20:13).
 
 ## D'où nous le savons
 

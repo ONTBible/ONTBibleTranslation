@@ -12,7 +12,7 @@
 
 Sur des pierres gravées, des associations religieuses honoraient un membre de ce mot : (*filagathos* / φιλάγαθος), « ami du bien ». Il réunit *fil-*, aimer, et *agathos*, bon, ce que l'hébreu appelle **tōv**.
 
-La lettre à [[Titos]] le demande à celui qui veille sur une assemblée. Elle a d'abord dit ce qu'il ne doit pas être : arrogant, coléreux, buveur, brutal, âpre au gain. Puis elle retourne la liste : « *mais hospitalier,* filagathon, *sensé,* **tsaddīq** » (*Tite* 1:8). Le grec ne précise pas s'il s'agit d'aimer les choses bonnes ou les gens de bien.
+La lettre à [[Titos]] le demande à celui qui veille sur une assemblée. Elle a d'abord dit ce qu'il ne doit pas être : arrogant, coléreux, buveur, brutal, âpre au gain. Puis elle retourne la liste : « *mais hospitalier,* filagathon, *sensé,* **tsaddīq** » (*Tite* 1:8). Quelques mots plus haut, cet homme est appelé l'intendant d'**ʾĔlohīm** (1:7).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 Une mesure à grain, d'environ un litre : la (*khoinix* / χοῖνιξ). Chez les Grecs, une *khoinix* de blé est ==la ration d'un homme pour un jour==, celle qu'on donne à l'esclave. « Toucher à la *khoinix* » de quelqu'un, c'est manger son pain.
 
-Quand s'ouvre le troisième sceau, un cheval noir paraît, et son cavalier tient une balance. Une voix dit des prix : « *Une* khoinix *de blé pour un denier, et trois* khoinikes *d'orge pour un denier* » (*Apocalypse* 6:6). Or un denier, dans une parabole, est ce que l'on convient de payer à un ouvrier pour sa journée (*Matthieu* 20:2). L'homme qui travaille gagne donc de quoi manger seul. S'il a une famille, il lui reste l'orge.
+Quand s'ouvre le troisième sceau, un cheval noir paraît, et son cavalier tient une balance. Une voix dit des prix : « *Une* khoinix *de blé pour un denier, et trois* khoinikes *d'orge pour un denier* » (*Apocalypse* 6:6). Or un denier, dans une parabole, est ce que l'on convient de payer à un ouvrier pour sa journée (*Matthieu* 20:2). À ce prix, une journée de travail paie en blé la ration d'un seul homme. En orge, elle paie trois mesures.
 
 ## D'où nous le savons
 

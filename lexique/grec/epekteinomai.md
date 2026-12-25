@@ -8,7 +8,7 @@
 
 On étire une ligne de soldats, on allonge une syllabe : le grec a pour cela un verbe. Dans la forme (*epekteinomai* / ἐπεκτείνομαι), c'est soi-même qu'on étire, tendu vers quelque chose.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle de lui : « *je n'estime pas l'avoir saisi moi-même ; mais une seule chose : oubliant ce qui est derrière,* epekteinomenos *vers ce qui est devant* » (*Philippiens* 3:13). La phrase continue avec une course vers un but, pour un prix. ==C'est une image du corps, tout entier porté en avant.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle de lui : « *je n'estime pas l'avoir saisi moi-même ; mais une seule chose : oubliant ce qui est derrière,* epekteinomenos *vers ce qui est devant* » (*Philippiens* 3:13). La phrase continue avec une course vers un but, pour un prix.
 
 ## D'où nous le savons
 

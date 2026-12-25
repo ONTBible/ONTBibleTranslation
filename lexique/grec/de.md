@@ -14,7 +14,7 @@ Il ne se met jamais en tête. Comme *gar*, « car », il se glisse après le p
 
 ### Et, ou mais ?
 
-*De* marque ==un changement==, et laisse la suite dire lequel. Le français doit choisir : « et », « mais », « or », « quant à ». Souvent, on ne le traduit pas.
+*De* marque ==un changement==, et laisse la suite dire lequel. Le français doit choisir : « et », « mais », « or », « quant à ». Parfois, on ne le traduit pas.
 
 Quand les deux choses se heurtent, on rend « mais ». [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dit : « *moi, je vous ai immergés dans l'eau ; lui* de *vous immergera en* **Řūaḥ ha-Qodèsh** » (*Marc* 1:8). Le « mais » le plus fort du grec est un autre mot, *alla*.
 

@@ -15,7 +15,7 @@ La Septante l'emploie onze fois dans les passages comparés, dont six pour (*qā
 
 ### Du corps au **lév**
 
-Dans les *Actes*, il s'agit encore du rite : [[Shaʾul-de-Tarsos|Shāʾūl]] se purifie avant d'entrer au Temple (21:26). Les lettres déplacent le geste. « *Nettoyez vos mains, vous qui manquez la cible, et* hagnisate *vos* **lév**, *vous qui êtes partagés* » (*Jacques* 4:8). Les mains, le **lév** : le verset garde l'image du lavage et la fait entrer au-dedans.
+Dans les *Actes*, il s'agit encore du rite : [[Shaʾul-de-Tarsos|Shāʾūl]] se purifie avant d'entrer au Temple (21:26). Les lettres déplacent le geste. « *Nettoyez vos mains, vous qui manquez la cible, et* hagnisate *vos* **lév**, *vous qui êtes partagés* » (*Jacques* 4:8).
 
 ## D'où nous le savons
 

@@ -17,7 +17,7 @@
 
 ### L'homme
 
-Seul, le mot désigne une personne : le voleur, celui qui extorque. Un des *Pəřūshīm*, en prière, remercie **ʾĔlohīm** de n'être pas comme les autres, « harpages, *injustes, adultères* » (*Luc* 18:11). [[Shaʾul-de-Tarsos|Shāʾūl]] place l'*harpax* dans ses listes, tout près du cupide. Si un homme appelé frère vit ainsi, il demande de « *ne pas même manger avec un tel homme* » (*1 Corinthiens* 5:11).
+Seul, le mot désigne une personne : le voleur, celui qui extorque. Un des [[Farisaioi|Pəřūshīm]], en prière, remercie **ʾĔlohīm** de n'être pas comme les autres, « harpages, *injustes, adultères* » (*Luc* 18:11). [[Shaʾul-de-Tarsos|Shāʾūl]] met trois fois l'*harpax* dans une liste où se trouve aussi l'homme avide. Si un homme appelé frère vit ainsi, il demande de « *ne pas même manger avec un tel homme* » (*1 Corinthiens* 5:11).
 
 ## D'où nous le savons
 

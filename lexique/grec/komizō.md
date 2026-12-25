@@ -16,11 +16,11 @@ Un seul verset garde ce geste. Une femme de la ville apprend que [[Yeshuaʿ-de-N
 
 Partout ailleurs, le verbe a une forme tournée vers soi : emporter pour soi, toucher son dû. Le maître de la parabole aurait voulu son argent placé, « *et moi, en venant, j'aurais* ekomisamēn *ce qui est à moi, avec un intérêt* » (*Matthieu* 25:27).
 
-Les lettres l'emploient pour ce que chacun a fait. Il faut paraître devant le tribunal de l'Oint, « *pour que chacun* komisētai *ce qui vient du corps, selon ce qu'il a fait, soit* **tōv**, *soit mauvais* » (*2 Corinthiens* 5:10). ==Le salaire peut être le tort lui-même== : « *celui qui fait l'injustice* komisetai *l'injustice qu'il a faite* » (*Colossiens* 3:25).
+Les lettres l'emploient pour ce que chacun a fait. Il faut paraître devant le tribunal de l'Oint, « *pour que chacun* komisētai *ce qui est passé par le corps, selon ce qu'il a fait, soit* **tōv**, *soit mauvais* » (*2 Corinthiens* 5:10). ==Le salaire peut être le tort lui-même== : « *celui qui fait l'injustice* komisetai *l'injustice qu'il a faite* » (*Colossiens* 3:25).
 
 ### Une promesse à toucher
 
-*Hébreux* parle d'une promesse. Il faut de l'endurance, « *afin que* […] *vous* komisēsthe *la promesse* » (*Hébreux* 10:36). Les anciens, eux, « *n'ont pas* ekomisanto *la promesse* » (*Hébreux* 11:39). Mais [[ʾAvraham|ʾAvřāhām]], qui offrait [[Yitsḥaq|Yitsḥāq]], l'a *ekomisato* : il a recouvré son fils (*Hébreux* 11:19).
+*Hébreux* parle d'une promesse. Il faut de l'endurance, « *afin que* […] *vous* komisēsthe *la promesse* » (*Hébreux* 10:36). Les anciens, eux, « *n'ont pas* ekomisanto *la promesse* » (*Hébreux* 11:39). Mais [[ʾAvraham|ʾAvřāhām]], qui offrait [[Yitsḥaq|Yitsḥāq]], le recouvra : *ekomisato*, dit le verset, « *en parabole* » (*Hébreux* 11:19).
 
 ## D'où nous le savons
 

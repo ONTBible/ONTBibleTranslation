@@ -13,7 +13,7 @@ Deux choses tenaient ensemble, une distance s'ouvre entre elles. (*apokhōrizoma
 
 [[Barnabas]] veut emmener [[Markos]], [[Shaʾul-de-Tarsos|Shāʾūl]] refuse. Le ton monte, « *au point qu'ils* apokhōristhēnai *l'un de l'autre* » (*Actes* 15:39). [[Barnabas]] prend [[Markos]] et s'embarque pour [[Kupros]].
 
-Dans* l'Apocalypse*, la même chose arrive au-dessus des têtes : « *le* **shāmayim** apekhōristhē *comme un rouleau qu'on enroule* » (*Apocalypse* 6:14). On peut le voir se retirer, ou se fendre et s'enrouler de part et d'autre. Au même moment, les montagnes et les îles sont ôtées de leur place.
+Dans l'*Apocalypse*, la même chose arrive au-dessus des têtes : « *le* **shāmayim** apekhōristhē *comme un rouleau qu'on enroule* » (*Apocalypse* 6:14). On peut le voir se retirer, ou se fendre et s'enrouler de part et d'autre. Au même moment, chaque montagne et chaque île sont remuées de leur place.
 
 ## D'où nous le savons
 

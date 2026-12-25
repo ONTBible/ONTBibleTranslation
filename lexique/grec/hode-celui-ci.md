@@ -10,7 +10,7 @@
 
 ### Le doigt tendu
 
-« Celui-ci, là, devant toi » : (*hode* / ὅδε) montre ce qui est présent, ce qu'on peut pointer du doigt. Il est fait du vieux mot *ho*, « celui-là », et d'un petit *-de* collé derrière. Le grec courant préfère d'autres mots pour dire « ce », et *hode* ne sert ici que dix fois.
+« Celui-ci, là, devant toi » : (*hode* / ὅδε) montre ce qui est présent, ce qu'on peut pointer du doigt. Il est fait du vieux mot *ho*, « celui-là », et d'un petit *-de* collé derrière. Il ne paraît que dix fois dans la *Bəřīth Ḥădāshāh*.
 
 ### Une formule de messager
 

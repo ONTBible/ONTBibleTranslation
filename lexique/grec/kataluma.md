@@ -10,7 +10,7 @@
 
 Un voyageur s'arrête, il détache ses bêtes. Le verbe *kataluō*, « délier », a donné (*kataluma* / κατάλυμα), le lieu où l'on fait halte. Le mot est large : un logement, une pièce prêtée, un cantonnement de soldats.
 
-Deux fois, c'est une pièce dans une maison. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait demander au maître du lieu : « *Où est le* kataluma *où je mangerai la Pâque avec mes disciples ?* » (*Luc* 22:11). Dans *Marc* 14:14-15, qui a la même demande, c'est une grande pièce à l'étage.
+Deux fois, c'est une pièce dans une maison. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fait demander au maître du lieu : « *Où est le* kataluma *où je mangerai la Pâque avec mes disciples ?* » (*Luc* 22:11). *Marc* 14:14 a la même demande. Dans les deux récits, on leur montrera une grande pièce à l'étage.
 
 La troisième fois est à la naissance. [[Miryam-mère-de-Yeshuaʿ|Miřyām]] couche l'enfant dans une mangeoire, « *parce qu'il n'y avait pas de place pour eux dans le* kataluma » (*Luc* 2:7). On traduit d'habitude « auberge ». C'est possible. Mais ==le mot peut aussi désigner la pièce des hôtes==, et pour l'auberge du blessé, *Luc* 10:34 prend un autre nom, *pandokheion*.
 

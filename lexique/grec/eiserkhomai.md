@@ -20,17 +20,17 @@ Les Grecs le disent aussi de l'argent qui rentre, d'un acteur qui paraît, d'un 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu est presque toujours le même : (*bōʾ* / בּוֹא | *eiserkhomai* / εἰσέρχομαι), 503 fois sur 531. *Bōʾ* veut dire « venir » autant qu'« entrer ».
 
-L'hébreu le met volontiers en couple avec « sortir ». « *Béni sois-tu quand tu entres, béni sois-tu quand tu sors* » (*Deutéronome* 28:6). La paire dit ==toute la vie qui va et vient==. [[Kefaʾ|Kéfāʾ]] s'en sert pour les années passées avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *tout le temps où il* eisēlthen *et sortit parmi nous* » (*Actes* 1:21). Et celui qui passe par la porte « eiseleusetai *et sortira et trouvera un pâturage* » (*Jean* 10:9).
+L'hébreu le met volontiers en couple avec « sortir ». « *Béni sois-tu quand tu entres, béni sois-tu quand tu sors* » (*Deutéronome* 28:6). La paire dit ==toute la vie qui va et vient==. [[Kefaʾ|Kéfāʾ]] s'en sert pour les années passées avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *tout le temps où il* eisēlthen *et sortit parmi nous* » (*Actes* 1:21). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aussi : « *je suis la porte* ». Celui qui passe par lui « eiseleusetai *et sortira et trouvera un pâturage* » (*Jean* 10:9).
 
 ### Entrer dans ce qui n'a pas de murs
 
-On entre dans la vie, dans la joie d'un maître, dans l'épreuve. On entre surtout dans un règne : « *ce n'est pas quiconque me dit “Seigneur, Seigneur” qui* eiseleusetai *dans le règne des* **shāmayim** » (*Matthieu* 7:21).
+On entre dans la vie, dans la joie d'un maître, dans l'épreuve. On entre aussi dans un règne : « *ce n'est pas quiconque me dit “Seigneur, Seigneur” qui* eiseleusetai *dans le règne des* **shāmayim** » (*Matthieu* 7:21).
 
 On peut aussi rester dehors. La lettre aux Hébreux cite un serment d'**ʾĔlohīm** contre la génération du désert : « *s'ils* eiseleusontai *dans mon repos !* » (*Hébreux* 3:11). La phrase s'arrête là. C'est une façon hébraïque de jurer, et elle veut dire : ils n'entreront pas. Le psaume cité a bien *bōʾ* (*Psaumes* 95:11).
 
-### Ce qui entre en nous
+### Quand une chose entre
 
-Le verbe sert enfin pour ce qui pénètre quelqu'un. Une question « eisēlthen » parmi les disciples : lequel d'entre eux était le plus grand (*Luc* 9:46). Les cris des moissonneurs privés de leur salaire « *sont entrés dans les oreilles du Seigneur* Sabaōth » (*Jacques* 5:4). Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que, par un seul **ʾādām**, « *la* **ḥattāʾth** eisēlthen *dans le monde, et par la* **ḥattāʾth** *la mort* » (*Romains* 5:12).
+Ce qui entre n'est pas toujours quelqu'un. Une question « eisēlthen » parmi les disciples : lequel d'entre eux était le plus grand (*Luc* 9:46). Les cris des moissonneurs privés de leur salaire « *sont entrés dans les oreilles du Seigneur* Sabaōth » (*Jacques* 5:4). Et [[Shaʾul-de-Tarsos|Shāʾūl]] écrit que, par un seul **ʾādām**, « *la* **ḥattāʾth** eisēlthen *dans le monde, et par la* **ḥattāʾth** *la mort* » (*Romains* 5:12).
 
 ## D'où nous le savons
 

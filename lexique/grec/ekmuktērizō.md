@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-On lève le nez devant quelqu'un, et il a compris qu'on se moque de lui. (*ekmuktērizō* / ἐκμυκτηρίζω), c'est railler avec ce geste-là. Le français garde une image voisine : on regarde les gens « de haut ».
+On lève le nez devant quelqu'un pour se moquer de lui : c'est l'image de (*ekmuktērizō* / ἐκμυκτηρίζω), railler, tourner en dérision. Le français garde une image voisine : on regarde les gens « de haut ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire qu'on ne peut pas servir **ʾĔlohīm** et l'argent. « *Les* Pəřūshīm, *qui aimaient l'argent, écoutaient tout cela, et ils l'*exemuktērizon » (*Luc* 16:14).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire qu'on ne peut pas servir **ʾĔlohīm** et l'argent. « *Les* [[Farisaioi|Pəřūshīm]], *qui aimaient l'argent, écoutaient tout cela, et ils l'*exemuktērizon » (*Luc* 16:14).
 
 Le verbe revient quand il est sur le poteau. Le peuple se tient là et regarde. Les chefs, eux, *exemuktērizon* : il en a sauvé d'autres, qu'il se sauve lui-même (*Luc* 23:35). La Septante, la traduction grecque de la Bible hébraïque, avait ce verbe rare en *Psaumes* 22:8, où parle un homme méprisé : « *Tous ceux qui me voient se moquent de moi* ».
 

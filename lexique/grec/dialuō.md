@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-On tresse, puis on détresse. On lève une assemblée, et chacun rentre chez soi. On démantèle un vieux navire. Le verbe (*dialuō* / διαλύω) sert pour tout cela : ==défaire ce qui tenait ensemble==.
+On tresse, puis on défait la tresse. On lève une assemblée, et chacun rentre chez soi. On démantèle un vieux navire. Le verbe (*dialuō* / διαλύω) sert pour tout cela : ==défaire ce qui tenait ensemble==.
 
 Devant le conseil, [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]] rappelle un certain [[Teudas|Theudas]], qui se disait quelqu'un. Environ quatre cents hommes s'étaient joints à lui. « *Il fut tué, et tous ceux qui lui obéissaient* dieluthēsan *et furent réduits à rien* » (*Actes* 5:36).
 

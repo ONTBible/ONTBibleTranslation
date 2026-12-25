@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-(*Holōs* / ὅλως) vient de *holos*, « tout entier ». Il prend une phrase en bloc : « en tout », « tout à fait ». Avec une négation, il ferme toutes les portes : « pas du tout ».
+(*Holōs* / ὅλως) vient de *holos*, « tout entier ». Il prend une phrase en bloc : « en tout », « tout à fait ». Avec une négation, il devient « pas du tout ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie ainsi pour les serments : « *Et moi, je vous dis de ne pas jurer* holōs » (*Matthieu* 5:34). Il énumère ensuite ce par quoi on jurait, en commençant par les **shāmayim**. [[Shaʾul-de-Tarsos|Shāʾūl]] pose de même une hypothèse extrême : « *si les morts ne se relèvent* holōs *pas* » (*1 Corinthiens* 15:29).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie ainsi pour les serments : « *Et moi, je vous dis de ne pas jurer* holōs » (*Matthieu* 5:34). Il énumère ensuite ce par quoi on jurait, en commençant par les **shāmayim**. [[Shaʾul-de-Tarsos|Shāʾūl]] pose de même une hypothèse : « *si* holōs *les morts ne sont pas relevés* » (*1 Corinthiens* 15:29).
 
-Sans négation, le sens est plus difficile à fixer. « Holōs, *on entend parler chez vous d'inconduite* » (*1 Corinthiens* 5:1) : est-ce « vraiment », ou « d'une façon générale » ? On hésite. Au chapitre suivant, à propos des procès entre frères, le mot fait le bilan : « *c'est déjà* holōs *une défaite pour vous* » (*1 Corinthiens* 6:7).
+Sans négation, le sens est plus difficile à fixer. « Holōs, *on entend parler chez vous d'inconduite* » (*1 Corinthiens* 5:1) : est-ce « vraiment », ou « d'une façon générale » ? On hésite. Au chapitre suivant, à propos des procès entre frères, on peut comprendre « tout compte fait » : « *c'est déjà* holōs *une défaite pour vous* » (*1 Corinthiens* 6:7).
 
 ## D'où nous le savons
 

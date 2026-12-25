@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un acteur entre en scène et reprend la démarche d'un autre. Les Grecs l'appellent *mimos*, et notre « mime » vient de là. Le verbe (*mimeomai* / μιμέομαι) est de cette famille : imiter, représenter. Il sert pour l'acteur, le peintre, le musicien, et même pour des colonnes taillées en forme de palmiers.
+L'acteur qui imite les gens, les Grecs l'appellent *mimos*, et notre « mime » vient de là. Le verbe (*mimeomai* / μιμέομαι) est de cette famille : imiter, représenter. Il sert pour l'acteur, le peintre, le musicien, et même pour des colonnes taillées en forme de palmiers.
 
 ### Une manière de vivre à reprendre
 

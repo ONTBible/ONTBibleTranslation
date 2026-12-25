@@ -9,13 +9,13 @@
 
 ## Ce que le mot dit
 
-Six jarres sont posées là, pour la purification des *Yəhūdīm*. Elles sont (*lithinos* / λίθινος), « en pierre » (*Jean* 2:6). C'est cette eau-là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va changer en vin. L'adjectif vient de *lithos*, la pierre, et il dit la matière.
+Six jarres sont posées là, pour la purification des [[Ioudaioi|Yəhūdīm]]. Elles sont (*lithinos* / λίθινος), « en pierre » (*Jean* 2:6). C'est l'eau de ces jarres que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] va changer en vin. L'adjectif vient de *lithos*, la pierre, et il dit la matière.
 
 ### Les tables
 
-Une autre matière lui fait face chez [[Shaʾul-de-Tarsos|Shāʾūl]]. Les Corinthiens sont sa lettre, écrite « *non sur des tables* lithinais, *mais sur des tables qui sont des* **lév** *de* **bāsāř** » (*2 Corinthiens* 3:3). Les tables de pierre sont celles que [[Mosheh|Moshèh]] reçoit sur la montagne (*Exode* 24:12). La Septante, la traduction grecque de la Bible hébraïque, y emploie le même adjectif ; l'hébreu dit simplement « *les tables de la pierre* ».
+Une autre matière lui fait face chez [[Shaʾul-de-Tarsos|Shāʾūl]]. Les Corinthiens sont, dit-il, une lettre de l'Oint, écrite « *non sur des tables* lithinais, *mais sur des tables qui sont des* **lév** *de* **bāsāř** » (*2 Corinthiens* 3:3). Les tables de pierre sont celles que [[Mosheh|Moshèh]] reçoit sur la montagne (*Exode* 24:12). La Septante, la traduction grecque de la Bible hébraïque, y emploie le même adjectif ; l'hébreu dit simplement « *les tables de la pierre* ».
 
-Le troisième emploi vise des idoles : elles sont d'or, d'argent, de bronze, « lithina » et de bois, « *qui ne peuvent ni voir, ni entendre, ni marcher* » (*Apocalypse* 9:20).
+Le troisième emploi vise des idoles : elles sont d'or, d'argent, de bronze, de pierre (*lithina*) et de bois, « *qui ne peuvent ni voir, ni entendre, ni marcher* » (*Apocalypse* 9:20).
 
 ## D'où nous le savons
 

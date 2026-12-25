@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Deux camps se battent, et quelqu'un fait la paix entre eux : c'est l'(*eirēnopoios* / εἰρηνοποιός), de *eirēnē*, la paix, et *poieō*, faire. Le mot demande plus que d'être un homme paisible. ==Il faut la fabriquer.==
+Deux camps se battent, et quelqu'un fait la paix entre eux : c'est l'(*eirēnopoios* / εἰρηνοποιός), d'*eirēnē*, la paix, et *poieō*, faire. Le mot demande plus que d'être un homme paisible. ==La paix, il la fait.==
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], assis sur la montagne, le dit devant ses disciples : « *Heureux les* eirēnopoioi, *car ils seront appelés fils* d'**ʾĔlohīm** » (*Matthieu* 5:9). Dans le Nouveau Testament, le nom ne paraît que là. Le verbe de même formation, *eirēnopoieō*, est aussi employé une seule fois.
 

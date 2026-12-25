@@ -13,7 +13,7 @@
 
 Une femme a dix drachmes et en perd « mian ». Elle allume une lampe, balaie la maison et cherche avec soin jusqu'à ce qu'elle la trouve (*Luc* 15:8). Le nombre « un » se dit (*heis* / εἷς) au masculin, *mia* au féminin, *hen* pour une chose. Les trois formes se ressemblent peu, mais c'est le même mot.
 
-Il compte, et il isole. « *Un iota,* hen, *ou* mia *corne de lettre ne passera pas de la* Tōřāh » (*Matthieu* 5:18). Avec une négation, il ferme toute issue : « *Il n'y a pas de* **tsaddīq**, *pas même* heis » (*Romains* 3:10).
+Il compte, et il isole. « hen *iota ou* mia *corne de lettre ne passera pas de la* Tōřāh » (*Matthieu* 5:18). Avec une négation, il ferme toute issue : « *Il n'y a pas de* **tsaddīq**, *pas même* heis » (*Romains* 3:10).
 
 ### Deux qui font un
 
@@ -27,9 +27,9 @@ Or l'**ʾèḥād** peut réunir. L'**ʾīsh** et son **ʾishshāh** deviennent 
 
 ### Un parmi d'autres
 
-Le mot peut s'affaiblir jusqu'à notre article « un ». « Heis *scribe s'approcha* » (*Matthieu* 8:19) : un scribe, sans insister sur le nombre. Abbott-Smith rapproche cet usage de l'hébreu, où **ʾèḥād** peut servir de même.
+Le mot peut s'affaiblir jusqu'à notre article « un ». « Heis *scribe, s'étant approché, lui dit* » (*Matthieu* 8:19) : un scribe, sans insister sur le nombre. Abbott-Smith rapproche cet usage de l'hébreu, où **ʾèḥād** peut servir de même.
 
-Répété, il fait la queue. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce que l'un des Douze le livrera, ils se mettent à lui dire, « heis *après* heis : *serait-ce moi ?* » (*Marc* 14:19).
+Répété, il fait passer les gens un par un. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce que l'un des Douze le livrera, ils se mettent à lui dire, « heis *après* heis : *serait-ce moi ?* » (*Marc* 14:19).
 
 ## D'où nous le savons
 

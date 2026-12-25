@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un grain dans le creux de la main : blé, pavot, grenade, moutarde. Le (*kokkos* / κόκκος) est la graine prise une par une. En grec, on peut même n'avoir « pas un *kokkos* de bon sens ».
+Un grain de blé, de pavot, de grenade, de moutarde. Le (*kokkos* / κόκκος) est la graine prise une par une. En grec, on peut même n'avoir « pas un *kokkos* de bon sens ».
 
 ### Petit, et mis en terre
 

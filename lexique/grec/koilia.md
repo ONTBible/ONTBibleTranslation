@@ -8,19 +8,19 @@
 
 ### Un creux
 
-Le corps a des creux. Le plus grand est la (*koilia* / κοιλία), de *koilos*, « creux » : le ventre, avec ce qu'il contient. C'est l'estomac où va la nourriture (*Marc* 7:19). C'est aussi la place de l'enfant avant sa naissance. Notre français a deux mots, « ventre » et « sein » ; le grec n'en change pas.
+Le corps a des creux. La (*koilia* / κοιλία), de *koilos*, « creux », en est un : le ventre, avec ce qu'il contient. C'est l'estomac où va la nourriture (*Marc* 7:19). C'est aussi la place de l'enfant avant sa naissance. Notre français a deux mots, « ventre » et « sein » ; le grec n'en change pas.
 
 ### Le fruit du ventre
 
-La Septante, la traduction grecque de la Bible hébraïque, y met surtout deux mots. (*bètèn* / בֶּטֶן | *koilia* / κοιλία), « le ventre », revient 34 fois sur 74 emplois comparés ; *méʿīm*, les entrailles, 20 fois. ==En hébreu, l'enfant est le fruit du== *bètèn* (*Deutéronome* 28:4).
+La Septante, la traduction grecque de la Bible hébraïque, rend surtout deux mots hébreux par *koilia*. (*bètèn* / בֶּטֶן | *koilia* / κοιλία), « le ventre », revient 34 fois sur 74 emplois comparés ; *méʿīm*, les entrailles, 20 fois. ==En hébreu, l'enfant est le fruit du== *bètèn* (*Deutéronome* 28:4).
 
-[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] parle ainsi à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *béni est le fruit de ta* koilia » (*Luc* 1:42). Et « *dès la* koilia *de sa mère* » (*Actes* 3:2) veut dire : depuis la naissance.
+[[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] parle ainsi à [[Miryam-mère-de-Yeshuaʿ|Miřyām]] : « *béni est le fruit de ta* koilias » (*Luc* 1:42). Et « *dès la* koilias *de sa mère* » (*Actes* 3:2) veut dire : depuis la naissance.
 
 ### Un maître, une source
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] vise des gens qui servent « *leur propre* koilia » (*Romains* 16:18), au lieu de servir l'Oint. Le ventre y est un maître.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit une chose tout autre : « *des fleuves d'eau vivante couleront de sa* koilia » (*Jean* 7:38). Le verset suivant parle de la **Řūaḥ**. Le mot désigne là, semble-t-il, le dedans de la personne, comme l'hébreu parle des chambres du *bètèn* que fouille la lampe de **YHWH** (*Proverbes* 20:27).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit une chose tout autre : « *des fleuves d'eau vivante couleront de sa* koilias » (*Jean* 7:38). Selon la ponctuation, « sa » vise celui qui fait confiance, ou [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui-même. Le verset suivant parle de la **Řūaḥ**. Le mot désigne là, semble-t-il, le dedans de la personne, comme l'hébreu parle des chambres du *bètèn* que fouille la lampe de **YHWH** (*Proverbes* 20:27).
 
 ## D'où nous le savons
 

@@ -10,13 +10,13 @@
 
 ### Du dehors au dedans
 
-Des mages arrivent d'orient « eis [[Yerushalayim|Yəřūshālayim]] » (*Matthieu* 2:1). Un **kohén** entre « eis *le sanctuaire* » (*Luc* 1:9). La préposition (*eis* / εἰς) marque ==un mouvement qui va jusqu'au bout== : vers, à, dans. Pour celui qui est déjà à l'intérieur, le grec a un autre mot, *en*.
+Des mages arrivent d'orient « eis [[Yerushalayim|Yəřūshālayim]] » (*Matthieu* 2:1). Un **kohén** entre « eis *le sanctuaire* » (*Luc* 1:9). La préposition (*eis* / εἰς) marque ==un mouvement et son point d'arrivée== : vers, à, dans. Pour celui qui est déjà à l'intérieur, le grec a un autre mot, *en*.
 
 Le regard aussi se déplace. Les disciples tiennent les yeux fixés « eis *le* **shāmayim** » (*Actes* 1:10).
 
 ### Ce qu'on vise
 
-Une action va vers un but comme un voyageur vers une ville. *Eis* veut alors dire « pour ». [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] vient « eis marturian », pour dire ce qu'il a vu (*Jean* 1:7). [[Shaʾul-de-Tarsos|Shāʾūl]] est mis à part « eis *la bonne nouvelle* d'**ʾĔlohīm** » (*Romains* 1:1).
+Une action va vers un but comme un voyageur vers une ville. *Eis* veut alors dire « pour ». [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] vient « eis marturian », pour témoigner de la lumière (*Jean* 1:7). [[Shaʾul-de-Tarsos|Shāʾūl]] est mis à part « eis *la bonne nouvelle* d'**ʾĔlohīm** » (*Romains* 1:1).
 
 Cet emploi laisse parfois un doute. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] proclame une **təvīlāh** de *metanoia* « eis *la remise des manquements* » (*Marc* 1:4). Le mot montre la direction. Il ne dit pas comment l'une mène à l'autre.
 

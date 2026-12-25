@@ -14,11 +14,11 @@ Un homme riche, dans les tourments, voit [[ʾAvraham|ʾAvřāhām]] de loin et c
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie d'abord pour (*ḥānan* / חָנַן | *eleaō* / ἐλεάω), « accorder sa faveur » : 28 emplois sur les 54 comparés. Vient ensuite *řiḥam*, « avoir compassion », 14 fois.
 
-Une parole dite à [[Mosheh|Moshèh]] réunit les deux verbes hébreux (*Exode* 33:19). [[Shaʾul-de-Tarsos|Shāʾūl]] la cite : « eleēsō *celui que j'*eleō, *et j'aurai compassion de celui dont j'ai compassion* » (*Romains* 9:15). L'initiative reste à celui qui donne.
+Une parole dite à [[Mosheh|Moshèh]] réunit les deux verbes hébreux (*Exode* 33:19). [[Shaʾul-de-Tarsos|Shāʾūl]] la cite : « eleēsō *celui que j'*eleō, *et j'aurai compassion de celui dont j'ai compassion* » (*Romains* 9:15).
 
 ### Être celui qui reçoit
 
-Le verbe se met volontiers au passif. « *Heureux les* eleēmones, *car ils* eleēthēsontai » (*Matthieu* 5:7) : la pitié qu'ils ont eue leur revient. [[Shaʾul-de-Tarsos|Shāʾūl]] parle ainsi de sa charge : « *ayant ce service comme nous* ēleēthēmen, *nous ne perdons pas courage* » (*2 Corinthiens* 4:1).
+Le verbe se met volontiers au passif. « *Heureux les* eleēmones, *car ils* eleēthēsontai » (*Matthieu* 5:7). [[Shaʾul-de-Tarsos|Shāʾūl]] parle ainsi de sa charge : « *ayant ce service comme nous* ēleēthēmen, *nous ne perdons pas courage* » (*2 Corinthiens* 4:1).
 
 À l'homme qu'il vient de délivrer, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande d'aller raconter chez lui tout ce que le Seigneur a fait, « *et qu'il t'a* eleēsen » (*Marc* 5:19).
 

@@ -17,11 +17,11 @@ Le manteau s'enlève vite, et les récits s'en servent. L'aveugle de [[Yeriḥo|
 
 ### Ce qu'on ne garde pas pour la nuit
 
-La Septante, la traduction grecque de la Bible hébraïque, emploie beaucoup ce mot. Sur 175 emplois comparés, 118 rendent (*bègèd* / בֶּגֶד | *himation* / ἱμάτιον), le vêtement. Deux autres mots hébreux suivent, *simlāh* et *salmāh*, le manteau.
+La Septante, la traduction grecque de la Bible hébraïque, emploie beaucoup ce mot. Sur 175 emplois comparés, 118 rendent (*bègèd* / בֶּגֶד | *himation* / ἱμάτιον), le vêtement. *Simlāh* et *salmāh*, qui nomment aussi l'habit et le manteau, viennent loin derrière.
 
 La *Tōřāh* parle de ce manteau quand un pauvre le laisse en gage. Il faut le lui rendre avant le coucher du soleil, car « *c'est sa* simlāh *pour sa peau ; dans quoi se couchera-t-il ?* » (*Exode* 22:26 (22:27)). ==Le vêtement du jour est la couverture de la nuit.==
 
-On entend mieux, alors, une parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *À qui veut te faire un procès et prendre ta tunique, laisse aussi* l'himation » (*Matthieu* 5:40). La tunique est ce qu'on réclame. Le manteau est ce que la *Tōřāh* protège, et c'est lui qu'il dit de laisser. Chez *Luc* 6:29, l'ordre est inverse : on t'enlève le manteau, ne refuse pas la tunique.
+Cette règle peut éclairer une parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *À qui veut te faire un procès et prendre ta tunique, laisse aussi* l'himation » (*Matthieu* 5:40). La tunique est ce qu'on réclame. Le manteau est ce que la *Tōřāh* protège, et c'est lui qu'il dit de laisser. Chez *Luc* 6:29, l'ordre est inverse : on t'enlève le manteau, ne refuse pas la tunique.
 
 ### L'étoffe qui s'use
 

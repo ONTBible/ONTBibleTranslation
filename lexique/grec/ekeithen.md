@@ -17,7 +17,7 @@ Les récits s'en servent pour passer d'un lieu au suivant. [[Yeshuaʿ-de-Natsrat
 
 ### Sous le mot, l'hébreu shām
 
-La Septante, la traduction grecque de la Bible hébraïque, met *ekeithen* presque toujours pour la même chose : 105 fois sur 110, l'hébreu a (*shām* / שָׁם | *ekeithen* / ἐκεῖθεν), « là ». L'hébreu garde un seul mot pour le lieu. Le grec, lui, change de mot selon qu'on y est ou qu'on en part.
+La Septante, la traduction grecque de la Bible hébraïque, met *ekeithen* presque toujours pour la même chose : 105 fois sur 110, l'hébreu a (*shām* / שָׁם | *ekeithen* / ἐκεῖθεν), « là ». Pour dire « de là », l'hébreu garde ce mot et met devant lui « depuis » : *mi-shām*. Le grec, lui, change la fin du mot.
 
 ### De l'autre côté
 

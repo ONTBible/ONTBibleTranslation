@@ -12,7 +12,7 @@ Un homme part en voyage. Il laisse sa maison à ses serviteurs, à chacun son tr
 
 Le grec a d'autres verbes pour commander. *Keleuō* est l'ordre en général, donné de vive voix, *parangellō* la consigne qu'on fait passer. *Entellomai* attire plutôt l'attention sur ==le contenu de ce qui est demandé==.
 
-### Le verbe de la mitswāh
+### Le verbe hébreu derrière lui
 
 La Septante, la traduction grecque de la Bible hébraïque, l'a attaché presque toujours au même verbe hébreu : (*tsāwāh* / צָוָה | *entellomai* / ἐντέλλομαι), « ordonner », 325 fois sur 337 emplois comparés. C'est *tsāwāh* qu'on lit au Jardin, quand **YHWH** **ʾĔlohīm** parle à l'homme de ce qu'il peut manger (*Genèse* 2:16).
 

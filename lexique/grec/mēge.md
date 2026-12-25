@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une phrase pose une condition. La suivante envisage le contraire. Pour passer de l'une à l'autre, *Luc* emploie une formule toute faite : *ei de mēge*, « sinon ». Le mot (*mēge* / μήγε) n'y paraît jamais seul : ses cinq emplois sont tous dans *Luc*, et tous dans cette formule. Il est fait de *mē*, « ne pas », et de *ge*, une petite syllabe qui appuie.
+Une phrase pose une condition. La suivante envisage le contraire. Pour passer de l'une à l'autre, *Luc* emploie une formule toute faite : *ei de mēge*, « sinon ». Le mot (*mēge* / μήγε) ne paraît que là, cinq fois. *Matthieu* a la même formule, mais on l'y écrit en deux mots, *mē ge* (*Matthieu* 6:1). Le mot est fait de *mē*, « ne pas », et de *ge*, une petite syllabe qui appuie.
 
 Les envoyés saluent une maison : « *S'il y a là un fils de* **shālōm**, *votre* **shālōm** *reposera sur lui ; ei de* mēge, *il reviendra sur vous* » (*Luc* 10:6).
 

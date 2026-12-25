@@ -12,7 +12,7 @@
 
 ### Ce qu'il accompagne
 
-Il renforce un verbe, comme ici. Il renforce aussi un adjectif : le *diabolos* emmène [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur une montagne « lian *haute* » (*Matthieu* 4:8). Il renforce enfin un autre adverbe : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lève pour prier quand il fait « lian *nuit* » (*Marc* 1:35), et des femmes viennent au tombeau « lian *tôt* » (*Marc* 16:2).
+Il renforce un verbe, comme ici. Il renforce aussi un adjectif : le *diabolos* emmène [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur une montagne « lian *haute* » (*Matthieu* 4:8). Il renforce enfin un autre adverbe : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lève pour prier quand il fait « lian *de nuit* » (*Marc* 1:35), et des femmes viennent au tombeau « lian *tôt* » (*Marc* 16:2).
 
 Chez les auteurs grecs, il glisse parfois vers « trop ». ==« Le *lian* », employé comme un nom, c'est l'excès.== Dans les versets cités ici, « très » suffit.
 

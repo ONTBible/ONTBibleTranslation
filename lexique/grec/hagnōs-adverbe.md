@@ -12,7 +12,7 @@
 
 On peut faire une bonne chose avec une arrière-pensée. (*Hagnōs* / ἁγνῶς) dit le contraire : purement, sans motif caché. C'est l'adverbe de *hagnos*, « pur ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. D'autres annoncent l'Oint pendant ce temps, les uns par amour, les autres par rivalité, « *non* hagnōs, *pensant ajouter une détresse à mes liens* » (*Philippiens* 1:17). Il ne leur reproche pas ce qu'ils annoncent, seulement la raison. Et il ajoute au verset suivant que, prétexte ou vérité, l'Oint est annoncé, et qu'il s'en réjouit.
+[[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. D'autres annoncent l'Oint pendant ce temps, les uns par amour, les autres par rivalité, « *non* hagnōs, *pensant susciter une détresse à mes liens* » (*Philippiens* 1:17). Il ne leur reproche pas ce qu'ils annoncent, seulement la raison. Et il ajoute au verset suivant que, prétexte ou vérité, l'Oint est annoncé, et qu'il s'en réjouit.
 
 ## D'où nous le savons
 

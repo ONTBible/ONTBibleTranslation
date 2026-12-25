@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-On construit pour un temps qui n'est pas là. « *Averti de ce qu'on ne voyait* mēdepō, [[Noaḥ|Noaḥ]] […] *bâtit une arche pour la délivrance de sa maison* » (*Hébreux* 11:7).
+« *Averti de ce qu'on ne voyait* mēdepō, [[Noaḥ]] […] *bâtit une arche pour la délivrance de sa maison* » (*Hébreux* 11:7).
 
 Le mot (*mēdepō* / μηδέπω) réunit *mēde*, « pas même », et *pō*, « jusqu'ici ». Il dit « pas encore ». Il nie pour le moment présent et laisse la suite ouverte, à la différence de *mēdepote*, « jamais ».
 

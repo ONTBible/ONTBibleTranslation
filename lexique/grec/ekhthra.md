@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Deux hommes ne se parlent plus, ou se cherchent querelle. Ce qu'il y a entre eux, c'est l'(*ekhthra* / ἔχθρα), la haine installée. Le mot vient d'*ekhthros*, l'ennemi. [[Pilatos]] et [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] vivaient ainsi ; ils deviennent amis le jour où ils se renvoient [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *car auparavant ils étaient en* ekhthra *l'un envers l'autre* » (*Luc* 23:12).
+L'(*ekhthra* / ἔχθρα) est la haine installée entre deux personnes, ou entre deux camps. Le mot vient d'*ekhthros*, l'ennemi. [[Pilatos]] et [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] vivaient ainsi. Ils deviennent amis le jour où ils se renvoient [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *car auparavant ils étaient en* ekhthra *l'un envers l'autre* » (*Luc* 23:12).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] met le mot au pluriel dans la liste des œuvres de la **bāsāř**, entre la magie et la querelle (*Galates* 5:20).
 

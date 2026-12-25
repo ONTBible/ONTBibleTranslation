@@ -14,7 +14,7 @@
 
 (*hamartōlos* / ἁμαρτωλός) vient de *hamartanō*, « manquer la cible ». C'est ==celui qui manque la cible==, et l'on finit par l'appeler ainsi comme on lui donnerait un nom. Le français a « pécheur ».
 
-Dans les récits, ce nom range des gens dans un groupe. « *Beaucoup de collecteurs de taxes et* d'hamartōloi » sont à table avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 9:10), et les *Pəřūshīm* demandent pourquoi il mange avec eux. Il répond : « *je ne suis pas venu appeler des* **tsaddīqīm**, *mais des* hamartōloi » (*Matthieu* 9:13).
+Dans les récits, ce nom range des gens dans un groupe. « *Beaucoup de collecteurs de taxes et* d'hamartōloi » sont à table avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 9:10), et les [[Farisaioi|Pəřūshīm]] demandent pourquoi il mange avec eux. Il répond : « *je ne suis pas venu appeler des* **tsaddīqīm**, *mais des* hamartōloi » (*Matthieu* 9:13).
 
 ### Deux mots hébreux sous un seul
 
@@ -24,9 +24,9 @@ La Septante, la traduction grecque de la Bible hébraïque, s'en sert surtout po
 
 [[Kefaʾ|Kéfāʾ]], effrayé par la masse des poissons pris, le dit de lui-même : « *Éloigne-toi de moi, car je suis un homme* hamartōlos, *Seigneur* » (*Luc* 5:8).
 
-On le dit aussi de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], après la guérison d'un aveugle. Des *Pəřūshīm* jugent qu'il ne vient pas d'**ʾĔlohīm** ; d'autres demandent : « *Comment un homme* hamartōlos *peut-il faire de tels signes ?* » (*Jean* 9:16).
+On le dit aussi de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], après la guérison d'un aveugle. Des [[Farisaioi|Pəřūshīm]] jugent qu'il ne vient pas d'**ʾĔlohīm** ; d'autres demandent : « *Comment un homme* hamartōlos *peut-il faire de tels signes ?* » (*Jean* 9:16).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] reprend enfin une façon de parler : « *Nous, par nature Yəhūdīm, et non* hamartōloi *d'entre les* **gōyim** » (*Galates* 2:15). Là, le mot désigne ceux du dehors.
+[[Shaʾul-de-Tarsos|Shāʾūl]] reprend enfin une façon de parler : « *Nous, par nature* [[Ioudaioi|Yəhūdīm]], *et non* hamartōloi *d'entre les* **gōyim** » (*Galates* 2:15). Là, le mot désigne ceux du dehors.
 
 ## D'où nous le savons
 

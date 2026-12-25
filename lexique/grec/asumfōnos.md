@@ -11,7 +11,7 @@
 
 Des sons qui ne vont pas ensemble : (*asumfōnos* / ἀσύμφωνος) nie *sumfōnos*, « qui sonne avec », d'où vient notre « symphonie ». Le mot s'est dit ensuite de gens en désaccord, et même de gens qui ne parlent pas la même langue.
 
-À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] a parlé du matin au soir devant des *Yəhūdīm*. Les uns se laissent persuader, les autres non. « *Étant* asumfōnoi *entre eux, ils s'en allaient* » (*Actes* 28:25), quand [[Shaʾul-de-Tarsos|Shāʾūl]] eut dit une dernière parole, tirée de [[Yeshaʿyahu|Yəshaʿyāhū]].
+À [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] a parlé du matin au soir devant des [[Ioudaioi|Yəhūdīm]]. Les uns se laissent persuader, les autres non. « *Étant* asumfōnoi *entre eux, ils s'en allaient* » (*Actes* 28:25), quand [[Shaʾul-de-Tarsos|Shāʾūl]] eut dit une seule parole, tirée de [[Yeshaʿyahu|Yəshaʿyāhū]].
 
 ## D'où nous le savons
 

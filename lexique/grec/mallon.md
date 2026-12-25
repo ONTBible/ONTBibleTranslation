@@ -12,19 +12,19 @@
 
 La nouvelle d'une guérison se répand. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait demandé le silence, et pourtant « *la parole à son sujet circulait* mallon » (*Luc* 5:15). Ici, (*mallon* / μᾶλλον) veut dire « davantage ». C'est le deuxième degré de *mala*, « très » ; le troisième est *malista*, « le plus ».
 
-Il ne va pas toujours vers le mieux. Une **ʾishshāh** a dépensé tout son bien chez les médecins, sans aucun profit, « *mais plutôt* mallon *allée vers le pire* » (*Marc* 5:26).
+On veut faire taire [[Bar-Timai|Bař-Timay]], l'aveugle assis au bord du chemin. Lui « *criait beaucoup* mallon » (*Marc* 10:48).
 
 ### Plutôt
 
 Le même mot sert à préférer. Entre deux choses, l'une pèse plus que l'autre, et c'est elle qu'on prend. Notre « plutôt » dit cela.
 
-« *Les* **ʾănāshīm** *ont aimé* mallon *l'obscurité que la lumière* » (*Jean* 3:19). [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] demandent à leurs juges s'il est juste « *de vous écouter,* mallon *qu'***ʾĔlohīm** » (*Actes* 4:19). Dans ces phrases, ==le mot ne mesure pas une quantité, il fait choisir==.
+« *Les* **ʾănāshīm** *ont aimé* mallon *l'obscurité que la lumière* » (*Jean* 3:19). [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] demandent à leurs juges s'il est juste « *de vous écouter,* mallon qu'**ʾĔlohīm** » (*Actes* 4:19). Dans ces phrases, ==le mot ne mesure pas une quantité, il fait choisir==.
 
-Il peut aussi corriger. [[Shaʾul-de-Tarsos|Shāʾūl]] reproche aux Corinthiens d'être gonflés d'orgueil : « *n'avez-vous pas* mallon *pris le deuil ?* » (*1 Corinthiens* 5:2).
+Il peut aussi renverser une attente. Une **ʾishshāh** a dépensé tout son bien chez les médecins, sans aucun profit, « *mais* mallon *allée vers le pire* » (*Marc* 5:26). [[Shaʾul-de-Tarsos|Shāʾūl]] reproche aux Corinthiens d'être gonflés d'orgueil : « *et n'avez-vous pas* mallon *pris le deuil ?* » (*1 Corinthiens* 5:2).
 
 ### Combien plus
 
-Une vingtaine de fois, le mot est renforcé : *posō mallon*, « combien plus », ou *pollō mallon*, « beaucoup plus ». C'est une manière de raisonner. On part d'un cas que tout le monde accorde, et l'on passe à un cas plus fort.
+Une vingtaine de fois, le mot est renforcé : *posō mallon*, « combien plus », ou *pollō mallon*, « beaucoup plus ». C'est le plus souvent une manière de raisonner. On part d'un cas que tout le monde accorde, et l'on passe à un cas plus fort.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le fait avec des pères et leurs enfants. Si vous, qui êtes mauvais, savez donner de bonnes choses, « *combien* mallon *votre père qui est dans les* **shāmayim** *donnera-t-il de bonnes choses à ceux qui le lui demandent* » (*Matthieu* 7:11).
 

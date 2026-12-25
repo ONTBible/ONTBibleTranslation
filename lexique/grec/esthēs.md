@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Imaginez, dit la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qu'un homme entre dans votre synagogue, une bague d'or au doigt, « *en* esthēti *éclatant* ». Un pauvre entre aussi, « *en* esthēti *sale* » (*Jacques* 2:2). Au premier on offre une bonne place. Au second on dit de rester debout, ou de s'asseoir près du marchepied.
+Imaginez, dit la lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], qu'un homme entre dans votre synagogue, une bague d'or au doigt, « *en* esthēti *éclatant* ». Un pauvre entre aussi, « *en* esthēti *sale* » (*Jacques* 2:2). Au premier on offre une bonne place. Au second on dit de rester debout, ou de s'asseoir au bas du marchepied.
 
 L'(*esthēs* / ἐσθής) est l'habit, ce dont on est vêtu. Le mot vient d'un vieux verbe, « vêtir ». Il peut désigner tous les vêtements ensemble, et l'on précise alors de quelle sorte ils sont.
 
-Dans ces textes, l'*esthēs* ==se remarque== presque chaque fois. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] prend l'habit royal pour parler au peuple (*Actes* 12:21). Un autre [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] fait jeter sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] un habit éclatant, par moquerie, et le renvoie à [[Pilatos]] (*Luc* 23:11). Au tombeau vide, deux hommes se présentent aux femmes « *en* esthēti *qui lançait des éclairs* » (*Luc* 24:4).
+Dans ces textes, l'*esthēs* ==se remarque== presque chaque fois. [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] prend l'habit royal pour parler en public (*Actes* 12:21). Un autre [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] se moque de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui met un habit éclatant et le renvoie à [[Pilatos]] (*Luc* 23:11). Au tombeau vide, deux hommes se présentent aux femmes « *en* esthēti *qui lançait des éclairs* » (*Luc* 24:4).
 
 ## D'où nous le savons
 

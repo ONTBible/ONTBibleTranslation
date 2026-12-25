@@ -12,9 +12,9 @@
 
 Pour les Grecs, l'(*humnos* / ὕμνος) est ==le chant qu'on adresse à un dieu ou à un héros==. On pouvait y gagner un trépied, dans un concours. Au théâtre, le mot sert aussi pour des chants de deuil.
 
-La Septante, la traduction grecque de la Bible hébraïque, le met six fois sur huit emplois comparés pour (*nəgīnāh* / נְגִינָה | *humnos* / ὕμνος), « musique ». Ce mot hébreu se lit dans des titres de psaumes, à côté du nom du chef de chant (*Psaumes* 6:1).
+La Septante, la traduction grecque de la Bible hébraïque, le met six fois sur huit emplois comparés pour (*nəgīnāh* / נְגִינָה | *humnos* / ὕμνος), « musique ». Ce mot hébreu se lit dans des titres de psaumes, à côté de la mention du chef de chant (*Psaumes* 6:1).
 
-Deux lettres le rangent entre deux voisins : « *vous parlant les uns aux autres par des psaumes, des* humnois *et des chants de la* **řūaḥ** » (*Éphésiens* 5:19 ; de même *Colossiens* 3:16). On distingue d'ordinaire le psaume, accompagné d'un instrument, l'*humnos*, adressé à **ʾĔlohīm**, et le chant en général. Les lettres, elles, n'expliquent pas la différence.
+Deux lettres le rangent entre deux voisins : « *vous parlant les uns aux autres par des psaumes, des* humnois *et des chants de la* **Řūaḥ** » (*Éphésiens* 5:19 ; de même *Colossiens* 3:16). On distingue d'ordinaire le psaume, accompagné d'un instrument, l'*humnos*, adressé à **ʾĔlohīm**, et le chant en général. Les lettres, elles, n'expliquent pas la différence.
 
 ## D'où nous le savons
 

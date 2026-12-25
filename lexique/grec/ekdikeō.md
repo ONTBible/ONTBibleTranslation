@@ -8,7 +8,7 @@
 
 Une veuve vient trouver le juge, encore et encore : « Ekdikēson-*moi de mon adversaire* » (*Luc* 18:3). Elle veut qu'on prenne sa cause en main et qu'on lui fasse droit. Le verbe (*ekdikeō* / ἐκδικέω) est bâti sur *dikē*, « la justice, le procès ».
 
-Il a une autre face, plus dure : punir le tort lui-même. Ceux qu'on a égorgés crient vers **ʾĔlohīm** : « *Jusques à quand* […] *ne juges-tu pas et n'*ekdikeis-*tu pas notre sang ?* » (*Apocalypse* 6:10). « Venger » ne garde que cette face-là.
+Il a une autre face, plus dure : punir le tort lui-même. Ceux qu'on a égorgés crient vers le Maître : « *Jusques à quand* […] *ne juges-tu pas et n'*ekdikeis-*tu pas notre sang ?* » (*Apocalypse* 6:10). « Venger » ne garde que cette face-là.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 15 emplois comparés sur 29 rendent (*pāqad* / פָּקַד | *ekdikeō* / ἐκδικέω), un verbe qui sert à compter, à visiter, à punir. ==On passe en revue, et l'on demande des comptes.== Le verbe hébreu de la vengeance, *nāqam*, vient ensuite, avec six emplois.
 

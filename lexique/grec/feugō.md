@@ -22,7 +22,7 @@ La fuite peut être un ordre venu d'en haut. Un **malʾākh** dit à [[Yosef-epo
 
 ### Fuir une chose, faire fuir quelqu'un
 
-On fuit aussi une conduite. À propos de l'amour de l'argent, [[Shaʾul-de-Tarsos|Shāʾūl]] oppose le verbe à *diōkō*, « poursuivre » : « *Toi, homme* d'**ʾĔlohīm**, feuge *ces choses, et poursuis la* **tsədāqāh** » (*1 Timothée* 6:11).
+On fuit aussi une conduite. À propos de l'amour de l'argent, [[Shaʾul-de-Tarsos|Shāʾūl]] oppose le verbe à *diōkō*, « poursuivre » : « *Mais toi, homme* d'**ʾĔlohīm**, feuge *ces choses, et poursuis la* **tsədāqāh** » (*1 Timothée* 6:11).
 
 Parfois, c'est l'adversaire qui part : « *Résistez au* diabolos, *et il* feuxetai *loin de vous* » (*Jacques* 4:7). Et devant celui qui siège sur un trône blanc, l'**ʾèřèts** et le **shāmayim** eux-mêmes prennent la fuite (*Apocalypse* 20:11).
 

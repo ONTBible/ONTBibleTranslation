@@ -12,7 +12,7 @@
 
 « *Ne prends pas, ne goûte pas, ne touche pas* » : la lettre aux Colossiens cite ces règles, et répond qu'elles viennent des hommes. Elles ont une réputation de sagesse, « *en* ethelothrēskia, *en abaissement et en dureté pour le corps* » (*Colossiens* 2:23).
 
-L'(*ethelothrēskia* / ἐθελοθρησκία) soude deux mots, « vouloir » et « culte ». C'est ==un culte que l'on choisit soi-même==, sans qu'il ait été demandé. Le mot ne paraît que là dans ces textes ; les autres emplois signalés viennent d'auteurs chrétiens plus tardifs.
+L'(*ethelothrēskia* / ἐθελοθρησκία) soude deux mots, « vouloir » et « culte ». C'est ==un culte que l'on choisit, ou que l'on s'impose, soi-même==. Le mot ne paraît que là dans ces textes ; les autres emplois signalés viennent d'auteurs chrétiens plus tardifs.
 
 ## D'où nous le savons
 

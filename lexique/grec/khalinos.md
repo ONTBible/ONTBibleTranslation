@@ -11,9 +11,9 @@
 
 Une pièce de métal dans la bouche d'un cheval, et des lanières pour la tirer : le mors, ou toute la bride, c'est (*khalinos* / χαλινός). Les Grecs ont étendu le mot à ce qui retient de force : l'ancre d'un navire, des liens de pierre.
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] regarde ce que l'objet a d'étonnant, sa petitesse : « *si nous mettons les* khalinous *dans la bouche des chevaux pour qu'ils nous obéissent, nous dirigeons aussi leur corps entier* » (*Jacques* 3:3). Il vient de parler des écarts de la parole, et la bouche du cheval prépare celle de l'homme.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] part de ce que fait l'objet : « *si nous mettons les* khalinous *dans la bouche des chevaux pour qu'ils nous obéissent, nous dirigeons aussi leur corps entier* » (*Jacques* 3:3). Il vient de parler de ceux qui trébuchent en parole. Deux versets plus loin, il arrive à la langue, « *un petit membre* » (*Jacques* 3:5).
 
-L'*Apocalypse* s'en sert pour mesurer. Le pressoir est foulé hors de la ville, et il en sort du sang « *jusqu'aux* khalinōn *des chevaux* » (*Apocalypse* 14:20). Ce repère donne une hauteur : celle d'une tête de cheval.
+L'*Apocalypse* s'en sert pour mesurer. Le pressoir est foulé hors de la ville, et il en sort du sang « *jusqu'aux* khalinōn *des chevaux* » (*Apocalypse* 14:20). Le sang s'étend sur mille six cents stades.
 
 ## D'où nous le savons
 

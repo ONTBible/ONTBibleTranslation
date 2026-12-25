@@ -10,7 +10,7 @@
 
 Ce qui est né d'un être vivant, son petit, sa portée : c'est un (*gennēma* / γέννημα). Le mot vient de *gennaō*, engendrer.
 
-Dans le Nouveau Testament, il ne sert qu'à une insulte : « Gennēmata *de vipères* ». [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] la lance aux *Pəřūshīm* et aux Sadducéens (*Matthieu* 3:7), et aux foules dans *Luc* 3:7. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la reprend à son tour : « gennēmata *de vipères, comment pouvez-vous dire de bonnes choses, étant mauvais ?* » (*Matthieu* 12:34). L'insulte vise ==la lignée==, et pas seulement la personne.
+Dans le Nouveau Testament, il ne sert qu'à une insulte : « Gennēmata *de vipères* ». [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] la lance aux [[Farisaioi|Pəřūshīm]] et aux Sadducéens (*Matthieu* 3:7), et aux foules dans *Luc* 3:7. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la reprend à son tour : « gennēmata *de vipères, comment pouvez-vous dire de bonnes choses, étant mauvais ?* » (*Matthieu* 12:34). Quand il la redit dans *Matthieu* 23:33, il vient de parler des pères de ceux qu'il accuse : ==l'insulte vise aussi la lignée==.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'employait surtout pour les champs. Sur 31 emplois comparés, 17 rendent (*təvūʾāh* / תְּבוּאָה | *gennēma* / γέννημα), le produit de la terre, et 7 *pəřī*, le fruit. Ce sens-là s'écrit plutôt, dans le Nouveau Testament, avec un seul *n* : *genēma*.
 

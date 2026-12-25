@@ -11,7 +11,7 @@
 
 Une récolte se gâte, un navire se perd, une épidémie emporte des gens. Le grec range tout cela sous (*fthora* / φθορά), le nom tiré de *ftheirō*, détruire, gâter. Les philosophes l'ont pris pour dire qu'une chose cesse d'exister.
 
-Le mot n'est donc pas d'abord un reproche. Des aliments sont « *destinés à la* fthora *par l'usage qu'on en fait* » (*Colossiens* 2:22) : on les mange, ils disparaissent.
+Le mot n'est donc pas d'abord un reproche. Certains défendent de goûter ou de toucher des choses qui sont toutes « *destinées à la* fthora *par l'usage qu'on en fait* » (*Colossiens* 2:22) : on s'en sert, elles disparaissent.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] en fait une image de champ. Celui qui sème pour sa **bāsāř** en « *moissonnera la* fthora » (*Galates* 6:8). Pour les morts, « *on sème dans la* fthora, *on relève dans ce qui ne se gâte pas* » (*1 Corinthiens* 15:42).
 

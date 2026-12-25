@@ -11,7 +11,7 @@
 
 ### L'arbre debout
 
-Un aveugle commence à voir : « *J'aperçois les hommes ; je les vois comme des* dendra, *et ils marchent* » (*Marc* 8:24). Un (*dendron* / δένδρον) est l'arbre, avec son tronc et sa taille. Les Grecs opposaient les *dendra*, qui portent des fruits, au bois de charpente.
+Un aveugle commence à voir : « *J'aperçois les hommes, car je les vois comme des* dendra, *marchant* » (*Marc* 8:24). Un (*dendron* / δένδρον) est un arbre. Les Grecs opposaient les *dendra*, qui portent des fruits, au bois de charpente.
 
 Une plante assez haute mérite aussi ce nom. La graine de moutarde, une fois poussée, « *devient un* dendron », et les oiseaux nichent dans ses branches (*Matthieu* 13:32).
 
@@ -19,7 +19,7 @@ Une plante assez haute mérite aussi ce nom. La graine de moutarde, une fois pou
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu : 18 emplois comparés, dont 14 pour (*ʿéts* / עֵץ | *dendron* / δένδρον). ==*ʿéts* est à la fois l'arbre, le bois et le bâton.== Le grec, lui, doit trancher : *ʿéts* ne devient *dendron* que six fois sur cent environ.
 
-La loi du siège parle des *ʿéts* vivants. On ne détruit pas ceux d'une ville assiégée, « *car c'est de lui que tu mangeras* » (*Deutéronome* 20:19).
+La loi du siège parle des *ʿéts* vivants. Devant une ville assiégée, on ne détruit pas celui qui nourrit, « *car c'est de lui que tu mangeras* » (*Deutéronome* 20:19).
 
 ### Jugé à ses fruits
 

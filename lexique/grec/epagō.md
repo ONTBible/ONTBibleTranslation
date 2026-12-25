@@ -12,7 +12,7 @@
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend surtout (*bōʾ* / בּוֹא | *epagō* / ἐπάγω), « venir », 45 fois sur 65. L'hébreu a une forme de ce verbe qui veut dire « faire venir ». C'est elle qu'on lit quand **YHWH** annonce : « *je fais venir un malheur sur ce lieu* » (*2 Chroniques* 34:24).
 
-==Le malheur a donc quelqu'un qui l'amène.== Au temps de [[Noaḥ]], **ʾĔlohīm** fait venir le **mabbūl** sur un monde d'impies (*2 Pierre* 2:5). Mais on peut aussi se l'attirer : de faux enseignants sont dits « epagontes *sur eux-mêmes une perte rapide* » (*2 Pierre* 2:1).
+Au temps de [[Noaḥ]], **ʾĔlohīm** fait venir le **mabbūl** sur un monde d'impies (*2 Pierre* 2:5). Mais on peut aussi se l'attirer : de faux enseignants sont dits « epagontes *sur eux-mêmes une perte rapide* » (*2 Pierre* 2:1).
 
 ## D'où nous le savons
 

@@ -15,7 +15,7 @@ Que les hommes prient « *en levant des mains* hosioi, *sans colère ni dispute
 
 La Septante, la traduction grecque de la Bible hébraïque, s'en sert surtout pour (*ḥāsīd* / חָסִיד | *hosios* / ὅσιος) : 8 fois sur 12 emplois comparés. Le *ḥāsīd* porte les mêmes lettres que le **ḥèsèd**, la fidélité envers celui à qui l'on est lié.
 
-[[Kefaʾ|Kéfāʾ]] cite [[Dawid|Dāwid]] : « *tu ne laisseras pas ton* hosios *voir la corruption* » (*Actes* 2:27). L'hébreu de *Psaumes* 16:10 dit « ton *ḥāsīd* ». Plus loin, « *les* hosia *de* [[Dawid|Dāwid]], *les sûrs* » (*Actes* 13:34) répondent, en *Ésaïe* 55:3, au pluriel de **ḥèsèd**.
+[[Kefaʾ|Kéfāʾ]] cite [[Dawid|Dāwid]] : « *tu ne laisseras pas ton* hosios *voir la corruption* » (*Actes* 2:27). L'hébreu de *Psaumes* 16:10 dit « ton *ḥāsīd* ». Ailleurs, à [[Antiokheia-de-Pisidia|Antiokheia de Pisidia]], c'est [[Shaʾul-de-Tarsos|Shāʾūl]] qui cite l'Écriture : « *les* hosia *de* [[Dawid|Dāwid]], *les sûrs* » (*Actes* 13:34). L'hébreu d'*Ésaïe* 55:3 a là le pluriel de **ḥèsèd**.
 
 Le mot se dit aussi du Seigneur : « *toi seul es* hosios » (*Apocalypse* 15:4).
 

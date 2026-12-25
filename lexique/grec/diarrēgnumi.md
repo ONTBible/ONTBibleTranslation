@@ -10,8 +10,6 @@
 
 ## Ce que le mot dit
 
-### Ce qui craque
-
 Les filets sont pleins à rompre : « *leurs filets* dierrēsseto » (*Luc* 5:6). Un homme lié de chaînes et d'entraves brise ses liens, et le *daimonion* le pousse au désert (*Luc* 8:29). Le verbe (*diarrēgnumi* / διαρρήγνυμι) dit ce qui se rompt de part en part.
 
 ### Le vêtement déchiré

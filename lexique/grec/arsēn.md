@@ -14,7 +14,7 @@ Le mâle, chez les hommes, les bêtes et jusque dans les plantes : (*arsēn* / �
 
 L'hébreu fait la même différence entre **ʾīsh** et (*zākhāř* / זָכָר | *arsēn* / ἄρσην). C'est ce dernier que la Septante, la traduction grecque de la Bible hébraïque, rend ainsi, 38 fois sur 48. Il vient dès le premier récit : « *mâle et femelle il les créa* » (*Genèse* 1:27).
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite cette ligne quand on l'interroge sur le renvoi d'une épouse (*Matthieu* 19:4). Et [[Shaʾul-de-Tarsos|Shāʾūl]] semble l'avoir dans l'oreille. Il écrit qu'il n'y a « *ni* Yəhūdī *ni Grec* », « *ni esclave ni homme libre* ». Puis la tournure change : « *il n'y a pas* arsen *et femelle* » (*Galates* 3:28).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite cette ligne quand on l'interroge sur le renvoi d'une épouse (*Matthieu* 19:4). Et [[Shaʾul-de-Tarsos|Shāʾūl]] semble l'avoir dans l'oreille. Il écrit qu'il n'y a « *ni* [[Ioudaioi|Yəhūdī]] *ni Grec* », « *ni esclave ni homme libre* ». Puis la tournure change : « *il n'y a pas* arsen *et femelle* » (*Galates* 3:28).
 
 Dans l'Apocalypse, l'enfant que le dragon guette est « *un fils, un* arsen » (*Apocalypse* 12:5).
 

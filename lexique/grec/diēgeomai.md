@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Des gens ont tout vu. À ceux qui arrivent, ils « diēgēsanto […] *comment c'était arrivé au* daimonizomenos, *et au sujet des porcs* » (*Marc* 5:16). Le verbe (*diēgeomai* / διηγέομαι) veut dire raconter en détail.
+Des gens ont tout vu. À ceux qui arrivent, ils « diēgēsanto […] *comment c'était arrivé au* daimonizomenō, *et au sujet des porcs* » (*Marc* 5:16). Le verbe (*diēgeomai* / διηγέομαι) veut dire raconter en détail.
 
-Dans la Septante, l'hébreu a le plus souvent *sāfař* (סָפַר), raconter ; on en relève vingt et un emplois sûrs. C'est ce que fait [[Yosef-fils-de-Yaʿaqov|Yōséf]] quand il dit son rêve à ses frères (*Genèse* 37:9).
+Dans la Septante, l'hébreu a le plus souvent *sāfař* (סָפַר), raconter : on en relève vingt et un emplois. C'est ce que fait [[Yosef-fils-de-Yaʿaqov|Yōséf]] quand il dit son rêve à ses frères (*Genèse* 37:9).
 
 Raconter peut remplacer suivre. Un homme délivré de ses *daimonia* veut rester avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui le renvoie : « *Retourne dans ta maison, et* diēgou *tout ce qu'a fait pour toi* **ʾĔlohīm** » (*Luc* 8:39).
 

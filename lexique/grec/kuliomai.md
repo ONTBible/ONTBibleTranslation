@@ -10,7 +10,7 @@
 
 Une boule roule, un serpent traîne ses anneaux, un homme se roule par terre : le grec a pour cela (*kuliomai* / κυλίομαι), « rouler sur soi-même ». Dans les vieux poèmes, on se roule au sol de chagrin.
 
-Un père amène son fils, qu'une **řūaḥ** tourmente. Dès qu'elle voit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], elle secoue le garçon, « *et, tombé sur la* **ʾèřèts**, *il* ekulieto *en écumant* » (*Marc* 9:20). La forme du verbe montre une action qui dure : il se roulait, encore et encore.
+Un père amène son fils, qu'une **řūaḥ** tourmente. Dès qu'elle voit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], elle secoue le garçon, « *et, tombé sur la* **ʾèřèts**, *il* ekulieto *en écumant* » (*Marc* 9:20). La forme du verbe montre une action qui dure.
 
 ## D'où nous le savons
 

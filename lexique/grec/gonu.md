@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un suppliant se jette à terre et saisit les jambes de celui qu'il implore. Les vieux textes grecs reviennent souvent à ce geste. Le genou, (*gonu* / γόνυ), y est aussi la place de la force : un homme fatigué ou blessé, ce sont ses genoux qui se défont.
+Un suppliant se jette à terre et saisit les genoux de celui qu'il implore. Les vieux textes grecs reviennent souvent à ce geste. Le genou, (*gonu* / γόνυ), y est aussi la place de la force : un homme fatigué ou blessé, ce sont ses genoux qui se défont.
 
 ### Poser les genoux
 

@@ -11,9 +11,9 @@
 
 Faire jurer quelqu'un, lui mettre un serment sur les épaules : c'est (*horkizō* / ὁρκίζω), tiré de *horkos*, le serment. De là vient un second emploi : sommer quelqu'un, au nom de plus grand que lui. Les Grecs le disent aussi d'un *daimōn* qu'on adjure. ==Celui au nom de qui l'on parle est nommé juste après le verbe==, sans « par ».
 
-Les deux emplois d'ici se répondent à l'envers. En *Marc* 5:7, un homme tenu par une **řūaḥ** impure crie à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Je te* horkizō *par* **ʾĔlohīm**, *ne me tourmente pas !* »
+Dans les deux emplois d'ici, les rôles sont inversés. En *Marc* 5:7, un homme tenu par une **řūaḥ** impure crie à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Je te* horkizō *par* **ʾĔlohīm**, *ne me tourmente pas !* »
 
-En *Actes* 19:13, des *Yəhūdīm* qui vont de lieu en lieu pour chasser les **řūaḥ** mauvaises entreprennent de prononcer son nom : « *Je vous* horkizō *par le* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *que* [[Shaʾul-de-Tarsos|Shāʾūl]] *proclame.* » La **řūaḥ** répond : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*, je le connais, et* [[Shaʾul-de-Tarsos|Shāʾūl]]*, je sais qui il est ; mais vous, qui êtes-vous ?* » (*Actes* 19:15).
+En *Actes* 19:13, des [[Ioudaioi|Yəhūdīm]] qui vont de lieu en lieu pour chasser les **řūaḥ** mauvaises entreprennent de prononcer son nom : « *Je vous* horkizō *par le* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *que* [[Shaʾul-de-Tarsos|Shāʾūl]] *proclame.* » Les sept fils d'un même homme faisaient cela. La **řūaḥ** mauvaise leur répond : « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*, je le connais, et* [[Shaʾul-de-Tarsos|Shāʾūl]]*, je sais qui il est ; mais vous, qui êtes-vous ?* » (*Actes* 19:15).
 
 ## D'où nous le savons
 

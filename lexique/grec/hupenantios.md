@@ -16,7 +16,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, douze emplois o
 
 La lettre aux Colossiens l'applique à un écrit. **ʾĔlohīm** a effacé « *le document écrit contre nous, avec ses décrets, qui nous était* hupenantion » (*Colossiens* 2:14). Cette fois, c'est un texte qui se tient en face.
 
-La lettre aux Hébreux revient aux personnes. Pour qui manque la cible volontairement, après avoir connu la vérité, il reste l'attente d'un jugement et « *l'ardeur d'un feu qui va dévorer les* hupenantioi » (*Hébreux* 10:27).
+La lettre aux Hébreux revient aux personnes. Si nous manquons la cible volontairement, après avoir reçu la connaissance de la vérité, il reste l'attente d'un jugement et « *l'ardeur d'un feu qui va dévorer les* hupenantious » (*Hébreux* 10:27).
 
 ## D'où nous le savons
 

@@ -13,7 +13,7 @@
 
 (*Hekatontarkhos* / ἑκατόνταρχος) est le même mot qu'*hekatontarkhēs*, le « chef de cent », avec une autre finale. LSJ renvoie simplement de l'un à l'autre. Matthieu passe d'ailleurs de l'un à l'autre dans un même récit : c'est un *hekatontarkhos* qui s'approche, et à l'*hekatontarkhēs* que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond à la fin (*Matthieu* 8:13).
 
-À [[Kefar-Naḥum|Kəfař-Naḥūm]], cet homme vient demander de l'aide pour un enfant, ou un serviteur : le grec *pais* dit les deux. Il ne veut pas déranger : « *dis seulement une parole, et mon* pais *sera guéri* » (*Matthieu* 8:8).
+À [[Kefar-Naḥum|Kəfař-Naḥūm]], cet homme vient demander de l'aide pour un enfant, ou un serviteur : le grec *pais* dit les deux. Il ne se dit pas digne de recevoir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sous son toit : « *dis seulement une parole, et mon* pais *sera guéri* » (*Matthieu* 8:8).
 
 Un autre garde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mis à mort. La terre tremble. L'*hekatontarkhos* et ses hommes ont très peur et disent : « *Vraiment, celui-ci était fils* d'**ʾĔlohīm** » (*Matthieu* 27:54).
 

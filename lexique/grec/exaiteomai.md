@@ -10,7 +10,7 @@ Un Grec emploie ce verbe pour exiger qu'on lui livre quelqu'un, un accusé ou un
 
 À table, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avertit [[Kefaʾ|Kéfāʾ]], qu'il appelle de son nom de Shimʿōn : « [[Kefaʾ|Shimʿōn]], [[Kefaʾ|Shimʿōn]], *voici,* **ha-sātān** *vous* exētēsato *pour vous passer au crible comme le blé* » (*Luc* 22:31). Le « vous » désigne tout le groupe. La phrase suivante dit « toi ».
 
-A-t-il seulement demandé, ou déjà obtenu ? Les traducteurs ont donné les deux.
+On peut comprendre qu'il a seulement demandé, ou qu'il a déjà obtenu : les traducteurs ont donné les deux.
 
 ## D'où nous le savons
 

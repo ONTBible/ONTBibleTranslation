@@ -11,7 +11,7 @@
 
 Une chose allait de travers, et quelqu'un l'a redressée. Le (*diorthōma* / διόρθωμα) est la correction obtenue, la réforme. Le mot vient de *diorthoō*, remettre droit.
 
-Un orateur l'emploie. Tertullos vient accuser [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur [[Felix|Fēlix]], et il ouvre son discours par des remerciements : par toi, dit-il, nous jouissons d'une grande paix, et « *des* diorthōmatōn *se font pour cette nation par ta prévoyance* » (*Actes* 24:2). Il ne dit pas lesquelles.
+Un orateur l'emploie. [[Tertullos]] vient accuser [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur [[Felix|Fēlix]], et il ouvre son discours par des remerciements : par toi, dit-il, nous jouissons d'une grande paix, et « *des* diorthōmatōn *se font pour cette nation par ta prévoyance* » (*Actes* 24:2). Il ne dit pas lesquelles.
 
 ## D'où nous le savons
 

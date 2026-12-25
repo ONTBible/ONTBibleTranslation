@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-C'est un cri hébreu écrit en lettres grecques : (*hōshīʿāh nāʾ* / הוֹשִׁיעָה נָּא | *hōsanna* / ὡσαννά), « délivre, je t'en prie ». Il se lit dans un psaume, adressé à **YHWH** (*Psaumes* 118:25). Le verset suivant dit : « *Béni celui qui vient au* **shém** *de* **YHWH** ».
+C'est un cri hébreu écrit en lettres grecques : (*hōshīʿāh nāʾ* / הוֹשִׁיעָה נָּא | *hōsanna* / ὡσαννά), « délivre, je t'en prie ». Il se lit dans un psaume, adressé à **YHWH** (*Psaumes* 118:25). Le verset suivant dit : « *Béni celui qui vient au* **shém** *de* **YHWH** ». Pour l'origine du cri, Abbott-Smith part d'une forme plus courte du même verbe.
 
-La foule reprend les deux à l'approche de [[Yerushalayim|Yəřūshālayim]] : « hōsanna ! *Béni celui qui vient au* **shém** *du Seigneur !* » (*Marc* 11:9). Le grec ne traduit pas le premier mot. Il le laisse sonner.
+La foule reprend les deux à l'approche de [[Yerushalayim|Yəřūshālayim]] : « hōsanna ! *Béni celui qui vient au* **shém** *de* **YHWH** ! » (*Marc* 11:9). Le grec ne traduit pas le premier mot. Il le laisse sonner.
 
-Dans *Matthieu*, on crie « hōsanna *au fils de* [[Dawid|Dāwid]] » (*Matthieu* 21:9). Après « délivre », ce « au » surprend un peu : on crie désormais le mot vers quelqu'un, en son honneur. ==L'appel au secours sonne comme une acclamation.== Dans le Temple, des enfants le crient encore, et les chefs des **kohănīm** s'indignent (*Matthieu* 21:15).
+Dans *Matthieu*, on crie « hōsanna *au fils de* [[Dawid|Dāwid]] » (*Matthieu* 21:9). Après « délivre », ce « au » surprend un peu : on dirait que le mot est crié vers quelqu'un, en son honneur. ==L'appel au secours sonne comme une acclamation.== Dans le Temple, des enfants le crient encore, et les chefs des **kohănīm** et les scribes s'indignent (*Matthieu* 21:15).
 
 ## D'où nous le savons
 

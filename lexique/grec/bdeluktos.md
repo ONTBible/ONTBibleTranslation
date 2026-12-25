@@ -11,7 +11,7 @@
 
 Devant certaines choses, on se détourne avec dégoût. L'adjectif (*bdeluktos* / βδελυκτός) dit cela de la chose ou de la personne : elle est répugnante. Il vient du même verbe que *bdelugma*, l'objet qui dégoûte.
 
-La lettre à [[Titos]] l'applique à des gens qui parlent bien : « *ils déclarent connaître* **ʾĔlohīm**, *mais par leurs œuvres ils le renient, étant* bdeluktoi *et rebelles* » (*Tite* 1:16). Le verset d'avant disait que, pour ceux qui sont souillés, rien n'est pur. Le dégoût tombe ici sur ==l'écart entre la bouche et les actes==.
+La lettre à [[Titos]] l'applique à des gens qui se réclament d'**ʾĔlohīm** : « *ils déclarent connaître* **ʾĔlohīm**, *mais par leurs œuvres ils le renient, étant* bdeluktoi *et rebelles, et inaptes à toute œuvre bonne* » (*Tite* 1:16). Le verset d'avant disait que, pour ceux qui sont souillés, rien n'est pur.
 
 ## D'où nous le savons
 

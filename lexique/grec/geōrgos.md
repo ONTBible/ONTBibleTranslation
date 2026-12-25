@@ -14,9 +14,9 @@ Un homme plante une vigne, l'entoure d'une clôture, creuse une cuve, bâtit une
 
 ### Il cultive, il ne possède pas toujours
 
-Le français hésite entre « laboureur » et « vigneron ». Le grec a un seul mot pour le champ, la vigne et le verger. Il peut aussi opposer le *geōrgos* au maître du domaine. C'est le ressort de la parabole : les *geōrgoi* voient venir le fils et se disent : « *Celui-ci est l'héritier. Venez, tuons-le et ayons son héritage* » (*Matthieu* 21:38). Ils veulent devenir propriétaires.
+Le français hésite entre « laboureur » et « vigneron ». Le mot grec vaut pour le champ, la vigne et le jardin. Il peut aussi opposer le *geōrgos* au maître du domaine. C'est le ressort de la parabole : les *geōrgoi* voient venir le fils et se disent : « *Celui-ci est l'héritier. Venez, tuons-le et ayons son héritage* » (*Matthieu* 21:38).
 
-Ailleurs, le titre revient à **ʾĔlohīm** lui-même : « *Moi, je suis la vigne, la vraie, et mon père est le* geōrgos », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 15:1). Il ne loue pas la vigne à d'autres : il la soigne.
+Ailleurs, le titre revient à **ʾĔlohīm** lui-même : « *Moi, je suis la vigne, la vraie, et mon père est le* geōrgos », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 15:1). Au verset suivant, ce *geōrgos* enlève les sarments sans fruit et nettoie les autres.
 
 ### Celui qui peine et qui attend
 

@@ -29,7 +29,7 @@ Il peut aussi amener une consigne : « hōste, *encouragez-vous les uns les aut
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 59 emplois comparés sur 82 rendent (*lə-* / לְ | *hōste* / ὥστε). Cette lettre se colle au verbe et montre vers quoi l'on va. L'hébreu la pose sans dire s'il s'agit d'un but ou d'un résultat.
 
-On le voit pour [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], tourmenté « lə-*tomber malade, à cause de* [[Tamar-fille-de-Dawid|Tāmāř]] *sa sœur* » (*2 Samuel* 13:2). Il ne cherche pas la maladie : son tourment l'y conduit.
+On le voit pour [[ʾAmnon-fils-de-Dawid|ʾAmnōn]], tourmenté « lə-*tomber malade, à cause de* [[Tamar-fille-de-Dawid|Tāmāř]] *sa sœur* » (*2 Samuel* 13:2). La maladie semble être ici l'effet du tourment, non son but.
 
 ## D'où nous le savons
 

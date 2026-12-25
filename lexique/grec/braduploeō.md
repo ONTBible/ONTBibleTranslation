@@ -11,7 +11,7 @@
 
 Le vent est contraire, et le bateau avance à peine. Le grec le dit en un seul verbe : (*braduploeō* / βραδυπλοέω), de *bradus*, « lent », et *plous*, la navigation. ==Naviguer lentement.==
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est à bord, sur un navire en route vers l'Italie. Celui qui raconte y est aussi : « *Pendant bien des jours, naviguant lentement et arrivant avec peine à la hauteur de Knidos, le vent ne nous laissant pas avancer, nous avons longé* [[Krete|Krētē]] *à l'abri* » (*Actes* 27:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] est à bord, sur un navire en route vers l'Italie. Celui qui raconte y est aussi : « *Pendant bien des jours, naviguant lentement et arrivant avec peine à la hauteur de [[Knidos]], le vent ne nous laissant pas avancer, nous avons longé* [[Krete|Krētē]] *à l'abri* » (*Actes* 27:7).
 
 ## D'où nous le savons
 

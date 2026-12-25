@@ -20,7 +20,7 @@ Une liste peut aussi changer d'allure avec lui. [[Shaʾul-de-Tarsos|Shāʾūl]] 
 
 ### Une buée
 
-Jacques parle à ceux qui font des projets pour l'an prochain : « *vous êtes une buée qui paraît pour peu de temps,* epeita *disparaît* » (*Jacques* 4:14).
+Jacques parle à ceux qui disent : nous irons dans telle ville, nous y passerons un an, nous ferons du commerce. Il leur répond : « *vous êtes une buée qui paraît pour peu de temps,* epeita *disparaît* » (*Jacques* 4:14).
 
 ## D'où nous le savons
 

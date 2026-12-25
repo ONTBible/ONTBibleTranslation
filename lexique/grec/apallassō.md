@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un homme marche vers le juge, avec son adversaire à côté de lui. « *En chemin, donne-toi de la peine pour être* apēllakhthai *de lui* », conseille [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 12:58). Au passif, (*apallassō* / ἀπαλλάσσω) veut dire ici ==être quitte== : l'affaire est réglée, l'autre ne vous tient plus. Les Grecs employaient ce verbe pour se défaire d'un créancier, et plus largement pour délivrer quelqu'un d'un mal.
+Deux adversaires sont en route vers le magistrat. « *En chemin, donne-toi de la peine pour être* apēllakhthai *de lui* », conseille [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Luc* 12:58). Au passif, (*apallassō* / ἀπαλλάσσω) veut dire ici ==être quitte== : l'affaire est réglée, l'autre ne vous tient plus. Les Grecs employaient ce verbe pour se défaire d'un créancier, et plus largement pour délivrer quelqu'un d'un mal.
 
 Une maladie peut s'en aller de la même façon. À [[Efesos]], on porte aux malades des linges qui ont touché la peau de [[Shaʾul-de-Tarsos|Shāʾūl]], et les maladies « apallassesthai *d'eux* », les quittent (*Actes* 19:12).
 

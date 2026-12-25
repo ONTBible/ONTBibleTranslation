@@ -10,9 +10,9 @@
 
 Il y a tant de monde qui va et vient autour des **shəlīḥīm** : « *et ils* n'eukairoun *même pas pour manger* » (*Marc* 6:31). Pas un moment à eux. Alors [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les emmène se reposer à l'écart. Le verbe (*eukaireō* / εὐκαιρέω), c'est avoir le temps, avoir un moment libre. On y entend *eu*, « bien », et *kairos*, le moment.
 
-À [[Athenai|Athēnai]], c'est l'inverse. On a du temps, et les gens de la ville « ēukairoun *pour rien d'autre que dire ou écouter quelque chose de plus nouveau* » (*Actes* 17:21). Le verbe veut dire ici consacrer son loisir à une chose.
+À [[Athenai|Athēnai]], c'est l'inverse. On a du temps, et les gens de la ville, comme les étrangers de passage, « ēukairoun *pour rien d'autre que dire ou écouter quelque chose de plus nouveau* » (*Actes* 17:21). Le verbe veut dire ici consacrer son loisir à une chose.
 
-Et quand [[Apollos|Apollōs]] ne veut pas venir tout de suite chez les Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] leur écrit : « *il viendra quand il* eukairēsē » (*1 Corinthiens* 16:12). Quand il le pourra, quand le moment sera bon.
+[[Apollos|Apollōs]] n'ira pas tout de suite chez les Corinthiens. [[Shaʾul-de-Tarsos|Shāʾūl]] leur écrit : « *il viendra quand il* eukairēsē » (*1 Corinthiens* 16:12). Quand il le pourra, quand le moment sera bon.
 
 ## D'où nous le savons
 

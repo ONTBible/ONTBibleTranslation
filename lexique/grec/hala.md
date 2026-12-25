@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une pincée blanche qui relève un plat : le sel. Le vieux nom grec est *hals*, et (*hala* / ἅλα) en est la forme quand il est l'objet du verbe. Le même nom, chez les poètes, désigne aussi la mer.
+Une pincée blanche qui relève un plat : le sel. Le vieux nom grec est *hals*, et (*hala* / ἅλα) en est la forme quand il est l'objet du verbe. Le même mot *hals* désigne aussi la mer.
 
 *Marc* 9:50 emploie les deux noms du sel dans un seul verset. Il commence par *halas*, la forme plus récente, puis il finit avec l'ancienne : « *ayez en vous-mêmes du* hala, *et soyez en paix les uns avec les autres* ».
 

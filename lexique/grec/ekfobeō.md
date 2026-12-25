@@ -8,7 +8,7 @@
 
 Faire peur à quelqu'un, et fort. (*ekfobeō* / ἐκφοβέω) est bâti sur *fobos*, la peur, avec un *ek* qui pousse le verbe jusqu'au bout.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une seule fois, à propos de son propre courrier. Il vient de parler de l'autorité que le Seigneur lui a donnée, pour bâtir et non pour abattre. Il se retient d'en dire davantage, « *pour ne pas avoir l'air de vous* ekfobein *par mes lettres* » (*2 Corinthiens* 10:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une seule fois, à propos de son propre courrier. Il vient de parler de l'autorité que le Seigneur lui a donnée, pour bâtir et non pour abattre. Même s'il s'en vantait davantage, il n'en aurait pas honte. Il ajoute : « *pour ne pas avoir l'air de vous* ekfobein *par mes lettres* » (*2 Corinthiens* 10:9).
 
 ## D'où nous le savons
 

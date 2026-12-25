@@ -11,7 +11,7 @@
 
 Un corps auquel il ne manque rien, où chaque partie fait son travail : c'est l'(*holoklēria* / ὁλοκληρία), l'intégrité. Le mot vient de *holoklēros*, « entier ».
 
-Il paraît une fois. À la porte du Temple, on déposait chaque jour un homme boiteux depuis le ventre de sa mère (*Actes* 3:2). Il marche, il saute. [[Kefaʾ|Kéfāʾ]] explique à la foule que la confiance « *lui a donné cette* holoklēria *devant vous tous* » (*Actes* 3:16). « Guérison » dirait qu'une maladie est partie. Ici, l'homme est ==complet==, et il ne l'avait jamais été.
+Il paraît une fois. À la porte du Temple, on déposait chaque jour un homme boiteux depuis le ventre de sa mère (*Actes* 3:2). Il marche, il saute. [[Kefaʾ|Kéfāʾ]] explique à la foule que la confiance « *lui a donné cette* holoklērian *devant vous tous* » (*Actes* 3:16). « Guérison » dirait qu'une maladie est partie. Ici, l'homme est ==complet==, et il ne l'avait jamais été.
 
 ## D'où nous le savons
 

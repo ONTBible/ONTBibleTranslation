@@ -10,9 +10,9 @@
 
 ### Prendre ce qui est tendu
 
-Un intendant dit à celui qui doit de l'huile : « Dexai *ton billet, assieds-toi vite et écris cinquante* » (*Luc* 16:6). Le verbe (*dekhomai* / δέχομαι) veut dire prendre, mais ==prendre ce que l'on vous présente==. Il faut deux personnes, ou deux mains. On le dit aussi d'un liquide que l'on recueille dans un vase.
+Un intendant dit à celui qui doit de l'huile : « Dexai *ton billet, assieds-toi vite et écris cinquante* » (*Luc* 16:6). Le verbe (*dekhomai* / δέχομαι) veut dire prendre, mais ==prendre ce que l'on vous présente==. On le dit aussi d'un liquide que l'on recueille dans un vase.
 
-Au Temple, [[Shimʿon-le-tsaddiq|Shimʿōn]] voit entrer les parents avec le petit enfant, « *et lui-même* edexato *l'enfant dans ses bras* » (*Luc* 2:28).
+Au Temple, [[Shimʿon-le-tsaddiq|Shimʿōn]] est là quand les parents font entrer le petit enfant, « *et lui-même le* edexato *dans ses bras* » (*Luc* 2:28).
 
 ### Ouvrir sa porte
 

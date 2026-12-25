@@ -11,7 +11,7 @@
 
 Deux mots se sont soudés : *dikaios*, « juste », et *krisis*, « jugement ». La (*dikaiokrisia* / δικαιοκρισία) est le jugement rendu comme il doit l'être.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle à quelqu'un qui juge les autres et fait comme eux. Cet homme amasse contre lui-même de la colère, « *au jour de la colère et du dévoilement de la* dikaiokrisia d'**ʾĔlohīm** » (*Romains* 2:5). La phrase continue : **ʾĔlohīm** « *rendra à chacun selon ses œuvres* » (*Romains* 2:6).
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle à quelqu'un qui juge les autres et fait comme eux. Cet homme amasse contre lui-même de la colère, « *au jour de la colère et du dévoilement de la* dikaiokrisias d'**ʾĔlohīm** » (*Romains* 2:5). La phrase continue : **ʾĔlohīm** « *rendra à chacun selon ses œuvres* » (*Romains* 2:6).
 
 ## D'où nous le savons
 

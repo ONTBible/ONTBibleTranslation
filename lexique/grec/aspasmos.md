@@ -16,7 +16,7 @@ On se rencontre, on se salue, on s'embrasse peut-être. L'(*aspasmos* / ἀσπ�
 
 ### Être salué sur la place
 
-Un salut peut aussi servir à se montrer. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en garde contre des scribes qui veulent « *se promener en longues robes et des* aspasmous *sur les places* » (*Marc* 12:38). ==Ils aiment le salut qu'on reçoit devant tout le monde.==
+Un salut peut aussi servir à se montrer. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en garde contre des scribes qui veulent « *se promener en robes et des* aspasmous *sur les places* » (*Marc* 12:38). ==Ils aiment le salut qu'on reçoit devant tout le monde.==
 
 ### Le salut de sa main
 

@@ -10,9 +10,9 @@
 
 La fin en *-ma* dit la chose visée, le contenu : le (*boulēma* / βούλημα) est ==ce que quelqu'un veut==, son intention. On l'a dit de l'intention d'un législateur, et des volontés laissées dans un testament.
 
-Trois emplois, trois volontés. La première est un projet qu'on arrête. Des soldats comptent tuer leurs prisonniers. Le centurion, « *voulant sauver* [[Shaʾul-de-Tarsos|Shāʾūl]], *les empêcha dans leur* boulēma » (*Actes* 27:43).
+Trois emplois, trois volontés. La première est un projet empêché. Des soldats comptent tuer leurs prisonniers. Le centurion, « *voulant sauver* [[Shaʾul-de-Tarsos|Shāʾūl]], *les détourna de leur* boulēma » (*Actes* 27:43).
 
-La deuxième est celle d'**ʾĔlohīm**. [[Shaʾul-de-Tarsos|Shāʾūl]] imagine l'objection d'un interlocuteur : « *Qui a résisté à son* boulēma ? » (*Romains* 9:19).
+La deuxième est celle d'**ʾĔlohīm**. [[Shaʾul-de-Tarsos|Shāʾūl]] imagine l'objection d'un interlocuteur : « *Car qui a résisté à son* boulēma ? » (*Romains* 9:19).
 
 La troisième est celle des **gōyim**. « *C'est assez du temps passé à accomplir le* boulēma *des* **gōyim** » (*1 Pierre* 4:3). Le verset d'avant lui oppose la volonté d'**ʾĔlohīm**, avec un mot voisin, *thelēma*.
 

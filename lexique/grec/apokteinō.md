@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-C'est le mot courant pour ôter la vie. (*apokteinō* / ἀποκτείνω) renforce un verbe plus ancien, *kteinō*, qui voulait déjà dire tuer. Les Grecs l'emploient pour le meurtrier, et aussi pour le juge qui condamne à mort, pour l'accusateur qui obtient cette mort, pour la loi elle-même. Une chose peut le faire : à [[Shiloaḥ|Shiloaḥ]], une tour tombe sur dix-huit personnes « *et les* apekteinen » (*Luc* 13:4).
+C'est le mot courant pour ôter la vie. (*apokteinō* / ἀποκτείνω) renforce un verbe plus simple, *kteinō*, qui voulait déjà dire tuer. Les Grecs l'emploient pour le meurtrier, et aussi pour le juge qui condamne à mort, pour l'accusateur qui obtient cette mort, pour la loi elle-même. Une chose peut le faire : à [[Shiloaḥ|Shiloaḥ]], une tour tombe sur dix-huit personnes « *et les* apekteinen » (*Luc* 13:4).
 
 ### Le verbe hébreu de Qayin
 
@@ -14,9 +14,9 @@ Dans la Septante, 102 des 151 emplois comparés rendent (*hāřag* / הָרַג 
 
 ### On cherche à le tuer
 
-Dans les récits sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le mot est d'abord un projet. Chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], on cherche « *encore plus à le* apokteinai » entre autres parce qu'il appelle **ʾĔlohīm** son propre père (*Jean* 5:18). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'annonce lui-même : il faut que le fils de l'homme souffre, soit rejeté, « *soit* apoktanthēnai*, et se relève le troisième jour* » (*Luc* 9:22).
+Dans les récits sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], le mot est d'abord un projet. Chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], on cherche « *encore plus à le* apokteinai » entre autres parce qu'il appelle **ʾĔlohīm** son propre père (*Jean* 5:18). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'annonce lui-même : il faut que le fils de l'homme souffre, soit rejeté, « *soit* apoktanthēnai*, et soit relevé le troisième jour* » (*Luc* 9:22).
 
-Un jour de *shabbāth*, il pose la question devant un homme à la main malade : est-il permis « *de sauver une* **nèfèsh** *ou de* apokteinai *?* » (*Marc* 3:4). Personne ne répond.
+Un jour de *shabbāth*, il pose la question devant un homme à la main desséchée : est-il permis « *de sauver une* **nèfèsh** *ou* d'apokteinai *?* » (*Marc* 3:4). Personne ne répond.
 
 [[Kefaʾ|Kéfāʾ]] dit plus tard au peuple : « *le prince de la vie, vous l'avez* apekteinate*, lui* qu'**ʾĔlohīm** *a relevé des morts* » (*Actes* 3:15).
 

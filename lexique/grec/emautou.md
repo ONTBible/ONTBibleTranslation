@@ -20,7 +20,7 @@ Seize des trente-sept emplois sont chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]
 
 ### Sept mille hommes gardés
 
-La lettre aux Romains rapporte la réponse d'**ʾĔlohīm** à [[ʾEliyyahu|ʾÉliyyāhū]] : « *Je me suis laissé, pour* emautō*, sept mille hommes* » (*Romains* 11:4). L'hébreu disait qu'il les laisserait « *en* [[Yisraʾel|Yisřāʾél]] » (*1 Rois* 19:18). Le grec de la lettre ajoute : pour moi-même.
+La lettre aux Romains rapporte la réponse d'**ʾĔlohīm** à [[ʾEliyyahu|ʾÉliyyāhū]] : « *J'ai laissé pour* emautō *sept mille hommes* » (*Romains* 11:4). L'hébreu disait qu'il les laisserait « *en* [[Yisraʾel|Yisřāʾél]] » (*1 Rois* 19:18). Le grec de la lettre ajoute : pour moi-même.
 
 ## D'où nous le savons
 

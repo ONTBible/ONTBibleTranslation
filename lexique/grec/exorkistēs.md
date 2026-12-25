@@ -11,7 +11,7 @@
 
 Celui qui fait jurer. (*exorkistēs* / ἐξορκιστής) vient d'*horkos*, le serment, par le verbe *exorkizō*, « adjurer ». On somme une **řūaḥ** mauvaise de s'en aller, comme on impose un serment. Notre mot « exorciste » en est la copie.
 
-À [[Efesos]], quelques-uns des *Yəhūdīm* « exorkistōn » qui vont de lieu en lieu essaient un **shém** nouveau sur ceux qui ont des **řūaḥ** mauvaises : « *Je vous adjure par le* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *que* [[Shaʾul-de-Tarsos|Shāʾūl]] *proclame* » (*Actes* 19:13). La **řūaḥ** répond qu'elle connaît l'un et l'autre, « *mais vous, qui êtes-vous ?* » (*Actes* 19:15).
+À [[Efesos]], quelques-uns des [[Ioudaioi|Yəhūdīm]] « exorkistōn » qui vont de lieu en lieu essaient de prononcer le **shém** du Seigneur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur ceux qui ont des **řūaḥ** mauvaises : « *Je vous adjure par le* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *que* [[Shaʾul-de-Tarsos|Shāʾūl]] *proclame* » (*Actes* 19:13). La **řūaḥ** répond qu'elle connaît l'un et l'autre, « *mais vous, qui êtes-vous ?* » (*Actes* 19:15).
 
 ## D'où nous le savons
 

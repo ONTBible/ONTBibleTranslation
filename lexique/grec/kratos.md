@@ -17,7 +17,7 @@ Un bras vigoureux, le fer bien trempé, une ville prise d'assaut : les Grecs y v
 
 ### Un mot pour acclamer
 
-Sur douze emplois, six se trouvent dans des acclamations. On y remet à **ʾĔlohīm**, ou à l'Agneau, ce qui lui revient : « *à lui honneur et* kratos *de l'âge ! Amen* » (*1 Timothée* 6:16). Il y voisine avec la **kāvōd** (*Apocalypse* 1:6).
+Sur douze emplois, six se trouvent dans des acclamations. Elles vont à **ʾĔlohīm**, et parfois à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *à lui honneur et* kratos *de l'âge ! Amen* » (*1 Timothée* 6:16). Il y voisine avec la **kāvōd** (*Apocalypse* 1:6).
 
 ### Une seule fois, un autre le tient
 

@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-Un homme plante une vigne, l'entoure d'une clôture, « *et y creusa une* lēnos » (*Matthieu* 21:33). La (*lēnos* / ληνός) est la cuve où l'on foule le raisin. En grec, c'est d'abord une forme : tout ce qui est creux comme une auge, l'abreuvoir du bétail, le pétrin, même le cercueil.
+Un homme plante une vigne, l'entoure d'une clôture, « *et y creusa une* lēnon » (*Matthieu* 21:33). La (*lēnos* / ληνός) est la cuve où l'on foule le raisin. En grec, c'est d'abord une forme : tout ce qui est creux comme une auge, l'abreuvoir du bétail, le pétrin, même le cercueil.
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que cinq emplois comparés. Quatre fois, l'hébreu a (*yèqèv* / יֶקֶב | *lēnos* / ληνός). C'est peu, mais c'est aussi le mot de la vigne d'*Ésaïe* 5:2, où le vigneron taille un *yèqèv*.
 
 ### La cuve foulée
 
-L'*Apocalypse* garde le geste et change ce qui coule. Un **malʾākh** vendange la vigne de la **ʾèřèts** et la jette dans la grande *lēnos* de la fureur d'**ʾĔlohīm**. « *Et la* lēnos *fut foulée hors de la ville, et du sang sortit de la* lēnos » (*Apocalypse* 14:20). Plus loin, un cavalier « *foule la* lēnos » lui-même (*Apocalypse* 19:15).
+L'*Apocalypse* garde le geste et change ce qui coule. Un **malʾākh** vendange la vigne de la **ʾèřèts** et la jette dans la grande *lēnos* de la fureur d'**ʾĔlohīm**. « *Et la* lēnos *fut foulée hors de la ville, et du sang sortit de la* lēnou » (*Apocalypse* 14:20). Plus loin, un cavalier « *foule la* lēnon » lui-même (*Apocalypse* 19:15).
 
 ## D'où nous le savons
 

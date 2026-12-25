@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Celui qui court après un renom creux est (*kenodoxos* / κενόδοξος). L'adjectif colle *kenos*, « vide », à *doxa*, le renom. En français, « vaniteux » garde la même image : il vient du latin *vanus*, « vide ».
+Celui qui court après un renom creux est (*kenodoxos* / κενόδοξος). L'adjectif colle *kenos*, « vide », à *doxa*, le renom.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] vient de demander aux Galates de marcher au pas de la **Řūaḥ**. Il continue : « *Ne devenons pas* kenodoxoi, *nous provoquant les uns les autres, nous enviant les uns les autres* » (*Galates* 5:26). Il dit « nous » et se met dans le nombre. Les deux gestes nommés ensuite se font à plusieurs : on provoque quelqu'un, on envie quelqu'un.
+[[Shaʾul-de-Tarsos|Shāʾūl]] vient d'inviter les Galates à marcher au pas de la **Řūaḥ**. Il continue : « *Ne devenons pas* kenodoxoi, *nous provoquant les uns les autres, nous enviant les uns les autres* » (*Galates* 5:26). Il dit « nous » et se met dans le nombre. Les deux gestes nommés ensuite se font à plusieurs : on provoque quelqu'un, on envie quelqu'un.
 
 ## D'où nous le savons
 

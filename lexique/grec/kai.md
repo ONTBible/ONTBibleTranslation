@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, a suivi ce pas. Plus
 
 ### « Et pourtant »
 
-L'hébreu et le grec laissent parfois au contexte le soin de dire le rapport. « *Le monde est venu à l'existence par lui,* kai *le monde ne l'a pas connu* » (*Jean* 1:10). Ce *kai*-là vaut « et pourtant ». De même quand [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dit à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *C'est moi qui ai besoin d'être immergé par toi,* kai *toi, tu viens à moi ?* » (*Matthieu* 3:14).
+Le grec laisse parfois au contexte le soin de dire le rapport. « *Le monde est venu à l'existence par lui,* kai *le monde ne l'a pas connu* » (*Jean* 1:10). Ce *kai*-là vaut « et pourtant ». De même quand [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] dit à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *C'est moi qui ai besoin d'être immergé par toi,* kai *toi, tu viens à moi ?* » (*Matthieu* 3:14).
 
 ### « Aussi », « même »
 
@@ -28,7 +28,7 @@ Placé devant un seul mot, *kai* cesse de relier. Il ajoute ou il souligne : si 
 
 Répété, il embrasse deux choses d'un coup. Les disciples, après la tempête, se demandent qui est cet homme, « *que* kai *le vent* kai *la mer lui obéissent* » (*Marc* 4:41) : et le vent, et la mer.
 
-Il peut ouvrir une question et lui donner du mordant. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de parler du chameau et du trou de l'aiguille. Les disciples sont stupéfaits : « Kai *qui peut être sauvé ?* » (*Marc* 10:26).
+Il peut ouvrir une question et y mettre de la surprise. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de parler du chameau et du trou de l'aiguille. Les disciples sont stupéfaits : « Kai *qui peut être sauvé ?* » (*Marc* 10:26).
 
 ## D'où nous le savons
 

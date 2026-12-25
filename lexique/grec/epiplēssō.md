@@ -10,7 +10,7 @@
 
 Il y a un coup dans ce verbe. *Plēssō*, c'est frapper, et (*epiplēssō* / ἐπιπλήσσω) se dit d'abord d'un vrai coup, donné par exemple avec un arc. Puis le coup est donné avec des mots : on reprend quelqu'un durement.
 
-La première lettre à [[Timoteos|Timotheos]] l'interdit envers un homme âgé : « *Un ancien, ne* l'epiplēxēs *pas, mais encourage-le comme un père* » (*1 Timothée* 5:1). Les plus jeunes seront traités comme des frères. La lettre ne demande pas de se taire : elle demande un autre ton.
+La première lettre à [[Timoteos|Timotheos]] l'interdit envers un homme âgé : « *Un ancien, ne* l'epiplēxēs *pas, mais encourage-le comme un père* » (*1 Timothée* 5:1). Les plus jeunes seront traités comme des frères. Le verset d'après continue : les femmes âgées comme des mères, les plus jeunes comme des sœurs.
 
 ## D'où nous le savons
 

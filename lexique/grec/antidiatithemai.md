@@ -10,7 +10,7 @@
 
 Se poser en face, prendre position contre : c'est (*antidiatithemai* / ἀντιδιατίθεμαι). Le verbe porte *anti*, « contre », devant un verbe qui dit « disposer ».
 
-L'esclave du Seigneur, dit la lettre à [[Timoteos|Timotheos]], ne doit pas se battre. Il doit être bienveillant envers tous et instruire « *avec douceur ceux qui* antidiatithemenous » (*2 Timothée* 2:25). Et l'on espère pour eux que **ʾĔlohīm** leur donne la *metanoia*, le changement de pensée.
+L'esclave du Seigneur, dit la lettre à [[Timoteos|Timotheos]], ne doit pas se battre. Il doit être bienveillant envers tous et instruire « *avec douceur les* antidiatithemenous », ceux qui s'opposent (*2 Timothée* 2:25). Et l'on espère pour eux que **ʾĔlohīm** leur donne la *metanoia*, le changement de pensée.
 
 ## D'où nous le savons
 

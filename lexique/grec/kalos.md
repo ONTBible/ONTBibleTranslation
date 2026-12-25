@@ -10,15 +10,15 @@
 
 ### Beau à voir
 
-À Athènes, on écrivait sur les murs le nom de quelqu'un, suivi d'un mot : (*kalos* / καλός), « beau ». Le mot se disait d'un visage, d'un manteau, d'un bouclier, d'une ville.
+À [[Athenai|Athēnai]], on écrivait sur les murs le nom de quelqu'un, suivi d'un mot : (*kalos* / καλός), « beau ». Le mot se disait d'un visage, d'un manteau, d'un bouclier, d'une ville.
 
 Cet emploi se retrouve devant le Temple, quand certains font remarquer qu'il est orné « *de* kalois *pierres et d'offrandes* » (*Luc* 21:5).
 
 ### Beau à l'usage
 
-Ailleurs, la beauté tient à ce que la chose fait bien son office. Des pêcheurs tirent un filet sur le rivage, s'assoient et trient : « *ils ramassèrent les* kala *dans des récipients, et les pourris, ils les jetèrent dehors* » (*Matthieu* 13:48). Un poisson *kalos* est un poisson bon à garder.
+Ailleurs, la beauté tient à ce que la chose fait bien son office. Dans une parabole, des hommes tirent un filet plein sur le rivage, s'assoient et trient : « *ils ramassèrent les* kala *dans des récipients, et les pourris, ils les jetèrent dehors* » (*Matthieu* 13:48). Un poisson *kalos* est un poisson bon à garder.
 
-Il en va de même de la terre où le grain donne trente, soixante et cent (*Marc* 4:8), et du vin qu'un marié a gardé pour la fin (*Jean* 2:10). Le grec disait déjà cela d'un port sûr ou d'une monnaie d'argent qui n'est pas fausse.
+Il en va de même de la terre où le grain donne trente, soixante et cent (*Marc* 4:8), et du vin qu'un marié a gardé pour la fin (*Jean* 2:10). Le grec disait déjà cela d'un bon port ou d'une monnaie d'argent qui n'est pas fausse.
 
 ### Le mot du premier jour
 

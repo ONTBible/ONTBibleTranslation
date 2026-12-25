@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une fleur des champs, le matin. Puis « *le soleil s'est levé avec la chaleur brûlante, et il a desséché l'herbe ; sa fleur est tombée, et* l'euprepeia *de son visage a péri* » (*Jacques* 1:11). La lettre parle du riche, qui se fanera de même.
+Une fleur dans l'herbe. « *Le soleil s'est levé avec la chaleur brûlante, et il a desséché l'herbe ; sa fleur est tombée, et* l'euprepeia *de son visage a péri* » (*Jacques* 1:11). La lettre parle du riche, qui se fanera de même.
 
 L'(*euprepeia* / εὐπρέπεια) est la belle apparence, celle qui sied : *eu*, « bien », et *prepō*, « convenir ». Le grec l'emploie pour la prestance, la dignité, la majesté. Il connaît aussi ==la belle apparence qui trompe==, celle d'un argument ou d'un prétexte. Dans ce verset, rien ne dit que la beauté soit fausse.
 

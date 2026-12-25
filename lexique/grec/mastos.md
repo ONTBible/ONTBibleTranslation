@@ -10,9 +10,9 @@
 
 Une femme élève la voix dans la foule : « *Heureux le ventre qui t'a porté, et les* mastoi *que tu as tétés !* » (*Luc* 11:27). Le (*mastos* / μαστός) est le sein. Le grec le dit de la femme et de l'homme, et même d'une colline ronde.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie le plus souvent pour (*shad* / שַׁד | *mastos* / μαστός), le sein : 7 cas comparés sur 12. Quatre fois, dans le Cantique, l'hébreu porte *dōd*, « l'amour ». Le grec a mis des seins là où l'hébreu parlait de caresses ou de tendresse.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie le plus souvent pour (*shad* / שַׁד | *mastos* / μαστός), le sein : 7 cas comparés sur 12. Quatre fois, l'hébreu porte *dōd*, « l'amour », ainsi dans le Cantique (*Cantique* 1:2). Le grec a lu des seins là où nous lisons l'amour.
 
-Sur le chemin de la croix, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] retourne la parole de la femme. Des jours viennent où l'on dira heureux « *les* mastoi *qui n'ont pas nourri* » (*Luc* 23:29).
+Sur le chemin de la croix, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce l'inverse aux femmes de [[Yerushalayim|Yəřūshālayim]]. Des jours viennent où l'on dira heureux « *les* mastoi *qui n'ont pas nourri* » (*Luc* 23:29).
 
 Dans l'Apocalypse, un être semblable à un fils d'homme porte une ceinture d'or « *à la hauteur des* mastois » (*Apocalypse* 1:13). Là, c'est la poitrine.
 

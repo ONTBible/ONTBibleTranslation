@@ -14,7 +14,7 @@ Un invité s'excuse : « *J'ai* egēma *une femme, et à cause de cela je ne pe
 
 ### Elle aussi
 
-Dans le grec plus tardif, cette frontière s'efface. *Marc* dit de la femme, avec la forme de l'homme : si elle renvoie son mari « *et en* gamēsē *un autre* » (*Marc* 10:12). [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le même verbe pour la jeune fille (*1 Corinthiens* 7:28).
+Dans le grec plus tardif, cette frontière s'efface. *Marc* dit de la femme, avec la forme de l'homme : « *si elle, ayant renvoyé son mari, en* gamēsē *un autre* […] » (*Marc* 10:12). [[Shaʾul-de-Tarsos|Shāʾūl]] emploie le même verbe pour la jeune fille (*1 Corinthiens* 7:28).
 
 ### Pour et contre
 

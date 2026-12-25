@@ -6,9 +6,9 @@
 
 ## Ce que le mot dit
 
-Un feu prend. (*ekkaiomai* / ἐκκαίομαι), c'est s'allumer, s'embraser, de *kaiō*, « brûler ». Les Grecs le disaient du bois, de la soif qui dessèche, de la colère et de la curiosité.
+Un feu prend. (*ekkaiomai* / ἐκκαίομαι), c'est s'allumer, s'embraser, de *kaiō*, « brûler ». Les Grecs le disaient d'un feu qu'on allume, du soleil qui brûle, de la soif qui dessèche, de la colère et de la curiosité.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une fois, pour le désir. Il parle d'hommes qui ont laissé l'union avec la femme et « exekauthēsan *dans leur désir les uns pour les autres* » (*Romains* 1:27). La forme du verbe est celle de ce qu'on subit : on est pris par le feu.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie une fois, pour le désir. Il parle d'hommes qui ont laissé le rapport naturel avec la femme et « exekauthēsan *dans leur désir les uns pour les autres* » (*Romains* 1:27). La forme du verbe est celle de ce qu'on subit : on est pris par le feu.
 
 ## D'où nous le savons
 

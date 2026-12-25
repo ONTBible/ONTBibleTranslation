@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Le navire se brise. Les uns nagent, les autres s'accrochent à des planches. « *Et c'est ainsi que tous furent* diasōthēnai *jusqu'à terre* » (*Actes* 27:44). Le verbe *sōzō* veut dire sauver, délivrer. Avec *dia*, « à travers », (*diasōzō* / διασῴζω) dit que ==l'on sort vivant de l'autre côté==. Cinq de ses huit emplois sont dans les *Actes*, et tous touchent [[Shaʾul-de-Tarsos|Shāʾūl]] : on le conduit sous escorte jusqu'à [[Felix|Fēlix]], puis on réchappe de la mer.
+Le navire se brise. Les uns nagent, les autres s'accrochent à des planches. « *Et ainsi, il arriva à tous de* diasōthēnai *jusqu'à terre* » (*Actes* 27:44). Le verbe *sōzō* veut dire sauver, délivrer. Avec *dia*, « à travers », (*diasōzō* / διασῴζω) dit que ==l'on sort vivant de l'autre côté==. Cinq de ses huit emplois sont dans les *Actes*, et tous touchent [[Shaʾul-de-Tarsos|Shāʾūl]] : on le conduit sous escorte jusqu'à [[Felix|Fēlix]], puis on réchappe de la mer.
 
 On traverse aussi une maladie. Ceux qui touchent la frange du vêtement de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont guéris (*Matthieu* 14:36).
 

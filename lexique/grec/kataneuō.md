@@ -8,7 +8,7 @@
 
 La tête s'incline, et l'autre a compris. (*kataneuō* / κατανεύω), c'est faire un signe de tête. Chez les Grecs, ce signe vers le bas dit d'abord oui : on accorde, on promet.
 
-Dans le Nouveau Testament, il sert à appeler. Les filets se déchirent, tant il y a de poissons. Les pêcheurs « kateneusan *à leurs associés, dans l'autre bateau, de venir les aider* » (*Luc* 5:7). Ils viennent, et les deux bateaux sont si pleins qu'ils s'enfoncent. Le verset ne dit pas pourquoi un signe plutôt qu'un cri.
+Dans le Nouveau Testament, il sert à appeler. Les filets se déchirent, tant il y a de poissons. Les pêcheurs « kateneusan *à leurs associés, dans l'autre bateau, de venir les aider* » (*Luc* 5:7). Ils viennent, et les deux bateaux sont si pleins qu'ils s'enfoncent.
 
 ## D'où nous le savons
 

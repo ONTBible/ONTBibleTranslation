@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Dans une cité grecque, il y a ceux qui tiennent une charge, et il y a les autres. Un magistrat, un général, un orateur d'un côté ; en face, l'(*idiōtēs* / ἰδιώτης), le simple particulier. Le mot vient d'*idios*, « à soi ». Il désigne aussi celui qui n'est pas du métier : devant le médecin, l'*idiōtēs* est l'homme qui n'a pas étudié la médecine. « Idiot » en descend, mais l'insulte n'y est pas encore.
+Dans une cité grecque, il y a ceux qui tiennent une charge, et il y a les autres. Un magistrat, un général, un orateur d'un côté ; en face, l'(*idiōtēs* / ἰδιώτης), le simple particulier. Le mot vient d'*idios*, « à soi ». Il désigne aussi celui qui n'est pas du métier : devant le médecin, l'*idiōtēs* est l'homme qui n'a pas étudié la médecine.
 
 Les chefs de [[Yerushalayim|Yəřūshālayim]] entendent [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] parler avec assurance. Ils s'étonnent, car ils ont compris « *que ce sont des hommes sans lettres et des* idiōtai » (*Actes* 4:13).
 

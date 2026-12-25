@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Quelqu'un te réquisitionne pour marcher avec lui, et il fixe la distance : un (*milion* / μίλιον). C'est le mille romain, un peu plus de 1 500 mètres. Le mot lui-même vient du latin.
+Quelqu'un te réquisitionne pour marcher avec lui, et il fixe la distance : un (*milion* / μίλιον). C'est le mille romain, environ un kilomètre et demi. Le mot lui-même vient du latin.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne : « *Et qui te réquisitionnera pour un* milion, *va avec lui deux* » (*Matthieu* 5:41). Juste avant, il parlait de celui à qui l'on veut prendre sa tunique, et qui laisse aussi son manteau.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne : « *Et qui te réquisitionnera pour un* milion, *va avec lui deux* » (*Matthieu* 5:41). Juste avant, il disait : à celui qui veut prendre ta tunique, laisse aussi le manteau.
 
 Le verset ne nomme pas celui qui réquisitionne. Il compte : un mille est exigé, le second ne l'est pas.
 

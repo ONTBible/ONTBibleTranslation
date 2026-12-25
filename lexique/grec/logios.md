@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un homme arrive à [[Efesos]] : « *Un* Yəhūdī *du nom d'*[[Apollos|Apollōs]], […] *homme* logios, […] *puissant dans les Écritures* » (*Actes* 18:24).
+Un homme arrive à [[Efesos]] : « *un* [[Ioudaioi|Yəhūdī]] *du nom* d'[[Apollos|Apollōs]], […] *homme* logios, […] *puissant dans les Écritures* » (*Actes* 18:24).
 
 Que sait-il faire, cet homme (*logios* / λόγιος) ? Le grec ancien emploie le mot pour celui qui connaît les récits et les livres, le savant. Plus tard, il désigne aussi celui qui parle bien. Les deux portraits conviennent ici : [[Apollos|Apollōs]] connaît les Écritures, et la suite le montre qui parle et enseigne. « Éloquent » ou « savant » : ==chaque traduction ne garde qu'une moitié.==
 

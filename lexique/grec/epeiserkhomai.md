@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-Un filet tendu, puis refermé : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend l'image de ce piège pour un jour qui arrive d'un coup, quand les **lév** sont alourdis par l'ivresse et les soucis de la vie. « *Comme un filet. Car il* epeiseleusetai *sur tous ceux qui sont assis sur la face de toute la* **ʾèřèts** » (*Luc* 21:35).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] met en garde ceux qui l'écoutent : que leurs **lév** ne s'alourdissent pas dans l'ivresse et les soucis de la vie, et que « ce jour-là » ne tombe pas sur eux d'un coup, « *comme un filet. Car il* epeiseleusetai *sur tous ceux qui sont assis sur la face de toute la* **ʾèřèts** » (*Luc* 21:35).
 
 (*epeiserkhomai* / ἐπεισέρχομαι) dit que l'on entre, et que l'on entre sur quelqu'un. Les Grecs l'emploient pour celui qui fait irruption et attaque, mais aussi pour la nouvelle épouse du père, qui entre dans une famille déjà formée.
 

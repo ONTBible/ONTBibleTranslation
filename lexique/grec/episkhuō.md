@@ -12,7 +12,7 @@
 
 [[Pilatos]] vient de dire qu'il ne trouve rien de coupable en cet homme. En face, on ne recule pas : « *Mais eux* episkhuon, *disant : Il agite le peuple* » (*Luc* 23:5). Le verbe est au passé qui dure : ils continuent.
 
-*Iskhus*, c'est la force. Le verbe (*episkhuō* / ἐπισχύω) veut dire rendre fort, ou devenir plus fort. Ici, la force est dans l'insistance. Aucune preuve n'est ajoutée ; l'accusation s'élargit seulement à tout le pays, depuis le [[Galil|Gālīl]] « *jusqu'ici* ».
+*Iskhus*, c'est la force. Le verbe (*episkhuō* / ἐπισχύω) veut dire rendre fort, ou devenir plus fort. Ici, la force est dans l'insistance. Ils ajoutent qu'il enseigne dans toute la [[Yehudah|Yəhūdāh]], depuis le [[Galil|Gālīl]] « *jusqu'ici* ».
 
 ## D'où nous le savons
 

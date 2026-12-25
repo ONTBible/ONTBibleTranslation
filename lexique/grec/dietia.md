@@ -8,9 +8,9 @@
 
 Deux ans, comptés comme une seule durée : c'est une (*dietia* / διετία). Le français n'a pas de nom courant pour cela. Il faudrait dire « un espace de deux ans ».
 
-Le mot vient deux fois dans les *Actes*, et les deux fois [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier. La première, il attend une décision qui ne vient pas. « *Une* dietia *s'étant accomplie,* [[Felix|Fēlix]] *reçut pour successeur* [[Festos|Porkios Fēstos]] » (*Actes* 24:27). Le gouverneur s'en va, et il laisse le prisonnier dans ses liens.
+Le mot vient deux fois dans les *Actes*, et les deux fois [[Shaʾul-de-Tarsos|Shāʾūl]] est prisonnier. La première, il attend une décision qui ne vient pas. « *Une* dietias *s'étant accomplie,* [[Felix|Fēlix]] *reçut pour successeur* [[Festos|Porkios Fēstos]] » (*Actes* 24:27). Le gouverneur s'en va, et il laisse le prisonnier dans ses liens.
 
-La seconde, il est à [[Rome|Rōmē]], sous la garde d'un soldat. « *Il demeura une* dietia *entière dans un logement qu'il louait, et il accueillait tous ceux qui entraient chez lui* » (*Actes* 28:30). Le livre se termine avec cette phrase, sans dire ce qui vint après ces deux ans.
+La seconde, il est à [[Rome|Rōmē]], sous la garde d'un soldat. « *Il demeura une* dietian *entière dans un logement qu'il louait, et il accueillait tous ceux qui entraient chez lui* » (*Actes* 28:30). Le livre se termine avec cette phrase, sans dire ce qui vint après ces deux ans.
 
 ## D'où nous le savons
 

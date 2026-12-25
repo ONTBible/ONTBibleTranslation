@@ -12,7 +12,7 @@
 
 ==Ce redoublement est dans l'hébreu== : *ḥălomōth yaḥălomūn*, « ils rêveront des rêves » (*Joël* 3:1 (2:28)). L'hébreu met le nom à côté de son verbe, et le grec l'a suivi.
 
-Le second emploi est sombre. La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] vise des gens qui, « enupniazomenoi, *souillent la* **bāsāř** » et rejettent l'autorité (*Jude* 1:8). Ont-ils des songes dont ils se réclament, ou vivent-ils comme des dormeurs, hors du réel ? Le mot permet les deux.
+Le second emploi est sombre. La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] vise des gens qui, « enupniazomenoi, *souillent la* **bāsāř** » et rejettent l'autorité (*Jude* 1:8). Ont-ils des songes dont ils se réclament, ou vivent-ils comme des dormeurs ? Le mot permet les deux.
 
 ## D'où nous le savons
 

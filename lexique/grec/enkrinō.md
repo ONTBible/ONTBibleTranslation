@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-On examine un athlète avant les jeux, puis on l'inscrit parmi les concurrents. Le grec dit alors (*enkrinō* / ἐγκρίνω) : juger quelqu'un digne d'entrer dans le groupe, l'admettre au nombre des autres. Il est fait de *en*, « dans », et de *krinō*, « juger, trier ».
+Un athlète est retenu, on l'admet parmi les concurrents. Le grec dit alors (*enkrinō* / ἐγκρίνω) : juger quelqu'un digne d'entrer dans le groupe, l'admettre au nombre des autres. Il est fait de *en*, « dans », et de *krinō*, « juger, trier ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert avec ironie, et joue sur deux verbes qui se ressemblent : « *Nous n'osons pas nous* enkrinai *ni nous* sunkrinai *à certains de ceux qui se recommandent eux-mêmes* » (*2 Corinthiens* 10:12). Le second veut dire « comparer ». Le premier demanderait d'entrer dans leur cercle.
+[[Shaʾul-de-Tarsos|Shāʾūl]] met côte à côte deux verbes qui se ressemblent : « *Car nous n'osons pas nous* enkrinai *ni nous* sunkrinai *à certains de ceux qui se recommandent eux-mêmes* » (*2 Corinthiens* 10:12). Le second veut dire « comparer ». Le premier demanderait d'entrer dans leur cercle.
 
 ## D'où nous le savons
 

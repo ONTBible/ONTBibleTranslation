@@ -15,7 +15,7 @@ Les vêtements de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] deviennent d'un blanc écla
 
 ### Tel, tel
 
-Le grec aime le mettre en balance avec *toioutos*, « tel ». [[Shaʾul-de-Tarsos|Shāʾūl]] bâtit ainsi deux phrases aux Corinthiens. Certains le trouvent fort de loin et faible de près ; il répond : « hoioi *nous sommes en parole, par lettres, étant absents, tels aussi, étant présents, en acte* » (*2 Corinthiens* 10:11).
+Deux fois, en écrivant aux Corinthiens, [[Shaʾul-de-Tarsos|Shāʾūl]] le met en balance avec *toioutos*, « tel ». On dit ses lettres fortes et sa présence faible ; il répond : « hoioi *nous sommes en parole, par lettres, étant absents, tels aussi, étant présents, en acte* » (*2 Corinthiens* 10:11).
 
 Il parle de même de deux hommes, celui de la poussière et celui des **shāmayim** : « hoios *est celui de poussière, tels aussi ceux de poussière* » (*1 Corinthiens* 15:48).
 

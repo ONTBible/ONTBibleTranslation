@@ -16,13 +16,13 @@ Ce n'est donc pas s'excuser. Celui qui s'excuse admet sa faute. Celui qui plaide
 
 ### Devant qui
 
-Le livre des Actes a six des dix emplois. À [[Efesos]], devant une foule, [[Alexandros-que-la-foule-d-Efesos-fait-taire|Alexandros]] fait signe de la main et veut plaider. La foule reconnaît un *Yəhūdī* et crie pendant deux heures environ (*Actes* 19:33-34).
+Le livre des Actes a six des dix emplois. À [[Efesos]], devant une foule, [[Alexandros-que-la-foule-d-Efesos-fait-taire|Alexandros]] fait signe de la main et veut plaider. La foule reconnaît un [[Ioudaioi|Yəhūdī]] et crie pendant deux heures environ (*Actes* 19:33-34).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prévient ses disciples qu'on les mènera devant les autorités : « *ne vous inquiétez pas de savoir comment ou quoi* apologēsēsthe » (*Luc* 12:11).
 
 ### Un procès au-dedans
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] déplace la scène à l'intérieur de l'homme. Il parle de gens des **gōyim** dont les pensées « *accusent, ou même* apologoumenōn » (*Romains* 2:15). Accusation et défense siègent dans la même personne.
+[[Shaʾul-de-Tarsos|Shāʾūl]] déplace la scène à l'intérieur de l'homme. Il parle de **gōyim** dont les pensées « *accusent, ou même* apologoumenōn » (*Romains* 2:15). Accusation et défense siègent dans la même personne.
 
 Et il refuse ce rôle devant les Corinthiens : « *Depuis longtemps vous pensez que nous* apologoumetha *devant vous ? C'est en face* d'**ʾĔlohīm**, *dans l'Oint, que nous parlons* » (*2 Corinthiens* 12:19).
 

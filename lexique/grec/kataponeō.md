@@ -10,7 +10,7 @@ Un homme est à bout, usé par ce qu'on lui fait subir. *Ponos*, c'est la peine,
 
 Le verbe paraît ici deux fois, toujours du côté de celui qui subit. [[Mosheh|Moshèh]] voit un de ses frères maltraité. Il prend sa défense et « *fit justice à celui qui était* kataponoumenō, *en frappant le* [[Mitsri|Mitsřī]] » (*Actes* 7:24).
 
-L'autre est [[Lot|Lōt]], un **tsaddīq**, « kataponoumenon *par la conduite débauchée de gens sans règle* » (*2 Pierre* 2:7). Personne ne le frappe dans cette phrase. Le verset suivant explique son usure : jour après jour, il voyait et il entendait.
+L'autre est [[Lot|Lōt]], un **tsaddīq**, « kataponoumenon *par la conduite débauchée de gens sans règle* » (*2 Pierre* 2:7). Le verset suivant explique son usure : jour après jour, il voyait et il entendait.
 
 ## D'où nous le savons
 

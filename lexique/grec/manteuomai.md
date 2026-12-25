@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-À [[Filippoi]], une jeune esclave rapporte beaucoup d'argent à ses maîtres « *en* manteuomenē » (*Actes* 16:16). Elle a une **řūaḥ** que le texte appelle *puthōn*, et elle dit l'avenir contre paiement.
+À [[Filippoi]], [[La-servante-qui-devine-à-Filippoi|une servante]] a une **řūaḥ** que le texte appelle *puthōn*. Elle rapporte un gros gain à ses maîtres « manteuomenē », en devinant (*Actes* 16:16).
 
 Le verbe (*manteuomai* / μαντεύομαι) vient de *mantis*, le devin. Chez les Grecs, il se dit de celui qui prédit, de celui qui interroge un oracle, et même du chien qui flaire un pain. C'est aussi pressentir sans savoir.
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour la divination que la *Tōřāh* défend (*Deutéronome* 18:10). Elle ne le dit jamais d'un **nāvīʾ** de **YHWH**. Les *Actes* font le même choix de mot pour l'esclave.
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour la divination que la *Tōřāh* défend (*Deutéronome* 18:10). Elle ne le dit jamais d'un **nāvīʾ** de **YHWH**. Les *Actes* suivent cet usage.
 
 ## D'où nous le savons
 

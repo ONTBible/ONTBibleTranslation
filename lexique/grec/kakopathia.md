@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Les ingénieurs grecs employaient ce mot pour l'effort que subit une pièce de machine. Une plante en souffre aussi, et un homme bien sûr. La (*kakopathia* / κακοπαθία) est la peine endurée, l'épreuve. Plus tard, elle a pris un sens plus actif : ==le labeur où l'on persévère==.
+Les ingénieurs grecs employaient ce mot pour l'effort que subit une pièce de machine. Ils le disaient aussi d'une plante qui souffre. Chez un homme, la (*kakopathia* / κακοπαθία) est la peine endurée, l'épreuve. Elle peut aussi être plus active : ==le labeur où l'on persévère==.
 
 *Jacques* cherche un modèle à donner. « *Prenez pour exemple, frères, de la* kakopathia *et de la patience, les* **nəvīʾīm** *qui ont parlé au* **shém** *du Seigneur* » (*Jacques* 5:10). Les deux sens conviennent : ce qu'ils ont subi, et la façon dont ils ont tenu.
 

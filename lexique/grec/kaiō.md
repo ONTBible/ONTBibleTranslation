@@ -8,11 +8,11 @@
 
 ### Allumer
 
-« *On ne* kaiousin *pas une lampe pour la poser sous le boisseau* » (*Matthieu* 5:15). Le verbe (*kaiō* / καίω), c'est mettre le feu à quelque chose, et c'est aussi brûler. Une lampe qu'on vient d'allumer et une lampe qui brûle ont le même verbe : « *Que vos reins soient ceints, et vos lampes* kaiomenoi » (*Luc* 12:35).
+« *On ne* kaiousin *pas une lampe et on ne la pose pas sous le boisseau* » (*Matthieu* 5:15). Le verbe (*kaiō* / καίω), c'est mettre le feu à quelque chose, et c'est aussi brûler. Une lampe qu'on vient d'allumer et une lampe qui brûle ont le même verbe : « *Que vos reins soient ceints, et vos lampes* kaiomenoi » (*Luc* 12:35).
 
 ### Consumer
 
-Le feu qui éclaire peut aussi détruire. Les sarments desséchés, « *on les ramasse, on les jette au feu, et cela* kaietai » (*Jean* 15:6).
+Le feu qui éclaire peut aussi détruire. Les sarments desséchés, « *on les ramasse, on les jette au feu, et ça* kaietai » (*Jean* 15:6).
 
 Les Grecs étendaient le verbe au soleil, à la fièvre, au désir. Ils le disaient même du ==grand froid== : la neige « brûle » le museau des chiens.
 

@@ -11,7 +11,7 @@
 
 ### Le côté qu'on voit
 
-Une coupe a deux faces, et l'on peut n'en laver qu'une. « *Maintenant, vous, les* Pəřūshīm, *vous purifiez l'*exōthen *de la coupe et du plat* » (*Luc* 11:39), dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à l'homme qui l'a invité. Il ajoute aussitôt : « *Celui qui a fait l'*exōthen *n'a-t-il pas fait aussi le dedans ?* » (*Luc* 11:40).
+Une coupe a deux faces, et l'on peut n'en laver qu'une. « *Maintenant, vous, les* [[Farisaioi|Pəřūshīm]], *vous purifiez l'*exōthen *de la coupe et du plat* » (*Luc* 11:39), dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à l'homme qui l'a invité. Il ajoute aussitôt : « *Celui qui a fait l'*exōthen *n'a-t-il pas fait aussi le dedans ?* » (*Luc* 11:40).
 
 (*exōthen* / ἔξωθεν) vient d'*exō*, « dehors », avec une finale qui marque le point de départ : « du dehors ». Plus souvent, il dit simplement « à l'extérieur ».
 
@@ -19,7 +19,7 @@ Une coupe a deux faces, et l'on peut n'en laver qu'une. « *Maintenant, vous, l
 
 Le sens de départ reste net quand on parle de nourriture : « *rien de ce qui, d'*exōthen *de l'homme, entre en lui ne peut le rendre impur* » (*Marc* 7:15). Ce qui sort de lui le peut.
 
-### L'hébreu et ses deux bords
+### Dedans et dehors
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 30 emplois sur 37 rendent (*ḥūts* / חוּץ | *exōthen* / ἔξωθεν), « dehors ». L'arche est couverte d'or « *au-dedans et au-dehors* » (*Exode* 25:11) : là, les deux côtés sont pareils.
 

@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-*Heteros*, « autre », et *didaskalos*, « maître, enseignant » : (*heterodidaskaleō* / ἑτεροδιδασκαλέω), c'est enseigner autre chose, ou autrement. Le mot n'est connu ici que par la première lettre à [[Timoteos|Timotheos]].
+*Heteros*, « autre », et *didaskalos*, « maître, enseignant » : (*heterodidaskaleō* / ἑτεροδιδασκαλέω), c'est enseigner autre chose, ou autrement. Dans la *Bəřīth Ḥădāshāh*, le mot ne paraît que dans la première lettre à [[Timoteos|Timotheos]].
 
 Autre que quoi ? La lettre le dit en creux. [[Timoteos|Timotheos]] doit rester à [[Efesos]] pour ordonner à certains « *de ne pas* heterodidaskalein » (*1 Timothée* 1:3). La phrase suivante parle de récits et de généalogies sans fin.
 

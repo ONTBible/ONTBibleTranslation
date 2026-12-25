@@ -16,7 +16,7 @@ L'hébreu a deux noms que le français confond sous « arche ». Le grec les a
 
 Quatre des six emplois d'ici visent la caisse de [[Noaḥ]] : il la construit « *pour la délivrance de sa maison* » (*Hébreux* 11:7), et huit **nèfèsh** y sont sauvées à travers l'eau (*1 Pierre* 3:20).
 
-Les deux autres visent le coffre couvert d'or, dans la tente (*Hébreux* 9:4), puis dans une vision : le Temple qui est dans le **shāmayim** s'ouvre, « *et la* kibōtos *de sa* **bəřīth** *apparut* » (*Apocalypse* 11:19).
+Les deux autres visent le coffre couvert d'or, dans la tente (*Hébreux* 9:4), puis dans une vision : le Temple qui est dans le **shāmayim** s'ouvre, « *et la* kibōtos *de sa* **Bəřīth** *apparut* » (*Apocalypse* 11:19).
 
 ## D'où nous le savons
 

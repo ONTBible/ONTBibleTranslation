@@ -8,7 +8,7 @@
 
 ### Une main s'avance
 
-Un homme couvert de lèpre demande à être purifié. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « ekteinas *la main, le toucha* » (*Matthieu* 8:3). Le verbe (*ekteinō* / ἐκτείνω) veut dire tendre, allonger. Les Grecs le disent d'un filet, d'une ligne de soldats, de genoux qu'on déplie. Ici, c'est toujours une main, sauf une fois où ce sont des ancres (*Actes* 27:30).
+Un lépreux demande à être purifié. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « ekteinas *la main, le toucha* » (*Matthieu* 8:3). Le verbe (*ekteinō* / ἐκτείνω) veut dire tendre, allonger. Les Grecs le disent d'un filet, d'une ligne de soldats, de genoux qu'on déplie. Ici, c'est toujours une main, sauf une fois où ce sont des ancres (*Actes* 27:30).
 
 Un autre homme a la main desséchée. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « Ekteinon *ta main. Et il l'*exeteinen, *et elle fut rétablie, saine comme l'autre* » (*Matthieu* 12:13).
 

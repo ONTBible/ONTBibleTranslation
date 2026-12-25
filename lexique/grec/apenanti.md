@@ -8,7 +8,7 @@
 
 ### En face
 
-Deux femmes sont assises. L'une est [[Miryam-de-Migdal|Miřyām de Migdāl]]. Elles se tiennent « apenanti *du tombeau* » (*Matthieu* 27:61). Le mot (*apenanti* / ἀπέναντι) veut dire en face de, devant, sous les yeux de. [[Pilatos]] se lave les mains « apenanti *de la foule* » (*Matthieu* 27:24), sous ses yeux.
+Deux femmes sont assises. L'une est [[Miryam-de-Migdal|Miřyām de Migdāl]]. Elles sont « apenanti *du tombeau* » (*Matthieu* 27:61). Le mot (*apenanti* / ἀπέναντι) veut dire en face de, devant, sous les yeux de. [[Pilatos]] se lave les mains « apenanti *de la foule* » (*Matthieu* 27:24), sous ses yeux.
 
 De « en face », on passe à « contre ». À [[Thessalonike|Thessalonikē]], on accuse des disciples d'agir « apenanti *des décrets de César* » (*Actes* 17:7).
 

@@ -13,7 +13,7 @@ On admet une chose, et l'on en maintient une autre malgré elle. Le petit mot (*
 
 *Jean* vient de citer [[Yeshaʿyahu|Yəshaʿyāhū]] sur ceux qui ne voient pas. Il ajoute : « homōs, *cependant, même parmi les chefs, beaucoup lui firent confiance* » (*Jean* 12:42).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois, en tête d'une comparaison, et la phrase est plus difficile. « Homōs, *même les choses sans vie qui donnent un son* » : si la flûte ou la cithare ne distinguent pas leurs notes, comment reconnaître l'air ? (*1 Corinthiens* 14:7). Puis : « homōs, *une* **bəřīth** *d'homme une fois ratifiée, personne ne l'annule* » (*Galates* 3:15).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois, en tête d'une comparaison, et la phrase est plus difficile. « Homōs, *les choses sans vie qui donnent un son* » : si la flûte ou la cithare ne distinguent pas leurs notes, comment reconnaître l'air ? (*1 Corinthiens* 14:7). Puis : « homōs, *une* **bəřīth** *d'homme une fois ratifiée, personne ne l'annule* » (*Galates* 3:15).
 
 Pour certains, le mot a glissé hors de sa place : « pourtant », ou « même ». Le vieux sens, « pareillement », conviendrait aussi à une comparaison.
 

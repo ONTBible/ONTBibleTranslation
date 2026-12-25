@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Un nom hébreu ou araméen arrive dans une phrase grecque. Il faut dire tout de suite ce qu'il veut dire, sinon le sens se perd. C'est là que sert (*hermēneuō* / ἑρμηνεύω) : traduire, expliquer, mettre en mots.
+Un nom hébreu ou araméen arrive dans une phrase grecque. L'auteur dit aussitôt ce qu'il signifie. C'est là que sert (*hermēneuō* / ἑρμηνεύω) : traduire, expliquer, mettre en mots.
 
-Ici, il ne traduit que des noms. « *Tu seras appelé* [[Kefaʾ|Kéfāʾ]], *ce qui* hermēneuetai *Petros* », la pierre (*Jean* 1:42). Le bassin où l'aveugle va se laver s'appelle [[Shiloaḥ|Shiloaḥ]], « *ce qui* hermēneuetai *Envoyé* » (*Jean* 9:7).
+Ici, il ne traduit que des noms. « *Tu seras appelé* [[Kefaʾ|Kéfāʾ]], *ce qui* hermēneuetai *Petros* », la pierre (*Jean* 1:42). Le bassin où l'aveugle va se laver s'appelle [[Shiloaḥ]], « *ce qui* hermēneuetai *Envoyé* » (*Jean* 9:7).
 
 La lettre aux Hébreux fait de même pour [[Malki-tsedeq|Malkī-Tsèdèq]] : le premier sens de son nom est donné, « *d'abord* hermēneuomenos *roi de* **tsədāqāh** » (*Hébreux* 7:2).
 

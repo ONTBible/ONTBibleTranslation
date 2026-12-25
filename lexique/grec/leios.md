@@ -10,7 +10,7 @@
 
 La main passe et rien n'accroche. Un tissu sans broderie, une joue sans barbe, une mer calme, un terrain plat : tout cela est (*leios* / λεῖος), lisse, uni.
 
-*Luc* le prend dans une parole de [[Yeshaʿyahu|Yəshaʿyāhū]] sur la route de **YHWH** : « *les endroits raboteux deviendront des chemins* leias » (*Luc* 3:5). L'hébreu, lui, voyait le paysage changer : les aspérités y deviennent une (*biqʿāh* / בִּקְעָה | *leios* / λεῖος), une vallée (*Ésaïe* 40:4).
+*Luc* le prend dans une parole de [[Yeshaʿyahu|Yəshaʿyāhū]] sur la route de **YHWH** : « *les chemins raboteux deviendront des chemins* leias » (*Luc* 3:5). L'hébreu, lui, voyait le paysage changer : les aspérités y deviennent une *biqʿāh*, une vallée (*Ésaïe* 40:4).
 
 ## D'où nous le savons
 

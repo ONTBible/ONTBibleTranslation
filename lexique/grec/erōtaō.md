@@ -10,7 +10,7 @@
 
 ### Poser une question
 
-Des **kohănīm** et des Lévites arrivent de [[Yerushalayim|Yəřūshālayim]]. On les a envoyés auprès de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] « *pour qu'ils l'*erōtēsōsin : *Toi, qui es-tu ?* » (*Jean* 1:19).
+Des **kohănīm** et des [[Lewi|Ləwiyyim]] arrivent de [[Yerushalayim|Yəřūshālayim]]. On les a envoyés auprès de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] « *pour qu'ils l'*erōtēsōsin : *Toi, qui es-tu ?* » (*Jean* 1:19).
 
 (*erōtaō* / ἐρωτάω), c'est d'abord cela : interroger, vouloir savoir. Chez les Grecs, le verbe sert aussi à la sentinelle qui arrête un passant. Il sert au philosophe qui presse son adversaire de questions pour le réfuter par ses propres réponses.
 

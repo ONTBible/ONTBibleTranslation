@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-« Plus près » : (*asson* / ἆσσον) est le comparatif d'un vieux mot grec qui veut dire « près ». Il appartient surtout aux poètes.
+« Plus près » : (*asson* / ἆσσον) est le comparatif d'un vieux mot grec qui veut dire « près ». Il se lit chez les poètes, et plus tard dans la prose.
 
-On le trouve dans un récit de navigation. Un léger vent du midi se lève, ils croient tenir leur projet, ils lèvent l'ancre et « *ils longeaient* asson *la* [[Krete|Krētē]] » (*Actes* 27:13), au plus près de la côte. Peu après, un vent de tempête s'abat sur eux.
+On le trouve dans un récit de navigation. Un léger vent du midi se lève, les marins croient tenir leur projet, ils lèvent l'ancre et « *ils longeaient* asson *la* [[Krete|Krētē]] » (*Actes* 27:13), au plus près de la côte. Peu après, un vent de tempête s'abat sur eux.
 
 Le mot était assez rare pour tromper : d'anciennes éditions, après la version latine, l'ont imprimé avec une majuscule, comme un nom propre.
 

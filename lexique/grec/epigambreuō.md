@@ -11,7 +11,7 @@
 
 Un homme meurt sans enfant. Son frère prend la veuve pour femme, afin que le mort ait une descendance. Le grec dit (*epigambreuō* / ἐπιγαμβρεύω), tiré de *gambros*, le parent par alliance.
 
-Des *Saddoukaioi* rappellent cette règle de [[Mosheh|Moshèh]] : « *son frère* epigambreusei *sa femme et suscitera une* **zèřaʿ** *à son frère* » (*Matthieu* 22:24). « Épousera » ne suffit pas : on épouse ici parce qu'on est le frère. L'hébreu a un nom pour ce beau-frère, *yāvām*, et un verbe tiré du nom, qu'on lit en *Deutéronome* 25:5 et en *Genèse* 38:8.
+Des [[Saddoukaioi]] rappellent cette règle de [[Mosheh|Moshèh]] : « *son frère* epigambreusei *sa femme et suscitera une* **zèřaʿ** *à son frère* » (*Matthieu* 22:24). « Épousera » ne suffit pas : on épouse ici parce qu'on est le frère. L'hébreu a un nom pour ce beau-frère, *yāvām*, et un verbe de la même famille, qu'on lit en *Deutéronome* 25:5 et en *Genèse* 38:8.
 
 ## D'où nous le savons
 

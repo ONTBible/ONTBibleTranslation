@@ -8,7 +8,7 @@
 
 Jeter quelqu'un à terre, abattre un toit, renverser une statue : le geste va de haut en bas. C'est (*kataballō* / καταβάλλω), de *kata*, « vers le bas », et *ballō*, « jeter ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] énumère ce qui lui arrive et s'arrête chaque fois avant la fin : « *persécutés, mais non abandonnés ;* kataballomenoi, *mais non perdus* » (*2 Corinthiens* 4:9). On peut entendre un coup reçu : le verbe se dit de l'homme qu'une arme ou un poing fait tomber.
+[[Shaʾul-de-Tarsos|Shāʾūl]] énumère ce qui lui arrive, en disant « nous », et s'arrête chaque fois avant la fin : « *persécutés, mais non abandonnés ;* kataballomenoi, *mais non perdus* » (*2 Corinthiens* 4:9). On peut entendre un coup reçu : le verbe se dit de l'homme qu'une arme ou un poing fait tomber.
 
 ### Poser en bas
 

@@ -18,9 +18,9 @@ Au milieu de la nuit, un homme vient emprunter trois pains. Son ami répond « 
 
 ### Dehors et dedans
 
-Une fois sur deux, son contraire *exōthen*, « du dehors », est à côté de lui. Des scribes et des *Pəřūshīm* nettoient l'extérieur de la coupe et de l'écuelle, « *mais* esōthen *elles sont pleines de rapine* » (*Matthieu* 23:25). [[Shaʾul-de-Tarsos|Shāʾūl]] se décrit pressé de partout : « *au-dehors des combats,* esōthen *des craintes* » (*2 Corinthiens* 7:5).
+Une fois sur deux, son contraire *exōthen*, « du dehors », est à côté de lui. Des scribes et des [[Farisaioi|Pəřūshīm]] nettoient l'extérieur de la coupe et de l'écuelle, « *mais* esōthen *elles sont pleines de rapine* » (*Matthieu* 23:25). [[Shaʾul-de-Tarsos|Shāʾūl]] se décrit pressé de partout : « *au-dehors des combats,* esōthen *des craintes* » (*2 Corinthiens* 7:5).
 
-Le contraste sert à démasquer. Des loups viennent en habits de brebis ; c'est « esōthen » qu'ils sont loups (*Matthieu* 7:15). Et ce qui souille l'homme ne lui arrive pas du dehors : « esōthen, *du* **lév** *des hommes, sortent les mauvais desseins* » (*Marc* 7:21).
+Le contraste sert à démasquer. Des hommes qui se disent **nəvīʾīm** viennent en habits de brebis, « *mais* esōthen *ce sont des loups rapaces* » (*Matthieu* 7:15). Et ce qui souille l'homme ne lui arrive pas du dehors : « esōthen, *du* **lév** *des hommes, sortent les mauvais desseins* » (*Marc* 7:21).
 
 ### Du côté de la maison
 

@@ -18,9 +18,9 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, dix emplois ont
 
 ### Dans *Jean*
 
-La moitié des emplois est dans ce livre. Deux sœurs font dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Seigneur, celui que tu* fileis *est malade* » (*Jean* 11:3). Plus tard il pleure leur frère, et l'on dit : « *Voyez comme il l'aimait* », *efilei* (*Jean* 11:36). Le même livre écrit : « *Le Père* filei *le Fils* » (*Jean* 5:20).
+Treize des vingt-cinq emplois sont dans ce livre. Deux sœurs font dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Seigneur, celui que tu* fileis *est malade* » (*Jean* 11:3). Plus tard il pleure leur frère, et l'on dit : « *Voyez comme il l'aimait* », *efilei* (*Jean* 11:36). Le même livre écrit : « *Le Père* filei *le Fils* » (*Jean* 5:20).
 
-Un dictionnaire réserve à *agapaō* l'amour de devoir et de respect, à *fileō* celui de l'émotion. D'autres y voient deux mots voisins, qui alternent en *Jean* 21:15-17.
+Un dictionnaire réserve à *agapaō* l'amour de devoir et de respect, à *fileō* celui de l'émotion. Un autre remarque que les deux verbes s'échangent. En *Jean* 21:15-17, ils alternent dans un même dialogue.
 
 ## D'où nous le savons
 

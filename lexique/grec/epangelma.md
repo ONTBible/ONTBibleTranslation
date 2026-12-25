@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Le boulanger a le sien, et l'auteur d'un traité aussi. Chez les Grecs, un (*epangelma* / ἐπάγγελμα) est ce qu'on affiche : le métier qu'on déclare, le sujet qu'un livre annonce, la promesse qu'on fait. Il vient du même verbe qu'*epangelia*, et sa finale *-ma* marque la chose faite, le résultat.
+Chez les Grecs, un (*epangelma* / ἐπάγγελμα) est ce qu'on affiche : le métier qu'on déclare, le sujet qu'un livre annonce, la promesse qu'on fait. Il vient du même verbe qu'*epangelia*, et sa finale *-ma* marque la chose faite, le résultat.
 
 Il ne se trouve que dans la deuxième lettre de [[Kefaʾ|Kéfāʾ]], deux fois. Cette lettre emploie aussi *epangelia*, quand des moqueurs demandent où est la promesse (*2 Pierre* 3:4). Quelques lignes plus bas, on lit : « *De nouveaux* **shāmayim** *et une* **ʾèřèts** *nouvelle, selon son* epangelma, *voilà ce que nous attendons, où habite la* **tsədāqāh** » (*2 Pierre* 3:13).
 

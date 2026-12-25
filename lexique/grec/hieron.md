@@ -16,9 +16,9 @@ On y entre par des portes, on y marche, on y enseigne, on y vend des bêtes. L'(
 
 Le grec du Nouveau Testament a un second mot, *naos*, pour le bâtiment du sanctuaire. Le français dit « temple » pour les deux, et l'on s'y perd. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] entre dans le *naos* brûler l'encens, et le peuple reste dehors (*Luc* 1:9-10). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, « *entra dans l'*hieron *et jeta dehors tous ceux qui vendaient et achetaient dans l'*hierō » (*Matthieu* 21:12). Les tables et les sièges des vendeurs sont donc dans l'enceinte, pas dans le sanctuaire.
 
-### Un lieu où l'on passe ses journées
+### On y enseigne, on y prie
 
-« *Au milieu de la fête,* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *monta à l'*hieron, *et il enseignait* » (*Jean* 7:14). [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] y montent « *à l'heure de la prière, la neuvième* » (*Actes* 3:1). À la porte, un infirme demande l'aumône à ceux qui entrent.
+« *Déjà au milieu de la fête,* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *monta à l'*hieron, *et il enseignait* » (*Jean* 7:14). [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] y montent « *à l'heure de la prière, la neuvième* » (*Actes* 3:1). À la porte, un infirme demande l'aumône à ceux qui entrent.
 
 ### Rare dans la Septante
 

@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Au lendemain de l'arrestation de [[Kefaʾ|Kéfāʾ]] et de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], les chefs se réunissent à [[Yerushalayim|Yəřūshālayim]]. Quatre hommes sont nommés, dont [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]] et [[Qayafa|Qayyāfāʾ]], puis « *tous ceux qui étaient de famille* arkhieratikē » (*Actes* 4:6).
+Au lendemain de l'arrestation de [[Kefaʾ|Kéfāʾ]] et de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], les chefs se réunissent à [[Yerushalayim|Yəřūshālayim]]. Quatre hommes sont nommés, dont [[Ḥanan-beau-pere-de-Qayyafaʾ|Ḥānān]] et [[Qayafa|Qayyāfāʾ]], puis « *tous ceux qui étaient de la lignée* arkhieratikou » (*Actes* 4:6).
 
-L'adjectif (*arkhieratikos* / ἀρχιερατικός) qualifie ce qui touche à l'*arkhiereus*, le **kohén gādōl**. Il ne paraît que là, et il s'attache à un mot de naissance, *genos*, la lignée. La charge n'a qu'un titulaire à la fois. Ce jour-là, c'est toute une parenté qui siège.
+L'adjectif (*arkhieratikos* / ἀρχιερατικός) qualifie ce qui touche à l'*arkhiereus*, le **kohén gādōl**. Il ne paraît que là, et il s'attache à un mot de naissance, *genos*, la lignée. D'autres chefs, des anciens et des scribes sont réunis avec eux.
 
 ## D'où nous le savons
 

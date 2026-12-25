@@ -10,7 +10,7 @@ L'eau s'amasse au fond du navire, et il faut l'écoper. C'est le premier travail
 
 Les quatre emplois du Nouveau Testament sont dans *Jean*, en deux scènes.
 
-À [[Qanah-de-Galil|Qānāh]], les jarres sont pleines d'eau. « Antlēsate *maintenant et portez-en au maître du repas* » (*Jean* 2:8). Il goûte du vin, et ne sait pas d'où il vient. Les serviteurs, eux, le savent : ce sont eux les *ēntlēkotes*, ceux qui ont puisé (*Jean* 2:9).
+À [[Qanah-de-Galil|Qānāh]], les jarres sont pleines d'eau. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aux serviteurs : « Antlēsate *maintenant et portez-en au maître du repas* » (*Jean* 2:8). Cet homme goûte l'eau devenue du vin, et ne sait pas d'où il vient. Les serviteurs, eux, le savent : ce sont eux les *ēntlēkotes*, ceux qui ont puisé (*Jean* 2:9).
 
 À la source de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], une femme de [[Shomron|Shoməřōn]] vient puiser, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui demande à boire (*Jean* 4:7). Quand il lui parle d'une autre eau, elle répond : « *donne-moi cette eau, pour que je n'aie plus soif et que je ne vienne plus ici* antlein » (*Jean* 4:15).
 

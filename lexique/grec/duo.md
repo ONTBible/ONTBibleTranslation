@@ -18,7 +18,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, *duo* rend (*sh
 
 La *Tōřāh* demande plus d'une voix pour établir un fait : un témoin seul ne suffit pas, il en faut deux ou trois (*Deutéronome* 19:15). [[Shaʾul-de-Tarsos|Shāʾūl]] reprend la règle en annonçant sa troisième visite : « *Sur la bouche de* duo *témoins et de trois sera établie toute parole* » (*2 Corinthiens* 13:1).
 
-==Deux, c'est le plus petit nombre qui permet de se confirmer l'un l'autre.== C'est aussi le plus petit rassemblement : « *là où* duo *ou trois sont réunis en mon nom, je suis au milieu d'eux* » (*Matthieu* 18:20).
+==Deux, c'est le plus petit nombre qui permet de se confirmer l'un l'autre.== C'est aussi le plus petit rassemblement : « *là où* duo *ou trois sont réunis en mon nom, là je suis, au milieu d'eux* » (*Matthieu* 18:20).
 
 ### Les deux qui font un
 
@@ -28,7 +28,7 @@ La lettre aux Éphésiens fait la même opération avec deux peuples. L'Oint a v
 
 ### Entre deux
 
-Deux peut aussi tirer de chaque côté. « *Personne ne peut servir* dusi *maîtres* » (*Matthieu* 6:24) : *dusi* est la seule autre forme de ce nombre, qui d'ordinaire ne change pas.
+Deux peut aussi tirer de chaque côté. « *Personne ne peut servir* dusi *maîtres* » (*Matthieu* 6:24) : *dusi* est la seule autre forme que ce nombre prenne ici ; d'ordinaire, il ne change pas.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]], lui, hésite entre s'en aller pour être avec l'Oint et rester pour les Philippiens : « *je suis pris entre les* duo » (*Philippiens* 1:23).
 

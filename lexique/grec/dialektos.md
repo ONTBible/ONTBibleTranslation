@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-« *Et comment entendons-nous, chacun, notre propre* dialektos, *dans laquelle nous sommes nés ?* » (*Actes* 2:8). Ceux qui posent la question viennent de partout, et ceux qui parlent sont de [[Galil|Gālīl]].
+« *Et comment entendons-nous, chacun, dans notre propre* dialektō, *celle où nous sommes nés ?* » (*Actes* 2:8). Ceux qui posent la question viennent de partout, et ceux qui parlent sont de [[Galil|Gālīl]].
 
 La (*dialektos* / διάλεκτος) est d'abord la conversation, puis la langue d'un pays. Notre « dialecte » en vient, mais il fait penser à un parler local, un peu à part. Ici, c'est ==la langue de quelqu'un, tout simplement==.
 
 ### Six emplois, tous dans les Actes
 
-Trois fois, il s'agit de la langue propre à des gens, comme celle des habitants de [[Yerushalayim|Yəřūshālayim]] (*Actes* 1:19). Trois fois, c'est « *la* dialektos *hébraïque* ». [[Shaʾul-de-Tarsos|Shāʾūl]] la prend pour s'adresser au peuple, et le silence se fait plus grand encore (*Actes* 21:40 et 22:2). C'est aussi dans cette langue qu'il a entendu, sur la route, une voix l'appeler par son nom (*Actes* 26:14).
+Trois fois, il s'agit de la langue propre à des gens, comme celle des habitants de [[Yerushalayim|Yəřūshālayim]] (*Actes* 1:19). Trois fois, c'est la *dialektos* « *hébraïque* ». [[Shaʾul-de-Tarsos|Shāʾūl]] la prend pour s'adresser au peuple, et le silence se fait plus grand encore (*Actes* 21:40 et 22:2). C'est aussi dans cette langue qu'il a entendu, sur la route, une voix l'appeler par son nom (*Actes* 26:14).
 
 ## D'où nous le savons
 

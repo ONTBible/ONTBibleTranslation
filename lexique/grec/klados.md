@@ -14,7 +14,7 @@ Une jeune pousse que l'on détache de l'arbre, puis toute branche : voilà le (*
 
 La graine de moutarde devient un arbre, et les oiseaux « *s'abritent dans ses* kladois » (*Matthieu* 13:32). Au figuier, on lit la saison : quand son *klados* devient tendre et que les feuilles sortent, l'été est proche (*Marc* 13:28).
 
-À l'entrée de [[Yerushalayim|Yəřūshālayim]], des gens coupent des *kladoi* aux arbres et les étendent sur le chemin (*Matthieu* 21:8).
+Sur la route de [[Yerushalayim|Yəřūshālayim]], des gens coupent des *kladoi* aux arbres et les étendent sur le chemin (*Matthieu* 21:8).
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que neuf emplois comparés. Au moins cinq décrivent le grand cèdre d'*Ézéchiel* 31, où nichent aussi des oiseaux.
 

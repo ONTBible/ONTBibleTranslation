@@ -6,9 +6,9 @@
 
 ## Ce que le mot dit
 
-L'herbe que broutent les bêtes, le fourrage, la plante verte : la (*botanē* / βοτάνη). Le mot vient de *boskō*, « faire paître ». Notre « botanique » en descend.
+L'herbe que broutent les bêtes, le fourrage, la plante verte : la (*botanē* / βοτάνη). Le mot vient de *boskō*, « faire paître ».
 
-Une terre a bu la pluie qui tombe souvent sur elle, et elle « *enfante une* botanē *utile à ceux pour qui on la cultive* » (*Hébreux* 6:7). Le verset suivant montre l'autre terre, celle qui porte des épines.
+Une terre a bu la pluie qui tombe souvent sur elle, et elle « *enfante une* botanē *utile à ceux* » pour qui cette terre est cultivée (*Hébreux* 6:7). Le verset suivant montre l'autre terre, celle qui porte des épines.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot rend cinq fois sur treize (*dèshèʾ* / דֶּשֶׁא | *botanē* / βοτάνη), l'herbe, et cinq fois *ʿésèv*, la plante. Les deux mots hébreux se suivent en *Genèse* 1:11.
 

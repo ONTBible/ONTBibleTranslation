@@ -16,7 +16,7 @@ Une goutte qui coule de l'œil : (*dakruon* / δάκρυον). Les Grecs ont aus
 
 Chez [[Shimʿon-le-Farisaios|Shimʿōn]], une femme se tient en pleurs derrière [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et « *de ses* dakrusin, *elle se mit à mouiller ses pieds* » (*Luc* 7:38). Ses larmes font ce que l'eau de l'hôte n'a pas fait : il n'en avait pas donné (*Luc* 7:44).
 
-### Écrire, avertir, crier
+### Celles de [[Shaʾul-de-Tarsos|Shāʾūl]], celles de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle des siennes sans détour. Aux Corinthiens : « *c'est dans une grande détresse et le* **lév** *serré que je vous ai écrit, à travers bien des* dakruōn » (*2 Corinthiens* 2:4). Il se souvient aussi de celles de [[Timoteos|Timotheos]] (*2 Timothée* 1:4). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] a prié « *avec un cri puissant et des* dakruōn » (*Hébreux* 5:7).
 

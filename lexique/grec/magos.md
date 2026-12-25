@@ -13,7 +13,7 @@ Des hommes arrivent de l'orient à [[Yerushalayim|Yəřūshālayim]]. Ils ont vu
 
 Le (*magos* / μάγος) est d'abord un homme de Perse. Le mot vient de là : le vieux perse dit *maguš*. Il nomme une tribu mède, puis les savants attachés au culte, qui interprétaient les songes. Ensuite les Grecs l'ont donné à l'enchanteur, et même au charlatan.
 
-==Le même mot sert donc pour l'estime et pour le mépris.== Dans l'île de [[Kupros]], [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Bar-Nabbaʾ|Bař-Nabbāʾ]] rencontrent « *un certain* magos, **nāvīʾ** *de mensonge, un Yəhūdī, du nom de* [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]] » (*Actes* 13:6). Celui-là cherche à détourner le proconsul de la confiance (*Actes* 13:8).
+==Le même mot sert donc pour l'estime et pour le mépris.== Dans l'île de [[Kupros]], [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] rencontrent « *un certain* magos, **nāvīʾ** *de mensonge, un* [[Ioudaioi|Yəhūdī]], *du nom de* [[Bar-Yeshuaʿ|Bař-Yéshūaʿ]] » (*Actes* 13:6). Celui-là cherche à détourner le proconsul de la confiance (*Actes* 13:8).
 
 ## D'où nous le savons
 

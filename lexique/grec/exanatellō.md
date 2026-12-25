@@ -6,9 +6,9 @@
 
 ## Ce que le mot dit
 
-Un grain tombe sur un sol pierreux, avec très peu de terre. Il lève tout de suite : « *et aussitôt il* exaneteilen, *parce qu'il n'avait pas de profondeur de terre* » (*Matthieu* 13:5). *Marc* raconte la même chose avec le même verbe (*Marc* 4:5). Puis le soleil monte, et la plante sèche (*Matthieu* 13:6).
+Un grain tombe sur un sol pierreux, avec très peu de terre. Il lève tout de suite : « *et aussitôt il* exaneteilen, *parce qu'il n'avait pas de profondeur de terre* » (*Marc* 4:5). *Matthieu* raconte la même chose avec le même verbe, mais pour plusieurs grains (*Matthieu* 13:5). Puis le soleil se lève, et la plante sèche (*Marc* 4:6).
 
-(*exanatellō* / ἐξανατέλλω) empile deux petits mots devant le verbe : *ex*, « hors de », et *ana*, « vers le haut ». ==La pousse sort et monte.== Sans *ex*, *anatellō* se dit aussi du soleil qui se lève.
+(*exanatellō* / ἐξανατέλλω) empile deux petits mots devant le verbe : *ex*, « hors de », et *ana*, « vers le haut ». ==La pousse sort et monte.== Sans *ex*, *anatellō* se dit du soleil, dans la phrase d'après.
 
 Dans ces deux versets, la plante pousse d'elle-même. Le verbe peut aussi vouloir dire « faire pousser ». La Septante, la traduction grecque de la Bible hébraïque, l'emploie ainsi au Jardin, en *Genèse* 2:9 : **YHWH** **ʾĔlohīm** fait sortir de l'**ʾădāmāh** toutes sortes d'arbres.
 

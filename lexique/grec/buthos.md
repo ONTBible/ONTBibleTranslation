@@ -12,7 +12,7 @@
 
 Le (*buthos* / βυθός), c'est le fond, et d'abord celui de la mer. La Septante, la traduction grecque de la Bible hébraïque, le met cinq fois, sur cinq emplois comparés, pour (*mətsōlāh* / מְצוֹלָה | *buthos* / βυθός), « profondeur ». C'est le mot du chant de la mer, quand l'armée de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] y descend « *comme une pierre* » (*Exode* 15:5).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit dans la liste de ce qu'il a subi : « *trois fois j'ai fait naufrage, j'ai passé une nuit et un jour dans le* buthos » (*2 Corinthiens* 11:25). Il ne raconte rien de plus. On comprend d'ordinaire qu'il est resté ==en pleine mer==, au-dessus du fond.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit dans la liste de ce qu'il a subi : « *trois fois j'ai fait naufrage, j'ai passé une nuit et un jour dans le* buthō » (*2 Corinthiens* 11:25). Il ne raconte rien de plus. On comprend d'ordinaire qu'il est resté ==en pleine mer==, au-dessus du fond.
 
 ## D'où nous le savons
 

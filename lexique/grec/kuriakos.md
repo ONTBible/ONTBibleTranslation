@@ -12,7 +12,7 @@
 
 Ce qui appartient au maître : (*kuriakos* / κυριακός), adjectif tiré de *kurios*. Sous les empereurs romains, c'est un mot d'administration. Le trésor *kuriakos*, c'est la caisse de l'empereur.
 
-Les textes d'ici l'emploient deux fois, pour un autre Seigneur. À [[Korinthos]], on se réunit pour manger, et [[Shaʾul-de-Tarsos|Shāʾūl]] s'indigne : « *ce n'est pas un repas* kuriakon *que vous mangez* » (*1 Corinthiens* 11:20). La phrase suivante explique pourquoi : ==chacun prend son propre repas==, l'un a faim et l'autre est ivre. « Du Seigneur » s'oppose là à « à soi ».
+Les textes d'ici l'emploient deux fois, pour un autre Seigneur. À [[Korinthos]], on se réunit pour manger, et [[Shaʾul-de-Tarsos|Shāʾūl]] tranche : « *ce n'est pas un repas* kuriakon *que vous mangez* » (*1 Corinthiens* 11:20). La phrase suivante explique pourquoi : ==chacun prend son propre repas==, l'un a faim et l'autre est ivre. « Du Seigneur » s'oppose là à « à soi ».
 
 L'autre emploi est à [[Patmos]] : « *je fus en* **Řūaḥ** *au jour* kuriakē » (*Apocalypse* 1:10). Le verset ne dit pas quel jour c'était. L'expression est restée dans l'usage chrétien, comme « le jour du Seigneur ».
 

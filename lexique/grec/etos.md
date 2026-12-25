@@ -12,7 +12,7 @@
 
 [[La-femme-qui-perdait-son-sang|Une femme]] perd son sang « *depuis douze* etē » (*Marc* 5:25). Quelques lignes plus loin, [[La-fille-de-Yaʾir|la fille]] de [[Yaʾir-chef-de-synagogue|Yāʾīř]] se lève et marche : « *elle avait douze* etōn » (*Marc* 5:42). L'(*etos* / ἔτος) est l'année, et presque toujours une année qu'on additionne. Il accompagne un nombre et répond à « combien ? » : l'âge, la durée d'un mal, celle d'un chantier.
 
-Des *Yəhūdīm* comptent ainsi pour le Temple de [[Yerushalayim|Yəřūshālayim]] : « *En quarante-six* etesin *ce sanctuaire a été bâti* » (*Jean* 2:20).
+Des [[Ioudaioi|Yəhūdīm]] comptent ainsi pour le Temple de [[Yerushalayim|Yəřūshālayim]] : « *En quarante-six* etesin *ce sanctuaire a été bâti* » (*Jean* 2:20).
 
 ### Shānāh
 

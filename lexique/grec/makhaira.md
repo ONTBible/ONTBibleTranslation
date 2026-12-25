@@ -13,19 +13,19 @@
 
 Le grec appelle d'abord (*makhaira* / μάχαιρα) un grand couteau : celui qui découpe la viande, celui du sacrifice. Des ciseaux portent le même nom. Comme arme, c'est une lame courte. Le grec a d'autres mots pour la large épée, *romfaia*, et pour l'épée droite, *xifos*.
 
-C'est ce qu'un homme porte sur lui. [[Kefaʾ|Kéfāʾ]] en a une, la tire et coupe l'oreille droite de [[Malkhos]] (*Jean* 18:10). Le gardien de la prison tire la sienne pour se tuer (*Actes* 16:27).
+[[Kefaʾ|Kéfāʾ]] en a une, la tire et coupe l'oreille droite de [[Malkhos]] (*Jean* 18:10). Le gardien de la prison tire la sienne pour se tuer (*Actes* 16:27).
 
 ### Une lame qui a une bouche
 
-Dans la Septante, *makhaira* rend le plus souvent l'épée : (*ḥèřèv* / חֶרֶב | *makhaira* / μάχαιρα), 130 emplois sur les 147 qu'on a pu comparer. Or l'hébreu dit qu'on frappe *lə-fī ḥāřèv*, « ==à la bouche de l'épée== » (*Genèse* 34:26). La lame mange.
+Dans la Septante, *makhaira* rend le plus souvent l'épée : (*ḥèřèv* / חֶרֶב | *makhaira* / μάχαιρα), 130 emplois sur les 147 qu'on a pu comparer. Or l'hébreu dit qu'on frappe *lə-fī ḥāřèv*, « ==à la bouche de l'épée== » (*Genèse* 34:26).
 
-Luc garde l'image en grec : « *ils tomberont par la bouche de la* makhaira » (*Luc* 21:24). Nos traductions disent « le tranchant ».
+Luc garde l'image en grec : « *ils tomberont par la bouche de la* makhairēs » (*Luc* 21:24). Nos traductions disent « le tranchant ».
 
 ### Ce qu'elle représente
 
-Seule, elle suffit à nommer la mort violente : [[Shaʾul-de-Tarsos|Shāʾūl]] la met au bout de sa liste, après la faim, la nudité et le danger (*Romains* 8:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'oppose au **shālōm** : « *Je ne suis pas venu jeter le* **shālōm**, *mais la* makhaira » (*Matthieu* 10:34).
+Seule, elle suffit à nommer la mort violente : [[Shaʾul-de-Tarsos|Shāʾūl]] la met au bout de sa liste, après la faim, la nudité et le danger (*Romains* 8:35). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'oppose au **shālōm** : « *Je ne suis pas venu jeter le* **shālōm**, *mais la* makhairan » (*Matthieu* 10:34).
 
-Elle devient aussi une parole. L'équipement décrit aux Éphésiens comprend « *la* makhaira *de la* **Řūaḥ**, *qui est une parole d'***ʾĔlohīm** » (*Éphésiens* 6:17).
+Elle devient aussi une parole. L'équipement décrit aux Éphésiens comprend « *la* makhairan *de la* **Řūaḥ**, *qui est une parole* d'**ʾĔlohīm** » (*Éphésiens* 6:17).
 
 ## D'où nous le savons
 

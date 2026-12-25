@@ -11,7 +11,7 @@
 
 Du pain gras, une peau frottée d'huile, un plat qui brille de sa graisse : tout cela est (*liparos* / λιπαρός), de *lipos*, « la graisse ». Ce qui est gras luit, et le mot dit les deux.
 
-L'*Apocalypse* s'adresse à la grande ville, [[Bavel|Bāvèl]], après sa chute. Les fruits que désirait sa **nèfèsh** sont partis loin d'elle, « *et tout ce qui était* liparon *et tout ce qui était éclatant est perdu pour toi* » (*Apocalypse* 18:14). Le grec fait presque rimer les deux mots, *lipara* et *lampra*. Le premier fait penser à la table, le second à ce qui brille.
+L'*Apocalypse* s'adresse à la grande ville, [[Bavel|Bāvèl]], après sa chute. Le fruit que désirait sa **nèfèsh** est parti loin d'elle, « *et toutes les choses* lipara *et les choses éclatantes sont perdues pour toi* » (*Apocalypse* 18:14). En grec, les deux mots se font écho : *lipara*, *lampra*. Le premier fait penser à la table, le second à ce qui brille.
 
 ## D'où nous le savons
 

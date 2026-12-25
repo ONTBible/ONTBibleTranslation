@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Trop de vin la veille, la tête lourde, le ventre retourné. (*kraipalē* / κραιπάλη) couvre tout cela : la beuverie, l'ivresse, et le mal de tête qui la suit.
+Trop de vin la veille, la tête lourde, le ventre retourné. (*kraipalē* / κραιπάλη) couvre tout cela : la beuverie, l'ivresse, la nausée et le mal de tête.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du jour qui vient, et il met en garde : « *de peur que vos* **lév** *ne soient alourdis dans la* kraipalē *et l'ivresse et les soucis de la vie* » (*Luc* 21:34).
 

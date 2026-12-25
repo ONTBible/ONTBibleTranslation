@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-### Un bras, un œil, une langue
+### Un œil, une main, une langue
 
-Un (*melos* / μέλος) est une partie du corps qui a son travail à elle. L'œil et la main en sont. La langue aussi : « *un petit* melos, *et elle se vante de grandes choses* » (*Jacques* 3:5). Le vieux grec ne connaît guère le mot qu'au pluriel. On disait « les membres » pour le corps entier.
+Un (*melos* / μέλος) est une partie du corps qui a son travail à elle. L'œil et la main en sont. La langue aussi : « *un petit* melos, *et elle se vante de grandes choses* » (*Jacques* 3:5). Le vieux grec ne connaît guère le mot qu'au pluriel. On pouvait dire « les membres » pour le corps entier.
 
 ### Beaucoup, et un seul
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'arrête sur ce que ce pluriel suppose. « *Le corps n'est pas un seul* melos, *mais beaucoup* » (*1 Corinthiens* 12:14). Il en tire une image de l'assemblée : « *si un* melos *souffre, tous les* melē *souffrent avec lui* » (*1 Corinthiens* 12:26). La lettre aux Éphésiens la ramène à une règle de parole : dites-vous la vérité, « *parce que nous sommes* melē *les uns des autres* » (*Éphésiens* 4:25).
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'arrête sur ce que ce pluriel suppose. « *Le corps n'est pas un seul* melos, *mais beaucoup* » (*1 Corinthiens* 12:14). Il en tire une image de ceux à qui il écrit, qu'il appelle ensemble le corps de l'Oint : « *si un* melos *souffre, tous les* melē *souffrent avec lui* » (*1 Corinthiens* 12:26). La lettre aux Éphésiens la ramène à une règle de parole : dites-vous la vérité, « *parce que nous sommes* melē *les uns des autres* » (*Éphésiens* 4:25).
 
 Le français a gardé « membre » pour celui qui appartient à un groupe, et ==on n'y voit plus le corps==. Ici, l'image est vive.
 

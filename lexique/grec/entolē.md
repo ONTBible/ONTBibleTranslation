@@ -8,7 +8,7 @@
 
 ### Un ordre qu'on porte à quelqu'un
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] est à [[Athenai|Athēnai]]. Ceux qui l'ont accompagné repartent « *avec une* entolēn *pour* [[Silas]] *et* [[Timoteos|Timotheos]] *: qu'ils viennent à lui au plus vite* » (*Actes* 17:15). L'(*entolē* / ἐντολή) est ce qu'une personne charge une autre de faire. Le nom vient du verbe *entellomai*, « charger de ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] est à [[Athenai|Athēnai]]. Ceux qui l'ont accompagné repartent, « *ayant reçu une* entolēn *pour* [[Silas]] *et* [[Timoteos|Timotheos]] *: qu'ils viennent à lui au plus vite* » (*Actes* 17:15). L'(*entolē* / ἐντολή) est ce qu'une personne charge une autre de faire. Le nom vient du verbe *entellomai*, « charger de ».
 
 Elle peut venir d'un père. Le fils aîné de la parabole se plaint : « *jamais je n'ai passé outre à une* entolēn *de toi* » (*Luc* 15:29). Elle peut venir de chefs qui veulent faire arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 11:57). Chez les Grecs, c'était aussi l'ordonnance d'un roi.
 
@@ -26,7 +26,7 @@ Un scribe demande laquelle est la première de toutes. [[Yeshuaʿ-de-Natsrat|Yé
 
 ### Ancienne et neuve
 
-Près de la moitié des emplois, 28 sur 66, sont dans la Bonne nouvelle et les deux premières lettres qui portent le nom de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y parle d'une *entolē* reçue de son Père : donner sa vie et la reprendre (*Jean* 10:18). Aux siens, il laisse celle-ci : « *Je vous donne une* entolēn *neuve : aimez-vous les uns les autres* » (*Jean* 13:34).
+Sur 66 emplois, 28 sont dans le récit et les deux premières lettres qui portent le nom de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y parle d'une *entolē* reçue de son Père : donner sa vie et la reprendre (*Jean* 10:18). Aux siens, il laisse celle-ci : « *Je vous donne une* entolēn *neuve : aimez-vous les uns les autres* » (*Jean* 13:34).
 
 La première lettre joue sur ce mot. Ce n'est pas une *entolē* neuve, dit-elle, mais l'ancienne, celle du début ; et la phrase suivante l'appelle neuve quand même (*1 Jean* 2:7-8).
 

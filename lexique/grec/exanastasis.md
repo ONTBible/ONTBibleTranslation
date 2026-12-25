@@ -10,7 +10,7 @@
 
 *Anastasis*, c'est le fait de se remettre debout, et le mot habituel pour le relèvement des morts. [[Shaʾul-de-Tarsos|Shāʾūl]] vient de l'écrire. Quelques mots plus loin, il ajoute *ex*, « hors de » : « *si je peux parvenir à* l'exanastasis, *celle d'entre les morts* » (*Philippiens* 3:11).
 
-Les Grecs connaissaient (*exanastasis* / ἐξανάστασις) pour des choses plus ordinaires : se lever du lit le matin, quitter son pays, en être chassé. Le *ex* insiste-t-il sur ==la sortie==, ou est-ce un simple changement de mot ? [[Shaʾul-de-Tarsos|Shāʾūl]] ne l'explique pas. Il dit seulement, juste après, qu'il n'y est pas encore.
+Les Grecs connaissaient (*exanastasis* / ἐξανάστασις) pour des choses plus ordinaires : se lever du lit le matin, quitter son pays, en être chassé. Le *ex* insiste peut-être sur ==la sortie==, ou bien c'est un simple changement de mot : [[Shaʾul-de-Tarsos|Shāʾūl]] ne l'explique pas. Il dit seulement, juste après, qu'il n'y est pas encore.
 
 ## D'où nous le savons
 

@@ -8,11 +8,11 @@
 
 Deux lieux se font face. Deux idées s'opposent. Pour l'un et l'autre, le grec dit (*antikeimai* / ἀντίκειμαι), « être posé en face ».
 
-Dans le Nouveau Testament, c'est l'opposition qui compte, et plus souvent celle des gens que celle des choses. Sur huit emplois, six désignent « celui d'en face » ou « ceux d'en face », l'adversaire. [[Shaʾul-de-Tarsos|Shāʾūl]] veut rester à [[Efesos]] : « *une grande porte s'est ouverte à moi* […], *et les* antikeimenoi *sont nombreux* » (*1 Corinthiens* 16:9). Le « et » laisse les deux choses côte à côte.
+Dans le Nouveau Testament, c'est l'opposition qui compte, et plus souvent celle des gens que celle des choses. Sur huit emplois, six désignent « celui d'en face » ou « ceux d'en face », l'adversaire. [[Shaʾul-de-Tarsos|Shāʾūl]] veut rester à [[Efesos]] : « *une grande porte s'est ouverte à moi* […], *et les* antikeimenoi *sont nombreux* » (*1 Corinthiens* 16:9).
 
 Le mot vaut aussi pour deux forces. Le **bāsāř** et la **Řūaḥ** désirent l'un contre l'autre, « *car ils* antikeitai *l'un à l'autre* » (*Galates* 5:17).
 
-La deuxième lettre aux Thessaloniciens parle d'un seul homme, « *celui qui* antikeimenos *et s'élève au-dessus de tout ce qu'on appelle* **ʾĕlohīm** » (*2 Thessaloniciens* 2:4). Elle ne donne pas son nom.
+La deuxième lettre aux Thessaloniciens parle d'un seul homme, « l'antikeimenos, *celui qui s'élève au-dessus de tout ce qu'on appelle* **ʾĕlohīm** » (*2 Thessaloniciens* 2:4). Elle ne donne pas son nom.
 
 ## D'où nous le savons
 

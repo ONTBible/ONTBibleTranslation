@@ -25,7 +25,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie peu : 19 e
 
 Le contraire de la *khara* est la tristesse, *lupē*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les relie. Avant d'être arrêté, il dit aux siens : « *votre tristesse se changera en* kharan » (*Jean* 16:20). Il prend l'image d'une femme qui accouche. Quand l'enfant est né, elle ne se souvient plus de la détresse, « *à cause de la* kharan *qu'un être humain soit né dans le monde* » (*Jean* 16:21). ==La même naissance donne la peine, puis la joie.==
 
-La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] va jusqu'à écrire : « *Tenez pour une entière* kharan, *mes frères, les épreuves de toutes sortes où vous tombez* » (*Jacques* 1:2). Le verset suivant donne la raison : l'épreuve produit l'endurance.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] va jusqu'à écrire : « *Tenez pour une entière* kharan, *mes frères, quand vous tombez dans des épreuves de toutes sortes* » (*Jacques* 1:2). Le verset suivant donne la raison : l'épreuve produit l'endurance.
 
 ### Une joie peut être quelqu'un
 

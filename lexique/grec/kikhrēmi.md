@@ -11,7 +11,7 @@
 
 « *Ami*, khrēson *pour moi trois pains* » (*Luc* 11:5). On demande une chose dont on a besoin, et qu'on rendra : c'est (*kikhrēmi* / κίχρημι), prêter. Le verbe est sans doute parent de *khraomai*, « se servir de ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte la scène à ses disciples. Il est minuit. Un homme va chez son ami, parce qu'un autre ami vient d'arriver de voyage et qu'il n'a rien à lui servir (*Luc* 11:6). Celui qui est couché refuse d'abord de se lever. Mais à force d'insistance, l'autre obtiendra « *tout ce dont il a besoin* » (*Luc* 11:8).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] raconte la scène à ses disciples. Il est minuit. Un homme va chez son ami, parce qu'un autre ami vient d'arriver de voyage et qu'il n'a rien à lui servir (*Luc* 11:6). Celui qui est couché refuse d'abord de se lever. Mais l'autre insiste sans gêne, et il obtiendra « *tout ce dont il a besoin* » (*Luc* 11:8).
 
 ## D'où nous le savons
 

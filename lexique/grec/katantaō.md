@@ -20,7 +20,7 @@ Quand il parle de lui, il reste prudent : « *si, d'une manière ou d'une autre
 
 Parfois, le mouvement se renverse. ==Ce ne sont plus les gens qui atteignent une chose, c'est la chose qui les atteint.== Les récits du désert ont été écrits, dit [[Shaʾul-de-Tarsos|Shāʾūl]], pour nous avertir, « *nous vers qui les fins des âges* katēntēken » (*1 Corinthiens* 10:11).
 
-Aux Corinthiens, il demande avec ironie : « *Est-ce de chez vous que le* **dāvāř** d'**ʾĔlohīm** *est sorti ? Ou est-ce à vous seuls qu'il* katēntēsen *?* » (*1 Corinthiens* 14:36).
+Aux Corinthiens, il demande : « *Est-ce de chez vous que le* **dāvāř** d'**ʾĔlohīm** *est sorti ? Ou est-ce à vous seuls qu'il* katēntēsen *?* » (*1 Corinthiens* 14:36).
 
 ## D'où nous le savons
 

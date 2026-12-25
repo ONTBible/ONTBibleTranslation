@@ -15,7 +15,7 @@ Un chemin court, un mur bas, une pincée de sel : le grec dit tout cela avec (*b
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, dix emplois sur les douze comparés rendent (*məʿat* / מְעַט | *brakhus* / βραχύς), « peu ».
 
-Chaque livre lui donne une mesure différente. C'est un moment, entre deux questions posées à [[Kefaʾ|Kéfāʾ]] : « *et après* brakhu, *un autre le vit* » (*Luc* 22:58). C'est une distance en mer, entre deux coups de sonde : vingt brasses, puis quinze un peu plus loin (*Actes* 27:28). C'est une bouchée de pain. Deux cents deniers ne suffiraient pas, calcule [[Filippos-l-un-des-Douze|Filippos]], « *pour que chacun en prenne* brakhu ti », un petit peu (*Jean* 6:7).
+Ce peu change de mesure selon la phrase. C'est un moment, entre les deux premières fois où [[Kefaʾ|Kéfāʾ]] nie : « *et après* brakhu, *un autre, l'ayant vu, dit* » (*Luc* 22:58). C'est une distance en mer, entre deux coups de sonde : vingt brasses, puis quinze un peu plus loin (*Actes* 27:28). C'est une bouchée de pain. Deux cents deniers de pains ne suffiraient pas, calcule [[Filippos-l-un-des-Douze|Filippos]], « *pour que chacun en prenne* brakhu ti », un petit peu (*Jean* 6:7).
 
 La lettre aux Hébreux l'applique enfin à elle-même : « *car c'est en peu de mots que je vous ai écrit* » (*Hébreux* 13:22). Le grec dit seulement *dia brakheōn*, « par de courtes choses ».
 

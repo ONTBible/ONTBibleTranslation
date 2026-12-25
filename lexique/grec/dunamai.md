@@ -26,7 +26,7 @@ Un lépreux se met à genoux devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Si
 
 Le père d'un garçon malade parle à l'inverse : « *si tu* dunē *quelque chose, secours-nous* » (*Marc* 9:22). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] relève aussitôt ce « si tu peux ».
 
-Et le même récit ose une autre phrase. Dans sa patrie, « *il ne* edunato *faire là aucun acte de puissance* », sauf guérir quelques malades (*Marc* 6:5). Le verset d'après parle du manque de confiance des gens. Il ne dit pas en toutes lettres que c'en est la cause.
+Le même livre dit aussi ce qu'il n'a pas pu. Dans sa patrie, « *il ne* edunato *faire là aucun acte de puissance* », sauf guérir quelques malades (*Marc* 6:5). Le verset d'après parle du manque de confiance des gens. Il ne dit pas en toutes lettres que c'en est la cause.
 
 ### Ce qui ne se peut pas
 

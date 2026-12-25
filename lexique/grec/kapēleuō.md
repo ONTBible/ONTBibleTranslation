@@ -8,7 +8,7 @@
 
 Le *kapēlos* tient boutique et vend au détail. Son métier donne le verbe (*kapēleuō* / καπηλεύω), et le verbe a mauvaise réputation. Les Grecs l'emploient pour celui qui débite son savoir contre argent, ou qui trafique de la paix.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en défend : « *nous ne sommes pas comme la plupart, qui* font commerce *du* **dāvāř** d'**ʾĔlohīm** » (*2 Corinthiens* 2:17). ==Deux reproches se mêlent dans le mot : vendre, et frelater.== On hésite sur celui qui domine. La suite de la phrase oppose à ces gens une parole dite « *avec pureté* ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'en défend : « *nous ne sommes pas comme la plupart, qui* font commerce *du* **dāvāř** d'**ʾĔlohīm** » (*2 Corinthiens* 2:17). ==Deux reproches se mêlent dans le mot : vendre, et frelater.== On hésite sur celui qui domine. La suite de la phrase oppose à ces gens ceux qui parlent « *comme venant de la pureté* ».
 
 ## D'où nous le savons
 

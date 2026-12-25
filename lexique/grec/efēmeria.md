@@ -12,7 +12,7 @@ Au Temple, les **kohănīm** ne servent pas tous ensemble. Ils sont répartis en
 
 [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], est un **kohén** « *de l'*efēmeria » d'[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviyyāh]] (*Luc* 1:5). Le nom vient de loin : quand on tira les tours au sort, le huitième fut pour lui (*1 Chroniques* 24:10). [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] sert donc « *dans l'ordre de son* efēmeria » (*Luc* 1:8) le jour où il entre offrir l'encens.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot est rare, quatre emplois comparés. Deux fois il rend *maḥăloqèth*, une division.
+Dans la Septante, la traduction grecque de la Bible hébraïque, quatre emplois seulement ont pu être comparés à l'hébreu. Deux fois le mot y rend *maḥăloqèth*, une division : c'est trop peu pour en tirer une règle.
 
 ## D'où nous le savons
 

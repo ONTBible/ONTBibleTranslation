@@ -10,7 +10,7 @@
 
 Fortifier une place, barrer une porte, attacher solidement : (*asfalizō* / ἀσφαλίζω), rendre *asfalēs*, sûr. Les Grecs l'emploient aussi pour arrêter quelqu'un.
 
-Dans *Matthieu*, trois phrases de suite le répètent. Les chefs des **kohănīm** et les *Pəřūshīm* craignent qu'on vole le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils demandent à [[Pilatos]] que le tombeau soit gardé. Il répond : « *Allez,* asfalisasthe *comme vous savez faire* » (*Matthieu* 27:65). Alors ils « ēsfalisanto *le tombeau, en scellant la pierre, avec la garde* » (*Matthieu* 27:66).
+Dans *Matthieu*, trois phrases de suite le répètent. Les chefs des **kohănīm** et les [[Farisaioi|Pəřūshīm]] craignent qu'on vole le corps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ils demandent à [[Pilatos]] que le tombeau soit gardé. Il répond : « *Allez,* asfalisasthe *comme vous savez faire* » (*Matthieu* 27:65). Alors ils « ēsfalisanto *le tombeau, en scellant la pierre, avec la garde* » (*Matthieu* 27:66).
 
 L'autre emploi est à [[Filippoi]]. Le gardien met [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] dans la prison du fond, « *et il* ēsfalisato *leurs pieds dans le bois* » (*Actes* 16:24). Ce bois est une entrave.
 

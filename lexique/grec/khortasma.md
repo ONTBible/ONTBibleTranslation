@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-Du fourrage pour les bêtes : voilà le (*khortasma* / χόρτασμα), de la famille de *khortos*, l'herbe. Le grec le dit aussi, plus rarement, de la nourriture des hommes.
+Du fourrage pour les bêtes : voilà le (*khortasma* / χόρτασμα), de la famille de *khortos*, l'herbe. Le grec le dit aussi de la nourriture des hommes.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, cinq emplois comparés sur six répondent à (*mispōʾ* / מִסְפּוֹא | *khortasma* / χόρτασμα), le fourrage, celui que l'un des frères de [[Yosef-fils-de-Yaʿaqov|Yōséf]] veut donner à son âne, en route (*Genèse* 42:27).
 
-[[Stefanos]] raconte cette même famine, et le mot change de bouche : « *nos pères ne trouvaient pas de* khortasmata » (*Actes* 7:11). Il peut s'agir de vivres pour les hommes, de fourrage pour les troupeaux, ou des deux.
+[[Stefanos]] raconte cette même famine : « *nos pères ne trouvaient pas de* khortasmata » (*Actes* 7:11). Il peut s'agir de vivres pour les hommes, de fourrage pour les troupeaux, ou des deux.
 
 ## D'où nous le savons
 

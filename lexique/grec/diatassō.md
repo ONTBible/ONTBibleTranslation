@@ -10,9 +10,9 @@
 
 ### Mettre chacun à sa place
 
-Avant une bataille, un chef range son armée : chacun à son poste. *Tassō* veut dire ranger, et (*diatassō* / διατάσσω) règle la place et la tâche de chacun. L'ordre donné est donc d'abord ==un arrangement==. Il suppose quelqu'un qui voit l'ensemble.
+Avant une bataille, un chef range son armée : chacun à son poste. *Tassō* veut dire ranger, et (*diatassō* / διατάσσω) règle la place et la tâche de chacun. L'ordre donné est donc d'abord ==un arrangement==.
 
-L'agent de l'impôt et le soldat vivent sous ce mot. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] répond à ceux qui perçoivent les taxes : « *N'exigez rien de plus que ce qui vous est* diatetagmenon » (*Luc* 3:13). Des soldats conduisent [[Shaʾul-de-Tarsos|Shāʾūl]] de nuit, selon les ordres reçus (*Actes* 23:31). [[Klaudios]] fait partir les *Yəhūdīm* de [[Rome|Rōmē]] (*Actes* 18:2).
+Le verbe sert pour l'impôt, pour l'armée, pour un ordre de l'empereur. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] répond à ceux qui perçoivent les taxes : « *N'exigez rien de plus que ce qui vous est* diatetagmenon » (*Luc* 3:13). Des soldats conduisent [[Shaʾul-de-Tarsos|Shāʾūl]] de nuit, selon les ordres reçus (*Actes* 23:31). [[Klaudios]] fait partir les [[Ioudaioi|Yəhūdīm]] de [[Rome|Rōmē]] (*Actes* 18:2).
 
 ### Dans une maison, dans les assemblées
 

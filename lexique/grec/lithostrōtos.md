@@ -12,7 +12,7 @@
 
 Des pierres étalées côte à côte font un sol. L'adjectif (*lithostrōtos* / λιθόστρωτος) assemble *lithos*, « pierre », et le verbe *strōnnumi*, « étendre ». Le grec le dit surtout d'un sol en mosaïque.
 
-Dans *Jean*, c'est devenu un nom de lieu. [[Pilatos]] fait sortir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et l'on s'installe sur l'estrade du juge, « *au lieu appelé* Lithostrōton, *en hébreu Gabbatha* » (*Jean* 19:13). Le récit donne les deux noms l'un après l'autre. Il ne dit pas que l'un traduit l'autre.
+Dans *Jean*, c'est devenu un nom de lieu. [[Pilatos]] fait sortir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et s'assied sur l'estrade du juge, « *au lieu appelé* Lithostrōton, *en hébreu* [[Gabbatha]] » (*Jean* 19:13). Le récit donne les deux noms l'un après l'autre. Il ne dit pas que l'un traduit l'autre. Le verbe peut aussi se comprendre autrement : [[Pilatos]] y ferait asseoir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 ## D'où nous le savons
 

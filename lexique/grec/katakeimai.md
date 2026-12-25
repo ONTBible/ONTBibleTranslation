@@ -16,7 +16,7 @@ Les cinq autres fois, on mange. Dans un repas de fête, les convives sont étend
 
 Un chapitre de *Marc* les montre l'un après l'autre. On descend par le toit la couche « *où le paralysé* katekeito » (*Marc* 2:4) ; un peu plus loin, dans une maison, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est étendu à table, *katakeisthai*, avec des percepteurs (*Marc* 2:15).
 
-La place où l'on s'étend compte aussi. [[Shaʾul-de-Tarsos|Shāʾūl]] s'inquiète de celui qu'on verrait « *dans un temple d'idoles* katakeimenon » : un autre, à la conscience faible, pourrait en faire autant (*1 Corinthiens* 8:10).
+La place où l'on s'étend compte aussi. [[Shaʾul-de-Tarsos|Shāʾūl]] s'inquiète de celui qu'on verrait « *dans un temple d'idoles* katakeimenon » : un autre, à la conscience faible, pourrait être poussé à manger, lui aussi, ce qu'on a sacrifié aux idoles (*1 Corinthiens* 8:10).
 
 ### Autres emplois grecs
 

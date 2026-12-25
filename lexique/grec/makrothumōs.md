@@ -13,7 +13,7 @@
 
 Écouter quelqu'un sans s'emporter ni le presser : c'est l'écouter (*makrothumōs* / μακροθύμως). L'adverbe vient de *makros*, « long », et de *thumos*, l'ardeur, la colère.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle devant le roi [[Agrippas]]. Il commence par le flatter un peu : tu connais les coutumes et les débats des Yəhūdīm. Puis il demande : « *C'est pourquoi je te prie de m'écouter* makrothumōs » (*Actes* 26:3).
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle devant le roi [[Agrippas]]. Le roi, dit-il, connaît les coutumes et les débats des [[Ioudaioi|Yəhūdīm]]. Puis il demande : « *C'est pourquoi je te prie de m'écouter* makrothumōs » (*Actes* 26:3).
 
 Le discours est long. Ce n'est pas [[Agrippas]] qui l'interrompt, c'est [[Festos|Fēstos]], d'une voix forte (*Actes* 26:24).
 

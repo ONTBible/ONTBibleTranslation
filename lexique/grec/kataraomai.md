@@ -10,9 +10,9 @@
 
 On appelle le malheur sur quelqu'un, par des mots : (*kataraomai* / καταράομαι), c'est maudire. [[Kefaʾ|Kéfāʾ]] retrouve un figuier desséché et dit : « *Rabbi, vois, le figuier que tu* katērasō *est desséché* » (*Marc* 11:21).
 
-Les autres emplois, sauf un, opposent maudire et bénir. « *Bénissez ceux qui vous* katarōmenous » (*Luc* 6:28). « *Bénissez, et ne* katarasthe *pas* » (*Romains* 12:14). Avec la langue, dit la lettre de Jacques, nous bénissons le Père, et nous *katarōmetha* les humains, faits à la ressemblance d'**ʾĔlohīm** (*Jacques* 3:9).
+Dans trois autres versets, maudire s'oppose à bénir. « *Bénissez ceux qui vous* katarōmenous » (*Luc* 6:28). « *Bénissez, et ne* katarasthe *pas* » (*Romains* 12:14). Avec la langue, dit la lettre de Jacques, nous bénissons le Seigneur et Père, et nous *katarōmetha* les humains, faits à la ressemblance d'**ʾĔlohīm** (*Jacques* 3:9).
 
-La Septante, la traduction grecque de la Bible hébraïque, n'offre que quatre emplois comparés. L'un d'eux, dans *Ecclésiaste* 7:22, rend *qillél*, un verbe dont la racine dit ce qui est léger. ==Maudire, en hébreu, peut se dire « rendre léger ».==
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie dans *Ecclésiaste* 7:22 pour *qillél*, un verbe dont la racine dit ce qui est léger. Un dictionnaire y voit l'hébreu habituel derrière ce mot ; le compte automatique, qui n'a que quatre emplois, ne permet pas de le vérifier. ==Maudire, en hébreu, peut se dire « rendre léger ».==
 
 ## D'où nous le savons
 

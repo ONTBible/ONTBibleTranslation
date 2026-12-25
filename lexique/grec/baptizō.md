@@ -14,7 +14,7 @@ Un navire coule, une épée s'enfonce dans une gorge, une coupe plonge dans le g
 
 ### Se laver
 
-Le mot sert pour une purification de tous les jours. En revenant du marché, les *Pəřūshīm* ne mangent pas « *s'ils ne* baptisōntai *pas* » (*Marc* 7:4), s'ils ne se lavent pas à l'eau. L'un d'eux s'étonne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne l'ait pas fait avant le repas (*Luc* 11:38).
+Le mot sert pour une purification de tous les jours. En revenant du marché, les [[Farisaioi|Pəřūshīm]] et les autres [[Ioudaioi|Yəhūdīm]] ne mangent pas « *s'ils ne* baptisōntai *pas* » (*Marc* 7:4), s'ils ne se lavent pas à l'eau. Un des [[Farisaioi|Pəřūshīm]] s'étonne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ne l'ait pas fait avant le repas (*Luc* 11:38).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie très peu. Un cas compte pourtant. [[Naʿaman|Naʿămān]], malade de la peau, descend au [[Yarden|Yařdén]] et s'y trempe sept fois, sur la parole d'[[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Rois* 5:14). L'hébreu a (*wa-yitbol* / וַיִּטְבֹּל), « et il se trempa », de la même racine que **təvīlāh**, l'immersion.
 

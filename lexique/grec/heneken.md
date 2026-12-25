@@ -19,11 +19,11 @@ La raison peut être quelqu'un. On perd sa **nèfèsh** « heneken *moi et la b
 
 ### Derrière ou devant
 
-Une raison peut être derrière nous : ce qui est arrivé. Elle peut être devant : ce qu'on veut obtenir. *Heneken* dit les deux, et une phrase aux Corinthiens passe de l'un à l'autre. [[Shaʾul-de-Tarsos|Shāʾūl]] n'a pas écrit « heneken *celui qui a fait le tort, ni* heneken *celui qui l'a subi, mais* heneken *soit rendu visible votre empressement pour nous* » (*2 Corinthiens* 7:12).
+Une raison peut être derrière nous : ce qui est arrivé. Elle peut être devant : ce qu'on veut obtenir. *Heneken* dit les deux, et une phrase aux Corinthiens passe de l'un à l'autre. [[Shaʾul-de-Tarsos|Shāʾūl]] explique pourquoi il a écrit : « *non pas* heneken *celui qui a fait le tort, ni* heneken *celui qui l'a subi, mais* heneken *que soit rendu visible votre empressement pour nous* » (*2 Corinthiens* 7:12).
 
 ### Plusieurs mots hébreux dessous
 
-La Septante, la traduction grecque de la Bible hébraïque, le met en face de plusieurs mots. Sur 103 emplois comparés, 37 ont (*ʿal* / עַל | *heneken* / ἕνεκεν), « sur », et 32 ont *ləmaʿan*, « à cause de ». L'hébreu peut donc dire la raison comme ==une chose posée sur une autre==.
+La Septante, la traduction grecque de la Bible hébraïque, le met en face de plusieurs mots. Sur 103 emplois comparés, 37 ont (*ʿal* / עַל | *heneken* / ἕνεκεν), « sur », et 32 ont *ləmaʿan*, « à cause de ». L'hébreu peut donc dire la raison ==avec le mot qui dit « sur »==.
 
 On le voit dans un psaume que [[Shaʾul-de-Tarsos|Shāʾūl]] cite : « heneken *toi, nous sommes mis à mort tout le jour* » (*Romains* 8:36). L'hébreu y a *ʿālèkhā*, « sur toi » (*Psaumes* 44:23 (44:22)).
 

@@ -11,9 +11,9 @@
 
 ## Ce que le mot dit
 
-Toute une ville est surveillée pour arrêter un homme. « *À* [[Dammeseq|Dammèsèq]]*, l'*ethnarkhēs *du roi Aretas gardait la ville […] pour me saisir* » (*2 Corinthiens* 11:32). [[Shaʾul-de-Tarsos|Shāʾūl]] s'échappe par une fenêtre, descendu dans une corbeille le long du mur.
+Toute une ville est surveillée pour arrêter un homme. « *À* [[Dammeseq|Dammèsèq]]*, l'*ethnarkhēs *du roi* [[Aretas]] *gardait la ville […] pour me saisir* » (*2 Corinthiens* 11:32). [[Shaʾul-de-Tarsos|Shāʾūl]] s'échappe par une fenêtre, descendu dans une corbeille le long du mur.
 
-L'(*ethnarkhēs* / ἐθνάρχης) est, mot à mot, « celui qui commande un peuple », d'*ethnos* et d'*arkhō*. Dans cette phrase, il agit ==pour un roi==. Ailleurs, le titre désigne un chef de tribu, ou un magistrat des *Yəhūdīm*. Ce que cet homme gouvernait au juste, le verset ne le dit pas.
+L'(*ethnarkhēs* / ἐθνάρχης) est, mot à mot, « celui qui commande un peuple », d'*ethnos* et d'*arkhō*. Dans cette phrase, il agit ==pour un roi==. Ailleurs, le titre désigne un chef de tribu, ou un magistrat des [[Ioudaioi|Yəhūdīm]]. Ce que cet homme gouvernait au juste, le verset ne le dit pas.
 
 ## D'où nous le savons
 

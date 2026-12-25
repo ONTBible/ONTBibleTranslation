@@ -12,7 +12,7 @@
 
 Une servante regarde [[Kefaʾ|Kéfāʾ]], dans la cour du **kohén gādōl**, et dit qu'il était avec [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. « *Mais il* ērnēsato, *disant : Je ne sais pas et je ne comprends pas ce que tu dis* » (*Marc* 14:68). Le verbe (*arneomai* / ἀρνέομαι) veut d'abord dire cela : répondre non.
 
-On peut nier un fait. On peut aussi refuser ce qui est offert : [[Mosheh|Moshèh]], devenu grand, *ērnēsato* d'être appelé fils de la fille de [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Hébreux* 11:24).
+On peut nier un fait. On peut aussi refuser ce qui est offert : [[Mosheh|Moshèh]], devenu grand, *ērnēsato* d'être appelé fils de la fille de [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] (*Hébreux* 11:24).
 
 ### Ne plus reconnaître quelqu'un
 
@@ -22,7 +22,7 @@ Cela se fait en public, devant des témoins. À [[Yerushalayim|Yəřūshālayim]
 
 ### Se dire non
 
-L'objet peut être soi-même. Qui veut venir derrière [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *qu'il s'*arnēsasthō *lui-même* » (*Luc* 9:23). Dans la seconde lettre à [[Timoteos|Timotheos]], la même tournure prend un autre sens. De l'Oint, il est dit : « *si nous manquons de confiance, lui reste digne de confiance ; il ne peut* s'arnēsasthai *lui-même* » (*2 Timothée* 2:13). Là, il s'agit de démentir ce que l'on est.
+L'objet peut être soi-même. Qui veut venir derrière [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *qu'il s'*arnēsasthō *lui-même* » (*Luc* 9:23). Dans la seconde lettre à [[Timoteos|Timotheos]], la même tournure prend un autre sens. De l'Oint, il est dit : « *si nous manquons de confiance, lui reste digne de confiance ; il ne peut s'*arnēsasthai *lui-même* » (*2 Timothée* 2:13). Là, il s'agit de démentir ce que l'on est.
 
 ## D'où nous le savons
 

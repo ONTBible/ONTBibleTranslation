@@ -20,7 +20,7 @@ Le poids, le plus souvent, est une personne. Des disciples n'ont pas pu guérir 
 
 ### Écouter jusqu'au bout
 
-On supporte aussi un discours, et c'est alors l'écouter. Le gouverneur [[Gallion|Galliōn]] dit aux *Yəhūdīm* qu'il les aurait écoutés s'il y avait eu un délit (*Actes* 18:14). Et un temps viendra où les gens « *ne supporteront pas le sain enseignement* » (*2 Timothée* 4:3).
+On supporte aussi un discours, et c'est alors l'écouter. Le gouverneur [[Gallion|Galliōn]] dit aux [[Ioudaioi|Yəhūdīm]] qu'il les aurait écoutés s'il y avait eu un délit (*Actes* 18:14). Et un temps viendra où les gens « *ne supporteront pas le sain enseignement* » (*2 Timothée* 4:3).
 
 ## D'où nous le savons
 

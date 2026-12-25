@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Il fait nuit, la terre est peut-être proche, et personne ne la voit. Un marin laisse filer dans l'eau un poids au bout d'une corde pour connaître la profondeur. C'est (*bolizō* / βολίζω) : ==jeter la sonde==. Le verbe vient de *bolis*, le plomb que l'on lance.
+Pour connaître la profondeur, on laisse filer dans l'eau un poids au bout d'une corde. C'est (*bolizō* / βολίζω) : ==jeter la sonde==. Le verbe vient de *bolis*, le plomb que l'on lance.
 
 Il paraît deux fois, dans le même verset. C'est la quatorzième nuit de dérive. Vers minuit, les matelots soupçonnent qu'une terre approche. « *Ayant jeté la sonde, ils trouvèrent vingt brasses ; un peu plus loin, ils la jetèrent encore et trouvèrent quinze brasses* » (*Actes* 27:28).
 

@@ -11,7 +11,7 @@
 
 Le corps refuse un aliment, l'estomac se soulève. Le verbe (*bdelussomai* / βδελύσσομαι) se dit en grec de ce dégoût-là, puis de tout ce dont on se détourne avec horreur. Abbott-Smith le rattache à un verbe qui veut dire « puer ».
 
-Dans la Septante, la traduction grecque ancienne, quatorze emplois ont pu être comparés. Deux verbes hébreux s'y trouvent dessous quatre fois chacun. L'un d'eux, *shiqqéts* (שִׁקֵּץ), sert pour les bêtes qu'on ne mange pas (*Lévitique* 11:11). La table n'est donc pas loin.
+Dans la Septante, la traduction grecque ancienne, quatorze emplois ont pu être comparés. Deux verbes hébreux s'y trouvent dessous quatre fois chacun. C'est peu. L'un d'eux, *shiqqéts* (שִׁקֵּץ), dit la répugnance à avoir pour le cadavre de bêtes qu'on ne mange pas (*Lévitique* 11:11).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] interpelle celui qui enseigne les autres : « *toi qui as les idoles en horreur, tu pilles les temples ?* », *ho bdelussomenos ta eidōla* (*Romains* 2:22).
 

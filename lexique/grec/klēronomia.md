@@ -10,7 +10,7 @@
 
 ### Le bien qu'on se partage
 
-« *Maître, dis à mon frère de partager avec moi la* klēronomia » (*Luc* 12:13). Un homme crie cela du milieu de la foule. La (*klēronomia* / κληρονομία) est l'héritage, le bien qui passe aux enfants. Le mot peut aussi désigner une propriété, sans que personne soit mort. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] refuse de servir de juge entre les deux frères.
+« *Maître, dis à mon frère de partager avec moi la* klēronomia » (*Luc* 12:13). C'est un homme dans la foule qui demande cela. La (*klēronomia* / κληρονομία) est l'héritage, le bien qui passe aux enfants. Le mot peut aussi désigner une propriété, sans que personne soit mort. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] refuse de servir de juge entre les deux frères.
 
 ### Une terre, et un peuple
 
@@ -22,7 +22,7 @@ L'hébreu retourne aussi l'image. [[Shelomoh|Shəlomoh]] prie **YHWH** pour [[Yi
 
 [[Stefanos]] rappelle qu'**ʾĔlohīm** n'a donné à [[ʾAvraham|ʾAvřāhām]] « *aucune* klēronomia *dans ce pays, pas même de quoi poser le pied* » (*Actes* 7:5). Il la lui a seulement promise, quand il n'avait pas d'enfant.
 
-La lettre aux Éphésiens parle encore d'un bien attendu. La **Řūaḥ** de la promesse y est « *les arrhes de notre* klēronomia » (*Éphésiens* 1:14), le premier versement qui engage le reste. La même lettre nomme plus loin « *sa* klēronomia *parmi les* **qādōsh** » (*Éphésiens* 1:18) : cette fois, c'est celle d'**ʾĔlohīm**.
+La lettre aux Éphésiens parle encore d'un bien attendu. La **Řūaḥ** de la promesse y est « *les arrhes de notre* klēronomia » (*Éphésiens* 1:14), le premier versement qui engage le reste. La même lettre nomme plus loin « *sa* klēronomia *parmi les* **qādōsh** » (*Éphésiens* 1:18). « Sa » renvoie à **ʾĔlohīm** : on peut y lire l'héritage qu'il donne, ou celui qu'il a lui-même en eux.
 
 ## D'où nous le savons
 

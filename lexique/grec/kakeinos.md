@@ -10,7 +10,7 @@
 
 ### Et lui
 
-Un maître de vigne envoie un serviteur : on le bat. Il en envoie un autre, « kakeinon, *ils le frappèrent à la tête et l'outragèrent* » (*Marc* 12:4). Puis un autre, « kakeinon, *ils le tuèrent* » (*Marc* 12:5). Le mot revient à chaque envoi, comme on compte.
+Un maître de vigne envoie un serviteur : on le bat. Il en envoie un autre, « kakeinon, *ils le frappèrent à la tête et l'outragèrent* » (*Marc* 12:4). Puis un autre, « kakeinon, *ils le tuèrent* » (*Marc* 12:5). Le mot reprend chaque fois celui qu'on vient d'envoyer.
 
 (*kakeinos* / κἀκεῖνος) soude *kai*, « et, aussi », et *ekeinos*, « celui-là ». *Ekeinos* montre quelqu'un à distance : celui dont on parlait, celui qui est de l'autre côté. Le mot change de forme selon la personne ou la chose désignée, et selon son rôle dans la phrase.
 
@@ -22,7 +22,7 @@ Quand *kai* veut dire « aussi », le mot met deux personnes sur le même rang
 
 ### La personne d'en face
 
-Dans une parabole, un homme frappe chez un ami à minuit pour lui emprunter trois pains. Le récit passe de l'un à l'autre par ce seul mot : « kakeinos, *de l'intérieur, répondrait : Ne me cause pas d'ennuis* » (*Luc* 11:7).
+Dans une parabole, un homme va chez un ami à minuit pour lui emprunter trois pains. Le récit passe de l'un à l'autre par ce seul mot : « kakeinos, *de l'intérieur, répondrait : Ne me cause pas d'ennuis* » (*Luc* 11:7).
 
 ## D'où nous le savons
 

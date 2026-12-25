@@ -25,7 +25,7 @@ Le trentième emploi est dans *Jean*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à 
 
 ### Un autre agneau
 
-Quand [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] montre l'agneau d'**ʾĔlohīm** (*Jean* 1:29), le grec a un mot différent, *amnos*. La Septante, la traduction grecque de la Bible hébraïque, emploie *arnion* assez peu, et pour plusieurs mots hébreux. L'un de ces passages est celui où Jérémie se compare à un agneau apprivoisé qu'on mène à l'abattage (*Jérémie* 11:19).
+Quand [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] montre l'agneau d'**ʾĔlohīm** (*Jean* 1:29), le grec a un mot différent, *amnos*. La Septante, la traduction grecque de la Bible hébraïque, emploie *arnion* assez peu, et pour plusieurs mots hébreux. L'un de ces passages est celui où [[Yirmeyahu|Yiřməyāhū]] se compare à un agneau apprivoisé qu'on mène à l'abattage (*Jérémie* 11:19).
 
 ## D'où nous le savons
 

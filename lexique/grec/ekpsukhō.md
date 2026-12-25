@@ -11,7 +11,7 @@
 
 Perdre connaissance, chercher son souffle, rendre le dernier : (*ekpsukhō* / ἐκψύχω) couvre tout cela en grec. Au passif, le verbe se dit d'un corps entièrement refroidi.
 
-Il ne paraît que dans les *Actes*, pour trois morts subites. [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] a gardé une part de l'argent en faisant croire qu'il donnait tout. [[Kefaʾ|Kéfāʾ]] le lui dit. « *En entendant ces paroles,* [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] *tomba et* exepsuxen » (*Actes* 5:5). [[Shappiraʾ|Shappīřāʾ]], sa femme, tombe de même un peu plus tard (*Actes* 5:10).
+Il ne paraît que dans les *Actes*, pour trois morts. [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] a vendu un bien, gardé une part de l'argent, et menti. [[Kefaʾ|Kéfāʾ]] le lui dit. « *En entendant ces paroles,* [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]] *tomba et* exepsuxen » (*Actes* 5:5). [[Shappiraʾ|Shappīřāʾ]], sa femme, tombe de même un peu plus tard (*Actes* 5:10).
 
 Le troisième est un roi. La foule crie à [[Herodes-roi-qui-arrête-Kefaʾ|Hērōdēs]] qu'il a la voix d'un **ʾĕlohīm**. Un **malʾākh** du Seigneur le frappe, « *parce qu'il n'avait pas donné la* **kāvōd** *à* **ʾĔlohīm** ; *et, mangé des vers, il* exepsuxen » (*Actes* 12:23).
 

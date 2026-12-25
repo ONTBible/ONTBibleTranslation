@@ -12,7 +12,7 @@
 
 Il sert pour l'endroit où l'on est et pour celui où l'on vient. Au puits, une femme de [[Shomron|Shoməřōn]] ne voudrait plus « *passer* enthade *pour puiser* » ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui répond : « *Va, appelle ton mari, et viens* enthade » (*Jean* 4:15-16). Le français dit « ici » dans les deux cas, lui aussi.
 
-Les Grecs l'employaient encore pour ==ce monde-ci, face au monde d'en bas==. Aucun de ses huit emplois ne va jusque-là. Dans les Actes, c'est la maison où loge [[Kefaʾ|Kéfāʾ]] (*Actes* 10:18), ou une prison : « *Ne te fais aucun mal, car nous sommes tous* enthade ! », crie [[Shaʾul-de-Tarsos|Shāʾūl]] à son gardien (*Actes* 16:28).
+Les Grecs l'employaient encore pour ==ce monde-ci, face au monde d'en bas==. Aucun de ses huit emplois ne va jusque-là. Dans les Actes, c'est par exemple la maison où loge [[Kefaʾ|Kéfāʾ]] (*Actes* 10:18), ou une prison : « *Ne te fais aucun mal, car nous sommes tous* enthade ! », crie [[Shaʾul-de-Tarsos|Shāʾūl]] à son gardien (*Actes* 16:28).
 
 ## D'où nous le savons
 

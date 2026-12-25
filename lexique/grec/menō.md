@@ -16,19 +16,17 @@ Le verbe (*menō* / μένω) dit ==rester là où l'on est==. On loge chez quel
 
 Une chose *menei* quand elle dure. L'ouvrage qu'on a bâti résiste, ou non, à l'épreuve : « *si l'ouvrage de quelqu'un* menei » (*1 Corinthiens* 3:14). Les Grecs le disaient d'un serment qui tient, d'un vin qui se garde, et des étoiles fixes, à côté de celles qui errent.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 14 emplois comparés sur 33 rendent (*ʿāmad* / עָמַד | *menō* / μένω), « se tenir debout ». Huit autres rendent *qūm*, « se lever, se dresser ». ==Là où le grec reste, l'hébreu est debout.==
+Dans la Septante, la traduction grecque de la Bible hébraïque, 14 emplois comparés sur 33 rendent (*ʿāmad* / עָמַד | *menō* / μένω), « se tenir debout ». Huit autres rendent *qūm*, « se lever, se dresser ». ==Là où le grec reste, l'hébreu est souvent debout.==
 
-[[Yeshaʿyahu|Yəshaʿyāhū]] écrit que l'herbe sèche, et que le **dāvāř** de notre **ʾĔlohīm** « yāqūm », se dresse, pour toujours (*Ésaïe* 40:8). La première lettre de [[Kefaʾ|Kéfāʾ]] reprend ce verset en grec : « *la parole du Seigneur* menei » (*1 Pierre* 1:25).
+[[Yeshaʿyahu|Yəshaʿyāhū]] écrit que l'herbe sèche, et que le **dāvāř** de notre **ʾĔlohīm** *yāqūm*, se dresse, pour toujours (*Ésaïe* 40:8). La première lettre de [[Kefaʾ|Kéfāʾ]] reprend ce verset en grec : « *la parole du Seigneur* menei » (*1 Pierre* 1:25).
 
 ### Rester en quelqu'un
 
-L'évangile et la première lettre de Jean portent à eux deux 64 des 118 emplois. On n'y demeure plus seulement dans une maison. La **Řūaḥ** descend comme une colombe, « *et elle* emeinen *sur lui* » (*Jean* 1:32). Puis vient la vigne : « Meinate *en moi, et moi en vous* » (*Jean* 15:4). Le sarment ne porte pas de fruit s'il ne *menē* pas dans la vigne.
-
-L'image est simple et exigeante. Un sarment ne visite pas la vigne.
+Le livre de *Jean* et sa première lettre portent à eux deux 64 des 118 emplois. On n'y demeure plus seulement dans une maison. La **Řūaḥ** descend comme une colombe, « *et elle* emeinen *sur lui* » (*Jean* 1:32). Puis vient la vigne : « Meinate *en moi, et moi en vous* » (*Jean* 15:4). Le sarment ne porte pas de fruit s'il ne *menē* pas dans la vigne.
 
 ### Attendre
 
-Le verbe peut enfin prendre un complément : *menō* quelqu'un, c'est l'attendre. Des compagnons de [[Shaʾul-de-Tarsos|Shāʾūl]] « emenon » le reste du groupe à [[Troas|Trōas]] (*Actes* 20:5). Et ce qui l'attend, lui, à [[Yerushalayim|Yəřūshālayim]], ce sont « *des liens et des détresses* » qui « menousin » (*Actes* 20:23).
+Le verbe peut enfin prendre un complément : *menō* quelqu'un, c'est l'attendre. Des compagnons de [[Shaʾul-de-Tarsos|Shāʾūl]] sont partis devant : « *ils nous* emenon *à* [[Troas|Trōas]] » (*Actes* 20:5). Lui-même va vers [[Yerushalayim|Yəřūshālayim]], et la **Řūaḥ ha-Qodèsh** l'avertit de ville en ville : « *des liens et des détresses me* menousin » (*Actes* 20:23).
 
 ## D'où nous le savons
 

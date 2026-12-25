@@ -10,7 +10,7 @@
 
 Un vieux vêtement est déchiré. On pose une pièce dessus et on la coud : c'est (*epiraptō* / ἐπιράπτω), « coudre sur ».
 
-« *Personne* n'epiraptei *une pièce de tissu non foulé sur un vieux vêtement* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 2:21). Non foulé : l'artisan ne l'a pas encore travaillé. Sinon, poursuit-il, la pièce tire sur le vêtement, le neuf arrache le vieux, et la déchirure devient pire. On venait de lui demander pourquoi ses disciples ne jeûnaient pas.
+« *Personne* n'epiraptei *une pièce de tissu non foulé sur un vieux vêtement* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 2:21). Non foulé : l'artisan ne l'a pas encore travaillé. Sinon, poursuit-il, la pièce neuve arrache quelque chose au vieux vêtement, et la déchirure devient pire. On venait de lui demander pourquoi ses disciples ne jeûnaient pas.
 
 ## D'où nous le savons
 

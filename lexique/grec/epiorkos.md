@@ -11,7 +11,7 @@
 
 Dans l'*Iliade*, c'est le serment qui est (*epiorkos* / ἐπίορκος) : juré à faux. L'adjectif passe ensuite à l'homme qui l'a prononcé, le parjure.
 
-En *Zacharie* 5:3, un rouleau volant porte une malédiction contre le voleur et contre « celui qui jure ». L'hébreu n'en dit pas plus. La Septante, la traduction grecque de la Bible hébraïque, emploie ici *epiorkos* : elle précise que le serment est faux.
+En *Zacharie* 5:3, un rouleau volant porte une malédiction contre le voleur et contre « celui qui jure ». L'hébreu attend le verset suivant pour préciser : celui qui jure faussement par le **Shém** de **YHWH**. La Septante, la traduction grecque de la Bible hébraïque, emploie *epiorkos* dès le premier verset.
 
 La première lettre à [[Timoteos|Timotheos]] range les *epiorkoi* dans une liste de ceux pour qui la loi est posée. Ils viennent juste après « *les menteurs* » (*1 Timothée* 1:10).
 

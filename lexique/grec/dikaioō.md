@@ -10,13 +10,13 @@
 
 Deux hommes en procès se présentent devant un juge. Il doit dire lequel a raison. Le verbe (*dikaioō* / δικαιόω) est bâti sur *dikaios*, « juste ». Il veut dire tenir pour juste, déclarer juste, montrer qu'on l'était.
 
-On peut le faire pour plus grand que soi. Le peuple et les collecteurs d'impôts, en se faisant immerger par [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], « edikaiōsan **ʾĔlohīm** » (*Luc* 7:29). Ils ne l'ont pas rendu juste : ils ont reconnu qu'il l'était.
+On peut le faire pour plus grand que soi. Le peuple et les collecteurs d'impôts, qui s'étaient fait immerger par [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], « edikaiōsan **ʾĔlohīm** » (*Luc* 7:29). Ils ne l'ont pas rendu juste : ils ont reconnu qu'il l'était.
 
 ### Le verbe du tribunal
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a douze fois sur quatorze (*tsādéq* / צָדֵק | *dikaioō* / δικαιόω), être **tsaddīq**, ou déclarer **tsaddīq**. *Ésaïe* 5:23 l'emploie contre ceux qui, pour un cadeau, donnent raison au **řāshāʿ**.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] dit pourtant d'**ʾĔlohīm** qu'il est « *celui qui* dikaiounta *l'impie* » (*Romains* 4:5). ==Le geste reproché au juge qu'on achète est ici celui d'**ʾĔlohīm**.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle pourtant de faire confiance « *à celui* dikaiounta *l'impie* », celui qui donne raison à l'impie (*Romains* 4:5). ==Le geste reproché au juge qu'on achète est ici celui d'**ʾĔlohīm**.==
 
 ### Par quoi ?
 

@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-Un cheval ronge son mors, on se mord les doigts, on dévore. (*brukhō* / βρύχω) est de ces verbes où l'on entend les dents. Il a fini par vouloir dire surtout les grincer.
+Un cheval ronge son mors, on se mord les doigts, on dévore. (*brukhō* / βρύχω) se dit de tout cela, et aussi des dents que l'on grince.
 
 Dans deux psaumes, la Septante, la traduction grecque de la Bible hébraïque, l'emploie pour le **řāshāʿ** qui grince des dents (*Psaumes* 37:12 et 112:10).
 
-C'est le geste des hommes qui viennent d'entendre [[Stefanos]] : ils « *étaient déchirés dans leur* **lév**, *et ils* ebrukhon *les dents contre lui* » (*Actes* 7:54). Quelques versets plus loin, ils se jettent sur lui et lui lancent des pierres. Ici, ==c'est la rage==, et elle a une cible.
+C'est le geste des hommes qui viennent d'entendre [[Stefanos]] : ils « *étaient déchirés dans leur* **lév**, *et ils* ebrukhon *les dents contre lui* » (*Actes* 7:54). Quelques versets plus loin, ils se jettent sur lui et lui lancent des pierres.
 
 ## D'où nous le savons
 

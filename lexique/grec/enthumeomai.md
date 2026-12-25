@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-[[Yosef-epoux-de-Miryam|Yōséf]] a décidé de renvoyer [[Miryam-mère-de-Yeshuaʿ|Miřyām]] en secret, sans l'exposer. « *Comme il* enthumēthentos *cela* », un **malʾākh** du Seigneur lui apparaît en rêve (*Matthieu* 1:20). Le verbe (*enthumeomai* / ἐνθυμέομαι) veut dire retourner une chose en soi, la peser.
+[[Yosef-epoux-de-Miryam|Yōséf]] veut renvoyer [[Miryam-mère-de-Yeshuaʿ|Miřyām]] en secret, sans l'exposer. « *Comme il* enthumēthentos *cela* », un **malʾākh** du Seigneur lui apparaît en rêve (*Matthieu* 1:20). Le verbe (*enthumeomai* / ἐνθυμέομαι) veut dire retourner une chose en soi, la peser.
 
 Il est bâti sur *thumos*, le mot de l'ardeur et de la colère. « Réfléchir » est donc un peu froid. Chez les Grecs, le verbe va de la réflexion au souci : ==se laisser prendre par une affaire==, s'en inquiéter, s'en irriter même, ou former un plan.
 
-Le second emploi est un reproche. Des scribes ont dit en eux-mêmes que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] blasphème. Il voit leurs pensées et demande : « *Pourquoi* enthumeisthe *des choses mauvaises dans vos* **lév** *?* » (*Matthieu* 9:4). Le **lév** est le lieu où l'on délibère.
+Le second emploi est un reproche. Des scribes ont dit en eux-mêmes que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] blasphème. Il connaît leurs pensées et demande : « *Pourquoi* enthumeisthe *des choses mauvaises dans vos* **lév** *?* » (*Matthieu* 9:4). Le **lév** est le lieu où l'on délibère.
 
 ## D'où nous le savons
 

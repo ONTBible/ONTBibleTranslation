@@ -10,7 +10,7 @@ Un aveugle est assis au bord du chemin, à la sortie de [[Yeriḥo|Yəřīḥō]
 
 Chez les Grecs, l'animal qui perd ses cornes *apoballei*, et le marin qui jette sa cargaison à la mer aussi. De là un second sens : perdre. On perd ainsi un pouvoir, un héritage, une armée.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] garde l'image de l'habit, au moment où la nuit finit : « apobalōmetha *donc les œuvres des ténèbres, et revêtons les armes de la lumière* » (*Romains* 13:12).
+[[Shaʾul-de-Tarsos|Shāʾūl]] garde l'image de l'habit, quand la nuit est avancée et le jour tout proche : « apobalōmetha *donc les œuvres des ténèbres, et revêtons les armes de la lumière* » (*Romains* 13:12).
 
 La lettre aux Hébreux met en garde. Il y a une chose à ne pas lancer au loin : « n'apobalēte *donc pas votre assurance, qui a une grande rétribution* » (*Hébreux* 10:35). Jeter ou perdre, les deux s'entendent.
 

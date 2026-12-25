@@ -8,7 +8,7 @@
 
 Un moucheron, un moustique : le (*kōnōps* / κώνωψ) est un tout petit insecte volant.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'adresse aux scribes et aux *Pəřūshīm*. Ils donnent la dîme de la menthe, de l'aneth et du cumin, et laissent ce qui pèse le plus dans la *Tōřāh* : le jugement, la bonté, la confiance. L'image suit : « *Guides aveugles, qui filtrez le* kōnōpa *et avalez le chameau !* » (*Matthieu* 23:24).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'adresse aux scribes et aux [[Farisaioi|Pəřūshīm]]. Ils donnent la dîme de la menthe, de l'aneth et du cumin, et laissent ce qui pèse le plus dans la *Tōřāh* : le jugement, la bonté, la confiance. L'image suit : « *Guides aveugles, qui filtrez le* kōnōpa *et avalez le chameau !* » (*Matthieu* 23:24).
 
 ## D'où nous le savons
 

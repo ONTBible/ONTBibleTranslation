@@ -10,7 +10,7 @@ Un tout petit mot remplace une phrase : (*eni* / ἔνι), « il y a », « i
 
 Ses six emplois dans ces textes sont tous précédés de *ouk*, « ne pas ». ==Il ne sert ici qu'à dire ce qu'il n'y a pas.==
 
-Le plus connu est dans la lettre aux Galates, où il revient trois fois : « Ouk eni *de* Yəhūdī *ni de Grec,* ouk eni *d'esclave ni d'homme libre,* ouk eni *de mâle et femelle* » (*Galates* 3:28). La lettre aux Colossiens a une liste voisine (*Colossiens* 3:11).
+Le plus connu est dans la lettre aux Galates, où il revient trois fois : « Ouk eni *de* [[Ioudaioi|Yəhūdī]] *ni de Grec,* ouk eni *d'esclave ni d'homme libre,* ouk eni *de mâle et femelle* » (*Galates* 3:28). La lettre aux Colossiens a une liste voisine (*Colossiens* 3:11).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] en fait aussi un reproche aux Corinthiens, qui portent leurs querelles au tribunal : « *Ainsi,* ouk eni *parmi vous aucun sage […] ?* » (*1 Corinthiens* 6:5). Et la lettre de Jacques le dit du Père des lumières : chez lui, pas de variation (*Jacques* 1:17).
 

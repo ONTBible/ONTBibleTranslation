@@ -10,7 +10,7 @@
 
 Un homme parle aux dieux et demande quelque chose : un enfant, ou la ruine d'un ennemi. Le même mot grec couvre les deux, (*ara* / ἀρά), la prière et la malédiction.
 
-Dans la Septante, il rend 17 fois sur 23 le mot (*ʾālāh* / אָלָה | *ara* / ἀρά), le serment. ==Un serment porte en lui le malheur promis à qui le trahit== : en *Deutéronome* 29:19 (29:20), la *ʾālāh* écrite dans le livre vient se coucher sur cet homme-là.
+Dans la Septante, il rend 17 fois sur 23 le mot (*ʾālāh* / אָלָה | *ara* / ἀρά), le serment. ==Un serment porte en lui le malheur promis à qui le trahit== : en *Deutéronome* 29:19 (29:20), la *ʾālāh* écrite dans le livre vient se coucher sur celui qui l'a entendue et s'est cru à l'abri.
 
 Le mot paraît une seule fois ici, dans une citation : « *leur bouche est pleine* d'aras *et d'amertume* » (*Romains* 3:14). La phrase vient de *Psaumes* 10:7, où l'hébreu a bien *ʾālāh*.
 

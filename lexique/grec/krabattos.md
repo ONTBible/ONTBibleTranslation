@@ -11,15 +11,15 @@
 
 ### Un lit léger
 
-Une paillasse, un lit de camp qu'un homme peut porter seul : c'est le (*krabattos* / κράβαττος). Le mot n'est pas du beau grec : on le dit venu de Macédoine, et les amateurs de bon style le condamnaient. Le latin en a fait *grabatus*, et nous « grabat ».
+Une paillasse, un lit de camp qu'un homme peut porter seul : c'est le (*krabattos* / κράβαττος). Le mot n'est pas du beau grec : on le dit venu de Macédoine, et les amateurs de bon style le condamnaient. Le latin a le même mot, *grabatus*, et nous « grabat ».
 
 *Marc* l'emploie sans gêne. Quatre hommes portent un paralysé ; la foule bloque la porte ; ils ouvrent le toit et « *descendent le* krabatton *où le paralysé était couché* » (*Marc* 2:4). *Luc* raconte la même scène avec d'autres mots, *klinē* et *klinidion*, « lit » et « petit lit » (*Luc* 5:18-19).
 
 ### Porter ce qui portait
 
-« *Lève-toi, prends ton* krabatton *et marche* » (*Jean* 5:8). L'ordre est presque le même chez *Marc* (*Marc* 2:9). ==L'homme emporte ce qui le portait.==
+« *Lève-toi, prends ton* krabatton *et marche* » (*Jean* 5:8). *Marc* a presque les mêmes mots (*Marc* 2:9). ==L'homme emporte ce qui le portait.==
 
-Chez *Jean*, le lit fait aussitôt une affaire. C'est le *shabbāth*, et on dit à l'homme guéri : « *il ne t'est pas permis de prendre ton* krabatton » (*Jean* 5:10).
+Chez *Jean*, le lit fait aussitôt une affaire. C'est le *shabbāth*, et on dit à l'homme guéri : « *il ne t'est pas permis de prendre le* krabatton » (*Jean* 5:10).
 
 ### Dans la rue
 

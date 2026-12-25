@@ -26,4 +26,4 @@ epifanēs · epifanē
 ## Source
 
 G2016 · ἐπιφανής
-Thème : temps et nombres
+Thème : taille et qualité

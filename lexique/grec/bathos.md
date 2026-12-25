@@ -13,7 +13,7 @@
 
 Dans la parabole du semeur, c'est la terre qui en manque. La graine tombée sur la pierre lève tout de suite, « *parce qu'elle n'avait pas de* bathos *de terre* » (*Matthieu* 13:5).
 
-Le mot mesure aussi ce qu'on ne peut pas voir jusqu'au bout. « *Ô* bathos *de richesse, de* **ḥokhmāh** *et de connaissance* d'**ʾĔlohīm** *!* » (*Romains* 11:33). La **Řūaḥ**, elle, sonde tout, « *même les* bathē d'**ʾĔlohīm** » (*1 Corinthiens* 2:10). Et des disciples très pauvres le sont « *jusqu'au* bathos » (*2 Corinthiens* 8:2).
+Le mot mesure aussi ce qu'on ne peut pas voir jusqu'au bout. « *Ô* bathos *de richesse, de* **ḥokhmāh** *et de connaissance* d'**ʾĔlohīm** *!* » (*Romains* 11:33). La **Řūaḥ**, elle, sonde tout, « *même les* bathē d'**ʾĔlohīm** » (*1 Corinthiens* 2:10). En [[Makedonia]], des disciples sont pauvres « *jusqu'au* bathous » (*2 Corinthiens* 8:2).
 
 Le grec compte dans les deux sens : *bathos* peut se dire d'une hauteur, vue d'en haut ou d'en bas. [[Shaʾul-de-Tarsos|Shāʾūl]] sépare pourtant les deux quand il écrit que « *ni hauteur, ni* bathos » ne pourra nous arracher à l'amour d'**ʾĔlohīm** (*Romains* 8:39).
 

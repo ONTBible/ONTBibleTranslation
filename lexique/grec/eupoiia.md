@@ -8,7 +8,7 @@
 
 Faire du bien à quelqu'un, et le bien qu'on lui a fait : (*eupoiia* / εὐποιΐα) dit l'acte et parfois le bienfait lui-même. Le mot réunit *eu*, « bien », et *poieō*, « faire ».
 
-La lettre aux Hébreux le place près de l'autel. Elle vient d'appeler « sacrifice » la louange, le fruit des lèvres. Elle ajoute les mains : « *N'oubliez pas* l'eupoiias *et le partage, car c'est à de tels sacrifices que* **ʾĔlohīm** *prend plaisir* » (*Hébreux* 13:16).
+La lettre aux Hébreux le place près de l'autel. Elle vient d'appeler « sacrifice » la louange, le fruit des lèvres. Puis elle ajoute : « *N'oubliez pas* l'eupoiias *et le partage, car c'est à de tels sacrifices que* **ʾĔlohīm** *prend plaisir* » (*Hébreux* 13:16).
 
 ## D'où nous le savons
 

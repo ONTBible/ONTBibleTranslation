@@ -18,7 +18,7 @@ On prépare aussi une place à un autre. « *Je vais vous* hetoimasai *un* **m�
 
 ### Rendre ferme
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 54 emplois comparés sur 70 ont (*kūn* / כּוּן | *hetoimazō* / ἑτοιμάζω). Ce verbe hébreu dit établir, faire tenir, et aussi préparer. ==Ce qui est prêt, pour lui, est ce qui tient.==
+Dans la Septante, la traduction grecque de la Bible hébraïque, 54 emplois comparés sur 70 ont (*kūn* / כּוּן | *hetoimazō* / ἑτοιμάζω). Ce verbe hébreu dit établir, faire tenir, et aussi préparer. ==Un seul verbe hébreu pour ce qui est ferme et ce qui est prêt.==
 
 ### Le chemin
 

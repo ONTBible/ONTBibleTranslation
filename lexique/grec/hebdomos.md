@@ -13,7 +13,7 @@
 
 La lettre aux Hébreux le cite ainsi : « **ʾĔlohīm** *se reposa au jour* hebdomē *de toutes ses œuvres* » (*Hébreux* 4:4). L'hébreu de *Genèse* 2:2 porte (*shəvīʿī* / שְׁבִיעִי | *hebdomos* / ἕβδομος). Les deux mots se répondent 79 fois sur 93 emplois comparés dans la Septante, la traduction grecque de la Bible hébraïque.
 
-La lettre de Jude compte les générations : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] est « hebdomos *depuis* **ʾĀdām** » (*Jude* 1:14). Dans l'*Apocalypse*, c'est un sceau. À l'ouverture du *hebdomos*, « *il y eut un silence dans le* **shāmayim**, *d'environ une demi-heure* » (*Apocalypse* 8:1). Chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], c'est l'heure où la fièvre quitte un enfant (*Jean* 4:52).
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] compte les générations : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] est « hebdomos *depuis* **ʾĀdām** » (*Jude* 1:14). Dans l'*Apocalypse*, le mot compte entre autres les sceaux. Quand l'Agneau ouvre l'*hebdomos*, « *il y eut un silence dans le* **shāmayim**, *d'environ une demi-heure* » (*Apocalypse* 8:1). Chez [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], c'est l'heure où la fièvre quitte un enfant (*Jean* 4:52).
 
 ## D'où nous le savons
 

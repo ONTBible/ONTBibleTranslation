@@ -10,7 +10,7 @@
 
 On fait jurer quelqu'un. On prend le Seigneur à témoin, et l'autre se trouve lié. Le verbe (*enorkizō* / ἐνορκίζω) contient *horkos*, le serment.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie à la fin d'une lettre, juste avant l'adieu : « Enorkizō *vous, par le Seigneur, que la lettre soit lue à tous les frères* » (*1 Thessaloniciens* 5:27). La demande paraît simple. La formule, elle, est solennelle : ==tous doivent entendre la lettre==, et ceux qui la reçoivent en répondent devant le Seigneur.
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie à la fin d'une lettre, juste avant l'adieu : « Enorkizō *vous, par le Seigneur, que la lettre soit lue à tous les frères* » (*1 Thessaloniciens* 5:27). La demande paraît simple. La formule, elle, est solennelle : ==tous doivent entendre la lettre==.
 
 ## D'où nous le savons
 

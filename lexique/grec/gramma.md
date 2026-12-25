@@ -19,7 +19,7 @@ Au pluriel, *grammata*, les caractères deviennent un document. C'est une reconn
 
 ### La lettre et la **Řūaḥ**
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] oppose le *gramma* à la **Řūaḥ**. Il se dit serviteur d'une **bəřīth** nouvelle, « *non du* grammatos, *mais de la* **Řūaḥ** *; car le* gramma *tue, et la* **Řūaḥ** *fait vivre* » (*2 Corinthiens* 3:6). Le verset suivant parle de *grammata* gravés dans des pierres. Il s'agit donc d'abord de ce qui est écrit, au-dehors, en caractères. Notre opposition entre « la lettre » et « l'esprit » d'un texte vient de là, mais elle parle d'autre chose : de deux façons de lire.
+[[Shaʾul-de-Tarsos|Shāʾūl]] oppose le *gramma* à la **Řūaḥ**. Il se dit serviteur d'une **bəřīth** nouvelle, « *non du* grammatos, *mais de la* **Řūaḥ** *; car le* gramma *tue, et la* **Řūaḥ** *fait vivre* » (*2 Corinthiens* 3:6). Le verset suivant parle de *grammata* gravés dans des pierres. Il s'agit donc d'abord de ce qui est écrit, au-dehors, en caractères.
 
 ## D'où nous le savons
 

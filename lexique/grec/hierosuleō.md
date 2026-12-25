@@ -13,7 +13,7 @@
 
 Des voleurs entrent dans un temple et emportent les armes consacrées ou les offrandes. Le verbe est (*hierosuleō* / ἱεροσυλέω) : *hieron*, le lieu consacré, et *sulaō*, dépouiller.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] interpelle quelqu'un qui porte le nom de *Yəhūdī* et qui instruit les autres : « *Toi qui as les idoles en horreur*, hierosuleis *?* » (*Romains* 2:22). On peut l'entendre au sens propre : piller les temples des idoles, et tirer profit de ce qu'on déteste. D'autres l'entendent plus largement, car le verbe dit aussi commettre un sacrilège.
+[[Shaʾul-de-Tarsos|Shāʾūl]] interpelle quelqu'un qui porte le nom de [[Ioudaioi|Yəhūdī]] et qui instruit les autres : « *Toi qui as les idoles en horreur*, hierosuleis *?* » (*Romains* 2:22). On peut l'entendre au sens propre : piller les temples des idoles. D'autres l'entendent plus largement, car le verbe dit aussi commettre un sacrilège.
 
 ## D'où nous le savons
 

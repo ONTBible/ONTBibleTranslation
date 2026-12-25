@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Un homme qui emploie la force : (*biastēs* / βιαστής) vient du verbe *biazō*, « forcer ». Le mot est rare et tardif en grec. Il ne paraît qu'une fois ici.
+Un homme qui emploie la force : (*biastēs* / βιαστής) vient du verbe *biazō*, « forcer ». Le mot est tardif en grec. Il ne paraît qu'une fois ici.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du règne des **shāmayim** depuis les jours de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *et des* biastai *s'en emparent* » (*Matthieu* 11:12). Qui sont-ils ? Le verset ne les nomme pas. Les uns y voient des adversaires qui font violence au règne. Les autres y voient des disciples que rien n'arrête. Le nom ne tranche pas : il dit la manière, non le camp.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle du règne des **shāmayim** depuis les jours de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : « *et des* biastai *s'en emparent* » (*Matthieu* 11:12). Qui sont-ils ? Le verset ne les nomme pas. Les uns y voient des adversaires qui font violence au règne. Les autres y voient des disciples, et prennent le mot en bonne part. Le nom ne tranche pas : il dit la manière, non le camp.
 
 ## D'où nous le savons
 

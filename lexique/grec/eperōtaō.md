@@ -16,9 +16,9 @@ Le grec a aussi *erōtaō*, sans *epi* devant. Entre les deux, l'écart peut êt
 
 ### Demander pour savoir, ou pour piéger
 
-Marc emploie ce verbe 25 fois, presque la moitié de tous les emplois. Les disciples *eperōtōn* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur la parabole, une fois rentrés à la maison (*Marc* 7:17). Lui-même demande à un homme qui crie devant lui : « *Quel est ton* **shém** *?* » (*Marc* 5:9).
+Marc emploie ce verbe 25 fois, presque la moitié de tous les emplois. Les disciples *epērōtōn* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur la parabole, une fois rentrés à la maison (*Marc* 7:17). Lui-même demande à un homme qui crie devant lui : « *Quel est ton* **shém** *?* » (*Marc* 5:9).
 
-La question peut être un piège. Des hommes lui demandent s'il est permis de guérir le jour du *shabbāth*, « *afin de l'accuser* » (*Matthieu* 12:10). Elle peut aussi réclamer autre chose que des mots : les *Pəřūshīm* et les *Saddoukaioi* « epērōtēsan *qu'il leur montre un signe venu du* **shāmayim** » (*Matthieu* 16:1).
+La question peut être un piège. Des hommes lui demandent s'il est permis de guérir le jour du *shabbāth*, « *afin de l'accuser* » (*Matthieu* 12:10). Elle peut aussi réclamer autre chose que des mots : les [[Farisaioi|Pəřūshīm]] et les [[Saddoukaioi]] « epērōtēsan *qu'il leur montre un signe venu du* **shāmayim** » (*Matthieu* 16:1).
 
 Et il y a le jour où les questions s'arrêtent : « *personne n'osait plus* l'eperōtēsai » (*Marc* 12:34).
 

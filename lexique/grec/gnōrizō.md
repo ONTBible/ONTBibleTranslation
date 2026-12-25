@@ -13,7 +13,7 @@ Des bergers viennent d'entendre une nouvelle, la nuit. Ils se disent : « *Allo
 
 ### Apprendre et faire savoir
 
-En grec, le verbe a deux sens. On *gnōrizei* une chose quand on la découvre soi-même ; on la *gnōrizei* à quelqu'un quand on la lui apprend. Dans les textes d'ici, c'est presque toujours le second. Une phrase fait exception, ou semble la faire. [[Shaʾul-de-Tarsos|Shāʾūl]] hésite entre vivre et mourir : « *ce que je choisirai, je ne le* gnōrizō *pas* » (*Philippiens* 1:22). Il ne le sait pas, ou il ne le dit pas.
+En grec, le verbe a deux sens. On *gnōrizei* une chose quand on la découvre soi-même ; on la *gnōrizei* à quelqu'un quand on la lui apprend. Dans les textes d'ici, c'est presque toujours le second. Une phrase fait exception, ou semble faire exception. [[Shaʾul-de-Tarsos|Shāʾūl]] hésite entre vivre et mourir : « *ce que je choisirai, je ne le* gnōrizō *pas* » (*Philippiens* 1:22). Il ne le sait pas, ou il ne le dit pas.
 
 ### L'hébreu dit « faire savoir »
 

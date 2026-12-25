@@ -13,7 +13,7 @@ Le mot contient la main, *kheir*. Avoir une affaire en main, la conduire, gérer
 
 C'est le seul sens qu'on trouve ici, deux fois. [[Kefaʾ|Kéfāʾ]] et les **shəlīḥīm** répondent à ceux qui les interrogent : « L'**ʾĔlohīm** *de nos pères a relevé* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *que vous, vous avez* diekheirisasthe *en le pendant au bois* » (*Actes* 5:30).
 
-Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] raconte sa propre arrestation au roi [[Agrippas]] : « *des Yəhūdīm, m'ayant saisi dans le Temple, essayaient de me* diakheirisasthai » (*Actes* 26:21). Le français dit « tuer » et perd la main.
+Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] raconte sa propre arrestation au roi [[Agrippas]] : « *des [[Ioudaioi|Yəhūdīm]], m'ayant saisi dans le Temple, essayaient de me* diakheirisasthai » (*Actes* 26:21). Le français dit « tuer » et perd la main.
 
 ## D'où nous le savons
 

@@ -21,7 +21,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 29 emplois comp
 
 ### Bons et mauvais juges
 
-Une parabole met en scène un *kritēs* qui ne craint pas **ʾĔlohīm** et ne respecte personne (*Luc* 18:2). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] vise des gens qui donnent la belle place au riche et laissent le pauvre debout : ils sont devenus « kritai *aux mauvaises pensées* » (*Jacques* 2:4).
+Une parabole met en scène un *kritēs* qui ne craint pas **ʾĔlohīm** et ne respecte personne (*Luc* 18:2). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] vise des gens qui donnent la belle place au riche et laissent le pauvre debout. Elle leur demande s'ils ne sont pas devenus des « kritai *aux mauvaises pensées* » (*Jacques* 2:4).
 
 À l'opposé, [[Shaʾul-de-Tarsos|Shāʾūl]] attend sa couronne du Seigneur, « *le* **tsaddīq** kritēs » (*2 Timothée* 4:8).
 

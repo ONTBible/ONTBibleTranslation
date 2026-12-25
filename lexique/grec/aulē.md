@@ -14,11 +14,9 @@ Devant la maison grecque ancienne, un enclos à ciel ouvert où l'on tient les b
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie beaucoup : 125 emplois comparés. Pour 110 d'entre eux, l'hébreu a (*ḥātsér* / חָצֵר | *aulē* / αὐλή). C'est la cour tendue de toiles autour de la Demeure, au désert (*Exode* 27:9). C'est aussi ce que désire celui qui chante : « *ma* **nèfèsh** *languit et se consume pour les cours de* **YHWH** » (*Psaumes* 84:3 (84:2)).
 
-### Le feu dans la cour
+### Le feu, les moutons, le dehors
 
 Chez le **kohén gādōl**, on a allumé un feu « *au milieu de* l'aulēs » (*Luc* 22:55), et [[Kefaʾ|Kéfāʾ]] s'assied là, parmi les autres. Quand des chefs se réunissent dans l'*aulē* de [[Qayafa|Qayyāfāʾ]] (*Matthieu* 26:3), on hésite entre la cour et le palais.
-
-### Les moutons et le dehors
 
 Dans une parole de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], l'*aulē* retrouve les bêtes : « *celui qui n'entre pas par la porte dans* l'aulēn *des moutons* » est un voleur (*Jean* 10:1).
 

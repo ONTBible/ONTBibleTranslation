@@ -10,7 +10,7 @@
 
 Une pente s'arrête net, et dessous c'est le vide. Les Grecs appellent *krēmnos* cet escarpement. (*katakrēmnizō* / κατακρημνίζω), c'est jeter quelqu'un du haut. On le dit aussi d'un homme précipité du pont d'un navire.
 
-À [[Natsrat|Nātsəřath]], ceux qui viennent d'écouter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont remplis de fureur. Ils le poussent hors de la ville et le mènent « *jusqu'au bord de la montagne sur laquelle leur ville était bâtie, pour le* katakrēmnisai » (*Luc* 4:29). Le mot dit ce qu'ils voulaient. Cela n'a pas eu lieu : il passa au milieu d'eux et s'en alla (4:30).
+À [[Natsrat|Nātsəřath]], ceux qui viennent d'écouter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont remplis de fureur. Ils le jettent hors de la ville et le mènent « *jusqu'au bord de la montagne sur laquelle leur ville était bâtie, pour le* katakrēmnisai » (*Luc* 4:29). Le mot dit ce qu'ils voulaient. Cela n'a pas eu lieu : il passa au milieu d'eux et s'en alla (4:30).
 
 ## D'où nous le savons
 

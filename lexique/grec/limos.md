@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un fils a tout dépensé loin de chez lui. « *Il arriva un fort* limos *dans ce pays-là, et lui-même commença à manquer* » (*Luc* 15:14). Trois versets plus loin, il se dit : « *moi, ici, je meurs de* limos » (*Luc* 15:17).
+Un fils a tout dépensé loin de chez lui. « *Il arriva un fort* limos *dans ce pays-là, et lui-même commença à manquer* » (*Luc* 15:14). Trois versets plus loin, il se dit : « *moi, ici, je meurs de* limō » (*Luc* 15:17).
 
 Le français change de mot, famine puis faim. ==Le grec garde le même== : (*limos* / λιμός) est le manque de pain, dans un pays ou dans un ventre.
 
@@ -16,11 +16,11 @@ Le français change de mot, famine puis faim. ==Le grec garde le même== : (*lim
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il porte (*řāʿāv* / רָעָב | *limos* / λιμός) 84 fois sur 98 emplois comparés. L'hébreu dit lui aussi d'un seul mot la famine et la faim. C'est un *řāʿāv* qui fait descendre [[ʾAvraham|ʾAvřāhām]] en [[Mitsrayim|Mitsřayim]] (*Genèse* 12:10).
 
-[[Stefanos]] rappelle une autre de ces descentes : « *Il vint un* limos *sur toute* [[Mitsrayim|Mitsřayim]] *et* [[Kenaʿan|Kənaʿan]] » (*Actes* 7:11).
+[[Stefanos]] rappelle celui du temps de [[Yosef-fils-de-Yaʿaqov|Yōséf]] : « *Il vint un* limos *sur toute* [[Mitsrayim|Mitsřayim]] *et* [[Kenaʿan|Kənaʿan]] » (*Actes* 7:11).
 
 ### Une faim parmi d'autres peines
 
-Le mot entre dans des listes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce « *des* limoi *et des tremblements de terre* » (*Matthieu* 24:7). [[Shaʾul-de-Tarsos|Shāʾūl]] a connu « limos *et soif* » (*2 Corinthiens* 11:27). Il demande aussi qui séparera les siens de l'amour de l'Oint : « *la détresse, ou l'angoisse, ou la persécution, ou le* limos […] *?* » (*Romains* 8:35).
+Le mot entre dans des listes. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce « *des* limoi *et des tremblements de terre* » (*Matthieu* 24:7). [[Shaʾul-de-Tarsos|Shāʾūl]] a vécu « *dans le* limō *et la soif* » (*2 Corinthiens* 11:27). Il demande aussi qui « *nous séparera* » de l'amour de l'Oint : « *la détresse, ou l'angoisse, ou la persécution, ou le* limos […] *?* » (*Romains* 8:35).
 
 [[Agabos]] en annonce un pour toute la terre habitée. Les disciples décident alors d'envoyer de l'aide aux frères de [[Yehudah|Yəhūdāh]] (*Actes* 11:28-29).
 

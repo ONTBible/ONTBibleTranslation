@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un membre s'engourdit : il est lourd, il ne sert plus. C'est *narkaō*. Le verbe (*katanarkaō* / καταναρκάω) en vient. Comment passe-t-on de là à « être à la charge de quelqu'un » ? Peut-être par l'idée d'un poids mort, qui ne fait rien et pèse sur les autres. Les dictionnaires donnent les deux sens, être inactif et peser.
+Un corps s'engourdit : c'est *narkaō*. Le verbe (*katanarkaō* / καταναρκάω) en vient, et il a fini par dire « être à la charge de quelqu'un ». On est peut-être passé d'un sens à l'autre par l'idée d'un poids mort, qui ne fait rien et pèse sur les autres. Les dictionnaires donnent les deux sens, être inactif et peser.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] est le seul à l'employer dans le Nouveau Testament. Il le fait trois fois, dans la même lettre, et toujours avec une négation. Il a manqué du nécessaire à [[Korinthos]], et pourtant : « *je n'ai* katenarkēsa *personne* » (*2 Corinthiens* 11:9). Des frères venus de [[Makedonia]] l'ont aidé.
 

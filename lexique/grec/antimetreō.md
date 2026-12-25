@@ -10,7 +10,7 @@
 
 On a donné une part mesurée, et l'on en reçoit une autre, mesurée à son tour. C'est (*antimetreō* / ἀντιμετρέω), ==mesurer en retour== : *anti*, « en retour », et *metreō*, « mesurer ».
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promet à qui donne « *une bonne mesure, tassée, secouée, débordante* », versée dans le pli du vêtement. Puis il ajoute : « *de la mesure dont vous mesurez, il vous* antimetrēthēsetai » (*Luc* 6:38). Juste avant, il a parlé de juger et de pardonner. La mesure vaut donc aussi pour cela.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] promet à qui donne « *une bonne mesure, tassée, secouée, débordante* », versée dans le pli du vêtement. Puis il ajoute : « *de la mesure dont vous mesurez, il vous* antimetrēthēsetai » (*Luc* 6:38). Juste avant, il a parlé de juger et de pardonner. On peut l'entendre aussi de cela.
 
 ## D'où nous le savons
 

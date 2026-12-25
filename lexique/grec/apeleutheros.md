@@ -12,7 +12,7 @@
 
 Un esclave a été libéré. On ne l'appelle pas seulement « libre », *eleutheros*. On l'appelle (*apeleutheros* / ἀπελεύθερος), affranchi : le mot garde la trace de ce qu'il a été.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour croiser deux conditions : « *l'esclave appelé dans le Seigneur est un* apeleutheros *du Seigneur ; de même, l'homme libre qui a été appelé est esclave de l'Oint* » (*1 Corinthiens* 7:22). Au verset d'avant, il disait à l'esclave de ne pas s'en inquiéter, et de saisir l'occasion s'il pouvait devenir libre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour croiser deux conditions : « *l'esclave appelé dans le Seigneur est un* apeleutheros *du Seigneur ; de même, l'homme libre qui a été appelé est esclave de l'Oint* » (*1 Corinthiens* 7:22). Au verset d'avant, il disait à l'esclave de ne pas s'en inquiéter. S'il peut devenir libre, la phrase ne dit pas de quoi « *faire plutôt usage* » : de cette liberté, ou de sa condition d'esclave.
 
 ## D'où nous le savons
 

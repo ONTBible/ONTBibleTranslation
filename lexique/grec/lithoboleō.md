@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-On fait sortir [[Stefanos]] de la ville, et « *ils le* elithoboloun » (*Actes* 7:58). Le verbe (*lithoboleō* / λιθοβολέω) assemble *lithos*, « pierre », et *ballō*, « lancer ». Il dit la même chose que *lithazō*, un peu plus en toutes lettres.
+On fait sortir [[Stefanos]] de la ville, et « *ils* elithoboloun » (*Actes* 7:58). Le verbe (*lithoboleō* / λιθοβολέω) assemble *lithos*, « pierre », et *ballō*, « lancer ». Il dit la même chose que *lithazō*, un peu plus en toutes lettres.
 
 ### Une peine dite en deux mots
 
@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour deux 
 
 ### Ceux qu'on envoie
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Yerushalayim|Yəřūshālayim]] : « *toi qui tues les* **nəvīʾīm** *et qui* lithobolousa *ceux qui te sont envoyés* » (*Luc* 13:34). Dans la parabole des vignerons, c'est ce qui arrive à un des serviteurs venus chercher les fruits (*Matthieu* 21:35).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de [[Yerushalayim|Yəřūshālayim]] : « *celle qui tue les* **nəvīʾīm** *et qui* lithobolousa *ceux qui lui sont envoyés* » (*Luc* 13:34). Dans la parabole des vignerons, c'est ce qui arrive à un des serviteurs venus chercher les fruits (*Matthieu* 21:35).
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 On tire une porte à soi, on serre un nœud, on attire à soi un gain ou la haine : le grec a pour cela (*epispaomai* / ἐπισπάομαι), « tirer vers soi ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en fait un emploi très particulier : « *Quelqu'un a-t-il été appelé circoncis ? Qu'il ne* epispasthō *pas* » (*1 Corinthiens* 7:18). On comprend qu'il s'agit de tirer la peau pour effacer la marque de la **mīlāh**. La chose est connue par ailleurs : le premier livre des Maccabées et l'historien Josèphe parlent de *Yəhūdīm* qui ont voulu faire disparaître ce signe.
+[[Shaʾul-de-Tarsos|Shāʾūl]] en fait un emploi très particulier : « *Quelqu'un a-t-il été appelé circoncis ? Qu'il ne* epispasthō *pas* » (*1 Corinthiens* 7:18). On comprend qu'il s'agit de tirer la peau pour effacer la marque de la **mīlāh**. La chose est connue par ailleurs : le premier livre des Maccabées et l'historien Josèphe parlent de [[Ioudaioi|Yəhūdīm]] qui ont voulu faire disparaître ce signe.
 
 La phrase a son pendant, aussitôt après : celui qui a été appelé sans la **mīlāh** n'a pas à la recevoir. Chacun reste comme il était.
 

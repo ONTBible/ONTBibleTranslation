@@ -10,7 +10,7 @@ Laisser pousser ses cheveux : (*komaō* / κομάω) se dit chez les Grecs d'u
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie deux fois de suite, à propos de l'homme et de la femme qui prient. Il demande aux Corinthiens si la nature elle-même ne leur enseigne pas « *que si un homme* koma, *c'est pour lui un déshonneur, mais si une femme* koma, *c'est pour elle une* **kāvōd** » (*1 Corinthiens* 11:14-15).
 
-Il s'appuie sur ce que les Corinthiens trouvent naturel. Des cavaliers grecs, eux, demandaient qu'on ne leur envie pas leurs cheveux longs.
+L'usage grec n'était pas partout le même. Des cavaliers demandaient qu'on ne leur envie pas leurs cheveux longs.
 
 ## D'où nous le savons
 

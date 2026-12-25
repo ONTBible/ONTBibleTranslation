@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Rien ne remue : (*ēremos* / ἤρεμος) dit ce repos-là. Les Grecs emploient cette famille pour une vie tranquille, pour une traction faite en douceur, pour une couleur bien lisse.
+Rien ne remue : (*ēremos* / ἤρεμος) dit ce repos-là. Les Grecs l'emploient pour une traction faite en douceur, ou pour une couleur bien lisse.
 
-Il faut prier pour les rois et pour ceux qui commandent, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *afin que nous menions une vie* ēremos *et paisible* » (*1 Timothée* 2:2). Le second adjectif, *hēsukhios*, en est très proche, et les Grecs mettaient déjà les deux ensemble.
+Il faut prier pour les rois et pour ceux qui commandent, écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *afin que nous menions une vie* ēremos *et paisible* » (*1 Timothée* 2:2). Le second adjectif, *hēsukhios*, en est très proche.
 
 Ne pas confondre avec *erēmos*, le désert, le lieu vide. En lettres latines, seule change la place du *e* long. On a voulu tirer un mot de l'autre, mais un grand dictionnaire rapproche *ēremos* de mots lituaniens et gotiques qui disent le calme.
 

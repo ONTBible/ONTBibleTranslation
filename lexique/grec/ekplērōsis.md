@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-On remplit une horloge à eau jusqu'au bord. Les Grecs appellent ce remplissage (*ekplērōsis* / ἐκπλήρωσις). Le mot sert aussi pour une mesure comblée ou un désir satisfait.
+On remplit une horloge à eau. Les Grecs appellent ce remplissage (*ekplērōsis* / ἐκπλήρωσις). Le mot sert aussi pour une mesure comblée ou un désir satisfait.
 
 Dans *Actes* 21:26, ce sont des jours qu'on remplit. [[Shaʾul-de-Tarsos|Shāʾūl]] s'est purifié avec quatre hommes liés par un vœu. Il entre dans le Temple « *annonçant l'*ekplērōsis *des jours de la purification* », jusqu'à ce que l'offrande soit présentée pour chacun d'eux. En français, on dirait « la fin » de ces jours. Le grec dit qu'ils sont pleins.
 

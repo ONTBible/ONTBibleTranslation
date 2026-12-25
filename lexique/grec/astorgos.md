@@ -14,7 +14,7 @@ La *storgē* est l'affection qui va de soi entre gens d'une même famille. Celui
 
 « Sans cœur » est juste, mais trop large. ==Le mot vise la tendresse qu'on attend entre proches.==
 
-Il paraît deux fois, dans deux longues listes de défauts. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *sans intelligence, sans parole,* astorgous, *sans pitié* » (*Romains* 1:31). En grec, les quatre mots commencent par le même *a-* qui nie : c'est une suite de manques.
+Il paraît deux fois, dans deux longues listes de défauts. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *sans intelligence, sans respect des accords,* astorgous, *sans pitié* » (*Romains* 1:31). En grec, les quatre mots commencent par le même *a-* qui nie : c'est une suite de manques.
 
 L'autre liste décrit les hommes des derniers jours, « astorgoi, *sans trêve, accusateurs* » (*2 Timothée* 3:3). Les deux fois, un peu avant, se trouvent ceux qui désobéissent à leurs parents.
 

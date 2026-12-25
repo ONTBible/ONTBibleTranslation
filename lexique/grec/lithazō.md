@@ -8,15 +8,15 @@
 
 ## Ce que le mot dit
 
-« *Ils apportèrent de nouveau des pierres, les* Yəhūdīm, *afin de le* lithasōsin » (*Jean* 10:31). Le verbe (*lithazō* / λιθάζω) est fait sur *lithos*, la pierre : jeter des pierres sur quelqu'un.
+« *Les* [[Ioudaioi|Yəhūdīm]] *apportèrent donc de nouveau des pierres, afin de le* lithasōsin » (*Jean* 10:31). Le verbe (*lithazō* / λιθάζω) est fait sur *lithos*, la pierre : jeter des pierres sur quelqu'un.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond par une question. Il leur a montré beaucoup de belles œuvres : « *pour laquelle de ces œuvres me* lithazete*-vous ?* » (*Jean* 10:32). Ils disent que ce n'est pas pour une œuvre, mais pour un blasphème.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond par une question. Il leur a montré beaucoup de belles œuvres : « *pour laquelle de ces œuvres me* lithazete *?* » (*Jean* 10:32). Ils disent que ce n'est pas pour une œuvre, mais pour un blasphème.
 
 ### On peut en réchapper
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit dans la liste de ses peines : « *une fois, j'ai été* elithasthēn » (*2 Corinthiens* 11:25). Les *Actes* racontent un tel jour. Des gens le lapident, le traînent hors de la ville et le croient mort ; il se relève (*Actes* 14:19-20).
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit dans la liste de ses peines : « *une fois,* elithasthēn », j'ai été lapidé (*2 Corinthiens* 11:25). Les *Actes* racontent un tel jour. Des gens le lapident, le traînent hors de la ville et le croient mort ; il se relève (*Actes* 14:19-20).
 
-D'autres n'ont pas survécu : « *ils furent* elithasthēsan, *ils furent sciés* » (*Hébreux* 11:37). Et la foule fait peur même aux gardes du Temple, qui ramènent les **shəlīḥīm** sans violence « *de peur d'être* lithasthōsin » (*Actes* 5:26).
+D'autres n'ont pas survécu : « elithasthēsan, *ils furent sciés* » (*Hébreux* 11:37). Et la foule fait peur même aux gardes du Temple, qui ramènent les **shəlīḥīm** sans violence : ils craignent d'être lapidés (*Actes* 5:26).
 
 ## D'où nous le savons
 

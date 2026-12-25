@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Ce qui tient une construction en place, son appui, est un (*hedraiōma* / ἑδραίωμα). Le mot est formé sur *hedraios*, « bien assis ». Abbott-Smith ne le signale que dans des écrits de disciples.
+Ce qui tient une construction en place, son appui, est un (*hedraiōma* / ἑδραίωμα). Le mot est formé sur *hedraios*, « bien assis ». En dehors de ce verset, Abbott-Smith ne le signale que chez des auteurs chrétiens.
 
-La première lettre à Timothée parle de la maison d'**ʾĔlohīm**, « *qui est le* **qāhāl** de l'**ʾĔlohīm** *vivant, colonne et* hedraiōma *de la vérité* » (*1 Timothée* 3:15). La colonne se dresse et porte. L'*hedraiōma* empêche de bouger. Les dictionnaires hésitent entre le soutien, l'étai et le rempart.
+La première lettre à Timothée parle de la maison d'**ʾĔlohīm**, « *qui est le* **qāhāl** de l'**ʾĔlohīm** *vivant, colonne et* hedraiōma *de la vérité* » (*1 Timothée* 3:15). Les deux dictionnaires parlent d'un soutien, d'un étai. Abbott-Smith ajoute le rempart.
 
 ## D'où nous le savons
 

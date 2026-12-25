@@ -11,7 +11,7 @@
 
 (*katēgōr* / κατήγωρ), c'est *katēgoros*, l'accusateur, sous une forme plus courte. D'où vient-elle ? L'araméen avait emprunté le mot grec, et le grec l'aurait repris de lui. On en discute.
 
-Une grande voix dans le **shāmayim** l'annonce : « *il a été jeté dehors, le* katēgōr *de nos frères, celui qui les accuse devant notre* **ʾĔlohīm** *jour et nuit* » (*Apocalypse* 12:10). Le verset d'avant a dit qui il est : le dragon, le serpent ancien, appelé *diabolos* et **ha-sātān**. Ce dernier nom hébreu veut dire, lui aussi, l'accusateur.
+Une grande voix dans le **shāmayim** l'annonce : « *il a été jeté, le* katēgōr *de nos frères, celui qui les accuse devant notre* **ʾĔlohīm** *jour et nuit* » (*Apocalypse* 12:10). Le verset d'avant a dit qui il est : le dragon, le serpent ancien, appelé *diabolos* et **ha-sātān**. Ce dernier nom hébreu veut dire, lui aussi, l'accusateur.
 
 ## D'où nous le savons
 

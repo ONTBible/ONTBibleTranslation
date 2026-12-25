@@ -11,7 +11,7 @@
 
 Le (*basileion* / βασίλειον), c'est la demeure du roi. Le grec aime le mettre au pluriel pour un seul palais.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] interroge les foules sur [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : qu'êtes-vous allés voir au désert ? Un homme en vêtements délicats ? « *Voici, ceux qui sont en habit splendide et dans le luxe sont dans les* basileia » (*Luc* 7:25). ==Le désert d'un côté, le palais de l'autre.==
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] interroge les foules sur [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : qu'êtes-vous allés voir au désert ? Un homme en vêtements délicats ? « *Voici, ceux qui sont en habit splendide et dans le luxe sont dans les* basileiois » (*Luc* 7:25). ==Le désert d'un côté, le palais de l'autre.==
 
 Le même mot grec a servi pour la capitale d'un royaume, pour le trésor royal et pour le diadème.
 

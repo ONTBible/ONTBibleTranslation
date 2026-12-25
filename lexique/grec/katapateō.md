@@ -8,7 +8,7 @@
 
 Un pied se pose et écrase. (*katapateō* / καταπατέω) est fait de *kata*, vers le bas, et de *pateō*, marcher. Chez les Grecs, on le dit de porcs qu'on fait passer sur les semailles pour enfoncer le grain.
 
-Dans une parabole, une partie de la semence tombe au bord du chemin : « *elle* katepatēthē, *et les oiseaux du* **shāmayim** *la mangèrent* » (*Luc* 8:5). Le sel devenu fade est jeté dehors, pour être *katapateisthai* par les gens (*Matthieu* 5:13). Les perles jetées aux porcs risquent le même sort (*Matthieu* 7:6). Une foule peut le faire sans le vouloir : ils étaient si nombreux qu'ils se marchaient dessus (*Luc* 12:1).
+Dans une parabole, une partie de la semence tombe au bord du chemin : « *elle* katepatēthē, *et les oiseaux du* **shāmayim** *la mangèrent* » (*Luc* 8:5). Le sel devenu fade est jeté dehors, pour être *katapateisthai* par les gens (*Matthieu* 5:13). Les perles jetées aux porcs risquent le même sort (*Matthieu* 7:6). Une foule le fait aussi : les gens étaient si nombreux qu'ils se marchaient dessus (*Luc* 12:1).
 
 Le geste devient une image dans la lettre aux Hébreux. Elle demande quel châtiment méritera celui qui a *katapatēsas* le fils d'**ʾĔlohīm** et tenu pour ordinaire le sang de la **bəřīth** (*Hébreux* 10:29).
 

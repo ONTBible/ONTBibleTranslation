@@ -12,9 +12,9 @@
 
 Un poste fortifié, une protection, une amulette : le grec appelle (*fulaktērion* / φυλακτήριον) ==ce qui garde==. Le mot est de la famille de *fulassō*, garder.
 
-Chez les *Yəhūdīm*, il désigne de petits rouleaux de parchemin portant des textes de la *Tōřāh*, que l'on attache sur soi pour prier. L'hébreu tardif les nomme *təfillīn*. *Exode* 13:16 parle déjà d'un signe sur la main et de *tōtāfoth* entre les yeux.
+Chez les [[Ioudaioi|Yəhūdīm]], il désigne de petits rouleaux de parchemin portant des textes de la *Tōřāh*, que l'on attache sur soi pour prier. L'hébreu tardif les nomme *təfillīn*. *Exode* 13:16 parle déjà d'un signe sur la main et de *tōtāfoth* entre les yeux.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vise des scribes et des *Pəřūshīm* qui agissent pour être vus : « *ils élargissent leurs* fulaktēria *et agrandissent leurs franges* » (*Matthieu* 23:5). Le français en a tiré « phylactère ».
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vise des scribes et des [[Farisaioi|Pəřūshīm]] qui agissent pour être vus : « *ils élargissent leurs* fulaktēria *et agrandissent leurs franges* » (*Matthieu* 23:5). Le français en a tiré « phylactère ».
 
 ## D'où nous le savons
 

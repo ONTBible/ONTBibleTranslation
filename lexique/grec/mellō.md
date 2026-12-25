@@ -16,19 +16,17 @@ L'instant peut être grave. Un père supplie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] 
 
 Ce qui vient peut dépendre de quelqu'un. Un **malʾākh** avertit [[Yosef-epoux-de-Miryam|Yōséf]] : « [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] mellei *chercher l'enfant pour le faire périr* » (*Matthieu* 2:13). C'est un projet.
 
-Ailleurs, la chose semble arrêtée. Sur la route de [[Yerushalayim|Yəřūshālayim]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend les Douze à part et leur dit « *ce qui* mellonta *lui arriver* » (*Marc* 10:32). Le grec ne change pas de mot pour passer de l'intention à la certitude. La phrase seule le montre, et parfois elle hésite.
+Ailleurs, la chose semble arrêtée. Sur la route de [[Yerushalayim|Yəřūshālayim]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend les Douze à part et leur dit « *les choses* mellonta *lui arriver* » (*Marc* 10:32). Le grec ne change pas de mot pour passer de l'intention à la certitude. C'est la phrase qui le montre.
 
 ### Tarder
 
-À force d'être sur le point d'agir, on peut ne rien faire. Le verbe prend alors le sens d'attendre, de tarder. Un homme demande à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Et maintenant, que* melleis *? Lève-toi* » (*Actes* 22:16).
+À force d'être sur le point d'agir, on peut ne rien faire. Le verbe prend alors le sens d'attendre, de tarder. [[Ḥananyah-de-Dammaseq|Ḥănanyāh]] demande à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Et maintenant, que* melleis *? Lève-toi* » (*Actes* 22:16).
 
 ### Ce qui vient
 
 Une forme du verbe sert de nom ou d'adjectif : *mellōn*, « qui vient ». Au pluriel des choses, *mellonta*, c'est l'avenir. [[Shaʾul-de-Tarsos|Shāʾūl]] le met en face du présent : « *soit des choses présentes, soit des* mellonta, *tout est à vous* » (*1 Corinthiens* 3:22).
 
-L'expression sert aussi à séparer deux âges : « *ni dans cet âge, ni dans le* mellonti » (*Matthieu* 12:32). Et la lettre aux Hébreux l'oppose à ce qui demeure ici : « *nous n'avons pas ici de ville qui reste, mais nous recherchons la* mellousan » (*Hébreux* 13:14).
-
-Traduire par « futur » met cette ville loin sur un calendrier. Le mot grec la montre ==en train de venir==.
+L'expression sert aussi à séparer deux âges : « *ni dans cet âge, ni dans le* mellonti » (*Matthieu* 12:32). Et la lettre aux Hébreux l'emploie pour une ville : « *nous n'avons pas ici de ville qui reste, mais nous recherchons la* mellousan » (*Hébreux* 13:14).
 
 ## D'où nous le savons
 

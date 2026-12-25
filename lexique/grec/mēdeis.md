@@ -18,7 +18,7 @@ Le mot appartient aux négations en *mē*, celles de la volonté et de la suppos
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de purifier un lépreux. Il lui dit : « *Vois, ne dis* mēden *à* mēdeni » (*Marc* 1:44), rien à personne. ==En grec, ces négations ne s'annulent pas : elles se renforcent.== Le français fait de même avec « ne dis rien à personne ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] aime cette forme serrée : « *Ne devez* mēden *à* mēdeni, *sinon de vous aimer les uns les autres* » (*Romains* 13:8). Il écrit aussi : « *ne donnant* mēdemian *occasion de chute en* mēdeni » (*2 Corinthiens* 6:3).
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit de même : « *Ne devez* mēden *à* mēdeni, *sinon de vous aimer les uns les autres* » (*Romains* 13:8). Il écrit aussi : « *ne donnant* mēdemian *occasion de chute en* mēdeni » (*2 Corinthiens* 6:3).
 
 ### Quand l'hébreu dit « un homme »
 
@@ -28,7 +28,7 @@ C'est ainsi que parle [[Mosheh|Moshèh]] à propos de la manne : (**ʾīsh** *ʾ
 
 ### En rien
 
-*Mēden* sert aussi d'adverbe : « en rien », « aucunement ». Une femme malade a dépensé tout son avoir chez les médecins, « mēden *soulagée* » (*Marc* 5:26). Un *daimonion* sort d'un homme « *sans lui avoir* mēden *nui* » (*Luc* 4:35).
+*Mēden* sert aussi d'adverbe : « en rien », « aucunement ». Une femme malade a dépensé tout son avoir chez les médecins, « mēden *aidée* » (*Marc* 5:26). Un *daimonion* sort d'un homme « *sans lui avoir* mēden *nui* » (*Luc* 4:35).
 
 Et *mēden* peut dire ce que vaut quelqu'un. Les Grecs parlaient d'un homme qui est « un rien ». [[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit aux Galates : « *si quelqu'un croit être quelque chose, n'étant* mēden, *il se trompe lui-même* » (*Galates* 6:3).
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-On peut entrer dans une ville par la grande rue, ou s'arranger pour n'être vu de personne. Dans le premier cas, on y entre (*fanerōs* / φανερῶς) : ouvertement, à découvert.
+On peut entrer dans une ville sous les yeux de tous, ou en se cachant. Dans le premier cas, on y entre (*fanerōs* / φανερῶς) : ouvertement, à découvert.
 
 Un homme purifié de sa lèpre devait se taire. Il raconte tout, si bien que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « *ne pouvait plus entrer* fanerōs *dans une ville* » (*Marc* 1:45). Une autre fois, ses frères le pressent de se montrer au monde. Il monte à la fête après eux, « *non pas* fanerōs, *mais comme en cachette* » (*Jean* 7:10).
 

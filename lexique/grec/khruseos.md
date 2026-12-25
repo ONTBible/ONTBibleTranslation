@@ -13,7 +13,7 @@
 
 Fait d'or, ou couvert d'or : le même adjectif, (*khruseos* / χρύσεος), sert pour les deux. Il vient de *khrusos*, « l'or ». Chez les poètes grecs, il décrit surtout ce qui appartient aux dieux : leurs coupes, leurs trônes, le sol de leur demeure.
 
-Dans la seconde lettre à [[Timoteos|Timotheos]], il est rentré à la maison. « *Dans une grande maison, il n'y a pas seulement des vases* khrusa *et d'argent, mais aussi de bois et d'argile* » (*2 Timothée* 2:20). Les uns, dit la suite, sont pour l'honneur, les autres pour un usage sans honneur.
+Dans la seconde lettre à [[Timoteos|Timotheos]], il décrit la vaisselle d'une maison. « *Dans une grande maison, il n'y a pas seulement des vases* khrusa *et d'argent, mais aussi de bois et d'argile* » (*2 Timothée* 2:20). Les uns, dit la suite, sont pour l'honneur, les autres pour un usage sans honneur.
 
 ## D'où nous le savons
 

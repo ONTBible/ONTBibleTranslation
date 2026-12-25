@@ -11,7 +11,7 @@
 
 ### Partir d'ici
 
-« *Enlevez cela* enteuthen ! » dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux vendeurs de colombes (*Jean* 2:16). L'adverbe (*enteuthen* / ἐντεῦθεν) marque le point de départ : d'ici, de là. Des *Pəřūshīm* le lui adressent aussi : « *Sors et va-t'en* enteuthen, *car* [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] *veut te tuer* » (*Luc* 13:31).
+« *Enlevez cela* enteuthen ! » dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux vendeurs de colombes (*Jean* 2:16). L'adverbe (*enteuthen* / ἐντεῦθεν) marque le point de départ : d'ici, de là. Des [[Farisaioi|Pəřūshīm]] le lui adressent aussi : « *Sors et va-t'en* enteuthen, *car* [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] *veut te tuer* » (*Luc* 13:31).
 
 Répété, il montre les deux côtés. On crucifie [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *et avec lui deux autres*, enteuthen *et* enteuthen, *et* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *au milieu* » (*Jean* 19:18). Nous disons « de part et d'autre ».
 
@@ -23,7 +23,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, l'adverbe rend 
 
 Le point de départ peut être une cause. « *D'où viennent les guerres, d'où viennent les combats parmi vous ? N'est-ce pas* enteuthen, *de vos plaisirs* […] *?* » (*Jacques* 4:1).
 
-Devant [[Pilatos]], les deux idées se touchent : « *mon règne n'est pas* enteuthen » (*Jean* 18:36). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire que ce règne n'est pas « *de ce monde* ». La phrase parle donc de sa provenance.
+Devant [[Pilatos]], les deux idées se touchent : « *mon règne n'est pas* enteuthen » (*Jean* 18:36). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de dire que ce règne n'est pas « *de ce monde* ».
 
 ## D'où nous le savons
 

@@ -10,7 +10,7 @@
 
 « Qui ressemble à un *daimonion* », « qui en a la manière » : (*daimoniōdēs* / δαιμονιώδης) joint ce nom à une terminaison qui marque la ressemblance.
 
-La lettre de Jacques l'applique à une sagesse. Elle parle à des gens qui ont dans leur **lév** une jalousie amère et de la rivalité : « *cette* **ḥokhmāh** *n'est pas celle qui descend d'en haut ; elle est terrestre, du* **nèfèsh**, daimoniōdēs » (*Jacques* 3:15). ==Trois mots répondent à « d'en haut »==, et *daimoniōdēs* vient en dernier. L'autre sagesse est décrite ensuite : pure, puis portée au **shālōm** (*Jacques* 3:17).
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'applique à une sagesse. Elle vient d'évoquer ceux qui auraient dans leur **lév** une jalousie amère et de la rivalité : « *cette* **ḥokhmāh** *n'est pas celle qui descend d'en haut, mais elle est terrestre, du* **nèfèsh**, daimoniōdēs » (*Jacques* 3:15). ==Trois mots répondent à « d'en haut »==, et *daimoniōdēs* vient en dernier. L'autre sagesse est décrite ensuite : pure, puis portée au **shālōm** (*Jacques* 3:17).
 
 ## D'où nous le savons
 

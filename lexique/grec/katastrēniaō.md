@@ -11,7 +11,7 @@
 
 Un désir qui s'emporte, et qui s'emporte contre quelqu'un. (*katastrēniaō* / καταστρηνιάω) est fait sur *strēniaō*, vivre dans l'excès et le plaisir. Le *kata* du début marque ici la direction : contre.
 
-Le mot est très rare, et le Nouveau Testament ne l'a qu'une fois. La lettre à [[Timoteos|Timotheos]] parle des veuves inscrites sur une liste, et recommande d'écarter les plus jeunes : « *quand leurs désirs les emportent contre l'Oint, elles veulent se marier* » (*1 Timothée* 5:11). Le verset suivant explique le reproche : elles ont rejeté leur premier engagement. Le mariage n'est pas blâmé pour lui-même : trois versets plus loin, la lettre le leur conseille.
+Le Nouveau Testament ne l'a qu'une fois. La lettre à [[Timoteos|Timotheos]] parle des veuves inscrites sur une liste, et recommande d'écarter les plus jeunes : « *quand leurs désirs les emportent contre l'Oint, elles veulent se marier* » (*1 Timothée* 5:11). Le verset suivant explique le reproche : elles ont rejeté leur premier engagement. Le mariage n'est pas blâmé pour lui-même : trois versets plus loin, la lettre le leur conseille.
 
 ## D'où nous le savons
 

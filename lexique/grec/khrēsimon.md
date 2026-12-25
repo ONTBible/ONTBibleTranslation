@@ -13,7 +13,7 @@
 
 Un bon outil, un citoyen sur qui la ville peut compter : les Grecs les disent *khrēsimos*, utiles. Le mot vient de *khraomai*, « se servir ». Au neutre, la forme des choses, cela donne (*khrēsimon* / χρήσιμον).
 
-La seconde lettre à [[Timoteos|Timotheos]] demande de ne pas se battre à coups de mots : cela ne mène « *à rien de* khrēsimon, *à la ruine de ceux qui écoutent* » (*2 Timothée* 2:14). Les deux bouts de phrase se suivent sans lien. Ce qui devait servir ne sert à rien, et ceux qui assistent à la dispute y perdent.
+La seconde lettre à [[Timoteos|Timotheos]] demande de ne pas se battre à coups de mots : cela ne mène « *à rien de* khrēsimon, *à la ruine de ceux qui écoutent* » (*2 Timothée* 2:14). En grec, les deux bouts de phrase se suivent sans mot de liaison.
 
 ## D'où nous le savons
 

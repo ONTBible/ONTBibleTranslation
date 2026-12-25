@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Deux avis s'opposent, et quelqu'un doit clore l'affaire : c'est (*epikrinō* / ἐπικρίνω), décider, rendre la sentence. Le verbe contient *krinō*, « juger ».
+Dans un texte grec, des juges doivent décider si un homme paiera, ou s'il entrera sans payer. C'est (*epikrinō* / ἐπικρίνω), trancher, rendre la sentence. Le verbe contient *krinō*, « juger ».
 
 [[Pilatos]] vient de dire pour la troisième fois qu'il ne trouve rien qui mérite la mort. Les cris l'emportent. « *Et* [[Pilatos]] epekrinen *que leur demande se fasse* » (*Luc* 23:24). La phrase ne dit pas que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est coupable.
 

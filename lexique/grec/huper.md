@@ -12,7 +12,7 @@
 
 ### Au-dessus
 
-« *Un disciple n'est pas* huper *son maître* » (*Matthieu* 10:24). La préposition (*huper* / ὑπέρ) dit d'abord une place : au-dessus, par-delà. Les Grecs l'emploient pour ce qui est au-dessus de la tête, ou de l'autre côté d'une mer.
+« *Un disciple n'est pas* huper *le maître* » (*Matthieu* 10:24). La préposition (*huper* / ὑπέρ) dit d'abord une place : au-dessus, par-delà. Les Grecs l'emploient pour ce qui est au-dessus de la tête, ou de l'autre côté d'une mer.
 
 De la hauteur on passe à la mesure. *Huper* veut dire alors « plus que » : « *Celui qui aime un père ou une mère* huper *moi n'est pas digne de moi* » (*Matthieu* 10:37). Il se met aussi en tête d'autres mots, pour dire qu'une chose passe la mesure.
 
@@ -32,11 +32,11 @@ D'autres phrases restent ouvertes. Certains se font immerger « huper *les mort
 
 ### Deux sens dans une seule phrase
 
-Le mot peut aussi vouloir dire « au sujet de ». Un verset réunit les deux bouts : « *Nous ne voulons pas que vous ignoriez,* huper *notre détresse* […], *que nous avons été accablés à l'excès,* huper *nos forces* » (*2 Corinthiens* 1:8). D'abord « au sujet de », puis « au-delà de ».
+Le mot peut aussi vouloir dire « au sujet de ». Un verset réunit les deux bouts : « *Nous ne voulons pas que vous ignoriez, frères,* huper *notre détresse* […], *que nous avons été accablés à l'excès,* huper *la force* » (*2 Corinthiens* 1:8). D'abord « au sujet de », puis « au-delà de ».
 
 ### Ce que l'hébreu met dessous
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, *huper* répond le plus souvent à (*min* / מִן | *huper* / ὑπέρ) : 118 fois sur 216 emplois comparés. *Min* veut dire « à partir de ». ==Là où le grec regarde plus haut, l'hébreu mesure un écart.== Vient ensuite (*ʿal* / עַל | *huper* / ὑπέρ), « sur », 68 fois.
+Dans la Septante, la traduction grecque de la Bible hébraïque, *huper* répond le plus souvent à (*min* / מִן | *huper* / ὑπέρ) : 118 fois sur 216 emplois comparés. *Min* veut dire « à partir de », et l'hébreu s'en sert aussi pour comparer. Un guerrier de [[Dawid|Dāwid]] est « *plus honoré que les trente* » (*1 Chroniques* 11:25) ; mot à mot, honoré à partir des trente. Vient ensuite (*ʿal* / עַל | *huper* / ὑπέρ), « sur », 68 fois.
 
 ## D'où nous le savons
 

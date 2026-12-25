@@ -11,7 +11,7 @@
 
 Un bœuf mugit, la mer gronde contre les caps : les vieux poètes grecs disent (*ereugomai* / ἐρεύγομαι). Plus tard, le mot s'adoucit et peut dire simplement parler à voix haute.
 
-Dans *Matthieu* 13:35, il explique pourquoi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle en paraboles : « *J'ouvrirai ma bouche en paraboles,* j'ereuxomai *des choses cachées depuis la fondation* ». C'est un psaume. L'hébreu y a *ʾabbīʿāh* (אַבִּיעָה), d'un verbe qui se dit de ce qui bouillonne et jaillit (*Psaumes* 78:2). Dans les deux langues, la parole sort avec force.
+Dans *Matthieu* 13:35, il explique pourquoi [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle en paraboles : « *J'ouvrirai ma bouche en paraboles,* j'ereuxomai *des choses cachées depuis la fondation* ». C'est un psaume. L'hébreu y a *ʾabbīʿāh* (אַבִּיעָה), d'un verbe dont le sens premier est « bouillonner » (*Psaumes* 78:2).
 
 ## D'où nous le savons
 

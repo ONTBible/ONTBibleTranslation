@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à [[Yerushalayim|Yəřūshālayim]]. Elle sera rasée, dit-il, « *parce que tu n'as pas reconnu le temps de ton* episkopēs » (*Luc* 19:44). L'(*episkopē* / ἐπισκοπή), c'est le moment où quelqu'un vient voir de près. **ʾĔlohīm** peut venir pour secourir, ou pour demander des comptes. En *1 Pierre* 2:12, « *le jour* d'episkopēs » laisse les deux lectures ouvertes.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle à [[Yerushalayim|Yəřūshālayim]]. Elle sera rasée, dit-il, « *parce que tu n'as pas reconnu le temps de ton* episkopēs » (*Luc* 19:44). L'(*episkopē* / ἐπισκοπή), c'est la venue de quelqu'un qui regarde de près. **ʾĔlohīm** peut venir pour secourir, ou pour demander des comptes. En *1 Pierre* 2:12, « *le jour* d'episkopēs » laisse les deux lectures ouvertes.
 
 Le mot nomme aussi la tâche de celui qui veille. On cherche un remplaçant à [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]], et un psaume est cité : « *Son* episkopēn, *qu'un autre la prenne* » (*Actes* 1:20). Le français en a tiré « épiscopat ».
 

@@ -15,7 +15,7 @@ Un buisson en feu, dans le désert. [[Mosheh|Moshèh]] « *s'étonnait de* l'ho
 
 Notre « vision » penche vers ce qui se passe dans la tête. Le grec laisse la question ouverte. Quand un **malʾākh** fait sortir [[Kefaʾ|Kéfāʾ]] de prison, celui-ci ne sait pas que c'est réel : « *il croyait voir un* horama » (*Actes* 12:9). Et sur la montagne, trois disciples voient ensemble. En redescendant, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur défend d'en parler : « *Ne dites* l'horama *à personne* » (*Matthieu* 17:9).
 
-### Un message, souvent un départ
+### Un homme dans la nuit
 
 Les onze autres emplois sont tous dans les *Actes*. La nuit, un homme de [[Makedonia]] se tient devant [[Shaʾul-de-Tarsos|Shāʾūl]] et l'appelle au secours. « *Quand il eut vu* l'horama, *aussitôt nous avons cherché à partir* » (*Actes* 16:10).
 

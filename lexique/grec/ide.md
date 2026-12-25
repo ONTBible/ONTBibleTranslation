@@ -12,7 +12,7 @@
 
 ### Montrer quelqu'un
 
-La moitié des emplois, quinze sur trente, sont chez *Jean*. On y montre des personnes. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] voit venir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et dit : « Ide *l'agneau* d'**ʾĔlohīm**, *celui qui enlève la* **ḥattāʾth** *du monde* » (*Jean* 1:29). [[Pilatos]] dit aux *Yəhūdīm* : « Ide *votre roi* » (*Jean* 19:14).
+La moitié des emplois, quinze sur trente, sont chez *Jean*. Plusieurs fois, on y montre quelqu'un. [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] voit venir [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et dit : « Ide *l'agneau* d'**ʾĔlohīm**, *celui qui enlève la* **ḥattāʾth** *du monde* » (*Jean* 1:29). [[Pilatos]] dit aux [[Ioudaioi|Yəhūdīm]] : « Ide *votre roi* » (*Jean* 19:14).
 
 Plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] voit sa mère et le disciple qu'il aimait. Il dit à l'une : « *Femme,* ide *ton fils* », puis à l'autre : « Ide *ta mère* » (*Jean* 19:26-27).
 
@@ -20,7 +20,7 @@ Plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] voit sa mère et le disciple qu'il
 
 Quand la Septante, la traduction grecque de la Bible hébraïque, écrit *ide*, l'hébreu a presque toujours le verbe voir : (*řāʾāh* / רָאָה | *ide* / ἴδε), 39 fois sur 42. Son proche parent *idou* rend plutôt *hinnéh*, « voici ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] lui laisse d'ailleurs toute sa force de verbe : « Ide *donc la bonté et la rigueur* d'**ʾĔlohīm** » (*Romains* 11:22). Là, il s'agit bien de regarder deux choses, l'une après l'autre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] lui laisse d'ailleurs toute sa force de verbe : « Ide *donc la bonté et la rigueur* d'**ʾĔlohīm** » (*Romains* 11:22).
 
 ## D'où nous le savons
 

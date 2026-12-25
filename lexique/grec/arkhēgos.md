@@ -13,7 +13,7 @@
 
 ### Celui d'où part la chose
 
-Une cité grecque avait un fondateur, qu'elle honorait : son (*arkhēgos* / ἀρχηγός). Le mot désigne aussi le chef qui marche en tête, et la cause première d'une chose. ==Commencer et conduire y tiennent ensemble==, quand le français doit choisir entre « auteur » et « chef ».
+Une cité grecque avait un fondateur, qu'elle honorait : son (*arkhēgos* / ἀρχηγός). Le mot désigne aussi le chef, et la cause première d'une chose. ==Commencer et conduire y tiennent ensemble==, quand le français doit choisir entre « auteur » et « chef ».
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il répond le plus souvent à (*řoʾsh* / רֹאשׁ | *arkhēgos* / ἀρχηγός), « la tête », 9 emplois sur 23.
 

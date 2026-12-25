@@ -11,7 +11,7 @@
 
 Une plante chargée de fleurs, une terre qui déborde de récoltes, une source qui jaillit : le grec voit la même poussée, et la nomme (*bruō* / βρύω). C'est ==être plein au point que cela sorte==.
 
-La lettre de Jacques parle de la bouche, d'où viennent à la fois la bénédiction et la malédiction. Puis elle demande : « *Est-ce que la source, par la même ouverture,* bruei *le doux et l'amer ?* » (*Jacques* 3:11). Le verset suivant continue avec le figuier, qui ne donne pas d'olives.
+La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] parle de la bouche, d'où viennent à la fois la bénédiction et la malédiction. Puis elle demande : « *Est-ce que la source, par la même ouverture,* bruei *le doux et l'amer ?* » (*Jacques* 3:11). Le verset suivant continue avec le figuier, qui ne donne pas d'olives.
 
 ## D'où nous le savons
 

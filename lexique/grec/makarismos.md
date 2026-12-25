@@ -9,11 +9,11 @@
 
 ## Ce que le mot dit
 
-Dire à quelqu'un « heureux es-tu ! » : cette parole-là a un nom en grec, (*makarismos* / μακαρισμός). La terminaison *-mos* nomme l'acte. Le mot ne désigne pas le bonheur qu'on ressent, il désigne le fait de le déclarer.
+Dire à quelqu'un « heureux es-tu ! » : cette parole-là a un nom en grec, (*makarismos* / μακαρισμός). Le mot ne désigne pas le bonheur qu'on ressent, il désigne le fait de le déclarer.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour un psaume. [[Dawid|Dāwid]], écrit-il, « *dit le* makarismos *de l'***ʾādām** *à qui* **ʾĔlohīm** *compte la* **tsədāqāh** *sans les œuvres* » (*Romains* 4:6). Puis il cite les vers qui commencent par « heureux ». Trois versets plus loin, il demande pour qui vaut cette déclaration : pour les circoncis seulement, ou aussi pour les autres (*Romains* 4:9) ?
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie pour un psaume. [[Dawid|Dāwid]], écrit-il, « *dit le* makarismon *de* l'**ʾādām** *à qui* **ʾĔlohīm** *compte la* **tsədāqāh** *sans les œuvres* » (*Romains* 4:6). Puis il cite les vers qui commencent par « heureux ». Trois versets plus loin, il demande pour qui vaut cette déclaration : pour les circoncis seulement, ou aussi pour les autres (*Romains* 4:9) ?
 
-Aux Galates, la question est plus rude : « *Où donc est votre* makarismos ? » (*Galates* 4:15). Ils l'avaient reçu autrefois comme un **malʾākh** d'**ʾĔlohīm**. Sans doute se disaient-ils heureux de l'avoir chez eux. Il leur rappelle qu'ils se seraient arraché les yeux pour les lui donner.
+Aux Galates, la question est plus rude : « *Où donc est votre* makarismos ? » (*Galates* 4:15). Ils l'avaient reçu autrefois comme un **malʾākh** d'**ʾĔlohīm**. Le verset ne dit pas de quoi ils se disaient heureux. [[Shaʾul-de-Tarsos|Shāʾūl]] leur rappelle que, si cela avait été possible, ils se seraient arraché les yeux pour les lui donner.
 
 ## D'où nous le savons
 

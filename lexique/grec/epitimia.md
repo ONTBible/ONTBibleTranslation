@@ -8,7 +8,7 @@
 
 Dans une cité grecque, l'(*epitimia* / ἐπιτιμία) est d'abord un bien : la pleine jouissance des droits du citoyen, sa dignité. Le même mot désigne pourtant aussi la peine qu'on inflige. On l'entend ici dans ce second sens.
 
-À [[Korinthos]], un homme a causé de la tristesse. [[Shaʾul-de-Tarsos|Shāʾūl]] ne le nomme pas et ne dit pas quelle peine il a reçue. Il écrit : « *Elle suffit à cet homme, cette* epitimia *infligée par le plus grand nombre* » (*2 Corinthiens* 2:6). Il demande maintenant qu'on lui fasse faveur et qu'on l'encourage, « *de peur qu'il ne soit englouti par une tristesse trop grande* ».
+À [[Korinthos]], un homme a causé de la tristesse. [[Shaʾul-de-Tarsos|Shāʾūl]] ne le nomme pas et ne dit pas quelle peine il a reçue. Il écrit : « *Elle suffit à cet homme, cette* epitimia *infligée par le plus grand nombre* » (*2 Corinthiens* 2:6). Il demande maintenant qu'on lui fasse faveur et qu'on l'encourage, « *de peur qu'il ne soit englouti par une tristesse trop grande* » (*2 Corinthiens* 2:7).
 
 ## D'où nous le savons
 

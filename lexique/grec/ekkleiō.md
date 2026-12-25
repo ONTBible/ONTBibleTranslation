@@ -8,7 +8,7 @@
 
 Une porte se ferme, et quelqu'un est resté dehors. (*ekkleiō* / ἐκκλείω) réunit *ek*, « dehors », et *kleiō*, « fermer ». Le grec le dit d'un homme mis hors de chez lui, d'une cité tenue à l'écart d'un traité, ou d'une chose rendue impossible.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ferme la porte à la vantardise : « *Où donc est la fierté ?* Exekleisthē » (*Romains* 3:27). Un seul mot grec répond : « elle a été mise dehors ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] ferme la porte à la vantardise : « *Où donc est la vantardise ?* Exekleisthē » (*Romains* 3:27). Un seul mot grec répond : « elle a été mise dehors ».
 
 Aux Galates, il parle de gens qui leur font la cour : « *ils veulent vous* ekkleisai, *pour que vous les recherchiez, eux* » (*Galates* 4:17). Il ne dit pas de quoi ils veulent les couper. De lui, peut-être, ou des autres disciples.
 

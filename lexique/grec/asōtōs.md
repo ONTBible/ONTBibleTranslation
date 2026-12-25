@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un fils cadet a réuni sa part, il est parti dans un pays lointain, « *et là il dispersa son bien en vivant* asōtōs » (*Luc* 15:13). (*Asōtōs* / ἀσώτως) dit comment il vit : en dépensier, sans rien garder.
+Un fils cadet a réuni tout ce qu'il a, il est parti dans un pays lointain, « *et là il dispersa son bien en vivant* asōtōs » (*Luc* 15:13). (*Asōtōs* / ἀσώτως) dit comment il vit : en dépensier, sans rien garder.
 
 Le même mot, chez les Grecs, se dit aussi de celui qui est perdu, dont on n'espère plus qu'il s'en tire.
 

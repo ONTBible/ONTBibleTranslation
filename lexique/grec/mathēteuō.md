@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« *Allez donc*, mathēteusate *tous les* **gōyim** » (*Matthieu* 28:19). Le français a besoin de trois mots, « faites des disciples ». Le grec n'en a qu'un, (*mathēteuō* / μαθητεύω), tiré de *mathētēs*, le disciple. ==C'est le seul ordre direct de la phrase, avec « allez » qui le prépare.== Immerger et enseigner viennent ensuite, pour dire comment.
+« *Allez donc*, mathēteusate *tous les* **gōyim** » (*Matthieu* 28:19). Le français a besoin de trois mots, « faites des disciples ». Le grec n'en a qu'un, (*mathēteuō* / μαθητεύω), tiré de *mathētēs*, le disciple. ==C'est, en grec, le seul verbe à l'impératif de la phrase.== Aller, immerger et enseigner s'y rattachent.
 
 Le verbe a commencé plus simplement : « être l'élève de quelqu'un ». [[Yosef-de-Harimataia|Yōséf de Harimathaia]], un homme riche, « emathēteuthē *à* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Matthieu* 27:57) : il était devenu son disciple.
 

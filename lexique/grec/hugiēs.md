@@ -13,7 +13,7 @@
 
 ### Entier, sans fêlure
 
-Une jarre qui n'est pas percée, un bateau en bon état : le grec les dit (*hugiēs* / ὑγιής). Le mot vaut de même pour un corps. ==Est *hugiēs* ce qui est intact et fait bien son office.== Notre mot « hygiène » est de cette famille.
+Une jarre qui n'est pas percée, un bateau en bon état : le grec les dit (*hugiēs* / ὑγιής). Le mot vaut de même pour un corps. ==Est *hugiēs* ce qui est intact et fait bien son office.==
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à un homme dont la main est desséchée de la tendre, « *et elle fut rétablie,* hugiēs *comme l'autre* » (*Matthieu* 12:13). L'autre main sert de mesure.
 
@@ -25,7 +25,7 @@ Cela se passe un *shabbāth*, et on le reproche à [[Yeshuaʿ-de-Natsrat|Yéshū
 
 ### Une parole intacte
 
-Les Grecs disaient d'un raisonnement douteux qu'il n'avait « rien d'*hugiēs* ». La lettre à [[Titos|Titos]] demande l'inverse : « *une parole* hugiē, *qu'on ne puisse condamner* » (*Tite* 2:8). L'adversaire n'y trouvera pas de prise.
+Les Grecs disaient d'une parole douteuse qu'elle n'était « pas *hugiēs* ». La lettre à [[Titos|Titos]] demande l'inverse : « *une parole* hugiē, *qu'on ne puisse condamner* » (*Tite* 2:8). L'adversaire n'y trouvera pas de prise.
 
 ## D'où nous le savons
 

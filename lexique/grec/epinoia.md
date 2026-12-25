@@ -8,7 +8,7 @@
 
 Une idée vient, et l'on commence à la tourner en projet. C'est l'(*epinoia* / ἐπίνοια). Le mot va de la simple pensée jusqu'au dessein, et les Grecs l'emploient aussi pour une trouvaille d'inventeur.
 
-[[Shimʿon-le-magicien|Shimʿōn]], le magicien, a offert de l'argent pour obtenir le don d'**ʾĔlohīm**. [[Kefaʾ|Kéfāʾ]] lui dit de supplier le Seigneur : peut-être « l'epinoia *de ton* **lév** » lui sera-t-elle remise (*Actes* 8:22). ==Rien n'a été acheté : c'est le projet qui est en cause.==
+[[Shimʿon-le-magicien|Shimʿōn]], le magicien, a offert de l'argent pour obtenir le don d'**ʾĔlohīm**. [[Kefaʾ|Kéfāʾ]] lui dit de supplier le Seigneur : peut-être « l'epinoia *de ton* **lév** » lui sera-t-elle remise (*Actes* 8:22). Il vient de lui dire que ce **lév** n'est pas droit devant **ʾĔlohīm** (*Actes* 8:21).
 
 ## D'où nous le savons
 

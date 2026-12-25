@@ -10,9 +10,9 @@
 
 ### Rendre ce qui est dû
 
-Honorer ses parents, honorer les dieux : pour un Grec, c'est le même mot, (*eusebeia* / εὐσέβεια). Elle se voit dans des actes. On la doit aussi à un souverain, et c'est alors de la loyauté. ==« Piété » nous fait penser à un sentiment ; l'*eusebeia* est d'abord une conduite.==
+Honorer ses parents, honorer les dieux : pour un Grec, c'est le même mot, (*eusebeia* / εὐσέβεια). Elle se voit dans des actes. Le mot dit aussi la loyauté envers quelqu'un. ==« Piété » nous fait penser à un sentiment ; l'*eusebeia* est d'abord une conduite.==
 
-### Un mot presque absent de l'hébreu
+### Rare dans la Septante
 
 Dans les livres traduits de l'hébreu, la Septante, la version grecque, l'emploie très peu. Elle le met pour la **yiřʾāh** de **YHWH** en *Ésaïe* 11:2, parmi ce que la **Řūaḥ** apporte au roi promis. Quelques versets ne suffisent pas pour en faire son mot habituel.
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Il dort, et la barque se remplit. Ses disciples s'approchent : « *ils le* diēgeiran *en disant : Maître, maître, nous sommes perdus !* » (*Luc* 8:24). Le verbe (*diegeirō* / διεγείρω) veut dire tirer du sommeil. Il renforce *egeirō*, « réveiller, relever », par *dia*, « à travers » : on réveille tout à fait.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dort, et la barque se remplit. Ses disciples s'approchent : « *ils le* diēgeiran *en disant : Maître, maître, nous périssons !* » (*Luc* 8:24). Le verbe (*diegeirō* / διεγείρω) veut dire tirer du sommeil. Il renforce *egeirō*, « réveiller, relever », par *dia*, « à travers » : on réveille tout à fait.
 
 La mer peut subir la même chose. Une nuit, « *la mer, un grand vent soufflant,* diegeireto » (*Jean* 6:18). Elle se soulève. ==Le même verbe réveille le dormeur et la vague.==
 

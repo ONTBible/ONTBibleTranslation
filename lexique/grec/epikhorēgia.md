@@ -14,7 +14,7 @@ Un temple a des revenus, et ces revenus paient ce qu'il faut : les Grecs appelle
 
 Le mot ne paraît que deux fois ici. La lettre aux Éphésiens l'applique à un corps vivant, ajusté « *par toute jointure de* l'epikhorēgias » (*Éphésiens* 4:16). ==La jointure ne fait pas que tenir : elle fournit.== Ainsi le corps grandit.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] compte sur deux choses pour que son affaire tourne à sa délivrance : « *votre prière et* l'epikhorēgias *de la* **Řūaḥ** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint* » (*Philippiens* 1:19). La **Řūaḥ** est-elle ce qu'on lui fournit, ou celle qui fournit ? Le grec accepte les deux.
+[[Shaʾul-de-Tarsos|Shāʾūl]] compte sur deux choses pour que son affaire tourne à sa délivrance : « *votre prière et* l'epikhorēgias *de la* **Řūaḥ** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint* » (*Philippiens* 1:19). Le grec laisse deux lectures : la **Řūaḥ** est ce qu'on lui fournit, ou c'est elle qui fournit.
 
 ## D'où nous le savons
 

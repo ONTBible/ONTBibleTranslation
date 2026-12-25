@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Des propos courent contre quelqu'un. Chacun d'eux est une (*katalalia* / καταλαλιά) : une parole qui rabaisse. « Calomnie » serait trop étroit, car une calomnie est fausse. Le mot grec dit que l'on parle ==contre==, sans dire si c'est vrai.
+Des propos courent contre quelqu'un. Chacun d'eux est une (*katalalia* / καταλαλιά) : une parole qui rabaisse. On traduit parfois « calomnie », et une calomnie est fausse. Le mot grec dit surtout que l'on parle ==contre== quelqu'un.
 
 Il paraît deux fois, toujours au pluriel, et toujours dans une liste. [[Shaʾul-de-Tarsos|Shāʾūl]] redoute ce qu'il va trouver en arrivant à [[Korinthos]] : « *querelle, jalousie, colères, rivalités*, katalaliai, *chuchotements* » (*2 Corinthiens* 12:20).
 

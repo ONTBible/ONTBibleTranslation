@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Le soir tombe sur la vigne. Le maître ne paie pas lui-même : il s'adresse à son (*epitropos* / ἐπίτροπος). « *Appelle les ouvriers et donne-leur le salaire* » (*Matthieu* 20:8). L'*epitropos* est l'homme à qui l'on a confié ce qui n'est pas à lui : un domaine, une caisse, parfois une province. [[Khouzas]] l'est pour [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], et sa femme [[Yoḥanah|Yōḥānāh]] est de celles qui aident [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de leurs biens (*Luc* 8:3).
+Le soir tombe sur la vigne. Le maître ne paie pas lui-même : il s'adresse à son (*epitropos* / ἐπίτροπος). « *Appelle les ouvriers et donne-leur le salaire* » (*Matthieu* 20:8). L'*epitropos* est l'homme à qui l'on a confié ce qui n'est pas à lui : un domaine, une caisse, parfois une province. [[Khouzas]] l'est pour [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], et sa femme [[Yoḥanah|Yōḥānāh]] est de celles qui servent de leurs biens [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et les Douze (*Luc* 8:3).
 
-On peut aussi lui confier quelqu'un. Le mot désigne alors le tuteur d'un enfant. [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour une image : l'héritier, tant qu'il est petit, ne diffère en rien d'un esclave, lui qui est maître de tout. « *Il est sous des* epitropous *et des intendants jusqu'au terme fixé par le père* » (*Galates* 4:2). ==Tout est à lui, et il ne dispose encore de rien.==
+On peut aussi lui confier quelqu'un. Le mot désigne alors le tuteur d'un enfant. [[Shaʾul-de-Tarsos|Shāʾūl]] s'en sert pour une image : l'héritier, tant qu'il est petit, ne diffère en rien d'un esclave, lui qui est maître de tout. « *Il est sous des* epitropous *et des intendants jusqu'au terme fixé par le père* » (*Galates* 4:2).
 
 ## D'où nous le savons
 

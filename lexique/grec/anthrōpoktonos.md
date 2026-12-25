@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-« Tueur d'homme » : le mot grec est fait de ces deux morceaux, *anthrōpos*, l'être humain, et *kteinō*, tuer. L'(*anthrōpoktonos* / ἀνθρωποκτόνος) est le meurtrier, chez les poètes grecs comme ici.
+« Tueur d'homme » : le mot grec est fait de ces deux morceaux, *anthrōpos*, l'être humain, et *kteinō*, tuer. L'(*anthrōpoktonos* / ἀνθρωποκτόνος) est le meurtrier. Euripide, un poète grec, employait déjà le mot.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit du *diabolos*, l'accusateur : « *celui-là était* anthrōpoktonos *dès le commencement* » (*Jean* 8:44). Il parle à des gens qui cherchent à le tuer, il vient de le leur dire (*Jean* 8:40).
 

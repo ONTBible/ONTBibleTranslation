@@ -22,7 +22,7 @@ La Septante, la traduction grecque de la Bible hébraïque, permet de comparer 1
 
 Le verbe peut n'avoir rien de dur. Les frères font partir [[Shaʾul-de-Tarsos|Shāʾūl]] pour [[Tarsos]] (*Actes* 9:30). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « *moi, je* t'exapostelō *au loin, vers les* **gōyim** » (*Actes* 22:21).
 
-La lettre aux Galates l'emploie deux fois de suite. « **ʾĔlohīm** exapesteilen *son fils* » (*Galates* 4:4), puis il « exapesteilen *la* **Řūaḥ** *de son fils dans nos* **lév** » (*Galates* 4:6).
+La lettre aux Galates l'emploie deux fois, à deux versets de distance. « **ʾĔlohīm** exapesteilen *son fils* » (*Galates* 4:4), puis il « exapesteilen *la* **Řūaḥ** *de son fils dans nos* **lév** » (*Galates* 4:6).
 
 ## D'où nous le savons
 

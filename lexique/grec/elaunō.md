@@ -10,7 +10,7 @@ Le vent est contraire, il fait nuit, et les disciples peinent « *à* elaunein�
 
 Un autre récit compte la distance ainsi gagnée : « *environ vingt-cinq ou trente stades* » (*Jean* 6:19).
 
-Ailleurs, la chose avancée ne décide de rien. Les grands bateaux sont « *poussés par des vents violents* » (*Jacques* 3:4). De faux enseignants sont comparés à « *des brumes* elaunomenai *par une tempête* » (*2 Pierre* 2:17). Et un homme qu'on attachait avec des chaînes brisait ses liens, et « *il était poussé par le* daimonion *vers les lieux déserts* » (*Luc* 8:29).
+Ailleurs, le verbe est au passif : on est poussé. Les grands bateaux sont « *poussés par des vents violents* » (*Jacques* 3:4). De faux enseignants sont comparés à « *des brumes* elaunomenai *par une tempête* » (*2 Pierre* 2:17). Et un homme qu'on attachait avec des chaînes brisait ses liens, et « *il était poussé par le* daimonion *vers les lieux déserts* » (*Luc* 8:29).
 
 ## D'où nous le savons
 

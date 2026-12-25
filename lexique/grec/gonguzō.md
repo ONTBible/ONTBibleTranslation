@@ -15,11 +15,11 @@ Une colombe roucoule, et les Grecs disent qu'elle *gonguzei*. Des hommes mécont
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie cinq fois sur six pour (*lūn* / לוּן | *gonguzō* / γογγύζω), murmurer. C'est ce que fait le peuple au désert. **YHWH** demande jusqu'à quand cette assemblée murmurera contre lui (*Nombres* 14:27).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] s'en souvient pour [[Korinthos]] : « *Ne* gonguzete *pas, comme certains d'entre eux* egongusan, *et ils périrent* » (*1 Corinthiens* 10:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]] s'en souvient pour [[Korinthos]] : « *Ne* gonguzete *pas, comme certains d'entre eux* egongusan, *et ils périrent par l'exterminateur* » (*1 Corinthiens* 10:10).
 
 ### Les raisons de grogner
 
-Des ouvriers embauchés à l'aube reçoivent la même pièce que ceux de la dernière heure : « *en la recevant, ils* egonguzon *contre le maître de maison* » (*Matthieu* 20:11). Des *Pəřūshīm* murmurent parce que les disciples mangent avec les collecteurs d'impôts (*Luc* 5:30). Et quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se dit le pain descendu du **shāmayim**, des *Yəhūdīm* murmurent à son sujet (*Jean* 6:41). Il leur répond : « *Ne* gonguzete *pas entre vous* » (*Jean* 6:43).
+Des ouvriers embauchés à l'aube reçoivent la même pièce que ceux de la dernière heure : « *en la recevant, ils* egonguzon *contre le maître de maison* » (*Matthieu* 20:11). Des [[Farisaioi|Pəřūshīm]] murmurent parce que les disciples mangent avec les collecteurs d'impôts (*Luc* 5:30). Et quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se dit le pain descendu du **shāmayim**, des [[Ioudaioi|Yəhūdīm]] murmurent à son sujet (*Jean* 6:41). Il leur répond : « *Ne* gonguzete *pas entre vous* » (*Jean* 6:43).
 
 ## D'où nous le savons
 

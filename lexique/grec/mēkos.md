@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un roseau d'or sert à mesurer une ville. « *La ville est posée en carré, et son* mēkos *est égal à sa largeur* » (*Apocalypse* 21:16). Le (*mēkos* / μῆκος) est la longueur. Les Grecs le disaient d'une massue, d'un mur, d'un discours, et aussi du temps.
+Un roseau d'or sert à mesurer une ville. « *La ville est posée en carré, et son* mēkos *est égal à sa largeur* » (*Apocalypse* 21:16). Le (*mēkos* / μῆκος) est la longueur. Les Grecs le disaient d'une massue, d'un discours, du temps, et même de la hauteur d'un mur.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, il rend presque toujours (*ʾořèkh* / אֹרֶךְ | *mēkos* / μῆκος), « longueur » : 58 emplois sur 69 comparés. C'est un mot de bâtisseur. La maison que [[Shelomoh|Shəlomoh]] élève pour **YHWH** a soixante coudées de *ʾořèkh*, vingt de large et trente de haut (*1 Rois* 6:2). Dans la ville de l'*Apocalypse*, les trois mesures sont égales : douze mille stades.
 

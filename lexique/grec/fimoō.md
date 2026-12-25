@@ -8,7 +8,7 @@
 
 On attache quelque chose autour du museau d'une bête pour lui fermer la bouche. C'est museler, (*fimoō* / φιμόω), de *fimos*, la muselière.
 
-Le sens propre reste dans une loi sur le bœuf qui foule le grain : « *Tu ne* fimōseis *pas le bœuf qui foule* » (*1 Timothée* 5:18). Elle vient de *Deutéronome* 25:4, où l'hébreu a *ḥāsam*, museler. La bête qui travaille doit pouvoir manger.
+Le sens propre reste dans une loi sur le bœuf qui foule le grain : « *Tu ne* fimōseis *pas le bœuf qui foule* » (*1 Timothée* 5:18). Elle vient de *Deutéronome* 25:4, où l'hébreu a *ḥāsam*, museler. La lettre l'applique aux anciens d'une communauté, ceux qui peinent à enseigner.
 
 ### Fermer la bouche
 

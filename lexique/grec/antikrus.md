@@ -12,7 +12,7 @@
 
 En face, à la hauteur d'un lieu : c'est (*antikrus* / ἄντικρυς). Dans le grec plus ancien, le mot voulait dire « tout droit », puis « ouvertement, sans détour ». Plus tard, il a pris le sens de « en face de ».
 
-Il sert une fois, dans le journal d'un voyage en mer. Celui qui raconte est à bord avec [[Shaʾul-de-Tarsos|Shāʾūl]] : « *De là, ayant repris la mer, nous arrivâmes le lendemain* antikrus *de Khios* » (*Actes* 20:15). Deux étapes encore, et ils sont à [[Miletos|Milētos]].
+Il sert une fois, dans le journal d'un voyage en mer. Celui qui raconte est à bord avec [[Shaʾul-de-Tarsos|Shāʾūl]] : « *De là, ayant repris la mer, nous arrivâmes le lendemain* antikrus *de* [[Khios]] » (*Actes* 20:15). Deux étapes encore, et ils sont à [[Miletos|Milētos]].
 
 ## D'où nous le savons
 

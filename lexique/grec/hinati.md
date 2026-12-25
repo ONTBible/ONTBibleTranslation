@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-« Pour que quoi ? » Le grec colle deux petits mots, *hina*, « afin que », et *ti*, « quoi », et obtient (*hinati* / ἱνατί) : « pourquoi ? ». La question porte d'abord sur le but : à quoi cela mène-t-il ?
+« Pour que quoi ? » Le grec colle deux petits mots, *hina*, « afin que », et *ti*, « quoi », et obtient (*hinati* / ἱνατί) : « pourquoi ? ». Prise mot à mot, la question porte sur le but.
 
-Le maître du figuier sans fruit l'entend ainsi : « *Coupe-le ;* hinati *rend-il aussi la terre inutile ?* » (*Luc* 13:7).
+Un homme cherche depuis trois ans du fruit sur son figuier et n'en trouve pas. Il dit à son vigneron : « *Coupe-le ;* hinati *rend-il aussi la terre inutile ?* » (*Luc* 13:7).
 
 Deux fois, le mot vient d'un psaume. Les disciples prient avec le premier : « Hinati *des* **gōyim** *ont-ils grondé ?* » (*Actes* 4:25). Le second est dans le cri de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], que *Matthieu* donne dans sa langue, puis en grec : « *Mon* **ʾĔlohīm**, *mon* **ʾĔlohīm**, hinati *m'as-tu abandonné ?* » (*Matthieu* 27:46).
 

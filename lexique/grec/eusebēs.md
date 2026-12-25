@@ -10,7 +10,7 @@
 
 Fidèle à ce qu'il doit, aux dieux comme aux siens : tel est l'homme (*eusebēs* / εὐσεβής). Le mot vient de *eu*, « bien », et de *sebomai*, « révérer ». Les empereurs l'ont porté comme un titre, *Pius* en latin, et l'on disait même ==d'un champ qui rend bien qu'il est *eusebēs*==.
 
-Dans les *Actes*, il va à deux hommes d'armes. Le centurion [[Kornelios|Kornēlios]] est « eusebēs *et craignant* **ʾĔlohīm** *avec toute sa maison* » (*Actes* 10:2). Quelques lignes plus loin, il appelle « *un soldat* eusebē » et l'envoie chercher [[Kefaʾ|Kéfāʾ]] (*Actes* 10:7).
+Dans les *Actes*, il va à deux hommes d'armes. Le centurion [[Kornelios|Kornēlios]] est « eusebēs *et craignant* **ʾĔlohīm** *avec toute sa maison* » (*Actes* 10:2). Quelques lignes plus loin, il appelle deux serviteurs et « *un soldat* eusebē », et les envoie chercher [[Kefaʾ|Kéfāʾ]] (*Actes* 10:7).
 
 La deuxième lettre de [[Kefaʾ|Kéfāʾ]] l'emploie au pluriel, après avoir rappelé [[Lot|Lōt]] : « *Le Seigneur sait délivrer de l'épreuve les* eusebeis » (*2 Pierre* 2:9). En face, il y a les injustes, gardés pour le jour du **mishpāt**.
 

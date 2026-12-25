@@ -19,7 +19,7 @@ Une semelle sous le pied, des lanières pour la tenir : c'est l'(*hupodēma* / �
 
 ### Pieds nus, pieds chaussés
 
-Au buisson, **YHWH** dit à [[Mosheh|Moshèh]] : « *Délie l'*hupodēma *de tes pieds, car le lieu sur lequel tu te tiens est une* **ʾèřèts** *de* **qodèsh** » (*Actes* 7:33). Le verset reprend *Exode* 3:5, où l'hébreu dit (*naʿal* / נַעַל | *hupodēma* / ὑπόδημα). C'est aussi le mot hébreu qui revient le plus sous *hupodēma* dans la Septante, la traduction grecque de la Bible hébraïque : quatre fois sur sept emplois comparés, ce qui reste peu.
+Au buisson, **YHWH** dit à [[Mosheh|Moshèh]] : « *Délie l'*hupodēma *de tes pieds, car le lieu sur lequel tu te tiens est une* **ʾèřèts** **qādōsh** » (*Actes* 7:33). Le verset reprend *Exode* 3:5, où l'hébreu dit (*naʿal* / נַעַל | *hupodēma* / ὑπόδημα). C'est aussi le mot hébreu qui revient le plus sous *hupodēma* dans la Septante, la traduction grecque de la Bible hébraïque : quatre fois sur sept emplois comparés, ce qui reste peu.
 
 Le fils qui rentre chez son père reçoit au contraire de quoi se chausser : une robe, un anneau à la main « *et des* hupodēmata *aux pieds* » (*Luc* 15:22).
 

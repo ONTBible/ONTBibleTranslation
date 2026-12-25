@@ -10,7 +10,7 @@
 
 Une coupe a un dehors, que l'on voit, et un dedans. « *Purifie d'abord* l'entos *de la coupe* […], *afin que son dehors aussi devienne pur* » (*Matthieu* 23:26). Le mot (*entos* / ἐντός) veut dire « à l'intérieur de ». Les Grecs l'emploient pour ce qui est dans les murs, à portée de flèche, ou dans un délai.
 
-L'autre emploi est l'un des plus discutés. Des *Pəřūshīm* demandent quand viendra le règne d'**ʾĔlohīm**. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond qu'on ne dira pas : « *Le voici ici* », ou « *là* », « *car voici, le règne* d'**ʾĔlohīm** *est* entos *de vous* » (*Luc* 17:21).
+L'autre emploi est discuté. Des [[Farisaioi|Pəřūshīm]] demandent quand viendra le règne d'**ʾĔlohīm**. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond qu'on ne dira pas : « *Voici, ici* », ou « *Là* », « *car voici, le règne* d'**ʾĔlohīm** *est* entos *de vous* » (*Luc* 17:21).
 
 Certains comprennent « au-dedans de vous », dans vos **lév**. D'autres comprennent « au milieu de vous » : il est déjà là, parmi ceux qui posent la question. Le « vous » est un pluriel, ce qui va avec les deux lectures. ==Le grec laisse la phrase ouverte.==
 

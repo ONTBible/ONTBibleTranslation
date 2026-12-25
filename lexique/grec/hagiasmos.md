@@ -18,13 +18,13 @@ Le français « sanctification » a pris l'allure d'un progrès moral. Le grec
 
 ### Des membres au service
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] prend l'image de l'esclave et de son maître. Vous aviez livré vos membres à l'impureté ; « *maintenant, présentez vos membres comme esclaves à la* **tsədāqāh**, *en vue de* l'hagiasmos » (*Romains* 6:19).
+[[Shaʾul-de-Tarsos|Shāʾūl]] prend l'image de l'esclave et de son maître. Vous aviez livré vos membres à l'impureté ; « *maintenant, présentez vos membres comme esclaves à la* **tsədāqāh**, *en vue de* l'hagiasmon » (*Romains* 6:19).
 
 Trois des dix emplois du mot sont dans un même passage, au chapitre 4 de *1 Thessaloniciens*, et il y est question du corps : « *car voici la volonté* d'**ʾĔlohīm**, *votre* hagiasmos : *que vous vous absteniez de l'inconduite* » (4:3).
 
 ### Qui agit
 
-Tantôt c'est la **Řūaḥ** qui met à part : « *dans* l'hagiasmos *de la* **Řūaḥ** » (*2 Thessaloniciens* 2:13). Tantôt c'est aux hommes d'y courir : « *Poursuivez le* **shālōm** *avec tous, et* l'hagiasmos, *sans lequel personne ne verra le Seigneur* » (*Hébreux* 12:14).
+Tantôt c'est la **Řūaḥ** qui met à part : « *dans* l'hagiasmō *de la* **Řūaḥ** » (*2 Thessaloniciens* 2:13). Tantôt c'est aux hommes d'y courir : « *Poursuivez le* **shālōm** *avec tous, et* l'hagiasmon, *sans lequel personne ne verra le Seigneur* » (*Hébreux* 12:14).
 
 ## D'où nous le savons
 

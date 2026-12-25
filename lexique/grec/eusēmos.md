@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une trompette sonne, et le soldat doit savoir s'il faut se battre. Si le son est brouillé, il ne sait rien. [[Shaʾul-de-Tarsos|Shāʾūl]] prend cet exemple, puis se tourne vers ceux qui parlent en langues : « *Ainsi vous aussi : si, par la langue, vous ne donnez pas une parole* eusēmon, *comment connaîtra-t-on ce qui est dit ? Vous parlerez en l'air* » (*1 Corinthiens* 14:9).
+Une trompette appelle au combat. Si le son est brouillé, personne ne se prépare. [[Shaʾul-de-Tarsos|Shāʾūl]] prend cet exemple, puis se tourne vers ceux qui parlent en langues : « *Ainsi vous aussi : si, par la langue, vous ne donnez pas une parole* eusēmon, *comment connaîtra-t-on ce qui est dit ? Car vous parlerez en l'air* » (*1 Corinthiens* 14:9).
 
 Le mot (*eusēmos* / εὔσημος) est fait de *eu*, « bien », et de *sēma*, « signe ». Les Grecs le disent d'un bateau qu'on reconnaît, d'une trace nette, d'une écriture lisible, d'un son distinct. ==Est *eusēmos* ce qui se laisse reconnaître==, à l'œil ou à l'oreille.
 

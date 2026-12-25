@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie 101 fois s
 
 ### Les Douze
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle ses disciples et en choisit douze, qu'il nomme **shəlīḥīm** (*Luc* 6:13). Dans *Jean*, il leur rappelle dans quel sens cela s'est fait : « *Ce n'est pas vous qui m'avez* exelexasthe, *c'est moi qui vous ai* exelexamēn » (*Jean* 15:16).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle ses disciples et en choisit douze, qu'il nomme **shəlīḥīm** (*Luc* 6:13). Dans *Jean*, il leur rappelle qui a choisi qui : « *Ce n'est pas vous qui m'avez* exelexasthe, *c'est moi qui vous ai* exelexamēn » (*Jean* 15:16).
 
 Le choix ne garantit pas la suite : « *N'est-ce pas moi qui vous ai* exelexamēn, *vous, les Douze ? Et l'un de vous est un* diabolos » (*Jean* 6:70), un accusateur.
 

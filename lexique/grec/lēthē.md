@@ -10,7 +10,7 @@
 
 Les Grecs avaient fait de la (*lēthē* / λήθη) un lieu du monde d'en bas, la demeure de l'Oubli. Dans l'usage ordinaire, c'est l'oubli tout simple, du verbe *lanthanō*, « échapper à l'attention ».
 
-La deuxième lettre de Pierre vient de citer ce que ses destinataires doivent joindre à leur confiance, jusqu'à l'amour. Celui à qui ces choses manquent « *est aveugle, il est myope, ayant pris* lēthē *de la purification de ses manquements d'autrefois* » (*2 Pierre* 1:9). ==Le grec dit « prendre l'oubli »==, comme on prend quelque chose dans la main. L'image passe des yeux à la mémoire.
+La deuxième lettre de [[Kefaʾ|Kéfāʾ]] vient de citer ce que ses destinataires doivent joindre à leur confiance, jusqu'à l'amour. Celui à qui ces choses manquent « *est aveugle, myope, ayant pris* lēthēn *de la purification de ses manquements d'autrefois* » (*2 Pierre* 1:9). ==Le grec dit « prendre l'oubli »==. En français, on dirait simplement qu'il a oublié.
 
 ## D'où nous le savons
 

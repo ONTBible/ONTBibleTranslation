@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Deux choses qui frottent l'une contre l'autre finissent par s'échauffer. Le grec appelle ce frottement *paratribē*, et le mot vaut aussi pour l'irritation entre des gens. Avec *dia* devant, la (*diaparatribē* / διαπαρατριβή) devient ==un frottement qui n'en finit pas==, des querelles sans arrêt.
+Deux choses qui frottent l'une contre l'autre finissent par s'échauffer. Le grec appelle ce frottement *paratribē*, et le mot vaut aussi pour l'irritation entre des gens. Avec *dia* devant, la (*diaparatribē* / διαπαρατριβή) devient ==un frottement qui n'en finit pas==, des querelles sans arrêt. Abbott-Smith y entend plutôt l'irritation que des gens se causent les uns aux autres.
 
 La première lettre à Timothée parle de celui qui a la maladie des discussions et des batailles de mots. Il en sort de l'envie, des disputes, et des « diaparatribai *d'hommes à l'intelligence corrompue* » (*1 Timothée* 6:5). Ces hommes prennent la piété pour une source de gain.
 

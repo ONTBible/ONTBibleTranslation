@@ -8,13 +8,13 @@
 
 ## Ce que le mot dit
 
-Le filet est plein, et les pêcheurs n'ont plus la force de le tirer (*Jean* 21:6). Tirer ainsi, en y mettant de la force, c'est (*helkō* / ἕλκω). Homère le disait d'un mort qu'on traîne par le pied, d'autres Grecs d'un bateau qu'on fait glisser vers la mer.
+Le filet est plein, et les pêcheurs n'ont plus la force de le tirer (*Jean* 21:6). Tirer ainsi, en y mettant de la force, c'est (*helkō* / ἕλκω). Les Grecs le disaient d'un mort qu'on traîne par le pied, d'un prisonnier qu'on emmène, d'un bateau qu'on fait glisser vers la mer.
 
-On tire aussi une épée : [[Kefaʾ|Kéfāʾ]] en a une, et il la tire (*Jean* 18:10). Et l'on tire des gens. À [[Yerushalayim|Yəřūshālayim]], la foule saisit [[Shaʾul-de-Tarsos|Shāʾūl]] et le traîne hors du Temple (*Actes* 21:30). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] demande, à propos des riches : « *ne sont-ce pas eux qui vous* helkousin *devant les tribunaux ?* » (*Jacques* 2:6).
+On tire aussi une épée : [[Kefaʾ|Kéfāʾ]] en a une, et il la tire (*Jean* 18:10). Et l'on tire des gens. À [[Yerushalayim|Yəřūshālayim]], la foule saisit [[Shaʾul-de-Tarsos|Shāʾūl]] et le traîne hors du Temple (*Actes* 21:30). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] demande, à propos des riches : « *et ne sont-ce pas eux qui vous* helkousin *devant les tribunaux ?* » (*Jacques* 2:6).
 
 ### Tirer vers soi
 
-Deux fois, dans *Jean*, ce qu'on tire n'est ni un filet ni un prisonnier. « *Nul ne peut venir à moi si le Père qui m'a envoyé ne le tire* » (*Jean* 6:44). Puis : « *et moi, si je suis élevé de la* **ʾèřèts**, *je tirerai tous les hommes à moi* » (*Jean* 12:32). Le verbe est celui du filet. « Attirer », en français, adoucit ce qu'il a de fort. Le texte ne dit pas comment cela se fait.
+Deux fois, dans *Jean*, ce qu'on tire n'est ni un filet ni un prisonnier. « *Nul ne peut venir à moi si le Père qui m'a envoyé ne le tire* » (*Jean* 6:44). Puis : « *et moi, si je suis élevé de la* **ʾèřèts**, *je les tirerai tous à moi* » (*Jean* 12:32). Le verbe est celui du filet. « Attirer », en français, adoucit ce qu'il a de fort. Le texte ne dit pas comment cela se fait.
 
 ## D'où nous le savons
 

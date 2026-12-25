@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Un manteau est resté à [[Troas|Trōas]]. « *Le manteau que j'ai* apelipon *à* [[Troas|Trōas]] *chez Karpos, apporte-le en venant, et les livres, surtout les parchemins* » (*2 Timothée* 4:13). Le verbe (*apoleipō* / ἀπολείπω) dit cela : partir, et laisser derrière soi.
+Un manteau est resté à [[Troas|Trōas]]. « *Le manteau que j'ai* apelipon *à* [[Troas|Trōas]] *chez* [[Karpos]]*, apporte-le en venant, et les livres, surtout les parchemins* » (*2 Timothée* 4:13). Le verbe (*apoleipō* / ἀπολείπω) dit cela : partir, et laisser derrière soi.
 
 On laisse aussi des gens. [[Trofimos]] est resté malade à [[Miletos|Milētos]] (*2 Timothée* 4:20). [[Titos]] a été laissé en [[Krete|Krētē]] pour mettre en ordre ce qui restait à faire (*Tite* 1:5). Dans les papyrus, c'est le mot des testaments, pour ce qu'on lègue.
 

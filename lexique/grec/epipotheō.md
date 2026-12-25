@@ -12,13 +12,13 @@
 
 « *Comme des nourrissons qui viennent de naître,* epipothēsate *le* […] *lait* » (*1 Pierre* 2:2). Le verbe (*epipotheō* / ἐπιποθέω) est ce désir-là, tendu vers ce qui manque. « Désirer » est un peu pâle : le grec dit aussi par ce verbe que l'on ressent un manque.
 
-Dans les lettres, ce qui manque est le plus souvent une personne. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux gens de [[Rome|Rōmē]] : « epipothō *vous voir* » (*Romains* 1:11). Quand [[Timoteos|Timotheos]] revient de [[Thessalonike|Thessalonikē]], il rapporte que le désir est le même des deux côtés (*1 Thessaloniciens* 3:6).
+Dans les lettres, ce qui manque est le plus souvent une personne. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit aux gens de [[Rome|Rōmē]] : « epipothō *vous voir* » (*Romains* 1:11). Quand [[Timoteos|Timotheos]] revient de [[Thessalonike|Thessalonikē]], il rapporte que les gens de là-bas désirent voir [[Shaʾul-de-Tarsos|Shāʾūl]] et ses compagnons. « *Comme nous aussi, vous* », répond la lettre (*1 Thessaloniciens* 3:6).
 
 ### Vers **ʾĔlohīm**
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que deux emplois comparés, tous deux dans les Psaumes. L'un d'eux montre un cerf qui languit après les cours d'eau, et une **nèfèsh** qui languit de même après **ʾĔlohīm** (*Psaumes* 42:2).
 
-En *Jacques* 4:5, la phrase est difficile. La **řūaḥ** qui habite en nous désire-t-elle jalousement, ou est-elle désirée ? Le grec permet les deux lectures.
+En *Jacques* 4:5, la phrase est difficile. On y parle de la **řūaḥ** qu'« *il a fait habiter en nous* ». Est-ce elle qui désire jalousement, ou est-elle désirée ? Le grec permet les deux lectures.
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@ Se poster à couvert et attendre quelqu'un : c'est (*enedreuō* / ἐνεδρε�
 
 Le chef militaire romain reçoit cet avertissement au sujet de [[Shaʾul-de-Tarsos|Shāʾūl]] : « *plus de quarante hommes parmi eux* l'enedreuousin » (*Actes* 23:21). Ils ont juré de ne rien manger ni boire avant de l'avoir tué.
 
-Chez *Luc*, l'embuscade se fait avec des questions. Des scribes et des *Pəřūshīm* interrogent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur toutes sortes de sujets, « enedreuontes *contre lui, pour attraper quelque chose de sa bouche* » (*Luc* 11:54). Le verbe rendu par « attraper » est celui de la chasse. ==Le gibier, ici, est une parole.==
+Chez *Luc*, l'embuscade se fait avec des questions. Des scribes et des [[Farisaioi|Pəřūshīm]] interrogent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur toutes sortes de sujets, « enedreuontes *contre lui, pour attraper quelque chose de sa bouche* » (*Luc* 11:54). Le verbe rendu par « attraper » est celui de la chasse. ==Le gibier, ici, est une parole.==
 
 ## D'où nous le savons
 

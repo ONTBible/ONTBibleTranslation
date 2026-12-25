@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Des femmes entrent dans un tombeau ouvert. Elles voient un jeune homme assis à droite, vêtu d'une robe blanche, « *et elles* exethambēthēsan » (*Marc* 16:5). Il leur répond avec le même verbe : « *Ne soyez pas saisies* » (*Marc* 16:6).
+Des femmes entrent dans un tombeau ouvert. Elles voient un jeune homme assis à droite, vêtu d'une robe blanche, « *et elles* exethambēthēsan » (*Marc* 16:5). Il leur parle avec le même verbe : « *Ne soyez pas saisies* » (*Marc* 16:6).
 
-Le verbe (*ekthambeomai* / ἐκθαμβέομαι) est bâti sur *thambos*, la stupeur, avec *ek-* qui la renforce. Selon le moment, il penche vers l'étonnement ou vers l'effroi. ==Le grec ne sépare pas les deux.== Ici, seul *Marc* l'emploie, quatre fois.
+Le verbe (*ekthambeomai* / ἐκθαμβέομαι) est bâti sur *thambos*, la stupeur, avec *ek-* qui la renforce. Selon le moment, il penche vers l'étonnement ou vers l'effroi. ==Le grec ne sépare pas les deux.== Ses quatre emplois sont tous dans *Marc*.
 
 Une foule l'éprouve en voyant arriver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], et elle accourt pour le saluer (*Marc* 9:15). Mais le mot sert aussi pour lui. À [[Gat-Shemanim|Gath-Shəmānīm]], il prend avec lui trois disciples, « *et il commença à* ekthambeisthai *et à être dans l'angoisse* » (*Marc* 14:33). « Étonné » serait trop faible à cet endroit.
 

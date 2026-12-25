@@ -10,11 +10,11 @@
 
 L'abeille pique et s'en va. Son aiguillon reste dans la plaie. Le grec le dit avec (*enkataleipō* / ἐγκαταλείπω), un verbe qui empile *en*, « dans », et *kataleipō*, « laisser derrière soi ». Il a deux faces. On peut laisser quelque chose après soi, et l'on peut laisser quelqu'un tout seul.
 
-La première face paraît une fois : « *Si le Seigneur Sabaōth ne nous avait* enkatelipen *une semence* » (*Romains* 9:29). Ce qui est laissé là, c'est un reste qui sauve le peuple de disparaître.
+La première face paraît une fois : « *Si* **YHWH** *Sabaōth ne nous avait* enkatelipen *une semence* » (*Romains* 9:29). Ce qui est laissé là, c'est un reste qui sauve le peuple de disparaître.
 
 ### Être laissé
 
-Les autres emplois regardent plutôt celui qu'on abandonne. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « [[Demas|Dēmas]] *m'a* enkatelipen, *ayant aimé l'âge présent* » (*2 Timothée* 4:10). À sa première défense, ajoute-t-il, tous ont fait de même (4:16). Ailleurs, il fait la différence entre être poursuivi et être abandonné : « *persécutés, mais pas* enkataleipomenoi » (*2 Corinthiens* 4:9).
+Les autres emplois regardent plutôt celui qu'on abandonne. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *Car* [[Demas|Dēmas]] *m'a* enkatelipen, *ayant aimé l'âge présent* » (*2 Timothée* 4:10). À sa première défense, ajoute-t-il, tous ont fait de même (4:16). Ailleurs, il fait la différence entre être poursuivi et être abandonné : « *persécutés, mais pas* enkataleipomenoi » (*2 Corinthiens* 4:9).
 
 ### Le cri du psaume
 

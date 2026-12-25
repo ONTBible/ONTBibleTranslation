@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Manger, et parfois tout manger : (*bibrōskō* / βιβρώσκω) se dit du lion qui a dévoré un bœuf, de la dent qui se gâte, de la racine que les vers ont rongée.
+Manger, et parfois tout manger : (*bibrōskō* / βιβρώσκω) se dit du lion qui a mangé d'un bœuf, de la dent qui se gâte, de la racine que les vers ont rongée.
 
 Dans la Septante, la traduction grecque ancienne, il répond 30 fois sur 35 à (*ʾākhal* / אָכַל | *bibrōskō* / βιβρώσκω), le verbe ordinaire pour « manger ». Mais *ʾākhal* passe bien plus souvent par d'autres verbes grecs.
 

@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Un juge regarde le visage de celui qui entre, reconnaît un puissant, et son jugement penche. Le grec a bâti un mot sur ce geste : *prosōpon*, le visage, et *lambanō*, prendre, accueillir. Avec le *a-* qui nie, (*aprosōpolēmptōs* / ἀπροσωπολήμπτως) veut dire « sans accueillir le visage », sans regarder qui l'on a devant soi.
+Juger quelqu'un sans tenir compte de qui il est : c'est le sens de (*aprosōpolēmptōs* / ἀπροσωπολήμπτως). Le mot est bâti sur *prosōpon*, le visage, et *lambanō*, prendre. Avec le *a-* qui nie, il dit à la lettre « sans prendre le visage ».
 
 On ne le lit qu'une fois : « *Si vous appelez Père celui qui juge* aprosōpolēmptōs, *selon l'œuvre de chacun, conduisez-vous avec crainte pendant le temps de votre séjour* » (*1 Pierre* 1:17). « Impartialement » est exact. Mais le visage a disparu du mot français.
 

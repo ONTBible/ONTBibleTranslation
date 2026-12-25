@@ -12,7 +12,7 @@
 
 Un navire va vers le rivage. On laisse les ancres à la mer, puis on hisse la voile au vent. Hisser, c'est (*epairō* / ἐπαίρω) (*Actes* 27:40). Le verbe est fait de *airō*, « lever », et de *epi*, « sur ». Il sert à lever une chose ou une partie du corps.
 
-Une lettre demande que l'on prie « *en levant des mains* » consacrées (*1 Timothée* 2:8). Quatre fois, c'est la voix qu'on lève : on se met à parler fort, comme [[Kefaʾ|Kéfāʾ]] devant les gens de [[Yerushalayim|Yəřūshālayim]] (*Actes* 2:14).
+Une lettre demande que les hommes prient en tout lieu, « *en levant des mains pures* » (*1 Timothée* 2:8). Quatre fois, c'est la voix qu'on lève : on se met à parler fort, comme [[Kefaʾ|Kéfāʾ]] devant les gens de [[Yerushalayim|Yəřūshālayim]] (*Actes* 2:14).
 
 ### Lever les yeux
 

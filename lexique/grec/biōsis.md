@@ -10,7 +10,7 @@
 
 La façon dont quelqu'un a vécu, année après année, sous les yeux des autres : c'est la (*biōsis* / βίωσις). Le nom vient de *bioō*, « passer sa vie ». Une inscription juive en grec loue de ce mot une vie vertueuse.
 
-Devant le roi [[Agrippas]], [[Shaʾul-de-Tarsos|Shāʾūl]] commence sa défense par là : « *Ma* biōsin *depuis ma jeunesse, qui dès le début s'est passée au milieu de ma nation et à* [[Yerushalayim|Yəřūshālayim]], *tous les* Yəhūdīm *la connaissent* » (*Actes* 26:4).
+Devant le roi [[Agrippas]], [[Shaʾul-de-Tarsos|Shāʾūl]] commence sa défense par là : « *Ma* biōsin *depuis ma jeunesse, qui dès le début s'est passée au milieu de ma nation et à* [[Yerushalayim|Yəřūshālayim]], *tous les* [[Ioudaioi|Yəhūdīm]] *la connaissent* » (*Actes* 26:4).
 
 ## D'où nous le savons
 

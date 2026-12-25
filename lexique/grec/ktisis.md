@@ -10,7 +10,7 @@
 
 ### Fonder une ville
 
-Chez les Grecs, la (*ktisis* / κτίσις) est d'abord la fondation : on s'installe sur une terre, on y établit une ville. Le mot passe ensuite à la fondation du monde. Il désigne alors l'acte, puis ==ce qui en est sorti== : une créature, ou tout l'ensemble.
+Chez les Grecs, la (*ktisis* / κτίσις) est d'abord la fondation : on s'installe sur une terre, on y établit une ville. Le mot passe ensuite à la création du monde. Il désigne alors l'acte, puis ==ce qui en est sorti== : une créature, ou tout l'ensemble.
 
 Le français « création » garde ce double emploi. C'est le verset qui décide.
 

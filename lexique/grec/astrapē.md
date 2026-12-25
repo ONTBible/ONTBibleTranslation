@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Le ciel s'ouvre d'un trait de feu : c'est l'(*astrapē* / ἀστραπή), l'éclair. Le mot peut aussi dire l'éclat d'une lampe (*Luc* 11:36) ou celui d'un regard.
+Un trait de feu dans le ciel : c'est l'(*astrapē* / ἀστραπή), l'éclair. Le mot peut aussi dire l'éclat d'une lampe (*Luc* 11:36) ou celui d'un regard.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'en sert pour ce que tout le monde voit à la fois : « *comme l'*astrapē *sort de l'orient et paraît jusqu'à l'occident, ainsi sera la venue du fils de l'homme* » (*Matthieu* 24:27).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'en sert pour ce qui se voit d'un bout du ciel à l'autre : « *comme l'*astrapē *sort de l'orient et paraît jusqu'à l'occident, ainsi sera la venue du fils de l'homme* » (*Matthieu* 24:27).
 
 ### Les éclairs de la montagne
 

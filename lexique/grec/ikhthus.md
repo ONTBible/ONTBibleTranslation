@@ -17,7 +17,7 @@ Les pêcheurs ont travaillé la nuit sans rien prendre. Ils redescendent les fil
 
 ### Le pain et le poisson
 
-Dans ces récits, il accompagne le pain. Les disciples n'ont, pour toute une foule, que « *cinq pains et deux* ikhthuas » (*Matthieu* 14:17). Un père en donne à son fils : « *S'il demande un* ikhthun, *lui donnera-t-il un serpent ?* » (*Matthieu* 7:10). Relevé d'entre les morts, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tient au milieu des siens et leur demande à manger ; ils lui tendent un morceau d'*ikhthus* grillé (*Luc* 24:42).
+Quand une foule est nourrie, il accompagne le pain. Les disciples n'ont, pour toute une foule, que « *cinq pains et deux* ikhthuas » (*Matthieu* 14:17). Ailleurs, un fils en demande à son père : « *S'il demande un* ikhthun, *lui donnera-t-il un serpent ?* » (*Matthieu* 7:10). Relevé d'entre les morts, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tient au milieu des siens et leur demande à manger ; ils lui tendent un morceau d'*ikhthus* grillé (*Luc* 24:42).
 
 ### Deux mots hébreux, un seul grec
 

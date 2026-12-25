@@ -6,11 +6,11 @@
 
 ## Ce que le mot dit
 
-Un général passe ses troupes en revue, un censeur relit la liste d'un conseil, un juge interroge un homme de près. Les trois font la même chose : (*exetazō* / ἐξετάζω), examiner point par point pour savoir ce qu'il en est.
+On passe des troupes en revue, on révise la liste d'un conseil, on interroge un homme de près. Le grec a le même verbe pour les trois : (*exetazō* / ἐξετάζω), examiner point par point pour savoir ce qu'il en est.
 
 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] envoie les mages à [[Beit-Leḥem|Béth Lèḥèm]] : « Exetasate *avec précision au sujet de l'enfant* » (*Matthieu* 2:8). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui, dit aux Douze, pour chaque ville ou village : « exetasate *qui y est digne* », et restez chez lui (*Matthieu* 10:11).
 
-Dans le troisième emploi, la question reste dans la gorge. Au matin, au bord du lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle les disciples à manger. « *Aucun des disciples n'osait l'*exetasai *: “Toi, qui es-tu ?”, sachant que c'est le Seigneur* » (*Jean* 21:12).
+Dans le troisième emploi, la question n'est pas posée. Au matin, au bord du lac, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle les disciples à manger. « *Aucun des disciples n'osait l'*exetasai *: “Toi, qui es-tu ?”, sachant que c'est le Seigneur* » (*Jean* 21:12).
 
 ## D'où nous le savons
 

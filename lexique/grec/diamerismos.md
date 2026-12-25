@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-« *Pensez-vous que je sois venu donner* **shālōm** *sur* l'**ʾèřèts** *? Non, je vous le dis, mais bien plutôt* diamerismos » (*Luc* 12:51). C'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui parle.
+« *Pensez-vous que je sois venu donner* **shālōm** *sur* l'**ʾèřèts** *? Non, je vous le dis, mais bien plutôt* diamerismon » (*Luc* 12:51). C'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui parle.
 
 Le (*diamerismos* / διαμερισμός) est le partage, la division en parts. Le mot a pris aussi le sens de désaccord. Les versets suivants le montrent dans une maison : cinq personnes, trois contre deux et deux contre trois, le père contre le fils, la mère contre la fille.
 

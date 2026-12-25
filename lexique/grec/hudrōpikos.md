@@ -11,7 +11,7 @@
 
 ## Ce que le mot dit
 
-Un jour de *shabbāth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre pour manger chez un chef des *Pəřūshīm*. « *Et voici, un homme* hudrōpikos *était devant lui* » (*Luc* 14:2). Le mot (*hudrōpikos* / ὑδρωπικός) vient d'*hudrōps*, l'hydropisie : un mal où le corps se gonfle d'eau. On y entend *hudōr*, l'eau.
+Un jour de *shabbāth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] entre pour manger chez un chef des [[Farisaioi|Pəřūshīm]]. « *Et voici, un homme* hudrōpikos *était devant lui* » (*Luc* 14:2). Le mot (*hudrōpikos* / ὑδρωπικός) vient d'*hudrōps*, l'hydropisie : un mal où le corps se gonfle d'eau. On y entend *hudōr*, l'eau.
 
 Le récit ne dit rien d'autre de cet homme, pas même s'il était invité. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] demande s'il est permis de guérir pendant le *shabbāth*. Personne ne répond. Il le prend, le guérit et le laisse partir (*Luc* 14:4).
 

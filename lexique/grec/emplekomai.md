@@ -8,7 +8,7 @@
 
 Des brins qu'on tresse se tiennent les uns les autres. Le verbe grec, à l'actif, dit ce geste : entrelacer, prendre dans la tresse. Au passif, (*emplekomai* / ἐμπλέκομαι), ==c'est nous qui sommes pris dedans==.
 
-Le mot vise ici deux sortes de liens. Il y a les affaires ordinaires : « *Personne, quand il fait campagne,* n'empleketai *dans les affaires de la vie, afin de plaire à celui qui l'a enrôlé* » (*2 Timothée* 2:4). Rien ne dit que ces affaires soient mauvaises. Elles retiennent, et un soldat doit pouvoir partir.
+Le mot vise ici deux sortes de liens. Il y a les affaires ordinaires : « *Personne, quand il fait campagne,* n'empleketai *dans les affaires de la vie, afin de plaire à celui qui l'a enrôlé* » (*2 Timothée* 2:4). Rien ne dit que ces affaires soient mauvaises.
 
 Et il y a ce dont on s'était dégagé. La deuxième lettre de [[Kefaʾ|Kéfāʾ]] parle de gens qui ont échappé aux souillures du monde, puis qui, « *de nouveau* emplakentes *en elles, sont vaincus* » : leur dernier état est pire que le premier (*2 Pierre* 2:20).
 

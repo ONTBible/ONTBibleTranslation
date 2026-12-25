@@ -12,13 +12,13 @@
 
 ### Deux ou trois
 
-Un frère refuse d'écouter. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de prendre avec soi une ou deux personnes, « *afin que toute affaire tienne sur la bouche de deux* marturōn *ou de trois* » (*Matthieu* 18:16). C'est la règle de la *Tōřāh* : un seul témoin ne suffit pas contre un homme (*Deutéronome* 19:15).
+Un frère refuse d'écouter. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de prendre avec soi une ou deux personnes, « *afin que toute parole tienne sur la bouche de deux* marturōn *ou de trois* » (*Matthieu* 18:16). C'est la règle de la *Tōřāh* : un seul témoin ne suffit pas contre un homme (*Deutéronome* 19:15).
 
-Le (*martus* / μάρτυς) est le témoin. La Septante, la traduction grecque de la Bible hébraïque, le pose presque toujours sur (*ʿéd* / עֵד | *martus* / μάρτυς) : 42 emplois comparés sur 46. ==Le* ʿéd *engage sa personne.== Dans une affaire de mort, sa main se lève la première contre le condamné (*Deutéronome* 17:7). C'est pourquoi, quand on lapide [[Stefanos]], les *martures* posent leurs vêtements aux pieds d'un jeune homme, [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 7:58).
+Le (*martus* / μάρτυς) est le témoin. La Septante, la traduction grecque de la Bible hébraïque, le pose presque toujours sur (*ʿéd* / עֵד | *martus* / μάρτυς) : 42 emplois comparés sur 46. ==Le *ʿéd* engage sa personne.== Dans une affaire de mort, sa main se lève la première contre le condamné (*Deutéronome* 17:7). Quand on lapide [[Stefanos]], les *martures* posent leurs vêtements aux pieds d'un jeune homme, [[Shaʾul-de-Tarsos|Shāʾūl]] (*Actes* 7:58).
 
 ### Ceux qui ont vu
 
-« *Vous serez mes* martures », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux siens, « *à* [[Yerushalayim|Yəřūshālayim]], *dans toute la* [[Yehudah|Yəhūdāh]] *et la* [[Shomron|Shoməřōn]], *et jusqu'au bout de l'***ʾèřèts** » (*Actes* 1:8). [[Shaʾul-de-Tarsos|Shāʾūl]] appelle **ʾĔlohīm** lui-même comme *martus* de ce qu'il écrit (*Romains* 1:9).
+« *Vous serez mes* martures », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux siens, « *à* [[Yerushalayim|Yəřūshālayim]], *dans toute la* [[Yehudah|Yəhūdāh]] *et la* [[Shomron|Shoməřōn]], *et jusqu'au bout de* l'**ʾèřèts** » (*Actes* 1:8). [[Shaʾul-de-Tarsos|Shāʾūl]] appelle **ʾĔlohīm** lui-même comme *martus* de ce qu'il écrit (*Romains* 1:9).
 
 ### Jusqu'au sang
 

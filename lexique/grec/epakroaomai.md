@@ -10,7 +10,7 @@
 
 Il est minuit dans la prison. [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]] ont les pieds pris dans le bois. Ils prient et chantent pour **ʾĔlohīm**, « *et les prisonniers les* epēkroōnto » (*Actes* 16:25).
 
-Le verbe (*epakroaomai* / ἐπακροάομαι) dit qu'on écoute avec attention. Un bruit s'entend sans qu'on le veuille ; ici, les autres prisonniers prêtent l'oreille. La forme du verbe montre une action qui dure : ils étaient en train d'écouter. Au verset suivant, la terre tremble.
+Le verbe (*epakroaomai* / ἐπακροάομαι) dit qu'on écoute avec attention. Les autres prisonniers prêtent l'oreille. La forme du verbe montre une action qui dure : ils étaient en train d'écouter. Au verset suivant, la terre tremble.
 
 Le mot ne paraît qu'ici dans la *Bəřīth Ḥădāshāh*.
 

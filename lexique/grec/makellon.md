@@ -10,7 +10,7 @@
 
 C'est le marché où l'on vend la viande. Le (*makellon* / μάκελλον) répond au latin *macellum*, le marché. Le grec connaissait aussi le mot au sens d'« enclos ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] écrit à des gens de [[Korinthos]], qui se demandent d'où vient ce qu'ils mangent. Sa réponse est simple : « *Tout ce qui se vend au* makellon, *mangez-le sans rien examiner à cause de la conscience* » (*1 Corinthiens* 10:25). Il pose ensuite une limite : si quelqu'un vous signale que cela vient d'un sacrifice, n'en mangez pas, à cause de lui (*1 Corinthiens* 10:28).
+[[Shaʾul-de-Tarsos|Shāʾūl]] écrit à ceux de [[Korinthos]] : « *Tout ce qui se vend au* makellō, *mangez-le sans rien examiner à cause de la conscience* » (*1 Corinthiens* 10:25). Il pose ensuite une limite : si quelqu'un vous signale que cela vient d'un sacrifice, n'en mangez pas, à cause de lui (*1 Corinthiens* 10:28).
 
 ## D'où nous le savons
 

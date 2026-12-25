@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Un champ en jachère, un ouvrier sans ouvrage, l'œil au repos pendant la nuit : le grec dit de tous qu'ils « chôment », (*argeō* / ἀργέω). Le verbe sert aussi pour celui qui observe le jour du shabbat.
+Un champ en jachère, un ouvrier sans ouvrage, l'œil au repos pendant la nuit : le grec dit de tous qu'ils « chôment », (*argeō* / ἀργέω). Le verbe sert aussi pour celui qui observe le *shabbāth*.
 
-La seule fois où il paraît ici, c'est avec une négation. La lettre parle d'hommes qui feront commerce des autres par des paroles fabriquées : « *leur jugement, depuis longtemps, ne chôme pas, et leur perte ne s'assoupit pas* » (*2 Pierre* 2:3). Jugement et perte sont dépeints comme deux ouvriers éveillés. On ne les voit pas encore, mais le travail est en cours.
+La seule fois où il paraît ici, c'est avec une négation. La lettre met en garde contre des hommes qui, avec des paroles fabriquées, feront commerce de ceux à qui elle écrit : « *leur jugement, depuis longtemps, ne chôme pas, et leur perte ne s'assoupit pas* » (*2 Pierre* 2:3).
 
 ## D'où nous le savons
 

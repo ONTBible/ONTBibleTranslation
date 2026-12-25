@@ -13,7 +13,7 @@
 
 Le sommet d'une montagne, la bosse d'un os, le bout d'une poutre dressée : tout ce qui dépasse est une (*huperokhē* / ὑπεροχή). Le nom vient du verbe *huperekhō*, « dépasser ». Au figuré, c'est la supériorité, le rang élevé.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] dit ne pas s'en être servi. Il rappelle aux gens de [[Korinthos]] qu'il est venu chez eux « *non pas avec une* huperokhē *de parole ou de* **ḥokhmāh** » (*1 Corinthiens* 2:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] dit ne pas s'en être servi. Il rappelle aux gens de [[Korinthos]] qu'il est venu chez eux « *non pas avec une* huperokhēn *de parole ou de* **ḥokhmāh** » (*1 Corinthiens* 2:1).
 
 Ailleurs, le mot désigne ceux qui sont en haut de la société. On priera « *pour les rois et pour tous ceux qui sont en* huperokhē, *afin que nous menions une vie paisible et tranquille* » (*1 Timothée* 2:2).
 

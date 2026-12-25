@@ -10,7 +10,7 @@
 
 Un centurion vient trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à [[Kefar-Naḥum|Kəfař-Naḥūm]] : « *mon serviteur est couché à la maison, paralysé,* deinōs *tourmenté* » (*Matthieu* 8:6). L'adverbe (*deinōs* / δεινῶς) vient de *deinos*, « qui fait peur ». Charybde, le monstre marin des légendes grecques, est dite *deinē*. Puis le mot a servi pour tout ce qui dépasse la mesure : le très fort, l'étonnant.
 
-*Deinōs* suit le même chemin. Dans *Matthieu*, il dit une souffrance terrible. Dans *Luc*, ==il ne reste que la violence de l'élan== : les scribes et les *Pəřūshīm* « *se mirent à s'acharner* deinōs *contre lui et à le faire parler sur bien des choses* » (*Luc* 11:53). « Terriblement » a connu la même usure en français.
+*Deinōs* suit le même chemin. Dans *Matthieu*, il dit une souffrance terrible. Dans *Luc*, ==il ne reste que la violence de l'élan== : les scribes et les [[Farisaioi|Pəřūshīm]] « *se mirent à s'acharner* deinōs *contre lui et à le faire parler sur bien des choses* » (*Luc* 11:53). « Terriblement » a connu la même usure en français.
 
 ## D'où nous le savons
 

@@ -12,7 +12,7 @@
 
 Une corde avec un nœud qui se resserre : c'est le (*brokhos* / βρόχος). On prend des oiseaux avec, on le passe au cou d'un homme ou d'une bête. Le mot dit aussi la maille d'un filet.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] vient de donner son avis sur le mariage et sur ceux qui restent seuls. Il précise : « *Je dis cela pour votre propre intérêt, non pour vous jeter un* brokhos » (*1 Corinthiens* 7:35).
+[[Shaʾul-de-Tarsos|Shāʾūl]] vient de donner son avis sur le mariage et sur ceux qui restent seuls. Il précise : « *Je dis cela pour votre propre intérêt, non pour vous jeter un* brokhon » (*1 Corinthiens* 7:35).
 
 Des traductions ont parlé de « piège ». Abbott-Smith préfère l'idée d'entrave : ==la corde qui retient==, plutôt que celle qui trompe.
 

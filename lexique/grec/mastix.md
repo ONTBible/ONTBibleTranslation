@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Une lanière qui claque au-dessus des chevaux : la (*mastix* / μάστιξ) est d'abord le fouet du cocher. Puis celui qui frappe les hommes. À [[Yerushalayim|Yəřūshālayim]], un officier romain ordonne d'interroger [[Shaʾul-de-Tarsos|Shāʾūl]] « mastixin », à coups de fouet (*Actes* 22:24).
+La (*mastix* / μάστιξ) est d'abord le fouet qui fait avancer les chevaux. C'est aussi celui qui frappe les hommes. À [[Yerushalayim|Yəřūshālayim]], un officier romain ordonne d'interroger [[Shaʾul-de-Tarsos|Shāʾūl]] « mastixin », à coups de fouet (*Actes* 22:24).
 
-Dans quatre emplois sur six, pourtant, il s'agit de malades. Une femme perd son sang depuis douze ans. Elle touche le vêtement de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et sent dans son corps « *qu'elle est guérie de la* mastix » (*Marc* 5:29). Il lui dit : « *sois guérie de ta* mastigos » (*Marc* 5:34).
+Dans quatre emplois sur six, pourtant, il s'agit de malades. Une femme perd son sang depuis douze ans. Elle touche le vêtement de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et sent dans son corps « *qu'elle est guérie de la* mastix » (*Marc* 5:29). Il lui dit : « *sois saine de ta* mastigos » (*Marc* 5:34).
 
-Les Grecs parlaient déjà d'un fouet de Zeus, et disaient ainsi la maladie envoyée par un dieu. *Marc* garde le mot du coup qui cingle. Il ne dit pas que quelqu'un frappe cette femme.
+Les Grecs parlaient déjà du fouet de [[Zeus]], et du fouet d'un dieu pour dire une maladie. *Marc* garde le mot du coup qui cingle. Il ne dit pas que quelqu'un frappe cette femme.
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, les cas comparés sont trop peu nombreux pour conclure. Deux répondent à *shōt*, le fouet.
 

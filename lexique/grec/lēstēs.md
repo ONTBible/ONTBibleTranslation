@@ -8,21 +8,21 @@
 
 ## Ce que le mot dit
 
-Un homme descend de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]] « *et il tomba sur des* lēstai ». Ils le dépouillent, le rouent de coups et le laissent à demi mort (*Luc* 10:30). Le (*lēstēs* / λῃστής) est le brigand. Son nom vient d'un vieux mot pour le butin, et le grec le donnait aussi au pirate.
+Un homme descend de [[Yerushalayim|Yəřūshālayim]] à [[Yeriḥo|Yəřīḥō]] « *et il tomba sur des* lēstais ». Ils le dépouillent, le rouent de coups et le laissent à demi mort (*Luc* 10:30). Le (*lēstēs* / λῃστής) est le brigand. Son nom vient d'un vieux mot pour le butin, et le grec le donnait aussi au pirate.
 
-### Ni voleur, ni simple bandit
+### Voleur ou brigand
 
 Le *kleptēs* vole en cachette ; ==le *lēstēs* prend par la force.== *Jean* 10:1 nomme les deux dans la même phrase. En français, « voleur » les confond.
 
-Le grec appelle encore *lēstai* des troupes irrégulières. C'est pourquoi certains traduisent « insurgé » quand *Jean* écrit de [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]] : « *Or* [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]] *était un* lēstēs » (*Jean* 18:40). Le verset n'en dit pas plus.
+Le grec appelle encore *lēstai* des troupes irrégulières. Certains traduisent « insurgé » quand *Jean* écrit de [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]] : « *Or* [[Bar-ʾAbbaʾ|Bař-ʾAbbāʾ]] *était un* lēstēs » (*Jean* 18:40). Le verset n'en dit pas plus.
 
-### Comme pour un lēstēs
+### Comme contre un *lēstēs*
 
-On vient arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avec des épées et des bâtons. « *Êtes-vous sortis comme contre un* lēstēs *?* », demande-t-il (*Marc* 14:48). Il est ensuite crucifié entre deux *lēstai* (*Marc* 15:27).
+On vient arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. « *Comme contre un* lēstēn, *vous êtes sortis avec des épées et des bâtons me prendre ?* », demande-t-il (*Marc* 14:48). Il est ensuite crucifié entre deux *lēstai* (*Marc* 15:27).
 
 ### L'antre
 
-Dans le Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de la maison de prière : « *vous en avez fait un antre de* lēstai » (*Marc* 11:17). L'image vient de *Jérémie* 7:11, où l'hébreu a (*pāřitsīm* / פָּרִצִים | *lēstai* / λῃσταί), des hommes violents. L'antre est l'endroit où ils se retirent. Dans *Jérémie*, ils y viennent en disant : « *Nous sommes délivrés* » (*Jérémie* 7:10).
+Dans le Temple, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit de la maison de prière : « *vous en avez fait un antre de* lēstōn » (*Marc* 11:17). L'image vient de *Jérémie* 7:11, où l'hébreu a (*pāřitsīm* / פָּרִצִים | *lēstai* / λῃσταί), des hommes violents. Ces hommes viennent au Temple et disent : « *Nous sommes délivrés* » (*Jérémie* 7:10).
 
 ## D'où nous le savons
 

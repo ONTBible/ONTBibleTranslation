@@ -12,7 +12,7 @@
 
 ### Plus haut que tout
 
-Il n'y a rien au-dessus : (*hupsistos* / ὕψιστος) est la forme extrême de « haut ». Le mot sert de deux façons. Au pluriel, il désigne un lieu, là-haut. Au singulier, il désigne quelqu'un, le Très-Haut. Les Grecs nommaient ainsi Zeus.
+Il n'y a rien au-dessus : (*hupsistos* / ὕψιστος) est la forme extrême de « haut ». Le mot sert de deux façons. Au pluriel, il désigne un lieu, là-haut. Au singulier, il désigne quelqu'un, le Très-Haut. Les Grecs nommaient ainsi [[Zeus]].
 
 ### Le nom hébreu
 

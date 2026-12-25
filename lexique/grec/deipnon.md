@@ -14,7 +14,7 @@ Les Grecs n'ont pas toujours pris le (*deipnon* / δεῖπνον) à la même h
 
 ### Une table montre qui l'on est
 
-[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] en offre un pour son anniversaire aux grands, aux commandants et aux premiers de la [[Galil|Gālīl]] (*Marc* 6:21). Des scribes et des *Pəřūshīm* « *aiment la première place dans les* deipnois » (*Matthieu* 23:6). On y mange allongé.
+[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] en offre un pour son anniversaire aux grands, aux commandants et aux premiers de la [[Galil|Gālīl]] (*Marc* 6:21). Des scribes et des [[Farisaioi|Pəřūshīm]] « *aiment la première place dans les* deipnois » (*Matthieu* 23:6). On y mange allongé (*Jean* 12:2).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] reproche justement aux Corinthiens d'avoir gâché le leur. Ils se réunissent, mais « *ce n'est pas le* deipnon *du Seigneur que l'on mange* » (*1 Corinthiens* 11:20). Chacun prend d'avance son propre repas : l'un a faim, l'autre est ivre.
 

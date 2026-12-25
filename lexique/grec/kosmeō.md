@@ -12,11 +12,11 @@
 
 Un chef range ses troupes en ligne de bataille. On prépare un repas. En grec, c'est la même action : (*kosmeō* / κοσμέω), mettre chaque chose à sa place. Le verbe vient de *kosmos*, qui veut dire l'ordre, puis la parure, puis le monde.
 
-C'est ce sens premier quand les jeunes filles se lèvent en pleine nuit : elles « ekosmēsan *leurs lampes* » (*Matthieu* 25:7). Elles ne les décorent pas, elles les mettent en état. De même, la **řūaḥ** impure revient à sa maison et la trouve « *balayée et* kekosmēmenon » (*Luc* 11:25) : rangée, prête à servir.
+C'est ce sens premier quand les jeunes filles se lèvent en pleine nuit : elles « ekosmēsan *leurs lampes* » (*Matthieu* 25:7). Elles ne les décorent pas, ==elles les mettent en état==. De même, la **řūaḥ** impure revient à sa maison et la trouve « *balayée et* kekosmēmenon » (*Luc* 11:25) : rangée, prête à servir.
 
 ### Parer
 
-==Ce qui est bien ordonné est beau à voir.== Le verbe passe ainsi à la parure. On orne les tombes des **tsaddīqīm** (*Matthieu* 23:29). Le Temple est orné de belles pierres et d'offrandes (*Luc* 21:5). La ville nouvelle descend du **shāmayim**, « *préparée comme une épouse* kekosmēmenēn *pour son* **ʾīsh** » (*Apocalypse* 21:2).
+De l'ordre, le verbe passe à la parure. On orne les tombes des **tsaddīqīm** (*Matthieu* 23:29). Le Temple est orné de belles pierres et d'offrandes (*Luc* 21:5). La ville nouvelle descend du **shāmayim**, « *préparée comme une épouse* kekosmēmenēn *pour son* **ʾīsh** » (*Apocalypse* 21:2).
 
 ### Parer autrement
 

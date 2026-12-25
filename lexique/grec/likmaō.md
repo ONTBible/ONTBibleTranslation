@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Sur l'aire, on lance le grain battu en l'air. Il retombe, et le vent emporte la paille. C'est (*likmaō* / λικμάω), « vanner ». Dans *Ruth* 3:2, un homme fait ce travail de nuit, avec son orge.
+Sur l'aire, on lance le grain battu en l'air. Il retombe, et le vent emporte la paille. C'est (*likmaō* / λικμάω), « vanner ». Dans *Ruth* 3:2, [[Boʿaz]] fait ce travail de nuit, avec son orge.
 
 De là, le verbe a pris un sens plus dur : disperser comme de la paille, et même détruire. Dans la Septante, la traduction grecque de la Bible hébraïque, il a les deux emplois, le travail de l'aire et la dispersion.
 

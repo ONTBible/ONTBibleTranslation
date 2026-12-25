@@ -14,7 +14,7 @@ Un parfum si cher qu'on proteste quand il coule. Une femme s'approche de [[Yeshu
 
 Le mot (*barutimos* / βαρύτιμος) joint *barus*, « lourd », et *timē*, « prix » : ==ce dont le prix pèse==. Les disciples comptent aussitôt : on pouvait le vendre cher et donner l'argent aux pauvres (*Matthieu* 26:9).
 
-Chez les Grecs, le même adjectif s'est dit aussi des dieux d'en bas, qui font payer lourdement les coupables.
+Chez les Grecs, le même adjectif s'est dit aussi des dieux d'en bas, qui punissent sévèrement.
 
 ## D'où nous le savons
 

@@ -8,7 +8,7 @@
 
 ### Puisque, vraiment
 
-Un homme frappe chez son ami au milieu de la nuit et demande trois pains, « epeidē *un ami à moi est arrivé de voyage chez moi, et je n'ai rien à lui servir* » (*Luc* 11:6). Le fait est là, et la demande en découle.
+Un homme va chez son ami au milieu de la nuit et demande trois pains, « epeidē *un ami à moi est arrivé de voyage chez moi, et je n'ai rien à lui servir* » (*Luc* 11:6). Le fait est là, et la demande en découle.
 
 (*epeidē* / ἐπειδή) est le mot *epei*, « puisque », avec *dē*, une petite particule qui appuie. Les deux sont si proches que les éditions du texte hésitent parfois entre eux. *Epei* est le plus courant : 26 emplois contre 10.
 
@@ -22,7 +22,7 @@ Le mot peut aussi porter un raisonnement : « epeidē *par un* **ʾādām** *la
 
 ### Une seule fois, le temps
 
-Chez les prosateurs grecs, *epeidē* dit le temps plus volontiers qu'*epei* : « après que ». Ici, on ne le lit ainsi qu'une fois : « Epeidē *il eut achevé toutes ses paroles aux oreilles du peuple, il entra dans* [[Kefar-Naḥum|Kəfař-Naḥūm]] » (*Luc* 7:1).
+Chez les prosateurs grecs, *epeidē* dit le temps plus volontiers qu'*epei* : « après que ». Dans la *Bəřīth Ḥădāshāh*, on ne le lit ainsi qu'une fois : « Epeidē *il eut achevé toutes ses paroles aux oreilles du peuple, il entra dans* [[Kefar-Naḥum|Kəfař-Naḥūm]] » (*Luc* 7:1).
 
 ## D'où nous le savons
 

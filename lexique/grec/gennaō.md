@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-« [[ʾAvraham|ʾAvřāhām]] egennēsen [[Yitsḥaq|Yitsḥāq]], [[Yitsḥaq|Yitsḥāq]] egennēsen [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] » (*Matthieu* 1:2). Le verbe revient trente-neuf fois en quinze versets, comme un pas régulier. C'est (*gennaō* / γεννάω) : donner la vie à un enfant.
+« [[ʾAvraham|ʾAvřāhām]] egennēsen [[Yitsḥaq|Yitsḥāq]], [[Yitsḥaq|Yitsḥāq]] egennēsen [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] » (*Matthieu* 1:2). Cet *egennēsen* revient trente-neuf fois en quinze versets, comme un pas régulier. C'est (*gennaō* / γεννάω) : donner la vie à un enfant.
 
 ### Le père et la mère
 
-Le français a deux verbes : le père engendre, la mère enfante. Le grec peut prendre *gennaō* pour les deux, même s'il le dit surtout du père. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] aussi « egennēsen *un fils* » (*Luc* 1:57). Au passif, le verbe veut dire « naître » : un officier dit à [[Shaʾul-de-Tarsos|Shāʾūl]] qu'il a payé cher sa citoyenneté romaine, et [[Shaʾul-de-Tarsos|Shāʾūl]] répond : « *Moi, je l'ai même de naissance* » (*Actes* 22:28).
+Le français a deux verbes : le père engendre, la mère enfante. Le grec peut prendre *gennaō* pour les deux, même s'il le dit surtout du père. [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] aussi « egennēsen *un fils* » (*Luc* 1:57). Au passif, le verbe veut dire « naître » : un officier dit à [[Shaʾul-de-Tarsos|Shāʾūl]] qu'il a payé cher sa citoyenneté romaine, et [[Shaʾul-de-Tarsos|Shāʾūl]] répond : « *Moi, je* gegennēmai *même* », je suis même né ainsi (*Actes* 22:28).
 
 À la fin de la liste de *Matthieu*, la phrase change de forme. [[Yosef-epoux-de-Miryam|Yōséf]] n'y engendre pas : il est l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], « *de laquelle* egennēthē [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Matthieu* 1:16).
 

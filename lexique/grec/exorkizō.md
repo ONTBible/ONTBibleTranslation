@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Faire prêter serment, lier quelqu'un par une parole qu'il ne peut plus écarter : (*exorkizō* / ἐξορκίζω) est fait sur *horkos*, le serment. On adjure un homme de répondre. Plus tard, on adjure aussi une **řūaḥ** mauvaise de partir, et c'est de là que vient « exorciser ».
+Faire prêter serment, lier quelqu'un par une parole qu'il ne peut plus écarter : (*exorkizō* / ἐξορκίζω) est fait sur *horkos*, le serment. On adjure un homme de répondre. On adjure aussi une **řūaḥ** mauvaise de partir ; c'est le sens que garde « exorciser ».
 
 Le Nouveau Testament ne l'a qu'une fois. Accusé par des témoins, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tait. Le **kohén gādōl** lui dit : « *Je t'*exorkizō *par* **ʾĔlohīm** *le vivant, pour que tu nous dises si tu es l'Oint, le fils* d'**ʾĔlohīm** » (*Matthieu* 26:63). Cette fois, il répond : « *Toi, tu l'as dit* » (*Matthieu* 26:64).
 

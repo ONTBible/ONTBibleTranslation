@@ -12,7 +12,7 @@
 
 ### Juste comme
 
-« hōsper *l'éclair, quand il brille, luit d'un bout à l'autre de ce qui est sous le* **shāmayim**, *ainsi sera le fils de l'homme en son jour* » (*Luc* 17:24). Le mot (*hōsper* / ὥσπερ) est fait de *hōs*, « comme », et d'une petite particule, *per*. Il dit « tout comme », « exactement comme ».
+« hōsper *en effet l'éclair, quand il brille, luit d'un bout à l'autre de ce qui est sous le* **shāmayim**, *ainsi sera le fils de l'homme en son jour* » (*Luc* 17:24). Le mot (*hōsper* / ὥσπερ) est fait de *hōs*, « comme », et d'une petite particule, *per*. Il dit « tout comme », « exactement comme ».
 
 ### Il attend sa réponse
 

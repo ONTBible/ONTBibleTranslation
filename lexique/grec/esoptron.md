@@ -14,7 +14,7 @@ On y cherche son visage : l'(*esoptron* / ἔσοπτρον) est le miroir. Le n
 
 Deux lettres s'en servent, et chacune regarde autre chose. Chez [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]], celui qui écoute la parole sans la mettre en pratique ressemble à un homme « *qui observe le visage de sa naissance dans un* esoptrō » (*Jacques* 1:23). Il s'en va, et aussitôt il a oublié comment il était.
 
-Chez [[Shaʾul-de-Tarsos|Shāʾūl]], c'est la vue elle-même qui est limitée : « *Nous voyons en effet, à présent, à travers un* esoptrou, *en énigme ; mais alors, face à face* » (*1 Corinthiens* 13:12). Dans un miroir, on voit bien quelque chose, ==mais on ne le voit pas en face==.
+Chez [[Shaʾul-de-Tarsos|Shāʾūl]], c'est la vue elle-même qui est limitée : « *Nous voyons en effet, à présent, à travers un* esoptrou, *en énigme ; mais alors, face à face* » (*1 Corinthiens* 13:12). Il ajoute : « *à présent, je connais en partie* ».
 
 ## D'où nous le savons
 

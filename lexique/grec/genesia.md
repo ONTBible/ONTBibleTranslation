@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-[[Herodes-le-tetrarque-de-Galil|Hērōdēs]], le tétrarque de [[Galil|Gālīl]], donne un dîner à ses grands, à ses officiers et aux premiers du pays. C'est le jour de ses (*genesia* / γενέσια), son anniversaire (*Marc* 6:21). Le grec met toujours ce mot au pluriel.
+[[Herodes-le-tetrarque-de-Galil|Hērōdēs]], le tétrarque de [[Galil|Gālīl]], donne un dîner à ses grands, à ses officiers et aux premiers du pays. C'est le jour de ses (*genesia* / γενέσια), son anniversaire (*Marc* 6:21). Pour dire cette fête, le grec met le mot au pluriel.
 
-« *Aux* genesia *de* [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], *la fille de* [[Herodias|Hērōdias]] *dansa au milieu, et elle plut à* [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] » (*Matthieu* 14:6). La suite est la demande de la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
+« *Aux* genesiois *de* [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], *la fille de* [[Herodias|Hērōdias]] *dansa au milieu, et elle plut à* [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] » (*Matthieu* 14:6). La suite est la demande de la tête de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
 
 Le mot a une histoire curieuse. En Attique, le pays d'Athènes, les *genesia* étaient ==un jour gardé en souvenir des morts==. La fête d'un vivant s'appelait autrement, *genethlia*. Plus tard, l'usage a mêlé les deux noms, et c'est le sens tardif, celui de la fête, qu'il faut entendre ici.
 

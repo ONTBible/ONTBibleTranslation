@@ -11,7 +11,7 @@
 
 ### L'objet que l'on tire
 
-Chacun fait une marque sur son objet et le jette dans un casque ; le tirage décide. Cet objet, c'est le (*klēros* / κλῆρος), le sort. Le même mot désigne ensuite ce qu'on a obtenu : un lot de terre, un domaine, un héritage.
+Des vers grecs montrent des hommes qui marquent chacun leur objet et le jettent dans un casque. Le tirage décide. Cet objet, c'est le (*klēros* / κλῆρος), le sort. Le même mot désigne ensuite ce qu'on a obtenu : un lot de terre, un domaine, un héritage.
 
 ### Les vêtements et la charge
 
@@ -41,4 +41,4 @@ klēros · klēron · klērous · klērou · klērōn
 ## Source
 
 G2819 · κλῆρος
-Thème : justice et faute
+Thème : mouvement et geste

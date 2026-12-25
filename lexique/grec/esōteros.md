@@ -11,7 +11,7 @@
 
 Dedans, puis plus loin encore dedans : (*esōteros* / ἐσώτερος) est le comparatif d'*esō*, « dedans ». Il désigne ==ce qui est plus à l'intérieur==. Le geôlier de [[Shaʾul-de-Tarsos|Shāʾūl]] et de [[Silas]] a reçu l'ordre de bien les garder. Il « *les jeta dans la prison* esōteran *et fixa leurs pieds dans le bois* » (*Actes* 16:24).
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 18 fois sur 27 pour (*pənīmī* / פְּנִימִי | *esōteros* / ἐσώτερος), « intérieur ». C'est le mot de la cour du roi où nul n'entre sans être appelé, sous peine de mort (*Esther* 4:11).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 18 fois sur 27 pour (*pənīmī* / פְּנִימִי | *esōteros* / ἐσώτερος), « intérieur ». C'est le mot de la cour du roi où l'on n'entre pas sans être appelé, sous peine de mort, sauf si le roi tend son sceptre d'or (*Esther* 4:11).
 
 Dans la lettre aux Hébreux, l'espérance est une ancre qui entre « *dans l'*esōteron *du voile* » (*Hébreux* 6:19). La *Tōřāh* nomme déjà ce lieu, derrière le rideau : [[ʾAharon|ʾAhăřon]] ne doit pas y venir à tout moment (*Lévitique* 16:2).
 

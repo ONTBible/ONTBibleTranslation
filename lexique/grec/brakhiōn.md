@@ -18,7 +18,7 @@ La Septante, la traduction grecque de la Bible hébraïque, le place sous un mot
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] raconte cette même sortie : « *avec un* brakhiōn *élevé, il les en fit sortir* » (*Actes* 13:17). [[Miryam-mère-de-Yeshuaʿ|Miřyām]] dit : « *Il a fait un acte de force par son* brakhiōn » (*Luc* 1:51).
 
-Le troisième emploi cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Et le* brakhiōn *du Seigneur, à qui a-t-il été dévoilé ?* » (*Jean* 12:38). L'hébreu d'*Ésaïe* 53:1 porte bien *zəřōaʿ*. Des signes ont été faits devant la foule, et elle ne fait pas confiance.
+Le troisième emploi cite [[Yeshaʿyahu|Yəshaʿyāhū]] : « *Et le* brakhiōn *de* **YHWH**, *à qui a-t-il été dévoilé ?* » (*Jean* 12:38). L'hébreu d'*Ésaïe* 53:1 porte bien *zəřōaʿ*. Des signes ont été faits devant la foule, et elle ne fait pas confiance.
 
 ## D'où nous le savons
 

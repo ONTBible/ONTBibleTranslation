@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Deux personnes se rencontrent et parlent : c'est le premier sens d'(*enteuxis* / ἔντευξις). Le nom vient d'*entunkhanō*, « tomber sur quelqu'un ». Il a désigné la rencontre, puis la conversation, et même la lecture, où l'on fréquente un livre. Dans les papyrus, c'est très souvent une requête, celle qu'on présente à une autorité.
+Deux personnes se rencontrent et parlent : c'est le premier sens d'(*enteuxis* / ἔντευξις). Le nom vient d'*entunkhanō*, « tomber sur quelqu'un ». Il a désigné la rencontre, puis la conversation, et même la lecture, où l'on fréquente un livre. Dans les papyrus, c'est couramment une requête.
 
 La première lettre à [[Timoteos|Timotheos]] demande que l'on fasse « *des supplications, des prières, des* enteuxeis, *des remerciements, pour tous les hommes* » (*1 Timothée* 2:1). On traduit d'habitude « intercessions », parce qu'il s'agit ici des autres. Mais le mot seul dit seulement ==qu'on s'approche pour parler et demander==.
 

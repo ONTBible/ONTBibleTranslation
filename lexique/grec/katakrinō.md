@@ -18,13 +18,13 @@ Le mot peut aussi se retourner contre le juge : « *en ce que tu juges l'autre,
 
 ### Condamner sans rien dire
 
-Il arrive que personne ne prononce de sentence. Les gens de [[Ninweh|Nīnəwéh]] ont changé à la parole de [[Yonah|Yōnāh]]. Au jugement, ils se lèveront avec cette génération « *et ils la* katakrinousin » (*Matthieu* 12:41). Ce qu'ils ont fait montre ce que les autres pouvaient faire.
+Il arrive que personne ne prononce de sentence. Les hommes de [[Ninweh|Nīnəwéh]] ont changé à la proclamation de [[Yonah|Yōnāh]]. Au jugement, ils se lèveront avec cette génération « *et ils la* katakrinousin » (*Matthieu* 12:41). Ce qu'ils ont fait montre ce que les autres pouvaient faire.
 
 [[Noaḥ]], de même, bâtit une arche pour sauver sa maison, et par elle « *il* katekrinen *le monde* » (*Hébreux* 11:7).
 
 ### Une question
 
-Dans la lettre aux Romains, le verbe finit dans une question : « *Qui est celui qui* katakrinōn *?* » (*Romains* 8:34). La suite nomme l'Oint, mort et relevé, qui intercède « *pour nous* ».
+La lettre aux Romains met aussi le verbe dans une question : « *Qui est celui qui* katakrinōn *?* » (*Romains* 8:34). La suite nomme l'Oint, mort et relevé, qui intercède « *pour nous* ».
 
 ## D'où nous le savons
 

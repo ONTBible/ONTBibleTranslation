@@ -10,7 +10,7 @@
 
 Des femmes reviennent du tombeau et racontent. Aux **shəlīḥīm**, ces paroles semblent du délire, « *et ils* ēpistoun *envers elles* » (*Luc* 24:11). (*apisteō* / ἀπιστέω), c'est refuser sa confiance, ne pas croire ce qu'on entend.
 
-La raison n'est pas toujours la dureté. Un peu plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est au milieu d'eux, et ils n'y croient pas encore, dit le récit, « *à cause de la joie* » (*Luc* 24:41).
+Un peu plus loin, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est au milieu d'eux, et ils n'y croient toujours pas, dit le récit, « *à cause de la joie* » (*Luc* 24:41).
 
 Le verbe a une autre face : manquer à la confiance reçue, être infidèle. Elle paraît sans doute ici : « *si nous* apistoumen, *lui demeure* pistos » (*2 Timothée* 2:13). *Pistos* veut dire fiable. La phrase joue sur la même racine, une fois niée, une fois affirmée. On peut comprendre « si nous ne croyons pas » ou « si nous sommes infidèles ».
 

@@ -15,13 +15,13 @@ Les Corinthiens racontent une histoire, et les gens de Lesbos *homologeousi* : i
 
 ### Donner sa parole
 
-[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] est charmé par une danse : « *avec serment, il* hōmologēsen *de lui donner tout ce qu'elle demanderait* » (*Matthieu* 14:7). Le verbe dit ici une promesse, comme celle qu'**ʾĔlohīm** a faite à [[ʾAvraham|ʾAvřāhām]] (*Actes* 7:17).
+Une jeune fille danse, et elle plaît à [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] : « *avec serment, il* hōmologēsen *de lui donner tout ce qu'elle demanderait* » (*Matthieu* 14:7). Le verbe dit ici une promesse, comme celle qu'**ʾĔlohīm** a faite à [[ʾAvraham|ʾAvřāhām]] (*Actes* 7:17).
 
 ### Le dire devant les autres
 
 On traduit d'ordinaire par « confesser », et l'on pense aussitôt à des fautes. La première lettre de [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] le dit bien ainsi : « *si nous* homologōmen *nos manquements* » (*1 Jean* 1:9). C'est pourtant le seul emploi où il s'agit de cela. Ailleurs, on *homologei* une personne, une vérité, un fait : ==on le dit, et d'autres l'entendent==.
 
-Interrogé par des **kohănīm**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] « hōmologēsen *et ne nia pas, et il* hōmologēsen : *Moi, je ne suis pas l'Oint* » (*Jean* 1:20). *Nier* est le contraire exact. Et parmi les chefs, beaucoup faisaient confiance à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mais ils n'*hōmologoun* pas, de peur d'être exclus de la synagogue (*Jean* 12:42).
+Interrogé par des **kohănīm**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] « hōmologēsen *et ne nia pas, et il* hōmologēsen : *Moi, je ne suis pas l'Oint* » (*Jean* 1:20). *Nier* est le contraire exact. Et parmi les chefs, beaucoup avaient fait confiance à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], mais ils n'*hōmologoun* pas, de peur d'être exclus de la synagogue (*Jean* 12:42).
 
 ## D'où nous le savons
 

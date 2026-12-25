@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Ce qui peut se manger est (*brōsimos* / βρώσιμος). La fin du mot, *-simos*, marque ce qui se prête à une action, comme « -able » en français.
+Ce qui peut se manger est (*brōsimos* / βρώσιμος). L'adjectif est tiré de *brōsis*, le fait de manger.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tient devant ses disciples après sa mort. Il leur montre ses mains et ses pieds. La joie les empêche encore d'y croire. Il demande alors : « *Avez-vous ici quelque chose de* brōsimon ? » (*Luc* 24:41). La question est aussi simple que cela : ==y a-t-il à manger ?== Ils lui tendent un morceau de poisson grillé, et il le mange devant eux (*Luc* 24:42-43).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se tient devant ses disciples après sa mort. Il leur montre ses mains et ses pieds. La joie les empêche encore d'y croire. Il demande alors : « *Avez-vous ici quelque chose de* brōsimon ? » (*Luc* 24:41). Ils lui tendent un morceau de poisson grillé, et il le mange devant eux (*Luc* 24:42-43).
 
 ## D'où nous le savons
 

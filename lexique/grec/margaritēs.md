@@ -10,11 +10,11 @@
 
 ## Ce que le mot dit
 
-Un marchand cherche de belles (*margaritai*), des perles. Il en trouve une de grand prix, s'en va, vend tout ce qu'il a, et l'achète (*Matthieu* 13:45-46). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compare à cet homme le règne des **shāmayim**. Le mot (*margaritēs* / μαργαρίτης) désigne la perle, et rien d'autre dans ces textes.
+Un marchand cherche de belles perles. Il en trouve une de grand prix, s'en va, vend tout ce qu'il a, et l'achète (*Matthieu* 13:45-46). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compare à cet homme le règne des **shāmayim**. Le mot (*margaritēs* / μαργαρίτης) désigne la perle.
 
 Ailleurs, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avertit : « *ne jetez pas vos* margaritas *devant les porcs* » (*Matthieu* 7:6). Ils les piétineraient.
 
-La perle est une parure de riche. Une lettre à [[Timoteos|Timotheos]] la cite avec l'or et les vêtements coûteux, parmi ce dont les **nāshīm** n'ont pas à se parer (*1 Timothée* 2:9). Dans l'Apocalypse, la femme assise sur la bête en est couverte (*Apocalypse* 17:4).
+La perle est une parure de riche. Une lettre à [[Timoteos|Timotheos]] la cite avec l'or et les vêtements coûteux, parmi ce dont les **nāshīm** n'ont pas à se parer (*1 Timothée* 2:9). Dans l'Apocalypse, la femme assise sur la bête en est parée (*Apocalypse* 17:4).
 
 Le même livre en fait pourtant les portes de la ville nouvelle : « *les douze portes étaient douze* margaritai » (*Apocalypse* 21:21), chacune d'une seule perle.
 

@@ -10,7 +10,7 @@
 
 Deux colonnes sont dressées à distance, une mer s'ouvre, des gens brouillés se tiennent chacun de son côté. Entre eux, il y a du vide. Le verbe (*diistēmi* / διΐστημι) dit cela : se tenir à part, mettre un intervalle. Il est fait de *dia*, qui marque ici la séparation, et de *histēmi*, « placer debout ».
 
-L'intervalle peut être du temps. Entre deux accusations contre [[Kefaʾ|Kéfāʾ]], il se passe un intervalle « diastasēs *d'environ une heure* » (*Luc* 22:59).
+L'intervalle peut être du temps. Entre deux accusations contre [[Kefaʾ|Kéfāʾ]], il y a « diastasēs *environ une heure* », une heure qui s'est écoulée (*Luc* 22:59).
 
 Il peut être de l'espace, semble-t-il. Les marins jettent la sonde et trouvent vingt brasses. « diastēsantes *un peu* », s'étant écartés, ils la jettent encore et en trouvent quinze (*Actes* 27:28). La terre approche.
 

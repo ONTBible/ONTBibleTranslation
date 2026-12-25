@@ -10,7 +10,7 @@
 
 Soulever une chose et l'emporter : le verbe (*exairō* / ἐξαίρω) est fait de *ex*, « hors de », et de *airō*, « lever ». Un Grec le dit de mains levées pour prier, ou d'un oiseau qui quitte le sol.
 
-À Corinthe, un homme vit avec la femme de son père. [[Shaʾul-de-Tarsos|Shāʾūl]] conclut : « Exarate *le mauvais du milieu de vous* » (*1 Corinthiens* 5:13). La phrase reprend une formule de la *Tōřāh* sur celui qu'on met à mort. En *Deutéronome* 17:7, l'hébreu dit *ū-viʿařtā*, un verbe qui veut dire aussi ==brûler==. Ici, il s'agit de ne plus fréquenter cet homme.
+À [[Korinthos]], un homme vit avec la femme de son père. [[Shaʾul-de-Tarsos|Shāʾūl]] conclut : « Exarate *le mauvais d'entre vous-mêmes* » (*1 Corinthiens* 5:13). La phrase reprend une formule de la *Tōřāh* sur celui qu'on met à mort. En *Deutéronome* 17:7, l'hébreu dit *ū-viʿařtā*, un verbe qui veut dire aussi ==brûler==. Ici, il s'agit de ne plus fréquenter cet homme.
 
 ## D'où nous le savons
 

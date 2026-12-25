@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Deux disques de métal creux que l'on frappe l'un contre l'autre : la (*kumbalon* / κύμβαλον), la cymbale. Abbott-Smith tire le nom de *kumbē*, une coupe. Le mot se rencontre surtout au pluriel, puisqu'elles vont par paire.
+Deux disques de métal creux que l'on frappe l'un contre l'autre : la (*kumbalon* / κύμβαλον), la cymbale. Abbott-Smith tire le nom de *kumbē*, une coupe. Le mot se rencontre surtout au pluriel.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] le met au singulier : « *Si je parle les langues des hommes et des* **malʾākhīm**, *mais que je n'ai pas l'amour, je suis un cuivre qui résonne ou une* kumbalon *qui crie* » (*1 Corinthiens* 13:1). Le verbe est *alalazō*, pousser le grand cri, celui de la guerre ou de la fête.
 

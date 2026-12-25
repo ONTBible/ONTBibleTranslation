@@ -16,13 +16,13 @@ L'homme reprend un commandement : « *Six jours tu serviras* » (*Exode* 20:9)
 
 ### Ce que l'on compte par six
 
-À [[Qanah-de-Galil|Qānāh]], il y a « hex *jarres de pierre* » pour la purification des *Yəhūdīm*, de deux ou trois mesures chacune (*Jean* 2:6). Dans l'*Apocalypse*, les quatre vivants ont chacun « hex *ailes* » (*Apocalypse* 4:8). Six frères accompagnent [[Kefaʾ|Kéfāʾ]] chez un homme des **gōyim** (*Actes* 11:12).
+À [[Qanah-de-Galil|Qānāh]], il y a « hex *jarres de pierre* » pour la purification des [[Ioudaioi|Yəhūdīm]], de deux ou trois mesures chacune (*Jean* 2:6). Dans l'*Apocalypse*, les quatre vivants ont chacun « hex *ailes* » (*Apocalypse* 4:8). Six frères accompagnent [[Kefaʾ|Kéfāʾ]] chez un homme des **gōyim** (*Actes* 11:12).
 
 Deux livres donnent la même durée au temps sans pluie des jours d'[[ʾEliyyahu|ʾÉliyyāhū]] : « *trois ans et* hex *mois* » (*Luc* 4:25 ; *Jacques* 5:17).
 
 ### Une date précise
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] monte sur une haute montagne « *après* hex *jours* » (*Marc* 9:2). *Matthieu* 17:1 donne le même compte. Ni l'un ni l'autre n'explique pourquoi il le précise.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] monte sur une haute montagne « *après* hex *jours* » (*Marc* 9:2). *Matthieu* 17:1 donne le même compte. Ni l'un ni l'autre n'explique pourquoi il compte ces jours.
 
 ## D'où nous le savons
 

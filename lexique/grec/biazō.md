@@ -8,7 +8,7 @@
 
 On pousse, on presse, on passe de force : c'est (*biazō* / βιάζω), tiré de *bia*, « la force ». Des soldats *biazontai* l'ennemi quand ils le délogent.
 
-Les deux emplois parlent du règne d'**ʾĔlohīm**, et la même forme, *biazetai*, y laisse un doute. Elle peut vouloir dire « subit la force » ou « use de force ».
+Les deux emplois parlent du règne, celui d'**ʾĔlohīm** ou des **shāmayim**, et la même forme, *biazetai*, y laisse un doute. Elle peut vouloir dire « subit la force » ou « use de force ».
 
 Dans *Luc*, le sens est assez clair, car il y a quelqu'un pour pousser : « *le règne* d'**ʾĔlohīm** *est annoncé, et chacun* biazetai *vers lui* » (*Luc* 16:16). Chacun force le passage.
 

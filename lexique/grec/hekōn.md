@@ -13,7 +13,7 @@ Faire une chose exprès, la faire volontiers : le grec réunit les deux dans (*h
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'applique à toute la création, comme à quelqu'un qui aurait pu consentir. Elle a été soumise à ce qui est vain, « *non pas* hekousa, *mais à cause de celui qui l'a soumise, avec une espérance* » (*Romains* 8:20). Le texte ne dit pas qui est « celui qui l'a soumise ».
 
-Il le dit aussi de son propre travail d'annonce : « *Si je le fais* hekōn, *j'ai un salaire* » (*1 Corinthiens* 9:17).
+[[Shaʾul-de-Tarsos|Shāʾūl]] le dit aussi de son propre travail d'annonce : « *Si je le fais* hekōn, *j'ai un salaire* » (*1 Corinthiens* 9:17).
 
 ## D'où nous le savons
 

@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-On peut monter dans un bateau, et l'on peut y être mis. Pour le second cas, le grec a (*embibazō* / ἐμβιβάζω), faire monter. Il répond à *embainō*, « monter dans » : ==l'un fait le pas, l'autre le fait faire.== Les médecins grecs l'employaient aussi pour remettre en place un membre déboîté.
+On peut monter dans un bateau, et l'on peut y être mis. Pour le second cas, le grec a (*embibazō* / ἐμβιβάζω), faire monter. Il répond à *embainō*, « monter dans » : ==l'un fait le pas, l'autre le fait faire.== Les Grecs l'employaient aussi pour remettre en place un membre déboîté.
 
 À Myra, en Lycie, un officier trouve un navire d'Alexandrie qui va vers l'Italie. Il a des prisonniers à conduire, dont [[Shaʾul-de-Tarsos|Shāʾūl]]. « *Il nous y* enebibasen », dit celui qui raconte (*Actes* 27:6).
 

@@ -12,7 +12,7 @@ Une rue sort de la ville et devient une route : là se trouve la (*diexodos* / �
 
 Dans la Septante, l'hébreu a surtout (*tōtsāʾōth* / תּוֹצָאוֹת | *diexodos* / διέξοδος), les sorties : quatorze fois sur vingt et une. C'est souvent le point où finit une frontière (*Josué* 15:4).
 
-Un roi, dont les invités ont refusé de venir, envoie ses serviteurs : « *Allez donc aux* diexodoi *des chemins, et tous ceux que vous trouverez, invitez-les aux noces* » (*Matthieu* 22:9). Un dictionnaire y voit l'endroit où les routes se séparent, un autre pense aux grandes voies qui quittent la ville.
+Un roi, dont les invités ont refusé de venir, envoie ses serviteurs : « *Allez donc aux* diexodous *des chemins, et tous ceux que vous trouverez, invitez-les aux noces* » (*Matthieu* 22:9). Un dictionnaire y voit l'endroit où les routes se séparent, un autre pense aux grandes voies qui quittent la ville.
 
 ## D'où nous le savons
 

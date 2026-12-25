@@ -12,7 +12,7 @@ Du papyrus, un roseau taillé, et du noir. L'encre s'appelle (*melan* / μέλα
 
 Deux petites lettres se ferment sur la même envie de poser la plume. « *J'avais beaucoup à t'écrire, mais je ne veux pas t'écrire avec* melanos *et roseau* » (*3 Jean* 1:13). L'autre dit presque la même chose, et son auteur espère venir et parler « *bouche à bouche* » (*2 Jean* 1:12).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] en tire une image. Les Corinthiens sont eux-mêmes sa lettre, « *écrite non avec* melani, *mais avec la* **Řūaḥ** d'**ʾĔlohīm** *vivant, non sur des tablettes de pierre, mais sur des tablettes qui sont des* **lév** *de* **bāsāř** » (*2 Corinthiens* 3:3).
+[[Shaʾul-de-Tarsos|Shāʾūl]] en tire une image. Les Corinthiens sont eux-mêmes sa lettre, une lettre de l'Oint, « *écrite non avec* melani, *mais avec la* **Řūaḥ** d'**ʾĔlohīm** *vivant, non sur des tablettes de pierre, mais sur des tablettes qui sont des* **lév** *de* **bāsāř** » (*2 Corinthiens* 3:3).
 
 ## D'où nous le savons
 

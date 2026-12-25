@@ -22,9 +22,9 @@ Seize des vingt-cinq emplois sont dans l'*Apocalypse* : des robes, un caillou, d
 
 ### Des champs prêts
 
-Ses disciples comptent encore quatre mois avant la moisson. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur dit de lever les yeux : les champs « *sont* leukai *pour la moisson* » (*Jean* 4:35).
+« Encore quatre mois avant la moisson », disent les disciples. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur dit de lever les yeux : les champs « *sont* leukai *pour la moisson* » (*Jean* 4:35).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, *leukos* traduit (*lāvān* / לָבָן | *leukos* / λευκός), « blanc », 12 fois sur 14 emplois comparés. C'est le mot de la manne (*Exode* 16:31).
+Dans la Septante, la traduction grecque de la Bible hébraïque, *leukos* traduit (*lāvān* / לָבָן | *leukos* / λευκός), « blanc », 12 fois sur 14 emplois comparés. L'hébreu le dit de la manne (*Exode* 16:31).
 
 ## D'où nous le savons
 

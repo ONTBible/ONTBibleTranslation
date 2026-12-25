@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« Si », mais appuyé : (*eanper* / ἐάνπερ), « si du moins », « pourvu que ». C'est le « si » ordinaire, *ean*, suivi de *per*, une petite syllabe qui insiste sur le mot qu'elle touche. Elle attire l'attention sur la condition elle-même.
+« Si », mais appuyé : (*eanper* / ἐάνπερ), « si du moins », « pourvu que ». C'est le « si » ordinaire, *ean*, suivi de la petite syllabe *per*, qui le renforce.
 
 La lettre aux Hébreux est la seule à l'employer, deux fois. La première, elle regarde du côté des hommes : « *nous sommes devenus les compagnons de l'Oint,* eanper *nous gardons ferme jusqu'au bout l'assurance du commencement* » (*Hébreux* 3:14). Le verbe principal parle d'une chose déjà faite ; la condition porte sur la durée.
 

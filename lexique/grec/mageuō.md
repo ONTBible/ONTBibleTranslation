@@ -10,7 +10,7 @@
 
 Faire le métier de mage : voilà ce que dit (*mageuō* / μαγεύω). Chez les Grecs, le verbe s'emploie pour celui qui possède le savoir des mages, puis pour celui qui pratique la magie. Il peut même avoir quelqu'un pour objet : on l'ensorcelle, par exemple avec un philtre.
 
-Un seul homme en est le sujet ici. [[Shimʿon-le-magicien|Shimʿōn]] était déjà dans la ville, « mageuōn *et stupéfiant le* **gōy** *de* [[Shomron|Shoməřōn]], *disant qu'il était quelqu'un de grand* » (*Actes* 8:9). Les gens le croyaient. Ils voyaient en lui « *la Puissance d'***ʾĔlohīm**, *celle qu'on appelle Grande* » (*Actes* 8:10).
+Un seul homme en est le sujet ici. [[Shimʿon-le-magicien|Shimʿōn]] était déjà dans la ville, « mageuōn *et stupéfiant le* **gōy** *de* [[Shomron|Shoməřōn]], *disant qu'il était quelqu'un de grand* » (*Actes* 8:9). Les gens le croyaient. Ils voyaient en lui « *la Puissance* d'**ʾĔlohīm**, *celle qu'on appelle Grande* » (*Actes* 8:10).
 
 ## D'où nous le savons
 

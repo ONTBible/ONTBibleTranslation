@@ -19,7 +19,7 @@ La Septante, la traduction grecque de la Bible hébraïque, a posé ce nom sur (
 
 ### Un écrit qui parle
 
-==La== *grafē* ==parle==, comme une personne : « *Que dit en effet la* grafē *?* » (*Romains* 4:3). Elle s'adresse à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Romains* 9:17). Elle voit même d'avance, et annonce la nouvelle à [[ʾAvraham|ʾAvřāhām]] (*Galates* 3:8).
+==La== *grafē* ==parle==, comme une personne : « *Que dit en effet la* grafē *?* » (*Romains* 4:3). Elle s'adresse à [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] (*Romains* 9:17). Elle voit même d'avance, et annonce à l'avance la bonne nouvelle à [[ʾAvraham|ʾAvřāhām]] (*Galates* 3:8).
 
 ### Où s'arrête la liste
 

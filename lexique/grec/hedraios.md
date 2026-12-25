@@ -12,7 +12,7 @@
 
 Le dos du cheval, là où le cavalier s'assied : les Grecs l'ont dit (*hedraios* / ἑδραῖος). Le mot vient de *hedra*, « le siège ». Il s'est dit aussi des métiers où l'on reste assis, d'un sommeil profond, puis de ==tout ce qui est bien posé==.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] le dit des personnes : « *Ainsi, mes frères bien-aimés, soyez* hedraioi, *inébranlables* » (*1 Corinthiens* 15:58). La même phrase demande d'abonder dans l'œuvre du Seigneur : être bien assis n'empêche pas de travailler.
+[[Shaʾul-de-Tarsos|Shāʾūl]] le dit des personnes : « *Ainsi, mes frères bien-aimés, soyez* hedraioi, *inébranlables* » (*1 Corinthiens* 15:58). La même phrase demande d'abonder toujours dans l'œuvre du Seigneur.
 
 Il le dit aussi de celui qui a pris une décision, qui « *se tient dans son* **lév**, hedraios, *sans contrainte* » (*1 Corinthiens* 7:37). La lettre aux Colossiens le range à côté d'un mot de maçon : « *fondés et* hedraioi, *et sans vous laisser déplacer* » (*Colossiens* 1:23).
 

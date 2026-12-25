@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Une maladie frappe toute une ville : c'est la peste, (*loimos* / λοιμός). Les Grecs la nomment volontiers avec la faim, *limos*, car les deux mots sonnent presque pareil. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les met côte à côte quand il annonce ce qui vient : « *de grands tremblements de terre et, par endroits, des famines et des* loimoi » (*Luc* 21:11). En grec, cela donne *limoi kai loimoi*.
+Une maladie frappe toute une ville : c'est la peste, (*loimos* / λοιμός). Les Grecs la nomment parfois avec la faim, *limos* : les deux mots sonnent presque pareil. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les met côte à côte quand il annonce ce qui vient : « *de grands tremblements de terre et, par endroits, des famines et des* loimoi » (*Luc* 21:11). En grec, cela donne *limoi kai loimoi*.
 
 ### L'homme-peste
 

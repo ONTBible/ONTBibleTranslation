@@ -15,9 +15,9 @@ De la farine, de l'eau, et rien qui fasse lever la pâte. Le mot est clair : *a-
 
 La Septante, la traduction grecque de la Bible hébraïque, lui donne un seul vis-à-vis : (*matstsāh* / מַצָּה | *azumos* / ἄζυμος), 49 fois sur 49. *Exode* 12:39 raconte d'où viennent ces galettes : la pâte n'avait pas levé, car on les chassait de [[Mitsrayim|Mitsřayim]] et ils n'avaient pas pu attendre.
 
-Au pluriel, *ta azuma* devient le nom de la fête, sept jours sans levain. « *Approchait la fête des* azumōn, *qu'on appelle* Pèsaḥ » (*Luc* 22:1).
+Au pluriel, *ta azuma* devient le nom de la fête, sept jours sans levain (*Exode* 12:15). « *Approchait la fête des* azumōn, *qu'on appelle* Pèsaḥ » (*Luc* 22:1).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] retourne le mot vers les gens. Il demande aux Corinthiens d'ôter le vieux levain, « *afin que vous soyez une pâte nouvelle, puisque vous êtes* azumoi » (*1 Corinthiens* 5:7). Le levain, dans la phrase suivante, est celui de la méchanceté.
+[[Shaʾul-de-Tarsos|Shāʾūl]] retourne le mot vers les gens. Il demande aux Corinthiens d'ôter le vieux levain, « *afin que vous soyez une pâte nouvelle, comme vous êtes* azumoi » (*1 Corinthiens* 5:7). Le levain, dans la phrase suivante, est celui de la méchanceté.
 
 ## D'où nous le savons
 

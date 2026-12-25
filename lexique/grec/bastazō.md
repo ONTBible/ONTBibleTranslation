@@ -12,11 +12,11 @@ Un homme passe dans la rue, « bastazōn *une cruche d'eau* » (*Marc* 14:13).
 
 ### Soulever, porter
 
-Des hommes *soulèvent* des pierres pour les jeter sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 10:31). D'autres portent un mort hors de la ville, et s'arrêtent quand il touche la civière (*Luc* 7:14). Lui-même sort, « bastazōn *pour lui-même la croix* » (*Jean* 19:17). Une femme dans la foule le dit du ventre qui l'a porté (*Luc* 11:27).
+Des hommes soulèvent des pierres pour les jeter sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 10:31). D'autres portent un mort hors de la ville, et s'arrêtent quand il touche la civière (*Luc* 7:14). Lui-même sort, « bastazōn *pour lui-même la croix* » (*Jean* 19:17). Une femme dans la foule le dit du ventre qui l'a porté (*Luc* 11:27).
 
 ### Supporter
 
-==Ce que l'on porte peut être une personne ou une peine.== « *Nous devons, nous les forts,* bastazein *les faiblesses de ceux qui ne sont pas forts* » (*Romains* 15:1). Parfois la charge est trop grande pour le moment : « *J'ai encore beaucoup à vous dire, mais vous ne pouvez pas le* bastazein *maintenant* » (*Jean* 16:12).
+==Ce que l'on porte peut être une personne ou une peine.== « *Nous devons, nous les forts,* bastazein *les faiblesses de ceux qui ne sont pas forts* » (*Romains* 15:1). Parfois la charge est trop grande pour le moment : « *J'ai encore beaucoup à vous dire, mais vous ne pouvez pas* bastazein *maintenant* » (*Jean* 16:12).
 
 Il arrive aussi qu'on se trompe sur qui porte. À la branche greffée sur l'olivier, [[Shaʾul-de-Tarsos|Shāʾūl]] rappelle : « *ce n'est pas toi qui* bastazeis *la racine, mais la racine, toi* » (*Romains* 11:18).
 

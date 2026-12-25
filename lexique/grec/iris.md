@@ -11,9 +11,9 @@
 
 Chez les Grecs, Iris est la messagère des dieux. Son nom est aussi celui de l'arc-en-ciel, (*iris* / ἶρις). De là, il passe à tout cercle de couleur qui entoure une chose : le halo de la lune ou d'une bougie, l'iris de l'œil. Il nomme enfin une fleur.
 
-Il paraît deux fois, dans le même livre. Autour du trône, il y a « *une* iris *d'un aspect semblable à l'émeraude* » (*Apocalypse* 4:3). Est-ce un arc-en-ciel, ou un cercle de lumière d'une seule teinte ? Le mot permet les deux. Plus loin, un **malʾākh** puissant descend du **shāmayim**, enveloppé d'une nuée, « *et* l'iris *était sur sa tête* » (*Apocalypse* 10:1).
+Il paraît deux fois, dans le même livre. Autour du trône, il y a « *une* iris *d'un aspect semblable à l'émeraude* » (*Apocalypse* 4:3). On peut comprendre un arc-en-ciel, ou un halo : le mot permet les deux. Plus loin, un **malʾākh** puissant descend du **shāmayim**, enveloppé d'une nuée, « *et* l'iris *était sur sa tête* » (*Apocalypse* 10:1).
 
-L'arc dont **ʾĔlohīm** parle à [[Noaḥ]] ne porte pas ce nom. En *Genèse* 9:13, l'hébreu a (*qèshèth* / קֶשֶׁת), l'arc, et la Septante, la traduction grecque de la Bible hébraïque, dit *toxon*, l'arc elle aussi.
+L'arc dont **ʾĔlohīm** parle à [[Noaḥ]] ne porte pas ce nom. En *Genèse* 9:13, l'hébreu a (*qèshèth* / קֶשֶׁת), l'arc, et la Septante, la traduction grecque de la Bible hébraïque, dit *toxon*, un autre mot pour l'arc.
 
 ## D'où nous le savons
 

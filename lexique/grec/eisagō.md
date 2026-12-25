@@ -13,7 +13,7 @@
 
 [[Kefaʾ|Kéfāʾ]] se tient dehors, près de la porte. L'autre disciple, connu du **kohén gādōl**, ressort, parle à la portière « *et* eisēgagen [[Kefaʾ|Kéfāʾ]] » (*Jean* 18:16), « et fit entrer » [[Kefaʾ|Kéfāʾ]]. Est-ce le disciple ou la portière qui le fait entrer ? La phrase grecque peut se lire des deux façons.
 
-(*eisagō* / εἰσάγω), c'est ==mener dedans== : *eis*, « vers l'intérieur », et *agō*, « mener ». Les Grecs le disent d'un hôte qu'on introduit, d'une épouse qu'on amène chez soi, du vin qu'on importe, d'un acteur qu'on fait paraître en scène.
+(*eisagō* / εἰσάγω), c'est ==mener dedans== : *eis*, « vers l'intérieur », et *agō*, « mener ». Les Grecs le disent d'un hôte qu'on introduit, d'une épouse qu'on amène chez soi, du vin qu'on importe, d'un chœur qu'on fait paraître en scène.
 
 ### Faire venir
 

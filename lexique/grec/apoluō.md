@@ -22,11 +22,11 @@ Le mot est banal quand une réunion finit. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] fa
 
 ### Relâcher
 
-Devant [[Pilatos]], le mot devient celui du prisonnier. « *C'est une coutume chez vous que je vous* apolusō *quelqu'un à la* Pèsaḥ » (*Jean* 18:39). [[Pilatos]] dit aussi à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *j'ai pouvoir de* t'apolusai *et j'ai pouvoir de te mettre en croix* » (*Jean* 19:10).
+Devant [[Pilatos]], le mot devient celui du prisonnier. « *C'est une coutume chez vous que je vous en* apolusō *un à la* Pèsaḥ » (*Jean* 18:39). [[Pilatos]] dit aussi à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *j'ai pouvoir de* t'apolusai *et j'ai pouvoir de te mettre en croix* » (*Jean* 19:10).
 
-Une maladie peut tenir quelqu'un comme une prison. À une femme courbée depuis dix-huit ans, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *femme, tu es* apolelusai *de ta faiblesse* » (*Luc* 13:12). Peu après, il compare cette femme au bœuf et à l'âne que l'on détache de la mangeoire pour les mener boire (*Luc* 13:15) ; le verbe y est *luō*, sans *apo*.
+Une maladie aussi peut tenir quelqu'un attaché. À une femme courbée depuis dix-huit ans, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *femme, tu es* apolelusai *de ta faiblesse* » (*Luc* 13:12). Peu après, il compare cette femme au bœuf et à l'âne que l'on détache de la mangeoire pour les mener boire (*Luc* 13:15) ; le verbe y est *luō*, sans *apo*.
 
-### Renvoyer son ʾishshāh
+### Renvoyer son **ʾishshāh**
 
 C'est enfin le verbe du divorce. [[Yosef-epoux-de-Miryam|Yōséf]], qui est **tsaddīq** et ne veut pas exposer [[Miryam-mère-de-Yeshuaʿ|Miřyām]] en public, « *résolut de* l'apolusai *en secret* » (*Matthieu* 1:19).
 

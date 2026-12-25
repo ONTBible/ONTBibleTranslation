@@ -13,7 +13,7 @@
 
 La finale *-sis* donne en grec le nom d'une action ou d'un état. La (*husterēsis* / ὑστέρησις) est donc le fait de manquer, la gêne où l'on vit. Son proche parent *husterēma* nomme plutôt la part absente, ce qu'il faudrait pour combler.
 
-La différence reste mince. La même veuve donne « *de son* husterēseōs *tout ce qu'elle avait* » (*Marc* 12:44), et le récit parallèle de *Luc* 21:4 dit *husterēma*. Les autres ont mis de leur surplus. Elle, elle puise là où il n'y a déjà pas assez.
+La différence reste mince. La même veuve donne « *de son* husterēseōs *tout ce qu'elle avait* » (*Marc* 12:44), et le récit parallèle de *Luc* 21:4 dit *husterēma*. Les autres ont mis de leur surplus.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] vient de remercier les Philippiens, qui ont recommencé à penser à lui. Il précise : « *Non que je parle selon une* husterēsin, *car moi, j'ai appris à me suffire dans l'état où je suis* » (*Philippiens* 4:11).
 

@@ -10,7 +10,7 @@
 
 ### Une tige creuse
 
-« *Qu'êtes-vous allés voir au désert ? Un* kalamon *secoué par le vent ?* » (*Matthieu* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle aux foules de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]. Le (*kalamos* / κάλαμος) est le roseau, qui plie et se froisse.
+« *Qu'êtes-vous allés voir au désert ? Un* kalamon *secoué par le vent ?* » (*Matthieu* 11:7). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] aux foules. Le (*kalamos* / κάλαμος) est le roseau, qui plie et se froisse.
 
 ### Tout ce qu'on en fait
 

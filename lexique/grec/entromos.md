@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Au [[Sinai|Sīnay]], une voix sort d'un buisson en feu. « Entromos, [[Mosheh|Moshèh]] *n'osait pas regarder* » (*Actes* 7:32). L'adjectif (*entromos* / ἔντρομος) décrit quelqu'un que le tremblement a pris : *en*, « dans », et *tromos*, « tremblement ». « Effrayé » dit le sentiment. ==Le grec montre le corps qui tremble.==
+Au désert du mont [[Sinai|Sīnay]], devant un buisson en feu, la voix du Seigneur se fait entendre. « Entromos, [[Mosheh|Moshèh]] *n'osait pas regarder* » (*Actes* 7:32). L'adjectif (*entromos* / ἔντρομος) décrit quelqu'un que le tremblement a pris : *en*, « dans », et *tromos*, « tremblement ». « Effrayé » dit le sentiment. ==Le grec montre le corps qui tremble.==
 
 La lettre aux Hébreux lui fait dire, devant la montagne : « *Je suis épouvanté et* entromos » (*Hébreux* 12:21).
 

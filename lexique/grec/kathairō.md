@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Le vigneron passe devant sa vigne. Le sarment qui ne porte pas de fruit, il l'enlève. Celui qui en porte, il le nettoie : (*kathairō* / καθαίρω). Le verbe vient de *katharos*, « propre ». Les Grecs l'ont dit d'une coupe qu'on lave, d'un champ qu'on désherbe, de l'or qu'on affine.
+Dans la vigne, il y a le sarment qui ne porte pas de fruit : le vigneron l'enlève. Celui qui en porte, il le nettoie : (*kathairō* / καθαίρω). Le verbe vient de *katharos*, « propre ». Les Grecs l'ont dit d'une coupe qu'on lave, d'un champ qu'on désherbe, de l'or qu'on affine.
 
 Le grec fait entendre les deux gestes l'un près de l'autre, *airei* et *kathairei* : « *tout sarment qui porte du fruit, il le* kathairei *pour qu'il porte plus de fruit* » (*Jean* 15:2). En français, on dit « il le taille », et la propreté disparaît. Or [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] continue : « *déjà, vous êtes propres* » (*Jean* 15:3), avec l'adjectif *katharos*.
 

@@ -10,7 +10,7 @@
 
 ## Ce que le mot dit
 
-*Khthōn*, c'est la terre, le sol. Ce qui est dessous est (*katakhthonios* / καταχθόνιος). Pour les Grecs, c'est le nom des dieux d'en bas : le Zeus de dessous, qui est Pluton, Déméter, Perséphone. Le mot est gravé sur beaucoup de tombes.
+*Khthōn*, c'est la terre, le sol. Ce qui est dessous est (*katakhthonios* / καταχθόνιος). Pour les Grecs, c'est le nom des dieux d'en bas : le [[Zeus]] de dessous, qui est Pluton, Déméter, Perséphone. Le mot est gravé sur beaucoup de tombes.
 
 La lettre aux Philippiens le reprend sans ces dieux. Elle partage le monde en trois : « *afin qu'au* **shém** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *tout genou fléchisse, de ceux qui sont dans les* **shāmayim**, *sur* l'**ʾèřèts** *et* katakhthoniōn » (*Philippiens* 2:10). ==Personne n'est hors du compte==, même en bas. Un dictionnaire y reconnaît les morts ; le verset ne dit pas qui ils sont.
 

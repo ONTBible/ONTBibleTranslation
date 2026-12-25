@@ -14,7 +14,7 @@ On a tiré les parts au sort, et chacune est là : aucune ne manque. L'image est
 
 [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] l'explique lui-même : « *afin que vous soyez accomplis et* holoklēroi, *ne manquant de rien* » (*Jacques* 1:4).
 
-L'autre emploi est un souhait de [[Shaʾul-de-Tarsos|Shāʾūl]] : « *que votre* **řūaḥ**, *votre* **nèfèsh** *et votre corps soient gardés* holoklēron, *sans reproche* » (*1 Thessaloniciens* 5:23). La phrase nomme trois choses, mais *holoklēron* est au singulier. On peut lire ce verset comme une liste des parties de l'homme. ==Le mot, lui, demande que rien ne se détache.==
+L'autre emploi est un souhait de [[Shaʾul-de-Tarsos|Shāʾūl]] : « *que votre* **řūaḥ**, *votre* **nèfèsh** *et votre corps soient gardés* holoklēron, *sans reproche* […] » (*1 Thessaloniciens* 5:23). La phrase nomme trois choses, mais *holoklēron* est au singulier. On peut lire ce verset comme une liste des parties de l'homme. ==Le mot, lui, demande que rien ne se détache.==
 
 ## D'où nous le savons
 

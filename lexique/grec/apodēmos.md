@@ -10,7 +10,7 @@
 
 Celui qui est loin de son pays est (*apodēmos* / ἀπόδημος) : *apo*, loin de, et *dēmos*, le peuple, le pays. Les Grecs le disent d'un voyageur, et même d'une campagne militaire menée au dehors.
 
-« *C'est comme un homme* apodēmos : *il a laissé sa maison, donné pouvoir à ses esclaves, à chacun son travail, et au portier il a commandé de veiller* » (*Marc* 13:34). Le verset d'avant dit pourquoi veiller : « *vous ne savez pas quand ce sera le moment* ».
+« *C'est comme un homme* apodēmos : *il a laissé sa maison, donné pouvoir à ses esclaves, à chacun son travail, et au portier il a commandé de veiller* » (*Marc* 13:34). Le verset d'avant dit pourquoi veiller : « *vous ne savez pas quand c'est le moment* ».
 
 ## D'où nous le savons
 

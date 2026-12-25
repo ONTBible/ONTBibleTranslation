@@ -11,7 +11,7 @@
 
 ### Dire ce qu'on a vu
 
-[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge, a vu la **Řūaḥ** descendre et demeurer sur un homme. Il déclare : « *Et moi, j'ai vu, et j'ai* memarturēka *que celui-ci est le choisi d'***ʾĔlohīm** » (*Jean* 1:34). C'est tout le verbe (*martureō* / μαρτυρέω) : être *martus*, témoin, et parler comme tel.
+[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui immerge, a vu la **Řūaḥ** descendre et demeurer sur un homme. Il déclare : « *Et moi, j'ai vu, et* memarturēka *que celui-ci est le choisi* d'**ʾĔlohīm** » (*Jean* 1:34). C'est tout le verbe (*martureō* / μαρτυρέω) : être *martus*, témoin, et parler comme tel.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dit à [[Naqdimon|Nikodēmos]] : « *ce que nous savons, nous le disons, et ce que nous avons vu, nous en* marturoumen » (*Jean* 3:11). ==Le témoin ne donne pas son avis. Il répond de quelque chose.== Le mot est partout chez *Jean* : 33 emplois sur 76.
 
@@ -23,13 +23,13 @@ L'hébreu connaît cela. [[Lavan|Lāvān]] montre un tas de pierres et dit : «�
 
 ### Parler en faveur de quelqu'un
 
-En grec, *martureō* tout seul penche vers le bien. Quand les gens de [[Natsrat|Nātsəřath]] entendent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *tous lui* emarturoun » (*Luc* 4:22) : ils parlent de lui avec approbation. À la forme passive, le verbe dit qu'un homme a bonne réputation. Pour servir aux tables, il faut choisir sept **ʾănāshīm** marturoumenous (*Actes* 6:3), des gens dont on dit du bien.
+En grec, *martureō* s'emploie surtout en bien quand on témoigne pour quelqu'un. Quand les gens de [[Natsrat|Nātsəřath]] entendent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « *tous lui* emarturoun » (*Luc* 4:22) : ils parlent de lui avec approbation. À la forme passive, le verbe dit qu'un homme a bonne réputation. Pour servir aux tables, il faut choisir sept **ʾănāshīm** *marturoumenous* (*Actes* 6:3), des gens dont on dit du bien.
 
-Dans la lettre aux Hébreux, c'est **ʾĔlohīm** qui rend ce témoignage. Par son offrande, [[Hevel|Hèvèl]] « emarturēthē *être* **tsaddīq** » (*Hébreux* 11:4).
+La lettre aux Hébreux dit que [[Hevel|Hèvèl]] « emarturēthē *être* **tsaddīq** » (*Hébreux* 11:4), et **ʾĔlohīm** témoigne au sujet de ses dons.
 
 ### Contre soi
 
-Le même verbe peut se retourner. « *Vous* martureite *contre vous-mêmes que vous êtes fils de ceux qui ont tué les* **nəvīʾīm** », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux scribes et aux *Pəřūshīm* (*Matthieu* 23:31).
+Le même verbe peut se retourner. « *Vous* martureite *contre vous-mêmes que vous êtes fils de ceux qui ont tué les* **nəvīʾīm** », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] aux scribes et aux [[Farisaioi|Pəřūshīm]] (*Matthieu* 23:31).
 
 ## D'où nous le savons
 

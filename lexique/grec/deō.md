@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, connaît bien ce ges
 
 ### Des liens qu'on ne voit pas
 
-Une femme mariée « dedetai *par la loi* » à son mari, tant qu'il vit (*Romains* 7:2). [[Shaʾul-de-Tarsos|Shāʾūl]] part pour [[Yerushalayim|Yəřūshālayim]] « dedemenos *par la* **Řūaḥ** », sans savoir ce qui l'attend (*Actes* 20:22). Enchaîné pour de bon, il écrit : « *la parole* d'**ʾĔlohīm** *n'est pas* dedetai » (*2 Timothée* 2:9).
+Une femme mariée « dedetai *par la loi* » à son mari, tant qu'il vit (*Romains* 7:2). [[Shaʾul-de-Tarsos|Shāʾūl]] part pour [[Yerushalayim|Yəřūshālayim]] « dedemenos *par la* **řūaḥ** » (*Actes* 20:22). Est-ce la sienne, ou celle d'**ʾĔlohīm** ? Le verset ne le précise pas. Enchaîné pour de bon, il écrit : « *la parole* d'**ʾĔlohīm** *n'est pas* dedetai » (*2 Timothée* 2:9).
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Kefaʾ|Kéfāʾ]] : « *ce que tu* dēsēs *sur* l'**ʾèřèts** *sera* dedemenon *dans les* **shāmayim** » (*Matthieu* 16:19). On rapproche cette phrase de la langue des maîtres *yəhūdīm*, où « lier » veut dire interdire.
 

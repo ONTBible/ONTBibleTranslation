@@ -12,7 +12,7 @@ Quelqu'un crie, et l'on court. Le verbe (*boētheō* / βοηθέω) réunit ces
 
 L'appel reste tout près dans plusieurs versets. Une femme se prosterne devant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Seigneur*, boēthei *moi* » (*Matthieu* 15:25). Un père demande pour son fils : « *si tu peux quelque chose, viens à notre secours* » (*Marc* 9:22). Deux versets plus loin, il demande secours pour lui-même : « *Je fais confiance ; viens au secours de mon manque de confiance* » (*Marc* 9:24).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a surtout (*ʿāzař* / עָזַר | *boētheō* / βοηθέω), « aider » : 23 fois sur 36. C'est lui qu'on lit en *Ésaïe* 49:8, le verset que [[Shaʾul-de-Tarsos|Shāʾūl]] reprend : « *au jour de la délivrance je suis venu à ton secours* » (*2 Corinthiens* 6:2).
+Dans la Septante, la traduction grecque de la Bible hébraïque, l'hébreu a surtout (*ʿāzař* / עָזַר | *boētheō* / βοηθέω), « aider » : 23 fois sur 36. C'est lui qu'on lit en *Ésaïe* 49:8, le verset que [[Shaʾul-de-Tarsos|Shāʾūl]] reprend : « *en un jour de délivrance, je suis venu à ton secours* » (*2 Corinthiens* 6:2).
 
 ## D'où nous le savons
 

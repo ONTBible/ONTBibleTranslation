@@ -11,11 +11,11 @@
 
 ## Ce que le mot dit
 
-Un couvercle d'or pur est posé sur l'arche. À ses deux bouts, deux **kəřūv** étendent leurs ailes au-dessus de lui. L'hébreu l'appelle (*kappořèth* / כַּפֹּרֶת | *hilastērion* / ἱλαστήριον). La Septante, la traduction grecque, a choisi ce mot dans dix des treize emplois comparés : « ce qui rend favorable ».
+Un couvercle d'or pur est posé sur l'arche. À ses deux bouts, deux **kəřūv** étendent leurs ailes au-dessus de lui. L'hébreu l'appelle (*kappořèth* / כַּפֹּרֶת | *hilastērion* / ἱλαστήριον). C'est le mot que la Septante, la traduction grecque, a pris pour ce couvercle : « ce qui rend favorable ». Sur treize emplois comparés, dix le désignent.
 
 C'est là que **YHWH** dit à [[Mosheh|Moshèh]] qu'il lui parlera (*Exode* 25:22). C'est là que le **kohén** asperge le sang (*Lévitique* 16:14).
 
-La lettre aux Hébreux décrit cet objet : « *au-dessus de l'arche, des* **kəřūv** *de* **kāvōd** *couvrant de leur ombre l'*hilastērion » (*Hébreux* 9:5).
+La lettre aux Hébreux décrit cet objet. Au-dessus de l'arche se tiennent « *des* **kəřūv** *de* **kāvōd** *couvrant de leur ombre l'*hilastērion » (*Hébreux* 9:5).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] dit le mot de l'Oint, « *lui que* **ʾĔlohīm** *a exposé comme* hilastērion, *par la confiance, dans son sang* » (*Romains* 3:25). Certains y voient le couvercle de l'arche. D'autres pensent au sens grec : une offrande qui rend favorable. Le verset ne précise pas.
 

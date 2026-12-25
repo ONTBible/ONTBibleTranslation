@@ -11,7 +11,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] jette du bois sur un feu, et une vipère s'accroche à sa main. Les gens de l'île voient la bête « kremamenon *à sa main* » (*Actes* 28:4). Le verbe (*kremannumi* / κρεμάννυμι) veut dire suspendre, ou pendre. Les Grecs suspendaient leurs offrandes dans un temple. Suspendre son gouvernail, c'était dire adieu à la mer.
 
-Il sert aussi pour l'exécution. [[Kefaʾ|Kéfāʾ]] dit de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *vous l'avez tué en le* kremasantes *au bois* » (*Actes* 5:30). Le même tour se lit dans la *Tōřāh*, que [[Shaʾul-de-Tarsos|Shāʾūl]] cite : « *Maudit quiconque est* kremamenos *au bois* » (*Galates* 3:13). En *Deutéronome* 21:23, l'hébreu a *tālūy* (תָּלוּי), « pendu ». Il y est question du corps d'un homme déjà mis à mort, qu'on ne doit pas laisser la nuit sur le bois.
+Il sert aussi pour l'exécution. [[Kefaʾ|Kéfāʾ]] et les **shəlīḥīm** disent de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *vous l'avez tué en le* kremasantes *au bois* » (*Actes* 5:30). Le même tour se lit dans la *Tōřāh*, que [[Shaʾul-de-Tarsos|Shāʾūl]] cite : « *Maudit quiconque est* kremamenos *au bois* » (*Galates* 3:13). En *Deutéronome* 21:23, l'hébreu a *tālūy* (תָּלוּי), « pendu ». Il y est question du corps d'un homme déjà mis à mort, qu'on ne doit pas laisser la nuit sur le bois.
 
 Une fois, l'image change tout à fait. Aimer **ʾĔlohīm**, aimer son prochain : « *à ces deux commandements* krematai *toute la* Tōřāh, *ainsi que les* **nəvīʾīm** » (*Matthieu* 22:40).
 

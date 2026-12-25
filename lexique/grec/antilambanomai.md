@@ -10,7 +10,7 @@ On saisit une corde. On prend une tâche en main. Le verbe (*antilambanomai* / �
 
 La Septante, la traduction grecque de la Bible hébraïque, le met en face de plusieurs verbes hébreux, sans qu'aucun domine. Ils disent « tenir ferme », « empoigner », « appuyer », « porter ».
 
-[[Miryam-mère-de-Yeshuaʿ|Miřyām]] chante que **ʾĔlohīm** « antelabeto de [[Yisraʾel|Yisřāʾél]], *son serviteur* » (*Luc* 1:54). [[Shaʾul-de-Tarsos|Shāʾūl]] montre ses mains aux anciens d'[[Efesos]]. Elles ont travaillé pour lui et pour ses compagnons, et « *c'est en peinant ainsi qu'il faut* antilambanesthai *des faibles* » (*Actes* 20:35).
+[[Miryam-mère-de-Yeshuaʿ|Miřyām]] dit que **ʾĔlohīm** « antelabeto de [[Yisraʾel|Yisřāʾél]], *son serviteur* » (*Luc* 1:54). [[Shaʾul-de-Tarsos|Shāʾūl]] montre ses mains aux anciens d'[[Efesos]]. Elles ont travaillé pour lui et pour ses compagnons, et « *c'est en peinant ainsi qu'il faut* antilambanesthai *des faibles* » (*Actes* 20:35).
 
 Le troisième emploi se comprend de deux façons. Dans *1 Timothée* 6:2, les maîtres *antilambanomenoi* du bienfait peuvent être ceux qui en profitent, ou ceux qui s'y appliquent.
 

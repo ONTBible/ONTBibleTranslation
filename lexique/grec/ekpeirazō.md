@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-On tire sur une corde pour voir si elle tient. (*ekpeirazō* / ἐκπειράζω), c'est mettre à l'épreuve. Dans les quatre emplois, celui qu'on éprouve est **ʾĔlohīm**, ou son Oint.
+Pousser quelqu'un pour voir ce qu'il fera : (*ekpeirazō* / ἐκπειράζω), c'est mettre à l'épreuve. Dans les quatre emplois, celui qu'on éprouve est **ʾĔlohīm**, ou son Oint.
 
-Le *diabolos* propose à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de se jeter du haut du Temple. Il répond par l'Écriture : « *Tu n'*ekpeiraseis *pas* **YHWH** *ton* **ʾĔlohīm** » (*Matthieu* 4:7). La phrase vient de *Deutéronome* 6:16, où l'hébreu emploie *nissāh*, « tester ». Elle continue là-bas : « *comme vous l'avez testé à Massāh* ». Ce lieu doit son nom à ce verbe. Le peuple y avait demandé : « **YHWH** *est-il au milieu de nous, oui ou non ?* » (*Exode* 17:7).
+Le *diabolos* propose à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de se jeter du haut du Temple. Il répond par l'Écriture : « *Tu n'*ekpeiraseis *pas* **YHWH** *ton* **ʾĔlohīm** » (*Matthieu* 4:7). La phrase vient de *Deutéronome* 6:16, où l'hébreu emploie *nissāh*, « tester ». Elle continue là-bas : « *comme vous avez testé à* [[Merivah|Massāh]] ». Ce lieu doit son nom à ce verbe. Le peuple y avait demandé : « **YHWH** *est-il au milieu de nous, oui ou non ?* » (*Exode* 17:7).
 
 Un homme versé dans la *Tōřāh* se lève un jour pour *ekpeirazein* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : que faire pour hériter la vie de l'âge ? (*Luc* 10:25).
 

@@ -10,13 +10,13 @@
 
 ### Emporté par le sommeil
 
-À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle jusqu'au milieu de la nuit. Un jeune homme, [[Eutukhos]], est assis sur la fenêtre, « kataferomenos *par un sommeil profond* » ; puis, « katenekhtheis *par le sommeil, il tomba du troisième étage* » (*Actes* 20:9). Le verbe est (*kataferō* / καταφέρω) : *ferō*, « porter », et *kata*, « vers le bas ». Il revient deux fois dans la phrase, d'abord quand le sommeil le gagne, ensuite quand il l'emporte.
+À [[Troas|Trōas]], [[Shaʾul-de-Tarsos|Shāʾūl]] parle jusqu'au milieu de la nuit. Un jeune homme, [[Eutukhos]], est assis sur la fenêtre, « kataferomenos *par un sommeil profond* » ; puis, « katenekhtheis *par le sommeil, il tomba du troisième étage jusqu'en bas* » (*Actes* 20:9). Le verbe est (*kataferō* / καταφέρω) : *ferō*, « porter », et *kata*, « vers le bas ». Il revient deux fois dans la phrase, d'abord quand le sommeil le gagne, ensuite quand il l'emporte.
 
 ### Contre quelqu'un
 
-Les deux autres emplois sont au tribunal. Des *Yəhūdīm* entourent [[Shaʾul-de-Tarsos|Shāʾūl]], « kataferontes *des accusations nombreuses et lourdes* » qu'ils ne peuvent prouver (*Actes* 25:7). Le grec dit de même qu'on abat une pioche ou un marteau.
+Les deux autres emplois visent des accusés. Des [[Ioudaioi|Yəhūdīm]] entourent [[Shaʾul-de-Tarsos|Shāʾūl]], « kataferontes *des accusations nombreuses et lourdes* » qu'ils ne peuvent prouver (*Actes* 25:7). Le grec dit de même qu'on abat une pioche ou un marteau.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] raconte enfin ce qu'il faisait avant, à [[Yerushalayim|Yəřūshālayim]], quand on mettait à mort des **qādōsh** : « *j'ai* katēnenka *mon vote* » (*Actes* 26:10).
+[[Shaʾul-de-Tarsos|Shāʾūl]] raconte enfin ce qu'il faisait avant, à [[Yerushalayim|Yəřūshālayim]], quand on mettait à mort des **qādōsh** : « katēnenka *un vote* », j'apportais ma voix (*Actes* 26:10).
 
 ## D'où nous le savons
 

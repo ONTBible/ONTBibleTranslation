@@ -10,9 +10,9 @@
 
 ## Ce que le mot dit
 
-Un auteur grec le dit de l'eau, quand on la compare au vin : (*apostugeō* / ἀποστυγέω), détester violemment, avoir en horreur. Le verbe simple, *stugeō*, veut déjà dire haïr ; *apo* y ajoute l'écart, comme un recul.
+Un auteur grec le dit de l'eau, quand on la compare au vin : (*apostugeō* / ἀποστυγέω), détester violemment, avoir en horreur. Le verbe simple, *stugeō*, veut déjà dire haïr ; la forme avec *apo* est plus violente.
 
-Il ne paraît qu'une fois ici, en *Romains* 12:9, juste après l'amour : « *Que l'amour soit sans masque. Ayez en horreur ce qui est* **řaʿ**, *attachez-vous à ce qui est* **tōv** ». Le second verbe, *kollaō*, veut dire coller.
+Il ne paraît qu'une fois ici, en *Romains* 12:9, juste après l'amour : « *Que l'amour soit sans feinte. Ayez en horreur ce qui est* **řaʿ**, *attachez-vous à ce qui est* **tōv** ». Le second verbe, *kollaō*, veut dire coller.
 
 ## D'où nous le savons
 

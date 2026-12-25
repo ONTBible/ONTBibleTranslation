@@ -8,9 +8,9 @@
 
 ### Et puis
 
-La terre porte du fruit d'elle-même : « *d'abord l'herbe,* eita *l'épi,* eita *plein de blé dans l'épi* » (*Marc* 4:28). Le mot (*eita* / εἶτα) range les choses dans l'ordre où elles arrivent. Une étape est finie, la suivante commence : « ensuite », « puis ».
+La terre porte du fruit d'elle-même : « *d'abord l'herbe,* eita *l'épi,* eita *le blé plein dans l'épi* » (*Marc* 4:28). Le mot (*eita* / εἶτα) range les choses dans l'ordre où elles arrivent. Une étape est finie, la suivante commence : « ensuite », « puis ».
 
-Il peut suivre des gestes. Avant de laver les pieds de ses disciples, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lève et prend un linge ; « eita *il verse de l'eau dans le bassin* » (*Jean* 13:5). Il peut aussi ordonner une liste. L'Oint fut vu « *par* [[Kefaʾ|Kéfāʾ]], eita *par les Douze* » (*1 Corinthiens* 15:5). Dans cette même liste, [[Shaʾul-de-Tarsos|Shāʾūl]] fait alterner *eita* et *epeita*, un mot tout proche qui a le même travail.
+Il peut suivre des gestes. Avant de laver les pieds de ses disciples, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se lève et prend un linge ; « eita *il verse de l'eau dans le bassin* » (*Jean* 13:5). Il peut aussi ordonner une liste. L'Oint fut vu « *par* [[Kefaʾ|Kéfāʾ]], eita *par les Douze* » (*1 Corinthiens* 15:5). Dans cette même liste, [[Shaʾul-de-Tarsos|Shāʾūl]] mêle *eita* et *epeita*, un mot tout proche.
 
 L'ordre compte parfois beaucoup : « **ʾĀdām** *fut façonné le premier,* eita [[Ḥawwah|Ḥawwāh]] » (*1 Timothée* 2:13).
 

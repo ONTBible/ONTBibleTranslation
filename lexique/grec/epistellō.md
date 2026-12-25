@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-Envoyer un messager, puis envoyer un message, puis l'écrire : le verbe (*epistellō* / ἐπιστέλλω) a suivi ce chemin. Il est fait de *epi*, « vers », et de *stellō*, « envoyer ». Chez les Grecs, il veut dire aussi « donner un ordre », et plus tard surtout un ordre par écrit.
+Envoyer vers quelqu'un, puis envoyer un message, puis l'écrire : le verbe (*epistellō* / ἐπιστέλλω) a suivi ce chemin. Il est fait de *epi*, « vers », et de *stellō*, « envoyer ». Chez les Grecs, il veut dire aussi « donner un ordre », et plus tard surtout un ordre par écrit.
 
-C'est ce sens d'instruction qu'on entend à [[Yerushalayim|Yəřūshālayim]]. On discute de ce qu'il faut demander à ceux des **gōyim** qui se tournent vers **ʾĔlohīm**. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] propose de ne pas les charger, « *mais de leur* episteilai *de s'abstenir* » de quelques choses, dont le sang (*Actes* 15:20). La lettre part ensuite, portée par des hommes choisis.
+C'est ce sens d'instruction qu'on entend à [[Yerushalayim|Yəřūshālayim]]. On discute de ce qu'il faut demander à ceux des **gōyim** qui se tournent vers **ʾĔlohīm**. [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] propose de ne pas les tourmenter, « *mais de leur* episteilai *de s'abstenir* » de quelques choses, dont le sang (*Actes* 15:20). La lettre part ensuite, portée par des hommes choisis.
 
 L'autre emploi est au bas de la lettre aux Hébreux : « *supportez cette parole d'encouragement, car c'est brièvement que je vous ai* epesteila » (*Hébreux* 13:22). Treize chapitres viennent de passer.
 

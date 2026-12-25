@@ -12,7 +12,7 @@ Un marcheur suit une route, puis la quitte. Le verbe (*ektrepomai* / ἐκτρέ
 
 Quatre emplois sur cinq sont dans les lettres à [[Timoteos|Timotheos]]. On y quitte le chemin, le plus souvent, ==par ce qu'on dit ou par ce qu'on écoute==. Certains « *se sont détournés vers un vain discours* » (*1 Timothée* 1:6) ; d'autres se tourneront « *vers les mythes* » (*2 Timothée* 4:4). Une fois, l'écart est bon : [[Timoteos|Timotheos]] doit éviter les bavardages vides (*1 Timothée* 6:20).
 
-La lettre aux Hébreux parle de pieds : « *faites des pistes droites pour vos pieds, afin que ce qui boite ne* ektrapē *pas, mais soit plutôt guéri* » (*Hébreux* 12:13). Deux lectures sont possibles : que le boiteux ne s'écarte pas du chemin, ou que le membre ne se démette pas, car les médecins grecs employaient aussi ce verbe.
+La lettre aux Hébreux parle de pieds : « *faites des pistes droites pour vos pieds, afin que ce qui boite ne* ektrapē *pas, mais soit plutôt guéri* » (*Hébreux* 12:13). Deux lectures sont possibles : que le boiteux ne s'écarte pas du chemin, ou que le membre ne se démette pas. Les médecins grecs employaient aussi ce verbe, peut-être en ce sens.
 
 ## D'où nous le savons
 

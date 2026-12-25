@@ -8,7 +8,7 @@
 
 Pour faire une aire où battre le grain, on aplatit la terre et on la durcit : c'est (*edafizō* / ἐδαφίζω), de *edafos*, le sol. Le verbe a pris un second sens, plus dur : jeter à terre, briser contre le sol.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pleure en voyant [[Yerushalayim|Yəřūshālayim]] et lui parle de ses ennemis : « *ils te* jetteront au sol, *toi et tes enfants en toi* » (*Luc* 19:44). Un seul verbe porte sur la ville et sur ses habitants. Pour les murs, on entend « raser » ; pour les enfants, « écraser à terre ». Le grec n'a pas eu besoin de deux mots.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pleure en voyant [[Yerushalayim|Yəřūshālayim]] et lui parle de ses ennemis : « *ils te* jetteront au sol, *toi et tes enfants en toi* » (*Luc* 19:44). Un seul verbe porte sur la ville et sur ses habitants. Pour les murs, on entend « raser » ; pour les enfants, « écraser à terre ».
 
 ## D'où nous le savons
 

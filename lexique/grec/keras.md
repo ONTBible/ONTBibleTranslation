@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-### Ce qui fait la force d'une bête
+### La corne et la force
 
-La corne du bœuf, d'abord. (*Keras* / κέρας) nomme aussi ce qu'on en tire : la corne à boire, la corne où l'on souffle. Et comme la bête charge avec elle, le mot dit la force.
+La corne du bœuf, d'abord. (*Keras* / κέρας) nomme aussi ce qu'on en tire : la corne à boire, la corne où l'on souffle. Elle est aussi une image de la force.
 
 L'hébreu fait de même. Dans la Septante, la traduction grecque de la Bible hébraïque, 51 emplois sur 57 rendent (*qèřèn* / קֶרֶן | *keras* / κέρας), la corne. Un psaume appelle **YHWH** « *la corne de ma délivrance* » (*Psaumes* 18:3 (18:2)). C'est cette langue que parle [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] : **ʾĔlohīm** « *a relevé pour nous un* keras *de délivrance dans la maison de* [[Dawid|Dāwid]] » (*Luc* 1:69).
 

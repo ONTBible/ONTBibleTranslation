@@ -8,7 +8,7 @@
 
 La sentence prononcée contre quelqu'un, et parfois l'amende qui va avec : c'est la (*katadikē* / καταδίκη). *Dikē* seul peut dire le procès. Avec *kata*, « contre », le procès est perdu.
 
-[[Festos|Fēstos]], le gouverneur, raconte au roi [[Agrippas]] l'affaire d'un prisonnier, [[Shaʾul-de-Tarsos|Shāʾūl]]. Les chefs des **kohănīm** et les anciens des *Yəhūdīm* sont venus le trouver à [[Yerushalayim|Yəřūshālayim]], « *demandant contre lui une* katadikēn » (*Actes* 25:15). ==Ils réclament la condamnation avant l'audience.== [[Festos|Fēstos]] leur a répondu que les Romains ne livrent pas un homme avant qu'il ait eu ses accusateurs en face et la place de se défendre (*Actes* 25:16).
+[[Festos|Fēstos]], le gouverneur, raconte au roi [[Agrippas]] l'affaire d'un prisonnier, [[Shaʾul-de-Tarsos|Shāʾūl]]. Les chefs des **kohănīm** et les anciens des [[Ioudaioi|Yəhūdīm]] sont venus le trouver à [[Yerushalayim|Yəřūshālayim]], « *demandant contre lui une* katadikēn » (*Actes* 25:15). ==Ils réclament la condamnation avant l'audience.== [[Festos|Fēstos]] leur a répondu que les Romains ne livrent pas un homme avant qu'il ait eu ses accusateurs en face et la place de se défendre (*Actes* 25:16).
 
 ## D'où nous le savons
 

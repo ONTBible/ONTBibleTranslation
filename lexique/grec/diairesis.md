@@ -13,7 +13,7 @@ On partage un butin, on répartit de l'argent, on classe des espèces : le résu
 
 Il ne paraît que dans trois phrases, qui se suivent et se répondent. « *Il y a des* diaireseis *de dons, mais la même* **Řūaḥ** ; *et il y a des* diaireseis *de services, et le même Seigneur ; et il y a des* diaireseis *d'œuvres, mais le même* **ʾĔlohīm** » (*1 Corinthiens* 12:4-6).
 
-On traduit souvent « diversité ». Le grec garde en plus ==le geste de celui qui distribue==. Quelques lignes plus bas, le verbe de la même famille le montre : c'est la **Řūaḥ** qui partage à chacun (*1 Corinthiens* 12:11).
+Le mot « diversité » ne rendrait que la différence. Le grec peut dire aussi ==le geste de celui qui distribue==. Quelques lignes plus bas, le verbe de la même famille le montre : c'est la **Řūaḥ** qui partage à chacun (*1 Corinthiens* 12:11).
 
 ## D'où nous le savons
 

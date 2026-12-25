@@ -19,9 +19,9 @@ Dix de ses onze emplois sont dans les *Actes*. Les premiers disciples « *pers�
 
 ### Ou simplement « ensemble » ?
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, ce mot répond presque toujours à (*yaḥad* / יַחַד | *homothumadon* / ὁμοθυμαδόν) ou à sa forme voisine *yaḥdāw*, « ensemble » : 11 emplois comparés sur 13. Au [[Sinai|Sīnay]], tout le peuple répond *yaḥdāw* : tout ce que **YHWH** a dit, nous le ferons (*Exode* 19:8).
+Dans la Septante, la traduction grecque de la Bible hébraïque, ce mot répond le plus souvent à (*yaḥad* / יַחַד | *homothumadon* / ὁμοθυμαδόν) ou à sa forme voisine *yaḥdāw*, « ensemble » : 11 emplois comparés sur 13. Au [[Sinai|Sīnay]], tout le peuple répond *yaḥdāw* : tout ce que **YHWH** a dit, nous le ferons (*Exode* 19:8).
 
-L'hébreu ne parle pas d'élan. Aussi certains savants ont-ils lu « ensemble », sans plus, dans les *Actes*. D'autres y gardent l'accord des volontés. Chez [[Shaʾul-de-Tarsos|Shāʾūl]], les deux se tiennent : « *afin* qu'homothumadon, *d'une seule bouche, vous rendiez* **kāvōd** *à* **ʾĔlohīm** » (*Romains* 15:6).
+L'hébreu ne parle pas d'élan. Aussi un savant, Hatch, a-t-il proposé de lire « ensemble », sans plus, dans les *Actes*. Un autre, Abbott, a discuté cette lecture, et les dictionnaires gardent l'accord des volontés. Chez [[Shaʾul-de-Tarsos|Shāʾūl]], les deux se tiennent : « *afin* qu'homothumadon, *d'une seule bouche, vous rendiez* **kāvōd** *à* **ʾĔlohīm** » (*Romains* 15:6).
 
 ## D'où nous le savons
 

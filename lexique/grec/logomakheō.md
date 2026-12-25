@@ -11,7 +11,7 @@
 
 Le verbe se bâtit avec *logos*, « mot », et *makhomai*, « se battre » : (*logomakheō* / λογομαχέω), c'est se battre à coups de mots, ou pour des mots. Le grec laisse entendre les deux.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] charge [[Timoteos|Timotheos]] de l'interdire solennellement : « *ne pas* logomakhein : *cela ne sert à rien, sinon à la ruine de ceux qui écoutent* » (*2 Timothée* 2:14). ==Le dégât est chez les auditeurs==, et non chez les deux adversaires. Le mot traduit ici par « ruine » est *katastrofē*.
+[[Shaʾul-de-Tarsos|Shāʾūl]] charge [[Timoteos|Timotheos]] de l'interdire solennellement : « *ne pas* logomakhein : *cela ne sert à rien, et va à la ruine de ceux qui écoutent* » (*2 Timothée* 2:14). ==Le dégât nommé est celui des auditeurs.== Le mot traduit ici par « ruine » est *katastrofē*.
 
 ## D'où nous le savons
 

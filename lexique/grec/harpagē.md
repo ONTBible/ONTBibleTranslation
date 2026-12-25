@@ -14,7 +14,7 @@ Prendre de force, emporter ce qui est à un autre : c'est l'(*harpagē* / ἁρ�
 
 La lettre aux Hébreux parle de l'acte. Ses destinataires l'ont subi : « *vous avez accepté avec joie* l'harpagēn *de vos biens* » (*Hébreux* 10:34).
 
-Ailleurs, le mot remplit de la vaisselle. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche à des scribes et à des *Pəřūshīm* de nettoyer le dehors de la coupe et du plat, « *mais au-dedans ils sont pleins* d'harpagēs *et de manque de maîtrise* » (*Matthieu* 23:25). Est-ce le butin, ce qu'on a pris aux autres et qu'on mange ? Est-ce l'avidité ? Le grec permet les deux. Chez [[Loukas|Lūqās]], ce n'est plus la coupe qui est pleine : « *votre dedans est plein* d'harpagēs *et de méchanceté* » (*Luc* 11:39).
+Ailleurs, le mot remplit de la vaisselle. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche à des scribes et à des [[Farisaioi|Pəřūshīm]] de nettoyer le dehors de la coupe et du plat, « *mais au-dedans ils sont pleins* d'harpagēs *et de manque de maîtrise* » (*Matthieu* 23:25). Est-ce le butin, ce qu'on a pris aux autres et qu'on mange ? Est-ce l'avidité ? Le grec permet les deux. Chez [[Loukas|Lūqās]], ce n'est plus la coupe qui est pleine : « *votre dedans est plein* d'harpagēs *et de méchanceté* » (*Luc* 11:39).
 
 ## D'où nous le savons
 

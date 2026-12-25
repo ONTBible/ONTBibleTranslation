@@ -12,7 +12,7 @@ Une pierre sombre sert à éprouver le métal. On y frotte l'or : pur, il laisse
 
 ==De l'épreuve du métal, le mot est passé à l'épreuve de l'homme.== À [[Athenai|Athēnai]], c'était l'interrogatoire par la torture, celui qu'on faisait subir aux esclaves pour obtenir leur témoignage. Il a fini par dire la douleur elle-même, celle des maladies par exemple.
 
-C'est elle que l'on rencontre ici. On amène à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] des gens « *pris par toutes sortes de maladies et de* basanoi » (*Matthieu* 4:24). Dans une parabole, un riche mort se retrouve dans l'*hadēs*, « *étant dans des* basanoi » (*Luc* 16:23). Il demande qu'on avertisse ses cinq frères, pour qu'ils ne viennent pas à leur tour « *dans ce lieu de la* basanos » (*Luc* 16:28).
+C'est elle que l'on rencontre ici. On amène à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] des gens « *pris par toutes sortes de maladies et de* basanois » (*Matthieu* 4:24). Dans une parabole, un riche mort se retrouve dans l'*hadēs*, « *étant dans des* basanois » (*Luc* 16:23). Il demande qu'on avertisse ses cinq frères, pour qu'ils ne viennent pas à leur tour « *dans ce lieu de la* basanou » (*Luc* 16:28).
 
 Rien, dans ces trois versets, ne parle encore d'éprouver quelqu'un. Seule l'histoire du mot le rappelle.
 

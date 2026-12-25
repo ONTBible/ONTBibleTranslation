@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un chemin, un passage pour traverser : en grec, *poros*. Avec un *a-* qui dit non, on obtient celui qui n'a pas de passage. (*Aporeō* / ἀπορέω), c'est ==ne pas savoir par où passer==, et de là ne pas savoir quoi dire ou quoi penser.
+Un chemin, et aussi un moyen de s'en sortir : en grec, *poros*. Avec un *a-* qui dit non, on obtient celui qui n'a ni l'un ni l'autre. (*Aporeō* / ἀπορέω), c'est ==ne pas savoir par où passer==, et de là ne pas savoir quoi dire ou quoi penser.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] annonce que l'un des siens le livrera. Les disciples se regardent, « aporoumenoi : *de qui parle-t-il ?* » (*Jean* 13:22). [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] écoute [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], et « ēporei *beaucoup, et il l'écoutait avec plaisir* » (*Marc* 6:20). D'autres copies ont ici « il faisait beaucoup de choses ».
 

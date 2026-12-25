@@ -11,17 +11,17 @@
 
 ### Tourner, et tourner le dos
 
-Quelqu'un veut t'emprunter de l'argent. « *Ne te détourne pas* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 5:42). Le verbe (*apostrefō* / ἀποστρέφω) réunit *apo*, « loin de », et *strefō*, « tourner ». On fait faire demi-tour à une chose, à un autre, ou à soi-même.
+Quelqu'un veut t'emprunter quelque chose. « *Ne te détourne pas* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 5:42). Le verbe (*apostrefō* / ἀποστρέφω) réunit *apo*, « loin de », et *strefō*, « tourner ». On fait faire demi-tour à une chose, à un autre, ou à soi-même.
 
 Une épée aussi peut repartir d'où elle vient : « *Remets ton épée à sa place* » (*Matthieu* 26:52). Et l'on accuse [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] devant [[Pilatos]] de détourner le peuple (*Luc* 23:14).
 
 ### L'hébreu qui revient
 
-Dans la Septante, ce verbe rend d'abord (*shūv* / שׁוּב | *apostrefō* / ἀποστρέφω), revenir : 220 emplois sur 337 comparés. ==Le grec regarde ce qu'on quitte ; l'hébreu, le retour.== De *shūv* vient la **təshūvāh**.
+Dans la Septante, ce verbe rend d'abord (*shūv* / שׁוּב | *apostrefō* / ἀποστρέφω), revenir : 220 emplois sur 337 comparés. ==Le préfixe grec dit l'écart ; l'hébreu dit le retour.== De *shūv* vient la **təshūvāh**.
 
 Il rend aussi, 25 fois, le verbe hébreu « cacher ». En *Deutéronome* 32:20, **YHWH** dit : « *Je cacherai ma face loin d'eux* » ; le grec dit qu'il la détourne.
 
-En *Actes* 3:26, [[Kefaʾ|Kéfāʾ]] annonce une bénédiction. On peut lire qu'elle détourne chacun de ses méchancetés, ou que chacun s'en détourne.
+En *Actes* 3:26, [[Kefaʾ|Kéfāʾ]] dit qu'**ʾĔlohīm** a envoyé son serviteur pour bénir. On peut lire que ce serviteur détourne chacun de ses méchancetés, ou que chacun s'en détourne.
 
 ## D'où nous le savons
 

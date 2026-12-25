@@ -12,13 +12,13 @@
 
 On amène des enfants, et les disciples s'interposent. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *Laissez les enfants, et ne les* kōluete *pas de venir à moi* » (*Matthieu* 19:14). (*kōluō* / κωλύω), c'est empêcher : un autre avançait, et on l'arrête.
 
-L'obstacle peut être une personne ou un manque d'argent. Le verbe ne dit pas toujours lequel. [[Shaʾul-de-Tarsos|Shāʾūl]] voulait venir à [[Rome|Rōmē]], « *et j'en ai été* ekōluthēn *jusqu'ici* » (*Romains* 1:13). Il n'explique pas par quoi.
+L'obstacle peut être une personne ou un manque d'argent. Le verbe ne dit pas toujours lequel. [[Shaʾul-de-Tarsos|Shāʾūl]] voulait venir à [[Rome|Rōmē]], « *et* ekōluthēn *jusqu'ici* » (*Romains* 1:13). Il en a été empêché, et il ne dit pas par quoi.
 
 ### Refuser
 
 On peut aussi barrer l'accès à une chose, donc la refuser. « *À celui qui te prend le manteau, ne* kōlusēs *pas non plus la tunique* » (*Luc* 6:29).
 
-[[Yoḥanan-fils-de-Zavdai|Yōḥānān]] a vu quelqu'un chasser des *daimonia* : « ekōluomen *celui-là, parce qu'il ne nous suivait pas* » (*Marc* 9:38). La réponse tient en un mot retourné : « *Ne le* kōluete *pas* » (*Marc* 9:39).
+[[Yoḥanan-fils-de-Zavdai|Yōḥānān]] a vu quelqu'un chasser des *daimonia* : « ekōluomen *celui-là, parce qu'il ne nous suivait pas* » (*Marc* 9:38). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] répond avec le même verbe : « *Ne le* kōluete *pas* » (*Marc* 9:39).
 
 ### Devant l'eau
 

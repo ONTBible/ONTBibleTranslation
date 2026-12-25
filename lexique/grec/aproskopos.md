@@ -11,7 +11,7 @@
 
 Un pied heurte une pierre, et l'on tombe. Le grec a un verbe pour ce choc, *proskoptō*. L'adjectif (*aproskopos* / ἀπρόσκοπος) en dit l'absence, et il peut se prendre dans deux sens : ==qui ne trébuche pas, ou qui ne fait trébucher personne==.
 
-Le second est clair dans la lettre aux Corinthiens, à propos de ce qu'on mange : « *Ne soyez une pierre d'achoppement ni pour les* Yəhūdīm, *ni pour les Grecs, ni pour le* **qāhāl** d'**ʾĔlohīm** » (*1 Corinthiens* 10:32).
+Le second est clair dans la lettre aux Corinthiens, à propos de ce qu'on mange : « *Soyez* aproskopoi *pour les* [[Ioudaioi|Yəhūdīm]], *pour les Grecs et pour le* **qāhāl** d'**ʾĔlohīm** » (*1 Corinthiens* 10:32).
 
 Le premier vaut pour la conscience. Devant le gouverneur, [[Shaʾul-de-Tarsos|Shāʾūl]] dit s'exercer « *à avoir une conscience* aproskopon *envers* **ʾĔlohīm** *et envers les hommes, en tout temps* » (*Actes* 24:16) : une conscience qui marche sans buter.
 

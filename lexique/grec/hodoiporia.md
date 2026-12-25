@@ -11,9 +11,9 @@
 
 L'(*hodoiporia* / ὁδοιπορία) est la marche sur la route, le voyage qu'on fait avec ses jambes. Les Grecs en parlent comme d'une distance qu'on mesure, d'une force qu'on a ou non, d'une chose incertaine.
 
-Elle fatigue. Près d'une ville de [[Shomron|Shoməřōn]] se trouve la source de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *épuisé par* l'hodoiporia, *était assis, comme cela, près de la source ; c'était environ la sixième heure* » (*Jean* 4:6).
+Elle fatigue. Près d'une ville de [[Shomron|Shoməřōn]] se trouve la source de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. « [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *épuisé par* l'hodoiporias, *était assis, comme cela, près de la source ; c'était environ la sixième heure* » (*Jean* 4:6).
 
-Elle est dangereuse. [[Shaʾul-de-Tarsos|Shāʾūl]] fait la liste de ce qu'il a enduré : « hodoiporiai, *souvent ; dangers des fleuves, dangers des brigands* » (*2 Corinthiens* 11:26). ==Le mot ouvre la série==, et huit dangers le suivent : la ville, le désert et la mer en sont, et les faux frères viennent en dernier.
+Elle est dangereuse. [[Shaʾul-de-Tarsos|Shāʾūl]] fait la liste de ce qu'il a enduré : « hodoiporiais, *souvent ; dangers des fleuves, dangers des brigands* » (*2 Corinthiens* 11:26). Dans ce verset, huit dangers suivent le mot : la ville, le désert et la mer en sont, et les faux frères viennent en dernier.
 
 ## D'où nous le savons
 

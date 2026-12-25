@@ -8,11 +8,11 @@
 
 ## Ce que le mot dit
 
-Arracher une porte de ses gonds, traîner quelqu'un par les cheveux, déboîter un os : *spaō* veut dire tirer, et (*apospaō* / ἀποσπάω) dit que ==la chose finit par se détacher==.
+Arracher une porte de ses gonds, traîner quelqu'un par les cheveux, arracher un os : *spaō* veut dire tirer, et (*apospaō* / ἀποσπάω) dit que ==la chose finit par se détacher==.
 
 Quand on vient arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], un de ceux qui sont avec lui étend la main et « apespasen *son épée* » (*Matthieu* 26:51). À [[Miletos|Milētos]], [[Shaʾul-de-Tarsos|Shāʾūl]] avertit les anciens d'[[Efesos]] : des hommes se lèveront parmi eux « *pour* apospan *les disciples à leur suite* » (*Actes* 20:30).
 
-Quelques lignes plus loin, le voyage reprend : « *après que nous eûmes été* apospasthentas *d'eux* » (*Actes* 21:1). Ils viennent de pleurer au cou de [[Shaʾul-de-Tarsos|Shāʾūl]].
+Quelques lignes plus loin, le voyage reprend : « *après que nous eûmes été* apospasthentas *d'eux* » (*Actes* 21:1). Les anciens viennent de pleurer au cou de [[Shaʾul-de-Tarsos|Shāʾūl]].
 
 *Luc* 22:41 dit aussi que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « apespasthē *loin d'eux, à environ un jet de pierre* ». Est-il arraché à ses disciples, ou s'est-il simplement écarté ? Les savants en discutent, car le verbe peut dire aussi, plus doucement, se séparer.
 

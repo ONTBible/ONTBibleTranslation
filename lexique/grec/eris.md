@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Se quereller, se disputer pour l'emporter : la chose s'appelle (*eris* / ἔρις). [[Shaʾul-de-Tarsos|Shāʾūl]] en apprend l'existence à [[Korinthos]] par les gens de [[Khloe|Khloē]] : « *il y a des* erides *parmi vous* » (*1 Corinthiens* 1:11).
+La querelle, la dispute : c'est (*eris* / ἔρις). Les gens de [[Khloe|Khloē]] ont appris à [[Shaʾul-de-Tarsos|Shāʾūl]] ce qui se passe à [[Korinthos]] : « *il y a des* erides *parmi vous* » (*1 Corinthiens* 1:11).
 
 Les neuf emplois du Nouveau Testament sont tous dans des lettres, et l'*eris* y va rarement seule. Quatre fois, elle a pour voisin *zēlos*, la jalousie, comme dans la liste des œuvres du **bāsāř** (*Galates* 5:20). Trois fois, c'est *fthonos*, l'envie.
 

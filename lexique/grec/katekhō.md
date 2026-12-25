@@ -10,7 +10,7 @@
 
 ### Avoir, et ne pas lâcher
 
-*Ekhō*, c'est « avoir », « tenir ». Avec *kata* devant, (*katekhō* / κατέχω) serre la main : tenir ferme, retenir, occuper. Les Grecs l'emploient pour un cheval ou une colère qu'on bride, pour un souffle qu'on garde, pour un pays qu'on occupe.
+*Ekhō*, c'est « avoir », « tenir ». Avec *kata* devant, (*katekhō* / κατέχω) dit davantage : tenir ferme, retenir, occuper. Les Grecs l'emploient pour une colère qu'on bride, pour des gens qu'on empêche de partir, pour un bien ou un pays qu'on possède.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] joue sur les deux verbes : « *comme n'ayant rien, et possédant tout* » (*2 Corinthiens* 6:10). « Avoir » est nié ; *katekhō*, le plus fort des deux, est affirmé.
 

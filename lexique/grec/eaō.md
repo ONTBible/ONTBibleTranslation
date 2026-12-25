@@ -10,7 +10,7 @@
 
 Des soldats coupent les cordes de la chaloupe « *et la* laissèrent *tomber* » (*Actes* 27:32). Le jour venu, on détache les ancres et on les laisse dans la mer (*Actes* 27:40). C'est (*eaō* / ἐάω) dans son geste le plus simple : ne plus retenir.
 
-De là, permettre. [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] disent aux gens de Lustra qu'**ʾĔlohīm**, dans les générations passées, « *a* laissé *tous les* **gōyim** *suivre leurs propres chemins* » (*Actes* 14:16).
+De là, permettre. [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Barnabas]] disent aux gens de [[Lustra]] qu'**ʾĔlohīm**, dans les générations passées, « *a* laissé *tous les* **gōyim** *suivre leurs propres chemins* » (*Actes* 14:16).
 
 ### Ne pas laisser
 

@@ -11,7 +11,7 @@
 
 La (*katanuxis* / κατάνυξις) est un engourdissement : l'attention tombe, on ne perçoit plus rien. Le nom vient pourtant d'un verbe qui veut dire « piquer ». Comment est-on passé de la piqûre à la torpeur ? Peut-être par l'idée du choc qui étourdit, peut-être par la ressemblance avec un verbe qui veut dire « somnoler ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « **ʾĔlohīm** *leur a donné une* **řūaḥ** *de* katanuxis, *des yeux pour ne pas voir* » (*Romains* 11:8). L'expression vient d'*Ésaïe* 29:10. L'hébreu y parle d'une **řūaḥ** de *tařdémāh*, un sommeil profond, que **YHWH** a versée sur eux.
+[[Shaʾul-de-Tarsos|Shāʾūl]] cite l'Écriture : « **ʾĔlohīm** *leur a donné une* **řūaḥ** *de* katanuxeōs, *des yeux pour ne pas voir* » (*Romains* 11:8). L'expression vient d'*Ésaïe* 29:10. L'hébreu y parle d'une **řūaḥ** de *tařdémāh*, un sommeil profond : **YHWH** l'a versée « *sur vous* », dit le verset.
 
 ## D'où nous le savons
 

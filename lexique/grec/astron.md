@@ -10,13 +10,13 @@
 
 ## Ce que le mot dit
 
-On lève les yeux, et il y en a partout. (*Astron* / ἄστρον) se dit surtout au pluriel, *ta astra* : les étoiles ensemble, le ciel étoilé. Son voisin *astēr* nomme plutôt une étoile à la fois.
+(*Astron* / ἄστρον) se dit surtout au pluriel, *ta astra* : les étoiles ensemble, le ciel étoilé. Son voisin *astēr* nomme plutôt une étoile à la fois.
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours pour (*kōkhāv* / כּוֹכָב | *astron* / ἄστρον), l'étoile : 20 emplois comparés sur 23.
 
-C'est ainsi que l'on compte les enfants d'[[ʾAvraham|ʾAvřāhām]], nés d'un seul homme, « *comme les* astra *du* **shāmayim** *par la multitude* » (*Hébreux* 11:12). L'image vient de la promesse de *Genèse* 22:17.
+Les descendants d'[[ʾAvraham|ʾAvřāhām]], nés d'un seul homme, sont « *comme les* astra *du* **shāmayim** *par la multitude* » (*Hébreux* 11:12). L'image vient de la promesse de *Genèse* 22:17.
 
-Pour des marins, les étoiles sont un repère. Dans la tempête, « *ni soleil ni* astrōn *ne paraissaient depuis plusieurs jours* », et l'espoir s'en va (*Actes* 27:20).
+Pour des marins, les étoiles sont un repère. Dans la tempête, « *ni soleil ni* astrōn *ne paraissaient pendant plusieurs jours* », et l'espoir s'en va (*Actes* 27:20).
 
 Au singulier, le mot désigne une étoile remarquable, ou son image. [[Stefanos]] cite les **nəvīʾīm** : « l'astron de l'**ʾĕlohīm** *Raifan* », une figure fabriquée pour se prosterner devant elle (*Actes* 7:43).
 

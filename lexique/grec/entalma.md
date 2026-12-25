@@ -8,7 +8,7 @@
 
 « *Ne prends pas, ne goûte pas, ne touche pas* » (*Colossiens* 2:21) : voilà le genre de consigne que la lettre aux Colossiens range parmi « *les* entalmata *et les enseignements des hommes* » (*Colossiens* 2:22). Un (*entalma* / ἔνταλμα) est ce qui a été ordonné. Un dictionnaire le donne simplement pour l'équivalent d'*entolē*, le mot courant pour un commandement.
 
-Une chose frappe pourtant : ses trois emplois sont au pluriel, et chaque fois ==ces ordres viennent des hommes==. Deux d'entre eux citent [[Yeshaʿyahu|Yəshaʿyāhū]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche à des *Pəřūshīm* et à des scribes de rendre un culte vide, « *enseignant pour enseignements des* entalmata *d'hommes* » (*Matthieu* 15:9 ; de même *Marc* 7:7).
+Une chose frappe pourtant : ses trois emplois sont au pluriel, et chaque fois ==ces ordres viennent des hommes==. Deux d'entre eux citent [[Yeshaʿyahu|Yəshaʿyāhū]]. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche à des [[Farisaioi|Pəřūshīm]] et à des scribes de rendre un culte vide, « *enseignant pour enseignements des* entalmata *d'hommes* » (*Matthieu* 15:9 ; de même *Marc* 7:7).
 
 L'hébreu de ce passage parle d'une crainte de **YHWH** qui n'est plus qu'une *mitswāh* d'hommes, un commandement « appris » (*Ésaïe* 29:13). *Mitswāh* est aussi le mot des commandements d'**ʾĔlohīm** : la différence tient à celui qui ordonne.
 

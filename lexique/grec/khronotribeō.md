@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-User le temps comme on use une semelle, en frottant : (*khronotribeō* / χρονοτριβέω) joint *khronos*, « le temps », et *tribō*, « frotter ». C'est traîner, laisser les jours filer. Les Grecs le disent aussi d'une guerre qu'on fait durer.
+Passer du temps quelque part, au risque de le perdre : (*khronotribeō* / χρονοτριβέω) joint *khronos*, « le temps », et *tribō*, « frotter ». C'est traîner, laisser les jours filer. Les Grecs le disent aussi d'une guerre qu'on fait durer.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] longe la côte en bateau. Il a décidé de passer devant [[Efesos]] sans s'arrêter, « *pour ne pas avoir à* khronotribēsai *en* [[Asia]] » (*Actes* 20:16). La raison suit : il se hâte, il veut être à [[Yerushalayim|Yəřūshālayim]], si possible, pour le jour de la Pentecôte.
 

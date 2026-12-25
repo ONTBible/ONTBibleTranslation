@@ -20,7 +20,7 @@ Un chef dispose ses troupes : celles-ci devant, celles-là derrière, chacune so
 
 Enfant, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] rentre à [[Natsrat|Nātsəřath]] avec ses parents, « *et il leur était* hupotassomenos » (*Luc* 2:51). Plus tard, soixante-douze envoyés reviennent tout joyeux : même les *daimonia* « *nous* hupotassetai *en ton* **shém** » (*Luc* 10:17).
 
-La lettre aux Éphésiens l'écrit dans les deux sens : « hupotassomenoi *les uns aux autres* » (*Éphésiens* 5:21).
+La lettre aux Éphésiens l'écrit d'abord pour tous : « hupotassomenoi *les uns aux autres* » (*Éphésiens* 5:21). Elle compare ensuite les femmes devant leurs maris au **qāhāl**, qui « hupotassetai *à l'Oint* » (*Éphésiens* 5:24).
 
 ### Tout sous ses pieds
 

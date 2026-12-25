@@ -12,7 +12,7 @@ Quelque chose doit venir, et l'on guette. Le grec avait déjà un verbe pour att
 
 Six des huit emplois sont dans les lettres de [[Shaʾul-de-Tarsos|Shāʾūl]]. Il y attend une espérance, l'Oint, le jour où ce qui est caché se découvrira. Et il n'attend pas seul : « *l'attente impatiente de la création* apekdekhetai *la révélation des fils* d'**ʾĔlohīm** » (*Romains* 8:19).
 
-L'ardeur ne chasse pas la durée. Quelques lignes plus loin, il écrit : « *si nous espérons ce que nous ne voyons pas,* nous l'apekdekhometha *avec* hupomonē » (*Romains* 8:25). L'*hupomonē* est l'endurance de celui qui tient sous le poids.
+Quelques lignes plus loin, l'attente dure : « *si nous espérons ce que nous ne voyons pas, nous* l'apekdekhometha *avec* hupomonē » (*Romains* 8:25). L'*hupomonē* est l'endurance.
 
 Une seule fois, l'attente est du côté d'**ʾĔlohīm**. Aux jours de [[Noaḥ]], pendant qu'on préparait l'arche, c'est sa patience qui attendait (*1 Pierre* 3:20).
 

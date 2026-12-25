@@ -10,11 +10,11 @@
 
 ### Une terre, un cheval, un homme
 
-Un cheval a son (*aretē* / ἀρετή). Une terre qui produit bien a la sienne, et des pieds rapides aussi. Le mot dit ==l'excellence de quelque chose dans ce qu'il est==. Chez l'homme, ce fut d'abord la valeur au combat, puis, chez les philosophes, la qualité morale. Notre mot « vertu » n'a gardé que cette fin de l'histoire.
+Un cheval a son (*aretē* / ἀρετή). Une terre qui produit bien a la sienne, et des pieds rapides aussi. Le mot dit ==l'excellence de quelque chose dans ce qu'il est==. Chez l'homme, ce fut surtout la bravoure, puis, chez les philosophes, la qualité morale. C'est ce dernier sens que rend notre mot « vertu ».
 
 ### Ce qu'on proclame
 
-Au pluriel, les Grecs parlaient des *aretai* des dieux : leurs hauts faits. « *Afin que vous annonciez les* aretai *de celui qui vous a appelés des ténèbres à son étonnante lumière* » (*1 Pierre* 2:9). La phrase rappelle *Ésaïe* 43:21, où **YHWH** parle d'un peuple qu'il a formé pour lui et qui racontera sa *təhillāh*, sa louange. Le mot de la Septante, la traduction grecque de la Bible hébraïque, y est justement *aretai*.
+Au pluriel, les Grecs parlaient des *aretai* des dieux : leurs hauts faits. La première lettre de [[Kefaʾ|Kéfāʾ]] dit à ceux qu'elle appelle un peuple : « *afin que vous annonciez les* aretai *de celui qui vous a appelés des ténèbres à son étonnante lumière* » (*1 Pierre* 2:9). La phrase rappelle *Ésaïe* 43:21, où **YHWH** parle d'un peuple qu'il a formé pour lui et qui racontera sa *təhillāh*, sa louange. Le mot de la Septante, la traduction grecque de la Bible hébraïque, y est justement *aretai*.
 
 Appliqué aux hommes, il entre dans une chaîne : « *fournissez dans votre confiance l'*aretē, *et dans l'*aretē *la connaissance* » (*2 Pierre* 1:5).
 

@@ -13,7 +13,7 @@
 
 Un esclave est affranchi. Ce qu'il reçoit, c'est l'(*eleutheria* / ἐλευθερία), la liberté. Le mot sert aux Grecs pour une personne, et aussi pour l'acte même qui la libère. Il peut glisser vers la licence, quand on fait ce qu'on veut sans se retenir.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] garde l'image de la maison et de ses esclaves. De faux frères se sont glissés dans le groupe, écrit-il, « *pour espionner* l'eleutheria *que nous avons dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *afin de nous réduire en esclavage* » (*Galates* 2:4).
+[[Shaʾul-de-Tarsos|Shāʾūl]] garde l'image de l'esclavage. De faux frères se sont glissés dans le groupe, écrit-il, « *pour espionner notre* eleutheria*, que nous avons dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *afin de nous réduire en esclavage* » (*Galates* 2:4).
 
 ### Libre pour servir
 

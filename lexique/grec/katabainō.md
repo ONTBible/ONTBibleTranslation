@@ -10,13 +10,13 @@
 
 « *Un homme* descendait *de* [[Yerushalayim|Yəřūshālayim]] *à* [[Yeriḥo|Yəřīḥō]] » (*Luc* 10:30). La ville est en hauteur, donc on en descend. Le verbe est (*katabainō* / καταβαίνω) : *kata*, « vers le bas », et *bainō*, « aller ».
 
-Les Grecs aussi descendaient d'Athènes à son port, de l'intérieur des terres à la mer. On descend encore de cheval, d'un étage, d'une barque. [[Kefaʾ|Kéfāʾ]] le fait : « descendant *de la barque*, [[Kefaʾ|Kéfāʾ]] *marcha sur les eaux* » (*Matthieu* 14:29). La pluie descend sur la maison bâtie sur la pierre (*Matthieu* 7:25).
+Les Grecs aussi descendaient d'[[Athenai|Athēnai]] à son port, de l'intérieur des terres à la mer. On descend encore de cheval, d'un étage, d'une barque. [[Kefaʾ|Kéfāʾ]] le fait : « descendant *de la barque*, [[Kefaʾ|Kéfāʾ]] *marcha sur les eaux* » (*Matthieu* 14:29). La pluie descend sur la maison bâtie sur la pierre (*Matthieu* 7:25).
 
 ### Descendre dans un autre pays
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie presque toujours pour (*yāřad* / יָרַד | *katabainō* / καταβαίνω), « descendre » : 211 fois sur 227.
 
-Dans ces récits, on descend en [[Mitsrayim|Mitsřayim]]. [[ʾAvraham|ʾAvřām]] le fait un jour de famine (*Genèse* 12:10). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le fait à son tour : « *il* descendit *en* [[Mitsrayim|Mitsřayim]], *et il y mourut* » (*Actes* 7:15).
+Dans ces récits, on descend en [[Mitsrayim|Mitsřayim]]. [[ʾAvraham|ʾAvřām]] le fait un jour de famine (*Genèse* 12:10). [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] le fait à son tour : « *il* descendit *en* [[Mitsrayim|Mitsřayim]], *et il mourut, lui et nos pères* » (*Actes* 7:15).
 
 ### Quand **YHWH** descend
 

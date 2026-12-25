@@ -24,7 +24,7 @@ Au moins dix des 38 emplois sont liés à un repas. [[Yeshuaʿ-de-Natsrat|Yésh�
 
 Plusieurs lettres de [[Shaʾul-de-Tarsos|Shāʾūl]] commencent par là : « *D'abord*, eukharistō *à mon* **ʾĔlohīm** *par* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint pour vous tous* » (*Romains* 1:8). D'ordinaire, on remercie **ʾĔlohīm**. Mais il remercie aussi des amis qui ont risqué leur cou pour lui (*Romains* 16:4).
 
-Un homme peut remercier de travers. Dans une parabole, l'un des *Pəřūshīm* prie : « *je te* eukharistō *de ne pas être comme le reste des hommes* » (*Luc* 18:11).
+Dans une parabole, l'un des [[Farisaioi|Pəřūshīm]] prie : « *je te* eukharistō *de ne pas être comme le reste des hommes* » (*Luc* 18:11).
 
 ## D'où nous le savons
 

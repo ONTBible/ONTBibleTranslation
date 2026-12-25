@@ -12,7 +12,7 @@ C'est une plante, puis un fil, puis tout ce qu'on fait avec ce fil. Le (*linon* 
 
 ### La mèche qui fume
 
-Dans une lampe, le *linon* est la mèche. *Matthieu* cite *Ésaïe* 42:3 : « *il ne brisera pas un roseau froissé, et il n'éteindra pas un* linon *qui fume* » (*Matthieu* 12:20). L'hébreu d'*Ésaïe* a (*pishtāh* / פִּשְׁתָּה | *linon* / λίνον), le lin lui aussi, et une mèche « faible ». Dans la Septante, la traduction grecque de la Bible hébraïque, *linon* rend toujours ce mot ou sa forme sœur *pèshèth*, sept fois en tout.
+Dans une lampe, le *linon* est la mèche. *Matthieu* cite *Ésaïe* 42:3 : « *il ne brisera pas un roseau froissé, et il n'éteindra pas un* linon *qui fume* » (*Matthieu* 12:20). L'hébreu d'*Ésaïe* a (*pishtāh* / פִּשְׁתָּה | *linon* / λίνον), le lin lui aussi. Dans la Septante, la traduction grecque de la Bible hébraïque, *linon* rend toujours ce mot ou sa forme sœur *pèshèth*, sept fois en tout.
 
 ### L'habit
 
