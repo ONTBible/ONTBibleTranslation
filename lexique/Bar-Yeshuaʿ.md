@@ -41,4 +41,6 @@ Deux versets plus loin, il s'appelle (*Elumas* / Ἐλύμας). Le texte dit qu
 G919 · Βαριησοῦς
 G1681 · Ἐλύμας
 
+Langue : araméen
+
 Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.

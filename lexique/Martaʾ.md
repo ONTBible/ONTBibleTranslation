@@ -62,4 +62,6 @@ Ses frères et sœurs : [[Miryam-de-Beit-Anyah|Miřyām]] et [[ʾElʿazar-de-Bei
 — · מָרְתָא
 G3136 · Μάρθα
 
+Langue : araméen
+
 L'hébreu donné ici est le nom qui se tient derrière.

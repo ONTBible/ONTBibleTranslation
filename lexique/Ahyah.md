@@ -35,4 +35,6 @@ Son frère : [[ʾOhyah]].
 
 — · ההיה
 
+Langue : araméen
+
 C'est la graphie de Qumrân, que porte aussi la fiche de Hahyah : *Ahyah* est la forme des manichéens, dans une autre écriture. Le nom ne paraît dans aucun livre du texte hébreu : il n'a pas de numéro.

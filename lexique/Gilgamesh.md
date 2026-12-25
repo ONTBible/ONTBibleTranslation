@@ -40,4 +40,6 @@ Ce que son **shém** touche : les **gibbořīm** et les **nəfīlīm** de *Bə-�
 
 — · גלגמיש
 
+Langue : araméen
+
 Le nom est mésopotamien, écrit en lettres araméennes à Qumrân, sans voyelles. Un fragment finit par un *shin*, l'autre par un *samekh* (גלגמיס, 4Q530). Il ne paraît dans aucun livre du texte hébreu : il n'a pas de numéro.

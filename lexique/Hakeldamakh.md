@@ -40,3 +40,5 @@ L'homme : [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]]. La vallée 
 — · חֲקֵל דְּמָא
 
 G184 · Ἁκελδαμάχ
+
+Langue : araméen

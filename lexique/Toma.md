@@ -47,6 +47,8 @@ Tōmāʾ
 G2381 · Θωμᾶς
 G1324 · Δίδυμος
 
+Langue : araméen
+
 Le nom ne nous vient que du grec des *Bəsōřōth*, Θωμᾶς, qui transcrit un mot araméen — et *Jean* le traduit aussitôt en grec, Δίδυμος. ==Aucun numéro hébreu ne peut lui être attribué==, et la voyelle exacte de l'araméen ne peut pas être donnée sans l'inventer.
 
 Racine : 8380 · *təʾōm*, le jumeau, que le texte hébreu porte quatre fois : deux en *Genèse* (25:24 ; 38:27), deux dans le *Cantique*, pour les petits jumeaux d'une gazelle.

@@ -41,4 +41,6 @@ Son **ʾīsh** : [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]].
 — · שַׁפִּירָא
 G4551 · Σάπφιρα
 
+Langue : araméen
+
 L'hébreu donné ici est le nom qui se tient derrière.

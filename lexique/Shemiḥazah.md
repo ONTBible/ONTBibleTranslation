@@ -48,4 +48,6 @@ Qui prononce sur lui : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]], par la 
 
 — · שמיחזה
 
+Langue : araméen
+
 Le nom est araméen. Il se lit sur les fragments de Qumrân, sans voyelles (4Q203). Il ne paraît dans aucun livre du texte hébreu : il n'a donc pas de numéro.

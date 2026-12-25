@@ -39,4 +39,6 @@ Celui qui juge : [[Pilatos]]. Le lieu où l'on va ensuite : [[Golgotha]].
 
 G1042 · Γαββαθα
 
+Langue : araméen
+
 La forme araméenne est donnée sans ses voyelles.

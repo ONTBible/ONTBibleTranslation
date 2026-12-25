@@ -45,4 +45,6 @@ Les *Actes* lui donnent deux noms. (*Tabitha* / Ταβιθά) garde les sons ara
 G5000 · Ταβιθά
 G1393 · Δορκάς
 
+Langue : araméen
+
 L'hébreu donné ici est le nom qui se tient derrière.

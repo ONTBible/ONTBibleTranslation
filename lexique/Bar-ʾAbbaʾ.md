@@ -51,4 +51,6 @@ En *Matthieu* 27:16-17, certains manuscrits lui donnent un autre nom devant celu
 G912 · Βαραββᾶς
 G2424 · Ἰησοῦς
 
+Langue : araméen
+
 Les lettres hébraïques données ici écrivent le nom araméen qui se tient derrière.

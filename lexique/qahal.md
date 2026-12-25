@@ -71,5 +71,5 @@ qahal · Qahal · ha-qahal · qehal · bi-qhal · qehalim · yom ha-qahal · kol
 
 6951 + 6950 · קָהָל
 
-Nature : mot
+Nature : mot et verbe
 Thème : royauté et guerre
