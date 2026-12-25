@@ -12,9 +12,9 @@
 
 « *Un homme planta un* ampelōn*, l'entoura d'une clôture, creusa une cuve et bâtit une tour* » (*Marc* 12:1). L'(*ampelōn* / ἀμπελών) est la vigne comme terrain : le lieu planté, et non le cep, qui se dit *ampelos*. En français, « vigne » dit les deux.
 
-Il faut clôturer, creuser, bâtir. Celui qui a pris cette peine compte sur la récolte. [[Shaʾul-de-Tarsos|Shāʾūl]] s'appuie là-dessus : « *Qui plante un* ampelōn *et n'en mange pas le fruit ?* » (*1 Corinthiens* 9:7).
+Il faut clôturer, creuser, bâtir. Celui qui a pris cette peine compte sur la récolte. [[Shaʾul-de-Tarsos|Shāʾūl]] s'appuie là-dessus : « *Qui plante un* ampelōn *et n'en mange pas le fruit ?* » (*1 Corinthiens* 9:7).
 
-### Le kèrèm
+### Le kèřèm
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, le mot répond à un seul hébreu : (*kèřèm* / כֶּרֶם | *ampelōn* / ἀμπελών), 66 fois sur 66 emplois comparés.
 

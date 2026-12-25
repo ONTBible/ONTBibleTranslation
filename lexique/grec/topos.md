@@ -24,9 +24,9 @@ Or le **māqōm** vient de **qūm**, se tenir debout. [[Yaʿaqov-fils-de-Yitsḥ
 
 ### Donner une place
 
-Le mot sert aussi à dire ==la place qu'on laisse à quelque chose==. « *Que le soleil ne se couche pas sur votre colère, et ne donnez pas de* topos *au* diabolos » (*mēde didote topon tō diabolō* / μηδὲ δίδοτε τόπον τῷ διαβόλῳ), *Éphésiens* 4:26-27 : la colère gardée jusqu'à la nuit ouvre une prise. Et [[ʿÉsāw]], dit *Hébreux* 12:17, « *ne trouva pas de* topos *pour la* metanoia, *bien qu'il l'ait cherchée avec larmes* ».
+Le mot sert aussi à dire ==la place qu'on laisse à quelque chose==. « *Que le soleil ne se couche pas sur votre colère, et ne donnez pas de* topos *au* diabolos » (*mēde didote topon tō diabolō* / μηδὲ δίδοτε τόπον τῷ διαβόλῳ), *Éphésiens* 4:26-27 : la colère gardée jusqu'à la nuit ouvre une prise. Et [[ʿEsaw|ʿÉsāw]], dit *Hébreux* 12:17, « *ne trouva pas de* topos *pour la* metanoia, *bien qu'il l'ait cherchée avec larmes* ».
 
-L'hébreu emploie son **māqōm** de la même façon, pour l'hospitalité. Le serviteur d'[[ʾAvřāhām]] demande à [[Řivqāh]] : « *y a-t-il dans la maison de ton père un* **māqōm** *pour nous, pour la nuit ?* » (*hă-yésh béth ʾāvīkh māqōm lānū lā-līn* / הֲיֵשׁ בֵּית אָבִיךְ מָקוֹם לָנוּ לָלִין), *Genèse* 24:23. Elle répond qu'il y a « *aussi un* **māqōm** *pour la nuit* », verset 25. ==Avoir un **māqōm** pour quelqu'un, c'est lui faire place== — et donner un *topos* au *diabolos*, c'est le même geste, tourné vers l'autre côté.
+L'hébreu emploie son **māqōm** de la même façon, pour l'hospitalité. Le serviteur d'[[ʾAvraham|ʾAvřāhām]] demande à [[Rivqah|Řivqāh]] : « *y a-t-il dans la maison de ton père un* **māqōm** *pour nous, pour la nuit ?* » (*hă-yésh béth ʾāvīkh māqōm lānū lā-līn* / הֲיֵשׁ בֵּית אָבִיךְ מָקוֹם לָנוּ לָלִין), *Genèse* 24:23. Elle répond qu'il y a « *aussi un* **māqōm** *pour la nuit* », verset 25. ==Avoir un **māqōm** pour quelqu'un, c'est lui faire place== — et donner un *topos* au *diabolos*, c'est le même geste, tourné vers l'autre côté.
 
 ## D'où nous le savons
 

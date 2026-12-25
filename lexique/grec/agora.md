@@ -16,11 +16,11 @@ Dans une cité grecque, l'*agora* est la place où tout se passe à découvert. 
 
 ### Les places des villages
 
-Chez *Mařqūs* et *Mattithyāhū*, l'*agora* devient une scène de village. Des enfants y sont assis et se reprochent les uns aux autres d'avoir joué de la flûte sans que personne danse, *Matthieu* 11:16-17. Des ouvriers y attendent, désœuvrés, qu'on les embauche, *Matthieu* 20:3. Les scribes aiment qu'on les y salue, *Marc* 12:38. Et ceux qui en reviennent ne mangent pas sans s'être lavés, *Marc* 7:4 : l'*agora* est le lieu où tout le monde se mêle.
+Chez *Mařqūs* et *Mattithyāhū*, l'*agora* devient une scène de village. Des enfants y sont assis et crient aux autres qu'ils ont joué de la flûte et que personne n'a dansé, *Matthieu* 11:16-17. Des ouvriers y attendent, désœuvrés, qu'on les embauche, *Matthieu* 20:3. Les scribes aiment qu'on les y salue, *Marc* 12:38. Et ceux qui en reviennent ne mangent pas sans s'être lavés, *Marc* 7:4 : l'*agora* est le lieu où tout le monde se mêle.
 
 ### Ce que l'hébreu avait à la place
 
-La Septante n'a presque pas employé le mot. On ne le trouve en face de l'hébreu que sept fois. Cinq fois sur les *ʿizvōnīm* (עִזְבוֹנִים) d'*Ézéchiel* 27, les marchandises que [[Tařshīsh]] et les autres apportent à [[Tsoř]]. Deux fois sur le *shūq* (שׁוּק), la rue, quand « *les portes sur la rue se ferment* » (*wə-suggəřū dəlāthayim ba-shūq* / וְסֻגְּרוּ דְלָתַיִם בַּשּׁוּק), *Ecclésiaste* 12:4.
+La Septante n'a presque pas employé le mot. On ne le trouve en face de l'hébreu que sept fois. Cinq fois sur les *ʿizvōnīm* (עִזְבוֹנִים) d'*Ézéchiel* 27, les marchandises que [[Tarshish|Tařshīsh]] et les autres apportent à [[Tsor|Tsoř]]. Deux fois sur le *shūq* (שׁוּק), la rue, quand « *les portes sur la rue se ferment* » (*wə-suggəřū dəlāthayim ba-shūq* / וְסֻגְּרוּ דְלָתַיִם בַּשּׁוּק), *Ecclésiaste* 12:4.
 
 Ce que l'*agora* faisait, la ville hébraïque le faisait ailleurs : ==à la porte==. C'est au *shaʿař* (שַׁעַר) que [[Boʿaz]] monte et s'assied, qu'il arrête l'homme qui a le droit de racheter, et qu'il prend dix anciens de la ville pour témoins, *Ruth* 4:1-2. C'est « *à la porte de son* **māqōm** » que des parents conduisent le fils rebelle devant les anciens (*wə-ʾèl shaʿař məqomō* / וְאֶל שַׁעַר מְקֹמוֹ), *Deutéronome* 21:19.
 

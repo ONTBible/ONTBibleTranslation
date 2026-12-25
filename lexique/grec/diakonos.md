@@ -24,7 +24,7 @@ Puis le mot devient une charge. Une lettre salue une communauté « *avec ses* 
 
 ### Celui qui se tient auprès
 
-L'hébreu a un mot pour ce geste : *məshāřéth* (מְשָׁרֵת), celui qui sert quelqu'un en se tenant auprès de lui. « [[Moshèh]] *se leva avec* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], *son* məshāřéth » (*məshāřəthō* / מְשָׁרְתוֹ), *Exode* 24:13. Quand [[Moshèh]] revient au camp, « *son* məshāřéth, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *fils de Nūn, un* naʿař, *ne quittait pas la tente* », *Exode* 33:11. Et [[ʾĔlīshāʿ]] laisse ses bœufs, part derrière [[ʾÉliyyāhū]] « *et le servait* » (*wa-yəshāřəthéhū* / וַיְשָׁרְתֵהוּ), *1 Rois* 19:21.
+L'hébreu a un mot pour ce geste : *məshāřéth* (מְשָׁרֵת), celui qui sert quelqu'un en se tenant auprès de lui. « [[Mosheh|Moshèh]] *se leva avec* [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], *son* məshāřéth » (*məshāřəthō* / מְשָׁרְתוֹ), *Exode* 24:13. Quand [[Mosheh|Moshèh]] revient au camp, « *son* məshāřéth, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] *fils de Nūn, un* naʿař, *ne quittait pas la tente* », *Exode* 33:11. Et [[ʾElishaʿ|ʾĔlīshāʿ]] laisse ses bœufs, part derrière [[ʾEliyyahu|ʾÉliyyāhū]] « *et le servait* » (*wa-yəshāřəthéhū* / וַיְשָׁרְתֵהוּ), *1 Rois* 19:21.
 
 La Septante rend le plus souvent ce verbe, *shāřath*, par *leitourgeō*. C'est le mot du service des **kohănīm** dans le sanctuaire, et elle l'écrit aussi pour ʾĔlīshāʿ derrière ʾÉliyyāhū. ==L'hébreu n'avait qu'un verbe pour servir un homme et pour servir au sanctuaire==, et la Septante, sur ce point, le suit.
 

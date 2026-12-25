@@ -4,14 +4,14 @@
 
 *os-TRA-ki-nos* — on appuie sur *TRA*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
 ## Ce que le mot dit
 
 De l'argile passée au four donne une jarre, un pot. Ce qui est fait ainsi est (*ostrakinos* / ὀστράκινος), « de terre cuite ». Le mot vient d'*ostrakon*, le pot de terre, ou le tesson qui en reste.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] parle d'une lumière qui a brillé dans les **lév**, et il ajoute : « *Nous avons ce trésor dans des vases* ostrakinois, *afin que la puissance débordante soit* d'**ʾĔlohīm** *et non de nous* » (*2 Corinthiens* 4:7).
+[[Shaʾul-de-Tarsos|Shāʾūl]] parle d'une lumière qui a brillé « *dans nos* **lév** », et il ajoute : « *Nous avons ce trésor dans des vases* ostrakinois, *afin que la puissance débordante soit* d'**ʾĔlohīm** *et non de nous* » (*2 Corinthiens* 4:7).
 
 La seconde lettre à [[Timoteos|Timotheos]] visite une grande maison. Il y a des vases d'or et d'argent, « *mais aussi de bois et* ostrakina, *les uns pour l'honneur, les autres pour le déshonneur* » (*2 Timothée* 2:20).
 

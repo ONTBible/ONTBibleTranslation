@@ -4,14 +4,14 @@
 
 *pa-ra-KOU-o* — on appuie sur *KOU*.
 
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *ou* : comme dans « loup ».
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *ou* : comme dans « loup ».
 
 ## Ce que le mot dit
 
 Une parole passe, qui n'était pas pour vous, et vous l'attrapez. Ou bien elle était pour vous, et vous la laissez passer. Le verbe (*parakouō* / παρακούω), « entendre à côté », couvre les deux : surprendre une conversation, entendre de travers, ne pas tenir compte.
 
-Dans *Matthieu*, le sens est clair. Un frère a manqué la cible ; on lui parle seul à seul, puis à deux ou trois. « *S'il les* parakousē*, dis-le au* **qāhāl** » (*Matthieu* 18:17). Il a bien entendu, et il n'en fait rien.
+Dans *Matthieu*, le sens est clair. Un frère a manqué la cible ; on lui parle seul à seul, puis avec un ou deux autres. « *S'il les* parakousē*, dis-le au* **qāhāl** » (*Matthieu* 18:17). Il a bien entendu, et il n'en fait rien.
 
 Dans *Marc*, les deux lectures tiennent. On annonce à [[Yaʾir-chef-de-synagogue|Yāʾīř]] que sa fille est morte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], « parakousas *la parole qui se disait* », lui répond : « *N'aie pas peur, fais seulement confiance* » (*Marc* 5:36). ==Il a surpris ces mots, ou il a passé outre.==
 

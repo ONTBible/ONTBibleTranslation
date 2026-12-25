@@ -26,7 +26,7 @@ La scène la plus parlante est de l'autre côté du lac. On vient voir l'homme q
 
 L'hébreu n'a pas de verbe pour dire qu'un homme est « sous l'action » de quelqu'un. Il raconte. « *La* **Řūaḥ** *de* **YHWH** *s'était retirée de* [[Shaʾul-fils-de-Qish|Shāʾūl]]*, et une* **řūaḥ** řāʿāh *venue de* **YHWH** *le terrifiait* » (*ū-viʿăthattū řūaḥ řāʿāh mé-ʾéth YHWH* / וּבִעֲתַתּוּ רוּחַ רָעָה מֵאֵת יְהוָה), *1 Samuel* 16:14. L'hébreu nomme ==une řūaḥ, ce qu'elle fait, et d'où elle vient== ; il ne fait pas de l'homme un état.
 
-Et quand [[Dāwid]] joue de la lyre, la suite est dite avec les lettres mêmes de **řūaḥ** : « [[Shaʾul-fils-de-Qish|Shāʾūl]] *respirait au large* » (*wə-řāwaḥ lə-Shāʾūl* / וְרָוַח לְשָׁאוּל), et la **řūaḥ** *hā-řāʿāh* se retirait de lui, *1 Samuel* 16:23. Le verbe *řāwaḥ*, avoir de l'espace, porte les consonnes de **řūaḥ**. ==La délivrance s'y dit comme un souffle rendu.==
+Et quand [[Dawid|Dāwid]] joue de la lyre, la suite est dite avec les lettres mêmes de **řūaḥ** : « [[Shaʾul-fils-de-Qish|Shāʾūl]] *respirait au large* » (*wə-řāwaḥ lə-Shāʾūl* / וְרָוַח לְשָׁאוּל), et la **řūaḥ** *hā-řāʿāh* se retirait de lui, *1 Samuel* 16:23. Le verbe *řāwaḥ*, avoir de l'espace, porte les consonnes de **řūaḥ**. ==La délivrance s'y dit comme un souffle rendu.==
 
 ### Un mot grec pour quatre mots hébreux
 
@@ -35,7 +35,7 @@ Le nom voisin, *daimonion*, est celui que la Septante met sur plusieurs réalit�
 ## D'où nous le savons
 
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. Le verbe y paraît treize fois : sept chez *Matthieu*, quatre chez *Marc*, un chez *Luc*, un chez *Jean*.
-- ==La Septante==, la traduction grecque ancienne : [Deutéronome 32:17](https://ebible.org/grcbrent/DEU32.htm), [Ésaïe 13:21](https://ebible.org/grcbrent/ISA13.htm), [Ésaïe 34:14](https://ebible.org/grcbrent/ISA34.htm), [Psaumes 96:5](https://ebible.org/grcbrent/PSA095.htm), qui y est le psaume 95, et [Psaumes 106:37](https://ebible.org/grcbrent/PSA105.htm), qui y est le psaume 105.
+- ==La Septante==, la traduction grecque ancienne : [*Deutéronome* 32:17](https://ebible.org/grcbrent/DEU32.htm), [*Ésaïe* 13:21](https://ebible.org/grcbrent/ISA13.htm), [*Ésaïe* 34:14](https://ebible.org/grcbrent/ISA34.htm), [*Psaumes* 96:5](https://ebible.org/grcbrent/PSA095.htm), qui y est le psaume 95, et [*Psaumes* 106:37](https://ebible.org/grcbrent/PSA105.htm), qui y est le psaume 105.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B4%CE%B1%CE%AF%CE%BC%CF%89%CE%BD), 1940, aux entrées δαίμων et [δαιμονίζομαι](https://lsj.gr/wiki/%CE%B4%CE%B1%CE%B9%CE%BC%CE%BF%CE%BD%CE%AF%CE%B6%CE%BF%CE%BC%CE%B1%CE%B9) : les sens du mot chez les Grecs, et le rattachement à *daiomai*.
 
 ## Formes

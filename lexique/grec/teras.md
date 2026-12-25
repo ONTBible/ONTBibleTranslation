@@ -18,7 +18,7 @@ La *Bəřīth Ḥădāshāh* ne l'emploie ==jamais seul== : aux seize endroits o
 
 ### Ce que la Septante a mis sous le mōféth
 
-La Septante rend le plus souvent *mōféth* par *teras*, et *ʾōth*, le signe, presque toujours par *sēmeion*. La paire grecque rend donc une paire hébraïque : « *je multiplierai mes* ʾothōth *et mes* mōfəthīm *au pays de* [[Mitsřayim]] » (*wə-hiřbéthī ʾèth ʾothothay wə-ʾèth mōfəthay bə-ʾèřèts Mitsřāyim* / וְהִרְבֵּיתִי אֶת אֹתֹתַי וְאֶת מוֹפְתַי בְּאֶרֶץ מִצְרָיִם), *Exode* 7:3.
+La Septante rend le plus souvent *mōféth* par *teras*, et *ʾōth*, le signe, presque toujours par *sēmeion*. La paire grecque rend donc une paire hébraïque : « *je multiplierai mes* ʾothōth *et mes* mōfəthīm *au pays de* [[Mitsrayim|Mitsřayim]] » (*wə-hiřbéthī ʾèth ʾothothay wə-ʾèth mōfəthay bə-ʾèřèts Mitsřāyim* / וְהִרְבֵּיתִי אֶת אֹתֹתַי וְאֶת מוֹפְתַי בְּאֶרֶץ מִצְרָיִם), *Exode* 7:3.
 
 Mais un *mōféth* (מוֹפֵת) n'a pas toujours quelque chose de prodigieux. [[Yeshaʿyahu|Yəshaʿyāhū]] marche nu et pieds nus trois ans, « *signe et* mōféth *sur Mitsřayim et sur Kūsh* » (*ʾōth ū-mōféth ʿal Mitsřayim wə-ʿal kūsh* / אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּוּשׁ), *Ésaïe* 20:3. [[Yeḥezqeʾl|Yəḥèzqéʾl]] emballe ses affaires comme un exilé, et dit : « *je suis votre* mōféth *; comme j'ai fait, ainsi il leur sera fait* » (*ʾănī mōfèthkhèm ka-ʾăshèř ʿāsīthī kén yéʿāsèh lāhèm* / אֲנִי מוֹפֶתְכֶם כַּאֲשֶׁר עָשִׂיתִי כֵּן יֵעָשֶׂה לָהֶם), *Ézéchiel* 12:11. ==Un homme peut être un *mōféth* : il montre d'avance ce qui va arriver.==
 
@@ -28,7 +28,7 @@ L'hébreu dit aussi qu'un *mōféth* ne prouve rien par lui-même. Un **nāvīʾ
 
 *Marc* garde cette prudence : de faux **nəvīʾīm** « *donneront des signes et des prodiges pour égarer* » (*dōsousin sēmeia kai terata pros to apoplanan* / δώσουσιν σημεῖα καὶ τέρατα πρὸς τὸ ἀποπλανᾶν), *Marc* 13:22.
 
-Le *teras* et le *mōféth* se recouvrent en [[Mitsřayim]], où les *mōfəthīm* sont des prodiges. Ils se séparent chez les **nəvīʾīm** : un homme qui marche pieds nus y est un *mōféth*, par ==ce qu'il annonce==.
+Le *teras* et le *mōféth* se recouvrent en [[Mitsrayim|Mitsřayim]], où les *mōfəthīm* sont des prodiges. Ils se séparent chez les **nəvīʾīm** : un homme qui marche pieds nus y est un *mōféth*, par ==ce qu'il annonce==.
 
 ## D'où nous le savons
 

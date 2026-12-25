@@ -14,11 +14,11 @@ La faute probable est de fermer ce *ō* en *ô*, comme dans « faux », ou de 
 
 Un port de la côte, des hommes qui déchargent un navire : ils portent des amphores sur l'épaule. Le grec dit (*ferō* / φέρω), porter, apporter, supporter. Le verbe est l'un des plus simples de la langue.
 
-Au passif, il change de visage. *Feromai*, c'est ==être emporté==, et le grec l'emploie pour un navire que le vent pousse sans qu'on puisse le diriger. Dans une tempête, l'équipage renonce à tenir tête au vent : « *nous nous laissâmes emporter* », *eferometha* (Actes 27:15). Deux versets plus loin, les marins ont abaissé les agrès, et ainsi « *ils étaient emportés* », *eferonto* (Actes 27:17).
+Au passif, il change de visage. *Feromai*, c'est ==être emporté==, et le grec l'emploie pour un navire que le vent pousse sans qu'on puisse le diriger. Dans une tempête, l'équipage renonce à tenir tête au vent : « *nous nous laissâmes emporter* », *eferometha* (*Actes* 27:15). Deux versets plus loin, les marins ont abaissé les agrès, et ainsi « *ils étaient emportés* », *eferonto* (*Actes* 27:17).
 
 ### Le même verbe pour la parole des nəvīʾīm
 
-Une lettre dit comment une parole de **nāvīʾ** est venue : « *ce n'est pas par une volonté d'homme qu'une* profēteia *a été apportée, mais, emportés par la* **Řūaḥ ha-Qodèsh**, *des hommes ont parlé* » (2 Pierre 1:21). Le grec emploie deux fois le même verbe : *ēnekhthē*, elle fut apportée, et *feromenoi*, emportés.
+Une lettre dit comment une parole de **nāvīʾ** est venue : « *ce n'est pas par une volonté d'homme qu'une* profēteia *a été apportée, mais, emportés par la* **Řūaḥ ha-Qodèsh**, *des hommes ont parlé* » (*2 Pierre* 1:21). Le grec emploie deux fois le même verbe : *ēnekhthē*, elle fut apportée, et *feromenoi*, emportés.
 
 Une partie des manuscrits écrit « *de saints hommes de* theos » ; le verbe, lui, est partout le même. C'est celui du navire que le vent emporte. ==Ceux qui parlent ne tiennent pas la barre== : ils sont pris par un souffle et menés là où il va. Le mot ne dit pas qu'ils dorment ou qu'ils s'effacent ; il dit qui pousse.
 
@@ -28,7 +28,7 @@ Sept fois sur dix, quand la Septante écrit *ferō*, le mot hébreu est (*bōʾ*
 
 ### La řūaḥ qui soulève
 
-L'hébreu connaît l'image de 2 Pierre, et c'est *nāsāʾ* qui la porte. [[Yeḥezqeʾl|Yəḥèzqéʾl]] raconte : « *wa-tissāʾénī řūaḥ* », « *et une* **řūaḥ** *me souleva* » (Ézéchiel 3:12), et encore « *wə-řūaḥ nəsāʾathnī* » deux versets plus loin. Le grec y écrit un autre verbe, *analambanō*, « reprendre, enlever ».
+L'hébreu connaît l'image de 2 Pierre, et c'est *nāsāʾ* qui la porte. [[Yeḥezqeʾl|Yəḥèzqéʾl]] raconte : « *wa-tissāʾénī řūaḥ* », « *et une* **řūaḥ** *me souleva* » (*Ézéchiel* 3:12), et encore « *wə-řūaḥ nəsāʾathnī* » deux versets plus loin. Le grec y écrit un autre verbe, *analambanō*, « reprendre, enlever ».
 
 La lettre et le **nāvīʾ** ne disent donc pas la même chose avec les mêmes mots. Mais ils disent la même scène : ==un homme qui ne se déplace pas de lui-même==, et un souffle qui le prend.
 

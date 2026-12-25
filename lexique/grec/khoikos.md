@@ -28,7 +28,7 @@ Et le grec ne la garde pas toujours. Ailleurs, la Septante traduit *ʿāfāř* t
 
 ### La poussière qui ne se compte pas
 
-En hébreu, l'*ʿāfāř* dit aussi ce qu'on ne peut pas compter : « *je poserai ta semence comme la poussière de* l'**ʾèřèts** » (*ka-ʿăfař hā-ʾāřèts* / כַּעֲפַר הָאָרֶץ), *Genèse* 13:16. Le grec, lui, dit « le sable ». Et c'est le mot de celui qui ose parler à **YHWH** : « *et moi, je suis poussière et cendre* » (*wə-ʾānokhī ʿāfāř wā-ʾéfèř* / וְאָנֹכִי עָפָר וָאֵפֶר), dit [[ʾAvřāhām]], *Genèse* 18:27.
+En hébreu, l'*ʿāfāř* dit aussi ce qu'on ne peut pas compter : « *je poserai ta semence comme la poussière de* l'**ʾèřèts** » (*ka-ʿăfař hā-ʾāřèts* / כַּעֲפַר הָאָרֶץ), *Genèse* 13:16. Le grec, lui, dit « le sable ». Et c'est le mot de celui qui ose parler à **YHWH** : « *et moi, je suis poussière et cendre* » (*wə-ʾānokhī ʿāfāř wā-ʾéfèř* / וְאָנֹכִי עָפָר וָאֵפֶר), dit [[ʾAvraham|ʾAvřāhām]], *Genèse* 18:27.
 
 ==Le même mot dit la fragilité et la multitude.== Le grec *khoikos* ne dit que la matière dont on est fait.
 

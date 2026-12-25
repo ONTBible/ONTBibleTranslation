@@ -8,7 +8,7 @@
 
 ### Allumer
 
-« *On ne* kaiousin *pas une lampe et on ne la pose pas sous le boisseau* » (*Matthieu* 5:15). Le verbe (*kaiō* / καίω), c'est mettre le feu à quelque chose, et c'est aussi brûler. Une lampe qu'on vient d'allumer et une lampe qui brûle ont le même verbe : « *Que vos reins soient ceints, et vos lampes* kaiomenoi » (*Luc* 12:35).
+« *On ne* kaiousin *pas une lampe pour la poser sous le boisseau* » (*Matthieu* 5:15). Le verbe (*kaiō* / καίω), c'est mettre le feu à quelque chose, et c'est aussi brûler. Une lampe qu'on vient d'allumer et une lampe qui brûle ont le même verbe : « *Que vos reins soient ceints, et vos lampes* kaiomenoi » (*Luc* 12:35).
 
 ### Consumer
 
@@ -22,7 +22,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 7 emplois compa
 
 ### Dedans
 
-Deux disciples se disent l'un à l'autre : « *Notre* **lév** *n'était-il pas* kaiomenē *en nous, quand il nous parlait sur la route ?* » (*Luc* 24:32).
+Deux disciples se disent l'un à l'autre : « *Notre* **lév** *n'était-il pas* kaiomenē *en nous, quand il nous parlait sur la route ?* » (*Luc* 24:32).
 
 ## D'où nous le savons
 

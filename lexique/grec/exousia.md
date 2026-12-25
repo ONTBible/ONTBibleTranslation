@@ -18,7 +18,7 @@ C'est le sens premier du mot. *Exousia* sort d'*exesti* (ἔξεστι), « il 
 
 ### Donnée par quelqu'un
 
-Dans la *Bəřīth Ḥădāshāh*, l'*exousia* est souvent dite ==donnée==. « *Toute* exousia *m'a été donnée* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur la montagne de [[Gālīl]] (*edothē moi pasa exousia* / ἐδόθη μοι πᾶσα ἐξουσία), *Matthieu* 28:18. À ceux qui l'ont reçu, il « *a donné l'*exousia *de devenir enfants d'**ʾĔlohīm*** » (*edōken autois exousian* / ἔδωκεν αὐτοῖς ἐξουσίαν), *Jean* 1:12. Même l'adversaire, au désert, parle ainsi de l'*exousia* des royaumes : « *elle m'a été remise, et je la donne à qui je veux* », *Luc* 4:6.
+Dans la *Bəřīth Ḥădāshāh*, l'*exousia* est souvent dite ==donnée==. « *Toute* exousia *m'a été donnée* », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sur la montagne de [[Galil|Gālīl]] (*edothē moi pasa exousia* / ἐδόθη μοι πᾶσα ἐξουσία), *Matthieu* 28:18. À ceux qui l'ont reçu, il « *a donné l'*exousia *de devenir enfants d'**ʾĔlohīm*** » (*edōken autois exousian* / ἔδωκεν αὐτοῖς ἐξουσίαν), *Jean* 1:12. Même l'adversaire, au désert, parle ainsi de l'*exousia* des royaumes : « *elle m'a été remise, et je la donne à qui je veux* », *Luc* 4:6.
 
 Un verset sépare le mot de son voisin : « *il leur donna* dunamis *et* exousia » (*dunamin kai exousian* / δύναμιν καὶ ἐξουσίαν), *Luc* 9:1. La *dunamis* est la force qui accomplit ; l'*exousia*, le mandat qui autorise. On peut tenir le second sans que la première se montre à chaque instant.
 
@@ -30,7 +30,7 @@ La Septante met deux mots grecs sur ce seul mot hébreu : *arkhē* en *Genèse* 
 
 ### Un domaine, et non une faculté
 
-L'hébreu ne met pas la chose au même endroit. Quand [[Ḥizqiyyāhū]] ouvre ses trésors aux envoyés de [[Bāvèl]], il ne leur cache rien « *dans sa maison et dans toute sa* mèmshālāh » (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2 Rois* 20:13. Et le psaume de la sortie de [[Mitsřayim]] le dit d'un peuple : « [[Yisřāʾél]], *ses* mèmshālōth » (*Yisřāʾél mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Psaumes* 114:2.
+L'hébreu ne met pas la chose au même endroit. Quand [[Ḥizqiyyahu|Ḥizqiyyāhū]] ouvre ses trésors aux envoyés de [[Bavel|Bāvèl]], il ne leur cache rien « *dans sa maison et dans toute sa* mèmshālāh » (*ū-və-khol mèmshaltō* / וּבְכָל מֶמְשַׁלְתּוֹ), *2 Rois* 20:13. Et le psaume de la sortie de [[Mitsrayim|Mitsřayim]] le dit d'un peuple : « [[Yisraʾel|Yisřāʾél]], *ses* mèmshālōth » (*Yisřāʾél mamshəlōthāw* / יִשְׂרָאֵל מַמְשְׁלוֹתָיו), *Psaumes* 114:2.
 
 Le mot hébreu désigne ==ce sur quoi l'autorité s'étend== : une maison, un territoire, un peuple. Le grec *exousia* désigne d'abord ==ce que porte celui qui l'exerce==. En passant de l'un à l'autre, le lecteur grec a reçu une faculté là où l'hébreu montrait une étendue. Un dernier verset, où la Septante écrit aussi *exousia*, en dit la borne : « *nul n'a de* shiltōn *sur le jour de la mort* » (*wə-ʾén shiltōn bə-yōm ha-māwèth* / וְאֵין שִׁלְטוֹן בְּיוֹם הַמָּוֶת), *Ecclésiaste* 8:8.
 

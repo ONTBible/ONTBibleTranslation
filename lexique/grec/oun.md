@@ -26,7 +26,7 @@ Le grec aime nommer le lien entre deux phrases : *gar*, « car », *oun*, « 
 
 Quand la Septante écrit *oun*, l'hébreu porte, plus d'une fois sur deux, le simple *wə-*, « et », la lettre qui se colle au mot suivant. L'hébreu met les phrases bout à bout, et c'est l'ordre du récit qui dit le lien. ==Le grec ajoute une flèche là où l'hébreu posait une pierre à côté de l'autre.==
 
-Parfois, *oun* rend *nāʾ* (נָא), la petite particule qui attache une demande à celui qui la fait, ici et maintenant. [[ʾAvřām]] dit à [[Sarai|Sāřay]] en approchant de [[Mitsřayim]] : « *dis donc : tu es ma sœur* » (*ʾimřī nāʾ ʾăḥothī ʾātt* / אִמְרִי נָא אֲחֹתִי אָתְּ), *Genèse* 12:13. Le grec écrit *eipon oun*. ==Le nāʾ engage celui qui parle ; le oun relie la phrase à ce qui précède.== Le même « donc » français couvre les deux gestes, qui ne sont pas le même.
+Parfois, *oun* rend *nāʾ* (נָא), la petite particule qui attache une demande à celui qui la fait, ici et maintenant. [[ʾAvram|ʾAvřām]] dit à [[Sarai|Sāřay]] en approchant de [[Mitsrayim|Mitsřayim]] : « *dis donc : tu es ma sœur* » (*ʾimřī nāʾ ʾăḥothī ʾātt* / אִמְרִי נָא אֲחֹתִי אָתְּ), *Genèse* 12:13. Le grec écrit *eipon oun*. ==Le nāʾ engage celui qui parle ; le oun relie la phrase à ce qui précède.== Le même « donc » français couvre les deux gestes, qui ne sont pas le même.
 
 ## D'où nous le savons
 

@@ -4,13 +4,13 @@
 
 *a-nas-PA-o* — on appuie sur *PA*.
 
-- *s* : toujours celui de « sac ».
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 
 Un bœuf est tombé dans un puits. Il faut l'en sortir, et vite. (*anaspaō* / ἀνασπάω), c'est tirer vers le haut : *ana*, « en haut », et *spaō*, « tirer ». Les Grecs le disent d'un panier qu'on remonte, d'un bateau qu'on hisse à terre, de l'eau qu'on puise, et même des sourcils qu'on relève pour prendre un air grave.
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de guérir un homme un jour de *shabbāth*. Il demande : « *Lequel de vous, si son fils ou son bœuf tombe dans un puits, ne le tirera pas aussitôt de là, le jour du* *shabbāth* *?* » (*Luc* 14:5). Le geste demande de la force. C'est bien un travail, et chacun le ferait.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de guérir un homme un jour de *shabbāth*. Il demande : « *Lequel de vous, si son fils ou son bœuf tombe dans un puits, ne le tirera pas aussitôt de là, le jour du* shabbāth *?* » (*Luc* 14:5). Le geste demande de la force. C'est bien un travail, et chacun le ferait.
 
 L'autre emploi est dans une vision. [[Kefaʾ|Kéfāʾ]] a vu descendre une grande toile pleine d'animaux. Trois fois la voix lui parle, « *et tout fut de nouveau tiré vers les* **shāmayim** » (*Actes* 11:10). Quand le narrateur raconte lui-même la scène, il dit seulement que l'objet « *fut enlevé* » (*Actes* 10:16, avec un autre verbe). Dans la bouche de [[Kefaʾ|Kéfāʾ]], on sent la traction.
 

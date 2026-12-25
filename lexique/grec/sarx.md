@@ -26,7 +26,7 @@ Le grec avait donc deux mots là où l'hébreu n'en a qu'un. Le **bāsāř** est
 
 « *Tout* **bāsāř** *est de l'herbe* » (*kol ha-bāsāř ḥātsīř* / כָּל הַבָּשָׂר חָצִיר), crie une voix chez [[Yeshaʿyahu|Yəshaʿyāhū]], et deux versets plus loin : « *et le* **Dāvāř** *de notre* **ʾĔlohīm** *se tient debout* **lə-ʿōlām** » (*ū-dəvař ʾĔlohénū yāqūm lə-ʿōlām* / וּדְבַר אֱלֹהֵינוּ יָקוּם לְעוֹלָם), *Ésaïe* 40:6 et 40:8. Rien n'y dit que le **bāsāř** soit mauvais ; il est fragile, et il passe.
 
-Ailleurs, le même livre oppose le **bāsāř** à autre chose que lui : « *leurs chevaux sont* **bāsāř**, *et non* **řūaḥ** » (*wə-sūséhèm bāsāř wə-loʾ řūaḥ* / וְסוּסֵיהֶם בָּשָׂר וְלֹא רוּחַ), *Ésaïe* 31:3. Le même verset venait de dire : « [[Mitsřayim]] *est* **ʾādām**, *et non* **ʾÉl** ». ==Ce qu'on met en face du **bāsāř**, ce n'est pas une âme logée dedans : c'est ce qui est du côté d'**ʾÉl**.==
+Ailleurs, le même livre oppose le **bāsāř** à autre chose que lui : « *leurs chevaux sont* **bāsāř**, *et non* **řūaḥ** » (*wə-sūséhèm bāsāř wə-loʾ řūaḥ* / וְסוּסֵיהֶם בָּשָׂר וְלֹא רוּחַ), *Ésaïe* 31:3. Le même verset venait de dire : « [[Mitsrayim|Mitsřayim]] *est* **ʾādām**, *et non* **ʾÉl** ». ==Ce qu'on met en face du **bāsāř**, ce n'est pas une âme logée dedans : c'est ce qui est du côté d'**ʾÉl**.==
 
 ### Ce que la sarx de Shāʾūl porte
 

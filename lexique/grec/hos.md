@@ -20,7 +20,7 @@ Le Nouveau Testament l'emploie 1 412 fois : c'est l'un des mots les plus fréque
 
 En face de *hos*, dans la Septante, on trouve *ʾăshèř* (אֲשֶׁר) 2 602 fois sur 3 058 : ==85 %==. Or *ʾăshèř* ne se décline pas. Il ne dit ni genre, ni nombre, ni rôle : il dit seulement que ce qui suit ==se rattache== à ce qui précède. C'est un lien, non un pronom.
 
-Pour dire le rôle, l'hébreu place un petit pronom plus loin dans la phrase. Au troisième jour, la terre produit « *l'arbre qui fait du fruit selon son espèce,* ʾăshèř *sa semence est en lui* » (*ʾăshèř zařʿō vō* / אֲשֶׁר זַרְעוֹ בוֹ), Genèse 1:11. Mot à mot : « lien — sa semence — en lui ». C'est le *bō*, « en lui », qui dit ce que le grec mettrait dans la forme du relatif.
+Pour dire le rôle, l'hébreu place un petit pronom plus loin dans la phrase. Au troisième jour, la terre produit « *l'arbre qui fait du fruit selon son espèce,* ʾăshèř *sa semence est en lui* » (*ʾăshèř zařʿō vō* / אֲשֶׁר זַרְעוֹ בוֹ), *Genèse* 1:11. Mot à mot : « lien — sa semence — en lui ». C'est le *bō*, « en lui », qui dit ce que le grec mettrait dans la forme du relatif.
 
 ### Le grec garde les deux
 
@@ -28,7 +28,7 @@ La Septante a traduit ce verset mot à mot : « *hou to sperma autou en autō*�
 
 ### Hous, et les deux mots qu'il peut porter
 
-Au moment de quitter les siens, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur dit qu'il ne leur appartient pas de connaître « *les* khronous *ou les* kairous *que le père a fixés* » (*khronous ē kairous hous ho patēr etheto* / χρόνους ἢ καιροὺς οὓς ὁ πατὴρ ἔθετο), Actes 1:7.
+Au moment de quitter les siens, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leur dit qu'il ne leur appartient pas de connaître « *les* khronous *ou les* kairous *que le père a fixés* » (*khronous ē kairous hous ho patēr etheto* / χρόνους ἢ καιροὺς οὓς ὁ πατὴρ ἔθετο), *Actes* 1:7.
 
 *Hous* est masculin pluriel, et les deux noms sont masculins. La forme permet donc de rattacher le relatif ==aux deux mots== : les *khronoi* comme les *kairoi* auraient été fixés par le père. Elle permettrait aussi de ne le rattacher qu'au plus proche, les *kairoi*. La grammaire n'écarte aucune des deux lectures. C'est précisément ce que la déclinaison grecque laisse voir, et ce qu'un *ʾăshèř* aurait laissé sans marque.
 

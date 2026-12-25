@@ -14,7 +14,7 @@ Les deux *i* sont brefs, comme dans « lit ». La faute probable est de taire 
 
 ### Des mains qui tiennent jusqu'au soir
 
-Le mot hébreu qu'il rend le plus souvent est l'**ʾĕmūnāh** (*ʾĕmūnāh* / אֱמוּנָה | *pistis* / πίστις), et sa première scène n'a rien d'une opinion. Au désert, [[ʿĂmāléq]] attaque ; [[Moshèh]] tient les mains levées, et elles deviennent lourdes. On glisse une pierre sous lui, [[ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] soutiennent ses mains, « *et ses mains furent **ʾĕmūnāh** jusqu'au coucher du soleil* » (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exode* 17:12.
+Le mot hébreu qu'il rend le plus souvent est l'**ʾĕmūnāh** (*ʾĕmūnāh* / אֱמוּנָה | *pistis* / πίστις), et sa première scène n'a rien d'une opinion. Au désert, [[ʿAmaleq|ʿĂmāléq]] attaque ; [[Mosheh|Moshèh]] tient les mains levées, et elles deviennent lourdes. On glisse une pierre sous lui, [[ʾAharon|ʾAhăřon]] et [[Ḥur-de-Yehudah|Ḥūř]] soutiennent ses mains, « *et ses mains furent **ʾĕmūnāh** jusqu'au coucher du soleil* » (*wa-yəhī yādāw ʾĕmūnāh ʿad boʾ ha-shāmèsh* / וַיְהִי יָדָיו אֱמוּנָה עַד בֹּא הַשָּׁמֶשׁ), *Exode* 17:12.
 
 ==L'ʾĕmūnāh est d'abord une fermeté==, et celle-ci est portée à trois. Dans ce verset pourtant, la Septante ne met pas *pistis* : elle écrit que ses mains étaient *estērigmenai*, ==affermies==.
 
@@ -33,7 +33,7 @@ Trois lectures se tiennent donc sur le même verset : ==la fermeté du tsaddīq 
 ## D'où nous le savons
 
 - ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. *Pistis* y paraît plus de deux cent quarante fois. *Romains* 1:17.
-- ==La Septante==, la traduction grecque ancienne : [Exode 17:12](https://ebible.org/grcbrent/EXO17.htm), [Deutéronome 27:15](https://ebible.org/grcbrent/DEU27.htm), [Ésaïe 7:9](https://ebible.org/grcbrent/ISA07.htm), [Habacuc 2:4](https://ebible.org/grcbrent/HAB02.htm). L'alignement hébreu-grec est celui du projet MACULA. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
+- ==La Septante==, la traduction grecque ancienne : [*Exode* 17:12](https://ebible.org/grcbrent/EXO17.htm), [*Deutéronome* 27:15](https://ebible.org/grcbrent/DEU27.htm), [*Ésaïe* 7:9](https://ebible.org/grcbrent/ISA07.htm), [*Habacuc* 2:4](https://ebible.org/grcbrent/HAB02.htm). L'alignement hébreu-grec est celui du projet MACULA. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%80%CE%AF%CF%83%CF%84%CE%B9%CF%82), 1940, à l'entrée πίστις : la confiance, la bonne foi, la garantie, la preuve chez les maîtres de rhétorique.
 
 ## Formes

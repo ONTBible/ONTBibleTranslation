@@ -22,17 +22,17 @@ Le mot dit qu'une chose a été envoyée, et par qui. ==Il ne dit rien de celui 
 
 ### Le verbe a traversé, le nom presque pas
 
-Le verbe hébreu de l'envoi est *shālaḥ*. Les traducteurs grecs le rendent d'ordinaire par *apostellō* (454 fois sur 678 emplois comparés) ou par *exapostellō*, « envoyer dehors » (161 fois). C'est le verbe d'Ésaïe 6:8 : « *qui enverrai-je ?* » (*ʾèth mī ʾèshlaḥ* / אֶת מִי אֶשְׁלַח), et la réponse, « *envoie-moi* » (*shəlāḥénī* / שְׁלָחֵנִי).
+Le verbe hébreu de l'envoi est *shālaḥ*. Les traducteurs grecs le rendent d'ordinaire par *apostellō* (454 fois sur 678 emplois comparés) ou par *exapostellō*, « envoyer dehors » (161 fois). C'est le verbe d'*Ésaïe* 6:8 : « *qui enverrai-je ?* » (*ʾèth mī ʾèshlaḥ* / אֶת מִי אֶשְׁלַח), et la réponse, « *envoie-moi* » (*shəlāḥénī* / שְׁלָחֵנִי).
 
-Le nom, lui, est ==presque absent de la Septante==. Les dictionnaires en signalent un seul emploi, en 1 Rois 14:6, dans un passage qui manque à beaucoup d'éditions. [[ʾĂḥiyyāh]] y dit en hébreu : « *je suis envoyé vers toi avec une chose dure* » (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). L'hébreu a un participe, *shālūaḥ*, « envoyé » ; le grec en a fait un nom.
+Le nom, lui, est ==presque absent de la Septante==. Les dictionnaires en signalent un seul emploi, en *1 Rois* 14:6, dans un passage qui manque à beaucoup d'éditions. [[ʾAḥiyyah|ʾĂḥiyyāh]] y dit en hébreu : « *je suis envoyé vers toi avec une chose dure* » (*wə-ʾānokhī shālūaḥ ʾélayikh qāshāh* / וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשָׁה). L'hébreu a un participe, *shālūaḥ*, « envoyé » ; le grec en a fait un nom.
 
 Le nom **shālīaḥ** n'est pas dans la Bible hébraïque. On le lit chez les sages. Celui qui prie pour l'assemblée est son **shālīaḥ** ; s'il se trompe, c'est mauvais signe pour ceux qui l'envoient, car « *l'envoyé d'un homme est comme lui-même* » (*Mishnah*, *Berakhot* 5:5). C'est de lui que l'*apostolos* des Lettres est le plus proche (*shālīaḥ* / שָׁלִיחַ | *apostolos* / ἀπόστολος).
 
 ### Un envoyé se mesure à celui qui l'envoie
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] donne au mot sa définition dans une phrase : « *ni un* apostolos *plus grand que celui qui l'a envoyé* » (*oude apostolos meizōn tou pempsantos auton* / οὐδὲ ἀπόστολος μείζων τοῦ πέμψαντος αὐτόν), Jean 13:16. ==L'envoyé n'a pas de mesure propre.== Ce qu'il porte, il le tient de celui qui l'a fait partir.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] donne au mot sa définition dans une phrase : « *ni un* apostolos *plus grand que celui qui l'a envoyé* » (*oude apostolos meizōn tou pempsantos auton* / οὐδὲ ἀπόστολος μείζων τοῦ πέμψαντος αὐτόν), *Jean* 13:16. ==L'envoyé n'a pas de mesure propre.== Ce qu'il porte, il le tient de celui qui l'a fait partir.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le mot pour des délégations. Des frères qui accompagnent une collecte sont « *les envoyés des communautés* » (*apostoloi ekklēsiōn* / ἀπόστολοι ἐκκλησιῶν), 2 Corinthiens 8:23. Épaphroditos est « *votre envoyé* » (*humōn de apostolon* / ὑμῶν δὲ ἀπόστολον), celui qu'une communauté lui a dépêché, Philippiens 2:25. ==Le mot dit par qui l'on est envoyé.==
+[[Shaʾul-de-Tarsos|Shāʾūl]] emploie le mot pour des délégations. Des frères qui accompagnent une collecte sont « *les envoyés des communautés* » (*apostoloi ekklēsiōn* / ἀπόστολοι ἐκκλησιῶν), *2 Corinthiens* 8:23. Épaphroditos est « *votre envoyé* » (*humōn de apostolon* / ὑμῶν δὲ ἀπόστολον), celui qu'une communauté lui a dépêché, *Philippiens* 2:25. ==Le mot dit par qui l'on est envoyé.==
 
 Le français « apôtre » vient de ce mot, par le latin d'Église. Il a pris d'abord le sens d'un titre : l'un des Douze. Le grec disait encore la mission. C'est pourquoi l'ONT n'écrit pas « apôtre », et rend la chose par **shālīaḥ**.
 

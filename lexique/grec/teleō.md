@@ -12,7 +12,7 @@ La faute probable est de lire ce *ai* comme le français lit « -ai », un «�
 
 ### Mener jusqu'au telos
 
-Le *telos* est le bout d'une chose : sa fin, son but, ce à quoi elle tendait. *Teleō*, c'est ==mener jusqu'au telos== — achever un ouvrage, accomplir une parole, et aussi acquitter ce qu'on doit. À [[Kefar-Naḥum|Kəfař-Naḥūm]], on demande à [[Kéfāʾ]] : « *votre maître ne* telei *pas les deux drachmes ?* », c'est-à-dire ne les paie pas, *Matthieu* 17:24. Et l'on « *s'acquitte* » de l'impôt, *Romains* 13:6.
+Le *telos* est le bout d'une chose : sa fin, son but, ce à quoi elle tendait. *Teleō*, c'est ==mener jusqu'au telos== — achever un ouvrage, accomplir une parole, et aussi acquitter ce qu'on doit. À [[Kefar-Naḥum|Kəfař-Naḥūm]], on demande à [[Kefaʾ|Kéfāʾ]] : « *votre maître ne* telei *pas les deux drachmes ?* », c'est-à-dire ne les paie pas, *Matthieu* 17:24. Et l'on « *s'acquitte* » de l'impôt, *Romains* 13:6.
 
 ### Un seul mot sur la croix
 
@@ -22,7 +22,7 @@ Le *telos* est le bout d'une chose : sa fin, son but, ce à quoi elle tendait. *
 
 ### Derrière le grec : kālāh
 
-Dans la Septante alignée sur l'hébreu, *teleō* n'a que six répondants, et quatre fois c'est **kālāh**. L'une d'elles dit d'un **dāvāř** ce que la scène de la croix dit de l'Écriture : [[Kōřèsh]] fait sa proclamation « *pour que s'accomplisse le **dāvāř** de **YHWH** par la bouche de Yiřməyāh* » (*li-khlōth dəvař YHWH mi-pī Yiřməyāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Esdras* 1:1. ==Un dāvāř a un terme==, et il l'atteint.
+Dans la Septante alignée sur l'hébreu, *teleō* n'a que six répondants, et quatre fois c'est **kālāh**. L'une d'elles dit d'un **dāvāř** ce que la scène de la croix dit de l'Écriture : [[Koresh|Kōřèsh]] fait sa proclamation « *pour que s'accomplisse le **dāvāř** de **YHWH** par la bouche de Yiřməyāh* » (*li-khlōth dəvař YHWH mi-pī Yiřməyāh* / לִכְלוֹת דְּבַר יְהוָה מִפִּי יִרְמְיָה), *Esdras* 1:1. ==Un dāvāř a un terme==, et il l'atteint.
 
 Une autre est toute simple. [[Rut|Řūth]] rapporte la consigne de [[Boʿaz]], rester près de ses moissonneurs « *jusqu'à ce qu'ils aient* **kālāh** *toute ma moisson* » (*ʿad ʾim killū ʾéth kol ha-qātsīř* / עַד אִם כִּלּוּ אֵת כָּל הַקָּצִיר), *Ruth* 2:21. Et le plus grand emploi du verbe est au commencement : « *au septième jour,* **ʾĔlohīm** **kālāh** *son ouvrage* » (*wa-yəkhal ʾĔlohīm ba-yōm ha-shəvīʿī məlaʾkhtō* / וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ), *Genèse* 2:2. Là, la Septante met un composé, *sunteleō*.
 
@@ -35,7 +35,7 @@ Le **kālāh** hébreu dit pourtant deux choses que le grec sépare. Il dit l'ac
 ## D'où nous le savons
 
 - ==Le Nouveau Testament grec==, lu dans [l'édition de la SBL](https://sblgnt.com/) et dans l'édition byzantine de Robinson et Pierpont. Le mot y paraît 28 fois dans la première, 26 dans la seconde. L'Apocalypse en a huit.
-- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. *Teleō* y est aligné six fois, dont quatre sur **kālāh** : Ruth 2:21, Esdras 1:1, 9:1 et 10:17. **Kālāh**, lui, est comparé 89 fois : *sunteleō* 26 fois, *ekleipō* 18 fois. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
+- ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. *Teleō* y est aligné six fois, dont quatre sur **kālāh** : *Ruth* 2:21, *Esdras* 1:1, 9:1 et 10:17. **Kālāh**, lui, est comparé 89 fois : *sunteleō* 26 fois, *ekleipō* 18 fois. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CF%84%CE%B5%CE%BB%CE%AD%CF%89), 1940, à l'entrée τελέω. Ils donnent accomplir, mener à son terme, et aussi payer ce qu'on doit.
 
 ## Formes

@@ -18,23 +18,23 @@ La faute probable : *dèk-nou-mi*, avec le *ou* du latin d'école. C'est *DÉIK-
 
 Pour dire « montrer », l'hébreu passe le plus souvent par *řāʾāh*, voir. Il prend ce verbe et le met à la forme qui fait faire : *hèřʾāh*, ==faire voir== (hiphil). Celui qui montre ne désigne pas une chose ; il ==ouvre les yeux d'un autre==. Dans la Septante, trois *deiknumi* sur quatre traduisent ce *řāʾāh*.
 
-La première promesse à [[ʾAvřām]] est construite ainsi : « *va… vers la terre que je te ferai voir* » (*ʾèl hā-ʾāřèts ʾăshèř ʾařʾèkkā* / אֶל הָאָרֶץ אֲשֶׁר אַרְאֶךָּ), Genèse 12:1. La terre n'est pas nommée : elle sera ==vue==, quand **YHWH** l'aura fait voir. Le grec dit *hēn an soi deixō* ; et Stefanos, devant le Sanhedrin, cite le verset dans ce grec même, Actes 7:3.
+La première promesse à [[ʾAvram|ʾAvřām]] est construite ainsi : « *va… vers la terre que je te ferai voir* » (*ʾèl hā-ʾāřèts ʾăshèř ʾařʾèkkā* / אֶל הָאָרֶץ אֲשֶׁר אַרְאֶךָּ), *Genèse* 12:1. La terre n'est pas nommée : elle sera ==vue==, quand **YHWH** l'aura fait voir. Le grec dit *hēn an soi deixō* ; et Stefanos, devant le Sanhedrin, cite le verset dans ce grec même, *Actes* 7:3.
 
 ### Le modèle qu'on fait voir
 
-Le *mishkān* se bâtit sur un regard. « *Selon tout ce que je te fais voir, la* tavnīth *du* mishkān » (*kə-khol ʾăshèř ʾănī mařʾèh ʾōthəkhā ʾéth tavnīth ha-mishkān* / כְּכֹל אֲשֶׁר אֲנִי מַרְאֶה אוֹתְךָ אֵת תַּבְנִית הַמִּשְׁכָּן), Exode 25:9. Puis : « *regarde, et fais selon leur* tavnīth, *celle que tu es amené à voir sur la montagne* » (*ʾăshèř ʾattāh mořʾèh bā-hāř* / אֲשֶׁר אַתָּה מָרְאֶה בָּהָר), verset 40.
+Le *mishkān* se bâtit sur un regard. « *Selon tout ce que je te fais voir, la* tavnīth *du* mishkān » (*kə-khol ʾăshèř ʾănī mařʾèh ʾōthəkhā ʾéth tavnīth ha-mishkān* / כְּכֹל אֲשֶׁר אֲנִי מַרְאֶה אוֹתְךָ אֵת תַּבְנִית הַמִּשְׁכָּן), *Exode* 25:9. Puis : « *regarde, et fais selon leur* tavnīth, *celle que tu es amené à voir sur la montagne* » (*ʾăshèř ʾattāh mořʾèh bā-hāř* / אֲשֶׁר אַתָּה מָרְאֶה בָּהָר), verset 40.
 
-[[Moshèh]] ne reçoit pas un plan écrit. Il reçoit ==une vue==, et il bâtit d'après ce qu'il a vu. L'*ʾIggèřèth hā-ʿIvřīm* cite le verset avec le même verbe grec : *kata ton tupon ton deikhthenta soi en tō orei*, Hébreux 8:5.
+[[Mosheh|Moshèh]] ne reçoit pas un plan écrit. Il reçoit ==une vue==, et il bâtit d'après ce qu'il a vu. L'*ʾIggèřèth hā-ʿIvřīm* cite le verset avec le même verbe grec : *kata ton tupon ton deikhthenta soi en tō orei*, *Hébreux* 8:5.
 
 ### Le verbe de la torah
 
-La Septante met aussi *deiknumi* sur *yāřāh*, le verbe de la *tōřāh* et du **mōřèh**. À [[Māřāh]], « **YHWH** *lui fit voir un bois* » (*wa-yōřéhū YHWH ʿéts* / וַיּוֹרֵהוּ יְהוָה עֵץ), Exode 15:25. Et chez [[Mīkhāh]] : « *il nous montrera ses chemins* » (*wə-yōřénū mi-dəřākhāw* / וְיוֹרֵנוּ מִדְּרָכָיו), Michée 4:2. Le traducteur a donc gardé, pour le verbe, ==le geste de la main tendue==. C'est le nom, *tōřāh*, qu'il a rendu presque partout par *nomos*.
+La Septante met aussi *deiknumi* sur *yāřāh*, le verbe de la *tōřāh* et du **mōřèh**. À [[Marah|Māřāh]], « **YHWH** *lui fit voir un bois* » (*wa-yōřéhū YHWH ʿéts* / וַיּוֹרֵהוּ יְהוָה עֵץ), *Exode* 15:25. Et chez [[Mikhah|Mīkhāh]] : « *il nous montrera ses chemins* » (*wə-yōřénū mi-dəřākhāw* / וְיוֹרֵנוּ מִדְּרָכָיו), *Michée* 4:2. Le traducteur a donc gardé, pour le verbe, ==le geste de la main tendue==. C'est le nom, *tōřāh*, qu'il a rendu presque partout par *nomos*.
 
 ### Une vision est une chose montrée
 
-Le *Maḥăzéh Yōḥānān* s'ouvre sur ce verbe : il a été donné « *pour montrer à ses serviteurs ce qui doit arriver* » (*deixai tois doulois autou ha dei genesthai* / δεῖξαι τοῖς δούλοις αὐτοῦ ἃ δεῖ γενέσθαι), Apocalypse 1:1. Plus loin, le voyant est porté sur une haute montagne et l'on « *lui fait voir la ville* », 21:10 — comme [[Moshèh]] sur la sienne.
+Le *Maḥăzéh Yōḥānān* s'ouvre sur ce verbe : il a été donné « *pour montrer à ses serviteurs ce qui doit arriver* » (*deixai tois doulois autou ha dei genesthai* / δεῖξαι τοῖς δούλοις αὐτοῦ ἃ δεῖ γενέσθαι), *Apocalypse* 1:1. Plus loin, le voyant est porté sur une haute montagne et l'on « *lui fait voir la ville* », 21:10 — comme [[Mosheh|Moshèh]] sur la sienne.
 
-Et le dernier soir, Filippos demande : *deixon hēmin ton patera*, « *fais-nous voir le père* », Jean 14:8. ==Tout le verbe est dans la demande== : on ne demande pas une preuve, on demande à voir.
+Et le dernier soir, Filippos demande : *deixon hēmin ton patera*, « *fais-nous voir le père* », *Jean* 14:8. ==Tout le verbe est dans la demande== : on ne demande pas une preuve, on demande à voir.
 
 ## D'où nous le savons
 

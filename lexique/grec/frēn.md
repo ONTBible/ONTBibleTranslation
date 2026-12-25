@@ -18,7 +18,7 @@ Le grec a gardé ce lieu dans son vocabulaire de la pensée. Le français aussi,
 
 ### Le seul verset de la Bəřīth Ḥădāshāh
 
-Le mot ne paraît que dans un seul verset, deux fois dans la même phrase : « *frères, ne soyez pas des enfants par les* frenes*… soyez, par les* frenes*, des adultes* » (1 Corinthiens 14:20). Le grec écrit *fresin*, la forme du datif. L'adjectif *teleioi* dit ce qui est arrivé à son terme : des hommes faits.
+Le mot ne paraît que dans un seul verset, deux fois dans la même phrase : « *frères, ne soyez pas des enfants par les* frenes*… soyez, par les* frenes*, des adultes* » (*1 Corinthiens* 14:20). Le grec écrit *fresin*, la forme du datif. L'adjectif *teleioi* dit ce qui est arrivé à son terme : des hommes faits.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] parle là de la parole en langues et de la parole des **nəvīʾīm** dans l'assemblée. À son époque, le mot ne nomme plus guère l'organe : il dit la faculté de juger. Mais il en garde le nom, venu du corps.
 

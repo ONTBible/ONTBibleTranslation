@@ -4,13 +4,13 @@
 
 *PSÈ-fos* — on appuie sur *PSÈ*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
 Un petit caillou rond, usé, lisse : c'est la (*psēfos* / ψῆφος). Les Grecs s'en servaient pour compter et pour voter. Le mot a donc pris ces sens : le jeton, le calcul, le vote. Il désigne aussi la pierre d'une bague.
 
-Voici le vote. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte ce qu'il faisait aux disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à [[Yerushalayim|Yəřūshālayim]] : « *quand on les mettait à mort, j'apportai contre eux une* psēfos » (*Actes* 26:10). Il donnait sa voix pour leur mort. Le verset ne dit pas s'il votait dans un conseil ou s'il approuvait.
+Voici le vote. [[Shaʾul-de-Tarsos|Shāʾūl]] raconte ce qu'il faisait aux disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à [[Yerushalayim|Yəřūshālayim]] : « *quand on les mettait à mort, j'apportai contre eux une* psēfos » (*Actes* 26:10). Il était pour leur mort. Le verset ne dit pas s'il votait dans un conseil ou s'il approuvait.
 
 L'autre caillou est donné. « *Au vainqueur* […] *je donnerai une* psēfos *blanche, et sur la* psēfos *un nom nouveau écrit, que personne ne connaît sinon celui qui la reçoit* » (*Apocalypse* 2:17). On a proposé plusieurs explications de cette pierre blanche. Le texte n'en donne aucune : il dit sa couleur, et le nom qu'elle porte.
 

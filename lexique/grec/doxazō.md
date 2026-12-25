@@ -24,7 +24,7 @@ L'homme d'**ʾĔlohīm** venu chez ʿÉlī le dit avec son contraire : « *ceux
 
 ### Le visage de Moshèh
 
-Un autre verset montre jusqu'où le mot grec est allé. [[Moshèh]] descend du [[Sinai|Sīnay]] avec les deux tables, « *et* [[Moshèh]] *ne savait pas que la peau de son visage rayonnait* » (*ū-Moshèh loʾ yādaʿ kī qāřan ʿōř pānāw* / וּמֹשֶׁה לֹא יָדַע כִּי קָרַן עוֹר פָּנָיו), *Exode* 34:29. *Qāřan* est de la famille de *qèřèn*, la corne : on comprend que le visage ==jette des rayons==, comme des cornes de lumière.
+Un autre verset montre jusqu'où le mot grec est allé. [[Mosheh|Moshèh]] descend du [[Sinai|Sīnay]] avec les deux tables, « *et* [[Mosheh|Moshèh]] *ne savait pas que la peau de son visage rayonnait* » (*ū-Moshèh loʾ yādaʿ kī qāřan ʿōř pānāw* / וּמֹשֶׁה לֹא יָדַע כִּי קָרַן עוֹר פָּנָיו), *Exode* 34:29. *Qāřan* est de la famille de *qèřèn*, la corne : on comprend que le visage ==jette des rayons==, comme des cornes de lumière.
 
 La Septante écrit ici *dedoxastai* : la peau de son visage « est glorifiée ». Elle a fait entrer dans *doxazō* une lumière qu'on voit avec les yeux. Et [[Shaʾul-de-Tarsos|Shāʾūl]] relit ce verset avec le même verbe : *ou dedoxastai to dedoxasmenon*, *2 Corinthiens* 3:10.
 

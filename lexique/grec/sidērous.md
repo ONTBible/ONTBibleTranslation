@@ -4,15 +4,15 @@
 
 *si-dè-ROUS* — on appuie sur *ROUS*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *ou* : comme dans « loup ».
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *ou* : comme dans « loup ».
 
 ## Ce que le mot dit
 
 [[Kefaʾ|Kéfāʾ]] sort de prison derrière un **malʾākh**. Ils passent une garde, puis une autre, et arrivent à « *la porte* sidēran *qui mène à la ville* ». Elle s'ouvre toute seule (*Actes* 12:10). (*Sidērous* / σιδηροῦς) : de fer. En grec, un caractère peut l'être aussi, quand rien ne le fléchit.
 
-Les quatre autres emplois sont dans l'Apocalypse. Trois fois, c'est un bâton. Un fils naît, « *qui doit paître tous les* **gōyim** *avec un bâton* sidēra » (*Apocalypse* 12:5). L'image vient de *Psaumes* 2:9, où l'hébreu dit un bâton de *bařzèl*. Le verbe grec est celui du berger, et ce que tient ce berger est en fer. La dernière fois, il s'agit de cuirasses (*Apocalypse* 9:9).
+Les quatre autres emplois sont dans l'Apocalypse. Trois fois, c'est un bâton. Un fils naît, « *qui doit paître tous les* **gōyim** *avec un bâton* sidēra » (*Apocalypse* 12:5). L'image vient de *Psaumes* 2:9, où l'hébreu dit un bâton de *bařzèl*. Le verbe grec est celui du berger, et ce que tient ce berger est en fer. L'emploi qui reste parle de cuirasses (*Apocalypse* 9:9).
 
 La Septante, la traduction grecque de la Bible hébraïque, a *sidērous* 24 fois dans les passages comparés, toujours pour (*bařzèl* / בַּרְזֶל | *sidērous* / σιδηροῦς). L'hébreu dit « de fer » avec le nom du métal ; le grec a un adjectif.
 

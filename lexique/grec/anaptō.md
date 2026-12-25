@@ -12,7 +12,7 @@ Dans le Nouveau Testament, c'est toujours un feu. « *Je suis venu jeter un feu
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] pense à la langue, si petite dans le corps : « *voyez quel petit feu* anaptei *quelle grande forêt* » (*Jacques* 3:5).
 
-La Septante, la traduction grecque de la Bible hébraïque, l'emploie 6 fois sur 11 pour (*yātsath* / יָצַת | *anaptō* / ἀνάπτω), « allumer ». Chez les **nəvīʾīm**, ce feu prend aux murailles d'une ville (*Amos* 1:14), ou à une forêt entière (*Ézéchiel* 21:3).
+La Septante, la traduction grecque de la Bible hébraïque, l'emploie 6 fois sur 11 pour (*yātsath* / יָצַת | *anaptō* / ἀνάπτω), « allumer ». Chez les **nəvīʾīm**, ce feu prend aux murailles d'une ville (*Amos* 1:14), ou à une forêt entière (*Ézéchiel* 21:3 (20:47)).
 
 ## D'où nous le savons
 

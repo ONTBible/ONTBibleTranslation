@@ -22,19 +22,19 @@ Le français a gardé cette pente : chronologie, chronomètre, chronique. Tous c
 
 Quand la Septante, la vieille traduction grecque, écrit *khronos*, le mot hébreu qu'elle avait sous les yeux est une fois sur deux (*yōm* / יוֹם | *khronos* / χρόνος) — le jour, et surtout ==les jours==. Là où le grec dit « un temps », l'hébreu compte des jours.
 
-Or le jour hébreu n'est pas une case vide. Au commencement, « jour » est le nom que **ʾĔlohīm** donne à la lumière elle-même (Genèse 1:5). Et plus tard, un jour prend le nom de ce qui y est arrivé : *yōm Midyān*, le jour de la défaite de Midyān (Ésaïe 9:3 (9:4)) ; *yōm Yəřūshālayim*, le jour où la ville tomba (Psaumes 137:7). ==On le nomme par ce qui le remplit.==
+Or le jour hébreu n'est pas une case vide. Au commencement, « jour » est le nom que **ʾĔlohīm** donne à la lumière elle-même (*Genèse* 1:5). Et plus tard, un jour prend le nom de ce qui y est arrivé : *yōm Midyān*, le jour de la défaite de Midyān (*Ésaïe* 9:3 (9:4)) ; *yōm Yəřūshālayim*, le jour où la ville tomba (*Psaumes* 137:7). ==On le nomme par ce qui le remplit.==
 
-Le grec de la *Bəřīth Ḥădāshāh* garde quelque chose de cette manière. Quand il dit l'heure où tout bascule, il écrit *to plērōma tou khronou*, ==la plénitude du khronos== (Galates 4:4) : un temps qu'on remplit comme un vase, et non une ligne qu'on parcourt.
+Le grec de la *Bəřīth Ḥădāshāh* garde quelque chose de cette manière. Quand il dit l'heure où tout bascule, il écrit *to plērōma tou khronou*, ==la plénitude du khronos== (*Galates* 4:4) : un temps qu'on remplit comme un vase, et non une ligne qu'on parcourt.
 
 ### Le mot hébreu le plus proche arrive tard
 
 L'hébreu a bien un mot qui ressemble à *khronos* : (*zəmān* / זְמָן), le temps fixé. Il ne paraît que quatre fois, et toujours dans des livres d'après l'exil — *Qohèlèth*, *ʾÈstéř*, *Nəḥèmyāh*. Il a sans doute été reçu de l'araméen, qui le tenait de l'akkadien *simānu*, la date fixée. La langue plus ancienne disait les jours.
 
-Et c'est lui que la Septante choisit pour *khronos* dans le verset qui ouvre le poème des temps : « *la-kol zəmān wə-ʿéth lə-khol ḥéfèts taḥath ha-shāmāyim* », « *à tout, un temps ; et un moment pour toute chose voulue sous les* **shāmayim** » (Ecclésiaste 3:1). *Zəmān* devient *khronos*, et *ʿéth* devient *kairos*.
+Et c'est lui que la Septante choisit pour *khronos* dans le verset qui ouvre le poème des temps : « *la-kol zəmān wə-ʿéth lə-khol ḥéfèts taḥath ha-shāmāyim* », « *à tout, un temps ; et un moment pour toute chose voulue sous les* **shāmayim** » (*Ecclésiaste* 3:1). *Zəmān* devient *khronos*, et *ʿéth* devient *kairos*.
 
 ### Une paire, et non une opposition
 
-La *Bəřīth Ḥădāshāh* emploie la même paire, *tōn khronōn kai tōn kairōn*, « *les temps et les moments* » (1 Thessaloniciens 5:1 ; Actes 1:7). On y a vu deux temps contraires, l'un qui mesure et l'autre qui décide. Les deux mots se recouvrent pourtant, et la Septante les avait déjà posés côte à côte sur deux mots hébreux voisins. ==La paire dit l'étendue entière du temps==, comme l'hébreu nomme deux choses proches pour tout dire.
+La *Bəřīth Ḥădāshāh* emploie la même paire, *tōn khronōn kai tōn kairōn*, « *les temps et les moments* » (*1 Thessaloniciens* 5:1 ; *Actes* 1:7). On y a vu deux temps contraires, l'un qui mesure et l'autre qui décide. Les deux mots se recouvrent pourtant, et la Septante les avait déjà posés côte à côte sur deux mots hébreux voisins. ==La paire dit l'étendue entière du temps==, comme l'hébreu nomme deux choses proches pour tout dire.
 
 ## D'où nous le savons
 

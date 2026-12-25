@@ -36,7 +36,7 @@ L'hébreu dit cela avec le même verbe que tout le reste. « *Voici, c'est venu
 
 - ==Le Nouveau Testament grec==, lu dans [l'édition de la SBL](https://sblgnt.com/) et dans l'édition byzantine de Robinson et Pierpont. Le mot y paraît 667 fois dans la première, 676 dans la seconde. Luc et les Actes en ont à eux deux plus du tiers.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. *Ginomai* y est aligné 1 418 fois : 1 246 sur *hāyāh*, 31 sur *ʿāsāh*, 23 sur *ʾāmén*, 22 sur *yālad*. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
-- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B3%CE%AF%CE%B3%CE%BD%CE%BF%CE%BC%CE%B1%CE%B9), 1940, à l'entrée γίγνομαι. Ils partent d'un sens unique, « entrer dans un nouvel état », et citent *gegonan* d'Apocalypse 21:6.
+- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B3%CE%AF%CE%B3%CE%BD%CE%BF%CE%BC%CE%B1%CE%B9), 1940, à l'entrée γίγνομαι. Ils partent d'un sens unique, « entrer dans un nouvel état », et citent *gegonan* d'*Apocalypse* 21:6.
 - [Platon, *Timée* 27d](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0180%3Atext%3DTim.%3Asection%3D27d), où il oppose ce qui est toujours et ce qui advient toujours.
 
 ## Formes

@@ -26,17 +26,17 @@ L'hébreu ne choisit donc pas entre *pas* et *holos* : la grammaire de la phrase
 
 ### Le lév entier
 
-Le plus célèbre de ces blocs est dans le *Shəmaʿ* : « *tu aimeras* **YHWH** *ton* **ʾĔlohīm** *de tout ton* **lévāv** *et de tout ta* **nèfèsh** » (*bə-khol ləvāvəkhā ū-və-khol nafshəkhā* / בְּכָל לְבָבְךָ וּבְכָל נַפְשְׁךָ), Deutéronome 6:5. La Septante rend ici les trois *kol* du verset par *holos*. Et quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite le verset, le grec garde le mot : *en holē kardia sou kai en holē psukhē sou*, Matthieu 22:37.
+Le plus célèbre de ces blocs est dans le *Shəmaʿ* : « *tu aimeras* **YHWH** *ton* **ʾĔlohīm** *de tout ton* **lévāv** *et de tout ta* **nèfèsh** » (*bə-khol ləvāvəkhā ū-və-khol nafshəkhā* / בְּכָל לְבָבְךָ וּבְכָל נַפְשְׁךָ), *Deutéronome* 6:5. La Septante rend ici les trois *kol* du verset par *holos*. Et quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cite le verset, le grec garde le mot : *en holē kardia sou kai en holē psukhē sou*, *Matthieu* 22:37.
 
 Ce que le français rend par « tout ton cœur » est, en hébreu, ==la totalité du lieu où l'on décide== (**lév**). Ni une partie du **lévāv**, ni une intensité : le **lévāv** entier, tenu d'un seul tenant.
 
 ### L'hébreu a ses propres mots pour l'entier
 
-Hors de *kol*, *holos* ne répond presque à rien : trois fois **kālīl**, une fois *tāmīm*. Le premier dit pourtant beaucoup : le manteau du **kohén gādōl** est fait « *entièrement de bleu* » (*kəlīl təkhélèth* / כְּלִיל תְּכֵלֶת), Exode 28:31. Ce mot est de la famille de **kālāh**, mener à son terme : l'entier, en hébreu, est ==ce qui a été mené jusqu'au bout==.
+Hors de *kol*, *holos* ne répond presque à rien : trois fois **kālīl**, une fois *tāmīm*. Le premier dit pourtant beaucoup : le manteau du **kohén gādōl** est fait « *entièrement de bleu* » (*kəlīl təkhélèth* / כְּלִיל תְּכֵלֶת), *Exode* 28:31. Ce mot est de la famille de **kālāh**, mener à son terme : l'entier, en hébreu, est ==ce qui a été mené jusqu'au bout==.
 
 Et *shālém*, l'intact, d'où vient **shālōm**, n'est jamais rendu par *holos*. On dit parfois que l'hébreu est une langue « holistique ». ==Le mot est grec==, et la Septante elle-même ne l'a presque jamais mis en face des mots hébreux de l'intégrité.
 
-La *Bəřīth Ḥădāshāh* l'emploie 108 fois, dont une qui sonne comme l'hébreu : *holon ton nomon*, Jacques 2:10 — celui qui garde le *nomos* tout entier et trébuche sur un seul point. Le mot y tient la *tōřāh* comme un seul bloc.
+La *Bəřīth Ḥădāshāh* l'emploie 108 fois, dont une qui sonne comme l'hébreu : *holon ton nomon*, *Jacques* 2:10 — celui qui garde le *nomos* tout entier et trébuche sur un seul point. Le mot y tient la *tōřāh* comme un seul bloc.
 
 ## D'où nous le savons
 

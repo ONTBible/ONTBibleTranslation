@@ -4,14 +4,14 @@
 
 *a-NO-té-ros* — on appuie sur *NO*.
 
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
 On déroule un livre, et ce qu'on vient de lire se trouve plus haut dans la colonne. Nous disons encore « voir plus haut ». (*Anōteros* / ἀνώτερος), « plus élevé », sert à cela en grec, sous la forme *anōteron*.
 
-La lettre aux Hébreux vient de citer un psaume, et elle y revient pour l'expliquer : « *en disant* anōteron*: des sacrifices et des offrandes, tu n'en as pas voulu* » (*Hébreux* 10:8). Le mot désigne ==la première partie de la citation==. La seconde vient aussitôt après : « *voici, je viens faire ta volonté* » (*Hébreux* 10:9).
+La lettre aux Hébreux vient de citer un psaume, et elle y revient pour l'expliquer : « *en disant* anōteron*: des sacrifices et des offrandes* […] *tu n'en as pas voulu* » (*Hébreux* 10:8). Le mot désigne ==la première partie de la citation==. La seconde vient aussitôt après : « *voici, je viens faire ta volonté* » (*Hébreux* 10:9).
 
 ## D'où nous le savons
 

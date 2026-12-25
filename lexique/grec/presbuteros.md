@@ -12,17 +12,17 @@ La faute probable vient de l'ancienne graphie, *presbyteros* : un francophone y 
 
 ### Le plus âgé des deux
 
-Une ferme, un soir de fête. On entend de la musique et des danses, et quelqu'un rentre des champs : « *son fils, le plus âgé, était au champ* » (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), Luc 15:25. *Presbuteros* est ==un comparatif== : « plus âgé que ». Il vient de *presbus*, « vieux », et il dit d'abord un rapport entre deux personnes.
+Une ferme, un soir de fête. On entend de la musique et des danses, et quelqu'un rentre des champs : « *son fils, le plus âgé, était au champ* » (*ho huios autou ho presbuteros* / ὁ υἱὸς αὐτοῦ ὁ πρεσβύτερος), *Luc* 15:25. *Presbuteros* est ==un comparatif== : « plus âgé que ». Il vient de *presbus*, « vieux », et il dit d'abord un rapport entre deux personnes.
 
-Puis le mot devient un titre. Les Évangiles nomment « *les anciens* » du peuple à côté des chefs des **kohănīm**. Et les premières communautés en établissent : « *ils leur désignèrent des anciens dans chaque communauté* » (*kat' ekklēsian presbuterous* / κατ’ ἐκκλησίαν πρεσβυτέρους), Actes 14:23.
+Puis le mot devient un titre. Les Évangiles nomment « *les anciens* » du peuple à côté des chefs des **kohănīm**. Et les premières communautés en établissent : « *ils leur désignèrent des anciens dans chaque communauté* » (*kat' ekklēsian presbuterous* / κατ’ ἐκκλησίαν πρεσβυτέρους), *Actes* 14:23.
 
 ### Les anciens assis à la porte
 
 La Septante rend *zāqén* par *presbuteros* ==quatre-vingt-dix fois sur cent dix==. Elle l'emploie aussi pour *gādōl*, « le grand », et *bəkhīřāh*, « l'aînée », quand on compare des frères ou des sœurs. Les deux mots vont donc ensemble : (*zāqén* / זָקֵן | *presbuteros* / πρεσβύτερος).
 
-*Zāqén* vient de *zāqān*, ==la barbe==. L'ancien est d'abord celui dont le visage dit les années. À la porte de [[Beit-Leḥem|Béth Lèḥèm]], [[Boʿaz]] « *prit dix **ʾănāshīm** parmi les anciens de la ville, et dit : asseyez-vous ici ; et ils s'assirent* » (*wa-yiqqaḥ ʿăsāřāh ʾănāshīm mi-ziqné hā-ʿīř wa-yoʾmèř shəvū foh wa-yéshévū* / וַיִּקַּח עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר וַיֹּאמֶר שְׁבוּ פֹה וַיֵּשֵׁבוּ), Ruth 4:2. ==Leur présence assise suffit à rendre l'acte valide.==
+*Zāqén* vient de *zāqān*, ==la barbe==. L'ancien est d'abord celui dont le visage dit les années. À la porte de [[Beit-Leḥem|Béth Lèḥèm]], [[Boʿaz]] « *prit dix **ʾănāshīm** parmi les anciens de la ville, et dit : asseyez-vous ici ; et ils s'assirent* » (*wa-yiqqaḥ ʿăsāřāh ʾănāshīm mi-ziqné hā-ʿīř wa-yoʾmèř shəvū foh wa-yéshévū* / וַיִּקַּח עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר וַיֹּאמֶר שְׁבוּ פֹה וַיֵּשֵׁבוּ), *Ruth* 4:2. ==Leur présence assise suffit à rendre l'acte valide.==
 
-C'est à eux que [[Moshèh]] doit aller d'abord : « *va, rassemble les anciens de [[Yisřāʾél]]* » (*lékh wə-ʾāsaftā ʾèth ziqné Yisřāʾél* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), Exode 3:16. Et c'est devant eux, « *à la porte de son lieu* », que des parents amènent le fils qui ne les écoute plus (Deutéronome 21:19).
+C'est à eux que [[Mosheh|Moshèh]] doit aller d'abord : « *va, rassemble les anciens de [[Yisraʾel|Yisřāʾél]]* » (*lékh wə-ʾāsaftā ʾèth ziqné Yisřāʾél* / לֵךְ וְאָסַפְתָּ אֶת זִקְנֵי יִשְׂרָאֵל), *Exode* 3:16. Et c'est devant eux, « *à la porte de son lieu* », que des parents amènent le fils qui ne les écoute plus (*Deutéronome* 21:19).
 
 ### Ce que le grec déplace
 

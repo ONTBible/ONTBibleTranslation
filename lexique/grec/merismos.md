@@ -28,7 +28,7 @@ Ce verset laisse ==deux lectures ouvertes==. Le *merismos* peut séparer **nèf�
 
 Aucun mot hébreu ne répond exactement à *merismos*. Mais sa famille, si : la Septante rend presque toujours le *ḥélèq* (חֵלֶק), la part, par *meris*. Et la part hébraïque n'est pas un morceau détaché : c'est ==ce qui revient à quelqu'un==. À [[Shiloh]], devant **YHWH**, le sort est jeté, « *et là, Yəhōshuaʿ répartit l'**ʾèřèts** entre les fils de Yisřāʾél* » (*wa-yəḥallèq shām Yəhōshuaʿ ʾèth hā-ʾāřèts* / וַיְחַלֶּק שָׁם יְהוֹשֻׁעַ אֶת הָאָרֶץ), *Josué* 18:10. Chaque tribu reçoit sa place.
 
-Le partage peut même se faire sans terre. **YHWH** dit à [[ʾAhăřon]] : « *dans leur pays tu n'auras pas d'héritage* […] *; moi, je suis ta part et ton héritage* » (*ʾănī ḥèlqəkhā wə-naḥălāthəkhā* / אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ), *Nombres* 18:20. ==Diviser, en hébreu, c'est assigner== — et ce qui revient à quelqu'un peut être **YHWH** lui-même.
+Le partage peut même se faire sans terre. **YHWH** dit à [[ʾAharon|ʾAhăřon]] : « *dans leur pays tu n'auras pas d'héritage* […] *; moi, je suis ta part et ton héritage* » (*ʾănī ḥèlqəkhā wə-naḥălāthəkhā* / אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ), *Nombres* 18:20. ==Diviser, en hébreu, c'est assigner== — et ce qui revient à quelqu'un peut être **YHWH** lui-même.
 
 ## D'où nous le savons
 

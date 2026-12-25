@@ -5,14 +5,14 @@
 *ha-DRO-tès* — on appuie sur *DRO*.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
 Une plante bien venue, épaisse : les Grecs disent sa vigueur avec le mot (*hadrotēs* / ἁδρότης). Il sert aussi pour une voix forte, pour un style qui a du corps, et enfin pour l'abondance.
 
-Chez [[Shaʾul-de-Tarsos|Shāʾūl]], c'est une collecte, destinée aux *hagioi*, ceux qui sont mis à part (8:4). La somme est grosse, et il ne la porte pas seul, « *pour éviter que quelqu'un nous blâme dans cette* hadrotēti *dont nous avons le service* » (*2 Corinthiens* 8:20). Il tient à ce que tout soit correct devant le Seigneur, et aussi devant les hommes.
+Chez [[Shaʾul-de-Tarsos|Shāʾūl]], c'est une collecte, destinée aux *hagioi*, ceux qui sont mis à part (*2 Corinthiens* 8:4). La somme est grosse, et il ne la porte pas seul, « *pour éviter que quelqu'un nous blâme dans cette* hadrotēti *dont nous avons le service* » (*2 Corinthiens* 8:20). Il tient à ce que tout soit correct devant le Seigneur, et aussi devant les hommes.
 
 ## D'où nous le savons
 

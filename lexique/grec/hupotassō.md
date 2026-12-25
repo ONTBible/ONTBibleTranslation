@@ -24,7 +24,7 @@ La lettre aux Éphésiens l'écrit d'abord pour tous : « hupotassomenoi *les u
 
 ### Tout sous ses pieds
 
-Le Psaume 8 dit de l'homme que tout a été mis sous ses pieds. [[Shaʾul-de-Tarsos|Shāʾūl]] reprend la phrase avec notre verbe (*1 Corinthiens* 15:27). Il ajoute une suite : « *alors le fils lui-même* hupotagēsetai *à celui qui lui a soumis toutes choses, pour* qu'**ʾĔlohīm** *soit tout en tous* » (*1 Corinthiens* 15:28).
+Le *Psaume* 8 dit de l'homme que tout a été mis sous ses pieds. [[Shaʾul-de-Tarsos|Shāʾūl]] reprend la phrase avec notre verbe (*1 Corinthiens* 15:27). Il ajoute une suite : « *alors le fils lui-même* hupotagēsetai *à celui qui lui a soumis toutes choses, pour* qu'**ʾĔlohīm** *soit tout en tous* » (*1 Corinthiens* 15:28).
 
 La Septante, la traduction grecque de la Bible hébraïque, n'offre que huit emplois comparés, partagés entre plusieurs mots hébreux.
 

@@ -4,7 +4,7 @@
 
 *mi-mè-TÈS* — on appuie sur *TÈS*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
 
 ## Ce que le mot dit
 
@@ -12,7 +12,7 @@ Chez les Grecs, le (*mimētēs* / μιμητής) peut être un artiste, un acte
 
 ### Comme un enfant son père
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] dit aux Corinthiens que, même avec dix mille surveillants, ils n'ont pas beaucoup de pères, et que c'est lui qui les a engendrés. Il conclut : « *Je vous y appelle donc : devenez mes* mimētai » (*1 Corinthiens* 4:16). La même image revient ailleurs : « *Devenez donc des* mimētai d'**ʾĔlohīm**, *comme des enfants aimés* » (*Éphésiens* 5:1).
+[[Shaʾul-de-Tarsos|Shāʾūl]] dit aux Corinthiens que, même avec dix mille pédagogues, ils n'ont pas beaucoup de pères, et que c'est lui qui les a engendrés. Il conclut : « *Je vous y appelle donc : devenez mes* mimētai » (*1 Corinthiens* 4:16). La même image revient ailleurs : « *Devenez donc des* mimētai d'**ʾĔlohīm**, *comme des enfants aimés* » (*Éphésiens* 5:1).
 
 ### Sans l'avoir cherché
 

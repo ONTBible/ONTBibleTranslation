@@ -20,11 +20,11 @@ Chez Homère, l'oiseau que les dieux envoient en signe est un *angelos* lui auss
 
 Quand *angelos* traduit un mot hébreu, c'est presque toujours le même : 191 fois sur 215, ce mot est (*malʾākh* / מַלְאָךְ | *angelos* / ἄγγελος). Dans l'autre sens, le **malʾākh** devient *angelos* 191 fois sur 197. La correspondance est presque parfaite.
 
-Elle l'est parce que les deux mots disent la même chose : ==l'envoyé, défini par sa mission==. Le **malʾākh** vient d'une racine qui veut dire envoyer. L'hébreu ne l'a pas gardée comme verbe, mais les langues voisines la connaissent. Et le mot couvre aussi les messagers humains. Quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] envoie des hommes au-devant de [[ʿÉsāw]], le texte dit « *wa-yishlaḥ Yaʿăqov malʾākhīm ləfānāw* » (*Genèse* 32:4 (32:3)), et le grec écrit *angelous*. Ce sont des hommes, et le mot est le même.
+Elle l'est parce que les deux mots disent la même chose : ==l'envoyé, défini par sa mission==. Le **malʾākh** vient d'une racine qui veut dire envoyer. L'hébreu ne l'a pas gardée comme verbe, mais les langues voisines la connaissent. Et le mot couvre aussi les messagers humains. Quand [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] envoie des hommes au-devant de [[ʿEsaw|ʿÉsāw]], le texte dit « *wa-yishlaḥ Yaʿăqov malʾākhīm ləfānāw* » (*Genèse* 32:4 (32:3)), et le grec écrit *angelous*. Ce sont des hommes, et le mot est le même.
 
 ### Le même mot pour un homme et pour un envoyé de YHWH
 
-[[Malʾākhī]] porte ce mot dans son nom, et son livre le fait jouer : « *hinənī sholéaḥ malʾākhī* », « *voici, j'envoie mon* **malʾākh** » (*Malachie* 3:1). Le grec écrit *ton angelon mou*. Et la *Bəřīth Ḥădāshāh* cite ce verset pour [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], un homme qui crie au désert (*Marc* 1:2).
+[[Malʾakhi|Malʾākhī]] porte ce mot dans son nom, et son livre le fait jouer : « *hinənī sholéaḥ malʾākhī* », « *voici, j'envoie mon* **malʾākh** » (*Malachie* 3:1). Le grec écrit *ton angelon mou*. Et la *Bəřīth Ḥădāshāh* cite ce verset pour [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], un homme qui crie au désert (*Marc* 1:2).
 
 Le mot ne tranche donc pas entre un homme et un être d'en haut. Il dit seulement qu'on a été envoyé, et ce qu'on porte. ==C'est le récit qui dit qui est l'envoyé, jamais le mot.==
 

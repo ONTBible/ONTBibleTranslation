@@ -4,14 +4,14 @@
 
 *pé-ri-A-go* — on appuie sur *A*.
 
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *g* : toujours dur, comme dans « gare ».
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *g* : toujours dur, comme dans « gare ».
 
 ## Ce que le mot dit
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « periēgen *les villages à la ronde, en enseignant* » (*Marc* 6:6). Il en fait le tour. Le verbe (*periagō* / περιάγω) assemble *peri*, « autour », et *agō*, « mener ».
 
-Son premier sens est d'emmener quelqu'un avec soi, partout où l'on va. [[Shaʾul-de-Tarsos|Shāʾūl]] demande : « *N'avons-nous pas le droit de* periagein *une sœur, une* **ʾishshāh**, *comme aussi les autres* **shəlīḥīm**, *les frères du Seigneur et* [[Kefaʾ|Kéfāʾ]] » (*1 Corinthiens* 9:5).
+Son premier sens est d'emmener quelqu'un avec soi, partout où l'on va. [[Shaʾul-de-Tarsos|Shāʾūl]] demande : « *N'avons-nous pas le droit de* periagein *une sœur, une* **ʾishshāh**, *comme aussi les autres* **shəlīḥīm**, *les frères du Seigneur et* [[Kefaʾ|Kéfāʾ]] *?* » (*1 Corinthiens* 9:5).
 
 Ailleurs, dans ces textes, personne n'est emmené : on circule soi-même. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à des scribes et à des [[Farisaioi|Pəřūshīm]] : « *vous* periagete *la mer et la terre sèche pour faire un seul prosélyte* » (*Matthieu* 23:15).
 

@@ -12,7 +12,7 @@ Le grec écrit deux lettres, ου, et elles se disent *ou*, comme dans « loup�
 
 ### Ce qu'on a
 
-Un fils cadet s'avance devant son père et lui dit : « *donne-moi la part de l'*ousia *qui me revient* ». Le père partage ses biens, et le fils, quelques jours plus tard, rassemble tout et part pour un pays lointain, où il dissipe son *ousia* (Luc 15:12-13).
+Un fils cadet s'avance devant son père et lui dit : « *donne-moi la part de l'*ousia *qui me revient* ». Le père partage ses biens, et le fils, quelques jours plus tard, rassemble tout et part pour un pays lointain, où il dissipe son *ousia* (*Luc* 15:12-13).
 
 L'*ousia*, c'est ici ==le bien d'une maison== : la terre, les bêtes, ce qu'on a amassé. Ce sont les deux seuls emplois du mot dans la Bəřīth Ḥădāshāh, et tous deux ont ce sens concret. C'est aussi le premier sens que donnent les dictionnaires, chez Hérodote et chez les poètes d'Athènes.
 
@@ -26,7 +26,7 @@ Les philosophes ont pris le même mot pour une autre question : qu'est-ce qu'une
 
 Dans la Septante, *ousia* ne rend aucun mot hébreu qu'on puisse montrer. Il paraît dans des livres qu'on n'a pas en hébreu ou pas sous cette forme : le fils de Tobit y hérite de l'*ousia* de ses beaux-parents (*Tobit* 14:13). Pour le bien d'une maison, l'hébreu parle autrement. Il dit la part, *ḥélèq*, et la *naḥălāh*, le bien qui passe de père en fils.
 
-[[Řāḥél]] et [[Léʾāh]] demandent : « *ha-ʿōd lānū ḥélèq wə-naḥălāh bə-véth ʾāvīnū* », « *avons-nous encore une part et une* naḥălāh *dans la maison de notre père ?* » (Genèse 31:14). Et [[Navot|Nāvōth]] refuse sa vigne au roi : « *ḥālīlāh lī mé-YHWH mi-tittī ʾèth-naḥălath ʾăvothay lākh* », « *loin de moi, par* **YHWH**, *de te donner la* naḥălāh *de mes pères* » (1 Rois 21:3).
+[[Raḥel|Řāḥél]] et [[Leʾah|Léʾāh]] demandent : « *ha-ʿōd lānū ḥélèq wə-naḥălāh bə-véth ʾāvīnū* », « *avons-nous encore une part et une* naḥălāh *dans la maison de notre père ?* » (*Genèse* 31:14). Et [[Navot|Nāvōth]] refuse sa vigne au roi : « *ḥālīlāh lī mé-YHWH mi-tittī ʾèth-naḥălath ʾăvothay lākh* », « *loin de moi, par* **YHWH**, *de te donner la* naḥălāh *de mes pères* » (*1 Rois* 21:3).
 
 ### Un bien qui tient à une lignée
 

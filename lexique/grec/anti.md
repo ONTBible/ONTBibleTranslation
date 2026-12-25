@@ -22,9 +22,9 @@ La loi du talion le donne d'un coup : « *œil sous œil, dent sous dent, main 
 
 ### Une place qu'on prend
 
-Deux scènes de *Bə-řéʾshīth* montrent ce que *taḥath* fait porter. [[Ḥawwāh]] met au monde un fils et l'appelle [[Shet|Shéth]] : « *car* **ʾĔlohīm** *m'a posé une autre semence, sous* [[Hèvèl]] » (*kī shāth lī ʾĔlohīm zèřaʿ ʾaḥéř taḥath Hèvèl* / כִּי שָׁת לִי אֱלֹהִים זֶרַע אַחֵר תַּחַת הֶבֶל), *Genèse* 4:25. Le grec dit *anti Abel*.
+Deux scènes de *Bə-řéʾshīth* montrent ce que *taḥath* fait porter. [[Ḥawwah|Ḥawwāh]] met au monde un fils et l'appelle [[Shet|Shéth]] : « *car* **ʾĔlohīm** *m'a posé une autre semence, sous* [[Hevel|Hèvèl]] » (*kī shāth lī ʾĔlohīm zèřaʿ ʾaḥéř taḥath Hèvèl* / כִּי שָׁת לִי אֱלֹהִים זֶרַע אַחֵר תַּחַת הֶבֶל), *Genèse* 4:25. Le grec dit *anti Abel*.
 
-Sur la montagne, [[ʾAvřāhām]] lève les yeux, voit un bélier pris par les cornes, et « *le fit monter en* **ʿolāh** *sous son fils* » (*wa-yaʿăléhū lə-ʿolāh taḥath bənō* / וַיַּעֲלֵהוּ לְעֹלָה תַּחַת בְּנוֹ), *Genèse* 22:13. Le grec dit encore *anti*. Dans les deux versets, quelqu'un ==occupe la place== laissée par un autre — et le texte s'en tient là.
+Sur la montagne, [[ʾAvraham|ʾAvřāhām]] lève les yeux, voit un bélier pris par les cornes, et « *le fit monter en* **ʿolāh** *sous son fils* » (*wa-yaʿăléhū lə-ʿolāh taḥath bənō* / וַיַּעֲלֵהוּ לְעֹלָה תַּחַת בְּנוֹ), *Genèse* 22:13. Le grec dit encore *anti*. Dans les deux versets, quelqu'un ==occupe la place== laissée par un autre — et le texte s'en tient là.
 
 ### La formule des rois
 

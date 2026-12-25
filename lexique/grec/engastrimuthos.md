@@ -34,10 +34,10 @@ Dans le texte hébreu, l'*ʾōv* n'est jamais tout à fait la même chose. Il es
 
 ## D'où nous le savons
 
-- [La Septante, 1 Samuel 28](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=9&page=28), versets 3 à 9 ; de même Lévitique 19:31 et 20:6, 27, Deutéronome 18:11, et Ésaïe 8:19, où elle parle de « ceux qui font entendre une voix depuis le ventre ».
+- [La Septante, *1 Samuel* 28](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=9&page=28), versets 3 à 9 ; de même *Lévitique* 19:31 et 20:6, 27, *Deutéronome* 18:11, et *Ésaïe* 8:19, où elle parle de « ceux qui font entendre une voix depuis le ventre ».
 - [Plutarque, *De la disparition des oracles*, 9](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0252%3Asection%3D9), 414e, dans la traduction de Goodwin, 1874, pour les anciens noms de ces devins.
-- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%90%CE%B3%CE%B3%CE%B1%CF%83%CF%84%CF%81%CE%AF%CE%BC%CF%85%CE%B8%CE%BF%CF%82), 1940, à l'entrée ἐγγαστρίμυθος. Ils le disent surtout des femmes qui rendaient des oracles, et donnent à part le sens d'esprit familier, pour 1 Samuel 28:8.
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *ʾŌv* y paraît 17 fois : 16 fois pour la consultation des morts, une fois pour des outres (Job 32:19).
+- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%90%CE%B3%CE%B3%CE%B1%CF%83%CF%84%CF%81%CE%AF%CE%BC%CF%85%CE%B8%CE%BF%CF%82), 1940, à l'entrée ἐγγαστρίμυθος. Ils le disent surtout des femmes qui rendaient des oracles, et donnent à part le sens d'esprit familier, pour *1 Samuel* 28:8.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *ʾŌv* y paraît 17 fois : 16 fois pour la consultation des morts, une fois pour des outres (*Job* 32:19).
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/divination), 2e éd., 2007, à l'article « Divination », pour l'origine hittite ; [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), pour l'outre et pour le revenant. Klein écrit : origine incertaine.
 
 ## Formes

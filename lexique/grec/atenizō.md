@@ -12,7 +12,7 @@ La forme *atenisas* se dit *a-te-NI-sas*. Son *s* intérieur reste sourd : le fr
 
 ### Un regard tendu
 
-À la porte du Temple qu'on appelle la Belle, un homme boiteux depuis sa naissance demande l'aumône. [[Kéfāʾ]] s'arrête avec [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] : « *ayant fixé les yeux sur lui, il dit : Regarde-nous* » (*atenisas de Petros eis auton* / ἀτενίσας δὲ Πέτρος εἰς αὐτόν), *Actes* 3:4. L'homme lève la tête, attendant une pièce. Le regard est venu avant la parole, et ==il a fait lever le sien==.
+À la porte du Temple qu'on appelle la Belle, un homme boiteux depuis sa naissance demande l'aumône. [[Kefaʾ|Kéfāʾ]] s'arrête avec [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] : « *ayant fixé les yeux sur lui, il dit : Regarde-nous* » (*atenisas de Petros eis auton* / ἀτενίσας δὲ Πέτρος εἰς αὐτόν), *Actes* 3:4. L'homme lève la tête, attendant une pièce. Le regard est venu avant la parole, et ==il a fait lever le sien==.
 
 Le verbe est bâti sur *atenēs* (ἀτενής), « tendu, qui ne fléchit pas », de *teinō*, tendre, comme on tend une corde. *Atenizō*, c'est ==tenir le regard tendu vers quelque chose== et ne pas le relâcher. Ce n'est pas voir en passant : c'est un regard qui s'attache, et qui attend que l'autre réponde.
 
@@ -24,15 +24,15 @@ Quatorze emplois dans la *Bəřīth Ḥădāshāh*, et douze chez le même auteu
 
 ### Le visage qu'on ne pouvait pas fixer
 
-Les deux derniers emplois regardent vers le [[Sinai|Sīnay]]. Les fils d'[[Yisřāʾél]], écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *ne pouvaient fixer le visage de* [[Moshèh]] *à cause de la* **kāvōd** *de son visage* » (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2 Corinthiens* 3:7.
+Les deux derniers emplois regardent vers le [[Sinai|Sīnay]]. Les fils d'[[Yisraʾel|Yisřāʾél]], écrit [[Shaʾul-de-Tarsos|Shāʾūl]], « *ne pouvaient fixer le visage de* [[Mosheh|Moshèh]] *à cause de la* **kāvōd** *de son visage* » (*mē dunasthai atenisai* / μὴ δύνασθαι ἀτενίσαι), *2 Corinthiens* 3:7.
 
-L'hébreu raconte la scène autrement. [[Moshèh]] descend de la montagne « *et ne savait pas que la peau de son visage rayonnait* » (*kī qāřan ʿōř pānāw* / כִּי קָרַן עוֹר פָּנָיו), *Exode* 34:29. [[ʾAhăřon]] et tout le peuple le voient, « *et ils craignirent de s'approcher de lui* » (*wa-yīřəʾū mi-gèshèth ʾélāw* / וַיִּירְאוּ מִגֶּשֶׁת אֵלָיו), verset 30. Le texte ne dit pas qu'ils ne pouvaient pas regarder : il dit qu'ils ==n'osaient pas avancer==. [[Shaʾul-de-Tarsos|Shāʾūl]] dit autre chose : un regard qui ne tient pas. Il n'est pas seul à raconter ainsi : Philon, un Juif d'Alexandrie du même siècle, écrit que les yeux ne pouvaient soutenir l'éclat qui jaillissait de lui comme les rayons du soleil. Et l'hébreu garde un signe qui va dans ce sens : Moshèh finit par ==mettre un voile sur son visage== (*maswèh* / מַסְוֶה), *Exode* 34:33.
+L'hébreu raconte la scène autrement. [[Mosheh|Moshèh]] descend de la montagne « *et ne savait pas que la peau de son visage rayonnait* » (*kī qāřan ʿōř pānāw* / כִּי קָרַן עוֹר פָּנָיו), *Exode* 34:29. [[ʾAharon|ʾAhăřon]] et tout le peuple le voient, « *et ils craignirent de s'approcher de lui* » (*wa-yīřəʾū mi-gèshèth ʾélāw* / וַיִּירְאוּ מִגֶּשֶׁת אֵלָיו), verset 30. Le texte ne dit pas qu'ils ne pouvaient pas regarder : il dit qu'ils ==n'osaient pas avancer==. [[Shaʾul-de-Tarsos|Shāʾūl]] dit autre chose : un regard qui ne tient pas. Il n'est pas seul à raconter ainsi : Philon, un Juif d'Alexandrie du même siècle, écrit que les yeux ne pouvaient soutenir l'éclat qui jaillissait de lui comme les rayons du soleil. Et l'hébreu garde un signe qui va dans ce sens : Moshèh finit par ==mettre un voile sur son visage== (*maswèh* / מַסְוֶה), *Exode* 34:33.
 
 ### Le geste hébreu le plus proche
 
-Dans la Septante, *atenizō* ne rend aucun mot hébreu. On ne l'y signale qu'en *1 Esdras* 6:27 et en *3 Maccabées* 2:26. Le geste existe pourtant, sous un autre verbe, *hibbīt* (הִבִּיט), regarder avec intention. « *Regarde donc vers les* **shāmayim** *et compte les étoiles* » (*habbèt nāʾ ha-shāmaymāh* / הַבֶּט נָא הַשָּׁמַיְמָה), dit **YHWH** à [[ʾAvřām]], *Genèse* 15:5. Et quiconque était mordu « *regardait vers le serpent de bronze, et vivait* » (*wə-hibbīt ʾèl nəḥash ha-nəḥoshèth wā-ḥāy* / וְהִבִּיט אֶל נְחַשׁ הַנְּחֹשֶׁת וָחָי), *Nombres* 21:9.
+Dans la Septante, *atenizō* ne rend aucun mot hébreu. On ne l'y signale qu'en *1 Esdras* 6:27 et en *3 Maccabées* 2:26. Le geste existe pourtant, sous un autre verbe, *hibbīt* (הִבִּיט), regarder avec intention. « *Regarde donc vers les* **shāmayim** *et compte les étoiles* » (*habbèt nāʾ ha-shāmaymāh* / הַבֶּט נָא הַשָּׁמַיְמָה), dit **YHWH** à [[ʾAvram|ʾAvřām]], *Genèse* 15:5. Et quiconque était mordu « *regardait vers le serpent de bronze, et vivait* » (*wə-hibbīt ʾèl nəḥash ha-nəḥoshèth wā-ḥāy* / וְהִבִּיט אֶל נְחַשׁ הַנְּחֹשֶׁת וָחָי), *Nombres* 21:9.
 
-Le même regard qui fait vivre peut aussi perdre : l'**ʾishshāh** de [[Lōt]] « *regarda derrière lui* » (*wa-tabbét ʾishtō mé-ʾaḥăřāw* / וַתַּבֵּט אִשְׁתּוֹ מֵאַחֲרָיו), et devint une colonne de sel, *Genèse* 19:26. ==Dans les deux langues, fixer quelque chose engage celui qui regarde.==
+Le même regard qui fait vivre peut aussi perdre : l'**ʾishshāh** de [[Lot|Lōt]] « *regarda derrière lui* » (*wa-tabbét ʾishtō mé-ʾaḥăřāw* / וַתַּבֵּט אִשְׁתּוֹ מֵאַחֲרָיו), et devint une colonne de sel, *Genèse* 19:26. ==Dans les deux langues, fixer quelque chose engage celui qui regarde.==
 
 ## D'où nous le savons
 

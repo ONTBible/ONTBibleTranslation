@@ -34,10 +34,10 @@ Pour beaucoup de mots grecs de la *Bəřīth Ḥădāshāh*, la Septante montre 
 
 ## D'où nous le savons
 
-- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans [l'édition de la Society of Biblical Literature](https://sblgnt.com/) (SBLGNT, 2010) : le verbe n'y paraît qu'en 1 Timothée 2:12 ; *en hēsukhia* est en 2:11 et en 2:12.
-- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B1%E1%BD%90%CE%B8%CE%B5%CE%BD%CF%84%CE%AD%CF%89), 1940, à l'entrée αὐθεντέω : avoir pleine autorité sur quelqu'un (1 Timothée 2:12, papyrus BGU 1208) ; commettre un meurtre (note ancienne sur Eschyle). À l'entrée [αὐθέντης](https://lsj.gr/wiki/%CE%B1%E1%BD%90%CE%B8%CE%AD%CE%BD%CF%84%CE%B7%CF%82) : meurtrier chez Hérodote, Euripide et Thucydide, celui qui fait lui-même, maître.
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans [l'édition de la Society of Biblical Literature](https://sblgnt.com/) (SBLGNT, 2010) : le verbe n'y paraît qu'en *1 Timothée* 2:12 ; *en hēsukhia* est en 2:11 et en 2:12.
+- [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B1%E1%BD%90%CE%B8%CE%B5%CE%BD%CF%84%CE%AD%CF%89), 1940, à l'entrée αὐθεντέω : avoir pleine autorité sur quelqu'un (*1 Timothée* 2:12, papyrus BGU 1208) ; commettre un meurtre (note ancienne sur Eschyle). À l'entrée [αὐθέντης](https://lsj.gr/wiki/%CE%B1%E1%BD%90%CE%B8%CE%AD%CE%BD%CF%84%CE%B7%CF%82) : meurtrier chez Hérodote, Euripide et Thucydide, celui qui fait lui-même, maître.
 - ==La Septante==, [Sagesse 12:6](https://ebible.org/grcbrent/WIS12.htm), dans l'édition de Brenton : *authentas goneis*, des parents meurtriers.
-- ==La Vulgate==, [1 Timothée 2:12](https://www.thelatinlibrary.com/bible/timothy1.shtml) : « *neque dominari in virum* ».
+- ==La Vulgate==, [*1 Timothée* 2:12](https://www.thelatinlibrary.com/bible/timothy1.shtml) : « *neque dominari in virum* ».
 - [*Trésor de la langue française*](https://www.cnrtl.fr/etymologie/authentique), CNRTL, à l'entrée « authentique » : le mot vient du grec *authentikos* par le bas latin.
 
 ## Formes

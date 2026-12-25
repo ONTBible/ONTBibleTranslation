@@ -26,20 +26,20 @@ Les deux articles ne font pas la même chose. Le *ha-* hébreu ne change jamais 
 
 L'article grec a un pouvoir que l'hébreu n'emploie pas de la même façon. Placé au neutre devant un adjectif, il en fait un nom : *agathos*, « bon », devient *to agathon*, ==le Bien==, une réalité qu'on peut penser en elle-même. Les philosophes ont bâti sur ce petit mot.
 
-L'hébreu met lui aussi l'article devant un adjectif. « *Wə-ʿāsīthā ha-yāshāř wə-ha-tōv bə-ʿéné YHWH* », « *tu feras ce qui est droit et ce qui est* **tōv** *aux yeux de* **YHWH** » (Deutéronome 6:18). Mais le **tōv** y reste ==tōv aux yeux de quelqu'un== : une chose à faire, jugée par un regard. L'hébreu n'a pas de neutre pour en faire une idée suspendue au-dessus du monde.
+L'hébreu met lui aussi l'article devant un adjectif. « *Wə-ʿāsīthā ha-yāshāř wə-ha-tōv bə-ʿéné YHWH* », « *tu feras ce qui est droit et ce qui est* **tōv** *aux yeux de* **YHWH** » (*Deutéronome* 6:18). Mais le **tōv** y reste ==tōv aux yeux de quelqu'un== : une chose à faire, jugée par un regard. L'hébreu n'a pas de neutre pour en faire une idée suspendue au-dessus du monde.
 
 ### Un article devant un verbe
 
-L'Apocalypse fait de l'article un usage qui surprend un lecteur du grec : « *ho ōn kai ho ēn kai ho erkhomenos* », « *celui qui est, et celui qui était, et celui qui vient* » (Apocalypse 1:4). *Ho ōn* est l'article devant un participe, ce qui est régulier. Mais *ho ēn* met l'article devant ==un verbe conjugué==, « il était ».
+L'Apocalypse fait de l'article un usage qui surprend un lecteur du grec : « *ho ōn kai ho ēn kai ho erkhomenos* », « *celui qui est, et celui qui était, et celui qui vient* » (*Apocalypse* 1:4). *Ho ōn* est l'article devant un participe, ce qui est régulier. Mais *ho ēn* met l'article devant ==un verbe conjugué==, « il était ».
 
-Le verbe « être » n'a pas, en grec, de participe pour le passé. Le texte en forge l'équivalent, avec l'article et le verbe conjugué. *Ho ōn* est aussi la forme par laquelle la Septante rend le *ʾÈhyèh* d'Exode 3:14 : *egō eimi ho ōn*, « je suis ==celui qui est== ». Un participe fixé, là où l'hébreu avait un verbe ouvert, « je suis » ou « je serai ».
+Le verbe « être » n'a pas, en grec, de participe pour le passé. Le texte en forge l'équivalent, avec l'article et le verbe conjugué. *Ho ōn* est aussi la forme par laquelle la Septante rend le *ʾÈhyèh* d'*Exode* 3:14 : *egō eimi ho ōn*, « je suis ==celui qui est== ». Un participe fixé, là où l'hébreu avait un verbe ouvert, « je suis » ou « je serai ».
 
 ## D'où nous le savons
 
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BD%81), 1940, à l'entrée ὁ. Le mot est d'abord un démonstratif, « celui-là », avant d'être l'article.
 - ==Le texte grec== du Nouveau Testament, édition de la Society of Biblical Literature (SBLGNT, 2010). L'article y paraît 19 769 fois. Aucun autre mot n'est aussi fréquent.
-- ==La Septante==, la traduction grecque ancienne : [Exode 3:14](https://ebible.org/grcbrent/EXO03.htm). L'article y répond 28 492 fois à un mot hébreu, dont 17 791 fois à l'article *ha-* et 4 835 fois à *lə-*. L'alignement hébreu-grec est celui du projet MACULA. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Deutéronome 6:18, où *yāshāř* et **tōv** portent tous deux l'article.
+- ==La Septante==, la traduction grecque ancienne : [*Exode* 3:14](https://ebible.org/grcbrent/EXO03.htm). L'article y répond 28 492 fois à un mot hébreu, dont 17 791 fois à l'article *ha-* et 4 835 fois à *lə-*. L'alignement hébreu-grec est celui du projet MACULA. Il est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Deutéronome* 6:18, où *yāshāř* et **tōv** portent tous deux l'article.
 
 ## Formes
 

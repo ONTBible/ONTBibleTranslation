@@ -15,7 +15,7 @@ Sur l'aire, on a battu le blé. L'homme prend sa pelle et lance le tout en l'air
 
 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] parle ainsi de celui qui vient après lui : il ramassera son blé dans le grenier, « *et l'*akhuron, *il le brûlera au feu qui ne s'éteint pas* » (*Matthieu* 3:12). ==Il s'agit d'un tri, celui de chaque récolte.==
 
-La Septante, la traduction grecque de la Bible hébraïque, met ce mot sur (*tèvèn* / תֶּבֶן | *akhuron* / ἄχυρον), la paille : 16 emplois sur 17 comparés. Et le *tèvèn* a de la valeur. On le donne aux chevaux de [[Shelomoh|Shəlomoh]] (*1 Rois* 5:8). On le mêle à la terre des briques, et quand [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] cesse de le fournir, le peuple doit courir le pays pour en trouver (*Exode* 5:7 et 5:12). « Paille » convient donc, à condition de voir ce qui reste du battage.
+La Septante, la traduction grecque de la Bible hébraïque, met ce mot sur (*tèvèn* / תֶּבֶן | *akhuron* / ἄχυρον), la paille : 16 emplois sur 17 comparés. Et le *tèvèn* a de la valeur. On le donne aux chevaux de [[Shelomoh|Shəlomoh]] (*1 Rois* 5:8 (4:28)). On le mêle à la terre des briques, et quand [[Parʿoh-de-la-sortie-de-Mitsrayim|Pařʿoh]] cesse de le fournir, le peuple doit courir le pays pour en trouver (*Exode* 5:7 et 5:12). « Paille » convient donc, à condition de voir ce qui reste du battage.
 
 ## D'où nous le savons
 

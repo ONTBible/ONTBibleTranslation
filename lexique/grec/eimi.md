@@ -14,7 +14,7 @@ Le participe *ōn* se dit *ŌN* : un « o » ouvert et long, puis un *n* déta
 
 Dans le Jardin, l'**ʾĀdām** répond à la voix qui le cherche : « *j'ai eu peur, car nu, moi* » (*kī ʿéřom ʾānokhī* / כִּי עֵירֹם אָנֹכִי), *Genèse* 3:10. Il n'y a pas de verbe : l'hébreu pose les deux mots côte à côte, et la phrase est complète. La Septante ne peut pas faire ainsi. Elle écrit *gumnos eimi*, « je suis nu », et ajoute un verbe que l'hébreu n'avait pas.
 
-Ce n'est pas un cas isolé. Sur soixante-sept *eimi* de la Septante comparés à l'hébreu, quarante-six répondent à *ʾănī* ou *ʾānokhī*, « moi » : là où l'hébreu disait un pronom, le grec a dû dire *je suis*. Devant le buisson, [[Moshèh]] demande « *qui, moi ?* » (*mī ʾānokhī* / מִי אָנֹכִי), *Exode* 3:11, et le grec traduit *tis eimi*, « qui suis-je ? ».
+Ce n'est pas un cas isolé. Sur soixante-sept *eimi* de la Septante comparés à l'hébreu, quarante-six répondent à *ʾănī* ou *ʾānokhī*, « moi » : là où l'hébreu disait un pronom, le grec a dû dire *je suis*. Devant le buisson, [[Mosheh|Moshèh]] demande « *qui, moi ?* » (*mī ʾānokhī* / מִי אָנֹכִי), *Exode* 3:11, et le grec traduit *tis eimi*, « qui suis-je ? ».
 
 ### Être ou advenir : la Septante partage
 

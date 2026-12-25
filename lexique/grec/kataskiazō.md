@@ -4,13 +4,13 @@
 
 *ka-ta-ski-A-zo* — on appuie sur *A*.
 
-- *s* : toujours celui de « sac ».
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 
 Une ombre descend et recouvre. (*kataskiazō* / κατασκιάζω) vient de *skia*, l'ombre. On peut ainsi abriter quelqu'un sous une toile tendue, ou couvrir une chose tout entière.
 
-La lettre aux Hébreux décrit l'arche. Au-dessus d'elle se tiennent les **kəřūv** de **kāvōd**, « kataskiazonta *le* hilastērion », le couvercle de l'arche (*Hébreux* 9:5). *Exode* 25:20 montre d'où vient cette ombre : leurs ailes sont déployées vers le haut et couvrent. La lettre ne s'attarde pas : ce n'est pas le moment, dit-elle, d'en parler en détail.
+La lettre aux Hébreux décrit l'arche. Au-dessus d'elle se tiennent les **kəřūvīm** de **kāvōd**, « kataskiazonta *le* hilastērion », le couvercle de l'arche (*Hébreux* 9:5). *Exode* 25:20 montre d'où vient cette ombre : leurs ailes sont déployées vers le haut et couvrent. La lettre ne s'attarde pas : ce n'est pas le moment, dit-elle, d'en parler en détail.
 
 ## D'où nous le savons
 

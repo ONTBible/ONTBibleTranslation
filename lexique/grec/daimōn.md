@@ -20,15 +20,15 @@ Le mot ne juge pas : un *daimōn* peut être bon ou mauvais. Le poète Hésiode 
 
 ### Une table dressée pour la Fortune
 
-Dans la Septante, le mot ne paraît qu'==une seule fois==. **YHWH** y parle à ceux qui l'abandonnent : « *vous qui dressez une table pour Gad, et remplissez le vin mêlé pour Meni* » (*hā-ʿořəkhīm la-gad shulḥān wə-ha-məmalʾīm la-mənī mimsākh* / הָעֹרְכִים לַגַּד שֻׁלְחָן וְהַמְמַלְאִים לַמְנִי מִמְסָךְ), Ésaïe 65:11. Le traducteur grec a mis *daimōn* en face de Gad (*gad* / גַּד | *daimōn* / δαίμων). Les manuscrits se partagent : d'autres éditions impriment ici *daimonion*, son diminutif.
+Dans la Septante, le mot ne paraît qu'==une seule fois==. **YHWH** y parle à ceux qui l'abandonnent : « *vous qui dressez une table pour Gad, et remplissez le vin mêlé pour Meni* » (*hā-ʿořəkhīm la-gad shulḥān wə-ha-məmalʾīm la-mənī mimsākh* / הָעֹרְכִים לַגַּד שֻׁלְחָן וְהַמְמַלְאִים לַמְנִי מִמְסָךְ), *Ésaïe* 65:11. Le traducteur grec a mis *daimōn* en face de Gad (*gad* / גַּד | *daimōn* / δαίμων). Les manuscrits se partagent : d'autres éditions impriment ici *daimonion*, son diminutif.
 
-Gad est ==la Fortune==, le bon lot. Des inscriptions phéniciennes et araméennes nomment ce dieu. Le même mot dit aussi la chance : [[Léʾāh]] la salue à la naissance d'un fils, et l'enfant en reçoit son nom (Genèse 30:11). Le choix grec se comprend : le *daimōn* attribue les parts, et Gad est la part qui échoit.
+Gad est ==la Fortune==, le bon lot. Des inscriptions phéniciennes et araméennes nomment ce dieu. Le même mot dit aussi la chance : [[Leʾah|Léʾāh]] la salue à la naissance d'un fils, et l'enfant en reçoit son nom (*Genèse* 30:11). Le choix grec se comprend : le *daimōn* attribue les parts, et Gad est la part qui échoit.
 
 ### Daimōn ou daimonion : les copistes hésitent
 
-Le texte byzantin, celui de la majorité des manuscrits, porte le mot quatre fois : Matthieu 8:31, Marc 5:12, Luc 8:29, Apocalypse 18:2. Les éditions critiques, fondées surtout sur les manuscrits les plus anciens, ne le gardent qu'==une seule fois==, en Matthieu 8:31 : « *les* daimones *le suppliaient* » (*hoi de daimones parekaloun auton* / οἱ δὲ δαίμονες παρεκάλουν αὐτὸν). Ailleurs, elles lisent *daimonion*, ou aucun nom. ==Les copistes passaient d'un mot à l'autre.==
+Le texte byzantin, celui de la majorité des manuscrits, porte le mot quatre fois : *Matthieu* 8:31, *Marc* 5:12, *Luc* 8:29, *Apocalypse* 18:2. Les éditions critiques, fondées surtout sur les manuscrits les plus anciens, ne le gardent qu'==une seule fois==, en *Matthieu* 8:31 : « *les* daimones *le suppliaient* » (*hoi de daimones parekaloun auton* / οἱ δὲ δαίμονες παρεκάλουν αὐτὸν). Ailleurs, elles lisent *daimonion*, ou aucun nom. ==Les copistes passaient d'un mot à l'autre.==
 
-En Apocalypse 18:2, [[Bāvèl]] tombée devient « *une demeure de* daimones » dans le texte byzantin. La scène est celle d'Ésaïe 13:21 : une ville en ruine, où se couchent les **tsiyyīm** et où « *les **səʿīřīm** dansent* » (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם). Le grec met là un mot à lui, où l'hébreu avait ses propres noms.
+En *Apocalypse* 18:2, [[Bavel|Bāvèl]] tombée devient « *une demeure de* daimones » dans le texte byzantin. La scène est celle d'*Ésaïe* 13:21 : une ville en ruine, où se couchent les **tsiyyīm** et où « *les **səʿīřīm** dansent* » (*ū-səʿīřīm yəřaqqədū shām* / וּשְׂעִירִים יְרַקְּדוּ שָׁם). Le grec met là un mot à lui, où l'hébreu avait ses propres noms.
 
 ## D'où nous le savons
 

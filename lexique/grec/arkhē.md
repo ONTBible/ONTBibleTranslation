@@ -28,7 +28,7 @@ C'est ce sens qui revient chez *Jude* : les **malʾākhīm** « *qui n'ont pas 
 
 ### Un mot grec, plusieurs mots hébreux
 
-Au pluriel, les *arkhai* vont par paire avec les *exousiai* : « *soit* arkhai, *soit* exousiai », *Colossiens* 1:16 ; « *contre les* arkhai, *contre les* exousiai », *Éphésiens* 6:12. Le grec y entend aussi le voisin *arkhōn*, le chef, qui rend **sař** soixante-dix-neuf fois sur cent dans la Septante. En *Daniel* 10:13, [[Mīkhāʾél]], « *l'un des premiers* **sāřīm** », y est un *arkhōn*.
+Au pluriel, les *arkhai* vont par paire avec les *exousiai* : « *soit* arkhai, *soit* exousiai », *Colossiens* 1:16 ; « *contre les* arkhai, *contre les* exousiai », *Éphésiens* 6:12. Le grec y entend aussi le voisin *arkhōn*, le chef : c'est le mot que la Septante met sur **sař**, soixante-dix-neuf fois sur cent. En *Daniel* 10:13, [[Mikhaʾel|Mīkhāʾél]], « *l'un des premiers* **sāřīm** », y est un *arkhōn*.
 
 C'est là que se mesure ce que le grec gagne et perd. Il tient dans une seule famille — *arkhē*, *arkhō*, *arkhōn* — ce que l'hébreu répartit entre *řoʾsh*, *řéʾshīth*, *təḥillāh*, *qèdèm*, *mèmshālāh* et **sař**. Le commencement et le commandement s'y touchent au point qu'on ne sait plus lequel on entend. L'hébreu les garde dans des mots distincts, et ==c'est le lecteur qui fait le lien== : la tête, la première part, le chef.
 

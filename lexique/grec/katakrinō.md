@@ -4,7 +4,7 @@
 
 *ka-ta-KRI-no* — on appuie sur *KRI*.
 
-- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
+- *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
 ## Ce que le mot dit
 
@@ -20,7 +20,7 @@ Le mot peut aussi se retourner contre le juge : « *en ce que tu juges l'autre,
 
 Il arrive que personne ne prononce de sentence. Les hommes de [[Ninweh|Nīnəwéh]] ont changé à la proclamation de [[Yonah|Yōnāh]]. Au jugement, ils se lèveront avec cette génération « *et ils la* katakrinousin » (*Matthieu* 12:41). Ce qu'ils ont fait montre ce que les autres pouvaient faire.
 
-[[Noaḥ]], de même, bâtit une arche pour sauver sa maison, et par elle « *il* katekrinen *le monde* » (*Hébreux* 11:7).
+[[Noaḥ]], de même, bâtit une arche pour sauver sa maison, et par elle « *il* katekrinen *le monde* » (*Hébreux* 11:7). En grec, « elle » peut être l'arche, ou la confiance dont parle le verset.
 
 ### Une question
 

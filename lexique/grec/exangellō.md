@@ -4,11 +4,11 @@
 
 *é-xan-GÉL-lo* — on appuie sur *GÉL*.
 
-- *g* : toujours dur, comme dans « gare ».
+- *g* : toujours dur, comme dans « gare ».
 
 ## Ce que le mot dit
 
-Une nouvelle était dedans, on la porte dehors. (*exangellō* / ἐξαγγέλλω) est fait de *ex*, « hors de », et de *angellō*, « annoncer ». Chez les Grecs, il sert souvent quand ==un secret sort== : un traître, un déserteur, une belle-mère qui parle.
+Une nouvelle était dedans, on la porte dehors. (*exangellō* / ἐξαγγέλλω) est fait de *ex*, « hors de », et de *angellō*, « annoncer ». Chez les Grecs, il sert souvent quand ==un secret sort== : un traître, un déserteur, une marâtre qui parle.
 
 La première lettre de [[Kefaʾ|Kéfāʾ]] s'adresse à des gens tirés de l'ombre. Elle les appelle un peuple mis à part, « *afin que vous* exangeilēte *les hauts faits de celui qui vous a appelés des ténèbres à sa lumière étonnante* » (*1 Pierre* 2:9).
 

@@ -12,7 +12,7 @@
 
 Le (*batrakhos* / βάτραχος) est la grenouille, et nos « batraciens » lui doivent leur nom. Une seule vision en fait paraître ici. De la bouche du dragon, de celle de la bête et de celle du faux **nāvīʾ** sortent « *trois* **řūaḥ** *impures, comme des* batrakhoi » (*Apocalypse* 16:13).
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, le mot est toujours (*tsəfařdéaʿ* / צְפַרְדֵּעַ | *batrakhos* / βάτραχος), douze fois sur douze. Ce sont les grenouilles de [[Mitsrayim|Mitsřayim]] : [[ʾAharon|ʾAhăřon]] étend la main sur les eaux, elles montent et couvrent l'**ʾèřèts** (*Exode* 8:2).
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot est toujours (*tsəfařdéaʿ* / צְפַרְדֵּעַ | *batrakhos* / βάτραχος), douze fois sur douze. Ce sont les grenouilles de [[Mitsrayim|Mitsřayim]] : [[ʾAharon|ʾAhăřon]] étend la main sur les eaux, elles montent et couvrent l'**ʾèřèts** (*Exode* 8:2 (8:6)).
 
 ## D'où nous le savons
 
