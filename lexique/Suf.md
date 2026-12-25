@@ -34,6 +34,14 @@ On ne le sait pas avec certitude. Le nom semble couvrir plusieurs eaux.
 
 [[Yonah|Yōnāh]], au fond de l'eau, dit : « *le sūf s'est enroulé autour de ma tête* » (*Jonas* 2:6 (2:5)). Ce sont des algues. Et *Deutéronome* 1:1 nomme un Sūf tout court, près de l'endroit où [[Mosheh|Moshèh]] parle au peuple. On ne sait pas si c'est un village, ou la mer.
 
+## En grec
+
+*THA-las-sa* — on appuie sur *THA*.
+
+Ici, le grec ne reprend pas le nom hébreu. Il en met un autre : (*Eruthra Thalassa* / Ἐρυθρὰ Θάλασσα), la mer Rouge (*Actes* 7:36 ; *Hébreux* 11:29).
+
+*Thalassa* est la mer, *eruthros* veut dire rouge. Le mot *sūf* n'est pas transcrit, et les joncs qu'il nomme ne paraissent plus.
+
 ## Voir aussi
 
 Celui qui étend la main : [[Mosheh|Moshèh]]. Le pays qu'on quitte : [[Mitsrayim|Mitsřayim]]. L'autre eau qui s'arrête : le [[Yarden|Yařdén]].
@@ -44,7 +52,10 @@ Celui qui étend la main : [[Mosheh|Moshèh]]. Le pays qu'on quitte : [[Mitsrayi
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סוּף : les joncs, puis la mer.
 - [« Red Sea », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/R/red-sea.html), 1939 : le nom et les deux golfes. Pour *Deutéronome* 1:1, [« Suph », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/suph.html), 1939.
 - [« Yam Suph », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Yam_Suph) : les emplacements proposés, et le mot égyptien *pꜣ-ṯwfj*, « le marais des papyrus », relevé par James Hoffmeier.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 5488 · סוּף
+G2063 · Ἐρυθρός
+G2281 · Θάλασσα

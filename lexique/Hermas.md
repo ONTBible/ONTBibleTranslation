@@ -25,6 +25,6 @@ Après Hermas viennent « *les frères qui sont avec eux* ». Leurs noms à eu
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2057 · Ἑρμᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἑρμᾶς.

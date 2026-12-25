@@ -21,6 +21,6 @@ On ne sait pas ce qui l'opposait à [[Suntukhe|Suntukhē]]. La lettre devait êt
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2136 · Εὐοδία
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Εὐοδία.

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Un semeur puise dans son sac et compte ses grains. Il sème (*feidomenōs* / φειδομένως), en épargnant. L'adverbe est tiré du verbe *feidomai*, « épargner » : la main qui se retient pour garder.
+Semer (*feidomenōs* / φειδομένως), c'est semer en épargnant le grain. L'adverbe est tiré du verbe *feidomai*, « épargner » : la main se retient, pour garder.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] l'écrit deux fois de suite, à propos d'une collecte : « *Celui qui sème* feidomenōs, feidomenōs *aussi il moissonnera* » (*2 Corinthiens* 9:6). En grec, les deux mots se touchent. Le geste et la récolte ont ==la même mesure==.
 

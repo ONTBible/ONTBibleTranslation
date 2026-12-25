@@ -28,6 +28,14 @@ Il engendre [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]], qui engendre [[Noaḥ]]. 
 
 Les autres textes anciens comptent autrement. Le Pentateuque samaritain lui donne 720 ans, et il meurt encore l'année des eaux. D'anciens manuscrits de la Septante le font engendrer à 167 ans, et alors il aurait vécu ==quatorze ans après le **mabbūl**==, sans être monté dans l'arche. D'autres manuscrits portent 187, comme l'hébreu : c'est sans doute la correction d'un copiste qui avait compté.
 
+## En grec
+
+*ma-thou-sa-LA* — on appuie sur *LA*.
+
+*Luc* l'appelle (*Mathousala* / Μαθουσαλά). Deux sons de l'hébreu manquent au grec. Le *sh* devient *s*. Le *ḥ* de la fin tombe, et le nom s'arrête sur la voyelle *a*.
+
+Aucune terminaison n'est ajoutée. Notre « Mathusalem » a gardé le début de cette forme.
+
 ## Voir aussi
 
 Sa maison : [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son père, [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] son fils, [[Noaḥ]] son petit-fils.
@@ -45,7 +53,9 @@ Ce que son **shém** touche : le **mabbūl** dont le chapitre laisse calculer la
 ## Formes
 
 Məthūshèlaḥ
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 4968 · מְתוּשֶׁלַח
+G3103 · Μαθουσαλά

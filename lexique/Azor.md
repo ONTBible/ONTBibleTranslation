@@ -29,6 +29,6 @@ Son fils : [[Tsadoq-fils-d-Azor|Tsādōq]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G107 · Ἀζώρ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀζώρ.

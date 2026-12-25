@@ -35,6 +35,18 @@ Chez *Jean*, elle est ==la première à le voir==, et la première envoyée dire
 
 ==Le texte ne dit pas ce qu'une tradition plus tardive lui a prêté.== À Rome, vers l'an 591, une homélie du pape Grégoire l'a fondue avec la pécheresse anonyme de *Luc* 7:36-50 et avec [[Miryam-de-Beit-Anyah|Miřyām]], et l'Occident l'a lue ainsi pendant près de quatorze siècles. C'est de là que vient la prostituée repentie des tableaux. Les textes, eux, donnent à chacune son nom, son lieu et sa scène.
 
+## En grec
+
+*mag-da-lè-NÈ* — on appuie sur *NÈ*.
+
+*ma-RI-a* — on appuie sur *RI*.
+
+*ma-ri-AM* — on appuie sur *AM*.
+
+Son nom s'écrit (*Maria* / Μαρία) ou (*Mariam* / Μαριάμ) ; seule la seconde forme garde le *m* final de l'hébreu. *Matthieu* emploie les deux : *Maria* en 27:56, *Mariam* en 27:61.
+
+On l'appelle aussi (*Magdalēnē* / Μαγδαληνή), « celle de Migdāl ». Le *i* de *Migdāl* y est devenu *a*, et la fin *-ēnē* la rattache à ce lieu. Notre « Madeleine » vient de là.
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Miryam-sœur-de-Mosheh|Miřyām, sœur de Moshèh]], la première ; [[Miryam-mère-de-Yeshuaʿ|Miřyām, mère de Yéshūaʿ]] ; [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]].
@@ -62,5 +74,8 @@ Sept autres personnes le portent.
 ## Source
 
 — · מִרְיָם
+G3094 · Μαγδαληνή
+G3137 · Μαρία
+G3137 · Μαριάμ
 
 L'hébreu connaît ce nom par la sœur de Moshèh (4813). Celle de Migdal ne paraît dans aucun verset hébreu : elle ne nous vient que du grec, Μαρία ou Μαριάμ. C'est le même nom.

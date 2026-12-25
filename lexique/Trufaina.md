@@ -24,6 +24,6 @@ Elle est nommée avec [[Trufosa|Trufōsa]], dont le nom vient du même mot. Éta
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5170 · Τρύφαινα
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τρύφαινα.

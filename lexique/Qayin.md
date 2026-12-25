@@ -49,6 +49,14 @@ Qayin s'établit au pays de [[Nōd]]. Puis il bâtit une ville, ==la première q
 
 À la septième génération, en comptant la sienne, sa famille donne trois commencements : la tente et les troupeaux avec [[Yāvāl]], la lyre et la flûte avec [[Youval|Yūvāl]], le bronze et le fer avec [[Tūval-Qayin]]. Leur père [[Lamekh-fils-de-Metoushael|Lèmèkh]] chante qu'il a tué pour une blessure : « *Qayin sera vengé sept fois, et [[Lamekh-fils-de-Metoushael|Lèmèkh]] soixante-dix-sept* » (*Genèse* 4:24).
 
+## En grec
+
+*KA-in* — on appuie sur *KA*.
+
+Le Nouveau Testament l'appelle (*Kain* / Κάϊν). Le grec n'a pas le son *q*, fait au fond de la gorge : il met un *k*. Il n'a pas de lettre pour le *y* non plus, et les deux voyelles se suivent, *a* puis *i*.
+
+Le nom ne reçoit pas de terminaison. Notre « Caïn » vient de là.
+
 ## Voir aussi
 
 Sa maison : [[Ḥawwāh]] sa mère, [[Hèvèl]] et [[Shet|Shéth]] ses frères, [[Ḥanokh-fils-de-Qayin|Ḥănōkh]] son fils.
@@ -64,7 +72,9 @@ Le peuple qui porte le même nom : les [[Qeni|Qénites]].
 - [*Encyclopaedia Judaica*, « Cain »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cain), qui traduit le nom par « forgeron » et rappelle que le signe protège.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 102 à 113, sur la phrase difficile de *Genèse* 4:1, sur le signe et sur les Qénites.
 - [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN04.htm), *Genèse* 4:1.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 7014 b · קַיִן
+G2535 · Κάϊν

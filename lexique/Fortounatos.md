@@ -25,6 +25,6 @@ Ont-ils apporté cette lettre ? Sont-ils repartis avec la réponse ? C'est possi
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5415 · Φορτουνᾶτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φορτουνᾶτος.

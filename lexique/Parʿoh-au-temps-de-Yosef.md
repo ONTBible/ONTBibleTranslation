@@ -44,6 +44,14 @@ La faim dure. Pour avoir du pain, les gens de [[Mitsrayim|Mitsřayim]] donnent l
 
 Plus tard se lèvera à [[Mitsrayim|Mitsřayim]] un autre **mèlèkh**, « *qui n'avait pas connu [[Yosef-fils-de-Yaʿaqov|Yōséf]]* » (*Exode* 1:8).
 
+## En grec
+
+*fa-ra-O* — on appuie sur *O*.
+
+Les *Actes* l'appellent (*Faraō* / Φαραώ). Le *p* de l'hébreu est devenu *f*. Le *ʿ*, que le grec ne sait pas écrire, est tombé, et un *a* se trouve à sa place.
+
+Le mot ne se décline pas. Le grec le traite comme un nom et ajoute le titre à côté : « *Faraō*, roi d'Égypte » (*Actes des apôtres* 7:10).
+
 ## Le même nom
 
 Huit autres personnes le portent.
@@ -63,9 +71,11 @@ Huit autres personnes le portent.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פַּרְעֹה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 6547.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 Plusieurs personnes portent ce nom ; le numéro 6547 est le leur à toutes.

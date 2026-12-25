@@ -36,6 +36,14 @@ Pour lui, la phrase s'accomplit vite. Hérode Agrippa « *fit mourir par l'ép�
 
 Sa mère, elle, était parmi les femmes qui regardaient de loin la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (Matthieu 27:55-56).
 
+## En grec
+
+*i-A-ko-bos* — on appuie sur *A*.
+
+Il s'appelle (*Iakōbos* / Ἰάκωβος). Le grec n'a pas de lettre pour le *ʿ*, et le *q* de *Yaʿăqov* est devenu un *k*. La terminaison *-os* permet de décliner le nom : *Iakōbon*, *Iakōbou*.
+
+Le [[Yaʿaqov-fils-de-Yitsḥaq|patriarche]], lui, reste *Iakōb*, sans terminaison. À l'œil, le grec sépare donc deux hommes qui portent le même nom hébreu.
+
 ## Voir aussi
 
 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], son frère. [[Kéfāʾ]], le troisième des proches.
@@ -61,6 +69,7 @@ Quatre autres personnes le portent.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
 Dans un verset hébreu, יַעֲקֹב désigne le patriarche. Cet homme-ci ne nous vient que du grec, Ἰάκωβος.
 

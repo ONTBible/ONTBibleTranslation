@@ -31,6 +31,6 @@ Une autre personne le porte.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G1216 · Δημήτριος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Δημήτριος.

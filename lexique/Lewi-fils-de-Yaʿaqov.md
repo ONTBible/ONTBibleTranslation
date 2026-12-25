@@ -24,6 +24,12 @@ Le texte compte ses années, ce qu'il ne fait pas pour tous ses frères : ==cent
 
 *Yōvəlīm* lit la scène de [[Shekhem|Shəkhèm]] autrement : c'est pour leur zèle que la descendance de Léwī est choisie pour être **kohén** (*Jubilés* 30:18). Léwī y rêve qu'on l'établit **kohén** (*Jubilés* 32:1), et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] mourant lui remet ses livres et ceux de ses pères, pour qu'il les garde (*Jubilés* 45:16). Qumrân a gardé en araméen un texte mis sous son nom, que l'ONT range dans les *Nistāřōth* : la *Tsawwāʾath Léwī*.
 
+## En grec
+
+*léou-I* — on appuie sur *I*.
+
+La lettre aux Hébreux l'appelle (*Leui* / Λευί), en 7:5 et 7:9. Le *w* de l'hébreu y est devenu un *u*. Le nom n'a pas de terminaison grecque : il a la même forme dans « *les fils de Léwī* » et quand Léwī est le sujet de la phrase. Le lien avec *lāwāh*, « s'attacher », ne s'entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Léʾāh]] sa mère, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] son père ; [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]], son compagnon à [[Shekhem|Shəkhèm]] ; ses frères [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] et [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
@@ -44,9 +50,11 @@ Deux autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 64 fois, et la tribu y tient plus de place que l'homme. En Genèse 29:32-35, trois verbes « elle appela » sont au féminin ; celui de Léwī est au masculin.
 - [*Livre des Jubilés*, traduction de R. H. Charles](https://www.pseudepigrapha.com/jubilees/30.htm), chapitre 30 ; de même les chapitres [32](https://www.pseudepigrapha.com/jubilees/32.htm) et [45](https://www.pseudepigrapha.com/jubilees/45.htm). On y lit le choix de sa descendance, son rêve à [[Bet-ʾEl|Béth-ʾÉl]] et le don des livres.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לֵוִי. Pour eux, la racine et le sens du nom restent douteux : le lien avec « s'attacher » est celui que donne le verset. D'autres rapprochent le nom de Léʾāh, ou d'un mot d'Arabie méridionale pour un prêtre.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
 
 Les dictionnaires rangent ce nom sous le numéro 3878, celui de Léwī, la tribu : le texte hébreu y nomme la tribu plus souvent que l'homme dont elle tient son nom.

@@ -34,6 +34,14 @@ Des années plus tard, [[Dāwid]] est caché dans une grotte, et une garnison de
 
 *Michée* 5:1 (5:2) s'adresse à elle : « *et toi, Béth Lèḥèm [[ʾEfratah|ʾÈfřāthāh]], petite pour compter parmi les milliers de* [[Yehudah|Yəhūdāh]], *de toi sortira pour moi celui qui gouvernera* [[Yisřāʾél]] *— et ses origines sont d'autrefois, des jours* d'**ʿōlām**. » *Matthieu* 2 cite ce verset pour la naissance de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ; *Luc* 2:4 appelle Béth Lèḥèm « *la ville de* [[Dāwid]] ». Et quand le roi fait tuer les enfants du bourg, *Matthieu* 2:18 reprend *Jérémie* 31:15 : ==[[Řāḥél]] pleure ses enfants== — celle qui est enterrée sur ce chemin.
 
+## En grec
+
+*bèth-LÉ-ém* — on appuie sur *LÉ*.
+
+Les deux mots de (*Béth Lèḥèm* / בֵּית לֶחֶם) n'en font plus qu'un en grec : (*Bēthleem* / Βηθλέεμ). Le *ḥ*, que le grec n'a pas, est tombé, et deux *e* se suivent à sa place. Le nom n'a pas de terminaison grecque.
+
+Notre « Bethléem » vient de là. La maison et le pain ne s'y entendent plus.
+
 ## Voir aussi
 
 Ceux qui en viennent : [[Dāwid]], [[Yishai|Yishay]], [[Boʿaz]], [[Naʿomi|Noʿŏmī]], [[Rut|Řūth]].
@@ -57,3 +65,4 @@ Béth Lèḥèm
 ## Source
 
 1035 · בֵּית לֶחֶם
+G965 · Βηθλέεμ

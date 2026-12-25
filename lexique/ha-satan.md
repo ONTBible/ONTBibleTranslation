@@ -48,6 +48,12 @@ Il ne dit pas non plus que le serpent du Jardin, c'était lui. *Genèse* 3 ne co
 
 *Diabolos*, « celui qui accuse », est le mot que la Septante avait choisi pour traduire *ha-sātān*. Il a donné « diable » en français. D'où l'image qui nous vient tout de suite, et qu'il faut mettre de côté pour entendre *Job*.
 
+## En grec
+
+*sa-ta-NAS* — on appuie sur *NAS*.
+
+Le grec reprend le mot hébreu au lieu de le traduire : (*Satanas* / Σατανᾶς). Il lui ajoute *-as*, et le mot se décline comme un nom d'homme. Quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'adresse à lui, le *s* de la fin s'en va : *Satana* (*Matthieu* 4:10).
+
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 27 fois, dont 17 avec l'article, et le verbe *sātan* six fois.
@@ -55,7 +61,9 @@ Il ne dit pas non plus que le serpent du Jardin, c'était lui. *Genèse* 3 ne co
 - [Wilhelm Gesenius et Emil Kautzsch, *Gesenius' Hebrew Grammar*, chapitre 125](https://en.wikisource.org/wiki/Gesenius%27_Hebrew_Grammar/125), paragraphe f : sans article, en *1 Chroniques* 21:1, le mot est devenu un nom propre.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׂטָן : « adversaire », et le classement des emplois.
 - ==La Septante==, par l'alignement hébreu-grec du projet MACULA : *diabolos* chaque fois que l'alignement donne un mot, treize fois. Il est automatique ; on s'y fie pour un compte d'ensemble.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 36 fois.
 
 ## Source
 
 7854 · הַשָּׂטָן
+G4567 · Σατανᾶς

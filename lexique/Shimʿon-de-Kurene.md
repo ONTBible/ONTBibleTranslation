@@ -15,7 +15,7 @@
 
 ## Il rentrait des champs
 
-Shimʿōn vient de [[Kurene|Kurēnē]], une ville d'Afrique, à l'occident de [[Mitsrayim|Mitsřayim]]. Des [[Yehudah|Yəhūdīm]] y vivaient. Ce jour-là, il arrive de la campagne et passe sur la route, à [[Yerushalayim|Yəřūshālayim]]. Des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour le crucifier.
+Shimʿōn vient de [[Kurene|Kurēnē]], une ville d'Afrique, à l'occident de [[Mitsrayim|Mitsřayim]]. Des [[Ioudaioi|Yəhūdīm]] y vivaient. Ce jour-là, il arrive de la campagne et passe sur la route, à [[Yerushalayim|Yəřūshālayim]]. Des soldats emmènent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] pour le crucifier.
 
 Ils arrêtent Shimʿōn et l'obligent à porter la croix (*Marc* 15:21). Il n'a rien demandé. L'armée de [[Rome|Rōmē]] pouvait réquisitionner un passant pour une corvée. *Luc* précise qu'il marche « *derrière [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]* » (*Luc* 23:26).
 
@@ -24,6 +24,14 @@ Ils arrêtent Shimʿōn et l'obligent à porter la croix (*Marc* 15:21). Il n'a 
 *Marc* ajoute un détail que les autres n'ont pas : Shimʿōn est « *le père d'[[Alexandros-fils-de-Shimʿon-de-Kurene|Alexandros]] et de [[Roufos-fils-de-Shimʿon-de-Kurene|Roufos]]* ». Il ne dit pas qui ils sont. Ses premiers lecteurs devaient donc les connaître.
 
 Dans une lettre envoyée à [[Rome|Rōmē]], [[Shaʾul-de-Tarsos|Shāʾūl]] salue un [[Roufos-que-Shaʾul-salue-à-Rome|Roufos]] (*Romains* 16:13). Est-ce le fils de Shimʿōn ? On ne peut pas le savoir, car le nom était courant.
+
+## En grec
+
+*SI-mon* — on appuie sur *SI*.
+
+Trois évangiles le nomment, et tous écrivent (*Simōn* / Σίμων). Le grec n'a pas le *sh* : il a mis un *s*. Le *ʿ*, un son serré au fond de la gorge, a disparu sans laisser de trace.
+
+Dans ces trois versets, on lit même *Simōna* : le *a* est une terminaison grecque, celle de l'homme que l'on prend et que l'on charge.
 
 ## Voir aussi
 
@@ -54,5 +62,6 @@ Onze autres personnes le portent.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σίμων. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

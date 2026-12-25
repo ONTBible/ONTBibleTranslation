@@ -36,6 +36,12 @@ La mémoire des premières générations l'a appelé ==le Juste== ; en grec, *ho
 
 Une des *ʾIggəřōth* porte le nom de Yaʿăqov, et la tradition la lui attribue. Elle s'adresse « *aux douze tribus qui sont dans la dispersion* » (Jacques 1:1). Sa date et son auteur se discutent. L'ONT la place avant le *Ḥurban*, la ruine du temple.
 
+## En grec
+
+*i-A-ko-bos* — on appuie sur *A*.
+
+Son nom grec est (*Iakōbos* / Ἰάκωβος). Le *ʿ* de *Yaʿăqov* n'est pas écrit, faute de lettre grecque, et le *q* est devenu un *k*. Avec *-os*, le nom se décline : *Iakōbou* dans *Marc* 6:3, *Iakōbō* dans *Actes* 12:17.
+
 ## Voir aussi
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], le patriarche dont il porte le nom. [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov, fils de Zavday]], l'un des Douze, à ne pas confondre avec lui.
@@ -65,5 +71,6 @@ Quatre autres personnes le portent.
 ## Source
 
 — · יַעֲקֹב
+G2385 · Ἰάκωβος
 
 Dans un verset hébreu, יַעֲקֹב désigne le patriarche. Cet homme-ci ne nous vient que du grec, Ἰάκωβος.

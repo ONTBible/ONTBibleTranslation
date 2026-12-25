@@ -17,6 +17,14 @@
 
 Le mot grec est celui du travail qui fatigue. [[Shaʾul-de-Tarsos|Shāʾūl]] ne dit pas ce qu'elle a fait : les gens de [[Rome|Rōmē]] le savaient sans doute. Plusieurs femmes portent ce nom autour de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], dont [[Miryam-mère-de-Yeshuaʿ|sa mère]]. Rien ne permet de dire que celle-ci soit l'une d'elles.
 
+## En grec
+
+*ma-ri-AM* — on appuie sur *AM*.
+
+Dans l'édition que nous suivons, [[Shaʾul-de-Tarsos|Shāʾūl]] la salue sous le nom de (*Mariam* / Μαριάμ). Le *i* de la première syllabe est devenu *a*, et le *m* final de l'hébreu est resté.
+
+L'autre forme du nom, *Maria* (Μαρία), a perdu ce *m*. C'est d'elle que vient notre « Marie ».
+
 ## Le même nom
 
 Sept autres personnes le portent.
@@ -38,5 +46,6 @@ Sept autres personnes le portent.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαριάμ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Μαρία. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

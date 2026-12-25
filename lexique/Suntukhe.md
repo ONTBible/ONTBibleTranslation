@@ -4,7 +4,7 @@
 
 *sun-TU-khè* — on appuie sur *TU*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *u* : le *u* de « lune ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
@@ -25,6 +25,6 @@ Il dit aussi pourquoi elles comptent : « *Elles ont combattu avec moi pour l'a
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4941 · Συντύχη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Συντύχη.

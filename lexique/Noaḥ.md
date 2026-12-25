@@ -51,6 +51,14 @@ Il meurt à neuf cent cinquante ans. De ses trois fils, [[Shem-fils-de-Noaḥ|Sh
 
 *Ézéchiel* 14:14 le nomme avec deux autres hommes connus pour leur **tsədāqāh**. Et dans *Ésaïe* 54:9, **YHWH** rappelle son serment : il a juré que « *les eaux de Noaḥ* » ne passeraient plus sur l'**ʾèřèts**.
 
+## En grec
+
+*NO-é* — on appuie sur *NO*.
+
+Le Nouveau Testament l'appelle (*Nōe* / Νῶε). Le grec n'a pas le son *ḥ* : il est tombé, et le nom s'arrête sur une voyelle, *e*, là où l'hébreu fait entendre un petit *a* avant le *ḥ*.
+
+Le nom ne se décline pas : *Nōe* entre dans l'arche, et l'on dit de même « les jours de *Nōe* ». Notre « Noé » vient de là.
+
 ## Voir aussi
 
 Sa maison : [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] son père, [[Shem-fils-de-Noaḥ|Shém]], [[Ḥām]] et [[Yafet|Yèfèth]] ses fils.
@@ -65,7 +73,9 @@ Où la *tévāh* se pose : [[ʾĂřāřāt]].
 - [*Bereshit Rabbah*, 25, 2](https://www.sefaria.org/Bereshit_Rabbah.25.2) : « l'explication ne correspond pas au nom ».
 - [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN05.htm), *Genèse* 5:29.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, pages 133 à 134, pour l'origine incertaine du nom et pour le lien proposé avec la vigne.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 8 fois.
 
 ## Source
 
 5146 · נֹחַ
+G3575 · Νῶε

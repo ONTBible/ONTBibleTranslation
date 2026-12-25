@@ -4,7 +4,7 @@
 
 *i-A-son* — on appuie sur *A*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
 ## Le **Shém**
@@ -13,7 +13,7 @@
 
 ## La foule à sa porte
 
-Iasōn habite [[Thessalonike|Thessalonikē]]. Il loge [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]], venus annoncer que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est l'Oint. Plusieurs les suivent. Des [[Yehudah|Yəhūdīm]] de la ville en sont jaloux. Ils ramassent des hommes qui traînent sur la place, forment une bande et se jettent sur la maison d'Iasōn (*Actes* 17:5).
+Iasōn habite [[Thessalonike|Thessalonikē]]. Il loge [[Shaʾul-de-Tarsos|Shāʾūl]] et [[Silas]], venus annoncer que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est l'Oint. Plusieurs les suivent. Des [[Ioudaioi|Yəhūdīm]] de la ville en sont jaloux. Ils ramassent des hommes qui traînent sur la place, forment une bande et se jettent sur la maison d'Iasōn (*Actes* 17:5).
 
 Les deux hommes n'y sont pas. ==On traîne donc Iasōn à leur place, avec quelques frères, devant les chefs de la ville.== « *Ces gens qui ont mis le monde sens dessus dessous sont ici aussi* », crient-ils, et Iasōn les a reçus (*Actes* 17:6-7). On les accuse d'agir contre les décrets de César, en disant qu'il y a un autre roi, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
@@ -30,6 +30,6 @@ Un Iasōn salue les disciples de [[Rome|Rōmē]] à la fin d'une lettre de [[Sha
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2394 · Ἰάσων
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰάσων.

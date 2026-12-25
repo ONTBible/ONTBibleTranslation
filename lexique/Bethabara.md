@@ -32,4 +32,4 @@ Au IVᵉ siècle, Eusèbe écrit que l'on montre l'endroit, et que des frères v
 
 ## Source
 
-— · Βηθαβαρά
+G963 · Βηθανία

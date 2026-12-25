@@ -5,7 +5,7 @@
 *hi-ké-SI-a* — on appuie sur *SI*.
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 

@@ -28,6 +28,14 @@ On lui crève les yeux. L'homme qui porte le soleil dans son **shém** tourne la
 
 Ses cheveux repoussent. Dans la maison de [[Dagon]], entre deux colonnes, il appelle **ʾĂdonāy YHWH** : *souviens-toi de moi*. Et son dernier mot porte **nèfèsh** — *tāmōth nafshī ʿim-[[Pelishtim|Pəlishtīm]]* (*tāmōth nafshī ʿim-Pəlishtīm* / תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים), ==que ma **nèfèsh** meure avec les [[Pelishtim|Pəlishtīm]]==. Le texte compte : il en fit mourir plus par sa mort que par sa vie (*Juges* 16:30).
 
+## En grec
+
+*sam-PSON* — on appuie sur *PSON*.
+
+L'épître aux *Hébreux* écrit (*Sampsōn* / Σαμψών). L'hébreu a deux fois le son *sh*. Le grec, qui ne l'a pas, a mis deux fois un *s*. Entre le *m* et le second *s*, un *p* est apparu, et le *i* est devenu un *a*.
+
+En hébreu, on entend le soleil dans ce nom, *shèmèsh*. En grec, on ne l'entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Mānōaḥ]] son père. Celle qui le livre : [[Delilah|Dəlīlāh]]. Ceux qu'il combat : les [[Pelishtim|Pəlishtīm]], et [[ʿAzzāh]] où il meurt.
@@ -42,3 +50,4 @@ Sa maison : [[Mānōaḥ]] son père. Celle qui le livre : [[Delilah|Dəlīlāh]
 ## Source
 
 8123 · שִׁמְשׁוֹן
+G4546 · Σαμψών

@@ -30,6 +30,12 @@ Leur plus grand héritage est leur langue. Une scène le montre, en 2 Rois 18:26
 
 Elle entre dans la Bible elle-même : une partie de Daniel (2:4 à 7:28), des passages d'Esdras, un verset de Jérémie (10:11), et deux mots de [[Lavan|Lāvān]] dans la Genèse (31:47). Le *Sefar Gibbaraya* est écrit dans cette langue.
 
+## En grec
+
+*su-RI-a* — on appuie sur *RI*.
+
+Ici, le grec ne recopie pas l'hébreu (*ʾĂřām* / אֲרָם). Il emploie un autre nom : (*Suria* / Συρία), la Syrie. L'homme de ce pays est (*Suros* / Σύρος), et *Luc* 4:27 le dit de [[Naʿaman|Naʿămān]]. Aucun des deux mots ne laisse voir *ʾĂřām*.
+
 ## Voir aussi
 
 Sa maison : [[Shem-fils-de-Noaḥ|Shém]] son père ; ses frères [[ʿÉlām]], [[ʾAssur|ʾAshshūř]], [[ʾAřpakhshad]], [[Loud|Lūd]].
@@ -49,7 +55,9 @@ Deux autres personnes le portent.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲרָם, pour le peuple et son nom assyrien, *Aramu*. ==Klein==, *Etymological Dictionary*, donne la lecture « haut pays », que Brown, Driver et Briggs citent avec réserve.
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1), 1926, volume I, n° 287, pour les vingt-huit passages de l'Euphrate.
 - [*Encyclopaedia Judaica*, « Aramaic »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aramaic), pour la langue officielle des Perses et la liste des passages araméens de la Bible.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 9 fois.
 
 ## Source
 
 758 · אֲרָם
+G4947 · Συρία

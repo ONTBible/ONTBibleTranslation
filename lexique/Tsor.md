@@ -37,6 +37,14 @@ Le texte parle au roi d'une ville réelle, et lui prête une histoire qui remont
 
 La ville est toujours là au temps de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Des gens viennent de la région de Tsoř et de [[Tsidon|Tsīdon]] pour l'entendre (*Marc* 3:8). Il passe lui-même sur ce territoire, où une femme qui n'est pas de [[Yisřāʾél]] lui demande les miettes qui tombent de la table (*Marc* 7:24-30). Plus tard, un bateau décharge sa cargaison à Tsoř ; on y trouve des disciples, on reste sept jours, puis tous, ==femmes et enfants compris==, accompagnent les voyageurs hors de la ville et s'agenouillent sur le rivage pour prier (*Actes des apôtres* 21:3-6).
 
+## En grec
+
+*TU-ros* — on appuie sur *TU*.
+
+En grec, la ville s'appelle (*Turos* / Τύρος). Le *ts* de *Tsoř* est devenu un *t*, et le *o* un *u*. La terminaison *-os* permet de décliner le nom. Ses habitants sont les (*Turioi* / Τύριοι).
+
+*Matthieu* 11:21 la nomme à côté de [[Tsidon|Tsīdon]]. Les deux noms hébreux commencent par la même lettre, *ts*. En grec, l'un commence par *t*, l'autre par *s*.
+
 ## Voir aussi
 
 Sa voisine : [[Tsīdon]]. Ce qu'elle a fourni : les cèdres du [[Levanon|Ləvānōn]]. Celui qui l'a assiégée : [[Nevukhadnettsar|Nəvūkhadnètstsař]]. Ses soldats venus de loin : [[Pāřas]]. Ce qu'elle se disait : **kālīl**.
@@ -47,7 +55,9 @@ Sa voisine : [[Tsīdon]]. Ce qu'elle a fourni : les cèdres du [[Levanon|Ləvān
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée צֹר. Le nom s'écrit de même en phénicien, et *Ṣurru* en assyrien, dès les lettres d'Amarna. Klein donne au mot commun *tsoř* le sens de « *rocher, silex* ».
 - [Pline l'Ancien, *Histoire naturelle*, V, 76](https://en.wikisource.org/wiki/Natural_History_%28Rackham,_Jones,_%26_Eichholz%29/Book_5) : l'île était séparée de la terre par un bras de mer très profond, large de sept cents pas. [Strabon, *Géographie*, XVI, 2, 23](https://www.gutenberg.org/ebooks/44886), raconte la chaussée d'Alexandre et les deux ports.
 - [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/EZK28.htm), *Ézéchiel* 28:14 : « *avec le keroub, je t'ai placé sur la montagne sainte de Dieu* ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 12 fois.
 
 ## Source
 
 6865 · צֹר
+G5184 · Τύρος

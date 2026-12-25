@@ -30,6 +30,14 @@ C'est d'abord le nom d'un fils de [[Léʾāh]], né d'un marché entre deux sœu
 
 Et elle donne un roi au septentrion : [[Baʿshaʾ|Baʿshāʾ]], ==de la maison de Yissākhāř==, qui conspire et prend le trône (*1 Rois* 15:27).
 
+## En grec
+
+*is-sa-KHAR* — on appuie sur *KHAR*.
+
+L'*Apocalypse* écrit (*Issakhar* / Ἰσσαχάρ), quand elle nomme les tribus (7:7). Le *yi* du début est devenu un simple *i*. Le grec a deux *s*, et son *kh* répond à celui de l'hébreu.
+
+Le nom n'a pas de terminaison grecque. Le salaire, *sākhāř*, ne s'y entend plus.
+
 ## Voir aussi
 
 L'homme dont elle porte le nom : [[Yissakhar-fils-de-Yaʿaqov|Yissākhāř]].
@@ -43,9 +51,11 @@ Le mot de son verset le plus cité : **bīnāh**.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 43 fois : 35 pour la tribu, sept pour l'homme, et une pour un portier du sanctuaire (*1 Chroniques* 26:5).
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יִשָּׂשכָר. Ils donnent les deux lectures, « il y a un salaire » et « homme de salaire », et tiennent l'étymologie pour incertaine.
 - [Geoffrey Khan, *The Tiberian Pronunciation Tradition of Biblical Hebrew*](https://doi.org/10.11647/OBP.0163), 2020, volume I, page 103, pour les deux façons de lire le nom. La seconde lui paraît d'abord plus ancienne ; mais elle peut aussi n'être qu'un soin de lecture, pour ne pas confondre deux lettres voisines.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 3485 · יִשָּׂשכָר
+G2466 · Ἰσσαχάρ
 
 Ce numéro vaut aussi pour l'homme, sept fois, et un portier de la maison d'ʿOved-ʾEdom (*1 Chroniques* 26:5) ; le texte hébreu y nomme la tribu bien plus souvent, trente-cinq fois.

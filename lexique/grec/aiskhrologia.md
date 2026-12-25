@@ -4,7 +4,7 @@
 
 *aïs-khro-lo-GI-a* — on appuie sur *GI*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *g* : toujours dur, comme dans « gare ».

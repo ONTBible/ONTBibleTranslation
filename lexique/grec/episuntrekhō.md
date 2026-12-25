@@ -4,7 +4,7 @@
 
 *é-pi-sun-TRÉ-kho* — on appuie sur *TRÉ*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *u* : le *u* de « lune ».
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.

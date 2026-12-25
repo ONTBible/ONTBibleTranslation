@@ -25,6 +25,6 @@ Ces derniers mots laissent penser à un petit groupe qui se réunissait, quelque
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G799 · Ἀσύγκριτος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀσύγκριτος.

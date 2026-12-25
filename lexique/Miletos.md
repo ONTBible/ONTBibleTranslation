@@ -34,4 +34,4 @@ Celui qu'on y laisse malade : [[Trofimos|Trofimos]]. Celui qui fait ses adieux :
 
 ## Source
 
-— · Μίλητος
+G3399 · Μίλητος

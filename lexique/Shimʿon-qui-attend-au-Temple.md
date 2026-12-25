@@ -33,6 +33,14 @@ Puis il se tourne vers [[Miryam-mère-de-Yeshuaʿ|Miřyām]]. À cause de cet en
 
 Le récit ne parle plus de lui. On l'imagine souvent très vieux, parce qu'il parle de s'en aller. Le texte ne le dit pas. Des chrétiens chantent encore sa prière.
 
+## En grec
+
+*su-mé-ON* — on appuie sur *ON*.
+
+Dans (*Sumeōn* / Συμεών), le *sh* de l'hébreu est devenu un *s*, car le grec n'a pas ce son. Le *ʿ*, serré au fond de la gorge, a disparu, mais un *e* se lit à cet endroit : le nom a trois temps, là où l'hébreu en a deux.
+
+Il ne prend pas de terminaison. Notre « Siméon » vient de cette forme, et notre « Simon » de l'autre.
+
 ## Voir aussi
 
 L'enfant : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ses parents : [[Miryam-mère-de-Yeshuaʿ|Miřyām]] et [[Yosef-epoux-de-Miryam|Yōséf]]. Celle qui arrive à la même heure, et qui a quatre-vingt-quatre ans ou plus : [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
@@ -63,5 +71,6 @@ Treize autres personnes le portent, sans compter [[Kefaʾ|Kéfāʾ]], qui s'appe
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 Cet homme ne nous vient que du grec de *Luc*, Συμεών. L'hébreu donné ici est le nom qui se tient derrière.

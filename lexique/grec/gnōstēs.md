@@ -11,7 +11,7 @@
 
 Un procès demande quelqu'un qui connaisse l'affaire. Le (*gnōstēs* / γνώστης) est celui qui sait : l'expert qu'on appelle pour estimer, le garant, et parfois le devin, qui connaît l'avenir.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] doit se défendre devant le roi [[Agrippas]]. Il s'en dit heureux, « *surtout parce que tu es* gnōstēn *de toutes les coutumes et des questions des Yəhūdīm* » (*Actes* 26:3). Puis il lui demande de l'écouter avec patience. L'accusation porte sur des affaires de ce peuple : il parle à un homme qui peut les suivre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] doit se défendre devant le roi [[Agrippas]]. Il s'en dit heureux, « *surtout parce que tu es* gnōstēn *de toutes les coutumes et des questions des* Yəhūdīm » (*Actes* 26:3). Puis il lui demande de l'écouter avec patience. L'accusation porte sur des affaires de ce peuple : il parle à un homme qui peut les suivre.
 
 ## D'où nous le savons
 

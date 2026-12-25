@@ -13,7 +13,7 @@
 
 ## Le jour qui s'est retourné
 
-[[Haman|Hāmān]] avait fait tirer un jour au sort pour tuer tous les [[Yehudah|Yəhūdīm]] de l'empire : le treize du mois de ʾĂdāř. Quand ce jour arrive, [[Haman|Hāmān]] est mort, et une seconde loi permet aux [[Yehudah|Yəhūdīm]] de se défendre.
+[[Haman|Hāmān]] avait fait tirer un jour au sort pour tuer tous les [[Ioudaioi|Yəhūdīm]] de l'empire : le treize du mois de ʾĂdāř. Quand ce jour arrive, [[Haman|Hāmān]] est mort, et une seconde loi permet aux [[Ioudaioi|Yəhūdīm]] de se défendre.
 
 À [[Shushan|Shūshan]], cinq cents hommes sont tués, et dix fils de [[Haman|Hāmān]] avec eux. ʾAspāthāʾ est le troisième que l'on nomme (*Esther* 9:7).
 

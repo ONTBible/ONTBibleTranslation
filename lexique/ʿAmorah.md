@@ -26,6 +26,14 @@ Mais le plus dur n'est pas dit aux étrangers. *Ésaïe* parle à [[Yerushalayim
 
 Le verset d'avant avait pourtant laissé une ouverture. Si **YHWH** ne nous avait gardé un petit reste, « *nous aurions été comme* [[Sedom|Sədom]] » (1:9). ==Ce qui sépare les deux villes, ce n'est pas qu'on soit meilleur. C'est qu'un reste a été gardé.==
 
+## En grec
+
+*GO-mor-ra* — on appuie sur *GO*.
+
+Le Nouveau Testament écrit (*Gomorra* / Γόμορρα). Le *r* de l'hébreu est doublé, et le *h* de la fin a disparu.
+
+Le grec décline ce nom de deux façons. *Matthieu* 10:15 dit *Gomorrōn*, comme un pluriel. *2 Pierre* 2:6 dit *Gomorras*, comme un singulier. Les quatre fois, [[Sedom|Sədom]] est nommée juste avant.
+
 ## Voir aussi
 
 Les villes de la plaine : [[Sedom|Sədom]], [[ʾAdmah|ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] et [[Belaʿ|Bèlaʿ]].
@@ -37,7 +45,9 @@ Son roi : [[Birshaʿ|Biřshaʿ]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix-neuf fois, toujours avec Sədom.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֲמֹרָה : la forme grecque, et le son qu'elle laisse entendre au début du mot.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Gomorrah), éditions Zondervan, à l'article « Gomorrah » : le sens et l'emplacement inconnus.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 4 fois.
 
 ## Source
 
 6017 · עֲמֹרָה
+G1116 · Γόμορρα

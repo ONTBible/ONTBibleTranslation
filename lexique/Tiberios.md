@@ -42,6 +42,7 @@ Il demande encore s'il doit mettre en croix leur **mèlèkh**. Les premiers des 
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2541 · Καῖσαρ
+G5086 · Τιβέριος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τιβέριος.

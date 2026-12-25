@@ -49,4 +49,4 @@ Ses gens : [[Trofimos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], [[Alexand
 
 ## Source
 
-— · Ἔφεσος
+G2181 · Ἔφεσος

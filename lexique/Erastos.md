@@ -30,6 +30,6 @@ Est-ce un seul homme dans ces trois passages ? Celui d'*Actes* voyage avec [[Sh
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2037 · Ἔραστος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἔραστος.

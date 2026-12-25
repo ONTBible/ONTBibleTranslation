@@ -11,7 +11,7 @@
 
 Parler pour ne rien dire, débiter des sottises : (*fluareō* / φλυαρέω). Chez les Grecs, on le lance à celui dont on juge le discours creux. Quand le verbe vise quelqu'un, il devient plus méchant : on raconte n'importe quoi contre lui.
 
-C'est ce que l'Ancien reproche à [[Diotrefes|Diotrefēs]], qui refuse de le recevoir : « *je rappellerai les œuvres qu'il fait,* fluarōn *contre nous avec des paroles mauvaises* » (*3 Jean* 1:10). Le verbe dit que ces paroles sont vides, et l'adjectif qu'elles font du mal.
+C'est ce que l'Ancien reproche à [[Diotrefes|Diotrefēs]], qui refuse de le recevoir : « *je rappellerai les œuvres qu'il fait,* fluarōn *contre nous avec des paroles mauvaises* » (*3 Jean* 1:10).
 
 ## D'où nous le savons
 

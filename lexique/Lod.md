@@ -24,6 +24,12 @@ La nouvelle va vite. À [[Yafo|Yāfō]], une femme qui aidait les pauvres vient 
 
 La ville existe toujours, et elle porte toujours ce nom.
 
+## En grec
+
+*LUD-da* — on appuie sur *LUD*.
+
+Le petit nom hébreu a grandi : (*Lod* / לֹד) devient (*Ludda* / Λύδδα). Le *o* est devenu *u*, le *d* est doublé, et un *-a* s'ajoute à la fin. Cette fin peut changer avec la phrase : *Actes* 9:38 écrit *Luddas* (Λύδδας), « de Ludda », quand il dit que la ville est près de [[Yafo|Yāfō]].
+
 ## Voir aussi
 
 Celui qui s'y lève : [[Aineas]]. Celui qui y passe : [[Kefaʾ|Kéfāʾ]]. Les voisines : [[ʾOno|ʾŌnō]], [[Ḥadid|Ḥādīd]] et [[Ge-Ḥarashim|Gé Ḥăřāshīm]], la vallée des artisans.
@@ -39,3 +45,4 @@ Celui qui s'y lève : [[Aineas]]. Celui qui y passe : [[Kefaʾ|Kéfāʾ]]. Les v
 ## Source
 
 3850 · לֹד
+G3069 · Λύδδα

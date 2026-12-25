@@ -22,13 +22,13 @@ C'est une ville de l'intérieur, en [[Asia]], la province de [[Rome|Rōmē]] à 
 
 Dans l'*Apocalypse*, [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] écrit à l'assemblée de Thuateira ce que lui dicte [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le début est un éloge : « *Tes dernières œuvres sont plus nombreuses que les premières* » (2:19).
 
-Puis vient le reproche. Une femme y enseigne. Le texte l'appelle [[ʾIzevel|ʾĪzèvèl]], du nom d'une reine d'autrefois. Elle égare les serviteurs de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : ils se livrent à la débauche et mangent de la viande offerte aux idoles (2:20). Dans une ville d'associations, la question se posait souvent : leurs repas se tenaient en l'honneur des dieux.
+Puis vient le reproche. Une femme y enseigne. Le texte l'appelle [[ʾIzevel-de-Thuateira|ʾĪzèvèl]], du nom d'une reine d'autrefois. Elle égare les serviteurs de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : ils se livrent à la débauche et mangent de la viande offerte aux idoles (2:20). Dans une ville d'associations, la question se posait souvent : leurs repas se tenaient en l'honneur des dieux.
 
 À ceux qui n'ont pas suivi cette femme, il ne demande qu'une chose : « *Ce que vous avez, tenez-le jusqu'à ce que je vienne* » (2:25).
 
 ## Voir aussi
 
-La marchande de pourpre : [[Ludia|Ludia]]. Le nom donné à la femme qui enseigne : [[ʾIzevel|ʾĪzèvèl]].
+La marchande de pourpre : [[Ludia|Ludia]]. Le nom donné à la femme qui enseigne : [[ʾIzevel-de-Thuateira|ʾĪzèvèl]].
 
 ## D'où nous le savons
 
@@ -38,6 +38,6 @@ La marchande de pourpre : [[Ludia|Ludia]]. Le nom donné à la femme qui enseign
 
 ## Source
 
-— · Θυάτειρα
+G2363 · Θυάτειρα
 
 Ce nom ne nous vient que du grec.

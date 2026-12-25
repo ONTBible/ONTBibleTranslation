@@ -4,7 +4,7 @@
 
 *éous-KHÈ-mon* — on appuie sur *KHÈ*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 

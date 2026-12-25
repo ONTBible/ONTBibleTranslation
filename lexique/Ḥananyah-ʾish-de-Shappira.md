@@ -30,6 +30,14 @@ Trois heures après, sa femme vient, sans savoir ce qui est arrivé, et dit le m
 
 [[Kefaʾ|Kéfāʾ]] ne prononce aucune sentence sur lui : il lui pose deux questions, et Ḥănanyāh tombe. ==Le texte ne dit pas qui l'a frappé==, et il ne le commente pas.
 
+## En grec
+
+*ha-na-NI-as* — on appuie sur *NI*.
+
+Dans (*Hananias* / Ἁνανίας), le souffle du début tient la place du *ḥ*, que le grec n'a pas. La fin *-yāh* est devenue *-ias*, et elle se décline. On lit *Hananias* dans le récit, et *Hanania* quand on lui parle (*Actes* 5:1 et 5:3).
+
+L'hébreu finit par *Yāh*. Le grec ne le laisse plus entendre.
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Ḥananyah-fils-de-ʿAzzur|Ḥănanyāh, fils de ʿAzzūř]], le **nāvīʾ** de [[Givʿōn]] qui brise le joug ; [[Ḥananyah-compagnon-de-Daniyyeʾl|Ḥănanyāh, compagnon de Dāniyyéʾl]], renommé [[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]] à [[Bāvèl]]. ==Le grec a gardé le nom : c'est le même.==
@@ -67,5 +75,6 @@ Quinze autres personnes le portent.
 ## Source
 
 — · חֲנַנְיָה
+G367 · Ἁνανίας
 
 Il ne paraît dans aucun verset hébreu ; il ne nous vient que du grec, Ἁνανίας. Le nom hébreu a le numéro 2608 a, donné à Ḥănanyāh fils de ʿAzzūř.

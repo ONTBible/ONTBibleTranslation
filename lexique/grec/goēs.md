@@ -9,9 +9,9 @@
 
 ## Ce que le mot dit
 
-Le mot semble venir d'une plainte : *goaō*, c'est gémir, se lamenter. Le (*goēs* / γόης) serait d'abord celui qui crie ses formules. Les Grecs appellent ainsi le sorcier, puis l'escamoteur et le charlatan.
+Un homme prétend agir par des forces que les autres n'ont pas. Les Grecs l'appellent (*goēs* / γόης) : le sorcier, puis l'escamoteur et le charlatan. On rattache parfois le mot à *goaō*, gémir, se lamenter : le *goēs* aurait d'abord été celui qui se lamente.
 
-Une lettre à [[Timoteos|Timotheos]] annonce des temps durs : « *des hommes mauvais et des* goētes *iront vers le pire, égarant et égarés* » (*2 Timothée* 3:13). « Imposteurs » convient. Mais quelques lignes plus haut, la lettre a nommé deux hommes qui s'opposèrent à [[Mosheh|Moshèh]] (*2 Timothée* 3:8). La vieille couleur du mot, celle du sorcier, n'est peut-être pas loin.
+Une lettre à [[Timoteos|Timotheos]] annonce des temps durs : « *des hommes mauvais et des* goētes *iront vers le pire, égarant et égarés* » (*2 Timothée* 3:13). « Imposteurs » convient. La suite, « *égarant et égarés* », va dans ce sens. Celui de sorcier reste possible derrière.
 
 ## D'où nous le savons
 

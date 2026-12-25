@@ -52,6 +52,6 @@ Ceux qu'il y trouve : [[Kéfāʾ]], dans sa maison, et le péager [[Mattityahu|M
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2584 · Καφαρναούμ
 
 La ville ne nous vient que du grec des Bəsōřōth, Καφαρναούμ. Aucun livre de la Bible hébraïque ne la nomme. Ses deux mots sont hébreux, et le second y est comme nom de personne ; un recueil des sages écrit plus tard le nom de la ville, כפר נחום, sans voyelles. ==Aucune forme pointée ne peut donc être donnée sans la reconstruire.==

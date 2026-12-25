@@ -5,7 +5,7 @@
 *a-kri-BÉ-sté-ron* — on appuie sur *BÉ*.
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
 ## Ce que le mot dit

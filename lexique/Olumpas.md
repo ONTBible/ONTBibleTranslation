@@ -24,6 +24,6 @@ Puis [[Shaʾul-de-Tarsos|Shāʾūl]] élargit : « *Saluez-vous les uns les aut
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3652 · Ὀλυμπᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ὀλυμπᾶς.

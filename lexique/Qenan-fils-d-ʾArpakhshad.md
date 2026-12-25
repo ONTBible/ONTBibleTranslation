@@ -17,6 +17,14 @@ En hébreu, la *Genèse* passe directement d'un père à son fils : [[ʾArpakhsh
 
 ==Ce nom se lit dans la vieille traduction grecque de la *Genèse*==, qui compte ici une génération de plus. C'est sans doute elle que *Luc* suit. On ne sait pas si ce nom a été perdu dans le texte hébreu ou ajouté dans le grec.
 
+## En grec
+
+*ka-i-NAM* — on appuie sur *NAM*.
+
+*Luc* l'écrit (*Kainam* / Καϊνάμ), dans le texte grec que nous lisons. Le *q* de l'hébreu, un *k* du fond de la bouche, devient un simple *k*.
+
+La fin a bougé aussi : l'hébreu a un *n*, le grec de ce verset a un *m*. Le nom ne reçoit aucune terminaison grecque.
+
 ## Voir aussi
 
 Sa maison : [[ʾArpakhshad|ʾAřpakhshad]] son père.
@@ -38,5 +46,6 @@ Une autre personne le porte.
 ## Source
 
 — · קֵינָן
+G2536 · Καϊνάμ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Καϊνάν. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

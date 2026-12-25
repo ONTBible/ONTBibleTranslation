@@ -5,7 +5,7 @@
 *ÉM-pro-sthén* — on appuie sur *ÉM*.
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *é*, puis *n*, sans parler du nez.
 

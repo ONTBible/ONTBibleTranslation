@@ -28,6 +28,12 @@ Le père n'agit jamais dans le récit. On ne sait pas s'il faisait le même mét
 
 Bien plus tard, le livre de *Michée* demande au peuple de se souvenir de ce qu'il avait répondu à [[Balaq|Bālāq]] (*Michée* 6:5). Dans la *2 Pierre*, on le cite comme un homme qui a aimé l'argent mal gagné (*2 Pierre* 2:15).
 
+## En grec
+
+*bo-SOR* — on appuie sur *SOR*.
+
+Le Nouveau Testament l'appelle (*Bosor* / Βοσόρ), une seule fois, en *2 Pierre* 2:15. Le début et la fin de (*Bəʿōř* / בְּעוֹר) se reconnaissent : *b*, *o*, *r*. Au milieu, là où l'hébreu écrit un *ʿ*, le grec porte un *s*. Le verset n'explique pas cette lettre.
+
 ## Voir aussi
 
 Son fils : [[Bilʿam|Bilʿām]].
@@ -43,9 +49,11 @@ Une autre personne le porte.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît huit fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בְּעוֹר.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · בְּעוֹר
+G1007 · Βοσόρ
 
 Plusieurs personnes portent ce nom ; le numéro 1160 est le leur à toutes.

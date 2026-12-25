@@ -24,6 +24,7 @@ Nerōn est empereur de [[Rome|Rōmē]] de l'an 54 à l'an 68. ==Le texte grec ne
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2541 · Καῖσαρ
+G4575 · Σεβαστός
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Νέρων.

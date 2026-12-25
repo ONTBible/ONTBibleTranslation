@@ -31,6 +31,14 @@ Dans la *Bəřīth Ḥădāshāh*, un autre [[Shaʾul-de-Tarsos|Shāʾūl]], de 
 
 D'autres Qīsh, des *ləwiyyīm*, paraissent dans les listes des Chroniques (*1 Chroniques* 23:21 ; *2 Chroniques* 29:12).
 
+## En grec
+
+*KIS* — une seule syllabe.
+
+Le grec écrit (*Kis* / Κίς). Les deux consonnes du nom ont changé, parce que le grec n'a ni l'une ni l'autre : le *q* devient un *k*, et le *sh* devient un *s*.
+
+Le nom ne reçoit pas de terminaison. Dans la phrase « Saoul, fils de Kis », rien à la fin du mot ne montre le « de ».
+
 ## Voir aussi
 
 Son fils : [[Shaʾul-fils-de-Qish|Shāʾūl]]. Son petit-fils : [[Yehonatan|Yəhōnāthān]]. Sa tribu : [[Binyāmin]]. Le **řoʾèh** qui retrouve ses ânesses : [[Shemuʾel|Shəmūʾél]]. L'homme de [[Shushan|Shūshan]] qui compte un Qīsh parmi ses pères : [[Mordekhai|Mořdŏkhay]].
@@ -48,9 +56,11 @@ Trois autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt et une fois. *1 Samuel* 9, 10 et 14:51, *2 Samuel* 21:14, *1 Chroniques* 8:33 et 9:39, *Esther* 2:5.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קִישׁ : le rapprochement avec l'arabe *Qays* et l'araméen, donné comme probable, et l'avis de Wellhausen sur le nom de dieu.
 - [Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), dans la traduction de Whiston, XI, 6 : Haman « de naissance amalécite ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · קִישׁ
+G2797 · Κίς
 
 Plusieurs personnes portent ce nom ; le numéro 7027 est le leur à toutes.

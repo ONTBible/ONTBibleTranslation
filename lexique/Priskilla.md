@@ -5,7 +5,7 @@
 *PRI-skil-la* — on appuie sur *PRI*.
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -13,7 +13,7 @@
 
 ## Elle vient de Rōmē
 
-Priskilla est la **ʾishshāh** d'[[Akulas]]. Un ordre de l'empereur a chassé de [[Rome|Rōmē]] tous les [[Yehudah|Yəhūdīm]], et le couple s'est installé à [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] loge et travaille avec eux : ils font des tentes (*Actes* 18:2-3). Ils partent ensuite tous ensemble. Le couple s'arrête à [[Efesos]].
+Priskilla est la **ʾishshāh** d'[[Akulas]]. Un ordre de l'empereur a chassé de [[Rome|Rōmē]] tous les [[Ioudaioi|Yəhūdīm]], et le couple s'est installé à [[Korinthos]]. [[Shaʾul-de-Tarsos|Shāʾūl]] loge et travaille avec eux : ils font des tentes (*Actes* 18:2-3). Ils partent ensuite tous ensemble. Le couple s'arrête à [[Efesos]].
 
 ## Elle enseigne un homme savant
 
@@ -38,6 +38,7 @@ Son **ʾīsh** : [[Akulas]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4252 · Πρίσκιλλα
+G4251 · Πρίσκα
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Πρίσκιλλα.

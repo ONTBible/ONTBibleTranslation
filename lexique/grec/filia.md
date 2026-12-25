@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Deux cités signent la paix et se jurent (*filia* / φιλία). Deux amis aussi en ont une, et les gens d'une même famille. Le mot dit l'amitié, avec ce qu'elle engage : on est d'un côté. Son contraire grec est *ekhthra*, l'hostilité.
+Entre deux cités en bons termes, entre deux amis, entre les gens d'une même famille, il y a (*filia* / φιλία). Le mot dit l'amitié, privée ou publique. Son contraire grec est *ekhthra*, l'hostilité.
 
 La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] met les deux mots face à face : « *Ne savez-vous pas que la* filia *du monde est hostilité envers* **ʾĔlohīm** *?* » (*Jacques* 4:4). L'amitié « du monde », c'est celle qu'on a pour lui. La phrase suivante le montre : celui qui veut être ami du monde se place en ennemi d'**ʾĔlohīm**.
 

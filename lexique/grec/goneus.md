@@ -17,7 +17,7 @@ Un homme est né aveugle, et l'on cherche un coupable : « *Qui a manqué la ci
 
 ### Ce qu'on se doit
 
-« *Enfants, écoutez vos* goneusin » : la lettre aux Éphésiens le demande, et celle aux Colossiens presque dans les mêmes mots (*Éphésiens* 6:1 ; *Colossiens* 3:20).
+« *Enfants, obéissez à vos* goneusin » : la lettre aux Éphésiens le demande, et celle aux Colossiens presque dans les mêmes mots (*Éphésiens* 6:1 ; *Colossiens* 3:20).
 
 Le devoir va aussi dans l'autre sens. [[Shaʾul-de-Tarsos|Shāʾūl]] ne veut rien coûter aux Corinthiens, et il s'explique ainsi : « *ce ne sont pas les enfants qui doivent amasser pour les* goneusin, *mais les* goneis *pour les enfants* » (*2 Corinthiens* 12:14).
 

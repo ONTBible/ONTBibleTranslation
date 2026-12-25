@@ -10,7 +10,7 @@
 
 Aimer être *prōtos*, le premier : le grec en a fait un verbe, (*filoprōteuō* / φιλοπρωτεύω).
 
-L'auteur d'une courte lettre a écrit à une assemblée, sans résultat : « *mais celui qui* filoprōteuōn *parmi eux,* [[Diotrefes|Diotrefēs]], *ne nous reçoit pas* » (*3 Jean* 1:9). En grec, l'envie d'être premier passe avant le nom de l'homme. Le verset suivant dit ce qu'il en fait : il répand de méchantes paroles, refuse d'accueillir les frères, empêche ceux qui voudraient le faire et les chasse du **qāhāl**.
+L'auteur d'une courte lettre a écrit au **qāhāl** : « *mais celui qui* filoprōteuōn *parmi eux,* [[Diotrefes|Diotrefēs]], *ne nous reçoit pas* » (*3 Jean* 1:9). En grec, l'envie d'être premier passe avant le nom de l'homme. Le verset suivant dit ce qu'il en fait : il répand de méchantes paroles, refuse d'accueillir les frères, empêche ceux qui voudraient le faire et les chasse du **qāhāl**.
 
 ## D'où nous le savons
 
@@ -26,4 +26,4 @@ filoprōteuō · filoprōteuōn
 
 G5383 · φιλοπρωτεύω
 Nature : verbe
-Thème : royauté et guerre
+Thème : pensée et désir

@@ -21,6 +21,14 @@ Cent quarante-huit ans en tout. C'est peu, à côté des siens : son père en vi
 
 Il ne fait rien d'autre dans le récit : il naît, il engendre, il vit. Mais son nom ne s'arrête pas avec lui. [[Tèřaḥ]] le donne à l'un de ses trois fils, [[Naḥor-fils-de-Teraḥ|Nāḥōř]], le frère d'[[ʾAvřām]] (*Genèse* 11:26). ==L'enfant porte le nom du grand-père.==
 
+## En grec
+
+*na-KHOR* — on appuie sur *KHOR*.
+
+Dans la liste de *Luc*, il s'appelle (*Nakhōr* / Ναχώρ). Le grec n'a pas le son *ḥ*. Ici, il ne le laisse pas tomber : il écrit *kh* à sa place.
+
+Il fait autrement pour [[Naḥshon|Naḥshōn]], qui devient *Naassōn* : là, le *ḥ* a disparu.
+
 ## Voir aussi
 
 Sa ligne : [[Serug|Səřūg]] son père, [[Tèřaḥ]] son fils, puis [[ʾAvřām]]. Son petit-fils, du même nom : [[Naḥor-fils-de-Teraḥ|Nāḥōř]].
@@ -36,9 +44,11 @@ Une autre personne le porte.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît dix-huit fois, pour les deux hommes.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées נחר et נָחוֹר : l'ébrouement du cheval, et un lien obscur avec le nom.
 - [« Nahor », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahor) : les deux hommes, le serment de *Genèse* 31, et la ville de *Naḫur*.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · נָחוֹר
+G3493 · Ναχώρ
 
 Les dictionnaires donnent un seul numéro à ce nom, 5152, et deux hommes le portent dans la *Genèse*. Aucune des deux pages ne le porte, parce qu'il désigne autant l'un que l'autre.

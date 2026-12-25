@@ -25,6 +25,6 @@ Le mot grec peut désigner quelqu'un de la famille. Il peut aussi désigner quel
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2267 · Ἡρῳδίων
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἡρωδίων.

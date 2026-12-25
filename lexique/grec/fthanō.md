@@ -14,7 +14,7 @@ Le Nouveau Testament a les deux. [[Shaʾul-de-Tarsos|Shāʾūl]] rassure les The
 
 Ailleurs, il s'agit d'atteindre. [[Yisraʾel|Yisřāʾél]] poursuivait une *Tōřāh* de **tsədāqāh**, et « *n'est pas arrivé jusqu'à la* Tōřāh » (*Romains* 9:31). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, est arrivé jusqu'aux Corinthiens avec la bonne nouvelle (*2 Corinthiens* 10:14).
 
-Une phrase de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] laisse entendre plus que l'arrivée. « *Si c'est par la* **Řūaḥ** *@@ *que je chasse les* daimonia, *alors le règne* d'**ʾĔlohīm** efthasen *sur vous* » (*Matthieu* 12:28). Il est là. L'ancien sens permettrait d'ajouter : avant que vous l'attendiez.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'emploie pour le règne. « *Si c'est par la* **Řūaḥ** d'**ʾĔlohīm** *que je chasse les* daimonia, *alors le règne* d'**ʾĔlohīm** efthasen *sur vous* » (*Matthieu* 12:28). Le verbe est au passé : c'est arrivé.
 
 ## D'où nous le savons
 

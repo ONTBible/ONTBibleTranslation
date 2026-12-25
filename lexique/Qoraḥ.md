@@ -44,6 +44,14 @@ Un verset le dit à part, et il change tout : « *et les fils de Qořaḥ ne mo
 
 La Bəřīth Ḥădāshāh le cite une fois, dans une liste de mises en garde : « *la contestation de Qořaḥ* » (*Jude* 11).
 
+## En grec
+
+*KO-ré* — on appuie sur *KO*.
+
+*Jude* écrit (*Kore* / Κόρε). Le *q* est devenu un *k*. À la fin, le *ḥ*, ce souffle du fond de la gorge, a disparu : le grec n'a pas de lettre pour lui, et le nom s'arrête sur une voyelle.
+
+En hébreu, on peut y entendre « le chauve », ou bien « la glace ». En grec, *Kore* ne dit plus ni l'un ni l'autre.
+
 ## Voir aussi
 
 Sa tribu : [[Léwī]]. Ceux qu'il conteste : [[Mosheh|Moshèh]] et [[ʾAhăřon]]. Ceux qui se lèvent avec lui : la tribu de [[Reʾuven|Řəʾūvén]].
@@ -65,9 +73,11 @@ Trois autres personnes le portent.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 37 fois, pour plusieurs hommes ; onze fois, c'est dans le titre d'un psaume.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée קֹרַח : « calvitie », avec un point d'interrogation.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/korah), 2e éd., 2007, à l'article « Korah » : le récit tresse deux contestations, celle de Qořaḥ contre ʾAhăřon et celle de Dāthān et ʾĂvīřām contre Moshèh.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · קֹרַח
+G2879 · Κόρε
 
 Plusieurs personnes portent ce nom ; le numéro 7141 est le leur à toutes.

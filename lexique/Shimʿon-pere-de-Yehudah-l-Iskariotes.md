@@ -25,6 +25,14 @@ On a l'habitude d'appeler le fils « l'[[Yehudah-ʾIsh-Qeriyyot|Iskariōtēs]]�
 
 On y voit souvent l'hébreu *ʾīsh [[Qeriyyot|Qəřiyyōth]]*, « homme de [[Qeriyyot|Qəřiyyōth]] », une ville du midi de [[Yehudah|Yəhūdāh]]. Le père et le fils viendraient de là. Ce sens est discuté, et le texte ne l'explique pas.
 
+## En grec
+
+*SI-mon* — on appuie sur *SI*.
+
+*Jean* écrit toujours (*Simōnos* / Σίμωνος), « de Shimʿōn », car il ne le nomme que pour dire de qui [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] est le fils. Le *sh* est devenu un *s*, le *ʿ* est tombé, et *-os* est une terminaison grecque.
+
+Le surnom suit la même règle : (*Iskariōtou* / Ἰσκαριώτου) s'accorde avec *Simōnos*. Dans ces versets, c'est donc le père que *Jean* appelle ainsi ; ailleurs, c'est le fils (*Jean* 12:4).
+
 ## Voir aussi
 
 Son fils : [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]].
@@ -54,5 +62,7 @@ Onze autres personnes le portent.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
+G2469 · Ἰσκαριώτης
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σίμων. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

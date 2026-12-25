@@ -4,7 +4,7 @@
 
 *bla-STA-no* — on appuie sur *STA*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 

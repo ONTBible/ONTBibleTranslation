@@ -39,6 +39,14 @@ D'autres nommeront un lieu ou un autel d'après ce que **YHWH** a fait pour eux 
 
 Le récit la remet au désert quelques chapitres plus loin, avec son fils et une outre vide (Genèse 21). L'eau est finie. Du **shāmayim**, le **malʾākh** de **ʾĔlohīm** l'appelle encore, et cette fois il ne dit que son nom : « *Qu'as-tu, Hāgāř ? Ne crains pas* » (21:17). Le statut n'est plus dans l'appel.
 
+## En grec
+
+*ha-GAR* — on appuie sur *GAR*.
+
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'appelle (*Hagar* / Ἁγάρ), en *Galates* 4:24-25. Le grec n'a pas de lettre pour le *h* de (*Hāgāř* / הָגָר), mais il peut le noter au début d'un mot : c'est le petit signe placé devant le Ἁ. Le nom n'a pas de terminaison grecque.
+
+Notre « Agar » a perdu ce souffle.
+
 ## Voir aussi
 
 Sa maison : [[Sarai|Sāřay]] dont elle est la **shifḥāh**, [[ʾAvřāhām]], et [[Yishmaʿeʾl|Yishmāʿéʾl]] son fils dont le **shém** dit *ʾÉl entend*.
@@ -51,7 +59,9 @@ Ce que son **shém** touche : **ʾÉl Řŏʾī** qu'elle nomme, le **malʾākh**
 - [Robert Francis Harper, *The Code of Hammurabi, King of Babylon*](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29), 1904, lois 144 à 146. C'est la loi 146 qui parle de la servante montée au rang de sa maîtresse.
 - Eliezer Ben-Yehuda, *Dictionnaire de la langue hébraïque ancienne et moderne*, à l'entrée *hgr*. Il rapproche le verbe arabe et tient le lien avec le nom pour probable.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée *Hāgāř*. Le lexique ne donne aucun sens pour ce nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 1904 · הָגָר
+G28 · Ἁγάρ

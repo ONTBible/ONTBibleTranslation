@@ -51,6 +51,14 @@ Deux sceaux anciens portent le nom d'un « *serviteur d'ʿUzziyyō* », c'est-
 
 Une plaque du Ier siècle, gravée en araméen, dit aussi : « *Ici ont été apportés les os d'ʿUzziyyāh, roi de [[Yehudah|Yəhūdāh]]. Ne pas ouvrir.* » ==Sept siècles après sa mort, on prenait encore soin de ses os.==
 
+## En grec
+
+*o-ZI-as* — on appuie sur *ZI*.
+
+*Matthieu* 1:8-9 l'appelle (*Ozias* / Ὀζίας). Le *ʿ* du début n'a pas de lettre en grec, le *u* est devenu *o*, et le *z* double est devenu simple. La fin *-iyyāhū* s'est réduite à *-ias*, qui se décline : *Ozian*, puis *Ozias*.
+
+La forme courte de **YHWH**, à la fin du nom, ne s'entend plus.
+
 ## Voir aussi
 
 Sa lignée : [[ʾAmatsyah-fils-de-Yoʾash|ʾĂmatsyāh]] son père, [[ʾĀḥāz]] son petit-fils, [[Dāwid]] son ancêtre.
@@ -71,10 +79,12 @@ Une autre personne le porte.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée עֻזִּיָּה : « ma force est Yāh ».
 - [Flavius Josèphe, *Antiquités juives*](https://www.gutenberg.org/ebooks/2848), livre IX, chapitre 10, 4.
 - [*Uzziah*](https://en.wikipedia.org/wiki/Uzziah), Wikipédia, pour les deux sceaux, connus depuis le XIXe siècle, la plaque araméenne et les traces du séisme.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 — · עֻזִּיָּהוּ
+G3604 · Ὀζίας
 
 Plusieurs personnes portent ce nom ; le numéro 5818 est le leur à toutes.
 

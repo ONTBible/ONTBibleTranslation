@@ -45,6 +45,14 @@ Puis [[Yeriḥo|Yəřīḥō]]. Puis [[ʿAi|ʿAy]], devant laquelle il échoue d
 
 Il se fait aussi tromper. Des [[Ḥiwwī]] arrivent avec des outres crevées et du pain sec, et jurent venir de loin, *Josué* 9. On leur prête serment. Quand le mensonge éclate, le serment tient : « *nous leur avons juré par **YHWH** ; maintenant nous ne pouvons pas les toucher* », *Josué* 9:19. ==Le texte ne peint pas un homme infaillible.== Il peint une parole qu'on ne reprend pas.
 
+## En grec
+
+*i-è-SOUS* — on appuie sur *SOUS*.
+
+Le Nouveau Testament l'appelle (*Iēsous* / Ἰησοῦς). Le *sh* est devenu un *s*, le *ʿ* de la fin n'est pas écrit, et un *s* s'est ajouté pour terminer le nom.
+
+On n'y retrouve pas le *hō* de *Yəhōshuaʿ*. La forme grecque est plus proche du nom court, *Yéshūaʿ*. C'est, lettre pour lettre, le nom de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de [[Natsrat|Nātsəřath]].
+
 ## Voir aussi
 
 [[Moshèh]], dont il est l'autre moitié : l'un fait sortir, l'autre fait entrer.
@@ -68,9 +76,11 @@ Deux autres personnes le portent.
 - [James K. Aitken et Graham I. Davies, « ישׁע, to save, help », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/), 2016, mis à jour en 2023. Ils racontent l'histoire de l'explication par « être vaste », disent pourquoi elle est contestée, et présentent l'autre racine, celle des noms propres anciens.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, page 221. Il donne deux sens possibles, « **YHWH** est délivrance » ou « **YHWH** est richesse », et ajoute que le nom fut de toute façon entendu du verbe « délivrer ».
 - [*Bereshit Rabbah*, 47, 1](https://www.sefaria.org/Bereshit_Rabbah.47.1), le grand recueil de commentaires des anciens maîtres sur la Genèse. C'est là qu'est le récit de la lettre retirée à [[Sarai|Sāřay]].
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 — · יְהוֹשֻׁעַ
+G2424 · Ἰησοῦς
 
 Plusieurs personnes portent ce nom ; le numéro 3091 est le leur à toutes.

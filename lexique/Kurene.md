@@ -13,17 +13,17 @@
 
 ## Des gens venus d'Afrique
 
-Kurēnē est une ville grecque, sur la côte d'Afrique. Beaucoup de [[Yehudah|Yəhūdīm]], des gens venus de [[Yehudah|Yəhūdāh]], y vivent. Certains montent à [[Yerushalayim|Yəřūshālayim]]. Aucun récit ne se passe à Kurēnē. ==On n'y va jamais, mais on croise partout des gens qui en viennent.==
+Kurēnē est une ville grecque, sur la côte d'Afrique. Beaucoup de [[Ioudaioi|Yəhūdīm]], des gens venus de [[Yehudah|Yəhūdāh]], y vivent. Certains montent à [[Yerushalayim|Yəřūshālayim]]. Aucun récit ne se passe à Kurēnē. ==On n'y va jamais, mais on croise partout des gens qui en viennent.==
 
 [[Shimʿon-de-Kurene|Shimʿōn]] rentre des champs quand les soldats l'arrêtent. Ils lui font porter le bois sur lequel on va clouer [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 15:21).
 
 D'autres sont là le jour où chacun entend parler sa langue (*Actes* 2:10). À [[Yerushalayim|Yəřūshālayim]], ils ont une maison de réunion, seuls ou avec d'autres : la phrase grecque n'est pas claire. Des hommes de ce groupe discutent contre [[Stefanos]] (6:9).
 
-Plus tard, des hommes de l'île de [[Kupros]] et de Kurēnē arrivent à [[Antiokheia-de-Syrie|Antiokheia]], en Syrie. Les autres ne parlaient qu'aux [[Yehudah|Yəhūdīm]]. Eux parlent aussi à ceux de langue grecque (11:19-20). [[Loukios]] le *Kurēnaios* est de ceux qui enseignent là (13:1).
+Plus tard, des hommes de l'île de [[Kupros]] et de Kurēnē arrivent à [[Antiokheia-de-Syrie|Antiokheia]], en Syrie. Les autres ne parlaient qu'aux [[Ioudaioi|Yəhūdīm]]. Eux parlent aussi à ceux de langue grecque (11:19-20). [[Loukios]] le *Kurēnaios* est de ceux qui enseignent là (13:1).
 
 ## Où elle se trouve
 
-Ses ruines sont près de Shahhat, dans la Libye d'aujourd'hui, à une quinzaine de kilomètres de la mer. Des Grecs de l'île de Thēra l'ont fondée au septième siècle avant notre ère. Selon Josèphe, un roi grec de [[Mitsrayim|Mitsřayim]] y a ensuite installé des [[Yehudah|Yəhūdīm]].
+Ses ruines sont près de Shahhat, dans la Libye d'aujourd'hui, à une quinzaine de kilomètres de la mer. Des Grecs de l'île de Thēra l'ont fondée au septième siècle avant notre ère. Selon Josèphe, un roi grec de [[Mitsrayim|Mitsřayim]] y a ensuite installé des [[Ioudaioi|Yəhūdīm]].
 
 ## D'où nous le savons
 
@@ -33,4 +33,4 @@ Ses ruines sont près de Shahhat, dans la Libye d'aujourd'hui, à une quinzaine 
 
 ## Source
 
-— · Κυρήνη
+G2957 · Κυρήνη

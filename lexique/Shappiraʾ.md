@@ -19,6 +19,14 @@ Shappīřāʾ et [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]], son mari, venden
 
 Trois heures après, elle entre sans savoir ce qui s'est passé. [[Kefaʾ|Kéfāʾ]] lui demande si le terrain a bien été vendu à ce prix. « *Oui, à ce prix* », dit-elle (*Actes* 5:8). ==Elle tombe à son tour.== Les jeunes gens qui viennent d'enterrer son mari l'emportent et la mettent près de lui (*Actes* 5:10).
 
+## En grec
+
+*SAP-fi-ra* — on appuie sur *SAP*.
+
+Le texte que nous lisons porte (*Sapfirē* / Σαπφίρῃ), la forme que prend le nom après le mot « avec ». Le *sh* est devenu un *s*, car le grec n'a pas ce son. Le *p* appuyé de l'araméen est devenu *pf*.
+
+La fin du mot change selon la phrase, comme pour un nom grec.
+
 ## Voir aussi
 
 Son **ʾīsh** : [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]].
@@ -31,5 +39,6 @@ Son **ʾīsh** : [[Ḥananyah-ʾish-de-Shappira|Ḥănanyāh]].
 ## Source
 
 — · שַׁפִּירָא
+G4551 · Σάπφιρα
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σαπφείρη. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

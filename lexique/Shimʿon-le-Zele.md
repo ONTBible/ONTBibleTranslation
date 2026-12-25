@@ -25,6 +25,16 @@ On a plus tard appelé « zélotes » des hommes qui combattaient le pouvoir d
 
 Il est nommé vers la fin des listes. Chez *Matthieu*, il vient juste avant [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], celui qui livrera [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthieu* 10:4). Dans la chambre haute de [[Yerushalayim|Yəřūshālayim]], il est encore là, parmi les onze qui restent (*Actes* 1:13).
 
+## En grec
+
+*SI-mon* — on appuie sur *SI*.
+
+*ka-na-NAÏ-os* — on appuie sur *NAÏ*.
+
+Son nom est (*Simōn* / Σίμων) dans les quatre listes : le *sh* est devenu un *s*, et le *ʿ*, que le grec n'a pas, est tombé.
+
+Le surnom a deux formes. *Matthieu* et *Marc* écrivent (*Kananaios* / Καναναῖος), un mot araméen avec une terminaison grecque. *Luc* et les *Actes* écrivent (*zēlōtēs* / ζηλωτής), un mot grec qui en donne le sens.
+
 ## Le même nom
 
 Onze autres personnes le portent.
@@ -50,5 +60,8 @@ Onze autres personnes le portent.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
+G2581 · Καναναῖος
+G2208 · Ζηλωτής
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σίμων. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

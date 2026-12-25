@@ -4,7 +4,7 @@
 
 *a-LIS-gè-ma* — on appuie sur *LIS*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *g* : toujours dur, comme dans « gare ».
 
 ## Ce que le mot dit

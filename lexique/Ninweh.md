@@ -32,6 +32,14 @@ L'autre livre est celui de [[Naḥum-le-naviʾ|Naḥūm]], et il n'est pas tendr
 
 « *Nīnəwéh est dévastée, qui la plaindra ?* » demande [[Naḥum-le-naviʾ|Naḥūm]] (3:7). ==La même ville a reçu les deux paroles.== Celle qui l'épargne, et celle qui dit sa fin.
 
+## En grec
+
+*ni-néou-I-tès* — on appuie sur *I*.
+
+Le Nouveau Testament nomme ici les habitants de la ville : (*Nineuitēs* / Νινευίτης), « homme de Nīnəwéh ». Le *w* de l'hébreu y est devenu *u*. La fin *-itēs* dit que l'on vient de cette ville.
+
+Le mot n'y paraît qu'au pluriel, *Nineuitai* : ceux qui sont revenus en entendant [[Yonah|Yōnāh]] (*Matthieu* 12:41). Notre « Ninivites » vient de là.
+
 ## Voir aussi
 
 Les villes nommées avec elle : [[Reḥovot-ʿIr|Řəḥovoth ʿĪř]], [[Kelaḥ|Kèlaḥ]] et [[Resen|Řèsèn]].
@@ -47,7 +55,9 @@ Celui qui l'a peut-être bâtie : [[Nimrod|Nimřod]]. Là où [[Yonah|Yōnāh]] 
 ## Formes
 
 Nīnəwéh
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 5210 · נִינְוֵה
+G3535 · Νινευίτης

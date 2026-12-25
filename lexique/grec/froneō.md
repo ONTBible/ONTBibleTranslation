@@ -12,17 +12,17 @@
 
 Il y a le raisonnement, qui calcule. Et il y a ce que l'on a en tête toute la journée. Le verbe (*froneō* / φρονέω) dit plutôt la seconde chose : ==une pensée qui a déjà pris parti==. Les Grecs l'emploient pour avoir son bon sens, mais aussi pour vouloir, pour être bien ou mal disposé envers quelqu'un.
 
-« Penser » est donc un peu court. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Kefaʾ|Kéfāʾ]] : « *tu ne* froneis *pas les choses* d'**ʾĔlohīm**, *mais celles des hommes* » (*Marc* 8:33). Il lui parle du côté où il se range.
+« Penser » est donc un peu court. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Kefaʾ|Kéfāʾ]] : « *tu ne* froneis *pas les choses* d'**ʾĔlohīm**, *mais celles des hommes* » (*Marc* 8:33). Le verbe dit de quel côté on se range.
 
 ### Un mot des lettres
 
 Sur vingt-six emplois, dix sont dans la lettre aux Philippiens et neuf dans la lettre aux Romains. [[Shaʾul-de-Tarsos|Shāʾūl]] oppose ainsi ceux qui *fronousin* les choses de la **bāsāř** et ceux qui se tournent vers celles de la **Řūaḥ** (*Romains* 8:5).
 
-Il demande surtout de *fronein* « la même chose ». Il l'écrit aux Corinthiens : « *ayez une même pensée, vivez en paix* » (*2 Corinthiens* 13:11). Aux Philippiens, il donne le modèle : « Froneite *en vous ceci, qui est aussi dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Philippiens* 2:5).
+Il demande aussi de *fronein* « la même chose ». Il l'écrit aux Corinthiens : « froneite *la même chose, vivez en paix* » (*2 Corinthiens* 13:11). Aux Philippiens, il donne le modèle : « Froneite *en vous ceci, qui est aussi dans l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] » (*Philippiens* 2:5).
 
 ### Penser à quelqu'un
 
-Le verbe peut devenir tout simple et presque tendre. Les Philippiens ont de nouveau pu aider [[Shaʾul-de-Tarsos|Shāʾūl]], et il se réjouit de leur « fronein *pour moi* » (*Philippiens* 4:10) : ils se souciaient de lui, il leur manquait seulement l'occasion.
+Le verbe peut aussi se tourner vers une personne. [[Shaʾul-de-Tarsos|Shāʾūl]] se réjouit que les Philippiens aient « *fait refleurir le* fronein *pour moi* » (*Philippiens* 4:10). Ils se souciaient déjà de lui, ajoute-t-il ; il leur manquait l'occasion.
 
 ## D'où nous le savons
 

@@ -13,13 +13,13 @@ Un suppliant se jette à terre et saisit les jambes de celui qu'il implore. Les 
 
 ### Poser les genoux
 
-Dans les récits d'ici, on « pose les genoux » pour prier. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'éloigne à un jet de pierre, « *et, ayant posé les* gonata, *il priait* » (*Luc* 22:41). [[Stefanos]] le fait sous les pierres (*Actes* 7:60). [[Shaʾul-de-Tarsos|Shāʾūl]] et ses amis le font sur une plage, avant de se quitter (*Actes* 21:5).
+Dans les récits d'ici, on « pose les genoux » pour prier. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'éloigne à un jet de pierre, « *et, ayant posé les* gonata, *il priait* » (*Luc* 22:41). [[Stefanos]] le fait sous les pierres (*Actes* 7:60). [[Shaʾul-de-Tarsos|Shāʾūl]], ses compagnons et les disciples de [[Tsor|Tsoř]] le font sur la plage, avant de se quitter (*Actes* 21:5).
 
 Le même geste peut être une moquerie. Des soldats frappent [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à la tête, crachent sur lui, « *et, posant les* gonata, *ils se prosternaient devant lui* » (*Marc* 15:19).
 
 ### Plier le genou
 
-La Septante traduit ainsi (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ), le genou, neuf fois sur dix. ==Plier le genou, c'est dire de qui l'on dépend.== Au temps d'[[ʾEliyyahu|ʾÉliyyāhū]], sept mille hommes « *n'ont pas plié le* gonu *devant* [[Baʿal]] » (*Romains* 11:4). Chez [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** jure que tout genou pliera devant lui (*Ésaïe* 45:23). Une lettre reprend ces mots pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *qu'au* **shém** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *tout* gonu *plie* » (*Philippiens* 2:10).
+La Septante, la traduction grecque de la Bible hébraïque, traduit ainsi (*bèřèkh* / בֶּרֶךְ | *gonu* / γόνυ), le genou, neuf fois sur dix. ==Plier le genou, c'est dire de qui l'on dépend.== Au temps d'[[ʾEliyyahu|ʾÉliyyāhū]], sept mille hommes « *n'ont pas plié le* gonu *devant* [[Baʿal]] » (*Romains* 11:4). Chez [[Yeshaʿyahu|Yəshaʿyāhū]], **YHWH** jure que tout genou pliera devant lui (*Ésaïe* 45:23). Une lettre reprend ces mots pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *qu'au* **shém** *de* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *tout* gonu *plie* » (*Philippiens* 2:10).
 
 ### Redresser
 

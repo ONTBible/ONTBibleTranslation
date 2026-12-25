@@ -22,6 +22,16 @@ La lettre le dit : ces deux hommes répéteront de vive voix ce qui est écrit (
 
 À [[Antiokheia-de-Syrie|Antiokheia]], on lit la lettre et on se réjouit. Yəhūdāh et [[Silas]] sont aussi des **nəvīʾīm**, des porteurs de la parole d'**ʾĔlohīm**. Ils parlent longuement aux frères et les affermissent (*Actes* 15:32). Ils restent quelque temps, puis on les laisse repartir en **shālōm**. Après cela, on n'entend plus parler de Yəhūdāh.
 
+## En grec
+
+*i-OU-das* — on appuie sur *OU*.
+
+*bar-sab-BAS* — on appuie sur *BAS*.
+
+Les *Actes* l'appellent (*Ioudas* / Ἰούδας). Les deux *h* de *Yəhūdāh* ne sont plus écrits, et un *s* termine le nom.
+
+Son surnom est (*Barsabbas* / Βαρσαββᾶς). Il garde l'araméen *bar*, « fils », collé à la suite, et finit lui aussi par un *s*. Pour cet homme, il n'est écrit qu'une fois (15:22) ; ensuite, *Ioudas* suffit.
+
 ## Le même nom
 
 Onze autres personnes le portent.
@@ -47,5 +57,7 @@ Onze autres personnes le portent.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
+G923 · Βαρσαββᾶς
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰούδας. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

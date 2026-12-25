@@ -8,9 +8,9 @@
 
 ## Ce que le mot dit
 
-*Hēdonē*, c'est le plaisir ; notre « hédonisme » en vient. Est (*filēdonos* / φιλήδονος) celui qui aime le plaisir. Un poète grec a pu le dire d'une source qui en donne.
+*Hēdonē*, c'est le plaisir ; notre « hédonisme » en vient. Est (*filēdonos* / φιλήδονος) celui qui aime le plaisir. Un poète grec le dit du vin, qui donne du plaisir.
 
-La lettre à [[Timoteos|Timotheos]] le met face à un mot bâti comme lui. Les hommes des derniers jours seront « filēdonoi *plutôt que* filotheoi » (*2 Timothée* 3:4), amis du plaisir plutôt qu'amis d'**ʾĔlohīm**. En grec, les deux mots se répondent à l'oreille. Le plaisir n'y est pas condamné pour lui-même : la phrase dit ce qu'on lui fait passer devant.
+La lettre à [[Timoteos|Timotheos]] le met face à un mot bâti comme lui. Les hommes des derniers jours seront « filēdonoi *plutôt que* filotheoi » (*2 Timothée* 3:4), amis du plaisir plutôt qu'amis d'**ʾĔlohīm**. En grec, les deux mots se répondent à l'oreille. Le reproche tient dans ce « plutôt que » : il porte sur une préférence.
 
 ## D'où nous le savons
 

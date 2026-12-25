@@ -34,6 +34,14 @@ Elle met au monde des jumeaux, [[Perets-fils-de-Yehudah|Pèřèts]] et [[Zeraḥ
 
 Des générations plus tard, à [[Beit-Leḥem|Béth Lèḥèm]], on bénit le mariage de [[Boʿaz]] en citant « *la maison de [[Perets-fils-de-Yehudah|Pèřèts]], que Tāmāř enfanta à [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]* » (*Ruth* 4:12). Le **mèlèkh** [[Dawid|Dāwid]] descend d'elle. *Matthieu* 1:3 la nomme parmi les ancêtres de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## En grec
+
+*tha-MAR* — on appuie sur *MAR*.
+
+*Matthieu* l'appelle (*Thamar* / Θαμάρ). Les trois consonnes de *Tāmāř* sont là, mais le *t* du début est devenu un *th*. Le grec n'a pas ajouté de terminaison.
+
+L'arbre, lui, ne s'entend plus : en grec, *thamar* ne dit pas « palmier ».
+
 ## Voir aussi
 
 Ses maris : [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] et [[ʿEr-fils-de-Yehudah|ʿÉř]].
@@ -53,9 +61,11 @@ Deux autres personnes le portent.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée תָּמָר.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 8559.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · תָּמָר
+G2283 · Θαμάρ
 
 Plusieurs personnes portent ce nom ; le numéro 8559 est le leur à toutes.

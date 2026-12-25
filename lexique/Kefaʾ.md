@@ -40,6 +40,18 @@ Dans l'assemblée de [[Yerushalayim|Yəřūshālayim]], [[Yaʿaqov-frère-de-Yes
 
 Deux *ʾIggəřōth* portent son nom. L'ONT range la première avant la destruction du Temple, et la seconde après. Son nom y marquerait alors ==d'où vient l'enseignement==, plutôt que la main qui l'a écrit. La seconde s'ouvre sur Συμεὼν Πέτρος (*2 Pierre* 1:1 ; une des éditions grecques lit Σίμων) : les deux noms, côte à côte.
 
+## En grec
+
+*PÉ-tros* — on appuie sur *PÉ*.
+
+*SI-mon* — on appuie sur *SI*.
+
+*kè-FAS* — on appuie sur *FAS*.
+
+Dans (*Kēfas* / Κηφᾶς), le *-s* est grec : *Kéfāʾ* finit sur une voyelle. L'autre nom, (*Petros* / Πέτρος), ne garde aucun son de l'araméen : c'est une traduction.
+
+Son premier nom, *Shimʿōn* (שִׁמְעוֹן), a deux formes : (*Simōn* / Σίμων), et (*Sumeōn* / Συμεών), où un *e* se lit à la place du *ʿ*. *Matthieu* 16:17 ajoute (*Bariōna* / Βαριωνᾶ), *Bař-Yōnāh* en un seul mot.
+
 ## Voir aussi
 
 Shimʿōn, le nom qu'il portait, et qu'il garde. [[Yoḥanan-père-de-Kefaʾ|Yōḥānān]], le nom que *Jean* donne à son père, et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], son compagnon le plus constant ; [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]], le troisième des proches.
@@ -55,11 +67,17 @@ Shimʿōn, le nom qu'il portait, et qu'il garde. [[Yoḥanan-père-de-Kefaʾ|Yō
 - ==Le texte grec== de l'édition SBL (2010). *Kēfas* y paraît neuf fois : huit chez Shāʾūl, une chez *Jean*. L'édition signale aussi les endroits où les manuscrits se partagent, comme « *fils de Yōḥānān* » ou « *fils de Yōnāh* » en *Jean* 1:42.
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, à l'entrée כֵּף : le mot hébreu, l'araméen *kéfāʾ* et l'akkadien *kāpu* disent tous « le rocher ».
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : *Jérémie* 4:29 et *Job* 30:6, les deux seuls emplois du mot parent.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 218 fois.
 
 ## Source
 
 — · כֵּיפָא
+G4074 · Πέτρος
+G4613 · Σίμων
+G2786 · Κηφᾶς
+G4826 · Συμεών
+G920 · Βαριωνᾶ
 
-Le nom ne nous vient que du grec des *Bəsōřōth* et des *ʾIggəřōth*, Κηφᾶς, qui transcrit l'araméen. ==Aucun numéro de Strong ne peut lui être attribué== : le texte hébreu ne porte pas ce mot araméen.
+Le nom ne nous vient que du grec des *Bəsōřōth* et des *ʾIggəřōth*, Κηφᾶς, qui transcrit l'araméen. ==Aucun numéro hébreu ne peut lui être attribué== : le texte hébreu ne porte pas ce mot araméen.
 
 Il porte en revanche son parent hébreu, *kéf* (3710), au pluriel et deux fois seulement : *Jérémie* 4:29 et *Job* 30:6.

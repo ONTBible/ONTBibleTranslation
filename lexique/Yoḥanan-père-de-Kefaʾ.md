@@ -23,6 +23,12 @@ Les textes ne s'accordent pas sur ce nom. *Matthieu* appelle [[Kefaʾ|Shimʿōn]
 
 Deux lectures : deux noms pour un même homme, ou *Yōnāh* entendu comme une forme brève de *Yōḥānān*. Les deux noms se mêlaient bien en grec : une partie des manuscrits de la Septante écrit *Iōnas* pour un [[Yehoḥanan-fils-de-Meshelemyahu|Yəhōḥānān]], en *1 Chroniques* 26:3. ==L'ONT ne tranche pas.== *Yōnāh*, la colombe, est le nom du **nāvīʾ** que la mer rejette.
 
+## En grec
+
+*i-o-AN-nès* — on appuie sur *AN*.
+
+Chez *Jean*, son nom grec est (*Iōannēs* / Ἰωάννης), mais on ne le lit qu'à la forme *Iōannou*, « de Yōḥānān ». Le grec n'a pas de *ḥ* : le son est tombé. Le nom a reçu une terminaison grecque, et c'est elle qui change ici pour dire « de ».
+
 ## Voir aussi
 
 Son fils : [[Kéfāʾ]].
@@ -56,5 +62,6 @@ Douze autres personnes le portent.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 Le nom existe en hébreu (3110), mais pour d'autres hommes, d'abord Yōḥānān fils de Qāřéaḥ. Celui-ci ne nous vient que du grec, Ἰωάννου.

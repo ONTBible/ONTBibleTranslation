@@ -5,7 +5,7 @@
 *di-kho-sta-SI-a* — on appuie sur *SI*.
 
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 

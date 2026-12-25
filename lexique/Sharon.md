@@ -32,6 +32,14 @@ Bien plus tard, [[Kefaʾ|Kéfāʾ]] relève [[Aineas]], un homme couché depuis 
 
 Le livre des *Chroniques* nomme un Shāřōn où vit la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Chroniques* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] habite à l'orient du [[Yarden|Yařdén]] : ce serait donc un autre endroit. Et un des rois battus par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] est « *le roi du Shāřōn* », ou le roi d'une ville appelée Lashāřōn (*Josué* 12:18). Le texte se lit des deux façons.
 
+## En grec
+
+*sa-RON* — on appuie sur *RON*.
+
+Les *Actes* écrivent (*Sarōna* / Σαρῶνα). Le grec n'a pas le son *sh* : il a mis un *s*. Le *a* de la fin est une terminaison grecque, que le nom prend dans cette phrase. Sans elle, il reste *Sarōn*.
+
+Le grec a gardé l'article devant le nom, comme l'hébreu, qui dit presque toujours « le Shāřōn ».
+
 ## Voir aussi
 
 Ses bords : [[Yafo|Yāfō]], le [[Karmel|Kařmèl]]. Ses gens : [[Shitray|Shitřay]], [[Aineas]].
@@ -46,3 +54,4 @@ Ses bords : [[Yafo|Yāfō]], le [[Karmel|Kařmèl]]. Ses gens : [[Shitray|Shitř
 ## Source
 
 8289 · שָׁרוֹן
+G4565 · Σαρών

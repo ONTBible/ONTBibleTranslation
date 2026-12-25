@@ -41,6 +41,12 @@ On ne le sait pas avec certitude. Le rapprochement le plus suivi est avec l'assy
 
 *Kurību* vient d'un verbe qui veut dire prier, bénir. On a donc parfois traduit ==kəřūv== par « celui qui intercède ». Le texte hébreu ne montre pourtant jamais un ==kəřūv== qui prie pour quelqu'un.
 
+## En grec
+
+*khé-ROUB* — on appuie sur *ROUB*.
+
+Le mot ne paraît qu'une fois, au pluriel : (*Kheroubin* / Χερουβίν), en *Hébreux* 9:5. Le grec ne traduit pas, il recopie (*kəřuvīm* / כְּרֻבִים). Le *k* devient un *kh*, le *v* un *b*. Il garde même la fin hébraïque du pluriel, avec un *n* au lieu du *m*. Au singulier, cela donne *Kheroub*.
+
 ## Voir aussi
 
 [[ʿEden|ʿÉdèn]] et [[gan|le Jardin]], dont ils gardent le chemin. **Malʾākh**, une autre catégorie d'êtres, qui se définit par l'envoi et non par la garde.
@@ -55,7 +61,9 @@ On ne le sait pas avec certitude. Le rapprochement le plus suivi est avec l'assy
 ## Formes
 
 keruvim · kəřuvīm · kəřūv
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 3742 · כְּרוּב
+G5502 · Χερούβ

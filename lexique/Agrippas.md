@@ -22,7 +22,7 @@ Le séjour dure. [[Festos|Fēstos]] lui parle d'un prisonnier embarrassant, [[Sh
 
 Agrippas et [[Bernike|Bernikē]] entrent dans la salle en grand appareil, au milieu des officiers et des notables. On amène [[Shaʾul-de-Tarsos|Shāʾūl]], qui porte des chaînes. Le gouverneur présente l'affaire, mais c'est le roi qui donne la parole : « *Il t'est permis de parler pour toi-même* » (*Actes* 26:1).
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] tend la main et commence. Il se dit heureux de s'expliquer devant Agrippas, car celui-ci connaît bien les coutumes des [[Yehudah|Yəhūdīm]] et leurs débats (*Actes* 26:3). Il lui raconte sa vie. Il a poursuivi les disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Puis, sur la route de [[Dammeseq|Dammèsèq]], en plein midi, une lumière plus forte que le soleil l'a jeté à terre. Plusieurs fois, il s'arrête pour s'adresser à lui : « *roi Agrippas* ».
+[[Shaʾul-de-Tarsos|Shāʾūl]] tend la main et commence. Il se dit heureux de s'expliquer devant Agrippas, car celui-ci connaît bien les coutumes des [[Ioudaioi|Yəhūdīm]] et leurs débats (*Actes* 26:3). Il lui raconte sa vie. Il a poursuivi les disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Puis, sur la route de [[Dammeseq|Dammèsèq]], en plein midi, une lumière plus forte que le soleil l'a jeté à terre. Plusieurs fois, il s'arrête pour s'adresser à lui : « *roi Agrippas* ».
 
 ## Une question à laquelle le roi ne répond pas
 
@@ -42,6 +42,6 @@ Le roi se lève, et tout le monde avec lui. À l'écart, ils se disent que cet h
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G67 · Ἀγρίππας
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀγρίππας.

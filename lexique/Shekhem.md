@@ -36,6 +36,14 @@ Le vieux [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] avait joué avec le nom. À [[
 
 La ville s'appelle aujourd'hui Naplouse, du grec [[Neapolis|Neapolis]], « ville neuve ».
 
+## En grec
+
+*su-KHÉM* — on appuie sur *KHÉM*.
+
+Les *Actes* écrivent (*Sukhem* / Συχέμ). Le grec n'a pas le son *sh* : il a mis un *s*. Le *kh* du milieu est resté. La première voyelle, très brève en hébreu, est devenue un *u*.
+
+En hébreu, le nom est aussi le mot « épaule ». En grec, ce n'est plus qu'un nom de ville.
+
 ## Voir aussi
 
 Qui s'y arrête : [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La halte d'après : [[Bet-ʾEl|Béth-ʾÉl]]. Le pays : [[Kenaʿan|Kənaʿan]].
@@ -45,7 +53,9 @@ Qui s'y arrête : [[ʾAvřāhām]], [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. La
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Le nom de la ville y paraît soixante-trois fois, avec celui de quelques hommes.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux deux entrées שְׁכֶם, pour l'épaule, pour l'épaule de la montagne, et pour Naplouse.
 - [*International Standard Bible Encyclopedia*, article « Shechem »](https://www.internationalstandardbible.com/S/shechem.html), 1939, pour le passage entre les deux montagnes.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 7927 · שְׁכֶם
+G4966 · Συχέμ

@@ -39,6 +39,6 @@ Trois autres personnes le portent.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G223 · Ἀλέξανδρος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀλέξανδρος.

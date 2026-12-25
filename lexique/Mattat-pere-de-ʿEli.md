@@ -17,6 +17,14 @@ Celui-ci est le père de [[ʿEli-fils-de-Mattat|ʿÉlī]]. Il est donc le grand-
 
 Cinq versets plus loin, on lit exactement la même paire : un [[Mattat-pere-de-Ioreim|Mattāth]], fils d'un [[Lewi-fils-de-Shimʿon|Léwī]] (*Luc* 3:29). Vingt-huit générations les séparent. Ce sont bien deux hommes, mais les deux couples de noms se ressemblent au point qu'on peut les confondre en lisant.
 
+## En grec
+
+*math-THAT* — on appuie sur *THAT*.
+
+Le grec de *Luc* donne (*Maththat* / Μαθθάτ) ; on trouve aussi la forme *Matthat* (Ματθάτ).
+
+Dans *Maththat*, le *t* double de l'hébreu est devenu un *th* double, et le *th* de la fin est devenu *t*. Le nom reste sans terminaison grecque. Le « don » qu'il dit en hébreu ne s'y entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Lewi-fils-de-Malki|Léwī]] son père.
@@ -38,5 +46,6 @@ Une autre personne le porte.
 ## Source
 
 — · מַתָּת
+G3158 · Μαθθάτ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ματθάτ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

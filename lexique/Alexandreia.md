@@ -12,7 +12,7 @@
 
 ## La ville
 
-C'est le grand port de [[Mitsrayim|Mitsřayim]]. Une digue relie la côte à une île et fait deux ports. Sur l'île, une tour de pierre blanche haute de plus de 100 mètres, le Pharos. Au temps de [[Shaʾul-de-Tarsos|Shāʾūl]], seule [[Rome|Rōmē]] est plus grande. Beaucoup de [[Yehudah|Yəhūdīm]] y vivent, dans leur propre quartier, avec leurs synagogues.
+C'est le grand port de [[Mitsrayim|Mitsřayim]]. Une digue relie la côte à une île et fait deux ports. Sur l'île, une tour de pierre blanche haute de plus de 100 mètres, le Pharos. Au temps de [[Shaʾul-de-Tarsos|Shāʾūl]], seule [[Rome|Rōmē]] est plus grande. Beaucoup de [[Ioudaioi|Yəhūdīm]] y vivent, dans leur propre quartier, avec leurs synagogues.
 
 ==C'est là que la Bible hébraïque a été traduite en grec==, à partir du troisième siècle avant notre ère. On appelle cette traduction la Septante. [[Shaʾul-de-Tarsos|Shāʾūl]] la cite souvent dans ses lettres.
 
@@ -33,9 +33,9 @@ Son homme : [[Apollos|Apollōs]]. Son pays : [[Mitsrayim|Mitsřayim]]. Une autre
 ## D'où nous le savons
 
 - ==Le texte grec==, dans l'édition [SBLGNT](https://sblgnt.com/), 2010. Le nom de la ville n'y est pas ; « Alexandrin » ou « d'Alexandreia » y est quatre fois, toujours dans les *Actes*.
-- [« Alexandria », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939 : la fondation, la digue, la tour, le quartier des [[Yehudah|Yəhūdīm]], et la traduction grecque.
+- [« Alexandria », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/alexandria.html), 1939 : la fondation, la digue, la tour, le quartier des [[Ioudaioi|Yəhūdīm]], et la traduction grecque.
 - [« Antioch, in Syria », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/A/antioch-in-syria.html), 1939 : les trois plus grandes villes de l'empire, Rōmē, Alexandreia, Antiokheia.
 
 ## Source
 
-— · Ἀλεξάνδρεια
+G221 · Ἀλεξανδρεύς

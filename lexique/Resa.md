@@ -5,7 +5,7 @@
 *rè-SA* — on appuie sur *SA*.
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -30,6 +30,6 @@ Son fils : [[Yoḥanan-fils-de-Resa|Yōḥānān]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4488 · Ῥησά
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ῥησά.

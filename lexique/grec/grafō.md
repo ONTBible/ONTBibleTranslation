@@ -13,17 +13,17 @@ La pointe d'une lance érafle un os : dans les plus anciens poèmes grecs, c'est
 
 ### L'hébreu dessous
 
-La Septante a un partenaire presque unique pour ce verbe : (*kāthav* / כָּתַב | *grafō* / γράφω), écrire, 152 fois sur 157 emplois comparés. Et *kāthav* devient presque toujours *grafō*. Peu de mots passent aussi droit d'une langue à l'autre. Sur la montagne, **YHWH** parle à [[Mosheh|Moshèh]] des tables de pierre, de la *Tōřāh* et du commandement « *que j'ai écrits* » (*Exode* 24:12).
+La Septante, la traduction grecque de la Bible hébraïque, a un partenaire presque unique pour ce verbe : (*kāthav* / כָּתַב | *grafō* / γράφω), écrire, 152 fois sur 157 emplois comparés. Et *kāthav* devient presque toujours *grafō*. Sur la montagne, **YHWH** parle à [[Mosheh|Moshèh]] des tables de pierre, de la *Tōřāh* et du commandement « *que j'ai écrits* » (*Exode* 24:12).
 
 ### « Il est écrit »
 
-La forme la plus fréquente est *gegraptai*. Le français la rend par « il est écrit ». Ce temps du grec, le parfait, dit une chose faite dont l'effet dure : cela a été écrit, et cela tient encore. La formule ouvre une citation. « *Comme il est* gegraptai : *Le* **tsaddīq** *vivra par la confiance* » (*Romains* 1:17). À [[Yerushalayim|Yəřūshālayim]], les scribes répondent de même quand le roi demande où doit naître l'Oint : « *ainsi est-il* gegraptai *par le* **nāvīʾ** » (*Matthieu* 2:5).
+La forme la plus fréquente est *gegraptai*. Le français la rend par « il est écrit ». Ce temps du grec, le parfait, dit une chose faite dont l'effet dure : cela a été écrit, et cela tient encore. La formule ouvre une citation. « *Comme il est* gegraptai : *Le* **tsaddīq** *vivra par la confiance* » (*Romains* 1:17). Les chefs des **kohănīm** et les scribes répondent de même quand le roi [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] demande où doit naître l'Oint : « *ainsi est-il* gegraptai *par le* **nāvīʾ** » (*Matthieu* 2:5).
 
 [[Pilatos]] emploie ce même temps, pour l'écriteau de la croix. On veut qu'il change la phrase. Il répond : « *Ce que j'ai* gegrafa, *je l'ai* gegrafa » (*Jean* 19:22).
 
 ### Une main qui écrit
 
-Le verbe garde aussi son sens de tous les jours. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ne peut plus parler : il demande une tablette et *egrapsen* le nom de son fils (*Luc* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] termine une lettre par une salutation de sa main et ajoute : « *c'est ainsi que je* grafō » (*2 Thessaloniciens* 3:17). *Luc*, au début de son livre, veut « grapsai » pour Theofilos, avec ordre (*Luc* 1:3).
+Le verbe garde aussi son sens de tous les jours. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ne peut plus parler : il demande une tablette et *egrapsen* le nom de son fils (*Luc* 1:63). [[Shaʾul-de-Tarsos|Shāʾūl]] termine une lettre par une salutation de sa main et ajoute : « *c'est ainsi que je* grafō » (*2 Thessaloniciens* 3:17). *Luc*, au début de son livre, veut « grapsai » pour [[Teofilos|Theofilos]], avec ordre (*Luc* 1:3).
 
 L'*Apocalypse* a le plus d'emplois, 29. Celui qui voit y reçoit un ordre : « Grapson, *car ces paroles sont sûres et vraies* » (*Apocalypse* 21:5). *Jean*, lui, s'achève sur ce qui n'a pas été mis par écrit. Si l'on voulait tout écrire, dit-il, le monde ne contiendrait pas « *les livres* grafomena » (*Jean* 21:25).
 

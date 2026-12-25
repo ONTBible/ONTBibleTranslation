@@ -13,17 +13,17 @@
 
 ### Chercher, puis savoir
 
-La (*gnōsis* / γνῶσις) est le nom du verbe *ginōskō*, connaître. Chez les Grecs, elle commence comme une recherche : l'enquête d'un tribunal, par exemple. Elle est ensuite le savoir obtenu, et aussi le fait de connaître une personne. Plus tard, on l'emploiera pour un savoir réservé à quelques-uns.
+La (*gnōsis* / γνῶσις) est le nom du verbe *ginōskō*, connaître. Chez les Grecs, elle commence comme une recherche : l'enquête d'un tribunal, par exemple. Elle est ensuite le savoir obtenu, et aussi le fait de connaître une personne. Le mot peut enfin viser un savoir plus haut, réservé à quelques-uns.
 
 ### La daʿath
 
-Dans la Septante, elle traduit surtout (**daʿath** / דַּעַת | *gnōsis* / γνῶσις), 23 fois sur 48 emplois comparés, et 13 fois le verbe *yādaʿ*, connaître, d'où vient **daʿath**. ==En hébreu, on connaît en ayant part à ce que l'on connaît.== Le même verbe se dit de l'homme et de la femme qui s'unissent (*Genèse* 4:1).
+Dans la Septante, la traduction grecque de la Bible hébraïque, elle traduit surtout (**daʿath** / דַּעַת | *gnōsis* / γνῶσις), 23 fois sur 48 emplois comparés, et 13 fois le verbe *yādaʿ*, connaître, d'où vient **daʿath**. ==En hébreu, on connaît en ayant part à ce que l'on connaît.== Le même verbe se dit de l'homme et de la femme qui s'unissent (*Genèse* 4:1).
 
 Cela s'entend encore quand la *gnōsis* a une personne pour objet. [[Shaʾul-de-Tarsos|Shāʾūl]] tient tout pour une perte « *à cause de ce qui dépasse tout, la* gnōseōs *de l'Oint* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], *mon Seigneur* » (*Philippiens* 3:8).
 
 ### Une clé, une odeur
 
-*Luc* parle d'une « *clé de la* gnōseōs », enlevée par ceux qui auraient dû ouvrir (*Luc* 11:52). [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'une odeur : celle de la *gnōsis* d'**ʾĔlohīm**, répandue par lui et les siens « *en tout lieu* » (*2 Corinthiens* 2:14). Il lui voit aussi un terme : « *la* gnōsis, *elle sera abolie* » (*1 Corinthiens* 13:8).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] reproche aux spécialistes de la *Tōřāh* d'avoir enlevé « *la clé de la* gnōseōs » : ils ne sont pas entrés, et ils ont empêché les autres d'entrer (*Luc* 11:52). [[Shaʾul-de-Tarsos|Shāʾūl]] parle d'une odeur. **ʾĔlohīm** répand par lui et les siens « *l'odeur de sa* gnōseōs […] *en tout lieu* » (*2 Corinthiens* 2:14). Il lui voit aussi un terme : « *la* gnōsis, *elle sera abolie* » (*1 Corinthiens* 13:8).
 
 ## D'où nous le savons
 

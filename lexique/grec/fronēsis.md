@@ -13,7 +13,7 @@ Savoir ce qu'il faut faire, ici et maintenant : c'est la (*fronēsis* / φρόν
 
 La Septante, la traduction grecque de la Bible hébraïque, y recourt pour plusieurs mots hébreux de l'intelligence, dont *təvūnāh* et **ḥokhmāh**. Les emplois comparés sont trop peu nombreux pour en choisir un.
 
-Le mot ne paraît que deux fois dans le Nouveau Testament. Un **malʾākh** annonce à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ce que fera son fils : ramener « *des rebelles à la* fronēsis *des* **tsaddīqīm** » (*Luc* 1:17). ==La *fronēsis* y est un chemin où l'on revient.== L'autre emploi range le mot auprès de *sofia*, la sagesse. La faveur d'**ʾĔlohīm** a débordé vers nous « *en toute sagesse et* fronēsis » (*Éphésiens* 1:8).
+Le mot ne paraît que deux fois dans le Nouveau Testament. Un **malʾākh** annonce à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] ce que fera son fils : ramener « *des rebelles dans la* fronēsis *des* **tsaddīqīm** » (*Luc* 1:17). L'autre emploi range le mot auprès de *sofia*, la sagesse. La faveur d'**ʾĔlohīm** a débordé vers nous « *en toute sagesse et* fronēsis » (*Éphésiens* 1:8). Est-ce la sagesse de celui qui donne, ou celle que reçoivent les autres ? La phrase permet les deux.
 
 ## D'où nous le savons
 

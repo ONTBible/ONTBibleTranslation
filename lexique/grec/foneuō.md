@@ -18,7 +18,7 @@ Le verbe est (*řātsaḥ* / רָצַח | *foneuō* / φονεύω), et c'est lu
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à des scribes et à des *Pəřūshīm* qu'ils sont, de leur propre aveu, « *les fils de ceux qui* foneusantōn *les* **nəvīʾīm** » (*Matthieu* 23:31).
 
-*Jacques* l'écrit à des riches qui ont retenu le salaire de leurs moissonneurs : « *Vous avez condamné, vous avez* efoneusate *le* **tsaddīq** » (*Jacques* 5:6). Le verset ne dit pas qui est ce **tsaddīq**. On y a vu le pauvre privé de son dû, ou [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Le mot permet les deux.
+*Jacques* l'écrit à des riches qui ont retenu le salaire de leurs moissonneurs : « *Vous avez condamné, vous avez* efoneusate *le* **tsaddīq** » (*Jacques* 5:6). Le verset ne dit pas qui est ce **tsaddīq**.
 
 ## D'où nous le savons
 

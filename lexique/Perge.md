@@ -33,4 +33,4 @@ Ceux qui y passent : [[Barnabas]], [[Shaʾul-de-Tarsos|Shāʾūl]], [[Markos]].
 
 ## Source
 
-— · Πέργη
+G4011 · Πέργη

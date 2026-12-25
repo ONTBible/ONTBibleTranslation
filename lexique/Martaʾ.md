@@ -40,6 +40,14 @@ Le tombeau est une grotte fermée par une pierre. [[Yeshuaʿ-de-Natsrat|Yéshūa
 
 Six jours avant Pèsaḥ, on donne un repas pour [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à [[Beit-Anyah|Béth-ʿAnyāh]]. [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] est à table. [[Miryam-de-Beit-Anyah|Miřyām]] verse un parfum très cher sur les pieds de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. De Māřthāʾ, *Jean* dit deux mots : « *Māřthāʾ servait* » (*Jean* 12:2).
 
+## En grec
+
+*MAR-tha* — on appuie sur *MAR*.
+
+Le Nouveau Testament l'appelle (*Martha* / Μάρθα). Le nom passe presque sans changement : le *th* du milieu reste, et l'alef de la fin, qu'on n'entend pas, n'est pas écrit.
+
+Le grec n'a rien à ajouter. Le nom finit déjà en *-a*, et cette fin peut varier dans la phrase : *Marthan*, *Marthas*.
+
 ## Voir aussi
 
 Ses frères et sœurs : [[Miryam-de-Beit-Anyah|Miřyām]] et [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]].
@@ -52,5 +60,6 @@ Ses frères et sœurs : [[Miryam-de-Beit-Anyah|Miřyām]] et [[ʾElʿazar-de-Bei
 ## Source
 
 — · מָרְתָא
+G3136 · Μάρθα
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Μάρθα. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

@@ -5,7 +5,7 @@
 *ga-STÈR* — on appuie sur *STÈR*.
 
 - *g* : toujours dur, comme dans « gare ».
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
 ## Ce que le mot dit
@@ -14,7 +14,7 @@ Le (*gastēr* / γαστήρ) est le ventre, celui qui a faim et celui qui porte
 
 Huit emplois sur neuf parlent d'une grossesse. ==Le grec dit « avoir dans le ventre »== là où nous disons « être enceinte ». [[Miryam-mère-de-Yeshuaʿ|Miřyām]] « *se trouva ayant dans la* gastri, *de la* **Řūaḥ ha-Qodèsh** » (*Matthieu* 1:18). Et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] plaint « *celles qui ont dans la* gastri *et celles qui allaitent en ces jours-là* », quand il faudra fuir (*Marc* 13:17).
 
-Le neuvième emploi est une insulte. La lettre à Tite cite un homme de [[Krete|Krētē]] qui parle de son propre peuple : « *toujours menteurs, mauvaises bêtes,* gasteres *paresseux* » (*Tite* 1:12). Un homme réduit à son ventre est un glouton. Les Grecs se servaient déjà du mot de cette façon.
+Le neuvième emploi est une insulte. La lettre à [[Titos|Titos]] cite un homme de [[Krete|Krētē]] qui parle de son propre peuple : « *toujours menteurs, mauvaises bêtes,* gasteres *paresseux* » (*Tite* 1:12). Un homme réduit à son ventre est un glouton. Les Grecs se servaient déjà du mot de cette façon.
 
 ## D'où nous le savons
 

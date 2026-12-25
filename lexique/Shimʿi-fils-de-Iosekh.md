@@ -18,6 +18,14 @@ Seize autres hommes de la Bible s'appellent Shimʿī. Il y a parmi eux des homme
 
 Celui-ci descend de [[Dawid|Dāwid]], d'après *Luc*. Son père est [[Iosekh|Iōsēkh]] et son fils [[Mattityah-fils-de-Shimʿi|Mattithyāh]] (*Luc* 3:26).
 
+## En grec
+
+*sé-mé-IN* — on appuie sur *IN*.
+
+Dans le texte que nous lisons, *Luc* écrit (*Semein* / Σεμεΐν). Le *sh* est devenu un *s*. Le *ʿ*, ce son serré au fond de la gorge, n'a pas de lettre en grec : il a disparu, et deux voyelles se suivent à sa place.
+
+Le *n* de la fin n'est pas dans l'hébreu.
+
 ## Voir aussi
 
 Sa maison : [[Iosekh|Iōsēkh]] son père.
@@ -55,5 +63,6 @@ Son fils : [[Mattityah-fils-de-Shimʿi|Mattithyāh]].
 ## Source
 
 — · שִׁמְעִי
+G4584 · Σεμεΐν
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σεμεΐ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

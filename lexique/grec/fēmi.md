@@ -8,7 +8,7 @@
 
 ### Dire, et le soutenir
 
-« *Moi,* efē*, je suis la voix de quelqu'un qui crie dans le désert* » (*Jean* 1:23). On demandait à [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ce qu'il disait de lui-même, et voilà sa réponse. Le verbe (*fēmi* / φημί) veut dire « dire », avec quelque chose de plus ferme : déclarer, affirmer.
+On demande à [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ce qu'il dit de lui-même. « Efē : *je suis la voix de quelqu'un qui crie dans le désert* » (*Jean* 1:23). Le verbe (*fēmi* / φημί) veut dire « dire », avec quelque chose de plus ferme : déclarer, affirmer.
 
 Cette force se sent quand quelqu'un pèse ses mots. « *Voici ce que je* fēmi, *frères : le temps est raccourci* » (*1 Corinthiens* 7:29). Plus loin dans la même lettre : « *Voici ce que je* fēmi, *frères :* **bāsāř** *et sang ne peuvent hériter du règne* d'**ʾĔlohīm** » (*1 Corinthiens* 15:50).
 
@@ -22,11 +22,11 @@ Les *Actes* et *Matthieu* réunissent quarante de ses soixante-cinq emplois.
 
 Parfois, *fēsin* n'a pas de sujet exprimé. [[Shaʾul-de-Tarsos|Shāʾūl]] cite *Genèse* 2:24 : « *Les deux, en effet,* fēsin, *seront une seule* **bāsāř** » (*1 Corinthiens* 6:16). Est-ce **ʾĔlohīm** qui parle, ou le texte ? La phrase ne le précise pas.
 
-Ailleurs, ce sont ses critiques qu'il laisse entendre : « *Ses lettres,* fēsin, *sont lourdes et fortes, mais sa présence de corps est faible* » (*2 Corinthiens* 10:10). « Dit-il », un homme précis ? Ou « dit-on » ? D'autres témoins du texte ont le pluriel, *fasin*, « disent-ils ».
+Ailleurs, ce sont ses critiques qu'il laisse entendre : « *Ses lettres,* fēsin, *sont lourdes et fortes, mais sa présence de corps est faible* » (*2 Corinthiens* 10:10). « Dit-il », un homme précis ? Ou « dit-on » ? Une autre lecture du texte a le pluriel, *fasin*, « disent-ils ».
 
-### Le mot des **nəvīʾīm**
+### Une parole de **YHWH**
 
-La Septante, la traduction grecque de la Bible hébraïque, le met presque uniquement sur (*nəʾum* / נְאֻם | *fēmi* / φημί), « parole prononcée » : 33 fois sur 35. En hébreu, ce mot signe une parole reçue, comme en *1 Samuel* 2:30 : « nəʾum **YHWH** ». ==L'hébreu y met un nom, le grec un verbe.== Ce n'est pourtant pas le rendu ordinaire : un *nəʾum* sur neuf environ devient *fēmi*.
+La Septante, la traduction grecque de la Bible hébraïque, le met presque uniquement sur (*nəʾum* / נְאֻם | *fēmi* / φημί), « parole prononcée » : 33 fois sur 35. Ainsi en *1 Samuel* 2:30, où un homme d'**ʾĔlohīm** rapporte ce qui lui a été dit : « nəʾum **YHWH** », « *parole de* **YHWH** ». ==L'hébreu y met un nom, le grec un verbe.== Ce n'est pourtant pas le rendu ordinaire : un *nəʾum* sur neuf environ devient *fēmi*.
 
 ## D'où nous le savons
 

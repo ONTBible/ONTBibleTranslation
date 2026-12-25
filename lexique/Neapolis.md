@@ -34,6 +34,7 @@ Le port d'où il part : [[Troas|Trōas]]. La marchande qu'il rencontre à [[Fili
 
 ## Source
 
-— · Νεάπολις
+G3496 · Νέα
+G4172 · Πόλις
 
 Ce nom ne nous vient que du grec.

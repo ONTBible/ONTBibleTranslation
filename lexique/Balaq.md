@@ -36,6 +36,12 @@ Trois fois, [[Bilʿam|Bilʿām]] dote au lieu de frapper. Bālāq s'emporte : «
 
 *Michée* 6:5 : « *mon peuple, souviens-toi de ce qu'avait résolu Bālāq, **mèlèkh** de [[Moʾav|Mōʾāv]], et de ce que lui répondit [[Bilʿam|Bilʿām]]* ». Le verbe, *yāʿats*, est celui de l'**ʿétsāh**, le dessein arrêté. Et *Apocalypse* 2:14 se souvient de l'enseignement de [[Bilʿam|Bilʿām]], « *qui apprit à Bālāq à jeter une pierre d'achoppement devant les fils de [[Yisraʾel|Yisřāʾél]]* ».
 
+## En grec
+
+*ba-LAK* — on appuie sur *LAK*.
+
+Le Nouveau Testament l'appelle (*Balak* / Βαλάκ), une seule fois, en *Apocalypse* 2:14. Le grec n'a pas de lettre pour le *q* de (*Bālāq* / בָּלָק), fait au fond de la bouche : il écrit un *k*. Il n'ajoute pas de terminaison. Le nom garde ainsi ses deux syllabes, et [[Bilʿam|Bilʿām]] est nommé dans le même verset.
+
 ## Voir aussi
 
 Celui qu'il paie : [[Bilʿām]]. Ceux qu'il veut faire défaire : [[Yisřāʾél]]. Son pays : [[Mōʾāv]].
@@ -49,7 +55,9 @@ Le sommet partagé : [[Nevo|Nəvō]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 43 fois : quarante dans *Nombres* 22 à 24, puis une fois en *Josué* 24:9, en *Juges* 11:25 et en *Michée* 6:5. Le verbe *bālaq* n'y paraît que deux fois, en *Ésaïe* 24:1 et en *Nahoum* 2:11.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée בָּלָק : « le dévastateur », d'après ce verbe.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/balak), 2e éd., 2007, à l'article « Balak ». Il est le premier **mèlèkh** de Mōʾāv dont on connaisse le nom, et aucune explication de ce nom n'y est jugée satisfaisante.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 1111 · בָּלָק
+G904 · Βαλάκ

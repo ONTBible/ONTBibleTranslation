@@ -38,6 +38,12 @@ Quand on lui offre de régner, lui et ses fils après lui, il refuse en trois te
 
 Et au fils qu'il a d'une concubine de [[Shekhem|Shəkhèm]], ==il donne pour **shém** [[ʾĂvīmèlèkh]]== — mon père est **mèlèkh**. L'homme qui a refusé de régner nomme ainsi son fils, et ce fils voudra régner. Le texte pose les deux choses à huit versets d'écart, et n'en dit rien.
 
+## En grec
+
+*gé-dé-ON* — on appuie sur *ON*.
+
+La lettre aux Hébreux l'appelle (*Gedeōn* / Γεδεών), dans une liste de noms (*Hébreux* 11:32). Le *i* de (*Gidʿōn* / גִּדְעוֹן) est devenu *e*. Le *ʿ* n'a pas de lettre en grec : à sa place, on lit un second *e*. Notre « Gédéon » vient de cette forme. On n'y entend plus *gādaʿ*, « abattre ».
+
 ## Voir aussi
 
 Le signe : **gizzāh**. Le fils au **shém** de roi : [[ʾĂvīmèlèkh]]. Ce qu'il abat : [[Baʿal]] et l'[[ʾĂshéřāh]].
@@ -49,7 +55,9 @@ Le signe : **gizzāh**. Le fils au **shém** de roi : [[ʾĂvīmèlèkh]]. Ce qu
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trente-neuf fois, toutes dans *Juges* 6 à 8.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée גדע : « *abattre, trancher* ». L'entrée du nom ne propose pas de sens.
 - [Christopher Rollston, Yosef Garfinkel et d'autres, *The Jerubbaʿal Inscription from Khirbet al-Raʿi*](https://jjar.huji.ac.il/sites/default/files/jjar/files/rollston_et_al._2021_jjar_2_1-15.pdf), *Jerusalem Journal of Archaeology* 2, 2021, pages 1 à 15 : la cruche, sa date, et les deux explications du nom. Les auteurs écrivent qu'on ne peut pas y reconnaître l'homme du récit, faute du nom de son père.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 1439 · גִּדְעוֹן
+G1066 · Γεδεών

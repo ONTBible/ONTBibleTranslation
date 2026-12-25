@@ -18,7 +18,7 @@ En 42 avant notre ère, deux armées romaines se battent devant la ville. Peu ap
 
 ## Des chants à minuit
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] délivre [[La-servante-qui-devine-à-Filippoi|une servante]] que ses maîtres faisaient deviner contre de l'argent. Ils perdent leur gain. Ils le traînent, avec [[Silas]], sur la place, devant les chefs. Ils les accusent : ces hommes sont des [[Yehudah|Yəhūdīm]], ils troublent la ville, et nous, nous sommes Romains (*Actes* 16:16-21).
+[[Shaʾul-de-Tarsos|Shāʾūl]] délivre [[La-servante-qui-devine-à-Filippoi|une servante]] que ses maîtres faisaient deviner contre de l'argent. Ils perdent leur gain. Ils le traînent, avec [[Silas]], sur la place, devant les chefs. Ils les accusent : ces hommes sont des [[Ioudaioi|Yəhūdīm]], ils troublent la ville, et nous, nous sommes Romains (*Actes* 16:16-21).
 
 On les bat à coups de bâton. On leur serre les pieds dans du bois, au fond de la prison. ==Vers minuit, ils chantent, et les autres prisonniers les écoutent== (*Actes* 16:25). La terre tremble, les portes s'ouvrent. Personne ne s'enfuit. [[Le-gardien-de-la-prison-de-Filippoi|Le gardien]] lave leurs plaies et leur met la table (*Actes* 16:26-34).
 
@@ -39,4 +39,4 @@ Ses gens : [[Ludia]], [[Le-gardien-de-la-prison-de-Filippoi|le gardien de la pri
 
 ## Source
 
-— · Φίλιπποι
+G5375 · Φίλιπποι

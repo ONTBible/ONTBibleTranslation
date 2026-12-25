@@ -48,6 +48,7 @@ Sa maison : [[Miryam-mere-de-Markos|Miřyām]] sa mère.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3138 · Μᾶρκος
+G2491 · Ἰωάννης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Μάρκος.

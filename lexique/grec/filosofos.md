@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-On raconte que Pythagore refusait d'être appelé *sofos*, « sage ». Il se disait (*filosofos* / φιλόσοφος), « ami de la sagesse ». Le mot a ensuite désigné tout homme instruit, puis celui qui fait métier de penser.
+On raconte que Pythagore refusait d'être appelé *sofos*, « sage ». Il se disait (*filosofos* / φιλόσοφος), « ami de la sagesse ». Le mot a désigné tout homme instruit, et surtout celui qui fait métier de penser.
 
 À [[Athenai|Athēnai]], [[Shaʾul-de-Tarsos|Shāʾūl]] discute chaque jour sur la place publique. « *Quelques-uns aussi des* filosofōn *épicuriens et stoïciens parlaient avec lui* » (*Actes* 17:18). Les uns le prennent pour un bavard, les autres pour l'annonceur de divinités étrangères. Ils l'emmènent pourtant, pour savoir quel est cet enseignement nouveau (17:19).
 

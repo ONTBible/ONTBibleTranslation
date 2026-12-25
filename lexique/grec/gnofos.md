@@ -13,7 +13,7 @@ Le ciel se charge et le jour baisse. (*Gnofos* / γνόφος) est cette obscuri
 
 La lettre aux Hébreux rappelle une montagne en feu, une trompette, une voix que le peuple ne supporte pas. « *Vous ne vous êtes pas approchés de ce qu'on touche, d'un feu qui brûle, du* gnofos, *de l'ombre et de la tempête* » (*Hébreux* 12:18). Deux mots d'obscurité se suivent : *gnofos*, puis *zofos*.
 
-Dans la Septante, *gnofos* traduit deux fois sur cinq *ʿăřāfèl*, la nuée épaisse. C'est peu, mais l'un de ces emplois compte : « **YHWH** *a dit qu'il demeurerait dans le* ʿăřāfèl » (*1 Rois* 8:12).
+Dans la Septante, la traduction grecque de la Bible hébraïque, *gnofos* traduit deux fois sur cinq *ʿăřāfèl*, la nuée épaisse. C'est peu. L'un de ces versets est une parole de [[Shelomoh|Shəlomoh]] : « **YHWH** *a dit qu'il demeurerait dans le* ʿăřāfèl » (*1 Rois* 8:12).
 
 ## D'où nous le savons
 

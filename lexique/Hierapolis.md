@@ -32,6 +32,6 @@ Celui qui se donne du mal pour elle : [[Epafras|Epafras]].
 
 ## Source
 
-— · Ἱεράπολις
+G2404 · Ἱεράπολις
 
 Ce nom ne nous vient que du grec.

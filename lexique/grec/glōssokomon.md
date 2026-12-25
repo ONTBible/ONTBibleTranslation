@@ -5,7 +5,7 @@
 *glos-SO-ko-mon* — on appuie sur *SO*.
 
 - *g* : toujours dur, comme dans « gare ».
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *n* : il s'entend : on dit *o*, puis *n*, sans parler du nez.
 
 ## Ce que le mot dit
@@ -14,7 +14,7 @@ Au départ, c'est un étui de musicien. On y rangeait les languettes, *glōssai*
 
 Ici, c'est la caisse commune des disciples. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh ʾĪsh-Qəřiyyōth]] la tient. Il vient de plaider pour les pauvres, et le récit précise : « *c'était un voleur, et, tenant le* glōssokomon, *il portait ce qu'on y mettait* » (*Jean* 12:6). Le verbe « porter » peut aussi vouloir dire « emporter ».
 
-Au dernier repas, l'objet explique une méprise. Quand [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] sort, certains pensent, « *puisqu'il avait le* glōssokomon », qu'on l'envoie faire un achat pour la fête ou donner quelque chose aux pauvres (*Jean* 13:29).
+Au dernier repas, l'objet explique une méprise. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit à [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] de faire vite ce qu'il a à faire. Certains pensent, « *puisqu'il avait le* glōssokomon », qu'il l'envoie faire un achat pour la fête ou donner quelque chose aux pauvres (*Jean* 13:29).
 
 La Septante, la traduction grecque de la Bible hébraïque, donne ce nom au coffre où le peuple jette son argent pour réparer la maison de **YHWH** (*2 Chroniques* 24:11). C'est peu : trois emplois comparés.
 

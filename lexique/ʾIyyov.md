@@ -40,6 +40,14 @@ Tout ce qu'il a lui est ôté : les troupeaux, les serviteurs, les fils, puis so
 
 La Septante ajoute à la fin du livre une notice. Elle dit qu'il s'appelait d'abord [[Yovav|Iōbab]], qu'il descendait d'[[ʿÉsāw]], et qu'il fut roi en [[ʾĔdōm]]. L'hébreu ne la porte pas.
 
+## En grec
+
+*i-OB* — on appuie sur *OB*.
+
+*Jacques* 5:11 l'appelle (*Iōb* / Ἰώβ). Le nom s'est raccourci : *iyy* n'est plus qu'un *i*. Le *v* de la fin est devenu *b*, et le grec n'a rien ajouté après.
+
+Notre « Job » vient de cette forme. On n'y voit plus les quatre lettres que l'hébreu partage avec *ʾōyév*, « l'ennemi ».
+
 ## Voir aussi
 
 Son pays : [[ʿOuts|ʿŪts]].
@@ -54,7 +62,9 @@ Ce que son livre touche : **ha-sātān**, la **yiřʾāh**, la **tsədāqāh**.
 - [*Encyclopaedia Judaica*, à l'entrée « Job »](https://encyclopedia.com/philosophy-and-religion/bible/old-testament/job) : les deux étymologies, et les tablettes où le nom est écrit.
 - ==La Septante==, la traduction grecque ancienne : la notice qui suit [Job 42:17](https://ebible.org/grcbrent/JOB42.htm).
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אִיּוֹב : le sens du nom y est dit inconnu.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 347 · אִיּוֹב
+G2492 · Ἰώβ

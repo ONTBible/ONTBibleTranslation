@@ -10,7 +10,7 @@
 
 ### Celui qui est cher
 
-Le mot est d'abord un adjectif : (*filos* / φίλος), « cher », « aimé ». De là vient l'ami. Une femme retrouve sa pièce perdue et appelle ses *filas*, ses amies, et ses voisines (*Luc* 15:9). Un centurion envoie des *filous* parler pour lui (*Luc* 7:6).
+Le mot est d'abord un adjectif : (*filos* / φίλος), « cher », « aimé ». De là vient l'ami. Une femme retrouve sa pièce perdue et appelle ses *filas*, ses amies, et ses voisines (*Luc* 15:9). Un centurion envoie des amis parler pour lui (*Luc* 7:6).
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie le plus souvent pour (*řéaʿ* / רֵעַ | *filos* / φίλος), le compagnon, le prochain : dix fois sur quarante. Huit autres fois, l'hébreu a *ʾohév*, « celui qui aime ». Les trois *řéaʿ* d'[[ʾIyyov|ʾIyyōv]] viennent chacun de chez lui pour le plaindre (*Job* 2:11).
 
@@ -22,7 +22,7 @@ Une lettre rappelle qu'[[ʾAvraham|ʾAvřāhām]] « *fut appelé* filos d'**ʾ
 
 ### Ce qu'on dit à un ami
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] donne une définition : l'esclave « *ne sait pas ce que fait son maître ; vous, je vous ai appelés* filous, *parce que tout ce que j'ai entendu de mon Père, je vous l'ai fait connaître* » (*Jean* 15:15). ==L'ami est celui à qui l'on dit les choses.==
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] explique le mot à ses disciples : l'esclave « *ne sait pas ce que fait son maître ; vous, je vous ai appelés amis, parce que tout ce que j'ai entendu de mon Père, je vous l'ai fait connaître* » (*Jean* 15:15). ==L'ami est celui à qui l'on dit les choses.==
 
 D'autres lui reprochaient ses fréquentations : « filos *des collecteurs d'impôts et de ceux qui manquent la cible* » (*Matthieu* 11:19).
 

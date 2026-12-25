@@ -37,6 +37,16 @@ Elle met au monde son fils à [[Beit-Leḥem|Béth Lèḥèm]], et le couche dan
 
 Les gens de son village, eux, la nomment, quand ils s'étonnent de lui : « *n'est-il pas le charpentier, le fils de Miřyām ?* » (*Marc* 6:3). Et après la montée, elle est à [[Yerushalayim|Yəřūshālayim]], avec les disciples et avec les frères de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], dans la chambre haute où l'on prie (*Actes des apôtres* 1:14).
 
+## En grec
+
+*ma-ri-AM* — on appuie sur *AM*.
+
+*ma-RI-a* — on appuie sur *RI*.
+
+Le grec a deux formes. (*Mariam* / Μαριάμ) garde le *m* final de l'hébreu et ne change jamais de fin. (*Maria* / Μαρία) perd ce *m* et se décline : *Marias*, *Marian*.
+
+Le début de *Matthieu* écrit *Maria* ; les *Actes* écrivent *Mariam* (1:14). Dans les deux, le *i* de la première syllabe est devenu *a*.
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Miryam-sœur-de-Mosheh|Miřyām, sœur de Moshèh]], la première ; [[Miryam-de-Beit-Anyah|Miřyām de Béth-ʿAnyāh]] ; [[Miryam-de-Migdal|Miřyām de Migdāl]].
@@ -66,5 +76,7 @@ Sept autres personnes le portent.
 ## Source
 
 — · מִרְיָם
+G3137 · Μαριάμ
+G3137 · Μαρία
 
 Les dictionnaires rangent ce nom sous le numéro 4813, celui de Miřyām, sœur de Moshèh. La mère de Yéshūaʿ ne paraît dans aucun verset hébreu : elle ne nous vient que du grec, Μαριάμ ou Μαρία. C'est le même nom.

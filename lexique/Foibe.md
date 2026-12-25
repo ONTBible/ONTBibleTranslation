@@ -21,6 +21,6 @@ Il demande qu'on la reçoive et qu'on l'aide en tout ce dont elle aura besoin. E
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5402 · Φοίβη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φοίβη.

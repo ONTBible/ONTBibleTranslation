@@ -31,6 +31,14 @@ Dans la Bible hébraïque, un autre homme part ainsi : [[ʾEliyyahu|ʾÉliyyāh�
 
 Il vit neuf cent soixante-deux ans (*Genèse* 5:20). Dans la liste, un seul homme vit plus longtemps : son petit-fils [[Metoushelaḥ|Məthūshèlaḥ]].
 
+## En grec
+
+*i-A-rét* — on appuie sur *A*.
+
+*Luc* écrit (*Iaret* / Ἰάρετ), dans sa liste des ancêtres (3:37). Le *y* de *Yèřèd* est devenu un *i*, et le *d* de la fin un *t*. Aucune terminaison grecque n'a été ajoutée.
+
+Le verbe « descendre », que l'hébreu fait entendre, ne s'y entend plus.
+
 ## Voir aussi
 
 Sa ligne : [[Mahălalʾél]] son père, [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] son fils.
@@ -49,9 +57,11 @@ Une autre personne le porte.
 - [*Livre des Jubilés*, traduction de R. H. Charles](https://www.pseudepigrapha.com/jubilees/4.htm), chapitre 4, verset 15.
 - [R. H. Charles, *The Book of Enoch*, chapitre 6](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_06), verset 6.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, page 131, qui rapproche le nom de « descendre » et cite ces deux livres.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · יֶרֶד
+G2391 · Ἰάρετ
 
 Plusieurs personnes portent ce nom ; le numéro 3382 est le leur à toutes.

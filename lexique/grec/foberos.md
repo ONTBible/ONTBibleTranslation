@@ -15,7 +15,7 @@ Le grec dit (*foberos* / φοβερός) de deux côtés : ce qui fait peur, et 
 
 ### Ce que l'hébreu y met
 
-Dans la Septante, les six emplois comparés ont tous le verbe *yāréʾ*, craindre et révérer, dans une forme qui veut dire « à craindre » : *nōřāʾ*. Un psaume le crie à **ʾĔlohīm** au milieu des chants : que tes œuvres sont *nōřāʾ* (*Psaumes* 66:3). ==La même chose fait trembler et fait chanter.==
+Dans la Septante, les six emplois comparés ont tous le verbe *yāréʾ*, craindre et révérer, dans une forme qui veut dire « à craindre » : *nōřāʾ*. Un psaume le crie à **ʾĔlohīm** au milieu des chants : que tes œuvres sont *nōřāʾ* (*Psaumes* 66:3).
 
 ## D'où nous le savons
 

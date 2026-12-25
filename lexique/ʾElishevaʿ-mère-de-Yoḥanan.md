@@ -25,6 +25,14 @@ Elle conçoit, et elle se cache cinq mois (1:24). Puis [[Miryam-mère-de-Yeshua�
 
 À la naissance, au huitième jour, les proches veulent appeler l'enfant comme son père. ==Elle refuse== : « *non, il s'appellera* [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] » (1:60). On lui objecte que personne dans sa parenté ne porte ce nom. [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]], muet, l'écrit sur une tablette, et sa bouche s'ouvre (1:61-64).
 
+## En grec
+
+*é-li-SA-bét* — on appuie sur *SA*.
+
+*Luc* est seul à la nommer : (*Elisabet* / Ἐλισάβετ). Le *sh* est devenu *s*, le *v* est devenu *b*, et le *ʿ* de la fin a disparu. À sa place, le grec porte un *t* que l'hébreu n'a pas.
+
+Notre « Élisabeth » vient de là. Dans cette forme, on n'entend plus *shèvaʿ*, « sept », ni l'idée de jurer.
+
 ## Voir aussi
 
 Sa maison : [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] son **ʾīsh**, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] son fils ; sa parente [[Miryam-mère-de-Yeshuaʿ|Miřyām]] ; [[Sāřāh]], dont elle reprend l'âge.
@@ -48,5 +56,6 @@ Une autre personne le porte.
 ## Source
 
 — · אֱלִישֶׁבַע
+G1665 · Ἐλισάβετ
 
 Elle ne nous vient que par le grec des Bəsōřōth, Ἐλισάβετ. Dans le texte hébreu, ce nom porte le numéro 472, et il n'y paraît qu'une fois, pour la femme d'ʾAhăřon.

@@ -4,7 +4,7 @@
 
 *dis-KHI-li-oï* — on appuie sur *KHI*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *kh* : le *ch* de l'allemand *Bach* : l'air frotte contre le fond du palais.
 
 ## Ce que le mot dit

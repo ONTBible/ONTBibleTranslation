@@ -14,7 +14,7 @@ Du miel sur la langue, du nectar, un sommeil, une mère, une patrie : pour les G
 
 ==Il se dit aussi de l'eau==, comme en français « eau douce ». Son contraire est alors *pikros*, amer, ou *halukos*, salé. *Jacques* part de là pour parler de la bouche qui bénit et qui maudit : « *La source, par la même ouverture, fait-elle jaillir le* gluku *et l'amer ?* » (*Jacques* 3:11).
 
-Dans l'*Apocalypse*, le mot retrouve la bouche. Un **malʾākh** tend un petit livre et dit de le manger : « *il rendra ton ventre amer, mais dans ta bouche il sera* gluku *comme du miel* » (*Apocalypse* 10:9). Celui qui raconte le mange, et les deux choses arrivent dans l'autre ordre : d'abord le miel, ensuite l'amertume (*Apocalypse* 10:10).
+Dans l'*Apocalypse*, le mot retrouve la bouche. Un **malʾākh** tient un petit livre et dit de le manger : « *il rendra ton ventre amer, mais dans ta bouche il sera* gluku *comme du miel* » (*Apocalypse* 10:9). Celui qui raconte le mange, et les deux choses arrivent dans l'autre ordre : d'abord le miel, ensuite l'amertume (*Apocalypse* 10:10).
 
 ## D'où nous le savons
 

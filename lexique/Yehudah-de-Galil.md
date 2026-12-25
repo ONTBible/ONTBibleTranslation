@@ -18,6 +18,14 @@ Les Romains comptent les habitants du pays. C'est à ce moment que Yəhūdāh, u
 
 C'est [[Gamliʾel-maître-de-Shaʾul|Gamlīʾél]], un maître de la *tōřāh*, qui le raconte devant le grand conseil de [[Yerushalayim|Yəřūshālayim]]. Il l'ajoute à un premier exemple, celui de [[Teudas|Theudas]]. Yəhūdāh aussi a péri, et tous ceux qui le suivaient ont été dispersés. Le texte ne dit pas comment il est mort.
 
+## En grec
+
+*i-OU-das* — on appuie sur *OU*.
+
+Les *Actes* l'appellent (*Ioudas* / Ἰούδας). Les deux *h* de *Yəhūdāh* ne sont plus écrits, et un *s* termine le nom.
+
+Le texte ajoute *ho Galilaios*, « *celui de [[Galil|Gālīl]]* » (5:37). Cela le distingue des autres hommes appelés *Ioudas*.
+
 ## Le même nom
 
 Onze autres personnes le portent.
@@ -43,5 +51,6 @@ Onze autres personnes le portent.
 ## Source
 
 — · יְהוּדָה
+G2455 · Ἰούδας
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰούδας. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

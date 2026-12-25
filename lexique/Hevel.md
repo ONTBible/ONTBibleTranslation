@@ -39,6 +39,14 @@ Hèvèl ne prononce pas une seule parole dans tout le récit. Son frère se lèv
 
 ==La buée s'est dissipée, mais la voix demeure.== Quand [[Shet|Shéth]] naîtra, sa mère dira encore son nom : une autre semence « *à la place de Hèvèl* » (*Genèse* 4:25).
 
+## En grec
+
+*HA-bél* — on appuie sur *HA*.
+
+Le Nouveau Testament l'appelle (*Habel* / Ἅβελ). Le *h* de (*Hèvèl* / הֶבֶל) n'est plus une lettre, mais un petit signe devant le Ἅ. Le *v* s'écrit *b*, et la première voyelle est devenue *a*. Notre « Abel » vient de là, sans le souffle du début.
+
+En grec, le nom ne dit plus « buée ».
+
 ## Voir aussi
 
 Sa maison : [[Ḥawwāh]] sa mère, [[Qayin]] son frère, [[Shet|Shéth]] né après lui.
@@ -50,7 +58,9 @@ Ce qui guette à la porte de son frère : la **ḥattāʾth**.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Son nom y paraît huit fois, toutes dans *Genèse* 4.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée הֶבֶל, pour le sens « buée, haleine » (*Ésaïe* 57:13, *Proverbes* 21:6) et pour le rapprochement avec *ablu*, « fils », donné comme possible.
 - [*Encyclopaedia Judaica*, « Abel »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abel) : l'origine du nom n'est pas claire, et le texte ne l'explique pas. L'article compare aussi les deux offrandes.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 4 fois.
 
 ## Source
 
 1893 · הֶבֶל
+G6 · Ἅβελ

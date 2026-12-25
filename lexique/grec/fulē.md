@@ -14,7 +14,7 @@
 
 ### Un bâton en hébreu
 
-La Septante, la traduction grecque de la Bible hébraïque, a mis *fulē* sur deux mots : (*mattèh* / מַטֶּה | *fulē* / φυλή), 163 fois sur 294, et (*shévèt* / שֵׁבֶט | *fulē* / φυλή), 100 fois. ==Tous deux veulent dire aussi « bâton ».== Là où le grec entend une plante qui pousse, l'hébreu a dans la main un bois.
+La Septante, la traduction grecque de la Bible hébraïque, a mis *fulē* surtout sur deux mots : (*mattèh* / מַטֶּה | *fulē* / φυλή), 163 fois sur 294, et (*shévèt* / שֵׁבֶט | *fulē* / φυλή), 100 fois. ==Tous deux veulent dire aussi « bâton ».== Là où le grec entend une plante qui pousse, l'hébreu a dans la main un bois.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] donne la sienne deux fois : « *de la* fulēs *de* [[Binyamin|Binyāmin]] » (*Romains* 11:1 et *Philippiens* 3:5).
 

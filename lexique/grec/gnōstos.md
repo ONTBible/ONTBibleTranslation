@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Au retour de la fête, un enfant de douze ans manque dans la caravane. Ses parents le cherchent « *parmi les parents et les* gnōstois » (*Luc* 2:44). Ce sont les gens qu'on connaît. L'adjectif (*gnōstos* / γνωστός) veut dire « connu » ; il vient de *ginōskō*, connaître.
+Au retour de la fête, un enfant de douze ans manque dans la caravane. Ses parents le cherchent « *parmi les proches et les* gnōstois » (*Luc* 2:44). Ce sont les gens qu'on connaît. L'adjectif (*gnōstos* / γνωστός) veut dire « connu » ; il vient de *ginōskō*, connaître.
 
 ### Les gens qu'on connaît
 
@@ -21,7 +21,7 @@ Dans *Jean*, être connu ouvre une porte. Un disciple est « gnōstos *du* **ko
 
 Dix des quinze emplois sont dans les *Actes*. Ceux qui prennent la parole y lancent leur annonce par une formule : « *que cela vous soit* gnōston » (*Actes* 2:14). Le récit s'en sert aussi pour une nouvelle qui court : la mort de [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] « *devint* gnōston *de tous les habitants de* [[Yerushalayim|Yəřūshālayim]] » (*Actes* 1:19).
 
-La Septante place toujours ce mot sur (*yādaʿ* / יָדַע | *gnōstos* / γνωστός), connaître, dans les cinq emplois comparés.
+Dans la Septante, la traduction grecque de la Bible hébraïque, les cinq emplois comparés ont dessous le verbe (*yādaʿ* / יָדַע | *gnōstos* / γνωστός), connaître.
 
 ### Connu, ou connaissable
 

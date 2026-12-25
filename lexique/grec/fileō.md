@@ -8,7 +8,7 @@
 
 ### Aimer, embrasser
 
-« *Celui que j'*embrasserai, *c'est lui* », a convenu [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] avec ceux qui viennent arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 14:44). Le verbe est (*fileō* / φιλέω). Il veut dire « aimer », et aussi « donner un baiser ». ==Le signe de la trahison est le mot de l'affection.==
+« *Celui que je* filēsō, *c'est lui* », a convenu [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] avec ceux qui viennent arrêter [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Marc* 14:44). Le verbe est (*fileō* / φιλέω). Il veut dire « aimer », et aussi « donner un baiser ». ==Le signe de la trahison est le mot de l'affection.==
 
 Chez les Grecs, il dit l'amitié, la tendresse envers un enfant, l'accueil fait à un hôte. Il dit encore ce qu'on a plaisir à faire : des gens « filousin *prier debout dans les synagogues* […] *pour être vus des hommes* » (*Matthieu* 6:5).
 
@@ -16,11 +16,11 @@ Chez les Grecs, il dit l'amitié, la tendresse envers un enfant, l'accueil fait 
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, dix emplois ont été comparés. Sept fois l'hébreu a (*ʾāhév* / אָהֵב | *fileō* / φιλέω), « aimer ». [[Yitsḥaq|Yitsḥāq]], devenu vieux, réclame ainsi des mets « *comme je les aime* » (*Genèse* 27:4). Pour ce même verbe hébreu, la Septante préfère de loin un autre mot, *agapaō*.
 
-### Un mot fréquent chez Jean
+### Dans *Jean*
 
-La moitié des emplois est dans *Jean*. Deux sœurs font dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Seigneur, celui que tu* fileis *est malade* » (*Jean* 11:3). Il y pleure devant une tombe, et l'on dit : « *Voyez comme il l'*aimait » (*Jean* 11:36). Le même livre écrit : « *Le Père* filei *le Fils* » (*Jean* 5:20).
+La moitié des emplois est dans ce livre. Deux sœurs font dire à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Seigneur, celui que tu* fileis *est malade* » (*Jean* 11:3). Plus tard il pleure leur frère, et l'on dit : « *Voyez comme il l'aimait* », *efilei* (*Jean* 11:36). Le même livre écrit : « *Le Père* filei *le Fils* » (*Jean* 5:20).
 
-Un dictionnaire réserve à *agapaō* l'amour de devoir et de respect, à *fileō* celui de l'émotion. D'autres y voient deux mots voisins, que *Jean* 21:15-17 échange sans leçon cachée.
+Un dictionnaire réserve à *agapaō* l'amour de devoir et de respect, à *fileō* celui de l'émotion. D'autres y voient deux mots voisins, qui alternent en *Jean* 21:15-17.
 
 ## D'où nous le savons
 

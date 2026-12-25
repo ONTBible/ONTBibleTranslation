@@ -16,7 +16,7 @@
 
 Hērōdēs est **mèlèkh**, roi, de [[Yehudah|Yəhūdāh]]. [[Rome|Rōmē]] domine le pays, et il règne avec son accord. C'est sous son règne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] naît à [[Beit-Leḥem|Béth Lèḥèm]].
 
-Des *magoi*, des savants qui observent les étoiles, arrivent de l'orient à [[Yerushalayim|Yəřūshālayim]]. Ils demandent : « *Où est le roi des [[Yehudah|Yəhūdīm]] qui vient de naître ?* » (*Matthieu* 2:2). Ils ont vu son étoile. Hērōdēs est troublé, et toute la ville avec lui.
+Des *magoi*, des savants qui observent les étoiles, arrivent de l'orient à [[Yerushalayim|Yəřūshālayim]]. Ils demandent : « *Où est le roi des [[Ioudaioi|Yəhūdīm]] qui vient de naître ?* » (*Matthieu* 2:2). Ils ont vu son étoile. Hērōdēs est troublé, et toute la ville avec lui.
 
 Il réunit les chefs des **kohănīm** et les scribes. Où l'Oint doit-il naître ? À [[Beit-Leḥem|Béth Lèḥèm]], répondent-ils, car un **nāvīʾ** l'a écrit.
 
@@ -57,6 +57,6 @@ Deux autres personnes le portent.
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2264 · Ἡρῴδης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἡρώδης.

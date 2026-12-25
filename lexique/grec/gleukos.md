@@ -11,7 +11,7 @@
 
 Le raisin vient d'être pressé, et le jus est encore sucré. Le (*gleukos* / γλεῦκος) est ce vin nouveau et doux. Le mot est parent de *glukus*, « doux ».
 
-Il ne paraît que dans une moquerie. Des gens de tous pays entendent les disciples parler leurs langues. On se demande ce que cela veut dire ; d'autres ricanent : « *Ils sont pleins de* gleukous » (*Actes* 2:13). [[Kefaʾ|Kéfāʾ]] se lève pour répondre : ils ne sont pas ivres, « *c'est la troisième heure du jour* » (*Actes* 2:15).
+Il ne paraît que dans une moquerie. Des gens de tous pays entendent les disciples parler dans leurs langues à eux. On se demande ce que cela veut dire ; d'autres ricanent : « *Ils sont pleins de* gleukous » (*Actes* 2:13). [[Kefaʾ|Kéfāʾ]] se lève pour répondre : ils ne sont pas ivres, « *c'est la troisième heure du jour* » (*Actes* 2:15).
 
 ## D'où nous le savons
 

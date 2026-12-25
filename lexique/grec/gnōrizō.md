@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-Des bergers viennent d'entendre une nouvelle, la nuit. Ils se disent : « *Allons jusqu'à* [[Beit-Leḥem|Béth Lèḥèm]], *et voyons cette parole qui est arrivée, que le Seigneur nous a* egnōrisen » (*Luc* 2:15). Le verbe (*gnōrizō* / γνωρίζω), c'est faire connaître : ce que l'un savait, l'autre le sait maintenant. Deux versets plus loin, les bergers font de même pour ceux qui les entourent (*Luc* 2:17).
+Des bergers viennent d'entendre une nouvelle, la nuit. Ils se disent : « *Allons jusqu'à* [[Beit-Leḥem|Béth Lèḥèm]], *et voyons cette parole qui est arrivée, que le Seigneur nous a* egnōrisen » (*Luc* 2:15). Le verbe (*gnōrizō* / γνωρίζω), c'est faire connaître : ce que l'un savait, l'autre le sait maintenant. Deux versets plus loin, le même verbe change de sujet : ce sont eux qui font connaître ce qu'on leur a dit de l'enfant (*Luc* 2:17).
 
 ### Apprendre et faire savoir
 
@@ -17,7 +17,7 @@ En grec, le verbe a deux sens. On *gnōrizei* une chose quand on la découvre so
 
 ### L'hébreu dit « faire savoir »
 
-Dans la Septante, les treize emplois comparés ont tous le même verbe dessous : (*yādaʿ* / יָדַע | *gnōrizō* / γνωρίζω), connaître. L'hébreu peut mettre ce verbe à une forme qui veut dire « faire que quelqu'un connaisse ». Un psaume le dit à **YHWH**, et [[Kefaʾ|Kéfāʾ]] le cite : « *Tu m'as* egnōrisas *les chemins de la vie* » (*Actes* 2:28).
+Dans la Septante, la traduction grecque de la Bible hébraïque, les treize emplois comparés ont tous le même verbe dessous : (*yādaʿ* / יָדַע | *gnōrizō* / γνωρίζω), connaître. L'hébreu peut mettre ce verbe à une forme qui veut dire « faire que quelqu'un connaisse ». Un psaume le dit à **YHWH**, et [[Kefaʾ|Kéfāʾ]] le cite : « *Tu m'as* egnōrisas *les chemins de la vie* » (*Actes* 2:28).
 
 ### Ce qui fait un ami
 

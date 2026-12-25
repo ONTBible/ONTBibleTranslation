@@ -16,6 +16,16 @@ Il manque un homme aux Douze, car [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] l'[[Yehu
 
 Deux hommes conviennent : Yōséf et [[Mattityah-choisi-par-le-sort|Mattithyāh]] (*Actes* 1:23). On prie, puis on tire au sort. Le sort tombe sur l'autre. Yōséf avait donc tout vu depuis le début. Aucun livre ne parle de lui avant ce jour, ni après.
 
+## En grec
+
+*i-o-SÈF* — on appuie sur *SÈF*.
+
+*bar-sab-BAS* — on appuie sur *BAS*.
+
+*i-OU-stos* — on appuie sur *OU*.
+
+Un seul verset donne ses trois noms (*Actes des apôtres* 1:23), et le grec ne les traite pas de la même façon. (*Iōsēf* / Ἰωσήφ) reste sans terminaison. (*Barsabbas* / Βαρσαββᾶς) et (*Ioustos* / Ἰοῦστος) en ont une, et se déclinent : le verset écrit d'ailleurs *Barsabban*, avec un *n*.
+
 ## Le même nom
 
 Neuf autres personnes le portent.
@@ -39,5 +49,8 @@ Neuf autres personnes le portent.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
+G923 · Βαρσαββᾶς
+G2459 · Ἰοῦστος
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωσήφ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

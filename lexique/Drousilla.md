@@ -6,7 +6,7 @@
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *ou* : comme dans « loup ».
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -30,6 +30,6 @@ Son **ʾīsh** : [[Felix|Fēlix]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G1409 · Δρούσιλλα
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Δρούσιλλα.

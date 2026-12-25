@@ -14,13 +14,13 @@ L'homme ne dit pas oui. Il explique pourquoi cela ne marche jamais : « *Seigne
 
 ## Interrogé
 
-C'est un jour de Shabbāth, où l'on cesse le travail. Des [[Yehudah|Yəhūdīm]] l'arrêtent : il n'a pas le droit de porter son lit ce jour-là. Il se défend : « *Celui qui m'a guéri m'a dit : “Prends ton lit et marche”* » (*Jean* 5:11). Ils demandent qui c'est. ==Il n'en sait rien.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait disparu dans la foule.
+C'est un jour de Shabbāth, où l'on cesse le travail. Des [[Ioudaioi|Yəhūdīm]] l'arrêtent : il n'a pas le droit de porter son lit ce jour-là. Il se défend : « *Celui qui m'a guéri m'a dit : “Prends ton lit et marche”* » (*Jean* 5:11). Ils demandent qui c'est. ==Il n'en sait rien.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] avait disparu dans la foule.
 
 ## Au Temple
 
 Plus tard, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le trouve dans le Temple. Il lui dit : « *Te voilà guéri. Ne manque plus la cible, pour qu'il ne t'arrive rien de pire* » (*Jean* 5:14). Manquer la cible, c'est agir de travers. Le texte ne dit pas à quoi il pense.
 
-L'homme s'en va dire aux [[Yehudah|Yəhūdīm]] que c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui l'a guéri (*Jean* 5:15). À partir de là, ils s'en prennent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. L'homme voulait-il le dénoncer, ou seulement répondre à la question qu'on lui avait posée ? Le texte ne tranche pas. On ne le revoit plus.
+L'homme s'en va dire aux [[Ioudaioi|Yəhūdīm]] que c'est [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] qui l'a guéri (*Jean* 5:15). À partir de là, ils s'en prennent à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. L'homme voulait-il le dénoncer, ou seulement répondre à la question qu'on lui avait posée ? Le texte ne tranche pas. On ne le revoit plus.
 
 ## D'où nous le savons
 

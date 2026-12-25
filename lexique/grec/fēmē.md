@@ -8,9 +8,7 @@
 
 Une parole part, et personne ne la tient plus. C'est la (*fēmē* / φήμη), le bruit qui court, de *fēmi*, « dire ». Chez les Grecs, le mot nomme d'abord une parole venue des dieux, un présage qu'on entend. Puis la rumeur, dont on ne sait pas bien d'où elle sort. Puis la réputation de quelqu'un. Un poème la dit légère à soulever quand elle est mauvaise, et ajoute qu'elle est une divinité, elle aussi.
 
-Notre « fameux » et notre « diffamer » font penser à la gloire ou à l'insulte. Ici, la *fēmē* est seulement ==la nouvelle qui se répand==.
-
-Elle paraît deux fois, et les deux fois elle « sort ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend par la main une fillette qu'on disait morte, et elle se lève ; « *et cette* fēmē *sortit dans tout ce pays* » (*Matthieu* 9:26). Il revient en [[Galil|Gālīl]], « *et une* fēmē *sortit dans toute la région à son sujet* » (*Luc* 4:14).
+Dans les récits sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], la *fēmē* est ==la nouvelle qui se répand==. Elle paraît deux fois, et les deux fois elle « sort ». [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] prend par la main une fillette qu'on disait morte, et elle se lève ; « *et cette* fēmē *sortit dans tout ce pays* » (*Matthieu* 9:26). Il revient en [[Galil|Gālīl]], « *et une* fēmē *sortit dans toute la région à son sujet* » (*Luc* 4:14).
 
 ## D'où nous le savons
 

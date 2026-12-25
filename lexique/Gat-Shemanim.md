@@ -47,6 +47,6 @@ Le roi qui y passa avant lui : [[Dāwid]], fuyant [[ʾAvshālōm]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G1068 · Γεθσημανί
 
 Le nom ne nous vient que du grec des *Bəsōřōth*, Γεθσημανί. Ses deux mots sont hébreux et attestés chacun à part, mais ==le nom composé n'est écrit dans aucun livre de la Bible hébraïque== : en donner la forme pointée serait la reconstruire.

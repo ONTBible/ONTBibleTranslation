@@ -37,6 +37,6 @@ Celle qui sert l'assemblée : [[Foibe|Foibē]]. Ceux qui embarquent : [[Priskill
 
 ## Source
 
-— · Κεγχρεαί
+G2747 · Κεγχρεαί
 
 Ce nom ne nous vient que du grec.

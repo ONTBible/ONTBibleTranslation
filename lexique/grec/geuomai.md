@@ -12,11 +12,11 @@
 
 ### Goûter ou manger
 
-Le verbe va plus loin que la petite bouchée. Il veut dire aussi prendre un repas : [[Kefaʾ|Kéfāʾ]], qui a faim, veut geusasthai pendant qu'on lui prépare à manger (*Actes* 10:10). « *Ne prends pas, ne* geusē *pas, ne touche pas* » (*Colossiens* 2:21) : la lettre cite là des règles humaines, pour demander pourquoi on s'y soumet.
+Le verbe va plus loin que la petite bouchée. Il veut dire aussi prendre un repas : [[Kefaʾ|Kéfāʾ]], qui a faim, veut *geusasthai* pendant qu'on lui prépare à manger (*Actes* 10:10). « *Ne prends pas, ne* geusē *pas, ne touche pas* » (*Colossiens* 2:21) : la lettre cite là des règles humaines, pour demander pourquoi on s'y soumet.
 
 ### Ce que la bouche apprend
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, les six emplois comparés rendent tous (*tāʿam* / טָעַם | *geuomai* / γεύομαι). L'hébreu dit goûter, et aussi s'apercevoir de quelque chose. [[Yehonatan|Yəhōnāthān]] goûte un peu de miel, et ses yeux s'éclairent (*1 Samuel* 14:29). Un psaume invite : « *ṭaʿămū ū-řəʾū kī* **tōv** **YHWH** », goûtez et voyez que **YHWH** est **tōv** (*Psaumes* 34:9). La première lettre de [[Kefaʾ|Kéfāʾ]] s'en fait l'écho : « *si vous avez* egeusasthe *que le Seigneur est bon* » (*1 Pierre* 2:3).
+Dans la Septante, la traduction grecque de la Bible hébraïque, les six emplois comparés rendent tous (*tāʿam* / טָעַם | *geuomai* / γεύομαι). L'hébreu dit goûter, et aussi s'apercevoir de quelque chose. [[Yehonatan|Yəhōnāthān]] goûte un peu de miel, et ses yeux s'éclairent (*1 Samuel* 14:29). Un psaume invite : « *taʿămū ū-řəʾū kī* **tōv** **YHWH** », goûtez et voyez que **YHWH** est **tōv** (*Psaumes* 34:9). La première lettre de [[Kefaʾ|Kéfāʾ]] s'en fait l'écho : « *si vous avez* egeusasthe *que le Seigneur est bon* » (*1 Pierre* 2:3).
 
 ### Goûter la mort
 

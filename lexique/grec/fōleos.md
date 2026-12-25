@@ -10,7 +10,7 @@
 
 Un trou où l'on se glisse pour dormir à l'abri : le (*fōleos* / φωλεός) est la tanière. Les Grecs le disent de l'ours qui y passe l'hiver, du lion, du serpent, du renard, et même d'hommes qui vivent dans des grottes.
 
-Quelqu'un vient de promettre à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de le suivre où qu'il aille. Il répond : « *Les renards ont des* fōleous, *et les oiseaux du* **shāmayim** *des abris, mais le fils de l'homme n'a pas où poser la tête* » (*Matthieu* 8:20). Chez *Luc*, la phrase est la même, mot pour mot, et l'échange a lieu sur la route (*Luc* 9:58). ==Même la bête sauvage a un endroit à elle.==
+Quelqu'un vient de promettre à [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de le suivre où qu'il aille. Il répond : « *Les renards ont des* fōleous, *et les oiseaux du* **shāmayim** *des abris, mais le fils de l'homme n'a pas où poser la tête* » (*Matthieu* 8:20). Chez *Luc*, la phrase est la même, mot pour mot, et l'échange a lieu sur la route (*Luc* 9:58).
 
 ## D'où nous le savons
 

@@ -25,6 +25,14 @@ Vers midi, [[Kefaʾ|Kéfāʾ]] monte sur le toit de la maison pour prier. Il a f
 
 Pendant qu'il se demande ce que cela veut dire, des hommes appellent à la porte. Ils ont cherché dans la ville la maison de Shimʿōn (*Actes* 10:17). C'est [[Kornelios|Kornēlios]], un centurion romain, qui les envoie. Ils passent la nuit là, et [[Kefaʾ|Kéfāʾ]] part avec eux le lendemain. De l'hôte lui-même, on n'entend pas une parole.
 
+## En grec
+
+*SI-mon* — on appuie sur *SI*.
+
+Les *Actes* disent (*Simōni* / Σίμωνι), « chez Shimʿōn », et *Simōnos*, « de Shimʿōn », quand ils parlent de sa maison. Le nom se décline donc comme un nom grec.
+
+Le *sh* de l'hébreu y est devenu un *s*, et le *ʿ* est tombé, car le grec n'a pas ces sons. L'homme qu'il loge, [[Kefaʾ|Kéfāʾ]], porte le même nom : le récit ajoute à chacun un métier ou un surnom (*Actes* 10:32).
+
 ## Le même nom
 
 Onze autres personnes le portent.
@@ -50,5 +58,6 @@ Onze autres personnes le portent.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σίμων. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

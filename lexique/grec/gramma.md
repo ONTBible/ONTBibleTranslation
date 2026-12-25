@@ -13,13 +13,13 @@
 
 ### Des lettres à la lettre
 
-Au pluriel, *grammata*, les caractères deviennent un document. C'est une reconnaissance de dette : « *Prends tes* grammata, *assieds-toi vite et écris cinquante* » (*Luc* 16:6). C'est le courrier qu'on attend de [[Yehudah|Yəhūdāh]] (*Actes* 28:21). Ce sont les écrits de [[Mosheh|Moshèh]] (*Jean* 5:47). La Septante met d'ailleurs ce mot sur (*séfèř* / סֵפֶר | *gramma* / γράμμα), le rouleau, le document, six fois sur neuf.
+Au pluriel, *grammata*, les caractères deviennent un document. C'est une reconnaissance de dette : « *Prends tes* grammata, *assieds-toi vite et écris cinquante* » (*Luc* 16:6). C'est le courrier qui n'est pas venu de [[Yehudah|Yəhūdāh]] (*Actes* 28:21). Ce sont les écrits de [[Mosheh|Moshèh]] (*Jean* 5:47). La Septante, la traduction grecque de la Bible hébraïque, met d'ailleurs ce mot sur (*séfèř* / סֵפֶר | *gramma* / γράμμα), le rouleau, le document, six fois sur neuf.
 
 ==Savoir ses== *grammata*, ==c'est avoir étudié.== On s'étonne que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] les connaisse « *sans avoir appris* » (*Jean* 7:15). [[Festos|Fēstos]], lui, crie à [[Shaʾul-de-Tarsos|Shāʾūl]] : « *Tes nombreux* grammata *te font tourner à la folie* » (*Actes* 26:24).
 
-### La lettre et la řūaḥ
+### La lettre et la **Řūaḥ**
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] oppose le *gramma* à la **řūaḥ**. Il se dit serviteur d'une **bəřīth** nouvelle, « *non du* grammatos, *mais de la* **Řūaḥ** *; car le* gramma *tue, et la* **Řūaḥ** *fait vivre* » (*2 Corinthiens* 3:6). Le verset suivant parle de *grammata* gravés dans des pierres. Il s'agit donc d'abord de ce qui est écrit, au-dehors, en caractères. Notre opposition entre « la lettre » et « l'esprit » d'un texte vient de là, mais elle parle d'autre chose : de deux façons de lire.
+[[Shaʾul-de-Tarsos|Shāʾūl]] oppose le *gramma* à la **Řūaḥ**. Il se dit serviteur d'une **bəřīth** nouvelle, « *non du* grammatos, *mais de la* **Řūaḥ** *; car le* gramma *tue, et la* **Řūaḥ** *fait vivre* » (*2 Corinthiens* 3:6). Le verset suivant parle de *grammata* gravés dans des pierres. Il s'agit donc d'abord de ce qui est écrit, au-dehors, en caractères. Notre opposition entre « la lettre » et « l'esprit » d'un texte vient de là, mais elle parle d'autre chose : de deux façons de lire.
 
 ## D'où nous le savons
 

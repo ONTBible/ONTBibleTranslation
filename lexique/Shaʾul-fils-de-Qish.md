@@ -52,6 +52,14 @@ La complainte de [[Dawid|Dāwid]] commence et finit par le même cri : « *comm
 
 Le mot **kəlī** est courant ; ce qui frappe, c'est où il tombe. Avant même que le roi soit choisi, [[Shemuʾel|Shəmūʾél]] prévient qu'il fera fabriquer les **kélīm** de sa guerre (*1 Samuel* 8:12). Shāʾūl entre caché parmi les **kélīm** (10:22). [[Dawid|Dāwid]] entre chez lui comme porteur de ses **kélīm** (16:21). Il meurt en parlant à celui qui les porte, ils sont déposés chez [[ʿAshtoret|ʿAshtořèth]], et la complainte finit sur eux. ==Le mot est au premier et au dernier pas de son règne.== Le texte ne commente pas ; il emploie le mot.
 
+## En grec
+
+*sa-OUL* — on appuie sur *OUL*.
+
+Les *Actes* écrivent (*Saoul* / Σαούλ). Le grec n'a pas le son *sh* : il a mis un *s*. L'arrêt de la voix entre les deux voyelles n'est plus écrit, mais on lit toujours deux temps, *sa-oul*.
+
+Le nom ne reçoit pas de terminaison. En hébreu, il veut dire « le demandé ». Le grec ne le laisse plus entendre.
+
 ## Voir aussi
 
 Le même **shém**, dans la même tribu : [[Shaʾul-de-Tarsos|Shāʾūl]] — un homme de [[Binyāmin]] venu un millénaire plus tard, qui le nomme en entier dans une synagogue d'[[Antiokheia-de-Pisidia|Antiokheia]].
@@ -80,6 +88,7 @@ Quatre autres personnes le portent.
 ## Source
 
 — · שָׁאוּל
+G4549 · Σαούλ
 
 Plusieurs personnes portent ce nom ; le numéro 7586 est le leur à toutes.
 

@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-Le grain y tombe, la foule s'y assoit, les rois s'y partagent des pays. Le grec n'a besoin que d'un mot court : (*gē* / γῆ).
+Le grain y tombe, la foule s'y assoit, un peuple y habite. Le grec n'a besoin que d'un mot court : (*gē* / γῆ).
 
 ### Du sol au pays
 
@@ -20,7 +20,7 @@ C'est la rive, face à l'eau : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne depui
 
 L'hébreu distingue. L'**ʾèřèts** est l'étendue, le pays où l'on tient. L'**ʾădāmāh** est le sol, celui dont l'**ʾādām** est tiré (*Genèse* 2:7). La Septante, la traduction grecque de la Bible hébraïque, rend presque toujours les deux par *gē*. Sur 2 442 emplois comparés, 2 135 ont (**ʾèřèts** / אֶרֶץ | *gē* / γῆ), et 197 ont (**ʾădāmāh** / אֲדָמָה | *gē* / γῆ). ==Le grec a gardé la terre et perdu la différence.==
 
-L'**ʾèřèts** se reconnaît quand le Nouveau Testament reprend l'Écriture. [[Stefanos]] rappelle l'ordre donné à [[ʾAvraham|ʾAvřāhām]] : « *Sors de ta* gēs » (*Actes* 7:3) ; l'hébreu a « *mé-ʾařtsəkhā* », de ton **ʾèřèts** (*Genèse* 12:1). De même, « *les doux* […] *hériteront la* gēn » (*Matthieu* 5:5) répond à un psaume : les **ʿănāwīm** hériteront l'**ʾèřèts** (*Psaumes* 37:11).
+L'**ʾèřèts** se reconnaît quand le Nouveau Testament reprend l'Écriture. [[Stefanos]] rappelle l'ordre donné à [[ʾAvraham|ʾAvřāhām]] : « *Sors de ta* gēs » (*Actes* 7:3) ; l'hébreu a « *mé-ʾařtsəkhā* », de ton **ʾèřèts** (*Genèse* 12:1). De même, « *les doux* […] *hériteront la* gēn » (*Matthieu* 5:5) répond à un psaume : les *ʿănāwīm*, les humbles, hériteront l'**ʾèřèts** (*Psaumes* 37:11).
 
 ### Avec le shāmayim
 

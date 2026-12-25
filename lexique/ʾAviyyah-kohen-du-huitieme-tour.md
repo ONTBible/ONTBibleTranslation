@@ -19,6 +19,14 @@ Au temps de [[Dawid|Dāwid]], le sort donne à ʾĂviyyāh le huitième tour de 
 
 Environ mille ans après, au temps d'Hérode, les tours existent toujours. *Luc* 1:5 présente ainsi un **kohén** nommé [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] : il est « *du tour d'ʾĂviyyāh* ». Il sera le père de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], celui qui plonge les gens dans le [[Yarden|Yařdén]]. C'est pendant le service de son groupe qu'il entre dans la maison de **YHWH** pour brûler l'encens (*Luc* 1:8-9).
 
+## En grec
+
+*a-bi-A* — on appuie sur *A*.
+
+*Luc* 1:5 écrit (*Abia* / Ἀβιά) pour (*ʾĂviyyāh* / אֲבִיָּה). Le *v* devient un *b*, et le *h* muet de la fin disparaît.
+
+Le même verset nomme [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]]. Les deux noms finissent par *-yāh* en hébreu, mais pas de la même façon en grec : *Zakharias* a reçu un *s*, *Abia* n'a rien reçu.
+
 ## Le même nom
 
 Six autres personnes le portent.
@@ -36,9 +44,11 @@ Six autres personnes le portent.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲבִיָּה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 29.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · אֲבִיָּה
+G7 · Ἀβιά
 
 Plusieurs personnes portent ce nom ; le numéro 29 est le leur à toutes.

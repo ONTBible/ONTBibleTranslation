@@ -27,6 +27,12 @@ Puis lui arrive un écrit — ==un écrit d'[[ʾÉliyyāhū]] le **nāvīʾ**==.
 
 On ne fait pas de feu pour lui, comme on en avait fait pour ses pères. ==Il s'en va sans être regretté== — *bə-loʾ ḥèmdāh* (בְּלֹא חֶמְדָּה). *2 Chroniques* 21:20 l'enterre dans la ville de [[Dawid|Dāwid]], mais pas dans les tombeaux des rois ; *2 Rois* 8:24 dit qu'il fut enseveli « *avec ses pères, dans la ville de [[Dawid|Dāwid]]* ». Les deux récits sont gardés.
 
+## En grec
+
+*i-o-RAM* — on appuie sur *RAM*.
+
+*Matthieu* 1:8 l'appelle (*Iōram* / Ἰωράμ). L'hébreu a deux formes de ce nom, une courte, (*Yōřām* / יוֹרָם), et une longue, (*Yəhōřām* / יְהוֹרָם). Comme le grec n'écrit pas de *h* au milieu d'un mot, *Iōram* peut rendre l'une ou l'autre. Le *y* du début devient un *i*. Le reste passe presque tel quel, et le grec n'ajoute pas de terminaison.
+
 ## Voir aussi
 
 Sa maison : [[Yehoshafat|Yəhōshāfāt]] son père, [[ʿAtalyah|ʿĂthalyāh]] sa femme, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] son fils. Celui qui lui écrit : [[ʾÉliyyāhū]].
@@ -49,10 +55,12 @@ Deux autres personnes le portent.
 ## Formes
 
 Yehoram
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 — · יְהוֹרָם
+G2496 · Ἰωράμ
 
 Plusieurs personnes portent ce nom ; le numéro 3088 est le leur à toutes.
 

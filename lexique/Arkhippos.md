@@ -25,6 +25,6 @@ La lettre à ceux de [[Kolossai]] se termine presque sur un ordre, que l'assembl
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G751 · Ἄρχιππος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἄρχιππος.

@@ -23,6 +23,12 @@ On arrête [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dans un jardin. On l'attache et on
 
 Plus tard, deux disciples de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sont arrêtés à leur tour. Ḥānān siège en tête, avec sa famille. On leur demande au nom de qui ils ont guéri un homme (*Actes* 4:6-7).
 
+## En grec
+
+*HAN-nas* — on appuie sur *HAN*.
+
+Le Nouveau Testament l'appelle (*Hannas* / Ἅννας). Le grec n'a pas le *ḥ* de l'hébreu : il garde seulement un souffle, *h*, au début. On trouve aussi *Annas*, sans ce souffle. Le *n* du milieu est doublé. Celui de la fin n'y est plus : le nom finit en *-as*, et cette fin se décline. *Jean* 18:13 écrit *Hannan*, *Jean* 18:24 *Hannas*.
+
 ## Le même nom
 
 Neuf autres personnes le portent.
@@ -46,5 +52,6 @@ Neuf autres personnes le portent.
 ## Source
 
 — · חָנָן
+G452 · Ἅννας
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἄννας. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

@@ -16,6 +16,12 @@ D'habitude, ce nom fait penser à la tribu qui sert au Temple. Mais la liste de 
 
 Il est l'arrière-grand-père de [[Yosef-epoux-de-Miryam|Yōséf]], l'époux de [[Miryam-mère-de-Yeshuaʿ|Miřyām]], par [[Mattat-pere-de-ʿEli|Mattāth]] et [[ʿEli-fils-de-Mattat|ʿÉlī]] (*Luc* 3:23-24).
 
+## En grec
+
+*léou-I* — on appuie sur *I*.
+
+*Luc* 3:24 écrit (*Leui* / Λευί). Le *w* de l'hébreu est devenu un *u* ; le reste n'a pas bougé. Le nom n'a pas de terminaison grecque : c'est l'article placé devant, *tou* (τοῦ), qui dit « de Léwī ». Le verbe « s'attacher », qu'on entend en hébreu, ne s'entend plus en grec.
+
 ## Voir aussi
 
 Sa maison : [[Malki-fils-d-Ianna|Malkī]] son père.
@@ -38,5 +44,6 @@ Deux autres personnes le portent.
 ## Source
 
 — · לֵוִי
+G3017 · Λευί
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Λευΐ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

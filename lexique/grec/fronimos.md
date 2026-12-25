@@ -11,13 +11,13 @@
 
 ### Celui qui a prévu
 
-Dix jeunes filles partent de nuit avec leurs lampes. Cinq ont pris de l'huile en réserve. Le récit les appelle (*fronimoi* / φρόνιμοι), et les cinq autres *mōrai*, sottes (*Matthieu* 25:2). Est (*fronimos* / φρόνιμος) celui qui a gardé sa présence d'esprit et qui agit en conséquence. Le français dit « avisé » ou « sensé ».
+Dix jeunes filles sortent avec leurs lampes. Cinq ont pris de l'huile en réserve. Le récit dit d'elles (*fronimos* / φρόνιμος), au pluriel *fronimoi*. Les cinq autres sont *mōrai*, sottes (*Matthieu* 25:2). Est *fronimos* celui qui a gardé sa présence d'esprit et qui agit en conséquence. Le français dit « avisé » ou « sensé ».
 
 L'homme qui bâtit sa maison sur le roc est *fronimos* (*Matthieu* 7:24). L'intendant à qui l'on confie toute une maisonnée doit l'être aussi (*Luc* 12:42).
 
 ### Comme les serpents
 
-L'intelligence du *fronimos* n'a pas toujours bonne mine. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie les siens « *comme des brebis au milieu des loups* », et il leur dit : « *soyez donc* fronimoi *comme les serpents et simples comme les colombes* » (*Matthieu* 10:16). ==L'un ne va pas sans l'autre dans sa phrase.==
+L'intelligence du *fronimos* n'a pas toujours bonne mine. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envoie les siens « *comme des brebis au milieu des loups* », et il leur dit : « *soyez donc* fronimoi *comme les serpents et simples comme les colombes* » (*Matthieu* 10:16). Il demande les deux dans la même phrase.
 
 ### Avisés à leurs propres yeux
 

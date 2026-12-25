@@ -29,6 +29,6 @@ Son fils : [[Nangai]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3092 · Μάαθ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Μαάθ.

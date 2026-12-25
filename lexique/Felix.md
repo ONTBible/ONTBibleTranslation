@@ -22,7 +22,7 @@ Il le rappelle pourtant souvent. Le texte donne la raison : il espère que [[Sh
 
 ## Deux ans sans décision
 
-Deux ans passent. Un autre gouverneur, [[Festos|Fēstos]], prend sa place. Fēlix part sans avoir jugé. Il veut plaire aux [[Yehudah|Yəhūdīm]], et il laisse [[Shaʾul-de-Tarsos|Shāʾūl]] enchaîné (*Actes* 24:27).
+Deux ans passent. Un autre gouverneur, [[Festos|Fēstos]], prend sa place. Fēlix part sans avoir jugé. Il veut plaire aux [[Ioudaioi|Yəhūdīm]], et il laisse [[Shaʾul-de-Tarsos|Shāʾūl]] enchaîné (*Actes* 24:27).
 
 ## Voir aussi
 
@@ -35,6 +35,6 @@ Sa **ʾishshāh** : [[Drousilla]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5344 · Φῆλιξ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φῆλιξ.

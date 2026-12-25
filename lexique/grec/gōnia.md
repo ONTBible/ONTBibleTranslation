@@ -8,17 +8,13 @@
 
 ## Ce que le mot dit
 
-Deux murs se rencontrent, deux rues se croisent, deux lignes se coupent : l'angle est une (*gōnia* / γωνία). Les géomètres grecs en ont fait leur mot, et il finit encore nos « polygone » et « hexagone ». On le rapproche de *gonu*, le genou, qui fait un coude lui aussi.
+Deux murs se rencontrent, deux rues se croisent, deux lignes se coupent : l'angle est une (*gōnia* / γωνία). Le mot finit encore notre « polygone ». On le rapproche de *gonu*, le genou.
 
-### Se montrer, se cacher
+Certains aiment prier debout « *aux* gōniais *des grandes rues* », pour qu'on les voie (*Matthieu* 6:5). À l'inverse, [[Shaʾul-de-Tarsos|Shāʾūl]] dit au roi [[Agrippas]] que l'affaire n'a pas été faite « *dans une* gōnia », dans un recoin (*Actes* 26:26).
 
-Un angle peut servir aux deux. Certains aiment prier debout « *aux* gōniais *des grandes rues* », pour qu'on les voie (*Matthieu* 6:5). [[Shaʾul-de-Tarsos|Shāʾūl]], lui, dit au roi [[Agrippas]] que rien de ce qu'il raconte n'a été fait « *dans une* gōnia » (*Actes* 26:26), dans un recoin.
+Dans la Septante, la traduction grecque de la Bible hébraïque, le mot traduit surtout (*pinnāh* / פִּנָּה | *gōnia* / γωνία), l'angle d'une construction, 12 fois sur 18. Un psaume parle d'une pierre rejetée par les bâtisseurs et devenue *řoʾsh pinnāh*, « tête d'angle » (*Psaumes* 118:22). Le grec garde l'image mot à mot : « *celle-là est devenue tête de* gōnias » (*Marc* 12:10). ==La phrase ne dit pas si cette pierre est en bas ou en haut du mur.==
 
-### La tête d'angle
-
-Dans la Septante, le mot traduit surtout (*pinnāh* / פִּנָּה | *gōnia* / γωνία), l'angle d'une construction, 12 fois sur 18. Un psaume parle d'une pierre rejetée par les bâtisseurs et devenue *řoʾsh pinnāh*, « tête d'angle » (*Psaumes* 118:22). Le grec garde l'image mot à mot : « *celle-là est devenue tête de* gōnias » (*Marc* 12:10). ==La phrase ne dit pas si cette pierre est en bas ou en haut du mur.==
-
-Cinq des neuf emplois citent ce verset. L'*Apocalypse* parle, elle, des « *quatre* gōnias *de la* **ʾèřèts** », où se tiennent quatre **malʾākhīm** qui retiennent les vents (*Apocalypse* 7:1).
+L'*Apocalypse* parle, elle, des « *quatre* gōnias *de la* **ʾèřèts** », où quatre **malʾākhīm** retiennent les vents (*Apocalypse* 7:1).
 
 ## D'où nous le savons
 

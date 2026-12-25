@@ -18,6 +18,14 @@
 
 Yaʿăqov et son fils portent ensemble les noms d'un père et d'un fils bien plus anciens : [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], qui reçut le nom de [[Yisraʾel|Yisřāʾél]], et [[Yosef-fils-de-Yaʿaqov|Yōséf]], vendu par ses frères en [[Mitsrayim|Mitsřayim]]. Le texte ne fait pas de remarque là-dessus.
 
+## En grec
+
+*i-a-KOB* — on appuie sur *KOB*.
+
+*Matthieu* écrit (*Iakōb* / Ἰακώβ). Le grec n'a pas de lettre pour le *ʿ* : les deux *a* qui l'entourent dans *Yaʿăqov* n'en font plus qu'un. Le *q* est devenu un *k*.
+
+Aucune terminaison n'a été ajoutée. C'est exactement la forme que *Matthieu* donne au patriarche, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (1:2).
+
 ## Voir aussi
 
 Son fils : [[Yosef-epoux-de-Miryam|Yōséf]].
@@ -40,5 +48,6 @@ Quatre autres personnes le portent.
 ## Source
 
 — · יַעֲקֹב
+G2384 · Ἰακώβ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰακώβ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

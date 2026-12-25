@@ -4,7 +4,7 @@
 
 *blas-fè-MÉ-o* — on appuie sur *MÉ*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 

@@ -39,6 +39,14 @@ C'est de cette tribu que viennent ==les filles de [[Tselofḥad|Tsəlofḥād]]=
 
 Les *Təhillīm* mettent la tribu dans la bouche d'**ʾĔlohīm** : « *à moi le [[Gilʿad|Gilʿād]], à moi Mənashshèh* » (*Psaumes* 60:9 (60:7)). Et *Yəshaʿyāhū* montre les deux frères l'un contre l'autre : « *Mənashshèh contre [[ʾEfrayim|ʾÈfřayim]], et [[ʾEfrayim|ʾÈfřayim]] contre Mənashshèh ; ensemble, ils sont contre [[Yehudah|Yəhūdāh]]* » (*Ésaïe* 9:20 (9:21)). Dans le partage de *Yəḥèzqéʾl*, chaque tribu reçoit une bande de l'orient à l'occident, et Mənashshèh ==une seule== (*Ézéchiel* 48:4).
 
+## En grec
+
+*ma-nas-SÈS* — on appuie sur *SÈS*.
+
+L'*Apocalypse* appelle la tribu (*Manassēs* / Μανασσῆς). Le grec n'a pas le son *sh* : le *sh* double de l'hébreu devient un *s* double. Une terminaison *-ēs* remplace la fin du nom, et elle se décline : « de la tribu de *Manassē* ».
+
+« Celui qui fait oublier », que l'hébreu laisse entendre, ne s'y entend plus.
+
 ## Voir aussi
 
 Celui dont elle sort : [[Menashsheh-fils-de-Yosef|Mənashshèh, fils de Yōséf]]. Le même **shém**, porté par un roi de [[Yehudah|Yəhūdāh]] : [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh, fils de Ḥizqiyyāhū]].
@@ -55,9 +63,11 @@ Les maîtres du Talmud ont expliqué cette lettre. L'homme était bien le petit-
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מנשׁה. Le nom y est rattaché au verbe *nāshāh*, oublier, d'après *Genèse* 41:51 ; les emplois y sont rangés entre l'homme, la tribu de l'occident, celle de l'orient et le roi.
 - [Talmud de Babylone, *Bava Batra* 109b](https://www.sefaria.org/Bava_Batra.109b) : le petit-fils de Moshèh rattaché à Mənashshèh parce qu'il a agi comme lui.
 - [Rashi, *Commentaire des Juges*, 18:30](https://www.sefaria.org/Rashi_on_Judges.18.30), onzième siècle : la lettre ajoutée par respect pour Moshèh, et suspendue pour le dire.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 4519 · מְנַשֶּׁה
+G3128 · Μανασσῆς
 
 Ce numéro suit le nom, non la personne. Sur ses cent quarante-six emplois, la tribu et son pays en portent près des deux tiers ; le fils de Yōséf et le roi, chacun environ un sixième. Le numéro va donc à la tribu.

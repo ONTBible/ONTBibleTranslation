@@ -18,7 +18,7 @@
 
 Pařshandāthāʾ ouvre la liste des dix fils de [[Haman|Hāmān]] (*Esther* 9:7). C'est peut-être l'aîné. Le livre ne le dit pas.
 
-Leur père a été pendu des mois plus tôt, et sa maison donnée à la reine [[ʾEster|ʾÈstéř]] (*Esther* 8:1). Les fils tombent le treize de ʾĂdāř, le jour que [[Haman|Hāmān]] avait lui-même choisi pour détruire les [[Yehudah|Yəhūdīm]]. Le texte ne raconte pas s'ils se battaient.
+Leur père a été pendu des mois plus tôt, et sa maison donnée à la reine [[ʾEster|ʾÈstéř]] (*Esther* 8:1). Les fils tombent le treize de ʾĂdāř, le jour que [[Haman|Hāmān]] avait lui-même choisi pour détruire les [[Ioudaioi|Yəhūdīm]]. Le texte ne raconte pas s'ils se battaient.
 
 ## Voir aussi
 

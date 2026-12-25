@@ -24,6 +24,6 @@ Quatre livres racontent ce coup d'épée, et seul *Jean* donne les deux noms. *L
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3124 · Μάλχος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Μάλχος.

@@ -45,6 +45,14 @@ Elle glane dans un champ, et ==son hasard tomba== — le texte insiste — sur l
 
 *Matthieu* 1:5 la garde dans la lignée de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « [[Boʿaz]] *engendra [[ʿOved|ʿŌvéd]], de Řūth* ».
 
+## En grec
+
+*ROUTH* — une seule syllabe.
+
+*Matthieu* écrit (*Routh* / Ῥούθ). Le nom n'a presque pas changé. Le *ou* grec rend le *ū* de l'hébreu, et le *th* de la fin est resté.
+
+Le nom ne reçoit pas de terminaison. Dans la liste de *Matthieu*, c'est le petit mot placé devant, « de la », qui montre qu'on parle d'une femme.
+
 ## Voir aussi
 
 Sa maison : [[Naʿomi|Noʿŏmī]] sa belle-mère, [[ʾĔlīmèlèkh]] dont elle relève la maison, [[Boʿaz]] son *goʾél*, [[ʿŌvéd]] son fils.
@@ -62,3 +70,4 @@ Son peuple d'origine : [[Mōʾāv]]. Ce qu'elle fait : **ḥèsèd**, **dāvaq**
 ## Source
 
 7327 · רוּת
+G4503 · Ῥούθ

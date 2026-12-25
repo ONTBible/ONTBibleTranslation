@@ -20,6 +20,14 @@ Elle ne quitte plus la maison de **YHWH**, jeûnant et priant nuit et jour. Elle
 
 Les premiers chapitres de [[Loukas|Lūqās]] sont écrits dans la langue de *1 Samuel* : le chant de [[Miryam-mère-de-Yeshuaʿ|Miřyām]] (*Luc* 1:46-55) reprend celui de la première Ḥannāh. C'est dans ce décor que la seconde paraît. Le texte ne relie pas les deux femmes ; il les place dans la même maison.
 
+## En grec
+
+*HAN-na* — on appuie sur *HAN*.
+
+Dans (*Hanna* / Ἅννα), le *n* double est resté. Le *ḥ* du début, que le grec n'a pas, est devenu un souffle, *h*. Le *h* final de l'hébreu n'est pas écrit : le nom finit par *a*.
+
+Notre « Anne » vient de là. La faveur, *ḥén*, qu'on entend dans le nom hébreu, ne s'y entend plus.
+
 ## Voir aussi
 
 Son père : [[Penuʾel|Pənūʾél]]. L'enfant dont elle parle : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Celle dont le chant reprend la première Ḥannāh : [[Miryam-mère-de-Yeshuaʿ|Miřyām]].
@@ -40,5 +48,6 @@ Une autre personne le porte.
 ## Source
 
 — · חַנָּה
+G451 · Ἅννα
 
 Elle ne nous vient que du grec de Lūqās, Ἅννα. Le nom hébreu porte le numéro 2584, celui de Ḥannāh mère de Shəmūʾél, la seule que le texte hébreu nomme.

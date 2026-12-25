@@ -23,6 +23,6 @@ Un prosélyte est un homme né chez les **gōyim**, les autres peuples, et entr�
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3532 · Νικόλαος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Νικόλαος.

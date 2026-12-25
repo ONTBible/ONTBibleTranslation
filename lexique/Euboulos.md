@@ -24,6 +24,6 @@ Un peu plus haut, il écrivait que [[Loukas]] était seul avec lui. Voici pourta
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2103 · Εὔβουλος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Εὔβουλος.

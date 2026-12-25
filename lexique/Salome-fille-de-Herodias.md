@@ -4,7 +4,7 @@
 
 *sa-LO-mè* — on appuie sur *LO*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 

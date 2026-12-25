@@ -4,7 +4,7 @@
 
 *a-po-TAS-so-maï* — on appuie sur *TAS*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 

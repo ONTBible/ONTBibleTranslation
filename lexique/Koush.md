@@ -33,6 +33,12 @@ Des savants pensent qu'il y a là ==deux Kūsh== : celui du Nil, et les Kassites
 
 Le corpus ne parle pas de Kūsh comme d'un ennemi perdu. « *Kūsh tendra vite ses mains vers* **ʾĔlohīm** » (*Psaumes* 68:32 (68:31)). Et *Amos* rabat l'orgueil des siens avec lui : « *n'êtes-vous pas pour moi comme les fils des Kūshiyyīm, fils de [[Yisraʾel|Yisřāʾél]] ?* » (*Amos* 9:7).
 
+## En grec
+
+*aï-THI-ops* — on appuie sur *THI*.
+
+Ici, le grec ne reprend pas les sons de (*Kūsh* / כּוּשׁ). Il emploie son propre mot pour les gens de ce pays : (*Aithiops* / Αἰθίοψ), d'où vient notre « Éthiopien ». Les deux emplois sont en *Actes* 8:27 : un homme de ce pays, puis le peuple de sa reine. Rien, dans le mot grec, ne laisse deviner Kūsh.
+
 ## Voir aussi
 
 Sa maison : [[Ḥām]] son père, [[Mitsřayim]] et [[Kenaʿan|Kənaʿan]] ses frères.
@@ -55,7 +61,9 @@ Un homme le porte aussi.
 ## Formes
 
 Kūsh
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 3568 a · כּוּשׁ
+G128 · Αἰθίοψ

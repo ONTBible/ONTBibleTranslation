@@ -8,7 +8,7 @@ Chez lui, quelqu'un est couché et va mourir. *Luc* 7:2 dit que c'est un servite
 
 ## Deux façons de raconter
 
-Dans *Matthieu*, le centurion vient lui-même trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et lui parle. Dans *Luc*, il ne le rencontre jamais. Il envoie d'abord des anciens des [[Yehudah|Yəhūdīm]]. Ils plaident pour lui : « *Il mérite que tu fasses cela pour lui, car il aime notre nation* » (*Luc* 7:4-5). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se met en route. Quand il est tout près de la maison, le centurion envoie des amis pour l'arrêter.
+Dans *Matthieu*, le centurion vient lui-même trouver [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et lui parle. Dans *Luc*, il ne le rencontre jamais. Il envoie d'abord des anciens des [[Ioudaioi|Yəhūdīm]]. Ils plaident pour lui : « *Il mérite que tu fasses cela pour lui, car il aime notre nation* » (*Luc* 7:4-5). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se met en route. Quand il est tout près de la maison, le centurion envoie des amis pour l'arrêter.
 
 Eux ont dit : il mérite. Lui fait dire le contraire.
 

@@ -12,7 +12,7 @@
 
 Il parle entre ses dents, et jamais pour dire que tout va bien. Le (*gongustēs* / γογγυστής) est celui qui murmure, le grognon. Le nom est fait sur le verbe *gonguzō*, murmurer.
 
-La lettre de Jude s'en sert contre des gens qui se sont glissés parmi les disciples : « *Ceux-là sont des* gongustai, *mécontents de leur sort, qui marchent selon leurs désirs* » (*Jude* 1:16). La suite les montre moins discrets : leur bouche dit des choses énormes, et ils flattent les gens par intérêt. Ils grognent donc d'un côté et font des compliments de l'autre.
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] s'en sert contre des gens qui se sont glissés parmi les disciples : « *Ceux-là sont des* gongustai, *mécontents de leur sort, qui marchent selon leurs désirs* » (*Jude* 1:16). La suite les montre moins discrets : leur bouche dit des choses énormes, et ils flattent les gens par intérêt. Ils grognent donc d'un côté et font des compliments de l'autre.
 
 ## D'où nous le savons
 

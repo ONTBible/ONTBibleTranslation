@@ -37,6 +37,14 @@ La tradition, dès la fin du IIᵉ siècle, a réuni tout cela sous le fils de [
 
 ==La question reste ouverte.== L'ONT garde le nom sous lequel ces livres nous parviennent — *Bə-řéʾshīth ha-Yōḥānān*, *ʾIggèřèth Yōḥānān*, *Maḥăzéh Yōḥānān*. Un nom, dans ces temps-là, pouvait dire ==d'où vient la parole== sans dire quelle main l'avait écrite.
 
+## En grec
+
+*i-o-AN-nès* — on appuie sur *AN*.
+
+Le grec l'appelle (*Iōannēs* / Ἰωάννης). Il n'a pas le *ḥ* de (*Yōḥānān* / יוֹחָנָן) : ce son tombe. La fin *-ān* laisse la place à *-ēs*, qui se décline : on lit *Iōannēn* quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le voit dans la barque de son père (*Matthieu* 4:21). Notre « Jean » vient de là.
+
+En hébreu, le nom est une phrase, « **YHWH** s'est penché ». Le grec n'en garde que le son.
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Yoḥanan-fils-de-Zekharyah|Yōḥānān, fils de Zəkhařyāh]], celui qui immerge ; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, père de Kéfāʾ]], que *Jean* donne pour père à son compagnon.
@@ -72,6 +80,7 @@ Douze autres personnes le portent.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 Le texte hébreu range ce nom sous 3110 : quinze de ses vingt-deux emplois sont Yōḥānān fils de Qāřéaḥ, un chef de troupe. Le fils de Zavday, lui, ne paraît dans aucun verset hébreu. Il ne nous vient que du grec, Ἰωάννης.
 

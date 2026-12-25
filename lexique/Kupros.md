@@ -38,4 +38,4 @@ Ses gens : [[Barnabas]], [[Mnason|Mnasōn]]. Son gouverneur : [[Sergios-Paulos|S
 
 ## Source
 
-— · Κύπρος
+G2954 · Κύπρος

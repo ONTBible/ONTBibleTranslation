@@ -29,6 +29,14 @@ Puis [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compare. Shimʿōn n'a pas donné d'eau 
 
 *Marc* raconte un repas chez [[Shimʿon-le-lepreux|Shimʿōn le lépreux]], où une femme verse aussi du parfum (*Marc* 14:3). Mais là, elle le verse sur la tête, et la discussion porte sur le prix du parfum (*Marc* 14:4-5). Certains y voient deux récits d'une même scène. Le texte ne le dit pas.
 
+## En grec
+
+*SI-mon* — on appuie sur *SI*.
+
+Chez *Luc*, il s'appelle (*Simōn* / Σίμων). Le grec n'a ni le *sh* ni le *ʿ* de l'hébreu : le premier est devenu un *s*, le second est tombé.
+
+Le nom se décline comme un nom grec. Quand on l'appelle, on lit *Simōn* (*Luc* 7:40) ; quand [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui montre la femme, on lit *Simōni*, « à Shimʿōn » (7:44).
+
 ## Voir aussi
 
 Son invité : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
@@ -61,5 +69,6 @@ Douze autres personnes le portent.
 ## Source
 
 — · שִׁמְעוֹן
+G4613 · Σίμων
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Σίμων. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

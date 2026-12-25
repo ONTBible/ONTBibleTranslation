@@ -14,7 +14,7 @@ Un bruit de voix basses court dans la foule. On n'entend pas les mots, on sent q
 
 Il n'est pas forcément hostile. À la fête, il y a « *beaucoup de* gongusmos » au sujet de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *les uns disaient : Il est bon ; d'autres disaient : Non, il égare la foule* » (*Jean* 7:12). Le verset suivant dit qu'on n'en parlait pas ouvertement, par peur. ==Le murmure est ici la voix de gens qui n'osent pas.==
 
-Il peut porter une plainte précise. Chez les premiers disciples, il « *y eut un* gongusmos » de ceux qui parlaient grec contre ceux qui parlaient hébreu, parce que leurs veuves étaient oubliées dans le service de chaque jour (*Actes* 6:1). Les Douze réunissent alors tout le monde (*Actes* 6:2).
+Il peut porter une plainte précise. Chez les premiers disciples, il y a « *un* gongusmos *des Hellénistes contre les Hébreux* », parce que les veuves des premiers sont oubliées dans le service de chaque jour (*Actes* 6:1). Les Douze réunissent alors tout le monde (*Actes* 6:2).
 
 Il peut enfin gâter un geste. La première lettre de [[Kefaʾ|Kéfāʾ]] demande d'ouvrir sa maison aux autres « *sans* gongusmou » (*1 Pierre* 4:9).
 

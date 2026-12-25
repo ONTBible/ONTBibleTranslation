@@ -50,6 +50,7 @@ Il rappelle enfin que Barnabas et lui travaillent de leurs mains pour vivre (*1 
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G921 · Βαρναβᾶς
+G2501 · Ἰωσήφ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Βαρνάβας.

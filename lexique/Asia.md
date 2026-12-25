@@ -4,7 +4,7 @@
 
 *a-SI-a* — on appuie sur *SI*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -24,7 +24,7 @@ Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] enseigne deux ans à [[Efesos]]. Alor
 
 Quand la foule d'[[Efesos]] se soulève contre lui, des notables de la province, ses amis, lui font dire de ne pas se montrer au théâtre (*Actes* 19:31).
 
-À [[Yerushalayim|Yəřūshālayim]], au contraire, des [[Yehudah|Yəhūdīm]] venus d'Asia le reconnaissent dans le temple. Ils crient et mettent la main sur lui (*Actes* 21:27).
+À [[Yerushalayim|Yəřūshālayim]], au contraire, des [[Ioudaioi|Yəhūdīm]] venus d'Asia le reconnaissent dans le temple. Ils crient et mettent la main sur lui (*Actes* 21:27).
 
 Il écrit qu'en Asia, lui et ses compagnons ont été accablés « *au point de désespérer même de vivre* » (*2 Corinthiens* 1:8). Dans une autre lettre : « *tous ceux d'Asia se sont détournés de moi* » (*2 Timothée* 1:15).
 
@@ -44,6 +44,6 @@ Ses villes : [[Efesos]], [[Pergamos]], [[Miletos|Milētos]], [[Troas|Trōas]], [
 
 ## Source
 
-— · Ἀσία
+G773 · Ἀσία
 
 Ce nom ne nous vient que du grec.

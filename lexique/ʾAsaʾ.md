@@ -35,6 +35,12 @@ Si son nom veut bien dire *guérisseur*, le roi au nom de guérisseur se tourne 
 
 *Matthieu* 1:7-8 le garde dans la lignée de [[Dāwid]], et les éditions ne l'écrivent pas pareil. L'édition byzantine imprime Ἀσά, ʾĀsāʾ ; Westcott-Hort, Tregelles et Nestle-Aland impriment ==Ἀσάφ — le nom d'[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]==, le chantre. C'est une comparaison d'éditions imprimées, non de manuscrits.
 
+## En grec
+
+*a-SAF* — on appuie sur *SAF*.
+
+En *Matthieu* 1:7-8, l'édition de la Society of Biblical Literature écrit (*Asaf* / Ἀσάφ). L'hébreu (*ʾĀsāʾ* / אָסָא) n'a pourtant pas de *f*. L'édition byzantine n'en a pas non plus : (*Asa* / Ἀσά). La liste, elle, ne laisse pas de doute : il est le fils de [[ʾAviyyah-fils-de-Reḥavʿam|ʾĂviyyāh]] et le père de [[Yehoshafat|Yəhōshāfāt]].
+
 ## Voir aussi
 
 Ceux qui lui parlent : [[Ḥănānī]] le **řoʾèh**. Ce qu'il abat : [[ʾĂshéřāh]].
@@ -57,6 +63,7 @@ Une autre personne le porte.
 ## Source
 
 — · אָסָא
+G760 · Ἀσάφ
 
 Plusieurs personnes portent ce nom ; le numéro 609 est le leur à toutes.
 

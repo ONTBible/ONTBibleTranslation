@@ -19,6 +19,12 @@ Ce nom n'est écrit nulle part dans les livres hébreux de la Bible. Il ne se li
 
 Après lui viennent encore [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]], [[Mattan-fils-d-ʾElʿazar|Mattān]] et [[Yaʿaqov-fils-de-Mattan|Yaʿăqov]]. Puis la liste arrive à [[Yosef-epoux-de-Miryam|Yōséf]], et l'on retrouve enfin quelqu'un dont l'histoire est racontée.
 
+## En grec
+
+*é-li-OUD* — on appuie sur *OUD*.
+
+*Matthieu* 1:14-15 écrit (*Elioud* / Ἐλιούδ). Le *h* du nom hébreu ne s'y voit pas, car le grec n'écrit pas ce souffle au milieu d'un mot : le *i* et le *ou* se touchent. Le nom n'a pas reçu de terminaison. Il s'écrit donc pareil quand il est le fils et quand il est le père.
+
 ## Voir aussi
 
 Sa maison : [[Akheim]] son père.
@@ -33,5 +39,6 @@ Son fils : [[ʾElʿazar-fils-d-ʾElihud|ʾÈlʿāzāř]].
 ## Source
 
 — · אֱלִיהוּד
+G1664 · Ἐλιούδ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἐλιούδ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

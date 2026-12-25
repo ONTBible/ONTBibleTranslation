@@ -14,6 +14,12 @@ Malkī est le père de [[Neri|Néřī]] et le fils d'[[Addi]] (*Luc* 3:27-28). D
 
 Lui-même était de cette famille, selon la liste, mais il n'a pas régné. Un [[Malki-fils-d-Ianna|autre Malkī]] vient bien après lui, cinq générations avant [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
+## En grec
+
+*mél-KHI* — on appuie sur *KHI*.
+
+*Luc* 3:28 écrit (*Melkhi* / Μελχί). Deux sons ont bougé : le *a* est devenu *e*, et le *k* est devenu *kh*. Le nom n'a pas de terminaison grecque. En grec, « roi » se dit *basileus*, un tout autre mot : le lecteur n'entend plus qu'un nom, sans « mon roi » à l'intérieur.
+
 ## Voir aussi
 
 Sa maison : [[Addi]] son père.
@@ -35,5 +41,6 @@ Une autre personne le porte.
 ## Source
 
 — · מַלְכִּי
+G3197 · Μελχί
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Μελχί. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

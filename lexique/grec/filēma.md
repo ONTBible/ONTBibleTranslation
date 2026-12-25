@@ -8,9 +8,9 @@
 
 « *Tu ne m'as pas donné de* filēma », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] à [[Shimʿon-le-Farisaios|Shimʿōn]], qui l'a invité à sa table (*Luc* 7:45). Le (*filēma* / φίλημα) est le baiser, de *fileō*, « aimer » et « embrasser ». Celui qu'on attendait ici accueille un hôte. Une femme, elle, n'a pas cessé de lui embrasser les pieds.
 
-Le même récit en montre un autre. Dans la nuit, [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] s'approche, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui demande : « *C'est par un* filēmati *que tu livres le Fils de l'homme ?* » (*Luc* 22:48).
+*Luc* en montre un autre. [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]] s'approche, et [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui demande : « *C'est par un* filēmati *que tu livres le Fils de l'homme ?* » (*Luc* 22:48).
 
-Les cinq autres emplois sont à la fin de lettres. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit quatre fois, presque mot pour mot : « *Saluez-vous les uns les autres par un* filēmati **qādōsh** » (*Romains* 16:16). Une autre lettre dit « *un* filēmati *d'amour* » (*1 Pierre* 5:14). Ce baiser a donc sa place parmi des gens qui se saluent, quand la lettre vient d'être lue.
+Les cinq autres emplois sont à la fin de lettres. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit quatre fois, presque mot pour mot : « *Saluez-vous les uns les autres par un* filēmati **qādōsh** » (*Romains* 16:16). Une autre lettre dit « *un* filēmati *d'amour* » (*1 Pierre* 5:14). Le baiser y accompagne un salut que chacun donne à l'autre.
 
 ## D'où nous le savons
 

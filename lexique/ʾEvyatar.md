@@ -43,6 +43,12 @@ Ils écoutent ce qui se dit au palais. Leurs fils, [[ʾAḥimaʿats-fils-de-Tsad
 
 Enfin, *Marc* 2:26 place l'épisode du pain au temps d'ʾÈvyāthāř, **kohén gādōl**, le premier des **kohănīm**. Dans *1 Samuel* 21, c'est son père qui donne le pain.
 
+## En grec
+
+*a-bi-a-THAR* — on appuie sur *THAR*.
+
+*Marc* 2:26 l'appelle (*Abiathar* / Ἀβιαθάρ). C'est le seul endroit du Nouveau Testament où il paraît. Le nom commence par *a*, et non plus par *è*. Le *v* est devenu *b*. Le *y* est devenu une voyelle, *i*, suivie d'un *a*. Le *r* de la fin est resté, sans terminaison grecque.
+
 ## Voir aussi
 
 Sa maison : [[ʾAḥimelekh-fils-d-ʾAḥituv|ʾĂḥīmèlèkh]] son père.
@@ -53,7 +59,9 @@ Ses enfants : [[ʾAḥimelekh-fils-d-ʾEvyatar|ʾĂḥīmèlèkh]] et [[Yonatan-
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom de cette personne y paraît 30 fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֶבְיָתָר.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 54 · אֶבְיָתָר
+G8 · Ἀβιαθάρ

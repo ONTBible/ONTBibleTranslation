@@ -20,7 +20,7 @@ Gèshèm est un [[ʿArvi|ʿAřvī]], un homme d'Arabie. Il paraît à côté de 
 
 La muraille est finie, sauf les portes. Gèshèm et [[Sanvallat]] proposent à [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] une rencontre dans la plaine d'[[ʾOno|ʾŌnō]]. Il n'y va pas, car il sait qu'ils veulent lui faire du mal (*Néhémie* 6:2).
 
-[[Sanvallat]] lui envoie alors une lettre ouverte. Elle répète un bruit qui court : les [[Yehudah|Yəhūdīm]] prépareraient une révolte, et [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] voudrait être leur **mèlèkh**. Pour qu'on y croie, la lettre cite quelqu'un : « *on l'entend parmi les nations, et Gashmū le dit* » (*Néhémie* 6:6). ==La parole de Gèshèm devait donc peser lourd dans la région.== [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] répond que rien de tout cela n'est vrai.
+[[Sanvallat]] lui envoie alors une lettre ouverte. Elle répète un bruit qui court : les [[Ioudaioi|Yəhūdīm]] prépareraient une révolte, et [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] voudrait être leur **mèlèkh**. Pour qu'on y croie, la lettre cite quelqu'un : « *on l'entend parmi les nations, et Gashmū le dit* » (*Néhémie* 6:6). ==La parole de Gèshèm devait donc peser lourd dans la région.== [[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]] répond que rien de tout cela n'est vrai.
 
 ## D'où nous le savons
 

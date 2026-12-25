@@ -39,6 +39,6 @@ Celui qui n'y était pas : [[Titos]].
 
 ## Source
 
-— · Τρῳάς
+G5174 · Τρῳάς
 
 Ce nom ne nous vient que du grec du Nouveau Testament.

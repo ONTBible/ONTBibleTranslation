@@ -12,7 +12,7 @@ Une affaire est sur la table. On l'a regardée, on s'est fait une idée : voilà
 
 ### Un avis, non un ordre
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] tient à la différence. Sur ceux qui ne sont pas mariés, il écrit : « *je n'ai pas d'ordre du Seigneur, mais je donne une* gnōmēn » (*1 Corinthiens* 7:25). ==L'ordre oblige ; la== *gnōmē* ==se propose.== À [[Filemon|Filēmōn]], il parle de garder [[Onesimos|Onēsimos]] près de lui, puis il s'arrête : « *sans ta* gnōmēs, *je n'ai rien voulu faire* » (*Philémon* 1:14). C'est ici l'accord de l'autre.
+[[Shaʾul-de-Tarsos|Shāʾūl]] tient à la différence. Au sujet des vierges, il écrit : « *je n'ai pas d'ordre du Seigneur, mais je donne une* gnōmēn » (*1 Corinthiens* 7:25). ==L'ordre oblige, l'avis se propose.== À [[Filemon|Filēmōn]], il parle de garder [[Onesimos|Onēsimos]] près de lui, puis il s'arrête : « *sans ta* gnōmēs, *je n'ai rien voulu faire* » (*Philémon* 1:14). C'est ici l'accord de l'autre.
 
 Le mot peut être plus ferme. Apprenant un complot, [[Shaʾul-de-Tarsos|Shāʾūl]] est « *de* gnōmēs » de revenir par la [[Makedonia]] (*Actes* 20:3) : il l'a décidé. Dans l'*Apocalypse*, dix rois ont « *une seule* gnōmēn » et remettent leur pouvoir à la bête. Le texte ajoute qu'ils accomplissent ainsi la *gnōmē* d'**ʾĔlohīm**, son dessein (*Apocalypse* 17:13 et 17:17).
 

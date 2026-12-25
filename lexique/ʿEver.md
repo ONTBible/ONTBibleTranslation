@@ -34,6 +34,14 @@ La seconde part du mot : ==l'Hébreu est celui qui vient de l'autre côté==. La
 
 On a aussi rapproché *ʿivřī* des *Ḫabiru*, dont parlent plus de deux cent cinquante textes du Proche-Orient. Ce sont des gens déplacés, qui dépendent d'un maître, et que l'on retrouve dans plusieurs pays : une condition, pas un peuple. Le lien avec les Hébreux est discuté depuis plus d'un siècle, et l'on ne peut pas simplement dire que ce sont les mêmes.
 
+## En grec
+
+*É-bér* — on appuie sur *É*.
+
+*Luc* 3:35 écrit (*Eber* / Ἔβερ). Le *ʿ* du début n'a pas de lettre en grec : il tombe. Le *v* devient *b*, et rien n'est ajouté à la fin.
+
+En hébreu, le nom est aussi un mot de tous les jours, « l'autre côté ». Le grec garde le son, et ce sens ne s'entend plus.
+
 ## Voir aussi
 
 Sa maison : [[Shelaḥ|Shèlaḥ]] son père, [[ʾAřpakhshad]] son grand-père ; ses fils [[Peleg|Pèlèg]] et [[Yoqtān]].
@@ -54,9 +62,11 @@ Quatre autres personnes le portent.
 - [==La Bible grecque des Septante==, *Genèse* 14](https://www.ellopos.net/elpenor/physis/septuagint-genesis/14.asp?pg=2), verset 13 : Ἄβραμ τῷ περάτῃ.
 - [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : c'est de Héber que l'on a d'abord appelé les Juifs « Hébreux ».
 - [« Ḫabiru », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/habiru) : Moshe Greenberg y décrit ces gens, puis l'article résume le débat sur les Hébreux.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · עֵבֶר
+G1443 · Ἔβερ
 
 Plusieurs personnes portent ce nom ; le numéro 5677 est le leur à toutes.

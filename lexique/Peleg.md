@@ -28,6 +28,14 @@ Pèlèg vit deux cent trente-neuf ans, à peu près la moitié de son père [[ʿ
 
 ==La maison qui recevra la promesse descend de l'homme qui s'appelle « partage ».==
 
+## En grec
+
+*FA-lék* — on appuie sur *FA*.
+
+*Luc* l'appelle (*Falek* / Φάλεκ). Aux deux bouts du nom, la consonne a changé : le *p* est devenu *f*, et le *g* est devenu *k*. Le premier *è* est devenu *a*.
+
+L'hébreu faisait entendre le partage de la terre dans le nom. En grec, *Falek* n'est plus qu'un nom dans une liste.
+
 ## Voir aussi
 
 Sa maison : [[ʿÉvèř]] son père, [[Yoqtān]] son frère, [[Reʿu|Řəʿū]] son fils.
@@ -41,7 +49,9 @@ La dispersion : [[Bāvèl]].
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 220 : l'akkadien *palgu*, les différentes lectures du partage, et l'idée d'un pays de canaux.
 - [*Livre des Jubilés*, chapitre 8](https://www.pseudepigrapha.com/jubilees/8.htm), traduction anglaise de R. H. Charles : Pèlèg naît quand les fils de [[Noaḥ]] se partagent la terre.
 - [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : « *il naquit lors de la dispersion des nations* ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 6389 · פֶּלֶג
+G5317 · Φάλεκ

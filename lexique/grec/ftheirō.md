@@ -15,7 +15,7 @@ De mauvais bergers ruinent un troupeau, une armée ravage des terres : le grec d
 
 Il cite plus loin ce qui ressemble à un proverbe : « *les mauvaises compagnies* ftheirousin *les bonnes mœurs* » (*1 Corinthiens* 15:33). Et il craint pour eux ce qui est arrivé à [[Ḥawwah|Ḥawwāh]], trompée par le serpent : que leurs pensées se gâtent (*2 Corinthiens* 11:3).
 
-Parfois la chose se défait toute seule, au présent. La lettre aux Éphésiens parle du vieil homme, « *celui qui se* ftheiromenon *selon les désirs de la tromperie* » (*Éphésiens* 4:22).
+La lettre aux Éphésiens met le verbe au présent : la chose est en train de se défaire. C'est « *le vieil homme,* ftheiromenon *selon les désirs de la tromperie* » (*Éphésiens* 4:22).
 
 ## D'où nous le savons
 

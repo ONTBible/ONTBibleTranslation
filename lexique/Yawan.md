@@ -29,6 +29,14 @@ L'ONT, lui, regarde cette histoire. Le grec est devenu la langue des lettrés, p
 
 C'est cette couche que l'ONT cherche à enlever. Voilà pourquoi il choisit ses livres en demandant s'ils pensent en hébreu. Ce choix est le sien, pas celui de la table des nations. Et ce n'est pas un procès de la Grèce : dans la table, Yāwān est un fils parmi les autres, et la parole dite sur son père est une bonne parole.
 
+## En grec
+
+*hél-LAS* — on appuie sur *LAS*.
+
+Le grec du Nouveau Testament ne reprend pas *Yāwān*. Il emploie le nom que les Grecs se donnent. Un Grec est un (*Hellēn* / Ἕλλην), une Grecque une (*Hellēnis* / Ἑλληνίς). *Marc* 7:26 appelle ainsi une femme née en Syrie-Phénicie. Le pays, nommé une seule fois, est (*Hellas* / Ἑλλάς).
+
+Aucun de ces mots ne transcrit le nom hébreu.
+
 ## Voir aussi
 
 Sa maison : [[Yafet|Yèfèth]] son père, [[Noaḥ]] son grand-père. Ses fils : [[ʾElishah|ʾĔlīshāh]], [[Tarshish|Tařshīsh]], [[Kittīm]], [[Dodanim|Dodānīm]].
@@ -40,7 +48,9 @@ Sa maison : [[Yafet|Yèfèth]] son père, [[Noaḥ]] son grand-père. Ses fils :
 - [Karen Radner et Alexander Vacek, « The Settlement of Yauna », *Journal of Hellenic Studies*, 142](https://doi.org/10.1017/S007542692200012X), 2022, p. 65-99 : les deux lettres assyriennes du règne de Tiglath-Piléser III (744-727), et le débat sur l'origine du nom.
 - [Jona Lendering, « Yaunâ », *Livius*](https://www.livius.org/articles/people/yauna/) : le nom perse des Grecs, dès l'inscription de Behistun, vers 520 avant notre ère.
 - [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *de Javan viennent l'Ionie et tous les Grecs* ». On le lisait donc déjà ainsi au premier siècle.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 3120 · יָוָן
+G1671 · Ἑλλάς

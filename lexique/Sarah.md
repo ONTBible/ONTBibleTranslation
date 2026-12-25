@@ -33,6 +33,14 @@ Il est étranger, il n'a pas un coin de terre. On lui offre une grotte pour rien
 
 Longtemps après, un **nāvīʾ** dira aux découragés : « *regardez vers [[ʾAvřāhām]] votre père, et vers Sāřāh qui vous a enfantés* » (*Ésaïe* 51:2).
 
+## En grec
+
+*SAR-ra* — on appuie sur *SAR*.
+
+Le grec écrit (*Sarra* / Σάρρα), avec deux *r* là où l'hébreu n'en écrit qu'un. Le *h* de la fin, qui ne s'entendait pas, n'est plus écrit.
+
+Comme il finit en *a*, le nom se décline comme un nom grec : *Sarras* veut dire « de Sāřāh » (*Romains* 4:19). En hébreu, il veut dire « princesse ». Le grec ne le laisse plus entendre.
+
 ## Voir aussi
 
 Ce qu'elle était : [[Sarai|Sāřay]].
@@ -45,7 +53,9 @@ Sa maison : [[ʾAvřāhām]] son **ʾīsh**, [[Yitsḥāq]] son fils, [[Hāgāř
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׂרָה : « *princesse* ».
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, p. 295 : *Sāřay* et *Sāřāh*, et la vieille fin de mot féminine.
 - [*Encyclopaedia Judaica*, « Sarah »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sarah) : les sens proposés pour le nom, et l'achat de la tombe dans les formes.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 4 fois.
 
 ## Source
 
 8283 · שָׂרָה
+G4564 · Σάρρα

@@ -26,6 +26,12 @@ Depuis le **Shəʾōl** — le grec dit *hadēs*, le mot par lequel la Septante 
 
 ==De tous les personnages que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] invente dans ses paraboles, lui seul porte un nom.== [[ʾAvraham|ʾAvřāhām]] est nommé aussi, mais les auditeurs le connaissaient déjà. Le riche n'en a pas : le texte l'appelle seulement *plousios*, le riche. Le pauvre a le sien, et c'est celui-là — ==**ʾÉl** a secouru==. Il ne dit pas un mot de tout le récit. Le récit ne commente pas son nom : il le donne, et ne le donne qu'à lui.
 
+## En grec
+
+*LA-za-ros* — on appuie sur *LA*.
+
+*Luc* l'appelle (*Lazaros* / Λάζαρος). Le début du nom, *ʾÈ-*, n'est plus là. Le *ʿ* non plus : le grec n'a pas de lettre pour lui. La fin *-os* est grecque, et elle change selon la phrase : *Lazaros* est couché au portail, mais le riche voit *Lazaron* de loin (*Luc* 16:20 et 16:23).
+
 ## Voir aussi
 
 Le même **shém** : [[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř, fils de ʾAhăřon]], le **kohén** ; [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř de Béth-ʿAnyāh]], que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] appelle hors du tombeau — un autre que lui, et qui n'est pas un personnage de récit ; [[ʾElʿazar-l-exorciste|ʾÈlʿāzāř, l'exorciste]].
@@ -55,5 +61,6 @@ Neuf autres personnes le portent.
 ## Source
 
 — · אֶלְעָזָר
+G2976 · Λάζαρος
 
 Le nom ne nous vient que du grec de *Luc*, Λάζαρος. L'hébreu du nom est celui du fils d'ʾAhăřon, 499.

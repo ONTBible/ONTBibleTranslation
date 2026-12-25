@@ -48,6 +48,14 @@ Il fait creuser un canal qui amène l'eau dans la ville (20:20) : il bouche la s
 
 Près d'un siècle plus tard, quand on veut tuer [[Yirmeyahu|Yiřməyāhū]], des anciens rappellent que [[Mīkhāh]] avait annoncé sous lui la ruine de [[Tsiyyōn]]. ==Ḥizqiyyāhū l'a-t-il fait mourir ?== Il a craint **YHWH**, et **YHWH** est revenu sur le mal annoncé — le verbe est **nāḥam** (*Jérémie* 26:18-19).
 
+## En grec
+
+*hé-zé-KI-as* — on appuie sur *KI*.
+
+*Matthieu* 1:9-10 l'appelle (*Hezekias* / Ἑζεκίας). Le *ḥ* est devenu un souffle, *h*, et le *q* un *k* : le grec n'a ni l'un ni l'autre. Une voyelle sépare maintenant le *z* et le *k*. La fin *-iyyāhū* s'est réduite à *-ias*, qui se décline.
+
+La forme courte de **YHWH** ne s'y entend plus.
+
 ## Voir aussi
 
 Sa lignée : [[ʾĀḥāz]] son père, [[Menashsheh-fils-de-Ḥizqiyyahu|Mənashshèh]] son fils, [[Dāwid]] son ancêtre.
@@ -67,9 +75,11 @@ D'autres portent le même **shém** : un aïeul du **nāvīʾ** [[Tsefanyah|Tsə
 ## Formes
 
 Ḥizqiyyah
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 2396 · חִזְקִיָּהוּ
+G1478 · Ἑζεκίας
 
 Le même numéro porte les quatre graphies du texte : *Ḥizqiyyāhū* (74 emplois), *Yəḥizqiyyāhū* (40), *Ḥizqiyyāh* (13) et *Yəḥizqiyyāh* (3).

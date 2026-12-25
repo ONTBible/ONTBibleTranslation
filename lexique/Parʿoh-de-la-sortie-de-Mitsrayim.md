@@ -48,6 +48,14 @@ La mer s'ouvre, [[Yisraʾel|Yisřāʾél]] passe à pied sec. Les chars s'y enga
 
 Et lui ? Le récit parle de ses chevaux, de ses chars, de ses cavaliers. Il ne dit pas clairement que le **mèlèkh** est mort avec eux. Un psaume chante que **YHWH** « *secoua Pařʿoh et son armée dans la mer* » (*Psaumes* 136:15).
 
+## En grec
+
+*fa-ra-O* — on appuie sur *O*.
+
+Dans la lettre aux *Romains*, il s'appelle (*Faraō* / Φαραώ). Le grec dit *f* là où l'hébreu dit *p*. Il n'a pas de lettre pour le *ʿ*, et l'on trouve un *a* à cet endroit.
+
+Le mot ne reçoit pas de terminaison : c'est l'article, *tō*, qui dit « à » Pharaon (*Romains* 9:17). Notre « Pharaon » vient de là.
+
 ## Le même nom
 
 Huit autres personnes le portent.
@@ -67,9 +75,11 @@ Huit autres personnes le portent.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פַּרְעֹה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire hébreu, numéro 6547.
 - [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data), Tyndale House, Cambridge. Cette liste sépare les personnes qui portent le même nom.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · פַּרְעֹה
+G5328 · Φαραώ
 
 Plusieurs personnes portent ce nom ; le numéro 6547 est le leur à toutes.

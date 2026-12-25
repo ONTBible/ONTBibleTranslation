@@ -4,7 +4,7 @@
 
 *é-pi-su-NA-go* — on appuie sur *NA*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *u* : le *u* de « lune ».
 - *g* : toujours dur, comme dans « gare ».
 

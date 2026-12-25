@@ -4,7 +4,7 @@
 
 *É-so-thén* — on appuie sur *É*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 - *n* : il s'entend : on dit *é*, puis *n*, sans parler du nez.
 

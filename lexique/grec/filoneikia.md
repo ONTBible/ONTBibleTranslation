@@ -6,7 +6,7 @@
 
 ## Ce que le mot dit
 
-Aux jeux, des coureurs se disputent la première place, et le grec y voit une belle (*filoneikia* / φιλονεικία), une émulation. Ailleurs, le mot est surtout un reproche : le goût de l'emporter, la rivalité qui tourne en querelle.
+Aux jeux, on se dispute la première place, et le grec y voit une belle (*filoneikia* / φιλονεικία), une émulation. Ailleurs, le mot est surtout un reproche : le goût de l'emporter, la rivalité qui tourne en querelle.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient d'annoncer, à table, que l'un des siens va le livrer. Ils se demandent lequel. « *Il y eut aussi entre eux une* filoneikia : *lequel d'entre eux passait pour être le plus grand ?* » (*Luc* 22:24). En deux versets, on passe de « qui est le traître ? » à « qui est le premier ? ».
 

@@ -6,7 +6,7 @@
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *u* : le *u* de « lune ».
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -25,6 +25,6 @@ La même phrase continue avec [[Persis]], une troisième femme, saluée pour la 
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5173 · Τρυφῶσα
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Τρυφῶσα.

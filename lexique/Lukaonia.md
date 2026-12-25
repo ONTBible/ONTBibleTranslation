@@ -27,6 +27,6 @@ Ses villes : [[Lustra|Lustra]] et [[Derbe|Derbē]]. L'homme qui marche : [[L-inf
 
 ## Source
 
-— · Λυκαονία
+G3071 · Λυκαονία
 
 Ce nom ne nous vient que du grec.

@@ -43,6 +43,14 @@ Il fait passer son fils par le feu, selon les abominations des **gōyim** (16:3)
 
 Un escalier porte son nom : ==les degrés d'ʾĀḥāz==. Peut-être y lisait-on l'heure, à l'ombre qui montait et descendait. C'est là que l'ombre reculera de dix marches pour son fils [[Ḥizqiyyāhū]] malade (*2 Rois* 20:11). Et comme son grand-père [[ʿUzziyyāhū]], il sert de date : ==l'année de la mort du roi ʾĀḥāz== vint un oracle à [[Yeshaʿyahu|Yəshaʿyāhū]] (*Ésaïe* 14:28).
 
+## En grec
+
+*a-KHAZ* — on appuie sur *KHAZ*.
+
+*Matthieu* 1:9 l'appelle (*Akhaz* / Ἀχάζ). L'hébreu est (*ʾĀḥāz* / אָחָז). Le grec n'a pas de *ḥ* : ici, il ne le laisse pas tomber, il met un *kh* à sa place. Rien n'est ajouté à la fin.
+
+En hébreu, le nom dit « il a saisi ». Le grec ne garde que le son.
+
 ## Voir aussi
 
 Sa lignée : [[ʿUzziyyāhū]] son grand-père, [[Ḥizqiyyāhū]] son fils, [[Dāwid]] son ancêtre.
@@ -63,9 +71,11 @@ Une autre personne le porte.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אָחָז : « *il a saisi* ».
 - [Tiglath-Piléser III, *inscription du palais de Kalḫu*](https://cojs.org/tiglath-pileser_iii_and_the_syro-ephraimite_war-_kalah_palace_summary_inscription-_729_bce/), British Museum, traduite en anglais : la liste des rois qui paient tribut, dont « *Yauḫazi de Juda* ».
 - [« Ahaz », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ahaz), qui voit un cadran solaire dans les degrés d'ʾĀḥāz.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 — · אָחָז
+G881 · Ἀχάζ
 
 Plusieurs personnes portent ce nom ; le numéro 271 est le leur à toutes.

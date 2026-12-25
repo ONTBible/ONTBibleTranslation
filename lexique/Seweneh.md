@@ -20,7 +20,7 @@ Le **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]] s'en sert pour dire « tout le
 
 ## Des Yəhūdīm au bord de la cataracte
 
-Une île, Éléphantine, est en face de la ville. On y a trouvé des papyrus. Ils montrent que des [[Yehudah|Yəhūdīm]] vivaient là au Vᵉ siècle avant notre ère, et qu'ils y avaient un temple de **YHWH**. La Bible n'en parle pas.
+Une île, Éléphantine, est en face de la ville. On y a trouvé des papyrus. Ils montrent que des [[Ioudaioi|Yəhūdīm]] vivaient là au Vᵉ siècle avant notre ère, et qu'ils y avaient un temple de **YHWH**. La Bible n'en parle pas.
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ Le pays qui finit là : [[Mitsrayim|Mitsřayim]]. Celui qui commence : [[Koush|K
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois (*Ézéchiel* 29:10 ; 30:6).
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée סְוֵנֵה : Syène, à la frontière du midi.
-- [« Seveneh », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939 : Assouan, la première cataracte, les [[Yehudah|Yəhūdīm]] d'Éléphantine et leur temple.
+- [« Seveneh », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/S/seveneh.html), 1939 : Assouan, la première cataracte, les [[Ioudaioi|Yəhūdīm]] d'Éléphantine et leur temple.
 - [« Aswan », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Aswan) : la ville, frontière du midi de l'ancienne [[Mitsrayim|Mitsřayim]].
 
 ## Source

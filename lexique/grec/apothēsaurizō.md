@@ -5,7 +5,7 @@
 *a-po-thè-saou-RI-zo* — on appuie sur *RI*.
 
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
 ## Ce que le mot dit

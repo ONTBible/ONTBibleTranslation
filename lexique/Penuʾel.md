@@ -28,6 +28,14 @@ La scène est au Temple de [[Yerushalayim|Yəřūshālayim]]. Un couple vient pr
 
 [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] est une tribu du septentrion. Après la chute de [[Shomron|Shoməřōn]], les *Chroniques* montrent encore quelques hommes d'[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] qui « *s'abaissèrent et vinrent à* [[Yerushalayim|Yəřūshālayim]] » (*2 Chroniques* 30:11). Des siècles plus tard, une famille de cette maison sait toujours de quelle tribu elle est, et sa fille est à [[Yerushalayim|Yəřūshālayim]].
 
+## En grec
+
+*fa-nou-ÈL* — on appuie sur *ÈL*.
+
+*Luc* l'appelle (*Fanouēl* / Φανουήλ). Le *p* est devenu *f*, et la première voyelle, très brève en hébreu, est devenue un *a* plein. L'alef n'est pas écrit : *ou* et *ē* se suivent.
+
+Le grec n'ajoute rien à la fin. La « face d'**ʾÉl** » ne s'entend plus. Notre « Phanuel » vient de là.
+
 ## Voir aussi
 
 Sa fille : [[Ḥannah-fille-de-Penuʾel|Ḥannāh]].
@@ -53,5 +61,6 @@ Deux autres personnes le portent.
 ## Source
 
 — · פְּנוּאֵל
+G5323 · Φανουήλ
 
 Cet homme-ci ne nous vient que du grec de *Luc* 2:36, Φανουήλ. Le nom hébreu est celui du lieu de *Genèse* 32, où [[Peniʾel|Pənīʾél]] est expliqué.

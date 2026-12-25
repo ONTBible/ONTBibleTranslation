@@ -20,6 +20,12 @@ Le second est une chute, celle de [[Bavel|Bāvèl]]. *Ésaïe* 13:17 l'annonce :
 
 Le **mishpāt** sur [[Bavel|Bāvèl]] passe ainsi par un peuple qui n'en sait peut-être rien. Le jour venu, *Daniel* 5:28 le dit en une phrase : le royaume est « *donné à Māday et à [[Paras|Pāřas]]* ».
 
+## En grec
+
+*MÈ-dos* — on appuie sur *MÈ*.
+
+Le Nouveau Testament nomme les gens, non le pays : *Mēdoi* (Μῆδοι), « les Mèdes », en *Actes* 2:9. Un seul est un (*Mēdos* / Μῆδος). De (*Māday* / מָדַי), le grec garde le *m* et le *d*. Le *ā* est devenu *ē*, et la fin est grecque. Notre mot « Mèdes » vient de là.
+
 ## Voir aussi
 
 Sa maison : [[Yafet|Yèfèth]] son père ; ses frères [[Gomer|Gomèř]], [[Magog|Māgōg]], [[Yawan|Yāwān]], [[Tuval|Tūvāl]], [[Meshekh|Mèshèkh]] et [[Tiras|Tīřās]].
@@ -36,7 +42,9 @@ Les villes qu'il touche : [[Bavel|Bāvèl]] et [[Ninweh|Nīnəwéh]].
 ## Formes
 
 Māday
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 4074 · מָדַי
+G3370 · Μῆδος

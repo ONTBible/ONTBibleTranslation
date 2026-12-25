@@ -34,6 +34,6 @@ Ceux qui le suivent : [[Dionusios|Dionusios]] et [[Damaris|Damaris]]. Ceux qu'il
 
 ## Source
 
-— · Ἀθῆναι
+G116 · Ἀθῆναι
 
 Ce nom ne nous vient que du grec.

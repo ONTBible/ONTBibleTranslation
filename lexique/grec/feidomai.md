@@ -10,13 +10,13 @@
 
 À la guerre, on peut laisser la vie à un ennemi. À la maison, on peut ménager ses chevaux ou ses provisions. Le grec a pour cela un seul verbe, (*feidomai* / φείδομαι) : ==retenir sa main==. « Épargner » a gardé les deux côtés, la vie qu'on laisse et l'argent qu'on garde.
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] avertit les anciens d'Éphèse : après son départ viendront des loups féroces, « *qui* n'ont *pas* feidomenoi *du troupeau* » (*Actes* 20:29).
+[[Shaʾul-de-Tarsos|Shāʾūl]] avertit les anciens d'[[Efesos|Efesos]] : après son départ viendront des loups féroces, « *qui ne* feidomenoi *pas le troupeau* » (*Actes* 20:29).
 
 ### Un riche et ses moutons
 
 La Septante, la traduction grecque de la Bible hébraïque, l'emploie surtout pour deux verbes, quatorze fois chacun sur quarante : (*ḥāmal* / חָמַל | *feidomai* / φείδομαι), « épargner », et *ḥūs* (חוּס), « avoir pitié ».
 
-[[Natan-le-naviʾ|Nāthān]] raconte à [[Dawid|Dāwid]] l'histoire d'un riche qui *ḥāmal* ses propres bêtes et prend l'agnelle du pauvre (*2 Samuel* 12:4). [[Dawid|Dāwid]] s'indigne : cet homme n'a pas *ḥāmal* (*2 Samuel* 12:6). Le même verbe dit l'avarice du riche, puis la pitié qui lui a manqué.
+[[Natan-le-naviʾ|Nāthān]] raconte à [[Dawid|Dāwid]] l'histoire d'un riche qui épargne ses propres bêtes, *ḥāmal*, et prend l'agnelle du pauvre (*2 Samuel* 12:4). [[Dawid|Dāwid]] s'indigne : cet homme n'a pas épargné, *ḥāmal* encore (*2 Samuel* 12:6). Le même verbe dit ce que le riche garde pour lui, puis la pitié qui lui a manqué.
 
 ### Le fils
 

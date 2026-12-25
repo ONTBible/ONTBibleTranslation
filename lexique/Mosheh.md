@@ -43,6 +43,14 @@ Il meurt au pays de [[Mōʾāv]], à cent vingt ans, l'œil encore clair. Il a v
 
 « *Il ne s'est plus levé en [[Yisraʾel|Yisřāʾél]] de **nāvīʾ** comme Moshèh, que **YHWH** a connu face à face* » (34:10).
 
+## En grec
+
+*mo-u-SÈS* — on appuie sur *SÈS*.
+
+Le Nouveau Testament l'appelle (*Mōusēs* / Μωϋσῆς). Le grec n'a pas le son *sh* : il met un *s*. Un *u*, que l'hébreu n'écrit pas, s'est glissé après le *ō*.
+
+Le nom reçoit une fin en *-ēs*, qui se décline : *Mōuseōs*, « de Moïse », *Mōusei*, « à Moïse ». Avec elle, on n'entend plus le verbe *māshāh*, « tirer hors de l'eau ».
+
 ## Voir aussi
 
 **nāvīʾ**, ce qu'il est. **kāvōd**, ce qu'il demande à voir. **ʿānāw**, ce que l'on dit de lui. Le [[Sinai|Sīnay]], où il monte. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui fera entrer le peuple à sa place.
@@ -52,7 +60,9 @@ Il meurt au pays de [[Mōʾāv]], à cent vingt ans, l'œil encore clair. Il a v
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour tous les versets cités. Son nom y paraît sept cent soixante-six fois, et le verbe *māshāh* trois fois seulement.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée מֹשֶׁה, pour l'origine égyptienne, qu'ils disent probable.
 - ==Ernest Klein==, *A Comprehensive Etymological Dictionary of the Hebrew Language*, 1987, à l'entrée משׁה, pour « tirer hors de l'eau ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 80 fois.
 
 ## Source
 
 4872 · מֹשֶׁה
+G3475 · Μωϋσῆς

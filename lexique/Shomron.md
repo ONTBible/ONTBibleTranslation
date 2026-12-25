@@ -37,6 +37,14 @@ Les *Bəsōřōth* font de cet étranger proche celui qui agit. L'homme de Shom�
 
 Puis les *Gəvūřōth* la mettent sur la route : à [[Yerushalayim|Yəřūshālayim]], dans toute la [[Yehudah|Yəhūdāh]] ==et en Shoməřōn==, jusqu'au bout de la terre (*Actes des apôtres* 1:8). La parole y est reçue, et [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] y descendent (*Actes des apôtres* 8:14).
 
+## En grec
+
+*sa-MA-réï-a* — on appuie sur *MA*.
+
+Le pays s'appelle en grec (*Samareia* / Σαμάρεια). Le *sh* est devenu un *s*, car le grec n'a pas ce son. Le *ōn* de la fin a laissé la place à une terminaison grecque, *-eia*. L'habitant est (*Samaritēs* / Σαμαρίτης).
+
+En hébreu, on y entend « garder ». En grec, on ne l'entend plus. Notre « Samarie » vient de là.
+
 ## Voir aussi
 
 Ses rois : [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[Yoram-fils-de-ʾAḥʾav|Yōřām]], [[Yéhūʾ]], [[Menaḥem-fils-de-Gadi|Mənaḥém]]. Le **nāvīʾ** qui y demeure : [[ʾĔlīshāʿ]], où [[Naʿămān]] vient le chercher. L'empire qui la prend : [[ʾAssur|ʾAshshūř]].
@@ -52,7 +60,9 @@ Ses rois : [[ʾAḥʾāv]], [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazyāh]], [[
 ## Formes
 
 Shoməřōn
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 20 fois.
 
 ## Source
 
 8111 · שֹׁמְרוֹן
+G4540 · Σαμάρεια

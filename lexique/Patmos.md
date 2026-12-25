@@ -38,6 +38,6 @@ Celui qui écrit : [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]. Quatre des sept vi
 
 ## Source
 
-— · Πάτμος
+G3963 · Πάτμος
 
 Ce nom ne nous vient que du grec.

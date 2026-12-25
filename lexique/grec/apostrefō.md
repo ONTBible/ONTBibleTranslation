@@ -4,7 +4,7 @@
 
 *a-pos-TRÉ-fo* — on appuie sur *TRÉ*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
 ## Ce que le mot dit

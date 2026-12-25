@@ -57,6 +57,6 @@ Béth-ʿAnyāh
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G963 · Βηθανία
 
 Le village ne nous vient que du grec des Bəsōřōth, Βηθανία. Aucun livre hébreu ne le nomme, et ==aucune forme hébraïque ne peut être donnée sans choisir== entre les lectures ci-dessus.

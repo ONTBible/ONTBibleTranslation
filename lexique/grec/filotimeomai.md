@@ -8,7 +8,7 @@
 
 Des citoyens rivalisent pour être honorés de leur ville. Ils y mettent leur point d'honneur : (*filotimeomai* / φιλοτιμέομαι), aimer la *timē*, l'honneur. Suivi d'un autre verbe, il veut dire « ambitionner de », « s'efforcer de ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie trois fois, toujours suivi de ce qu'il vise. Il tient à annoncer la bonne nouvelle « *là où l'Oint n'a pas été nommé, afin de ne pas bâtir sur la fondation d'un autre* » (*Romains* 15:20). Il écrit aussi : « *Nous* filotimoumetha […] *de lui être agréables* » (*2 Corinthiens* 5:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] l'emploie trois fois, toujours suivi de ce qu'il vise. Il met son honneur à annoncer la bonne nouvelle, « *non pas là où l'Oint a été nommé, afin que je ne bâtisse pas sur la fondation d'un autre* » (*Romains* 15:20). Il écrit aussi : « *Nous* filotimoumetha […] *de lui être agréables* » (*2 Corinthiens* 5:9).
 
 La troisième fois surprend. Il demande aux Thessaloniciens de « filotimeisthai *à vivre tranquilles, à vous occuper de vos affaires et à travailler de vos mains* » (*1 Thessaloniciens* 4:11). L'ambition faisait paraître en public. ==Ici, elle consiste à rester tranquille.==
 

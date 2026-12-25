@@ -4,7 +4,7 @@
 
 *kaï-SA-réï-a* — on appuie sur *SA*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 
 ## Le **Shém**
@@ -34,4 +34,5 @@ Celui qui lui donne son nom : [[Filippos-tetrarque-de-l-Itouraia|Filippos]]. Cel
 
 ## Source
 
-— · Καισάρεια ἡ Φιλίππου
+G2542 · Καισάρεια
+G5376 · Φίλιππος

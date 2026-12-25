@@ -31,6 +31,14 @@ On le retrouve à la fin du livre. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est mort, 
 
 Son nom n'est dans aucune liste des Douze. Seul *Jean* parle de lui.
 
+## En grec
+
+*na-tha-na-ÈL* — on appuie sur *ÈL*.
+
+*Jean* l'appelle (*Nathanaēl* / Ναθαναήλ). La première voyelle, très brève en hébreu, devient un *a* plein. L'alef n'est pas écrit. Devant le *ē*, le grec fait entendre un *a* de plus, là où l'hébreu n'a pas de voyelle.
+
+Aucune terminaison n'est ajoutée, et le nom garde la même forme partout. Notre « Nathanaël » vient de là.
+
 ## Le même nom
 
 Dix autres personnes le portent.
@@ -55,5 +63,6 @@ Dix autres personnes le portent.
 ## Source
 
 — · נְתַנְאֵל
+G3482 · Ναθαναήλ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ναθαναήλ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

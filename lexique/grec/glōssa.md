@@ -5,7 +5,7 @@
 *GLOS-sa* — on appuie sur *GLOS*.
 
 - *g* : toujours dur, comme dans « gare ».
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 
@@ -29,7 +29,7 @@ La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] se méfie d'elle : « *l
 
 À [[Korinthos]], certains prient « *en* glōssē », et personne ne les comprend. [[Shaʾul-de-Tarsos|Shāʾūl]] écrit : « *si je prie en* glōssē, *ma* **řūaḥ** *prie, mais mon intelligence est sans fruit* » (*1 Corinthiens* 14:14). Langue étrangère, ou paroles qui n'appartiennent à aucun peuple ? On en discute. [[Shaʾul-de-Tarsos|Shāʾūl]] demande en tout cas que quelqu'un traduise.
 
-Il voit aussi le jour où « *toute* glōssa » reconnaîtra que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] l'Oint est Seigneur (*Philippiens* 2:11). Il reprend là *Ésaïe* 45:23, où l'hébreu a « *kol lāshōn* ».
+Aux Philippiens, il annonce : « *que toute* glōssa *reconnaisse que* [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *l'Oint est Seigneur* » (*Philippiens* 2:11). Il reprend là *Ésaïe* 45:23, où l'hébreu a « *kol lāshōn* ».
 
 ## D'où nous le savons
 

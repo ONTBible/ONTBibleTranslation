@@ -34,6 +34,12 @@ Un jour, « *la mère des fils de Zavday* » vient se prosterner devant [[Yesh
 
 Après la mort de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] et son relèvement, sept disciples retournent pêcher une nuit. Les fils de Zavday sont du nombre (*Jean* 21:2). Leur père n'est pas mentionné. Rien n'indique s'il vivait encore.
 
+## En grec
+
+*zé-bé-DAÏ-os* — on appuie sur *DAÏ*.
+
+Le grec écrit (*Zebedaios* / Ζεβεδαῖος). Le *v* de l'hébreu devient un *b*. Une voyelle se glisse avant le *d*, et la fin *-ay* devient *-aios*, pour que le nom se décline. Presque partout, on lit *Zebedaiou*, « de Zavday » : il est là comme le père de ses fils.
+
 ## Voir aussi
 
 Sa **ʾishshāh** : [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
@@ -48,5 +54,6 @@ Ses enfants : [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] et [[Yoḥanan-fils-de-Zavda
 ## Source
 
 — · זַבְדַּי
+G2199 · Ζεβεδαῖος
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ζεβεδαῖος. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

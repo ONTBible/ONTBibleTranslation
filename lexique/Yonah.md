@@ -44,6 +44,14 @@ Un autre porteur, peut-être : [[Kéfāʾ]] est appelé [[Kefaʾ|Shimʿōn]] *ba
 
 *Yōnāh*, que l'ONT range dans les **Nəvīʾīm**, parmi les Douze. ==Le seul livre de **nāvīʾ** qui soit presque tout entier un récit==, et dont l'oracle tient en une ligne.
 
+## En grec
+
+*i-o-NAS* — on appuie sur *NAS*.
+
+En grec, il s'appelle (*Iōnas* / Ἰωνᾶς). L'hébreu (*Yōnāh* / יוֹנָה) finit par un *h* qui ne s'entend pas. Le grec le laisse et met un *s*, qui permet de décliner le nom : « le signe de Yōnāh » se dit avec *Iōna*, sans *s* (*Matthieu* 12:39). Notre « Jonas » vient de cette forme.
+
+En hébreu, le nom veut dire « colombe ». Le grec garde le son et perd l'oiseau.
+
 ## Voir aussi
 
 Où il va, où il fuit : [[Ninweh|Nīnəwéh]], [[Tařshīsh]], [[Yāfō]].
@@ -61,3 +69,4 @@ L'oiseau de son nom : [[Noaḥ]] et la **tévāh**.
 ## Source
 
 3124 · יוֹנָה
+G2495 · Ἰωνᾶς

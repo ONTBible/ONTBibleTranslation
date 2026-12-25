@@ -15,7 +15,7 @@ Deux de ses trois emplois sont pour la lune. Après la détresse, « *le soleil
 
 Le troisième est pour une lampe. On ne la cache pas, on la met sur le pied de lampe, « *pour que ceux qui entrent voient le* fengos » (*Luc* 11:33). Une partie des éditions écrit ici *fōs*.
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, neuf emplois seulement ont pu être comparés. Quatre fois l'hébreu a *nogah* (נֹגַהּ), la clarté. [[ʿAmos|ʿĀmōs]] demande ainsi si le jour de **YHWH** n'est pas ténèbres, sans *nogah* (*Amos* 5:20).
+Dans la Septante, la traduction grecque de la Bible hébraïque, neuf emplois seulement ont pu être comparés. Quatre fois l'hébreu a *nogah* (נֹגַהּ), la clarté. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] demande ainsi si le jour de **YHWH** n'est pas ténèbres, sans *nogah* (*Amos* 5:20).
 
 ## D'où nous le savons
 

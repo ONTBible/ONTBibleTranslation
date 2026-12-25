@@ -31,6 +31,7 @@ Augoustos est mort depuis longtemps. L'empereur d'alors est Néron. Quand [[Sha�
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2541 · Καῖσαρ
+G828 · Αὐγοῦστος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Αὔγουστος.

@@ -12,7 +12,7 @@
 
 L'arrière-saison, quand l'automne s'achève, s'appelle en grec *fthinopōron*. Ce qui est de ce moment-là est (*fthinopōrinos* / φθινοπωρινός).
 
-La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] empile les images contre des gens qui se sont glissés aux repas de la communauté. Ils sont des nuages sans eau, puis « *des arbres* fthinopōrina, *sans fruit, deux fois morts, déracinés* » (*Jude* 1:12). C'est l'époque où l'on viendrait encore chercher un fruit sur la branche. Il n'y a rien.
+La lettre de [[Yehudah-frère-de-Yeshuaʿ|Yəhūdāh]] empile les images contre des gens qui se sont glissés aux repas de la communauté. Ils sont des nuages sans eau, puis « *des arbres* fthinopōrina, *sans fruit, deux fois morts, déracinés* » (*Jude* 1:12). C'est l'époque où l'on viendrait encore chercher un fruit sur la branche.
 
 ## D'où nous le savons
 

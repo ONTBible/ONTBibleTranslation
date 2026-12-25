@@ -24,6 +24,6 @@ L'hiver approche, et [[Shaʾul-de-Tarsos|Shāʾūl]] est en prison. Il demande �
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2591 · Κάρπος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κάρπος.

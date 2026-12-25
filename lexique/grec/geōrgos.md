@@ -16,11 +16,11 @@ Un homme plante une vigne, l'entoure d'une clôture, creuse une cuve, bâtit une
 
 Le français hésite entre « laboureur » et « vigneron ». Le grec a un seul mot pour le champ, la vigne et le verger. Il peut aussi opposer le *geōrgos* au maître du domaine. C'est le ressort de la parabole : les *geōrgoi* voient venir le fils et se disent : « *Celui-ci est l'héritier. Venez, tuons-le et ayons son héritage* » (*Matthieu* 21:38). Ils veulent devenir propriétaires.
 
-Ailleurs, le titre revient à **ʾĔlohīm** lui-même : « *Moi, je suis la vigne, la vraie, et mon père est le* geōrgos » (*Jean* 15:1). Il ne loue pas la vigne à d'autres : il la soigne.
+Ailleurs, le titre revient à **ʾĔlohīm** lui-même : « *Moi, je suis la vigne, la vraie, et mon père est le* geōrgos », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Jean* 15:1). Il ne loue pas la vigne à d'autres : il la soigne.
 
 ### Celui qui peine et qui attend
 
-Deux lettres prennent le *geōrgos* en exemple. L'une regarde sa fatigue : « *le* geōrgon *qui peine doit être le premier à prendre sa part des fruits* » (*2 Timothée* 2:6). L'autre regarde son attente : « *Voici, le* geōrgos *attend le précieux fruit de la* **ʾèřèts**, *patient à son sujet jusqu'à ce qu'il ait reçu la pluie précoce et la tardive* » (*Jacques* 5:7). Il a fait sa part ; l'eau ne dépend pas de lui.
+Deux lettres prennent le *geōrgos* en exemple. L'une regarde sa fatigue : « *le* geōrgon *qui peine doit être le premier à prendre sa part des fruits* » (*2 Timothée* 2:6). L'autre regarde son attente : « *Voici, le* geōrgos *attend le précieux fruit de la* **ʾèřèts**, *patient à son sujet jusqu'à ce qu'il ait reçu la pluie précoce et la tardive* » (*Jacques* 5:7).
 
 ## D'où nous le savons
 

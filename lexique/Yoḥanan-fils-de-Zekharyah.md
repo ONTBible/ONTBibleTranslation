@@ -37,6 +37,14 @@ Il immerge pour la **təshūvāh** (*Marc* 1:4) : la **təvīlāh**. Se laver le
 
 *Yōséf bén Mattithyāhū* (Josèphe) raconte aussi sa mort, et il en donne une autre raison. Yōḥānān, écrit-il, était un homme de bien, qui appelait les siens à la justice entre eux et à la piété, et à venir à l'immersion. La foule l'écoutait. Hérode a craint un soulèvement, et l'a fait mettre à mort dans la forteresse de *Makhairous*.
 
+## En grec
+
+*i-o-AN-nès* — on appuie sur *AN*.
+
+Le grec écrit (*Iōannēs* / Ἰωάννης) pour (*Yōḥānān* / יוֹחָנָן). Le *ḥ* tombe, car le grec n'a pas ce son, et la fin devient *-ēs*, qui se décline. Notre « Jean » vient de là.
+
+Quand l'envoyé annonce l'enfant, il donne le nom, « *tu appelleras son nom* Iōannēn » (*Luc* 1:13). Une oreille hébraïque y entend « **YHWH** s'est penché ». Une oreille grecque n'entend qu'un nom.
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Yoḥanan-fils-de-Zavdai|Yōḥānān, fils de Zavday]], l'un des Douze, sous le nom duquel nous parviennent la quatrième *bəsōřāh*, des lettres et le *maḥăzèh* ; [[Yoḥanan-père-de-Kefaʾ|Yōḥānān, père de Kéfāʾ]], que *Jean* donne pour père à [[Kefaʾ|Shimʿōn]]. Le texte hébreu le donne encore à [[Yoḥanan-fils-de-Qareaḥ|Yōḥānān]] fils de [[Qareaḥ|Qāřéaḥ]], qui emmène [[Yirmeyahu|Yiřməyāhū]] en [[Mitsřayim]], et à plusieurs **kohănīm** ; les *Gəvūřōth ha-Nəvīʾīm*, à Yōḥānān qu'on appelle [[Markos|Mařqūs]] (*Actes des apôtres* 12:12) et à un homme de la famille des grands **kohănīm** (*Actes des apôtres* 4:6).
@@ -75,6 +83,7 @@ Douze autres personnes le portent.
 ## Source
 
 — · יוֹחָנָן
+G2491 · Ἰωάννης
 
 Il ne paraît dans aucun verset hébreu : son nom ne nous vient que du grec, Ἰωάννης. Les dictionnaires numérotent le nom hébreu 3110 ; quinze de ses vingt-deux emplois sont Yōḥānān fils de Qāřéaḥ.
 

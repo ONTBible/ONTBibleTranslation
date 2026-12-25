@@ -38,4 +38,4 @@ L'homme guéri à [[Lustra]] : [[L-infirme-de-Lustra|l'infirme de Lustra]].
 
 ## Source
 
-— · Δέρβη
+G1191 · Δέρβη

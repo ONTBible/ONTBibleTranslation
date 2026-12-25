@@ -8,7 +8,7 @@
 
 ### Une coupe plate
 
-Large, basse, ouverte comme une soucoupe : on boit dans une (*fialē* / φιάλη), et surtout on s'en sert pour verser du vin aux dieux. Il y en a d'argent et d'or, qu'on dépose en offrande. Notre mot « fiole » vient de là, mais il trompe : une fiole a un col étroit, et la *fialē* se vide d'un geste.
+Large, basse, ouverte comme une soucoupe : on boit dans une (*fialē* / φιάλη), et l'on s'en sert pour verser une offrande aux dieux. Il y en a d'argent et d'or, qu'on dépose dans les sanctuaires. Notre mot « fiole » vient de là, mais il trompe : une fiole a un col étroit, la *fialē* est tout ouverte.
 
 ### Les bassins du Temple
 
@@ -16,7 +16,7 @@ La Septante, la traduction grecque de la Bible hébraïque, l'emploie pour (*miz
 
 ### Pleines de parfum, pleines de colère
 
-Les douze emplois du mot sont dans l'*Apocalypse*. Les premières coupes sont tenues par vingt-quatre anciens : des « fialas *d'or pleines de parfums, qui sont les prières des* **qādōsh** » (*Apocalypse* 5:8).
+Les douze emplois du mot sont dans l'*Apocalypse*. Les premières coupes sont tenues par des anciens, devant l'Agneau : des « fialas *d'or pleines de parfums, qui sont les prières des* **qādōsh** » (*Apocalypse* 5:8).
 
 Plus loin, sept **malʾākhīm** reçoivent « *sept* fialas *d'or pleines de la colère* d'**ʾĔlohīm** » (*Apocalypse* 15:7). ==La même coupe d'or, avec un autre contenu.== Puis une voix sort du Temple : « *Allez, et versez les sept* fialas » (*Apocalypse* 16:1). La première est versée sur l'**ʾèřèts**, la deuxième dans la mer, la troisième dans les fleuves, la septième dans l'air.
 

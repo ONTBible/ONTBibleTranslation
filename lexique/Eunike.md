@@ -27,6 +27,6 @@ Son fils : [[Timoteos|Timotheos]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2131 · Εὐνίκη
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Εὐνίκη.

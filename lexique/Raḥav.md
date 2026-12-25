@@ -40,6 +40,16 @@ Quand la ville tombe, [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] la fait sortir ave
 
 *Hébreux* 11:31 la compte parmi ceux qui ont tenu par l'**ʾĕmūnāh** : elle n'a pas péri avec les autres, ayant reçu les espions avec **shālōm**. *Jacques* 2:25 la cite pour ses actes : elle a reçu les envoyés et ==les a fait sortir par un autre chemin==. Ces deux-là écrivent Ῥαάβ, sans trace du het.
 
+## En grec
+
+*ra-AB* — on appuie sur *AB*.
+
+*ra-KHAB* — on appuie sur *KHAB*.
+
+Le grec a deux façons d'écrire ce nom : (*Rakhab* / Ῥαχάβ) dans *Matthieu*, (*Raab* / Ῥαάβ) dans *Hébreux* et dans *Jacques*. Dans la seconde, les deux *a* se touchent, là où l'hébreu avait son souffle.
+
+Les deux formes finissent par un *b*. L'hébreu écrit *b* et *v* avec la même lettre, et ici elle se dit *v*.
+
 ## Voir aussi
 
 La ville : [[Yeriḥo|Yəřīḥō]]. Celui qui l'épargne : [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]. Son fils selon *Mattithyāhū* : [[Boʿaz]].
@@ -52,9 +62,12 @@ La ville : [[Yeriḥo|Yəřīḥō]]. Celui qui l'épargne : [[Yehoshuaʿ-fils-d
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, aux entrées רָחָב, « *large* », et רַהַב, « *tempête, arrogance* » : deux racines différentes.
 - [Le Targum Jonathan de *Josué* 2:1](https://www.sefaria.org/Targum_Jonathan_on_Joshua.2.1), pour l'aubergiste.
 - ==Le texte grec== de l'édition SBL (2010). Ῥαχάβ en *Matthieu* 1:5, Ῥαάβ en *Hébreux* 11:31 et *Jacques* 2:25.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 3 fois.
 
 ## Source
 
 7343 · רָחָב
+G4460 · Ῥαάβ
+G4477 · Ῥαχάβ
 
 Le monstre des eaux est un autre mot, et les dictionnaires le numérotent à part (7294, et 7293 dans *ʾIyyōv* et en *Ésaïe* 30:7) : un he, non un het.

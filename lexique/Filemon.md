@@ -25,6 +25,6 @@ L'esclave de Filēmōn, [[Onesimos|Onēsimos]], est auprès de lui. [[Shaʾul-de
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5371 · Φιλήμων
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Φιλήμων.

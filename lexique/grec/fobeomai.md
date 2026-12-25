@@ -14,7 +14,7 @@ On craint quelqu'un : le chef des gardes amène les envoyés sans violence, avec
 
 ### « Ne crains pas »
 
-L'ordre revient quand survient ce qui dépasse. Un **malʾākh** dit à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] : « Mē fobou », « ne crains pas », et lui annonce un fils (*Luc* 1:13). Un père apprend que sa fille est morte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « *Ne* fobou *pas, fais seulement confiance* » (*Marc* 5:36).
+L'ordre revient, dans la bouche d'un **malʾākh** ou de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Un **malʾākh** dit à [[Zekharyah-père-de-Yoḥanan|Zəkhařyāh]] : « Mē fobou », « ne crains pas », et lui annonce un fils (*Luc* 1:13). Un père apprend que sa fille est morte. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit : « *Ne* fobou *pas, fais seulement confiance* » (*Marc* 5:36).
 
 ### Le verbe hébreu dessous
 

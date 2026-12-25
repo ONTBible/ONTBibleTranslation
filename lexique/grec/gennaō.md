@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-« [[ʾAvraham|ʾAvřāhām]] egennēsen [[Yitsḥaq|Yitsḥāq]], [[Yitsḥaq|Yitsḥāq]] egennēsen [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] » (*Matthieu* 1:2). Le verbe revient trente-neuf fois en quinze versets, comme un pas régulier. (*gennaō* / γεννάω), c'est donner la vie à un enfant.
+« [[ʾAvraham|ʾAvřāhām]] egennēsen [[Yitsḥaq|Yitsḥāq]], [[Yitsḥaq|Yitsḥāq]] egennēsen [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] » (*Matthieu* 1:2). Le verbe revient trente-neuf fois en quinze versets, comme un pas régulier. C'est (*gennaō* / γεννάω) : donner la vie à un enfant.
 
 ### Le père et la mère
 

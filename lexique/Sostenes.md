@@ -13,7 +13,7 @@
 
 ## Battu devant le tribunal
 
-À [[Korinthos]], des [[Yehudah|Yəhūdīm]], des hommes du peuple de [[Yisraʾel|Yisřāʾél]], traînent [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur, [[Gallion|Galliōn]]. Celui-ci refuse de juger et les chasse. Alors « *tous* » saisissent Sōsthenēs, le chef de la synagogue, et le frappent sur place (*Actes* 18:17). Le texte ne dit pas qui sont ces « tous », ni pourquoi ils le frappent. [[Gallion|Galliōn]] laisse faire.
+À [[Korinthos]], des [[Ioudaioi|Yəhūdīm]], des hommes du peuple de [[Yisraʾel|Yisřāʾél]], traînent [[Shaʾul-de-Tarsos|Shāʾūl]] devant le gouverneur, [[Gallion|Galliōn]]. Celui-ci refuse de juger et les chasse. Alors « *tous* » saisissent Sōsthenēs, le chef de la synagogue, et le frappent sur place (*Actes* 18:17). Le texte ne dit pas qui sont ces « tous », ni pourquoi ils le frappent. [[Gallion|Galliōn]] laisse faire.
 
 Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à [[Korinthos]] avec un « *Sōsthenēs, le frère* » (*1 Corinthiens* 1:1). C'est peut-être le même homme, passé du côté de [[Shaʾul-de-Tarsos|Shāʾūl]]. Rien ne le prouve.
 
@@ -24,6 +24,6 @@ Plus tard, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à [[Korinthos]] avec un « *
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G4988 · Σωσθένης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Σωσθένης.

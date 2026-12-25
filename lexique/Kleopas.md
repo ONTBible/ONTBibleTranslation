@@ -23,6 +23,6 @@ Kleopas répond : « *Es-tu le seul, de passage à [[Yerushalayim|Yəřūshāla
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2810 · Κλεοπᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Κλεόπας.

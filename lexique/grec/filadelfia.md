@@ -8,11 +8,11 @@
 
 Deux frères nés de la même mère s'aiment : pour les Grecs, c'est la (*filadelfia* / φιλαδελφία). *Fil-*, aimer ; *adelfos*, le frère. Le mot parle d'abord du sang.
 
-Les lettres le prennent pour des gens qui n'ont pas de parents communs. ==Le mot de la maison sort de la maison.== On ne leur dit pas d'aimer « comme des frères » : on nomme leur lien *filadelfia*, tout simplement.
+Les lettres le prennent pour des gens qui n'ont pas forcément de parents communs. ==Le mot de la famille passe à toute une communauté==, comme le fait *adelfos*, « frère ».
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] n'a presque rien à enseigner là-dessus aux Thessaloniciens : « *Au sujet de la* filadelfias, *vous n'avez pas besoin qu'on vous écrive, car vous êtes vous-mêmes instruits par* **ʾĔlohīm** *à vous aimer les uns les autres* » (*1 Thessaloniciens* 4:9).
+[[Shaʾul-de-Tarsos|Shāʾūl]] estime que les Thessaloniciens savent déjà : « *Au sujet de la* filadelfias, *vous n'avez pas besoin qu'on vous écrive, car vous êtes vous-mêmes instruits par* **ʾĔlohīm** *à vous aimer les uns les autres* » (*1 Thessaloniciens* 4:9).
 
-La lettre aux Hébreux tient en trois mots grecs : « *Que la* filadelfia *demeure* » (*Hébreux* 13:1). Aussitôt après vient l'accueil des étrangers (13:2).
+La lettre aux Hébreux le demande en trois mots grecs : « *Que la* filadelfia *demeure* » (*Hébreux* 13:1). Aussitôt après vient l'accueil des étrangers (13:2).
 
 Une autre lettre la distingue de l'amour, *agapē*, et les met à la suite : à la *filadelfia*, ajoutez l'*agapē* (*2 Pierre* 1:7).
 

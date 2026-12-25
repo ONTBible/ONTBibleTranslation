@@ -42,6 +42,14 @@ L'une des quatre *Bəsōřōth* porte son nom. Au début du IIᵉ siècle, Papia
 
 L'ONT la range parmi les *ʿÉdūyōth*, les trois témoins — au sens de *Deutéronome* 19:15, où une affaire se tient sur la parole de deux ou trois. Son nom y marque la provenance et l'autorité d'un témoignage, sans décider de la main qui a tenu le calame.
 
+## En grec
+
+*math-THAÏ-os* — on appuie sur *THAÏ*.
+
+Le Nouveau Testament l'appelle (*Maththaios* / Μαθθαῖος) ; on trouve aussi la forme *Matthaios* (Ματθαῖος). Le grec garde le début du nom et remplace le reste par *-aios*, une fin qui se décline : *Maththaion* quand on parle de lui.
+
+La fin hébraïque *-yāhū*, qui porte le Nom divin, ne s'entend donc plus. Notre « Matthieu » vient de là.
+
 ## Voir aussi
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], qui l'appelle. [[Toma|Toma]], avec qui les listes l'apparient. [[Kéfāʾ]], [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] et les autres Douze.
@@ -65,9 +73,11 @@ Une autre personne le porte.
 ## Formes
 
 Mattityah
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 5 fois.
 
 ## Source
 
 — · מַתִּתְיָהוּ
+G3156 · Μαθθαῖος
 
 Plusieurs personnes portent ce nom ; le numéro 4993 est le leur à toutes.

@@ -16,7 +16,7 @@
 
 Le livre d'*Esther* s'ouvre sur un roi qu'on mesure à ses terres. [[ʾAḥashwerosh|ʾĂḥashwéřōsh]] règne « *de Hoddū jusqu'à [[Koush|Kūsh]], cent vingt-sept provinces* » (*Esther* 1:1). Hoddū est le bout de l'orient, [[Koush|Kūsh]] le bout du midi.
 
-La même phrase revient plus loin. [[Mordekhai|Mořdŏkhay]] fait écrire des lettres qui permettent aux [[Yehudah|Yəhūdīm]], les gens de [[Yehudah|Yəhūdāh]] dispersés dans l'empire, de se défendre. Elles partent vers toutes les provinces, « *de Hoddū jusqu'à [[Koush|Kūsh]]* », à chaque peuple dans sa langue (8:9). ==La première fois, ces mots disent la grandeur d'un roi. La seconde, ils disent jusqu'où va le secours.==
+La même phrase revient plus loin. [[Mordekhai|Mořdŏkhay]] fait écrire des lettres qui permettent aux [[Ioudaioi|Yəhūdīm]], les gens de [[Yehudah|Yəhūdāh]] dispersés dans l'empire, de se défendre. Elles partent vers toutes les provinces, « *de Hoddū jusqu'à [[Koush|Kūsh]]* », à chaque peuple dans sa langue (8:9). ==La première fois, ces mots disent la grandeur d'un roi. La seconde, ils disent jusqu'où va le secours.==
 
 ## D'où nous le savons
 

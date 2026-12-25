@@ -6,13 +6,13 @@
 
 - *r* : roulé du bout de la langue, « rrr », comme en espagnol, en italien ou en arabe.
 - *u* : le *u* de « lune ».
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 
 Un cheval bien nourri hennit, piaffe, impatient de courir. C'est le premier sens de (*fruassō* / φρυάσσω). On l'a dit aussi d'un coq, puis des hommes qui prennent de grands airs.
 
-Les disciples prient d'une seule voix. Ils reprennent une parole de [[Dawid|Dāwid]] : « *Pourquoi les* **gōyim** *ont-ils* efruaxan, *et les peuples médité des choses vides ?* » (*Actes* 4:25). C'est le début du *Psaume* 2, dans les mots de la Septante. L'hébreu y a le verbe *rāgash*, s'attrouper. ==Le grec voit des chevaux où l'hébreu voyait une foule.==
+Les disciples prient d'une seule voix. Ils reprennent une parole de [[Dawid|Dāwid]] : « *Pourquoi les* **gōyim** *ont-ils* efruaxan, *et les peuples médité des choses vides ?* » (*Actes* 4:25). C'est le début de *Psaumes* 2:1, dans les mots de la Septante. L'hébreu y a le verbe *rāgash*, s'attrouper. ==Le grec fait entendre des chevaux où l'hébreu montre une foule.==
 
 ## D'où nous le savons
 

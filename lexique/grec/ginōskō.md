@@ -5,31 +5,31 @@
 *gi-NO-sko* — on appuie sur *NO*.
 
 - *g* : toujours dur, comme dans « gare ».
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Ce que le mot dit
 
-On ne savait pas, puis on sait. Le verbe (*ginōskō* / γινώσκω) dit souvent ==le moment où l'on apprend==, où l'on reconnaît, où l'on comprend. À Emmaüs, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « egnōsthē », il fut reconnu, « *à la fraction du pain* » (*Luc* 24:35).
+On ne savait pas, puis on sait. Le verbe (*ginōskō* / γινώσκω) dit d'abord ==le moment où l'on apprend==, où l'on reconnaît, où l'on comprend. Deux disciples racontent comment [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'est fait reconnaître : « *il* egnōsthē *par eux à la fraction du pain* » (*Luc* 24:35).
 
 ### Deux façons de savoir
 
-Le grec a un autre verbe, *oida*, pour ce que l'on sait déjà. Les dictionnaires les séparent ainsi : *ginōskō*, par l'observation et l'expérience ; *oida*, par la réflexion. Les deux se croisent dans une question de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Vous ne savez pas cette parabole, et comment* gnōsesthe *-vous toutes les paraboles ?* » (*Marc* 4:13). La frontière n'est pas toujours nette.
+Le grec a un autre verbe, *oida*, pour ce que l'on sait déjà. Les dictionnaires les séparent ainsi : *ginōskō*, par l'observation et l'expérience ; *oida*, par la réflexion. Les deux se croisent dans une question de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] : « *Vous ne savez pas cette parabole ? Et comment* gnōsesthe *toutes les paraboles ?* » (*Marc* 4:13). La frontière n'est pas toujours nette.
 
 ### Le *yādaʿ* hébreu
 
 Dans la Septante, la traduction grecque de la Bible hébraïque, 458 des 496 emplois comparés rendent (*yādaʿ* / יָדַע | *ginōskō* / γινώσκω). L'hébreu connaît de près, en étant lié à ce qu'il connaît. L'**ʾādām** *yādaʿ* [[Ḥawwah|Ḥawwāh]], sa **ʾishshāh**, et elle conçoit (*Genèse* 4:1).
 
-Le grec du Nouveau Testament a repris cet emploi. [[Yosef-epoux-de-Miryam|Yōséf]] prend [[Miryam-mère-de-Yeshuaʿ|Miřyām]] chez lui, « *et il ne l'*eginōsken *pas jusqu'à ce qu'elle eût mis au monde un fils* » (*Matthieu* 1:25).
+Le grec du Nouveau Testament a repris cet emploi. [[Yosef-epoux-de-Miryam|Yōséf]] prend [[Miryam-mère-de-Yeshuaʿ|Miřyām]] chez lui, « *et il ne* l'eginōsken *pas jusqu'à ce qu'elle eût mis au monde un fils* » (*Matthieu* 1:25).
 
 ### Connaître quelqu'un
 
-Entre des personnes, le verbe dit donc un lien plus qu'une information. « *Je* ginōskō *les miennes, et les miennes me* ginōskousi », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de ses brebis, « *comme le Père me* ginōskei *et que je* ginōskō *le Père* » (*Jean* 10:14 ; la phrase court sur le verset suivant). À d'autres, qui se réclament de lui, il dira : « *Jamais je ne vous ai* egnōn » (*Matthieu* 7:23).
+Entre des personnes, le verbe peut donc dire un lien, et pas seulement une information. « *Je* ginōskō *les miennes, et les miennes me* ginōskousi », dit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] de ses brebis, « *comme le Père me* ginōskei *et que je* ginōskō *le Père* » (*Jean* 10:14 ; la phrase court sur le verset suivant). À d'autres, qui se réclament de lui, il dira : « *Jamais je ne vous ai* egnōn » (*Matthieu* 7:23).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] va jusqu'à retourner le verbe. Il écrit aux Galates : « *maintenant que vous avez connu* **ʾĔlohīm**, *ou plutôt que vous avez été connus* d'**ʾĔlohīm** » (*Galates* 4:9).
 
 ### Connaître et passer à côté
 
-On peut aussi *ginōskein* sans en tirer la suite. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de gens qui, « gnontes **ʾĔlohīm**, *ne lui ont pas donné* **kāvōd** *comme à* **ʾĔlohīm** » (*Romains* 1:21). Et l'on peut manquer ce qui est là : « *le monde ne l'*egnō *pas* » (*Jean* 1:10).
+On peut aussi *ginōskein* sans en tirer la suite. [[Shaʾul-de-Tarsos|Shāʾūl]] parle de gens qui, « gnontes **ʾĔlohīm**, *ne lui ont pas donné* **kāvōd** *comme à* **ʾĔlohīm** » (*Romains* 1:21). Et l'on peut manquer ce qui est là : « *le monde ne* l'egnō *pas* » (*Jean* 1:10).
 
 ## D'où nous le savons
 

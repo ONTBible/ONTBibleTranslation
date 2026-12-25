@@ -25,6 +25,14 @@ Son mouvement est inachevé. Il prend [[ʾAvřāhām]], [[Sarai|Sāřay]] et [[L
 
 ==Le père commence le voyage que le fils achèvera.== Le *lèkh-ləkhā* qui ouvre *Bə-řéʾshīth* 12 ne lance donc pas un mouvement : ==il reprend un mouvement arrêté==.
 
+## En grec
+
+*THA-ra* — on appuie sur *THA*.
+
+*Luc* écrit (*Thara* / Θάρα), dans sa liste des ancêtres (3:34). Le *t* de *Tèřaḥ* est devenu *th*, et les deux voyelles sont des *a*.
+
+Le *ḥ* de la fin, ce souffle du fond de la gorge, a disparu : le nom grec s'arrête sur la voyelle.
+
 ## Voir aussi
 
 Sa maison : [[Naḥor-fils-de-Serug|Nāḥōř]] son père, ses fils [[ʾAvřāhām]], [[Naḥor-fils-de-Teraḥ|Nāḥōř]] et [[Hāřān]], son petit-fils [[Lōt]].
@@ -38,7 +46,9 @@ Ce que son histoire touche : Ur des [[Kasdīm]] et le culte de la lune, et le vo
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volume 18, T, p. 483-484, à l'entrée *turāḫu*, « bouquetin ».
 - [*Encyclopaedia Judaica*, article « Terah »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/terah), pour la piste de la lune et pour la ville voisine de Ḥāřān.
 - [*Ancient Mesopotamian Gods and Goddesses*, article « Nanna/Suen »](https://web.archive.org/web/20250115131043/https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/index.html), projet Oracc, pour le dieu-lune à Ur et à Ḥāřān.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 8646 · תֶּרַח
+G2291 · Θάρα

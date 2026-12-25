@@ -14,7 +14,7 @@
 
 Des villes de langue et de coutumes grecques s'étaient liées entre elles. Presque toutes sont à l'orient du [[Yarden|Yařdén]]. Pline, un auteur romain, en nomme dix. Dans sa liste, il y a [[Bet-Sheʾan|Béth Shəʾān]], que les Grecs appelaient Skuthopolis, puis [[Dammeseq|Dammèsèq]], Gerasa, et la ville de [[Rabbah|Řabbāh]], qu'on appelait alors Filadelfeia.
 
-Les habitants n'y vivent pas comme les [[Yehudah|Yəhūdīm]], qui ne mangent pas de porc. On y élève des cochons par grands troupeaux (*Marc* 5:11).
+Les habitants n'y vivent pas comme les [[Ioudaioi|Yəhūdīm]], qui ne mangent pas de porc. On y élève des cochons par grands troupeaux (*Marc* 5:11).
 
 ## Le premier à en parler
 
@@ -34,6 +34,6 @@ Ceux qu'il y rencontre : [[L-homme-des-tombes-de-Gerasa|l'homme des tombes de Ge
 
 ## Source
 
-— · Δεκάπολις
+G1179 · Δεκάπολις
 
 Ce nom ne nous vient que du grec.

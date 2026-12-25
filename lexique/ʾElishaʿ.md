@@ -30,6 +30,14 @@ Et le récit ajoute une chose, sans la commenter : un mort jeté en hâte dans s
 
 Dans les *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le cite à [[Natsrat|Nātsəřath]] : il y avait bien des hommes atteints de *tsāřaʿath* en [[Yisraʾel|Yisřāʾél]] au temps du **nāvīʾ** ʾĔlīshāʿ, ==et aucun ne fut rendu **tāhōř**, sinon [[Naʿaman|Naʿămān]] l'Araméen== (*Luc* 4:27).
 
+## En grec
+
+*é-li-SAÏ-os* — on appuie sur *SAÏ*.
+
+Son nom grec est (*Elisaios* / Ἐλισαῖος). L'hébreu est (*ʾĔlīshāʿ* / אֱלִישָׁע). Le grec n'a pas de *sh* : il met un *s*. Il n'a pas non plus le *ʿ* de la fin : ce son tombe, et la terminaison *-ios* vient après le *a*. *Luc* 4:27 écrit *Elisaiou*, « au temps d'ʾĔlīshāʿ ».
+
+En hébreu, le nom parle de délivrance. Le grec ne le laisse plus entendre.
+
 ## Voir aussi
 
 Son maître : [[ʾÉliyyāhū]]. Son serviteur : [[Géḥăzī]]. Celui qu'il fait laver : [[Naʿămān]]. Celui qu'il fait oindre : [[Yéhūʾ]]. Ses lieux : [[Kařmèl]], [[Shomron|Shoməřōn]], [[Dotan|Dothān]], le [[Yařdén]].
@@ -41,7 +49,9 @@ Son maître : [[ʾÉliyyāhū]]. Son serviteur : [[Géḥăzī]]. Celui qu'il fa
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît 58 fois : trois en *1 Rois*, 55 en *2 Rois*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלִישָׁע : « Dieu est délivrance » ; il cite aussi un nom de même forme dans les inscriptions du midi de l'Arabie.
 - *Deutéronome* 21:17, pour la part du fils aîné. La même formule veut dire « deux tiers » en *Zacharie* 13:8 ; c'est la scène, un disciple qui parle à son « père », qui fait entendre ici l'héritage.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 477 · אֱלִישָׁע
+G1666 · Ἐλισαῖος

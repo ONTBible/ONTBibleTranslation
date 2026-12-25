@@ -30,6 +30,14 @@ Et *Nombres* 3:12 dit ce qu'ils remplacent : **YHWH** prend les Ləwiyyim ==à l
 
 [[Malʾākhī]] parle encore d'une **bəřīth** avec Léwī : « *ma* **bəřīth** *était avec lui, la vie et le* **shālōm** » (*Malachie* 2:5). Puis des fils de Léwī qu'il faudra épurer ==comme on épure l'or et l'argent==, pour qu'ils apportent à **YHWH** un tribut dans la **tsədāqāh** (*Malachie* 3:3).
 
+## En grec
+
+*léou-I* — on appuie sur *I*.
+
+La tribu garde le nom de son ancêtre, (*Leui* / Λευί) : le *w* de (*Léwī* / לֵוִי) est devenu *u* (*Apocalypse* 7:7).
+
+Le grec en a tiré deux mots, avec des fins à lui. (*Leuitēs* / Λευίτης) est l'homme de la tribu, et notre « lévite » vient de là. (*Leuitikos* / Λευιτικός) veut dire « qui est de Léwī » : c'est le service des **kohănīm** en *Hébreux* 7:11.
+
 ## Voir aussi
 
 L'homme dont elle porte le nom : [[Lewi-fils-de-Yaʿaqov|Léwī]].
@@ -43,9 +51,11 @@ L'autre maison des fils de [[Leʾah|Léʾāh]], celle des rois : [[Yehudah|Yəh�
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ : *Genèse* 29:34 et *Nombres* 18:2 portent le même verbe, *lāwāh*. *Josué* 21:41 compte les quarante-huit villes.
 - Francis Brown et autres, [*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, au mot לֵוִי : l'origine et le sens du nom sont donnés pour douteux ; *Nombres* 18:2 semble jouer sur lui.
 - Ernest Klein, [*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, au mot לֵוִי : il garde, lui, le sens « qui se joint ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 5 fois.
 
 ## Source
 
 3878 · לֵוִי
+G3017 · Λευί
 
 Ce numéro vaut aussi pour l'homme, une vingtaine de fois. Le texte hébreu nomme plus souvent la tribu, une quarantaine de fois. Le *léwī*, « celui de Léwī », est un autre mot pour lui, 3881.

@@ -40,6 +40,14 @@ On enterrait donc les morts par là. Des tombes taillées dans la roche se voien
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sort avec ses disciples « *de l'autre côté du torrent du Kedrōn* », là où il y avait un jardin (*Jean* 18:1). *Matthieu* et *Marc* appellent l'endroit [[Gat-Shemanim|Gath-Shəmānīm]]. C'est là qu'on vient l'arrêter.
 
+## En grec
+
+*ké-DRON* — on appuie sur *DRON*.
+
+*Jean* appelle le torrent (*Kedrōn* / Κεδρών). Le *q* de l'hébreu, un *k* du fond de la bouche, devient un simple *k*, et le *i* devient un *e*. Tout le reste est là, dans le même ordre : *d*, *r*, *ō*, *n*.
+
+C'est la forme que gardent nos Bibles quand elles écrivent « Cédron ».
+
 ## Voir aussi
 
 La ville : [[Yerushalayim|Yəřūshālayim]]. Le jardin : [[Gat-Shemanim|Gath-Shəmānīm]]. Ceux qui le passent : [[Dawid|Dāwid]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Celui à qui on l'interdit : [[Shimʿi-fils-de-Geraʾ|Shimʿī]].
@@ -53,3 +61,4 @@ La ville : [[Yerushalayim|Yəřūshālayim]]. Le jardin : [[Gat-Shemanim|Gath-Sh
 ## Source
 
 6939 · קִדְרוֹן
+G2748 · Κεδρών

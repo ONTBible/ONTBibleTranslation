@@ -52,6 +52,14 @@ Le texte dit alors de lui une phrase qu'il ne dit d'aucun autre : ==il revint ve
 
 C'est sous son règne que commence [[Yirmeyahu|Yiřməyāhū]], dans sa treizième année (*Jérémie* 1:2), et [[Tsefanyah|Tsəfanyāh]] aussi (*Sophonie* 1:1). Et c'est [[Yirmeyahu|Yiřməyāhū]] qui dit, à son fils [[Yehoyaqim|Yəhōyāqīm]], ce qu'avait été le père : il a fait **mishpāt** et **tsədāqāh**, ==il a jugé la cause du **ʿānī** et du pauvre — n'est-ce pas cela, la **daʿath** de moi ?== dit **YHWH** (*Jérémie* 22:15-16).
 
+## En grec
+
+*i-o-SI-as* — on appuie sur *SI*.
+
+*Matthieu* l'appelle (*Iōsias* / Ἰωσίας). L'hébreu est (*Yoʾshiyyāhū* / יֹאשִׁיָּהוּ). Le grec n'a pas le son *sh* : il met un *s*. Et toute la fin, *-yyāhū*, se réduit à *-ias*, qui se décline (*Matthieu* 1:10-11).
+
+Or cette fin est une forme du nom de **YHWH**. En grec, on ne l'entend plus. Notre « Josias » vient de la forme grecque.
+
 ## Voir aussi
 
 Sa lignée : [[Dāwid]], [[Ḥizqiyyāhū]] son arrière-grand-père, [[Yehoyaqim|Yəhōyāqīm]] et [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|Tsidqiyyāhū]] ses fils.
@@ -65,7 +73,9 @@ Ses lieux : [[Bet-ʾEl|Béth-ʾÉl]], [[Tofet|Tofèth]], [[Megiddo|Məgiddō]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'homme y paraît cinquante-deux fois : dix-huit dans *Jérémie*, dix-sept dans *2 Chroniques*, treize dans *2 Rois*. Un autre Yoʾshiyyāh, revenu d'exil, est nommé en *Zacharie* 6:10. *Matthieu* 1:10-11 garde le roi dans la lignée de [[Dāwid]].
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יֹאשִׁיָּהוּ. « **YHWH** *soutient* ».
 - [La chronique babylonienne de la chute de Ninive](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/), traduite sur le site *Livius*. En 609 avant notre ère, une grande armée venue de Mitsřayim passe l'Euphrate pour secourir le roi d'Assyrie. C'est la marche de Nəkhō vers le Pəřāth ; la tablette ne parle pas de Yəhūdāh.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 2977 · יֹאשִׁיָּהוּ
+G2502 · Ἰωσίας

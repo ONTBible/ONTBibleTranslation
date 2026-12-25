@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-*Teknon*, c'est l'enfant, celui qu'on a mis au monde. Est (*filoteknos* / φιλότεκνος) la mère ou le père qui aime les siens. Un auteur grec note que les mères le sont davantage. On le disait aussi des bêtes attachées à leurs petits.
+*Teknon*, c'est l'enfant, celui qu'on a mis au monde. Est (*filoteknos* / φιλότεκνος) la mère ou le père qui aime les siens. Un auteur grec note que les mères le sont davantage.
 
 La lettre à [[Titos]] l'emploie pour de jeunes femmes, que les plus âgées doivent former « *à aimer leur mari, à être* filoteknous » (*Tite* 2:4). En grec, les deux adjectifs se suivent et commencent pareil, *filandrous*, *filoteknous*. Le mari vient le premier, les enfants ensuite.
 

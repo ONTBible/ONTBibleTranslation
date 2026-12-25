@@ -34,6 +34,6 @@ Celui qui en vient : [[Akulas|Akulas]]. Celui qui écrit à ses gens : [[Kefaʾ|
 
 ## Source
 
-— · Πόντος
+G4195 · Πόντος
 
 Ce nom ne nous vient que du grec.

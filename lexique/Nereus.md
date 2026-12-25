@@ -24,6 +24,6 @@ Tous deux font partie d'un groupe de [[Rome|Rōmē]], avec [[Filologos]], [[Ioul
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G3517 · Νηρεύς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Νηρεύς.

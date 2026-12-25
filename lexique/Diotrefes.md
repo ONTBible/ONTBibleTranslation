@@ -24,6 +24,6 @@ Il raconte la suite. Diotrefēs dit du mal de lui. Il refuse de loger les frère
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G1361 · Διοτρέφης
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Διοτρεφής.

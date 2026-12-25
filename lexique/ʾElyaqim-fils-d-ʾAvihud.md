@@ -18,6 +18,12 @@ Un seul verset porte trois générations : [[Zerubbavel|Zəřubbāvèl]], puis [
 
 Son grand-père était gouverneur de [[Yehudah|Yəhūdāh]] sous les rois de [[Paras|Pāřas]]. De lui, on ne connaît ni la charge, ni la ville, ni l'époque exacte. Un [[ʾElyaqim|ʾÈlyāqīm]] bien plus connu avait la charge du palais au temps du **mèlèkh** [[Ḥizqiyyahu|Ḥizqiyyāhū]].
 
+## En grec
+
+*é-li-a-KIM* — on appuie sur *KIM*.
+
+*Matthieu* 1:13 l'écrit deux fois de suite : (*Eliakim* / Ἐλιακίμ). On trouve aussi l'orthographe *Eliakeim*. Le grec n'a pas le *q* de l'hébreu : il met un *k*. Le *y* devient la voyelle *i*. Le nom ne reçoit pas de terminaison grecque : il reste le même quand il est engendré et quand il engendre à son tour.
+
 ## Voir aussi
 
 Sa maison : [[ʾAvihud-fils-de-Zerubbavel|ʾĂvīhūd]] son père.
@@ -41,5 +47,6 @@ Trois autres personnes le portent.
 ## Source
 
 — · אֶלְיָקִים
+G1662 · Ἐλιακίμ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἐλιακείμ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

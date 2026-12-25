@@ -4,7 +4,7 @@
 
 *a-STHÉ-néï-a* — on appuie sur *STHÉ*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *th* : le *th* de l'anglais *think* : le bout de la langue touche les dents, et l'air passe.
 
 ## Ce que le mot dit

@@ -32,6 +32,14 @@ En *1 Rois* 11:7, le Molèkh est ==l'horreur des fils d'[[ʿAmmōn]]== — là o
 
 En *Amos* 5:26, le texte hébreu lit *malkəkhèm*, « votre roi ». La Septante lit ==« la tente de Moloch »== ; c'est cette lecture que cite le discours rapporté en *Actes des apôtres* 7:43. Les consonnes hébraïques, *m-l-k*, sont les mêmes : tout dépend des voyelles qu'on y met.
 
+## En grec
+
+*mo-LOKH* — on appuie sur *LOKH*.
+
+Les *Actes* l'appellent (*Molokh* / Μολόχ). Les trois consonnes de l'hébreu, *m*, *l* et *kh*, sont toutes là, car le grec a une lettre pour *kh*. Seule la seconde voyelle change : *è* devient *o*.
+
+Le nom reste sans terminaison ; c'est l'article *tou* qui dit « de ». Notre « Moloch » vient de là.
+
 ## Voir aussi
 
 Le dieu d'[[ʿAmmōn]] que *1 Rois* 11 nomme à côté : [[Milkom]].
@@ -46,7 +54,9 @@ Les dieux voisins : [[Kemosh|Kəmōsh]], [[Baʿal]].
 - [« Moloch, Cult of », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/moloch-cult) : la proposition de Geiger, les inscriptions puniques, et l'objection tirée de *Lévitique* 20:5.
 - [« Moloch », *Wikipédia* en anglais](https://en.wikipedia.org/wiki/Moloch) : l'état du débat, d'Eissfeldt (1935) à John Day et Heath Dewrell (2017), et les dieux *Mlk* et *Malik*.
 - ==La Septante==, la traduction grecque ancienne : [*Lévitique* 18](https://ebible.org/grcbrent/LEV18.htm), [*2 Rois* 23](https://ebible.org/grcbrent/2KI23.htm), [*Amos* 5](https://ebible.org/grcbrent/AMO05.htm).
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 4432 · מֹלֶךְ
+G3434 · Μολόχ

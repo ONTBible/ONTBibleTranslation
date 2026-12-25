@@ -43,6 +43,14 @@ Les nombres vont dans le même sens. Au premier dénombrement du désert, la tri
 
 Quand [[Moshèh]] dote les tribus avant de mourir, ==il ne nomme pas Shimʿōn== (*Deutéronome* 33) — lui qui, quelques chapitres plus tôt, l'avait placé parmi ceux qui se tiendraient sur le mont [[Gerizim|Gəřizīm]] pour doter le peuple (27:12). Et le **nāvīʾ** [[Yeḥezqeʾl|Yəḥèzqéʾl]], dans la terre qu'il voit partagée de nouveau entre les tribus, lui rend ==une bande entière==, d'orient en occident, et une porte qui porte son nom, au midi de la ville (*Ézéchiel* 48:24-25, 33).
 
+## En grec
+
+*su-mé-ON* — on appuie sur *ON*.
+
+L'*Apocalypse* écrit (*Sumeōn* / Συμεών), comme la vieille traduction grecque de la Bible hébraïque. Le *sh* y est devenu un *s*, et le *ʿ*, que le grec n'a pas, a disparu. Un *e* se lit à cet endroit, et le nom a trois temps, là où l'hébreu en a deux.
+
+Il ne reçoit pas de terminaison. D'autres hommes du même nom sont appelés (*Simōn* / Σίμων), qui est plus court.
+
 ## Voir aussi
 
 Le même **shém**, porté par d'autres : [[Kéfāʾ]], qui s'appelait [[Kefaʾ|Shimʿōn]] ; [[Shimʿon-le-magicien|Shimʿōn, le magicien]] ; [[Shimʿon-appelé-Niger|Shimʿōn, appelé Niger]] ; [[Shimʿon-le-tsaddiq|Shimʿōn, le tsaddīq]].
@@ -73,9 +81,11 @@ Onze autres personnes le portent.
 - [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/GEN29.htm), *Genèse* 29:33, pour la forme Συμεών.
 - [Luuk van de Weghe, « Name Recall in the Synoptic Gospels », *New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader), 2023. Il reprend le compte des noms juifs du pays entre 330 avant notre ère et 200 après, fait d'après le répertoire de Tal Ilan : Shimʿōn vient en tête, avec 243 hommes, devant Yōséf.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שמעון. Il rattache le nom à « entendre », comme le texte, et tient son sens premier pour incertain.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source
 
 — · שִׁמְעוֹן
+G4826 · Συμεών
 
 Plusieurs personnes portent ce nom ; le numéro 8095 est le leur à toutes.

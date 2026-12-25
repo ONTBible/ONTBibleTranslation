@@ -20,7 +20,7 @@ Le verbe sert aussi pour un titre. « *Vous me* fōneite *le Maître et le Seig
 
 ### Par le nom
 
-Le berger « fōnei *ses propres brebis par leur nom et les fait sortir* » (*Jean* 10:3). Deux chapitres plus loin, le même récit rappelle le jour où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « efōnēsen [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] *hors du tombeau* » (*Jean* 12:17). Il avait crié son nom, et « *dehors !* » (*Jean* 11:43).
+Le berger « fōnei *ses propres brebis par leur nom et les fait sortir* » (*Jean* 10:3). Deux chapitres plus loin, le même récit rappelle le jour où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] « efōnēsen [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]] *hors du tombeau* » (*Jean* 12:17). Il y avait crié : « [[ʾElʿazar-de-Beit-Anyah|ʾÈlʿāzāř]], *viens dehors !* » (*Jean* 11:43).
 
 ## D'où nous le savons
 

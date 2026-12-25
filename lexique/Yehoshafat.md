@@ -35,6 +35,14 @@ La **řūaḥ** de **YHWH** vient sur un [[Lewi|Léwī]], [[Yaḥăzīʾél]] (2
 
 *Joël* 4:2 et 4:12 (3:2 et 3:12) nomment ==la vallée de Yəhōshāfāt==, où **YHWH** rassemblera tous les **gōyim** : « ==là je siégerai pour juger== ». Le texte joue sur le verbe du nom. Deux explications se tiennent. La vallée peut porter le nom du roi, à cause de la victoire de *2 Chroniques* 20. Ou bien le nom est un signe, ==la vallée où **YHWH** juge==, choisi pour ce qui doit s'y passer. *Joël* ne parle pas du roi, et ne dit pas où est cette vallée.
 
+## En grec
+
+*i-o-sa-FAT* — on appuie sur *FAT*.
+
+*Matthieu* écrit (*Iōsafat* / Ἰωσαφάτ). Le début, *Yəhō-*, s'est resserré en *Iō-* : le grec n'écrit pas de *h* au milieu d'un mot. Le *sh* est devenu un *s*. Il n'y a pas de terminaison grecque.
+
+*Yəhō-* portait le nom de **YHWH**. En grec, on ne l'entend plus.
+
 ## Voir aussi
 
 Sa maison : [[ʾĀsāʾ]] son père, [[Yoram-fils-de-Yehoshafat|Yōřām]] son fils, [[ʿAtalyah|ʿĂthalyāh]] sa belle-fille, [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazyāh]] son petit-fils. Son allié : [[ʾAḥʾāv]]. Ceux qui lui parlent de la part de **YHWH** : [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], [[Yaḥăzīʾél]], [[ʾĔlīshāʿ]].
@@ -51,9 +59,11 @@ Trois autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît quatre-vingt-quatre fois, dont quarante et une dans *2 Chroniques* et vingt-cinq dans *1 Rois*.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יְהוֹשָׁפָט : « **YHWH** a jugé », la liste des porteurs, et la vallée, qu'ils tiennent pour « un nom symbolique ».
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 2 fois.
 
 ## Source
 
 — · יְהוֹשָׁפָט
+G2498 · Ἰωσαφάτ
 
 Plusieurs personnes portent ce nom ; le numéro 3092 est le leur à toutes.

@@ -4,7 +4,7 @@
 
 *ko-los-SAÏ* — on appuie sur *SAÏ*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 
 ## Le **Shém**
 
@@ -33,4 +33,4 @@ Ses gens : [[Epafras]], [[Onesimos|Onēsimos]], [[Arkhippos]], et sans doute [[F
 
 ## Source
 
-— · Κολοσσαί
+G2857 · Κολοσσαί

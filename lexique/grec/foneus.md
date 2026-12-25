@@ -12,7 +12,7 @@ Le (*foneus* / φονεύς) est celui qui a versé le sang, le meurtrier. Les G
 
 Sur l'île de [[Melite|Melitē]], une vipère s'accroche à la main de [[Shaʾul-de-Tarsos|Shāʾūl]], qui vient d'échapper à la mer. Les habitants concluent aussitôt : « *Cet homme est sûrement un* foneus, *puisque, sauvé de la mer, la Justice ne l'a pas laissé vivre* » (*Actes* 28:4). Il secoue la bête dans le feu et n'a aucun mal.
 
-Ailleurs dans *Actes*, le mot accuse. [[Kefaʾ|Kéfāʾ]] rappelle à la foule son choix devant [[Pilatos]] : « *vous avez renié le* **qādōsh** *et le* **tsaddīq**, *et vous avez demandé qu'on vous accorde un homme* foneus » (*Actes* 3:14). ==L'échange se lit dans les deux noms.==
+Ailleurs dans *Actes*, le mot accuse. [[Kefaʾ|Kéfāʾ]] rappelle à la foule son choix devant [[Pilatos]] : « *vous avez renié le* **qādōsh** *et le* **tsaddīq**, *et vous avez demandé qu'on vous accorde un homme* foneus » (*Actes* 3:14).
 
 ## D'où nous le savons
 

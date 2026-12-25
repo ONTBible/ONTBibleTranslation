@@ -41,6 +41,14 @@ Puis [[ʾElishaʿ|ʾĔlīshāʿ]] y passe. L'endroit est bon, lui disent les hab
 
 ==La première ville tombée finit avec une source guérie.==
 
+## En grec
+
+*i-é-ri-KHO* — on appuie sur *KHO*.
+
+Le Nouveau Testament écrit (*Ierikhō* / Ἰεριχώ). Le *y* de *Yəřīḥō* est devenu un *i*. Le grec n'a pas le son *ḥ* : il a mis à sa place son *kh*.
+
+Le nom n'a pas reçu de terminaison et ne change jamais de forme. Notre « Jéricho » garde la trace de ce *kh*.
+
 ## Voir aussi
 
 Le [[Yařdén]], qu'on traverse pour l'atteindre. [[ʿAi|ʿĀy]], la ville d'après. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], qui la prend. [[ʾÉliyyāhū]], qui passe par elle le jour de son départ.
@@ -51,7 +59,9 @@ Le [[Yařdén]], qu'on traverse pour l'atteindre. [[ʿAi|ʿĀy]], la ville d'apr
 - [« Jericho », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jericho), 1911, volume 15, pour les deux sens proposés, « parfumée » et « ville de la lune ».
 - [Flavius Josèphe, *La Guerre des Juifs*](https://www.gutenberg.org/ebooks/2850), traduction de William Whiston, livre IV, chapitre 8, paragraphe 3, pour la source, les palmiers et le baume.
 - [PBS NewsHour, « UNESCO adds ruins near ancient Jericho to list of World Heritage Sites »](https://www.pbs.org/newshour/world/unesco-adds-ruins-near-ancient-jericho-to-list-of-world-heritage-sites-in-palestine), 2023, pour l'âge du tell es-Sultan : des restes du neuvième millénaire avant notre ère.
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 7 fois.
 
 ## Source
 
 3405 · יְרִיחוֹ
+G2410 · Ἰεριχώ

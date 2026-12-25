@@ -14,19 +14,19 @@
 
 ### Le soféř et le shotéř
 
-Partout ailleurs ici, le *grammateus* est un homme d'[[Yisraʾel|Yisřāʾél]], et l'on traduit « scribe ». La Septante avait préparé ce sens. Elle emploie le mot 24 fois sur 42 pour (*soféř* / סֹפֵר | *grammateus* / γραμματεύς), le secrétaire. Le *soféř* peut servir un roi. Il peut aussi servir un texte : [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] est « *un* soféř *habile dans la* Tōřāh *de* [[Mosheh|Moshèh]] » (*Esdras* 7:6).
+Presque partout ailleurs ici, le *grammateus* est un homme d'[[Yisraʾel|Yisřāʾél]], et l'on traduit « scribe ». La Septante, la traduction grecque de la Bible hébraïque, avait préparé ce sens. Elle emploie le mot 24 fois sur 42 pour (*soféř* / סֹפֵר | *grammateus* / γραμματεύς), le secrétaire. Le *soféř* peut servir un roi. Il peut aussi servir un texte : [[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]] est « *un* soféř *habile dans la* Tōřāh *de* [[Mosheh|Moshèh]] » (*Esdras* 7:6).
 
 Onze autres fois, l'hébreu a *shotéř*, un responsable du peuple. Avant une bataille, ce sont eux qui parlent aux hommes et renvoient chez lui celui qui vient de bâtir sa maison (*Deutéronome* 20:5). ==Sous le scribe grec, il y a donc deux métiers hébreux.==
 
 ### Ceux qu'on consulte
 
-Un roi veut savoir où doit naître l'Oint : il réunit les chefs des **kohănīm** et les *grammateis* du peuple (*Matthieu* 2:4). Les disciples citent ce que disent les *grammateis* sur la venue d'[[ʾEliyyahu|ʾÉliyyāhū]] (*Marc* 9:11). Le mot « scribe » fait penser à un copiste. Ces hommes-là sont surtout des connaisseurs de la *Tōřāh*, et ils enseignent.
+[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]] veut savoir où doit naître l'Oint : il réunit les chefs des **kohănīm** et les *grammateis* du peuple (*Matthieu* 2:4). Les disciples citent ce que disent les *grammateis* sur la venue d'[[ʾEliyyahu|ʾÉliyyāhū]] (*Marc* 9:11). Le mot « scribe » fait penser à un copiste. Ces hommes-là sont surtout des connaisseurs de la *Tōřāh*, et ils enseignent.
 
 La foule compare. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] enseigne « *comme ayant autorité, et non comme les* grammateis » (*Marc* 1:22).
 
 ### Adversaires, mais pas tous
 
-Les récits les montrent d'ordinaire en face de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], avec les *Pəřūshīm* ou avec les chefs des **kohănīm**. Il leur adresse des reproches sévères : « *Malheur à vous,* grammateis *et Pəřūshīm* […] *!* » (*Matthieu* 23:13).
+Les récits les montrent d'ordinaire en face de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], avec les *Pəřūshīm* ou avec les chefs des **kohănīm**. Il leur adresse des reproches sévères : « *Malheur à vous,* grammateis *et* Pəřūshīm […] *!* » (*Matthieu* 23:13).
 
 Il y a pourtant celui qui l'interroge sur le premier des commandements, l'approuve, et s'entend dire qu'il n'est pas loin du règne d'**ʾĔlohīm** (*Marc* 12:28-34). Il y a aussi ce portrait : « *tout* grammateus *devenu disciple du règne du* **shāmayim** *est semblable à un maître de maison qui tire de son trésor du neuf et de l'ancien* » (*Matthieu* 13:52).
 

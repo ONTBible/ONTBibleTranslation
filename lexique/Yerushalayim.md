@@ -44,6 +44,16 @@ L'exil ne la fait pas oublier : il la fait regarder. [[Dāniyyéʾl]], à [[Bāv
 
 Les ʾIggəřōth en font une ville dédoublée : « la Yəřūshālayim d'en haut », qui n'est pas la ville présente (Galates 4:25-26). Et le *Maḥăzéh Yōḥānān* la montre ==descendant== des **shāmayim**, d'auprès d'**ʾĔlohīm** (Apocalypse 21:2). Personne n'y monte : elle vient.
 
+## En grec
+
+*i-é-rou-sa-LÈM* — on appuie sur *LÈM*.
+
+*hi-é-ro-SO-lu-ma* — on appuie sur *SO*.
+
+Le Nouveau Testament a deux formes. (*Ierousalēm* / Ἰερουσαλήμ) reste sans terminaison, comme en *Luc* 10:30. (*Hierosoluma* / Ἱεροσόλυμα) commence par un *h* que l'hébreu n'a pas, et se décline : *Hierosolumōn* en *Matthieu* 4:25. Ses habitants sont les (*Hierosolumitai* / Ἱεροσολυμῖται).
+
+Partout, le *sh* est devenu un *s*. Aucune des deux ne garde le *-ayim* de la fin.
+
 ## Voir aussi
 
 Ses noms et ses hauteurs : [[Tsiyyōn]], [[Mořiyyāh]], [[Shālém]].
@@ -63,7 +73,10 @@ Ce qui l'entoure dans les Bəsōřōth : [[Beit-Anyah|Béth-ʿAnyāh]], [[Gat-Sh
 ## Formes
 
 Yeroushalayim · Yerushalaim
+- ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît 141 fois.
 
 ## Source
 
 3389 · יְרוּשָׁלַיִם
+G2419 · Ἰερουσαλήμ
+G2414 · Ἱεροσόλυμα

@@ -27,6 +27,6 @@ Son fils : [[Kosam|Kōsam]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G1678 · Ἐλμαδάμ
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἐλμωδάμ.

@@ -28,7 +28,7 @@ Dans la Septante, la traduction grecque de la Bible hébraïque, 94 des 112 empl
 
 Près d'un tiers des 72 emplois est chez *Jean*. « *En lui était la vie, et la vie était le* fōs *des hommes* » (*Jean* 1:4). [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y dit : « *Moi, je suis le* fōs *du monde* » (*Jean* 8:12). Dans *Matthieu*, il le dit à ceux qui l'écoutent : « *Vous, vous êtes le* fōs *du monde* » (*Matthieu* 5:14).
 
-La lettre aux Éphésiens ne dit pas non plus « vous étiez dans le noir ». Elle écrit : « *vous étiez autrefois ténèbre, et maintenant* fōs *dans le Seigneur ; marchez comme des enfants de* fōtos » (*Éphésiens* 5:8).
+La lettre aux Éphésiens ne dit pas « vous étiez dans le noir ». Elle écrit : « *vous étiez autrefois ténèbre, et maintenant* fōs *dans le Seigneur ; marchez comme des enfants de* fōtos » (*Éphésiens* 5:8).
 
 ## D'où nous le savons
 

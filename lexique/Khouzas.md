@@ -29,6 +29,6 @@ Sa **ʾishshāh** : [[Yoḥanah|Yōḥānāh]].
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G5529 · Χουζᾶς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Χουζᾶς.

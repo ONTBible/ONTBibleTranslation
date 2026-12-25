@@ -10,7 +10,7 @@
 
 La mer est plate, plus rien ne bouge. Les Grecs avaient un nom pour cela : (*galēnē* / γαλήνη). Un de leurs textes la distingue de l'absence de vent : ==la *galēnē* est dans l'eau==. Ils en ont fait ensuite le calme de l'esprit. On la rapproche parfois de *gelaō*, « rire », sans en être sûr.
 
-Trois récits l'emploient, pour la même scène. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dort dans la barque pendant la tempête, on le réveille en criant qu'on périt. *Marc* sépare le vent et l'eau : il réprimande le vent, il parle à la mer, « *et le vent tomba, et il se fit une grande* galēnē » (*Marc* 4:39).
+Trois récits l'emploient, pour la même scène. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dort dans la barque pendant la tempête, on le réveille en criant qu'on périt. *Marc* sépare le vent et l'eau : [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] réprimande le vent, puis parle à la mer, « *et le vent tomba, et il se fit une grande* galēnē » (*Marc* 4:39).
 
 *Matthieu* a la même « *grande* galēnē ». Elle y répond à une « *grande* » secousse de la mer, deux versets plus haut (*Matthieu* 8:24 et 8:26). *Luc* écrit seulement : « *et il se fit une* galēnē » (*Luc* 8:24).
 

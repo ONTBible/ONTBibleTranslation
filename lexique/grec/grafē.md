@@ -15,7 +15,7 @@ Un trait qu'on trace : la (*grafē* / γραφή) est d'abord un dessin, une pei
 
 Ici, le sens s'est resserré. Les 49 emplois visent des écrits qui font autorité. Au pluriel, ce sont les écrits d'[[Yisraʾel|Yisřāʾél]] pris ensemble. Au singulier, c'est le plus souvent un passage précis. À [[Natsrat|Nātsəřath]], [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de lire [[Yeshaʿyahu|Yəshaʿyāhū]], et il dit : « *Aujourd'hui cette* grafē *est accomplie à vos oreilles* » (*Luc* 4:21).
 
-La Septante a posé ce nom sur (*kəthāv* / כְּתָב | *grafē* / γραφή), l'écrit, cinq fois sur douze, et trois fois sur le verbe *kāthav*, écrire. Rien de solennel dans ces mots : ils disent ce qui est écrit.
+La Septante, la traduction grecque de la Bible hébraïque, a posé ce nom sur (*kəthāv* / כְּתָב | *grafē* / γραφή), l'écrit, cinq fois sur douze, et trois fois sur le verbe *kāthav*, écrire. Rien de solennel dans ces mots : ils disent ce qui est écrit.
 
 ### Un écrit qui parle
 

@@ -4,7 +4,7 @@
 
 *É-xé-stin* — on appuie sur *É*.
 
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *n* : il s'entend : on dit *i*, puis *n*, sans parler du nez.
 
 ## Ce que le mot dit

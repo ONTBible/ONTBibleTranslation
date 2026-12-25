@@ -6,7 +6,7 @@
 
 - *h* : un vrai souffle, comme dans l'anglais *house*.
 - *g* : toujours dur, comme dans « gare ».
-- *s* : toujours celui de « sac », et il s'entend à la fin du mot.
+- *s* : toujours celui de « sac ».
 - *u* : le *u* de « lune ».
 
 ## Ce que le mot dit

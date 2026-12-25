@@ -31,6 +31,6 @@ De sa prison, [[Shaʾul-de-Tarsos|Shāʾūl]] écrit à la ville de [[Kolossai]]
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G708 · Ἀρίσταρχος
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἀρίσταρχος.

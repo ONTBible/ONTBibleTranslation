@@ -10,7 +10,7 @@
 
 Faut-il s'aimer soi-même ? Un philosophe grec a pu écrire que l'homme de bien doit être (*filautos* / φίλαυτος), « ami de lui-même ». Mais le plus souvent, le mot est un blâme : celui qui se préfère à tout le monde.
 
-C'est ce sens qu'on entend dans la lettre à [[Timoteos|Timotheos]]. Elle décrit les hommes des derniers jours, et le mot ouvre la liste : « *Les hommes seront* filautoi, *épris d'argent, vantards, orgueilleux* » (*2 Timothée* 3:2). Une quinzaine de défauts suivent celui-là.
+C'est ce sens qu'on entend dans la lettre à [[Timoteos|Timotheos]]. Elle décrit les hommes des derniers jours, et le mot ouvre la liste : « *Les hommes seront* filautoi, *épris d'argent, vantards, orgueilleux* » (*2 Timothée* 3:2). Dix-sept autres traits suivent celui-là.
 
 ## D'où nous le savons
 

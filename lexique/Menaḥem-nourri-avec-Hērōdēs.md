@@ -20,6 +20,14 @@ Le texte ajoute une seule chose sur lui, et elle suffit : il est ==le *suntrofos
 
 Un homme qui a grandi à cette table se tient maintenant parmi ceux qui jeûnent et servent. Et c'est pendant qu'ils servent que la **Řūaḥ ha-Qodèsh** parle : ==mettez à part pour moi [[Barnabas]] et [[Shaʾul-de-Tarsos|Shāʾūl]]== (13:2). Mənaḥém est de ceux qui imposent les mains et qui les laissent partir (13:3). ==Lui reste.== Le texte ne le nomme plus.
 
+## En grec
+
+*ma-na-ÈN* — on appuie sur *ÈN*.
+
+Dans (*Manaēn* / Μαναήν), le *ḥ* du milieu est tombé, car le grec n'a pas ce son : le *a* et le *ē* se retrouvent côte à côte. Le *m* de la fin est devenu *n*.
+
+Le grec n'ajoute pas de terminaison. « Celui qui console » ne s'entend plus.
+
 ## Voir aussi
 
 À [[Antiokheia-de-Syrie|Antiokheia]] : [[Shaʾul-de-Tarsos|Shāʾūl]], [[Shimʿon-appelé-Niger|Shimʿōn, appelé Niger]]. Celui que [[Herodes-le-tetrarque-de-Galil|Hērōdēs]] a fait mourir : [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]].
@@ -43,5 +51,6 @@ Une autre personne le porte.
 ## Source
 
 — · מְנַחֵם
+G3127 · Μαναήν
 
 Il ne nous vient que du grec des *Gevurot*, Μαναήν ; le nom hébreu qu'on y reconnaît est celui-ci. Les dictionnaires rangent ce nom sous le numéro 4505, celui de Mənaḥém fils de Gadi, le seul que le texte hébreu nomme.

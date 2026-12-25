@@ -16,6 +16,12 @@ Trois hommes de cette liste s'appellent Yōséf. Celui-ci est le plus ancien : i
 
 Il est le fils d'[[Ionan|Iōnan]], et il appelle son fils [[Yehudah-fils-de-Yosef|Yəhūdāh]]. Dans la *Genèse*, Yōséf et [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] sont deux frères. L'un avait proposé de vendre l'autre (*Genèse* 37:26-27).
 
+## En grec
+
+*i-o-SÈF* — on appuie sur *SÈF*.
+
+Dans la liste de *Luc* 3:30, le nom s'écrit (*Iōsēf* / Ἰωσήφ), sans terminaison grecque. Comme il ne change pas de forme, c'est le petit mot *tou*, « du », placé devant lui, qui dit de qui l'on est le fils.
+
 ## Voir aussi
 
 Sa maison : [[Ionan|Iōnan]] son père.
@@ -45,5 +51,6 @@ Neuf autres personnes le portent.
 ## Source
 
 — · יוֹסֵף
+G2501 · Ἰωσήφ
 
-Le Nouveau Testament est en grec et n'écrit ce nom qu'ainsi : Ἰωσήφ. L'hébreu donné ici est le nom qui se tient derrière.
+L'hébreu donné ici est le nom qui se tient derrière.

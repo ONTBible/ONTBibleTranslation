@@ -10,7 +10,7 @@
 
 ### Une cale pleine
 
-*Gemizō*, c'est remplir. (*gemō* / γέμω), c'est ==être plein==. Le verbe se disait d'un bateau chargé, d'un âne chargé de vin et de vivres. Il décrit un état, et n'existe d'ailleurs qu'aux temps qui durent, le présent et l'imparfait.
+*Gemizō*, c'est remplir. (*gemō* / γέμω), c'est ==être plein==. Le verbe se disait d'un bateau plein, d'un âne chargé de vin et de vivres. Il décrit un état, et n'existe d'ailleurs qu'aux temps qui durent, le présent et l'imparfait.
 
 ### Le dehors et le dedans
 

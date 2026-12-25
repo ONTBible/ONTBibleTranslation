@@ -24,6 +24,6 @@ Puis de petits insectes couvrent les gens et les bêtes, et les magiciens ne peu
 
 ## Source
 
-— · *(aucun témoin hébreu)*
+G2387 · Ἰαμβρῆς
 
 Ce nom ne nous vient que du grec du Nouveau Testament : Ἰαμβρῆς.
