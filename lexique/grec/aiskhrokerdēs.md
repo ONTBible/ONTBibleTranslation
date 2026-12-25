@@ -19,7 +19,7 @@ Les deux emplois sont dans des listes de choix, où l'on dit qui ne convient pas
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 2 fois.
-- Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abbo), 1922.
+- Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B1%E1%BC%B0%CF%83%CF%87%CF%81%CE%BF%CE%BA%CE%B5%CF%81%CE%B4%CE%AE%CF%82), 1940, à l'entrée αἰσχροκερδής.
 
 ## Formes

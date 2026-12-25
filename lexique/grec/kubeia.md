@@ -16,7 +16,7 @@ La lettre aux Éphésiens veut que l'on cesse d'être de petits enfants, ballott
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot n'y paraît qu'une fois.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%BA%CF%85%CE%B2%CE%B5%CE%AF%CE%B1), 1940, à l'entrée κυβεία.
-- Strong, [*The Exhaustive Concordance of the Bible*](https://archive.org/details/bwb_T2-DOA-183), 1890, dictionnaire grec, numéro 2940.
+- Strong, [*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 2940.
 
 ## Formes
 

@@ -19,7 +19,7 @@ Plus loin, les fautes passées ont été laissées de côté « *dans* l'anokh�
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot y paraît 2 fois.
-- Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abbo), 1922.
+- Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%80%CE%BD%CE%BF%CF%87%CE%AE), 1940, à l'entrée ἀνοχή.
 
 ## Formes

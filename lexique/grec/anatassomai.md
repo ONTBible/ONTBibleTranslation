@@ -15,7 +15,7 @@ Le verbe est rare. Un autre emploi grec le montre pour quelqu'un qui repasse dan
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot n'y paraît qu'une fois.
-- Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abbo), 1922.
+- Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%80%CE%BD%CE%B1%CF%84%CE%AC%CF%83%CF%83%CE%BF%CE%BC%CE%B1%CE%B9), 1940, à l'entrée ἀνατάσσομαι.
 
 ## Formes

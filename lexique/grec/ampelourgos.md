@@ -20,9 +20,9 @@ Le maître vient voir s'il y a du fruit. L'*ampelourgos*, lui, a les mains dans 
 ## D'où nous le savons
 
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/), 2010 ; le compte des emplois vient de l'analyse [MACULA](https://github.com/Clear-Bible/macula-greek), Biblica, CC BY 4.0. Le mot n'y paraît qu'une fois.
-- Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abbo), 1922.
+- Abbott-Smith, [*A Manual Greek Lexicon of the New Testament*](https://archive.org/details/manualgreeklexic00abborich), 1922.
 - Liddell, Scott et Jones, [*A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%80%CE%BC%CF%80%CE%B5%CE%BB%CE%BF%CF%85%CF%81%CE%B3%CF%8C%CF%82), 1940, à l'entrée ἀμπελουργός.
-- Strong, [*The Exhaustive Concordance of the Bible*](https://archive.org/details/bwb_T2-DOA-183), 1890, dictionnaire grec, numéro 289.
+- Strong, [*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, dictionnaire grec, numéro 289.
 
 ## Formes
 
