@@ -16,7 +16,7 @@
 
 Son père s'appelle [[Qots|Qōts]], « épine ». Lui, son fils, a un nom proche de celui du raisin (*1 Chroniques* 4:8). Le texte ne s'arrête pas sur ce contraste. Il est peut-être dû au hasard.
 
-ʿĀnūv est le premier enfant nommé, avant [[Tsovevah|Tsovévāh]]. Ils sont de la tribu de [[Yehudah|Yəhūdāh]]. Une ville des montagnes de cette tribu, [[ʿAnav|ʿĂnāv]], porte presque le même nom (*Josué* 15:50).
+ʿĀnūv est le premier enfant nommé, avant [[Tsovevah|Tsovévāh]]. Ils sont de la tribu de [[Yehudah|Yəhūdāh]]. Une ville des montagnes de cette tribu, [[ʿAnav-ville-de-Yehudah|ʿĂnāv]], porte presque le même nom (*Josué* 15:50).
 
 ## Voir aussi
 
