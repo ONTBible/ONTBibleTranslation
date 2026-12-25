@@ -26,7 +26,7 @@ En vísperas de entrar, [[Moshèh]] retoma su nombre, y el proverbio que lo acom
 
 [[Kālév]] tiene ochenta y cinco años cuando pide la montaña de [[Ḥèvřōn]]. «*Los ʿĂnāqīm están allí, con grandes ciudades fuertes; quizá* **YHWH** *esté conmigo, y los desposeeré*» (*Josué* 14:12). La obtiene.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] elimina a los ʿĂnāqīm de la montaña — de [[Ḥèvřōn]], de [[Devir-ville-de-Yehudah|Dəvīř]], de [[ʿAnav|ʿĂnāv]], de toda la montaña de [[Yehudah|Yəhūdāh]] y de [[Yisřāʾél]]. El texto hace la cuenta de lo que queda: ==solo permanecieron en [[ʿAzzāh]], en [[Gat|Gath]] y en [[ʾAshdōd]]==, tres ciudades que ocuparán los [[Pelishtim|Pəlishtīm]] (*Josué* 11:21-22). De [[Gat|Gath]] saldrá más tarde otro hombre desmesurado, [[Golyat|Golyāth]] (*1 Samuel* 17:4).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] elimina a los ʿĂnāqīm de la montaña — de [[Ḥèvřōn]], de [[Devir-ville-de-Yehudah|Dəvīř]], de [[ʿAnav-ville-de-Yehudah|ʿĂnāv]], de toda la montaña de [[Yehudah|Yəhūdāh]] y de [[Yisřāʾél]]. El texto hace la cuenta de lo que queda: ==solo permanecieron en [[ʿAzzāh]], en [[Gat|Gath]] y en [[ʾAshdōd]]==, tres ciudades que ocuparán los [[Pelishtim|Pəlishtīm]] (*Josué* 11:21-22). De [[Gat|Gath]] saldrá más tarde otro hombre desmesurado, [[Golyat|Golyāth]] (*1 Samuel* 17:4).
 
 ## Ver también
 

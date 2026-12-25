@@ -26,7 +26,7 @@ Am Vorabend des Einzugs greift [[Moshèh]] ihren Namen auf und das Sprichwort, d
 
 [[Kālév]] ist fünfundachtzig Jahre alt, als er um das Bergland von [[Ḥèvřōn]] bittet. „*Die ʿĂnāqīm sind dort, mit großen befestigten Städten; vielleicht wird* **YHWH** *mit mir sein, und ich werde sie verdrängen*“ (*Josua* 14:12). Er bekommt es.
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] rottet die ʿĂnāqīm aus dem Bergland aus — aus [[Ḥèvřōn]], aus [[Devir-ville-de-Yehudah|Dəvīř]], aus [[ʿAnav|ʿĂnāv]], aus dem ganzen Bergland von [[Yehudah|Yəhūdāh]] und von [[Yisřāʾél]]. Der Text zieht die Bilanz dessen, was übrig ist: ==Es blieben nur welche in [[ʿAzzāh]], in [[Gat|Gath]] und in [[ʾAshdōd]]==, drei Städten, die die [[Pelishtim|Pəlishtīm]] besitzen werden (*Josua* 11:21-22). Aus [[Gat|Gath]] wird später ein anderer Mann ohne Maß hervortreten, [[Golyat|Golyāth]] (*1. Samuel* 17:4).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] rottet die ʿĂnāqīm aus dem Bergland aus — aus [[Ḥèvřōn]], aus [[Devir-ville-de-Yehudah|Dəvīř]], aus [[ʿAnav-ville-de-Yehudah|ʿĂnāv]], aus dem ganzen Bergland von [[Yehudah|Yəhūdāh]] und von [[Yisřāʾél]]. Der Text zieht die Bilanz dessen, was übrig ist: ==Es blieben nur welche in [[ʿAzzāh]], in [[Gat|Gath]] und in [[ʾAshdōd]]==, drei Städten, die die [[Pelishtim|Pəlishtīm]] besitzen werden (*Josua* 11:21-22). Aus [[Gat|Gath]] wird später ein anderer Mann ohne Maß hervortreten, [[Golyat|Golyāth]] (*1. Samuel* 17:4).
 
 ## Siehe auch
 

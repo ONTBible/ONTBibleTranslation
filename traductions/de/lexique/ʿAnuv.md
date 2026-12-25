@@ -16,7 +16,7 @@
 
 Sein Vater heißt [[Qots|Qōts]], „Dorn“. Er, sein Sohn, hat einen Namen, der dem der Traube nahekommt (*1. Chronik* 4:8). Der Text hält sich bei diesem Gegensatz nicht auf. Er ist vielleicht Zufall.
 
-ʿĀnūv ist das erste genannte Kind, vor [[Tsovevah|Tsovévāh]]. Sie sind aus dem Stamm [[Yehudah|Yəhūdāh]]. Eine Stadt im Bergland dieses Stammes, [[ʿAnav|ʿĂnāv]], trägt fast denselben Namen (*Josua* 15:50).
+ʿĀnūv ist das erste genannte Kind, vor [[Tsovevah|Tsovévāh]]. Sie sind aus dem Stamm [[Yehudah|Yəhūdāh]]. Eine Stadt im Bergland dieses Stammes, [[ʿAnav-ville-de-Yehudah|ʿĂnāv]], trägt fast denselben Namen (*Josua* 15:50).
 
 ## Siehe auch
 

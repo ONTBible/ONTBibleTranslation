@@ -16,7 +16,7 @@
 
 His father is called [[Qots|Qōts]], “thorn”. He, the son, has a name close to that of the grape (*1 Chronicles* 4:8). The text does not dwell on this contrast. It may be due to chance.
 
-ʿĀnūv is the first child named, before [[Tsovevah|Tsovévāh]]. They are from the tribe of [[Yehudah|Yəhūdāh]]. A town in the mountains of this tribe, [[ʿAnav|ʿĂnāv]], has almost the same name (*Joshua* 15:50).
+ʿĀnūv is the first child named, before [[Tsovevah|Tsovévāh]]. They are from the tribe of [[Yehudah|Yəhūdāh]]. A town in the mountains of this tribe, [[ʿAnav-ville-de-Yehudah|ʿĂnāv]], has almost the same name (*Joshua* 15:50).
 
 ## See also
 
