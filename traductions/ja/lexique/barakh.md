@@ -72,7 +72,7 @@ ONTは「==力を授ける==」と訳します。許しでも、ほめ言葉で�
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この動詞は330例あり、そのうち73例が*創世記*、75例が*詩編*です。
-- [James K. Aitken, « *Bērak* », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/b-r-k_2/)、2024年：神が主語のときは、ある人を恵まれた者だと言い、それによって栄えさせる。人が神に向かって言うときは「ほめたたえる」。あいさつ。*ヨブ記*の遠回しな言い方。そして膝とのつながりは「ありそうにない」。
+- [James K. Aitken, 「*Bērak*」, *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/b-r-k_2/)、2024年：神が主語のときは、ある人を恵まれた者だと言い、それによって栄えさせる。人が神に向かって言うときは「ほめたたえる」。あいさつ。*ヨブ記*の遠回しな言い方。そして膝とのつながりは「ありそうにない」。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、ברךの項。二つの動詞を、まだいっしょに並べていました。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、二つのברךの項：二つを分けています。
 - [Ketef Hinnomの護符](https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/)、Center for Online Judaic Studiesによる紹介：紀元前600年ごろのもので、1979年にGabriel Barkayが見つけ、イスラエル博物館にあります。

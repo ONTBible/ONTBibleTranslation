@@ -12,7 +12,7 @@
 
 ## In Pergamos getötet
 
-In einer Vision diktiert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dem [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] eine Botschaft für die Versammlung von [[Pergamos]], einer großen Stadt in Asien. Er weiß, wo sie lebt: dort, „*wo der Thron von ha-sātān ist*“, dem Ankläger.
+In einer Vision diktiert [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dem [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] eine Botschaft für die Versammlung von [[Pergamos]], einer großen Stadt in [[Asia|Asien]]. Er weiß, wo sie lebt: dort, „*wo der Thron von ha-sātān ist*“, dem Ankläger.
 
 Jemand ist dort gestorben: „*Antipas, mein Zeuge, mein Treuer, der bei euch getötet wurde*“ (*Offenbarung* 2:13). ==In jenen Tagen haben die anderen trotzdem standgehalten.== Sie haben ihre **ʾĕmūnāh** nicht verleugnet, das, worauf sie sich stützten. Wer hat ihn getötet, und wie? Der Text erzählt es nicht.
 

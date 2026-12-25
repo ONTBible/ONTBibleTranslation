@@ -22,7 +22,7 @@ Bei der Besucherin ist es ein Land. Achtmal kommt sie vor, und jedes Mal steht d
 
 ## Königin in einem Palast
 
-Im Buch Ester sind wir am persischen Hof. Fünfundzwanzigmal steht das Wort dort, immer mit Artikel: „*die* **malkāh**“. Ein Land wird nie genannt. Gemeint ist die Frau des Königs.
+Im Buch Ester sind wir am [[Paras|persischen]] Hof. Fünfundzwanzigmal steht das Wort dort, immer mit Artikel: „*die* **malkāh**“. Ein Land wird nie genannt. Gemeint ist die Frau des Königs.
 
 An einem Festtag trinkt der König mit den Männern. [[Washti|Washtī]], „*die* **malkāh**“, hat die Frauen im königlichen Haus zu Gast. Da lässt er sie holen, „*mit der königlichen Krone, um den Völkern ihre Schönheit zu zeigen*“. Sie kommt nicht (Ester 1:9-12). Das kostet sie ihren Platz, und [[ʾEster|ʾÈstéř]] bekommt ihn.
 

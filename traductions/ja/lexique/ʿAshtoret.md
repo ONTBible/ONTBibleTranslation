@@ -44,8 +44,8 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。単数形は3回、女神または町を指す複数形は12回現れます。羊小屋の語は4回で、すべて*申命記*です（7:13、28:4、18、51）。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עַשְׁתֹּרֶתの項：モアブ語、フェニキア語、アッシリア語、ギリシア語の名の形。ヘブライ語の母音は「おそらく、*boshèth*を思わせるために作られたもの」。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、同じ項：ウガリト語の形、「愛と豊かな実りの女神」。
-- [« Sarcophagus of Eshmunazar II »、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Sarcophagus_of_Eshmunazar_II)。フェニキア語の碑文を一行ずつ載せています。14行目から16行目が、女祭司である王妃と、Tsīdon（ツィードン）のʿAshtart（ʿアㇱタㇽㇳ′）の家です。[[Tsoř]]（ツォㇽ）については、[ヨセフス『アピオンへの反論』I, 18](https://www.gutenberg.org/ebooks/2849)が、王Ḥīřām（ʿヒーラーㇺ）が女神の神殿を捧げる年代記を引いています。
-- [« Deir ʿAlla Inscription »、*Livius*](https://www.livius.org/sources/content/deir-alla-inscription/)、Baruch Levineの訳：Shagarと*Ištar*がいっしょに名を挙げられています。*ʿAshtar*と読む人々もいて、その議論は[*TheTorah.com*](https://www.thetorah.com/article/balaam-the-seer-from-the-bible-to-the-deir-alla-inscription)にまとめられています。
+- [「Sarcophagus of Eshmunazar II」、英語版*ウィキペディア*](https://en.wikipedia.org/wiki/Sarcophagus_of_Eshmunazar_II)。フェニキア語の碑文を一行ずつ載せています。14行目から16行目が、女祭司である王妃と、Tsīdon（ツィードン）のʿAshtart（ʿアㇱタㇽㇳ′）の家です。[[Tsoř]]（ツォㇽ）については、[ヨセフス『アピオンへの反論』I, 18](https://www.gutenberg.org/ebooks/2849)が、王Ḥīřām（ʿヒーラーㇺ）が女神の神殿を捧げる年代記を引いています。
+- [「Deir ʿAlla Inscription」、*Livius*](https://www.livius.org/sources/content/deir-alla-inscription/)、Baruch Levineの訳：Shagarと*Ištar*がいっしょに名を挙げられています。*ʿAshtar*と読む人々もいて、その議論は[*TheTorah.com*](https://www.thetorah.com/article/balaam-the-seer-from-the-bible-to-the-deir-alla-inscription)にまとめられています。
 
 ## Source
 

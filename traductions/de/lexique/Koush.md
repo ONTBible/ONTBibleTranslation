@@ -15,7 +15,7 @@ Das Korpus erklärt den Namen nicht. Auch die Nachbarn verwendeten ihn: Die [[Mi
 
 ## Ein Land, das man beneidet
 
-Es ist ==ein Ende der Welt==: Das Perserreich reicht „*von Indien bis nach Kūsh*“ (*Ester* 1:1). Man bringt von dort einen Edelstein mit, der so schön ist, dass [[ʾIyyov|ʾIyyōv]] mit ihm sagt, was die Weisheit wert ist (*Ijob* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] spricht von seinen Booten aus Papyrus und von hochgewachsenen Menschen mit glatter Haut, „*einem Volk, das nah und fern gefürchtet wird*“ (*Jesaja* 18:2).
+Es ist ==ein Ende der Welt==: Das [[Paras|Perserreich]] reicht „*von Indien bis nach Kūsh*“ (*Ester* 1:1). Man bringt von dort einen Edelstein mit, der so schön ist, dass [[ʾIyyov|ʾIyyōv]] mit ihm sagt, was die Weisheit wert ist (*Ijob* 28:19). [[Yeshaʿyahu|Yəshaʿyāhū]] spricht von seinen Booten aus Papyrus und von hochgewachsenen Menschen mit glatter Haut, „*einem Volk, das nah und fern gefürchtet wird*“ (*Jesaja* 18:2).
 
 Und es ist nicht nur ein fernes Land. Im siebten Jahrhundert vor unserer Zeitrechnung herrscht ein König von Kūsh auch über [[Mitsřayim]]. Das Korpus nennt ihn: Als die Assyrer das Königreich [[Yehudah|Yəhūdāh]] belagern, geht das Gerücht um: „[[Tirhaqah|Tiřhāqāh]]*, der König von Kūsh, ist ausgezogen, um gegen dich zu kämpfen*“ (*2. Könige* 19:9). Das ist der Pharao Taharqa. ==Man hat seine Pyramide wiedergefunden.==
 

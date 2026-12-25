@@ -15,7 +15,7 @@
 
 ## Der Pəlonī
 
-ʾĂḥiyyāh kämpft für [[Dawid|Dāwid]]. Er steht in der Liste der starken Männer, die ihm geholfen haben, König zu werden. Ein einziges Wort begleitet ihn: „*der Pəlonī*“ (*1. Chronik* 11:36). Es ist der Name eines Ortes oder einer Familie, und man weiß nicht mehr, welcher.
+ʾĂḥiyyāh kämpft für [[Dawid|Dāwid]]. Er steht in der Liste der starken Männer, die ihm geholfen haben, König zu werden. Ein einziges Wort begleitet ihn: „*der [[Peloni|Pəlonī]]*“ (*1. Chronik* 11:36). Es ist der Name eines Ortes oder einer Familie, und man weiß nicht mehr, welcher.
 
 Ein anderer Mann der Liste, [[Ḥelets-le-Peloni|Ḥèlèts]], trägt denselben Beinamen (*1. Chronik* 11:27). Die beiden kamen vielleicht aus demselben Ort. Im Hebräischen bedeutet ein ganz ähnliches Wort „der Soundso“, einer, dessen Namen man nicht sagt.
 

@@ -42,7 +42,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は17回現れます。
 - [*Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nineveh)、第2版、2007年、「Nineveh」の項：モスルの向かいという場所、ネビ・ユヌスの丘、センナケリブ以来の都、紀元前612年の陥落。
-- [W. H. Bennett, « Nimrod », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod)、1911年、第19巻、703ページ：*創世記* 10:11の二つの読み方。
+- [W. H. Bennett, 「Nimrod」, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nimrod)、1911年、第19巻、703ページ：*創世記* 10:11の二つの読み方。
 
 ## Formes
 

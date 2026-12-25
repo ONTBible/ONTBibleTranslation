@@ -42,7 +42,7 @@ Rashi 从里面听出 *tof*，==鼓==：据说当时敲鼓，是为了不让父�
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://biblehub.com/bdb/8612.htm)，1906 年，见 תפת 条：来源可疑，并提到意思是“火炉”的阿拉米词。
 - [“Tophet”，*Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/14445-tophet)，1906 年：意思“*争论很大*”，以及究竟是哪个谷的争论。
 - [“Topheth”，*Encyclopedia of the Bible*](https://biblegateway.com/resources/encyclopedia-of-the-bible/Topheth)：*boshèth* 的元音，羞耻。
-- [Rashi，*Commentaire de Jérémie*，7:31](https://www.sefaria.org/Rashi_on_Jeremiah.7.31)，十一世纪：鼓。
+- [Rashi，*耶利米书注释*，7:31](https://www.sefaria.org/Rashi_on_Jeremiah.7.31)，十一世纪：鼓。
 
 ## Source
 

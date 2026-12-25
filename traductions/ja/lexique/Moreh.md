@@ -124,7 +124,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。場所の名は3回、雨は3回現れます。動詞は84回数えられます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、ירה、מוֹרֶה、אֵלוֹן、תּוֹרָהの項。動詞の意味として、投げる、それから示す、を挙げ、木の名を「教える人のテレビンの木」と訳しています。三つの語根を分けたFrants Buhlの意見を伝え、その証拠は足りないと見ています。
-- [John C. Reeves, « The Meaning of *Moreh Ṣedeq* in the Light of 11QTorah », *Revue de Qumrân*](https://web.archive.org/web/20260122104000/http://pages.charlotte.edu/john-reeves/wp-content/uploads/sites/521/2013/04/reeves-rq-1988.pdf)、1988年、287-290ページ。称号の起こりについての意見をまとめ、*ホセア書* 10:12と*ヨエル書* 2:23のウルガタを引いています。
+- [John C. Reeves, 「The Meaning of *Moreh Ṣedeq* in the Light of 11QTorah」, *Revue de Qumrân*](https://web.archive.org/web/20260122104000/http://pages.charlotte.edu/john-reeves/wp-content/uploads/sites/521/2013/04/reeves-rq-1988.pdf)、1988年、287-290ページ。称号の起こりについての意見をまとめ、*ホセア書* 10:12と*ヨエル書* 2:23のウルガタを引いています。
 - *創世記* 12:6の==七十人訳==、[Brentonの英訳](https://biblehub.com/sep/genesis/12.htm)で読みました：「the high oak」。
 - [バビロニア・タルムード、*Taʿanit* 6a](https://www.sefaria.org/Taanit.6a.2)、雨の名を、教えるという語で説明する箇所。
 

@@ -11,7 +11,7 @@
 
 (*Savtāʾ* / סַבְתָּא) is the third son of [[Koush|Kūsh]]. ==We do not know for certain where this people lived.==
 
-One idea leads to the south of Arabia. The kingdom of Hadhramaut had as its capital a city the Romans called *Sabota*. That is where incense was gathered before being sent far away. The sound is close. But the people of the country wrote this name with a *sh* at the beginning, not with an *s*. So the comparison remains fragile.
+One idea leads to the south of Arabia. The kingdom of [[Ḥatsarmawet|Hadhramaut]] had as its capital a city the Romans called *Sabota*. That is where incense was gathered before being sent far away. The sound is close. But the people of the country wrote this name with a *sh* at the beginning, not with an *s*. So the comparison remains fragile.
 
 Flavius Josephus, for his part, looked on the other side of the Red Sea, in Africa.
 

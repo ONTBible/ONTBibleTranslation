@@ -95,7 +95,7 @@
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יִשְׂרָאֵלの項：「**ʾÉl**（エーㇽ゚）は踏みとどまる」、または「組み合う」。エジプト語、アッシリア語、Méshaʿ（メーシャʿァ）の石碑での名も挙げています。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、同じ項：*創世記* 32:29 (32:28)に基づいて「彼は**ʾÉl**（エーㇽ゚）と組み合う」。ですから二つの辞典は、動詞の主語が同じではありません。
 - [アレクサンドリアのフィロン、*De Abrahamo*、57](https://www.earlychristianwritings.com/yonge/book22.html)、Yongeの英訳：「イスラエル」とは「*神を見る者*」という意味だ、と述べています。
-- [« Merneptah Stele »](https://en.wikipedia.org/wiki/Merneptah_Stele)と[« Mesha Stele »](https://en.wikipedia.org/wiki/Mesha_Stele)、*Wikipedia*：1208年頃のメルエンプタハの石碑と、民を表すしるし。ルーヴルにあるMéshaʿ（メーシャʿァ）の石碑と、「*Yisřāʾél（イィㇲラーエーㇽ゚）の王ʿOmřī*（ʿオㇺリー）」。
+- [「Merneptah Stele」](https://en.wikipedia.org/wiki/Merneptah_Stele)と[「Mesha Stele」](https://en.wikipedia.org/wiki/Mesha_Stele)、*Wikipedia*：1208年頃のメルエンプタハの石碑と、民を表すしるし。ルーヴルにあるMéshaʿ（メーシャʿァ）の石碑と、「*Yisřāʾél（イィㇲラーエーㇽ゚）の王ʿOmřī*（ʿオㇺリー）」。
 
 ## Source
 

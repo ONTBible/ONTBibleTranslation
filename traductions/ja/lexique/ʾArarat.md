@@ -40,7 +40,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は四回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲרָרַטの項：アッシリア語の名について。
-- [*Encyclopaedia Judaica*, « Ararat »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ararat)。王国の歴史、「山々」という複数形、ほかの言い伝えについて。
+- [*Encyclopaedia Judaica*, 「Ararat」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ararat)。王国の歴史、「山々」という複数形、ほかの言い伝えについて。
 - [Josèphe, *Antiquités juives* 1, 93](https://lexundria.com/j_aj/1.93/wst)。ベロッソスの話について。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、166ページ。この書も、「山」についての誤解を指摘しています。
 

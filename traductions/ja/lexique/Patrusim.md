@@ -32,7 +32,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。Pathřōsは5回現れ、いつも**nəvīʾīm**（ネ˘ヴィーイーㇺ）の書です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פַּתְרוֹסの項。「南の国」というエジプト語と、アッシリア語の*Paturisi*について。
-- [Jamie Novotny, « I Did Not Alter the Site Where That Temple Stood »](https://epub.ub.uni-muenchen.de/31832/1/Jamie_Novotny_I_Did_Not_Alter_the_Site_Where_That_Temple_Stood.pdf)、93ページ。エサルハドンの称号について。この称号は[Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient_records_assyria2)、1927年、第2巻、575番にもあります。
+- [Jamie Novotny, 「I Did Not Alter the Site Where That Temple Stood」](https://epub.ub.uni-muenchen.de/31832/1/Jamie_Novotny_I_Did_Not_Alter_the_Site_Where_That_Temple_Stood.pdf)、93ページ。エサルハドンの称号について。この称号は[Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient_records_assyria2)、1927年、第2巻、575番にもあります。
 
 ## Source
 

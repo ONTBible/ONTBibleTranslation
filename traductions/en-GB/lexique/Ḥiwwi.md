@@ -12,7 +12,7 @@
 
 (*Ḥiwwī* / הַחִוִּי) is one of the peoples of [[Kenaʿan|Kənaʿan]]. ==We know it only through the Bible.== No other ancient text names it.
 
-Where does this name come from? People have thought of “villagers”, of people living in camps, of a clan of the snake. Nothing is certain. In *Genesis* 34:2, the Greek translation even reads another people, the Horites. Some scholars have concluded from this that the two were only one.
+Where does this name come from? People have thought of “villagers”, of people living in camps, of a clan of the snake. Nothing is certain. In *Genesis* 34:2, the Greek translation even reads another people, the [[Ḥorim|Horites]]. Some scholars have concluded from this that the two were only one.
 
 The text places them at [[Shekhem|Shəkhèm]], at [[Givʿon|Givʿōn]], and higher up, at the foot of the [[Ḥermon|Ḥèřmōn]] (*Joshua* 11:3).
 

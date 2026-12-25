@@ -28,7 +28,7 @@ The human being has just been made *tsèlèm* of **ʾĔlohīm**, his image set u
 
 And the next sentence is about food: plants and fruit for humans, grass for the animals (Genesis 1:29-30). Each has a share on this earth, and no one's share is taken from another.
 
-The second story describes the task with two other verbs. The man is placed in the Garden to ==serve== it and to ==keep== it, *ʿāvad* and *shāmař* (Genesis 2:15). These are the two verbs for the service of the Levites around the sanctuary (Numbers 3:7-8). ==The hand laid on the earth is the hand that keeps it.==
+The second story describes the task with two other verbs. The man is placed in the Garden to ==serve== it and to ==keep== it, *ʿāvad* and *shāmař* (Genesis 2:15). These are the two verbs for the service of the [[Lewi|Levites]] around the sanctuary (Numbers 3:7-8). ==The hand laid on the earth is the hand that keeps it.==
 
 ## How we know this
 

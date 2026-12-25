@@ -32,7 +32,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は3回現れます。*創世記* 10:3、*歴代誌上* 1:6、*エレミヤ書* 51:27です。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、197ページ。この名を、オルーミーイェ湖の近くに住む*Ashkuza*、そしておそらくヘロドトスの語るスキタイ人だとしています。
-- [« Ashkenazim », Jewish Virtual Library](https://www.jewishvirtuallibrary.org/ashkenaz)。エサルハドン王の時代にMinnī（ミンニー）の味方だった*Ashkuza*、*n*の難しさ、中世にドイツにつけられた名について。
+- [「Ashkenazim」, Jewish Virtual Library](https://www.jewishvirtuallibrary.org/ashkenaz)。エサルハドン王の時代にMinnī（ミンニー）の味方だった*Ashkuza*、*n*の難しさ、中世にドイツにつけられた名について。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、אַשְׁכְּנַזの項。由来は不確かとし、同定は一部の学者の意見として挙げています。
 
 ## Source

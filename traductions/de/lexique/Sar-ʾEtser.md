@@ -16,7 +16,7 @@
 
 Sař-ʾÈtsèř hat einen Namen von dort und eine Frage von hier. Mit [[Regem-Melekh|Řègèm Mèlèkh]] kommt er nach [[Yerushalayim|Yəřūshālayim]], um zu fragen, ob man weiter fasten soll (*Sacharja* 7:2-3).
 
-Der hebräische Satz beginnt mit „*Und es sandte Béth ʾÉl Sař-ʾÈtsèř*“. Man kann verstehen, dass die Stadt Béth ʾÉl Sař-ʾÈtsèř gesandt hat. Man kann auch alles in einem Stück lesen: Dann wäre der, der sendet, ein Mann mit Namen Béth-ʾÉl-Sař-ʾÈtsèř. Der Text lässt beides zu.
+Der hebräische Satz beginnt mit „*Und es sandte Béth ʾÉl Sař-ʾÈtsèř*“. Man kann verstehen, dass die Stadt [[Bet-ʾEl|Béth ʾÉl]] Sař-ʾÈtsèř gesandt hat. Man kann auch alles in einem Stück lesen: Dann wäre der, der sendet, ein Mann mit Namen Béth-ʾÉl-Sař-ʾÈtsèř. Der Text lässt beides zu.
 
 ## Woher wir das wissen
 

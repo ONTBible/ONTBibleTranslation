@@ -41,7 +41,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は十二回現れ、いつもNādāv（ナーダーヴ）の横にあります。*出エジプト記* 6:23、24:1、24:9と28:1。*レビ記* 10:1。*民数記* 3:2、3:4、26:60と26:61。*歴代誌上* 5:29 (6:3)、24:1と24:2。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲבִיהוּאの項：「*彼は父だ*」。
-- [« Abihu », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abihu)：「*いつも、兄のNadabとともに名を挙げられる*」。
+- [「Abihu」, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abihu)：「*いつも、兄のNadabとともに名を挙げられる*」。
 
 ## Source
 

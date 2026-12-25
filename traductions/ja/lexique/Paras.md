@@ -42,8 +42,8 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名はヘブライ語で28回、アラム語で6回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פָּרַסの項：古代ペルシア語の名*Pārsa*。
-- [W. St. Clair Tisdall, « Persia », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/P/persia.html)、1939年：ファールス地方、ʿÉlām（ʿエーラ゚ーㇺ）の東、湾から高地まで。
-- [Emanuel Tov, « The Sons of Israel or God? », *TheTorah.com*](https://www.thetorah.com/article/the-sons-of-israel-or-god-deuteronomy-32-8)、2023年：*申命記* 32:8の、写本4QDeutʲと七十人訳。
+- [W. St. Clair Tisdall, 「Persia」, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/P/persia.html)、1939年：ファールス地方、ʿÉlām（ʿエーラ゚ーㇺ）の東、湾から高地まで。
+- [Emanuel Tov, 「The Sons of Israel or God?」, *TheTorah.com*](https://www.thetorah.com/article/the-sons-of-israel-or-god-deuteronomy-32-8)、2023年：*申命記* 32:8の、写本4QDeutʲと七十人訳。
 
 ## Source
 

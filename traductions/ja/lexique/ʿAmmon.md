@@ -45,7 +45,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は106回現れます。例外の二か所は、*サムエル記上* 11:11と*詩編* 83:8 (83:7)です。
-- [P. Kyle McCarter, « A Voice of Their Own: Ammonite Inscriptions », *Biblical Archaeology Review*](https://library.biblicalarchaeology.org/sidebar/a-voice-of-their-own-ammonite-inscriptions/)、城の丘の石とTell Siranの瓶について。
+- [P. Kyle McCarter, 「A Voice of Their Own: Ammonite Inscriptions」, *Biblical Archaeology Review*](https://library.biblicalarchaeology.org/sidebar/a-voice-of-their-own-ammonite-inscriptions/)、城の丘の石とTell Siranの瓶について。
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ammon-ammonites)、第2版、2007年、「Ammon, Ammonites」の項：アッシリア人は彼らの国を*Bīt Ammanaia*、「ʿAmmōn（ʿアㇺモーン）の家」と呼んでいます。
 
 ## Source

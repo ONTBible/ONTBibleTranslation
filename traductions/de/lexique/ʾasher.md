@@ -32,9 +32,9 @@ Mit *kol*, „alles“, wird daraus *kol ʾăshèř*, „alles, was“. Das steh
 
 ## Mit einem kleinen Buchstaben davor
 
-[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] verbindet sich auch mit dem, was davorsteht. Mit *kə-*, „wie“, wird es zu *ka-ʾăshèř*, „so wie“ oder „als“: „*als er sich* [[Mitsřayim]] *näherte*“ (Genesis 12:11).
+*ʾĂshèř* verbindet sich auch mit dem, was davorsteht. Mit *kə-*, „wie“, wird es zu *ka-ʾăshèř*, „so wie“ oder „als“: „*als er sich* [[Mitsřayim]] *näherte*“ (Genesis 12:11).
 
-Und am Dornbusch hält es die beiden Hälften eines Satzes zusammen, mit dem noch niemand fertig geworden ist: *ʾèhyèh ʾăshèř ʾèhyèh* (Exodus 3:14). „Ich bin, der ich bin“, „ich werde sein, was ich sein werde“: Das Deutsche muss zwischen „der“ und „was“ wählen. [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] wählt nicht für uns.
+Und am Dornbusch hält es die beiden Hälften eines Satzes zusammen, mit dem noch niemand fertig geworden ist: *ʾèhyèh ʾăshèř ʾèhyèh* (Exodus 3:14). „Ich bin, der ich bin“, „ich werde sein, was ich sein werde“: Das Deutsche muss zwischen „der“ und „was“ wählen. *ʾĂshèř* wählt nicht für uns.
 
 ## Woher kommt das Wort?
 

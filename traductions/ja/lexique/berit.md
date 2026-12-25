@@ -72,7 +72,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は約285回現れます。
-- [Paul Sanders et Michaël van der Meer, « *Bərīt* », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/brith/)、2025年：意見の分かれる語の由来について、それぞれの仮説とそれへの反論。*kāřath*が78回、*héqīm*が14回。*diathēkē*が95％を超える場合に使われていること、ふだんのギリシア語では遺言の意味であること。
+- [Paul Sanders et Michaël van der Meer, 「*Bərīt*」, *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/brith/)、2025年：意見の分かれる語の由来について、それぞれの仮説とそれへの反論。*kāřath*が78回、*héqīm*が14回。*diathēkē*が95％を超える場合に使われていること、ふだんのギリシア語では遺言の意味であること。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בריתの項：人と人、民と民、神と人とのあいだの取り決め。しぐさについては*エレミヤ書* 34:18を参照させています。
 - [ラシ、*創世記* 15:10について](https://www.sefaria.org/Rashi_on_Genesis.15.10)、11世紀、および[ランバン、*創世記* 15:17について](https://www.sefaria.org/Ramban_on_Genesis.15.17)、13世紀：裂かれたもののあいだを通る火。
 - [「契約」](https://kotobank.jp/word/%E5%A5%91%E7%B4%84-59172)と[「契り」](https://kotobank.jp/word/%E5%A5%91%E3%82%8A-565477)、『精選版 日本国語大辞典』ほか（Kotobank）：双方の意思が合うことで成り立つ契約と、固い約束、男女の縁、前の世からの縁を言う契り。

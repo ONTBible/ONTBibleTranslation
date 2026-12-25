@@ -43,7 +43,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は一度だけ、*申命記* 2:20に現れます。Zūzīm（ズーズィーㇺ）の名も一度だけ、*創世記* 14:5です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、זַמְזֻמִּיםの項：**řəfāʾīm**（レ˘ファーイーㇺ）の地を取った人々が、彼らにつけた名。アラビア語の*zamzama*を、疑問符をつけて挙げています。
-- [« Zamzummim », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/Z/zamzummim.html)：Zūzīm（ズーズィーㇺ）と同じ民かもしれない、と。
+- [「Zamzummim」, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/Z/zamzummim.html)：Zūzīm（ズーズィーㇺ）と同じ民かもしれない、と。
 
 ## Source
 

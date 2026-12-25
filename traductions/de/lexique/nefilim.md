@@ -35,7 +35,7 @@ Jahrhunderte später kommen zwölf Männer zurück, die das Land [[Kenaʿan|Kən
 
 Der Vers der *Genesis* endet mit den **gibbořīm**, den Mächtigen, „*denen von einst, den Männern des* **shém**“. Von ihnen redet man noch lange. Auch hier lässt das Hebräische offen, ob diese Mächtigen die ==**nəfīlīm**== selbst sind oder die Kinder aus jener Verbindung.
 
-In Qumran wurde ein aramäisches Buch gefunden, das *Sefar Gibbaraya*. Es hat diese Bemerkung über die Mächtigen ernst genommen. Unter den **gibbarayaʾ**, die auf ihr Urteil warten, nennt es auch ==Gilgamesch==, den Helden, von dem Babylon sang.
+In Qumran wurde ein aramäisches Buch gefunden, das *Sefar Gibbaraya*. Es hat diese Bemerkung über die Mächtigen ernst genommen. Unter den **gibbarayaʾ**, die auf ihr Urteil warten, nennt es auch [[Gilgamesh|Gilgamesch]], den Helden, von dem Babylon sang.
 
 Und ihr Schatten reicht weiter. *Genesis* 10:8 sagt von [[Nimřod]], dass er „*anfing, ein* **gibbōř** *zu sein*“. *Genesis* 14:5 nennt die **řəfāʾīm**, ein Volk aus früherer Zeit. Die Flut hat den Riss nicht geschlossen. ==„Und auch danach“==, stand ja im Text.
 

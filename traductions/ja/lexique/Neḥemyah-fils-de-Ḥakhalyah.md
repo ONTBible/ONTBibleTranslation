@@ -79,7 +79,7 @@ Nisanの月に、彼は[[ʾArtaḥshastaʾ|ʾAřtaḥshastāʾ]]（アㇽタʿ�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は8回現れ、三人の人を指します。この人の名は5回挙がり、ほかのところでは彼は「わたし」と言います。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נְחֶמְיָהの項、「Yāhは慰める」、およびתִּרְשָׁתָאの項、ユダにいたペルシアの総督の称号。
 - [「Tirshatha」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tirshatha.html)、1939年。この称号の、ペルシア語またはバビロニア語による説明について。
-- [*Trésor de la langue française*, « paradis »](https://www.cnrtl.fr/etymologie/paradis)：ペルシアの王たちの庭園を言うギリシア語*paradeisos*は、イランの言葉から借りたものです。
+- [*Trésor de la langue française*, 「paradis」](https://www.cnrtl.fr/etymologie/paradis)：ペルシアの王たちの庭園を言うギリシア語*paradeisos*は、イランの言葉から借りたものです。
 
 ## Source
 

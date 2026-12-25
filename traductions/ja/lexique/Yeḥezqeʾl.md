@@ -72,7 +72,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は3回、*bèn-ʾādām*（アーダーㇺ）は*エゼキエル書*に93回現れ、**mèřkāvāh**（メㇽカーヴァー）はこの書に一度も現れません。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְחֶזְקֵאלの項：「**ʾÉl**（エーㇽ゚）は固くする」。**nāvīʾ**（ナーヴィーʾ）と、Dāwid（ダーウィㇳ゙）の時代の**kohén**（コヘーン）を挙げています。
 - [*シラ書* 49:8](https://ebible.org/eng-web/SIR49.htm)、World English Bible：「***kəřuvīm**（ケ˘ルヴィーㇺ）の車*」。
-- [William Ewing, « Chebar », *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/C/chebar.html)、1939年：ニップルの粘土板に見える水路。
+- [William Ewing, 「Chebar」, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/C/chebar.html)、1939年：ニップルの粘土板に見える水路。
 
 ## Source
 

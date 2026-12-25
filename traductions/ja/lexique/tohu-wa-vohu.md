@@ -50,7 +50,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。*Tohū*は二十回、*bohū*は三回現れ、いつも*tohū*といっしょです。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、תֹּהוּとבֹּהוּの項。「形のないこと、混乱、空虚」。もとの意味はつかみにくい、と認めています。
-- [Peter Leithart, « Genesis 1 in Ancient Perspective? », *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/)、2014年6月20日。ジョン・ウォルトンの*The Lost World of Genesis One*の読み方を、ページを挙げて要約し、批判しています。
+- [Peter Leithart, 「Genesis 1 in Ancient Perspective?」, *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/)、2014年6月20日。ジョン・ウォルトンの*The Lost World of Genesis One*の読み方を、ページを挙げて要約し、批判しています。
 - [コトバンク「混沌」](https://kotobank.jp/word/%E6%B7%B7%E6%B2%8C-506488)、国語辞典の項。
 - 『聖書 聖書協会共同訳』（2018年）、[日本聖書協会の聖書本文検索](https://www.bible.or.jp/read/vers_search/titlechapter.html)で読んだもの。
 

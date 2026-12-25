@@ -50,7 +50,7 @@ Yōnāthān ben ʿUzzīʾél（ヨーナーサ゚ーン・ベン′・ʿウッ�
 ## どうして分かるのか
 
 - ==バビロニア・タルムード==。ヒレルの弟子については[*Sukkāh* 28a](https://www.sefaria.org/Sukkah.28a)、**Nəvīʾīm**（ネ˘ヴィーイーㇺ）の*targum*については[*Məgillāh* 3a](https://www.sefaria.org/Megillah.3a)。どちらも賢者たちの語った話で、出来事のずっと後に書かれました。
-- [« Targum »、*The Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/14248-targum)、1906年：誰のものかをめぐる間違い、読み違えられた略語、遅い年代。節そのものは、[ヨナタンのものとされるタルグム、*創世記* 21:21](https://www.sefaria.org/Targum_Jonathan_on_Genesis.21.21)で読めます。
+- [「Targum」、*The Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/14248-targum)、1906年：誰のものかをめぐる間違い、読み違えられた略語、遅い年代。節そのものは、[ヨナタンのものとされるタルグム、*創世記* 21:21](https://www.sefaria.org/Targum_Jonathan_on_Genesis.21.21)で読めます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְהוֹנָתָןの項：「**YHWH**は与えた」。名の意味について。
 
 ## Source

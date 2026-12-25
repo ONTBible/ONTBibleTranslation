@@ -61,7 +61,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。*Bén*（ベーン）は408回現れ、そのうち76回が*創世記*です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、ביןの項：もとは「隔たり、間の空間」という名詞で、それが前置詞になったもの。そして*ʾīsh（イーㇱ） ha-bénayim*、「二つの軍の間の空間の男」。「見分ける」という動詞は同じ語根の下に、「分かれている、はっきりしている」という意味のアラビア語の動詞と並べて置かれています。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、ביןの各項：同じ前置詞が、アラム語、アラビア語、ウガリト語、古代南アラビア語にもあります。
-- [「人間」、『精選版 日本国語大辞典』ほか（Kotobank）](https://kotobank.jp/word/%E4%BA%BA%E9%96%93-110802)：もとは、人の住む世の中のことも言いました。和辻哲郎の読み方については、[Robert Carter et Erin McCarthy, « Watsuji Tetsurō », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/watsuji-tetsuro/)、第3節。20世紀の一人の哲学者の考えで、ふだんのことばの使い方そのものではありません。
+- [「人間」、『精選版 日本国語大辞典』ほか（Kotobank）](https://kotobank.jp/word/%E4%BA%BA%E9%96%93-110802)：もとは、人の住む世の中のことも言いました。和辻哲郎の読み方については、[Robert Carter et Erin McCarthy, 「Watsuji Tetsurō」, *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/watsuji-tetsuro/)、第3節。20世紀の一人の哲学者の考えで、ふだんのことばの使い方そのものではありません。
 
 ## Formes
 

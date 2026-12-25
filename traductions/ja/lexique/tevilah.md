@@ -52,7 +52,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。動詞*tāval*の16回の使用を一つずつ読みました。名詞はありません。
 - [Marcus Jastrow, *Dictionary of the Targumim, Talmud Babli, Yerushalmi and Midrashic Literature*](https://www.sefaria.org/Jastrow)、1903年、טְבִילָהの項。「浸すこと」、それから「身を沈めること」。
 - [七十人訳、*列王記下* 5:14](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=12&page=5)、ギリシア語の動詞について。そして[*Mishnah Yoma* 3:3](https://www.sefaria.org/Mishnah_Yoma.3.3)、神殿で仕える前に身を沈めることについて。
-- [*Encyclopaedia Judaica*、« Mikveh »、Jewish Virtual Libraryに再録](https://www.jewishvirtuallibrary.org/mikveh)、エルサレムで見つかった水槽について。多くは家の地下にありました。
+- [*Encyclopaedia Judaica*、「Mikveh」、Jewish Virtual Libraryに再録](https://www.jewishvirtuallibrary.org/mikveh)、エルサレムで見つかった水槽について。多くは家の地下にありました。
 - [ヨセフス『ユダヤ古代誌』18, 116-119](https://lexundria.com/j_aj/18.116-18.119/wst)、および*マルコ福音書* 1:4-5のギリシア語本文、Yōḥānān（ヨーʿハーナーン）が人々を水に沈めたことについて。
 - [コトバンク「禊」](https://kotobank.jp/word/%E7%A6%8A-138728)と[「洗礼」](https://kotobank.jp/word/%E6%B4%97%E7%A4%BC-89048)、国語辞典の項。
 

@@ -12,7 +12,7 @@
 
 ## Die Stadt der Göttin
 
-Efesos ist ein großer Hafen von [[Asia]], einer Provinz von [[Rome|Rōmē]], in der heutigen Türkei. Für eines ist es berühmt: den Tempel der Artemis, seiner Göttin. Er ist etwa 130 Meter lang. Seine 127 Säulen sind 18 Meter hoch. Man kommt von weit her, um ihn zu sehen. Man bringt auch sein Geld dorthin, denn dort ist es sicher.
+Efesos ist ein großer Hafen von [[Asia]], einer Provinz von [[Rome|Rōmē]], in der heutigen Türkei. Für eines ist es berühmt: den Tempel der [[Artemis|Artemis]], seiner Göttin. Er ist etwa 130 Meter lang. Seine 127 Säulen sind 18 Meter hoch. Man kommt von weit her, um ihn zu sehen. Man bringt auch sein Geld dorthin, denn dort ist es sicher.
 
 Viele Leute leben davon. Handwerker verkaufen den Besuchern kleine Tempel aus Silber.
 

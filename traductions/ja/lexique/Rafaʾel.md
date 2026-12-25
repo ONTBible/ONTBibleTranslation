@@ -31,7 +31,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は1回だけ現れます。そこでは*Řəfāʾél*（レ˘ファーエーㇽ゚）と読まれます。
 - [*The Book of Enoch*、R. H. Charles訳](https://en.wikisource.org/wiki/The_Book_of_Enoch_%28Charles%29/Chapter_10)、第9章、第10章、第20章。
-- [« The Book of Giants »、Michael Wise、Martin Abegg、Edward Cook訳、*The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm)、1996年。Ḥănōkh（ʿハ˘ノーッㇹ）の手紙は、Řāfāʾél（ラーファーエーㇽ゚）が来る日の滅びを告げています。
+- [「The Book of Giants」、Michael Wise、Martin Abegg、Edward Cook訳、*The Dead Sea Scrolls: A New Translation*](https://web.archive.org/web/20250327073316/https://www.gnosis.org/library/dss/dss_book_of_giants.htm)、1996年。Ḥănōkh（ʿハ˘ノーッㇹ）の手紙は、Řāfāʾél（ラーファーエーㇽ゚）が来る日の滅びを告げています。
 - [*トビト記* 3:16-17](https://www.biblegateway.com/passage/?search=Tobit%203%3A16-17&version=NRSVUE)、英訳NRSVue。
 
 ## Source

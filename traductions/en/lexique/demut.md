@@ -10,7 +10,7 @@
 
 ## What the word says
 
-King [[ʾAḥaz|ʾĀḥāz]] is in Damascus. He sees an altar there, he likes it, and he wants one just like it at home. So he sends the **kohén** of [[Yerushalayim|Yəřūshālayim]] “*the* dəmūth *of the altar and its plan*” (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Kings 16:10. By the time he comes home, the copy is standing.
+King [[ʾAḥaz|ʾĀḥāz]] is in [[Dammeseq|Damascus]]. He sees an altar there, he likes it, and he wants one just like it at home. So he sends the **kohén** of [[Yerushalayim|Yəřūshālayim]] “*the* dəmūth *of the altar and its plan*” (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Kings 16:10. By the time he comes home, the copy is standing.
 
 ==*Dəmūth* is likeness.== The word comes from *dāmāh*, to be like. It can name a model, a carved figure, or simply “something that looks like”.
 
@@ -40,7 +40,7 @@ The two words have traded places. ==What was given to the first passes on to the
 
 ## A question without an answer
 
-Isaiah turns the question around: “*To whom will you compare* **ʾÉl**, *and what* dəmūth *will you set beside him?*” (Isaiah 40:18). He does not wait for an answer.
+[[Yeshaʿyahu|Isaiah]] turns the question around: “*To whom will you compare* **ʾÉl**, *and what* dəmūth *will you set beside him?*” (Isaiah 40:18). He does not wait for an answer.
 
 ## How we know this
 

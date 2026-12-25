@@ -38,7 +38,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。彼女は*士師記* 16:4-20にだけ現れ、名はそこに6回書かれています。
-- [*Encyclopaedia Judaica*、「Delilah」の項](https://www.jewishvirtuallibrary.org/delilah)、Nahum Sarna：アラビア語による読み方とIshtarによる読み方の二つ、それに*Nombres Rabba* 9:24にあるラビたちの読み方。
+- [*Encyclopaedia Judaica*、「Delilah」の項](https://www.jewishvirtuallibrary.org/delilah)、Nahum Sarna：アラビア語による読み方とIshtarによる読み方の二つ、それに*民数記ラッバー* 9:24にあるラビたちの読み方。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、דללとדַּלָּהの項：低い、弱い。そして、垂れ下がるという意味のもう一つの語根があり、髪の語はそこから来ています。
 
 ## Source

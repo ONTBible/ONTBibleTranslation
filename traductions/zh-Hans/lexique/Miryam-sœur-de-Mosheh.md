@@ -67,7 +67,7 @@ ONT 不下定论。
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字见于十三节，其中十二节说的是她。
 - [“Miriam”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/miriam)：这个名字可能是“*礼物*”的意思；*民数记* 12:1 的阴性动词；传统里的故事。
 - [A. J. Maas，*The Name of Mary*，*Catholic Encyclopedia*](https://www.newadvent.org/cathen/15464a.htm)，1912 年：人们提出的各种解释，其中埃及语的那一种“*只是有可能*”。
-- [*Exode Rabbah* 26:1](https://www.sefaria.org/Shemot_Rabbah.26.1)，关于苦；还有[《巴比伦塔木德》，*Taanit* 9a](https://www.sefaria.org/Taanit.9a)，关于那口井。
+- [*出埃及记大注* 26:1](https://www.sefaria.org/Shemot_Rabbah.26.1)，关于苦；还有[《巴比伦塔木德》，*Taanit* 9a](https://www.sefaria.org/Taanit.9a)，关于那口井。
 - [约瑟夫斯，*Antiquités juives*](https://www.gutenberg.org/files/2848/2848-h/2848-h.htm)，II, 9, 4 和 III, 2, 4：河边的姐姐，以及她的丈夫 Ḥūř（户¯尔）。
 
 ## Source

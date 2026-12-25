@@ -74,8 +74,8 @@ Shāvuʿothの日、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャー�
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。*ヨエル書* 1章から3章、*ヨナ書* 3:9と4:2、*サムエル記上* 8:2-3。この名はそこに19回書かれています。日本語の聖書の中に*ヨエル書* 2:28-32と番号をつけるものがある箇所は、この写本では3章になっています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יואלの項。この名の別の説明と、この名を持つ人々の一覧もあります。
-- [« Joel », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joel)：年代は確かではなく、学者たちの意見は何世紀も離れています。この記事は、前6世紀の終わりか前5世紀の初めに傾いています。
-- [« Joel », *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Joel)、1911年：早い年代は、Yəhūdāh（イェ˘フーダー）の王Yōʾāsh（ヨーアーㇱ）の時代、前9世紀。遅い年代は、捕囚の後。
+- [「Joel」, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joel)：年代は確かではなく、学者たちの意見は何世紀も離れています。この記事は、前6世紀の終わりか前5世紀の初めに傾いています。
+- [「Joel」, *Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Joel)、1911年：早い年代は、Yəhūdāh（イェ˘フーダー）の王Yōʾāsh（ヨーアーㇱ）の時代、前9世紀。遅い年代は、捕囚の後。
 - *Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）の==ギリシア語本文==、[SBLの版](https://sblgnt.com/)、2010年。彼の名が挙がるただ一つの箇所*使徒言行録* 2:16-21と、*ローマ書* 10:13。
 
 ## Source

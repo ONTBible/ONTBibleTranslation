@@ -12,7 +12,7 @@
 
 (*Ḥiwwī* / הַחִוִּי) ist eines der Völker von [[Kenaʿan|Kənaʿan]]. ==Man kennt es nur aus der Bibel.== Kein anderer alter Text nennt es.
 
-Woher kommt dieser Name? Man hat an „Dorfbewohner“ gedacht, an Leute, die in Zeltlagern leben, an eine Schlangensippe. Nichts ist sicher. In *Genesis* 34:2 liest die griechische Übersetzung sogar ein anderes Volk, die Ḥoriter. Gelehrte haben daraus geschlossen, dass die beiden ein einziges waren.
+Woher kommt dieser Name? Man hat an „Dorfbewohner“ gedacht, an Leute, die in Zeltlagern leben, an eine Schlangensippe. Nichts ist sicher. In *Genesis* 34:2 liest die griechische Übersetzung sogar ein anderes Volk, die [[Ḥorim|Ḥoriter]]. Gelehrte haben daraus geschlossen, dass die beiden ein einziges waren.
 
 Der Text setzt sie nach [[Shekhem|Shəkhèm]], nach [[Givʿon|Givʿōn]] und weiter oben an den Fuß des [[Ḥermon|Ḥèřmōn]] (*Josua* 11:3).
 

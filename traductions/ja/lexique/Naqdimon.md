@@ -35,7 +35,7 @@
 
 - SBLGNT版（2010年）の==ギリシア語本文==：*Nikodēmos*（ニコデーモㇲ′）は5回現れ、すべて*ヨハネ福音書*です（3:1、3:4、3:9、7:50、19:39）。
 - [Thayer, *A Greek-English Lexicon of the New Testament*](https://biblehub.com/greek/3530.htm)、1889年、Νικόδημοςの項。名を作る二つの語と、ラビたちの書くנקדימוןという形について。
-- [« Nakdimon ben Guryon », *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nakdimon-ben-guryon)。この記事はタルムードの話をまとめています：雨と太陽（*Taʿanit* 19b）、本当の名Buni（*Taʿanit* 20a）。
+- [「Nakdimon ben Guryon」, *Encyclopaedia Judaica*](https://www.jewishvirtuallibrary.org/nakdimon-ben-guryon)。この記事はタルムードの話をまとめています：雨と太陽（*Taʿanit* 19b）、本当の名Buni（*Taʿanit* 20a）。
 - [Bāvèlのタルムード、*Gittin* 56a](https://www.come-and-hear.com/gittin/gittin_56.html)、Soncino版の翻訳：Naqdimon（ナʿㇰディモン）は囲まれた町の三人の金持ちの一人で、名は太陽によって説明されています。
 
 ## Formes

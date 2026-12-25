@@ -10,9 +10,9 @@
 
 ## Una palabra que no cambia nunca
 
-Piensa en nuestro «que»: *la casa que compré*, *los hombres que vinieron*. No cambia. [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] se le parece mucho: ==masculino, femenino, uno solo o varios, sigue igual.== Está escrita cerca de cinco mil veces.
+Piensa en nuestro «que»: *la casa que compré*, *los hombres que vinieron*. No cambia. *ʾĂshèř* se le parece mucho: ==masculino, femenino, uno solo o varios, sigue igual.== Está escrita cerca de cinco mil veces.
 
-Solo que nuestro «que» no llega a todo. A veces hay que decir *cuyo*, *donde*, *a quien*, *en la cual*. [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] llega.
+Solo que nuestro «que» no llega a todo. A veces hay que decir *cuyo*, *donde*, *a quien*, *en la cual*. *ʾĂshèř* llega.
 
 El hebreo tiene también una forma muy corta, *shè-*, pegada a la palabra siguiente. Se encuentra sobre todo en el *Eclesiastés*, el *Cantar de los Cantares* y algunos *Salmos*.
 
@@ -34,7 +34,7 @@ Con *kol*, «todo», forma *kol ʾăshèř*, «todo lo que». Hay más de cuatro
 
 ## Con una letra delante
 
-[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] se suelda a lo que lo precede. Con *kə-*, «como», da *ka-ʾăshèř*, «como» o «cuando»: «*cuando se acercó a* [[Mitsřayim]]» (Génesis 12:11).
+*ʾĂshèř* se suelda a lo que lo precede. Con *kə-*, «como», da *ka-ʾăshèř*, «como» o «cuando»: «*cuando se acercó a* [[Mitsřayim]]» (Génesis 12:11).
 
 Y en la zarza sostiene las dos mitades de una frase que nadie agota: *ʾèhyèh ʾăshèř ʾèhyèh* (Éxodo 3:14). «Yo soy el que soy», dicen muchas Biblias en español. «Seré el que seré», escribieron los de Ferrara. ==La palabra no elige por nosotros.==
 

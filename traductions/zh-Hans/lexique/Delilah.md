@@ -38,7 +38,7 @@
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。她只出现在 *士师记* 16:4-20，她的名字在那里写了六次。
-- [*Encyclopaedia Judaica*，见“Delilah”条](https://www.jewishvirtuallibrary.org/delilah)，Nahum Sarna 撰：从阿拉伯语和从伊什塔尔来的两种读法，以及拉比们的读法，见 *Nombres Rabba* 9:24。
+- [*Encyclopaedia Judaica*，见“Delilah”条](https://www.jewishvirtuallibrary.org/delilah)，Nahum Sarna 撰：从阿拉伯语和从伊什塔尔来的两种读法，以及拉比们的读法，见 *民数记大注* 9:24。
 - [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，见 דלל 条和 דַּלָּה 条：低下、衰弱；还有另一个词根，垂下，“头发”就从那里来。
 
 ## Source

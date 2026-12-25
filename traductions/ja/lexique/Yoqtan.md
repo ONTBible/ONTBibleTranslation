@@ -36,7 +36,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。十三人の息子と、この章のほかの家の人数。
-- [« Joktan »、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joktan)：名の起こりははっきりせず、息子たちの多くは、アラビアの部族や場所を思わせます。
+- [「Joktan」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joktan)：名の起こりははっきりせず、息子たちの多くは、アラビアの部族や場所を思わせます。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、220-221ページ：「住み着く」というアラビア語の動詞、先祖カフターン、確かに場所の分かる名。
 
 ## Source

@@ -12,7 +12,7 @@ Das Wort sieht fast aus wie „Demut“. Das ist Zufall: Mit Bescheidenheit hat 
 
 ## Was das Wort sagt
 
-Der König [[ʾAḥaz|ʾĀḥāz]] ist in Damaskus. Dort sieht er einen Altar, der ihm gefällt, und er will genau so einen. Also schickt er dem **kohén** von [[Yerushalayim|Yəřūshālayim]] „*die* dəmūth *des Altars und seinen Plan*“ (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2. Könige 16:10. Als er heimkommt, steht der Nachbau schon da.
+Der König [[ʾAḥaz|ʾĀḥāz]] ist in [[Dammeseq|Damaskus]]. Dort sieht er einen Altar, der ihm gefällt, und er will genau so einen. Also schickt er dem **kohén** von [[Yerushalayim|Yəřūshālayim]] „*die* dəmūth *des Altars und seinen Plan*“ (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2. Könige 16:10. Als er heimkommt, steht der Nachbau schon da.
 
 ==*Dəmūth* ist die Ähnlichkeit.== Das Wort kommt von *dāmāh*, ähnlich sein. Es kann ein Modell meinen, eine geformte Figur oder einfach „etwas, das so aussieht wie“.
 
@@ -44,7 +44,7 @@ Auch das Deutsche kennt diesen Blick: „Du bist das Ebenbild deiner Mutter.“ 
 
 ## Eine Frage ohne Antwort
 
-Jesaja fragt in die andere Richtung: „*Mit wem wollt ihr* **ʾÉl** *vergleichen, und welche* dəmūth *wollt ihr neben ihn stellen?*“ (Jesaja 40:18). Eine Antwort erwartet er nicht.
+[[Yeshaʿyahu|Jesaja]] fragt in die andere Richtung: „*Mit wem wollt ihr* **ʾÉl** *vergleichen, und welche* dəmūth *wollt ihr neben ihn stellen?*“ (Jesaja 40:18). Eine Antwort erwartet er nicht.
 
 ## Woher wir das wissen
 

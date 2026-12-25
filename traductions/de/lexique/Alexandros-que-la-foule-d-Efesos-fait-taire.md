@@ -15,7 +15,7 @@
 
 Das Theater von [[Efesos]] ist voll von Leuten, die auf [[Shaʾul-de-Tarsos|Shāʾūl]] wütend sind. Die [[Yehudah|Yəhūdīm]] der Stadt, die Leute aus dem Volk [[Yisraʾel|Yisřāʾél]], schieben Alexandros nach vorn. Er gibt ein Zeichen mit der Hand: Er will vor dem Volk eine Verteidigung vortragen (*Apostelgeschichte* 19:33).
 
-Da erkennt die Menge, dass er ein Yəhūdī ist. Eine einzige Stimme erhebt sich, fast zwei Stunden lang: „*Groß ist die Artemis der Epheser!*“ (*Apostelgeschichte* 19:34). Alexandros hat nichts sagen können. Man weiß nicht, was er erklären wollte.
+Da erkennt die Menge, dass er ein Yəhūdī ist. Eine einzige Stimme erhebt sich, fast zwei Stunden lang: „*Groß ist die [[Artemis|Artemis]] der Epheser!*“ (*Apostelgeschichte* 19:34). Alexandros hat nichts sagen können. Man weiß nicht, was er erklären wollte.
 
 ## Derselbe Name
 

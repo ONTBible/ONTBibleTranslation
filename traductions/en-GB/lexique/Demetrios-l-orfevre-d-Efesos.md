@@ -13,7 +13,7 @@
 
 ## A riot over small silver temples
 
-Dēmētrios works in silver. He makes small temples of Artemis, the goddess of [[Efesos]], and gives many craftsmen their living. Now, [[Shaʾul-de-Tarsos|Shāʾūl]] keeps saying that “*they are not **ʾĕlohīm**, those that are made by human hands*” (*Acts of the Apostles* 19:26).
+Dēmētrios works in silver. He makes small temples of [[Artemis|Artemis]], the goddess of [[Efesos]], and gives many craftsmen their living. Now, [[Shaʾul-de-Tarsos|Shāʾūl]] keeps saying that “*they are not **ʾĕlohīm**, those that are made by human hands*” (*Acts of the Apostles* 19:26).
 
 Dēmētrios gathers the people of the trade. He speaks first of their livelihood, then of the honour of the goddess. The crowd runs to the theatre and shouts for two hours. The city clerk sends them home: if Dēmētrios has a complaint, there are courts (*Acts of the Apostles* 19:38).
 

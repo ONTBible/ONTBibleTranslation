@@ -44,7 +44,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。名の二つの形は、この名を持つ人々の全体で49回、この王については20回現れます。*Yəhōřām*（イェ˘ホーラーㇺ）が15回、*Yōřām*（ヨーラーㇺ）が5回です。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְהוֹרָםの項：「**YHWH**は高い」。
-- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram)、第2版、2007年、もう一人のYōřām（ヨーラーㇺ）についての« Jehoram »の項：二人の治世の年代は節によって食い違っており、この王は初め父とともに治めたのだろうと考えられています。
+- [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jehoram)、第2版、2007年、もう一人のYōřām（ヨーラーㇺ）についての「Jehoram」の項：二人の治世の年代は節によって食い違っており、この王は初め父とともに治めたのだろうと考えられています。
 
 ## Formes
 

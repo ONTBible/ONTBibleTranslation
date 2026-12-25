@@ -26,10 +26,10 @@ And whoever has received some is expected to give some back. [[Raḥav|Řāḥā
 
 You have probably read this word without knowing it. In the King James Version, [[Dawid|Dāwid]] shows “kindness”, [[Lot|Lōt]] is shown “mercy”, and elsewhere it is “lovingkindness”. The translators of 1611 say in their preface that they varied their words on purpose. So nothing on the page tells you that it is ==the same word every time==.
 
-- ==“Kindness”== is close, but you can be kind to a stranger on the bus and never see him again. [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]] ==lasts==.
+- ==“Kindness”== is close, but you can be kind to a stranger on the bus and never see him again. **Ḥèsèd** ==lasts==.
 - ==“Mercy”== makes us think of someone with power who chooses not to use it. But ḥèsèd also goes from one poor widow to another.
-- ==“Grace”== suggests a present that nothing called for. [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]] ==answers a bond==.
-- ==“Loyalty”== has the bond, and it can be cold. [[Ḥesed-pere-de-Ben-Ḥesed|Ḥèsèd]] sets a place for you at the table.
+- ==“Grace”== suggests a present that nothing called for. **Ḥèsèd** ==answers a bond==.
+- ==“Loyalty”== has the bond, and it can be cold. **Ḥèsèd** sets a place for you at the table.
 
 In 1535, Miles Coverdale put two words side by side in his psalms, “louynge kyndnesse”, loving kindness. ==One would not do alone.==
 

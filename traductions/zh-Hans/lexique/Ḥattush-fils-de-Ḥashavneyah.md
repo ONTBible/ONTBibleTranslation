@@ -15,7 +15,7 @@
 
 ## 没有地址的一段
 
-Néhémie 这卷书沿着 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙，一段一段地讲，写出每一段是谁修的。旁边的 [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]（耶达¯雅¯°）在自己房子对面干活。至于 Ḥattūsh（海特图¯什），这一节只写了他父亲的名字 [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（海˘沙弗讷雅¯°；*尼希米记* 3:10）。所以他住在哪里，我们不知道。后来签誓约的 **kohănīm**（科哈˘尼¯姆）当中，也有一个 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什；*尼希米记* 10:5 (10:4)）。没有什么说明那就是他。
+*尼希米记*这卷书沿着 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的城墙，一段一段地讲，写出每一段是谁修的。旁边的 [[Yedayah-fils-de-Ḥarumaf|Yədāyāh]]（耶达¯雅¯°）在自己房子对面干活。至于 Ḥattūsh（海特图¯什），这一节只写了他父亲的名字 [[Ḥashavneyah-pere-de-Ḥattush|Ḥăshavnəyāh]]（海˘沙弗讷雅¯°；*尼希米记* 3:10）。所以他住在哪里，我们不知道。后来签誓约的 **kohănīm**（科哈˘尼¯姆）当中，也有一个 [[Ḥattush-kohen-chef-de-famille|Ḥattūsh]]（海特图¯什；*尼希米记* 10:5 (10:4)）。没有什么说明那就是他。
 
 ## 另见
 

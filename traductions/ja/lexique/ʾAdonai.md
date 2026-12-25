@@ -52,7 +52,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。445例を一つずつ数えました。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אָדוֹןの項。この形を、位の高さを表す複数形に「わたしの」がついたもの、終わりの母音を、マソラ学者たちがつけた区別、と説明しています。
-- [George Foot Moore, « Jehovah »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jehovah)、*Encyclopædia Britannica*、1911年。四文字の名の下に置かれた**ʾĂdonāy**（ア˘ドナーィ）の母音と、「エホバ」という形の歴史について。
+- [George Foot Moore, 「Jehovah」](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jehovah)、*Encyclopædia Britannica*、1911年。四文字の名の下に置かれた**ʾĂdonāy**（ア˘ドナーィ）の母音と、「エホバ」という形の歴史について。
 - [*Mishnah Sotah* 7:6](https://www.sefaria.org/Mishnah_Sotah.7.6)。神殿の中と外での祝福について。[ヨセフス『*ユダヤ古代誌*』2, 276](https://lexundria.com/j_aj/2.276/wst)。これ以上は語れない、という一文について。
 - [「諱」の項](https://kotobank.jp/word/%E8%AB%B1-435964)、日本大百科全書（大藤時彦）ほか、Kotobank。身分の高い人の名を避ける習わしについて。
 

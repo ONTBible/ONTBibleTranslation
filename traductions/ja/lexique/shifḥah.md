@@ -45,7 +45,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。**shifḥāh**（シㇷʿハー）は63回、*ʾāmāh*は56回現れます。二つのことばは、*創世記* 30:3-4で同じ女を、*創世記* 16章と21:10で[[Hagar|Hāgāř]]（ハーガーㇽ）を指しています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שִׁפְחָהの項。*ʾāmāh*と同じ意味の語と見て、しばしば女主人に属すること、いちばん低い身分のこともあることを記しています。
-- [*Lexham Bible Dictionary*, « Adoption »](https://biblia.com/books/lbd/offset/450431)、2016年。ヌジの粘土板をスパイザーの訳で引いています。妻が子を産まなければ、夫のために別の女を迎える、という内容です。粘土板は傷んでいて、読みには不確かなところがある、と断っています。
+- [*Lexham Bible Dictionary*, 「Adoption」](https://biblia.com/books/lbd/offset/450431)、2016年。ヌジの粘土板をスパイザーの訳で引いています。妻が子を産まなければ、夫のために別の女を迎える、という内容です。粘土板は傷んでいて、読みには不確かなところがある、と断っています。
 - [*The Code of Hammurabi*、Robert Francis Harperの訳](https://en.wikisource.org/wiki/The_Code_of_Hammurabi_%28Harper_translation%29)、1904年、144条から147条。
 - [コトバンク「軽んじる」](https://kotobank.jp/word/%E8%BB%BD%E3%82%93%E3%81%98%E3%82%8B-468506)、国語辞典の項。
 

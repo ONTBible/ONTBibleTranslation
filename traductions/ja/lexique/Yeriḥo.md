@@ -50,7 +50,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。挙げた節をすべて読みました。この名は五十七回現れます。
 - [「Jericho」、*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jericho)、1911年、第15巻。挙げられている二つの意味、「香り高い」と「月の町」について。
 - [ヨセフス『*ユダヤ戦記*』](https://www.gutenberg.org/ebooks/2850)、William Whiston訳、第4巻第8章3節。泉、なつめやし、香油について。
-- [PBS NewsHour, « UNESCO adds ruins near ancient Jericho to list of World Heritage Sites »](https://www.pbs.org/newshour/world/unesco-adds-ruins-near-ancient-jericho-to-list-of-world-heritage-sites-in-palestine)、2023年。テル・エッ・スルタンの古さについて。紀元前九千年紀の跡です。
+- [PBS NewsHour, 「UNESCO adds ruins near ancient Jericho to list of World Heritage Sites」](https://www.pbs.org/newshour/world/unesco-adds-ruins-near-ancient-jericho-to-list-of-world-heritage-sites-in-palestine)、2023年。テル・エッ・スルタンの古さについて。紀元前九千年紀の跡です。
 
 ## Source
 

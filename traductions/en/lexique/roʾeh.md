@@ -26,7 +26,7 @@ English Bibles call him “the seer”. Today that word may bring to mind a fort
 
 Take the English word apart, and it becomes useful again: *see-er*, one who sees. Hebrew is built the same way.
 
-[[ha-Roʾeh|Řoʾèh]] is a participle, a verb caught in the middle of happening: “seeing”, from “to see”. Hebrew did not invent a special noun for this charge. It says ==“the one who sees”==, with the article in front: *hā-řoʾèh*. ==What he does has become what he is called.==
+**Řoʾèh** is a participle, a verb caught in the middle of happening: “seeing”, from “to see”. Hebrew did not invent a special noun for this charge. It says ==“the one who sees”==, with the article in front: *hā-řoʾèh*. ==What he does has become what he is called.==
 
 The two words part ways in how they sound. “Seer” is rare in English, and a little mysterious. In that town, *řoʾèh* was the plain verb that people used all day long for their own eyes.
 

@@ -32,7 +32,7 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, לפי ספירה: השם מופיע בו שש פעמים, פעמיים לאיש, ב*בראשית* 14, וארבע לנחל.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך אֶשְׁכֹּל: האשכול, בעל הברית, הנחל.
 - [ג'ון סקינר, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft), 1910, עמ' 265: הרעיון ששלושת בעלי הברית הם המקור לשמות המקומות.
-- [המגילה החיצונית לבראשית, *L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), מגילה ארמית מקומראן, בתרגומו האנגלי של ג'ון ק' ריבס, טור 21: שלושת האחים האמורים, שנקראים "*ידידיי*".
+- [המגילה החיצונית לבראשית](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/), מגילה ארמית מקומראן, בתרגומו האנגלי של ג'ון ק' ריבס, טור 21: שלושת האחים האמורים, שנקראים "*ידידיי*".
 
 ## Source
 

@@ -35,7 +35,7 @@
 - [James K. Hoffmeier，“Abraham's Battle with the Mesopotamian Kings”，*HIPHIL Novum*，9/2](https://tidsskrift.dk/hiphilnovum/article/download/152114/194730/335788)，2024 年，第 24 页：和 *Tudhaliya* 的比对，以及叫这个名字的四个赫梯王。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)，1910 年，第 258 至 259 页：*gōyim*（戈¯易姆）背后是古提人的假设。
 - [*Bereshit Rabbah*，42](https://www.sefaria.org/Bereshit_Rabbah.42.5)，第 4 段：给自己立王的那些人，这王就叫 Tidʿāl（提德亚¯勒）。
-- [*L'Apocryphe de la Genèse*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/)，库姆兰的一份阿拉米文书卷，John C. Reeves 英译，第 21 栏：Gōyim（戈¯易姆）的王 Tidʿāl（提德亚¯勒），“*在两条河之间*”。
+- [*《创世记》外传*](http://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/)，库姆兰的一份阿拉米文书卷，John C. Reeves 英译，第 21 栏：Gōyim（戈¯易姆）的王 Tidʿāl（提德亚¯勒），“*在两条河之间*”。
 
 ## Source
 

@@ -37,8 +37,8 @@
 ## どうして分かるのか
 
 - レニングラード写本の==ヘブライ語本文==を数えたもの。この名は七回現れます。王について*創世記*に二回、護衛の長について*ダニエル書*に五回です。
-- [James K. Hoffmeier, « Abraham's Battle with the Mesopotamian Kings », *HIPHIL Novum*, 9/2](https://tidsskrift.dk/hiphilnovum/article/download/152114/194730/335788)、2024年、24ページ。マリとヌジの*Arriwuk*という名と、これらの王の誰一人として特定されていないことについて。
-- [*Encyclopaedia Judaica*, « Arioch »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/arioch)。この名を持つ人々と、マリの王に従っていた*Arriwuk*との類似について。
+- [James K. Hoffmeier, 「Abraham's Battle with the Mesopotamian Kings」, *HIPHIL Novum*, 9/2](https://tidsskrift.dk/hiphilnovum/article/download/152114/194730/335788)、2024年、24ページ。マリとヌジの*Arriwuk*という名と、これらの王の誰一人として特定されていないことについて。
+- [*Encyclopaedia Judaica*, 「Arioch」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/arioch)。この名を持つ人々と、マリの王に従っていた*Arriwuk*との類似について。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)、1910年、257-259ページ。彼をラルサの王エリ・アクとした古い説と、それが疑われている理由について。
 
 ## Source

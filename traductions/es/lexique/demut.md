@@ -10,7 +10,7 @@
 
 ## El altar de Damasco
 
-El rey [[ʾAḥaz|ʾĀḥāz]] está en Damasco. Ve un altar que le gusta y quiere uno igual. Le manda al **kohén** de [[Yerushalayim|Yəřūshālayim]] «*la* dəmūth *del altar y su plano*» (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Reyes 16:10. Cuando vuelve a casa, la copia está lista.
+El rey [[ʾAḥaz|ʾĀḥāz]] está en [[Dammeseq|Damasco]]. Ve un altar que le gusta y quiere uno igual. Le manda al **kohén** de [[Yerushalayim|Yəřūshālayim]] «*la* dəmūth *del altar y su plano*» (*ʾèth dəmūth ha-mizbéaḥ* / אֶת דְּמוּת הַמִּזְבֵּחַ), 2 Reyes 16:10. Cuando vuelve a casa, la copia está lista.
 
 ==*Dəmūth* es el parecido.== La palabra viene de *dāmāh*, parecerse. Puede nombrar un modelo, una figura esculpida, o simplemente «algo que se parece a».
 
@@ -42,7 +42,7 @@ Es el que cualquiera descubre delante de un niño: *salió al padre*. Unas veces
 
 ## Una pregunta sin respuesta
 
-Isaías hace la pregunta al revés: «*¿Con quién compararán a* **ʾÉl**, *y qué* dəmūth *pondrán a su lado?*» (Isaías 40:18). No espera respuesta.
+[[Yeshaʿyahu|Isaías]] hace la pregunta al revés: «*¿Con quién compararán a* **ʾÉl**, *y qué* dəmūth *pondrán a su lado?*» (Isaías 40:18). No espera respuesta.
 
 ## Cómo lo sabemos
 

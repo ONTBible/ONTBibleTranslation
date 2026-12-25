@@ -37,8 +37,8 @@
 
 ## どうして分かるのか
 
-- [A. L. A. Hogeterp, « The End of the World of Giants », *ARYS*, 10](https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332)、2012年、147-162ページ。断片を一つずつたどっています。二人の兄弟（4Q203、4Q530、4Q531、6Q8）、二つの夢（4Q530）、洗われる板（2Q26）。
-- [Jeffrey M. Bradshaw, Matthew L. Bowen et Ryan Dahle, « Where Did the Names Mahaway and Mahujah Come From? », *Interpreter*, 40](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/bradshaw/2020-11-04/jeffrey_m._bradshaw_i_40_where_did_the_names_mahaway_and_mahujah_come_from_part_2_of_2_2020.pdf)、2020年、181-242ページ。この名についてのJózef Milik（*The Books of Enoch*、1976年）とGeorge Nickelsburgの意見を引き、二人の兄弟がShemiḥazah（シェミʿハザㇵ′）の息子であることも述べています。
+- [A. L. A. Hogeterp, 「The End of the World of Giants」, *ARYS*, 10](https://e-revistas.uc3m.es/index.php/ARYS/article/download/4849/3332)、2012年、147-162ページ。断片を一つずつたどっています。二人の兄弟（4Q203、4Q530、4Q531、6Q8）、二つの夢（4Q530）、洗われる板（2Q26）。
+- [Jeffrey M. Bradshaw, Matthew L. Bowen et Ryan Dahle, 「Where Did the Names Mahaway and Mahujah Come From?」, *Interpreter*, 40](https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/bradshaw/2020-11-04/jeffrey_m._bradshaw_i_40_where_did_the_names_mahaway_and_mahujah_come_from_part_2_of_2_2020.pdf)、2020年、181-242ページ。この名についてのJózef Milik（*The Books of Enoch*、1976年）とGeorge Nickelsburgの意見を引き、二人の兄弟がShemiḥazah（シェミʿハザㇵ′）の息子であることも述べています。
 
 ## Source
 

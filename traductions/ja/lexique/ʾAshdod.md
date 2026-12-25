@@ -28,7 +28,7 @@
 
 捕囚から帰った後、[[Neḥemyah-fils-de-Ḥakhalyah|Nəḥèmyāh]]（ネ˘ʿヘㇺヤー）は、ʾAshdōd（アㇱドーㇳ゙）の女と結婚した[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の男たちに出会います。「*その子らの半分はʾashdōdīthを話し、yəhūdīth（イェ˘フーディーㇲ゚）を話すことを知らなかった*」（*ネヘミヤ記* 13:23-24）。「知る」と訳した動詞は**nākhař**（ナーッハㇽ）、==ものを内か外かに分ける==動詞です。町は、子どもたちの口を通って、家々の中に入っていました。
 
-*Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）では、フィリポスが、[[ʿAzzāh]]（ʿアッザー）への道で宦官と別れた後、「*Azōtosにいた*」とあります。そして海岸に沿って、町から町へと良い知らせを告げました（*使徒言行録* 8:40）。
+*Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）では、[[Filippos-un-des-Sept|フィリポス]]が、[[ʿAzzāh]]（ʿアッザー）への道で宦官と別れた後、「*Azōtosにいた*」とあります。そして海岸に沿って、町から町へと良い知らせを告げました（*使徒言行録* 8:40）。
 
 ## あわせて読む
 
@@ -38,7 +38,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。町の名は十七回現れます。
 - [Daniel David Luckenbill, *Ancient Records of Assyria and Babylonia*, tome II](https://archive.org/details/ancient_records_assyria2)、1927年、30節と62節：Sařgōn（サㇽゴーン）の記録、アッシリア語からの訳。
-- [*Encyclopaedia Judaica*, « Ashdod »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ashdod)の項：町の場所、ウガリトの粘土板、戦いの年代。
+- [*Encyclopaedia Judaica*, 「Ashdod」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ashdod)の項：町の場所、ウガリトの粘土板、戦いの年代。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אַשְׁדּוֹדの項：アッシリア語の名*Asdudu*と、*shādad*との古くからの結びつけ。
 
 ## Source

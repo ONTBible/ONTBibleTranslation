@@ -13,7 +13,7 @@
 
 ## Un motín por unos templecitos de plata
 
-Dēmētrios trabaja la plata. Fabrica pequeños templos de Ártemis, la diosa de [[Efesos]], y da de vivir a muchos artesanos. Ahora bien, [[Shaʾul-de-Tarsos|Shāʾūl]] repite que «*no son **ʾĕlohīm** los que están hechos por mano de hombre*» (*Hechos de los Apóstoles* 19:26).
+Dēmētrios trabaja la plata. Fabrica pequeños templos de [[Artemis|Ártemis]], la diosa de [[Efesos]], y da de vivir a muchos artesanos. Ahora bien, [[Shaʾul-de-Tarsos|Shāʾūl]] repite que «*no son **ʾĕlohīm** los que están hechos por mano de hombre*» (*Hechos de los Apóstoles* 19:26).
 
 Dēmētrios reúne al gremio. Habla primero del sustento, y luego del honor de la diosa. La multitud corre al teatro y grita durante dos horas. El secretario de la ciudad la manda de vuelta a casa: si Dēmētrios tiene una queja, hay tribunales (*Hechos de los Apóstoles* 19:38).
 

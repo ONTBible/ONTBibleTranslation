@@ -35,7 +35,7 @@ Nāḥōř（ナーʿホーㇽ）が生まれたとき、[[Serug|Səřūg]]（�
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は、二人の分を合わせて18回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נחרとנָחוֹרの項：馬の鼻息と、名とのはっきりしないつながり。
-- [« Nahor », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahor)：二人の人、*創世記* 31章の誓い、*Naḫur*の町。
+- [「Nahor」, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahor)：二人の人、*創世記* 31章の誓い、*Naḫur*の町。
 
 ## Source
 

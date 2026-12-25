@@ -50,7 +50,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。*列王記下* 1:17、3章、8章、9章、*歴代誌下* 22:5-7。名の二つの形を、一人ずつ数えました。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְהוֹרָםの項：「**YHWH**は高い」。
-- [« Tel Dan stele »、英語版*Wikipedia*](https://en.wikipedia.org/wiki/Tel_Dan_stele)：発見、訳、そして補われた部分。その補いに異を唱える学者もいます。
+- [「Tel Dan stele」、英語版*Wikipedia*](https://en.wikipedia.org/wiki/Tel_Dan_stele)：発見、訳、そして補われた部分。その補いに異を唱える学者もいます。
 
 ## Source
 

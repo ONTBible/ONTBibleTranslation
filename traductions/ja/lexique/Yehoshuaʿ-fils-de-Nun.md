@@ -65,7 +65,7 @@ Yəhōshuaʿ（イェ˘ホーシュァʿ）は、このしぐさの残り半分�
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は、名を持つ人みなを合わせて218回書かれています。*申命記* 3:21と*士師記* 2:7では、文字*waw*が一つ多くなっています。名が変えられるのは*民数記* 13:16です。
-- [James K. Aitken et Graham I. Davies, « ישׁע, to save, help », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/)、2016年、2023年更新。「広い」によって説明してきた歴史を語り、なぜ異論があるのかを述べ、もう一つの語根、古い人名の語根を紹介しています。
+- [James K. Aitken et Graham I. Davies, 「ישׁע, to save, help」, *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/)、2016年、2023年更新。「広い」によって説明してきた歴史を語り、なぜ異論があるのかを述べ、もう一つの語根、古い人名の語根を紹介しています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、221ページ。「**YHWH**は救い出し」と「**YHWH**は豊かさ」という、ありうる二つの意味を挙げています。そして、いずれにしてもこの名は「救い出す」という動詞から来たものとして聞かれた、と言い添えています。
 - [*Bereshit Rabbah*, 47, 1](https://www.sefaria.org/Bereshit_Rabbah.47.1)、昔の教師たちが創世記について語ったことを集めた大きな書。[[Sarai|Sāřay]]（サーラィ）から取られた文字の物語は、ここにあります。
 

@@ -44,7 +44,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。形容詞*tāhōř*（ターホーㇽ）は93回、*tāméʾ*は88回現れます。「*tāhōř*（ターホーㇽ）な金」は27回出てきます。
-- [« Purity and Impurity, Ritual », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/purity-and-impurity-ritual)。過ちではない儀礼上のけがれと、道徳上のけがれとを分けています。そして、この仕組みは衛生をめざすものではないと記しています。
+- [「Purity and Impurity, Ritual」, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/purity-and-impurity-ritual)。過ちではない儀礼上のけがれと、道徳上のけがれとを分けています。そして、この仕組みは衛生をめざすものではないと記しています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、טָהוֹרとטָמֵאの項。儀礼の意味で清い、金については混じりけのない、そして心の清い。
 - [コトバンク「穢れ」](https://kotobank.jp/word/%E7%A9%A2%E3%82%8C-59292)、百科事典の項。お産や死などによる状態で、決まった日数が過ぎると終わります。[「清い」](https://kotobank.jp/word/%E6%B8%85%E3%81%84-477553)は国語辞典の項。
 

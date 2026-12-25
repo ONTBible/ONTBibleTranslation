@@ -40,7 +40,7 @@
 
 - レニングラード写本の==ヘブライ語本文==で数えました。この名は、*創世記*から*歴代誌*まで13回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、קַיִןの項：槍、そして「*鍛冶屋の部族？*」。疑問符がついています。
-- [*Encyclopaedia Judaica*、« Kenite »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kenite)：金属、アラビア語の語、南にある彼らの地。
+- [*Encyclopaedia Judaica*、「Kenite」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kenite)：金属、アラビア語の語、南にある彼らの地。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)、1910年、113ページと284ページ：反対の意見。遊牧の羊飼いで、鍛冶屋だったという証拠はないとしています。
 
 ## Source

@@ -34,7 +34,7 @@ With *kol*, “all”, it forms *kol ʾăshèř*, “all that”. There are more
 
 ## With a small letter in front
 
-[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] fuses with what comes before it. With *kə-*, “like”, it gives *ka-ʾăshèř*, and here English has a perfect match: *as*. It compares (“do as I do”), and it also tells the time: “*as he came near* [[Mitsřayim]]” (Genesis 12:11).
+*ʾĂshèř* fuses with what comes before it. With *kə-*, “like”, it gives *ka-ʾăshèř*, and here English has a perfect match: *as*. It compares (“do as I do”), and it also tells the time: “*as he came near* [[Mitsřayim]]” (Genesis 12:11).
 
 At the bush, *ʾăshèř* holds together the two halves of a sentence no one can exhaust: *ʾèhyèh ʾăshèř ʾèhyèh* (Exodus 3:14). The King James Version keeps the plain little hook: “I am that I am”. Many later versions write “I am who I am”. It can also be “I will be what I will be”. *That*, *who*, *what*: English has to pick, and ==the Hebrew word does not choose for us==.
 

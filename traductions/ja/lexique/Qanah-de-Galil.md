@@ -38,8 +38,8 @@
 ## どうして分かるのか
 
 - *Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）の==ギリシア語本文==、[SBL版](https://sblgnt.com/)、2010年、およびRobinsonとPierpontのビザンティン本文で読みました。この村の名を挙げるのは*ヨハネ福音書*だけです：2:1-11、4:46-54、21:2。
-- [Robin Ngo, « Jewish Purification: Stone Vessel Workshop Discovered in Galilee »](https://www.biblicalarchaeology.org/daily/news/jewish-purification-stone-vessel-workshop-galilee/)、*Bible History Daily*、2024年。Nātsəřath（ナーツェ˘ラㇲ゚）の近くの、石の器を作る石切り場の発掘を紹介し、なぜ土器より石が好まれたのかを説明しています。
-- [« Khirbet Qana »](https://en.wikipedia.org/wiki/Khirbet_Qana)、英語版の百科事典*Wikipedia*。二つの場所の歴史について。いまでは、ほとんどの研究者がこの丘のほうに傾いています。
+- [Robin Ngo, 「Jewish Purification: Stone Vessel Workshop Discovered in Galilee」](https://www.biblicalarchaeology.org/daily/news/jewish-purification-stone-vessel-workshop-galilee/)、*Bible History Daily*、2024年。Nātsəřath（ナーツェ˘ラㇲ゚）の近くの、石の器を作る石切り場の発掘を紹介し、なぜ土器より石が好まれたのかを説明しています。
+- [「Khirbet Qana」](https://en.wikipedia.org/wiki/Khirbet_Qana)、英語版の百科事典*Wikipedia*。二つの場所の歴史について。いまでは、ほとんどの研究者がこの丘のほうに傾いています。
 - [*Mishnah*, *Oholot* 5:5](https://www.sefaria.org/Mishnah_Oholot.5.5)と[*Beitsah* 2:3](https://www.sefaria.org/Mishnah_Beitzah.2.3)。200年頃に書きとめられた、師たちの決まりです。そこでは石の器が、けがれを受けないものに数えられています。
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。燭台については*出エジプト記* 25:31-32、ほかのQānāh（ʿカーナー）については*ヨシュア記* 16:8、17:9、19:28。
 

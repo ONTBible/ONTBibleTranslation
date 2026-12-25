@@ -12,7 +12,7 @@
 
 ## La ciudad de la diosa
 
-Efesos es un gran puerto de [[Asia]], una provincia de [[Rome|Rōmē]], en la Turquía de hoy. Es conocida por una cosa: el templo de Artemisa, su diosa. Mide unos 130 metros de largo. Sus 127 columnas suben hasta los 18 metros. La gente viene de lejos para verlo. También deposita allí su dinero, porque el lugar es seguro.
+Efesos es un gran puerto de [[Asia]], una provincia de [[Rome|Rōmē]], en la Turquía de hoy. Es conocida por una cosa: el templo de [[Artemis|Artemisa]], su diosa. Mide unos 130 metros de largo. Sus 127 columnas suben hasta los 18 metros. La gente viene de lejos para verlo. También deposita allí su dinero, porque el lugar es seguro.
 
 Mucha gente vive de eso. Unos artesanos venden a los visitantes pequeños templos de plata.
 

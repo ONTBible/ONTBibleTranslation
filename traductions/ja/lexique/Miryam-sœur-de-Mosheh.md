@@ -67,7 +67,7 @@ ONTはどちらとも決めません。
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は13の節に現れ、そのうち12が彼女のことです。
 - [「Miriam」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/miriam)：この名は「*贈り物*」という意味かもしれないこと、*民数記* 12:1の女性形の動詞、伝承の物語。
 - [A. J. Maas, *The Name of Mary*, *Catholic Encyclopedia*](https://www.newadvent.org/cathen/15464a.htm)、1912年：出されているさまざまな説明。その一つがエジプト語の説明で、「*可能性があるだけ*」とされています。
-- 苦さについては[*Exode Rabbah* 26:1](https://www.sefaria.org/Shemot_Rabbah.26.1)、井戸については[バビロニア・タルムード、*Taanit* 9a](https://www.sefaria.org/Taanit.9a)。
+- 苦さについては[*出エジプト記ラッバー* 26:1](https://www.sefaria.org/Shemot_Rabbah.26.1)、井戸については[バビロニア・タルムード、*Taanit* 9a](https://www.sefaria.org/Taanit.9a)。
 - [ヨセフス、*Antiquités juives*](https://www.gutenberg.org/files/2848/2848-h/2848-h.htm)、II, 9, 4とIII, 2, 4：川のほとりの姉妹と、夫のḤūř（ʿフーㇽ）。
 
 ## Source

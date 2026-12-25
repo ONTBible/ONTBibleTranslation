@@ -49,7 +49,7 @@
 - *Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)：村の名は*Nazaret*、*Nazareth*、*Nazara*、人のほうは*Nazōraios*。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נֵצֶרの項：「若枝、新芽」、*イザヤ書* 11:1。
 - [ヨセフス『*自伝*』](https://www.gutenberg.org/ebooks/2846)、William Whistonによる英訳：Gālīl（ガーリ゚ーㇽ゚）に二百四十の町と村を数えています。Nātsəřath（ナーツェ˘ラㇲ゚）の名は、ここにも、『*ユダヤ戦記*』にも、『*古代誌*』にもありません。
-- [« Nazareth », *Wikipedia*](https://en.wikipedia.org/wiki/Nazareth)、Michael Avi-Yonah, *Israel Exploration Journal*, 12, 1962, p. 137-139による：300年頃のカイサリアの碑文。נצרתと、*tsadé*で書いています。
+- [「Nazareth」, *Wikipedia*](https://en.wikipedia.org/wiki/Nazareth)、Michael Avi-Yonah, *Israel Exploration Journal*, 12, 1962, p. 137-139による：300年頃のカイサリアの碑文。נצרתと、*tsadé*で書いています。
 
 ## Formes
 

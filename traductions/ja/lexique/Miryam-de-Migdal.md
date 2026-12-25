@@ -57,7 +57,7 @@
 
 - *Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）の==ギリシア語本文==。[SBL版](https://sblgnt.com/)（2010年）と、RobinsonとPierpontのビザンティン型本文で読みました。*ルカ福音書* 8:1-3、*マルコ福音書* 15:40-47と16:9、*マタイ福音書* 27:56-61と28:1-10、*ヨハネ福音書* 20:1-18。*ヨハネ福音書* 20:16では、二つの版の名の形が違います。
 - [大グレゴリウス『*福音書講話*』33](https://www.roger-pearse.com/weblog/2020/10/12/a-homily-of-gregory-the-great-and-mary-magdalene/)、591年頃にローマで語られたもの、翻訳。*ルカ福音書*の罪の女、*ヨハネ福音書* 11章のMiřyām（ミㇽヤーㇺ）、七つの悪霊が出て行った女は一人の同じ女だと言い、七つの悪霊を「すべての悪徳」と読んでいます。
-- [Luuk van de Weghe, « Name Recall in the Synoptic Gospels », *New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader)、2023年。Tal Ilanのユダヤ人名の目録によれば、名が残っている女の四人に一人以上が、Miřyām（ミㇽヤーㇺ）かSaloméのどちらかの名を持っています。
+- [Luuk van de Weghe, 「Name Recall in the Synoptic Gospels」, *New Testament Studies* 69](https://www.cambridge.org/core/product/9507AEED21DACD1E1AC096B5321699C5/core-reader)、2023年。Tal Ilanのユダヤ人名の目録によれば、名が残っている女の四人に一人以上が、Miřyām（ミㇽヤーㇺ）かSaloméのどちらかの名を持っています。
 
 ## Source
 

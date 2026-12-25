@@ -12,7 +12,7 @@
 
 ## The city of the goddess
 
-Efesos is a great port of [[Asia]], a province of [[Rome|Rōmē]], in present-day Turkey. It is known for one thing: the temple of Artemis, its goddess. It is about 130 metres long. Its 127 columns rise to 18 metres. People come from far away to see it. They also leave their money there, because the place is safe.
+Efesos is a great port of [[Asia]], a province of [[Rome|Rōmē]], in present-day Turkey. It is known for one thing: the temple of [[Artemis|Artemis]], its goddess. It is about 130 metres long. Its 127 columns rise to 18 metres. People come from far away to see it. They also leave their money there, because the place is safe.
 
 Many people make their living from it. Craftsmen sell small silver temples to the visitors.
 

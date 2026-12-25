@@ -38,7 +38,7 @@
 ## どうして分かるのか
 
 - レニングラード写本の==ヘブライ語本文==で数えました。この名は*創世記*から*ハバクク書*までに11回現れ、[[ʾÉl Pāʾřān]]（エーㇽ゚・パーʾラーン）の中にもう1回あります。
-- [*Encyclopaedia Judaica*, « Paran »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/paran)：節を一つずつたどって見いだした荒れ野の境と、確かでないまま残ること。
+- [*Encyclopaedia Judaica*, 「Paran」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/paran)：節を一つずつたどって見いだした荒れ野の境と、確かでないまま残ること。
 - [カイサリアのエウセビオスとヒエロニムス、*Onomasticon*](https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm)、4世紀、英訳、*Pharan*の項：イシュマエルが住んだ荒れ野、アイラから歩いて三日。
 - [*申命記*についての*Sifré*、343](https://www.sefaria.org/Sifrei_Devarim.343.6)、昔の教師たちの言葉を集めた書。および[*申命記* 33:2についてのラシ](https://www.sefaria.org/Rashi_on_Deuteronomy.33.2)、11世紀：Yishmāʿéʾl（イィㇱマーʿエーʾㇽ゚）の子孫に差し出された*Tōřāh*（トーラー）。
 

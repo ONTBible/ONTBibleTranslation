@@ -11,7 +11,7 @@
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is coming home after twenty years. He has sent whole herds ahead of him, because he is afraid of his brother. [[ʿEsaw|ʿÉsāw]] asks what all these animals are for. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] answers: “*to find ḥén in the eyes of my lord*” (Genesis 33:8).
 
-[[Yoʾshiyyah|Ḥén]] (*ḥén* / חֵן) is ==the kind look== that someone gives you, the welcome you were hoping for. It happens in the other person's eyes. You cannot own it. You ==find== it.
+*Ḥén* (*ḥén* / חֵן) is ==the kind look== that someone gives you, the welcome you were hoping for. It happens in the other person's eyes. You cannot own it. You ==find== it.
 
 English comes close when it says that you are “in someone's good graces”. There too, everything depends on how the other person sees you. But good graces can be worked for, with flattery and presents. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is trying exactly that, and ==ḥén stays in his brother's eyes==, where he cannot reach it.
 

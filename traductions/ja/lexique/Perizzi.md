@@ -43,7 +43,7 @@ Pəřizzī（ペ˘リッズィー）の名は23回出てきます。
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。23回の使用例は、すべて冠詞がついています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פְּרִזִּיとפְּרָזִיの項：村の人。つながりは「ありうるが、確かではない」。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft)、1910年、252ページ：城壁のある町に対する「小さな村の住民」。
-- [« Perizzites », *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/perizzites)：起こりは不明であること、*創世記* 10章にいないこと、そしてEl-Amarnaの手紙に出てくる*Pirizzi*という名の使者。
+- [「Perizzites」, *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/perizzites)：起こりは不明であること、*創世記* 10章にいないこと、そしてEl-Amarnaの手紙に出てくる*Pirizzi*という名の使者。
 
 ## Source
 

@@ -29,7 +29,7 @@ Schon im nächsten Vers ist es ein Einzelner: „**ʾĀdām** *lebte hundertdrei
 
 **YHWH** **ʾĔlohīm** setzt ihn in den Garten, „*um ihm zu dienen und ihn zu hüten*“ (Genesis 2:15): *ʿāvad* und *shāmař*.
 
-Das erste Verb passt gut zur Arbeit auf dem Feld. [[Qayin]] „dient“ der **ʾădāmāh**, das heißt, er bebaut sie (4:2). Aber ==die beiden Verben zusammen== kehren an anderer Stelle wieder, im Buch *Numeri*. Dort nennen sie die Aufgabe der Leviten rund um das Zelt (3:7-8), dann die der **kohănīm** (18:7).
+Das erste Verb passt gut zur Arbeit auf dem Feld. [[Qayin]] „dient“ der **ʾădāmāh**, das heißt, er bebaut sie (4:2). Aber ==die beiden Verben zusammen== kehren an anderer Stelle wieder, im Buch *Numeri*. Dort nennen sie die Aufgabe der [[Lewi|Leviten]] rund um das Zelt (3:7-8), dann die der **kohănīm** (18:7).
 
 Der Garten gleicht dann ==einem heiligen Ort==, und der **ʾĀdām** gleicht dem, der dort den Dienst tut. Noch etwas weist in diese Richtung: Nach ihm hüten **kəřuvīm** den Garten (3:24), und **kəřuvīm** sind auch auf den Zeltbahnen der Wohnung zu sehen (Exodus 26:1).
 

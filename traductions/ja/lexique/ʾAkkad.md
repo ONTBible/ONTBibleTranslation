@@ -34,7 +34,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==：一回だけです。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אַכַּדの項：町と国の名、場所は不確か。
-- [*Archaeology*、« Capital of the World's First Empire »](https://archaeology.org/issues/may-june-2024/collection/capital-of-the-worlds-first-empire/lost-cities/)、2024年5・6月号。サルゴンの年代（紀元前2340年頃から2285年頃）と、町を探す調査について。
+- [*Archaeology*、「Capital of the World's First Empire」](https://archaeology.org/issues/may-june-2024/collection/capital-of-the-worlds-first-empire/lost-cities/)、2024年5・6月号。サルゴンの年代（紀元前2340年頃から2285年頃）と、町を探す調査について。
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient_records_assyria2)、1927年、第2巻、575番。エサルハドンの称号について。
 
 ## Source

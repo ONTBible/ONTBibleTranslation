@@ -38,8 +38,8 @@
 
 - *Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）の==ギリシア語本文==、[SBL版](https://sblgnt.com/)、2010年、およびRobinsonとPierpontのビザンティン本文で読みました。この名は9回現れます：*マタイ福音書*、*ルカ福音書*、*ヨハネ福音書*、*使徒言行録*です。
 - ヨセフス『ユダヤ古代誌』：任命については[18, 35](https://lexundria.com/j_aj/18.35/wst)、Yōséf（ヨーセーㇷ）という名と退けられたことについては[18, 95](https://lexundria.com/j_aj/18.95/wst)。
-- [« The Tomb of Caiaphas », *Biblical Archaeology Review*](https://library.biblicalarchaeology.org/sidebar/the-tomb-of-caiaphas/)：1990年11月に旧市街の南で見つかった洞窟と、この家族の名のある二つの骨箱。
-- [« Caiaphas ossuary »、英語版Wikipedia](https://en.wikipedia.org/wiki/Caiaphas_ossuary)。エミール・ピュエシュの読み方をはじめとする反論について。
+- [「The Tomb of Caiaphas」, *Biblical Archaeology Review*](https://library.biblicalarchaeology.org/sidebar/the-tomb-of-caiaphas/)：1990年11月に旧市街の南で見つかった洞窟と、この家族の名のある二つの骨箱。
+- [「Caiaphas ossuary」、英語版Wikipedia](https://en.wikipedia.org/wiki/Caiaphas_ossuary)。エミール・ピュエシュの読み方をはじめとする反論について。
 
 ## Formes
 

@@ -36,7 +36,7 @@
 ## どうして分かるのか
 
 - レニングラード写本の==ヘブライ語本文==で数えました。この名だけの形は18回現れます。*Qādésh Bařnéaʿ*（ʿカーデーㇱ・バㇽネーァʿ）とも呼ばれます。
-- [*Encyclopaedia Judaica*、« Kadesh »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kadesh)：その位置、二つの泉、1976年と1982年に掘られた三つの砦。
+- [*Encyclopaedia Judaica*、「Kadesh」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kadesh)：その位置、二つの泉、1976年と1982年に掘られた三つの砦。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、קָדֵשׁの項：「*取り分けられた、聖なる*」。
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)、1910年、262ページ：19世紀に行われた、ʿAin Qudeisがその場所だとする同定。
 

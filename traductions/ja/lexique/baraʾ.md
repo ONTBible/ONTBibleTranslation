@@ -49,7 +49,7 @@ ONTはこの読み方に従って、*bāřāʾ*（バーラーʾ）を==指揮�
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この動詞は53回現れ、そのうち21回が*イザヤ書*です。そのうち5例は「切る」という意味です：*ヨシュア記* 17:15と17:18、*エゼキエル書* 21:24 (21:19)に二度、そして23:47。残りの48例では、人間が行うことは一度もありません。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בָּרָאの項。この意味は神の行いだけに使われると記し、「切り出して形づくる」というアラビア語の動詞と近づけています。
-- [Peter Leithart, « Genesis 1 in Ancient Perspective? », *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/)、2014年6月20日。*The Lost World of Genesis One*でのジョン・ウォルトンの読み方を、ページを挙げてまとめ、論じています。21節についての反論は、この人のものです。
+- [Peter Leithart, 「Genesis 1 in Ancient Perspective?」, *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/)、2014年6月20日。*The Lost World of Genesis One*でのジョン・ウォルトンの読み方を、ページを挙げてまとめ、論じています。21節についての反論は、この人のものです。
 - [「創造」、『精選版 日本国語大辞典』ほか](https://kotobank.jp/word/%E5%89%B5%E9%80%A0-552764)（コトバンク）。新しいものを初めて作り出すこと。いちばん古い例は、1867年の英和辞典です。
 - [『古事記』、武田祐吉による現代語訳](https://www.aozora.gr.jp/cards/001518/files/51732_44768.html)（青空文庫）。初めに現れる神々と、島々の誕生。
 

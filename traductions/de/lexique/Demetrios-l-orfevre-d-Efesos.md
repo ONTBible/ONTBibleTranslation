@@ -13,7 +13,7 @@
 
 ## Ein Aufruhr wegen kleiner Tempel aus Silber
 
-Dēmētrios arbeitet mit Silber. Er stellt kleine Tempel der Artemis her, der Göttin von [[Efesos]], und gibt vielen Handwerkern Arbeit. Nun wiederholt [[Shaʾul-de-Tarsos|Shāʾūl]] aber: „*Das sind keine **ʾĕlohīm**, die von Menschenhand gemacht sind*“ (*Apostelgeschichte* 19:26).
+Dēmētrios arbeitet mit Silber. Er stellt kleine Tempel der [[Artemis|Artemis]] her, der Göttin von [[Efesos]], und gibt vielen Handwerkern Arbeit. Nun wiederholt [[Shaʾul-de-Tarsos|Shāʾūl]] aber: „*Das sind keine **ʾĕlohīm**, die von Menschenhand gemacht sind*“ (*Apostelgeschichte* 19:26).
 
 Dēmētrios ruft die Leute seines Handwerks zusammen. Er spricht zuerst vom Broterwerb, dann von der Ehre der Göttin. Die Menge läuft ins Theater und schreit zwei Stunden lang. Der Sekretär der Stadt schickt sie nach Hause: Wenn Dēmētrios eine Klage hat, gibt es Gerichte (*Apostelgeschichte* 19:38).
 

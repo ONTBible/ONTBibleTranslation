@@ -69,7 +69,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は三十五回書かれています。彼の書に十六回、*列王記下*に十三回、*歴代誌*に六回で、そのうち三回は別の人のことです。
-- [James K. Aitken et Graham I. Davies, « ישׁע, to save, help », *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/)、2016年、2023年更新。「広い」による説明のいきさつと、それに異議が出ている理由を述べています。
+- [James K. Aitken et Graham I. Davies, 「ישׁע, to save, help」, *Semantics of Ancient Hebrew Database*](https://sahd-online.com/words/y-sh-3/)、2016年、2023年更新。「広い」による説明のいきさつと、それに異議が出ている理由を述べています。
 - [「The Great Isaiah Scroll」](http://dss.collections.imj.org.il/isaiah)、イスラエル博物館。巻物の全体を見ることができ、紀元前125年頃という年代と、五十四の段のことが書かれています。
 - [*シラ書* 48:24](https://www.sefaria.org/Ben_Sira.48.24)、そのヘブライ語本文：「**gəvūřāh**（ゲ˘ヴゥーラー）の**řūaḥ**（ルーァʿㇵ）によって、彼は終わりを見た」。
 - [*イザヤの殉教*、第5章](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/the-martyrdom-of-isaiah/)、R. H. Charles訳、1913年：彼は木を切るのこぎりで切られます。[バビロニア・タルムード、*Yevamot* 49b](https://www.sefaria.org/Yevamot.49b)もこの死を語っています。Yəshaʿyāhū（イェ˘シャʿァヤーフー）は杉の木の中に隠れ、王はその木を切らせます。

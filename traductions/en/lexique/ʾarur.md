@@ -30,7 +30,7 @@ Ramban, in the thirteenth century, understands the word spoken to [[Qayin]] in t
 
 ## A word spoken before witnesses
 
-There is nothing secret about how this word is said. On Mount [[ʿEval-la-montagne|ʿÉvāl]], the Levites cry out twelve sentences, one after the other. “ʾĀřūř *the one who leads a blind man astray on the road!*” “ʾĀřūř *the one who turns aside the right of the stranger, the orphan and the widow!*” To each one, all the people answer: *ʾāmén* (Deuteronomy 27:15-26).
+There is nothing secret about how this word is said. On Mount [[ʿEval-la-montagne|ʿÉvāl]], the [[Lewi|Levites]] cry out twelve sentences, one after the other. “ʾĀřūř *the one who leads a blind man astray on the road!*” “ʾĀřūř *the one who turns aside the right of the stranger, the orphan and the widow!*” To each one, all the people answer: *ʾāmén* (Deuteronomy 27:15-26).
 
 The acts are the secret part. They are often done where no one is looking, against someone who cannot defend himself. ==Where no judge sees, the word has already been said.== It aims at no one by name. It says in advance where an act leads.
 

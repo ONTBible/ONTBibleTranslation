@@ -26,7 +26,7 @@ It also names the slave of a house. That person did not choose, and could not si
 
 “**YHWH** **ʾĔlohīm** *took the **ʾĀdām** and set him down in the Garden of [[ʿEden|ʿÉdèn]], to ==serve== it and to ==keep== it*” (*lə-ʿovdāh ū-lə-shomřāh* / לְעָבְדָהּ וּלְשָׁמְרָהּ, *Genesis* 2:15). The King James Version says “to dress it and to keep it”, and we see a gardener. That is not wrong.
 
-But the two verbs are found side by side elsewhere, in the desert, around the Dwelling. The Levites “*will keep*” its charge “*to ==serve== the service of the Dwelling*” (*Numbers* 3:7-8, and again 8:26 and 18:7). In these verses, keeping comes first and serving comes after.
+But the two verbs are found side by side elsewhere, in the desert, around the Dwelling. The [[Lewi|Levites]] “*will keep*” its charge “*to ==serve== the service of the Dwelling*” (*Numbers* 3:7-8, and again 8:26 and 18:7). In these verses, keeping comes first and serving comes after.
 
 Several readers have concluded that ==the **ʾĀdām** holds in the Garden the place of one who serves in a sanctuary==. The idea is an old one: a Jewish commentary on *Genesis* already heard the offerings in these two verbs. The book of *Jubilees*, older still, says of the garden of [[ʿEden|ʿÉdèn]] that it is “*the holy of holies, and the dwelling of the Lord*” (*Jubilees* 8:19).
 

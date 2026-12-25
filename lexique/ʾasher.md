@@ -30,7 +30,7 @@ Avec *kol*, « tout », il forme *kol ʾăshèř*, « tout ce que ». Il y e
 
 ## Avec une petite lettre devant
 
-[[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]] se soude à ce qui le précède. Avec *kə-*, « comme », il donne *ka-ʾăshèř*, « comme » ou « lorsque » : « *lorsqu'il approcha de* [[Mitsřayim]] » (Genèse 12:11). C'est lui aussi, au buisson, qui tient ensemble les deux moitiés d'une phrase que personne n'épuise : *ʾèhyèh ʾăshèř ʾèhyèh* (Exode 3:14). « Je suis qui je suis », « je serai ce que je serai » : le mot ne choisit pas pour nous.
+*ʾĂshèř* se soude à ce qui le précède. Avec *kə-*, « comme », il donne *ka-ʾăshèř*, « comme » ou « lorsque » : « *lorsqu'il approcha de* [[Mitsřayim]] » (Genèse 12:11). C'est lui aussi, au buisson, qui tient ensemble les deux moitiés d'une phrase que personne n'épuise : *ʾèhyèh ʾăshèř ʾèhyèh* (Exode 3:14). « Je suis qui je suis », « je serai ce que je serai » : le mot ne choisit pas pour nous.
 
 ## D'où vient-il ?
 

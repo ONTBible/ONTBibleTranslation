@@ -64,7 +64,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この肩書きは*サムエル記上* 9章に5回、*歴代誌*に5回現れます。Shəmūʾél（シェ˘ムーエーㇽ゚）に3回（*歴代誌上* 9:22、26:28、29:29）、Ḥănānī（ʿハ˘ナーニー）に2回（*歴代誌下* 16:7と16:10）です。
 - ==Ben-Yehuda==、*Thesaurus*（ヘブライ語の大辞典）、רֹאֶהの項。この10回と*イザヤ書* 30:10を同じ一つの肩書きに入れ、この語を**ḥozèh**（ʿホゼ）と同じ意味の語と見ています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、חֹזֶהの項。この辞典も、**řoʾèh**（ロエ）と**nāvīʾ**（ナーヴィーʾ）をその類義語として挙げています。マルビムのように二つの肩書きを分けてはいません。
-- [T. Jonathan Stökl, « רֹאֶה »](https://sahd-online.com/words/ro2eh/)、*Semantics of Ancient Hebrew Database*、2010年、2024年改訂。二つの肩書きに意味の違いを見ません。別の違いを提案しています。**ḥozèh**（ʿホゼ）は王の宮廷に仕え、**řoʾèh**（ロエ）はだれにでも答えた、というのです。
+- [T. Jonathan Stökl, 「רֹאֶה」](https://sahd-online.com/words/ro2eh/)、*Semantics of Ancient Hebrew Database*、2010年、2024年改訂。二つの肩書きに意味の違いを見ません。別の違いを提案しています。**ḥozèh**（ʿホゼ）は王の宮廷に仕え、**řoʾèh**（ロエ）はだれにでも答えた、というのです。
 - [七十人訳、Brenton版のギリシア語本文](https://ebible.org/grcbrent/1SA09.htm)、*サムエル記上* 9:9、9:11、9:18、*歴代誌上* 29:29、*歴代誌下* 16:7を参照。
 - [マルビム、*Béʾūř ha-Millōth*、*イザヤ書* 30:10について](https://www.sefaria.org/Malbim_Beur_Hamilot_on_Isaiah.30.10)、*řāʾāh*（ラーアー）と*ḥāzāh*の違いについて。*サムエル記上* 9章を引いています。
 - [聖書協会共同訳（2018年）、日本聖書協会の聖書本文検索](https://www.bible.or.jp/read/vers_search/titlechapter.html)、*サムエル記上* 9:9の「先見者」。

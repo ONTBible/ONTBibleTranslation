@@ -43,7 +43,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。名词 **ʿořlāh**（俄尔拉¯°）在其中出现 16 次，形容词 **ʿāřél**（亚¯嘞勒）出现 35 次。说嘴唇和耳朵时，写的是形容词。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见词根 ערל。本义是“包皮”；果子和心是比喻。书里说，词根的意思不能确定。
 - [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，见 עָרְלָה 条：阿拉伯语里同源的词 *ghurla*，意思是“包皮”，不是“遮盖着的”。
-- [Rashi，*Commentaire de l'Exode*，6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12)，十一世纪：“堵住了”这个意思，从嘴唇一直说到果子。
+- [Rashi，*出埃及记注释*，6:12](https://www.sefaria.org/Rashi_on_Exodus.6.12)，十一世纪：“堵住了”这个意思，从嘴唇一直说到果子。
 - [信望爱圣经工具](https://bible.fhl.net/)，和合本：*出埃及记* 6:12“拙口笨舌”，*申命记* 10:16“心里的污秽”。
 - [《重编国语辞典修订本》“割礼”条](https://www.moedict.tw/%E5%89%B2%E7%A6%AE)，台湾教育部编：这个词有两种用法，一种指男子的包皮，一种指对女性的割损。
 

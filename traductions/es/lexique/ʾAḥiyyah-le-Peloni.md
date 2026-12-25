@@ -15,7 +15,7 @@
 
 ## El Pəlonī
 
-ʾĂḥiyyāh combate por [[Dawid|Dāwid]]. Figura en la lista de los hombres fuertes que lo ayudaron a llegar a ser rey. Una sola palabra lo acompaña: «*el Pəlonī*» (*1 Crónicas* 11:36). Es el nombre de un lugar o de una familia, y ya no se sabe cuál.
+ʾĂḥiyyāh combate por [[Dawid|Dāwid]]. Figura en la lista de los hombres fuertes que lo ayudaron a llegar a ser rey. Una sola palabra lo acompaña: «*el [[Peloni|Pəlonī]]*» (*1 Crónicas* 11:36). Es el nombre de un lugar o de una familia, y ya no se sabe cuál.
 
 Otro hombre de la lista, [[Ḥelets-le-Peloni|Ḥèlèts]], lleva el mismo sobrenombre (*1 Crónicas* 11:27). Quizá los dos venían del mismo lugar. En hebreo, una palabra muy cercana significa «fulano», aquel cuyo nombre no se dice.
 

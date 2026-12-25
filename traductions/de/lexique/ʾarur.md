@@ -30,7 +30,7 @@ Ramban versteht im dreizehnten Jahrhundert auch das Wort an [[Qayin]] so: „*Du
 
 ## Ein Wort, vor Zeugen gesprochen
 
-Die Bibel zeigt auch, wie dieses Wort gesagt wird. Am Berg [[ʿEval-la-montagne|ʿÉvāl]] rufen die Leviten zwölf Sätze, einen nach dem anderen. „ʾĀřūř, *wer einen Blinden in die Irre führt!*“ „ʾĀřūř, *wer dem Fremden, der Waise und der Witwe das Recht verdreht!*“ Und jedes Mal antwortet das ganze Volk: *ʾāmén* (Deuteronomium 27:15-26).
+Die Bibel zeigt auch, wie dieses Wort gesagt wird. Am Berg [[ʿEval-la-montagne|ʿÉvāl]] rufen die [[Lewi|Leviten]] zwölf Sätze, einen nach dem anderen. „ʾĀřūř, *wer einen Blinden in die Irre führt!*“ „ʾĀřūř, *wer dem Fremden, der Waise und der Witwe das Recht verdreht!*“ Und jedes Mal antwortet das ganze Volk: *ʾāmén* (Deuteronomium 27:15-26).
 
 Solche Dinge geschehen oft heimlich, und sie treffen jemanden, der sich nicht wehren kann. ==Wo kein Richter hinsieht, ist das Wort schon gesagt.== Einen Namen nennt es nicht. Es sagt im Voraus, wohin eine Tat führt.
 

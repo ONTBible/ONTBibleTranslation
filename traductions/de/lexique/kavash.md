@@ -31,7 +31,7 @@ Der Mensch ist gerade zum *tsèlèm* von **ʾĔlohīm** gemacht worden, zu seine
 
 Der nächste Satz handelt vom Essen: Pflanzen und Früchte für den Menschen, Gras für die Tiere (Genesis 1:29-30). Jeder hat seinen Anteil an dieser Erde, und keiner nimmt ihn dem anderen weg.
 
-Die zweite Erzählung beschreibt den Auftrag mit zwei anderen Verben. Der Mensch kommt in den Garten, um ihm zu ==dienen== und ihn zu ==hüten==, *ʿāvad* und *shāmař* (Genesis 2:15). Mit denselben beiden Verben wird der Dienst der Leviten rund um das Heiligtum beschrieben (Numeri 3:7-8). ==Die Hand, die auf der Erde liegt, ist die Hand, die sie hütet.==
+Die zweite Erzählung beschreibt den Auftrag mit zwei anderen Verben. Der Mensch kommt in den Garten, um ihm zu ==dienen== und ihn zu ==hüten==, *ʿāvad* und *shāmař* (Genesis 2:15). Mit denselben beiden Verben wird der Dienst der [[Lewi|Leviten]] rund um das Heiligtum beschrieben (Numeri 3:7-8). ==Die Hand, die auf der Erde liegt, ist die Hand, die sie hütet.==
 
 ## Woher wir das wissen
 

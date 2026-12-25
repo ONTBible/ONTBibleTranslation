@@ -33,7 +33,7 @@
 
 - ==希伯来文本==：列宁格勒抄本，已经数过：这个名字在其中只出现一次。
 - [*Bereshit Rabbah*，42](https://www.sefaria.org/Bereshit_Rabbah.42.5)，第 5 段：汲取银子的人。
-- [Rashi，*Commentaire de la Genèse*，14:2](https://www.sefaria.org/Rashi_on_Genesis.14.2)：“*他恨他的父*”。
+- [Rashi，*创世记注释*，14:2](https://www.sefaria.org/Rashi_on_Genesis.14.2)：“*他恨他的父*”。
 - [John Skinner，*A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/criticalexegetic00skinuoft)，1910 年，第 259 页：把他和亚扪王 *Sanibu* 放在一起比较。
 
 ## Source

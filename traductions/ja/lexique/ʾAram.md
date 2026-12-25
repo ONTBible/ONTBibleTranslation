@@ -48,7 +48,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。引用したすべての節について。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲרָםの項：民と、そのアッシリア語の名*Aramu*について。==Klein==、*Etymological Dictionary*は「高い国」という読み方を挙げ、Brown、Driver、Briggsはそれを慎重に引いています。
 - [D. D. Luckenbill, *Ancient Records of Assyria and Babylonia*](https://archive.org/details/ancient-records-of-assyria-and-babylonia-vol-1)、1926年、第1巻、287番。二十八回のユーフラテス渡河について。
-- [*Encyclopaedia Judaica*, « Aramaic »](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aramaic)。ペルシア人の公用語と、聖書の中のアラム語の箇所の一覧について。
+- [*Encyclopaedia Judaica*, 「Aramaic」](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aramaic)。ペルシア人の公用語と、聖書の中のアラム語の箇所の一覧について。
 
 ## Source
 

@@ -22,7 +22,7 @@ Von diesem Verb kommt *ʿèvèd*, „der Knecht, der Sklave“. Dasselbe Wort ne
 
 „**YHWH** **ʾĔlohīm** *nahm den **ʾĀdām** und setzte ihn in den Garten von [[ʿEden|ʿÉdèn]], um ihm zu ==dienen== und um ihn zu ==hüten==*“ (*lə-ʿovdāh ū-lə-shomřāh* / לְעָבְדָהּ וּלְשָׁמְרָהּ, *Genesis* 2:15). „Dass er ihn bebaute und bewahrte“, liest man in der Lutherbibel, und man sieht einen Gärtner. Das ist nicht falsch.
 
-Aber die beiden Verben stehen auch anderswo nebeneinander, und zwar in der Wüste, rund um die Wohnung. Die Leviten „*werden hüten*“, was an der Wohnung zu hüten ist, „*um im Dienst der Wohnung zu ==dienen==*“ (*Numeri* 3:7-8, und noch 8:26 und 18:7). In diesen Versen kommt hüten zuerst und dienen danach. Hier schreiben die deutschen Bibeln dann „Dienst“. ==Im Garten wird bebaut, am Zelt wird gedient, und niemand merkt, dass es dasselbe Verb ist.==
+Aber die beiden Verben stehen auch anderswo nebeneinander, und zwar in der Wüste, rund um die Wohnung. Die [[Lewi|Leviten]] „*werden hüten*“, was an der Wohnung zu hüten ist, „*um im Dienst der Wohnung zu ==dienen==*“ (*Numeri* 3:7-8, und noch 8:26 und 18:7). In diesen Versen kommt hüten zuerst und dienen danach. Hier schreiben die deutschen Bibeln dann „Dienst“. ==Im Garten wird bebaut, am Zelt wird gedient, und niemand merkt, dass es dasselbe Verb ist.==
 
 Mehrere Leser haben daraus geschlossen, dass ==der **ʾĀdām** im Garten den Platz eines Dieners am Heiligtum einnimmt==. Der Gedanke ist alt: Ein jüdischer Kommentar zur *Genesis* hörte in diesen beiden Verben schon die Opfergaben. Das Buch der *Jubiläen*, das noch älter ist, sagt vom Garten von [[ʿEden|ʿÉdèn]], dass er „*das Allerheiligste ist und die Wohnung des Herrn*“ (*Jubiläen* 8:19).
 

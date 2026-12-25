@@ -68,7 +68,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は、三人の人について25回現れます。*民数記* 25章と31章、*ヨシュア記* 22章、*士師記* 20:28、*サムエル記上* 1章から4章、*詩編* 106:30-31。「数える」が**tsədāqāh**（ツェ˘ダーʿカー）と出会う節は、一つずつ探しました。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、פִּינְחָסの項：エジプト語の*Pe-neḥasi*、「黒い人」による説明。פללの項：間に入る、裁く、祈る。
-- [« Phinehas »、英語版*Wikipedia*](https://en.wikipedia.org/wiki/Phinehas)：エジプト語の形*pꜣ-nḥsj*と、Mitsřīm（ミツリーㇺ）が南の隣人を呼んだ名*nḥsj*。
+- [「Phinehas」、英語版*Wikipedia*](https://en.wikipedia.org/wiki/Phinehas)：エジプト語の形*pꜣ-nḥsj*と、Mitsřīm（ミツリーㇺ）が南の隣人を呼んだ名*nḥsj*。
 - [*詩編*](https://ebible.org/grcbrent/PSA105.htm)の==七十人訳==。この詩は105番になっています。*exilasato*、「彼はなだめた」。そして[同じ節についてのイブン・エズラ](https://www.sefaria.org/Ibn_Ezra_on_Psalms.106.30)、12世紀：「彼は裁きを行った」。
 
 ## Formes

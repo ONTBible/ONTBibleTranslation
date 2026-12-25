@@ -39,8 +39,8 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は二回だけ、*創世記* 14:1と14:9に現れます。
-- [« Amraphel », *Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/1440-amraphel)、1901年。広く受け入れられていた頃のシュラーダーの説と、この名の難しさが分かります。
-- [Jack M. Sasson, « Mari and the Holy Grail »](https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2013/03/marigrail.pdf)、*Orientalism, Assyriology and the Bible*所収、186-198ページ。こうした同定を一つずつ語り、なぜそれが名に無理をさせるのかを述べています。
+- [「Amraphel」, *Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/1440-amraphel)、1901年。広く受け入れられていた頃のシュラーダーの説と、この名の難しさが分かります。
+- [Jack M. Sasson, 「Mari and the Holy Grail」](https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/240/2013/03/marigrail.pdf)、*Orientalism, Assyriology and the Bible*所収、186-198ページ。こうした同定を一つずつ語り、なぜそれが名に無理をさせるのかを述べています。
 - [*Bereshit Rabbah*, 42, 4](https://www.sefaria.org/Bereshit_Rabbah.42.4)。ラビたちの言葉遊びについて。
 
 ## Source

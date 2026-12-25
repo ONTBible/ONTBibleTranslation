@@ -45,7 +45,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は百五十一回現れます。
 - [==ギリシア語の聖書、七十人訳==、*創世記* 10](https://www.ellopos.net/elpenor/physis/septuagint-genesis/10.asp?pg=2)、11節：ἐξῆλθεν Ἀσσούρ、「アッスールが出た」。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אַשּׁוּרの項：民、国、先祖。*創世記* 10:11は国のほうに読んでいます。
-- [Jona Lendering, « Aššur », *Livius*](https://www.livius.org/articles/place/assur/)。ティグリス川のほとりの、最初の都だった町と、国の名について。[« Aššur (deity) »](https://www.livius.org/articles/religion/assur-deity/)。神になった町と、戴冠の歌について。
+- [Jona Lendering, 「Aššur」, *Livius*](https://www.livius.org/articles/place/assur/)。ティグリス川のほとりの、最初の都だった町と、国の名について。[「Aššur (deity)」](https://www.livius.org/articles/religion/assur-deity/)。神になった町と、戴冠の歌について。
 
 ## Formes
 

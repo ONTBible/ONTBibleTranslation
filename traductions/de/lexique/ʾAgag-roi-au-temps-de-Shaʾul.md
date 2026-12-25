@@ -30,7 +30,7 @@
 
 ## Der Beiname von Hāmān
 
-Der Name taucht im Buch *Ester* wieder auf, zur Zeit des Persischen Reiches. [[Haman|Hāmān]], der Mann, der alle [[Yehudah|Yəhūdīm]] umbringen lassen will, heißt dort „*der ʾĂgāgī*“ (*Ester* 3:1).
+Der Name taucht im Buch *Ester* wieder auf, zur Zeit des [[Paras|Persischen]] Reiches. [[Haman|Hāmān]], der Mann, der alle [[Yehudah|Yəhūdīm]] umbringen lassen will, heißt dort „*der ʾĂgāgī*“ (*Ester* 3:1).
 
 Dieser Beiname bedeutet „der von ʾĂgāg“. Stammt [[Haman|Hāmān]] von dem **mèlèkh** ab, der in [[Gilgal|Gilgāl]] getötet wurde? Das Buch sagt es nicht. Aber ein Leser, der die Geschichte von [[Shaʾul-fils-de-Qish|Shāʾūl]] kennt, erkennt den Namen eines alten Feindes.
 

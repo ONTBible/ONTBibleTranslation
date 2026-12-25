@@ -12,7 +12,7 @@
 
 (*Ḥiwwī* / הַחִוִּי) es uno de los pueblos de [[Kenaʿan|Kənaʿan]]. ==Solo se lo conoce por la Biblia.== Ningún otro texto antiguo lo nombra.
 
-¿De dónde viene este nombre? Se ha pensado en «aldeanos», en gente que vive en campamentos, en un clan de la serpiente. Nada es seguro. En *Génesis* 34:2, la traducción griega lee incluso otro pueblo, los horitas. Algunos estudiosos han concluido que los dos eran uno solo.
+¿De dónde viene este nombre? Se ha pensado en «aldeanos», en gente que vive en campamentos, en un clan de la serpiente. Nada es seguro. En *Génesis* 34:2, la traducción griega lee incluso otro pueblo, los [[Ḥorim|horitas]]. Algunos estudiosos han concluido que los dos eran uno solo.
 
 El texto los sitúa en [[Shekhem|Shəkhèm]], en [[Givʿon|Givʿōn]], y más arriba, al pie del [[Ḥermon|Ḥèřmōn]] (*Josué* 11:3).
 

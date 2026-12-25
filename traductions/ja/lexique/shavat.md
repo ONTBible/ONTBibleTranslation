@@ -42,8 +42,8 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この動詞は七十一回現れます。仕事を止める人について言い、また、終わりになるものについても言います。小太鼓の喜び（*イザヤ書* 24:8）、王国（*ホセア書* 1:4）、家々から取り除くパン種（*出エジプト記* 12:15）。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שָׁבַתの項：「やめる、止まる、休む」。アラビア語の*sabata*、切る、中断する、と近づけ、アッシリア語の親戚については議論があると記しています。
-- [Ronald V. Huggins, « Genesis 1:1–2:3 as an Example of an Ancient Near Eastern Dramatic Sevenfold Literary Pattern », *Perspectives on Science and Christian Faith*, 76/3](https://www.asa3.org/ASA/PSCF/2024/PSCF12-24Huggins.pdf)、2024年。ウォルトンの「*神は神殿で休み、神殿でしか休まない*」という一文を引き、それに異を唱えています。
-- [Peter J. Leithart, « Genesis 1 in Ancient Perspective? », *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/)、2014年6月20日：ウォルトンの本*The Lost World of Genesis One*の要約と、その弱いところ。
+- [Ronald V. Huggins, 「Genesis 1:1–2:3 as an Example of an Ancient Near Eastern Dramatic Sevenfold Literary Pattern」, *Perspectives on Science and Christian Faith*, 76/3](https://www.asa3.org/ASA/PSCF/2024/PSCF12-24Huggins.pdf)、2024年。ウォルトンの「*神は神殿で休み、神殿でしか休まない*」という一文を引き、それに異を唱えています。
+- [Peter J. Leithart, 「Genesis 1 in Ancient Perspective?」, *First Things*](https://firstthings.com/genesis-1-in-ancient-perspective/)、2014年6月20日：ウォルトンの本*The Lost World of Genesis One*の要約と、その弱いところ。
 
 ## Formes
 

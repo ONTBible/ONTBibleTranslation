@@ -29,7 +29,7 @@ In the next verse, it is someone: “**ʾĀdām** *lived one hundred and thirty 
 
 **YHWH** **ʾĔlohīm** places him in the Garden “*to serve it and to keep it*” (Genesis 2:15): *ʿāvad* and *shāmař*.
 
-The first verb is quite at home in the fields. [[Qayin]] “serves” the **ʾădāmāh**, that is, he farms it (4:2). But ==the two verbs together== come back elsewhere, in *Numbers*. They describe the charge of the Levites around the Tent (3:7-8), then that of the **kohănīm** (18:7).
+The first verb is quite at home in the fields. [[Qayin]] “serves” the **ʾădāmāh**, that is, he farms it (4:2). But ==the two verbs together== come back elsewhere, in *Numbers*. They describe the charge of the [[Lewi|Levites]] around the Tent (3:7-8), then that of the **kohănīm** (18:7).
 
 So the Garden begins to look like ==a holy place==, and the **ʾĀdām** like the one who performs the service there. English still says “a service” for what happens in a house of worship. Another detail points the same way: after him, **kəřuvīm** keep guard (3:24), and there are some too on the hangings of the Dwelling (Exodus 26:1).
 

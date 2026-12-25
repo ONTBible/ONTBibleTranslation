@@ -10,7 +10,7 @@
 
 Think of a walled garden, not the patch of grass behind a house. It has an inside. Someone holds the gate, you can be let in, and you can be sent out.
 
-*Gan* (*gan* / גַּן) comes from *gānan*, ==to cover, to surround, to protect==. Isaiah uses this verb for **YHWH** above [[Yerushalayim|Yəřūshālayim]]: he will cover it “*like birds flying*” (Isaiah 31:5).
+*Gan* (*gan* / גַּן) comes from *gānan*, ==to cover, to surround, to protect==. [[Yeshaʿyahu|Isaiah]] uses this verb for **YHWH** above [[Yerushalayim|Yəřūshālayim]]: he will cover it “*like birds flying*” (Isaiah 31:5).
 
 So a *gan* is not nature left to itself. It is ==a piece of land enclosed and guarded==. It can be any size: a vegetable garden watered by foot (Deuteronomy 11:10), or the king's garden near the city wall (2 Kings 25:4). In the Song of Songs, the beloved herself is “*a* gan *that is closed*” (Song of Songs 4:12).
 
@@ -20,7 +20,7 @@ Look at three things in it.
 
 ==It is planted.== **YHWH** **ʾĔlohīm** “*planted a* gan *in* [[ʿEden|ʿÉdèn]], *towards the east*” (Genesis 2:8). No one stumbled upon this place. Someone laid it out.
 
-==It is entrusted.== The **ʾĀdām** is placed there to *serve* it and to *guard* it (Genesis 2:15). These two verbs, *ʿāvad* and *shāmař*, come back together later for the Levites around the sanctuary (Numbers 3:7-8). The man is not there on holiday. ==He is on duty.==
+==It is entrusted.== The **ʾĀdām** is placed there to *serve* it and to *guard* it (Genesis 2:15). These two verbs, *ʿāvad* and *shāmař*, come back together later for the [[Lewi|Levites]] around the sanctuary (Numbers 3:7-8). The man is not there on holiday. ==He is on duty.==
 
 ==It has an edge.== You can be driven out of it. Once the fruit has been eaten, **kəřuvīm** are posted on the east of the *gan* to ==guard== the way to the tree of life (Genesis 3:24). The verb is the same one: what the man did not guard, others now guard.
 

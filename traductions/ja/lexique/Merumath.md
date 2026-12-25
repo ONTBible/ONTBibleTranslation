@@ -37,7 +37,7 @@
 
 - [*アブラハムの黙示録*、Alexander Kulik訳](https://www.marquette.edu/maqom/kuliktranslation.html)。物語の全体は第1章、それについてʾAvřāhām（アヴラーハーㇺ）が言うことは第3章と第4章です。スラヴ語は*Marumafa*と書いています。Kulikは*Mar-Umath(a)*を復元しています。
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg)、1918年、36ページの注：「欺きの石」という読み方。
-- [Andrei Orlov, « The Gods of My Father Terah », *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf)、2008年、48-50ページ。この書がこれらの像を「体」と呼んでいること、そこでTèřaḥ（テラʿㇵ）が創造者の役を演じていることを示しています。
+- [Andrei Orlov, 「The Gods of My Father Terah」, *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf)、2008年、48-50ページ。この書がこれらの像を「体」と呼んでいること、そこでTèřaḥ（テラʿㇵ）が創造者の役を演じていることを示しています。
 
 ## Source
 

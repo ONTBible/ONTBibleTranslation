@@ -15,7 +15,7 @@
 
 ## The Pəlonī
 
-ʾĂḥiyyāh fights for [[Dawid|Dāwid]]. He is in the list of the strong men who helped him become king. A single word goes with his name: “*the Pəlonī*” (*1 Chronicles* 11:36). It is the name of a place or of a family, and we no longer know which.
+ʾĂḥiyyāh fights for [[Dawid|Dāwid]]. He is in the list of the strong men who helped him become king. A single word goes with his name: “*the [[Peloni|Pəlonī]]*” (*1 Chronicles* 11:36). It is the name of a place or of a family, and we no longer know which.
 
 Another man in the list, [[Ḥelets-le-Peloni|Ḥèlèts]], has the same byname (*1 Chronicles* 11:27). Perhaps the two came from the same place. In Hebrew, a very similar word means “so-and-so”, the one whose name is not said.
 

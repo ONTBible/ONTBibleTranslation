@@ -15,7 +15,7 @@
 
 The theatre of [[Efesos]] is full of people angry at [[Shaʾul-de-Tarsos|Shāʾūl]]. The [[Yehudah|Yəhūdīm]] of the city, those of the people of [[Yisraʾel|Yisřāʾél]], push Alexandros forward. He motions with his hand: he wants to present a defence before the people (*Acts of the Apostles* 19:33).
 
-The crowd then recognizes that he is a Yəhūdī. A single voice rises, for nearly two hours: “*Great is the Artemis of the Ephesians!*” (*Acts of the Apostles* 19:34). Alexandros was not able to say anything. We do not know what he wanted to explain.
+The crowd then recognizes that he is a Yəhūdī. A single voice rises, for nearly two hours: “*Great is the [[Artemis|Artemis]] of the Ephesians!*” (*Acts of the Apostles* 19:34). Alexandros was not able to say anything. We do not know what he wanted to explain.
 
 ## The same name
 

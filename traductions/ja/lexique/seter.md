@@ -68,7 +68,7 @@
 - レニングラード写本の==ヘブライ語本文==。この語の35回の使用を一つずつ数えました。そのうち24回は「〜の中に」が前についています。双子の語*sithřāh*が一度現れますが（申命記 32:38）、数に入れていません。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、סֵתֶרの項。物陰、隠れ場、秘密をここに入れています。「**séthèř**（セーセ゚ㇽ）のパン」は、隠れて食べるパンとされています。
 - ==七十人訳==。MACULAプロジェクトがヘブライ語とギリシア語を語ごとに対応させたもので、35例のうち19例。対応づけは自動なので、全体の数としては頼りになりますが、一つの節だけについては頼れません。
-- [Robert Henry Charles, « Apocryphal Literature »](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Apocryphal_Literature)、*Encyclopædia Britannica*、1911年：「アポクリファ」という語の、ほめ言葉から疑いまでの歴史。
+- [Robert Henry Charles, 「Apocryphal Literature」](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Apocryphal_Literature)、*Encyclopædia Britannica*、1911年：「アポクリファ」という語の、ほめ言葉から疑いまでの歴史。
 
 ## Formes
 

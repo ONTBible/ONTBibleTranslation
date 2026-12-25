@@ -11,7 +11,7 @@
 
 (*Savtāʾ* / סַבְתָּא) es el tercer hijo de [[Koush|Kūsh]]. ==No se sabe con certeza dónde vivía este pueblo.==
 
-Una idea lleva al mediodía de Arabia. El reino de Hadramaut tenía por capital una ciudad que los romanos llamaban *Sabota*. Allí se reunía el incienso antes de enviarlo lejos. El sonido es cercano. Pero la gente del país escribía ese nombre con una *sh* al principio, no con una *s*. La relación es, pues, frágil.
+Una idea lleva al mediodía de Arabia. El reino de [[Ḥatsarmawet|Hadramaut]] tenía por capital una ciudad que los romanos llamaban *Sabota*. Allí se reunía el incienso antes de enviarlo lejos. El sonido es cercano. Pero la gente del país escribía ese nombre con una *sh* al principio, no con una *s*. La relación es, pues, frágil.
 
 Flavio Josefo, en cambio, buscaba al otro lado del mar Rojo, en África.
 
