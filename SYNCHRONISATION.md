@@ -14493,3 +14493,18 @@ La liste devient bien plus longue : ==un lecteur ne la décode ni ne la parcourt
 | `ONTBibleTranslation` | ==aucun paquet du workshop n'est publié avant le signal d'iOS==, et un canal ne le reçoit qu'une fois le correctif de lancement dans la version de ses lecteurs |
 | `ONTBibleApp` | pipeline fait — #1026 et #1052. Restent les deux correctifs de lecture, iOS et Android |
 | `ONTBibleWebapp` | rien. Le corpus publié est identique, octet pour octet, avant et après #1026, et garde la règle « verrouillées seulement » pour le verset du jour |
+
+## 25 décembre 2026 — le texte du corpus sort du programme du site, vers S3
+
+Le programme du site portait tout le texte, 8,6 Mo, et chaque livre l'alourdissait. Il ne porte plus que les noms des livres, des unités et des fiches. Le texte se lit sur S3 quand une page en a besoin, puis reste en mémoire (site #478, issue #475).
+
+- **Un morceau par unité et par fiche**, nommé par l'empreinte de son contenu, dans `/shelves/`. Une correction est un fichier de plus, jamais un fichier changé : une version du site lit toujours le texte avec lequel elle a été compilée.
+- ==`/shelves/` n'est pas un format public.== Il est fermé au web et peut changer à chaque version. Ce que les apps et Pinkha lisent est `/corpus/`, et il n'a pas bougé.
+- **Un texte qui ne vient pas répond 503**, « réessayez », jamais « introuvable ».
+- Vérifié : 549 réponses comparées avant et après, toutes identiques.
+
+| dépôt | ce que ça engage |
+|---|---|
+| `ONTBibleTranslation` | rien. Une correction arrive en ligne par le même chemin, au même moment |
+| `ONTBibleApp` | rien. Le contrat du pipeline et `dist/` sont lus comme avant |
+| `ONTBibleWebapp` | fait. Le droit de lecture et l'adresse sont posés par `infra/`, que la CI n'applique pas : `deployer.yml` refuse de livrer sans eux |
