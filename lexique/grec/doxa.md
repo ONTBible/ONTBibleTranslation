@@ -40,7 +40,7 @@ Une fois au moins, le grec a mis *doxa* là où l'hébreu dit autre chose. « *
 
 ## D'où nous le savons
 
-- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. *Doxa* y paraît 165 fois dans la première, 168 dans la seconde.
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. *Doxa* y paraît 165 fois dans la première, 168 dans le second.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. *Doxa* y répond à **kāvōd** 168 fois sur 227, et **kāvōd** passe à *doxa* 168 fois sur 175. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul. Le *doxa* d'[*Ésaïe* 40:6](https://ebible.org/grcbrent/ISA40.htm) se lit dans l'édition de Brenton.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%CE%B4%CF%8C%CE%BE%CE%B1), 1940, à l'entrée δόξα. Ils donnent d'abord l'attente, puis l'opinion, que Platon oppose au savoir, puis la réputation.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. L'*Exode*, *Ézéchiel* 43:2 et *1 Rois* 12:4 y ont été relus.

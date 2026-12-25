@@ -26,7 +26,7 @@ L'hébreu, lui, ne prend pas le verbe du loup pour un homme que **YHWH** emporte
 
 ## D'où nous le savons
 
-- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. Le verbe y paraît 14 fois dans la première, 13 dans la seconde ; l'écart est en *Matthieu* 12:29.
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. Le verbe y paraît 14 fois dans la première, 13 dans le second ; l'écart est en *Matthieu* 12:29.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. *Harpazō* y répond 24 fois à un verbe hébreu, dix fois à *tāřaf*, neuf à *gāzal*, trois à *ḥātaf*. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%81%CF%81%CF%80%CE%AC%CE%B6%CF%89), 1940, à l'entrée ἁρπάζω : arracher, enlever, saisir à la hâte ; le lion qui prend un bœuf, la tempête qui emporte un homme.
 - [« Harpyiai », *Theoi Project*](https://www.theoi.com/Pontios/Harpyiai.html), pour les Harpies, à qui les récits grecs donnent ce verbe.

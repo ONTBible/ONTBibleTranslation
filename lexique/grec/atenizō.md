@@ -36,7 +36,7 @@ Le même regard qui fait vivre peut aussi perdre : l'**ʾishshāh** de [[Lot|Lō
 
 ## D'où nous le savons
 
-- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition byzantine de Robinson et Pierpont et dans [celle de la Society of Biblical Literature](https://www.sblgnt.com/). Le mot y paraît quatorze fois : deux dans *Luc*, dix dans *Actes des apôtres*, deux dans *2 Corinthiens* 3.
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, dans l'édition byzantine de Robinson et Pierpont et dans [celle de la Society of Biblical Literature](https://www.sblgnt.com/). Le mot y paraît quatorze fois : deux dans *Luc*, dix dans les *Actes des apôtres*, deux dans *2 Corinthiens* 3.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%80%CF%84%CE%B5%CE%BD%CE%AF%CE%B6%CF%89), à l'entrée ἀτενίζω : « regarder avec attention, fixer des yeux ». La même page donne le dictionnaire de Bailly, qui le tire de *atenēs*, et le dictionnaire grec-espagnol, qui relève les deux emplois de la Septante.
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. *Exode* 34:29-30, *Genèse* 15:5 et 19:26, *Nombres* 21:9 y ont été relus.
 - [Philon d'Alexandrie, *Vie de Moïse*, II, 70](https://archive.org/details/in.ernet.dli.2015.183420), dans la traduction de F. H. Colson, *Philo*, tome VI : ceux qui le voyaient ne pouvaient soutenir l'éclat de son visage.

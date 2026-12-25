@@ -40,7 +40,7 @@ Le latin a gardé le mot grec, *ecclesia*, et le français en a tiré « églis
 
 ## D'où nous le savons
 
-- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. Le mot y paraît 114 fois dans la première, 115 dans la seconde ; un cinquième de ses emplois est dans les *Actes*.
+- ==Le texte grec== de la *Bəřīth Ḥădāshāh*, lu dans [l'édition de la SBL](https://sblgnt.com/), 2010, et dans le texte byzantin de Robinson et Pierpont. Le mot y paraît 114 fois dans la première, 115 dans le second ; un cinquième de ses emplois est dans les *Actes*.
 - ==La Septante==, la traduction grecque ancienne, par l'alignement hébreu-grec du projet MACULA. Le **qāhāl** y est comparé 105 fois, livre par livre. L'alignement est automatique : on s'y fie pour un compte d'ensemble, pas pour un verset seul. « Le jour de l'*ekklēsia* » se lit en [*Deutéronome* 9:10](https://ebible.org/grcbrent/DEU09.htm), dans l'édition de Brenton.
 - [Liddell, Scott et Jones, *A Greek-English Lexicon*](https://lsj.gr/wiki/%E1%BC%90%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1), 1940, à l'entrée ἐκκλησία. L'assemblée dûment convoquée d'une cité ; puis celle d'Israël dans la Septante.
 - [*Trésor de la langue française*, « église »](https://www.cnrtl.fr/etymologie/%C3%A9glise) : au XIᵉ siècle l'édifice, au XIIᵉ l'assemblée des croyants.
