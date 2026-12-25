@@ -52,7 +52,7 @@ Jusque-là, il regardait une chose après l'autre. ==Il fallait ce petit mot pou
 
 ## Formes
 
-kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz · kol ʾasher
+kol · khol · kullah · le-khullam · kol-basar · kol ha-ʾaretz
 
 ## Source
 

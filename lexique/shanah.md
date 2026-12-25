@@ -63,8 +63,8 @@ On n'en est pas sûr. Les dictionnaires le rapprochent d'un verbe *shānāh*, «
 
 ## Formes
 
-shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · ben-meʾah shanah ·
-bat-tishʿim shanah · ben-shemonim shanah we-shesh shanim
+shanah · shanim · shenat · shenei · ʾarbaʿ-meʾot shanah · 
+ben-shemonim shanah we-shesh shanim
 
 ## Source
 

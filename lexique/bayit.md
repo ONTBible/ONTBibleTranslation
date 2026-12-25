@@ -64,7 +64,7 @@ Et un psaume a vu quelqu'un d'autre s'y installer, sous le toit de la grande mai
 
 ## Formes
 
-bayit · bayith · beit · beiti · beitekha · battim · ben-bayit · ben-meshiq beiti ·
+bayit · bayith · beit · beiti · beitekha · battim · ben-meshiq beiti ·
 kol-beitekha · bèn-mèshèq béthī · béth- · béthī · kol-béthəkhā
 
 ## Source
